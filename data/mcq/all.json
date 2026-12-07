@@ -9710,7 +9710,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "השלמת הכנסה היא תוספת מותנית במבחן הכנסות. **בין 2005 ל־2018 ירד שיעור מקבלי השלמת הכנסה מתוך כלל מקבלי קצבת זיקנה ושאירים**, מ־27.0% ל־19.7%. זהו חלקם של מקבלי התוספת מבין מקבלי הקצבה, ולא שיעור מימוש בקרב מי שכבר נקבעה זכאותם לתוספת.\n\n**א. ירידה מתמשכת בהשתתפות בכוח העבודה.** לאחר שפל בסביבות תחילת שנות האלפיים שבה השתתפות בני 65 ומעלה בכוח העבודה לעלות.\n**ב. ההשתתפות הנמוכה ביותר ב־OECD.** בהשוואה בין המדינות היו שיעורי השתתפות נמוכים משיעור ההשתתפות בישראל.\n**ג. ירידה בשיעור מקבלי השלמת הכנסה.** המכנה הוא מספר מקבלי קצבת זיקנה ושאירים בכל שנה. הירידה מ־27.0% ל־19.7% אינה מוכיחה לבדה ירידה במספר מקבלי התוספת.\n**ד. ירידה בשיעור בעלי פנסיה שאינם עובדים.** בתקופה המתוארת השיעור עלה בקרב גברים ונשים שאינם עובדים.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, שנתון בני 65+ בישראל 2020, לקט נתונים, עמ׳ 6–7. שנתון 2024, עמ׳ 38, 222, לוח 3.18.",
+    "explanation": "השלמת הכנסה היא תוספת מותנית במבחן הכנסות. **בין 2005 ל־2018 ירד שיעור מקבלי השלמת הכנסה מתוך כלל מקבלי קצבת זיקנה ושאירים**, מ־27.0% ל־19.7%. זהו חלקם של מקבלי התוספת מבין מקבלי הקצבה, ולא שיעור מימוש בקרב מי שכבר נקבעה זכאותם לתוספת.\n\n**א. ירידה מתמשכת בהשתתפות בכוח העבודה.** לאחר שפל בסביבות תחילת שנות האלפיים שבה השתתפות בני 65 ומעלה בכוח העבודה לעלות.\n**ב. שיעור ההשתתפות הנמוך ביותר בין מדינות הארגון לשיתוף פעולה ולפיתוח כלכלי (OECD).** השתתפותם של בני 65 ומעלה בכוח העבודה הייתה גבוהה בישראל מזו שבצרפת, בגרמניה ובבריטניה.\n**ג. ירידה בשיעור מקבלי השלמת הכנסה.** המכנה הוא מספר מקבלי קצבת זיקנה ושאירים בכל שנה. הירידה מ־27.0% ל־19.7% אינה מוכיחה לבדה ירידה במספר מקבלי התוספת.\n**ד. ירידה בשיעור בעלי פנסיה שאינם עובדים.** בתקופה המתוארת השיעור עלה בקרב גברים ונשים שאינם עובדים.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, שנתון בני 65+ בישראל 2020, לקט נתונים, עמ׳ 6–7. שנתון 2024, עמ׳ 38, 222, לוח 3.18.",
     "ref": "לקט נתונים אינפוגרפי",
     "images": [],
     "topic": 1,
@@ -9737,7 +9737,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". ההשתתפות הנמוכה ביותר ב־OECD.** בהשוואה בין המדינות היו שיעורי השתתפות נמוכים משיעור ההשתתפות בישראל."
+          "body": ". שיעור ההשתתפות הנמוך ביותר בין מדינות הארגון לשיתוף פעולה ולפיתוח כלכלי (OECD).** השתתפותם של בני 65 ומעלה בכוח העבודה הייתה גבוהה בישראל מזו שבצרפת, בגרמניה ובבריטניה."
         }
       ],
       [
@@ -177844,7 +177844,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**כ־12% גרו במשק בית של זוג עם ילדים וכ־5% במשק של הורה יחיד עם ילדים.** לוח 1.34 מתייחס לבני 65 ומעלה בישראל בשנת 2022.\n\n**א. 0.5% ו־0.5%.** שני השיעורים נמוכים בסדר גודל מן הנתונים.\n**ב. 2% ו־1%.** שני האומדנים נמוכים מהערכים הנמדדים.\n**ג. 12% ו־5%.** אלה השיעורים לאחר עיגול 11.6% ו־4.9%, בהתאמה.\n**ד. 24% ו־12%.** השיעורים גבוהים מן הנתונים לשתי קטגוריות המגורים.\n\nאסמכתא · מכון ברוקדייל, בני 65+ בישראל, שנתון 2024, עמ׳ 118, לוח 1.34.",
+    "explanation": "הנתונים מתארים את סוג משק הבית של בני 65 ומעלה החיים בקהילה. ״ילדים״ כוללים גם בנים ובנות בגירים, ולכן אי אפשר להסיק מן הנתון לבדו כמה מהילדים היו בני פחות מ־60.\n\n**כ־12% גרו במשק בית של זוג עם ילדים וכ־5% במשק בית של הורה יחיד עם ילדים.**\n\n**א. 0.5% ו־0.5%.** אלה אומדנים נמוכים במידה ניכרת משיעורי שתי הקבוצות.\n**ב. 2% ו־1%.** שני השיעורים נמוכים מהשיעורים שנמדדו בקרב בני 65 ומעלה במשקי בית בקהילה.\n**ג. 12% ו־5%.** בשנת 2018 חיו 11.5% במשק בית של זוג עם ילדים ו־4.9% במשק בית של הורה יחיד עם ילדים.\n**ד. 24% ו־12%.** שני השיעורים גבוהים מהשיעורים בשתי קטגוריות המגורים.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2020, עמ׳ 98, לוח 1.35.",
     "ref": "בני 65+ בישראל",
     "images": [],
     "topic": 1,
@@ -177864,34 +177864,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". 0.5% ו־0.5%.** שני השיעורים נמוכים בסדר גודל מן הנתונים."
+          "body": ". 0.5% ו־0.5%.** אלה אומדנים נמוכים במידה ניכרת משיעורי שתי הקבוצות."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". 2% ו־1%.** שני האומדנים נמוכים מהערכים הנמדדים."
+          "body": ". 2% ו־1%.** שני השיעורים נמוכים מהשיעורים שנמדדו בקרב בני 65 ומעלה במשקי בית בקהילה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". 12% ו־5%.** אלה השיעורים לאחר עיגול 11.6% ו־4.9%, בהתאמה."
+          "body": ". 12% ו־5%.** בשנת 2018 חיו 11.5% במשק בית של זוג עם ילדים ו־4.9% במשק בית של הורה יחיד עם ילדים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". 24% ו־12%.** השיעורים גבוהים מן הנתונים לשתי קטגוריות המגורים."
+          "body": ". 24% ו־12%.** שני השיעורים גבוהים מהשיעורים בשתי קטגוריות המגורים."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**כ־12% גרו במשק בית של זוג עם ילדים וכ־5% במשק של הורה יחיד עם ילדים.** לוח 1.34 מתייחס לבני 65 ומעלה בישראל בשנת 2022.\n"
+        "text": "הנתונים מתארים את סוג משק הבית של בני 65 ומעלה החיים בקהילה. ״ילדים״ כוללים גם בנים ובנות בגירים, ולכן אי אפשר להסיק מן הנתון לבדו כמה מהילדים היו בני פחות מ־60.\n\n**כ־12% גרו במשק בית של זוג עם ילדים וכ־5% במשק בית של הורה יחיד עם ילדים.**\n"
       },
       {
         "options": [
@@ -177914,7 +177914,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · מכון ברוקדייל, בני 65+ בישראל, שנתון 2024, עמ׳ 118, לוח 1.34."
+        "text": "\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2020, עמ׳ 98, לוח 1.35."
       }
     ]
   },
@@ -189767,7 +189767,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "גמלת סיעוד היא שירות המתקבל לפי תנאי זכאות, ולא מדידה של כל אדם שזקוק לעזרה. **בנתוני לקט 2020 יותר ממחצית בני 85 ומעלה קיבלו גמלת סיעוד**: 67% מהנשים ו־52% מהגברים, כך שגם השיעור בשתי הקבוצות יחד גבוה ממחצית.\n\n**א. יותר ממחצית מקבלים גמלת סיעוד.** שני השיעורים עולים על 50%. לחישוב אחוז מדויק משותף נדרש גם מספר הנשים והגברים.\n**ב. חמישית שוהים במוסד.** שיעור השהייה במוסד בקרב בני 85 ומעלה היה 8.3%, נמוך מ־20%.\n**ג. חמישית מתקשים בהליכה או במדרגות.** 20% מתייחס לבני 65–74. הנתון לבני 75 ומעלה היה 42%, בלי אומדן נפרד לקבוצת 85 ומעלה.\n**ד. יותר גברים מנשים מקבלים עזרה.** שיעור מקבלי הגמלה היה גבוה יותר בנשים. הנתונים עוסקים בקבלת הגמלה ולא בכל צורך בעזרה.\n\nאסמכתא · שנור וכהן, בני 65+ בישראל, לקט נתונים אינפוגרפי 2020, מכון מאיירס־ג׳וינט־ברוקדייל, עמ׳ 5, 9–10.",
+    "explanation": "גמלת סיעוד ניתנת לפי תנאי זכאות. שיעור המקבלים אותה מודד שימוש בשירות, ולא את כל הצורך בעזרה.\n\n**יותר ממחצית מבני 85 ומעלה קיבלו גמלת סיעוד.** בתקופה המתוארת קיבלו אותה 67% מהנשים ו־52% מהגברים בגיל זה, ולכן גם השיעור המשותף היה גבוה ממחצית.\n\n**א. יותר ממחצית מקבלים גמלת סיעוד.** שני השיעורים עולים על 50%. לחישוב אחוז מדויק משותף נדרש גם מספר הנשים והגברים.\n**ב. חמישית שוהים במוסד.** שיעור השהייה במוסד בקרב בני 85 ומעלה היה 8.3%, נמוך מ־20%.\n**ג. חמישית מתקשים בהליכה או במדרגות.** 20% מתייחס לבני 65–74. הנתון לבני 75 ומעלה היה 42%, בלי אומדן נפרד לקבוצת 85 ומעלה.\n**ד. יותר גברים מנשים מקבלים עזרה.** שיעור מקבלי הגמלה היה גבוה יותר בנשים. הנתונים עוסקים בקבלת הגמלה ולא בכל צורך בעזרה.\n\nאסמכתא · שנור וכהן, בני 65+ בישראל, לקט נתונים אינפוגרפי 2020, מכון מאיירס־ג׳וינט־ברוקדייל, עמ׳ 5, 9–10.",
     "ref": "בני 65+ בישראל — לקט נתונים אינפוגרפי 2020",
     "images": [],
     "topic": 1,
@@ -189814,7 +189814,7 @@
     ],
     "explanationParts": [
       {
-        "text": "גמלת סיעוד היא שירות המתקבל לפי תנאי זכאות, ולא מדידה של כל אדם שזקוק לעזרה. **בנתוני לקט 2020 יותר ממחצית בני 85 ומעלה קיבלו גמלת סיעוד**: 67% מהנשים ו־52% מהגברים, כך שגם השיעור בשתי הקבוצות יחד גבוה ממחצית.\n"
+        "text": "גמלת סיעוד ניתנת לפי תנאי זכאות. שיעור המקבלים אותה מודד שימוש בשירות, ולא את כל הצורך בעזרה.\n\n**יותר ממחצית מבני 85 ומעלה קיבלו גמלת סיעוד.** בתקופה המתוארת קיבלו אותה 67% מהנשים ו־52% מהגברים בגיל זה, ולכן גם השיעור המשותף היה גבוה ממחצית.\n"
       },
       {
         "options": [
@@ -201298,7 +201298,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "תוחלת חיים בלידה היא ממוצע המחושב מנתוני התמותה באוכלוסייה בתקופה מסוימת. בישראל היא עלתה בעשורים האחרונים בשני המינים, ונשים חיות בממוצע יותר שנים מגברים.\n\n**בנתוני 2022 הייתה תוחלת החיים בלידה 84.8 שנים בנשים ו־80.7 בגברים, פער של 4.1 שנים, כלומר כארבע שנים.**\n\n**א. יציבות בגברים במשך ארבעה עשורים.** תוחלת החיים בגברים עלתה מ־70 שנים ב־1975 ל־81 שנים.\n**ב. פער של כארבע שנים.** ההשוואה מתייחסת לתוחלת חיים בלידה. בגיל 65 הפער קטן יותר: עוד 22.0 שנים לנשים לעומת 19.4 לגברים.\n**ג. מקום שני בעולם אחרי יפן.** בדירוג העולמי לשנת 2023 ישראל במקום ה־29 (כ־82 שנים); מונקו במקום הראשון ויפן במקום הרביעי.\n**ד. עלייה של עשר שנים מאז 1995.** בנשים עלתה תוחלת החיים מ־80 שנים ב־1995 לכ־86 ב־2023, עלייה של כשש שנים בלבד.\n\nאסמכתא · מכון ברוקדייל, בני 65+ בישראל, שנתון 2024, עמ׳ 35, 131–132 ולוח 2.1; שנתון 2025, אינפוגרפיקה עמ׳ 35.",
+    "explanation": "תוחלת חיים בלידה היא ממוצע המחושב מנתוני התמותה באוכלוסייה בתקופה מסוימת. בישראל היא עלתה בעשורים האחרונים בשני המינים, ונשים חיות בממוצע יותר שנים מגברים.\n\n**בנתוני 2022 הייתה תוחלת החיים בלידה 84.8 שנים בנשים ו־80.7 בגברים, פער של 4.1 שנים, כלומר כארבע שנים.**\n\n**א. יציבות בגברים במשך ארבעה עשורים.** תוחלת החיים בגברים עלתה מכ־70 שנים ב־1975 לכ־81 שנים ב־2022.\n**ב. פער של כארבע שנים.** ההשוואה מתייחסת לתוחלת חיים בלידה. בגיל 65 הפער קטן יותר: עוד 22.0 שנים לנשים לעומת 19.4 לגברים.\n**ג. מקום שני בעולם אחרי יפן.** בדירוג העולמי לשנת 2023 ישראל במקום ה־29 (כ־82 שנים); מונקו במקום הראשון ויפן במקום הרביעי.\n**ד. עלייה של עשר שנים מאז 1995.** בנשים עלתה תוחלת החיים מ־80 שנים ב־1995 לכ־86 ב־2023, עלייה של כשש שנים בלבד.\n\nאסמכתא · מכון ברוקדייל, בני 65+ בישראל, שנתון 2024, עמ׳ 35, 131–132 ולוח 2.1; שנתון 2025, אינפוגרפיקה עמ׳ 35.",
     "ref": "לקט נתונים אינפוגרפי",
     "images": [],
     "topic": 1,
@@ -201318,7 +201318,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". יציבות בגברים במשך ארבעה עשורים.** תוחלת החיים בגברים עלתה מ־70 שנים ב־1975 ל־81 שנים."
+          "body": ". יציבות בגברים במשך ארבעה עשורים.** תוחלת החיים בגברים עלתה מכ־70 שנים ב־1975 לכ־81 שנים ב־2022."
         }
       ],
       [
@@ -290880,7 +290880,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Diarrhea causes gastrointestinal bicarbonate loss and compensatory hyperchloremia. **The chemistry supports diarrhea-associated normal-gap metabolic acidosis**: sodium 142 minus chloride 115 and bicarbonate 19 gives a gap of 8 mmol/L. The reported gas values do not exactly reconcile if simultaneous, so verify samples and timing.\n\n**A. Metformin-related high-gap acidosis.** Lactic acidosis from metformin would usually raise the gap and is not indicated by this chemistry alone.\n**B. Diarrhea and normal-gap acidosis.** Repeated diarrhea fits the mechanism. At PCO₂ 34, pH 7.30 implies bicarbonate near 16 mmol/L. Bicarbonate 19 with that PCO₂ instead predicts pH about 7.37.\n**C. Ketoacidosis classified as normal-gap.** Accumulation of ketoacids ordinarily increases the gap.\n**D. Type 4 RTA classified as high-gap.** Type 4 RTA ordinarily produces hyperkalemic normal-gap acidosis. Her potassium is 4.5 and the diarrhea gives a clearer cause.\n\nReference · Harrison 22e, pp. 367–369, 372.",
+    "explanation": "Diarrhea causes gastrointestinal bicarbonate loss and compensatory hyperchloremia. **The chemistry supports diarrhea-associated normal-gap metabolic acidosis**: sodium 142 minus chloride 115 and bicarbonate 19 gives a gap of 8 mmol/L. The reported gas values do not exactly reconcile if simultaneous, so verify samples and timing.\n\n**A. Metformin-related high-gap acidosis.** Lactic acidosis from metformin would usually raise the gap and is not indicated by this chemistry alone.\n**B. Diarrhea and normal-gap acidosis.** Repeated diarrhea fits the mechanism. At an arterial carbon dioxide pressure of 34 mm Hg, pH 7.30 implies bicarbonate near 16 mmol/L. Bicarbonate 19 with that PCO₂ instead predicts pH about 7.37.\n**C. Ketoacidosis classified as normal-gap.** Accumulation of ketoacids ordinarily increases the gap.\n**D. Type 4 renal tubular acidosis (RTA) classified as high-gap.** Type 4 RTA ordinarily produces hyperkalemic normal-gap acidosis. Her potassium is 4.5 and the diarrhea gives a clearer cause.\n\nReference · Harrison 22e, pp. 367–369, 372.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "labTable": {
       "header": [
@@ -290939,7 +290939,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diarrhea and normal-gap acidosis.** Repeated diarrhea fits the mechanism. At PCO₂ 34, pH 7.30 implies bicarbonate near 16 mmol/L. Bicarbonate 19 with that PCO₂ instead predicts pH about 7.37."
+          "body": ". Diarrhea and normal-gap acidosis.** Repeated diarrhea fits the mechanism. At an arterial carbon dioxide pressure of 34 mm Hg, pH 7.30 implies bicarbonate near 16 mmol/L. Bicarbonate 19 with that PCO₂ instead predicts pH about 7.37."
         }
       ],
       [
@@ -290953,7 +290953,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Type 4 RTA classified as high-gap.** Type 4 RTA ordinarily produces hyperkalemic normal-gap acidosis. Her potassium is 4.5 and the diarrhea gives a clearer cause."
+          "body": ". Type 4 renal tubular acidosis (RTA) classified as high-gap.** Type 4 RTA ordinarily produces hyperkalemic normal-gap acidosis. Her potassium is 4.5 and the diarrhea gives a clearer cause."
         }
       ]
     ],
@@ -291016,7 +291016,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Malignancy is one cause of prolonged otherwise unexplained fever. **Among these nonmetastatic solid tumors, hepatocellular carcinoma is the characteristic association.** The highest recorded temperature of 38.0°C is below the classic FUO threshold of at least 38.3°C on repeated occasions, despite a month of symptoms.\n\n**A. Hepatocellular carcinoma.** A primary liver tumor can cause prolonged fever without documented metastases. The diagnosis still requires imaging and clinical assessment.\n**B. Esophageal carcinoma.** Dysphagia and weight loss are more typical initial features than prolonged fever alone.\n**C. Prostate carcinoma.** Localized prostate cancer is not a leading cause of this fever presentation.\n**D. Parotid mucoepidermoid carcinoma.** A local salivary-gland mass is more characteristic than unexplained systemic fever. The negative tests given do not by themselves prove a neoplastic cause.\n\nReference · Harrison 22e, p. 151, fever of unknown origin.",
+    "explanation": "Malignancy is one cause of prolonged otherwise unexplained fever. **Hepatocellular carcinoma can present with prolonged fever even without distant metastases.** The highest recorded temperature of 38.0°C is below the classic fever of unknown origin threshold of at least 38.3°C on repeated occasions, despite a month of symptoms.\n\n**A. Hepatocellular carcinoma.** A primary liver tumor can cause prolonged fever without documented metastases. The diagnosis still requires imaging and clinical assessment.\n**B. Esophageal carcinoma.** Dysphagia and weight loss are more typical initial features than prolonged fever alone.\n**C. Prostate carcinoma.** Localized prostate cancer is not a leading cause of this fever presentation.\n**D. Parotid mucoepidermoid carcinoma.** A local salivary-gland mass is more characteristic than unexplained systemic fever. The negative tests given do not by themselves prove a neoplastic cause.\n\nReference · Harrison 22e, p. 151, fever of unknown origin.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -291050,7 +291050,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Malignancy is one cause of prolonged otherwise unexplained fever. **Among these nonmetastatic solid tumors, hepatocellular carcinoma is the characteristic association.** The highest recorded temperature of 38.0°C is below the classic FUO threshold of at least 38.3°C on repeated occasions, despite a month of symptoms.\n"
+        "text": "Malignancy is one cause of prolonged otherwise unexplained fever. **Hepatocellular carcinoma can present with prolonged fever even without distant metastases.** The highest recorded temperature of 38.0°C is below the classic fever of unknown origin threshold of at least 38.3°C on repeated occasions, despite a month of symptoms.\n"
       },
       {
         "options": [
@@ -291108,14 +291108,14 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "When calcium is elevated, normal feedback should suppress PTH. **PTH of 4 pg/mL supports PTH-independent hypercalcemia and warrants evaluation for malignancy and other causes.** Confirm calcium status, including ionized calcium when albumin-based estimates are uncertain.\n\n**A. Upper-normal albumin excludes hypercalcemia.** The option prints 50 g/dL; an upper-normal value would be about 50 g/L, or 5 g/dL. Conventional correction of calcium 12.3 for albumin 5 gives about 11.5 mg/dL, still elevated.\n**B. PTH of 60 excludes hyperparathyroidism.** It is inappropriately unsuppressed during hypercalcemia and can support a PTH-dependent disorder.\n**C. Calcium and phosphate both rise.** Excess PTH increases renal phosphate excretion, so phosphate generally falls when kidney function allows.\n**D. PTH of 4 suggests malignancy.** Malignancy is important, but suppressed PTH also occurs with vitamin D-mediated disease, drugs and other PTH-independent causes.\n\nReference · Harrison 22e, p. 364.",
+    "explanation": "When calcium is elevated, normal feedback should suppress parathyroid hormone (PTH). **PTH of 4 pg/mL supports PTH-independent hypercalcemia and warrants evaluation for malignancy and other causes.** Confirm calcium status, including ionized calcium when albumin-based estimates are uncertain.\n\n**A. Upper-normal albumin excludes hypercalcemia.** An upper-normal albumin concentration is about 50 g/L, or 5 g/dL. A value of 50 g/dL would be a unit error. Conventional correction of calcium 12.3 for albumin 5 gives about 11.5 mg/dL, still elevated.\n**B. PTH of 60 excludes hyperparathyroidism.** It is inappropriately unsuppressed during hypercalcemia and can support a PTH-dependent disorder.\n**C. Calcium and phosphate both rise.** Excess PTH increases renal phosphate excretion, so phosphate generally falls when kidney function allows.\n**D. PTH of 4 suggests malignancy.** Malignancy is important, but suppressed PTH also occurs with vitamin D-mediated disease, drugs and other PTH-independent causes.\n\nReference · Harrison 22e, p. 364.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Upper-normal albumin excludes hypercalcemia.** The option prints 50 g/dL; an upper-normal value would be about 50 g/L, or 5 g/dL. Conventional correction of calcium 12.3 for albumin 5 gives about 11.5 mg/dL, still elevated."
+          "body": ". Upper-normal albumin excludes hypercalcemia.** An upper-normal albumin concentration is about 50 g/L, or 5 g/dL. A value of 50 g/dL would be a unit error. Conventional correction of calcium 12.3 for albumin 5 gives about 11.5 mg/dL, still elevated."
         }
       ],
       [
@@ -291142,7 +291142,7 @@
     ],
     "explanationParts": [
       {
-        "text": "When calcium is elevated, normal feedback should suppress PTH. **PTH of 4 pg/mL supports PTH-independent hypercalcemia and warrants evaluation for malignancy and other causes.** Confirm calcium status, including ionized calcium when albumin-based estimates are uncertain.\n"
+        "text": "When calcium is elevated, normal feedback should suppress parathyroid hormone (PTH). **PTH of 4 pg/mL supports PTH-independent hypercalcemia and warrants evaluation for malignancy and other causes.** Confirm calcium status, including ionized calcium when albumin-based estimates are uncertain.\n"
       },
       {
         "options": [
@@ -291202,7 +291202,7 @@
     "images": [
       "data/mcq/images/geri_2022jun_basic_q104.webp"
     ],
-    "explanation": "An inferior MI can extend into the right ventricle. Raised jugular venous pressure with clear lungs suggests elevated right-sided pressure without left-sided pulmonary congestion. **Right-sided ECG leads can demonstrate right ventricular infarction**.\n\n**A. Hypocalcemia.** Low calcium produces different ECG changes, especially QT prolongation, and does not explain this examination pattern.\n**B. Pulmonary embolism on CTA.** A pulmonary embolus can strain the right heart but is less directly supported by an inferior infarction tracing.\n**C. Right ventricular infarction.** Right-sided ST elevation strengthens the localization and matters because the affected ventricle may depend on preload.\n**D. Coronary spasm at angiography.** Coronary spasm is one possible ischemic mechanism, but the clinical findings localize injury rather than prove spasm.\n\nReference · Harrison 22e, p. 2118.",
+    "explanation": "An inferior myocardial infarction can extend into the right ventricle. Raised jugular venous pressure with clear lungs suggests elevated right-sided pressure without left-sided pulmonary congestion. **Right-sided electrocardiographic leads can demonstrate right ventricular infarction**.\n\n**A. Hypocalcemia.** Low calcium produces different ECG changes, especially QT prolongation, and does not explain this examination pattern.\n**B. Pulmonary embolism on computed tomography angiography.** A pulmonary embolus can strain the right heart but is less directly supported by an inferior infarction tracing.\n**C. Right ventricular infarction.** Right-sided ST elevation strengthens the localization and matters because the affected ventricle may depend on preload.\n**D. Coronary spasm at angiography.** Coronary spasm is one possible ischemic mechanism, but the clinical findings localize injury rather than prove spasm.\n\nReference · Harrison 22e, p. 2118.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -291216,7 +291216,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pulmonary embolism on CTA.** A pulmonary embolus can strain the right heart but is less directly supported by an inferior infarction tracing."
+          "body": ". Pulmonary embolism on computed tomography angiography.** A pulmonary embolus can strain the right heart but is less directly supported by an inferior infarction tracing."
         }
       ],
       [
@@ -291236,7 +291236,7 @@
     ],
     "explanationParts": [
       {
-        "text": "An inferior MI can extend into the right ventricle. Raised jugular venous pressure with clear lungs suggests elevated right-sided pressure without left-sided pulmonary congestion. **Right-sided ECG leads can demonstrate right ventricular infarction**.\n"
+        "text": "An inferior myocardial infarction can extend into the right ventricle. Raised jugular venous pressure with clear lungs suggests elevated right-sided pressure without left-sided pulmonary congestion. **Right-sided electrocardiographic leads can demonstrate right ventricular infarction**.\n"
       },
       {
         "options": [
@@ -291385,21 +291385,21 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "A draining sinus communicating with hardware or bone strongly supports implant-related infection. **Bone scintigraphy can be sensitive to abnormal turnover, but it is nonspecific.** Intertrochanteric fracture fixation can leave screws or a nail rather than a prosthetic joint. Establish which operation she had and obtain reliable deep specimens.\n\n**A. ESR specific but insensitive.** ESR and CRP are nonspecific inflammatory markers. Neither confirms nor excludes deep infection by itself.\n**B. Bone scan more sensitive than CT.** CT may be limited by metal artifact and can show collections or anatomy. A positive bone scan can reflect remodeling as well as infection. Neither determines the organism.\n**C. One synovial threshold in every joint.** Cutoffs depend on joint, timing and context, and are usually expressed as cells per µL, not per mL. They may not apply to fracture-fixation hardware.\n**D. S. aureus is most common in late infections.** It is prominent in acute hematogenous infections. Indolent implant infections often involve coagulase-negative staphylococci. MRSA on a drainage swab does not prove the deep pathogen.\n\nReference · Harrison 22e, pp. 1060, 1066. Fracture-Related Infection Consensus Group, Diagnosing Fracture-Related Infection: Current Concepts and Recommendations, 2020.",
+    "explanation": "A draining sinus communicating with hardware or bone strongly supports implant-related infection. **Bone scintigraphy can be sensitive to abnormal turnover, but it is nonspecific.** Intertrochanteric fracture fixation can leave screws or a nail rather than a prosthetic joint. Establish which operation she had and obtain reliable deep specimens.\n\n**A. Specificity of the erythrocyte sedimentation rate.** The erythrocyte sedimentation rate and C-reactive protein are nonspecific inflammatory markers. Neither confirms nor excludes deep infection by itself.\n**B. Bone scan versus computed tomography (CT).** Three-phase bone scintigraphy is generally more sensitive than CT for fracture-related infection, but healing bone also takes up tracer. Its specificity is too poor to confirm infection after fixation. CT can help define hardware position, sequestra and collections.\n**C. One synovial threshold in every joint.** Cutoffs depend on joint, timing and context, and are usually expressed as cells per µL, not per mL. They may not apply to fracture-fixation hardware.\n**D. S. aureus is most common in late infections.** It is prominent in acute hematogenous infections. Indolent implant infections often involve coagulase-negative staphylococci. Methicillin-resistant Staphylococcus aureus on a drainage swab does not prove the deep pathogen.\n\nReference · Harrison 22e, pp. 1060, 1066. Fracture-Related Infection Consensus Group, Diagnosing Fracture-Related Infection: Current Concepts and Recommendations, 2020.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ESR specific but insensitive.** ESR and CRP are nonspecific inflammatory markers. Neither confirms nor excludes deep infection by itself."
+          "body": ". Specificity of the erythrocyte sedimentation rate.** The erythrocyte sedimentation rate and C-reactive protein are nonspecific inflammatory markers. Neither confirms nor excludes deep infection by itself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bone scan more sensitive than CT.** CT may be limited by metal artifact and can show collections or anatomy. A positive bone scan can reflect remodeling as well as infection. Neither determines the organism."
+          "body": ". Bone scan versus computed tomography (CT).** Three-phase bone scintigraphy is generally more sensitive than CT for fracture-related infection, but healing bone also takes up tracer. Its specificity is too poor to confirm infection after fixation. CT can help define hardware position, sequestra and collections."
         }
       ],
       [
@@ -291413,7 +291413,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". S. aureus is most common in late infections.** It is prominent in acute hematogenous infections. Indolent implant infections often involve coagulase-negative staphylococci. MRSA on a drainage swab does not prove the deep pathogen."
+          "body": ". S. aureus is most common in late infections.** It is prominent in acute hematogenous infections. Indolent implant infections often involve coagulase-negative staphylococci. Methicillin-resistant Staphylococcus aureus on a drainage swab does not prove the deep pathogen."
         }
       ]
     ],
@@ -291713,14 +291713,14 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Aminoglycoside nephrotoxicity usually causes tubular injury after several days and can preserve urine output. **Granular casts in the urine sediment** support this mechanism after a week of amikacin.\n\n**A. BUN-to-creatinine ratio above 20.** This can suggest reduced effective perfusion and is not specific for tubular toxicity.\n**B. Oliguria.** Aminoglycoside injury is frequently nonoliguric, so preserved urine output does not exclude it.\n**C. Granular casts.** These reflect tubular injury and fit both the exposure and timing.\n**D. Hypermagnesemia.** Aminoglycosides can cause tubular magnesium wasting, tending toward hypomagnesemia.\n\nReference · Harrison 22e, pp. 2377, 2380.",
+    "explanation": "Aminoglycoside nephrotoxicity usually causes tubular injury after several days and can preserve urine output. **Granular casts in the urine sediment** support this mechanism after a week of amikacin.\n\n**A. Blood urea nitrogen to creatinine ratio above 20.** This can suggest reduced effective perfusion and is not specific for tubular toxicity.\n**B. Oliguria.** Aminoglycoside injury is frequently nonoliguric, so preserved urine output does not exclude it.\n**C. Granular casts.** These reflect tubular injury and fit both the exposure and timing.\n**D. Hypermagnesemia.** Aminoglycosides can cause tubular magnesium wasting, tending toward hypomagnesemia.\n\nReference · Harrison 22e, pp. 2377, 2380.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". BUN-to-creatinine ratio above 20.** This can suggest reduced effective perfusion and is not specific for tubular toxicity."
+          "body": ". Blood urea nitrogen to creatinine ratio above 20.** This can suggest reduced effective perfusion and is not specific for tubular toxicity."
         }
       ],
       [
@@ -291915,7 +291915,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "COPD exacerbation can cause wheeze, worsening cough and hypoxemia without fever or a radiographic infiltrate. **Empiric antibiotics are reasonable in this clinically significant exacerbation despite absence of fever or a clear infiltrate.** Assess sputum change, previous isolates, need for ventilation and competing diagnoses. Her CRP of 65 mg/L also exceeds the threshold used in a randomized inpatient treatment strategy.\n\n**A. Bronchodilators alone because saturation is 88%.** Treat the exacerbation, titrate oxygen for the patient's hypercapnia risk, check blood gases as indicated and reassess oxygenation and work of breathing.\n**B. Steroids only with CO₂ retention.** Systemic corticosteroids can be appropriate for a significant exacerbation in the absence of hypercapnia.\n**C. Perform formal spirometry now.** Prioritize stabilization. Spirometry is usually more informative after recovery.\n**D. Antibiotics despite no fever or infiltrate.** Purulent sputum or ventilatory support would strengthen the indication. One hospitalized-patient strategy used CRP of at least 50 mg/L to guide antibiotics and had similar 30-day treatment failure to symptom-based treatment. Reassess the need as the clinical picture evolves.\n\nReference · Harrison 22e, p. 2259. GOLD, management of COPD exacerbations. Prins et al., CRP-guided Antibiotic Treatment in Acute Exacerbations of COPD in Hospital Admissions, Eur Respir J 2019, PMID 30880285.",
+    "explanation": "An exacerbation of chronic obstructive pulmonary disease (COPD) can cause wheeze, worsening cough and hypoxemia without fever or a radiographic infiltrate. **Empiric antibiotics are reasonable in this clinically significant exacerbation despite absence of fever or a clear infiltrate.** Assess sputum change, previous isolates, need for ventilation and competing diagnoses. Her C-reactive protein (CRP) of 65 mg/L also exceeds the threshold used in a randomized inpatient treatment strategy.\n\n**A. Bronchodilators alone because saturation is 88%.** Treat the exacerbation, titrate oxygen for the patient's hypercapnia risk, check blood gases as indicated and reassess oxygenation and work of breathing.\n**B. Steroids only with CO₂ retention.** Systemic corticosteroids can be appropriate for a significant exacerbation in the absence of hypercapnia.\n**C. Perform formal spirometry now.** Prioritize stabilization. Spirometry is usually more informative after recovery.\n**D. Antibiotics despite no fever or infiltrate.** Purulent sputum or ventilatory support would strengthen the indication. One hospitalized-patient strategy used CRP of at least 50 mg/L to guide antibiotics and had similar 30-day treatment failure to symptom-based treatment. Reassess the need as the clinical picture evolves.\n\nReference · Harrison 22e, p. 2259. GOLD, management of COPD exacerbations. Prins et al., CRP-guided Antibiotic Treatment in Acute Exacerbations of COPD in Hospital Admissions, Eur Respir J 2019, PMID 30880285.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -291949,7 +291949,7 @@
     ],
     "explanationParts": [
       {
-        "text": "COPD exacerbation can cause wheeze, worsening cough and hypoxemia without fever or a radiographic infiltrate. **Empiric antibiotics are reasonable in this clinically significant exacerbation despite absence of fever or a clear infiltrate.** Assess sputum change, previous isolates, need for ventilation and competing diagnoses. Her CRP of 65 mg/L also exceeds the threshold used in a randomized inpatient treatment strategy.\n"
+        "text": "An exacerbation of chronic obstructive pulmonary disease (COPD) can cause wheeze, worsening cough and hypoxemia without fever or a radiographic infiltrate. **Empiric antibiotics are reasonable in this clinically significant exacerbation despite absence of fever or a clear infiltrate.** Assess sputum change, previous isolates, need for ventilation and competing diagnoses. Her C-reactive protein (CRP) of 65 mg/L also exceeds the threshold used in a randomized inpatient treatment strategy.\n"
       },
       {
         "options": [
@@ -292096,7 +292096,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Iron deficiency means depleted stores, whereas inflammatory anemia often traps iron in storage sites. **Ferritin** best distinguishes the two among these tests, with the important caveat that inflammation can raise ferritin even when deficiency coexists.\n\n**A. Red-cell morphology.** Red-cell size and shape may overlap, especially once inflammatory anemia becomes microcytic.\n**B. Serum iron.** Serum iron can be low in both because little circulating iron is available.\n**C. Ferritin.** A low ferritin supports depleted stores. Normal or high ferritin is less decisive during active inflammation.\n**D. RDW.** RDW may rise in iron deficiency but is not specific enough to settle this distinction.\n\nReference · Harrison 22e, pp. 765–767.",
+    "explanation": "Iron deficiency means depleted stores, whereas inflammatory anemia often traps iron in storage sites. **Ferritin** can help distinguish the two, with the important caveat that inflammation can raise ferritin even when deficiency coexists.\n\n**A. Red-cell morphology.** Red-cell size and shape may overlap, especially once inflammatory anemia becomes microcytic.\n**B. Serum iron.** Serum iron can be low in both because little circulating iron is available.\n**C. Ferritin.** A low ferritin supports depleted stores. Normal or high ferritin is less decisive during active inflammation.\n**D. RDW.** Red cell distribution width may rise in iron deficiency but is not specific enough to settle this distinction.\n\nReference · Harrison 22e, pp. 765–767.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -292124,13 +292124,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". RDW.** RDW may rise in iron deficiency but is not specific enough to settle this distinction."
+          "body": ". RDW.** Red cell distribution width may rise in iron deficiency but is not specific enough to settle this distinction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Iron deficiency means depleted stores, whereas inflammatory anemia often traps iron in storage sites. **Ferritin** best distinguishes the two among these tests, with the important caveat that inflammation can raise ferritin even when deficiency coexists.\n"
+        "text": "Iron deficiency means depleted stores, whereas inflammatory anemia often traps iron in storage sites. **Ferritin** can help distinguish the two, with the important caveat that inflammation can raise ferritin even when deficiency coexists.\n"
       },
       {
         "options": [
@@ -292187,7 +292187,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Fever, diarrhea, right-lower-quadrant pain, guarding and CT evidence of cecal wall thickening with pneumatosis after 5-FU strongly suggest **typhlitis, or neutropenic enterocolitis**. WBC 2,500/µL confirms leukopenia, not the neutrophil count. Obtain an urgent differential for the ANC and assess for sepsis, ischemia or perforation.\n\n**A. Appendicitis.** It can cause focal right-sided pain, but extensive cecal thickening and intramural gas favor enterocolitis.\n**B. Diverticulitis.** Diagnosis would require a compatible diverticular focus. Chemotherapy with cecum-centered inflammation favors typhlitis.\n**C. Typhlitis.** The location, pneumatosis and systemic presentation are the deciding clues. Begin urgent hospital management, with surgical assessment for peritoneal signs or complications.\n**D. C. difficile infection.** It can cause febrile diarrhea and should be tested for when appropriate, but the CT distribution and peritoneal findings more specifically raise concern for typhlitis.\n\nReference · Harrison 22e, p. 597.",
+    "explanation": "Fever, diarrhea, right-lower-quadrant pain, guarding and computed tomography (CT) evidence of cecal wall thickening with pneumatosis after fluorouracil strongly suggest **typhlitis, or neutropenic enterocolitis**. A white blood cell count of 2,500 per microliter establishes leukopenia. Obtain an urgent differential to determine the absolute neutrophil count and assess for sepsis, ischemia or perforation.\n\n**A. Appendicitis.** It can cause focal right-sided pain, but extensive cecal thickening and intramural gas favor enterocolitis.\n**B. Diverticulitis.** Diagnosis would require a compatible diverticular focus. Chemotherapy with cecum-centered inflammation favors typhlitis.\n**C. Typhlitis.** The location, pneumatosis and systemic presentation are the deciding clues. Begin urgent hospital management, with surgical assessment for peritoneal signs or complications.\n**D. C. difficile infection.** It can cause febrile diarrhea and should be tested for when appropriate, but the CT distribution and peritoneal findings more specifically raise concern for typhlitis.\n\nReference · Harrison 22e, p. 597.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -292221,7 +292221,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Fever, diarrhea, right-lower-quadrant pain, guarding and CT evidence of cecal wall thickening with pneumatosis after 5-FU strongly suggest **typhlitis, or neutropenic enterocolitis**. WBC 2,500/µL confirms leukopenia, not the neutrophil count. Obtain an urgent differential for the ANC and assess for sepsis, ischemia or perforation.\n"
+        "text": "Fever, diarrhea, right-lower-quadrant pain, guarding and computed tomography (CT) evidence of cecal wall thickening with pneumatosis after fluorouracil strongly suggest **typhlitis, or neutropenic enterocolitis**. A white blood cell count of 2,500 per microliter establishes leukopenia. Obtain an urgent differential to determine the absolute neutrophil count and assess for sepsis, ischemia or perforation.\n"
       },
       {
         "options": [
@@ -292280,7 +292280,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Rheumatoid arthritis typically affects MCP, PIP and wrist joints and generally spares the DIP joints. **Bony DIP swelling suggests coexisting osteoarthritis and warrants reassessing the cause of those particular findings.**\n\n**A. Coexisting osteoarthritis.** Firm enlargement at the DIPs is consistent with Heberden nodes and can occur in someone with established RA.\n**B. Normal aging.** Osteoarthritic joint change is not diagnosed simply by labeling the finding age-related.\n**C. Common DIP involvement in seropositive RA.** RF positivity does not change the characteristic joint distribution.\n**D. Reassess the diagnosis.** Review whether the DIP findings belong to RA or another process. Coexisting OA does not automatically invalidate the earlier RA diagnosis.\n\nReference · Harrison 22e, p. 2839.",
+    "explanation": "Rheumatoid arthritis (RA) typically affects the metacarpophalangeal, proximal interphalangeal and wrist joints. It generally spares the distal interphalangeal (DIP) joints. **Bony DIP swelling suggests coexisting osteoarthritis and warrants reassessing the cause of those particular findings.**\n\n**A. Coexisting osteoarthritis.** Firm enlargement at the DIPs is consistent with Heberden nodes and can occur in someone with established RA.\n**B. Normal aging.** Osteoarthritic joint change is not diagnosed simply by labeling the finding age-related.\n**C. Common DIP involvement in seropositive RA.** A positive rheumatoid factor does not change the characteristic joint distribution.\n**D. Reassess the diagnosis.** Review whether the DIP findings belong to RA or another process. Coexisting osteoarthritis does not automatically invalidate the earlier RA diagnosis.\n\nReference · Harrison 22e, p. 2839.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -292301,20 +292301,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Common DIP involvement in seropositive RA.** RF positivity does not change the characteristic joint distribution."
+          "body": ". Common DIP involvement in seropositive RA.** A positive rheumatoid factor does not change the characteristic joint distribution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reassess the diagnosis.** Review whether the DIP findings belong to RA or another process. Coexisting OA does not automatically invalidate the earlier RA diagnosis."
+          "body": ". Reassess the diagnosis.** Review whether the DIP findings belong to RA or another process. Coexisting osteoarthritis does not automatically invalidate the earlier RA diagnosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Rheumatoid arthritis typically affects MCP, PIP and wrist joints and generally spares the DIP joints. **Bony DIP swelling suggests coexisting osteoarthritis and warrants reassessing the cause of those particular findings.**\n"
+        "text": "Rheumatoid arthritis (RA) typically affects the metacarpophalangeal, proximal interphalangeal and wrist joints. It generally spares the distal interphalangeal (DIP) joints. **Bony DIP swelling suggests coexisting osteoarthritis and warrants reassessing the cause of those particular findings.**\n"
       },
       {
         "options": [
@@ -292464,7 +292464,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "In symptomatic HFrEF, iron deficiency can worsen exercise capacity independently of congestion. Microcytosis, high transferrin and ferritin of 30 ng/mL support **IV iron replacement** while evaluating the cause of iron loss.\n\n**A. Oral iron.** Oral supplementation has not shown the same functional benefit in iron-deficient heart failure trials.\n**B. Erythropoietin analogue.** Darbepoetin did not improve systolic heart-failure outcomes and increased thromboembolic adverse events.\n**C. Packed cells.** There is no acute bleeding, hemodynamic instability or ischemic emergency described, and transfusion adds volume burden.\n**D. IV iron.** Ferritin below 100 ng/mL meets the commonly used HF trial definition of deficiency. IV replacement can improve symptoms and function.\n\nReference · Harrison 22e, p. 1998.",
+    "explanation": "In symptomatic heart failure with reduced ejection fraction, iron deficiency can worsen exercise capacity independently of congestion. Microcytosis, high transferrin and ferritin of 30 ng/mL support **intravenous iron replacement** while evaluating the cause of iron loss.\n\n**A. Oral iron.** Oral supplementation has not shown the same functional benefit in iron-deficient heart failure trials.\n**B. Erythropoietin analogue.** Darbepoetin did not improve systolic heart-failure outcomes and increased thromboembolic adverse events.\n**C. Packed cells.** There is no acute bleeding, hemodynamic instability or ischemic emergency described, and transfusion adds volume burden.\n**D. Intravenous iron.** Ferritin below 100 ng/mL meets a commonly used heart-failure trial definition of deficiency. Intravenous replacement can improve symptoms and function.\n\nReference · Harrison 22e, p. 1998.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "labTable": {
       "header": [
@@ -292532,13 +292532,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". IV iron.** Ferritin below 100 ng/mL meets the commonly used HF trial definition of deficiency. IV replacement can improve symptoms and function."
+          "body": ". Intravenous iron.** Ferritin below 100 ng/mL meets a commonly used heart-failure trial definition of deficiency. Intravenous replacement can improve symptoms and function."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In symptomatic HFrEF, iron deficiency can worsen exercise capacity independently of congestion. Microcytosis, high transferrin and ferritin of 30 ng/mL support **IV iron replacement** while evaluating the cause of iron loss.\n"
+        "text": "In symptomatic heart failure with reduced ejection fraction, iron deficiency can worsen exercise capacity independently of congestion. Microcytosis, high transferrin and ferritin of 30 ng/mL support **intravenous iron replacement** while evaluating the cause of iron loss.\n"
       },
       {
         "options": [
@@ -292869,7 +292869,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Semaglutide is a GLP-1 receptor agonist. **A cardiovascular outcomes trial found fewer major cardiovascular events and more diabetic retinopathy complications** in the studied high-risk population. Rapid glycemic improvement and pre-existing retinopathy matter when interpreting the signal.\n\n**A. Semaglutide lowers cardiovascular events but increases retinopathy complications.** The benefit and retinal safety signal were observed together. The finding is not a prediction that every treated patient will worsen visually.\n**B. Empagliflozin protects kidneys but increases bladder cancer.** Empagliflozin has cardiorenal benefit, but an established increase in bladder cancer is not the defining adverse effect.\n**C. Semaglutide worsens kidney disease.** Semaglutide has not generally worsened kidney disease and has shown kidney-related benefit in relevant populations.\n**D. DPP-4 inhibitors lower glucose more than metformin.** DPP-4 inhibitors generally have more modest glucose-lowering efficacy than metformin.\n\nReference · Harrison 22e, pp. 3213–3215. SUSTAIN-6, Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes.",
+    "explanation": "Semaglutide is a glucagon-like peptide-1 receptor agonist. **A cardiovascular outcomes trial found fewer major cardiovascular events and more diabetic retinopathy complications** in the studied high-risk population. Rapid glycemic improvement and pre-existing retinopathy matter when interpreting the signal.\n\n**A. Semaglutide lowers cardiovascular events but increases retinopathy complications.** The benefit and retinal safety signal were observed together. The finding is not a prediction that every treated patient will worsen visually.\n**B. Empagliflozin protects kidneys but increases bladder cancer.** Empagliflozin has cardiorenal benefit, but an established increase in bladder cancer is not the defining adverse effect.\n**C. Semaglutide worsens kidney disease.** Semaglutide has not generally worsened kidney disease and has shown kidney-related benefit in relevant populations.\n**D. Dipeptidyl peptidase-4 (DPP-4) inhibitors lower glucose more than metformin.** DPP-4 inhibitors generally have more modest glucose-lowering efficacy than metformin.\n\nReference · Harrison 22e, pp. 3213–3215. SUSTAIN-6, Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -292897,13 +292897,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". DPP-4 inhibitors lower glucose more than metformin.** DPP-4 inhibitors generally have more modest glucose-lowering efficacy than metformin."
+          "body": ". Dipeptidyl peptidase-4 (DPP-4) inhibitors lower glucose more than metformin.** DPP-4 inhibitors generally have more modest glucose-lowering efficacy than metformin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Semaglutide is a GLP-1 receptor agonist. **A cardiovascular outcomes trial found fewer major cardiovascular events and more diabetic retinopathy complications** in the studied high-risk population. Rapid glycemic improvement and pre-existing retinopathy matter when interpreting the signal.\n"
+        "text": "Semaglutide is a glucagon-like peptide-1 receptor agonist. **A cardiovascular outcomes trial found fewer major cardiovascular events and more diabetic retinopathy complications** in the studied high-risk population. Rapid glycemic improvement and pre-existing retinopathy matter when interpreting the signal.\n"
       },
       {
         "options": [
@@ -292960,7 +292960,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "In CKD, phosphate retention, reduced calcitriol and altered calcium balance stimulate parathyroid hormone secretion. Sustained stimulation causes **an increase in parathyroid gland mass**.\n\n**A. Excess urinary phosphate loss.** Reduced filtration predisposes to phosphate retention. Tubular phosphate loss is not the initiating explanation here.\n**B. Increased calcitriol.** Reduced renal activation lowers calcitriol, removing inhibition of PTH.\n**C. Increased parathyroid mass.** Chronic stimulation produces gland hyperplasia as well as increased hormone secretion.\n**D. Calcium released from vessel walls.** Vascular calcification can complicate CKD mineral disease but is not the mechanism producing secondary hyperparathyroidism.\n\nReference · Harrison 22e, pp. 2390–2391.",
+    "explanation": "In chronic kidney disease (CKD), phosphate retention, reduced calcitriol and altered calcium balance stimulate parathyroid hormone (PTH) secretion. Sustained stimulation causes **an increase in parathyroid gland mass**.\n\n**A. Excess urinary phosphate loss.** Reduced filtration predisposes to phosphate retention. Tubular phosphate loss is not the initiating explanation here.\n**B. Increased calcitriol.** Reduced renal activation lowers calcitriol, removing inhibition of PTH.\n**C. Increased parathyroid mass.** Chronic stimulation produces gland hyperplasia as well as increased hormone secretion.\n**D. Calcium released from vessel walls.** Vascular calcification can complicate CKD mineral disease but is not the mechanism producing secondary hyperparathyroidism.\n\nReference · Harrison 22e, pp. 2390–2391.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -292994,7 +292994,7 @@
     ],
     "explanationParts": [
       {
-        "text": "In CKD, phosphate retention, reduced calcitriol and altered calcium balance stimulate parathyroid hormone secretion. Sustained stimulation causes **an increase in parathyroid gland mass**.\n"
+        "text": "In chronic kidney disease (CKD), phosphate retention, reduced calcitriol and altered calcium balance stimulate parathyroid hormone (PTH) secretion. Sustained stimulation causes **an increase in parathyroid gland mass**.\n"
       },
       {
         "options": [
@@ -293051,7 +293051,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Acute variceal bleeding results from high portal pressure. **Somatostatin or its analogue octreotide** reduces splanchnic blood flow and helps control bleeding while endoscopic therapy and supportive measures proceed.\n\n**A. Dexamethasone.** Dexamethasone does not lower portal inflow or stop acute variceal bleeding.\n**B. Somatostatin.** This is a vasoactive treatment used early together with antibiotic prophylaxis and endoscopic hemostasis when indicated.\n**C. IV propranolol.** Nonselective beta blockers help prevent future bleeding but IV propranolol is not the acute hemostatic treatment.\n**D. Pantoprazole.** A PPI treats acid-related bleeding and can be used for other indications, but does not target variceal pressure.\n\nReference · Harrison 22e, p. 2714.",
+    "explanation": "Acute variceal bleeding results from high portal pressure. **Somatostatin or its analogue octreotide** reduces splanchnic blood flow and helps control bleeding while endoscopic therapy and supportive measures proceed.\n\n**A. Dexamethasone.** Dexamethasone does not lower portal inflow or stop acute variceal bleeding.\n**B. Somatostatin.** This is a vasoactive treatment used early together with antibiotic prophylaxis and endoscopic hemostasis when indicated.\n**C. Intravenous propranolol.** Nonselective beta blockers help prevent future bleeding but intravenous propranolol is not the acute hemostatic treatment.\n**D. Pantoprazole.** A proton pump inhibitor treats acid-related bleeding and can be used for other indications, but does not target variceal pressure.\n\nReference · Harrison 22e, p. 2714.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -293072,14 +293072,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". IV propranolol.** Nonselective beta blockers help prevent future bleeding but IV propranolol is not the acute hemostatic treatment."
+          "body": ". Intravenous propranolol.** Nonselective beta blockers help prevent future bleeding but intravenous propranolol is not the acute hemostatic treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pantoprazole.** A PPI treats acid-related bleeding and can be used for other indications, but does not target variceal pressure."
+          "body": ". Pantoprazole.** A proton pump inhibitor treats acid-related bleeding and can be used for other indications, but does not target variceal pressure."
         }
       ]
     ],
@@ -293142,7 +293142,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Conventional non-IgM MGUS has serum monoclonal protein below 30 g/L, equivalent to 3 g/dL, less than 10% clonal marrow plasma cells and no attributable organ injury. **Neuropathy warrants a workup, not automatic clone-directed treatment.** Non-IgM paraproteins are often incidental in an older patient with neuropathy.\n\n**A. Abnormal free light-chain ratio, review every two years.** An abnormal ratio adds progression risk. Choose surveillance interval from the complete risk profile, not an automatic two-year schedule.\n**B. Consider treating the plasma-cell disorder for polyneuropathy.** Exclude common neuropathy causes, AL amyloidosis and POEMS. Treat a defined causal disorder when appropriate. If those are excluded, a CIDP-like non-IgM neuropathy may be managed as CIDP.\n**C. Highest risk is 20% at 20 years.** The model with all three adverse factors gives an unadjusted risk around 60%, lower after accounting for competing mortality.\n**D. Prevalence is 1% after 75.** MGUS becomes more frequent with age and exceeds 1% in this population.\n\nReference · Harrison 22e, pp. 887–890. ASH Education Program, Neurological manifestations of MGUS, 2024.\nKey note: The MGUS cutoff is 30 g/L (3 g/dL). The printed 30 g/dL threshold can include patients with a protein concentration sufficient for smoldering myeloma. Neuropathy warrants evaluating its relationship to the clone before considering clone-directed treatment.",
+    "explanation": "Non-immunoglobulin M monoclonal gammopathy of undetermined significance (MGUS) has serum monoclonal protein below 30 g/L, equivalent to 3 g/dL, less than 10% clonal marrow plasma cells and no attributable organ injury. **Neuropathy warrants a workup, not automatic clone-directed treatment.** Non-IgM paraproteins are often incidental in an older patient with neuropathy.\n\n**A. Abnormal free light-chain ratio, review every two years.** An abnormal ratio adds progression risk. Choose surveillance interval from the complete risk profile, not an automatic two-year schedule.\n**B. Consider treating the plasma-cell disorder for polyneuropathy.** Exclude common neuropathy causes, light-chain amyloidosis and the multisystem plasma-cell disorder POEMS (polyneuropathy, organomegaly, endocrinopathy, monoclonal protein and skin changes). Treat a defined causal disorder when appropriate. If those are excluded, a neuropathy resembling chronic inflammatory demyelinating polyneuropathy may be treated as that neurologic disorder.\n**C. Highest risk is 20% at 20 years.** The model with all three adverse factors gives an unadjusted risk around 60%, lower after accounting for competing mortality.\n**D. Prevalence is 1% after 75.** MGUS becomes more frequent with age and exceeds 1% in this population.\n\nReference · Harrison 22e, pp. 887–890. ASH Education Program, Neurological manifestations of MGUS, 2024.\nKey note: The MGUS cutoff is 30 g/L (3 g/dL). A threshold of 30 g/dL can include patients with a protein concentration sufficient for smoldering myeloma. Neuropathy warrants evaluating its relationship to the clone before considering clone-directed treatment.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -293156,7 +293156,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Consider treating the plasma-cell disorder for polyneuropathy.** Exclude common neuropathy causes, AL amyloidosis and POEMS. Treat a defined causal disorder when appropriate. If those are excluded, a CIDP-like non-IgM neuropathy may be managed as CIDP."
+          "body": ". Consider treating the plasma-cell disorder for polyneuropathy.** Exclude common neuropathy causes, light-chain amyloidosis and the multisystem plasma-cell disorder POEMS (polyneuropathy, organomegaly, endocrinopathy, monoclonal protein and skin changes). Treat a defined causal disorder when appropriate. If those are excluded, a neuropathy resembling chronic inflammatory demyelinating polyneuropathy may be treated as that neurologic disorder."
         }
       ],
       [
@@ -293176,7 +293176,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Conventional non-IgM MGUS has serum monoclonal protein below 30 g/L, equivalent to 3 g/dL, less than 10% clonal marrow plasma cells and no attributable organ injury. **Neuropathy warrants a workup, not automatic clone-directed treatment.** Non-IgM paraproteins are often incidental in an older patient with neuropathy.\n"
+        "text": "Non-immunoglobulin M monoclonal gammopathy of undetermined significance (MGUS) has serum monoclonal protein below 30 g/L, equivalent to 3 g/dL, less than 10% clonal marrow plasma cells and no attributable organ injury. **Neuropathy warrants a workup, not automatic clone-directed treatment.** Non-IgM paraproteins are often incidental in an older patient with neuropathy.\n"
       },
       {
         "options": [
@@ -293199,7 +293199,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 887–890. ASH Education Program, Neurological manifestations of MGUS, 2024.\nKey note: The MGUS cutoff is 30 g/L (3 g/dL). The printed 30 g/dL threshold can include patients with a protein concentration sufficient for smoldering myeloma. Neuropathy warrants evaluating its relationship to the clone before considering clone-directed treatment."
+        "text": "\nReference · Harrison 22e, pp. 887–890. ASH Education Program, Neurological manifestations of MGUS, 2024.\nKey note: The MGUS cutoff is 30 g/L (3 g/dL). A threshold of 30 g/dL can include patients with a protein concentration sufficient for smoldering myeloma. Neuropathy warrants evaluating its relationship to the clone before considering clone-directed treatment."
       }
     ]
   },
@@ -293233,35 +293233,35 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Rheumatoid arthritis, particularly with persistent inflammatory activity, is associated with increased lymphoma risk. **Diffuse large B-cell lymphoma (DLBCL)** is the most frequent histologic subtype in this association.\n\n**A. Follicular lymphoma.** It is a B-cell lymphoma but is not the leading RA-associated subtype.\n**B. MALT lymphoma.** This has a classic association with Sjögren disease, particularly in salivary tissue.\n**C. Mantle cell lymphoma.** It is not the predominant histology associated with RA.\n**D. DLBCL.** This is the characteristic excess subtype identified in RA cohorts.\n\nReference · Harrison 22e, p. 2841.",
+    "explanation": "Rheumatoid arthritis, particularly with persistent inflammatory activity, is associated with increased lymphoma risk. **Diffuse large B-cell lymphoma (DLBCL)** is the most frequent histologic subtype in this association.\n\n**A. Follicular lymphoma.** It can occur, but its frequency does not approach that of diffuse large B-cell lymphoma in rheumatoid arthritis.\n**B. Mucosa-associated lymphoid tissue (MALT) lymphoma.** This subtype has a characteristic association with Sjögren disease, especially in the salivary glands.\n**C. Mantle cell lymphoma.** This is another mature B-cell tumor. It does not account for most lymphomas seen in rheumatoid arthritis.\n**D. Diffuse large B-cell lymphoma.** It is the most frequent subtype in rheumatoid arthritis, particularly when inflammatory disease activity has been high.\n\nReference · Harrison 22e, p. 2841.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Follicular lymphoma.** It is a B-cell lymphoma but is not the leading RA-associated subtype."
+          "body": ". Follicular lymphoma.** It can occur, but its frequency does not approach that of diffuse large B-cell lymphoma in rheumatoid arthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". MALT lymphoma.** This has a classic association with Sjögren disease, particularly in salivary tissue."
+          "body": ". Mucosa-associated lymphoid tissue (MALT) lymphoma.** This subtype has a characteristic association with Sjögren disease, especially in the salivary glands."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mantle cell lymphoma.** It is not the predominant histology associated with RA."
+          "body": ". Mantle cell lymphoma.** This is another mature B-cell tumor. It does not account for most lymphomas seen in rheumatoid arthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". DLBCL.** This is the characteristic excess subtype identified in RA cohorts."
+          "body": ". Diffuse large B-cell lymphoma.** It is the most frequent subtype in rheumatoid arthritis, particularly when inflammatory disease activity has been high."
         }
       ]
     ],
@@ -293418,7 +293418,7 @@
     "images": [
       "data/mcq/images/geri_2022jun_basic_q127.webp"
     ],
-    "explanation": "Pneumothorax is air in the pleural space that separates the lung from the chest wall. The film shows a right pneumothorax. **Smoking** raises risk, directly and through emphysema, without proving that this particular patient has COPD.\n\n**A. Excess weight.** Obesity is not the characteristic risk factor for spontaneous pneumothorax among these choices.\n**B. Smoking.** Smoking damages lung architecture and increases susceptibility to an air leak.\n**C. Female sex.** Sex alone does not supply the relevant risk association in this presentation.\n**D. Immobility.** Immobility increases venous thromboembolism risk, a different cause of acute dyspnea.\n\nReference · Harrison 22e, pp. 2249, 2270.",
+    "explanation": "The radiograph shows a right pneumothorax. The visceral pleural edge is visible, with no lung markings between it and the chest wall.\n\n**Smoking increases the risk of spontaneous pneumothorax.** It also predisposes to emphysema, although this film alone does not establish underlying chronic lung disease.\n\n**A. Excess weight.** Obesity is not the characteristic risk factor for spontaneous pneumothorax among these choices.\n**B. Smoking.** Smoking damages lung architecture and increases susceptibility to an air leak.\n**C. Female sex.** Sex alone does not supply the relevant risk association in this presentation.\n**D. Immobility.** Immobility increases venous thromboembolism risk, a different cause of acute dyspnea.\n\nReference · Harrison 22e, pp. 2249, 2270.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -293452,7 +293452,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Pneumothorax is air in the pleural space that separates the lung from the chest wall. The film shows a right pneumothorax. **Smoking** raises risk, directly and through emphysema, without proving that this particular patient has COPD.\n"
+        "text": "The radiograph shows a right pneumothorax. The visceral pleural edge is visible, with no lung markings between it and the chest wall.\n\n**Smoking increases the risk of spontaneous pneumothorax.** It also predisposes to emphysema, although this film alone does not establish underlying chronic lung disease.\n"
       },
       {
         "options": [
@@ -293509,14 +293509,14 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Cardiac arrest is managed by rhythm, with minimal interruption of compressions. **For pulseless VT, start CPR and defibrillate promptly. Reassess after roughly two-minute CPR cycles and shock again while the rhythm remains shockable.**\n\n**A. Pulseless VT sequence.** Under the AHA algorithm, give epinephrine during CPR after the second shock and consider amiodarone or lidocaine during CPR after the third. Repeat epinephrine every three to five minutes. The sequence is not one shock followed immediately by both drugs.\n**B. Defibrillate asystole.** Asystole is nonshockable. Provide CPR, give epinephrine as soon as feasible and look for reversible causes.\n**C. Intubate before compressions and shock in VF.** Airway management must not delay early CPR or defibrillation.\n**D. Start with atropine for bradycardic arrest.** Bradycardia with a pulse has a different algorithm. Absence of a pulse requires CPR and rhythm-directed arrest care.\n\nReference · AHA Adult Cardiac Arrest Algorithm, 2025. Harrison 22e, pp. 2336–2337.",
+    "explanation": "In cardiac arrest, the rhythm determines whether a shock is indicated. Keep interruptions to chest compressions brief.\n\n**For pulseless ventricular tachycardia, start cardiopulmonary resuscitation (CPR), defibrillate promptly and resume compressions immediately.** Reassess after two minutes of CPR and shock again if the rhythm remains shockable.\n\n**A. Pulseless ventricular tachycardia.** If the rhythm persists, give epinephrine during CPR after the second shock and consider amiodarone or lidocaine after the third. Repeat epinephrine every three to five minutes.\n**B. Defibrillate asystole.** Asystole is nonshockable. Provide CPR, give epinephrine as soon as feasible and look for reversible causes.\n**C. Intubation first in ventricular fibrillation.** Give CPR and defibrillate promptly. Advanced airway placement must not delay those interventions.\n**D. Start with atropine for bradycardic arrest.** Bradycardia with a pulse has a different algorithm. Absence of a pulse requires CPR and rhythm-directed arrest care.\n\nReference · AHA Adult Cardiac Arrest Algorithm, 2025. Harrison 22e, pp. 2336–2337.\n\nKey note: The abbreviated sequence leaves out repeat shocks and intervening CPR cycles. Epinephrine and an antiarrhythmic are used at different stages if a shockable rhythm persists.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pulseless VT sequence.** Under the AHA algorithm, give epinephrine during CPR after the second shock and consider amiodarone or lidocaine during CPR after the third. Repeat epinephrine every three to five minutes. The sequence is not one shock followed immediately by both drugs."
+          "body": ". Pulseless ventricular tachycardia.** If the rhythm persists, give epinephrine during CPR after the second shock and consider amiodarone or lidocaine after the third. Repeat epinephrine every three to five minutes."
         }
       ],
       [
@@ -293530,7 +293530,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intubate before compressions and shock in VF.** Airway management must not delay early CPR or defibrillation."
+          "body": ". Intubation first in ventricular fibrillation.** Give CPR and defibrillate promptly. Advanced airway placement must not delay those interventions."
         }
       ],
       [
@@ -293543,7 +293543,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Cardiac arrest is managed by rhythm, with minimal interruption of compressions. **For pulseless VT, start CPR and defibrillate promptly. Reassess after roughly two-minute CPR cycles and shock again while the rhythm remains shockable.**\n"
+        "text": "In cardiac arrest, the rhythm determines whether a shock is indicated. Keep interruptions to chest compressions brief.\n\n**For pulseless ventricular tachycardia, start cardiopulmonary resuscitation (CPR), defibrillate promptly and resume compressions immediately.** Reassess after two minutes of CPR and shock again if the rhythm remains shockable.\n"
       },
       {
         "options": [
@@ -293566,7 +293566,7 @@
         ]
       },
       {
-        "text": "\nReference · AHA Adult Cardiac Arrest Algorithm, 2025. Harrison 22e, pp. 2336–2337."
+        "text": "\nReference · AHA Adult Cardiac Arrest Algorithm, 2025. Harrison 22e, pp. 2336–2337.\n\nKey note: The abbreviated sequence leaves out repeat shocks and intervening CPR cycles. Epinephrine and an antiarrhythmic are used at different stages if a shockable rhythm persists."
       }
     ]
   },
@@ -293695,7 +293695,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Aortic valve vegetation already provides major imaging evidence for endocarditis. **Viridans streptococci in one blood culture** can add a minor microbiologic criterion without fulfilling the major criterion for a typical organism.\n\n**A. One viridans-positive culture.** The major criterion generally requires the typical organism in at least two separate sets.\n**B. New valvular stenosis.** New significant regurgitation is an imaging criterion. Stenosis alone is not.\n**C. Proteinuria above 1 g daily.** Glomerulonephritis can be an immunologic phenomenon, but proteinuria alone does not diagnose it.\n**D. CRP above 80.** Inflammatory markers help assess illness but this cutoff is not a Duke criterion.\n\nReference · Harrison 22e, pp. 1039–1040.",
+    "explanation": "Aortic valve vegetation already provides major imaging evidence for endocarditis. **Viridans streptococci in one blood culture** can add a minor microbiologic criterion without fulfilling the major criterion for a typical organism.\n\n**A. One viridans-positive culture.** The major criterion generally requires the typical organism in at least two separate sets.\n**B. New valvular stenosis.** New significant regurgitation is an imaging criterion. Stenosis alone is not.\n**C. Proteinuria above 1 g daily.** Glomerulonephritis can be an immunologic phenomenon, but proteinuria alone does not diagnose it.\n**D. C-reactive protein above 80.** This inflammatory marker can be elevated in endocarditis, but no such cutoff is a Duke diagnostic criterion.\n\nReference · Harrison 22e, pp. 1039–1040.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -293723,7 +293723,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". CRP above 80.** Inflammatory markers help assess illness but this cutoff is not a Duke criterion."
+          "body": ". C-reactive protein above 80.** This inflammatory marker can be elevated in endocarditis, but no such cutoff is a Duke diagnostic criterion."
         }
       ]
     ],
@@ -293786,7 +293786,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Empagliflozin increases urinary glucose excretion. **Pyelonephritis is a recognized serious genitourinary adverse event reported with SGLT2 inhibitors**. It should not be confused with the more characteristic genital fungal infections.\n\n**A. Metformin and constipation.** Metformin commonly causes gastrointestinal upset or diarrhea. Constipation is not its characteristic pairing.\n**B. Empagliflozin and pyelonephritis.** Evaluate fever, flank pain or other signs of upper UTI promptly. A reported adverse event does not mean every patient has a higher individual risk.\n**C. Repaglinide and muscle pain.** Repaglinide stimulates insulin release and can cause hypoglycemia. Muscle pain is not the characteristic adverse effect.\n**D. Liraglutide and hypothyroidism.** Liraglutide commonly causes gastrointestinal adverse effects. Its thyroid tumor warning is distinct from hypothyroidism.\n\nReference · Harrison 22e, pp. 3211–3213. Jardiance prescribing information, §5.3.",
+    "explanation": "Empagliflozin inhibits sodium–glucose cotransporter 2 (SGLT2) and increases urinary glucose excretion. Genital fungal infections are characteristic, and **pyelonephritis is a recognized serious genitourinary adverse event**.\n\n**A. Metformin and constipation.** Metformin commonly causes gastrointestinal upset or diarrhea. Constipation is not its characteristic pairing.\n**B. Empagliflozin and pyelonephritis.** Fever, flank pain or other signs of upper urinary tract infection warrant prompt evaluation. Severe infections have been reported in patients taking empagliflozin.\n**C. Repaglinide and muscle pain.** Repaglinide stimulates insulin release and can cause hypoglycemia. Muscle pain is not the characteristic adverse effect.\n**D. Liraglutide and hypothyroidism.** Liraglutide commonly causes gastrointestinal adverse effects. Its thyroid tumor warning is distinct from hypothyroidism.\n\nReference · Harrison 22e, pp. 3211–3213. Jardiance prescribing information, §5.3.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -293800,7 +293800,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Empagliflozin and pyelonephritis.** Evaluate fever, flank pain or other signs of upper UTI promptly. A reported adverse event does not mean every patient has a higher individual risk."
+          "body": ". Empagliflozin and pyelonephritis.** Fever, flank pain or other signs of upper urinary tract infection warrant prompt evaluation. Severe infections have been reported in patients taking empagliflozin."
         }
       ],
       [
@@ -293820,7 +293820,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Empagliflozin increases urinary glucose excretion. **Pyelonephritis is a recognized serious genitourinary adverse event reported with SGLT2 inhibitors**. It should not be confused with the more characteristic genital fungal infections.\n"
+        "text": "Empagliflozin inhibits sodium–glucose cotransporter 2 (SGLT2) and increases urinary glucose excretion. Genital fungal infections are characteristic, and **pyelonephritis is a recognized serious genitourinary adverse event**.\n"
       },
       {
         "options": [
@@ -293998,7 +293998,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Pulmonary edema in HFrEF requires prompt respiratory support and decongestion. **A higher loop-diuretic dose may be needed with renal insufficiency** to achieve adequate natriuresis.\n\n**A. Higher-dose furosemide.** Reduced drug delivery to the renal tubule can blunt the response. Monitor urine output, renal function and electrolytes.\n**B. Morphine improves prognosis.** Relief of distress is different from improved survival. Observational data raise concern for harm.\n**C. Restrict oxygen to prevent CO₂ retention.** Titrate oxygen to hypoxemia and assess ventilatory needs. No chronic hypercapnic disorder is stated.\n**D. Prefer a thiazide.** Loop diuretics are first-line for significant congestion. A thiazide can augment inadequate loop response.\n\nReference · Harrison 22e, pp. 1996, 2330–2331.",
+    "explanation": "Acute pulmonary edema in heart failure with reduced ejection fraction calls for prompt respiratory support and relief of congestion.\n\n**Renal insufficiency can reduce the response to furosemide, so a higher loop-diuretic dose may be needed.**\n\n**A. Higher-dose furosemide.** Reduced drug delivery to the renal tubule can blunt the response. Monitor urine output, renal function and electrolytes.\n**B. Morphine improves prognosis.** Relief of distress is different from improved survival. Observational data raise concern for harm.\n**C. Restrict oxygen to prevent carbon dioxide retention.** Titrate oxygen to the degree of hypoxemia and assess the need for ventilatory support. The patient has no stated chronic hypercapnic disorder.\n**D. Prefer a thiazide.** Loop diuretics are first-line for significant congestion. A thiazide can augment inadequate loop response.\n\nReference · Harrison 22e, pp. 1996, 2330–2331.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -294019,7 +294019,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Restrict oxygen to prevent CO₂ retention.** Titrate oxygen to hypoxemia and assess ventilatory needs. No chronic hypercapnic disorder is stated."
+          "body": ". Restrict oxygen to prevent carbon dioxide retention.** Titrate oxygen to the degree of hypoxemia and assess the need for ventilatory support. The patient has no stated chronic hypercapnic disorder."
         }
       ],
       [
@@ -294032,7 +294032,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Pulmonary edema in HFrEF requires prompt respiratory support and decongestion. **A higher loop-diuretic dose may be needed with renal insufficiency** to achieve adequate natriuresis.\n"
+        "text": "Acute pulmonary edema in heart failure with reduced ejection fraction calls for prompt respiratory support and relief of congestion.\n\n**Renal insufficiency can reduce the response to furosemide, so a higher loop-diuretic dose may be needed.**\n"
       },
       {
         "options": [
@@ -294640,7 +294640,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Chemotherapy for a rapidly responsive lymphoma can cause tumor lysis. **Hyperkalemia** follows release of intracellular potassium and is an urgent clue alongside hyperphosphatemia, hyperuricemia and possible AKI.\n\n**A. Hypercalcemia.** Calcium often falls as released phosphate binds it.\n**B. Hypophosphatemia.** Phosphate rises rather than falls.\n**C. Hypernatremia.** Hypernatremia is not one of the defining tumor-lysis abnormalities.\n**D. Hyperkalemia.** Released potassium can cause dangerous arrhythmias and requires prompt assessment.\n\nReference · Harrison 22e, p. 593.",
+    "explanation": "Rapid destruction of chemotherapy-sensitive lymphoma cells releases their potassium and phosphate and increases uric acid production. **Hyperkalemia is a characteristic and immediately dangerous finding in tumor lysis syndrome.** Acute kidney injury can further impair potassium clearance.\n\n**A. Hypercalcemia.** Calcium often falls as released phosphate binds it.\n**B. Hypophosphatemia.** Phosphate rises rather than falls.\n**C. Hypernatremia.** Hypernatremia is not one of the defining tumor-lysis abnormalities.\n**D. Hyperkalemia.** Released potassium can cause dangerous arrhythmias and requires prompt assessment.\n\nReference · Harrison 22e, p. 593.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -294674,7 +294674,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Chemotherapy for a rapidly responsive lymphoma can cause tumor lysis. **Hyperkalemia** follows release of intracellular potassium and is an urgent clue alongside hyperphosphatemia, hyperuricemia and possible AKI.\n"
+        "text": "Rapid destruction of chemotherapy-sensitive lymphoma cells releases their potassium and phosphate and increases uric acid production. **Hyperkalemia is a characteristic and immediately dangerous finding in tumor lysis syndrome.** Acute kidney injury can further impair potassium clearance.\n"
       },
       {
         "options": [
@@ -294731,41 +294731,41 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Guideline-directed HFrEF therapy can reduce both death and hospitalization. **Sacubitril–valsartan improved survival compared with enalapril** in appropriately selected patients with reduced ejection fraction.\n\n**A. Calcium channel blockers in HFpEF.** They can treat hypertension, but a specific HFpEF mortality benefit has not been demonstrated.\n**B. Spironolactone affects admissions only.** Mineralocorticoid receptor antagonism can reduce mortality as well as hospitalization in suitable HFrEF patients.\n**C. CRT-D reliably benefits RBBB.** Resynchronization benefit depends on QRS morphology, duration and other criteria, and is less certain with right bundle branch block.\n**D. Sacubitril–valsartan.** Combined neprilysin inhibition and angiotensin receptor blockade reduced cardiovascular and overall mortality versus ACE inhibition in PARADIGM-HF.\n\nReference · Harrison 22e, pp. 1987–1988, 1994, 1998–1999.",
+    "explanation": "In heart failure with reduced ejection fraction, several therapies improve survival as well as reduce hospital admissions. **Sacubitril–valsartan reduced mortality compared with enalapril** in patients able to tolerate these drugs.\n\n**A. Calcium-channel blockers in heart failure with preserved ejection fraction.** They may be used for hypertension or angina, but a survival benefit in this form of heart failure has not been demonstrated.\n**B. Spironolactone affects admissions only.** In selected patients with reduced ejection fraction, mineralocorticoid-receptor blockade reduces both mortality and heart-failure admissions.\n**C. Resynchronization with a defibrillator for right bundle branch block.** Benefit depends on the type and duration of conduction delay. It is less certain in predominant right bundle branch block.\n**D. Sacubitril–valsartan.** Combining neprilysin inhibition with angiotensin-receptor blockade reduced cardiovascular and all-cause mortality compared with enalapril.\n\nReference · Harrison 22e, pp. 1987–1988, 1994–1995, 1998–1999.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Calcium channel blockers in HFpEF.** They can treat hypertension, but a specific HFpEF mortality benefit has not been demonstrated."
+          "body": ". Calcium-channel blockers in heart failure with preserved ejection fraction.** They may be used for hypertension or angina, but a survival benefit in this form of heart failure has not been demonstrated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Spironolactone affects admissions only.** Mineralocorticoid receptor antagonism can reduce mortality as well as hospitalization in suitable HFrEF patients."
+          "body": ". Spironolactone affects admissions only.** In selected patients with reduced ejection fraction, mineralocorticoid-receptor blockade reduces both mortality and heart-failure admissions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CRT-D reliably benefits RBBB.** Resynchronization benefit depends on QRS morphology, duration and other criteria, and is less certain with right bundle branch block."
+          "body": ". Resynchronization with a defibrillator for right bundle branch block.** Benefit depends on the type and duration of conduction delay. It is less certain in predominant right bundle branch block."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sacubitril–valsartan.** Combined neprilysin inhibition and angiotensin receptor blockade reduced cardiovascular and overall mortality versus ACE inhibition in PARADIGM-HF."
+          "body": ". Sacubitril–valsartan.** Combining neprilysin inhibition with angiotensin-receptor blockade reduced cardiovascular and all-cause mortality compared with enalapril."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Guideline-directed HFrEF therapy can reduce both death and hospitalization. **Sacubitril–valsartan improved survival compared with enalapril** in appropriately selected patients with reduced ejection fraction.\n"
+        "text": "In heart failure with reduced ejection fraction, several therapies improve survival as well as reduce hospital admissions. **Sacubitril–valsartan reduced mortality compared with enalapril** in patients able to tolerate these drugs.\n"
       },
       {
         "options": [
@@ -294788,7 +294788,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 1987–1988, 1994, 1998–1999."
+        "text": "\nReference · Harrison 22e, pp. 1987–1988, 1994–1995, 1998–1999."
       }
     ],
     "sourceOptionOrder": true
@@ -294825,7 +294825,7 @@
     "images": [
       "data/mcq/images/geri_2022jun_basic_q142.webp"
     ],
-    "explanation": "Independent atrial and ventricular activity indicates complete AV block. In this patient with syncope, **third-degree AV block warrants urgent pacing assessment and permanent pacing when no reversible cause explains it**.\n\n**A. Hypokalemia and potassium replacement.** AV dissociation is the central finding. Check electrolytes, but do not assume potassium deficiency explains it.\n**B. Complete AV block and pacing.** Unreliable ventricular escape can cause syncope. Stabilize promptly and investigate reversible causes.\n**C. Mobitz II and atropine.** Mobitz II has intermittent failure of conduction with fixed conducted PR intervals. High-grade block may not respond reliably to atropine.\n**D. Stop mirtazapine and wait.** Medication review is appropriate but cannot substitute for urgent management of symptomatic complete block.\n\nReference · Harrison 22e, pp. 1924–1925.",
+    "explanation": "The electrocardiogram shows atrial and ventricular activity proceeding independently. A slow escape rhythm cannot reliably maintain perfusion and can cause syncope.\n\n**This is complete atrioventricular (AV) block. Assess urgently for pacing and implant a permanent pacemaker if there is no reversible cause.**\n\n**A. Hypokalemia and potassium replacement.** AV dissociation is the central finding. Check electrolytes, but do not assume potassium deficiency explains it.\n**B. Complete AV block and pacing.** Unreliable ventricular escape can cause syncope. Stabilize promptly and investigate reversible causes.\n**C. Mobitz II and atropine.** Mobitz II has intermittent failure of conduction with fixed conducted PR intervals. High-grade block may not respond reliably to atropine.\n**D. Stop mirtazapine and wait.** Medication review is appropriate but cannot substitute for urgent management of symptomatic complete block.\n\nReference · Harrison 22e, pp. 1924–1925.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -294859,7 +294859,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Independent atrial and ventricular activity indicates complete AV block. In this patient with syncope, **third-degree AV block warrants urgent pacing assessment and permanent pacing when no reversible cause explains it**.\n"
+        "text": "The electrocardiogram shows atrial and ventricular activity proceeding independently. A slow escape rhythm cannot reliably maintain perfusion and can cause syncope.\n\n**This is complete atrioventricular (AV) block. Assess urgently for pacing and implant a permanent pacemaker if there is no reversible cause.**\n"
       },
       {
         "options": [
@@ -295007,21 +295007,21 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Viral encephalitis commonly causes **a predominantly lymphocytic CSF pleocytosis** with relatively preserved glucose and a modest protein rise. Early findings can vary, so a typical profile does not replace pathogen-specific testing or timely treatment.\n\n**A. Glucose below 50.** Markedly low glucose more strongly suggests bacterial, fungal or tuberculous infection.\n**B. Leukocytes above 500.** A count above 500 is not required and is less typical of uncomplicated viral encephalitis.\n**C. Most white cells are lymphocytes.** Lymphocytes generally predominate, although early samples can include neutrophils.\n**D. Protein at least three times normal.** Protein need not be three times normal. The direction and degree of change are variable.\n\nReference · Harrison 22e, p. 1112.",
+    "explanation": "Viral encephalitis typically produces a mild inflammatory response in the cerebrospinal fluid, with relatively preserved glucose and a modest protein rise. **Most of the white cells are usually lymphocytes**, although early samples can differ.\n\n**A. Cerebrospinal fluid glucose below 50 mg/dL.** Glucose is usually preserved in viral encephalitis. A distinctly low value raises concern for other causes such as bacterial, fungal or tuberculous infection.\n**B. More than 500 white cells per microliter.** Such high cell counts occur in a minority of cases and are not required for the diagnosis.\n**C. Most white cells are lymphocytes.** Lymphocytes generally predominate, although early samples can include neutrophils.\n**D. Protein at least three times normal.** Protein need not be three times normal. The direction and degree of change are variable.\n\nReference · Harrison 22e, p. 1112.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Glucose below 50.** Markedly low glucose more strongly suggests bacterial, fungal or tuberculous infection."
+          "body": ". Cerebrospinal fluid glucose below 50 mg/dL.** Glucose is usually preserved in viral encephalitis. A distinctly low value raises concern for other causes such as bacterial, fungal or tuberculous infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Leukocytes above 500.** A count above 500 is not required and is less typical of uncomplicated viral encephalitis."
+          "body": ". More than 500 white cells per microliter.** Such high cell counts occur in a minority of cases and are not required for the diagnosis."
         }
       ],
       [
@@ -295041,7 +295041,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Viral encephalitis commonly causes **a predominantly lymphocytic CSF pleocytosis** with relatively preserved glucose and a modest protein rise. Early findings can vary, so a typical profile does not replace pathogen-specific testing or timely treatment.\n"
+        "text": "Viral encephalitis typically produces a mild inflammatory response in the cerebrospinal fluid, with relatively preserved glucose and a modest protein rise. **Most of the white cells are usually lymphocytes**, although early samples can differ.\n"
       },
       {
         "options": [
@@ -295098,7 +295098,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "After coronary stenting, LDL lowering is secondary prevention. His LDL remains 112 mg/dL on high-intensity atorvastatin. **Add ezetimibe** to lower LDL further.\n\n**A. Avoid statins because diabetes may worsen.** The cardiovascular benefit of statin therapy in established coronary disease outweighs the small glycemic risk.\n**B. Add a DPP-4 inhibitor because of albuminuria.** He is already taking sitagliptin in Janumet. A DPP-4 inhibitor is not the principal kidney-protective response to albuminuria.\n**C. Bezafibrate must be added.** Triglycerides of 357 mg/dL do not automatically mandate a fibrate, and adding one does not address the clear residual LDL risk.\n**D. Add ezetimibe.** Ezetimibe reduces intestinal cholesterol absorption and adds LDL lowering to the statin.\n\nReference · Harrison 22e, pp. 3225, 3242, 3250–3251.",
+    "explanation": "After a coronary stent, lowering low-density lipoprotein (LDL) cholesterol helps prevent another cardiovascular event. His LDL cholesterol remains 112 mg/dL despite high-intensity atorvastatin.\n\n**Add ezetimibe to the statin to lower LDL cholesterol further.**\n\n**A. Avoid statins because diabetes may worsen.** The cardiovascular benefit of statin therapy in established coronary disease outweighs the small glycemic risk.\n**B. Add a dipeptidyl peptidase-4 inhibitor because of albuminuria.** Sitagliptin, already included in his combination tablet with metformin, belongs to this class. Duplicating it would not address his residual cardiovascular risk.\n**C. Bezafibrate must be added.** Triglycerides of 357 mg/dL do not automatically mandate a fibrate, and adding one does not address the clear residual LDL risk.\n**D. Add ezetimibe.** Ezetimibe reduces intestinal cholesterol absorption and adds LDL lowering to the statin.\n\nReference · Harrison 22e, pp. 3225, 3242, 3250–3251.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "labTable": {
       "header": [
@@ -295167,7 +295167,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add a DPP-4 inhibitor because of albuminuria.** He is already taking sitagliptin in Janumet. A DPP-4 inhibitor is not the principal kidney-protective response to albuminuria."
+          "body": ". Add a dipeptidyl peptidase-4 inhibitor because of albuminuria.** Sitagliptin, already included in his combination tablet with metformin, belongs to this class. Duplicating it would not address his residual cardiovascular risk."
         }
       ],
       [
@@ -295187,7 +295187,7 @@
     ],
     "explanationParts": [
       {
-        "text": "After coronary stenting, LDL lowering is secondary prevention. His LDL remains 112 mg/dL on high-intensity atorvastatin. **Add ezetimibe** to lower LDL further.\n"
+        "text": "After a coronary stent, lowering low-density lipoprotein (LDL) cholesterol helps prevent another cardiovascular event. His LDL cholesterol remains 112 mg/dL despite high-intensity atorvastatin.\n\n**Add ezetimibe to the statin to lower LDL cholesterol further.**\n"
       },
       {
         "options": [
@@ -295244,35 +295244,35 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Bloody diarrhea with abdominal pain suggests an inflammatory or structural process that needs investigation. **Reactive thrombocytosis can support inflammatory bowel disease such as ulcerative colitis**, although it cannot diagnose the subtype alone.\n\n**A. Raised fecal calprotectin in IBS.** Calprotectin reflects intestinal inflammation. A clear elevation should prompt evaluation for causes beyond uncomplicated IBS.\n**B. Thrombocytosis with IBD.** Inflammation can drive the platelet count up during active IBD.\n**C. Nocturnal diarrhea means C. difficile.** Nocturnal symptoms suggest organic disease but do not identify a particular infection.\n**D. Calprotectin separates UC from Crohn disease.** Both can elevate it. Distribution, endoscopy and histology help distinguish the subtypes.\n\nReference · Harrison 22e, pp. 2557–2558.",
+    "explanation": "Bloody diarrhea with abdominal pain suggests an inflammatory or structural process that needs investigation. **Reactive thrombocytosis can support inflammatory bowel disease such as ulcerative colitis**, although it cannot diagnose the subtype alone.\n\n**A. Raised fecal calprotectin in irritable bowel syndrome.** A clear elevation points to intestinal inflammation and warrants investigation beyond uncomplicated irritable bowel syndrome.\n**B. Thrombocytosis with inflammatory bowel disease.** The platelet count may rise during active ulcerative colitis as part of the inflammatory response.\n**C. Nocturnal diarrhea identifies Clostridioides difficile.** Symptoms that wake a patient suggest an organic disorder, but they do not identify the organism.\n**D. Calprotectin distinguishes ulcerative colitis from Crohn disease.** Either can raise it. The distribution of inflammation, endoscopic appearances and histology help distinguish them.\n\nReference · Harrison 22e, pp. 2557–2558.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Raised fecal calprotectin in IBS.** Calprotectin reflects intestinal inflammation. A clear elevation should prompt evaluation for causes beyond uncomplicated IBS."
+          "body": ". Raised fecal calprotectin in irritable bowel syndrome.** A clear elevation points to intestinal inflammation and warrants investigation beyond uncomplicated irritable bowel syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thrombocytosis with IBD.** Inflammation can drive the platelet count up during active IBD."
+          "body": ". Thrombocytosis with inflammatory bowel disease.** The platelet count may rise during active ulcerative colitis as part of the inflammatory response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nocturnal diarrhea means C. difficile.** Nocturnal symptoms suggest organic disease but do not identify a particular infection."
+          "body": ". Nocturnal diarrhea identifies Clostridioides difficile.** Symptoms that wake a patient suggest an organic disorder, but they do not identify the organism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calprotectin separates UC from Crohn disease.** Both can elevate it. Distribution, endoscopy and histology help distinguish the subtypes."
+          "body": ". Calprotectin distinguishes ulcerative colitis from Crohn disease.** Either can raise it. The distribution of inflammation, endoscopic appearances and histology help distinguish them."
         }
       ]
     ],
@@ -295336,28 +295336,28 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Myeloproliferative neoplasms commonly involve signaling that promotes excess mature blood-cell production. **A JAK2 mutation is a characteristic driver in many patients with essential thrombocythemia**, though it is not present in every case.\n\n**A. CML and chromosomes 9 and 21.** The Philadelphia translocation links chromosomes 9 and 22 and creates BCR–ABL1.\n**B. PNH and chromosome 8.** PNH classically follows an acquired PIGA mutation with deficient GPI-anchored proteins.\n**C. T-cell lymphoma and HLA-CD20.** CD20 is a B-cell differentiation marker, not this proposed T-cell lymphoma genetic lesion.\n**D. Essential thrombocythemia and JAK2.** A JAK2 driver supports the diagnosis in an appropriate patient with persistent thrombocytosis.\n\nReference · Harrison 22e, pp. 819, 810, 859.",
+    "explanation": "In essential thrombocythemia, a clone of marrow cells produces an excessive number of platelets. **A mutation in Janus kinase 2 (JAK2) is a common driver**, although some patients have a different driver mutation.\n\n**A. Chronic myeloid leukemia and chromosomes 9 and 21.** The Philadelphia chromosome results from a translocation involving chromosomes 9 and 22, producing the BCR::ABL1 fusion.\n**B. Paroxysmal nocturnal hemoglobinuria and chromosome 8.** An acquired PIGA mutation impairs formation of the membrane anchors for complement-protective proteins, leaving blood cells susceptible to complement.\n**C. T-cell lymphoma and CD20.** CD20 marks B-cell differentiation. Its expression does not establish the proposed T-cell genetic abnormality.\n**D. Essential thrombocythemia and JAK2.** A JAK2 driver supports the diagnosis in an appropriate patient with persistent thrombocytosis.\n\nReference · Harrison 22e, pp. 810, 819, 823–824, 835.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". CML and chromosomes 9 and 21.** The Philadelphia translocation links chromosomes 9 and 22 and creates BCR–ABL1."
+          "body": ". Chronic myeloid leukemia and chromosomes 9 and 21.** The Philadelphia chromosome results from a translocation involving chromosomes 9 and 22, producing the BCR::ABL1 fusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PNH and chromosome 8.** PNH classically follows an acquired PIGA mutation with deficient GPI-anchored proteins."
+          "body": ". Paroxysmal nocturnal hemoglobinuria and chromosome 8.** An acquired PIGA mutation impairs formation of the membrane anchors for complement-protective proteins, leaving blood cells susceptible to complement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". T-cell lymphoma and HLA-CD20.** CD20 is a B-cell differentiation marker, not this proposed T-cell lymphoma genetic lesion."
+          "body": ". T-cell lymphoma and CD20.** CD20 marks B-cell differentiation. Its expression does not establish the proposed T-cell genetic abnormality."
         }
       ],
       [
@@ -295370,7 +295370,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Myeloproliferative neoplasms commonly involve signaling that promotes excess mature blood-cell production. **A JAK2 mutation is a characteristic driver in many patients with essential thrombocythemia**, though it is not present in every case.\n"
+        "text": "In essential thrombocythemia, a clone of marrow cells produces an excessive number of platelets. **A mutation in Janus kinase 2 (JAK2) is a common driver**, although some patients have a different driver mutation.\n"
       },
       {
         "options": [
@@ -295393,7 +295393,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 819, 810, 859."
+        "text": "\nReference · Harrison 22e, pp. 810, 819, 823–824, 835."
       }
     ],
     "sourceOptionOrder": true
@@ -295614,7 +295614,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Classic symptoms of hyperglycemia include thirst and polyuria. With these symptoms, **a random plasma glucose of 217 mg/dL meets the diabetes diagnostic criterion** of at least 200 mg/dL.\n\n**A. Exertional dyspnea with random glucose 219.** Exertional dyspnea is not a classic hyperglycemic symptom. An isolated high random value therefore requires confirmatory assessment in this presentation.\n**B. Joint pain with HbA1c 6.2%.** HbA1c of 6.2 percent is in the prediabetes range, and joint pain does not change that threshold.\n**C. Thirst and polyuria with random glucose 217.** Both the symptom pattern and the random-glucose threshold are present.\n**D. Asymptomatic two-hour glucose 173 after 75 g glucose.** A two-hour glucose of 173 mg/dL after a standard oral challenge is impaired glucose tolerance, below the diabetes cutoff of 200.\n\nReference · Harrison 22e, p. 3196.",
+    "explanation": "Classic symptoms of hyperglycemia include thirst and polyuria. With these symptoms, **a random plasma glucose of 217 mg/dL meets the diabetes diagnostic criterion** of at least 200 mg/dL.\n\n**A. Exertional dyspnea with random glucose 219.** Exertional dyspnea is not a classic hyperglycemic symptom. An isolated high random value therefore requires confirmatory assessment in this presentation.\n**B. Joint pain and glycated hemoglobin (HbA1c) of 6.2%.** This value is in the prediabetes range. Joint pain does not change the diagnostic threshold.\n**C. Thirst and polyuria with random glucose 217.** Both the symptom pattern and the random-glucose threshold are present.\n**D. Asymptomatic two-hour glucose 173 after 75 g glucose.** A two-hour glucose of 173 mg/dL after a standard oral challenge is impaired glucose tolerance, below the diabetes cutoff of 200.\n\nReference · Harrison 22e, p. 3196.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -295628,7 +295628,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Joint pain with HbA1c 6.2%.** HbA1c of 6.2 percent is in the prediabetes range, and joint pain does not change that threshold."
+          "body": ". Joint pain and glycated hemoglobin (HbA1c) of 6.2%.** This value is in the prediabetes range. Joint pain does not change the diagnostic threshold."
         }
       ],
       [
