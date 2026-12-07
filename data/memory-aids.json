@@ -3395,7 +3395,7 @@
             "title": "Falls, vulnerability, CFS and care-delivery evidence (pp213–219)",
             "items": [
               "Falls: adults older than 65 years represent one-fourth of trauma admissions; yearly falls occur in one-third of community-dwelling adults older than 65 and 50% of those older than 80, and 36% to 50% of those evaluated in the ED for an initial fall have a recurrent fall, emergency department (ED) revisit, or death within 1 year",
-              "ED trial contrast: STRIDE and an ED fall-risk deprescribing RCT did NOT reduce injurious/1-year falls, whereas a brief individualized ED PT + pharmacy intervention reduced overall and fall-related revisits at 6 months",
+              "Trial contrast: STRIDE (a pragmatic primary-care trial) did NOT prevent the first injurious fall and an ED fall-risk deprescribing RCT did NOT reduce falls at 1 year, whereas a brief individualized ED PT + pharmacy intervention reduced overall and fall-related revisits at 6 months",
               "Vulnerability vs CFS: generic ED vulnerability tools (Table 15-4) fail to accurately identify high- or low-risk subsets; Clinical Frailty Scale appears to predict 30-day mortality (effect on returns or functional decline unestablished)",
               "EQUiPPED (education plus personal provider feedback plus electronic clinical decision support) sustainably reduced potentially inappropriate medication (PIM) prescribing at 1 year across 4 Veterans Affairs (VA) hospitals. In two observational studies, transitional care nurses reduced admissions and readmissions but increased 72-hour returns; more than 30% of observation-unit admissions are adults older than 65 years"
             ]
@@ -9921,7 +9921,7 @@
       },
       {
         "title": "Orthostatic, postprandial, vasovagal and carotid sinus syncope",
-        "mnemonic": "OH ≥20/10 at 1 and 3 min; PPH ≥20 systolic within 2 h of a meal; CSH = asystole ≥3 s or SBP fall >50",
+        "mnemonic": "OH ≥20/10 at 1 and 3 min; PPH ≥20 systolic within 2 h of a meal; CSH = asystole ≥3 s or SBP fall ≥50",
         "page": "667–669",
         "groups": [
           {
@@ -9944,7 +9944,7 @@
             "title": "Carotid sinus hypersensitivity (p669)",
             "items": [
               "Increases with age, predominantly men with atherosclerosis; massage sequentially each side with monitoring for 5–10 seconds (maximum heart-rate fall usually within 5 seconds); not with carotid occlusion or heart block history, bruits, or recent stroke or myocardial infarction (MI)",
-              "Carotid sinus hypersensitivity (CSH) is defined as asystole of 3 seconds or longer (cardioinhibitory), a systolic blood pressure fall greater than 50 mm Hg (vasodepressor), or mixed; when accompanied by syncope, it is carotid sinus syndrome. Vasovagal syncope or orthostatic hypotension (OH) may coexist in one-third of patients; coronary artery disease (CAD), hypertension, digoxin, beta-blockers, and alpha-methyldopa raise susceptibility; head turning, tight collars, or neck fibrosis from prior radiotherapy can trigger it, and about half of patients with carotid sinus syndrome sustain an injury including fracture"
+              "Carotid sinus hypersensitivity (CSH) is defined as asystole of 3 seconds or longer (cardioinhibitory), a systolic blood pressure fall of 50 mm Hg or more (vasodepressor; p669 prints greater than 50, p1195 50 or more), or mixed; when accompanied by syncope, it is carotid sinus syndrome. Vasovagal syncope or orthostatic hypotension (OH) may coexist in one-third of patients; coronary artery disease (CAD), hypertension, digoxin, beta-blockers, and alpha-methyldopa raise susceptibility; head turning, tight collars, or neck fibrosis from prior radiotherapy can trigger it, and about half of patients with carotid sinus syndrome sustain an injury including fracture"
             ]
           }
         ],

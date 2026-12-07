@@ -46589,7 +46589,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Treating an acute fall injury leaves the underlying predisposition unaddressed, and 36% to 50% of older ED fall patients experience a recurrent fall, ED revisit, or death within 1 year. **Fall risk is complex and multifactorial, spanning intrinsic factors such as disequilibrium and orthostatic hypotension alongside sedating medications and home environmental hazards.**\n\n**A. An abnormal ED cognitive screen establishes dementia as the explanation.** Emergency dementia screens are not diagnostic (positive likelihood ratios 1–4 against imperfect reference standards) and do not exclude non-cognitive causes of falling.\n**B. An ED randomized trial of deprescribing reduced falls at one year.** The ED-based randomized controlled trial to deprescribe fall-risk-increasing medications did not reduce falls at 1 year, whereas a separate brief individualized physical therapy and pharmacy intervention reduced overall and fall-related revisits at 6 months.\n**C. Existing ED vulnerability instruments accurately identify high short-term risk.** Available vulnerability instruments (Table 15-4) lack sufficient accuracy to reliably identify either high-risk or low-risk subsets for short-term return visits, functional decline, institutionalization, or death.\n**D. Fall risk is multifactorial across intrinsic, pharmacologic, and environmental domains.** Figure 15-5A illustrates predisposing contributors including disequilibrium, orthostatic hypotension, sedative medications, visual deficits, footwear, rugs or loose mats, and inadequate lighting, guiding transdisciplinary fall prevention.\n\nReference · Hazzard 8e, pp. 213–215, 217, Figure 15-5 and Table 15-4.",
+    "explanation": "An emergency visit for a fall is often the patient's only medical contact and a chance to prevent the next injury: 36% to 50% of older adults seen after an initial fall have a recurrent fall, ED revisit or death within 1 year. **Falls are complex and multifactorial: predisposing risks include disequilibrium, visual deficits, dysrhythmia and orthostatic hypotension, joint disease, dementia or Parkinson disease, deconditioning, sedating medications and alcohol, and home hazards such as rugs, stairs and poor lighting.** Recurrent fallers are at high risk and should be offered a multifactorial falls risk assessment leading to personalised interventions across several domains. Trial results are mixed: individualized prevention in the pragmatic STRIDE trial did not prevent the first injurious fall, and ED-based deprescribing did not reduce falls at 1 year, whereas a brief individualized physical therapy and pharmacy intervention during the ED visit reduced overall and fall-related revisits at 6 months.\n\nAn 85-year-old with recurrent falls is at high risk, and the stem asks what is true about secondary prevention: that risk is multifactorial, with balance, orthostatic hypotension, medications and home hazards each among the predisposing factors.\n\n**A. Abnormal cognitive screen establishes dementia as the cause.** Emergency cognitive screens flag risk rather than diagnose; most have positive likelihood ratios of 1 to 4. Dementia is one predisposing factor among many, so even confirmed dementia would not be the primary explanation without the rest of the assessment.\n**B. ED deprescribing trial reduced falls at one year.** Reversed: in the ED-based randomized trial, withdrawing fall-risk-increasing drugs did not reduce falls over 12 months, and 35% of attempted withdrawals failed. The intervention that cut ED revisits combined pharmacy with physical therapy, so medication review still belongs inside a multifactorial plan.\n**C. Vulnerability instruments accurately identify high risk.** No existing ED vulnerability instrument (ISAR, TRST and others) accurately identifies a high-risk or low-risk subset for return visits, functional decline, institutionalization or death; in a meta-analysis of three, positive likelihood ratios ranged from 0.98 to 1.40. The Clinical Frailty Scale appears accurate for 30-day mortality; its value for returns or functional decline is undetermined.\n**D. Fall risk is multifactorial.** Disequilibrium, orthostatic hypotension, sedating medications and home hazards are all listed predisposing risks, which is why recurrent falls call for a multifactorial assessment with interventions matched to its findings.\n\nTrap: “deprescribing reduced falls” borrows the success of the combined pharmacy and physical therapy intervention, which reduced ED revisits; deprescribing alone did not reduce falls.\n\nReference · Hazzard 8e, pp. 213–215, 217, Figure 15-5, Table 15-4. Boyé et al., Age Ageing 2017. Goldberg et al., Ann Emerg Med 2020. Carpenter et al., Acad Emerg Med 2015. World Falls Guidelines, Age Ageing 2022.",
     "ref": "Hazzard 8e · 120–121,214–215",
     "images": [],
     "topic": 4,
@@ -46614,34 +46614,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An abnormal ED cognitive screen establishes dementia as the explanation.** Emergency dementia screens are not diagnostic (positive likelihood ratios 1–4 against imperfect reference standards) and do not exclude non-cognitive causes of falling."
+          "body": ". Abnormal cognitive screen establishes dementia as the cause.** Emergency cognitive screens flag risk rather than diagnose; most have positive likelihood ratios of 1 to 4. Dementia is one predisposing factor among many, so even confirmed dementia would not be the primary explanation without the rest of the assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". An ED randomized trial of deprescribing reduced falls at one year.** The ED-based randomized controlled trial to deprescribe fall-risk-increasing medications did not reduce falls at 1 year, whereas a separate brief individualized physical therapy and pharmacy intervention reduced overall and fall-related revisits at 6 months."
+          "body": ". ED deprescribing trial reduced falls at one year.** Reversed: in the ED-based randomized trial, withdrawing fall-risk-increasing drugs did not reduce falls over 12 months, and 35% of attempted withdrawals failed. The intervention that cut ED revisits combined pharmacy with physical therapy, so medication review still belongs inside a multifactorial plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Existing ED vulnerability instruments accurately identify high short-term risk.** Available vulnerability instruments (Table 15-4) lack sufficient accuracy to reliably identify either high-risk or low-risk subsets for short-term return visits, functional decline, institutionalization, or death."
+          "body": ". Vulnerability instruments accurately identify high risk.** No existing ED vulnerability instrument (ISAR, TRST and others) accurately identifies a high-risk or low-risk subset for return visits, functional decline, institutionalization or death; in a meta-analysis of three, positive likelihood ratios ranged from 0.98 to 1.40. The Clinical Frailty Scale appears accurate for 30-day mortality; its value for returns or functional decline is undetermined."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fall risk is multifactorial across intrinsic, pharmacologic, and environmental domains.** Figure 15-5A illustrates predisposing contributors including disequilibrium, orthostatic hypotension, sedative medications, visual deficits, footwear, rugs or loose mats, and inadequate lighting, guiding transdisciplinary fall prevention."
+          "body": ". Fall risk is multifactorial.** Disequilibrium, orthostatic hypotension, sedating medications and home hazards are all listed predisposing risks, which is why recurrent falls call for a multifactorial assessment with interventions matched to its findings."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Treating an acute fall injury leaves the underlying predisposition unaddressed, and 36% to 50% of older ED fall patients experience a recurrent fall, ED revisit, or death within 1 year. **Fall risk is complex and multifactorial, spanning intrinsic factors such as disequilibrium and orthostatic hypotension alongside sedating medications and home environmental hazards.**\n"
+        "text": "An emergency visit for a fall is often the patient's only medical contact and a chance to prevent the next injury: 36% to 50% of older adults seen after an initial fall have a recurrent fall, ED revisit or death within 1 year. **Falls are complex and multifactorial: predisposing risks include disequilibrium, visual deficits, dysrhythmia and orthostatic hypotension, joint disease, dementia or Parkinson disease, deconditioning, sedating medications and alcohol, and home hazards such as rugs, stairs and poor lighting.** Recurrent fallers are at high risk and should be offered a multifactorial falls risk assessment leading to personalised interventions across several domains. Trial results are mixed: individualized prevention in the pragmatic STRIDE trial did not prevent the first injurious fall, and ED-based deprescribing did not reduce falls at 1 year, whereas a brief individualized physical therapy and pharmacy intervention during the ED visit reduced overall and fall-related revisits at 6 months.\n\nAn 85-year-old with recurrent falls is at high risk, and the stem asks what is true about secondary prevention: that risk is multifactorial, with balance, orthostatic hypotension, medications and home hazards each among the predisposing factors.\n"
       },
       {
         "options": [
@@ -46664,7 +46664,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 213–215, 217, Figure 15-5 and Table 15-4."
+        "text": "\nTrap: “deprescribing reduced falls” borrows the success of the combined pharmacy and physical therapy intervention, which reduced ED revisits; deprescribing alone did not reduce falls.\n\nReference · Hazzard 8e, pp. 213–215, 217, Figure 15-5, Table 15-4. Boyé et al., Age Ageing 2017. Goldberg et al., Ann Emerg Med 2020. Carpenter et al., Acad Emerg Med 2015. World Falls Guidelines, Age Ageing 2022."
       }
     ],
     "content_changed": true
@@ -46869,7 +46869,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Adults over age 65 account for more than 30% of emergency department observation unit admissions, disproportionate to their overall ED volume. **An ED observation unit offers an alternative to inpatient admission by providing time to evaluate therapeutic response, obtain additional testing or consultations, and facilitate care transitions.**\n\n**A. Provide time to assess treatment response and further evaluation.** Short-term observation lets clinicians monitor response to acute treatment, complete focused testing or consultations, and arrange safe care transitions without requiring a dedicated geriatric ED.\n**B. Provide long-term accommodation with daily nursing care and supervision.** Ongoing residential nursing care belongs to long-term care facilities rather than a brief ED observation unit designed for short-term disposition decisions.\n**C. Provide prolonged rehabilitation after an acute inpatient hospital stay.** Sustained post-acute rehabilitation occurs in dedicated rehabilitation settings; observation can help arrange transitions rather than deliver prolonged inpatient rehabilitation.\n**D. Provide continuing intensive care for established multiple-organ failure.** Unstable patients with multiorgan failure require intensive care unit support, whereas observation units serve medically stable patients needing further evaluation and transition planning.\n\nReference · Hazzard 8e, p. 218.",
+    "explanation": "An emergency department observation unit is an area of the ED for patients who need further interventions, testing or monitoring but do not meet criteria for an inpatient stay. **The observation unit is an alternative to hospital admission: it gives time to evaluate the response to therapy, obtain additional testing or consultations, and facilitate the transition of care.** Adults over 65 already account for more than 30% of observation-unit admissions, out of proportion to their share of ED visits (30.6% of observation patients against 19.7% of ED visits in a US national dataset), and for an older patient the extra time can also cover home situation, cognition, fall risk and discharge safety. A geriatric observation unit, a focused-practitioner model or a site opinion leader are alternatives for hospitals that lack the resources for a dedicated geriatric ED.\n\nThe stem asks what an observation unit does for an older patient. Its defining features are a short stay, acute care and a decision point: watching the response to treatment, completing the work-up and arranging a safe discharge or admission. Long-term residence, rehabilitation programs and intensive care are delivered elsewhere.\n\n**A. Provide time to assess treatment response and further evaluation.** This is the observation unit's role: short-stay monitoring of the response to treatment, completion of tests or consultations, and planning of the next setting, sparing an admission that for older adults carries risks such as functional decline and delirium.\n**B. Provide long-term accommodation with daily nursing care.** That is residential long-term nursing care. An observation unit is a short-stay area of the ED whose patients leave by discharge or admission (35.6% were admitted from observation in the same national dataset), not a place to live.\n**C. Provide prolonged rehabilitation after a hospital stay.** Post-acute rehabilitation follows an inpatient stay, whereas observation comes before any admission. Physical therapy and geriatric consultation can be fitted into an observation stay, but as part of a short evaluation, not as a rehabilitation program.\n**D. Provide continuing intensive care for multiple-organ failure.** Multiple-organ failure needs a critical care unit, a separate level of hospital care; observation units take patients who need further monitoring or testing without meeting criteria for an inpatient stay at all.\n\nTrap: “observation” suggests ongoing supervision, as on a nursing ward; in emergency care it means a short stay that ends in discharge or admission.\n\nReference · Hazzard 8e, p. 218. Southerland et al., Am J Emerg Med 2019. Harrison 22e, p. 3.",
     "ref": "Hazzard Ch 15 — EMERGENCY DEPARTMENT CARE",
     "images": [],
     "topic": 39,
@@ -46893,34 +46893,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Provide time to assess treatment response and further evaluation.** Short-term observation lets clinicians monitor response to acute treatment, complete focused testing or consultations, and arrange safe care transitions without requiring a dedicated geriatric ED."
+          "body": ". Provide time to assess treatment response and further evaluation.** This is the observation unit's role: short-stay monitoring of the response to treatment, completion of tests or consultations, and planning of the next setting, sparing an admission that for older adults carries risks such as functional decline and delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Provide long-term accommodation with daily nursing care and supervision.** Ongoing residential nursing care belongs to long-term care facilities rather than a brief ED observation unit designed for short-term disposition decisions."
+          "body": ". Provide long-term accommodation with daily nursing care.** That is residential long-term nursing care. An observation unit is a short-stay area of the ED whose patients leave by discharge or admission (35.6% were admitted from observation in the same national dataset), not a place to live."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Provide prolonged rehabilitation after an acute inpatient hospital stay.** Sustained post-acute rehabilitation occurs in dedicated rehabilitation settings; observation can help arrange transitions rather than deliver prolonged inpatient rehabilitation."
+          "body": ". Provide prolonged rehabilitation after a hospital stay.** Post-acute rehabilitation follows an inpatient stay, whereas observation comes before any admission. Physical therapy and geriatric consultation can be fitted into an observation stay, but as part of a short evaluation, not as a rehabilitation program."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Provide continuing intensive care for established multiple-organ failure.** Unstable patients with multiorgan failure require intensive care unit support, whereas observation units serve medically stable patients needing further evaluation and transition planning."
+          "body": ". Provide continuing intensive care for multiple-organ failure.** Multiple-organ failure needs a critical care unit, a separate level of hospital care; observation units take patients who need further monitoring or testing without meeting criteria for an inpatient stay at all."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Adults over age 65 account for more than 30% of emergency department observation unit admissions, disproportionate to their overall ED volume. **An ED observation unit offers an alternative to inpatient admission by providing time to evaluate therapeutic response, obtain additional testing or consultations, and facilitate care transitions.**\n"
+        "text": "An emergency department observation unit is an area of the ED for patients who need further interventions, testing or monitoring but do not meet criteria for an inpatient stay. **The observation unit is an alternative to hospital admission: it gives time to evaluate the response to therapy, obtain additional testing or consultations, and facilitate the transition of care.** Adults over 65 already account for more than 30% of observation-unit admissions, out of proportion to their share of ED visits (30.6% of observation patients against 19.7% of ED visits in a US national dataset), and for an older patient the extra time can also cover home situation, cognition, fall risk and discharge safety. A geriatric observation unit, a focused-practitioner model or a site opinion leader are alternatives for hospitals that lack the resources for a dedicated geriatric ED.\n\nThe stem asks what an observation unit does for an older patient. Its defining features are a short stay, acute care and a decision point: watching the response to treatment, completing the work-up and arranging a safe discharge or admission. Long-term residence, rehabilitation programs and intensive care are delivered elsewhere.\n"
       },
       {
         "options": [
@@ -46943,7 +46943,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 218."
+        "text": "\nTrap: “observation” suggests ongoing supervision, as on a nursing ward; in emergency care it means a short stay that ends in discharge or admission.\n\nReference · Hazzard 8e, p. 218. Southerland et al., Am J Emerg Med 2019. Harrison 22e, p. 3."
       }
     ]
   },
@@ -112780,7 +112780,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Syncope provoked by tight neckwear or neck extension in a patient with coronary artery disease taking a beta-blocker suggests carotid sinus syndrome. **Monitored sequential carotid sinus massage** is the diagnostic test for carotid sinus hypersensitivity once vascular and conduction contraindications are excluded.\n\n**A. Carotid artery duplex ultrasonography.** Carotid artery imaging is discouraged for syncope evaluation and does not assess reflex bradycardia or hypotension.\n**B. Monitored sequential carotid sinus massage.** Performed sequentially on each side for 5 to 10 seconds with blood-pressure and heart-rate monitoring, it diagnoses carotid sinus hypersensitivity when asystole ≥3 seconds and/or systolic BP fall >50 mm Hg occurs.\n**C. 24-hour Holter monitoring.** Ambulatory 24-hour ECG has a low diagnostic yield (1% to 2% in unselected populations) and does not reproduce neck-triggered carotid baroreceptor stimulation.\n**D. Head-up tilt-table testing.** Tilt studies evaluate postural and neurohumoral responses in unexplained syncope rather than directly testing carotid sinus sensitivity.\n\nReference · Hazzard 8e, pp. 669, 671–672.",
+    "explanation": "Stretching the baroreceptors of the carotid sinus, at the carotid bifurcation, activates parasympathetic and suppresses sympathetic outflow, causing bradycardia, vasodilation and hypotension. An exaggerated response, carotid sinus hypersensitivity, increases with age, mainly in men with atherosclerosis; coronary disease, hypertension, digoxin, beta-blockers and alpha-methyldopa raise susceptibility, and head turning or tight neckwear can trigger it. Each carotid sinus is massaged in turn for 5 to 10 seconds, supine and upright, under heart-rate and blood-pressure monitoring. **Carotid sinus hypersensitivity is a pause of 3 seconds or more (cardioinhibitory) and/or a systolic fall of 50 mm Hg or more (vasodepressor); when it reproduces syncope or presyncope it is carotid sinus syndrome.** Massage is avoided after a transient ischemic attack, stroke or myocardial infarction in the prior 3 months and with a carotid bruit or heart block.\n\nDizziness with high collars and necklaces and a faint during head positioning at the salon basin point to pressure on the carotid sinus; coronary disease, hypertension and metoprolol raise susceptibility. No bruit, focal signs, conduction block or other cause: massage is indicated and nothing argues against it.\n\n**A. Carotid artery duplex ultrasonography.** Duplex grades carotid stenosis; it does not test baroreceptor sensitivity, so it neither reproduces nor diagnoses this reflex. Carotid imaging is discouraged in syncope and routine Doppler before massage is not recommended; duplex is the test when carotid stenosis is the question.\n**B. Monitored sequential carotid sinus massage.** It reproduces the neck trigger under monitoring and separates cardioinhibitory from vasodepressor responses; reproduced symptoms make it carotid sinus syndrome, and a cardioinhibitory response points to dual-chamber pacing.\n**C. Twenty-four-hour Holter monitoring.** Tempting in a patient on a beta-blocker with coronary disease, but a 24-hour recording has a diagnostic yield of only 1% to 2% in unselected populations and suits daily or almost daily episodes. Her one faint was situational, and a recorder does not stimulate the carotid sinus.\n**D. Head-up tilt-table autonomic testing.** Tilt testing studies postural and neurohumoral responses such as orthostatic hypotension, has many false positives and is reserved for unexplained syncope. It tempts because massage is also repeated upright, often on a tilt table, but tilting alone does not stimulate the carotid sinus.\n\nTrap: carotid sinus (a baroreflex) is not carotid stenosis; a neck-triggered faint calls for monitored massage, not carotid imaging or a short rhythm recording.\n\nReference · Hazzard 8e, pp. 669, 671–672, 1195. Harrison 22e, p. 161. de Lange et al., Europace 2024 and Clin Auton Res 2026.\n\nKey note: the book's syncope chapter gives the systolic criterion as a fall exceeding 50 mm Hg; its arrhythmia chapter and the newest European consortium criteria say 50 mm Hg or more (2018 ESC wording: longer than 3 seconds, more than 50 mm Hg).",
     "ref": "Hazzard 8e (marked) · p. 669, Carotid sinus hypersensitivity; p. 672, Noncardiac syncope",
     "images": [],
     "topic": 46,
@@ -112803,34 +112803,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Carotid artery duplex ultrasonography.** Carotid artery imaging is discouraged for syncope evaluation and does not assess reflex bradycardia or hypotension."
+          "body": ". Carotid artery duplex ultrasonography.** Duplex grades carotid stenosis; it does not test baroreceptor sensitivity, so it neither reproduces nor diagnoses this reflex. Carotid imaging is discouraged in syncope and routine Doppler before massage is not recommended; duplex is the test when carotid stenosis is the question."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Monitored sequential carotid sinus massage.** Performed sequentially on each side for 5 to 10 seconds with blood-pressure and heart-rate monitoring, it diagnoses carotid sinus hypersensitivity when asystole ≥3 seconds and/or systolic BP fall >50 mm Hg occurs."
+          "body": ". Monitored sequential carotid sinus massage.** It reproduces the neck trigger under monitoring and separates cardioinhibitory from vasodepressor responses; reproduced symptoms make it carotid sinus syndrome, and a cardioinhibitory response points to dual-chamber pacing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 24-hour Holter monitoring.** Ambulatory 24-hour ECG has a low diagnostic yield (1% to 2% in unselected populations) and does not reproduce neck-triggered carotid baroreceptor stimulation."
+          "body": ". Twenty-four-hour Holter monitoring.** Tempting in a patient on a beta-blocker with coronary disease, but a 24-hour recording has a diagnostic yield of only 1% to 2% in unselected populations and suits daily or almost daily episodes. Her one faint was situational, and a recorder does not stimulate the carotid sinus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Head-up tilt-table testing.** Tilt studies evaluate postural and neurohumoral responses in unexplained syncope rather than directly testing carotid sinus sensitivity."
+          "body": ". Head-up tilt-table autonomic testing.** Tilt testing studies postural and neurohumoral responses such as orthostatic hypotension, has many false positives and is reserved for unexplained syncope. It tempts because massage is also repeated upright, often on a tilt table, but tilting alone does not stimulate the carotid sinus."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Syncope provoked by tight neckwear or neck extension in a patient with coronary artery disease taking a beta-blocker suggests carotid sinus syndrome. **Monitored sequential carotid sinus massage** is the diagnostic test for carotid sinus hypersensitivity once vascular and conduction contraindications are excluded.\n"
+        "text": "Stretching the baroreceptors of the carotid sinus, at the carotid bifurcation, activates parasympathetic and suppresses sympathetic outflow, causing bradycardia, vasodilation and hypotension. An exaggerated response, carotid sinus hypersensitivity, increases with age, mainly in men with atherosclerosis; coronary disease, hypertension, digoxin, beta-blockers and alpha-methyldopa raise susceptibility, and head turning or tight neckwear can trigger it. Each carotid sinus is massaged in turn for 5 to 10 seconds, supine and upright, under heart-rate and blood-pressure monitoring. **Carotid sinus hypersensitivity is a pause of 3 seconds or more (cardioinhibitory) and/or a systolic fall of 50 mm Hg or more (vasodepressor); when it reproduces syncope or presyncope it is carotid sinus syndrome.** Massage is avoided after a transient ischemic attack, stroke or myocardial infarction in the prior 3 months and with a carotid bruit or heart block.\n\nDizziness with high collars and necklaces and a faint during head positioning at the salon basin point to pressure on the carotid sinus; coronary disease, hypertension and metoprolol raise susceptibility. No bruit, focal signs, conduction block or other cause: massage is indicated and nothing argues against it.\n"
       },
       {
         "options": [
@@ -112853,7 +112853,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 669, 671–672."
+        "text": "\nTrap: carotid sinus (a baroreflex) is not carotid stenosis; a neck-triggered faint calls for monitored massage, not carotid imaging or a short rhythm recording.\n\nReference · Hazzard 8e, pp. 669, 671–672, 1195. Harrison 22e, p. 161. de Lange et al., Europace 2024 and Clin Auton Res 2026.\n\nKey note: the book's syncope chapter gives the systolic criterion as a fall exceeding 50 mm Hg; its arrhythmia chapter and the newest European consortium criteria say 50 mm Hg or more (2018 ESC wording: longer than 3 seconds, more than 50 mm Hg)."
       }
     ],
     "content_changed": true
@@ -150395,7 +150395,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Typical atrial flutter is a reentrant atrial rhythm with a critical right atrial passage. **The cavotricuspid isthmus lies between the inferior vena cava and the tricuspid valve**, and ablating it achieves greater than 90%–95% success.\n\n**A. Pulmonary vein openings.** These are left atrial ablation targets in atrial fibrillation rather than the typical flutter circuit.\n**B. Sinus node to superior vena cava.** This superior right atrial region does not form the narrow isthmus of typical atrial flutter.\n**C. Inferior vena cava to tricuspid valve.** Hazzard identifies the inferior vena cava–tricuspid isthmus as the critical conduction pathway for typical atrial flutter.\n**D. Conduction bundle to ventricular apex.** Ventricular conduction tissue lies outside the atrial flutter reentry circuit.\n\nReference · Hazzard 8e, p. 1206, Atrial Flutter.",
+    "explanation": "Typical atrial flutter is a macroreentrant right atrial tachycardia: the wavefront circles the tricuspid valve annulus, bounded in front by the annulus and behind by the inferior vena cava and the Eustachian ridge, and passes through the strip of atrium between the inferior vena cava and the tricuspid annulus, the cavotricuspid isthmus. Usually counterclockwise, it gives negative sawtooth flutter waves in II, III and aVF at an atrial rate typically of 240–300 beats/min. **Because the isthmus is the critical conduction pathway, ablation across it interrupts the circuit, with a success rate of more than 90% to 95% and complications in fewer than 1% to 2%.** Flutter commonly coexists with atrial fibrillation, up to half of patients develop atrial arrhythmias (mostly atrial fibrillation) after isthmus ablation, and stroke prevention follows the same approach as in atrial fibrillation.\n\nThe stem names typical flutter and asks for the critical pathway that ablation targets. Typical flutter is a right atrial loop around the tricuspid annulus, so its critical pathway is the isthmus between the inferior vena cava and the tricuspid valve; left atrial, upper right atrial and ventricular structures lie outside that loop.\n\n**A. Pulmonary vein openings.** Pulmonary vein ectopy triggers atrial fibrillation, and atrial fibrillation ablation isolates the left atrial tissue around the pulmonary vein antra. It tempts because flutter and fibrillation so often coexist (one recent study even used pulmonary vein isolation as first-line flutter therapy), but the typical flutter loop itself runs around the tricuspid annulus in the right atrium.\n**B. Sinus node to superior vena cava.** The sinus node sits at the junction of the right atrium and superior vena cava, on the crista terminalis, where sinus rhythm starts and some focal atrial tachycardias arise. The flutter loop lies at the opposite, inferior end of the right atrium.\n**C. Inferior vena cava to tricuspid valve.** This cavotricuspid isthmus is the critical conduction pathway that every typical flutter wavefront crosses, which makes it the ablation target.\n**D. Conduction bundle to ventricular apex.** This is ventricular conduction tissue, outside the atria where the flutter loop is confined; reentry in a diseased Purkinje system underlies some ventricular tachycardias, which is where this tissue would matter.\n\nTrap: flutter and atrial fibrillation travel together, but their ablation targets differ: the right atrial cavotricuspid isthmus for typical flutter, the left atrial pulmonary veins for atrial fibrillation.\n\nReference · Hazzard 8e, p. 1206. Harrison 22e, pp. 1935, 1937, 1943–1944, 1946–1947, 1952, 1963.",
     "ref": "Hazzard Ch 77 — CARDIAC ARRHYTHMIAS",
     "images": [],
     "topic": 41,
@@ -150416,34 +150416,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pulmonary vein openings.** These are left atrial ablation targets in atrial fibrillation rather than the typical flutter circuit."
+          "body": ". Pulmonary vein openings.** Pulmonary vein ectopy triggers atrial fibrillation, and atrial fibrillation ablation isolates the left atrial tissue around the pulmonary vein antra. It tempts because flutter and fibrillation so often coexist (one recent study even used pulmonary vein isolation as first-line flutter therapy), but the typical flutter loop itself runs around the tricuspid annulus in the right atrium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sinus node to superior vena cava.** This superior right atrial region does not form the narrow isthmus of typical atrial flutter."
+          "body": ". Sinus node to superior vena cava.** The sinus node sits at the junction of the right atrium and superior vena cava, on the crista terminalis, where sinus rhythm starts and some focal atrial tachycardias arise. The flutter loop lies at the opposite, inferior end of the right atrium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inferior vena cava to tricuspid valve.** Hazzard identifies the inferior vena cava–tricuspid isthmus as the critical conduction pathway for typical atrial flutter."
+          "body": ". Inferior vena cava to tricuspid valve.** This cavotricuspid isthmus is the critical conduction pathway that every typical flutter wavefront crosses, which makes it the ablation target."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Conduction bundle to ventricular apex.** Ventricular conduction tissue lies outside the atrial flutter reentry circuit."
+          "body": ". Conduction bundle to ventricular apex.** This is ventricular conduction tissue, outside the atria where the flutter loop is confined; reentry in a diseased Purkinje system underlies some ventricular tachycardias, which is where this tissue would matter."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Typical atrial flutter is a reentrant atrial rhythm with a critical right atrial passage. **The cavotricuspid isthmus lies between the inferior vena cava and the tricuspid valve**, and ablating it achieves greater than 90%–95% success.\n"
+        "text": "Typical atrial flutter is a macroreentrant right atrial tachycardia: the wavefront circles the tricuspid valve annulus, bounded in front by the annulus and behind by the inferior vena cava and the Eustachian ridge, and passes through the strip of atrium between the inferior vena cava and the tricuspid annulus, the cavotricuspid isthmus. Usually counterclockwise, it gives negative sawtooth flutter waves in II, III and aVF at an atrial rate typically of 240–300 beats/min. **Because the isthmus is the critical conduction pathway, ablation across it interrupts the circuit, with a success rate of more than 90% to 95% and complications in fewer than 1% to 2%.** Flutter commonly coexists with atrial fibrillation, up to half of patients develop atrial arrhythmias (mostly atrial fibrillation) after isthmus ablation, and stroke prevention follows the same approach as in atrial fibrillation.\n\nThe stem names typical flutter and asks for the critical pathway that ablation targets. Typical flutter is a right atrial loop around the tricuspid annulus, so its critical pathway is the isthmus between the inferior vena cava and the tricuspid valve; left atrial, upper right atrial and ventricular structures lie outside that loop.\n"
       },
       {
         "options": [
@@ -150466,7 +150466,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1206, Atrial Flutter."
+        "text": "\nTrap: flutter and atrial fibrillation travel together, but their ablation targets differ: the right atrial cavotricuspid isthmus for typical flutter, the left atrial pulmonary veins for atrial fibrillation.\n\nReference · Hazzard 8e, p. 1206. Harrison 22e, pp. 1935, 1937, 1943–1944, 1946–1947, 1952, 1963."
       }
     ]
   },
@@ -252208,7 +252208,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Performance-based ED dementia screens such as the AMT4 and Ottawa 3DY often yield false-negative results in highly educated adults who compensate on brief bedside tasks. **The caregiver-administered AD8 (cAD8) avoids this limitation by asking a knowledgeable care partner about cognitive decline from baseline over the preceding several years.**\n\n**A. Repeat the AMT4 later in the visit to establish a diagnosis.** Emergency dementia screening instruments are not diagnostic for dementia (positive likelihood ratios 1–4 against imperfect criterion standards), and repeating a brief orientation test still risks false negatives in highly educated patients.\n**B. Administer the caregiver AD8 to capture informant-reported decline.** The cAD8 evaluates eight everyday domains—including managing finances and repeating stories—without requiring patient performance testing; two or more affirmative responses indicate high dementia risk and prompt adapted discharge and transition planning.\n**C. Admit the patient because ED dementia screens guide admission.** Reflexive hospital admission is not appropriate for an otherwise medically stabilized patient, and dementia screening alone does not identify a cohort more likely to benefit from admission.\n**D. Reassure the family because normal AMT4 and Ottawa 3DY scores exclude dementia.** Both instruments frequently miss impairment in highly educated individuals, and ED dementia screens carry modest negative likelihood ratios (0.17–0.39) rather than ruling out disease.\n\nReference · Hazzard 8e, pp. 212–213, Figure 15-3.",
+    "explanation": "With delirium excluded, about 31% of emergency department patients over 65 still raise concern for dementia, and this impairment, recognized or not, is linked to longer stays, falls, admissions and return visits. Three brief screens are favored: the Abbreviated Mental Test-4 (age, birthday, this place, year; any error is high risk), the Ottawa 3DY (day, date, “world” backward, year; one incorrect response is consistent with dementia) and the caregiver AD8 (cAD8), in which a reliable informant answers eight yes/no questions about change over the last several years caused by thinking and memory problems, 1 point each, a score of 2 or more meaning high risk. **The AMT4, the Ottawa 3DY and most other dementia screens often give false-negative results in highly educated people, whereas the cAD8 does not, because a knowledgeable care partner reports change from baseline instead of the patient being tested.** All are screens, not diagnoses: most have positive likelihood ratios of 1 to 4 and negative likelihood ratios of 0.17 to 0.39 against imperfect reference standards.\n\nThe retired professor scores perfectly on both bedside tests, yet his spouse reports two years of worsening trouble paying bills and repeating stories: two cAD8 items (complicated financial affairs such as paying bills; repeating questions, stories or statements), already enough for the high-risk score.\n\n**A. Repeat the AMT4 to establish a diagnosis.** An AMT4 error marks high risk, not a diagnosis, since emergency dementia screens are not diagnostic. Repeating four orientation questions he has just answered adds nothing; performance tests are where highly educated patients score falsely normal.\n**B. Administer the caregiver AD8.** The spouse is the reliable informant the cAD8 needs and her report maps onto its items; two or more affirmative answers mark high risk, so a formal evaluation should follow and his discharge instructions, medicines and follow-up must be adapted.\n**C. Admit because screens guide admission.** Reflexive admission is probably not the right response to suspected dementia in a medically stabilized patient, and screening alone does not identify who benefits from admission. A positive screen changes the discharge: will he understand and remember the instructions, medicines and follow-up plan?\n**D. Reassure because normal scores exclude dementia.** A perfect AMT4 and Ottawa 3DY are the expected false negatives in a highly educated man, and a negative screen lowers the probability of dementia without excluding it, least of all against an informant's report of decline.\n\nTrap: in a highly educated patient an informant's account of change outweighs a perfect bedside score, and a positive screen means high risk and an adapted discharge, not a diagnosis or an admission.\n\nReference · Hazzard 8e, pp. 40, 141, 212–213, Figure 15-3. Galvin et al., Neurology 2005. Carpenter et al., Acad Emerg Med 2019.",
     "ref": "Hazzard 8e Ch 15 · p213, p212",
     "images": [],
     "topic": 39,
@@ -252231,34 +252231,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat the AMT4 later in the visit to establish a diagnosis.** Emergency dementia screening instruments are not diagnostic for dementia (positive likelihood ratios 1–4 against imperfect criterion standards), and repeating a brief orientation test still risks false negatives in highly educated patients."
+          "body": ". Repeat the AMT4 to establish a diagnosis.** An AMT4 error marks high risk, not a diagnosis, since emergency dementia screens are not diagnostic. Repeating four orientation questions he has just answered adds nothing; performance tests are where highly educated patients score falsely normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Administer the caregiver AD8 to capture informant-reported decline.** The cAD8 evaluates eight everyday domains—including managing finances and repeating stories—without requiring patient performance testing; two or more affirmative responses indicate high dementia risk and prompt adapted discharge and transition planning."
+          "body": ". Administer the caregiver AD8.** The spouse is the reliable informant the cAD8 needs and her report maps onto its items; two or more affirmative answers mark high risk, so a formal evaluation should follow and his discharge instructions, medicines and follow-up must be adapted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Admit the patient because ED dementia screens guide admission.** Reflexive hospital admission is not appropriate for an otherwise medically stabilized patient, and dementia screening alone does not identify a cohort more likely to benefit from admission."
+          "body": ". Admit because screens guide admission.** Reflexive admission is probably not the right response to suspected dementia in a medically stabilized patient, and screening alone does not identify who benefits from admission. A positive screen changes the discharge: will he understand and remember the instructions, medicines and follow-up plan?"
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reassure the family because normal AMT4 and Ottawa 3DY scores exclude dementia.** Both instruments frequently miss impairment in highly educated individuals, and ED dementia screens carry modest negative likelihood ratios (0.17–0.39) rather than ruling out disease."
+          "body": ". Reassure because normal scores exclude dementia.** A perfect AMT4 and Ottawa 3DY are the expected false negatives in a highly educated man, and a negative screen lowers the probability of dementia without excluding it, least of all against an informant's report of decline."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Performance-based ED dementia screens such as the AMT4 and Ottawa 3DY often yield false-negative results in highly educated adults who compensate on brief bedside tasks. **The caregiver-administered AD8 (cAD8) avoids this limitation by asking a knowledgeable care partner about cognitive decline from baseline over the preceding several years.**\n"
+        "text": "With delirium excluded, about 31% of emergency department patients over 65 still raise concern for dementia, and this impairment, recognized or not, is linked to longer stays, falls, admissions and return visits. Three brief screens are favored: the Abbreviated Mental Test-4 (age, birthday, this place, year; any error is high risk), the Ottawa 3DY (day, date, “world” backward, year; one incorrect response is consistent with dementia) and the caregiver AD8 (cAD8), in which a reliable informant answers eight yes/no questions about change over the last several years caused by thinking and memory problems, 1 point each, a score of 2 or more meaning high risk. **The AMT4, the Ottawa 3DY and most other dementia screens often give false-negative results in highly educated people, whereas the cAD8 does not, because a knowledgeable care partner reports change from baseline instead of the patient being tested.** All are screens, not diagnoses: most have positive likelihood ratios of 1 to 4 and negative likelihood ratios of 0.17 to 0.39 against imperfect reference standards.\n\nThe retired professor scores perfectly on both bedside tests, yet his spouse reports two years of worsening trouble paying bills and repeating stories: two cAD8 items (complicated financial affairs such as paying bills; repeating questions, stories or statements), already enough for the high-risk score.\n"
       },
       {
         "options": [
@@ -252281,7 +252281,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 212–213, Figure 15-3."
+        "text": "\nTrap: in a highly educated patient an informant's account of change outweighs a perfect bedside score, and a positive screen means high risk and an adapted discharge, not a diagnosis or an admission.\n\nReference · Hazzard 8e, pp. 40, 141, 212–213, Figure 15-3. Galvin et al., Neurology 2005. Carpenter et al., Acad Emerg Med 2019."
       }
     ],
     "content_changed": true
@@ -258468,7 +258468,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "As total cardiomyocyte number declines across the lifespan, **surviving myocytes enlarge and become much more heterogeneous in size**, and the largest cells are the most vulnerable to stress. Because myocyte loss exceeds cellular repopulation, compensatory hypertrophy helps preserve myocardial mass despite fewer total cells.\n\n**A. Uniform shrinkage** — Remaining cardiomyocytes increase in size and size variability rather than shrinking uniformly.\n**B. Hypertrophy with greater heterogeneity** — Remaining myocytes enlarge and show marked size variability as total cell count falls.\n**C. Uniform enlargement and stress resistance** — Aged myocardium becomes more variable in cell size, and the largest hypertrophied myocytes are actually the most vulnerable to stress.\n**D. Unchanged size with full repopulation** — Myocyte loss outpaces stem-cell repopulation, with total cardiomyocyte number potentially falling by 50% across the lifespan while remaining cells hypertrophy.\n\nReference · Hazzard 8e, Ch 73, p. 1116.",
+    "explanation": "Cardiomyocytes are lost with age faster than the heart can replace them: oxidative stress and mitochondrial damage trigger cell death by necrosis, apoptosis and autophagy, while human renewal is slow, 1% of cardiomyocytes a year at age 25 falling to 0.45% at 75. Across the lifespan the total number of cardiomyocytes may fall by 50% in healthy human and animal hearts. **The remaining myocytes increase in size and become much more variable in size, and the largest cells are also the most vulnerable to stress.** Myocyte hypertrophy is also part of the heart's response to the stiffer arteries and higher afterload of aging.\n\nThe stem pairs a falling cell count with the fate of the survivors. Fewer cells do not mean smaller cells: the survivors hypertrophy, and because the most recently formed myocytes are thought to be the smallest while older ones keep enlarging, the spread of sizes widens. Size goes up and uniformity goes down.\n\n**A. Uniform shrinkage.** This reverses both changes: in an autopsy series of aging hearts, left ventricular myocyte volume rose by 110 cubic micrometres a year, and sizes diverge rather than converge. It tempts because a falling cell count sounds like atrophy, but the loss is met by hypertrophy of the remaining cells.\n**B. Enlarge and become more heterogeneous.** Both halves match: the remaining cardiomyocytes are larger and much more variable in size, and in mouse hearts myocyte size heterogeneity increases dramatically with age.\n**C. Uniform enlargement and lower stress vulnerability.** Enlargement is right, but the rest is reversed: the population becomes more heterogeneous, not uniform, and the largest cells are the most vulnerable to stress, so hypertrophy does not buy stress resistance.\n**D. Unchanged size with stem-cell repopulation.** Replacement does not keep pace with loss: renewal slows with age and fewer than 50% of human cardiomyocytes are exchanged over a normal life span, so the total number falls. The survivors do not stay the same size; they hypertrophy.\n\nTrap: “fewer cells” invites “smaller cells”; the aging heart has fewer but larger and more unequal myocytes, and the biggest are the most fragile.\n\nReference · Hazzard 8e, pp. 1116, 1195. Olivetti et al., Circ Res 1991. Bergmann et al., Science 2009.",
     "ref": "Hazzard 8e Ch 73 · p1116",
     "images": [],
     "topic": 17,
@@ -258483,34 +258483,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Uniform shrinkage** — Remaining cardiomyocytes increase in size and size variability rather than shrinking uniformly."
+          "body": ". Uniform shrinkage.** This reverses both changes: in an autopsy series of aging hearts, left ventricular myocyte volume rose by 110 cubic micrometres a year, and sizes diverge rather than converge. It tempts because a falling cell count sounds like atrophy, but the loss is met by hypertrophy of the remaining cells."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypertrophy with greater heterogeneity** — Remaining myocytes enlarge and show marked size variability as total cell count falls."
+          "body": ". Enlarge and become more heterogeneous.** Both halves match: the remaining cardiomyocytes are larger and much more variable in size, and in mouse hearts myocyte size heterogeneity increases dramatically with age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Uniform enlargement and stress resistance** — Aged myocardium becomes more variable in cell size, and the largest hypertrophied myocytes are actually the most vulnerable to stress."
+          "body": ". Uniform enlargement and lower stress vulnerability.** Enlargement is right, but the rest is reversed: the population becomes more heterogeneous, not uniform, and the largest cells are the most vulnerable to stress, so hypertrophy does not buy stress resistance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unchanged size with full repopulation** — Myocyte loss outpaces stem-cell repopulation, with total cardiomyocyte number potentially falling by 50% across the lifespan while remaining cells hypertrophy."
+          "body": ". Unchanged size with stem-cell repopulation.** Replacement does not keep pace with loss: renewal slows with age and fewer than 50% of human cardiomyocytes are exchanged over a normal life span, so the total number falls. The survivors do not stay the same size; they hypertrophy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "As total cardiomyocyte number declines across the lifespan, **surviving myocytes enlarge and become much more heterogeneous in size**, and the largest cells are the most vulnerable to stress. Because myocyte loss exceeds cellular repopulation, compensatory hypertrophy helps preserve myocardial mass despite fewer total cells.\n"
+        "text": "Cardiomyocytes are lost with age faster than the heart can replace them: oxidative stress and mitochondrial damage trigger cell death by necrosis, apoptosis and autophagy, while human renewal is slow, 1% of cardiomyocytes a year at age 25 falling to 0.45% at 75. Across the lifespan the total number of cardiomyocytes may fall by 50% in healthy human and animal hearts. **The remaining myocytes increase in size and become much more variable in size, and the largest cells are also the most vulnerable to stress.** Myocyte hypertrophy is also part of the heart's response to the stiffer arteries and higher afterload of aging.\n\nThe stem pairs a falling cell count with the fate of the survivors. Fewer cells do not mean smaller cells: the survivors hypertrophy, and because the most recently formed myocytes are thought to be the smallest while older ones keep enlarging, the spread of sizes widens. Size goes up and uniformity goes down.\n"
       },
       {
         "options": [
@@ -258533,7 +258533,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch 73, p. 1116."
+        "text": "\nTrap: “fewer cells” invites “smaller cells”; the aging heart has fewer but larger and more unequal myocytes, and the biggest are the most fragile.\n\nReference · Hazzard 8e, pp. 1116, 1195. Olivetti et al., Circ Res 1991. Bergmann et al., Science 2009."
       }
     ],
     "content_changed": true,
@@ -258562,7 +258562,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "A sigmoid (senile) septum is mild disproportionate thickening of the basal ventricular septum that **can confound the echocardiographic diagnosis of hypertrophic cardiomyopathy**. This finding is common in older adults without apparent heart disease and may reflect hypertension rather than biological aging alone.\n\n**A. Focal basal thinning mimicking infarct** — A sigmoid septum involves disproportionate thickening rather than thinning of the basal septum.\n**B. Confounding hypertrophic cardiomyopathy** — Basal septal prominence can resemble asymmetric septal hypertrophy and requires correlation with clinical context and overall wall geometry.\n**C. Diffuse thinning obscuring ejection fraction** — The septum thickens rather than thins with age, and resting global left ventricular ejection fraction remains preserved.\n**D. Distinguishing aging from hypertension** — The thickening is disproportionate at the basal septum and may actually reflect hypertension rather than pure biological aging.\n\nReference · Hazzard 8e, Ch 73, p. 1119.",
+    "explanation": "With age the ventricular septum thickens at autopsy and, mildly, on echocardiography in healthy people. A frequent finding in people without apparent heart disease is mild disproportionate thickening of the basal ventricular septum, the sigmoid or senile septum, part of the typical older heart along with a shorter long axis, a smaller left ventricular cavity, a dilated right-shifted aorta and a larger left atrium. **The sigmoid septum can confound to some degree the diagnosis of hypertrophic cardiomyopathy in older patients, and the septal thickening may reflect hypertension rather than biological aging.** Hypertrophic cardiomyopathy is recognized by a septum of 15 mm or more in men or 13 mm or more in women; its patterns include asymmetric septal hypertrophy and a sigmoid-pattern septum, and it has to be told apart from severe chronic hypertension and, in older patients, from amyloidosis, which can also thicken the septum asymmetrically.\n\nThe stem asks why this finding complicates echocardiography. A disproportionately thick basal septum resembles the asymmetric septal patterns of hypertrophic cardiomyopathy, so the reader has to decide between the common septum of age and hypertension and true cardiomyopathy; the options turn on thickening versus thinning.\n\n**A. Focal thinning mimicking infarction.** The sigmoid septum is a thickening, not a thinning. Regional thinning with a wall-motion abnormality in a coronary territory, reflecting scar, is what suggests an old infarct.\n**B. Confounding hypertrophic cardiomyopathy.** This is the interpretive problem: a disproportionately thick basal septum looks like the asymmetric pattern of hypertrophic cardiomyopathy, yet it is frequent in older hearts without apparent heart disease.\n**C. Diffuse thinning obscuring ejection fraction.** The septum thickens rather than thins with age, and most studies show no substantial change in resting ejection fraction with aging. Global wall thinning with dilatation and dysfunction describes a nonischemic dilated cardiomyopathy instead.\n**D. Symmetric thickening separating aging from hypertension.** The sigmoid septum is disproportionate, not symmetric, and it does not separate aging from hypertension, because the thickening itself may reflect hypertension; the cardiomyopathy work-up has to tell septal thickening from severe chronic hypertension for the same reason.\n\nTrap: a basal septal bulge is common in older people without heart disease yet looks like asymmetric septal hypertrophy; it proves neither hypertrophic cardiomyopathy nor pure aging.\n\nReference · Hazzard 8e, pp. 1116, 1119, 1121, Table 73-1, Figure 73-3. Harrison 22e, pp. 1882, 2002.",
     "ref": "Hazzard 8e Ch 73 · p1119",
     "images": [],
     "topic": 17,
@@ -258585,34 +258585,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Focal basal thinning mimicking infarct** — A sigmoid septum involves disproportionate thickening rather than thinning of the basal septum."
+          "body": ". Focal thinning mimicking infarction.** The sigmoid septum is a thickening, not a thinning. Regional thinning with a wall-motion abnormality in a coronary territory, reflecting scar, is what suggests an old infarct."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Confounding hypertrophic cardiomyopathy** — Basal septal prominence can resemble asymmetric septal hypertrophy and requires correlation with clinical context and overall wall geometry."
+          "body": ". Confounding hypertrophic cardiomyopathy.** This is the interpretive problem: a disproportionately thick basal septum looks like the asymmetric pattern of hypertrophic cardiomyopathy, yet it is frequent in older hearts without apparent heart disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diffuse thinning obscuring ejection fraction** — The septum thickens rather than thins with age, and resting global left ventricular ejection fraction remains preserved."
+          "body": ". Diffuse thinning obscuring ejection fraction.** The septum thickens rather than thins with age, and most studies show no substantial change in resting ejection fraction with aging. Global wall thinning with dilatation and dysfunction describes a nonischemic dilated cardiomyopathy instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Distinguishing aging from hypertension** — The thickening is disproportionate at the basal septum and may actually reflect hypertension rather than pure biological aging."
+          "body": ". Symmetric thickening separating aging from hypertension.** The sigmoid septum is disproportionate, not symmetric, and it does not separate aging from hypertension, because the thickening itself may reflect hypertension; the cardiomyopathy work-up has to tell septal thickening from severe chronic hypertension for the same reason."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "A sigmoid (senile) septum is mild disproportionate thickening of the basal ventricular septum that **can confound the echocardiographic diagnosis of hypertrophic cardiomyopathy**. This finding is common in older adults without apparent heart disease and may reflect hypertension rather than biological aging alone.\n"
+        "text": "With age the ventricular septum thickens at autopsy and, mildly, on echocardiography in healthy people. A frequent finding in people without apparent heart disease is mild disproportionate thickening of the basal ventricular septum, the sigmoid or senile septum, part of the typical older heart along with a shorter long axis, a smaller left ventricular cavity, a dilated right-shifted aorta and a larger left atrium. **The sigmoid septum can confound to some degree the diagnosis of hypertrophic cardiomyopathy in older patients, and the septal thickening may reflect hypertension rather than biological aging.** Hypertrophic cardiomyopathy is recognized by a septum of 15 mm or more in men or 13 mm or more in women; its patterns include asymmetric septal hypertrophy and a sigmoid-pattern septum, and it has to be told apart from severe chronic hypertension and, in older patients, from amyloidosis, which can also thicken the septum asymmetrically.\n\nThe stem asks why this finding complicates echocardiography. A disproportionately thick basal septum resembles the asymmetric septal patterns of hypertrophic cardiomyopathy, so the reader has to decide between the common septum of age and hypertension and true cardiomyopathy; the options turn on thickening versus thinning.\n"
       },
       {
         "options": [
@@ -258635,7 +258635,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch 73, p. 1119."
+        "text": "\nTrap: a basal septal bulge is common in older people without heart disease yet looks like asymmetric septal hypertrophy; it proves neither hypertrophic cardiomyopathy nor pure aging.\n\nReference · Hazzard 8e, pp. 1116, 1119, 1121, Table 73-1, Figure 73-3. Harrison 22e, pp. 1882, 2002."
       }
     ],
     "content_changed": true
