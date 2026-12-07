@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v515",
+      "date": "2026-12-08",
+      "changes": [
+        "Carried corrections: bezlotoxumab marked discontinued, the Listeria age cut-off and HSV encephalitis course taught from current guidelines, the MRA potassium rule's newer European wording, topic filing for the HIT and ALS questions, and clearer screen-reader names in private question packs."
+      ]
+    },
+    {
       "version": "v514",
       "date": "2026-12-08",
       "changes": [

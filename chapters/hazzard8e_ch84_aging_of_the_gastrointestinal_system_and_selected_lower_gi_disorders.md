@@ -178,6 +178,8 @@ Colonoscopy, or more often flexible sigmoidoscopy, may be helpful in making the 
 
 > *[sic — The diluent volume is approximately 100 mL normal saline. IDSA/SHEA describes rectal vancomycin 500 mg in that volume every six hours as a retention enema when ileus complicates fulminant CDI.]* [IDSA/SHEA CDI guideline, 2017](https://www.idsociety.org/practice-guideline/clostridium-difficile/).
 
+> Current practice (not the book): bezlotoxumab was adjunctive therapy, given during antibiotic treatment of CDI to patients at high risk of recurrence (Harrison 22e, p. 1085, Table 139-2), not a treatment for refractory disease; it is now listed as discontinued in the FDA Drug Shortages database (accessed 07.12.2026). [FDA Drug Shortages database, bezlotoxumab injection](https://www.accessdata.fda.gov/scripts/drugshortages/default.cfm).
+
 ![Figure 84-3](hazzard8e_ch84_figure-84-3_p1305.webp)
 
 *FIGURE 84-3. Pseudomembranes.*
