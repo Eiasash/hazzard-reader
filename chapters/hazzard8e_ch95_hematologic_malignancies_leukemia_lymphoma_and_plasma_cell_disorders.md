@@ -74,6 +74,8 @@ Selection of treatment for patients with MDS depends not only on disease risk st
 
 > **[sic]** In IPSS-R the neutrophil cutoff is 0.8 × 10⁹/L (800 cells/µL) and the platelet cutoffs are 100 and 50 × 10⁹/L (100,000 and 50,000 cells/µL). Table 95-1 labels both rows cells/µL but displays the scaled numerical cutoffs (≥ 100, 50–100, < 50 and ≥ 0.8, < 0.8). [Greenberg et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22740453/).
 
+> *[sic — Table 95-1 prints the lowest marrow-blast band as “< 2” and the hemoglobin band scoring 0 as “> 10”, so a value of exactly 2% or 10 g/dL falls in no band; the IPSS-R bands are ≤ 2% blasts and ≥ 10 g/dL hemoglobin (Harrison 22e, Table 107-7, p. 817).]*
+
 *Table 95-1, printed p. 1485.*
 
 requiring assistance with instrumental activities of daily living (IADLs), impaired cognition, or mobility limitation were associated with higher likelihood to discontinue therapy early. Studies evaluating strategies for assessing frailty among MDS patients are presented in Table 95-3. Use of geriatric assessment and frailty screening can assist in treatment decision-making and guide supportive care.
