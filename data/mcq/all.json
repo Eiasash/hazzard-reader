@@ -300466,5 +300466,925 @@
         "text": "\nTrap: Protein restriction sounds logical for an ammonia-driven state, but it worsens protein catabolism and is discouraged.\n\nReference · Harrison 22e, ch. 355, pp. 2716–2717; Hazzard 8e, p. 1343; KASL guideline on cirrhosis, varices and hepatic encephalopathy, 2020; ESPEN guideline on clinical nutrition in liver disease, 2019, rec. 54."
       }
     ]
+  },
+  {
+    "id": "mcq-bcfe0cc9b13568ab59e1724d",
+    "sourceIndex": 5246,
+    "kind": "practice",
+    "q": "A 74-year-old man has had slowly worsening weakness for 2 years. He has fallen three times when his knees gave way and can no longer turn a key or button his shirt. Five months ago his creatine kinase (CK) was 980 U/L (upper limit of normal 200 U/L), and a deltoid biopsy showed endomysial CD8+ T cells surrounding non-necrotic fibers, with no vacuoles described; polymyositis was diagnosed and prednisone 60 mg daily was started. His strength has not improved, and CK is now 450 U/L. There is no rash. He has atrophy of the volar forearms and medial thighs, with weakness of the finger flexors and knee extensors that is worse on the left; shoulder abduction is mildly weak, and sensation is normal. Which is the most likely diagnosis?",
+    "o": [
+      "Glucocorticoid-induced myopathy",
+      "Polymyositis resistant to glucocorticoids",
+      "Inclusion body myositis",
+      "Immune-mediated necrotizing myopathy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Inclusion body myositis (IBM) is the most common myopathy after age 50 and is more common in men. Weakness and atrophy progress slowly, are often asymmetric, and involve the wrist and finger flexors and the quadriceps early; CK is normal or mildly raised (usually under 10 times normal). The biopsy shares endomysial CD8+ T cells invading non-necrotic fibers with polymyositis and adds rimmed vacuoles and p62 inclusions, though the vacuoles can be missed. **IBM does not typically respond to immunotherapy, so 'polymyositis' that fails high-dose prednisone in an older adult should prompt reconsideration of IBM and a repeat biopsy.**\n\nSlow, asymmetric finger-flexor and knee-extensor weakness with forearm and thigh atrophy in a 74-year-old man is the IBM pattern, which can be specific enough for the diagnosis even when the biopsy shows no vacuoles. A CK near five times normal fits; its fall on prednisone with no gain in strength is a steroid effect, because response is judged by strength, not CK.\n\n**A. Glucocorticoid-induced myopathy.** Steroid myopathy is proximal weakness arising on a high dose, with a normal CK, cushingoid features and no membrane irritability on EMG. Here weakness predated prednisone by 2 years, involves the forearm flexors, and CK is still raised. Right for new proximal weakness on high-dose prednisone with a normal CK.\n**B. Polymyositis resistant to glucocorticoids.** Polymyositis gives symmetric proximal weakness over weeks to months and lacks a distinctive phenotype, so IBM is often mislabelled as polymyositis. Adding a second-line agent after 2–4 months without improvement is right for true polymyositis, not for this asymmetric distal-arm pattern.\n**C. Inclusion body myositis.** A repeat biopsy stained for p62 and cytochrome oxidase, or the highly specific anti-cN-1A antibodies, would support it; care then rests on physical, occupational and swallowing therapy.\n**D. Immune-mediated necrotizing myopathy.** It causes symmetric, proximal weakness with CK usually above 10 times normal, often with anti-HMGCR or anti-SRP antibodies, and necrotic fibers with few inflammatory cells. It often fails prednisone alone, but the modest CK and T cells around intact fibers fit IBM better. Right for a very high CK with symmetric proximal weakness.\n\nTrap: a falling CK on prednisone is not proof of response; glucocorticoids lower CK even when strength is unchanged.\n\nReference · Harrison 22e, ch. 377, pp. 2909–2910, 2912–2916; Harrison 22e, ch. 460, pp. 3634, 3647; Hazzard 8e, pp. 1593, 1595–1596.",
+    "ref": "Harrison 22e Ch 377 · pp. 2909–2910, 2912–2916",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch377",
+    "chapterTitle": "Harrison 22e ch. 377 – Inflammatory Myopathies",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 377 · pp. 2909–2910, 2912–2916",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 377, pp. 2909–2910, 2912–2916; Harrison 22e ch. 460 pp. 3634, 3647; Hazzard 8e pp. 1593, 1595-1596",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glucocorticoid-induced myopathy.** Steroid myopathy is proximal weakness arising on a high dose, with a normal CK, cushingoid features and no membrane irritability on EMG. Here weakness predated prednisone by 2 years, involves the forearm flexors, and CK is still raised. Right for new proximal weakness on high-dose prednisone with a normal CK."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Polymyositis resistant to glucocorticoids.** Polymyositis gives symmetric proximal weakness over weeks to months and lacks a distinctive phenotype, so IBM is often mislabelled as polymyositis. Adding a second-line agent after 2–4 months without improvement is right for true polymyositis, not for this asymmetric distal-arm pattern."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inclusion body myositis.** A repeat biopsy stained for p62 and cytochrome oxidase, or the highly specific anti-cN-1A antibodies, would support it; care then rests on physical, occupational and swallowing therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Immune-mediated necrotizing myopathy.** It causes symmetric, proximal weakness with CK usually above 10 times normal, often with anti-HMGCR or anti-SRP antibodies, and necrotic fibers with few inflammatory cells. It often fails prednisone alone, but the modest CK and T cells around intact fibers fit IBM better. Right for a very high CK with symmetric proximal weakness."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Inclusion body myositis (IBM) is the most common myopathy after age 50 and is more common in men. Weakness and atrophy progress slowly, are often asymmetric, and involve the wrist and finger flexors and the quadriceps early; CK is normal or mildly raised (usually under 10 times normal). The biopsy shares endomysial CD8+ T cells invading non-necrotic fibers with polymyositis and adds rimmed vacuoles and p62 inclusions, though the vacuoles can be missed. **IBM does not typically respond to immunotherapy, so 'polymyositis' that fails high-dose prednisone in an older adult should prompt reconsideration of IBM and a repeat biopsy.**\n\nSlow, asymmetric finger-flexor and knee-extensor weakness with forearm and thigh atrophy in a 74-year-old man is the IBM pattern, which can be specific enough for the diagnosis even when the biopsy shows no vacuoles. A CK near five times normal fits; its fall on prednisone with no gain in strength is a steroid effect, because response is judged by strength, not CK.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: a falling CK on prednisone is not proof of response; glucocorticoids lower CK even when strength is unchanged.\n\nReference · Harrison 22e, ch. 377, pp. 2909–2910, 2912–2916; Harrison 22e, ch. 460, pp. 3634, 3647; Hazzard 8e, pp. 1593, 1595–1596."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8bc711a9ec3b500c8d67229e",
+    "sourceIndex": 5247,
+    "kind": "practice",
+    "q": "A 72-year-old woman has taken atorvastatin 40 mg daily for 4 years. Over 4 months she has developed difficulty rising from a chair and climbing stairs. She has symmetric weakness of the hip flexors and shoulder abductors, no rash, and normal sensation. Creatine kinase (CK) was 9600 U/L (upper limit of normal 170 U/L), and atorvastatin was stopped. Twelve weeks later she is weaker and CK is 8800 U/L; thyroid-stimulating hormone is normal. Anti-HMG-CoA reductase (anti-HMGCR) antibodies are strongly positive. Which is the most appropriate next step in management?",
+    "o": [
+      "Start immunotherapy, such as intravenous immunoglobulin",
+      "Keep observing off the statin for another 3 months",
+      "Obtain a muscle biopsy before starting treatment",
+      "Switch to a low-dose statin not metabolized by CYP3A4"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Statins cause two different muscle syndromes. The common toxic myopathy (myalgia and raised CK, rarely weakness) improves once the drug is stopped, though recovery can take weeks to a few months. Anti-HMGCR immune-mediated necrotizing myopathy, seen in statin users particularly after age 50, causes symmetric proximal weakness with CK usually above 10 times normal and necrotic fibers with little inflammation, and it does not improve when the statin is stopped. **Weakness and a high CK that persist or progress after statin withdrawal point to anti-HMGCR myopathy, which needs immunotherapy; it often responds to intravenous immunoglobulin (IVIG) alone.** Because cancer may be more frequent in this myopathy, patients should also undergo a malignancy workup.\n\nTwelve weeks off atorvastatin she is weaker and CK is still about 50 times normal, so this is not the self-limited toxic myopathy. Typical clinical features plus a strongly positive anti-HMGCR antibody make the diagnosis, and treatment should start now.\n\n**A. Start immunotherapy, such as intravenous immunoglobulin.** Patients whose myopathy progresses after the statin is stopped need immunotherapy to improve and often relapse when it is withdrawn. IVIG alone often works in anti-HMGCR myopathy; others need glucocorticoids, methotrexate and IVIG together, and rituximab if that fails.\n**B. Keep observing off the statin for another 3 months.** Waiting suits the toxic myopathy, whose myalgia and CK settle over a median of 2–3 months after stopping. Anti-HMGCR myopathy does not improve with withdrawal, as her worsening already shows. Right for myalgia with a modest CK that is falling after the statin was stopped.\n**C. Obtain a muscle biopsy before starting treatment.** Necrotizing myopathy is defined by its histology, but a biopsy is not needed when typical clinical features come with anti-HMGCR or anti-SRP antibodies. Right when no myositis-specific antibody is found or the picture is atypical.\n**D. Switch to a low-dose statin not metabolized by CYP3A4.** Lower doses, a statin cleared outside the CYP3A4 pathway, nondaily dosing or coenzyme Q10 are strategies for statin intolerance from the toxic myopathy. They do not treat an autoimmune myopathy progressing off the drug. Right for recurrent myalgia after CK has normalized off the statin.\n\nReference · Harrison 22e, ch. 377, pp. 2910, 2912–2913, 2915–2916; Harrison 22e, ch. 460, pp. 3647–3648; Hazzard 8e, pp. 1594, 1598.",
+    "ref": "Harrison 22e Ch 377 · pp. 2910, 2912–2913, 2915–2916",
+    "images": [],
+    "topic": 8,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch377",
+    "chapterTitle": "Harrison 22e ch. 377 – Inflammatory Myopathies",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 377 · pp. 2910, 2912–2913, 2915–2916",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 377, pp. 2910, 2912–2913, 2915–2916; Harrison 22e ch. 460 pp. 3647-3648; Hazzard 8e pp. 1594, 1598",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start immunotherapy, such as intravenous immunoglobulin.** Patients whose myopathy progresses after the statin is stopped need immunotherapy to improve and often relapse when it is withdrawn. IVIG alone often works in anti-HMGCR myopathy; others need glucocorticoids, methotrexate and IVIG together, and rituximab if that fails."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Keep observing off the statin for another 3 months.** Waiting suits the toxic myopathy, whose myalgia and CK settle over a median of 2–3 months after stopping. Anti-HMGCR myopathy does not improve with withdrawal, as her worsening already shows. Right for myalgia with a modest CK that is falling after the statin was stopped."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Obtain a muscle biopsy before starting treatment.** Necrotizing myopathy is defined by its histology, but a biopsy is not needed when typical clinical features come with anti-HMGCR or anti-SRP antibodies. Right when no myositis-specific antibody is found or the picture is atypical."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Switch to a low-dose statin not metabolized by CYP3A4.** Lower doses, a statin cleared outside the CYP3A4 pathway, nondaily dosing or coenzyme Q10 are strategies for statin intolerance from the toxic myopathy. They do not treat an autoimmune myopathy progressing off the drug. Right for recurrent myalgia after CK has normalized off the statin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Statins cause two different muscle syndromes. The common toxic myopathy (myalgia and raised CK, rarely weakness) improves once the drug is stopped, though recovery can take weeks to a few months. Anti-HMGCR immune-mediated necrotizing myopathy, seen in statin users particularly after age 50, causes symmetric proximal weakness with CK usually above 10 times normal and necrotic fibers with little inflammation, and it does not improve when the statin is stopped. **Weakness and a high CK that persist or progress after statin withdrawal point to anti-HMGCR myopathy, which needs immunotherapy; it often responds to intravenous immunoglobulin (IVIG) alone.** Because cancer may be more frequent in this myopathy, patients should also undergo a malignancy workup.\n\nTwelve weeks off atorvastatin she is weaker and CK is still about 50 times normal, so this is not the self-limited toxic myopathy. Typical clinical features plus a strongly positive anti-HMGCR antibody make the diagnosis, and treatment should start now.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nReference · Harrison 22e, ch. 377, pp. 2910, 2912–2913, 2915–2916; Harrison 22e, ch. 460, pp. 3647–3648; Hazzard 8e, pp. 1594, 1598."
+      }
+    ]
+  },
+  {
+    "id": "mcq-810b537bd47675b83dbe1776",
+    "sourceIndex": 5248,
+    "kind": "practice",
+    "q": "A 66-year-old woman has diffuse cutaneous systemic sclerosis diagnosed 14 months ago, with rapidly spreading skin thickening and anti-RNA polymerase III antibodies. She presents with headache and blurred vision. Blood pressure is 196/110 mm Hg (usually 125/75 mm Hg). Creatinine is 2.0 mg/dL (0.8 mg/dL 2 months ago), hemoglobin 9.6 g/dL with schistocytes on the smear, and platelets 95,000/µL; ADAMTS13 activity is 65%. Captopril is started and titrated. After 48 hours her blood pressure is 160/95 mm Hg, but creatinine has risen to 3.1 mg/dL and urine output is falling. Which is the most appropriate next step?",
+    "o": [
+      "Replace captopril with losartan to protect the kidneys",
+      "Continue captopril and keep increasing the dose",
+      "Start daily plasma exchange for microangiopathy",
+      "Give pulse intravenous methylprednisolone"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Scleroderma renal crisis is accelerated hypertension with acute kidney injury in systemic sclerosis, often with microangiopathic hemolysis, thrombocytopenia, headache and blurred vision; progressive oliguric renal failure over several days generally follows. It strikes mainly early diffuse cutaneous disease, almost always within 4 years of onset; progressive skin involvement, tendon friction rubs and anti-RNA polymerase III antibodies mark high risk, and glucocorticoid use is associated with it. Renal vasculopathy drives renin and angiotensin II release. **A short-acting ACE inhibitor titrated to normalize blood pressure is the treatment, and it is continued even after dialysis begins.**\n\nEarly diffuse disease with anti-RNA polymerase III, accelerated hypertension, kidney injury and hemolysis with low platelets make this a renal crisis, and ADAMTS13 at 65% argues against TTP. A creatinine that keeps rising in the first days is the expected course of the crisis, not a reason to stop: patients kept on an ACE inhibitor recover renal function more often, even after dialysis.\n\n**A. Replace captopril with losartan to protect the kidneys.** Angiotensin II receptor blockers are less effective at preventing renal failure here and are reserved for patients intolerant of ACE inhibitors; they can be added for persistent hypertension. Right if the ACE inhibitor had caused angioedema or another intolerance.\n**B. Continue captopril and keep increasing the dose.** Titrating the ACE inhibitor until blood pressure is normal is the core therapy; once its dose is maximized, a calcium channel blocker or another agent is added if pressure stays high.\n**C. Start daily plasma exchange for microangiopathy.** Plasma exchange treats thrombotic thrombocytopenic purpura, now defined by microangiopathy with ADAMTS13 activity below 5–10%, and renal crisis is sometimes misdiagnosed as TTP. Right for microangiopathy with severely reduced ADAMTS13, not with activity of 65%.\n**D. Give pulse intravenous methylprednisolone.** Glucocorticoid use is associated with scleroderma renal crisis, so in high-risk patients prednisone is taken only when absolutely required and below 10 mg/d. High-dose glucocorticoids suit an inflammatory kidney lesion such as ANCA-associated vasculitis, which has been described in scleroderma.\n\nTrap: stopping the ACE inhibitor because creatinine rises; in renal crisis the rise is the disease's course, and ACE inhibitors raised survival from under 10% at 1 year to over 70% at 3 years.\n\nReference · Harrison 22e, ch. 372, pp. 2870–2871, 2875; Harrison 22e, ch. 329, pp. 2445–2446; Harrison 22e, ch. 321, p. 2384.",
+    "ref": "Harrison 22e Ch 372 · pp. 2870–2871, 2875",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch372",
+    "chapterTitle": "Harrison 22e ch. 372 – Systemic Sclerosis (Scleroderma) and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 372 · pp. 2870–2871, 2875",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 372, pp. 2870–2871, 2875; Harrison 22e ch. 329 pp. 2445-2446; ch. 321 p. 2384; Rheumatol Adv Pract 2026 (PMC13070696), SRC review",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Replace captopril with losartan to protect the kidneys.** Angiotensin II receptor blockers are less effective at preventing renal failure here and are reserved for patients intolerant of ACE inhibitors; they can be added for persistent hypertension. Right if the ACE inhibitor had caused angioedema or another intolerance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue captopril and keep increasing the dose.** Titrating the ACE inhibitor until blood pressure is normal is the core therapy; once its dose is maximized, a calcium channel blocker or another agent is added if pressure stays high."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start daily plasma exchange for microangiopathy.** Plasma exchange treats thrombotic thrombocytopenic purpura, now defined by microangiopathy with ADAMTS13 activity below 5–10%, and renal crisis is sometimes misdiagnosed as TTP. Right for microangiopathy with severely reduced ADAMTS13, not with activity of 65%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give pulse intravenous methylprednisolone.** Glucocorticoid use is associated with scleroderma renal crisis, so in high-risk patients prednisone is taken only when absolutely required and below 10 mg/d. High-dose glucocorticoids suit an inflammatory kidney lesion such as ANCA-associated vasculitis, which has been described in scleroderma."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Scleroderma renal crisis is accelerated hypertension with acute kidney injury in systemic sclerosis, often with microangiopathic hemolysis, thrombocytopenia, headache and blurred vision; progressive oliguric renal failure over several days generally follows. It strikes mainly early diffuse cutaneous disease, almost always within 4 years of onset; progressive skin involvement, tendon friction rubs and anti-RNA polymerase III antibodies mark high risk, and glucocorticoid use is associated with it. Renal vasculopathy drives renin and angiotensin II release. **A short-acting ACE inhibitor titrated to normalize blood pressure is the treatment, and it is continued even after dialysis begins.**\n\nEarly diffuse disease with anti-RNA polymerase III, accelerated hypertension, kidney injury and hemolysis with low platelets make this a renal crisis, and ADAMTS13 at 65% argues against TTP. A creatinine that keeps rising in the first days is the expected course of the crisis, not a reason to stop: patients kept on an ACE inhibitor recover renal function more often, even after dialysis.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: stopping the ACE inhibitor because creatinine rises; in renal crisis the rise is the disease's course, and ACE inhibitors raised survival from under 10% at 1 year to over 70% at 3 years.\n\nReference · Harrison 22e, ch. 372, pp. 2870–2871, 2875; Harrison 22e, ch. 329, pp. 2445–2446; Harrison 22e, ch. 321, p. 2384."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4b9f0d652390101828236bdb",
+    "sourceIndex": 5249,
+    "kind": "practice",
+    "q": "A 69-year-old man of Iraqi Jewish origin, homozygous for the MEFV M694V mutation, has had familial Mediterranean fever since childhood. For the past 9 months he has had attacks of fever with peritonitis or ankle arthritis about twice a month despite daily colchicine; pharmacy records confirm he takes every dose, and attempts to raise the dose above 2 mg/day caused intolerable diarrhea. Between attacks his C-reactive protein stays at 28 mg/L (normal <5 mg/L). His eGFR is 78 mL/min/1.73 m² and urinalysis is normal. Which is the most appropriate next step?",
+    "o": [
+      "Switch to colchicine taken at the onset of attacks",
+      "Add maintenance prednisone 10 mg daily",
+      "Refer for allogeneic stem cell transplantation",
+      "Start an interleukin-1 inhibitor such as canakinumab"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Familial Mediterranean fever (FMF) is an autoinflammatory disease of gain-of-function MEFV (pyrin) mutations, with 1–3-day attacks of fever and peritonitis, pleurisy, monoarthritis or erysipelas-like erythema; before colchicine, systemic AA amyloidosis was a common complication. Daily oral colchicine, usually 1.2–1.8 mg/d in adults, reduces attacks and prevents amyloidosis in adherent patients, and persistent attacks or inflammation between attacks call for a higher dose. Colchicine resistance is commonly taken as one or more attacks a month for at least 6 months despite the maximum tolerated dose taken faithfully. **A patient who is adherent and still has attacks on the maximum tolerated colchicine dose needs an injectable interleukin-1 inhibitor.**\n\nHe is M694V homozygous, adherence is documented, the dose cannot be raised, and he has about two attacks a month for 9 months with a raised CRP between them, a sign of ongoing subclinical inflammation and amyloid risk. That is colchicine-resistant FMF, so IL-1 blockade is the next step.\n\n**A. Switch to colchicine taken at the onset of attacks.** Dosing at the onset of attacks is less effective than daily prophylaxis and of unproven value in preventing amyloidosis, so it would leave him more exposed. Daily colchicine remains the foundation of FMF care.\n**B. Add maintenance prednisone 10 mg daily.** Maintenance glucocorticoids are not part of FMF prophylaxis, which runs from colchicine to IL-1 inhibitors. They suit TNF receptor-associated periodic syndrome, which responds better to glucocorticoids than to colchicine, and are used for the rare protracted febrile myalgia of FMF.\n**C. Refer for allogeneic stem cell transplantation.** Bone marrow transplantation has been suggested for refractory FMF, but its risk-benefit ratio is usually regarded as unacceptable, and effective IL-1 blockade is available. It is not a standard step for colchicine resistance.\n**D. Start an interleukin-1 inhibitor such as canakinumab.** Injectable IL-1 inhibitors are used when colchicine fails or cannot be given at therapeutic doses: monthly canakinumab is approved for this after a randomized trial, weekly rilonacept reduced attacks, and daily anakinra prevents attacks in substantial anecdotal experience.\n\nTrap: apparent colchicine failure may be nonadherence or underdosing; check both before calling FMF resistant, because nonadherence itself is a risk factor for amyloidosis.\n\nReference · Harrison 22e, ch. 381, pp. 2934–2936; EULAR 2016 FMF recommendations (Ozen, Front Immunol 2017, Table).",
+    "ref": "Harrison 22e Ch 381 · pp. 2934–2936",
+    "images": [],
+    "topic": 51,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch381",
+    "chapterTitle": "Harrison 22e ch. 381 – Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 381 · pp. 2934–2936",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 381, pp. 2934–2936; EULAR 2016 FMF recommendations as tabulated in Ozen et al., Front Immunol 2017;8:253 (PMC5362626)",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to colchicine taken at the onset of attacks.** Dosing at the onset of attacks is less effective than daily prophylaxis and of unproven value in preventing amyloidosis, so it would leave him more exposed. Daily colchicine remains the foundation of FMF care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add maintenance prednisone 10 mg daily.** Maintenance glucocorticoids are not part of FMF prophylaxis, which runs from colchicine to IL-1 inhibitors. They suit TNF receptor-associated periodic syndrome, which responds better to glucocorticoids than to colchicine, and are used for the rare protracted febrile myalgia of FMF."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer for allogeneic stem cell transplantation.** Bone marrow transplantation has been suggested for refractory FMF, but its risk-benefit ratio is usually regarded as unacceptable, and effective IL-1 blockade is available. It is not a standard step for colchicine resistance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start an interleukin-1 inhibitor such as canakinumab.** Injectable IL-1 inhibitors are used when colchicine fails or cannot be given at therapeutic doses: monthly canakinumab is approved for this after a randomized trial, weekly rilonacept reduced attacks, and daily anakinra prevents attacks in substantial anecdotal experience."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Familial Mediterranean fever (FMF) is an autoinflammatory disease of gain-of-function MEFV (pyrin) mutations, with 1–3-day attacks of fever and peritonitis, pleurisy, monoarthritis or erysipelas-like erythema; before colchicine, systemic AA amyloidosis was a common complication. Daily oral colchicine, usually 1.2–1.8 mg/d in adults, reduces attacks and prevents amyloidosis in adherent patients, and persistent attacks or inflammation between attacks call for a higher dose. Colchicine resistance is commonly taken as one or more attacks a month for at least 6 months despite the maximum tolerated dose taken faithfully. **A patient who is adherent and still has attacks on the maximum tolerated colchicine dose needs an injectable interleukin-1 inhibitor.**\n\nHe is M694V homozygous, adherence is documented, the dose cannot be raised, and he has about two attacks a month for 9 months with a raised CRP between them, a sign of ongoing subclinical inflammation and amyloid risk. That is colchicine-resistant FMF, so IL-1 blockade is the next step.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: apparent colchicine failure may be nonadherence or underdosing; check both before calling FMF resistant, because nonadherence itself is a risk factor for amyloidosis.\n\nReference · Harrison 22e, ch. 381, pp. 2934–2936; EULAR 2016 FMF recommendations (Ozen, Front Immunol 2017, Table)."
+      }
+    ]
+  },
+  {
+    "id": "mcq-76e5452e989261d17bc67011",
+    "sourceIndex": 5250,
+    "kind": "practice",
+    "q": "A 74-year-old man has IgG4-related disease diagnosed 2 years ago: type 1 autoimmune pancreatitis with obstructive jaundice, bilateral submandibular gland enlargement, and a biopsy showing storiform fibrosis with abundant IgG4-positive plasma cells. Prednisone 40 mg/day brought prompt remission each time, but jaundice and pancreatic enlargement have returned twice as the dose was tapered below 10 mg/day. He now has glucocorticoid-induced diabetes and a vertebral compression fracture. His serum IgG4 has stayed within the normal range throughout, including during the current relapse. Which is the most appropriate next step?",
+    "o": [
+      "Start rituximab for B-cell depletion",
+      "Continue prednisone 20 mg daily long term",
+      "Add azathioprine as a glucocorticoid-sparing agent",
+      "Defer treatment because serum IgG4 is normal"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "IgG4-related disease is a fibroinflammatory disorder that forms tumefactive lesions, typically in middle-aged to elderly men, in the pancreas (type 1 autoimmune pancreatitis), biliary tree, salivary and lacrimal glands, retroperitoneum, kidneys and aorta. Biopsy shows a lymphoplasmacytic infiltrate rich in IgG4-positive plasma cells, storiform fibrosis and obliterative phlebitis; serum IgG4 is raised in most patients but normal in about 30%. Prednisone 40 mg/d with a taper brings a swift response, but prolonged steroid-free remission is uncommon and glucocorticoid morbidity is high in this older population. **Relapse during glucocorticoid taper calls for B-cell depletion with rituximab rather than prolonged glucocorticoid treatment.**\n\nTwo relapses on taper make this relapsing disease, and diabetes plus a vertebral fracture show the glucocorticoid toxicity that argues against further prolonged courses. Recurrent jaundice from biliary and pancreatic involvement threatens the liver and pancreas, so treatment is needed now whatever the serum IgG4.\n\n**A. Start rituximab for B-cell depletion.** Two 1-g infusions about 15 days apart lower IgG4 swiftly, partly by stopping repletion of IgG4-producing plasma cells and perhaps more through effects on the CD4+ cytotoxic T cells thought to drive the disease; it is an excellent second-line therapy and likely the most effective option for recurrent relapses.\n**B. Continue prednisone 20 mg daily long term.** Induction is followed by tapering to discontinuation or 5 mg/d within 2 or 3 months; prolonged higher doses add to the steroid morbidity he already has. Right as part of the initial induction and taper, not as the response to repeated relapse.\n**C. Add azathioprine as a glucocorticoid-sparing agent.** Immunomodulators such as azathioprine or mycophenolate have been used for multiple relapses with variable success, and few data support conventional glucocorticoid-sparing agents in this disease. B-cell depletion is likely the more effective step after repeated relapse.\n**D. Defer treatment because serum IgG4 is normal.** About 30% of patients have normal IgG4 despite classic histology, and relapses occur despite persistently normal levels. Watchful waiting suits indolent disease such as asymptomatic lymphadenopathy, not jaundice from biliary and pancreatic relapse.\n\nTrap: treating serum IgG4 as the activity marker; levels correlate imperfectly with disease, so decisions follow clinical and imaging activity.\n\nReference · Harrison 22e, ch. 380, pp. 2930–2933; Harrison 22e, ch. 359, pp. 2751–2752; Harrison 22e, ch. 357, p. 2737.",
+    "ref": "Harrison 22e Ch 380 · pp. 2930–2933",
+    "images": [],
+    "topic": 51,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch380",
+    "chapterTitle": "Harrison 22e ch. 380 – IgG4-Related Disease",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 380 · pp. 2930–2933",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 380, pp. 2930–2933; Harrison 22e ch. 359 pp. 2751-2752 (autoimmune pancreatitis); ch. 357 p. 2737",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Start rituximab for B-cell depletion.** Two 1-g infusions about 15 days apart lower IgG4 swiftly, partly by stopping repletion of IgG4-producing plasma cells and perhaps more through effects on the CD4+ cytotoxic T cells thought to drive the disease; it is an excellent second-line therapy and likely the most effective option for recurrent relapses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue prednisone 20 mg daily long term.** Induction is followed by tapering to discontinuation or 5 mg/d within 2 or 3 months; prolonged higher doses add to the steroid morbidity he already has. Right as part of the initial induction and taper, not as the response to repeated relapse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add azathioprine as a glucocorticoid-sparing agent.** Immunomodulators such as azathioprine or mycophenolate have been used for multiple relapses with variable success, and few data support conventional glucocorticoid-sparing agents in this disease. B-cell depletion is likely the more effective step after repeated relapse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Defer treatment because serum IgG4 is normal.** About 30% of patients have normal IgG4 despite classic histology, and relapses occur despite persistently normal levels. Watchful waiting suits indolent disease such as asymptomatic lymphadenopathy, not jaundice from biliary and pancreatic relapse."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "IgG4-related disease is a fibroinflammatory disorder that forms tumefactive lesions, typically in middle-aged to elderly men, in the pancreas (type 1 autoimmune pancreatitis), biliary tree, salivary and lacrimal glands, retroperitoneum, kidneys and aorta. Biopsy shows a lymphoplasmacytic infiltrate rich in IgG4-positive plasma cells, storiform fibrosis and obliterative phlebitis; serum IgG4 is raised in most patients but normal in about 30%. Prednisone 40 mg/d with a taper brings a swift response, but prolonged steroid-free remission is uncommon and glucocorticoid morbidity is high in this older population. **Relapse during glucocorticoid taper calls for B-cell depletion with rituximab rather than prolonged glucocorticoid treatment.**\n\nTwo relapses on taper make this relapsing disease, and diabetes plus a vertebral fracture show the glucocorticoid toxicity that argues against further prolonged courses. Recurrent jaundice from biliary and pancreatic involvement threatens the liver and pancreas, so treatment is needed now whatever the serum IgG4.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: treating serum IgG4 as the activity marker; levels correlate imperfectly with disease, so decisions follow clinical and imaging activity.\n\nReference · Harrison 22e, ch. 380, pp. 2930–2933; Harrison 22e, ch. 359, pp. 2751–2752; Harrison 22e, ch. 357, p. 2737."
+      }
+    ]
+  },
+  {
+    "id": "mcq-102cef1e35d3e44e59263267",
+    "sourceIndex": 5251,
+    "kind": "practice",
+    "q": "A 71-year-old woman has had primary Sjögren's disease for 9 years, with anti-Ro/SSA antibodies and dry eyes and mouth managed with artificial tears and frequent sips of water. Which new finding at follow-up should most raise concern that she is developing lymphoma?",
+    "o": [
+      "Fatigue with diffuse muscle aches and tender points",
+      "Hypokalemic distal renal tubular acidosis",
+      "Persistent enlargement of one parotid gland",
+      "Worse tear flow on repeat Schirmer testing"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Sjögren's disease carries the highest lymphoma risk of all autoimmune diseases (lymphoma in about 6% of patients), mostly extranodal, low-grade marginal zone (MALT) B-cell lymphoma of the salivary glands. Risk factors are clinical (parotid gland enlargement, palpable purpura), hematologic and serologic (leukopenia, rheumatoid factor and anti-Ro/La antibodies, low C4, monoclonal gammopathy, cryoglobulins) and histologic (germinal centers, heavy focal infiltrates on labial biopsy); across studies, low C4 is the strongest predictor. **New or persistent salivary gland swelling in Sjögren's disease should prompt early investigation for lymphoma.** FDG-PET/CT helps in that evaluation.\n\nShe already carries one background risk factor, anti-Ro antibodies. Among the new findings offered, persistent parotid enlargement is the one on the lymphoma risk profile; the others are glandular, periepithelial or nonspecific features of the disease itself.\n\n**A. Fatigue with diffuse muscle aches and tender points.** Fatigability and myalgias affect about a quarter of patients and may reflect fibromyalgia; they are nonspecific manifestations, not among the recognized lymphoma predictors.\n**B. Hypokalemic distal renal tubular acidosis.** Interstitial nephritis with tubular dysfunction and acidosis is a periepithelial manifestation, seen in about 9% and usually asymptomatic; untreated acidosis can lead to nephrocalcinosis. It is not one of the lymphoma risk factors.\n**C. Persistent enlargement of one parotid gland.** Parotid enlargement leads the clinical risk factors, and new or persistent glandular swelling is the presentation that calls for early lymphoma evaluation.\n**D. Worse tear flow on repeat Schirmer testing.** The Schirmer test measures tear flow in keratoconjunctivitis sicca, the core glandular disease; worse dryness calls for tear replacement and review of drying drugs, not a lymphoma search.\n\nTrap: parotid enlargement is common in Sjögren's disease (intermittent or persistent in two-thirds of patients), so it is easily dismissed; new or persistent swelling, especially with purpura, low C4 or cryoglobulins, needs evaluation.\n\nReference · Harrison 22e, ch. 373, pp. 2876–2878; BSR guideline for Sjögren's disease 2025, question 4a.",
+    "ref": "Harrison 22e Ch 373 · pp. 2876–2878",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch373",
+    "chapterTitle": "Harrison 22e ch. 373 – Sjögren’s Disease",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 373 · pp. 2876–2878",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 373, pp. 2876–2878; BSR guideline for the management of Sjögren's disease 2025 (PMC12013823), question 4a",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fatigue with diffuse muscle aches and tender points.** Fatigability and myalgias affect about a quarter of patients and may reflect fibromyalgia; they are nonspecific manifestations, not among the recognized lymphoma predictors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hypokalemic distal renal tubular acidosis.** Interstitial nephritis with tubular dysfunction and acidosis is a periepithelial manifestation, seen in about 9% and usually asymptomatic; untreated acidosis can lead to nephrocalcinosis. It is not one of the lymphoma risk factors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Persistent enlargement of one parotid gland.** Parotid enlargement leads the clinical risk factors, and new or persistent glandular swelling is the presentation that calls for early lymphoma evaluation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Worse tear flow on repeat Schirmer testing.** The Schirmer test measures tear flow in keratoconjunctivitis sicca, the core glandular disease; worse dryness calls for tear replacement and review of drying drugs, not a lymphoma search."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Sjögren's disease carries the highest lymphoma risk of all autoimmune diseases (lymphoma in about 6% of patients), mostly extranodal, low-grade marginal zone (MALT) B-cell lymphoma of the salivary glands. Risk factors are clinical (parotid gland enlargement, palpable purpura), hematologic and serologic (leukopenia, rheumatoid factor and anti-Ro/La antibodies, low C4, monoclonal gammopathy, cryoglobulins) and histologic (germinal centers, heavy focal infiltrates on labial biopsy); across studies, low C4 is the strongest predictor. **New or persistent salivary gland swelling in Sjögren's disease should prompt early investigation for lymphoma.** FDG-PET/CT helps in that evaluation.\n\nShe already carries one background risk factor, anti-Ro antibodies. Among the new findings offered, persistent parotid enlargement is the one on the lymphoma risk profile; the others are glandular, periepithelial or nonspecific features of the disease itself.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: parotid enlargement is common in Sjögren's disease (intermittent or persistent in two-thirds of patients), so it is easily dismissed; new or persistent swelling, especially with purpura, low C4 or cryoglobulins, needs evaluation.\n\nReference · Harrison 22e, ch. 373, pp. 2876–2878; BSR guideline for Sjögren's disease 2025, question 4a."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e76fc351700b1c285fc9c809",
+    "sourceIndex": 5252,
+    "kind": "practice",
+    "q": "A 76-year-old man with obesity and type 2 diabetes has had mild stiffness of the thoracic and lumbar spine for 6 years, beginning after age 70. He has no night pain, uveitis, psoriasis or bowel symptoms, and C-reactive protein is normal. His facial features, hands and feet are unremarkable. A lateral thoracic radiograph shows thick, flowing ossification along the right anterolateral aspect of six contiguous vertebral bodies with well-preserved disc spaces; the sacroiliac joints show no erosions or sclerosis. Which is the most likely diagnosis?",
+    "o": [
+      "Ankylosing spondylitis",
+      "Degenerative spondylosis of the spine",
+      "Acromegalic arthropathy",
+      "Diffuse idiopathic skeletal hyperostosis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Diffuse idiopathic skeletal hyperostosis (DISH) is a noninflammatory condition of exuberant new bone formation along the spinal ligaments, generally in obese, diabetic men, often older than 50. Radiographs show bulky, flowing ossification bridging at least four contiguous vertebral bodies, typically on the right side of the thoracic spine, with preserved disc spaces and sacroiliac joints free of erosion and sclerosis. **Flowing right-sided thoracic ossification over at least four contiguous vertebrae, with preserved discs and normal sacroiliac joints, points to DISH, which is sometimes mistaken for the bamboo spine of ankylosing spondylitis.** It is often asymptomatic or causes stiffness or chronic back pain, and the rigid spine can fracture after low-energy trauma.\n\nOnset after 70 in an obese diabetic man, no inflammatory features with a normal CRP, and thick flowing ossification over six contiguous vertebrae on the right with preserved discs and clean sacroiliac joints fit DISH.\n\n**A. Ankylosing spondylitis.** Axial spondyloarthritis starts before age 40–45 with inflammatory back pain (night pain, prolonged morning stiffness, improvement with activity), shows sacroiliitis with sclerosis and erosions, and forms thin, vertically oriented syndesmophytes. Right for a younger patient with inflammatory back pain and sacroiliac erosions.\n**B. Degenerative spondylosis of the spine.** Spinal osteoarthritis brings disc degeneration with osteophytes at the affected levels, whereas DISH requires preserved disc spaces without degenerative disc disease and flowing bridges over four or more vertebrae. Right for narrowed discs with marginal osteophytes.\n**C. Acromegalic arthropathy.** The acromegalic spine shows normal or widened disc spaces, anterior osteophytes and ligament calcification that can mimic DISH, but it comes with enlarged hands and feet, frontal bossing, prognathism and carpal tunnel syndrome. Right if those acral changes were present.\n**D. Diffuse idiopathic skeletal hyperostosis.** Older age, metabolic risk, a noninflammatory picture and the typical flowing, right-sided thoracic ossification with intact discs and sacroiliac joints make this the diagnosis.\n\nTrap: an ossified spine in an older man is easily called ankylosing spondylitis; late onset, normal sacroiliac joints and the thick right-sided flowing pattern point to DISH instead.\n\nReference · Harrison 22e, ch. 374, pp. 2883–2886; Harrison 22e, ch. 386, p. 2966; Harrison 22e, ch. 392, p. 3008; Harrison 22e, ch. 18, p. 119; Mader et al., RMD Open 2017 (DISH review).",
+    "ref": "Harrison 22e Ch 374 · pp. 2883–2886",
+    "images": [],
+    "topic": 55,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch374",
+    "chapterTitle": "Harrison 22e ch. 374 – Spondyloarthritis",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 374 · pp. 2883–2886",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 374, pp. 2883–2886; Harrison 22e ch. 386 p. 2966; ch. 392 p. 3008; Mader R et al., RMD Open 2017;3:e000472 (PMC5604607)",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ankylosing spondylitis.** Axial spondyloarthritis starts before age 40–45 with inflammatory back pain (night pain, prolonged morning stiffness, improvement with activity), shows sacroiliitis with sclerosis and erosions, and forms thin, vertically oriented syndesmophytes. Right for a younger patient with inflammatory back pain and sacroiliac erosions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Degenerative spondylosis of the spine.** Spinal osteoarthritis brings disc degeneration with osteophytes at the affected levels, whereas DISH requires preserved disc spaces without degenerative disc disease and flowing bridges over four or more vertebrae. Right for narrowed discs with marginal osteophytes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acromegalic arthropathy.** The acromegalic spine shows normal or widened disc spaces, anterior osteophytes and ligament calcification that can mimic DISH, but it comes with enlarged hands and feet, frontal bossing, prognathism and carpal tunnel syndrome. Right if those acral changes were present."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diffuse idiopathic skeletal hyperostosis.** Older age, metabolic risk, a noninflammatory picture and the typical flowing, right-sided thoracic ossification with intact discs and sacroiliac joints make this the diagnosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Diffuse idiopathic skeletal hyperostosis (DISH) is a noninflammatory condition of exuberant new bone formation along the spinal ligaments, generally in obese, diabetic men, often older than 50. Radiographs show bulky, flowing ossification bridging at least four contiguous vertebral bodies, typically on the right side of the thoracic spine, with preserved disc spaces and sacroiliac joints free of erosion and sclerosis. **Flowing right-sided thoracic ossification over at least four contiguous vertebrae, with preserved discs and normal sacroiliac joints, points to DISH, which is sometimes mistaken for the bamboo spine of ankylosing spondylitis.** It is often asymptomatic or causes stiffness or chronic back pain, and the rigid spine can fracture after low-energy trauma.\n\nOnset after 70 in an obese diabetic man, no inflammatory features with a normal CRP, and thick flowing ossification over six contiguous vertebrae on the right with preserved discs and clean sacroiliac joints fit DISH.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: an ossified spine in an older man is easily called ankylosing spondylitis; late onset, normal sacroiliac joints and the thick right-sided flowing pattern point to DISH instead.\n\nReference · Harrison 22e, ch. 374, pp. 2883–2886; Harrison 22e, ch. 386, p. 2966; Harrison 22e, ch. 392, p. 3008; Harrison 22e, ch. 18, p. 119; Mader et al., RMD Open 2017 (DISH review)."
+      }
+    ]
+  },
+  {
+    "id": "mcq-88abed3f9ee6bb55d93b4162",
+    "sourceIndex": 5253,
+    "kind": "practice",
+    "q": "A 76-year-old woman with hypertension and heart failure with preserved ejection fraction presents 8 hours after the onset of constant epigastric pain radiating to the back, with vomiting. Temperature is 37.4°C, pulse 106/min, blood pressure 108/66 mmHg and respiratory rate 22/min; she is alert, her lungs are clear and she is not jaundiced. Lipase is 2,350 U/L (upper limit 60 U/L), hematocrit 45%, BUN 27 mg/dL, creatinine 1.1 mg/dL, white cells 13,400/μL and total bilirubin 1.3 mg/dL. Ultrasound shows gallstones and a common bile duct of normal caliber. Besides intravenous analgesia, which is the most appropriate initial management?",
+    "o": [
+      "Intravenous imipenem to prevent infection of pancreatic necrosis",
+      "Lactated Ringer's solution at a moderate rate, reassessed every few hours",
+      "ERCP with biliary sphincterotomy within the first 24 hours",
+      "Nothing by mouth, with total parenteral nutrition from day 1"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Early intravenous fluid is the most important treatment of acute pancreatitis. Lactated Ringer's solution lowers systemic inflammation and is preferred over normal saline. In a randomized trial, aggressive fluids (bolus 15–20 mL/kg, then 2–3 mL/kg per hour) caused more fluid overload than a moderate plan (10 mL/kg bolus if hypovolemic, then 1.5 mL/kg per hour), with no better outcomes. **Give lactated Ringer's at a moderate, goal-directed rate, with bedside review every 6–8 hours and hematocrit and BUN every 8–12 hours.** Severity markers within 24 hours: SIRS, hematocrit >44%, admission BUN >20 mg/dL, and BISAP ≥3 (BUN >25 mg/dL, impaired mentation, SIRS, age >60 years, pleural effusion).\n\nShe has gallstone pancreatitis with BISAP 3 (BUN 27 mg/dL; SIRS from pulse, respirations and white cells; age 76) and hematocrit 45%, so a severe course is possible. Heart failure is a reason to adjust fluids: a moderate rate with frequent checks. Nothing points to cholangitis (no fever, no jaundice, normal duct).\n\n**A. Prophylactic imipenem.** Prophylactic antibiotics do not improve survival, even in necrotizing pancreatitis, and may promote opportunistic fungal infection. Antibiotics would be right empirically for clinical decompensation, or targeted once infected necrosis is established.\n**B. Moderate-rate lactated Ringer's.** Early fluid with the preferred crystalloid, without the overload aggressive regimens caused. Falling hematocrit and BUN over 12–24 hours show the volume is adequate; a rising BUN marks under-resuscitation and higher mortality.\n**C. Early ERCP.** Early ERCP is for gallstone pancreatitis with cholangitis, including sepsis with laboratory or imaging evidence of biliary obstruction; without cholangitis, medical therapy is preferred over ERCP in the first 72 hours. This would be right if she were septic with a rising bilirubin.\n**D. Total parenteral nutrition.** Enteral feeding maintains the gut barrier, limits bacterial translocation and has fewer complications than parenteral nutrition. A low-fat solid diet starts once a mild case can eat; in severe disease enteral feeding is considered after 2–3 days.\n\nTrap: no urgent ERCP does not mean no biliary treatment. After a mild gallstone attack she needs cholecystectomy during the same admission, or endoscopic sphincterotomy before discharge if she is unfit for surgery.\n\nReference · Harrison 22e, ch. 359, pp. 2746–2749; ACG acute pancreatitis guideline, 2024.\n\nKey note: Harrison 22e opens with 'early and aggressive' fluids and an initial nothing-by-mouth period; the trial it cites (WATERFALL) and the current ACG guideline favour moderate, goal-directed fluids and, in mild disease, oral feeding within 24–48 hours.",
+    "ref": "Harrison 22e Ch 359 · pp. 2746–2749",
+    "images": [],
+    "topic": 39,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch359",
+    "chapterTitle": "Harrison 22e ch. 359 – Acute and Chronic Pancreatitis",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 359 · pp. 2746–2749",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 359, pp. 2746–2749; ACG 2024 acute pancreatitis guideline, recs 3-5, 8, 10",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prophylactic imipenem.** Prophylactic antibiotics do not improve survival, even in necrotizing pancreatitis, and may promote opportunistic fungal infection. Antibiotics would be right empirically for clinical decompensation, or targeted once infected necrosis is established."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Moderate-rate lactated Ringer's.** Early fluid with the preferred crystalloid, without the overload aggressive regimens caused. Falling hematocrit and BUN over 12–24 hours show the volume is adequate; a rising BUN marks under-resuscitation and higher mortality."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Early ERCP.** Early ERCP is for gallstone pancreatitis with cholangitis, including sepsis with laboratory or imaging evidence of biliary obstruction; without cholangitis, medical therapy is preferred over ERCP in the first 72 hours. This would be right if she were septic with a rising bilirubin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Total parenteral nutrition.** Enteral feeding maintains the gut barrier, limits bacterial translocation and has fewer complications than parenteral nutrition. A low-fat solid diet starts once a mild case can eat; in severe disease enteral feeding is considered after 2–3 days."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Early intravenous fluid is the most important treatment of acute pancreatitis. Lactated Ringer's solution lowers systemic inflammation and is preferred over normal saline. In a randomized trial, aggressive fluids (bolus 15–20 mL/kg, then 2–3 mL/kg per hour) caused more fluid overload than a moderate plan (10 mL/kg bolus if hypovolemic, then 1.5 mL/kg per hour), with no better outcomes. **Give lactated Ringer's at a moderate, goal-directed rate, with bedside review every 6–8 hours and hematocrit and BUN every 8–12 hours.** Severity markers within 24 hours: SIRS, hematocrit >44%, admission BUN >20 mg/dL, and BISAP ≥3 (BUN >25 mg/dL, impaired mentation, SIRS, age >60 years, pleural effusion).\n\nShe has gallstone pancreatitis with BISAP 3 (BUN 27 mg/dL; SIRS from pulse, respirations and white cells; age 76) and hematocrit 45%, so a severe course is possible. Heart failure is a reason to adjust fluids: a moderate rate with frequent checks. Nothing points to cholangitis (no fever, no jaundice, normal duct).\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: no urgent ERCP does not mean no biliary treatment. After a mild gallstone attack she needs cholecystectomy during the same admission, or endoscopic sphincterotomy before discharge if she is unfit for surgery.\n\nReference · Harrison 22e, ch. 359, pp. 2746–2749; ACG acute pancreatitis guideline, 2024.\n\nKey note: Harrison 22e opens with 'early and aggressive' fluids and an initial nothing-by-mouth period; the trial it cites (WATERFALL) and the current ACG guideline favour moderate, goal-directed fluids and, in mild disease, oral feeding within 24–48 hours."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5224992937a1142dd3efc457",
+    "sourceIndex": 5254,
+    "kind": "practice",
+    "q": "A 74-year-old man with newly diagnosed diffuse large B-cell lymphoma is about to start R-CHOP (rituximab, cyclophosphamide, doxorubicin, vincristine and prednisone). He recalls an episode of jaundice in his twenties. Hepatitis B screening shows HBsAg negative, total anti-HBc positive and anti-HBs 85 mIU/mL; HBV DNA is undetectable and ALT is 24 U/L. Which is the most appropriate plan regarding hepatitis B?",
+    "o": [
+      "No action, because the anti-HBs titer shows protective immunity",
+      "Serial ALT and HBV DNA monitoring, with antiviral treatment if they rise",
+      "Lamivudine during the chemotherapy cycles, stopped after the last",
+      "Entecavir from before the first cycle until 12 months after the last"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Cytotoxic and immunosuppressive therapy can reactivate hepatitis B, often severe and occasionally fatal, and B-cell (CD20)-depleting antibodies such as rituximab carry the greatest risk. Before chemotherapy or long-term immunosuppression, patients are screened with HBsAg and anti-HBc. HBsAg-positive patients receive antiviral prophylaxis; In HBsAg-negative, anti-HBc-positive patients reactivation is generally rare, and they are monitored. **With B-cell-depleting therapy or stem cell transplantation, HBsAg-negative, anti-HBc-positive patients also receive prophylaxis, with entecavir or tenofovir started before treatment.**\n\nHBsAg negative, anti-HBc and anti-HBs positive and no detectable DNA means recovered past infection. Rituximab is the deciding clue: it moves him from the monitoring group into the prophylaxis group, and preventing reactivation works better than treating it once it has begun.\n\n**A. No action.** Anti-HBs with anti-HBc marks recovery, not protection: anti-HBs does not prevent reactivation, reported in 8–18% of HBsAg-negative, anti-HBc-positive patients given anticancer therapy. This would be right if anti-HBc were negative, as after vaccination alone.\n**B. Monitoring with on-demand treatment.** For HBsAg-negative, anti-HBc-positive patients on lower-risk drugs such as methotrexate or azathioprine, monitoring ALT and HBV DNA and treating at the first sign of reactivation is acceptable. B-cell depletion is the exception because its reactivation risk is high.\n**C. Lamivudine limited to the chemotherapy.** Lamivudine was the first drug shown to cut reactivation, but entecavir and tenofovir are more effective and carry a lower risk of resistance. Stopping with the last cycle is also too early: after anti-CD20 therapy, prophylaxis continues for at least 12 months.\n**D. Entecavir through 12 months after therapy.** A high-barrier antiviral started before the first rituximab dose and continued for at least 12 months after the last fits the highest-risk drug class. Reactivation beyond 12 months has been reported after anti-CD20 therapy, so follow-up continues after it stops.\n\nTrap: anti-HBs is not the deciding marker. The decision rests on HBsAg and anti-HBc and on the drug class; anti-HBs does not protect against reactivation, and its loss can herald one.\n\nReference · Harrison 22e, ch. 352, pp. 2683–2684; ch. 350, pp. 2646, 2656; AASLD hepatitis B guidance, 2018.",
+    "ref": "Harrison 22e Ch 352 · pp. 2683–2684",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch352",
+    "chapterTitle": "Harrison 22e ch. 352 – Chronic Hepatitis",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 352 · pp. 2683–2684",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 352, pp. 2683–2684; AASLD 2018 HBV guidance, sec. 6D",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". No action.** Anti-HBs with anti-HBc marks recovery, not protection: anti-HBs does not prevent reactivation, reported in 8–18% of HBsAg-negative, anti-HBc-positive patients given anticancer therapy. This would be right if anti-HBc were negative, as after vaccination alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Monitoring with on-demand treatment.** For HBsAg-negative, anti-HBc-positive patients on lower-risk drugs such as methotrexate or azathioprine, monitoring ALT and HBV DNA and treating at the first sign of reactivation is acceptable. B-cell depletion is the exception because its reactivation risk is high."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lamivudine limited to the chemotherapy.** Lamivudine was the first drug shown to cut reactivation, but entecavir and tenofovir are more effective and carry a lower risk of resistance. Stopping with the last cycle is also too early: after anti-CD20 therapy, prophylaxis continues for at least 12 months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Entecavir through 12 months after therapy.** A high-barrier antiviral started before the first rituximab dose and continued for at least 12 months after the last fits the highest-risk drug class. Reactivation beyond 12 months has been reported after anti-CD20 therapy, so follow-up continues after it stops."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Cytotoxic and immunosuppressive therapy can reactivate hepatitis B, often severe and occasionally fatal, and B-cell (CD20)-depleting antibodies such as rituximab carry the greatest risk. Before chemotherapy or long-term immunosuppression, patients are screened with HBsAg and anti-HBc. HBsAg-positive patients receive antiviral prophylaxis; In HBsAg-negative, anti-HBc-positive patients reactivation is generally rare, and they are monitored. **With B-cell-depleting therapy or stem cell transplantation, HBsAg-negative, anti-HBc-positive patients also receive prophylaxis, with entecavir or tenofovir started before treatment.**\n\nHBsAg negative, anti-HBc and anti-HBs positive and no detectable DNA means recovered past infection. Rituximab is the deciding clue: it moves him from the monitoring group into the prophylaxis group, and preventing reactivation works better than treating it once it has begun.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: anti-HBs is not the deciding marker. The decision rests on HBsAg and anti-HBc and on the drug class; anti-HBs does not protect against reactivation, and its loss can herald one.\n\nReference · Harrison 22e, ch. 352, pp. 2683–2684; ch. 350, pp. 2646, 2656; AASLD hepatitis B guidance, 2018."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cbc874db22dddc3931f0dc11",
+    "sourceIndex": 5255,
+    "kind": "practice",
+    "q": "An 81-year-old woman with atrial fibrillation stopped apixaban 10 days ago after a fall; she has never had pain after meals or weight loss. Two hours ago she developed sudden, severe periumbilical pain, vomited once and passed a loose stool. She is restless and calling out with pain, yet the abdomen is soft with mild diffuse tenderness and no guarding. Pulse is 112/min and irregular, blood pressure 148/84 mmHg and temperature 37.2°C. White cells are 15,600/μL, lactate 1.6 mmol/L (normal <2.0) and creatinine 1.4 mg/dL (eGFR 36 mL/min/1.73 m²). Which is the most appropriate next step?",
+    "o": [
+      "Mesenteric duplex ultrasonography after an overnight fast",
+      "Non-contrast abdominal CT to spare her kidneys from contrast",
+      "Immediate CT angiography and surgical consultation",
+      "Observation with serial examinations and lactate in 6 hours"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Acute mesenteric ischemia (AMI) is an abrupt loss of mesenteric blood flow; about half of cases are emboli to the superior mesenteric artery (SMA), from atrial fibrillation, recent myocardial infarction or valve disease. In 95% the complaint is severe, unremitting pain strikingly out of proportion to the examination, because ischemia starts in the mucosa and reaches the serosa later; peritonitis and collapse come late. Mortality exceeds 50%, and timely diagnosis and treatment is the strongest predictor of survival. **Suspected AMI calls for immediate CT angiography with 1-mm or thinner cuts and surgical consultation, without waiting for abnormal laboratory results.**\n\nSudden severe pain with a soft, barely tender abdomen in an older woman with atrial fibrillation off anticoagulation is embolic AMI until shown otherwise. A normal lactate and moderate kidney impairment are not reasons to delay the contrast study.\n\n**A. Fasting duplex ultrasound.** Duplex scanning is mainly a screen for chronic mesenteric ischemia; it needs a fasting patient because bowel gas hides the vessels, and in the acute setting its role is limited, CT angiography being the test of choice for an embolus. This would be right for months of postprandial pain, fear of eating and weight loss.\n**B. Non-contrast CT.** The diagnosis rests on showing the arterial occlusion, which is what CT angiography does. The harm of a delayed or missed diagnosis outweighs the contrast risk, so CT angiography goes ahead despite reduced kidney function.\n**C. CT angiography with surgical review.** Thin-slice CT angiography is the reference test for embolic or thrombotic occlusion, and surgeons are involved as soon as ischemia is considered. A confirmed AMI receives a heparin bolus and infusion, broad-spectrum antibiotics and resuscitation, and an embolic SMA occlusion goes to exploration without delay.\n**D. Observation with repeat lactate.** Leukocytosis and lactic acidosis support advanced ischemia but do not separate reversible ischemia from necrosis, and no laboratory test settles the diagnosis; the decision to operate often rests on clinical suspicion despite normal results. Each 6-hour delay to CT angiography has been reported to double mortality.\n\nTrap: 'pain out of proportion' means a soft abdomen with little tenderness. Waiting for guarding, rigidity or a high lactate means waiting for infarcted bowel.\n\nReference · Harrison 22e, ch. 340, pp. 2587–2589; ch. 16, p. 111; WSES acute mesenteric ischemia guideline, 2022.",
+    "ref": "Harrison 22e Ch 340 · pp. 2587–2589",
+    "images": [],
+    "topic": 39,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch340",
+    "chapterTitle": "Harrison 22e ch. 340 – Mesenteric Vascular Insufficiency",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 340 · pp. 2587–2589",
+    "sourceChecked": {
+      "release": "v511",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 340, pp. 2587–2589; WSES 2022 acute mesenteric ischemia guideline, statements 1-5",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:55:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fasting duplex ultrasound.** Duplex scanning is mainly a screen for chronic mesenteric ischemia; it needs a fasting patient because bowel gas hides the vessels, and in the acute setting its role is limited, CT angiography being the test of choice for an embolus. This would be right for months of postprandial pain, fear of eating and weight loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Non-contrast CT.** The diagnosis rests on showing the arterial occlusion, which is what CT angiography does. The harm of a delayed or missed diagnosis outweighs the contrast risk, so CT angiography goes ahead despite reduced kidney function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". CT angiography with surgical review.** Thin-slice CT angiography is the reference test for embolic or thrombotic occlusion, and surgeons are involved as soon as ischemia is considered. A confirmed AMI receives a heparin bolus and infusion, broad-spectrum antibiotics and resuscitation, and an embolic SMA occlusion goes to exploration without delay."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Observation with repeat lactate.** Leukocytosis and lactic acidosis support advanced ischemia but do not separate reversible ischemia from necrosis, and no laboratory test settles the diagnosis; the decision to operate often rests on clinical suspicion despite normal results. Each 6-hour delay to CT angiography has been reported to double mortality."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Acute mesenteric ischemia (AMI) is an abrupt loss of mesenteric blood flow; about half of cases are emboli to the superior mesenteric artery (SMA), from atrial fibrillation, recent myocardial infarction or valve disease. In 95% the complaint is severe, unremitting pain strikingly out of proportion to the examination, because ischemia starts in the mucosa and reaches the serosa later; peritonitis and collapse come late. Mortality exceeds 50%, and timely diagnosis and treatment is the strongest predictor of survival. **Suspected AMI calls for immediate CT angiography with 1-mm or thinner cuts and surgical consultation, without waiting for abnormal laboratory results.**\n\nSudden severe pain with a soft, barely tender abdomen in an older woman with atrial fibrillation off anticoagulation is embolic AMI until shown otherwise. A normal lactate and moderate kidney impairment are not reasons to delay the contrast study.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: 'pain out of proportion' means a soft abdomen with little tenderness. Waiting for guarding, rigidity or a high lactate means waiting for infarcted bowel.\n\nReference · Harrison 22e, ch. 340, pp. 2587–2589; ch. 16, p. 111; WSES acute mesenteric ischemia guideline, 2022."
+      }
+    ]
   }
 ]
