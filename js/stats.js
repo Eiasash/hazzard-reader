@@ -89,7 +89,7 @@ window.HazzardStats=(()=>{
   function firstTry(r){
     const answered=r?.answered||0;
     if(!answered)return {enough:false,percent:null,label:'No answers'};
-    if(answered<MIN_FIRST_TRY)return {enough:false,percent:null,label:answered+(answered===1?' answer':' answers')+' \u00b7 too few answers'};
+    if(answered<MIN_FIRST_TRY)return {enough:false,percent:null,label:answered+(answered===1?' answer':' answers')};
     const percent=Math.round(100*r.clean/answered);
     return {enough:true,percent,label:percent+'% first try'};
   }
@@ -138,10 +138,10 @@ window.HazzardStats=(()=>{
   function overview(m){if(!m.ready)return '<p>unavailable - Answers, Review, Bad flags or Practice settings could not be read.</p>';const official=officialQuestions(m),r=m.measure(official);
     const coverage=officialCoverage(m),sub=coverage.subspecialty,missed=r.answered-r.clean;
     const missedLink=missed?'<a href="?chapter=bank&amp;statsFilter=official-misses#missed">'+missed+' missed or unsure</a>':'0 missed or unsure';
-    const accuracy=!r.answered?'':!firstTry(r).enough?'<p class="meta stats-too-few">Subspecialty first try · '+firstTry(r).label+'</p>':donut(r.clean,r.answered,'Subspecialty first-try accuracy',r.clean+' right first try · '+missed+' missed or unsure',false,r.clean+' right first try · '+missedLink);
+    const accuracy=!r.answered?'':!firstTry(r).enough?'<p class="meta stats-too-few">Subspecialty first try · '+firstTry(r).label+'</p>':donut(r.clean,r.answered,'Subspecialty first try',r.clean+' right · '+missed+' missed or unsure',false,r.clean+' right · '+missedLink);
     // The rest of the coverage the Home screen used to show: the basic track and what has been marked read.
-    const lines=[['Basic exam, questions 101\u2013150',coverage.basic.answered+' / '+coverage.basic.total+' answered'],...(window.HazzardStudyHome?.readingCounts?.()||[]).map(r=>[r.label,r.read==null?'Unavailable':r.read+' / '+r.total])];
-    return '<div class="stats-donuts">'+donut(sub.answered,sub.total,'Official subspecialty coverage',sub.answered+' / '+sub.total+' answered · '+(sub.total-sub.answered)+' left')+accuracy+'</div><dl class="stats-lines">'+lines.map(([label,value])=>'<div><dt>'+esc(label)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl><p class="meta stats-footnote">Chapters count once marked read. Changed questions count again after you redo them.</p>';
+    const lines=[['calendar','Basic exam Q101\u2013150',coverage.basic.answered+' / '+coverage.basic.total],...(window.HazzardStudyHome?.readingCounts?.()||[]).map((r,i)=>[i?'page':'book',r.label,r.read==null?'\u2013':r.read+' / '+r.total])];
+    return '<div class="stats-donuts">'+donut(sub.answered,sub.total,'Subspecialty answered',sub.answered+' / '+sub.total+' '+(sub.total-sub.answered)+' left')+accuracy+'</div><dl class="stats-lines">'+lines.map(([icon,label,value])=>'<div><dt>'+HazzardIcon(icon)+esc(label)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl>';
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
   // from a 65% prior so untried high-yield topics rank beside missed ones.
@@ -169,10 +169,10 @@ window.HazzardStats=(()=>{
   }
   function weakTopics(data,m){if(!m.ready)return '<p>Weak spots unavailable.</p>';
     const ranked=rankedWeak(data,m),untried=untriedTopics(data,m);if(!ranked.length&&!untried.length)return '';
-    const weakRow=r=>'<article class="stats-topic stats-compact" data-stats-topic="'+r.id+'"><a class="stats-weak-link" href="?chapter=bank&amp;statsFilter='+r.id+'&amp;focus=weak"><h3 dir="auto">'+esc(r.name)+'</h3><span class="meta stats-exam-weight">'+r.total+' exam questions</span>'+(r.answered?pill(r,true):'<span class="stats-pill">Not tried yet</span>')+'</a></article>';
+    const weakRow=r=>'<article class="stats-topic stats-compact" data-stats-topic="'+r.id+'"><a class="stats-weak-link" href="?chapter=bank&amp;statsFilter='+r.id+'&amp;focus=weak"><h3 dir="auto">'+esc(r.name)+'</h3><span class="meta stats-exam-weight">'+r.total+' questions</span>'+(r.answered?pill(r,true):'<span class="stats-pill">Not tried yet</span>')+'</a></article>';
     const rest=[...ranked.slice(5),...untried];
-    const head=ranked.length?'<p class="meta">Ranked by exam frequency and how often you miss it; a topic is ranked from 20 answers.</p><p class="stats-drill"><a class="primary" href="#" data-weak-drill>Drill the top 3 (20 questions)</a></p>'+ranked.slice(0,5).map(weakRow).join(''):'<p class="meta">No weak spot yet: a topic is ranked once it has 20 answers.</p>';
-    return head+(rest.length?'<details class="stats-more"><summary>Show all weak and untried ('+rest.length+(ranked.length?' more':'')+')</summary>'+rest.map(weakRow).join('')+'</details>':'');
+    const head=ranked.length?'<p class="stats-drill"><a class="primary" href="#" data-weak-drill aria-label="Drill the top 3 topics, 20 questions">'+HazzardIcon('target')+'Drill top 3 · 20</a></p>'+ranked.slice(0,5).map(weakRow).join(''):'<p class="meta">No weak spot yet</p>';
+    return head+(rest.length?'<details class="stats-more"><summary>All topics ('+rest.length+(ranked.length?' more':'')+')</summary>'+rest.map(weakRow).join('')+'</details>':'');
   }
   // Home > Exam coverage: the same two figures as the Statistics page (subspecialty first try, top weak spot).
   async function headline(){
@@ -208,7 +208,7 @@ window.HazzardStats=(()=>{
   function sittings(m){
     if(!m.ready)return '<p>unavailable</p>';
     return sittingRows(m).filter(r=>r.answered>0).map(r=>{
-      const content=donut(r.answered,r.size,HazzardEvidence.sittingLabel(r.t)+' answered','',true)+'<div><h3>'+esc(HazzardEvidence.sittingLabel(r.t))+'</h3><p class="meta">'+r.answered+' / '+r.size+' answered</p>'+pill(r)+'</div>';
+      const content=donut(r.answered,r.size,HazzardEvidence.sittingLabel(r.t)+' answered','',true)+'<div><h3>'+esc(HazzardEvidence.sittingLabel(r.t))+'</h3><p class="meta">'+r.answered+' / '+r.size+'</p>'+pill(r)+'</div>';
       const line=r.first?'<a class="stats-sitting" href="'+sittingLink(r)+'">'+content+'</a>':'<div class="stats-sitting">'+content+'</div>';
       return '<article data-stats-sitting="'+r.t+'">'+line+'</article>';
     }).join('');
@@ -239,7 +239,7 @@ window.HazzardStats=(()=>{
   }
   async function open(viewport,snap=null){const ticket=++openTicket;active=true;let host=document.getElementById('statsViewport');if(!host){host=document.createElement('section');host.id='statsViewport';host.setAttribute('aria-label','Statistics');viewport.append(host);}host.hidden=false;const recovery=()=>window.HazzardStorage?HazzardStorage.recoveryHTML(null):'';host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Loading\u2026</p></div>';
     try{const data=await files();if(ticket!==openTicket||!host.isConnected)return;const m=model(data),weak=weakTopics(data,m);const papers=sittings(m),results=simulations(m);
-      host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+section('overview',"How you're doing",overview(m))+(weak?section('weak','Weak spots',weak):'')+(papers?disclosure('sittings','Exam sittings',papers):'')+(results?disclosure('simulations','Simulation and mock scores',results):'')+'</div>';
+      host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+section('overview','Progress'+HazzardTip('tipStatsCount','About these counts','Chapters count once marked read. Changed questions count again after you redo them.'),overview(m))+(weak?section('weak','Weak spots'+HazzardTip('tipStatsWeak','About weak spots','Ranked by exam frequency and how often you miss it. A topic is ranked once it has 20 answers.'),weak):'')+(papers?disclosure('sittings','Exam sittings',papers):'')+(results?disclosure('simulations','Simulation and mock scores',results):'')+'</div>';
       groupFigures(host);host.onclick=null;if(snap)restoreState(snap);dispatchEvent(new Event('hazzard-saved-change'));}catch{if(ticket===openTicket&&host.isConnected)host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Statistics</h1>'+recovery()+'<p>Statistics could not be loaded.</p></div>';}
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}

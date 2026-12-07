@@ -92,11 +92,11 @@ window.HazzardPracticeDirectory = (() => {
     let term=prior.term??params.get('term')??'',limit=Number(prior.limit)||PAGE;
     const page=element('div','mcq-page practice-directory'),list=element('ol','directory-list');
     const title=element('h1',chapter==='bank'?'practice-sr-title':'',chapter==='bank'?'Browse questions':'Chapter questions');
-    const search=element('input','directory-search');search.type='search';search.autocomplete='off';search.placeholder='Search questions, drugs or chapters';search.setAttribute('aria-label',search.placeholder);search.value=term;
+    const search=element('input','directory-search');search.type='search';search.autocomplete='off';search.placeholder='Search questions';search.setAttribute('aria-label','Search questions, drugs or chapters');search.value=term;
     const types=element('div','directory-types'),count=element('p','directory-count'),more=element('button','directory-more','Show more questions');
     more.hidden=true;
     types.setAttribute('role','group');types.setAttribute('aria-label','Question source');count.setAttribute('role','status');
-    const links=element('div','directory-tools');const link=(label,href)=>{const a=element('a','',label);a.href=href;links.append(a);return a;};
+    const links=element('div','directory-tools');const link=(label,href,icon,name)=>{const a=element('a','',label);a.insertAdjacentHTML('afterbegin',HazzardIcon(icon));a.setAttribute('aria-label',name);a.href=href;links.append(a);return a;};
     let startLink=null,filtersLink=null;
     const syncLinks=()=>{
       if(!filtersLink)return;
@@ -104,8 +104,8 @@ window.HazzardPracticeDirectory = (() => {
       filtersLink.href='?chapter=bank&openFilters=1&source='+encodeURIComponent(kind);
     };
     if(chapter==='bank'){
-      startLink=link(resume?'Resume practice':'Start practice',resume?HazzardMCQ.practiceURL():'?chapter=bank&startPractice=1&source='+encodeURIComponent(kind));
-      filtersLink=link('Practice filters','?chapter=bank&openFilters=1&source='+encodeURIComponent(kind));
+      startLink=link(resume?'Resume':'Start',resume?HazzardMCQ.practiceURL():'?chapter=bank&startPractice=1&source='+encodeURIComponent(kind),'play',resume?'Resume practice':'Start practice');
+      filtersLink=link('Filters','?chapter=bank&openFilters=1&source='+encodeURIComponent(kind),'filter','Practice filters');
       syncLinks();
     }
     page.append(title,search,types);if(links.childElementCount)page.append(links);page.append(count,list,more);host.replaceChildren(page);
@@ -143,9 +143,12 @@ window.HazzardPracticeDirectory = (() => {
         if(term)url.searchParams.set('term',term);else url.searchParams.delete('term');url.hash='';
         a.href=url.href;a.dataset.questionId=q.id;
         const labels=[heading(q)];if(chapter==='bank'&&/^\d+$/.test(q.chapter||''))labels.push('Ch '+q.chapter);
-        if(saved.questions[q.id]?.saved)labels.push('Saved');
-        const answer=HazzardChanged.priorAnswer(q,answers.get(q.id));if(answer?.checked)labels.push(q.accepted.includes(answer.selected)?'Answered':'Missed');
-        meta.textContent=labels.join(' · ');a.append(text,meta);li.append(a);frag.append(li);
+        // Saved, answered and missed show as icons after the sitting and chapter; their words stay for screen readers.
+        const marks=[];if(saved.questions[q.id]?.saved)marks.push(['bookmark','Saved']);
+        const answer=HazzardChanged.priorAnswer(q,answers.get(q.id));if(answer?.checked)marks.push(q.accepted.includes(answer.selected)?['done','Answered']:['missed','Missed']);
+        meta.textContent=labels.join(' · ');
+        for(const [icon,word] of marks)meta.insertAdjacentHTML('beforeend','<span class="directory-mark directory-'+icon+'" title="'+word+'">'+HazzardIcon(icon)+'<span class="sr-only"> '+word+'</span></span>');
+        a.append(text,meta);li.append(a);frag.append(li);
       }
       list.replaceChildren(frag);more.hidden=filtered.length<=limit;
       if(!filtered.length)count.textContent=term?'No questions match this search.':chapter!=='bank'&&!rows.length?'No questions for this chapter yet.':'No questions in this source.';
