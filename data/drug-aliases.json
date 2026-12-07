@@ -68669,11 +68669,6 @@
           "id": "mcq-77c63ac1cd72982a0e62f19f",
           "evidenceField": "stem",
           "quote": "dipyrone"
-        },
-        {
-          "id": "mcq-d4597da4db93e15793da0f6a",
-          "evidenceField": "explanation",
-          "quote": "dipyrone"
         }
       ],
       "israeliBrands": [
@@ -70609,13 +70604,7 @@
       "aliases": [],
       "sources": [],
       "bankOnly": true,
-      "bankSources": [
-        {
-          "id": "mcq-c6a327d1e984cf14664a4c22",
-          "evidenceField": "explanation",
-          "quote": "brexpiprazole"
-        }
-      ],
+      "bankSources": [],
       "israeliBrands": [
         {
           "name": "REXULTI ® 0.5 MG",
