@@ -276763,7 +276763,7 @@
     "images": [
       "data/mcq/images/geri_2024sep_basic_q102.webp"
     ],
-    "explanation": "Small, pale red cells with variation in size and shape, including elongated forms, suggest impaired hemoglobin synthesis. Iron studies are needed to confirm the cause and look for blood loss.\n\n**Iron deficiency best fits the pictured smear.**\n\n**A. Normal smear.** A normal film lacks the marked hypochromia and variation in form described here.\n**B. Iron-deficiency anemia.** Pencil-like cells and anisopoikilocytosis are useful morphological clues to iron deficiency.\n**C. Thalassemia minor.** Thalassemia trait can also be microcytic, often with target cells. The described pattern favors iron deficiency, rather than providing definitive separation by morphology alone.\n**D. Vitamin B12 deficiency.** Vitamin B12 deficiency usually causes macro-ovalocytes and hypersegmented neutrophils rather than hypochromic microcytes.\n\nReference · Harrison 22e, pp. 437–438, 440.",
+    "explanation": "Small, pale red cells with variation in size and shape, including elongated forms, suggest impaired hemoglobin synthesis. Iron studies are needed to confirm the cause and look for blood loss.\n\n**Iron deficiency best fits the pictured smear.**\n\n**A. Normal smear.** A normal film lacks the marked hypochromia and variation in form described here.\n**B. Iron-deficiency anemia.** Pencil-like cells and anisopoikilocytosis are useful morphological clues to iron deficiency.\n**C. Thalassemia minor.** Thalassemia trait can also be microcytic, often with target cells. The described pattern favors iron deficiency, rather than providing definitive separation by morphology alone.\n**D. Vitamin B12 deficiency.** Vitamin B12 deficiency usually causes macro-ovalocytes and hypersegmented neutrophils rather than hypochromic microcytes.\n\nReference · Harrison 21e, p. 433, Figure 63-4. Harrison 22e, pp. 437–438, 440.",
     "optionRationales": [
       [
         {
@@ -276819,7 +276819,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 437–438, 440."
+        "text": "\nReference · Harrison 21e, p. 433, Figure 63-4. Harrison 22e, pp. 437–438, 440."
       }
     ]
   },
@@ -276853,7 +276853,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Pleural-fluid protein and lactate dehydrogenase (LDH) ratios of 0.7 and 0.65 satisfy exudative criteria. Very low pleural glucose suggests a strongly inflammatory pleural process.\n\n**Among the listed diagnoses, rheumatoid pleuritis best fits an exudate with very low pleural glucose.**\n\n**A. Heart failure.** Heart failure usually causes a transudate. Diuresis can alter ratios, but very low glucose would still need another explanation.\n**B. Nephrotic syndrome.** Nephrotic syndrome usually causes transudative fluid through low oncotic pressure.\n**C. Pulmonary embolism.** Pulmonary embolism can cause an exudate, but severely reduced pleural glucose is less characteristic.\n**D. Rheumatoid arthritis.** Rheumatoid effusions can be exudative with strikingly low glucose. Infection and malignancy also warrant consideration in practice.\n\nReference · Harrison 22e, pp. 2267–2268, 2270.",
+    "explanation": "Pleural-fluid protein and lactate dehydrogenase (LDH) ratios of 0.7 and 0.65 satisfy exudative criteria. Very low pleural glucose suggests a strongly inflammatory pleural process.\n\n**Rheumatoid pleuritis fits an exudate with very low pleural glucose.**\n\n**A. Heart failure.** Heart failure usually causes a transudate. Diuresis can alter ratios, but very low glucose would still need another explanation.\n**B. Nephrotic syndrome.** Nephrotic syndrome usually causes transudative fluid through low oncotic pressure.\n**C. Pulmonary embolism.** Pulmonary embolism can cause an exudate, but severely reduced pleural glucose is less characteristic.\n**D. Rheumatoid arthritis.** Rheumatoid effusions can be exudative with strikingly low glucose. Infection and malignancy also warrant consideration in practice.\n\nReference · Harrison 21e, pp. 2197–2198. Harrison 22e, pp. 2267–2268, 2270.",
     "optionRationales": [
       [
         {
@@ -276886,7 +276886,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Pleural-fluid protein and lactate dehydrogenase (LDH) ratios of 0.7 and 0.65 satisfy exudative criteria. Very low pleural glucose suggests a strongly inflammatory pleural process.\n\n**Among the listed diagnoses, rheumatoid pleuritis best fits an exudate with very low pleural glucose.**\n"
+        "text": "Pleural-fluid protein and lactate dehydrogenase (LDH) ratios of 0.7 and 0.65 satisfy exudative criteria. Very low pleural glucose suggests a strongly inflammatory pleural process.\n\n**Rheumatoid pleuritis fits an exudate with very low pleural glucose.**\n"
       },
       {
         "options": [
@@ -276909,7 +276909,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2267–2268, 2270."
+        "text": "\nReference · Harrison 21e, pp. 2197–2198. Harrison 22e, pp. 2267–2268, 2270."
       }
     ]
   },
@@ -276943,7 +276943,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Tumor lysis releases intracellular solutes after effective chemotherapy. Calcium can fall as it binds phosphate.\n\n**Hyperphosphatemia is a characteristic finding, alongside hyperkalemia and hyperuricemia.**\n\n**A. Hyperglycemia.** Elevated glucose is not a defining consequence of rapid tumor-cell lysis.\n**B. Hyperphosphatemia.** Intracellular phosphate enters the bloodstream as large numbers of cells break down.\n**C. Hypercalcemia.** The characteristic calcium disturbance is in the opposite direction.\n**D. Hypernatremia.** Sodium elevation is not part of the typical tumor-lysis pattern.\n\nReference · Harrison 22e, p. 593. Hazzard 8e, p. 1282.",
+    "explanation": "Tumor lysis releases intracellular solutes after effective chemotherapy. Calcium can fall as it binds phosphate.\n\n**Hyperphosphatemia is a characteristic finding, alongside hyperkalemia and hyperuricemia.**\n\n**A. Hyperglycemia.** Elevated glucose is not a defining consequence of rapid tumor-cell lysis.\n**B. Hyperphosphatemia.** Intracellular phosphate enters the bloodstream as large numbers of cells break down.\n**C. Hypercalcemia.** The characteristic calcium disturbance is in the opposite direction.\n**D. Hypernatremia.** Sodium elevation is not part of the typical tumor-lysis pattern.\n\nReference · Harrison 21e, pp. 573–574. Harrison 22e, p. 593. Hazzard 8e, p. 1282.",
     "optionRationales": [
       [
         {
@@ -276999,7 +276999,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, p. 593. Hazzard 8e, p. 1282."
+        "text": "\nReference · Harrison 21e, pp. 573–574. Harrison 22e, p. 593. Hazzard 8e, p. 1282."
       }
     ]
   },
@@ -277123,7 +277123,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "The Duke criteria combine microbiologic, imaging and clinical findings. Fever and a single viridans-positive blood culture supply two minor criteria, and transthoracic echocardiography (TTE) has shown no qualifying lesion.\n\n**A characteristic lesion on transesophageal echocardiography (TEE) plus a vascular phenomenon adds one major and a third minor criterion for definite endocarditis.**\n\n**A. TEE lesion alone.** This gives one major and two documented minor criteria. A new murmur alone does not prove new valve regurgitation.\n**B. Existing findings suffice.** One culture set does not meet the major typical-organism criterion, and TTE has shown no qualifying lesion.\n**C. TEE lesion plus vascular finding.** This fulfills the one-major, three-minor route to definite disease.\n**D. Rheumatoid factor and Roth spots.** Both fall in the same immunologic category and cannot count as two separate minor criteria.\n\nReference · Harrison 22e, pp. 1039–1040.",
+    "explanation": "The Duke criteria combine microbiologic, imaging and clinical findings. Fever and a single viridans-positive blood culture supply two minor criteria, and transthoracic echocardiography (TTE) has shown no qualifying lesion.\n\n**A characteristic lesion on transesophageal echocardiography (TEE) plus a vascular phenomenon adds one major and a third minor criterion for definite endocarditis.**\n\n**A. TEE lesion alone.** This gives one major and two documented minor criteria. A new murmur alone does not prove new valve regurgitation.\n**B. Existing findings suffice.** One culture set does not meet the major typical-organism criterion, and TTE has shown no qualifying lesion.\n**C. TEE lesion plus vascular finding.** This fulfills the one-major, three-minor route to definite disease.\n**D. Rheumatoid factor and Roth spots.** Both fall in the same immunologic category and cannot count as two separate minor criteria.\n\nReference · Harrison 21e, p. 1026, Table 128-3. Harrison 22e, pp. 1039–1040.",
     "optionRationales": [
       [
         {
@@ -277179,7 +277179,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 1039–1040."
+        "text": "\nReference · Harrison 21e, p. 1026, Table 128-3. Harrison 22e, pp. 1039–1040."
       }
     ]
   },
@@ -277213,7 +277213,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "The chemistry gives an anion gap of 10 mEq/L and potassium 5.8 mmol/L. Confirm the data: a partial pressure of carbon dioxide (PCO₂) of 32 mmHg and bicarbonate 18 correspond to pH about 7.37 rather than the printed 7.26. The apparent biochemical pattern is more secure than the stated degree of acidemia.\n\n**Hypoaldosteronism can account for hyperkalemia with low bicarbonate and a normal gap, because lower aldosterone levels or aldosterone resistance limit renal potassium excretion.**\n\n**A. Diarrhea.** Gastrointestinal bicarbonate loss can cause normal-gap acidosis but usually also causes potassium loss.\n**B. Distal type 1 renal tubular acidosis (RTA).** Impaired urinary acidification in classic type 1 RTA is generally accompanied by low potassium.\n**C. Hypoaldosteronism.** Aldosterone deficiency or resistance produces an impaired renal potassium and ammonium response. Review renal function and drug exposures.\n**D. Salicylate poisoning.** It more characteristically combines respiratory alkalosis with an elevated-gap metabolic acidosis.\n\nReference · Harrison 22e, pp. 368, 370, 372. Hazzard 8e, p. 1270.",
+    "explanation": "The anion gap is 10 mEq/L, and the potassium concentration is 5.8 mmol/L. The blood gas needs confirmation because a bicarbonate of 18 mmol/L and a carbon dioxide partial pressure of 32 mmHg imply a pH near 7.37, different from the measured 7.26.\n\n**Hypoaldosteronism can explain hyperkalemia and low bicarbonate with a normal anion gap.**\n\n**A. Diarrhea.** Gastrointestinal bicarbonate loss can cause normal-gap acidosis but usually also causes potassium loss.\n**B. Distal type 1 renal tubular acidosis (RTA).** Impaired urinary acidification in classic type 1 RTA is generally accompanied by low potassium.\n**C. Hypoaldosteronism.** Aldosterone deficiency or resistance produces an impaired renal potassium and ammonium response. Review renal function and drug exposures.\n**D. Salicylate poisoning.** It more characteristically combines respiratory alkalosis with an elevated-gap metabolic acidosis.\n\nReference · Harrison 21e, p. 364. Harrison 22e, pp. 368, 370, 372. Hazzard 8e, p. 1270.",
     "labTable": {
       "header": [
         "מדד ויחידות מידה",
@@ -277291,7 +277291,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The chemistry gives an anion gap of 10 mEq/L and potassium 5.8 mmol/L. Confirm the data: a partial pressure of carbon dioxide (PCO₂) of 32 mmHg and bicarbonate 18 correspond to pH about 7.37 rather than the printed 7.26. The apparent biochemical pattern is more secure than the stated degree of acidemia.\n\n**Hypoaldosteronism can account for hyperkalemia with low bicarbonate and a normal gap, because lower aldosterone levels or aldosterone resistance limit renal potassium excretion.**\n"
+        "text": "The anion gap is 10 mEq/L, and the potassium concentration is 5.8 mmol/L. The blood gas needs confirmation because a bicarbonate of 18 mmol/L and a carbon dioxide partial pressure of 32 mmHg imply a pH near 7.37, different from the measured 7.26.\n\n**Hypoaldosteronism can explain hyperkalemia and low bicarbonate with a normal anion gap.**\n"
       },
       {
         "options": [
@@ -277314,7 +277314,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 368, 370, 372. Hazzard 8e, p. 1270."
+        "text": "\nReference · Harrison 21e, p. 364. Harrison 22e, pp. 368, 370, 372. Hazzard 8e, p. 1270."
       }
     ]
   },
@@ -277438,7 +277438,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Takotsubo syndrome causes transient regional ventricular dysfunction and can resemble acute myocardial infarction (MI). A typical apical pattern involves multiple apical or midventricular segments and usually extends beyond the territory of a single coronary artery.\n\n**ST elevation is right because it is a recognized acute electrocardiogram (ECG) finding in Takotsubo syndrome.**\n\n**A. Reduced anterior-wall motion.** Anterior segments can be hypokinetic as part of apical ballooning. This finding in isolation is nonspecific, and the option does not describe the broader distribution that distinguishes the syndrome.\n**B. ST elevation.** Evaluate urgently for acute coronary occlusion because the ECG appearance can overlap.\n**C. Normal troponin.** Troponin commonly rises, though the degree of elevation is often modest relative to the ventricular dysfunction.\n**D. Obstruction on angiography.** A culprit occlusion explaining the full wall-motion pattern suggests MI. Coronary disease can nevertheless coexist with Takotsubo.\n\nReference · Harrison 22e, pp. 2019, 2331. International Expert Consensus Document on Takotsubo Syndrome, Part I, 2018.",
+    "explanation": "Takotsubo syndrome can resemble acute myocardial infarction (MI), with transient ventricular dysfunction that often extends beyond one coronary artery territory.\n\n**ST-segment elevation can appear on the acute electrocardiogram (ECG).**\n\n**A. Reduced anterior-wall motion.** Anterior segments can be hypokinetic as part of apical ballooning. This finding in isolation is nonspecific, and the option does not describe the broader distribution that distinguishes the syndrome.\n**B. ST elevation.** Evaluate urgently for acute coronary occlusion because the ECG appearance can overlap.\n**C. Normal troponin.** Troponin commonly rises, though the degree of elevation is often modest relative to the ventricular dysfunction.\n**D. Obstruction on angiography.** A culprit occlusion explaining the full wall-motion pattern suggests MI. Coronary disease can nevertheless coexist with Takotsubo.\n\nReference · Harrison 21e, p. 2256. Harrison 22e, pp. 2019, 2331. International Expert Consensus Document on Takotsubo Syndrome, Part I, 2018.",
     "optionRationales": [
       [
         {
@@ -277471,7 +277471,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Takotsubo syndrome causes transient regional ventricular dysfunction and can resemble acute myocardial infarction (MI). A typical apical pattern involves multiple apical or midventricular segments and usually extends beyond the territory of a single coronary artery.\n\n**ST elevation is right because it is a recognized acute electrocardiogram (ECG) finding in Takotsubo syndrome.**\n"
+        "text": "Takotsubo syndrome can resemble acute myocardial infarction (MI), with transient ventricular dysfunction that often extends beyond one coronary artery territory.\n\n**ST-segment elevation can appear on the acute electrocardiogram (ECG).**\n"
       },
       {
         "options": [
@@ -277494,7 +277494,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2019, 2331. International Expert Consensus Document on Takotsubo Syndrome, Part I, 2018."
+        "text": "\nReference · Harrison 21e, p. 2256. Harrison 22e, pp. 2019, 2331. International Expert Consensus Document on Takotsubo Syndrome, Part I, 2018."
       }
     ]
   },
@@ -277620,7 +277620,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Pulsus paradoxus is an exaggerated inspiratory fall in systolic pressure.\n\n**Severe chronic obstructive pulmonary disease (COPD) can produce it through large intrathoracic pressure swings and altered ventricular filling during inspiration.**\n\n**A. Large anterior myocardial infarction.** An infarction alone does not imply the respiratory filling disturbance. A complication such as tamponade would change the assessment.\n**B. Malnutrition.** Nutritional deficiency itself is not a characteristic cause of an exaggerated inspiratory pressure fall.\n**C. Severe obstructive lung disease.** Large inspiratory pressure changes can sharply reduce left ventricular filling and systolic pressure.\n**D. Heart failure generally.** The broad diagnosis is less specific than severe obstruction or tamponade for this respiratory sign.\n\nReference · Harrison 22e, pp. 2200, 1863.",
+    "explanation": "Pulsus paradoxus is an exaggerated inspiratory fall in systolic pressure.\n\n**Severe chronic obstructive pulmonary disease (COPD) can produce it through large intrathoracic pressure swings and altered ventricular filling during inspiration.**\n\n**A. Large anterior myocardial infarction.** An infarction alone does not imply the respiratory filling disturbance. A complication such as tamponade would change the assessment.\n**B. Malnutrition.** Nutritional deficiency itself is not a characteristic cause of an exaggerated inspiratory pressure fall.\n**C. Severe obstructive lung disease.** Large inspiratory pressure changes can sharply reduce left ventricular filling and systolic pressure.\n**D. Heart failure generally.** The broad diagnosis is less specific than severe obstruction or tamponade for this respiratory sign.\n\nReference · Harrison 21e, p. 2132. Harrison 22e, pp. 2200, 1863.",
     "optionRationales": [
       [
         {
@@ -277676,7 +277676,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2200, 1863."
+        "text": "\nReference · Harrison 21e, p. 2132. Harrison 22e, pp. 2200, 1863."
       }
     ]
   },
@@ -277710,7 +277710,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Bloody diarrhea with abdominal pain and fever suggests inflammatory enteritis rather than toxin-mediated or viral watery diarrhea. The clinical history alone cannot determine the exact strain.\n\n**A diarrheagenic strain of Escherichia coli (E. coli) is the best fit among the listed organisms for fever and bloody diarrhea after a shared meal.**\n\n**A. Staphylococcus aureus.** Preformed staphylococcal toxin typically causes abrupt nausea and vomiting, often within hours of eating.\n**B. Rotavirus.** Rotavirus typically produces watery rather than inflammatory bloody diarrhea.\n**C. E. coli.** Certain E. coli strains cause bloody colitis. Further testing may be needed before choosing treatment.\n**D. Clostridium perfringens.** C. perfringens food poisoning typically causes cramps and watery diarrhea, usually without prominent fever or blood.\n\nReference · Harrison 22e, pp. 305–306.",
+    "explanation": "Bloody diarrhea with abdominal pain and fever suggests inflammatory enteritis rather than toxin-mediated or viral watery diarrhea. The clinical history alone cannot determine the exact strain.\n\n**A diarrheagenic strain of Escherichia coli (E. coli) is the best fit among the listed organisms for fever and bloody diarrhea after a shared meal.**\n\n**A. Staphylococcus aureus.** Preformed staphylococcal toxin typically causes abrupt nausea and vomiting, often within hours of eating.\n**B. Rotavirus.** Rotavirus typically produces watery rather than inflammatory bloody diarrhea.\n**C. E. coli.** Certain E. coli strains cause bloody colitis. Further testing may be needed before choosing treatment.\n**D. Clostridium perfringens.** C. perfringens food poisoning typically causes cramps and watery diarrhea, usually without prominent fever or blood.\n\nReference · Harrison 21e, p. 300, Table 46-2. Harrison 22e, pp. 305–306.",
     "optionRationales": [
       [
         {
@@ -277766,7 +277766,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 305–306."
+        "text": "\nReference · Harrison 21e, p. 300, Table 46-2. Harrison 22e, pp. 305–306."
       }
     ],
     "sourceOptionOrder": true
@@ -277801,7 +277801,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Granular casts form from injured tubular cells and debris in the nephron. Urinalysis findings including casts, crystals and tubular cells can suggest tubular necrosis.\n\n**With a rapid creatinine rise, granular casts point to acute tubular injury or necrosis.**\n\n**A. Prostatic obstruction.** Obstruction is evaluated through retention or hydronephrosis. Granular casts more directly implicate tubules.\n**B. Renal artery thrombosis.** Vascular occlusion shows decreased or absent blood flow on Doppler ultrasound and is not specifically identified by this sediment.\n**C. Malignant hypertension.** Assess for severe hypertension and end-organ or microangiopathic injury. Granular casts alone do not identify that syndrome.\n**D. Acute tubular necrosis.** Granular or tubular epithelial casts support structural tubular injury, though sediment is not perfectly specific.\n\nReference · Harrison 22e, pp. 2379–2381. Hazzard 8e, p. 1283.",
+    "explanation": "Granular casts form from injured tubular cells and debris in the nephron. Urinalysis findings including casts, crystals and tubular cells can suggest tubular necrosis.\n\n**With a rapid creatinine rise, granular casts point to acute tubular injury or necrosis.**\n\n**A. Prostatic obstruction.** Obstruction is evaluated through retention or hydronephrosis. Granular casts more directly implicate tubules.\n**B. Renal artery thrombosis.** Vascular occlusion shows decreased or absent blood flow on Doppler ultrasound and is not specifically identified by this sediment.\n**C. Malignant hypertension.** Assess for severe hypertension and end-organ or microangiopathic injury. Granular casts alone do not identify that syndrome.\n**D. Acute tubular necrosis.** Granular or tubular epithelial casts support structural tubular injury, though sediment is not perfectly specific.\n\nReference · Harrison 21e, p. 2304. Harrison 22e, pp. 2379–2381. Hazzard 8e, p. 1283.",
     "optionRationales": [
       [
         {
@@ -277857,7 +277857,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2379–2381. Hazzard 8e, p. 1283."
+        "text": "\nReference · Harrison 21e, p. 2304. Harrison 22e, pp. 2379–2381. Hazzard 8e, p. 1283."
       }
     ]
   },
@@ -277891,7 +277891,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "A true left ventricular (LV) aneurysm develops as an infarcted wall scars and remodels.\n\n**Left ventricular aneurysm is characteristically a late complication, often becoming clinically important weeks to months after ST-elevation myocardial infarction.**\n\n**A. LV aneurysm.** A scarred, dyskinetic segment can lead to heart failure, thrombus or ventricular arrhythmia.\n**B. Ventricular tachycardia.** It can develop during acute ischemia, although scar-related ventricular tachycardia can also occur later.\n**C. Papillary muscle rupture.** This mechanical complication usually presents within days, often with abrupt severe mitral regurgitation.\n**D. Pericarditis.** Early infarct-associated pericarditis can occur within days. Delayed immune-mediated pericarditis is a distinct possibility.\n\nReference · Harrison 22e, pp. 2122–2125.",
+    "explanation": "A true left ventricular (LV) aneurysm develops as an infarcted wall scars and remodels.\n\n**Left ventricular aneurysm is characteristically a late complication, often becoming clinically important weeks to months after ST-elevation myocardial infarction.**\n\n**A. LV aneurysm.** A scarred, dyskinetic segment can lead to heart failure, thrombus or ventricular arrhythmia.\n**B. Ventricular tachycardia.** It can develop during acute ischemia, although scar-related ventricular tachycardia can also occur later.\n**C. Papillary muscle rupture.** This mechanical complication usually presents within days, often with abrupt severe mitral regurgitation.\n**D. Pericarditis.** Early infarct-associated pericarditis can occur within days. Delayed immune-mediated pericarditis is a distinct possibility.\n\nReference · Harrison 21e, pp. 2065, 2255. Harrison 22e, pp. 2122–2125.",
     "optionRationales": [
       [
         {
@@ -277947,7 +277947,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2122–2125."
+        "text": "\nReference · Harrison 21e, pp. 2065, 2255. Harrison 22e, pp. 2122–2125."
       }
     ]
   },
@@ -278164,7 +278164,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Mechanical small-bowel obstruction prevents intestinal contents passing an obstructed segment.\n\n**Adhesions, often from previous abdominal surgery, are the commonest cause among the choices.**\n\n**A. Adhesions.** Fibrous bands can kink or tether a mobile loop of small bowel.\n**B. Malignancy.** Cancer can obstruct the small bowel but is particularly important in large-bowel obstruction.\n**C. Crohn disease.** Inflammatory or fibrotic strictures can obstruct, especially with an established history of Crohn disease.\n**D. Previous radiotherapy.** Radiation enteritis can produce strictures, but it is a less common overall cause.\n\nReference · Harrison 22e, p. 2459.",
+    "explanation": "Mechanical small-bowel obstruction prevents intestinal contents passing an obstructed segment.\n\n**Adhesions, often from previous abdominal surgery, are the commonest cause among the choices.**\n\n**A. Adhesions.** Fibrous bands can kink or tether a mobile loop of small bowel.\n**B. Malignancy.** Cancer can obstruct the small bowel but is particularly important in large-bowel obstruction.\n**C. Crohn disease.** Inflammatory or fibrotic strictures can obstruct, especially with an established history of Crohn disease.\n**D. Previous radiotherapy.** Radiation enteritis can produce strictures, but it is a less common overall cause.\n\nReference · Harrison 21e, p. 2382. Harrison 22e, p. 2459.",
     "optionRationales": [
       [
         {
@@ -278220,7 +278220,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, p. 2459."
+        "text": "\nReference · Harrison 21e, p. 2382. Harrison 22e, p. 2459."
       }
     ]
   },
@@ -278254,7 +278254,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Empiric regimens are chosen by the likely site and setting of infection, pending microbiologic results; in bacterial meningitis, ampicillin is added when Listeria risk, including older age, is present.\n\n**Ceftriaxone plus vancomycin is an empiric backbone for community-acquired bacterial meningitis.**\n\n**A. Bacterial meningitis.** The combination covers common meningeal pathogens and resistant pneumococci.\n**B. Septic shock.** Initial coverage depends on likely focus, setting and resistance risk, often requiring broader gram-negative activity.\n**C. Hospital-acquired pneumonia.** Ceftriaxone does not provide reliable antipseudomonal coverage needed in many hospital-acquired cases.\n**D. Necrotizing fasciitis.** Urgent surgery and broad coverage of aerobic and anaerobic organisms are needed, with toxin-directed therapy when indicated.\n\nReference · Harrison 22e, pp. 990–991, 1175. Hazzard 8e, pp. 1672–1673, Table 104-1.",
+    "explanation": "Empiric regimens are chosen by the likely site and setting of infection, pending microbiologic results; in bacterial meningitis, ampicillin is added when Listeria risk, including older age, is present.\n\n**Ceftriaxone plus vancomycin is an empiric backbone for community-acquired bacterial meningitis.**\n\n**A. Bacterial meningitis.** The combination covers common meningeal pathogens and resistant pneumococci.\n**B. Septic shock.** Initial coverage depends on likely focus, setting and resistance risk, often requiring broader gram-negative activity.\n**C. Hospital-acquired pneumonia.** Ceftriaxone does not provide reliable antipseudomonal coverage needed in many hospital-acquired cases.\n**D. Necrotizing fasciitis.** Urgent surgery and broad coverage of aerobic and anaerobic organisms are needed, with toxin-directed therapy when indicated.\n\nReference · Harrison 21e, pp. 975, 1039. Harrison 22e, pp. 990–991, 1175. Hazzard 8e, pp. 1672–1673, Table 104-1.",
     "optionRationales": [
       [
         {
@@ -278310,7 +278310,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 990–991, 1175. Hazzard 8e, pp. 1672–1673, Table 104-1."
+        "text": "\nReference · Harrison 21e, pp. 975, 1039. Harrison 22e, pp. 990–991, 1175. Hazzard 8e, pp. 1672–1673, Table 104-1."
       }
     ]
   },
@@ -278344,7 +278344,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Factor VII participates in the extrinsic pathway assessed by the prothrombin time (PT), which is the most sensitive test for factor VII deficiency. The activated partial thromboplastin time (aPTT) assesses the intrinsic pathway.\n\n**Factor VII deficiency fits a prolonged PT and international normalized ratio (INR) with a normal aPTT and platelet count.**\n\n**A. Factor VII deficiency.** An isolated factor VII defect can prolong PT while leaving the intrinsic pathway assay normal.\n**B. Lupus anticoagulant.** A lupus anticoagulant more often prolongs a phospholipid-dependent aPTT assay, and it causes thrombosis rather than bleeding.\n**C. Factor VIII deficiency.** Factor VIII deficiency affects the intrinsic pathway and typically prolongs aPTT.\n**D. Glanzmann thrombasthenia.** Glanzmann thrombasthenia impairs platelet aggregation and usually leaves both PT and aPTT normal.\n\nReference · Harrison 22e, pp. 472, 474–475. Hazzard 8e, pp. 1512–1513.",
+    "explanation": "Factor VII participates in the extrinsic pathway assessed by the prothrombin time (PT), which is the most sensitive test for factor VII deficiency. The activated partial thromboplastin time (aPTT) assesses the intrinsic pathway.\n\n**Factor VII deficiency fits a prolonged PT and international normalized ratio (INR) with a normal aPTT and platelet count.**\n\n**A. Factor VII deficiency.** An isolated factor VII defect can prolong PT while leaving the intrinsic pathway assay normal.\n**B. Lupus anticoagulant.** It can prolong a phospholipid-dependent aPTT test. Despite this laboratory effect, it is associated clinically with thrombosis.\n**C. Factor VIII deficiency.** Factor VIII deficiency affects the intrinsic pathway and typically prolongs aPTT.\n**D. Glanzmann thrombasthenia.** Glanzmann thrombasthenia impairs platelet aggregation and usually leaves both PT and aPTT normal.\n\nReference · Harrison 21e, p. 456. Harrison 22e, pp. 472, 474–475. Hazzard 8e, pp. 1512–1513.",
     "labTable": {
       "header": [
         "מדד",
@@ -278387,7 +278387,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lupus anticoagulant.** A lupus anticoagulant more often prolongs a phospholipid-dependent aPTT assay, and it causes thrombosis rather than bleeding."
+          "body": ". Lupus anticoagulant.** It can prolong a phospholipid-dependent aPTT test. Despite this laboratory effect, it is associated clinically with thrombosis."
         }
       ],
       [
@@ -278430,7 +278430,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 472, 474–475. Hazzard 8e, pp. 1512–1513."
+        "text": "\nReference · Harrison 21e, p. 456. Harrison 22e, pp. 472, 474–475. Hazzard 8e, pp. 1512–1513."
       }
     ]
   },
@@ -278464,7 +278464,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "The serum–ascites albumin gradient (SAAG) estimates whether increased portal pressure drives fluid accumulation. Total ascitic protein helps distinguish causes within that group.\n\n**A SAAG of at least 1.1 g/dL supports portal hypertension as the cause of the ascites.**\n\n**A. A transudate means heart failure.** Older transudate terminology does not specifically identify cardiac ascites.\n**B. High SAAG indicates portal hypertension.** Both cirrhosis and congestive heart failure can generate this gradient.\n**C. Cardiac ascites has low total protein.** Cardiac ascites usually combines a high SAAG with total protein of at least 2.5 g/dL.\n**D. Higher protein raises spontaneous bacterial peritonitis (SBP) risk.** Low ascitic protein, rather than a level above 1.5 g/dL, helps identify selected higher-risk patients.\n\nReference · Harrison 22e, p. 2715.",
+    "explanation": "The serum–ascites albumin gradient (SAAG) estimates whether increased portal pressure drives fluid accumulation. Total ascitic protein helps distinguish causes within that group.\n\n**A SAAG of at least 1.1 g/dL supports portal hypertension as the cause of the ascites.**\n\n**A. A transudate means heart failure.** Older transudate terminology does not specifically identify cardiac ascites.\n**B. High SAAG indicates portal hypertension.** Both cirrhosis and congestive heart failure can generate this gradient.\n**C. Cardiac ascites has low total protein.** Cardiac ascites usually combines a high SAAG with total protein of at least 2.5 g/dL.\n**D. Higher protein raises spontaneous bacterial peritonitis (SBP) risk.** Low ascitic protein, rather than a level above 1.5 g/dL, helps identify selected higher-risk patients.\n\nReference · Harrison 21e, p. 2631. Harrison 22e, p. 2715.",
     "optionRationales": [
       [
         {
@@ -278520,7 +278520,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, p. 2715."
+        "text": "\nReference · Harrison 21e, p. 2631. Harrison 22e, p. 2715."
       }
     ]
   },
@@ -278735,7 +278735,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Low plasma albumin reduces oncotic pressure and permits fluid to move into tissue. A clinical sign prompts evaluation rather than proving its cause.\n\n**Periorbital edema can point toward hypoalbuminemia, particularly in renal protein loss.**\n\n**A. Raised jugular venous pressure (JVP) points to cirrhosis.** Raised JVP indicates elevated systemic venous pressure and favors cardiac congestion over uncomplicated cirrhosis.\n**B. Pulmonary crackles point to renal failure.** Crackles suggest lung fluid or parenchymal disease. They are not specific for kidney failure.\n**C. Periorbital edema points to hypoalbuminemia.** Loose periorbital tissue can show edema when serum oncotic pressure is low. Check albumin and urine protein.\n**D. High pulse pressure points to heart failure.** A wide pulse pressure is nonspecific and is not the characteristic sign of heart-failure edema.\n\nReference · Harrison 22e, p. 281.",
+    "explanation": "Low plasma albumin reduces oncotic pressure and permits fluid to move into tissue. A clinical sign prompts evaluation rather than proving its cause.\n\n**Periorbital edema can point toward hypoalbuminemia, particularly in renal protein loss.**\n\n**A. Raised jugular venous pressure (JVP) points to cirrhosis.** Raised JVP indicates elevated systemic venous pressure and favors cardiac congestion over uncomplicated cirrhosis.\n**B. Pulmonary crackles point to renal failure.** Crackles suggest lung fluid or parenchymal disease. They are not specific for kidney failure.\n**C. Periorbital edema points to hypoalbuminemia.** Loose periorbital tissue can show edema when serum oncotic pressure is low. Check albumin and urine protein.\n**D. High pulse pressure points to heart failure.** A wide pulse pressure is nonspecific and is not the characteristic sign of heart-failure edema.\n\nReference · Harrison 21e, p. 277. Harrison 22e, p. 281.",
     "optionRationales": [
       [
         {
@@ -278791,7 +278791,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, p. 281."
+        "text": "\nReference · Harrison 21e, p. 277. Harrison 22e, p. 281."
       }
     ]
   },
@@ -278825,7 +278825,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Albumin is synthesized by the liver and has a long half-life of approximately 18 days. It can also drop acutely during inflammation, physiologic stress, trauma or surgery, so other causes of hypoalbuminemia still need consideration.\n\n**Because albumin turns over slowly, a level below 3 g/dL is a clue to pre-existing liver disease when the apparent illness is only two days old.**\n\n**A. ALT above AST.** An alanine aminotransferase (ALT) higher than aspartate aminotransferase (AST) can occur in acute hepatocellular injury and does not date the process.\n**B. Abnormal coagulation.** Short-lived clotting factors can fall rapidly in severe acute hepatic failure.\n**C. Normal ammonia.** Ammonia is an unreliable measure of chronicity and does not exclude significant liver disease.\n**D. Marked hypoalbuminemia.** Slow turnover makes a major fall less likely to be explained by a brief isolated hepatic insult.\n\nReference · Harrison 22e, pp. 2635–2637; Hazzard 8e, p. 120.",
+    "explanation": "Albumin is synthesized by the liver and has a long half-life of approximately 18 to 20 days. It can also drop acutely during inflammation, physiologic stress, trauma or surgery, so other causes of hypoalbuminemia still need consideration.\n\n**Because albumin turns over slowly, a level below 3 g/dL is a clue to pre-existing liver disease when the apparent illness is only two days old.**\n\n**A. ALT above AST.** An alanine aminotransferase (ALT) higher than aspartate aminotransferase (AST) can occur in acute hepatocellular injury and does not date the process.\n**B. Abnormal coagulation.** Short-lived clotting factors can fall rapidly in severe acute hepatic failure.\n**C. Normal ammonia.** Ammonia is an unreliable measure of chronicity and does not exclude significant liver disease.\n**D. Marked hypoalbuminemia.** Slow turnover makes a major fall less likely to be explained by a brief isolated hepatic insult.\n\nReference · Harrison 21e, p. 2555. Harrison 22e, pp. 2635–2637; Hazzard 8e, p. 120.",
     "optionRationales": [
       [
         {
@@ -278858,7 +278858,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Albumin is synthesized by the liver and has a long half-life of approximately 18 days. It can also drop acutely during inflammation, physiologic stress, trauma or surgery, so other causes of hypoalbuminemia still need consideration.\n\n**Because albumin turns over slowly, a level below 3 g/dL is a clue to pre-existing liver disease when the apparent illness is only two days old.**\n"
+        "text": "Albumin is synthesized by the liver and has a long half-life of approximately 18 to 20 days. It can also drop acutely during inflammation, physiologic stress, trauma or surgery, so other causes of hypoalbuminemia still need consideration.\n\n**Because albumin turns over slowly, a level below 3 g/dL is a clue to pre-existing liver disease when the apparent illness is only two days old.**\n"
       },
       {
         "options": [
@@ -278881,7 +278881,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2635–2637; Hazzard 8e, p. 120."
+        "text": "\nReference · Harrison 21e, p. 2555. Harrison 22e, pp. 2635–2637; Hazzard 8e, p. 120."
       }
     ]
   },
@@ -279187,7 +279187,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Aminoglycosides accumulate in proximal tubular cells and can cause delayed, often nonoliguric acute kidney injury (AKI).\n\n**Creatinine may rise after the last dose, because serum creatinine lags behind injury and renal tissue exposure can persist.** It need not appear at exactly one week.\n\n**A. Hypermagnesemia.** Tubular injury can cause magnesium wasting and hypomagnesemia, rather than a characteristic rise in magnesium.\n**B. Delayed kidney injury.** Follow renal function after a prolonged or high-risk course even if creatinine was initially stable.\n**C. Risk depends on serum concentrations.** Toxicity is not determined by the blood level alone. Duration of treatment, baseline renal function and other nephrotoxins add to the risk, and a single therapeutic level does not exclude injury. The risk is very low when therapy is limited to 48 to 72 hours.\n**D. Glomerular injury.** Filtration delivers the drug to the nephron, but the characteristic cellular injury is predominantly proximal tubular.\n\nReference · Harrison 21e, p. 2300. Hazzard 8e, p. 1711. Kidney Disease: Improving Global Outcomes (KDIGO) acute kidney injury guideline.",
+    "explanation": "Aminoglycosides accumulate in proximal tubular cells and can cause delayed, often nonoliguric acute kidney injury (AKI).\n\n**Creatinine may rise after the last dose, because serum creatinine lags behind injury and renal tissue exposure can persist.** It need not appear at exactly one week.\n\n**A. Hypermagnesemia.** Tubular injury can cause magnesium wasting and hypomagnesemia, rather than a characteristic rise in magnesium.\n**B. Delayed kidney injury.** Follow renal function after a prolonged or high-risk course even if creatinine was initially stable.\n**C. Risk depends on serum concentrations.** Higher or persistent trough concentrations can increase risk, but the blood level alone does not determine toxicity. Duration of treatment, baseline renal function and other nephrotoxins add to the risk, and a single therapeutic level does not exclude injury. The risk is very low when therapy is limited to 48 to 72 hours.\n**D. Glomerular injury.** Filtration delivers the drug to the nephron, but the characteristic cellular injury is predominantly proximal tubular.\n\nReference · Harrison 21e, p. 2300. Hazzard 8e, p. 1711. Kidney Disease: Improving Global Outcomes (KDIGO) acute kidney injury guideline.",
     "referenceNote": "Explanation read from Harrison 21e; official reference retained as printed.",
     "optionRationales": [
       [
@@ -279208,7 +279208,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Risk depends on serum concentrations.** Toxicity is not determined by the blood level alone. Duration of treatment, baseline renal function and other nephrotoxins add to the risk, and a single therapeutic level does not exclude injury. The risk is very low when therapy is limited to 48 to 72 hours."
+          "body": ". Risk depends on serum concentrations.** Higher or persistent trough concentrations can increase risk, but the blood level alone does not determine toxicity. Duration of treatment, baseline renal function and other nephrotoxins add to the risk, and a single therapeutic level does not exclude injury. The risk is very low when therapy is limited to 48 to 72 hours."
         }
       ],
       [
@@ -279278,7 +279278,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Hypertrophic obstructive cardiomyopathy produces dynamic left ventricular outflow obstruction.\n\n**Its murmur is a midsystolic ejection murmur, often harsh and late-peaking, that becomes louder when ventricular filling decreases.**\n\n**A. Loudest in the second right interspace.** The second right interspace is the classic site for aortic stenosis; the obstructive cardiomyopathy murmur is usually prominent along the left sternal border or apex.\n**B. Louder with passive leg elevation.** Passive leg raising increases preload and generally reduces dynamic obstruction.\n**C. Midsystolic murmur.** Ejection through the dynamically narrowed outflow tract produces this systolic murmur.\n**D. Associated Austin Flint murmur.** An Austin Flint murmur is an apical diastolic finding of significant aortic regurgitation.\n\nReference · Harrison 22e, pp. 1865–1867, 2006.",
+    "explanation": "Hypertrophic obstructive cardiomyopathy produces dynamic left ventricular outflow obstruction.\n\n**Its murmur is a midsystolic ejection murmur, often harsh and late-peaking, that becomes louder when ventricular filling decreases.**\n\n**A. Loudest in the second right interspace.** The second right interspace is the classic site for aortic stenosis; the obstructive cardiomyopathy murmur is usually prominent along the left sternal border or apex.\n**B. Louder with passive leg elevation.** Passive leg raising increases preload and generally reduces dynamic obstruction.\n**C. Midsystolic murmur.** Ejection through the dynamically narrowed outflow tract produces this systolic murmur.\n**D. Associated Austin Flint murmur.** An Austin Flint murmur is an apical diastolic finding of significant aortic regurgitation.\n\nReference · Harrison 21e, pp. 1821–1822. Harrison 22e, pp. 1865–1867, 2006.",
     "optionRationales": [
       [
         {
@@ -279334,7 +279334,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 1865–1867, 2006."
+        "text": "\nReference · Harrison 21e, pp. 1821–1822. Harrison 22e, pp. 1865–1867, 2006."
       }
     ]
   },
@@ -279368,7 +279368,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Continuous positive airway pressure (CPAP) splints the upper airway open during sleep and can relieve obstructive events and daytime sleepiness.\n\n**Nasal congestion is a recognized adverse effect of CPAP and can affect adherence.**\n\n**A. CPAP lacks efficacy.** Symptomatic severe obstructive sleep apnea is a setting where CPAP is effective when used.\n**B. Mandibular devices have poorer adherence.** The reverse is described: adherence rates tend to be higher for mandibular advancement therapy, although it reduces the residual apnea-hypopnea index less than positive airway pressure does.\n**C. Nasal congestion.** Mask fit, humidification and management of nasal symptoms can help patients continue therapy.\n**D. Upper-airway surgery is more effective.** Surgery helps selected anatomy but is not generally superior to adequately used CPAP. Uvulopalatopharyngoplasty has variable success, and obstruction can recur.\n\nReference · Harrison 22e, p. 2281; Hazzard 8e, pp. 649–650.",
+    "explanation": "Continuous positive airway pressure (CPAP) splints the upper airway open during sleep and can relieve obstructive events and daytime sleepiness.\n\n**Nasal congestion is a recognized adverse effect of CPAP and can affect adherence.**\n\n**A. CPAP lacks efficacy.** Symptomatic severe obstructive sleep apnea is a setting where CPAP is effective when used.\n**B. Mandibular devices have poorer adherence.** Mandibular advancement devices may be used more consistently, although they generally reduce the residual apnea-hypopnea index less than positive airway pressure does.\n**C. Nasal congestion.** Mask fit, humidification and management of nasal symptoms can help patients continue therapy.\n**D. Upper-airway surgery is more effective.** Surgery helps selected anatomy but is not generally superior to adequately used CPAP. Uvulopalatopharyngoplasty has variable success, and obstruction can recur.\n\nReference · Harrison 21e, pp. 2208–2209. Harrison 22e, p. 2281; Hazzard 8e, pp. 649–650.",
     "optionRationales": [
       [
         {
@@ -279381,7 +279381,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mandibular devices have poorer adherence.** The reverse is described: adherence rates tend to be higher for mandibular advancement therapy, although it reduces the residual apnea-hypopnea index less than positive airway pressure does."
+          "body": ". Mandibular devices have poorer adherence.** Mandibular advancement devices may be used more consistently, although they generally reduce the residual apnea-hypopnea index less than positive airway pressure does."
         }
       ],
       [
@@ -279424,7 +279424,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, p. 2281; Hazzard 8e, pp. 649–650."
+        "text": "\nReference · Harrison 21e, pp. 2208–2209. Harrison 22e, p. 2281; Hazzard 8e, pp. 649–650."
       }
     ]
   },
@@ -279552,7 +279552,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "An actively bleeding ulcer treated with clips and cautery remains at higher early rebleeding risk than a clean-based ulcer.\n\n**After hemostasis of an actively bleeding ulcer, a short period of liquids only permits close monitoring and allows prompt repeat endoscopy if bleeding recurs.**\n\n**A. Four weeks of uninterrupted eradication antibiotics.** Standard Helicobacter pylori (H. pylori) regimens are much shorter, typically 7 to 14 days, with higher eradication rates at 14 days than at 7. Confirm eradication afterward.\n**B. Restart aspirin within a week.** She used aspirin for primary prevention, and after a bleeding ulcer such aspirin generally should not be resumed. Restarting within 1 to 3 days, and certainly within 7, applies to aspirin for established cardiovascular disease.\n**C. Lifelong proton pump inhibitor (PPI).** Use appropriate high-dose post-hemostasis therapy and treat the ulcer. Long-term PPI use should be avoided unless there is a clear indication, such as continuing aspirin for established cardiovascular disease.\n**D. Liquids only for 48 hours.** A short restricted period permits early monitoring and can facilitate repeat endoscopy if bleeding recurs. Once stable, the timing of diet advancement is individualized.\n\nReference · Harrison 22e, pp. 317, 2530–2531; Hazzard 8e, pp. 1315, 1328, 1333–1334. Randomized study of 24- versus 48-hour feeding after hemostasis in high-risk ulcers, PMID 32205642.",
+    "explanation": "An actively bleeding ulcer treated with clips and cautery remains at higher early rebleeding risk than a clean-based ulcer.\n\n**After hemostasis of an actively bleeding ulcer, a short period of liquids only permits close monitoring and allows prompt repeat endoscopy if bleeding recurs.**\n\n**A. Four weeks of uninterrupted eradication antibiotics.** Standard Helicobacter pylori (H. pylori) regimens are much shorter, typically 7 to 14 days, with higher eradication rates at 14 days than at 7. Confirm eradication afterward.\n**B. Restart aspirin within a week.** She used aspirin for primary prevention, and after a bleeding ulcer such aspirin generally should not be resumed. Aspirin for established cardiovascular disease is different: if it was interrupted, resume it when endoscopic hemostasis is confirmed.\n**C. Lifelong proton pump inhibitor (PPI).** Use appropriate high-dose post-hemostasis therapy and treat the ulcer. Long-term PPI use should be avoided unless there is a clear indication, such as continuing aspirin for established cardiovascular disease.\n**D. Liquids only for 48 hours.** Clear liquids for about two days are appropriate after treatment of an actively bleeding ulcer. This permits early monitoring and facilitates repeat endoscopy if bleeding recurs. Once stable, the timing of diet advancement is individualized.\n\nReference · Harrison 21e, pp. 311–314, Figure 48-1. Harrison 22e, pp. 317, 2530–2531; Hazzard 8e, pp. 1315, 1328, 1333–1334. Randomized study of 24- versus 48-hour feeding after hemostasis in high-risk ulcers, PMID 32205642. American College of Gastroenterology–Canadian Association of Gastroenterology antithrombotic guideline (2022).",
     "optionRationales": [
       [
         {
@@ -279565,7 +279565,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restart aspirin within a week.** She used aspirin for primary prevention, and after a bleeding ulcer such aspirin generally should not be resumed. Restarting within 1 to 3 days, and certainly within 7, applies to aspirin for established cardiovascular disease."
+          "body": ". Restart aspirin within a week.** She used aspirin for primary prevention, and after a bleeding ulcer such aspirin generally should not be resumed. Aspirin for established cardiovascular disease is different: if it was interrupted, resume it when endoscopic hemostasis is confirmed."
         }
       ],
       [
@@ -279579,7 +279579,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Liquids only for 48 hours.** A short restricted period permits early monitoring and can facilitate repeat endoscopy if bleeding recurs. Once stable, the timing of diet advancement is individualized."
+          "body": ". Liquids only for 48 hours.** Clear liquids for about two days are appropriate after treatment of an actively bleeding ulcer. This permits early monitoring and facilitates repeat endoscopy if bleeding recurs. Once stable, the timing of diet advancement is individualized."
         }
       ]
     ],
@@ -279608,7 +279608,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 317, 2530–2531; Hazzard 8e, pp. 1315, 1328, 1333–1334. Randomized study of 24- versus 48-hour feeding after hemostasis in high-risk ulcers, PMID 32205642."
+        "text": "\nReference · Harrison 21e, pp. 311–314, Figure 48-1. Harrison 22e, pp. 317, 2530–2531; Hazzard 8e, pp. 1315, 1328, 1333–1334. Randomized study of 24- versus 48-hour feeding after hemostasis in high-risk ulcers, PMID 32205642. American College of Gastroenterology–Canadian Association of Gastroenterology antithrombotic guideline (2022)."
       }
     ]
   },
@@ -279917,7 +279917,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Gout commonly begins at night with rapid joint inflammation. The first metatarsophalangeal (MTP) joint is a classic site.\n\n**Finger, wrist and elbow involvement becomes more prominent in older patients.**\n\n**A. Most affected women are premenopausal.** Gout in women occurs more commonly after menopause.\n**B. First MTP involvement in nearly one-third.** This underestimates the prominence of podagra in the usual disease course.\n**C. More upper-limb involvement in older patients.** Later-life gout may involve more joints and can present with hand or wrist disease.\n**D. Equal onset throughout the day.** Flares often start overnight rather than being evenly distributed.\n\nReference · Harrison 22e, pp. 2956, 2958.",
+    "explanation": "Gout commonly begins at night with rapid joint inflammation. The first metatarsophalangeal (MTP) joint is a classic site.\n\n**Finger, wrist and elbow involvement becomes more prominent in older patients.**\n\n**A. Most affected women are premenopausal.** Gout in women occurs more commonly after menopause.\n**B. First MTP involvement in nearly one-third.** This underestimates the prominence of podagra in the usual disease course.\n**C. More upper-limb involvement in older patients.** Later-life gout may involve more joints and can present with hand or wrist disease.\n**D. Equal onset throughout the day.** Flares often start overnight rather than being evenly distributed.\n\nReference · Harrison 21e, p. 2863. Harrison 22e, pp. 2956, 2958.",
     "optionRationales": [
       [
         {
@@ -279973,7 +279973,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2956, 2958."
+        "text": "\nReference · Harrison 21e, p. 2863. Harrison 22e, pp. 2956, 2958."
       }
     ]
   },
@@ -280007,7 +280007,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Heavy proteinuria can create a prothrombotic state because regulatory proteins escape in the urine.\n\n**Loss of natural anticoagulants through the kidney helps explain venous thromboembolism in nephrotic disease.**\n\n**A. Reduced factor III activity.** This is not the characteristic mechanism of nephrotic hypercoagulability.\n**B. Urinary anticoagulant loss.** Loss of factors such as antithrombin shifts the balance toward clot formation.\n**C. Abnormal platelet aggregation.** Uremic platelet dysfunction often contributes to bleeding, a separate issue in advanced chronic kidney disease.\n**D. Impaired prothrombin consumption.** This does not explain the link between substantial urinary protein loss and thrombosis.\n\nReference · Harrison 22e, p. 2393.",
+    "explanation": "Heavy proteinuria can create a prothrombotic state because regulatory proteins escape in the urine.\n\n**Loss of natural anticoagulants through the kidney helps explain venous thromboembolism in nephrotic disease.**\n\n**A. Reduced factor III activity.** This is not the characteristic mechanism of nephrotic hypercoagulability.\n**B. Urinary anticoagulant loss.** Loss of factors such as antithrombin shifts the balance toward clot formation.\n**C. Abnormal platelet aggregation.** Uremic platelet dysfunction often contributes to bleeding, a separate issue in advanced chronic kidney disease.\n**D. Impaired prothrombin consumption.** This does not explain the link between substantial urinary protein loss and thrombosis.\n\nReference · Harrison 21e, p. 2317. Harrison 22e, p. 2393.",
     "optionRationales": [
       [
         {
@@ -280063,7 +280063,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, p. 2393."
+        "text": "\nReference · Harrison 21e, p. 2317. Harrison 22e, p. 2393."
       }
     ]
   },
@@ -280097,7 +280097,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "With severe hemoptysis, initial priorities are airway protection, oxygenation and hemodynamic stabilization.\n\n**Once the airway is protected, bronchial-artery embolization is the preferred definitive bleeding-control procedure among these options for a bronchial arterial source.**\n\n**A. Bronchial artery embolization.** Selective occlusion of the bleeding bronchial artery can stop hemorrhage without open lung resection.\n**B. Rigid bronchoscopy in the operating room.** Bronchoscopy can localize or temporarily control bleeding and support the airway, but does not replace arterial control when embolization is feasible.\n**C. Immediate resection.** Immediate resection is more invasive and is generally reserved for selected or refractory causes.\n**D. Prone positioning.** Prone positioning is not definitive hemorrhage control. Positioning is chosen to protect the nonbleeding lung.\n\nReference · Harrison 22e, pp. 275–276.",
+    "explanation": "With severe hemoptysis, initial priorities are airway protection, oxygenation and hemodynamic stabilization.\n\n**Once the airway is protected, bronchial-artery embolization is the usual definitive procedure when a bronchial artery is responsible and bleeding persists.**\n\n**A. Bronchial artery embolization.** Selective occlusion of the bleeding bronchial artery can stop hemorrhage without open lung resection.\n**B. Rigid bronchoscopy in the operating room.** Bronchoscopy can localize or temporarily control bleeding and support the airway, but does not replace arterial control when embolization is feasible.\n**C. Immediate resection.** Immediate resection is more invasive and is generally reserved for selected or refractory causes.\n**D. Prone positioning.** Prone positioning is not definitive hemorrhage control. Positioning is chosen to protect the nonbleeding lung.\n\nReference · Harrison 21e, pp. 271–272, Figure 39-1. Harrison 22e, pp. 275–276.",
     "optionRationales": [
       [
         {
@@ -280130,7 +280130,7 @@
     ],
     "explanationParts": [
       {
-        "text": "With severe hemoptysis, initial priorities are airway protection, oxygenation and hemodynamic stabilization.\n\n**Once the airway is protected, bronchial-artery embolization is the preferred definitive bleeding-control procedure among these options for a bronchial arterial source.**\n"
+        "text": "With severe hemoptysis, initial priorities are airway protection, oxygenation and hemodynamic stabilization.\n\n**Once the airway is protected, bronchial-artery embolization is the usual definitive procedure when a bronchial artery is responsible and bleeding persists.**\n"
       },
       {
         "options": [
@@ -280153,7 +280153,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 275–276."
+        "text": "\nReference · Harrison 21e, pp. 271–272, Figure 39-1. Harrison 22e, pp. 275–276."
       }
     ]
   },
@@ -280187,7 +280187,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Albumin is a major unmeasured anion. A very low albumin can hide an increased anion gap.\n\n**High-anion-gap metabolic acidosis with appropriate respiratory compensation fits these values after correcting for albumin.**\n\n**A. Normal-gap acidosis plus respiratory alkalosis.** A partial pressure of carbon dioxide (PCO₂) of 37 is in the expected compensatory range of about 36 to 40 for bicarbonate 20. There is no separate respiratory alkalosis shown.\n**B. Normal-gap acidosis alone.** The uncorrected gap is 10, but albumin is only 2.1. Treating this as an uncorrected normal gap misses retained unmeasured acids.\n**C. High-gap metabolic acidosis.** Using albumin 4.5 as the reference, the correction adds about 6 to the measured gap, yielding approximately 16.\n**D. High-gap acidosis plus metabolic alkalosis.** A separate metabolic alkalosis is not required to explain the bicarbonate and compensated PCO₂ in this vignette.\n\nReference · Harrison 22e, pp. 367–368.",
+    "explanation": "Albumin is a major unmeasured anion. A very low albumin can hide an increased anion gap.\n\n**High-anion-gap metabolic acidosis with appropriate respiratory compensation fits these values after correcting for albumin.**\n\n**A. Normal-gap acidosis plus respiratory alkalosis.** A partial pressure of carbon dioxide (PCO₂) of 37 is in the expected compensatory range of about 36 to 40 for bicarbonate 20. There is no separate respiratory alkalosis shown.\n**B. Normal-gap acidosis alone.** The uncorrected gap is 10 mmol/L, but albumin is only 2.1 g/dL. Treating this as an uncorrected normal gap misses retained unmeasured acids.\n**C. High-gap metabolic acidosis.** The albumin deficit from 4.5 to 2.1 g/dL is 2.4 g/dL. Adding about 2.5 mmol/L per g/dL of deficit brings the measured gap of 10 to about 16 mmol/L.\n**D. High-gap acidosis plus metabolic alkalosis.** A separate metabolic alkalosis is not required to explain the bicarbonate and compensated PCO₂ in this patient.\n\nReference · Harrison 21e, pp. 359–361. Harrison 22e, pp. 367–368.",
     "labTable": {
       "header": [
         "מדד ויחידות מידה",
@@ -280250,21 +280250,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Normal-gap acidosis alone.** The uncorrected gap is 10, but albumin is only 2.1. Treating this as an uncorrected normal gap misses retained unmeasured acids."
+          "body": ". Normal-gap acidosis alone.** The uncorrected gap is 10 mmol/L, but albumin is only 2.1 g/dL. Treating this as an uncorrected normal gap misses retained unmeasured acids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". High-gap metabolic acidosis.** Using albumin 4.5 as the reference, the correction adds about 6 to the measured gap, yielding approximately 16."
+          "body": ". High-gap metabolic acidosis.** The albumin deficit from 4.5 to 2.1 g/dL is 2.4 g/dL. Adding about 2.5 mmol/L per g/dL of deficit brings the measured gap of 10 to about 16 mmol/L."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". High-gap acidosis plus metabolic alkalosis.** A separate metabolic alkalosis is not required to explain the bicarbonate and compensated PCO₂ in this vignette."
+          "body": ". High-gap acidosis plus metabolic alkalosis.** A separate metabolic alkalosis is not required to explain the bicarbonate and compensated PCO₂ in this patient."
         }
       ]
     ],
@@ -280293,7 +280293,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 367–368."
+        "text": "\nReference · Harrison 21e, pp. 359–361. Harrison 22e, pp. 367–368."
       }
     ]
   },
@@ -284437,7 +284437,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Two major Duke criteria can establish definite clinical infective endocarditis.\n\n**A single positive Coxiella burnetii blood culture is a major microbiologic criterion and new mitral regurgitation on echocardiography is a major imaging criterion, so together they establish definite endocarditis even without fever.**\n\n**A. Viridans streptococci, fever and stroke.** Qualifying cultures give one major criterion. Fever and an embolic stroke can supply two minor criteria, short of one major plus three minor.\n**B. Valve repair, fever and coagulase-negative staphylococci.** Even if qualifying cultures in a prosthetic-material setting are major, fever and predisposition do not supply a second major criterion.\n**C. Prosthetic mitral valve, enterococci and fever.** Qualifying enterococcal cultures can be major. Prosthesis and fever are minor findings, without a stated major imaging feature.\n**D. Coxiella and mitral regurgitation.** One Coxiella culture and new regurgitation give two major criteria. New regurgitation counts; worsening of preexisting regurgitation does not.\n\nReference · Harrison 22e, pp. 1039–1040.",
+    "explanation": "Two major Duke criteria can establish definite clinical infective endocarditis.\n\n**A single positive Coxiella burnetii blood culture is a major microbiologic criterion and new mitral regurgitation on echocardiography is a major imaging criterion, so together they establish definite endocarditis even without fever.**\n\n**A. Viridans streptococci, fever and stroke.** Qualifying cultures give one major criterion. Fever and an embolic stroke can supply two minor criteria, short of one major plus three minor.\n**B. Valve repair, fever and coagulase-negative staphylococci.** Even if qualifying cultures in a prosthetic-material setting are major, fever and predisposition do not supply a second major criterion.\n**C. Prosthetic mitral valve, enterococci and fever.** Qualifying enterococcal cultures can be major. Prosthesis and fever are minor findings, without a stated major imaging feature.\n**D. Coxiella and mitral regurgitation.** One Coxiella culture and new regurgitation give two major criteria. New regurgitation counts; worsening of preexisting regurgitation does not.\n\nReference · Harrison 21e, p. 1026, Table 128-3. Harrison 22e, pp. 1039–1040.",
     "optionRationales": [
       [
         {
@@ -284493,7 +284493,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 1039–1040."
+        "text": "\nReference · Harrison 21e, p. 1026, Table 128-3. Harrison 22e, pp. 1039–1040."
       }
     ]
   },
@@ -284527,7 +284527,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Severe pancreatitis can trigger systemic inflammation and vasodilation, although third spacing can also cause hypovolemia and a mixed picture.\n\n**High cardiac output can accompany the low systemic resistance of distributive shock.**\n\n**A. High cardiac output.** When volume is adequate, compensatory tachycardia and increased flow can accompany loss of vascular tone.\n**B. High central venous pressure.** High central venous pressure is not the defining finding of distributive shock and may suggest congestion or another mechanism.\n**C. High systemic vascular resistance.** Systemic resistance falls in the distributive component. Increased resistance is more characteristic of compensation for low flow.\n**D. High pulmonary capillary wedge pressure.** Raised pulmonary capillary wedge pressure is more typical of left-sided pump failure than isolated distributive shock.\n\nReference · Harrison 22e, pp. 2310–2311.",
+    "explanation": "Severe pancreatitis can trigger systemic inflammation and vasodilation, although third spacing can also cause hypovolemia and a mixed picture.\n\n**High cardiac output can accompany the low systemic resistance of distributive shock.**\n\n**A. High cardiac output.** When volume is adequate, compensatory tachycardia and increased flow can accompany loss of vascular tone.\n**B. High central venous pressure.** High central venous pressure is not the defining finding of distributive shock and may suggest congestion or another mechanism.\n**C. High systemic vascular resistance.** Systemic resistance falls in the distributive component. Increased resistance is more characteristic of compensation for low flow.\n**D. High pulmonary capillary wedge pressure.** Raised pulmonary capillary wedge pressure is more typical of left-sided pump failure than isolated distributive shock.\n\nReference · Harrison 21e, p. 2236, Tables 303-1 and 303-2. Harrison 22e, pp. 2310–2311.",
     "optionRationales": [
       [
         {
@@ -284583,7 +284583,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2310–2311."
+        "text": "\nReference · Harrison 21e, p. 2236, Tables 303-1 and 303-2. Harrison 22e, pp. 2310–2311."
       }
     ]
   },
@@ -284617,7 +284617,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Carpal spasm during blood-pressure measurement is Trousseau sign, a clue to hypocalcemia.\n\n**Hypocalcemia causes QT prolongation through lengthening of the ST segment.**\n\n**A. U waves.** Prominent U waves point more toward hypokalemia.\n**B. Peaked T waves.** Peaked T waves are characteristic of hyperkalemia.\n**C. QT prolongation.** Low calcium prolongs ventricular repolarization, fitting the paresthesias and tetany.\n**D. T-wave inversion in every lead.** Diffuse T-wave inversion is nonspecific and is not the defining hypocalcemic change.\n\nReference · Harrison 22e, pp. 365, 1874–1875.",
+    "explanation": "Carpal spasm during blood-pressure measurement is Trousseau sign, a clue to hypocalcemia.\n\n**Hypocalcemia causes QT prolongation through lengthening of the ST segment.**\n\n**A. U waves.** Prominent U waves point more toward hypokalemia.\n**B. Peaked T waves.** Peaked T waves are characteristic of hyperkalemia.\n**C. QT prolongation.** Low calcium prolongs ventricular repolarization, fitting the paresthesias and tetany.\n**D. T-wave inversion in every lead.** Diffuse T-wave inversion is nonspecific and is not the defining hypocalcemic change.\n\nReference · Harrison 21e, pp. 358, 1830. Harrison 22e, pp. 365, 1874–1875.",
     "optionRationales": [
       [
         {
@@ -284673,7 +284673,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 365, 1874–1875."
+        "text": "\nReference · Harrison 21e, pp. 358, 1830. Harrison 22e, pp. 365, 1874–1875."
       }
     ]
   },
@@ -284707,7 +284707,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Edema, hypoalbuminemia, hyperlipidemia and marked dipstick protein suggest nephrotic syndrome.\n\n**Quantify urinary protein to establish the degree of loss before selecting etiologic tests, because nephrotic syndrome is defined by proteinuria above 3 g per day.**\n\n**A. Echocardiography.** Echocardiography can evaluate cardiac edema, but it cannot quantify the prominent urinary protein loss.\n**B. Liver ultrasound.** Liver disease can lower albumin but does not explain marked albumin loss in urine by itself.\n**C. Kidney biopsy.** Biopsy may be needed to define a glomerular disorder. Quantifying protein is the appropriate preceding step.\n**D. Urine collection for protein.** A timed collection or a suitable quantitative protein-to-creatinine measurement distinguishes nephrotic-range loss from a qualitative dipstick result.\n\nReference · Harrison 22e, pp. 2357–2358. Hazzard 8e, p. 1285.",
+    "explanation": "Edema, hypoalbuminemia, hyperlipidemia and marked dipstick protein suggest nephrotic syndrome.\n\n**Quantify urinary protein to establish the degree of loss before selecting etiologic tests, because a dipstick alone cannot establish nephrotic-range protein loss.**\n\n**A. Echocardiography.** Echocardiography can evaluate cardiac edema, but it cannot quantify the prominent urinary protein loss.\n**B. Liver ultrasound.** Liver disease can lower albumin but does not explain marked albumin loss in urine by itself.\n**C. Kidney biopsy.** Biopsy may be needed to define a glomerular disorder. Quantifying protein is the appropriate preceding step.\n**D. Urine collection for protein.** A timed collection or a suitable quantitative protein-to-creatinine measurement distinguishes nephrotic-range loss from a qualitative dipstick result.\n\nReference · Harrison 21e, pp. 2282–2283. Harrison 22e, pp. 2357–2358. Hazzard 8e, p. 1285.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -284800,7 +284800,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Edema, hypoalbuminemia, hyperlipidemia and marked dipstick protein suggest nephrotic syndrome.\n\n**Quantify urinary protein to establish the degree of loss before selecting etiologic tests, because nephrotic syndrome is defined by proteinuria above 3 g per day.**\n"
+        "text": "Edema, hypoalbuminemia, hyperlipidemia and marked dipstick protein suggest nephrotic syndrome.\n\n**Quantify urinary protein to establish the degree of loss before selecting etiologic tests, because a dipstick alone cannot establish nephrotic-range protein loss.**\n"
       },
       {
         "options": [
@@ -284823,7 +284823,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2357–2358. Hazzard 8e, p. 1285."
+        "text": "\nReference · Harrison 21e, pp. 2282–2283. Harrison 22e, pp. 2357–2358. Hazzard 8e, p. 1285."
       }
     ]
   },
@@ -284857,7 +284857,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Septic shock causes inadequate tissue perfusion and requires immediate resuscitation.\n\n**Begin intravenous crystalloid promptly, with initial resuscitation within the first three hours, reassessing perfusion and risk of fluid overload.**\n\n**A. Hydrocortisone 100 mg within one hour.** Corticosteroids can be used in selected shock with ongoing vasopressor requirements. A universal 100 mg dose within one hour is not the initial resuscitation rule.\n**B. Crystalloids within three hours.** An initial crystalloid volume around 30 mL/kg is suggested for sepsis-induced hypoperfusion or septic shock, individualized with repeated reassessment.\n**C. Transfusion when hemoglobin falls to 8 g/dL.** A restrictive transfusion strategy commonly uses a lower threshold, around 7 g/dL, with exceptions such as active ischemia or bleeding. A hemoglobin of 8 alone is not a universal trigger.\n**D. Insulin after one glucose result of 200 mg/dL.** A result of 200 mg/dL warrants prompt reassessment. Sepsis guidance gives an insulin threshold of 180 mg/dL. For most critically ill adults, inpatient diabetes guidance specifies persistent elevation confirmed twice in 24 hours, followed by treatment and close monitoring for hypoglycemia.\n\nReference · Surviving Sepsis Campaign International Guidelines 2026, Fluid Resuscitation, Blood Transfusion and Insulin Therapy. ADA Hospital Care 2026, recommendation 16.4a. Harrison 22e, pp. 2322–2324.",
+    "explanation": "Septic shock causes inadequate tissue perfusion and requires immediate resuscitation.\n\n**Begin intravenous crystalloid promptly, with initial resuscitation within the first three hours, reassessing perfusion and risk of fluid overload.**\n\n**A. Hydrocortisone 100 mg within one hour.** Corticosteroids can be used in selected shock with ongoing vasopressor requirements. A universal 100 mg dose within one hour is not the initial resuscitation rule.\n**B. Crystalloids within three hours.** An initial crystalloid volume around 30 mL/kg is suggested for sepsis-induced hypoperfusion or septic shock, individualized with repeated reassessment.\n**C. Transfusion when hemoglobin falls to 8 g/dL.** A restrictive transfusion strategy commonly uses a lower threshold, around 7 g/dL, with exceptions such as active ischemia or bleeding. A hemoglobin of 8 alone is not a universal trigger.\n**D. Insulin after one glucose result of 200 mg/dL.** A result of 200 mg/dL warrants prompt reassessment. For most critically ill adults, persistent glucose of at least 180 mg/dL on two measurements within 24 hours supports starting insulin, with monitoring to avoid hypoglycemia.\n\nReference · Harrison 21e, p. 2247, Table 304-2. Surviving Sepsis Campaign International Guidelines 2026, Fluid Resuscitation, Blood Transfusion and Insulin Therapy. ADA Hospital Care 2026, recommendation 16.4a. Harrison 22e, pp. 2322–2324.",
     "optionRationales": [
       [
         {
@@ -284884,7 +284884,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Insulin after one glucose result of 200 mg/dL.** A result of 200 mg/dL warrants prompt reassessment. Sepsis guidance gives an insulin threshold of 180 mg/dL. For most critically ill adults, inpatient diabetes guidance specifies persistent elevation confirmed twice in 24 hours, followed by treatment and close monitoring for hypoglycemia."
+          "body": ". Insulin after one glucose result of 200 mg/dL.** A result of 200 mg/dL warrants prompt reassessment. For most critically ill adults, persistent glucose of at least 180 mg/dL on two measurements within 24 hours supports starting insulin, with monitoring to avoid hypoglycemia."
         }
       ]
     ],
@@ -284913,7 +284913,7 @@
         ]
       },
       {
-        "text": "\nReference · Surviving Sepsis Campaign International Guidelines 2026, Fluid Resuscitation, Blood Transfusion and Insulin Therapy. ADA Hospital Care 2026, recommendation 16.4a. Harrison 22e, pp. 2322–2324."
+        "text": "\nReference · Harrison 21e, p. 2247, Table 304-2. Surviving Sepsis Campaign International Guidelines 2026, Fluid Resuscitation, Blood Transfusion and Insulin Therapy. ADA Hospital Care 2026, recommendation 16.4a. Harrison 22e, pp. 2322–2324."
       }
     ]
   },
@@ -284947,7 +284947,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "When herpes simplex virus (HSV) encephalitis is suspected, cerebrospinal fluid (CSF) HSV polymerase chain reaction (PCR) is the preferred diagnostic test.\n\n**An early negative PCR during the first 72 hours can be misleading, so persistent clinical concern warrants repeat testing and continued empiric acyclovir.**\n\n**A. Diffuse white-matter disease.** HSV more often produces asymmetric temporal, insular or adjacent cortical abnormalities.\n**B. Early false-negative PCR.** Viral DNA may become detectable on a later CSF sample.\n**C. Positive serum serology.** Common background HSV exposure limits the specificity of serum antibodies for current encephalitis.\n**D. Negative CSF culture.** Culture is insensitive in HSV encephalitis and a negative result cannot rule it out.\n\nReference · Harrison 22e, pp. 1112–1113.",
+    "explanation": "When herpes simplex virus (HSV) encephalitis is suspected, cerebrospinal fluid (CSF) HSV polymerase chain reaction (PCR) is the preferred diagnostic test.\n\n**An early negative PCR during the first 72 hours can be misleading, so persistent clinical concern warrants repeat testing and continued empiric acyclovir.**\n\n**A. Diffuse white-matter disease.** HSV more often produces asymmetric temporal, insular or adjacent cortical abnormalities.\n**B. Early false-negative PCR.** Viral DNA may become detectable on a later CSF sample.\n**C. Positive serum serology.** Common background HSV exposure limits the specificity of serum antibodies for current encephalitis.\n**D. Negative CSF culture.** Culture is insensitive in HSV encephalitis and a negative result cannot rule it out.\n\nReference · Harrison 21e, p. 1096, Table 137-2. Harrison 22e, pp. 1112–1113.",
     "optionRationales": [
       [
         {
@@ -285003,7 +285003,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 1112–1113."
+        "text": "\nReference · Harrison 21e, p. 1096, Table 137-2. Harrison 22e, pp. 1112–1113."
       }
     ]
   },
@@ -285037,7 +285037,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Cold extremities and hypotension signal low cardiac output. Raised jugular venous pressure (JVP) and lung crackles add congestion, which points to pump failure or obstruction rather than low filling volume or vasodilation.\n\n**Hypotension with cold extremities, raised JVP and crackles points to cardiogenic shock, so urgent evaluation for myocardial ischemia belongs with immediate stabilization.** The postoperative setting also requires consideration of pulmonary embolism.\n\n**A. Adrenal insufficiency.** It can cause hypotension but does not readily explain raised venous pressure with pulmonary congestion.\n**B. Look first for infection.** Sepsis remains possible, but the congested, cold examination points toward pump failure or obstruction.\n**C. Look first for bleeding.** Hemorrhage usually reduces filling pressure. Raised JVP and crackles favor another immediate line of evaluation.\n**D. Assess ischemia.** An electrocardiogram (ECG) and cardiac assessment can identify a treatable cause of acute pump failure while support proceeds. After surgery, myocardial ischemia is the strongest predictor of cardiac morbidity, and opioid analgesics may mask anginal pain.\n\nReference · Harrison 22e, pp. 2293–2294; Hazzard 8e, p. 379.",
+    "explanation": "Cold extremities and hypotension signal low cardiac output. Raised jugular venous pressure (JVP) and lung crackles add congestion, which points to pump failure or obstruction rather than low filling volume or vasodilation.\n\n**Hypotension with cold extremities, raised JVP and crackles points to cardiogenic shock, so urgent evaluation for myocardial ischemia belongs with immediate stabilization.** The postoperative setting also requires consideration of pulmonary embolism.\n\n**A. Adrenal insufficiency.** It can cause hypotension but does not readily explain raised venous pressure with pulmonary congestion.\n**B. Look first for infection.** Sepsis remains possible, but the congested, cold examination points toward pump failure or obstruction.\n**C. Look first for bleeding.** Hemorrhage usually reduces filling pressure. Raised JVP and crackles favor another immediate line of evaluation.\n**D. Assess ischemia.** An electrocardiogram (ECG) and cardiac assessment can identify a treatable cause of acute pump failure while support proceeds. After surgery, myocardial ischemia is the strongest predictor of cardiac morbidity, and opioid analgesics may mask anginal pain.\n\nReference · Harrison 21e, p. 2219, Figure 300-2. Harrison 22e, pp. 2293–2294; Hazzard 8e, p. 379.",
     "optionRationales": [
       [
         {
@@ -285093,7 +285093,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2293–2294; Hazzard 8e, p. 379."
+        "text": "\nReference · Harrison 21e, p. 2219, Figure 300-2. Harrison 22e, pp. 2293–2294; Hazzard 8e, p. 379."
       }
     ]
   },
@@ -285127,13 +285127,13 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Antiemetics can act centrally, on vestibular input or on gut motility.\n\n**Metoclopramide has a prokinetic effect, promoting upper gastrointestinal motility and gastric emptying in addition to its antiemetic action.**\n\n**A. Metoclopramide.** Dopamine antagonism and its prokinetic actions make it the motility-promoting choice.\n**B. Ondansetron.** Ondansetron blocks 5-hydroxytryptamine type 3 (5-HT3) receptors and does not serve as a prokinetic.\n**C. Scopolamine.** Scopolamine targets muscarinic vestibular pathways and can slow gut activity.\n**D. Gabapentin.** Gabapentin is not an established prokinetic agent.\n\nReference · Harrison 22e, pp. 298–299; Hazzard 8e, p. 1319.",
+    "explanation": "Antiemetics can act centrally, on vestibular input or on gut motility.\n\n**Metoclopramide has a prokinetic effect, promoting upper gastrointestinal motility and gastric emptying in addition to its antiemetic action.**\n\n**A. Metoclopramide.** Dopamine receptor blockade and serotonin type-4 receptor stimulation help accelerate gastric emptying.\n**B. Ondansetron.** Ondansetron blocks 5-hydroxytryptamine type 3 (5-HT3) receptors and does not serve as a prokinetic.\n**C. Scopolamine.** Scopolamine targets muscarinic vestibular pathways and can slow gut activity.\n**D. Gabapentin.** Gabapentin is not an established prokinetic agent.\n\nReference · Harrison 21e, p. 294, Table 45-2. Harrison 22e, pp. 298–299; Hazzard 8e, p. 1319.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Metoclopramide.** Dopamine antagonism and its prokinetic actions make it the motility-promoting choice."
+          "body": ". Metoclopramide.** Dopamine receptor blockade and serotonin type-4 receptor stimulation help accelerate gastric emptying."
         }
       ],
       [
@@ -285183,7 +285183,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 298–299; Hazzard 8e, p. 1319."
+        "text": "\nReference · Harrison 21e, p. 294, Table 45-2. Harrison 22e, pp. 298–299; Hazzard 8e, p. 1319."
       }
     ]
   },
@@ -285400,7 +285400,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Chronic kidney disease (CKD) impairs potassium excretion, but many patients can be managed with dietary, medication and potassium-lowering measures.\n\n**Persistent hyperkalemia despite appropriate medical treatment is an indication for dialysis.**\n\n**A. Angiotensin-converting enzyme (ACE) inhibitors always contraindicated.** These drugs can provide renal or cardiovascular benefit. Use depends on the indication, potassium level and monitoring.\n**B. Refractory hyperkalemia.** Persistent dangerous potassium elevation requires a way to remove potassium when medical measures are insufficient.\n**C. Dietary changes have only minor benefit.** Dietary potassium reduction can contribute substantially in selected patients alongside medication review.\n**D. Renal tubular acidosis (RTA) only with advanced glomerular loss.** Type IV RTA diminishes renal potassium excretion even when kidney function is relatively normal.\n\nReference · Harrison 22e, pp. 2389–2390; Hazzard 8e, pp. 1271, 1283.",
+    "explanation": "Chronic kidney disease (CKD) impairs potassium excretion, but many patients can be managed with dietary, medication and potassium-lowering measures.\n\n**Persistent hyperkalemia despite appropriate medical treatment is an indication for dialysis.**\n\n**A. Angiotensin-converting enzyme (ACE) inhibitors always contraindicated.** These drugs can provide renal or cardiovascular benefit. Use depends on the indication, potassium level and monitoring.\n**B. Refractory hyperkalemia.** Persistent dangerous potassium elevation requires a way to remove potassium when medical measures are insufficient.\n**C. Dietary changes have only minor benefit.** Dietary potassium reduction can contribute substantially in selected patients alongside medication review.\n**D. Renal tubular acidosis (RTA) only with advanced glomerular loss.** Type IV RTA diminishes renal potassium excretion even when kidney function is relatively normal.\n\nReference · Harrison 21e, p. 2313. Harrison 22e, pp. 2389–2390; Hazzard 8e, pp. 1271, 1283.",
     "optionRationales": [
       [
         {
@@ -285456,7 +285456,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2389–2390; Hazzard 8e, pp. 1271, 1283."
+        "text": "\nReference · Harrison 21e, p. 2313. Harrison 22e, pp. 2389–2390; Hazzard 8e, pp. 1271, 1283."
       }
     ]
   },
@@ -285586,7 +285586,7 @@
     "images": [
       "data/mcq/images/geri_2024may_basic_q147.webp"
     ],
-    "explanation": "Profound hypotension, jugular venous distension and clear lungs during acute myocardial infarction point toward right ventricular (RV) infarction.\n\n**Obtain right-sided electrocardiogram (ECG) leads, especially V4R, to detect the ST elevation of acute RV infarction.**\n\n**A. Liver ultrasound.** Right upper abdominal discomfort may reflect hepatic congestion but does not localize myocardial infarction.\n**B. Serum potassium.** Useful for managing arrhythmias, but it does not confirm RV infarction.\n**C. Right-sided ECG.** This is a rapid bedside extension of the standard tracing while stabilizing the patient.\n**D. Computed tomography (CT) angiography.** Other vascular diagnoses may require CT, but right-sided leads address this immediate clinical suspicion more directly.\n\nReference · Harrison 22e, p. 2123.",
+    "explanation": "Profound hypotension, jugular venous distension and clear lungs during acute myocardial infarction point toward right ventricular (RV) infarction.\n\n**Obtain right-sided electrocardiogram (ECG) leads, especially V4R, to detect the ST elevation of acute RV infarction.**\n\n**A. Liver ultrasound.** Right upper abdominal discomfort may reflect hepatic congestion but does not localize myocardial infarction.\n**B. Serum potassium.** Useful for managing arrhythmias, but it does not confirm RV infarction.\n**C. Right-sided ECG.** This is a rapid bedside extension of the standard tracing while stabilizing the patient.\n**D. Computed tomography (CT) angiography.** Other vascular diagnoses may require CT, but right-sided leads address this immediate clinical suspicion more directly.\n\nReference · Harrison 21e, p. 2062. Harrison 22e, p. 2123.",
     "optionRationales": [
       [
         {
@@ -285642,7 +285642,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, p. 2123."
+        "text": "\nReference · Harrison 21e, p. 2062. Harrison 22e, p. 2123."
       }
     ]
   },
@@ -285770,7 +285770,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Drug-induced neutropenia is a fall in neutrophils caused by impaired production or drug-related destruction.\n\n**Lithium is the exception here because it more often raises the neutrophil count.**\n\n**A. Lithium.** Neutrophilia, rather than neutropenia, is its characteristic effect on the white-cell count.\n**B. Chloramphenicol.** It can suppress marrow production and cause serious cytopenias.\n**C. Clozapine.** Severe neutropenia and agranulocytosis are recognized adverse effects requiring blood-count monitoring.\n**D. Methimazole.** Agranulocytosis is an important uncommon complication. Fever or sore throat during treatment warrants prompt assessment.\n\nReference · Harrison 22e, pp. 457–458.",
+    "explanation": "Drug-induced neutropenia is a fall in neutrophils caused by impaired production or drug-related destruction.\n\n**Lithium is the exception here because it more often raises the neutrophil count.**\n\n**A. Lithium.** Neutrophilia, rather than neutropenia, is its characteristic effect on the white-cell count.\n**B. Chloramphenicol.** It can suppress marrow production and cause serious cytopenias.\n**C. Clozapine.** Severe neutropenia and agranulocytosis are recognized adverse effects requiring blood-count monitoring.\n**D. Methimazole.** Agranulocytosis is an important uncommon complication. Fever or sore throat during treatment warrants prompt assessment.\n\nReference · Harrison 21e, p. 444. Harrison 22e, pp. 457–458.",
     "optionRationales": [
       [
         {
@@ -285826,7 +285826,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 457–458."
+        "text": "\nReference · Harrison 21e, p. 444. Harrison 22e, pp. 457–458."
       }
     ]
   },
@@ -285860,7 +285860,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Cardiopulmonary bypass can injure the kidneys through inflammation, hemolysis and atheroembolism.\n\n**Renal vein thrombosis is not one of the characteristic mechanisms by which bypass surgery causes acute kidney injury.**\n\n**A. Leukocyte activation.** Systemic inflammatory activation can injure the renal microcirculation and tubules.\n**B. Pigment nephropathy.** Hemolysis can release free hemoglobin that damages tubules.\n**C. Atheroembolism.** Aortic manipulation can dislodge atherosclerotic material into renal arteries.\n**D. Renal vein thrombosis.** This is a distinct venous occlusive process rather than one of the characteristic bypass-related pathways. It should especially raise concern for nephrotic syndrome.\n\nReference · Harrison 22e, pp. 2375–2377. Hazzard 8e, pp. 1282, 1285.",
+    "explanation": "Cardiopulmonary bypass can injure the kidneys through inflammation, hemolysis and atheroembolism.\n\n**Renal vein thrombosis is not one of the characteristic mechanisms by which bypass surgery causes acute kidney injury.**\n\n**A. Leukocyte activation.** Systemic inflammatory activation can injure the renal microcirculation and tubules.\n**B. Pigment nephropathy.** Hemolysis can release free hemoglobin that damages tubules.\n**C. Atheroembolism.** Aortic manipulation can dislodge atherosclerotic material into renal arteries.\n**D. Renal vein thrombosis.** This is a distinct venous occlusive process rather than one of the characteristic bypass-related pathways. It should especially raise concern for nephrotic syndrome.\n\nReference · Harrison 21e, p. 2299. Harrison 22e, pp. 2375–2377. Hazzard 8e, pp. 1282, 1285.",
     "optionRationales": [
       [
         {
@@ -285916,7 +285916,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, pp. 2375–2377. Hazzard 8e, pp. 1282, 1285."
+        "text": "\nReference · Harrison 21e, p. 2299. Harrison 22e, pp. 2375–2377. Hazzard 8e, pp. 1282, 1285."
       }
     ]
   },
