@@ -1997,7 +1997,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "The Functional Assessment Staging tool (FAST) describes progressive functional loss in dementia. **Inability to walk independently together with more than 10% weight loss over six months best combines advanced functional decline with a serious nutritional complication.** Even when qualifying clinical features are present, they predict an individual's six-month survival poorly.\n\n**A. Bathing assistance and aspiration pneumonia.** Aspiration pneumonia qualifies as a complication. Needing help to bathe occurs earlier than loss of independent walking.\n**B. MMSE below 10 and two fevers.** A screening score cannot substitute for FAST staging. The fever criterion specifies recurrence after antibiotic treatment.\n**C. Wheelchair dependence and weight loss.** Inability to walk independently fits stage 7c. The nutrition criterion requires inadequate intake, with weight loss above 10% in six months given as a marker for tube-fed patients.\n**D. Five words and leg cellulitis.** Very limited speech can precede loss of walking. Uncomplicated cellulitis is outside the specified complications.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1.",
+    "explanation": "The Functional Assessment Staging tool (FAST) describes progressive functional loss in dementia. **Inability to walk independently together with more than 10% weight loss over six months best combines advanced functional decline with a serious nutritional complication.** Even when qualifying clinical features are present, they predict an individual's six-month survival poorly.\n\n**A. Bathing assistance and aspiration pneumonia.** Aspiration pneumonia qualifies as a complication. Needing help to bathe occurs earlier than loss of independent walking.\n**B. Mini-Mental State Examination below 10 and two fevers.** A screening score cannot substitute for FAST staging. The fever criterion specifies recurrence after antibiotic treatment.\n**C. Wheelchair dependence and weight loss.** Inability to walk independently fits stage 7c. The nutrition criterion requires inadequate intake, with weight loss above 10% in six months given as a marker for tube-fed patients.\n**D. Five words and leg cellulitis.** Very limited speech can precede loss of walking. Uncomplicated cellulitis is outside the specified complications.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1.",
     "ref": "Advanced Dementia",
     "images": [],
     "topic": 6,
@@ -2030,7 +2030,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". MMSE below 10 and two fevers.** A screening score cannot substitute for FAST staging. The fever criterion specifies recurrence after antibiotic treatment."
+          "body": ". Mini-Mental State Examination below 10 and two fevers.** A screening score cannot substitute for FAST staging. The fever criterion specifies recurrence after antibiotic treatment."
         }
       ],
       [
@@ -179129,7 +179129,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Wound cleansing at dressing changes removes loose surface debris while protecting viable granulation tissue. For routine cleansing of the partly red wound bed, **gently irrigate with 0.9% sodium chloride.**\n\n**A. Hydrogen peroxide 3%.** Hydrogen peroxide is cytotoxic to fibroblasts and should not be used on open pressure injuries.\n**B. Sodium chloride 0.9%.** Gentle irrigation with isotonic saline removes loose debris from a clean wound without exposing healing tissue to harsh antiseptics.\n**C. Sterile mineral water.** Potable or sterile water can be used for routine cleansing, but sterile mineral water offers no advantage over physiologic normal saline.\n**D. Povidone-iodine 10%.** Antiseptic solutions may be considered briefly for heavily necrotic or infected wounds, but routine use on clean healing tissue can impair fibroblast function.\n\nReference · Hazzard 8e, pp. 692–693, 697; WHS pressure ulcer guidelines, 2023 update, guideline 4.5.\n\nKey note: Hazzard 8e (p. 692) notes that saline lacks antiseptic properties and should seldom be used on colonized pressure injuries, while p. 693 notes that physiologic normal saline with gentle force can be used for clean wounds; WHS 2023 guideline 4.5 recommends a nonirritating, nontoxic cleanser.",
+    "explanation": "Wound cleansing at dressing changes removes loose surface debris while protecting viable granulation tissue. For routine cleansing of the partly red wound bed, **gently irrigate with 0.9% sodium chloride** for routine cleansing.\n\n**A. Hydrogen peroxide 3%.** Hydrogen peroxide is cytotoxic to fibroblasts and should not be used on open pressure injuries.\n**B. Sodium chloride 0.9%.** Gentle irrigation with isotonic saline removes loose debris from a clean wound without exposing healing tissue to harsh antiseptics.\n**C. Sterile mineral water.** Potable or sterile water can be used for routine cleansing, but sterile mineral water offers no advantage over physiologic normal saline.\n**D. Povidone-iodine 10%.** Antiseptic solutions may be considered briefly for heavily necrotic or infected wounds, but routine use on clean healing tissue can impair fibroblast function.\n\nReference · Hazzard 8e, pp. 692–693, 697; WHS pressure ulcer guidelines, 2023 update, guideline 4.5.\n\nKey note: Hazzard 8e (p. 692) notes that saline lacks antiseptic properties and should seldom be used on colonized pressure injuries, while p. 693 notes that physiologic normal saline with gentle force can be used for clean wounds; WHS 2023 guideline 4.5 recommends a nonirritating, nontoxic cleanser.",
     "ref": "Hazzard 7e · p. 792",
     "images": [
       "data/mcq/images/cb304736ad8827905bd5.png"
@@ -179182,7 +179182,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Wound cleansing at dressing changes removes loose surface debris while protecting viable granulation tissue. For routine cleansing of the partly red wound bed, **gently irrigate with 0.9% sodium chloride.**\n"
+        "text": "Wound cleansing at dressing changes removes loose surface debris while protecting viable granulation tissue. For routine cleansing of the partly red wound bed, **gently irrigate with 0.9% sodium chloride** for routine cleansing.\n"
       },
       {
         "options": [
@@ -187136,7 +187136,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Consider the medical stability, task the patient can practice and goals that matter. Cognitive difficulty may change how rehabilitation is delivered. **The woman recovering from stroke can follow simple commands and practice meaningful tasks now.**\n\n**A. Acute joint infection after hip fracture repair.** Assess the new infection promptly. Pain, fatigue and restrictions from treatment may delay or limit the activities she can safely practice.\n**B. Pathologic femur fracture and painful bone metastases.** Control severe pain and assess fracture stability before loading the affected femur. Other supportive activities may still be possible.\n**C. Stroke with preserved ability to follow instructions.** She can practice specific tasks such as transfers or dressing. A Mini-Mental State Examination score of 23 out of 30 and some previous self-care assistance can modify the goals without excluding rehabilitation.\n**D. Postoperative inattention and fluctuating confusion.** Evaluate and treat delirium. Adapt or defer activities that require sustained attention if he cannot participate safely, then reassess as attention improves.\n\nReference · Hazzard 8e, p. 821, Tables 55-2 and 55-3.",
+    "explanation": "Readiness for geriatric rehabilitation requires resolution of acute medical conditions that preclude safe participation and the ability to engage in goal-directed therapy. **The 84-year-old woman with ischemic stroke who follows simple commands is the most appropriate candidate to begin rehabilitation now**, as mild cognitive impairment modifies goals rather than disqualifying rehabilitation.\n\n**A. Hip fracture repair with newly diagnosed joint infection.** Acute joint infection causes pain, fatigue, and muscle splinting and requires urgent medical and surgical management before starting rehabilitation.\n**B. Pathologic femur fracture with widespread bone metastases and severe pain.** Uncontrolled pain and skeletal instability from bony metastases make weight-bearing or resistive exercise unsafe until stabilized and palliated.\n**C. Stroke with preserved ability to follow instructions.** She can practice specific tasks such as transfers or dressing. A Mini-Mental State Examination score of 23 out of 30 and some previous self-care assistance can modify the goals without excluding rehabilitation.\n**D. Postoperative fluctuating confusion and poor attention.** Acute fluctuating disorientation and inattention indicate delirium, which impairs cooperation and learning and should be evaluated and resolved before formal rehabilitation.\n\nReference · Hazzard 8e, p. 821, Tables 55-2 and 55-3.",
     "ref": "Hazzard 7e · p. 427",
     "images": [],
     "topic": 36,
@@ -187154,14 +187154,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Acute joint infection after hip fracture repair.** Assess the new infection promptly. Pain, fatigue and restrictions from treatment may delay or limit the activities she can safely practice."
+          "body": ". Hip fracture repair with newly diagnosed joint infection.** Acute joint infection causes pain, fatigue, and muscle splinting and requires urgent medical and surgical management before starting rehabilitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pathologic femur fracture and painful bone metastases.** Control severe pain and assess fracture stability before loading the affected femur. Other supportive activities may still be possible."
+          "body": ". Pathologic femur fracture with widespread bone metastases and severe pain.** Uncontrolled pain and skeletal instability from bony metastases make weight-bearing or resistive exercise unsafe until stabilized and palliated."
         }
       ],
       [
@@ -187175,13 +187175,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Postoperative inattention and fluctuating confusion.** Evaluate and treat delirium. Adapt or defer activities that require sustained attention if he cannot participate safely, then reassess as attention improves."
+          "body": ". Postoperative fluctuating confusion and poor attention.** Acute fluctuating disorientation and inattention indicate delirium, which impairs cooperation and learning and should be evaluated and resolved before formal rehabilitation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Consider the medical stability, task the patient can practice and goals that matter. Cognitive difficulty may change how rehabilitation is delivered. **The woman recovering from stroke can follow simple commands and practice meaningful tasks now.**\n"
+        "text": "Readiness for geriatric rehabilitation requires resolution of acute medical conditions that preclude safe participation and the ability to engage in goal-directed therapy. **The 84-year-old woman with ischemic stroke who follows simple commands is the most appropriate candidate to begin rehabilitation now**, as mild cognitive impairment modifies goals rather than disqualifying rehabilitation.\n"
       },
       {
         "options": [
@@ -209581,7 +209581,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Chronic lymphocytic leukemia (CLL) is a clonal proliferation of mature lymphoid cells; B-cell CLL accounts for over 95% of all CLL, and autoimmune manifestations of CLL are common.\n\n**Chronic lymphocytic leukemia raises the risk of autoimmune hemolytic anemia.** A direct antiglobulin (Coombs) test can detect antibody or complement bound to red cells. In an anemic patient, reticulocyte counts and direct Coombs testing help separate hemolysis from decreased marrow production.\n\n**A. Predominantly T cells** — B-cell CLL accounts for over 95% of all CLL.\n**B. Long remission with aggressive chemotherapy** — Intensive chemoimmunotherapy can produce a prolonged remission in selected fit patients. A durable response is not a general expectation for older adults, and treatment depends on disease biology, fitness and the indication for therapy.\n**C. Leukostasis above 100,000 lymphocytes** — Leukostasis does not generally occur in CLL, because most of the lymphocytes are mature, small cells; leukocytosis alone does not require therapy.\n**D. Coombs-positive hemolysis** — In a patient with anemia, a positive direct antiglobulin test supports immune hemolysis when accompanied by evidence of red-cell destruction. Marrow failure can also cause anemia and requires a different assessment.\n\nReference · Hazzard 8e, pp. 1490–1492.",
+    "explanation": "Chronic lymphocytic leukemia (CLL) is a clonal proliferation of mature lymphoid cells; B-cell CLL accounts for over 95% of all CLL, and autoimmune manifestations of CLL are common.\n\n**Chronic lymphocytic leukemia raises the risk of autoimmune hemolytic anemia.** A direct antiglobulin (Coombs) test can detect antibody or complement bound to red cells. In an anemic patient, reticulocyte counts and direct Coombs testing help separate hemolysis from decreased marrow production.\n\n**A. Predominantly T cells** — B-cell CLL accounts for over 95% of all CLL.\n**B. Long remission with aggressive chemotherapy** — Therapy for B-cell CLL is not considered curative, and standard first-line regimens for older adults are targeted agents such as Bruton tyrosine kinase inhibitors or venetoclax.\n**C. Leukostasis above 100,000 lymphocytes** — Leukostasis does not generally occur in CLL, because most of the lymphocytes are mature, small cells; leukocytosis alone does not require therapy.\n**D. Coombs-positive hemolysis** — In a patient with anemia, a positive direct antiglobulin test supports immune hemolysis when accompanied by evidence of red-cell destruction. Marrow failure can also cause anemia and requires a different assessment.\n\nReference · Hazzard 8e, pp. 1490–1492.",
     "ref": "Hazzard 8e · p. 1490-1492",
     "images": [],
     "topic": 26,
@@ -209609,7 +209609,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Long remission with aggressive chemotherapy** — Intensive chemoimmunotherapy can produce a prolonged remission in selected fit patients. A durable response is not a general expectation for older adults, and treatment depends on disease biology, fitness and the indication for therapy."
+          "body": ". Long remission with aggressive chemotherapy** — Therapy for B-cell CLL is not considered curative, and standard first-line regimens for older adults are targeted agents such as Bruton tyrosine kinase inhibitors or venetoclax."
         }
       ],
       [
@@ -218517,7 +218517,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "CURB-65 estimates short-term pneumonia mortality using confusion, urea, respiratory rate, blood pressure and age. A low score supports outpatient care if the patient can take treatment and has adequate support.\n\n**Assuming that urea is normal, age is his only CURB-65 criterion, giving a score of 1, the low-mortality group (0.7%–2.1%) in which outpatient treatment is possible.** CURB-65 does not assess oxygenation or functional status, so check these, oral intake and home support before treating him in the community.\n\n**A. Low risk and possible community care.** He is independent, alert and breathing 20 times per minute, with preserved blood pressure and reported normal renal indices. The zero-to-one-point group has mortality of 0.7%–2.1%.\n**B. About 10% and ward admission.** This is closer to the two-point category (9.2%). Fever and leukocytosis do not add CURB-65 points.\n**C. Above 20% and monitored admission.** His recorded findings do not support a high-severity category.\n**D. Above 40% and intensive care.** That mortality category requires four or five positive criteria, far more than are present.\n\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4.\n\nKey note: The printed mortality range for zero or one criterion extends to 2.1%, so a score of one does not guarantee mortality below 2%.",
+    "explanation": "CURB-65 estimates short-term pneumonia mortality using confusion, urea, respiratory rate, blood pressure and age. A low score supports outpatient care if the patient can take treatment and has adequate support.\n\n**Assuming that urea is normal, age is his only CURB-65 criterion, giving a score of 1, the low-mortality group (0.7%–2.1%) in which outpatient treatment is possible.** CURB-65 does not assess oxygenation or functional status, so check these, oral intake and home support before treating him in the community.\n\n**A. Low risk and possible community care.** He is independent, alert and breathing 20 times per minute, with preserved blood pressure and reported normal renal indices. The zero-to-one-point group has mortality of 0.7%–2.1%.\n**B. About 10% and ward admission.** This is closer to the two-point category (9.2%). Fever and leukocytosis do not add CURB-65 points.\n**C. Above 20% and monitored admission.** His recorded findings do not support a high-severity category.\n**D. Above 40% and intensive care.** That mortality category requires four or five positive criteria, far more than are present.\n\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4.",
     "ref": "Hazzard 8e · p. 1686-1687 · Table 105-4",
     "images": [],
     "topic": 27,
@@ -218585,7 +218585,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4.\n\nKey note: The printed mortality range for zero or one criterion extends to 2.1%, so a score of one does not guarantee mortality below 2%."
+        "text": "\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4."
       }
     ]
   },
@@ -237766,7 +237766,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Supportive cancer care treats symptoms alongside the cancer itself. **If this patient is depressed, mirtazapine can address mood and may also help poor appetite and sleep.** Look for other reversible causes of reduced intake.\n\n**A. Palliative care improves quality of life but never survival.** Early symptom assessment and intervention have also been associated with longer survival in some cancer populations, even when the underlying cancer regimen is unchanged.\n**B. Cancer fatigue has no drug treatment.** Treat pain, depression, anemia and other contributors when present. Selected patients with advanced cancer may benefit from medication, including a short corticosteroid course. Exercise can be adapted to tolerance.\n**C. Antiemetics only after symptoms appear.** Preventive antiemetics are selected according to the emetic risk of the chemotherapy or radiation regimen. Waiting for vomiting can leave preventable symptoms untreated.\n**D. Mirtazapine if depressed.** Mirtazapine can treat depression and may help appetite or sleep. Look for other treatable reasons for poor intake, including nausea, constipation and mouth pain.\n\nReference · Hazzard 8e, pp. 1391–1392.",
+    "explanation": "Supportive cancer care treats symptoms alongside the cancer itself. **If this patient is depressed, mirtazapine can address mood and may also help poor appetite and sleep.** Look for other reversible causes of reduced intake.\n\n**A. Palliative care improves quality of life but never survival.** Early symptom assessment and intervention have also been associated with longer survival in some cancer populations, even when the underlying cancer regimen is unchanged.\n**B. Cancer fatigue has no pharmacologic treatment** — Pharmacologic options include antidepressants and stimulants such as modafinil, corticosteroids or methylphenidate, although nonpharmacologic measures such as exercise are used more often.\n**C. Antiemetics only once symptoms appear** — Antiemetic drugs are routinely given for all types of chemotherapy, for radiation depending on its site, and for surgery, rather than waiting for symptoms.\n**D. Mirtazapine if depressed** — Mirtazapine treats depression and also helps appetite and sleep; treatable causes of poor intake such as nausea, constipation, pain, gastritis and oral candidiasis should also be treated.\n\nReference · Hazzard 8e, pp. 1391–1392.",
     "ref": "Hazzard 8e · p. 1392",
     "images": [],
     "topic": 28,
@@ -237791,21 +237791,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cancer fatigue has no drug treatment.** Treat pain, depression, anemia and other contributors when present. Selected patients with advanced cancer may benefit from medication, including a short corticosteroid course. Exercise can be adapted to tolerance."
+          "body": ". Cancer fatigue has no pharmacologic treatment** — Pharmacologic options include antidepressants and stimulants such as modafinil, corticosteroids or methylphenidate, although nonpharmacologic measures such as exercise are used more often."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Antiemetics only after symptoms appear.** Preventive antiemetics are selected according to the emetic risk of the chemotherapy or radiation regimen. Waiting for vomiting can leave preventable symptoms untreated."
+          "body": ". Antiemetics only once symptoms appear** — Antiemetic drugs are routinely given for all types of chemotherapy, for radiation depending on its site, and for surgery, rather than waiting for symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mirtazapine if depressed.** Mirtazapine can treat depression and may help appetite or sleep. Look for other treatable reasons for poor intake, including nausea, constipation and mouth pain."
+          "body": ". Mirtazapine if depressed** — Mirtazapine treats depression and also helps appetite and sleep; treatable causes of poor intake such as nausea, constipation, pain, gastritis and oral candidiasis should also be treated."
         }
       ]
     ],
@@ -241073,7 +241073,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "When dementia develops more than a year after well-established Parkinson motor symptoms, the syndrome is Parkinson disease dementia. **A cholinesterase inhibitor such as rivastigmine or donepezil can improve cognitive symptoms.**\n\n**A. Levodopa.** It treats motor symptoms, not cognitive decline.\n**B. Cholinesterase inhibitors.** These increase cholinergic signaling and can help cognition. Benefits vary and are usually limited, so review function and tolerability after starting.\n**C. Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis in older adults.\n**D. Antipsychotics.** Many dopamine-blocking antipsychotics worsen parkinsonism. Selected agents may reduce distressing psychosis, but they do not restore cognition.\n\nReference · Hazzard 8e, pp. 870, 928, 944, 947–948, 984.",
+    "explanation": "When dementia develops more than a year after well-established Parkinson motor symptoms, the syndrome is Parkinson disease dementia. **A cholinesterase inhibitor such as rivastigmine or donepezil can improve cognitive symptoms.**\n\n**A. Levodopa.** It treats motor symptoms, not cognitive decline.\n**B. Cholinesterase inhibitors.** These increase cholinergic signaling and can help cognition. Benefits vary and are usually limited, so review function and tolerability after starting.\n**C. Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis in older adults.\n**D. Antipsychotics.** They do not treat cognition, and antipsychotics other than quetiapine and clozapine are more likely to worsen parkinsonism.\n\nReference · Hazzard 8e, pp. 870, 928, 944, 947–948, 984.",
     "ref": "Hazzard 8e · p. 870",
     "images": [],
     "topic": 40,
@@ -241114,7 +241114,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Antipsychotics.** Many dopamine-blocking antipsychotics worsen parkinsonism. Selected agents may reduce distressing psychosis, but they do not restore cognition."
+          "body": ". Antipsychotics.** They do not treat cognition, and antipsychotics other than quetiapine and clozapine are more likely to worsen parkinsonism."
         }
       ]
     ],
@@ -241871,7 +241871,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Return to sinus rhythm after an acute illness does not end the need for stroke prevention: in atrial fibrillation (AF) the need for anticoagulation is set by the CHA₂DS₂-VASc score. He scores 3 (two points for age 75, one for previous myocardial infarction), above the threshold of 2 for men.\n\n**Stop aspirin and prescribe apixaban 5 mg twice daily, because he needs anticoagulation, meets none of the dose-reduction criteria, and antiplatelet agents should be eliminated if possible to lower bleeding risk.** This assumes the coronary disease is stable with no separate antiplatelet indication.\n\n**A. Add apixaban 2.5 mg twice daily.** He is 75, weighs 70 kg and has normal renal function. He does not meet the combined age, weight and creatinine criteria for dose reduction, and keeping aspirin would add bleeding risk.\n**B. Replace aspirin with apixaban 5 mg twice daily** — This gives full-dose stroke prevention without unnecessary antiplatelet therapy five years after the coronary event.\n**C. Reduced-dose rivaroxaban plus aspirin.** Rivaroxaban 15 mg once daily is a renal-adjusted atrial fibrillation dose. His kidney function is normal, and retaining aspirin adds bleeding risk when there is no separate indication for antiplatelet therapy.\n**D. Continue aspirin alone** — His score calls for anticoagulation, not aspirin. One mechanical fall prompts fall-risk reduction rather than abandonment of anticoagulation, whose benefits outweigh bleeding risk in most scenarios.\n\nReference · Hazzard 8e, pp. 1202–1205, Tables 77-7 to 77-9. 2023 ACC/AHA/ACCP/HRS AF guideline, §6.8.2.",
+    "explanation": "Return to sinus rhythm after an acute illness does not end the need for stroke prevention: in atrial fibrillation (AF) the need for anticoagulation is set by the CHA₂DS₂-VASc score. He scores 3 (two points for age 75, one for previous myocardial infarction), above the threshold of 2 for men.\n\n**Stop aspirin and prescribe apixaban 5 mg twice daily, because he needs anticoagulation, meets none of the dose-reduction criteria, and antiplatelet agents should be eliminated if possible to lower bleeding risk.** This assumes the coronary disease is stable with no separate antiplatelet indication.\n\n**A. Add apixaban 2.5 mg twice daily.** He is 75, weighs 70 kg and has normal renal function. He does not meet the combined age, weight and creatinine criteria for dose reduction, and keeping aspirin would add bleeding risk.\n**B. Replace aspirin with apixaban 5 mg twice daily** — This gives full-dose stroke prevention without unnecessary antiplatelet therapy five years after the coronary event.\n**C. Add rivaroxaban 15 mg daily** — The 15 mg dose is for creatinine clearance 30–49 mL/min, and his kidney function is normal. Adding it to aspirin introduces a second avoidable risk.\n**D. Continue aspirin alone** — His score calls for anticoagulation, not aspirin. One mechanical fall prompts fall-risk reduction rather than abandonment of anticoagulation, whose benefits outweigh bleeding risk in most scenarios.\n\nReference · Hazzard 8e, pp. 1202–1205, Tables 77-7 to 77-9. 2023 ACC/AHA/ACCP/HRS AF guideline, §6.8.2.",
     "ref": "Hazzard 8e · p. 1202-1203 · Table 77-8",
     "images": [],
     "topic": 41,
@@ -241903,7 +241903,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced-dose rivaroxaban plus aspirin.** Rivaroxaban 15 mg once daily is a renal-adjusted atrial fibrillation dose. His kidney function is normal, and retaining aspirin adds bleeding risk when there is no separate indication for antiplatelet therapy."
+          "body": ". Add rivaroxaban 15 mg daily** — The 15 mg dose is for creatinine clearance 30–49 mL/min, and his kidney function is normal. Adding it to aspirin introduces a second avoidable risk."
         }
       ],
       [
@@ -289404,7 +289404,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "In hypercalcemia, parathyroid hormone (PTH) should be suppressed. A high or inappropriately high-normal PTH points to a PTH-dependent cause, while a low PTH points to a PTH-independent cause.\n\n**High PTH in a patient with renal failure fits tertiary hyperparathyroidism, in which chronic severe secondary hyperparathyroidism (for example, chronic kidney disease stage 5) causes parathyroid hyperplasia with autonomous PTH secretion and hypercalcemia.**\n\n**A. Elevated 1,25-dihydroxyvitamin D excludes malignancy** — Lymphoma causes 1,25-dihydroxyvitamin D-dependent hypercalcemia, one of the common malignancy-related, PTH-independent causes.\n**B. High PTH with renal failure** — Tertiary hyperparathyroidism is a PTH-dependent cause of hypercalcemia that follows long-standing severe secondary hyperparathyroidism in kidney disease.\n**C. High PTH in milk-alkali syndrome** — Milk-alkali syndrome is a PTH-independent cause, with high calcium and low PTH.\n**D. High PTH from a thiazide** — Thiazide diuretics are a PTH-independent cause, with high calcium and low PTH.\n\nReference · Harrison 21e, pp. 356–357, Table 54-1. Hazzard 8e, pp. 1536–1538, Table 97-9.",
+    "explanation": "In hypercalcemia, parathyroid hormone (PTH) should be suppressed. A high or inappropriately high-normal PTH points to a PTH-dependent cause, while a low PTH points to a PTH-independent cause.\n\n**High PTH in a patient with renal failure fits tertiary hyperparathyroidism, in which chronic severe secondary hyperparathyroidism (for example, chronic kidney disease stage 5) causes parathyroid hyperplasia with autonomous PTH secretion and hypercalcemia.**\n\n**A. Elevated 1,25-dihydroxyvitamin D excludes malignancy** — Lymphoma causes 1,25-dihydroxyvitamin D-dependent hypercalcemia, one of the common malignancy-related, PTH-independent causes.\n**B. High PTH with renal failure** — Tertiary hyperparathyroidism is a PTH-dependent cause of hypercalcemia that follows long-standing severe secondary hyperparathyroidism in kidney disease.\n**C. High PTH in milk-alkali syndrome** — Milk-alkali syndrome is a PTH-independent cause, with high calcium and low PTH.\n**D. High PTH from a thiazide** — Thiazide diuretics are a PTH-independent cause, with high calcium and low PTH.\n\nReference · Hazzard 8e, pp. 1536–1538, Table 97-9.",
     "optionRationales": [
       [
         {
@@ -289460,7 +289460,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 21e, pp. 356–357, Table 54-1. Hazzard 8e, pp. 1536–1538, Table 97-9."
+        "text": "\nReference · Hazzard 8e, pp. 1536–1538, Table 97-9."
       }
     ]
   },
