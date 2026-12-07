@@ -2454,7 +2454,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "לפי חוק החולה הנוטה למות קיימת חזקת כשרות. מינוי מיופה כוח לעתיד אינו מעביר אליו את ההחלטה על הקוצב כל עוד המטופל מסוגל להחליט.\n**הרופא האחראי רשאי להוציא את המטופל מחזקת הכשרות בהחלטה רפואית מנומקת ומתועדת לאחר התייעצות כנדרש.**\n\n**א. גריאטר בלבד** גריאטר יכול להשתתף בהערכה כשיש ספק, אך אין לו סמכות בלעדית מכוח מומחיותו.\n**ב. פסיכיאטר בלבד** ייעוץ פסיכיאטרי יכול לסייע. החוק מטיל את ההכרעה על בעל התפקיד שהוגדר כרופא אחראי.\n**ג. מבחן MoCA** המבחן בודק תחומים קוגניטיביים. ציון אינו מחליף הערכה של הבנת ההחלטה על הקוצב והשיקול שהמטופל מפעיל.\n**ד. הרופא האחראי** עליו להתייעץ עם המטפלים ועם רופאים רלוונטיים או מומחים לפי העניין, ובמידת האפשר עם הרופא האישי.\n\nאסמכתא · חוק החולה הנוטה למות, סעיפים 3, 6–7, 37(ב).",
+    "explanation": "כשירות לקבל החלטה על קוצב נבחנת לפי הבנת המידע, שיקול הדעת והרצון החופשי של המטופל. מינוי מיופה כוח לעתיד אינו כשלעצמו מעביר אליו את ההחלטה.\n\n**הרופא האחראי רשאי להוציא את המטופל מחזקת הכשרות בהחלטה רפואית מנומקת ומתועדת לאחר התייעצות כנדרש.**\n\n**א. גריאטר בלבד** גריאטר יכול להשתתף בהערכה כשיש ספק, אך אין לו סמכות בלעדית מכוח מומחיותו.\n**ב. פסיכיאטר בלבד** ייעוץ פסיכיאטרי יכול לסייע. החוק מטיל את ההכרעה על בעל התפקיד שהוגדר כרופא אחראי.\n**ג. מבחן מונטריאול להערכה קוגניטיבית (MoCA)** המבחן בודק תחומים קוגניטיביים. ציון לבדו אינו מלמד אם המטופל מבין מדוע מוצע קוצב ומה המשמעות של קבלתו או של סירוב לו.\n**ד. הרופא האחראי** עליו להתייעץ עם המטפלים ועם רופאים רלוונטיים או מומחים לפי העניין, ובמידת האפשר עם הרופא האישי.\n\nאסמכתא · חוק החולה הנוטה למות, סעיפים 3, 6–7, 37(ב).",
     "ref": "חוק החולה הנוטה למות",
     "images": [],
     "topic": 34,
@@ -2485,7 +2485,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". מבחן MoCA** המבחן בודק תחומים קוגניטיביים. ציון אינו מחליף הערכה של הבנת ההחלטה על הקוצב והשיקול שהמטופל מפעיל."
+          "body": ". מבחן מונטריאול להערכה קוגניטיבית (MoCA)** המבחן בודק תחומים קוגניטיביים. ציון לבדו אינו מלמד אם המטופל מבין מדוע מוצע קוצב ומה המשמעות של קבלתו או של סירוב לו."
         }
       ],
       [
@@ -2498,7 +2498,7 @@
     ],
     "explanationParts": [
       {
-        "text": "לפי חוק החולה הנוטה למות קיימת חזקת כשרות. מינוי מיופה כוח לעתיד אינו מעביר אליו את ההחלטה על הקוצב כל עוד המטופל מסוגל להחליט.\n**הרופא האחראי רשאי להוציא את המטופל מחזקת הכשרות בהחלטה רפואית מנומקת ומתועדת לאחר התייעצות כנדרש.**\n"
+        "text": "כשירות לקבל החלטה על קוצב נבחנת לפי הבנת המידע, שיקול הדעת והרצון החופשי של המטופל. מינוי מיופה כוח לעתיד אינו כשלעצמו מעביר אליו את ההחלטה.\n\n**הרופא האחראי רשאי להוציא את המטופל מחזקת הכשרות בהחלטה רפואית מנומקת ומתועדת לאחר התייעצות כנדרש.**\n"
       },
       {
         "options": [
@@ -177253,7 +177253,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Inflammation restricts release of stored iron and suppresses erythropoiesis, producing low serum iron alongside low transferrin and normal or elevated ferritin. **The falling hemoglobin during MRSA sepsis and deep pressure injuries fits anemia of inflammation; treat the underlying infection and reassess as it resolves.**\n\n**A. Myelodysplasia and erythropoietin.** The acute hemoglobin drop tracks severe infection with markedly elevated CRP and reactive leukocytosis and thrombocytosis rather than a primary clonal marrow disorder.\n**B. Absolute iron deficiency and intravenous iron.** Low transferrin and elevated ferritin point to inflammatory iron sequestration rather than absolute iron depletion.\n**C. Marrow examination before any decision.** The clinical context, inflammatory markers, and iron profile establish a clear working diagnosis; persistent anemia after recovery would prompt further workup.\n**D. Anemia of chronic disease and infection control.** Controlling the MRSA sepsis and deep wound infection addresses the inflammatory driver suppressing red-cell production and iron mobilization.\n\nReference · Harrison 21e, pp. 752–753, Figure 97-4 and Table 97-6.",
+    "explanation": "Inflammation restricts release of stored iron and suppresses erythropoiesis, producing low serum iron alongside low transferrin and normal or elevated ferritin. **The falling hemoglobin during methicillin-resistant Staphylococcus aureus (MRSA) sepsis and deep pressure injuries suggests an inflammatory contribution. Treat the infection and verify the ferritin units before attributing all of the anemia to inflammation.**\n\n**A. Myelodysplasia and erythropoietin.** The acute hemoglobin drop tracks severe infection with markedly elevated C-reactive protein and reactive leukocytosis and thrombocytosis rather than a primary clonal marrow disorder.\n**B. Absolute iron deficiency and intravenous iron.** Low transferrin favors inflammation. Confirm the ferritin units: 188 ng/mL would fit an inflammatory response, but 188 ng/dL is 1.88 ng/mL and would suggest a coexisting iron deficiency.\n**C. Marrow examination before any decision.** The clinical context, inflammatory markers, and iron profile establish a clear working diagnosis; persistent anemia after recovery would prompt further workup.\n**D. Anemia of chronic disease and infection control.** Controlling the MRSA sepsis and deep wound infection addresses the inflammatory driver suppressing red-cell production and iron mobilization.\n\nReference · Harrison 21e, pp. 752–753, Figure 97-4 and Table 97-6.\n\nKey note: A ferritin of 188 ng/dL equals 1.88 ng/mL, a value consistent with depleted iron stores even during inflammation. If the printed units are correct, infection control alone may not correct the anemia.",
     "ref": "Harrison · pp. 629-630",
     "images": [],
     "topic": 25,
@@ -177386,14 +177386,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Myelodysplasia and erythropoietin.** The acute hemoglobin drop tracks severe infection with markedly elevated CRP and reactive leukocytosis and thrombocytosis rather than a primary clonal marrow disorder."
+          "body": ". Myelodysplasia and erythropoietin.** The acute hemoglobin drop tracks severe infection with markedly elevated C-reactive protein and reactive leukocytosis and thrombocytosis rather than a primary clonal marrow disorder."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Absolute iron deficiency and intravenous iron.** Low transferrin and elevated ferritin point to inflammatory iron sequestration rather than absolute iron depletion."
+          "body": ". Absolute iron deficiency and intravenous iron.** Low transferrin favors inflammation. Confirm the ferritin units: 188 ng/mL would fit an inflammatory response, but 188 ng/dL is 1.88 ng/mL and would suggest a coexisting iron deficiency."
         }
       ],
       [
@@ -177413,7 +177413,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Inflammation restricts release of stored iron and suppresses erythropoiesis, producing low serum iron alongside low transferrin and normal or elevated ferritin. **The falling hemoglobin during MRSA sepsis and deep pressure injuries fits anemia of inflammation; treat the underlying infection and reassess as it resolves.**\n"
+        "text": "Inflammation restricts release of stored iron and suppresses erythropoiesis, producing low serum iron alongside low transferrin and normal or elevated ferritin. **The falling hemoglobin during methicillin-resistant Staphylococcus aureus (MRSA) sepsis and deep pressure injuries suggests an inflammatory contribution. Treat the infection and verify the ferritin units before attributing all of the anemia to inflammation.**\n"
       },
       {
         "options": [
@@ -177436,7 +177436,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 21e, pp. 752–753, Figure 97-4 and Table 97-6."
+        "text": "\nReference · Harrison 21e, pp. 752–753, Figure 97-4 and Table 97-6.\n\nKey note: A ferritin of 188 ng/dL equals 1.88 ng/mL, a value consistent with depleted iron stores even during inflammation. If the printed units are correct, infection control alone may not correct the anemia."
       }
     ]
   },
@@ -178197,7 +178197,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Toxin-positive diarrhea with a blood pressure of 82/45 mmHg is fulminant C. difficile infection. **Give enteral vancomycin with intravenous metronidazole**, resuscitate promptly and assess for ileus, megacolon and the need for surgical input.\n\n**A. Oral metronidazole** — This provides inadequate treatment for fulminant colitis with shock.\n**B. Oral vancomycin alone** — Vancomycin reaches the colonic lumen, but fulminant disease calls for the intravenous adjunct, particularly when transit is impaired.\n**C. Oral metronidazole and loperamide** — Suppressing motility in fulminant colitis can mask deterioration. This regimen also omits enteral vancomycin.\n**D. Oral vancomycin and intravenous metronidazole** — High-dose enteral vancomycin treats the colonic infection. Intravenous metronidazole supplements treatment, and rectal vancomycin may be added if ileus limits delivery.\n\nReference · Hazzard 8e, p. 1673, Table 104-1. SHEA/IDSA, 2021 CDI focused update, Table 1. AGA adult CDI update, 2026, advice on fulminant infection.",
+    "explanation": "Toxin-positive diarrhea with a blood pressure of 82/45 mmHg is fulminant Clostridioides difficile infection. **Give enteral vancomycin with intravenous metronidazole**, resuscitate promptly and assess for ileus, megacolon and the need for surgical input.\n\n**A. Oral metronidazole** — This provides inadequate treatment for fulminant colitis with shock.\n**B. Oral vancomycin alone** — Vancomycin reaches the colonic lumen, but fulminant disease calls for the intravenous adjunct, particularly when transit is impaired.\n**C. Oral metronidazole and loperamide** — Suppressing motility in fulminant colitis can mask deterioration. This regimen also omits enteral vancomycin.\n**D. Oral vancomycin and intravenous metronidazole** — High-dose enteral vancomycin treats the colonic infection. Intravenous metronidazole supplements treatment, and rectal vancomycin may be added if ileus limits delivery.\n\nReference · Hazzard 8e, p. 1673, Table 104-1. SHEA/IDSA, 2021 CDI focused update, Table 1. AGA adult CDI update, 2026, advice on fulminant infection.",
     "ref": "Harrison · p. 860",
     "images": [],
     "topic": 27,
@@ -178295,7 +178295,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Toxin-positive diarrhea with a blood pressure of 82/45 mmHg is fulminant C. difficile infection. **Give enteral vancomycin with intravenous metronidazole**, resuscitate promptly and assess for ileus, megacolon and the need for surgical input.\n"
+        "text": "Toxin-positive diarrhea with a blood pressure of 82/45 mmHg is fulminant Clostridioides difficile infection. **Give enteral vancomycin with intravenous metronidazole**, resuscitate promptly and assess for ileus, megacolon and the need for surgical input.\n"
       },
       {
         "options": [
@@ -184590,7 +184590,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "When a patient's creatinine rises, look for drugs that reduce glomerular perfusion or worsen volume depletion. Of these choices, **escitalopram is the exception to this typical AKI mechanism**.\n\n**A. Etoricoxib** — This COX-2 inhibitor decreases renal prostaglandin synthesis, impairing the afferent vasodilation needed to maintain filtration during volume depletion.\n**B. Empagliflozin** — Glucose excretion in the urine can increase fluid losses. Volume depletion may contribute to acute kidney injury in a susceptible patient despite the drug's long-term kidney benefits.\n**C. Candesartan** — An ARB dilates the efferent arteriole and can cause a substantial fall in filtration during low renal perfusion or bilateral renal artery stenosis.\n**D. Escitalopram** — This SSRI does not ordinarily produce the renal hemodynamic changes described here. Hyponatremia is an important electrolyte adverse effect in older patients.\n\nReference · Hazzard 8e, pp. 1279–1282, CKD Management and Table 83-1. Empagliflozin and escitalopram prescribing information, Volume Depletion and Hyponatremia.",
+    "explanation": "When a patient's creatinine rises, look for drugs that reduce glomerular perfusion or worsen volume depletion. **Escitalopram does not usually cause acute kidney injury through either mechanism.**\n\n**A. Etoricoxib** — This cyclooxygenase-2 inhibitor decreases renal prostaglandin synthesis, impairing the afferent vasodilation needed to maintain filtration during volume depletion.\n**B. Empagliflozin** — Glucose excretion in the urine can increase fluid losses. Volume depletion may contribute to acute kidney injury in a susceptible patient despite the drug's long-term kidney benefits.\n**C. Candesartan** — This angiotensin receptor blocker dilates the efferent arteriole and can cause a substantial fall in filtration during low renal perfusion or bilateral renal artery stenosis.\n**D. Escitalopram** — This selective serotonin reuptake inhibitor does not ordinarily produce the renal hemodynamic changes described here. Hyponatremia is an important electrolyte adverse effect in older patients.\n\nReference · Hazzard 8e, pp. 1279–1282, CKD Management and Table 83-1. Empagliflozin and escitalopram prescribing information, Volume Depletion and Hyponatremia.",
     "ref": "GRS — Nephrology — Acute Kidney Injury",
     "images": [],
     "topic": 24,
@@ -184607,7 +184607,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Etoricoxib** — This COX-2 inhibitor decreases renal prostaglandin synthesis, impairing the afferent vasodilation needed to maintain filtration during volume depletion."
+          "body": ". Etoricoxib** — This cyclooxygenase-2 inhibitor decreases renal prostaglandin synthesis, impairing the afferent vasodilation needed to maintain filtration during volume depletion."
         }
       ],
       [
@@ -184621,20 +184621,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Candesartan** — An ARB dilates the efferent arteriole and can cause a substantial fall in filtration during low renal perfusion or bilateral renal artery stenosis."
+          "body": ". Candesartan** — This angiotensin receptor blocker dilates the efferent arteriole and can cause a substantial fall in filtration during low renal perfusion or bilateral renal artery stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Escitalopram** — This SSRI does not ordinarily produce the renal hemodynamic changes described here. Hyponatremia is an important electrolyte adverse effect in older patients."
+          "body": ". Escitalopram** — This selective serotonin reuptake inhibitor does not ordinarily produce the renal hemodynamic changes described here. Hyponatremia is an important electrolyte adverse effect in older patients."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "When a patient's creatinine rises, look for drugs that reduce glomerular perfusion or worsen volume depletion. Of these choices, **escitalopram is the exception to this typical AKI mechanism**.\n"
+        "text": "When a patient's creatinine rises, look for drugs that reduce glomerular perfusion or worsen volume depletion. **Escitalopram does not usually cause acute kidney injury through either mechanism.**\n"
       },
       {
         "options": [
@@ -184677,7 +184677,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Preoperative cardiac stress imaging evaluates for inducible myocardial ischemia when results would alter perioperative management. When severe hip osteoarthritis prevents adequate treadmill or bicycle exercise, **pharmacologic stress imaging such as dobutamine echocardiography** is the appropriate noninvasive test among these choices.\n\n**A. No further cardiac evaluation.** Insulin-treated diabetes and chronic kidney disease increase predicted risk, and hip pain prevents reliable assessment of walking capacity.\n**B. Exercise stress test on treadmill or bicycle.** Function-limiting hip arthritis prevents achieving an adequate workload, risking a nondiagnostic test.\n**C. Coronary catheterization after renal preparation.** Routine invasive coronary angiography before elective joint replacement is not indicated without an independent coronary indication.\n**D. Pharmacologic stress imaging.** Dobutamine raises myocardial oxygen demand while echocardiography assesses inducible wall-motion abnormalities without requiring ambulation.\n\nReference · 2024 AHA/ACC perioperative cardiovascular guideline, §§4.3–4.3.1, 4.6.\n\nKey note: The 2024 AHA/ACC perioperative guideline (§4.3.1) states that pharmacologic stress imaging may be considered—rather than routinely required—for selected patients with elevated risk and poor or unknown functional capacity when results would change care.",
+    "explanation": "Preoperative cardiac stress imaging evaluates for inducible myocardial ischemia when results would alter perioperative management. If his calculated risk is elevated and a test result would change care, **consider pharmacologic stress imaging such as dobutamine echocardiography**. Hip disease limits exercise testing but does not itself require cardiac testing.\n\n**A. No further cardiac evaluation.** First estimate perioperative risk and assess symptoms. If predicted risk is low or testing would not change management, proceeding without stress imaging is reasonable.\n**B. Exercise stress test on treadmill or bicycle.** Function-limiting hip arthritis prevents achieving an adequate workload, risking a nondiagnostic test.\n**C. Coronary catheterization after renal preparation.** Routine invasive coronary angiography before elective joint replacement is not indicated without an independent coronary indication.\n**D. Pharmacologic stress imaging.** Dobutamine raises myocardial oxygen demand while echocardiography assesses inducible wall-motion abnormalities without requiring ambulation.\n\nReference · 2024 AHA/ACC perioperative cardiovascular guideline, §§4.3–4.3.1, 4.6.\n\nKey note: Poor walking capacity alone does not mandate stress testing. Pharmacologic imaging may be considered if both surgical and patient risk are elevated and the result would influence management.",
     "ref": "GRS — Perioperative Care",
     "images": [
       "data/mcq/images/6061dda9b4d47f6fb51f.png"
@@ -184696,7 +184696,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No further cardiac evaluation.** Insulin-treated diabetes and chronic kidney disease increase predicted risk, and hip pain prevents reliable assessment of walking capacity."
+          "body": ". No further cardiac evaluation.** First estimate perioperative risk and assess symptoms. If predicted risk is low or testing would not change management, proceeding without stress imaging is reasonable."
         }
       ],
       [
@@ -184723,7 +184723,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Preoperative cardiac stress imaging evaluates for inducible myocardial ischemia when results would alter perioperative management. When severe hip osteoarthritis prevents adequate treadmill or bicycle exercise, **pharmacologic stress imaging such as dobutamine echocardiography** is the appropriate noninvasive test among these choices.\n"
+        "text": "Preoperative cardiac stress imaging evaluates for inducible myocardial ischemia when results would alter perioperative management. If his calculated risk is elevated and a test result would change care, **consider pharmacologic stress imaging such as dobutamine echocardiography**. Hip disease limits exercise testing but does not itself require cardiac testing.\n"
       },
       {
         "options": [
@@ -184746,7 +184746,7 @@
         ]
       },
       {
-        "text": "\nReference · 2024 AHA/ACC perioperative cardiovascular guideline, §§4.3–4.3.1, 4.6.\n\nKey note: The 2024 AHA/ACC perioperative guideline (§4.3.1) states that pharmacologic stress imaging may be considered—rather than routinely required—for selected patients with elevated risk and poor or unknown functional capacity when results would change care."
+        "text": "\nReference · 2024 AHA/ACC perioperative cardiovascular guideline, §§4.3–4.3.1, 4.6.\n\nKey note: Poor walking capacity alone does not mandate stress testing. Pharmacologic imaging may be considered if both surgical and patient risk are elevated and the result would influence management."
       }
     ]
   },
@@ -184853,7 +184853,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "HIT is an immune reaction to PF4–heparin complexes that activates platelets and promotes thrombosis. A substantial platelet fall plus **a new DVT** is more suggestive than thrombocytopenia alone after surgery and sepsis.\n\n**A. Prolonged aPTT.** Heparin itself prolongs this test, so it does not specifically identify HIT.\n**B. Fall at 48 hours.** HIT usually emerges several days after first exposure. Rapid onset is possible with recent prior heparin exposure, which is not given.\n**C. New DVT.** New thrombosis despite falling platelet numbers fits immune platelet activation.\n**D. Anti-IIb/IIIa antibodies.** The relevant immune complexes contain PF4 and heparin, not the platelet IIb/IIIa receptor.\n\nReference · Hazzard 8e, pp. 1512, 1514. Arepally, Heparin-Induced Thrombocytopenia, Blood 2017, pp. 2864–2872.",
+    "explanation": "Heparin-induced thrombocytopenia (HIT) is an immune reaction to complexes of platelet factor 4 (PF4) and heparin that activates platelets and promotes thrombosis. A substantial platelet fall plus **a new deep vein thrombosis (DVT)** is more suggestive than thrombocytopenia alone after surgery and sepsis.\n\n**A. Prolonged activated partial thromboplastin time.** Heparin itself prolongs this test, so it does not specifically identify HIT.\n**B. Fall at 48 hours.** HIT usually emerges several days after first exposure. Rapid onset is possible with recent prior heparin exposure, which is not given.\n**C. New DVT.** New thrombosis despite falling platelet numbers fits immune platelet activation.\n**D. Anti-IIb/IIIa antibodies.** The relevant immune complexes contain PF4 and heparin, not the platelet IIb/IIIa receptor.\n\nReference · Hazzard 8e, pp. 1512, 1514. Arepally, Heparin-Induced Thrombocytopenia, Blood 2017, pp. 2864–2872.",
     "ref": "GRS — Hematology — Thrombocytopenia",
     "images": [],
     "topic": 38,
@@ -184870,7 +184870,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prolonged aPTT.** Heparin itself prolongs this test, so it does not specifically identify HIT."
+          "body": ". Prolonged activated partial thromboplastin time.** Heparin itself prolongs this test, so it does not specifically identify HIT."
         }
       ],
       [
@@ -184897,7 +184897,7 @@
     ],
     "explanationParts": [
       {
-        "text": "HIT is an immune reaction to PF4–heparin complexes that activates platelets and promotes thrombosis. A substantial platelet fall plus **a new DVT** is more suggestive than thrombocytopenia alone after surgery and sepsis.\n"
+        "text": "Heparin-induced thrombocytopenia (HIT) is an immune reaction to complexes of platelet factor 4 (PF4) and heparin that activates platelets and promotes thrombosis. A substantial platelet fall plus **a new deep vein thrombosis (DVT)** is more suggestive than thrombocytopenia alone after surgery and sepsis.\n"
       },
       {
         "options": [
@@ -184940,7 +184940,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Screening offers benefit when the patient is eligible, has time to benefit and could undergo follow-up treatment. **The 72-year-old woman with diabetes is an appropriate candidate for screening mammography.**\n\n**A. Prostate screening at 90** — Routine PSA screening at this age is unlikely to reduce mortality and can lead to biopsies and treatment of indolent disease.\n**B. Pancreatic screening after both parents had pancreatic cancer** — Clarify the pedigree and offer hereditary-risk assessment. The two parents are on different family branches. By themselves they do not meet the CAPS same-side family-history criterion for surveillance.\n**C. Breast screening at 72** — Age 72 falls within the usual mammography age range. Diabetes alone does not preclude benefit, and a BRCA variant is unnecessary for routine screening.\n**D. Colorectal screening at 77 with end-stage heart failure** — At this age screening is selective. Severe competing illness makes benefit unlikely within her lifetime, while preparation and follow-up can burden her now.\n\nReference · Hazzard 8e, pp. 1384–1385 · USPSTF breast, prostate and colorectal screening recommendations · International CAPS Consortium, Gut 2020, Table 1.",
+    "explanation": "Screening offers benefit when the patient is eligible, has time to benefit and could undergo follow-up treatment. **The 72-year-old woman with diabetes is an appropriate candidate for screening mammography.**\n\n**A. Prostate screening at 90** — Routine prostate-specific antigen screening at this age is unlikely to reduce mortality and can lead to biopsies and treatment of indolent disease.\n**B. Pancreatic screening after both parents had pancreatic cancer** — Clarify the pedigree and offer hereditary-risk assessment. The two parents are on different family branches. By themselves they do not meet the same-side family-history criterion for a familial pancreatic cancer kindred.\n**C. Breast screening at 72** — Age 72 falls within the usual mammography age range. Diabetes alone does not preclude benefit, and a BRCA variant is unnecessary for routine screening.\n**D. Colorectal screening at 77 with end-stage heart failure** — At this age screening is selective. Severe competing illness makes benefit unlikely within her lifetime, while preparation and follow-up can burden her now.\n\nReference · Hazzard 8e, pp. 1384–1385 · USPSTF breast, prostate and colorectal screening recommendations · International CAPS Consortium, Gut 2020, Table 1.",
     "ref": "GRS — Oncology",
     "images": [],
     "topic": 26,
@@ -184957,14 +184957,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prostate screening at 90** — Routine PSA screening at this age is unlikely to reduce mortality and can lead to biopsies and treatment of indolent disease."
+          "body": ". Prostate screening at 90** — Routine prostate-specific antigen screening at this age is unlikely to reduce mortality and can lead to biopsies and treatment of indolent disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pancreatic screening after both parents had pancreatic cancer** — Clarify the pedigree and offer hereditary-risk assessment. The two parents are on different family branches. By themselves they do not meet the CAPS same-side family-history criterion for surveillance."
+          "body": ". Pancreatic screening after both parents had pancreatic cancer** — Clarify the pedigree and offer hereditary-risk assessment. The two parents are on different family branches. By themselves they do not meet the same-side family-history criterion for a familial pancreatic cancer kindred."
         }
       ],
       [
@@ -185114,7 +185114,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Chronic glucocorticoid therapy suppresses the hypothalamic-pituitary-adrenal axis, leaving older patients unable to mount an adequate cortisol surge during major trauma. In this hypotensive, tachycardic patient with a hip fracture, cushingoid features, and prednisone in his bag, **give IV hydrocortisone immediately for suspected adrenal crisis** alongside fluid resuscitation and trauma evaluation.\n\n**A. Empiric blood and platelets.** Hemorrhage requires urgent assessment and targeted transfusion when indicated, but a fixed empiric unit-and-platelet regimen is unsupported here.\n**B. Short-acting insulin.** A capillary glucose of 160 mg/dL does not explain shock or warrant emergency insulin.\n**C. Therapeutic enoxaparin.** Calf swelling requires evaluation, but empiric full-dose anticoagulation in a hypotensive trauma patient with a hip fracture risks severe bleeding.\n**D. IV hydrocortisone.** Major trauma and critical illness require immediate stress-dose hydrocortisone (100 mg) while continuing volume resuscitation and workup.\n\nReference · Hazzard 8e, pp. 1531–1532, Table 97-3. Endocrine Society primary adrenal insufficiency guideline, recommendation 4.1.",
+    "explanation": "Prolonged glucocorticoid exposure can suppress the hypothalamic-pituitary-adrenal axis, leaving older patients unable to mount an adequate cortisol surge during major trauma. In this hypotensive, tachycardic patient with a hip fracture, cushingoid features, and prednisone in his bag, **give intravenous (IV) hydrocortisone immediately for suspected adrenal crisis** alongside fluid resuscitation and trauma evaluation.\n\n**A. Empiric blood and platelets.** Hemorrhage requires urgent assessment and targeted transfusion when indicated, but a fixed empiric unit-and-platelet regimen is unsupported here.\n**B. Short-acting insulin.** A capillary glucose of 160 mg/dL does not explain shock or warrant emergency insulin.\n**C. Therapeutic enoxaparin.** Calf swelling requires evaluation, but empiric full-dose anticoagulation in a hypotensive trauma patient with a hip fracture risks severe bleeding.\n**D. IV hydrocortisone.** When adrenal crisis is suspected, give stress-dose hydrocortisone (100 mg) promptly while continuing volume resuscitation and workup.\n\nReference · Hazzard 8e, pp. 1531–1532, Table 97-3. Endocrine Society primary adrenal insufficiency guideline, recommendation 4.1.",
     "ref": "GRS — Endocrinology — Adrenal Insufficiency",
     "images": [],
     "topic": 39,
@@ -185152,13 +185152,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". IV hydrocortisone.** Major trauma and critical illness require immediate stress-dose hydrocortisone (100 mg) while continuing volume resuscitation and workup."
+          "body": ". IV hydrocortisone.** When adrenal crisis is suspected, give stress-dose hydrocortisone (100 mg) promptly while continuing volume resuscitation and workup."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Chronic glucocorticoid therapy suppresses the hypothalamic-pituitary-adrenal axis, leaving older patients unable to mount an adequate cortisol surge during major trauma. In this hypotensive, tachycardic patient with a hip fracture, cushingoid features, and prednisone in his bag, **give IV hydrocortisone immediately for suspected adrenal crisis** alongside fluid resuscitation and trauma evaluation.\n"
+        "text": "Prolonged glucocorticoid exposure can suppress the hypothalamic-pituitary-adrenal axis, leaving older patients unable to mount an adequate cortisol surge during major trauma. In this hypotensive, tachycardic patient with a hip fracture, cushingoid features, and prednisone in his bag, **give intravenous (IV) hydrocortisone immediately for suspected adrenal crisis** alongside fluid resuscitation and trauma evaluation.\n"
       },
       {
         "options": [
@@ -185201,7 +185201,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Idiopathic pulmonary fibrosis is a progressive fibrosing lung disease. Antifibrotic treatment can slow functional decline, while palliative care helps with breathlessness, cough, planning and family support.\n**Introduce palliative assessment early, alongside disease-focused treatment.**\n\n**A. Routine high-dose steroids** Stable IPF does not generally respond to high-dose corticosteroids. An acute exacerbation is a different clinical situation.\n**B. Triple immunosuppression** Prednisone, azathioprine and N-acetylcysteine increased deaths and hospitalizations in the PANTHER-IPF trial.\n**C. Pirfenidone only improves quality of life** Pirfenidone slows decline in forced vital capacity. Its established benefit concerns progression.\n**D. Early palliative care** Discuss symptoms and support needs from diagnosis, revisiting them as function declines. Specialist referral depends on need.\n\nReference · NICE QS79, Quality statement 5, pp. 19–21. PANTHER-IPF, NEJM 2012, doi:10.1056/NEJMoa1113354. ASCEND, NEJM 2014, doi:10.1056/NEJMoa1402582.",
+    "explanation": "Idiopathic pulmonary fibrosis (IPF) is a progressive fibrosing lung disease. Antifibrotic treatment can slow functional decline, while palliative care helps with breathlessness, cough, planning and family support.\n**Introduce palliative assessment early, alongside disease-focused treatment.**\n\n**A. Routine high-dose steroids** Stable IPF does not generally respond to high-dose corticosteroids. An acute exacerbation is a different clinical situation.\n**B. Triple immunosuppression** Prednisone, azathioprine and N-acetylcysteine increased deaths and hospitalizations in a randomized trial of this regimen.\n**C. Pirfenidone only improves quality of life** Pirfenidone slows decline in forced vital capacity. Its established benefit concerns progression.\n**D. Early palliative care** Discuss symptoms and support needs from diagnosis, revisiting them as function declines. Specialist referral depends on need.\n\nReference · NICE QS79, Quality statement 5, pp. 19–21. PANTHER-IPF, NEJM 2012, doi:10.1056/NEJMoa1113354. ASCEND, NEJM 2014, doi:10.1056/NEJMoa1402582.",
     "ref": "GRS — Pulmonology — Idiopathic Pulmonary Fibrosis",
     "images": [],
     "topic": 28,
@@ -185225,7 +185225,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Triple immunosuppression** Prednisone, azathioprine and N-acetylcysteine increased deaths and hospitalizations in the PANTHER-IPF trial."
+          "body": ". Triple immunosuppression** Prednisone, azathioprine and N-acetylcysteine increased deaths and hospitalizations in a randomized trial of this regimen."
         }
       ],
       [
@@ -185245,7 +185245,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Idiopathic pulmonary fibrosis is a progressive fibrosing lung disease. Antifibrotic treatment can slow functional decline, while palliative care helps with breathlessness, cough, planning and family support.\n**Introduce palliative assessment early, alongside disease-focused treatment.**\n"
+        "text": "Idiopathic pulmonary fibrosis (IPF) is a progressive fibrosing lung disease. Antifibrotic treatment can slow functional decline, while palliative care helps with breathlessness, cough, planning and family support.\n**Introduce palliative assessment early, alongside disease-focused treatment.**\n"
       },
       {
         "options": [
@@ -186371,7 +186371,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Blood loss can lower venous return enough to cause syncope. Hypotension, tachycardia, anemia, a disproportionately high BUN and ibuprofen use raise concern for gastrointestinal bleeding. **Perform a rectal examination for melena or visible blood while assessing and stabilizing circulation**.\n\n**A. Rectal examination** — Melena would strengthen suspicion of an upper GI bleed. A normal examination cannot exclude bleeding or justify delaying resuscitation.\n**B. Echocardiography for aortic stenosis** — Structural disease can cause syncope, but there is no murmur or clear exertional event and the laboratory pattern directs attention to bleeding.\n**C. CT pulmonary angiography** — Tachycardia alone is nonspecific. No dyspnea or other strong thromboembolic clue outweighs the evidence of possible blood loss.\n**D. Investigate spousal abuse first** — Targeted safeguarding questions matter when indicated. The described circumstances give no specific evidence of abuse and an unstable medical cause requires attention.\n\nReference · Hazzard 8e, pp. 667–668, 673. American College of Gastroenterology, Management of Patients With Acute Lower Gastrointestinal Bleeding (2016), Initial Assessment.",
+    "explanation": "Blood loss can lower venous return enough to cause syncope. Hypotension, tachycardia, anemia, a disproportionately high blood urea nitrogen concentration and ibuprofen use raise concern for gastrointestinal bleeding. **Perform a rectal examination for melena or visible blood while assessing and stabilizing circulation**.\n\n**A. Rectal examination** — Melena would strengthen suspicion of upper gastrointestinal bleeding. A normal examination cannot exclude bleeding or justify delaying resuscitation.\n**B. Echocardiography for aortic stenosis** — Structural disease can cause syncope, but there is no murmur or clear exertional event and the laboratory pattern directs attention to bleeding.\n**C. Computed tomography pulmonary angiography** — Tachycardia alone is nonspecific. No dyspnea or other strong thromboembolic clue outweighs the evidence of possible blood loss.\n**D. Investigate spousal abuse first** — Targeted safeguarding questions matter when indicated. The described circumstances give no specific evidence of abuse and an unstable medical cause requires attention.\n\nReference · Hazzard 8e, pp. 667–668, 673. American College of Gastroenterology, Management of Patients With Acute Lower Gastrointestinal Bleeding (2016), Initial Assessment.",
     "ref": "GRS — Syncope + Gastroenterology",
     "images": [],
     "topic": 4,
@@ -186432,7 +186432,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rectal examination** — Melena would strengthen suspicion of an upper GI bleed. A normal examination cannot exclude bleeding or justify delaying resuscitation."
+          "body": ". Rectal examination** — Melena would strengthen suspicion of upper gastrointestinal bleeding. A normal examination cannot exclude bleeding or justify delaying resuscitation."
         }
       ],
       [
@@ -186446,7 +186446,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CT pulmonary angiography** — Tachycardia alone is nonspecific. No dyspnea or other strong thromboembolic clue outweighs the evidence of possible blood loss."
+          "body": ". Computed tomography pulmonary angiography** — Tachycardia alone is nonspecific. No dyspnea or other strong thromboembolic clue outweighs the evidence of possible blood loss."
         }
       ],
       [
@@ -186459,7 +186459,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Blood loss can lower venous return enough to cause syncope. Hypotension, tachycardia, anemia, a disproportionately high BUN and ibuprofen use raise concern for gastrointestinal bleeding. **Perform a rectal examination for melena or visible blood while assessing and stabilizing circulation**.\n"
+        "text": "Blood loss can lower venous return enough to cause syncope. Hypotension, tachycardia, anemia, a disproportionately high blood urea nitrogen concentration and ibuprofen use raise concern for gastrointestinal bleeding. **Perform a rectal examination for melena or visible blood while assessing and stabilizing circulation**.\n"
       },
       {
         "options": [
@@ -188504,7 +188504,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "A low-trauma vertebral fracture is evidence that bone strength has already been exceeded in ordinary activity. **A previous vertebral fracture predicts another fracture in both women and men.**\n\n**A. Skull fracture** Skull and facial fractures are usually excluded from the clinical definition of an osteoporotic fragility fracture.\n**B. Bone density in men** Low BMD contributes to vertebral fracture risk in men as well as women. Age and prior fractures refine the estimate.\n**C. Prior vertebral fracture** Consider occult vertebral fractures when there is height loss or kyphosis. Finding one changes the assessment of future risk.\n**D. Overweight** Low body weight is a conventional fracture-risk factor. Overweight is neither a substitute for fracture history nor a consistent marker of vertebral fragility.\n\nReference · Harrison 20e, Chapter 404, osteoporosis · Hazzard 8e, pp. 768–770.",
+    "explanation": "A low-trauma vertebral fracture is evidence that bone strength has already been exceeded in ordinary activity. **A previous vertebral fracture predicts another fracture in both women and men.**\n\n**A. Skull fracture** Skull and facial fractures are usually excluded from the clinical definition of an osteoporotic fragility fracture.\n**B. Bone density in men** Low bone mineral density contributes to vertebral fracture risk in men as well as women. Age and prior fractures refine the estimate.\n**C. Prior vertebral fracture** Consider occult vertebral fractures when there is height loss or kyphosis. Finding one changes the assessment of future risk.\n**D. Overweight** Low body weight is a conventional fracture-risk factor. Overweight is neither a substitute for fracture history nor a consistent marker of vertebral fragility.\n\nReference · Harrison 20e, Chapter 404, osteoporosis · Hazzard 8e, pp. 768–770.",
     "ref": "Harrison · p. 404",
     "images": [],
     "topic": 15,
@@ -188537,7 +188537,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bone density in men** Low BMD contributes to vertebral fracture risk in men as well as women. Age and prior fractures refine the estimate."
+          "body": ". Bone density in men** Low bone mineral density contributes to vertebral fracture risk in men as well as women. Age and prior fractures refine the estimate."
         }
       ],
       [
@@ -190509,7 +190509,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "New diarrhea and abdominal pain after cefuroxime, with a positive stool toxin and stable circulation, fit symptomatic nonfulminant CDI. **Start oral vancomycin** among the listed treatments and stop unnecessary cefuroxime. Fidaxomicin is preferred when feasible.\n\n**A. Stop cefuroxime and observe** — Removing the inciting antibiotic is helpful, but symptomatic confirmed infection warrants specific treatment.\n**B. Start oral vancomycin** — The oral drug reaches the colonic lumen and is an accepted treatment for an initial nonfulminant episode.\n**C. Start intravenous metronidazole** — Intravenous metronidazole alone is inappropriate for a stable patient who can take oral CDI treatment.\n**D. Combine oral vancomycin and intravenous metronidazole** — The intravenous adjunct is used in fulminant disease. No shock, ileus or megacolon is described.\n\nReference · Hazzard 8e, pp. 1672–1673, Table 104-1. SHEA/IDSA, 2021 CDI focused update, Table 1.",
+    "explanation": "New diarrhea and abdominal pain after cefuroxime, with a positive stool toxin and stable circulation, fit symptomatic nonfulminant Clostridioides difficile infection (CDI). **Start oral vancomycin** and stop unnecessary cefuroxime. Fidaxomicin is preferred when feasible.\n\n**A. Stop cefuroxime and observe** — Removing the inciting antibiotic is helpful, but symptomatic confirmed infection warrants specific treatment.\n**B. Start oral vancomycin** — The oral drug reaches the colonic lumen and is an accepted treatment for an initial nonfulminant episode.\n**C. Start intravenous metronidazole** — Intravenous metronidazole alone is inappropriate for a stable patient who can take oral CDI treatment.\n**D. Combine oral vancomycin and intravenous metronidazole** — The intravenous adjunct is used in fulminant disease. No shock, ileus or megacolon is described.\n\nReference · Hazzard 8e, pp. 1672–1673, Table 104-1. SHEA/IDSA, 2021 CDI focused update, Table 1.",
     "ref": "Harrison · p. 967",
     "images": [],
     "topic": 27,
@@ -190554,7 +190554,7 @@
     ],
     "explanationParts": [
       {
-        "text": "New diarrhea and abdominal pain after cefuroxime, with a positive stool toxin and stable circulation, fit symptomatic nonfulminant CDI. **Start oral vancomycin** among the listed treatments and stop unnecessary cefuroxime. Fidaxomicin is preferred when feasible.\n"
+        "text": "New diarrhea and abdominal pain after cefuroxime, with a positive stool toxin and stable circulation, fit symptomatic nonfulminant Clostridioides difficile infection (CDI). **Start oral vancomycin** and stop unnecessary cefuroxime. Fidaxomicin is preferred when feasible.\n"
       },
       {
         "options": [
@@ -192219,7 +192219,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Zoster in an immunocompromised patient can disseminate beyond a single dermatome. For this hospitalized patient with extensive disease and normal renal function, **give IV acyclovir 10 mg/kg every eight hours**, which is 700 mg per dose at 70 kg.\n\n**A. Oral acyclovir 800 mg five times daily.** This is a regimen for uncomplicated localized zoster. Extensive disease calls for IV therapy.\n**B. Oral valacyclovir 1 g three times daily.** Valacyclovir is a convenient oral treatment for localized disease in a patient suitable for outpatient management.\n**C. IV acyclovir 700 mg three times daily.** The dose matches the weight-based IV regimen and bypasses oral absorption. Hydration and renal monitoring matter during administration.\n**D. Add prednisone 60 mg daily.** Routine systemic steroids add immunosuppression without treating viral replication.\n\nReference · Hazzard 8e, pp. 1727–1728, Table 107-1. DailyMed, Acyclovir for Injection, USP, dosage and administration.",
+    "explanation": "Zoster in an immunocompromised patient can disseminate beyond a single dermatome. For this hospitalized patient with extensive disease and normal renal function, **give intravenous (IV) acyclovir 10 mg/kg every eight hours**, which is 700 mg per dose at 70 kg.\n\n**A. Oral acyclovir 800 mg five times daily.** This is a regimen for uncomplicated localized zoster. Extensive disease calls for IV therapy.\n**B. Oral valacyclovir 1 g three times daily.** Valacyclovir is a convenient oral treatment for localized disease in a patient suitable for outpatient management.\n**C. IV acyclovir 700 mg three times daily.** The dose matches the weight-based IV regimen and bypasses oral absorption. Hydration and renal monitoring matter during administration.\n**D. Add prednisone 60 mg daily.** Routine systemic steroids add immunosuppression without treating viral replication.\n\nReference · Hazzard 8e, pp. 1727–1728, Table 107-1. DailyMed, Acyclovir for Injection, USP, dosage and administration.",
     "ref": "Harrison · pp. 1356-1357",
     "images": [
       "data/mcq/images/5f266767583508577fd9.png"
@@ -192270,7 +192270,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Zoster in an immunocompromised patient can disseminate beyond a single dermatome. For this hospitalized patient with extensive disease and normal renal function, **give IV acyclovir 10 mg/kg every eight hours**, which is 700 mg per dose at 70 kg.\n"
+        "text": "Zoster in an immunocompromised patient can disseminate beyond a single dermatome. For this hospitalized patient with extensive disease and normal renal function, **give intravenous (IV) acyclovir 10 mg/kg every eight hours**, which is 700 mg per dose at 70 kg.\n"
       },
       {
         "options": [
@@ -192933,7 +192933,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Denosumab is a monoclonal antibody against RANK ligand that inhibits osteoclast-mediated bone resorption. **Osteonecrosis of the jaw (ONJ) is a rare recognized complication**, particularly following invasive dental procedures.\n\n**A. Osteonecrosis of the jaw.** ONJ is defined as exposed necrotic maxillofacial bone that fails to heal within 8 weeks and is a known complication of antiresorptive therapy with bisphosphonates or denosumab.\n**B. Acute renal failure.** Denosumab is not directly nephrotoxic (unlike IV zoledronic acid), though preexisting renal impairment increases risk of severe hypocalcemia.\n**C. Worsening heart failure.** Heart failure exacerbation is not a characteristic adverse effect of RANK-ligand inhibition.\n**D. Thrombocytosis.** Elevated platelet count is not a recognized adverse reaction to denosumab.\n\nReference · Hazzard 8e, pp. 776–777. Harrison 20e, p. 2956. Prolia prescribing information, warnings and precautions.",
+    "explanation": "Denosumab binds RANK ligand and blocks its stimulation of osteoclasts, reducing bone resorption. **Osteonecrosis of the jaw (ONJ) is a rare recognized complication**, particularly following invasive dental procedures.\n\n**A. Osteonecrosis of the jaw.** Persistent exposed jawbone, or bone that can be probed through a fistula, warrants assessment for medication-related osteonecrosis. Recent invasive dental work increases concern.\n**B. Acute renal failure.** Denosumab is not directly nephrotoxic (unlike intravenous zoledronic acid), though preexisting renal impairment increases risk of severe hypocalcemia.\n**C. Worsening heart failure.** Heart failure exacerbation is not a characteristic adverse effect of RANK-ligand inhibition.\n**D. Thrombocytosis.** Elevated platelet count is not a recognized adverse reaction to denosumab.\n\nReference · Hazzard 8e, pp. 776–777. Prolia prescribing information, warnings and precautions. MASCC/ISOO/ASCO medication-related osteonecrosis of the jaw guideline (2019).",
     "ref": "Harrison · p. 2956",
     "images": [],
     "topic": 15,
@@ -192950,14 +192950,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Osteonecrosis of the jaw.** ONJ is defined as exposed necrotic maxillofacial bone that fails to heal within 8 weeks and is a known complication of antiresorptive therapy with bisphosphonates or denosumab."
+          "body": ". Osteonecrosis of the jaw.** Persistent exposed jawbone, or bone that can be probed through a fistula, warrants assessment for medication-related osteonecrosis. Recent invasive dental work increases concern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acute renal failure.** Denosumab is not directly nephrotoxic (unlike IV zoledronic acid), though preexisting renal impairment increases risk of severe hypocalcemia."
+          "body": ". Acute renal failure.** Denosumab is not directly nephrotoxic (unlike intravenous zoledronic acid), though preexisting renal impairment increases risk of severe hypocalcemia."
         }
       ],
       [
@@ -192977,7 +192977,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Denosumab is a monoclonal antibody against RANK ligand that inhibits osteoclast-mediated bone resorption. **Osteonecrosis of the jaw (ONJ) is a rare recognized complication**, particularly following invasive dental procedures.\n"
+        "text": "Denosumab binds RANK ligand and blocks its stimulation of osteoclasts, reducing bone resorption. **Osteonecrosis of the jaw (ONJ) is a rare recognized complication**, particularly following invasive dental procedures.\n"
       },
       {
         "options": [
@@ -193000,7 +193000,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 776–777. Harrison 20e, p. 2956. Prolia prescribing information, warnings and precautions."
+        "text": "\nReference · Hazzard 8e, pp. 776–777. Prolia prescribing information, warnings and precautions. MASCC/ISOO/ASCO medication-related osteonecrosis of the jaw guideline (2019)."
       }
     ]
   },
@@ -233095,7 +233095,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Clonidine suppresses central sympathetic activity and can cause bradycardia, dizziness and orthostatic hypotension. In an older man with dizziness and near-syncope, standing pressure, pulse, volume status, renal function and other drugs all need checking.\n\n**Beers advises avoiding clonidine as first-line treatment for hypertension, and its central and postural adverse effects best explain his near-syncope.** If an established prescription is changed, taper it under supervision to prevent rebound hypertension.\n\n**A. Lisinopril.** It can lower pressure and alter potassium or kidney function, but lacks clonidine's central sympatholytic and bradycardic actions.\n**B. Hydrochlorothiazide.** Volume loss or electrolyte abnormalities can also contribute and should be assessed.\n**C. Clonidine.** Impaired postural compensation and a slow pulse fit the symptoms. Avoid initiating it as routine first-line hypertension therapy; do not abruptly stop ongoing treatment.\n**D. All equally likely.** All lower blood pressure, but the central and postural adverse-effect profile singles out clonidine.\n\nReference · AGS Beers Criteria 2023, p. 2058. FDA clonidine prescribing information, withdrawal warning.",
+    "explanation": "Clonidine suppresses sympathetic activity and can cause bradycardia and orthostatic hypotension. Check standing blood pressure, pulse, volume status, kidney function and other medicines in an older man with near-syncope.\n\n**Clonidine is the most likely contributor and should be avoided as first-line hypertension treatment.** If it is discontinued, taper it under supervision because abrupt withdrawal can cause rebound hypertension.\n\n**A. Lisinopril.** It can lower pressure and alter potassium or kidney function, but lacks clonidine's central sympatholytic and bradycardic actions.\n**B. Hydrochlorothiazide.** Volume loss or electrolyte abnormalities can also contribute and should be assessed.\n**C. Clonidine.** Impaired postural compensation and a slow pulse fit the symptoms. Avoid initiating it as routine first-line hypertension therapy; do not abruptly stop ongoing treatment.\n**D. All equally likely.** All lower blood pressure, but the central and postural adverse-effect profile singles out clonidine.\n\nReference · AGS Beers Criteria 2023, p. 2058. FDA clonidine prescribing information, withdrawal warning.",
     "ref": "Beers Criteria",
     "images": [],
     "topic": 8,
@@ -233139,7 +233139,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Clonidine suppresses central sympathetic activity and can cause bradycardia, dizziness and orthostatic hypotension. In an older man with dizziness and near-syncope, standing pressure, pulse, volume status, renal function and other drugs all need checking.\n\n**Beers advises avoiding clonidine as first-line treatment for hypertension, and its central and postural adverse effects best explain his near-syncope.** If an established prescription is changed, taper it under supervision to prevent rebound hypertension.\n"
+        "text": "Clonidine suppresses sympathetic activity and can cause bradycardia and orthostatic hypotension. Check standing blood pressure, pulse, volume status, kidney function and other medicines in an older man with near-syncope.\n\n**Clonidine is the most likely contributor and should be avoided as first-line hypertension treatment.** If it is discontinued, taper it under supervision because abrupt withdrawal can cause rebound hypertension.\n"
       },
       {
         "options": [
@@ -234506,7 +234506,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "The Functional Independence Measure (FIM) rates assistance needed across 13 motor items and 5 cognitive items (each scored 1 to 7), allowing rehabilitation teams to track domain-specific recovery. **A 76-year-old without cognitive impairment undergoing rehabilitation for a non-weight-bearing acetabular fracture** best matches this profile: over one month, item scores rise from 33 to 60 motor and 23 to 30 cognitive, all three transfer scores improve from 3 to 6, and comprehension and expression reach 6, whereas walking/wheelchair locomotion and stairs remain at 1.\n\n**A. Unimproved delirium after pneumonia.** Comprehension, expression, social interaction, problem solving and memory all improved to score 6, which argues against persistent delirium.\n**B. Stroke with severe aphasia.** Comprehension and expression both reached score 6 (modified independence), which does not fit severe ongoing aphasia.\n**C. Non-weight-bearing acetabular fracture.** Patients with weight-bearing restrictions can substantially improve self-care and transfers while remaining at score 1 for ambulation and stairs.\n**D. Elective left knee replacement.** Routine arthroplasty allows early weight-bearing and gait training and would not explain persistent score 1 in locomotion and stairs alongside major transfer gains.\n\nReference · AAPM&R, Outcome Measurement in Rehabilitation (Functional Independence Measure).",
+    "explanation": "The Functional Independence Measure (FIM) scores the assistance a person needs for 13 motor and five cognitive activities. All three transfer scores improved from 3 to 6 in a month, and comprehension and expression reached 6. Walking or wheelchair locomotion and stairs stayed at 1.\n\n**A 76-year-old rehabilitating after an acetabular fracture with a non-weight-bearing restriction best fits this pattern.**\n\n**A. Unimproved delirium after pneumonia.** Comprehension, expression, social interaction, problem solving and memory all improved to score 6, which argues against persistent delirium.\n**B. Stroke with severe aphasia.** Comprehension and expression both reached score 6 (modified independence), which does not fit severe ongoing aphasia.\n**C. Non-weight-bearing acetabular fracture.** Patients with weight-bearing restrictions can substantially improve self-care and transfers while remaining at score 1 for ambulation and stairs.\n**D. Elective left knee replacement.** Routine arthroplasty allows early weight-bearing and gait training and would not explain persistent score 1 in locomotion and stairs alongside major transfer gains.\n\nReference · Cournan M., Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, pp. 111–113.",
     "ref": "FIM",
     "images": [
       "data/mcq/images/geri_2026_q92.webp"
@@ -234552,7 +234552,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The Functional Independence Measure (FIM) rates assistance needed across 13 motor items and 5 cognitive items (each scored 1 to 7), allowing rehabilitation teams to track domain-specific recovery. **A 76-year-old without cognitive impairment undergoing rehabilitation for a non-weight-bearing acetabular fracture** best matches this profile: over one month, item scores rise from 33 to 60 motor and 23 to 30 cognitive, all three transfer scores improve from 3 to 6, and comprehension and expression reach 6, whereas walking/wheelchair locomotion and stairs remain at 1.\n"
+        "text": "The Functional Independence Measure (FIM) scores the assistance a person needs for 13 motor and five cognitive activities. All three transfer scores improved from 3 to 6 in a month, and comprehension and expression reached 6. Walking or wheelchair locomotion and stairs stayed at 1.\n\n**A 76-year-old rehabilitating after an acetabular fracture with a non-weight-bearing restriction best fits this pattern.**\n"
       },
       {
         "options": [
@@ -234575,7 +234575,7 @@
         ]
       },
       {
-        "text": "\nReference · AAPM&R, Outcome Measurement in Rehabilitation (Functional Independence Measure)."
+        "text": "\nReference · Cournan M., Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, pp. 111–113."
       }
     ],
     "sourceOptionOrder": true
