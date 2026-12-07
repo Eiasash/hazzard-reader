@@ -82,7 +82,7 @@ important for the organism in early life (through the reproductive period) will 
 
 <a id="p1385"></a>**[p. 1385]**
 
-diagnostic procedures and overtreatment. A general approach to screening that may help avoid these problems is discussed in Chapter 12, and approaches in specific tumor types are discussed in Chapters 38 and 89 to 93.
+diagnostic procedures and overtreatment. A general approach to screening that may help avoid these problems is discussed in Chapter 12, and approaches in specific tumor types are discussed in Chapters 38 and 89 to 93. *[sic — the general approach to screening is in Chapter 11, Prevention and Screening (from p157); Chapter 12 is Age-Friendly Care]*
 
 ### Initial Presentation
 
