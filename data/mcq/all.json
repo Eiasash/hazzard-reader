@@ -48912,7 +48912,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Unintentional weight loss, weakness, exhaustion, low physical activity, and slow walking speed define Fried's phenotypic frailty syndrome. **Identifying preoperative phenotypic frailty reveals low physiological reserve and heightened risks of postoperative delirium, complications, prolonged stay, and nonhome discharge.**\n\n**A. Ineligibility for elective surgery.** Recognizing geriatric-specific risk factors supports shared decision making, realistic expectations, and risk mitigation rather than serving as an automatic exclusion from surgery.\n**B. Diminished reserve, delirium, and nonhome discharge.** Preoperative frailty predicts more complications, longer hospitalization, and discharge to a skilled nursing or assisted-living facility, and the frailty phenotype is strongly associated with postoperative delirium.\n**C. Replacing organ-specific risk stratification.** Frailty tools improve risk estimation particularly when combined with other surgical and organ-specific risk-assessment instruments.\n**D. Identical outcome prediction across scales.** Frailty instruments differ in strengths: the phenotype is strongly linked to delirium, the Edmonton Frail Scale better predicts complications, and the Clinical Frailty Scale is more strongly associated with mortality and nonhome discharge.\n\nReference · Hazzard 8e, pp. 372–373, Table 27-2.",
+    "explanation": "Frailty is a clinical syndrome of low physiological reserve that leaves a person more vulnerable to stressors such as surgery. Fried's phenotype has five criteria: unintentional weight loss (more than 10 lb, or 5% of body weight, in the prior year), weakness by grip strength, exhaustion, slow walking speed and low physical activity; meeting at least three of the five defines frailty. **Preoperative frailty is associated with more postoperative complications, longer hospital stays and a greater likelihood of discharge to a skilled nursing or assisted-living facility, and the phenotype in particular is strongly associated with postoperative delirium.** Recognizing it lets the team anticipate these risks and plan shared decision making and risk mitigation.\n\nAll five phenotype criteria are present, so this 82-year-old is frail. For an elective hip replacement that does not cancel the operation; it tells the team his reserve is low and points to what to plan for: delirium prevention, complications, a longer stay and a possible discharge to a facility rather than home.\n\n**A. Ineligible for elective surgery.** Frailty marks risk to anticipate and mitigate, and age alone does not decide eligibility either. Whether to proceed is a shared decision once the risks are discussed; not operating would fit a patient who, informed of those risks, chooses against surgery.\n**B. Low reserve; delirium and nonhome discharge.** Frailty means low reserve; the phenotype is strongly associated with postoperative delirium, and phenotype-defined frailty independently predicted complications, length of stay and discharge to a skilled or assisted-living facility after elective surgery in older patients.\n**C. Replaces organ-specific risk assessment.** Frailty instruments improve risk assessment particularly when used in combination with other risk-assessment tools, and adding frailty improved the predictive power of each conventional surgical risk index tested. Cardiac and pulmonary evaluation proceed as usual.\n**D. Same outcomes as Edmonton and CFS.** The instruments differ: the phenotype is strongly associated with postoperative delirium, the Edmonton Frail Scale was a better predictor of complications, and the Clinical Frailty Scale is more strongly associated with mortality and with discharge somewhere other than directly home.\n\nTrap: nonhome discharge sits beside the Clinical Frailty Scale in the scale comparison, yet frailty in general, including the phenotype, predicts discharge to a facility; the phenotype's own signature outcome is delirium.\n\nReference · Hazzard 8e, pp. 372–373 (Table 27-2), 619–620 (Table 42-2). Makary MA, J Am Coll Surg 2010;210:901–908.",
     "ref": "Hazzard 8e (marked) · p. 372",
     "images": [],
     "topic": 3,
@@ -48935,34 +48935,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ineligibility for elective surgery.** Recognizing geriatric-specific risk factors supports shared decision making, realistic expectations, and risk mitigation rather than serving as an automatic exclusion from surgery."
+          "body": ". Ineligible for elective surgery.** Frailty marks risk to anticipate and mitigate, and age alone does not decide eligibility either. Whether to proceed is a shared decision once the risks are discussed; not operating would fit a patient who, informed of those risks, chooses against surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diminished reserve, delirium, and nonhome discharge.** Preoperative frailty predicts more complications, longer hospitalization, and discharge to a skilled nursing or assisted-living facility, and the frailty phenotype is strongly associated with postoperative delirium."
+          "body": ". Low reserve; delirium and nonhome discharge.** Frailty means low reserve; the phenotype is strongly associated with postoperative delirium, and phenotype-defined frailty independently predicted complications, length of stay and discharge to a skilled or assisted-living facility after elective surgery in older patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replacing organ-specific risk stratification.** Frailty tools improve risk estimation particularly when combined with other surgical and organ-specific risk-assessment instruments."
+          "body": ". Replaces organ-specific risk assessment.** Frailty instruments improve risk assessment particularly when used in combination with other risk-assessment tools, and adding frailty improved the predictive power of each conventional surgical risk index tested. Cardiac and pulmonary evaluation proceed as usual."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Identical outcome prediction across scales.** Frailty instruments differ in strengths: the phenotype is strongly linked to delirium, the Edmonton Frail Scale better predicts complications, and the Clinical Frailty Scale is more strongly associated with mortality and nonhome discharge."
+          "body": ". Same outcomes as Edmonton and CFS.** The instruments differ: the phenotype is strongly associated with postoperative delirium, the Edmonton Frail Scale was a better predictor of complications, and the Clinical Frailty Scale is more strongly associated with mortality and with discharge somewhere other than directly home."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Unintentional weight loss, weakness, exhaustion, low physical activity, and slow walking speed define Fried's phenotypic frailty syndrome. **Identifying preoperative phenotypic frailty reveals low physiological reserve and heightened risks of postoperative delirium, complications, prolonged stay, and nonhome discharge.**\n"
+        "text": "Frailty is a clinical syndrome of low physiological reserve that leaves a person more vulnerable to stressors such as surgery. Fried's phenotype has five criteria: unintentional weight loss (more than 10 lb, or 5% of body weight, in the prior year), weakness by grip strength, exhaustion, slow walking speed and low physical activity; meeting at least three of the five defines frailty. **Preoperative frailty is associated with more postoperative complications, longer hospital stays and a greater likelihood of discharge to a skilled nursing or assisted-living facility, and the phenotype in particular is strongly associated with postoperative delirium.** Recognizing it lets the team anticipate these risks and plan shared decision making and risk mitigation.\n\nAll five phenotype criteria are present, so this 82-year-old is frail. For an elective hip replacement that does not cancel the operation; it tells the team his reserve is low and points to what to plan for: delirium prevention, complications, a longer stay and a possible discharge to a facility rather than home.\n"
       },
       {
         "options": [
@@ -48985,7 +48985,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 372–373, Table 27-2."
+        "text": "\nTrap: nonhome discharge sits beside the Clinical Frailty Scale in the scale comparison, yet frailty in general, including the phenotype, predicts discharge to a facility; the phenotype's own signature outcome is delirium.\n\nReference · Hazzard 8e, pp. 372–373 (Table 27-2), 619–620 (Table 42-2). Makary MA, J Am Coll Surg 2010;210:901–908."
       }
     ],
     "content_changed": true
@@ -62578,7 +62578,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Chest wall invasion does not automatically make NSCLC unresectable. Without nodal or distant spread and with adequate reserve, **refer for surgical assessment of potentially complete local resection**.\n\n**A. Definitive chemoradiation.** This is a principal alternative for unresectable disease; operability should first be assessed here.\n**B. Chemotherapy before surgical assessment.** Potential local resection needs staging and multidisciplinary review before choosing a sequence.\n**C. Assess surgical resection.** A localized chest-wall-involving tumor may be amenable to complete resection and better local control.\n**D. Durvalumab first.** PACIFIC used durvalumab after definitive concurrent chemoradiation for unresectable stage III disease.\n\nReference · Hazzard 8e, p. 1426.",
+    "explanation": "Direct invasion of the chest wall makes a non-small-cell lung cancer T3 in the eighth-edition TNM. With no nodal spread (N0) and no metastasis that is stage IIB; with peribronchial or hilar (N1) nodes it is stage IIIA. Chest wall invasion does not by itself make the tumor unresectable: such tumors, with limited or no nodal disease, are assessed for surgical resection because resection improves local control, whereas mediastinal (N2) involvement usually precludes upfront surgery. **For a fit patient with resectable stage I or II non-small-cell lung cancer, surgical resection is the treatment of choice; stereotactic body radiotherapy is for those who are medically inoperable or decline surgery.** Age alone does not estimate surgical risk; what counts is whether the patient can tolerate the operation.\n\nEvery clue in the stem points to surgery: chest wall involvement without nodal or distant spread (T3N0M0, stage IIB), general and pulmonary function that allow an operation, and a tumor that appears resectable. At 74 the question is fitness, and the stem settles it.\n\n**A. Definitive chemoradiotherapy.** Concurrent chemoradiotherapy is offered to functionally fit patients with unresectable stage IIIA or IIIB disease, and radiotherapy with curative intent to stage I–II patients who are inoperable or decline surgery. Neither describes a fit man whose node-negative tumor appears resectable.\n**B. Neoadjuvant chemotherapy first.** Tempting because preoperative chemotherapy, now also combined with immunotherapy, is approved for resectable stage IB–IIIA disease. But it is given to patients already judged resectable, the decision is made with an experienced surgeon, and preoperative chemotherapy alone has not been shown to improve outcomes over postoperative chemotherapy.\n**C. Assess for surgical resection.** Chest wall involvement with limited or no nodal disease calls for surgical assessment because resection improves local control; for a fit patient with node-negative disease resection is the treatment of choice, with postoperative chemotherapy considered for stage II disease.\n**D. Durvalumab first.** Durvalumab's standard role here is a year of consolidation after concurrent chemoradiotherapy for unresectable stage III disease with disease control. Starting it before the surgical question is answered skips the step that decides whether chemoradiotherapy is needed at all.\n\nTrap: chest wall invasion sounds advanced, but it is T3 and operable when the nodes are negative; mediastinal (N2) nodes are what usually rule out upfront surgery.\n\nReference · Hazzard 8e, pp. 372, 1423 (Table 91-1), 1425–1426. Harrison 22e, pp. 620, 622 (Tables 83-5, 83-6), 623, 625–626.\n\nKey note: Hazzard's stage III paragraph calls chest wall involvement with limited or no nodal disease “stage III”; its own staging table and the eighth-edition TNM place T3 N0 in stage II (IIB) and T3 N1 in stage IIIA, so chest wall invasion without nodes is stage IIB.",
     "ref": "Hazzard 8e (marked) · pp. 1423 (Table 91-1), 1426",
     "images": [],
     "topic": 26,
@@ -62601,34 +62601,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Definitive chemoradiation.** This is a principal alternative for unresectable disease; operability should first be assessed here."
+          "body": ". Definitive chemoradiotherapy.** Concurrent chemoradiotherapy is offered to functionally fit patients with unresectable stage IIIA or IIIB disease, and radiotherapy with curative intent to stage I–II patients who are inoperable or decline surgery. Neither describes a fit man whose node-negative tumor appears resectable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chemotherapy before surgical assessment.** Potential local resection needs staging and multidisciplinary review before choosing a sequence."
+          "body": ". Neoadjuvant chemotherapy first.** Tempting because preoperative chemotherapy, now also combined with immunotherapy, is approved for resectable stage IB–IIIA disease. But it is given to patients already judged resectable, the decision is made with an experienced surgeon, and preoperative chemotherapy alone has not been shown to improve outcomes over postoperative chemotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess surgical resection.** A localized chest-wall-involving tumor may be amenable to complete resection and better local control."
+          "body": ". Assess for surgical resection.** Chest wall involvement with limited or no nodal disease calls for surgical assessment because resection improves local control; for a fit patient with node-negative disease resection is the treatment of choice, with postoperative chemotherapy considered for stage II disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Durvalumab first.** PACIFIC used durvalumab after definitive concurrent chemoradiation for unresectable stage III disease."
+          "body": ". Durvalumab first.** Durvalumab's standard role here is a year of consolidation after concurrent chemoradiotherapy for unresectable stage III disease with disease control. Starting it before the surgical question is answered skips the step that decides whether chemoradiotherapy is needed at all."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Chest wall invasion does not automatically make NSCLC unresectable. Without nodal or distant spread and with adequate reserve, **refer for surgical assessment of potentially complete local resection**.\n"
+        "text": "Direct invasion of the chest wall makes a non-small-cell lung cancer T3 in the eighth-edition TNM. With no nodal spread (N0) and no metastasis that is stage IIB; with peribronchial or hilar (N1) nodes it is stage IIIA. Chest wall invasion does not by itself make the tumor unresectable: such tumors, with limited or no nodal disease, are assessed for surgical resection because resection improves local control, whereas mediastinal (N2) involvement usually precludes upfront surgery. **For a fit patient with resectable stage I or II non-small-cell lung cancer, surgical resection is the treatment of choice; stereotactic body radiotherapy is for those who are medically inoperable or decline surgery.** Age alone does not estimate surgical risk; what counts is whether the patient can tolerate the operation.\n\nEvery clue in the stem points to surgery: chest wall involvement without nodal or distant spread (T3N0M0, stage IIB), general and pulmonary function that allow an operation, and a tumor that appears resectable. At 74 the question is fitness, and the stem settles it.\n"
       },
       {
         "options": [
@@ -62651,7 +62651,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1426."
+        "text": "\nTrap: chest wall invasion sounds advanced, but it is T3 and operable when the nodes are negative; mediastinal (N2) nodes are what usually rule out upfront surgery.\n\nReference · Hazzard 8e, pp. 372, 1423 (Table 91-1), 1425–1426. Harrison 22e, pp. 620, 622 (Tables 83-5, 83-6), 623, 625–626.\n\nKey note: Hazzard's stage III paragraph calls chest wall involvement with limited or no nodal disease “stage III”; its own staging table and the eighth-edition TNM place T3 N0 in stage II (IIB) and T3 N1 in stage IIIA, so chest wall invasion without nodes is stage IIB."
       }
     ]
   },
@@ -252490,7 +252490,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Preoperative optimization must weigh modifiable risk reduction against disease progression during the waiting period, because emergency operations carry the highest mortality rates in older adults. **Excessively extending optimization can convert an anticipated elective surgery into a higher-risk emergent procedure.**\n\n**A. Longer required anesthesia duration.** Preoperative delay does not inherently prolong intraoperative anesthesia duration, and preoperative risk factors predict 7-day mortality better than anesthesia duration.\n**B. Losing an advantage of spinal anesthesia.** Once preoperative risk factors are controlled for, the type of anesthesia (spinal versus general) fails to predict surgical outcomes.\n**C. Anesthesiologist experience driving 7-day mortality.** Preoperative patient risk factors are a better predictor of 7-day mortality than either anesthesiologist experience or anesthesia duration.\n**D. Converting elective surgery into an emergency.** Delaying a needed nonemergent operation can allow the condition to progress to an emergent procedure, which carries markedly higher complication and mortality rates in older patients.\n\nReference · Hazzard 8e, p. 376.",
+    "explanation": "Emergency surgery carries a higher overall death rate at every age, and the excess is most apparent in older patients, who have the highest mortality because they suffer more complications. The causes are multifactorial: the same surgical disease may present later and atypically in an older adult, diagnosis is delayed, and surgery may be postponed to “optimize” comorbidities. **For a needed nonemergent operation, extending the time spent optimizing the patient risks turning an anticipated elective procedure into a higher-risk emergent one.** Optimization of modifiable risk is therefore weighed against the chance that the disease will not wait.\n\nThe stem says the operation is needed and nonemergent and that the optimization is excessive. A needed operation will happen anyway; delay changes when and how it happens, and later can mean as an emergency.\n\n**A. Longer anesthesia time.** Waiting before surgery does not lengthen the operation or its anesthesia. Anesthesia duration is also a weaker predictor of 7-day mortality than the patient's preoperative risk factors, so it is not where the hazard of delay lies.\n**B. Losing a spinal-anesthesia advantage.** Delay does not alter the anesthetic comparison, and once preoperative risk factors are controlled for, spinal versus general anesthesia fails to predict outcomes. Meta-analyses link neuraxial anesthesia to less postoperative pneumonia and respiratory failure, without a difference in cardiac events; that choice is separate from the timing question.\n**C. Anesthesiologist experience driving 7-day mortality.** This reverses the evidence: preoperative risk factors predict 7-day mortality better than the anesthesiologist's experience or the anesthesia duration. Waiting does not shift the risk from the patient to the operating team.\n**D. Elective surgery becoming emergent.** Prolonged optimization before a needed operation can let the condition progress until surgery becomes emergent, and emergent major operations, especially in older patients, fall in the higher mortality-risk category of noncardiac surgery.\n\nTrap: optimization sounds risk-free; for a needed operation the time it takes is itself a risk, so its benefit is weighed against the chance of an emergency.\n\nReference · Hazzard 8e, p. 376. Harrison 22e, pp. 3905, 3908 (Table 492-4).",
     "ref": "Hazzard 8e Ch 27 · p376",
     "images": [],
     "topic": 38,
@@ -252505,34 +252505,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer required anesthesia duration.** Preoperative delay does not inherently prolong intraoperative anesthesia duration, and preoperative risk factors predict 7-day mortality better than anesthesia duration."
+          "body": ". Longer anesthesia time.** Waiting before surgery does not lengthen the operation or its anesthesia. Anesthesia duration is also a weaker predictor of 7-day mortality than the patient's preoperative risk factors, so it is not where the hazard of delay lies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Losing an advantage of spinal anesthesia.** Once preoperative risk factors are controlled for, the type of anesthesia (spinal versus general) fails to predict surgical outcomes."
+          "body": ". Losing a spinal-anesthesia advantage.** Delay does not alter the anesthetic comparison, and once preoperative risk factors are controlled for, spinal versus general anesthesia fails to predict outcomes. Meta-analyses link neuraxial anesthesia to less postoperative pneumonia and respiratory failure, without a difference in cardiac events; that choice is separate from the timing question."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Anesthesiologist experience driving 7-day mortality.** Preoperative patient risk factors are a better predictor of 7-day mortality than either anesthesiologist experience or anesthesia duration."
+          "body": ". Anesthesiologist experience driving 7-day mortality.** This reverses the evidence: preoperative risk factors predict 7-day mortality better than the anesthesiologist's experience or the anesthesia duration. Waiting does not shift the risk from the patient to the operating team."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Converting elective surgery into an emergency.** Delaying a needed nonemergent operation can allow the condition to progress to an emergent procedure, which carries markedly higher complication and mortality rates in older patients."
+          "body": ". Elective surgery becoming emergent.** Prolonged optimization before a needed operation can let the condition progress until surgery becomes emergent, and emergent major operations, especially in older patients, fall in the higher mortality-risk category of noncardiac surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Preoperative optimization must weigh modifiable risk reduction against disease progression during the waiting period, because emergency operations carry the highest mortality rates in older adults. **Excessively extending optimization can convert an anticipated elective surgery into a higher-risk emergent procedure.**\n"
+        "text": "Emergency surgery carries a higher overall death rate at every age, and the excess is most apparent in older patients, who have the highest mortality because they suffer more complications. The causes are multifactorial: the same surgical disease may present later and atypically in an older adult, diagnosis is delayed, and surgery may be postponed to “optimize” comorbidities. **For a needed nonemergent operation, extending the time spent optimizing the patient risks turning an anticipated elective procedure into a higher-risk emergent one.** Optimization of modifiable risk is therefore weighed against the chance that the disease will not wait.\n\nThe stem says the operation is needed and nonemergent and that the optimization is excessive. A needed operation will happen anyway; delay changes when and how it happens, and later can mean as an emergency.\n"
       },
       {
         "options": [
@@ -252555,7 +252555,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 376."
+        "text": "\nTrap: optimization sounds risk-free; for a needed operation the time it takes is itself a risk, so its benefit is weighed against the chance of an emergency.\n\nReference · Hazzard 8e, p. 376. Harrison 22e, pp. 3905, 3908 (Table 492-4)."
       }
     ],
     "content_changed": true,
@@ -263401,7 +263401,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Untreated AML is often rapidly fatal, with a median survival under two months from infection or hemorrhage. **Antileukemic therapy provides a survival benefit over best supportive care for many older adults**, with treatment intensity tailored to disease biology, fitness, and patient goals.\n\n**A. Survival benefit for many older adults.** Both randomized clinical trials and population-based data demonstrate a survival advantage for antileukemic therapy over supportive care for many older adults.\n**B. Clinical trials favor supportive care.** Randomized studies have shown a consistent survival advantage for antileukemic therapy over best supportive care rather than favoring supportive care alone.\n**C. Comparable morbidity and mortality across ages.** Older adults (commonly defined as age ≥60) experience higher treatment-related morbidity and mortality than adults younger than 60 years.\n**D. Population data favor supportive care.** Population-based data also show a survival benefit from chemotherapy over supportive care, whereas best supportive care alone is reserved for a minority with pre-existing frailty, limited non-AML life expectancy, or preference for hospice.\n\nReference · Hazzard 8e, pp. 1487–1488.",
+    "explanation": "Acute myeloid leukemia that is untreated or unresponsive to chemotherapy may be rapidly fatal, with median survival under 2 months, mostly from infection and hemorrhage. Older adults, commonly defined as age 60 or older, have higher morbidity and mortality with treatment than younger patients, and their disease is harder to treat (more unfavorable cytogenetics, MDR1 expression and secondary AML from myelodysplasia); age above 75 is consistently associated with worse outcomes. **Even so, toxicity and benefit are inadequately predicted by age alone, and randomized studies show a consistent survival advantage for antileukemic therapy over best supportive care.** Fit patients with favorable or intermediate-risk disease receive intensive anthracycline-cytarabine induction; those over 75 or unfit for intensive therapy may receive venetoclax with azacitidine, decitabine or low-dose cytarabine; supportive care alone suits the minority with pre-existing frailty, limited non-leukemia life expectancy or an informed preference for hospice.\n\nThe stem asks whether age by itself rules out benefit. It does not: the choice between intensive therapy, lower-intensity therapy and supportive care rests on disease biology, comorbidity, function and the patient's goals.\n\n**A. Survival benefit for many older adults.** Both clinical trial and population-based data show that chemotherapy can give many older adults a survival benefit over supportive care; the benefit is for many, not all, so intensity is matched to fitness and goals.\n**B. Trials favor supportive care.** This reverses the trial evidence: randomized studies favor antileukemic therapy over best supportive care. Supportive care alone is the right plan for the selected frail or hospice-preferring minority, not for most older adults.\n**C. Comparable treatment morbidity and mortality.** Tempting because it opens with the right “No” and sounds like the age-is-no-barrier message. The reason is false: older adults have more treatment morbidity and mortality than those younger than 60, and induction death rises with age and comorbidity; therapy helps many of them despite that extra risk.\n**D. Population data favor supportive care.** Population-based data point the same way as the trials, toward a survival benefit from chemotherapy. The real observation behind this distractor is different: concern about efficacy and toxicity has left a large proportion of older adults in the United States untreated.\n\nTrap: an option can begin with the right “No” and still give a wrong reason; older adults tolerate AML therapy worse, and many benefit nonetheless.\n\nReference · Hazzard 8e, pp. 1487–1488. Harrison 22e, pp. 829–830.",
     "ref": "Hazzard 8e Ch 95 - p1487",
     "images": [],
     "topic": 53,
@@ -263424,34 +263424,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Survival benefit for many older adults.** Both randomized clinical trials and population-based data demonstrate a survival advantage for antileukemic therapy over supportive care for many older adults."
+          "body": ". Survival benefit for many older adults.** Both clinical trial and population-based data show that chemotherapy can give many older adults a survival benefit over supportive care; the benefit is for many, not all, so intensity is matched to fitness and goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clinical trials favor supportive care.** Randomized studies have shown a consistent survival advantage for antileukemic therapy over best supportive care rather than favoring supportive care alone."
+          "body": ". Trials favor supportive care.** This reverses the trial evidence: randomized studies favor antileukemic therapy over best supportive care. Supportive care alone is the right plan for the selected frail or hospice-preferring minority, not for most older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Comparable morbidity and mortality across ages.** Older adults (commonly defined as age ≥60) experience higher treatment-related morbidity and mortality than adults younger than 60 years."
+          "body": ". Comparable treatment morbidity and mortality.** Tempting because it opens with the right “No” and sounds like the age-is-no-barrier message. The reason is false: older adults have more treatment morbidity and mortality than those younger than 60, and induction death rises with age and comorbidity; therapy helps many of them despite that extra risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Population data favor supportive care.** Population-based data also show a survival benefit from chemotherapy over supportive care, whereas best supportive care alone is reserved for a minority with pre-existing frailty, limited non-AML life expectancy, or preference for hospice."
+          "body": ". Population data favor supportive care.** Population-based data point the same way as the trials, toward a survival benefit from chemotherapy. The real observation behind this distractor is different: concern about efficacy and toxicity has left a large proportion of older adults in the United States untreated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Untreated AML is often rapidly fatal, with a median survival under two months from infection or hemorrhage. **Antileukemic therapy provides a survival benefit over best supportive care for many older adults**, with treatment intensity tailored to disease biology, fitness, and patient goals.\n"
+        "text": "Acute myeloid leukemia that is untreated or unresponsive to chemotherapy may be rapidly fatal, with median survival under 2 months, mostly from infection and hemorrhage. Older adults, commonly defined as age 60 or older, have higher morbidity and mortality with treatment than younger patients, and their disease is harder to treat (more unfavorable cytogenetics, MDR1 expression and secondary AML from myelodysplasia); age above 75 is consistently associated with worse outcomes. **Even so, toxicity and benefit are inadequately predicted by age alone, and randomized studies show a consistent survival advantage for antileukemic therapy over best supportive care.** Fit patients with favorable or intermediate-risk disease receive intensive anthracycline-cytarabine induction; those over 75 or unfit for intensive therapy may receive venetoclax with azacitidine, decitabine or low-dose cytarabine; supportive care alone suits the minority with pre-existing frailty, limited non-leukemia life expectancy or an informed preference for hospice.\n\nThe stem asks whether age by itself rules out benefit. It does not: the choice between intensive therapy, lower-intensity therapy and supportive care rests on disease biology, comorbidity, function and the patient's goals.\n"
       },
       {
         "options": [
@@ -263474,7 +263474,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1487–1488."
+        "text": "\nTrap: an option can begin with the right “No” and still give a wrong reason; older adults tolerate AML therapy worse, and many benefit nonetheless.\n\nReference · Hazzard 8e, pp. 1487–1488. Harrison 22e, pp. 829–830."
       }
     ],
     "content_changed": true
@@ -266119,7 +266119,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "In older adults with bacteremia and sepsis, enteric gram-negative bacilli—usually from gastrointestinal or genitourinary sources—are more common than in younger adults. **Initial antibiotic management should therefore emphasize broad empiric coverage**, especially when multidrug-resistant organism risk is high.\n\n**A. Streptococci and staphylococci; same coverage.** Streptococci and staphylococci remain typical causes of native-valve endocarditis at all ages, but gram-negative GI and GU pathogens increase with age in sepsis and require broader initial coverage.\n**B. Gram-negative bacilli from GI/GU sources; broad coverage.** Gram-negative bacilli from GI or genitourinary foci are more frequent in seniors, making initially broad coverage essential, particularly with indwelling devices, nursing-home residence, or known MDRO colonization.\n**C. Coagulase-negative staphylococci; target skin flora.** Coagulase-negative staphylococci and other skin flora predominate in early (<60 day) prosthetic device infections rather than accounting for the age-related rise in sepsis pathogens.\n**D. Fungi and polymicrobial flora; empiric antifungals.** Fungi and polymicrobial infections are described as rare causes of early prosthetic device infection, not the predominant age-associated pathogens in geriatric sepsis.\n\nReference · Hazzard 8e, p. 1671.",
+    "explanation": "Early sepsis mortality (within 30 days) is 50% higher in adults older than 65 years than in younger adults, mainly because of poor physiologic reserve and multimorbidity. The pathogens also shift with age: gram-negative bacilli, usually from gastrointestinal or genitourinary sources, and enterococci are more common in older adults; the urinary tract is the most common source of E. coli bacteremia. **In an older adult with bacteremia or sepsis, the first antibiotic regimen should be broad enough to cover these enteric gram-negative organisms, and it may need to stay broad until a specific organism is isolated.** Breadth matters most when multidrug-resistant organism risk is high (an indwelling device in a nursing-home resident, known colonization); for septic shock with no obvious focus the empiric regimen is vancomycin plus a carbapenem or piperacillin-tazobactam.\n\nThe stem pairs an organism question with a treatment question: the age-related change is more gram-negative bacilli from the gut and urinary tract, and the consequence is a broad first regimen.\n\n**A. Streptococci and staphylococci; same coverage.** Streptococci and staphylococci cause native-valve endocarditis in young and older adults alike and are the most prevalent gram-positive isolates in adult sepsis generally. They are not the age-related shift, so a regimen copied from a younger adult can miss the gram-negative and enterococcal pathogens that become more common with age.\n**B. GI or GU gram-negative bacilli; broad coverage.** This is the shift with age: gram-negative bacilli from gut or urinary foci are more common in older adults, so initial coverage is broad, particularly with an indwelling device in a nursing-home resident or known multidrug-resistant colonization.\n**C. Coagulase-negative staphylococci; skin flora first.** Coagulase-negative staphylococci, S. aureus and diphtheroids predominate in early prosthetic device infection (fewer than 60 days after implantation), seeded from the surgical or intravenous site. That fits an infected recent implant, not the organisms that become more common in sepsis with age.\n**D. Fungi and polymicrobial flora; empiric antifungal.** Fungi and polymicrobial infection are rare causes of early prosthetic device infection, not the age-related shift. Routine empiric antifungal therapy in undifferentiated sepsis is not recommended; an empiric echinocandin is kept for increased fungal risk, such as recent abdominal surgery, parenteral nutrition, liver failure, diabetes or Candida colonization of several sites.\n\nTrap: two distractors borrow true statements from the prosthetic-device paragraph (skin flora in early infection, fungi rare); they describe implant infection, not the age-related shift in sepsis pathogens.\n\nReference · Hazzard 8e, pp. 1671, 1673 (Table 104-1). Harrison 22e, pp. 1281, 1286, 2316, 2320.",
     "ref": "Hazzard 8e Ch 104 - p1671",
     "images": [],
     "topic": 27,
@@ -266134,34 +266134,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Streptococci and staphylococci; same coverage.** Streptococci and staphylococci remain typical causes of native-valve endocarditis at all ages, but gram-negative GI and GU pathogens increase with age in sepsis and require broader initial coverage."
+          "body": ". Streptococci and staphylococci; same coverage.** Streptococci and staphylococci cause native-valve endocarditis in young and older adults alike and are the most prevalent gram-positive isolates in adult sepsis generally. They are not the age-related shift, so a regimen copied from a younger adult can miss the gram-negative and enterococcal pathogens that become more common with age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gram-negative bacilli from GI/GU sources; broad coverage.** Gram-negative bacilli from GI or genitourinary foci are more frequent in seniors, making initially broad coverage essential, particularly with indwelling devices, nursing-home residence, or known MDRO colonization."
+          "body": ". GI or GU gram-negative bacilli; broad coverage.** This is the shift with age: gram-negative bacilli from gut or urinary foci are more common in older adults, so initial coverage is broad, particularly with an indwelling device in a nursing-home resident or known multidrug-resistant colonization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Coagulase-negative staphylococci; target skin flora.** Coagulase-negative staphylococci and other skin flora predominate in early (<60 day) prosthetic device infections rather than accounting for the age-related rise in sepsis pathogens."
+          "body": ". Coagulase-negative staphylococci; skin flora first.** Coagulase-negative staphylococci, S. aureus and diphtheroids predominate in early prosthetic device infection (fewer than 60 days after implantation), seeded from the surgical or intravenous site. That fits an infected recent implant, not the organisms that become more common in sepsis with age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fungi and polymicrobial flora; empiric antifungals.** Fungi and polymicrobial infections are described as rare causes of early prosthetic device infection, not the predominant age-associated pathogens in geriatric sepsis."
+          "body": ". Fungi and polymicrobial flora; empiric antifungal.** Fungi and polymicrobial infection are rare causes of early prosthetic device infection, not the age-related shift. Routine empiric antifungal therapy in undifferentiated sepsis is not recommended; an empiric echinocandin is kept for increased fungal risk, such as recent abdominal surgery, parenteral nutrition, liver failure, diabetes or Candida colonization of several sites."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In older adults with bacteremia and sepsis, enteric gram-negative bacilli—usually from gastrointestinal or genitourinary sources—are more common than in younger adults. **Initial antibiotic management should therefore emphasize broad empiric coverage**, especially when multidrug-resistant organism risk is high.\n"
+        "text": "Early sepsis mortality (within 30 days) is 50% higher in adults older than 65 years than in younger adults, mainly because of poor physiologic reserve and multimorbidity. The pathogens also shift with age: gram-negative bacilli, usually from gastrointestinal or genitourinary sources, and enterococci are more common in older adults; the urinary tract is the most common source of E. coli bacteremia. **In an older adult with bacteremia or sepsis, the first antibiotic regimen should be broad enough to cover these enteric gram-negative organisms, and it may need to stay broad until a specific organism is isolated.** Breadth matters most when multidrug-resistant organism risk is high (an indwelling device in a nursing-home resident, known colonization); for septic shock with no obvious focus the empiric regimen is vancomycin plus a carbapenem or piperacillin-tazobactam.\n\nThe stem pairs an organism question with a treatment question: the age-related change is more gram-negative bacilli from the gut and urinary tract, and the consequence is a broad first regimen.\n"
       },
       {
         "options": [
@@ -266184,7 +266184,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1671."
+        "text": "\nTrap: two distractors borrow true statements from the prosthetic-device paragraph (skin flora in early infection, fungi rare); they describe implant infection, not the age-related shift in sepsis pathogens.\n\nReference · Hazzard 8e, pp. 1671, 1673 (Table 104-1). Harrison 22e, pp. 1281, 1286, 2316, 2320."
       }
     ],
     "sourceChecked": {
@@ -266965,7 +266965,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Older men should not automatically be classified as having complicated UTI, provided evaluation excludes signs of extravesical spread. **Acute dysuria and urinary frequency without fever, flank pain, or perineal pain fits acute simple cystitis** confined to the bladder.\n\n**A. Dysuria and frequency without flank or perineal pain.** Bladder-confined urinary symptoms without systemic or prostatic features meet the definition of acute simple cystitis in men.\n**B. Fever, shaking chills, and costovertebral tenderness.** Systemic and flank findings indicate upper-tract extension (acute pyelonephritis), classifying the infection as complicated UTI.\n**C. Pelvic discomfort and perineal pain.** Pelvic or perineal pain in men suggests accompanying prostatitis and extension beyond the bladder, classifying the infection as complicated UTI.\n**D. Marked malaise, nausea, and vomiting.** Systemic gastrointestinal and constitutional symptoms indicate extension beyond the bladder rather than simple cystitis.\n\nReference · Hazzard 8e, pp. 1700–1701, 1710.",
+    "explanation": "Acute simple (uncomplicated) cystitis is pyuria and bacteriuria with symptoms confined to the bladder: dysuria, frequency, urgency, gross hematuria, suprapubic pain or tenderness, and new or worsening incontinence. Complicated UTI means the infection has extended beyond the bladder, signaled by fever, chills or rigors, marked fatigue or malaise, nausea or vomiting, flank pain, costovertebral angle tenderness, or pelvic or perineal pain in men, which suggests prostatitis; acute pyelonephritis is complicated by definition. **Men can have acute simple cystitis: male sex no longer makes every UTI complicated, but careful evaluation for extension beyond the bladder is always needed before treating it as cystitis.** First-line drugs are the same as in women, and for most older men 7 days is adequate if symptoms respond within 72 hours; acute bacterial prostatitis needs at least 2 and potentially up to 4 weeks.\n\nThe stem asks which presentation stays inside the bladder. Dysuria and frequency are bladder symptoms; normal vital signs exclude fever, and the absence of flank and perineal pain removes the clues to pyelonephritis and prostatitis. A urine culture is still sent, as for every male UTI.\n\n**A. Dysuria and frequency, normal vital signs.** Bladder-confined symptoms with no fever and no flank or perineal pain fit acute simple cystitis; with pyuria and bacteriuria confirmed it is treated with trimethoprim-sulfamethoxazole, nitrofurantoin or fosfomycin, as in women.\n**B. Fever, shaking chills, costovertebral tenderness.** Dysuria and urgency start in the bladder, but fever, rigors and costovertebral angle tenderness show spread to the kidney: acute pyelonephritis, a complicated UTI, for which nitrofurantoin and fosfomycin are unsuitable because of inadequate renal penetration.\n**C. Pelvic and perineal pain.** Frequency and hesitancy can be bladder symptoms, but pelvic or perineal pain in a man suggests prostatitis and places the infection beyond the bladder. Acute bacterial prostatitis presents with dysuria, frequency and prostatic pelvic or perineal pain and can be accompanied by fever or rigors.\n**D. Malaise, nausea and vomiting.** Suprapubic pain and gross hematuria are bladder symptoms, which makes this option tempting; but marked malaise, nausea and vomiting are systemic signs of extension beyond the bladder, so this is complicated UTI, as in severe pyelonephritis.\n\nTrap: a bladder symptom does not make the episode simple cystitis; one systemic or prostatic sign (fever, rigors, marked malaise, vomiting, flank or perineal pain) makes it complicated.\n\nReference · Hazzard 8e, pp. 1700–1701 (Table 106-1), 1710–1711. Harrison 22e, pp. 1086–1087, 1089, 1093–1094.",
     "ref": "Hazzard 8e Ch 106 - p1710",
     "images": [],
     "topic": 27,
@@ -266988,34 +266988,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dysuria and frequency without flank or perineal pain.** Bladder-confined urinary symptoms without systemic or prostatic features meet the definition of acute simple cystitis in men."
+          "body": ". Dysuria and frequency, normal vital signs.** Bladder-confined symptoms with no fever and no flank or perineal pain fit acute simple cystitis; with pyuria and bacteriuria confirmed it is treated with trimethoprim-sulfamethoxazole, nitrofurantoin or fosfomycin, as in women."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fever, shaking chills, and costovertebral tenderness.** Systemic and flank findings indicate upper-tract extension (acute pyelonephritis), classifying the infection as complicated UTI."
+          "body": ". Fever, shaking chills, costovertebral tenderness.** Dysuria and urgency start in the bladder, but fever, rigors and costovertebral angle tenderness show spread to the kidney: acute pyelonephritis, a complicated UTI, for which nitrofurantoin and fosfomycin are unsuitable because of inadequate renal penetration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pelvic discomfort and perineal pain.** Pelvic or perineal pain in men suggests accompanying prostatitis and extension beyond the bladder, classifying the infection as complicated UTI."
+          "body": ". Pelvic and perineal pain.** Frequency and hesitancy can be bladder symptoms, but pelvic or perineal pain in a man suggests prostatitis and places the infection beyond the bladder. Acute bacterial prostatitis presents with dysuria, frequency and prostatic pelvic or perineal pain and can be accompanied by fever or rigors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Marked malaise, nausea, and vomiting.** Systemic gastrointestinal and constitutional symptoms indicate extension beyond the bladder rather than simple cystitis."
+          "body": ". Malaise, nausea and vomiting.** Suprapubic pain and gross hematuria are bladder symptoms, which makes this option tempting; but marked malaise, nausea and vomiting are systemic signs of extension beyond the bladder, so this is complicated UTI, as in severe pyelonephritis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Older men should not automatically be classified as having complicated UTI, provided evaluation excludes signs of extravesical spread. **Acute dysuria and urinary frequency without fever, flank pain, or perineal pain fits acute simple cystitis** confined to the bladder.\n"
+        "text": "Acute simple (uncomplicated) cystitis is pyuria and bacteriuria with symptoms confined to the bladder: dysuria, frequency, urgency, gross hematuria, suprapubic pain or tenderness, and new or worsening incontinence. Complicated UTI means the infection has extended beyond the bladder, signaled by fever, chills or rigors, marked fatigue or malaise, nausea or vomiting, flank pain, costovertebral angle tenderness, or pelvic or perineal pain in men, which suggests prostatitis; acute pyelonephritis is complicated by definition. **Men can have acute simple cystitis: male sex no longer makes every UTI complicated, but careful evaluation for extension beyond the bladder is always needed before treating it as cystitis.** First-line drugs are the same as in women, and for most older men 7 days is adequate if symptoms respond within 72 hours; acute bacterial prostatitis needs at least 2 and potentially up to 4 weeks.\n\nThe stem asks which presentation stays inside the bladder. Dysuria and frequency are bladder symptoms; normal vital signs exclude fever, and the absence of flank and perineal pain removes the clues to pyelonephritis and prostatitis. A urine culture is still sent, as for every male UTI.\n"
       },
       {
         "options": [
@@ -267038,7 +267038,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1700–1701, 1710."
+        "text": "\nTrap: a bladder symptom does not make the episode simple cystitis; one systemic or prostatic sign (fever, rigors, marked malaise, vomiting, flank or perineal pain) makes it complicated.\n\nReference · Hazzard 8e, pp. 1700–1701 (Table 106-1), 1710–1711. Harrison 22e, pp. 1086–1087, 1089, 1093–1094."
       }
     ],
     "content_changed": true

@@ -5906,7 +5906,7 @@
             ]
           }
         ],
-        "note": "Traps: chronologic age alone should not decide surgical eligibility (p372), and once preoperative risk factors are controlled for, spinal vs general anesthesia fails to predict outcomes (p376).",
+        "note": "Traps: chronologic age alone should not decide surgical eligibility (p372), and once preoperative risk factors are controlled for, spinal vs general anesthesia fails to predict outcomes (p376; meta-analyses show fewer pulmonary complications with neuraxial anesthesia, Harrison 22e p3908).",
         "source": "Hazzard 8e, p373–376",
         "tested": {
           "sitting": "2023-Jun",
@@ -5971,7 +5971,7 @@
               "Postoperative acute kidney injury: older adults are more susceptible to preoperative dehydration, intraoperative fluid shifts, hypotension, and hypovolemia — factors associated with acute tubular necrosis, the most frequent cause of postoperative renal dysfunction — compounded by nephrotoxic medications and intravenous contrast (p376).",
               "Perioperative infections: postoperative infections are a major source of morbidity and mortality, and surgical site and healthcare-associated infections can substantially increase length of stay and costs; risk rises with prolonged indwelling devices, mechanical ventilation, and length of stay. Extended antimicrobial courses can cause nephrotoxicity and increase Clostridioides difficile infection risk, while targeted preoperative Staphylococcus aureus decolonization is an evolving preventive strategy (p376).",
               "Emergency surgery hazard: emergency procedures carry the highest mortality in older patients due to late or atypical presentations and higher complication rates; excessive delay attempting to \"optimize\" comorbidities before a needed nonemergent procedure can convert an elective operation into a higher-risk emergency (p376).",
-              "Metabolic, skin, and prognosis factors: monitor perioperative stress hyperglycemia (infection risk) and implement frequent skin inspection and pressure unloading (pressure injury prevention); preoperative risk factors predict 7-day mortality better than anesthesia duration or anesthesiologist experience, and once baseline risks are controlled, spinal versus general anesthesia does not predict outcomes (p376)."
+              "Metabolic, skin, and prognosis factors: monitor perioperative stress hyperglycemia (infection risk) and implement frequent skin inspection and pressure unloading (pressure injury prevention); preoperative risk factors predict 7-day mortality better than anesthesia duration or anesthesiologist experience, and once baseline risks are controlled, spinal versus general anesthesia does not predict outcomes (p376), although meta-analyses show less pneumonia and respiratory failure with neuraxial anesthesia, without a difference in cardiac events (Harrison 22e p3908)."
             ]
           }
         ],
@@ -22237,7 +22237,7 @@
           {
             "title": "Stage III NSCLC: multidisciplinary care, PACIFIC & ADAURA (p1426–1427)",
             "items": [
-              "Stage III due to chest wall invasion with limited or no nodal disease should be assessed for surgical resection to improve local control; mediastinal nodal (N2) involvement usually precludes upfront surgery, so clinically early-stage disease needs accurate mediastinal staging with positron emission tomography/computed tomography (PET/CT) plus pathologic staging (endobronchial ultrasound [EBUS] and/or mediastinoscopy when appropriate).",
+              "Chest wall invasion (T3) with limited or no nodal disease should be assessed for surgical resection to improve local control (T3 N0 is stage IIB and T3 N1 stage IIIA in Table 91-1, p1423; the p1426 text calls both stage III); mediastinal nodal (N2) involvement usually precludes upfront surgery, so clinically early-stage disease needs accurate mediastinal staging with positron emission tomography/computed tomography (PET/CT) plus pathologic staging (endobronchial ultrasound [EBUS] and/or mediastinoscopy when appropriate).",
               "Selected patients able to undergo lobectomy (not pneumonectomy) after preoperative chemoradiation achieve median overall survival of 2 to 3 years compared with 12 to 18 months with definitive chemoradiation alone.",
               "Unresectable stage IIIA or IIIB: definitive concurrent chemoradiation retains a small advantage over sequential therapy even in selected fit older adults (aged 70 or older), but increases short-term esophagitis and neutropenia; consolidation chemotherapy may not benefit older adults.",
               "PACIFIC trial (713 patients with unresectable stage III non-small-cell lung cancer controlled after concurrent chemoradiation): durvalumab 10 mg/kg every 2 weeks for 12 months prolonged median progression-free survival compared with placebo (16.8 compared with 5.6 months, hazard ratio [HR] 0.52; printed p1426 reverses the two numbers) and improved overall survival (3-year median not reached compared with 29.1 months, HR 0.69; mature 5-year analysis, JCO 2022: median OS 47.5 vs 29.1 months, HR 0.72, 5-year OS 42.9% vs 33.4%, 5-year PFS 33.1% vs 19.0%), with grade 3 to 4 adverse events in 29.9% compared with 26.1%, establishing durvalumab as standard of care.",
