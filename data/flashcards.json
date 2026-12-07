@@ -2461,7 +2461,7 @@
     "id": "ch46-complex-nursing-israel",
     "chapter": "46",
     "front": "איזה שילוב מכוון להערכת התאמה לסיעוד מורכב אצל אדם עם פרפלגיה ופצע לחץ סקרלי?",
-    "back": "תלות קשה וקבועה בתפקוד לצד פצע עמוק המצריך טיפול וניטור מתמשכים. בפצע שאינו ניתן לדירוג רקמת נמק מסתירה את עומק האובדן. הסיווג תלוי במצב הרפואי והתפקודי. עמ׳ 687 מסביר את משמעות הממצא בפצע. קריטריוני המסגרת מופיעים במדריך משרד הבריאות לבחירת מוסד אשפוז. (עמ׳ 687)",
+    "back": "שני תנאים: מטופל סיעודי או תשוש נפש באופן קבוע (פרפלגיה היא ליקוי גופני קבוע), ועוד אחד משבעת המצבים, ובהם פצע לחץ בדרגה 3–4. בפצע שאינו ניתן לדירוג נמק או גלד מסתירים אובדן רקמה בעובי מלא, כלומר דרגה 3 או 4. חוזר מינהל רפואה 4/2010, סעיפים 4.1 ו־4.3.2, עמ׳ 2. (עמ׳ 687)",
     "page": 687,
     "anchor": "topic46-unstageable",
     "questionIds": [
@@ -3934,14 +3934,14 @@
     "id": "ch17-partial-help",
     "chapter": "17",
     "front": "אדם מתהלך ועצמאי במעברים זקוק לעזרה קלה ברחצה, ובנוסף לדיאליזה קבועה או לטיפול בכיבים ורידיים. מה קודם בהחלטה על השמה?",
-    "back": "קובעים את רמת התלות הבסיסית. אם הוא תשוש בלבד, קיום דיאליזה או פצעים אינו מספיק להגדרת סיעוד מורכב. בהשמה של תשוש ניתן לפנות לרווחה ברשות המקומית. נוהל 0.2.1, הגדרות 4–7, עמ׳ 2–3, וטבלת מסגרות האשפוז.",
+    "back": "קובעים את רמת התלות הבסיסית. אם הוא תשוש בלבד, קיום דיאליזה או פצעים אינו מספיק להגדרת סיעוד מורכב. בהשמה של תשוש ניתן לפנות לרווחה ברשות המקומית. נוהל 0.2.1, הגדרות 4–6, עמ׳ 2; חוזר מינהל רפואה 4/2010, סעיף 4.1, עמ׳ 2; וטבלת מסגרות האשפוז.",
     "page": 2,
     "anchor": "ch17-il-function",
     "questionIds": [
       "mcq-f236daa600ddb2c31e2d699f",
       "mcq-ff5dff1131122d86e4378271"
     ],
-    "sourceLabel": "נוהל 0.2.1, הגדרות 4–7, עמ׳ 2–3, וטבלת מסגרות האשפוז"
+    "sourceLabel": "נוהל 0.2.1, הגדרות 4–6, עמ׳ 2; חוזר מינהל רפואה 4/2010, סעיף 4.1, עמ׳ 2; וטבלת מסגרות האשפוז"
   },
   {
     "id": "ch42-fried-components",
@@ -9512,7 +9512,7 @@
     "id": "ch105-antipseudomonal",
     "chapter": "105",
     "front": "Which agents in Tables 105-9 and 105-10 cover Pseudomonas?",
-    "back": "Piperacillin/tazobactam, imipenem, meropenem, cefepime or ceftazidime, combined with ciprofloxacin, levofloxacin, amikacin or tobramycin. Hazzard 8e, p. 1688.\nCurrent practice (not the book): For community-acquired pneumonia, add antipseudomonal coverage according to severity and locally validated risks, especially prior respiratory isolation. Obtain cultures and narrow treatment when appropriate. Antipseudomonal activity in the table does not itself justify empirical combination therapy. ATS/IDSA, 2019, question 11.",
+    "back": "Piperacillin/tazobactam, imipenem, meropenem, cefepime or ceftazidime, combined with ciprofloxacin, levofloxacin, amikacin or tobramycin. Hazzard 8e, p. 1688.\nCurrent practice (not the book): For community-acquired pneumonia, add antipseudomonal coverage according to severity and locally validated risks, especially prior respiratory isolation. Obtain cultures and narrow treatment when appropriate. Antipseudomonal activity in the table does not itself justify empirical combination therapy. ATS/IDSA, 2019, question 11.\nCurrent practice (not the book): For P. aeruginosa that tests susceptible, IDSA favours a non-carbapenem β-lactam (aztreonam, cefepime, ceftazidime or piperacillin-tazobactam) or a fluoroquinolone over a carbapenem; in bacteremia most recent observational studies find one active β-lactam as efficacious as a combination (Harrison 22e, p. 1309). IDSA guidance on antimicrobial-resistant gram-negative infections, 2026.",
     "page": 1688,
     "anchor": "p1688",
     "questionIds": [
@@ -12442,7 +12442,7 @@
     "id": "ch0-study-16",
     "chapter": "law",
     "front": "מטופל בבית חולים גריאטרי מוגדר \"סיעודי\". מתפתח אצלו פצע לחץ דרגה 3. משנה את הסיווג?",
-    "back": "פצע לחץ בדרגה 3–4 הוא אחד המצבים הרפואיים בהגדרת סיעודי מורכב אצל מטופל שכבר הוגדר סיעודי וזקוק לטיפול מקצועי נוסף (נוהל 0.2.1, סעיף 7). במאושפז בקוד משרד הבריאות ההחלטה על שינוי סיווג מתקבלת במסלול הוועדה והגריאטר המחוזי לפי נוהל 3.4.2, סעיף 3.5; בהשמה במימון הקופה הגריאטר המחוזי מכריע במקרה של מחלוקת לפי חוזר 4/2010, סעיף 6.",
+    "back": "פצע לחץ בדרגה 3–4 הוא אחד המצבים הרפואיים בהגדרת סיעודי מורכב אצל מטופל שכבר הוגדר סיעודי וזקוק לטיפול מקצועי נוסף (חוזר מינהל רפואה 4/2010, סעיפים 4.1 ו־4.3.2). במאושפז בקוד משרד הבריאות ההחלטה על שינוי סיווג מתקבלת במסלול הוועדה והגריאטר המחוזי לפי נוהל 3.4.2, סעיף 3.5; בהשמה במימון הקופה הגריאטר המחוזי מכריע במקרה של מחלוקת לפי חוזר 4/2010, סעיף 6.",
     "questionIds": [],
     "recallKeys": [
       "laws:16"
@@ -12470,7 +12470,7 @@
     "id": "ch0-study-18",
     "chapter": "law",
     "front": "מהו ההבדל בין \"מטופל סיעודי\" ל\"מטופל סיעודי-מורכב\" מבחינת ההגדרה הפורמלית?",
-    "back": "לפי נוהל 0.2.1, סעיף 5, במטופל סיעודי מצבו הבריאותי ותפקודו ירודים בשל מחלה כרונית או ליקוי קבוע, ונדרשים מעקב רפואי מיומן במסגרת בעלת אופי רפואי לתקופה ממושכת וגם אחד מתנאי התפקוד שבנוהל: ריתוק למיטה או לעגלה, אי־שליטה בסוגרים או קושי בהליכה עקב פתולוגיה או סיבוכי מחלות. סעיף 7 מגדיר סיעודי מורכב כמטופל סיעודי או תשוש נפש הזקוק בנוסף לטיפול ולהשגחה של צוות בעל מיומנויות מקצועיות גבוהות בגלל עומס טיפולי סיעודי ומצב רפואי כמפורט בנוהל.",
+    "back": "לפי נוהל 0.2.1, סעיף 5, במטופל סיעודי מצבו הבריאותי ותפקודו ירודים בשל מחלה כרונית או ליקוי קבוע, ונדרשים מעקב רפואי מיומן במסגרת בעלת אופי רפואי לתקופה ממושכת וגם אחד מתנאי התפקוד שבנוהל: ריתוק למיטה או לעגלה, אי־שליטה בסוגרים או קושי בהליכה עקב פתולוגיה או סיבוכי מחלות. חוזר מינהל רפואה 4/2010 (סעיפים 4.1–4.3; וכך גם סעיף 7 בנוהל) מגדיר סיעודי מורכב כמטופל סיעודי או תשוש נפש באופן קבוע, הזקוק בנוסף לטיפול ולהשגחה של צוות בעל מיומנויות מקצועיות גבוהות בגלל עומס טיפולי סיעודי ומצב רפואי מאחד משבעת המצבים שבסעיף 4.3.",
     "questionIds": [],
     "recallKeys": [
       "laws:18"
