@@ -8,7 +8,7 @@ Identify whether the main complaint is breathing, an urge to move, dream enactme
 
 **Sleep latency** is the time from trying to sleep until sleep begins. **Wake after sleep onset** adds up the time awake after sleep first begins. Both can increase with age. The second change is visible in <a href="?chapter=44#book-figure-44-1">Figure 44-1</a> as more time awake during the sleep period. Sleep efficiency is time asleep divided by time in bed. Remaining in bed for the same duration while spending more of it awake therefore lowers efficiency. Hazzard 8e, <a href="?chapter=44#p643">p643</a>–<a href="?chapter=44#p644">644</a>, <a href="?chapter=44#book-figure-44-1">Figure 44-1</a>.
 
-Sleep cycles alternate between NREM (nonrapid eye movement) and REM (rapid eye movement) roughly every 90 minutes. N3 is the deep, slow-wave stage of NREM. Its contribution falls with age, particularly in men. REM is a different state in which vivid dreams are common and skeletal muscles are normally quiet. The book notes that whether REM sleep changes with aging is less clear. New daytime sleepiness, repeated nocturia or frequent painful awakenings warrant an assessment for contributory illness and medications. Hazzard 8e, <a href="?chapter=44#p643">p643</a>–<a href="?chapter=44#p644">644</a>.
+Sleep cycles alternate between NREM (nonrapid eye movement) and REM (rapid eye movement) roughly every 90 minutes. N3 is the deep, slow-wave stage of NREM. Its contribution falls with age, particularly in men. REM is a different state in which vivid dreams are common and all skeletal muscles except those of the eyes and the diaphragm are normally paralyzed. The book notes that whether REM sleep changes with aging is less clear. New daytime sleepiness, repeated nocturia or frequent painful awakenings warrant an assessment for contributory illness and medications. Hazzard 8e, <a href="?chapter=44#p643">p643</a>–<a href="?chapter=44#p644">644</a>.
 
 Sleep cycles roughly every **90 minutes**; N3 (slow-wave) sleep declines from early adulthood, more so in men; sleep efficiency falls with age (<a href="?chapter=44#p643">p643</a>).
 
@@ -177,7 +177,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 
 **Sleep changes with age**
 
-- Sleep stages cycle about every **90 minutes**; REM sleep brings vivid dreaming and a complete loss of skeletal muscle tone (<a href="?chapter=44#p643">p643</a>).
+- Sleep stages cycle about every **90 minutes**; REM sleep brings vivid dreaming and paralysis of all skeletal muscles except those of the eyes and the diaphragm (<a href="?chapter=44#p643">p643</a>, <a href="?chapter=61#p947">p947</a>).
 
 - Normal ageing: **longer time to fall asleep** and **more fragmented sleep**, with lower sleep efficiency; N3 (deep) sleep declines, more in men; whether REM sleep changes is less clear (<a href="?chapter=44#p643">p643</a>). *Asked June 2026, June 2023.*
 
