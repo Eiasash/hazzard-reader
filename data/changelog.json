@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v499",
+      "date": "2026-12-07",
+      "changes": [
+        "Explanations rewritten to teach: Decision Making and Advance Care Planning; Thyroid Diseases"
+      ]
+    },
+    {
       "version": "v498",
       "date": "2026-12-07",
       "changes": [
