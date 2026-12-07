@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v512",
+      "date": "2026-12-08",
+      "changes": [
+        "New practice questions: 40 more written from Harrison 22e on nerve and brain disease, lung and intensive care, rheumatology, hormones and metabolism, gut and liver, and blood and cancer"
+      ]
+    },
+    {
       "version": "v511",
       "date": "2026-12-07",
       "changes": [
