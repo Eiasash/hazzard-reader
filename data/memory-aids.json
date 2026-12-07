@@ -16099,7 +16099,7 @@
             "title": "Treatment duration, overuse & tapering rules (p1008, 1015–1016)",
             "items": [
               "DSM-5 defines major depression as an 'episode' (symptoms typically improve over time even without treatment); in some populations such as nursing-home residents, almost half are prescribed an antidepressant — far exceeding prevalence estimates (p1015)",
-              "Relapse risk on stopping is surprisingly low (Gueorguieva et al.: similar relapse trajectories on active drug and placebo; continued treatment offers only modest protection); indefinite continuation without reexamination is reasonable only when (1) depression returned in relation to stopping the medication (not simply withdrawal), or (2) multiple prior depressive episodes occurred — otherwise consider tapering off after symptom resolution or an adequate trial with no clear benefit (p1007, 1016)",
+              "Relapse risk on stopping is surprisingly low (Gueorguieva et al.: similar relapse trajectories on active drug and placebo; continued treatment offers only modest protection); indefinite continuation without reexamination is reasonable only when (1) depression returned in relation to stopping the medication (not simply withdrawal), or (2) multiple prior depressive episodes occurred — otherwise consider tapering off after symptom resolution or an adequate trial with no clear benefit (p1008, 1016) Current practice (not the book): Harrison 22e continues treatment for at least 6–9 months and considers indefinite maintenance after two or more episodes.",
               "Rough taper timelines: most SSRIs, SNRIs, and mirtazapine can be tapered over 2 to 4 weeks; tricyclics require several months (p1016)",
               "Fluoxetine exception: because of its long half-life, Hazzard states fluoxetine does NOT require tapering; if withdrawal symptoms occur even with a long taper of another antidepressant, consider a single 20 mg dose of fluoxetine, which tapers itself (p1016)"
             ]
@@ -16143,23 +16143,23 @@
           {
             "title": "ECT, collaborative care, psychotherapy & physical activity (p1012, 1014)",
             "items": [
-              "Electroconvulsive therapy (ECT) is by far the most effective depression treatment, with response rates over 80% and remission rates over 60% in most studies. No trial has ever found medications more effective than ECT, and older patients seem even more responsive than younger adults (p1014)",
-              "Electroconvulsive therapy (ECT) indications and course: consider early for severe or psychotic depression or limited medication response; in its current form it is safe with few side effects. Hazzard gives an average initial course of 3 to 6 treatments per week for 2 to 4 weeks, and short-term memory loss almost always resolves within a few weeks. Benefits tend to decay over time even with medications, so maintenance ECT is sometimes required (p1014)",
+              "Electroconvulsive therapy (ECT) is at least as effective as medication (Harrison 22e p3667; Hazzard: \"by far the most effective treatment for depression\"), with response rates over 80% and remission rates over 60% in most studies. No trial has ever found medications more effective than ECT, and older patients seem even more responsive than younger adults (p1014)",
+              "Electroconvulsive therapy (ECT) indications and course: consider early for severe or psychotic depression or limited medication response; in its current form it is safe with few side effects, although short-term memory problems are very common during a course. Hazzard gives an average initial course of 3 to 6 treatments per week for 2 to 4 weeks, and short-term memory loss almost always resolves within a few weeks. Benefits tend to decay over time even with medications, so maintenance ECT is sometimes required (p1014)",
               "Real-world care gap and collaborative care: among older adults in primary care, about 5% have clinically significant depression, about half of those are recognized and diagnosed, and about 1 in 5 of those diagnosed receives guideline-concordant care (about 10% receive 'adequate' care overall). Collaborative care—coordinating the patient, a designated care manager, a primary care provider (PCP), a consulting psychiatrist, and a tracking system—is the most effective structured model, yet in real-world practice less than 50% of patients had a response (a 50% or greater symptom reduction) at 6 months and less than 1/3 remitted (two-thirds remained effectively depressed). Clinic response rates ranged from less than 10% to over 80% (p1012, 1014)",
-              "Psychotherapy and exercise: in the largest geriatric depression trial to date, 51% of participants preferred counseling or psychotherapy compared with 38% who preferred antidepressants. Structured short-term therapies in research studies—such as cognitive behavioral therapy (CBT), interpersonal therapy, and group or reminiscence therapy—last roughly 3 months at most; reconsider the modality if no improvement occurs after about 1 to 2 months. Exercise does not appear to serve as a treatment for depression, but people who exercise more often have lower rates of onset or recurrence (p1014)"
+              "Psychotherapy and exercise: in the largest geriatric depression trial to date, 51% of participants preferred counseling or psychotherapy compared with 38% who preferred antidepressants. Structured short-term therapies in research studies—such as cognitive behavioral therapy (CBT), interpersonal therapy, and group or reminiscence therapy—last roughly 3 months at most; reconsider the modality if no improvement occurs after about 1 to 2 months. Exercise does not appear to serve as a treatment for depression, but people who exercise more often have lower rates of onset or recurrence (p1014) Current practice (not the book): NICE NG222 (2022) lists group exercise, a physical activity programme designed for people with depression (usually more than one session a week for 10 weeks, with moderate-intensity aerobic exercise), among the treatments that can be used first-line for less severe and for more severe depression."
             ]
           },
           {
             "title": "Suicide safety checklist, clinical care & referrals (p1008, 1013, 1016–1019)",
             "items": [
               "Figure 65-3 suicide checklist triggers: Patient Health Questionnaire (PHQ) question 9 score of 1 or higher, Montgomery-Asberg Depression Rating Scale (MADRS) question 10 score of 3 or higher, or Quick Inventory of Depressive Symptomatology-Self Scale (QIDS-SR) question 12 score of 1 or higher (p1013)",
-              "Minimum suicide assessment: suicidal thoughts, intent to act, suicidal plans, and access to lethal means (plus behavior on Figure 65-3); ask about firearms even if not in the stated plan (removing a firearm or other means can decrease immediate risk); document Firearm Form Status, Action Plan, Driving Precaution Documentation, and AUDIT-C (p1007, 1013, 1018)",
+              "Minimum suicide assessment: suicidal thoughts, intent to act, suicidal plans, and access to lethal means (plus behavior on Figure 65-3); ask about firearms even if not in the stated plan (removing a firearm or other means can decrease immediate risk); document Firearm Form Status, Action Plan, Driving Precaution Documentation, and AUDIT-C (p1008, 1013, 1018)",
               "Key risk vs protective factors: risks include male sex, Caucasian, hopelessness, impulsivity, agitation and anxiety, uncontrolled or chronic pain (significant factor in suicidal ideation and risk factor for completed suicide, particularly in older men), acute medical problems, isolation, substance use, insomnia (eg, hypnotics), acute and chronic stressors (eg, caregiving, finances, grief), prior attempt, psychiatric discharge, available means, and psychosis/command auditory hallucinations; protective factors include reasons for living, responsibility to others, lives with others, supports (quality of supports is most important), fear of death, cultural and spiritual beliefs, and problem-solving ability (p1013, 1018)",
               "Protection, palliative care, LTC & specialty referral: consider hospitalization for an imminent plan with readily available means and ensure full medicolegal documentation (Table 65-1, p1017–1018); simple human presence (sitting down, eye contact, open questions) helps patients express distress (p1017); alleviate suffering via palliative care principles (distinct from hospice, p1018); in LTC, optimize choices, environmental noise, social interaction, and reminiscence therapy (p1018); consider referral to geriatric psychiatry subspecialty for medically complex, cognitively impaired, bipolar, or psychotic-feature depression, and general psychiatry for worsening, non-improvement, ECT, or complex augmentation (p1018–1019)"
             ]
           }
         ],
-        "note": "Current practice (not the book): ECT is commonly given 2–3 times weekly (often 6–12 treatments total; RCPsych 2026 / APA), and some patients experience longer-lasting autobiographical memory gaps. In Hazzard (p1016–1017, Table 65-1), recognizing clinician emotional exhaustion and reflecting with colleagues is part of caring for depressed older adults.",
+        "note": "Current practice (not the book): ECT is commonly given two or three times weekly, an acute course often 6–12 treatments (APA); RCPsych 2026: typically twice a week for 3 to 7 weeks; some patients experience longer-lasting autobiographical memory gaps. In Hazzard (p1016–1017, Table 65-1), recognizing clinician emotional exhaustion and reflecting with colleagues is part of caring for depressed older adults.",
         "source": "Hazzard 8e, Figure 65-3 and Table 65-1, p1008, 1012–1014, 1016–1019",
         "tested": [
           {
@@ -18452,7 +18452,7 @@
     "76s": [
       {
         "title": "Aging heart, causes and precipitants",
-        "mnemonic": "HTN + CAD >70%; high output = anemia, thyroid, thiamine, shunt, obesity; #1 precipitant = nonadherence (up to 2/3)",
+        "mnemonic": "HTN + CAD >70%; high output = anemia, hyperthyroidism, thiamine, shunt, obesity; #1 precipitant = nonadherence (up to 2/3)",
         "page": "1169–1173",
         "groups": [
           {
@@ -18522,7 +18522,7 @@
           {
             "title": "HFREF vs HFPEF (p1175–1176)",
             "items": [
-              "Heart failure with reduced ejection fraction (HFREF) is usually defined as an ejection fraction less than 40% to 50%; in the chapter's ensuing discussion, HFREF is defined as ejection fraction below 45% and heart failure with preserved ejection fraction (HFPEF) as ejection fraction of 45% or higher. No single clinical feature reliably distinguishes them, so left ventricular function must be measured (echocardiography is the most useful technique).",
+              "Heart failure with reduced ejection fraction (HFREF) is usually defined as an ejection fraction less than 40% to 50%; in the chapter's ensuing discussion, HFREF is defined as ejection fraction below 45% and heart failure with preserved ejection fraction (HFPEF) as ejection fraction of 45% or higher. No single clinical feature reliably distinguishes them, so left ventricular function must be measured (echocardiography is the most useful technique). Current classification: HFrEF 40% or less, HFmrEF 41% to 49%, HFpEF 50% or more (Harrison 22e p1987).",
               "Features favoring heart failure with reduced ejection fraction (HFREF): age younger than 60 years, male sex, prior myocardial infarction, alcoholism, or valvular insufficiency; patients may be normotensive or hypotensive with jugular venous distension, displaced point of maximal impulse, an S3 gallop, pitting edema, and Q waves on electrocardiogram.",
               "Features favoring heart failure with preserved ejection fraction (HFPEF): age older than 70 years, female sex, chronic hypertension, renal disease, obesity, diabetes, aortic stenosis, or amyloidosis; patients are often hypertensive with jugular venous distension and peripheral edema often absent, a preserved point of maximal impulse, an S4 gallop, and left ventricular hypertrophy on electrocardiogram.",
               "Systolic and diastolic dysfunction are not mutually exclusive: almost all patients with significant systolic dysfunction also have Doppler evidence of diastolic dysfunction (p1175–1176)"
@@ -18543,7 +18543,7 @@
       },
       {
         "title": "HFREF drug therapy: doses, trials and what each drug changes",
-        "mnemonic": "Carvedilol, metoprolol succinate, bisoprolol — the only three; ARNI vs enalapril −20%; diuretics and digoxin: no mortality benefit",
+        "mnemonic": "Carvedilol, metoprolol succinate, bisoprolol (nebivolol in SENIORS, ≥70); ARNI vs enalapril −20%; diuretics and digoxin: no mortality benefit",
         "page": "1179–1183",
         "groups": [
           {
@@ -18560,15 +18560,15 @@
             "items": [
               "Angiotensin-converting enzyme (ACE) inhibitors reduce mortality and hospitalization and improve exercise tolerance and quality of life. Start low (captopril 6.25 to 12.5 mg three times daily or enalapril 2.5 to 5 mg twice daily); dry cough may require discontinuation in 5% to 10% of patients; reduce or stop for symptomatic hypotension, a persistent serum creatinine rise of 1 mg/dL or greater, or serum potassium above 5.5 mEq/L.",
               "Angiotensin receptor blockers (ARBs): in ELITE-II (losartan 50 mg daily vs. captopril 50 mg three times daily, mean age 71 years), mortality was similar; in CHARM-Alternative (patients intolerant of ACE inhibitors), candesartan reduced cardiovascular death or heart failure hospitalization by 30%. Combining an ACE inhibitor and an ARB is not recommended.",
-              "Angiotensin receptor–neprilysin inhibitor (ARNI; sacubitril/valsartan) reduced cardiovascular death or heart failure hospitalization by 20% compared with enalapril in PARADIGM-HF, consistently in patients younger than 75 and older than 75 years; it causes more hypotension and renal insufficiency and possible angioedema, but carries a lower risk of creatinine and potassium elevation than ACE inhibitors.",
-              "Switching from an ACE inhibitor or ARB to an ARNI is recommended for all patients with heart failure with reduced ejection fraction, with at least a 36-hour washout from ACE inhibitors; unless switching from high-dose ACE inhibitor or ARB therapy, start low (such as 24/26 mg twice daily), with caution in older adults with low blood pressure."
+              "Angiotensin receptor–neprilysin inhibitor (ARNI; sacubitril/valsartan) reduced cardiovascular death or heart failure hospitalization by 20% compared with enalapril in PARADIGM-HF, consistently in patients younger than 75 and older than 75 years; it causes more hypotension and possible angioedema, but less renal impairment and hyperkalemia than enalapril (Harrison 22e p1995).",
+              "Switching from an ACE inhibitor or ARB to an ARNI is recommended in symptomatic heart failure with reduced ejection fraction (the book says for all patients with HFREF), with at least a 36-hour washout from ACE inhibitors; unless switching from high-dose ACE inhibitor or ARB therapy, start low (such as 24/26 mg twice daily), with caution in older adults with low blood pressure."
             ]
           },
           {
             "title": "MRAs and SGLT2 inhibitors (p1181)",
             "items": [
               "In RALES, spironolactone 12.5 to 50 mg daily reduced mortality by 30% and heart failure hospitalization by 35% in New York Heart Association (NYHA) class III to IV heart failure with ejection fraction 35% or less. In EPHESUS, eplerenone 25 to 50 mg daily reduced mortality by 15% in patients with clinical heart failure and ejection fraction 40% or less at 3 to 16 days after myocardial infarction; EMPHASIS-HF (NYHA class II, ejection fraction 35% or less) was stopped early for benefit.",
-              "Mineralocorticoid receptor antagonists (MRAs) are recommended for NYHA class II to IV with ejection fraction 35% or less and heart failure with post–myocardial infarction ejection fraction 40% or less; they are contraindicated with serum creatinine 2.5 mg/dL or higher or preexisting hyperkalemia. Monitor renal function and potassium closely during initiation and titration (such as within 3 to 14 days of starting or increasing the dose); painful gynecomastia occurs in up to 10% on long-term spironolactone, but rarely with eplerenone.",
+              "Mineralocorticoid receptor antagonists (MRAs) are recommended for NYHA class II to IV with ejection fraction 35% or less and heart failure with post–myocardial infarction ejection fraction 40% or less; they are contraindicated with serum creatinine 2.5 mg/dL or higher or preexisting hyperkalemia. Monitor renal function and potassium closely during initiation and titration (such as within 3 to 14 days of starting or increasing the dose); painful gynecomastia occurs in up to 10% on long-term spironolactone, but rarely with eplerenone. Current practice (US labels): spironolactone is started at potassium ≤5.0 mEq/L (25 mg daily at eGFR >50, every other day at eGFR 30–50); eplerenone is contraindicated with creatinine clearance ≤30 mL/min or potassium >5.5 mEq/L.",
               "DAPA-HF and EMPEROR-Reduced: SGLT2 inhibitors reduce death and HF hospitalization and renal events, with efficacy appearing similar over 75 and regardless of diabetes",
               "SGLT2 side effects: genital yeast infections, UTIs, urinary frequency, renal dysfunction; rare but more severe DKA and amputation are more common in older adults"
             ]
@@ -18597,7 +18597,7 @@
       },
       {
         "title": "HFPEF treatment trials",
-        "mnemonic": "HFPEF: only SGLT2 clearly helps (fewer admissions); candesartan, spironolactone, digoxin cut HF admissions (digoxin: offset by more ACS admissions) — none cut all-cause death",
+        "mnemonic": "HFPEF: only SGLT2 clearly helps (fewer admissions); candesartan and spironolactone cut HF admissions; digoxin only a non-significant trend (offset by a trend to more unstable-angina admissions) — none cut all-cause death",
         "page": "1184–1188",
         "groups": [
           {
@@ -18639,7 +18639,7 @@
       },
       {
         "title": "Nonpharmacologic care, devices, advanced HF and prognosis",
-        "mnemonic": "ICD saves life not quality; CRT = EF ≤35% + QRS ≥150 (LBBB best); 5-year survival <50%",
+        "mnemonic": "ICD saves life not quality; CRT = EF ≤35% + QRS ≥150 (LBBB best; LBBB 120–149 moderate); 5-year survival <50%",
         "page": "1176–1179, 1184, 1189–1190",
         "groups": [
           {
@@ -18657,7 +18657,7 @@
             "items": [
               "Implantable cardioverter-defibrillators (ICDs): indicated for primary prevention in NYHA class II to III HFREF with ejection fraction 35% or less, or secondary prevention after cardiac arrest from ventricular tachyarrhythmia. A meta-analysis suggested that benefit declines with age: patients with life expectancy under 12 to 18 months are unlikely to benefit, and patients aged 80 years or older are twice as likely to have major implant complications; discuss device deactivation before implantation.",
               "ICDs reduce sudden death but do not improve quality of life; CRT (cardiac resynchronization therapy) improves symptoms, exercise tolerance, quality of life and survival in selected HFREF, including octogenarians",
-              "Cardiac resynchronization therapy (CRT) indication: NYHA class II to IV HFREF, ejection fraction 35% or less, and QRS duration 150 ms or longer; left bundle branch block (present in 20% to 30% of HFREF) gives the greatest benefit, and benefit tends to be greater in women. Patients aged 80 years or older are more likely to receive CRT-P (without defibrillator).",
+              "Cardiac resynchronization therapy (CRT) indication: NYHA class II to IV HFREF, ejection fraction 35% or less, and QRS duration 150 ms or longer (with LBBB, 120–149 ms gives a moderate likelihood of response, Table 77-5, p1199); left bundle branch block (present in 20% to 30% of HFREF) gives the greatest benefit, and benefit tends to be greater in women. Patients aged 80 years or older are more likely to receive CRT-P (without defibrillator).",
               "MitraClip (COAPT, n = 614, moderate-to-severe or severe secondary MR (mitral regurgitation) despite maximal therapy): lower HF hospitalization and all-cause mortality than medical therapy alone — only after multidisciplinary heart-team evaluation including a geriatrician"
             ]
           },
