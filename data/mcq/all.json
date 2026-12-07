@@ -83755,7 +83755,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "When a patient and family caregiver hold conflicting expectations about emergency transfer, clinicians should bring both together to assess illness understanding, explore values and fears, and build a shared care plan. **Arranging a joint meeting with the patient and her daughter** allows the patient's voice to stay central while addressing the daughter's distress and creating practical plans for dyspnea at home.\n\n**A. Enter a do-not-resuscitate order and discontinue her heart-failure medications.** Wanting to avoid hospitalization neither establishes resuscitation preferences nor warrants stopping symptom-relieving heart-failure therapy without clarifying goals.\n**B. Arrange a joint meeting with the patient and her daughter to clarify goals and plans.** Steps 1 through 5 and Engaging the Supportive Network emphasize including key caregivers/surrogates in goals-of-care conversations so they understand the patient's wishes, express their own concerns, and align on escalation plans.\n**C. Initiate immediate home hospice enrollment based on her wish to avoid hospitalization.** Major care transitions such as enrolling in hospice require clarifying understanding, preferences, and goals first and often take more than one conversation.\n**D. Increase her furosemide dose to prevent breathlessness and avoid further emergency calls.** Adjusting diuretics alone does not resolve the differing care expectations or prepare the daughter for how to respond when breathlessness occurs.\n\nClinical safety note: Hazzard p. 1181 cautions against mineralocorticoid receptor antagonists in significant renal dysfunction or preexisting hyperkalemia. Current practice (not the book): the 2022 AHA/ACC/HFSA guideline recommends initiating mineralocorticoid receptor antagonists in HFrEF only with eGFR above 30 mL/min/1.73 m² and potassium below 5.0 mEq/L. At eGFR 24, promptly reassess potassium, kidney function, and the safety of ongoing spironolactone with lisinopril alongside the goals-of-care discussion.\n\nReference · Hazzard 8e, pp. 1090–1093, 1095, Suggested Approach to Communicating with Patients with Advanced Illness, Engaging the Supportive Network, and End-of-Life Preferences (also p. 1181).",
+    "explanation": "When a patient and family caregiver hold conflicting expectations about emergency transfer, clinicians should bring both together to assess illness understanding, explore values and fears, and build a shared care plan. **Arranging a joint meeting with the patient and her daughter** allows the patient's voice to stay central while addressing the daughter's distress and creating practical plans for dyspnea at home.\n\nHer drug list also needs review alongside that discussion. Mineralocorticoid receptor antagonists (MRAs) are avoided with significant renal dysfunction or preexisting hyperkalemia, and in HFrEF they are started only with an eGFR above 30 mL/min/1.73 m² and a potassium below 5.0 mEq/L; at an eGFR of 24, potassium, kidney function and the safety of continuing spironolactone with lisinopril are reassessed promptly.\n\n**A. Enter a do-not-resuscitate order and discontinue her heart-failure medications.** Wanting to avoid hospitalization neither establishes resuscitation preferences nor warrants stopping symptom-relieving heart-failure therapy without clarifying goals.\n**B. Arrange a joint meeting with the patient and her daughter to clarify goals and plans.** Including key caregivers or surrogates in goals-of-care conversations lets them understand the patient's wishes, express their own concerns and agree on escalation plans, so the patient's wish and the daughter's calls can be reconciled in one plan.\n**C. Initiate immediate home hospice enrollment based on her wish to avoid hospitalization.** Major care transitions such as enrolling in hospice require clarifying understanding, preferences, and goals first and often take more than one conversation.\n**D. Increase her furosemide dose to prevent breathlessness and avoid further emergency calls.** Adjusting diuretics alone does not resolve the differing care expectations or prepare the daughter for how to respond when breathlessness occurs.\n\nReference · Hazzard 8e, pp. 1090–1093, 1095 (Suggested Approach to Communicating with Patients with Advanced Illness; Engaging the Supportive Network; End-of-Life Preferences), p. 1181. 2022 AHA/ACC/HFSA heart failure guideline, section 7.3.3.\n\nKey note: Hazzard 8e, p. 1181 gives the MRA contraindications as significant renal dysfunction (creatinine ≥ 2.5 mg/dL) or preexisting hyperkalemia; the start thresholds taught here (eGFR above 30, potassium below 5.0) are current practice.",
     "ref": "Hazzard Ch 71 — EFFECTIVE COMMUNICATION STRATEGIES FOR PATIENTS WITH SERIOUS ILLNESS",
     "images": [],
     "topic": 29,
@@ -83783,7 +83783,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arrange a joint meeting with the patient and her daughter to clarify goals and plans.** Steps 1 through 5 and Engaging the Supportive Network emphasize including key caregivers/surrogates in goals-of-care conversations so they understand the patient's wishes, express their own concerns, and align on escalation plans."
+          "body": ". Arrange a joint meeting with the patient and her daughter to clarify goals and plans.** Including key caregivers or surrogates in goals-of-care conversations lets them understand the patient's wishes, express their own concerns and agree on escalation plans, so the patient's wish and the daughter's calls can be reconciled in one plan."
         }
       ],
       [
@@ -83803,7 +83803,7 @@
     ],
     "explanationParts": [
       {
-        "text": "When a patient and family caregiver hold conflicting expectations about emergency transfer, clinicians should bring both together to assess illness understanding, explore values and fears, and build a shared care plan. **Arranging a joint meeting with the patient and her daughter** allows the patient's voice to stay central while addressing the daughter's distress and creating practical plans for dyspnea at home.\n"
+        "text": "When a patient and family caregiver hold conflicting expectations about emergency transfer, clinicians should bring both together to assess illness understanding, explore values and fears, and build a shared care plan. **Arranging a joint meeting with the patient and her daughter** allows the patient's voice to stay central while addressing the daughter's distress and creating practical plans for dyspnea at home.\n\nHer drug list also needs review alongside that discussion. Mineralocorticoid receptor antagonists (MRAs) are avoided with significant renal dysfunction or preexisting hyperkalemia, and in HFrEF they are started only with an eGFR above 30 mL/min/1.73 m² and a potassium below 5.0 mEq/L; at an eGFR of 24, potassium, kidney function and the safety of continuing spironolactone with lisinopril are reassessed promptly.\n"
       },
       {
         "options": [
@@ -83826,7 +83826,7 @@
         ]
       },
       {
-        "text": "\nClinical safety note: Hazzard p. 1181 cautions against mineralocorticoid receptor antagonists in significant renal dysfunction or preexisting hyperkalemia. Current practice (not the book): the 2022 AHA/ACC/HFSA guideline recommends initiating mineralocorticoid receptor antagonists in HFrEF only with eGFR above 30 mL/min/1.73 m² and potassium below 5.0 mEq/L. At eGFR 24, promptly reassess potassium, kidney function, and the safety of ongoing spironolactone with lisinopril alongside the goals-of-care discussion.\n\nReference · Hazzard 8e, pp. 1090–1093, 1095, Suggested Approach to Communicating with Patients with Advanced Illness, Engaging the Supportive Network, and End-of-Life Preferences (also p. 1181)."
+        "text": "\nReference · Hazzard 8e, pp. 1090–1093, 1095 (Suggested Approach to Communicating with Patients with Advanced Illness; Engaging the Supportive Network; End-of-Life Preferences), p. 1181. 2022 AHA/ACC/HFSA heart failure guideline, section 7.3.3.\n\nKey note: Hazzard 8e, p. 1181 gives the MRA contraindications as significant renal dysfunction (creatinine ≥ 2.5 mg/dL) or preexisting hyperkalemia; the start thresholds taught here (eGFR above 30, potassium below 5.0) are current practice."
       }
     ],
     "content_changed": true
@@ -132398,6 +132398,9 @@
     "ref": "Hazzard Ch 63 — OTHER NEURODEGENERATIVE DISORDERS",
     "images": [],
     "topic": 42,
+    "topics": [
+      56
+    ],
     "law": false,
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
@@ -132679,7 +132682,9 @@
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
-    "topics": [],
+    "topics": [
+      56
+    ],
     "label": "Source: Hazzard 8e (marked) · p.990",
     "sourceChecked": {
       "release": "v365",
@@ -178339,7 +178344,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Digoxin has a narrow therapeutic index and is cleared by the kidneys. In heart failure the aim is a low level: post hoc analyses of the DIG trial suggest low doses giving 0.5–0.9 ng/mL may be associated with better survival and fewer all-cause hospitalizations, whereas levels of 1.0 ng/mL or more reduced heart failure admissions with no effect on mortality, and current dosing aims at a serum concentration of 0.5 to under 0.9 ng/mL. In older patients 0.125 mg daily usually suffices with relatively normal renal function, less with renal impairment or a small body habitus, and older adults can develop toxicity even at 'therapeutic' levels; in DIG, digoxin was associated with higher mortality and hospitalization in women than in men. **A digoxin level of 1.4 ng/mL in an older woman with chronic kidney disease is above the heart-failure target of 0.5–0.9 ng/mL, so the drug is held and restarted at a lower dose.**\n\nFive days after a heart failure admission she is euvolemic (clear lungs, stable weight, no orthostatic drop), her potassium is 4.4 mmol/L and her rate is controlled at 77. The finding that needs action is a digoxin level of 1.4 ng/mL with a creatinine of 1.6 mg/dL: inside the laboratory range of 0.8–2.0 but well above the heart-failure target, in a 74-year-old woman with reduced kidney function.\n\n**A. Stop spironolactone.** Her potassium is 4.4 mmol/L, and an MRA is started when eGFR is above 30 and potassium below 5.0 and stopped when potassium cannot be kept below 5.5. Spironolactone 12.5 mg is part of her mortality-lowering therapy and needs continued monitoring, not withdrawal.\n**B. Increase furosemide to twice daily.** Diuretics relieve congestion, and no data suggest that they improve survival. With clear lungs, no signs of fluid overload and a stable weight, there is no congestion to treat.\n**C. Reduce valsartan.** An ARB is given with caution when blood pressure is low, renal function is impaired or potassium is above 5.0; her pressure is 126/76 lying and standing and her potassium is normal. Cutting a mortality-reducing drug would not address the abnormal finding.\n**D. Hold digoxin, then restart at a lower dose.** Correct: hold digoxin until the level falls, restart at a reduced dose and recheck the level, aiming at 0.5–0.9 ng/mL; dose reductions are indicated for higher levels.\n\nTrap: 1.4 ng/mL is 'normal' on the laboratory sheet (0.8–2.0), but the heart-failure target is 0.5–0.9 ng/mL, and older patients with reduced kidney function can be toxic within the laboratory range.\n\nReference · Hazzard 8e, pp. 1181–1183. Harrison 22e, p. 1996. 2022 AHA/ACC/HFSA heart failure guideline (MRA recommendation; digoxin dosing). Ahmed et al., Eur Heart J 2006 (DIG serum digoxin analysis).",
+    "explanation": "Digoxin has a narrow therapeutic index and is cleared by the kidneys. In heart failure the aim is a low level: post hoc analyses of the DIG trial suggest low doses giving 0.5–0.9 ng/mL may be associated with better survival and fewer all-cause hospitalizations, whereas levels of 1.0 ng/mL or more reduced heart failure admissions with no effect on mortality, and current dosing aims at a serum concentration of 0.5 to under 0.9 ng/mL. In older patients 0.125 mg daily usually suffices with relatively normal renal function, less with renal impairment or a small body habitus, and older adults can develop toxicity even at 'therapeutic' levels; in DIG, digoxin was associated with higher mortality and hospitalization in women than in men. **A digoxin level of 1.4 ng/mL in an older woman with chronic kidney disease is above the heart-failure target of 0.5–0.9 ng/mL, so the drug is held and restarted at a lower dose.**\n\nFive days after a heart failure admission she is euvolemic (clear lungs, stable weight, no orthostatic drop), her potassium is 4.4 mmol/L and her rate is controlled at 77. The finding that needs action is a digoxin level of 1.4 ng/mL with a creatinine of 1.6 mg/dL: inside the laboratory range of 0.8–2.0 but well above the heart-failure target, in a 74-year-old woman with reduced kidney function.\n\n**A. Stop spironolactone.** Her potassium is 4.4 mmol/L, and an MRA is started when eGFR is above 30 and potassium below 5.0 and stopped when potassium cannot be kept below 5.5. Spironolactone 12.5 mg is part of her mortality-lowering therapy and needs continued monitoring, not withdrawal.\n**B. Increase furosemide to twice daily.** Diuretics relieve congestion, and no data suggest that they improve survival. With clear lungs, no signs of fluid overload and a stable weight, there is no congestion to treat.\n**C. Reduce valsartan.** An ARB is given with caution when blood pressure is low, renal function is impaired or potassium is above 5.0; her pressure is 126/76 lying and standing and her potassium is normal. Cutting a mortality-reducing drug would not address the abnormal finding.\n**D. Hold digoxin, then restart at a lower dose.** Correct: hold digoxin until the level falls, restart at a reduced dose and recheck the level, aiming at 0.5–0.9 ng/mL; dose reductions are indicated for higher levels.\n\nTrap: 1.4 ng/mL is 'normal' on the laboratory sheet (0.8–2.0), but the heart-failure target is 0.5–0.9 ng/mL, and older patients with reduced kidney function can be toxic within the laboratory range.\n\nReference · Hazzard 8e, pp. 1181–1183. Harrison 22e, p. 1996. 2022 AHA/ACC/HFSA heart failure guideline (MRA recommendation; digoxin dosing). Ahmed et al., Eur Heart J 2006 (DIG serum digoxin analysis). 2026 ESC heart failure guideline, section 6.1.2.2 (MRA safety).\n\nKey note: the MRA thresholds taught here are the 2022 AHA/ACC/HFSA ones (start at an eGFR above 30 mL/min/1.73 m² and a potassium below 5.0; stop when potassium cannot be kept below 5.5). The 2026 ESC heart failure guideline words it differently: caution when starting at an eGFR below 25 mL/min/1.73 m², where MRAs have not been tested, or a potassium of 5.0 mmol/L or more; with a potassium above 5.5 on treatment, recheck it first, then reduce the dose or stop the drug temporarily, and restart it once the hyperkalaemia resolves.",
     "ref": "Hazzard 7e · p. 1196-1197",
     "images": [],
     "topic": 18,
@@ -178453,7 +178458,7 @@
         ]
       },
       {
-        "text": "\nTrap: 1.4 ng/mL is 'normal' on the laboratory sheet (0.8–2.0), but the heart-failure target is 0.5–0.9 ng/mL, and older patients with reduced kidney function can be toxic within the laboratory range.\n\nReference · Hazzard 8e, pp. 1181–1183. Harrison 22e, p. 1996. 2022 AHA/ACC/HFSA heart failure guideline (MRA recommendation; digoxin dosing). Ahmed et al., Eur Heart J 2006 (DIG serum digoxin analysis)."
+        "text": "\nTrap: 1.4 ng/mL is 'normal' on the laboratory sheet (0.8–2.0), but the heart-failure target is 0.5–0.9 ng/mL, and older patients with reduced kidney function can be toxic within the laboratory range.\n\nReference · Hazzard 8e, pp. 1181–1183. Harrison 22e, p. 1996. 2022 AHA/ACC/HFSA heart failure guideline (MRA recommendation; digoxin dosing). Ahmed et al., Eur Heart J 2006 (DIG serum digoxin analysis). 2026 ESC heart failure guideline, section 6.1.2.2 (MRA safety).\n\nKey note: the MRA thresholds taught here are the 2022 AHA/ACC/HFSA ones (start at an eGFR above 30 mL/min/1.73 m² and a potassium below 5.0; stop when potassium cannot be kept below 5.5). The 2026 ESC heart failure guideline words it differently: caution when starting at an eGFR below 25 mL/min/1.73 m², where MRAs have not been tested, or a potassium of 5.0 mmol/L or more; with a potassium above 5.5 on treatment, recheck it first, then reduce the dose or stop the drug temporarily, and restart it once the hyperkalaemia resolves."
       }
     ]
   },
@@ -184856,7 +184861,10 @@
     "explanation": "Heparin-induced thrombocytopenia (HIT) is caused by antibodies, usually IgG, against neoantigens on platelet factor 4 (PF4) exposed when heparin binds it; the antibody–heparin–PF4 complexes bind platelet Fc receptors, so platelets are activated and consumed and the coagulation cascade drives arterial and venous thrombi, venous more often. It typically appears 5–14 days after heparin is started (earlier if heparin was given in the past 3 months), with a platelet count below 100,000/μL or a fall of 50% or more, and it is more common in surgical patients and with unfractionated heparin. **In HIT the falling platelet count heralds thrombosis, not bleeding, so a new thrombosis during the fall supports the diagnosis.** The 4Ts score (thrombocytopenia, timing, thrombosis, other causes) guides testing for heparin–PF4 antibodies, and the serotonin release assay is the most specific test.\n\nAfter valve surgery he received heparin, and his count fell from 247,000 to 87,000, more than half. Sepsis is a competing explanation, and in an intensive care unit the 4Ts tend to overdiagnose HIT; a new deep vein thrombosis is the finding that moves the probability toward HIT, because the disorder is prothrombotic.\n\n**A. Prolonged PTT.** Heparin itself prolongs the aPTT; subcutaneous prophylactic heparin is the commonest cause of an isolated prolonged aPTT in hospitalized patients. The aPTT therefore says nothing about HIT, which rests on the platelet course, thrombosis and antibody testing.\n**B. Platelet fall 48 hours after starting heparin.** HIT typically begins 5–14 days after heparin is started, and an earlier fall is expected when heparin was given within the past 3 months. With no heparin exposure in the past 3 months reported, a fall within two days points away from HIT, toward causes such as sepsis.\n**C. A new DVT.** Correct: HIT antibodies activate platelets and the coagulation cascade, producing venous (more often) and arterial thrombi. A new clot while the count falls is the thrombosis item of the 4Ts and strongly supports the diagnosis.\n**D. Anti-IIb/IIIa antibodies.** HIT antibodies target PF4 bound to heparin and are detected by heparin–PF4 immunoassays or platelet activation assays such as the serotonin release assay. Glycoprotein IIb/IIIa is the platelet receptor that binds fibrinogen for aggregation, not the HIT antigen.\n\nTrap: a low platelet count suggests bleeding, but HIT is prothrombotic; the clue is a new clot, not a long clotting time.\n\nReference · Hazzard 8e, pp. 1509, 1512, 1514–1515. Harrison 22e, pp. 923, 948, Table 123-3.",
     "ref": "GRS — Hematology — Thrombocytopenia",
     "images": [],
-    "topic": 38,
+    "topic": 25,
+    "topics": [
+      38
+    ],
     "law": false,
     "chapter": "96",
     "chapterTitle": "Coagulation Disorders",
@@ -256521,6 +256529,9 @@
     "ref": "Hazzard 8e Ch 63 · p990",
     "images": [],
     "topic": 6,
+    "topics": [
+      56
+    ],
     "law": false,
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
@@ -256615,6 +256626,9 @@
     "ref": "Hazzard 8e Ch 63 · p991",
     "images": [],
     "topic": 6,
+    "topics": [
+      56
+    ],
     "law": false,
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
