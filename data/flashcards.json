@@ -223,7 +223,7 @@
     "id": "ch55-fim-assistance",
     "chapter": "55",
     "front": "What does an item on the Functional Independence Measure tell the rehabilitation team about daily care?",
-    "back": "It grades the assistance required to perform that activity. Review individual items because transfers and self-care can improve while a loading restriction still limits walking. Hazzard’s rehabilitation assessment likewise records the level of help needed. Hazzard 8e, p. 821.",
+    "back": "It grades the assistance required to perform that activity, from 1 (total assistance) to 7 (complete independence) (Cournan 2011, p. 112; CMS IRF-PAI manual, p. III-9). Review individual items because transfers and self-care can improve while a loading restriction still limits walking. Hazzard’s rehabilitation assessment likewise records the level of assistance needed (Hazzard 8e, p. 821).",
     "page": 821,
     "anchor": "hl-u442",
     "questionIds": [
@@ -235,7 +235,7 @@
     "id": "ch55-apraxia",
     "chapter": "55",
     "front": "A stroke survivor understands the instruction and has sufficient strength but cannot demonstrate how to use a familiar object. What should be tested?",
-    "back": "Test praxis by asking the person to imitate or demonstrate a learned action. Difficulty planning and executing that action despite adequate strength and comprehension suggests apraxia. Hazzard 8e, p. 902.",
+    "back": "Test praxis by asking the person to imitate or demonstrate a learned action. Difficulty planning and executing that action despite adequate strength and comprehension suggests apraxia. Stroke Rehabilitation Clinician Handbook 2020, chapter 1, p. 15 (Hazzard 8e, p. 902, lists simulation of motor actions to test for apraxia).",
     "page": 902,
     "anchor": "hl-u845",
     "questionIds": [
@@ -8996,7 +8996,7 @@
     "id": "ch55-fim-mobility-and-supervision",
     "chapter": "55",
     "front": "A patient reaches FIM level 6 for walking and transfers, while problem-solving remains at level 2. What should the discharge plan account for?",
-    "back": "Level 6 means modified independence on those motor tasks. Limited problem-solving and memory can still make supervision necessary, and dressing or bathing may require hands-on help. Hazzard 8e, p. 821, related rehabilitation assessment; December 2021 Q56, FIM table on exam p. 23.",
+    "back": "Level 6 means modified independence on those motor tasks. Limited problem-solving and memory can still make supervision necessary, and dressing or bathing may require hands-on help. CMS IRF-PAI manual (2012), p. III-9; December 2021 Q56, FIM table on exam p. 23.",
     "page": 821,
     "anchor": "ch55-fim-safety",
     "sourceLabel": "Related rehabilitation assessment · p. 821",

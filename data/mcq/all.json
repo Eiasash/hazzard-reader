@@ -1447,7 +1447,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "The Barthel Index scores performance in ten basic daily activities, whereas the Functional Independence Measure (FIM) rates 18 motor and cognitive tasks across seven levels from total assistance to complete independence. **Barthel describes what the patient can perform in daily tasks, while FIM quantifies the burden of care another person must provide.**\n\n**A. Barthel was based on FIM.** Barthel came first; its coarser scoring can miss gains near the top of the scale, which was one reason FIM was developed.\n**B. FIM measures performance and Barthel measures burden of care.** This reverses the distinction: although both assess function, FIM grades the level of caregiver assistance across each task.\n**C. Barthel measures performance and FIM measures burden of care.** Two patients may both dress, yet one needs supervision and the other needs hands-on help; FIM distinguishes their assistance requirements.\n**D. Barthel is more reliable.** FIM has well-established interrater reliability and finer grading of assistance; a general reliability advantage for Barthel is not supported.\n\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, PMID 21675396. Hobart et al., Neurology 2001, pp. 639–644.",
+    "explanation": "The Barthel Index (1965) scores 10 activities (feeding, transfer, grooming, toileting, bathing, dressing, bowel and bladder continence, walking or wheelchair use, stairs) on a 0–100 total, from dependence to total independence; some consider it too simple and not responsive enough to measure rehabilitation outcomes. The Functional Independence Measure (FIM) was developed in 1984 to address those weaknesses: 18 items (13 motor, 5 cognitive), each rated on a 7-level scale from 1 (dependence) to 7 (independence), where each level quantifies the help another person must give. **The Barthel Index is characterized as measuring what the patient “can do”; the FIM is designed to measure “burden of care”, the type and amount of assistance needed to perform basic life activities.**\n\nThe question asks for the difference the two tools were built around. “Burden of care” is the FIM's stated purpose, because its levels grade how much assistance is needed; “can do” is the description attached to the simpler Barthel score.\n\n**A. Barthel was based on the FIM.** Reversed in time: the Barthel Index dates from 1965, and the FIM was developed in 1984 and released in 1987 to address the Barthel Index's weaknesses and give rehabilitation a universal language for function and outcomes.\n**B. FIM measures “can do”, Barthel measures burden of care.** The two purposes are swapped. Burden of care is the FIM's defining concept: its seven levels quantify the help required, and FIM scores correlate with the estimated hours of care a patient needs.\n**C. Barthel measures “can do”, FIM measures burden of care.** Each tool keeps its stated design: the Barthel Index sums independence across 10 activities, while the FIM grades the type and amount of assistance in 18, which is why it predicts the minutes and type of assistance and supervision needed.\n**D. Barthel is more reliable.** Not supported: compared with the Barthel Index and the Katz Index, the FIM scored highest in reliability, validity and responsiveness. The Barthel Index's advantage is simplicity: it is easier to administer and more widely used, especially in European rehabilitation.\n\nTrap: the two phrases are easy to swap; tie “burden of care” to the FIM's seven levels of assistance, and the Barthel Index to the simpler 10-item, 0–100 score.\n\nReference · Cournan M. Use of the Functional Independence Measure for outcomes measurement in acute inpatient rehabilitation. Rehabil Nurs 2011;36(3):111–117, pp. 112–114, Table 1. CMS IRF-PAI Training Manual (2012), section III, pp. III-1 and III-4. Barthel ADL Index and its guidelines (Mahoney and Barthel 1965), as reproduced in Acta Med Philipp 2024, Appendix A.\n\nKey note: Cournan describes the Barthel Index as measuring what a patient “can do”, but the Barthel Index's own guidelines say it records “what a patient does, not … what a patient could do”, and the FIM likewise records what the person actually does; the real difference is that the FIM grades the amount of help on seven levels.",
     "ref": "Use of the Functional Independence Measure",
     "images": [],
     "topic": 36,
@@ -1464,34 +1464,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Barthel was based on FIM.** Barthel came first; its coarser scoring can miss gains near the top of the scale, which was one reason FIM was developed."
+          "body": ". Barthel was based on the FIM.** Reversed in time: the Barthel Index dates from 1965, and the FIM was developed in 1984 and released in 1987 to address the Barthel Index's weaknesses and give rehabilitation a universal language for function and outcomes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". FIM measures performance and Barthel measures burden of care.** This reverses the distinction: although both assess function, FIM grades the level of caregiver assistance across each task."
+          "body": ". FIM measures “can do”, Barthel measures burden of care.** The two purposes are swapped. Burden of care is the FIM's defining concept: its seven levels quantify the help required, and FIM scores correlate with the estimated hours of care a patient needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Barthel measures performance and FIM measures burden of care.** Two patients may both dress, yet one needs supervision and the other needs hands-on help; FIM distinguishes their assistance requirements."
+          "body": ". Barthel measures “can do”, FIM measures burden of care.** Each tool keeps its stated design: the Barthel Index sums independence across 10 activities, while the FIM grades the type and amount of assistance in 18, which is why it predicts the minutes and type of assistance and supervision needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Barthel is more reliable.** FIM has well-established interrater reliability and finer grading of assistance; a general reliability advantage for Barthel is not supported."
+          "body": ". Barthel is more reliable.** Not supported: compared with the Barthel Index and the Katz Index, the FIM scored highest in reliability, validity and responsiveness. The Barthel Index's advantage is simplicity: it is easier to administer and more widely used, especially in European rehabilitation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The Barthel Index scores performance in ten basic daily activities, whereas the Functional Independence Measure (FIM) rates 18 motor and cognitive tasks across seven levels from total assistance to complete independence. **Barthel describes what the patient can perform in daily tasks, while FIM quantifies the burden of care another person must provide.**\n"
+        "text": "The Barthel Index (1965) scores 10 activities (feeding, transfer, grooming, toileting, bathing, dressing, bowel and bladder continence, walking or wheelchair use, stairs) on a 0–100 total, from dependence to total independence; some consider it too simple and not responsive enough to measure rehabilitation outcomes. The Functional Independence Measure (FIM) was developed in 1984 to address those weaknesses: 18 items (13 motor, 5 cognitive), each rated on a 7-level scale from 1 (dependence) to 7 (independence), where each level quantifies the help another person must give. **The Barthel Index is characterized as measuring what the patient “can do”; the FIM is designed to measure “burden of care”, the type and amount of assistance needed to perform basic life activities.**\n\nThe question asks for the difference the two tools were built around. “Burden of care” is the FIM's stated purpose, because its levels grade how much assistance is needed; “can do” is the description attached to the simpler Barthel score.\n"
       },
       {
         "options": [
@@ -1514,7 +1514,7 @@
         ]
       },
       {
-        "text": "\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, PMID 21675396. Hobart et al., Neurology 2001, pp. 639–644."
+        "text": "\nTrap: the two phrases are easy to swap; tie “burden of care” to the FIM's seven levels of assistance, and the Barthel Index to the simpler 10-item, 0–100 score.\n\nReference · Cournan M. Use of the Functional Independence Measure for outcomes measurement in acute inpatient rehabilitation. Rehabil Nurs 2011;36(3):111–117, pp. 112–114, Table 1. CMS IRF-PAI Training Manual (2012), section III, pp. III-1 and III-4. Barthel ADL Index and its guidelines (Mahoney and Barthel 1965), as reproduced in Acta Med Philipp 2024, Appendix A.\n\nKey note: Cournan describes the Barthel Index as measuring what a patient “can do”, but the Barthel Index's own guidelines say it records “what a patient does, not … what a patient could do”, and the FIM likewise records what the person actually does; the real difference is that the FIM grades the amount of help on seven levels."
       }
     ]
   },
@@ -12268,7 +12268,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "שיקום פעיל מחייב יציבות רפואית המאפשרת למטופל לעמוד במאמץ הטיפולי. קוצר נשימה במנוחה עד כדי חוסר יכולת להשלים משפט, לצד בצקת ניכרת וצורך במשתנים במינון גבוה, מעידים על אי־ספיקת לב בלתי מאוזנת, ולכן **קוצר הנשימה מונע כעת אישור להעברה לשיקום** עד להתייצבות המצב הרפואי.\n\n**א. קוצר נשימה עם חוסר יכולת להשלים משפט.** זהו ביטוי למחלה חריפה לא מאוזנת המגבילה אפילו מאמץ קל ומונעת תרגול שיקומי בטוח.\n**ב. פצע לחץ בדרגה 3.** הפצע מחייב טיפול והפחתת לחץ מהעקב, אך דרגת הפצע כשלעצמה אינה התוויית נגד לשיקום כאשר ניתן להתאמן בבטחה.\n**ג. רקע של ירידה קוגניטיבית.** המטופל מדבר לעניין ומשתף פעולה, ולכן היכולת הנוכחית ללמוד ולשתף פעולה היא הקובעת.\n**ד. איסור דריכה על רגל שמאל.** ניתן להתאים את תוכנית השיקום להגבלת הדריכה, למשל בתרגול מעברים ותפקוד בישיבה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.2–5.3, עמ׳ 4.",
+    "explanation": "שלושה קווים מנחים מכריעים אם לתת שיקום. מצב ויציבות רפואית: בעיות חריפות חמורות שמונעות מאמץ שיקומי, כמו זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף או קריש ורידי עמוק, נשקלות כהתוויות נגד, ובתום האירוע החריף נעשית הערכה מחודשת. תפקוד קודם: מגבלות קודמות אינן התוויית נגד אם אפשר להחזיר את המטופל לתפקודו הקודם או לשפרו במידה משמעותית. שיתוף פעולה ויכולת למידה: נותנים שיקום גם בירידה קוגניטיבית, בתנאי שהמטופל משתף פעולה ברמה שמאפשרת שיקום. שלושה מצבים אינם מונעים ואינם דוחים שיקום: פצע לחץ שאינו מונע את הטיפול, הגבלה זמנית כמו עיכוב דריכה, והזנה בזונדה או בגסטרוסטום שאינה מונעת את הטיפול. **מה שמונע כרגע מעבר לשיקום הוא בעיה רפואית חריפה וחמורה שמונעת מאמץ; כשהיא חולפת, מעריכים מחדש.**\n\nהרמזים בשאלה: מתנשם בשכיבה עם ראש מורם ואינו מסוגל להשלים משפט, בצקת גומתית ניכרת ומשתנים במינון גבוה – אי־ספיקת לב שעדיין אינה מאוזנת, כלומר מצב קרדיאלי חריף שמונע מאמץ. הערכת הפוטנציאל השיקומי נעשית כשהמחלה החריפה חלפה, וחוסר יציבות המודינמית עלול להפוך תרגול ללא בטוח. לעומת זאת, הוא מדבר לעניין ומשתף פעולה, ושאר הממצאים מופיעים במפורש כמצבים שאינם שוללים שיקום.\n\n**א. קוצר נשימה עם חוסר יכולת להשלים משפט.** זהו ביטוי למצב קרדיאלי חריף: קוצר נשימה במנוחה מונע אפילו מאמץ קל, ולכן הוא התוויית נגד בשלב זה. ההתוויה זמנית: כשאי־הספיקה תתאזן, מעריכים אותו מחדש לשיקום.\n**ב. פצע לחץ דרגה שלוש.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה, ודרגת הפצע אינה הקריטריון. מטפלים בו ומורידים לחץ מהעקב במסגרת השיקומית; הוא היה מעכב רק אילו מנע את התרגול בפועל.\n**ג. רקע של ירידה קוגניטיבית.** נותנים שיקום גם בירידה קוגניטיבית, בתנאי שהמטופל מסוגל לשתף פעולה ברמה שמאפשרת שיקום, והוא מדבר לעניין ומשתף פעולה. ירידה קוגניטיבית עשויה רק לצמצם את היעדים ולחייב התערבויות שנשענות על מיומנויות קיימות ואינן דורשות שימור למידה.\n**ד. איסור דריכה על רגל שמאל.** הגבלה זמנית כמו עיכוב דריכה אינה סיבה לאי הפניה. מטופל מעוכב דריכה מופנה דווקא לשיקום באשפוז, אלא אם הסכים לשיקום בקהילה ושירותי הקהילה נותנים מענה מיטבי.\n\nמלכודת: פצע לחץ, ירידה קוגניטיבית ואיסור דריכה נראים כמו ״חולה מורכב מדי לשיקום״, אבל שלושתם מופיעים כמצבים שאינם שוללים שיקום; מה שמעכב הוא חוסר היציבות הרפואית.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.5 (עמ׳ 4, 6). Hazzard 8e, עמ׳ 821, טבלאות 55-2 ו־55-3.",
     "ref": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
     "images": [],
     "topic": 36,
@@ -12285,34 +12285,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". קוצר נשימה עם חוסר יכולת להשלים משפט.** זהו ביטוי למחלה חריפה לא מאוזנת המגבילה אפילו מאמץ קל ומונעת תרגול שיקומי בטוח."
+          "body": ". קוצר נשימה עם חוסר יכולת להשלים משפט.** זהו ביטוי למצב קרדיאלי חריף: קוצר נשימה במנוחה מונע אפילו מאמץ קל, ולכן הוא התוויית נגד בשלב זה. ההתוויה זמנית: כשאי־הספיקה תתאזן, מעריכים אותו מחדש לשיקום."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". פצע לחץ בדרגה 3.** הפצע מחייב טיפול והפחתת לחץ מהעקב, אך דרגת הפצע כשלעצמה אינה התוויית נגד לשיקום כאשר ניתן להתאמן בבטחה."
+          "body": ". פצע לחץ דרגה שלוש.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה, ודרגת הפצע אינה הקריטריון. מטפלים בו ומורידים לחץ מהעקב במסגרת השיקומית; הוא היה מעכב רק אילו מנע את התרגול בפועל."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". רקע של ירידה קוגניטיבית.** המטופל מדבר לעניין ומשתף פעולה, ולכן היכולת הנוכחית ללמוד ולשתף פעולה היא הקובעת."
+          "body": ". רקע של ירידה קוגניטיבית.** נותנים שיקום גם בירידה קוגניטיבית, בתנאי שהמטופל מסוגל לשתף פעולה ברמה שמאפשרת שיקום, והוא מדבר לעניין ומשתף פעולה. ירידה קוגניטיבית עשויה רק לצמצם את היעדים ולחייב התערבויות שנשענות על מיומנויות קיימות ואינן דורשות שימור למידה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". איסור דריכה על רגל שמאל.** ניתן להתאים את תוכנית השיקום להגבלת הדריכה, למשל בתרגול מעברים ותפקוד בישיבה."
+          "body": ". איסור דריכה על רגל שמאל.** הגבלה זמנית כמו עיכוב דריכה אינה סיבה לאי הפניה. מטופל מעוכב דריכה מופנה דווקא לשיקום באשפוז, אלא אם הסכים לשיקום בקהילה ושירותי הקהילה נותנים מענה מיטבי."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "שיקום פעיל מחייב יציבות רפואית המאפשרת למטופל לעמוד במאמץ הטיפולי. קוצר נשימה במנוחה עד כדי חוסר יכולת להשלים משפט, לצד בצקת ניכרת וצורך במשתנים במינון גבוה, מעידים על אי־ספיקת לב בלתי מאוזנת, ולכן **קוצר הנשימה מונע כעת אישור להעברה לשיקום** עד להתייצבות המצב הרפואי.\n"
+        "text": "שלושה קווים מנחים מכריעים אם לתת שיקום. מצב ויציבות רפואית: בעיות חריפות חמורות שמונעות מאמץ שיקומי, כמו זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף או קריש ורידי עמוק, נשקלות כהתוויות נגד, ובתום האירוע החריף נעשית הערכה מחודשת. תפקוד קודם: מגבלות קודמות אינן התוויית נגד אם אפשר להחזיר את המטופל לתפקודו הקודם או לשפרו במידה משמעותית. שיתוף פעולה ויכולת למידה: נותנים שיקום גם בירידה קוגניטיבית, בתנאי שהמטופל משתף פעולה ברמה שמאפשרת שיקום. שלושה מצבים אינם מונעים ואינם דוחים שיקום: פצע לחץ שאינו מונע את הטיפול, הגבלה זמנית כמו עיכוב דריכה, והזנה בזונדה או בגסטרוסטום שאינה מונעת את הטיפול. **מה שמונע כרגע מעבר לשיקום הוא בעיה רפואית חריפה וחמורה שמונעת מאמץ; כשהיא חולפת, מעריכים מחדש.**\n\nהרמזים בשאלה: מתנשם בשכיבה עם ראש מורם ואינו מסוגל להשלים משפט, בצקת גומתית ניכרת ומשתנים במינון גבוה – אי־ספיקת לב שעדיין אינה מאוזנת, כלומר מצב קרדיאלי חריף שמונע מאמץ. הערכת הפוטנציאל השיקומי נעשית כשהמחלה החריפה חלפה, וחוסר יציבות המודינמית עלול להפוך תרגול ללא בטוח. לעומת זאת, הוא מדבר לעניין ומשתף פעולה, ושאר הממצאים מופיעים במפורש כמצבים שאינם שוללים שיקום.\n"
       },
       {
         "options": [
@@ -12335,7 +12335,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.2–5.3, עמ׳ 4."
+        "text": "\nמלכודת: פצע לחץ, ירידה קוגניטיבית ואיסור דריכה נראים כמו ״חולה מורכב מדי לשיקום״, אבל שלושתם מופיעים כמצבים שאינם שוללים שיקום; מה שמעכב הוא חוסר היציבות הרפואית.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.2, 5.3 ו־7.5 (עמ׳ 4, 6). Hazzard 8e, עמ׳ 821, טבלאות 55-2 ו־55-3."
       }
     ]
   },
@@ -14944,7 +14944,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "לאחר ניתוח בודקים אם מחלה חריפה מונעת מאמץ, אם המטופל מסכים לטיפול ואם הוא יכול להשתתף בו. פצע לחץ והזנה בזונדה אינם קובעים לבדם את מסגרת ההמשך.\n\n**ניתן לקבלו לשיקום כשהוא יציב ומסוגל לשתף פעולה במידה המאפשרת תרגול. אם זיהום חריף מונע מאמץ, דוחים את ההעברה ובודקים אותו שוב לאחר התייצבותו.**\n\n**א. סיעוד מורכב בלבד בגלל פצע לחץ.** פצע בדרגה 3 דורש טיפול והפחתת לחץ, אך אינו שולל שיקום אם ניתן להתאמן בלי לפגוע בריפויו.\n**ב. גמילה מזונדה כתנאי לקבלה.** ניתן לשקם מטופל המוזן בזונדה כאשר מצבו יציב וההזנה אינה מפריעה לתוכנית השיקום.\n**ג. המתנה עד להתנרמלות מדדי הדלקת.** זיהום חריף המונע מאמץ מצדיק דחייה. ריכוז החלבון המגיב לדלקת (CRP) וספירת הליקוציטים עשויים להישאר מוגברים גם כשהמטופל כבר מסוגל להתאמן.\n**ד. קבלה בהסכמה ובשיתוף פעולה.** בהנחה של יציבות רפואית, בודקים אם שיתוף הפעולה מספיק להשגת יעדים מעשיים ומתאימים את התוכנית ליכולתו.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.2–5.4, עמ׳ 4.\n\nKey note: ההתאמה לשיקום נבחנת מחדש כאשר חולפת המחלה החריפה המונעת מאמץ. אין דרישה שמדדי הדלקת יחזרו לטווח התקין לפני קבלה לשיקום.",
+    "explanation": "אחרי ניתוח דחוף בודקים שלושה דברים. האם בעיה חריפה וחמורה עדיין מונעת מאמץ שיקומי: זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף או קריש ורידי עמוק נשקלים כהתוויות נגד, ובתום האירוע החריף נעשית הערכה מחודשת; זיהום חריף עלול לגרום לבלבול, עייפות או תת־לחץ דם, ולכן הוא מהמצבים שבגללם ייתכן שיש לדחות שיקום עד שיחלוף. האם המטופל מסכים: הטיפול השיקומי ניתן בפועל רק אחרי הסכמה מדעת. והאם הוא משתף פעולה ברמה שמאפשרת שיקום. פצע לחץ, והזנה בזונדה או בגסטרוסטום, אינם מונעים ואינם דוחים הפניה כל עוד אינם מונעים את ביצוע הטיפול. **ההכרעה תלויה בחלוף הבעיה החריפה ובהסכמה ושיתוף פעולה; פצע הלחץ והזונדה אינם קובעים את המסגרת.**\n\nהרמזים בשאלה: כריתת כיס מרה דחופה עם לויקוציטים 11,400 ו־CRP 13 – ייתכן שהתהליך הדלקתי שאחרי הניתוח עדיין פעיל, ואז ההתאמה לשיקום נבחנת כשהוא חולף; מוזן בזונדה ופצע לחץ דרגה שלוש – שניהם מצבים שאינם מונעים שיקום; משתף פעולה חלקית – זה התנאי שיש לבדוק. שתי ההמלצות שמבטאות את התנאים האלה, המתנה לחלוף התהליך הדלקתי וקבלה בתנאי הסכמה ושיתוף פעולה, תואמות שתיהן את הכללים.\n\n**א. סיעוד מורכב בלבד בגלל פצע לחץ.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה למסגרת שיקומית. פצע לחץ בדרגה שלוש עד ארבע אכן מופיע בהגדרת ״סיעודי מורכב״, אבל רק אצל מי שכבר מוגדר סיעודי או תשוש נפש באופן קבוע, והוא אינו כזה.\n**ב. גמילה מזונדה כתנאי לקבלה.** הזנה אנטרלית בזונדה או בגסטרוסטום שאינה מונעת את ביצוע הטיפול השיקומי אינה התוויית נגד, וצוות השיקום כולל שיקום בדיבור ובבליעה ותזונה. גמילה היא אולי יעד, לא תנאי קבלה.\n**ג. המתנה להתנרמלות מדדי הדלקת ואז קבלה.** זיהום אקוטי חריף נשקל כהתוויית נגד, ובתום האירוע החריף מעריכים מחדש; המתנה עד שהתהליך הדלקתי חולף מבטאת את הכלל הזה. הקריטריון עצמו קליני, שהבעיה החריפה כבר אינה מונעת מאמץ, ולא ערך מעבדה מסוים.\n**ד. קבלה בתנאי שמסכים ומשתף פעולה.** שיקום ניתן רק בהסכמה מדעת, ונותנים אותו גם בירידה קוגניטיבית בתנאי שהמטופל משתף פעולה ברמה שמאפשרת שיקום. כשהוא יציב, הזונדה ופצע הלחץ אינם מונעים את קבלתו.\n\nמלכודת: פצע לחץ וזונדה מושכים לסיעוד מורכב או לדחייה; הם אינם מונעים שיקום, ומה שקובע הוא סיום הבעיה החריפה, הסכמה ושיתוף פעולה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 4.3, 5.2, 5.3 ו־8.2 (עמ׳ 3–4, 6). Hazzard 8e, עמ׳ 821, טבלה 55-2.\n\nהערת מפתח: ההתאמה לשיקום נבחנת מחדש כאשר חולפת המחלה החריפה המונעת מאמץ; החוזר קושר את המועד לתום האירוע החריף (סעיף 5.2א) ואינו מזכיר מדדי מעבדה, ואין בו דרישה שמדדי הדלקת יחזרו לטווח התקין לפני קבלה לשיקום.",
     "ref": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
     "images": [],
     "topic": 36,
@@ -14973,34 +14973,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". סיעוד מורכב בלבד בגלל פצע לחץ.** פצע בדרגה 3 דורש טיפול והפחתת לחץ, אך אינו שולל שיקום אם ניתן להתאמן בלי לפגוע בריפויו."
+          "body": ". סיעוד מורכב בלבד בגלל פצע לחץ.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה למסגרת שיקומית. פצע לחץ בדרגה שלוש עד ארבע אכן מופיע בהגדרת ״סיעודי מורכב״, אבל רק אצל מי שכבר מוגדר סיעודי או תשוש נפש באופן קבוע, והוא אינו כזה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". גמילה מזונדה כתנאי לקבלה.** ניתן לשקם מטופל המוזן בזונדה כאשר מצבו יציב וההזנה אינה מפריעה לתוכנית השיקום."
+          "body": ". גמילה מזונדה כתנאי לקבלה.** הזנה אנטרלית בזונדה או בגסטרוסטום שאינה מונעת את ביצוע הטיפול השיקומי אינה התוויית נגד, וצוות השיקום כולל שיקום בדיבור ובבליעה ותזונה. גמילה היא אולי יעד, לא תנאי קבלה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". המתנה עד להתנרמלות מדדי הדלקת.** זיהום חריף המונע מאמץ מצדיק דחייה. ריכוז החלבון המגיב לדלקת (CRP) וספירת הליקוציטים עשויים להישאר מוגברים גם כשהמטופל כבר מסוגל להתאמן."
+          "body": ". המתנה להתנרמלות מדדי הדלקת ואז קבלה.** זיהום אקוטי חריף נשקל כהתוויית נגד, ובתום האירוע החריף מעריכים מחדש; המתנה עד שהתהליך הדלקתי חולף מבטאת את הכלל הזה. הקריטריון עצמו קליני, שהבעיה החריפה כבר אינה מונעת מאמץ, ולא ערך מעבדה מסוים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". קבלה בהסכמה ובשיתוף פעולה.** בהנחה של יציבות רפואית, בודקים אם שיתוף הפעולה מספיק להשגת יעדים מעשיים ומתאימים את התוכנית ליכולתו."
+          "body": ". קבלה בתנאי שמסכים ומשתף פעולה.** שיקום ניתן רק בהסכמה מדעת, ונותנים אותו גם בירידה קוגניטיבית בתנאי שהמטופל משתף פעולה ברמה שמאפשרת שיקום. כשהוא יציב, הזונדה ופצע הלחץ אינם מונעים את קבלתו."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "לאחר ניתוח בודקים אם מחלה חריפה מונעת מאמץ, אם המטופל מסכים לטיפול ואם הוא יכול להשתתף בו. פצע לחץ והזנה בזונדה אינם קובעים לבדם את מסגרת ההמשך.\n\n**ניתן לקבלו לשיקום כשהוא יציב ומסוגל לשתף פעולה במידה המאפשרת תרגול. אם זיהום חריף מונע מאמץ, דוחים את ההעברה ובודקים אותו שוב לאחר התייצבותו.**\n"
+        "text": "אחרי ניתוח דחוף בודקים שלושה דברים. האם בעיה חריפה וחמורה עדיין מונעת מאמץ שיקומי: זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף או קריש ורידי עמוק נשקלים כהתוויות נגד, ובתום האירוע החריף נעשית הערכה מחודשת; זיהום חריף עלול לגרום לבלבול, עייפות או תת־לחץ דם, ולכן הוא מהמצבים שבגללם ייתכן שיש לדחות שיקום עד שיחלוף. האם המטופל מסכים: הטיפול השיקומי ניתן בפועל רק אחרי הסכמה מדעת. והאם הוא משתף פעולה ברמה שמאפשרת שיקום. פצע לחץ, והזנה בזונדה או בגסטרוסטום, אינם מונעים ואינם דוחים הפניה כל עוד אינם מונעים את ביצוע הטיפול. **ההכרעה תלויה בחלוף הבעיה החריפה ובהסכמה ושיתוף פעולה; פצע הלחץ והזונדה אינם קובעים את המסגרת.**\n\nהרמזים בשאלה: כריתת כיס מרה דחופה עם לויקוציטים 11,400 ו־CRP 13 – ייתכן שהתהליך הדלקתי שאחרי הניתוח עדיין פעיל, ואז ההתאמה לשיקום נבחנת כשהוא חולף; מוזן בזונדה ופצע לחץ דרגה שלוש – שניהם מצבים שאינם מונעים שיקום; משתף פעולה חלקית – זה התנאי שיש לבדוק. שתי ההמלצות שמבטאות את התנאים האלה, המתנה לחלוף התהליך הדלקתי וקבלה בתנאי הסכמה ושיתוף פעולה, תואמות שתיהן את הכללים.\n"
       },
       {
         "options": [
@@ -15023,7 +15023,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.2–5.4, עמ׳ 4.\n\nKey note: ההתאמה לשיקום נבחנת מחדש כאשר חולפת המחלה החריפה המונעת מאמץ. אין דרישה שמדדי הדלקת יחזרו לטווח התקין לפני קבלה לשיקום."
+        "text": "\nמלכודת: פצע לחץ וזונדה מושכים לסיעוד מורכב או לדחייה; הם אינם מונעים שיקום, ומה שקובע הוא סיום הבעיה החריפה, הסכמה ושיתוף פעולה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 4.3, 5.2, 5.3 ו־8.2 (עמ׳ 3–4, 6). Hazzard 8e, עמ׳ 821, טבלה 55-2.\n\nהערת מפתח: ההתאמה לשיקום נבחנת מחדש כאשר חולפת המחלה החריפה המונעת מאמץ; החוזר קושר את המועד לתום האירוע החריף (סעיף 5.2א) ואינו מזכיר מדדי מעבדה, ואין בו דרישה שמדדי הדלקת יחזרו לטווח התקין לפני קבלה לשיקום."
       }
     ]
   },
@@ -22115,7 +22115,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "המלצה לשיקום מחברת בין הירידה בתפקוד, היכולת ללמוד ולהשתתף והיעדים שניתן להשיג. **ההחלטה על מתן שיקום רפואי ויעדיו נקבעת בידי רופא מומחה בגריאטריה או רופא מומחה בשיקום**, בהתייעצות עם נציג הצוות הרב־מקצועי ובשיתוף המטופל ומשפחתו.\n\n**א. מימון בידי הביטוח הלאומי.** שיקום רפואי ניתן באחריות קופת החולים; גמלת סיעוד מסייעת בתפקוד בבית ואינה מממנת אשפוז שיקומי.\n**ב. מגבלות קודמות שוללות שיקום.** תפקוד קודם מסייע בקביעת יעד מציאותי, וגם מי שנזקק בעבר לעזרה עשוי להשיב יכולת שאבדה באשפוז.\n**ג. דחיית דריכה מונעת הפניה.** איסור דריכה זמני מאפשר תוכנית שיקום מותאמת, כגון תרגול מעברים ותפקוד בישיבה.\n**ד. החלטה בידי גריאטר.** מומחה בגריאטריה או מומחה בשיקום מעריך את הפוטנציאל השיקומי וקובע את ההמלצה והיעדים עם הצוות.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 4.1, 5.2–5.3 ו־6.3, עמ׳ 3–5.",
+    "explanation": "שיקום תפקודי הוא טיפול רפואי שנותן צוות רב־מקצועי בראשותו ובאחריותו של רופא מומחה בגריאטריה בעל ניסיון בהערכת תפקוד ופוטנציאל שיקומי, או של רופא מומחה בשיקום. האחריות למתן השיקום חלה על הגורם המבטח, כלומר קופת החולים, לפי התוספת השנייה לחוק ביטוח בריאות ממלכתי, והטיפול ניתן בפועל רק אחרי הסכמה מדעת של המטופל, אפוטרופסו או בני משפחתו. בבית החולים, ההחלטה על מתן שיקום ויעדיו נקבעת בידי רופא מומחה בגריאטריה או מומחה בשיקום, מבית החולים או יועץ לו, בהתייעצות עם נציג הצוות הרב־מקצועי (סיעוד, עבודה סוציאלית, פיזיותרפיה, ריפוי בעיסוק, קלינאי תקשורת), בשיתוף המטופל ומשפחתו, וכל החלטה חייבת להיות מנומקת ומתועדת. **ההחלטה על מתן שיקום ויעדיו היא של מומחה בגריאטריה או בשיקום, והאחריות לתת אותו היא של קופת החולים.**\n\nהשאלה בודקת את תוכן אמות המידה עצמן. שלוש מהתשובות הופכות כללים מפורשים: מי אחראי למימון, האם מגבלה קודמת שוללת שיקום, והאם עיכוב דריכה מונע הפניה. רק קביעת השיקום ויעדיו בידי מומחה בגריאטריה תואמת אותם.\n\n**א. מימון בידי הביטוח הלאומי כחלק מחוק סיעוד.** האחריות למתן שיקום חלה על קופות החולים לפי חוק ביטוח בריאות ממלכתי. חוק ביטוח סיעוד מופיע רק בהמלצות שבסיום השיקום, כאחד הגורמים המסייעים בקהילה לצד שירותי הרווחה, ולא כמקור מימון לאשפוז שיקומי.\n**ב. מגבלות קודמות שוללות שיקום.** הפוך: קיומן של מגבלות קודמות בתפקוד אינו התוויית נגד, כאשר הרופא מעריך שאפשר להחזיר את המטופל לתפקודו הקודם או לשפר את תפקודו במידה משמעותית. התפקוד הקודם משמש לקביעת היעדים, לא לשלילת השיקום.\n**ג. עיכוב דריכה מונע הפניה.** הגבלה זמנית כמו הנחיה לעיכוב דריכה אחרי ניתוח אינה סיבה לאי הפניה למסגרת שיקומית. להפך: מטופל מעוכב דריכה מופנה לשיקום באשפוז, אלא אם הסכים לשיקום בקהילה ושירותי הקהילה נותנים מענה מיטבי.\n**ד. ההחלטה בידי מומחה בגריאטריה.** מומחה בגריאטריה (או מומחה בשיקום) מחליט על מתן השיקום ועל יעדיו אחרי התייעצות עם הצוות. גם נציג הקופה שבוחן את ההמלצה הוא מומחה בגריאטריה או בשיקום, וכל סטייה מהמלצת בית החולים מחייבת נימוק מפורט ותוכנית חלופית; אותם מומחים מוסמכים גם להגדיר מטופל כ״שיקומי״.\n\nמלכודת: ״ביטוח לאומי״ ו״חוק סיעוד״ נשמעים כמו מימון של טיפול בזקן, אבל שיקום רפואי הוא שירות של קופת החולים לפי חוק ביטוח בריאות ממלכתי.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 3.1, 4.1, 4.3, 5.2, 5.3, 6.3, 6.6, 7.5 ו־11.2.2. חוזר מינהל רפואה 26/2010, סעיף 3.",
     "ref": "שיקום רפואי לקשיש",
     "images": [],
     "topic": 36,
@@ -22132,34 +22132,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". מימון בידי הביטוח הלאומי.** שיקום רפואי ניתן באחריות קופת החולים; גמלת סיעוד מסייעת בתפקוד בבית ואינה מממנת אשפוז שיקומי."
+          "body": ". מימון בידי הביטוח הלאומי כחלק מחוק סיעוד.** האחריות למתן שיקום חלה על קופות החולים לפי חוק ביטוח בריאות ממלכתי. חוק ביטוח סיעוד מופיע רק בהמלצות שבסיום השיקום, כאחד הגורמים המסייעים בקהילה לצד שירותי הרווחה, ולא כמקור מימון לאשפוז שיקומי."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". מגבלות קודמות שוללות שיקום.** תפקוד קודם מסייע בקביעת יעד מציאותי, וגם מי שנזקק בעבר לעזרה עשוי להשיב יכולת שאבדה באשפוז."
+          "body": ". מגבלות קודמות שוללות שיקום.** הפוך: קיומן של מגבלות קודמות בתפקוד אינו התוויית נגד, כאשר הרופא מעריך שאפשר להחזיר את המטופל לתפקודו הקודם או לשפר את תפקודו במידה משמעותית. התפקוד הקודם משמש לקביעת היעדים, לא לשלילת השיקום."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". דחיית דריכה מונעת הפניה.** איסור דריכה זמני מאפשר תוכנית שיקום מותאמת, כגון תרגול מעברים ותפקוד בישיבה."
+          "body": ". עיכוב דריכה מונע הפניה.** הגבלה זמנית כמו הנחיה לעיכוב דריכה אחרי ניתוח אינה סיבה לאי הפניה למסגרת שיקומית. להפך: מטופל מעוכב דריכה מופנה לשיקום באשפוז, אלא אם הסכים לשיקום בקהילה ושירותי הקהילה נותנים מענה מיטבי."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". החלטה בידי גריאטר.** מומחה בגריאטריה או מומחה בשיקום מעריך את הפוטנציאל השיקומי וקובע את ההמלצה והיעדים עם הצוות."
+          "body": ". ההחלטה בידי מומחה בגריאטריה.** מומחה בגריאטריה (או מומחה בשיקום) מחליט על מתן השיקום ועל יעדיו אחרי התייעצות עם הצוות. גם נציג הקופה שבוחן את ההמלצה הוא מומחה בגריאטריה או בשיקום, וכל סטייה מהמלצת בית החולים מחייבת נימוק מפורט ותוכנית חלופית; אותם מומחים מוסמכים גם להגדיר מטופל כ״שיקומי״."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "המלצה לשיקום מחברת בין הירידה בתפקוד, היכולת ללמוד ולהשתתף והיעדים שניתן להשיג. **ההחלטה על מתן שיקום רפואי ויעדיו נקבעת בידי רופא מומחה בגריאטריה או רופא מומחה בשיקום**, בהתייעצות עם נציג הצוות הרב־מקצועי ובשיתוף המטופל ומשפחתו.\n"
+        "text": "שיקום תפקודי הוא טיפול רפואי שנותן צוות רב־מקצועי בראשותו ובאחריותו של רופא מומחה בגריאטריה בעל ניסיון בהערכת תפקוד ופוטנציאל שיקומי, או של רופא מומחה בשיקום. האחריות למתן השיקום חלה על הגורם המבטח, כלומר קופת החולים, לפי התוספת השנייה לחוק ביטוח בריאות ממלכתי, והטיפול ניתן בפועל רק אחרי הסכמה מדעת של המטופל, אפוטרופסו או בני משפחתו. בבית החולים, ההחלטה על מתן שיקום ויעדיו נקבעת בידי רופא מומחה בגריאטריה או מומחה בשיקום, מבית החולים או יועץ לו, בהתייעצות עם נציג הצוות הרב־מקצועי (סיעוד, עבודה סוציאלית, פיזיותרפיה, ריפוי בעיסוק, קלינאי תקשורת), בשיתוף המטופל ומשפחתו, וכל החלטה חייבת להיות מנומקת ומתועדת. **ההחלטה על מתן שיקום ויעדיו היא של מומחה בגריאטריה או בשיקום, והאחריות לתת אותו היא של קופת החולים.**\n\nהשאלה בודקת את תוכן אמות המידה עצמן. שלוש מהתשובות הופכות כללים מפורשים: מי אחראי למימון, האם מגבלה קודמת שוללת שיקום, והאם עיכוב דריכה מונע הפניה. רק קביעת השיקום ויעדיו בידי מומחה בגריאטריה תואמת אותם.\n"
       },
       {
         "options": [
@@ -22182,7 +22182,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 4.1, 5.2–5.3 ו־6.3, עמ׳ 3–5."
+        "text": "\nמלכודת: ״ביטוח לאומי״ ו״חוק סיעוד״ נשמעים כמו מימון של טיפול בזקן, אבל שיקום רפואי הוא שירות של קופת החולים לפי חוק ביטוח בריאות ממלכתי.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 3.1, 4.1, 4.3, 5.2, 5.3, 6.3, 6.6, 7.5 ו־11.2.2. חוזר מינהל רפואה 26/2010, סעיף 3."
       }
     ]
   },
@@ -51141,7 +51141,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Normal voluntary muscle contraction recruits smaller, fatigue-resistant motor units first, followed by larger fatigable units. Neuromuscular electrical stimulation reverses this recruitment order.\n\n**Because electrical stimulation recruits larger-diameter fatigable motor units first, muscle fatigue develops rapidly unless adequate rest periods are provided and contraction duration and frequency are limited.**\n\n**A. Smaller fatigue-resistant units are usually recruited before larger units during stimulation.** That is the usual order during voluntary contraction. Electrical stimulation preferentially recruits larger, more fatigable units.\n**B.** Electrical stimulation recruits the larger-diameter, fatigable fibers first, so fatigue sets in fairly quickly; adequate rest periods and limiting the duration and frequency of contractions lessen it.\n**C. Rest can improve recruitment by increasing the current at a fixed stimulator setting.** Rest allows fatigued muscle to recover. It does not increase the current delivered at the same setting.\n**D. Rest can prevent early recruitment of large motor units in the next contraction.** Rest limits the consequences of early recruitment of fatigable units. It does not reverse the stimulation recruitment order.\n\nReference · Hazzard 8e, p. 826.",
+    "explanation": "Neuromuscular electrical stimulation activates a muscle toward a functional goal: after stroke it can contract the tibialis anterior to prevent foot drop during the swing phase of gait, or the quadriceps at heel strike, and after knee surgery it can retrain a quadriceps that pain or effusion has switched off. In a voluntary contraction the small, fatigue-resistant motor units are recruited first and the larger, fatigable units only later. Electrical stimulation does not keep that order: fatigable fibers are recruited from the first contraction. **Electrically stimulated muscle therefore fatigues quickly, and adequate rest periods with limits on the duration and frequency of contractions are the strategies that lessen the fatigue.**\n\nThe vignette names the goal (foot drop, so the tibialis anterior during swing) and asks why rest is built in. Rest answers the one predictable problem of stimulation, early fatigue of the recruited motor units; it does not change the current or the way the next pulse recruits.\n\n**A. Small fatigue-resistant units first during stimulation.** That is the order of a voluntary contraction. Stimulation loses it, which is exactly why the stimulated muscle tires faster than in voluntary effort; the statement would be right for an active exercise.\n**B. Fatigable units recruited electrically exhaust the muscle.** Because stimulation drives fatigable motor units from the start, fatigue occurs fairly quickly; rest periods and shorter, less frequent contractions lessen it and keep the contractions useful for gait training.\n**C. Rest raises the current at a fixed setting.** The stimulator's setting, not rest, determines the current delivered. Rest is a strategy against fatigue: it gives the fatigued muscle time to recover.\n**D. Rest prevents early large-unit recruitment next time.** Rest does not change how the next pulse recruits motor units; the recruitment pattern belongs to electrical activation itself. Rest only lets the fatigued units recover before the next contraction.\n\nTrap: two distractors make rest act on the stimulator or on the recruitment pattern; rest acts only on the consequence of that pattern, fatigue.\n\nReference · Hazzard 8e, p. 826. Gregory and Bickel, Phys Ther 2005 (PMID 15794706). Bickel, Gregory and Dean, Eur J Appl Physiol 2011 (PMID 21870119).\n\nKey note: Hazzard p. 826 says electrical stimulation reverses the voluntary order, recruiting the larger-diameter fatigable fibers first; later reviews contend that the recruitment is nonselective, spatially fixed and temporally synchronous rather than strictly reversed, and both views agree that stimulated contractions fatigue faster than voluntary ones.",
     "ref": "Hazzard 8e (marked) · p. 826",
     "images": [],
     "topic": 36,
@@ -51164,34 +51164,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Smaller fatigue-resistant units are usually recruited before larger units during stimulation.** That is the usual order during voluntary contraction. Electrical stimulation preferentially recruits larger, more fatigable units."
+          "body": ". Small fatigue-resistant units first during stimulation.** That is the order of a voluntary contraction. Stimulation loses it, which is exactly why the stimulated muscle tires faster than in voluntary effort; the statement would be right for an active exercise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ".** Electrical stimulation recruits the larger-diameter, fatigable fibers first, so fatigue sets in fairly quickly; adequate rest periods and limiting the duration and frequency of contractions lessen it."
+          "body": ". Fatigable units recruited electrically exhaust the muscle.** Because stimulation drives fatigable motor units from the start, fatigue occurs fairly quickly; rest periods and shorter, less frequent contractions lessen it and keep the contractions useful for gait training."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Rest can improve recruitment by increasing the current at a fixed stimulator setting.** Rest allows fatigued muscle to recover. It does not increase the current delivered at the same setting."
+          "body": ". Rest raises the current at a fixed setting.** The stimulator's setting, not rest, determines the current delivered. Rest is a strategy against fatigue: it gives the fatigued muscle time to recover."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rest can prevent early recruitment of large motor units in the next contraction.** Rest limits the consequences of early recruitment of fatigable units. It does not reverse the stimulation recruitment order."
+          "body": ". Rest prevents early large-unit recruitment next time.** Rest does not change how the next pulse recruits motor units; the recruitment pattern belongs to electrical activation itself. Rest only lets the fatigued units recover before the next contraction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Normal voluntary muscle contraction recruits smaller, fatigue-resistant motor units first, followed by larger fatigable units. Neuromuscular electrical stimulation reverses this recruitment order.\n\n**Because electrical stimulation recruits larger-diameter fatigable motor units first, muscle fatigue develops rapidly unless adequate rest periods are provided and contraction duration and frequency are limited.**\n"
+        "text": "Neuromuscular electrical stimulation activates a muscle toward a functional goal: after stroke it can contract the tibialis anterior to prevent foot drop during the swing phase of gait, or the quadriceps at heel strike, and after knee surgery it can retrain a quadriceps that pain or effusion has switched off. In a voluntary contraction the small, fatigue-resistant motor units are recruited first and the larger, fatigable units only later. Electrical stimulation does not keep that order: fatigable fibers are recruited from the first contraction. **Electrically stimulated muscle therefore fatigues quickly, and adequate rest periods with limits on the duration and frequency of contractions are the strategies that lessen the fatigue.**\n\nThe vignette names the goal (foot drop, so the tibialis anterior during swing) and asks why rest is built in. Rest answers the one predictable problem of stimulation, early fatigue of the recruited motor units; it does not change the current or the way the next pulse recruits.\n"
       },
       {
         "options": [
@@ -51214,7 +51214,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 826."
+        "text": "\nTrap: two distractors make rest act on the stimulator or on the recruitment pattern; rest acts only on the consequence of that pattern, fatigue.\n\nReference · Hazzard 8e, p. 826. Gregory and Bickel, Phys Ther 2005 (PMID 15794706). Bickel, Gregory and Dean, Eur J Appl Physiol 2011 (PMID 21870119).\n\nKey note: Hazzard p. 826 says electrical stimulation reverses the voluntary order, recruiting the larger-diameter fatigable fibers first; later reviews contend that the recruitment is nonselective, spatially fixed and temporally synchronous rather than strictly reversed, and both views agree that stimulated contractions fatigue faster than voluntary ones."
       }
     ],
     "content_changed": true
@@ -185655,7 +185655,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "שבר בכתף עלול לפגוע בניידות גם כשהרגליים תקינות. הקיבוע מונע מהמטופלת להחזיק כרגיל את מקל ארבע הנקודות, והיא זקוקה כעת לעזרה בפעולות שביצעה לבדה.\n\n**אם אין בבית מי שיכול לסייע לה בבטחה, היא מתאימה לשיקום באשפוז. אפשר כבר בזמן הקיבוע לתרגל ניידות וטיפול עצמי בדרך חלופית.**\n\n**א. רק שבר ברגל מצדיק שיקום באשפוז.** ההתוויה נובעת מאובדן ניידות ועצמאות ומהצורך בטיפול. גם שבר בזרוע שמחזיקה את אביזר ההליכה יכול לגרום לכך.\n**ב. סיעוד עד להחלמת השבר.** אפשר להתחיל בתרגול מותאם ובהתאמת אביזר ניידות תוך שמירה על הוראות האורתופד.\n**ג. טיפול בלחץ אוויר חיובי רציף (CPAP) שולל שיקום.** המטופלת משתמשת בו בקביעות לטיפול בדום נשימה בשינה. לא מתוארת מחלה נשימתית חריפה המונעת מאמץ שיקומי.\n**ד. היעדר תמיכה ביתית מצדיק אשפוז.** כשהיא נזקקת לעזרה ואין מטפל זמין, אי אפשר להסתמך על שיקום בבית לצורך מעברים, ניידות וטיפול עצמי בטוחים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1–5.3 ו־7.1, עמ׳ 3–4, 6.",
+    "explanation": "ההתוויות לשיקום אינן מוגבלות לשבר בגפה התחתונה: שיקום אורתופדי ניתן אחרי ירידה בתפקוד הניידות והעצמאות בעקבות שברים במפרק הירך, בגפיים התחתונות או העליונות, באגן ובעמוד השדרה, אחרי קטיעת גפיים ואחרי ניתוח אורתופדי אלקטיבי בגפיים התחתונות. כשהמטופל מתאים לשיקום, אין להפנותו לביתו ולטיפול בקהילה אם מתקיים אחד ממצבים מוגדרים, ובראשם תנאים משפחתיים, סוציאליים או סביבתיים שאינם מאפשרים טיפול בבית, כמו היעדר מטפל עיקרי. מחלה כרונית מאוזנת אינה התוויית נגד; רק בעיה חריפה חמורה שמונעת מאמץ שיקומי נשקלת כזו. **שבר בגפה העליונה שפוגע בניידות ובעצמאות הוא התוויה לשיקום אורתופדי, ובהיעדר תמיכה בבית השיקום ניתן באשפוז.**\n\nהרמזים בשאלה: גרה לבד וללא עזרה מחוק סיעוד – אין מטפל עיקרי; עד הנפילה עצמאית והולכת עם קוודריפוד – תפקוד קודם טוב שאפשר להחזיר אליו; קיבוע הכתף מונע ממנה להחזיק את המקל ולבצע את פעולות היומיום – ירידה חדשה בניידות ובעצמאות; הטיפול בדום הנשימה בשינה קבוע ואין החמרה נשימתית – אין בעיה חריפה שמונעת מאמץ.\n\n**א. אין התוויה לשיקום באשפוז כי השבר אינו ברגל.** ההתוויה לשיקום אורתופדי כוללת במפורש שברים בגפיים העליונות. היא נובעת מהירידה בניידות ובעצמאות, ושבר בזרוע שמחזיקה את אביזר ההליכה פוגע בשתיהן.\n**ב. מסגרת סיעודית עד החלמת השבר ואז שיקום.** עם תחילת אשפוז שעלול לגרום לירידה תפקודית, הטיפול ניתן בראייה שיקומית מוקדם ככל האפשר, והגבלה זמנית אינה סיבה לאי הפניה לשיקום. היא גם אינה ״סיעודית״: אדם לא יוגדר סיעודי אם מצבו התפקודי זמני.\n**ג. בעיה נשימתית המצריכה לחץ אוויר חיובי רציף שוללת שיקום.** רק בעיה חריפה חמורה שמונעת מאמץ שיקומי נשקלת כהתוויית נגד. דום הנשימה בשינה מטופל בקביעות כבר שנתיים, ללא החמרה; זו מחלה כרונית מאוזנת, לא אירוע חריף.\n**ד. אם אין מערכת תמיכה בבית – שיקום באשפוז.** כשהתנאים המשפחתיים והסוציאליים אינם מאפשרים טיפול בבית, למשל בהיעדר מטפל עיקרי, אין לשלוח אותה לשיקום בקהילה; השיקום ניתן באשפוז. אילו גרה עם מטפל זמין, שיקום בקהילה או בבית היה אפשרי.\n\nמלכודת: ״לא מדובר בשבר ברגל״ נשמע כמו שלילת שיקום, אבל ההתוויה היא אובדן ניידות ועצמאות, ושבר בזרוע של המקל גורם לשניהם.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.1.1, 5.2, 5.3, 6.1.2 ו־7.1 (עמ׳ 3–6). חוזר מינהל רפואה 26/2010, סעיף 3, הבהרה 1.",
     "ref": "חוזר משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
     "images": [],
     "topic": 36,
@@ -185672,34 +185672,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". רק שבר ברגל מצדיק שיקום באשפוז.** ההתוויה נובעת מאובדן ניידות ועצמאות ומהצורך בטיפול. גם שבר בזרוע שמחזיקה את אביזר ההליכה יכול לגרום לכך."
+          "body": ". אין התוויה לשיקום באשפוז כי השבר אינו ברגל.** ההתוויה לשיקום אורתופדי כוללת במפורש שברים בגפיים העליונות. היא נובעת מהירידה בניידות ובעצמאות, ושבר בזרוע שמחזיקה את אביזר ההליכה פוגע בשתיהן."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". סיעוד עד להחלמת השבר.** אפשר להתחיל בתרגול מותאם ובהתאמת אביזר ניידות תוך שמירה על הוראות האורתופד."
+          "body": ". מסגרת סיעודית עד החלמת השבר ואז שיקום.** עם תחילת אשפוז שעלול לגרום לירידה תפקודית, הטיפול ניתן בראייה שיקומית מוקדם ככל האפשר, והגבלה זמנית אינה סיבה לאי הפניה לשיקום. היא גם אינה ״סיעודית״: אדם לא יוגדר סיעודי אם מצבו התפקודי זמני."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". טיפול בלחץ אוויר חיובי רציף (CPAP) שולל שיקום.** המטופלת משתמשת בו בקביעות לטיפול בדום נשימה בשינה. לא מתוארת מחלה נשימתית חריפה המונעת מאמץ שיקומי."
+          "body": ". בעיה נשימתית המצריכה לחץ אוויר חיובי רציף שוללת שיקום.** רק בעיה חריפה חמורה שמונעת מאמץ שיקומי נשקלת כהתוויית נגד. דום הנשימה בשינה מטופל בקביעות כבר שנתיים, ללא החמרה; זו מחלה כרונית מאוזנת, לא אירוע חריף."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". היעדר תמיכה ביתית מצדיק אשפוז.** כשהיא נזקקת לעזרה ואין מטפל זמין, אי אפשר להסתמך על שיקום בבית לצורך מעברים, ניידות וטיפול עצמי בטוחים."
+          "body": ". אם אין מערכת תמיכה בבית – שיקום באשפוז.** כשהתנאים המשפחתיים והסוציאליים אינם מאפשרים טיפול בבית, למשל בהיעדר מטפל עיקרי, אין לשלוח אותה לשיקום בקהילה; השיקום ניתן באשפוז. אילו גרה עם מטפל זמין, שיקום בקהילה או בבית היה אפשרי."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "שבר בכתף עלול לפגוע בניידות גם כשהרגליים תקינות. הקיבוע מונע מהמטופלת להחזיק כרגיל את מקל ארבע הנקודות, והיא זקוקה כעת לעזרה בפעולות שביצעה לבדה.\n\n**אם אין בבית מי שיכול לסייע לה בבטחה, היא מתאימה לשיקום באשפוז. אפשר כבר בזמן הקיבוע לתרגל ניידות וטיפול עצמי בדרך חלופית.**\n"
+        "text": "ההתוויות לשיקום אינן מוגבלות לשבר בגפה התחתונה: שיקום אורתופדי ניתן אחרי ירידה בתפקוד הניידות והעצמאות בעקבות שברים במפרק הירך, בגפיים התחתונות או העליונות, באגן ובעמוד השדרה, אחרי קטיעת גפיים ואחרי ניתוח אורתופדי אלקטיבי בגפיים התחתונות. כשהמטופל מתאים לשיקום, אין להפנותו לביתו ולטיפול בקהילה אם מתקיים אחד ממצבים מוגדרים, ובראשם תנאים משפחתיים, סוציאליים או סביבתיים שאינם מאפשרים טיפול בבית, כמו היעדר מטפל עיקרי. מחלה כרונית מאוזנת אינה התוויית נגד; רק בעיה חריפה חמורה שמונעת מאמץ שיקומי נשקלת כזו. **שבר בגפה העליונה שפוגע בניידות ובעצמאות הוא התוויה לשיקום אורתופדי, ובהיעדר תמיכה בבית השיקום ניתן באשפוז.**\n\nהרמזים בשאלה: גרה לבד וללא עזרה מחוק סיעוד – אין מטפל עיקרי; עד הנפילה עצמאית והולכת עם קוודריפוד – תפקוד קודם טוב שאפשר להחזיר אליו; קיבוע הכתף מונע ממנה להחזיק את המקל ולבצע את פעולות היומיום – ירידה חדשה בניידות ובעצמאות; הטיפול בדום הנשימה בשינה קבוע ואין החמרה נשימתית – אין בעיה חריפה שמונעת מאמץ.\n"
       },
       {
         "options": [
@@ -185722,7 +185722,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1–5.3 ו־7.1, עמ׳ 3–4, 6."
+        "text": "\nמלכודת: ״לא מדובר בשבר ברגל״ נשמע כמו שלילת שיקום, אבל ההתוויה היא אובדן ניידות ועצמאות, ושבר בזרוע של המקל גורם לשניהם.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.1.1, 5.2, 5.3, 6.1.2 ו־7.1 (עמ׳ 3–6). חוזר מינהל רפואה 26/2010, סעיף 3, הבהרה 1."
       }
     ],
     "sourceOptionOrder": true
@@ -207852,7 +207852,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "שיקום גריאטרי דורש יכולת לשתף פעולה באופן פעיל בתרגול. לאחר אירוע מוחי עם אפזיה בודקים אם המטופל מסוגל לפעול גם בעזרת הדגמה, מחוות והנחיות פשוטות. **הגורם השולל התאמה לשיקום כאן הוא חוסר היכולת לשתף פעולה**, שכן המטופל אינו מבין הוראות ואינו מבצע פקודות פשוטות בפיזיותרפיה.\n\n**א. מגורים קודמים עם מטפל צמוד.** סיוע קודם מגדיר את מצב התפקוד הבסיסי ואת מערך התמיכה; לפני האירוע המוחי התהלך ללא אביזר עזר.\n**ב. הזנה דרך זונדה.** הזנה בזונדה אינה שוללת שיקום כשלעצמה כאשר המצב התזונתי והנשימתי מאפשר טיפול בטוח.\n**ג. צורך בהעברות במנוף.** הצורך במנוף משקף את מידת התלות הנוכחית ואינו שולל פוטנציאל שיקומי אם המטופל מסוגל להשתתף בתרגול.\n**ד. חוסר יכולת לשתף פעולה.** היעדר היענות גם להוראות פשוטות מונע שיקום פעיל בשלב זה; יש להעריך מחדש אם יכולת התקשורת או שיתוף הפעולה משתפרת.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לקשישים), סעיפים 5.2–5.3, עמ׳ 4.",
+    "explanation": "נותנים שיקום גם במקרים של ירידה קוגניטיבית, בתנאי שהמטופל מסוגל לשתף פעולה ברמה שמאפשרת שיקום ניידותו ותפקודו הקוגניטיבי. לצד התנאי הזה עומדים שני קווים מנחים נוספים: בעיה חריפה חמורה שמונעת מאמץ (זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף, קריש ורידי עמוק) נשקלת כהתוויית נגד ונבחנת מחדש בתום האירוע, ומגבלות קודמות בתפקוד אינן התוויית נגד אם אפשר להחזיר את המטופל לתפקודו הקודם או לשפרו במידה משמעותית. דליריום או ירידה במצב ההכרה מונעים שיתוף פעולה ולמידה, ולכן הם סיבה לדחות שיקום עד שיחלפו; ירידה קוגניטיבית קבועה מצמצמת את היעדים. הזנה בזונדה שאינה מונעת את הטיפול אינה התוויית נגד. **מה ששולל התאמה לשיקום הוא חוסר יכולת לשתף פעולה ברמה שמאפשרת שיקום; תלות קודמת, זונדה ומעברים במנוף אינם שוללים אותה כשלעצמם.**\n\nהרמזים בשאלה: בפיזיותרפיה אינו מבין הוראות ואינו מבצע פקודות פשוטות – הוא אינו יכול לשתף פעולה בתרגול, וזה התנאי שנפגע. שאר הנתונים מתארים תלות וסיבוכים: מטפל צמוד בגלל דמנציה, זונדה אחרי אירועי אספירציה ומעברים במנוף. אם בלבול חריף הוא שמונע את שיתוף הפעולה, מעריכים אותו מחדש כשהוא חולף.\n\n**א. מגורים קודמים עם מטפל צמוד.** מגבלות קודמות בתפקוד אינן התוויית נגד אם אפשר להחזיר את המטופל לתפקודו הקודם, ולפני האירוע המוחי הלך בלי אביזר עזר. מטפל עיקרי זמין הוא תנאי שמאפשר טיפול בבית, לא סיבה לשלול שיקום.\n**ב. הזנה דרך זונדה.** הזנה אנטרלית בזונדה או בגסטרוסטום שאינה מונעת את ביצוע הטיפול השיקומי אינה התוויית נגד להפניה למסגרת שיקומית, וצוות השיקום כולל שיקום בדיבור ובבליעה ותזונה.\n**ג. צורך בהעברות במנוף.** מעברים במנוף משקפים את מידת התלות הנוכחית, ותלות היא מה שהשיקום בא לצמצם; היא אינה ברשימת ההתוויות נגד. ירידה בעצמאות במעברים ובקימה היא אף אחת ההתוויות לשיקום אחרי מחלה.\n**ד. חוסר יכולת לשתף פעולה.** שיקום ניתן גם בירידה קוגניטיבית, אבל בתנאי שהמטופל משתף פעולה ברמה שמאפשרת שיקום. מי שאינו מבצע אפילו פקודות פשוטות אינו יכול לתרגל, ולכן אינו מתאים כעת לשיקום.\n\nמלכודת: הזונדה והמנוף נראים כבדים יותר, אבל הם אינם שוללים שיקום; מה ששולל הוא שהוא אינו יכול לשתף פעולה בתרגול.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.1.4, 5.2, 5.3, 7.1 ו־8.2 (עמ׳ 4, 6). Hazzard 8e, עמ׳ 821, טבלאות 55-2 ו־55-3.",
     "ref": "IMA: source unspecified (X)",
     "images": [],
     "topic": 36,
@@ -207870,34 +207870,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". מגורים קודמים עם מטפל צמוד.** סיוע קודם מגדיר את מצב התפקוד הבסיסי ואת מערך התמיכה; לפני האירוע המוחי התהלך ללא אביזר עזר."
+          "body": ". מגורים קודמים עם מטפל צמוד.** מגבלות קודמות בתפקוד אינן התוויית נגד אם אפשר להחזיר את המטופל לתפקודו הקודם, ולפני האירוע המוחי הלך בלי אביזר עזר. מטפל עיקרי זמין הוא תנאי שמאפשר טיפול בבית, לא סיבה לשלול שיקום."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". הזנה דרך זונדה.** הזנה בזונדה אינה שוללת שיקום כשלעצמה כאשר המצב התזונתי והנשימתי מאפשר טיפול בטוח."
+          "body": ". הזנה דרך זונדה.** הזנה אנטרלית בזונדה או בגסטרוסטום שאינה מונעת את ביצוע הטיפול השיקומי אינה התוויית נגד להפניה למסגרת שיקומית, וצוות השיקום כולל שיקום בדיבור ובבליעה ותזונה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". צורך בהעברות במנוף.** הצורך במנוף משקף את מידת התלות הנוכחית ואינו שולל פוטנציאל שיקומי אם המטופל מסוגל להשתתף בתרגול."
+          "body": ". צורך בהעברות במנוף.** מעברים במנוף משקפים את מידת התלות הנוכחית, ותלות היא מה שהשיקום בא לצמצם; היא אינה ברשימת ההתוויות נגד. ירידה בעצמאות במעברים ובקימה היא אף אחת ההתוויות לשיקום אחרי מחלה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". חוסר יכולת לשתף פעולה.** היעדר היענות גם להוראות פשוטות מונע שיקום פעיל בשלב זה; יש להעריך מחדש אם יכולת התקשורת או שיתוף הפעולה משתפרת."
+          "body": ". חוסר יכולת לשתף פעולה.** שיקום ניתן גם בירידה קוגניטיבית, אבל בתנאי שהמטופל משתף פעולה ברמה שמאפשרת שיקום. מי שאינו מבצע אפילו פקודות פשוטות אינו יכול לתרגל, ולכן אינו מתאים כעת לשיקום."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "שיקום גריאטרי דורש יכולת לשתף פעולה באופן פעיל בתרגול. לאחר אירוע מוחי עם אפזיה בודקים אם המטופל מסוגל לפעול גם בעזרת הדגמה, מחוות והנחיות פשוטות. **הגורם השולל התאמה לשיקום כאן הוא חוסר היכולת לשתף פעולה**, שכן המטופל אינו מבין הוראות ואינו מבצע פקודות פשוטות בפיזיותרפיה.\n"
+        "text": "נותנים שיקום גם במקרים של ירידה קוגניטיבית, בתנאי שהמטופל מסוגל לשתף פעולה ברמה שמאפשרת שיקום ניידותו ותפקודו הקוגניטיבי. לצד התנאי הזה עומדים שני קווים מנחים נוספים: בעיה חריפה חמורה שמונעת מאמץ (זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף, קריש ורידי עמוק) נשקלת כהתוויית נגד ונבחנת מחדש בתום האירוע, ומגבלות קודמות בתפקוד אינן התוויית נגד אם אפשר להחזיר את המטופל לתפקודו הקודם או לשפרו במידה משמעותית. דליריום או ירידה במצב ההכרה מונעים שיתוף פעולה ולמידה, ולכן הם סיבה לדחות שיקום עד שיחלפו; ירידה קוגניטיבית קבועה מצמצמת את היעדים. הזנה בזונדה שאינה מונעת את הטיפול אינה התוויית נגד. **מה ששולל התאמה לשיקום הוא חוסר יכולת לשתף פעולה ברמה שמאפשרת שיקום; תלות קודמת, זונדה ומעברים במנוף אינם שוללים אותה כשלעצמם.**\n\nהרמזים בשאלה: בפיזיותרפיה אינו מבין הוראות ואינו מבצע פקודות פשוטות – הוא אינו יכול לשתף פעולה בתרגול, וזה התנאי שנפגע. שאר הנתונים מתארים תלות וסיבוכים: מטפל צמוד בגלל דמנציה, זונדה אחרי אירועי אספירציה ומעברים במנוף. אם בלבול חריף הוא שמונע את שיתוף הפעולה, מעריכים אותו מחדש כשהוא חולף.\n"
       },
       {
         "options": [
@@ -207920,7 +207920,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לקשישים), סעיפים 5.2–5.3, עמ׳ 4."
+        "text": "\nמלכודת: הזונדה והמנוף נראים כבדים יותר, אבל הם אינם שוללים שיקום; מה ששולל הוא שהוא אינו יכול לשתף פעולה בתרגול.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 5.1.4, 5.2, 5.3, 7.1 ו־8.2 (עמ׳ 4, 6). Hazzard 8e, עמ׳ 821, טבלאות 55-2 ו־55-3."
       }
     ]
   },
@@ -218881,7 +218881,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "לאחר ניתוח שבר בקרסול ניתן להציב מטרות שיקום גם למטופל עם דמנציה או תלות חלקית קודמת, כל עוד ניתן לשפר תפקוד שאבד והמטופל מסוגל להשתתף בתהליך. **חוסר שיתוף פעולה עם המטפלים שמונע תרגול פעיל יעכב את ההעברה לשיקום**, ויש לברר תחילה גורמים הפיכים כגון כאב או דליריום ולהעריך מחדש את יכולת ההשתתפות.\n\n**א. פצע לחץ דרגה 4 בעכוז.** פצע לחץ מצריך טיפול מקומי והפחתת לחץ, אך אינו מהווה כשלעצמו התוויית נגד לשיקום אם ניתן לתרגל בבטחה.\n**ב. איסור דריכה למשך 6 שבועות.** איסור דריכה אינו מונע שיקום; ניתן לתרגל מעברים בטוחים, ניידות בכיסא גלגלים ושימור כוח ותפקוד יומיומי ללא עומס על הגפה המנותחת.\n**ג. מצבו התפקודי עוד טרם הנפילה.** הליכה עם הליכון בהשגחה היא יכולת בסיסית בעלת ערך שניתן לשאוף להשיב, ועזרה קודמת ברחצה ובלבוש אינה שוללת התאמה לשיקום.\n**ד. חוסר שיתוף פעולה עם המטפלים.** ללא השתתפות מינימלית בתרגול אי אפשר לקדם תוכנית שיקום פעילה, ולכן זהו הגורם שיעכב את ההעברה עד לבירור ואיזון.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לזקנים), סעיפים 5.2–5.3, עמ׳ 4.",
+    "explanation": "שיקום אורתופדי ניתן אחרי ירידה בניידות ובעצמאות בעקבות שברים, ובכלל זה שברים בגפיים התחתונות. שלושה קווים מנחים מכריעים: בעיה חריפה חמורה שמונעת מאמץ (זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף, קריש ורידי עמוק) נשקלת כהתוויית נגד ונבחנת מחדש בתום האירוע; מגבלות קודמות בתפקוד אינן התוויית נגד אם אפשר להחזיר את המטופל לתפקודו הקודם או לשפרו במידה משמעותית; ונותנים שיקום גם בירידה קוגניטיבית, בתנאי שהמטופל משתף פעולה ברמה שמאפשרת שיקום. פצע לחץ שאינו מונע את הטיפול והגבלה זמנית כמו עיכוב דריכה אינם מונעים ואינם דוחים הפניה, ומטופל מעוכב דריכה מופנה לשיקום באשפוז. **מה שמעכב העברה לשיקום הוא חוסר שיתוף פעולה שמונע תרגול, או בעיה רפואית חריפה; פצע לחץ, עיכוב דריכה ותפקוד קודם ירוד אינם מעכבים.**\n\nהרמזים בשאלה: דמנציה, מטפלת צמודה לרחצה ולבוש והליכה עם הליכון בהשגחה – תפקוד קודם מוגבל, שאינו התוויית נגד אם אפשר להחזיר אותו אליו; שבר בקרסול שטופל בניתוח – התוויה לשיקום אורתופדי. מבין האפשרויות, רק חוסר שיתוף פעולה פוגע בתנאי שהשיקום מותנה בו; אם דליריום הוא שמונע אותו, מעריכים מחדש כשהוא חולף.\n\n**א. פצע לחץ דרגה ארבע בעכוז.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה למסגרת שיקומית. דרגת הפצע אינה הקריטריון; הקריטריון הוא אם הפצע מונע בפועל את התרגול.\n**ב. איסור דריכה למשך שישה שבועות.** הגבלה זמנית כמו הנחיה לעיכוב דריכה אחרי ניתוח אינה סיבה לאי הפניה. מטופל מעוכב דריכה מופנה לשיקום באשפוז, אלא אם הסכים לשיקום בקהילה ושירותי הקהילה נותנים מענה מיטבי.\n**ג. מצבו התפקודי לפני הנפילה.** מגבלות קודמות אינן התוויית נגד כשאפשר להחזיר את המטופל לתפקודו הקודם, כאן הליכה עם הליכון בהשגחה. התפקוד הקודם מגדיר את היעד, לא את ההתאמה.\n**ד. חוסר שיתוף פעולה עם המטפלים.** שיתוף פעולה ברמה שמאפשרת שיקום הוא תנאי מפורש, גם בירידה קוגניטיבית. בלי השתתפות בתרגול אי אפשר לקדם תוכנית שיקום, ולכן זה מה שיעכב את ההעברה; אם הסיבה היא דליריום, מעריכים מחדש כשהוא חולף.\n\nמלכודת: פצע דרגה ארבע ושישה שבועות בלי דריכה נשמעים כמו סיבה לחכות, אבל שניהם מופיעים במפורש כמצבים שאינם דוחים הפניה לשיקום.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לזקנים, סעיפים 5.1.1, 5.2, 5.3 ו־7.5 (עמ׳ 3–4, 6). Hazzard 8e, עמ׳ 821, טבלה 55-2.",
     "ref": "אמות מידה למתן טיפול שיקומי לזקנים",
     "images": [],
     "topic": 36,
@@ -218898,34 +218898,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". פצע לחץ דרגה 4 בעכוז.** פצע לחץ מצריך טיפול מקומי והפחתת לחץ, אך אינו מהווה כשלעצמו התוויית נגד לשיקום אם ניתן לתרגל בבטחה."
+          "body": ". פצע לחץ דרגה ארבע בעכוז.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה למסגרת שיקומית. דרגת הפצע אינה הקריטריון; הקריטריון הוא אם הפצע מונע בפועל את התרגול."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". איסור דריכה למשך 6 שבועות.** איסור דריכה אינו מונע שיקום; ניתן לתרגל מעברים בטוחים, ניידות בכיסא גלגלים ושימור כוח ותפקוד יומיומי ללא עומס על הגפה המנותחת."
+          "body": ". איסור דריכה למשך שישה שבועות.** הגבלה זמנית כמו הנחיה לעיכוב דריכה אחרי ניתוח אינה סיבה לאי הפניה. מטופל מעוכב דריכה מופנה לשיקום באשפוז, אלא אם הסכים לשיקום בקהילה ושירותי הקהילה נותנים מענה מיטבי."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". מצבו התפקודי עוד טרם הנפילה.** הליכה עם הליכון בהשגחה היא יכולת בסיסית בעלת ערך שניתן לשאוף להשיב, ועזרה קודמת ברחצה ובלבוש אינה שוללת התאמה לשיקום."
+          "body": ". מצבו התפקודי לפני הנפילה.** מגבלות קודמות אינן התוויית נגד כשאפשר להחזיר את המטופל לתפקודו הקודם, כאן הליכה עם הליכון בהשגחה. התפקוד הקודם מגדיר את היעד, לא את ההתאמה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". חוסר שיתוף פעולה עם המטפלים.** ללא השתתפות מינימלית בתרגול אי אפשר לקדם תוכנית שיקום פעילה, ולכן זהו הגורם שיעכב את ההעברה עד לבירור ואיזון."
+          "body": ". חוסר שיתוף פעולה עם המטפלים.** שיתוף פעולה ברמה שמאפשרת שיקום הוא תנאי מפורש, גם בירידה קוגניטיבית. בלי השתתפות בתרגול אי אפשר לקדם תוכנית שיקום, ולכן זה מה שיעכב את ההעברה; אם הסיבה היא דליריום, מעריכים מחדש כשהוא חולף."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "לאחר ניתוח שבר בקרסול ניתן להציב מטרות שיקום גם למטופל עם דמנציה או תלות חלקית קודמת, כל עוד ניתן לשפר תפקוד שאבד והמטופל מסוגל להשתתף בתהליך. **חוסר שיתוף פעולה עם המטפלים שמונע תרגול פעיל יעכב את ההעברה לשיקום**, ויש לברר תחילה גורמים הפיכים כגון כאב או דליריום ולהעריך מחדש את יכולת ההשתתפות.\n"
+        "text": "שיקום אורתופדי ניתן אחרי ירידה בניידות ובעצמאות בעקבות שברים, ובכלל זה שברים בגפיים התחתונות. שלושה קווים מנחים מכריעים: בעיה חריפה חמורה שמונעת מאמץ (זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף, קריש ורידי עמוק) נשקלת כהתוויית נגד ונבחנת מחדש בתום האירוע; מגבלות קודמות בתפקוד אינן התוויית נגד אם אפשר להחזיר את המטופל לתפקודו הקודם או לשפרו במידה משמעותית; ונותנים שיקום גם בירידה קוגניטיבית, בתנאי שהמטופל משתף פעולה ברמה שמאפשרת שיקום. פצע לחץ שאינו מונע את הטיפול והגבלה זמנית כמו עיכוב דריכה אינם מונעים ואינם דוחים הפניה, ומטופל מעוכב דריכה מופנה לשיקום באשפוז. **מה שמעכב העברה לשיקום הוא חוסר שיתוף פעולה שמונע תרגול, או בעיה רפואית חריפה; פצע לחץ, עיכוב דריכה ותפקוד קודם ירוד אינם מעכבים.**\n\nהרמזים בשאלה: דמנציה, מטפלת צמודה לרחצה ולבוש והליכה עם הליכון בהשגחה – תפקוד קודם מוגבל, שאינו התוויית נגד אם אפשר להחזיר אותו אליו; שבר בקרסול שטופל בניתוח – התוויה לשיקום אורתופדי. מבין האפשרויות, רק חוסר שיתוף פעולה פוגע בתנאי שהשיקום מותנה בו; אם דליריום הוא שמונע אותו, מעריכים מחדש כשהוא חולף.\n"
       },
       {
         "options": [
@@ -218948,7 +218948,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לזקנים), סעיפים 5.2–5.3, עמ׳ 4."
+        "text": "\nמלכודת: פצע דרגה ארבע ושישה שבועות בלי דריכה נשמעים כמו סיבה לחכות, אבל שניהם מופיעים במפורש כמצבים שאינם דוחים הפניה לשיקום.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, אמות מידה למתן טיפול שיקומי לזקנים, סעיפים 5.1.1, 5.2, 5.3 ו־7.5 (עמ׳ 3–4, 6). Hazzard 8e, עמ׳ 821, טבלה 55-2."
       }
     ]
   },
@@ -242419,7 +242419,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "אדם שאיבד ניידות ועצמאות בעקבות מחלה חריפה ממושכת עשוי להשתפר בשיקום גם אם נזקק לעזרה חלקית טרם האשפוז, כאשר הוא עירני, משתף פעולה ומסוגל להתחיל תרגול. **הסטטוס המתאים הוא שיקומי והמסגרת המתאימה היא מחלקת שיקום**, שכן הוא זקוק כיום לשני מטפלים במעברים ולעזרה מלאה בתפקוד יומיומי ומתגורר לבדו ללא תמיכה מספקת בבית.\n\n**א. סיעודי מורכב, למחלקה לסיעוד מורכב.** פצעי לחץ בדרגה 3 מחייבים טיפול והפחתת לחץ, אך כאשר קיים פוטנציאל שיקומי ואפשרות לתרגול אין בהם לבדם סיבה לוותר על שיקום פעיל.\n**ב. סיעודי זמני, לנופשון במחלקה סיעודית.** נופשון מעניק שהות וסיוע זמניים ואינו מספק תוכנית שיקום רב־מקצועית להשבת ניידות ותפקוד.\n**ג. שיקומי, למחלקת שיקום.** תפקודו הבסיסי הגבוה לפני המחלה ושיתוף הפעולה הנוכחי מעידים על פוטנציאל שיפור, ומחלקת השיקום מספקת טיפול בפצעים, סיעוד מלא ותרגול אינטנסיבי יחד.\n**ד. שיקומי, לשיקום בית.** שיקום ביתי אינו ישים כשהמטופל ערירי וזקוק לעזרה מלאה בהאכלה ולשני מטפלים במעברים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1.4, 5.2–5.3 ו־7.1, עמ׳ 4–6; נוהל אגף הגריאטריה 0.2.1, הגדרה 8.",
+    "explanation": "משרד הבריאות מגדיר את מסגרת ההמשך לפי מצב תפקודי. ״תשוש״ הוא מי שבגלל תפקודו הירוד זקוק לעזרה חלקית בפעולות היומיום. ״סיעודי״ הוא מי שמתקיימים בו שני תנאים: מצב בריאותו ותפקודו ירודים בגלל מחלה כרונית או ליקוי קבוע והוא נזקק למעקב רפואי מיומן לתקופה ממושכת, וגם הוא מרותק למיטה או לכיסא גלגלים, אינו שולט בסוגרים או מתהלך בקושי. ״סיעודי מורכב״ הוא מי שכבר מוגדר סיעודי או תשוש נפש באופן קבוע ונזקק בנוסף לצוות מיומן בגלל עומס מוגדר, ובהם פצע לחץ בדרגה שלוש עד ארבע. ״שיקומי״ הוא מי שזקוק לשיקום כדי לחזור לתפקוד באופן מלא או חלקי אחרי מחלה המלווה בירידה תפקודית, ובכלל זה אחרי מחלה קשה וממושכת. אדם לא יוגדר סיעודי או תשוש נפש אם מצבו התפקודי זמני. **ירידה תפקודית חדשה אחרי מחלה חריפה וממושכת היא מצב זמני: המטופל מוגדר שיקומי, ומי שאין מי שיטפל בו בבית משוקם באשפוז ולא בבית.**\n\nהרמזים בשאלה: חודש אשפוז בגלל קורונה מסובכת וגמילה מהנשמה – ירידה תפקודית אחרי מחלה חריפה וממושכת, אחת ההתוויות לשיקום; לפני האשפוז נעזר רק ב־IADL וברחצה – תפקוד קודם שאפשר לשאוף להחזיר; עירני, מבצע הוראות פשוטות והולך שלושה מטרים עם הליכון – משתף פעולה ויש לו פוטנציאל; פצעי לחץ בדרגה שלוש – אינם התוויית נגד לשיקום כשאינם מונעים את הטיפול; ערירי וגר לבד – אין מטפל עיקרי, ולכן השיקום באשפוז.\n\n**א. סיעודי מורכב, למחלקה לסיעוד מורכב.** פצע לחץ בדרגה שלוש עד ארבע אכן מופיע ברשימת העומסים של סיעוד מורכב, אבל ההגדרה חלה רק על מי שכבר מוגדר סיעודי או תשוש נפש באופן קבוע, והירידה שלו חדשה וזמנית. סיעוד מורכב היה נכון למטופל סיעודי קבוע עם פצעים כאלה.\n**ב. סיעודי זמני, לנופשון במחלקה סיעודית.** ״סיעודי זמני״ אינו קיים: אדם לא יוגדר סיעודי אם מצבו התפקודי זמני, והגדרת סיעודי נשענת על מחלה כרונית או ליקוי קבוע. גם נופשון אינו אחת המסגרות שבהן ניתן שיקום, שהן מחלקות לשיקום כללי או לגריאטריה שיקומית ומסגרות השיקום בקהילה.\n**ג. שיקומי, למחלקת שיקום.** הוא זקוק לשיקום כדי לחזור לתפקוד אחרי מחלה קשה וממושכת, ושיקום בעקבות ירידה תפקודית אחרי מחלה חריפה הוא התוויה מפורשת. מטופל שהוגדר שיקומי ואינו יכול להשתחרר לביתו מועבר בהקדם למסגרת המורשית לשיקום, ואת הסטטוס קובע מומחה בגריאטריה או בשיקום.\n**ד. שיקומי, לשיקום בית.** הסטטוס נכון, המסגרת לא: כשהתנאים המשפחתיים והסוציאליים אינם מאפשרים טיפול בבית, כמו היעדר מטפל עיקרי, וכשהמצב הרפואי דורש השגחה וטיפול סיעודי־רפואי ממושך, אין להפנות לבית או לקהילה. מטופל ערירי שאי אפשר להמשיך לטפל בו בביתו מאושפז במסגרת חוץ־ביתית; שיקום בית היה מתאים למי שיש לו מטפל עיקרי בבית.\n\nמלכודת: פצעי הלחץ מושכים ל״סיעודי מורכב״ והתלות המלאה ל״סיעודי״; שתי ההגדרות דורשות מצב קבוע, ואילו כאן הירידה חדשה אחרי מחלה, ולכן הוא שיקומי.\n\nאסמכתא · משרד הבריאות, נוהל 0.2.1, הגדרות 4, 5, 7 ו־8. חוזר מינהל רפואה 4/2009, סעיפים 5.1.4, 5.2, 5.3, 7.1, 7.2, 9.1 ו־10.1. חוזר מינהל רפואה 26/2010, סעיף 3, הבהרה 1, וסעיפים 5.1.2 ו־5.3.",
     "ref": "משרד הבריאות — קביעת סטטוס ובחירת מוסד אשפוז מתאים (IMA class: חוק)",
     "images": [],
     "topic": 36,
@@ -242436,34 +242436,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". סיעודי מורכב, למחלקה לסיעוד מורכב.** פצעי לחץ בדרגה 3 מחייבים טיפול והפחתת לחץ, אך כאשר קיים פוטנציאל שיקומי ואפשרות לתרגול אין בהם לבדם סיבה לוותר על שיקום פעיל."
+          "body": ". סיעודי מורכב, למחלקה לסיעוד מורכב.** פצע לחץ בדרגה שלוש עד ארבע אכן מופיע ברשימת העומסים של סיעוד מורכב, אבל ההגדרה חלה רק על מי שכבר מוגדר סיעודי או תשוש נפש באופן קבוע, והירידה שלו חדשה וזמנית. סיעוד מורכב היה נכון למטופל סיעודי קבוע עם פצעים כאלה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". סיעודי זמני, לנופשון במחלקה סיעודית.** נופשון מעניק שהות וסיוע זמניים ואינו מספק תוכנית שיקום רב־מקצועית להשבת ניידות ותפקוד."
+          "body": ". סיעודי זמני, לנופשון במחלקה סיעודית.** ״סיעודי זמני״ אינו קיים: אדם לא יוגדר סיעודי אם מצבו התפקודי זמני, והגדרת סיעודי נשענת על מחלה כרונית או ליקוי קבוע. גם נופשון אינו אחת המסגרות שבהן ניתן שיקום, שהן מחלקות לשיקום כללי או לגריאטריה שיקומית ומסגרות השיקום בקהילה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". שיקומי, למחלקת שיקום.** תפקודו הבסיסי הגבוה לפני המחלה ושיתוף הפעולה הנוכחי מעידים על פוטנציאל שיפור, ומחלקת השיקום מספקת טיפול בפצעים, סיעוד מלא ותרגול אינטנסיבי יחד."
+          "body": ". שיקומי, למחלקת שיקום.** הוא זקוק לשיקום כדי לחזור לתפקוד אחרי מחלה קשה וממושכת, ושיקום בעקבות ירידה תפקודית אחרי מחלה חריפה הוא התוויה מפורשת. מטופל שהוגדר שיקומי ואינו יכול להשתחרר לביתו מועבר בהקדם למסגרת המורשית לשיקום, ואת הסטטוס קובע מומחה בגריאטריה או בשיקום."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". שיקומי, לשיקום בית.** שיקום ביתי אינו ישים כשהמטופל ערירי וזקוק לעזרה מלאה בהאכלה ולשני מטפלים במעברים."
+          "body": ". שיקומי, לשיקום בית.** הסטטוס נכון, המסגרת לא: כשהתנאים המשפחתיים והסוציאליים אינם מאפשרים טיפול בבית, כמו היעדר מטפל עיקרי, וכשהמצב הרפואי דורש השגחה וטיפול סיעודי־רפואי ממושך, אין להפנות לבית או לקהילה. מטופל ערירי שאי אפשר להמשיך לטפל בו בביתו מאושפז במסגרת חוץ־ביתית; שיקום בית היה מתאים למי שיש לו מטפל עיקרי בבית."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "אדם שאיבד ניידות ועצמאות בעקבות מחלה חריפה ממושכת עשוי להשתפר בשיקום גם אם נזקק לעזרה חלקית טרם האשפוז, כאשר הוא עירני, משתף פעולה ומסוגל להתחיל תרגול. **הסטטוס המתאים הוא שיקומי והמסגרת המתאימה היא מחלקת שיקום**, שכן הוא זקוק כיום לשני מטפלים במעברים ולעזרה מלאה בתפקוד יומיומי ומתגורר לבדו ללא תמיכה מספקת בבית.\n"
+        "text": "משרד הבריאות מגדיר את מסגרת ההמשך לפי מצב תפקודי. ״תשוש״ הוא מי שבגלל תפקודו הירוד זקוק לעזרה חלקית בפעולות היומיום. ״סיעודי״ הוא מי שמתקיימים בו שני תנאים: מצב בריאותו ותפקודו ירודים בגלל מחלה כרונית או ליקוי קבוע והוא נזקק למעקב רפואי מיומן לתקופה ממושכת, וגם הוא מרותק למיטה או לכיסא גלגלים, אינו שולט בסוגרים או מתהלך בקושי. ״סיעודי מורכב״ הוא מי שכבר מוגדר סיעודי או תשוש נפש באופן קבוע ונזקק בנוסף לצוות מיומן בגלל עומס מוגדר, ובהם פצע לחץ בדרגה שלוש עד ארבע. ״שיקומי״ הוא מי שזקוק לשיקום כדי לחזור לתפקוד באופן מלא או חלקי אחרי מחלה המלווה בירידה תפקודית, ובכלל זה אחרי מחלה קשה וממושכת. אדם לא יוגדר סיעודי או תשוש נפש אם מצבו התפקודי זמני. **ירידה תפקודית חדשה אחרי מחלה חריפה וממושכת היא מצב זמני: המטופל מוגדר שיקומי, ומי שאין מי שיטפל בו בבית משוקם באשפוז ולא בבית.**\n\nהרמזים בשאלה: חודש אשפוז בגלל קורונה מסובכת וגמילה מהנשמה – ירידה תפקודית אחרי מחלה חריפה וממושכת, אחת ההתוויות לשיקום; לפני האשפוז נעזר רק ב־IADL וברחצה – תפקוד קודם שאפשר לשאוף להחזיר; עירני, מבצע הוראות פשוטות והולך שלושה מטרים עם הליכון – משתף פעולה ויש לו פוטנציאל; פצעי לחץ בדרגה שלוש – אינם התוויית נגד לשיקום כשאינם מונעים את הטיפול; ערירי וגר לבד – אין מטפל עיקרי, ולכן השיקום באשפוז.\n"
       },
       {
         "options": [
@@ -242486,7 +242486,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1.4, 5.2–5.3 ו־7.1, עמ׳ 4–6; נוהל אגף הגריאטריה 0.2.1, הגדרה 8."
+        "text": "\nמלכודת: פצעי הלחץ מושכים ל״סיעודי מורכב״ והתלות המלאה ל״סיעודי״; שתי ההגדרות דורשות מצב קבוע, ואילו כאן הירידה חדשה אחרי מחלה, ולכן הוא שיקומי.\n\nאסמכתא · משרד הבריאות, נוהל 0.2.1, הגדרות 4, 5, 7 ו־8. חוזר מינהל רפואה 4/2009, סעיפים 5.1.4, 5.2, 5.3, 7.1, 7.2, 9.1 ו־10.1. חוזר מינהל רפואה 26/2010, סעיף 3, הבהרה 1, וסעיפים 5.1.2 ו־5.3."
       }
     ]
   },
@@ -243567,7 +243567,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Occupational therapy helps a patient recover or adapt everyday self-care tasks. Moving to a nursing facility changes the setting where she will use those skills, while the ability to eat, dress and groom herself still matters.\n\n**Train eating, upper-body dressing and grooming. Gains in these activities preserve autonomy and reduce the amount of help she will need each day.**\n\n**A. Visit to assess the facility.** Environmental assessment can be valuable when specific barriers need to be addressed. It does not replace direct training of the patient’s self-care skills.\n**B. Cognitive assessment for a dementia unit.** Assess cognition when it affects performance or placement. No new cognitive or behavioral problem here makes classification the immediate therapy goal.\n**C. Improve eating, dressing and grooming.** These are concrete activities the therapist can observe, adapt and practice with her before transfer.\n**D. No role for occupational therapy.** A continuing need for nursing care can coexist with meaningful gains in selected daily activities.\n\nReference · Hazzard 8e, p. 823, Table 55-4.",
+    "explanation": "The rehabilitation team divides the work by method, with considerable overlap. The occupational therapist evaluates self-care skills and other activities of daily living, trains self-care skills, recommends and trains the use of assistive technology, performs home assessment and fabricates splints; the physical therapist assesses motor control, gait and mobility, provides assistive devices and trains range of motion, strength, balance and gait. Each exercise should serve a functional goal: elbow and shoulder flexion, for example, serves feeding oneself, dressing oneself and reaching overhead. Adaptive aids chosen by the occupational therapist (enlarged utensil handles, modified plates, aids for buttons, pants, shoes and socks) often make the difference between doing a task independently and asking for help. **The occupational therapist's core role is training self-care (eating, dressing, grooming), with adaptive aids where they help.**\n\nAfter a month of rehabilitation she walks only within the room, under supervision, and will live in a nursing ward, so walking goals are limited and the setting is staffed for care. What still changes her daily dependence is what she can do with her upper body: feeding herself, dressing her upper body and grooming. Training those tasks is the occupational therapist's work, and it matters wherever she lives.\n\n**A. Team visit to assess the new setting.** Home assessment is an occupational therapy method, but it serves discharge home: a therapist visits to check whether the prescribed adaptive devices can be used safely in the patient's own home. She is moving to a nursing ward, where staff provide the care; the visit would be right if she were being discharged to her own home.\n**B. Cognitive assessment for a dementia unit.** Assessment of brain function through testing is listed for the psychologist or neuropsychologist on the team, and the vignette raises no cognitive problem. Choosing a dementia unit is a placement decision, not a rehabilitation goal.\n**C. Improve eating, upper-body dressing and grooming.** These are the self-care skills the occupational therapist evaluates and trains, adding adaptive aids such as enlarged utensil handles or dressing aids where needed; each gain reduces the help she will need from staff every day.\n**D. No benefit from occupational therapy.** Limited walking does not end self-care training: an appropriate aid often turns needing assistance into doing the task independently, and the therapist can also practise transfers within self-care tasks.\n\nTrap: discharge planning brings a home visit to mind, but home assessment fits a discharge home; for a patient going to a nursing ward the therapist's work is self-care training.\n\nReference · Hazzard 8e, pp. 822–823, 827, 829, Table 55-4.",
     "ref": "Hazzard 8e · p. 825",
     "images": [],
     "topic": 36,
@@ -243587,34 +243587,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Visit to assess the facility.** Environmental assessment can be valuable when specific barriers need to be addressed. It does not replace direct training of the patient’s self-care skills."
+          "body": ". Team visit to assess the new setting.** Home assessment is an occupational therapy method, but it serves discharge home: a therapist visits to check whether the prescribed adaptive devices can be used safely in the patient's own home. She is moving to a nursing ward, where staff provide the care; the visit would be right if she were being discharged to her own home."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cognitive assessment for a dementia unit.** Assess cognition when it affects performance or placement. No new cognitive or behavioral problem here makes classification the immediate therapy goal."
+          "body": ". Cognitive assessment for a dementia unit.** Assessment of brain function through testing is listed for the psychologist or neuropsychologist on the team, and the vignette raises no cognitive problem. Choosing a dementia unit is a placement decision, not a rehabilitation goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Improve eating, dressing and grooming.** These are concrete activities the therapist can observe, adapt and practice with her before transfer."
+          "body": ". Improve eating, upper-body dressing and grooming.** These are the self-care skills the occupational therapist evaluates and trains, adding adaptive aids such as enlarged utensil handles or dressing aids where needed; each gain reduces the help she will need from staff every day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No role for occupational therapy.** A continuing need for nursing care can coexist with meaningful gains in selected daily activities."
+          "body": ". No benefit from occupational therapy.** Limited walking does not end self-care training: an appropriate aid often turns needing assistance into doing the task independently, and the therapist can also practise transfers within self-care tasks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Occupational therapy helps a patient recover or adapt everyday self-care tasks. Moving to a nursing facility changes the setting where she will use those skills, while the ability to eat, dress and groom herself still matters.\n\n**Train eating, upper-body dressing and grooming. Gains in these activities preserve autonomy and reduce the amount of help she will need each day.**\n"
+        "text": "The rehabilitation team divides the work by method, with considerable overlap. The occupational therapist evaluates self-care skills and other activities of daily living, trains self-care skills, recommends and trains the use of assistive technology, performs home assessment and fabricates splints; the physical therapist assesses motor control, gait and mobility, provides assistive devices and trains range of motion, strength, balance and gait. Each exercise should serve a functional goal: elbow and shoulder flexion, for example, serves feeding oneself, dressing oneself and reaching overhead. Adaptive aids chosen by the occupational therapist (enlarged utensil handles, modified plates, aids for buttons, pants, shoes and socks) often make the difference between doing a task independently and asking for help. **The occupational therapist's core role is training self-care (eating, dressing, grooming), with adaptive aids where they help.**\n\nAfter a month of rehabilitation she walks only within the room, under supervision, and will live in a nursing ward, so walking goals are limited and the setting is staffed for care. What still changes her daily dependence is what she can do with her upper body: feeding herself, dressing her upper body and grooming. Training those tasks is the occupational therapist's work, and it matters wherever she lives.\n"
       },
       {
         "options": [
@@ -243637,7 +243637,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 823, Table 55-4."
+        "text": "\nTrap: discharge planning brings a home visit to mind, but home assessment fits a discharge home; for a patient going to a nursing ward the therapist's work is self-care training.\n\nReference · Hazzard 8e, pp. 822–823, 827, 829, Table 55-4."
       }
     ]
   },
@@ -254648,7 +254648,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Flexibility training aims to restore the motion required for a particular activity. A joint also needs enough stability to bear load and control movement.\n\n**Excessive range can reduce stability and contribute to pain, poor mobility and falls.** Aim for the range that the patient’s actual tasks require.\n\n**A. More range always improves stability.** Beyond the range needed for function, greater mobility can make a joint harder to control.\n**B. Excessive range raises fall risk.** A less stable joint can compromise balance or gait. The worthwhile target is enough motion for the activity while maintaining control.\n**C. Restrict motion to improve function.** Insufficient range can also prevent tasks, such as bending the knee enough to climb stairs.\n**D. Prioritize the shoulder for standing balance.** Shoulder motion matters for overhead reach. Hip and ankle motion contribute directly to maintaining standing balance.\n\nReference · Hazzard 8e, p. 825.",
+    "explanation": "Flexibility exercises increase the range of motion of a body part by lengthening muscle and/or increasing joint motion; the most effective and safe method is a prolonged, low-intensity stretch of the muscle or joint with limited motion. The target is the motion a task requires: going up and down stairs with a reciprocal gait needs at least 90 degrees of knee flexion, reaching overhead needs 120 to 150 degrees of shoulder flexion and abduction, and sufficient range at the hip and ankle is important for maintaining standing balance. **Excessive range of motion decreases stability and can lead to pain, decreased mobility and falls, so flexibility training aims at the motion function requires, not at the maximum.**\n\nThe question contrasts a functional target with an unlimited one. The rule cuts both ways: too little motion blocks tasks such as stairs, and motion beyond what the task needs costs stability, which is why the goal is defined by function.\n\n**A. More range improves stability and lowers fall risk.** Reversed: beyond functional needs, extra range decreases stability and can lead to falls. Balance benefits from sufficient motion at the hip and ankle, not from unlimited motion.\n**B. More range reduces stability and raises fall risk.** Excessive range of motion decreases stability and can lead to pain, decreased mobility and falls, so the stretch is dosed to the task: 90 degrees of knee flexion for stairs, 120 to 150 degrees of shoulder flexion and abduction for overhead reach.\n**C. Restricting motion promotes function better.** The opposite error: sufficient motion is needed for many functional activities, and loss of range of motion is one of the impairments behind difficulty walking, transferring and climbing stairs.\n**D. Shoulder before hip and ankle for standing balance.** Standing balance depends on sufficient range at the hip and ankle; shoulder flexion and abduction serve reaching overhead. The shoulder would be the priority if the goal were an overhead task.\n\nTrap: more range sounds uniformly healthy, but the target is the range the task needs; motion beyond it trades away stability.\n\nReference · Hazzard 8e, pp. 742, 825.",
     "ref": "Hazzard 8e Ch 55 · p825",
     "images": [],
     "topic": 36,
@@ -254671,34 +254671,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More range always improves stability.** Beyond the range needed for function, greater mobility can make a joint harder to control."
+          "body": ". More range improves stability and lowers fall risk.** Reversed: beyond functional needs, extra range decreases stability and can lead to falls. Balance benefits from sufficient motion at the hip and ankle, not from unlimited motion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Excessive range raises fall risk.** A less stable joint can compromise balance or gait. The worthwhile target is enough motion for the activity while maintaining control."
+          "body": ". More range reduces stability and raises fall risk.** Excessive range of motion decreases stability and can lead to pain, decreased mobility and falls, so the stretch is dosed to the task: 90 degrees of knee flexion for stairs, 120 to 150 degrees of shoulder flexion and abduction for overhead reach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Restrict motion to improve function.** Insufficient range can also prevent tasks, such as bending the knee enough to climb stairs."
+          "body": ". Restricting motion promotes function better.** The opposite error: sufficient motion is needed for many functional activities, and loss of range of motion is one of the impairments behind difficulty walking, transferring and climbing stairs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prioritize the shoulder for standing balance.** Shoulder motion matters for overhead reach. Hip and ankle motion contribute directly to maintaining standing balance."
+          "body": ". Shoulder before hip and ankle for standing balance.** Standing balance depends on sufficient range at the hip and ankle; shoulder flexion and abduction serve reaching overhead. The shoulder would be the priority if the goal were an overhead task."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Flexibility training aims to restore the motion required for a particular activity. A joint also needs enough stability to bear load and control movement.\n\n**Excessive range can reduce stability and contribute to pain, poor mobility and falls.** Aim for the range that the patient’s actual tasks require.\n"
+        "text": "Flexibility exercises increase the range of motion of a body part by lengthening muscle and/or increasing joint motion; the most effective and safe method is a prolonged, low-intensity stretch of the muscle or joint with limited motion. The target is the motion a task requires: going up and down stairs with a reciprocal gait needs at least 90 degrees of knee flexion, reaching overhead needs 120 to 150 degrees of shoulder flexion and abduction, and sufficient range at the hip and ankle is important for maintaining standing balance. **Excessive range of motion decreases stability and can lead to pain, decreased mobility and falls, so flexibility training aims at the motion function requires, not at the maximum.**\n\nThe question contrasts a functional target with an unlimited one. The rule cuts both ways: too little motion blocks tasks such as stairs, and motion beyond what the task needs costs stability, which is why the goal is defined by function.\n"
       },
       {
         "options": [
@@ -254721,7 +254721,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 825."
+        "text": "\nTrap: more range sounds uniformly healthy, but the target is the range the task needs; motion beyond it trades away stability.\n\nReference · Hazzard 8e, pp. 742, 825."
       }
     ]
   },
@@ -254741,7 +254741,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Stair technique places the demanding part of each movement on the stronger leg. That leg lifts the body during ascent and controls lowering during descent.\n\n**“Up with the good and down with the bad.” Lead upward with the uninvolved leg. Going down, move the cane and involved leg to the lower step while the stronger leg supports from above.**\n\n**A. Injured leg first both ways.** Leading down with the injured leg is appropriate. Leading up with it asks that leg to perform the lift.\n**B. Sound leg up and injured leg down.** This lets the stronger leg power ascent and control descent, with the cane supporting the weaker side.\n**C. Sound leg first both ways.** The ascent sequence is appropriate, but on descent it would leave the injured leg above to control lowering.\n**D. Injured leg up and sound leg down.** This reverses both parts of the sequence and places the harder work on the injured side.\n\nReference · Hazzard 8e, p. 827.",
+    "explanation": "A cane decreases weight bearing and pain in an affected leg and improves balance by increasing the base of support. It is held in the hand opposite the involved leg, with the handle at wrist level, and advanced together with the involved leg while the uninvolved leg swings through; held on the involved side it acts as a brace and produces an abnormal gait. On stairs the strong leg does both the lifting and the lowering: going up, the uninvolved leg steps up first while the involved leg and the cane stay on the lower step; going down, the cane and the involved leg are lowered first, then the uninvolved leg follows to the same step. **“Up with the good and down with the bad”: the good leg leads going up, and the bad leg with the cane leads going down.**\n\nThe vignette gives a one-sided leg injury and stairs. Going up, one leg must lift the whole body to the next step, so that leg must be the uninjured one; going down, the leg left on the upper step must lower the body under control, so again the uninjured leg stays up while the injured leg and cane step down.\n\n**A. Up with the bad and down with the bad.** Right for descent only. Leading up with the injured leg makes it lift the body, the work it is least able to do.\n**B. Up with the good and down with the bad.** The uninvolved leg steps up first with the involved leg and cane remaining on the lower step; on the way down the involved leg and cane are lowered first and the uninvolved leg follows to the same step.\n**C. Up with the good and down with the good.** Right for ascent only. Leading down with the good leg leaves the injured leg on the upper step, carrying the body's weight while it is lowered.\n**D. Up with the bad and down with the good.** Both halves reversed: it gives the injured leg the lifting on the way up and the controlled lowering on the way down.\n\nTrap: the phrase flips easily under pressure; picture the strong leg doing the work: it goes first on the way up and stays behind on the way down.\n\nReference · Hazzard 8e, p. 827. Bradley and Hernandez, Geriatric assistive devices, Am Fam Physician 2011;84(4):405–411.",
     "ref": "Hazzard 8e Ch 55 · p827",
     "images": [],
     "topic": 36,
@@ -254756,34 +254756,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Injured leg first both ways.** Leading down with the injured leg is appropriate. Leading up with it asks that leg to perform the lift."
+          "body": ". Up with the bad and down with the bad.** Right for descent only. Leading up with the injured leg makes it lift the body, the work it is least able to do."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sound leg up and injured leg down.** This lets the stronger leg power ascent and control descent, with the cane supporting the weaker side."
+          "body": ". Up with the good and down with the bad.** The uninvolved leg steps up first with the involved leg and cane remaining on the lower step; on the way down the involved leg and cane are lowered first and the uninvolved leg follows to the same step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sound leg first both ways.** The ascent sequence is appropriate, but on descent it would leave the injured leg above to control lowering."
+          "body": ". Up with the good and down with the good.** Right for ascent only. Leading down with the good leg leaves the injured leg on the upper step, carrying the body's weight while it is lowered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Injured leg up and sound leg down.** This reverses both parts of the sequence and places the harder work on the injured side."
+          "body": ". Up with the bad and down with the good.** Both halves reversed: it gives the injured leg the lifting on the way up and the controlled lowering on the way down."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Stair technique places the demanding part of each movement on the stronger leg. That leg lifts the body during ascent and controls lowering during descent.\n\n**“Up with the good and down with the bad.” Lead upward with the uninvolved leg. Going down, move the cane and involved leg to the lower step while the stronger leg supports from above.**\n"
+        "text": "A cane decreases weight bearing and pain in an affected leg and improves balance by increasing the base of support. It is held in the hand opposite the involved leg, with the handle at wrist level, and advanced together with the involved leg while the uninvolved leg swings through; held on the involved side it acts as a brace and produces an abnormal gait. On stairs the strong leg does both the lifting and the lowering: going up, the uninvolved leg steps up first while the involved leg and the cane stay on the lower step; going down, the cane and the involved leg are lowered first, then the uninvolved leg follows to the same step. **“Up with the good and down with the bad”: the good leg leads going up, and the bad leg with the cane leads going down.**\n\nThe vignette gives a one-sided leg injury and stairs. Going up, one leg must lift the whole body to the next step, so that leg must be the uninjured one; going down, the leg left on the upper step must lower the body under control, so again the uninjured leg stays up while the injured leg and cane step down.\n"
       },
       {
         "options": [
@@ -254806,7 +254806,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 827."
+        "text": "\nTrap: the phrase flips easily under pressure; picture the strong leg doing the work: it goes first on the way up and stays behind on the way down.\n\nReference · Hazzard 8e, p. 827. Bradley and Hernandez, Geriatric assistive devices, Am Fam Physician 2011;84(4):405–411."
       }
     ],
     "sourceChecked": {
@@ -254834,7 +254834,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Cardiac rehabilitation remains underused, with about one-third of eligible patients receiving it. **Referral increases the likelihood of participation and long-term compliance**; in low-risk patients after MI, exercise-based CR is safe and reduces hospital admissions, and home- and center-based programs are equally effective.\n\n**A. No effect on admissions** In low-risk patients after MI or stenting, exercise-based CR was safe and also reduced the risk of hospital admission compared with control.\n**B. Referral raises participation** Correct. Hazzard states that referral to CR increases the likelihood of participation and long-term compliance.\n**C. Center-based superior** Studies have demonstrated equal effectiveness of home-based and center-based programs.\n**D. No dose–response** There was a dose–response relationship: attending 25 or more sessions was associated with a 20% lower 5-year mortality than attending fewer.\n\nReference · Hazzard 8e, p. 830.",
+    "explanation": "Cardiac rehabilitation is an interdisciplinary program for patients after myocardial infarction, with stable angina or after coronary artery bypass surgery. Much of its benefit comes from exercise training, which decreases coagulability, increases fibrinolysis and improves endothelial function; the program also provides monitored risk-factor management and support for adherence. Despite the evidence, only about one-third of eligible patients receive it. **Referral to cardiac rehabilitation increases the likelihood of participation and long-term compliance.**\n\nThe vignette describes the population the evidence covers: clinically stable, low risk, after myocardial infarction. Three statements contradict the evidence on admissions, setting and dose; the one that holds is about referral, which matters because only about one-third of eligible patients receive rehabilitation.\n\n**A. Safe in low-risk patients but no fewer admissions.** Half right: in low-risk patients with heart failure or after myocardial infarction or stenting, exercise-based rehabilitation was safe, with no increase in short-term mortality, and it also reduced the risk of hospital admission and improved health-related quality of life compared with control.\n**B. Referral increases participation and long-term compliance.** Referral itself raises the chance that the patient enrolls and keeps exercising; systematic referral, such as automatic referral at discharge combined with a discussion with the patient, more than doubles enrollment compared with usual referral.\n**C. Center-based programs outperform home-based ones.** Home-based and center-based programs are equally effective in improving outcomes; the choice can follow local availability and the patient's preference.\n**D. Mortality benefit independent of sessions attended.** There is a dose-response relationship: among more than 600,000 Medicare patients hospitalized for acute coronary syndrome, coronary intervention or bypass surgery, those who attended 25 or more sessions had about 20% lower 5-year mortality than those who attended fewer. Overall, the 12% who took part had lower mortality than nonparticipants (2.3% vs 5.3%, and 16% vs 25% at 5 years).\n\nTrap: the first statement pairs a true half (safe) with a false half (no effect on admissions); in low-risk patients exercise-based rehabilitation is both safe and reduces admissions.\n\nReference · Hazzard 8e, p. 830. Dibben et al., Cochrane Database Syst Rev 2021 (CD001800). Anderson et al., Cochrane Database Syst Rev 2017 (CD007130). Suaya et al., J Am Coll Cardiol 2009;54:25–33. Grace et al., Arch Intern Med 2011;171:235–241.",
     "ref": "Hazzard 8e Ch 55 · p830",
     "images": [],
     "topic": 36,
@@ -254857,34 +254857,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No effect on admissions** In low-risk patients after MI or stenting, exercise-based CR was safe and also reduced the risk of hospital admission compared with control."
+          "body": ". Safe in low-risk patients but no fewer admissions.** Half right: in low-risk patients with heart failure or after myocardial infarction or stenting, exercise-based rehabilitation was safe, with no increase in short-term mortality, and it also reduced the risk of hospital admission and improved health-related quality of life compared with control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Referral raises participation** Correct. Hazzard states that referral to CR increases the likelihood of participation and long-term compliance."
+          "body": ". Referral increases participation and long-term compliance.** Referral itself raises the chance that the patient enrolls and keeps exercising; systematic referral, such as automatic referral at discharge combined with a discussion with the patient, more than doubles enrollment compared with usual referral."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Center-based superior** Studies have demonstrated equal effectiveness of home-based and center-based programs."
+          "body": ". Center-based programs outperform home-based ones.** Home-based and center-based programs are equally effective in improving outcomes; the choice can follow local availability and the patient's preference."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". No dose–response** There was a dose–response relationship: attending 25 or more sessions was associated with a 20% lower 5-year mortality than attending fewer."
+          "body": ". Mortality benefit independent of sessions attended.** There is a dose-response relationship: among more than 600,000 Medicare patients hospitalized for acute coronary syndrome, coronary intervention or bypass surgery, those who attended 25 or more sessions had about 20% lower 5-year mortality than those who attended fewer. Overall, the 12% who took part had lower mortality than nonparticipants (2.3% vs 5.3%, and 16% vs 25% at 5 years)."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Cardiac rehabilitation remains underused, with about one-third of eligible patients receiving it. **Referral increases the likelihood of participation and long-term compliance**; in low-risk patients after MI, exercise-based CR is safe and reduces hospital admissions, and home- and center-based programs are equally effective.\n"
+        "text": "Cardiac rehabilitation is an interdisciplinary program for patients after myocardial infarction, with stable angina or after coronary artery bypass surgery. Much of its benefit comes from exercise training, which decreases coagulability, increases fibrinolysis and improves endothelial function; the program also provides monitored risk-factor management and support for adherence. Despite the evidence, only about one-third of eligible patients receive it. **Referral to cardiac rehabilitation increases the likelihood of participation and long-term compliance.**\n\nThe vignette describes the population the evidence covers: clinically stable, low risk, after myocardial infarction. Three statements contradict the evidence on admissions, setting and dose; the one that holds is about referral, which matters because only about one-third of eligible patients receive rehabilitation.\n"
       },
       {
         "options": [
@@ -254907,7 +254907,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 830."
+        "text": "\nTrap: the first statement pairs a true half (safe) with a false half (no effect on admissions); in low-risk patients exercise-based rehabilitation is both safe and reduces admissions.\n\nReference · Hazzard 8e, p. 830. Dibben et al., Cochrane Database Syst Rev 2021 (CD001800). Anderson et al., Cochrane Database Syst Rev 2017 (CD007130). Suaya et al., J Am Coll Cardiol 2009;54:25–33. Grace et al., Arch Intern Med 2011;171:235–241."
       }
     ],
     "content_changed": true
