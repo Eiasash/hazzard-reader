@@ -376,11 +376,13 @@ async function renderQuestion() {
   const list = el('ol', {class: 'pp-options'});
   const after = el('div', {class: 'pp-after'});
   const next = el('button', {type: 'button', class: 'pp-primary', hidden: picked == null, onclick: async () => {
+    if (next.disabled) return;
+    next.disabled = true; end.disabled = true; // a second tap must not skip a question
     session.index++; await saveSession(session);
     history.replaceState({pp: 'quiz', pack: session.pack}, '');
     await renderQuestion();
   }}, session.index + 1 >= session.order.length ? 'Finish' : 'Next');
-  const end = el('button', {type: 'button', class: 'pp-quiet', onclick: () => finish()}, 'End session');
+  const end = el('button', {type: 'button', class: 'pp-quiet', onclick: () => { end.disabled = true; next.disabled = true; finish(); }}, 'End session');
   const choose = async index => {
     if (session.picks[q.id] != null) return;
     const correct = index === q.answer;
