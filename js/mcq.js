@@ -1441,7 +1441,7 @@ window.HazzardMCQ = (() => {
       keepObjectNumbers(line);
     }
     // A chapter-table or figure number in the source line ("Tables 60-2 and 60-4") never breaks at its hyphen; the text is unchanged.
-    const OBJECT_LIST=/(?:\b(?:Tables?|Figures?|Fig\.|Box(?:es)?)|טבל(?:ה|אות)|איור(?:ים)?)\s+(\d{1,3}-\d{1,3}[a-z]?(?:(?:\s*,\s*|\s+and\s+|\s*ו[־-]?\s*)\d{1,3}-\d{1,3}[a-z]?)*)/giu;
+    const OBJECT_LIST=/(?:\b(?:Tables?|Figures?|Fig\.|Box(?:es)?)|טבל(?:ה|אות)|איור(?:ים)?)\s+(\d{1,3}-\d{1,3}[a-z]?(?:(?:\s*,\s*|\s+(?:and|to)\s+|\s*[–—]\s*|\s*(?:ו|עד)[־-]?\s*)\d{1,3}-\d{1,3}[a-z]?)*)/giu;
     function keepObjectNumbers(line){
       const walker=document.createTreeWalker(line,NodeFilter.SHOW_TEXT),nodes=[];
       while(walker.nextNode())nodes.push(walker.currentNode);
