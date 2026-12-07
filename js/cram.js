@@ -218,7 +218,7 @@ window.HazzardCram = (() => {
     countdown.hidden = left === null;
     if (left !== null) countdown.textContent = left === 0 ? 'Exam is today.' : 'Exam in ' + left + (left === 1 ? ' day' : ' days') + '.';
     const tags = new Map(HazzardPlan.TAGS), errors = HazzardPlan.errors();
-    const errorList = errors.length ? '<ul class="rows cram-errors">' + errors.map(e => '<li><a href="?chapter=bank&amp;q=' + encodeURIComponent(e.id) + '"><span dir="auto">' + esc(e.rule || 'No rule written') + '</span><small>' + esc(tags.get(e.tag) || 'Not tagged') + '</small></a></li>').join('') + '</ul>' : '<p class="meta">Empty. After a wrong or unsure answer, tap why you missed it and write the rule.</p>';
+    const errorList = errors.length ? '<ul class="rows cram-errors">' + errors.map(e => '<li><a href="?chapter=bank&amp;q=' + encodeURIComponent(e.id) + '">' + (e.rule ? '<span dir="auto">' + esc(e.rule) + '</span>' : '') + (tags.get(e.tag) ? '<small>' + esc(tags.get(e.tag)) + '</small>' : '') + '</a></li>').join('') + '</ul>' : '<p class="meta">Empty. After a wrong or unsure answer, tap why you missed it and write the rule.</p>';
     body.innerHTML = '<p class="meta" role="status">Loading cram sheet…</p>';
     const [missedRes, lawRes, numRes, aidRes, manifestRes] = await Promise.allSettled([HazzardStats.officialMissedIds(), lawCards(), keyNumbers(), HazzardMemoryAids.load(), manifest()]);
     if (mine !== ticket) return;

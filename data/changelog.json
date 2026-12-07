@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v487",
+      "date": "2026-12-07",
+      "changes": [
+        "Question and home text matched to the reading text; a calmer question screen"
+      ]
+    },
+    {
       "version": "v486",
       "date": "2026-12-07",
       "changes": [

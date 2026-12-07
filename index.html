@@ -61,6 +61,9 @@ window.HazzardTheme = (() => {
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23205b4b%27/%3E%3Cpath d=%27M8 7h11l5 5v13H8z%27 fill=%27%23f8f5ed%27/%3E%3Cpath d=%27M12 15h8m-8 4h8%27 stroke=%27%23205b4b%27 stroke-width=%272%27/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
+<!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
+<link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="stylesheet" href="css/mcq.css">
 <link rel="stylesheet" href="css/law-cards.css" media="print" onload="this.media='all'">
@@ -359,7 +362,6 @@ body{padding-block-end:var(--tabs-height)}
 .launch-tiles small{display:block;font-size:var(--type-label);font-weight:400;margin-top:3px;color:var(--muted)}
 .launch-tiles .tile-arrow{font-size:var(--type-title);color:var(--accent)}
 #library .opening-actions{margin-bottom:12px}
-#library h1{font-size:var(--type-title);margin-bottom:12px}
 .library-search{position:sticky;top:0;background:var(--page);z-index:1;padding-bottom:12px}
 .library-search label{margin-top:0}
 .library-row{display:grid;grid-template-columns:minmax(0,1fr) 48px 52px;gap:4px;align-items:center;min-height:76px}
@@ -429,7 +431,6 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #chapterHeader .chapter-switch button{min-width:44px;font-size:var(--type-small);flex:1}
 #chapterHeader .chapter-switch button:first-child{flex:1}
 #desk,#library{padding-top:60px}
-#desk>h1,#library h1{font-size:var(--type-heading);margin:4px 0 10px}
 #deskBack{display:none}
 .launch-tiles{grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .launch-tiles button{padding:10px;min-height:72px}
@@ -439,13 +440,6 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 :is(#homeReviewCount,#officialCount){color:var(--accent);text-align:end}
 .home-actions{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px}
 .home-actions a,#resume{display:inline-flex;align-items:center;min-block-size:44px;font:600 var(--type-label)/1.3 var(--ui)}
-.home-meter{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:2px 8px;margin-block:5px;font:500 var(--type-label)/1.3 var(--ui)}
-.home-meter label{margin:0;font:inherit}
-.home-meter span{font-variant-numeric:tabular-nums}
-.home-meter progress{grid-column:1 / -1;inline-size:100%;block-size:6px;accent-color:var(--accent)}
-#homeStatus{font:var(--type-small)/1.4 var(--ui);min-block-size:calc(2 * 1.4em);margin:12px 0 0;color:var(--muted)}
-#homeBackup{font:var(--type-small)/1.4 var(--ui);margin:4px 0 0;color:var(--muted)}
-#homeBackupReminder button{min-height:44px;margin-inline-end:4px}
 #panel,#panel[data-current-pane]{max-block-size:calc(var(--vv-height) * .5);padding:8px 12px}
 #panel .dialog-head h2,#panel[data-current-pane="tools"] #panelTitle{font-size:var(--type-subhead)}
 #panel .dialog-head{margin-bottom:4px}
@@ -574,9 +568,7 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #myNoteResults a{display:grid;gap:4px;padding:10px 0;color:var(--ink);overflow-wrap:anywhere}
 #myNoteResults small{color:var(--muted)}
 #library[data-weakest] #chapterRows .chapter-actions,#library[data-weakest] #libraryDrugs{display:none}
-#chapterRows .weak-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;grid-column:1/-1}
-#chapterRows .weak-actions :is(a,button){min-height:44px;inline-size:auto;display:inline-flex;align-items:center;padding:3px 10px;border:1px solid var(--control);border-radius:7px;color:var(--accent);background:var(--surface);font:600 var(--type-label)/1.25 var(--ui);text-decoration:none}
-#chapterRows .weak-actions button:disabled{color:var(--muted);opacity:.65}
+
 #librarySearchScope [aria-pressed=true]{background:var(--accent);color:var(--surface)}
 #chapterSortStatus{font:var(--type-label)/1.3 var(--ui);margin:4px 0}
 
@@ -633,6 +625,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <link rel="stylesheet" href="css/reader-overhaul.css">
 <link rel="stylesheet" href="css/practice.css">
 <link rel="stylesheet" href="css/study-plan.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/compact.css">
 <script>(()=>{const q=new URLSearchParams(location.search),c=q.get('chapter')||'';if(/^(?:\d+s?|laws?|articles)$/.test(c)&&q.get('view')!=='questions'&&!q.has('home')&&!q.has('tab')&&!q.has('practice')&&!q.has('stats')&&!q.has('panel'))document.documentElement.dataset.initialChapter=c==='articles'?'articles':'1';for(const [ok,href]of [[/^(?:laws?|articles)$/.test(c),'css/law-cards.css'],[/s$/.test(c)||q.get('panel')==='cram','css/memory-aids.css'],[q.get('tab')==='flashcards','css/flashcards.css'],[c==='drugs','css/drug-index.css'],[q.has('practice')||q.get('panel')==='cram'||['bank','mock'].includes(c)||['settings','notebook'].includes(q.get('tab')),'css/study-plan.css']])if(ok){const l=document.querySelector('link[href="'+href+'"]');if(l)l.media='all';}})();</script>
 <noscript><link rel="stylesheet" href="css/law-cards.css"><link rel="stylesheet" href="css/memory-aids.css"><link rel="stylesheet" href="css/flashcards.css"><link rel="stylesheet" href="css/drug-index.css"><link rel="stylesheet" href="css/study-plan.css"></noscript>
 <style>
@@ -655,7 +648,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </div>
 </div></div>
 <div id="desk" class="page" hidden>
-  <h1>Study today</h1>
+  <h1 class="sr-only">Study today</h1>
   <div class="home-priorities">
     <section class="resume-card" aria-label="Chapter summary">
       <p class="eyebrow" hidden>Continue studying</p><h2 id="resumeTitle" hidden></h2>
@@ -670,19 +663,11 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 
   </div>
   <nav class="home-shortcuts" aria-label="Find study material"><a href="?tab=chapters" data-focus-search><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Find chapter or drug</span></a><a href="?tab=chapters&amp;chapterSort=weak"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest chapters</span></a><a href="?chapter=bank"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Question bank</span></a></nav>
-  <details class="home-coverage" id="homeCoverage" open>
-    <summary><h2 id="homeCoverageHeading">Exam coverage</h2></summary>
-    <p class="meta" id="homeExamPace" hidden></p>
-    <div class="home-meter"><label for="homeRead">Book chapters read</label><span id="homeReadCount">…</span><progress id="homeRead" hidden></progress></div>
-    <div class="home-meter"><label for="homeStudied">Summaries read</label><span id="homeStudiedCount">…</span><progress id="homeStudied" hidden></progress></div>
-    <div class="home-meter"><label for="homeAnswered">Official questions answered</label><span id="homeAnsweredCount">…</span><progress id="homeAnswered" hidden></progress></div>
-    <div class="home-tracks" id="homeTrackCoverage"></div>
-    <div class="home-headline" id="homeHeadline" hidden></div>
-    <p class="meta home-footnote">Chapters count once marked read. Changed questions count again after you redo them.</p>
-  </details>
+  <a class="home-coverage" id="homeCoverage" href="?stats=1"><span>Exam coverage</span><span><span id="homeAnsweredCount">…</span><span id="homeFirstTry"></span></span></a>
+  <p class="meta" id="homeExamPace" hidden></p>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
-  <p id="homeStatus" role="status"></p><a id="homeBackup" href="?tab=settings&amp;panel=backup">Back up your notebook</a>
-  <div id="homeBackupReminder" hidden><button type="button" id="homeSendBackup">Send backup</button> <button type="button" id="homeDeferBackup" class="quiet">Remind me in a week</button></div>
+  <a id="homeGuide" href="guide.html">New here? How to use this site</a>
+  <p class="home-foot"><span id="homeStatus" role="status"></span> <a id="homeBackup" href="?tab=settings&amp;panel=backup">Back up your notebook</a><span id="homeBackupReminder" hidden> · <button type="button" id="homeSendBackup">Send backup</button> · <button type="button" id="homeDeferBackup" class="quiet">Remind me in a week</button></span></p>
 </div>
 <div id="library" class="page" hidden="">
 
@@ -717,7 +702,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v486</small>
+  <small id="settingsVersion">Version v487</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -891,7 +876,7 @@ function prepareImages(root){
 // --- manifest-driven chapter loader (future .md files; no code change per chapter) ---
 const {smoothPageMarkers,searchText,searchBlocks}=HazzardChapterContent;
 
-let manifestChapters=manifestData.chapters,manifestLoaded=manifestData.loaded;
+let manifestChapters=manifestData.chapters,manifestLoaded=manifestData.loaded;HazzardStudyHome.readingSource=()=>[manifestChapters,homeReadingKeys];
 
 const MOCK_KEY='hazzard-mock-v1',DRILL_KEY='hazzard-drills-v1',MISSED_KEY='hazzard-missed-v1';
 const chapterTextPromises=new Map();
@@ -971,12 +956,11 @@ for(const entry of orderedChapters){
   const studyId=id==='law'?'laws':id==='articles'?'articles':id+'s';
   const hasSummary=manifestChapters.some(c=>String(c.number)===studyId);
   li.dataset.hasSummary=String(hasSummary);li.dataset.hasBook=String(!entry.studyOnly&&id!=='articles');
-  const name=document.createElement('a');name.className='chapter-name';name.dataset.chapter=hasSummary?studyId:id;name.href='?chapter='+encodeURIComponent(name.dataset.chapter);const context=document.createElement('span'),label=document.createElement('strong');context.className='chapter-row-context';context.textContent=isSpecialChapter(id)?'':id+' ·';label.className='chapter-row-title';label.textContent=entry.title;name.append(context,label);name.title=entry.title;li.append(name);
+  const name=document.createElement('a');name.className='chapter-name';name.dataset.chapter=hasSummary?studyId:id;name.href='?chapter='+encodeURIComponent(name.dataset.chapter);const context=document.createElement('span'),label=document.createElement('strong');context.className='chapter-row-context';context.textContent=isSpecialChapter(id)?'':id;label.className='chapter-row-title';label.textContent=entry.title;name.append(context,label);name.title=entry.title;li.append(name);
   if(excludedSyllabusChapters.has(id)){const note=document.createElement('small');note.className='mcq-source-note chapter-p005-note';note.textContent='Not on 2026 exam syllabus';name.append(note);}
   if(entry.studyOnly){const note=document.createElement('small');note.className='library-progress';note.textContent='Summary only';name.append(note);}
   const actions=document.createElement('span');actions.className='chapter-actions';li.append(actions);
-  // A visible Read button on every row (same destination as the title: the Summary, or the Book text when there is no Summary).
-  const read=document.createElement('a');read.className='chapter-read';read.href=name.href;read.textContent='Read';read.setAttribute('aria-label','Read '+(hasSummary?'summary':'book text')+' · '+(isSpecialChapter(id)?'':id+' · ')+entry.title);actions.append(read);
+  // The row's title is the tap that opens the chapter (the Summary, or the Book text when there is no Summary).
   name.setAttribute('aria-label',(hasSummary?'Summary':'Book text')+' · '+(isSpecialChapter(id)?'':id+' · ')+entry.title);
   li.dataset.chapterRow=id;li.dataset.readingChapter=hasSummary?studyId:id;li.dataset.search=id+' '+entry.title+' '+name.textContent+' '+(chapterSearchNames[id]||'');$('#chapterRows').append(li);
 }
@@ -2906,7 +2890,6 @@ function notebookAnswerRow(item,chapter){
   const ctx=shortContextText(item,shown);
   if(ctx){const small=notebookElement('small','nb-short-context',ctx);small.dir='auto';go.append(small);}
   if(item.note){const note=notebookElement('small','nb-typed-note',item.note);note.dir='auto';go.append(note);}
-  if(item.unplaced)go.append(notebookElement('small','meta','Saved excerpt from an earlier explanation'));
   go.onclick=()=>{rememberNotebookRow(li,chapter,item.id,'answer');router.go(HazzardEvidence.questionURL(item.questionId)+'&answerHighlight='+encodeURIComponent(item.id));};
   const snippet=String(shown||'').replace(/\s+/g,' ').trim().slice(0,40);
   const removed=notebookRemovedAnswerHighlights.has(item.id);go.disabled=removed;li.classList.toggle('nb-removed',removed);
@@ -3018,7 +3001,13 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
   if(marks.length){
     const list=notebookElement('ul','rows nb-answer-rows');
     for(const mark of marks)list.append(notebookAnswerRow(mark,group));
-    block.append(list);
+    // One label and one remove control for the question's excerpts; a removed excerpt keeps its own Undo.
+    const head=notebookElement('div','nb-excerpt-head'),removeAll=notebookElement('button','nb-highlight-remove','×');
+    head.append(notebookElement('small','meta',marks.some(mark=>mark.unplaced)?'Saved excerpt'+(marks.length===1?'':'s')+' from an earlier explanation':'Highlighted in the explanation'));
+    removeAll.type='button';removeAll.setAttribute('aria-label','Remove this question’s '+notebookCountText(marks.length,'highlight'));
+    removeAll.hidden=marks.every(mark=>notebookRemovedAnswerHighlights.has(mark.id));
+    removeAll.onclick=()=>{for(const button of list.querySelectorAll('.nb-answer-highlight:not(.nb-removed)>.nb-highlight-remove'))button.click();};
+    head.append(removeAll);block.append(head,list);
   }
   return block;
 }
@@ -5216,11 +5205,12 @@ async function refreshLibraryMarks(){
       if(weak){
         status.textContent=model.ready?'Asked '+entries.length+' · '+measured.answered+' tried · '+(measured.answered?Math.round(100*measured.clean/measured.answered)+'%':'—')+' first try · '+measured.missedIds.length+' missed':'Question history unavailable';
         scores.set(row,entries.length*(measured.answered?measured.missedIds.length/measured.answered:1));
-        const actions=notebookElement('div','weak-actions'),summary=notebookElement('a','','Summary'),retry=notebookElement('button','','Practice missed');
-        summary.href=row.querySelector('.chapter-name').href;
-        retry.type='button';retry.disabled=!model.ready||!measured.missedIds.length;
-        retry.onclick=()=>router.go(HazzardMCQ.sessionURL(measured.missedIds)+'&retry=1&chapterMisses=1');
-        actions.append(summary,retry);row.append(actions);
+        // The row opens the Summary; Practice missed is a small link on the stats line, only when something was missed.
+        if(model.ready&&measured.missedIds.length){
+          const retry=notebookElement('button','weak-actions','Practice missed');
+          retry.type='button';retry.onclick=()=>router.go(HazzardMCQ.sessionURL(measured.missedIds)+'&retry=1&chapterMisses=1');
+          status.append(' ',retry);
+        }
       }
       const signature=entries.map(([id])=>id).join(',');
       if(exams.dataset.ids!==signature){
@@ -5235,7 +5225,9 @@ async function refreshLibraryMarks(){
       exams.hidden=!entries.length;
     }
     if(weak&&model.ready){
-      rows.sort((a,b)=>scores.get(b)-scores.get(a)||a.dataset.chapterRow.localeCompare(b.dataset.chapterRow,'en',{numeric:true}));
+      // Chapters off the 2026 syllabus come last, after the untried ones.
+      const offSyllabus=row=>Number(excludedSyllabusChapters.has(row.dataset.chapterRow));
+      rows.sort((a,b)=>offSyllabus(a)-offSyllabus(b)||scores.get(b)-scores.get(a)||a.dataset.chapterRow.localeCompare(b.dataset.chapterRow,'en',{numeric:true}));
       $('#chapterRows').append(...rows);
     }
   }catch{for(const row of rows)row.querySelector('.library-status').textContent='Question history unavailable';}
@@ -5777,8 +5769,14 @@ document.addEventListener('reader-scroll-bars',event=>setReadingBarsHidden(event
     }
     syncFastScroll();
     if(fastScroll.hidden)return;
-    fastScroll.classList.add('is-visible');
     clearTimeout(fastScrollHideTimer);
+    // Out of the way while the page is moving (unless the handle itself is being dragged); shown once it rests.
+    if(event&&event.type==='scroll'&&!fastScrollDragging){
+      fastScroll.classList.remove('is-visible');
+      fastScrollHideTimer=setTimeout(()=>showFastScroll(),160);
+      return;
+    }
+    fastScroll.classList.add('is-visible');
     if(!fastScrollDragging){
       fastScrollHideTimer=setTimeout(()=>{if(!fastScrollDragging)fastScroll.classList.remove('is-visible');},1200);
     }
