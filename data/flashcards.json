@@ -7166,7 +7166,7 @@
     "page": 927,
     "anchor": "exam-p927-mcq-eb1d5bba9a6717079d54d5d1",
     "front": "What should happen after four weeks of antipsychotic therapy at an adequate dose without meaningful benefit?",
-    "back": "Taper and withdraw the drug. Monitor symptoms at least monthly during tapering and for at least four months afterward, and continue behavioral care. Hazzard p. 927.",
+    "back": "Taper and withdraw the drug. Monitor symptoms at least monthly during tapering and for at least four months afterward, and continue behavioral care. Hazzard p. 927; APA 2016 guideline, statements 10 and 13.",
     "questionIds": [
       "mcq-eb1d5bba9a6717079d54d5d1"
     ]
@@ -11821,7 +11821,7 @@
     "id": "ch76-study-recall-11",
     "chapter": "76",
     "front": "Which renal and potassium findings does Hazzard list as contraindications to an MRA in HFrEF, and what spironolactone dose range does it give?",
-    "back": "Hazzard lists serum creatinine of 2.5 mg/dL or higher or preexisting hyperkalemia as contraindications and calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is 12.5 to 50 mg once daily (p1181). Current practice: For symptomatic HFrEF, AHA/ACC/HFSA recommends starting an MRA if eGFR is >30 mL/min/1.73 m² and serum potassium is <5.0 mEq/L, with close monitoring at initiation and afterward. 2022 heart failure guideline, section 7.3.3. US labels start spironolactone 25 mg daily only at potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m² (25 mg every other day at eGFR 30–50) and contraindicate eplerenone with creatinine clearance ≤30 mL/min or potassium >5.5 mEq/L at initiation. Spironolactone US label · Inspra US label.",
+    "back": "Hazzard lists serum creatinine of 2.5 mg/dL or higher or preexisting hyperkalemia as contraindications and calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is 12.5 to 50 mg once daily (p1181). Current practice: For HFrEF with NYHA class II–IV symptoms, AHA/ACC/HFSA recommends starting an MRA if eGFR is >30 mL/min/1.73 m² and serum potassium is <5.0 mEq/L, with close monitoring at initiation and afterward. 2022 heart failure guideline, section 7.3.3. US labels start spironolactone 25 mg daily only at potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m² (25 mg every other day at eGFR 30–50) and contraindicate eplerenone with creatinine clearance ≤30 mL/min or potassium >5.5 mEq/L at initiation. Spironolactone US label · Inspra US label.",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-11"
