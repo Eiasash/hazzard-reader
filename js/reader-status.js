@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v487', RELEASED = '07.12.2026';
+  const VERSION = 'v488', RELEASED = '07.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -54,12 +54,12 @@
   // Settings shows plain sentences only; the raw cause goes to HazzardHealth (Diagnostics).
   function friendlyOffline(error){
     const message=String(error?.message||'');
-    if(HazzardHealth.isQuota(error)||/quota/i.test(message))return 'Phone storage is full, so the offline copy could not be saved. Free some space, then tap Retry offline download.';
+    if(HazzardHealth.isQuota(error)||/quota/i.test(message))return 'Phone storage is full, so the offline copy could not be saved. Free some space, then tap Retry.';
     if(error?.offlineUnsupported)return 'This browser cannot keep an offline copy. The reader still works while you are online.';
-    if(/another tab/i.test(message))return 'Another open tab is already downloading the offline copy. Wait for it to finish, or close it and tap Retry offline download.';
+    if(/another tab/i.test(message))return 'Another open tab is already downloading the offline copy. Wait for it to finish, or close it and tap Retry.';
     if(/^Release changed/.test(message))return 'A newer version of the reader is available. Reload the page, then try again.';
-    if(!navigator.onLine||HazzardHealth.isNetwork(error)||/^(?:Download failed|Offline download interrupted)/.test(message))return 'The connection dropped during the offline download. Tap Retry offline download when you are online.';
-    return 'The offline copy could not be saved. Tap Retry offline download.';
+    if(!navigator.onLine||HazzardHealth.isNetwork(error)||/^(?:Download failed|Offline download interrupted)/.test(message))return 'The connection dropped during the offline download. Tap Retry when you are online.';
+    return 'The offline copy could not be saved. Tap Retry.';
   }
   // Read before the router starts; the marker is removed at once so a later reload does not repeat it.
   const updateFellBack=!!history.state?.hazzardUpdateFallback;
@@ -120,7 +120,12 @@
           !navigator.onLine?'Reconnect to download the offline copy.':waiting()?'Use the update control to activate the saved copy.':
           (preparing||starting||registration?.installing)?'The live reader downloads its offline copy automatically.':'';
         const retry = !!prepareError && navigator.onLine && !starting;
-        download.textContent = retry ? 'Retry offline download' : 'Download for offline';
+        const label = retry ? 'Retry' : 'Download';
+        if (download.dataset.label !== label) {
+          download.dataset.label = label;
+          download.innerHTML = HazzardIcon(retry ? 'redo' : 'download') + '<span>' + label + '</span>';
+          download.setAttribute('aria-label', retry ? 'Retry offline download' : 'Download for offline');
+        }
         setButtonUnavailable(download,retry ? '' : why);
         download.hidden=download.disabled;
         const status=document.getElementById('settingsOfflineStatus');
