@@ -58,7 +58,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 
 ## Management Framework & Treatment
 - Two questions drive initial antibiotic selection: whether the patient has severe pneumonia or risk factors for unusual pathogens, and whether the patient meets criteria for frailty. If both answers are "no," use standard younger-adult regimens; if severe pneumonia or unusual-pathogen risk is present, consider broadening coverage; if mildly frail, use the same antibiotics as for independent patients alongside functional and cognitive monitoring; and if moderately to severely frail, provide broader coverage in addition to routine pathogens (pp1687–1689).
-- Current practice (not the book): the 2025 American Thoracic Society (ATS) guideline suggests systemic corticosteroids for adult inpatients with severe community-acquired pneumonia (CAP) (conditional recommendation, low-quality evidence; this excludes severe CAP caused by influenza) and recommends against them for adult inpatients with nonsevere CAP (strong recommendation, low-quality evidence) (ATS CAP guideline, 2025).
+- Current practice (not the book): the 2025 American Thoracic Society (ATS) guideline, written for immunocompetent adults, suggests systemic corticosteroids for adult inpatients with severe community-acquired pneumonia (CAP) (conditional recommendation, low-quality evidence; this excludes severe CAP caused by influenza) and recommends against them for adult inpatients with nonsevere CAP who have no other established indication for corticosteroids, such as COPD (strong recommendation, low-quality evidence) (ATS CAP guideline, 2025).
 
 <span data-exam-page="1688"></span>
 
@@ -79,7 +79,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 - After clinical stability is reached, a switch from intravenous to oral antibiotics is safe and shortens the hospital stay with equivalent outcomes; bacteremia does not lengthen the required intravenous course (p1690). Harrison 22e (p1028) puts the switch point at a patient who can take and absorb oral drugs, is hemodynamically stable and is improving.
 - Meta-analyses suggest a **5- to 7-day** antibiotic course is sufficient to cure pneumonia even in older adults. Extend treatment for *Legionella*, resistant gram-negative bacilli, or MRSA, or for fever lasting beyond **72 hours**, persistence of **more than 1** instability criterion, inadequate initial coverage, or complications (p1690).
 
-> Current practice (not the book): The 2025 ATS guideline conditionally supports fewer than five days of antibiotics, with a minimum of three days, in selected outpatients and nonsevere inpatients once stable. Severe CAP generally requires at least five days. Organism, complications and clinical response can require longer treatment. [ATS CAP guideline update, 2025](https://pubmed.ncbi.nlm.nih.gov/40679934/).
+> Current practice (not the book): The 2025 ATS guideline conditionally supports fewer than five days of antibiotics, with a minimum of three days, in selected outpatients and nonsevere inpatients once stable. For inpatients with severe CAP who reach clinical stability, it makes a strong recommendation (low-quality evidence) for five or more days. Organism, complications and clinical response can require longer treatment. [ATS CAP guideline update, 2025](https://pubmed.ncbi.nlm.nih.gov/40679934/).
 
 <span data-exam-page="1690"></span>
 
@@ -266,7 +266,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 **Antibiotic treatment**
 
 - Empiric CAP, nonsevere inpatient row (also listed for prefrailty): amoxicillin-clavulanate, ceftriaxone, cefotaxime or ceftaroline **with azithromycin or a fluoroquinolone** (<a href="?chapter=105#p1688">p1688</a>).
-- Current practice (not the book): the 2025 American Thoracic Society (ATS) guideline suggests systemic corticosteroids for adult inpatients with severe community-acquired pneumonia (CAP) (conditional recommendation, low-quality evidence; this excludes severe CAP caused by influenza) and recommends against them for adult inpatients with nonsevere CAP (strong recommendation, low-quality evidence) (ATS CAP guideline, 2025).
+- Current practice (not the book): the 2025 American Thoracic Society (ATS) guideline, written for immunocompetent adults, suggests systemic corticosteroids for adult inpatients with severe community-acquired pneumonia (CAP) (conditional recommendation, low-quality evidence; this excludes severe CAP caused by influenza) and recommends against them for adult inpatients with nonsevere CAP who have no other established indication for corticosteroids, such as COPD (strong recommendation, low-quality evidence) (ATS CAP guideline, 2025).
 
 - Current practice (not the book): for an adult inpatient with nonsevere CAP and no MRSA or Pseudomonas risk factors, ATS/IDSA recommends either a beta-lactam plus a macrolide or respiratory fluoroquinolone monotherapy; Hazzard’s table prints a plus sign before the azithromycin/fluoroquinolone alternatives.
 
@@ -287,7 +287,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 
 - Meta-analyses suggest antibiotic therapy of **5 to 7 days** is sufficient for most pneumonia in older adults; absence of clinical stability after **3 to 4 days** or deterioration within **72 hours** increases mortality **fivefold** (<a href="?chapter=105#p1690">p1690</a>).
 
-- Current practice (not the book): the 2025 ATS guideline conditionally supports fewer than five days of antibiotics, with a minimum of three days, in selected outpatients and nonsevere inpatients once stable; severe CAP generally requires at least five days.
+- Current practice (not the book): the 2025 ATS guideline conditionally supports fewer than five days of antibiotics, with a minimum of three days, in selected outpatients and nonsevere inpatients once stable; for inpatients with severe CAP who reach clinical stability, it makes a strong recommendation (low-quality evidence) for five or more days.
 
 **Vaccination**
 

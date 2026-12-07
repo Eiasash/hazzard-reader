@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v510",
+      "date": "2026-12-07",
+      "changes": [
+        "Carried corrections: when DOACs are excluded in valve disease, INR targets by valve type, pneumatosis, the septic-shock pressure target in older adults, and guideline lines rechecked against newly fetched sources"
+      ]
+    },
+    {
       "version": "v509",
       "date": "2026-12-07",
       "changes": [
