@@ -268,7 +268,7 @@ The low target range is <strong>0.5 to 0.9 ng/mL</strong>, which subsequent DIG 
 
 <details data-recall-key="76s:recall-13"><summary>Answer</summary>
 
-CRT is indicated in NYHA class II to IV HFrEF with an <strong>ejection fraction of 35% or less</strong> and a <strong>QRS duration of 150 ms or longer</strong>; response is most likely with sinus rhythm, <strong>left bundle branch block</strong> and NYHA II, III or ambulatory IV. CRT (biventricular pacing) improves symptoms, exercise tolerance, quality of life and survival, including in selected octogenarians; an ICD reduces sudden death but does not improve quality of life (p1184; Ch 77 Table 77-5, p1199).
+CRT is indicated in NYHA class II to IV HFrEF with an <strong>ejection fraction of 35% or less</strong> and a <strong>QRS duration of 150 ms or longer</strong> (with LBBB, 120–149 ms gives a moderate likelihood of response); response is most likely with sinus rhythm, <strong>left bundle branch block</strong> and NYHA II, III or ambulatory IV. CRT (biventricular pacing) improves symptoms, exercise tolerance, quality of life and survival, including in selected octogenarians; an ICD reduces sudden death but does not improve quality of life (p1184; Ch 77 Table 77-5, p1199).
 
 </details>
 
@@ -364,7 +364,7 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 
 - An **ICD** is for primary prevention in NYHA class II to III HFrEF with ejection fraction **35% or less**, or secondary prevention after cardiac arrest from ventricular tachycardia or fibrillation; a meta-analysis suggests benefit declines with age (<a href="?chapter=76#p1184">p1184</a>). *Asked June 2023.*
 
-- Cardiac resynchronization therapy is indicated in NYHA class **II to IV** HFrEF with a left ventricular ejection fraction of **35% or less** and a QRS duration of **150 ms or longer**; left bundle branch block gives the greatest benefit, and response is most likely with sinus rhythm, LBBB and NYHA II, III or ambulatory IV (<a href="?chapter=76#p1184">p1184</a>; Ch 77 Table 77-5, p1199). Unlike an ICD, CRT improves symptoms, exercise tolerance and quality of life as well as survival. *Asked May 2024.*
+- Cardiac resynchronization therapy is indicated in NYHA class **II to IV** HFrEF with a left ventricular ejection fraction of **35% or less** and a QRS duration of **150 ms or longer** (with LBBB, a QRS of 120–149 ms gives a moderate likelihood of response); left bundle branch block gives the greatest benefit, and response is most likely with sinus rhythm, LBBB and NYHA II, III or ambulatory IV (<a href="?chapter=76#p1184">p1184</a>; Ch 77 Table 77-5, p1199). Unlike an ICD, CRT improves symptoms, exercise tolerance and quality of life as well as survival. *Asked May 2024.*
 
 - In selected end-stage refractory HFrEF, including patients in their **70s and early 80s**, an **LVAD** as bridge or destination therapy improves symptoms, quality of life and survival; most transplant centers exclude patients older than 70 to 75 years (<a href="?chapter=76#p1189">p1189</a>–<a href="?chapter=76#p1190">p1190</a>). *Asked June 2025, 2020.*
 

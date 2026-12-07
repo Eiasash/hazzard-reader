@@ -18639,7 +18639,7 @@
       },
       {
         "title": "Nonpharmacologic care, devices, advanced HF and prognosis",
-        "mnemonic": "ICD saves life not quality; CRT = EF ≤35% + QRS ≥150 (LBBB best); 5-year survival <50%",
+        "mnemonic": "ICD saves life not quality; CRT = EF ≤35% + QRS ≥150 (LBBB best; LBBB 120–149 moderate); 5-year survival <50%",
         "page": "1176–1179, 1184, 1189–1190",
         "groups": [
           {
@@ -18657,7 +18657,7 @@
             "items": [
               "Implantable cardioverter-defibrillators (ICDs): indicated for primary prevention in NYHA class II to III HFREF with ejection fraction 35% or less, or secondary prevention after cardiac arrest from ventricular tachyarrhythmia. A meta-analysis suggested that benefit declines with age: patients with life expectancy under 12 to 18 months are unlikely to benefit, and patients aged 80 years or older are twice as likely to have major implant complications; discuss device deactivation before implantation.",
               "ICDs reduce sudden death but do not improve quality of life; CRT (cardiac resynchronization therapy) improves symptoms, exercise tolerance, quality of life and survival in selected HFREF, including octogenarians",
-              "Cardiac resynchronization therapy (CRT) indication: NYHA class II to IV HFREF, ejection fraction 35% or less, and QRS duration 150 ms or longer; left bundle branch block (present in 20% to 30% of HFREF) gives the greatest benefit, and benefit tends to be greater in women. Patients aged 80 years or older are more likely to receive CRT-P (without defibrillator).",
+              "Cardiac resynchronization therapy (CRT) indication: NYHA class II to IV HFREF, ejection fraction 35% or less, and QRS duration 150 ms or longer (with LBBB, 120–149 ms gives a moderate likelihood of response, Table 77-5, p1199); left bundle branch block (present in 20% to 30% of HFREF) gives the greatest benefit, and benefit tends to be greater in women. Patients aged 80 years or older are more likely to receive CRT-P (without defibrillator).",
               "MitraClip (COAPT, n = 614, moderate-to-severe or severe secondary MR (mitral regurgitation) despite maximal therapy): lower HF hospitalization and all-cause mortality than medical therapy alone — only after multidisciplinary heart-team evaluation including a geriatrician"
             ]
           },
