@@ -208,7 +208,7 @@
         "מטופל תשוש — a person whose reduced function requires partial help with daily activities (definition 4).",
         "מטופל סיעודי — chronic disease/permanent impairment with prolonged skilled medical monitoring needs, plus bed/wheelchair confinement, incontinence or difficult walking due to pathology/complications (definition 5).",
         "מטופל תשוש-נפש — a mobile patient with marked cognitive decline requiring full daily-activity assistance, mobility guidance and round-the-clock safety supervision; this definition is for placement in a תשושי נפש department (definition 6).",
-        "מטופל סיעודי-מורכב — permanently סיעודי or תשוש נפש plus the specified high-skill treatment/supervision needs; listed conditions include grade 3–4 pressure wounds and regular dialysis in a nursing-dependent patient (definition 7, items 2 and 5).",
+        "מטופל סיעודי-מורכב — permanently סיעודי or תשוש נפש plus the specified high-skill treatment/supervision needs; listed conditions include grade 3–4 pressure wounds and regular dialysis in a nursing-dependent patient (Circular 4/2010 §4.1, §4.3.2 and §4.3.5; repeated in procedure 0.2.1 definition 7).",
         "מטופל שיקומי — needs rehabilitation for full or partial functional recovery after illness with functional decline (definition 8).",
         "For a patient already hospitalized ב״קוד״ (MoH-funded code), a change of status is determined by the district geriatrician after the classification committee’s decision — נוהל 3.4.2, סעיף 3.5. This source does not establish the end-of-rehab transfer procedure for HMO-funded rehabilitation."
       ],
@@ -222,6 +222,11 @@
           "document": "israel-law-new/ng-3-4-2.pdf",
           "locator": "נוהל 3.4.2, סעיף 3.5",
           "via": "chapters/israel_law.md — שינוי סטטוס; scope limitation"
+        },
+        {
+          "document": "8LicensingandOperating.pdf",
+          "locator": "PDF עמ׳ 2; חוזר 4/2010 §4.1, §4.3.2, §4.3.5",
+          "via": "Rendered page image"
         }
       ],
       "questions": [
@@ -490,7 +495,7 @@
         "במחלוקת על צורך בשיקום: הערכה במסגרת שיקומית אשפוזית או חוות דעת נוספת של מומחה בגריאטריה/שיקום המקובל על המבטח; מתעדים אי־הסכמה. בקשת ״קוד״ עוברת ללשכת הבריאות אם סיעודי/תשוש נפש אינו יכול לחזור לקהילה. [עמ׳ 3, §§4.9–4.10]",
         "אין להחזיר למוסד ללא רישוי מתאים; חשד להתעללות במסגרת המוצא מחייב אשפוז עד סידור מתאים ודיווח לפקיד סעד או למשטרה. חולה שיקומי שאינו יכול לחזור לביתו יועבר בהקדם למסגרת שיקום מורשית. [עמ׳ 3–4, §5]",
         "שחרור מהמחלקה לרפואה דחופה: המטופל חוזר למסגרת שממנה בא, ללא קשר למצבו התפקודי, פרט לחריגים: מוסד ללא רישוי, ערירי שאי אפשר להמשיך לטפל בו בביתו, מי שהוגדר שיקומי, סיעודי מורכב, תת־אקוטי או זקוק להנשמה ממושכת, וחשד להתעללות. הפניית מטופל תת־אקוטי למרכז רפואי גריאטרי טעונה אישור מראש של קופת החולים. מטופל ממוסד סיעודי הזקוק להמשך טיפול תוך־ורידי חוזר למוסד רק אם יש למוסד הרשאה לטיפול כזה, באישור ובתיאום עם המוסד. [עמ׳ 3–4, §§5.1–5.4]",
-        "חוזר 4/2010 מגדיר את התנאים לאשפוז בסיעוד מורכב ומוציא מטופל בעל פוטנציאל שיקומי מכלל המתאימים למחלקה זו. לפי חוזר 26/2010, לאחר שהגריאטר קבע את מצבו של המטופל ואת הצורך באשפוז המשכי או בטיפול המשכי אחר בקהילה, יש להפנות את המטופל לגורם המבטח. מחלוקת על השמה בסיעוד מורכב מובאת לגריאטר המחוזי, ובאין פתרון לראש האגף לגריאטריה. במחלוקת על סיווג שיקומי יש להפנות להערכה שיקומית במסגרת אשפוזית או לקבל חוות דעת נוספת ממומחה בגריאטריה או בשיקום המוסכם על הגורם המבטח."
+        "חוזר 4/2010 מגדיר את התנאים לאשפוז בסיעוד מורכב ומוציא מטופל בעל פוטנציאל שיקומי מכלל המתאימים למחלקה זו. לפי חוזר 26/2010, לאחר שהגריאטר קבע את מצבו של המטופל ואת הצורך באשפוז המשכי או בטיפול המשכי אחר בקהילה, יש להפנות את המטופל לגורם המבטח. מחלוקת על השמה בסיעוד מורכב מובאת לגריאטר המחוזי, ובאין פתרון לראש האגף לגריאטריה ו/או להנהלת המשרד. במחלוקת על סיווג שיקומי יש להפנות להערכה שיקומית במסגרת אשפוזית או לקבל חוות דעת נוספת ממומחה בגריאטריה או בשיקום המוסכם על הגורם המבטח."
       ],
       "sources": [
         {

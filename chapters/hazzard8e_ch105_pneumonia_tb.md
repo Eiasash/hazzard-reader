@@ -242,6 +242,8 @@ monitoring of clinical, functional, and cognitive areas and interventions to res
 
 > *Table 105-9 reproduced as a page image (printed p. 1688) — the grid did not extract reliably as text for this fast build.*
 
+> Current practice (not the book): for ESBL-producing Enterobacterales outside the urinary tract a carbapenem is preferred (ertapenem, meropenem or imipenem; meropenem or imipenem in critical illness or hypoalbuminemia), and piperacillin-tazobactam and cefepime are not suggested even when the isolate tests susceptible; for P. aeruginosa that tests susceptible, a non-carbapenem β-lactam (aztreonam, cefepime, ceftazidime or piperacillin-tazobactam) or a fluoroquinolone is favoured over a carbapenem, and in bacteremia most recent observational studies find one active β-lactam as efficacious as a combination (Harrison 22e, p1309) — [IDSA guidance on antimicrobial-resistant gram-negative infections, 2026](https://www.idsociety.org/practice-guideline/amr-guidance/).
+
 ![Table 105-10](hazzard8e_ch105_table105-10_p1688.webp)
 
 **Table 105-10 — Empirical antibiotic treatment for hospital-acquired pneumonia (HAP)**

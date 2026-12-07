@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v514",
+      "version": "v515",
       "date": "2026-12-08",
       "changes": [
         "Ham's Primary Care Geriatrics 8e notes added at the end of the Study page in 39 chapters, with a link from the head of Book text"
+      ]
+    },
+    {
+      "version": "v514",
+      "date": "2026-12-08",
+      "changes": [
+        "Current practice updated from newly filed sources: resistant gram-negative treatment (IDSA 2026), complex-nursing admission criteria (Health Ministry circular 4/2010), diabetes in older adults (ADA 2025/2026, time in range) and H. pylori test-of-cure preparation (ACG 2024)"
       ]
     },
     {
