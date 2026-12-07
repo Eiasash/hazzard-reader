@@ -1,6 +1,6 @@
 /* One URL describes the visible surface. Unified session trail powers Back, Forward and browser history. */
 window.HazzardRouter=(()=>{
-  let activate,leave,capture,tail=Promise.resolve(),generation=0,traversing=false;
+  let activate,leave,capture,tail=Promise.resolve(),generation=0,traversing=false,failedURL='';
   const TRAIL_KEY='hazzard-nav-trail:'+location.pathname;
   const MAX_ENTRIES=100;
   function makeId(){return 't'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
@@ -112,11 +112,12 @@ window.HazzardRouter=(()=>{
   }
   function render(url,state,back=false,force=false,snapshot=null){
     const request=++generation;
-    signalBusy(true);
+    failedURL='';signalBusy(true);
     tail=tail.catch(()=>{}).then(()=>{
       if(request===generation)return activate(url,state,back,()=>request===generation,force,snapshot);
     }).catch(error=>{
       if(request!==generation)return;
+      failedURL=url.href;
       document.dispatchEvent(new CustomEvent('reader-route-error',{detail:error}));
     }).finally(()=>{if(request===generation)signalBusy(false);});
     return tail;
@@ -141,6 +142,7 @@ window.HazzardRouter=(()=>{
     canonical(url);
     if(!activate||askToLeaveExam(url))return tail;
     if(!replace&&isTransientSheetUrl(location.href)&&!isTransientSheetUrl(url.href))replace=true;
+    if(url.href===failedURL)force=true;
     if(!force&&url.href===location.href)return tail;
     let activeState=history.state;
     if(url.href!==location.href){

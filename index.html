@@ -717,7 +717,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v485</small>
+  <small id="settingsVersion">Version v486</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -2754,7 +2754,9 @@ async function notebookSections(ch,items){
   smoothPageMarkers(root);await registerUnits(root,units,registry,[],true);
   const aliases=ch==='articles'&&window.HazzardLawCards?.bulletAliases?[...(rawAliases||[]),...HazzardLawCards.bulletAliases(root,'articles')]:(rawAliases||[]);
   await macroYield();
-  HazzardChapterContent.formatReadEndMatter(root,ch);HazzardStudyPage.mount(root,ch);
+  HazzardChapterContent.formatReadEndMatter(root,ch);
+  await HazzardMemoryAids.decorate(root,ch);
+  HazzardStudyPage.mount(root,ch);
   return notebookPlacements(root,units,items,aliases);
 }
 async function fillNotebookHighlights(list,ch,items,onCountChange,ticket){
@@ -4341,10 +4343,18 @@ function bookGroup(ix,start){
 }
 function refreshBookNumbers(saved){
   if(!copy.querySelector('[data-mark-key][data-point]'))return false;
-  const byId=new Map(bookItems(saved).map(i=>[i.id,i.mark]));
+  const byId=new Map(bookItems(saved).map(item=>[item.id,item]));
+  let previous=0;
   for(const marker of copy.querySelectorAll('[data-mark-key][data-point]')){
-    const point=byId.get(marker.dataset.markKey)?.number;
-    if(point)marker.dataset.point=String(point);
+    const item=byId.get(marker.dataset.markKey);
+    if(!item?.mark.number)continue;
+    let number=item.mark.number;
+    if(cid==='articles'&&inheritedLawIds.size){
+      // A local insertion may shift the displayed number of a later Law point.
+      // Keep the inherited record and its number on the original page intact.
+      number=followingPointNumber(item.mark.restart?0:previous,item.mark,inheritedLawIds.has(item.kind+':'+item.id));
+    }
+    marker.dataset.point=String(number);previous=number;
   }
   return false;
 }
@@ -4367,19 +4377,20 @@ function placedBookItems(saved,ix=bookTextIndex(),onlyNumbered=false){
   }
   return items;
 }
-function changeBookRange(saved,ix,start,end){
+function visibleBookItems(saved,ix=bookTextIndex(),laws){
   const items=placedBookItems(saved,ix);
-  if(cid==='articles'&&inheritedLawIds.size){
-    const fromLaws=legacyArticleSavedMarks();
-    if(fromLaws){
-      const extra={version:1,chapterId:'articles',marks:{},ranges:{}};
-      for(const key of inheritedLawIds){
-        const colon=key.indexOf(':'),kind=key.slice(0,colon),id=key.slice(colon+1);
-        if(fromLaws[kind]?.[id])extra[kind][id]=fromLaws[kind][id];
-      }
-      for(const item of placedBookItems(extra,ix))items.push({...item,protected:true});
-    }
+  if(cid!=='articles'||!inheritedLawIds.size)return items;
+  laws??=readHighlights('stage-a-highlights-v1:laws');
+  const inherited={marks:{},ranges:{}};
+  for(const key of inheritedLawIds){
+    const colon=key.indexOf(':'),kind=key.slice(0,colon),id=key.slice(colon+1);
+    if(laws[kind]?.[id])inherited[kind][id]=laws[kind][id];
   }
+  for(const item of placedBookItems(inherited,ix))items.push({...item,protected:true});
+  return items;
+}
+function changeBookRange(saved,ix,start,end){
+  const items=visibleBookItems(saved,ix);
   const sameBlock=sameBlockForIndex(ix);
   const strokeColour=numbering?resolvePointStrokeColour(ix.s,start,end,items,{colour,sameBlock}):colour;
   const plan=planHighlightStroke(ix.s,start,end,items,{colour:strokeColour,numbered:numbering,sameBlock});
@@ -4425,28 +4436,62 @@ function changeBookRange(saved,ix,start,end){
   return {changed:true,consumedFlashIds};
 }
 function eraseBookRange(saved,ix,start,end){
-  const items=placedBookItems(saved,ix);
-  const hit=planEraseStroke(ix.s,start,end,items);
-  if(!hit.length)return {changed:false,removed:0};
-  const removedIds=hit.map(item=>item.id);
-  for(const item of hit)delete saved[item.kind][item.id];
-  if(hit.some(item=>item.mark.number))renumberAfterPointRemoval(items,removedIds,'at');
-  return {changed:true,removed:hit.length};
+  const lawsKey='stage-a-highlights-v1:laws';
+  const laws=cid==='articles'&&inheritedLawIds.size?readHighlights(lawsKey):null;
+  const items=visibleBookItems(saved,ix,laws),hit=planEraseStroke(ix.s,start,end,items);
+  if(!hit.length)return;
+  const changes=[{key:highlightStorageKey,before:structuredClone(saved),after:saved}];
+  if(hit.some(item=>item.protected))changes.push({key:lawsKey,before:structuredClone(laws),after:laws});
+  for(const item of hit)delete (item.protected?laws:saved)[item.kind][item.id];
+  if(hit.some(item=>item.mark.number))renumberAfterPointRemoval(items,hit.map(item=>item.id),'at');
+  const writes=changes.filter(({before,after})=>JSON.stringify(before)!==JSON.stringify(after));
+  writeBookChanges(writes);
+  offerMarkUndo(undoBookChanges(writes),hit.length===1?'1 highlight removed':hit.length+' highlights removed');
+}
+function writeBookChanges(changes){
+  // A single Article stroke can change both the article and its inherited Law marks.
+  // Stage the flashcard prompts until both stores and their removal records are saved.
+  const keys=changes.map(change=>change.key);
+  if(keys.some(key=>HazzardStorage.blockedKeys().includes(key)))throw Error('Restore your chapter highlights before editing.');
+  const raw=new Map([...keys,HazzardStorage.removals.key].map(key=>[key,localStorage.getItem(key)]));
+  const removedCards=[];
+  try{
+    for(const {key,before,after} of changes){
+      writeHighlights(after,key,after._baseRaw,{});
+      for(const {kind,id} of bookItems(before)){
+        if(!after[kind]?.[id])removedCards.push(HazzardFlashcards.highlightId(after.chapterId,kind,id));
+      }
+    }
+  }catch(error){
+    for(const [key,value] of raw){
+      if(localStorage.getItem(key)===value)continue;
+      if(value===null)localStorage.removeItem(key);else localStorage.setItem(key,value);
+    }
+    throw error;
+  }
+  resyncHighlights(false);
+  if(localStorage.getItem(HazzardFlashcards.KEY))HazzardFlashcards.askKeep(removedCards);
+}
+function undoBookChanges(changes){
+  return ()=>{
+    const writes=[];
+    for(const {key,before,after} of changes){
+      const current=readHighlights(key);
+      if(JSON.stringify(current)!==JSON.stringify(after))throw Error('Highlights changed. Undo is no longer available.');
+      const removals=HazzardStorage.removals.read().highlights[before.chapterId]||{};
+      for(const {kind,id,mark} of bookItems(before)){
+        if(JSON.stringify(mark)===JSON.stringify(current[kind]?.[id]))continue;
+        const signature=kind==='marks'?'m:'+id:HazzardStorage.removals.rangeSignature(mark);
+        mark.at=Math.max(Date.now(),(removals[signature]||0)+1,(current[kind]?.[id]?.at||0)+1,mark.at+1||0);
+      }
+      Object.defineProperty(before,'_baseRaw',{value:current._baseRaw,configurable:true});
+      writes.push({key,before:current,after:before});
+    }
+    writeBookChanges(writes);
+  };
 }
 function undoBookChange(before,after){
-  const account=JSON.stringify(after);
-  return ()=>{
-    const current=readHighlights();
-    if(JSON.stringify(current)!==account)throw Error('Highlights changed. Undo is no longer available.');
-    const removals=HazzardStorage.removals.read().highlights[cid]||{};
-    for(const {kind,id,mark} of bookItems(before)){
-      if(JSON.stringify(mark)===JSON.stringify(current[kind]?.[id]))continue;
-      const key=kind==='marks'?'m:'+id:HazzardStorage.removals.rangeSignature(mark);
-      mark.at=Math.max(Date.now(),(removals[key]||0)+1,(current[kind]?.[id]?.at||0)+1,mark.at+1||0);
-    }
-    Object.defineProperty(before,'_baseRaw',{value:localStorage.getItem(highlightStorageKey),configurable:true});
-    persistBook(before);
-  };
+  return undoBookChanges([{key:highlightStorageKey,before,after}]);
 }
 let markFocusReturn=null;
 function dismissMarkBar(restoreFocus=false){
@@ -4702,11 +4747,11 @@ function createBook(range,tap=null){
     if(HazzardStorage.blockedKeys().includes(highlightStorageKey))throw Error('Restore your chapter highlights before editing.');
     const saved=readHighlights(),ix=bookTextIndex(),{start,end}=bookOffsets(ix,range);
     if(end<=start)return;
-    const before=structuredClone(saved),result=wasErasing?eraseBookRange(saved,ix,start,end):changeBookRange(saved,ix,start,end);
+    if(wasErasing){eraseBookRange(saved,ix,start,end);return;}
+    const before=structuredClone(saved),result=changeBookRange(saved,ix,start,end);
     if(result?.changed){
       persistBook(saved,result.consumedFlashIds||null);
-      const label=wasErasing?(result.removed===1?'1 highlight removed':result.removed+' highlights removed'):'Highlight changed';
-      offerMarkUndo(undoBookChange(before,saved),label);
+      offerMarkUndo(undoBookChange(before,saved),'Highlight changed');
     }else if(result?.openItem){
       openItem=result.openItem;
     }
@@ -4736,16 +4781,17 @@ function modifyMark(fields){
     }
     const {store:saved,storageKey:targetKey,fromLaws}=readEditableStore(kind,id);
     if(HazzardStorage.blockedKeys().includes(targetKey)||JSON.stringify(saved[kind]?.[id])!==JSON.stringify(mark))throw Error('This highlight changed. Reopen it to edit.');
+    const pointItems=()=>fromLaws?placedBookItems(saved):visibleBookItems(saved);
     if(!fields){
       const before=structuredClone(saved);
-      const prevItems=mark.number?placedBookItems(saved):null;
+      const prevItems=mark.number?pointItems():null;
       delete saved[kind][id];
       if(prevItems)renumberAfterPointRemoval(prevItems,id,'at');
       writeHighlights(saved,targetKey);resyncHighlights(false);closeMark();
       if(!fromLaws)offerMarkUndo(undoBookChange(before,saved),'Highlight removed');return;
     }
     const before=(Object.hasOwn(fields,'colour')||Object.hasOwn(fields,'number'))&&!fromLaws?structuredClone(saved):null;
-    const prevItems=Object.hasOwn(fields,'number')&&!fields.number&&mark.number?placedBookItems(saved):null;
+    const prevItems=Object.hasOwn(fields,'number')&&!fields.number&&mark.number?pointItems():null;
     const nextRecord={...saved[kind][id],...fields,at:Math.max(Date.now(),(mark.at||0)+1)};
     if(Object.hasOwn(fields,'number')){
       if(!fields.number){
@@ -4754,7 +4800,7 @@ function modifyMark(fields){
         if(prevItems)renumberAfterPointRemoval(prevItems,id,'at');
       }else if(!mark.number){
         saved[kind][id]=nextRecord;
-        const items=placedBookItems(saved),self=items.find(i=>i.id===id);
+        const items=pointItems(),self=items.find(i=>i.id===id);
         if(self){
           const otherItems=items.filter(i=>i.id!==id);
           const runColour=pointRunColour(otherItems,self.start,self.end);
@@ -4771,7 +4817,7 @@ function modifyMark(fields){
       saved[kind][id]=nextRecord;
     }
     if(Object.hasOwn(fields,'colour')&&nextRecord.number){
-      recolourPointRun(placedBookItems(saved),id,nextRecord.colour,'at');
+      recolourPointRun(pointItems(),id,nextRecord.colour,'at');
     }
     writeHighlights(saved,targetKey);resyncHighlights();showMark(kind,id,saved[kind][id]);
     if(before)offerMarkUndo(undoBookChange(before,saved),Object.hasOwn(fields,'colour')?'Colour changed':'Numbering changed',true);
@@ -4812,7 +4858,7 @@ $('#pointRestart').onclick=()=>{
     const {store:saved,storageKey:targetKey,fromLaws}=readEditableStore(kind,id);
     if(HazzardStorage.blockedKeys().includes(targetKey)||JSON.stringify(saved[kind]?.[id])!==JSON.stringify(mark))throw Error('This highlight changed. Reopen it to edit.');
     const before=!fromLaws?structuredClone(saved):null;
-    restartPointsFrom(placedBookItems(saved),id,'at');
+    restartPointsFrom(fromLaws?placedBookItems(saved):visibleBookItems(saved),id,'at');
     writeHighlights(saved,targetKey);resyncHighlights();showMark(kind,id,saved[kind][id]);
     if(before)offerMarkUndo(undoBookChange(before,saved),'Numbering restarted',true);
   }catch(e){flash(e.message,6000);closeMark();}
@@ -6177,18 +6223,20 @@ function downloadableNotebook(){
   const file=captureNotebook(true);
   for(const key of Object.keys(localStorage))if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=localStorage.getItem(key);
   // A draft that cannot be applied goes beside storage, unchanged, so the file still downloads.
-  // Restore ignores the extra fields; stored values keep their exact format.
+  // Restore merges these records along with the saved notebook.
   const pendingNotes=[];
   for(const job of noteDrafts.values()){
     try{
       if(HazzardStorage.blockedKeys().includes(job.storageKey))throw Error('Highlight storage needs recovery.');
       const store=JSON.parse(file.storage[job.storageKey]);
       applyNoteDraft(store,job);file.storage[job.storageKey]=JSON.stringify(store);
-    }catch{pendingNotes.push({storageKey:job.storageKey,kind:job.kind,id:job.id,note:job.note,at:job.at});}
+    }catch{pendingNotes.push({storageKey:job.storageKey,kind:job.kind,id:job.id,note:job.note,at:job.at,prior:job.prior});}
   }
   if(pendingNotes.length)file.pendingNotes=pendingNotes;
   const unsaved=mcq?.hasUnsaved?mcq.unsavedData?.():null;
-  if(unsaved)file.unsaved=unsaved;
+  const errorNotes=HazzardMCQ.failedErrorDrafts;
+  if(Object.keys(errorNotes).length)file.unsaved={...unsaved,errorNotes};
+  else if(unsaved)file.unsaved=unsaved;
   return file;
 }
 function captureNotebook(allowUnsaved=false){
@@ -6381,6 +6429,56 @@ async function exportBackup(send,confirmed=false){
 }
 $('#backupNotebook').onclick=()=>exportBackup(false);
 $('#sendNotebook').onclick=()=>exportBackup(true);
+// Unsaved practice records use the same timestamped merge as their regular stores.
+function includeUnsavedPractice(backup,unreadableInFile){
+  const drafts=backup.unsaved;
+  if(drafts==null)return;
+  if(!isRecord(drafts))throw Error('The unsaved practice data could not be read. Keep the backup file.');
+  function include(key,value){
+    validateNotebookValue(key,value);
+    const raw=backup.storage[key];
+    let current=null;
+    if(raw!==undefined){
+      try{const value=notebookValue(key,raw);validateNotebookValue(key,value);current=value;}
+      catch{unreadableInFile.add(key);}
+    }
+    backup.storage[key]=JSON.stringify(mergeNotebookValue(key,current,value));
+  }
+  if(drafts.answers)include(HazzardMCQ.KEY,{version:1,answers:drafts.answers});
+  if(drafts.paper){
+    const {settings,paper}=drafts.paper;
+    include(HazzardMCQ.PAPER_KEY,{version:1,settings,paper,at:Math.max(paper.at,...Object.values(paper.answers).map(a=>a.at))});
+  }
+  if(drafts.errorNotes)include(HazzardPlan.KEY,{...HazzardPlan.empty(),errors:drafts.errorNotes});
+}
+// Apply only to a surviving mark. Missing, changed or newer targets stay in the recovery view.
+function restorePendingNotes(notes,storage){
+  const kept=[];
+  for(const draft of notes||[]){
+    if(!draft||typeof draft.note!=='string')throw Error('A pending note could not be read. Keep the backup file.');
+    const {storageKey:key,kind,id,prior}=draft;
+    const answer=kind==='answer'&&key===HazzardAnswerHighlights.KEY;
+    const book=['marks','ranges'].includes(kind)&&/^stage-a-highlights-v1:(?:\d+s?|laws?|articles)$/.test(key);
+    let applied=false;
+    if((answer||book)&&typeof id==='string'&&Number.isFinite(draft.at)&&draft.at>=0&&Object.hasOwn(storage,key)){
+      try{
+        const store=JSON.parse(storage[key]);validateNotebookValue(key,store);
+        const entries=answer?store.items:store[kind];
+        const entry=entries&&Object.hasOwn(entries,id)?entries[id]:null;
+        const time=answer?'updatedAt':'at';
+        if(entry&&!entry.removed&&(!prior||(entry.text===prior.text&&(kind!=='ranges'||removals.rangeSignature(entry)===removals.rangeSignature(prior))))){
+          if((entry.note||'')===draft.note)applied=true;
+          else if((entry[time]||0)<draft.at){
+            entry.note=draft.note;entry[time]=draft.at;
+            validateNotebookValue(key,store);storage[key]=JSON.stringify(store);applied=true;
+          }
+        }
+      }catch{/* Keep the text available when the destination is unreadable. */}
+    }
+    if(!applied)kept.push(draft);
+  }
+  return kept;
+}
 $('#restoreNotebook').onclick=()=>$('#notebookBackupFile').click();
 $('#notebookBackupFile').onchange=async event=>{
   const file=event.target.files?.[0];if(!file)return;
@@ -6391,6 +6489,10 @@ $('#notebookBackupFile').onchange=async event=>{
     if(backup?.format!=='hazzard-notebook-backup'||backup.version!==1||!isRecord(backup.storage))throw new Error('Choose a Hazzard notebook backup file. Nothing was restored.');
     if(mcq?.hasUnsaved)throw new Error('Some MCQ answers are not saved yet. Save them before restoring a backup.');
     await HazzardMCQ.loadAliases();
+    const unreadableInFile=new Set();
+    if(backup.pendingNotes!=null&&!Array.isArray(backup.pendingNotes))throw Error('The pending notes could not be read. Keep the backup file.');
+    const noteKeys=new Set((backup.pendingNotes||[]).map(n=>n?.storageKey));
+    includeUnsavedPractice(backup,unreadableInFile);
     const plan=()=>{
       const {previous:saved,invalid}=restoreNotebookState(),mergedStorage={...saved},changes=[];
       // A complete file can recover appearance after device storage is cleared.
@@ -6412,8 +6514,13 @@ $('#notebookBackupFile').onchange=async event=>{
           continue;
         }
         if(!isNotebookKey(key))throw new Error('This file contains data outside the Hazzard notebook. Nothing was restored.');
-        let incoming;try{if(typeof raw!=='string')throw new Error();incoming=notebookValue(key,raw)}catch{throw new Error('This backup contains unreadable notebook data. Nothing was restored.')}
-        validateNotebookValue(key,incoming);
+        let incoming;
+        try{if(typeof raw!=='string')throw Error();incoming=notebookValue(key,raw);validateNotebookValue(key,incoming);}
+        catch{
+          // The unreadable source can be the very reason the exporter kept its note separately.
+          if(noteKeys.has(key)&&(key===HazzardAnswerHighlights.KEY||/^stage-a-highlights-v1:(?:\d+s?|laws?|articles)$/.test(key))){unreadableInFile.add(key);continue;}
+          throw Error('This backup contains unreadable notebook data. Nothing was restored.');
+        }
         // A file restores study data. Keep this device's appearance, including its implicit defaults.
         if(key==='stage-a-display-v4'&&!restoreAppearance&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
         const previous=previousNotebookValue(key);let current=null;
@@ -6435,8 +6542,9 @@ $('#notebookBackupFile').onchange=async event=>{
           if(!equalNotebookStorage({[key]:raw},{[key]:next}))mergedStorage[key]=next;
         }
       }
+      const keptNotes=restorePendingNotes(backup.pendingNotes,mergedStorage);
       for(const [key,next]of Object.entries(mergedStorage)){const previous=previousNotebookValue(key);if(next!==previous)changes.push({key,previous,next});}
-      return {changes,invalid};
+      return {changes,invalid,keptNotes};
     };
     let result=plan();
     if(result.changes.length||result.invalid.length){
@@ -6445,7 +6553,7 @@ $('#notebookBackupFile').onchange=async event=>{
       // Answers saved while the snapshot was pending belong in both merge and rollback.
       result=plan();
     }
-    const {changes,invalid}=result;
+    const {changes,invalid,keptNotes}=result;
     const written=[];
     try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
     catch{
@@ -6460,29 +6568,24 @@ $('#notebookBackupFile').onchange=async event=>{
     dispatchEvent(new Event('hazzard-notebook-restored'));
     HazzardMCQ.refreshSettings();mcq?.sync();refreshResume();refreshBackupStatus();renderNotebook();refreshLibraryMarks();refreshMissedCount();
     const savedPaper=HazzardMCQ.readPaper();if(savedPaper?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)'}
-    if(changes.length)schedulePointMigration();
-    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':'Everything in this backup is already saved.')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+size+' text.':''));
-    showKeptBackupItems(backup);
+    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(unreadableInFile.size?' Some records could not be read. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+size+' text.':''));
+    showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
   finally{setButtonUnavailable(restoreButton);event.target.value=''}
 };
-// A backup can carry notes that could not be attached and practice changes that could not be saved
-// (pendingNotes, unsaved). Restore never applies them blindly; it shows their text so nothing is lost.
-function showKeptBackupItems(backup){
+function showKeptBackupItems(notes){
   document.getElementById('backupKeptItems')?.remove();
-  const notes=Array.isArray(backup?.pendingNotes)?backup.pendingNotes.filter(n=>n&&typeof n.note==='string'&&n.note.trim()):[];
-  const unsaved=backup?.unsaved&&typeof backup.unsaved==='object'?backup.unsaved:null;
-  if(!notes.length&&!unsaved)return;
+  if(!notes.length)return;
   const box=document.createElement('details');box.id='backupKeptItems';box.open=true;box.className='backup-kept';
-  const sum=document.createElement('summary');sum.textContent=(notes.length?(notes.length===1?'1 note':notes.length+' notes')+' that could not be attached':'')+(notes.length&&unsaved?' and ':'')+(unsaved?'unsaved practice changes':'')+((notes.length>1||unsaved)?' are':' is')+' kept in this backup';
+  const sum=document.createElement('summary');sum.textContent=notes.length===1?'1 note could not be attached':notes.length+' notes could not be attached';
   box.append(sum);
-  const intro=document.createElement('p');intro.textContent='They were not added to your notebook automatically. Copy what you need; the backup file keeps them.';box.append(intro);
+  const intro=document.createElement('p');intro.textContent='Copy any note you want to keep. The backup file also keeps the original text.';box.append(intro);
   for(const n of notes){
     const ch=String(n.storageKey||'').replace(/^stage-a-highlights-v1:/,'');
-    const p=document.createElement('p');const label=document.createElement('strong');label.textContent=(ch?(/s$/.test(ch)?'Chapter '+ch.slice(0,-1)+' Summary':ch==='law'||ch==='laws'?'Israeli law':ch==='articles'?'Articles':'Chapter '+ch+' Book text'):'Note')+': ';
-    p.append(label,document.createTextNode(n.note));box.append(p);
+    const p=document.createElement('p');const label=document.createElement('strong');label.textContent=(n.kind==='answer'?'Answer highlight':ch?(/s$/.test(ch)?'Chapter '+ch.slice(0,-1)+' Summary':ch==='law'||ch==='laws'?'Israeli law':ch==='articles'?'Articles':'Chapter '+ch+' Book text'):'Note')+': ';
+    const text=document.createElement('bdi');text.textContent=n.note||'(empty note)';
+    p.append(label,text);box.append(p);
   }
-  if(unsaved){const pre=document.createElement('pre');pre.textContent=JSON.stringify(unsaved,null,1).slice(0,4000);const p=document.createElement('p');p.textContent='Unsaved practice changes (as saved in the file):';box.append(p,pre);}
   const host=document.getElementById('backupOverview');(host?.parentElement||document.body).append(box);
 }
 const draggingFiles=event=>event.dataTransfer?.types.includes('Files');
@@ -6687,48 +6790,6 @@ for(const block of copy.querySelectorAll('li,p,td,th,dd')){
 HazzardChapterContent.wrapInlineCitations(copy);
 if(copy.querySelector('[data-point]'))syncPointBadges(copy);
 }
-const inspectedPointStores=new Map();
-let pointMigration=null,pointMigrationPending=false;
-async function migrateStoredPointNumbers(){
-  return; // Stored point numbers belong to the reader and never change unless edited.
-  const keys=Object.keys(localStorage).filter(k=>/^stage-a-highlights-v1:(?:\d+s?|laws?)$/.test(k));
-  for(const key of keys){
-    if(notebookRendering)return;
-    const raw=localStorage.getItem(key);
-    if(!raw||inspectedPointStores.get(key)===raw||HazzardStorage.blockedKeys().includes(key))continue;
-    let saved;
-    try{saved=JSON.parse(raw);}catch{continue;}
-    const items=bookItems(saved).filter(i=>i.mark.number);
-    if(!items.length){inspectedPointStores.set(key,raw);continue;}
-    const chapter=key.slice(key.indexOf(':')+1);
-    let markup;
-    try{markup=await HazzardStudyPreview.html(chapter);}catch{continue;}
-    const template=document.createElement('template');template.innerHTML=markup;
-    let root=template.content.querySelector('article[data-chapter-id]');
-    if(!root){root=document.createElement('article');root.append(template.content);}
-    root.dataset.chapterId=chapter;HazzardChapterContent.formatReadEndMatter(root,chapter);HazzardStudyPage.prepareWording(root,saved);HazzardFlashcards.foldRecall?.(root,chapter,saved);smoothPageMarkers(root);
-    if(chapter==='laws'||chapter==='articles')await HazzardLawCards.decorate(root,'',saved);
-    HazzardStudyPage.mount(root,chapter);
-    const ix=bookTextIndex(root),placed=[];
-    for(const item of items){
-      const match=exactBookQuote(ix.s,item.mark);
-      if(match.at<0||match.ambiguous)break;
-      placed.push({...item,start:match.at,end:match.at+item.mark.text.length,group:bookGroup(ix,match.at)});
-    }
-    if(placed.length!==items.length||localStorage.getItem(key)!==raw)continue;
-    if(numberPlacedPoints(placed))writeHighlights(saved,key);
-    inspectedPointStores.set(key,localStorage.getItem(key));
-  }
-}
-function schedulePointMigration(){
-  pointMigrationPending=true;
-  if(pointMigration)return;
-  pointMigration=new Promise(resolve=>setTimeout(resolve,100)).then(async()=>{
-    while(pointMigrationPending){pointMigrationPending=false;await migrateStoredPointNumbers();}
-  }).catch(()=>{/* An unavailable source or protected store is retried when its page opens. */}).finally(()=>{pointMigration=null;});
-}
-
-
 function revealKeptPassage(card){
   if(card?.readChapter!==cid||!card.back)return false;
   const index=bookTextIndex(),source=card.source||{},text=card.back.replace(/\s+/g,' ').trim();
@@ -7774,84 +7835,112 @@ async function loadArticle(id,force=false,isCurrent=null){
     retry.type='button';retry.textContent='Retry chapter';retry.onclick=()=>router.go(location.href,{force:true});
     next.replaceChildren(title,message,retry);next.dataset.notLoaded='true';reading=false;
   }
-  cancelLineAlignment();clearTimeout(placeTimer);clearTimeout(findTimer);cancelPenGesture();dismissMarkBar();closeStatistics();disposeQuestions();
-  if(!reading){document.body.classList.remove('with-section-outline','with-chapter-companion');desktopCompanion.hidden=true;companionReopen.hidden=true;$('#readerSectionOutline')?.setAttribute('hidden','');}
-  else if(id==='articles'){document.body.classList.remove('with-chapter-companion');desktopCompanion.hidden=true;companionReopen.hidden=true;}
-  if(zoom.open)zoom.close();if(chapterInfo().open)chapterInfo().close();
-  cacheActiveArticle();$('#reader .chapter-nav.endcap')?.remove();
+  cancelLineAlignment();clearTimeout(placeTimer);clearTimeout(findTimer);cancelPenGesture();dismissMarkBar();
+  cacheActiveArticle();
   const stale=()=>Boolean(isCurrent&&!isCurrent());
   const pane=/^(?:\d+s|laws|articles)$/.test(id)?$('#studyPane'):$('#readPane'),prevCopy=copy;
   const baseForTitle=baseChapterId(id),entryForTitle=orderedChapters.find(c=>String(c.number)===baseForTitle);
   const resolvedTitle=id==='law'?'Israel Law & Brookdale':id==='laws'?'Israel Law & Brookdale (Study)':id==='articles'?'Required articles':entryForTitle&&/^\d+$/.test(baseForTitle)?'Ch. '+baseForTitle+' · '+entryForTitle.title+(id!==baseForTitle?' (Study)':''):(entryForTitle?.title||next.querySelector('h1')?.textContent||'Reader');
-  copy=next;copy._mounting=true;cid=mountedId=id;requestedChapter=id;chapterTitle=next.dataset.notLoaded?(next.querySelector('h1')?.textContent||'Chapter unavailable'):resolvedTitle;
-  readingPage=reading;if(reading)lastChapterContext=baseChapterId(id);highlightStorageKey=nextKey;numberingKey='hazzard-number-points:'+id;numbering=localStorage.getItem(numberingKey)==='1';
-  $('#penNumbers').setAttribute('aria-checked',String(numbering));
-  highlightLoadFailed=false;highlightSaveFailed=false;examIndex=-1;userScrolled=false;lastReaderY=0;lastReadingAnchor=null;
-  scrollPositions.delete(readerScroll);lastPlaceWrite=0;findMatches=[];findIndex=-1;clearLanding();
-  notebookCache=null;
-  if(reusable){
-    ({unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory,retainedMarkIds,provenanceRegistry,highlightAliases,examPages,readingPeak}=cached);
-    chapterInfo().querySelector('.chapter-info-body').replaceChildren(...(articleInfo.get(copy)||[]));
-  }else{
-    unitMap=new Map();placedUnits=new Map();rangeMarks=new Map();unplacedRanges=[];highlightHistory=[];readingPeak={ratio:0};
-    [retainedMarkIds,provenanceRegistry,highlightAliases]=metadata||[null,emptyProvenance,[]];
-    if(id==='law'||id==='laws')copy.lang='he';
-    if(reading){
-      try{const saved=readHighlights();HazzardStudyPage.prepareWording(copy,saved);HazzardFlashcards.foldRecall?.(copy,id,saved);}
-      catch{highlightLoadFailed=true;}
-    }
-    if(id==='laws'||id==='articles'){
-      let savedForCards={};
-      try{
-        savedForCards=readHighlights();
-        if(id==='articles'){const fromLaws=legacyArticleSavedMarks();if(fromLaws)savedForCards={marks:{...fromLaws.marks,...savedForCards.marks},ranges:{...(fromLaws.ranges||{}),...(savedForCards.ranges||{})}};}
-      }catch{}
-      await HazzardLawCards.decorate(copy,new URL(location.href).searchParams.get('lawCard')||'',savedForCards);
-      if(stale()){copy._mounting=false;return;}
-    }
-    prepareImages(copy);identifySections();smoothPageMarkers(copy);examPages=[...copy.querySelectorAll('a.pg[data-exam]')];
-    if(reading){
-      await registerUnits(copy,unitMap,retainedMarkIds,contentsTargets,true);
-      if(stale()){copy._mounting=false;return;}
-      if(id==='articles'&&window.HazzardLawCards?.bulletAliases){
-        highlightAliases=[...(highlightAliases||[]),...HazzardLawCards.bulletAliases(copy,'articles')];
-      }
-      if(unitMap.size>250){await macroYield();if(stale()){copy._mounting=false;return;}}
-      const firstBookMark=copy.querySelector('mark:not([data-marked])');
-      if(firstBookMark){const note=document.createElement('p');note.className='printed-mark-legend';note.dataset.readerMetadata='printed-mark';
-        note.textContent='Marked in your printed book';(firstBookMark.closest('p,li,blockquote,figure')||firstBookMark).before(note);}
-      renderBookObjects();renderVerification();
-      if(unitMap.size>250){await macroYield();if(stale()){copy._mounting=false;return;}}
-      await decorateArticle();
-      if(stale()){copy._mounting=false;return;}
-      // Section citations such as (§15(א)) read left-to-right inside Hebrew law text; isolated inside their units.
-      if(id==='law')HazzardLawCards.isolateLocators(copy);
-      if((/^\d+$/.test(id)||id==='law')&&!copy.querySelector('.read-highlight-tip')){
-        // First use only: shown until the reader has a highlight, or dismissed for this session.
-        let dismissed=true;try{dismissed=sessionStorage.getItem('hazzard-hl-tip-dismissed')==='1'||Object.keys(localStorage).some(k=>k.startsWith('stage-a-highlights-v1:')&&localStorage.getItem(k)?.length>2);}catch{}
-        if(!dismissed){
-          const tip=document.createElement('div');tip.className='read-highlight-tip';tip.dataset.readerMetadata='tip';tip.dir='ltr';tip.lang='en';
-          tip.innerHTML='<span>Tip: Press and drag any words to highlight.</span><button type="button" class="quiet">Dismiss</button>';
-          tip.querySelector('button').onclick=()=>{tip.remove();try{sessionStorage.setItem('hazzard-hl-tip-dismissed','1');}catch{}};
-          const h1=copy.querySelector('h1');if(h1)h1.after(tip);else copy.prepend(tip);
-        }
-      }
-      const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(cid));
-      if(chEntry)HazzardChapterContent.presentChapter(copy,cid,chEntry.title);
-      collectChapterInfo();disableTextDrag(copy);
-    }else if(id==='drugs'){syncLibraryHeader();await HazzardDrugs.mount(copy);if(stale()){copy._mounting=false;return;}syncLibraryHeader();}
-  }
-  bindChapterTools();
-  const baseCompanion=baseChapterId(id),companionTarget=baseCompanion==='articles'?null:currentMode==='read'?(baseCompanion==='law'?'laws':baseCompanion+'s'):baseCompanion;
-  document.body.classList.toggle('with-chapter-companion',!companionCollapsed&&wideReader.matches&&reading&&currentMode!=='questions'&&!panel.open&&Boolean(companionTarget)&&manifestChapters.some(c=>String(c.number)===companionTarget));
-  const splitAt=copy.children[24]?.classList.contains('exam-missed')?25:24;
-  const splitNode=!reusable&&reading&&copy.children.length>40?copy.children[splitAt]:null;
+  // The decorators use this shared context. Restore the visible chapter on an error or superseding navigation.
+  const previous={copy,cid,readingPage,highlightStorageKey,numberingKey,numbering,highlightLoadFailed,highlightSaveFailed,
+    unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory,retainedMarkIds,provenanceRegistry,
+    highlightAliases,examPages,readingPeak,contentsTargets,syncedHighlightRaw,syncedLawsRaw};
+  const previousLawIds=[...inheritedLawIds],wasInert=readerScroll.inert;
   const tailNodes=[];
-  if(splitNode){
-    let cur=splitNode;
-    while(cur){const nextNode=cur.nextSibling;tailNodes.push(cur);cur.remove();cur=nextNode;}
+  let mounted=false;
+  readerScroll.inert=true;
+  try{
+    copy=next;copy._mounting=true;cid=id;readingPage=reading;
+    highlightStorageKey=nextKey;numberingKey='hazzard-number-points:'+id;numbering=localStorage.getItem(numberingKey)==='1';
+    highlightLoadFailed=false;highlightSaveFailed=false;
+    if(reusable){
+      ({unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory,retainedMarkIds,provenanceRegistry,highlightAliases,examPages,readingPeak}=cached);
+    }else{
+      unitMap=new Map();placedUnits=new Map();rangeMarks=new Map();unplacedRanges=[];highlightHistory=[];readingPeak={ratio:0};
+      [retainedMarkIds,provenanceRegistry,highlightAliases]=metadata||[null,emptyProvenance,[]];
+      if(id==='law'||id==='laws')copy.lang='he';
+      if(reading){
+        try{const saved=readHighlights();HazzardStudyPage.prepareWording(copy,saved);HazzardFlashcards.foldRecall?.(copy,id,saved);}
+        catch{highlightLoadFailed=true;}
+      }
+      if(id==='laws'||id==='articles'){
+        let savedForCards={};
+        try{
+          savedForCards=readHighlights();
+          if(id==='articles'){const fromLaws=legacyArticleSavedMarks();if(fromLaws)savedForCards={marks:{...fromLaws.marks,...savedForCards.marks},ranges:{...(fromLaws.ranges||{}),...(savedForCards.ranges||{})}};}
+        }catch{}
+        await HazzardLawCards.decorate(copy,new URL(location.href).searchParams.get('lawCard')||'',savedForCards);
+        if(stale())return;
+      }
+      prepareImages(copy);identifySections();smoothPageMarkers(copy);examPages=[...copy.querySelectorAll('a.pg[data-exam]')];
+      if(reading){
+        await registerUnits(copy,unitMap,retainedMarkIds,contentsTargets,true);
+        if(stale())return;
+        if(id==='articles'&&window.HazzardLawCards?.bulletAliases){
+          highlightAliases=[...(highlightAliases||[]),...HazzardLawCards.bulletAliases(copy,'articles')];
+        }
+        if(unitMap.size>250){await macroYield();if(stale())return;}
+        const firstBookMark=copy.querySelector('mark:not([data-marked])');
+        if(firstBookMark){const note=document.createElement('p');note.className='printed-mark-legend';note.dataset.readerMetadata='printed-mark';
+          note.textContent='Marked in your printed book';(firstBookMark.closest('p,li,blockquote,figure')||firstBookMark).before(note);}
+        renderBookObjects();renderVerification();
+        if(unitMap.size>250){await macroYield();if(stale())return;}
+        await decorateArticle();
+        if(stale())return;
+        // Section citations such as (§15(א)) read left-to-right inside Hebrew law text; isolated inside their units.
+        if(id==='law')HazzardLawCards.isolateLocators(copy);
+        if((/^\d+$/.test(id)||id==='law')&&!copy.querySelector('.read-highlight-tip')){
+          // First use only: shown until the reader has a highlight, or dismissed for this session.
+          let dismissed=true;try{dismissed=sessionStorage.getItem('hazzard-hl-tip-dismissed')==='1'||Object.keys(localStorage).some(k=>k.startsWith('stage-a-highlights-v1:')&&localStorage.getItem(k)?.length>2);}catch{}
+          if(!dismissed){
+            const tip=document.createElement('div');tip.className='read-highlight-tip';tip.dataset.readerMetadata='tip';tip.dir='ltr';tip.lang='en';
+            tip.innerHTML='<span>Tip: Press and drag any words to highlight.</span><button type="button" class="quiet">Dismiss</button>';
+            tip.querySelector('button').onclick=()=>{tip.remove();try{sessionStorage.setItem('hazzard-hl-tip-dismissed','1');}catch{}};
+            const h1=copy.querySelector('h1');if(h1)h1.after(tip);else copy.prepend(tip);
+          }
+        }
+        const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(cid));
+        if(chEntry)HazzardChapterContent.presentChapter(copy,cid,chEntry.title);
+        disableTextDrag(copy);
+      }else if(id==='drugs'){await HazzardDrugs.mount(copy);if(stale())return;}
+    }
+    if(stale())return;
+    closeStatistics();disposeQuestions();
+    if(!reading){document.body.classList.remove('with-section-outline','with-chapter-companion');desktopCompanion.hidden=true;companionReopen.hidden=true;$('#readerSectionOutline')?.setAttribute('hidden','');}
+    else if(id==='articles'){document.body.classList.remove('with-chapter-companion');desktopCompanion.hidden=true;companionReopen.hidden=true;}
+    if(zoom.open)zoom.close();if(chapterInfo().open)chapterInfo().close();
+    $('#reader .chapter-nav.endcap')?.remove();
+    requestedChapter=id;chapterTitle=next.dataset.notLoaded?(next.querySelector('h1')?.textContent||'Chapter unavailable'):resolvedTitle;
+    if(reading)lastChapterContext=baseChapterId(id);
+    $('#penNumbers').setAttribute('aria-checked',String(numbering));
+    examIndex=-1;userScrolled=false;lastReaderY=0;lastReadingAnchor=null;
+    scrollPositions.delete(readerScroll);lastPlaceWrite=0;findMatches=[];findIndex=-1;clearLanding();
+    notebookCache=null;
+    if(reusable)chapterInfo().querySelector('.chapter-info-body').replaceChildren(...(articleInfo.get(copy)||[]));
+    else if(reading)collectChapterInfo();
+    else if(id==='drugs')syncLibraryHeader();
+    bindChapterTools();
+    const baseCompanion=baseChapterId(id),companionTarget=baseCompanion==='articles'?null:currentMode==='read'?(baseCompanion==='law'?'laws':baseCompanion+'s'):baseCompanion;
+    document.body.classList.toggle('with-chapter-companion',!companionCollapsed&&wideReader.matches&&reading&&currentMode!=='questions'&&!panel.open&&Boolean(companionTarget)&&manifestChapters.some(c=>String(c.number)===companionTarget));
+    const splitAt=copy.children[24]?.classList.contains('exam-missed')?25:24;
+    const splitNode=!reusable&&reading&&copy.children.length>40?copy.children[splitAt]:null;
+    if(splitNode){
+      let cur=splitNode;
+      while(cur){const nextNode=cur.nextSibling;tailNodes.push(cur);cur.remove();cur=nextNode;}
+    }
+    pane.replaceChildren(copy);if(prevCopy!==copy)prevCopy.remove();mountedId=id;
+    mounted=true;
+  }finally{
+    if(!mounted){
+      readerScroll.inert=wasInert;
+      next._mounting=false;
+      next._disposeEvidence?.();
+      ({copy,cid,readingPage,highlightStorageKey,numberingKey,numbering,highlightLoadFailed,highlightSaveFailed,
+        unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory,retainedMarkIds,provenanceRegistry,
+        highlightAliases,examPages,readingPeak,contentsTargets,syncedHighlightRaw,syncedLawsRaw}=previous);
+      inheritedLawIds.clear();for(const key of previousLawIds)inheritedLawIds.add(key);
+    }
   }
-  prevCopy.remove();pane.replaceChildren(copy);
   $('#studyPane').hidden=pane!==$('#studyPane');$('#readPane').hidden=pane!==$('#readPane');scrollReadingTo(0);
   for(let i=0;i<tailNodes.length;i+=80){
     await macroYield();
@@ -8099,14 +8188,15 @@ async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
 document.addEventListener('reader-route-error',event=>{
   delete document.documentElement.dataset.resolvingRoot;
   const message=event.detail?.message||'Reader view could not load';flash(message);
-  $('#readerNotice').hidden=false;$('#readerNotice').textContent=message;
+  const notice=$('#readerNotice');notice.hidden=false;notice.textContent=message;
+  const retry=document.createElement('button');retry.type='button';retry.textContent='Retry chapter';
+  retry.onclick=()=>router.go(location.href,{force:true});notice.append(' ',retry);
   console.error('Reader navigation:',event.detail);
 });
 
 await router.start(renderRoute,leaveRoute,captureRouteSnapshot);
 window.HazzardPrepareUpdate=prepareReaderUpdate;
 delete document.documentElement.dataset.resolvingRoot;
-schedulePointMigration();
 readyAnnounced=true;
 dispatchEvent(new Event('hazzard-reader-ready'));
 };
