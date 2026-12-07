@@ -12,7 +12,7 @@ Use everyday or clinical language for reader controls. A first-time reader shoul
 Report what can cost the reader study time, saved work or correct teaching; skip style and refactoring suggestions.
 - Saved data: any change that could alter, drop or duplicate existing localStorage values (highlights, notes, answers, review dates, places) through an update, offline reload or backup restore. Storage keys never change.
 - Official questions: stems, choices, keys, accepted sets, IDs and order never change. Practice wording changes carry content_changed and sourceChecked.
-- Book text: the Read chapters (chapters/*.md that are not *_study.md) stay as printed; corrections go beside them, never into them. Study and Cram must keep the book's qualifiers (may, some, up to, in one study) and the population each number belongs to.
+- Book text: correct transcription errors in Read chapters against the printed book. Preserve errors in the book itself and annotate them alongside the passage. Study and Cram must keep the book's qualifiers (may, some, up to, in one study) and the population each number belongs to.
 - Numbers and units in Study, Cram, flashcards and rationales must match the cited page or guideline.
-- Highlights: anything that changes sentence boundaries in a served chapter or Study page shifts saved highlights.
+- Correct chapter and Study text against the book even when a correction leaves a highlight unplaced. Skip highlight aliases and unit-map comparisons.
 - Phone use: text cut off, sideways overflow at 360-412 px, Hebrew order broken, controls a reader cannot find.
