@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v508",
+      "version": "v509",
       "date": "2026-12-07",
       "changes": [
         "New practice questions: 40 written from Harrison 22e on kidney and electrolytes, heart, infections and sepsis, blood and cancer emergencies, liver, lung, stroke and nerve-muscle disease"
+      ]
+    },
+    {
+      "version": "v508",
+      "date": "2026-12-07",
+      "changes": [
+        "Book text: OCR slips corrected against the printed pages in 15 chapters (split words and slashes, APOE ε4, superscript footnotes, spacing around italic terms)"
       ]
     },
     {
