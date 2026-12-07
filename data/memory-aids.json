@@ -969,7 +969,7 @@
           {
             "title": "Complicated Grief, Dignity Therapy & Psychosocial CGA (p80)",
             "items": [
-              "An estimated 9% to 25% of bereaved older adults develop persistent or complicated grief (DSM-V complex bereavement disorder lasting 6 or 12 months after death), associated with disability, cognitive impairment, and suicidal thinking; assessed with the Inventory of Complicated Grief, it responds more effectively to psychotherapy targeted to complicated grief than to standard grief-focused interpersonal psychotherapy.",
+              "An estimated 9% to 25% of bereaved older adults develop persistent or complicated grief (up to 7% of all geriatric patients, bereaved or not, p1024; DSM-V complex bereavement disorder lasting 6 or 12 months after death), associated with disability, cognitive impairment, and suicidal thinking; assessed with the Inventory of Complicated Grief, it responds more effectively to psychotherapy targeted to complicated grief than to standard grief-focused interpersonal psychotherapy.",
               "Existential distress and regret at end of life can be impairing without frank depression or anxiety; dignity therapy (short-term guided elicitation of major life accomplishments, edited, shown to family, and placed in the medical chart) bolsters meaning and has been shown to improve well-being in life-limiting illnesses.",
               "Comprehensive geriatric assessment (CGA) addresses multifactorial psychosocial contributors to syndromes like malnutrition (substance abuse, social isolation, psychiatric disturbances) and ascertains social support, depressive symptoms, mood, financial concerns, durable power of attorney for health care, religious and spiritual beliefs, ADL caregiver availability, home safety, caregiver burden, and patient-centered goals (which may prioritize quality of life or attending a major family event over survival)."
             ]
@@ -3331,7 +3331,7 @@
             ]
           }
         ],
-        "note": "Traps: asking name and address assists [1] Alertness rating, not [2] AMT4. Figure 15-2's RASS panel (p211) omits +4 and prints 'Score other than 0 = Delirium' [sic] as screening shorthand; in Figure 15-2's bCAM panel (p210), RASS is assessed only after acute or fluctuating AMS and inattention (and the printed diagram misprints step III's arrow as 'If 0 → No Delirium' instead of proceeding to step IV when RASS = 0).",
+        "note": "Traps: asking name and address assists [1] Alertness rating, not [2] AMT4. Figure 15-2's RASS panel (p211) omits +4 and prints 'Score other than 0 = Delirium' [sic] as screening shorthand (RASS rates the level of consciousness; in older ED patients a nonzero RASS was 84% sensitive and 88% specific for delirium, so it flags possible delirium for the bCAM, CAM-ICU or 4AT); in Figure 15-2's bCAM panel (p210), RASS is assessed only after acute or fluctuating AMS and inattention (and the printed diagram misprints step III's arrow as 'If 0 → No Delirium' instead of proceeding to step IV when RASS = 0).",
         "source": "Hazzard 8e, Figure 15-2, p210–211",
         "tested": {
           "sitting": "2024-May",
@@ -16187,7 +16187,7 @@
     "66s": [
       {
         "title": "Demographics, Psychosocial Challenges & Delirium Evaluation",
-        "mnemonic": "20% over 55 · 7% complex grief · 34% hidden medical",
+        "mnemonic": "20% over 55 · ≤7% complex grief overall · 34% hidden medical",
         "page": "1021–1027",
         "groups": [
           {
@@ -16203,7 +16203,7 @@
             "items": [
               "Erikson's eighth stage (65 years and older) is integrity versus despair, with wisdom as its basic virtue; older adults of all ages can benefit from psychotherapy provided short-term memory is intact and motivation to change is present.",
               "Depression and anxiety are not normal parts of aging, and there is no age limit to sexual responsiveness (many older adults, including those with cognitive impairment, remain sexually active).",
-              "Complex grief affects up to 7% of geriatric patients; normal grief usually preserves feelings of self-worth, whereas pervasive hopelessness, helplessness, guilt, diminished pleasure, and suicidal ideation raise concern for a major depressive episode.",
+              "Complex grief affects up to 7% of geriatric patients overall, bereaved or not (an estimated 9% to 25% of bereaved older adults, p80); normal grief usually preserves feelings of self-worth, whereas pervasive hopelessness, helplessness, guilt, diminished pleasure, and suicidal ideation raise concern for a major depressive episode.",
               "Subjective loneliness (distress from a gap between desired and perceived social relationships) differs from objective social isolation, rises in the late 80s compared with ages 60 to 80, predicts depressive and anxiety symptoms, and in nine longitudinal studies of nearly 41,000 older adults predicted cognitive decline, MCI, and dementia (with increased amyloid-beta and tau burden observed in cognitively normal lonely elders).",
               "During the COVID-19 pandemic, older adults faced higher physical morbidity and mortality and greater social isolation, yet preliminary evidence indicated they were more resilient with fewer negative mental health outcomes than younger age groups."
             ]
