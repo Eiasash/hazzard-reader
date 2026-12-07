@@ -99448,5 +99448,271 @@
         227
       ]
     ]
+  },
+  {
+    "chapter": "105",
+    "id": "u205",
+    "old": "This microorganism should be suspected in severe COPD (FEV1 < 35% predicted), multiple previous antibiotic treatments, admission to ICU and/ or presence of bronchiectasis, and prior colonization with this organism.",
+    "new": "This microorganism should be suspected in severe COPD (FEV1 < 35% predicted), multiple previous antibiotic treatments, admission to ICU and/or presence of bronchiectasis, and prior colonization with this organism.",
+    "edits": [
+      [
+        140,
+        141,
+        140,
+        140
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u322",
+    "old": "Mildly frail seniors (ie, independent or nearly independent for all basic ADLs) at baseline may suffer acute functional and/ or cognitive impairment with pneumonia.",
+    "new": "Mildly frail seniors (ie, independent or nearly independent for all basic ADLs) at baseline may suffer acute functional and/or cognitive impairment with pneumonia.",
+    "edits": [
+      [
+        124,
+        125,
+        124,
+        124
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u508",
+    "old": "Risk factors for treatment failure and relapse include inadequate adherence to treatment, high burden of clinical disease (presence of cavitary disease, bilateral disease, and/ or extrapulmonary disease), drug resistance, malabsorption, malnourishment, and mistakes in diagnosis.",
+    "new": "Risk factors for treatment failure and relapse include inadequate adherence to treatment, high burden of clinical disease (presence of cavitary disease, bilateral disease, and/or extrapulmonary disease), drug resistance, malabsorption, malnourishment, and mistakes in diagnosis.",
+    "edits": [
+      [
+        176,
+        177,
+        176,
+        176
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u63",
+    "old": "(4) \u0007If isoniazid, rifampicin, or pyrazinamide cannot be used (severe liver disease or infection by a resistant strain): treatment should be done with the combination of at least four active drugs according to the antibiogram, administered for at least 18–24 months. The combination of a fluoroquinolone (levofloxacin 750 mg/day or moxifloxacin 400 mg/ day), an aminoglycoside (amikacin 1 g/day), a polypeptide (capreomycin 15 mg/kg/day), ethambutol, and at least one other active drug (linezolid [300–600 mg/day], ethionamide [15 mg/kg/day—maximum dose 1 g/day], or prothionamide and cycloserine [15 mg/kg/day—maximum dose 1 g/day] can be used.",
+    "new": "(4) \u0007If isoniazid, rifampicin, or pyrazinamide cannot be used (severe liver disease or infection by a resistant strain): treatment should be done with the combination of at least four active drugs according to the antibiogram, administered for at least 18–24 months. The combination of a fluoroquinolone (levofloxacin 750 mg/day or moxifloxacin 400 mg/day), an aminoglycoside (amikacin 1 g/day), a polypeptide (capreomycin 15 mg/kg/day), ethambutol, and at least one other active drug (linezolid [300–600 mg/day], ethionamide [15 mg/kg/day—maximum dose 1 g/day], or prothionamide and cycloserine [15 mg/kg/day—maximum dose 1 g/day] can be used.",
+    "edits": [
+      [
+        352,
+        353,
+        352,
+        352
+      ]
+    ]
+  },
+  {
+    "chapter": "42",
+    "id": "u78",
+    "old": "Frailty and diabetes. In the CHS, both frail and pre-frail subjects had higher rates of diabetes than nonfrail subjects. Furthermore, frail CHS participants were more likely to have higher glucose and insulin levels at baseline and on oral glucose tolerance testing than those who were not frail. Thus, there is no doubt that diabetes and frailty are closely interrelated, but what is uncertain is whether frailty leads to glucose disorders, glucose disorders lead to frailty, or both are casually [sic - causally] related to other common factors. Insulin resistance predicts incident frailty, and diabetes accelerates the loss of skeletal muscle strength—an important component of frailty. Increased expression of inflammatory markers in frail older adults may negatively influence late-life glucose tolerance leading to the development of diabetes and may also have an adverse impact on the microvascular complications of diabetes.",
+    "new": "Frailty and diabetes. In the CHS, both frail and prefrail subjects had higher rates of diabetes than nonfrail subjects. Furthermore, frail CHS participants were more likely to have higher glucose and insulin levels at baseline and on oral glucose tolerance testing than those who were not frail. Thus, there is no doubt that diabetes and frailty are closely interrelated, but what is uncertain is whether frailty leads to glucose disorders, glucose disorders lead to frailty, or both are casually [sic - causally] related to other common factors. Insulin resistance predicts incident frailty, and diabetes accelerates the loss of skeletal muscle strength—an important component of frailty. Increased expression of inflammatory markers in frail older adults may negatively influence late-life glucose tolerance leading to the development of diabetes and may also have an adverse impact on the microvascular complications of diabetes.",
+    "edits": [
+      [
+        52,
+        53,
+        52,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "44",
+    "id": "u830",
+    "old": "Since PLMS are so common in older adults, significant clinical sleep disturbance and/ or daytime sleepiness are required to make the diagnosis.",
+    "new": "Since PLMS are so common in older adults, significant clinical sleep disturbance and/or daytime sleepiness are required to make the diagnosis.",
+    "edits": [
+      [
+        85,
+        86,
+        85,
+        85
+      ]
+    ]
+  },
+  {
+    "chapter": "61",
+    "id": "u717",
+    "old": "The “direct pathway” is a monosynaptic, D1 receptor– mediated excitatory connection between the striatum and the globus pallidus pars interna (GPi) and substantia nigra pars reticulata (SNpr).",
+    "new": "The “direct pathway” is a monosynaptic, D1 receptor–mediated excitatory connection between the striatum and the globus pallidus pars interna (GPi) and substantia nigra pars reticulata (SNpr).",
+    "edits": [
+      [
+        52,
+        53,
+        52,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "61",
+    "id": "u1065",
+    "old": "One of the non-motor symptoms of PD is the tendency toward apathy and conservative decision making with decreased motivation.",
+    "new": "One of the nonmotor symptoms of PD is the tendency toward apathy and conservative decision making with decreased motivation.",
+    "edits": [
+      [
+        14,
+        15,
+        14,
+        14
+      ]
+    ]
+  },
+  {
+    "chapter": "75",
+    "id": "u201",
+    "old": "Current American College of Cardiology/ American Heart Association recommendations are listed in Table 75-2 .",
+    "new": "Current American College of Cardiology/American Heart Association recommendations are listed in Table 75-2 .",
+    "edits": [
+      [
+        39,
+        40,
+        39,
+        39
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u294",
+    "old": "Epidemiologic surveys of COPD are often based on symptoms of chronic bronchitis or physician-diagnosed emphysema/ COPD.",
+    "new": "Epidemiologic surveys of COPD are often based on symptoms of chronic bronchitis or physician-diagnosed emphysema/COPD.",
+    "edits": [
+      [
+        113,
+        114,
+        113,
+        113
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u329",
+    "old": "Third, several conditions such as kyphosis, weak respiratory muscles, obesity—all common among older adults—can lower the FVC, hence reduce the FEV1/ FVC ratio, and underlying COPD may be “masked” in such individuals.",
+    "new": "Third, several conditions such as kyphosis, weak respiratory muscles, obesity—all common among older adults—can lower the FVC, hence reduce the FEV1/FVC ratio, and underlying COPD may be “masked” in such individuals.",
+    "edits": [
+      [
+        149,
+        150,
+        149,
+        149
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u347",
+    "old": "Those with normal FEV1/ FVC ratio, with low FEV1 and evidence of inflammatory airways disease are at risk of disease progression.",
+    "new": "Those with normal FEV1/FVC ratio, with low FEV1 and evidence of inflammatory airways disease are at risk of disease progression.",
+    "edits": [
+      [
+        23,
+        24,
+        23,
+        23
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u376",
+    "old": "Importantly, polypharmacy and complex treatment regimens (which may include oxygen and/ or noninvasive ventilation) may impact adherence to medications, in turn affecting disease control.",
+    "new": "Importantly, polypharmacy and complex treatment regimens (which may include oxygen and/or noninvasive ventilation) may impact adherence to medications, in turn affecting disease control.",
+    "edits": [
+      [
+        87,
+        88,
+        87,
+        87
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u428",
+    "old": "Of note, an increased risk of cardiovascular events was demonstrated in a large cohort study within 30 days of new initiation of LABA and/ or LAMA therapy; hence, patients should be monitored especially carefully during this period.",
+    "new": "Of note, an increased risk of cardiovascular events was demonstrated in a large cohort study within 30 days of new initiation of LABA and/or LAMA therapy; hence, patients should be monitored especially carefully during this period.",
+    "edits": [
+      [
+        138,
+        139,
+        138,
+        138
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u477",
+    "old": "A modest reduction in exacerbations has been found among individuals with COPD with elevated peripheral blood eosinophil counts, and history of frequent exacerbations despite triple LABA/ LAMA/ICS treatment.",
+    "new": "A modest reduction in exacerbations has been found among individuals with COPD with elevated peripheral blood eosinophil counts, and history of frequent exacerbations despite triple LABA/LAMA/ICS treatment.",
+    "edits": [
+      [
+        187,
+        188,
+        187,
+        187
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u512",
+    "old": "Unfortunately, nebulizers have disadvantages, requiring a power source, are not easily portable, must be carefully maintained/ cleaned, and generally take longer to administer.",
+    "new": "Unfortunately, nebulizers have disadvantages, requiring a power source, are not easily portable, must be carefully maintained/cleaned, and generally take longer to administer.",
+    "edits": [
+      [
+        126,
+        127,
+        126,
+        126
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u646",
+    "old": "Other common causes of COPD exacerbation include exposure to environmental irritants (including pollutants, environmental smoke, strong odors such as floor cleansers or perfumes), GERD, allergens, and changes in ambient air temperature and/ or humidity.",
+    "new": "Other common causes of COPD exacerbation include exposure to environmental irritants (including pollutants, environmental smoke, strong odors such as floor cleansers or perfumes), GERD, allergens, and changes in ambient air temperature and/or humidity.",
+    "edits": [
+      [
+        240,
+        241,
+        240,
+        240
+      ]
+    ]
+  },
+  {
+    "chapter": "83",
+    "id": "u464",
+    "old": "ACEI radionuclide scintirenography using technetium-99m diethylenetriamine penta-acetic acid (99m Tc-DTPA) has shown high sensitivity and specificity for renovascular hypertension.",
+    "new": "ACEI radionuclide scintirenography using technetium-99m diethylenetriamine penta-acetic acid (99mTc-DTPA) has shown high sensitivity and specificity for renovascular hypertension.",
+    "edits": [
+      [
+        97,
+        98,
+        97,
+        97
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u685",
+    "old": "Educating caregivers on maintaining fecal continence in patients with dementia (with focus on constipation and other contributing factors) is crucial, and the same applies for patients with chronic neurologic diseases other than dementia, such as Parkinson disease, stroke, and neuropathic bowel (Constipation-Medical and physical issues-Caring for someone with dementia-Living with dementia-Alzheimer Europe [alzheimer-europe.org] from https://www.alzheimer-europe.org/Living-with-dementia/ Caring-for-someone-with-dementia/Medical-and-physical-issues/Constipation#fragment1; Constipation and Faecal Impaction - Information Sheet IS41 [alzscot.org] from https:// www.alzscot.org/sites/default/files/images/0000/0175/constipation-and-faecal-impaction.pdf).",
+    "new": "Educating caregivers on maintaining fecal continence in patients with dementia (with focus on constipation and other contributing factors) is crucial, and the same applies for patients with chronic neurologic diseases other than dementia, such as Parkinson disease, stroke, and neuropathic bowel (Constipation-Medical and physical issues-Caring for someone with dementia-Living with dementia-Alzheimer Europe [alzheimer-europe.org] from https://www.alzheimer-europe.org/Living-with-dementia/Caring-for-someone-with-dementia/Medical-and-physical-issues/Constipation#fragment1; Constipation and Faecal Impaction - Information Sheet IS41 [alzscot.org] from https://www.alzscot.org/sites/default/files/images/0000/0175/constipation-and-faecal-impaction.pdf).",
+    "edits": [
+      [
+        491,
+        664,
+        491,
+        662
+      ]
+    ]
   }
 ]

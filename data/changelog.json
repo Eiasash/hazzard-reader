@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v508",
+      "date": "2026-12-07",
+      "changes": [
+        "Book text: OCR slips corrected against the printed pages (COPD, pneumonia and TB, Parkinson disease, frailty, sleep, valves, kidney, constipation)"
+      ]
+    },
+    {
       "version": "v507",
       "date": "2026-12-07",
       "changes": [
