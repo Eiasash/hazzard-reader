@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v494",
+      "date": "2026-12-07",
+      "changes": [
+        "Explanations rewritten to teach: Rehabilitation; Incontinence"
+      ]
+    },
+    {
       "version": "v493",
       "date": "2026-12-07",
       "changes": [
