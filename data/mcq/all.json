@@ -457,7 +457,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Nephrotic syndrome combines heavy urinary protein loss with low serum albumin, edema and dyslipidemia. **Diabetic nephropathy may be the commonest cause in adults overall.** Biopsy series give a different impression because typical diabetic kidney disease is seldom biopsied.\n\n**A. Minimal change disease.** It is commonest in children. It also occurs later in life and accounts for about 15% of biopsies in older adults with isolated nephrotic syndrome.\n**B. Diabetic nephropathy.** Long-standing diabetes can damage glomeruli and cause nephrotic-range proteinuria. Biopsy is more likely when the course or findings suggest another cause.\n**C. Proliferative glomerulonephritis.** This can cause heavy proteinuria, but it is a less common diagnosis in older patients biopsied for nephrotic syndrome.\n**D. Membranous nephropathy.** It accounts for about 30% to 40% of biopsies in older adults with isolated nephrotic syndrome. That percentage describes selected patients who had biopsies, not everyone with the syndrome.\n\nReference · Hazzard 8e, pp. 1285–1286.",
+    "explanation": "Nephrotic syndrome combines nephrotic-range proteinuria, hypoalbuminemia, edema and dyslipidemia; it is easily missed in older adults, who often have edema and low albumin from other causes. **Diabetic nephropathy is the most common cause of nephrotic syndrome in adults; in older patients biopsied for nephrotic syndrome, membranous nephropathy, minimal change disease and amyloidosis are the commonest findings.**\n\nBiopsy series undercount diabetic nephropathy, because patients with diabetes and nephrotic syndrome seldom have a biopsy unless the picture is atypical: onset within 5 years of the diabetes, rapid loss of kidney function, or no proliferative retinopathy or other microvascular complications. In older adults with isolated nephrotic syndrome, membranous nephropathy accounts for about 30% to 40% of biopsies and minimal change disease for about 15%; some cases of both are paraneoplastic, so a search for malignancy is considered.\n\n**A. Minimal change disease.** It causes 70% to 90% of nephrotic syndrome in childhood but only 10% to 15% in adults, with a second peak after 50, and about 15% of biopsies in older adults with isolated nephrotic syndrome.\n**B. Diabetic nephropathy.** In the general adult population in the United States, it is the most common cause of nephrotic syndrome and of kidney failure needing dialysis, and the single most common cause of chronic kidney disease.\n**C. Proliferative glomerulonephritis.** A less common finding among older patients biopsied for nephrotic syndrome, together with focal segmental glomerulosclerosis and diabetic nephropathy.\n**D. Membranous nephropathy.** The commonest biopsy finding in older adults with isolated nephrotic syndrome and about 25% of adult nephrotic syndrome overall; biopsy series describe the patients who were biopsied, not everyone with the syndrome.\n\nTrap: membranous nephropathy is the classic answer from biopsy series, but patients with diabetes are seldom biopsied; counting all adults, diabetes leads.\n\nReference · Hazzard 8e, pp. 1285–1286. Harrison 22e, pp. 2357, 2415, 2421, 2423.\n\nKey note: Hazzard 8e (p. 1285) defines nephrotic-range proteinuria as more than 3 g/day; Harrison 22e (p. 2357) uses more than 3.5 g/day, with serum albumin below 3.5 g/dL.",
     "ref": "Hazzard 8e · p. 1285-1286",
     "images": [],
     "topic": 24,
@@ -475,34 +475,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Minimal change disease.** It is commonest in children. It also occurs later in life and accounts for about 15% of biopsies in older adults with isolated nephrotic syndrome."
+          "body": ". Minimal change disease.** It causes 70% to 90% of nephrotic syndrome in childhood but only 10% to 15% in adults, with a second peak after 50, and about 15% of biopsies in older adults with isolated nephrotic syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diabetic nephropathy.** Long-standing diabetes can damage glomeruli and cause nephrotic-range proteinuria. Biopsy is more likely when the course or findings suggest another cause."
+          "body": ". Diabetic nephropathy.** In the general adult population in the United States, it is the most common cause of nephrotic syndrome and of kidney failure needing dialysis, and the single most common cause of chronic kidney disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Proliferative glomerulonephritis.** This can cause heavy proteinuria, but it is a less common diagnosis in older patients biopsied for nephrotic syndrome."
+          "body": ". Proliferative glomerulonephritis.** A less common finding among older patients biopsied for nephrotic syndrome, together with focal segmental glomerulosclerosis and diabetic nephropathy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Membranous nephropathy.** It accounts for about 30% to 40% of biopsies in older adults with isolated nephrotic syndrome. That percentage describes selected patients who had biopsies, not everyone with the syndrome."
+          "body": ". Membranous nephropathy.** The commonest biopsy finding in older adults with isolated nephrotic syndrome and about 25% of adult nephrotic syndrome overall; biopsy series describe the patients who were biopsied, not everyone with the syndrome."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Nephrotic syndrome combines heavy urinary protein loss with low serum albumin, edema and dyslipidemia. **Diabetic nephropathy may be the commonest cause in adults overall.** Biopsy series give a different impression because typical diabetic kidney disease is seldom biopsied.\n"
+        "text": "Nephrotic syndrome combines nephrotic-range proteinuria, hypoalbuminemia, edema and dyslipidemia; it is easily missed in older adults, who often have edema and low albumin from other causes. **Diabetic nephropathy is the most common cause of nephrotic syndrome in adults; in older patients biopsied for nephrotic syndrome, membranous nephropathy, minimal change disease and amyloidosis are the commonest findings.**\n\nBiopsy series undercount diabetic nephropathy, because patients with diabetes and nephrotic syndrome seldom have a biopsy unless the picture is atypical: onset within 5 years of the diabetes, rapid loss of kidney function, or no proliferative retinopathy or other microvascular complications. In older adults with isolated nephrotic syndrome, membranous nephropathy accounts for about 30% to 40% of biopsies and minimal change disease for about 15%; some cases of both are paraneoplastic, so a search for malignancy is considered.\n"
       },
       {
         "options": [
@@ -525,7 +525,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1285–1286."
+        "text": "\nTrap: membranous nephropathy is the classic answer from biopsy series, but patients with diabetes are seldom biopsied; counting all adults, diabetes leads.\n\nReference · Hazzard 8e, pp. 1285–1286. Harrison 22e, pp. 2357, 2415, 2421, 2423.\n\nKey note: Hazzard 8e (p. 1285) defines nephrotic-range proteinuria as more than 3 g/day; Harrison 22e (p. 2357) uses more than 3.5 g/day, with serum albumin below 3.5 g/dL."
       }
     ]
   },
@@ -545,7 +545,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Paget disease is a focal bone disorder in which overactive osteoclasts cause excessive bone resorption followed by disorganized bone formation, giving enlarged but fragile bone.\n\n**Constant aching bone pain or periarticular joint pain that is worse with weight-bearing and at night develops in 40% of patients.**\n\n**A. Forearm involvement** — The commonly affected bones are the pelvis (about 70%), lumbar spine and proximal femur (about 50%), skull (about 40%), and proximal tibia and humerus (about 30%); the radius and ulna are not among them.\n**B. Pain worse at night** — The pain comes from periosteal stretching and increased bone vascularity, or from secondary osteoarthritis of nearby joints.\n**C. Hypocalcemia** — Extensive (polyostotic) disease with immobilization can cause hypercalcemia; hypocalcemia is a risk of zoledronic acid treatment if calcium and vitamin D are not given first.\n**D. Resistance to trauma** — The disorganized, enlarged bone is fragile and can fracture with minimal trauma.\n\nReference · Hazzard 8e, pp. 1540–1542.",
+    "explanation": "Paget disease is a chronic local bone disorder of osteoclast hyperactivity: excessive resorption followed by disordered formation leaves enlarged, disorganized bone that is fragile and deforms. It most commonly affects the pelvis (about 70%), lumbar spine and proximal femur (about 50%), skull (about 40%) and proximal tibia and humerus (about 30%); most patients are asymptomatic and are found by an x-ray or an isolated high alkaline phosphatase. **Constant aching bone pain, or periarticular joint pain, that is worse with weight-bearing and at night develops in 40% of patients.**\n\nPain is the most common presenting symptom, from periosteal stretching and increased bone vascularity, lytic lesions, fractures and bowing, or osteoarthritis of nearby joints. Zoledronic acid 5 mg intravenously is the treatment of choice, given after calcium and vitamin D supplementation.\n\n**A. Ulna and radius involvement.** The forearm is not among the commonly affected bones; the disease favors the pelvis, spine, skull, femur and tibia.\n**B. Bone pain worse at night.** Periosteal stretching and increased vascularity cause constant aching pain, worse with weight-bearing and at night, and secondary osteoarthritis causes periarticular pain.\n**C. Risk of hypocalcemia.** Serum calcium is normal in Paget disease, and immobilization of a patient with active disease may rarely cause hypercalcemia; hypocalcemia is a risk of bisphosphonate treatment when calcium and vitamin D intake is insufficient, which is why they are given first.\n**D. Relative resistance to trauma.** Reversed: the disorganized bone is fragile, and fractures can occur with minimal trauma, usually in long bones at active lytic lesions.\n\nTrap: pagetic bone is thick and enlarged, which sounds strong, but its architecture is disorganized and it breaks easily.\n\nReference · Hazzard 8e, pp. 1540–1542, Figures 97-2 and 97-3. Harrison 22e, pp. 3313–3314. Ralston SH et al., Diagnosis and management of Paget's disease of bone in adults: a clinical guideline, J Bone Miner Res 2019.\n\nKey note: Hypocalcemia is not a feature of untreated Paget disease, but Harrison 22e (p. 3314) notes that it may develop with very active bone formation and insufficient calcium and vitamin D intake, particularly during bisphosphonate therapy.",
     "ref": "Hazzard 8e · p. 1541",
     "images": [],
     "topic": 15,
@@ -563,34 +563,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Forearm involvement** — The commonly affected bones are the pelvis (about 70%), lumbar spine and proximal femur (about 50%), skull (about 40%), and proximal tibia and humerus (about 30%); the radius and ulna are not among them."
+          "body": ". Ulna and radius involvement.** The forearm is not among the commonly affected bones; the disease favors the pelvis, spine, skull, femur and tibia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pain worse at night** — The pain comes from periosteal stretching and increased bone vascularity, or from secondary osteoarthritis of nearby joints."
+          "body": ". Bone pain worse at night.** Periosteal stretching and increased vascularity cause constant aching pain, worse with weight-bearing and at night, and secondary osteoarthritis causes periarticular pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypocalcemia** — Extensive (polyostotic) disease with immobilization can cause hypercalcemia; hypocalcemia is a risk of zoledronic acid treatment if calcium and vitamin D are not given first."
+          "body": ". Risk of hypocalcemia.** Serum calcium is normal in Paget disease, and immobilization of a patient with active disease may rarely cause hypercalcemia; hypocalcemia is a risk of bisphosphonate treatment when calcium and vitamin D intake is insufficient, which is why they are given first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Resistance to trauma** — The disorganized, enlarged bone is fragile and can fracture with minimal trauma."
+          "body": ". Relative resistance to trauma.** Reversed: the disorganized bone is fragile, and fractures can occur with minimal trauma, usually in long bones at active lytic lesions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Paget disease is a focal bone disorder in which overactive osteoclasts cause excessive bone resorption followed by disorganized bone formation, giving enlarged but fragile bone.\n\n**Constant aching bone pain or periarticular joint pain that is worse with weight-bearing and at night develops in 40% of patients.**\n"
+        "text": "Paget disease is a chronic local bone disorder of osteoclast hyperactivity: excessive resorption followed by disordered formation leaves enlarged, disorganized bone that is fragile and deforms. It most commonly affects the pelvis (about 70%), lumbar spine and proximal femur (about 50%), skull (about 40%) and proximal tibia and humerus (about 30%); most patients are asymptomatic and are found by an x-ray or an isolated high alkaline phosphatase. **Constant aching bone pain, or periarticular joint pain, that is worse with weight-bearing and at night develops in 40% of patients.**\n\nPain is the most common presenting symptom, from periosteal stretching and increased bone vascularity, lytic lesions, fractures and bowing, or osteoarthritis of nearby joints. Zoledronic acid 5 mg intravenously is the treatment of choice, given after calcium and vitamin D supplementation.\n"
       },
       {
         "options": [
@@ -613,7 +613,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1540–1542."
+        "text": "\nTrap: pagetic bone is thick and enlarged, which sounds strong, but its architecture is disorganized and it breaks easily.\n\nReference · Hazzard 8e, pp. 1540–1542, Figures 97-2 and 97-3. Harrison 22e, pp. 3313–3314. Ralston SH et al., Diagnosis and management of Paget's disease of bone in adults: a clinical guideline, J Bone Miner Res 2019.\n\nKey note: Hypocalcemia is not a feature of untreated Paget disease, but Harrison 22e (p. 3314) notes that it may develop with very active bone formation and insufficient calcium and vitamin D intake, particularly during bisphosphonate therapy."
       }
     ]
   },
@@ -202968,7 +202968,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Deep vein thrombosis (DVT) risk stays raised after hip-fracture surgery and persists in the rehabilitation setting, so prophylaxis continues after transfer.\n\n**Continue DVT prophylaxis for 21 to 31 days after hip fracture surgery.** The interval runs from the operation, so days already given in acute care count toward the total.\n\n**A. Throughout rehabilitation** — Rehabilitation length varies with the patient's needs and can be shorter or longer than the recommended prophylaxis course.\n**B. Two weeks** — Fourteen days is shorter than the 21 to 31 days recommended after hip fracture surgery.\n**C. Until full mobility** — Recovery of mobility after hip fracture can take many months, so it is not the stopping point for prophylaxis.\n**D. 21–31 days after surgery** — Count from the operation. About one month of prophylaxis is appropriate after a fragility hip fracture when thrombosis risk outweighs bleeding risk.\n\nReference · Hazzard 8e, p. 801. NICE NG89, recommendation 1.11.2.",
+    "explanation": "After hip fracture surgery the risk of deep vein thrombosis (DVT) continues into rehabilitation, together with other complications of immobility such as pressure ulcers and constipation. **DVT prophylaxis is continued for 21 to 31 days after hip fracture surgery, counted from the operation.**\n\nNICE advises offering thromboprophylaxis for a month to people with fragility fractures of the pelvis, hip or proximal femur when the risk of venous thromboembolism outweighs the risk of bleeding, and considering it before surgery if the operation is delayed beyond the day after admission. The course runs from the operation, so days given before transfer to rehabilitation count toward it.\n\n**A. For the whole rehabilitation period.** The length of rehabilitation varies with the patient's needs; the prophylaxis course is a fixed period from the date of surgery, not tied to the setting.\n**B. For two weeks.** Shorter than the recommended course of 21 to 31 days, about a month.\n**C. Until the patient is fully mobile.** Mobility is not the stopping point after hip fracture surgery; the course is a fixed period of about a month from the operation.\n**D. For 21 to 31 days after surgery.** The recommended duration, the month of the NICE guidance, when thrombosis risk outweighs bleeding risk.\n\nTrap: rehabilitation and full mobility sound like natural end points, but after hip fracture surgery the duration is fixed: about a month from the operation.\n\nReference · Hazzard 8e, p. 801. National Institute for Health and Care Excellence, NG89, Venous thromboembolism in over 16s, 2018, recommendations 1.11.2–1.11.3.",
     "ref": "Hazzard 8e · p. 801",
     "images": [],
     "topic": 36,
@@ -202989,34 +202989,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Throughout rehabilitation** — Rehabilitation length varies with the patient's needs and can be shorter or longer than the recommended prophylaxis course."
+          "body": ". For the whole rehabilitation period.** The length of rehabilitation varies with the patient's needs; the prophylaxis course is a fixed period from the date of surgery, not tied to the setting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Two weeks** — Fourteen days is shorter than the 21 to 31 days recommended after hip fracture surgery."
+          "body": ". For two weeks.** Shorter than the recommended course of 21 to 31 days, about a month."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Until full mobility** — Recovery of mobility after hip fracture can take many months, so it is not the stopping point for prophylaxis."
+          "body": ". Until the patient is fully mobile.** Mobility is not the stopping point after hip fracture surgery; the course is a fixed period of about a month from the operation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 21–31 days after surgery** — Count from the operation. About one month of prophylaxis is appropriate after a fragility hip fracture when thrombosis risk outweighs bleeding risk."
+          "body": ". For 21 to 31 days after surgery.** The recommended duration, the month of the NICE guidance, when thrombosis risk outweighs bleeding risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Deep vein thrombosis (DVT) risk stays raised after hip-fracture surgery and persists in the rehabilitation setting, so prophylaxis continues after transfer.\n\n**Continue DVT prophylaxis for 21 to 31 days after hip fracture surgery.** The interval runs from the operation, so days already given in acute care count toward the total.\n"
+        "text": "After hip fracture surgery the risk of deep vein thrombosis (DVT) continues into rehabilitation, together with other complications of immobility such as pressure ulcers and constipation. **DVT prophylaxis is continued for 21 to 31 days after hip fracture surgery, counted from the operation.**\n\nNICE advises offering thromboprophylaxis for a month to people with fragility fractures of the pelvis, hip or proximal femur when the risk of venous thromboembolism outweighs the risk of bleeding, and considering it before surgery if the operation is delayed beyond the day after admission. The course runs from the operation, so days given before transfer to rehabilitation count toward it.\n"
       },
       {
         "options": [
@@ -203039,7 +203039,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 801. NICE NG89, recommendation 1.11.2."
+        "text": "\nTrap: rehabilitation and full mobility sound like natural end points, but after hip fracture surgery the duration is fixed: about a month from the operation.\n\nReference · Hazzard 8e, p. 801. National Institute for Health and Care Excellence, NG89, Venous thromboembolism in over 16s, 2018, recommendations 1.11.2–1.11.3."
       }
     ]
   },
@@ -203998,7 +203998,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Acute kidney injury is intrinsic when the kidney tissue or its small vessels are directly injured. **Hemolytic uremic syndrome damages the renal microvasculature.** Malignant hypertension can also damage small vessels, but acute cardiac failure primarily threatens renal perfusion.\n\n**A. Acute heart failure from malignant hypertension.** If reduced effective perfusion is the mechanism, the injury is prerenal. Direct hypertensive injury to renal arterioles is a different mechanism and can be intrinsic.\n**B. Hypocalcemia.** A low serum calcium does not identify intrinsic renal injury. Of the calcium disturbances, high calcium can contribute to acute kidney injury.\n**C. Malnutrition.** Low plasma oncotic pressure can reduce effective circulating volume, producing a prerenal problem.\n**D. Hemolytic uremic syndrome.** Thrombotic microangiopathy injures small renal vessels. This is damage within the kidney itself.\n\nReference · Hazzard 8e, pp. 1281–1282, Table 83-1.\n\nKey note: Hazzard classifies reduced renal perfusion from acute heart failure as prerenal. Hemolytic uremic syndrome directly injures the renal microvasculature and is intrinsic.",
+    "explanation": "Acute kidney injury (AKI) is classified as prerenal (reduced renal perfusion: hypovolemia, reduced cardiac output, low effective circulating volume, impaired autoregulation), intrinsic (damage to glomeruli, renal vessels, tubules or interstitium) or obstructive. **Hemolytic-uremic syndrome injures the renal microvasculature and is an intrinsic cause; malignant hypertension can injure renal arterioles directly (intrinsic), while the acute heart failure it causes lowers renal perfusion (prerenal).**\n\nThrombotic microangiopathies, including hemolytic-uremic syndrome and malignant hypertensive nephrosclerosis, damage small renal vessels; malignant hypertension can bring fibrinoid necrosis of arterioles and glomeruli and acute kidney failure. A fall in cardiac output instead leads to a prerenal state, even when the patient has peripheral and pulmonary edema.\n\n**A. Acute heart failure from malignant hypertension.** Two mechanisms meet in this option: malignant hypertension is an intrinsic vascular cause, and the acute heart failure it causes lowers cardiac output, a prerenal mechanism.\n**B. Hypocalcemia.** Not among the causes of AKI; it is hypercalcemia that the classification lists among intrinsic causes.\n**C. Malnutrition.** A prerenal cause: low intravascular oncotic pressure from hypoalbuminemia lowers the effective circulating volume.\n**D. Hemolytic-uremic syndrome.** Listed with the vasculitides among intrinsic causes: a thrombotic microangiopathy of the renal microvasculature.\n\nTrap: heart failure points to prerenal AKI, but malignant hypertension also injures renal arterioles directly; the option names both.\n\nReference · Hazzard 8e, pp. 1281–1282, Table 83-1. Harrison 22e, pp. 2373, 2376, 2412.\n\nKey note: Hazzard 8e Table 83-1 (p. 1281) lists acute cardiac failure, including malignant hypertension, among prerenal causes; Harrison 22e (p. 2373) lists malignant hypertension with vasculitis and TTP-HUS among intrinsic vascular causes, and decreased cardiac output among prerenal ones.",
     "ref": "Hazzard 8e · p. 1281 · Table 83-1",
     "images": [],
     "topic": 24,
@@ -204027,34 +204027,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Acute heart failure from malignant hypertension.** If reduced effective perfusion is the mechanism, the injury is prerenal. Direct hypertensive injury to renal arterioles is a different mechanism and can be intrinsic."
+          "body": ". Acute heart failure from malignant hypertension.** Two mechanisms meet in this option: malignant hypertension is an intrinsic vascular cause, and the acute heart failure it causes lowers cardiac output, a prerenal mechanism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypocalcemia.** A low serum calcium does not identify intrinsic renal injury. Of the calcium disturbances, high calcium can contribute to acute kidney injury."
+          "body": ". Hypocalcemia.** Not among the causes of AKI; it is hypercalcemia that the classification lists among intrinsic causes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Malnutrition.** Low plasma oncotic pressure can reduce effective circulating volume, producing a prerenal problem."
+          "body": ". Malnutrition.** A prerenal cause: low intravascular oncotic pressure from hypoalbuminemia lowers the effective circulating volume."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hemolytic uremic syndrome.** Thrombotic microangiopathy injures small renal vessels. This is damage within the kidney itself."
+          "body": ". Hemolytic-uremic syndrome.** Listed with the vasculitides among intrinsic causes: a thrombotic microangiopathy of the renal microvasculature."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Acute kidney injury is intrinsic when the kidney tissue or its small vessels are directly injured. **Hemolytic uremic syndrome damages the renal microvasculature.** Malignant hypertension can also damage small vessels, but acute cardiac failure primarily threatens renal perfusion.\n"
+        "text": "Acute kidney injury (AKI) is classified as prerenal (reduced renal perfusion: hypovolemia, reduced cardiac output, low effective circulating volume, impaired autoregulation), intrinsic (damage to glomeruli, renal vessels, tubules or interstitium) or obstructive. **Hemolytic-uremic syndrome injures the renal microvasculature and is an intrinsic cause; malignant hypertension can injure renal arterioles directly (intrinsic), while the acute heart failure it causes lowers renal perfusion (prerenal).**\n\nThrombotic microangiopathies, including hemolytic-uremic syndrome and malignant hypertensive nephrosclerosis, damage small renal vessels; malignant hypertension can bring fibrinoid necrosis of arterioles and glomeruli and acute kidney failure. A fall in cardiac output instead leads to a prerenal state, even when the patient has peripheral and pulmonary edema.\n"
       },
       {
         "options": [
@@ -204077,7 +204077,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1281–1282, Table 83-1.\n\nKey note: Hazzard classifies reduced renal perfusion from acute heart failure as prerenal. Hemolytic uremic syndrome directly injures the renal microvasculature and is intrinsic."
+        "text": "\nTrap: heart failure points to prerenal AKI, but malignant hypertension also injures renal arterioles directly; the option names both.\n\nReference · Hazzard 8e, pp. 1281–1282, Table 83-1. Harrison 22e, pp. 2373, 2376, 2412.\n\nKey note: Hazzard 8e Table 83-1 (p. 1281) lists acute cardiac failure, including malignant hypertension, among prerenal causes; Harrison 22e (p. 2373) lists malignant hypertension with vasculitis and TTP-HUS among intrinsic vascular causes, and decreased cardiac output among prerenal ones."
       }
     ]
   },
@@ -204285,7 +204285,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Behavioral variant frontotemporal dementia often first affects social conduct or the ability to plan, change strategy and inhibit an inappropriate response. A caregiver may describe striking changes while a brief memory screen still looks reassuring.\n\n**Executive dysfunction can appear early.** The patient may perseverate, struggle to shift between tasks or lose the ability to reason through an unfamiliar problem.\n\n**A. Fluent aphasia.** When language impairment dominates early and other abilities are relatively spared, consider a primary progressive aphasia.\n**B. Memory loss.** Recent memory can be relatively preserved compared with executive abilities, especially when a cue is available.\n**C. Executive dysfunction.** Difficulty changing mental set, abstracting or organizing behavior fits the early clinical picture.\n**D. Marked decline on the Mini-Mental State Examination.** Many patients score within normal limits early. The test can miss changes in judgment and social behavior.\n\nReference · Hazzard 8e, pp. 864, 873, Table 57-3.",
+    "explanation": "Behavioral variant frontotemporal dementia (bvFTD), the most common FTD syndrome, most often presents with a prominent decline in social cognition and behavior (disinhibition, apathy, loss of empathy, compulsive behavior, hyperorality) and/or executive dysfunction, with relative sparing of other cognitive functions. Formal testing may be remarkably well preserved early, so a thorough history from the patient and an informant is essential. **Early bvFTD shows executive dysfunction (impaired selective and divided attention, difficulty shifting mental set, poor abstraction and reasoning, impaired verbal fluency, perseveration), while recent memory is relatively preserved and many patients score within normal limits on the MMSE.**\n\nExecutive deficits are frequent but not mandatory early, and they also occur in Alzheimer disease; what sets bvFTD apart is the combination of behavioral change with executive impairment and relatively spared memory, especially when memory cues are given.\n\n**A. Fluent aphasia.** Fluent aphasia is a feature of primary progressive aphasia: the semantic variant (loss of word and object meaning with marked naming deficits) and the logopenic variant (impaired word retrieval and sentence repetition). The language finding in bvFTD is impaired verbal fluency.\n**B. Memory impairment.** Recent memory is relatively preserved in bvFTD, and FTLD patients show relatively spared memory compared with executive and language function, especially with memory cues.\n**C. Executive dysfunction.** Table 57-3 describes bvFTD as impaired across a range of executive functions; set-shifting, abstraction, reasoning and verbal fluency suffer, with perseveration.\n**D. Marked decline on the MMSE.** The MMSE is not very helpful in early bvFTD because many patients score within normal limits; the score can be quite high even with marked functional disability.\n\nTrap: a normal MMSE looks reassuring, but bvFTD spares much of what the MMSE tests; the change shows in behavior and executive tasks.\n\nReference · Hazzard 8e, pp. 864, 873–874, 989, Table 57-3. Harrison 22e, p. 3486. Rascovsky K et al., Sensitivity of revised diagnostic criteria for the behavioural variant of frontotemporal dementia, Brain 2011.",
     "ref": "Hazzard 8e · p. 864,873",
     "images": [],
     "topic": 6,
@@ -204303,34 +204303,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fluent aphasia.** When language impairment dominates early and other abilities are relatively spared, consider a primary progressive aphasia."
+          "body": ". Fluent aphasia.** Fluent aphasia is a feature of primary progressive aphasia: the semantic variant (loss of word and object meaning with marked naming deficits) and the logopenic variant (impaired word retrieval and sentence repetition). The language finding in bvFTD is impaired verbal fluency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Memory loss.** Recent memory can be relatively preserved compared with executive abilities, especially when a cue is available."
+          "body": ". Memory impairment.** Recent memory is relatively preserved in bvFTD, and FTLD patients show relatively spared memory compared with executive and language function, especially with memory cues."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Executive dysfunction.** Difficulty changing mental set, abstracting or organizing behavior fits the early clinical picture."
+          "body": ". Executive dysfunction.** Table 57-3 describes bvFTD as impaired across a range of executive functions; set-shifting, abstraction, reasoning and verbal fluency suffer, with perseveration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Marked decline on the Mini-Mental State Examination.** Many patients score within normal limits early. The test can miss changes in judgment and social behavior."
+          "body": ". Marked decline on the MMSE.** The MMSE is not very helpful in early bvFTD because many patients score within normal limits; the score can be quite high even with marked functional disability."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Behavioral variant frontotemporal dementia often first affects social conduct or the ability to plan, change strategy and inhibit an inappropriate response. A caregiver may describe striking changes while a brief memory screen still looks reassuring.\n\n**Executive dysfunction can appear early.** The patient may perseverate, struggle to shift between tasks or lose the ability to reason through an unfamiliar problem.\n"
+        "text": "Behavioral variant frontotemporal dementia (bvFTD), the most common FTD syndrome, most often presents with a prominent decline in social cognition and behavior (disinhibition, apathy, loss of empathy, compulsive behavior, hyperorality) and/or executive dysfunction, with relative sparing of other cognitive functions. Formal testing may be remarkably well preserved early, so a thorough history from the patient and an informant is essential. **Early bvFTD shows executive dysfunction (impaired selective and divided attention, difficulty shifting mental set, poor abstraction and reasoning, impaired verbal fluency, perseveration), while recent memory is relatively preserved and many patients score within normal limits on the MMSE.**\n\nExecutive deficits are frequent but not mandatory early, and they also occur in Alzheimer disease; what sets bvFTD apart is the combination of behavioral change with executive impairment and relatively spared memory, especially when memory cues are given.\n"
       },
       {
         "options": [
@@ -204353,7 +204353,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 864, 873, Table 57-3."
+        "text": "\nTrap: a normal MMSE looks reassuring, but bvFTD spares much of what the MMSE tests; the change shows in behavior and executive tasks.\n\nReference · Hazzard 8e, pp. 864, 873–874, 989, Table 57-3. Harrison 22e, p. 3486. Rascovsky K et al., Sensitivity of revised diagnostic criteria for the behavioural variant of frontotemporal dementia, Brain 2011."
       }
     ]
   },
@@ -205091,7 +205091,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "The postoperative film shows how the hip was fixed, and the fixation points to where the fracture was. Here the native femoral head is kept: a screw crosses the femoral neck into the head and connects to a short intramedullary nail with distal locking.\n\n**Internal fixation that keeps the native head, such as an intramedullary hip screw, is the usual repair for an intertrochanteric fracture, because the blood supply to that region is plentiful and redundant and these fractures heal well after internal fixation.**\n\n**A. Intertrochanteric** — A head screw joined to an intramedullary nail stabilizes the fracture across the trochanteric region while preserving the head.\n**B. Subcapital** — A subcapital fracture is a femoral-neck fracture just below the head; displaced neck fractures are usually managed with joint replacement, and a nondisplaced fracture with non–weight bearing or in situ fixation.\n**C. Intracapsular** — Intracapsular fractures are femoral-neck fractures, whose fragile blood supply means displaced ones usually receive arthroplasty rather than a nail-and-head-screw device.\n**D. Femoral shaft** — Isolated shaft fractures require fixation spanning the shaft injury. The short proximal construct shown supports the trochanteric region.\n\nReference · Hazzard 8e, p. 794. May 2024 examination album, image 4.",
+    "explanation": "About half of hip fractures occur in the femoral neck (intracapsular) and half between the greater and lesser trochanters (intertrochanteric, extracapsular); subtrochanteric fractures, within 5 cm below the lesser trochanter, are less common. The vessels to the femoral head lie close to the neck, so a femoral neck fracture risks nonunion and osteonecrosis, and displaced neck fractures are usually treated by joint replacement; the intertrochanteric region has a plentiful, redundant blood supply and heals well after internal fixation with a hip plate and screw or an intramedullary hip screw. **A postoperative film that keeps the native femoral head, with a screw through the neck into the head joined to an intramedullary nail, shows the repair of an intertrochanteric fracture.**\n\nImage 4 shows a short intramedullary nail in the proximal left femur, a large screw passing up the femoral neck into the head, and a distal locking screw; the femoral head and acetabulum are native, with no prosthesis. Patients with intertrochanteric fractures tend to be older and to have more medical comorbidity than those with femoral neck fractures.\n\n**A. Intertrochanteric.** An intramedullary hip screw spans the trochanteric region and keeps the head, the usual fixation where the blood supply allows the fracture to heal.\n**B. Subcapital.** A femoral neck fracture just below the head, where the blood supply to the head is at risk; displaced fractures are usually treated with arthroplasty, and a nondisplaced fracture with non–weight bearing or in situ fixation.\n**C. Intracapsular.** Intracapsular fractures are femoral neck fractures, with the same vascular risk; displaced ones usually receive arthroplasty rather than a nail and head screw.\n**D. Femoral shaft.** A shaft fracture lies below the trochanters and needs fixation along the shaft; the construct here is a short proximal nail centred on the trochanteric region with a screw into the head.\n\nTrap: subcapital and intracapsular describe the same femoral neck region, whose displaced fractures are replaced; the preserved head with a nail points to the other half of hip fractures.\n\nReference · Hazzard 8e, pp. 794–795, Figure 53-2. Harrison 22e, p. 3300. May 2024 examination album, image 4.",
     "ref": "Hazzard 8e · p. 794",
     "images": [
       "data/mcq/images/2024-may-q35-ima.png"
@@ -205114,34 +205114,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intertrochanteric** — A head screw joined to an intramedullary nail stabilizes the fracture across the trochanteric region while preserving the head."
+          "body": ". Intertrochanteric.** An intramedullary hip screw spans the trochanteric region and keeps the head, the usual fixation where the blood supply allows the fracture to heal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Subcapital** — A subcapital fracture is a femoral-neck fracture just below the head; displaced neck fractures are usually managed with joint replacement, and a nondisplaced fracture with non–weight bearing or in situ fixation."
+          "body": ". Subcapital.** A femoral neck fracture just below the head, where the blood supply to the head is at risk; displaced fractures are usually treated with arthroplasty, and a nondisplaced fracture with non–weight bearing or in situ fixation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intracapsular** — Intracapsular fractures are femoral-neck fractures, whose fragile blood supply means displaced ones usually receive arthroplasty rather than a nail-and-head-screw device."
+          "body": ". Intracapsular.** Intracapsular fractures are femoral neck fractures, with the same vascular risk; displaced ones usually receive arthroplasty rather than a nail and head screw."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Femoral shaft** — Isolated shaft fractures require fixation spanning the shaft injury. The short proximal construct shown supports the trochanteric region."
+          "body": ". Femoral shaft.** A shaft fracture lies below the trochanters and needs fixation along the shaft; the construct here is a short proximal nail centred on the trochanteric region with a screw into the head."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The postoperative film shows how the hip was fixed, and the fixation points to where the fracture was. Here the native femoral head is kept: a screw crosses the femoral neck into the head and connects to a short intramedullary nail with distal locking.\n\n**Internal fixation that keeps the native head, such as an intramedullary hip screw, is the usual repair for an intertrochanteric fracture, because the blood supply to that region is plentiful and redundant and these fractures heal well after internal fixation.**\n"
+        "text": "About half of hip fractures occur in the femoral neck (intracapsular) and half between the greater and lesser trochanters (intertrochanteric, extracapsular); subtrochanteric fractures, within 5 cm below the lesser trochanter, are less common. The vessels to the femoral head lie close to the neck, so a femoral neck fracture risks nonunion and osteonecrosis, and displaced neck fractures are usually treated by joint replacement; the intertrochanteric region has a plentiful, redundant blood supply and heals well after internal fixation with a hip plate and screw or an intramedullary hip screw. **A postoperative film that keeps the native femoral head, with a screw through the neck into the head joined to an intramedullary nail, shows the repair of an intertrochanteric fracture.**\n\nImage 4 shows a short intramedullary nail in the proximal left femur, a large screw passing up the femoral neck into the head, and a distal locking screw; the femoral head and acetabulum are native, with no prosthesis. Patients with intertrochanteric fractures tend to be older and to have more medical comorbidity than those with femoral neck fractures.\n"
       },
       {
         "options": [
@@ -205164,7 +205164,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 794. May 2024 examination album, image 4."
+        "text": "\nTrap: subcapital and intracapsular describe the same femoral neck region, whose displaced fractures are replaced; the preserved head with a nail points to the other half of hip fractures.\n\nReference · Hazzard 8e, pp. 794–795, Figure 53-2. Harrison 22e, p. 3300. May 2024 examination album, image 4."
       }
     ]
   },
@@ -206028,7 +206028,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Itch in a patient receiving hemodialysis can result from advanced kidney disease, dry skin or a medication. **Low-dose gabapentin can reduce uremic itch during hemodialysis.** Also address skin dryness, dialysis adequacy, iron deficiency and elevated phosphate when present.\n\n**A. Low-dose gabapentin.** It can relieve uremic itch. Renal clearance is limited, so use an appropriate low dose and watch for sleepiness or unsteadiness.\n**B. Potassium and sodium phosphate.** Adding phosphate works against the aim of controlling raised serum phosphate.\n**C. Escitalopram.** This antidepressant may be appropriate for a separate mood disorder. It is not the targeted treatment for uremic itch among these choices.\n**D. Permethrin cream.** Permethrin is used for scabies. Look for a compatible distribution, contact history or examination before treating an infestation.\n\nReference · Hazzard 8e, p. 1296.",
+    "explanation": "Itching in older patients with kidney failure comes from dry skin (xerosis), uremia or drug sensitivity, and uremic pruritus is common and often tenacious despite dialysis. Management starts with skin care that keeps the skin protected and moist, ruling out unrelated skin disorders such as scabies, and treating hyperphosphatemia, which can cause itch. **Low-dose gabapentin has been shown to reduce uremic pruritus in patients with advanced chronic kidney disease on hemodialysis; kappa-opioid agonists also reduce itch in patients on thrice-weekly hemodialysis.**\n\nLocal moisturizers, mild topical glucocorticoids, oral antihistamines and ultraviolet radiation have also been reported to help. Among the four choices, gabapentin is the drug with evidence for uremic itch itself.\n\n**A. Low-dose gabapentin.** It has been shown to reduce uremic pruritus in patients on hemodialysis, at a low dose.\n**B. Potassium and sodium phosphate (Calciless).** A phosphate supplement works against the aim: hyperphosphatemia can itself cause itch and is treated with a low-phosphate diet and, if needed, phosphate binders such as calcium acetate, sevelamer or lanthanum carbonate.\n**C. Escitalopram (Cipralex).** An antidepressant, suitable for a coexisting depressive disorder, but not among the treatments described for uremic itch.\n**D. Permethrin cream (Lyclear).** Scabies is one of the unrelated skin disorders to rule out first in a dialysis patient who itches; treating it does not treat uremic pruritus.\n\nTrap: an itch makes a skin cream tempting, but uremic pruritus is a systemic problem; the scabies cream treats a cause to be excluded, not the uremic itch.\n\nReference · Hazzard 8e, pp. 1280, 1296. Harrison 22e, p. 2394.",
     "ref": "Hazzard 8e · p. 1296",
     "images": [],
     "topic": 24,
@@ -206046,34 +206046,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Low-dose gabapentin.** It can relieve uremic itch. Renal clearance is limited, so use an appropriate low dose and watch for sleepiness or unsteadiness."
+          "body": ". Low-dose gabapentin.** It has been shown to reduce uremic pruritus in patients on hemodialysis, at a low dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Potassium and sodium phosphate.** Adding phosphate works against the aim of controlling raised serum phosphate."
+          "body": ". Potassium and sodium phosphate (Calciless).** A phosphate supplement works against the aim: hyperphosphatemia can itself cause itch and is treated with a low-phosphate diet and, if needed, phosphate binders such as calcium acetate, sevelamer or lanthanum carbonate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Escitalopram.** This antidepressant may be appropriate for a separate mood disorder. It is not the targeted treatment for uremic itch among these choices."
+          "body": ". Escitalopram (Cipralex).** An antidepressant, suitable for a coexisting depressive disorder, but not among the treatments described for uremic itch."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Permethrin cream.** Permethrin is used for scabies. Look for a compatible distribution, contact history or examination before treating an infestation."
+          "body": ". Permethrin cream (Lyclear).** Scabies is one of the unrelated skin disorders to rule out first in a dialysis patient who itches; treating it does not treat uremic pruritus."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Itch in a patient receiving hemodialysis can result from advanced kidney disease, dry skin or a medication. **Low-dose gabapentin can reduce uremic itch during hemodialysis.** Also address skin dryness, dialysis adequacy, iron deficiency and elevated phosphate when present.\n"
+        "text": "Itching in older patients with kidney failure comes from dry skin (xerosis), uremia or drug sensitivity, and uremic pruritus is common and often tenacious despite dialysis. Management starts with skin care that keeps the skin protected and moist, ruling out unrelated skin disorders such as scabies, and treating hyperphosphatemia, which can cause itch. **Low-dose gabapentin has been shown to reduce uremic pruritus in patients with advanced chronic kidney disease on hemodialysis; kappa-opioid agonists also reduce itch in patients on thrice-weekly hemodialysis.**\n\nLocal moisturizers, mild topical glucocorticoids, oral antihistamines and ultraviolet radiation have also been reported to help. Among the four choices, gabapentin is the drug with evidence for uremic itch itself.\n"
       },
       {
         "options": [
@@ -206096,7 +206096,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1296."
+        "text": "\nTrap: an itch makes a skin cream tempting, but uremic pruritus is a systemic problem; the scabies cream treats a cause to be excluded, not the uremic itch.\n\nReference · Hazzard 8e, pp. 1280, 1296. Harrison 22e, p. 2394."
       }
     ]
   },
@@ -206397,7 +206397,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Hypercalcemia should suppress parathyroid hormone (PTH). A PTH of 12 pg/mL with calcium of 11.5 mg/dL indicates a PTH-independent cause.\n\n**Multiple myeloma, a common PTH-independent cause through local osteolytic hypercalcemia, best explains hypercalcemia with low PTH in this acutely ill patient.** Malignancy is the most common cause of hypercalcemia in hospitalized patients.\n\n**A. Hydrochlorothiazide** — Thiazide diuretics are an uncommon PTH-independent cause, and no thiazide exposure is given.\n**B. Primary hyperparathyroidism** — This is PTH-dependent, with high or inappropriately high-normal PTH.\n**C. Tertiary hyperparathyroidism** — This is PTH-dependent: chronic severe secondary hyperparathyroidism becomes autonomous, so PTH is high despite hypercalcemia.\n**D. Multiple myeloma** — Local osteolytic hypercalcemia from myeloma is a common malignancy-related, PTH-independent cause, with low PTH.\n\nReference · Hazzard 8e, pp. 1536, 1538, Table 97-9.",
+    "explanation": "Hypercalcemia is sorted by the PTH. A high or inappropriately high-normal PTH means a PTH-dependent cause: commonly primary hyperparathyroidism, uncommonly tertiary hyperparathyroidism, lithium or familial hypocalciuric hypercalcemia. A low PTH means a PTH-independent cause, most commonly malignancy (local osteolysis as in multiple myeloma or breast or lung metastases, PTH-related peptide, or 1,25-dihydroxyvitamin D in lymphoma). **Hypercalcemia with a suppressed PTH in an acutely ill older patient points to malignancy, and multiple myeloma raises calcium by local osteolysis.**\n\nThis 82-year-old has calcium 11.5 mg/dL, a PTH of 12 pg/mL (below the reference range) and creatinine 3 mg/dL. Malignancy-associated hypercalcemia is the most common cause of hypercalcemia in hospitalized patients, primary hyperparathyroidism in outpatients. In myeloma, renal failure occurs in nearly 25% of patients, and hypercalcemia is its most common cause.\n\n**A. Thiazide (Disothiazide).** An uncommon PTH-independent cause; thiazides mainly aggravate hypercalcemia in high-turnover states such as primary hyperparathyroidism, and no thiazide is mentioned.\n**B. Primary hyperparathyroidism.** PTH-dependent: calcium is high with a high or inappropriately high-normal PTH, not a PTH of 12.\n**C. Tertiary hyperparathyroidism.** Also PTH-dependent: PTH hypersecretion that has become autonomous after long-standing secondary hyperparathyroidism in chronic kidney disease. The creatinine of 3 invites it, but the PTH is suppressed.\n**D. Multiple myeloma.** Bony lysis mobilizes calcium from bone, PTH is suppressed, and hypercalcemia and renal failure often go together; it is a common PTH-independent cause.\n\nTrap: the raised creatinine suggests a kidney-driven cause such as tertiary hyperparathyroidism, but that would bring a high PTH; a suppressed PTH points away from the parathyroids.\n\nReference · Hazzard 8e, pp. 1536, 1538, Table 97-9. Harrison 22e, pp. 886, 3274, 3280–3282.",
     "ref": "Hazzard 8e · p. 1538 · Table 97-9",
     "images": [],
     "topic": 26,
@@ -206415,34 +206415,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hydrochlorothiazide** — Thiazide diuretics are an uncommon PTH-independent cause, and no thiazide exposure is given."
+          "body": ". Thiazide (Disothiazide).** An uncommon PTH-independent cause; thiazides mainly aggravate hypercalcemia in high-turnover states such as primary hyperparathyroidism, and no thiazide is mentioned."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Primary hyperparathyroidism** — This is PTH-dependent, with high or inappropriately high-normal PTH."
+          "body": ". Primary hyperparathyroidism.** PTH-dependent: calcium is high with a high or inappropriately high-normal PTH, not a PTH of 12."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Tertiary hyperparathyroidism** — This is PTH-dependent: chronic severe secondary hyperparathyroidism becomes autonomous, so PTH is high despite hypercalcemia."
+          "body": ". Tertiary hyperparathyroidism.** Also PTH-dependent: PTH hypersecretion that has become autonomous after long-standing secondary hyperparathyroidism in chronic kidney disease. The creatinine of 3 invites it, but the PTH is suppressed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Multiple myeloma** — Local osteolytic hypercalcemia from myeloma is a common malignancy-related, PTH-independent cause, with low PTH."
+          "body": ". Multiple myeloma.** Bony lysis mobilizes calcium from bone, PTH is suppressed, and hypercalcemia and renal failure often go together; it is a common PTH-independent cause."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Hypercalcemia should suppress parathyroid hormone (PTH). A PTH of 12 pg/mL with calcium of 11.5 mg/dL indicates a PTH-independent cause.\n\n**Multiple myeloma, a common PTH-independent cause through local osteolytic hypercalcemia, best explains hypercalcemia with low PTH in this acutely ill patient.** Malignancy is the most common cause of hypercalcemia in hospitalized patients.\n"
+        "text": "Hypercalcemia is sorted by the PTH. A high or inappropriately high-normal PTH means a PTH-dependent cause: commonly primary hyperparathyroidism, uncommonly tertiary hyperparathyroidism, lithium or familial hypocalciuric hypercalcemia. A low PTH means a PTH-independent cause, most commonly malignancy (local osteolysis as in multiple myeloma or breast or lung metastases, PTH-related peptide, or 1,25-dihydroxyvitamin D in lymphoma). **Hypercalcemia with a suppressed PTH in an acutely ill older patient points to malignancy, and multiple myeloma raises calcium by local osteolysis.**\n\nThis 82-year-old has calcium 11.5 mg/dL, a PTH of 12 pg/mL (below the reference range) and creatinine 3 mg/dL. Malignancy-associated hypercalcemia is the most common cause of hypercalcemia in hospitalized patients, primary hyperparathyroidism in outpatients. In myeloma, renal failure occurs in nearly 25% of patients, and hypercalcemia is its most common cause.\n"
       },
       {
         "options": [
@@ -206465,7 +206465,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1536, 1538, Table 97-9."
+        "text": "\nTrap: the raised creatinine suggests a kidney-driven cause such as tertiary hyperparathyroidism, but that would bring a high PTH; a suppressed PTH points away from the parathyroids.\n\nReference · Hazzard 8e, pp. 1536, 1538, Table 97-9. Harrison 22e, pp. 886, 3274, 3280–3282."
       }
     ]
   },
@@ -206935,7 +206935,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "An unexpectedly high potassium in a well older woman raises the possibility of spurious hyperkalemia, in which the measured potassium is high but the circulating plasma potassium is normal.\n\n**Severe thrombocytosis is one of the causes of spurious hyperkalemia, and when it is suspected the next step is to obtain a plasma potassium.** The result should still be taken seriously: a normal electrocardiogram (ECG) does not prove that a high potassium is erroneous or insignificant.\n\n**A. Primary hyperaldosteronism** — Mineralocorticoid excess increases potassium losses and causes hypokalemia, not hyperkalemia.\n**B. Thrombocytosis** — Severe thrombocytosis, like hemolysis or severe leukocytosis, can raise the measured potassium while plasma potassium remains normal.\n**C. Hypomagnesemia** — Hypomagnesemia frequently accompanies hypokalemia, not hyperkalemia.\n**D. Polydipsia** — Water intake is not among the causes of hyperkalemia, which are mainly reduced kidney function with excess potassium intake, drugs that reduce potassium excretion, acute kidney injury, adrenal insufficiency or a spurious result.\n\nReference · Hazzard 8e, pp. 1270–1271.",
+    "explanation": "Hyperkalemia rarely occurs with normal kidney function, because the kidneys can excrete the daily potassium load; in older adults it usually comes from reduced kidney function with excess potassium intake, drugs that reduce potassium excretion or entry into cells, acute kidney injury, or adrenal insufficiency. An unexpected high value in a well patient raises spurious hyperkalemia, in which the measured potassium is high while the potassium in the circulation is normal, from hemolysis of the sample, severe thrombocytosis, severe leukocytosis or red cell disorders. **Severe thrombocytosis causes spurious hyperkalemia through efflux of potassium from the cells in the sample; when it is suspected, a plasma potassium is the next step.**\n\nThis 84-year-old with hypertension and osteoarthritis may also take drugs that raise potassium, such as ACE inhibitors, angiotensin receptor blockers, potassium-sparing diuretics or NSAIDs. A normal ECG does not prove that a high potassium is erroneous or insignificant.\n\n**A. Primary hyperaldosteronism.** Aldosterone excess increases renal potassium excretion and is associated with hypokalemia, although only 10% to 40% of patients have it.\n**B. Thrombocytosis.** A marked rise in cellular elements (thrombocytosis, leukocytosis, erythrocytosis) releases potassium in the tube and raises the measured value while the circulating potassium is normal.\n**C. Hypomagnesemia.** It accompanies hypokalemia and can make it resistant to treatment; it does not raise potassium.\n**D. Polydipsia.** Excess water intake can lead to hyponatremia in susceptible patients; it is not among the causes of hyperkalemia.\n\nTrap: hypertension points to aldosteronism, but aldosterone lowers potassium; a high value in a well patient raises the question of a spurious result.\n\nReference · Hazzard 8e, pp. 1270–1271, 1532. Harrison 22e, pp. 349, 354, 358, 3061.",
     "ref": "Hazzard 8e · p. 1270-1271,1533",
     "images": [],
     "topic": 19,
@@ -206961,34 +206961,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Primary hyperaldosteronism** — Mineralocorticoid excess increases potassium losses and causes hypokalemia, not hyperkalemia."
+          "body": ". Primary hyperaldosteronism.** Aldosterone excess increases renal potassium excretion and is associated with hypokalemia, although only 10% to 40% of patients have it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thrombocytosis** — Severe thrombocytosis, like hemolysis or severe leukocytosis, can raise the measured potassium while plasma potassium remains normal."
+          "body": ". Thrombocytosis.** A marked rise in cellular elements (thrombocytosis, leukocytosis, erythrocytosis) releases potassium in the tube and raises the measured value while the circulating potassium is normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hypomagnesemia** — Hypomagnesemia frequently accompanies hypokalemia, not hyperkalemia."
+          "body": ". Hypomagnesemia.** It accompanies hypokalemia and can make it resistant to treatment; it does not raise potassium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Polydipsia** — Water intake is not among the causes of hyperkalemia, which are mainly reduced kidney function with excess potassium intake, drugs that reduce potassium excretion, acute kidney injury, adrenal insufficiency or a spurious result."
+          "body": ". Polydipsia.** Excess water intake can lead to hyponatremia in susceptible patients; it is not among the causes of hyperkalemia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "An unexpectedly high potassium in a well older woman raises the possibility of spurious hyperkalemia, in which the measured potassium is high but the circulating plasma potassium is normal.\n\n**Severe thrombocytosis is one of the causes of spurious hyperkalemia, and when it is suspected the next step is to obtain a plasma potassium.** The result should still be taken seriously: a normal electrocardiogram (ECG) does not prove that a high potassium is erroneous or insignificant.\n"
+        "text": "Hyperkalemia rarely occurs with normal kidney function, because the kidneys can excrete the daily potassium load; in older adults it usually comes from reduced kidney function with excess potassium intake, drugs that reduce potassium excretion or entry into cells, acute kidney injury, or adrenal insufficiency. An unexpected high value in a well patient raises spurious hyperkalemia, in which the measured potassium is high while the potassium in the circulation is normal, from hemolysis of the sample, severe thrombocytosis, severe leukocytosis or red cell disorders. **Severe thrombocytosis causes spurious hyperkalemia through efflux of potassium from the cells in the sample; when it is suspected, a plasma potassium is the next step.**\n\nThis 84-year-old with hypertension and osteoarthritis may also take drugs that raise potassium, such as ACE inhibitors, angiotensin receptor blockers, potassium-sparing diuretics or NSAIDs. A normal ECG does not prove that a high potassium is erroneous or insignificant.\n"
       },
       {
         "options": [
@@ -207011,7 +207011,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1270–1271."
+        "text": "\nTrap: hypertension points to aldosteronism, but aldosterone lowers potassium; a high value in a well patient raises the question of a spurious result.\n\nReference · Hazzard 8e, pp. 1270–1271, 1532. Harrison 22e, pp. 349, 354, 358, 3061."
       }
     ]
   },
@@ -208484,7 +208484,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Vague early cognitive and psychiatric symptoms followed within months by hyperreflexia, eye movement changes, incontinence and hyperintensities on magnetic resonance imaging (MRI) fit prion disease such as Creutzfeldt–Jakob disease, a rare, fatal, rapidly progressive dementia.\n\n**Because prion disease progresses rapidly and is usually diagnosed late, palliative care, largely hospice care, social work support for disability and end-of-life decisions, and bereavement support for caregivers, is the appropriate approach.**\n\n**A. Alzheimer disease research drugs.** Anti-amyloid agents such as donanemab target Alzheimer pathology, not prion disease.\n**B. Combining antipsychotics.** Antipsychotics often have unwanted side effects in older adults and people with dementia, and nothing here calls for them.\n**C. ECT.** Electroconvulsive therapy (ECT) is a treatment for depression; it does not treat this progressive neurodegenerative disease.\n**D. Palliative care.** Hospice care, social work and bereavement resources match the needs of this fatal, rapidly progressive disease.\n\nReference · Hazzard 8e, pp. 870, 876.",
+    "explanation": "Prion diseases such as sporadic Creutzfeldt–Jakob disease (CJD) begin with vague, nonspecific cognitive signs (poor memory, concentration and problem solving) and psychiatric symptoms (apathy, emotional lability, impaired sleep, appetite loss), often taken for depression; hyperreflexia, impaired coordination, changes in saccadic eye movements and incontinence follow as the disease progresses, and patients usually present at moderate-to-advanced stages, reached within months. **There are no disease-modifying treatments for prion disease; care is palliative, largely hospice care, social work help with disability and end-of-life decisions, and bereavement support for caregivers.**\n\nSleep and concentration complaints after retirement treated as depression, then within two months apathy, poor appetite, mood swings, hyperreflexia, abnormal eye movements, loss of sphincter control and MRI hyperintensities: a rapidly progressive dementia that fits prion disease. Periodic EEG complexes and cortical ribboning or basal ganglia hyperintensities on diffusion-weighted or FLAIR MRI are diagnostic features, and sporadic CJD generally causes death within about 7 months of onset.\n\n**A. Referral for Alzheimer research drugs such as donanemab.** Donanemab is now an approved anti-amyloid antibody, restricted to mild cognitive impairment or mild dementia with Alzheimer amyloid confirmed by PET or CSF; patients with features of non-Alzheimer causes were excluded from the trials and should not be treated.\n**B. Adding antipsychotics.** Antipsychotics and sedatives often have unwanted side effects in older adults and people with dementia, carry a boxed warning in dementia and are used only judiciously for agitation; nothing here calls for combining them.\n**C. ECT.** Electroconvulsive therapy is reserved for treatment-resistant and delusional depression; the picture began like depression, but neurologic signs and MRI change within months point to a neurodegenerative disease that ECT does not treat.\n**D. Palliative supportive care.** It matches the rapid course and late diagnosis; treatment of prion disease is symptomatic.\n\nTrap: the antidepressant start makes ECT tempting, but new neurologic signs and MRI change within months mean the 'depression' was the first stage of a prion disease.\n\nReference · Hazzard 8e, pp. 870, 876. Harrison 22e, pp. 3480, 3482–3483, 3525, 3530–3532, 3667. US Food and Drug Administration, approval of Kisunla (donanemab), 2024.",
     "ref": "Hazzard 8e · p. 876",
     "images": [],
     "topic": 6,
@@ -208502,34 +208502,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Alzheimer disease research drugs.** Anti-amyloid agents such as donanemab target Alzheimer pathology, not prion disease."
+          "body": ". Referral for Alzheimer research drugs such as donanemab.** Donanemab is now an approved anti-amyloid antibody, restricted to mild cognitive impairment or mild dementia with Alzheimer amyloid confirmed by PET or CSF; patients with features of non-Alzheimer causes were excluded from the trials and should not be treated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Combining antipsychotics.** Antipsychotics often have unwanted side effects in older adults and people with dementia, and nothing here calls for them."
+          "body": ". Adding antipsychotics.** Antipsychotics and sedatives often have unwanted side effects in older adults and people with dementia, carry a boxed warning in dementia and are used only judiciously for agitation; nothing here calls for combining them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ECT.** Electroconvulsive therapy (ECT) is a treatment for depression; it does not treat this progressive neurodegenerative disease."
+          "body": ". ECT.** Electroconvulsive therapy is reserved for treatment-resistant and delusional depression; the picture began like depression, but neurologic signs and MRI change within months point to a neurodegenerative disease that ECT does not treat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Palliative care.** Hospice care, social work and bereavement resources match the needs of this fatal, rapidly progressive disease."
+          "body": ". Palliative supportive care.** It matches the rapid course and late diagnosis; treatment of prion disease is symptomatic."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Vague early cognitive and psychiatric symptoms followed within months by hyperreflexia, eye movement changes, incontinence and hyperintensities on magnetic resonance imaging (MRI) fit prion disease such as Creutzfeldt–Jakob disease, a rare, fatal, rapidly progressive dementia.\n\n**Because prion disease progresses rapidly and is usually diagnosed late, palliative care, largely hospice care, social work support for disability and end-of-life decisions, and bereavement support for caregivers, is the appropriate approach.**\n"
+        "text": "Prion diseases such as sporadic Creutzfeldt–Jakob disease (CJD) begin with vague, nonspecific cognitive signs (poor memory, concentration and problem solving) and psychiatric symptoms (apathy, emotional lability, impaired sleep, appetite loss), often taken for depression; hyperreflexia, impaired coordination, changes in saccadic eye movements and incontinence follow as the disease progresses, and patients usually present at moderate-to-advanced stages, reached within months. **There are no disease-modifying treatments for prion disease; care is palliative, largely hospice care, social work help with disability and end-of-life decisions, and bereavement support for caregivers.**\n\nSleep and concentration complaints after retirement treated as depression, then within two months apathy, poor appetite, mood swings, hyperreflexia, abnormal eye movements, loss of sphincter control and MRI hyperintensities: a rapidly progressive dementia that fits prion disease. Periodic EEG complexes and cortical ribboning or basal ganglia hyperintensities on diffusion-weighted or FLAIR MRI are diagnostic features, and sporadic CJD generally causes death within about 7 months of onset.\n"
       },
       {
         "options": [
@@ -208552,7 +208552,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 870, 876."
+        "text": "\nTrap: the antidepressant start makes ECT tempting, but new neurologic signs and MRI change within months mean the 'depression' was the first stage of a prion disease.\n\nReference · Hazzard 8e, pp. 870, 876. Harrison 22e, pp. 3480, 3482–3483, 3525, 3530–3532, 3667. US Food and Drug Administration, approval of Kisunla (donanemab), 2024."
       }
     ]
   },
@@ -209202,7 +209202,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Oxalate can accumulate when advanced renal failure limits its clearance, and dialysis does not efficiently remove the excess. **Vitamin C supplements can increase oxalate production**, permitting calcium oxalate deposition in joints.\n\n**A. Vitamin D** — Vitamin D participates in calcium and phosphate regulation. It is not the precursor converted into oxalate.\n**B. Sevelamer** — Sevelamer binds dietary phosphate in the gut. Its action does not generate oxalate.\n**C. Lanthanum carbonate** — Lanthanum is another intestinal phosphate binder. It is not the vitamin-derived substrate for oxalate formation.\n**D. Vitamin C** — Ascorbic acid is metabolized to oxalate. Retained oxalate can combine with calcium, deposit in cartilage and synovium, and trigger synovitis.\n\nReference · Harrison 21e, Chapter 372, p. 2867, Calcium Oxalate Deposition Disease.",
+    "explanation": "Calcium oxalate (CaOx) crystals are one of the causes of arthritis in chronic kidney failure: deposits in bone, cartilage, synovium and periarticular tissue shed crystals that provoke acute synovitis, and persistent aggregates can damage the joint. **Ascorbic acid (vitamin C) is metabolized to oxalate, which is inadequately cleared in uremia and by dialysis, so vitamin C supplements raise the risk of calcium oxalate deposition and arthritis in dialysis patients.**\n\nReported patients have depended on long-term hemodialysis or peritoneal dialysis, and many had taken ascorbic acid supplements; dialysis programs usually avoid such supplements and foods high in oxalate. Vitamin C supplements also raise urinary oxalate in people without kidney failure, which is why calcium oxalate stone formers are advised to avoid high doses. Synovial fluid shows bipyramidal calcium oxalate crystals.\n\n**A. Vitamin D.** Cholecalciferol or ergocalciferol treats low 25-hydroxyvitamin D in chronic kidney disease; vitamin D excess raises calcium, not oxalate.\n**B. Sevelamer (Renvela).** An oral phosphate binder used when a low-phosphate diet does not control hyperphosphatemia; it is not a precursor of oxalate.\n**C. Lanthanum carbonate (Fosrenol).** Another oral phosphate binder with the same role, equally unrelated to oxalate.\n**D. Vitamin C.** Its metabolism to oxalate, with poor clearance by failing kidneys and dialysis, leads to hyperoxalosis and calcium oxalate deposits in joints.\n\nTrap: vitamin D is the vitamin linked to calcium, but the crystal here is calcium oxalate, and its precursor is ascorbic acid.\n\nReference · Harrison 22e, pp. 2449, 2452, 2962, Figure 384-5. Hazzard 8e, pp. 1280, 1538, Table 97-9.",
     "ref": "Harrison · ch. 372 · pp. 2867",
     "images": [],
     "topic": 24,
@@ -209226,34 +209226,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vitamin D** — Vitamin D participates in calcium and phosphate regulation. It is not the precursor converted into oxalate."
+          "body": ". Vitamin D.** Cholecalciferol or ergocalciferol treats low 25-hydroxyvitamin D in chronic kidney disease; vitamin D excess raises calcium, not oxalate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Sevelamer** — Sevelamer binds dietary phosphate in the gut. Its action does not generate oxalate."
+          "body": ". Sevelamer (Renvela).** An oral phosphate binder used when a low-phosphate diet does not control hyperphosphatemia; it is not a precursor of oxalate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lanthanum carbonate** — Lanthanum is another intestinal phosphate binder. It is not the vitamin-derived substrate for oxalate formation."
+          "body": ". Lanthanum carbonate (Fosrenol).** Another oral phosphate binder with the same role, equally unrelated to oxalate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vitamin C** — Ascorbic acid is metabolized to oxalate. Retained oxalate can combine with calcium, deposit in cartilage and synovium, and trigger synovitis."
+          "body": ". Vitamin C.** Its metabolism to oxalate, with poor clearance by failing kidneys and dialysis, leads to hyperoxalosis and calcium oxalate deposits in joints."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Oxalate can accumulate when advanced renal failure limits its clearance, and dialysis does not efficiently remove the excess. **Vitamin C supplements can increase oxalate production**, permitting calcium oxalate deposition in joints.\n"
+        "text": "Calcium oxalate (CaOx) crystals are one of the causes of arthritis in chronic kidney failure: deposits in bone, cartilage, synovium and periarticular tissue shed crystals that provoke acute synovitis, and persistent aggregates can damage the joint. **Ascorbic acid (vitamin C) is metabolized to oxalate, which is inadequately cleared in uremia and by dialysis, so vitamin C supplements raise the risk of calcium oxalate deposition and arthritis in dialysis patients.**\n\nReported patients have depended on long-term hemodialysis or peritoneal dialysis, and many had taken ascorbic acid supplements; dialysis programs usually avoid such supplements and foods high in oxalate. Vitamin C supplements also raise urinary oxalate in people without kidney failure, which is why calcium oxalate stone formers are advised to avoid high doses. Synovial fluid shows bipyramidal calcium oxalate crystals.\n"
       },
       {
         "options": [
@@ -209276,7 +209276,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 21e, Chapter 372, p. 2867, Calcium Oxalate Deposition Disease."
+        "text": "\nTrap: vitamin D is the vitamin linked to calcium, but the crystal here is calcium oxalate, and its precursor is ascorbic acid.\n\nReference · Harrison 22e, pp. 2449, 2452, 2962, Figure 384-5. Hazzard 8e, pp. 1280, 1538, Table 97-9."
       }
     ],
     "sourceOptionOrder": true
@@ -210773,7 +210773,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Healthy aging can slow the retrieval of a word that a person still knows. That is different from losing the grammatical rules needed to form or understand a sentence.\n\n**Impaired basic syntax is not an expected feature of normal aging.** Vocabulary and language comprehension are generally well preserved, although pauses and minor repetitions may increase.\n\n**A. Impaired syntax.** Losing the ability to put familiar words into a grammatical sentence warrants evaluation beyond normal aging.\n**B. Word retrieval and fluency.** Tip-of-the-tongue experiences become more common, and producing words in a given category can become harder.\n**C. Slower information processing.** A healthy older adult may need more time to perform a timed task accurately.\n**D. Difficulty learning new information.** On average, learning takes more repetitions and the total amount acquired may be lower.\n\nReference · Hazzard 8e, pp. 854–856, Table 57-1.",
+    "explanation": "Normal aging leaves crystallized abilities, vocabulary, comprehension and basic syntax largely intact, while fluid reasoning, speed of information processing, learning of new information, spontaneous word finding and semantic fluency decline. **Basic syntactic abilities do not appear to change significantly with age, so impaired syntax is not part of normal cognitive aging.**\n\nOlder speakers show minor repetitions, longer pauses and more vague words, and one longitudinal study found a decline in spoken grammatical complexity in the eighth decade, but the ability to build and understand a grammatical sentence is kept. Word-finding difficulty in aging is a retrieval problem that improves markedly with cues, unlike the naming deficit of Alzheimer disease, which phonemic cues are not likely to help.\n\n**A. Impaired syntax.** Not expected: Table 57-1 lists syntactic abilities with comprehension and vocabulary among the preserved functions, so loss of grammar is not attributed to age.\n**B. Impaired word retrieval and fluency.** Part of normal aging: spontaneous word finding declines (tip-of-the-tongue states), and semantic fluency (naming animals) declines, while phonemic fluency (words beginning with F) generally remains stable.\n**C. Slower information processing.** Part of normal aging: speed of information processing declines and has been theorized to account for many of the age-related changes in fluid intelligence.\n**D. Reduced learning of new information.** Part of normal aging: with repeated practice older adults show a slower learning curve and a lower total amount learned, though at a delay they keep a stable proportion of what they learned; at 85 the average person learns and recalls about half the list items they could at 18.\n\nTrap: word finding and syntax are both 'language', but it is retrieval that slows with age; grammar is kept.\n\nReference · Hazzard 8e, pp. 853–856, 867, Table 57-1. Harrison 22e, p. 194.",
     "ref": "Hazzard 8e · p. 854 · Table 57-1",
     "images": [],
     "topic": 0,
@@ -210799,34 +210799,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Impaired syntax.** Losing the ability to put familiar words into a grammatical sentence warrants evaluation beyond normal aging."
+          "body": ". Impaired syntax.** Not expected: Table 57-1 lists syntactic abilities with comprehension and vocabulary among the preserved functions, so loss of grammar is not attributed to age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Word retrieval and fluency.** Tip-of-the-tongue experiences become more common, and producing words in a given category can become harder."
+          "body": ". Impaired word retrieval and fluency.** Part of normal aging: spontaneous word finding declines (tip-of-the-tongue states), and semantic fluency (naming animals) declines, while phonemic fluency (words beginning with F) generally remains stable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Slower information processing.** A healthy older adult may need more time to perform a timed task accurately."
+          "body": ". Slower information processing.** Part of normal aging: speed of information processing declines and has been theorized to account for many of the age-related changes in fluid intelligence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Difficulty learning new information.** On average, learning takes more repetitions and the total amount acquired may be lower."
+          "body": ". Reduced learning of new information.** Part of normal aging: with repeated practice older adults show a slower learning curve and a lower total amount learned, though at a delay they keep a stable proportion of what they learned; at 85 the average person learns and recalls about half the list items they could at 18."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Healthy aging can slow the retrieval of a word that a person still knows. That is different from losing the grammatical rules needed to form or understand a sentence.\n\n**Impaired basic syntax is not an expected feature of normal aging.** Vocabulary and language comprehension are generally well preserved, although pauses and minor repetitions may increase.\n"
+        "text": "Normal aging leaves crystallized abilities, vocabulary, comprehension and basic syntax largely intact, while fluid reasoning, speed of information processing, learning of new information, spontaneous word finding and semantic fluency decline. **Basic syntactic abilities do not appear to change significantly with age, so impaired syntax is not part of normal cognitive aging.**\n\nOlder speakers show minor repetitions, longer pauses and more vague words, and one longitudinal study found a decline in spoken grammatical complexity in the eighth decade, but the ability to build and understand a grammatical sentence is kept. Word-finding difficulty in aging is a retrieval problem that improves markedly with cues, unlike the naming deficit of Alzheimer disease, which phonemic cues are not likely to help.\n"
       },
       {
         "options": [
@@ -210849,7 +210849,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 854–856, Table 57-1."
+        "text": "\nTrap: word finding and syntax are both 'language', but it is retrieval that slows with age; grammar is kept.\n\nReference · Hazzard 8e, pp. 853–856, 867, Table 57-1. Harrison 22e, p. 194."
       }
     ]
   },
@@ -219910,7 +219910,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Low bone density, kidney involvement and the severity of hypercalcemia all matter when discussing surgery for primary hyperparathyroidism. A mildly low bone density does not by itself establish a skeletal indication.\n\n**A bone density T-score of minus 2.1 alone is not a reason for parathyroidectomy.** It is in the osteopenic range. A vertebral compression fracture would change the decision.\n\n**A. Creatinine clearance below 60 mL/min.** Reduced kidney function at this level is a renal indication even without a documented stone.\n**B. Patient preference.** A patient may choose definitive treatment after weighing the benefits and operative risks.\n**C. T-score of minus 2.1.** The skeletal threshold in this framework is below minus 2.5 at the lumbar spine, hip or radius. This value does not reach it.\n**D. More than 400 mg of urinary calcium in 24 hours.** That degree of calcium loss indicates increased stone risk. It also exceeds the newer sex-specific thresholds of more than 250 mg per day in women or 300 mg per day in men.\n\nReference · Hazzard 8e, pp. 1538–1539, Table 97-10. Fifth International Workshop on Primary Hyperparathyroidism, 2022.",
+    "explanation": "The indications for parathyroidectomy in primary hyperparathyroidism cover the severity of hypercalcemia (calcium more than 1 mg/dL above the upper limit of normal, or symptoms or patient preference), significant osteoporosis (a DXA T-score below −2.5 at the lumbar spine, hip or radius, or a vertebral compression fracture) and renal complications (creatinine clearance below 60 mL/min, high 24-hour urine calcium, nephrolithiasis or nephrocalcinosis). **A T-score of −2.1 is above the −2.5 threshold, so on its own it is not a skeletal indication for surgery.**\n\nA vertebral compression fracture, especially after minimal trauma, would qualify regardless of the T-score. Off the numeric guidelines, surgery is also considered for symptoms that may come from the disease or for patient preference after a discussion of benefits and risks.\n\n**A. Creatinine clearance below 60 mL/min.** A renal indication in Table 97-10, alongside high urinary calcium and stones or nephrocalcinosis on imaging; no stone is needed.\n**B. Patient preference.** Listed with symptoms among the indications, after the benefits and risks of surgery have been discussed.\n**C. T-score −2.1.** Low bone density in the osteopenic range, which does not reach the skeletal threshold of below −2.5.\n**D. 24-hour urine calcium above 400 mg.** A renal indication for nephrolithiasis risk; current criteria set the urinary threshold lower, so 400 mg qualifies under both.\n\nTrap: −2.1 is a low bone density and sounds like osteoporosis, but the threshold is −2.5 unless a vertebral fracture is present.\n\nReference · Hazzard 8e, pp. 1538–1539, Table 97-10. Harrison 22e, p. 3278, Table 422-2.\n\nKey note: Hazzard 8e Table 97-10 (p. 1539) uses a 24-hour urine calcium above 400 mg; Harrison 22e Table 422-2 (p. 3278) uses above 300 mg a day in men or 250 mg a day in women with increased stone risk on biochemical stone-risk analysis. 400 mg exceeds both.",
     "ref": "Hazzard 8e · p. 1539 · Table 97-10",
     "images": [],
     "topic": 15,
@@ -219936,34 +219936,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Creatinine clearance below 60 mL/min.** Reduced kidney function at this level is a renal indication even without a documented stone."
+          "body": ". Creatinine clearance below 60 mL/min.** A renal indication in Table 97-10, alongside high urinary calcium and stones or nephrocalcinosis on imaging; no stone is needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Patient preference.** A patient may choose definitive treatment after weighing the benefits and operative risks."
+          "body": ". Patient preference.** Listed with symptoms among the indications, after the benefits and risks of surgery have been discussed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". T-score of minus 2.1.** The skeletal threshold in this framework is below minus 2.5 at the lumbar spine, hip or radius. This value does not reach it."
+          "body": ". T-score −2.1.** Low bone density in the osteopenic range, which does not reach the skeletal threshold of below −2.5."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More than 400 mg of urinary calcium in 24 hours.** That degree of calcium loss indicates increased stone risk. It also exceeds the newer sex-specific thresholds of more than 250 mg per day in women or 300 mg per day in men."
+          "body": ". 24-hour urine calcium above 400 mg.** A renal indication for nephrolithiasis risk; current criteria set the urinary threshold lower, so 400 mg qualifies under both."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Low bone density, kidney involvement and the severity of hypercalcemia all matter when discussing surgery for primary hyperparathyroidism. A mildly low bone density does not by itself establish a skeletal indication.\n\n**A bone density T-score of minus 2.1 alone is not a reason for parathyroidectomy.** It is in the osteopenic range. A vertebral compression fracture would change the decision.\n"
+        "text": "The indications for parathyroidectomy in primary hyperparathyroidism cover the severity of hypercalcemia (calcium more than 1 mg/dL above the upper limit of normal, or symptoms or patient preference), significant osteoporosis (a DXA T-score below −2.5 at the lumbar spine, hip or radius, or a vertebral compression fracture) and renal complications (creatinine clearance below 60 mL/min, high 24-hour urine calcium, nephrolithiasis or nephrocalcinosis). **A T-score of −2.1 is above the −2.5 threshold, so on its own it is not a skeletal indication for surgery.**\n\nA vertebral compression fracture, especially after minimal trauma, would qualify regardless of the T-score. Off the numeric guidelines, surgery is also considered for symptoms that may come from the disease or for patient preference after a discussion of benefits and risks.\n"
       },
       {
         "options": [
@@ -219986,7 +219986,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1538–1539, Table 97-10. Fifth International Workshop on Primary Hyperparathyroidism, 2022."
+        "text": "\nTrap: −2.1 is a low bone density and sounds like osteoporosis, but the threshold is −2.5 unless a vertebral fracture is present.\n\nReference · Hazzard 8e, pp. 1538–1539, Table 97-10. Harrison 22e, p. 3278, Table 422-2.\n\nKey note: Hazzard 8e Table 97-10 (p. 1539) uses a 24-hour urine calcium above 400 mg; Harrison 22e Table 422-2 (p. 3278) uses above 300 mg a day in men or 250 mg a day in women with increased stone risk on biochemical stone-risk analysis. 400 mg exceeds both."
       }
     ]
   },
@@ -238118,7 +238118,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Corticobasal syndrome combines progressive, usually asymmetric motor abnormalities with cortical problems such as apraxia or language impairment. The distribution and time course matter more than any one movement.\n\n**Corticobasal syndrome best explains the left-sided rigidity, dystonia and myoclonus followed by reduced verbal fluency.** The motor difficulty began in one limb and progressed over two years.\n\n**A. Dementia with Lewy bodies.** Fluctuating cognition, well-formed visual hallucinations, rapid eye movement sleep behavior disorder and parkinsonism are characteristic. The pronounced one-sided dystonia and myoclonus favor another syndrome.\n**B. Corticobasal syndrome.** Asymmetric limb rigidity, loss of coordination, dystonia and myoclonus can occur together. Language and executive changes can follow.\n**C. Primary progressive aphasia.** Language impairment would dominate from early in the illness. It does not account for the preceding progressive limb syndrome.\n**D. Creutzfeldt–Jakob disease.** Dementia can advance substantially within months. A two-year course beginning with unilateral motor dysfunction is less typical.\n\nReference · Hazzard 8e, pp. 871, 873–874, 876, 941, Table 61-4.",
+    "explanation": "Corticobasal syndrome (CBS) is the primary clinical phenotype of corticobasal degeneration, with a mean age of onset in the early 60s. It is characterized by progressive, asymmetric motor symptoms (tremor, loss of coordination, rigidity, myoclonus), unilateral rigidity with or without dystonia, a higher prevalence of alien limb syndrome and unilateral, most often ideomotor, apraxia; slowed verbal fluency or executive dysfunction may also be seen, while memory is typically well preserved early. **Asymmetric rigidity, dystonia, myoclonus and incoordination that leave one limb progressively incapacitated, later joined by slowed verbal fluency, are corticobasal syndrome.**\n\nOver two years her left hand became clumsy and stiff, with myoclonus on extending it and dystonic posturing, and then her speech slowed with word-finding difficulty and her gait became unsteady: a one-sided limb syndrome that came first, with language and gait problems added. CBS is a clinical syndrome; it can be caused by corticobasal degeneration, progressive supranuclear palsy, FTLD-TDP or Alzheimer disease, the last accounting for up to 30% in some series.\n\n**A. Dementia with Lewy bodies.** Probable DLB needs dementia with core features: fluctuating cognition, well-formed visual hallucinations, REM sleep behavior disorder and parkinsonism, with visual hallucinations often early. She has no fluctuations or hallucinations, and a dystonic, myoclonic single limb is not its pattern.\n**B. Corticobasal syndrome.** Asymmetric rigidity, dystonia, myoclonus and apraxia render a progressively incapacitated limb, at times with alien limb phenomena; language abnormalities such as slowed verbal fluency may follow, and memory may worsen as the disease progresses.\n**C. Primary progressive aphasia.** The diagnosis requires initial prominent language dysfunction with relative sparing of other cognitive domains early on; her language problems came after two years of a limb syndrome.\n**D. Creutzfeldt–Jakob disease.** Sporadic CJD progresses over weeks or months to profound dementia and generally causes death within about 7 months of onset; a two-year course that began in one hand does not fit.\n\nTrap: tremor in the history and an unsteady gait invite a parkinsonian dementia, but one-sided rigidity, dystonia and myoclonus of a limb, with language trouble later, define corticobasal syndrome.\n\nReference · Hazzard 8e, pp. 871, 873–874, 876, 940, Table 61-3. Harrison 22e, pp. 3488, 3525, 3530. McKeith IG et al., Diagnosis and management of dementia with Lewy bodies: fourth consensus report, Neurology 2017.",
     "ref": "Hazzard 8e · p. 874",
     "images": [],
     "topic": 6,
@@ -238136,34 +238136,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dementia with Lewy bodies.** Fluctuating cognition, well-formed visual hallucinations, rapid eye movement sleep behavior disorder and parkinsonism are characteristic. The pronounced one-sided dystonia and myoclonus favor another syndrome."
+          "body": ". Dementia with Lewy bodies.** Probable DLB needs dementia with core features: fluctuating cognition, well-formed visual hallucinations, REM sleep behavior disorder and parkinsonism, with visual hallucinations often early. She has no fluctuations or hallucinations, and a dystonic, myoclonic single limb is not its pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Corticobasal syndrome.** Asymmetric limb rigidity, loss of coordination, dystonia and myoclonus can occur together. Language and executive changes can follow."
+          "body": ". Corticobasal syndrome.** Asymmetric rigidity, dystonia, myoclonus and apraxia render a progressively incapacitated limb, at times with alien limb phenomena; language abnormalities such as slowed verbal fluency may follow, and memory may worsen as the disease progresses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Primary progressive aphasia.** Language impairment would dominate from early in the illness. It does not account for the preceding progressive limb syndrome."
+          "body": ". Primary progressive aphasia.** The diagnosis requires initial prominent language dysfunction with relative sparing of other cognitive domains early on; her language problems came after two years of a limb syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Creutzfeldt–Jakob disease.** Dementia can advance substantially within months. A two-year course beginning with unilateral motor dysfunction is less typical."
+          "body": ". Creutzfeldt–Jakob disease.** Sporadic CJD progresses over weeks or months to profound dementia and generally causes death within about 7 months of onset; a two-year course that began in one hand does not fit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Corticobasal syndrome combines progressive, usually asymmetric motor abnormalities with cortical problems such as apraxia or language impairment. The distribution and time course matter more than any one movement.\n\n**Corticobasal syndrome best explains the left-sided rigidity, dystonia and myoclonus followed by reduced verbal fluency.** The motor difficulty began in one limb and progressed over two years.\n"
+        "text": "Corticobasal syndrome (CBS) is the primary clinical phenotype of corticobasal degeneration, with a mean age of onset in the early 60s. It is characterized by progressive, asymmetric motor symptoms (tremor, loss of coordination, rigidity, myoclonus), unilateral rigidity with or without dystonia, a higher prevalence of alien limb syndrome and unilateral, most often ideomotor, apraxia; slowed verbal fluency or executive dysfunction may also be seen, while memory is typically well preserved early. **Asymmetric rigidity, dystonia, myoclonus and incoordination that leave one limb progressively incapacitated, later joined by slowed verbal fluency, are corticobasal syndrome.**\n\nOver two years her left hand became clumsy and stiff, with myoclonus on extending it and dystonic posturing, and then her speech slowed with word-finding difficulty and her gait became unsteady: a one-sided limb syndrome that came first, with language and gait problems added. CBS is a clinical syndrome; it can be caused by corticobasal degeneration, progressive supranuclear palsy, FTLD-TDP or Alzheimer disease, the last accounting for up to 30% in some series.\n"
       },
       {
         "options": [
@@ -238186,7 +238186,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 871, 873–874, 876, 941, Table 61-4."
+        "text": "\nTrap: tremor in the history and an unsteady gait invite a parkinsonian dementia, but one-sided rigidity, dystonia and myoclonus of a limb, with language trouble later, define corticobasal syndrome.\n\nReference · Hazzard 8e, pp. 871, 873–874, 876, 940, Table 61-3. Harrison 22e, pp. 3488, 3525, 3530. McKeith IG et al., Diagnosis and management of dementia with Lewy bodies: fourth consensus report, Neurology 2017."
       }
     ]
   },
@@ -240620,7 +240620,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "For hip fracture repair, apixaban raises the risk of bleeding at the operation and around a spinal or epidural needle. General anesthesia avoids the needle, but it does not remove the surgical bleeding risk.\n\n**General anesthesia may allow earlier surgery when residual apixaban makes neuraxial puncture unsafe.** The last dose, kidney function, bleeding risk and urgency still determine when the operation can proceed.\n\n**A. General anesthesia for immediate surgery.** It avoids delaying surgery solely to meet a neuraxial safety interval. It does not guarantee that the patient is ready for immediate surgery.\n**B. Regional anesthesia after two days to prevent delirium.** Spinal anesthesia has not shown a consistent delirium advantage in hip fracture repair. The safe interval after apixaban depends on dose and clinical circumstances.\n**C. Regional anesthesia after two days to reduce mortality.** Survival after hip fracture repair is similar with spinal and general anesthesia. A proposed mortality benefit is not a reason to wait.\n**D. General anesthesia to reduce postoperative opioids.** A regional nerve block can relieve fracture pain and reduce opioid requirements, including when general anesthesia is used for the operation.\n\nReference · Hazzard 8e, pp. 380, 384, 388, 797. REGAIN trial, 2021, and one-year follow-up, 2024. American Society of Regional Anesthesia and Pain Medicine antithrombotic guideline, fifth edition, 2025.\n\nKey note: Hazzard reports no demonstrated delirium or mortality advantage for regional over general anesthesia in hip fracture repair. It associates lower postoperative opioid use with regional analgesia (pp. 388, 797).",
+    "explanation": "For hip fracture repair in a patient taking apixaban, the anesthetic is chosen on safety and timing rather than outcome. Anticoagulants raise the risk of neuraxial bleeding and epidural hematoma, which calls for planning but does not necessarily preclude spinal anesthesia; direct oral anticoagulants need no bridging and are stopped 1 to 4 days before surgery depending on thrombotic risk, surgical bleeding risk and renal function. **No differences in mortality, or in delirium and other serious events, have been shown between regional and general anesthesia for hip fracture surgery; regional techniques improve pain scores and reduce opioid use.**\n\nThe REGAIN trial found spinal anesthesia not superior to general anesthesia for survival or recovery of walking at 60 days, with delirium in 20.5% versus 19.7% and no survival difference at 1 year. General anesthesia does not depend on the time since the last apixaban dose, and a preoperative nerve block decreases fracture pain whichever anesthetic is used; the International Fragility Fracture Network expresses no preference between general and neuraxial anesthesia.\n\n**A. General anesthesia, because it allows surgery at once.** It avoids waiting for a neuraxial safety interval after apixaban, and early surgery is the usual practice for hip fracture; readiness still depends on the patient's condition.\n**B. Regional anesthesia after two days off apixaban, to prevent delirium.** Two days falls within the 1-to-4-day range for stopping a direct oral anticoagulant, but neither the 2018 meta-analysis nor REGAIN found less delirium with regional anesthesia.\n**C. Regional anesthesia after two days off apixaban, to reduce mortality.** No differences have been found in mortality between general and spinal anesthesia, at 30 days in the meta-analysis and at 60 days and 1 year in REGAIN.\n**D. General anesthesia, to reduce postoperative opioids.** Lower opioid consumption and fewer opioid side effects are linked to regional anesthesia, not general; a nerve block can be added to general anesthesia for that purpose.\n\nTrap: each option pairs an anesthetic with a reason; the reason that holds is timing, while the delirium, mortality and opioid claims are not supported as stated.\n\nReference · Hazzard 8e, pp. 380, 388, 797, 799. Neuman MD et al., Spinal anesthesia or general anesthesia for hip surgery in older adults, N Engl J Med 2021 (REGAIN). Vail EA et al., One-year outcomes of the REGAIN trial, Anesthesiology 2024.\n\nKey note: Hazzard 8e (pp. 388, 797) and REGAIN show no delirium or mortality advantage for regional over general anesthesia in hip fracture repair, and link lower postoperative opioid use to regional, not general, anesthesia.",
     "ref": "Hazzard 8e · p. 869",
     "images": [],
     "topic": 38,
@@ -240646,34 +240646,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". General anesthesia for immediate surgery.** It avoids delaying surgery solely to meet a neuraxial safety interval. It does not guarantee that the patient is ready for immediate surgery."
+          "body": ". General anesthesia, because it allows surgery at once.** It avoids waiting for a neuraxial safety interval after apixaban, and early surgery is the usual practice for hip fracture; readiness still depends on the patient's condition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Regional anesthesia after two days to prevent delirium.** Spinal anesthesia has not shown a consistent delirium advantage in hip fracture repair. The safe interval after apixaban depends on dose and clinical circumstances."
+          "body": ". Regional anesthesia after two days off apixaban, to prevent delirium.** Two days falls within the 1-to-4-day range for stopping a direct oral anticoagulant, but neither the 2018 meta-analysis nor REGAIN found less delirium with regional anesthesia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Regional anesthesia after two days to reduce mortality.** Survival after hip fracture repair is similar with spinal and general anesthesia. A proposed mortality benefit is not a reason to wait."
+          "body": ". Regional anesthesia after two days off apixaban, to reduce mortality.** No differences have been found in mortality between general and spinal anesthesia, at 30 days in the meta-analysis and at 60 days and 1 year in REGAIN."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". General anesthesia to reduce postoperative opioids.** A regional nerve block can relieve fracture pain and reduce opioid requirements, including when general anesthesia is used for the operation."
+          "body": ". General anesthesia, to reduce postoperative opioids.** Lower opioid consumption and fewer opioid side effects are linked to regional anesthesia, not general; a nerve block can be added to general anesthesia for that purpose."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "For hip fracture repair, apixaban raises the risk of bleeding at the operation and around a spinal or epidural needle. General anesthesia avoids the needle, but it does not remove the surgical bleeding risk.\n\n**General anesthesia may allow earlier surgery when residual apixaban makes neuraxial puncture unsafe.** The last dose, kidney function, bleeding risk and urgency still determine when the operation can proceed.\n"
+        "text": "For hip fracture repair in a patient taking apixaban, the anesthetic is chosen on safety and timing rather than outcome. Anticoagulants raise the risk of neuraxial bleeding and epidural hematoma, which calls for planning but does not necessarily preclude spinal anesthesia; direct oral anticoagulants need no bridging and are stopped 1 to 4 days before surgery depending on thrombotic risk, surgical bleeding risk and renal function. **No differences in mortality, or in delirium and other serious events, have been shown between regional and general anesthesia for hip fracture surgery; regional techniques improve pain scores and reduce opioid use.**\n\nThe REGAIN trial found spinal anesthesia not superior to general anesthesia for survival or recovery of walking at 60 days, with delirium in 20.5% versus 19.7% and no survival difference at 1 year. General anesthesia does not depend on the time since the last apixaban dose, and a preoperative nerve block decreases fracture pain whichever anesthetic is used; the International Fragility Fracture Network expresses no preference between general and neuraxial anesthesia.\n"
       },
       {
         "options": [
@@ -240696,7 +240696,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 380, 384, 388, 797. REGAIN trial, 2021, and one-year follow-up, 2024. American Society of Regional Anesthesia and Pain Medicine antithrombotic guideline, fifth edition, 2025.\n\nKey note: Hazzard reports no demonstrated delirium or mortality advantage for regional over general anesthesia in hip fracture repair. It associates lower postoperative opioid use with regional analgesia (pp. 388, 797)."
+        "text": "\nTrap: each option pairs an anesthetic with a reason; the reason that holds is timing, while the delirium, mortality and opioid claims are not supported as stated.\n\nReference · Hazzard 8e, pp. 380, 388, 797, 799. Neuman MD et al., Spinal anesthesia or general anesthesia for hip surgery in older adults, N Engl J Med 2021 (REGAIN). Vail EA et al., One-year outcomes of the REGAIN trial, Anesthesiology 2024.\n\nKey note: Hazzard 8e (pp. 388, 797) and REGAIN show no delirium or mortality advantage for regional over general anesthesia in hip fracture repair, and link lower postoperative opioid use to regional, not general, anesthesia."
       }
     ]
   },
@@ -241073,7 +241073,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "When dementia develops more than a year after well-established Parkinson motor symptoms, the syndrome is Parkinson disease dementia. **A cholinesterase inhibitor such as rivastigmine or donepezil can improve cognitive symptoms.**\n\n**A. Levodopa.** It treats motor symptoms, not cognitive decline.\n**B. Cholinesterase inhibitors.** These increase cholinergic signaling and can help cognition. Benefits vary and are usually limited, so review function and tolerability after starting.\n**C. Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis in older adults.\n**D. Antipsychotics.** Dopamine blockade can worsen parkinsonism. Pimavanserin acts on serotonin receptors and may help distressing hallucinations or delusions in Parkinson disease. It does not treat cognitive decline.\n\nReference · Hazzard 8e, pp. 870, 928, 944, 946–948, 984.",
+    "explanation": "Dementia that develops after more than a year of well-established Parkinson motor symptoms is Parkinson disease dementia (PDD); dementia that precedes the motor symptoms or begins within a year of them is dementia with Lewy bodies. PDD is often marked by worsening visuospatial deficits, impaired verbal fluency, difficulty planning or shifting set, slowed processing and memory impairment, mostly from a retrieval deficit. **Cholinesterase inhibitors (donepezil, rivastigmine) are the drug class for cognitive symptoms in Parkinson disease, and their benefit is modest.**\n\nSix years of Parkinson disease with stable motor symptoms, then decline in attention, memory, decision-making and visuospatial function with disturbed sleep, is PDD. Drugs that worsen cognition are reduced first (usually in this order: anticholinergics, amantadine, dopamine agonists, COMT inhibitors, MAO-B inhibitors), and levodopa is kept at the lowest dose that controls motor symptoms without worsening mental function.\n\n**A. Levodopa.** It treats motor symptoms, which are stable here, not cognition; with cognitive impairment it is kept at the lowest dose that gives meaningful antiparkinsonian effect without worsening mental function.\n**B. Cholinesterase inhibitors.** Donepezil and rivastigmine are listed for dementia in Parkinson disease, and the rivastigmine patch is labelled for mild-to-moderate dementia associated with it; they improve measures of cognitive function and attention, though not cognition or quality of life in any meaningful way, and their efficacy is limited by CNS bioavailability.\n**C. Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis, especially in older adults; with cognitive decline they are among the drugs withdrawn.\n**D. Antipsychotics.** Typical and most atypical antipsychotics are likely to worsen parkinsonism and are avoided; quetiapine or clozapine can control drug-induced psychosis, and pimavanserin has only mild efficacy for psychosis. None treats cognitive decline.\n\nTrap: the patient has Parkinson disease, so a dopaminergic drug seems the natural choice, but the problem now is cognition, which dopaminergic drugs can worsen.\n\nReference · Hazzard 8e, pp. 870, 944, 947–948, Table 61-7. Harrison 22e, p. 3506. Exelon (rivastigmine transdermal system) prescribing information, 2024.\n\nKey note: Hazzard 8e (p. 948) calls cholinesterase inhibitors useful at all stages of Parkinson disease; Harrison 22e (p. 3506) finds that they improve test measures of cognition and attention but not cognition or quality of life in any meaningful way.",
     "ref": "Hazzard 8e · p. 870",
     "images": [],
     "topic": 40,
@@ -241093,34 +241093,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Levodopa.** It treats motor symptoms, not cognitive decline."
+          "body": ". Levodopa.** It treats motor symptoms, which are stable here, not cognition; with cognitive impairment it is kept at the lowest dose that gives meaningful antiparkinsonian effect without worsening mental function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cholinesterase inhibitors.** These increase cholinergic signaling and can help cognition. Benefits vary and are usually limited, so review function and tolerability after starting."
+          "body": ". Cholinesterase inhibitors.** Donepezil and rivastigmine are listed for dementia in Parkinson disease, and the rivastigmine patch is labelled for mild-to-moderate dementia associated with it; they improve measures of cognitive function and attention, though not cognition or quality of life in any meaningful way, and their efficacy is limited by CNS bioavailability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis in older adults."
+          "body": ". Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis, especially in older adults; with cognitive decline they are among the drugs withdrawn."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Antipsychotics.** Dopamine blockade can worsen parkinsonism. Pimavanserin acts on serotonin receptors and may help distressing hallucinations or delusions in Parkinson disease. It does not treat cognitive decline."
+          "body": ". Antipsychotics.** Typical and most atypical antipsychotics are likely to worsen parkinsonism and are avoided; quetiapine or clozapine can control drug-induced psychosis, and pimavanserin has only mild efficacy for psychosis. None treats cognitive decline."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "When dementia develops more than a year after well-established Parkinson motor symptoms, the syndrome is Parkinson disease dementia. **A cholinesterase inhibitor such as rivastigmine or donepezil can improve cognitive symptoms.**\n"
+        "text": "Dementia that develops after more than a year of well-established Parkinson motor symptoms is Parkinson disease dementia (PDD); dementia that precedes the motor symptoms or begins within a year of them is dementia with Lewy bodies. PDD is often marked by worsening visuospatial deficits, impaired verbal fluency, difficulty planning or shifting set, slowed processing and memory impairment, mostly from a retrieval deficit. **Cholinesterase inhibitors (donepezil, rivastigmine) are the drug class for cognitive symptoms in Parkinson disease, and their benefit is modest.**\n\nSix years of Parkinson disease with stable motor symptoms, then decline in attention, memory, decision-making and visuospatial function with disturbed sleep, is PDD. Drugs that worsen cognition are reduced first (usually in this order: anticholinergics, amantadine, dopamine agonists, COMT inhibitors, MAO-B inhibitors), and levodopa is kept at the lowest dose that controls motor symptoms without worsening mental function.\n"
       },
       {
         "options": [
@@ -241143,7 +241143,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 870, 928, 944, 946–948, 984."
+        "text": "\nTrap: the patient has Parkinson disease, so a dopaminergic drug seems the natural choice, but the problem now is cognition, which dopaminergic drugs can worsen.\n\nReference · Hazzard 8e, pp. 870, 944, 947–948, Table 61-7. Harrison 22e, p. 3506. Exelon (rivastigmine transdermal system) prescribing information, 2024.\n\nKey note: Hazzard 8e (p. 948) calls cholinesterase inhibitors useful at all stages of Parkinson disease; Harrison 22e (p. 3506) finds that they improve test measures of cognition and attention but not cognition or quality of life in any meaningful way."
       }
     ]
   },
@@ -241339,7 +241339,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Cushing syndrome is the clinical picture of excess glucocorticoid exposure.\n\n**In older adults, prescribed corticosteroids are the most common cause.**\n\n**A. Corticosteroid treatment** — Prolonged systemic treatment can cause proximal weakness, bruising and bone loss. Include high-dose inhaled or topical products in the medication history.\n**B. Adrenal adenoma** — A cortisol-secreting adenoma causes endogenous disease independent of adrenocorticotropic hormone (ACTH) and is much less common overall.\n**C. Adrenal carcinoma** — A functioning cortical cancer can cause severe cortisol excess but is rare.\n**D. Pituitary ACTH excess** — This causes Cushing disease, a specific endogenous cause. The broader syndrome also includes common medication-related cases.\n\nReference · Hazzard 8e, pp. 1530–1531.",
+    "explanation": "Cushing syndrome is the constellation of symptoms and signs of glucocorticoid excess and supraphysiologic glucocorticoid exposure. It can be ACTH-dependent (a pituitary corticotrope adenoma, called Cushing disease, or ectopic ACTH), ACTH-independent (adrenocortical adenoma or carcinoma, nodular adrenal hyperplasia) or iatrogenic. **The most common cause of Cushing syndrome is iatrogenic: prescription of supraphysiologic corticosteroid doses is very common, while endogenous Cushing syndrome is rare.**\n\nOlder patients are particularly susceptible because they metabolize glucocorticoids less and often have frailty, sarcopenia and osteopenia; easy bruising, broad purple striae and proximal muscle weakness and wasting are the most suggestive signs. High doses of inhaled or topical corticosteroids can also cause it, so the drug history comes first, and suspected endogenous disease is evaluated with an endocrinologist.\n\n**A. Corticosteroid treatment.** Supraphysiologic doses are prescribed very often and can cause adverse effects within weeks; the geriatrician works with the prescribers to stop corticosteroids as quickly as feasible.\n**B. Cortisol-secreting adrenal adenoma.** An ACTH-independent endogenous cause; endogenous Cushing syndrome as a whole occurs in about 1.8 to 3.2 per million people a year.\n**C. Cortisol-secreting adrenal carcinoma.** Adrenocortical carcinoma is another ACTH-independent endogenous cause, part of the same rare group, far behind prescribed corticosteroids.\n**D. Pituitary ACTH excess.** Cushing disease accounts for about 70% of endogenous Cushing syndrome, but iatrogenic hypercortisolism is the most common cause of cushingoid features overall.\n\nTrap: a pituitary adenoma is the textbook answer for endogenous Cushing syndrome; the question asks for the commonest cause overall, which is the prescription.\n\nReference · Hazzard 8e, pp. 1530–1531. Harrison 22e, pp. 3010, 3054.",
     "ref": "Hazzard 8e · p. 1530-1531",
     "images": [],
     "topic": 8,
@@ -241357,34 +241357,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Corticosteroid treatment** — Prolonged systemic treatment can cause proximal weakness, bruising and bone loss. Include high-dose inhaled or topical products in the medication history."
+          "body": ". Corticosteroid treatment.** Supraphysiologic doses are prescribed very often and can cause adverse effects within weeks; the geriatrician works with the prescribers to stop corticosteroids as quickly as feasible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Adrenal adenoma** — A cortisol-secreting adenoma causes endogenous disease independent of adrenocorticotropic hormone (ACTH) and is much less common overall."
+          "body": ". Cortisol-secreting adrenal adenoma.** An ACTH-independent endogenous cause; endogenous Cushing syndrome as a whole occurs in about 1.8 to 3.2 per million people a year."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Adrenal carcinoma** — A functioning cortical cancer can cause severe cortisol excess but is rare."
+          "body": ". Cortisol-secreting adrenal carcinoma.** Adrenocortical carcinoma is another ACTH-independent endogenous cause, part of the same rare group, far behind prescribed corticosteroids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pituitary ACTH excess** — This causes Cushing disease, a specific endogenous cause. The broader syndrome also includes common medication-related cases."
+          "body": ". Pituitary ACTH excess.** Cushing disease accounts for about 70% of endogenous Cushing syndrome, but iatrogenic hypercortisolism is the most common cause of cushingoid features overall."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Cushing syndrome is the clinical picture of excess glucocorticoid exposure.\n\n**In older adults, prescribed corticosteroids are the most common cause.**\n"
+        "text": "Cushing syndrome is the constellation of symptoms and signs of glucocorticoid excess and supraphysiologic glucocorticoid exposure. It can be ACTH-dependent (a pituitary corticotrope adenoma, called Cushing disease, or ectopic ACTH), ACTH-independent (adrenocortical adenoma or carcinoma, nodular adrenal hyperplasia) or iatrogenic. **The most common cause of Cushing syndrome is iatrogenic: prescription of supraphysiologic corticosteroid doses is very common, while endogenous Cushing syndrome is rare.**\n\nOlder patients are particularly susceptible because they metabolize glucocorticoids less and often have frailty, sarcopenia and osteopenia; easy bruising, broad purple striae and proximal muscle weakness and wasting are the most suggestive signs. High doses of inhaled or topical corticosteroids can also cause it, so the drug history comes first, and suspected endogenous disease is evaluated with an endocrinologist.\n"
       },
       {
         "options": [
@@ -241407,7 +241407,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1530–1531."
+        "text": "\nTrap: a pituitary adenoma is the textbook answer for endogenous Cushing syndrome; the question asks for the commonest cause overall, which is the prescription.\n\nReference · Hazzard 8e, pp. 1530–1531. Harrison 22e, pp. 3010, 3054."
       }
     ]
   },
@@ -241515,7 +241515,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Neurosyphilis can occur at any stage of syphilis, but the progressive dementia syndrome is usually late. Disturbed behavior may accompany neurologic signs that would be unusual for an uncomplicated memory disorder.\n\n**Hallucinations, delusions, ataxia and cognitive decline can occur together in syphilitic dementia.** Mood or personality change and strokes are also possible.\n\n**A. Dementia at any stage.** Nervous system involvement can occur early, whereas the dementia syndrome generally appears five to 25 years after the initial infection.\n**B. Usual recovery with penicillin.** Penicillin treats the infection. Evidence that established cognitive deficits routinely recover is limited.\n**C. Neuropsychiatric symptoms and ataxia.** Psychotic symptoms, impaired coordination and progressive cognitive deficits are compatible manifestations.\n**D. Screen every new dementia despite a clear cause.** Consider neurosyphilis when the cause is unclear or when infection risk, including coexisting human immunodeficiency virus infection, raises suspicion.\n\nReference · Hazzard 8e, pp. 876–877.",
+    "explanation": "Neurosyphilis can occur at any stage of syphilis, but syphilitic dementia (general paresis) is a late manifestation that appears as the disease advances, years to decades after infection. **Syphilitic dementia may present with hallucinations, delusions, mood disturbance, personality change, strokes, ataxia or cognitive decline, with progressive cognitive decline in all areas of functioning.**\n\nThe features of general paresis cover personality, affect, hyperactive reflexes, the eye (Argyll Robertson pupils), sensorium (illusions, delusions, hallucinations), intellect and speech; ataxia comes mainly from tabes dorsalis, the posterior-column form of late syphilis. Neurosyphilis is more likely with HIV and is considered in dementia of unclear cause; when a patient with syphilis has neurologic signs, including cognitive dysfunction, the cerebrospinal fluid is examined before treatment.\n\n**A. Dementia at any stage of the disease.** True of neurosyphilis, since the central nervous system can be involved at any stage, but not of the dementia, which occurs as the disease advances, years to decades after infection.\n**B. Penicillin usually brings recovery.** Neurosyphilis is often classified as a reversible dementia, but there is only limited evidence of cognitive benefit from penicillin (aqueous crystalline penicillin G 18 to 24 million units a day intravenously for 10 to 14 days); Table 57-3 calls the course potentially reversible, not usually reversible.\n**C. Hallucinations, delusions, ataxia and cognitive decline.** All four are listed presentations of syphilitic dementia, together with mood disturbance, personality change and strokes.\n**D. Screen every new dementia, even with a clear cause.** Syphilis is considered in dementia of unclear etiology, with atypical symptoms or with risk factors such as HIV; syphilis serology is an optional focused test, not part of the routine evaluation, so a clear cause does not call for it.\n\nTrap: 'test every new dementia' sounds thorough, but the option adds 'even when a clear cause is present'; syphilis testing is aimed at an unclear cause, atypical features or risk.\n\nReference · Hazzard 8e, pp. 866, 876–877, 906, Table 57-3. Harrison 22e, pp. 195, 1432, Table 31-3. Workowski KA et al., Sexually transmitted infections treatment guidelines, 2021, MMWR Recomm Rep 2021.\n\nKey note: Hazzard 8e (p. 876) dates syphilitic dementia generally 5 to 25 years after infection; Harrison 22e (p. 1432) gives about 20 years for general paresis, and the CDC 2021 guideline 10 to more than 30 years for late neurologic syphilis.",
     "ref": "Hazzard 8e · p. 876",
     "images": [],
     "topic": 6,
@@ -241535,34 +241535,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dementia at any stage.** Nervous system involvement can occur early, whereas the dementia syndrome generally appears five to 25 years after the initial infection."
+          "body": ". Dementia at any stage of the disease.** True of neurosyphilis, since the central nervous system can be involved at any stage, but not of the dementia, which occurs as the disease advances, years to decades after infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Usual recovery with penicillin.** Penicillin treats the infection. Evidence that established cognitive deficits routinely recover is limited."
+          "body": ". Penicillin usually brings recovery.** Neurosyphilis is often classified as a reversible dementia, but there is only limited evidence of cognitive benefit from penicillin (aqueous crystalline penicillin G 18 to 24 million units a day intravenously for 10 to 14 days); Table 57-3 calls the course potentially reversible, not usually reversible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Neuropsychiatric symptoms and ataxia.** Psychotic symptoms, impaired coordination and progressive cognitive deficits are compatible manifestations."
+          "body": ". Hallucinations, delusions, ataxia and cognitive decline.** All four are listed presentations of syphilitic dementia, together with mood disturbance, personality change and strokes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Screen every new dementia despite a clear cause.** Consider neurosyphilis when the cause is unclear or when infection risk, including coexisting human immunodeficiency virus infection, raises suspicion."
+          "body": ". Screen every new dementia, even with a clear cause.** Syphilis is considered in dementia of unclear etiology, with atypical symptoms or with risk factors such as HIV; syphilis serology is an optional focused test, not part of the routine evaluation, so a clear cause does not call for it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Neurosyphilis can occur at any stage of syphilis, but the progressive dementia syndrome is usually late. Disturbed behavior may accompany neurologic signs that would be unusual for an uncomplicated memory disorder.\n\n**Hallucinations, delusions, ataxia and cognitive decline can occur together in syphilitic dementia.** Mood or personality change and strokes are also possible.\n"
+        "text": "Neurosyphilis can occur at any stage of syphilis, but syphilitic dementia (general paresis) is a late manifestation that appears as the disease advances, years to decades after infection. **Syphilitic dementia may present with hallucinations, delusions, mood disturbance, personality change, strokes, ataxia or cognitive decline, with progressive cognitive decline in all areas of functioning.**\n\nThe features of general paresis cover personality, affect, hyperactive reflexes, the eye (Argyll Robertson pupils), sensorium (illusions, delusions, hallucinations), intellect and speech; ataxia comes mainly from tabes dorsalis, the posterior-column form of late syphilis. Neurosyphilis is more likely with HIV and is considered in dementia of unclear cause; when a patient with syphilis has neurologic signs, including cognitive dysfunction, the cerebrospinal fluid is examined before treatment.\n"
       },
       {
         "options": [
@@ -241585,7 +241585,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 876–877."
+        "text": "\nTrap: 'test every new dementia' sounds thorough, but the option adds 'even when a clear cause is present'; syphilis testing is aimed at an unclear cause, atypical features or risk.\n\nReference · Hazzard 8e, pp. 866, 876–877, 906, Table 57-3. Harrison 22e, pp. 195, 1432, Table 31-3. Workowski KA et al., Sexually transmitted infections treatment guidelines, 2021, MMWR Recomm Rep 2021.\n\nKey note: Hazzard 8e (p. 876) dates syphilitic dementia generally 5 to 25 years after infection; Harrison 22e (p. 1432) gives about 20 years for general paresis, and the CDC 2021 guideline 10 to more than 30 years for late neurologic syphilis."
       }
     ],
     "sourceOptionOrder": true
@@ -243215,7 +243215,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Testosterone replacement can stimulate androgen-responsive tumors. Weakness and one low testosterone value also require diagnostic confirmation.\n\n**Metastatic prostate cancer precludes starting testosterone.**\n\n**A. Anemia** — Low hemoglobin may accompany androgen deficiency and warrants investigation. It is elevated hematocrit that raises a treatment safety concern.\n**B. Metastatic prostate cancer** — Active metastatic disease is a contraindication because androgen exposure can stimulate tumor growth.\n**C. Depression** — Depressed mood is nonspecific and needs assessment for other causes.\n**D. Osteoporosis** — Low bone density can accompany hypogonadism. Assess fracture risk and osteoporosis therapy independently.\n\nReference · Hazzard 8e, pp. 1533–1534, Tables 97-4 and 97-6.",
+    "explanation": "Hypogonadism in an older man is diagnosed from symptoms and signs of testosterone deficiency with a consistently low morning testosterone on at least two occasions, preferably fasting, an accurate free testosterone, and LH and FSH to separate testicular from hypothalamic or pituitary causes; functional causes (obesity, opioids, glucocorticoids, illness) are treated first. **Active prostate cancer and breast cancer are contraindications to testosterone treatment, because these tumors might be stimulated by testosterone and its metabolite estradiol.**\n\nMetastatic prostate cancer is active prostate cancer. Testosterone is used with caution with an abnormal rectal examination or a PSA above 4.0 ng/mL, hematocrit above 50, untreated obstructive sleep apnea, severe lower urinary tract symptoms, uncontrolled heart failure, recent myocardial infarction or stroke, and thrombophilia. Its short-term benefits include sexual function, mood, muscle mass and strength, bone mineral density and hemoglobin.\n\n**A. Anemia.** Not a contraindication: testosterone raises hemoglobin and corrects the mild anemia of testosterone deficiency; the hematologic risk is erythrocytosis, so a high hematocrit, not a low one, calls for caution.\n**B. Metastatic prostate cancer.** Active prostate cancer is a contraindication because the tumor might be stimulated by testosterone.\n**C. Depression.** Not a contraindication: improved mood and less depressed mood are among the short-term benefits, although depressed mood also has other causes to assess.\n**D. Osteoporosis.** Not a contraindication: testosterone increases bone mineral density, and bisphosphonates are an alternative or adjunct for osteoporosis in a hypogonadal man.\n\nTrap: anemia, depression and osteoporosis sound like reasons for caution, but each is something testosterone may improve; the contraindication is a hormone-sensitive cancer.\n\nReference · Hazzard 8e, pp. 1533–1534, Tables 97-5 and 97-6. Harrison 22e, pp. 3119, 3121.\n\nKey note: Hazzard 8e (p. 1534) advises caution with a PSA above 4.0 ng/mL, hematocrit above 50 and myocardial infarction or stroke within 6 months; Harrison 22e (p. 3121) advises no testosterone without urologic evaluation at a PSA above 3 ng/mL, and none with a baseline hematocrit of 50% or more or within 4 months of myocardial infarction, stroke or acute coronary syndrome.",
     "ref": "Hazzard 8e · p. 1533-1534",
     "images": [],
     "topic": 43,
@@ -243233,34 +243233,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Anemia** — Low hemoglobin may accompany androgen deficiency and warrants investigation. It is elevated hematocrit that raises a treatment safety concern."
+          "body": ". Anemia.** Not a contraindication: testosterone raises hemoglobin and corrects the mild anemia of testosterone deficiency; the hematologic risk is erythrocytosis, so a high hematocrit, not a low one, calls for caution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Metastatic prostate cancer** — Active metastatic disease is a contraindication because androgen exposure can stimulate tumor growth."
+          "body": ". Metastatic prostate cancer.** Active prostate cancer is a contraindication because the tumor might be stimulated by testosterone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Depression** — Depressed mood is nonspecific and needs assessment for other causes."
+          "body": ". Depression.** Not a contraindication: improved mood and less depressed mood are among the short-term benefits, although depressed mood also has other causes to assess."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Osteoporosis** — Low bone density can accompany hypogonadism. Assess fracture risk and osteoporosis therapy independently."
+          "body": ". Osteoporosis.** Not a contraindication: testosterone increases bone mineral density, and bisphosphonates are an alternative or adjunct for osteoporosis in a hypogonadal man."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Testosterone replacement can stimulate androgen-responsive tumors. Weakness and one low testosterone value also require diagnostic confirmation.\n\n**Metastatic prostate cancer precludes starting testosterone.**\n"
+        "text": "Hypogonadism in an older man is diagnosed from symptoms and signs of testosterone deficiency with a consistently low morning testosterone on at least two occasions, preferably fasting, an accurate free testosterone, and LH and FSH to separate testicular from hypothalamic or pituitary causes; functional causes (obesity, opioids, glucocorticoids, illness) are treated first. **Active prostate cancer and breast cancer are contraindications to testosterone treatment, because these tumors might be stimulated by testosterone and its metabolite estradiol.**\n\nMetastatic prostate cancer is active prostate cancer. Testosterone is used with caution with an abnormal rectal examination or a PSA above 4.0 ng/mL, hematocrit above 50, untreated obstructive sleep apnea, severe lower urinary tract symptoms, uncontrolled heart failure, recent myocardial infarction or stroke, and thrombophilia. Its short-term benefits include sexual function, mood, muscle mass and strength, bone mineral density and hemoglobin.\n"
       },
       {
         "options": [
@@ -243283,7 +243283,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1533–1534, Tables 97-4 and 97-6."
+        "text": "\nTrap: anemia, depression and osteoporosis sound like reasons for caution, but each is something testosterone may improve; the contraindication is a hormone-sensitive cancer.\n\nReference · Hazzard 8e, pp. 1533–1534, Tables 97-5 and 97-6. Harrison 22e, pp. 3119, 3121.\n\nKey note: Hazzard 8e (p. 1534) advises caution with a PSA above 4.0 ng/mL, hematocrit above 50 and myocardial infarction or stroke within 6 months; Harrison 22e (p. 3121) advises no testosterone without urologic evaluation at a PSA above 3 ng/mL, and none with a baseline hematocrit of 50% or more or within 4 months of myocardial infarction, stroke or acute coronary syndrome."
       }
     ]
   },
@@ -273933,40 +273933,40 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "In primary hyperparathyroidism, excess urinary calcium can increase the risk of kidney stones. Kidney involvement can therefore support definitive surgery even before a symptomatic stone occurs.\n\n**More than 400 mg of calcium in a 24-hour urine collection meets the renal surgical criterion used here.**\n\n**A. Bone density T-score below minus one.** This includes mild osteopenia. The skeletal indication requires more severe bone loss or a vertebral compression fracture.\n**B. A high coronary calcium score.** This measures coronary atherosclerotic calcification. It does not measure calcium loss in urine or parathyroid-related bone injury.\n**C. Urinary calcium above 400 mg per day.** This meets the older threshold and also exceeds the newer thresholds of more than 250 mg per day in women and 300 mg per day in men.\n**D. Chvostek and Trousseau signs.** Facial twitching and carpal spasm reflect neuromuscular irritability from low calcium. Primary hyperparathyroidism more commonly causes high calcium.\n\nReference · Hazzard 8e, p. 1539, Table 97-10. Fifth International Workshop on Primary Hyperparathyroidism, 2022.",
+    "explanation": "In primary hyperparathyroidism the indications for surgery cover the severity of hypercalcemia, significant osteoporosis and renal complications: serum total calcium more than 1 mg/dL above the upper limit of normal (or symptoms or patient preference); a DXA T-score below −2.5 at the lumbar spine, hip or radius, or a vertebral compression fracture; and creatinine clearance below 60 mL/min, nephrolithiasis or nephrocalcinosis on imaging, or a high 24-hour urine calcium. **A 24-hour urine calcium above 400 mg, a marker of nephrolithiasis risk, is a renal indication for parathyroidectomy.**\n\nHeavy urinary calcium loss signals stone risk before a stone forms. Current criteria set the urinary threshold lower, above 300 mg a day in men or 250 mg a day in women with increased stone risk on biochemical analysis, and add age below 50; 400 mg exceeds both versions. Referral to an experienced parathyroid surgeon is the most important factor in successful treatment without complications.\n\n**A. T-score below −1.** That range includes osteopenia; the skeletal indication is a T-score below −2.5 at any site, or a vertebral compression fracture.\n**B. High coronary calcium score.** It measures coronary artery calcification and is not among the indications, which are hypercalcemic, skeletal and renal.\n**C. 24-hour urine calcium above 400 mg.** A listed renal indication for nephrolithiasis risk, alongside creatinine clearance below 60 mL/min and stones or nephrocalcinosis on imaging.\n**D. Chvostek and Trousseau signs.** They confirm latent tetany from hypocalcemia, the opposite of the hypercalcemia of primary hyperparathyroidism.\n\nTrap: 'a T-score below −1' contains a T-score, but the skeletal threshold is −2.5.\n\nReference · Hazzard 8e, pp. 1538–1539, Table 97-10. Harrison 22e, pp. 3278, 3286, Table 422-2.\n\nKey note: Hazzard 8e Table 97-10 (p. 1539) uses a 24-hour urine calcium above 400 mg; Harrison 22e Table 422-2 (p. 3278) uses above 300 mg a day in men or 250 mg a day in women with increased stone risk on biochemical stone-risk analysis. 400 mg exceeds both.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bone density T-score below minus one.** This includes mild osteopenia. The skeletal indication requires more severe bone loss or a vertebral compression fracture."
+          "body": ". T-score below −1.** That range includes osteopenia; the skeletal indication is a T-score below −2.5 at any site, or a vertebral compression fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A high coronary calcium score.** This measures coronary atherosclerotic calcification. It does not measure calcium loss in urine or parathyroid-related bone injury."
+          "body": ". High coronary calcium score.** It measures coronary artery calcification and is not among the indications, which are hypercalcemic, skeletal and renal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Urinary calcium above 400 mg per day.** This meets the older threshold and also exceeds the newer thresholds of more than 250 mg per day in women and 300 mg per day in men."
+          "body": ". 24-hour urine calcium above 400 mg.** A listed renal indication for nephrolithiasis risk, alongside creatinine clearance below 60 mL/min and stones or nephrocalcinosis on imaging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chvostek and Trousseau signs.** Facial twitching and carpal spasm reflect neuromuscular irritability from low calcium. Primary hyperparathyroidism more commonly causes high calcium."
+          "body": ". Chvostek and Trousseau signs.** They confirm latent tetany from hypocalcemia, the opposite of the hypercalcemia of primary hyperparathyroidism."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In primary hyperparathyroidism, excess urinary calcium can increase the risk of kidney stones. Kidney involvement can therefore support definitive surgery even before a symptomatic stone occurs.\n\n**More than 400 mg of calcium in a 24-hour urine collection meets the renal surgical criterion used here.**\n"
+        "text": "In primary hyperparathyroidism the indications for surgery cover the severity of hypercalcemia, significant osteoporosis and renal complications: serum total calcium more than 1 mg/dL above the upper limit of normal (or symptoms or patient preference); a DXA T-score below −2.5 at the lumbar spine, hip or radius, or a vertebral compression fracture; and creatinine clearance below 60 mL/min, nephrolithiasis or nephrocalcinosis on imaging, or a high 24-hour urine calcium. **A 24-hour urine calcium above 400 mg, a marker of nephrolithiasis risk, is a renal indication for parathyroidectomy.**\n\nHeavy urinary calcium loss signals stone risk before a stone forms. Current criteria set the urinary threshold lower, above 300 mg a day in men or 250 mg a day in women with increased stone risk on biochemical analysis, and add age below 50; 400 mg exceeds both versions. Referral to an experienced parathyroid surgeon is the most important factor in successful treatment without complications.\n"
       },
       {
         "options": [
@@ -273989,7 +273989,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1539, Table 97-10. Fifth International Workshop on Primary Hyperparathyroidism, 2022."
+        "text": "\nTrap: 'a T-score below −1' contains a T-score, but the skeletal threshold is −2.5.\n\nReference · Hazzard 8e, pp. 1538–1539, Table 97-10. Harrison 22e, pp. 3278, 3286, Table 422-2.\n\nKey note: Hazzard 8e Table 97-10 (p. 1539) uses a 24-hour urine calcium above 400 mg; Harrison 22e Table 422-2 (p. 3278) uses above 300 mg a day in men or 250 mg a day in women with increased stone risk on biochemical stone-risk analysis. 400 mg exceeds both."
       }
     ]
   },
