@@ -54,7 +54,7 @@ Drugs that can contribute to OH (orthostatic hypotension) include antipsychotics
 
 Orthostatic hypotension (OH) is defined as a decline of at least **20 mm Hg** in systolic blood pressure, at least **10 mm Hg** in diastolic blood pressure, or both when moving from supine or sitting to standing, usually measured immediately and after a short delay such as at **1 and 3 minutes** (<a href="?chapter=45#p667">p667</a>).
 
-Carotid sinus hypersensitivity (CSH) is defined during carotid sinus massage as asystole lasting **3 seconds or longer** (cardioinhibitory), a fall in systolic blood pressure exceeding **50 mm Hg** (vasodepressor), or both (mixed) (<a href="?chapter=45#p669">p669</a>).
+Carotid sinus hypersensitivity (CSH) is defined during carotid sinus massage as asystole lasting **3 seconds or longer** (cardioinhibitory), a fall in systolic blood pressure of **50 mm Hg** or more (vasodepressor; p669 prints "exceeding 50 mm Hg", p1195 "greater than or equal to 50 mm Hg"), or both (mixed) (<a href="?chapter=45#p669">p669</a>).
 
 Carotid sinus massage is performed sequentially on each side of the neck with blood pressure and heart rate monitoring for **5 to 10 seconds**, and the maximal fall in heart rate usually occurs within **5 seconds** of onset. Do not perform carotid sinus massage in patients with any history or evidence of carotid occlusion or heart block, carotid bruits, or a recent cerebrovascular event or myocardial infarction (<a href="?chapter=45#p669">p669</a>).
 
@@ -148,7 +148,7 @@ High-risk features warranting hospitalization include persistently abnormal vita
 
 - Postprandial hypotension mechanism: blood **pools in the splanchnic circulation**, venous return falls, and older adults may fail to raise sympathetic activity, heart rate and vascular resistance enough (<a href="?chapter=45#p668">p668</a>). *Asked June 2026, May 2024.*
 
-- Carotid sinus hypersensitivity on massage: asystole of **3 seconds or longer** (cardioinhibitory), a systolic fall of more than **50 mm Hg** (vasodepressor), or both (mixed) (<a href="?chapter=45#p669">p669</a>).
+- Carotid sinus hypersensitivity on massage: asystole of **3 seconds or longer** (cardioinhibitory), a systolic fall of **50 mm Hg** or more (vasodepressor; p669 prints "exceeding 50", p1195 "greater than or equal to 50"), or both (mixed) (<a href="?chapter=45#p669">p669</a>).
 
 - Carotid sinus massage is done on each side in turn for **5 to 10 seconds** with monitoring; not with carotid bruits or occlusion, heart block, or a recent cerebrovascular event or myocardial infarction (<a href="?chapter=45#p669">p669</a>).
 
