@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v502",
+      "date": "2026-12-07",
+      "changes": [
+        "Corrected explanations and summaries: delirium prevention and EEG, Alzheimer genetics and biomarkers, cholinesterase titration, Sjögren dry eye, diabetes (SGLT2, HHS), RASS, grief, pressure-injury antibiotics; table numbers in source lines no longer split on phones"
+      ]
+    },
+    {
       "version": "v501",
       "date": "2026-12-07",
       "changes": [
