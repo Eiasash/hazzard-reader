@@ -266,6 +266,8 @@ The synopsis of recommendations for stroke prevention in AF is described in **Ta
 
 > *Note (Table 77-8, printed p. 1203): bullet 3 prints "CHA2D2-VASc" [sic - CHA2DS2-VASc].*
 
+> *[sic — Table 77-8 gives a target INR of 2–3 for all valvular AF, mechanical valves included; the book's own Table 75-15, p. 1161, gives 2.5–3.5 for a mechanical mitral valve and for a mechanical aortic valve with atrial fibrillation.]*
+
 ### Cryptogenic Stroke, Embolic Stroke of Undetermined Source, and Atrial Fibrillation
 
 The cause of embolic stroke may not be apparent in approximately 30% of patients many of whom are older with multiple comorbidities. Two randomized trials, NAVIGATE ESUS (Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients with Recent Embolic Stroke of Undetermined Source) and RE-SPECT EUS [sic - RE-SPECT ESUS] (Dabigatran Etexilate for Secondary Stroke Prevention in Patients With Embolic Stroke of Undetermined Source), studied empiric anticoagulation with rivaroxaban and dabigatran, respectively, on the impact of recurrent stroke in ESUS patients comparing to aspirin. These studies found that empiric anticoagulation was not associated with lower rates of stroke recurrence than aspirin. Bleeding complications were higher with anticoagulation. Empirical anticoagulation in patients with cryptogenic stroke (CS) or embolic stroke of undetermined source (ESUS) is currently not recommended. In patients with CS and ESUS, long-term surveillance for subclinical AF can be accomplished by implantation of a cardiac monitor (loop recorder). Anticoagulation can be considered after AF is detected by the loop recorder.
