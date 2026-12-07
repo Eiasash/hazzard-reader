@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v483",
+      "date": "2026-12-07",
+      "changes": [
+        "Revised 18 official explanations covering care eligibility, official procedures and clinical practice."
+      ]
+    },
+    {
       "version": "v482",
       "date": "2026-12-07",
       "changes": [
