@@ -290,6 +290,8 @@ horizontal-rotatory and is typically accompanied by vertigo and nausea, whereas 
 
 Cranial nerves IX and X: glossopharyngeal and vagus The ninth and tenth cranial nerves control pharyngeal and laryngeal function, taste, and the gag reflex. Glossopharyngeal lesions cause asymmetric elevation of the palate and deviation of the uvula. Hoarseness, aphonia, and dysphagia occur with vagus nerve lesions. In normal aging, the gag reflex can be reduced and, when accompanied by a decrease in the cough reflex, can result in difficulty handling bronchial secretions. Glossopharyngeal neuralgia is a rare paroxysmal pain syndrome involving the posterior pharynx or tonsils usually triggered by excessively hot or cold foods or liquids.
 
+> *[sic — Harrison 22e (p. 3555) limits the motor function of the glossopharyngeal nerve to the stylopharyngeus muscle; a soft palate that droops on one side and does not rise on phonation is a vagus nerve sign (p. 3556).]*
+
 ![Table 9-10](hazzard8e_ch9_table-9-10_p145.webp)
 
 *Table 9-10. Causes of vertigo and associated findings. Printed p. 145.*

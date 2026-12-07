@@ -162,7 +162,7 @@ Gross anatomy: renal mass declines after the **fourth decade**, mainly cortex wi
 
 - GFR and renal plasma flow fall about **10% per decade after the fourth decade** in most people; about **30%** show no measurable decline and **5–10%** have accelerated loss without identifiable comorbidity (<a href="?chapter=82#p1268">p1268</a>).
 
-- Serum creatinine should remain relatively constant with normal aging, because muscle mass and creatinine production fall with GFR; a rise must be taken seriously (<a href="?chapter=82#p1268">p1268</a>). *Asked June 2025.*
+- Serum creatinine should remain relatively constant with normal aging, because muscle mass and creatinine production fall with GFR; a rise should be taken seriously and not dismissed as normal aging (<a href="?chapter=82#p1268">p1268</a>). *Asked June 2025.*
 
 - Creatinine and clearance relate as a **curve, not a straight line**: clearance falls most steeply at the low end of the creatinine range, so a small early rise hides the largest loss of filtration (<a href="?chapter=82#p1268">p1268</a>). *Asked 2020.*
 
