@@ -260,6 +260,8 @@ For those who have indication for anticoagulation but has contraindication for c
 
 The synopsis of recommendations for stroke prevention in AF is described in **Table 77-8** and summary of DOACs can be found in **Table 77-9** .
 
+> *[sic — Table 77-8 lists apixaban dose reduction under serum creatinine ≥ 1.5 mg/dL alone; the book's own Table 77-9, p. 1205, reduces apixaban to 2.5 mg twice daily only with at least two of age ≥ 80, low body weight and serum creatinine ≥ 1.5 mg/dL. Table 77-9 prints the weight criterion as '< 60 kg'; Harrison 22e Table 258-2 (p. 1951) and the 2024 ESC AF guideline (Table 11) give ≤ 60 kg.]*
+
 ![Table 77-8](hazzard8e_ch77_table77-8_p1203.webp)
 
 > *Note (Table 77-8, printed p. 1203): bullet 3 prints "CHA2D2-VASc" [sic - CHA2DS2-VASc].*
