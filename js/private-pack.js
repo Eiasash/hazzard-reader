@@ -244,7 +244,7 @@ function el(tag, props = {}, ...children) {
 const number = n => Number(n).toLocaleString('en-GB');
 const day = time => { const d = new Date(time); return [d.getDate(), d.getMonth() + 1].map(n => String(n).padStart(2, '0')).join('.') + '.' + d.getFullYear(); };
 const LETTERS = 'ABCDEFGHIJ';
-let main, imageURLs = [], view = 'home', current = null, lastResult = null;
+let main, imageURLs = [], view = 'home', current = null, lastResult = null, optionNotes = 0;
 function releaseImages() { for (const url of imageURLs) URL.revokeObjectURL(url); imageURLs = []; }
 function show(nodes, title = 'Private question packs') {
   releaseImages();
@@ -404,11 +404,15 @@ async function renderQuestion() {
     next.hidden = false; next.focus({preventScroll: true});
     await tx(['sessions', 'answers'], 'readwrite', t => { t.objectStore('sessions').put(session); t.objectStore('answers').put(answer); });
   };
+  // The button's visible answer text is its accessible name; the letter and, after answering, the result
+  // are read as its description from a hidden note (an aria-label would replace the answer text).
+  const describe = (i, note) => 'Option ' + LETTERS[i] + (note ? ', ' + note : '');
   q.options.forEach((html, index) => {
-    const button = el('button', {type: 'button', class: 'pp-option', onclick: event => { if (!event.target.closest('img')) choose(index); }},
+    const id = 'pp-option-note-' + (++optionNotes);
+    const button = el('button', {type: 'button', class: 'pp-option', 'aria-describedby': id, onclick: event => { if (!event.target.closest('img')) choose(index); }},
       el('span', {class: 'pp-letter', 'aria-hidden': 'true', text: LETTERS[index]}),
-      richBlock('pp-option-text', html), el('span', {class: 'pp-mark', 'aria-hidden': 'true'}));
-    button.setAttribute('aria-label', 'Option ' + LETTERS[index]);
+      richBlock('pp-option-text', html), el('span', {class: 'pp-mark', 'aria-hidden': 'true'}),
+      el('span', {id, class: 'pp-option-note', hidden: true, text: describe(index)}));
     list.append(el('li', {}, button));
   });
   function reveal(index) {
@@ -417,7 +421,7 @@ async function renderQuestion() {
       const right = i === q.answer, chosen = i === index;
       button.classList.toggle('correct', right); button.classList.toggle('wrong', chosen && !right); button.classList.toggle('chosen', chosen);
       button.querySelector('.pp-mark').textContent = right ? '✓' : chosen ? '✗' : '';
-      button.setAttribute('aria-label', 'Option ' + LETTERS[i] + (right ? ', the answer' : chosen ? ', your choice, wrong' : ''));
+      button.querySelector('.pp-option-note').textContent = describe(i, right ? (chosen ? 'your choice, the answer' : 'the answer') : chosen ? 'your choice, wrong' : '');
     });
     const ok = index === q.answer;
     after.replaceChildren(

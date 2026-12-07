@@ -51,7 +51,8 @@
       "file": "hazzard8e_ch99_diabetes.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/99.json",
-      "textLayout": "data/chapter-layout/99.json"
+      "textLayout": "data/chapter-layout/99.json",
+      "hamsNotes": true
     },
     {
       "number": "42",
@@ -68,7 +69,8 @@
       "file": "hazzard8e_ch43_falls.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Risk factors, assessment and prevention strategies",
-      "markUnits": "data/mark-units/43.json"
+      "markUnits": "data/mark-units/43.json",
+      "hamsNotes": true
     },
     {
       "number": "44",
@@ -307,7 +309,8 @@
       "file": "hazzard8e_ch98_thyroid_diseases.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Hypothyroidism, hyperthyroidism and subclinical disease in older adults",
-      "markUnits": "data/mark-units/98.json"
+      "markUnits": "data/mark-units/98.json",
+      "hamsNotes": true
     },
     {
       "number": "101",
@@ -489,7 +492,8 @@
       "file": "hazzard8e_ch76_heart_failure.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. HFrEF/HFpEF diagnosis and management in older adults",
-      "markUnits": "data/mark-units/76.json"
+      "markUnits": "data/mark-units/76.json",
+      "hamsNotes": true
     },
     {
       "number": "77",
