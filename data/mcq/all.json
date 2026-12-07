@@ -18181,7 +18181,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Opioid-related constipation should first be treated with nonpharmacologic measures and conventional laxatives, while impaired kidney function contraindicates regular magnesium salts. **Start oral senna and reassess the bowel response.**\n\n**A. Oral senna.** Senna is a safe, inexpensive stimulant that promotes propulsion; titrate to comfortable evacuation.\n**B. Methylnaltrexone first.** Peripherally acting μ-opioid receptor antagonists are reserved for constipation refractory to conventional laxatives.\n**C. Docusate monotherapy.** Docusate has no effect on colonic motility and little or no laxative action.\n**D. Regular magnesium hydroxide.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease because of hypermagnesemia risk.\n\nReference · Hazzard 8e, pp. 1372, 1376–1378.",
+    "explanation": "Opioid-induced constipation develops in 41% to 94% of opioid users: activation of enteric μ-opioid receptors decreases bowel tone and contractility and increases colonic fluid absorption and anal sphincter tone. Nonpharmacologic measures and conventional laxatives come first; bulk, osmotic and stimulant laxatives such as senna are all considered first-line, and peripherally acting μ-opioid receptor antagonists (naldemedine, naloxegol, methylnaltrexone) are kept for constipation that is refractory to laxatives. Kidney function narrows the laxative choice: long-term magnesium hydroxide is contraindicated in chronic kidney disease, and regular phosphate enemas should be avoided in renal impairment. **Treat opioid-induced constipation first with a conventional laxative such as senna and reassess; a peripheral μ-opioid antagonist is added when constipation persists despite laxatives.**\n\nThe clues: \"taking opioid analgesics\" defines opioid-induced constipation; \"has not yet tried a laxative regimen\" means it is not refractory, so an opioid antagonist is premature; and an eGFR of 25 rules out regular magnesium salts. Senna, a stimulant laxative given at bedtime, is the step that fits all three.\n\n**A. Oral senna, then reassess.** Correct: a stimulant laxative is a first-line choice for opioid-induced constipation, and it carries none of the magnesium or phosphate load that reduced kidney function makes dangerous. If symptoms persist, an osmotic agent such as lactulose, sorbitol or polyethylene glycol is added before an opioid antagonist.\n**B. Methylnaltrexone first.** A peripherally acting μ-opioid antagonist reverses the gut effects of opioids without reversing central analgesia, but it is the treatment for refractory opioid-induced constipation; it would be right if constipation persisted despite an adequate laxative regimen. Current guidance then recommends naldemedine or naloxegol and only suggests methylnaltrexone, whose trial evidence was rated low quality.\n**C. Docusate alone.** Docusate has no effect on colonic motility and little or no laxative action, even at 300 mg/day, and it was inferior to psyllium for softening stool and increasing bowel movement frequency. Its prescription should be discouraged in favor of more effective agents.\n**D. Regular magnesium hydroxide.** Long-term use is contraindicated in chronic kidney disease, and hypermagnesemia can occur even with a normal serum creatinine; at an eGFR of 25, chronic use risks severe hypermagnesemia. There is no clear role for magnesium salts in chronic constipation in older people even with normal kidney function.\n\nTrap: \"severe\" constipation on opioids tempts the opioid-specific drug, but antagonists come after a laxative trial fails; with reduced kidney function, magnesium is the laxative to avoid.\n\nReference · Hazzard 8e, pp. 1376–1378, Table 87-11. Harrison 22e, pp. 81, 98, 2575. AGA opioid-induced constipation guideline, 2019.",
     "ref": "Hazzard 8e (marked) · pp. 1372, 1377–1378",
     "images": [],
     "topic": 12,
@@ -18203,34 +18203,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral senna.** Senna is a safe, inexpensive stimulant that promotes propulsion; titrate to comfortable evacuation."
+          "body": ". Oral senna, then reassess.** Correct: a stimulant laxative is a first-line choice for opioid-induced constipation, and it carries none of the magnesium or phosphate load that reduced kidney function makes dangerous. If symptoms persist, an osmotic agent such as lactulose, sorbitol or polyethylene glycol is added before an opioid antagonist."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Methylnaltrexone first.** Peripherally acting μ-opioid receptor antagonists are reserved for constipation refractory to conventional laxatives."
+          "body": ". Methylnaltrexone first.** A peripherally acting μ-opioid antagonist reverses the gut effects of opioids without reversing central analgesia, but it is the treatment for refractory opioid-induced constipation; it would be right if constipation persisted despite an adequate laxative regimen. Current guidance then recommends naldemedine or naloxegol and only suggests methylnaltrexone, whose trial evidence was rated low quality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Docusate monotherapy.** Docusate has no effect on colonic motility and little or no laxative action."
+          "body": ". Docusate alone.** Docusate has no effect on colonic motility and little or no laxative action, even at 300 mg/day, and it was inferior to psyllium for softening stool and increasing bowel movement frequency. Its prescription should be discouraged in favor of more effective agents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Regular magnesium hydroxide.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease because of hypermagnesemia risk."
+          "body": ". Regular magnesium hydroxide.** Long-term use is contraindicated in chronic kidney disease, and hypermagnesemia can occur even with a normal serum creatinine; at an eGFR of 25, chronic use risks severe hypermagnesemia. There is no clear role for magnesium salts in chronic constipation in older people even with normal kidney function."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Opioid-related constipation should first be treated with nonpharmacologic measures and conventional laxatives, while impaired kidney function contraindicates regular magnesium salts. **Start oral senna and reassess the bowel response.**\n"
+        "text": "Opioid-induced constipation develops in 41% to 94% of opioid users: activation of enteric μ-opioid receptors decreases bowel tone and contractility and increases colonic fluid absorption and anal sphincter tone. Nonpharmacologic measures and conventional laxatives come first; bulk, osmotic and stimulant laxatives such as senna are all considered first-line, and peripherally acting μ-opioid receptor antagonists (naldemedine, naloxegol, methylnaltrexone) are kept for constipation that is refractory to laxatives. Kidney function narrows the laxative choice: long-term magnesium hydroxide is contraindicated in chronic kidney disease, and regular phosphate enemas should be avoided in renal impairment. **Treat opioid-induced constipation first with a conventional laxative such as senna and reassess; a peripheral μ-opioid antagonist is added when constipation persists despite laxatives.**\n\nThe clues: \"taking opioid analgesics\" defines opioid-induced constipation; \"has not yet tried a laxative regimen\" means it is not refractory, so an opioid antagonist is premature; and an eGFR of 25 rules out regular magnesium salts. Senna, a stimulant laxative given at bedtime, is the step that fits all three.\n"
       },
       {
         "options": [
@@ -18253,7 +18253,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1372, 1376–1378."
+        "text": "\nTrap: \"severe\" constipation on opioids tempts the opioid-specific drug, but antagonists come after a laxative trial fails; with reduced kidney function, magnesium is the laxative to avoid.\n\nReference · Hazzard 8e, pp. 1376–1378, Table 87-11. Harrison 22e, pp. 81, 98, 2575. AGA opioid-induced constipation guideline, 2019."
       }
     ],
     "content_changed": true
@@ -261341,7 +261341,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "The neoplasia rate in patients with uncomplicated chronic constipation mirrors asymptomatic primary screening, and constipation as the main indication carries a lower colorectal cancer prevalence. **Chronic constipation alone is not an appropriate indication for colonoscopy**; systemic illness, bleeding, or laboratory abnormalities warrant investigation.\n\n**A. Higher cancer yield.** A meta-analysis found constipation as the primary indication was associated with significantly lower colorectal cancer prevalence.\n**B. Barium enema preferred.** Barium enema is no longer first-line; colonoscopy causes less discomfort and is more sensitive.\n**C. Poor safety in octogenarians.** A review of 400 colonoscopies in octogenarians and older showed a good safety profile, with low cancer yield for non-bleeding symptoms (2% vs 12% for bleeding).\n**D. Not an indication alone.** Uncomplicated chronic constipation without alarm features does not justify colonoscopy.\n\nReference · Hazzard 8e, p. 1368.",
+    "explanation": "Colonoscopy in constipation is guided by alarm features, not by the constipation itself. The neoplasia found in uncomplicated chronic constipation is similar to that in asymptomatic people undergoing primary colorectal cancer screening, and in a meta-analysis of eight cross-sectional surveys, constipation as the primary indication for colonoscopy carried a lower prevalence of colorectal cancer (odds ratio 0.56). Further investigation is warranted with systemic illness or laboratory abnormalities, and weight loss, rectal bleeding or anemia with constipation calls for colonoscopy to exclude cancer or a stricture. **Chronic constipation alone is not an appropriate indication for colonoscopy; alarm features such as bleeding, weight loss, anemia, systemic illness or abnormal laboratory tests are.**\n\nThe stem gives long-standing constipation and no other symptoms: no bleeding, weight loss, anemia or systemic illness. The constipation therefore adds nothing to her colorectal cancer risk and does not justify colonoscopy by itself. Her age is not the deciding factor either way.\n\n**A. Constipation yields more cancer than screening.** Reversed: the yield is similar to that of asymptomatic screening, and when constipation was the main indication, colorectal cancer was significantly less prevalent (odds ratio 0.56; 95% CI 0.36–0.89). The link between constipation and cancer seen in case-control studies may reflect recall bias.\n**B. Barium enema first because better tolerated.** Barium enema is no longer the first-line test, and the stated reason is reversed: colonoscopy causes significantly less discomfort and is diagnostically more sensitive. When alarm features are present, colonoscopy alone is the most cost-effective test, because it allows biopsy, polypectomy or dilation.\n**C. Avoid colonoscopy because it is unsafe in octogenarians.** Reversed: a review of 400 colonoscopies in octogenarians and older showed a good safety profile. What falls without bleeding is the cancer yield, 2% for symptoms such as constipation or abdominal pain against 12% for bleeding; poor bowel preparation, more common in older people, is the practical problem.\n**D. Constipation alone is not an indication.** Uncomplicated chronic constipation carries no more neoplasia than screening, so colonoscopy is chosen for alarm features (bleeding, weight loss, anemia, systemic illness, abnormal laboratory tests), not for the constipation.\n\nTrap: long-standing constipation in an 81-year-old sounds like a cancer warning, but as the main indication it lowers rather than raises the colonoscopic cancer yield; alarm features, not the constipation, change the plan.\n\nReference · Hazzard 8e, p. 1368. Harrison 22e, p. 312. Power AM et al., Am J Gastroenterol 2013;108:894–903.",
     "ref": "Hazzard 8e Ch 87 - p1368",
     "images": [],
     "topic": 12,
@@ -261356,34 +261356,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher cancer yield.** A meta-analysis found constipation as the primary indication was associated with significantly lower colorectal cancer prevalence."
+          "body": ". Constipation yields more cancer than screening.** Reversed: the yield is similar to that of asymptomatic screening, and when constipation was the main indication, colorectal cancer was significantly less prevalent (odds ratio 0.56; 95% CI 0.36–0.89). The link between constipation and cancer seen in case-control studies may reflect recall bias."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Barium enema preferred.** Barium enema is no longer first-line; colonoscopy causes less discomfort and is more sensitive."
+          "body": ". Barium enema first because better tolerated.** Barium enema is no longer the first-line test, and the stated reason is reversed: colonoscopy causes significantly less discomfort and is diagnostically more sensitive. When alarm features are present, colonoscopy alone is the most cost-effective test, because it allows biopsy, polypectomy or dilation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Poor safety in octogenarians.** A review of 400 colonoscopies in octogenarians and older showed a good safety profile, with low cancer yield for non-bleeding symptoms (2% vs 12% for bleeding)."
+          "body": ". Avoid colonoscopy because it is unsafe in octogenarians.** Reversed: a review of 400 colonoscopies in octogenarians and older showed a good safety profile. What falls without bleeding is the cancer yield, 2% for symptoms such as constipation or abdominal pain against 12% for bleeding; poor bowel preparation, more common in older people, is the practical problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Not an indication alone.** Uncomplicated chronic constipation without alarm features does not justify colonoscopy."
+          "body": ". Constipation alone is not an indication.** Uncomplicated chronic constipation carries no more neoplasia than screening, so colonoscopy is chosen for alarm features (bleeding, weight loss, anemia, systemic illness, abnormal laboratory tests), not for the constipation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The neoplasia rate in patients with uncomplicated chronic constipation mirrors asymptomatic primary screening, and constipation as the main indication carries a lower colorectal cancer prevalence. **Chronic constipation alone is not an appropriate indication for colonoscopy**; systemic illness, bleeding, or laboratory abnormalities warrant investigation.\n"
+        "text": "Colonoscopy in constipation is guided by alarm features, not by the constipation itself. The neoplasia found in uncomplicated chronic constipation is similar to that in asymptomatic people undergoing primary colorectal cancer screening, and in a meta-analysis of eight cross-sectional surveys, constipation as the primary indication for colonoscopy carried a lower prevalence of colorectal cancer (odds ratio 0.56). Further investigation is warranted with systemic illness or laboratory abnormalities, and weight loss, rectal bleeding or anemia with constipation calls for colonoscopy to exclude cancer or a stricture. **Chronic constipation alone is not an appropriate indication for colonoscopy; alarm features such as bleeding, weight loss, anemia, systemic illness or abnormal laboratory tests are.**\n\nThe stem gives long-standing constipation and no other symptoms: no bleeding, weight loss, anemia or systemic illness. The constipation therefore adds nothing to her colorectal cancer risk and does not justify colonoscopy by itself. Her age is not the deciding factor either way.\n"
       },
       {
         "options": [
@@ -261406,7 +261406,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1368."
+        "text": "\nTrap: long-standing constipation in an 81-year-old sounds like a cancer warning, but as the main indication it lowers rather than raises the colonoscopic cancer yield; alarm features, not the constipation, change the plan.\n\nReference · Hazzard 8e, p. 1368. Harrison 22e, p. 312. Power AM et al., Am J Gastroenterol 2013;108:894–903."
       }
     ],
     "sourceChecked": {
@@ -264152,7 +264152,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Every patient with an adrenal incidentaloma must be evaluated for pheochromocytoma and malignancy. **Low radiodensity due to fat content on CT imaging (< 10 Hounsfield units) excludes malignancy and pheochromocytoma**, whereas higher-density masses require biochemical testing for pheochromocytoma.\n\n**A. 5 Hounsfield units.** Hazzard places the lipid-rich exclusion cutoff at less than 10 HU rather than 5 HU.\n**B. 10 Hounsfield units.** Attenuation below 10 HU reflects lipid-rich benign tissue and excludes malignancy and pheochromocytoma in Hazzard (and aligns with contemporary 10-HU noncontrast CT thresholds).\n**C. 20 Hounsfield units.** Masses with attenuation of 10 HU or higher are not excluded by density alone and must be assessed for pheochromocytoma with urine catecholamine metabolites or plasma-free metanephrines.\n**D. 30 Hounsfield units.** High-attenuation lesions at or near 30 HU do not indicate a lipid-rich benign adenoma and require further evaluation for pheochromocytoma and malignancy.\n\nReference · Hazzard 8e, p. 1532.",
+    "explanation": "Every adrenal incidentaloma is assessed for malignancy and for pheochromocytoma, and for hormone excess in parallel. Fat lowers attenuation on unenhanced CT, so a lipid-rich benign adenoma reads at a low Hounsfield-unit (HU) value. **A homogeneous adrenal mass of 10 HU or less on unenhanced CT is a benign adenoma and needs no further imaging whatever its size; pheochromocytoma is unlikely below 10 HU.** A mass of higher density must be tested for pheochromocytoma (plasma free metanephrines or 24-hour urine catecholamine metabolites), and only a mass larger than 4 cm that is heterogeneous or above 20 HU carries enough malignancy risk that surgery is the usual choice.\n\nThe stem asks for the attenuation below which low density sets aside both malignancy and pheochromocytoma: that is the lipid-rich adenoma threshold of 10 HU, a fact of attenuation, not of size or of hormone testing.\n\n**A. 5 Hounsfield units.** Lesions at 5 HU are benign adenomas too, but 5 HU is not the cut-off: a lipid-rich adenoma reading between 5 and 10 HU would be sent for needless imaging and testing. It would be right only for a stricter cut-off than the one used.\n**B. 10 Hounsfield units.** Right: fat content keeps a benign adenoma at 10 HU or less on unenhanced CT, the value at which malignancy and pheochromocytoma are set aside and no further imaging is needed, whatever the mass's size.\n**C. 20 Hounsfield units.** This is the upper edge of the indeterminate band, not the benign cut-off. A mass under 4 cm at 10–20 HU needs no further imaging, but above 10 HU pheochromocytoma must still be tested for; above 20 HU in a mass larger than 4 cm is the high-risk lesion for which surgery is usual.\n**D. 30 Hounsfield units.** Attenuation above 20 HU is the high-risk range, not a reassuring one: a mass at 30 HU needs metanephrines and, when larger than 4 cm, multidisciplinary review and usually surgery.\n\nTrap: three adrenal numbers are easy to swap: 10 HU (benign, nothing more to image), above 20 HU (high risk) and 4 cm (size, a weak discriminator on its own, with only about 80% specificity).\n\nReference · Hazzard 8e, p. 1532. Harrison 22e, p. 3064, Figure 398-13; p. 3074. ESE/ENSAT adrenal incidentaloma guideline, 2023.\n\nKey note: the book prints the threshold as \"< 10 Hounsfield units\" and says low density \"excludes\" malignancy and pheochromocytoma; current guidance counts a homogeneous lesion of 10 HU or less on unenhanced CT as benign, and calls pheochromocytoma unlikely below 10 HU.",
     "ref": "Hazzard 8e Ch 97 - p1532",
     "images": [],
     "topic": 43,
@@ -264176,34 +264176,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 5 Hounsfield units.** Hazzard places the lipid-rich exclusion cutoff at less than 10 HU rather than 5 HU."
+          "body": ". 5 Hounsfield units.** Lesions at 5 HU are benign adenomas too, but 5 HU is not the cut-off: a lipid-rich adenoma reading between 5 and 10 HU would be sent for needless imaging and testing. It would be right only for a stricter cut-off than the one used."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 10 Hounsfield units.** Attenuation below 10 HU reflects lipid-rich benign tissue and excludes malignancy and pheochromocytoma in Hazzard (and aligns with contemporary 10-HU noncontrast CT thresholds)."
+          "body": ". 10 Hounsfield units.** Right: fat content keeps a benign adenoma at 10 HU or less on unenhanced CT, the value at which malignancy and pheochromocytoma are set aside and no further imaging is needed, whatever the mass's size."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 20 Hounsfield units.** Masses with attenuation of 10 HU or higher are not excluded by density alone and must be assessed for pheochromocytoma with urine catecholamine metabolites or plasma-free metanephrines."
+          "body": ". 20 Hounsfield units.** This is the upper edge of the indeterminate band, not the benign cut-off. A mass under 4 cm at 10–20 HU needs no further imaging, but above 10 HU pheochromocytoma must still be tested for; above 20 HU in a mass larger than 4 cm is the high-risk lesion for which surgery is usual."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 30 Hounsfield units.** High-attenuation lesions at or near 30 HU do not indicate a lipid-rich benign adenoma and require further evaluation for pheochromocytoma and malignancy."
+          "body": ". 30 Hounsfield units.** Attenuation above 20 HU is the high-risk range, not a reassuring one: a mass at 30 HU needs metanephrines and, when larger than 4 cm, multidisciplinary review and usually surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Every patient with an adrenal incidentaloma must be evaluated for pheochromocytoma and malignancy. **Low radiodensity due to fat content on CT imaging (< 10 Hounsfield units) excludes malignancy and pheochromocytoma**, whereas higher-density masses require biochemical testing for pheochromocytoma.\n"
+        "text": "Every adrenal incidentaloma is assessed for malignancy and for pheochromocytoma, and for hormone excess in parallel. Fat lowers attenuation on unenhanced CT, so a lipid-rich benign adenoma reads at a low Hounsfield-unit (HU) value. **A homogeneous adrenal mass of 10 HU or less on unenhanced CT is a benign adenoma and needs no further imaging whatever its size; pheochromocytoma is unlikely below 10 HU.** A mass of higher density must be tested for pheochromocytoma (plasma free metanephrines or 24-hour urine catecholamine metabolites), and only a mass larger than 4 cm that is heterogeneous or above 20 HU carries enough malignancy risk that surgery is the usual choice.\n\nThe stem asks for the attenuation below which low density sets aside both malignancy and pheochromocytoma: that is the lipid-rich adenoma threshold of 10 HU, a fact of attenuation, not of size or of hormone testing.\n"
       },
       {
         "options": [
@@ -264226,7 +264226,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1532."
+        "text": "\nTrap: three adrenal numbers are easy to swap: 10 HU (benign, nothing more to image), above 20 HU (high risk) and 4 cm (size, a weak discriminator on its own, with only about 80% specificity).\n\nReference · Hazzard 8e, p. 1532. Harrison 22e, p. 3064, Figure 398-13; p. 3074. ESE/ENSAT adrenal incidentaloma guideline, 2023.\n\nKey note: the book prints the threshold as \"< 10 Hounsfield units\" and says low density \"excludes\" malignancy and pheochromocytoma; current guidance counts a homogeneous lesion of 10 HU or less on unenhanced CT as benign, and calls pheochromocytoma unlikely below 10 HU."
       }
     ]
   },
