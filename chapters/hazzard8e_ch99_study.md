@@ -407,3 +407,52 @@ Glyburide, because of its long half-life (p1579). Current practice (not the book
 **איך מתרגמים את המעקב לביקור בקהילה.** משרד הבריאות מתאר ארבע דרכים לאבחון סוכרת. הן כוללות HbA1c של 6.5% ומעלה, גלוקוז בצום של שמונה שעות מ־126 מ״ג/ד״ל, שעתיים אחרי העמסת 75 גרם מ־200, או גלוקוז אקראי מ־200 עם תסמינים אופייניים או משבר. בבדיקת הרגליים האחות בודקת את העור ואת התחושה ומדריכה לגבי טיפול בכפות הרגליים. רופא עיניים בודק את קרקעית העין, ודיאטנית מתאימה תפריט ופעילות. [משרד הבריאות, סוכרת סוג 2, 09.10.2024, סעיפי האבחון והמעקב](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/)
 
 **כשהתיאבון יורד או שהמטופל מחמיץ ארוחות.** מתאימים את זמני הארוחות ואת כמות הפחמימות לטיפול, בודקים ירידה לא רצויה במשקל וסיכון לאובדן שריר ומשלבים חלבון לאורך היום. כאשר הגלוקוז מתחת ל־70 מ״ג/ד״ל והאדם ער ויכול לבלוע בבטחה, ההנחיה היא בדרך כלל 15 גרם פחמימה מהירת ספיגה, בדיקה לאחר 15 דקות וחזרה על הטיפול אם הערך עדיין נמוך. בהפרעה בהכרה או בבליעה נמנעים ממתן דרך הפה ומזעיקים עזרה דחופה. אירועים חוזרים מצדיקים התאמה מחדש של התרופות והתזונה. [משרד הבריאות, תזונה וסוכרת בגיל המבוגר, 24.11.2026, סעיפי פחמימות, מסת השריר והיפוגליקמיה](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/)
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch43">Ham's chapter 43: Diabetes Mellitus</h3>
+<p><strong>How diabetes looks in old age</strong></p>
+<ul>
+<li>Older-onset diabetes differs from the classic types: a thin or mildly viscerally obese habitus, an acute presentation that is often <strong>mixed or lactic acidosis</strong>, low glucose-induced insulin release, only mildly reduced insulin-mediated glucose disposal and <strong>normal fasting hepatic glucose output</strong>. <span class="hams-cite">(Ham's p. 451)</span></li>
+<li>Type 1 disease in an older adult may start slowly and show itself only as poor response to oral agents, with low or undetectable C-peptide; <strong>LADA</strong> carries type 1 antibodies (GAD, insulin, zinc transporter, islet cell) and is recognised mainly by an early need for insulin. <span class="hams-cite">(Ham's p. 451–452)</span></li>
+<li>Up to <strong>30%</strong> of undiagnosed older patients lack the classic polyuria, polydipsia and polyphagia: the renal threshold for glucose rises, thirst is blunted, and the picture may be dehydration, incontinence, dry eyes or mouth, confusion, weight loss or hyperosmolar coma. <span class="hams-cite">(Ham's p. 452)</span></li>
+<li>Screen older adults <strong>yearly</strong>; up to <strong>30%</strong> of older people with diabetes have a fasting glucose <strong>&lt;126 mg/dL</strong> but a 2-h OGTT <strong>&gt;200 mg/dL</strong>, and most of them have an HbA1C <strong>&lt;7.0%</strong>. <span class="hams-cite">(Ham's p. 452)</span></li>
+</ul>
+<p><strong>Assessment</strong></p>
+<ul>
+<li>Measure blood pressure out of the office too: white-coat hypertension affects about <strong>25%</strong> of patients. <span class="hams-cite">(Ham's p. 452)</span></li>
+<li>About <strong>20%</strong> of older adults with diabetes have impaired autonomic regulation, so check orthostatic blood pressure and pulse <strong>at every visit</strong>; dizziness or falls within <strong>2 h</strong> of a meal call for screening for postprandial hypotension. <span class="hams-cite">(Ham's p. 453)</span></li>
+<li>Autonomic neuropathy can be shown by a fixed R–R interval during the Valsalva maneuver or by the squat test; combined with a prolonged QTc it markedly raises the risk of arrhythmia, syncope and sudden death, and may justify an event monitor or implantable loop recorder. <span class="hams-cite">(Ham's p. 458)</span></li>
+<li>Diabetes or hyperinsulinemia may account for up to <strong>39%</strong> of Alzheimer dementia risk; whether glucose control slows cognitive decline is unproven. <span class="hams-cite">(Ham's p. 459)</span></li>
+</ul>
+<p><strong>Targets by health status</strong></p>
+<ul>
+<li>Ham's table of targets: healthy (few chronic illnesses, intact cognition and function) HbA1C <strong>&lt;7.5%</strong>, fasting <strong>90–130 mg/dL</strong>, BP <strong>&lt;140/90</strong>; complex/intermediate (multiple illnesses, <strong>2+</strong> IADL impairments or mild-moderate cognitive impairment) <strong>&lt;8.0%</strong>, <strong>90–150</strong>, <strong>&lt;140/90</strong>; very complex or poor health (long-term care, end-stage illness, moderate-severe cognitive impairment or <strong>2+</strong> ADL dependencies) <strong>&lt;8.5%</strong> or higher, <strong>100–180</strong>, <strong>&lt;150/90</strong>. <span class="hams-cite">(Ham's p. 454)</span></li>
+<li>In long-term care the first goal is avoiding hypoglycemia, which is commonest with prandial insulin, sliding-scale-only regimens and sulfonylureas; the ADA target there is <strong>140–180 mg/dL</strong>, as in acute care. <span class="hams-cite">(Ham's p. 459)</span></li>
+</ul>
+<p><strong>Diet and exercise</strong></p>
+<ul>
+<li>Do not cut carbohydrate below <strong>130 g/day</strong>; carbohydrate should supply <strong>45%–65%</strong> of calories. Dietary weight loss in older people with diabetes has been linked to higher mortality, so pursue it cautiously. <span class="hams-cite">(Ham's p. 455)</span></li>
+</ul>
+<p><strong>Drug cautions</strong></p>
+<ul>
+<li>Hold metformin before iodinated contrast when eGFR is <strong>under 45</strong>; it is contraindicated below <strong>30</strong> and in states of hypoxemic stress (shock, respiratory failure, acute MI, sepsis) or liver impairment. <span class="hams-cite">(Ham's p. 455)</span></li>
+<li>DPP-4 inhibitors: do not combine with GLP-1 receptor agonists; they can cause a severe rash and, with ACE inhibitors, <strong>angioedema</strong>; avoid <strong>saxagliptin</strong> (more heart failure in cardiovascular trials). <span class="hams-cite">(Ham's p. 455–456)</span></li>
+<li>SGLT-2 inhibitors need steady oral intake (euglycemic DKA with fasting or low carbohydrate) and should be <strong>stopped 3 days before surgery</strong> and during illness; they also cause orthostatic hypotension and genital and urinary infections. <span class="hams-cite">(Ham's p. 456–457)</span></li>
+<li>Thiazolidinediones and alpha-glucosidase inhibitors have fallen out of favour in older adults (TZDs: liver dysfunction, heart failure, bone loss and fractures; acarbose and miglitol: flatulence and diarrhea, not for CKD, contraindicated in cirrhosis). <span class="hams-cite">(Ham's p. 455)</span></li>
+<li>When switching from a sulfonylurea to insulin, plan the taper and stop of the sulfonylurea explicitly; watch for nocturnal hypoglycemia on larger basal doses, and if postprandial control is needed prefer a rapid-acting analog (aspart, lispro). <span class="hams-cite">(Ham's p. 457)</span></li>
+</ul>
+<p><strong>Blood pressure and complications</strong></p>
+<ul>
+<li>Lower blood pressure gradually: systolic down by <strong>no more than 20 mm Hg</strong> at first; offer drugs plus behavioural measures within <strong>1 month</strong> for BP <strong>&gt;160/100</strong>. Check creatinine and potassium <strong>1–2 weeks</strong> after starting an ACE inhibitor or ARB, yearly, and after dose increases. Beta-blockers need not be withheld for fear of masking hypoglycemia. <span class="hams-cite">(Ham's p. 457–458)</span></li>
+<li>Differs from Hazzard p. 1572: Ham's recommends a BP goal of <strong>&lt;140/80 mm Hg</strong> if tolerated (lower than 130/80 only for high 10-year cardiovascular risk); Hazzard cites ADA 2021 and Endocrine Society 2019 for <strong>&lt;140/90</strong> in most older people with diabetes. <span class="hams-cite">(Ham's p. 457)</span></li>
+<li>Dilated eye examination at diagnosis by an eye specialist, then <strong>yearly</strong> at high risk (retinopathy symptoms, glaucoma or cataract, HbA1C <strong>&gt;8%</strong>, type 1 diabetes, BP <strong>&gt;140/80</strong>) and every <strong>2 years</strong> at lower risk. <span class="hams-cite">(Ham's p. 458)</span></li>
+<li>Nephropathy affects <strong>20%–40%</strong> of people with diabetes; screen urine albumin at diagnosis and yearly. Painful neuropathy affects up to <strong>50%</strong> of older people with type 2 diabetes; gabapentin needs renal dose adjustment. <span class="hams-cite">(Ham's p. 458)</span></li>
+<li>Type 2 diabetes raises fracture risk although bone density is higher: the bone is more porous and fragile. <span class="hams-cite">(Ham's p. 458)</span></li>
+</ul>
+<p><strong>Heat and disasters</strong></p>
+<ul>
+<li>Diabetes impairs sweating (microvascular and sweat-gland nerve damage), so heat waves raise the risk of heat illness, dehydration-driven hyperglycemia and acute renal failure, worse with diuretics; give patients a disaster plan with a medication supply and safe storage for insulin and GLP-1 agonists. <span class="hams-cite">(Ham's p. 459)</span></li>
+</ul>
+</div>

@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v516",
+      "date": "2026-12-08",
+      "changes": [
+        "Ham's Primary Care Geriatrics 8e notes added at the end of the Study page in 43 chapters, with a link from the head of Book text"
+      ]
+    },
+    {
       "version": "v515",
       "date": "2026-12-08",
       "changes": [
-        "Ham's Primary Care Geriatrics 8e notes added at the end of the Study page in 39 chapters, with a link from the head of Book text"
+        "Carried corrections: bezlotoxumab marked discontinued, the Listeria age cut-off and HSV encephalitis course taught from current guidelines, the MRA potassium rule's newer European wording, topic filing for the HIT and ALS questions, and clearer screen-reader names in private question packs."
       ]
     },
     {
