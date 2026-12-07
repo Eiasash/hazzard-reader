@@ -1074,14 +1074,14 @@
     "readChapter": "66",
     "studyReference": {
       "anchor": "hl-u105",
-      "label": "Beers 2019, Table 2"
+      "label": "Beers 2023, Table 2"
     }
   },
   {
     "id": "ch22-ppi-maintenance",
     "chapter": "22",
     "front": "Is eight weeks a universal stopping point for proton-pump inhibitors?",
-    "back": "No. Reassess the indication. Severe erosive esophagitis and other high-risk indications can justify maintenance. In treated older adults with esophagitis, stopping effective acid suppression increases relapse. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1320.",
+    "back": "No. Reassess the indication. Erosive esophagitis, Barrett esophagus, a pathologic hypersecretory condition, chronic NSAID or oral corticosteroid use, or a demonstrated need for maintenance can justify continuing beyond 8 weeks. In treated older adults with esophagitis, stopping effective acid suppression increases relapse. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1320.",
     "page": 1320,
     "anchor": "hl-u171",
     "questionIds": [
@@ -1090,7 +1090,7 @@
     "readChapter": "85",
     "studyReference": {
       "anchor": "hl-u114",
-      "label": "Beers 2019, Table 2"
+      "label": "Beers 2023, Table 2"
     }
   },
   {
@@ -2345,7 +2345,7 @@
     "id": "ch46-cellulitis-systemic-treatment",
     "chapter": "46",
     "front": "A deep pressure injury has purulent drainage and spreading cellulitis. How does that change antibiotic treatment?",
-    "back": "Use systemic antibiotics for invasive infection. In suspected bacteremia, initial coverage includes gram-positive cocci, aerobic gram-negative rods and anaerobes pending cultures. A lack of fever does not rule out cellulitis in an older patient. (p. 697)",
+    "back": "Use systemic antibiotics for invasive infection. In suspected bacteremia, initial coverage includes gram-positive cocci, aerobic gram-negative rods and anaerobes pending cultures. Classic signs of infection may or may not be present in a chronic wound (WHS 2023 guideline 3.4). (p. 697)",
     "page": 697,
     "anchor": "topic46-empiric",
     "questionIds": [
