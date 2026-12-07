@@ -1891,7 +1891,7 @@
     "id": "ch99-metformin-boundary",
     "chapter": "99",
     "front": "Does A1C 7% justify continuing metformin at eGFR 18? What changes at a stable eGFR of 32?",
-    "back": "Stop metformin below eGFR 30 mL/min/1.73 m² because it can accumulate. At 32, review the dose, monitor kidney function and assess acute illness or hypoperfusion. A1C cannot establish renal safety. Hazzard 8e, p. 1577.\nCurrent practice (not the book): The FDA advises against starting metformin at eGFR 30–45. For a patient already taking it, reassess benefits and risks when eGFR falls below 45, and discontinue below 30 mL/min/1.73 m². The ADA (American Diabetes Association)/KDIGO consensus recommends limiting ongoing treatment to 1,000 mg/day at eGFR 30–44. FDA, 2016; ADA/KDIGO, 2022.",
+    "back": "Stop metformin below eGFR 30 mL/min/1.73 m² because it can accumulate. At 32, review the dose, monitor kidney function and assess acute illness or hypoperfusion. A1C cannot establish renal safety. Hazzard 8e, p. 1577.\nCurrent practice (not the book): The FDA advises against starting metformin at an eGFR below 45 mL/min/1.73 m². For a patient already taking it, reassess benefits and risks when eGFR falls below 45, and discontinue below 30 mL/min/1.73 m². The ADA (American Diabetes Association)/KDIGO consensus recommends limiting ongoing treatment to 1,000 mg/day at eGFR 30–44. FDA, 2016; ADA/KDIGO, 2022.",
     "page": 1577,
     "anchor": "diabetes-metformin-table",
     "questionIds": [
