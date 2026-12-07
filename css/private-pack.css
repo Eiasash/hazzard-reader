@@ -70,7 +70,7 @@ main{max-width:680px;margin:0 auto;padding:10px 12px 96px;outline:0}
 .pp-result.correct{color:var(--right)}
 .pp-result.wrong{color:var(--wrong)}
 .pp-explanation{padding:8px 10px;border-inline-start:3px solid var(--rule);background:var(--surface);border-radius:0 8px 8px 0}
-.pp-dock{position:fixed;inset-inline:0;bottom:0;z-index:2;display:flex;justify-content:space-between;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--rule)}
+.pp-dock{position:fixed;inset-inline:0;bottom:0;z-index:2;display:flex;justify-content:space-between;gap:8px;padding:8px max(12px, calc(50vw - 328px)) calc(8px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--rule)}
 .pp-dock .pp-primary{min-inline-size:120px}
 .pp-done{justify-items:start}
 .pp-score{margin:0;font:600 var(--body)/1.4 var(--ui)}
