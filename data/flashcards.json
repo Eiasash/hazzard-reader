@@ -2517,7 +2517,7 @@
     "id": "ch76-thiamine",
     "chapter": "76",
     "front": "Which nutritional deficiency can cause high-output HF, and why consider it during prolonged loop diuresis?",
-    "back": "Thiamine deficiency can cause wet beriberi and a high-output circulation. Poor intake and urinary thiamine loss can increase risk. Replacement is appropriate for deficiency. Hazzard 8e, p. 1172.",
+    "back": "Thiamine deficiency can cause wet beriberi and a high-output circulation. Poor intake and urinary thiamine loss can increase risk. Replacement is appropriate for deficiency. Hazzard 8e, p. 1172; Harrison 22e pp. 1997, 2018.",
     "page": 1172,
     "anchor": "exam-p1172-mcq-3b316d09c1a5d91bc326475c",
     "questionIds": [
@@ -2529,7 +2529,7 @@
     "id": "ch76-amyloid",
     "chapter": "76",
     "front": "What prior hand problem can precede transthyretin cardiomyopathy, and what HF phenotype should prompt evaluation?",
-    "back": "Carpal tunnel syndrome, especially bilateral, may precede the cardiac presentation. Unexplained thick LV walls and HFpEF raise suspicion. The selected hospitalized cohort on this page had a 13% prevalence of wild-type ATTR. The extracardiac clue is also described in the ACC amyloidosis consensus, Table 1. Hazzard 8e, p. 1171.",
+    "back": "Carpal tunnel syndrome, especially bilateral, may precede the cardiac presentation. Unexplained thick LV walls and HFpEF raise suspicion. The selected hospitalized cohort on this page had a 13% prevalence of wild-type ATTR. The extracardiac clue comes from Harrison 22e pp. 2021–2022 and the ACC amyloidosis consensus, Table 1; the 13% cohort is Hazzard 8e, p. 1171.",
     "page": 1171,
     "anchor": "ch76-amyloid",
     "questionIds": [
@@ -2629,7 +2629,7 @@
     "id": "ch76-hfp-empagliflozin",
     "chapter": "76",
     "front": "What drove the empagliflozin benefit in EMPEROR-Preserved?",
-    "back": "Fewer HF admissions drove the reduction in cardiovascular death or HF hospitalization. The separate mortality endpoint was not significantly reduced. Benefit extended to people without diabetes. Hazzard 8e, p. 1188.",
+    "back": "Fewer HF admissions drove the reduction in cardiovascular death or HF hospitalization. All-cause mortality was not significantly reduced (Table 76-11 footnote, p. 1186). Benefit extended to people without diabetes. Hazzard 8e, p. 1188.",
     "page": 1188,
     "anchor": "exam-p1188-mcq-edd8a3bd4e1d30138e1e61de",
     "questionIds": [
@@ -2653,7 +2653,7 @@
     "id": "ch76-sglt2-safety",
     "chapter": "76",
     "front": "Which electrolyte loss is atypical for SGLT2 inhibitors when compared with hypotension, renal dysfunction during dehydration and ketoacidosis?",
-    "back": "Hypomagnesemia is more typical of loop or thiazide diuresis. Volume depletion and rare ketoacidosis are recognized SGLT2 risks. An early hemodynamic eGFR dip differs from progressive kidney injury. Hazzard 8e, p. 1181.",
+    "back": "Hypomagnesemia is more typical of loop or thiazide diuresis. Volume depletion and rare ketoacidosis are recognized SGLT2 risks. An early reversible eGFR fall is generally not a reason to stop (KDIGO 2024, Practice Point 3.7.3). Hazzard 8e, p. 1181.",
     "page": 1181,
     "anchor": "exam-p1181-mcq-538cb2dab0c6ea72540a81e9",
     "questionIds": [
@@ -2664,7 +2664,7 @@
     "id": "ch76-crt",
     "chapter": "76",
     "front": "Which patient has the clearest standard indication for resynchronization therapy?",
-    "back": "A patient with persistent NYHA (New York Heart Association) II, III or ambulatory IV symptoms despite therapy, EF at or below 35%, sinus rhythm, LBBB and QRS at least 150 ms. CRT (cardiac resynchronization therapy) synchronizes ventricular contraction. A low EF alone is insufficient. Hazzard 8e, p. 1184.",
+    "back": "A patient with persistent NYHA (New York Heart Association) II, III or ambulatory IV symptoms despite therapy, EF at or below 35%, sinus rhythm, LBBB and QRS at least 150 ms. CRT (cardiac resynchronization therapy) synchronizes ventricular contraction. A low EF alone is insufficient. Hazzard 8e, p. 1184; Ch 77 Table 77-5, p. 1199.",
     "page": 1184,
     "anchor": "exam-p1184-mcq-61c1dacfc6182349c975f40d",
     "questionIds": [
@@ -2801,7 +2801,7 @@
     "id": "ch65-escitalopram-trial",
     "chapter": "65",
     "front": "After two weeks on escitalopram 5 mg an older patient feels somewhat better but still sleeps poorly. Switch, augment or continue the initial trial?",
-    "back": "If tolerability and safety permit, increase to 10 mg and continue monitoring. A partial early response does not demonstrate resistance or justify immediate multidrug treatment. The chapter 60 table lists 5 mg as an initial geriatric dose. Hazzard 8e, p. 929.",
+    "back": "If tolerability and safety permit, increase to 10 mg and continue monitoring. A partial early response does not demonstrate resistance or justify immediate multidrug treatment. The chapter 60 table lists 5 mg as the initial and 10 mg as the maximum daily dose above age 60. Hazzard 8e, p. 929.",
     "page": 929,
     "anchor": "exam-p929-mcq-4641bad3c4f4169ea022ed51",
     "questionIds": [
@@ -2813,13 +2813,13 @@
     "id": "ch65-tramadol-interaction",
     "chapter": "65",
     "front": "Why check for tramadol before prescribing venlafaxine to an older adult with pain and depression?",
-    "back": "Tramadol also inhibits serotonin and norepinephrine reuptake. Combining it with a serotonergic antidepressant increases the risk of serotonin toxicity. Review interactions before starting treatment. Hazzard 8e, p. 788.",
-    "page": 788,
-    "anchor": "hl-u381",
+    "back": "Tramadol also inhibits serotonin and norepinephrine reuptake. Combining it with a serotonergic antidepressant increases the risk of serotonin toxicity. Review interactions before starting treatment. Hazzard 8e, p. 1061, Table 68-6.",
+    "page": 1061,
+    "anchor": "book-table-68-6",
     "questionIds": [
       "mcq-05456f388b60d0b72b35923e"
     ],
-    "readChapter": "52"
+    "readChapter": "68"
   },
   {
     "id": "ch65-drug-choice",
@@ -2862,7 +2862,7 @@
     "id": "ch65-ect-memory",
     "chapter": "65",
     "front": "How should an older adult be counseled about cognition after ECT?",
-    "back": "Hazzard 8e, p. 1014, says that short-term memory loss almost always resolves within a few weeks after the course of ECT.\n\n> Current practice (not the book): Some patients report persistent gaps in memory for personal events before treatment. Discuss this separately from short-term difficulty learning new information (Royal College of Psychiatrists, Electroconvulsive therapy, 2026).",
+    "back": "Hazzard 8e, p. 1014, says that short-term memory loss almost always resolves within a few weeks after the course of ECT.\n\n> Current practice (not the book): A small number of patients report lasting gaps in memory for personal events before treatment. Discuss this separately from short-term difficulty learning new information (Royal College of Psychiatrists, Electroconvulsive therapy, 2026).",
     "page": 1014,
     "anchor": "exam-p1014-mcq-e7a9b86ecadd6d67e6f524b1",
     "questionIds": [
@@ -11821,7 +11821,7 @@
     "id": "ch76-study-recall-11",
     "chapter": "76",
     "front": "Which renal and potassium findings does Hazzard list as contraindications to an MRA in HFrEF, and what spironolactone dose range does it give?",
-    "back": "Hazzard lists serum creatinine of 2.5 mg/dL or higher or preexisting hyperkalemia as contraindications and calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is 12.5 to 50 mg once daily (p1181). Current practice: For symptomatic HFrEF, AHA/ACC/HFSA recommends starting an MRA if eGFR is >30 mL/min/1.73 m² and serum potassium is <5.0 mEq/L, with close monitoring at initiation and afterward. 2022 heart failure guideline, section 7.3.3.",
+    "back": "Hazzard lists serum creatinine of 2.5 mg/dL or higher or preexisting hyperkalemia as contraindications and calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is 12.5 to 50 mg once daily (p1181). Current practice: For symptomatic HFrEF, AHA/ACC/HFSA recommends starting an MRA if eGFR is >30 mL/min/1.73 m² and serum potassium is <5.0 mEq/L, with close monitoring at initiation and afterward. 2022 heart failure guideline, section 7.3.3. US labels start spironolactone 25 mg daily only at potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m² (25 mg every other day at eGFR 30–50) and contraindicate eplerenone with creatinine clearance ≤30 mL/min or potassium >5.5 mEq/L at initiation. Spironolactone US label · Inspra US label.",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-11"
@@ -11855,7 +11855,7 @@
     "id": "ch76-study-recall-13",
     "chapter": "76",
     "front": "At what ejection fraction and QRS duration is cardiac resynchronization therapy (CRT) indicated, and how does its benefit differ from an ICD's?",
-    "back": "The clearest CRT indication is symptomatic NYHA class II, III, or ambulatory IV HFrEF despite guideline-directed treatment, with an ejection fraction of 35% or less, sinus rhythm, left bundle branch block, and a QRS duration of 150 ms or longer. CRT can improve function and survival in selected octogenarians, whereas an ICD reduces the risk of arrhythmic sudden death (p1184; Ch 77 Table 77-5, p1199; AHA/ACC/HFSA 2022).",
+    "back": "CRT is indicated in NYHA class II to IV HFrEF with an ejection fraction of 35% or less and a QRS duration of 150 ms or longer (with LBBB, 120–149 ms gives a moderate likelihood of response); response is most likely with sinus rhythm, left bundle branch block and NYHA II, III or ambulatory IV. CRT (biventricular pacing) improves symptoms, exercise tolerance, quality of life and survival, including in selected octogenarians; an ICD reduces sudden death but does not improve quality of life (p1184; Ch 77 Table 77-5, p1199).",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-13"
