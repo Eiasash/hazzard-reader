@@ -29,7 +29,7 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 **A positive carotid Doppler after a TIA (transient ischemic attack), pp. 112–113, Table 7-2.** First ask whether the patient would accept endarterectomy and could benefit from it. Cognitive and functional limitations can reduce the chance of completing recovery. In the book's review of symptomatic patients with 70%–99% stenosis, Doppler and noncontrast MRA (magnetic resonance angiography) both had 84% specificity. False positives therefore matter if the next step is invasive angiography or surgery. Explain both the risk of investigating and the stroke that effective treatment might prevent.
 
-> Current practice (not the book): Use noninvasive carotid imaging to assess symptomatic stenosis in patients who could benefit from intervention. When endarterectomy is being considered, corroborate duplex stenosis estimates with CTA (computed tomographic angiography), MRA or repeat duplex by a second operator; reserve catheter angiography for significant discrepancies between noninvasive tests. [ESVS (European Society for Vascular Surgery) carotid guidelines, 2023, recommendations 2 and 5](https://doi.org/10.1016/j.ejvs.2022.04.011).
+> Current practice (not the book): Use duplex ultrasound, CTA (computed tomographic angiography) and/or MRA to evaluate the extent and severity of extracranial carotid stenosis. When endarterectomy is being considered, corroborate the duplex stenosis estimate with CTA, MRA or a repeat duplex by a second operator; before any revascularization, catheter (intra-arterial) angiography is not recommended unless noninvasive imaging shows significant discrepancies. [ESVS (European Society for Vascular Surgery) carotid guidelines, 2023, recommendations 1, 2 and 5](https://doi.org/10.1016/j.ejvs.2022.04.011).
 
 ## Shared decisions and planning for loss of capacity
 
@@ -81,7 +81,7 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 - After noninvasive carotid imaging, the book says patients will **likely require intra-arterial angiography**, which carries a small but real risk of complications (<a href="?chapter=7#p113">p113</a>).
 
-- Current practice (not the book): In patients who could benefit from intervention, assess symptomatic stenosis with noninvasive carotid imaging; when endarterectomy is considered, corroborate duplex with CTA, MRA or repeat duplex by a second operator; reserve catheter angiography for significant discrepancies (ESVS 2023).
+- Current practice (not the book): Evaluate extracranial carotid stenosis with duplex ultrasound, CTA and/or MRA; when endarterectomy is considered, corroborate duplex with CTA, MRA or a repeat duplex by a second operator; before any revascularization, catheter angiography is not recommended unless noninvasive imaging shows significant discrepancies (ESVS 2023, recommendations 1, 2 and 5).
 
 **Advance care planning: essentials**
 

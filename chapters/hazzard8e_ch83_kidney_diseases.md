@@ -292,6 +292,8 @@ The main goals in patients with DN are optimization of blood glucose levels, blo
 
 **Pharmacologic** The development of agents to protect kidney function among those with DN has been a dramatic success in the prevention of ESKD. Blockade of the RAS and tight glycemic control have been shown to improve outcomes in patients with DN. The medications used to achieve these goals should be tailored specifically toward an individual patient’s comorbidities. ACEI, ARBs, SGLT2 inhibitors, and GLP-1 receptor agonists delay progression of CKD to ESKD and should be started in all patients with diabetes mellitus and any stage of CKD and/or hypertension if tolerated. If sodium retention and edema are present, diuretics may be used. The blood pressure goal for patient with diabetes and CKD is generally agreed by various organizations to be kept below 130/80 mm Hg.
 
+> Current practice (not the book): For people with diabetes and CKD, the on-treatment blood pressure goal is <130/80 mm Hg if it can be safely attained, and a systolic goal <120 mm Hg and/or reduced blood pressure variability should be encouraged; SGLT2 inhibitors are started at an eGFR of 20 mL/min/1.73 m² or more and can be continued below 20 until dialysis — ADA Standards of Care (Chronic Kidney Disease), 2026 (recommendations 11.5, 11.7a, 11.11a).
+
 ### Special Issues
 
 **Patient preference** Patients with diabetes who require dialysis have a higher complication rate and mortality.

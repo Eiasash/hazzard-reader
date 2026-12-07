@@ -239,7 +239,7 @@ Based on the results of echocardiography, radionuclide angiography, magnetic res
 
 > *[sic — The second term is HFpEF. The same sentence defines reduced and preserved ejection-fraction groups separately.]* [Hazzard Ch76, p1175](?chapter=76#p1175).
 
-> Current practice (not the book): HFrEF is an ejection fraction of 40% or less, HF with mildly reduced EF 41% to 49%, and HFpEF 50% or more; a previous EF of 40% or less that improves to more than 40% is HF with improved EF — Harrison 22e, pp. 1987 and 2015.
+> Current practice (not the book): In the 2022 AHA/ACC/HFSA classification, HFrEF is an ejection fraction of 40% or less, HF with mildly reduced EF 41% to 49%, and HFpEF 50% or more; a previous EF of 40% or less that improves to more than 40% is HF with improved EF — Harrison 22e, pp. 1987 and 2015; [AHA/ACC/HFSA heart failure guideline](https://pubmed.ncbi.nlm.nih.gov/35363499/), 2022. The 2026 ESC guideline drops the mildly reduced category: HFrEF is an ejection fraction below 50% and HFpEF 50% or more — [ESC heart failure guideline](https://doi.org/10.1093/eurheartj/ehag100), 2026.
 
 <a id="p1176"></a>**[p. 1176]**
 
