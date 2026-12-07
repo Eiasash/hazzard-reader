@@ -391,7 +391,7 @@ Some of the risk factors for CVD among diabetic patients include hyperglycemia, 
 
 ![Table 99-6](hazzard8e_ch99_table99-6_p1571.webp)
 
-> Current practice (not the book): For healthy older adults an A1C goal below 7.0–7.5% is reasonable. With CGM, aim for at least 70% in 70–180 mg/dL and at most 4% at or below 70 mg/dL. In complex/intermediate health, individualize toward A1C below 8%, at least 50% in range and less than 1% below 70 mg/dL. In very complex/poor health, use symptoms and glucose readings to avoid hypoglycemia and symptomatic hyperglycemia. For short-term skilled nursing after hospitalization, use glucose 100–200 mg/dL. [ADA Standards of Care, 2026, §13](https://doi.org/10.2337/dc26-s013) (13.7a–c, Tables 13.2–13.3).
+> Current practice (not the book): For healthy older adults an A1C goal below 7.0–7.5% is reasonable. With CGM, aim for more than 70% in 70–180 mg/dL and less than 4% below 70 mg/dL. In complex/intermediate health, individualize toward A1C below 8%, more than 50% in range and less than 1% below 70 mg/dL. In very complex/poor health, use symptoms and glucose readings to avoid hypoglycemia and symptomatic hyperglycemia. For short-term skilled nursing after hospitalization, use glucose 100–200 mg/dL. [ADA Standards of Care, 2026, §13](https://doi.org/10.2337/dc26-s013) (13.7a–c, Tables 13.2–13.3; Table 13.2 prints ≥70%, ≤4% at ≤70 mg/dL and ≥50%); CGM targets: [International Consensus on Time in Range, 2019](https://doi.org/10.2337/dci19-0028) (Table 3).
 
 <span id="diabetes-statin" data-reader-metadata="exam"></span>
 
