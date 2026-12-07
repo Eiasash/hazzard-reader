@@ -969,7 +969,7 @@
           {
             "title": "Complicated Grief, Dignity Therapy & Psychosocial CGA (p80)",
             "items": [
-              "An estimated 9% to 25% of bereaved older adults develop persistent or complicated grief (DSM-V complex bereavement disorder lasting 6 or 12 months after death), associated with disability, cognitive impairment, and suicidal thinking; assessed with the Inventory of Complicated Grief, it responds more effectively to psychotherapy targeted to complicated grief than to standard grief-focused interpersonal psychotherapy.",
+              "An estimated 9% to 25% of bereaved older adults develop persistent or complicated grief (up to 7% of all geriatric patients, bereaved or not, p1024; DSM-V complex bereavement disorder lasting 6 or 12 months after death), associated with disability, cognitive impairment, and suicidal thinking; assessed with the Inventory of Complicated Grief, it responds more effectively to psychotherapy targeted to complicated grief than to standard grief-focused interpersonal psychotherapy.",
               "Existential distress and regret at end of life can be impairing without frank depression or anxiety; dignity therapy (short-term guided elicitation of major life accomplishments, edited, shown to family, and placed in the medical chart) bolsters meaning and has been shown to improve well-being in life-limiting illnesses.",
               "Comprehensive geriatric assessment (CGA) addresses multifactorial psychosocial contributors to syndromes like malnutrition (substance abuse, social isolation, psychiatric disturbances) and ascertains social support, depressive symptoms, mood, financial concerns, durable power of attorney for health care, religious and spiritual beliefs, ADL caregiver availability, home safety, caregiver burden, and patient-centered goals (which may prioritize quality of life or attending a major family event over survival)."
             ]
@@ -3140,7 +3140,7 @@
       },
       {
         "title": "Inpatient Delirium, Nursing & Mobility Models: HELP, NICHE & VA STRIDE",
-        "mnemonic": "HELP = Age 70+ & 6 Risks (-40% Delirium); NICHE = GRN Nurses; VA STRIDE = Early Supervised Walks",
+        "mnemonic": "HELP = Age 70+ & 6 Risks (Delirium 15% → 9.9%); NICHE = GRN Nurses; VA STRIDE = Early Supervised Walks",
         "page": "195, 198–200",
         "groups": [
           {
@@ -3149,7 +3149,7 @@
               "Target population: hospitalized patients aged 70 and older with at least one risk factor for delirium.",
               "Six standardized risk-factor protocols: (1) cognitive impairment (orientation, cognitive stimulation, socialization), (2) sleep deprivation (warm drink, relaxation, music, unit noise reduction, back massage), (3) immobility (early mobilization, minimal tethers, exercises), (4) visual impairment (visual aids, adaptive equipment, large print), (5) hearing impairment (amplifying devices, earwax removal, communication techniques), and (6) dehydration (oral volume repletion, feeding assistance).",
               "Team structure: advanced practice or geriatric-trained nurse (program coordinator / Elder Life Nurse specialist who trains volunteers and oversees protocols), Elder Life specialist, geriatrician (paid via hospital contract), and trained supervised volunteers collaborating with the unit IDT (recent adaptations allow non-volunteers).",
-              "Evidence: in the prospective individual-matched Delirium Prevention Trial, delirium incidence fell by 40% versus usual care, with significantly fewer delirious days and total episodes, though delirium severity and recurrence rates were NOT reduced. Across studies, HELP is consistently associated with lower delirium, functional decline, cognitive decline, hospital length of stay, and falls (Table 14-4 also lists decreased sitter use), and is effective and cost-effective for moderate-risk patients.",
+              "Evidence: in the prospective individual-matched Delirium Prevention Trial, delirium incidence fell from 15.0% to 9.9% versus usual care (matched odds ratio 0.60; the chapter calls it a 40% reduction), with significantly fewer delirious days and total episodes, though delirium severity and recurrence rates were NOT reduced. Across studies, HELP is consistently associated with lower delirium, functional decline, cognitive decline, hospital length of stay, and falls (Table 14-4 also lists decreased sitter use), and is effective and cost-effective for moderate-risk patients.",
               "Effectiveness correlates directly with adherence to protocols; HELP has been replicated across medical, surgical, telemetry, ICU, ED, nursing home, and home care settings."
             ]
           },
@@ -3331,7 +3331,7 @@
             ]
           }
         ],
-        "note": "Traps: asking name and address assists [1] Alertness rating, not [2] AMT4. Figure 15-2's RASS panel (p211) omits +4 and prints 'Score other than 0 = Delirium' [sic] as screening shorthand; in Figure 15-2's bCAM panel (p210), RASS is assessed only after acute or fluctuating AMS and inattention (and the printed diagram misprints step III's arrow as 'If 0 → No Delirium' instead of proceeding to step IV when RASS = 0).",
+        "note": "Traps: asking name and address assists [1] Alertness rating, not [2] AMT4. Figure 15-2's RASS panel (p211) omits +4 and prints 'Score other than 0 = Delirium' [sic] as screening shorthand (RASS rates the level of consciousness; in older ED patients a nonzero RASS was 84% sensitive and 88% specific for delirium, so it flags possible delirium for the bCAM, CAM-ICU or 4AT); in Figure 15-2's bCAM panel (p210), RASS is assessed only after acute or fluctuating AMS and inattention (and the printed diagram misprints step III's arrow as 'If 0 → No Delirium' instead of proceeding to step IV when RASS = 0).",
         "source": "Hazzard 8e, Figure 15-2, p210–211",
         "tested": {
           "sitting": "2024-May",
@@ -16187,7 +16187,7 @@
     "66s": [
       {
         "title": "Demographics, Psychosocial Challenges & Delirium Evaluation",
-        "mnemonic": "20% over 55 · 7% complex grief · 34% hidden medical",
+        "mnemonic": "20% over 55 · ≤7% complex grief overall · 34% hidden medical",
         "page": "1021–1027",
         "groups": [
           {
@@ -16203,7 +16203,7 @@
             "items": [
               "Erikson's eighth stage (65 years and older) is integrity versus despair, with wisdom as its basic virtue; older adults of all ages can benefit from psychotherapy provided short-term memory is intact and motivation to change is present.",
               "Depression and anxiety are not normal parts of aging, and there is no age limit to sexual responsiveness (many older adults, including those with cognitive impairment, remain sexually active).",
-              "Complex grief affects up to 7% of geriatric patients; normal grief usually preserves feelings of self-worth, whereas pervasive hopelessness, helplessness, guilt, diminished pleasure, and suicidal ideation raise concern for a major depressive episode.",
+              "Complex grief affects up to 7% of geriatric patients overall, bereaved or not (an estimated 9% to 25% of bereaved older adults, p80); normal grief usually preserves feelings of self-worth, whereas pervasive hopelessness, helplessness, guilt, diminished pleasure, and suicidal ideation raise concern for a major depressive episode.",
               "Subjective loneliness (distress from a gap between desired and perceived social relationships) differs from objective social isolation, rises in the late 80s compared with ages 60 to 80, predicts depressive and anxiety symptoms, and in nine longitudinal studies of nearly 41,000 older adults predicted cognitive decline, MCI, and dementia (with increased amyloid-beta and tau burden observed in cognitively normal lonely elders).",
               "During the COVID-19 pandemic, older adults faced higher physical morbidity and mortality and greater social isolation, yet preliminary evidence indicated they were more resilient with fewer negative mental health outcomes than younger age groups."
             ]
@@ -24258,7 +24258,7 @@
             "title": "First-line & cardiorenal-proven noninsulin classes (p1576–1580)",
             "items": [
               "Metformin (widely recommended first-line oral agent unless contraindicated): decreases hepatic glucose production with minimal hypoglycemia; gastrointestinal discomfort is the most common side effect (less with extended-release). Contraindicated if estimated glomerular filtration rate (eGFR) is below 30 mL/min/1.73 m² or in progressive liver, kidney, or cardiac failure; avoid in unstable heart failure and during acute hospitalization for major illness risking reduced tissue perfusion because of rare lactic acidosis.",
-              "Sodium-glucose cotransporter 2 (SGLT-2) inhibitors (empagliflozin, canagliflozin, dapagliflozin): inhibit proximal tubular SGLT-2 (which accounts for 90% of glucose reabsorption); reduce cardiovascular disease events, benefit heart failure, and slow chronic kidney disease progression, with minimal hypoglycemia, weight reduction, and lower blood pressure. Contraindicated or avoided if estimated glomerular filtration rate (eGFR) is below 25 to 30 mL/min/1.73 m² (Table 99-11 lists below 25 to 30; text p1580 states contraindicated below 30 and at 30 to 60 'may be best to avoid until more data are available'; current practice (KDIGO 2024 rec 3.7.1): recommended in type 2 diabetes with CKD at an eGFR of 20 or more and continued below 20 unless not tolerated or dialysis starts); watch for genitourinary and genital yeast infections, polyuria, hyperkalemia, orthostatic hypotension, rare diabetic ketoacidosis (DKA) in type 2 diabetes (to which volume depletion may contribute in susceptible patients), and increased fractures with canagliflozin.",
+              "Sodium-glucose cotransporter 2 (SGLT-2) inhibitors (empagliflozin, canagliflozin, dapagliflozin): inhibit proximal tubular SGLT-2 (which accounts for 90% of glucose reabsorption); reduce cardiovascular disease events, benefit heart failure, and slow chronic kidney disease progression, with minimal hypoglycemia, weight reduction, and lower blood pressure. Contraindicated or avoided if estimated glomerular filtration rate (eGFR) is below 25 to 30 mL/min/1.73 m² (Table 99-11 lists below 25 to 30; text p1580 states contraindicated below 30 and at 30 to 60 'may be best to avoid until more data are available'; current practice (KDIGO 2024 rec 3.7.1): recommended in type 2 diabetes with CKD at an eGFR of 20 or more and continued below 20 unless not tolerated or kidney replacement therapy starts); watch for genitourinary and genital yeast infections, polyuria, orthostatic hypotension, rare diabetic ketoacidosis (DKA) in type 2 diabetes (to which volume depletion may contribute in susceptible patients), and increased fractures with canagliflozin. Table 99-11 also lists hyperkalemia, but SGLT-2 inhibitors do not induce hyperkalemia and reduce serious hyperkalemia (KDIGO 2024).",
               "Glucagon-like peptide-1 (GLP-1) receptor agonists (liraglutide, subcutaneous or oral semaglutide, dulaglutide): reduce cardiovascular disease events and may slow chronic kidney disease progression with minimal hypoglycemia. No renal dose adjustment is needed for liraglutide, semaglutide, or dulaglutide, but avoid exenatide and lixisenatide if estimated glomerular filtration rate (eGFR) is below 30 mL/min/1.73 m²; adverse effects include nausea, vomiting, weight loss (which may be undesirable in frail older adults), increased heart rate, possible acute pancreatitis, and rodent thyroid C-cell tumors (human relevance uncertain).",
               "DPP-4 (dipeptidyl peptidase-4) inhibitors (sitagliptin, saxagliptin, linagliptin, alogliptin): modest A1C lowering, minimal hypoglycemia, weight-neutral, OK in renal impairment; linagliptin needs no renal dose adjustment (adjust sitagliptin, saxagliptin, alogliptin); possible pancreatitis and possible HF hospitalization"
             ]

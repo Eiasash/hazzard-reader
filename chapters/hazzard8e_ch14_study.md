@@ -13,7 +13,7 @@ Study summary of Chapter 14; the book and the full chapter are the reference.
 - ACE (Acute Care for Elders) combines a supportive environment, interdisciplinary assessment, functional care and early discharge planning; ACE consultation applies its principles without a dedicated unit (p194-198).
 - In three randomized trials, ACE-unit patients left hospital with **less disability** and a shorter length of stay than with usual care, and were less likely to move to a skilled nursing facility (p194).
 - HELP (Hospital Elder Life Program) addresses cognition, sleep, mobility, vision, hearing, and hydration; the described target is adults aged **70 or older** with at least one delirium risk factor (p198).
-- HELP lowered the incidence of delirium by **40%** in a prospective matched comparison; delirium days and episodes also fell, but severity and recurrence did not (p198-199).
+- HELP lowered the incidence of delirium by what the chapter calls **40%** in a prospective matched comparison (**9.9%** against **15.0%** in patients aged 70 or older; matched odds ratio **0.60**, Inouye 1999); delirium days and episodes also fell, but severity and recurrence did not (p198-199).
 - NICHE (Nurses Improving Care for Health System Elders) develops nursing expertise through geriatric resource nurses and evidence-based care processes (p199).
 - Hospital VA (Veterans Affairs) STRIDE (Assisted Early Mobility for Hospitalized Older Veterans) provides supervised walking after early assessment; selection excludes patients for whom the protocol is unsuitable (p199-200).
 - Hospital VA STRIDE (Assisted Early Mobility for Hospitalized Older Veterans) begins with assessment within **24 hours** of admission, followed by supervised ambulation and education of patients and families about daily walking (p199).
@@ -67,7 +67,7 @@ Table 14-4 summarizes which models target a ward, a subgroup or people living in
 
 HELP is selected prevention. The chapter targets hospitalized adults aged **70 or older** with **at least one** delirium risk factor. Figure 14-4 links cognitive impairment to orientation, stimulation and social contact; sleep deprivation to a nonpharmacologic sleep routine; immobility to activity and fewer tethers; and visual or hearing impairment to effective use of aids. Oral volume repletion and feeding assistance address hydration and intake. The relevant intervention is the combination matched to this patient's risks. A brief orientation conversation alone is not the full program (p198).
 
-A trained interdisciplinary team identifies eligible patients, and a specialist trains and supervises volunteers delivering specific activities. Nurses, therapists, pharmacy, nutrition and other ward disciplines continue to provide their own clinical care. In the prospective matched comparison, the **incidence of delirium fell by 40%**. There were fewer delirium episodes and days, without a reduction in severity or recurrence in the comparison described. This is prevention evidence, not proof that an established episode will immediately resolve after HELP enrollment. A change in staffing or volunteer coverage can change how much of the prevention protocol actually reaches the patient (p198–199).
+A trained interdisciplinary team identifies eligible patients, and a specialist trains and supervises volunteers delivering specific activities. Nurses, therapists, pharmacy, nutrition and other ward disciplines continue to provide their own clinical care. In the prospective matched comparison, the **incidence of delirium fell from 15.0% to 9.9%** (matched odds ratio 0.60; the chapter calls it a 40% reduction). There were fewer delirium episodes and days, without a reduction in severity or recurrence in the comparison described. This is prevention evidence, not proof that an established episode will immediately resolve after HELP enrollment. A change in staffing or volunteer coverage can change how much of the prevention protocol actually reaches the patient (p198–199).
 
 NICHE has a different point of entry. The organization develops nurses with geriatric expertise, including geriatric resource nurses who can support colleagues and disseminate evidence-based care across units. Its effect is mediated by the nursing workforce and by clinical processes, not by admitting every patient to a special ward or scheduling a volunteer visit. For a hospital with widespread gaps in geriatric nursing practice, this may address the mechanism more directly than a small specialist unit. Assess whether staff retain the skills and whether bedside practice changes (p199).
 
@@ -142,7 +142,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **6. Which delirium outcomes did the HELP comparison improve?**
 
-<details><summary>Answer</summary>Delirium incidence fell by <strong>40%</strong>, and patients spent fewer days delirious with fewer total episodes. Severity and recurrence did not fall in that comparison. (p198–199)</details>
+<details><summary>Answer</summary>Delirium incidence fell from <strong>15.0% to 9.9%</strong> (matched odds ratio 0.60; the chapter rounds this to 40%), and patients spent fewer days delirious with fewer total episodes. Severity and recurrence did not fall in that comparison. (p198–199)</details>
 
 **7. Which model develops nursing expertise through resource nurses?**
 

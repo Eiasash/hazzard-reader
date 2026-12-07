@@ -54,7 +54,7 @@ The brief Confusion Assessment Method (bCAM) probes acute or fluctuating mental 
 | Attention | Cannot start because unwell, drowsy or inattentive | 2 |
 | Acute change or fluctuation in alertness, cognition, or other mental function, arising in past 2 weeks and still evident in past 24 hours | Absent or present | 0 or 4 |
 
-**RASS screening:** the panel says a nonzero score equals delirium. Treat this as the figure's screening shorthand, not a stand-alone diagnosis; the book's delirium chapter requires assessment of attention, acuity and cognitive change (Chapter 58, <a href="?chapter=58#p879">pp879</a>–<a href="?chapter=58#p880">880</a>). The abbreviated panel shows only part of the RASS scale.
+**RASS screening:** the panel says a nonzero score equals delirium. Treat this as the figure's screening shorthand, not a stand-alone diagnosis: RASS rates the level of consciousness, and in older ED patients a score other than 0 was **84%** sensitive and **88%** specific for delirium (Han et al., 2015); the book's delirium chapter requires assessment of attention, acuity and cognitive change (Chapter 58, <a href="?chapter=58#p879">pp879</a>–<a href="?chapter=58#p880">880</a>). The abbreviated panel shows only part of the RASS scale.
 
 <a href="?chapter=15#book-figure-15-2">Figure 15-2</a> — 4AT scoring and abbreviated RASS panel
 
