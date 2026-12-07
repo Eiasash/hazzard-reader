@@ -46,6 +46,7 @@ Study summary of Chapter 106; the book and the full chapter are the reference.
 
 > Current practice (not the book): Trimethoprim–sulfamethoxazole increases hyperkalemia risk with ACE (angiotensin-converting enzyme) inhibitors, ARBs (angiotensin receptor blockers) and ARNIs (angiotensin receptor–neprilysin inhibitors), especially with impaired kidney function. Review the indication, renal dose, potassium and interacting medicines. [AGS (American Geriatrics Society) Beers Criteria, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/).
 - Oral **fosfomycin 3 g as a single dose** is generally reserved for resistant pathogens or when other first-line drugs cannot be used, and should not be used for complicated UTI. (p1709)
+  > Current practice (not the book): For cystitis caused by ESBL-producing Enterobacterales, IDSA prefers nitrofurantoin, TMP-SMX (trimethoprim-sulfamethoxazole), pivmecillinam, gepotidacin, sulopenem or a single dose of an aminoglycoside; oral fosfomycin is an alternative only for ESBL-producing E. coli, because fosA genes, frequent in K. pneumoniae, may inactivate it. [IDSA guidance on antimicrobial-resistant gram-negative infections, 2026](https://www.idsociety.org/practice-guideline/amr-guidance/).
 <a id="p1711"></a>
 - For most older men with simple cystitis, **7 days** of therapy is adequate if symptoms respond promptly within **72 hours**, while carefully assessing for extension beyond the bladder. (pp1710–1711)
 
@@ -201,6 +202,8 @@ Near the end of life, ask whether evaluation or treatment can relieve a symptom 
 - Current practice (not the book): Trimethoprim–sulfamethoxazole increases hyperkalemia risk with ACE inhibitors, ARBs and ARNIs, especially with impaired kidney function; review the indication, renal dose, potassium and interacting medicines (AGS Beers Criteria, 2023).
 
 - **Fosfomycin 3 g** orally as one single dose is generally kept for resistant pathogens or for patients who cannot take the other first-line drugs; it should not be used for complicated UTI (<a href="?chapter=106#p1709">p1709</a>). *Asked June 2025.*
+
+- Current practice (not the book): for cystitis caused by ESBL-producing Enterobacterales, IDSA (2026) prefers nitrofurantoin, TMP-SMX, pivmecillinam, gepotidacin, sulopenem or a single aminoglycoside dose; oral fosfomycin is an alternative only for ESBL-producing E. coli (fosA genes, frequent in K. pneumoniae, may inactivate it).
 
 - Older men can have simple cystitis: for most, **7 days** of therapy is adequate if symptoms respond promptly, within **72 hours**, provided extension beyond the bladder is carefully looked for (<a href="?chapter=106#p1711">p1711</a>).
 
