@@ -60,7 +60,7 @@ Hazzard recommends iron supplementation for RLS when serum ferritin is **below 7
 
 > **Current practice: Iron thresholds in restless legs.** Check ferritin and transferrin saturation in clinically significant RLS. AASM guidance (a consensus good-practice statement) suggests oral or IV iron at **ferritin ≤75 µg/L or transferrin saturation <20%**, and only IV iron when ferritin is above 75 and up to 100 µg/L. The moderate–severe RLS trial permitting ferritin **75–300 µg/L** required **transferrin saturation <20%** in that range ([trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC5655783/), AASM 2025 RLS/PLMD guideline).
 
-<a href="?chapter=44#book-table-44-2">Table 44-2</a> includes pregabalin, carbidopa/levodopa and tramadol. Magnesium is absent. Hazzard lists dopamine agonists as the established treatment of choice and also discusses alpha-2-delta ligands for first-line treatment (<a href="?chapter=44#p652">pp652</a>–<a href="?chapter=44#p653">653</a>). Pregabalin and other alpha-2-delta ligands reduce sensory symptoms and may also help concurrent neuropathic pain. Renal impairment increases concern about accumulation and sedation. Levodopa is reserved for occasional symptoms because augmentation can make symptoms start earlier, become more intense or spread. Opioids are reserved for refractory RLS.
+<a href="?chapter=44#book-table-44-2">Table 44-2</a> includes pregabalin, carbidopa/levodopa and tramadol. Magnesium is absent. Hazzard says dopamine agonists have long been the treatment of choice but that recent guidelines suggest limiting their dose and considering alpha-2-delta ligands as first-line agents (<a href="?chapter=44#p652">pp652</a>–<a href="?chapter=44#p653">653</a>). Pregabalin and other alpha-2-delta ligands reduce sensory symptoms and may also help concurrent neuropathic pain. Renal impairment increases concern about accumulation and sedation. Levodopa is reserved for occasional symptoms because augmentation can make symptoms start earlier, become more intense or spread. Opioids are reserved for refractory RLS.
 
 > **Current practice: Pregabalin versus levodopa.** The AASM gives pregabalin a strong recommendation and suggests against standard use of levodopa. [AASM RLS guideline, recommendations 3 and 11](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/)
 
@@ -209,7 +209,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 
 - Current practice (not the book): check ferritin and transferrin saturation in clinically significant RLS; AASM 2025 guidance suggests oral or IV iron at ferritin ≤75 µg/L or transferrin saturation <20%, and only IV iron when ferritin is above 75 and up to 100 µg/L.
 
-- RLS drugs (Table 44-2): dopamine agonists are the established treatment of choice and alpha-2-delta ligands are also discussed for first-line treatment; levodopa only for occasional symptoms, opioids for refractory RLS; **magnesium is not listed** (<a href="?chapter=44#p652">p652</a>). *Asked May 2024.*
+- RLS drugs (Table 44-2): dopamine agonists have long been the treatment of choice, but recent guidelines suggest limiting their dose and considering alpha-2-delta ligands as first-line agents; levodopa only for occasional symptoms, opioids for refractory RLS; **magnesium is not listed** (<a href="?chapter=44#p652">p652</a>). *Asked May 2024.*
 
 - Current practice (not the book): the AASM RLS guideline gives pregabalin a strong recommendation and suggests against standard use of levodopa (recommendations 3 and 11).
 
@@ -223,7 +223,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 
 - To diagnose RBD, dream-enactment behavior must come with **REM sleep without atonia** on polysomnography (<a href="?chapter=44#p654">p654</a>).
 
-- Up to **90%** of patients who present with RBD develop another synucleinopathy over a **10- to 15-year** follow-up; RBD is often the **first manifestation of Parkinson disease** or dementia with Lewy bodies (<a href="?chapter=44#p654">p654</a>). *Asked September 2024.*
+- Up to **90%** of patients who present with RBD develop another synucleinopathy over a **10- to 15-year** follow-up (Harrison 22e, p. 218: half within 12 years of onset, more than 90% by 25 years); RBD is often the **first manifestation of Parkinson disease** or dementia with Lewy bodies (<a href="?chapter=44#p654">p654</a>). *Asked September 2024.*
 
 - RBD precipitants: SSRIs, venlafaxine, mirtazapine and other antidepressants **except bupropion**; consider tapering them or switching to bupropion (<a href="?chapter=44#p655">p655</a>). *Asked June 2025.*
 

@@ -228,6 +228,8 @@ Supportive medical management is critical for patients with GN, in particular ma
 
 NS is defined as the presence of nephrotic range proteinuria (> 3 g/day), hypoalbuminemia, edema, and dyslipidemia. It is caused by different diseases affecting primarily the glomerular structure, in particular podocytes and the slit diaphragm that spans between the foot processes of podocytes. Thus, patients with NS always have glomerular and podocyte damage detected on kidney biopsy. Patients in all age groups can develop NS and the incidence and prevalence of NS in older adults is not clear. NS is likely to be missed in older adults who often have edema and low serum albumin caused by other etiologies. Minimal change disease (MCD) is most common in children and has a second peak in adults older than age 50. DN may be the most common cause of NS in adults.
 
+> *[sic — nephrotic-range proteinuria is more than 3.5 g/day, with serum albumin below 3.5 g/dL (Harrison 22e, p. 2357).]*
+
 ### Pathophysiology (Classification)
 
 The differential diagnosis in older adult patients presenting with NS includes most diseases that are seen in younger adults. A kidney biopsy may be needed to define the cause of NS and estimate the degree of fibrosis in this age group, and thereby greatly aid in focusing the diagnostic evaluation and in planning treatment. Many clinicians recommend deferring additional laboratory or imaging procedures until the histopathologic diagnosis of NS has been made by renal biopsy.

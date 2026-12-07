@@ -30,6 +30,8 @@ The sense of hearing is unequalled by our other sensory modalities in terms of i
 
 2. Men develop ARHL earlier than women. Family history and specific genes increase risk for presbycusis. Over 55% of ARHL in older patients can be attributed to heritability.
 
+> *[sic — the chapter's own text (p. 490) gives the Framingham estimate as about 55%; a heritability figure describes variation in a population, not the share of patients with a genetic cause.]*
+
 3. Diabetes mellitus and cardiovascular disease, two of the most common comorbidities seen in older adults, promote hearing loss and cochlear pathology.
 
 4. Pure tone audiometry, tympanometry, acoustic reflex measurements, and word recognition scores are the most common methods for hearing assessment.

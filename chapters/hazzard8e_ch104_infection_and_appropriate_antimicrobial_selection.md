@@ -156,6 +156,8 @@ Guideline-driven therapy for CDI does not differ specifically by age, but the ri
 
 > **Recurrence prevention after CDI.** The antibody discussed above was given with treatment for active CDI to reduce recurrence in selected patients. The AGA guidance of 30 June 2026 advises against giving oral vancomycin to prevent CDI simply because a patient with a resolved episode needs systemic antibiotics for another infection. [AGA, Best Practice Advice 12](https://doi.org/10.1016/j.cgh.2026.05.007).
 
+> Current practice (not the book): bezlotoxumab, the antitoxin B antibody, was given during antibiotic treatment of active CDI to patients at high risk of recurrence (Harrison 22e, p. 1085), not before a later antibiotic course; it is now listed as discontinued in the FDA Drug Shortages database (accessed 07.12.2026).
+
 ### Tuberculosis
 
 Advanced age is a long-established, major risk factor for clinical tuberculosis. Fever, night sweats, cough, and hemoptysis are less likely to be present than in young adults; older adults are more likely to present with nonspecific symptoms of dizziness, generalized pain, or mental “dullness.” Older adults are more likely to have widespread lung infiltrates, whereas young adults are more likely to have isolated upper lobe infiltrates/cavities, and older adults are more likely to have evidence of malnutrition (ie, reduced serum albumin).

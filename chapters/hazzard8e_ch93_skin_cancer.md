@@ -188,6 +188,8 @@ Treatment of nodal disease with keratinocyte carcinoma If keratinocyte carcinoma
 
 Systemic therapy for BCC Systemic therapy should be considered for patients who have exhausted other therapeutic modalities. Although a few trials have reported that SCC responds to systemic cytotoxic therapy, there is currently no standard accepted systemic treatment for SCC, though PD-1 inhibitors are gaining in popularity. BCCs, on the other hand, have two accepted systemic therapeutic options: vismodegib and sonidegib.
 
+> Current practice (not the book): cemiplimab, a PD-1 antibody, has become the systemic therapy of choice for advanced cutaneous SCC (tumor regression in 47% of patients with advanced disease), and it can be offered for BCC that progresses after hedgehog-inhibitor therapy — Harrison 22e, p. 608.
+
 Vismodegib (brand name Erivedge) and sonidegib (brand name Odomzo) are Hh pathway inhibitors that bind and inhibit smoothened (SMO). Erivedge was approved by the FDA in 2012 and Odomzo in 2015. Both drugs are indicated for the treatment of metastatic BCC or locally advanced inoperable BCC in patients who are not candidates for RT. Vismodegib’s reported objective response rates approach 33% for metastatic disease and 48% for
 
 <a id="p1463"></a>**[p. 1463]**

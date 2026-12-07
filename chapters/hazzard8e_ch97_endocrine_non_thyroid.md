@@ -416,6 +416,8 @@ Guidelines for surgery in older patients with primary hyperparathyroidism are su
 - **Skeletal**: bone mineral density by DXA T-score < −2.5 at any site (lumbar spine, total hip/femoral neck, and radius); clinical or radiographic vertebral compression fracture (especially with minimal trauma history)
 - **Renal**: creatinine clearance < 60 mL/min; 24-hour urine calcium > 400 mg/24 h (nephrolithiasis risk); radiographic nephrolithiasis or nephrocalcinosis (by x-ray, ultrasound, or CT)
 
+> Current practice (not the book): current surgical criteria for asymptomatic primary hyperparathyroidism use a 24-hour urine calcium above 300 mg/day in men or 250 mg/day in women with increased stone risk on biochemical stone-risk analysis, and add age below 50 — Harrison 22e, Table 422-2, p. 3278.
+
 CT, computed tomography; DXA, dual energy x-ray absorptiometry.
 
 > **Current surgical thresholds.** The Fifth International Workshop uses a T-score of minus 2.5 or lower and 24-hour urinary calcium above 250 mg in women or 300 mg in men, whereas Table 97-10 above reflects the earlier Fourth International Workshop thresholds. [Fifth International Workshop, 2022, Table 2](https://doi.org/10.1002/jbmr.4677).
