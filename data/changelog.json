@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v501",
+      "date": "2026-12-07",
+      "changes": [
+        "Explanations rewritten to teach: Pain Management; Frailty"
+      ]
+    },
+    {
       "version": "v500",
       "date": "2026-12-07",
       "changes": [

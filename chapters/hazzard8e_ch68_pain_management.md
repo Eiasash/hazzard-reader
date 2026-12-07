@@ -120,7 +120,7 @@ Lastly, changes in the pulmonary systems such as decreased elasticity of the lun
 
 > *Table 68-4 — Multidimensional pain scales for pain measurement (printed p. 1059).*
 
-> Current practice (not the book): The [Brief Pain Inventory short form](https://www.mdanderson.org/research/departments-labs-institutes/departments-divisions/symptom-research/symptom-assessment-tools/brief-pain-inventory.html) rates pain intensity from 0 to 10. [WOMAC 3.1](https://womac.com/womac/) asks 24 questions about pain, stiffness and physical function.
+> Current practice (not the book): The [Brief Pain Inventory short form](https://www.mdanderson.org/research/departments-labs-institutes/departments-divisions/symptom-research/symptom-assessment-tools/brief-pain-inventory.html) rates pain intensity from 0 to 10 ([Reed et al., J Pain, 2024](https://pubmed.ncbi.nlm.nih.gov/37544394/)). [WOMAC 3.1](https://womac.com/womac/) asks 24 questions about pain, stiffness and physical function.
 
 <a id="p1060"></a>**[p. 1060]**
 
@@ -144,9 +144,13 @@ For patients with moderate acute or chronic pain that has failed to respond to c
 
 Despite the number of different opioid medications, they generally possess similar mechanisms of action and pharmacokinetics. The mechanism of opioid medications in alleviating pain is mediated by their binding to opioid receptors in the central nervous system to inhibit the ascending pain pathway. In terms of pharmacokinetics, opioids are rapidly absorbed in the gut and then undergo a high rate of first pass metabolism in the liver, where they are conjugated and form metabolites. Opioids then vary in their distribution due to their differing protein affinity, and lastly are excreted via bile to feces or via the kidneys. As discussed above, older adults may be prone to side effects of opioids due to slower gastrointestinal transit time associated with aging and risk of increased gastric pH due to concurrent use of proton pump inhibitors or antacids. In addition, the increased adipose tissue and decreased lean body mass and total body water leads to changes in drug distribution and a longer time for elimination. Thus, with any opioid medication, older patients are at risk for side effects such as central nervous system depression, sedation, respiratory depression, and constipation. Because of the increased risk of side effects in older adults, it is recommended to start opioids at a lower dose, about 25% to 50% of the dose given to younger patients. The CDC recommends carefully evaluating a patient for benefits and risks of opioid doses beyond more than 50 morphine milligram equivalents per day (MME/day) and avoiding doses more than 90 MME/day.
 
+> Current practice (not the book): the 2016 CDC guideline used “50 MME or more” and “90 MME or more” per day; the 2022 CDC guideline replaces the 90 MME/day limit with avoiding increases above levels likely to yield diminishing returns, asks clinicians to pause and reassess before increasing to 50 MME/day or more, and to offer naloxone at that level. [CDC clinical practice guideline for prescribing opioids for pain, MMWR Recomm Rep 2022;71(3), recommendations 4 and 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC9639433/).
+
 <a id="p1061"></a>**[p. 1061]**
 
 ![Table 68-6](hazzard8e_ch68_table68-6_p1061.webp)
+
+> *[sic — Table 68-6 prints “May act as an antidepressant at the kappa receptor”; the buprenorphine label describes an antagonist at the kappa-opioid receptors.]* [Butrans prescribing information, section 12.1](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=butrans).
 
 > *Table 68-6 reproduced as a page image (printed p. 1061) — the grid did not extract reliably as text for this fast build.*
 
@@ -174,6 +178,8 @@ NSAIDs work to reduce pain by reversibly inhibiting the activity of cyclooxygena
 
 COX-2, on the other hand, is present throughout the body in lower concentrations and is expressed in response to injury and inflammation. Utilization of NSAIDs that selectively target and inhibit COX-2 enzymes, such as celecoxib (Celebrex), can effectively reduce inflammation and pain, while sparing patients from the organ toxicity associated with other NSAIDs. However, COX-2-selective NSAIDs are not risk-free and, similar to nonselective COX-inhibiting NSAIDs are associated with increased risk for cardiovascular events.
 
+> Current practice (not the book): COX-2-selective drugs do not appear to lower the risk of nephrotoxicity compared with nonselective NSAIDs (Harrison 22e, p. 97), and the 2023 AGS Beers Criteria avoid oral and parenteral NSAIDs, COX-2-selective included, when CrCl is below 30 mL/min (Table 6). [AGS Beers Criteria, 2023](https://doi.org/10.1111/jgs.18372).
+
 For older adults at risk for adverse events associated with systemic NSAIDs, topical agents such as diclofenac 1% gel, represent a safe form of an anti-inflammatory treatment that can be massaged onto intact skin overlying painful areas, such as joints affected by osteoarthritis or other inflammatory conditions.
 
 ### Other Adjunct Medications For Chronic Pain
@@ -184,6 +190,8 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 
 ![Table 68-7](hazzard8e_ch68_table68-7_p1063.webp)
 
+> *[sic — Table 68-7's ketorolac doses are the under-65 injection maximum (120 mg/day) and an oral 60 mg/day; the US labels limit oral ketorolac to 40 mg/day, injection to 60 mg/day at age 65 or older, and combined use to 5 days.]* [Ketorolac tromethamine prescribing information](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ketorolac+tromethamine).
+
 > *Table 68-7 reproduced as a page image (printed p. 1063) — the grid did not extract reliably as text for this fast build.*
 
 <span id="ch68-renal-neuropathy" data-reader-metadata="exam"></span>
@@ -191,6 +199,8 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 ![Table 68-8](hazzard8e_ch68_table68-8_p1063.webp)
 
 > Current practice (not the book): Table 68-8 prints “contraindicated in those with renal impairment” for gabapentinoids. US gabapentin and pregabalin labels instead specify dose adjustment by creatinine clearance, with separate dialysis instructions. [Gabapentin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd7adad2-e2f5-4b43-90a4-522bce0be5b3) · [Pregabalin prescribing information, 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021446s046%2C022488s022lbl.pdf).
+
+> Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding baclofen when eGFR is below 60 mL/min because of encephalopathy requiring hospitalization (Table 6). [AGS Beers Criteria, 2023](https://doi.org/10.1111/jgs.18372).
 
 > *Table 68-8 reproduced as a page image (printed p. 1063) — the grid did not extract reliably as text for this fast build.*
 
