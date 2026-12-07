@@ -3010,7 +3010,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "ההגדרה התפקודית תלויה בהשפעת הירידה הקוגניטיבית על פעולות היומיום ועל הבטיחות. הליכה עצמאית מאפשרת שוטטות ועלולה דווקא להגביר את הצורך בהשגחה.\n**תשושת נפש. אובדן הדרך, השריפה וההזנחה מעידים על פגיעה בשיפוט וביכולת להתנהל בבטחה לאורך היממה.**\n\n**א. תשושת נפש.** הפגיעה ניכרת גם ברחצה ובהלבשה, והסכנה חוזרת בכמה מצבים שונים.\n**ב. תשושה עם תלות ב־IADL.** קניות ובישול הן פעולות מורכבות, אך כאן גם הטיפול העצמי והבטיחות נפגעו.\n**ג. סיעודית בשל הצורך בהשגחה.** לא מתוארת מגבלת ניידות קשה או תלות גופנית כרונית שמסבירה את התמונה.\n**ד. סיווג לפי MMSE.** ציון יחיד אינו מתאר שוטטות, שיפוט במטבח או תפקוד בבית.\n\nאסמכתא · משרד הבריאות, נוהל 0.2.1, הגדרות 4–6, עמ׳ 2.",
+    "explanation": "ההגדרה התפקודית תלויה בהשפעת הירידה הקוגניטיבית על פעולות היומיום ועל הבטיחות. הליכה עצמאית מאפשרת שוטטות ועלולה דווקא להגביר את הצורך בהשגחה.\n**תשושת נפש. אובדן הדרך, השריפה וההזנחה מעידים על פגיעה בשיפוט וביכולת להתנהל בבטחה לאורך היממה.**\n\n**א. תשושת נפש.** הפגיעה ניכרת גם ברחצה ובהלבשה, והסכנה חוזרת בכמה מצבים שונים.\n**ב. תשושה עם תלות בפעולות יומיום מורכבות.** קניות ובישול הן פעולות מורכבות. כאן נפגעו גם פעולות בסיסיות כגון רחצה ולבוש, והמטופלת זקוקה להשגחה למניעת סכנה.\n**ג. סיעודית בשל הצורך בהשגחה.** לא מתוארת מגבלת ניידות קשה או תלות גופנית כרונית שמסבירה את התמונה.\n**ד. סיווג לפי מבחן מיני־מנטל (MMSE).** ציון במבחן קוגניטיבי אינו מתאר לבדו את סכנת השוטטות או השריפה ואת יכולתה לדאוג לעצמה בבית.\n\nאסמכתא · משרד הבריאות, נוהל 0.2.1, הגדרות 4–6, עמ׳ 2.",
     "ref": "משרד הבריאות: בחירת מוסד האשפוז המתאים לקשיש",
     "images": [],
     "topic": 35,
@@ -3034,7 +3034,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". תשושה עם תלות ב־IADL.** קניות ובישול הן פעולות מורכבות, אך כאן גם הטיפול העצמי והבטיחות נפגעו."
+          "body": ". תשושה עם תלות בפעולות יומיום מורכבות.** קניות ובישול הן פעולות מורכבות. כאן נפגעו גם פעולות בסיסיות כגון רחצה ולבוש, והמטופלת זקוקה להשגחה למניעת סכנה."
         }
       ],
       [
@@ -3048,7 +3048,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". סיווג לפי MMSE.** ציון יחיד אינו מתאר שוטטות, שיפוט במטבח או תפקוד בבית."
+          "body": ". סיווג לפי מבחן מיני־מנטל (MMSE).** ציון במבחן קוגניטיבי אינו מתאר לבדו את סכנת השוטטות או השריפה ואת יכולתה לדאוג לעצמה בבית."
         }
       ]
     ],
@@ -8036,7 +8036,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "Loss of appetite calls for a search for reversible barriers to eating. **Review the medicines, and withdraw or substitute an appetite-suppressing drug when clinically appropriate.**\n\n**A. Remove drugs that impair appetite** — This addresses a possible cause directly. Also ask who helps her obtain and eat meals and what she hopes treatment will achieve.\n**B. Give high-calorie supplements between meals** — Timing can matter when supplementation is indicated for documented undernutrition. Routine supplements for anorexia alone may increase weight without improving function or survival.\n**C. Give megestrol acetate** — Any average weight benefit is small, while thromboembolism, edema and death are important risks.\n**D. Give mirtazapine as a stimulant** — It can increase appetite during treatment for depression. Evidence is weak for prescribing it solely to promote weight gain in a patient without an identified depressive illness.\n\nReference · American Geriatrics Society, Choosing Wisely, Ten Things (2014), recommendations on anorexia/cachexia and medication review. Hazzard 8e, pp. 409–410 and 427–429. Newer: Revised AGS Choosing Wisely Item 8 explicitly advises discontinuing medications that may interfere with eating and providing appealing food (AGS Choosing Wisely, revised 2015, maintained on HealthinAging.org).",
+    "explanation": "Loss of appetite calls for a search for reversible barriers to eating. **Review the medicines, and withdraw or substitute an appetite-suppressing drug when clinically appropriate.**\n\n**A. Remove drugs that impair appetite** — This addresses a possible cause directly. Also ask who helps her obtain and eat meals and what she hopes treatment will achieve.\n**B. Give high-calorie supplements between meals** — Timing can matter when supplementation is indicated for documented undernutrition. Routine supplements for anorexia alone may increase weight without improving function or survival.\n**C. Give megestrol acetate** — Any average weight benefit is small, while thromboembolism, edema and death are important risks.\n**D. Give mirtazapine as a stimulant** — It can increase appetite during treatment for depression. Evidence is weak for prescribing it solely to promote weight gain in a patient without an identified depressive illness.\n\nReference · American Geriatrics Society, Choosing Wisely, Ten Things (2014), recommendations on anorexia/cachexia and medication review. Hazzard 8e, pp. 409–410 and 427–429. Revised 2015 recommendation 8.",
     "ref": "Choosing Wisely",
     "images": [],
     "topic": 9,
@@ -8110,7 +8110,7 @@
         ]
       },
       {
-        "text": "\nReference · American Geriatrics Society, Choosing Wisely, Ten Things (2014), recommendations on anorexia/cachexia and medication review. Hazzard 8e, pp. 409–410 and 427–429. Newer: Revised AGS Choosing Wisely Item 8 explicitly advises discontinuing medications that may interfere with eating and providing appealing food (AGS Choosing Wisely, revised 2015, maintained on HealthinAging.org)."
+        "text": "\nReference · American Geriatrics Society, Choosing Wisely, Ten Things (2014), recommendations on anorexia/cachexia and medication review. Hazzard 8e, pp. 409–410 and 427–429. Revised 2015 recommendation 8."
       }
     ]
   },
@@ -12178,7 +12178,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "The Functional Independence Measure (FIM) scores motor and cognitive domains separately from 1 (total assistance) to 7 (complete independence) to guide safe discharge planning. Because this patient reached modified independence (score 6) in transfers and walking while remaining at maximal assistance (score 2) in comprehension, social interaction, and problem solving, **he requires supervision due to the gap between his motor and cognitive abilities**.\n\n**A. Unchanged cognition warrants continued rehabilitation.** His cognitive subtotal actually rose slightly from 10 to 12, and continued inpatient rehabilitation depends on realistic goals and participation rather than an isolated cognitive score.\n**B. Supervision for the motor–cognitive gap.** Independent ambulation combined with impaired problem solving and safety awareness creates a high risk of wandering, falls, or unsafe decisions without supervision.\n**C. The total score defines nursing status.** A composite score of 70 blends strong mobility with severe cognitive and lower-body dressing deficits and cannot by itself define nursing-care status.\n**D. Better mobility means overall independence.** Reaching score 6 in mobility does not ensure safe judgment or independent personal care.\n\nReference · CMS IRF-PAI Training Manual, Functional Independence Measure (FIM) levels of function.",
+    "explanation": "The Functional Independence Measure (FIM) rates each activity from 1 for total assistance to 7 for complete independence. He reaches modified independence in walking and transfers but still needs maximal help with comprehension, social interaction and problem solving. **Discharge planning must provide supervision for safety as well as hands-on help with personal care.**\n\n**A. Unchanged cognition warrants continued rehabilitation.** His cognitive subtotal actually rose slightly from 10 to 12, and continued inpatient rehabilitation depends on realistic goals and participation rather than an isolated cognitive score.\n**B. Supervision for the motor–cognitive gap.** Independent ambulation combined with impaired problem solving and safety awareness creates a high risk of wandering, falls, or unsafe decisions without supervision.\n**C. The total score defines nursing status.** A composite score of 70 blends strong mobility with severe cognitive and lower-body dressing deficits and cannot by itself define nursing-care status.\n**D. Better mobility means overall independence.** Reaching score 6 in mobility does not ensure safe judgment or independent personal care.\n\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing (2011), pp. 111–117.",
     "ref": "FIM",
     "images": [],
     "topic": 36,
@@ -12225,7 +12225,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The Functional Independence Measure (FIM) scores motor and cognitive domains separately from 1 (total assistance) to 7 (complete independence) to guide safe discharge planning. Because this patient reached modified independence (score 6) in transfers and walking while remaining at maximal assistance (score 2) in comprehension, social interaction, and problem solving, **he requires supervision due to the gap between his motor and cognitive abilities**.\n"
+        "text": "The Functional Independence Measure (FIM) rates each activity from 1 for total assistance to 7 for complete independence. He reaches modified independence in walking and transfers but still needs maximal help with comprehension, social interaction and problem solving. **Discharge planning must provide supervision for safety as well as hands-on help with personal care.**\n"
       },
       {
         "options": [
@@ -12248,7 +12248,7 @@
         ]
       },
       {
-        "text": "\nReference · CMS IRF-PAI Training Manual, Functional Independence Measure (FIM) levels of function."
+        "text": "\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing (2011), pp. 111–117."
       }
     ]
   },
@@ -14944,7 +14944,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "לאחר ניתוח מעריכים אם קיימת מחלה חריפה המונעת מאמץ ואם המטופל מסוגל להשתתף בתהליך השיקומי. **ניתן לקבלו למחלקה שיקומית בתנאי שמצבו הרפואי יציב והוא מסכים ומשתף פעולה**, בעוד שאם זיהום פעיל מונע מאמץ ממתינים להתייצבות קלינית ומעריכים מחדש.\n\n**א. סיעוד מורכב בלבד בגלל פצע לחץ.** פצע בדרגה 3 דורש טיפול והפחתת לחץ, אך אינו שולל שיקום אם ניתן להתאמן בלי לפגוע בריפויו.\n**ב. גמילה מזונדה כתנאי לקבלה.** ניתן לשקם מטופל המוזן בזונדה כאשר מצבו יציב וההזנה אינה מפריעה לתוכנית השיקום.\n**ג. המתנה להתנרמלות מדדי דלקת.** דחייה מוצדקת כאשר זיהום חריף מונע מאמץ שיקומי, אך רמות CRP ולויקוציטים עשויות להישאר מוגברות גם לאחר התייצבות קלינית ואינן תנאי סף מחייב.\n**ד. קבלה בהסכמה ובשיתוף פעולה.** בהנחה של יציבות רפואית, בודקים אם שיתוף הפעולה מספיק להשגת יעדים מעשיים ומתאימים את התוכנית ליכולתו.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.2–5.4, עמ׳ 4.\n\nKey note: סעיף 5.2 בחוזר מינהל רפואה 4/2009 קובע הערכה חוזרת לאחר חלוף מחלה חריפה המונעת מאמץ שיקומי, ואינו דורש חזרה של מדדי הדלקת לערכים תקינים כתנאי סף.",
+    "explanation": "לאחר ניתוח בודקים אם מחלה חריפה מונעת מאמץ, אם המטופל מסכים לטיפול ואם הוא יכול להשתתף בו. פצע לחץ והזנה בזונדה אינם קובעים לבדם את מסגרת ההמשך.\n\n**ניתן לקבלו לשיקום כשהוא יציב ומסוגל לשתף פעולה במידה המאפשרת תרגול. אם זיהום חריף מונע מאמץ, דוחים את ההעברה ובודקים אותו שוב לאחר התייצבותו.**\n\n**א. סיעוד מורכב בלבד בגלל פצע לחץ.** פצע בדרגה 3 דורש טיפול והפחתת לחץ, אך אינו שולל שיקום אם ניתן להתאמן בלי לפגוע בריפויו.\n**ב. גמילה מזונדה כתנאי לקבלה.** ניתן לשקם מטופל המוזן בזונדה כאשר מצבו יציב וההזנה אינה מפריעה לתוכנית השיקום.\n**ג. המתנה עד להתנרמלות מדדי הדלקת.** זיהום חריף המונע מאמץ מצדיק דחייה. ריכוז החלבון המגיב לדלקת (CRP) וספירת הליקוציטים עשויים להישאר מוגברים גם כשהמטופל כבר מסוגל להתאמן.\n**ד. קבלה בהסכמה ובשיתוף פעולה.** בהנחה של יציבות רפואית, בודקים אם שיתוף הפעולה מספיק להשגת יעדים מעשיים ומתאימים את התוכנית ליכולתו.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.2–5.4, עמ׳ 4.\n\nKey note: ההתאמה לשיקום נבחנת מחדש כאשר חולפת המחלה החריפה המונעת מאמץ. אין דרישה שמדדי הדלקת יחזרו לטווח התקין לפני קבלה לשיקום.",
     "ref": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
     "images": [],
     "topic": 36,
@@ -14987,7 +14987,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". המתנה להתנרמלות מדדי דלקת.** דחייה מוצדקת כאשר זיהום חריף מונע מאמץ שיקומי, אך רמות CRP ולויקוציטים עשויות להישאר מוגברות גם לאחר התייצבות קלינית ואינן תנאי סף מחייב."
+          "body": ". המתנה עד להתנרמלות מדדי הדלקת.** זיהום חריף המונע מאמץ מצדיק דחייה. ריכוז החלבון המגיב לדלקת (CRP) וספירת הליקוציטים עשויים להישאר מוגברים גם כשהמטופל כבר מסוגל להתאמן."
         }
       ],
       [
@@ -15000,7 +15000,7 @@
     ],
     "explanationParts": [
       {
-        "text": "לאחר ניתוח מעריכים אם קיימת מחלה חריפה המונעת מאמץ ואם המטופל מסוגל להשתתף בתהליך השיקומי. **ניתן לקבלו למחלקה שיקומית בתנאי שמצבו הרפואי יציב והוא מסכים ומשתף פעולה**, בעוד שאם זיהום פעיל מונע מאמץ ממתינים להתייצבות קלינית ומעריכים מחדש.\n"
+        "text": "לאחר ניתוח בודקים אם מחלה חריפה מונעת מאמץ, אם המטופל מסכים לטיפול ואם הוא יכול להשתתף בו. פצע לחץ והזנה בזונדה אינם קובעים לבדם את מסגרת ההמשך.\n\n**ניתן לקבלו לשיקום כשהוא יציב ומסוגל לשתף פעולה במידה המאפשרת תרגול. אם זיהום חריף מונע מאמץ, דוחים את ההעברה ובודקים אותו שוב לאחר התייצבותו.**\n"
       },
       {
         "options": [
@@ -15023,7 +15023,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.2–5.4, עמ׳ 4.\n\nKey note: סעיף 5.2 בחוזר מינהל רפואה 4/2009 קובע הערכה חוזרת לאחר חלוף מחלה חריפה המונעת מאמץ שיקומי, ואינו דורש חזרה של מדדי הדלקת לערכים תקינים כתנאי סף."
+        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.2–5.4, עמ׳ 4.\n\nKey note: ההתאמה לשיקום נבחנת מחדש כאשר חולפת המחלה החריפה המונעת מאמץ. אין דרישה שמדדי הדלקת יחזרו לטווח התקין לפני קבלה לשיקום."
       }
     ]
   },
@@ -184043,7 +184043,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Hip fracture and surgical fixation commonly cause substantial hidden and overt blood loss, producing acute normocytic anemia further accentuated by perioperative fluid shifts. **Postoperative anemia is the most likely cause of hemoglobin 8.5 g/dL on admission to rehabilitation.**\n\n**A. Myelodysplastic syndrome.** Isolated normocytic postoperative anemia with normal white blood cell and platelet counts gives little reason to suspect MDS.\n**B. Anemia of chronic disease.** He has no chronic inflammatory illness, and recent hip fracture surgery provides a direct acute explanation.\n**C. Postoperative anemia.** The timing after fracture fixation, normocytic MCV (88 fL), and normal iron/vitamin indices fit perioperative blood loss and hemodilution.\n**D. Iron-deficiency anemia.** Normal ferritin (145 ng/mL), transferrin, and serum iron argue against preexisting iron deficiency as the primary cause.\n\nReference · Halm et al., J Orthop Trauma 2004;18:369–374.",
+    "explanation": "Hip fracture and surgical fixation commonly cause substantial hidden and overt blood loss, producing acute normocytic anemia further accentuated by perioperative fluid shifts. **Postoperative anemia is the most likely cause of hemoglobin 8.5 g/dL on admission to rehabilitation.**\n\n**A. Myelodysplastic syndrome.** Isolated normocytic postoperative anemia with normal white blood cell and platelet counts gives little reason to suspect a primary marrow disorder.\n**B. Anemia of chronic disease.** He has no chronic inflammatory illness, and recent hip fracture surgery provides a direct acute explanation.\n**C. Postoperative anemia.** The timing after fracture fixation, normal mean corpuscular volume (88 fL), and normal iron/vitamin indices fit perioperative blood loss and hemodilution.\n**D. Iron-deficiency anemia.** The iron indices do not demonstrate iron deficiency, although postoperative inflammation can raise ferritin. The timing and blood-cell pattern favor perioperative loss.\n\nReference · Halm et al., J Orthop Trauma 2004;18:369–374.",
     "ref": "GRS — Hematology",
     "images": [],
     "topic": 25,
@@ -184140,7 +184140,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Myelodysplastic syndrome.** Isolated normocytic postoperative anemia with normal white blood cell and platelet counts gives little reason to suspect MDS."
+          "body": ". Myelodysplastic syndrome.** Isolated normocytic postoperative anemia with normal white blood cell and platelet counts gives little reason to suspect a primary marrow disorder."
         }
       ],
       [
@@ -184154,14 +184154,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Postoperative anemia.** The timing after fracture fixation, normocytic MCV (88 fL), and normal iron/vitamin indices fit perioperative blood loss and hemodilution."
+          "body": ". Postoperative anemia.** The timing after fracture fixation, normal mean corpuscular volume (88 fL), and normal iron/vitamin indices fit perioperative blood loss and hemodilution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Iron-deficiency anemia.** Normal ferritin (145 ng/mL), transferrin, and serum iron argue against preexisting iron deficiency as the primary cause."
+          "body": ". Iron-deficiency anemia.** The iron indices do not demonstrate iron deficiency, although postoperative inflammation can raise ferritin. The timing and blood-cell pattern favor perioperative loss."
         }
       ]
     ],
@@ -185027,7 +185027,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "לצורך השמה במחלקת תשושי נפש בודקים כיצד פגיעה קוגניטיבית קבועה משפיעה על תפקודו ובטיחותו של אדם מתהלך. MMSE של 18 לבדו אינו קובע את המסגרת.\n**המטופל המתהלך, מסרב להתרחץ ויוצא בלי לדעת לשוב מדגים אובדן התמצאות שמחייב הכוונה והשגחה.**\n\n**א. מרותק למיטה, צועק ואינו שולט בסוגרים.** ריתוק למיטה מכוון להערכה סיעודית גופנית. צעקות או מתן תרופה אנטי־פסיכוטית אינן מגדירות מחלקה לתשושי נפש.\n**ב. שוטטות וסירוב להתרחץ.** השילוב מדגים פגיעה בטיפול העצמי וסכנת היעלמות אצל אדם נייד.\n**ג. חוסר התמצאות עם שיתוף פעולה.** קושי בהתמצאות כשלעצמו אינו מתאר תלות נרחבת או צורך בהשגחה בכל שעות היממה.\n**ד. החמרה חדה והזיות.** יש לברר דליריום או גורם חריף אחר לפני שקובעים סיווג לטווח ארוך.\n\nאסמכתא · משרד הבריאות, נוהל 0.2.1, הגדרה 6, עמ׳ 2. חוזר 26/2010, סעיף 3, הבהרה 1.",
+    "explanation": "קביעת התאמה למחלקת תשושי נפש נשענת על השפעתה של ירידה קוגניטיבית מתמשכת על התפקוד והבטיחות של אדם מתהלך. ציון של 18 במבחן מיני־מנטל להערכת המצב הקוגניטיבי (MMSE) אינו מספיק לקביעת מסגרת.\n\n**המטופל המתהלך, מסרב להתרחץ ויוצא בלי לדעת כיצד לשוב זקוק להכוונה ולהשגחה.**\n\n**א. מרותק למיטה, צועק ואינו שולט בסוגרים.** ריתוק למיטה מכוון להערכה סיעודית גופנית. צעקות או מתן תרופה אנטי־פסיכוטית אינן מגדירות מחלקה לתשושי נפש.\n**ב. שוטטות וסירוב להתרחץ.** השילוב מדגים פגיעה בטיפול העצמי וסכנת היעלמות אצל אדם נייד.\n**ג. חוסר התמצאות עם שיתוף פעולה.** קושי בהתמצאות כשלעצמו אינו מתאר תלות נרחבת או צורך בהשגחה בכל שעות היממה.\n**ד. החמרה חדה והזיות.** יש לברר דליריום או גורם חריף אחר לפני שקובעים סיווג לטווח ארוך.\n\nאסמכתא · משרד הבריאות, נוהל 0.2.1, הגדרה 6, עמ׳ 2. חוזר 26/2010, סעיף 3, הבהרה 1.",
     "ref": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
     "images": [],
     "topic": 35,
@@ -185071,7 +185071,7 @@
     ],
     "explanationParts": [
       {
-        "text": "לצורך השמה במחלקת תשושי נפש בודקים כיצד פגיעה קוגניטיבית קבועה משפיעה על תפקודו ובטיחותו של אדם מתהלך. MMSE של 18 לבדו אינו קובע את המסגרת.\n**המטופל המתהלך, מסרב להתרחץ ויוצא בלי לדעת לשוב מדגים אובדן התמצאות שמחייב הכוונה והשגחה.**\n"
+        "text": "קביעת התאמה למחלקת תשושי נפש נשענת על השפעתה של ירידה קוגניטיבית מתמשכת על התפקוד והבטיחות של אדם מתהלך. ציון של 18 במבחן מיני־מנטל להערכת המצב הקוגניטיבי (MMSE) אינו מספיק לקביעת מסגרת.\n\n**המטופל המתהלך, מסרב להתרחץ ויוצא בלי לדעת כיצד לשוב זקוק להכוונה ולהשגחה.**\n"
       },
       {
         "options": [
@@ -185655,7 +185655,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "שבר בכתף עלול לפגוע בניידות גם כשהרגליים תקינות. הקיבוע מונע מהמטופלת להחזיק כרגיל את מקל ארבע הנקודות, והיא זקוקה כעת לעזרה בפעולות שביצעה לבדה.\n\n**אם אין בבית מי שיכול לסייע לה בבטחה, היא מתאימה לשיקום באשפוז. אפשר כבר בזמן הקיבוע לתרגל ניידות וטיפול עצמי בדרך חלופית.**\n\n**א. רק שבר ברגל מצדיק שיקום באשפוז.** ההתוויה נובעת מאובדן ניידות ועצמאות ומהצורך בטיפול. גם שבר בזרוע שמחזיקה את אביזר ההליכה יכול לגרום לכך.\n**ב. סיעוד עד להחלמת השבר.** אפשר להתחיל בתרגול מותאם ובהתאמת אביזר ניידות תוך שמירה על הוראות האורתופד.\n**ג. טיפול קבוע ב־CPAP שולל שיקום.** הטיפול בדום נשימה מוכר ויציב. לא מתוארת מחלה נשימתית חריפה שמונעת מאמץ.\n**ד. היעדר תמיכה ביתית מצדיק אשפוז.** כשהיא נזקקת לעזרה ואין מטפל זמין, אי אפשר להסתמך על שיקום בבית לצורך מעברים, ניידות וטיפול עצמי בטוחים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1–5.3 ו־7.1, עמ׳ 3–4, 6.",
+    "explanation": "שבר בכתף עלול לפגוע בניידות גם כשהרגליים תקינות. הקיבוע מונע מהמטופלת להחזיק כרגיל את מקל ארבע הנקודות, והיא זקוקה כעת לעזרה בפעולות שביצעה לבדה.\n\n**אם אין בבית מי שיכול לסייע לה בבטחה, היא מתאימה לשיקום באשפוז. אפשר כבר בזמן הקיבוע לתרגל ניידות וטיפול עצמי בדרך חלופית.**\n\n**א. רק שבר ברגל מצדיק שיקום באשפוז.** ההתוויה נובעת מאובדן ניידות ועצמאות ומהצורך בטיפול. גם שבר בזרוע שמחזיקה את אביזר ההליכה יכול לגרום לכך.\n**ב. סיעוד עד להחלמת השבר.** אפשר להתחיל בתרגול מותאם ובהתאמת אביזר ניידות תוך שמירה על הוראות האורתופד.\n**ג. טיפול בלחץ אוויר חיובי רציף (CPAP) שולל שיקום.** המטופלת משתמשת בו בקביעות לטיפול בדום נשימה בשינה. לא מתוארת מחלה נשימתית חריפה המונעת מאמץ שיקומי.\n**ד. היעדר תמיכה ביתית מצדיק אשפוז.** כשהיא נזקקת לעזרה ואין מטפל זמין, אי אפשר להסתמך על שיקום בבית לצורך מעברים, ניידות וטיפול עצמי בטוחים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009, סעיפים 5.1–5.3 ו־7.1, עמ׳ 3–4, 6.",
     "ref": "חוזר משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
     "images": [],
     "topic": 36,
@@ -185686,7 +185686,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". טיפול קבוע ב־CPAP שולל שיקום.** הטיפול בדום נשימה מוכר ויציב. לא מתוארת מחלה נשימתית חריפה שמונעת מאמץ."
+          "body": ". טיפול בלחץ אוויר חיובי רציף (CPAP) שולל שיקום.** המטופלת משתמשת בו בקביעות לטיפול בדום נשימה בשינה. לא מתוארת מחלה נשימתית חריפה המונעת מאמץ שיקומי."
         }
       ],
       [
@@ -187503,7 +187503,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Hydralazine can induce a lupus-like syndrome with joint symptoms and serosal inflammation. A pericardial rub makes the chest pain particularly relevant to that pattern.\n\n**Systemic lupus erythematosus is the best fit among the diagnoses, with drug-induced lupus suspected here.** Hydralazine was introduced before the arthralgia and pericardial findings.\n\n**A. Dermatomyositis.** Proximal muscle weakness and characteristic skin findings would point to inflammatory myopathy. Neither is described.\n**B. Systemic lupus erythematosus.** Joint pain and suspected pericarditis after hydralazine exposure support evaluation for a drug-induced lupus syndrome.\n**C. Polymyalgia rheumatica.** Shoulder or hip-girdle aching and stiffness fit PMR, but pericardial inflammation after hydralazine points elsewhere.\n**D. Felty syndrome.** This usually arises with longstanding rheumatoid arthritis, neutropenia, and often splenomegaly. The history supplies none of that pattern.\n\nReference · Hazzard 8e, pp. 1592, 1600, 1613, 1624–1625.",
+    "explanation": "Hydralazine can induce a lupus-like syndrome with joint symptoms and serosal inflammation. A pericardial rub makes the chest pain particularly relevant to that pattern.\n\n**A lupus-like syndrome caused by hydralazine can explain the joint symptoms and pericarditis.** Hydralazine was introduced before the arthralgia and pericardial findings.\n\n**A. Dermatomyositis.** Proximal muscle weakness and characteristic skin findings would point to inflammatory myopathy. Neither is described.\n**B. Systemic lupus erythematosus.** Joint pain and suspected pericarditis after hydralazine exposure support evaluation for a drug-induced lupus syndrome.\n**C. Polymyalgia rheumatica.** Shoulder or hip-girdle aching and stiffness fit polymyalgia rheumatica, but pericardial inflammation after hydralazine points elsewhere.\n**D. Felty syndrome.** This usually arises with longstanding rheumatoid arthritis, neutropenia, and often splenomegaly. The history supplies none of that pattern.\n\nReference · Hazzard 8e, pp. 1592, 1600, 1613, 1624–1625.",
     "ref": "GRS — Rheumatology + Heart Failure",
     "images": [
       "data/mcq/images/a741abc09513ed08a0bc.png"
@@ -187536,7 +187536,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Polymyalgia rheumatica.** Shoulder or hip-girdle aching and stiffness fit PMR, but pericardial inflammation after hydralazine points elsewhere."
+          "body": ". Polymyalgia rheumatica.** Shoulder or hip-girdle aching and stiffness fit polymyalgia rheumatica, but pericardial inflammation after hydralazine points elsewhere."
         }
       ],
       [
@@ -187549,7 +187549,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Hydralazine can induce a lupus-like syndrome with joint symptoms and serosal inflammation. A pericardial rub makes the chest pain particularly relevant to that pattern.\n\n**Systemic lupus erythematosus is the best fit among the diagnoses, with drug-induced lupus suspected here.** Hydralazine was introduced before the arthralgia and pericardial findings.\n"
+        "text": "Hydralazine can induce a lupus-like syndrome with joint symptoms and serosal inflammation. A pericardial rub makes the chest pain particularly relevant to that pattern.\n\n**A lupus-like syndrome caused by hydralazine can explain the joint symptoms and pericarditis.** Hydralazine was introduced before the arthralgia and pericardial findings.\n"
       },
       {
         "options": [
@@ -188067,7 +188067,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Normal cognitive and psychosocial aging preserves crystallized verbal abilities while showing wide individual variation in social attitudes and beliefs. **None of these four traits is a universal feature of normal aging**, as vocabulary is preserved and social or religious patterns vary substantially across individuals.\n\n**A. Declining vocabulary.** Vocabulary, comprehension, and crystallized verbal knowledge are preserved in normal aging, even if spontaneous word retrieval slows slightly.\n**B. Greater influence of first impressions.** Social information processing varies widely among older adults and cannot be generalized as a universal aging change.\n**C. Strengthening of religious belief.** Religiosity reflects cohort, culture, and life history rather than an inevitable consequence of aging.\n**D. Tendency toward isolation.** Older adults often selectively narrow networks to meaningful relationships, but social isolation is not normal aging and warrants assessment for depression or sensory barriers.\n\nReference · Hazzard 8e, pp. 66–68, 854, Table 57-1.\n\nKey note: Vocabulary is preserved in normal aging (Hazzard 8e, p. 854, Table 57-1), and none of the four listed traits is a universal expectation of normal aging.",
+    "explanation": "Normal cognitive and psychosocial aging preserves crystallized verbal abilities while showing wide individual variation in social attitudes and beliefs. **Declining vocabulary, social isolation and a particular belief pattern should not be assumed to be normal consequences of aging**, as vocabulary is preserved and social or religious patterns vary substantially across individuals.\n\n**A. Declining vocabulary.** Vocabulary, comprehension, and crystallized verbal knowledge are preserved in normal aging, even if spontaneous word retrieval slows slightly.\n**B. Greater influence of first impressions.** Social information processing varies widely among older adults and cannot be generalized as a universal aging change.\n**C. Strengthening of religious belief.** Religiosity reflects cohort, culture, and life history rather than an inevitable consequence of aging.\n**D. Tendency toward isolation.** Older adults often selectively narrow networks to meaningful relationships, but social isolation is not normal aging and warrants assessment for depression or sensory barriers.\n\nReference · Hazzard 8e, pp. 66–68, 854, Table 57-1.\n\nKey note: Vocabulary is preserved in normal aging (Hazzard 8e, p. 854, Table 57-1), even though spontaneous word retrieval can slow. Social network size can shrink without loss of meaningful relationships.",
     "ref": "GRS — Psychology of Aging",
     "images": [],
     "topic": 0,
@@ -188111,7 +188111,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Normal cognitive and psychosocial aging preserves crystallized verbal abilities while showing wide individual variation in social attitudes and beliefs. **None of these four traits is a universal feature of normal aging**, as vocabulary is preserved and social or religious patterns vary substantially across individuals.\n"
+        "text": "Normal cognitive and psychosocial aging preserves crystallized verbal abilities while showing wide individual variation in social attitudes and beliefs. **Declining vocabulary, social isolation and a particular belief pattern should not be assumed to be normal consequences of aging**, as vocabulary is preserved and social or religious patterns vary substantially across individuals.\n"
       },
       {
         "options": [
@@ -188134,7 +188134,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 66–68, 854, Table 57-1.\n\nKey note: Vocabulary is preserved in normal aging (Hazzard 8e, p. 854, Table 57-1), and none of the four listed traits is a universal expectation of normal aging."
+        "text": "\nReference · Hazzard 8e, pp. 66–68, 854, Table 57-1.\n\nKey note: Vocabulary is preserved in normal aging (Hazzard 8e, p. 854, Table 57-1), even though spontaneous word retrieval can slow. Social network size can shrink without loss of meaningful relationships."
       }
     ]
   },
@@ -188967,7 +188967,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Cardiac amyloidosis is an infiltrative cardiomyopathy (often wild-type transthyretin amyloidosis in older adults) in which amyloid fibrils also deposit in extracardiac soft tissues years before heart failure manifests. **Carpal tunnel syndrome—especially when bilateral—is the principal clinical red flag** pointing toward cardiac amyloidosis.\n\n**A. Ejection fraction of 40%.** Mildly reduced EF is nonspecific and common in ischemic or hypertensive heart disease, whereas cardiac amyloidosis classically presents with HFpEF and thickened ventricular walls.\n**B. Female sex.** Cardiac amyloidosis can occur in women, but wild-type TTR amyloidosis predominates in older men, so female sex is not a specific clue.\n**C. Carpal tunnel syndrome.** Amyloid deposition in the carpal tunnel frequently precedes cardiomyopathy by years and is a classic extracardiac clue alongside atrial fibrillation and heart failure.\n**D. Normal BNP.** Natriuretic peptides are typically disproportionately elevated in cardiac amyloidosis; a normal BNP argues against rather than for the diagnosis.\n\nReference · Hazzard 8e, p. 1171. ACC cardiac amyloidosis consensus (2023), Table 1.\n\nKey note: Carpal tunnel syndrome is the recognized extracardiac red flag for cardiac amyloidosis, whereas EF 40%, female sex, and a normal BNP are not specific clues (Hazzard 8e, p. 1171; ACC cardiac amyloidosis consensus 2023, Table 1).",
+    "explanation": "Cardiac amyloidosis is an infiltrative cardiomyopathy (often wild-type transthyretin amyloidosis in older adults) in which amyloid fibrils also deposit in extracardiac soft tissues years before heart failure manifests. **Carpal tunnel syndrome—especially when bilateral—is the principal clinical red flag** pointing toward cardiac amyloidosis.\n\n**A. Ejection fraction of 40%.** Reduced left ventricular ejection fraction is nonspecific and common in ischemic or hypertensive heart disease, whereas cardiac amyloidosis classically presents with heart failure with preserved ejection fraction and thickened ventricular walls.\n**B. Female sex.** Cardiac amyloidosis can occur in women, but wild-type transthyretin amyloidosis predominates in older men, so female sex is not a specific clue.\n**C. Carpal tunnel syndrome.** Amyloid deposition in the carpal tunnel frequently precedes cardiomyopathy by years and is a classic extracardiac clue alongside atrial fibrillation and heart failure.\n**D. Normal B-type natriuretic peptide (BNP).** Natriuretic peptides are typically disproportionately elevated in cardiac amyloidosis; a normal BNP argues against rather than for the diagnosis.\n\nReference · Hazzard 8e, p. 1171. ACC cardiac amyloidosis consensus (2023), Table 1.\n\nKey note: Carpal tunnel syndrome is the recognized extracardiac red flag for cardiac amyloidosis, whereas a reduced ejection fraction, female sex and a normal natriuretic peptide level do not specifically indicate amyloid infiltration.",
     "ref": "GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -188984,14 +188984,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ejection fraction of 40%.** Mildly reduced EF is nonspecific and common in ischemic or hypertensive heart disease, whereas cardiac amyloidosis classically presents with HFpEF and thickened ventricular walls."
+          "body": ". Ejection fraction of 40%.** Reduced left ventricular ejection fraction is nonspecific and common in ischemic or hypertensive heart disease, whereas cardiac amyloidosis classically presents with heart failure with preserved ejection fraction and thickened ventricular walls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Female sex.** Cardiac amyloidosis can occur in women, but wild-type TTR amyloidosis predominates in older men, so female sex is not a specific clue."
+          "body": ". Female sex.** Cardiac amyloidosis can occur in women, but wild-type transthyretin amyloidosis predominates in older men, so female sex is not a specific clue."
         }
       ],
       [
@@ -189005,7 +189005,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Normal BNP.** Natriuretic peptides are typically disproportionately elevated in cardiac amyloidosis; a normal BNP argues against rather than for the diagnosis."
+          "body": ". Normal B-type natriuretic peptide (BNP).** Natriuretic peptides are typically disproportionately elevated in cardiac amyloidosis; a normal BNP argues against rather than for the diagnosis."
         }
       ]
     ],
@@ -189034,7 +189034,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1171. ACC cardiac amyloidosis consensus (2023), Table 1.\n\nKey note: Carpal tunnel syndrome is the recognized extracardiac red flag for cardiac amyloidosis, whereas EF 40%, female sex, and a normal BNP are not specific clues (Hazzard 8e, p. 1171; ACC cardiac amyloidosis consensus 2023, Table 1)."
+        "text": "\nReference · Hazzard 8e, p. 1171. ACC cardiac amyloidosis consensus (2023), Table 1.\n\nKey note: Carpal tunnel syndrome is the recognized extracardiac red flag for cardiac amyloidosis, whereas a reduced ejection fraction, female sex and a normal natriuretic peptide level do not specifically indicate amyloid infiltration."
       }
     ]
   },
@@ -189054,7 +189054,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "An antihypertensive can also treat a condition that raises cardiovascular risk. **For hypertension after myocardial infarction, an ACE inhibitor is an appropriate pairing**, especially with left ventricular dysfunction.\n\n**A. Diabetes and beta blockers** — Diabetes alone does not favor beta blockade. A separate cardiac indication can justify it, and beta blockade may mask adrenergic warnings of hypoglycemia.\n**B. Chronic kidney disease and diuretics** — A diuretic can help volume overload. Kidney disease alone does not specify a diuretic, and albuminuric disease favors an ACE inhibitor or ARB.\n**C. Heart failure and calcium-channel blockers** — These drugs are not a class treatment for systolic heart failure. Verapamil and diltiazem can worsen reduced contractility.\n**D. Prior infarction and ACE inhibitors** — Renin–angiotensin blockade lowers pressure and supports secondary prevention in coronary disease with hypertension. Monitor creatinine and potassium.\n\nReference · AHA/ACC Chronic Coronary Disease Guideline (2023), section 4.3.3, renin–angiotensin–aldosterone inhibitors, doi:10.1161/CIR.0000000000001168.",
+    "explanation": "An antihypertensive can also treat a condition that raises cardiovascular risk. **For hypertension after myocardial infarction, an angiotensin-converting enzyme (ACE) inhibitor is appropriate**, especially with left ventricular dysfunction.\n\n**A. Diabetes and beta blockers** — Diabetes alone does not favor beta blockade. A separate cardiac indication can justify it, and beta blockade may mask adrenergic warnings of hypoglycemia.\n**B. Chronic kidney disease and diuretics** — A diuretic can help volume overload. Kidney disease alone does not specify a diuretic, and albuminuric disease favors an ACE inhibitor or angiotensin receptor blocker.\n**C. Heart failure and calcium-channel blockers** — These drugs are not a class treatment for systolic heart failure. Verapamil and diltiazem can worsen reduced contractility.\n**D. Prior infarction and ACE inhibitors** — Renin–angiotensin blockade lowers pressure and supports secondary prevention in coronary disease with hypertension. Monitor creatinine and potassium.\n\nReference · AHA/ACC Chronic Coronary Disease Guideline (2023), section 4.3.3, renin–angiotensin–aldosterone inhibitors, doi:10.1161/CIR.0000000000001168.",
     "ref": "GRS — Hypertension — Table 1",
     "images": [],
     "topic": 19,
@@ -189078,7 +189078,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chronic kidney disease and diuretics** — A diuretic can help volume overload. Kidney disease alone does not specify a diuretic, and albuminuric disease favors an ACE inhibitor or ARB."
+          "body": ". Chronic kidney disease and diuretics** — A diuretic can help volume overload. Kidney disease alone does not specify a diuretic, and albuminuric disease favors an ACE inhibitor or angiotensin receptor blocker."
         }
       ],
       [
@@ -189098,7 +189098,7 @@
     ],
     "explanationParts": [
       {
-        "text": "An antihypertensive can also treat a condition that raises cardiovascular risk. **For hypertension after myocardial infarction, an ACE inhibitor is an appropriate pairing**, especially with left ventricular dysfunction.\n"
+        "text": "An antihypertensive can also treat a condition that raises cardiovascular risk. **For hypertension after myocardial infarction, an angiotensin-converting enzyme (ACE) inhibitor is appropriate**, especially with left ventricular dysfunction.\n"
       },
       {
         "options": [
@@ -189327,7 +189327,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Chronic kidney disease reduces endogenous erythropoietin production, causing a normocytic anemia whose management depends on hemoglobin severity, symptoms, and iron status. **This stable patient has likely CKD-related anemia at hemoglobin 11.1 g/dL and does not require pharmacologic anemia therapy at this stage.**\n\n**A. Start erythropoietin.** With mild, asymptomatic anemia above 10 g/dL, initiating an erythropoiesis-stimulating agent is not indicated and carries cardiovascular and thrombotic risks.\n**B. Give intravenous iron.** Low serum iron with low transferrin and elevated ferritin (354 ng/mL) reflects inflammation/CKD rather than depleted iron stores.\n**C. CKD anemia requiring observation without medication.** With hemoglobin 11.1 g/dL, normal B12 and folate, and stable renal function, monitoring is appropriate.\n**D. Perform bone marrow biopsy.** Preserved white cell and platelet counts without suspicious smear findings offer no indication for marrow examination.\n\nReference · KDIGO 2026 Anemia in CKD, executive summary, Figure 5, pp. 51–52.",
+    "explanation": "Chronic kidney disease (CKD) reduces endogenous erythropoietin production, causing a normocytic anemia whose management depends on hemoglobin severity, symptoms, and iron status. **This stable patient has likely CKD-related anemia at hemoglobin 11.1 g/dL and does not require pharmacologic anemia therapy at this stage.**\n\n**A. Start erythropoietin.** At 11.1 g/dL with no reported anemia-related symptoms, starting an erythropoiesis-stimulating agent is not justified. Individualize that decision if symptoms or transfusion risk increase.\n**B. Give intravenous iron.** Low serum iron with low transferrin and ferritin of 354 ng/mL supports restricted iron availability during CKD or inflammation. Check transferrin saturation and trends before deciding whether iron is needed.\n**C. CKD anemia requiring observation without medication.** With hemoglobin 11.1 g/dL, normal B12 and folate, and stable renal function, monitoring is appropriate.\n**D. Perform bone marrow biopsy.** Preserved white cell and platelet counts without suspicious smear findings offer no indication for marrow examination.\n\nReference · KDIGO 2026 Anemia in CKD, executive summary, Figure 5, pp. 51–52.",
     "ref": "GRS — Nephrology — Chronic Kidney Disease",
     "images": [],
     "topic": 25,
@@ -189427,14 +189427,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start erythropoietin.** With mild, asymptomatic anemia above 10 g/dL, initiating an erythropoiesis-stimulating agent is not indicated and carries cardiovascular and thrombotic risks."
+          "body": ". Start erythropoietin.** At 11.1 g/dL with no reported anemia-related symptoms, starting an erythropoiesis-stimulating agent is not justified. Individualize that decision if symptoms or transfusion risk increase."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Give intravenous iron.** Low serum iron with low transferrin and elevated ferritin (354 ng/mL) reflects inflammation/CKD rather than depleted iron stores."
+          "body": ". Give intravenous iron.** Low serum iron with low transferrin and ferritin of 354 ng/mL supports restricted iron availability during CKD or inflammation. Check transferrin saturation and trends before deciding whether iron is needed."
         }
       ],
       [
@@ -189454,7 +189454,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Chronic kidney disease reduces endogenous erythropoietin production, causing a normocytic anemia whose management depends on hemoglobin severity, symptoms, and iron status. **This stable patient has likely CKD-related anemia at hemoglobin 11.1 g/dL and does not require pharmacologic anemia therapy at this stage.**\n"
+        "text": "Chronic kidney disease (CKD) reduces endogenous erythropoietin production, causing a normocytic anemia whose management depends on hemoglobin severity, symptoms, and iron status. **This stable patient has likely CKD-related anemia at hemoglobin 11.1 g/dL and does not require pharmacologic anemia therapy at this stage.**\n"
       },
       {
         "options": [
@@ -190684,7 +190684,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Androgen deprivation suppresses testosterone signaling and can control metastatic prostate cancer. **Discuss potential memory changes and a possible increase in dementia risk, an association reported in observational cohorts.**\n\n**A. Cure in about half** — A tumor or PSA response can last for a time. Metastatic disease commonly progresses despite continued androgen suppression.\n**B. Possible increase in dementia risk** — Discuss the uncertainty with someone who is cognitively intact and monitor for change. Observational associations cannot by themselves prove that treatment causes dementia.\n**C. Lower blood pressure** — Hypotension is not a characteristic intended or expected effect of androgen suppression. Consider bone health, metabolic and cardiovascular risk during follow-up.\n**D. Secondary polycythemia** — Androgen deprivation may lower hemoglobin. Excess red-cell production is associated with testosterone exposure, the opposite hormonal setting.\n\nReference · Hazzard 8e, pp. 1390, 1416–1417 · Dementia cohort (PMID 31268539) and prospective erythropoiesis study (PMID 30325657).",
+    "explanation": "Androgen deprivation suppresses testosterone signaling and can control metastatic prostate cancer. **Discuss potential memory changes and a possible increase in dementia risk, an association reported in observational cohorts.**\n\n**A. Cure in about half** — A tumor or prostate-specific antigen response can last for a time. Metastatic disease commonly progresses despite continued androgen suppression.\n**B. Possible increase in dementia risk** — Discuss the uncertainty with someone who is cognitively intact and monitor for change. Observational associations cannot by themselves prove that treatment causes dementia.\n**C. Lower blood pressure** — Hypotension is not a characteristic intended or expected effect of androgen suppression. Consider bone health, metabolic and cardiovascular risk during follow-up.\n**D. Secondary polycythemia** — Androgen deprivation may lower hemoglobin. Excess red-cell production is associated with testosterone exposure, the opposite hormonal setting.\n\nReference · Hazzard 8e, pp. 1390, 1416–1417 · Dementia cohort (PMID 31268539) and prospective erythropoiesis study (PMID 30325657).",
     "ref": "GRS — Oncology",
     "images": [],
     "topic": 26,
@@ -190701,7 +190701,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cure in about half** — A tumor or PSA response can last for a time. Metastatic disease commonly progresses despite continued androgen suppression."
+          "body": ". Cure in about half** — A tumor or prostate-specific antigen response can last for a time. Metastatic disease commonly progresses despite continued androgen suppression."
         }
       ],
       [
@@ -191220,7 +191220,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Proton-pump inhibitors suppress gastric acid. Recognized adverse effects and associations include interstitial nephritis, enteric infection, and fractures with prolonged exposure.\n\n**Worsening COPD is the exception.** Exacerbation of underlying airflow obstruction lacks the established class warning that applies to the other three conditions.\n\n**A. Worsening COPD.** COPD exacerbation is not a recognized class toxicity comparable to the renal, infectious, and bone risks in these choices.\n**B. Renal failure.** PPI-associated acute tubulointerstitial nephritis can cause a decline in renal function.\n**C. C. difficile infection.** Acid suppression is associated with increased risk of C. difficile-associated diarrhea, especially in hospitalized patients.\n**D. Bone fractures.** Long-term or high-dose PPI use is associated with increased risk of hip, wrist, or spine fractures.\n\nReference · Hazzard 8e, pp. 1287, 1322–1323. FDA Protonix oral prescribing information, §§5.2–5.4.",
+    "explanation": "Proton-pump inhibitors (PPIs) suppress gastric acid. Recognized adverse effects and associations include interstitial nephritis, enteric infection, and fractures with prolonged exposure.\n\n**An exacerbation of chronic obstructive pulmonary disease (COPD) is not a characteristic drug toxicity.** Exacerbation of underlying airflow obstruction lacks the established class warning that applies to the other three conditions.\n\n**A. Worsening COPD.** COPD exacerbation is not a recognized class toxicity comparable to the renal, infectious, and bone risks during prolonged acid suppression.\n**B. Renal failure.** PPI-associated acute tubulointerstitial nephritis can cause a decline in renal function.\n**C. Clostridioides difficile infection.** Acid suppression is associated with increased risk of C. difficile-associated diarrhea, especially in hospitalized patients.\n**D. Bone fractures.** Long-term or high-dose PPI use is associated with increased risk of hip, wrist, or spine fractures.\n\nReference · Hazzard 8e, pp. 1287, 1322–1323. FDA Protonix oral prescribing information, §§5.2–5.4.",
     "ref": "GRS — Gastroenterology — Gastroesophageal Reflux",
     "images": [],
     "topic": 8,
@@ -191237,7 +191237,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Worsening COPD.** COPD exacerbation is not a recognized class toxicity comparable to the renal, infectious, and bone risks in these choices."
+          "body": ". Worsening COPD.** COPD exacerbation is not a recognized class toxicity comparable to the renal, infectious, and bone risks during prolonged acid suppression."
         }
       ],
       [
@@ -191251,7 +191251,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". C. difficile infection.** Acid suppression is associated with increased risk of C. difficile-associated diarrhea, especially in hospitalized patients."
+          "body": ". Clostridioides difficile infection.** Acid suppression is associated with increased risk of C. difficile-associated diarrhea, especially in hospitalized patients."
         }
       ],
       [
@@ -191264,7 +191264,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Proton-pump inhibitors suppress gastric acid. Recognized adverse effects and associations include interstitial nephritis, enteric infection, and fractures with prolonged exposure.\n\n**Worsening COPD is the exception.** Exacerbation of underlying airflow obstruction lacks the established class warning that applies to the other three conditions.\n"
+        "text": "Proton-pump inhibitors (PPIs) suppress gastric acid. Recognized adverse effects and associations include interstitial nephritis, enteric infection, and fractures with prolonged exposure.\n\n**An exacerbation of chronic obstructive pulmonary disease (COPD) is not a characteristic drug toxicity.** Exacerbation of underlying airflow obstruction lacks the established class warning that applies to the other three conditions.\n"
       },
       {
         "options": [
@@ -192584,7 +192584,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "אשפוז במחלקה לסיעוד מורכב מיועד לאדם עם תלות קשה וקבועה בתפקוד היום־יומי ועם בעיה רפואית הדורשת טיפול וניטור מתמשכים. פצע לחץ עמוק עשוי ליצור צורך כזה.\n\n**החולה עם פרפלגיה ופצע לחץ סקרלי שעומקו מוסתר מתאים ביותר להערכת סיעוד מורכב.** בפצע כזה יש אובדן רקמה בעובי מלא, אך רקמת הנמק מסתירה את היקף הפגיעה. הסיווג בפועל נקבע לפי התפקוד, המצב הרפואי וצורכי הטיפול.\n\n**א. גסטרוסטום וצנתר שתן.** שני האביזרים יכולים להימצא גם אצל חולה סיעודי יציב. לא תוארה בעיה רפואית נוספת הדורשת ניטור מתמשך.\n**ב. ריתוק למיטה אחרי ניתוח.** אצל מי שהיה עצמאי לפני הניתוח יש לברר אם הירידה זמנית ואם מתאים שיקום לאחר התייצבות רפואית.\n**ג. הנשמה דרך טרכאוסטום.** אם נדרשת הנשמה ממושכת, מסגרת האשפוז המתאימה היא מחלקה להנשמה ממושכת.\n**ד. פרפלגיה ופצע לחץ סקרלי.** השילוב של מגבלת ניידות קשה ופצע עמוק הזקוק לטיפול ממושך תומך בהערכת התאמה למחלקה לסיעוד מורכב.\n\nאסמכתא · משרד הבריאות, איך לבחור מוסד אשפוז סיעודי, סעיף התאמת מוסד אשפוז וטבלת רמת התפקוד, שורות סיעודי מורכב, שיקום רפואי ומונשם לטווח ארוך.",
+    "explanation": "אשפוז במחלקה לסיעוד מורכב מיועד לאדם עם תלות קשה וקבועה בתפקוד היום־יומי ועם בעיה רפואית הדורשת טיפול וניטור מתמשכים. פצע לחץ עמוק עשוי ליצור צורך כזה.\n\n**החולה עם פרפלגיה ופצע לחץ סקרלי שעומקו מוסתר מתאים ביותר להערכת סיעוד מורכב.** בפצע כזה יש אובדן רקמה בעובי מלא, אך רקמת הנמק מסתירה את היקף הפגיעה. הסיווג בפועל נקבע לפי התפקוד, המצב הרפואי וצורכי הטיפול.\n\n**א. גסטרוסטום וצנתר שתן.** שני האביזרים יכולים להימצא גם אצל חולה סיעודי יציב. לא תוארה בעיה רפואית נוספת הדורשת ניטור מתמשך.\n**ב. ריתוק למיטה אחרי ניתוח.** אצל מי שהיה עצמאי לפני הניתוח יש לברר אם הירידה זמנית ואם מתאים שיקום לאחר התייצבות רפואית.\n**ג. הנשמה דרך טרכאוסטום.** אם נדרשת הנשמה ממושכת, מסגרת האשפוז המתאימה היא מחלקה להנשמה ממושכת.\n**ד. פרפלגיה ופצע לחץ סקרלי.** פצע עמוק שרקמת נמק מסתירה את קרקעיתו עשוי לדרוש טיפול מיומן ומתמשך. יש לברר גם אם קיימת תלות סיעודית קבועה. פרפלגיה לבדה אינה קובעת זאת.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.2 ו־5, עמ׳ 2–3. Hazzard 8e, pp. 687–688.",
     "ref": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
     "images": [],
     "topic": 10,
@@ -192622,7 +192622,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". פרפלגיה ופצע לחץ סקרלי.** השילוב של מגבלת ניידות קשה ופצע עמוק הזקוק לטיפול ממושך תומך בהערכת התאמה למחלקה לסיעוד מורכב."
+          "body": ". פרפלגיה ופצע לחץ סקרלי.** פצע עמוק שרקמת נמק מסתירה את קרקעיתו עשוי לדרוש טיפול מיומן ומתמשך. יש לברר גם אם קיימת תלות סיעודית קבועה. פרפלגיה לבדה אינה קובעת זאת."
         }
       ]
     ],
@@ -192651,7 +192651,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, איך לבחור מוסד אשפוז סיעודי, סעיף התאמת מוסד אשפוז וטבלת רמת התפקוד, שורות סיעודי מורכב, שיקום רפואי ומונשם לטווח ארוך."
+        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.2 ו־5, עמ׳ 2–3. Hazzard 8e, pp. 687–688."
       }
     ]
   },
@@ -192671,7 +192671,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Acute gout flares are driven by monosodium urate crystal inflammation and in older adults are treated with short courses of systemic corticosteroids, low-dose colchicine, or cautious NSAIDs depending on comorbidities. **Systemic corticosteroids for 5 to 10 days (with or without tapering) are an effective option for polyarticular gout.**\n\n**A. Systemic steroids for 5 to 10 days with tapering.** Oral prednisone treats multi-joint flares when intra-articular injection is impractical; ACR guidance supports 5 to 10 days at full dose followed by stopping, or 2 to 5 days at full dose followed by a 7- to 10-day taper.\n**B. Colchicine 0.5 mg four times daily, reduced for diarrhea.** High-dose regimens titrated to gastrointestinal toxicity are outdated and hazardous, especially with renal impairment; low-dose flare regimens are preferred.\n**C. Prefer febuxostat over allopurinol in ischemic heart disease.** Allopurinol remains first-line urate-lowering therapy, and cardiovascular safety concerns make ischemic heart disease a reason against preferring febuxostat.\n**D. Nonselective NSAIDs are more effective than selective NSAIDs.** Both have comparable efficacy for gout flares, and drug choice in older adults depends on renal, gastrointestinal, and cardiovascular safety.\n\nReference · Harrison 21e, ch. 372, p. 2864. ACR gout guidelines, 2012 and 2020.",
+    "explanation": "Acute gout flares are driven by monosodium urate crystal inflammation and in older adults are treated with short courses of systemic corticosteroids, low-dose colchicine, or cautious use of nonsteroidal anti-inflammatory drugs (NSAIDs) depending on comorbidities. **A short course of oral corticosteroids can treat a polyarticular gout flare. The duration depends on whether the course includes a taper.**\n\n**A. Systemic steroids for 5 to 10 days with tapering.** Oral prednisone treats multi-joint flares when intra-articular injection is impractical; two regimens are 5 to 10 days at full dose followed by stopping, or 2 to 5 days at full dose followed by a 7- to 10-day taper.\n**B. Colchicine 0.5 mg four times daily, reduced for diarrhea.** High-dose regimens titrated to gastrointestinal toxicity are outdated and hazardous, especially with renal impairment; low-dose flare regimens are preferred.\n**C. Prefer febuxostat over allopurinol in ischemic heart disease.** Allopurinol remains first-line urate-lowering therapy, and cardiovascular safety concerns make ischemic heart disease a reason against preferring febuxostat.\n**D. Nonselective NSAIDs are more effective than selective NSAIDs.** Both have comparable efficacy for gout flares, and drug choice in older adults depends on renal, gastrointestinal, and cardiovascular safety.\n\nReference · Harrison 21e, ch. 372, p. 2864. ACR gout guidelines, 2012 and 2020.",
     "ref": "GRS — Rheumatology",
     "images": [],
     "topic": 16,
@@ -192688,7 +192688,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Systemic steroids for 5 to 10 days with tapering.** Oral prednisone treats multi-joint flares when intra-articular injection is impractical; ACR guidance supports 5 to 10 days at full dose followed by stopping, or 2 to 5 days at full dose followed by a 7- to 10-day taper."
+          "body": ". Systemic steroids for 5 to 10 days with tapering.** Oral prednisone treats multi-joint flares when intra-articular injection is impractical; two regimens are 5 to 10 days at full dose followed by stopping, or 2 to 5 days at full dose followed by a 7- to 10-day taper."
         }
       ],
       [
@@ -192715,7 +192715,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Acute gout flares are driven by monosodium urate crystal inflammation and in older adults are treated with short courses of systemic corticosteroids, low-dose colchicine, or cautious NSAIDs depending on comorbidities. **Systemic corticosteroids for 5 to 10 days (with or without tapering) are an effective option for polyarticular gout.**\n"
+        "text": "Acute gout flares are driven by monosodium urate crystal inflammation and in older adults are treated with short courses of systemic corticosteroids, low-dose colchicine, or cautious use of nonsteroidal anti-inflammatory drugs (NSAIDs) depending on comorbidities. **A short course of oral corticosteroids can treat a polyarticular gout flare. The duration depends on whether the course includes a taper.**\n"
       },
       {
         "options": [
@@ -193020,7 +193020,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Bullous pemphigoid is an autoimmune blistering disorder that predominantly affects the skin. **The oral mucosa and, less often, the ocular mucosa can also be involved**.\n\n**A. Cardiac conduction disease and AV block** — Disruption of the cardiac conduction system is not the characteristic extension of this blistering disease.\n**B. Oral and ocular mucosal involvement** — Look for erosions of the oral lining. Ocular involvement is possible but uncommon, and predominant mucosal disease should prompt consideration of mucous membrane pemphigoid.\n**C. Paget-like bone disease** — Abnormal bone remodeling would indicate a different disorder. It does not account for mucosal blistering.\n**D. Renal tubular potassium and magnesium loss** — Electrolyte wasting suggests a tubular process. Bullous pemphigoid principally affects epithelial basement membranes.\n\nReference · Kridin and Bergman, Assessment of the Prevalence of Mucosal Involvement in Bullous Pemphigoid, JAMA Dermatology 2019, Results, doi:10.1001/jamadermatol.2018.5049.",
+    "explanation": "Bullous pemphigoid is an autoimmune blistering disorder that predominantly affects the skin. **The oral mucosa and, less often, the ocular mucosa can also be involved**.\n\n**A. Cardiac conduction disease and atrioventricular block** — Disruption of the cardiac conduction system is not the characteristic extension of this blistering disease.\n**B. Oral and ocular mucosal involvement** — Look for erosions of the oral lining. Ocular involvement is possible but uncommon, and predominant mucosal disease should prompt consideration of mucous membrane pemphigoid.\n**C. Paget-like bone disease** — Abnormal bone remodeling would indicate a different disorder. It does not account for mucosal blistering.\n**D. Renal tubular potassium and magnesium loss** — Electrolyte wasting suggests a tubular process. Bullous pemphigoid principally affects epithelial basement membranes.\n\nReference · Kridin and Bergman, Assessment of the Prevalence of Mucosal Involvement in Bullous Pemphigoid, JAMA Dermatology 2019, Results, doi:10.1001/jamadermatol.2018.5049.",
     "ref": "GRS — Dermatology",
     "images": [],
     "topic": 24,
@@ -193037,7 +193037,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cardiac conduction disease and AV block** — Disruption of the cardiac conduction system is not the characteristic extension of this blistering disease."
+          "body": ". Cardiac conduction disease and atrioventricular block** — Disruption of the cardiac conduction system is not the characteristic extension of this blistering disease."
         }
       ],
       [
@@ -215236,7 +215236,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "קביעת סטטוס תפקודי לצורך התאמת מסגרת מגורים וטיפול מבחינה בין תלות גופנית, ירידה קוגניטיבית מתקדמת, ומוגבלות תפקודית הנובעת ממחלת נפש כרונית.\n\n**הסיווג המתאים הוא נכה נפש, המוגדר בנהלי משרד הבריאות כאדם עם מוגבלות בתפקוד היומיומי על רקע מחלת נפש.** לכן יש לבחון עבורו מסגרת דיור ושיקום במסלול בריאות הנפש.\n\n**א. תשוש נפש.** סיווג זה מיועד למטופל מתהלך עם ירידה קוגניטיבית נרכשת משמעותית (כגון דמנציה) הזקוק לעזרה מלאה בפעולות היומיום ולהשגחה מתמדת, ולא למחלה פסיכיאטרית כרונית עם עצמאות בפעולות היומיום הבסיסיות (BADL).\n**ב. תשוש.** סיווג זה מתייחס למטופל שתפקודו הפיזי ירוד והוא זקוק לעזרה חלקית בפעולות היומיום הבסיסיות, בעוד כאן התפקוד הבסיסי שמור והקושי נובע ממחלת נפש.\n**ג. נכה נפש.** סכיזופרניה ממושכת, תעסוקה מוגנת וצורך בהכוונה בפעולות אינסטרומנטליות לאחר אובדן התמיכה ההורית תואמים את ההגדרה ומכוונים למסלול סל שיקום ודיור בבריאות הנפש.\n**ד. סיעודי חלקי.** המטופל עצמאי בתפקודי היומיום הבסיסיים ואינו סובל מתלות גופנית המחייבת אשפוז סיעודי.\n\nאסמכתא · משרד הבריאות — האגף לגריאטריה, נוהל 0.2.1 (הגדרת מושגים), הגדרות 4–6 ו־11, עמ׳ 2 ו־4; סל שיקום למתמודדי נפש.",
+    "explanation": "יש להבחין בין תלות בשל פגיעה גופנית או קוגניטיבית לבין קושי בניהול חיי היומיום עקב מחלת נפש כרונית.\n\n**הסיווג המתאים הוא נכה נפש.** האיש עצמאי בטיפול בגופו, אך עקב סכיזופרניה ממושכת זקוק להכוונה בניהול חיי היומיום. יש לבחון התאמה למסגרת דיור ושיקום בבריאות הנפש.\n\n**א. תשוש נפש.** מדובר באדם מתהלך עם ירידה קוגניטיבית ניכרת, הזקוק לעזרה מלאה בפעולות היומיום ולהשגחה בכל שעות היממה. אצל האיש המתואר היכולת להתרחץ, להתלבש ולאכול באופן עצמאי שמורה.\n**ב. תשוש.** סיווג זה מתייחס למטופל שתפקודו הפיזי ירוד והוא זקוק לעזרה חלקית בפעולות היומיום הבסיסיות, בעוד כאן התפקוד הבסיסי שמור והקושי נובע ממחלת נפש.\n**ג. נכה נפש.** סכיזופרניה ממושכת, תעסוקה מוגנת וצורך בהכוונה בפעולות אינסטרומנטליות לאחר אובדן התמיכה ההורית תואמים את ההגדרה ומכוונים למסלול סל שיקום ודיור בבריאות הנפש.\n**ד. סיעודי חלקי.** המטופל עצמאי בתפקודי היומיום הבסיסיים ואינו סובל מתלות גופנית המחייבת אשפוז סיעודי.\n\nאסמכתא · משרד הבריאות — האגף לגריאטריה, נוהל 0.2.1 (הגדרת מושגים), הגדרות 4–6 ו־11, עמ׳ 2 ו־4; סל שיקום למתמודדי נפש.",
     "ref": "חוזר משרד הבריאות — קביעת סטטוס",
     "images": [],
     "topic": 35,
@@ -215253,7 +215253,7 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". תשוש נפש.** סיווג זה מיועד למטופל מתהלך עם ירידה קוגניטיבית נרכשת משמעותית (כגון דמנציה) הזקוק לעזרה מלאה בפעולות היומיום ולהשגחה מתמדת, ולא למחלה פסיכיאטרית כרונית עם עצמאות בפעולות היומיום הבסיסיות (BADL)."
+          "body": ". תשוש נפש.** מדובר באדם מתהלך עם ירידה קוגניטיבית ניכרת, הזקוק לעזרה מלאה בפעולות היומיום ולהשגחה בכל שעות היממה. אצל האיש המתואר היכולת להתרחץ, להתלבש ולאכול באופן עצמאי שמורה."
         }
       ],
       [
@@ -215280,7 +215280,7 @@
     ],
     "explanationParts": [
       {
-        "text": "קביעת סטטוס תפקודי לצורך התאמת מסגרת מגורים וטיפול מבחינה בין תלות גופנית, ירידה קוגניטיבית מתקדמת, ומוגבלות תפקודית הנובעת ממחלת נפש כרונית.\n\n**הסיווג המתאים הוא נכה נפש, המוגדר בנהלי משרד הבריאות כאדם עם מוגבלות בתפקוד היומיומי על רקע מחלת נפש.** לכן יש לבחון עבורו מסגרת דיור ושיקום במסלול בריאות הנפש.\n"
+        "text": "יש להבחין בין תלות בשל פגיעה גופנית או קוגניטיבית לבין קושי בניהול חיי היומיום עקב מחלת נפש כרונית.\n\n**הסיווג המתאים הוא נכה נפש.** האיש עצמאי בטיפול בגופו, אך עקב סכיזופרניה ממושכת זקוק להכוונה בניהול חיי היומיום. יש לבחון התאמה למסגרת דיור ושיקום בבריאות הנפש.\n"
       },
       {
         "options": [
