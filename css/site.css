@@ -206,8 +206,6 @@ html body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>a[href]
 :root[data-text-size="small"] #findBar button{min-height:36px!important;min-block-size:36px!important;height:36px;min-width:36px!important;min-inline-size:36px!important;padding:4px 6px}
 :root[data-text-size="small"] #copy#copy .revision-switch>:is(a,span),
 html[data-text-size="small"] body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>:is(a,span),
-:root[data-text-size="small"] #sizeChoices>button,
-:root[data-text-size="small"] #themeChoices>button,
 :root[data-text-size="small"] .directory-types button,
 :root[data-text-size="small"] .choice-chips button,
 :root[data-text-size="small"] .mcq-filters button,
@@ -215,11 +213,9 @@ html[data-text-size="small"] body.revision-focus #copy#copy>p.revision-focus-bar
 :root[data-text-size="small"] .sim-nav-filters button,
 :root[data-text-size="small"] .sections-view-pill,
 :root[data-text-size="small"] .practice-preferences [role="switch"],
-:root[data-text-size="small"] #markBar button,
-:root[data-text-size="small"] #markBar #inkStyle{
+:root[data-text-size="small"] #markBar button{
   min-height:34px!important;min-block-size:34px!important;height:auto;padding-block:4px;
 }
-:root[data-text-size="small"] #panel[open][data-primary="true"] :is(#sizeChoices,#themeChoices) button{height:34px!important}
 :root[data-text-size="small"] #chapterHeader.study-header .chapter-switch button{
   min-height:34px!important;min-block-size:34px!important;height:34px!important;
 }
@@ -299,7 +295,6 @@ html[data-text-size="small"] body.revision-focus #copy#copy>p.revision-focus-bar
   }
   :root[data-text-size="small"] #copy#copy .revision-switch>:is(a,span),
   html[data-text-size="small"] body.revision-focus #copy#copy>p.revision-focus-bar.revision-switch>:is(a,span),
-  :root[data-text-size="small"] #panel[open][data-primary="true"] :is(#sizeChoices,#themeChoices) button,
   :root[data-text-size="small"] .directory-types button,
   :root[data-text-size="small"] .choice-chips button,
   :root[data-text-size="small"] .mcq-filters button,

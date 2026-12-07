@@ -191,14 +191,15 @@ window.HazzardDrugs = (() => {
         paintList();
         group.append(list);
         if (canPreview) {
-          const toggleBtn = el('button', expanded ? 'Show fewer book passages' : 'Show all ' + passages.length + ' book passages', 'drug-more-passages');
-          toggleBtn.type = 'button';
+          const moreLabel = () => { toggleBtn.textContent = expanded ? 'Fewer' : 'All ' + passages.length; toggleBtn.setAttribute('aria-label', expanded ? 'Show fewer book passages' : 'Show all ' + passages.length + ' book passages'); };
+          const toggleBtn = el('button', '', 'drug-more-passages');
+          toggleBtn.type = 'button'; moreLabel();
           toggleBtn.setAttribute('aria-expanded', String(expanded));
           toggleBtn.addEventListener('click', () => {
             expanded = !expanded;
             paintList();
             toggleBtn.setAttribute('aria-expanded', String(expanded));
-            toggleBtn.textContent = expanded ? 'Show fewer book passages' : 'Show all ' + passages.length + ' book passages';
+            moreLabel();
           });
           group.append(toggleBtn);
         }
@@ -220,7 +221,7 @@ window.HazzardDrugs = (() => {
       if(entry.kind==='drug'){
         const cls=data.entries.find(item=>item.kind==='class' && item.name===entry.class);
         if(cls){
-          const link=el('a','Open class: '+cls.name);
+          const link=el('a',cls.name);link.setAttribute('aria-label','Open class: '+cls.name);link.insertAdjacentHTML('afterbegin',HazzardIcon('pill'));
           link.href='?chapter=drugs&drug='+encodeURIComponent(cls.id);body.append(link);
         }
       }else{
@@ -298,13 +299,16 @@ window.HazzardDrugs = (() => {
         link.href=passageURL(s);p.append(link,el('q',s.quote));sources.append(p);
       }
       if(sources.children.length>1)body.append(sources);
+      // One icon per fold; the fold's own words (its key for remembering what was open) are unchanged.
+      const icons={'Book passages':'book','Chapter summaries':'page','Questions':'question','Israeli brands':'tag','Israeli combination products':'tag','References':'link','Included subclasses':'pill','Drugs in this class':'pill'};
+      for(const fold of body.querySelectorAll('.drug-links>summary')){const icon=icons[summaryKey(fold)];if(icon)fold.insertAdjacentHTML('afterbegin',HazzardIcon(icon));}
     }
     function entryRow(entry,selected){
       const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id; row.dataset.drugId = entry.id;
       const summary = el('summary'), name = el('strong', entry.name), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
       const passages=entry.passages,questions=entry.questions;
       const caption=el('span','','drug-row-caption');
-      const amount=el('small',passages+(passages===1?' passage':' passages')+' · '+questions+(questions===1?' Q':' Qs'));
+      const amount=el('small');amount.innerHTML=HazzardIcon('book')+passages+' '+HazzardIcon('question')+questions;
       amount.setAttribute('aria-label',counts(passages,questions));
       caption.append(meta,amount);summary.append(name,caption);
       const body = el('div', '', 'drug-body'); row.append(summary, body);
