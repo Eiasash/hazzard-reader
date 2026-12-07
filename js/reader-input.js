@@ -275,7 +275,7 @@ function planEraseStroke(text,start,end,items){
   const span=trimHighlightSpan(text,start,end);
   if(!span)return [];
   const [s,e]=span;
-  return items.filter(item=>item&&!item.protected&&item.end>item.start&&item.start<e&&item.end>s);
+  return items.filter(item=>item&&item.end>item.start&&item.start<e&&item.end>s);
 }
 
 function orderedNumberedItems(items){
@@ -334,22 +334,28 @@ function nextPointNumber(items,start,end=start){
   }
   return prev?(Number(prev.mark.number)||0)+1:1;
 }
-function renumberPointRun(items,targetId,stamp){
-  const sorted=orderedNumberedItems(items);
-  const idx=sorted.findIndex(i=>i.id===targetId);
-  if(idx<0)return false;
-  const bounds=pointRunBounds(sorted,idx);
-  let changed=false;
-  for(let k=bounds.start;k<bounds.end;k++){
-    if(sorted[k].protected)continue;
-    const nextNum=k-bounds.start+1,m=sorted[k].mark;
-    if(m.number!==nextNum){
-      m.number=nextNum;
-      if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
-      changed=true;
-    }
+function followingPointNumber(previous,mark,protectedPoint){
+  return protectedPoint?Math.max(previous+1,Number(mark.number)||1):previous+1;
+}
+function numberPointRun(run,stamp,keepRestart=false){
+  let previous=0,changed=false;
+  for(const [i,item] of run.entries()){
+    const m=item.mark;
+    previous=followingPointNumber(previous,m,item.protected);
+    if(item.protected)continue;
+    const restart=i===0&&keepRestart;
+    if(m.number===previous&&(!restart||m.restart))continue;
+    m.number=previous;
+    if(restart)m.restart=true;
+    if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
+    changed=true;
   }
   return changed;
+}
+function renumberPointRun(items,targetId,stamp){
+  const sorted=orderedNumberedItems(items);
+  const bounds=pointRunBounds(sorted,sorted.findIndex(i=>i.id===targetId));
+  return bounds?numberPointRun(sorted.slice(bounds.start,bounds.end),stamp):false;
 }
 function renumberAfterPointRemoval(items,targetIds,stamp){
   const removed=targetIds instanceof Set?targetIds:new Set(Array.isArray(targetIds)?targetIds:[targetIds]);
@@ -363,17 +369,7 @@ function renumberAfterPointRemoval(items,targetIds,stamp){
     if(run.some(i=>removed.has(i.id))){
       const hadRestart=Boolean(run[0].mark.restart);
       const remaining=run.filter(i=>!removed.has(i.id));
-      for(let k=0;k<remaining.length;k++){
-        if(remaining[k].protected)continue;
-        const nextNum=k+1,m=remaining[k].mark;
-        const needRestart=k===0&&hadRestart;
-        if(m.number!==nextNum||(needRestart&&!m.restart)){
-          m.number=nextNum;
-          if(needRestart)m.restart=true;
-          if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
-          changed=true;
-        }
-      }
+      if(numberPointRun(remaining,stamp,hadRestart))changed=true;
     }
     rStart=rEnd;
   }
@@ -400,17 +396,9 @@ function restartPointsFrom(items,targetId,stamp){
   const sorted=orderedNumberedItems(items);
   const idx=sorted.findIndex(i=>i.id===targetId);
   if(idx<0)return false;
-  let changed=false;
-  for(let k=idx;k<sorted.length;k++){
-    if(k>idx&&sorted[k].mark.restart)break;
-    const nextNum=k-idx+1,wantRestart=k===idx,m=sorted[k].mark;
-    if(m.number!==nextNum||Boolean(m.restart)!==wantRestart){
-      m.number=nextNum;
-      if(wantRestart)m.restart=true;else delete m.restart;
-      if(stamp)m[stamp]=Math.max(Date.now(),(m[stamp]||0)+1);
-      changed=true;
-    }
-  }
+  let end=idx+1;
+  while(end<sorted.length&&!sorted[end].mark.restart)end++;
+  const changed=numberPointRun(sorted.slice(idx,end),stamp,true);
   return changed;
 }
 function clearPointBadges(root){

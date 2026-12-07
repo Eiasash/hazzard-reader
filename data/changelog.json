@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v486",
+      "date": "2026-12-07",
+      "changes": [
+        "Improved notebook recovery, highlight numbering and timed practice."
+      ]
+    },
+    {
       "version": "v485",
       "date": "2026-12-07",
       "changes": [

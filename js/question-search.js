@@ -1,7 +1,7 @@
 /* Question search owns only transient browser-history state, never answer stores. */
 window.HazzardQuestionSearch = (() => {
   const normalize = value => String(value).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/\s+/g,' ').trim();
-  const formatSnippet = value => String(value || '').replace(/<[^>]*>/g,' ').replace(/\(\.([א-ת])/gu,'($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu,'$1$2 $3').replace(/\s+/g,' ').trim();
+  const formatSnippet = value => String(value || '').replace(/\(\.([א-ת])/gu,'($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu,'$1$2 $3').replace(/\s+/g,' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   let instance=0;
   function mount({host,getItems,openQuestion,allowAll=true}) {
