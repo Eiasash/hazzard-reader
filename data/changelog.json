@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v482",
+      "date": "2026-12-07",
+      "changes": [
+        "Revised 16 official explanations covering Israeli law, assessment tools and other exam-cited sources."
+      ]
+    },
+    {
       "version": "v481",
       "date": "2026-12-07",
       "changes": [
