@@ -80,7 +80,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 
 <span data-exam-page="1690"></span>
 
-- In older adults at risk of aspiration pneumonia, oral care may reduce pneumonia, although efficacy in the highest-risk groups (eg, nursing home residents) was not shown in a high-quality randomized study (p1690).
+- In older adults at risk of aspiration pneumonia, oral care may reduce pneumonia, although efficacy in the highest-risk groups (eg, nursing home residents) was not shown in a high-quality randomized study (p1690). In a cluster-randomized trial in 36 nursing homes, twice-daily tooth and gum brushing with 0.12% chlorhexidine rinse and upright positioning during feeding did not reduce pneumonia [Juthani-Mehta et al., Clin Infect Dis 2015](https://pubmed.ncbi.nlm.nih.gov/25520333/).
 - Oral hygiene includes daily mechanical cleaning, rinsing with chlorhexidine gluconate in cases of gingivitis, saliva substitutes if there is xerostomia, and weekly oral evaluation (p1690).
 - Partial or full dental prostheses should be brushed, left in a cleaning solution for **10 minutes**, and rinsed; postural feeding measures (head-of-bed elevation maintained until **2 hours** after completing intake) make sense, but **have not been proven** to reduce risk in rigorous trials (p1690).
 - Avoid all medications that could potentiate aspiration, such as sedatives, and especially antipsychotics (p1691).

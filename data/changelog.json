@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v505",
+      "date": "2026-12-07",
+      "changes": [
+        "Explanations rewritten to teach: the June 2022, December 2021 and 2020 papers"
+      ]
+    },
+    {
       "version": "v504",
       "date": "2026-12-07",
       "changes": [
