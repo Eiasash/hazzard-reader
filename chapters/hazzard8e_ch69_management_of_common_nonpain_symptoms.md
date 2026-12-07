@@ -72,6 +72,8 @@ Due to the high rates of COPD and heart failure in older adults, along with an a
 
 Physiologic mechanisms of dyspnea often fall under three categories: increased respiratory effort due to obstruction (eg, COPD, asthma, masses) or restriction (eg, obesity, pleural effusion); weakness (eg, multiple sclerosis, amyotrophic lateral sclerosis); or ventilation/perfusion mismatch (eg, anemia, pulmonary embolism, heart failure). More subtle systemic changes can contribute to the occurrence of dyspnea, especially at the end of life. For example, in the National Hospice Survey, 24% of patients with no known cardiopulmonary disease experienced dyspnea. The most appropriate measure of shortness of breath is the older adult’s self-report. Dyspnea does not always correlate with hypoxia, hypercarbia, or the presence of tachypnea. Most self-report <a id="p1074"></a>**[p. 1074]** tools to assess dyspnea come from the obstructive lung disease literature.
 
+> *[sic — anemia does not cause ventilation/perfusion mismatch; it causes dyspnea through reduced oxygen-carrying capacity and metaboreceptor stimulation (Harrison 22e, p. 269, Table 39-2).]*
+
 ![Table 69-1](hazzard8e_ch69_table-69-1_p1074.webp)
 
 *Table 69-1. Medical Research Council breathlessness scale. Printed p. 1074.*
