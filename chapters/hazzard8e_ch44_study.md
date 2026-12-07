@@ -209,7 +209,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 
 - Current practice (not the book): check ferritin and transferrin saturation in clinically significant RLS; AASM 2025 guidance considers iron at ferritin ≤75 µg/L or transferrin saturation <20%, with IV iron when ferritin is 75–100 µg/L if iron is indicated.
 
-- RLS drugs (Table 44-2): dopamine agonists are the established treatment of choice and alpha-2-delta ligands are also discussed for first-line treatment; levodopa only for occasional symptoms, opioids for refractory RLS; **magnesium is not listed** (<a href="?chapter=44#p652">p652</a>). *Asked May 2024.*
+- RLS drugs (Table 44-2): dopamine agonists have long been the treatment of choice, but recent guidelines suggest limiting their dose and considering alpha-2-delta ligands as first-line agents; levodopa only for occasional symptoms, opioids for refractory RLS; **magnesium is not listed** (<a href="?chapter=44#p652">p652</a>). *Asked May 2024.*
 
 - Current practice (not the book): the AASM RLS guideline gives pregabalin a strong recommendation and suggests against standard use of levodopa (recommendations 3 and 11).
 
@@ -223,7 +223,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 
 - To diagnose RBD, dream-enactment behavior must come with **REM sleep without atonia** on polysomnography (<a href="?chapter=44#p654">p654</a>).
 
-- Up to **90%** of patients who present with RBD develop another synucleinopathy over a **10- to 15-year** follow-up; RBD is often the **first manifestation of Parkinson disease** or dementia with Lewy bodies (<a href="?chapter=44#p654">p654</a>). *Asked September 2024.*
+- Up to **90%** of patients who present with RBD develop another synucleinopathy over a **10- to 15-year** follow-up (Harrison 22e, p. 218: half within 12 years of onset, more than 90% by 25 years); RBD is often the **first manifestation of Parkinson disease** or dementia with Lewy bodies (<a href="?chapter=44#p654">p654</a>). *Asked September 2024.*
 
 - RBD precipitants: SSRIs, venlafaxine, mirtazapine and other antidepressants **except bupropion**; consider tapering them or switching to bupropion (<a href="?chapter=44#p655">p655</a>). *Asked June 2025.*
 
