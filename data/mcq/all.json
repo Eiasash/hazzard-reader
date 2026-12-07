@@ -11715,7 +11715,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Both the cardiac condition and the planned procedure determine whether antibiotic prophylaxis for infective endocarditis is indicated. **This patient with native rheumatic mitral stenosis undergoing routine diagnostic bronchoscopy needs no endocarditis prophylaxis.**\n\n**A. No prophylaxis.** Routine diagnostic bronchoscopy in the absence of active infection does not require prophylaxis in this patient.\n**B. Amoxicillin 1 g.** When prophylaxis is indicated before invasive dental procedures, the standard oral amoxicillin regimen is 2 g given 1 hour prior.\n**C. Vancomycin 1 g if allergic.** A penicillin allergy affects drug selection only when prophylaxis is indicated. It gives no reason to administer intravenous vancomycin for routine bronchoscopy.\n**D. Ampicillin 2 g if unable to swallow.** Parenteral ampicillin is an option for eligible patients who cannot take oral agents, not an independent indication.\n\nReference · Hazzard 8e, p. 1161, Tables 75-13 and 75-14.",
+    "explanation": "Endocarditis prophylaxis needs both a highest-risk cardiac condition and a qualifying procedure. The conditions are prosthetic cardiac valves (including transcatheter valves and homografts) or prosthetic material used for valve repair, previous infective endocarditis, specified congenital heart disease, and cardiac transplant with regurgitation from a structurally abnormal valve; a native rheumatic, bicuspid or prolapsing valve does not qualify. The procedures are dental work that manipulates the gingiva or the periapical region of the teeth or perforates the oral mucosa (and respiratory-tract surgery that perforates the mucosa); nondental procedures without active infection, such as transesophageal echocardiography, endoscopy, colonoscopy or cystoscopy, do not qualify. **A native rheumatic mitral valve is not a highest-risk condition, and a diagnostic bronchoscopy without active infection is not a qualifying procedure.**\n\nHe has severe rheumatic stenosis of his own mitral valve, with no prosthesis, repair material or previous endocarditis, and the bronchoscopy for a chest x-ray finding is a nondental procedure with no active infection described; each reason alone rules out prophylaxis.\n\n**A. No prophylaxis needed.** Both requirements fail, the cardiac condition and the procedure. Prophylaxis would be considered with a prosthetic valve or previous endocarditis before, for example, a tooth extraction.\n**B. Amoxicillin 1000 mg.** The oral dose is amoxicillin 2 g, a single dose 30 to 60 minutes before the procedure; 1 g is half of it, and even 2 g has no indication here.\n**C. Vancomycin 1 g if penicillin-allergic.** Vancomycin is not an adult dental prophylaxis regimen; with penicillin allergy the oral choices are cephalexin 2 g (not after anaphylaxis, angioedema or urticaria with penicillin), azithromycin or clarithromycin 500 mg, or doxycycline 100 mg. An allergy changes the drug, not whether prophylaxis is indicated.\n**D. Ampicillin 2 g if unable to swallow.** Ampicillin 2 g IM or IV, or cefazolin or ceftriaxone 1 g, is the correct regimen when oral intake is impossible, but only for a highest-risk patient before a qualifying dental procedure.\n\nTrap: a severe valve lesion and an invasive-sounding procedure suggest prophylaxis, but it takes both a highest-risk condition and a dental procedure.\n\nReference · Hazzard 8e, p. 1161, Tables 75-13 and 75-14. Harrison 22e, p. 1048, Tables 133-8 and 133-9. ACC/AHA valvular heart disease guideline, 2020, section 2.4.2. AHA prevention of infective endocarditis wallet card, 2026.\n\nKey note: Hazzard's Table 75-13 (p. 1161) also recommends prophylaxis for any valve repair, for abnormal native valves such as a bicuspid aortic valve (a category that would include this rheumatic valve) and for mitral valve prolapse with regurgitation, and p. 1159 extends it to all mitral valve prolapse; its Table 75-14 gives amoxicillin 2 g orally 1 hour before the procedure, and clindamycin 600 mg or cephalexin 2 g for penicillin allergy.",
     "ref": "Hazzard 7e · p. 1173 · Table 78-7",
     "images": [],
     "topic": 17,
@@ -11741,34 +11741,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No prophylaxis.** Routine diagnostic bronchoscopy in the absence of active infection does not require prophylaxis in this patient."
+          "body": ". No prophylaxis needed.** Both requirements fail, the cardiac condition and the procedure. Prophylaxis would be considered with a prosthetic valve or previous endocarditis before, for example, a tooth extraction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Amoxicillin 1 g.** When prophylaxis is indicated before invasive dental procedures, the standard oral amoxicillin regimen is 2 g given 1 hour prior."
+          "body": ". Amoxicillin 1000 mg.** The oral dose is amoxicillin 2 g, a single dose 30 to 60 minutes before the procedure; 1 g is half of it, and even 2 g has no indication here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vancomycin 1 g if allergic.** A penicillin allergy affects drug selection only when prophylaxis is indicated. It gives no reason to administer intravenous vancomycin for routine bronchoscopy."
+          "body": ". Vancomycin 1 g if penicillin-allergic.** Vancomycin is not an adult dental prophylaxis regimen; with penicillin allergy the oral choices are cephalexin 2 g (not after anaphylaxis, angioedema or urticaria with penicillin), azithromycin or clarithromycin 500 mg, or doxycycline 100 mg. An allergy changes the drug, not whether prophylaxis is indicated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ampicillin 2 g if unable to swallow.** Parenteral ampicillin is an option for eligible patients who cannot take oral agents, not an independent indication."
+          "body": ". Ampicillin 2 g if unable to swallow.** Ampicillin 2 g IM or IV, or cefazolin or ceftriaxone 1 g, is the correct regimen when oral intake is impossible, but only for a highest-risk patient before a qualifying dental procedure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Both the cardiac condition and the planned procedure determine whether antibiotic prophylaxis for infective endocarditis is indicated. **This patient with native rheumatic mitral stenosis undergoing routine diagnostic bronchoscopy needs no endocarditis prophylaxis.**\n"
+        "text": "Endocarditis prophylaxis needs both a highest-risk cardiac condition and a qualifying procedure. The conditions are prosthetic cardiac valves (including transcatheter valves and homografts) or prosthetic material used for valve repair, previous infective endocarditis, specified congenital heart disease, and cardiac transplant with regurgitation from a structurally abnormal valve; a native rheumatic, bicuspid or prolapsing valve does not qualify. The procedures are dental work that manipulates the gingiva or the periapical region of the teeth or perforates the oral mucosa (and respiratory-tract surgery that perforates the mucosa); nondental procedures without active infection, such as transesophageal echocardiography, endoscopy, colonoscopy or cystoscopy, do not qualify. **A native rheumatic mitral valve is not a highest-risk condition, and a diagnostic bronchoscopy without active infection is not a qualifying procedure.**\n\nHe has severe rheumatic stenosis of his own mitral valve, with no prosthesis, repair material or previous endocarditis, and the bronchoscopy for a chest x-ray finding is a nondental procedure with no active infection described; each reason alone rules out prophylaxis.\n"
       },
       {
         "options": [
@@ -11791,7 +11791,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1161, Tables 75-13 and 75-14."
+        "text": "\nTrap: a severe valve lesion and an invasive-sounding procedure suggest prophylaxis, but it takes both a highest-risk condition and a dental procedure.\n\nReference · Hazzard 8e, p. 1161, Tables 75-13 and 75-14. Harrison 22e, p. 1048, Tables 133-8 and 133-9. ACC/AHA valvular heart disease guideline, 2020, section 2.4.2. AHA prevention of infective endocarditis wallet card, 2026.\n\nKey note: Hazzard's Table 75-13 (p. 1161) also recommends prophylaxis for any valve repair, for abnormal native valves such as a bicuspid aortic valve (a category that would include this rheumatic valve) and for mitral valve prolapse with regurgitation, and p. 1159 extends it to all mitral valve prolapse; its Table 75-14 gives amoxicillin 2 g orally 1 hour before the procedure, and clindamycin 600 mg or cephalexin 2 g for penicillin allergy."
       }
     ]
   },
@@ -146174,7 +146174,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Both transcatheter aortic valve replacement (TAVR) and surgical aortic valve replacement (SAVR) relieve severe calcific obstruction, with different procedural risk profiles. **TAVR is associated with faster recovery and a shorter hospital stay than SAVR.**\n\n**A. Faster recovery with TAVR.** Randomized trials demonstrate faster recovery and a shorter hospital stay with TAVR, along with lower rates of postoperative stroke, major bleeding, and atrial fibrillation.\n**B. Fewer vascular complications with TAVR.** Vascular complications occur at higher rates after TAVR than after SAVR.\n**C. Less paravalvular leakage with TAVR.** Paravalvular leak occurs at higher rates after TAVR than after SAVR.\n**D. Fewer pacemaker implants with TAVR.** Permanent pacemaker implantation is required more frequently after TAVR than after SAVR.\n\nReference · Hazzard 8e, p. 1153.",
+    "explanation": "Transcatheter (TAVR) and surgical aortic valve replacement (SAVR) are equally effective in symptomatic older patients at low, intermediate and high operative risk, and the choice is a shared decision weighing age, preferences, procedure-specific risks, complications and durability against remaining life expectancy. TAVR, particularly transfemoral, has lower rates of postoperative stroke, major bleeding and atrial fibrillation and gives faster recovery with a shorter hospital stay; SAVR has lower rates of paravalvular leak, vascular complications, permanent pacemaker implantation and repeat intervention. **TAVR is associated with faster recovery and a shorter hospital stay than SAVR.**\n\nThe stem's details (age 85, frailty, mild dementia, living alone with an aide) describe a patient for whom quick recovery matters and in whom TAVR is often favoured: fewer years of life expectancy and mobility problems favour it, while severe dementia or severe frailty would favour palliation. Of the four comparisons, only recovery runs in TAVR's favour.\n\n**A. Faster recovery with transcatheter replacement.** Hospital stay is shorter and return to normal activity faster after transcatheter replacement; with less stroke, bleeding and atrial fibrillation, these are the advantages that matter most for a frail older patient.\n**B. Fewer vascular complications with transcatheter replacement.** Reversed: vascular complications are more frequent after transcatheter replacement, and a lower vascular risk is one of surgery's advantages.\n**C. Less paravalvular leakage with transcatheter replacement.** Reversed: paravalvular leak is more frequent after transcatheter replacement; surgery leaves less leakage around the prosthesis.\n**D. Fewer pacemaker implants with transcatheter replacement.** Reversed: permanent pacemaker implantation is more frequent after transcatheter replacement, where high-degree atrioventricular block occurs in about 10%.\n\nTrap: being less invasive, TAVR seems better on every count; paravalvular leak, vascular injury and pacemakers are where it does worse.\n\nReference · Hazzard 8e, pp. 1153, 1200, Table 75-3. Harrison 22e, p. 2041.",
     "ref": "Hazzard Ch 75 — VALVULAR HEART DISEASE",
     "images": [],
     "topic": 17,
@@ -146198,34 +146198,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Faster recovery with TAVR.** Randomized trials demonstrate faster recovery and a shorter hospital stay with TAVR, along with lower rates of postoperative stroke, major bleeding, and atrial fibrillation."
+          "body": ". Faster recovery with transcatheter replacement.** Hospital stay is shorter and return to normal activity faster after transcatheter replacement; with less stroke, bleeding and atrial fibrillation, these are the advantages that matter most for a frail older patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fewer vascular complications with TAVR.** Vascular complications occur at higher rates after TAVR than after SAVR."
+          "body": ". Fewer vascular complications with transcatheter replacement.** Reversed: vascular complications are more frequent after transcatheter replacement, and a lower vascular risk is one of surgery's advantages."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less paravalvular leakage with TAVR.** Paravalvular leak occurs at higher rates after TAVR than after SAVR."
+          "body": ". Less paravalvular leakage with transcatheter replacement.** Reversed: paravalvular leak is more frequent after transcatheter replacement; surgery leaves less leakage around the prosthesis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fewer pacemaker implants with TAVR.** Permanent pacemaker implantation is required more frequently after TAVR than after SAVR."
+          "body": ". Fewer pacemaker implants with transcatheter replacement.** Reversed: permanent pacemaker implantation is more frequent after transcatheter replacement, where high-degree atrioventricular block occurs in about 10%."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Both transcatheter aortic valve replacement (TAVR) and surgical aortic valve replacement (SAVR) relieve severe calcific obstruction, with different procedural risk profiles. **TAVR is associated with faster recovery and a shorter hospital stay than SAVR.**\n"
+        "text": "Transcatheter (TAVR) and surgical aortic valve replacement (SAVR) are equally effective in symptomatic older patients at low, intermediate and high operative risk, and the choice is a shared decision weighing age, preferences, procedure-specific risks, complications and durability against remaining life expectancy. TAVR, particularly transfemoral, has lower rates of postoperative stroke, major bleeding and atrial fibrillation and gives faster recovery with a shorter hospital stay; SAVR has lower rates of paravalvular leak, vascular complications, permanent pacemaker implantation and repeat intervention. **TAVR is associated with faster recovery and a shorter hospital stay than SAVR.**\n\nThe stem's details (age 85, frailty, mild dementia, living alone with an aide) describe a patient for whom quick recovery matters and in whom TAVR is often favoured: fewer years of life expectancy and mobility problems favour it, while severe dementia or severe frailty would favour palliation. Of the four comparisons, only recovery runs in TAVR's favour.\n"
       },
       {
         "options": [
@@ -146248,7 +146248,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1153."
+        "text": "\nTrap: being less invasive, TAVR seems better on every count; paravalvular leak, vascular injury and pacemakers are where it does worse.\n\nReference · Hazzard 8e, pp. 1153, 1200, Table 75-3. Harrison 22e, p. 2041."
       }
     ],
     "content_changed": true
@@ -149479,7 +149479,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Balloon aortic valvuloplasty uses transvalvular balloon inflation to crack the calcified aortic valve while leaving the native valve in place. **It is not a substitute for valve replacement, but it can provide temporary symptom palliation for nonsurgical candidates or serve as a bridge for hemodynamically unstable patients awaiting TAVR or SAVR.**\n\n**A. Restores a normal orifice as a replacement substitute.** Maximum enlargement rarely exceeds 1.0 cm² (severe-to-moderate stenosis), and the procedure is not a substitute for valve replacement.\n**B. Halts calcification and prevents recurrent stenosis.** The calcified native leaflets remain in place, and restenosis occurs within 6 months to a year.\n**C. Temporary symptom relief or bridge to replacement.** Dilation can produce significant temporary symptom relief, improve quality of life, and optimize acutely decompensated patients prior to TAVR or SAVR.\n**D. Survival improvement comparable to surgical replacement.** One-year actuarial mortality is 35% to 50%, which is no better than untreated aortic stenosis.\n\nReference · Hazzard 8e, p. 1152.",
+    "explanation": "Balloon aortic valvuloplasty inflates a balloon across the calcified valve to crack it, leaving the native valve in place. It is not a substitute for valve replacement: the valve area rarely exceeds 1.0 cm² afterward, complications occur in about 10%, restenosis follows within 6 months to a year, and 1-year actuarial mortality is 35% to 50%, no better than untreated stenosis. It can give significant temporary symptom relief and better quality of life in nonsurgical candidates, and serve as a bridge to TAVR or SAVR in hemodynamically unstable patients. **Balloon aortic valvuloplasty gives temporary symptom relief or a bridge to valve replacement; it is not a substitute for replacement.**\n\nThe 86-year-old is a candidate for neither surgical nor transcatheter replacement, so the realistic aim of the procedure is temporary palliation. The family should hear that relief is temporary and that survival is not improved.\n\n**A. Restores a normal orifice as a substitute for replacement.** The opened valve rarely exceeds 1.0 cm², still severe-to-moderate stenosis and far from a normal orifice, and the procedure is not a substitute for valve replacement.\n**B. Halts calcification and prevents recurrence.** The calcified leaflets stay in place and the procedure does not slow the disease; restenosis follows within 6 months to a year (about 80% within 1 year), which is why it is not definitive therapy for calcific stenosis.\n**C. Temporary symptom relief or a bridge to replacement.** It can bring significant temporary relief and better quality of life, or stabilize an acutely decompensated patient before TAVR or SAVR; current guidelines allow it to be considered as a bridge in hemodynamically unstable or critically ill patients.\n**D. Survival improvement comparable to surgery.** One-year actuarial mortality after balloon valvuloplasty is 35% to 50%, no better than untreated stenosis, whereas valve replacement improves both symptoms and survival.\n\nTrap: the procedure does open the valve, but only partly and only for months.\n\nReference · Hazzard 8e, p. 1152. Harrison 22e, p. 2040. ACC/AHA valvular heart disease guideline, 2020, section 3.2.4.2. ESC/EACTS valvular heart disease guideline, 2025, Recommendation Table 4.",
     "ref": "Hazzard Ch 75 — VALVULAR HEART DISEASE",
     "images": [],
     "topic": 28,
@@ -149500,34 +149500,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Restores a normal orifice as a replacement substitute.** Maximum enlargement rarely exceeds 1.0 cm² (severe-to-moderate stenosis), and the procedure is not a substitute for valve replacement."
+          "body": ". Restores a normal orifice as a substitute for replacement.** The opened valve rarely exceeds 1.0 cm², still severe-to-moderate stenosis and far from a normal orifice, and the procedure is not a substitute for valve replacement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Halts calcification and prevents recurrent stenosis.** The calcified native leaflets remain in place, and restenosis occurs within 6 months to a year."
+          "body": ". Halts calcification and prevents recurrence.** The calcified leaflets stay in place and the procedure does not slow the disease; restenosis follows within 6 months to a year (about 80% within 1 year), which is why it is not definitive therapy for calcific stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Temporary symptom relief or bridge to replacement.** Dilation can produce significant temporary symptom relief, improve quality of life, and optimize acutely decompensated patients prior to TAVR or SAVR."
+          "body": ". Temporary symptom relief or a bridge to replacement.** It can bring significant temporary relief and better quality of life, or stabilize an acutely decompensated patient before TAVR or SAVR; current guidelines allow it to be considered as a bridge in hemodynamically unstable or critically ill patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Survival improvement comparable to surgical replacement.** One-year actuarial mortality is 35% to 50%, which is no better than untreated aortic stenosis."
+          "body": ". Survival improvement comparable to surgery.** One-year actuarial mortality after balloon valvuloplasty is 35% to 50%, no better than untreated stenosis, whereas valve replacement improves both symptoms and survival."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Balloon aortic valvuloplasty uses transvalvular balloon inflation to crack the calcified aortic valve while leaving the native valve in place. **It is not a substitute for valve replacement, but it can provide temporary symptom palliation for nonsurgical candidates or serve as a bridge for hemodynamically unstable patients awaiting TAVR or SAVR.**\n"
+        "text": "Balloon aortic valvuloplasty inflates a balloon across the calcified valve to crack it, leaving the native valve in place. It is not a substitute for valve replacement: the valve area rarely exceeds 1.0 cm² afterward, complications occur in about 10%, restenosis follows within 6 months to a year, and 1-year actuarial mortality is 35% to 50%, no better than untreated stenosis. It can give significant temporary symptom relief and better quality of life in nonsurgical candidates, and serve as a bridge to TAVR or SAVR in hemodynamically unstable patients. **Balloon aortic valvuloplasty gives temporary symptom relief or a bridge to valve replacement; it is not a substitute for replacement.**\n\nThe 86-year-old is a candidate for neither surgical nor transcatheter replacement, so the realistic aim of the procedure is temporary palliation. The family should hear that relief is temporary and that survival is not improved.\n"
       },
       {
         "options": [
@@ -149550,7 +149550,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1152."
+        "text": "\nTrap: the procedure does open the valve, but only partly and only for months.\n\nReference · Hazzard 8e, p. 1152. Harrison 22e, p. 2040. ACC/AHA valvular heart disease guideline, 2020, section 3.2.4.2. ESC/EACTS valvular heart disease guideline, 2025, Recommendation Table 4."
       }
     ],
     "content_changed": true
@@ -180217,7 +180217,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "Aortic valve replacement is indicated when severe aortic stenosis causes symptoms such as angina, syncope, or heart failure, and discordant echo parameters should be rechecked before intervention. **The 82-year-old with new exertional angina, a valve area of 0.9 cm², and a jet velocity of 4.5 m/s is the best candidate for valve replacement.**\n\n**A. Angina, small area, and high velocity.** Exertional angina with valve area below 1.0 cm² and peak velocity above 4.0 m/s indicates symptomatic severe aortic stenosis, though the discordant mean gradient of 20 mm Hg warrants verification.\n**B. Elective bypass with valve area 1.7 cm².** Concomitant replacement is indicated for severe (and often moderate) stenosis during cardiac surgery, whereas an area above 1.5 cm² and velocity below 3.0 m/s indicate mild stenosis.\n**C. Syncope with area 1.6 cm².** A valve area above 1.5 cm² and velocity of 2.5 m/s reflect mild stenosis and do not explain recurrent syncope, so investigate other causes.\n**D. Severe stenosis without symptoms.** With preserved left ventricular function and no high-risk trigger described, confirm true absence of symptoms and weigh close surveillance against early intervention if procedural risk is low.\n\nReference · Hazzard 8e, pp. 1150–1152, Tables 75-1 and 75-2. ESC/EACTS 2025 Valvular Heart Disease Guidelines.",
+    "explanation": "Valve replacement needs severe stenosis plus a trigger. Severe stenosis is a peak jet velocity of 4.0 m/s or more or a mean gradient of 40 mm Hg or more, with a valve area typically 1.0 cm² or less; moderate is 3.0–3.9 m/s or 20–39 mm Hg, and mild 2.0–2.9 m/s or less than 20 mm Hg. The triggers are symptoms (angina, syncope, heart failure or exertional dyspnea), an ejection fraction below 50%, or other cardiac surgery; untreated angina carries a 50% 5-year survival. **Symptomatic severe aortic stenosis is an indication for valve replacement even when left ventricular function is normal.**\n\nWith normal ventricular function in all four, severity and symptoms decide, and only the 82-year-old has both: exertional angina for 3 months with a valve area of 0.9 cm² and a velocity of 4.5 m/s.\n\n**A. Angina, 0.9 cm², 4.5 m/s, 20 mm Hg.** A velocity of 4.5 m/s alone meets the severe definition and the area of 0.9 cm² agrees, so this is symptomatic severe stenosis, to be replaced as soon as feasible because of the risk of sudden death. The mean gradient of 20 mm Hg is discordant with that velocity and should be rechecked, but it does not cancel the severity.\n**B. Bypass candidate, 1.7 cm², 2.8 m/s, 20 mm Hg.** An area of 1.7 cm² and a velocity of 2.8 m/s are mild, and a gradient of 20 mm Hg sits at the lower edge of the moderate band, so the stenosis is at most moderate. Concomitant replacement at bypass surgery is clearly supported for severe stenosis, possible for moderate and controversial for mild.\n**C. Recurrent syncope, 1.6 cm², 2.5 m/s, 24 mm Hg.** Area and velocity are mild and a gradient of 24 mm Hg falls in the moderate band, so the stenosis is not severe and does not make the syncope an indication for replacement; the syncope needs another explanation.\n**D. Asymptomatic 80-year-old with a cane, 0.8 cm², 4.5 m/s, 50 mm Hg.** Severe but asymptomatic stenosis, with normal ejection fraction and no other cardiac surgery, has no established indication; older adults often become symptomatic undetected, so absence of symptoms should be confirmed, with exercise testing if feasible. The newest guidelines allow early intervention instead of close surveillance in truly asymptomatic severe high-gradient stenosis when procedural risk is low.\n\nTrap: syncope and planned bypass surgery look like triggers, but a trigger counts only on top of severe stenosis.\n\nReference · Hazzard 8e, pp. 1150–1152, Tables 75-1 and 75-2. Harrison 22e, p. 2038. ACC/AHA valvular heart disease guideline, 2020, Table 13 and section 3.2.3. ESC/EACTS valvular heart disease guideline, 2025, Recommendation Table 4.\n\nKey note: Hazzard's Table 75-1 (p. 1150) prints severe aortic stenosis as valve area < 1.0 cm², velocity > 4 m/s and mean gradient > 40 mm Hg, moderate as 1.0–1.5 cm², 3–4 m/s and 25–40 mm Hg, and mild as > 1.5 cm², < 3 m/s and < 25 mm Hg; its Table 75-2 (p. 1152) has no general entry for early intervention in asymptomatic severe stenosis, only an ejection fraction < 50%, other cardiac surgery and, at low surgical risk, specific considerations.",
     "ref": "Hazzard 7e · p. 1168-1169 · Table 78-1,78-2",
     "images": [],
     "topic": 17,
@@ -180285,34 +180285,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Angina, small area, and high velocity.** Exertional angina with valve area below 1.0 cm² and peak velocity above 4.0 m/s indicates symptomatic severe aortic stenosis, though the discordant mean gradient of 20 mm Hg warrants verification."
+          "body": ". Angina, 0.9 cm², 4.5 m/s, 20 mm Hg.** A velocity of 4.5 m/s alone meets the severe definition and the area of 0.9 cm² agrees, so this is symptomatic severe stenosis, to be replaced as soon as feasible because of the risk of sudden death. The mean gradient of 20 mm Hg is discordant with that velocity and should be rechecked, but it does not cancel the severity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Elective bypass with valve area 1.7 cm².** Concomitant replacement is indicated for severe (and often moderate) stenosis during cardiac surgery, whereas an area above 1.5 cm² and velocity below 3.0 m/s indicate mild stenosis."
+          "body": ". Bypass candidate, 1.7 cm², 2.8 m/s, 20 mm Hg.** An area of 1.7 cm² and a velocity of 2.8 m/s are mild, and a gradient of 20 mm Hg sits at the lower edge of the moderate band, so the stenosis is at most moderate. Concomitant replacement at bypass surgery is clearly supported for severe stenosis, possible for moderate and controversial for mild."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Syncope with area 1.6 cm².** A valve area above 1.5 cm² and velocity of 2.5 m/s reflect mild stenosis and do not explain recurrent syncope, so investigate other causes."
+          "body": ". Recurrent syncope, 1.6 cm², 2.5 m/s, 24 mm Hg.** Area and velocity are mild and a gradient of 24 mm Hg falls in the moderate band, so the stenosis is not severe and does not make the syncope an indication for replacement; the syncope needs another explanation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Severe stenosis without symptoms.** With preserved left ventricular function and no high-risk trigger described, confirm true absence of symptoms and weigh close surveillance against early intervention if procedural risk is low."
+          "body": ". Asymptomatic 80-year-old with a cane, 0.8 cm², 4.5 m/s, 50 mm Hg.** Severe but asymptomatic stenosis, with normal ejection fraction and no other cardiac surgery, has no established indication; older adults often become symptomatic undetected, so absence of symptoms should be confirmed, with exercise testing if feasible. The newest guidelines allow early intervention instead of close surveillance in truly asymptomatic severe high-gradient stenosis when procedural risk is low."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Aortic valve replacement is indicated when severe aortic stenosis causes symptoms such as angina, syncope, or heart failure, and discordant echo parameters should be rechecked before intervention. **The 82-year-old with new exertional angina, a valve area of 0.9 cm², and a jet velocity of 4.5 m/s is the best candidate for valve replacement.**\n"
+        "text": "Valve replacement needs severe stenosis plus a trigger. Severe stenosis is a peak jet velocity of 4.0 m/s or more or a mean gradient of 40 mm Hg or more, with a valve area typically 1.0 cm² or less; moderate is 3.0–3.9 m/s or 20–39 mm Hg, and mild 2.0–2.9 m/s or less than 20 mm Hg. The triggers are symptoms (angina, syncope, heart failure or exertional dyspnea), an ejection fraction below 50%, or other cardiac surgery; untreated angina carries a 50% 5-year survival. **Symptomatic severe aortic stenosis is an indication for valve replacement even when left ventricular function is normal.**\n\nWith normal ventricular function in all four, severity and symptoms decide, and only the 82-year-old has both: exertional angina for 3 months with a valve area of 0.9 cm² and a velocity of 4.5 m/s.\n"
       },
       {
         "options": [
@@ -180335,7 +180335,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1150–1152, Tables 75-1 and 75-2. ESC/EACTS 2025 Valvular Heart Disease Guidelines."
+        "text": "\nTrap: syncope and planned bypass surgery look like triggers, but a trigger counts only on top of severe stenosis.\n\nReference · Hazzard 8e, pp. 1150–1152, Tables 75-1 and 75-2. Harrison 22e, p. 2038. ACC/AHA valvular heart disease guideline, 2020, Table 13 and section 3.2.3. ESC/EACTS valvular heart disease guideline, 2025, Recommendation Table 4.\n\nKey note: Hazzard's Table 75-1 (p. 1150) prints severe aortic stenosis as valve area < 1.0 cm², velocity > 4 m/s and mean gradient > 40 mm Hg, moderate as 1.0–1.5 cm², 3–4 m/s and 25–40 mm Hg, and mild as > 1.5 cm², < 3 m/s and < 25 mm Hg; its Table 75-2 (p. 1152) has no general entry for early intervention in asymptomatic severe stenosis, only an ejection fraction < 50%, other cardiac surgery and, at low surgical risk, specific considerations."
       }
     ]
   },
@@ -183669,7 +183669,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "In chronic severe aortic regurgitation, a large left ventricular stroke volume raises systolic arterial pressure while diastolic runoff into the left ventricle causes rapid arterial collapse and a wide pulse pressure. **A Corrigan pulse** is the rapidly rising and collapsing arterial pulse characteristic of aortic regurgitation.\n\n**A. Pulsus parvus et tardus.** A weak, delayed arterial upstroke reflects fixed left ventricular outflow obstruction in severe aortic stenosis.\n**B. Pulsus paradoxus.** An exaggerated inspiratory drop in systolic blood pressure is classically associated with cardiac tamponade.\n**C. Corrigan pulse.** Palpation detects a forceful, rapidly rising pulse followed by abrupt collapse, a classic eponymous sign of aortic insufficiency.\n**D. Pericardial knock.** This early diastolic sound reflects abrupt cessation of ventricular filling in constrictive pericarditis.\n\nReference · Hazzard 8e, p. 1154, Table 75-4.",
+    "explanation": "In chronic severe aortic regurgitation the left ventricle ejects a large stroke volume, raising systolic pressure, while blood flows back into the ventricle in diastole and diastolic pressure falls; the most obvious findings are a diastolic murmur and a widened pulse pressure. The arterial pulse rises sharply and then collapses abruptly, the Corrigan or water-hammer pulse. Other eponymous signs include the Austin Flint murmur (a low-pitched mid-diastolic rumble), Duroziez sign (a to-and-fro femoral artery murmur with compression), Quincke sign (pulsatile nail beds), de Musset sign (head bobbing) and Hill sign (blood pressure higher in the legs than in the arms). **A rapidly rising and abruptly collapsing (Corrigan) pulse is a sign of chronic severe aortic regurgitation.**\n\nThe stem names severe aortic regurgitation and asks for an examination finding; the wide pulse pressure produces exactly this pulse. The other three options are classic signs of other conditions: fixed outflow obstruction, tamponade and constriction.\n\n**A. Pulsus parvus et tardus.** A weak carotid pulse with a slow, delayed upstroke is the pulse of severe aortic stenosis, the opposite of the bounding pulse of regurgitation; arterial stiffening in older adults can mask it.\n**B. Pulsus paradoxus.** A fall in systolic pressure of more than 10 mm Hg with inspiration is the sign of pericardial tamponade, also described with massive pulmonary embolism, hemorrhagic shock, severe obstructive lung disease and tension pneumothorax. It is not a sign of aortic regurgitation.\n**C. Corrigan pulse.** A large stroke volume with diastolic runoff gives the sharp rise and rapid fall-off of the carotid pulse in chronic severe regurgitation, together with the widened pulse pressure. In acute severe regurgitation the pulse pressure may widen only slightly, so the sign belongs to the chronic lesion.\n**D. Pericardial knock.** An early third heart sound at the apex, from the abrupt cessation of ventricular filling, is a finding of chronic constrictive pericarditis. It would fit a question on constriction, not on a regurgitant valve.\n\nReference · Hazzard 8e, pp. 1150, 1154, Table 75-4. Harrison 22e, pp. 1862–1863, 2044, 2083.",
     "ref": "Hazzard 7e · p. 1171 · Table 78-3",
     "images": [],
     "topic": 17,
@@ -183698,34 +183698,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pulsus parvus et tardus.** A weak, delayed arterial upstroke reflects fixed left ventricular outflow obstruction in severe aortic stenosis."
+          "body": ". Pulsus parvus et tardus.** A weak carotid pulse with a slow, delayed upstroke is the pulse of severe aortic stenosis, the opposite of the bounding pulse of regurgitation; arterial stiffening in older adults can mask it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pulsus paradoxus.** An exaggerated inspiratory drop in systolic blood pressure is classically associated with cardiac tamponade."
+          "body": ". Pulsus paradoxus.** A fall in systolic pressure of more than 10 mm Hg with inspiration is the sign of pericardial tamponade, also described with massive pulmonary embolism, hemorrhagic shock, severe obstructive lung disease and tension pneumothorax. It is not a sign of aortic regurgitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Corrigan pulse.** Palpation detects a forceful, rapidly rising pulse followed by abrupt collapse, a classic eponymous sign of aortic insufficiency."
+          "body": ". Corrigan pulse.** A large stroke volume with diastolic runoff gives the sharp rise and rapid fall-off of the carotid pulse in chronic severe regurgitation, together with the widened pulse pressure. In acute severe regurgitation the pulse pressure may widen only slightly, so the sign belongs to the chronic lesion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pericardial knock.** This early diastolic sound reflects abrupt cessation of ventricular filling in constrictive pericarditis."
+          "body": ". Pericardial knock.** An early third heart sound at the apex, from the abrupt cessation of ventricular filling, is a finding of chronic constrictive pericarditis. It would fit a question on constriction, not on a regurgitant valve."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In chronic severe aortic regurgitation, a large left ventricular stroke volume raises systolic arterial pressure while diastolic runoff into the left ventricle causes rapid arterial collapse and a wide pulse pressure. **A Corrigan pulse** is the rapidly rising and collapsing arterial pulse characteristic of aortic regurgitation.\n"
+        "text": "In chronic severe aortic regurgitation the left ventricle ejects a large stroke volume, raising systolic pressure, while blood flows back into the ventricle in diastole and diastolic pressure falls; the most obvious findings are a diastolic murmur and a widened pulse pressure. The arterial pulse rises sharply and then collapses abruptly, the Corrigan or water-hammer pulse. Other eponymous signs include the Austin Flint murmur (a low-pitched mid-diastolic rumble), Duroziez sign (a to-and-fro femoral artery murmur with compression), Quincke sign (pulsatile nail beds), de Musset sign (head bobbing) and Hill sign (blood pressure higher in the legs than in the arms). **A rapidly rising and abruptly collapsing (Corrigan) pulse is a sign of chronic severe aortic regurgitation.**\n\nThe stem names severe aortic regurgitation and asks for an examination finding; the wide pulse pressure produces exactly this pulse. The other three options are classic signs of other conditions: fixed outflow obstruction, tamponade and constriction.\n"
       },
       {
         "options": [
@@ -183748,7 +183748,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1154, Table 75-4."
+        "text": "\nReference · Hazzard 8e, pp. 1150, 1154, Table 75-4. Harrison 22e, pp. 1862–1863, 2044, 2083."
       }
     ]
   },
@@ -212711,7 +212711,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Severe aortic stenosis can affect hemostasis as well as forward blood flow. Nosebleeds, easy bruising or gastrointestinal bleeding may be clues to an acquired bleeding tendency.\n\n**Impaired platelet function is associated with severe aortic stenosis, together with reduced von Willebrand factor.** One clinical presentation is bleeding from dilated colonic vessels, called Heyde syndrome.\n\n**A. Atrioventricular block.** This is a conduction disorder. A higher need for a pacemaker is a concern after transcatheter valve replacement. It does not explain the bleeding complication of the stenosis.\n**B. Flattening of small-intestinal microvilli.** The gastrointestinal lesion associated with Heyde syndrome is colonic angiodysplasia. It is a vascular lesion that can bleed.\n**C. Impaired platelet function.** Platelets are less effective at maintaining hemostasis. Epistaxis or bruising may be the presenting symptom, and the hemostatic abnormalities can resolve after valve replacement.\n**D. Increased von Willebrand factor.** The associated change is a decrease in von Willebrand factor, which helps explain the tendency to bleed.\n\nReference · Hazzard 8e, pp. 1151, 1153.",
+    "explanation": "Severe aortic stenosis can cause an acquired bleeding disorder: shear stress across the narrowed valve unfolds von Willebrand factor, which is then cleaved, so its largest multimers are lost (an acquired type 2 von Willebrand disease), and because the platelet-adhesive function of the factor depends on those multimers, platelet function is impaired. About 20% of patients may present with epistaxis or ecchymoses, and some develop Heyde syndrome, gastrointestinal bleeding from colonic angiodysplasias. **Severe aortic stenosis is associated with impaired platelet function and decreased von Willebrand factor, and these abnormalities resolve after valve replacement.**\n\nThe stem asks for a complication of the stenosis itself: the platelet defect is produced by the stenotic jet and disappears after valve replacement. The gut option tempts because Heyde syndrome is a gastrointestinal bleeding syndrome, but its lesion is vascular (angiodysplasia), not in the absorptive lining of the small intestine.\n\n**A. Atrioventricular block.** Calcification of the aortic valve annulus can encroach on the conduction system and cause atrioventricular block, and block is common after transcatheter replacement (high-degree block in about 10%; pacemakers are needed more often than after surgery). It is the weaker choice because it comes from annular calcium or from the procedure, not from the narrowed orifice; it would fit a question on causes of heart block.\n**B. Flattening of small-intestinal microvilli.** Flattened villi (villous atrophy with crypt hyperplasia) are the lesion of celiac disease and tropical sprue, and effacement of the microvillous brush border is caused by enteropathogenic E. coli; neither is linked to aortic stenosis. Celiac disease and Heyde syndrome can both cause iron deficiency, by malabsorption in the one and by blood loss from colonic angiodysplasia in the other.\n**C. Impaired platelet function.** Von Willebrand factor is the main molecule tethering platelets to injured subendothelium, so loss of its large multimers impairs platelet adhesion and causes epistaxis, ecchymoses or angiodysplastic bleeding. The multimers return when the stenotic valve is replaced.\n**D. Increased von Willebrand factor.** The direction is reversed: aortic stenosis lowers functional von Willebrand factor by cleaving the large multimers that shear stress unfolds. An increase would not explain the bleeding that defines this complication.\n\nTrap: Heyde syndrome makes a gut lesion tempting, but the complication of the stenosis is the platelet and von Willebrand defect behind the bleeding.\n\nReference · Hazzard 8e, pp. 1151, 1153, 1200. Harrison 22e, pp. 309, 766, 926–927, 967, 1925–1926, Table 252-2.",
     "ref": "Hazzard 8e · p. 1151",
     "images": [],
     "topic": 17,
@@ -212733,34 +212733,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Atrioventricular block.** This is a conduction disorder. A higher need for a pacemaker is a concern after transcatheter valve replacement. It does not explain the bleeding complication of the stenosis."
+          "body": ". Atrioventricular block.** Calcification of the aortic valve annulus can encroach on the conduction system and cause atrioventricular block, and block is common after transcatheter replacement (high-degree block in about 10%; pacemakers are needed more often than after surgery). It is the weaker choice because it comes from annular calcium or from the procedure, not from the narrowed orifice; it would fit a question on causes of heart block."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Flattening of small-intestinal microvilli.** The gastrointestinal lesion associated with Heyde syndrome is colonic angiodysplasia. It is a vascular lesion that can bleed."
+          "body": ". Flattening of small-intestinal microvilli.** Flattened villi (villous atrophy with crypt hyperplasia) are the lesion of celiac disease and tropical sprue, and effacement of the microvillous brush border is caused by enteropathogenic E. coli; neither is linked to aortic stenosis. Celiac disease and Heyde syndrome can both cause iron deficiency, by malabsorption in the one and by blood loss from colonic angiodysplasia in the other."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Impaired platelet function.** Platelets are less effective at maintaining hemostasis. Epistaxis or bruising may be the presenting symptom, and the hemostatic abnormalities can resolve after valve replacement."
+          "body": ". Impaired platelet function.** Von Willebrand factor is the main molecule tethering platelets to injured subendothelium, so loss of its large multimers impairs platelet adhesion and causes epistaxis, ecchymoses or angiodysplastic bleeding. The multimers return when the stenotic valve is replaced."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increased von Willebrand factor.** The associated change is a decrease in von Willebrand factor, which helps explain the tendency to bleed."
+          "body": ". Increased von Willebrand factor.** The direction is reversed: aortic stenosis lowers functional von Willebrand factor by cleaving the large multimers that shear stress unfolds. An increase would not explain the bleeding that defines this complication."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Severe aortic stenosis can affect hemostasis as well as forward blood flow. Nosebleeds, easy bruising or gastrointestinal bleeding may be clues to an acquired bleeding tendency.\n\n**Impaired platelet function is associated with severe aortic stenosis, together with reduced von Willebrand factor.** One clinical presentation is bleeding from dilated colonic vessels, called Heyde syndrome.\n"
+        "text": "Severe aortic stenosis can cause an acquired bleeding disorder: shear stress across the narrowed valve unfolds von Willebrand factor, which is then cleaved, so its largest multimers are lost (an acquired type 2 von Willebrand disease), and because the platelet-adhesive function of the factor depends on those multimers, platelet function is impaired. About 20% of patients may present with epistaxis or ecchymoses, and some develop Heyde syndrome, gastrointestinal bleeding from colonic angiodysplasias. **Severe aortic stenosis is associated with impaired platelet function and decreased von Willebrand factor, and these abnormalities resolve after valve replacement.**\n\nThe stem asks for a complication of the stenosis itself: the platelet defect is produced by the stenotic jet and disappears after valve replacement. The gut option tempts because Heyde syndrome is a gastrointestinal bleeding syndrome, but its lesion is vascular (angiodysplasia), not in the absorptive lining of the small intestine.\n"
       },
       {
         "options": [
@@ -212783,7 +212783,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1151, 1153."
+        "text": "\nTrap: Heyde syndrome makes a gut lesion tempting, but the complication of the stenosis is the platelet and von Willebrand defect behind the bleeding.\n\nReference · Hazzard 8e, pp. 1151, 1153, 1200. Harrison 22e, pp. 309, 766, 926–927, 967, 1925–1926, Table 252-2."
       }
     ]
   },
@@ -217241,7 +217241,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "An asymptomatic patient with aortic stenosis still needs echocardiographic surveillance because the rate of progression varies. More severe narrowing warrants a shorter interval, and new angina, syncope or heart-failure symptoms warrant reassessment before the next scheduled examination.\n\n**Twice-yearly echocardiography is an appropriate interval for severe asymptomatic stenosis.** Annual examinations are also an option in severe disease.\n\n**A. Mild stenosis only when symptoms appear.** Periodic imaging can detect progression before symptoms develop. The usual interval for mild disease is three to five years.\n**B. Moderate stenosis every five years.** Moderate disease calls for imaging every one to two years. Five years is too long for routine follow-up at this severity.\n**C. Severe stenosis twice a year.** An examination every six months falls within the six- to twelve-month follow-up interval.\n**D. Every year regardless of severity.** Annual imaging can be appropriate for severe or moderate stenosis. Applying it to everyone overlooks the longer interval used for mild disease.\n\nReference · Hazzard 8e, p. 1151.",
+    "explanation": "Truly asymptomatic patients with aortic stenosis survive like age-matched people without it, but the stenosis progresses (on average about 0.3 m/s in velocity and 0.1 cm² in valve area per year) at a rate that is hard to predict in an individual, so echocardiography is repeated at intervals set by severity: severe stenosis every 6 to 12 months, moderate every 1 to 2 years, mild every 3 to 5 years. Patients are told to report angina, syncope or heart-failure symptoms, which call for reassessment at once rather than at the next scheduled study. **In asymptomatic severe aortic stenosis, echocardiography is repeated every 6 to 12 months, that is, once or twice a year.**\n\nEach option ties an interval to a severity, so the question is which pairing matches. Twice a year for severe stenosis falls inside the 6- to 12-month interval; the other three intervals are too long for their severity or ignore severity.\n\n**A. Mild stenosis only when symptoms appear.** Mild stenosis is still imaged every 3 to 5 years, because it progresses and can become severe before symptoms appear. New symptoms prompt an extra study at any severity, but they do not replace scheduled surveillance.\n**B. Moderate stenosis every five years.** Moderate stenosis is imaged every 1 to 2 years, and the newest guidelines review moderate degenerative stenosis at least annually; 5 years is the upper end of the interval for mild stenosis.\n**C. Severe stenosis twice a year.** Every 6 months is the short end of the 6- to 12-month interval for severe stenosis, and it also meets the newest recommendation of follow-up at least every 6 months; once a year is the other end of the range.\n**D. Once a year regardless of severity.** A yearly study fits severe or moderate stenosis but images mild stenosis far more often than needed, and the interval must shorten as severity increases. Surveillance is graded by severity, not fixed.\n\nTrap: a single yearly interval sounds safe, but surveillance is graded by severity: shorter as the stenosis tightens, longer while it is mild.\n\nReference · Hazzard 8e, pp. 1150–1151. Harrison 22e, p. 2038, Table 272-2. ACC/AHA valvular heart disease guideline, 2020, Table 5. ESC/EACTS valvular heart disease guideline, 2025, section 8.6.",
     "ref": "Hazzard 8e · p. 1151",
     "images": [],
     "topic": 17,
@@ -217262,34 +217262,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mild stenosis only when symptoms appear.** Periodic imaging can detect progression before symptoms develop. The usual interval for mild disease is three to five years."
+          "body": ". Mild stenosis only when symptoms appear.** Mild stenosis is still imaged every 3 to 5 years, because it progresses and can become severe before symptoms appear. New symptoms prompt an extra study at any severity, but they do not replace scheduled surveillance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Moderate stenosis every five years.** Moderate disease calls for imaging every one to two years. Five years is too long for routine follow-up at this severity."
+          "body": ". Moderate stenosis every five years.** Moderate stenosis is imaged every 1 to 2 years, and the newest guidelines review moderate degenerative stenosis at least annually; 5 years is the upper end of the interval for mild stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Severe stenosis twice a year.** An examination every six months falls within the six- to twelve-month follow-up interval."
+          "body": ". Severe stenosis twice a year.** Every 6 months is the short end of the 6- to 12-month interval for severe stenosis, and it also meets the newest recommendation of follow-up at least every 6 months; once a year is the other end of the range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Every year regardless of severity.** Annual imaging can be appropriate for severe or moderate stenosis. Applying it to everyone overlooks the longer interval used for mild disease."
+          "body": ". Once a year regardless of severity.** A yearly study fits severe or moderate stenosis but images mild stenosis far more often than needed, and the interval must shorten as severity increases. Surveillance is graded by severity, not fixed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "An asymptomatic patient with aortic stenosis still needs echocardiographic surveillance because the rate of progression varies. More severe narrowing warrants a shorter interval, and new angina, syncope or heart-failure symptoms warrant reassessment before the next scheduled examination.\n\n**Twice-yearly echocardiography is an appropriate interval for severe asymptomatic stenosis.** Annual examinations are also an option in severe disease.\n"
+        "text": "Truly asymptomatic patients with aortic stenosis survive like age-matched people without it, but the stenosis progresses (on average about 0.3 m/s in velocity and 0.1 cm² in valve area per year) at a rate that is hard to predict in an individual, so echocardiography is repeated at intervals set by severity: severe stenosis every 6 to 12 months, moderate every 1 to 2 years, mild every 3 to 5 years. Patients are told to report angina, syncope or heart-failure symptoms, which call for reassessment at once rather than at the next scheduled study. **In asymptomatic severe aortic stenosis, echocardiography is repeated every 6 to 12 months, that is, once or twice a year.**\n\nEach option ties an interval to a severity, so the question is which pairing matches. Twice a year for severe stenosis falls inside the 6- to 12-month interval; the other three intervals are too long for their severity or ignore severity.\n"
       },
       {
         "options": [
@@ -217312,7 +217312,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1151."
+        "text": "\nTrap: a single yearly interval sounds safe, but surveillance is graded by severity: shorter as the stenosis tightens, longer while it is mild.\n\nReference · Hazzard 8e, pp. 1150–1151. Harrison 22e, p. 2038, Table 272-2. ACC/AHA valvular heart disease guideline, 2020, Table 5. ESC/EACTS valvular heart disease guideline, 2025, section 8.6."
       }
     ]
   },
@@ -237229,7 +237229,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "A small valve area, a high pressure gradient and chest pain establish severe symptomatic aortic stenosis. The decision now turns on whether an intervention is likely to improve this patient's life in a way that matters to him. **Advanced dementia favors palliative treatment directed at symptom relief when meaningful benefit from valve replacement is unlikely.**\n\n**A. Surgical aortic valve replacement.** Surgery can relieve symptoms and extend life, but requires an operation and recovery. Severe dementia weighs against that burden when the likely benefit is limited.\n**B. Transcatheter aortic valve replacement.** A catheter approach avoids open surgery but still carries risks, including vascular injury and permanent pacemaker implantation. Technical feasibility does not establish meaningful benefit.\n**C. Palliative treatment.** Discuss the patient's priorities with him to the extent possible and with those who know his wishes. Managing symptoms fits the advanced dementia and severe symptomatic disease described.\n**D. Repeat echocardiography in a year.** The diagnosis and severity are already clear. His chest pain warrants a treatment decision now.\n\nReference · Hazzard 8e, pp. 1151–1153, Table 75-3.",
+    "explanation": "Once aortic stenosis causes symptoms, surgical or transcatheter valve replacement should be considered for every patient with a remaining life expectancy of at least 1 year and performed as soon as feasible. Medical management is palliative, mainly for patients whose life expectancy is under 1 year even after a successful procedure or who have a high chance of a poor outcome (death or no symptom relief) from advanced age, frailty, dementia or other systemic conditions. Palliative care relieves symptoms temporarily without prolonging life, avoids procedural stroke, pacemaker and vascular complications, and is favoured by limited life expectancy, severe dementia, severe frailty or multiorgan impairment. **In severe symptomatic aortic stenosis with advanced dementia, palliative care aimed at symptom relief is favoured over valve replacement.**\n\nA valve area of 0.6 cm², a mean gradient of 50 mm Hg and a velocity of 5 m/s (very severe) with chest pain make this symptomatic severe stenosis. Advanced dementia decides the approach: little gain in survival or quality of life is expected, and then palliative care is recommended after shared decision-making with those who know his values.\n\n**A. Surgical aortic valve replacement.** Surgery is favoured by longer life expectancy, few frailty markers and concomitant coronary or valve disease; it brings the longest hospital stay and recovery to a patient unlikely to benefit.\n**B. Transcatheter aortic valve replacement.** The transcatheter route suits fewer years of life expectancy, severe comorbidity or mobility problems, but it is recommended when predicted survival after the procedure exceeds 12 months with acceptable quality of life, frailty and short expected longevity can make it inappropriate, and it adds more pacemaker and vascular complications than surgery.\n**C. Palliative treatment for symptom relief.** Symptom-directed care relieves the chest pain temporarily without prolonging life, spares him procedural risks and fits goals of care that avoid futile procedures.\n**D. Repeat echocardiography in a year.** Scheduled imaging is surveillance for asymptomatic stenosis; severe stenosis with chest pain already meets the criteria for intervention, and progression to death is rapid once symptoms appear.\n\nTrap: very severe numbers pull toward replacement, but they only establish the indication; the dementia decides whether replacement would benefit him.\n\nReference · Hazzard 8e, pp. 1150–1153, Tables 75-2 and 75-3. Harrison 22e, pp. 2040, 2042, Table 272-3. ACC/AHA valvular heart disease guideline, 2020, section 3.2.4.2.",
     "ref": "Hazzard 8e · p. 1153 · Table 75-3",
     "images": [],
     "topic": 52,
@@ -237248,34 +237248,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Surgical aortic valve replacement.** Surgery can relieve symptoms and extend life, but requires an operation and recovery. Severe dementia weighs against that burden when the likely benefit is limited."
+          "body": ". Surgical aortic valve replacement.** Surgery is favoured by longer life expectancy, few frailty markers and concomitant coronary or valve disease; it brings the longest hospital stay and recovery to a patient unlikely to benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transcatheter aortic valve replacement.** A catheter approach avoids open surgery but still carries risks, including vascular injury and permanent pacemaker implantation. Technical feasibility does not establish meaningful benefit."
+          "body": ". Transcatheter aortic valve replacement.** The transcatheter route suits fewer years of life expectancy, severe comorbidity or mobility problems, but it is recommended when predicted survival after the procedure exceeds 12 months with acceptable quality of life, frailty and short expected longevity can make it inappropriate, and it adds more pacemaker and vascular complications than surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Palliative treatment.** Discuss the patient's priorities with him to the extent possible and with those who know his wishes. Managing symptoms fits the advanced dementia and severe symptomatic disease described."
+          "body": ". Palliative treatment for symptom relief.** Symptom-directed care relieves the chest pain temporarily without prolonging life, spares him procedural risks and fits goals of care that avoid futile procedures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeat echocardiography in a year.** The diagnosis and severity are already clear. His chest pain warrants a treatment decision now."
+          "body": ". Repeat echocardiography in a year.** Scheduled imaging is surveillance for asymptomatic stenosis; severe stenosis with chest pain already meets the criteria for intervention, and progression to death is rapid once symptoms appear."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "A small valve area, a high pressure gradient and chest pain establish severe symptomatic aortic stenosis. The decision now turns on whether an intervention is likely to improve this patient's life in a way that matters to him. **Advanced dementia favors palliative treatment directed at symptom relief when meaningful benefit from valve replacement is unlikely.**\n"
+        "text": "Once aortic stenosis causes symptoms, surgical or transcatheter valve replacement should be considered for every patient with a remaining life expectancy of at least 1 year and performed as soon as feasible. Medical management is palliative, mainly for patients whose life expectancy is under 1 year even after a successful procedure or who have a high chance of a poor outcome (death or no symptom relief) from advanced age, frailty, dementia or other systemic conditions. Palliative care relieves symptoms temporarily without prolonging life, avoids procedural stroke, pacemaker and vascular complications, and is favoured by limited life expectancy, severe dementia, severe frailty or multiorgan impairment. **In severe symptomatic aortic stenosis with advanced dementia, palliative care aimed at symptom relief is favoured over valve replacement.**\n\nA valve area of 0.6 cm², a mean gradient of 50 mm Hg and a velocity of 5 m/s (very severe) with chest pain make this symptomatic severe stenosis. Advanced dementia decides the approach: little gain in survival or quality of life is expected, and then palliative care is recommended after shared decision-making with those who know his values.\n"
       },
       {
         "options": [
@@ -237298,7 +237298,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1151–1153, Table 75-3."
+        "text": "\nTrap: very severe numbers pull toward replacement, but they only establish the indication; the dementia decides whether replacement would benefit him.\n\nReference · Hazzard 8e, pp. 1150–1153, Tables 75-2 and 75-3. Harrison 22e, pp. 2040, 2042, Table 272-3. ACC/AHA valvular heart disease guideline, 2020, section 3.2.4.2."
       }
     ]
   },
@@ -239542,7 +239542,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Blood can clot on a mechanical mitral valve and obstruct it or embolize. Prevention requires lifelong anticoagulation with a vitamin K antagonist.\n\n**After mechanical mitral valve replacement, warfarin is the recommended anticoagulant, keeping the international normalized ratio (INR) between 2.5 and 3.5.** Additional antiplatelet treatment depends on the indication and the bleeding risk.\n\n**A. Aspirin.** Aspirin alone does not protect a mechanical valve adequately. It may be added for a separate indication or after thromboembolism despite adequate anticoagulation.\n**B. Clopidogrel.** An antiplatelet drug does not provide the lifelong anticoagulation a mechanical valve requires.\n**C. Apixaban.** Direct-acting oral anticoagulants such as apixaban are not approved for anticoagulation after mechanical valve replacement.\n**D. Warfarin.** Lifelong warfarin reduces thromboembolic risk. The usual target range for a mechanical mitral valve is an INR of 2.5 to 3.5.\n\nReference · Hazzard 8e, pp. 1149, 1161, Table 75-15. European Society of Cardiology and European Association for Cardio-Thoracic Surgery valvular heart disease guideline (2025).",
+    "explanation": "A mechanical valve can thrombose or embolize, more so in the mitral than in the aortic position, so every patient with a mechanical valve needs lifelong anticoagulation with a vitamin K antagonist (warfarin). For a mechanical mitral valve the target INR is 3.0 (range 2.5–3.5); a current-generation bileaflet aortic valve without risk factors uses 2.5 (range 2.0–3.0). Direct oral anticoagulants are not approved for mechanical valves: dabigatran is contraindicated and anti-Xa agents such as apixaban are not recommended; antiplatelet drugs, alone or as dual therapy, cannot replace warfarin. **After mechanical mitral valve replacement, lifelong warfarin to a target INR of 3.0 (range 2.5–3.5) is the recommended anticoagulation.**\n\nThe stem names a mechanical mitral prosthesis, the position with the higher thromboembolic risk and the higher INR target. Of the four drugs, only warfarin is an anticoagulant recommended for mechanical valves; two are antiplatelet drugs and one is a direct oral anticoagulant.\n\n**A. Aspirin.** Aspirin alone does not protect a mechanical valve from thrombosis. Low-dose aspirin (75–100 mg daily) is added to warfarin only for a separate indication, such as symptomatic atherosclerotic disease with acceptable bleeding risk, or after a major thromboembolic event despite an adequate INR, as an alternative to raising the INR target.\n**B. Clopidogrel.** An antiplatelet drug does not provide the anticoagulation a mechanical valve requires, and dual antiplatelet therapy is not recommended to prevent mechanical valve thrombosis. Clopidogrel with aspirin may be reasonable for 3 to 6 months after a transcatheter bioprosthetic valve in patients at low bleeding risk, a different setting.\n**C. Apixaban.** Apixaban is licensed for stroke prevention in atrial fibrillation except in patients with mechanical heart valves or severe rheumatic mitral valve disease; with a mechanical valve, anti-Xa agents are not recommended. It would fit stroke prevention in atrial fibrillation without a mechanical valve or severe rheumatic mitral valve disease.\n**D. Warfarin.** Lifelong warfarin to a target INR of 3.0 (range 2.5–3.5) prevents thrombosis and embolism of a mechanical mitral valve. Thromboembolism still occurs at approximately 1% to 2% per year in anticoagulated patients with mechanical valves, so the INR must be kept in range.\n\nTrap: apixaban is the modern anticoagulant for atrial fibrillation, but a mechanical valve still requires warfarin.\n\nReference · Hazzard 8e, p. 1161, Table 75-15. Harrison 22e, pp. 951–952. ACC/AHA valvular heart disease guideline, 2020, section 11.2. ESC/EACTS valvular heart disease guideline, 2025, Recommendation Table 14 and Table 10.\n\nKey note: Hazzard (p. 1161, Table 75-15) recommends low-dose aspirin for all patients with valve replacement, 75–325 mg daily with a mechanical valve and 75–100 mg daily with a bioprosthesis.",
     "ref": "Hazzard 8e · p. 1161 · Table 75-15",
     "images": [],
     "topic": 17,
@@ -239563,34 +239563,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aspirin.** Aspirin alone does not protect a mechanical valve adequately. It may be added for a separate indication or after thromboembolism despite adequate anticoagulation."
+          "body": ". Aspirin.** Aspirin alone does not protect a mechanical valve from thrombosis. Low-dose aspirin (75–100 mg daily) is added to warfarin only for a separate indication, such as symptomatic atherosclerotic disease with acceptable bleeding risk, or after a major thromboembolic event despite an adequate INR, as an alternative to raising the INR target."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clopidogrel.** An antiplatelet drug does not provide the lifelong anticoagulation a mechanical valve requires."
+          "body": ". Clopidogrel.** An antiplatelet drug does not provide the anticoagulation a mechanical valve requires, and dual antiplatelet therapy is not recommended to prevent mechanical valve thrombosis. Clopidogrel with aspirin may be reasonable for 3 to 6 months after a transcatheter bioprosthetic valve in patients at low bleeding risk, a different setting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Apixaban.** Direct-acting oral anticoagulants such as apixaban are not approved for anticoagulation after mechanical valve replacement."
+          "body": ". Apixaban.** Apixaban is licensed for stroke prevention in atrial fibrillation except in patients with mechanical heart valves or severe rheumatic mitral valve disease; with a mechanical valve, anti-Xa agents are not recommended. It would fit stroke prevention in atrial fibrillation without a mechanical valve or severe rheumatic mitral valve disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Warfarin.** Lifelong warfarin reduces thromboembolic risk. The usual target range for a mechanical mitral valve is an INR of 2.5 to 3.5."
+          "body": ". Warfarin.** Lifelong warfarin to a target INR of 3.0 (range 2.5–3.5) prevents thrombosis and embolism of a mechanical mitral valve. Thromboembolism still occurs at approximately 1% to 2% per year in anticoagulated patients with mechanical valves, so the INR must be kept in range."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Blood can clot on a mechanical mitral valve and obstruct it or embolize. Prevention requires lifelong anticoagulation with a vitamin K antagonist.\n\n**After mechanical mitral valve replacement, warfarin is the recommended anticoagulant, keeping the international normalized ratio (INR) between 2.5 and 3.5.** Additional antiplatelet treatment depends on the indication and the bleeding risk.\n"
+        "text": "A mechanical valve can thrombose or embolize, more so in the mitral than in the aortic position, so every patient with a mechanical valve needs lifelong anticoagulation with a vitamin K antagonist (warfarin). For a mechanical mitral valve the target INR is 3.0 (range 2.5–3.5); a current-generation bileaflet aortic valve without risk factors uses 2.5 (range 2.0–3.0). Direct oral anticoagulants are not approved for mechanical valves: dabigatran is contraindicated and anti-Xa agents such as apixaban are not recommended; antiplatelet drugs, alone or as dual therapy, cannot replace warfarin. **After mechanical mitral valve replacement, lifelong warfarin to a target INR of 3.0 (range 2.5–3.5) is the recommended anticoagulation.**\n\nThe stem names a mechanical mitral prosthesis, the position with the higher thromboembolic risk and the higher INR target. Of the four drugs, only warfarin is an anticoagulant recommended for mechanical valves; two are antiplatelet drugs and one is a direct oral anticoagulant.\n"
       },
       {
         "options": [
@@ -239613,7 +239613,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1149, 1161, Table 75-15. European Society of Cardiology and European Association for Cardio-Thoracic Surgery valvular heart disease guideline (2025)."
+        "text": "\nTrap: apixaban is the modern anticoagulant for atrial fibrillation, but a mechanical valve still requires warfarin.\n\nReference · Hazzard 8e, p. 1161, Table 75-15. Harrison 22e, pp. 951–952. ACC/AHA valvular heart disease guideline, 2020, section 11.2. ESC/EACTS valvular heart disease guideline, 2025, Recommendation Table 14 and Table 10.\n\nKey note: Hazzard (p. 1161, Table 75-15) recommends low-dose aspirin for all patients with valve replacement, 75–325 mg daily with a mechanical valve and 75–100 mg daily with a bioprosthesis."
       }
     ]
   },
@@ -275090,40 +275090,40 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "Dental endocarditis prophylaxis is a single antibiotic dose before selected invasive dental procedures in patients at high cardiac risk, such as someone with a prosthetic valve. An amoxicillin allergy changes which antibiotic can be used.\n\n**For an adult who can take oral medication, azithromycin 500 mg is a current option. Clindamycin 600 mg was an older prophylactic regimen.** These doses belong to different generations of guidance.\n\n**A. Vancomycin 750 mg.** Intravenous vancomycin at this dose is not a standard prophylactic regimen for the dental procedure described.\n**B. Clindamycin 600 mg.** The former regimen used one oral dose an hour before the procedure. Current dental prophylaxis recommendations have removed clindamycin.\n**C. Azithromycin 500 mg.** A single oral dose 30 to 60 minutes before the procedure is an alternative for adults allergic to penicillin or ampicillin.\n**D. Ciprofloxacin 500 g.** Ciprofloxacin has no role in these dental prophylaxis regimens, and the gram dose given is unsafe.\n\nReference · Hazzard 8e, p. 1161, Table 75-14. American Heart Association, Prevention of Infective Endocarditis wallet card, adult dental regimens, 2026.\n\nKey note: Hazzard includes clindamycin as an oral alternative for penicillin allergy (p. 1161, Table 75-14). The current dental prophylaxis regimen includes azithromycin and no longer recommends clindamycin.",
+    "explanation": "Dental endocarditis prophylaxis is a single antibiotic dose 30 to 60 minutes before a qualifying dental procedure in a highest-risk patient, such as one with a prosthetic valve; the standard drug is amoxicillin 2 g orally. With penicillin or ampicillin allergy the current oral choices are azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g if there is no history of anaphylaxis, angioedema or urticaria with penicillin; without oral intake, cefazolin or ceftriaxone 1 g IM or IV. Clindamycin, the former allergy regimen, is no longer recommended because of fatal and non-fatal adverse reactions, including Clostridioides difficile infection. **For a penicillin-allergic adult, azithromycin 500 mg is a current regimen; clindamycin 600 mg is the older regimen, no longer recommended.**\n\nA recorded amoxicillin–clavulanate allergy excludes amoxicillin. Clindamycin 600 mg and azithromycin 500 mg are real allergy regimens from different periods; vancomycin and ciprofloxacin are not dental prophylaxis regimens.\n\n**A. Vancomycin 750 mg.** Vancomycin is not among the adult dental prophylaxis regimens; the parenteral allergy choice is cefazolin or ceftriaxone 1 g, and a 750 mg vancomycin dose matches no prophylaxis schedule.\n**B. Clindamycin 600 mg.** This is the older regimen, 600 mg orally 1 hour before the procedure (intravenously 30 minutes before if oral intake is impossible), correct by the guidance of its time. It is no longer recommended because of fatal and non-fatal adverse reactions, including Clostridioides difficile infection.\n**C. Azithromycin 500 mg.** A single oral 500 mg dose 30 to 60 minutes before the procedure is a current regimen for adults allergic to penicillin or ampicillin, correct by current practice.\n**D. Ciprofloxacin 500 g.** Fluoroquinolones are not among the dental prophylaxis regimens, which are aimed at viridans group streptococci. A dose printed in grams is in any case impossible.\n\nTrap: two options are real regimens from different periods; clindamycin was the standard allergy choice and azithromycin is the current one.\n\nReference · Hazzard 8e, p. 1161, Table 75-14. Harrison 22e, p. 1048, Table 133-8. AHA prevention of infective endocarditis wallet card, adult dental regimens, 2026.\n\nKey note: Hazzard's Table 75-14 (p. 1161) lists clindamycin 600 mg orally 1 hour before (or intravenously 30 minutes before) or cephalexin 2 g as the penicillin-allergy regimens; the current dental regimen includes azithromycin and no longer recommends clindamycin.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vancomycin 750 mg.** Intravenous vancomycin at this dose is not a standard prophylactic regimen for the dental procedure described."
+          "body": ". Vancomycin 750 mg.** Vancomycin is not among the adult dental prophylaxis regimens; the parenteral allergy choice is cefazolin or ceftriaxone 1 g, and a 750 mg vancomycin dose matches no prophylaxis schedule."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clindamycin 600 mg.** The former regimen used one oral dose an hour before the procedure. Current dental prophylaxis recommendations have removed clindamycin."
+          "body": ". Clindamycin 600 mg.** This is the older regimen, 600 mg orally 1 hour before the procedure (intravenously 30 minutes before if oral intake is impossible), correct by the guidance of its time. It is no longer recommended because of fatal and non-fatal adverse reactions, including Clostridioides difficile infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Azithromycin 500 mg.** A single oral dose 30 to 60 minutes before the procedure is an alternative for adults allergic to penicillin or ampicillin."
+          "body": ". Azithromycin 500 mg.** A single oral 500 mg dose 30 to 60 minutes before the procedure is a current regimen for adults allergic to penicillin or ampicillin, correct by current practice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ciprofloxacin 500 g.** Ciprofloxacin has no role in these dental prophylaxis regimens, and the gram dose given is unsafe."
+          "body": ". Ciprofloxacin 500 g.** Fluoroquinolones are not among the dental prophylaxis regimens, which are aimed at viridans group streptococci. A dose printed in grams is in any case impossible."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Dental endocarditis prophylaxis is a single antibiotic dose before selected invasive dental procedures in patients at high cardiac risk, such as someone with a prosthetic valve. An amoxicillin allergy changes which antibiotic can be used.\n\n**For an adult who can take oral medication, azithromycin 500 mg is a current option. Clindamycin 600 mg was an older prophylactic regimen.** These doses belong to different generations of guidance.\n"
+        "text": "Dental endocarditis prophylaxis is a single antibiotic dose 30 to 60 minutes before a qualifying dental procedure in a highest-risk patient, such as one with a prosthetic valve; the standard drug is amoxicillin 2 g orally. With penicillin or ampicillin allergy the current oral choices are azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g if there is no history of anaphylaxis, angioedema or urticaria with penicillin; without oral intake, cefazolin or ceftriaxone 1 g IM or IV. Clindamycin, the former allergy regimen, is no longer recommended because of fatal and non-fatal adverse reactions, including Clostridioides difficile infection. **For a penicillin-allergic adult, azithromycin 500 mg is a current regimen; clindamycin 600 mg is the older regimen, no longer recommended.**\n\nA recorded amoxicillin–clavulanate allergy excludes amoxicillin. Clindamycin 600 mg and azithromycin 500 mg are real allergy regimens from different periods; vancomycin and ciprofloxacin are not dental prophylaxis regimens.\n"
       },
       {
         "options": [
@@ -275146,7 +275146,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1161, Table 75-14. American Heart Association, Prevention of Infective Endocarditis wallet card, adult dental regimens, 2026.\n\nKey note: Hazzard includes clindamycin as an oral alternative for penicillin allergy (p. 1161, Table 75-14). The current dental prophylaxis regimen includes azithromycin and no longer recommends clindamycin."
+        "text": "\nTrap: two options are real regimens from different periods; clindamycin was the standard allergy choice and azithromycin is the current one.\n\nReference · Hazzard 8e, p. 1161, Table 75-14. Harrison 22e, p. 1048, Table 133-8. AHA prevention of infective endocarditis wallet card, adult dental regimens, 2026.\n\nKey note: Hazzard's Table 75-14 (p. 1161) lists clindamycin 600 mg orally 1 hour before (or intravenously 30 minutes before) or cephalexin 2 g as the penicillin-allergy regimens; the current dental regimen includes azithromycin and no longer recommends clindamycin."
       }
     ],
     "sourceOptionOrder": true
@@ -279459,7 +279459,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Transcatheter aortic valve implantation (TAVI) places a bioprosthetic valve through a catheter. In symptomatic older patients, its complication profile differs from that of surgical aortic valve replacement. **Permanent pacemaker implantation is more common after TAVI.**\n\n**A. More atrial fibrillation after TAVI.** Postoperative atrial fibrillation was less frequent with the transcatheter approach in the trials comparing it with surgery.\n**B. More stroke after TAVI.** The surgical comparison showed lower postoperative stroke rates with TAVI. An increased stroke risk was observed in a different comparison, against medical treatment in patients at prohibitive surgical risk.\n**C. More pacemakers after TAVI.** Lower risk of needing a permanent pacemaker is one advantage of surgical replacement. This distinction matters when discussing the two procedures.\n**D. Less paravalvular leak after TAVI.** Leakage around the edge of the implanted valve is more frequent with the transcatheter approach.\n\nReference · Hazzard 8e, p. 1153, Table 75-3.",
+    "explanation": "Surgical (SAVR) and transcatheter aortic valve replacement (TAVR) are equally effective in symptomatic older patients at low, intermediate and high surgical risk, but their complications differ. Transcatheter replacement, particularly by the femoral route, has lower rates of postoperative stroke, major bleeding and atrial fibrillation, a shorter hospital stay and faster recovery; surgery has lower rates of permanent pacemaker implantation, paravalvular leak, vascular complications and repeat intervention. **Permanent pacemaker implantation is more frequent after TAVR than after surgical replacement.**\n\nThe stem asks for a true difference in complications. Three options name real complication categories with the direction reversed; only the pacemaker statement has the direction right.\n\n**A. More atrial fibrillation after TAVI.** Reversed: atrial fibrillation after the procedure is less frequent with the transcatheter approach, as are stroke and major bleeding. Postoperative atrial fibrillation is the more common problem after surgery.\n**B. More stroke after TAVI.** Reversed for this comparison: postoperative stroke is lower after transcatheter than after surgical replacement. In patients at prohibitive surgical risk, transcatheter replacement does cause more stroke and vascular complications than medical management with or without balloon valvuloplasty, the comparison in which this statement would be true.\n**C. More pacemakers after TAVI.** The conduction tissue runs close to the aortic annulus, and after transcatheter replacement new left bundle branch block (19%–55%) and high-degree atrioventricular block (about 10%, half of which may resolve before discharge) are common. A lower risk of permanent pacemaker is one of surgery's advantages.\n**D. Less paravalvular leak after TAVI.** Reversed: leakage around the implanted valve, like vascular complications, is more frequent after transcatheter replacement. Surgery has the lower leak rate.\n\nTrap: the less invasive procedure sounds safer on every count; pacemakers, paravalvular leak and vascular complications are where it does worse.\n\nReference · Hazzard 8e, pp. 1153, 1200, Table 75-3. Harrison 22e, pp. 1925, 2041.",
     "topics": [
       52
     ],
@@ -279468,34 +279468,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More atrial fibrillation after TAVI.** Postoperative atrial fibrillation was less frequent with the transcatheter approach in the trials comparing it with surgery."
+          "body": ". More atrial fibrillation after TAVI.** Reversed: atrial fibrillation after the procedure is less frequent with the transcatheter approach, as are stroke and major bleeding. Postoperative atrial fibrillation is the more common problem after surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More stroke after TAVI.** The surgical comparison showed lower postoperative stroke rates with TAVI. An increased stroke risk was observed in a different comparison, against medical treatment in patients at prohibitive surgical risk."
+          "body": ". More stroke after TAVI.** Reversed for this comparison: postoperative stroke is lower after transcatheter than after surgical replacement. In patients at prohibitive surgical risk, transcatheter replacement does cause more stroke and vascular complications than medical management with or without balloon valvuloplasty, the comparison in which this statement would be true."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". More pacemakers after TAVI.** Lower risk of needing a permanent pacemaker is one advantage of surgical replacement. This distinction matters when discussing the two procedures."
+          "body": ". More pacemakers after TAVI.** The conduction tissue runs close to the aortic annulus, and after transcatheter replacement new left bundle branch block (19%–55%) and high-degree atrioventricular block (about 10%, half of which may resolve before discharge) are common. A lower risk of permanent pacemaker is one of surgery's advantages."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less paravalvular leak after TAVI.** Leakage around the edge of the implanted valve is more frequent with the transcatheter approach."
+          "body": ". Less paravalvular leak after TAVI.** Reversed: leakage around the implanted valve, like vascular complications, is more frequent after transcatheter replacement. Surgery has the lower leak rate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Transcatheter aortic valve implantation (TAVI) places a bioprosthetic valve through a catheter. In symptomatic older patients, its complication profile differs from that of surgical aortic valve replacement. **Permanent pacemaker implantation is more common after TAVI.**\n"
+        "text": "Surgical (SAVR) and transcatheter aortic valve replacement (TAVR) are equally effective in symptomatic older patients at low, intermediate and high surgical risk, but their complications differ. Transcatheter replacement, particularly by the femoral route, has lower rates of postoperative stroke, major bleeding and atrial fibrillation, a shorter hospital stay and faster recovery; surgery has lower rates of permanent pacemaker implantation, paravalvular leak, vascular complications and repeat intervention. **Permanent pacemaker implantation is more frequent after TAVR than after surgical replacement.**\n\nThe stem asks for a true difference in complications. Three options name real complication categories with the direction reversed; only the pacemaker statement has the direction right.\n"
       },
       {
         "options": [
@@ -279518,7 +279518,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1153, Table 75-3."
+        "text": "\nTrap: the less invasive procedure sounds safer on every count; pacemakers, paravalvular leak and vascular complications are where it does worse.\n\nReference · Hazzard 8e, pp. 1153, 1200, Table 75-3. Harrison 22e, pp. 1925, 2041."
       }
     ]
   },
@@ -281636,40 +281636,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Mitral stenosis narrows the mitral orifice and raises left atrial pressure, and the left atrium enlarges. The enlarged left atrium can compress the left recurrent laryngeal nerve, causing hoarseness (Ortner syndrome).\n\n**Hoarseness can result from mitral stenosis when the enlarged left atrium compresses the left recurrent laryngeal nerve.**\n\n**A. Pulsus paradoxus in aortic stenosis.** The pulse described in aortic stenosis is pulsus parvus et tardus, a weak and diminished pulse with a late upstroke, not pulsus paradoxus.\n**B. Arm pressure above leg pressure in aortic insufficiency.** Hill sign of aortic insufficiency is the opposite: blood pressure higher in the lower than in the upper extremity.\n**C. Hoarseness in mitral stenosis.** This is Ortner syndrome. Mitral stenosis more often presents with new-onset atrial fibrillation, an embolic event, fatigue or dyspnea.\n**D. Pulsus parvus et tardus in mitral insufficiency.** This weak, late-rising pulse belongs to aortic stenosis; mitral regurgitation is backflow from the left ventricle into the left atrium during systole and gives a holosystolic apical murmur.\n\nReference · Hazzard 8e, pp. 1150, 1154, 1156, 1158, Table 75-4.",
+    "explanation": "Mitral stenosis raises left atrial pressure and the left atrium enlarges; it often presents with new atrial fibrillation or an embolic event, otherwise with fatigue or dyspnea, and the examination may show an opening snap after the first heart sound and a diastolic rumble. The enlarged left atrium can compress the left recurrent laryngeal nerve and cause hoarseness, Ortner (cardiovocal) syndrome. **Hoarseness from compression of the left recurrent laryngeal nerve by the enlarged left atrium (Ortner syndrome) is a finding of mitral stenosis.**\n\nThe stem asks which pairing of a physical finding with a valve lesion is correct. Each wrong option joins a real sign to the wrong lesion or reverses its direction; only hoarseness belongs to the lesion it is paired with.\n\n**A. Pulsus paradoxus in aortic stenosis.** Aortic stenosis gives pulsus parvus et tardus, a weak, late-rising carotid pulse. Pulsus paradoxus, an inspiratory fall in systolic pressure of more than 10 mm Hg, is the sign of pericardial tamponade.\n**B. Arm pressure higher than leg pressure in aortic insufficiency.** Reversed: Hill sign of aortic insufficiency is blood pressure higher in the lower than in the upper extremity. Leg systolic pressure is usually up to 20 mm Hg above arm pressure, and the difference grows in chronic severe regurgitation.\n**C. Hoarseness in mitral stenosis.** This is Ortner syndrome: the dilated left atrium compresses the left recurrent laryngeal nerve. Mitral stenosis more often comes to attention with new atrial fibrillation, an embolic event, fatigue or dyspnea.\n**D. Pulsus parvus et tardus in mitral insufficiency.** A weak, late-rising pulse is the pulse of aortic stenosis. Mitral regurgitation gives a holosystolic murmur best heard at the apex and radiating to the left axilla, with a third heart sound when the heart enlarges.\n\nReference · Hazzard 8e, pp. 1150, 1154, 1156, 1158, Table 75-4. Harrison 22e, pp. 1862–1863, 2049.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pulsus paradoxus in aortic stenosis.** The pulse described in aortic stenosis is pulsus parvus et tardus, a weak and diminished pulse with a late upstroke, not pulsus paradoxus."
+          "body": ". Pulsus paradoxus in aortic stenosis.** Aortic stenosis gives pulsus parvus et tardus, a weak, late-rising carotid pulse. Pulsus paradoxus, an inspiratory fall in systolic pressure of more than 10 mm Hg, is the sign of pericardial tamponade."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arm pressure above leg pressure in aortic insufficiency.** Hill sign of aortic insufficiency is the opposite: blood pressure higher in the lower than in the upper extremity."
+          "body": ". Arm pressure higher than leg pressure in aortic insufficiency.** Reversed: Hill sign of aortic insufficiency is blood pressure higher in the lower than in the upper extremity. Leg systolic pressure is usually up to 20 mm Hg above arm pressure, and the difference grows in chronic severe regurgitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hoarseness in mitral stenosis.** This is Ortner syndrome. Mitral stenosis more often presents with new-onset atrial fibrillation, an embolic event, fatigue or dyspnea."
+          "body": ". Hoarseness in mitral stenosis.** This is Ortner syndrome: the dilated left atrium compresses the left recurrent laryngeal nerve. Mitral stenosis more often comes to attention with new atrial fibrillation, an embolic event, fatigue or dyspnea."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pulsus parvus et tardus in mitral insufficiency.** This weak, late-rising pulse belongs to aortic stenosis; mitral regurgitation is backflow from the left ventricle into the left atrium during systole and gives a holosystolic apical murmur."
+          "body": ". Pulsus parvus et tardus in mitral insufficiency.** A weak, late-rising pulse is the pulse of aortic stenosis. Mitral regurgitation gives a holosystolic murmur best heard at the apex and radiating to the left axilla, with a third heart sound when the heart enlarges."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Mitral stenosis narrows the mitral orifice and raises left atrial pressure, and the left atrium enlarges. The enlarged left atrium can compress the left recurrent laryngeal nerve, causing hoarseness (Ortner syndrome).\n\n**Hoarseness can result from mitral stenosis when the enlarged left atrium compresses the left recurrent laryngeal nerve.**\n"
+        "text": "Mitral stenosis raises left atrial pressure and the left atrium enlarges; it often presents with new atrial fibrillation or an embolic event, otherwise with fatigue or dyspnea, and the examination may show an opening snap after the first heart sound and a diastolic rumble. The enlarged left atrium can compress the left recurrent laryngeal nerve and cause hoarseness, Ortner (cardiovocal) syndrome. **Hoarseness from compression of the left recurrent laryngeal nerve by the enlarged left atrium (Ortner syndrome) is a finding of mitral stenosis.**\n\nThe stem asks which pairing of a physical finding with a valve lesion is correct. Each wrong option joins a real sign to the wrong lesion or reverses its direction; only hoarseness belongs to the lesion it is paired with.\n"
       },
       {
         "options": [
@@ -281692,7 +281692,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1150, 1154, 1156, 1158, Table 75-4."
+        "text": "\nReference · Hazzard 8e, pp. 1150, 1154, 1156, 1158, Table 75-4. Harrison 22e, pp. 1862–1863, 2049."
       }
     ]
   },
@@ -286549,40 +286549,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "A narrowed aortic valve obstructs left ventricular outflow during systole, and the left ventricle responds with compensatory hypertrophy. A valve area of 0.8 cm² is in the severe range (less than 1.0 cm²), yet aortic stenosis has a long asymptomatic latency period.\n\n**Compensatory left ventricular (LV) hypertrophy is characteristic of aortic stenosis and can be seen on the electrocardiogram (ECG), on echocardiogram and even on chest x-ray.**\n\n**A. Vitamin B12 deficiency anemia.** The blood-related association of severe aortic stenosis is impaired platelet function with decreased von Willebrand factor, causing epistaxis, ecchymoses or gastrointestinal bleeding from colonic angiodysplasias (Heyde syndrome), not vitamin B12 deficiency.\n**B. A third heart sound.** The findings described in aortic stenosis are a harsh, late-peaking crescendo-decrescendo systolic murmur, a second heart sound that may be paradoxically split, and a weak pulse with a late upstroke; a third sound is not among them.\n**C. LV hypertrophy on ECG.** Ventricular hypertrophy can produce characteristic ECG changes, and echocardiography shows the degree of hypertrophy as well as the severity of stenosis.\n**D. Progressively widening pulse pressure.** A widened pulse pressure is one of the most obvious findings of aortic insufficiency; aortic stenosis gives pulsus parvus et tardus, a weak and diminished pulse with a late upstroke.\n\nReference · Hazzard 8e, pp. 1150–1151, 1154, Table 75-1.",
+    "explanation": "Aortic stenosis obstructs left ventricular outflow, and the ventricle responds with compensatory hypertrophy, seen on echocardiogram, on ECG and even on chest x-ray; the hypertrophy raises oxygen demand and can cause subendocardial ischemia. Most patients with severe stenosis have hypertrophy on the ECG, although its absence does not exclude severe obstruction. In the asymptomatic phase the main finding is a harsh, late-peaking systolic murmur at the right second interspace radiating to the carotids, with a second heart sound that may be paradoxically split and a weak, late-rising carotid pulse. **Left ventricular hypertrophy, usually visible on the ECG in severe disease, is the characteristic consequence of aortic stenosis.**\n\nA valve area of 0.8 cm² is severe stenosis by any grading, and the asymptomatic 91-year-old without regional wall-motion abnormality is in the compensated phase, where hypertrophy is the expected adaptation. Most patients with severe stenosis show it on the ECG, which makes it the finding seen with high frequency.\n\n**A. Vitamin B12 deficiency anemia in some patients.** The hematologic association of severe aortic stenosis is impaired platelet function with decreased von Willebrand factor, which can cause epistaxis, ecchymoses or gastrointestinal bleeding from colonic angiodysplasia (Heyde syndrome). Anemia from that chronic blood loss is iron deficiency, not vitamin B12 deficiency.\n**B. A third heart sound.** Auscultation in aortic stenosis gives the late-peaking systolic murmur and a second sound that may be paradoxically split, and an S4 is frequent because of hypertrophy. A third sound generally appears only late, when the ventricle dilates and systolic function is severely compromised, which does not fit this compensated, asymptomatic patient.\n**C. LV hypertrophy on ECG in a high proportion.** Compensatory hypertrophy is present in most patients with severe stenosis and shows on the ECG, with ST depression and T-wave inversion ('strain') in advanced cases. The ECG does not correlate closely with severity, so it supports the diagnosis but does not grade the stenosis.\n**D. Pulse pressure widening as the disease advances.** A widened pulse pressure is one of the most obvious findings of chronic aortic regurgitation. In aortic stenosis the pulse is small and late-rising, and in late disease, as stroke volume falls, systolic pressure may fall and the pulse pressure narrows.\n\nTrap: a third heart sound and a wide pulse pressure are real signs, but of a dilated ventricle and of aortic regurgitation.\n\nReference · Hazzard 8e, pp. 1150–1151, 1154. Harrison 22e, pp. 766, 2037–2038.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vitamin B12 deficiency anemia.** The blood-related association of severe aortic stenosis is impaired platelet function with decreased von Willebrand factor, causing epistaxis, ecchymoses or gastrointestinal bleeding from colonic angiodysplasias (Heyde syndrome), not vitamin B12 deficiency."
+          "body": ". Vitamin B12 deficiency anemia in some patients.** The hematologic association of severe aortic stenosis is impaired platelet function with decreased von Willebrand factor, which can cause epistaxis, ecchymoses or gastrointestinal bleeding from colonic angiodysplasia (Heyde syndrome). Anemia from that chronic blood loss is iron deficiency, not vitamin B12 deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A third heart sound.** The findings described in aortic stenosis are a harsh, late-peaking crescendo-decrescendo systolic murmur, a second heart sound that may be paradoxically split, and a weak pulse with a late upstroke; a third sound is not among them."
+          "body": ". A third heart sound.** Auscultation in aortic stenosis gives the late-peaking systolic murmur and a second sound that may be paradoxically split, and an S4 is frequent because of hypertrophy. A third sound generally appears only late, when the ventricle dilates and systolic function is severely compromised, which does not fit this compensated, asymptomatic patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". LV hypertrophy on ECG.** Ventricular hypertrophy can produce characteristic ECG changes, and echocardiography shows the degree of hypertrophy as well as the severity of stenosis."
+          "body": ". LV hypertrophy on ECG in a high proportion.** Compensatory hypertrophy is present in most patients with severe stenosis and shows on the ECG, with ST depression and T-wave inversion ('strain') in advanced cases. The ECG does not correlate closely with severity, so it supports the diagnosis but does not grade the stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Progressively widening pulse pressure.** A widened pulse pressure is one of the most obvious findings of aortic insufficiency; aortic stenosis gives pulsus parvus et tardus, a weak and diminished pulse with a late upstroke."
+          "body": ". Pulse pressure widening as the disease advances.** A widened pulse pressure is one of the most obvious findings of chronic aortic regurgitation. In aortic stenosis the pulse is small and late-rising, and in late disease, as stroke volume falls, systolic pressure may fall and the pulse pressure narrows."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "A narrowed aortic valve obstructs left ventricular outflow during systole, and the left ventricle responds with compensatory hypertrophy. A valve area of 0.8 cm² is in the severe range (less than 1.0 cm²), yet aortic stenosis has a long asymptomatic latency period.\n\n**Compensatory left ventricular (LV) hypertrophy is characteristic of aortic stenosis and can be seen on the electrocardiogram (ECG), on echocardiogram and even on chest x-ray.**\n"
+        "text": "Aortic stenosis obstructs left ventricular outflow, and the ventricle responds with compensatory hypertrophy, seen on echocardiogram, on ECG and even on chest x-ray; the hypertrophy raises oxygen demand and can cause subendocardial ischemia. Most patients with severe stenosis have hypertrophy on the ECG, although its absence does not exclude severe obstruction. In the asymptomatic phase the main finding is a harsh, late-peaking systolic murmur at the right second interspace radiating to the carotids, with a second heart sound that may be paradoxically split and a weak, late-rising carotid pulse. **Left ventricular hypertrophy, usually visible on the ECG in severe disease, is the characteristic consequence of aortic stenosis.**\n\nA valve area of 0.8 cm² is severe stenosis by any grading, and the asymptomatic 91-year-old without regional wall-motion abnormality is in the compensated phase, where hypertrophy is the expected adaptation. Most patients with severe stenosis show it on the ECG, which makes it the finding seen with high frequency.\n"
       },
       {
         "options": [
@@ -286605,7 +286605,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1150–1151, 1154, Table 75-1."
+        "text": "\nTrap: a third heart sound and a wide pulse pressure are real signs, but of a dilated ventricle and of aortic regurgitation.\n\nReference · Hazzard 8e, pp. 1150–1151, 1154. Harrison 22e, pp. 766, 2037–2038."
       }
     ]
   },
