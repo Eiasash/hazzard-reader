@@ -421,5 +421,4 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
   html body #chapterHeader.study-header .chapter-switch button{min-block-size:38px!important;min-height:38px!important;height:38px!important}
   html body #copy .revision-switch>:is(a,span),html body.revision-focus #copy>.revision-focus-bar.revision-switch>:is(a,span){min-block-size:36px!important}
   html body #chapterSortSelect,html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
-  html body #sizeChoices>button,html body [data-theme-choice]{min-height:36px!important;min-block-size:36px!important;height:36px!important}
 }

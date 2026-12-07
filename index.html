@@ -23,6 +23,10 @@ window.HazzardTheme = (() => {
   system.addEventListener('change', () => { if (choice === 'system') apply(); });
   return {select, get choice() { return choice; }};
 })();
+// One icon set for the whole site: the symbols are at the top of <body>, drawn in the tab bar's stroke style.
+window.HazzardIcon = name => '<svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-' + name + '"/></svg>';
+// (i): a sentence that would otherwise sit on the screen; it opens from the icon and closes on a tap outside it.
+window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popovertarget="' + id + '" aria-label="' + label + '">' + HazzardIcon('info') + '</button><span id="' + id + '" popover class="tip-text">' + text + '</span>';
 </script>
 <script>
 (()=>{const query=new URLSearchParams(location.search),id=query.get('chapter');
@@ -338,7 +342,6 @@ body{padding-block-end:var(--tabs-height)}
 .missed-question p{font-size:var(--type-control)}
 .missed-question details{margin-bottom:8px}
 .notebook-backup{margin-top:24px;padding-top:16px;border-top:1px solid var(--rule)}
-.notebook-backup button{width:100%;margin-bottom:8px;text-align:center}
 #backupStatus{margin:8px 0 0}
  :is(#backupNoteWarning,#keepFlashcards){inset:0;margin:auto;inline-size:min(26rem,calc(100% - 2rem));block-size:fit-content;max-block-size:calc(100% - 2rem);overflow:auto;padding:var(--s4);border:var(--line) solid var(--control);border-radius:var(--radius)}
 :is(#backupNoteWarning,#keepFlashcards)::backdrop{background:var(--veil)}
@@ -548,7 +551,6 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #panel [data-pane="practice"]>p{display:none}
 #panel .nb-heading,#panel .nb-group h3{font:600 var(--type-control)/1.3 var(--ui);margin:calc(6px * var(--fs,1)) 0 calc(2px * var(--fs,1))}
 #panel .notebook-backup{margin-top:calc(6px * var(--fs,1));padding-top:calc(6px * var(--fs,1))}
-#panel .notebook-backup button{min-height:44px;min-block-size:44px;margin-bottom:4px;padding:calc(5px * var(--fs,1)) calc(8px * var(--fs,1))}
 #panel:not([data-current-pane="tools"]) #panelBack{margin:0;min-height:44px;min-block-size:44px;padding-block:2px}
 
 .changed-questions summary{cursor:pointer;min-height:44px;padding:10px 4px;font:600 var(--type-control)/1.5 var(--ui)}
@@ -583,7 +585,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 .contents-steps{display:flex;justify-content:space-between;gap:8px}
 .contents-steps button{min-width:44px;min-height:44px;font-size:var(--type-heading)}
 #chapterHeader #chapterHeaderTitle{min-width:44px}
-#backupNotebook,#sendNotebook,#restoreNotebook,#shufflePastOptions{min-height:44px;min-block-size:44px;min-width:44px}
+#shufflePastOptions{min-height:44px;min-block-size:44px;min-width:44px}
 [data-review="bank"],[data-changed="bank"],[data-stats="bank"],.mcq-page a[href="?chapter=bank"]{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
 @media(max-width:450px){
   #chapterHeader #markToggle{flex:0 0 44px;min-width:44px;width:44px;max-width:44px;padding-inline:0}
@@ -637,6 +639,46 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </style>
 </head>
 <body>
+<svg id="iconSprite" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><defs>
+<symbol id="ic-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></symbol>
+<symbol id="ic-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="ic-book" viewBox="0 0 24 24"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></symbol>
+<symbol id="ic-page" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></symbol>
+<symbol id="ic-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></symbol>
+<symbol id="ic-download" viewBox="0 0 24 24"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></symbol>
+<symbol id="ic-upload" viewBox="0 0 24 24"><path d="M12 15V5M8 8.5l4-4 4 4M5 19h14"/></symbol>
+<symbol id="ic-box" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></symbol>
+<symbol id="ic-send" viewBox="0 0 24 24"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></symbol>
+<symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+<symbol id="ic-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+<symbol id="ic-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="ic-underline" viewBox="0 0 24 24"><path d="M7 4v7a5 5 0 0 0 10 0V4"/><path d="M5 20h14" style="stroke:var(--underline-red,#b81d2b)"/></symbol>
+<symbol id="ic-number" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10.5 9l2-1.5V17"/></symbol>
+<symbol id="ic-note" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+<symbol id="ic-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+<symbol id="ic-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1l1-12M9 7V4h6v3"/></symbol>
+<symbol id="ic-more" viewBox="0 0 24 24"><path d="M5 12v.01M12 12v.01M19 12v.01" stroke-width="3"/></symbol>
+<symbol id="ic-bookmark" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></symbol>
+<symbol id="ic-marker" viewBox="0 0 24 24"><path d="M4 20h6M14.5 4.5l5 5L11 18H6v-5z"/></symbol>
+<symbol id="ic-cards" viewBox="0 0 24 24"><rect x="3.5" y="7" width="13" height="10" rx="2"/><path d="M7.5 4h11a2 2 0 0 1 2 2v8"/></symbol>
+<symbol id="ic-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-5M12 16V8M17 16v-2"/></symbol>
+<symbol id="ic-flag" viewBox="0 0 24 24"><path d="M6 21V4M6 5h11l-2 3.5 2 3.5H6"/></symbol>
+<symbol id="ic-missed" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></symbol>
+<symbol id="ic-done" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+<symbol id="ic-redo" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.1-5M19 4v4h-4"/></symbol>
+<symbol id="ic-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+<symbol id="ic-sliders" viewBox="0 0 24 24"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+<symbol id="ic-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+<symbol id="ic-pill" viewBox="0 0 24 24"><rect x="3" y="8.5" width="18" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></symbol>
+<symbol id="ic-tag" viewBox="0 0 24 24"><path d="M4 4h7l9 9-7 7-9-9zM8 8v.01"/></symbol>
+<symbol id="ic-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+<symbol id="ic-eraser" viewBox="0 0 24 24"><path d="M5 20h14M9 17l-3.5-3.5a1.4 1.4 0 0 1 0-2l7-7a1.4 1.4 0 0 1 2 0l4 4a1.4 1.4 0 0 1 0 2L12 17z"/></symbol>
+<symbol id="ic-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7.5V19l-4-2v-4.5z"/></symbol>
+<symbol id="ic-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12v.01"/></symbol>
+<symbol id="ic-jump" viewBox="0 0 24 24"><path d="M4 12h11M11 7l5 5-5 5M20 5v14"/></symbol>
+<symbol id="ic-text" viewBox="0 0 24 24"><path d="M9 5h6M12 5v14M9 19h6"/></symbol>
+</defs></svg>
 <main>
 <div id="readerViewport"><p id="readerNotice" role="status" aria-live="polite" hidden></p><div id="readerRecovery" hidden></div><div id="readerScroll">
 <div id="reader" class="page">
@@ -649,6 +691,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </div></div>
 <div id="desk" class="page" hidden>
   <h1 class="sr-only">Study today</h1>
+  <a id="homeGuide" class="home-guide" href="guide.html" aria-label="How to use this site"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-bulb"/></svg><span>Quick guide</span></a>
   <div class="home-priorities">
     <section class="resume-card" aria-label="Chapter summary">
       <p class="eyebrow" hidden>Continue studying</p><h2 id="resumeTitle" hidden></h2>
@@ -656,18 +699,17 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     </section>
     <section class="home-daily" aria-labelledby="homeDailyHeading">
       <h2 id="homeDailyHeading">Daily review</h2>
-      <a id="homeReview" href="?chapter=bank&amp;review=1"><span>Review questions</span><span id="homeReviewCount">Loading…</span></a>
-      <a id="officialDue" href="?chapter=bank&amp;review=1&amp;queue=official" hidden><span>Official only</span><span id="officialCount"></span></a>
-      <button type="button" id="homeFlashDue"><span>Flashcards</span><span data-flash-due>Browse</span></button>
+      <a id="homeReview" href="?chapter=bank&amp;review=1"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-question"/></svg><span>Review questions</span><span id="homeReviewCount">Loading…</span></a>
+      <a id="officialDue" href="?chapter=bank&amp;review=1&amp;queue=official" hidden><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-calendar"/></svg><span>Official only</span><span id="officialCount"></span></a>
+      <button type="button" id="homeFlashDue"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-cards"/></svg><span>Flashcards</span><span data-flash-due>Browse</span></button>
     </section>
 
   </div>
-  <nav class="home-shortcuts" aria-label="Find study material"><a href="?tab=chapters" data-focus-search><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Find chapter or drug</span></a><a href="?tab=chapters&amp;chapterSort=weak"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest chapters</span></a><a href="?chapter=bank"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Question bank</span></a></nav>
-  <a class="home-coverage" id="homeCoverage" href="?stats=1"><span>Exam coverage</span><span><span id="homeAnsweredCount">…</span><span id="homeFirstTry"></span></span></a>
+  <nav class="home-shortcuts" aria-label="Find study material"><a href="?tab=chapters" data-focus-search aria-label="Find chapter or drug"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Find</span></a><a href="?tab=chapters&amp;chapterSort=weak" aria-label="Weakest chapters"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest</span></a><a href="?chapter=bank"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Question bank</span></a></nav>
+  <a class="home-coverage" id="homeCoverage" href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>first try</span></span><span class="home-bars"><span class="home-bars-title">Exam coverage</span><span class="home-bar"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-book"/></svg><span>Chapters</span><span id="homeReadCount">…</span><progress id="homeRead" aria-label="Chapters" max="1" value="0"></progress></span><span class="home-bar"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-page"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><progress id="homeStudied" aria-label="Summaries" max="1" value="0"></progress></span><span class="home-bar"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-question"/></svg><span>Questions</span><span id="homeAnsweredCount">…</span><progress id="homeAnswered" aria-label="Questions" max="1" value="0"></progress></span></span></a>
   <p class="meta" id="homeExamPace" hidden></p>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
-  <a id="homeGuide" href="guide.html">New here? How to use this site</a>
-  <p class="home-foot"><span id="homeStatus" role="status"></span> <a id="homeBackup" href="?tab=settings&amp;panel=backup">Back up your notebook</a><span id="homeBackupReminder" hidden> · <button type="button" id="homeSendBackup">Send backup</button> · <button type="button" id="homeDeferBackup" class="quiet">Remind me in a week</button></span></p>
+  <p class="home-foot"><a id="homeStatusLink" href="?tab=settings"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-download"/></svg><span id="homeStatus" role="status"></span></a><a id="homeBackup" href="?tab=settings&amp;panel=backup"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-box"/></svg><span id="homeBackupLabel">Backup</span></a><span id="homeBackupReminder" hidden><button type="button" id="homeSendBackup" aria-label="Send backup"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-send"/></svg><span>Send</span></button><button type="button" id="homeDeferBackup" class="quiet" aria-label="Remind me in a week"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-clock"/></svg><span>Later</span></button></span></p>
 </div>
 <div id="library" class="page" hidden="">
 
@@ -681,8 +723,8 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </main><nav id="fastScroll" hidden aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top" title="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom" title="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
 
 <div id="highlightEditor" role="group" aria-label="Highlight tools" hidden>
-  <div class="mark-palette"><select id="inkStyle" aria-label="Highlight style"></select><button type="button" id="penNumbers" role="switch" aria-checked="false"><span class="number-switch" aria-hidden="true"></span><span class="number-switch-label">Auto-number future highlights</span></button></div>
-  <div class="mark-tools"><button type="button" id="markNoteToggle" aria-label="Edit note">Note</button><button type="button" id="pointChip" aria-pressed="false">Add number</button><button type="button" id="pointRestart" hidden>Restart at 1</button><button type="button" id="markAddCard">Add to flashcards</button><button id="markCopy" type="button">Copy</button><button type="button" data-select-reader-text>Copy text mode (pause highlighting)</button><button id="markDelete" type="button">Remove</button></div>
+  <div class="mark-row"><div id="inkStyle" role="group" aria-label="Highlight colour"></div><button type="button" id="pointChip" aria-pressed="false" aria-label="Add number" title="Add number"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-number"/></svg></button><button type="button" id="markNoteToggle" aria-label="Edit note" title="Note"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-note"/></svg></button><button id="markCopy" type="button" aria-label="Copy highlight" title="Copy"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-copy"/></svg></button><button id="markDelete" type="button" aria-label="Remove highlight" title="Remove"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button><button type="button" id="markMore" aria-label="More highlight options" title="More" aria-expanded="false" aria-controls="markMoreList"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-more"/></svg></button></div>
+  <div id="markMoreList" class="mark-more" hidden><button type="button" id="penNumbers" role="switch" aria-checked="false" aria-label="Auto-number future highlights"><span class="number-switch" aria-hidden="true"></span><span class="number-switch-label">Auto-number</span></button><button type="button" id="pointRestart" hidden><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-redo"/></svg><span>Restart at 1</span></button><button type="button" id="markAddCard" aria-label="Add to flashcards"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-cards"/></svg><span>Flashcard</span></button><button type="button" id="markErase" aria-label="Erase highlights by dragging across them"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-eraser"/></svg><span>Erase</span></button><button type="button" data-select-reader-text aria-label="Copy text mode (pause highlighting)"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-text"/></svg><span>Copy text</span></button></div>
   <textarea id="markNote" aria-label="Highlight note" placeholder="Note" rows="2" maxlength="500" hidden></textarea>
 </div>
 
@@ -702,17 +744,17 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v487</small>
+  <small id="settingsVersion">Version v488</small>
   <div class="settings-controls">
-    <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" aria-pressed="true">Small</button><button data-size="medium" aria-label="Medium" aria-pressed="false">Medium</button><button data-size="large" aria-label="Large" aria-pressed="false">Large</button></div>
+    <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
     <div id="themeChoices" role="group" aria-labelledby="themeLabel">
-      <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
-      <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
-      <button type="button" data-theme-choice="system" aria-pressed="true">Same as phone</button>
+      <button type="button" data-theme-choice="light" aria-label="Light" title="Light" aria-pressed="false"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-sun"/></svg></button>
+      <button type="button" data-theme-choice="dark" aria-label="Dark" title="Dark" aria-pressed="false"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-moon"/></svg></button>
+      <button type="button" data-theme-choice="system" aria-label="Same as phone" title="Same as phone" aria-pressed="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-phone"/></svg></button>
     </div>
   </div>
-  <div class="settings-exam-date"><label for="examDateInput">Exam date</label><input id="examDateInput" type="date"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote">Optional. Set an exam date to limit Daily Review and flashcard intervals.</p></div>
+  <div class="settings-exam-date"><label for="examDateInput">Exam date</label><input id="examDateInput" type="date"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><button type="button" class="tip" popovertarget="tipExamDate" aria-label="About the exam date"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-info"/></svg></button><p class="meta" id="examDateNote"></p><p id="tipExamDate" popover class="tip-text">Optional. Daily Review and flashcards aim to finish two days before the exam. Nearer the exam, the next review is tomorrow or exam day, whichever comes first. An exam-day grade finishes that item for the day. Normal intervals resume after the exam.</p></div>
 
 
 <details id="readerDebug" class="settings-group"><summary id="readerDiagnostics">Diagnostics</summary></details><details id="whatsNewGroup" class="settings-group"><summary id="whatsNewButton">What’s new</summary></details>
@@ -721,28 +763,28 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section data-pane="contents" data-title="In this chapter" hidden=""><ul class="rows"><li><button data-jump="copy">What is a pressure injury?</button></li><li><button data-jump="depth">Staging, as a depth</button></li><li><button data-jump="staging-npiap">Staging — NPIAP</button></li><li><button data-jump="how-common-and-what-they-cost">How common, and what they cost</button></li><li><button data-jump="where-they-form-and-what-the-definition-actually-says">Where they form, and what the definition actually says</button></li><li><button data-jump="risk-assessment">Risk assessment</button></li><li><button data-jump="prevention">Prevention</button></li><li><button data-jump="dressings-chosen-by-the-wound">Dressings, chosen by the wound</button></li><li><button data-jump="debridement-and-infection">Debridement and infection</button></li><li><button data-jump="when-healing-is-not-the-goal">When healing is not the goal</button></li><li><button data-jump="nutrition-and-what-the-evidence-actually-supports">Nutrition, and what the evidence actually supports</button></li><li><button data-jump="the-ones-that-are-not-pressure-injuries">The ones that are not pressure injuries</button></li><li><button data-jump="key-clinical-points-ch-46">Key Clinical Points — ch 46</button></li><li><button data-view="library">All chapters</button></li></ul></section><section data-pane="practice" data-title="Practice" hidden>
 <h1 class="sr-only route-heading" tabindex="-1">Practice</h1>
-<a class="practice-due" data-review-link href="?chapter=bank&amp;review=1"><strong>Daily review</strong><span data-practice-due>Loading due questions…</span><span aria-hidden="true">›</span></a>
-<button type="button" class="practice-due" id="practiceFlashDue"><strong>Flashcards</strong><span data-flash-due>Browse</span><span aria-hidden="true">›</span></button>
-<a class="practice-due" href="?tab=chapters&amp;chapterSort=weak"><strong>Weakest chapters</strong><span aria-hidden="true">›</span></a>
-<details class="practice-group" id="practiceMoreGroup"><summary>More practice tools</summary>
+<a class="practice-due" data-review-link href="?chapter=bank&amp;review=1"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-question"/></svg>Daily review</strong><span data-practice-due>…</span><span aria-hidden="true">›</span></a>
+<button type="button" class="practice-due" id="practiceFlashDue"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-cards"/></svg>Flashcards</strong><span data-flash-due>Browse</span><span aria-hidden="true">›</span></button>
+<a class="practice-due" href="?tab=chapters&amp;chapterSort=weak"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-chart"/></svg>Weakest chapters</strong><span aria-hidden="true">›</span></a>
+<details class="practice-group" id="practiceMoreGroup"><summary>More tools</summary>
   <ul class="rows practice-routes" id="practiceMoreList">
-    <li id="practiceCramRow" hidden><button data-panel="cram"><strong>Last-week cram</strong><small id="cramRowNote">Key numbers, Israeli law and your error log</small></button></li>
-    <li><button id="openStatistics"><strong>Statistics</strong><small>Progress, weak topics and exam results</small></button></li>
-    <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink" href="?chapter=bank"><strong>Continue practice</strong><small>Return to your saved question or session</small></a></li>
-    <li><a class="sim-entry" href="?chapter=bank&amp;browse=1"><strong>Question bank</strong><small>Browse official and practice questions</small></a></li>
-    <li><a class="sim-entry" href="?chapter=bank#flags"><strong>Flags</strong><small>Questions you reported as wrong or badly filed</small></a></li>
-    <li><button data-panel="missed"><strong>Missed questions</strong><small id="missedCount">Review previous mistakes</small></button></li>
+    <li id="practiceCramRow" hidden><button data-panel="cram"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-clock"/></svg>Last-week cram</strong></button></li>
+    <li><button id="openStatistics"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-chart"/></svg>Statistics</strong></button></li>
+    <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink" href="?chapter=bank"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-play"/></svg>Continue practice</strong></a></li>
+    <li><a class="sim-entry" href="?chapter=bank&amp;browse=1"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-page"/></svg>Question bank</strong></a></li>
+    <li><a class="sim-entry" href="?chapter=bank#flags"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-flag"/></svg>Flags</strong></a></li>
+    <li><button data-panel="missed"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-missed"/></svg>Missed questions</strong><small id="missedCount"></small></button></li>
     <li id="changedQuestions"></li>
   </ul>
 </details>
 <details class="practice-group" id="practiceExamGroup"><summary>Exam practice</summary>
   <ul class="rows practice-routes">
-    <li><a class="sim-entry" href="?chapter=mock&amp;simulation=1"><strong>Official sittings</strong><small>Take a complete official exam</small></a></li>
-    <li><button data-mock="builder"><strong>Mock builder</strong><small>Build a 25-, 50- or 100-question paper</small></button></li>
+    <li><a class="sim-entry" href="?chapter=mock&amp;simulation=1"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-calendar"/></svg>Official sittings</strong></a></li>
+    <li><button data-mock="builder"><strong><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-sliders"/></svg>Mock builder</strong><small>25 · 50 · 100 questions</small></button></li>
   </ul>
 </details>
-</section><section data-pane="revision" data-title="Quick revision" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search highlights, notes and questions" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel" href="?home=1"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2>No saved study items yet</h2><a href="?tab=chapters">Browse chapters</a><a href="?chapter=bank">Find a question</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
-<div class="notebook-backup"><p id="backupOverview" role="status">Saved on this phone</p><button id="backupNotebook">Back up notebook</button><button id="sendNotebook">Send backup</button><button id="restoreNotebook">Restore from backup</button><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p class="meta">Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupSentStatus" class="meta">No backup sent yet</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
+</section><section data-pane="revision" data-title="Quick revision" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search notebook" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel" href="?home=1"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-bookmark"/></svg>Nothing saved yet</h2><a href="?tab=chapters" aria-label="Browse chapters"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-book"/></svg>Chapters</a><a href="?chapter=bank" aria-label="Find a question"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-question"/></svg>Questions</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
+<div class="notebook-backup"><p id="backupOverview" role="status" hidden>Saved on this phone</p><p class="card-status"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-box"/></svg><span id="backupSentStatus">No backup sent yet</span><button type="button" class="tip" popovertarget="tipBackup" aria-label="About backups"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-info"/></svg></button></p><div class="card-actions"><button id="backupNotebook" aria-label="Back up notebook"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-download"/></svg><span>Save file</span></button><button id="sendNotebook" aria-label="Send backup"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-send"/></svg><span>Send</span></button><button id="restoreNotebook" aria-label="Restore from backup"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-upload"/></svg><span>Restore</span></button></div><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p id="tipBackup" popover class="tip-text">Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
 <div id="backupRecovery"></div>
 <details id="appearanceStatus">
 <summary id="appearanceSummary" title="Show release, storage and snapshot details">Storage and offline status</summary>
@@ -854,6 +896,7 @@ function readerRecovery(){
   warning.querySelector('span').textContent=issue?issue+' needs recovery.':'';
   warning.querySelector('button').textContent=issue?'Recover '+issue:'Open backup settings';
   $('#backupOverview').textContent=issue?issue+' needs recovery.':HazzardStorage.status.error?'Check your saved notebook.':'Saved on this phone';
+  $('#backupOverview').hidden=!issue&&!HazzardStorage.status.error;
   if(!keys)dismissedRecovery='';
   host.hidden=!html||keys===dismissedRecovery;
   if(!host.hidden&&host.dataset.content!==html){
@@ -1473,7 +1516,7 @@ bookMarkInput.type='checkbox';bookMarkInput.id='showPrintedMarks';bookMarkChoice
 bookMarkInput.checked=false;
 
 const offlineGroup=document.createElement('section');offlineGroup.className='settings-appearance';offlineGroup.setAttribute('aria-labelledby','offlineHeading');
-offlineGroup.innerHTML='<h2 id="offlineHeading">Offline</h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><button type="button" id="downloadOffline" hidden>Download for offline</button><button type="button" id="redownloadOffline" disabled aria-describedby="offlineNotebookNote">Download the offline copy again</button><p id="offlineNotebookNote" class="meta">Your notes and highlights are not affected.</p>';
+offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span>Offline</span><button type="button" class="tip" popovertarget="offlineNotebookNote" aria-label="About the offline copy">'+HazzardIcon('info')+'</button></h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" disabled aria-describedby="offlineNotebookNote" aria-label="Download the offline copy again">'+HazzardIcon('redo')+'<span>Download again</span></button></div><p id="offlineNotebookNote" popover class="tip-text">The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.</p>';
 settingsPage.insertBefore(offlineGroup,settingsParts.get('whatsNew'));
 settingsParts.set('diagnostics',$('#readerDebug'));
 settingsPage.append($('#readerDebug'));
@@ -1567,7 +1610,7 @@ function displayPane(name,snap=null){
     settingsPage.classList.toggle('settings-subpage',!!sectionPage);
     for(const node of settingsPage.children)node.classList.toggle('settings-active-section',node===sectionPage);
     $('#readerDebug').open=debug||section===$('#readerDebug');$('#whatsNewGroup').open=section===$('#whatsNewGroup');
-    const backupGroup=settingsParts.get('backup');if(backupGroup)backupGroup.open=section===backupGroup;
+    const backupGroup=settingsParts.get('backup');if(backupGroup)backupGroup.open=true;
     if(section||debug)sectionTitle.textContent=debug?'Diagnostics':section.querySelector(':scope>summary')?.textContent||'Settings';
     if(section){section.open=true;const child=section.querySelector('[data-pane]');if(child)child.hidden=false;requestAnimationFrame(()=>{
       section.scrollIntoView({block:'start'});
@@ -1851,7 +1894,8 @@ function updateDisplay(){
   syncMarkingUI();
   viewport();
 }
-function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}let old=null;try{old=JSON.parse(raw||'null');}catch{old=null;}const keep=k=>old&&typeof old==='object'&&Object.hasOwn(old,k)?{[k]:old[k]}:{};HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:HazzardTheme.choice,...keep('showPrintedMarks'),...keep('showExamLinks')}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
+let guideOpened=false;
+function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}let old=null;try{old=JSON.parse(raw||'null');}catch{old=null;}const keep=k=>old&&typeof old==='object'&&Object.hasOwn(old,k)?{[k]:old[k]}:{};HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:HazzardTheme.choice,...keep('showPrintedMarks'),...keep('showExamLinks'),...(guideOpened?{guideOpened:true}:keep('guideOpened'))}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
 function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');bookMarkInput.checked=false;document.documentElement.classList.add('hide-printed-marks');examLinksToggle.checked=true;showExamLinks();if(p){if(Object.hasOwn(sizes,p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}HazzardTheme.select(p?.theme)}catch{}}
 readDisplay();
 addEventListener('storage',event=>{if(event.key===null||event.key==='stage-a-display-v4'){readDisplay();applyDisplay();}});
@@ -3209,7 +3253,8 @@ async function renderNotebook(snap=null){
   }catch{problems.push('Saved questions, topics or answer highlights could not be loaded.');}
   const drillableSaved=savedQuestions.filter(id=>!HazzardMCQ.excluded(id)&&!HazzardMCQ.bad(id)&&!HazzardMCQ.standoutHidden(id));
   $('#notebookDrill').hidden=!drillableSaved.length;
-  $('#notebookSavedDrill').textContent='Review saved questions ('+drillableSaved.length+')';
+  $('#notebookSavedDrill').innerHTML=HazzardIcon('bookmark')+'Saved questions · '+drillableSaved.length;
+  $('#notebookSavedDrill').setAttribute('aria-label','Review saved questions ('+drillableSaved.length+')');
 
   function rank(id){return /^\d+$/.test(id)?Number(id):id==='law'?1000:id==='articles'?1001:id==='unassigned'?3000:2000;}
   const renderedNodes=new Map();
@@ -3222,7 +3267,8 @@ async function renderNotebook(snap=null){
       const reading=g.views.reduce((n,v)=>n+v.history.length+v.marks.filter(m=>!notebookRemovedHighlights.has(notebookHighlightId(v.ch,m.kind,m.id))).length,0);
       const answers=[...g.questions.values()].flatMap(q=>q.marks).filter(m=>!notebookRemovedAnswerHighlights.has(m.id)).length;
       const total=[...g.questions.values()].filter(q=>q.saved||Boolean(HazzardPlan.errorFor(q.id))||q.marks.some(m=>!notebookRemovedAnswerHighlights.has(m.id))).length;
-      counts.textContent=[[reading+answers,'highlight'],[total,'question'],[placeCount,'place']].filter(([n])=>n).map(([n,s])=>notebookCountText(n,s)).join(' · ')||'No saved items';
+      // An icon and its count; the word is kept for screen readers and as the hover title.
+      counts.innerHTML=[[reading+answers,'highlight','marker'],[total,'question','question'],[placeCount,'place','bookmark']].filter(([n])=>n).map(([n,s,icon])=>'<span title="'+notebookCountText(n,s)+'">'+HazzardIcon(icon)+n+'<span class="sr-only"> '+s+(n===1?'':'s')+'</span></span>').join('')||'Empty';
       box.dataset.highlightCount=String(reading+answers);box.dataset.questionCount=String(total);box.dataset.placeCount=String(placeCount);
     }
     function renderQuestionsSlot(){
@@ -4605,7 +4651,7 @@ function positionMarkBar(){
 }
 window.visualViewport?.addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
 addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
-function closeMark(){flushPendingNote();previewPen(null);activeMark=null;lastMarkTap=null;editor.hidden=true;noteField.hidden=true;syncMarkingUI();}
+function closeMark(){flushPendingNote();previewPen(null);activeMark=null;lastMarkTap=null;editor.hidden=true;noteField.hidden=true;showMarkMore(false);syncMarkingUI();}
 function linkedCardId(kind,id){
   const ch=kind==='answer'?'bank':cid==='articles'&&inheritedLawIds.has(kind+':'+id)?'laws':cid;
   return HazzardFlashcards.highlightId(ch,kind,id);
@@ -4623,7 +4669,7 @@ function paintFlashcardMarks(root){
 }
 function syncCardButton(kind,id){
   const button=$('#markAddCard'),added=HazzardFlashcards.hasHighlight(linkedCardId(kind,id));
-  button.disabled=added;button.textContent=added?'Added to flashcards':'Add to flashcards';
+  button.disabled=added;button.lastElementChild.textContent=added?'Added':'Flashcard';button.setAttribute('aria-label',added?'Added to flashcards':'Add to flashcards');
 }
 function flashcardPassageSource(parts,mark){
   const source={prefix:mark.prefix||'',suffix:mark.suffix||''};
@@ -4684,8 +4730,9 @@ function showMark(kind,id,mark){
   activeMark={kind,id,mark};editor.hidden=false;scrollIntentUntil=0;syncMarkingUI();
   const root=kind==='answer'?document.querySelector('.mcq-explanation'):copy;
   const placed=root?.querySelector('[data-mark-key="'+CSS.escape(id)+'"][data-point]')?.dataset.point;
-  $('#pointChip').textContent=mark.number?'Remove number '+(placed||mark.number):'Add number';
-  $('#pointChip').setAttribute('aria-pressed',String(!!mark.number));$('#pointChip').title=mark.number?'Remove this point number':'Number in reading order';
+  const pointLabel=mark.number?'Remove number '+(placed||mark.number):'Add number';
+  $('#pointChip').setAttribute('aria-label',pointLabel);$('#pointChip').title=pointLabel;
+  $('#pointChip').setAttribute('aria-pressed',String(!!mark.number));
   $('#pointRestart').hidden=!mark.number;
   syncCardButton(kind,id);
   selectInk(erasing?'erase':mark.colour);
@@ -4812,14 +4859,22 @@ function modifyMark(fields){
     if(before)offerMarkUndo(undoBookChange(before,saved),Object.hasOwn(fields,'colour')?'Colour changed':'Numbering changed',true);
   }catch(e){flash(e.message,6000);closeMark();}
 }
-function selectInk(value){$('#inkStyle').value=value;}
-for(const value of markColours){
-  const text=value==='green'?colourLabel(value):colourLabel(value)+' highlight';
-  $('#inkStyle').add(new Option(text,value));
+// One row: a swatch per highlight colour, then the red underline; Erase and the other rare options open from the dots.
+function selectInk(value){for(const b of $$('#inkStyle [data-ink]'))b.setAttribute('aria-pressed',String(b.dataset.ink===value));}
+for(const value of [...markColours.filter(c=>c!=='green'),...markColours.filter(c=>c==='green')]){
+  const b=document.createElement('button'),text=value==='green'?colourLabel(value):colourLabel(value)+' highlight';
+  b.type='button';b.dataset.ink=value;b.title=text;b.setAttribute('aria-label',text);b.setAttribute('aria-pressed','false');
+  if(value==='green')b.innerHTML=HazzardIcon('underline');else b.style.setProperty('--swatch','var(--hl-'+value+')');
+  $('#inkStyle').append(b);
 }
-$('#inkStyle').add(new Option('Erase','erase'));
-$('#inkStyle').onchange=event=>{
-  const next=event.target.value;
+function showMarkMore(open){$('#markMoreList').hidden=!open;$('#markMore').setAttribute('aria-expanded',String(open));}
+$('#markMore').onclick=()=>{showMarkMore($('#markMoreList').hidden);positionMarkBar();};
+$('#markErase').onclick=()=>chooseInk('erase');
+$('#inkStyle').onclick=event=>{
+  const b=event.target.closest('[data-ink]');
+  if(b&&(erasing||b.getAttribute('aria-pressed')!=='true'))chooseInk(b.dataset.ink);
+};
+function chooseInk(next){
   if(next==='erase'){
     erasing=true;syncMarkingUI();closeMark();
     return;
@@ -4829,7 +4884,7 @@ $('#inkStyle').onchange=event=>{
   colour=next;syncMarkingUI();saveDisplay();
   if(!wasErasing)modifyMark({colour});
   else if(activeMark)selectInk(activeMark.mark.colour);
-};
+}
 selectInk(colour);$('#penNumbers').setAttribute('aria-checked',String(numbering));
 $('#markNoteToggle').onclick=()=>{noteField.hidden=!noteField.hidden;positionMarkBar();if(!noteField.hidden)noteField.focus();};
 $('#pointChip').onclick=()=>{if(activeMark)modifyMark({number:activeMark.mark.number?null:1});};
@@ -4881,7 +4936,7 @@ document.addEventListener('keydown',e=>{
   const node=e.target.closest?.('[data-mark-key]');if(!node||!['Enter',' '].includes(e.key))return;
   e.preventDefault();markFocusReturn=node;
   editMark(node.dataset.answerHighlight?'answer':node.dataset.recordKind||(node.dataset.range?'ranges':'marks'),node.dataset.markKey);
-  requestAnimationFrame(()=>$('#inkStyle')?.focus({preventScroll:true}));
+  requestAnimationFrame(()=>($('#inkStyle [aria-pressed="true"]')||$('#inkStyle button'))?.focus({preventScroll:true}));
 });
 function previewPen(range){
   if(!CSS.highlights)return;
@@ -5928,7 +5983,7 @@ function bookmarkContext(){
 }
 function syncBookmark(){
   const p=bookmarkContext(),button=$('#bookmark'),owner=$('#notebookCurrentPlace');button.hidden=!p;if(owner)owner.hidden=!p;if(!p)return;
-  const saved=!!bookmarkAtPlace(p);button.textContent=saved?'Remove bookmark':'Bookmark this spot';button.setAttribute('aria-pressed',String(saved));
+  const saved=!!bookmarkAtPlace(p);button.innerHTML=HazzardIcon('bookmark')+(saved?'Bookmarked':'Bookmark');button.setAttribute('aria-label',saved?'Remove bookmark':'Bookmark this spot');button.setAttribute('aria-pressed',String(saved));
   if(owner){
     const label=$('#notebookCurrentPlaceLabel'),base=notebookBaseChapter(p.chapter);
     label.href='?chapter='+encodeURIComponent(p.chapter)+'&resume=1';
@@ -6026,10 +6081,11 @@ function refreshResume(){
   const heading=$('#resumeTitle'),context=$('.resume-card .eyebrow'),resume=$('#resume');
   heading.hidden=context.hidden=!study;
   if(study){
-    context.textContent=isSpecialChapter(base)?'Continue studying':'Continue chapter '+base;
+    context.textContent=isSpecialChapter(base)?'Continue':'Chapter '+base;
     heading.textContent=book?.title||chapterLabel(base);
   }
-  resume.textContent=study?'Resume chapter summary':'Choose a chapter';
+  resume.innerHTML=HazzardIcon(study?'play':'book')+'<span>'+(study?'Resume':'Chapters')+'</span>';
+  resume.setAttribute('aria-label',study?'Resume chapter summary':'Choose a chapter');
   resume.href=study?'?chapter='+encodeURIComponent(study)+'&resume=1':'?tab=chapters';
   HazzardStudyHome.refresh(manifestChapters,homeReadingKeys);
   refreshHomeStatus();
@@ -6038,22 +6094,31 @@ const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,Hazz
 addEventListener('storage',event=>{if(event.key===null||homeStores.has(event.key))refreshResume()});
 for(const name of ['hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
 $('#homeRetry').onclick=refreshResume;
-function refreshHomeStatus(){const offline=$('#offlineReady');$('#homeStatus').textContent=(offline.hidden?'Preparing offline reading':offline.textContent)+' · '+$('#storageProtection').textContent.replace(/^Storage:\s*/,'')}
+// Home shows two words; the full status line is the link's name and opens in Settings.
+function refreshHomeStatus(){
+  const offline=$('#offlineReady'),full=(offline.hidden?'Preparing offline reading':offline.textContent)+' · '+$('#storageProtection').textContent.replace(/^Storage:\s*/,'');
+  const state=$('#releaseStatus').dataset.status,percent=/\d+%/.exec(offline.textContent)?.[0];
+  $('#homeStatus').textContent=state==='ready'||state==='offline'?'Offline ready':state==='waiting'?'Update ready':percent?'Saving '+percent:state==='downloading'||offline.hidden?'Preparing':'Online only';
+  $('#homeStatusLink').title=full;$('#homeStatusLink').setAttribute('aria-label',full);
+}
 new MutationObserver(refreshHomeStatus).observe($('#storageProtection'),{childList:true,subtree:true,characterData:true});
 new MutationObserver(refreshHomeStatus).observe($('#offlineReady'),{attributes:true,childList:true,subtree:true});
 const LAST_BACKUP_KEY='hazzard-last-backup-v1';
 const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
 const REMIND_KEY='hazzard-backup-reminder-v1', WEEK=7*86400000;
 function refreshBackupStatus(){
-  const link=$('#homeBackup'), reminder=$('#homeBackupReminder');
+  const link=$('#homeBackup'), label=$('#homeBackupLabel'), reminder=$('#homeBackupReminder');
+  let full;
   try{
     const exported=Number(localStorage.getItem(LAST_BACKUP_KEY))||0;
     const sent=Number(JSON.parse(localStorage.getItem(BACKUP_SENT_KEY))?.at)||0;
     const deferred=Number(localStorage.getItem(REMIND_KEY))||0;
-    link.textContent=sent?'Last backup sent · '+backupDate(sent).label:
-      exported?'Last backup file · '+backupDate(exported).label:'No backup sent yet';
+    const at=sent||exported;
+    full=sent?'Last backup sent · '+backupDate(sent).label:exported?'Last backup file · '+backupDate(exported).label:'No backup sent yet';
+    label.textContent=at?backupDate(at).label.replace(/\.\d{4}/,''):'No backup';
     reminder.hidden=Date.now()<Math.max(sent,deferred)+WEEK;
-  }catch{link.textContent='Check backup status';reminder.hidden=false}
+  }catch{full='Check backup status';label.textContent='Check backup';reminder.hidden=false}
+  link.title=full;link.setAttribute('aria-label',full);
 }
 $('#homeSendBackup').onclick=()=>{openPanel('backup',$('#homeSendBackup'));exportBackup(true)};
 $('#homeDeferBackup').onclick=()=>{
@@ -6062,10 +6127,19 @@ $('#homeDeferBackup').onclick=()=>{
 };
 refreshBackupStatus();
 addEventListener('pageshow',refreshBackupStatus);
+// The guide is a card at the top until it has been opened once, then a quiet link in the foot row.
+function placeGuide(){
+  const guide=$('#homeGuide');let opened=false;
+  try{opened=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null')?.guideOpened===true}catch{}
+  if(!opened||guide.parentElement.classList.contains('home-foot'))return;
+  guide.className='';guide.querySelector('span').textContent='Guide';$('#desk .home-foot').append(guide);
+}
+$('#homeGuide').addEventListener('click',()=>{guideOpened=true;saveDisplay();placeGuide()});
+placeGuide();
 addEventListener('storage',refreshBackupStatus);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshBackupStatus()});
 refreshResume();
-function refreshMissedCount(){$('#missedCount').textContent='Review previous mistakes'}
+function refreshMissedCount(){$('#missedCount').textContent=''}
 // ---------- practice ----------
 
 {try{const st=HazzardMCQ.readPaper();if(st?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+st.paper.ids.length+' questions)'}}catch{}}
@@ -6318,13 +6392,13 @@ function refreshSentStatus(){
   try{
     const receipt=JSON.parse(localStorage.getItem(BACKUP_SENT_KEY));
     if(!receipt){node.textContent='No backup sent yet';return}
-    const last='Last backup sent: '+backupDate(receipt.at).label;
-    if(!isRecord(receipt.groups)){node.textContent=last+' · Send a new backup to restart the change count.';return}
+    const last='Sent '+backupDate(receipt.at).label;
+    if(!isRecord(receipt.groups)){node.textContent=last+' · send again to count changes';return}
     const now=backupGroupFingerprints(downloadableNotebook().storage);
     const keys=new Set([...Object.keys(now),...Object.keys(receipt.groups)]);
     let changes=0;for(const key of keys)if(now[key]!==receipt.groups[key])changes++;
-    node.textContent=last+' · changes since: '+changes;
-  }catch{node.textContent='Backup change count unavailable.'}
+    node.textContent=last+' · '+changes+(changes===1?' change':' changes')+' since';
+  }catch{node.textContent='Change count unavailable'}
 }
 settingsParts.get('backup').addEventListener('toggle',refreshSentStatus);
 $('#notebookFiles').addEventListener('toggle',refreshSentStatus);

@@ -79,7 +79,7 @@ def steps(page, url):
     marked = page.evaluate("() => { const m = [...document.querySelectorAll('#copy [data-marked], #copy [data-range]')].map(e => e.getBoundingClientRect()); const x = Math.min(...m.map(r => r.left)), y = Math.min(...m.map(r => r.top)); return [x, y, Math.max(...m.map(r => r.right)) - x, Math.max(...m.map(r => r.bottom)) - y]; }")
     yield ('Highlight what matters',
            'Press on the text, slide your finger across the words, then let go: they turn yellow. '
-           'Tap a highlighted line to change its colour, write a note, or remove it: the choices open right under it.',
+           'Tap a highlighted line and a row of colours and icons opens beside it: tap a colour to change it, the pencil to write a note, or the bin to remove it.',
            HEIGHT, [marked, box(page, '#highlightEditor')], [])
     word = target['word']
 
@@ -118,14 +118,14 @@ def steps(page, url):
 
     go('?tab=settings')
     yield ('Make the text comfortable',
-           'Tap Settings at the bottom. Choose Small, Medium or Large text, and Light or Dark colours.',
+           'Tap Settings at the bottom. Tap a smaller or a larger A for the text size, and the sun or the moon for light or dark colours.',
            330, [box(page, '#sizeChoices'), box(page, '#themeChoices')], [])
 
     go('?tab=settings&panel=backup', 1200)
     page.evaluate("document.querySelector('#sendNotebook').scrollIntoView({block: 'center'})"); page.wait_for_timeout(500)
     yield ('Keep a copy of your work',
-           'Your highlights and answers are kept only on this phone. Now and then tap Settings, then Backup, then Back up notebook, and keep the file somewhere safe. '
-           'On a new phone, tap Restore from backup and choose that file.',
+           'Your highlights and answers are kept only on this phone. Now and then tap Settings, then Save file under Backup, and keep the file somewhere safe. '
+           'On a new phone, tap Restore and choose that file.',
            HEIGHT, [box(page, '#backupNotebook'), box(page, '#restoreNotebook')], [])
 
 
