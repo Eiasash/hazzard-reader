@@ -1282,7 +1282,7 @@
     "7s": [
       {
         "title": "Why decision making is harder in older adults",
-        "mnemonic": "3.5 diseases, up to 70% lose capacity; gains → certainty (72%), losses → gamble (78%)",
+        "mnemonic": "3.5 diseases; ~70% of those needing end-of-life decisions lack capacity; gains → certainty (72%), losses → gamble (78%)",
         "page": "109–111",
         "groups": [
           {
@@ -1291,7 +1291,7 @@
               "Decisions are viewed through the lens of the decision maker — patient, family, clinician, health system and society may have differing motivations and incentives; patients' and families' perspectives, goals and values should be the major drivers",
               "Modern decision making rests on the ethical principle of autonomy and the patient's right to give or refuse informed consent. For the Israeli rules, see [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate — §§14א–14ב](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).",
               "Normative theories (expected utility) assume rational weighing; descriptive theories show cognitive biases — prospect theory (Kahneman and Tversky)",
-              "Framing study (disease expected to kill 600): framed as gains, 72% chose the certain option of saving 200; framed as losses (\"400 people dying\"), 78% chose the riskier option — people tend to be risk averse for gains and risk seeking for losses; respondents were medical professionals, so clinicians are equally susceptible"
+              "Framing study (disease expected to kill 600): framed as gains, 72% chose the certain option of saving 200; framed as losses (\"400 people dying\"), 78% chose the riskier option — people tend to be risk averse for gains and risk seeking for losses; the 72% and 78% came from university students, and the same reversal was seen among physicians and university faculty, so clinicians are susceptible too"
             ]
           },
           {
@@ -1301,7 +1301,7 @@
               "Second: symptoms such as pain, dizziness, fatigue, sleep problems, sensory impairment and gait disorders often cannot be ascribed to a single disease; symptom-focused treatment is often appropriate because comfort and function are often the primary goals",
               "Third: diagnostic test characteristics may be altered by age and comorbidity (eg, false positive rates of many cancer screening tests often increase with age, and true positives may detect low-grade prostate cancer that might have been better left undiagnosed)",
               "Fourth: older persons vary in how they prioritize survival, comfort, cognitive function and physical function, and may opt for comfort or function over survival",
-              "Fifth: family and others are often involved; up to 70% of older adults lose the capacity to make decisions prior to death and require surrogates"
+              "Fifth: family and others are often involved; of older adults who need treatment decisions in their final days, about 70% lack decision-making capacity (the book: up to 70% of older adults)"
             ]
           }
         ],
@@ -1416,7 +1416,7 @@
             ]
           }
         ],
-        "note": "Each concept can often be discussed individually in 5 minutes or less over longitudinal care or around clinical transitions (p114). Up to 70% of older adults lose decision-making capacity prior to death and require surrogates (p111).",
+        "note": "Each concept can often be discussed individually in 5 minutes or less over longitudinal care or around clinical transitions (p114). Of older adults who need treatment decisions in their final days, about 70% lack decision-making capacity (p111; Silveira 2010).",
         "source": "Hazzard 8e, Tables 7-3 and 7-4, p113–115",
         "revisionGroup": "Advance care planning: essentials"
       },
@@ -1431,7 +1431,7 @@
               "Dying patient (§8(a)): determined by the responsible physician (רופא אחראי — department or unit director or designated specialist in an institution, or HMO district physician or designee in community; §3) after consulting treating specialists and, where possible, the personal physician (§8(c)), when an incurable medical problem limits life expectancy to 6 months or less even with medical treatment.",
               "Final-stage patient (§8(b)): a dying patient with failure of several vital organ systems whose life expectancy is 2 weeks or less even with medical treatment.",
               "Presumption of wish to live (§4): every person is presumed to want to continue living unless proven otherwise beyond reasonable doubt.",
-              "Presumption of competence (§§3, 6–7, 12): anyone aged 17 or older not declared legally incompetent is presumed cognitively, intellectually, and mentally capable. Removing a dying patient from this presumption requires a reasoned, documented medical decision by the responsible physician after consulting the care team, relevant specialists, and if possible the personal physician (§7); capacity, medical status, and wishes must be reassessed periodically (§12).",
+              "Presumption of competence (§§3, 6–7, 12): anyone aged 17 or older not declared legally incompetent is presumed cognitively, intellectually, and mentally capable. Removing a dying patient from this presumption requires a reasoned, documented medical decision by the responsible physician after consulting the patient's caregivers, relevant physicians or specialists as appropriate, and if possible the personal physician (§7); capacity, medical status, and wishes must be reassessed periodically (§12).",
               "Close person (אדם קרוב, §3): someone the responsible physician finds meets BOTH criteria — (1) family or emotional closeness and devotion to the patient, AND (2) deep familiarity based on continuous, ongoing contact before or during medical care.",
               "Guardian / temporary decision maker exclusion (§57): a court-appointed guardian or temporary decision maker under the Patient's Rights Law has no authority to represent a patient in matters governed by the Dying Patient Act (except where a guardian who is also a close person states the patient's wishes under §5(c)(2)/§14(c)(2), or under minor or ward provisions)."
             ]
@@ -1442,7 +1442,7 @@
               "Capable dying patient (§§5(a), 15): current explicit wishes govern; advance directives apply only when the patient is BOTH a dying patient AND incapacitated (§§30–31). If a capable dying patient refuses life-prolonging care (chemotherapy, routine drugs, food, fluids), respect the refusal (§15(a)); clinicians must make a reasonable effort to persuade the patient to accept oxygen, food and fluids (even artificially), routine care for concurrent or background illnesses, and palliative care, without forcing them (§15(b)).",
               "Incapacitated dying patient with significant suffering (§16): once validly determined not to want life prolonged (via advance directives, POA, ethics committee, or — if absent — responsible physician's decision considering an explicit declaration by a close person or a close-person guardian; §5(b)–(c)), withhold treatments tied to the incurable condition (tests, surgery, CPR, ventilation, chemotherapy, radiation, dialysis). Ancillary care (טיפול נלווה — routine care for unrelated or background illnesses, palliative care, AND food and fluids even artificially) MUST NOT be withheld even if previously refused (§16(b)).",
               "Incapacitated final-stage patient (life expectancy of 2 weeks or less) with significant suffering (§17): withhold all medical treatments including ancillary care (food or tube feeding, routine drugs) per the patient's determined wishes; HOWEVER, fluids (even artificially) MUST still be given UNLESS the responsible physician determines that fluids cause suffering or harm to the patient.",
-              "Prohibited acts vs cyclic treatments & timer (§§3, 19–21): active euthanasia (§19), assisted suicide (§20), and stopping a continuous life-sustaining treatment (טיפול רפואי רציף) that may cause death (§21) are prohibited even for a capable patient. It IS permitted not to renew a continuous treatment that stopped unintentionally or lawfully, AND permitted not to renew a cyclic treatment (טיפול רפואי מחזורי — naturally intermittent such as dialysis, OR pre-planned via suitable technological means or timer to operate cyclically; §§3, 21).",
+              "Prohibited acts vs cyclic treatments (§§3, 19–21): active euthanasia (§19), assisted suicide (§20), and stopping a continuous life-sustaining treatment (טיפול רפואי רציף) that may cause death (§21) are prohibited even for a capable patient. It IS permitted not to renew a continuous treatment that stopped unintentionally or lawfully, AND permitted not to renew a cyclic treatment (טיפול רפואי מחזורי — naturally intermittent such as dialysis, OR pre-planned via suitable technological means to operate cyclically; §§3, 21).",
               "Emergencies & palliative care (§18, §23): in a dying patient emergency, treat per Patient's Rights Law §15(3) unless known to have refused (§18(a)); in a final-stage emergency, life-saving treatment may be withheld unless known to want treatment (§18(b)). The responsible physician must ensure all possible palliative care to relieve pain and suffering even if it carries reasonable risk to life (§23(a))."
             ]
           },
@@ -1559,7 +1559,7 @@
           {
             "title": "Urgent hospital activation without prior Guardian General approval (MoH & Guardian General Circular, 07.08.2023)",
             "items": [
-              "Exceptional urgent pathway: formal Guardian General activation confirmation remains the standard route (דרך המלך), but in urgent, exceptional hospital cases where immediate medical treatment is needed (e.g., urgent subdural hematoma drainage or limb amputation) and waiting for administrative confirmation is not possible, clinicians may accept the proxy's consent BEFORE Guardian General approval if: (1) relevant treating physicians determine the principal cannot give informed consent, (2) the medical treatment is urgently required, and (3) activating the EPOA aligns with the patient's wishes in the document.",
+              "Exceptional urgent pathway: formal Guardian General activation confirmation remains the standard route (דרך המלך), but in urgent, exceptional hospital cases where immediate medical treatment is needed and waiting for administrative confirmation is not possible, clinicians may accept the proxy's consent BEFORE Guardian General approval if: (1) relevant treating physicians determine the principal cannot give informed consent, (2) the medical treatment is urgently required, and (3) activating the EPOA aligns with the patient's wishes in the document.",
               "Required documentation & joint proxies: the proxy must present the EPOA document and commit to act promptly with the Guardian General to obtain formal activation confirmation. If multiple proxies must act jointly, obtain consent and commitment from ALL joint proxies. Document a copy of the EPOA and the commitment in the medical record, and assist the proxy by providing the required medical certificates on the patient's condition.",
               "Follow-up timeframe: Guardian General confirmation is usually received within 3 business days; after 5 days, attach the formal activation confirmation to the chart OR document the explanation for any delay."
             ]
