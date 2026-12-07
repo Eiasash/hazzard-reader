@@ -1809,7 +1809,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Deep tissue can be damaged where muscle is compressed against bone while the surface still looks intact. A persistent purple or maroon patch after pressure is relieved is an important clue.\n\n**Deep tissue pressure injury fits the intact, dark buttock lesion.** Its appearance reflects injury beneath the skin, so the eventual depth can become apparent over the next few days.\n\n**A. Stage 2.** Exposed pink or red dermis or a clear serum-filled blister indicates partial-thickness loss. A persistent dark patch points deeper.\n**B. Stage 3.** Full-thickness skin loss exposes subcutaneous fat. This patient has intact skin.\n**C. Unstageable injury.** Slough or eschar obscures the base of a full-thickness wound. Here the discriminating finding is intact maroon-purple skin.\n**D. Suspected deep tissue injury.** This older term describes the pattern now called deep tissue pressure injury. Intense pressure can damage muscle before the skin opens.\n\nReference · Hazzard 8e, pp. 686–688, Figure 46-1.",
+    "explanation": "Deep tissue pressure injury is intact or nonintact skin with a localized area of persistent nonblanchable deep red, maroon or purple discoloration, or epidermal separation showing a dark wound bed or a blood-filled blister. It results from intense and/or prolonged pressure and shear at the bone–muscle interface: muscle, metabolically active and more sensitive to deformation when ischemic, dies while the skin above stays alive for a time. The lesion may evolve rapidly to reveal the true depth or resolve without tissue loss, and it is almost always preceded by intense pressure in the prior 48 to 72 hours. **Persistent nonblanchable maroon or purple discoloration of intact skin over a pressure point is a deep tissue pressure injury, the lesion once called suspected deep tissue injury.**\n\nAfter orthopedic surgery, a high-risk setting, the buttock shows a large brown-purple area of intact skin that does not blanch when pressure is relieved, as in the photograph. Intact skin excludes stage 2, stage 3 and unstageable, and the dark color takes it beyond stage 1, whose color change does not include purple or maroon.\n\n**A. Stage 2.** Partial-thickness loss with exposed dermis: a viable pink or red moist bed, or an intact or ruptured serum-filled blister. The skin here is intact and dark, neither open nor blistered with serum.\n**B. Stage 3.** Full-thickness skin loss with fat visible in the ulcer, often with granulation tissue or rolled edges. That requires an open wound, which this patient does not have.\n**C. Unstageable.** Full-thickness loss whose depth is hidden by slough or eschar. If a deep tissue injury opens and shows necrotic tissue or deeper structures, it is then classified as unstageable, stage 3 or stage 4.\n**D. Suspected deep tissue injury.** The 2007 name for what the 2016 system calls deep tissue pressure injury: damage begins at the bone–muscle interface, so the surface shows persistent maroon or purple discoloration before any tissue loss.\n\nTrap: the dark color looks like eschar and invites an unstageable label; eschar lies in an open wound, whereas this discoloration sits under intact skin.\n\nReference · Hazzard 8e, pp. 681–682, 685–688, Figure 46-1. NPIAP pressure injury stages, 2016. Edsberg et al., Revised NPUAP Pressure Injury Staging System, 2016. International Pressure Injury Guideline Quick Reference Guide, 2026, CL2.",
     "ref": "Hazzard 7e · p. 788 · Table 52-1",
     "images": [
       "data/mcq/images/42a4cbc8e274fcbfab5b.png"
@@ -1834,34 +1834,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stage 2.** Exposed pink or red dermis or a clear serum-filled blister indicates partial-thickness loss. A persistent dark patch points deeper."
+          "body": ". Stage 2.** Partial-thickness loss with exposed dermis: a viable pink or red moist bed, or an intact or ruptured serum-filled blister. The skin here is intact and dark, neither open nor blistered with serum."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stage 3.** Full-thickness skin loss exposes subcutaneous fat. This patient has intact skin."
+          "body": ". Stage 3.** Full-thickness skin loss with fat visible in the ulcer, often with granulation tissue or rolled edges. That requires an open wound, which this patient does not have."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Unstageable injury.** Slough or eschar obscures the base of a full-thickness wound. Here the discriminating finding is intact maroon-purple skin."
+          "body": ". Unstageable.** Full-thickness loss whose depth is hidden by slough or eschar. If a deep tissue injury opens and shows necrotic tissue or deeper structures, it is then classified as unstageable, stage 3 or stage 4."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Suspected deep tissue injury.** This older term describes the pattern now called deep tissue pressure injury. Intense pressure can damage muscle before the skin opens."
+          "body": ". Suspected deep tissue injury.** The 2007 name for what the 2016 system calls deep tissue pressure injury: damage begins at the bone–muscle interface, so the surface shows persistent maroon or purple discoloration before any tissue loss."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Deep tissue can be damaged where muscle is compressed against bone while the surface still looks intact. A persistent purple or maroon patch after pressure is relieved is an important clue.\n\n**Deep tissue pressure injury fits the intact, dark buttock lesion.** Its appearance reflects injury beneath the skin, so the eventual depth can become apparent over the next few days.\n"
+        "text": "Deep tissue pressure injury is intact or nonintact skin with a localized area of persistent nonblanchable deep red, maroon or purple discoloration, or epidermal separation showing a dark wound bed or a blood-filled blister. It results from intense and/or prolonged pressure and shear at the bone–muscle interface: muscle, metabolically active and more sensitive to deformation when ischemic, dies while the skin above stays alive for a time. The lesion may evolve rapidly to reveal the true depth or resolve without tissue loss, and it is almost always preceded by intense pressure in the prior 48 to 72 hours. **Persistent nonblanchable maroon or purple discoloration of intact skin over a pressure point is a deep tissue pressure injury, the lesion once called suspected deep tissue injury.**\n\nAfter orthopedic surgery, a high-risk setting, the buttock shows a large brown-purple area of intact skin that does not blanch when pressure is relieved, as in the photograph. Intact skin excludes stage 2, stage 3 and unstageable, and the dark color takes it beyond stage 1, whose color change does not include purple or maroon.\n"
       },
       {
         "options": [
@@ -1884,7 +1884,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 686–688, Figure 46-1."
+        "text": "\nTrap: the dark color looks like eschar and invites an unstageable label; eschar lies in an open wound, whereas this discoloration sits under intact skin.\n\nReference · Hazzard 8e, pp. 681–682, 685–688, Figure 46-1. NPIAP pressure injury stages, 2016. Edsberg et al., Revised NPUAP Pressure Injury Staging System, 2016. International Pressure Injury Guideline Quick Reference Guide, 2026, CL2."
       }
     ]
   },
@@ -6123,7 +6123,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Repairing a pressure injury requires energy for healing and amino acids to build tissue. Inadequate intake is associated with slower healing and greater wound severity.\n\n**Provide energy- and protein-rich food or oral supplements.** Daily healing targets of 30–35 kcal/kg and 1.3–1.5 g protein/kg can guide an individualized plan for an undernourished patient.\n\n**A. Vitamins A, E, D and K.** Correct demonstrated or suspected deficiencies. Giving several vitamins alone leaves energy and protein needs unmet.\n**B. Energy- and protein-rich oral intake.** Oral intake is preferred when feasible, and supplements can help patients reach both targets.\n**C. Zinc and B vitamins.** Zinc occurs in some enriched nutritional formulas. A micronutrient combination alone has a different nutritional purpose and lacks evidence of the same healing benefit.\n**D. Nasogastric feeding.** Tube feeding can support selected patients whose oral intake is inadequate. It has shown inconsistent benefit for pressure-injury healing and introduces aspiration and tube-related risks.\n\nReference · Hazzard 8e, p. 692.",
+    "explanation": "Inadequate nutritional intake and undernutrition are linked to more severe pressure injuries and protracted healing. **What has been shown to significantly improve healing is enough energy and protein, about 30 to 35 kcal/kg and 1.3 to 1.5 g protein/kg daily, given by mouth whenever possible.** Evidence for extra protein and energy as oral supplements is substantial, and high-energy, high-protein supplements help most when they also contain arginine, zinc, antioxidants and micronutrients and are given for more than 4 weeks. If needs cannot be met orally, diet restrictions that limit intake are revised first.\n\nThe stem asks which intervention has been proven to improve healing in a resident with several pressure injuries. That points to the supply of energy and protein itself, delivered orally, rather than to a group of micronutrients or a change of feeding route.\n\n**A. Vitamins A, E, D and K.** There is no evidence that supplemental vitamins or minerals improve healing in a person without a specific deficiency. They belong only in a daily multivitamin and mineral supplement at recommended allowances when a deficiency is suspected or confirmed.\n**B. Energy- and protein-rich oral diet.** Adequate calories let dietary protein be used for tissue building instead of energy, and the amino acids supply new granulation tissue; oral feeding is the preferred route, topped up with high-energy, high-protein supplements when meals fall short.\n**C. Zinc and B vitamins.** Zinc appears only as one ingredient of the beneficial high-energy, high-protein formulas; the contribution of any single micronutrient is uncertain, and without a deficiency there is no evidence that minerals alone speed healing.\n**D. Enteral tube feeding.** Tube feeding has not consistently improved pressure-injury healing, and tube-fed patients have more major complications (weight loss, aspiration pneumonia, repeated tube displacement, death) plus formula diarrhea that soils open wounds. Another route is considered only when intake stays inadequate despite oral measures and the goals of care support it.\n\nTrap: the vitamin and mineral options look targeted, but the proven effect comes from energy and protein; isolated micronutrients help only when a deficiency exists.\n\nReference · Hazzard 8e, pp. 415, 451, 692. WHS pressure ulcer guidelines, 2023 update, guidelines 2.3–2.5.",
     "ref": "Hazzard 7e · p. 796",
     "images": [],
     "topic": 10,
@@ -6146,34 +6146,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vitamins A, E, D and K.** Correct demonstrated or suspected deficiencies. Giving several vitamins alone leaves energy and protein needs unmet."
+          "body": ". Vitamins A, E, D and K.** There is no evidence that supplemental vitamins or minerals improve healing in a person without a specific deficiency. They belong only in a daily multivitamin and mineral supplement at recommended allowances when a deficiency is suspected or confirmed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Energy- and protein-rich oral intake.** Oral intake is preferred when feasible, and supplements can help patients reach both targets."
+          "body": ". Energy- and protein-rich oral diet.** Adequate calories let dietary protein be used for tissue building instead of energy, and the amino acids supply new granulation tissue; oral feeding is the preferred route, topped up with high-energy, high-protein supplements when meals fall short."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Zinc and B vitamins.** Zinc occurs in some enriched nutritional formulas. A micronutrient combination alone has a different nutritional purpose and lacks evidence of the same healing benefit."
+          "body": ". Zinc and B vitamins.** Zinc appears only as one ingredient of the beneficial high-energy, high-protein formulas; the contribution of any single micronutrient is uncertain, and without a deficiency there is no evidence that minerals alone speed healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nasogastric feeding.** Tube feeding can support selected patients whose oral intake is inadequate. It has shown inconsistent benefit for pressure-injury healing and introduces aspiration and tube-related risks."
+          "body": ". Enteral tube feeding.** Tube feeding has not consistently improved pressure-injury healing, and tube-fed patients have more major complications (weight loss, aspiration pneumonia, repeated tube displacement, death) plus formula diarrhea that soils open wounds. Another route is considered only when intake stays inadequate despite oral measures and the goals of care support it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Repairing a pressure injury requires energy for healing and amino acids to build tissue. Inadequate intake is associated with slower healing and greater wound severity.\n\n**Provide energy- and protein-rich food or oral supplements.** Daily healing targets of 30–35 kcal/kg and 1.3–1.5 g protein/kg can guide an individualized plan for an undernourished patient.\n"
+        "text": "Inadequate nutritional intake and undernutrition are linked to more severe pressure injuries and protracted healing. **What has been shown to significantly improve healing is enough energy and protein, about 30 to 35 kcal/kg and 1.3 to 1.5 g protein/kg daily, given by mouth whenever possible.** Evidence for extra protein and energy as oral supplements is substantial, and high-energy, high-protein supplements help most when they also contain arginine, zinc, antioxidants and micronutrients and are given for more than 4 weeks. If needs cannot be met orally, diet restrictions that limit intake are revised first.\n\nThe stem asks which intervention has been proven to improve healing in a resident with several pressure injuries. That points to the supply of energy and protein itself, delivered orally, rather than to a group of micronutrients or a change of feeding route.\n"
       },
       {
         "options": [
@@ -6196,7 +6196,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 692."
+        "text": "\nTrap: the vitamin and mineral options look targeted, but the proven effect comes from energy and protein; isolated micronutrients help only when a deficiency exists.\n\nReference · Hazzard 8e, pp. 415, 451, 692. WHS pressure ulcer guidelines, 2023 update, guidelines 2.3–2.5."
       }
     ],
     "sourceOptionOrder": true
@@ -7041,7 +7041,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "The Norton Scale is a bedside screening tool for pressure-injury risk that scores five clinical observations from 1 to 4, with lower totals indicating higher risk. **Its five domains are physical condition, mental condition, activity, mobility, and incontinence.**\n\n**A. Age, weight, height, and blood protein.** These demographic and nutritional parameters are not part of the five Norton Scale domains.\n**B. Physical condition, mental condition, activity, mobility, and continence.** Together these five bedside domains capture overall frailty, cognition, ambulation, ability to change position, and moisture exposure.\n**C. Age, weight, protein, and function.** This list omits mental condition and incontinence while substituting variables outside the Norton Scale.\n**D. Comorbidities, cognition, and lymphocyte count.** Mental condition is one domain, but comorbidity lists and laboratory counts do not replace Norton's activity, mobility, and continence items.\n\nReference · Hazzard 8e, p. 683. AHRQ, Preventing Pressure Ulcers in Hospitals, Tool 3E (Norton Scale).",
+    "explanation": "Risk assessment tools turn bedside observations into a score that directs prevention to the specific risks found; their use increases documentation of prevention and is better than clinical judgment alone, especially at moderate risk. **The Norton Scale rates five items, physical condition, mental condition, activity, mobility and incontinence, each from 1 (worst) to 4, for a total of 5 to 20; lower totals mean higher risk, and 14 or less generally marks a patient at risk.** The Braden Scale uses six subscales (sensory perception, moisture, activity, mobility, nutrition, friction and shear), totals 6 to 23, and 18 or less generally marks risk.\n\nThe question asks which list makes up the Norton assessment. Only one option names the five Norton items, with sphincter control standing for the incontinence item; the others mix demographics, body measurements and laboratory values that no Norton item uses.\n\n**A. Age, weight, height and blood protein.** None is a Norton item; the scale contains no measurement or laboratory value, and serum proteins reflect inflammation more than nutrition, so they should not alone define malnutrition.\n**B. Physical condition, mental condition, activity, mobility and continence.** These are the five Norton items: activity grades how far the patient gets about (ambulant, walks with help, chair-bound), and mobility grades the ability to change position (full, slightly limited, very limited, immobile).\n**C. Age, weight, protein and function.** Age and body measures are not Norton items, and nutrition is scored in the Braden Scale, not the Norton; the list also leaves out mental condition and incontinence.\n**D. Comorbidities, cognition and total lymphocyte count.** Mental condition is one Norton item, but the scale has no comorbidity list or blood test, and this list omits activity, mobility and incontinence.\n\nTrap: nutrition feels like an essential risk item, and it is one in the Braden Scale, but the Norton Scale has no nutrition or laboratory item.\n\nReference · Hazzard 8e, pp. 683, 685. AHRQ, Preventing Pressure Ulcers in Hospitals toolkit, Tools 3D (Braden Scale) and 3E (Norton Scale).",
     "ref": "Hazzard 7e · p. 787",
     "images": [],
     "topic": 10,
@@ -7059,34 +7059,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age, weight, height, and blood protein.** These demographic and nutritional parameters are not part of the five Norton Scale domains."
+          "body": ". Age, weight, height and blood protein.** None is a Norton item; the scale contains no measurement or laboratory value, and serum proteins reflect inflammation more than nutrition, so they should not alone define malnutrition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Physical condition, mental condition, activity, mobility, and continence.** Together these five bedside domains capture overall frailty, cognition, ambulation, ability to change position, and moisture exposure."
+          "body": ". Physical condition, mental condition, activity, mobility and continence.** These are the five Norton items: activity grades how far the patient gets about (ambulant, walks with help, chair-bound), and mobility grades the ability to change position (full, slightly limited, very limited, immobile)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Age, weight, protein, and function.** This list omits mental condition and incontinence while substituting variables outside the Norton Scale."
+          "body": ". Age, weight, protein and function.** Age and body measures are not Norton items, and nutrition is scored in the Braden Scale, not the Norton; the list also leaves out mental condition and incontinence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Comorbidities, cognition, and lymphocyte count.** Mental condition is one domain, but comorbidity lists and laboratory counts do not replace Norton's activity, mobility, and continence items."
+          "body": ". Comorbidities, cognition and total lymphocyte count.** Mental condition is one Norton item, but the scale has no comorbidity list or blood test, and this list omits activity, mobility and incontinence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The Norton Scale is a bedside screening tool for pressure-injury risk that scores five clinical observations from 1 to 4, with lower totals indicating higher risk. **Its five domains are physical condition, mental condition, activity, mobility, and incontinence.**\n"
+        "text": "Risk assessment tools turn bedside observations into a score that directs prevention to the specific risks found; their use increases documentation of prevention and is better than clinical judgment alone, especially at moderate risk. **The Norton Scale rates five items, physical condition, mental condition, activity, mobility and incontinence, each from 1 (worst) to 4, for a total of 5 to 20; lower totals mean higher risk, and 14 or less generally marks a patient at risk.** The Braden Scale uses six subscales (sensory perception, moisture, activity, mobility, nutrition, friction and shear), totals 6 to 23, and 18 or less generally marks risk.\n\nThe question asks which list makes up the Norton assessment. Only one option names the five Norton items, with sphincter control standing for the incontinence item; the others mix demographics, body measurements and laboratory values that no Norton item uses.\n"
       },
       {
         "options": [
@@ -7109,7 +7109,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 683. AHRQ, Preventing Pressure Ulcers in Hospitals, Tool 3E (Norton Scale)."
+        "text": "\nTrap: nutrition feels like an essential risk item, and it is one in the Braden Scale, but the Norton Scale has no nutrition or laboratory item.\n\nReference · Hazzard 8e, pp. 683, 685. AHRQ, Preventing Pressure Ulcers in Hospitals toolkit, Tools 3D (Braden Scale) and 3E (Norton Scale)."
       }
     ]
   },
@@ -13828,7 +13828,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Spreading cellulitis around a deep pressure injury indicates infection beyond the open wound. Leukocytosis, high inflammatory markers and worsening purulent drainage warrant systemic treatment even when an older patient is afebrile.\n\n**Start broad systemic antibiotics and obtain a suitable deep specimen.** A drainage swab can grow colonizing flora as well as invasive pathogens, so use reliable culture findings to narrow the regimen.\n\n**A. Local treatment alone.** Debridement and dressings remain important. They cannot treat cellulitis extending beyond the wound.\n**B. Broad-spectrum antibiotics.** Deep pressure wounds may contain gram-positive, gram-negative and anaerobic organisms. Empiric cover is appropriate while clarifying the pathogens and extent of infection.\n**C. Treat only the swab isolates.** Pseudomonas and Providencia in a surface sample may omit invasive organisms. Tissue sampling gives a better basis for targeted treatment.\n**D. Negative pressure alone.** Negative pressure can help manage selected wounds after debridement. It cannot replace systemic therapy for spreading cellulitis.\n\nReference · Hazzard 8e, pp. 695, 697. WHS pressure ulcer guidelines, 2023 update, guideline 6.3.",
+    "explanation": "Every pressure injury carries bacteria, so a surface culture grows organisms whether or not the wound is infected; cultures of the wound surface or drainage show only surface contamination, and tissue biopsy (the gold standard) or a quantitative swab identifies the infecting organisms. Systemic antibiotics are for invasive infection: sepsis, spreading cellulitis (classically with fever and a raised white count) and osteomyelitis. Deep pressure-wound infections are mixed, with skin and bowel flora including anaerobes. **Spreading cellulitis around a pressure injury needs systemic antibiotics, started broad (gram-positive cocci, aerobic gram-negative rods, anaerobes) and narrowed when a reliable tissue or bone culture returns.**\n\nHere a deep stage 4 wound still drains heavily and smells after two weeks of debridement and local care, the surrounding skin shows cellulitis, the white count is 13,000 and the CRP is nearly fifty times the upper limit. The absent fever does not cancel the cellulitis: classic signs may be missing in chronic wound infection, and spreading cellulitis by itself calls for systemic treatment. The swab isolates are surface organisms, and the foul odor points to anaerobes, which they do not include.\n\n**A. Local care alone.** Debridement and dressings stay part of treatment, and most colonized wounds improve with debridement, but spreading cellulitis is infection beyond the wound that local measures do not reach. Local care alone fits a colonized wound without cellulitis, sepsis or bone involvement.\n**B. Broad-spectrum antibiotics.** Systemic therapy treats the cellulitis, and broad initial coverage of gram-positive cocci, aerobic gram-negative rods and anaerobes matches the mixed flora of a deep pressure wound until tissue or bone cultures allow narrowing.\n**C. Therapy tailored to the swab isolates.** A swab of surface or drainage reports colonizing flora, so treating only Pseudomonas and Providencia may miss the organisms invading tissue, including anaerobes. Culture-guided therapy is right once a tissue biopsy, quantitative culture or bone biopsy identifies the pathogens.\n**D. Negative pressure as the treatment of choice.** Negative pressure wound therapy is an adjunct for stage 3–4 wounds free of necrotic tissue, begun after debridement; a grossly infected wound may be debrided and then lavaged through a negative pressure system with antiseptic instillation. It does not treat cellulitis or replace systemic antibiotics.\n\nTrap: a named culture result invites tailored therapy and the absent fever invites local care only; a pressure-wound swab shows colonizers, and spreading cellulitis needs systemic treatment with or without fever.\n\nReference · Hazzard 8e, pp. 694–697, 1671. Harrison 22e, pp. 1051, 1068, 3570. WHS pressure ulcer guidelines, 2023 update, guidelines 3.3, 3.4, 3.8, 6.3, 7b.1–7b.2.",
     "ref": "Hazzard 7e · p. 793-794",
     "images": [],
     "topic": 10,
@@ -13852,34 +13852,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Local treatment alone.** Debridement and dressings remain important. They cannot treat cellulitis extending beyond the wound."
+          "body": ". Local care alone.** Debridement and dressings stay part of treatment, and most colonized wounds improve with debridement, but spreading cellulitis is infection beyond the wound that local measures do not reach. Local care alone fits a colonized wound without cellulitis, sepsis or bone involvement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Broad-spectrum antibiotics.** Deep pressure wounds may contain gram-positive, gram-negative and anaerobic organisms. Empiric cover is appropriate while clarifying the pathogens and extent of infection."
+          "body": ". Broad-spectrum antibiotics.** Systemic therapy treats the cellulitis, and broad initial coverage of gram-positive cocci, aerobic gram-negative rods and anaerobes matches the mixed flora of a deep pressure wound until tissue or bone cultures allow narrowing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Treat only the swab isolates.** Pseudomonas and Providencia in a surface sample may omit invasive organisms. Tissue sampling gives a better basis for targeted treatment."
+          "body": ". Therapy tailored to the swab isolates.** A swab of surface or drainage reports colonizing flora, so treating only Pseudomonas and Providencia may miss the organisms invading tissue, including anaerobes. Culture-guided therapy is right once a tissue biopsy, quantitative culture or bone biopsy identifies the pathogens."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Negative pressure alone.** Negative pressure can help manage selected wounds after debridement. It cannot replace systemic therapy for spreading cellulitis."
+          "body": ". Negative pressure as the treatment of choice.** Negative pressure wound therapy is an adjunct for stage 3–4 wounds free of necrotic tissue, begun after debridement; a grossly infected wound may be debrided and then lavaged through a negative pressure system with antiseptic instillation. It does not treat cellulitis or replace systemic antibiotics."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Spreading cellulitis around a deep pressure injury indicates infection beyond the open wound. Leukocytosis, high inflammatory markers and worsening purulent drainage warrant systemic treatment even when an older patient is afebrile.\n\n**Start broad systemic antibiotics and obtain a suitable deep specimen.** A drainage swab can grow colonizing flora as well as invasive pathogens, so use reliable culture findings to narrow the regimen.\n"
+        "text": "Every pressure injury carries bacteria, so a surface culture grows organisms whether or not the wound is infected; cultures of the wound surface or drainage show only surface contamination, and tissue biopsy (the gold standard) or a quantitative swab identifies the infecting organisms. Systemic antibiotics are for invasive infection: sepsis, spreading cellulitis (classically with fever and a raised white count) and osteomyelitis. Deep pressure-wound infections are mixed, with skin and bowel flora including anaerobes. **Spreading cellulitis around a pressure injury needs systemic antibiotics, started broad (gram-positive cocci, aerobic gram-negative rods, anaerobes) and narrowed when a reliable tissue or bone culture returns.**\n\nHere a deep stage 4 wound still drains heavily and smells after two weeks of debridement and local care, the surrounding skin shows cellulitis, the white count is 13,000 and the CRP is nearly fifty times the upper limit. The absent fever does not cancel the cellulitis: classic signs may be missing in chronic wound infection, and spreading cellulitis by itself calls for systemic treatment. The swab isolates are surface organisms, and the foul odor points to anaerobes, which they do not include.\n"
       },
       {
         "options": [
@@ -13902,7 +13902,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 695, 697. WHS pressure ulcer guidelines, 2023 update, guideline 6.3."
+        "text": "\nTrap: a named culture result invites tailored therapy and the absent fever invites local care only; a pressure-wound swab shows colonizers, and spreading cellulitis needs systemic treatment with or without fever.\n\nReference · Hazzard 8e, pp. 694–697, 1671. Harrison 22e, pp. 1051, 1068, 3570. WHS pressure ulcer guidelines, 2023 update, guidelines 3.3, 3.4, 3.8, 6.3, 7b.1–7b.2."
       }
     ]
   },
@@ -183953,7 +183953,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Choose a moist dressing by the amount of drainage and the tissue in the wound bed. The pale tissue and scant exudate favor a dressing that supports local cleansing without overdrying the surface.\n\n**Flaminal Hydro suits slight exudate, and a suitably selected polymeric membrane foam is another option.** Product formulation matters because foam dressings vary in how much fluid they absorb and how much moisture they deliver.\n\n**A. Surgical debridement.** Rapid sharp removal is useful for extensive necrosis or spreading infection. Neither feature is given here.\n**B. Deep culture and antibiotics.** These measures address suspected invasive infection. Scant drainage and pale tissue alone do not justify systemic treatment.\n**C. Polymeric membrane foam.** PolyMem contains a moisturizer as well as absorbent material. Its instructions allow use on drier wounds with slight pre-moistening when needed.\n**D. Enzyme alginogel.** Flaminal Hydro is formulated for slightly to moderately exuding wounds and maintains a moist environment. Forte is intended for heavier drainage.\n\nReference · Hazzard 8e, pp. 693–696, Table 46-2. PolyMem pad instructions, initial application. Flen Health, Flaminal Hydro product instructions, exudate selection.",
+    "explanation": "A moist-healing dressing is chosen by the wound bed and the amount of drainage. Thin yellow slough on a wound bed should be debrided, and in a wound that is not acutely infected but stagnant the conservative methods, autolytic or enzymatic, are used: under a moist, covered bed the body's own enzymes soften and liquefy slough. **A slough-covered pressure wound with little drainage and no sign of invasive infection is managed with a moisture-balancing dressing that lets the slough lift, while surgery and cultures are kept for extensive necrosis or suspected infection.**\n\nThe picture shows a shallow wound whose base is covered by pale yellow slough inside a red rim, and the stem adds that it drains only a little. Nothing suggests extensive necrosis, undermining, advancing cellulitis or sepsis. Both named products keep the bed moist at low exudate while helping clear the slough.\n\n**A. Surgical debridement.** Sharp removal is indicated for extensive necrosis, undermining or tunneling that cannot be assessed, advancing cellulitis, infected bone or hardware, or sepsis from the wound. None is described, and thin slough in a stagnant, uninfected wound suits the slower conservative methods.\n**B. Deep culture and antibiotics.** Stage 3, 4 and unstageable wounds are cultured by tissue biopsy or quantitative swab when infection is suspected, and systemic antibiotics are for sepsis, cellulitis with fever and leukocytosis, or osteomyelitis. This fits a wound with those signs, or one not progressing about 2 weeks after debridement.\n**C. Polymeric membrane foam (PolyMem).** Its polyurethane matrix contains a wound cleanser, a glycerin moisturizer and superabsorbents, so it supplies moisture as well as absorbing fluid; for a dry wound it is moistened slightly before application, and its nonadherent surface cuts trauma and pain at changes.\n**D. Enzymatic alginogel (Flaminal).** An alginate gel with an antimicrobial glucose oxidase–lactoperoxidase system that dissolves and absorbs fibrin while keeping the wound moist; the Hydro form is meant for slightly to moderately exuding wounds and the Forte form for moderately to highly exuding ones.\n\nTrap: standard foam dressings are rated for moderate to large exudate, which seems to rule foam out here; this polymeric membrane foam adds moisture, so the formulation, not the category, decides.\n\nReference · Hazzard 8e, pp. 689, 693–697, Figure 46-2, Table 46-2. Harrison 22e, p. 2181. WHS pressure ulcer guidelines, 2023 update, guidelines 3.3, 4.4, 5.1, 6.3. PolyMem Pad or Roll Dressing instructions for use (IFU 5930). Flen Health, Flaminal (Hydro and Forte) FAQ.",
     "ref": "GRS — Pressure Ulcers — Wound Care Products",
     "images": [
       "data/mcq/images/f1ac14f29fa84384352d.png"
@@ -183973,34 +183973,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Surgical debridement.** Rapid sharp removal is useful for extensive necrosis or spreading infection. Neither feature is given here."
+          "body": ". Surgical debridement.** Sharp removal is indicated for extensive necrosis, undermining or tunneling that cannot be assessed, advancing cellulitis, infected bone or hardware, or sepsis from the wound. None is described, and thin slough in a stagnant, uninfected wound suits the slower conservative methods."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Deep culture and antibiotics.** These measures address suspected invasive infection. Scant drainage and pale tissue alone do not justify systemic treatment."
+          "body": ". Deep culture and antibiotics.** Stage 3, 4 and unstageable wounds are cultured by tissue biopsy or quantitative swab when infection is suspected, and systemic antibiotics are for sepsis, cellulitis with fever and leukocytosis, or osteomyelitis. This fits a wound with those signs, or one not progressing about 2 weeks after debridement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Polymeric membrane foam.** PolyMem contains a moisturizer as well as absorbent material. Its instructions allow use on drier wounds with slight pre-moistening when needed."
+          "body": ". Polymeric membrane foam (PolyMem).** Its polyurethane matrix contains a wound cleanser, a glycerin moisturizer and superabsorbents, so it supplies moisture as well as absorbing fluid; for a dry wound it is moistened slightly before application, and its nonadherent surface cuts trauma and pain at changes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Enzyme alginogel.** Flaminal Hydro is formulated for slightly to moderately exuding wounds and maintains a moist environment. Forte is intended for heavier drainage."
+          "body": ". Enzymatic alginogel (Flaminal).** An alginate gel with an antimicrobial glucose oxidase–lactoperoxidase system that dissolves and absorbs fibrin while keeping the wound moist; the Hydro form is meant for slightly to moderately exuding wounds and the Forte form for moderately to highly exuding ones."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Choose a moist dressing by the amount of drainage and the tissue in the wound bed. The pale tissue and scant exudate favor a dressing that supports local cleansing without overdrying the surface.\n\n**Flaminal Hydro suits slight exudate, and a suitably selected polymeric membrane foam is another option.** Product formulation matters because foam dressings vary in how much fluid they absorb and how much moisture they deliver.\n"
+        "text": "A moist-healing dressing is chosen by the wound bed and the amount of drainage. Thin yellow slough on a wound bed should be debrided, and in a wound that is not acutely infected but stagnant the conservative methods, autolytic or enzymatic, are used: under a moist, covered bed the body's own enzymes soften and liquefy slough. **A slough-covered pressure wound with little drainage and no sign of invasive infection is managed with a moisture-balancing dressing that lets the slough lift, while surgery and cultures are kept for extensive necrosis or suspected infection.**\n\nThe picture shows a shallow wound whose base is covered by pale yellow slough inside a red rim, and the stem adds that it drains only a little. Nothing suggests extensive necrosis, undermining, advancing cellulitis or sepsis. Both named products keep the bed moist at low exudate while helping clear the slough.\n"
       },
       {
         "options": [
@@ -184023,7 +184023,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 693–696, Table 46-2. PolyMem pad instructions, initial application. Flen Health, Flaminal Hydro product instructions, exudate selection."
+        "text": "\nTrap: standard foam dressings are rated for moderate to large exudate, which seems to rule foam out here; this polymeric membrane foam adds moisture, so the formulation, not the category, decides.\n\nReference · Hazzard 8e, pp. 689, 693–697, Figure 46-2, Table 46-2. Harrison 22e, p. 2181. WHS pressure ulcer guidelines, 2023 update, guidelines 3.3, 4.4, 5.1, 6.3. PolyMem Pad or Roll Dressing instructions for use (IFU 5930). Flen Health, Flaminal (Hydro and Forte) FAQ."
       }
     ]
   },
@@ -192584,7 +192584,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "אשפוז במחלקה לסיעוד מורכב מיועד לאדם עם תלות קשה וקבועה בתפקוד היום־יומי ועם בעיה רפואית הדורשת טיפול וניטור מתמשכים. פצע לחץ עמוק עשוי ליצור צורך כזה.\n\n**החולה עם פרפלגיה ופצע לחץ סקרלי שעומקו מוסתר מתאים ביותר להערכת סיעוד מורכב.** בפצע כזה יש אובדן רקמה בעובי מלא, אך רקמת הנמק מסתירה את היקף הפגיעה. הסיווג בפועל נקבע לפי התפקוד, המצב הרפואי וצורכי הטיפול.\n\n**א. גסטרוסטום וצנתר שתן.** שני האביזרים יכולים להימצא גם אצל חולה סיעודי יציב. לא תוארה בעיה רפואית נוספת הדורשת ניטור מתמשך.\n**ב. ריתוק למיטה אחרי ניתוח.** אצל מי שהיה עצמאי לפני הניתוח יש לברר אם הירידה זמנית ואם מתאים שיקום לאחר התייצבות רפואית.\n**ג. הנשמה דרך טרכאוסטום.** אם נדרשת הנשמה ממושכת, מסגרת האשפוז המתאימה היא מחלקה להנשמה ממושכת.\n**ד. פרפלגיה ופצע לחץ סקרלי.** פצע עמוק שרקמת נמק מסתירה את קרקעיתו עשוי לדרוש טיפול מיומן ומתמשך. יש לברר גם אם קיימת תלות סיעודית קבועה. פרפלגיה לבדה אינה קובעת זאת.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.2 ו־5, עמ׳ 2–3. Hazzard 8e, pp. 687–688.",
+    "explanation": "משרד הבריאות מגדיר ״מטופל סיעודי־מורכב״ בשני תנאים מצטברים. הראשון: המטופל מוגדר סיעודי או תשוש נפש באופן קבוע. סיעודי הוא מי שמצב בריאותו ותפקודו ירודים בגלל מחלה כרונית או ליקוי קבוע, גופני או מנטלי, הוא נזקק למעקב רפואי מיומן לתקופה ממושכת, וגם מרותק למיטה או לכיסא גלגלים, אינו שולט בסוגרים או מתהלך בקושי. השני: בנוסף נדרשים לו טיפול והשגחה של צוות בעל מיומנות מקצועית גבוהה בגלל אחד משבעה מצבים: מצב בלתי יציב שאינו מצריך בית חולים כללי; פצע לחץ בדרגה 3–4; עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך; בעיה נשימתית (טיפול קבוע כגון טרכאוסטומיה, הנשמה בלי טרכאוסטומיה במכשיר BIPAP, או אינהלציות ושאיבות יותר מפעם ביום עם ניטור חמצון בכל משמרת); דיאליזה קבועה; מחלה ממאירה הדורשת טיפול פעיל; או עירויי דם חוזרים בתדירות העולה על פעם בחודש. **סיעוד מורכב הוא סיעודי או תשוש נפש באופן קבוע ועוד אחד משבעת המצבים, ופצע לחץ נכנס לרשימה רק בדרגה 3–4.** דרגה 3 מוגדרת שם כיב עם אבדן העור וחלק מהרקמה התת־עורית, ודרגה 4 כיב עמוק המגיע עד לרקמת השריר או העצם.\n\nהרמזים בשאלה: ״פאראפלג״ – ליקוי גופני קבוע, כלומר מטופל סיעודי באופן קבוע ולא זמני; ״פצע לחץ שאינו ניתן לדירוג בסאקרום״ – אובדן עור ורקמה בעובי מלא שגלד או רקמה נמקית מסתירים את עומקו, וכשמסירים אותם מתגלה פצע בדרגה 3 או 4. שני התנאים מתקיימים אצלו, ולכן הוא המתאים לסיעוד מורכב.\n\n**א. מרותק למיטה, גסטרוסטום וקתטר שתן.** זה מטופל סיעודי: מצב קבוע, ריתוק למיטה וצורך במעקב רפואי ממושך. אבל הזנה דרך גסטרוסטום וקתטר שתן אינם בין שבעת המצבים, ולכן מקומו במחלקה סיעודית. הוא היה מתאים לסיעוד מורכב אילו נוסף אחד מהם, למשל פצע לחץ בדרגה 3–4 או טיפול תוך־ורידי ממושך.\n**ב. היה עצמאי, מרותק למיטה אחרי ניתוח.** ירידה חדשה אחרי ניתוח היא מצב זמני, ואדם לא יוגדר סיעודי אם מצבו התפקודי זמני; בלי הגדרה סיעודית קבועה אין סיעוד מורכב. ירידה בכושר ההליכה ובעצמאות במעברים אחרי ריתוק ממושך למיטה, מחלה חריפה או אשפוז, גם ניתוחי, היא התוויה לשיקום, אם הוא יציב רפואית, אפשר להחזירו לתפקודו הקודם או לשפרו במידה משמעותית, והוא מסוגל לשתף פעולה.\n**ג. מונשם דרך טרכאוסטום.** מי שזקוק להנשמה מלאכותית ממושכת דרך טרכאוסטומיה, והועבר מבית חולים כללי אחרי שהות של חודש לפחות ולפחות שלושה ניסיונות גמילה שלא צלחו, מוגדר ״מטופל בהנשמה ממושכת״ ומקומו במחלקה להנשמה ממושכת. ברשימת הסיעוד המורכב מופיעים טיפול קבוע בטרכאוסטומיה והנשמה במכשיר BIPAP בלי טרכאוסטומיה, לא הנשמה דרך טרכאוסטומיה.\n**ד. פאראפלג עם פצע לחץ שאינו ניתן לדירוג.** הפרפלגיה היא ליקוי קבוע, והפצע הוא אובדן רקמה בעובי מלא שעומקו מוסתר, כלומר דרגה 3 לפחות. זה המצב השני ברשימה אצל מטופל סיעודי קבוע. פצע בדרגה נמוכה מ־3 לא היה מספיק.\n\nמלכודת: ״טרכאוסטומיה״ מופיעה ברשימת הסיעוד המורכב, אבל מונשם דרך טרכאוסטומיה שייך להנשמה ממושכת; וגסטרוסטום עם קתטר נראים ״מורכבים״ אך אינם ברשימה.\n\nאסמכתא · משרד הבריאות, נוהל 0.2.1, הגדרות 5, 7 ו־10. חוזר מינהל רפואה 26/2010, סעיף 3 והבהרה 1. חוזר מינהל רפואה 4/2009, סעיפים 5.1.4 ו־5.2. Hazzard 8e, עמ׳ 688.",
     "ref": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
     "images": [],
     "topic": 10,
@@ -192601,34 +192601,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". גסטרוסטום וצנתר שתן.** שני האביזרים יכולים להימצא גם אצל חולה סיעודי יציב. לא תוארה בעיה רפואית נוספת הדורשת ניטור מתמשך."
+          "body": ". מרותק למיטה, גסטרוסטום וקתטר שתן.** זה מטופל סיעודי: מצב קבוע, ריתוק למיטה וצורך במעקב רפואי ממושך. אבל הזנה דרך גסטרוסטום וקתטר שתן אינם בין שבעת המצבים, ולכן מקומו במחלקה סיעודית. הוא היה מתאים לסיעוד מורכב אילו נוסף אחד מהם, למשל פצע לחץ בדרגה 3–4 או טיפול תוך־ורידי ממושך."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". ריתוק למיטה אחרי ניתוח.** אצל מי שהיה עצמאי לפני הניתוח יש לברר אם הירידה זמנית ואם מתאים שיקום לאחר התייצבות רפואית."
+          "body": ". היה עצמאי, מרותק למיטה אחרי ניתוח.** ירידה חדשה אחרי ניתוח היא מצב זמני, ואדם לא יוגדר סיעודי אם מצבו התפקודי זמני; בלי הגדרה סיעודית קבועה אין סיעוד מורכב. ירידה בכושר ההליכה ובעצמאות במעברים אחרי ריתוק ממושך למיטה, מחלה חריפה או אשפוז, גם ניתוחי, היא התוויה לשיקום, אם הוא יציב רפואית, אפשר להחזירו לתפקודו הקודם או לשפרו במידה משמעותית, והוא מסוגל לשתף פעולה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". הנשמה דרך טרכאוסטום.** אם נדרשת הנשמה ממושכת, מסגרת האשפוז המתאימה היא מחלקה להנשמה ממושכת."
+          "body": ". מונשם דרך טרכאוסטום.** מי שזקוק להנשמה מלאכותית ממושכת דרך טרכאוסטומיה, והועבר מבית חולים כללי אחרי שהות של חודש לפחות ולפחות שלושה ניסיונות גמילה שלא צלחו, מוגדר ״מטופל בהנשמה ממושכת״ ומקומו במחלקה להנשמה ממושכת. ברשימת הסיעוד המורכב מופיעים טיפול קבוע בטרכאוסטומיה והנשמה במכשיר BIPAP בלי טרכאוסטומיה, לא הנשמה דרך טרכאוסטומיה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". פרפלגיה ופצע לחץ סקרלי.** פצע עמוק שרקמת נמק מסתירה את קרקעיתו עשוי לדרוש טיפול מיומן ומתמשך. יש לברר גם אם קיימת תלות סיעודית קבועה. פרפלגיה לבדה אינה קובעת זאת."
+          "body": ". פאראפלג עם פצע לחץ שאינו ניתן לדירוג.** הפרפלגיה היא ליקוי קבוע, והפצע הוא אובדן רקמה בעובי מלא שעומקו מוסתר, כלומר דרגה 3 לפחות. זה המצב השני ברשימה אצל מטופל סיעודי קבוע. פצע בדרגה נמוכה מ־3 לא היה מספיק."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "אשפוז במחלקה לסיעוד מורכב מיועד לאדם עם תלות קשה וקבועה בתפקוד היום־יומי ועם בעיה רפואית הדורשת טיפול וניטור מתמשכים. פצע לחץ עמוק עשוי ליצור צורך כזה.\n\n**החולה עם פרפלגיה ופצע לחץ סקרלי שעומקו מוסתר מתאים ביותר להערכת סיעוד מורכב.** בפצע כזה יש אובדן רקמה בעובי מלא, אך רקמת הנמק מסתירה את היקף הפגיעה. הסיווג בפועל נקבע לפי התפקוד, המצב הרפואי וצורכי הטיפול.\n"
+        "text": "משרד הבריאות מגדיר ״מטופל סיעודי־מורכב״ בשני תנאים מצטברים. הראשון: המטופל מוגדר סיעודי או תשוש נפש באופן קבוע. סיעודי הוא מי שמצב בריאותו ותפקודו ירודים בגלל מחלה כרונית או ליקוי קבוע, גופני או מנטלי, הוא נזקק למעקב רפואי מיומן לתקופה ממושכת, וגם מרותק למיטה או לכיסא גלגלים, אינו שולט בסוגרים או מתהלך בקושי. השני: בנוסף נדרשים לו טיפול והשגחה של צוות בעל מיומנות מקצועית גבוהה בגלל אחד משבעה מצבים: מצב בלתי יציב שאינו מצריך בית חולים כללי; פצע לחץ בדרגה 3–4; עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך; בעיה נשימתית (טיפול קבוע כגון טרכאוסטומיה, הנשמה בלי טרכאוסטומיה במכשיר BIPAP, או אינהלציות ושאיבות יותר מפעם ביום עם ניטור חמצון בכל משמרת); דיאליזה קבועה; מחלה ממאירה הדורשת טיפול פעיל; או עירויי דם חוזרים בתדירות העולה על פעם בחודש. **סיעוד מורכב הוא סיעודי או תשוש נפש באופן קבוע ועוד אחד משבעת המצבים, ופצע לחץ נכנס לרשימה רק בדרגה 3–4.** דרגה 3 מוגדרת שם כיב עם אבדן העור וחלק מהרקמה התת־עורית, ודרגה 4 כיב עמוק המגיע עד לרקמת השריר או העצם.\n\nהרמזים בשאלה: ״פאראפלג״ – ליקוי גופני קבוע, כלומר מטופל סיעודי באופן קבוע ולא זמני; ״פצע לחץ שאינו ניתן לדירוג בסאקרום״ – אובדן עור ורקמה בעובי מלא שגלד או רקמה נמקית מסתירים את עומקו, וכשמסירים אותם מתגלה פצע בדרגה 3 או 4. שני התנאים מתקיימים אצלו, ולכן הוא המתאים לסיעוד מורכב.\n"
       },
       {
         "options": [
@@ -192651,7 +192651,7 @@
         ]
       },
       {
-        "text": "\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.2 ו־5, עמ׳ 2–3. Hazzard 8e, pp. 687–688."
+        "text": "\nמלכודת: ״טרכאוסטומיה״ מופיעה ברשימת הסיעוד המורכב, אבל מונשם דרך טרכאוסטומיה שייך להנשמה ממושכת; וגסטרוסטום עם קתטר נראים ״מורכבים״ אך אינם ברשימה.\n\nאסמכתא · משרד הבריאות, נוהל 0.2.1, הגדרות 5, 7 ו־10. חוזר מינהל רפואה 26/2010, סעיף 3 והבהרה 1. חוזר מינהל רפואה 4/2009, סעיפים 5.1.4 ו־5.2. Hazzard 8e, עמ׳ 688."
       }
     ]
   },
@@ -205834,7 +205834,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Palliative wound treatment aims to relieve symptoms when a large, necrotic pressure wound is unlikely to close. Malodor can distress both the patient and people nearby.\n\n**Apply topical metronidazole to the wound bed for odor.** An absorbent covering can contain drainage and reduce painful dressing changes.\n\n**A. Povidone-iodine twice daily.** Repeated antiseptic dressings add handling and do not specifically target odor as effectively as the proposed symptom-directed treatment.\n**B. Topical metronidazole.** Its activity against anaerobic organisms helps reduce malodor where it originates.\n**C. Surgical debridement.** Removing necrosis can sometimes help smell or drain pus. Its procedural burden matters in a dying patient, and a topical option directly addresses the symptom.\n**D. More frequent dressing changes.** Changing a saturated dressing is appropriate, but routinely increasing frequency can aggravate pain. Choose sufficient absorption and address the odor itself.\n\nReference · Hazzard 8e, pp. 697–698.",
+    "explanation": "Not every pressure injury can heal. In palliative care the goals are comfort and limiting the wound's extent and impact without the intent of healing: highly absorptive dressings to reduce the number of changes, pain control as a priority, and control of odor, which is largely caused by anaerobes. **Odorous drainage is treated with metronidazole placed into the wound (gel, cream or crushed tablets), and room deodorizers can mask what remains.**\n\nA dying man with metastatic cancer has a large necrotic stage 4 wound with heavy, foul drainage that distresses his family and roommate. Terminal illness sets palliative goals, and the problem asked about is the smell, which the topical anaerobe-directed drug treats directly.\n\n**A. Povidone-iodine dressings twice daily.** Cleansing with iodine or hypochlorite does neutralize odor, but these antiseptics may increase pain and are cytotoxic, and twice-daily changes run against the palliative aim of fewer changes. They remain an option when the patient's goals put odor control above healing.\n**B. Topical metronidazole.** The drug acts on the anaerobes that produce the odor; placed into the wound it controls odorous drainage, including in patients who cannot undergo debridement, and it is used off-label for odor in all wound types.\n**C. Surgical debridement.** Debridement can be done to control odor or drain pus, and palliative care may still include removing necrotic tissue. In a dying patient it is an invasive procedure, and people at the end of life should not be repeatedly debrided when healing is not possible.\n**D. More frequent dressing changes.** Of patients able to report pain, 87% have pain at dressing changes, and palliative care uses highly absorptive dressings precisely to change less often. More changes add pain and handling without treating the cause of the odor.\n\nTrap: the antiseptic sounds like the way to fight a contaminated wound; the smell is an anaerobe problem treated with metronidazole, and palliative care aims at fewer, not more, dressing changes.\n\nReference · Hazzard 8e, pp. 680, 696–698. WHS pressure ulcer guidelines, 2023 update, guidelines 6.1, 6.8, 8.8, 8.10.",
     "ref": "Hazzard 8e · p. 698",
     "images": [],
     "topic": 28,
@@ -205862,34 +205862,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Povidone-iodine twice daily.** Repeated antiseptic dressings add handling and do not specifically target odor as effectively as the proposed symptom-directed treatment."
+          "body": ". Povidone-iodine dressings twice daily.** Cleansing with iodine or hypochlorite does neutralize odor, but these antiseptics may increase pain and are cytotoxic, and twice-daily changes run against the palliative aim of fewer changes. They remain an option when the patient's goals put odor control above healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Topical metronidazole.** Its activity against anaerobic organisms helps reduce malodor where it originates."
+          "body": ". Topical metronidazole.** The drug acts on the anaerobes that produce the odor; placed into the wound it controls odorous drainage, including in patients who cannot undergo debridement, and it is used off-label for odor in all wound types."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Surgical debridement.** Removing necrosis can sometimes help smell or drain pus. Its procedural burden matters in a dying patient, and a topical option directly addresses the symptom."
+          "body": ". Surgical debridement.** Debridement can be done to control odor or drain pus, and palliative care may still include removing necrotic tissue. In a dying patient it is an invasive procedure, and people at the end of life should not be repeatedly debrided when healing is not possible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More frequent dressing changes.** Changing a saturated dressing is appropriate, but routinely increasing frequency can aggravate pain. Choose sufficient absorption and address the odor itself."
+          "body": ". More frequent dressing changes.** Of patients able to report pain, 87% have pain at dressing changes, and palliative care uses highly absorptive dressings precisely to change less often. More changes add pain and handling without treating the cause of the odor."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Palliative wound treatment aims to relieve symptoms when a large, necrotic pressure wound is unlikely to close. Malodor can distress both the patient and people nearby.\n\n**Apply topical metronidazole to the wound bed for odor.** An absorbent covering can contain drainage and reduce painful dressing changes.\n"
+        "text": "Not every pressure injury can heal. In palliative care the goals are comfort and limiting the wound's extent and impact without the intent of healing: highly absorptive dressings to reduce the number of changes, pain control as a priority, and control of odor, which is largely caused by anaerobes. **Odorous drainage is treated with metronidazole placed into the wound (gel, cream or crushed tablets), and room deodorizers can mask what remains.**\n\nA dying man with metastatic cancer has a large necrotic stage 4 wound with heavy, foul drainage that distresses his family and roommate. Terminal illness sets palliative goals, and the problem asked about is the smell, which the topical anaerobe-directed drug treats directly.\n"
       },
       {
         "options": [
@@ -205912,7 +205912,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 697–698."
+        "text": "\nTrap: the antiseptic sounds like the way to fight a contaminated wound; the smell is an anaerobe problem treated with metronidazole, and palliative care aims at fewer, not more, dressing changes.\n\nReference · Hazzard 8e, pp. 680, 696–698. WHS pressure ulcer guidelines, 2023 update, guidelines 6.1, 6.8, 8.8, 8.10."
       }
     ]
   },
@@ -210594,7 +210594,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Debridement removes nonviable tissue, but the resulting wound needs enough arterial flow to heal. Dry, adherent, stable eschar on a heel or ischemic limb deserves particular caution.\n\n**Protect stable heel eschar in peripheral arterial disease and assess perfusion.** Watch for drainage, fluctuance or advancing infection, which changes the decision.\n\n**A. Drain pus or control odor.** Unroofing a collection or removing necrosis may be appropriate for these goals when benefits and risks have been weighed.\n**B. Black heel eschar with arterial disease.** Removing a stable cover can create a nonhealing open wound. Offload the heel and investigate its arterial supply.\n**C. Extensive necrosis.** With adequate perfusion, extensive necrosis is an indication for prompt sharp or surgical removal.\n**D. Partial slough over a buttock wound.** Yellow devitalized tissue can be debrided. The urgency and method depend on perfusion, infection and the amount of tissue.\n\nReference · Hazzard 8e, pp. 688, 695–696, Figure 46-1.",
+    "explanation": "Debridement removes devitalized tissue, lowers infection risk and promotes granulation, but it is done only when the wound has adequate perfusion: before debriding a lower-extremity pressure injury the arterial supply is assessed, because a debrided wound without arterial supply cannot heal. **Stable eschar (dry, adherent, intact, without erythema or fluctuance) on a heel or an ischemic limb is left in place, neither softened nor removed.** It is offloaded and watched; wet, boggy eschar, drainage, spreading redness or sepsis turn it into a wound that needs surgical debridement.\n\nBlack eschar on the heel of a patient with peripheral arterial disease is the classic case of eschar on an ischemic limb. The question asks for the contraindication, and the other three options are listed reasons to debride.\n\n**A. Debridement to reduce odor or drain pus.** Debriding to control odor or to unroof a wound and drain pockets of purulence is a listed indication, even in patients whose wound is not expected to heal.\n**B. Black heel eschar with arterial disease.** Without arterial inflow the excised wound cannot heal, so dry stable heel eschar acts as a biological cover; offload, assess perfusion and monitor, and debride if the eschar becomes unstable or infected, or once flow is restored.\n**C. Surgical debridement of extensive necrosis.** Extensive necrotic tissue is the main indication for sharp or surgical debridement, the fastest method, provided perfusion is adequate and bleeding risk (anticoagulants, bleeding disorders) has been weighed.\n**D. Buttock wound partly covered by slough.** Thin yellow slough on a wound bed should be debrided; when the wound is not acutely infected, conservative autolytic or enzymatic methods suit it.\n\nTrap: black eschar looks like dead tissue that must go; on an ischemic heel, stable dry eschar is protective and removing it creates a wound that cannot heal.\n\nReference · Hazzard 8e, pp. 688–689, 695–696, Figures 46-1 and 46-2. NPIAP pressure injury stages, 2016 (unstageable). WHS pressure ulcer guidelines, 2023 update, guidelines 3.9, 4.4, 6.1.",
     "ref": "Hazzard 8e · p. 696",
     "images": [],
     "topic": 10,
@@ -210612,34 +210612,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Drain pus or control odor.** Unroofing a collection or removing necrosis may be appropriate for these goals when benefits and risks have been weighed."
+          "body": ". Debridement to reduce odor or drain pus.** Debriding to control odor or to unroof a wound and drain pockets of purulence is a listed indication, even in patients whose wound is not expected to heal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Black heel eschar with arterial disease.** Removing a stable cover can create a nonhealing open wound. Offload the heel and investigate its arterial supply."
+          "body": ". Black heel eschar with arterial disease.** Without arterial inflow the excised wound cannot heal, so dry stable heel eschar acts as a biological cover; offload, assess perfusion and monitor, and debride if the eschar becomes unstable or infected, or once flow is restored."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Extensive necrosis.** With adequate perfusion, extensive necrosis is an indication for prompt sharp or surgical removal."
+          "body": ". Surgical debridement of extensive necrosis.** Extensive necrotic tissue is the main indication for sharp or surgical debridement, the fastest method, provided perfusion is adequate and bleeding risk (anticoagulants, bleeding disorders) has been weighed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Partial slough over a buttock wound.** Yellow devitalized tissue can be debrided. The urgency and method depend on perfusion, infection and the amount of tissue."
+          "body": ". Buttock wound partly covered by slough.** Thin yellow slough on a wound bed should be debrided; when the wound is not acutely infected, conservative autolytic or enzymatic methods suit it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Debridement removes nonviable tissue, but the resulting wound needs enough arterial flow to heal. Dry, adherent, stable eschar on a heel or ischemic limb deserves particular caution.\n\n**Protect stable heel eschar in peripheral arterial disease and assess perfusion.** Watch for drainage, fluctuance or advancing infection, which changes the decision.\n"
+        "text": "Debridement removes devitalized tissue, lowers infection risk and promotes granulation, but it is done only when the wound has adequate perfusion: before debriding a lower-extremity pressure injury the arterial supply is assessed, because a debrided wound without arterial supply cannot heal. **Stable eschar (dry, adherent, intact, without erythema or fluctuance) on a heel or an ischemic limb is left in place, neither softened nor removed.** It is offloaded and watched; wet, boggy eschar, drainage, spreading redness or sepsis turn it into a wound that needs surgical debridement.\n\nBlack eschar on the heel of a patient with peripheral arterial disease is the classic case of eschar on an ischemic limb. The question asks for the contraindication, and the other three options are listed reasons to debride.\n"
       },
       {
         "options": [
@@ -210662,7 +210662,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 688, 695–696, Figure 46-1."
+        "text": "\nTrap: black eschar looks like dead tissue that must go; on an ischemic heel, stable dry eschar is protective and removing it creates a wound that cannot heal.\n\nReference · Hazzard 8e, pp. 688–689, 695–696, Figures 46-1 and 46-2. NPIAP pressure injury stages, 2016 (unstageable). WHS pressure ulcer guidelines, 2023 update, guidelines 3.9, 4.4, 6.1."
       }
     ]
   },
@@ -241959,7 +241959,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "For pressure-injury healing, distinguish an enriched nutritional supplement from replacing a single vitamin or mineral. **Zinc is an ingredient in the high-energy, high-protein supplements associated with improved healing when given for more than four weeks.**\n\n**A. Vitamin A.** Without a specific deficiency, there is no demonstrated benefit from giving vitamin A alone to heal the wound.\n**B. Vitamin C.** Supplemental vitamin C alone has no demonstrated healing benefit in a patient without a deficiency.\n**C. Iron.** Iron replacement addresses iron deficiency. There is no demonstrated wound-healing benefit from supplemental iron in its absence.\n**D. Zinc.** The beneficial preparations supplied energy and protein together with nutrients such as arginine, zinc and antioxidants. Their benefit cannot be attributed to zinc alone.\n\nReference · Hazzard 8e, p. 692.\n\nKey note: The question asks about an individual supplement for at least four weeks. Hazzard describes enriched combination supplements given for more than four weeks and gives no evidence that zinc alone improves healing without a deficiency.",
+    "explanation": "Without a deficiency, single vitamins or minerals have no proven healing effect: there is no evidence that supplemental vitamins or minerals, for example vitamin A, E, C or iron, improve healing in a person with no coexisting specific deficiency, and a daily multivitamin at recommended allowances is for suspected deficiency. What helps is energy and protein, and high-energy, high-protein supplements are beneficial especially when they contain arginine, zinc, antioxidants and micronutrients and are given for more than 4 weeks. **Zinc is the only option here that belongs to the supplements shown to help, but as one ingredient of a high-energy, high-protein formula, not as a stand-alone mineral.**\n\nThe stem specifies a patient without nutritional deficiencies and a supplement given for weeks. Vitamin A, vitamin C and iron are exactly the nutrients named as having no evidence without a deficiency; zinc is the one named among the ingredients of the beneficial supplements.\n\n**A. Vitamin A.** Named among the vitamins with no evidence of improving healing when there is no coexisting deficiency; it is given to correct a suspected or confirmed deficiency, as part of a daily multivitamin and mineral supplement.\n**B. Vitamin C.** Named together with vitamin A, vitamin E and iron as having no evidence of benefit without a specific deficiency; it belongs in a supplement only when deficiency is suspected or confirmed.\n**C. Iron.** Listed with those vitamins as having no proven healing benefit in the absence of a specific deficiency; iron deficiency itself is the reason to replace it.\n**D. Zinc.** One ingredient, with protein, arginine and micronutrients, of the supplements shown to help healing; current guidance suggests such a combined supplement for adults with a pressure injury, while the effect of any single component has not been isolated.\n\nTrap: vitamin C is the classic wound vitamin, but without a deficiency it is explicitly one of the supplements with no evidence of benefit.\n\nReference · Hazzard 8e, p. 692. WHS pressure ulcer guidelines, 2023 update, guideline 2.5. International Pressure Injury Guideline, 4th edition, 2026, recommendation N10 (Quick Reference Guide; Nutrition section).\n\nKey note: The stem asks about a single supplement given for at least 4 weeks; the book describes combined high-energy, high-protein supplements containing arginine, zinc, antioxidants and micronutrients given for more than 4 weeks, and gives no evidence that zinc alone improves healing without a deficiency.",
     "ref": "Hazzard 8e · p. 692",
     "images": [],
     "topic": 10,
@@ -241977,34 +241977,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vitamin A.** Without a specific deficiency, there is no demonstrated benefit from giving vitamin A alone to heal the wound."
+          "body": ". Vitamin A.** Named among the vitamins with no evidence of improving healing when there is no coexisting deficiency; it is given to correct a suspected or confirmed deficiency, as part of a daily multivitamin and mineral supplement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vitamin C.** Supplemental vitamin C alone has no demonstrated healing benefit in a patient without a deficiency."
+          "body": ". Vitamin C.** Named together with vitamin A, vitamin E and iron as having no evidence of benefit without a specific deficiency; it belongs in a supplement only when deficiency is suspected or confirmed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Iron.** Iron replacement addresses iron deficiency. There is no demonstrated wound-healing benefit from supplemental iron in its absence."
+          "body": ". Iron.** Listed with those vitamins as having no proven healing benefit in the absence of a specific deficiency; iron deficiency itself is the reason to replace it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Zinc.** The beneficial preparations supplied energy and protein together with nutrients such as arginine, zinc and antioxidants. Their benefit cannot be attributed to zinc alone."
+          "body": ". Zinc.** One ingredient, with protein, arginine and micronutrients, of the supplements shown to help healing; current guidance suggests such a combined supplement for adults with a pressure injury, while the effect of any single component has not been isolated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "For pressure-injury healing, distinguish an enriched nutritional supplement from replacing a single vitamin or mineral. **Zinc is an ingredient in the high-energy, high-protein supplements associated with improved healing when given for more than four weeks.**\n"
+        "text": "Without a deficiency, single vitamins or minerals have no proven healing effect: there is no evidence that supplemental vitamins or minerals, for example vitamin A, E, C or iron, improve healing in a person with no coexisting specific deficiency, and a daily multivitamin at recommended allowances is for suspected deficiency. What helps is energy and protein, and high-energy, high-protein supplements are beneficial especially when they contain arginine, zinc, antioxidants and micronutrients and are given for more than 4 weeks. **Zinc is the only option here that belongs to the supplements shown to help, but as one ingredient of a high-energy, high-protein formula, not as a stand-alone mineral.**\n\nThe stem specifies a patient without nutritional deficiencies and a supplement given for weeks. Vitamin A, vitamin C and iron are exactly the nutrients named as having no evidence without a deficiency; zinc is the one named among the ingredients of the beneficial supplements.\n"
       },
       {
         "options": [
@@ -242027,7 +242027,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 692.\n\nKey note: The question asks about an individual supplement for at least four weeks. Hazzard describes enriched combination supplements given for more than four weeks and gives no evidence that zinc alone improves healing without a deficiency."
+        "text": "\nTrap: vitamin C is the classic wound vitamin, but without a deficiency it is explicitly one of the supplements with no evidence of benefit.\n\nReference · Hazzard 8e, p. 692. WHS pressure ulcer guidelines, 2023 update, guideline 2.5. International Pressure Injury Guideline, 4th edition, 2026, recommendation N10 (Quick Reference Guide; Nutrition section).\n\nKey note: The stem asks about a single supplement given for at least 4 weeks; the book describes combined high-energy, high-protein supplements containing arginine, zinc, antioxidants and micronutrients given for more than 4 weeks, and gives no evidence that zinc alone improves healing without a deficiency."
       }
     ],
     "sourceOptionOrder": true
