@@ -481,7 +481,7 @@ Prior to any valve operation, all patients require dental clearance, and any pot
 
 > *Table 75-14 — Endocarditis prophylaxis antibiotic recommendations (printed p. 1161).*
 
-> Current practice (not the book): clindamycin is no longer recommended; penicillin allergy — cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg orally, or cefazolin or ceftriaxone 1 g IM/IV; one dose 30–60 minutes before the procedure — AHA prevention of infective endocarditis wallet card, 2026.
+> Current practice (not the book): clindamycin is no longer recommended; penicillin allergy — cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg orally, or cefazolin or ceftriaxone 1 g IM/IV (no cephalosporin after anaphylaxis, angioedema or urticaria with penicillin or ampicillin); one dose 30–60 minutes before the procedure — AHA prevention of infective endocarditis wallet card, 2026.
 
 ### Anticoagulation
 
@@ -499,7 +499,7 @@ Hemorrhagic complications are more likely if the INR is greater than 5. Patients
 
 > Aspirin alongside the INR targets above: 75–325 mg/day with a mechanical valve, 75–100 mg/day with a bioprosthetic valve.
 
-> Current practice (not the book): with a mechanical valve, aspirin 75–100 mg is added only for a separate indication such as symptomatic atherosclerotic disease; after TAVI, aspirin 75–100 mg for 12 months — ESC/EACTS valvular heart disease guideline, 2025.
+> Current practice (not the book): with a mechanical valve, aspirin 75–100 mg is added only for a separate indication such as symptomatic atherosclerotic disease; after TAVI in patients without an indication for oral anticoagulation, aspirin 75–100 mg for 12 months, after which long-term low-dose aspirin should be considered; TAVI patients with another indication for oral anticoagulation receive the anticoagulant — ESC/EACTS valvular heart disease guideline, 2025.
 
 <a id="p1162"></a>**[p. 1162]**
 
