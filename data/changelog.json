@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v492",
+      "date": "2026-12-07",
+      "changes": [
+        "Explanations rewritten to teach: June 2026 paper"
+      ]
+    },
+    {
+      "version": "v491",
+      "date": "2026-12-07",
+      "changes": [
+        "Explanations rewritten to teach: Guillain-Barré treatment windows; REM sleep and airway tone corrected in Study and memory aids"
+      ]
+    },
+    {
       "version": "v490",
       "date": "2026-12-07",
       "changes": [

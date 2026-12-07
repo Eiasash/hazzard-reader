@@ -1081,7 +1081,7 @@
     "id": "ch22-ppi-maintenance",
     "chapter": "22",
     "front": "Is eight weeks a universal stopping point for proton-pump inhibitors?",
-    "back": "No. Reassess the indication. Severe erosive esophagitis and other high-risk indications can justify maintenance. In treated older adults with esophagitis, stopping effective acid suppression increases relapse. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1320.",
+    "back": "No. Reassess the indication. Erosive esophagitis, Barrett esophagus, a pathologic hypersecretory condition, chronic NSAID or oral corticosteroid use, or a demonstrated need for maintenance can justify continuing beyond 8 weeks. In treated older adults with esophagitis, stopping effective acid suppression increases relapse. AGS (American Geriatrics Society) Beers 2023, Table 2. Hazzard 8e, p. 1320.",
     "page": 1320,
     "anchor": "hl-u171",
     "questionIds": [
@@ -1090,7 +1090,7 @@
     "readChapter": "85",
     "studyReference": {
       "anchor": "hl-u114",
-      "label": "Beers 2019, Table 2"
+      "label": "Beers 2023, Table 2"
     }
   },
   {
