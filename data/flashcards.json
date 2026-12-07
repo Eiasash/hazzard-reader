@@ -3872,7 +3872,7 @@
     "id": "ch17-service-use",
     "chapter": "17",
     "front": "איזה שירות קיבל ערך של כ־30% בפרסום ״בני 65+ בישראל 2018״?",
-    "back": "רישום במחלקות לשירותים חברתיים, 30.2%. זכאות לגמלת סיעוד הופיעה בשורה אחרת, 16.2% בקבוצת הגיל הזכאית. אלה נתונים היסטוריים. ברוקדייל, בני 65+ בישראל 2018, עמ׳ 13.",
+    "back": "רישום במחלקות לשירותים חברתיים, 30.2%. זכאות לגמלת סיעוד הופיעה בשורה אחרת, 16.2% בקבוצת הגיל הזכאית. אלה נתוני 2015, היסטוריים. ברוקדייל, בני 65+ בישראל 2018, עמ׳ 13.",
     "page": 13,
     "anchor": "ch17-il-community",
     "questionIds": [
@@ -4700,7 +4700,7 @@
     "id": "ch75-bleeding-and-stenosis",
     "chapter": "75",
     "front": "Severe aortic stenosis, epistaxis and recurrent intestinal bleeding occur together. What links these findings?",
-    "back": "High shear impairs von Willebrand factor–mediated platelet adhesion. Colonic angiodysplasia can then bleed (Heyde syndrome). Hazzard 8e, p. 1151.",
+    "back": "Severe stenosis is associated with impaired platelet function and decreased von Willebrand factor: shear stress across the valve unfolds the factor, which is cleaved, so its largest multimers are lost. Colonic angiodysplasia can then bleed (Heyde syndrome); the defect resolves after valve replacement. Hazzard 8e, p. 1151; Harrison 22e, p. 927.",
     "page": 1151,
     "anchor": "exam-p1151-mcq-3e9b544b729728bac5b28c1c",
     "questionIds": [
@@ -4802,7 +4802,7 @@
     "id": "ch75-mechanical-mitral",
     "chapter": "75",
     "front": "After mechanical mitral valve replacement, can aspirin or apixaban replace warfarin?",
-    "back": "Use lifelong warfarin with a usual INR target of 3.0 (range 2.5–3.5). Platelet inhibition alone is inadequate and direct anticoagulants are unsuitable for mechanical valves. Hazzard 8e, p. 1161.",
+    "back": "Use lifelong warfarin with a usual INR target of 3.0 (range 2.5–3.5). Platelet inhibition alone is inadequate and direct anticoagulants are unsuitable for mechanical valves. Hazzard 8e, p. 1161 (INR 2.5–3.5); target 3.0: ACC/AHA 2020; ESC/EACTS 2025, Table 10.",
     "page": 1161,
     "anchor": "exam-p1161-mcq-ca4ef9243406c07cf8276806",
     "questionIds": [
@@ -4825,7 +4825,7 @@
     "id": "ch75-dental-allergy",
     "chapter": "75",
     "front": "For indicated dental prophylaxis with penicillin allergy, how do Table 75-14 and current AHA advice differ?",
-    "back": "The historical table includes oral clindamycin 600 mg. The 2024 AHA card includes oral azithromycin 500 mg 30–60 minutes beforehand and removes clindamycin. Both drugs received credit in June 2025 Basic Q134. Hazzard 8e, p. 1161.",
+    "back": "The historical table includes oral clindamycin 600 mg. The AHA prevention card (2026 edition) includes oral azithromycin 500 mg 30–60 minutes beforehand and removes clindamycin. Both drugs received credit in June 2025 Basic Q134. Hazzard 8e, p. 1161; AHA prevention card, 2026.",
     "page": 1161,
     "anchor": "exam-p1161-mcq-de92a386e0ddf092e78f5d24",
     "questionIds": [
