@@ -2,6 +2,7 @@
 
 Each step is a real screenshot of this checkout at 360 px (light theme, an empty profile, so nothing
 personal is published), with the control it explains marked by an inline SVG laid over the image.
+The release number is kept out of every picture (NO_VERSION), so a release does not make them stale.
 Run after a release changes a screen the guide shows, then run tools/generate_asset_list.py:
 
     python tools/build_guide.py        (needs Playwright and Chrome, like tools/release_update.py)
@@ -49,9 +50,24 @@ def box(page, selector):
     return rect
 
 
+# The release number never shows in a guide picture, so a later release does not make the pictures stale:
+# the Settings header's version line is hidden, and the status line loses its leading "vNNN · " (also when the app rewrites it).
+NO_VERSION = """() => {
+    const style = document.createElement('style');
+    style.textContent = '#settingsVersion{display:none!important}';
+    document.head.append(style);
+    const line = document.getElementById('appearanceSummary');
+    if (!line) return;
+    const strip = () => { const text = line.textContent.replace(/^v\\d+ \\u00b7 /, ''); if (text !== line.textContent) line.textContent = text; };
+    strip();
+    new MutationObserver(strip).observe(line, {childList: true, characterData: true, subtree: true});
+}"""
+
+
 def steps(page, url):
     def go(route, ms=900):
         page.goto(url + route)
+        page.evaluate(NO_VERSION)
         settle(page, ms)
 
     go('?home=1')
