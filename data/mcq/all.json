@@ -296786,5 +296786,925 @@
       }
     ],
     "content_changed": true
+  },
+  {
+    "id": "mcq-a1b7a09188b7c6647dac7e23",
+    "sourceIndex": 5206,
+    "kind": "practice",
+    "q": "A 78-year-old woman has had evening fevers to 38.6°C, fatigue and weight loss for 5 weeks. She has no headache, jaw claudication, visual symptoms or shoulder pain, and her temporal arteries are normal to palpation. She takes no regular medications. Repeated history and examination and the full obligatory fever-of-unknown-origin panel, including blood cultures, chest radiography and abdominal ultrasonography, give no localizing clue; CRP is 64 mg/L and ESR 82 mm/h. She is clinically stable. An 18F-FDG-PET/CT is booked for next week, and a resident proposes starting prednisone today for presumed giant cell arteritis. What is the best course?",
+    "o": [
+      "Start prednisone now, since a rapid response would confirm giant cell arteritis",
+      "Withhold glucocorticoids until the PET/CT has been performed",
+      "Start empirical broad-spectrum antibiotics until the PET/CT is reported",
+      "Postpone the PET/CT until her CRP and ESR have returned to normal"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Fever of unknown origin (FUO) is now defined as fever of 38.3°C or higher on at least two occasions, illness lasting at least 3 weeks, no known immunocompromise, and no diagnosis after a thorough history, examination and a fixed panel of obligatory tests. In older adults giant cell arteritis is a leading cause, reported in up to 17% of elderly patients with FUO. When the obligatory and clue-directed tests fail, 18F-FDG-PET/CT is the next step, ideally while ESR or CRP is raised. **Glucocorticoids rapidly abolish pathologic FDG uptake in vasculitis and lymphoma, so they are stopped or postponed until after the PET/CT.**\nShe meets the FUO definition, has no localizing clue, is stable, and her CRP and ESR are high, which is the best moment to scan. Nothing here makes steroids urgent: they are reserved for when infection and lymphoma have been reasonably excluded and an inflammatory disease is probable and debilitating or threatening. Starting prednisone now would blunt the PET/CT and, after more than a few days, a temporal artery biopsy as well.\n\n**A. Prednisone now.** Giant cell arteritis does respond impressively to glucocorticoids, but an early empirical trial lowers the chance of reaching diagnoses such as lymphoma that need specific treatment, and it erases the FDG signal the scan relies on. Steroids would be right once infection and lymphoma are reasonably excluded and an inflammatory disease is probable and debilitating or threatening.\n**B. Steroids after the scan.** Holding glucocorticoids keeps the PET/CT sensitive for vasculitis and lymphoma, and preserves the yield of a temporal artery biopsy, which is still recommended for patients aged 55 or older.\n**C. Empirical antibiotics.** Empirical therapeutic trials are avoided in stable FUO, and antibiotics can irreversibly reduce the yield of later cultures. This would be right if she were hemodynamically unstable, neutropenic or rapidly deteriorating.\n**D. Scan after the markers normalize.** This reverses the timing rule: PET/CT is most informative during active inflammation, and with normal CRP and ESR it is likely to help only if she is febrile during the scan.\n\nTrap: a prompt response to prednisone does not prove giant cell arteritis; glucocorticoids also shrink enlarged lymph nodes whatever their cause, so an empirical trial can hide lymphoma.\n\nReference · Harrison 22e, ch. 22, pp. 149, 152–155; Hazzard 8e, pp. 1668, 1676.",
+    "ref": "Harrison 22e Ch 22 · pp. 149, 152–155",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch22",
+    "chapterTitle": "Harrison 22e ch. 22 – Fever of Unknown Origin",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 22 · pp. 149, 152–155",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 22, pp. 149, 152–155; Hazzard 8e pp. 1668, 1676",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Prednisone now.** Giant cell arteritis does respond impressively to glucocorticoids, but an early empirical trial lowers the chance of reaching diagnoses such as lymphoma that need specific treatment, and it erases the FDG signal the scan relies on. Steroids would be right once infection and lymphoma are reasonably excluded and an inflammatory disease is probable and debilitating or threatening."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Steroids after the scan.** Holding glucocorticoids keeps the PET/CT sensitive for vasculitis and lymphoma, and preserves the yield of a temporal artery biopsy, which is still recommended for patients aged 55 or older."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Empirical antibiotics.** Empirical therapeutic trials are avoided in stable FUO, and antibiotics can irreversibly reduce the yield of later cultures. This would be right if she were hemodynamically unstable, neutropenic or rapidly deteriorating."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Scan after the markers normalize.** This reverses the timing rule: PET/CT is most informative during active inflammation, and with normal CRP and ESR it is likely to help only if she is febrile during the scan."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Fever of unknown origin (FUO) is now defined as fever of 38.3°C or higher on at least two occasions, illness lasting at least 3 weeks, no known immunocompromise, and no diagnosis after a thorough history, examination and a fixed panel of obligatory tests. In older adults giant cell arteritis is a leading cause, reported in up to 17% of elderly patients with FUO. When the obligatory and clue-directed tests fail, 18F-FDG-PET/CT is the next step, ideally while ESR or CRP is raised. **Glucocorticoids rapidly abolish pathologic FDG uptake in vasculitis and lymphoma, so they are stopped or postponed until after the PET/CT.**\nShe meets the FUO definition, has no localizing clue, is stable, and her CRP and ESR are high, which is the best moment to scan. Nothing here makes steroids urgent: they are reserved for when infection and lymphoma have been reasonably excluded and an inflammatory disease is probable and debilitating or threatening. Starting prednisone now would blunt the PET/CT and, after more than a few days, a temporal artery biopsy as well.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: a prompt response to prednisone does not prove giant cell arteritis; glucocorticoids also shrink enlarged lymph nodes whatever their cause, so an empirical trial can hide lymphoma.\n\nReference · Harrison 22e, ch. 22, pp. 149, 152–155; Hazzard 8e, pp. 1668, 1676."
+      }
+    ]
+  },
+  {
+    "id": "mcq-39cc1296c8564155a855e822",
+    "sourceIndex": 5207,
+    "kind": "practice",
+    "q": "An 81-year-old woman is admitted with obstructive pyelonephritis, and her SOFA score has risen 4 points from baseline. Her blood pressure is 84/45 mmHg (mean arterial pressure [MAP] 58 mmHg) and stays low after 30 mL/kg of balanced crystalloid, so norepinephrine is started and keeps the MAP at 67 mmHg. Serum lactate is 1.6 mmol/L on arrival and 1.4 mmol/L after the fluids. How is her condition classified under the Sepsis-3 clinical criteria?",
+    "o": [
+      "Septic shock, because she needs a vasopressor to hold her MAP at 65 mmHg after fluids",
+      "Severe sepsis, because she has organ dysfunction without a raised lactate",
+      "Sepsis without septic shock, because her lactate does not exceed 2 mmol/L",
+      "Septic shock, because her systolic pressure stayed below 90 mmHg despite fluids"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Under Sepsis-3, sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection, identified by a rise of 2 or more points in the SOFA score in a patient with suspected or confirmed infection. Septic shock is the subset with profound circulatory, cellular and metabolic abnormalities that raise mortality beyond sepsis alone. **Septic shock requires both a vasopressor to keep the mean arterial pressure at 65 mmHg or more and a serum lactate above 2 mmol/L despite adequate fluid resuscitation.** Sepsis-3 abandoned the SIRS criteria and eliminated the term severe sepsis.\nA urinary source with a 4-point SOFA rise makes this sepsis. She needs norepinephrine after 30 mL/kg of crystalloid, but her lactate is 1.6 and then 1.4 mmol/L, so just one of the two septic-shock criteria is met: she has sepsis with cardiovascular dysfunction, not septic shock. Her treatment (source control, antibiotics, vasopressor) does not change with the label.\n\n**A. Vasopressor need alone.** Needing norepinephrine after fluids meets one of the two criteria; without a lactate above 2 mmol/L the septic-shock criteria are not met. This would be right if her lactate rose above 2 mmol/L while she still needed the vasopressor.\n**B. Severe sepsis.** Severe sepsis (sepsis with hypoperfusion or end-organ dysfunction) belonged to the 1992 and 2003 definitions; Sepsis-3 eliminated the term, so it is no longer a category to assign.\n**C. Sepsis, not septic shock.** Infection with a SOFA rise of 2 or more is sepsis, and a lactate that stays at or below 2 mmol/L keeps her out of the septic-shock subset even though she needs a vasopressor.\n**D. Systolic pressure below 90 mmHg.** Sepsis-induced hypotension with a systolic pressure below 90 mmHg (or a fall of 40 mmHg or more from baseline) despite fluids was the 1992 definition of septic shock; current criteria use vasopressor need plus lactate instead.\n\nTrap: fluid-refractory hypotension was the old shorthand for septic shock; under Sepsis-3 a vasopressor-dependent patient whose lactate is 2 mmol/L or less is classified as sepsis.\n\nReference · Harrison 22e, ch. 315, pp. 2316, 2320; ch. 314, p. 2311; Sepsis-3 consensus definitions (JAMA 2016).\n\nKey note: Harrison 22e p. 2320 words the pressure criterion as a MAP '>65 mmHg'; the Sepsis-3 consensus and the vasopressor target on p. 2323 use 65 mmHg or greater, which is taught here.",
+    "ref": "Harrison 22e Ch 315 · pp. 2316, 2320",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch315",
+    "chapterTitle": "Harrison 22e ch. 315 – Sepsis and Septic Shock",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 315 · pp. 2316, 2320",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 315, pp. 2316, 2320; Sepsis-3 (Singer, JAMA 2016)",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Vasopressor need alone.** Needing norepinephrine after fluids meets one of the two criteria; without a lactate above 2 mmol/L the septic-shock criteria are not met. This would be right if her lactate rose above 2 mmol/L while she still needed the vasopressor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Severe sepsis.** Severe sepsis (sepsis with hypoperfusion or end-organ dysfunction) belonged to the 1992 and 2003 definitions; Sepsis-3 eliminated the term, so it is no longer a category to assign."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sepsis, not septic shock.** Infection with a SOFA rise of 2 or more is sepsis, and a lactate that stays at or below 2 mmol/L keeps her out of the septic-shock subset even though she needs a vasopressor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Systolic pressure below 90 mmHg.** Sepsis-induced hypotension with a systolic pressure below 90 mmHg (or a fall of 40 mmHg or more from baseline) despite fluids was the 1992 definition of septic shock; current criteria use vasopressor need plus lactate instead."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Under Sepsis-3, sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection, identified by a rise of 2 or more points in the SOFA score in a patient with suspected or confirmed infection. Septic shock is the subset with profound circulatory, cellular and metabolic abnormalities that raise mortality beyond sepsis alone. **Septic shock requires both a vasopressor to keep the mean arterial pressure at 65 mmHg or more and a serum lactate above 2 mmol/L despite adequate fluid resuscitation.** Sepsis-3 abandoned the SIRS criteria and eliminated the term severe sepsis.\nA urinary source with a 4-point SOFA rise makes this sepsis. She needs norepinephrine after 30 mL/kg of crystalloid, but her lactate is 1.6 and then 1.4 mmol/L, so just one of the two septic-shock criteria is met: she has sepsis with cardiovascular dysfunction, not septic shock. Her treatment (source control, antibiotics, vasopressor) does not change with the label.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: fluid-refractory hypotension was the old shorthand for septic shock; under Sepsis-3 a vasopressor-dependent patient whose lactate is 2 mmol/L or less is classified as sepsis.\n\nReference · Harrison 22e, ch. 315, pp. 2316, 2320; ch. 314, p. 2311; Sepsis-3 consensus definitions (JAMA 2016).\n\nKey note: Harrison 22e p. 2320 words the pressure criterion as a MAP '>65 mmHg'; the Sepsis-3 consensus and the vasopressor target on p. 2323 use 65 mmHg or greater, which is taught here."
+      }
+    ]
+  },
+  {
+    "id": "mcq-55cef9db8ee6fcfe7cec4e9f",
+    "sourceIndex": 5208,
+    "kind": "practice",
+    "q": "An 83-year-old woman is in the intensive care unit on day 2 after surgical fixation of a hip fracture. She has become drowsy; her blood pressure is 84/58 mmHg and heart rate 96/min while she continues her usual bisoprolol, and her extremities are cool. Hemodynamic monitoring shows a low central venous pressure (CVP), low pulmonary capillary wedge pressure (PCWP), low cardiac output and high systemic vascular resistance (SVR). Which process best explains her shock?",
+    "o": [
+      "Massive pulmonary embolism obstructing right ventricular outflow",
+      "Perioperative myocardial infarction with left ventricular failure",
+      "Sepsis from a surgical-site or urinary tract infection",
+      "Occult hemorrhage into the thigh or the retroperitoneum"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Shock is organ dysfunction caused by an imbalance between cellular oxygen supply and demand, and its four physiologic types have distinct hemodynamic profiles. Distributive shock (sepsis, anaphylaxis, pancreatitis) begins with a fall in SVR, with low filling pressures and a compensatory rise in cardiac output. Cardiogenic shock lowers cardiac output with a compensatory rise in SVR and a raised PCWP (left ventricle) or CVP (right ventricle); obstructive shock (tamponade, tension pneumothorax, pulmonary embolism) lowers output with a high SVR, a high CVP and a variable PCWP. **Hypovolemic shock reduces preload, so CVP and PCWP are low, cardiac output falls, and SVR rises in compensation.**\nLow CVP and PCWP mean both ventricles are underfilled, and a low output with a high SVR shows compensatory vasoconstriction: the hypovolemic profile, with drowsiness as the organ dysfunction. Hypovolemic shock is most often due to hemorrhage, and after a long-bone fracture the bleeding can be hidden in the soft tissues or the retroperitoneum. A heart rate of 96/min is a modest response because nodal-blocking drugs such as bisoprolol blunt the tachycardic response.\n\n**A. Massive pulmonary embolism.** Obstruction of right ventricular outflow is obstructive shock: cardiac output falls and SVR rises, but the CVP is high, with distended neck veins. This would be right if the CVP were elevated rather than low.\n**B. Myocardial infarction with left ventricular failure.** Cardiogenic shock also lowers output and raises SVR, but left ventricular failure raises the PCWP, often with rales and an S3 gallop. This would be right if the PCWP were high.\n**C. Postoperative sepsis.** Septic shock is distributive: SVR falls and cardiac output rises, with warm extremities and a wide pulse pressure. This would be right if she had a low SVR with a high cardiac output.\n**D. Occult hemorrhage.** Blood loss lowers preload and produces exactly this low-filling, low-output, high-resistance pattern; the soft tissues around a long-bone fracture and the retroperitoneum are recognized sources of hidden bleeding.\n\nTrap: after surgery in an older adult, sepsis and pulmonary embolism come to mind first, but the hemodynamic profile separates them; a high SVR with a low output argues against pure distributive shock, and a low CVP argues against an obstructive cause.\n\nReference · Harrison 22e, ch. 314, pp. 2309–2315.",
+    "ref": "Harrison 22e Ch 314 · pp. 2309–2315",
+    "images": [],
+    "topic": 39,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch314",
+    "chapterTitle": "Harrison 22e ch. 314 – Approach to the Patient with Shock",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 314 · pp. 2309–2315",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 314, pp. 2309–2315; Table 314-2",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Massive pulmonary embolism.** Obstruction of right ventricular outflow is obstructive shock: cardiac output falls and SVR rises, but the CVP is high, with distended neck veins. This would be right if the CVP were elevated rather than low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Myocardial infarction with left ventricular failure.** Cardiogenic shock also lowers output and raises SVR, but left ventricular failure raises the PCWP, often with rales and an S3 gallop. This would be right if the PCWP were high."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Postoperative sepsis.** Septic shock is distributive: SVR falls and cardiac output rises, with warm extremities and a wide pulse pressure. This would be right if she had a low SVR with a high cardiac output."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Occult hemorrhage.** Blood loss lowers preload and produces exactly this low-filling, low-output, high-resistance pattern; the soft tissues around a long-bone fracture and the retroperitoneum are recognized sources of hidden bleeding."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Shock is organ dysfunction caused by an imbalance between cellular oxygen supply and demand, and its four physiologic types have distinct hemodynamic profiles. Distributive shock (sepsis, anaphylaxis, pancreatitis) begins with a fall in SVR, with low filling pressures and a compensatory rise in cardiac output. Cardiogenic shock lowers cardiac output with a compensatory rise in SVR and a raised PCWP (left ventricle) or CVP (right ventricle); obstructive shock (tamponade, tension pneumothorax, pulmonary embolism) lowers output with a high SVR, a high CVP and a variable PCWP. **Hypovolemic shock reduces preload, so CVP and PCWP are low, cardiac output falls, and SVR rises in compensation.**\nLow CVP and PCWP mean both ventricles are underfilled, and a low output with a high SVR shows compensatory vasoconstriction: the hypovolemic profile, with drowsiness as the organ dysfunction. Hypovolemic shock is most often due to hemorrhage, and after a long-bone fracture the bleeding can be hidden in the soft tissues or the retroperitoneum. A heart rate of 96/min is a modest response because nodal-blocking drugs such as bisoprolol blunt the tachycardic response.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: after surgery in an older adult, sepsis and pulmonary embolism come to mind first, but the hemodynamic profile separates them; a high SVR with a low output argues against pure distributive shock, and a low CVP argues against an obstructive cause.\n\nReference · Harrison 22e, ch. 314, pp. 2309–2315."
+      }
+    ]
+  },
+  {
+    "id": "mcq-41801a51f42bd3a029dbbe1f",
+    "sourceIndex": 5209,
+    "kind": "practice",
+    "q": "A 79-year-old man with type 2 diabetes is brought to the emergency department after 18 hours of fever, severe headache and vomiting. Temperature is 39.4°C, blood pressure 132/76 mmHg and heart rate 108/min. He has marked neck stiffness and is stuporous, opening his eyes only to pain (Glasgow Coma Scale score 9), but moves all four limbs symmetrically. Bacterial meningitis is suspected. What is the best initial sequence of management?",
+    "o": [
+      "Head CT, then lumbar puncture, then dexamethasone and antibiotics once CSF has been obtained",
+      "Immediate lumbar puncture, then dexamethasone and antibiotics, keeping CT for an unrevealing CSF",
+      "Blood cultures, then dexamethasone and empirical antibiotics, then head CT before lumbar puncture",
+      "Blood cultures and empirical antibiotics now, adding dexamethasone if CSF Gram stain shows pneumococci"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison 22e",
+    "explanation": "When bacterial meningitis is suspected, blood cultures are drawn at once and empirical antibiotics with adjunctive dexamethasone are started without delay, aiming for the first antibiotic dose within 60 minutes of arrival; dexamethasone is ideally given 20 minutes before, or at the latest together with, the first antibiotic dose. Lumbar puncture without prior imaging is considered safe in an immunocompetent patient with no recent head trauma, a normal level of consciousness and no papilledema or focal deficit. **If lumbar puncture must wait for neuroimaging, antibiotics and dexamethasone are given right after blood cultures, before the scan.** A few hours of antibiotics before the tap do not significantly change the CSF white cell count or glucose and are unlikely to prevent a positive Gram stain or PCR.\nHis Glasgow Coma Scale score of 9 is a depressed level of consciousness, so imaging must precede the tap, and holding treatment until the CT is done would delay therapy in a medical emergency. At 79 the empirical regimen includes ampicillin for Listeria together with a third- or fourth-generation cephalosporin and vancomycin.\n\n**A. CT and tap before treatment.** The order of scan and tap is right, but antibiotics wait for both; when the tap is delayed for imaging, antibiotics start right after blood cultures. Treating after CSF is obtained fits a patient who can have a prompt tap without imaging.\n**B. Immediate lumbar puncture.** Skipping imaging is considered safe with normal consciousness and no papilledema or focal deficit; with his depressed consciousness, a tap before imaging could precipitate herniation. This would be right in an alert immunocompetent patient with a nonfocal examination.\n**C. Cultures, treatment, then CT.** Blood cultures secure a microbiological diagnosis, dexamethasone goes in just before or with the first antibiotic dose, and the CT then decides whether lumbar puncture is safe.\n**D. Dexamethasone after the Gram stain.** Dexamethasone blocks TNF-α production by macrophages and microglia only if given before they are activated by endotoxin, so it is given 20 minutes before or with the first antibiotic dose; started more than 6 hours after antibiotics it is unlikely to help.\n\nTrap: fear of sterilizing the CSF is no reason to hold antibiotics; a few hours of pretreatment does not significantly alter the cell count or glucose, and blood cultures still give the diagnosis in many CSF-culture-negative cases.\n\nReference · Harrison 22e, ch. 143, pp. 1120–1123; ch. 127, pp. 989–991.",
+    "ref": "Harrison 22e Ch 143 · pp. 1120–1123",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch143",
+    "chapterTitle": "Harrison 22e ch. 143 – Acute Meningitis",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 143 · pp. 1120–1123",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 143, pp. 1120–1123; ch. 127, pp. 989–991",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". CT and tap before treatment.** The order of scan and tap is right, but antibiotics wait for both; when the tap is delayed for imaging, antibiotics start right after blood cultures. Treating after CSF is obtained fits a patient who can have a prompt tap without imaging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Immediate lumbar puncture.** Skipping imaging is considered safe with normal consciousness and no papilledema or focal deficit; with his depressed consciousness, a tap before imaging could precipitate herniation. This would be right in an alert immunocompetent patient with a nonfocal examination."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cultures, treatment, then CT.** Blood cultures secure a microbiological diagnosis, dexamethasone goes in just before or with the first antibiotic dose, and the CT then decides whether lumbar puncture is safe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dexamethasone after the Gram stain.** Dexamethasone blocks TNF-α production by macrophages and microglia only if given before they are activated by endotoxin, so it is given 20 minutes before or with the first antibiotic dose; started more than 6 hours after antibiotics it is unlikely to help."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "When bacterial meningitis is suspected, blood cultures are drawn at once and empirical antibiotics with adjunctive dexamethasone are started without delay, aiming for the first antibiotic dose within 60 minutes of arrival; dexamethasone is ideally given 20 minutes before, or at the latest together with, the first antibiotic dose. Lumbar puncture without prior imaging is considered safe in an immunocompetent patient with no recent head trauma, a normal level of consciousness and no papilledema or focal deficit. **If lumbar puncture must wait for neuroimaging, antibiotics and dexamethasone are given right after blood cultures, before the scan.** A few hours of antibiotics before the tap do not significantly change the CSF white cell count or glucose and are unlikely to prevent a positive Gram stain or PCR.\nHis Glasgow Coma Scale score of 9 is a depressed level of consciousness, so imaging must precede the tap, and holding treatment until the CT is done would delay therapy in a medical emergency. At 79 the empirical regimen includes ampicillin for Listeria together with a third- or fourth-generation cephalosporin and vancomycin.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: fear of sterilizing the CSF is no reason to hold antibiotics; a few hours of pretreatment does not significantly alter the cell count or glucose, and blood cultures still give the diagnosis in many CSF-culture-negative cases.\n\nReference · Harrison 22e, ch. 143, pp. 1120–1123; ch. 127, pp. 989–991."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0f58d7c1b64726e652d34e73",
+    "sourceIndex": 5210,
+    "kind": "practice",
+    "q": "A 76-year-old woman is brought in after 2 days of fever (38.7°C), confusion and word-finding difficulty. This morning she complained of a burning smell and then had a focal seizure. MRI shows asymmetric FLAIR hyperintensity in the left medial temporal lobe and insula. CSF contains 85 white cells/µL (90% lymphocytes), protein 72 mg/dL and glucose 64 mg/dL (serum glucose 118 mg/dL). A CSF herpes simplex virus PCR has been sent, with the result expected in 48 hours. Serum creatinine is 1.4 mg/dL. What is the best management now?",
+    "o": [
+      "Await the CSF HSV PCR result and give acyclovir if it turns out positive",
+      "Start intravenous acyclovir now, before the PCR result is available",
+      "Start oral valacyclovir now and switch to intravenous therapy if positive",
+      "Arrange a brain biopsy of the temporal lesion before starting antivirals"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Herpes simplex virus (HSV), mainly type 1, is the most common cause of sporadic encephalitis. Clues are focal features such as olfactory or gustatory hallucinations, personality change or memory disturbance (inferomedial frontotemporal involvement), dysphasia and focal seizures, asymmetric temporal-lobe signal on MRI in nearly 80%, and a lymphocytic CSF with normal glucose; CSF HSV PCR (sensitivity about 96%, specificity about 99%) confirms the diagnosis but can be negative in the first 72 hours. **Intravenous acyclovir is started as soon as HSV encephalitis is suspected, without waiting for the PCR, because its benefit is greatest when given early.** The adult dose is 10 mg/kg every 8 hours, each dose infused over 1 hour, for 14 to 21 days, with dose adjustment for impaired glomerular filtration.\nAn olfactory aura, word-finding difficulty, a focal seizure and left medial temporal and insular FLAIR signal with a lymphocytic, normal-glucose CSF make HSV encephalitis likely. Waiting 48 hours for the PCR spends the period in which acyclovir helps most. Her creatinine of 1.4 mg/dL calls for a renally adjusted dose and slow infusion, because acyclovir can crystallize in the renal parenchyma, not for delay; treatment is stopped if HSV encephalitis is later excluded.\n\n**A. Await the PCR.** Holding treatment for the result forfeits early therapy, and an early PCR may even be falsely negative. Stopping acyclovir is appropriate once HSV encephalitis has been excluded or another diagnosis made.\n**B. Intravenous acyclovir now.** Empirical acyclovir while awaiting viral studies is recommended in suspected viral encephalitis, especially with focal features, and is continued until HSV is confirmed or another diagnosis is made.\n**C. Oral valacyclovir first.** Oral acyclovir, famciclovir and valacyclovir have not been evaluated as primary therapy for encephalitis; intravenous acyclovir is the treatment for HSV encephalitis, while oral valacyclovir suits genital herpes and zoster.\n**D. Brain biopsy first.** Biopsy is reserved for patients whose CSF PCR studies fail to give a diagnosis, who have focal MRI lesions and no evidence of autoimmune disease, and who keep deteriorating despite acyclovir.\n\nTrap: a lymphocytic CSF with normal glucose can look like a benign viral meningitis, but focal clinical, MRI or EEG findings in an encephalitic patient should always raise HSV.\n\nReference · Harrison 22e, ch. 142, pp. 1112–1115; ch. 143, p. 1121; ch. 197, pp. 1499–1500, 1502.",
+    "ref": "Harrison 22e Ch 142 · pp. 1112–1115",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch142",
+    "chapterTitle": "Harrison 22e ch. 142 – Encephalitis",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 142 · pp. 1112–1115",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 142, pp. 1112–1115; ch. 197, pp. 1499–1502",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Await the PCR.** Holding treatment for the result forfeits early therapy, and an early PCR may even be falsely negative. Stopping acyclovir is appropriate once HSV encephalitis has been excluded or another diagnosis made."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous acyclovir now.** Empirical acyclovir while awaiting viral studies is recommended in suspected viral encephalitis, especially with focal features, and is continued until HSV is confirmed or another diagnosis is made."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral valacyclovir first.** Oral acyclovir, famciclovir and valacyclovir have not been evaluated as primary therapy for encephalitis; intravenous acyclovir is the treatment for HSV encephalitis, while oral valacyclovir suits genital herpes and zoster."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Brain biopsy first.** Biopsy is reserved for patients whose CSF PCR studies fail to give a diagnosis, who have focal MRI lesions and no evidence of autoimmune disease, and who keep deteriorating despite acyclovir."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Herpes simplex virus (HSV), mainly type 1, is the most common cause of sporadic encephalitis. Clues are focal features such as olfactory or gustatory hallucinations, personality change or memory disturbance (inferomedial frontotemporal involvement), dysphasia and focal seizures, asymmetric temporal-lobe signal on MRI in nearly 80%, and a lymphocytic CSF with normal glucose; CSF HSV PCR (sensitivity about 96%, specificity about 99%) confirms the diagnosis but can be negative in the first 72 hours. **Intravenous acyclovir is started as soon as HSV encephalitis is suspected, without waiting for the PCR, because its benefit is greatest when given early.** The adult dose is 10 mg/kg every 8 hours, each dose infused over 1 hour, for 14 to 21 days, with dose adjustment for impaired glomerular filtration.\nAn olfactory aura, word-finding difficulty, a focal seizure and left medial temporal and insular FLAIR signal with a lymphocytic, normal-glucose CSF make HSV encephalitis likely. Waiting 48 hours for the PCR spends the period in which acyclovir helps most. Her creatinine of 1.4 mg/dL calls for a renally adjusted dose and slow infusion, because acyclovir can crystallize in the renal parenchyma, not for delay; treatment is stopped if HSV encephalitis is later excluded.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: a lymphocytic CSF with normal glucose can look like a benign viral meningitis, but focal clinical, MRI or EEG findings in an encephalitic patient should always raise HSV.\n\nReference · Harrison 22e, ch. 142, pp. 1112–1115; ch. 143, p. 1121; ch. 197, pp. 1499–1500, 1502."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7cd9083b1a41a1ee7712ea06",
+    "sourceIndex": 5211,
+    "kind": "practice",
+    "q": "A 74-year-old man with long-standing type 2 diabetes and peripheral neuropathy is admitted with a deep ulcer under the first metatarsal head that has been present for 3 months. The ulcer has no purulence and no surrounding erythema, he is afebrile, and he has received no antibiotics in the past 3 months. A sterile blunt metal probe reaches hard, gritty bone at the ulcer base. ESR is 78 mm/h, and plain radiographs of the foot show no bone destruction. What is the most appropriate next step?",
+    "o": [
+      "Obtain MRI of the foot to establish whether osteomyelitis is present",
+      "Culture a swab from the ulcer base and treat according to the result",
+      "Start empirical antibiotics and reserve bone sampling for treatment failure",
+      "Obtain bone for culture, percutaneously or at surgery, to guide treatment"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Diabetic foot osteomyelitis is a complication of deep ulcers. The probe-to-bone test (a sterile blunt metal probe that reaches hard, gritty bone) has a positive predictive value of about 90% when pretest probability is high, as in a hospitalized patient with a chronic deep ulcer; MRI (sensitivity 80–100%, specificity 80–90%) is used when the pretest probability is lower or the diagnosis remains in doubt, and plain radiographs are insensitive early. **Once osteomyelitis is suspected, bone is sampled for culture, because cultures of swabs and even deep soft tissue agree poorly with the bone pathogens.**\nA 3-month deep forefoot ulcer in a hospitalized patient with diabetes and neuropathy, a positive probe-to-bone test and an ESR of 78 mm/h make osteomyelitis highly probable despite normal radiographs. The ulcer shows no soft-tissue infection and he has had no recent antibiotics, so there is time to obtain an aseptic bone specimen, through intact skin or at surgery, before therapy; prior antibiotics make bone cultures more likely to be falsely negative.\n\n**A. MRI first.** MRI is the imaging test of choice when pretest probability is lower or the diagnosis is still in doubt after examination, radiographs and inflammatory markers; here a positive probe test in a high-risk patient already makes osteomyelitis highly probable, and MRI does not identify the organism.\n**B. Ulcer swab.** Cultures of wound swabs correlate poorly with bone cultures (in one series even needle and bone biopsy cultures agreed in only 24%), so swab-guided therapy risks treating colonizers and missing the pathogen.\n**C. Empirical antibiotics first.** Treatment of foot osteomyelitis should rest on bone culture, and antibiotics given before sampling make a later bone culture more likely to be falsely negative. Prompt empirical therapy would be right if the ulcer itself were clinically infected, with cellulitis or purulence.\n**D. Bone culture.** Bone obtained percutaneously or at surgery identifies the true pathogens and their susceptibilities, which is the basis for antibiotic choice in foot osteomyelitis.\n\nTrap: normal plain radiographs do not exclude osteomyelitis, because they are insensitive to early bone infection.\n\nReference · Harrison 22e, ch. 136, pp. 1068–1069; IWGDF/IDSA 2023 guideline on diabetes-related foot infections, recommendations 7, 8 and 10.",
+    "ref": "Harrison 22e Ch 136 · pp. 1068–1069",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 136 · pp. 1068–1069",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 136, pp. 1068–1069; IWGDF/IDSA 2023, recommendations 7, 8 and 10",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". MRI first.** MRI is the imaging test of choice when pretest probability is lower or the diagnosis is still in doubt after examination, radiographs and inflammatory markers; here a positive probe test in a high-risk patient already makes osteomyelitis highly probable, and MRI does not identify the organism."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ulcer swab.** Cultures of wound swabs correlate poorly with bone cultures (in one series even needle and bone biopsy cultures agreed in only 24%), so swab-guided therapy risks treating colonizers and missing the pathogen."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Empirical antibiotics first.** Treatment of foot osteomyelitis should rest on bone culture, and antibiotics given before sampling make a later bone culture more likely to be falsely negative. Prompt empirical therapy would be right if the ulcer itself were clinically infected, with cellulitis or purulence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bone culture.** Bone obtained percutaneously or at surgery identifies the true pathogens and their susceptibilities, which is the basis for antibiotic choice in foot osteomyelitis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Diabetic foot osteomyelitis is a complication of deep ulcers. The probe-to-bone test (a sterile blunt metal probe that reaches hard, gritty bone) has a positive predictive value of about 90% when pretest probability is high, as in a hospitalized patient with a chronic deep ulcer; MRI (sensitivity 80–100%, specificity 80–90%) is used when the pretest probability is lower or the diagnosis remains in doubt, and plain radiographs are insensitive early. **Once osteomyelitis is suspected, bone is sampled for culture, because cultures of swabs and even deep soft tissue agree poorly with the bone pathogens.**\nA 3-month deep forefoot ulcer in a hospitalized patient with diabetes and neuropathy, a positive probe-to-bone test and an ESR of 78 mm/h make osteomyelitis highly probable despite normal radiographs. The ulcer shows no soft-tissue infection and he has had no recent antibiotics, so there is time to obtain an aseptic bone specimen, through intact skin or at surgery, before therapy; prior antibiotics make bone cultures more likely to be falsely negative.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: normal plain radiographs do not exclude osteomyelitis, because they are insensitive to early bone infection.\n\nReference · Harrison 22e, ch. 136, pp. 1068–1069; IWGDF/IDSA 2023 guideline on diabetes-related foot infections, recommendations 7, 8 and 10."
+      }
+    ]
+  },
+  {
+    "id": "mcq-23a0dc71041dec776c3c9072",
+    "sourceIndex": 5212,
+    "kind": "practice",
+    "q": "An 86-year-old nursing-home resident was hospitalized with a first episode of Clostridioides difficile infection and treated with oral fidaxomicin 200 mg twice daily for 10 days. Her diarrhea stopped on day 4, and she now passes one formed stool a day. Before taking her back, the nursing home asks for a negative stool C. difficile test. What is the most appropriate response?",
+    "o": [
+      "Explain that a test of cure is not indicated and arrange her return now",
+      "Send stool for C. difficile PCR and return her once the result is negative",
+      "Send a stool toxin immunoassay and continue fidaxomicin until it is negative",
+      "Give a tapering and pulsed vancomycin course to clear carriage before return"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Clostridioides difficile infection (CDI) is diagnosed in a patient with diarrhea (3 or more unformed stools in 24 hours for 2 days or more, with no other cause) plus a positive stool toxin test, toxigenic C. difficile by nucleic acid amplification (PCR) or culture, or pseudomembranes at endoscopy. Testing asymptomatic patients is not recommended, and laboratories can reject specimens by stool form. **A test of cure after treatment is not recommended: more than half of patients still carry the organism and its toxin after the diarrhea stops, and the result does not predict recurrence.** Such results should not be used to restrict placement in long-term care or nursing homes.\nShe completed a standard 10-day course and now passes one formed stool a day, so she is clinically cured. Carriage is common after CDI, and 20% to 50% of people in hospital or long-term care carry C. difficile, so a positive PCR or toxin test now would most likely reflect colonization rather than active infection. She should go back without testing; stool testing is kept for diarrhea that persists and worsens.\n\n**A. No test of cure.** Clinical resolution defines cure, and her placement in the nursing home should neither wait for nor depend on a stool test.\n**B. PCR before return.** PCR is highly sensitive and also detects toxigenic C. difficile in carriers, so it can stay positive after cure; making her return depend on it is the misuse the recommendations warn against.\n**C. Toxin assay and longer therapy.** Toxin persists after the diarrhea ceases in more than half of patients, so a positive result would drive needless treatment beyond a completed 10-day course that has already cured her.\n**D. Vancomycin taper and pulse.** A tapering and pulsed vancomycin regimen is an option for recurrences, especially multiple recurrences, not a way to clear carriage after a cured first episode.\n\nTrap: a request for a negative test before transfer sounds like infection control, but testing a patient without diarrhea finds carriers, drives antibiotic overuse and delays placement.\n\nReference · Harrison 22e, ch. 139, pp. 1084–1085; ch. 147, p. 1152; AGA Clinical Practice Update on C. difficile infection in adults (2026), best practice advice 6.",
+    "ref": "Harrison 22e Ch 139 · pp. 1084–1085",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch139",
+    "chapterTitle": "Harrison 22e ch. 139 – Clostridioides difficile Infection, Including Pseudomembranous Colitis",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 139 · pp. 1084–1085",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 139, pp. 1084–1085; ch. 147, p. 1152; AGA CPU 2026, BPA 6",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". No test of cure.** Clinical resolution defines cure, and her placement in the nursing home should neither wait for nor depend on a stool test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". PCR before return.** PCR is highly sensitive and also detects toxigenic C. difficile in carriers, so it can stay positive after cure; making her return depend on it is the misuse the recommendations warn against."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Toxin assay and longer therapy.** Toxin persists after the diarrhea ceases in more than half of patients, so a positive result would drive needless treatment beyond a completed 10-day course that has already cured her."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vancomycin taper and pulse.** A tapering and pulsed vancomycin regimen is an option for recurrences, especially multiple recurrences, not a way to clear carriage after a cured first episode."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Clostridioides difficile infection (CDI) is diagnosed in a patient with diarrhea (3 or more unformed stools in 24 hours for 2 days or more, with no other cause) plus a positive stool toxin test, toxigenic C. difficile by nucleic acid amplification (PCR) or culture, or pseudomembranes at endoscopy. Testing asymptomatic patients is not recommended, and laboratories can reject specimens by stool form. **A test of cure after treatment is not recommended: more than half of patients still carry the organism and its toxin after the diarrhea stops, and the result does not predict recurrence.** Such results should not be used to restrict placement in long-term care or nursing homes.\nShe completed a standard 10-day course and now passes one formed stool a day, so she is clinically cured. Carriage is common after CDI, and 20% to 50% of people in hospital or long-term care carry C. difficile, so a positive PCR or toxin test now would most likely reflect colonization rather than active infection. She should go back without testing; stool testing is kept for diarrhea that persists and worsens.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: a request for a negative test before transfer sounds like infection control, but testing a patient without diarrhea finds carriers, drives antibiotic overuse and delays placement.\n\nReference · Harrison 22e, ch. 139, pp. 1084–1085; ch. 147, p. 1152; AGA Clinical Practice Update on C. difficile infection in adults (2026), best practice advice 6."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ed4d4d852ff7e9ad76b212f7",
+    "sourceIndex": 5213,
+    "kind": "practice",
+    "q": "A 77-year-old man with advanced gastric cancer, fully active and without heart, lung, kidney or liver disease, develops a temperature of 38.6°C 10 days after his fourth cycle of chemotherapy; his absolute neutrophil count is 300/µL, and the neutropenia is expected to last no more than 7 days. He is admitted, blood cultures are drawn, and intravenous cefepime is started within an hour. After 72 hours he still has fevers up to 38.4°C, but he is alert and hemodynamically stable, with no new symptoms, no mucositis, a clean port site and a normal chest examination; blood cultures show no growth. What is the most appropriate antimicrobial plan?",
+    "o": [
+      "Continue cefepime unchanged and keep reassessing him",
+      "Add intravenous vancomycin for resistant gram-positive cover",
+      "Replace cefepime with meropenem because the fever persists",
+      "Add an empirical echinocandin for possible fungal infection"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Neutropenic fever is a single oral temperature of 38.3°C or higher, or 38.0°C or higher sustained over 1 hour, with an absolute neutrophil count below 500/µL or expected to fall below 500/µL within 48 hours. After blood cultures, one broad-spectrum antipseudomonal agent (ceftazidime, cefepime, imipenem, meropenem or piperacillin-tazobactam) is given, ideally within 1 hour, and fever usually resolves within 24–72 hours. **Persistent fever in a stable patient is not a reason to add or change antibiotics; the regimen is modified for new clinical features, such as hypotension, or new microbiological data, such as a positive culture.**\nAt 72 hours on cefepime he is still within the usual time to defervescence, remains stable, and has no new focus, mucositis, catheter-site change or positive culture. His neutropenia is expected to last 7 days or less, which places him at standard risk. Continuing the same agent while reassessing him is the evidence-based course.\n\n**A. Continue cefepime.** Continuing the initial antibiotic without addition or modification is recommended while the patient is stable and no new clinical or microbiological data appear.\n**B. Add vancomycin.** A glycopeptide is added for sepsis, soft-tissue or catheter exit-site infection, pneumonia, severe mucositis on ceftazidime, or known MRSA or penicillin-resistant pneumococcal carriage; routine use adds nephrotoxicity without better outcomes, and adding it for persistent fever did not beat placebo.\n**C. Switch to meropenem.** Escalating because the fever persists is common in practice but not supported; a change would be right if he became hypotensive or a resistant organism grew.\n**D. Empirical echinocandin.** Invasive fungal disease becomes more likely the longer fever lasts, but empirical antifungal therapy is reserved for persistent fever in higher-risk patients, classically after about 5 days, and is not recommended in standard-risk patients such as him.\n\nTrap: day 3 of persistent but stable fever is the classic moment for unnecessary escalation, yet the median time to defervescence on adequate therapy is 3–5 days.\n\nReference · Harrison 22e, ch. 79, pp. 579–580; AGIHO 2024 guideline on fever of unknown origin in adult neutropenic patients (Lancet Reg Health Eur 2025).",
+    "ref": "Harrison 22e Ch 79 · pp. 579–580",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch79",
+    "chapterTitle": "Harrison 22e ch. 79 – Infections in Patients with Cancer",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 79 · pp. 579–580",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 79, pp. 579–580; AGIHO 2024 guideline (Lancet Reg Health Eur 2025)",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue cefepime.** Continuing the initial antibiotic without addition or modification is recommended while the patient is stable and no new clinical or microbiological data appear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add vancomycin.** A glycopeptide is added for sepsis, soft-tissue or catheter exit-site infection, pneumonia, severe mucositis on ceftazidime, or known MRSA or penicillin-resistant pneumococcal carriage; routine use adds nephrotoxicity without better outcomes, and adding it for persistent fever did not beat placebo."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Switch to meropenem.** Escalating because the fever persists is common in practice but not supported; a change would be right if he became hypotensive or a resistant organism grew."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Empirical echinocandin.** Invasive fungal disease becomes more likely the longer fever lasts, but empirical antifungal therapy is reserved for persistent fever in higher-risk patients, classically after about 5 days, and is not recommended in standard-risk patients such as him."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Neutropenic fever is a single oral temperature of 38.3°C or higher, or 38.0°C or higher sustained over 1 hour, with an absolute neutrophil count below 500/µL or expected to fall below 500/µL within 48 hours. After blood cultures, one broad-spectrum antipseudomonal agent (ceftazidime, cefepime, imipenem, meropenem or piperacillin-tazobactam) is given, ideally within 1 hour, and fever usually resolves within 24–72 hours. **Persistent fever in a stable patient is not a reason to add or change antibiotics; the regimen is modified for new clinical features, such as hypotension, or new microbiological data, such as a positive culture.**\nAt 72 hours on cefepime he is still within the usual time to defervescence, remains stable, and has no new focus, mucositis, catheter-site change or positive culture. His neutropenia is expected to last 7 days or less, which places him at standard risk. Continuing the same agent while reassessing him is the evidence-based course.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: day 3 of persistent but stable fever is the classic moment for unnecessary escalation, yet the median time to defervescence on adequate therapy is 3–5 days.\n\nReference · Harrison 22e, ch. 79, pp. 579–580; AGIHO 2024 guideline on fever of unknown origin in adult neutropenic patients (Lancet Reg Health Eur 2025)."
+      }
+    ]
+  },
+  {
+    "id": "mcq-52be5aa97fabf8bb959329d1",
+    "sourceIndex": 5214,
+    "kind": "practice",
+    "q": "A 67-year-old woman is brought in with 2 days of confusion and one episode of transient word-finding difficulty. She takes no regular medications and has had no diarrhea. Temperature is 37.9°C. Hemoglobin is 8.1 g/dL, platelet count 12,000/μL, lactate dehydrogenase 1,380 U/L, indirect bilirubin 2.6 mg/dL and haptoglobin undetectable; the smear shows many fragmented red cells, and the direct antiglobulin test is negative. PT, aPTT and fibrinogen are normal, and creatinine is 1.3 mg/dL. Blood has been sent for ADAMTS13 activity, with the result expected in 3 days. Which is the most appropriate treatment now?",
+    "o": [
+      "Intravenous immunoglobulin with high-dose dexamethasone",
+      "Daily therapeutic plasma exchange with glucocorticoids",
+      "Eculizumab, a monoclonal complement C5 inhibitor",
+      "Fresh-frozen plasma infusion without plasma exchange"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Thrombotic microangiopathy shows as microangiopathic hemolytic anemia: thrombocytopenia with fragmented red cells (schistocytes) and laboratory hemolysis (high lactate dehydrogenase and unconjugated bilirubin, low haptoglobin). In thrombotic thrombocytopenic purpura (TTP) the von Willebrand factor–cleaving protease ADAMTS13 is deficient or blocked by an autoantibody; activity below 10% is diagnostic, and the PT and aPTT stay normal, unlike in disseminated intravascular coagulation (DIC). **Suspected TTP is treated at once with therapeutic plasma exchange plus glucocorticoids, after blood is drawn for ADAMTS13 but without waiting for the result.** Plasma exchange cut mortality from 85–100% to 10–30%.\nThrombocytopenia, schistocytes, Coombs-negative hemolysis, neurologic symptoms and fever with normal PT, aPTT and fibrinogen make TTP the working diagnosis, and a 3-day wait is unsafe. Fewer than 5% of patients with immune TTP show the full classic pentad, so her near-normal creatinine does not argue against it.\n\n**A. IVIG with dexamethasone.** Intravenous immunoglobulin with high-dose glucocorticoids is the combined treatment for severe or bleeding immune thrombocytopenia (ITP), in which the smear is normal apart from few, sometimes large, platelets. Schistocytes and hemolysis place her among the microangiopathies instead. This would be right for severe ITP with an otherwise normal smear.\n**B. Plasma exchange with glucocorticoids.** Plasma exchange is the mainstay of TTP treatment and, given daily, can be lifesaving: it removes the autoantibody and replaces ADAMTS13 with the fresh-frozen plasma. Glucocorticoids are added only as an adjunct to the exchange, not in place of it.\n**C. Eculizumab.** Anti-C5 antibodies treat atypical (complement-mediated) hemolytic-uremic syndrome, a microangiopathy with acute renal failure in which ADAMTS13 levels are generally normal. Because atypical HUS is a diagnosis of exclusion, even a suspected case receives plasma exchange until the ADAMTS13 result returns. This would be right if ADAMTS13 activity came back normal in a patient with microangiopathy and renal failure.\n**D. Plasma infusion alone.** Infused plasma supplies ADAMTS13 but does not remove the inhibiting autoantibody of acquired (immune) TTP, which accounts for more than 95% of cases. This would be right for congenital TTP (Upshaw-Schulman syndrome), where there is no antibody and plasma infusion is usually sufficient to replace the enzyme.\n\nTrap: a platelet count of 12,000/μL tempts a prophylactic platelet transfusion, but in TTP without bleeding, platelet transfusions are usually avoided and considered unnecessary.\n\nReference · Harrison 22e, ch. 120, pp. 924–925; ch. 329, p. 2445; ISTH TTP guidelines and good practice statements, 2020.",
+    "ref": "Harrison 22e Ch 120 · pp. 924–925",
+    "images": [],
+    "topic": 25,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch120",
+    "chapterTitle": "Harrison 22e ch. 120 – Disorders of Platelets and Vessel Wall",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 120 · pp. 924–925",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 120, pp. 924–925; ch. 329, p. 2445; ISTH TTP diagnosis guideline 2020",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". IVIG with dexamethasone.** Intravenous immunoglobulin with high-dose glucocorticoids is the combined treatment for severe or bleeding immune thrombocytopenia (ITP), in which the smear is normal apart from few, sometimes large, platelets. Schistocytes and hemolysis place her among the microangiopathies instead. This would be right for severe ITP with an otherwise normal smear."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Plasma exchange with glucocorticoids.** Plasma exchange is the mainstay of TTP treatment and, given daily, can be lifesaving: it removes the autoantibody and replaces ADAMTS13 with the fresh-frozen plasma. Glucocorticoids are added only as an adjunct to the exchange, not in place of it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Eculizumab.** Anti-C5 antibodies treat atypical (complement-mediated) hemolytic-uremic syndrome, a microangiopathy with acute renal failure in which ADAMTS13 levels are generally normal. Because atypical HUS is a diagnosis of exclusion, even a suspected case receives plasma exchange until the ADAMTS13 result returns. This would be right if ADAMTS13 activity came back normal in a patient with microangiopathy and renal failure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Plasma infusion alone.** Infused plasma supplies ADAMTS13 but does not remove the inhibiting autoantibody of acquired (immune) TTP, which accounts for more than 95% of cases. This would be right for congenital TTP (Upshaw-Schulman syndrome), where there is no antibody and plasma infusion is usually sufficient to replace the enzyme."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Thrombotic microangiopathy shows as microangiopathic hemolytic anemia: thrombocytopenia with fragmented red cells (schistocytes) and laboratory hemolysis (high lactate dehydrogenase and unconjugated bilirubin, low haptoglobin). In thrombotic thrombocytopenic purpura (TTP) the von Willebrand factor–cleaving protease ADAMTS13 is deficient or blocked by an autoantibody; activity below 10% is diagnostic, and the PT and aPTT stay normal, unlike in disseminated intravascular coagulation (DIC). **Suspected TTP is treated at once with therapeutic plasma exchange plus glucocorticoids, after blood is drawn for ADAMTS13 but without waiting for the result.** Plasma exchange cut mortality from 85–100% to 10–30%.\nThrombocytopenia, schistocytes, Coombs-negative hemolysis, neurologic symptoms and fever with normal PT, aPTT and fibrinogen make TTP the working diagnosis, and a 3-day wait is unsafe. Fewer than 5% of patients with immune TTP show the full classic pentad, so her near-normal creatinine does not argue against it.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: a platelet count of 12,000/μL tempts a prophylactic platelet transfusion, but in TTP without bleeding, platelet transfusions are usually avoided and considered unnecessary.\n\nReference · Harrison 22e, ch. 120, pp. 924–925; ch. 329, p. 2445; ISTH TTP guidelines and good practice statements, 2020."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7aec9718360e589f97e6c458",
+    "sourceIndex": 5215,
+    "kind": "practice",
+    "q": "A 78-year-old man is on day 8 after surgical fixation of a hip fracture and has received prophylactic enoxaparin since admission; he had no heparin exposure before this admission. His platelet count has fallen from 260,000/μL on day 2 to 95,000/μL, and his left calf has become swollen; duplex ultrasound shows a femoral-popliteal deep vein thrombosis. He is not bleeding, has no infection and has started no other new drug. A heparin–platelet factor 4 antibody immunoassay has been sent, and enoxaparin has been stopped. Which is the most appropriate next step?",
+    "o": [
+      "Start an intravenous unfractionated heparin infusion",
+      "Start an intravenous argatroban infusion",
+      "Start oral warfarin with no parenteral anticoagulant",
+      "Transfuse platelets and hold anticoagulation for now"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison 22e",
+    "explanation": "Heparin-induced thrombocytopenia (HIT) is caused by antibodies against complexes of platelet factor 4 (PF4) and heparin that activate platelets; it is not associated with bleeding, nadirs are rarely below 20,000/μL, and up to 50% of patients with HIT develop thrombosis. It usually begins 5–14 days after starting unfractionated or low-molecular-weight heparin (sooner after exposure in the previous ~100 days), with a platelet fall of 50% or more, and the 4Ts (thrombocytopenia, timing, thrombosis, other causes) estimate its probability. **When HIT is likely, all heparin is stopped and a nonheparin anticoagulant is started at once, an intravenous direct thrombin inhibitor such as argatroban in an acutely ill patient.** With thrombosis, anticoagulation continues for 3–6 months.\nA fall from 260,000 to 95,000/μL (more than half) on day 8 of enoxaparin, a new deep vein thrombosis and no other cause put all four elements of the 4Ts on the side of HIT, so treatment does not wait for the antibody result. Stopping enoxaparin is not enough: thrombosis is common in HIT even after heparin is stopped, and he already has one.\n\n**A. Unfractionated heparin.** HIT follows low-molecular-weight and unfractionated heparin alike and is more common with unfractionated heparin, so changing one heparin for the other keeps the trigger. All heparins are stopped when HIT is suspected.\n**B. Argatroban.** The direct thrombin inhibitor argatroban is effective in HIT with thrombosis and is the intravenous choice for an acutely ill patient; once he is stable, treatment can move to fondaparinux or a direct oral anticoagulant, most experience being with rivaroxaban.\n**C. Warfarin alone.** Warfarin started alone in acute HIT can precipitate thrombosis, particularly venous gangrene, because protein C and S levels fall while clotting is activated. It is started after the platelet count recovers, overlapped with a nonheparin anticoagulant, and if it was already given, vitamin K restores the INR.\n**D. Platelet transfusion.** HIT seldom causes bleeding, routine platelet transfusion is avoided, and holding anticoagulation would leave an active thrombosis untreated in a prothrombotic state. Platelet transfusion may be considered for active bleeding or a high bleeding risk.\n\nTrap: the heparin–PF4 immunoassay is sensitive but not specific, because many heparin-exposed patients make antibodies without HIT; a positive result in a low-probability patient does not establish HIT, and a pending result does not delay treatment in a high-probability one.\n\nReference · Harrison 22e, ch. 120, pp. 923–924; ch. 123, p. 948; ASH HIT guideline, 2018.\n\nKey note: Harrison’s HIT management table (Table 123-4) says flatly not to give platelet transfusions; ASH 2018 suggests against routine platelet transfusion at average bleeding risk and allows it for active or high-risk bleeding.",
+    "ref": "Harrison 22e Ch 120 · pp. 923–924",
+    "images": [],
+    "topic": 25,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch120",
+    "chapterTitle": "Harrison 22e ch. 120 – Disorders of Platelets and Vessel Wall",
+    "sourceType": "Hazzard practice",
+    "label": "Source: Harrison 22e · ch. 120 · pp. 923–924",
+    "sourceChecked": {
+      "release": "v508",
+      "route": "harrison-new",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "ch. 120, pp. 923–924; ch. 123, p. 948 (Table 123-4); ASH 2018 HIT guideline, recs 2.6, 3.1, 3.5, 3.6",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-07T23:00:00+02:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Unfractionated heparin.** HIT follows low-molecular-weight and unfractionated heparin alike and is more common with unfractionated heparin, so changing one heparin for the other keeps the trigger. All heparins are stopped when HIT is suspected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Argatroban.** The direct thrombin inhibitor argatroban is effective in HIT with thrombosis and is the intravenous choice for an acutely ill patient; once he is stable, treatment can move to fondaparinux or a direct oral anticoagulant, most experience being with rivaroxaban."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Warfarin alone.** Warfarin started alone in acute HIT can precipitate thrombosis, particularly venous gangrene, because protein C and S levels fall while clotting is activated. It is started after the platelet count recovers, overlapped with a nonheparin anticoagulant, and if it was already given, vitamin K restores the INR."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Platelet transfusion.** HIT seldom causes bleeding, routine platelet transfusion is avoided, and holding anticoagulation would leave an active thrombosis untreated in a prothrombotic state. Platelet transfusion may be considered for active bleeding or a high bleeding risk."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "Heparin-induced thrombocytopenia (HIT) is caused by antibodies against complexes of platelet factor 4 (PF4) and heparin that activate platelets; it is not associated with bleeding, nadirs are rarely below 20,000/μL, and up to 50% of patients with HIT develop thrombosis. It usually begins 5–14 days after starting unfractionated or low-molecular-weight heparin (sooner after exposure in the previous ~100 days), with a platelet fall of 50% or more, and the 4Ts (thrombocytopenia, timing, thrombosis, other causes) estimate its probability. **When HIT is likely, all heparin is stopped and a nonheparin anticoagulant is started at once, an intravenous direct thrombin inhibitor such as argatroban in an acutely ill patient.** With thrombosis, anticoagulation continues for 3–6 months.\nA fall from 260,000 to 95,000/μL (more than half) on day 8 of enoxaparin, a new deep vein thrombosis and no other cause put all four elements of the 4Ts on the side of HIT, so treatment does not wait for the antibody result. Stopping enoxaparin is not enough: thrombosis is common in HIT even after heparin is stopped, and he already has one.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: the heparin–PF4 immunoassay is sensitive but not specific, because many heparin-exposed patients make antibodies without HIT; a positive result in a low-probability patient does not establish HIT, and a pending result does not delay treatment in a high-probability one.\n\nReference · Harrison 22e, ch. 120, pp. 923–924; ch. 123, p. 948; ASH HIT guideline, 2018.\n\nKey note: Harrison’s HIT management table (Table 123-4) says flatly not to give platelet transfusions; ASH 2018 suggests against routine platelet transfusion at average bleeding risk and allows it for active or high-risk bleeding."
+      }
+    ]
   }
 ]
