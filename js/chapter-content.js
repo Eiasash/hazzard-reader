@@ -357,9 +357,16 @@ function foldFrontPracticeNotes(copy,chapter){
     note.before(details);details.append(summary,note);
   }
 }
-function presentChapter(copy,chapter,title){
+function presentChapter(copy,chapter,title,options={}){
   if(copy.dataset.chapterPresentation||!title)return;
   const h1=copy.querySelector('h1');if(!h1)return;
+  // Book text: one link from the chapter head to the Ham's 8e notes at the end of the Study page (metadata, no highlight unit).
+  if(options.hamsNotes&&/^\d+$/.test(chapter)){
+    const line=document.createElement('div'),link=document.createElement('a');
+    line.className='hams-notes-link';line.dataset.readerMetadata='hams-link';
+    link.href='?chapter='+chapter+'s#hams-8e';link.textContent='Ham’s 8e notes';
+    line.append(link);h1.after(line);
+  }
   copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;presentHeadingCase(copy,chapter);
   const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,nativeLaw=base==='law'||base==='articles';
   const original=h1.textContent.trim(),prefix=original.match(/^.*?\bChapter\s+\d+(?:\s+Study)?\s*[:–—-]\s*/i)?.[0]||'';

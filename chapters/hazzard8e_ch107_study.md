@@ -215,3 +215,33 @@ Book images cited by past exams. Tap an image to zoom.
 **15. What should patients expect after recombinant vaccination?**
 
 <details><summary>Answer</summary>Local pain and systemic symptoms may occur. Serious adverse events were similar between vaccine and placebo groups in clinical trials. (p1728–1729)</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch46">Ham's chapter 46: Geriatric Dermatology</h3>
+<p><strong>Definitions and infection control</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1725: Ham's defines postherpetic neuralgia as pain persisting at least <strong>3 months after the rash resolves</strong>; Hazzard defines it as pain <strong>90 or more days after rash onset</strong>. <span class="hams-cite">(Ham's p. 504)</span></li>
+<li><strong>Disseminated zoster</strong>: more than <strong>20</strong> lesions outside the primary dermatome and its adjacent dermatomes (the ones above and below on the same side and the same level on the other side). <span class="hams-cite">(Ham's p. 503)</span></li>
+<li>Infection control (CDC): localized zoster needs standard precautions with lesions fully covered; <strong>disseminated</strong> zoster needs <strong>airborne and contact</strong> precautions until all lesions are crusted; in immunocompromised patients use airborne and contact precautions until dissemination is ruled out. <span class="hams-cite">(Ham's p. 504)</span></li>
+</ul>
+<p><strong>Acute treatment and complications</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1728: Ham's advises considering <strong>IV antivirals</strong> whenever the eye is involved, and in immunosuppression, suspected meningitis or sepsis; Hazzard treats ophthalmic zoster mainly with oral antivirals and analgesia, leaving eye-specific treatment to ophthalmology. <span class="hams-cite">(Ham's p. 504)</span></li>
+<li><strong>Hutchinson sign</strong> (rash on the nasal tip or side) and eye redness strongly suggest herpes zoster ophthalmicus; refer any V1 zoster to ophthalmology as soon as possible (risks include neurotrophic keratopathy, necrotizing retinitis, secondary glaucoma, permanent vision loss). <span class="hams-cite">(Ham's p. 504)</span></li>
+<li>People with HIV have <strong>three times</strong> the zoster risk; risk rises with CD4 below <strong>200 cells/mm<sup>3</sup></strong>, viremia and the first <strong>6 months</strong> of ART (immune reconstitution); recombinant vaccine is recommended for them. <span class="hams-cite">(Ham's p. 504)</span></li>
+<li>Post-exposure prophylaxis with <strong>VARIZIG</strong> for high-risk unvaccinated or immunosuppressed contacts, ideally within <strong>96 hours</strong> (possibly up to <strong>10 days</strong>) of exposure to varicella or zoster; it prevents primary varicella, <strong>not shingles</strong>; check VZV serology first because of cost. <span class="hams-cite">(Ham's p. 504)</span></li>
+</ul>
+<p><strong>Vaccination</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1730: Ham's says the recombinant vaccine is FDA-approved for adults over <strong>50</strong> and for those aged <strong>18</strong> and older at increased risk from immunodeficiency or immunosuppression; Hazzard says ACIP gives no recommendation for immunocompromised people and use under age <strong>50</strong> is off-label. <span class="hams-cite">(Ham's p. 503)</span></li>
+<li>Zostavax was discontinued in the US on <strong>18 November 2020</strong> (lower and waning efficacy); after a Zostavax dose, wait at least <strong>8 weeks</strong> before giving Shingrix. <span class="hams-cite">(Ham's p. 503–504)</span></li>
+</ul>
+<p><strong>Postherpetic neuralgia</strong></p>
+<ul>
+<li>PHN risk factors: severe acute pain and rash, chronic disease or immunosuppression (diabetes, lung disease), advanced age. Vaccination is the first-line prevention; antivirals, systemic steroids and gabapentinoids have <strong>not</strong> been shown to prevent PHN. <span class="hams-cite">(Ham's p. 504)</span></li>
+<li>PHN treatment (<strong>2015</strong> NeuPSIG): <strong>first line</strong> gabapentin or pregabalin (renal dosing; taper over <strong>7 days</strong>), TCAs (avoid with arrhythmia, glaucoma, seizures, suicide risk, and with tramadol, SSRIs or SNRIs), SNRIs, and the <strong>lidocaine 5% patch</strong> (up to <strong>3</strong> patches a day; first or second line). <strong>Second line</strong>: capsaicin (the <strong>8%</strong> patch applied by trained clinicians every <strong>3 months</strong>). <strong>Third line</strong>: opioids. Acetaminophen, NSAIDs and antivirals are ineffective. <span class="hams-cite">(Ham's p. 505)</span></li>
+<li>For severe refractory PHN, refer to a pain or neurosurgery clinic for <strong>sympathetic block or spinal cord stimulation</strong>. <span class="hams-cite">(Ham's p. 504)</span></li>
+</ul>
+</div>

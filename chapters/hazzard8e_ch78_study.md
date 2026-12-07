@@ -156,3 +156,24 @@ The following subspecialty questions cite eighth-edition pages in this chapter.
 <details class="study-self-check"><summary>What causes the permanent hyperpigmentation at the malleolar level in chronic venous insufficiency?</summary><strong>Hemosiderin deposition</strong>, as red blood cells extravasate and are deposited into the superficial tissues (<a href="?chapter=78#p1216">p1216</a>).</details>
 
 <details class="study-self-check"><summary>What is the gold standard for initial evaluation of chronic venous insufficiency, and what reflux time is significant in a superficial vein?</summary><strong>Duplex ultrasonography</strong>, which shows valvular dysfunction, vein size changes and reflux; a reflux time of <strong>0.5 seconds or more</strong> is significant within a superficial venous segment (<a href="?chapter=78#p1217">p1217</a>).</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch33">Ham's chapter 33: Pressure Injury and Other Skin Ulcers</h3>
+<p><strong>Venous leg ulcers</strong></p>
+<ul>
+<li>Venous leg ulcers are the most common chronic lower-extremity ulcer (<strong>1%–3%</strong> of the US population), usually on the <strong>distal third</strong> of the leg, from mid-calf to just below the ankles. <span class="hams-cite">(Ham's p. 344)</span></li>
+<li>Other venous signs: <strong>corona phlebectatica</strong> (dilated veins around ankle and foot), <strong>atrophie blanche</strong> (white atrophic scarring), lipodermatosclerosis and the inverted <strong>champagne-bottle</strong> leg. Differential of lower-leg ulcers: mixed arterial-venous disease, malignancy, pyoderma gangrenosum, vasculitis, sickle cell disease, calciphylaxis. <span class="hams-cite">(Ham's p. 344–345)</span></li>
+<li>ABI cut-off below which compression is contraindicated: often quoted as <strong>0.8</strong>, but many RCTs use <strong>0.9</strong>. Compression is lifelong. <span class="hams-cite">(Ham's p. 345)</span></li>
+<li>Compression strengths: light <strong>14–17 mm Hg</strong>, moderate <strong>18–24</strong>, high <strong>23–35</strong>, extra-high up to <strong>60 mm Hg</strong>. Higher compression means less recurrence but poorer adherence, so use the <strong>highest pressure the patient accepts</strong>. <span class="hams-cite">(Ham's p. 345)</span></li>
+<li>Cleanse venous ulcers preferably with <strong>hypochlorous acid</strong>; in a Cochrane review, <strong>sucralfate and silver</strong> dressings increased the probability of healing. <span class="hams-cite">(Ham's p. 345)</span></li>
+</ul>
+<p><strong>Arterial ulcers</strong></p>
+<ul>
+<li><strong>5-year mortality</strong> after an arterial ulcer diagnosis is as high as <strong>55%</strong>; in octogenarians, chronic limb-threatening ischemia often represents a terminal event. <span class="hams-cite">(Ham's p. 345)</span></li>
+<li>ABI (cuff <strong>10–12 cm</strong> above the ankle, Doppler): normal <strong>1.0–1.4</strong>; <strong>below 0.9</strong> suggests PAD; <strong>above 1.4</strong> suggests stiff arteries (diabetes, advanced age). A reduced ABI predicts future cardiovascular events. <span class="hams-cite">(Ham's p. 346)</span></li>
+<li>In diabetes, an ABI in the normal range (<strong>≥0.90 and &lt;1.3</strong>) does not exclude PAD; use the great toe: a <strong>toe-brachial index &lt;0.70</strong> moderately rules PAD in or out (limited evidence). <span class="hams-cite">(Ham's p. 346)</span></li>
+<li>An arterial ulcer is itself an <strong>indication for revascularization</strong> (refer promptly). <strong>Debridement is contraindicated</strong>: it can increase ischemia and enlarge the ulcer. <span class="hams-cite">(Ham's p. 346)</span></li>
+</ul>
+</div>

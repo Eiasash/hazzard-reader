@@ -291,3 +291,79 @@ Pergolide, bromocriptine, and cabergoline carry a risk of cardiac valvulopathy a
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7c399ddd1ed048f9ccb52dbf"><span>June 2025 Q82</span> Medication-refractory tremor</a> <a class="study-source-link" href="?chapter=61#p949" aria-label="exam reference, p949">p949</a></p>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch53">Ham's chapter 53: Parkinson's Disease</h3>
+<p><strong>Prevalence and course</strong></p>
+<ul>
+<li>PD prevalence rises steeply with age: about <strong>41/100,000</strong> at 40–49 years, <strong>428/100,000</strong> at 60–69 and up to <strong>1903/100,000</strong> over <strong>80</strong>. Mean time from diagnosis to death has risen from <strong>9.4 years</strong> (mid-1960s) to about <strong>17.5 years</strong>. <span class="hams-cite">(Ham's p. 584)</span></li>
+</ul>
+<p><strong>Genetics</strong></p>
+<ul>
+<li>Differs from Hazzard p. 938: Ham's says <strong>monogenic PD accounts for up to 15%</strong> of all PD; Hazzard says <strong>over 90%</strong> of PD is considered sporadic. <span class="hams-cite">(Ham's p. 585)</span></li>
+<li><strong>LRRK2</strong> parkinsonism is clinically indistinguishable from typical PD and causes about <strong>40%</strong> of PD in North Africa and <strong>10%–15%</strong> among Ashkenazi Jews. <strong>GBA1</strong> parkinsonism affects at least <strong>5%</strong> of all PD and up to <strong>20%</strong> of Ashkenazi Jewish patients and is strongly associated with <strong>dementia and dysautonomia</strong>. <span class="hams-cite">(Ham's p. 585)</span></li>
+</ul>
+<p><strong>Modifiable and environmental risk</strong></p>
+<ul>
+<li>Physical activity lowers both PD risk and progression. People with PD are commonly advised <strong>150 minutes/week</strong> of moderate-to-vigorous aerobic activity, strength and flexibility training on at least <strong>2 days</strong> a week, and a Mediterranean diet; as little as <strong>20–30 minutes a day</strong> reduced symptom burden and progression. Ham's calls exercise and diet the disease-modifying therapy. <span class="hams-cite">(Ham's p. 585–587)</span></li>
+<li>Tobacco (smoking and <strong>chewing</strong>) reduces PD risk by <strong>up to 75%</strong>. <span class="hams-cite">(Ham's p. 585)</span></li>
+<li>Pesticide exposure is a major risk: heavy-use applicators (top quartile) had <strong>over twofold</strong> odds of PD, and protective gear or handwashing did not lower it. Agents named: <strong>rotenone, paraquat, Agent Orange</strong>, and the solvents <strong>trichloroethylene and perchloroethylene</strong>, which reach people who never used them through groundwater and vapor entering buildings. <span class="hams-cite">(Ham's p. 585)</span></li>
+</ul>
+<p><strong>Motor features</strong></p>
+<ul>
+<li>Motor subtypes: tremor-dominant, akinetic-rigid and postural instability with gait disturbance; the <strong>tremor-dominant</strong> subtype progresses most slowly with the least neuropsychiatric impairment. <span class="hams-cite">(Ham's p. 585)</span></li>
+<li>PD rest tremor is <strong>4 to 6 Hz</strong> and can <strong>re-emerge</strong> with sustained posture, distraction or walking; essential tremor is <strong>6–10 Hz</strong>, bilateral, with action, often involves head and voice, has a family history in about <strong>50%</strong> and affects about <strong>1%</strong> of people worldwide. A subtle quiver when holding a glass may be the first sign of PD tremor. <span class="hams-cite">(Ham's p. 585–590)</span></li>
+<li><strong>Lead-pipe</strong> rigidity is tonic resistance; <strong>cogwheel</strong> rigidity is ratchet-like at the tremor frequency. <strong>Dystonia</strong> is often the sentinel symptom of young-onset PD (onset before <strong>50</strong>). <span class="hams-cite">(Ham's p. 585)</span></li>
+<li>On the retropulsion test patients need multiple steps or lose the postural reflex. <strong>Festination</strong> (unwanted forward acceleration) raises fall risk; <strong>apraxia of eyelid opening</strong> is another form of freezing. <span class="hams-cite">(Ham's p. 585–586)</span></li>
+</ul>
+<p><strong>Nonmotor features</strong></p>
+<ul>
+<li><strong>Hyposmia</strong> is nearly universal (at least <strong>95%</strong>); <strong>constipation</strong>, an early prodromal symptom, affects <strong>80%</strong>; mood disorder about <strong>60%</strong> (screen for depression, anxiety and apathy). About <strong>43%</strong> of people with REM sleep behavior disorder convert to PD. <span class="hams-cite">(Ham's p. 586)</span></li>
+<li>Nonmotor symptoms fluctuate with dosing intervals and can be worsened by motor drugs; they are often more disabling than motor symptoms. <span class="hams-cite">(Ham's p. 586)</span></li>
+</ul>
+<p><strong>Atypical parkinsonism</strong></p>
+<ul>
+<li>In DLB, quetiapine and clozapine are best tolerated (low D2 antagonism); <strong>pimavanserin</strong> treats hallucinations but not acute psychosis because it needs <strong>4–6 weeks</strong> to work. Cholinesterase inhibitors are the mainstay for cognitive and behavioral symptoms, and motor symptoms respond better to levodopa than to agonists. <span class="hams-cite">(Ham's p. 586)</span></li>
+<li>MSA (<strong>2022</strong> criteria) requires at least one core autonomic feature: <strong>neurogenic orthostatic hypotension, urinary urge incontinence or voiding dysfunction</strong>. Other clues: pseudobulbar affect, sighing or stridor. Most need a <strong>wheelchair within 5 years</strong>, with death within <strong>10 years</strong>. <span class="hams-cite">(Ham's p. 586)</span></li>
+<li>PSP: largely <strong>symmetric</strong> with prominent axial rigidity, vertical (especially down-) gaze palsy and early backward falls; independence is typically lost within <strong>4 years</strong> and median survival is about <strong>8 years</strong>. <span class="hams-cite">(Ham's p. 586)</span></li>
+<li>Corticobasal syndrome: behavioral disinhibition, agrammatic speech and impaired visuospatial function with <strong>intact episodic memory</strong>; MRI shows asymmetric cortical atrophy favoring the <strong>superior parietal lobule</strong>. <span class="hams-cite">(Ham's p. 586)</span></li>
+<li>Vascular parkinsonism: lower-body bradykinesia and gait disorder, <strong>no rest tremor</strong>, often with vascular dementia, pseudobulbar affect and urinary frequency. Olfactory loss is a feature of PD but not of vascular parkinsonism, PSP or CBS. <span class="hams-cite">(Ham's p. 586)</span></li>
+<li>Drug-induced parkinsonism (D2 blockade) also comes from <strong>valproic acid, tetrabenazine, lithium</strong> and antiemetics such as metoclopramide; after stopping the drug it resolves within <strong>6 months</strong>. Basal ganglia injury from <strong>hypoparathyroidism</strong> is another secondary cause. <span class="hams-cite">(Ham's p. 587)</span></li>
+</ul>
+<p><strong>Diagnostic testing</strong></p>
+<ul>
+<li>A DaT scan (FDA <strong>2011</strong>) is not needed once a clinical diagnosis of PD is established. <strong>Skin biopsy</strong> for phosphorylated alpha-synuclein is highly sensitive but does not separate PD, MSA, DLB and pure autonomic failure. <span class="hams-cite">(Ham's p. 587)</span></li>
+</ul>
+<p><strong>Starting levodopa</strong></p>
+<ul>
+<li>Carbidopa-levodopa needs <strong>at least 25 mg carbidopa per 100 mg levodopa</strong> (less causes nausea). Start <strong>½ tab once or twice a day</strong>, titrate by ½ tab to at least <strong>1 tab three times daily</strong>; take with meals but not with <strong>protein, calcium or iron</strong>. Early in disease each dose lasts about <strong>6–8 hours</strong>. <span class="hams-cite">(Ham's p. 587)</span></li>
+<li>MAO-B inhibitors carry a theoretical <strong>serotonin syndrome</strong> risk with SSRIs/SNRIs, and <strong>rasagiline cannot be combined with dextromethorphan</strong>. Dopamine agonists have fewer drug interactions but cause impulse-control behaviors and sleep attacks. <span class="hams-cite">(Ham's p. 587)</span></li>
+<li>Differs from Hazzard p. 944: Ham's says modern guidelines take a <strong>levodopa-first</strong> approach (in a large pragmatic trial discontinuation was <strong>28%</strong> agonist-first, <strong>23%</strong> MAO-B-first, <strong>2%</strong> levodopa-first); Hazzard calls levodopa safer only in patients <strong>older than 70</strong> and notes agonists cause fewer dyskinesias and less wearing-off. <span class="hams-cite">(Ham's p. 587)</span></li>
+<li>Differs from Hazzard p. 943: Ham's says motor fluctuations depend on <strong>disease duration and body weight, not duration of levodopa therapy</strong>, so fear of fluctuations should not delay levodopa (nearly all patients are on levodopa within <strong>2 years</strong>); Hazzard ties fluctuations and dyskinesias in over half of patients to <strong>5 years of levodopa therapy</strong>. <span class="hams-cite">(Ham's p. 587)</span></li>
+</ul>
+<p><strong>Fluctuations and on-demand therapy</strong></p>
+<ul>
+<li>First adjust levodopa timing or amount (for example <strong>2 tab TID</strong> to <strong>1.5 tab QID</strong>) or add a controlled- or extended-release form. COMT inhibitors extend each dose by <strong>30–45 minutes</strong>: entacapone with every dose, <strong>opicapone once daily</strong>. <span class="hams-cite">(Ham's p. 587–588)</span></li>
+<li>On-demand rescue: subcutaneous apomorphine (injection-site reactions) and <strong>inhaled carbidopa-levodopa</strong> (breathing difficulties). Amantadine suppresses dyskinesia, but its cognitive and psychiatric effects are hard to manage in older adults. <span class="hams-cite">(Ham's p. 588)</span></li>
+</ul>
+<p><strong>Withdrawal emergencies</strong></p>
+<ul>
+<li><strong>Parkinsonism-hyperpyrexia syndrome</strong>: abrupt withdrawal or adjustment of levodopa, dopamine agonists or <strong>amantadine</strong> causes an NMS-like picture of severe rigidity, hyperthermia, delirium and dysautonomia, sometimes needing ICU care. Treat by resuming the pre-syndrome regimen. <span class="hams-cite">(Ham's p. 588)</span></li>
+<li><strong>Dopamine agonist withdrawal syndrome</strong> mimics cocaine withdrawal: anxiety, panic, dysphoria, diaphoresis and drug craving. If swallowing is impaired, give levodopa as an orally disintegrating tablet or liquid (by mouth or NG tube), or agonists as a rotigotine patch or subcutaneous apomorphine. <span class="hams-cite">(Ham's p. 588)</span></li>
+</ul>
+<p><strong>Advanced therapies</strong></p>
+<ul>
+<li>DBS candidates need a levodopa off/on test: the gold standard is <strong>more than 50%</strong> improvement in <strong>UPDRS Part III</strong>. Awake and asleep surgery give comparable outcomes. Targets are STN, GPi or <strong>Vim thalamus</strong>, usually bilateral; medications can often be reduced, especially after STN stimulation. <span class="hams-cite">(Ham's p. 588)</span></li>
+<li>Differs from Hazzard p. 949: Ham's describes focused ultrasound (FDA <strong>2018</strong>, tremor-dominant PD) as ultrasound <strong>thermoablation in the thalamus</strong>; Hazzard says it delivers a <strong>radiofrequency ablation to the STN</strong>. <span class="hams-cite">(Ham's p. 588)</span></li>
+<li>Focused ultrasound side effects are usually transient: <strong>gait and limb ataxia, dysarthria and paresthesias</strong>. Unlike DBS it cannot be adjusted as symptoms progress. <span class="hams-cite">(Ham's p. 588)</span></li>
+<li>Levodopa-carbidopa intestinal gel runs through a <strong>jejunostomy</strong> tube and reduces off time and dyskinesia; counsel about <strong>peripheral neuropathy</strong>. Continuous subcutaneous apomorphine is less invasive; its main adverse events are <strong>skin nodules and hypotension</strong>. <span class="hams-cite">(Ham's p. 588–589)</span></li>
+</ul>
+<p><strong>Nutrition, care partners and team care</strong></p>
+<ul>
+<li>Undernutrition and dehydration are common: intake falls (dysphagia, poor appetite, apathy, hyposmia) while dyskinesias raise energy use; involve speech therapy early for swallowing and speech. Early physical, occupational and speech therapy reduce falls, cognitive impairment and aspiration pneumonitis. <span class="hams-cite">(Ham's p. 587–588)</span></li>
+<li>Care partners of people with PD had a <strong>63%</strong> higher mortality risk; they name <strong>uncertainty</strong> as the hardest part of caregiving. Supporting caregiver quality of life can delay nursing-home placement. <span class="hams-cite">(Ham's p. 589)</span></li>
+<li><strong>Palliative care</strong> is considered an essential specialty in PD: symptom management in advanced disease, not only end-of-life care. <span class="hams-cite">(Ham's p. 589)</span></li>
+</ul>
+</div>

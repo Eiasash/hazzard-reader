@@ -177,3 +177,66 @@ For a medication-management goal, observe the entire sequence in the usual envir
 ## Past exam questions
 
 [Earlier sittings, chapter-level mapping](?chapter=33#asked-chapter) — 2020 Q94.
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch38">Ham's chapter 38: Visual Impairment and Eye Problems</h3>
+<p><strong>The aging eye</strong></p>
+<ul>
+<li>Differs from Hazzard p. 471: Ham's says presbyopia becomes clinically apparent in the <strong>fourth decade</strong>; Hazzard says the loss of accommodation begins around age <strong>45</strong>. <span class="hams-cite">(Ham's p. 402)</span></li>
+<li>Smaller, slower pupils and a cloudier lens mean that at <strong>60</strong> about <strong>two-thirds less light</strong> reaches the retina than at <strong>20</strong>. <span class="hams-cite">(Ham's p. 402)</span></li>
+</ul>
+<p><strong>The red eye</strong></p>
+<ul>
+<li>Red flags needing <strong>same-day ophthalmology</strong>: decreased acuity (unless it clears with blinking), pain, photophobia, colored halos, ciliary flush, corneal opacity, fluorescein uptake, a fixed pupil, raised intraocular pressure (emergent if <strong>&gt;40 mm Hg</strong>) and proptosis. <span class="hams-cite">(Ham's p. 406)</span></li>
+<li>When a patient with a red eye cannot report symptoms, <strong>treat the eye as painful</strong> (a red flag) until proven otherwise. <span class="hams-cite">(Ham's p. 403)</span></li>
+<li><strong>Blepharitis</strong> (flaky deposits on lashes, worse on waking): warm compresses <strong>3–5 min</strong> twice daily, lid scrubs (<strong>2 drops</strong> baby shampoo in <strong>2 ounces</strong> of water) if lids are oily, and preservative-free lubricating drops. <strong>Chalazion</strong>: warm compresses; refer if no better after <strong>4–8 weeks</strong>. A <strong>stye</strong> needs watching for preseptal or orbital cellulitis (pain on eye movement, visual or pupil change), which means emergency referral. <span class="hams-cite">(Ham's p. 407)</span></li>
+<li>Conjunctivitis: <strong>viral</strong> gives profuse tearing with minimal exudate (contagious while discharge persists); <strong>bacterial</strong> gives moderate tearing with profuse exudate (topical antibiotics). <strong>Allergic</strong> conjunctivitis lasts longer than a week: topical antihistamine (ketotifen), NSAID (ketorolac) or mast-cell stabilizer (nedocromil, cromolyn). <span class="hams-cite">(Ham's p. 407)</span></li>
+<li>Immediate-referral eye conditions include retinal detachment (flashes, floaters, "curtain"), acute angle closure, ischemic optic neuropathy, retinal artery or vein occlusion, scleritis, uveitis, corneal ulcer and herpes zoster ophthalmicus; a retinal artery occlusion requires <strong>stroke protocol evaluation within 2 weeks</strong>. <span class="hams-cite">(Ham's p. 407)</span></li>
+</ul>
+<p><strong>Dry eye disease</strong></p>
+<ul>
+<li>Moderate to severe dry eye lowers quality of life to levels similar to <strong>angina or hip fracture</strong>. The most important treatment is identifying exacerbating factors and <strong>minimizing contributing medications</strong> (e.g., anticholinergics: switch immediate-release oxybutynin to extended release or to a beta-3 agonist such as mirabegron). <span class="hams-cite">(Ham's p. 403–405)</span></li>
+<li>Screen for <strong>Sjögren syndrome</strong> (dry mouth, parotid enlargement) and look for ectropion or lagophthalmos, which may need surgery. <span class="hams-cite">(Ham's p. 404)</span></li>
+<li>Preservative-free artificial tears are the mainstay and can be used as often as needed; tears with preservatives more than <strong>3–4 times a day</strong> worsen dry eye. OTC "antiredness" drops (naphazoline, pheniramine) worsen dry eye and are for no more than <strong>3–4 days</strong>. Start <strong>2–4 times a day</strong>; refer if no better in a week or two. <span class="hams-cite">(Ham's p. 405)</span></li>
+<li>Second-line options: topical <strong>cyclosporine or lifitegrast</strong> for inflammatory lid disease (slow, costly); <strong>varenicline nasal spray</strong> raises tear production but not tear quality; <strong>punctal plugs</strong> reduce dependence on artificial tears. <span class="hams-cite">(Ham's p. 405)</span></li>
+</ul>
+<p><strong>Vision loss: definitions, screening, acute loss</strong></p>
+<ul>
+<li>In <strong>2021</strong> national data, <strong>28%</strong> of people aged <strong>71</strong> were visually impaired. Main causes over <strong>65</strong>: uncorrected refractive error, cataract, AMD, diabetic retinopathy, glaucoma. <span class="hams-cite">(Ham's p. 405)</span></li>
+<li>Comprehensive eye examination every <strong>1–2 years</strong> from age <strong>65</strong>; most people with diabetes yearly; those at risk of glaucoma every <strong>1–2 years</strong>. <span class="hams-cite">(Ham's p. 405)</span></li>
+<li>Sudden <strong>painless</strong> vision loss (one or both eyes) needs <strong>immediate neuroimaging for stroke</strong> within the thrombolysis window plus urgent ophthalmology (retinal vein occlusion, detachment); painful vision loss needs urgent referral. <span class="hams-cite">(Ham's p. 405–406)</span></li>
+<li>Definitions (best-corrected acuity in the better eye): <strong>low vision 20/40 or worse</strong>; <strong>blindness 20/400 or worse</strong>. Functional anchors: <strong>20/50</strong> newspaper print, <strong>20/100</strong> check writing, <strong>20/200</strong> legal blindness, <strong>20/400</strong> paper currency. <span class="hams-cite">(Ham's p. 406–408)</span></li>
+</ul>
+<p><strong>Age-related macular degeneration</strong></p>
+<ul>
+<li>Dry (non-neovascular) AMD is <strong>80%</strong> of cases, but wet AMD causes almost <strong>90%</strong> of severe AMD vision loss. <strong>Drusen</strong> are the pathognomonic sign; smoking is the primary modifiable risk factor for progression to late AMD. <span class="hams-cite">(Ham's p. 406)</span></li>
+<li>Progression to late AMD can occur <strong>within days</strong> (sudden distortion, central loss); outcome depends on acuity at the start of treatment, so patients should monitor at home with an <strong>Amsler grid</strong> and report changes immediately. <span class="hams-cite">(Ham's p. 406)</span></li>
+<li><strong>AREDS2</strong> supplements (vitamins C and E, lutein, zeaxanthin, zinc oxide, cupric oxide) should be considered for <strong>intermediate or advanced AMD</strong> (<strong>2024</strong> AAO Preferred Practice Pattern); no evidence for lesser AMD or for family members without AMD. <span class="hams-cite">(Ham's p. 408)</span></li>
+<li>Wet AMD: first line is <strong>intravitreal anti-VEGF</strong> (aflibercept, bevacizumab, ranibizumab, brolucizumab, pegaptanib); monthly injections are hard to sustain, and aflibercept and brolucizumab work when dosed every <strong>1–2 months</strong>. <span class="hams-cite">(Ham's p. 408)</span></li>
+</ul>
+<p><strong>Cataract</strong></p>
+<ul>
+<li>Everyone aged <strong>70</strong> or over has some cataract. No drug prevents cataract; the criterion for surgery is <strong>functional visual impairment</strong>, not a specific acuity or maturity. A dense nucleus can cause "second sight" (no longer needing reading glasses). <span class="hams-cite">(Ham's p. 408)</span></li>
+<li><strong>Second-eye</strong> surgery improves function well beyond first-eye surgery alone. First-eye surgery appears to reduce falls, but the change in spectacle power can increase falls until the patient adapts. Cataract surgery is associated with better cognition and mood, but is unlikely to reduce visual hallucinations. <span class="hams-cite">(Ham's p. 408–409)</span></li>
+</ul>
+<p><strong>Glaucoma</strong></p>
+<ul>
+<li>Differs from Hazzard p. 474: Ham's defines glaucoma as an <strong>optic neuropathy</strong> in which pressure is relative (damage can occur below <strong>21 mm Hg</strong>; ocular hypertension above <strong>21 mm Hg</strong> may cause none); Hazzard defines glaucoma as "an increase in intraocular pressure." <span class="hams-cite">(Ham's p. 409)</span></li>
+<li>Primary open-angle glaucoma affects <strong>3%</strong> of people aged <strong>40–80</strong>; it is the second cause of legal blindness in the US and the leading cause in Black persons. <strong>Half</strong> of cases are undiagnosed. Risk factors: older age, Black or Latino ethnicity, raised pressure, low ocular perfusion pressure, type <strong>2</strong> diabetes, family history, high myopia, male sex. <span class="hams-cite">(Ham's p. 409)</span></li>
+<li>Pressure measurement has <strong>low sensitivity</strong>; the most reliable detection is direct examination of the <strong>optic nerve head and nerve fiber layer</strong>, while visual fields are most sensitive in later disease. <span class="hams-cite">(Ham's p. 409)</span></li>
+<li>Adherence to drops is poor and falls as agents are added. To cut systemic absorption, gently <strong>occlude the lower lacrimal duct or close the eyes</strong> after instilling drops. <span class="hams-cite">(Ham's p. 409)</span></li>
+<li>Glaucoma drops and systemic effects: <strong>prostaglandin analogs</strong> (latanoprost; first line) occasional upper respiratory infection (<strong>4%</strong>), asthma exacerbation; <strong>beta-blockers</strong> (timolol; second line) bradycardia, hypotension, bronchospasm, heart failure, heart block, masked hypoglycemia; <strong>carbonic anhydrase inhibitors</strong> (dorzolamide) metabolic acidosis in renal impairment; <strong>alpha agonists</strong> (brimonidine) hypotension, fatigue, somnolence, dry mouth. <span class="hams-cite">(Ham's p. 410–411)</span></li>
+</ul>
+<p><strong>Diabetic retinopathy</strong></p>
+<ul>
+<li>Up to <strong>one-third</strong> of people with diabetes have retinopathy and one-third of those have vision-threatening disease; <strong>macular edema</strong>, which can occur at any stage, is the main cause of moderate vision loss. Cataract surgery is a risk factor for progression. <span class="hams-cite">(Ham's p. 410)</span></li>
+<li>Diabetic macular edema: first-line <strong>anti-VEGF</strong> for <strong>6 months</strong>, then as needed. Proliferative retinopathy treated with anti-VEGF needs injections every <strong>2–4 weeks</strong> (poor adherence); panretinal photocoagulation is for high-risk proliferative (sometimes severe nonproliferative) disease. <span class="hams-cite">(Ham's p. 410–411)</span></li>
+</ul>
+<p><strong>Low-vision rehabilitation and end of life</strong></p>
+<ul>
+<li>Differs from Hazzard p. 475: Ham's says to consider low-vision rehabilitation for corrected acuity <strong>&lt;20/40</strong> (or contrast loss, scotoma, field loss); Hazzard gives acuity <strong>less than 20/50</strong> in the better eye. <span class="hams-cite">(Ham's p. 411)</span></li>
+<li>In advanced dementia or at the end of life, weigh the burden of <strong>glaucoma drops or intravitreal injections</strong> (drops can cause distress and agitation) against their benefit, and consider <strong>corneal donation</strong>. <span class="hams-cite">(Ham's p. 411)</span></li>
+</ul>
+</div>

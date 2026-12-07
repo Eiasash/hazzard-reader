@@ -287,3 +287,71 @@ FRAX does not include falls as a risk factor, which can underestimate risk in fr
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-50371b2acb85b22aca082547"><span>June 2026 Q79</span> Atypical femoral fracture</a> <a class="study-source-link" href="?chapter=51#p776" aria-label="exam reference, p776">p776</a></p>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch52">Ham's chapter 52: Osteoporosis</h3>
+<p><strong>Definition and burden</strong></p>
+<ul>
+<li>AACE and the National Bone Health Alliance extend the diagnosis to a T-score between <strong>−1.0 and −2.5</strong> when fracture risk is high or a <strong>low-trauma fracture</strong> has occurred. For femoral neck and total hip, ISCD uses the young <strong>female Caucasian</strong> NHANES III reference group. <span class="hams-cite">(Ham's p. 571)</span></li>
+<li>About <strong>1 in 4</strong> women and <strong>1 in 20</strong> men over 65 have osteoporosis; <strong>more than 95%</strong> of hip fractures are caused by falls. Within <strong>5 years</strong> of a first fracture, <strong>24%</strong> of women and <strong>20%</strong> of men fracture again; 5-year mortality after an incident fracture is <strong>39%</strong> in women and <strong>51%</strong> in men. After hip fracture, all-cause mortality is <strong>five- to eightfold</strong> higher in the first <strong>3 months</strong>. <span class="hams-cite">(Ham's p. 572)</span></li>
+</ul>
+<p><strong>History and examination</strong></p>
+<ul>
+<li>Bedside signs of vertebral fracture (likelihood ratios): self-reported height loss <strong>&gt;3 cm</strong> (LR+ <strong>3.2</strong>, LR− <strong>0.4</strong>); rib–pelvis distance <strong>&lt;2 finger-breadths</strong> in the midaxillary line (LR+ <strong>3.2</strong>, LR− <strong>0.6</strong>); inability to touch the occiput to the wall (LR+ <strong>4.6</strong>, LR− <strong>0.5</strong>). Weight <strong>&lt;51 kg</strong> is also associated; nearly two-thirds of radiographic vertebral fractures are clinically silent. <span class="hams-cite">(Ham's p. 572)</span></li>
+</ul>
+<p><strong>Secondary causes and laboratory work-up</strong></p>
+<ul>
+<li>Less obvious drug causes of bone loss and fracture: <strong>SSRIs</strong>, <strong>thiazolidinediones</strong>, aromatase inhibitors, GnRH agonists, <strong>depot medroxyprogesterone</strong>, <strong>lithium</strong>, heparin and anticonvulsants. Associated conditions include diabetes, depression, COPD, heart failure, Parkinson disease, stroke, MS, epilepsy, monoclonal gammopathies, thalassemia and sickle cell disease. <span class="hams-cite">(Ham's p. 573)</span></li>
+<li>Lab patterns: high calcium + high PTH + <strong>low phosphorus</strong> = primary hyperparathyroidism; high alkaline phosphatase + <strong>focal uptake on bone scan</strong> = Paget disease; <strong>low 25(OH)D + high alkaline phosphatase</strong> = osteomalacia. <span class="hams-cite">(Ham's p. 573)</span></li>
+<li>Baseline tests include CBC, calcium, phosphorus, magnesium, renal and liver function, TSH, 25(OH)D, PTH and <strong>24-hour urinary calcium</strong>. In selected patients add SPEP/immunofixation/<strong>serum free light chains</strong>, tissue transglutaminase antibodies, iron and ferritin, homocysteine, testosterone with gonadotropins, prolactin, urinary free cortisol, and <strong>tryptase and urinary histamine</strong>. <span class="hams-cite">(Ham's p. 574)</span></li>
+</ul>
+<p><strong>Screening, imaging and risk tools</strong></p>
+<ul>
+<li>Screening by DXA: BHOF, women <strong>&gt;65</strong> and younger postmenopausal women with risk factors; <strong>ISCD, men &gt;70</strong> and younger men with risk factors. The USPSTF found insufficient evidence to screen men. <span class="hams-cite">(Ham's p. 573–574)</span></li>
+<li><strong>Trabecular Bone Score (TBS)</strong>: a texture index from the lumbar-spine DXA image, independent of BMD; a <strong>low TBS</strong> means poor bone texture. Per ISCD it predicts vertebral, hip and major osteoporotic fracture in postmenopausal women and hip/major fracture in men over <strong>50</strong>; it is linked to risk in osteoarthritis and type 2 diabetes and can be entered into FRAX. <span class="hams-cite">(Ham's p. 574)</span></li>
+<li>The <strong>Osteoporosis Self-assessment Tool (OST)</strong> uses only <strong>age and weight</strong> to pick who should be screened. <span class="hams-cite">(Ham's p. 574)</span></li>
+<li>FRAX limits beyond falls: it takes <strong>femoral neck BMD only</strong> (not spine or total hip), does not quantify dose/duration of <strong>smoking or glucocorticoids</strong>, and omits <strong>type 2 diabetes</strong>. For US minority patients the ASBMR advises calculating both the Caucasian and the race/ethnicity-specific FRAX and deciding together. Fee-based <strong>FRAXplus</strong> adds falls, type 2 diabetes and lumbar spine BMD. <span class="hams-cite">(Ham's p. 574)</span></li>
+<li>Because up to <strong>two-thirds</strong> of morphometric vertebral fractures are clinically silent, ISCD advises spine X-rays or <strong>vertebral fracture assessment (VFA)</strong>, which uses the DXA machine to image the thoracic and lumbar spine. <span class="hams-cite">(Ham's p. 574–575)</span></li>
+</ul>
+<p><strong>Who to treat</strong></p>
+<ul>
+<li>BHOF treatment criteria: (1) hip or vertebral fracture, <strong>clinical or morphometric</strong>; (2) T-score <strong>≤ −2.5</strong>; or (3) T-score <strong>−1.0 to −2.5</strong> with a 10-year probability of hip fracture <strong>&gt;3%</strong> or major osteoporotic fracture <strong>&gt;20%</strong>. Most fractures occur in the osteopenic range, hence the need for FRAX. <span class="hams-cite">(Ham's p. 575)</span></li>
+<li><strong>Denosumab</strong> is FDA-approved for men at high fracture risk receiving <strong>androgen deprivation therapy</strong>; an IV bisphosphonate avoids the GI tract when GERD rules out oral therapy. <span class="hams-cite">(Ham's p. 582)</span></li>
+</ul>
+<p><strong>Calcium, vitamin D and exercise</strong></p>
+<ul>
+<li>Differs from Hazzard p. 772: Ham's (IOM) calcium targets are <strong>1200 mg/day</strong> for women aged <strong>51</strong> or older and for men only after <strong>70</strong> (<strong>1000 mg/day</strong> for men up to 70); Hazzard calls for <strong>1200 to 1500 mg/day</strong> for postmenopausal women and men older than <strong>65</strong>. <span class="hams-cite">(Ham's p. 575)</span></li>
+<li>IOM vitamin D intake: <strong>600 IU/day</strong> at ages 19–70 and <strong>800 IU/day</strong> over 70. Exceeding recommended calcium and vitamin D can cause hypercalcemia, hypercalciuria, nephrolithiasis and constipation. <span class="hams-cite">(Ham's p. 576)</span></li>
+<li>USPSTF: does <strong>not recommend</strong> daily vitamin D (± calcium) for primary fracture prevention in community-dwelling postmenopausal women (meta-analysis of <strong>11 RCTs</strong> in adults ≥<strong>50</strong>: no fracture reduction). This does <strong>not apply</strong> to nursing-home residents, known osteoporosis or fragility fracture, vitamin D deficiency or increased fall risk. <span class="hams-cite">(Ham's p. 576)</span></li>
+<li>Exercise: <strong>150 min/week</strong> moderate aerobic activity or <strong>75 min</strong> vigorous; for those at fall risk add balance training at least <strong>3 times per week</strong>. Combined weight-bearing aerobic and strengthening exercise lowers falls and gives modest BMD gains. <span class="hams-cite">(Ham's p. 576)</span></li>
+</ul>
+<p><strong>Bisphosphonates</strong></p>
+<ul>
+<li>FIT (alendronate, <strong>2027</strong> postmenopausal women): <strong>55%</strong> relative reduction in clinical vertebral fractures (absolute reduction <strong>2.7%</strong>), <strong>51%</strong> fewer hip and <strong>48%</strong> fewer wrist fractures. <span class="hams-cite">(Ham's p. 576)</span></li>
+<li>Differs from Hazzard p. 775: Ham's reports risedronate (VERT, <strong>2458</strong> women with prevalent vertebral fracture) reducing new vertebral fractures by <strong>59%</strong> and nonvertebral fractures by <strong>39%</strong>; Hazzard gives a <strong>41%</strong> reduction in new vertebral fractures over 3 years. <span class="hams-cite">(Ham's p. 576)</span></li>
+<li>Zoledronic acid 5 mg yearly (HORIZON): <strong>77%</strong> fewer <em>clinical</em> vertebral fractures. In the Recurrent Fracture Trial after low-trauma <strong>hip fracture</strong> (men and women): <strong>55%</strong> fewer vertebral and <strong>29%</strong> fewer nonvertebral fractures and a <strong>28% reduction in mortality</strong>. <span class="hams-cite">(Ham's p. 576)</span></li>
+<li>Renal cut-offs: alendronate, ibandronate and zoledronate contraindicated at CrCl <strong>&lt;35</strong> mL/min; <strong>risedronate at &lt;30</strong> mL/min; denosumab, teriparatide, abaloparatide and romosozumab have no renal contraindication. <span class="hams-cite">(Ham's p. 576–577)</span></li>
+<li>Oral bisphosphonate use: take fasting with a full glass of water (<strong>8 oz</strong>), remain upright, and delay food and other medicines by <strong>30–60 minutes</strong>. Other adverse effects: gastritis, muscle and joint pain, hypocalcemia; ONJ and atypical femoral fractures appear mainly after <strong>3–5 years</strong> of use. <span class="hams-cite">(Ham's p. 578)</span></li>
+</ul>
+<p><strong>Denosumab</strong></p>
+<ul>
+<li>Denosumab adverse effects: myalgia/arthralgia, <strong>eczema, cellulitis</strong> and urinary tract infections. No creatinine-clearance contraindication, but use cautiously in severe renal impairment at risk of <strong>renal osteodystrophy</strong>. <span class="hams-cite">(Ham's p. 578)</span></li>
+<li>FREEDOM extension supports denosumab for up to <strong>10 years</strong>. Stopping causes rapid BMD loss and rising turnover markers within the first year and reported <strong>vertebral fractures</strong>; <strong>zoledronic acid after long-term denosumab did not fully prevent</strong> the bone loss. So no drug holiday: continue indefinitely or switch to follow-on therapy. <span class="hams-cite">(Ham's p. 581–582)</span></li>
+</ul>
+<p><strong>Anabolic agents</strong></p>
+<ul>
+<li>Teriparatide: avoid in <strong>Paget disease</strong>, prior <strong>osteosarcoma</strong> or prior <strong>external beam radiation</strong>; adverse effects: transient hypercalcemia, orthostatic hypotension, dizziness, nausea, <strong>leg cramps</strong>, arthralgia. Post-marketing surveillance has not shown more osteosarcoma. <span class="hams-cite">(Ham's p. 578–579)</span></li>
+<li>Abaloparatide is a <strong>PTHrP analog</strong>. In ACTIVE the teriparatide arm had <strong>80%</strong> fewer vertebral and <strong>28%</strong> fewer nonvertebral fractures, with <strong>more hypercalcemia</strong> than abaloparatide. In older men abaloparatide raised spine BMD <strong>8.5%</strong> and hip BMD <strong>2.1%</strong>. The <strong>2-year</strong> limit counts any prior teriparatide. <span class="hams-cite">(Ham's p. 579)</span></li>
+<li>Romosozumab inhibits <strong>sclerostin</strong> (made by osteocytes; blocks Wnt signaling). In FRAME the <strong>25%</strong> nonvertebral reduction was <strong>not statistically significant</strong>. The boxed warning covers MI, stroke and cardiovascular death. <span class="hams-cite">(Ham's p. 579–580)</span></li>
+<li>Follow-on after anabolics: <strong>denosumab after 24 months of teriparatide</strong> kept raising BMD at all sites at 24 months, and denosumab after <strong>12 months of romosozumab</strong> kept a significant fracture-risk reduction. <span class="hams-cite">(Ham's p. 582)</span></li>
+</ul>
+<p><strong>Monitoring and bisphosphonate holidays</strong></p>
+<ul>
+<li>Repeat-DXA advice varies: Endocrine Society every <strong>1 to 3 years</strong> in high-risk women; ACP <strong>no serial DXA</strong> during treatment; ISCD <strong>1 year</strong> after starting or changing therapy. Measure height yearly; image the spine if height falls by <strong>2 cm</strong> (0.8 in) or more. <span class="hams-cite">(Ham's p. 581)</span></li>
+<li>Bone turnover markers: draw <strong>fasting in the morning</strong>; compare baseline with values <strong>3 to 6 months</strong> after starting. Resorption markers (<strong>CTX, NTX</strong>) should fall on antiresorptives; the formation marker <strong>P1NP</strong> should rise on anabolics. <span class="hams-cite">(Ham's p. 581)</span></li>
+<li>Bisphosphonate duration: oral up to <strong>5 years</strong>, IV up to <strong>3 years</strong>, then reassess. <strong>FLEX</strong>: 10 vs 5 years of alendronate lowered clinical vertebral fractures (RR <strong>0.45</strong>). <strong>HORIZON extension</strong> (6 vs 3 years of zoledronic acid): BMD fell slightly on placebo but not below baseline, with no other significant fracture difference. <span class="hams-cite">(Ham's p. 581)</span></li>
+<li>Drug holiday: may last up to <strong>5 years</strong>; monitor every <strong>2 to 4 years</strong> (DXA, fracture-risk review or BTMs). Restart on a new fragility fracture, significant BMD loss, rising BTMs or higher risk (or empirically within 5 years); extend beyond 5 years if risk and BMD stay stable. <span class="hams-cite">(Ham's p. 581)</span></li>
+</ul>
+</div>

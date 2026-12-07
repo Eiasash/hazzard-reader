@@ -205,3 +205,23 @@ Figure 86-4 shows an endoscopic ultrasound-guided aspiration of a cyst ultimatel
 **15. What treatment targets malabsorption in chronic pancreatitis?**
 
 <details><summary>Answer</summary>Pancreatic enzyme replacement. Normal serum enzyme concentrations do not exclude chronic disease (p1349).</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
+<p><strong>Drug-induced liver injury</strong></p>
+<ul>
+<li>DILI causes about <strong>10%–20%</strong> of acute liver injury. It may appear up to <strong>six months</strong> after the drug, is not always dose-dependent, and can follow a single dose; even a short antibiotic course (e.g., amoxicillin-clavulanate) can be the cause. <span class="hams-cite">(Ham's p. 479)</span></li>
+</ul>
+<p><strong>MASLD</strong></p>
+<ul>
+<li>MASLD (formerly NAFLD) affects <strong>25%–30%</strong> of the population globally, more over <strong>65</strong>; MASH develops in <strong>20%–30%</strong> of MASLD. Fibrosis is staged with FIB-4, APRI or ELF scores and transient elastography; ultrasound is first-line for steatosis. <span class="hams-cite">(Ham's p. 480)</span></li>
+<li>MASLD treatment: even <strong>5%</strong> weight loss (visceral fat) significantly reverses liver stress; consider a GLP-1 receptor agonist or pioglitazone with type 2 diabetes and liver inflammation; resmetirom for advanced fibrosis via a hepatologist. Monthly liver tests are unnecessary. <span class="hams-cite">(Ham's p. 480)</span></li>
+</ul>
+<p><strong>Obstructive jaundice</strong></p>
+<ul>
+<li>In older adults, malignancy (cholangiocarcinoma, pancreatic cancer) causes most obstructive jaundice; up to <strong>10%–15%</strong> of those with symptomatic gallstones develop it. Weight loss and anorexia favor malignancy, intermittent jaundice favors stones, and a palpable gallbladder (Courvoisier sign) suggests malignancy; check CA 19-9 if cancer is suspected. <span class="hams-cite">(Ham's p. 481)</span></li>
+<li>Primary biliary cholangitis in an older woman with cholestasis usually presents with fatigue and pruritus rather than obstructive jaundice. <span class="hams-cite">(Ham's p. 481)</span></li>
+</ul>
+</div>
