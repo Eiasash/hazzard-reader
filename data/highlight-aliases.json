@@ -100778,5 +100778,215 @@
         111
       ]
     ]
+  },
+  {
+    "chapter": "102",
+    "id": "u149",
+    "old": "Additionally, tumor pain is often nonpositional, lasts longer than 4 weeks, and is associated with systemic/ constitutional symptoms.",
+    "new": "Additionally, tumor pain is often nonpositional, lasts longer than 4 weeks, and is associated with systemic/constitutional symptoms.",
+    "edits": [
+      [
+        108,
+        109,
+        108,
+        108
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u98",
+    "old": "In an older study, before the EULAR/ ACR classification, the estimated annual incidence for the clinically amyopathic subtype of DM was 0.2 per 100,000 persons, with a higher incidence in women.",
+    "new": "In an older study, before the EULAR/ACR classification, the estimated annual incidence for the clinically amyopathic subtype of DM was 0.2 per 100,000 persons, with a higher incidence in women.",
+    "edits": [
+      [
+        36,
+        37,
+        36,
+        36
+      ]
+    ]
+  },
+  {
+    "chapter": "100",
+    "id": "u441",
+    "old": "On musculoskeletal ultrasound, subdeltoid bursitis, biceps tenosynovitis, and/ or glenohumeral/hip synovitis are characteristic findings in PMR.",
+    "new": "On musculoskeletal ultrasound, subdeltoid bursitis, biceps tenosynovitis, and/or glenohumeral/hip synovitis are characteristic findings in PMR.",
+    "edits": [
+      [
+        78,
+        79,
+        78,
+        78
+      ]
+    ]
+  },
+  {
+    "chapter": "52",
+    "id": "u103",
+    "old": "Ligamentous or meniscal damage in the knee and/ or surgical meniscectomy increases the risk of knee OA.",
+    "new": "Ligamentous or meniscal damage in the knee and/or surgical meniscectomy increases the risk of knee OA.",
+    "edits": [
+      [
+        47,
+        48,
+        47,
+        47
+      ]
+    ]
+  },
+  {
+    "chapter": "52",
+    "id": "u421",
+    "old": "Viscosupplementation Viscosupplementation, the intraarticular injection of hyaluronic acid, has been used for symptomatic knee OA.",
+    "new": "Viscosupplementation Viscosupplementation, the intra-articular injection of hyaluronic acid, has been used for symptomatic knee OA.",
+    "edits": [
+      [
+        52,
+        52,
+        52,
+        53
+      ]
+    ]
+  },
+  {
+    "chapter": "88",
+    "id": "u216",
+    "old": "This model identified older adults at low (0–5 points; 30%), intermediate (6–9 points; 52%), or high risk (10–19 points; 83%) of chemotherapy toxicity ( p < 0.001).",
+    "new": "This model identified older adults at low (0–5 points; 30%), intermediate (6–9 points; 52%), or high risk (10–19 points; 83%) of chemotherapy toxicity (p < 0.001).",
+    "edits": [
+      [
+        152,
+        153,
+        152,
+        152
+      ]
+    ]
+  },
+  {
+    "chapter": "88",
+    "id": "u57",
+    "old": "Institute of Medicine. Delivering high quality cancer care. Charting a new course for a system in crisis. Institute of Medicine (IOM) 2013 Report. https://www.nap.edu/ read/18359/chapter/1. Accessed January 14, 2022.",
+    "new": "Institute of Medicine. Delivering high quality cancer care. Charting a new course for a system in crisis. Institute of Medicine (IOM) 2013 Report. https://www.nap.edu/read/18359/chapter/1. Accessed January 14, 2022.",
+    "edits": [
+      [
+        167,
+        168,
+        167,
+        167
+      ]
+    ]
+  },
+  {
+    "chapter": "101",
+    "id": "u363",
+    "old": "Porphyromonas gingivalis , which causes periodontal diseases and contains the citrullination enzyme peptidyl-arginine deiminase, has been linked to RA autoantibody formation and joint inflammation.",
+    "new": "Porphyromonas gingivalis, which causes periodontal diseases and contains the citrullination enzyme peptidyl-arginine deiminase, has been linked to RA autoantibody formation and joint inflammation.",
+    "edits": [
+      [
+        24,
+        25,
+        24,
+        24
+      ]
+    ]
+  },
+  {
+    "chapter": "101",
+    "id": "u471",
+    "old": "Typical erosions in hands and feet involve the juxtaarticular “bare areas” of bone not covered with cartilage ( Figure 101-3 ).",
+    "new": "Typical erosions in hands and feet involve the juxta-articular “bare areas” of bone not covered with cartilage ( Figure 101-3 ).",
+    "edits": [
+      [
+        52,
+        52,
+        52,
+        53
+      ]
+    ]
+  },
+  {
+    "chapter": "101",
+    "id": "u725",
+    "old": "At least 50 susceptibility or resistance loci have been identified in human and murine lupus (eg, sle 1, 2, 3).",
+    "new": "At least 50 susceptibility or resistance loci have been identified in human and murine lupus (eg, sle1, 2, 3).",
+    "edits": [
+      [
+        101,
+        102,
+        101,
+        101
+      ]
+    ]
+  },
+  {
+    "chapter": "101",
+    "id": "u727",
+    "old": "Variability in the Fc γ receptor alleles is believed to play a role in determining the susceptibility to SLE in some racial and ethnic populations.",
+    "new": "Variability in the Fcγ receptor alleles is believed to play a role in determining the susceptibility to SLE in some racial and ethnic populations.",
+    "edits": [
+      [
+        21,
+        22,
+        21,
+        21
+      ]
+    ]
+  },
+  {
+    "chapter": "82",
+    "id": "u100",
+    "old": "The traditional chronic renal insufficiency has become chronic kidney disease (CKD), and endstage renal disease (ESRD) has become kidney failure.",
+    "new": "The traditional chronic renal insufficiency has become chronic kidney disease (CKD), and end-stage renal disease (ESRD) has become kidney failure.",
+    "edits": [
+      [
+        92,
+        92,
+        92,
+        93
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u416",
+    "old": "This validated model comprises six factors (age, PS, LDH, stage, extranodal sites, and kidney/ adrenal involvement) with stratification of CNS relapse based on number of risk factors.",
+    "new": "This validated model comprises six factors (age, PS, LDH, stage, extranodal sites, and kidney/adrenal involvement) with stratification of CNS relapse based on number of risk factors.",
+    "edits": [
+      [
+        94,
+        95,
+        94,
+        94
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u493",
+    "old": "Therapy for Relapse and CAR-T Therapy If patients with DLBCL do not have a complete response or experience a relapse of disease following initial therapy, subsequent options can include further chemotherapy and/or high-dose therapy/ autologous stem cell transplant (ASCT), for which many older adults will not be eligible.",
+    "new": "Therapy for Relapse and CAR-T Therapy If patients with DLBCL do not have a complete response or experience a relapse of disease following initial therapy, subsequent options can include further chemotherapy and/or high-dose therapy/autologous stem cell transplant (ASCT), for which many older adults will not be eligible.",
+    "edits": [
+      [
+        232,
+        233,
+        232,
+        232
+      ]
+    ]
+  },
+  {
+    "chapter": "95",
+    "id": "u569",
+    "old": "Novel approaches to older adults with Hodgkin lymphoma In recent years, there has been a shift to exploring nonchemotherapeutic options that may be less toxic for older patients.",
+    "new": "Novel approaches to older adults with Hodgkin lymphoma In recent years, there has been a shift to exploring non-chemotherapeutic options that may be less toxic for older patients.",
+    "edits": [
+      [
+        111,
+        111,
+        111,
+        112
+      ]
+    ]
   }
 ]

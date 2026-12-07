@@ -75,7 +75,7 @@ The clinician must always be alert to nonmechanical, either referred or systemic
 
 <a id="p1631"></a>**[p. 1631]**
 
-lasts longer than 4 weeks, and is associated with systemic/ constitutional symptoms. The pain associated with spinal column tumors can occur for several reasons. Vertebral column tumors cause bone remodeling, thinning of the cortical rim which leads to pathological fractures. In the early stages of the disease, the stretched periosteum is the cause of pain; however, after development of the pathological fracture, pain secondary to neural compression, radiculopathy, and instability (micromotion) predominates.
+lasts longer than 4 weeks, and is associated with systemic/constitutional symptoms. The pain associated with spinal column tumors can occur for several reasons. Vertebral column tumors cause bone remodeling, thinning of the cortical rim which leads to pathological fractures. In the early stages of the disease, the stretched periosteum is the cause of pain; however, after development of the pathological fracture, pain secondary to neural compression, radiculopathy, and instability (micromotion) predominates.
 
 ### Infection
 
