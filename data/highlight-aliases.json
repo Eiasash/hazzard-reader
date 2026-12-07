@@ -100036,5 +100036,747 @@
         81
       ]
     ]
+  },
+  {
+    "chapter": "104",
+    "id": "u127",
+    "old": "Close contact between residents and staff plays a key role in the spread of respiratory infections (eg, influenza, RSV) or infections transmitted by contact (eg, Streptococcus pyogenes , C difficile ).",
+    "new": "Close contact between residents and staff plays a key role in the spread of respiratory infections (eg, influenza, RSV) or infections transmitted by contact (eg, Streptococcus pyogenes, C difficile).",
+    "edits": [
+      [
+        184,
+        199,
+        184,
+        197
+      ]
+    ]
+  },
+  {
+    "chapter": "104",
+    "id": "u166",
+    "old": "Just being in a high-risk environment increases the risk of adverse consequences ( C difficile infection [CDI], non-CDI diarrhea, MDRO colonization and infection, allergic reactions, or general medication adverse events) ( Figure 104-2 ).",
+    "new": "Just being in a high-risk environment increases the risk of adverse consequences (C difficile infection [CDI], non-CDI diarrhea, MDRO colonization and infection, allergic reactions, or general medication adverse events) ( Figure 104-2 ).",
+    "edits": [
+      [
+        82,
+        83,
+        82,
+        82
+      ]
+    ]
+  },
+  {
+    "chapter": "104",
+    "id": "u317",
+    "old": "2nd gen, second generation; 3rd gen, third generation; amox/clav, amoxicillin-clavulanate; carbepenem [sic - carbapenem], imipenem-cilastatin or meropenem; ceph, cephalosporin; clinda, clindamycin; COPD, chronic obstructive pulmonary disease; FQ, fluoroquinolone; GAS, group A streptococci ( S pyogenes ); HUS/TTP, hemolytic uremic syndrome/thrombotic thrombocytopenia [sic - thrombocytopenic] purpura; MRSA, methicillin-resistant S aureus ; MDRO, multidrug-resistant organism; pip/tazo, piperacillin-tazobactam; resp-FQ, respiratory fluoroquinolone (levofloxacin, moxifloxacin); ticar/clav, ticarcillin-clavulanate; TMP-SMX, trimethoprim-sulfamethoxazole; vanco, vancomycin; UTI, urinary tract infection.",
+    "new": "2nd gen, second generation; 3rd gen, third generation; amox/clav, amoxicillin-clavulanate; carbepenem [sic - carbapenem], imipenem-cilastatin or meropenem; ceph, cephalosporin; clinda, clindamycin; COPD, chronic obstructive pulmonary disease; FQ, fluoroquinolone; GAS, group A streptococci (S pyogenes); HUS/TTP, hemolytic uremic syndrome/thrombotic thrombocytopenia [sic - thrombocytopenic] purpura; MRSA, methicillin-resistant S aureus; MDRO, multidrug-resistant organism; pip/tazo, piperacillin-tazobactam; resp-FQ, respiratory fluoroquinolone (levofloxacin, moxifloxacin); ticar/clav, ticarcillin-clavulanate; TMP-SMX, trimethoprim-sulfamethoxazole; vanco, vancomycin; UTI, urinary tract infection.",
+    "edits": [
+      [
+        291,
+        440,
+        291,
+        437
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u147",
+    "old": "With an increase in age, there is a reduction in the frequency of microorganisms conventionally known as atypical ( Legionella pneumophila, Mycoplasma pneumoniae, and Chlamydophila pneumoniae ), and there is a relative increase in the incidence of pneumonia due to Haemophilus influenzae and gram-negative bacilli (GNB).",
+    "new": "With an increase in age, there is a reduction in the frequency of microorganisms conventionally known as atypical (Legionella pneumophila, Mycoplasma pneumoniae, and Chlamydophila pneumoniae), and there is a relative increase in the incidence of pneumonia due to Haemophilus influenzae and gram-negative bacilli (GNB).",
+    "edits": [
+      [
+        115,
+        192,
+        115,
+        190
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u157",
+    "old": "Neutropenia favors pneumonia due to Staphylococcus aureus (SA), enteric GNB such as Pseudomonas aeruginosa (Ps), and fungi (especially Aspergillus spp, Mucor , or Candida ).",
+    "new": "Neutropenia favors pneumonia due to Staphylococcus aureus (SA), enteric GNB such as Pseudomonas aeruginosa (Ps), and fungi (especially Aspergillus spp, Mucor, or Candida).",
+    "edits": [
+      [
+        157,
+        171,
+        157,
+        169
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u158",
+    "old": "Cellular immunodeficiency, as in an advanced HIV infection, transplant patients, or those receiving immunosuppressive therapy, predisposes to bacterial pneumonia with a much larger spectrum than in immunocompetent patients, including Ps, SA, L pneumophila , tuberculosis, invasive fungal infections, Pneumocystis jiroveci , viral pneumonia due to cytomegalovirus or RSV, helminths, or protozoa.",
+    "new": "Cellular immunodeficiency, as in an advanced HIV infection, transplant patients, or those receiving immunosuppressive therapy, predisposes to bacterial pneumonia with a much larger spectrum than in immunocompetent patients, including Ps, SA, L pneumophila, tuberculosis, invasive fungal infections, Pneumocystis jiroveci, viral pneumonia due to cytomegalovirus or RSV, helminths, or protozoa.",
+    "edits": [
+      [
+        255,
+        322,
+        255,
+        320
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u163",
+    "old": "The microorganisms most frequently isolated in HAP are enteric GNB ( Klebsiella pneumoniae , Escherichia coli , Ps, Serratia marcescens , and Enterobacter spp), followed by gram-positive cocci (SA).",
+    "new": "The microorganisms most frequently isolated in HAP are enteric GNB (Klebsiella pneumoniae, Escherichia coli, Ps, Serratia marcescens, and Enterobacter spp), followed by gram-positive cocci (SA).",
+    "edits": [
+      [
+        68,
+        136,
+        68,
+        132
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u167",
+    "old": "In early HAP (within 5 days), the most common etiology is enteric GNB ( E coli , K pneumoniae , Proteus, and Serratia ), H influenzae , SA, and S pneumoniae .",
+    "new": "In early HAP (within 5 days), the most common etiology is enteric GNB (E coli, K pneumoniae, Proteus, and Serratia), H influenzae, SA, and S pneumoniae.",
+    "edits": [
+      [
+        71,
+        157,
+        71,
+        151
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u199",
+    "old": "This study concluded that functional impairment is associated with more frequent colonization by GNB, especially Enterobacteriaceae .",
+    "new": "This study concluded that functional impairment is associated with more frequent colonization by GNB, especially Enterobacteriaceae.",
+    "edits": [
+      [
+        131,
+        132,
+        131,
+        131
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u213",
+    "old": "In the context of outbreaks in institutionalized patients, pneumonia can be caused either by primary viral agents or by a bacterial superinfection from S pneumoniae , SA, and H influenzae .",
+    "new": "In the context of outbreaks in institutionalized patients, pneumonia can be caused either by primary viral agents or by a bacterial superinfection from S pneumoniae, SA, and H influenzae.",
+    "edits": [
+      [
+        164,
+        188,
+        164,
+        186
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u260",
+    "old": "The presence of SA, Klebsiella pneumoniae , or Ps in Gram stain of the purulent sputum requires consideration when choosing the antibiotic treatment.",
+    "new": "The presence of SA, Klebsiella pneumoniae, or Ps in Gram stain of the purulent sputum requires consideration when choosing the antibiotic treatment.",
+    "edits": [
+      [
+        41,
+        42,
+        41,
+        41
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u344",
+    "old": "There is some controversy, except for L pneumophila , regarding the benefit of atypical pathogen coverage; American guidelines recommend adequate coverage of atypical pathogens in all cases, while the British guidelines limit it to patients requiring hospitalization.",
+    "new": "There is some controversy, except for L pneumophila, regarding the benefit of atypical pathogen coverage; American guidelines recommend adequate coverage of atypical pathogens in all cases, while the British guidelines limit it to patients requiring hospitalization.",
+    "edits": [
+      [
+        51,
+        52,
+        51,
+        51
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u345",
+    "old": "For L pneumophila , recent studies show similar rates of causality in nonsevere pneumonia and those requiring hospitalization.",
+    "new": "For L pneumophila, recent studies show similar rates of causality in nonsevere pneumonia and those requiring hospitalization.",
+    "edits": [
+      [
+        17,
+        18,
+        17,
+        17
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u346",
+    "old": "Therefore, if it is not possible to rule out infection due to Legionella , a macrolide or respiratory quinolone should be given with a β-lactam.",
+    "new": "Therefore, if it is not possible to rule out infection due to Legionella, a macrolide or respiratory quinolone should be given with a β-lactam.",
+    "edits": [
+      [
+        72,
+        73,
+        72,
+        72
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u355",
+    "old": "However, there are exceptions, and treatment should be extended in cases of infection by Legionella , resistant GNB, or MRSA.",
+    "new": "However, there are exceptions, and treatment should be extended in cases of infection by Legionella, resistant GNB, or MRSA.",
+    "edits": [
+      [
+        99,
+        100,
+        99,
+        99
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u362",
+    "old": "Broadening the antimicrobial spectrum should follow, and risk factors for unusual pathogens reevaluated or the possibility of infection by fungi, mycobacteria, Nocardia , and other unusual pathogens reconsidered.",
+    "new": "Broadening the antimicrobial spectrum should follow, and risk factors for unusual pathogens reevaluated or the possibility of infection by fungi, mycobacteria, Nocardia, and other unusual pathogens reconsidered.",
+    "edits": [
+      [
+        168,
+        169,
+        168,
+        168
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u384",
+    "old": "More than 1.7 billion people (about 25% of the world population) are estimated to be infected with M tuberculosis .",
+    "new": "More than 1.7 billion people (about 25% of the world population) are estimated to be infected with M tuberculosis.",
+    "edits": [
+      [
+        113,
+        114,
+        113,
+        113
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u393",
+    "old": "Tuberculosis really only designates the disease caused by M tuberculosis , the main reservoir of which is humans.",
+    "new": "Tuberculosis really only designates the disease caused by M tuberculosis, the main reservoir of which is humans.",
+    "edits": [
+      [
+        72,
+        73,
+        72,
+        72
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u394",
+    "old": "A similar disease can occasionally be found due to infection with closely related mycobacteria, such as M bovis , M africanum , and M microti , which, in conjunction with M tuberculosis , are known as the Mycobacterium tuberculosis complex.",
+    "new": "A similar disease can occasionally be found due to infection with closely related mycobacteria, such as M bovis, M africanum, and M microti, which, in conjunction with M tuberculosis, are known as the Mycobacterium tuberculosis complex.",
+    "edits": [
+      [
+        111,
+        186,
+        111,
+        182
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u482",
+    "old": "Sputum samples must initially be examined by smear before and after concentrations and then cultured for M tuberculosis .",
+    "new": "Sputum samples must initially be examined by smear before and after concentrations and then cultured for M tuberculosis.",
+    "edits": [
+      [
+        119,
+        120,
+        119,
+        119
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u484",
+    "old": "Culture methods may require up to 6 weeks for growth, and therefore, many laboratories use radiometric procedures for the isolation and susceptibility testing of M tuberculosis .",
+    "new": "Culture methods may require up to 6 weeks for growth, and therefore, many laboratories use radiometric procedures for the isolation and susceptibility testing of M tuberculosis.",
+    "edits": [
+      [
+        176,
+        177,
+        176,
+        176
+      ]
+    ]
+  },
+  {
+    "chapter": "42",
+    "id": "u141",
+    "old": "Examples are walking speed , poor lower extremity performance , reduced physical activity , reduced muscle strength , poor memory , number of diseases , number of drug treatments , and many others.",
+    "new": "Examples are walking speed, poor lower extremity performance, reduced physical activity, reduced muscle strength, poor memory, number of diseases, number of drug treatments, and many others.",
+    "edits": [
+      [
+        26,
+        179,
+        26,
+        172
+      ]
+    ]
+  },
+  {
+    "chapter": "42",
+    "id": "u142",
+    "old": "Part of this first layer is also a dynamic dimension that is clinically observable, characterized by reduced functional reserve , impaired resilience to a number of stresses, and delayed and incomplete recovery after homeostatic perturbations, health instability, and impending deterioration of health and functional status.",
+    "new": "Part of this first layer is also a dynamic dimension that is clinically observable, characterized by reduced functional reserve, impaired resilience to a number of stresses, and delayed and incomplete recovery after homeostatic perturbations, health instability, and impending deterioration of health and functional status.",
+    "edits": [
+      [
+        127,
+        128,
+        127,
+        127
+      ]
+    ]
+  },
+  {
+    "chapter": "57",
+    "id": "u227",
+    "old": "Factors associated with cognitive impairment among patients with coronary artery disease include cardiac surgery, presence of an apolipoprotein E ( APOE ) ε4 allele, presence and degree of heart failure, use of concurrent anticholinergic medications, hormone disruptions (eg, thyroid), and elevated inflammatory biomarkers (eg, interleukin-6, C-reactive protein, brain-derived neurotrophic factor).",
+    "new": "Factors associated with cognitive impairment among patients with coronary artery disease include cardiac surgery, presence of an apolipoprotein E (APOE) ε4 allele, presence and degree of heart failure, use of concurrent anticholinergic medications, hormone disruptions (eg, thyroid), and elevated inflammatory biomarkers (eg, interleukin-6, C-reactive protein, brain-derived neurotrophic factor).",
+    "edits": [
+      [
+        147,
+        153,
+        147,
+        151
+      ]
+    ]
+  },
+  {
+    "chapter": "57",
+    "id": "u652",
+    "old": "The prion diseases are a group of rare fatal spongiform encephalopathies that result from mutations and polymorphisms in the prion protein gene ( PrP ), causing rapid neurodegeneration. [sic — the book’s own next sentence, p876, says these diseases may be sporadic, familial or infectious; inherited PrP gene mutations cause only the familial forms (10–15% of cases), and all forms result from accumulation of misfolded PrPSc (Harrison 22e, p.",
+    "new": "The prion diseases are a group of rare fatal spongiform encephalopathies that result from mutations and polymorphisms in the prion protein gene (PrP), causing rapid neurodegeneration. [sic — the book’s own next sentence, p876, says these diseases may be sporadic, familial or infectious; inherited PrP gene mutations cause only the familial forms (10–15% of cases), and all forms result from accumulation of misfolded PrPSc (Harrison 22e, p.",
+    "edits": [
+      [
+        145,
+        150,
+        145,
+        148
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u984",
+    "old": "Although some cases of younger-onset AD have strong links to the genes coding for APP and presenilin 1 ( PSEN1 ) and 2 ( PSEN2 ) proteins, many cases of late-onset AD are seen in individuals without any clear genetic predisposition.",
+    "new": "Although some cases of younger-onset AD have strong links to the genes coding for APP and presenilin 1 (PSEN1) and 2 (PSEN2) proteins, many cases of late-onset AD are seen in individuals without any clear genetic predisposition.",
+    "edits": [
+      [
+        104,
+        127,
+        104,
+        123
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u985",
+    "old": "A common polymorphism in the apolipoprotein E ( APOE ) gene is the major determinant of risk in families with late-onset AD.",
+    "new": "A common polymorphism in the apolipoprotein E (APOE) gene is the major determinant of risk in families with late-onset AD.",
+    "edits": [
+      [
+        47,
+        53,
+        47,
+        51
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1056",
+    "old": "Younger-onset patients include individuals with familial AD which accounts for between 1% and 5% of all AD cases and to date has been linked to mutations in the genes for the APP (gene name APP ) on chromosome 21, presenilin 1 (PS1; gene name PSEN1 ) on chromosome 14, and presenilin 2 (PS2; gene name PSEN2 ) on chromosome 1.",
+    "new": "Younger-onset patients include individuals with familial AD which accounts for between 1% and 5% of all AD cases and to date has been linked to mutations in the genes for the APP (gene name APP) on chromosome 21, presenilin 1 (PS1; gene name PSEN1) on chromosome 14, and presenilin 2 (PS2; gene name PSEN2) on chromosome 1.",
+    "edits": [
+      [
+        193,
+        308,
+        193,
+        305
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1062",
+    "old": "APOE maps to chromosome 19 in a cluster with the genes encoding translocase of outer mitochondrial membrane 40 ( TOMM40 ), apolipoprotein C1, and apolipoprotein C2.",
+    "new": "APOE maps to chromosome 19 in a cluster with the genes encoding translocase of outer mitochondrial membrane 40 (TOMM40), apolipoprotein C1, and apolipoprotein C2.",
+    "edits": [
+      [
+        112,
+        120,
+        112,
+        118
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1071",
+    "old": "In addition to APOE4 , more than 40 other polymorphisms have been associated with increased risk for late-onset AD.",
+    "new": "In addition to APOE4, more than 40 other polymorphisms have been associated with increased risk for late-onset AD.",
+    "edits": [
+      [
+        20,
+        21,
+        20,
+        20
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1138",
+    "old": "This observation was further strengthened by the fact that Aβ was the major component in plaques from both patients with Down syndrome and AD, and that its genesis was related to a gene ( APP ) located on chromosome 21, close to the obligate Down syndrome region.",
+    "new": "This observation was further strengthened by the fact that Aβ was the major component in plaques from both patients with Down syndrome and AD, and that its genesis was related to a gene (APP) located on chromosome 21, close to the obligate Down syndrome region.",
+    "edits": [
+      [
+        187,
+        192,
+        187,
+        190
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1146",
+    "old": "These genes include the presenilins (harboring familial AD-associated mutations), tau , and APOE .",
+    "new": "These genes include the presenilins (harboring familial AD-associated mutations), tau, and APOE.",
+    "edits": [
+      [
+        85,
+        97,
+        85,
+        95
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1285",
+    "old": "Testing for PSEN1 , PSEN2 , or APP genes should be reserved for specialists evaluating cases in which there is a suspicion for familial AD.",
+    "new": "Testing for PSEN1, PSEN2, or APP genes should be reserved for specialists evaluating cases in which there is a suspicion for familial AD.",
+    "edits": [
+      [
+        17,
+        26,
+        17,
+        24
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u687",
+    "old": "Type B is often associated with motor neuron disease, and the most common genetic mutation associated with familial FTD-ALS, C9orf72 , often shows type B changes.",
+    "new": "Type B is often associated with motor neuron disease, and the most common genetic mutation associated with familial FTD-ALS, C9orf72, often shows type B changes.",
+    "edits": [
+      [
+        132,
+        133,
+        132,
+        132
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u690",
+    "old": "In 1998 it was discovered that a mutation in the microtubule-associated protein tau ( MAPT ) gene was responsible for a familial form of FTD associated with Parkinson disease (FTDP-17) [sic — FTDP-17 is frontotemporal dementia with parkinsonism linked to chromosome 17 (Harrison 22e, p3487)].",
+    "new": "In 1998 it was discovered that a mutation in the microtubule-associated protein tau (MAPT) gene was responsible for a familial form of FTD associated with Parkinson disease (FTDP-17) [sic — FTDP-17 is frontotemporal dementia with parkinsonism linked to chromosome 17 (Harrison 22e, p3487)].",
+    "edits": [
+      [
+        85,
+        91,
+        85,
+        89
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u697",
+    "old": "A mutation in the progranulin ( GRN ) gene (only 1.7 Mb away from the tau gene) was identified in 2006.",
+    "new": "A mutation in the progranulin (GRN) gene (only 1.7 Mb away from the tau gene) was identified in 2006.",
+    "edits": [
+      [
+        31,
+        36,
+        31,
+        34
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u713",
+    "old": "Other isolated cases of FTLD-related mutations have been described, including in the valosin-containing protein gene ( VCP ), and charged multivesicular body protein 2B ( CHMP 2B ) genes.",
+    "new": "Other isolated cases of FTLD-related mutations have been described, including in the valosin-containing protein gene (VCP), and charged multivesicular body protein 2B (CHMP 2B) genes.",
+    "edits": [
+      [
+        118,
+        179,
+        118,
+        175
+      ]
+    ]
+  },
+  {
+    "chapter": "76",
+    "id": "u400",
+    "old": "After a median follow-up of 30 months, patients randomized to the exercise intervention experienced a 7% reduction in the primary end point of all-cause mortality or all-cause hospitalization, but the difference was not significant ( p = 0.13).",
+    "new": "After a median follow-up of 30 months, patients randomized to the exercise intervention experienced a 7% reduction in the primary end point of all-cause mortality or all-cause hospitalization, but the difference was not significant (p = 0.13).",
+    "edits": [
+      [
+        233,
+        234,
+        233,
+        233
+      ]
+    ]
+  },
+  {
+    "chapter": "76",
+    "id": "u401",
+    "old": "After adjusting for highly prognostic baseline characteristics, exercise was associated with an 11% reduction in the primary end point ( p = 0.03).",
+    "new": "After adjusting for highly prognostic baseline characteristics, exercise was associated with an 11% reduction in the primary end point (p = 0.03).",
+    "edits": [
+      [
+        136,
+        137,
+        136,
+        136
+      ]
+    ]
+  },
+  {
+    "chapter": "76",
+    "id": "u689",
+    "old": "However, hospitalizations for heart failure were reduced 17% among patients randomized to spironolactone ( p = 0.04).",
+    "new": "However, hospitalizations for heart failure were reduced 17% among patients randomized to spironolactone (p = 0.04).",
+    "edits": [
+      [
+        106,
+        107,
+        106,
+        106
+      ]
+    ]
+  },
+  {
+    "chapter": "77",
+    "id": "u274",
+    "old": "The recent CABANA (Catheter Ablation versus Antiarrhythmic Drug Therapy in Atrial Fibrillation) trial ( n = 2204 patients randomized to either catheter ablation or drug therapy) showed that catheter ablation was not superior to AADs for the primary endpoint of all cause of mortality, disabling stroke, serious bleeding, or cardiac arrest in 5 years.",
+    "new": "The recent CABANA (Catheter Ablation versus Antiarrhythmic Drug Therapy in Atrial Fibrillation) trial (n = 2204 patients randomized to either catheter ablation or drug therapy) showed that catheter ablation was not superior to AADs for the primary endpoint of all cause of mortality, disabling stroke, serious bleeding, or cardiac arrest in 5 years.",
+    "edits": [
+      [
+        103,
+        104,
+        103,
+        103
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u306",
+    "old": "Establishing airflow obstruction A reduced FEV1/FVC ratio establishes the presence of airflow obstruction .",
+    "new": "Establishing airflow obstruction A reduced FEV1/FVC ratio establishes the presence of airflow obstruction.",
+    "edits": [
+      [
+        105,
+        106,
+        105,
+        105
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u68",
+    "old": "Nocturnal use :",
+    "new": "Nocturnal use:",
+    "edits": [
+      [
+        13,
+        14,
+        13,
+        13
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u71",
+    "old": "Use with exertion :",
+    "new": "Use with exertion:",
+    "edits": [
+      [
+        17,
+        18,
+        17,
+        17
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u643",
+    "old": "As shown in Table 81-12 , Haemophilus influenzae, Moraxella catarrhalis , and Streptococcus pneumoniae are the most common, but Pseudomonas aeruginosa and enteric gram-negative bacteria and Staphylococcus aureus (including MRSA) are frequently isolated in more severe COPD and in residents of skilled nursing facilities and/or those who have received frequent courses of antibiotics; the contribution of atypical pathogens is more difficult to estimate accurately given the infrequency with which titers or accurate cultures are obtained.",
+    "new": "As shown in Table 81-12 , Haemophilus influenzae, Moraxella catarrhalis, and Streptococcus pneumoniae are the most common, but Pseudomonas aeruginosa and enteric gram-negative bacteria and Staphylococcus aureus (including MRSA) are frequently isolated in more severe COPD and in residents of skilled nursing facilities and/or those who have received frequent courses of antibiotics; the contribution of atypical pathogens is more difficult to estimate accurately given the infrequency with which titers or accurate cultures are obtained.",
+    "edits": [
+      [
+        71,
+        72,
+        71,
+        71
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u686",
+    "old": "Older adult residents of skilled nursing facilities, or those who have spent time in acute-care or subacute-rehab facilities within 90 days of exacerbation, and persons with severe airflow obstruction are more likely to be colonized with resistant organisms (methicillin-resistant Staphylococcus aureus , Pseudomonas aeruginosa , and multidrug-resistant gram-negative organisms).",
+    "new": "Older adult residents of skilled nursing facilities, or those who have spent time in acute-care or subacute-rehab facilities within 90 days of exacerbation, and persons with severe airflow obstruction are more likely to be colonized with resistant organisms (methicillin-resistant Staphylococcus aureus, Pseudomonas aeruginosa, and multidrug-resistant gram-negative organisms).",
+    "edits": [
+      [
+        302,
+        328,
+        302,
+        326
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u383",
+    "old": "Pelvic floor dyssynergia , though more common in younger women, can cause rectal outlet delay in older people ( Figure 87-2 ).",
+    "new": "Pelvic floor dyssynergia, though more common in younger women, can cause rectal outlet delay in older people ( Figure 87-2 ).",
+    "edits": [
+      [
+        24,
+        25,
+        24,
+        24
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u389",
+    "old": "Seven percent ( n = 1291) developed constipation over a 3-month period.",
+    "new": "Seven percent (n = 1291) developed constipation over a 3-month period.",
+    "edits": [
+      [
+        15,
+        16,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u414",
+    "old": "While older people are very susceptible to the constipating effects of opiate analgesia , a study of nursing home residents with persistent nonmalignant pain found that there was no increased rate of constipation in chronic opiate users over a 6-month period compared to those not taking opiates.",
+    "new": "While older people are very susceptible to the constipating effects of opiate analgesia, a study of nursing home residents with persistent nonmalignant pain found that there was no increased rate of constipation in chronic opiate users over a 6-month period compared to those not taking opiates.",
+    "edits": [
+      [
+        87,
+        88,
+        87,
+        87
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u546",
+    "old": "Newer approaches to preventing recurrence of symptomatic flare-ups of diverticular disease are use of mesalazine and Lactobacillus casei , separately or in combination.",
+    "new": "Newer approaches to preventing recurrence of symptomatic flare-ups of diverticular disease are use of mesalazine and Lactobacillus casei, separately or in combination.",
+    "edits": [
+      [
+        136,
+        137,
+        136,
+        136
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u784",
+    "old": "Bisacodyl is a useful alternative stimulant laxative to Senna .",
+    "new": "Bisacodyl is a useful alternative stimulant laxative to Senna.",
+    "edits": [
+      [
+        61,
+        62,
+        61,
+        61
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u854",
+    "old": "Most recently, an analysis including data from phase III trials in chronic idiopathic constipation and IBS-C with patients older than 65 years (451 patients of whom 287 were randomized to plecanatide ) showed that plecanatide improved stool consistency from baseline at week 12 and was well tolerated.",
+    "new": "Most recently, an analysis including data from phase III trials in chronic idiopathic constipation and IBS-C with patients older than 65 years (451 patients of whom 287 were randomized to plecanatide) showed that plecanatide improved stool consistency from baseline at week 12 and was well tolerated.",
+    "edits": [
+      [
+        199,
+        200,
+        199,
+        199
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u855",
+    "old": "Altered serotonin (5-HT) signaling may predispose to chronic constipation, and 5-HT4 agonists (eg, prucalopride ) have been shown to stimulate gastrointestinal motility and increase stool water content.",
+    "new": "Altered serotonin (5-HT) signaling may predispose to chronic constipation, and 5-HT4 agonists (eg, prucalopride) have been shown to stimulate gastrointestinal motility and increase stool water content.",
+    "edits": [
+      [
+        111,
+        112,
+        111,
+        111
+      ]
+    ]
   }
 ]
