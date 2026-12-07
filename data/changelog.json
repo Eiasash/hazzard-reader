@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v478",
+      "date": "2026-12-07",
+      "changes": [
+        "Revised 23 official explanations covering cardiology, infection and other internal medicine topics."
+      ]
+    },
+    {
       "version": "v477",
       "date": "2026-12-07",
       "changes": [
