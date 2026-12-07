@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v502",
+      "date": "07.12.2026",
+      "changes": [
+        "Explanations rewritten to teach: your missed, unsure and bad-marked practice questions"
+      ]
+    },
+    {
       "version": "v501",
       "date": "2026-12-07",
       "changes": [
