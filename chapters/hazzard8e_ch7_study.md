@@ -85,7 +85,7 @@ These questions test Israeli consent and end-of-life law. The newer links lead t
 
 **Advance care planning: essentials**
 
-- Of adults aged 60 or older who needed treatment decisions in their final days of life, about **70%** lacked decision-making capacity (Silveira 2010; Harrison 22e p78); the book words it as up to 70% of older adults losing capacity before death (<a href="?chapter=7#p111">p111</a>).
+- Of adults aged 60 or older who needed treatment decisions in their final days of life, about **70%** lacked decision-making capacity (Silveira 2010; Harrison 22e, page 78); the book words it as up to 70% of older adults losing capacity before death (<a href="?chapter=7#p111">p111</a>).
 
 - Individual advance care planning concepts can often be discussed in **5 minutes or less** (<a href="?chapter=7#p114">p114</a>).
 
