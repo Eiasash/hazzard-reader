@@ -49936,7 +49936,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Starting an exercise program can lower blood pressure and alter medication tolerance. **Advising patients to notify their clinician before starting allows individualized review of medications and potential dosage adjustments.**\n\n**A. Increase medication doses as physical fitness improves.** Improved fitness and aerobic training tend to lower blood pressure rather than create a routine need for higher medication doses.\n**B. Reduce medication doses based on intended walking time.** Planned walking duration alone does not predict individual hemodynamic responses or drug tolerance, and the chapter gives no automatic dose-reduction formula.\n**C. Notify her clinician to review medications and dosages.** Hazzard notes that patients should inform their health care provider when starting exercise because adjustments in medications or dosages may be necessary and the program can be tailored safely.\n**D. Replace her medications with exercise once fitness improves.** Exercise complements antihypertensive therapy and should not be assumed to replace prescribed medications without clinical reassessment.\n\nReference · Hazzard 8e, pp. 809, 814, Hypertension and Risks Associated with Exercise.",
+    "explanation": "Exercise is part of treating both hypertension and chronic kidney disease (CKD), not a hazard to avoid: people with CKD are advised to do moderate-intensity physical activity for a cumulative 150 minutes a week, or to a level compatible with their cardiovascular and physical tolerance, and to avoid sedentary behavior. Aerobic training lowers blood pressure, by 4 to 10 mm Hg systolic and 3 to 8 mm Hg diastolic in stage 1 hypertension and by about 5 mm Hg systolic on average in adults with hypertension, which in direct comparisons is almost the same fall as with an antihypertensive drug. **Patients should tell their clinician before starting an exercise program, because adjustments in medications or dosages may be necessary and the program can be tailored to them.** Asymptomatic people planning moderate-intensity activity do not need screening first; the rule is start low and go slow.\n\nSeveral medications, CKD and hypertension, and a new walking program: the walking will itself lower her blood pressure, so the antihypertensive regimen may need review as her fitness grows. The clinician, not the planned schedule, decides whether doses change.\n\n**A. Increase doses as fitness improves.** Reversed. Training lowers blood pressure, so if anything doses may need to come down; fitness gives no reason to raise them. Raising a dose answers pressures that stay above target at review, whatever her fitness.\n**B. Reduce doses by planned walking time.** This gets the likely direction right but not the method: how far pressure falls depends on the starting level and on how well the program works, so any change is made by the clinician on measured pressures, not by the minutes she plans to walk.\n**C. Notify her clinician.** This is the recommended preparation: the clinician can adjust medications or dosages if needed, tailor the program to her abilities, and remain a source of ongoing support and encouragement.\n**D. Replace medications with exercise.** Exercise adds to drug treatment; an average fall of about 5 mm Hg systolic does not replace a multidrug regimen, and stopping drugs is a clinician's decision made on measured pressures. Nonpharmacologic treatment (weight loss, a low-sodium diet, exercise) is especially appealing in older adults with mild to moderate hypertension.\n\nTrap: CKD is not a reason to avoid exercise; physical activity is recommended in CKD, at a level matched to cardiovascular and physical tolerance.\n\nReference · Hazzard 8e, pp. 809, 813–814. Harrison 22e, pp. 2137, 2142. KDIGO 2024 CKD guideline, recommendation 3.2.2.1.",
     "ref": "Hazzard 8e (marked) · p. 814, Starting exercise",
     "images": [],
     "topic": 36,
@@ -49959,34 +49959,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase medication doses as physical fitness improves.** Improved fitness and aerobic training tend to lower blood pressure rather than create a routine need for higher medication doses."
+          "body": ". Increase doses as fitness improves.** Reversed. Training lowers blood pressure, so if anything doses may need to come down; fitness gives no reason to raise them. Raising a dose answers pressures that stay above target at review, whatever her fitness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce medication doses based on intended walking time.** Planned walking duration alone does not predict individual hemodynamic responses or drug tolerance, and the chapter gives no automatic dose-reduction formula."
+          "body": ". Reduce doses by planned walking time.** This gets the likely direction right but not the method: how far pressure falls depends on the starting level and on how well the program works, so any change is made by the clinician on measured pressures, not by the minutes she plans to walk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Notify her clinician to review medications and dosages.** Hazzard notes that patients should inform their health care provider when starting exercise because adjustments in medications or dosages may be necessary and the program can be tailored safely."
+          "body": ". Notify her clinician.** This is the recommended preparation: the clinician can adjust medications or dosages if needed, tailor the program to her abilities, and remain a source of ongoing support and encouragement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace her medications with exercise once fitness improves.** Exercise complements antihypertensive therapy and should not be assumed to replace prescribed medications without clinical reassessment."
+          "body": ". Replace medications with exercise.** Exercise adds to drug treatment; an average fall of about 5 mm Hg systolic does not replace a multidrug regimen, and stopping drugs is a clinician's decision made on measured pressures. Nonpharmacologic treatment (weight loss, a low-sodium diet, exercise) is especially appealing in older adults with mild to moderate hypertension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Starting an exercise program can lower blood pressure and alter medication tolerance. **Advising patients to notify their clinician before starting allows individualized review of medications and potential dosage adjustments.**\n"
+        "text": "Exercise is part of treating both hypertension and chronic kidney disease (CKD), not a hazard to avoid: people with CKD are advised to do moderate-intensity physical activity for a cumulative 150 minutes a week, or to a level compatible with their cardiovascular and physical tolerance, and to avoid sedentary behavior. Aerobic training lowers blood pressure, by 4 to 10 mm Hg systolic and 3 to 8 mm Hg diastolic in stage 1 hypertension and by about 5 mm Hg systolic on average in adults with hypertension, which in direct comparisons is almost the same fall as with an antihypertensive drug. **Patients should tell their clinician before starting an exercise program, because adjustments in medications or dosages may be necessary and the program can be tailored to them.** Asymptomatic people planning moderate-intensity activity do not need screening first; the rule is start low and go slow.\n\nSeveral medications, CKD and hypertension, and a new walking program: the walking will itself lower her blood pressure, so the antihypertensive regimen may need review as her fitness grows. The clinician, not the planned schedule, decides whether doses change.\n"
       },
       {
         "options": [
@@ -50009,7 +50009,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 809, 814, Hypertension and Risks Associated with Exercise."
+        "text": "\nTrap: CKD is not a reason to avoid exercise; physical activity is recommended in CKD, at a level matched to cardiovascular and physical tolerance.\n\nReference · Hazzard 8e, pp. 809, 813–814. Harrison 22e, pp. 2137, 2142. KDIGO 2024 CKD guideline, recommendation 3.2.2.1."
       }
     ],
     "content_changed": true
@@ -83572,7 +83572,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Acetaminophen gave little or no benefit over placebo in some analyses, but it may still play a role in osteoarthritis (OA) for short treatment durations or when contraindications preclude oral or topical nonsteroidal anti-inflammatory drugs (NSAIDs).\n\n**Hazzard gives a maximum daily dose of 3 g and recommends regular monitoring for hepatotoxicity with prolonged use, so 1 g three times daily with assessment of benefit and liver monitoring fits.**\n\n**A. 1 g every six hours with monitoring.** This totals 4 g daily, above the 3 g/day maximum.\n**B. 1 g three times daily without monitoring.** The dose fits, but prolonged use calls for regular monitoring for hepatotoxicity.\n**C. 1 g three times daily with benefit assessment and monitoring.** This respects the 3 g/day maximum and the monitoring advice, and the small benefit of acetaminophen justifies checking that it helps.\n**D. 1 g every six hours without monitoring.** This exceeds the 3 g/day maximum and omits monitoring.\n\nReference · Hazzard 8e, p. 787.",
+    "explanation": "Acetaminophen helps little in osteoarthritis: some meta-analyses found it no better than placebo, others found minimal pain improvement that may be outweighed by its side effects. It still has a role for short courses or when contraindications rule out oral or topical NSAIDs, and whether it helps is worth checking. **For regular use in osteoarthritis the maximum is 3 g a day in divided doses, with regular monitoring for hepatotoxicity during prolonged use, especially at that maximum.** The general adult ceiling is 4,000 mg a day (2,000 to 3,000 mg with hepatic impairment or a history of alcohol use). Potent opioids such as oxycodone are poorly tolerated in older adults (constipation, urinary retention, confusion, sedation, falls) and, if used, are given at the lowest dose for the shortest time.\n\nDrowsiness on oxycodone at 84 is that sedation, so the opioid is being reduced; with oral NSAIDs unsuitable, acetaminophen is the nonopioid left. “Prolonged period” triggers the monitoring rule, and 1 g three times daily lands exactly on the 3 g maximum. “No liver disease” spares her the lower hepatic ceiling, not the monitoring.\n\n**A. Four grams a day with monitoring.** One gram every six hours is 4 g a day, the general adult ceiling, so it looks safe in a woman without liver disease. For prolonged regular osteoarthritis treatment the maximum is 3 g, and monitoring does not license a higher dose.\n**B. Three grams a day without monitoring.** The dose respects the 3 g maximum, but prolonged regular use at the maximum dose is exactly when hepatotoxicity monitoring is recommended. The monitoring rule attaches to prolonged regular use, not to a short episodic course.\n**C. Three grams a day with benefit check and monitoring.** One gram three times daily stays at the 3 g maximum, liver monitoring answers the prolonged-use rule, and checking benefit answers the small effect of acetaminophen in osteoarthritis.\n**D. Four grams a day without monitoring.** Both errors at once: 4 g exceeds the 3 g maximum for regular osteoarthritis treatment, and prolonged use at a maximum dose is when monitoring is recommended. Assessing benefit repairs neither.\n\nTrap: 4 g a day is the familiar adult ceiling; for prolonged regular osteoarthritis treatment it is 3 g, and staying under a ceiling does not replace liver monitoring.\n\nReference · Hazzard 8e, pp. 787–788, 1062. Harrison 22e, pp. 81, 2670. ACR/Arthritis Foundation osteoarthritis guideline, 2019.\n\nKey note: The book says the FDA has reduced the maximum daily dose of acetaminophen to 3 g/day; its own pain chapter gives a 4,000 mg maximum total daily dose, and Harrison calls 3 g an FDA recommendation. The 3 g osteoarthritis maximum is the ACR/Arthritis Foundation figure.",
     "ref": "Hazzard Ch 52 — OSTEOARTHRITIS",
     "images": [],
     "topic": 14,
@@ -83593,34 +83593,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 1 g every six hours with monitoring.** This totals 4 g daily, above the 3 g/day maximum."
+          "body": ". Four grams a day with monitoring.** One gram every six hours is 4 g a day, the general adult ceiling, so it looks safe in a woman without liver disease. For prolonged regular osteoarthritis treatment the maximum is 3 g, and monitoring does not license a higher dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 1 g three times daily without monitoring.** The dose fits, but prolonged use calls for regular monitoring for hepatotoxicity."
+          "body": ". Three grams a day without monitoring.** The dose respects the 3 g maximum, but prolonged regular use at the maximum dose is exactly when hepatotoxicity monitoring is recommended. The monitoring rule attaches to prolonged regular use, not to a short episodic course."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 1 g three times daily with benefit assessment and monitoring.** This respects the 3 g/day maximum and the monitoring advice, and the small benefit of acetaminophen justifies checking that it helps."
+          "body": ". Three grams a day with benefit check and monitoring.** One gram three times daily stays at the 3 g maximum, liver monitoring answers the prolonged-use rule, and checking benefit answers the small effect of acetaminophen in osteoarthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 1 g every six hours without monitoring.** This exceeds the 3 g/day maximum and omits monitoring."
+          "body": ". Four grams a day without monitoring.** Both errors at once: 4 g exceeds the 3 g maximum for regular osteoarthritis treatment, and prolonged use at a maximum dose is when monitoring is recommended. Assessing benefit repairs neither."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Acetaminophen gave little or no benefit over placebo in some analyses, but it may still play a role in osteoarthritis (OA) for short treatment durations or when contraindications preclude oral or topical nonsteroidal anti-inflammatory drugs (NSAIDs).\n\n**Hazzard gives a maximum daily dose of 3 g and recommends regular monitoring for hepatotoxicity with prolonged use, so 1 g three times daily with assessment of benefit and liver monitoring fits.**\n"
+        "text": "Acetaminophen helps little in osteoarthritis: some meta-analyses found it no better than placebo, others found minimal pain improvement that may be outweighed by its side effects. It still has a role for short courses or when contraindications rule out oral or topical NSAIDs, and whether it helps is worth checking. **For regular use in osteoarthritis the maximum is 3 g a day in divided doses, with regular monitoring for hepatotoxicity during prolonged use, especially at that maximum.** The general adult ceiling is 4,000 mg a day (2,000 to 3,000 mg with hepatic impairment or a history of alcohol use). Potent opioids such as oxycodone are poorly tolerated in older adults (constipation, urinary retention, confusion, sedation, falls) and, if used, are given at the lowest dose for the shortest time.\n\nDrowsiness on oxycodone at 84 is that sedation, so the opioid is being reduced; with oral NSAIDs unsuitable, acetaminophen is the nonopioid left. “Prolonged period” triggers the monitoring rule, and 1 g three times daily lands exactly on the 3 g maximum. “No liver disease” spares her the lower hepatic ceiling, not the monitoring.\n"
       },
       {
         "options": [
@@ -83643,7 +83643,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 787."
+        "text": "\nTrap: 4 g a day is the familiar adult ceiling; for prolonged regular osteoarthritis treatment it is 3 g, and staying under a ceiling does not replace liver monitoring.\n\nReference · Hazzard 8e, pp. 787–788, 1062. Harrison 22e, pp. 81, 2670. ACR/Arthritis Foundation osteoarthritis guideline, 2019.\n\nKey note: The book says the FDA has reduced the maximum daily dose of acetaminophen to 3 g/day; its own pain chapter gives a 4,000 mg maximum total daily dose, and Harrison calls 3 g an FDA recommendation. The 3 g osteoarthritis maximum is the ACR/Arthritis Foundation figure."
       }
     ]
   },
@@ -252957,7 +252957,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Defining fracture risk solely by a T-score of −2.5 misses the majority of older adults who sustain hip fractures. **Combine BMD with clinical risk factors and follow patients with osteopenia for further bone loss while promoting bone-healthy measures.**\n\n**A. Diagnose with biochemical turnover markers.** Bone-turnover markers are not recommended for screening or diagnosing osteoporosis because values overlap widely across BMD levels.\n**B. Repeat central DXA every 6 months.** Usually 2 years between DXA measurements are necessary to obtain accurate and valuable information on BMD change.\n**C. Combine BMD with clinical factors and monitor osteopenia.** Assessing age, falls, and other clinical risk factors alongside BMD—and following osteopenic patients—captures risk missed by the −2.5 cutoff alone.\n**D. Weight BMD more heavily than age.** Age is a much more significant determinant of fracture risk than BMD; at the same T-score, 10-year fracture probability is more than twice as high at age 80 as at age 50.\n\nReference · Hazzard 8e, pp. 759, 769–771.",
+    "explanation": "A T-score counts standard deviations from the young-adult mean, and fracture risk climbs as it falls: in pooled cohort studies each 1-SD fall raised risk about 1.5-fold for fractures overall, 2.3-fold when spine density predicted vertebral fracture and 2.6-fold when hip density predicted hip fracture. Yet more than half of hip fractures occur at T-scores better than −2.5 (54% in the Study of Osteoporotic Fractures), because age, prior fracture, falls and bone quality carry risk that density does not measure. **Fracture risk is judged by combining BMD with clinical risk factors, age above all, and people with osteopenia are followed for further bone loss.**\n\nThe stem sets a steep per-SD gradient against a majority of hip fractures above the −2.5 cut-off: a threshold alone misses most people who will fracture, so risk is estimated from density plus clinical factors, and osteopenia leads to follow-up, not discharge.\n\n**A. Turnover markers instead of DXA.** Markers often lie within the normal range in osteoporosis and overlap widely between high and low bone density, so they are not recommended for screening or diagnosis. They monitor an individual's response to treatment and can be rechecked as early as 6 weeks after starting an antiresorptive.\n**B. DXA every six months.** Too short to see a real change: a change must exceed about 3% at the spine or 6% at the hip to count in one person, so scans are usually repeated about every 2 years, for osteopenia follow-up or treatment response.\n**C. BMD plus clinical risk factors, follow osteopenia.** This is the lesson of the observation: absolute risk comes from density together with age, prior fracture and falls, and an osteopenic T-score earns follow-up for bone loss and bone-healthy measures, not reassurance.\n**D. Weight the T-score above age.** Reversed: age is a much more significant determinant of fracture risk than BMD. At the same T-score, the 10-year fracture probability at 80 is more than twice that at 50, because risk rises with age independently of density.\n\nTrap: in an older adult a T-score better than −2.5 is not reassurance.\n\nReference · Hazzard 8e, pp. 759, 769–772, Figure 51-7. Harrison 22e, pp. 3291, 3297, 3299, 3310. Marshall, BMJ 1996. Kanis, Osteoporos Int 2001.\n\nKey note: The book states that a woman's fracture risk approximately doubles per standard deviation below peak bone mass; a gradient of that size applies to site-specific prediction, while for fractures overall it is about 1.5-fold.",
     "ref": "Hazzard 8e Ch 51 · p759",
     "images": [],
     "topic": 15,
@@ -252980,34 +252980,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diagnose with biochemical turnover markers.** Bone-turnover markers are not recommended for screening or diagnosing osteoporosis because values overlap widely across BMD levels."
+          "body": ". Turnover markers instead of DXA.** Markers often lie within the normal range in osteoporosis and overlap widely between high and low bone density, so they are not recommended for screening or diagnosis. They monitor an individual's response to treatment and can be rechecked as early as 6 weeks after starting an antiresorptive."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repeat central DXA every 6 months.** Usually 2 years between DXA measurements are necessary to obtain accurate and valuable information on BMD change."
+          "body": ". DXA every six months.** Too short to see a real change: a change must exceed about 3% at the spine or 6% at the hip to count in one person, so scans are usually repeated about every 2 years, for osteopenia follow-up or treatment response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Combine BMD with clinical factors and monitor osteopenia.** Assessing age, falls, and other clinical risk factors alongside BMD—and following osteopenic patients—captures risk missed by the −2.5 cutoff alone."
+          "body": ". BMD plus clinical risk factors, follow osteopenia.** This is the lesson of the observation: absolute risk comes from density together with age, prior fracture and falls, and an osteopenic T-score earns follow-up for bone loss and bone-healthy measures, not reassurance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weight BMD more heavily than age.** Age is a much more significant determinant of fracture risk than BMD; at the same T-score, 10-year fracture probability is more than twice as high at age 80 as at age 50."
+          "body": ". Weight the T-score above age.** Reversed: age is a much more significant determinant of fracture risk than BMD. At the same T-score, the 10-year fracture probability at 80 is more than twice that at 50, because risk rises with age independently of density."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Defining fracture risk solely by a T-score of −2.5 misses the majority of older adults who sustain hip fractures. **Combine BMD with clinical risk factors and follow patients with osteopenia for further bone loss while promoting bone-healthy measures.**\n"
+        "text": "A T-score counts standard deviations from the young-adult mean, and fracture risk climbs as it falls: in pooled cohort studies each 1-SD fall raised risk about 1.5-fold for fractures overall, 2.3-fold when spine density predicted vertebral fracture and 2.6-fold when hip density predicted hip fracture. Yet more than half of hip fractures occur at T-scores better than −2.5 (54% in the Study of Osteoporotic Fractures), because age, prior fracture, falls and bone quality carry risk that density does not measure. **Fracture risk is judged by combining BMD with clinical risk factors, age above all, and people with osteopenia are followed for further bone loss.**\n\nThe stem sets a steep per-SD gradient against a majority of hip fractures above the −2.5 cut-off: a threshold alone misses most people who will fracture, so risk is estimated from density plus clinical factors, and osteopenia leads to follow-up, not discharge.\n"
       },
       {
         "options": [
@@ -253030,7 +253030,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 759, 769–771."
+        "text": "\nTrap: in an older adult a T-score better than −2.5 is not reassurance.\n\nReference · Hazzard 8e, pp. 759, 769–772, Figure 51-7. Harrison 22e, pp. 3291, 3297, 3299, 3310. Marshall, BMJ 1996. Kanis, Osteoporos Int 2001.\n\nKey note: The book states that a woman's fracture risk approximately doubles per standard deviation below peak bone mass; a gradient of that size applies to site-specific prediction, while for fractures overall it is about 1.5-fold."
       }
     ],
     "content_changed": true
@@ -253051,7 +253051,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "While adequate daily vitamin D has a role in osteoporosis and sarcopenia management, very large intermittent boluses produce adverse outcomes. **High-dose bolus vitamin D regimens (500,000 IU/year or 60,000 IU/month) consistently increase the risk of falls, with trends toward increased fractures.**\n\n**A. Increased fall risk and fracture trend.** Bolus megadoses have consistently been shown to increase falls and show trends toward higher fracture rates, so daily dosing of 1,000 to 4,000 IU is recommended outside loading for frank deficiency.\n**B. Impaired intestinal calcium absorption.** Vitamin D deficiency—not vitamin D administration—reduces intestinal calcium absorption.\n**C. Osteoclast inhibition and jaw osteonecrosis.** Osteonecrosis of the jaw is a rare complication of long-term antiresorptive drugs such as bisphosphonates and denosumab, not vitamin D.\n**D. Over-suppressed remodeling and atypical femoral fractures.** Atypical femoral fractures are associated with prolonged antiresorptive therapy rather than bolus vitamin D.\n\nReference · Hazzard 8e, pp. 767, 772–773, 776–777.",
+    "explanation": "Vitamin D is meant to be taken daily: maintenance is 1,000 to 4,000 IU of cholecalciferol a day (or 800 IU a day after repletion), and frank deficiency (30 nmol/L or less) first gets a 50,000 IU loading dose. Very large doses spaced far apart behave differently. In women aged 70 or older, one oral dose of 500,000 IU each autumn or winter increased falls (rate ratio 1.15) and fractures (rate ratio 1.26) against placebo, the excess falls greatest in the first 3 months after dosing; in adults aged 70 or older with a prior fall, 60,000 IU monthly produced more fallers than 24,000 IU monthly (66.9% vs 47.9%). **Large intermittent bolus doses of vitamin D (500,000 IU a year or 60,000 IU a month) increase falls and can increase fractures, so daily lower doses are preferred.**\n\nThe stem asks why the two bolus regimens are avoided: because of a clinical harm seen in trials, not a calcium-absorption mechanism or an antiresorptive complication.\n\n**A. More falls, fractures trending up.** This is the harm the bolus trials showed: falls rose with both regimens and fractures with the annual dose, which is why maintenance is daily.\n**B. Impaired calcium absorption.** Reversed: active vitamin D (1,25-dihydroxyvitamin D) raises the efficiency of intestinal calcium absorption, and deficiency is what lets remodeling, bone loss and fractures rise. Poor absorption points to deficiency or malabsorption, not to a large dose.\n**C. Osteoclast inhibition and jaw osteonecrosis.** Jaw osteonecrosis, exposed necrotic maxillofacial bone not healing within 8 weeks, complicates longer-term antiresorptives (bisphosphonates, denosumab), usually after a dental extraction. It describes an antiresorptive, not vitamin D.\n**D. Oversuppressed remodeling and atypical femoral fractures.** Atypical femoral fractures, subtrochanteric or shaft stress fractures often heralded by thigh or groin pain, are the other complication of longer-term antiresorptives; they fit years of a bisphosphonate, not vitamin D.\n\nTrap: the 50,000 IU loading dose is not one of these regimens; it repletes frank deficiency (for example 50,000 IU weekly for 3 to 12 weeks) and is followed by daily maintenance.\n\nReference · Hazzard 8e, pp. 759, 773, 777. Harrison 22e, pp. 3262, 3269, 3271, 3295, 3304, 3884. Sanders, JAMA 2010. Bischoff-Ferrari, JAMA Intern Med 2016. Endocrine Society vitamin D guideline, 2024.\n\nKey note: The book calls the fracture effect of these regimens a trend; in the annual 500,000 IU trial the fracture increase was statistically significant (rate ratio 1.26, 95% CI 1.00 to 1.59).",
     "ref": "Hazzard 8e Ch 51 · p773",
     "images": [],
     "topic": 15,
@@ -253066,34 +253066,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased fall risk and fracture trend.** Bolus megadoses have consistently been shown to increase falls and show trends toward higher fracture rates, so daily dosing of 1,000 to 4,000 IU is recommended outside loading for frank deficiency."
+          "body": ". More falls, fractures trending up.** This is the harm the bolus trials showed: falls rose with both regimens and fractures with the annual dose, which is why maintenance is daily."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Impaired intestinal calcium absorption.** Vitamin D deficiency—not vitamin D administration—reduces intestinal calcium absorption."
+          "body": ". Impaired calcium absorption.** Reversed: active vitamin D (1,25-dihydroxyvitamin D) raises the efficiency of intestinal calcium absorption, and deficiency is what lets remodeling, bone loss and fractures rise. Poor absorption points to deficiency or malabsorption, not to a large dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Osteoclast inhibition and jaw osteonecrosis.** Osteonecrosis of the jaw is a rare complication of long-term antiresorptive drugs such as bisphosphonates and denosumab, not vitamin D."
+          "body": ". Osteoclast inhibition and jaw osteonecrosis.** Jaw osteonecrosis, exposed necrotic maxillofacial bone not healing within 8 weeks, complicates longer-term antiresorptives (bisphosphonates, denosumab), usually after a dental extraction. It describes an antiresorptive, not vitamin D."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Over-suppressed remodeling and atypical femoral fractures.** Atypical femoral fractures are associated with prolonged antiresorptive therapy rather than bolus vitamin D."
+          "body": ". Oversuppressed remodeling and atypical femoral fractures.** Atypical femoral fractures, subtrochanteric or shaft stress fractures often heralded by thigh or groin pain, are the other complication of longer-term antiresorptives; they fit years of a bisphosphonate, not vitamin D."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "While adequate daily vitamin D has a role in osteoporosis and sarcopenia management, very large intermittent boluses produce adverse outcomes. **High-dose bolus vitamin D regimens (500,000 IU/year or 60,000 IU/month) consistently increase the risk of falls, with trends toward increased fractures.**\n"
+        "text": "Vitamin D is meant to be taken daily: maintenance is 1,000 to 4,000 IU of cholecalciferol a day (or 800 IU a day after repletion), and frank deficiency (30 nmol/L or less) first gets a 50,000 IU loading dose. Very large doses spaced far apart behave differently. In women aged 70 or older, one oral dose of 500,000 IU each autumn or winter increased falls (rate ratio 1.15) and fractures (rate ratio 1.26) against placebo, the excess falls greatest in the first 3 months after dosing; in adults aged 70 or older with a prior fall, 60,000 IU monthly produced more fallers than 24,000 IU monthly (66.9% vs 47.9%). **Large intermittent bolus doses of vitamin D (500,000 IU a year or 60,000 IU a month) increase falls and can increase fractures, so daily lower doses are preferred.**\n\nThe stem asks why the two bolus regimens are avoided: because of a clinical harm seen in trials, not a calcium-absorption mechanism or an antiresorptive complication.\n"
       },
       {
         "options": [
@@ -253116,7 +253116,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 767, 772–773, 776–777."
+        "text": "\nTrap: the 50,000 IU loading dose is not one of these regimens; it repletes frank deficiency (for example 50,000 IU weekly for 3 to 12 weeks) and is followed by daily maintenance.\n\nReference · Hazzard 8e, pp. 759, 773, 777. Harrison 22e, pp. 3262, 3269, 3271, 3295, 3304, 3884. Sanders, JAMA 2010. Bischoff-Ferrari, JAMA Intern Med 2016. Endocrine Society vitamin D guideline, 2024.\n\nKey note: The book calls the fracture effect of these regimens a trend; in the annual 500,000 IU trial the fracture increase was statistically significant (rate ratio 1.26, 95% CI 1.00 to 1.59)."
       }
     ],
     "sourceOptionOrder": true,
@@ -265375,7 +265375,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Pain from an uncomplicated osteoporotic vertebral compression fracture gradually improves over several weeks and typically resolves in 4 to 6 weeks. **Persistent severe pain beyond the expected healing period suggests additional fractures or an alternative diagnosis.**\n\n**A. Evaluate for another fracture or alternative cause.** Ongoing severe pain after the expected 4- to 6-week healing window warrants reassessment for a new fracture or another underlying etiology.\n**B. Pain worsens during healing.** Uncomplicated compression fracture pain normally improves progressively over several weeks rather than worsening.\n**C. Prior fracture reduces future risk.** A vertebral fracture increases the risk of subsequent vertebral and nonvertebral fractures, with over 20% sustaining another fracture within 5 years.\n**D. Normal neurologic exam excludes another fracture.** Neurologic signs are rare in osteoporotic compression fractures, so a normal neurologic examination does not rule out a second fracture.\n\nReference · Hazzard 8e, p. 1631.",
+    "explanation": "Pain from an uncomplicated osteoporotic vertebral compression fracture is worse with any movement and then gradually improves over the next several weeks, typically resolving in 4 to 6 weeks; another estimate puts improvement within 6 to 8 weeks of conservative therapy, with up to 40% developing chronic pain. **Severe pain that persists beyond the expected period of healing may mean an additional fracture or an alternative diagnosis, and is re-evaluated rather than waited out.** A vertebral fracture raises the risk of further vertebral and hip fractures: more than 20% of patients have another fracture within 5 years. Vertebral augmentation is not the default answer to lingering pain: in acutely painful fractures vertebroplasty gave no clinically significant benefit over placebo whatever the duration of pain, and routine augmentation is not supported.\n\nEight weeks of severe pain is past the 4 to 6 weeks in which uncomplicated fracture pain usually settles. That points to two things to look for: a new fracture, which is likely after a first one, and another cause; severe persistent pain with a normal lumbar, sacral and hip examination and no root weakness is evaluated thoroughly for a neoplasm or infection.\n\n**A. Evaluate for another fracture or another cause.** This reads the timeline correctly: pain that should be settling but is still severe may come from a new fracture or a different disease, which is looked for before the pain is put down to slow healing.\n**B. Pain worsens during healing.** Reversed: pain, and muscle spasm if present, gradually improves over several weeks. Worsening pain is itself a prompt to look for a new fracture or another cause.\n**C. A prior fracture lowers later risk.** Reversed: the first fracture greatly increases the risk of further fractures, especially in the first year, and more than 20% fracture again within 5 years. That is why antiresorptive therapy follows an osteoporotic vertebral fracture.\n**D. Normal neurologic exam excludes a new fracture.** Osteoporotic compression fractures do not dislocate, so neurologic signs are rare and patients with them should have no neurologic abnormalities; a normal examination therefore says nothing against a second fracture. New dermatomal sensory loss, focal weakness or clonus would instead suggest retropulsed bone fragments needing urgent MRI or CT.\n\nTrap: improvement can take several months, but severe pain that has not eased by the expected healing period is re-evaluated, not put down to slow healing.\n\nReference · Hazzard 8e, pp. 770, 1631, 1635, 1638. Harrison 22e, pp. 128, 3292, 3310. ASBMR vertebral augmentation task force, 2019.\n\nKey note: The book suggests moving on to vertebroplasty or kyphoplasty when severe pain persists despite conservative management and is thought to arise from the fracture; placebo-controlled trials do not support routine augmentation.",
     "ref": "Hazzard 8e Ch 102 - p1631",
     "images": [],
     "topic": 55,
@@ -265398,34 +265398,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Evaluate for another fracture or alternative cause.** Ongoing severe pain after the expected 4- to 6-week healing window warrants reassessment for a new fracture or another underlying etiology."
+          "body": ". Evaluate for another fracture or another cause.** This reads the timeline correctly: pain that should be settling but is still severe may come from a new fracture or a different disease, which is looked for before the pain is put down to slow healing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pain worsens during healing.** Uncomplicated compression fracture pain normally improves progressively over several weeks rather than worsening."
+          "body": ". Pain worsens during healing.** Reversed: pain, and muscle spasm if present, gradually improves over several weeks. Worsening pain is itself a prompt to look for a new fracture or another cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prior fracture reduces future risk.** A vertebral fracture increases the risk of subsequent vertebral and nonvertebral fractures, with over 20% sustaining another fracture within 5 years."
+          "body": ". A prior fracture lowers later risk.** Reversed: the first fracture greatly increases the risk of further fractures, especially in the first year, and more than 20% fracture again within 5 years. That is why antiresorptive therapy follows an osteoporotic vertebral fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Normal neurologic exam excludes another fracture.** Neurologic signs are rare in osteoporotic compression fractures, so a normal neurologic examination does not rule out a second fracture."
+          "body": ". Normal neurologic exam excludes a new fracture.** Osteoporotic compression fractures do not dislocate, so neurologic signs are rare and patients with them should have no neurologic abnormalities; a normal examination therefore says nothing against a second fracture. New dermatomal sensory loss, focal weakness or clonus would instead suggest retropulsed bone fragments needing urgent MRI or CT."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Pain from an uncomplicated osteoporotic vertebral compression fracture gradually improves over several weeks and typically resolves in 4 to 6 weeks. **Persistent severe pain beyond the expected healing period suggests additional fractures or an alternative diagnosis.**\n"
+        "text": "Pain from an uncomplicated osteoporotic vertebral compression fracture is worse with any movement and then gradually improves over the next several weeks, typically resolving in 4 to 6 weeks; another estimate puts improvement within 6 to 8 weeks of conservative therapy, with up to 40% developing chronic pain. **Severe pain that persists beyond the expected period of healing may mean an additional fracture or an alternative diagnosis, and is re-evaluated rather than waited out.** A vertebral fracture raises the risk of further vertebral and hip fractures: more than 20% of patients have another fracture within 5 years. Vertebral augmentation is not the default answer to lingering pain: in acutely painful fractures vertebroplasty gave no clinically significant benefit over placebo whatever the duration of pain, and routine augmentation is not supported.\n\nEight weeks of severe pain is past the 4 to 6 weeks in which uncomplicated fracture pain usually settles. That points to two things to look for: a new fracture, which is likely after a first one, and another cause; severe persistent pain with a normal lumbar, sacral and hip examination and no root weakness is evaluated thoroughly for a neoplasm or infection.\n"
       },
       {
         "options": [
@@ -265448,7 +265448,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1631."
+        "text": "\nTrap: improvement can take several months, but severe pain that has not eased by the expected healing period is re-evaluated, not put down to slow healing.\n\nReference · Hazzard 8e, pp. 770, 1631, 1635, 1638. Harrison 22e, pp. 128, 3292, 3310. ASBMR vertebral augmentation task force, 2019.\n\nKey note: The book suggests moving on to vertebroplasty or kyphoplasty when severe pain persists despite conservative management and is thought to arise from the fracture; placebo-controlled trials do not support routine augmentation."
       }
     ],
     "content_changed": true
