@@ -1997,7 +1997,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "FAST grades losses of function as dementia advances. The hospice criteria combine loss of independent walking, with the preceding functional losses, and a qualifying complication in the past year.\n\n**Wheelchair dependence with more than 10% weight loss in six months** best pairs advanced functional decline with evidence of severe nutritional deterioration.\n\n**A. Bathing assistance and aspiration pneumonia.** Aspiration pneumonia qualifies as a complication. Needing help to bathe occurs earlier than loss of independent walking.\n**B. MMSE below 10 and two fevers.** A screening score cannot substitute for FAST staging. The fever criterion specifies recurrence after antibiotic treatment.\n**C. Wheelchair dependence and weight loss.** Inability to walk independently fits stage 7c. The nutrition criterion requires inadequate intake, with weight loss above 10% in six months given as a marker for tube-fed patients.\n**D. Five words and leg cellulitis.** Very limited speech can precede loss of walking. Uncomplicated cellulitis is outside the specified complications.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1.",
+    "explanation": "The Functional Assessment Staging tool (FAST) describes progressive functional loss in dementia. **Inability to walk independently together with more than 10% weight loss over six months best combines advanced functional decline with a serious nutritional complication.** Even when qualifying clinical features are present, they predict an individual's six-month survival poorly.\n\n**A. Bathing assistance and aspiration pneumonia.** Aspiration pneumonia qualifies as a complication. Needing help to bathe occurs earlier than loss of independent walking.\n**B. MMSE below 10 and two fevers.** A screening score cannot substitute for FAST staging. The fever criterion specifies recurrence after antibiotic treatment.\n**C. Wheelchair dependence and weight loss.** Inability to walk independently fits stage 7c. The nutrition criterion requires inadequate intake, with weight loss above 10% in six months given as a marker for tube-fed patients.\n**D. Five words and leg cellulitis.** Very limited speech can precede loss of walking. Uncomplicated cellulitis is outside the specified complications.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1.",
     "ref": "Advanced Dementia",
     "images": [],
     "topic": 6,
@@ -2050,7 +2050,7 @@
     ],
     "explanationParts": [
       {
-        "text": "FAST grades losses of function as dementia advances. The hospice criteria combine loss of independent walking, with the preceding functional losses, and a qualifying complication in the past year.\n\n**Wheelchair dependence with more than 10% weight loss in six months** best pairs advanced functional decline with evidence of severe nutritional deterioration.\n"
+        "text": "The Functional Assessment Staging tool (FAST) describes progressive functional loss in dementia. **Inability to walk independently together with more than 10% weight loss over six months best combines advanced functional decline with a serious nutritional complication.** Even when qualifying clinical features are present, they predict an individual's six-month survival poorly.\n"
       },
       {
         "options": [
@@ -6672,7 +6672,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "When intensive care beds or ventilators are scarce during a pandemic, triage guidelines aim to allocate treatment to patients most likely to benefit rather than using chronological age cutoffs. **The Israel Ad Hoc COVID-19 Committee prioritized underlying functional status and comorbidities, using biological age only as an additional consideration when those factors are equal.**\n\n**A. Chronological age, frailty, and function.** The committee explicitly rejected chronological age as a triage criterion and omitted comorbidity burden from this grouping.\n**B. Biological age, function, and comorbidity.** Pre-illness functional status and comorbid disease guide primary triage, while biological age may help distinguish between candidates with equal non–age-related deficits.\n**C. Chronological age, repeated hospitalizations, and disability.** Chronological age, prior admission counts, or disability alone do not substitute for individualized assessment of functional status and comorbidities.\n**D. Biological age, cognition, and function.** Cognitive status can influence daily functioning, but this list omits medical comorbidities essential to estimating prognosis.\n\nReference · Clarfield et al., Israel Ad Hoc COVID-19 Committee: Guidelines for Care of Older Persons During a Pandemic, J Am Geriatr Soc 2020, Figure 1.",
+    "explanation": "When critical-care resources were scarce during the pandemic, triage considered the patient's chance of benefiting from treatment. **Pre-illness function and comorbid disease were the main criteria. Biological age could help distinguish patients otherwise similar on those factors.**\n\n**A. Chronological age, frailty and function.** Chronological age alone is too imprecise to determine an individual's priority. Comorbidity also affects the likelihood of recovery.\n**B. Biological age, function, and comorbidity.** Pre-illness functional status and comorbid disease guide primary triage, while biological age may help distinguish between candidates with equal non–age-related deficits.\n**C. Chronological age, repeated hospitalizations, and disability.** Chronological age, prior admission counts, or disability alone do not substitute for individualized assessment of functional status and comorbidities.\n**D. Biological age, cognition and function.** Cognition can affect everyday independence, but these three features leave out comorbidity, a separate determinant of expected benefit.\n\nReference · Clarfield et al., Israel Ad Hoc COVID-19 Committee: Guidelines for Care of Older Persons During a Pandemic, J Am Geriatr Soc 2020, Figure 1.",
     "ref": "Israel Ad Hoc COVID-19 Committee",
     "images": [],
     "topic": 29,
@@ -6698,7 +6698,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chronological age, frailty, and function.** The committee explicitly rejected chronological age as a triage criterion and omitted comorbidity burden from this grouping."
+          "body": ". Chronological age, frailty and function.** Chronological age alone is too imprecise to determine an individual's priority. Comorbidity also affects the likelihood of recovery."
         }
       ],
       [
@@ -6719,13 +6719,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Biological age, cognition, and function.** Cognitive status can influence daily functioning, but this list omits medical comorbidities essential to estimating prognosis."
+          "body": ". Biological age, cognition and function.** Cognition can affect everyday independence, but these three features leave out comorbidity, a separate determinant of expected benefit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "When intensive care beds or ventilators are scarce during a pandemic, triage guidelines aim to allocate treatment to patients most likely to benefit rather than using chronological age cutoffs. **The Israel Ad Hoc COVID-19 Committee prioritized underlying functional status and comorbidities, using biological age only as an additional consideration when those factors are equal.**\n"
+        "text": "When critical-care resources were scarce during the pandemic, triage considered the patient's chance of benefiting from treatment. **Pre-illness function and comorbid disease were the main criteria. Biological age could help distinguish patients otherwise similar on those factors.**\n"
       },
       {
         "options": [
@@ -7316,7 +7316,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "Vascular risk burden counts coexisting factors. This study combined eight (coronary heart disease, cardiac arrhythmia, hypertension, cerebrovascular disease, diabetes, obesity, smoking and physical inactivity) in 330 patients with Alzheimer disease, with the MMSE and the CDR Sum of Boxes repeated yearly for 3 years.\n\n**Patients with more than three vascular risk factors declined faster, and the difference held in APOE ε4 carriers but not in noncarriers.**\n\n**A. Exactly three factors only in noncarriers.** The faster decline was seen with more than three factors, and among noncarriers no vascular-risk group differed significantly.\n**B. Faster decline, especially in carriers.** More than three factors meant faster MMSE decline than no factors (β −1.16, P = .02) and than three or fewer (β −1, P = .009); among carriers the difference held. This is an observational association.\n**C. The effect appears only after three years.** Three years was the whole follow-up; the analysis compared the yearly MMSE and CDR Sum of Boxes over that period.\n**D. A 13- to 15-point decline with three factors.** With exactly three factors the 3-year MMSE course did not differ significantly from that with no factors (β −0.36, P = .42); the study reports no 13- to 15-point fall.\n\nReference · Lee et al., Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, J Am Geriatr Soc 2020;68:129–136 (abstract, Results and Table 2), PMID 31587263.",
+    "explanation": "Several vascular risk factors can coexist in a person with Alzheimer disease. In a three-year cohort, patients were assessed annually for change in cognition and day-to-day function.\n\n**Patients with more than three vascular risk factors declined faster. The difference was apparent among carriers of the apolipoprotein E epsilon-4 allele and was not statistically significant among noncarriers.**\n\n**A. Exactly three factors in noncarriers.** Exactly three was not the higher-burden category, and the noncarrier groups did not differ significantly.\n**B. Faster decline, especially in carriers.** Patients with more than three factors had a faster decline on the Mini-Mental State Examination than those with none or with three or fewer. This was an observational association.\n**C. Appears only after three years.** Three years was the observation period. The comparison used annual changes rather than establishing that the association began in the final year.\n**D. A fall of 13 to 15 points with exactly three factors.** Exactly three factors did not significantly distinguish the cognitive trajectory from that of patients with none. A fall of this size was not the group result.\n\nReference · Lee et al., Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, J Am Geriatr Soc 2020;68:129–136, Results and Table 2.",
     "ref": "Summative Effects of Vascular Risk Factors",
     "images": [],
     "topic": 6,
@@ -7333,34 +7333,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Exactly three factors only in noncarriers.** The faster decline was seen with more than three factors, and among noncarriers no vascular-risk group differed significantly."
+          "body": ". Exactly three factors in noncarriers.** Exactly three was not the higher-burden category, and the noncarrier groups did not differ significantly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Faster decline, especially in carriers.** More than three factors meant faster MMSE decline than no factors (β −1.16, P = .02) and than three or fewer (β −1, P = .009); among carriers the difference held. This is an observational association."
+          "body": ". Faster decline, especially in carriers.** Patients with more than three factors had a faster decline on the Mini-Mental State Examination than those with none or with three or fewer. This was an observational association."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The effect appears only after three years.** Three years was the whole follow-up; the analysis compared the yearly MMSE and CDR Sum of Boxes over that period."
+          "body": ". Appears only after three years.** Three years was the observation period. The comparison used annual changes rather than establishing that the association began in the final year."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A 13- to 15-point decline with three factors.** With exactly three factors the 3-year MMSE course did not differ significantly from that with no factors (β −0.36, P = .42); the study reports no 13- to 15-point fall."
+          "body": ". A fall of 13 to 15 points with exactly three factors.** Exactly three factors did not significantly distinguish the cognitive trajectory from that of patients with none. A fall of this size was not the group result."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Vascular risk burden counts coexisting factors. This study combined eight (coronary heart disease, cardiac arrhythmia, hypertension, cerebrovascular disease, diabetes, obesity, smoking and physical inactivity) in 330 patients with Alzheimer disease, with the MMSE and the CDR Sum of Boxes repeated yearly for 3 years.\n\n**Patients with more than three vascular risk factors declined faster, and the difference held in APOE ε4 carriers but not in noncarriers.**\n"
+        "text": "Several vascular risk factors can coexist in a person with Alzheimer disease. In a three-year cohort, patients were assessed annually for change in cognition and day-to-day function.\n\n**Patients with more than three vascular risk factors declined faster. The difference was apparent among carriers of the apolipoprotein E epsilon-4 allele and was not statistically significant among noncarriers.**\n"
       },
       {
         "options": [
@@ -7383,7 +7383,7 @@
         ]
       },
       {
-        "text": "\nReference · Lee et al., Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, J Am Geriatr Soc 2020;68:129–136 (abstract, Results and Table 2), PMID 31587263."
+        "text": "\nReference · Lee et al., Summative Effects of Vascular Risk Factors on the Progression of Alzheimer Disease, J Am Geriatr Soc 2020;68:129–136, Results and Table 2."
       }
     ]
   },
@@ -179129,7 +179129,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Wound cleansing at dressing changes removes loose surface debris while protecting viable granulation tissue. For routine cleansing of the partly red wound bed, **gently irrigate with 0.9% sodium chloride** for routine cleansing.\n\n**A. Hydrogen peroxide 3%.** Hydrogen peroxide is cytotoxic to fibroblasts and should not be used on open pressure injuries.\n**B. Sodium chloride 0.9%.** Gentle irrigation with isotonic saline removes loose debris from a clean wound without exposing healing tissue to harsh antiseptics.\n**C. Sterile mineral water.** Potable or sterile water can be used for routine cleansing, but sterile mineral water offers no advantage over physiologic normal saline.\n**D. Povidone-iodine 10%.** Antiseptic solutions may be considered briefly for heavily necrotic or infected wounds, but routine use on clean healing tissue can impair fibroblast function.\n\nReference · Hazzard 8e, pp. 692–693, 697; WHS pressure ulcer guidelines, 2023 update, guideline 4.5.\n\nKey note: Hazzard 8e (p. 692) notes that saline lacks antiseptic properties and should seldom be used on colonized pressure injuries, while p. 693 notes that physiologic normal saline with gentle force can be used for clean wounds; WHS 2023 guideline 4.5 recommends a nonirritating, nontoxic cleanser.",
+    "explanation": "Wound cleansing at dressing changes removes loose surface debris while protecting viable granulation tissue. For routine cleansing of the partly red wound bed, **gently irrigate with 0.9% sodium chloride.**\n\n**A. Hydrogen peroxide 3%.** Hydrogen peroxide is cytotoxic to fibroblasts and should not be used on open pressure injuries.\n**B. Sodium chloride 0.9%.** Gentle irrigation with isotonic saline removes loose debris from a clean wound without exposing healing tissue to harsh antiseptics.\n**C. Sterile mineral water.** Potable or sterile water can be used for routine cleansing, but sterile mineral water offers no advantage over physiologic normal saline.\n**D. Povidone-iodine 10%.** Antiseptic solutions may be considered briefly for heavily necrotic or infected wounds, but routine use on clean healing tissue can impair fibroblast function.\n\nReference · Hazzard 8e, pp. 692–693, 697; WHS pressure ulcer guidelines, 2023 update, guideline 4.5.\n\nKey note: Hazzard 8e (p. 692) notes that saline lacks antiseptic properties and should seldom be used on colonized pressure injuries, while p. 693 notes that physiologic normal saline with gentle force can be used for clean wounds; WHS 2023 guideline 4.5 recommends a nonirritating, nontoxic cleanser.",
     "ref": "Hazzard 7e · p. 792",
     "images": [
       "data/mcq/images/cb304736ad8827905bd5.png"
@@ -179182,7 +179182,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Wound cleansing at dressing changes removes loose surface debris while protecting viable granulation tissue. For routine cleansing of the partly red wound bed, **gently irrigate with 0.9% sodium chloride** for routine cleansing.\n"
+        "text": "Wound cleansing at dressing changes removes loose surface debris while protecting viable granulation tissue. For routine cleansing of the partly red wound bed, **gently irrigate with 0.9% sodium chloride.**\n"
       },
       {
         "options": [
@@ -187136,7 +187136,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Readiness for geriatric rehabilitation requires resolution of acute medical conditions that preclude safe participation and the ability to engage in goal-directed therapy. **The 84-year-old woman with ischemic stroke who follows simple commands is the most appropriate candidate to begin rehabilitation now**, as mild cognitive impairment modifies goals rather than disqualifying rehabilitation.\n\n**A. Hip fracture repair with newly diagnosed joint infection.** Acute joint infection causes pain, fatigue, and muscle splinting and requires urgent medical and surgical management before starting rehabilitation.\n**B. Pathologic femur fracture with widespread bone metastases and severe pain.** Uncontrolled pain and skeletal instability from bony metastases make weight-bearing or resistive exercise unsafe until stabilized and palliated.\n**C. Stroke with preserved ability to follow instructions.** She can practice specific tasks such as transfers or dressing. A Mini-Mental State Examination score of 23 out of 30 and some previous self-care assistance can modify the goals without excluding rehabilitation.\n**D. Postoperative fluctuating confusion and poor attention.** Acute fluctuating disorientation and inattention indicate delirium, which impairs cooperation and learning and should be evaluated and resolved before formal rehabilitation.\n\nReference · Hazzard 8e, p. 821, Tables 55-2 and 55-3.",
+    "explanation": "Consider the medical stability, task the patient can practice and goals that matter. Cognitive difficulty may change how rehabilitation is delivered. **The woman recovering from stroke can follow simple commands and practice meaningful tasks now.**\n\n**A. Acute joint infection after hip fracture repair.** Assess the new infection promptly. Pain, fatigue and restrictions from treatment may delay or limit the activities she can safely practice.\n**B. Pathologic femur fracture and painful bone metastases.** Control severe pain and assess fracture stability before loading the affected femur. Other supportive activities may still be possible.\n**C. Stroke with preserved ability to follow instructions.** She can practice specific tasks such as transfers or dressing. A Mini-Mental State Examination score of 23 out of 30 and some previous self-care assistance can modify the goals without excluding rehabilitation.\n**D. Postoperative inattention and fluctuating confusion.** Evaluate and treat delirium. Adapt or defer activities that require sustained attention if he cannot participate safely, then reassess as attention improves.\n\nReference · Hazzard 8e, p. 821, Tables 55-2 and 55-3.",
     "ref": "Hazzard 7e · p. 427",
     "images": [],
     "topic": 36,
@@ -187154,14 +187154,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hip fracture repair with newly diagnosed joint infection.** Acute joint infection causes pain, fatigue, and muscle splinting and requires urgent medical and surgical management before starting rehabilitation."
+          "body": ". Acute joint infection after hip fracture repair.** Assess the new infection promptly. Pain, fatigue and restrictions from treatment may delay or limit the activities she can safely practice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pathologic femur fracture with widespread bone metastases and severe pain.** Uncontrolled pain and skeletal instability from bony metastases make weight-bearing or resistive exercise unsafe until stabilized and palliated."
+          "body": ". Pathologic femur fracture and painful bone metastases.** Control severe pain and assess fracture stability before loading the affected femur. Other supportive activities may still be possible."
         }
       ],
       [
@@ -187175,13 +187175,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Postoperative fluctuating confusion and poor attention.** Acute fluctuating disorientation and inattention indicate delirium, which impairs cooperation and learning and should be evaluated and resolved before formal rehabilitation."
+          "body": ". Postoperative inattention and fluctuating confusion.** Evaluate and treat delirium. Adapt or defer activities that require sustained attention if he cannot participate safely, then reassess as attention improves."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Readiness for geriatric rehabilitation requires resolution of acute medical conditions that preclude safe participation and the ability to engage in goal-directed therapy. **The 84-year-old woman with ischemic stroke who follows simple commands is the most appropriate candidate to begin rehabilitation now**, as mild cognitive impairment modifies goals rather than disqualifying rehabilitation.\n"
+        "text": "Consider the medical stability, task the patient can practice and goals that matter. Cognitive difficulty may change how rehabilitation is delivered. **The woman recovering from stroke can follow simple commands and practice meaningful tasks now.**\n"
       },
       {
         "options": [
@@ -188328,7 +188328,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Advanced dementia affects feeding, swallowing, mobility and the ability to report illness. As dependency increases, poor intake and infectious episodes frequently interrupt care.\n\n**Eating problems and infections** were the dominant clinical complications in a prospective nursing-home cohort.\n\n**A. Gait disturbance and apathy.** Loss of walking and initiative can characterize the underlying dementia. They were not the common intercurrent complications asked about here.\n**B. Sleep disturbance and pressure ulcers.** Both can burden care, but neither pair matches the events seen most often.\n**C. Eating problems and infections.** During 18 months, eating problems affected about 86% of residents, febrile episodes 53% and pneumonia 41%.\n**D. Depression and incontinence.** Both deserve care. Incontinence is itself a feature of advanced functional decline and does not identify the most frequent complications.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, pp. 2533–2540.",
+    "explanation": "Advanced dementia affects feeding, swallowing, mobility and the ability to report illness. As dependency increases, poor intake and infectious episodes frequently interrupt care.\n\n**Eating problems and infections** were the dominant clinical complications in a prospective nursing-home cohort.\n\n**A. Gait disturbance and apathy.** Loss of walking and initiative can characterize the underlying dementia. They do not describe the most frequent superimposed illnesses in this cohort.\n**B. Sleep disturbance and pressure ulcers.** Both can burden care, but neither pair matches the events seen most often.\n**C. Eating problems and infections.** During 18 months, eating problems affected about 86% of residents, febrile episodes 53% and pneumonia 41%.\n**D. Depression and incontinence.** Both deserve care. Incontinence is itself a feature of advanced functional decline and does not identify the most frequent complications.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, pp. 2533–2540.",
     "ref": "Mitchell SL. Advanced dementia. N Engl J Med.",
     "images": [],
     "topic": 6,
@@ -188346,7 +188346,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Gait disturbance and apathy.** Loss of walking and initiative can characterize the underlying dementia. They were not the common intercurrent complications asked about here."
+          "body": ". Gait disturbance and apathy.** Loss of walking and initiative can characterize the underlying dementia. They do not describe the most frequent superimposed illnesses in this cohort."
         }
       ],
       [
@@ -192845,7 +192845,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "An MCA infarct can injure the lateral motor and sensory cortex, optic radiations and language network. **A left MCA lesion can cause aphasia** when the left hemisphere is dominant for language.\n\n**A. Ipsilateral sensory loss** A hemispheric lesion typically impairs sensation on the opposite side of the body.\n**B. Aphasia with a left-sided lesion** A dominant left MCA infarct may impair speech production, comprehension or both, depending on the division involved.\n**C. Ipsilateral homonymous hemianopia** The visual field defect is contralateral to the affected hemisphere and involves the same side of both visual fields.\n**D. Diplopia** Binocular diplopia suggests ocular misalignment or an ocular motor pathway lesion. It is not the characteristic cortical MCA finding.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 6–7. Hazzard 8e, p. 958.",
+    "explanation": "The middle cerebral artery (MCA) supplies much of the lateral motor and sensory cortex, parts of the visual pathway and, in the dominant hemisphere, language areas. **A left MCA infarct can therefore cause aphasia when the left hemisphere is language dominant.**\n\n**A. Ipsilateral sensory loss** A hemispheric lesion typically impairs sensation on the opposite side of the body.\n**B. Aphasia with a left-sided lesion** A dominant left MCA infarct may impair speech production, comprehension or both, depending on the division involved.\n**C. Ipsilateral homonymous hemianopia** The visual field defect is contralateral to the affected hemisphere and involves the same side of both visual fields.\n**D. Diplopia** Binocular diplopia suggests ocular misalignment or an ocular motor pathway lesion. It is not the characteristic cortical MCA finding.\n\nReference · Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 6–7. Hazzard 8e, p. 958.",
     "ref": "Rehabilitation Clinical Handbook 2020 · p. 7",
     "images": [],
     "topic": 20,
@@ -192890,7 +192890,7 @@
     ],
     "explanationParts": [
       {
-        "text": "An MCA infarct can injure the lateral motor and sensory cortex, optic radiations and language network. **A left MCA lesion can cause aphasia** when the left hemisphere is dominant for language.\n"
+        "text": "The middle cerebral artery (MCA) supplies much of the lateral motor and sensory cortex, parts of the visual pathway and, in the dominant hemisphere, language areas. **A left MCA infarct can therefore cause aphasia when the left hemisphere is language dominant.**\n"
       },
       {
         "options": [
@@ -197614,7 +197614,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Rising from a chair without pushing off with the hands tests lower-limb strength.\n\n**The patient standing with his arms crossed over his chest in front of the chair is performing the chair stand test of photograph 6.**\n\n**A. Chair stand** — Seated with the arms crossed, the patient rises to full standing and sits again without using the armrests, as many times as possible in 30 seconds; a below-average count for age and sex indicates fall risk.\n**B. Four-stage balance** — The patient holds feet-together, semitandem, tandem and one-leg stances for 10 seconds each, with the arms at the sides.\n**C. Gait speed** — The patient walks at the usual pace and is timed over a 4-meter zone between 2-meter acceleration and deceleration zones; under 0.8 m/s is slow.\n**D. Timed Up and Go** — The timed sequence includes standing, walking three metres, turning, returning and sitting. The chair rise alone is a different test.\n\nReference · James et al., Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22 (summary points and the video, chair stand at about 4:00–4:30), doi:10.1056/NEJMvcm2009406. Hazzard 8e, p. 121, Table 8-3.",
+    "explanation": "Rising from a chair without pushing off with the hands tests lower-limb strength.\n\n**The patient standing with his arms crossed over his chest in front of the chair is performing the chair stand test shown here.**\n\n**A. Chair stand** — Seated with the arms crossed, the patient rises to full standing and sits again without using the armrests, as many times as possible in 30 seconds; a below-average count for age and sex indicates fall risk.\n**B. Four-stage balance** — The patient holds feet-together, semitandem, tandem and one-leg stances for 10 seconds each, with the arms at the sides.\n**C. Gait speed** — The patient walks at the usual pace and is timed over a 4-meter zone between 2-meter acceleration and deceleration zones; under 0.8 m/s is slow.\n**D. Timed Up and Go** — The timed sequence includes standing, walking three metres, turning, returning and sitting. The chair rise alone is a different test.\n\nReference · James et al., Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22 (summary points and the video, chair stand at about 4:00–4:30), doi:10.1056/NEJMvcm2009406. Hazzard 8e, p. 121, Table 8-3.",
     "ref": "Mobility Assessment in Older Adults",
     "images": [
       "data/mcq/images/dcd1d092b954e003e36a.png"
@@ -197660,7 +197660,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Rising from a chair without pushing off with the hands tests lower-limb strength.\n\n**The patient standing with his arms crossed over his chest in front of the chair is performing the chair stand test of photograph 6.**\n"
+        "text": "Rising from a chair without pushing off with the hands tests lower-limb strength.\n\n**The patient standing with his arms crossed over his chest in front of the chair is performing the chair stand test shown here.**\n"
       },
       {
         "options": [
@@ -209581,7 +209581,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Chronic lymphocytic leukemia (CLL) is a clonal proliferation of mature lymphoid cells; B-cell CLL accounts for over 95% of all CLL, and autoimmune manifestations of CLL are common.\n\n**Chronic lymphocytic leukemia raises the risk of autoimmune hemolytic anemia.** A direct antiglobulin (Coombs) test can detect antibody or complement bound to red cells. In an anemic patient, reticulocyte counts and direct Coombs testing help separate hemolysis from decreased marrow production.\n\n**A. Predominantly T cells** — B-cell CLL accounts for over 95% of all CLL.\n**B. Long remission with aggressive chemotherapy** — Therapy for B-cell CLL is not considered curative, and standard first-line regimens for older adults are targeted agents such as Bruton tyrosine kinase inhibitors or venetoclax.\n**C. Leukostasis above 100,000 lymphocytes** — Leukostasis does not generally occur in CLL, because most of the lymphocytes are mature, small cells; leukocytosis alone does not require therapy.\n**D. Coombs-positive hemolysis** — In a patient with anemia, a positive direct antiglobulin test supports immune hemolysis when accompanied by evidence of red-cell destruction. Marrow failure can also cause anemia and requires a different assessment.\n\nReference · Hazzard 8e, pp. 1490–1492.",
+    "explanation": "Chronic lymphocytic leukemia (CLL) is a clonal proliferation of mature lymphoid cells; B-cell CLL accounts for over 95% of all CLL, and autoimmune manifestations of CLL are common.\n\n**Chronic lymphocytic leukemia raises the risk of autoimmune hemolytic anemia.** A direct antiglobulin (Coombs) test can detect antibody or complement bound to red cells. In an anemic patient, reticulocyte counts and direct Coombs testing help separate hemolysis from decreased marrow production.\n\n**A. Predominantly T cells** — B-cell CLL accounts for over 95% of all CLL.\n**B. Long remission with aggressive chemotherapy** — Intensive chemoimmunotherapy can produce a prolonged remission in selected fit patients. A durable response is not a general expectation for older adults, and treatment depends on disease biology, fitness and the indication for therapy.\n**C. Leukostasis above 100,000 lymphocytes** — Leukostasis does not generally occur in CLL, because most of the lymphocytes are mature, small cells; leukocytosis alone does not require therapy.\n**D. Coombs-positive hemolysis** — In a patient with anemia, a positive direct antiglobulin test supports immune hemolysis when accompanied by evidence of red-cell destruction. Marrow failure can also cause anemia and requires a different assessment.\n\nReference · Hazzard 8e, pp. 1490–1492.",
     "ref": "Hazzard 8e · p. 1490-1492",
     "images": [],
     "topic": 26,
@@ -209609,7 +209609,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Long remission with aggressive chemotherapy** — Therapy for B-cell CLL is not considered curative, and standard first-line regimens for older adults are targeted agents such as Bruton tyrosine kinase inhibitors or venetoclax."
+          "body": ". Long remission with aggressive chemotherapy** — Intensive chemoimmunotherapy can produce a prolonged remission in selected fit patients. A durable response is not a general expectation for older adults, and treatment depends on disease biology, fitness and the indication for therapy."
         }
       ],
       [
@@ -218517,7 +218517,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "CURB-65 estimates short-term pneumonia mortality using confusion, urea, respiratory rate, blood pressure and age. A low score supports outpatient care if the patient can take treatment and has adequate support.\n\n**Assuming that urea is normal, age is his only CURB-65 criterion, giving a score of 1, the low-mortality group (0.7%–2.1%) in which outpatient treatment is possible.** CURB-65 does not assess oxygenation or functional status, so check these, oral intake and home support before treating him in the community.\n\n**A. Low risk and possible community care.** He is independent, alert and breathing 20 times per minute, with preserved blood pressure and reported normal renal indices. The zero-to-one-point group has mortality of 0.7%–2.1%.\n**B. About 10% and ward admission.** This is closer to the two-point category (9.2%). Fever and leukocytosis do not add CURB-65 points.\n**C. Above 20% and monitored admission.** His recorded findings do not support a high-severity category.\n**D. Above 40% and intensive care.** That mortality category requires four or five positive criteria, far more than are present.\n\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4.",
+    "explanation": "CURB-65 estimates short-term pneumonia mortality using confusion, urea, respiratory rate, blood pressure and age. A low score supports outpatient care if the patient can take treatment and has adequate support.\n\n**Assuming that urea is normal, age is his only CURB-65 criterion, giving a score of 1, the low-mortality group (0.7%–2.1%) in which outpatient treatment is possible.** CURB-65 does not assess oxygenation or functional status, so check these, oral intake and home support before treating him in the community.\n\n**A. Low risk and possible community care.** He is independent, alert and breathing 20 times per minute, with preserved blood pressure and reported normal renal indices. The zero-to-one-point group has mortality of 0.7%–2.1%.\n**B. About 10% and ward admission.** This is closer to the two-point category (9.2%). Fever and leukocytosis do not add CURB-65 points.\n**C. Above 20% and monitored admission.** His recorded findings do not support a high-severity category.\n**D. Above 40% and intensive care.** That mortality category requires four or five positive criteria, far more than are present.\n\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4.\n\nKey note: The printed mortality range for zero or one criterion extends to 2.1%, so a score of one does not guarantee mortality below 2%.",
     "ref": "Hazzard 8e · p. 1686-1687 · Table 105-4",
     "images": [],
     "topic": 27,
@@ -218585,7 +218585,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4."
+        "text": "\nReference · Hazzard 8e, pp. 1685–1687, Table 105-4.\n\nKey note: The printed mortality range for zero or one criterion extends to 2.1%, so a score of one does not guarantee mortality below 2%."
       }
     ]
   },
@@ -228311,7 +228311,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Core 1 biomarkers identify early Alzheimer biology, whereas Core 2 tau measures generally become abnormal later and help stage disease. Measures of brain injury are shared by many conditions.\n\n**An elevated plasma p-tau217 result from a sufficiently accurate assay** can identify Core 1 Alzheimer pathology.\n\n**A. Abnormal tau PET.** This measures aggregated tau and is a Core 2 biomarker, useful for staging and prognosis.\n**B. Elevated plasma p-tau217.** This phosphorylated tau species can signal brain amyloid pathology early. Clinical interpretation requires a validated assay and threshold.\n**C. Cortical atrophy on MRI.** Atrophy indicates tissue loss but occurs in several neurodegenerative and vascular disorders.\n**D. Elevated neurofilament light.** Neurofilament light (NfL) reflects axonal injury from many causes and lacks specificity for Alzheimer pathology.\n\nReference · Jack et al., Revised Criteria for Diagnosis and Staging of Alzheimer’s Disease, Alzheimer’s Association Workgroup 2024, Tables 1–2.",
+    "explanation": "Core 1 biomarkers identify early Alzheimer biology, whereas Core 2 tau measures generally become abnormal later and help stage disease. Measures of brain injury are shared by many conditions.\n\n**An elevated plasma phosphorylated tau 217 (p-tau217) result from a sufficiently accurate assay** can identify Core 1 Alzheimer pathology.\n\n**A. Abnormal tau positron emission tomography.** This measures aggregated tau and is a Core 2 biomarker, useful for staging and prognosis.\n**B. Elevated plasma p-tau217.** This phosphorylated tau species can signal brain amyloid pathology early. Clinical interpretation requires a validated assay and threshold.\n**C. Cortical atrophy on magnetic resonance imaging.** Atrophy indicates tissue loss but occurs in several neurodegenerative and vascular disorders.\n**D. Elevated neurofilament light.** Neurofilament light (NfL) reflects axonal injury from many causes and lacks specificity for Alzheimer pathology.\n\nReference · Jack et al., Revised Criteria for Diagnosis and Staging of Alzheimer’s Disease, Alzheimer’s Association Workgroup 2024, Tables 1–2.",
     "ref": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
     "images": [],
     "topic": 6,
@@ -228328,7 +228328,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Abnormal tau PET.** This measures aggregated tau and is a Core 2 biomarker, useful for staging and prognosis."
+          "body": ". Abnormal tau positron emission tomography.** This measures aggregated tau and is a Core 2 biomarker, useful for staging and prognosis."
         }
       ],
       [
@@ -228342,7 +228342,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cortical atrophy on MRI.** Atrophy indicates tissue loss but occurs in several neurodegenerative and vascular disorders."
+          "body": ". Cortical atrophy on magnetic resonance imaging.** Atrophy indicates tissue loss but occurs in several neurodegenerative and vascular disorders."
         }
       ],
       [
@@ -228355,7 +228355,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Core 1 biomarkers identify early Alzheimer biology, whereas Core 2 tau measures generally become abnormal later and help stage disease. Measures of brain injury are shared by many conditions.\n\n**An elevated plasma p-tau217 result from a sufficiently accurate assay** can identify Core 1 Alzheimer pathology.\n"
+        "text": "Core 1 biomarkers identify early Alzheimer biology, whereas Core 2 tau measures generally become abnormal later and help stage disease. Measures of brain injury are shared by many conditions.\n\n**An elevated plasma phosphorylated tau 217 (p-tau217) result from a sufficiently accurate assay** can identify Core 1 Alzheimer pathology.\n"
       },
       {
         "options": [
@@ -230069,7 +230069,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Presymptomatic Alzheimer disease in the International Working Group (IWG) framework refers to a cognitively asymptomatic person with a very high lifetime likelihood of clinical disease. Most isolated biomarker findings in people without symptoms imply risk, with much less certainty.\n\n**The 56-year-old with Down syndrome and no cognitive decline** fits the presymptomatic category. Trisomy 21 typically increases dosage of the amyloid precursor protein gene.\n\n**A. Mild memory and behavioral symptoms.** Symptoms have already emerged. Determine their cause and characterize the cognitive syndrome.\n**B. Down syndrome without cognitive decline.** This is a recognized high-lifetime-risk setting, with no new cognitive symptoms in the vignette.\n**C. Normal cognition and positive cerebrospinal fluid (CSF) tau.** An isolated, unspecified tau result does not provide the high-risk profile required for this diagnosis.\n**D. Mild memory loss and negative tau.** Current symptoms rule out an asymptomatic category. A negative result does not settle the clinical cause of memory loss.\n\nReference · Dubois et al., Alzheimer Disease as a Clinical-Biological Construct, International Working Group Recommendation 2024, p. 1306.",
+    "explanation": "Presymptomatic Alzheimer disease in the International Working Group (IWG) framework refers to a cognitively asymptomatic person with a very high lifetime likelihood of clinical disease. Most isolated biomarker findings in people without symptoms imply risk, with much less certainty.\n\n**The 56-year-old with Down syndrome and no cognitive decline** fits the presymptomatic category. Trisomy 21 typically increases dosage of the amyloid precursor protein gene.\n\n**A. Mild memory and behavioral symptoms.** Symptoms have already emerged. Determine their cause and characterize the cognitive syndrome.\n**B. Down syndrome without cognitive decline.** This is a recognized high-lifetime-risk setting, and this man has no reported cognitive decline.\n**C. Normal cognition and positive cerebrospinal fluid (CSF) tau.** An isolated, unspecified tau result does not provide the high-risk profile required for this diagnosis.\n**D. Mild memory loss and negative tau.** Current symptoms rule out an asymptomatic category. A negative result does not settle the clinical cause of memory loss.\n\nReference · Dubois et al., Alzheimer Disease as a Clinical-Biological Construct, International Working Group Recommendation 2024, p. 1306.",
     "ref": "Alzheimer Disease as a Clinical-Biological Construct—An International Working Group Recommendation. JAMA Neurology (supplied article 3)",
     "images": [],
     "topic": 6,
@@ -230093,7 +230093,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Down syndrome without cognitive decline.** This is a recognized high-lifetime-risk setting, with no new cognitive symptoms in the vignette."
+          "body": ". Down syndrome without cognitive decline.** This is a recognized high-lifetime-risk setting, and this man has no reported cognitive decline."
         }
       ],
       [
@@ -231238,7 +231238,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Vascular cognitive impairment (VCI) requires a compatible cognitive pattern together with relevant cerebrovascular lesions, and a dementia-level diagnosis (major VCI) additionally requires objective cognitive deficits that interfere with daily independence.\n\n**Recent attention difficulty with multiple lacunar infarcts provides the clearest evidence of a vascular cognitive syndrome.** Confirm objective impairment and its impact on daily independence when assigning dementia severity.\n\n**A. One lacune and preserved function.** A single strategic lacune can be relevant, but its location is unspecified and independence is intact.\n**B. Tau positivity and APOE ε4 homozygosity.** These findings point to Alzheimer pathology and provide no evidence of a vascular lesion.\n**C. Visual hallucinations and rigidity.** This pattern suggests Lewy body disease rather than a primary vascular lesion.\n**D. Attention problems and multiple lacunes.** Subcortical ischemic injury classically impairs attention, processing speed and executive function, matching multiple lacunar infarcts.\n\nReference · Sachdev et al., VasCog-2-WSO Criteria, JAMA Neurology 2025, pp. 1106–1107, Boxes 1–2.",
+    "explanation": "Vascular cognitive impairment (VCI) requires a compatible cognitive pattern together with relevant cerebrovascular lesions, and a dementia-level diagnosis (major VCI) additionally requires objective cognitive deficits that interfere with daily independence.\n\n**Recent attention difficulty with multiple lacunar infarcts raises the strongest suspicion for vascular cognitive impairment.** Confirm objective impairment and its impact on daily independence when assigning dementia severity.\n\n**A. One lacune and preserved function.** A single strategic lacune can be relevant, but its location is unspecified and independence is intact.\n**B. Tau positivity and apolipoprotein E ε4 homozygosity.** Two ε4 alleles increase Alzheimer disease risk. Interpretation of a positive tau result depends on the assay. Neither documents a vascular lesion.\n**C. Visual hallucinations and rigidity.** This pattern suggests Lewy body disease rather than a primary vascular lesion.\n**D. Attention problems and multiple lacunes.** Subcortical ischemic injury classically impairs attention, processing speed and executive function, matching multiple lacunar infarcts.\n\nReference · Sachdev et al., VasCog-2-WSO Criteria, JAMA Neurology 2025, pp. 1106–1107, Boxes 1–2.\n\nKey note: Multiple lacunes and attention complaints support a vascular cause. A diagnosis of major vascular cognitive impairment also requires objective decline that causes loss of independence; those findings are not documented here.",
     "ref": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)",
     "images": [],
     "topic": 6,
@@ -231262,7 +231262,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Tau positivity and APOE ε4 homozygosity.** These findings point to Alzheimer pathology and provide no evidence of a vascular lesion."
+          "body": ". Tau positivity and apolipoprotein E ε4 homozygosity.** Two ε4 alleles increase Alzheimer disease risk. Interpretation of a positive tau result depends on the assay. Neither documents a vascular lesion."
         }
       ],
       [
@@ -231282,7 +231282,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Vascular cognitive impairment (VCI) requires a compatible cognitive pattern together with relevant cerebrovascular lesions, and a dementia-level diagnosis (major VCI) additionally requires objective cognitive deficits that interfere with daily independence.\n\n**Recent attention difficulty with multiple lacunar infarcts provides the clearest evidence of a vascular cognitive syndrome.** Confirm objective impairment and its impact on daily independence when assigning dementia severity.\n"
+        "text": "Vascular cognitive impairment (VCI) requires a compatible cognitive pattern together with relevant cerebrovascular lesions, and a dementia-level diagnosis (major VCI) additionally requires objective cognitive deficits that interfere with daily independence.\n\n**Recent attention difficulty with multiple lacunar infarcts raises the strongest suspicion for vascular cognitive impairment.** Confirm objective impairment and its impact on daily independence when assigning dementia severity.\n"
       },
       {
         "options": [
@@ -231305,7 +231305,7 @@
         ]
       },
       {
-        "text": "\nReference · Sachdev et al., VasCog-2-WSO Criteria, JAMA Neurology 2025, pp. 1106–1107, Boxes 1–2."
+        "text": "\nReference · Sachdev et al., VasCog-2-WSO Criteria, JAMA Neurology 2025, pp. 1106–1107, Boxes 1–2.\n\nKey note: Multiple lacunes and attention complaints support a vascular cause. A diagnosis of major vascular cognitive impairment also requires objective decline that causes loss of independence; those findings are not documented here."
       }
     ]
   },
@@ -233887,7 +233887,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "בדיווח למכון הרפואי לבטיחות בדרכים (מרב״ד) שוקלים אם המצב מתמשך ופוגע ביכולת לנהוג בבטחה, או אם יש סיכון ממשי לאובדן שליטה פתאומי. בבעיה חולפת יש להזהיר מפני נהיגה עד להתייצבות ולבדוק את התפקוד מחדש.\n\n**פיברוזיס ריאתי המחייב חמצן בקביעות, לרבות בזמן נהיגה, מתאים לסעיף הנשימתי בטופס הדיווח.**\n\n**א. פרפור עליות סביב ניתוח.** לא תוארו הפרעת קצב קשה ולא מאוזנת, איבוד הכרה או פגיעה קבועה בנהיגה. מבררים את היציבות ואת משך המגבלה.\n**ב. פיברוזיס ריאתי וחמצן קבוע.** בטופס מצוינת אי־ספיקה נשימתית המצריכה חמצן בזמן נהיגה. התלות הקבועה בחמצן מבדילה בין מצב זה לשינוי זמני.\n**ג. ישנוניות מתחילת פרגבלין.** מזהירים להימנע מנהיגה בזמן ישנוניות ובוחנים מינון והסתגלות. תופעת לוואי חדשה שצפויה לחלוף אינה כשלעצמה סיבה לדיווח קבוע.\n**ד. צניחת כף רגל שמאל.** יש לברר אם נפגע תפעול הרכב המסוים ואם נדרשת התאמה. צד שמאל כשלעצמו אינו מוכיח פגיעה בשליטה בדוושות.\n\nאסמכתא · משרד הבריאות, חוזר מנכ״ל 6/2023, סעיפים 7–11, ועדכון מ־24.08.2023. טופס הדיווח המעודכן, הסעיפים ״נשימה״ ו״עצבים שריר־שלד״.",
+    "explanation": "בדיווח למכון הרפואי לבטיחות בדרכים (מרב״ד) שוקלים אם המצב מתמשך ופוגע ביכולת לנהוג בבטחה, או אם יש סיכון ממשי לאובדן שליטה פתאומי. בבעיה חולפת יש להזהיר מפני נהיגה עד להתייצבות ולבדוק את התפקוד מחדש.\n\n**פיברוזיס ריאתי המחייב חמצן בקביעות, לרבות בזמן נהיגה, מצדיק דיווח למרב״ד והערכת הכשירות לנהיגה.**\n\n**א. פרפור עליות סביב ניתוח.** לא תוארו הפרעת קצב קשה ולא מאוזנת, איבוד הכרה או פגיעה קבועה בנהיגה. מבררים את היציבות ואת משך המגבלה.\n**ב. פיברוזיס ריאתי וחמצן קבוע.** הצורך בחמצן גם בעת הנהיגה מעיד על אי־ספיקה נשימתית מתמשכת. התלות הקבועה בחמצן מבדילה בין מצב זה לשינוי זמני.\n**ג. ישנוניות מתחילת פרגבלין.** מזהירים להימנע מנהיגה בזמן ישנוניות ובוחנים מינון והסתגלות. תופעת לוואי חדשה שצפויה לחלוף אינה כשלעצמה סיבה לדיווח קבוע.\n**ד. צניחת כף רגל שמאל.** יש לברר אם נפגע תפעול הרכב המסוים ואם נדרשת התאמה. צד שמאל כשלעצמו אינו מוכיח פגיעה בשליטה בדוושות.\n\nאסמכתא · משרד הבריאות, חוזר מנכ״ל 6/2023, סעיפים 7–11, ועדכון מ־24.08.2023. טופס הדיווח המעודכן, הסעיפים ״נשימה״ ו״עצבים שריר־שלד״.",
     "ref": "משרד הבריאות — חובת דיווח למרב״ד",
     "images": [],
     "topic": 31,
@@ -233911,7 +233911,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". פיברוזיס ריאתי וחמצן קבוע.** בטופס מצוינת אי־ספיקה נשימתית המצריכה חמצן בזמן נהיגה. התלות הקבועה בחמצן מבדילה בין מצב זה לשינוי זמני."
+          "body": ". פיברוזיס ריאתי וחמצן קבוע.** הצורך בחמצן גם בעת הנהיגה מעיד על אי־ספיקה נשימתית מתמשכת. התלות הקבועה בחמצן מבדילה בין מצב זה לשינוי זמני."
         }
       ],
       [
@@ -233931,7 +233931,7 @@
     ],
     "explanationParts": [
       {
-        "text": "בדיווח למכון הרפואי לבטיחות בדרכים (מרב״ד) שוקלים אם המצב מתמשך ופוגע ביכולת לנהוג בבטחה, או אם יש סיכון ממשי לאובדן שליטה פתאומי. בבעיה חולפת יש להזהיר מפני נהיגה עד להתייצבות ולבדוק את התפקוד מחדש.\n\n**פיברוזיס ריאתי המחייב חמצן בקביעות, לרבות בזמן נהיגה, מתאים לסעיף הנשימתי בטופס הדיווח.**\n"
+        "text": "בדיווח למכון הרפואי לבטיחות בדרכים (מרב״ד) שוקלים אם המצב מתמשך ופוגע ביכולת לנהוג בבטחה, או אם יש סיכון ממשי לאובדן שליטה פתאומי. בבעיה חולפת יש להזהיר מפני נהיגה עד להתייצבות ולבדוק את התפקוד מחדש.\n\n**פיברוזיס ריאתי המחייב חמצן בקביעות, לרבות בזמן נהיגה, מצדיק דיווח למרב״ד והערכת הכשירות לנהיגה.**\n"
       },
       {
         "options": [
@@ -237766,7 +237766,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Supportive cancer care treats symptoms alongside the cancer itself. **If this patient is depressed, mirtazapine can address mood and may also help poor appetite and sleep.** Look for other reversible causes of reduced intake.\n\n**A. Palliative care improves quality of life but never survival.** Early symptom assessment and intervention have also been associated with longer survival in some cancer populations, even when the underlying cancer regimen is unchanged.\n**B. Cancer fatigue has no pharmacologic treatment** — Pharmacologic options include antidepressants and stimulants such as modafinil, corticosteroids or methylphenidate, although nonpharmacologic measures such as exercise are used more often.\n**C. Antiemetics only once symptoms appear** — Antiemetic drugs are routinely given for all types of chemotherapy, for radiation depending on its site, and for surgery, rather than waiting for symptoms.\n**D. Mirtazapine if depressed** — Mirtazapine treats depression and also helps appetite and sleep; treatable causes of poor intake such as nausea, constipation, pain, gastritis and oral candidiasis should also be treated.\n\nReference · Hazzard 8e, pp. 1391–1392.",
+    "explanation": "Supportive cancer care treats symptoms alongside the cancer itself. **If this patient is depressed, mirtazapine can address mood and may also help poor appetite and sleep.** Look for other reversible causes of reduced intake.\n\n**A. Palliative care improves quality of life but never survival.** Early symptom assessment and intervention have also been associated with longer survival in some cancer populations, even when the underlying cancer regimen is unchanged.\n**B. Cancer fatigue has no drug treatment.** Treat pain, depression, anemia and other contributors when present. Selected patients with advanced cancer may benefit from medication, including a short corticosteroid course. Exercise can be adapted to tolerance.\n**C. Antiemetics only after symptoms appear.** Preventive antiemetics are selected according to the emetic risk of the chemotherapy or radiation regimen. Waiting for vomiting can leave preventable symptoms untreated.\n**D. Mirtazapine if depressed.** Mirtazapine can treat depression and may help appetite or sleep. Look for other treatable reasons for poor intake, including nausea, constipation and mouth pain.\n\nReference · Hazzard 8e, pp. 1391–1392.",
     "ref": "Hazzard 8e · p. 1392",
     "images": [],
     "topic": 28,
@@ -237791,21 +237791,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cancer fatigue has no pharmacologic treatment** — Pharmacologic options include antidepressants and stimulants such as modafinil, corticosteroids or methylphenidate, although nonpharmacologic measures such as exercise are used more often."
+          "body": ". Cancer fatigue has no drug treatment.** Treat pain, depression, anemia and other contributors when present. Selected patients with advanced cancer may benefit from medication, including a short corticosteroid course. Exercise can be adapted to tolerance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Antiemetics only once symptoms appear** — Antiemetic drugs are routinely given for all types of chemotherapy, for radiation depending on its site, and for surgery, rather than waiting for symptoms."
+          "body": ". Antiemetics only after symptoms appear.** Preventive antiemetics are selected according to the emetic risk of the chemotherapy or radiation regimen. Waiting for vomiting can leave preventable symptoms untreated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mirtazapine if depressed** — Mirtazapine treats depression and also helps appetite and sleep; treatable causes of poor intake such as nausea, constipation, pain, gastritis and oral candidiasis should also be treated."
+          "body": ". Mirtazapine if depressed.** Mirtazapine can treat depression and may help appetite or sleep. Look for other treatable reasons for poor intake, including nausea, constipation and mouth pain."
         }
       ]
     ],
@@ -238825,7 +238825,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Agitation linked specifically to bathing and dressing can signal pain, loss of privacy or a frightening interaction. The International Psychogeriatric Association (IPA) algorithm cycles through investigation, planning and action, with reassessment and shared decisions.\n\n**Investigate the triggers and build a tailored behavioral plan using DICE (Describe, Investigate, Create, Evaluate) principles.**\n\n**A. Antipsychotic immediately** He is usually reassured by conversation and has no physical violence or imminent danger described.\n**B. Citalopram immediately** Start by understanding the episode and adapting personal care. A selective serotonin reuptake inhibitor (SSRI) would add adverse effects without addressing the identified task.\n**C. Stop metformin** The vignette gives no evidence that metformin is causing these episodes. A medication review should include anticholinergic exposure.\n**D. Investigate and plan** Describe what happens before and during care, investigate discomfort or fear, agree on a different approach and check its effect.\n\nReference · Hazzard 8e, pp. 924–926, Table 60-4; Cummings et al., International Psychogeriatric Association consensus algorithm, Figure 1 and Investigation section, doi:10.1017/S104161022200103X.",
+    "explanation": "Agitation linked specifically to bathing and dressing can signal pain, loss of privacy or a frightening interaction. Investigate what happens before the episode, plan an adjustment with the caregiver and act on it, then reassess the response.\n\n**Investigate what triggers agitation during personal care and build an individualized plan with the caregiver.** Put the plan into practice, then check whether it reduces distress.\n\n**A. Antipsychotic immediately** He is usually reassured by conversation and has no physical violence or imminent danger described.\n**B. Citalopram immediately** Start by understanding the episode and adapting personal care. A selective serotonin reuptake inhibitor (SSRI) would add adverse effects without addressing the identified task.\n**C. Stop metformin** There is no evidence that metformin is causing these episodes. A medication review should include anticholinergic exposure.\n**D. Investigate and plan** Describe what happens before and during care, investigate discomfort or fear, agree on a different approach and check its effect.\n\nReference · Hazzard 8e, pp. 924–926, Table 60-4; Cummings et al., International Psychogeriatric Association consensus algorithm, Figure 1 and Investigation section, doi:10.1017/S104161022200103X.\n\nKey note: The International Psychogeriatric Association names its cycle Investigate, Plan and Act. Describe, Investigate, Create and Evaluate (DICE) is a related framework, not the name of that cycle.",
     "ref": "Cummings et al. Reduction and prevention of agitation in persons with neurocognitive disorders: an international psychogeriatric association consensus algorithm. · p. 6",
     "images": [],
     "topic": 6,
@@ -238859,7 +238859,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop metformin** The vignette gives no evidence that metformin is causing these episodes. A medication review should include anticholinergic exposure."
+          "body": ". Stop metformin** There is no evidence that metformin is causing these episodes. A medication review should include anticholinergic exposure."
         }
       ],
       [
@@ -238872,7 +238872,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Agitation linked specifically to bathing and dressing can signal pain, loss of privacy or a frightening interaction. The International Psychogeriatric Association (IPA) algorithm cycles through investigation, planning and action, with reassessment and shared decisions.\n\n**Investigate the triggers and build a tailored behavioral plan using DICE (Describe, Investigate, Create, Evaluate) principles.**\n"
+        "text": "Agitation linked specifically to bathing and dressing can signal pain, loss of privacy or a frightening interaction. Investigate what happens before the episode, plan an adjustment with the caregiver and act on it, then reassess the response.\n\n**Investigate what triggers agitation during personal care and build an individualized plan with the caregiver.** Put the plan into practice, then check whether it reduces distress.\n"
       },
       {
         "options": [
@@ -238895,7 +238895,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 924–926, Table 60-4; Cummings et al., International Psychogeriatric Association consensus algorithm, Figure 1 and Investigation section, doi:10.1017/S104161022200103X."
+        "text": "\nReference · Hazzard 8e, pp. 924–926, Table 60-4; Cummings et al., International Psychogeriatric Association consensus algorithm, Figure 1 and Investigation section, doi:10.1017/S104161022200103X.\n\nKey note: The International Psychogeriatric Association names its cycle Investigate, Plan and Act. Describe, Investigate, Create and Evaluate (DICE) is a related framework, not the name of that cycle."
       }
     ]
   },
@@ -240716,7 +240716,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Inherited susceptibility and modifiable exposures both contribute to dementia risk. Inherited apolipoprotein E (APOE) alleles are fixed and cannot be changed by intervention.\n\n**APOE ε4 is a significant inherited risk factor for dementia.** The other statements misstate the 2024 Lancet Commission findings.\n\n**A. APOE ε4 and external intervention.** The APOE ε4 allele is a major nonmodifiable genetic risk factor: Alzheimer disease risk is increased fourfold with at least one ε4 allele and 12-fold with two copies.\n**B. Fourteen factors reduce risk by more than 60%.** The 2024 Commission estimated that addressing all 14 modifiable risk factors could prevent or delay roughly 45% of dementia cases worldwide, not over 60%.\n**C. Avoid cholinesterase inhibitors.** Cholinesterase inhibitors provide modest, clinically meaningful symptomatic benefits in Alzheimer disease and remain recommended.\n**D. Confirm Lewy body dementia with cerebrospinal fluid (CSF) biomarkers.** Routine CSF biomarkers are not required to confirm Lewy body dementia; diagnosis rests on core clinical features and supportive biomarkers when needed.\n\nReference · Livingston et al., Dementia Prevention, Intervention, and Care: 2024 Report of the Lancet Standing Commission, Lancet 2024;404:572–628, p. 573. Hazzard 8e, p. 895.",
+    "explanation": "Inherited susceptibility and modifiable exposures both contribute to dementia risk. Inherited apolipoprotein E (APOE) alleles are fixed and cannot be changed by intervention.\n\n**APOE ε4 is an inherited susceptibility factor. Its presence cannot be changed, but a carrier’s overall dementia risk can still be modified.**\n\n**A. APOE ε4 and external intervention.** Carrying ε4 increases susceptibility, particularly with two copies. Addressing modifiable risks remains worthwhile for carriers.\n**B. Fourteen factors reduce risk by more than 60%.** Addressing 14 modifiable factors could prevent or delay roughly 45% of dementia cases worldwide. This is a population estimate, not the benefit guaranteed to an individual.\n**C. Avoid cholinesterase inhibitors.** Cholinesterase inhibitors provide modest, clinically meaningful symptomatic benefits in Alzheimer disease and remain recommended.\n**D. Confirm Lewy body dementia with cerebrospinal fluid (CSF) biomarkers.** Routine CSF biomarkers are not required to confirm Lewy body dementia; diagnosis rests on core clinical features and supportive biomarkers when needed.\n\nReference · Livingston et al., Dementia Prevention, Intervention, and Care: 2024 Report of the Lancet Standing Commission, Lancet 2024;404:572–628, p. 573. Hazzard 8e, p. 895.\n\nKey note: The inherited allele is fixed. The 2024 Lancet Commission explicitly states that dementia risk is modifiable irrespective of APOE genetic status (p. 573).",
     "ref": "Livingston et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet 2024;404:572–628. · p. 573",
     "images": [],
     "topic": 6,
@@ -240740,14 +240740,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". APOE ε4 and external intervention.** The APOE ε4 allele is a major nonmodifiable genetic risk factor: Alzheimer disease risk is increased fourfold with at least one ε4 allele and 12-fold with two copies."
+          "body": ". APOE ε4 and external intervention.** Carrying ε4 increases susceptibility, particularly with two copies. Addressing modifiable risks remains worthwhile for carriers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fourteen factors reduce risk by more than 60%.** The 2024 Commission estimated that addressing all 14 modifiable risk factors could prevent or delay roughly 45% of dementia cases worldwide, not over 60%."
+          "body": ". Fourteen factors reduce risk by more than 60%.** Addressing 14 modifiable factors could prevent or delay roughly 45% of dementia cases worldwide. This is a population estimate, not the benefit guaranteed to an individual."
         }
       ],
       [
@@ -240767,7 +240767,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Inherited susceptibility and modifiable exposures both contribute to dementia risk. Inherited apolipoprotein E (APOE) alleles are fixed and cannot be changed by intervention.\n\n**APOE ε4 is a significant inherited risk factor for dementia.** The other statements misstate the 2024 Lancet Commission findings.\n"
+        "text": "Inherited susceptibility and modifiable exposures both contribute to dementia risk. Inherited apolipoprotein E (APOE) alleles are fixed and cannot be changed by intervention.\n\n**APOE ε4 is an inherited susceptibility factor. Its presence cannot be changed, but a carrier’s overall dementia risk can still be modified.**\n"
       },
       {
         "options": [
@@ -240790,7 +240790,7 @@
         ]
       },
       {
-        "text": "\nReference · Livingston et al., Dementia Prevention, Intervention, and Care: 2024 Report of the Lancet Standing Commission, Lancet 2024;404:572–628, p. 573. Hazzard 8e, p. 895."
+        "text": "\nReference · Livingston et al., Dementia Prevention, Intervention, and Care: 2024 Report of the Lancet Standing Commission, Lancet 2024;404:572–628, p. 573. Hazzard 8e, p. 895.\n\nKey note: The inherited allele is fixed. The 2024 Lancet Commission explicitly states that dementia risk is modifiable irrespective of APOE genetic status (p. 573)."
       }
     ]
   },
@@ -241073,7 +241073,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "When dementia develops more than a year after well-established Parkinson motor symptoms, the syndrome is Parkinson disease dementia. **A cholinesterase inhibitor such as rivastigmine or donepezil can improve cognitive symptoms.**\n\n**A. Levodopa.** It treats motor symptoms, not cognitive decline.\n**B. Cholinesterase inhibitors.** These increase cholinergic signaling and can help cognition. Benefits vary and are usually limited, so review function and tolerability after starting.\n**C. Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis in older adults.\n**D. Antipsychotics.** They do not treat cognition, and antipsychotics other than quetiapine and clozapine are more likely to worsen parkinsonism.\n\nReference · Hazzard 8e, pp. 870, 928, 944, 947–948, 984.",
+    "explanation": "When dementia develops more than a year after well-established Parkinson motor symptoms, the syndrome is Parkinson disease dementia. **A cholinesterase inhibitor such as rivastigmine or donepezil can improve cognitive symptoms.**\n\n**A. Levodopa.** It treats motor symptoms, not cognitive decline.\n**B. Cholinesterase inhibitors.** These increase cholinergic signaling and can help cognition. Benefits vary and are usually limited, so review function and tolerability after starting.\n**C. Dopamine agonists.** They treat motor symptoms and are more likely than levodopa to cause hallucinations, confusion and psychosis in older adults.\n**D. Antipsychotics.** Many dopamine-blocking antipsychotics worsen parkinsonism. Selected agents may reduce distressing psychosis, but they do not restore cognition.\n\nReference · Hazzard 8e, pp. 870, 928, 944, 947–948, 984.",
     "ref": "Hazzard 8e · p. 870",
     "images": [],
     "topic": 40,
@@ -241114,7 +241114,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Antipsychotics.** They do not treat cognition, and antipsychotics other than quetiapine and clozapine are more likely to worsen parkinsonism."
+          "body": ". Antipsychotics.** Many dopamine-blocking antipsychotics worsen parkinsonism. Selected agents may reduce distressing psychosis, but they do not restore cognition."
         }
       ]
     ],
@@ -241694,7 +241694,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "In a right-handed person the left hemisphere is dominant for language and the right (nondominant) hemisphere for spatial attention, so the side of a middle cerebral artery (MCA) infarct changes the deficits it causes.\n\n**Ischemia of the nondominant (right) hemisphere results in neglect, visuospatial and tactile, so some patients with a right MCA infarct have neglect.**\n\n**A. Neglect with right MCA stroke.** Neglect of the left visual hemifield and extinction to double tactile stimulation are seen most often in nondominant hemispheric syndromes.\n**B. Global aphasia with right MCA stroke.** Global or partial aphasia comes from ischemia of the dominant hemisphere, the left in a right-handed patient.\n**C. Visual impairment with left MCA stroke.** Contralateral homonymous hemianopia can occur when the optic radiations are affected by either a left or a right MCA stroke, so visual impairment does not define a left-MCA syndrome.\n**D. Leg more affected than arm with left MCA stroke.** Leg-predominant weakness is the anterior cerebral artery pattern; an MCA stem occlusion weakens the face, arm and leg together.\n\nReference · Hazzard 8e, p. 958. Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 6–9.",
+    "explanation": "In a right-handed person the left hemisphere is usually dominant for language and the right for spatial attention, so the side of a middle cerebral artery (MCA) infarct changes the deficits it causes.\n\n**Ischemia of the nondominant (right) hemisphere results in neglect, visuospatial and tactile, so some patients with a right MCA infarct have neglect.**\n\n**A. Neglect with right MCA stroke.** Neglect of the left visual hemifield and extinction to double tactile stimulation are seen most often in nondominant hemispheric syndromes.\n**B. Global aphasia with right MCA stroke.** Global or partial aphasia comes from ischemia of the dominant hemisphere, usually the left in a right-handed patient.\n**C. Visual impairment with left MCA stroke.** Contralateral homonymous hemianopia can occur when the optic radiations are affected by either a left or a right MCA stroke, so visual impairment does not define a left-MCA syndrome.\n**D. Leg more affected than arm with left MCA stroke.** Leg-predominant weakness is the anterior cerebral artery pattern; an MCA stem occlusion weakens the face, arm and leg together.\n\nReference · Hazzard 8e, p. 958. Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 6–9.",
     "ref": "Teasell et al. Stroke Rehabilitation Clinician Handbook 2020. 1. Clinical Consequences of Stroke. · pp. 6–9",
     "images": [],
     "topic": 20,
@@ -241719,7 +241719,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Global aphasia with right MCA stroke.** Global or partial aphasia comes from ischemia of the dominant hemisphere, the left in a right-handed patient."
+          "body": ". Global aphasia with right MCA stroke.** Global or partial aphasia comes from ischemia of the dominant hemisphere, usually the left in a right-handed patient."
         }
       ],
       [
@@ -241739,7 +241739,7 @@
     ],
     "explanationParts": [
       {
-        "text": "In a right-handed person the left hemisphere is dominant for language and the right (nondominant) hemisphere for spatial attention, so the side of a middle cerebral artery (MCA) infarct changes the deficits it causes.\n\n**Ischemia of the nondominant (right) hemisphere results in neglect, visuospatial and tactile, so some patients with a right MCA infarct have neglect.**\n"
+        "text": "In a right-handed person the left hemisphere is usually dominant for language and the right for spatial attention, so the side of a middle cerebral artery (MCA) infarct changes the deficits it causes.\n\n**Ischemia of the nondominant (right) hemisphere results in neglect, visuospatial and tactile, so some patients with a right MCA infarct have neglect.**\n"
       },
       {
         "options": [
@@ -241871,7 +241871,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Return to sinus rhythm after an acute illness does not end the need for stroke prevention: in atrial fibrillation (AF) the need for anticoagulation is set by the CHA₂DS₂-VASc score. He scores 3 (two points for age 75, one for previous myocardial infarction), above the threshold of 2 for men.\n\n**Stop aspirin and prescribe apixaban 5 mg twice daily, because he needs anticoagulation, meets none of the dose-reduction criteria, and antiplatelet agents should be eliminated if possible to lower bleeding risk.** This assumes the coronary disease is stable with no separate antiplatelet indication.\n\n**A. Add apixaban 2.5 mg twice daily.** He is 75, weighs 70 kg and has normal renal function. He does not meet the combined age, weight and creatinine criteria for dose reduction, and keeping aspirin would add bleeding risk.\n**B. Replace aspirin with apixaban 5 mg twice daily** — This gives full-dose stroke prevention without unnecessary antiplatelet therapy five years after the coronary event.\n**C. Add rivaroxaban 15 mg daily** — The 15 mg dose is for creatinine clearance 30–49 mL/min, and his kidney function is normal. Adding it to aspirin introduces a second avoidable risk.\n**D. Continue aspirin alone** — His score calls for anticoagulation, not aspirin. One mechanical fall prompts fall-risk reduction rather than abandonment of anticoagulation, whose benefits outweigh bleeding risk in most scenarios.\n\nReference · Hazzard 8e, pp. 1202–1205, Tables 77-7 to 77-9. 2023 ACC/AHA/ACCP/HRS AF guideline, §6.8.2.",
+    "explanation": "Return to sinus rhythm after an acute illness does not end the need for stroke prevention: in atrial fibrillation (AF) the need for anticoagulation is set by the CHA₂DS₂-VASc score. He scores 3 (two points for age 75, one for previous myocardial infarction), above the threshold of 2 for men.\n\n**Stop aspirin and prescribe apixaban 5 mg twice daily, because he needs anticoagulation, meets none of the dose-reduction criteria, and antiplatelet agents should be eliminated if possible to lower bleeding risk.** This assumes the coronary disease is stable with no separate antiplatelet indication.\n\n**A. Add apixaban 2.5 mg twice daily.** He is 75, weighs 70 kg and has normal renal function. He does not meet the combined age, weight and creatinine criteria for dose reduction, and keeping aspirin would add bleeding risk.\n**B. Replace aspirin with apixaban 5 mg twice daily** — This gives full-dose stroke prevention without unnecessary antiplatelet therapy five years after the coronary event.\n**C. Reduced-dose rivaroxaban plus aspirin.** Rivaroxaban 15 mg once daily is a renal-adjusted atrial fibrillation dose. His kidney function is normal, and retaining aspirin adds bleeding risk when there is no separate indication for antiplatelet therapy.\n**D. Continue aspirin alone** — His score calls for anticoagulation, not aspirin. One mechanical fall prompts fall-risk reduction rather than abandonment of anticoagulation, whose benefits outweigh bleeding risk in most scenarios.\n\nReference · Hazzard 8e, pp. 1202–1205, Tables 77-7 to 77-9. 2023 ACC/AHA/ACCP/HRS AF guideline, §6.8.2.",
     "ref": "Hazzard 8e · p. 1202-1203 · Table 77-8",
     "images": [],
     "topic": 41,
@@ -241903,7 +241903,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add rivaroxaban 15 mg daily** — The 15 mg dose is for creatinine clearance 30–49 mL/min, and his kidney function is normal. Adding it to aspirin introduces a second avoidable risk."
+          "body": ". Reduced-dose rivaroxaban plus aspirin.** Rivaroxaban 15 mg once daily is a renal-adjusted atrial fibrillation dose. His kidney function is normal, and retaining aspirin adds bleeding risk when there is no separate indication for antiplatelet therapy."
         }
       ],
       [
@@ -242770,7 +242770,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "For eligible older adults with nonvalvular atrial fibrillation or venous thromboembolism, the choice of initial anticoagulant must weigh both efficacy and bleeding. Starting anticoagulation is a different decision from continuing well-controlled longstanding warfarin.\n\n**Avoid starting warfarin when a suitable direct oral anticoagulant (DOAC) is accessible.** Warfarin can be appropriate when alternatives are contraindicated or face substantial barriers.\n\n**A. Similar efficacy and major bleeding.** Warfarin carries greater major bleeding risk, particularly intracranial bleeding, with similar or lower effectiveness.\n**B. Dabigatran superior to apixaban.** Dabigatran warrants caution because of gastrointestinal and major bleeding concerns compared with alternatives including apixaban.\n**C. Avoid all apixaban use in end-stage renal disease.** The 2023 update removed the blanket renal avoidance criterion. Indication, renal function, and appropriate dosing still need review.\n**D. Avoid initial warfarin if alternatives suit.** An eligible patient generally starts an appropriate DOAC. Contraindications or substantial access barriers can change that decision.\n\nReference · 2023 AGS Beers Criteria, pp. 2057, 2068–2069, 2071.",
+    "explanation": "For eligible older adults with nonvalvular atrial fibrillation or venous thromboembolism, the choice of initial anticoagulant must weigh both efficacy and bleeding. Starting anticoagulation is a different decision from continuing well-controlled longstanding warfarin.\n\n**Avoid starting warfarin when a suitable direct oral anticoagulant (DOAC) is accessible.** Warfarin can be appropriate when alternatives are contraindicated or face substantial barriers.\n\n**A. Similar efficacy and major bleeding.** Warfarin carries greater major bleeding risk, particularly intracranial bleeding, with similar or lower effectiveness.\n**B. Dabigatran superior to apixaban.** Dabigatran warrants caution because of gastrointestinal and major bleeding concerns compared with alternatives including apixaban.\n**C. Avoid all apixaban use in end-stage renal disease.** Apixaban can be considered in selected people with end-stage kidney disease. Indication, renal function, and appropriate dosing still need review.\n**D. Avoid initial warfarin if alternatives suit.** An eligible patient generally starts an appropriate DOAC. Contraindications or substantial access barriers can change that decision.\n\nReference · 2023 AGS Beers Criteria, pp. 2057, 2068–2069, 2071.",
     "ref": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71:2052–2081. · p. 2057 · Table 2",
     "images": [],
     "topic": 8,
@@ -242801,7 +242801,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid all apixaban use in end-stage renal disease.** The 2023 update removed the blanket renal avoidance criterion. Indication, renal function, and appropriate dosing still need review."
+          "body": ". Avoid all apixaban use in end-stage renal disease.** Apixaban can be considered in selected people with end-stage kidney disease. Indication, renal function, and appropriate dosing still need review."
         }
       ],
       [
@@ -267783,13 +267783,13 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Weeks of constitutional symptoms, native-valve vegetation and negative cultures obtained before antibiotics suggest subacute culture-negative endocarditis.\n\n**Doxycycline, vancomycin and ceftriaxone is the empiric combination described for this presentation while additional diagnostic testing proceeds.**\n\n**A. Doxycycline, vancomycin and ceftriaxone.** The regimen combines broad conventional pathogen coverage with an agent relevant to selected fastidious causes.\n**B. Gentamicin and ceftriaxone.** This omits the broader resistant gram-positive coverage and the doxycycline component.\n**C. Rifampin, ceftriaxone and ampicillin.** Rifampin is not a substitute for vancomycin and doxycycline in this native-valve approach.\n**D. Doxycycline and cefazolin.** This pair narrows empiric coverage excessively before the pathogen is identified.\n\nReference · Harrison 22e, p. 1045.",
+    "explanation": "Weeks of constitutional symptoms, native-valve vegetation and negative cultures obtained before antibiotics suggest subacute culture-negative endocarditis.\n\n**Doxycycline, vancomycin and ceftriaxone is an empiric option for this presentation while additional diagnostic testing proceeds.**\n\n**A. Doxycycline, vancomycin and ceftriaxone.** Vancomycin and ceftriaxone cover common native-valve pathogens. Doxycycline adds coverage for Bartonella, a cause of culture-negative endocarditis.\n**B. Gentamicin and ceftriaxone.** This omits the broader resistant gram-positive coverage and the doxycycline component.\n**C. Rifampin, ceftriaxone and ampicillin.** Rifampin is not a substitute for vancomycin and doxycycline in this native-valve approach.\n**D. Doxycycline and cefazolin.** This pair narrows empiric coverage excessively before the pathogen is identified.\n\nReference · Harrison 22e, p. 1045.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Doxycycline, vancomycin and ceftriaxone.** The regimen combines broad conventional pathogen coverage with an agent relevant to selected fastidious causes."
+          "body": ". Doxycycline, vancomycin and ceftriaxone.** Vancomycin and ceftriaxone cover common native-valve pathogens. Doxycycline adds coverage for Bartonella, a cause of culture-negative endocarditis."
         }
       ],
       [
@@ -267816,7 +267816,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Weeks of constitutional symptoms, native-valve vegetation and negative cultures obtained before antibiotics suggest subacute culture-negative endocarditis.\n\n**Doxycycline, vancomycin and ceftriaxone is the empiric combination described for this presentation while additional diagnostic testing proceeds.**\n"
+        "text": "Weeks of constitutional symptoms, native-valve vegetation and negative cultures obtained before antibiotics suggest subacute culture-negative endocarditis.\n\n**Doxycycline, vancomycin and ceftriaxone is an empiric option for this presentation while additional diagnostic testing proceeds.**\n"
       },
       {
         "options": [
@@ -289404,7 +289404,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "In hypercalcemia, parathyroid hormone (PTH) should be suppressed. A high or inappropriately high-normal PTH points to a PTH-dependent cause, while a low PTH points to a PTH-independent cause.\n\n**High PTH in a patient with renal failure fits tertiary hyperparathyroidism, in which chronic severe secondary hyperparathyroidism (for example, chronic kidney disease stage 5) causes parathyroid hyperplasia with autonomous PTH secretion and hypercalcemia.**\n\n**A. Elevated 1,25-dihydroxyvitamin D excludes malignancy** — Lymphoma causes 1,25-dihydroxyvitamin D-dependent hypercalcemia, one of the common malignancy-related, PTH-independent causes.\n**B. High PTH with renal failure** — Tertiary hyperparathyroidism is a PTH-dependent cause of hypercalcemia that follows long-standing severe secondary hyperparathyroidism in kidney disease.\n**C. High PTH in milk-alkali syndrome** — Milk-alkali syndrome is a PTH-independent cause, with high calcium and low PTH.\n**D. High PTH from a thiazide** — Thiazide diuretics are a PTH-independent cause, with high calcium and low PTH.\n\nReference · Hazzard 8e, pp. 1536–1538, Table 97-9.",
+    "explanation": "In hypercalcemia, parathyroid hormone (PTH) should be suppressed. A high or inappropriately high-normal PTH points to a PTH-dependent cause, while a low PTH points to a PTH-independent cause.\n\n**High PTH in a patient with renal failure fits tertiary hyperparathyroidism, in which chronic severe secondary hyperparathyroidism (for example, chronic kidney disease stage 5) causes parathyroid hyperplasia with autonomous PTH secretion and hypercalcemia.**\n\n**A. Elevated 1,25-dihydroxyvitamin D excludes malignancy** — Lymphoma causes 1,25-dihydroxyvitamin D-dependent hypercalcemia, one of the common malignancy-related, PTH-independent causes.\n**B. High PTH with renal failure** — Tertiary hyperparathyroidism is a PTH-dependent cause of hypercalcemia that follows long-standing severe secondary hyperparathyroidism in kidney disease.\n**C. High PTH in milk-alkali syndrome** — Milk-alkali syndrome is a PTH-independent cause, with high calcium and low PTH.\n**D. High PTH from a thiazide** — Thiazide diuretics are a PTH-independent cause, with high calcium and low PTH.\n\nReference · Harrison 21e, pp. 356–357, Table 54-1. Hazzard 8e, pp. 1536–1538, Table 97-9.",
     "optionRationales": [
       [
         {
@@ -289460,7 +289460,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1536–1538, Table 97-9."
+        "text": "\nReference · Harrison 21e, pp. 356–357, Table 54-1. Hazzard 8e, pp. 1536–1538, Table 97-9."
       }
     ]
   },
