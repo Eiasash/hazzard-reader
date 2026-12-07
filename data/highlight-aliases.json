@@ -99448,5 +99448,1335 @@
         227
       ]
     ]
+  },
+  {
+    "chapter": "105",
+    "id": "u205",
+    "old": "This microorganism should be suspected in severe COPD (FEV1 < 35% predicted), multiple previous antibiotic treatments, admission to ICU and/ or presence of bronchiectasis, and prior colonization with this organism.",
+    "new": "This microorganism should be suspected in severe COPD (FEV1 < 35% predicted), multiple previous antibiotic treatments, admission to ICU and/or presence of bronchiectasis, and prior colonization with this organism.",
+    "edits": [
+      [
+        140,
+        141,
+        140,
+        140
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u322",
+    "old": "Mildly frail seniors (ie, independent or nearly independent for all basic ADLs) at baseline may suffer acute functional and/ or cognitive impairment with pneumonia.",
+    "new": "Mildly frail seniors (ie, independent or nearly independent for all basic ADLs) at baseline may suffer acute functional and/or cognitive impairment with pneumonia.",
+    "edits": [
+      [
+        124,
+        125,
+        124,
+        124
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u508",
+    "old": "Risk factors for treatment failure and relapse include inadequate adherence to treatment, high burden of clinical disease (presence of cavitary disease, bilateral disease, and/ or extrapulmonary disease), drug resistance, malabsorption, malnourishment, and mistakes in diagnosis.",
+    "new": "Risk factors for treatment failure and relapse include inadequate adherence to treatment, high burden of clinical disease (presence of cavitary disease, bilateral disease, and/or extrapulmonary disease), drug resistance, malabsorption, malnourishment, and mistakes in diagnosis.",
+    "edits": [
+      [
+        176,
+        177,
+        176,
+        176
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u63",
+    "old": "(4) \u0007If isoniazid, rifampicin, or pyrazinamide cannot be used (severe liver disease or infection by a resistant strain): treatment should be done with the combination of at least four active drugs according to the antibiogram, administered for at least 18–24 months. The combination of a fluoroquinolone (levofloxacin 750 mg/day or moxifloxacin 400 mg/ day), an aminoglycoside (amikacin 1 g/day), a polypeptide (capreomycin 15 mg/kg/day), ethambutol, and at least one other active drug (linezolid [300–600 mg/day], ethionamide [15 mg/kg/day—maximum dose 1 g/day], or prothionamide and cycloserine [15 mg/kg/day—maximum dose 1 g/day] can be used.",
+    "new": "(4) \u0007If isoniazid, rifampicin, or pyrazinamide cannot be used (severe liver disease or infection by a resistant strain): treatment should be done with the combination of at least four active drugs according to the antibiogram, administered for at least 18–24 months. The combination of a fluoroquinolone (levofloxacin 750 mg/day or moxifloxacin 400 mg/day), an aminoglycoside (amikacin 1 g/day), a polypeptide (capreomycin 15 mg/kg/day), ethambutol, and at least one other active drug (linezolid [300–600 mg/day], ethionamide [15 mg/kg/day—maximum dose 1 g/day], or prothionamide and cycloserine [15 mg/kg/day—maximum dose 1 g/day] can be used.",
+    "edits": [
+      [
+        352,
+        353,
+        352,
+        352
+      ]
+    ]
+  },
+  {
+    "chapter": "42",
+    "id": "u78",
+    "old": "Frailty and diabetes. In the CHS, both frail and pre-frail subjects had higher rates of diabetes than nonfrail subjects. Furthermore, frail CHS participants were more likely to have higher glucose and insulin levels at baseline and on oral glucose tolerance testing than those who were not frail. Thus, there is no doubt that diabetes and frailty are closely interrelated, but what is uncertain is whether frailty leads to glucose disorders, glucose disorders lead to frailty, or both are casually [sic - causally] related to other common factors. Insulin resistance predicts incident frailty, and diabetes accelerates the loss of skeletal muscle strength—an important component of frailty. Increased expression of inflammatory markers in frail older adults may negatively influence late-life glucose tolerance leading to the development of diabetes and may also have an adverse impact on the microvascular complications of diabetes.",
+    "new": "Frailty and diabetes. In the CHS, both frail and prefrail subjects had higher rates of diabetes than nonfrail subjects. Furthermore, frail CHS participants were more likely to have higher glucose and insulin levels at baseline and on oral glucose tolerance testing than those who were not frail. Thus, there is no doubt that diabetes and frailty are closely interrelated, but what is uncertain is whether frailty leads to glucose disorders, glucose disorders lead to frailty, or both are casually [sic - causally] related to other common factors. Insulin resistance predicts incident frailty, and diabetes accelerates the loss of skeletal muscle strength—an important component of frailty. Increased expression of inflammatory markers in frail older adults may negatively influence late-life glucose tolerance leading to the development of diabetes and may also have an adverse impact on the microvascular complications of diabetes.",
+    "edits": [
+      [
+        52,
+        53,
+        52,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "44",
+    "id": "u830",
+    "old": "Since PLMS are so common in older adults, significant clinical sleep disturbance and/ or daytime sleepiness are required to make the diagnosis.",
+    "new": "Since PLMS are so common in older adults, significant clinical sleep disturbance and/or daytime sleepiness are required to make the diagnosis.",
+    "edits": [
+      [
+        85,
+        86,
+        85,
+        85
+      ]
+    ]
+  },
+  {
+    "chapter": "61",
+    "id": "u717",
+    "old": "The “direct pathway” is a monosynaptic, D1 receptor– mediated excitatory connection between the striatum and the globus pallidus pars interna (GPi) and substantia nigra pars reticulata (SNpr).",
+    "new": "The “direct pathway” is a monosynaptic, D1 receptor–mediated excitatory connection between the striatum and the globus pallidus pars interna (GPi) and substantia nigra pars reticulata (SNpr).",
+    "edits": [
+      [
+        52,
+        53,
+        52,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "61",
+    "id": "u1065",
+    "old": "One of the non-motor symptoms of PD is the tendency toward apathy and conservative decision making with decreased motivation.",
+    "new": "One of the nonmotor symptoms of PD is the tendency toward apathy and conservative decision making with decreased motivation.",
+    "edits": [
+      [
+        14,
+        15,
+        14,
+        14
+      ]
+    ]
+  },
+  {
+    "chapter": "75",
+    "id": "u201",
+    "old": "Current American College of Cardiology/ American Heart Association recommendations are listed in Table 75-2 .",
+    "new": "Current American College of Cardiology/American Heart Association recommendations are listed in Table 75-2 .",
+    "edits": [
+      [
+        39,
+        40,
+        39,
+        39
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u294",
+    "old": "Epidemiologic surveys of COPD are often based on symptoms of chronic bronchitis or physician-diagnosed emphysema/ COPD.",
+    "new": "Epidemiologic surveys of COPD are often based on symptoms of chronic bronchitis or physician-diagnosed emphysema/COPD.",
+    "edits": [
+      [
+        113,
+        114,
+        113,
+        113
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u329",
+    "old": "Third, several conditions such as kyphosis, weak respiratory muscles, obesity—all common among older adults—can lower the FVC, hence reduce the FEV1/ FVC ratio, and underlying COPD may be “masked” in such individuals.",
+    "new": "Third, several conditions such as kyphosis, weak respiratory muscles, obesity—all common among older adults—can lower the FVC, hence reduce the FEV1/FVC ratio, and underlying COPD may be “masked” in such individuals.",
+    "edits": [
+      [
+        149,
+        150,
+        149,
+        149
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u347",
+    "old": "Those with normal FEV1/ FVC ratio, with low FEV1 and evidence of inflammatory airways disease are at risk of disease progression.",
+    "new": "Those with normal FEV1/FVC ratio, with low FEV1 and evidence of inflammatory airways disease are at risk of disease progression.",
+    "edits": [
+      [
+        23,
+        24,
+        23,
+        23
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u376",
+    "old": "Importantly, polypharmacy and complex treatment regimens (which may include oxygen and/ or noninvasive ventilation) may impact adherence to medications, in turn affecting disease control.",
+    "new": "Importantly, polypharmacy and complex treatment regimens (which may include oxygen and/or noninvasive ventilation) may impact adherence to medications, in turn affecting disease control.",
+    "edits": [
+      [
+        87,
+        88,
+        87,
+        87
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u428",
+    "old": "Of note, an increased risk of cardiovascular events was demonstrated in a large cohort study within 30 days of new initiation of LABA and/ or LAMA therapy; hence, patients should be monitored especially carefully during this period.",
+    "new": "Of note, an increased risk of cardiovascular events was demonstrated in a large cohort study within 30 days of new initiation of LABA and/or LAMA therapy; hence, patients should be monitored especially carefully during this period.",
+    "edits": [
+      [
+        138,
+        139,
+        138,
+        138
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u477",
+    "old": "A modest reduction in exacerbations has been found among individuals with COPD with elevated peripheral blood eosinophil counts, and history of frequent exacerbations despite triple LABA/ LAMA/ICS treatment.",
+    "new": "A modest reduction in exacerbations has been found among individuals with COPD with elevated peripheral blood eosinophil counts, and history of frequent exacerbations despite triple LABA/LAMA/ICS treatment.",
+    "edits": [
+      [
+        187,
+        188,
+        187,
+        187
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u512",
+    "old": "Unfortunately, nebulizers have disadvantages, requiring a power source, are not easily portable, must be carefully maintained/ cleaned, and generally take longer to administer.",
+    "new": "Unfortunately, nebulizers have disadvantages, requiring a power source, are not easily portable, must be carefully maintained/cleaned, and generally take longer to administer.",
+    "edits": [
+      [
+        126,
+        127,
+        126,
+        126
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u646",
+    "old": "Other common causes of COPD exacerbation include exposure to environmental irritants (including pollutants, environmental smoke, strong odors such as floor cleansers or perfumes), GERD, allergens, and changes in ambient air temperature and/ or humidity.",
+    "new": "Other common causes of COPD exacerbation include exposure to environmental irritants (including pollutants, environmental smoke, strong odors such as floor cleansers or perfumes), GERD, allergens, and changes in ambient air temperature and/or humidity.",
+    "edits": [
+      [
+        240,
+        241,
+        240,
+        240
+      ]
+    ]
+  },
+  {
+    "chapter": "83",
+    "id": "u464",
+    "old": "ACEI radionuclide scintirenography using technetium-99m diethylenetriamine penta-acetic acid (99m Tc-DTPA) has shown high sensitivity and specificity for renovascular hypertension.",
+    "new": "ACEI radionuclide scintirenography using technetium-99m diethylenetriamine penta-acetic acid (99mTc-DTPA) has shown high sensitivity and specificity for renovascular hypertension.",
+    "edits": [
+      [
+        97,
+        98,
+        97,
+        97
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u685",
+    "old": "Educating caregivers on maintaining fecal continence in patients with dementia (with focus on constipation and other contributing factors) is crucial, and the same applies for patients with chronic neurologic diseases other than dementia, such as Parkinson disease, stroke, and neuropathic bowel (Constipation-Medical and physical issues-Caring for someone with dementia-Living with dementia-Alzheimer Europe [alzheimer-europe.org] from https://www.alzheimer-europe.org/Living-with-dementia/ Caring-for-someone-with-dementia/Medical-and-physical-issues/Constipation#fragment1; Constipation and Faecal Impaction - Information Sheet IS41 [alzscot.org] from https:// www.alzscot.org/sites/default/files/images/0000/0175/constipation-and-faecal-impaction.pdf).",
+    "new": "Educating caregivers on maintaining fecal continence in patients with dementia (with focus on constipation and other contributing factors) is crucial, and the same applies for patients with chronic neurologic diseases other than dementia, such as Parkinson disease, stroke, and neuropathic bowel (Constipation-Medical and physical issues-Caring for someone with dementia-Living with dementia-Alzheimer Europe [alzheimer-europe.org] from https://www.alzheimer-europe.org/Living-with-dementia/Caring-for-someone-with-dementia/Medical-and-physical-issues/Constipation#fragment1; Constipation and Faecal Impaction - Information Sheet IS41 [alzscot.org] from https://www.alzscot.org/sites/default/files/images/0000/0175/constipation-and-faecal-impaction.pdf).",
+    "edits": [
+      [
+        491,
+        664,
+        491,
+        662
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u986",
+    "old": "Of the three allelic forms ( ε 2, ε 3, and ε 4), AD risk is increased fourfold in individuals with at least one ε 4 allele and 12-fold in persons with two copies of the ε 4 allele.",
+    "new": "Of the three allelic forms (ε2, ε3, and ε4), AD risk is increased fourfold in individuals with at least one ε4 allele and 12-fold in persons with two copies of the ε4 allele.",
+    "edits": [
+      [
+        28,
+        171,
+        28,
+        165
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u987",
+    "old": "While ε 4 genotype modifies an individual’s risk of the disease, by itself it is neither necessary nor sufficient for the development of AD.",
+    "new": "While ε4 genotype modifies an individual’s risk of the disease, by itself it is neither necessary nor sufficient for the development of AD.",
+    "edits": [
+      [
+        7,
+        8,
+        7,
+        7
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u988",
+    "old": "In the Framingham study, 55% of ε 4 homozygote carriers, 27% of ε 4 heterozygote carriers, and 9% of noncarriers developed AD by age 85 [sic — in the Framingham report (Myers 1996) the 55% of ε4 homozygotes is by age 80; the 27% and 9% are by age 85].",
+    "new": "In the Framingham study, 55% of ε4 homozygote carriers, 27% of ε4 heterozygote carriers, and 9% of noncarriers developed AD by age 85 [sic — in the Framingham report (Myers 1996) the 55% of ε4 homozygotes is by age 80; the 27% and 9% are by age 85].",
+    "edits": [
+      [
+        33,
+        66,
+        33,
+        64
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u989",
+    "old": "APOE ε 4 genotype may contribute to AD by influencing processes related to the development of AD, including altering the rate of production, clearance, or aggregation of amyloid β-peptide and/or influencing cerebral cholesterol metabolism and inflammation.",
+    "new": "APOE ε4 genotype may contribute to AD by influencing processes related to the development of AD, including altering the rate of production, clearance, or aggregation of amyloid β-peptide and/or influencing cerebral cholesterol metabolism and inflammation.",
+    "edits": [
+      [
+        6,
+        7,
+        6,
+        6
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1001",
+    "old": "High midlife total cholesterol and blood pressure levels are associated with a two- to nearly threefold increased risk of developing AD decades later and may convey an even greater risk than that caused by APOE ε 4 allele.",
+    "new": "High midlife total cholesterol and blood pressure levels are associated with a two- to nearly threefold increased risk of developing AD decades later and may convey an even greater risk than that caused by APOE ε4 allele.",
+    "edits": [
+      [
+        212,
+        213,
+        212,
+        212
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1002",
+    "old": "Abnormal cholesterol metabolism is related to APOE ε 4 allele, suggesting that some of the adverse effects of this genotype on AD risk may be partially mediated through lipoprotein dysregulation.",
+    "new": "Abnormal cholesterol metabolism is related to APOE ε4 allele, suggesting that some of the adverse effects of this genotype on AD risk may be partially mediated through lipoprotein dysregulation.",
+    "edits": [
+      [
+        52,
+        53,
+        52,
+        52
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1033",
+    "old": "In the Indianapolis/ Ibadan studies, the incidence and prevalence of AD were significantly lower among Africans in Ibadan, Nigeria, than among age-matched African Americans in Indianapolis, suggesting that differences in environmental factors may play a larger role than race in influencing the development of AD.",
+    "new": "In the Indianapolis/Ibadan studies, the incidence and prevalence of AD were significantly lower among Africans in Ibadan, Nigeria, than among age-matched African Americans in Indianapolis, suggesting that differences in environmental factors may play a larger role than race in influencing the development of AD.",
+    "edits": [
+      [
+        20,
+        21,
+        20,
+        20
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1067",
+    "old": "However, unlike genetic mutations associated with familial AD, the presence of APOE ε 4 alone is insufficient to cause AD without additional factors.",
+    "new": "However, unlike genetic mutations associated with familial AD, the presence of APOE ε4 alone is insufficient to cause AD without additional factors.",
+    "edits": [
+      [
+        85,
+        86,
+        85,
+        85
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1068",
+    "old": "Even though the first report of an association between APOE ε 4 and AD was published decades ago, the precise molecular mechanisms underlying this association still remain elusive.",
+    "new": "Even though the first report of an association between APOE ε4 and AD was published decades ago, the precise molecular mechanisms underlying this association still remain elusive.",
+    "edits": [
+      [
+        61,
+        62,
+        61,
+        61
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1128",
+    "old": "It liberates a large N-terminal fragment of the protein (sβAPP) that is released in the extracellular milieu and a small (~12 kDa) membrane-anchored fragment called β - APP-CTF (or C99).",
+    "new": "It liberates a large N-terminal fragment of the protein (sβAPP) that is released in the extracellular milieu and a small (~12 kDa) membrane-anchored fragment called β-APP-CTF (or C99).",
+    "edits": [
+      [
+        166,
+        169,
+        166,
+        167
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1136",
+    "old": "Both of these fragments are generated only after γ - cleavage, require caspase-mediated processing of APP, and can activate proapoptotic pathways in a variety of cellular systems.",
+    "new": "Both of these fragments are generated only after γ-cleavage, require caspase-mediated processing of APP, and can activate proapoptotic pathways in a variety of cellular systems.",
+    "edits": [
+      [
+        50,
+        53,
+        50,
+        51
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1141",
+    "old": "Furthermore, causative mutations in the genes that encode for PS1 and PS2, which are also implicated in the metabolism of APP, have been found and are associated with familial forms of AD, thereby conferring additional strength to the linkage between APP/ Aβ metabolism and AD.",
+    "new": "Furthermore, causative mutations in the genes that encode for PS1 and PS2, which are also implicated in the metabolism of APP, have been found and are associated with familial forms of AD, thereby conferring additional strength to the linkage between APP/Aβ metabolism and AD.",
+    "edits": [
+      [
+        255,
+        256,
+        255,
+        255
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1254",
+    "old": "A thorough medication review should be conducted to assess all prescription and nonprescription medications and the association of any medication initiation and/ or dose adjustment with changes in cognitive symptoms.",
+    "new": "A thorough medication review should be conducted to assess all prescription and nonprescription medications and the association of any medication initiation and/or dose adjustment with changes in cognitive symptoms.",
+    "edits": [
+      [
+        161,
+        162,
+        161,
+        161
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1292",
+    "old": "In persons with suspected seizure disorder or Creutzfeldt– Jakob disease, an electroencephalogram (EEG) may be considered.",
+    "new": "In persons with suspected seizure disorder or Creutzfeldt–Jakob disease, an electroencephalogram (EEG) may be considered.",
+    "edits": [
+      [
+        58,
+        59,
+        58,
+        58
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u668",
+    "old": "Both SPECT and FDG-PET demonstrate bilateral frontal hypometabolism/ hypoperfusion in patients with FTD.",
+    "new": "Both SPECT and FDG-PET demonstrate bilateral frontal hypometabolism/hypoperfusion in patients with FTD.",
+    "edits": [
+      [
+        68,
+        69,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u11",
+    "old": "Treatment of COPD in seniors is complicated by difficulty with drug administration (eg, due to cognitive impairment, physical disability) and may require additional teaching/coaching and assessment to achieve optimal outcomes. Clinicians should be aware of potential adverse effects of COPD pharmacotherapies, including arrhythmia, constipation, urinary retention, pneumonia, glaucoma, osteoporosis, compression fracture, thrush, and skin bruising.",
+    "new": "Treatment of COPD in seniors is complicated by difficulty with drug administration (eg, due to cognitive impairment, physical disability) and may require additional teaching/coaching and assessment to achieve optimal outcomes. Clinicians should be aware of potential adverse effects of COPD pharmacotherapies, including arrythmia, constipation, urinary retention, pneumonia, glaucoma, osteoporosis, compression fracture, thrush, and skin bruising.",
+    "edits": [
+      [
+        323,
+        324,
+        323,
+        323
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u201",
+    "old": "In this chapter, we review the geriatrician’s approach to the evaluation and management of the most common nonthyroid endocrine disorders that occur in patients 65 years or older.",
+    "new": "In this chapter, we review the geriatrician’s approach to the evaluation and management of the most common non-thyroid endocrine disorders that occur in patients 65 years or older.",
+    "edits": [
+      [
+        110,
+        110,
+        110,
+        111
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u391",
+    "old": "A pheochromocytoma should be considered in patients with new-onset of severe headaches or unexplained paroxysmal chest pain, diaphoresis, or tachycardia.",
+    "new": "A pheochromocytoma should be considered in patients with new onset of severe headaches or unexplained paroxysmal chest pain, diaphoresis, or tachycardia.",
+    "edits": [
+      [
+        60,
+        61,
+        60,
+        61
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u111",
+    "old": "Older patients may demonstrate low bone mineral density, osteopenia or osteoporosis, in cortical bone sites (ie, 1/3 distal radius) and have an increased fracture risk. Rarely, osteitis fibrosa cystica (osteopenia, subperiosteal bone resorption, brown tumors, bone cysts, and diffuse lytic foci [“salt and pepper”] skull) may occur with longstanding, severe primary hyperparathyroidism.",
+    "new": "Older patients may demonstrate low bone mineral density, osteopenia or osteoporosis, in cortical bone sites (ie, 1/3 distal radius) and have an increased fracture risk. Rarely, osteitis fibrosa cystica (osteopenia, subperiosteal bone resorption, brown tumors, bone cysts, and diffuse lytic foci [“salt and pepper”] skull) may occur with long-standing, severe primary hyperparathyroidism.",
+    "edits": [
+      [
+        341,
+        341,
+        341,
+        342
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u128",
+    "old": "↓ 25-Hydroxylation or ↑ 25-OH-vitamin D catabolism in the liver: end-stage liver disease (cirrhosis); anticonvulsants",
+    "new": "↓ 25-Hydroxylation or ↑ 25 OH-vitamin D catabolism in the liver: end-stage liver disease (cirrhosis); anticonvulsants",
+    "edits": [
+      [
+        26,
+        27,
+        26,
+        27
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u129",
+    "old": "↓ 1-Hydroxylation of 25-OH-vitamin D in the kidney: age (proportional to ↓ in GFR); end-stage kidney disease (CKD stage 4–5); hypoparathyroidism",
+    "new": "↓ 1-Hydroxylation of 25 OH-vitamin D in the kidney: age (proportional to ↓ in GFR); end-stage kidney disease (CKD stage 4–5); hypoparathyroidism",
+    "edits": [
+      [
+        23,
+        24,
+        23,
+        24
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u131",
+    "old": "↓ 1,25(OH)2-vitamin D action in the gut (vitamin D resistance): age; glucocorticoids",
+    "new": "↓ 1,25 (OH)2-vitamin D action in the gut (vitamin D resistance): age; glucocorticoids",
+    "edits": [
+      [
+        6,
+        6,
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "chapter": "97",
+    "id": "u546",
+    "old": "↓ = Decreased; ↑ = Increased; 1,25(OH)2-vitamin D = 1,25-dihydroxyvitamin D; 25-OH-vitamin D = 25-hydroxyvitamin D; CKD = chronic kidney disease; GFR = glomerular filtration rate; SPF = sun protection factor; UVB = ultraviolet B.",
+    "new": "↓ = Decreased; ↑ = Increased; 1,25 (OH)2-vitamin D = 1,25-dihydroxyvitamin D; 25 OH-vitamin D = 25-hydroxyvitamin D; CKD = chronic kidney disease; GFR = glomerular filtration rate; SPF = sun protection factor; UVB = ultraviolet B.",
+    "edits": [
+      [
+        34,
+        80,
+        34,
+        81
+      ]
+    ]
+  },
+  {
+    "chapter": "104",
+    "id": "u127",
+    "old": "Close contact between residents and staff plays a key role in the spread of respiratory infections (eg, influenza, RSV) or infections transmitted by contact (eg, Streptococcus pyogenes , C difficile ).",
+    "new": "Close contact between residents and staff plays a key role in the spread of respiratory infections (eg, influenza, RSV) or infections transmitted by contact (eg, Streptococcus pyogenes, C difficile).",
+    "edits": [
+      [
+        184,
+        199,
+        184,
+        197
+      ]
+    ]
+  },
+  {
+    "chapter": "104",
+    "id": "u166",
+    "old": "Just being in a high-risk environment increases the risk of adverse consequences ( C difficile infection [CDI], non-CDI diarrhea, MDRO colonization and infection, allergic reactions, or general medication adverse events) ( Figure 104-2 ).",
+    "new": "Just being in a high-risk environment increases the risk of adverse consequences (C difficile infection [CDI], non-CDI diarrhea, MDRO colonization and infection, allergic reactions, or general medication adverse events) ( Figure 104-2 ).",
+    "edits": [
+      [
+        82,
+        83,
+        82,
+        82
+      ]
+    ]
+  },
+  {
+    "chapter": "104",
+    "id": "u317",
+    "old": "2nd gen, second generation; 3rd gen, third generation; amox/clav, amoxicillin-clavulanate; carbepenem [sic - carbapenem], imipenem-cilastatin or meropenem; ceph, cephalosporin; clinda, clindamycin; COPD, chronic obstructive pulmonary disease; FQ, fluoroquinolone; GAS, group A streptococci ( S pyogenes ); HUS/TTP, hemolytic uremic syndrome/thrombotic thrombocytopenia [sic - thrombocytopenic] purpura; MRSA, methicillin-resistant S aureus ; MDRO, multidrug-resistant organism; pip/tazo, piperacillin-tazobactam; resp-FQ, respiratory fluoroquinolone (levofloxacin, moxifloxacin); ticar/clav, ticarcillin-clavulanate; TMP-SMX, trimethoprim-sulfamethoxazole; vanco, vancomycin; UTI, urinary tract infection.",
+    "new": "2nd gen, second generation; 3rd gen, third generation; amox/clav, amoxicillin-clavulanate; carbepenem [sic - carbapenem], imipenem-cilastatin or meropenem; ceph, cephalosporin; clinda, clindamycin; COPD, chronic obstructive pulmonary disease; FQ, fluoroquinolone; GAS, group A streptococci (S pyogenes); HUS/TTP, hemolytic uremic syndrome/thrombotic thrombocytopenia [sic - thrombocytopenic] purpura; MRSA, methicillin-resistant S aureus; MDRO, multidrug-resistant organism; pip/tazo, piperacillin-tazobactam; resp-FQ, respiratory fluoroquinolone (levofloxacin, moxifloxacin); ticar/clav, ticarcillin-clavulanate; TMP-SMX, trimethoprim-sulfamethoxazole; vanco, vancomycin; UTI, urinary tract infection.",
+    "edits": [
+      [
+        291,
+        440,
+        291,
+        437
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u147",
+    "old": "With an increase in age, there is a reduction in the frequency of microorganisms conventionally known as atypical ( Legionella pneumophila, Mycoplasma pneumoniae, and Chlamydophila pneumoniae ), and there is a relative increase in the incidence of pneumonia due to Haemophilus influenzae and gram-negative bacilli (GNB).",
+    "new": "With an increase in age, there is a reduction in the frequency of microorganisms conventionally known as atypical (Legionella pneumophila, Mycoplasma pneumoniae, and Chlamydophila pneumoniae), and there is a relative increase in the incidence of pneumonia due to Haemophilus influenzae and gram-negative bacilli (GNB).",
+    "edits": [
+      [
+        115,
+        192,
+        115,
+        190
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u157",
+    "old": "Neutropenia favors pneumonia due to Staphylococcus aureus (SA), enteric GNB such as Pseudomonas aeruginosa (Ps), and fungi (especially Aspergillus spp, Mucor , or Candida ).",
+    "new": "Neutropenia favors pneumonia due to Staphylococcus aureus (SA), enteric GNB such as Pseudomonas aeruginosa (Ps), and fungi (especially Aspergillus spp, Mucor, or Candida).",
+    "edits": [
+      [
+        157,
+        171,
+        157,
+        169
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u158",
+    "old": "Cellular immunodeficiency, as in an advanced HIV infection, transplant patients, or those receiving immunosuppressive therapy, predisposes to bacterial pneumonia with a much larger spectrum than in immunocompetent patients, including Ps, SA, L pneumophila , tuberculosis, invasive fungal infections, Pneumocystis jiroveci , viral pneumonia due to cytomegalovirus or RSV, helminths, or protozoa.",
+    "new": "Cellular immunodeficiency, as in an advanced HIV infection, transplant patients, or those receiving immunosuppressive therapy, predisposes to bacterial pneumonia with a much larger spectrum than in immunocompetent patients, including Ps, SA, L pneumophila, tuberculosis, invasive fungal infections, Pneumocystis jiroveci, viral pneumonia due to cytomegalovirus or RSV, helminths, or protozoa.",
+    "edits": [
+      [
+        255,
+        322,
+        255,
+        320
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u163",
+    "old": "The microorganisms most frequently isolated in HAP are enteric GNB ( Klebsiella pneumoniae , Escherichia coli , Ps, Serratia marcescens , and Enterobacter spp), followed by gram-positive cocci (SA).",
+    "new": "The microorganisms most frequently isolated in HAP are enteric GNB (Klebsiella pneumoniae, Escherichia coli, Ps, Serratia marcescens, and Enterobacter spp), followed by gram-positive cocci (SA).",
+    "edits": [
+      [
+        68,
+        136,
+        68,
+        132
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u167",
+    "old": "In early HAP (within 5 days), the most common etiology is enteric GNB ( E coli , K pneumoniae , Proteus, and Serratia ), H influenzae , SA, and S pneumoniae .",
+    "new": "In early HAP (within 5 days), the most common etiology is enteric GNB (E coli, K pneumoniae, Proteus, and Serratia), H influenzae, SA, and S pneumoniae.",
+    "edits": [
+      [
+        71,
+        157,
+        71,
+        151
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u199",
+    "old": "This study concluded that functional impairment is associated with more frequent colonization by GNB, especially Enterobacteriaceae .",
+    "new": "This study concluded that functional impairment is associated with more frequent colonization by GNB, especially Enterobacteriaceae.",
+    "edits": [
+      [
+        131,
+        132,
+        131,
+        131
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u213",
+    "old": "In the context of outbreaks in institutionalized patients, pneumonia can be caused either by primary viral agents or by a bacterial superinfection from S pneumoniae , SA, and H influenzae .",
+    "new": "In the context of outbreaks in institutionalized patients, pneumonia can be caused either by primary viral agents or by a bacterial superinfection from S pneumoniae, SA, and H influenzae.",
+    "edits": [
+      [
+        164,
+        188,
+        164,
+        186
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u260",
+    "old": "The presence of SA, Klebsiella pneumoniae , or Ps in Gram stain of the purulent sputum requires consideration when choosing the antibiotic treatment.",
+    "new": "The presence of SA, Klebsiella pneumoniae, or Ps in Gram stain of the purulent sputum requires consideration when choosing the antibiotic treatment.",
+    "edits": [
+      [
+        41,
+        42,
+        41,
+        41
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u344",
+    "old": "There is some controversy, except for L pneumophila , regarding the benefit of atypical pathogen coverage; American guidelines recommend adequate coverage of atypical pathogens in all cases, while the British guidelines limit it to patients requiring hospitalization.",
+    "new": "There is some controversy, except for L pneumophila, regarding the benefit of atypical pathogen coverage; American guidelines recommend adequate coverage of atypical pathogens in all cases, while the British guidelines limit it to patients requiring hospitalization.",
+    "edits": [
+      [
+        51,
+        52,
+        51,
+        51
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u345",
+    "old": "For L pneumophila , recent studies show similar rates of causality in nonsevere pneumonia and those requiring hospitalization.",
+    "new": "For L pneumophila, recent studies show similar rates of causality in nonsevere pneumonia and those requiring hospitalization.",
+    "edits": [
+      [
+        17,
+        18,
+        17,
+        17
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u346",
+    "old": "Therefore, if it is not possible to rule out infection due to Legionella , a macrolide or respiratory quinolone should be given with a β-lactam.",
+    "new": "Therefore, if it is not possible to rule out infection due to Legionella, a macrolide or respiratory quinolone should be given with a β-lactam.",
+    "edits": [
+      [
+        72,
+        73,
+        72,
+        72
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u355",
+    "old": "However, there are exceptions, and treatment should be extended in cases of infection by Legionella , resistant GNB, or MRSA.",
+    "new": "However, there are exceptions, and treatment should be extended in cases of infection by Legionella, resistant GNB, or MRSA.",
+    "edits": [
+      [
+        99,
+        100,
+        99,
+        99
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u362",
+    "old": "Broadening the antimicrobial spectrum should follow, and risk factors for unusual pathogens reevaluated or the possibility of infection by fungi, mycobacteria, Nocardia , and other unusual pathogens reconsidered.",
+    "new": "Broadening the antimicrobial spectrum should follow, and risk factors for unusual pathogens reevaluated or the possibility of infection by fungi, mycobacteria, Nocardia, and other unusual pathogens reconsidered.",
+    "edits": [
+      [
+        168,
+        169,
+        168,
+        168
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u384",
+    "old": "More than 1.7 billion people (about 25% of the world population) are estimated to be infected with M tuberculosis .",
+    "new": "More than 1.7 billion people (about 25% of the world population) are estimated to be infected with M tuberculosis.",
+    "edits": [
+      [
+        113,
+        114,
+        113,
+        113
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u393",
+    "old": "Tuberculosis really only designates the disease caused by M tuberculosis , the main reservoir of which is humans.",
+    "new": "Tuberculosis really only designates the disease caused by M tuberculosis, the main reservoir of which is humans.",
+    "edits": [
+      [
+        72,
+        73,
+        72,
+        72
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u394",
+    "old": "A similar disease can occasionally be found due to infection with closely related mycobacteria, such as M bovis , M africanum , and M microti , which, in conjunction with M tuberculosis , are known as the Mycobacterium tuberculosis complex.",
+    "new": "A similar disease can occasionally be found due to infection with closely related mycobacteria, such as M bovis, M africanum, and M microti, which, in conjunction with M tuberculosis, are known as the Mycobacterium tuberculosis complex.",
+    "edits": [
+      [
+        111,
+        186,
+        111,
+        182
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u482",
+    "old": "Sputum samples must initially be examined by smear before and after concentrations and then cultured for M tuberculosis .",
+    "new": "Sputum samples must initially be examined by smear before and after concentrations and then cultured for M tuberculosis.",
+    "edits": [
+      [
+        119,
+        120,
+        119,
+        119
+      ]
+    ]
+  },
+  {
+    "chapter": "105",
+    "id": "u484",
+    "old": "Culture methods may require up to 6 weeks for growth, and therefore, many laboratories use radiometric procedures for the isolation and susceptibility testing of M tuberculosis .",
+    "new": "Culture methods may require up to 6 weeks for growth, and therefore, many laboratories use radiometric procedures for the isolation and susceptibility testing of M tuberculosis.",
+    "edits": [
+      [
+        176,
+        177,
+        176,
+        176
+      ]
+    ]
+  },
+  {
+    "chapter": "42",
+    "id": "u141",
+    "old": "Examples are walking speed , poor lower extremity performance , reduced physical activity , reduced muscle strength , poor memory , number of diseases , number of drug treatments , and many others.",
+    "new": "Examples are walking speed, poor lower extremity performance, reduced physical activity, reduced muscle strength, poor memory, number of diseases, number of drug treatments, and many others.",
+    "edits": [
+      [
+        26,
+        179,
+        26,
+        172
+      ]
+    ]
+  },
+  {
+    "chapter": "42",
+    "id": "u142",
+    "old": "Part of this first layer is also a dynamic dimension that is clinically observable, characterized by reduced functional reserve , impaired resilience to a number of stresses, and delayed and incomplete recovery after homeostatic perturbations, health instability, and impending deterioration of health and functional status.",
+    "new": "Part of this first layer is also a dynamic dimension that is clinically observable, characterized by reduced functional reserve, impaired resilience to a number of stresses, and delayed and incomplete recovery after homeostatic perturbations, health instability, and impending deterioration of health and functional status.",
+    "edits": [
+      [
+        127,
+        128,
+        127,
+        127
+      ]
+    ]
+  },
+  {
+    "chapter": "57",
+    "id": "u227",
+    "old": "Factors associated with cognitive impairment among patients with coronary artery disease include cardiac surgery, presence of an apolipoprotein E ( APOE ) ε4 allele, presence and degree of heart failure, use of concurrent anticholinergic medications, hormone disruptions (eg, thyroid), and elevated inflammatory biomarkers (eg, interleukin-6, C-reactive protein, brain-derived neurotrophic factor).",
+    "new": "Factors associated with cognitive impairment among patients with coronary artery disease include cardiac surgery, presence of an apolipoprotein E (APOE) ε4 allele, presence and degree of heart failure, use of concurrent anticholinergic medications, hormone disruptions (eg, thyroid), and elevated inflammatory biomarkers (eg, interleukin-6, C-reactive protein, brain-derived neurotrophic factor).",
+    "edits": [
+      [
+        147,
+        153,
+        147,
+        151
+      ]
+    ]
+  },
+  {
+    "chapter": "57",
+    "id": "u652",
+    "old": "The prion diseases are a group of rare fatal spongiform encephalopathies that result from mutations and polymorphisms in the prion protein gene ( PrP ), causing rapid neurodegeneration. [sic — the book’s own next sentence, p876, says these diseases may be sporadic, familial or infectious; inherited PrP gene mutations cause only the familial forms (10–15% of cases), and all forms result from accumulation of misfolded PrPSc (Harrison 22e, p.",
+    "new": "The prion diseases are a group of rare fatal spongiform encephalopathies that result from mutations and polymorphisms in the prion protein gene (PrP), causing rapid neurodegeneration. [sic — the book’s own next sentence, p876, says these diseases may be sporadic, familial or infectious; inherited PrP gene mutations cause only the familial forms (10–15% of cases), and all forms result from accumulation of misfolded PrPSc (Harrison 22e, p.",
+    "edits": [
+      [
+        145,
+        150,
+        145,
+        148
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u984",
+    "old": "Although some cases of younger-onset AD have strong links to the genes coding for APP and presenilin 1 ( PSEN1 ) and 2 ( PSEN2 ) proteins, many cases of late-onset AD are seen in individuals without any clear genetic predisposition.",
+    "new": "Although some cases of younger-onset AD have strong links to the genes coding for APP and presenilin 1 (PSEN1) and 2 (PSEN2) proteins, many cases of late-onset AD are seen in individuals without any clear genetic predisposition.",
+    "edits": [
+      [
+        104,
+        127,
+        104,
+        123
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u985",
+    "old": "A common polymorphism in the apolipoprotein E ( APOE ) gene is the major determinant of risk in families with late-onset AD.",
+    "new": "A common polymorphism in the apolipoprotein E (APOE) gene is the major determinant of risk in families with late-onset AD.",
+    "edits": [
+      [
+        47,
+        53,
+        47,
+        51
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1056",
+    "old": "Younger-onset patients include individuals with familial AD which accounts for between 1% and 5% of all AD cases and to date has been linked to mutations in the genes for the APP (gene name APP ) on chromosome 21, presenilin 1 (PS1; gene name PSEN1 ) on chromosome 14, and presenilin 2 (PS2; gene name PSEN2 ) on chromosome 1.",
+    "new": "Younger-onset patients include individuals with familial AD which accounts for between 1% and 5% of all AD cases and to date has been linked to mutations in the genes for the APP (gene name APP) on chromosome 21, presenilin 1 (PS1; gene name PSEN1) on chromosome 14, and presenilin 2 (PS2; gene name PSEN2) on chromosome 1.",
+    "edits": [
+      [
+        193,
+        308,
+        193,
+        305
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1062",
+    "old": "APOE maps to chromosome 19 in a cluster with the genes encoding translocase of outer mitochondrial membrane 40 ( TOMM40 ), apolipoprotein C1, and apolipoprotein C2.",
+    "new": "APOE maps to chromosome 19 in a cluster with the genes encoding translocase of outer mitochondrial membrane 40 (TOMM40), apolipoprotein C1, and apolipoprotein C2.",
+    "edits": [
+      [
+        112,
+        120,
+        112,
+        118
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1071",
+    "old": "In addition to APOE4 , more than 40 other polymorphisms have been associated with increased risk for late-onset AD.",
+    "new": "In addition to APOE4, more than 40 other polymorphisms have been associated with increased risk for late-onset AD.",
+    "edits": [
+      [
+        20,
+        21,
+        20,
+        20
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1138",
+    "old": "This observation was further strengthened by the fact that Aβ was the major component in plaques from both patients with Down syndrome and AD, and that its genesis was related to a gene ( APP ) located on chromosome 21, close to the obligate Down syndrome region.",
+    "new": "This observation was further strengthened by the fact that Aβ was the major component in plaques from both patients with Down syndrome and AD, and that its genesis was related to a gene (APP) located on chromosome 21, close to the obligate Down syndrome region.",
+    "edits": [
+      [
+        187,
+        192,
+        187,
+        190
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1146",
+    "old": "These genes include the presenilins (harboring familial AD-associated mutations), tau , and APOE .",
+    "new": "These genes include the presenilins (harboring familial AD-associated mutations), tau, and APOE.",
+    "edits": [
+      [
+        85,
+        97,
+        85,
+        95
+      ]
+    ]
+  },
+  {
+    "chapter": "59",
+    "id": "u1285",
+    "old": "Testing for PSEN1 , PSEN2 , or APP genes should be reserved for specialists evaluating cases in which there is a suspicion for familial AD.",
+    "new": "Testing for PSEN1, PSEN2, or APP genes should be reserved for specialists evaluating cases in which there is a suspicion for familial AD.",
+    "edits": [
+      [
+        17,
+        26,
+        17,
+        24
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u687",
+    "old": "Type B is often associated with motor neuron disease, and the most common genetic mutation associated with familial FTD-ALS, C9orf72 , often shows type B changes.",
+    "new": "Type B is often associated with motor neuron disease, and the most common genetic mutation associated with familial FTD-ALS, C9orf72, often shows type B changes.",
+    "edits": [
+      [
+        132,
+        133,
+        132,
+        132
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u690",
+    "old": "In 1998 it was discovered that a mutation in the microtubule-associated protein tau ( MAPT ) gene was responsible for a familial form of FTD associated with Parkinson disease (FTDP-17) [sic — FTDP-17 is frontotemporal dementia with parkinsonism linked to chromosome 17 (Harrison 22e, p3487)].",
+    "new": "In 1998 it was discovered that a mutation in the microtubule-associated protein tau (MAPT) gene was responsible for a familial form of FTD associated with Parkinson disease (FTDP-17) [sic — FTDP-17 is frontotemporal dementia with parkinsonism linked to chromosome 17 (Harrison 22e, p3487)].",
+    "edits": [
+      [
+        85,
+        91,
+        85,
+        89
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u697",
+    "old": "A mutation in the progranulin ( GRN ) gene (only 1.7 Mb away from the tau gene) was identified in 2006.",
+    "new": "A mutation in the progranulin (GRN) gene (only 1.7 Mb away from the tau gene) was identified in 2006.",
+    "edits": [
+      [
+        31,
+        36,
+        31,
+        34
+      ]
+    ]
+  },
+  {
+    "chapter": "63",
+    "id": "u713",
+    "old": "Other isolated cases of FTLD-related mutations have been described, including in the valosin-containing protein gene ( VCP ), and charged multivesicular body protein 2B ( CHMP 2B ) genes.",
+    "new": "Other isolated cases of FTLD-related mutations have been described, including in the valosin-containing protein gene (VCP), and charged multivesicular body protein 2B (CHMP 2B) genes.",
+    "edits": [
+      [
+        118,
+        179,
+        118,
+        175
+      ]
+    ]
+  },
+  {
+    "chapter": "76",
+    "id": "u400",
+    "old": "After a median follow-up of 30 months, patients randomized to the exercise intervention experienced a 7% reduction in the primary end point of all-cause mortality or all-cause hospitalization, but the difference was not significant ( p = 0.13).",
+    "new": "After a median follow-up of 30 months, patients randomized to the exercise intervention experienced a 7% reduction in the primary end point of all-cause mortality or all-cause hospitalization, but the difference was not significant (p = 0.13).",
+    "edits": [
+      [
+        233,
+        234,
+        233,
+        233
+      ]
+    ]
+  },
+  {
+    "chapter": "76",
+    "id": "u401",
+    "old": "After adjusting for highly prognostic baseline characteristics, exercise was associated with an 11% reduction in the primary end point ( p = 0.03).",
+    "new": "After adjusting for highly prognostic baseline characteristics, exercise was associated with an 11% reduction in the primary end point (p = 0.03).",
+    "edits": [
+      [
+        136,
+        137,
+        136,
+        136
+      ]
+    ]
+  },
+  {
+    "chapter": "76",
+    "id": "u689",
+    "old": "However, hospitalizations for heart failure were reduced 17% among patients randomized to spironolactone ( p = 0.04).",
+    "new": "However, hospitalizations for heart failure were reduced 17% among patients randomized to spironolactone (p = 0.04).",
+    "edits": [
+      [
+        106,
+        107,
+        106,
+        106
+      ]
+    ]
+  },
+  {
+    "chapter": "77",
+    "id": "u274",
+    "old": "The recent CABANA (Catheter Ablation versus Antiarrhythmic Drug Therapy in Atrial Fibrillation) trial ( n = 2204 patients randomized to either catheter ablation or drug therapy) showed that catheter ablation was not superior to AADs for the primary endpoint of all cause of mortality, disabling stroke, serious bleeding, or cardiac arrest in 5 years.",
+    "new": "The recent CABANA (Catheter Ablation versus Antiarrhythmic Drug Therapy in Atrial Fibrillation) trial (n = 2204 patients randomized to either catheter ablation or drug therapy) showed that catheter ablation was not superior to AADs for the primary endpoint of all cause of mortality, disabling stroke, serious bleeding, or cardiac arrest in 5 years.",
+    "edits": [
+      [
+        103,
+        104,
+        103,
+        103
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u306",
+    "old": "Establishing airflow obstruction A reduced FEV1/FVC ratio establishes the presence of airflow obstruction .",
+    "new": "Establishing airflow obstruction A reduced FEV1/FVC ratio establishes the presence of airflow obstruction.",
+    "edits": [
+      [
+        105,
+        106,
+        105,
+        105
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u68",
+    "old": "Nocturnal use :",
+    "new": "Nocturnal use:",
+    "edits": [
+      [
+        13,
+        14,
+        13,
+        13
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u71",
+    "old": "Use with exertion :",
+    "new": "Use with exertion:",
+    "edits": [
+      [
+        17,
+        18,
+        17,
+        17
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u643",
+    "old": "As shown in Table 81-12 , Haemophilus influenzae, Moraxella catarrhalis , and Streptococcus pneumoniae are the most common, but Pseudomonas aeruginosa and enteric gram-negative bacteria and Staphylococcus aureus (including MRSA) are frequently isolated in more severe COPD and in residents of skilled nursing facilities and/or those who have received frequent courses of antibiotics; the contribution of atypical pathogens is more difficult to estimate accurately given the infrequency with which titers or accurate cultures are obtained.",
+    "new": "As shown in Table 81-12 , Haemophilus influenzae, Moraxella catarrhalis, and Streptococcus pneumoniae are the most common, but Pseudomonas aeruginosa and enteric gram-negative bacteria and Staphylococcus aureus (including MRSA) are frequently isolated in more severe COPD and in residents of skilled nursing facilities and/or those who have received frequent courses of antibiotics; the contribution of atypical pathogens is more difficult to estimate accurately given the infrequency with which titers or accurate cultures are obtained.",
+    "edits": [
+      [
+        71,
+        72,
+        71,
+        71
+      ]
+    ]
+  },
+  {
+    "chapter": "81",
+    "id": "u686",
+    "old": "Older adult residents of skilled nursing facilities, or those who have spent time in acute-care or subacute-rehab facilities within 90 days of exacerbation, and persons with severe airflow obstruction are more likely to be colonized with resistant organisms (methicillin-resistant Staphylococcus aureus , Pseudomonas aeruginosa , and multidrug-resistant gram-negative organisms).",
+    "new": "Older adult residents of skilled nursing facilities, or those who have spent time in acute-care or subacute-rehab facilities within 90 days of exacerbation, and persons with severe airflow obstruction are more likely to be colonized with resistant organisms (methicillin-resistant Staphylococcus aureus, Pseudomonas aeruginosa, and multidrug-resistant gram-negative organisms).",
+    "edits": [
+      [
+        302,
+        328,
+        302,
+        326
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u383",
+    "old": "Pelvic floor dyssynergia , though more common in younger women, can cause rectal outlet delay in older people ( Figure 87-2 ).",
+    "new": "Pelvic floor dyssynergia, though more common in younger women, can cause rectal outlet delay in older people ( Figure 87-2 ).",
+    "edits": [
+      [
+        24,
+        25,
+        24,
+        24
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u389",
+    "old": "Seven percent ( n = 1291) developed constipation over a 3-month period.",
+    "new": "Seven percent (n = 1291) developed constipation over a 3-month period.",
+    "edits": [
+      [
+        15,
+        16,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u414",
+    "old": "While older people are very susceptible to the constipating effects of opiate analgesia , a study of nursing home residents with persistent nonmalignant pain found that there was no increased rate of constipation in chronic opiate users over a 6-month period compared to those not taking opiates.",
+    "new": "While older people are very susceptible to the constipating effects of opiate analgesia, a study of nursing home residents with persistent nonmalignant pain found that there was no increased rate of constipation in chronic opiate users over a 6-month period compared to those not taking opiates.",
+    "edits": [
+      [
+        87,
+        88,
+        87,
+        87
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u546",
+    "old": "Newer approaches to preventing recurrence of symptomatic flare-ups of diverticular disease are use of mesalazine and Lactobacillus casei , separately or in combination.",
+    "new": "Newer approaches to preventing recurrence of symptomatic flare-ups of diverticular disease are use of mesalazine and Lactobacillus casei, separately or in combination.",
+    "edits": [
+      [
+        136,
+        137,
+        136,
+        136
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u784",
+    "old": "Bisacodyl is a useful alternative stimulant laxative to Senna .",
+    "new": "Bisacodyl is a useful alternative stimulant laxative to Senna.",
+    "edits": [
+      [
+        61,
+        62,
+        61,
+        61
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u854",
+    "old": "Most recently, an analysis including data from phase III trials in chronic idiopathic constipation and IBS-C with patients older than 65 years (451 patients of whom 287 were randomized to plecanatide ) showed that plecanatide improved stool consistency from baseline at week 12 and was well tolerated.",
+    "new": "Most recently, an analysis including data from phase III trials in chronic idiopathic constipation and IBS-C with patients older than 65 years (451 patients of whom 287 were randomized to plecanatide) showed that plecanatide improved stool consistency from baseline at week 12 and was well tolerated.",
+    "edits": [
+      [
+        199,
+        200,
+        199,
+        199
+      ]
+    ]
+  },
+  {
+    "chapter": "87",
+    "id": "u855",
+    "old": "Altered serotonin (5-HT) signaling may predispose to chronic constipation, and 5-HT4 agonists (eg, prucalopride ) have been shown to stimulate gastrointestinal motility and increase stool water content.",
+    "new": "Altered serotonin (5-HT) signaling may predispose to chronic constipation, and 5-HT4 agonists (eg, prucalopride) have been shown to stimulate gastrointestinal motility and increase stool water content.",
+    "edits": [
+      [
+        111,
+        112,
+        111,
+        111
+      ]
+    ]
   }
 ]

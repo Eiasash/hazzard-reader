@@ -72,7 +72,7 @@ The management of older persons with endocrine disorders should focus on improve
 
 symptoms and signs of aging. It is important for geriatricians to dispel this myth, educate patients about realistic goals of treatment, and avoid initiation of hormone therapy trials for mild or subclinical endocrine dysfunction with the false expectation of dramatic clinical improvements.
 
-In this chapter, we review the geriatrician’s approach to the evaluation and management of the most common nonthyroid endocrine disorders that occur in patients 65 years or older. Even when the geriatrician refers a patient to an endocrinologist for recommendations, the geriatrician plays an indispensable role in providing information about the goals of therapy based on the patient’s quality of life, functional status, other comorbidities, and personal/family preferences.
+In this chapter, we review the geriatrician’s approach to the evaluation and management of the most common non-thyroid endocrine disorders that occur in patients 65 years or older. Even when the geriatrician refers a patient to an endocrinologist for recommendations, the geriatrician plays an indispensable role in providing information about the goals of therapy based on the patient’s quality of life, functional status, other comorbidities, and personal/family preferences.
 
 ## Anterior Pituitary
 
@@ -245,7 +245,7 @@ There are multiple endocrinopathies that may raise blood pressure, but, for the 
 
 <a id="p1533"></a>**[p. 1533]**
 
-spontaneous hypokalemia. Pheochromocytomas cause hypertension and tachycardia by the direct cardiovascular effects of catecholamines. In addition, catecholamines activate the renin-angiotensin pathway causing hypertension via the vasoconstrictive effects of angiotensin II and by sodium retention due to secondary hyperaldosteronism. A pheochromocytoma should be considered in patients with new-onset of severe headaches or unexplained paroxysmal chest pain, diaphoresis, or tachycardia.
+spontaneous hypokalemia. Pheochromocytomas cause hypertension and tachycardia by the direct cardiovascular effects of catecholamines. In addition, catecholamines activate the renin-angiotensin pathway causing hypertension via the vasoconstrictive effects of angiotensin II and by sodium retention due to secondary hyperaldosteronism. A pheochromocytoma should be considered in patients with new onset of severe headaches or unexplained paroxysmal chest pain, diaphoresis, or tachycardia.
 
 **Epidemiology of primary hyperaldosteronism and pheochromocytoma** Primary hyperaldosteronism occurs in 5% to 10% of patients with hypertension, but pheochromocytomas are very rare with an incidence of less than 5 per million per year. On the other hand, primary hyperaldosteronism is less likely to contribute to hypertension in older people, but pheochromocytoma appears to be more common after age 50.
 
@@ -368,7 +368,7 @@ The classical clinical manifestations of primary hyperparathyroidism are less co
 
 - Nephrolithiasis occurs in 20% of patients with primary hyperparathyroidism. Uncommonly, nephrocalcinosis or calcium pyrophosphate deposition in joints (chondrocalcinosis), tendons, skin, conjunctiva, or cornea (band keratopathy) may also occur.
 
-- Older patients may demonstrate low bone mineral density, osteopenia or osteoporosis, in cortical bone sites (ie, 1/3 distal radius) and have an increased fracture risk. Rarely, osteitis fibrosa cystica (osteopenia, subperiosteal bone resorption, brown tumors, bone cysts, and diffuse lytic foci [“salt and pepper”] skull) may occur with longstanding, severe primary hyperparathyroidism.
+- Older patients may demonstrate low bone mineral density, osteopenia or osteoporosis, in cortical bone sites (ie, 1/3 distal radius) and have an increased fracture risk. Rarely, osteitis fibrosa cystica (osteopenia, subperiosteal bone resorption, brown tumors, bone cysts, and diffuse lytic foci [“salt and pepper”] skull) may occur with long-standing, severe primary hyperparathyroidism.
 
 - Some patients with primary hyperparathyroidism may experience diffuse abdominal pain, nausea, vomiting, anorexia, constipation, or pancreatitis.
 
@@ -450,12 +450,12 @@ The causes and risk factors for vitamin D deficiency may be categorized accordin
 - **↓ Vitamin D synthesis in the skin**: dark skin; sunscreen use (SPF > 8); inadequate sunlight (UVB) exposure (living in latitude > 40 degrees north); age
 - **↓ Dietary intake or absorption of vitamin D from the gut**: inadequate dietary vitamin D intake; malabsorption; bariatric surgery, gastrectomy; small bowel disease (inflammatory bowel disease, celiac disease); pancreatic insufficiency
 - **↑ Adipose tissue storage**: obesity
-- **↓ 25-Hydroxylation or ↑ 25-OH-vitamin D catabolism in the liver**: end-stage liver disease (cirrhosis); anticonvulsants
-- **↓ 1-Hydroxylation of 25-OH-vitamin D in the kidney**: age (proportional to ↓ in GFR); end-stage kidney disease (CKD stage 4–5); hypoparathyroidism
+- **↓ 25-Hydroxylation or ↑ 25 OH-vitamin D catabolism in the liver**: end-stage liver disease (cirrhosis); anticonvulsants
+- **↓ 1-Hydroxylation of 25 OH-vitamin D in the kidney**: age (proportional to ↓ in GFR); end-stage kidney disease (CKD stage 4–5); hypoparathyroidism
 - **↑ Renal loss of 25-OH vitamin D (↓ vitamin D-binding protein)**: nephrotic syndrome
-- **↓ 1,25(OH)2-vitamin D action in the gut (vitamin D resistance)**: age; glucocorticoids
+- **↓ 1,25 (OH)2-vitamin D action in the gut (vitamin D resistance)**: age; glucocorticoids
 
-↓ = Decreased; ↑ = Increased; 1,25(OH)2-vitamin D = 1,25-dihydroxyvitamin D; 25-OH-vitamin D = 25-hydroxyvitamin D; CKD = chronic kidney disease; GFR = glomerular filtration rate; SPF = sun protection factor; UVB = ultraviolet B.
+↓ = Decreased; ↑ = Increased; 1,25 (OH)2-vitamin D = 1,25-dihydroxyvitamin D; 25 OH-vitamin D = 25-hydroxyvitamin D; CKD = chronic kidney disease; GFR = glomerular filtration rate; SPF = sun protection factor; UVB = ultraviolet B.
 
 with secondary hyperparathyroidism may have cramps and tetany due to hypocalcemia; bone pain, pseudofractures, and fractures due to osteomalacia (impaired bone mineralization); worsening of osteoporosis and fracture risk; muscle aches and weakness; difficulty walking and functional impairment; and increased fall risk.
 
