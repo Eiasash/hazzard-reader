@@ -128,7 +128,7 @@ symptoms do not rule out a pneumonia diagnosis. The most common atypical manifes
 
 > *FIGURE 105-1. The Pneumonia Severity Index (PSI) is used to calculate the need for admission and probability of death due to pneumonia based on specific patient characteristics, physical examination, and laboratory findings at presentation. Age is a major driver of the PSI.*
 
-> *[sic — The diagram shows the approach to multidrug-resistant pathogens described on p1683. The Pneumonia Severity Index appears in Figure 105-2 on p1686. Note also that the diagram lists “COPD with FEV₁ < 30%” for Pseudomonas aeruginosa, whereas Table 105-2 (p1682) and the text (p1683) list FEV₁ < 35%.]*
+> *[sic — The diagram shows the approach to multidrug-resistant pathogens described on p1683. The Pneumonia Severity Index appears in Figure 105-2 on p1686. Note also that the diagram lists “COPD with FEV₁ < 30%” for Pseudomonas aeruginosa, whereas Table 105-2 (p1682) and the text (p1683) list FEV₁ < 35%. The diagram also prints “≥ 4 cycles of antibiotic / year”, whereas Table 105-2 prints “> 4 cycles”; Chapter 81 (p1260) gives ≥ 4 courses in the past year.]*
 
 ## Evaluation
 
@@ -360,11 +360,13 @@ TB is a frequently overlooked diagnosis in older patients. A high index of suspi
 
 **Tuberculin skin test** The Mantoux method of the tuberculin skin test (TST) remains the diagnosis modality of choice despite its potential for fast negative results. In older patients, there is an increase in anergy to cutaneous antigens. Therefore, the two-step tuberculin test is suggested for initial geriatric assessment in order to avoid potential false negative reactions. This means that after a negative response to the TST (induration of < 10 mm) other tests must be performed after 2 weeks. A positive TST reaction is a skin test of 10 mm or more and an increase of 6 mm or more over the first skin test reaction.
 
-> **[sic]** “Fast negative” and “lower lobs” are printed here. Negative testing may be falsely negative; the anatomical term is lower lobes. A negative sputum smear does not exclude pulmonary tuberculosis. [ATS](https://www.idsociety.org/practice-guideline/diagnosis-of-tb-in-adults-and-children/).
+> **[sic]** “Fast negative” is printed for false-negative: a negative tuberculin skin test does not exclude infection, and skin reactivity wanes with age. [ATS](https://www.idsociety.org/practice-guideline/diagnosis-of-tb-in-adults-and-children/).
 
 Conversion must not be confused with the previously described booster phenomenon. Conversion occurs in persons previously uninfected but with a true negative TST who become infected within 2 years as demonstrated by a positive TST. Decreased skin test reactivity is associated with waning delayed-type hypersensitivity over time, disseminated TB, corticosteroids, and other drugs, and the elimination of TB infections. A false positive TST occurs with cross-reactions with nontuberculous mycobacteria and in persons receiving the bacillus Calmette-Guerin (BCG) vaccine.
 
 **Chest radiography** Chest x-ray is indicated in all individuals with suspected TB infection. Although reactivation of tuberculosis disease characteristically involves the apical and posterior segments of the upper lobes of the lungs, many older patients manifest the pulmonary infection in either the middle or lower lobes of the pleura, and also present with interstitial, patchy, or cavitary infiltrates that may be bilateral. Primary TB can involve any lung segment but more often tends to involve the middle or lower lobs, as well as mediastinal or hilar lymph nodes.
+
+> **[sic]** “Lower lobs” is printed for lower lobes, and “the middle or lower lobes of the pleura” means the middle or lower lobes of the lung.
 
 **Laboratory diagnosis** Sputum samples must be collected from all patients with pulmonary symptoms or chest radiography changes compatible with TB disease. Other diagnostic techniques, such as sputum induction or bronchoscopy, should be considered in patients unable to expectorate sputum. Flexible bronchoscopy to obtain bronchial washings and to perform bronchial biopsies has diagnostic value in older adults. However, in frail and very old patients, the risk of such a procedure must be carefully balanced against the potential benefit of making a definite diagnosis of TB.
 
