@@ -219,7 +219,7 @@ Age alone is an inadequate risk estimate. Individual disease burden, baseline fu
 
 - The greatest period of risk is immediately after surgery, with half of adverse events occurring within **3 weeks** of surgery (<a href="?chapter=27#p376">p376</a>).
 
-- **7-day mortality** depends more on preoperative risk factors than on anesthesia duration or the anesthesiologist's experience; once baseline risk is adjusted for, spinal versus general anesthesia does not predict outcome (<a href="?chapter=27#p376">p376</a>).
+- **7-day mortality** depends more on preoperative risk factors than on anesthesia duration or the anesthesiologist's experience; once baseline risk is adjusted for, spinal versus general anesthesia does not predict outcome (<a href="?chapter=27#p376">p376</a>); meta-analyses do show less pneumonia and respiratory failure with neuraxial anesthesia, without a difference in cardiac events (Harrison 22e, p3908).
 
 - **Early mobilization** from bed is vital and helps reduce the risk of complications; if full mobilization is not possible, use physical therapy for range of motion and an upright posture in a chair (<a href="?chapter=27#p379">p379</a>). *Asked June 2023.*
 

@@ -856,6 +856,8 @@ Constipation is the most common gastrointestinal effect of opioids, with develop
 <a id="p1378"></a>**[p. 1378]**
 bowel tone and contractility and an increase in colonic fluid absorption and anal sphincter tone leading to increased difficulty to pass stool. No treatment guidelines in the older population are available, but it has been suggested to use nonpharmacologic interventions and laxatives as first-line therapy. In case of refractory constipation, peripherally acting μ-opioid receptor antagonists (PAMORA), such as naldemedine, naloxegol, alvimopan, and methylnaltrexone, are strongly recommended.
 
+> Current practice (not the book): for laxative-refractory opioid-induced constipation, naldemedine and naloxegol are recommended and methylnaltrexone only suggested; alvimopan's proven use is shortening postoperative ileus. — AGA opioid-induced constipation guideline, 2019; Harrison 22e, p. 98.
+
 Four RCTs demonstrated that naldemedine increased the rate of patients having greater than 3 CSBM when compared to placebo (52% vs 35%; relative risk, 1.51; 95% CI, 1.32–1.72), with also statistically significant changes in straining, stool consistency, and quality of life. Naloxegol was associated with a higher rate of response to therapy measured by greater than or equal to 3 CSBM per week (42% vs 29%; relative risk, 1.43; 95% CI, 1.19–1.71). Regarding methylnaltrexone, the evidence of five RCTs demonstrated an improvement in bowel movement frequency compared with placebo but was considered low quality.
 
 ### Treatment Option For Refractory Constipation

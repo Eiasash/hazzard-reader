@@ -46,7 +46,7 @@ After menopause, rapid bone loss occurs primarily in the spine at approximately 
 
 Age, prior fracture, gait and strength help explain why people with the same T-score have different risks. Standard Fracture Risk Assessment Tool (FRAX) estimates 10-year fracture probability but omits fall history. Use a falls history and a brief functional examination alongside DXA. A person who needs their arms to rise from a chair may have a remediable fall risk. Post-fracture physical therapy can address strength, balance and body mechanics. In residential care, the ability to swallow and follow a dosing schedule, renal function and the facility's ability to maintain treatment determine whether a chosen regimen is practical (<a href="?chapter=51#p769">pp769</a>–<a href="?chapter=51#p772">772</a>, <a href="?chapter=51#p778">778</a>).
 
-Each **1-standard-deviation** decline in T-score roughly **doubles** fracture risk (<a href="?chapter=51#p759">p759</a>).
+Each **1-standard-deviation** decline in T-score roughly **doubles** a woman's fracture risk (<a href="?chapter=51#p759">p759</a>). In a meta-analysis of prospective cohorts, each 1-SD fall raised risk about **1.5-fold** for fractures overall, **2.3-fold** for spine BMD predicting vertebral fracture and **2.6-fold** for hip BMD predicting hip fracture (Marshall, BMJ 1996).
 
 **Postmenopausal osteoporosis** affects women aged **51 to 75 years** and is driven by estrogen loss, whereas **senile osteoporosis** typically occurs in both sexes **older than 60 years** from reduced bone turnover and fewer osteoblasts (<a href="?chapter=51#p759">p759</a>).
 
@@ -84,7 +84,7 @@ A **SARC-F** score of **4 or higher** predicts clinically important sarcopenia w
 
 Clinical fall-risk red flags include inability to hold a **semi-tandem stand for 10 seconds**, gait speed **below 0.8 m/s**, inability to complete the **Timed Up and Go in 14 seconds**, inability to stand on one leg for **5 seconds**, or a performance-oriented mobility score **below 19** (<a href="?chapter=51#p771">p771</a>).
 
-DXA is the preferred screening modality. In a primary-care study of **more than 200,000** postmenopausal women, screening identified previously undetected low BMD in approximately **50%** (including **7%** with osteoporosis), and another study showed BMD screening reduced hip-fracture incidence by **36%** (<a href="?chapter=51#p771">p771</a>). Bone turnover markers are not recommended for screening or diagnosis, although many osteoclast-specific (resorption) markers can be rechecked as early as **6 weeks** after starting therapy to assess response (<a href="?chapter=51#p772">p772</a>).
+DXA is the preferred screening modality. In a primary-care study of **more than 200,000** postmenopausal women, screening identified previously undetected low BMD in approximately **50%** (including **7%** with osteoporosis), and another study showed BMD screening reduced hip-fracture incidence by **36%** (<a href="?chapter=51#p771">p771</a>). Bone turnover markers are not recommended for screening or diagnosis, although many osteoclast-specific (resorption) markers can be rechecked as early as **6 weeks** after starting therapy to assess response (<a href="?chapter=51#p771">p771</a>–<a href="?chapter=51#p772">p772</a>).
 
 > **Current practice: Who to screen for osteoporosis.** The USPSTF (US Preventive Services Task Force) recommends screening women aged 65 or older and postmenopausal women younger than 65 whose clinical risk assessment indicates increased risk. Evidence is insufficient to recommend for or against screening men. This applies to adults without known osteoporosis or a fragility fracture. [USPSTF, 2025](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening).
 
@@ -170,7 +170,7 @@ A SARC-F score of **4 or higher** (out of **10**) predicts clinically important 
 
 - Judge an older adult's DXA by the **T-score**, not the age-matched Z-score: a lumbar (L2–L4) T-score of **−3.5** is already beyond the −2.5 cut-off (<a href="?chapter=51#p760">p760</a>). *Asked 2020.*
 
-- A woman's fracture risk approximately **doubles** for each standard deviation below peak bone mass (**1 T-score unit**) (<a href="?chapter=51#p759">p759</a>).
+- A woman's fracture risk approximately **doubles** for each standard deviation below peak bone mass (**1 T-score unit**) (<a href="?chapter=51#p759">p759</a>); in pooled cohort data the gradient is about **1.5-fold** per SD for fractures overall and **2.6-fold** for hip BMD predicting hip fracture (Marshall, BMJ 1996).
 
 - After a hip fracture, older adults have **20% to 25%** mortality within the year and about **50%** of women do not fully regain prior function; men are at higher risk of dying than women (<a href="?chapter=51#p760">p760</a>).
 
