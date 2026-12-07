@@ -252,7 +252,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 
 **Severity and site of care**
 
-- CURB-65 gives **1 point** each for confusion, urea **above 44 mg/dL** (BUN above 20 mg/dL), respiratory rate **30/min or higher**, systolic pressure below 90 or diastolic 60 mm Hg or lower, and age **65 or older** (<a href="?chapter=105#p1686">p1686</a>). *Asked June 2026, September 2024, June 2023.*
+- CURB-65 gives **1 point** each for confusion, urea **above 44 mg/dL** (BUN above 20 mg/dL; urea above 7 mmol/L in the derivation study), respiratory rate **30/min or higher**, systolic pressure below 90 or diastolic 60 mm Hg or lower, and age **65 or older** (<a href="?chapter=105#p1686">p1686</a>). *Asked June 2026, September 2024, June 2023.*
 - CURB-65 mortality by score: **0 or 1**, 0.7% to 2.1% (possible outpatient treatment); **2**, 9.2% (consider hospital treatment); **3**, 15% (hospital admission); **4 to 5**, **above 40%** (admission, consider intensive care) (<a href="?chapter=105#p1686">p1686</a>). *Asked June 2026, September 2024, June 2023.*
 - Current practice (not the book): ATS/IDSA (American Thoracic Society/Infectious Diseases Society of America) recommends deciding on hospital admission by clinical judgment plus a validated prediction rule, preferring the Pneumonia Severity Index (PSI; strong recommendation) to CURB-65 (conditional recommendation, low-quality evidence) (ATS/IDSA CAP guideline, 2019).
 
@@ -274,6 +274,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 - Current practice (not the book): for suspected aspiration pneumonia, avoid routinely adding anaerobic coverage unless a lung abscess or empyema is suspected (ATS/IDSA CAP guideline, 2019).
 
 - Empiric late HAP (**5 days or more**) or HAP with risk factors: **ceftazidime or cefepime**, imipenem, meropenem or piperacillin-tazobactam, plus ciprofloxacin, levofloxacin, amikacin or tobramycin, with or without linezolid or vancomycin (<a href="?chapter=105#p1688">p1688</a>); both ceftazidime and cefepime are used for **Pseudomonas**: cefepime is a directed Pseudomonas drug (<a href="?chapter=105#p1688">p1688</a>) and ceftazidime is advised for a severe COPD exacerbation with Pseudomonas risk factors (<a href="?chapter=81#p1260">p1260</a>). *Asked June 2026 Basic.*
+- Current practice (not the book): IDSA/ATS recommend that every empirically treated hospital-acquired pneumonia be covered for P. aeruginosa and other gram-negative bacilli; without MRSA risk factors or high mortality risk, use piperacillin-tazobactam, cefepime, levofloxacin, imipenem or meropenem (IDSA/ATS HAP/VAP guideline, 2016).
 
 - Directed therapy for **Pseudomonas aeruginosa**: piperacillin-tazobactam, imipenem, meropenem or cefepime, plus levofloxacin, ciprofloxacin, amikacin or tobramycin (<a href="?chapter=105#p1688">p1688</a>). *Asked June 2026 Basic.*
 
@@ -304,7 +305,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 
 - Latent TB in the book: usually **9 months of isoniazid**; **4 months of rifampin** if isoniazid resistance or intolerance; 12 weeks of isoniazid plus rifapentine was also effective (<a href="?chapter=105#p1694">p1694</a>).
 
-- Current practice (not the book): when suitable, short rifamycin-based courses are preferred, including 3 months of weekly isoniazid plus rifapentine or 4 months of daily rifampin; daily isoniazid for 6 or 9 months is an alternative (NTCA/CDC guideline, 2020).
+- Current practice (not the book): when suitable, short rifamycin-based courses are preferred: 3 months of weekly isoniazid plus rifapentine, 4 months of daily rifampin, or 3 months of daily isoniazid plus rifampin; daily isoniazid for 6 or 9 months is an alternative (NTCA/CDC guideline, 2020).
 
 - Active TB: 4-drug intensive phase for **2 months**, then 2-drug continuation for at least **4 months** (**6 months** total); continuation becomes **7 months** for cavitary disease with a positive culture at month 2 or if pyrazinamide was omitted (<a href="?chapter=105#p1694">p1694</a>).
 
@@ -314,5 +315,5 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 
 - Current practice (not the book): manage rifampin-resistant pulmonary TB with specialist input and rapid susceptibility testing; for eligible patients aged 14 years or older with fluoroquinolone-susceptible MDR/RR pulmonary TB, ATS/CDC/ERS/IDSA (2025) recommends the 6-month bedaquiline–pretomanid–linezolid–moxifloxacin regimen (BPaLM).
 
-- Isoniazid causes hepatotoxicity in up to **4% to 5%** of patients older than **65 years** compared with **less than 1%** in those younger than **65 years** (<a href="?chapter=105#p1694">p1694</a>); stop hepatotoxic tuberculosis drugs when bilirubin is **3 mg/dL or higher** or transaminases exceed **5 times** the upper limit of normal (**3 times** with hepatitis symptoms) (<a href="?chapter=105#p1696">p1696</a>).
+- Isoniazid causes hepatotoxicity in up to **4% to 5%** of patients older than **65 years** compared with **less than 1%** in those younger than **65 years** (<a href="?chapter=105#p1694">p1694</a>); stop hepatotoxic tuberculosis drugs when bilirubin is **3 mg/dL or higher** or transaminases exceed **5 times** the upper limit of normal (**3 times** with hepatitis symptoms) (<a href="?chapter=105#p1696">p1696</a>; Harrison 22e, p1397: at least fivefold, or at least threefold with symptoms).
 

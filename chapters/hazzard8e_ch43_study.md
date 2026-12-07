@@ -209,6 +209,7 @@ Tested: [December 2021 Q61](?chapter=bank&q=mcq-7a1406b4b7eebfa0139f33f4)
 - **Pacemaker** implantation reduced drop attacks, syncope and falls in cardioinhibitory carotid sinus hypersensitivity; dual-chamber pacing is the treatment of choice for the symptomatic syndrome, not for asymptomatic massage positivity alone (<a href="?chapter=43#p641">p641</a>; Ch 45 <a href="?chapter=45#p675">p675</a>).
 
 - **Multifactorial** interventions for community-dwelling older adults reduced falls overall by **23%** (Cochrane review, **43** trials) (<a href="?chapter=43#p641">p641</a>).
+- Current practice (not the book): the 2026 Cochrane update found that tailored multifactorial programs may reduce the falls rate (rate ratio 0.76, low certainty) but have little or no effect on the number of people who fall, and add no benefit over falls advice or education (Cochrane review, 2026).
 
 ## Israeli context
 
