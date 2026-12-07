@@ -238,7 +238,7 @@ An arteriovenous (AV) fistula requires approximately **3 months** to mature befo
 
 **Nephrotic and glomerular disease**
 
-- Nephrotic syndrome is defined by proteinuria **above 3 g/day** with hypoalbuminemia, edema, and dyslipidemia (<a href="?chapter=83#p1285">p1285</a>). *Asked May 2024 Basic.*
+- Nephrotic syndrome is defined by proteinuria **above 3 g/day** with hypoalbuminemia, edema, and dyslipidemia (<a href="?chapter=83#p1285">p1285</a>); Harrison 22e (p. 2357) uses proteinuria above **3.5 g/day** with albumin below 3.5 g/dL. *Asked May 2024 Basic.*
 
 - **Diabetic nephropathy** may be the most common cause of nephrotic syndrome in adults; minimal change disease is most common in children, with a second peak in adults older than age **50** (<a href="?chapter=83#p1285">p1285</a>). *Asked May 2024.*
 
