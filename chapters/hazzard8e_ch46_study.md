@@ -54,9 +54,9 @@ Risk-factor–specific prevention in <a href="?chapter=46#book-table-46-1">Table
 
 ### Itchy, fissured shins in an older adult
 
-**Asteatotic eczema** produces fine cracks and scale on very dry skin, often over the shins in winter. Ask about frequent hot baths and harsh soaps. Apply a thick moisturizer regularly and avoid irritants. If patches are red and inflamed, add a mild topical corticosteroid such as hydrocortisone for a few days.
+**Asteatotic eczema** produces fine cracks and scale on very dry skin, often over the shins in winter. Ask about excessive bathing and harsh soaps. Apply a thick moisturizer regularly and avoid irritants. If patches are red and inflamed, add a mild topical corticosteroid such as hydrocortisone for a few days.
 
-Source: Harrison 21e, chapter 57, p376. For the brief steroid course, see [DermNet, Asteatotic eczema](https://dermnetnz.org/topics/asteatotic-eczema). Tested: [June 2022 Q13](?chapter=bank&q=mcq-afc82d0e912ff00e3c80ab3e).
+Source: Harrison 22e, chapter 60, p385. For the thick moisturizer and the brief steroid course, see [DermNet, Asteatotic eczema](https://dermnetnz.org/topics/asteatotic-eczema). Tested: [June 2022 Q13](?chapter=bank&q=mcq-afc82d0e912ff00e3c80ab3e).
 
 ## Recognizing and staging injury
 
@@ -180,7 +180,7 @@ For oral therapy of methicillin-sensitive *Staphylococcus* and *Streptococcus*, 
 
 For empiric parenteral therapy, cefazolin, ceftriaxone, and clindamycin are generally used; vancomycin may be required for MRSA, and metronidazole, a carbapenem, or a beta-lactamase inhibitor is used when anaerobic infection is suspected (<a href="?chapter=46#p697">p697</a>).
 
-> **Current practice: Antibiotic coverage in deep wound infection.** Amoxicillin can cover susceptible streptococci but does not provide MRSA coverage. If doxycycline is combined with a beta-lactam, their coverage is complementary. Deep infection, osteomyelitis or sepsis needs source assessment, cultures and systemic treatment appropriate to severity. [IDSA (Infectious Diseases Society of America) skin and soft-tissue infection guideline, 2014](https://pubmed.ncbi.nlm.nih.gov/24947530/).
+> **Current practice: Antibiotic coverage in skin and soft-tissue infection.** Amoxicillin can cover susceptible streptococci but does not provide MRSA coverage. When oral coverage of both streptococci and MRSA is wanted, combine doxycycline or trimethoprim-sulfamethoxazole, whose activity against beta-hemolytic streptococci is not known, with a beta-lactam such as amoxicillin, or use clindamycin alone. Severe infection (systemic signs, failed oral treatment, immunocompromise or signs of deeper infection) needs surgical inspection, debridement or drainage, cultures, and empiric intravenous vancomycin or another MRSA-active agent, plus piperacillin-tazobactam when the infection is nonpurulent or polymicrobial necrotizing. [IDSA (Infectious Diseases Society of America) skin and soft-tissue infection guideline, 2014, section IV evidence summary, p. e25, and Figure 1, p. e11](https://pubmed.ncbi.nlm.nih.gov/24947530/).
 
 For severe procedural wound pain, options include opioids or nonsteroidal anti-inflammatory drugs (NSAIDs) given **30 minutes** before the procedure and afterward, or topical eutectic mixture of local anesthetics (EMLA) cream (lidocaine **2.5%** and prilocaine **2.5%**), which reduced debridement pain scores in chronic venous wounds by **21 mm** on a **100-mm** scale (<a href="?chapter=46#p697">p697</a>–<a href="?chapter=46#p698">698</a>).
 
@@ -245,7 +245,7 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 
 - With suspected bacteremia, give **broad-spectrum** empiric cover for aerobic gram-negative rods, gram-positive cocci and anaerobes while culture results are pending (<a href="?chapter=46#p697">p697</a>). *Asked December 2021, 2020.*
 
-- Current practice (not the book): Amoxicillin can cover susceptible streptococci but not MRSA; doxycycline combined with a beta-lactam gives complementary coverage. Deep infection, osteomyelitis or sepsis needs source assessment, cultures and systemic treatment appropriate to severity (IDSA skin and soft-tissue infection guideline, 2014).
+- Current practice (not the book): Amoxicillin can cover susceptible streptococci but not MRSA. For oral coverage of both, combine doxycycline or trimethoprim-sulfamethoxazole (activity against beta-hemolytic streptococci not known) with a beta-lactam such as amoxicillin, or use clindamycin alone. Severe infection needs surgical inspection, debridement or drainage, cultures, and empiric intravenous vancomycin (plus piperacillin-tazobactam when nonpurulent or polymicrobial necrotizing) (IDSA skin and soft-tissue infection guideline, 2014, pp. e11, e25).
 
 **Cleansing and dressings**
 
