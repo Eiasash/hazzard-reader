@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v494",
+      "version": "v495",
       "date": "2026-12-07",
       "changes": [
         "Explanations rewritten to teach: Pressure Injuries, Medication Prescribing and De-Prescribing"
+      ]
+    },
+    {
+      "version": "v494",
+      "date": "2026-12-07",
+      "changes": [
+        "Explanations rewritten to teach: Rehabilitation; Incontinence"
       ]
     },
     {
