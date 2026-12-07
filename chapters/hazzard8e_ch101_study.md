@@ -110,9 +110,7 @@ Study summary of Chapter 101; the book and the full chapter are the reference.
 
 **RA classification and serology**
 
-- The 2010 ACR/EULAR criteria (Table 101-1) add points for joint involvement, serology, acute-phase reactants and symptom duration; the book's table prints a **score above 6** as definite RA (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
-
-- Current practice (not the book): the original 2010 ACR/EULAR criteria require a score of ≥6/10, so a score of exactly 6 qualifies (Aletaha et al., Arthritis Rheum 2010, Table 3).
+- The 2010 ACR/EULAR criteria (Table 101-1) add points for joint involvement, serology, acute-phase reactants and symptom duration; a total of **6 or more** out of 10 classifies definite RA (the book's table prints “> 6”) (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
 
 - The criteria apply only to a patient with at least **1 joint** of definite clinical synovitis that another disease does not better explain (<a href="?chapter=101#p1608">p1608</a>). *Asked September 2024.*
 
