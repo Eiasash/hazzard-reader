@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v509';
+const CACHE_VERSION = 'v510';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
@@ -505,8 +505,8 @@ self.addEventListener('fetch', event => {
   if(lookup.pathname===new URL('manifest.json',self.registration.scope).pathname&&lookup.searchParams.get('check-newer')==='1')return;
   if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
   const appPath=new URL(self.registration.scope).pathname;
-  // The picture guide is a page of its own, served from the offline copy like any listed file.
-  const guidePage=lookup.pathname===appPath+'guide.html';
+  // The picture guide and the private question packs page are pages of their own, served from the offline copy like any listed file.
+  const guidePage=lookup.pathname===appPath+'guide.html'||lookup.pathname===appPath+'private-pack.html';
   if(req.mode==='navigate'&&!guidePage&&lookup.pathname!==appPath&&lookup.pathname!==appPath+'index.html')return;
   event.respondWith((async () => {
     const cache = await openShellCache();
