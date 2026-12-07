@@ -260,7 +260,8 @@ async function addImages(host, pack) {
     if (!record?.blob) { img.replaceWith(el('span', {class: 'pp-meta', text: '[Image missing from this pack]'})); continue; }
     const url = URL.createObjectURL(record.blob);
     imageURLs.push(url); img.src = url;
-    img.tabIndex = 0; img.setAttribute('role', 'button'); img.setAttribute('aria-label', 'Enlarge image' + (img.alt ? ': ' + img.alt : ''));
+    if (!img.closest('button')) { img.tabIndex = 0; img.setAttribute('role', 'button'); }
+    img.setAttribute('title', 'Enlarge'); img.setAttribute('aria-label', 'Enlarge image' + (img.alt ? ': ' + img.alt : ''));
   }
 }
 function richBlock(className, html) {
@@ -297,7 +298,7 @@ async function renderHome(message = '') {
     importButton.disabled = true;
     try {
       const meta = await importFile(file, text => { status.textContent = text; });
-      await renderHome('Imported “' + meta.title + '”: ' + number(meta.count) + ' questions' + (meta.skipped ? ' (' + number(meta.skipped) + ' incomplete questions left out)' : '') + '.');
+      await renderHome('Imported “' + meta.title + '”: ' + number(meta.count) + ' questions' + (meta.skipped ? ' (' + number(meta.skipped) + ' incomplete question' + (meta.skipped === 1 ? '' : 's') + ' left out)' : '') + '.');
     } catch (error) {
       importButton.disabled = false;
       status.textContent = error instanceof UserError ? error.message :
@@ -318,7 +319,7 @@ async function renderHome(message = '') {
 }
 async function packCard(pack) {
   const data = await packData(pack.id), counts = tally(data);
-  const session = await getOne('sessions', pack.id);
+  const session = await loadSession(pack.id);
   const select = el('select', {'aria-label': 'Topic'},
     el('option', {value: '', text: 'All topics (' + number(data.questions.size) + ')'}),
     pack.topics.map(t => el('option', {value: t.name, text: t.name + ' (' + number(t.count) + ')'})));
@@ -343,20 +344,26 @@ async function packCard(pack) {
 }
 
 // ---- Practice session --------------------------------------------------------------------------------
+// Picks are a Map keyed by question id (IndexedDB stores Maps as they are), so an id such as __proto__ or
+// constructor is an ordinary key; a session without a Map is dropped.
+async function loadSession(pack) {
+  const session = await getOne('sessions', pack);
+  return session && session.picks instanceof Map && Array.isArray(session.order) ? session : null;
+}
 async function saveSession(session) { await tx(['sessions'], 'readwrite', t => t.objectStore('sessions').put(session)); }
 async function start(pack, mode, topic, ids = null, replace = false) {
   const data = await packData(pack);
   let pool = ids || (mode === 'missed' ? missedIds(data) : [...data.questions.values()].filter(q => !topic || q.topic === topic).map(q => q.id));
   pool = shuffle(pool.filter(id => data.questions.has(id)));
   if (!pool.length) { await renderHome('No questions to practise there.'); return; }
-  current = {pack, mode, topic, order: pool, index: 0, right: 0, wrong: 0, picks: {}, startedAt: Date.now()};
+  current = {pack, mode, topic, order: pool, index: 0, right: 0, wrong: 0, picks: new Map(), startedAt: Date.now()};
   await saveSession(current);
   // From the result screen the session takes that screen's place, so Back still leads to the pack list.
   history[replace ? 'replaceState' : 'pushState']({pp: 'quiz', pack}, '');
   await renderQuestion();
 }
 async function resume(pack) {
-  current = await getOne('sessions', pack);
+  current = await loadSession(pack);
   if (!current) { await renderHome(); return; }
   history.pushState({pp: 'quiz', pack}, '');
   await renderQuestion();
@@ -367,7 +374,7 @@ async function renderQuestion() {
   if (session.index >= session.order.length) { await finish(); return; }
   const q = data.questions.get(session.order[session.index]);
   if (!q) { session.index++; await saveSession(session); await renderQuestion(); return; }
-  const picked = session.picks[q.id];
+  const picked = session.picks.get(q.id);
   const tag = [q.topic, q.chapters.length ? 'Harrison ch ' + q.chapters.join(', ') : ''].filter(Boolean).join(' · ');
   const progress = el('p', {class: 'pp-progress', role: 'status'},
     el('span', {text: (session.index + 1) + ' / ' + number(session.order.length)}),
@@ -384,9 +391,9 @@ async function renderQuestion() {
   }}, session.index + 1 >= session.order.length ? 'Finish' : 'Next');
   const end = el('button', {type: 'button', class: 'pp-quiet', onclick: () => { end.disabled = true; next.disabled = true; finish(); }}, 'End session');
   const choose = async index => {
-    if (session.picks[q.id] != null) return;
+    if (session.picks.has(q.id)) return;
     const correct = index === q.answer;
-    session.picks[q.id] = index;
+    session.picks.set(q.id, index);
     if (correct) session.right++; else session.wrong++;
     const before = data.answers.get(q.id);
     const answer = {key: key(session.pack, q.id), pack: session.pack, id: q.id, selected: index, correct, at: Date.now(),
@@ -398,7 +405,7 @@ async function renderQuestion() {
     await tx(['sessions', 'answers'], 'readwrite', t => { t.objectStore('sessions').put(session); t.objectStore('answers').put(answer); });
   };
   q.options.forEach((html, index) => {
-    const button = el('button', {type: 'button', class: 'pp-option', onclick: () => choose(index)},
+    const button = el('button', {type: 'button', class: 'pp-option', onclick: event => { if (!event.target.closest('img')) choose(index); }},
       el('span', {class: 'pp-letter', 'aria-hidden': 'true', text: LETTERS[index]}),
       richBlock('pp-option-text', html), el('span', {class: 'pp-mark', 'aria-hidden': 'true'}));
     button.setAttribute('aria-label', 'Option ' + LETTERS[index]);
@@ -430,7 +437,7 @@ async function finish() {
   if (!session) { await renderHome(); return; }
   view = 'result';
   const data = await packData(session.pack);
-  const wrongIds = Object.entries(session.picks).filter(([id, pick]) => data.questions.get(id)?.answer !== pick).map(([id]) => id);
+  const wrongIds = [...session.picks].filter(([id, pick]) => data.questions.get(id)?.answer !== pick).map(([id]) => id);
   const answered = session.right + session.wrong;
   lastResult = {pack: session.pack, right: session.right, answered, wrongIds};
   await tx(['sessions'], 'readwrite', t => t.objectStore('sessions').delete(session.pack));
@@ -454,7 +461,7 @@ function renderResult() {
 addEventListener('popstate', async () => {
   const state = history.state;
   if (state?.pp === 'quiz' && state.pack) {
-    current = await getOne('sessions', state.pack).catch(() => null);
+    current = await loadSession(state.pack).catch(() => null);
     if (current) { await renderQuestion(); return; }
   }
   if (state?.pp === 'result' && lastResult) { renderResult(); return; }
@@ -475,7 +482,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   zoom.addEventListener('close', () => { $('ppZoomImg').removeAttribute('src'); });
   const state = history.state;
   if (state?.pp === 'quiz' && state.pack) {
-    current = await getOne('sessions', state.pack).catch(() => null);
+    current = await loadSession(state.pack).catch(() => null);
     if (current) { await renderQuestion(); return; }
   }
   if (state?.pp) history.replaceState(null, '');
