@@ -4414,7 +4414,7 @@
     "id": "ch98-lt4-interactions",
     "chapter": "98",
     "front": "Calcium carbonate, iron, esomeprazole and carbamazepine can raise the levothyroxine dose requirement. Which works through increased metabolism?",
-    "back": "Carbamazepine. Iron and calcium bind oral levothyroxine in the gut. Esomeprazole can reduce absorption by suppressing gastric acid. The exam accepted all four choices despite asking specifically about absorption. Hazzard 8e, p. 1553, Table 98-7.",
+    "back": "Carbamazepine. Iron and calcium bind oral levothyroxine in the gut. Esomeprazole can reduce absorption, probably by reducing the gastric acid that appears to aid it. The exam accepted all four choices despite asking specifically about absorption. Hazzard 8e, p. 1553, Table 98-7.",
     "page": 1553,
     "anchor": "exam-p1553-mcq-73208d3bcb5312abed0b44aa",
     "questionIds": [
@@ -10666,7 +10666,7 @@
     "id": "ch98-study-recall-1",
     "chapter": "98",
     "front": "By roughly what factor does T4 secretion exceed T3 secretion from the thyroid, and what fraction of each circulates free?",
-    "back": "T4 secretion is about 11× that of T3. Only 0.04% of T4 and 0.4% of T3 circulate free (biologically active); the rest is protein-bound (p1545).",
+    "back": "T4 secretion is about 11× that of T3. Only 0.04% of T4 and 0.4% of T3 circulate free (biologically active); the rest is protein-bound (p1545). Harrison 22e gives about 15-fold, and 0.02% and 0.3%.",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-1"
@@ -10757,7 +10757,7 @@
     "id": "ch98-study-recall-9",
     "chapter": "98",
     "front": "What levothyroxine dosing approach is recommended for a 70-year-old with cardiac disease starting treatment for hypothyroidism, and when should TSH be rechecked?",
-    "back": "Hazzard names 25- and 50-μg tablets as reasonable initial levothyroxine doses in older adults. TSH testing usually occurs at 6 weeks after initiation (6 half-lives), though older patients may need 7-8 weeks to reach steady state; target TSH toward the upper-normal range, up to 4-6 mU/L if over age 80 (p1552). Current practice (not the book): For stable primary hypothyroidism with known coronary artery disease, start oral levothyroxine at 12.5–25 μg daily and titrate gradually according to cardiac symptoms and TSH (ATA section 4b). ATA, section 4b.",
+    "back": "Hazzard names 25- and 50-μg tablets as reasonable initial levothyroxine doses in older adults. TSH testing usually occurs at 6 weeks after initiation (6 half-lives), though older patients may need 7-8 weeks to reach steady state; target TSH toward the upper-normal range, up to 4-6 mU/L if over age 80 (p1552). Current practice (not the book): In older patients, especially with known coronary artery disease, start oral levothyroxine at 12.5–25 μg daily and increase gradually according to cardiac symptoms and TSH (Harrison 22e, p. 3032; ATA section 4b).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-9"
