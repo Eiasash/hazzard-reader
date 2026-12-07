@@ -1438,6 +1438,26 @@ window.HazzardMCQ = (() => {
       add(targets.studyHref,'Summary','mcq-ref-study');
       if(citations?.dataset.sitting){const sitting=document.createElement('small');sitting.className='mcq-source-sitting';sitting.textContent=citations.dataset.sitting;extra.append(' · ',sitting);}
       if(extra.childNodes.length)line.append(extra);
+      keepObjectNumbers(line);
+    }
+    // A chapter-table or figure number in the source line ("Tables 60-2 and 60-4") never breaks at its hyphen; the text is unchanged.
+    const OBJECT_LIST=/(?:\b(?:Tables?|Figures?|Fig\.|Box(?:es)?)|טבל(?:ה|אות)|איור(?:ים)?)\s+(\d{1,3}-\d{1,3}[a-z]?(?:(?:\s*,\s*|\s+and\s+|\s*ו[־-]?\s*)\d{1,3}-\d{1,3}[a-z]?)*)/giu;
+    function keepObjectNumbers(line){
+      const walker=document.createTreeWalker(line,NodeFilter.SHOW_TEXT),nodes=[];
+      while(walker.nextNode())nodes.push(walker.currentNode);
+      for(const node of nodes){
+        const spots=[];
+        for(const list of node.data.matchAll(OBJECT_LIST)){
+          const from=list.index+list[0].length-list[1].length;
+          for(const n of list[1].matchAll(/\d{1,3}-\d{1,3}/g))spots.push([from+n.index,n[0].length]);
+        }
+        for(const [at,length] of spots.reverse()){
+          const range=document.createRange(),span=document.createElement('span');
+          range.setStart(node,at);range.setEnd(node,at+length);
+          span.style.whiteSpace='nowrap';
+          range.surroundContents(span);
+        }
+      }
     }
     function enhanceCardReadingLinks(content,q){
       if(!content.querySelector('.mcq-explanation'))return;
