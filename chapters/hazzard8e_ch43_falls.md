@@ -97,6 +97,8 @@ Best practice guidelines recommend the Timed Up and Go (TUG) Test as a simple sc
 
 > *Table 43-2 reproduced as a page image (printed p. 637).*
 
+> *[sic — the study behind these cut-offs (Tiedemann 2008, the chapter's own reference) set them at 10 seconds or more for the Alternate Step Test and 12 seconds or more for five chair rises, and rated the tests' sensitivity and specificity for multiple falls poor to fair (55–69%); it did not test the Short Physical Performance Battery.]*
+
 ### Assessment – Community
 
 Older people living in the community with a history of one or more falls in the past year who perform poorly on a simple test of balance or gait should be assessed further to develop an individualized fall prevention care plan. Assessment tools provide detailed information on the underlying deficits contributing to overall risk and should be used to guide interventions. Assessing fall risk typically involves either the use of multifactorial assessment tools that cover a wide range of fall-risk factors or individual functional mobility assessments that focus on the physiologic and functional domains of postural stability, including vision, strength, coordination, balance, and gait.
