@@ -211,7 +211,7 @@ Age alone is an inadequate risk estimate. Individual disease burden, baseline fu
 
 - Dabigatran, rivaroxaban and apixaban need no perioperative bridging and can be discontinued **1 to 4 days** before surgery, depending on thrombosis risk, surgical bleeding risk and renal function (<a href="?chapter=27#p380">p380</a>). *Asked September 2024.*
 
-- Clopidogrel: if interruption is appropriate, platelet function generally recovers over **five to seven days** (2024 AHA/ACC perioperative guideline; <a href="?chapter=27#ch27-clopidogrel">related teaching</a>).
+- Clopidogrel: when interruption is chosen, stop it **five to seven days** before major surgery and restart it as soon as possible afterward (Harrison 22e, pp. 944, 3908); continuing a single antiplatelet drug through surgery is also accepted when bleeding risk allows, and heparin does not replace it (<a href="?chapter=27#ch27-clopidogrel">related teaching</a>).
 
 - Current practice (not the book): Withhold SGLT2 inhibitors 3–4 days before planned noncardiac surgery to reduce the risk of perioperative ketoacidosis; plan resumption once oral intake and clinical stability return (AHA/ACC 2024).
 
