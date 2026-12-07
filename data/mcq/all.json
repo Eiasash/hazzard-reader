@@ -51786,7 +51786,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "In the warm, moist, frictional vulvar environment, dermatoses often lose their classic cutaneous appearance. **Psoriatic lesions of the genitalia typically lack the silvery scale seen elsewhere on the body and appear simply erythematous**, usually in a patient with a personal or family history of psoriasis.\n\n**A. Vulvar lichen sclerosus.** Lichen sclerosus characteristically presents with porcelain-white papules and plaques, ecchymosis or purpura, and architectural loss rather than simply erythematous plaques.\n**B. Genital psoriatic lesions.** Genital psoriasis commonly appears as erythematous plaques without the characteristic silver scaling seen on the elbows and knees.\n**C. Erosive lichen planus.** Erosive lichen planus typically causes painful erosions, vaginal discharge, and labial agglutination or resorption.\n**D. Genital herpes simplex.** Genital herpes simplex typically presents with painful shallow ulcers, often with lymphadenopathy and urinary symptoms, rather than chronic erythematous plaques.\n\nReference · Hazzard 8e, p. 532, Lichen Planus.",
+    "explanation": "Vulvar dermatoses are sorted by pattern: psoriasis falls in the acanthotic pattern, while lichen sclerosus and lichen planus are lichenoid. **On the genitalia, psoriatic lesions do not show the silver appearance seen elsewhere on the body and are more often simply erythematous, and there is usually a personal or family history of psoriasis.** In skin folds psoriasis still forms sharply demarcated plaques, but they may be moist and without scale because of their location. Lichen sclerosus, by contrast, gives porcelain-white papules and plaques, and the erosive form of lichen planus may cause pain, discharge and loss of labial architecture.\n\nThis woman has erythematous vulvar plaques and plaque psoriasis on her elbows and knees, the classic extensor sites. Plaques that look unlike her skin psoriasis because the silver scale is missing are exactly how genital psoriasis appears. Diabetes and mild cognitive impairment explain the poor history; they do not change the look of the lesions.\n\n**A. Vulvar lichen sclerosus.** Its typical lesions are porcelain-white papules and plaques, often with ecchymosis or purpura; in advanced disease the vulvar architecture is lost, with labial fusion, clitoral hood phimosis and fissures. White plaques would point here, and biopsy would then confirm the diagnosis.\n**B. Genital psoriatic lesions.** Red plaques without silver scale in a woman with known psoriasis elsewhere fit genital psoriasis, because plaques on moist genital and fold skin may lack scale.\n**C. Erosive lichen planus.** The erosive form may cause pain and vaginal discharge and lead to agglutination and resorption of labial architecture; about 20% to 25% of women with oral lichen planus have vulvovaginal lesions. It would fit painful erosions with discharge or scarring, not red plaques in a woman with psoriasis.\n**D. Genital herpes simplex.** Herpes is a cause of genital ulceration: a primary infection usually brings lymphadenopathy, vaginal discharge, urinary frequency and urgency, and painful ulcers on the labia or cervix. Very advanced age is a risk factor even without sexual contact, but the finding here is plaques, not ulcers.\n\nTrap: the missing silver scale tempts toward a diagnosis other than psoriasis; on genital skin that absence is the expected appearance of psoriasis.\n\nReference · Hazzard 8e, p. 532, Table 36-2. Harrison 22e, pp. 386, 1498.",
     "ref": "Hazzard Ch 36 — GYNECOLOGIC DISORDERS",
     "images": [],
     "topic": 11,
@@ -51807,34 +51807,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vulvar lichen sclerosus.** Lichen sclerosus characteristically presents with porcelain-white papules and plaques, ecchymosis or purpura, and architectural loss rather than simply erythematous plaques."
+          "body": ". Vulvar lichen sclerosus.** Its typical lesions are porcelain-white papules and plaques, often with ecchymosis or purpura; in advanced disease the vulvar architecture is lost, with labial fusion, clitoral hood phimosis and fissures. White plaques would point here, and biopsy would then confirm the diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Genital psoriatic lesions.** Genital psoriasis commonly appears as erythematous plaques without the characteristic silver scaling seen on the elbows and knees."
+          "body": ". Genital psoriatic lesions.** Red plaques without silver scale in a woman with known psoriasis elsewhere fit genital psoriasis, because plaques on moist genital and fold skin may lack scale."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Erosive lichen planus.** Erosive lichen planus typically causes painful erosions, vaginal discharge, and labial agglutination or resorption."
+          "body": ". Erosive lichen planus.** The erosive form may cause pain and vaginal discharge and lead to agglutination and resorption of labial architecture; about 20% to 25% of women with oral lichen planus have vulvovaginal lesions. It would fit painful erosions with discharge or scarring, not red plaques in a woman with psoriasis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Genital herpes simplex.** Genital herpes simplex typically presents with painful shallow ulcers, often with lymphadenopathy and urinary symptoms, rather than chronic erythematous plaques."
+          "body": ". Genital herpes simplex.** Herpes is a cause of genital ulceration: a primary infection usually brings lymphadenopathy, vaginal discharge, urinary frequency and urgency, and painful ulcers on the labia or cervix. Very advanced age is a risk factor even without sexual contact, but the finding here is plaques, not ulcers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In the warm, moist, frictional vulvar environment, dermatoses often lose their classic cutaneous appearance. **Psoriatic lesions of the genitalia typically lack the silvery scale seen elsewhere on the body and appear simply erythematous**, usually in a patient with a personal or family history of psoriasis.\n"
+        "text": "Vulvar dermatoses are sorted by pattern: psoriasis falls in the acanthotic pattern, while lichen sclerosus and lichen planus are lichenoid. **On the genitalia, psoriatic lesions do not show the silver appearance seen elsewhere on the body and are more often simply erythematous, and there is usually a personal or family history of psoriasis.** In skin folds psoriasis still forms sharply demarcated plaques, but they may be moist and without scale because of their location. Lichen sclerosus, by contrast, gives porcelain-white papules and plaques, and the erosive form of lichen planus may cause pain, discharge and loss of labial architecture.\n\nThis woman has erythematous vulvar plaques and plaque psoriasis on her elbows and knees, the classic extensor sites. Plaques that look unlike her skin psoriasis because the silver scale is missing are exactly how genital psoriasis appears. Diabetes and mild cognitive impairment explain the poor history; they do not change the look of the lesions.\n"
       },
       {
         "options": [
@@ -51857,7 +51857,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 532, Lichen Planus."
+        "text": "\nTrap: the missing silver scale tempts toward a diagnosis other than psoriasis; on genital skin that absence is the expected appearance of psoriasis.\n\nReference · Hazzard 8e, p. 532, Table 36-2. Harrison 22e, pp. 386, 1498."
       }
     ]
   },
@@ -62762,7 +62762,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Dietary restriction (DR) extends lifespan in rodents and many other species. In humans, its effect on survival has not been shown.\n\n**In humans, DR leads to dramatic improvements in lipid profile, blood pressure and other cardiovascular parameters, but whether it extends longevity is unknown.** Population studies hint that it may.\n\n**A. Longer life without cardiovascular gains.** Both parts are reversed: cardiovascular measures improve, and longer life is unproven.\n**B. Better cardiovascular measures, longevity unproven.** This matches the human evidence.\n**C. Shorter life.** No shortening of life is described, and population studies hint at the opposite.\n**D. Longer life through an established mechanism.** Human longevity benefit is unknown, and the mechanism of DR remains uncertain even in animals.\n\nReference · Hazzard 8e, p. 6.",
+    "explanation": "Dietary restriction (DR), reduced intake without malnutrition, extends lifespan in rodents (mice or rats fed 30% or 40% less food typically live up to 40% longer), and the effect is conserved across species; in rhesus monkeys it delays many indices of aging, but lifespan results have been inconsistent. **In humans, DR produces dramatic improvements in lipid profile, blood pressure and other cardiovascular parameters, but whether DR without malnutrition extends human longevity is unknown, though population studies hint that it may.** The first randomized trial in people of average weight, CALERIE, prescribed 25% restriction for 2 years in adults aged 21 to 50; participants achieved an 11.9% reduction, and cardiometabolic risk factors such as LDL cholesterol and blood pressure fell. Its outcomes were risk factors and biomarkers, not survival.\n\nThe patient asks whether DR has been shown to prolong human life. The human evidence has two parts: cardiovascular risk measures improve, while longer life remains unproven. The option that keeps both parts matches.\n\n**A. Longer life without lipid or blood pressure gains.** Both halves are reversed: better lipids and blood pressure are the documented human effect, while longer life is the part still unknown.\n**B. Better cardiovascular measures, longevity unproven.** This keeps both halves of the human evidence: dramatic improvements in lipids, blood pressure and other cardiovascular parameters, with the effect on human longevity still unknown.\n**C. Shorter life despite better lipids and blood pressure.** No human data show a shorter life, and population studies hint at the opposite. Prolonged restriction may impair wound healing and the ability to fight infection and lead to amenorrhea and osteoporosis, which makes this tempting, but harms are not a measured shortening of life.\n**D. Longer life by a known human mechanism.** Neither part holds: longer human life is unproven, and how DR promotes longevity remains uncertain even in animals and is still under active investigation.\n\nTrap: 'unknown' means neither longer nor shorter; the human data are risk-factor data, and the lifespan question is still open.\n\nReference · Hazzard 8e, pp. 5–6. Harrison 22e, pp. 3873–3874. CALERIE (Lancet Diabetes Endocrinol 2019;7:673–683).",
     "ref": "Hazzard Ch 1 — BIOLOGY OF AGING AND LONGEVITY",
     "images": [],
     "topic": 0,
@@ -62783,34 +62783,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer life without cardiovascular gains.** Both parts are reversed: cardiovascular measures improve, and longer life is unproven."
+          "body": ". Longer life without lipid or blood pressure gains.** Both halves are reversed: better lipids and blood pressure are the documented human effect, while longer life is the part still unknown."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Better cardiovascular measures, longevity unproven.** This matches the human evidence."
+          "body": ". Better cardiovascular measures, longevity unproven.** This keeps both halves of the human evidence: dramatic improvements in lipids, blood pressure and other cardiovascular parameters, with the effect on human longevity still unknown."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Shorter life.** No shortening of life is described, and population studies hint at the opposite."
+          "body": ". Shorter life despite better lipids and blood pressure.** No human data show a shorter life, and population studies hint at the opposite. Prolonged restriction may impair wound healing and the ability to fight infection and lead to amenorrhea and osteoporosis, which makes this tempting, but harms are not a measured shortening of life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Longer life through an established mechanism.** Human longevity benefit is unknown, and the mechanism of DR remains uncertain even in animals."
+          "body": ". Longer life by a known human mechanism.** Neither part holds: longer human life is unproven, and how DR promotes longevity remains uncertain even in animals and is still under active investigation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Dietary restriction (DR) extends lifespan in rodents and many other species. In humans, its effect on survival has not been shown.\n\n**In humans, DR leads to dramatic improvements in lipid profile, blood pressure and other cardiovascular parameters, but whether it extends longevity is unknown.** Population studies hint that it may.\n"
+        "text": "Dietary restriction (DR), reduced intake without malnutrition, extends lifespan in rodents (mice or rats fed 30% or 40% less food typically live up to 40% longer), and the effect is conserved across species; in rhesus monkeys it delays many indices of aging, but lifespan results have been inconsistent. **In humans, DR produces dramatic improvements in lipid profile, blood pressure and other cardiovascular parameters, but whether DR without malnutrition extends human longevity is unknown, though population studies hint that it may.** The first randomized trial in people of average weight, CALERIE, prescribed 25% restriction for 2 years in adults aged 21 to 50; participants achieved an 11.9% reduction, and cardiometabolic risk factors such as LDL cholesterol and blood pressure fell. Its outcomes were risk factors and biomarkers, not survival.\n\nThe patient asks whether DR has been shown to prolong human life. The human evidence has two parts: cardiovascular risk measures improve, while longer life remains unproven. The option that keeps both parts matches.\n"
       },
       {
         "options": [
@@ -62833,7 +62833,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 6."
+        "text": "\nTrap: 'unknown' means neither longer nor shorter; the human data are risk-factor data, and the lifespan question is still open.\n\nReference · Hazzard 8e, pp. 5–6. Harrison 22e, pp. 3873–3874. CALERIE (Lancet Diabetes Endocrinol 2019;7:673–683)."
       }
     ]
   },
@@ -91539,7 +91539,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "At antidepressant doses, doxepin is strongly anticholinergic, sedating, and causes orthostatic hypotension, whereas very low insomnia doses selectively antagonize H1 receptors. **The 2023 AGS Beers Criteria restrict the Avoid warning to doxepin >6 mg/day and note that doses <=6 mg/day have a safety profile comparable to placebo.**\n\n**A. All doses avoided.** The Table 2 avoidance criterion applies specifically to doxepin >6 mg/day, not all doses.\n**B. Up to 15 mg/day.** Doses above 6 mg/day fall under the Beers strong-anticholinergic Avoid warning.\n**C. Up to 6 mg/day.** Low-dose doxepin (<=6 mg/day; 3–6 mg for insomnia) has a safety profile comparable to placebo in both Beers 2023 and Hazzard.\n**D. Up to 25 mg/day.** Doses above 6 mg/day carry anticholinergic, sedating, and orthostatic hypotension warnings.\n\nReference · American Geriatrics Society Beers Criteria (2023), Table 2, p. 2059; Hazzard 8e, p. 661.",
+    "explanation": "Doxepin is a tricyclic antidepressant whose antidepressant dose is 100 to 300 mg per day; a low-dose insomnia formulation of 3 to 6 mg selectively antagonizes H1 receptors and, by its duration of action, suits sleep maintenance more than sleep onset. **The 2023 AGS Beers Criteria list doxepin >6 mg/day among the strongly anticholinergic antidepressants to avoid (highly anticholinergic, sedating, orthostatic hypotension; high-quality evidence, strong recommendation) and state that the safety profile of low-dose doxepin (≤6 mg/day) is comparable to that of placebo.** Data also suggest that low-dose doxepin has no more anticholinergic effect than placebo.\n\nThe stem contrasts low-dose doxepin with antidepressant doses. The dividing line is 6 mg/day: above it doxepin is on the avoid list, and at 6 mg/day or less it is the placebo-like exception. Doses up to 6 mg/day are the same range as ≤6 mg/day.\n\n**A. All doses avoided.** The avoid criterion names doxepin >6 mg/day, not doxepin at any dose, and the same row describes low-dose doxepin (≤6 mg/day) as comparable to placebo. A drug is covered at every dose when it is listed without a cut-off, as amitriptyline and imipramine are.\n**B. Up to 15 mg/day.** Any dose above 6 mg/day, 15 mg/day included, falls under the strongly anticholinergic avoid criterion. Fifteen milligrams is not a cut-off in the criteria; the insomnia formulation is 3 to 6 mg.\n**C. Up to 6 mg/day.** This is the printed exception: at 6 mg/day or less the safety profile is comparable to that of placebo, while doses above 6 mg/day are to be avoided.\n**D. Up to 25 mg/day.** Orthostatic hypotension is part of the stated rationale for avoiding doxepin above 6 mg/day, so 25 mg/day carries that warning. In a patient with syncope, tertiary tricyclics including doxepin are listed to avoid with no dose cut-off at all.\n\nTrap: the ≤6 mg/day exception sits in the anticholinergic-antidepressant criterion; it does not clear doxepin for everyone, because the syncope criterion lists doxepin among tertiary tricyclics without a dose.\n\nReference · AGS Beers Criteria 2023 (J Am Geriatr Soc 2023;71:2052–2081), Table 2, p. 2059; Table 3, p. 2065; Table 7. Hazzard 8e, p. 661.",
     "ref": "AGS Beers Criteria 2023 — pp 2059",
     "images": [],
     "topic": 13,
@@ -91560,34 +91560,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". All doses avoided.** The Table 2 avoidance criterion applies specifically to doxepin >6 mg/day, not all doses."
+          "body": ". All doses avoided.** The avoid criterion names doxepin >6 mg/day, not doxepin at any dose, and the same row describes low-dose doxepin (≤6 mg/day) as comparable to placebo. A drug is covered at every dose when it is listed without a cut-off, as amitriptyline and imipramine are."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Up to 15 mg/day.** Doses above 6 mg/day fall under the Beers strong-anticholinergic Avoid warning."
+          "body": ". Up to 15 mg/day.** Any dose above 6 mg/day, 15 mg/day included, falls under the strongly anticholinergic avoid criterion. Fifteen milligrams is not a cut-off in the criteria; the insomnia formulation is 3 to 6 mg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Up to 6 mg/day.** Low-dose doxepin (<=6 mg/day; 3–6 mg for insomnia) has a safety profile comparable to placebo in both Beers 2023 and Hazzard."
+          "body": ". Up to 6 mg/day.** This is the printed exception: at 6 mg/day or less the safety profile is comparable to that of placebo, while doses above 6 mg/day are to be avoided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Up to 25 mg/day.** Doses above 6 mg/day carry anticholinergic, sedating, and orthostatic hypotension warnings."
+          "body": ". Up to 25 mg/day.** Orthostatic hypotension is part of the stated rationale for avoiding doxepin above 6 mg/day, so 25 mg/day carries that warning. In a patient with syncope, tertiary tricyclics including doxepin are listed to avoid with no dose cut-off at all."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "At antidepressant doses, doxepin is strongly anticholinergic, sedating, and causes orthostatic hypotension, whereas very low insomnia doses selectively antagonize H1 receptors. **The 2023 AGS Beers Criteria restrict the Avoid warning to doxepin >6 mg/day and note that doses <=6 mg/day have a safety profile comparable to placebo.**\n"
+        "text": "Doxepin is a tricyclic antidepressant whose antidepressant dose is 100 to 300 mg per day; a low-dose insomnia formulation of 3 to 6 mg selectively antagonizes H1 receptors and, by its duration of action, suits sleep maintenance more than sleep onset. **The 2023 AGS Beers Criteria list doxepin >6 mg/day among the strongly anticholinergic antidepressants to avoid (highly anticholinergic, sedating, orthostatic hypotension; high-quality evidence, strong recommendation) and state that the safety profile of low-dose doxepin (≤6 mg/day) is comparable to that of placebo.** Data also suggest that low-dose doxepin has no more anticholinergic effect than placebo.\n\nThe stem contrasts low-dose doxepin with antidepressant doses. The dividing line is 6 mg/day: above it doxepin is on the avoid list, and at 6 mg/day or less it is the placebo-like exception. Doses up to 6 mg/day are the same range as ≤6 mg/day.\n"
       },
       {
         "options": [
@@ -91610,7 +91610,7 @@
         ]
       },
       {
-        "text": "\nReference · American Geriatrics Society Beers Criteria (2023), Table 2, p. 2059; Hazzard 8e, p. 661."
+        "text": "\nTrap: the ≤6 mg/day exception sits in the anticholinergic-antidepressant criterion; it does not clear doxepin for everyone, because the syncope criterion lists doxepin among tertiary tricyclics without a dose.\n\nReference · AGS Beers Criteria 2023 (J Am Geriatr Soc 2023;71:2052–2081), Table 2, p. 2059; Table 3, p. 2065; Table 7. Hazzard 8e, p. 661."
       }
     ],
     "content_changed": true
@@ -133868,7 +133868,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Repeated head impacts raise concern for chronic traumatic encephalopathy when progressive behavioral, cognitive, or motor symptoms emerge, but no imaging, laboratory, or cognitive test can establish the diagnosis during life. **Postmortem neuropathological examination of the brain is required for definitive diagnosis.**\n\n**A. Brain MRI showing frontal atrophy during life.** Structural brain MRI helps exclude other conditions during clinical evaluation, but no neuroimaging finding definitively diagnoses CTE.\n**B. Neuropathological examination of the brain after death.** Autopsy tissue evaluation is the only method that confirms the pathognomonic perivascular neuronal p-tau lesion at cortical sulcal depths.\n**C. Memory testing showing cognitive decline in the clinic.** Neuropsychological testing characterizes cognitive deficits, which are nonspecific and cannot establish CTE during life.\n**D. Historical confirmation of exposure to repeated head injuries.** Repetitive head impact exposure is associated with risk and severity, but exposure history alone cannot diagnose CTE.\n\nReference · Hazzard 8e, pp. 997, 1000, 1005, Clinical Symptoms and Diagnosis and Summary.",
+    "explanation": "Chronic traumatic encephalopathy (CTE) is a tau-based neurodegeneration associated with repetitive head impacts, concussions and subconcussive blows alike. It is defined by a pathognomonic lesion: an irregular perivascular accumulation of hyperphosphorylated tau in neurons and neurites at the depths of the cortical sulci. **No neuroimaging, laboratory or cognitive test can definitively diagnose CTE during life; the diagnosis is made only by postmortem neuropathological examination of the brain.** Its clinical counterpart, traumatic encephalopathy syndrome (TES), has consensus research criteria: substantial exposure to repetitive head impacts, core clinical features, and a picture not fully accounted for by other disorders. Meeting them gives a provisional level of certainty about underlying CTE pathology and is not equivalent to a diagnosis of CTE.\n\nThe stem asks what a definitive diagnosis requires. Years of contact sport with new memory and behavioral change raise the suspicion, but the symptoms are nonspecific, and every test in life serves to characterize the clinical picture and exclude other diseases. Only brain tissue examined after death can show the diagnostic lesion.\n\n**A. Brain MRI showing frontal atrophy during life.** MRI, with routine laboratory tests, is part of the evaluation in life to look for other causes; no imaging finding, frontal atrophy included, definitively diagnoses CTE.\n**B. Neuropathological examination of the brain after death.** The perivascular neuronal tau lesion at the sulcal depths is seen on neuropathological examination, so autopsy is where CTE is diagnosed.\n**C. Memory testing showing cognitive decline in the clinic.** Neuropsychological testing of memory, attention, language and visuospatial function describes the deficits, but the clinical presentations of CTE are nonspecific, so a test result does not identify the disease.\n**D. Historical confirmation of exposure to repeated head injuries.** Substantial exposure is the first required criterion for the clinical syndrome, TES, which makes it tempting, and pathology stage correlates with the length of a football career. Exposure supports suspicion and research classification; it does not diagnose CTE.\n\nTrap: exposure history is a criterion for the clinical syndrome (TES), not for CTE; CTE is a tissue diagnosis.\n\nReference · Hazzard 8e, pp. 997, 1000, 1005. Harrison 22e, p. 3576. NINDS consensus criteria for traumatic encephalopathy syndrome (Neurology 2021;96:848–863).",
     "ref": "Hazzard Ch 64 — TRAUMATIC BRAIN INJURY AND CHRONIC TRAUMATIC ENCEPHALOPATHY",
     "images": [],
     "topic": 6,
@@ -133892,34 +133892,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Brain MRI showing frontal atrophy during life.** Structural brain MRI helps exclude other conditions during clinical evaluation, but no neuroimaging finding definitively diagnoses CTE."
+          "body": ". Brain MRI showing frontal atrophy during life.** MRI, with routine laboratory tests, is part of the evaluation in life to look for other causes; no imaging finding, frontal atrophy included, definitively diagnoses CTE."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Neuropathological examination of the brain after death.** Autopsy tissue evaluation is the only method that confirms the pathognomonic perivascular neuronal p-tau lesion at cortical sulcal depths."
+          "body": ". Neuropathological examination of the brain after death.** The perivascular neuronal tau lesion at the sulcal depths is seen on neuropathological examination, so autopsy is where CTE is diagnosed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Memory testing showing cognitive decline in the clinic.** Neuropsychological testing characterizes cognitive deficits, which are nonspecific and cannot establish CTE during life."
+          "body": ". Memory testing showing cognitive decline in the clinic.** Neuropsychological testing of memory, attention, language and visuospatial function describes the deficits, but the clinical presentations of CTE are nonspecific, so a test result does not identify the disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Historical confirmation of exposure to repeated head injuries.** Repetitive head impact exposure is associated with risk and severity, but exposure history alone cannot diagnose CTE."
+          "body": ". Historical confirmation of exposure to repeated head injuries.** Substantial exposure is the first required criterion for the clinical syndrome, TES, which makes it tempting, and pathology stage correlates with the length of a football career. Exposure supports suspicion and research classification; it does not diagnose CTE."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Repeated head impacts raise concern for chronic traumatic encephalopathy when progressive behavioral, cognitive, or motor symptoms emerge, but no imaging, laboratory, or cognitive test can establish the diagnosis during life. **Postmortem neuropathological examination of the brain is required for definitive diagnosis.**\n"
+        "text": "Chronic traumatic encephalopathy (CTE) is a tau-based neurodegeneration associated with repetitive head impacts, concussions and subconcussive blows alike. It is defined by a pathognomonic lesion: an irregular perivascular accumulation of hyperphosphorylated tau in neurons and neurites at the depths of the cortical sulci. **No neuroimaging, laboratory or cognitive test can definitively diagnose CTE during life; the diagnosis is made only by postmortem neuropathological examination of the brain.** Its clinical counterpart, traumatic encephalopathy syndrome (TES), has consensus research criteria: substantial exposure to repetitive head impacts, core clinical features, and a picture not fully accounted for by other disorders. Meeting them gives a provisional level of certainty about underlying CTE pathology and is not equivalent to a diagnosis of CTE.\n\nThe stem asks what a definitive diagnosis requires. Years of contact sport with new memory and behavioral change raise the suspicion, but the symptoms are nonspecific, and every test in life serves to characterize the clinical picture and exclude other diseases. Only brain tissue examined after death can show the diagnostic lesion.\n"
       },
       {
         "options": [
@@ -133942,7 +133942,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 997, 1000, 1005, Clinical Symptoms and Diagnosis and Summary."
+        "text": "\nTrap: exposure history is a criterion for the clinical syndrome (TES), not for CTE; CTE is a tissue diagnosis.\n\nReference · Hazzard 8e, pp. 997, 1000, 1005. Harrison 22e, p. 3576. NINDS consensus criteria for traumatic encephalopathy syndrome (Neurology 2021;96:848–863)."
       }
     ]
   },
@@ -138270,7 +138270,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "A capable adult has the right to decline even life-prolonging medical interventions, and paternalism cannot be justified by untoward consequences alone. **Honor her capable refusal and offer symptom-focused comfort care** aligned with her stated personal values.\n\n**A. Proceed with amputation because surgery offers a survival benefit.** Preventing harm or preserving life does not justify paternalistic intervention when the patient retains decisional capacity.\n**B. Honor her refusal and discuss symptom-focused comfort care.** She has confirmed capacity and articulates a coherent personal rationale; clinicians should respect her refusal, manage symptoms, and continue supportive care.\n**C. Proceed with amputation based on her son’s consent for surgery.** A family member cannot override the informed refusal of a patient who has decisional capacity.\n**D. Reclassify her as incapacitated because she declined recommended care.** Disagreeing with medical advice or making a choice others view as unreasonable does not constitute evidence of incapacity.\n\nReference · Hazzard 8e, pp. 151–152, 154, Introduction, Elements of Decisional Capacity, and Medical Decisions.",
+    "explanation": "Decision-making capacity rests on four abilities: understanding the relevant information, appreciating how it applies to one's own situation, reasoning about the options within one's own frame of reference, and expressing a choice. **A patient with capacity may refuse a recommended intervention; even a decision that the clinician, or most of society, would call irrational gives no grounds to override it, because paternalism is justified only when the person lacks capacity for that decision.** A plausible rationale grounded in personal values is secondary evidence that the choice rests on intact reasoning rather than delusional or incoherent beliefs.\n\nShe states a clear choice, gives a reason rooted in her own values (she would rather die whole than live in pieces), and a psychiatric assessment has confirmed capacity for this specific decision. The refusal therefore stands. The clinical task becomes relief of symptoms, pain and distress, which palliative care offers at any stage of serious illness.\n\n**A. Operate for the survival benefit.** Limiting autonomy to prevent harm or to avoid missing a substantial benefit is paternalism, and the wish to protect a person from harm does not justify it. Overriding her refusal for a survival benefit could be considered only if she lacked capacity for this decision.\n**B. Honor the refusal; offer comfort care.** She understands, appreciates and reasons within her own values and has expressed a clear choice; respecting it and offering palliative care for her symptoms is the appropriate response.\n**C. Operate on the son's consent.** A relative becomes the decision-maker only when the patient lacks decision-making capacity; a surrogate is sought for such patients. A capable patient may make decisions her medical team and family do not agree with.\n**D. Declare incapacity because she refused.** Patients who disagree with recommendations or refuse treatment should not be assumed to lack capacity. Such a refusal should be probed for misunderstanding, and here the formal assessment has already confirmed capacity.\n\nTrap: a dramatic refusal with a grave outcome tempts a capacity challenge or a family override; capacity concerns the reasoning process for this decision, not whether others agree with the choice.\n\nReference · Hazzard 8e, pp. 151–152, 154, 1045, 1097. Harrison 22e, pp. 70–71, 76.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -138291,34 +138291,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Proceed with amputation because surgery offers a survival benefit.** Preventing harm or preserving life does not justify paternalistic intervention when the patient retains decisional capacity."
+          "body": ". Operate for the survival benefit.** Limiting autonomy to prevent harm or to avoid missing a substantial benefit is paternalism, and the wish to protect a person from harm does not justify it. Overriding her refusal for a survival benefit could be considered only if she lacked capacity for this decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Honor her refusal and discuss symptom-focused comfort care.** She has confirmed capacity and articulates a coherent personal rationale; clinicians should respect her refusal, manage symptoms, and continue supportive care."
+          "body": ". Honor the refusal; offer comfort care.** She understands, appreciates and reasons within her own values and has expressed a clear choice; respecting it and offering palliative care for her symptoms is the appropriate response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Proceed with amputation based on her son’s consent for surgery.** A family member cannot override the informed refusal of a patient who has decisional capacity."
+          "body": ". Operate on the son's consent.** A relative becomes the decision-maker only when the patient lacks decision-making capacity; a surrogate is sought for such patients. A capable patient may make decisions her medical team and family do not agree with."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reclassify her as incapacitated because she declined recommended care.** Disagreeing with medical advice or making a choice others view as unreasonable does not constitute evidence of incapacity."
+          "body": ". Declare incapacity because she refused.** Patients who disagree with recommendations or refuse treatment should not be assumed to lack capacity. Such a refusal should be probed for misunderstanding, and here the formal assessment has already confirmed capacity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "A capable adult has the right to decline even life-prolonging medical interventions, and paternalism cannot be justified by untoward consequences alone. **Honor her capable refusal and offer symptom-focused comfort care** aligned with her stated personal values.\n"
+        "text": "Decision-making capacity rests on four abilities: understanding the relevant information, appreciating how it applies to one's own situation, reasoning about the options within one's own frame of reference, and expressing a choice. **A patient with capacity may refuse a recommended intervention; even a decision that the clinician, or most of society, would call irrational gives no grounds to override it, because paternalism is justified only when the person lacks capacity for that decision.** A plausible rationale grounded in personal values is secondary evidence that the choice rests on intact reasoning rather than delusional or incoherent beliefs.\n\nShe states a clear choice, gives a reason rooted in her own values (she would rather die whole than live in pieces), and a psychiatric assessment has confirmed capacity for this specific decision. The refusal therefore stands. The clinical task becomes relief of symptoms, pain and distress, which palliative care offers at any stage of serious illness.\n"
       },
       {
         "options": [
@@ -138341,7 +138341,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 151–152, 154, Introduction, Elements of Decisional Capacity, and Medical Decisions."
+        "text": "\nTrap: a dramatic refusal with a grave outcome tempts a capacity challenge or a family override; capacity concerns the reasoning process for this decision, not whether others agree with the choice.\n\nReference · Hazzard 8e, pp. 151–152, 154, 1045, 1097. Harrison 22e, pp. 70–71, 76."
       }
     ],
     "content_changed": true
@@ -225617,7 +225617,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "GRACE provides longitudinal, integrated geriatric and primary care for low-income older adults with complex chronic needs. **A support team of a nurse practitioner and social worker conducts initial and annual in-home comprehensive geriatric assessments and coordinates care with a geriatrician-led interdisciplinary team and the primary care physician.**\n\n**A. A postdischarge visiting team that concludes its work after the initial home assessment.** GRACE is ongoing rather than single-visit care: the support team performs both an initial and annual in-home comprehensive geriatric assessment and continues coordinating care across the continuum.\n**B. A nurse practitioner–social worker team combining home assessment with interdisciplinary coordination.** After the in-home assessment, findings are reviewed with the interdisciplinary team (including pharmacist, physical therapist, mental health social worker, and community liaison) and primary care physician to activate tailored GRACE protocols.\n**C. An outpatient rehabilitation team providing an intensive course of supervised physiotherapy.** Although physical therapy is part of the GRACE interdisciplinary team, the model provides comprehensive medical, functional, and psychosocial care rather than solely an intensive outpatient physiotherapy course.\n**D. A specialist coordination team reviewing records without direct assessment of the patient.** GRACE relies on direct in-home assessment of medical, functional, medication, and social needs rather than passive chart review without seeing the patient.\n\nReference · Hazzard 8e, pp. 200–201, Geriatric Resources for Assessment and Care of Elders.",
+    "explanation": "GRACE (Geriatric Resources for Assessment and Care of Elders) is a primary-care model built for low-income older adults; the original model enrolled people aged 65 or older with an established primary care physician in community health centers and an income below 200% of the federal poverty level. **A nurse practitioner and social worker support team performs an initial and an annual in-home comprehensive geriatric assessment; a geriatrician-led interdisciplinary team reviews the findings, which are discussed with the primary care physician and turned into one or more of 12 care protocols.** The interdisciplinary team also includes a pharmacist, a physical therapist, a mental health social worker and a community-services liaison. In the randomized trial care management lasted 2 years; high-risk patients had fewer emergency visits and hospitalizations, and costs per high-risk enrollee fell by the second year.\n\nThis man has a low income, diabetes and heart failure, and three hospitalizations in a year: a high-risk, low-income primary-care patient of the kind GRACE was designed for. The model is defined by home assessment by the nurse practitioner and social worker plus continuing interdisciplinary coordination with his own physician.\n\n**A. Postdischarge team ending after the first visit.** GRACE is neither tied to discharge nor a single visit: the home assessment is repeated annually, and in the trial home-based care management continued for 2 years alongside the primary care physician.\n**B. Nurse practitioner–social worker home team with interdisciplinary coordination.** This is the model: home assessment by the nurse practitioner and social worker, review by the geriatrician-led team, and a plan carried out with the primary care physician through protocols such as medication management, falls, depression and caregiver burden.\n**C. Intensive outpatient physiotherapy course.** A physical therapist sits on the interdisciplinary team and difficulty walking or falls is one of the 12 protocols, but GRACE covers medical, psychosocial, functional and medication needs from a home assessment rather than delivering a clinic physiotherapy course.\n**D. Record review without seeing the patient.** GRACE starts with a direct in-home assessment of the patient (medical and psychosocial history, medication review, functional assessment, social supports and advance directives); a review without seeing the patient leaves out its core step.\n\nTrap: the pharmacist and physical therapist are real team members but work behind the home-visiting nurse practitioner and social worker; an option built on one member's discipline misses the model.\n\nReference · Hazzard 8e, pp. 196, 200–201, Table 14-4. GRACE trial (JAMA 2007;298:2623–2633).",
     "ref": "Hazzard 8e (marked) · pp. 200–201, GRACE",
     "images": [],
     "topic": 2,
@@ -225640,34 +225640,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A postdischarge visiting team that concludes its work after the initial home assessment.** GRACE is ongoing rather than single-visit care: the support team performs both an initial and annual in-home comprehensive geriatric assessment and continues coordinating care across the continuum."
+          "body": ". Postdischarge team ending after the first visit.** GRACE is neither tied to discharge nor a single visit: the home assessment is repeated annually, and in the trial home-based care management continued for 2 years alongside the primary care physician."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A nurse practitioner–social worker team combining home assessment with interdisciplinary coordination.** After the in-home assessment, findings are reviewed with the interdisciplinary team (including pharmacist, physical therapist, mental health social worker, and community liaison) and primary care physician to activate tailored GRACE protocols."
+          "body": ". Nurse practitioner–social worker home team with interdisciplinary coordination.** This is the model: home assessment by the nurse practitioner and social worker, review by the geriatrician-led team, and a plan carried out with the primary care physician through protocols such as medication management, falls, depression and caregiver burden."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An outpatient rehabilitation team providing an intensive course of supervised physiotherapy.** Although physical therapy is part of the GRACE interdisciplinary team, the model provides comprehensive medical, functional, and psychosocial care rather than solely an intensive outpatient physiotherapy course."
+          "body": ". Intensive outpatient physiotherapy course.** A physical therapist sits on the interdisciplinary team and difficulty walking or falls is one of the 12 protocols, but GRACE covers medical, psychosocial, functional and medication needs from a home assessment rather than delivering a clinic physiotherapy course."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A specialist coordination team reviewing records without direct assessment of the patient.** GRACE relies on direct in-home assessment of medical, functional, medication, and social needs rather than passive chart review without seeing the patient."
+          "body": ". Record review without seeing the patient.** GRACE starts with a direct in-home assessment of the patient (medical and psychosocial history, medication review, functional assessment, social supports and advance directives); a review without seeing the patient leaves out its core step."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "GRACE provides longitudinal, integrated geriatric and primary care for low-income older adults with complex chronic needs. **A support team of a nurse practitioner and social worker conducts initial and annual in-home comprehensive geriatric assessments and coordinates care with a geriatrician-led interdisciplinary team and the primary care physician.**\n"
+        "text": "GRACE (Geriatric Resources for Assessment and Care of Elders) is a primary-care model built for low-income older adults; the original model enrolled people aged 65 or older with an established primary care physician in community health centers and an income below 200% of the federal poverty level. **A nurse practitioner and social worker support team performs an initial and an annual in-home comprehensive geriatric assessment; a geriatrician-led interdisciplinary team reviews the findings, which are discussed with the primary care physician and turned into one or more of 12 care protocols.** The interdisciplinary team also includes a pharmacist, a physical therapist, a mental health social worker and a community-services liaison. In the randomized trial care management lasted 2 years; high-risk patients had fewer emergency visits and hospitalizations, and costs per high-risk enrollee fell by the second year.\n\nThis man has a low income, diabetes and heart failure, and three hospitalizations in a year: a high-risk, low-income primary-care patient of the kind GRACE was designed for. The model is defined by home assessment by the nurse practitioner and social worker plus continuing interdisciplinary coordination with his own physician.\n"
       },
       {
         "options": [
@@ -225690,7 +225690,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 200–201, Geriatric Resources for Assessment and Care of Elders."
+        "text": "\nTrap: the pharmacist and physical therapist are real team members but work behind the home-visiting nurse practitioner and social worker; an option built on one member's discipline misses the model.\n\nReference · Hazzard 8e, pp. 196, 200–201, Table 14-4. GRACE trial (JAMA 2007;298:2623–2633)."
       }
     ]
   },
@@ -251456,7 +251456,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Defective iron homeostatic regulation contributes to dopaminergic dysfunction in restless legs syndrome, requiring more aggressive iron replacement than in patients without RLS. **Hazzard recommends iron supplementation when serum ferritin is less than 75 mcg/L.**\n\n**A. Less than 15 mcg/L.** Restricts iron to overt deficiency and misses many RLS patients who benefit from higher iron stores.\n**B. Less than 30 mcg/L.** Remains below the more aggressive replacement threshold recommended for RLS.\n**C. Less than 75 mcg/L.** Matches Hazzard's threshold for routine iron supplementation in RLS.\n**D. Less than 400 mcg/L.** Exceeds even the 300 mcg/L ferritin threshold noted for IV iron studies in moderate-to-severe RLS.\n\nReference · Hazzard 8e, p. 652.",
+    "explanation": "Restless legs syndrome (RLS) appears to arise from a defect in the homeostatic regulation of iron that leads to dysfunction of the dopamine system, so iron studies (ferritin and transferrin saturation) are checked in all patients with clinically significant RLS. Iron replacement in RLS is far more aggressive than in patients without RLS. **Iron is suggested, oral or intravenous, when serum ferritin is 75 mcg/L (ng/mL) or less or transferrin saturation is below 20%, and intravenous iron only when ferritin is above 75 and up to 100 mcg/L.** Oral iron is poorly absorbed once ferritin is above 50 to 75 ng/mL, whereas intravenous iron does not rely on gut absorption.\n\nThe stem asks for the routine iron trigger in RLS. It sits far above the ferritin values that define depleted iron stores in general, which is what makes the lower options tempting: they are true cut-offs for iron deficiency, not for RLS.\n\n**A. Less than 15 mcg/L.** A ferritin below 15 to 30 mcg/L marks iron deficiency with low or absent stores in the general population. Waiting for this level would withhold iron from RLS patients whose ferritin lies between it and 75, the range where RLS replacement already applies.\n**B. Less than 30 mcg/L.** Below 30 mcg/L indicates depleted body iron stores and is the usual single-test cut-off for diagnosing iron deficiency; RLS calls for a much more aggressive strategy than that.\n**C. Less than 75 mcg/L.** This is the RLS trigger for iron supplementation; current practice words it as 75 or less, or transferrin saturation below 20%.\n**D. Less than 400 mcg/L.** 400 mcg/L is not an iron trigger in RLS. The highest figure in this area is intravenous iron for moderate to severe RLS described up to ferritin 300 mcg/L, and current practice confines intravenous-only iron to ferritin between 75 and 100.\n\nTrap: the iron-deficiency cut-offs (15 or 30 mcg/L) are true numbers for the wrong population; in RLS iron starts at 75.\n\nReference · Hazzard 8e, p. 652. Harrison 22e, pp. 217, 449, 764. AASM RLS and PLMD treatment guideline (J Clin Sleep Med 2025;21:137–152).\n\nKey note: the book prints 'less than 75 mcg/L' for iron and suggests intravenous iron in moderate to severe RLS with ferritin 'less than 300 mcg/L' (p. 652); Harrison 22e p. 217 also gives '<75 ng/mL'. The AASM 2025 guideline (a consensus good-practice statement) uses ferritin ≤75 ng/mL or transferrin saturation <20% for oral or intravenous iron and intravenous iron only for ferritin between 75 and 100 ng/mL; mcg/L, µg/L and ng/mL are equal units.",
     "ref": "Hazzard 8e Ch 44 · p652",
     "images": [],
     "topic": 13,
@@ -251479,34 +251479,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Less than 15 mcg/L.** Restricts iron to overt deficiency and misses many RLS patients who benefit from higher iron stores."
+          "body": ". Less than 15 mcg/L.** A ferritin below 15 to 30 mcg/L marks iron deficiency with low or absent stores in the general population. Waiting for this level would withhold iron from RLS patients whose ferritin lies between it and 75, the range where RLS replacement already applies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Less than 30 mcg/L.** Remains below the more aggressive replacement threshold recommended for RLS."
+          "body": ". Less than 30 mcg/L.** Below 30 mcg/L indicates depleted body iron stores and is the usual single-test cut-off for diagnosing iron deficiency; RLS calls for a much more aggressive strategy than that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less than 75 mcg/L.** Matches Hazzard's threshold for routine iron supplementation in RLS."
+          "body": ". Less than 75 mcg/L.** This is the RLS trigger for iron supplementation; current practice words it as 75 or less, or transferrin saturation below 20%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less than 400 mcg/L.** Exceeds even the 300 mcg/L ferritin threshold noted for IV iron studies in moderate-to-severe RLS."
+          "body": ". Less than 400 mcg/L.** 400 mcg/L is not an iron trigger in RLS. The highest figure in this area is intravenous iron for moderate to severe RLS described up to ferritin 300 mcg/L, and current practice confines intravenous-only iron to ferritin between 75 and 100."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Defective iron homeostatic regulation contributes to dopaminergic dysfunction in restless legs syndrome, requiring more aggressive iron replacement than in patients without RLS. **Hazzard recommends iron supplementation when serum ferritin is less than 75 mcg/L.**\n"
+        "text": "Restless legs syndrome (RLS) appears to arise from a defect in the homeostatic regulation of iron that leads to dysfunction of the dopamine system, so iron studies (ferritin and transferrin saturation) are checked in all patients with clinically significant RLS. Iron replacement in RLS is far more aggressive than in patients without RLS. **Iron is suggested, oral or intravenous, when serum ferritin is 75 mcg/L (ng/mL) or less or transferrin saturation is below 20%, and intravenous iron only when ferritin is above 75 and up to 100 mcg/L.** Oral iron is poorly absorbed once ferritin is above 50 to 75 ng/mL, whereas intravenous iron does not rely on gut absorption.\n\nThe stem asks for the routine iron trigger in RLS. It sits far above the ferritin values that define depleted iron stores in general, which is what makes the lower options tempting: they are true cut-offs for iron deficiency, not for RLS.\n"
       },
       {
         "options": [
@@ -251529,7 +251529,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 652."
+        "text": "\nTrap: the iron-deficiency cut-offs (15 or 30 mcg/L) are true numbers for the wrong population; in RLS iron starts at 75.\n\nReference · Hazzard 8e, p. 652. Harrison 22e, pp. 217, 449, 764. AASM RLS and PLMD treatment guideline (J Clin Sleep Med 2025;21:137–152).\n\nKey note: the book prints 'less than 75 mcg/L' for iron and suggests intravenous iron in moderate to severe RLS with ferritin 'less than 300 mcg/L' (p. 652); Harrison 22e p. 217 also gives '<75 ng/mL'. The AASM 2025 guideline (a consensus good-practice statement) uses ferritin ≤75 ng/mL or transferrin saturation <20% for oral or intravenous iron and intravenous iron only for ferritin between 75 and 100 ng/mL; mcg/L, µg/L and ng/mL are equal units."
       }
     ],
     "content_changed": true
@@ -261717,7 +261717,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Geriatric assessment improves cancer outcomes only when identified vulnerabilities lead to specific management changes. **Both randomized trials summarized in Hazzard reduced treatment toxicity by pairing CGA findings with tailored recommendations or multidisciplinary interventions.**\n\n**A. Delivering baseline scores for usual care.** In the 620-patient single-center trial, providing CGA results to the oncologist without implemented interventions constituted the usual-care control arm.\n**B. Documenting CARG or CRASH risk tiers.** Prediction models estimate chemotherapy toxicity risk, but recording a risk tier alone does not modify underlying geriatric vulnerabilities.\n**C. Replacing full evaluation with G8 or VES-13.** Screening tools identify which older adults warrant a comprehensive geriatric assessment rather than substituting for multidomain evaluation and management.\n**D. Translating deficits into tailored actions.** Providing oncologists with CGA-guided recommendations reduced toxicity by 20% in the community trial, and multidisciplinary team implementation lowered toxicity by 10% in the single-center trial.\n\nReference · Hazzard 8e, pp. 1388–1389.",
+    "explanation": "Geriatric assessment predicts chemotherapy toxicity; two randomized trials tested whether acting on it reduces harm. In a cluster-randomized community trial of 718 patients aged 70 or older with advanced cancer and at least one geriatric impairment, oncologists received an assessment summary with tailored recommendations, and grade 3 to 5 toxicity was 51% versus 71% with usual care. In a single-center trial of patients aged 65 or older starting chemotherapy for solid tumors, a multidisciplinary team reviewed the assessment and implemented interventions, and grade 3 or higher toxicity was 50.5% versus 60.6%. **What reduced serious toxicity in both trials was acting on the assessment: tailored recommendations to the oncologist in one, interventions delivered by a multidisciplinary team in the other.**\n\nThe stem asks what distinguishes the effective model. In the single-center trial the control oncologists already had the assessment results, yet toxicity was higher in that arm; the difference was the step from findings to specific actions.\n\n**A. Delivering baseline scores for usual care.** This was the usual-care arm of the single-center trial: the oncologist received the assessment results, but no interventions were implemented. Information without a plan was the comparator, not the intervention.\n**B. Documenting CARG or CRASH risk tiers.** These models predict toxicity: CARG low, intermediate and high tiers carry 30%, 52% and 83% risk, and CRASH separates hematologic from nonhematologic risk. A recorded tier estimates risk; it does not treat the vulnerabilities behind it.\n**C. Replacing full evaluation with G8 or VES-13.** G8 and VES-13 are screens that identify who is likely to benefit from a full assessment, which can follow the screen. They triage for the assessment; they do not replace it.\n**D. Translating deficits into tailored actions.** This is the shared element: recommendations cut grade 3 to 5 toxicity by 20 percentage points in the community trial, and team-implemented interventions cut grade 3 or higher toxicity by 10.1 points in the single-center trial.\n\nTrap: performing or forwarding a geriatric assessment is not the intervention; the benefit came from acting on its findings.\n\nReference · Hazzard 8e, pp. 1388–1389, Table 88-2. GAP70+ (Lancet 2021;398:1894–1904). GAIN (JAMA Oncol 2021;7:e214158).\n\nKey note: the book gives '620 patients randomized' with 'a 10% reduction' for the single-center trial (p. 1388); the publication reports 613 randomized and 605 analysed, and the reduction is an absolute 10.1 percentage points (50.5% vs 60.6%).",
     "ref": "Hazzard 8e Ch 88 - p1388",
     "images": [],
     "topic": 26,
@@ -261740,34 +261740,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Delivering baseline scores for usual care.** In the 620-patient single-center trial, providing CGA results to the oncologist without implemented interventions constituted the usual-care control arm."
+          "body": ". Delivering baseline scores for usual care.** This was the usual-care arm of the single-center trial: the oncologist received the assessment results, but no interventions were implemented. Information without a plan was the comparator, not the intervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Documenting CARG or CRASH risk tiers.** Prediction models estimate chemotherapy toxicity risk, but recording a risk tier alone does not modify underlying geriatric vulnerabilities."
+          "body": ". Documenting CARG or CRASH risk tiers.** These models predict toxicity: CARG low, intermediate and high tiers carry 30%, 52% and 83% risk, and CRASH separates hematologic from nonhematologic risk. A recorded tier estimates risk; it does not treat the vulnerabilities behind it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replacing full evaluation with G8 or VES-13.** Screening tools identify which older adults warrant a comprehensive geriatric assessment rather than substituting for multidomain evaluation and management."
+          "body": ". Replacing full evaluation with G8 or VES-13.** G8 and VES-13 are screens that identify who is likely to benefit from a full assessment, which can follow the screen. They triage for the assessment; they do not replace it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Translating deficits into tailored actions.** Providing oncologists with CGA-guided recommendations reduced toxicity by 20% in the community trial, and multidisciplinary team implementation lowered toxicity by 10% in the single-center trial."
+          "body": ". Translating deficits into tailored actions.** This is the shared element: recommendations cut grade 3 to 5 toxicity by 20 percentage points in the community trial, and team-implemented interventions cut grade 3 or higher toxicity by 10.1 points in the single-center trial."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Geriatric assessment improves cancer outcomes only when identified vulnerabilities lead to specific management changes. **Both randomized trials summarized in Hazzard reduced treatment toxicity by pairing CGA findings with tailored recommendations or multidisciplinary interventions.**\n"
+        "text": "Geriatric assessment predicts chemotherapy toxicity; two randomized trials tested whether acting on it reduces harm. In a cluster-randomized community trial of 718 patients aged 70 or older with advanced cancer and at least one geriatric impairment, oncologists received an assessment summary with tailored recommendations, and grade 3 to 5 toxicity was 51% versus 71% with usual care. In a single-center trial of patients aged 65 or older starting chemotherapy for solid tumors, a multidisciplinary team reviewed the assessment and implemented interventions, and grade 3 or higher toxicity was 50.5% versus 60.6%. **What reduced serious toxicity in both trials was acting on the assessment: tailored recommendations to the oncologist in one, interventions delivered by a multidisciplinary team in the other.**\n\nThe stem asks what distinguishes the effective model. In the single-center trial the control oncologists already had the assessment results, yet toxicity was higher in that arm; the difference was the step from findings to specific actions.\n"
       },
       {
         "options": [
@@ -261790,7 +261790,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1388–1389."
+        "text": "\nTrap: performing or forwarding a geriatric assessment is not the intervention; the benefit came from acting on its findings.\n\nReference · Hazzard 8e, pp. 1388–1389, Table 88-2. GAP70+ (Lancet 2021;398:1894–1904). GAIN (JAMA Oncol 2021;7:e214158).\n\nKey note: the book gives '620 patients randomized' with 'a 10% reduction' for the single-center trial (p. 1388); the publication reports 613 randomized and 605 analysed, and the reduction is an absolute 10.1 percentage points (50.5% vs 60.6%)."
       }
     ],
     "content_changed": true
