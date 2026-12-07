@@ -100,9 +100,9 @@ Use the same functional approach when choosing how extensive a periodontal plan 
 
 ### Bullous pemphigoid and mucous membrane pemphigoid — not from Hazzard
 
-In an older adult, intense itching and tense blisters on raised, urticarial skin suggest **bullous pemphigoid**. The split beneath the epidermis leaves a sturdy blister roof. Look in the mouth for erosions, even when most lesions are on the skin. Eye involvement has been reported and is rare. When erosions predominantly affect the mouth or conjunctiva, consider **mucous membrane pemphigoid**, which can scar the conjunctiva and impair vision.
+In an older adult, itching (absent to severe) and tense blisters on raised, urticarial skin suggest **bullous pemphigoid**. The split beneath the epidermis leaves a sturdy blister roof. Look in the mouth for erosions, even when most lesions are on the skin: in a cohort of 328 patients, 17.1% had mucosal lesions, most often oral (13.7%), then laryngeal (4.9%) and genital (3.0%). When erosions predominantly affect the mouth or conjunctiva, consider **mucous membrane pemphigoid**, which can scar the conjunctiva and impair vision.
 
-Source: Harrison 21e, chapter 59, pp401–404. Ocular involvement in bullous pemphigoid: [Kridin and Bergman, JAMA Dermatology](https://doi.org/10.1001/jamadermatol.2018.5049). Tested: [June 2022 Q100](?chapter=bank&q=mcq-b53c26359f2994f24955cccd) and [September 2024 Q69](?chapter=bank&q=mcq-2035d983cbbeddc401646b0e).
+Source: Harrison 22e, chapter 62, pp411–413. Mucosal involvement in bullous pemphigoid: [Kridin and Bergman, JAMA Dermatology](https://doi.org/10.1001/jamadermatol.2018.5049). Tested: [June 2022 Q100](?chapter=bank&q=mcq-b53c26359f2994f24955cccd) and [September 2024 Q69](?chapter=bank&q=mcq-2035d983cbbeddc401646b0e).
 
 ### Applying the examination in community and institutional care
 

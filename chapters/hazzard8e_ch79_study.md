@@ -141,7 +141,7 @@ Tested: [June 2023 Q9](?chapter=bank&q=mcq-7faf3ea2990c59570295210c)
 - Thiazide-type diuretics, angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), and calcium-channel antagonists are options for initial therapy; ACE inhibitors and ARBs are often used in patients with type 2 diabetes or heart failure (p1225).
 - Table 79-4 recommends calcium-channel antagonists for **systolic hypertension** and coronary artery disease, with caution in left ventricular dysfunction (p1226). *Asked 2020.*
 - Beta blockers are not initial therapy solely for hypertension in older adults without a compelling indication (p1225).
-- Compelling indications for beta blockers: secondary prevention after **myocardial infarction**, coronary artery disease, or selected patients with systolic dysfunction; type 2 diabetes and glucose intolerance are among the listed cautions (p1226). *Asked June 2022.*
+- Compelling indications for beta blockers: secondary prevention after **myocardial infarction**, coronary artery disease, or selected patients with systolic dysfunction; type 2 diabetes and glucose intolerance are among the listed cautions (p1226). After an infarction, an **ACE inhibitor** is continued indefinitely in patients who are hypertensive or have heart failure or reduced LV function (Harrison 22e, p2122). *Asked June 2022.*
 - Hazzard says α1-receptor antagonist therapy should be considered as monotherapy only in men in whom it may help symptoms of benign prostatic hypertrophy, or in combination with another antihypertensive agent (p1226).
 - Monitor supine and upright pressure: treatment-related hypotension may present as weakness or fatigue rather than classic dizziness (p1223).
 
