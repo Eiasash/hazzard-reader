@@ -9671,7 +9671,7 @@
           {
             "title": "Architecture (p643)",
             "items": [
-              "Sleep stages tend to cycle every 90 minutes; rapid eye movement (REM) = wake-like brain activity, rapid eye movements, complete loss of skeletal muscle tone, vivid dreaming; NREM (nonrapid eye movement) N1 (light) to N3 (slow-wave, deep)",
+              "Sleep stages tend to cycle every 90 minutes; rapid eye movement (REM) = wake-like brain activity, rapid eye movements, paralysis of all skeletal muscles except the eye muscles and diaphragm (p643 prints “complete loss of skeletal muscle tone”; p947), vivid dreaming; NREM (nonrapid eye movement) N1 (light) to N3 (slow-wave, deep)",
               "With age: reduced sleep efficiency (time asleep ÷ time in bed), longer time to initiate sleep, more fragmented sleep (more wake after sleep onset), N3 decreases from early adulthood — more prominent in men; whether REM changes with aging is less clear",
               "More than two-thirds of older people with multiple comorbidities report sleep problems; objective lower propensity to nap but more naps, associated with depression, pain and nocturia"
             ]
@@ -13331,7 +13331,7 @@
           {
             "title": "Prion diseases / Creutzfeldt–Jakob disease (p865, 876)",
             "items": [
-              "Epidemiology & early clues: rare fatal spongiform encephalopathies from PrP mutations or polymorphisms (sporadic most common, typically diagnosed in 60s, range 40–80; familial or infectious also occur). Early cognitive signs are vague and nonspecific (poor memory, concentration, problem solving) with psychiatric symptoms (apathy, emotional lability, impaired sleep, appetite loss); Table 57-3 lists insidious onset, steady rapid progression, reduced problem solving, generally preserved language, and generally intact visuospatial function (p865, 876)",
+              "Epidemiology & early clues: rare fatal spongiform encephalopathies, most often sporadic (typically diagnosed in 60s, range 40–80), less often familial (PrP gene mutations) or infectious (p876 also says they result from PrP mutations and polymorphisms). Early cognitive signs are vague and nonspecific (poor memory, concentration, problem solving) with psychiatric symptoms (apathy, emotional lability, impaired sleep, appetite loss); Table 57-3 lists insidious onset, steady rapid progression, reduced problem solving, generally preserved language, and generally intact visuospatial function (p865, 876)",
               "Neurologic progression & diagnosis: frank early neurologic signs are uncommon, so patients often present in moderate-to-advanced stages within months; later signs include hyperreflexia, impaired coordination, abnormal saccadic eye movements, and incontinence. Diagnosis uses EEG changes, MRI hyperintensities, and abnormal CSF 14-3-3 protein (main differentials: depression, AD, LBD) (p876)",
               "Palliative care: given rapid progression and typically late diagnosis, palliative care often consists largely of hospice care, social work for disability and end-of-life decisions, and caregiver bereavement support (p876)"
             ]
@@ -19438,7 +19438,7 @@
           {
             "title": "Spirometry with aging: progressive obstruction (p1231)",
             "items": [
-              "Structural and muscular drivers: accumulated airway damage causes bronchial thickening and hyperplasia; the book states increases in sympathetic tone over time result in increased smooth muscle tone; progressive diaphragmatic weakness reduces maximal air intake (p1231)",
+              "Structural and muscular drivers: accumulated airway damage causes bronchial thickening and hyperplasia; the book's claim that rising sympathetic tone increases airway smooth muscle tone is reversed: sympathetic β2 stimulation relaxes airway smooth muscle and cholinergic nerves constrict it, which is why β2-agonists and anticholinergics are bronchodilators (p1248); progressive diaphragmatic weakness reduces maximal air intake (p1231)",
               "FEV1 declines over time as the combined result of these airway and muscular changes (p1231)",
               "FVC declines because diaphragmatic weakness lowers maximal air intake and loss of lung elasticity leaves more air trapped at the end of maximal exhalation (p1231)",
               "FEV1/FVC ratio drops with aging because reductions in FVC are smaller than reductions in FEV1 (book prints 'less in [sic - than] the reductions in FEV1'); thus aging lungs develop progressive obstruction (p1231)"
@@ -23162,7 +23162,7 @@
       },
       {
         "title": "Plasma cell disorders — diagnostic cutoffs, workup & myeloma therapy cautions",
-        "mnemonic": "MGUS <30 and <10, no CRAB; Smoldering ≥30 or 10–60%, no CRAB; Myeloma CRAB or >60%",
+        "mnemonic": "MGUS <30 and <10, no CRAB; Smoldering ≥30 or 10–60%, no CRAB; Myeloma CRAB or ≥60% (book >60%)",
         "page": "1501–1506",
         "groups": [
           {
@@ -23172,7 +23172,7 @@
               "IgM monoclonal gammopathy of undetermined significance (MGUS): serum M-protein below 30 g/L, bone marrow lymphoplasmacytic cells below 10%, and no Waldenström symptoms (anemia absent; hypercalcemia, renal insufficiency, and bone lesions not applicable); it progresses at 1.5% per year to Waldenström macroglobulinemia or amyloidosis",
               "Light chain monoclonal gammopathy of undetermined significance (MGUS): no serum heavy chain by immunofixation, abnormal free light chain ratio, urinary M-protein below 500 mg per 24 hours (table omits '<'), bone marrow plasma cells below 10%, and no CRAB damage; it progresses at 0.3% per year to light chain multiple myeloma or amyloidosis",
               "Smoldering myeloma: IgG or IgA M-protein of 30 g/L or higher or urine M-protein of 500 mg per 24 hours or higher and/or clonal marrow plasma cells of 10% to 60%, with no CRAB damage; 50% progress in 5 years (10% per year in the first 5 years; 70% at 10 years)",
-              "Multiple myeloma: attributable CRAB end-organ damage (hypercalcemia, renal insufficiency, anemia, bone lesions), or more than 60% bone marrow plasma cells if CRAB criteria are absent (about 90% progress within 2 years)"
+              "Multiple myeloma: attributable CRAB end-organ damage (hypercalcemia, renal insufficiency, anemia, bone lesions), or 60% or more clonal bone marrow plasma cells if CRAB criteria are absent (Table 95-14 prints “> 60%” and the p1503 text “more than 60%”) (about 90% progress within 2 years)"
             ]
           },
           {
