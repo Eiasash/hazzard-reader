@@ -340,6 +340,7 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 .card-actions{display:flex;flex-wrap:wrap;align-items:flex-start;gap:2px 18px}
 .card-actions button{display:inline-flex!important;flex-wrap:wrap;align-items:center;gap:5px;inline-size:auto!important;margin:0!important}
 .card-actions button[hidden]{display:none!important}
+.card-actions a.card-link{display:inline-flex;align-items:center;gap:5px;min-block-size:var(--tap-min);font:500 var(--type-label)/1.3 var(--ui);color:var(--accent);text-decoration:none}
 .card-actions button[data-unavailable]::after{flex:0 0 100%}
 /* The filled main action is slimmer too. */
 .mcq-page [data-mcq="start"],.practice-result-actions .primary,button.primary.full{min-block-size:36px!important;font:600 var(--chrome-strong)/1.2 var(--ui)}
