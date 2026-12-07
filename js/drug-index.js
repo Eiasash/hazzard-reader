@@ -147,28 +147,6 @@ window.HazzardDrugs = (() => {
     function detailsFor(entry, body, saved = null) {
       const chapterPassages = entry.passages.filter(p => p.kind === 'chapter');
       const studyPassages = entry.passages.filter(p => p.kind === 'study');
-      const sectionNodes = new Map();
-      if (chapterPassages.length || studyPassages.length || entry.questions.length) {
-        const destNav = el('div', '', 'drug-destinations');
-        destNav.setAttribute('role', 'navigation');
-        destNav.setAttribute('aria-label', 'Drug destinations');
-        const addJump = (key, labelText) => {
-          const btn = el('button', labelText, 'drug-dest-pill');
-          btn.type = 'button';
-          btn.dataset.drugJump = key;
-          btn.addEventListener('click', () => {
-            const target = sectionNodes.get(key);
-            if (!target) return;
-            target.open = true;
-            requestAnimationFrame(() => target.scrollIntoView({block: 'start'}));
-          });
-          destNav.append(btn);
-        };
-        if (chapterPassages.length) addJump('chapter', 'Book passages (' + chapterPassages.length + ')');
-        if (studyPassages.length) addJump('study', 'Chapter summaries (' + studyPassages.length + ')');
-        if (entry.questions.length) addJump('questions', 'Questions (' + entry.questions.length + ')');
-        body.append(destNav);
-      }
       function renderPassageItem(p) {
         const row = el('li'), link = el('a', locationLabel(p)); link.href = passageURL(p);
         row.append(link);
@@ -224,7 +202,6 @@ window.HazzardDrugs = (() => {
           });
           group.append(toggleBtn);
         }
-        sectionNodes.set(type, group);
         body.append(group);
       }
       const questions = el('details', '', 'drug-links');
@@ -239,7 +216,6 @@ window.HazzardDrugs = (() => {
         }
         questions.append(list);
       }
-      sectionNodes.set('questions', questions);
       body.append(questions);
       if(entry.kind==='drug'){
         const cls=data.entries.find(item=>item.kind==='class' && item.name===entry.class);
@@ -280,7 +256,7 @@ window.HazzardDrugs = (() => {
         const list=el('ul');
         for(const brand of brands){
           const row=el('li'),link=el('a',brand.name);link.href=brand.sourceUrl;if(/^https?:\/\//i.test(brand.sourceUrl||'')){link.target='_blank';link.rel='noopener noreferrer';}
-          if(brand.hebrewName)link.append(' · ',el('bdi',brand.hebrewName));
+          if(brand.hebrewName)link.append(' ·\u00a0',el('bdi',brand.hebrewName)); // the dot never ends a line on its own
           row.append(link);
           if(brand.registrations?.length>1){
             const details=el('details'),registrations=el('ul');
