@@ -9535,13 +9535,13 @@
       },
       {
         "title": "Exercise & visual fall-prevention strategies",
-        "mnemonic": "Exercise −23% (64 RCTs, high balance + ≥3 h/wk), stepping −52%, post-discharge +43% harm, RACF 25 wk −55%; Cataract 1st eye −34% (2nd −32% NS, <±0.75 D); Multifocal→single −40% all falls (outdoor-active subgroup)",
+        "mnemonic": "Exercise −23% (64 RCTs, high balance + >3 h/wk), stepping −52%, post-discharge +43% harm, RACF 25 wk −55%; Cataract 1st eye −34% (2nd −32% NS, <±0.75 D); Multifocal→single −40% all falls (outdoor-active subgroup)",
         "page": "638–640",
         "groups": [
           {
             "title": "Community exercise programs & models (p638–639)",
             "items": [
-              "Across 64 randomized controlled trials (RCTs) in community-dwelling older adults, well-designed exercise programs produced 23% fewer falls than controls, with larger reductions in programs providing a high challenge to balance and 3 or more hours per week of prescribed exercise",
+              "Across 64 randomized controlled trials (RCTs) in community-dwelling older adults, well-designed exercise programs produced 23% fewer falls than controls, with larger reductions in programs providing a high challenge to balance and more than 3 hours per week of prescribed exercise (the chapter: 3 or more)",
               "Exercise reduces falls even in the oldest subgroups (75 years and older), whether delivered in groups or individually, and whether led by a health professional or a trained exercise leader",
               "Four Table 43-3 effective exercise models: individually prescribed home exercise (3 times per week: tandem stance and walking, toe, heel, backward, and sideways walking, stepping over or picking up objects, stairs, sit-to-stand, squats, ankle-cuff strengthening, and walking); the LiFE program (integrating balance and strength into daily life opportunities); a hybrid home-group program (tailored group classes plus 2 times per week home strength and balance); and tai chi (controlled leaning, multidirectional weight shifting, body alignment, and multi-segmental coordination with synchronized breathing)",
               "Rapid-stepping & cognitive-motor training: rapid-stepping training reduced falls by 52% in a meta-analysis of 7 RCTs; exergames (balance boards, choice stepping reaction time step mats [Fig. 43-2], or virtual reality) can improve physical and cognitive fall-risk factors comparably to traditional exercise, with trials ongoing to determine whether they prevent falls"
@@ -9586,7 +9586,7 @@
           {
             "title": "Medication management & vitamin D by setting (p633, 639)",
             "items": [
-              "Although earlier trials found withdrawing centrally acting medications reduced falls, a more recent systematic review (5 trials, 1,309 participants) found fall-risk-inducing drug withdrawal strategies (mostly targeting centrally acting medications) did not significantly reduce fall rates over 6 to 12 months (rate ratio 0.98, 95% confidence interval 0.63 to 1.51), supporting strategies to prevent initial uptake",
+              "Although earlier trials found withdrawing centrally acting medications reduced falls, a more recent systematic review (5 trials) found fall-risk-inducing drug withdrawal strategies (mostly targeting centrally acting medications) did not significantly reduce fall rates over 6 to 12 months (rate ratio 0.98, 95% confidence interval 0.63 to 1.51), supporting strategies to prevent initial uptake",
               "Insomnia prescribing rule: avoid prescribing benzodiazepines, z-drugs, or other psychotropic medications for insomnia in older adults unless there is a clear pattern of addiction or inability to complete a withdrawal program; consider nonpharmacologic insomnia approaches",
               "Vitamin D supplementation: systematic reviews and mega-trials indicate vitamin D does NOT improve physical function or prevent falls in community-dwelling older adults — even in those with vitamin D deficiency — but may reduce falls in older adults living in residential aged care facilities (RACFs; Key Clinical Point 4 specifies low vitamin D levels in RACFs, p633)"
             ]
@@ -9595,7 +9595,7 @@
             "title": "OT home safety & footwear and podiatry interventions (p639–641)",
             "items": [
               "Occupational therapy (OT) home safety: effective in high-risk groups and when delivered by an OT; a meta-analysis showed intensive OT interventions can reduce fall risk by 21% overall and by 39% in high-risk groups through comprehensive hazard identification, involving the older person in priority setting, and follow-up support for adaptations",
-              "Behavioral mechanism & injury reduction: effectiveness appears to depend on safe mobility advice and behavioral change (reducing outdoor as well as indoor falls) rather than environmental changes alone; in a cluster RCT of 842 households benefiting from government aids, home modifications cut fall-related injuries by 26% overall and intervention-specific injuries by 39%",
+              "Behavioral mechanism & injury reduction: effectiveness appears to depend on safe mobility advice and behavioral change (reducing outdoor as well as indoor falls) rather than environmental changes alone; in a cluster RCT of 842 households benefiting from government aids, home modifications cut injuries from falls by 26% and intervention-specific injuries by 39%",
               "Feet and footwear: in community-dwelling older adults (meta-analysis/systematic review), multifaceted podiatry interventions can reduce falls by 23% and multifactorial interventions incorporating podiatry by 27% (foot orthoses and/or new safe footwear, footwear advice, foot and ankle exercises, routine podiatry); in RACFs, one pilot showed a small protective effect at 3 months that disappeared by 6-month follow-up"
             ]
           },
@@ -9650,7 +9650,7 @@
             ]
           }
         ],
-        "note": "Geriatric rehabilitation principles come from p. 327 of Swanson & Robinson (Med Clin North Am 2020;104:327-343); the gait patterns come from its Table 4 (p. 333), which links a widened base, excessive use of visual cueing and loss of balance when visual cues are removed to a peripheral neuropathic process (also Hazzard 8e, pp. 635-636 and 670).",
+        "note": "Geriatric rehabilitation principles come from p. 327 of Swanson & Robinson (Med Clin North Am 2020;104:327-343); the gait patterns come from its Table 4 (journal p. 333; PDF p. 7 of the in-press copy), which links a widened base, excessive use of visual cueing and loss of balance when visual cues are removed to a peripheral neuropathic process (also Hazzard 8e, pp. 635-636 and 670); the cervical-root line comes from Harrison 22e, p. 130, not from Table 4.",
         "source": "Swanson & Robinson, Med Clin North Am 2020;104:327–343",
         "tested": [
           {
@@ -25597,7 +25597,7 @@
             "items": [
               "Table 105-1 risk factors for hospital-acquired pneumonia (HAP): for multidrug-resistant pathogens, prior antibiotics, hospitalization for more than 5 days in the previous 90 days, high hospital resistance rate, nursing-home residence, home intravenous therapy, chronic dialysis, wound care, contact with a patient infected by a multidrug-resistant pathogen, and immunosuppression. For Pseudomonas, recent intensive care unit (ICU) admission, prior antibiotics, chronic steroids, structural lung disease, and late-onset nosocomial pneumonia. For Legionella, chronic steroids, hematologic cancer, and contaminated water. For Staphylococcus aureus, ICU admission, prior influenza, MRSA prevalence, traumatic brain injury, coma, diabetes, and renal failure. For anaerobes, poor oral hygiene, decreased consciousness, airway manipulation, and recent abdominal surgery",
               "Table 105-2 risk factors for less common pathogens: for Pseudomonas, severe chronic obstructive pulmonary disease (COPD) with forced expiratory volume in 1 second (FEV1) less than 35%, COPD with more than 4 antibiotic courses in the past year, bronchiectasis with prior colonization, nasogastric feeding, and intensive care unit (ICU) admission. For Enterobacteriaceae and anaerobes, functional impairment, aspiration risk, dysphagia, gastroesophageal reflux disease, vomiting, cerebrovascular disease, dementia, periodontal disease, and poor oral hygiene. For extended-spectrum β-lactamase (ESBL)–producing organisms, prior antibiotics, hemodialysis, long-term urinary catheter, long-stay center residence, recent hospitalization, diabetes, and recurrent urinary tract infections",
-              "Table 105-3 exposures: birds, fowl and farm animals → C psittaci; rabbits → Coxiella burnetii; bats or endemic area → Histoplasma; air conditioning or cooling towers → L pneumophila; Southeast Asia → B pseudomallei, avian influenza; alcohol → S pneumoniae, K pneumoniae, anaerobes, S aureus; prison → S pneumoniae, M tuberculosis; steroids → S aureus, Aspergillus, L pneumophila"
+              "Table 105-3 exposures: birds, fowl and farm animals → C psittaci; rabbits → Coxiella burnetii [sic: rabbits suggest tularemia (Francisella tularensis); sheep, goats and parturient cats suggest Q fever (Coxiella burnetii) — Harrison 22e, Table 131-2]; bats or endemic area → Histoplasma; air conditioning or cooling towers → L pneumophila; Southeast Asia → B pseudomallei, avian influenza; alcohol → S pneumoniae, K pneumoniae, anaerobes, S aureus; prison → S pneumoniae, M tuberculosis; steroids → S aureus, Aspergillus, L pneumophila"
             ]
           }
         ],
@@ -25615,7 +25615,7 @@
       },
       {
         "title": "Presentation, tests and severity scores",
-        "mnemonic": "CURB-65: 0–1 home, 2 consider admission (9.2%), 3 admit (15%), 4–5 ICU (>40%); admit if PSI ≥III or CURB-65 ≥2",
+        "mnemonic": "CURB-65: 0–1 possible home treatment, 2 consider admission (9.2%), 3 admit (15%), 4–5 admit and consider ICU (>40%); admit if PSI ≥III or CURB-65 ≥2",
         "page": "1683–1687",
         "groups": [
           {
@@ -25624,14 +25624,14 @@
               "Atypical presentations are more frequent: altered mental status or behavior, acute functional impairment, falls, dizziness, loss of consciousness, weakness, anorexia, dehydration, incontinence (most often with cognitive impairment); older adults less often have fever, tachycardia or leukocytosis — RR and consciousness may be the only early signs",
               "Chest x-ray confirms the diagnosis but signs may be absent in up to 30% (more with dehydration and neutropenia) — repeat after 24–48 hours; CT is very accurate but reserved for atypical films or nonresponse",
               "C-reactive protein (CRP) and white blood cell (WBC) counts are not helpful for assessing severity. Procalcitonin has not shown good sensitivity for diagnosing bacterial infection in older populations, though it may help assess severity. A serum lactate of 2 mmol/L or higher predicts 30-day mortality in older adults, and mid-regional proadrenomedullin (MR-proADM) seems to perform well as a prognostic marker in observational studies",
-              "Pneumococcal urinary antigen testing has an estimated sensitivity over 60% and specificity over 90%, is unaffected by prior antibiotics, and remains positive for up to 3 months after resolution. The Legionella urinary antigen test detects only serogroup I, with sensitivity over 90%. The author advises obtaining blood cultures in all older adults with pneumonia; adequate sputum cultures can be obtained in about one-third of patients"
+              "Pneumococcal urinary antigen testing has an estimated sensitivity over 60% and specificity over 90%, is unaffected by prior antibiotics, and remains positive for up to 3 months after resolution. The Legionella urinary antigen test detects only serogroup I, with sensitivity over 90% (Harrison 22e: 70%, specificity 99%). The author advises obtaining blood cultures in all older adults with pneumonia; adequate sputum cultures can be obtained in about one-third of patients"
             ]
           },
           {
             "title": "Scores and site of care (p1685–1687)",
             "items": [
               "PSI (Pneumonia Severity Index) and CURB-65 predict 30-day mortality similarly; PSI gives excessive weight to age relative to hypoxemia; CURB-65 omits hypoxemia and function; neither is very useful for ICU decisions; oxygenation may be the best prognostic indicator in older adults",
-              "CURB-65 assigns 1 point each for confusion, urea above 44 mg/dL (blood urea nitrogen above 20 mg/dL), respiratory rate of 30 breaths per minute or higher, systolic blood pressure below 90 mm Hg or diastolic blood pressure of 60 mm Hg or lower, and age 65 or older. Mortality is 0.7% to 2.1% for scores 0 to 1 (possible outpatient treatment), 9.2% for a score of 2 (consider hospital treatment), 15% for a score of 3 (admit), and over 40% for scores 4 to 5 (admit and consider intensive care unit)",
+              "CURB-65 assigns 1 point each for confusion, urea above 44 mg/dL (blood urea nitrogen above 20 mg/dL; urea above 7 mmol/L in the derivation study), respiratory rate of 30 breaths per minute or higher, systolic blood pressure below 90 mm Hg or diastolic blood pressure of 60 mm Hg or lower, and age 65 or older. Mortality is 0.7% to 2.1% for scores 0 to 1 (possible outpatient treatment), 9.2% for a score of 2 (consider hospital treatment), 15% for a score of 3 (admit), and over 40% for scores 4 to 5 (admit and consider intensive care unit)",
               "Pneumonia Severity Index (PSI) risk groups and mortality: Group I (age 50 years or younger without risk predictors) 0.1%, Group II (score 70 or less) 0.6%, Group III (71 to 90) 2.8%, Group IV (91 to 130) 8.2%, and Group V (above 130) 29.2%. Admit patients with PSI class III or higher or CURB-65 score of 2 or higher; a short-stay unit is a safe alternative for CURB-65 of 2 or PSI class III",
               "Intensive care unit (ICU) admission tools: Severity of Community-Acquired Pneumonia (SCAP) scores major criteria of arterial pH below 7.30 (13 points) and systolic blood pressure below 90 mm Hg (11 points), and minor criteria of confusion (5 points), blood urea nitrogen above 30 mg/dL (5 points), respiratory rate above 30 breaths per minute (9 points), multilobar involvement (5 points), PaO2 below 54 mm Hg or PaO2/FiO2 ratio below 250 mm Hg (6 points), and age 80 or older (5 points). SMART-COP predicts need for vasopressor or intensive respiratory support, with a score of 3 or higher indicating at least moderate risk. American Thoracic Society and Infectious Diseases Society of America (ATS/IDSA) guidelines recommend ICU admission if 1 major criterion (mechanical ventilation or septic shock) or 3 minor criteria are met",
               "Discharge criteria include heart rate below 100 beats per minute, respiratory rate below 24 breaths per minute, axillary temperature below 37.2°C, systolic blood pressure above 90 mm Hg, oxygen saturation (SpO2) above 90%, good awareness, and oral tolerance. Most patients stabilize by hospital day 3 to 4, or up to 7 days in frail older adults"
@@ -25667,7 +25667,7 @@
             ]
           }
         ],
-        "note": "",
+        "note": "Current practice (not the book): one pneumococcal conjugate vaccine for every adult aged 50 or older who has not had one — PCV20 or PCV21 alone, or PCV15 followed by PPSV23 at least 1 year later (8 weeks may be considered with immunocompromise, a cochlear implant or a CSF leak); ACIP, October 2024 (MMWR 2025;74(1)). Every empirically treated hospital-acquired pneumonia is covered for P. aeruginosa and other gram-negative bacilli (IDSA/ATS HAP/VAP guideline, 2016).",
         "source": "Hazzard 8e, Tables 105-8 to 105-11, p1687–1691",
         "tested": {
           "sitting": "2026-Jun-Basic",
@@ -25703,11 +25703,11 @@
               "Isoniazid causes hepatotoxicity in up to 4% to 5% of patients older than 65 compared with less than 1% of those younger than 65. Because of adverse-event risk in older adults, chemoprophylaxis is generally given only if tuberculin skin test (TST) induration increases by 15 mm or more after a previous negative test; in close contacts and high-risk individuals with a negative TST or interferon-γ release assay (IGRA), consider preventive treatment unless contraindicated",
               "For latent tuberculosis, give isoniazid for 9 months unless resistance is suspected, rifampin for 4 months if isoniazid-resistant or intolerant, or isoniazid plus rifapentine for 12 weeks",
               "For active tuberculosis, give 2 months of isoniazid, rifampin, pyrazinamide, and ethambutol, followed by isoniazid and rifampin for at least 4 months (6 months total). Extend the continuation phase to 7 months (9 months total) if cavitary disease and a positive culture at 2 months are both present, or if pyrazinamide was omitted. Multidrug-resistant tuberculosis requires 18 to 24 months of treatment with four or five active drugs",
-              "Asymptomatic aspartate transaminase (AST) elevation occurs in about 20% of patients on the standard four-drug regimen. Stop all hepatotoxic drugs if bilirubin is 3 mg/dL or higher, or if transaminases exceed 5 times the upper limit of normal (or 3 times the upper limit of normal with hepatitis symptoms), then restart them one at a time once liver tests return to baseline or fall below 2 times normal"
+              "Asymptomatic aspartate transaminase (AST) elevation occurs in about 20% of patients on the standard four-drug regimen. Stop all hepatotoxic drugs if bilirubin is 3 mg/dL or higher, or if transaminases exceed 5 times the upper limit of normal (or 3 times the upper limit of normal with hepatitis symptoms; Harrison 22e: at least fivefold, or at least threefold with symptoms), then restart them one at a time once liver tests return to baseline or fall below 2 times normal"
             ]
           }
         ],
-        "note": "",
+        "note": "Current practice (not the book): 3 months of weekly isoniazid plus rifapentine, 4 months of daily rifampin or 3 months of daily isoniazid plus rifampin are preferred for latent TB; daily isoniazid for 6 or 9 months is the alternative (NTCA/CDC, 2020).",
         "source": "Hazzard 8e, Table 105-12, p1691–1696",
         "revisionGroup": "Tuberculosis",
         "revisionRepeats": [
