@@ -23,10 +23,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configure Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Stage runtime-only site artifact
         run: |
@@ -77,9 +77,11 @@ jobs:
           PY
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          # v4 and later leave dotfiles out unless asked; keep .nojekyll in the artifact as before
+          include-hidden-files: true
 
       - name: Wait for the artifact to register
         # deploy-pages can look the artifact up before GitHub lists it ("No artifacts named github-pages")
@@ -87,4 +89,4 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
