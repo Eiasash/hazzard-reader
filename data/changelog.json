@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v497",
+      "version": "v498",
       "date": "2026-12-07",
       "changes": [
         "Explanations rewritten to teach: Pain Management; Frailty"
+      ]
+    },
+    {
+      "version": "v497",
+      "date": "2026-12-07",
+      "changes": [
+        "Explanations rewritten to teach: Major Depression; Heart Failure"
       ]
     },
     {
