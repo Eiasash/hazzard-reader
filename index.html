@@ -6317,7 +6317,8 @@ function withoutPackText(storage){
   for(const key of Object.keys(storage)){
     const base=/^(.+)-unreadable-[0-9-]+$/.exec(key)?.[1]??key,answers=base===HazzardAnswerHighlights.KEY;
     if(!answers&&base!==HazzardFlashcards.KEY)continue;
-    let value;try{value=JSON.parse(storage[key])}catch{if(String(storage[key]).includes('pq-'))delete storage[key];continue}
+    // A damaged store cannot be redacted safely: stop the export rather than drop the reader's other records or ship pack text.
+    let value;try{value=JSON.parse(storage[key])}catch{if(String(storage[key]).includes('pq-'))throw Error('A damaged highlight or flashcard store holds private-pack text, so this backup was not made. Restore the damaged store first.');continue}
     const list=answers?value?.items:value?.cards;
     if(!isRecord(list))continue;
     let dropped=false;
