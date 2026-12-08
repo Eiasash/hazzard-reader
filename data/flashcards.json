@@ -10512,8 +10512,8 @@
   {
     "id": "ch87-study-recall-1",
     "chapter": "87",
-    "front": "What does Table 87-1 print for functional constipation, and what do Rome IV and Rome V require?",
-    "back": "Table 87-1 prints at least two features on more than 25% of occasions for at least 12 weeks in the last 12 months, including 2 or fewer bowel movements per week, straining, hard stool, incomplete evacuation, blockage, or manual maneuvers (p1354). Current practice (not the book): Rome IV and Rome V require two or more of six features: straining, hard stools, incomplete evacuation, blockage or manual maneuvers, each in more than 25% of defecations, and fewer than three spontaneous bowel movements a week (one of the six, not enough alone), met for the last 3 months with onset at least 6 months earlier; Rome V (May 2026) renames category C2 chronic constipation. Rome Foundation, Rome V C2 · Gastroenterology, May 2026.",
+    "front": "How do Hazzard's printed functional constipation criteria differ from Rome IV and Rome V?",
+    "back": "Hazzard prints ≥2 of 6 features on >25% of occasions for ≥12 weeks in 12 months, including ≤2 bowel movements/week (p1354). Rome IV and Rome V (renamed chronic constipation) require ≥2 of 6 features (five symptoms >25% of defecations + <3 spontaneous bowel movements/week) for the last 3 months with onset ≥6 months earlier.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-1"
@@ -10525,8 +10525,8 @@
   {
     "id": "ch87-study-recall-2",
     "chapter": "87",
-    "front": "Roughly what proportion of North Americans have constipation, and how many meet formal criteria?",
-    "back": "Constipation prevalence in North America is 12% to 19%, and approximately 63 million people meet Rome II criteria (p1354).",
+    "front": "How does self-reported constipation prevalence change with age, and does weekly stool frequency fall with normal aging?",
+    "back": "Self-reported constipation rises from 26% of women and 16% of men at ≥65 to 34% and 26% at ≥84 (equalizing after age 80), yet weekly bowel frequency does not fall with normal aging: only 1%–7% across ages pass ≤2 stools/week, whereas straining (65%) and hard stools (39%) drive the complaint (p1354–p1355).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-2"
@@ -10539,7 +10539,7 @@
     "id": "ch87-study-recall-5",
     "chapter": "87",
     "front": "How prolonged is total gut transit time in bedridden or institutionalized older adults with constipation, versus normal?",
-    "back": "Total gut transit extends to 6 to more than 14 days in bedridden or institutionalized older adults with constipation, compared with a normal total transit time of under 72 hours (p1356).",
+    "back": "Total transit extends to 6 to more than 14 days in bedridden or institutionalized constipated older adults (4–9 days in ambulatory constipated older adults), compared with under 72 hours normally (p1356).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-5"
@@ -10552,7 +10552,7 @@
     "id": "ch87-study-recall-8",
     "chapter": "87",
     "front": "What percentage of Parkinson disease patients meet Rome criteria for constipation, versus age-matched controls?",
-    "back": "In a Parkinson disease clinic study, 59% of patients met Rome criteria for constipation, compared with 21% of age-matched controls without neurologic disease (p1360).",
+    "back": "In a Parkinson clinic cohort, 59% met Rome criteria versus 21% of controls; pelvic dyssynergia affects 60%, and constipation may precede motor signs by 10–20 years (p1360).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-8"
@@ -10564,8 +10564,8 @@
   {
     "id": "ch87-study-recall-9",
     "chapter": "87",
-    "front": "Why must metoclopramide use in older adults be time-limited, and what limit and interruption does Hazzard describe for continuous treatment?",
-    "back": "Older adults are particularly susceptible to potentially irreversible tardive dyskinesia. The book advises avoiding continuous metoclopramide for more than 12 weeks and encourages a two-week drug holiday or a tolerated dose reduction, with tight glucose control when clinically feasible (p1361). Current practice (not the book): The US boxed warning addresses total treatment exposure; a holiday does not reset the 12-week limit. Reglan prescribing information, Boxed Warning.",
+    "front": "Why must metoclopramide be time-limited in older adults, and how does Hazzard compare with current boxed-warning guidance?",
+    "back": "Older adults face heightened risk of irreversible tardive dyskinesia. Hazzard advises avoiding continuous treatment >12 weeks with a 2-week holiday or dose reduction (p1361); current boxed-warning labeling limits total treatment duration to 12 weeks because a holiday does not reset cumulative exposure.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-9"
@@ -10577,8 +10577,8 @@
   {
     "id": "ch87-study-recall-11",
     "chapter": "87",
-    "front": "What PVR cutoff and relative risk link constipation to urinary retention in hospitalized older women?",
-    "back": "A postvoid residual (PVR) greater than 100 mL defined urinary retention; constipation increased retention risk 4-fold (p1362).",
+    "front": "What postvoid residual (PVR) cutoff and relative risk link constipation to urinary retention in hospitalized older women?",
+    "back": "Portable-ultrasound PVR >100 mL defined urinary retention; constipation raised retention risk 4-fold in hospitalized women ≥65, and 4 months of constipation therapy lowered mean PVR from 85 mL to 30 mL (p1362).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-11"
@@ -10590,8 +10590,8 @@
   {
     "id": "ch87-study-recall-14",
     "chapter": "87",
-    "front": "What daily fiber intake does the chapter recommend, and what fluid intake enhanced fiber's effect in trials?",
-    "back": "The chapter recommends 20 to 35 g daily of fiber (starting at 3 to 4 g daily and titrating upward). A fluid intake of 1.5 to 2 L daily enhanced the effect of fiber in a randomized controlled trial of adults aged 18 to 50 years, although this volume is often impractical for frail older adults (p1370).",
+    "front": "What daily fiber intake does Hazzard recommend, and what fluid volume enhanced fiber in trials?",
+    "back": "Target 20–35 g/day of fiber (starting at 3–4 g/day; Figure 87-6 prints 20–30 g/day). Drinking 1.5–2 L/day enhanced fiber in an RCT of adults aged 18–50 (often impractical in frail older adults; adding two 240-mL drinks daily for 5 weeks helped nursing-home residents) (p1370).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-14"
@@ -10629,8 +10629,8 @@
   {
     "id": "ch52-study-recall-1",
     "chapter": "52",
-    "front": "How many people in the US have symptomatic OA, and what is its rank among causes of disability?",
-    "back": "The chapter reports at least 32 million people in the US and about 240 million worldwide. OA ranked third for years lived with disability in the US estimates it cites (p779).",
+    "front": "How many people worldwide have symptomatic OA, what is the lifetime risk of symptomatic knee OA, and what excess mortality accompanies hip or knee OA?",
+    "back": "Approximately 240 million people worldwide have symptomatic OA (the most common cause of mobility limitation in older adults); lifetime risk of symptomatic knee OA is 1 in 2, and hip or knee OA carries 20% excess mortality, partly from reduced physical activity (p779).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-1"
@@ -10642,8 +10642,8 @@
   {
     "id": "ch52-study-recall-3",
     "chapter": "52",
-    "front": "By how much is weight loss from obese to normal weight estimated to reduce knee OA incidence, in men compared with women?",
-    "back": "An estimated 21% in men and 33% in women (p780).",
+    "front": "By how much is weight loss from obese to normal weight estimated to reduce knee OA incidence in men compared with women?",
+    "back": "Reducing weight from obese to normal is estimated to reduce knee OA incidence by 21% in men and 33% in women (p780).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-3"
@@ -10655,8 +10655,8 @@
   {
     "id": "ch52-study-recall-5",
     "chapter": "52",
-    "front": "What ACR criteria support classifying a patient's joint pain as OA?",
-    "back": "Age older than 50 years, less than 30 minutes of morning stiffness, crepitus, bony enlargement or tenderness on examination, normal inflammatory laboratory tests, osteoarthritis-consistent synovial fluid and negative rheumatoid factor, and radiographic osteophytes (p781).",
+    "front": "What ACR criteria classify joint pain as OA, and what is their clinical limitation?",
+    "back": "Age older than 50 years, pain, less than 30 minutes of morning stiffness, crepitus, bony enlargement or tenderness, normal inflammatory laboratory values, OA-consistent synovial fluid, negative rheumatoid factor, and radiographic osteophytes; they apply only to symptomatic primary OA and are meant to classify for studies, not diagnose (p781).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-5"
@@ -10669,7 +10669,7 @@
     "id": "ch52-study-recall-7",
     "chapter": "52",
     "front": "How does bending direction affect OA-related lumbar spinal stenosis symptoms?",
-    "back": "Symptoms are relieved by bending slightly forward (such as walking uphill or leaning on a shopping cart) and worsened by bending backward (such as walking downhill) (p782).",
+    "back": "Symptoms are relieved by bending slightly forward (walking uphill or upstairs, or leaning on a shopping cart) and worsened by bending backward (walking downhill or downstairs) (p782).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-7"
@@ -10681,8 +10681,8 @@
   {
     "id": "ch52-study-recall-9",
     "chapter": "52",
-    "front": "Which hand should hold a cane, and what elbow angle is targeted?",
-    "back": "The hand opposite the affected hip or knee; the elbow should bend approximately 15 to 20 degrees when walking with the cane (p787).",
+    "front": "Which hand should hold a cane, at what height should it be fitted, and what elbow angle is targeted?",
+    "back": "Hold the cane in the hand opposite the affected hip or knee, fitted to approximately the level of the greater trochanter, with roughly 15° to 20° of elbow flexion when walking (p787).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-9"
@@ -10694,8 +10694,8 @@
   {
     "id": "ch52-study-recall-10",
     "chapter": "52",
-    "front": "What weight-loss target and timeframe are recommended for OA management?",
-    "back": "More than 5% weight loss achieved within a 20-week period (p786).",
+    "front": "What realistic initial weight-loss target and timeframe are recommended for knee or hip OA?",
+    "back": "More than 5% body-weight loss achieved within a 20-week period through gradual dietary and physical-activity habits, avoiding fad diets (p786).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-10"
@@ -10707,8 +10707,8 @@
   {
     "id": "ch52-study-recall-11",
     "chapter": "52",
-    "front": "Which OA drugs do the chapter’s figures recommend against, and where do the two figures disagree?",
-    "back": "Figure 52-5B (p786) recommends against glucosamine, bisphosphonates, tumor necrosis factor (TNF) inhibitors and IL-1 receptor antagonists for hand, knee and hip OA. It shows a strong recommendation against chondroitin for knee and hip OA, consistent with p788. For hand OA, Figure 52-4 (p785) shows a conditional recommendation for chondroitin, while Figure 52-5B (p786) shows a conditional recommendation against it. Current practice (not the book): the 2019 ACR/AF guideline text conditionally recommended chondroitin sulfate for hand OA and strongly recommended against it for knee or hip OA (ACR/AF OA guideline, 2019). The September 2026 ACR OA guideline update reversed the hand-OA exception and now strongly recommends against glucosamine, chondroitin and their combination for knee, hip and hand OA (ACR 2026 OA guideline summary, Sept 2026).",
+    "front": "Which OA drugs do the chapter's guideline figures recommend against, and where do the two figures contradict each other?",
+    "back": "Figure 52-5 (panel B) strongly recommends against glucosamine, bisphosphonates, hydroxychloroquine, methotrexate, TNF inhibitors, and IL-1 receptor antagonists for all three joints, and strongly against chondroitin, PRP, and stem-cell injections for knee and hip OA and hyaluronic acid for hip OA (p786, p788). For hand OA, Figure 52-4 (p785) lists chondroitin as conditionally recommended, whereas Figure 52-5 (panel B) lists it as conditionally against (a printing error from the 2020 figure). Current practice (2026 ACR): strongly against glucosamine, chondroitin, and their combination for all three joints, and conditionally recommends methotrexate for erosive hand OA.",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-11"
@@ -10720,8 +10720,8 @@
   {
     "id": "ch52-study-recall-14",
     "chapter": "52",
-    "front": "How many intra-articular glucocorticoid injections are recommended within a 6-month period, and roughly how long does the pain relief last?",
-    "back": "Hazzard advises against more than three injections in six months and describes pain relief lasting up to two months (p789). Current practice (not the book): EULAR (2021) describes a generally accepted rule, based on no research evidence, of avoiding more than 3–4 injections in the same joint per year.",
+    "front": "How many intra-articular glucocorticoid injections are recommended within 6 months, and roughly how long does pain relief last?",
+    "back": "Hazzard advises against more than 3 injections within 6 months and describes pain relief typically lasting up to 2 months (p789). Current practice: EULAR (2021) cites a generally accepted rule (no research evidence) of avoiding more than 3 to 4 injections in the same joint per year, and NICE describes relief as 2 to 10 weeks.",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-14"
@@ -10733,8 +10733,8 @@
   {
     "id": "ch52-study-recall-15",
     "chapter": "52",
-    "front": "What is the 10-year failure rate of high tibial osteotomy, and what is the surgical procedure of choice for first CMC (thumb base) OA?",
-    "back": "Approximately 25% failure rate at 10 years for high tibial osteotomy; trapeziectomy is the procedure of choice for first CMC joint OA (p789–790).",
+    "front": "What is the 10-year failure rate of high tibial osteotomy, and what are the preferred surgeries for first CMC, PIP, and DIP hand OA?",
+    "back": "High tibial osteotomy (for unilateral varus medial knee OA) has an approximately 25% failure rate at 10 years (p789). In hand OA, trapeziectomy is preferred for the first CMC joint, silicone-implant arthroplasty for PIP joints except the second PIP joint (where arthrodesis is preferred), and arthrodesis for DIP joints (p790).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-15"
@@ -11154,7 +11154,7 @@
     "id": "ch98-study-recall-1",
     "chapter": "98",
     "front": "By roughly what factor does T4 secretion exceed T3 secretion from the thyroid, and what fraction of each circulates free?",
-    "back": "T4 secretion is about 11× that of T3. Only 0.04% of T4 and 0.4% of T3 circulate free (biologically active); the rest is protein-bound (p1545). Harrison 22e (pp. 3023–3024) gives about 15-fold, and 0.02% and 0.3%.",
+    "back": "T4 secretion is about 11× that of T3. Only 0.04% of T4 and 0.4% of T3 circulate free (biologically active); the rest is protein-bound (Harrison 22e, pp. 3023–3024, gives about 15-fold, and 0.02% and 0.3%) (p1545).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-1"
@@ -11166,8 +11166,8 @@
   {
     "id": "ch98-study-recall-3",
     "chapter": "98",
-    "front": "How does the reference range for \"normal\" TSH differ between a 25-year-old and an 85-year-old?",
-    "back": "Upper limit of normal is about 3.6 mIU/L at age 20-29 versus 7.5 mIU/L at age 80+, when the 95% confidence interval is applied to a population free of thyroid disease (p1554).",
+    "front": "How does the reference upper limit for normal TSH differ between a 25-year-old and an 85-year-old?",
+    "back": "In a population free of thyroid disease, the upper reference limit of TSH is about 3.6 mIU/L at ages 20–29 versus 7.5 mIU/L at age 80 and older (p1554).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-3"
@@ -11180,7 +11180,7 @@
     "id": "ch98-study-recall-4",
     "chapter": "98",
     "front": "What are the two distinct mechanisms by which amiodarone can cause thyrotoxicosis, and how are they treated differently?",
-    "back": "Increased thyroid hormone production in an underlying nodular or Graves gland is treated with methimazole; destructive thyroiditis from a direct toxic effect is treated acutely with corticosteroids. They can be hard to tell apart, so patients may initially get both. In most cases amiodarone should not be stopped (p1547-1548).",
+    "back": "Increased hormone production in an underlying nodular or Graves gland is treated with methimazole; destructive thyroiditis from a direct toxic effect is treated acutely with corticosteroids. Because the two are difficult to distinguish at presentation and unlabeled iodine confounds uptake scanning, patients may initially receive both (current practice, ETA 2018: thionamide first, glucocorticoids immediately or after 4–6 weeks). In most cases amiodarone should not be stopped (p1547–1548).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-4"
@@ -11192,8 +11192,8 @@
   {
     "id": "ch98-study-recall-5",
     "chapter": "98",
-    "front": "What is the mortality rate associated with the full constellation of thyroid-test abnormalities in nonthyroidal illness syndrome, and should it be treated with thyroid hormone?",
-    "back": "Mortality is about 80% with the full pattern; thyroid hormone replacement (T4 or T3) gives no benefit (p1548).",
+    "front": "What is the mortality rate with the full constellation of nonthyroidal illness syndrome, should it be treated with thyroid hormone, and how should a rising TSH during recovery be handled?",
+    "back": "Mortality is about 80% with the full pattern; T4 or T3 replacement gives no benefit, and reverse T3 should not be measured. During clinical recovery, TSH appropriately rises and may mimic hypothyroidism—repeat thyroid function testing as an outpatient rather than starting levothyroxine (p1548).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-5"
@@ -11205,8 +11205,8 @@
   {
     "id": "ch98-study-recall-6",
     "chapter": "98",
-    "front": "In older patients with overt hyperthyroidism, which three signs reach at least 50% prevalence, and how does this differ from younger patients?",
-    "back": "Tachycardia (71%), fatigue (56%), and weight loss (50%) (Table 98-3, p1549). Classic hyperadrenergic signs (tremor, sweating, nervousness, heat intolerance) are far less common than in young patients — \"apathetic hyperthyroidism\" (p1549).",
+    "front": "In older patients with overt hyperthyroidism, which three signs reach at least 50% prevalence, and how does presentation differ from younger patients?",
+    "back": "Tachycardia (71%), fatigue (56%), and weight loss (50%) (two strictly exceed 50%). Classic hyperadrenergic signs (tremor, sweating, nervousness, heat intolerance) and diarrhea are much less common than in younger adults, while apathy (41%), anorexia (32%), confusion (16%), and constipation (15%) are more common—termed apathetic hyperthyroidism (p1549).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-6"
@@ -11218,8 +11218,8 @@
   {
     "id": "ch98-study-recall-7",
     "chapter": "98",
-    "front": "Why is methimazole generally preferred over propylthiouracil (PTU) for Graves disease, and what are their shared adverse-effect rates?",
-    "back": "Methimazole has a longer half-life and fewer adverse effects; PTU carries a risk of fulminant hepatic failure. Both cause skin reactions in 4-6% and agranulocytosis in 0.1-0.5% of patients (p1550).",
+    "front": "Why is methimazole preferred over propylthiouracil (PTU) for Graves disease, and what are their shared adverse-effect and recurrence rates?",
+    "back": "Methimazole has a longer half-life and fewer adverse effects, whereas PTU carries a risk of fulminant hepatic failure. Both cause skin reactions in 4%–6% and agranulocytosis in 0.1%–0.5%, and recurrence exceeds 60% even in good candidates (p1550).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-7"
@@ -11232,7 +11232,7 @@
     "id": "ch98-study-recall-8",
     "chapter": "98",
     "front": "In older patients with overt hypothyroidism, which two signs exceed 50% prevalence?",
-    "back": "Fatigue (68%) and weakness (53%) — the only two of 24 signs studied that exceeded 50% (p1551).",
+    "back": "Fatigue (68%) and weakness (53%)—the only two of 24 studied signs that exceeded 50% in older patients (p1551).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-8"
@@ -11244,8 +11244,8 @@
   {
     "id": "ch98-study-recall-9",
     "chapter": "98",
-    "front": "What levothyroxine dosing approach is recommended for a 70-year-old with cardiac disease starting treatment for hypothyroidism, and when should TSH be rechecked?",
-    "back": "Hazzard names 25- and 50-μg tablets as reasonable initial levothyroxine doses in older adults. TSH testing usually occurs at 6 weeks after initiation (6 half-lives), though older patients may need 7-8 weeks to reach steady state; target TSH toward the upper-normal range, up to 4-6 mU/L if over age 80 (p1552). Current practice (not the book): In older patients, especially with known coronary artery disease, start oral levothyroxine at 12.5–25 μg daily and increase gradually according to cardiac symptoms and TSH (Harrison 22e, p. 3032; ATA section 4b). ATA, section 4b.",
+    "front": "What levothyroxine dosing approach is recommended for a 70-year-old with cardiac disease starting hypothyroidism treatment, when should TSH be rechecked, and what is the target after age 80?",
+    "back": "Hazzard recommends \"start low, go slow\" and names 25- and 50-μg tablets as reasonable starting doses (current practice, Harrison 22e and ATA 2014: 12.5–25 μg/day in older patients, especially with CAD). Recheck TSH at 6 weeks (or 7–8 weeks in older adults for steady state) and target the upper-normal range—up to 4–6 mU/L in patients older than age 80 (p1552).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-9"
@@ -11257,8 +11257,8 @@
   {
     "id": "ch98-study-recall-11",
     "chapter": "98",
-    "front": "What proportion of older adults on thyroid hormone replacement have a low TSH from overreplacement, and what are the associated risks?",
-    "back": "Up to 40%. Risks mirror endogenous hyperthyroidism, most notably atrial fibrillation and bone loss (p1552).",
+    "front": "What proportion of older adults taking thyroid hormone replacement have a low TSH from overreplacement, and what are the major risks?",
+    "back": "Up to 40% may have a low TSH. Risks mirror endogenous hyperthyroidism—most notably atrial fibrillation and bone loss (p1552).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-11"
@@ -11270,8 +11270,8 @@
   {
     "id": "ch98-study-recall-12",
     "chapter": "98",
-    "front": "At what TSH threshold is treatment of subclinical hypothyroidism recommended in a patient aged 65 or older, and at what threshold should it be considered?",
-    "back": "Treat if TSH is persistently 10.0 mU/L or higher, and consider treatment if TSH is 7.0 to 9.9 mU/L (pp1553–1554). (Figure 98-4, p1554, uses mU/L; the prose on p1553 misprints mU/mL.)",
+    "front": "At what persistent TSH thresholds is treatment of subclinical hypothyroidism recommended or considered in adults aged 65 or older?",
+    "back": "Treat if persistent TSH is ≥10.0 mU/L (25–50 μg/day), consider treatment at 7.0–9.9 mU/L, and observe annually without treatment below 7.0 mU/L (confirming initial TSH 4.5–14.9 in 1–3 months or ≥15.0 in 1–2 weeks) (p1553–1554).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-12"
@@ -11283,8 +11283,8 @@
   {
     "id": "ch98-study-recall-14",
     "chapter": "98",
-    "front": "What thyroid nodule characteristics indicate FNA is required versus not required (Table 98-8)?",
-    "back": "Fine-needle aspiration is indicated for solid hypoechoic nodules 1 cm or larger, isoechoic or hyperechoic solid nodules 1.5 cm or larger, or abnormal cervical lymph nodes. Either FNA or observation may be used for mixed cystic-solid or spongiform nodules 2 cm or larger. FNA is not required for purely cystic nodules or nodules smaller than 1 cm; a low TSH prompts radionuclide scanning, and functioning hot nodules do not require cytologic evaluation (p1555).",
+    "front": "Which thyroid nodule characteristics indicate fine-needle aspiration (FNA) is required versus not required?",
+    "back": "FNA is indicated for abnormal cervical lymph nodes, solid hypoechoic nodules ≥1 cm, and isoechoic or hyperechoic solid nodules ≥1.5 cm; FNA or observation is reasonable for mixed cystic-solid or spongiform nodules ≥2 cm. FNA is not required for purely cystic nodules, nodules <1 cm, or functioning hot nodules found on radionuclide scan after a low TSH (p1555).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-14"
@@ -11296,8 +11296,8 @@
   {
     "id": "ch98-study-recall-15",
     "chapter": "98",
-    "front": "What is the median survival for anaplastic thyroid carcinoma, and why does radioactive iodine not work for medullary thyroid carcinoma?",
-    "back": "Median survival for anaplastic thyroid carcinoma is about 5 months. Radioactive iodine has no effect on medullary thyroid carcinoma because the C-cells do not contain the sodium-iodide symporter (NIS) (p1556).",
+    "front": "What is the median survival for anaplastic thyroid carcinoma, why does radioactive iodine fail in medullary thyroid carcinoma, and how is thyroid lymphoma diagnosed and treated?",
+    "back": "Anaplastic thyroid carcinoma has a median survival of about 5 months (mean age 65; include palliative care). Radioactive iodine has no effect in medullary thyroid carcinoma because C-cells lack the sodium-iodide symporter (NIS) (all patients need RET germline testing). Thyroid lymphoma (typically arising with Hashimoto thyroiditis; asymmetrical pseudocystic ultrasound) requires large-needle or surgical biopsy and is treated with radiation and chemotherapy—thyroidectomy is not indicated (p1556).",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-15"
@@ -11625,7 +11625,7 @@
   {
     "id": "ch75-study-recall-1",
     "chapter": "75",
-    "front": "In patients older than 65, what fraction of aortic stenosis is caused by calcific degeneration of a trileaflet valve, and at what age does a bicuspid valve's stenosis typically present?",
+    "front": "In patients older than 65, what fraction of aortic stenosis is caused by calcific degeneration of a trileaflet valve, and when does bicuspid stenosis typically present?",
     "back": "Ninety percent of aortic stenosis in patients older than 65 years is caused by calcific degeneration of a tricuspid valve; bicuspid-valve stenosis usually presents earlier, in the fourth to sixth decade (p1149).",
     "questionIds": [],
     "recallKeys": [
@@ -11638,8 +11638,8 @@
   {
     "id": "ch75-study-recall-2",
     "chapter": "75",
-    "front": "Name the classic triad of symptoms once aortic stenosis becomes symptomatic, and rank them by average survival without valve replacement.",
-    "back": "The classic triad consists of angina (50% 5-year survival without valve replacement), syncope (50% 3-year mortality), and heart failure (50% mortality at 2 years, which carries the worst prognosis of the three) (p1151).",
+    "front": "Name the classic symptom triad in aortic stenosis and rank the symptoms by untreated prognosis.",
+    "back": "The classic triad consists of angina (50% 5-year survival without valve replacement), syncope (50% 3-year mortality), and heart failure (50% mortality at 2 years, carrying the worst prognosis of the three) (p1151).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-2"
@@ -11651,8 +11651,8 @@
   {
     "id": "ch75-study-recall-3",
     "chapter": "75",
-    "front": "On exercise testing, what result predicts a poor 2-year symptom-free survival in \"asymptomatic\" severe aortic stenosis, and what are the two survival rates?",
-    "back": "Development of symptoms, failure to generate a 20 mm Hg increase in blood pressure, or ST-segment abnormalities predicts 19% 2-year symptom-free survival, compared with 85% 2-year symptom-free survival if none of these occur (p1151).",
+    "front": "On exercise testing in apparently asymptomatic severe aortic stenosis, what defines a positive test and what are the 2-year symptom-free survival rates?",
+    "back": "Development of symptoms, failure to generate a 20 mm Hg rise in blood pressure, or ST-segment abnormalities predicts 19% 2-year symptom-free survival, compared with 85% when none of these occur (p1151).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-3"
@@ -11664,8 +11664,8 @@
   {
     "id": "ch75-study-recall-4",
     "chapter": "75",
-    "front": "What STS risk cutoff defines \"prohibitive\" surgical risk for TAVR consideration, and what is the durability caveat for TAVR valves?",
-    "back": "Hazzard defines prohibitive SAVR risk as an STS predicted risk of morbidity and mortality greater than 50% due to comorbidity or serious irreversible conditions. It describes TAVR valve durability beyond five years as unknown (p1153). Current practice (not the book): the NOTION randomized trial subsequently reported 10-year outcomes in lower-risk patients. NOTION follow-up, 2024.",
+    "front": "What STS risk cutoff defines prohibitive surgical risk for TAVR consideration, and what durability caveat does Hazzard note?",
+    "back": "Hazzard defines prohibitive SAVR risk as an STS Predicted Risk of Morbidity and Mortality over 50% due to comorbidity or serious irreversible conditions, and states that TAVR durability beyond 5 years is unknown (p1153) (2024 NOTION trial: no difference in death, stroke, or MI at 10 years between TAVI and SAVR in lower-risk patients).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-4"
@@ -11677,8 +11677,8 @@
   {
     "id": "ch75-study-recall-6",
     "chapter": "75",
-    "front": "What annual rate of LV dysfunction, symptoms or death was reported in asymptomatic aortic insufficiency with an end-systolic dimension greater than 50 mm, versus 40–50 mm?",
-    "back": "Each year, 19% of patients with a left ventricular end-systolic dimension (LVESD) greater than 50 mm develop left ventricular dysfunction, symptoms, or death, compared with 6% per year when LVESD is 40 to 50 mm (p1153).",
+    "front": "In asymptomatic aortic insufficiency, what annual event rate occurs with LVESD >50 mm versus 40–50 mm?",
+    "back": "Each year, 19% of patients with a left ventricular end-systolic dimension (LVESD) greater than 50 mm develop LV dysfunction, symptoms, or death, compared with 6% per year when LVESD is 40 to 50 mm (p1153).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-6"
@@ -11690,25 +11690,21 @@
   {
     "id": "ch75-study-recall-7",
     "chapter": "75",
-    "front": "In asymptomatic severe aortic regurgitation with preserved LV function, how do LV end-systolic and progressive LV enlargement affect referral for surgery?",
-    "back": "Table 75-6 lists an LVESD greater than 50 mm as a reason to consider surgery and progressive left ventricular dilatation greater than 65 mm as a possible indication when surgical risk is low. The table leaves the latter dimension unspecified; the accompanying prose calls it LVESD (p1155). Current practice: ACC/AHA uses LVEF (left ventricular ejection fraction) ≤55% for stage C2 severe AR and distinguishes LVESD >50 mm or indexed LVESD >25 mm/m² from progressive severe LV end-diastolic enlargement; the 65-mm AR threshold is LV end-diastolic dimension (LVEDD >65 mm, progressive, low surgical risk: may be considered); LVESD >50 mm is the end-systolic trigger — ACC/AHA valvular guideline, 2020.",
+    "front": "In asymptomatic severe aortic regurgitation with preserved LV function, how do ventricular dimensions guide surgical referral?",
+    "back": "Table 75-6 lists LVESD >50 mm as a reason to consider surgery and progressive LV dilatation >65 mm as a possible indication when surgical risk is low (confirm with two consecutive studies); the prose prints LVESD >65 mm (sic) (p1155) (2020 ACC/AHA & Harrison 22e: Stage C2 uses LVEF ≤55% and distinguishes LVESD >50 mm [or >25 mm/m²] from progressive LVEDD >65 mm).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-7"
     ],
     "fromRecall": true,
-    "studyReference": {
-      "anchor": "current-practice-1",
-      "label": "Current practice note"
-    },
     "anchor": "p1155",
     "page": 1155
   },
   {
     "id": "ch75-study-recall-8",
     "chapter": "75",
-    "front": "What mitral valve area range typically corresponds to symptom onset in mitral stenosis, and what is the normal MVA?",
-    "back": "Symptoms usually develop once the mitral valve area falls to 2.5 to 1.5 cm²; the normal mitral valve area is 4.0 to 5.0 cm² (p1156).",
+    "front": "What is the normal mitral valve area, and at what area do symptoms usually begin in mitral stenosis?",
+    "back": "Normal mitral valve area is 4.0 to 5.0 cm², and symptoms usually develop once the area falls to 2.5 to 1.5 cm² (overlapping the book's mild cutoff of >1.5 cm²) (p1156).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-8"
@@ -11720,8 +11716,8 @@
   {
     "id": "ch75-study-recall-9",
     "chapter": "75",
-    "front": "In mitral stenosis, how does 10-year survival compare between patients who remain in sinus rhythm and those who develop atrial fibrillation?",
-    "back": "Ten-year survival is 46% for patients who remain in sinus rhythm compared with 25% for those with atrial fibrillation (p1156).",
+    "front": "In mitral stenosis, how does 10-year survival compare between sinus rhythm and atrial fibrillation?",
+    "back": "Ten-year survival is 46% among patients who remain in sinus rhythm compared with 25% among those with atrial fibrillation (p1156).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-9"
@@ -11733,8 +11729,8 @@
   {
     "id": "ch75-study-recall-10",
     "chapter": "75",
-    "front": "What echocardiographic scoring system selects patients for percutaneous mitral balloon valvuloplasty, and what features give the most favorable (lowest) score?",
-    "back": "The Wilkins Score; the lowest (most favorable) scores go to valves with the greatest leaflet mobility, least subvalvular thickening, most normal leaflet thickness, and least calcification (p1157).",
+    "front": "Which echocardiographic score selects patients for percutaneous mitral balloon valvuloplasty, and what gives the most favorable score?",
+    "back": "The Wilkins score; the lowest (most favorable) scores go to valves with the greatest leaflet mobility, least subvalvular thickening, most normal leaflet thickness, and least calcification (p1157).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-10"
@@ -11747,7 +11743,7 @@
     "id": "ch75-study-recall-11",
     "chapter": "75",
     "front": "What is the most common cause of mitral regurgitation, and roughly what fraction of the population does it affect?",
-    "back": "Mitral valve prolapse, present in 1% to 2.5% of the population (p1158).",
+    "back": "Mitral valve prolapse, present in 1% to 2.5% of the population (significant mitral regurgitation affects roughly 2%) (p1158).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-11"
@@ -11759,21 +11755,21 @@
   {
     "id": "ch75-study-recall-12",
     "chapter": "75",
-    "front": "Compare operative mortality for mitral valve repair versus replacement, both in the overall population and in a cohort of patients older than 70.",
-    "back": "Overall perioperative mortality is 2% for mitral valve repair compared with 6% for mitral valve replacement. In a cohort of 292 patients older than 70 years, in-hospital mortality was 0.7% for mitral valve repair compared with 14% for valve replacement (p1160).",
+    "front": "How does operative mortality compare between mitral valve repair and replacement, overall and in patients older than 70?",
+    "back": "Overall perioperative mortality is 2% for mitral valve repair versus 6% for replacement (also quoted later as 1% to 2% vs 5.4% to 6.4%, p1163), and in a cohort of 292 patients older than 70 years in-hospital mortality was 0.7% for repair versus 14% for replacement (p1160).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-12"
     ],
     "fromRecall": true,
-    "anchor": "p1160",
-    "page": 1160
+    "anchor": "p1163",
+    "page": 1163
   },
   {
     "id": "ch75-study-recall-13",
     "chapter": "75",
-    "front": "What INR range and duration of anticoagulation apply to a bioprosthetic aortic valve without additional risk factors?",
-    "back": "Table 75-15 gives INR 2 to 3 for the first 3 months plus aspirin 75 to 100 mg daily after bioprosthetic aortic valve replacement without additional risk factors. For a mechanical aortic valve, it gives INR 2 to 3, increasing to 2.5 to 3.5 with thromboembolic risk factors, plus aspirin 75 to 325 mg daily (p1161). Current practice (not the book): ACC/AHA considers VKA to a target INR of 2.5 for 3–6 months reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. With a mechanical valve on VKA, low-dose aspirin (75–100 mg/day) is added only for a separate indication such as symptomatic atherosclerotic disease, and only at low bleeding risk. ACC/AHA 2020 · ESC/EACTS 2025.",
+    "front": "What INR range, duration, and aspirin regimen does the book give for bioprosthetic and mechanical aortic valves, and how does current practice differ?",
+    "back": "Table 75-15 gives INR 2 to 3 for 3 months plus aspirin 75 to 100 mg daily for a bioprosthetic aortic valve without risk factors, and INR 2 to 3 (2.5 to 3.5 with risk factors; On-X allows 1.5–2.0 with aspirin after 3 months) plus aspirin 75 to 325 mg daily for a mechanical aortic valve (p1161–1162) (2020 ACC/AHA & 2025 ESC/EACTS: target INR 2.5 for current-generation bileaflet mechanical aortic valves without risk factors and 3.0 for mechanical mitral valves or aortic valves with risk factors; VKA to INR 2.5 for 3–6 months is reasonable after surgical bioprosthetic aortic or mitral replacement at low bleeding risk; routine aspirin is no longer added to VKA for mechanical valves—add low-dose aspirin 75–100 mg/day only for a separate indication such as symptomatic atherosclerotic disease at low bleeding risk).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-13"
@@ -11785,29 +11781,21 @@
   {
     "id": "ch75-study-recall-14",
     "chapter": "75",
-    "front": "Before elective surgery, how long can warfarin be held preoperatively in a patient with a mechanical aortic valve and no risk factors, and when is it restarted — with or without heparin bridging?",
-    "back": "Hazzard gives a 48- to 72-hour preoperative hold for a mechanical aortic valve without thromboembolic risk factors. Restart warfarin within 24 hours after surgery. In this setting the book specifies no bridging heparin (p1162). Current practice: CHEST suggests a warfarin hold of at least five days when interruption is necessary and resumption within 24 hours when hemostasis permits. CHEST suggests against routine bridging. In the corrected CHEST table, a mechanical mitral valve without additional stroke risk factors carries moderate perioperative thromboembolic risk. The factors are atrial fibrillation, previous stroke or TIA, prior valve thrombosis, rheumatic heart disease, hypertension, diabetes, heart failure and age ≥75. Use this empirical classification as a starting point and weigh the individual patient and procedure. Correction, Chest 2023;164:267. ACC/AHA allows individualized bridging for higher-risk mechanical valves and advises interruption without bridging for a bileaflet mechanical aortic valve without additional thromboembolic risk. CHEST 2022 · ACC/AHA 2020.",
+    "front": "Before elective surgery in a patient with a mechanical aortic valve and no risk factors, how does Hazzard manage warfarin interruption and bridging, and how does current practice differ?",
+    "back": "Hazzard holds warfarin 48 to 72 hours preoperatively and restarts within 24 hours after surgery with no heparin bridge (p1162) (Harrison 22e, 2020 ACC/AHA, 2022/2023 CHEST, 2025 ESC/EACTS: continue warfarin for minor low-bleeding-risk procedures such as simple dental extraction; for major surgery stop warfarin ~5 days ahead [ESC ≥4 days] and resume within 24 hours without routine bridging for low-risk bileaflet mechanical aortic valves).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-14"
     ],
     "fromRecall": true,
-    "answerSource": {
-      "label": "Correction, Chest 2023;164:267",
-      "href": "https://doi.org/10.1016/j.chest.2023.05.019"
-    },
-    "studyReference": {
-      "anchor": "current-practice-2",
-      "label": "Current practice note"
-    },
     "anchor": "p1162",
     "page": 1162
   },
   {
     "id": "ch75-study-recall-15",
     "chapter": "75",
-    "front": "Which oral regimens does Table 75-14 give for dental endocarditis prophylaxis in an eligible patient with penicillin allergy?",
-    "back": "The printed table lists clindamycin 600 mg orally or cephalexin 2 g orally, given once 1 hour before the procedure (Table 75-14, p1161). Current practice (not the book): AHA dental guidance removes clindamycin. For eligible adults with penicillin allergy, give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg PO 30–60 minutes before the procedure. Avoid cephalosporins after anaphylaxis, angioedema or urticaria with penicillin or ampicillin. AHA prevention card, dental regimens based on the 2021 scientific statement.",
+    "front": "Which oral dental endocarditis prophylaxis regimens does the book list for penicillin allergy, and how has AHA guidance changed?",
+    "back": "Table 75-14 lists clindamycin 600 mg or cephalexin 2 g orally 1 hour before the procedure (p1161) (2026 AHA: removes clindamycin; for eligible penicillin-allergic adults give a single oral dose 30–60 minutes before of cephalexin 2 g [not after anaphylaxis, angioedema, or urticaria with penicillin/ampicillin], azithromycin or clarithromycin 500 mg, or doxycycline 100 mg).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-15"
@@ -11819,8 +11807,8 @@
   {
     "id": "ch77-study-recall-1",
     "chapter": "77",
-    "front": "In a nursing-home resident, orthostatic hypotension is defined by what blood-pressure drop, and how prevalent is it in frail older nursing-home residents?",
-    "back": "Orthostatic hypotension is defined as a sustained systolic blood pressure drop of at least 20 mm Hg or a diastolic blood pressure drop of at least 10 mm Hg on standing, affecting up to 50% of frail nursing-home residents (p1193).",
+    "front": "In a nursing-home resident, what blood-pressure drop defines orthostatic hypotension, and how prevalent is it in frail nursing-home residents?",
+    "back": "Orthostatic hypotension is a sustained drop of at least 20 mm Hg systolic or at least 10 mm Hg diastolic on standing, affecting 30% of adults older than 75 years and up to 50% of frail nursing-home residents (p1193).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-1"
@@ -11832,8 +11820,8 @@
   {
     "id": "ch77-study-recall-2",
     "chapter": "77",
-    "front": "Name the four subtypes of orthostatic hypotension.",
-    "back": "The four subtypes are initial (immediate, within 15 seconds), classic (within 3 minutes), delayed (more than 3 minutes), and neurogenic (driven by autonomic nervous system dysfunction) (p1194).",
+    "front": "What are the four subtypes of orthostatic hypotension?",
+    "back": "Initial (immediate) OH (transient fall within 15 seconds), classic OH (sustained ≥20/≥10 mm Hg within 3 minutes), delayed OH (after more than 3 minutes), and neurogenic OH (due to autonomic nervous system dysfunction rather than solely dehydration or drugs) (p1194).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-2"
@@ -11845,8 +11833,8 @@
   {
     "id": "ch77-study-recall-3",
     "chapter": "77",
-    "front": "What defines the cardioinhibitory type of vasovagal response, and at what age is dual-chamber pacing considered reasonable for recurrent vasovagal syncope with spontaneous pauses?",
-    "back": "A cardioinhibitory vasovagal response produces a pause of 3 seconds or longer or a heart rate below 40 beats per minute for more than 10 seconds. Dual-chamber pacing may be reasonable for patients older than 40 years with recurrent vasovagal syncope and spontaneous pauses (p1194).",
+    "front": "What defines a cardioinhibitory vasovagal response, and at what age is dual-chamber pacing reasonable for recurrent vasovagal syncope with spontaneous pauses?",
+    "back": "A cardioinhibitory vasovagal response produces pauses of 3 seconds or longer or a heart rate below 40 bpm for more than 10 seconds; dual-chamber pacing is reasonable for patients older than 40 years with recurrent vasovagal syncope and spontaneous pauses (p1194).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-3"
@@ -11858,8 +11846,8 @@
   {
     "id": "ch77-study-recall-4",
     "chapter": "77",
-    "front": "What carotid sinus massage finding defines carotid sinus hypersensitivity, and what additional feature makes it carotid sinus syndrome?",
-    "back": "Carotid sinus hypersensitivity is defined by a pause of at least 3 seconds or a systolic blood pressure drop of at least 50 mm Hg during carotid sinus massage; carotid sinus syndrome requires that these findings be accompanied by symptoms of syncope or presyncope (p1195).",
+    "front": "What carotid sinus massage finding defines carotid sinus hypersensitivity, what turns it into carotid sinus syndrome, and when is massage avoided?",
+    "back": "Carotid sinus hypersensitivity is a pause of at least 3 seconds or a systolic BP drop of at least 50 mm Hg during carotid sinus massage; carotid sinus syndrome adds symptoms of syncope or presyncope. Avoid massage with a carotid bruit or a TIA, stroke, or MI within the prior 3 months (p1195).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-4"
@@ -11871,8 +11859,8 @@
   {
     "id": "ch77-study-recall-5",
     "chapter": "77",
-    "front": "What proportion of permanent pacemakers are placed in patients 65 or older, and what is the leading indication in this age group?",
-    "back": "More than 80%; sinoatrial (sinus node) dysfunction is the leading indication (p1193).",
+    "front": "What proportion of permanent pacemakers are placed in patients 65 or older, and what is the leading indication?",
+    "back": "More than 80% of permanent pacemakers are placed in patients aged 65 years or older, with sinoatrial (sinus node) dysfunction as the leading indication (p1193).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-5"
@@ -11884,8 +11872,8 @@
   {
     "id": "ch77-study-recall-6",
     "chapter": "77",
-    "front": "What are the highest-likelihood-to-respond criteria for cardiac resynchronization therapy?",
-    "back": "The highest-likelihood criteria are a left ventricular ejection fraction of 35% or lower, sinus rhythm, left bundle branch block, a QRS duration of 150 ms or longer, and NYHA class II, III, or ambulatory class IV symptoms (p1199).",
+    "front": "What are the highest-likelihood-to-respond criteria for cardiac resynchronization therapy in heart failure, and how does the AV-block CRT pathway differ?",
+    "back": "Highest likelihood of CRT response requires LVEF ≤35%, sinus rhythm, LBBB, QRS ≥150 ms, and NYHA class II, III, or ambulatory IV symptoms. Separately, in AV block, CRT is reasonable when LVEF is below 50% and expected ventricular pacing exceeds 40% (2025 ESC/EHRA CSP advises avoiding RV pacing at LVEF <40% with >20% pacing) (p1199).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-6"
@@ -11897,8 +11885,8 @@
   {
     "id": "ch77-study-recall-8",
     "chapter": "77",
-    "front": "After TAVR, what percentage of patients develop new LBBB, and what percentage develop high-degree AV block?",
-    "back": "New left bundle branch block develops in 19% to 55% of patients after TAVR, and high-degree AV block occurs in 10% (p1200).",
+    "front": "After TAVR, what percentages develop new LBBB and high-degree AV block, and why is post-discharge surveillance needed?",
+    "back": "New LBBB develops in 19% to 55% and high-degree AV block in 10% (half may resolve before discharge), but in up to 30% of patients with new LBBB the first episode of high-degree AV block occurs after discharge with syncope risk (p1200).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-8"
@@ -11910,8 +11898,8 @@
   {
     "id": "ch77-study-recall-10",
     "chapter": "77",
-    "front": "How many patients were randomized in the CABANA trial, and was catheter ablation superior to antiarrhythmic drugs for the primary composite endpoint?",
-    "back": "CABANA randomized 2,204 patients; catheter ablation was not superior to antiarrhythmic drug therapy for the 5-year primary composite endpoint (all-cause mortality, disabling stroke, serious bleeding, or cardiac arrest), although it reduced AF recurrence and the secondary composite of death or cardiovascular hospitalization (p1201).",
+    "front": "How many patients were randomized in CABANA, and did catheter ablation beat antiarrhythmic drugs on the primary endpoint?",
+    "back": "CABANA randomized 2,204 patients; catheter ablation was not superior to antiarrhythmic drugs for the 5-year primary composite (all-cause death, disabling stroke, serious bleeding, or cardiac arrest), though it reduced AF recurrence and the secondary composite of death or cardiovascular hospitalization (p1201).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-10"
@@ -11923,21 +11911,21 @@
   {
     "id": "ch77-study-recall-11",
     "chapter": "77",
-    "front": "What CHA2DS2-VASc score threshold triggers anticoagulation in men versus women, and what is the maximum possible score?",
-    "back": "Anticoagulation is triggered at a CHA2DS2-VASc score of 2 or higher in men or 3 or higher in women (p1203, Table 77-8); the maximum score is 9 (p1202, Table 77-7A).",
+    "front": "What CHA₂DS₂-VASc thresholds trigger anticoagulation in men versus women, what is the maximum score, and which valve lesions require warfarin regardless of score?",
+    "back": "Anticoagulation is triggered at ≥2 in men or ≥3 in women (maximum score 9; 2024 ESC CHA₂DS₂-VA uses ≥2 for both sexes). Valvular AF—strictly moderate-to-severe mitral stenosis or a mechanical valve—requires warfarin regardless of score, whereas native aortic stenosis and bioprostheses are nonvalvular (p1202–1203).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1203",
-    "page": 1203
+    "anchor": "p1202",
+    "page": 1202
   },
   {
     "id": "ch77-study-recall-12",
     "chapter": "77",
-    "front": "On the HAS-BLED score, what ranges represent low versus high bleeding risk?",
-    "back": "A HAS-BLED score of 0 to 2 indicates low bleeding risk, and a score of 3 to 9 indicates high bleeding risk (p1202).",
+    "front": "What HAS-BLED score ranges indicate low versus high bleeding risk, and how should a high score be used clinically?",
+    "back": "A HAS-BLED score of 0 to 2 indicates low bleeding risk and 3 to 9 indicates high bleeding risk; a high score prompts correcting modifiable bleeding risks (blood pressure, alcohol, NSAIDs, unnecessary antiplatelets) and closer follow-up rather than withholding anticoagulation (p1202).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-12"
@@ -11949,8 +11937,8 @@
   {
     "id": "ch77-study-recall-13",
     "chapter": "77",
-    "front": "Which two DOACs show a lower major-bleeding risk than warfarin in patients 75 years or older, and which two carry an increased risk of GI bleeding at full dose?",
-    "back": "Apixaban and edoxaban show lower major bleeding; full-dose dabigatran and rivaroxaban are associated with increased GI bleeding risk (p1202). Hazzard recommends a PPI with these agents. Current practice (not the book): the 2024 ESC guideline individualizes gastroprotection according to the patient's overall bleeding risk.",
+    "front": "Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?",
+    "back": "Apixaban and edoxaban show lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban increase GI bleeding (Hazzard recommends a PPI; 2023 Beers advises avoiding long-term rivaroxaban in favor of apixaban). Andexanet alfa (Andexxa) was withdrawn from the market in December 2025 after FDA safety review; 4-factor PCC (25–50 units/kg) or aPCC is used for factor Xa inhibitor reversal (p1202, p1204–1205).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-13"
@@ -11962,8 +11950,8 @@
   {
     "id": "ch77-study-recall-14",
     "chapter": "77",
-    "front": "What was the initial warfarin regimen in the original WATCHMAN studies, and what should follow-up imaging assess before changing antithrombotic therapy?",
-    "back": "Hazzard describes warfarin targeting an INR of 2 to 3 for 45 days, then stopping warfarin if transesophageal echocardiography confirms complete left atrial appendage closure, followed by aspirin plus clopidogrel for 6 months and then long-term aspirin (p1203).",
+    "front": "What antithrombotic regimen and follow-up imaging did Hazzard describe after Watchman left atrial appendage occlusion?",
+    "back": "Warfarin targeting INR 2 to 3 for 45 days, stopped if TEE confirms complete LAA closure, followed by aspirin plus clopidogrel for 6 months and then long-term aspirin (for high bleeding risk, 6 months of clopidogrel plus long-term aspirin without OAC) (p1203).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-14"
@@ -11975,8 +11963,8 @@
   {
     "id": "ch77-study-recall-15",
     "chapter": "77",
-    "front": "What are the primary-prevention ICD criteria for ischemic cardiomyopathy, including the required time from MI or revascularization?",
-    "back": "After myocardial infarction, the book specifies more than 40 days after infarction or more than 90 days after revascularization and, on guideline-directed medical therapy, an ejection fraction of 35% or lower with NYHA class II or III symptoms or an ejection fraction below 30% with NYHA class I symptoms. A separate post-infarction indication is nonsustained VT with an ejection fraction of 40% or lower and inducible sustained monomorphic VT on electrophysiologic study. The 2017 guideline uses at least 40 and at least 90 days and an ejection fraction of 30% or less for NYHA class I (p1206).",
+    "front": "What are the primary-prevention ICD criteria for ischemic cardiomyopathy, including post-event waiting periods?",
+    "back": "On GDMT, ischemic cardiomyopathy qualifies more than 40 days after MI or more than 90 days after revascularization with LVEF ≤35% and NYHA class II–III or LVEF <30% and NYHA class I (or post-MI NSVT with LVEF ≤40% and inducible sustained monomorphic VT on EPS). The 2017 guideline uses ≥40 days, ≥90 days, LVEF ≤30% for NYHA I, and expected meaningful survival >1 year (p1206).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-15"
@@ -13997,7 +13985,7 @@
     "id": "ch85-study-3",
     "chapter": "85",
     "front": "Which other drugs can promote reflux by reducing LES pressure?",
-    "back": "Examples include nitrates, theophylline, benzodiazepines, dopaminergic agents, tricyclic antidepressants and anticholinergics (p1316).",
+    "back": "Nitrates, theophylline, benzodiazepines, dopaminergic drugs, tricyclic antidepressants and anticholinergics (p1316).",
     "questionIds": [],
     "recallKeys": [
       "85s:3"
@@ -14010,20 +13998,20 @@
     "id": "ch85-study-4",
     "chapter": "85",
     "front": "Which symptoms can overshadow heartburn in older people with esophagitis?",
-    "back": "Dysphagia, loss of appetite, anemia and weight loss. Symptom intensity can underestimate mucosal injury (p1317–1318).",
+    "back": "Vomiting, anemia, anorexia, dysphagia and weight loss, which all rise with age, while heartburn falls from 76% in young to 24% in very old patients. Symptom intensity can underestimate mucosal injury (p1316–1318).",
     "questionIds": [],
     "recallKeys": [
       "85s:4"
     ],
     "fromRecall": true,
-    "anchor": "p1317",
-    "page": 1317
+    "anchor": "p1316",
+    "page": 1316
   },
   {
     "id": "ch85-study-5",
     "chapter": "85",
     "front": "What can endoscopy show that a symptomatic response to a PPI cannot?",
-    "back": "The severity of mucosal injury and structural complications such as a peptic stricture or Barrett esophagus (p1317).",
+    "back": "The grade of esophagitis and a hiatus hernia (prognostic, especially if larger than 3 cm), complications such as a peptic stricture or Barrett esophagus, and concomitant gastric or duodenal ulcers or H. pylori (p1317).",
     "questionIds": [],
     "recallKeys": [
       "85s:5"
@@ -14049,7 +14037,7 @@
     "id": "ch85-study-7",
     "chapter": "85",
     "front": "What practical advice reduces pill contact with the esophageal mucosa?",
-    "back": "Swallow potentially injurious medicines with a full glass of water while upright, and review whether the drug is needed (p1318).",
+    "back": "Take mucosa-damaging or LES-relaxing drugs while upright and with a full glass of water, and review whether each drug is needed (p1318). Inadequate liquid and lying down right after the pill are the classic causes of pill esophagitis (Harrison 22e, p. 2513).",
     "questionIds": [],
     "recallKeys": [
       "85s:7"
@@ -14062,7 +14050,7 @@
     "id": "ch85-study-8",
     "chapter": "85",
     "front": "Which agents were most effective at healing erosive esophagitis in the trials summarized?",
-    "back": "PPIs outperformed H2 antagonists. Studied daily doses include omeprazole 20 mg and pantoprazole 40 mg (p1319).",
+    "back": "PPIs, ahead of H2-receptor antagonists; prokinetics were not shown to beat placebo. The standard daily doses compared were omeprazole 20 mg, lansoprazole 30 mg, pantoprazole 40 mg and rabeprazole 20 mg, without differences among them (p1319–1320). Current practice: potassium-competitive acid blockers such as vonoprazan heal better than PPIs (Harrison 22e, p. 2511).",
     "questionIds": [],
     "recallKeys": [
       "85s:8"
@@ -14075,7 +14063,7 @@
     "id": "ch85-study-9",
     "chapter": "85",
     "front": "Which factors can conceal H. pylori during testing?",
-    "back": "Recent antibiotics or acid suppression and gastric atrophy can lower test sensitivity. Consider which part of the stomach was biopsied (p1327–1328).",
+    "back": "Recent PPIs, antibiotics or bismuth, acute bleeding, and atrophic gastritis; in older people on antisecretory drugs the organism may sit only in the fundus or body. Biopsy both antrum and body, and repeat a negative urease or histologic test (p1327–1328).",
     "questionIds": [],
     "recallKeys": [
       "85s:9"
@@ -14087,8 +14075,8 @@
   {
     "id": "ch85-study-10",
     "chapter": "85",
-    "front": "Why choose a breath or fecal antigen test over antibody testing to check eradication?",
-    "back": "The former detect active infection, whereas serology cannot distinguish active from past infection and has poorer accuracy in older adults. The book advises waiting at least 1 month after therapy (p1327–1328).",
+    "front": "Why choose a breath or stool antigen test over antibody testing to check eradication?",
+    "back": "Breath and stool tests detect active infection, whereas serology cannot distinguish active from past infection and is inaccurate in older adults. The book advises waiting at least 1 month after therapy (p1327–1328). Current practice: at least 4 weeks after therapy, with the PPI stopped for 2 weeks and no bismuth or antibiotics for 4 weeks (ACG 2024).",
     "questionIds": [],
     "recallKeys": [
       "85s:10"
@@ -14101,7 +14089,7 @@
     "id": "ch85-study-11",
     "chapter": "85",
     "front": "How may upper GI bleeding present without obvious hematemesis?",
-    "back": "Melena, hematochezia with acute bleeding, or occult blood loss or anemia (p1331).",
+    "back": "With melena, with hematochezia from a brisk bleed, or with occult blood loss or anemia; in older people also with syncope, postural hypotension, angina, stroke-like symptoms or delirium (p1331–1332).",
     "questionIds": [],
     "recallKeys": [
       "85s:11"
@@ -14114,7 +14102,7 @@
     "id": "ch85-study-12",
     "chapter": "85",
     "front": "What is assessed immediately when bleeding is suspected?",
-    "back": "Hemodynamic status and need for resuscitation, followed by bleeding history, drug exposures, blood count and coagulation studies (p1332–1333).",
+    "back": "Hemodynamic status, with resuscitation before endoscopy, then prior bleeding, previous surgery, drugs (aspirin, NSAIDs, warfarin, NOACs), blood count, electrolytes, liver tests and coagulation (p1332–1333).",
     "questionIds": [],
     "recallKeys": [
       "85s:12"
@@ -14127,7 +14115,7 @@
     "id": "ch85-study-13",
     "chapter": "85",
     "front": "Does a history of cirrhosis establish variceal bleeding?",
-    "back": "No. In the chapter, more than half of upper GI bleeds in cirrhosis arise from nonvariceal sources (p1332).",
+    "back": "No. More than half of upper GI bleeds in cirrhosis arise from nonvariceal sources (p1332).",
     "questionIds": [],
     "recallKeys": [
       "85s:13"
@@ -14140,7 +14128,7 @@
     "id": "ch85-study-14",
     "chapter": "85",
     "front": "What benefit does the book attribute to high-dose IV PPI before endoscopy?",
-    "back": "It may reduce the need for endoscopic hemostasis, without a demonstrated improvement in final clinical outcomes (p1333).",
+    "back": "It may reduce the need for endoscopic hemostasis, without improving the final clinical outcome (p1333; Harrison 22e, p. 319).",
     "questionIds": [],
     "recallKeys": [
       "85s:14"
@@ -14153,7 +14141,7 @@
     "id": "ch85-study-15",
     "chapter": "85",
     "front": "What links autoimmune atrophic gastritis to pernicious anemia?",
-    "back": "Autoantibodies against parietal cells and against intrinsic factor cause achlorhydria and pernicious anemia, respectively, with mucosal atrophy of the gastric corpus and fundus on endoscopic biopsy establishing the diagnosis (p1335).",
+    "back": "Autoantibodies against parietal cells cause achlorhydria and autoantibodies against intrinsic factor cause pernicious anemia; mucosal atrophy of the gastric corpus and fundus in endoscopic biopsies establishes the diagnosis (p1335).",
     "questionIds": [],
     "recallKeys": [
       "85s:15"
@@ -14686,7 +14674,7 @@
     "id": "ch84-study-1",
     "chapter": "84",
     "front": "Why can a relatively benign abdominal examination be misleading?",
-    "back": "Visceral sensation can decline with aging. Serious ischemia or perforation may produce little tenderness. (p1299)",
+    "back": "Visceral sensation declines with aging, so an older patient with perforation or colitis may have no guarding or significant tenderness, and serious ischemia or perforation can be underestimated; in diverticulitis, rebound may be reduced and the WBC count normal (p1299, p1303).",
     "questionIds": [],
     "recallKeys": [
       "84s:1"
@@ -14699,7 +14687,7 @@
     "id": "ch84-study-2",
     "chapter": "84",
     "front": "Which bowel preparation risk is especially important in an older adult?",
-    "back": "Sodium phosphate can cause electrolyte disturbance, fluid shifts and phosphate nephropathy. Polyethylene glycol is generally well tolerated. (p1302)",
+    "back": "Sodium phosphate preparations cause significant fluid shifts and may cause electrolyte abnormalities, phosphate nephropathy and renal failure, so they should not be used in older adults; standard-dose polyethylene glycol lavage is well tolerated and cleans adequately in more than 95% of cases (p1302).",
     "questionIds": [],
     "recallKeys": [
       "84s:2"
@@ -14712,7 +14700,7 @@
     "id": "ch84-study-3",
     "chapter": "84",
     "front": "What is distinctive about diverticular hemorrhage?",
-    "back": "Often brisk and painless. Although diverticula predominate on the left, bleeding frequently originates in the right colon. (p1303)",
+    "back": "It is typically brisk and painless, and although most diverticula are in the left colon, the bleeding usually arises from the right colon; in the book it stops spontaneously in 70% to 80% and rebleeds in 22% to 38% (p1303).",
     "questionIds": [],
     "recallKeys": [
       "84s:3"
@@ -14725,7 +14713,7 @@
     "id": "ch84-study-4",
     "chapter": "84",
     "front": "How should a positive C. difficile PCR be interpreted?",
-    "back": "It may identify an asymptomatic carrier. Interpret it in a patient with compatible diarrhea and review precipitating antibiotic exposure. (p1304–1305)",
+    "back": "PCR for toxin genes may be positive in asymptomatic carriers, so it supports the diagnosis only in a patient with compatible diarrhea, usually after antibiotics; the toxin immunoassay is highly specific but less sensitive (p1304–1305).",
     "questionIds": [],
     "recallKeys": [
       "84s:4"
@@ -14738,7 +14726,7 @@
     "id": "ch84-study-5",
     "chapter": "84",
     "front": "Why is IV vancomycin inappropriate treatment for C. difficile colitis?",
-    "back": "It does not attain adequate colonic luminal concentrations. The chapter's vancomycin regimen for initial mild–moderate illness is oral. (p1305)",
+    "back": "Intravenous vancomycin does not penetrate the colonic lumen and does not treat C. difficile colitis; vancomycin is given by mouth (125 mg four times daily for 10 days in a first mild-to-moderate episode) or as a retention enema (p1305).",
     "questionIds": [],
     "recallKeys": [
       "84s:5"
@@ -14751,7 +14739,7 @@
     "id": "ch84-study-6",
     "chapter": "84",
     "front": "What suggests microscopic colitis despite a normal colonoscopy?",
-    "back": "Chronic watery diarrhea, often with an unremarkable examination. Exclude infection and obtain biopsies to establish the histologic diagnosis. (p1305–1306)",
+    "back": "Chronic watery, usually nonbloody diarrhea for months to years in the sixth to eighth decade, often improving with fasting, with an unremarkable examination; exclude infection and take colonic biopsies, which show chronic mucosal inflammation (with a thickened collagen band in collagenous colitis) (p1305–1306).",
     "questionIds": [],
     "recallKeys": [
       "84s:6"
@@ -14764,7 +14752,7 @@
     "id": "ch84-study-7",
     "chapter": "84",
     "front": "Which steroid is used to induce remission in microscopic colitis?",
-    "back": "Oral budesonide 9 mg daily. Its relatively low systemic absorption is valuable in an older adult. (p1306)",
+    "back": "Oral budesonide 9 mg daily, which is also first line to maintain remission; its low systemic absorption suits older adults, whereas prednisone works but has more adverse effects (p1306).",
     "questionIds": [],
     "recallKeys": [
       "84s:7"
@@ -14777,7 +14765,7 @@
     "id": "ch84-study-8",
     "chapter": "84",
     "front": "What influences colorectal cancer risk in long-standing IBD?",
-    "back": "Duration, extent and degree of colonic inflammation. Crohn colitis may carry a risk similar to UC. (p1309)",
+    "back": "The duration, extent and degree of ongoing colonic inflammation: in UC the cumulative risk rises from 2% after 10 years to 18% after 30 years, and Crohn colitis is believed to carry an equally high risk (p1309).",
     "questionIds": [],
     "recallKeys": [
       "84s:8"
@@ -14790,20 +14778,20 @@
     "id": "ch84-study-9",
     "chapter": "84",
     "front": "When does the book begin surveillance in long-standing colonic IBD?",
-    "back": "Eight to ten years after onset, with colonoscopy and biopsies every one to three years. Consider continued rectal surveillance after subtotal colectomy. (p1309)",
+    "back": "Eight to ten years after onset, with colonoscopy and random biopsies of the whole colon every one to three years; a retained rectal stump after subtotal colectomy also needs continued frequent surveillance (p1308–1309).",
     "questionIds": [],
     "recallKeys": [
       "84s:9"
     ],
     "fromRecall": true,
-    "anchor": "p1309",
-    "page": 1309
+    "anchor": "p1308",
+    "page": 1308
   },
   {
     "id": "ch84-study-10",
     "chapter": "84",
     "front": "How can chronic small-bowel ischemia present?",
-    "back": "Meal-related abdominal pain may lead to food avoidance and weight loss. (p1309)",
+    "back": "Increasing cramping pain with eating (intestinal angina), later diarrhea after eating, and weight loss from food avoidance; CT angiography defines the SMA lesion and angioplasty is safer than surgery in older patients (p1309).",
     "questionIds": [],
     "recallKeys": [
       "84s:10"
@@ -14816,7 +14804,7 @@
     "id": "ch84-study-11",
     "chapter": "84",
     "front": "Which setting should raise suspicion for Ogilvie syndrome?",
-    "back": "New abdominal distention during severe illness or following abdominal, pelvic, hip or knee surgery, often with failure to pass flatus or stool. (p1310)",
+    "back": "New severe abdominal distention with failure to pass flatus or stool in severe illness (stroke, myocardial infarction, sepsis) or after abdominal or orthopedic surgery of the pelvis, hips or knees, especially in frail patients with chronic constipation (p1310, p1362).",
     "questionIds": [],
     "recallKeys": [
       "84s:11"
@@ -14829,7 +14817,7 @@
     "id": "ch84-study-12",
     "chapter": "84",
     "front": "Why pay particular attention to the cecal diameter?",
-    "back": "The cecum usually has the largest radius and therefore high wall tension with dilation. A diameter of at least 12 cm meets the chapter's definition of megacolon. (p1310)",
+    "back": "Wall tension is greatest where the colonic radius is largest, usually the cecum, so it is the segment most susceptible to ischemia and perforation; a cecal diameter of 12 cm or greater defines megacolon (p1310).",
     "questionIds": [],
     "recallKeys": [
       "84s:12"
@@ -14842,7 +14830,7 @@
     "id": "ch84-study-13",
     "chapter": "84",
     "front": "What reversible causes should be addressed in acute pseudo-obstruction?",
-    "back": "Correct electrolyte disturbances, hypovolemia and hypoxemia. Review motility-impairing medications and provide hydration and bowel rest. (p1311)",
+    "back": "Electrolyte imbalances (particularly potassium and magnesium), hypoxemia, hypovolemia and drugs that worsen ileus, with bowel rest and intravenous hydration; most patients recover with these measures (p1311, p1362).",
     "questionIds": [],
     "recallKeys": [
       "84s:13"
@@ -14855,7 +14843,7 @@
     "id": "ch84-study-14",
     "chapter": "84",
     "front": "What must be excluded before neostigmine is considered?",
-    "back": "Mechanical intestinal or urinary obstruction (as well as neostigmine hypersensitivity). Review relative contraindications such as bradycardia and recent infarction and monitor closely if given. (p1311)",
+    "back": "Mechanical intestinal or urinary obstruction and neostigmine hypersensitivity, the absolute contraindications; relative ones are recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer disease and beta-blocker therapy, and the patient is monitored closely after the dose (p1311).",
     "questionIds": [],
     "recallKeys": [
       "84s:14"
@@ -14868,7 +14856,7 @@
     "id": "ch84-study-15",
     "chapter": "84",
     "front": "How does steroid use differ in colonic ischemia and microscopic colitis?",
-    "back": "Systemic glucocorticoids lack established benefit and increase perforation risk in ischemia. Budesonide can induce remission in microscopic colitis. (p1306, p1310)",
+    "back": "Systemic glucocorticoids have no proven value and increase the risk of perforation in colon ischemia, whereas oral budesonide 9 mg daily induces and maintains remission in microscopic colitis (p1306, p1310).",
     "questionIds": [],
     "recallKeys": [
       "84s:15"
@@ -15505,7 +15493,7 @@
     "id": "ch64-study-1",
     "chapter": "64",
     "front": "Which features should be documented when characterizing a TBI (traumatic brain injury)?",
-    "back": "Severity, Glasgow Coma Scale, duration of loss of consciousness and amnesia, frequency, mechanism, focal or diffuse injury, and accompanying lesions (p997).",
+    "back": "Severity by Glasgow Coma Scale, duration of loss of consciousness and posttraumatic amnesia; frequency (single, multiple); type (focal, diffuse); nature (penetrating, blunt, blast); and accompanying skull fracture, hemorrhage, contusion, infarction or other secondary processes (p997).",
     "questionIds": [],
     "recallKeys": [
       "64s:1"
@@ -15518,7 +15506,7 @@
     "id": "ch64-study-2",
     "chapter": "64",
     "front": "What conclusion about later cognition is supported across injuries of different severities?",
-    "back": "TBI is associated with increased risk of subsequent dementia. The pathology responsible is heterogeneous and incompletely defined (p997).",
+    "back": "TBI of all severities is a risk factor for dementia, but the pathology responsible is largely unknown (p997). Harrison puts the increase in all-cause dementia risk at 63–96%, greatest after severe injury (Harrison 22e, p3576).",
     "questionIds": [],
     "recallKeys": [
       "64s:2"
@@ -15531,7 +15519,7 @@
     "id": "ch64-study-3",
     "chapter": "64",
     "front": "What did the pooled study of people with TBI and loss of consciousness find about Alzheimer disease?",
-    "back": "Neither a clinical Alzheimer diagnosis nor Alzheimer pathology at autopsy was associated with this exposure in that cohort (p997).",
+    "back": "In 7130 ROSMAP and ACT participants, TBI with loss of consciousness was not associated with a clinical diagnosis of Alzheimer dementia or with Alzheimer neuropathological changes at autopsy (p997).",
     "questionIds": [],
     "recallKeys": [
       "64s:3"
@@ -15544,7 +15532,7 @@
     "id": "ch64-study-4",
     "chapter": "64",
     "front": "How do the cohort and autopsy findings distinguish all-cause dementia from Alzheimer disease after TBI?",
-    "back": "Large cohort studies indicate that TBI of all severities is a risk factor for dementia overall, whereas two large autopsy studies (ROSMAP and ACT, and NACC) found no association with Alzheimer-specific neuropathology (p997).",
+    "back": "Large cohort studies show TBI of all severities is a risk factor for dementia overall, whereas the pooled ROSMAP and ACT cohorts and a NACC study of more than 4000 autopsies found no association with Alzheimer dementia or Alzheimer neuropathology (p997).",
     "questionIds": [],
     "recallKeys": [
       "64s:4"
@@ -15557,7 +15545,7 @@
     "id": "ch64-study-5",
     "chapter": "64",
     "front": "Which injury history is associated with CTE (chronic traumatic encephalopathy)?",
-    "back": "Repetitive head impacts, including repeated subconcussive impacts that produce no recognized concussion (p997, p999).",
+    "back": "Repetitive mild TBI or repetitive head impacts, including concussions and asymptomatic subconcussive impacts, from contact sports, military service (blast) or physical abuse (p997, p999).",
     "questionIds": [],
     "recallKeys": [
       "64s:5"
@@ -15570,7 +15558,7 @@
     "id": "ch64-study-6",
     "chapter": "64",
     "front": "What is the defining cortical lesion?",
-    "back": "Irregularly distributed neuronal phosphorylated tau around small vessels at the depths of cortical sulci (p997, p1004).",
+    "back": "Phosphorylated tau aggregates in neurons (tangles and disordered neurites), with or without thorn-shaped astrocytes, around small vessels at the depth of a cortical sulcus in an irregular pattern, deep in the cortex and not confined to the subpial surface (p997, p1004).",
     "questionIds": [],
     "recallKeys": [
       "64s:6"
@@ -15583,7 +15571,7 @@
     "id": "ch64-study-7",
     "chapter": "64",
     "front": "Can perivascular astrocytic tau alone establish CTE?",
-    "back": "No. Age-related tau astrogliopathy can produce astrocytic deposits. Neuronal involvement is required (p1004).",
+    "back": "No. Purely astrocytic perivascular tau, including subpial age-related tau astrogliopathy (ARTAG), does not meet the criteria; the lesion must involve neurons (p1004).",
     "questionIds": [],
     "recallKeys": [
       "64s:7"
@@ -15596,7 +15584,7 @@
     "id": "ch64-study-8",
     "chapter": "64",
     "front": "Must amyloid plaques be present for CTE?",
-    "back": "No. Amyloid is not a feature of early CTE, which shows p-tau without any amyloid-beta pathology; diffuse amyloid plaques commonly develop with aging and may occur alongside the tau pathology (p1004).",
+    "back": "No. Early CTE has no amyloid pathology; diffuse amyloid plaques commonly develop with aging and may occur in parallel with the tau pathology (p1004).",
     "questionIds": [],
     "recallKeys": [
       "64s:8"
@@ -15609,7 +15597,7 @@
     "id": "ch64-study-9",
     "chapter": "64",
     "front": "How does the pattern change from focal early disease to a more extensive stage?",
-    "back": "Additional sulci become involved, with local spread to superficial cortex and, in more advanced disease, wider cortical and medial temporal involvement (p1000–1003).",
+    "back": "From one or two sulcal foci (stage I) to three or more lesions with spread into nearby superficial cortex (stage II), then medial temporal lobe involvement (stage III) and widespread cortical, diencephalic, brainstem and cerebellar disease (stage IV) (p1000–1003).",
     "questionIds": [],
     "recallKeys": [
       "64s:9"
@@ -15622,7 +15610,7 @@
     "id": "ch64-study-10",
     "chapter": "64",
     "front": "What other long-term changes have been described after significant TBI?",
-    "back": "Axonal and white-matter degeneration, blood–brain barrier disruption and persistent inflammatory changes (p998–999).",
+    "back": "Axonal injury and white-matter degeneration, chronic blood–brain barrier disruption (47% of survivors of a single moderate–severe TBI) and persistent neuroinflammation with a thinner corpus callosum (p998–999).",
     "questionIds": [],
     "recallKeys": [
       "64s:10"
@@ -15648,7 +15636,7 @@
     "id": "ch64-study-12",
     "chapter": "64",
     "front": "Why might retrospective estimates of postinjury Parkinson risk be misleading?",
-    "back": "Recall bias and reverse causation can affect the association; more severe or frequent injuries were associated with greater risk in the study (p999).",
+    "back": "Recall bias and reverse causation can affect the association; more severe or more frequent injuries were associated with greater risk in the study (p999).",
     "questionIds": [],
     "recallKeys": [
       "64s:12"
@@ -15661,7 +15649,7 @@
     "id": "ch64-study-13",
     "chapter": "64",
     "front": "Can cognitive or behavioral symptoms diagnose CTE in a living former athlete?",
-    "back": "No. Currently no neuroimaging, laboratory or cognitive test can definitively diagnose CTE during life; diagnosis requires postmortem neuropathological examination (p997, p1000, p1005).",
+    "back": "No. No neuroimaging, laboratory or cognitive test can definitively diagnose CTE during life; diagnosis requires postmortem neuropathological examination (p997, p1000, p1005). The 2021 traumatic encephalopathy syndrome criteria are for research and are not a diagnosis of CTE (Katz et al., Neurology 2021).",
     "questionIds": [],
     "recallKeys": [
       "64s:13"
@@ -15674,7 +15662,7 @@
     "id": "ch64-study-14",
     "chapter": "64",
     "front": "Why avoid using brain-bank series to estimate an exposed person's odds of CTE?",
-    "back": "Brains entering such series are selected. The observed frequency does not supply a population denominator (p998).",
+    "back": "Brains entering such series are selected, so the observed frequency (1% to 30% in re-examined banks) supplies no population denominator (p998).",
     "questionIds": [],
     "recallKeys": [
       "64s:14"
@@ -15687,7 +15675,7 @@
     "id": "ch64-study-15",
     "chapter": "64",
     "front": "What is the minimum threshold for diagnosing CTE, and how are low and high CTE separated in the simplified NINDS (National Institute of Neurological Disorders and Stroke) scheme?",
-    "back": "A single pathognomonic cortical lesion is the minimum threshold for CTE. In the simplified scheme, fewer than 5 of the 10 listed NFT (neurofibrillary tangle) distribution features indicate low CTE (corresponding to stages I–II), and 5 or more indicate high CTE (stages III–IV) (p1001, p1004).",
+    "back": "A single pathognomonic cortical lesion is the minimum threshold. In the simplified scheme, fewer than 5 of the 10 listed neurofibrillary tangle distribution features is low CTE (stages I–II), and 5 or more is high CTE (stages III–IV) (p1001, p1004).",
     "questionIds": [],
     "recallKeys": [
       "64s:15"
@@ -16922,7 +16910,7 @@
     "id": "ch23-study-1",
     "chapter": "23",
     "front": "How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?",
-    "back": "14 g (~18 mL) of pure ethanol (355 mL beer, 148 mL wine, or 44 mL distilled spirits). Prior older-adult limits (≤3/day, ≤7/week) shifted to ≤2/day men and ≤1/day women, and current guidance advises consuming less alcohol without fixed daily targets while abstaining with interacting drugs, medical contraindications, or AUD recovery (p317).",
+    "back": "14 g (~18 mL) of pure ethanol (355 mL beer, 148 mL wine, or 44 mL distilled spirits). Hazzard notes the prior NIAAA older-adult limit (≤3/day, ≤7/week) was replaced by the 2020–2025 Dietary Guidelines (≤2/day men, ≤1/day women); the 2025–2030 Dietary Guidelines now advise consuming less alcohol without sex-specific daily targets and complete avoidance with interacting medicines, medical conditions, or AUD recovery (p317).",
     "questionIds": [],
     "recallKeys": [
       "23s:1"
@@ -16961,7 +16949,7 @@
     "id": "ch23-study-4",
     "chapter": "23",
     "front": "In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?",
-    "back": "Scheduled clonazepam (a long-acting benzodiazepine on the Beers avoid list for all older adults regardless of cognition, and part of a ≥3 CNS-active drug combination). Taper gradually (e.g., 5%–10% every 2–4 weeks, ≤25% every 2 weeks per ASAM 2025) rather than stopping abruptly, recognizing that physical dependence does not equal SUD (p318–321, p324; Ch 11 p169).",
+    "back": "Scheduled clonazepam (a long-acting benzodiazepine on the Beers avoid list for all older adults regardless of cognition, and part of a ≥3 CNS-active drug combination). Taper gradually (e.g., 5%–10% every 2–4 weeks, ≤25% every 2 weeks per ASAM 2025) rather than stopping abruptly, recognizing that physical dependence does not equal SUD (p318–p321, p324; Ch 11 p169).",
     "questionIds": [],
     "recallKeys": [
       "23s:4"
@@ -16974,20 +16962,20 @@
     "id": "ch23-study-5",
     "chapter": "23",
     "front": "How do age-related body composition changes and concurrent alcohol plus benzodiazepines raise harm?",
-    "back": "Decreased total body water produces higher blood alcohol levels while increased body fat prolongs fat-soluble benzodiazepines; combining alcohol and benzodiazepines further magnifies injury and cognitive impairment risks (p320–321).",
+    "back": "Decreased total body water produces higher blood alcohol levels while increased body fat prolongs fat-soluble benzodiazepines; combining alcohol and benzodiazepines further magnifies injury and cognitive impairment risks (p320–p321).",
     "questionIds": [],
     "recallKeys": [
       "23s:5"
     ],
     "fromRecall": true,
-    "anchor": "p321",
-    "page": 321
+    "anchor": "p320",
+    "page": 320
   },
   {
     "id": "ch23-study-6",
     "chapter": "23",
     "front": "Which alcohol screens are suited to older adults, and what are their key cutoffs?",
-    "back": "AUDIT (≥8 conventional AUD; ≥5 older-adult unhealthy drinking) or AUDIT-C (≥3 in Hazzard; ≥4 men / ≥3 women clinically), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET (adds comorbidities, interacting medications, and risky behaviors) (p322–323).",
+    "back": "AUDIT (≥8 conventional AUD; ≥5 older-adult unhealthy drinking) or AUDIT-C (≥3 in Hazzard; ≥4 men / ≥3 women clinically), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET (adds comorbidities, interacting medications, and risky behaviors) (p322–p323).",
     "questionIds": [],
     "recallKeys": [
       "23s:6"
@@ -17013,7 +17001,7 @@
     "id": "ch23-study-8",
     "chapter": "23",
     "front": "How do brief interventions and CBT adapt to older adults?",
-    "back": "Brief interventions (15 min advice to four 1-h sessions) use nonjudgmental motivational interviewing to link harms to health/independence and address barriers like 'one last pleasure' or low self-efficacy; CBT is adapted via note-taking, slower pace, and summarizing/repeating (p323–324).",
+    "back": "Brief interventions (15 min advice to four 1-h sessions) use nonjudgmental motivational interviewing to link harms to health/independence and address barriers like \"one last pleasure\" or low self-efficacy; CBT is adapted via note-taking, slower pace, and summarizing/repeating (p323–p324).",
     "questionIds": [],
     "recallKeys": [
       "23s:8"
@@ -17039,7 +17027,7 @@
     "id": "ch23-study-10",
     "chapter": "23",
     "front": "Which AUD medication precipitates opioid withdrawal, and what opioid-free interval is required?",
-    "back": "Naltrexone (an opioid receptor antagonist). Check all prescribed and illicit opioids first; patients must be opioid-free for at least 7–10 days (up to 14 days from methadone or buprenorphine), and it is avoided in acute hepatitis, liver failure, or decompensated cirrhosis (p324–325).",
+    "back": "Naltrexone (an opioid receptor antagonist). Check all prescribed and illicit opioids first; patients must be opioid-free for at least 7–10 days (up to 14 days from methadone or buprenorphine), and it is avoided in acute hepatitis, liver failure, or decompensated cirrhosis (p324–p325).",
     "questionIds": [],
     "recallKeys": [
       "23s:10"
@@ -17052,7 +17040,7 @@
     "id": "ch23-study-11",
     "chapter": "23",
     "front": "What two formulations of naltrexone are used, and why is naltrexone often first-line for AUD in older adults?",
-    "back": "Daily oral dosing (50–100 mg/day; FDA standard 50 mg/day) or 380 mg deep gluteal IM injection monthly. It is the only AUD drug tested in short-term older-adult RCTs, is generally well tolerated, is safe with HIV medications, and (orally) can be started while still drinking (p324–325).",
+    "back": "Daily oral dosing (50–100 mg/day; FDA standard 50 mg/day) or 380 mg deep gluteal IM injection monthly. It is the only AUD drug tested in short-term older-adult RCTs, is generally well tolerated, is safe with HIV medications, and (orally) can be started while still drinking (p324–p325).",
     "questionIds": [],
     "recallKeys": [
       "23s:11"
@@ -17065,7 +17053,7 @@
     "id": "ch23-study-12",
     "chapter": "23",
     "front": "Which organ function guides acamprosate dosing, and what are the exact renal cutoffs?",
-    "back": "Renal function (CrCl): 666 mg TID if CrCl >50 mL/min; reduce to 333 mg TID if CrCl >30–50 mL/min; contraindicated if CrCl ≤30 mL/min per FDA label (Hazzard Table prints 30–50 and avoid <30 mL/min). Safe in liver disease and with opioids; TID dosing challenges adherence (p324–325).",
+    "back": "Renal function (CrCl): 666 mg TID if CrCl >50 mL/min; reduce to 333 mg TID if CrCl >30–50 mL/min; contraindicated if CrCl ≤30 mL/min per FDA label (Hazzard Table prints 30–50 and avoid <30 mL/min). Safe in liver disease and with opioids; TID dosing challenges adherence (p324–p325).",
     "questionIds": [],
     "recallKeys": [
       "23s:12"
@@ -17078,7 +17066,7 @@
     "id": "ch23-study-13",
     "chapter": "23",
     "front": "Why is disulfiram generally discouraged in older adults?",
-    "back": "The acetaldehyde-mediated disulfiram–alcohol reaction (flushing, tachycardia, chest pain, hypotension/hypertension, nausea) can be dangerous in older adults with cardiovascular or hepatic comorbidities; it requires ≥12 h abstinence and must never be given covertly or during intoxication (p324–325).",
+    "back": "The acetaldehyde-mediated disulfiram–alcohol reaction (flushing, tachycardia, chest pain, hypotension/hypertension, nausea) can be dangerous in older adults with cardiovascular or hepatic comorbidities; it requires ≥12 h abstinence and must never be given covertly or during intoxication (p324–p325).",
     "questionIds": [],
     "recallKeys": [
       "23s:13"
@@ -17091,7 +17079,7 @@
     "id": "ch23-study-14",
     "chapter": "23",
     "front": "How do methadone, buprenorphine–naloxone, and naltrexone differ for OUD, and why may buprenorphine be safer in older adults?",
-    "back": "Methadone is a full agonist (QTc prolongation, CYP450 interactions, overdose risk), buprenorphine is a partial agonist (co-formulated 4:1 with naloxone to deter injection), and naltrexone is a full antagonist. Buprenorphine is often safer in older adults due to its partial-agonist ceiling on respiratory depression, lower arrhythmia risk, and no renal/dialysis dose adjustment (avoid combination in severe hepatic impairment) (p325–326).",
+    "back": "Methadone is a full agonist (QTc prolongation, CYP450 interactions, overdose risk), buprenorphine is a partial agonist (co-formulated 4:1 with naloxone to deter injection), and naltrexone is a full antagonist. Buprenorphine is often safer in older adults due to its partial-agonist ceiling on respiratory depression, lower arrhythmia risk, and no renal/dialysis dose adjustment (avoid combination in severe hepatic impairment) (p325–p326).",
     "questionIds": [],
     "recallKeys": [
       "23s:14"
@@ -17110,14 +17098,14 @@
       "23s:15"
     ],
     "fromRecall": true,
-    "anchor": "p321",
-    "page": 321
+    "anchor": "p326",
+    "page": 326
   },
   {
     "id": "ch36-study-1",
     "chapter": "36",
     "front": "What should a gynecologic history establish after a previous operation?",
-    "back": "The indication, the organs removed or retained, and whether symptoms such as pain, prolapse or incontinence resolved (p527–528, p537).",
+    "back": "The indication for the operation and, after pain, prolapse or incontinence surgery, whether the symptoms resolved (p527); and, after a hysterectomy, whether the cervix was removed and whether the operation was done for dysplasia or cancer, which decides cervical screening (p536–537).",
     "questionIds": [],
     "recallKeys": [
       "36s:1"
@@ -17130,7 +17118,7 @@
     "id": "ch36-study-2",
     "chapter": "36",
     "front": "What else can cause pelvic pain when examination of the reproductive organs is unrevealing?",
-    "back": "Consider gastrointestinal, urinary and musculoskeletal sources and use directed examination to localize tenderness (p530–531).",
+    "back": "Urinary, gastrointestinal and musculoskeletal sources: constipation, diverticulitis, herpes zoster, pelvic insufficiency fracture, prolapse, mesh repair, and abdominal-wall myofascial pain (a positive Carnett test supports it but does not exclude an internal cause). Examine the abdomen, back, hips and pelvic musculature to localize the tenderness (p530–531).",
     "questionIds": [],
     "recallKeys": [
       "36s:2"
@@ -17143,7 +17131,7 @@
     "id": "ch36-study-3",
     "chapter": "36",
     "front": "Which vulvar findings suggest lichen sclerosus?",
-    "back": "Porcelain-white plaques, pruritus, bruising, fissures and possible figure-of-eight involvement or architectural loss (p532).",
+    "back": "Pruritus (though it may be asymptomatic), porcelain-white papules and plaques, often with ecchymosis or purpura, a figure-of-eight perianal pattern, and in advanced disease labial fusion, clitoral hood phimosis, fissures and introital narrowing (p532).",
     "questionIds": [],
     "recallKeys": [
       "36s:3"
@@ -17156,7 +17144,7 @@
     "id": "ch36-study-4",
     "chapter": "36",
     "front": "Why examine a persistently itchy area that has been treated as atrophy?",
-    "back": "A dermatosis or neoplastic lesion can be overlooked. Reassess the vulva and consider biopsy of a suspicious lesion (p531–534).",
+    "back": "Presumed atrophic vaginitis that has not responded to estrogen frequently hides an unrecognized vulvar condition, such as lichen sclerosus, lichen simplex chronicus or neoplasia; estrogen deficiency is not a primary cause of vulvar problems. Re-examine and biopsy a persistent or suspicious lesion (p531–533).",
     "questionIds": [],
     "recallKeys": [
       "36s:4"
@@ -17169,7 +17157,7 @@
     "id": "ch36-study-5",
     "chapter": "36",
     "front": "What symptom cluster suggests genitourinary syndrome of menopause?",
-    "back": "Dryness, irritation, dyspareunia and lower urinary tract symptoms in the setting of hypoestrogenism (p534–535).",
+    "back": "Dryness, itching, irritation, burning, dyspareunia and irritative voiding, with pale, thin, smooth, shiny mucosa, petechiae and a vaginal pH above 4.5, in the setting of hypoestrogenism; recurrent urinary tract infections are part of the picture (p534).",
     "questionIds": [],
     "recallKeys": [
       "36s:5"
@@ -17182,7 +17170,7 @@
     "id": "ch36-study-6",
     "chapter": "36",
     "front": "What vaginal estradiol tablet regimen does the book give?",
-    "back": "10 micrograms nightly for 2 weeks, followed by twice-weekly maintenance (p534).",
+    "back": "10 micrograms nightly for 2 weeks, then twice a week indefinitely; the daily phase stimulates mucosal remodeling, which the very low maintenance dose alone cannot do (p534).",
     "questionIds": [],
     "recallKeys": [
       "36s:6"
@@ -17195,7 +17183,7 @@
     "id": "ch36-study-7",
     "chapter": "36",
     "front": "Is new vaginal discharge automatically an infection?",
-    "back": "No. Atrophy, a pessary or estrogen-related epithelial turnover can contribute; inspect and assess the character of the discharge (p533–534).",
+    "back": "No. Starting estrogen or a pessary can cause a benign white discharge from epithelial turnover, atrophy itself causes discharge, and desquamative inflammatory vaginitis may be erosive lichen planus. Examine and use microscopy, because findings often differ from the history; any brown or red discharge needs endometrial evaluation (p533–534).",
     "questionIds": [],
     "recallKeys": [
       "36s:7"
@@ -17214,8 +17202,8 @@
       "36s:8"
     ],
     "fromRecall": true,
-    "anchor": "p536",
-    "page": 536
+    "anchor": "p537",
+    "page": 537
   },
   {
     "id": "ch36-study-9",
@@ -17234,7 +17222,7 @@
     "id": "ch36-study-10",
     "chapter": "36",
     "front": "Why distinguish ovarian cancer screening from evaluating a suspicious mass?",
-    "back": "Ultrasound and CA-125 screening have not shown benefit in low-risk asymptomatic women; symptomatic or suspicious findings warrant diagnostic investigation (p527, p539).",
+    "back": "Transvaginal ultrasound and CA-125 perform poorly as screening tests in low-risk women, and the USPSTF (2018) recommends against screening asymptomatic women without a known high-risk hereditary syndrome; but with abdominal, pelvic, gastrointestinal or urinary symptoms, or a palpable mass, the same tests are used to rule out ovarian cancer (p527, p539).",
     "questionIds": [],
     "recallKeys": [
       "36s:10"
@@ -17247,7 +17235,7 @@
     "id": "ch36-study-11",
     "chapter": "36",
     "front": "What is the initial imaging modality to characterize an adnexal mass?",
-    "back": "Transvaginal ultrasonography helps characterize complexity and features suggesting malignancy (p539).",
+    "back": "Transvaginal ultrasound. MRI clarifies malignant potential when ultrasound is unreliable or cannot be done transvaginally, and CT is the most reliable when extraovarian disease must be found or excluded; follow a cyst with the same modality (p539).",
     "questionIds": [],
     "recallKeys": [
       "36s:11"
@@ -17273,7 +17261,7 @@
     "id": "ch36-study-13",
     "chapter": "36",
     "front": "When may prolapse be observed?",
-    "back": "When none of the referral conditions is present (nonhealing ulceration, bleeding, an elevated postvoid residual causing recurrent urinary tract infections, hydronephrosis) and the woman is not particularly bothered; reassurance and observation are then appropriate (p544).",
+    "back": "When none of the referral conditions is present (nonhealing ulceration, bleeding, an elevated postvoid residual causing recurrent urinary tract infections, hydronephrosis) and the woman is not particularly bothered; reassurance and observation are then appropriate, with estrogen cream once or twice a week as preventive care (p544).",
     "questionIds": [],
     "recallKeys": [
       "36s:13"
@@ -17299,7 +17287,7 @@
     "id": "ch36-study-15",
     "chapter": "36",
     "front": "Who may need closer follow-up after pessary fitting?",
-    "back": "Patients with limited mobility, impaired cognition or difficulty with self-care; the chapter suggests reassessment within 1–3 months for some (p545).",
+    "back": "Patients with limited mobility, impaired cognition or difficulty with self-care; the chapter suggests reassessment within 1–3 months for some, with the schedule set by tissue health, cognition, mobility, pessary type and living situation (p545). NICE NG123 (2019) adds removal at least every 6 months and 6-monthly pessary-clinic review for women at risk of complications.",
     "questionIds": [],
     "recallKeys": [
       "36s:15"
@@ -18366,7 +18354,7 @@
     "id": "ch35-study-10",
     "chapter": "35",
     "front": "Which nonhormonal and prescription options treat GSM-related painful penetration, and what are the breast-cancer cautions?",
-    "back": "Nonhormonal first-line: lubricants at intercourse, routine moisturizers (2–3x/week), pelvic physical therapy, and graded vaginal dilators. Prescription: low-dose vaginal estrogen, intravaginal prasterone (6.5 mg daily), or oral ospemifene (60 mg daily). After breast cancer, start nonhormonal; ospemifene is contraindicated in estrogen-dependent neoplasia and not used after breast cancer (boxed warning: endometrial cancer, stroke, DVT), and prasterone is unstudied after breast cancer (p522–523).",
+    "back": "Nonhormonal first-line: lubricants at intercourse, routine moisturizers (2–3×/week), pelvic physical therapy, and graded vaginal dilators. Prescription: low-dose vaginal estrogen, intravaginal prasterone (6.5 mg daily), or oral ospemifene (60 mg daily). After breast cancer, start nonhormonal; ospemifene is contraindicated in estrogen-dependent neoplasia and not used after breast cancer (boxed warning: endometrial cancer, stroke, DVT), and prasterone is unstudied after breast cancer (p522–523).",
     "questionIds": [],
     "recallKeys": [
       "35s:10"
@@ -18418,7 +18406,7 @@
     "id": "ch35-study-14",
     "chapter": "35",
     "front": "How should orgasmic difficulty be evaluated and managed in older women?",
-    "back": "Classify lifelong vs acquired and generalized vs situational (acquired situational is most common, often with low desire or relationship strain). Offer sensitive masturbation/sexual-skills training (noting women >=75 often have less prior experience), clitoral/vulvar anatomy education, psychotherapy, and screening for concurrent arousal and sleep disorders (p519, p523).",
+    "back": "Classify lifelong vs acquired and generalized vs situational (acquired situational is most common, often with low desire or relationship strain). Offer sensitive masturbation/sexual-skills training (noting women ≥75 often have less prior experience), clitoral/vulvar anatomy education, psychotherapy, and screening for concurrent arousal and sleep disorders (p519, p523).",
     "questionIds": [],
     "recallKeys": [
       "35s:14"
@@ -18911,7 +18899,7 @@
   {
     "id": "ch71-study-1",
     "chapter": "71",
-    "front": "When should serious-illness conversations begin, and how big is the desire-versus-delivery gap?",
+    "front": "When should serious-illness and goals-of-care conversations begin, and how big is the desire-versus-delivery gap?",
     "back": "Begin early while the patient can still participate and revisit iteratively as health evolves—not only during a crisis. Across studies, 61%–91% of older adults want to discuss end-of-life care, yet only 2%–29% of frail older adults have done so (p1089–1090).",
     "questionIds": [],
     "recallKeys": [
@@ -18925,7 +18913,7 @@
     "id": "ch71-study-2",
     "chapter": "71",
     "front": "What belongs in Step 1 (Prepare) for outpatient versus inpatient goals-of-care meetings?",
-    "back": "Outpatient: reserve protected (ideally longer) clinic time, invite patient-chosen family/caregivers, and clarify options and prognosis beforehand. Inpatient: arrange a private room, invite chosen supporters and interdisciplinary staff (consulting physicians, nurses, chaplains), and hold a brief provider premeeting to align agenda and prognosis (p1090).",
+    "back": "Outpatient: reserve protected (and if possible longer) clinic time, invite patient-chosen family/caregivers, and clarify options and prognosis with other clinicians beforehand. Inpatient: arrange a private room, invite patient-chosen supporters and interdisciplinary staff (consulting physicians, nurses, chaplains), and hold a brief provider premeeting to align agenda and prognosis (p1090).",
     "questionIds": [],
     "recallKeys": [
       "71s:2"
@@ -18950,8 +18938,8 @@
   {
     "id": "ch71-study-4",
     "chapter": "71",
-    "front": "What are the three steps of ASK-TELL-ASK, and what misprint appears in Hazzard's text?",
-    "back": "First ASK = elicit baseline understanding; TELL = give straightforward, jargon-free information in short chunks; second ASK = check comprehension (e.g., teach-back) and repeat as needed. Hazzard p. 1091 misprints this check as the 'second TELL' (p1090–1091).",
+    "front": "What are the three steps of ASK–TELL–ASK, and what misprint appears in Hazzard's text?",
+    "back": "First ASK = elicit baseline understanding; TELL = deliver straightforward, jargon-free information in short digestible chunks; second ASK = check comprehension (e.g., ask the patient to summarize in their own words) and repeat as needed. Hazzard p. 1091 misprints this comprehension check as the \"second TELL\" (p1090–1091).",
     "questionIds": [],
     "recallKeys": [
       "71s:4"
@@ -18964,7 +18952,7 @@
     "id": "ch71-study-5",
     "chapter": "71",
     "front": "Which three domains should clinicians explore to uncover a patient's hopes and values before recommending treatment?",
-    "back": "(1) Psychosocial burden (hardest part of illness for patient and family), (2) what gives life meaning (priorities, enjoyment, quantity vs quality of life, and what quality of life means to them), and (3) hopes and concerns about the future and getting very sick (p1091).",
+    "back": "Explore: (1) psychosocial burden (most difficult part of the illness for patient and family), (2) what gives life meaning (priorities, enjoyment, balancing quantity vs quality of life, and what quality of life means to them), and (3) hopes and concerns about the future and getting very sick (p1091).",
     "questionIds": [],
     "recallKeys": [
       "71s:5"
@@ -18977,7 +18965,7 @@
     "id": "ch71-study-6",
     "chapter": "71",
     "front": "What does the NURSE mnemonic stand for, and what nonverbal behaviors accompany it?",
-    "back": "Name the emotion, Understand (legitimize), Respect (praise strengths/caregiving), Support (nonabandonment), and Explore (invite elaboration)—paired with eye contact, open body posture, leaning in, and appropriate light touch (p1091).",
+    "back": "Name the emotion, Understand (legitimize), Respect (praise strengths/caregiving), Support (nonabandonment), and Explore (invite elaboration)—paired with nonverbal empathy: eye contact, open body posture, leaning in, and appropriate light touch (p1091).",
     "questionIds": [],
     "recallKeys": [
       "71s:6"
@@ -18990,7 +18978,7 @@
     "id": "ch71-study-7",
     "chapter": "71",
     "front": "How should a clinician deliver a goal-concordant recommendation in Step 5?",
-    "back": "Offer only options consistent with the patient's expressed goals (no need to list goal-discordant options), restate and confirm primary goals, ask permission to offer a recommendation, explain clearly without jargon, check understanding, and allow multiple visits for major transitions like hospice or nursing home placement (p1091–1092).",
+    "back": "Offer only options consistent with the patient's expressed goals (no need to list goal-discordant options), restate and confirm the primary goals, ask permission to make a recommendation, explain how the proposed plan serves those goals without jargon, check understanding, and allow multiple discussions for major transitions like hospice or nursing home placement (p1091–1092).",
     "questionIds": [],
     "recallKeys": [
       "71s:7"
@@ -19002,8 +18990,8 @@
   {
     "id": "ch71-study-8",
     "chapter": "71",
-    "front": "How should you adapt communication for hearing loss in older adults, and why must you avoid shouting?",
-    "back": "Speak slightly louder, slightly slower, and clearly; sit directly facing with lips at face level for lip-reading; minimize computer use; keep the room quiet (doors closed, TV/music off); use pocket-talkers and hearing aids. Avoid shouting because it raises voice pitch and makes speech harder to understand (p1092).",
+    "front": "How should you adapt communication for an older adult with hearing loss, and why must you avoid shouting?",
+    "back": "Speak slightly louder, slightly slower, and clearly; sit directly facing the patient with lips at face level for lip-reading; minimize computer use; eliminate background noise (doors closed, TV/music off); and use pocket-talkers and hearing aids. Avoid shouting because speaking loudly raises voice pitch, making speech harder for patients with hearing impairment to understand (p1092).",
     "questionIds": [],
     "recallKeys": [
       "71s:8"
@@ -19016,7 +19004,7 @@
     "id": "ch71-study-9",
     "chapter": "71",
     "front": "How does age-related working-memory decline affect medical discussions, and how should you adapt?",
-    "back": "Working memory is needed to process complex sentences with multiple embedded clauses. Break information into short, standalone sentences (one idea per sentence) and confirm comprehension repeatedly with ASK-TELL-ASK (p1092).",
+    "back": "Working memory is needed to process complex sentences with multiple embedded clauses. Break information into short, standalone sentences (one idea per sentence) and confirm comprehension repeatedly with ASK–TELL–ASK (p1092).",
     "questionIds": [],
     "recallKeys": [
       "71s:9"
@@ -19029,7 +19017,7 @@
     "id": "ch71-study-10",
     "chapter": "71",
     "front": "What is the three-step hierarchy for surrogate decision-making when a patient lacks capacity?",
-    "back": "(1) Review background and any advance directive (honoring applicable directives in most situations); (2) apply substituted judgment (inferring what the patient would choose if able to speak, bringing their voice in to ease surrogate burden); (3) apply the best-interest standard when no reasonable basis exists to infer wishes (p1093).",
+    "back": "First, review background information and any advance directive (honoring applicable directives in most situations); second, apply substituted judgment (inferring what the patient would choose if able to speak, bringing the patient's voice in to ease surrogate burden); third, apply the best-interest standard when no reasonable basis exists to infer the patient's wishes (p1093).",
     "questionIds": [],
     "recallKeys": [
       "71s:10"
@@ -19041,8 +19029,8 @@
   {
     "id": "ch71-study-11",
     "chapter": "71",
-    "front": "When is the best-interest standard used, and how should you handle a caregiver who talks over a capable patient?",
-    "back": "Use best interests only when prior wishes/values give no reasonable basis for substituted judgment, weighing harms, suffering, benefits, and impairments within the patient's values/culture (consult ethics/administration if conflict persists). When a caregiver talks over a capable patient, keep eye contact with the patient, allow extra time, avoid third-person talk, and continually redirect back to the patient (p1093).",
+    "front": "When is the best-interest standard used, and how should a clinician handle a caregiver who speaks over a capable patient?",
+    "back": "Use best interests only when prior wishes and values give no reasonable basis for substituted judgment, weighing harms, suffering, benefits, and impairments within the patient's cultural/spiritual context (and consulting ethics/administration if conflict persists). When a caregiver talks over a capable patient, maintain direct eye contact with the patient, allow extra response time, avoid third-person talk, and continually redirect back to the patient (p1093).",
     "questionIds": [],
     "recallKeys": [
       "71s:11"
@@ -19055,20 +19043,20 @@
     "id": "ch71-study-12",
     "chapter": "71",
     "front": "How should clinicians communicate an uncertain prognosis in a multimorbid older adult?",
-    "back": "Acknowledge upfront that 100% accuracy is impossible (weather analogy), use NURSE for frustration, give time ranges (days–weeks, weeks–months, months–years) framed around similar patient populations and best/worst/most likely scenarios, ask open-ended quality-of-life questions, and refocus on present actions (p1090, p1093–1094).",
+    "back": "Acknowledge upfront that 100% accuracy is impossible (weather analogy), use NURSE for frustration, give time ranges (days–weeks, weeks–months, months–years) framed around similar patient populations and best/worst/most likely scenarios, ask open-ended quality-of-life questions, and refocus on actionable steps in the present (p1090, p1093–1094).",
     "questionIds": [],
     "recallKeys": [
       "71s:12"
     ],
     "fromRecall": true,
-    "anchor": "p1093",
-    "page": 1093
+    "anchor": "p1090",
+    "page": 1090
   },
   {
     "id": "ch71-study-13",
     "chapter": "71",
     "front": "What evidence should guide discussions about feeding tubes versus careful hand feeding in advanced dementia?",
-    "back": "Careful hand feeding yields similar or better survival, aspiration pneumonia, function, and comfort, while tube feeding carries higher risks of hospitalization, emergency department visits, agitation, restraints, and pressure ulcers (Cochrane 2021). AGS Choosing Wisely recommends oral assisted feeding; start early, explore hopes/worries, and note Israel's Dying Patient Law + 2016 MoH panel distinction (p1094–1095).",
+    "back": "Careful hand feeding achieves similar or better survival, aspiration pneumonia, functional, and comfort outcomes, whereas tube feeding carries higher risks of hospitalization, emergency department visits, agitation, physical/chemical restraints, and pressure ulcers (confirmed by Cochrane 2021). The American Geriatrics Society Choosing Wisely campaign recommends oral assisted feeding rather than percutaneous feeding tubes; start conversations early, explore specific hopes and fears, and note Israel's distinct legal framework under the Dying Patient Law and 2016 Ministry of Health panel (p1094–1095).",
     "questionIds": [],
     "recallKeys": [
       "71s:13"
@@ -19081,7 +19069,7 @@
     "id": "ch71-study-14",
     "chapter": "71",
     "front": "What are the six steps of SPIKES for delivering difficult news, and how long should you pause after giving the news?",
-    "back": "Setup (private seated space, collateral info, emotional self-check), Perception (ASK-TELL-ASK), Invitation (information preference), Knowledge (plain language followed by a 10–15 second silent pause), Empathize (NURSE + 'I wish' statements, resist fixing), and Summarize and Strategize (plan, nonabandonment, teach-back) (p1094–1095).",
+    "back": "Setup (private seated space, collateral info, emotional self-check), Perception (ASK–TELL–ASK), Invitation (information preference), Knowledge (plain language followed by a 10–15 second silent pause), Empathize (NURSE + \"I wish\" statements, resist fixing), and Summarize and Strategize (plan, nonabandonment, teach-back) (p1094–1095).",
     "questionIds": [],
     "recallKeys": [
       "71s:14"
@@ -19093,8 +19081,8 @@
   {
     "id": "ch71-study-15",
     "chapter": "71",
-    "front": "What belongs in closing a serious-illness conversation (Step 6) and in end-of-life discussions beyond resuscitation?",
-    "back": "Close by summarizing agreed decisions, inviting questions, setting follow-up, reaffirming nonabandonment, thanking the patient, and framing planning as ongoing. Beyond CPR and ICU status, explore desire for hospitalization, what matters most near death, and preferred place of death—revisiting over time with surrogates present so nuances are understood (p1092, p1095).",
+    "front": "What belongs in closing a serious-illness conversation (Step 6) and in end-of-life preference discussions beyond resuscitation?",
+    "back": "Close by summarizing agreed decisions, inviting questions, arranging follow-up, reaffirming nonabandonment, thanking the patient, and framing planning as ongoing. Beyond CPR and ICU status, explore desire for hospitalization, what matters most near the end of life, and preferred place of death, revisiting as health changes with surrogates present so nuances are understood (p1092, p1095).",
     "questionIds": [],
     "recallKeys": [
       "71s:15"
@@ -19497,7 +19485,7 @@
     "id": "ch18-study-1",
     "chapter": "18",
     "front": "What defines transitional care, and what changes hands during a care transition?",
-    "back": "Transitional care is a set of actions ensuring coordination and continuity as patients move between locations or levels of care within the same location; clinical responsibility and care-plan information transfer across interdisciplinary teams, creating high safety risk if continuity breaks (p249).",
+    "back": "Transitional care is a set of actions ensuring coordination and continuity as patients move between locations or levels of care within the same location; clinical responsibility and care-plan information transfer across interdisciplinary teams, creating high safety risk if continuity breaks (p249–250, p254).",
     "questionIds": [],
     "recallKeys": [
       "18s:1"
@@ -19510,7 +19498,7 @@
     "id": "ch18-study-2",
     "chapter": "18",
     "front": "How frequent are posthospital medication discrepancies, uncommunicated pending labs, and postdischarge adverse events?",
-    "back": "Medication errors or discrepancies affect 30%–50% of patients; ~1/3 discharge with uncommunicated pending lab tests (≥10% actionable); and ~1 in 5 (19%) adult medical patients experience an adverse event within 3 weeks of discharge (>50% of avoidable events stem from poor provider communication) (p250).",
+    "back": "Medication errors or discrepancies affect 30%–50% of patients; 1/3 discharge with uncommunicated pending lab tests (≥10% actionable); and 1 in 5 (19%) adult medical patients experience an adverse event within 3 weeks of discharge, with >50% of avoidable events tied to poor inter-provider communication (p250, p252).",
     "questionIds": [],
     "recallKeys": [
       "18s:2"
@@ -19523,7 +19511,7 @@
     "id": "ch18-study-3",
     "chapter": "18",
     "front": "How can poorly matched post-acute placement raise rehospitalization risk in both directions?",
-    "back": "An under-resourced setting (insufficient staffing, nursing skill, or equipment) risks clinical deterioration or family loss of confidence and return to hospital; an overly intensive setting occupies scarce beds and triggers rapid step-down transfer with the added hazards of another handoff (p251).",
+    "back": "An under-resourced setting risks clinical deterioration or family loss of confidence and return to hospital, whereas an overly intensive setting occupies scarce beds and triggers rapid step-down transfer with the added hazards of another handoff (p251–252).",
     "questionIds": [],
     "recallKeys": [
       "18s:3"
@@ -19536,7 +19524,7 @@
     "id": "ch18-study-4",
     "chapter": "18",
     "front": "Why are last-minute discharge order changes especially hazardous when transferring to a skilled nursing facility?",
-    "back": "Skilled nursing facilities often lack on-site pharmacies and central supply services and may already hold conflicting versions of the summary; unavoidable late changes must be phoned to the receiving facility before transport to prevent long delays in drugs or equipment (p256).",
+    "back": "Skilled nursing facilities often lack on-site pharmacies and central supply services and may already hold conflicting summary versions; unavoidable late changes must be communicated directly (e.g., by phone) before patient transport to prevent long delays (p256–257).",
     "questionIds": [],
     "recallKeys": [
       "18s:4"
@@ -19549,7 +19537,7 @@
     "id": "ch18-study-5",
     "chapter": "18",
     "front": "Which four domains must patient and caregiver empowerment cover before and after discharge?",
-    "back": "(1) Medication management, (2) scheduled follow-up care and active participation, (3) signs of a worsening condition (red flags) and how to act, and (4) whom to contact with questions and how to reach them—reinforced across repeated contacts (p256).",
+    "back": "(1) Medication management, (2) scheduled follow-up care and active participation, (3) signs of a worsening condition (red flags) and how to act, and (4) whom to contact with questions and how to reach them—reinforced across repeated early postdischarge contacts (p256).",
     "questionIds": [],
     "recallKeys": [
       "18s:5"
@@ -19575,7 +19563,7 @@
     "id": "ch18-study-7",
     "chapter": "18",
     "front": "What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?",
-    "back": "Specify the exact pending test or rationale for holding/changing each drug, start/stop dates and last dose given, who is responsible for reviewing results or reassessing held therapy, and a reliable contact mechanism for clarification (p250).",
+    "back": "Specify the pending test or rationale for holding/changing each drug, start/stop dates and last dose given, who is responsible for reviewing results or reassessing held therapy, and a reliable contact for clarification (p250, p253, p256–257).",
     "questionIds": [],
     "recallKeys": [
       "18s:7"
@@ -19588,7 +19576,7 @@
     "id": "ch18-study-8",
     "chapter": "18",
     "front": "Which three sources and commonly missed product types belong in a preadmission medication history?",
-    "back": "Sources: (1) patient/caregiver interview, (2) past medical records, and (3) other treating providers plus community pharmacy dispensing records. Commonly missed products: nonoral medications (eye drops, suppositories, patches, inhalers, creams) and over-the-counter drugs, herbals, vitamins, and supplements (p257).",
+    "back": "Three sources: (1) patient/caregiver interview, (2) past medical records, and (3) other providers and community pharmacy dispensing records. Actively capture nonoral medications (eye drops, suppositories, patches, inhalers, creams) plus over-the-counter drugs, herbals, vitamins, and supplements (p257).",
     "questionIds": [],
     "recallKeys": [
       "18s:8"
@@ -19601,7 +19589,7 @@
     "id": "ch18-study-9",
     "chapter": "18",
     "front": "What are the five steps of formal medication reconciliation?",
-    "back": "(1) Develop a list of current medications (medication history), (2) develop a list of medications to be prescribed, (3) compare the two lists, (4) make clinical decisions based on the comparison, and (5) communicate the new list to the patient, caregivers, and next provider/team while documenting changes (p257).",
+    "back": "(1) Develop a list of current medications, (2) develop a list of medications to be prescribed, (3) compare the two lists, (4) make clinical decisions on every discrepancy, and (5) communicate the unified list to the patient, caregivers, and next care team while documenting changes (p257).",
     "questionIds": [],
     "recallKeys": [
       "18s:9"
@@ -19614,7 +19602,7 @@
     "id": "ch18-study-10",
     "chapter": "18",
     "front": "What do Coleman's CTI and Naylor's TCM share, and how do their delivery clinicians differ?",
-    "back": "Both combine hospital preparation with postdischarge home visits and self-management coaching (medications, follow-up, red flags, contacts), cutting rehospitalizations by ~1/3. Hazzard p. 258 describes both as using nurse practitioners; in primary trials, TCM uses advanced practice nurses for clinical care while CTI uses a transition coach (nurse, social worker, or community health worker) (p258).",
+    "back": "Both pair hospital preparation with postdischarge home visits and self-management coaching (medications, follow-up, red flags, contacts), cutting rehospitalizations by ~1/3. Hazzard describes both as using nurse practitioners; in primary trials and practice, TCM uses advanced practice nurses for clinical management whereas CTI uses a transition coach (nurse, social worker, or community health worker) (p258).",
     "questionIds": [],
     "recallKeys": [
       "18s:10"
@@ -19627,7 +19615,7 @@
     "id": "ch18-study-11",
     "chapter": "18",
     "front": "How long did rehospitalization reductions persist in CTI and TCM, and what limits their reach?",
-    "back": "Reductions of about one-third lasted up to 180 days (and 52 weeks in TCM) despite only a few weeks of active contact—likely from durable self-management skills—but both models are limited to patients who accept in-home visits and live within geographic reach (p258).",
+    "back": "Reductions of about one-third persisted up to 180 days (and 52 weeks in TCM) despite only weeks of active contact—likely reflecting durable self-management—but both require patients who agree to home visits and live within geographic reach (p258).",
     "questionIds": [],
     "recallKeys": [
       "18s:11"
@@ -19640,7 +19628,7 @@
     "id": "ch18-study-12",
     "chapter": "18",
     "front": "How does C-TraC differ from home-visit transitional care models, and whom does it reach?",
-    "back": "Coordinated-Transitional Care (C-TraC) is a low-cost telephone-based model in which a nurse case manager conducts protocol-driven in-hospital visits, intensive posthospital phone calls, and cross-team integration—reaching remote, home-visit-refusing, and cognitively impaired patients (using spaced retrieval), with preliminary ~1/3 fewer 30-day rehospitalizations (p258).",
+    "back": "Coordinated-Transitional Care (C-TraC) is a low-cost telephone-based model led by a nurse case manager (protocol-driven in-hospital visits, intensive posthospital phone calls, cross-team integration), reaching remote, home-visit-refusing, and cognitively impaired patients (using spaced retrieval), with preliminary ~1/3 fewer 30-day rehospitalizations (p258, p261).",
     "questionIds": [],
     "recallKeys": [
       "18s:12"
@@ -19653,7 +19641,7 @@
     "id": "ch18-study-13",
     "chapter": "18",
     "front": "What outcomes and study population limit extrapolating Project RED to frail older adults?",
-    "back": "Project RED's randomized trial reduced 30-day emergency room visits (and combined hospital utilization) without a significant standalone reduction in rehospitalizations, had limited posthospital support, and enrolled a much younger cohort (mean age 50 years) (p258).",
+    "back": "Project RED reduced 30-day emergency room visits (and combined hospital utilization) without a significant standalone drop in rehospitalizations, offered limited posthospital support, and studied a much younger population (mean age 50 years) (p258–259).",
     "questionIds": [],
     "recallKeys": [
       "18s:13"
@@ -19666,7 +19654,7 @@
     "id": "ch18-study-14",
     "chapter": "18",
     "front": "What are the four tools of INTERACT, and what does randomized trial evidence show about implementation?",
-    "back": "INTERACT includes (1) an SBAR nurse–physician communication tool, (2) an early warning tool for condition change, (3) a hospital transfer review tool, and (4) a standardized patient transfer form. While engaged sites with embedded on-site nurse practitioners achieved a 30% drop in all-cause hospitalizations, a randomized trial (Kane et al., JAMA Intern Med 2017) showed toolkit training alone did not reduce hospitalizations (p259).",
+    "back": "INTERACT combines (1) an SBAR nurse–physician communication tool, (2) an early warning tool, (3) a hospital transfer review tool, and (4) a standardized patient transfer form. Engaged facilities with embedded on-site nurse practitioners achieved a 30% reduction in all-cause hospitalizations, whereas a cluster-randomized trial (Kane et al., JAMA Intern Med 2017) found toolkit training alone did not lower hospitalizations (p259).",
     "questionIds": [],
     "recallKeys": [
       "18s:14"
@@ -19679,7 +19667,7 @@
     "id": "ch18-study-15",
     "chapter": "18",
     "front": "What must be addressed during transitions for patients with dementia or nearing the end of life?",
-    "back": "Communicate baseline cognition, behavioral triggers, and effective calming strategies; preserve consistent caregivers and familiar cues; include persons with mild-to-moderate dementia in placement decisions; support caregivers facing guilt/bereavement; use spaced retrieval; and pursue early advance care planning, which may reduce the likelihood of burdensome late-life transitions (>80% transition in the last 6 months of life) (p253).",
+    "back": "Communicate baseline cognition, behavioral triggers, and effective calming strategies; preserve consistent caregivers and familiar cues; include persons with mild-to-moderate dementia in placement decisions; counsel caregivers on guilt/bereavement; use spaced retrieval; and pursue early advance care planning, which may reduce the likelihood of burdensome end-of-life transitions (>80% have ≥1 transition in the last 6 months of life) (p253, p257, p259–261).",
     "questionIds": [],
     "recallKeys": [
       "18s:15"
@@ -26200,5 +26188,630 @@
     "fromRecall": true,
     "anchor": "p737",
     "page": 737
+  },
+  {
+    "id": "ch87-study-recall-3",
+    "chapter": "87",
+    "front": "Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?",
+    "back": "Fewer enteric neurons producing acetylcholine and nitric oxide may slow propulsion; intrinsic age-related changes are increased left-colonic collagen deposition, reduced inhibitory nerve input to circular muscle (earlier in women), and increased plasma beta-endorphin binding after age 60 (p1356–p1357).",
+    "questionIds": [],
+    "recallKeys": [
+      "87s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1356",
+    "page": 1356
+  },
+  {
+    "id": "ch87-study-recall-4",
+    "chapter": "87",
+    "front": "How do rectal dysmotility and pelvic floor dyssynergia differ mechanistically in an older adult who strains without leakage?",
+    "back": "Rectal dysmotility combines reduced rectal motility (contractions elicited in only 14% with prior impaction), increased compliance/dilatation, and blunted urge—linked to diminished sacral parasympathetic outflow or urge suppression. Pelvic floor dyssynergia features paradoxical pelvic-floor/EAS contraction (<20% resting sphincter relaxation) with discoordinated abdomino-rectoanal propulsion (p1357–p1358).",
+    "questionIds": [],
+    "recallKeys": [
+      "87s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1357",
+    "page": 1357
+  },
+  {
+    "id": "ch87-study-recall-6",
+    "chapter": "87",
+    "front": "Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?",
+    "back": "Anticholinergics (tricyclics, antipsychotics such as quetiapine, antihistamines, antiemetics, detrusor drugs) are the only Level 1 drug class; verapamil/nifedipine are the most potent calcium channel blockers, and oral iron sulfate >325 mg/day adds gastrointestinal harms without extra absorption. In contrast, black coffee raised rectosigmoid motility within 4 minutes in young volunteers (not hot water; decaf also stimulated motility) (p1358–p1360).",
+    "questionIds": [],
+    "recallKeys": [
+      "87s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1358",
+    "page": 1358
+  },
+  {
+    "id": "ch87-study-recall-7",
+    "chapter": "87",
+    "front": "What is the first bedside examination for watery leakage in dementia, and what if the rectum is empty?",
+    "back": "Perform a digital rectal examination first to rule out overflow fecal incontinence (underlying 52% of long-standing nursing-home fecal incontinence; enemas + lactulose resolved 94% of adherent cases). Retained stool may be soft, and an empty rectum does not exclude proximal colonic loading—order a plain abdominal radiograph when suspicion persists (p1361, p1364–p1365).",
+    "questionIds": [],
+    "recallKeys": [
+      "87s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1361",
+    "page": 1361
+  },
+  {
+    "id": "ch87-study-recall-10",
+    "chapter": "87",
+    "front": "How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and staged, and why is Mestinon a trap?",
+    "back": "It presents in acutely ill or postoperative frail older adults with cecal diameter ≥10 cm (vs ≥12 cm mechanical megacolon and >6.5 cm chronic megacolon); exclude hypokalemia and hypomagnesemia. Treat stepwise: NPO + flatus tube + electrolytes → neostigmine (ASGE 2020: 2 mg IV over 3–5 min with monitoring and atropine) → endoscopic decompression → PEG after resolution. Mestinon is pyridostigmine (for myasthenia gravis), not neostigmine (p1361–p1362, p1365).",
+    "questionIds": [],
+    "recallKeys": [
+      "87s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1361",
+    "page": 1361
+  },
+  {
+    "id": "ch87-study-recall-12",
+    "chapter": "87",
+    "front": "What are the normal transit and balloon expulsion cutoffs, and when is colonoscopy indicated in constipation?",
+    "back": "Hinton radiopaque markers: ≤5 of 24 remaining at day 5 is normal (scintigraphy: 48 hours). Hazzard gives normal balloon expulsion as 1–5 minutes (Harrison 22e: <1 min normal, >60 s abnormal). Colonoscopy is not indicated for constipation alone (2% cancer for non-bleeding vs 12% for bleeding in 400 adults ≥80); reserve for alarm features and avoid sodium phosphate prep in renal impairment (p1365, p1368).",
+    "questionIds": [],
+    "recallKeys": [
+      "87s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1365",
+    "page": 1365
+  },
+  {
+    "id": "ch87-study-recall-13",
+    "chapter": "87",
+    "front": "Which laxative has the highest evidence grade in Hazzard, and what signature harms match senna, mineral oil, and bisacodyl?",
+    "back": "Hazzard grades PEG Level 1 and lactulose/psyllium Level 2 (poor published evidence for senna, magnesium hydroxide, bisacodyl, softeners). Senna (8–12 h bedtime) causes melanosis coli; aspirated oral mineral oil causes lipoid pneumonia (2023 Beers: avoid); lactulose is fermented by colonic bacteria (gas/cramps); bisacodyl (brush-border activation) causes cramps/rectal burning (Table 87-9 misprints hyperkalemia; chronic abuse causes hypokalemia) (p1372–p1374).",
+    "questionIds": [],
+    "recallKeys": [
+      "87s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1372",
+    "page": 1372
+  },
+  {
+    "id": "ch87-study-recall-15",
+    "chapter": "87",
+    "front": "Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?",
+    "back": "Tap-water enemas are safest for regular use; avoid regular phosphate enemas in renal impairment (hyperphosphatemia); never give soapsuds enemas; manually clear firm large rectal plugs first; use glycerin first-line (bisacodyl second-line) suppositories for outlet delay; avoid docusate and long-term magnesium salts in CKD. For opioid-induced constipation (41%–94%), start laxatives, then a peripherally acting μ-opioid receptor antagonist (PAMORA; 2019 AGA: recommend naldemedine [52% vs 35%] or naloxegol [42% vs 29%], suggest methylnaltrexone, reserve alvimopan for postoperative ileus) (p1376–p1378).",
+    "questionIds": [],
+    "recallKeys": [
+      "87s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1376",
+    "page": 1376
+  },
+  {
+    "id": "ch52-study-recall-2",
+    "chapter": "52",
+    "front": "Which non-weight-bearing joint group is linked to obesity, and what separates nodal generalized OA from erosive OA?",
+    "back": "Obesity—the strongest modifiable risk factor—raises the risk of hand and foot OA as well as knee OA (whereas hip data are less consistent). Nodal generalized OA combines DIP, PIP, and first CMC finger involvement with predisposition to knee, hip, and spine OA (often in middle-aged women with a strong family history), while erosive OA adds an erosive and inflammatory component at the DIP and PIP joints (p780).",
+    "questionIds": [],
+    "recallKeys": [
+      "52s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p780",
+    "page": 780
+  },
+  {
+    "id": "ch52-study-recall-4",
+    "chapter": "52",
+    "front": "Which symptom pattern distinguishes inflammatory arthritis from OA, and which radiographic pair confirms knee OA?",
+    "back": "Morning stiffness lasting more than 1 hour, pain and stiffness that improve with activity, and persistent joint swelling point to inflammatory arthritis (such as rheumatoid arthritis) rather than OA (where morning stiffness clears in 30 minutes or less and pain worsens with activity) (p781). On knee radiographs, medial tibiofemoral and/or patellofemoral joint-space narrowing with osteophytes is the characteristic pair (p782).",
+    "questionIds": [],
+    "recallKeys": [
+      "52s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p781",
+    "page": 781
+  },
+  {
+    "id": "ch52-study-recall-6",
+    "chapter": "52",
+    "front": "What synovial fluid white blood cell threshold separates OA from inflammatory or infectious arthritis, and which hand radiograph finding points away from OA?",
+    "back": "OA synovial fluid typically has fewer than 2,000 WBC/mm³ (2.0 × 10⁹/L) and no crystals; counts greater than 2,000 cells/mm³ suggest inflammatory or infectious arthritis (p783). On hand films, involvement of more than two metacarpophalangeal (MCP) joints suggests a different type of arthritis other than OA (p782).",
+    "questionIds": [],
+    "recallKeys": [
+      "52s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p783",
+    "page": 783
+  },
+  {
+    "id": "ch52-study-recall-8",
+    "chapter": "52",
+    "front": "How should exercise progress in advanced OA, what share of advanced knee OA patients improve with physical therapy, and which thermal modality applies to the hand?",
+    "back": "Start with mobilization (stretching/flexibility) and isometric strengthening, then progress to isotonic strengthening and aerobic exercise (aquatic exercise suits severe deconditioning); physical therapy with strengthening and neuromuscular training improves symptoms in two-thirds of patients with advanced knee OA (p784). Localized heat or cold (limited to 20-minute intervals; warm water or paraffin bath for hands) applies to hand, knee, and hip OA, whereas weight loss and tai chi apply to knee and hip OA and TENS is recommended against (p785–787).",
+    "questionIds": [],
+    "recallKeys": [
+      "52s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p784",
+    "page": 784
+  },
+  {
+    "id": "ch52-study-recall-12",
+    "chapter": "52",
+    "front": "Which joints are treated first-line with topical NSAIDs (and why not the hip), and what do PPIs or COX-2 selectivity protect against during oral NSAID therapy?",
+    "back": "Topical NSAIDs (e.g., diclofenac 1% gel) are first-line before oral NSAIDs for hand, knee, and symptomatic foot OA, but are not recommended for hip OA because the hip lies too deep under the skin (p787). Adding a PPI to a nonselective NSAID or using a COX-2 selective agent lowers upper gastrointestinal ulcer and bleeding risk only—neither prevents renal injury, hypertension, fluid retention, or cardiovascular events (p787–788).",
+    "questionIds": [],
+    "recallKeys": [
+      "52s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p787",
+    "page": 787
+  },
+  {
+    "id": "ch52-study-recall-13",
+    "chapter": "52",
+    "front": "Below what eGFR should systemic NSAIDs be avoided, and what harms (and mechanism misprint) does Hazzard list for tramadol?",
+    "back": "Avoid systemic NSAIDs in CKD stage IV or V (eGFR <30 mL/min/1.73 m²; book prints cc/min). Hazzard lists tramadol harms as nausea, dizziness, somnolence, vomiting, increased mortality risk (observational association in Zeng et al., 2019), and physical dependence, with less respiratory depression and constipation, and misprints tramadol as a weak μ-opioid receptor \"inhibitor\" (it is an agonist + SNRI; prescribing information also warns of seizures and serotonin syndrome, and 2026 ACR conditionally recommends against all opioids including tramadol) (p788).",
+    "questionIds": [],
+    "recallKeys": [
+      "52s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p788",
+    "page": 788
+  },
+  {
+    "id": "ch98-study-recall-2",
+    "chapter": "98",
+    "front": "How do T4 and T3 production, T4 half-life, TBG, and TSH change with normal aging?",
+    "back": "Clearance falls with a compensatory drop in secretion: T4 production falls from 80 to 60 μg/day, T3 production falls from 30 to 20 μg/day, T4 half-life lengthens from 7 to 9 days by age 80+, TBG stays unchanged, and TSH gradually rises while free T4 remains stable (not occult thyroid failure) (p1546).",
+    "questionIds": [],
+    "recallKeys": [
+      "98s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1546",
+    "page": 1546
+  },
+  {
+    "id": "ch98-study-recall-10",
+    "chapter": "98",
+    "front": "When previously stable TSH rises on levothyroxine, what should you check first, and which drug classes lower absorption versus increase metabolism?",
+    "back": "Check adherence first (missing one 112-μg dose weekly lowers average exposure to 96 μg/day). Decreased absorption results from GI binders (iron, calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine), PPIs, and small-bowel disease (celiac, H. pylori or atrophic gastritis, Crohn disease, short bowel); increased metabolism is caused by phenobarbital, carbamazepine, phenytoin, and rifampin; increased TBG is caused by estrogens and hepatitis (p1552–1553).",
+    "questionIds": [],
+    "recallKeys": [
+      "98s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1552",
+    "page": 1552
+  },
+  {
+    "id": "ch98-study-recall-13",
+    "chapter": "98",
+    "front": "What is the critical sequence of emergency treatment in myxedema coma, and what levothyroxine dose does Hazzard give?",
+    "back": "Draw serum cortisol immediately, then give IV hydrocortisone before (or with) thyroid hormone to prevent adrenal crisis (stop hydrocortisone if cortisol proves adequate). Hazzard gives 200–400 μg levothyroxine initially, then 75–100 μg daily (ATA 2014: IV route, lower loading dose for older/cardiac patients); generally avoid T3 in older adults and especially avoid sedatives (p1553).",
+    "questionIds": [],
+    "recallKeys": [
+      "98s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1553",
+    "page": 1553
+  },
+  {
+    "id": "ch75-study-recall-5",
+    "chapter": "75",
+    "front": "How do TAVR and SAVR complications differ, and which patient factors favor SAVR, TAVR, or palliative care?",
+    "back": "Compared with SAVR, TAVR gives faster recovery and lower postoperative stroke, major bleeding, and atrial fibrillation, but higher permanent pacemaker implantation, paravalvular leak, and vascular complications. SAVR is favored for longer life expectancy, few frailty markers, TAVR-unsuitable anatomy, or concomitant CAD/valve surgery; TAVR for fewer years of life expectancy, severe lung/liver/renal comorbidity, mobility limitations, or prior chest irradiation; and palliative care for life expectancy <1 year, severe dementia, severe frailty, or multiorgan impairment (p1151, p1153).",
+    "questionIds": [],
+    "recallKeys": [
+      "75s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1151",
+    "page": 1151
+  },
+  {
+    "id": "ch77-study-recall-7",
+    "chapter": "77",
+    "front": "How do Mobitz type I, Mobitz type II, high-grade, and third-degree AV block differ on ECG, and which acquired blocks warrant permanent pacing?",
+    "back": "Mobitz type I shows progressive PR prolongation before a single nonconducted P wave (absent QRS); Mobitz type II keeps a constant PR before and after a single nonconducted P wave; high-grade AV block has 2 or more consecutive nonconducted P waves at a physiologic rate; and third-degree block shows regular P waves and regular QRS complexes with no AV conduction. Hazzard Table 77-4 lists permanent pacing for symptomatic acquired Mobitz II, high-grade, or third-degree AV block (the 2018 ACC/AHA/HRS guideline paces these acquired nonreversible blocks regardless of symptoms) (p1198–1199).",
+    "questionIds": [],
+    "recallKeys": [
+      "77s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1198",
+    "page": 1198
+  },
+  {
+    "id": "ch77-study-recall-9",
+    "chapter": "77",
+    "front": "In AF, which rate-control drugs are avoided when LVEF is reduced, and which antiarrhythmic drugs are usable for rhythm control in coronary disease versus reduced EF or heart failure?",
+    "back": "Non-dihydropyridine calcium channel blockers (diltiazem, verapamil) are linked to higher mortality at LVEF <40% (guidelines avoid at ≤40%). For rhythm control, Class Ic agents (flecainide, propafenone) are contraindicated in CAD and HF; in CAD, Class III agents can be used; in reduced EF or HF, only amiodarone and dofetilide are usable while dronedarone and Class Ic agents are contraindicated (p1201).",
+    "questionIds": [],
+    "recallKeys": [
+      "77s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1201",
+    "page": 1201
+  },
+  {
+    "id": "ch85-study-16",
+    "chapter": "85",
+    "front": "At what hemoglobin does the book transfuse in upper GI bleeding, and what is the current threshold?",
+    "back": "The book transfuses at 8 g/dL (80 g/L) or less, and higher with volume depletion or severe comorbidity (p1333). Current practice: below 7 g/dL (70 g/L), a restrictive strategy that reduced rebleeding and death (ACG 2021; Harrison 22e, p. 318).",
+    "questionIds": [],
+    "recallKeys": [
+      "85s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p1333",
+    "page": 1333
+  },
+  {
+    "id": "ch85-study-17",
+    "chapter": "85",
+    "front": "Which Glasgow-Blatchford score allows outpatient management?",
+    "back": "The book: a score of 0 (any score above 0 is high risk) (p1334). Current practice: 0–1 identifies very-low-risk patients who may be discharged with follow-up (ACG 2021; Harrison 22e, p. 319).",
+    "questionIds": [],
+    "recallKeys": [
+      "85s:17"
+    ],
+    "fromRecall": true,
+    "anchor": "p1334",
+    "page": 1334
+  },
+  {
+    "id": "ch85-study-18",
+    "chapter": "85",
+    "front": "How is variceal rebleeding prevented?",
+    "back": "The book: repeated variceal banding, with beta-blocker secondary prophylaxis \"not established\" (p1334–1335). Current practice: a nonselective beta-blocker (propranolol, nadolol or carvedilol) plus band ligation, and TIPS for rebleeding despite both (Baveno VII 2022; Harrison 22e, pp. 317, 2714).",
+    "questionIds": [],
+    "recallKeys": [
+      "85s:18"
+    ],
+    "fromRecall": true,
+    "anchor": "p1334",
+    "page": 1334
+  },
+  {
+    "id": "ch85-study-19",
+    "chapter": "85",
+    "front": "When should secondary-prevention aspirin restart after a bleeding ulcer?",
+    "back": "The book: as soon as possible after bleeding stops, ideally within 1–3 days and certainly within 7 days, with long-term PPI; primary-prevention aspirin is usually not resumed (p1334). Current practice: do not hold it, or resume it on the day hemostasis is confirmed endoscopically (ACG/CAG 2022).",
+    "questionIds": [],
+    "recallKeys": [
+      "85s:19"
+    ],
+    "fromRecall": true,
+    "anchor": "p1334",
+    "page": 1334
+  },
+  {
+    "id": "ch85-study-20",
+    "chapter": "85",
+    "front": "What is the current first-line H. pylori regimen when susceptibility is unknown?",
+    "back": "Bismuth quadruple therapy for 14 days; rifabutin triple or vonoprazan dual therapy for 14 days are alternatives (ACG 2024). The book's 7-day PPI–clarithromycin–amoxicillin triple therapy is the practice of its time (p1328).",
+    "questionIds": [],
+    "recallKeys": [
+      "85s:20"
+    ],
+    "fromRecall": true,
+    "anchor": "p1328",
+    "page": 1328
+  },
+  {
+    "id": "ch85-study-21",
+    "chapter": "85",
+    "front": "Which drug combinations need gastroprotection, and which single drugs do not?",
+    "back": "Steroids alone and anticoagulants alone need no PPI; a steroid with an NSAID, or an anticoagulant with an antiplatelet drug, does. NSAID and antiplatelet users at risk get a standard or half-dose PPI from the first dose (Figure 85-19B, p1331).",
+    "questionIds": [],
+    "recallKeys": [
+      "85s:21"
+    ],
+    "fromRecall": true,
+    "anchor": "p1331",
+    "page": 1331
+  },
+  {
+    "id": "ch84-study-16",
+    "chapter": "84",
+    "front": "Which electrolyte disorder is named for a dilated colon after hip surgery, and why not hyponatremia?",
+    "back": "Hypokalemia: it minimizes acetylcholine stimulation of gut smooth muscle and prolongs transit, and it should be excluded in colonic pseudo-obstruction and sigmoid volvulus. Hyponatremia is the more common electrolyte disorder in hospitalized and postoperative patients, but it is a secondary cause of ileus (p1361; p586–587).",
+    "questionIds": [],
+    "recallKeys": [
+      "84s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p1361",
+    "page": 1361,
+    "readChapter": "87"
+  },
+  {
+    "id": "ch84-study-17",
+    "chapter": "84",
+    "front": "What makes colon ischemia severe rather than moderate?",
+    "back": "More than three of the moderate risk factors, or any of peritoneal signs, pneumatosis or portal venous gas, gangrene at colonoscopy, or pancolonic or isolated right colon ischemia; severe disease needs emergent surgical consultation and ICU care (p1311).",
+    "questionIds": [],
+    "recallKeys": [
+      "84s:17"
+    ],
+    "fromRecall": true,
+    "anchor": "p1311",
+    "page": 1311
+  },
+  {
+    "id": "ch84-study-18",
+    "chapter": "84",
+    "front": "Who gets antibiotics for diverticulitis?",
+    "back": "In the book, antibiotics are used selectively, not routinely, in immunocompetent older patients with mild disease. Current practice advises them when the patient is frail or has comorbidities, refractory symptoms or vomiting, a C-reactive protein above 140 mg/L or a WBC count above 15 × 10⁹/L, and in immunocompromised patients (p1303; AGA clinical practice update, 2021).",
+    "questionIds": [],
+    "recallKeys": [
+      "84s:18"
+    ],
+    "fromRecall": true,
+    "anchor": "p1303",
+    "page": 1303
+  },
+  {
+    "id": "ch84-study-19",
+    "chapter": "84",
+    "front": "Does a bilious, bloodless nasogastric aspirate exclude an upper GI source of hematochezia?",
+    "back": "No. The book says it usually confirms lower GI bleeding, but a nonbloody aspirate is seen in about 15% of upper GI bleeds with serious hematochezia, so an unstable patient with hematochezia has upper endoscopy first (p1312; Harrison 22e, pp. 319–320).",
+    "questionIds": [],
+    "recallKeys": [
+      "84s:19"
+    ],
+    "fromRecall": true,
+    "anchor": "p1312",
+    "page": 1312
+  },
+  {
+    "id": "ch84-study-20",
+    "chapter": "84",
+    "front": "When is fecal microbiota therapy offered for C. difficile infection in current practice?",
+    "back": "After antibiotic treatment of a second recurrence (the third episode), earlier in patients at high risk of further recurrence, but not to prevent recurrence in severely immunocompromised adults (AGA guideline, 2024; AGA clinical practice update, 2026); the book's own indications start at 3 or more episodes with a failed 6- to 8-week vancomycin taper (p1305).",
+    "questionIds": [],
+    "recallKeys": [
+      "84s:20"
+    ],
+    "fromRecall": true,
+    "anchor": "p1305",
+    "page": 1305
+  },
+  {
+    "id": "ch64-study-16",
+    "chapter": "64",
+    "front": "Which variables did and did not correlate with CTE stage in the donated brains?",
+    "back": "Duration of the football career, years since retirement and age at death correlated with stage; the number of concussions, years of education, lifetime steroid use and position played did not (p1000).",
+    "questionIds": [],
+    "recallKeys": [
+      "64s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p1000",
+    "page": 1000
+  },
+  {
+    "id": "ch64-study-17",
+    "chapter": "64",
+    "front": "What do the 2021 traumatic encephalopathy syndrome (TES) criteria require, and what do they not establish?",
+    "back": "Substantial exposure to repetitive head impacts, core features of cognitive impairment and/or neurobehavioral dysregulation, a progressive course, and features not fully explained by another disorder; a single moderate–severe TBI does not count as exposure. They are research criteria, not a diagnosis of CTE (compare Hazzard CTE clinical diagnosis, p1000; Katz et al., Neurology 2021; Harrison 22e, p3577).",
+    "questionIds": [],
+    "recallKeys": [
+      "64s:17"
+    ],
+    "fromRecall": true,
+    "anchor": "p1000",
+    "page": 1000
+  },
+  {
+    "id": "ch64-study-18",
+    "chapter": "64",
+    "front": "An 82-year-old on apixaban hits her head without loss of consciousness and has no other CT indication. What does current practice advise, and how is apixaban reversed if she bleeds?",
+    "back": "Consider a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it (NICE NG232, 2023). For a factor Xa inhibitor, four-factor prothrombin complex concentrate (25–50 units/kg) restores hemostasis (Harrison 22e, p954); andexanet alfa's US sales ended on 22.12.2025 (FDA, 2025; acute head-injury note beside Hazzard p997).",
+    "questionIds": [],
+    "recallKeys": [
+      "64s:18"
+    ],
+    "fromRecall": true,
+    "anchor": "p997",
+    "page": 997
+  },
+  {
+    "id": "ch64-study-19",
+    "chapter": "64",
+    "front": "Is dexamethasone used for chronic subdural hematoma?",
+    "back": "No. In the Dex-CSDH trial, dexamethasone gave fewer favorable outcomes at 6 months than placebo (83.9% vs 90.3%) and more adverse events, despite fewer repeat operations (Dex-CSDH, N Engl J Med 2020; acute head-injury note beside Hazzard p997).",
+    "questionIds": [],
+    "recallKeys": [
+      "64s:19"
+    ],
+    "fromRecall": true,
+    "anchor": "p997",
+    "page": 997
+  },
+  {
+    "id": "ch36-study-16",
+    "chapter": "36",
+    "front": "Which nipple discharge is pathologic, and how often does it hide cancer in an older woman?",
+    "back": "Spontaneous, single-duct, bloody or serous discharge; the rate of underlying malignancy is approximately 20% in older women without other clinical or imaging findings (about 2% in young women). Most cases are benign intraductal papillomas, but all bloody or recurrent spontaneous discharge needs consultation (p530).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p530",
+    "page": 530
+  },
+  {
+    "id": "ch36-study-17",
+    "chapter": "36",
+    "front": "How is biopsy-confirmed lichen sclerosus treated, in the book and in current practice?",
+    "back": "The book: moderate-strength topical glucocorticoids for at least 4 weeks, then tapering, then a daily or twice-daily emollient; estrogen has little or no effect on it (p532). Current practice: an ultrapotent or potent topical corticosteroid such as clobetasol propionate 0.05% ointment, with emollients, usually daily for about 3 months and then as long-term maintenance, treating active disease even without symptoms (EuroGuiDerm guideline, 2024).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:17"
+    ],
+    "fromRecall": true,
+    "anchor": "p532",
+    "page": 532
+  },
+  {
+    "id": "ch36-study-18",
+    "chapter": "36",
+    "front": "Which vulvar intraepithelial neoplasia is more likely to progress rapidly to invasive cancer?",
+    "back": "HPV-independent (differentiated) VIN, which arises from the chronic inflammation of lichen sclerosus or lichen planus in older women. HPV-associated VIN (vulvar HSIL) of younger women develops slowly and may regress spontaneously (p533).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:18"
+    ],
+    "fromRecall": true,
+    "anchor": "p533",
+    "page": 533
+  },
+  {
+    "id": "ch36-study-19",
+    "chapter": "36",
+    "front": "What is the most important prognostic factor in vulvar cancer?",
+    "back": "The presence or absence of lymph node metastasis: 5-year survival is 91% without nodal metastasis compared with 57% with node-positive disease (p533).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:19"
+    ],
+    "fromRecall": true,
+    "anchor": "p533",
+    "page": 533
+  },
+  {
+    "id": "ch36-study-20",
+    "chapter": "36",
+    "front": "Which microscopy finding is diagnostic of vaginal candidiasis, and which marks bacterial vaginosis?",
+    "back": "Pseudohyphae are diagnostic of candidiasis (thick, white, odorless discharge with vulvar erythema and satellite lesions); clue cells, squamous epithelial cells surrounded by bacteria, mark bacterial vaginosis (thin, gray, malodorous discharge) (p534).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:20"
+    ],
+    "fromRecall": true,
+    "anchor": "p534",
+    "page": 534
+  },
+  {
+    "id": "ch36-study-21",
+    "chapter": "36",
+    "front": "What separates the Estring ring from Femring?",
+    "back": "Estring is a low-dose local ring (about 7.5 micrograms of estradiol a day, replaced every 90 days, serum estradiol below 20 pg/mL); Femring is a systemic vaginal estrogen ring, and the two must not be confused (p534, p536).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:21"
+    ],
+    "fromRecall": true,
+    "anchor": "p534",
+    "page": 534
+  },
+  {
+    "id": "ch36-study-22",
+    "chapter": "36",
+    "front": "Which women keep cervical screening beyond 65?",
+    "back": "Women without adequate negative screening (until the criteria are met), women within 25 years of treatment or regression of CIN 2 or worse, and women with HIV, who continue annual screening indefinitely. A new sexual partner after 65 does not restart screening (p537).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:22"
+    ],
+    "fromRecall": true,
+    "anchor": "p537",
+    "page": 537
+  },
+  {
+    "id": "ch36-study-23",
+    "chapter": "36",
+    "front": "An asymptomatic 72-year-old has a 5-cm simple ovarian cyst and a normal CA-125. What does the book advise, and what changes the plan?",
+    "back": "Repeat transvaginal ultrasound and CA-125 in 3 to 6 months (half of simple cysts under 10 cm resolve). Size 10 cm or more, complex components or a raised CA-125 call for urgent gynecologic consultation (p539). Current practice: a unilateral, unilocular simple cyst of 3 cm or less needs no routine follow-up (RCOG, 2025).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:23"
+    ],
+    "fromRecall": true,
+    "anchor": "p539",
+    "page": 539
+  },
+  {
+    "id": "ch36-study-24",
+    "chapter": "36",
+    "front": "Which risks did systemic hormone therapy raise in the WHI as the chapter reports it?",
+    "back": "Estrogen alone raised stroke (relative risk 1.39); estrogen plus progestin raised coronary events (1.28), breast cancer (1.26) and pulmonary embolism (2.13), with much lower absolute risks in younger, recently menopausal women (p540).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:24"
+    ],
+    "fromRecall": true,
+    "anchor": "p540",
+    "page": 540
+  },
+  {
+    "id": "ch36-study-25",
+    "chapter": "36",
+    "front": "Which nonhormonal drugs treat vasomotor symptoms?",
+    "back": "The book names paroxetine, clonidine and gabapentin, each with significant side effects in older adults, and calls paroxetine the only FDA-approved nonhormonal agent (p540). Current practice: paroxetine mesylate and fezolinetant are FDA-approved, and evidence for clonidine is inconsistent (Harrison 22e, pp3143, 3145).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:25"
+    ],
+    "fromRecall": true,
+    "anchor": "p540",
+    "page": 540
+  },
+  {
+    "id": "ch36-study-26",
+    "chapter": "36",
+    "front": "What are the \"3 Ds\" of a urethral diverticulum, and how often is it malignant?",
+    "back": "Dysuria, dyspareunia and dribbling incontinence, sometimes with recurrent urinary tract infections; malignancy, most often adenocarcinoma, is found in about 6% to 9%, and MRI is the imaging of choice before surgery (p541).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:26"
+    ],
+    "fromRecall": true,
+    "anchor": "p541",
+    "page": 541
+  },
+  {
+    "id": "ch36-study-27",
+    "chapter": "36",
+    "front": "Which pessary suits which stage of prolapse?",
+    "back": "Most women with stage II or III prolapse are fitted with a ring (support) pessary with a diaphragm; stage IV usually requires a space-filling Gellhorn pessary. A large genital hiatus and a short vaginal length predict failed fitting (p545).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:27"
+    ],
+    "fromRecall": true,
+    "anchor": "p545",
+    "page": 545
+  },
+  {
+    "id": "ch36-study-28",
+    "chapter": "36",
+    "front": "How does psoriasis look on the vulva?",
+    "back": "Without the silver scale seen elsewhere, more often simply erythematous, usually in a woman with a personal or family history of psoriasis; in skin folds the plaques stay sharply demarcated but may be moist and unscaled (p532; Harrison 22e, p386).",
+    "questionIds": [],
+    "recallKeys": [
+      "36s:28"
+    ],
+    "fromRecall": true,
+    "anchor": "p532",
+    "page": 532
   }
 ]
