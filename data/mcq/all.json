@@ -9250,7 +9250,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Claudication is reproducible exertional leg pain from inadequate arterial inflow, relieved by rest. The first steps are smoking cessation and walking: after quitting, the risk of amputation becomes exceedingly low and walking distance often improves, and supervised exercise, walking beyond the onset of pain in 30-minute sessions three times a week, increases walking distance by about 50% to 200%. An antiplatelet agent and a high-potency statin reduce cardiovascular events, and cilostazol increases claudication distance. **Revascularization is indicated for claudication that stays disabling or lifestyle-limiting despite conservative treatment; endovascular treatment is the preferred first intervention, and short focal stenoses respond very well to angioplasty and stenting.**\n\nA 78-year-old heavy smoker with severe walking pain but no rest pain or tissue loss has claudication, not a threatened limb. Conservative care comes first, and angioplasty of a short lesion is the right step if it fails.\n\n**A. Quitting smoking is too late.** Reversed: in smokers who stop, PAD progression stabilizes, amputation risk becomes exceedingly low and walking distance often improves; cessation is one of the two most important initial measures, supported by counseling and drug therapy.\n**B. Walk short distances to avoid pain.** Reversed: patients should walk beyond the onset of pain, repeatedly, as long as they can safely tolerate it; walking through the pain does not harm the muscles and increases walking distance.\n**C. Angioplasty for a short lesion after failed conservative care.** Correct: intervention is for disabling symptoms despite exercise and medical therapy, and a short focal stenosis responds very well to endovascular treatment, which has fewer major complications than open surgery, especially in frail patients.\n**D. Surgical revascularization as soon as possible.** Urgent revascularization is for chronic limb-threatening ischemia, with rest pain or tissue loss. In claudication, intervention follows failed conservative care, and endovascular repair is preferred before open surgery.\n\nTrap: severe pain tempts an early operation; claudication severity alone is not limb threat, and supervised exercise often improves walking as much as revascularization.\n\nReference · Hazzard 8e, pp. 1211–1212. Harrison 22e, pp. 2173–2174.",
+    "explanation": "Intermittent claudication is reproducible exertional leg pain from reduced arterial inflow, relieved within 10 minutes of rest. First-line care combines smoking cessation—stabilizing peripheral arterial disease (PAD), making amputation risk exceedingly low, and often improving walking—with supervised exercise (walking past pain onset in repeated bouts, 30 minutes three times weekly, increasing walking distance by 50% to 200%). Medical therapy adds an antiplatelet agent and high-intensity statin (with low-dose rivaroxaban 2.5 mg twice daily plus aspirin reducing cardiovascular and limb events in selected symptomatic patients), plus cilostazol if symptoms persist without heart failure. **Revascularization for claudication is reserved for disabling symptoms despite conservative therapy, with percutaneous endovascular angioplasty preferred initially—especially for short focal stenoses.**\n\nThis 78-year-old heavy smoker has severe walking pain without rest pain or tissue loss, placing him in claudication rather than limb-threatening ischemia; conservative therapy comes first, with short-lesion angioplasty if it fails.\n\n**A. Stopping smoking is too late.** Wrong: quitting at any age stabilizes PAD, markedly lowers amputation risk, and often lengthens walking distance.\n**B. Walk short distances to avoid pain.** Reversed: structured walking requires pushing past pain onset within safe tolerance without muscle harm; rest applies to acute or limb-threatening ischemia.\n**C. Angioplasty of a short stenosis if conservative therapy fails.** Right: short focal stenoses respond very well to angioplasty and stenting after failed exercise and medical therapy, with fewer major complications than open surgery.\n**D. Urgent surgical revascularization.** Wrong: urgent intervention is for chronic limb-threatening ischemia (rest pain, ulcer, or gangrene) or acute limb ischemia.\n\nTrap: severe claudication tempts immediate bypass, yet symptom severity alone is not limb threat—supervised exercise rivals revascularization for walking gains.\n\nReference · Hazzard 8e, pp. 1209, 1211–1212. Harrison 22e, pp. 2173–2174. 2024 ACC/AHA PAD Guideline.",
     "ref": "Hazzard 7e · p. 1217-1218",
     "images": [],
     "topic": 17,
@@ -9268,34 +9268,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Quitting smoking is too late.** Reversed: in smokers who stop, PAD progression stabilizes, amputation risk becomes exceedingly low and walking distance often improves; cessation is one of the two most important initial measures, supported by counseling and drug therapy."
+          "body": ". Stopping smoking is too late.** Wrong: quitting at any age stabilizes PAD, markedly lowers amputation risk, and often lengthens walking distance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Walk short distances to avoid pain.** Reversed: patients should walk beyond the onset of pain, repeatedly, as long as they can safely tolerate it; walking through the pain does not harm the muscles and increases walking distance."
+          "body": ". Walk short distances to avoid pain.** Reversed: structured walking requires pushing past pain onset within safe tolerance without muscle harm; rest applies to acute or limb-threatening ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Angioplasty for a short lesion after failed conservative care.** Correct: intervention is for disabling symptoms despite exercise and medical therapy, and a short focal stenosis responds very well to endovascular treatment, which has fewer major complications than open surgery, especially in frail patients."
+          "body": ". Angioplasty of a short stenosis if conservative therapy fails.** Right: short focal stenoses respond very well to angioplasty and stenting after failed exercise and medical therapy, with fewer major complications than open surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Surgical revascularization as soon as possible.** Urgent revascularization is for chronic limb-threatening ischemia, with rest pain or tissue loss. In claudication, intervention follows failed conservative care, and endovascular repair is preferred before open surgery."
+          "body": ". Urgent surgical revascularization.** Wrong: urgent intervention is for chronic limb-threatening ischemia (rest pain, ulcer, or gangrene) or acute limb ischemia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Claudication is reproducible exertional leg pain from inadequate arterial inflow, relieved by rest. The first steps are smoking cessation and walking: after quitting, the risk of amputation becomes exceedingly low and walking distance often improves, and supervised exercise, walking beyond the onset of pain in 30-minute sessions three times a week, increases walking distance by about 50% to 200%. An antiplatelet agent and a high-potency statin reduce cardiovascular events, and cilostazol increases claudication distance. **Revascularization is indicated for claudication that stays disabling or lifestyle-limiting despite conservative treatment; endovascular treatment is the preferred first intervention, and short focal stenoses respond very well to angioplasty and stenting.**\n\nA 78-year-old heavy smoker with severe walking pain but no rest pain or tissue loss has claudication, not a threatened limb. Conservative care comes first, and angioplasty of a short lesion is the right step if it fails.\n"
+        "text": "Intermittent claudication is reproducible exertional leg pain from reduced arterial inflow, relieved within 10 minutes of rest. First-line care combines smoking cessation—stabilizing peripheral arterial disease (PAD), making amputation risk exceedingly low, and often improving walking—with supervised exercise (walking past pain onset in repeated bouts, 30 minutes three times weekly, increasing walking distance by 50% to 200%). Medical therapy adds an antiplatelet agent and high-intensity statin (with low-dose rivaroxaban 2.5 mg twice daily plus aspirin reducing cardiovascular and limb events in selected symptomatic patients), plus cilostazol if symptoms persist without heart failure. **Revascularization for claudication is reserved for disabling symptoms despite conservative therapy, with percutaneous endovascular angioplasty preferred initially—especially for short focal stenoses.**\n\nThis 78-year-old heavy smoker has severe walking pain without rest pain or tissue loss, placing him in claudication rather than limb-threatening ischemia; conservative therapy comes first, with short-lesion angioplasty if it fails.\n"
       },
       {
         "options": [
@@ -9318,7 +9318,7 @@
         ]
       },
       {
-        "text": "\nTrap: severe pain tempts an early operation; claudication severity alone is not limb threat, and supervised exercise often improves walking as much as revascularization.\n\nReference · Hazzard 8e, pp. 1211–1212. Harrison 22e, pp. 2173–2174."
+        "text": "\nTrap: severe claudication tempts immediate bypass, yet symptom severity alone is not limb threat—supervised exercise rivals revascularization for walking gains.\n\nReference · Hazzard 8e, pp. 1209, 1211–1212. Harrison 22e, pp. 2173–2174. 2024 ACC/AHA PAD Guideline."
       }
     ]
   },
@@ -151040,7 +151040,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Carotid endarterectomy removes plaque through a neck incision, whereas transfemoral carotid artery stenting traverses the aortic arch and crosses the carotid plaque. **Myocardial infarction occurs more frequently with endarterectomy, while perioperative stroke occurs more frequently with transfemoral stenting**, particularly in octogenarians.\n\n**A. More myocardial infarction with endarterectomy and more stroke with transfemoral stenting.** Surgical stress increases myocardial infarction risk during endarterectomy, whereas catheter manipulation across calcified arch and carotid plaque raises perioperative stroke risk with transfemoral stenting.\n**B. More stroke with endarterectomy and more myocardial infarction with transfemoral stenting.** This reverses the comparative complication profile between the two procedures.\n**C. Less myocardial infarction with endarterectomy and less stroke with transfemoral stenting.** Neither procedure has the lower rate for those respective complications.\n**D. Less cranial nerve injury with endarterectomy and less stroke with transfemoral stenting.** Endarterectomy actually carries the highest rate of cranial nerve injury among carotid revascularization techniques (typically with complete recovery), and transfemoral stenting carries a higher perioperative stroke risk.\n\nReference · Hazzard 8e, p. 1214.",
+    "explanation": "Carotid endarterectomy (CEA) removes extracranial bifurcation plaque through a neck incision, whereas transfemoral carotid artery stenting (CAS) navigates catheters across the aortic arch and stenotic plaque. Accepted 30-day stroke-and-death risk is below 6% for symptomatic and below 3% for asymptomatic stenosis. **Carotid endarterectomy carries a higher risk of myocardial infarction (and local cranial nerve injury), whereas transfemoral carotid stenting carries a higher risk of perioperative stroke, particularly in older adults with calcified, remodeled aortic arches.**\n\nIn an 84-year-old with symptomatic carotid stenosis, procedural choice balances surgical cardiac and cranial-nerve stress during endarterectomy against arch-related embolic stroke during transfemoral stenting.\n\n**A. More myocardial infarction with endarterectomy and more stroke with transfemoral stenting.** Right: surgical stress elevates perioperative myocardial infarction (2.3% vs 1.1% at 30 days in randomized comparisons), whereas catheter passage across calcified arches elevates perioperative stroke with transfemoral stenting (4.1% vs 2.3%; 12.4% vs 5.5% 30-day death/stroke at age ≥80).\n**B. More stroke with endarterectomy and more myocardial infarction with transfemoral stenting.** Reversed: transposing these two signature complications misstates both procedures.\n**C. Less myocardial infarction with endarterectomy and less stroke with transfemoral stenting.** Wrong: each procedure carries the higher—not lower—rate of its paired complication.\n**D. Less cranial nerve injury with endarterectomy and less stroke with transfemoral stenting.** Wrong: endarterectomy has the highest cranial nerve injury rate (usually transient), and transfemoral stenting has more stroke; lower cranial nerve injury fits stenting or transcarotid revascularization.\n\nTrap: assuming a minimally invasive stent lowers stroke risk; in octogenarians, arch calcification actually drives higher embolic stroke with transfemoral stenting.\n\nReference · Hazzard 8e, p. 1214. Harrison 22e, p. 3452. ESVS 2023 Carotid Guideline, Tables 20 & 22.",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 17,
@@ -151061,34 +151061,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More myocardial infarction with endarterectomy and more stroke with transfemoral stenting.** Surgical stress increases myocardial infarction risk during endarterectomy, whereas catheter manipulation across calcified arch and carotid plaque raises perioperative stroke risk with transfemoral stenting."
+          "body": ". More myocardial infarction with endarterectomy and more stroke with transfemoral stenting.** Right: surgical stress elevates perioperative myocardial infarction (2.3% vs 1.1% at 30 days in randomized comparisons), whereas catheter passage across calcified arches elevates perioperative stroke with transfemoral stenting (4.1% vs 2.3%; 12.4% vs 5.5% 30-day death/stroke at age ≥80)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More stroke with endarterectomy and more myocardial infarction with transfemoral stenting.** This reverses the comparative complication profile between the two procedures."
+          "body": ". More stroke with endarterectomy and more myocardial infarction with transfemoral stenting.** Reversed: transposing these two signature complications misstates both procedures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less myocardial infarction with endarterectomy and less stroke with transfemoral stenting.** Neither procedure has the lower rate for those respective complications."
+          "body": ". Less myocardial infarction with endarterectomy and less stroke with transfemoral stenting.** Wrong: each procedure carries the higher—not lower—rate of its paired complication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less cranial nerve injury with endarterectomy and less stroke with transfemoral stenting.** Endarterectomy actually carries the highest rate of cranial nerve injury among carotid revascularization techniques (typically with complete recovery), and transfemoral stenting carries a higher perioperative stroke risk."
+          "body": ". Less cranial nerve injury with endarterectomy and less stroke with transfemoral stenting.** Wrong: endarterectomy has the highest cranial nerve injury rate (usually transient), and transfemoral stenting has more stroke; lower cranial nerve injury fits stenting or transcarotid revascularization."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Carotid endarterectomy removes plaque through a neck incision, whereas transfemoral carotid artery stenting traverses the aortic arch and crosses the carotid plaque. **Myocardial infarction occurs more frequently with endarterectomy, while perioperative stroke occurs more frequently with transfemoral stenting**, particularly in octogenarians.\n"
+        "text": "Carotid endarterectomy (CEA) removes extracranial bifurcation plaque through a neck incision, whereas transfemoral carotid artery stenting (CAS) navigates catheters across the aortic arch and stenotic plaque. Accepted 30-day stroke-and-death risk is below 6% for symptomatic and below 3% for asymptomatic stenosis. **Carotid endarterectomy carries a higher risk of myocardial infarction (and local cranial nerve injury), whereas transfemoral carotid stenting carries a higher risk of perioperative stroke, particularly in older adults with calcified, remodeled aortic arches.**\n\nIn an 84-year-old with symptomatic carotid stenosis, procedural choice balances surgical cardiac and cranial-nerve stress during endarterectomy against arch-related embolic stroke during transfemoral stenting.\n"
       },
       {
         "options": [
@@ -151111,7 +151111,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1214."
+        "text": "\nTrap: assuming a minimally invasive stent lowers stroke risk; in octogenarians, arch calcification actually drives higher embolic stroke with transfemoral stenting.\n\nReference · Hazzard 8e, p. 1214. Harrison 22e, p. 3452. ESVS 2023 Carotid Guideline, Tables 20 & 22."
       }
     ]
   },
@@ -151131,7 +151131,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Management of an asymptomatic abdominal aortic aneurysm balances procedural risk against yearly rupture risk. **Maximum vessel diameter is the major determinant of rupture risk and the primary indicator dictating the timing of elective intervention.**\n\n**A. Palpable pulsatile abdominal mass.** Physical examination misses many aneurysms (detecting 76% of aneurysms over 5 cm and only 29% of those 3 to 3.9 cm) and does not establish rupture risk or repair timing.\n**B. Elevated mean arterial pressure.** Elevated mean blood pressure is an independent risk factor for rupture, whereas transient blood pressure increases do not cause rupture; blood pressure does not set the timing for surgical intervention.\n**C. Reduced forced expiratory volume.** Low FEV1 is an independent risk factor for rupture, but it is not the primary measure used to determine rupture risk or schedule elective repair.\n**D. Maximum measured vessel diameter.** Yearly rupture risk correlates directly with aneurysm size (from 0%–0.5% below 4 cm to 30% above 7 cm), and elective repair is generally indicated in good-risk patients above 5 cm in women and 5.5 cm in men.\n\nReference · Hazzard 8e, pp. 1214–1216.",
+    "explanation": "Asymptomatic abdominal aortic aneurysm (AAA) management balances elective repair mortality (1% to 2% for endovascular or open repair) against yearly rupture risk, which rises directly with size: 0%–0.5% below 4.0 cm, 0.5%–1.5% at 4.0–4.9 cm, 1%–11% at 5.0–5.9 cm, 11%–22% at 6.0–6.9 cm, and 30% at ≥7.0 cm. **Maximum vessel diameter is the primary determinant of rupture risk and the main indicator dictating elective repair timing (threshold ≥5.0 cm in women and ≥5.5 cm in men, or rapid growth ≥0.5 cm in 6 months).**\n\nFor an asymptomatic 78-year-old woman under surveillance, serial ultrasound diameter measurements govern both scan intervals and referral for repair.\n\n**A. Palpable pulsatile abdominal mass.** Wrong: palpation misses many aneurysms (76% sensitivity >5 cm; 29% for 3.0–3.9 cm) and cannot quantify rupture risk; it only prompts initial ultrasound.\n**B. Elevated mean arterial pressure.** Wrong: an independent rupture risk factor warranting blood pressure control, not the metric scheduling repair.\n**C. Reduced forced expiratory volume.** Wrong: low FEV1 independently raises rupture risk, yet modifies surgical risk rather than setting repair timing.\n**D. Maximum measured vessel diameter.** Right: aneurysm diameter drives surveillance intervals and elective intervention thresholds, with women repaired earlier (≥5.0 cm) because they rupture at smaller diameters.\n\nTrap: elevated mean pressure and low FEV1 are real independent rupture risk factors, tempting selection when diameter is the primary determinant of repair timing.\n\nReference · Hazzard 8e, pp. 1214–1216, Table 78-2. Harrison 22e, p. 2168. 2022 ACC/AHA Aortic Disease Guideline.\n\nKey note: Hazzard p. 1215 uses exclusive cutoffs (>5.5 cm men, >5 cm women, >7 cm); the 2022 ACC/AHA guideline and Harrison 22e p. 2168 use inclusive thresholds (≥5.5 cm men, ≥5.0 cm women).",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 17,
@@ -151152,34 +151152,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Palpable pulsatile abdominal mass.** Physical examination misses many aneurysms (detecting 76% of aneurysms over 5 cm and only 29% of those 3 to 3.9 cm) and does not establish rupture risk or repair timing."
+          "body": ". Palpable pulsatile abdominal mass.** Wrong: palpation misses many aneurysms (76% sensitivity >5 cm; 29% for 3.0–3.9 cm) and cannot quantify rupture risk; it only prompts initial ultrasound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Elevated mean arterial pressure.** Elevated mean blood pressure is an independent risk factor for rupture, whereas transient blood pressure increases do not cause rupture; blood pressure does not set the timing for surgical intervention."
+          "body": ". Elevated mean arterial pressure.** Wrong: an independent rupture risk factor warranting blood pressure control, not the metric scheduling repair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced forced expiratory volume.** Low FEV1 is an independent risk factor for rupture, but it is not the primary measure used to determine rupture risk or schedule elective repair."
+          "body": ". Reduced forced expiratory volume.** Wrong: low FEV1 independently raises rupture risk, yet modifies surgical risk rather than setting repair timing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Maximum measured vessel diameter.** Yearly rupture risk correlates directly with aneurysm size (from 0%–0.5% below 4 cm to 30% above 7 cm), and elective repair is generally indicated in good-risk patients above 5 cm in women and 5.5 cm in men."
+          "body": ". Maximum measured vessel diameter.** Right: aneurysm diameter drives surveillance intervals and elective intervention thresholds, with women repaired earlier (≥5.0 cm) because they rupture at smaller diameters."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Management of an asymptomatic abdominal aortic aneurysm balances procedural risk against yearly rupture risk. **Maximum vessel diameter is the major determinant of rupture risk and the primary indicator dictating the timing of elective intervention.**\n"
+        "text": "Asymptomatic abdominal aortic aneurysm (AAA) management balances elective repair mortality (1% to 2% for endovascular or open repair) against yearly rupture risk, which rises directly with size: 0%–0.5% below 4.0 cm, 0.5%–1.5% at 4.0–4.9 cm, 1%–11% at 5.0–5.9 cm, 11%–22% at 6.0–6.9 cm, and 30% at ≥7.0 cm. **Maximum vessel diameter is the primary determinant of rupture risk and the main indicator dictating elective repair timing (threshold ≥5.0 cm in women and ≥5.5 cm in men, or rapid growth ≥0.5 cm in 6 months).**\n\nFor an asymptomatic 78-year-old woman under surveillance, serial ultrasound diameter measurements govern both scan intervals and referral for repair.\n"
       },
       {
         "options": [
@@ -151202,7 +151202,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1214–1216."
+        "text": "\nTrap: elevated mean pressure and low FEV1 are real independent rupture risk factors, tempting selection when diameter is the primary determinant of repair timing.\n\nReference · Hazzard 8e, pp. 1214–1216, Table 78-2. Harrison 22e, p. 2168. 2022 ACC/AHA Aortic Disease Guideline.\n\nKey note: Hazzard p. 1215 uses exclusive cutoffs (>5.5 cm men, >5 cm women, >7 cm); the 2022 ACC/AHA guideline and Harrison 22e p. 2168 use inclusive thresholds (≥5.5 cm men, ≥5.0 cm women)."
       }
     ],
     "content_changed": true
@@ -151223,7 +151223,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Scheduled ultrasound surveillance tracks asymptomatic abdominal aortic aneurysms over time, with 12-month intervals for aneurysms measuring 4.0 to 4.9 cm. **Any new symptoms potentially related to the aneurysm should prompt immediate repeat imaging to exclude rapid expansion.**\n\n**A. Consider doxycycline treatment.** A clinical trial evaluating doxycycline to slow the growth of small aneurysms failed to show any benefit.\n**B. Reduce aerobic activity.** Exercise and transient blood pressure increases are not predictors or causes of rupture, so aerobic activities such as walking, jogging, biking, and swimming should be encouraged.\n**C. Repeat imaging for new symptoms.** Symptoms potentially attributable to the aneurysm override routine surveillance intervals because they warrant prompt evaluation for rapid expansion or rupture.\n**D. Prefer MRI as first-line surveillance.** Ultrasound is the preferred surveillance method; due to expense, time, and limited access, MRI should not be first-line imaging and is reserved for patients in whom CT is contraindicated.\n\nReference · Hazzard 8e, pp. 1215–1216.",
+    "explanation": "Asymptomatic small abdominal aortic aneurysms (AAAs) undergo ultrasound surveillance every 3 years for 3.0–3.9 cm, annually for 4.0–4.9 cm in men (4.0–4.4 cm in women), and every 6 months for 5.0–5.4 cm in men (≥4.5 cm in women). Medical care controls smoking and cardiovascular risks while encouraging aerobic exercise, because neither exercise nor transient blood pressure rises trigger rupture. **Any new symptoms potentially attributable to an aneurysm—such as abdominal or back pain—override routine surveillance schedules and require prompt repeat imaging to exclude rapid expansion or impending rupture.**\n\nAn 81-year-old man with a 4.8-cm AAA appropriately undergoes annual ultrasound, stays active without unproven growth-slowing drugs, and needs immediate re-imaging if symptoms emerge.\n\n**A. Consider doxycycline to slow expansion.** Wrong: randomized trial data showed no benefit of doxycycline in slowing small-AAA growth, nor do beta-blockers reduce rupture.\n**B. Reduce aerobic activity.** Reversed: walking, jogging, cycling, and swimming are encouraged because exercise does not trigger AAA rupture; rest applies only to acute symptoms or suspected rupture.\n**C. Repeat imaging if aneurysm-related symptoms develop.** Right: new abdominal, flank, or back pain may herald rapid expansion or impending rupture and mandates urgent repeat imaging regardless of scheduled intervals.\n**D. Prefer MRI as first-line surveillance.** Wrong: ultrasound is preferred; MRI is costly, slower, and less accessible, reserved when ultrasound is inadequate and CT is contraindicated.\n\nTrap: doxycycline (proposed to block matrix metalloproteinases) and avoiding exertion sound plausible mechanistically, yet trials disproved doxycycline and aerobic activity remains safe.\n\nReference · Hazzard 8e, pp. 1215–1216, Table 78-2. Harrison 22e, p. 2168. 2022 ACC/AHA Aortic Disease Guideline.",
     "ref": "Hazzard 8e (marked) · p. 1215, AAA surveillance",
     "images": [],
     "topic": 17,
@@ -151246,34 +151246,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Consider doxycycline treatment.** A clinical trial evaluating doxycycline to slow the growth of small aneurysms failed to show any benefit."
+          "body": ". Consider doxycycline to slow expansion.** Wrong: randomized trial data showed no benefit of doxycycline in slowing small-AAA growth, nor do beta-blockers reduce rupture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce aerobic activity.** Exercise and transient blood pressure increases are not predictors or causes of rupture, so aerobic activities such as walking, jogging, biking, and swimming should be encouraged."
+          "body": ". Reduce aerobic activity.** Reversed: walking, jogging, cycling, and swimming are encouraged because exercise does not trigger AAA rupture; rest applies only to acute symptoms or suspected rupture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat imaging for new symptoms.** Symptoms potentially attributable to the aneurysm override routine surveillance intervals because they warrant prompt evaluation for rapid expansion or rupture."
+          "body": ". Repeat imaging if aneurysm-related symptoms develop.** Right: new abdominal, flank, or back pain may herald rapid expansion or impending rupture and mandates urgent repeat imaging regardless of scheduled intervals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prefer MRI as first-line surveillance.** Ultrasound is the preferred surveillance method; due to expense, time, and limited access, MRI should not be first-line imaging and is reserved for patients in whom CT is contraindicated."
+          "body": ". Prefer MRI as first-line surveillance.** Wrong: ultrasound is preferred; MRI is costly, slower, and less accessible, reserved when ultrasound is inadequate and CT is contraindicated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Scheduled ultrasound surveillance tracks asymptomatic abdominal aortic aneurysms over time, with 12-month intervals for aneurysms measuring 4.0 to 4.9 cm. **Any new symptoms potentially related to the aneurysm should prompt immediate repeat imaging to exclude rapid expansion.**\n"
+        "text": "Asymptomatic small abdominal aortic aneurysms (AAAs) undergo ultrasound surveillance every 3 years for 3.0–3.9 cm, annually for 4.0–4.9 cm in men (4.0–4.4 cm in women), and every 6 months for 5.0–5.4 cm in men (≥4.5 cm in women). Medical care controls smoking and cardiovascular risks while encouraging aerobic exercise, because neither exercise nor transient blood pressure rises trigger rupture. **Any new symptoms potentially attributable to an aneurysm—such as abdominal or back pain—override routine surveillance schedules and require prompt repeat imaging to exclude rapid expansion or impending rupture.**\n\nAn 81-year-old man with a 4.8-cm AAA appropriately undergoes annual ultrasound, stays active without unproven growth-slowing drugs, and needs immediate re-imaging if symptoms emerge.\n"
       },
       {
         "options": [
@@ -151296,7 +151296,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1215–1216."
+        "text": "\nTrap: doxycycline (proposed to block matrix metalloproteinases) and avoiding exertion sound plausible mechanistically, yet trials disproved doxycycline and aerobic activity remains safe.\n\nReference · Hazzard 8e, pp. 1215–1216, Table 78-2. Harrison 22e, p. 2168. 2022 ACC/AHA Aortic Disease Guideline."
       }
     ]
   },
@@ -151316,7 +151316,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Structured ambulation is first-line therapy for symptomatic peripheral arterial disease and increases walking distance on average by 50% to 200% by promoting collateral vessel formation. **Exercise therapy is classically performed by walking beyond the onset of pain as long as safely tolerated in repeated walking trials during 30-minute sessions, three times per week.**\n\n**A. Stop at initial pain onset.** Ending the session when pain first begins omits the stimulus of walking through pain that promotes collateral vessel development.\n**B. Walk beyond pain onset in repeated bouts for 30 minutes, 3 times weekly.** Repeated walking trials past pain onset within safe tolerance during 30-minute sessions three times weekly match the classic exercise protocol and do not harm leg musculature.\n**C. Walk below the pain threshold.** Avoiding claudication discomfort altogether forgoes the exertional stimulus needed to stimulate collateral vessel formation and maximize walking gains.\n**D. Walk past pain onset for 30 minutes without resting.** Exercise therapy uses repeated walking trials with rest rather than a single uninterrupted 30-minute bout past pain onset, keeping exertion within safe tolerance.\n\nReference · Hazzard 8e, p. 1211.",
+    "explanation": "Structured ambulation is first-line therapy for intermittent claudication in peripheral arterial disease (PAD), increasing walking distance by 50% to 200% on average via skeletal muscle metabolic adaptations and improved perfusion efficiency (classically attributed to collateral vessel formation). Walking through claudication discomfort causes no muscle damage, with structured programs progressing to 30 to 45 minutes of active walking at least three times weekly for 12 weeks. **Classic claudication exercise therapy instructs patients to walk beyond pain onset as long as safely tolerated, rest until pain resolves, and repeat walking bouts during 30-minute sessions three times weekly.**\n\nOnce cleared after hip-fracture rehabilitation, this 79-year-old woman on clopidogrel and atorvastatin with severe claudication (15 m, ABI 0.45) should perform repeated intermittent bouts past pain onset within safe tolerance.\n\n**A. Stop at initial pain onset.** Wrong: halting at first discomfort omits the repeated exertional stimulus needed to expand walking capacity; stopping early applies only to cardiac or balance warning signs.\n**B. Walk beyond pain onset in repeated bouts for 30 minutes, 3 times weekly.** Right: intermittent walking into moderate tolerable claudication alternating with rest delivers the repeated exertional stimulus that safely maximizes walking capacity.\n**C. Walk below the pain threshold.** Wrong: pain-free walking fails to deliver the ischemic-recovery stimulus required for maximal walking gains.\n**D. Walk past pain onset for 30 minutes without resting.** Wrong: continuous uninterrupted walking past pain is unsafe and intolerable—especially after hip fracture; brief rest breaks between trials are essential.\n\nTrap: a low ABI (0.45) and prior fracture tempt prescribing pain-free walking, yet intermittent walking into tolerable pain with rest intervals is safe and effective.\n\nReference · Hazzard 8e, p. 1211. Harrison 22e, p. 2174. 2024 ACC/AHA PAD Guideline.",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 17,
@@ -151337,34 +151337,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop at initial pain onset.** Ending the session when pain first begins omits the stimulus of walking through pain that promotes collateral vessel development."
+          "body": ". Stop at initial pain onset.** Wrong: halting at first discomfort omits the repeated exertional stimulus needed to expand walking capacity; stopping early applies only to cardiac or balance warning signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Walk beyond pain onset in repeated bouts for 30 minutes, 3 times weekly.** Repeated walking trials past pain onset within safe tolerance during 30-minute sessions three times weekly match the classic exercise protocol and do not harm leg musculature."
+          "body": ". Walk beyond pain onset in repeated bouts for 30 minutes, 3 times weekly.** Right: intermittent walking into moderate tolerable claudication alternating with rest delivers the repeated exertional stimulus that safely maximizes walking capacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Walk below the pain threshold.** Avoiding claudication discomfort altogether forgoes the exertional stimulus needed to stimulate collateral vessel formation and maximize walking gains."
+          "body": ". Walk below the pain threshold.** Wrong: pain-free walking fails to deliver the ischemic-recovery stimulus required for maximal walking gains."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Walk past pain onset for 30 minutes without resting.** Exercise therapy uses repeated walking trials with rest rather than a single uninterrupted 30-minute bout past pain onset, keeping exertion within safe tolerance."
+          "body": ". Walk past pain onset for 30 minutes without resting.** Wrong: continuous uninterrupted walking past pain is unsafe and intolerable—especially after hip fracture; brief rest breaks between trials are essential."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Structured ambulation is first-line therapy for symptomatic peripheral arterial disease and increases walking distance on average by 50% to 200% by promoting collateral vessel formation. **Exercise therapy is classically performed by walking beyond the onset of pain as long as safely tolerated in repeated walking trials during 30-minute sessions, three times per week.**\n"
+        "text": "Structured ambulation is first-line therapy for intermittent claudication in peripheral arterial disease (PAD), increasing walking distance by 50% to 200% on average via skeletal muscle metabolic adaptations and improved perfusion efficiency (classically attributed to collateral vessel formation). Walking through claudication discomfort causes no muscle damage, with structured programs progressing to 30 to 45 minutes of active walking at least three times weekly for 12 weeks. **Classic claudication exercise therapy instructs patients to walk beyond pain onset as long as safely tolerated, rest until pain resolves, and repeat walking bouts during 30-minute sessions three times weekly.**\n\nOnce cleared after hip-fracture rehabilitation, this 79-year-old woman on clopidogrel and atorvastatin with severe claudication (15 m, ABI 0.45) should perform repeated intermittent bouts past pain onset within safe tolerance.\n"
       },
       {
         "options": [
@@ -151387,7 +151387,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1211."
+        "text": "\nTrap: a low ABI (0.45) and prior fracture tempt prescribing pain-free walking, yet intermittent walking into tolerable pain with rest intervals is safe and effective.\n\nReference · Hazzard 8e, p. 1211. Harrison 22e, p. 2174. 2024 ACC/AHA PAD Guideline."
       }
     ],
     "content_changed": true
@@ -151774,7 +151774,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Pharmacologic management of peripheral arterial disease combines an antiplatelet agent and a high-potency statin for cardiovascular risk reduction, while symptom relief relies first on lifestyle modification and exercise. **For persistent intermittent claudication without heart failure, adding cilostazol is FDA approved and can improve walking distance by up to 50%.**\n\n**A. Add cilostazol.** Cilostazol inhibits smooth muscle cell contraction and platelet aggregation (described in the chapter as a phosphodiesterase II inhibitor [sic — phosphodiesterase III]) and has the strongest evidence for improving claudication walking distance; the chapter advises caution in heart failure (clinically contraindicated in heart failure of any severity).\n**B. Reduce painful walking.** Walking to and through the onset of pain has no adverse effect on leg musculature and instead increases walking distance by promoting collateral vessel formation.\n**C. Prioritize antiplatelet therapy over exercise for walking distance.** Although antiplatelet agents are prescribed for atherosclerotic disease, their maximal gain in walking distance is marginal compared with exercise therapy.\n**D. Obtain invasive angiography initially.** Noninvasive imaging is preferred initially, while conventional digital subtraction angiography is reserved for situations when an intervention is planned.\n\nReference · Hazzard 8e, pp. 1210–1211.",
+    "explanation": "Medical therapy for peripheral arterial disease (PAD) pairs an antiplatelet agent with a high-intensity statin to reduce cardiovascular events, while symptom relief starts with smoking cessation and supervised exercise. Cilostazol—a phosphodiesterase III inhibitor with vasodilator and antiplatelet effects—improves claudication walking distance by up to 50% (40%–60% in clinical trials) and is contraindicated in heart failure of any severity due to excess mortality with oral phosphodiesterase III inhibitors. **For persistent intermittent claudication despite supervised exercise in a patient without heart failure, adding cilostazol is the evidence-based pharmacologic option to increase walking distance.**\n\nThis 80-year-old woman already receives antiplatelet, statin, and exercise therapy, has no heart failure, and has no planned procedure—making cilostazol both indicated and safe.\n\n**A. Add cilostazol.** Right: cilostazol has the strongest drug evidence for lengthening claudication distance and is appropriate here without heart failure; it would be contraindicated in heart failure of any severity.\n**B. Reduce painful walking.** Reversed: walking through claudication pain does not injure leg muscle and improves walking by 50%–200%; rest applies to limb-threatening or acute ischemia.\n**C. Prioritize antiplatelet therapy over exercise for walking distance.** Wrong: antiplatelets prevent myocardial infarction and stroke but add marginal walking distance compared with exercise.\n**D. Obtain invasive angiography initially.** Wrong: noninvasive ABI and duplex come first; catheter angiography is reserved for planned revascularization and should not be performed solely for anatomic assessment.\n\nTrap: antiplatelet therapy is essential in PAD, tempting confusion between cardiovascular protection and symptomatic walking gains—only exercise and cilostazol reliably increase walking distance.\n\nReference · Hazzard 8e, pp. 1210–1211. Harrison 22e, p. 2174. 2024 ACC/AHA PAD Guideline.\n\nKey note: Hazzard p. 1211 misprints cilostazol as a \"phosphodiesterase II inhibitor\" (it inhibits phosphodiesterase III) and advises \"caution\" in heart failure; FDA labeling and the 2024 ACC/AHA guideline (Class 3: Harm) contraindicate it in heart failure of any severity.",
     "ref": "Hazzard 8e, Ch78, p1211. 2024 ACC/AHA Lower Extremity PAD Guideline.",
     "images": [],
     "topic": 17,
@@ -151796,34 +151796,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add cilostazol.** Cilostazol inhibits smooth muscle cell contraction and platelet aggregation (described in the chapter as a phosphodiesterase II inhibitor [sic — phosphodiesterase III]) and has the strongest evidence for improving claudication walking distance; the chapter advises caution in heart failure (clinically contraindicated in heart failure of any severity)."
+          "body": ". Add cilostazol.** Right: cilostazol has the strongest drug evidence for lengthening claudication distance and is appropriate here without heart failure; it would be contraindicated in heart failure of any severity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce painful walking.** Walking to and through the onset of pain has no adverse effect on leg musculature and instead increases walking distance by promoting collateral vessel formation."
+          "body": ". Reduce painful walking.** Reversed: walking through claudication pain does not injure leg muscle and improves walking by 50%–200%; rest applies to limb-threatening or acute ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prioritize antiplatelet therapy over exercise for walking distance.** Although antiplatelet agents are prescribed for atherosclerotic disease, their maximal gain in walking distance is marginal compared with exercise therapy."
+          "body": ". Prioritize antiplatelet therapy over exercise for walking distance.** Wrong: antiplatelets prevent myocardial infarction and stroke but add marginal walking distance compared with exercise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obtain invasive angiography initially.** Noninvasive imaging is preferred initially, while conventional digital subtraction angiography is reserved for situations when an intervention is planned."
+          "body": ". Obtain invasive angiography initially.** Wrong: noninvasive ABI and duplex come first; catheter angiography is reserved for planned revascularization and should not be performed solely for anatomic assessment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Pharmacologic management of peripheral arterial disease combines an antiplatelet agent and a high-potency statin for cardiovascular risk reduction, while symptom relief relies first on lifestyle modification and exercise. **For persistent intermittent claudication without heart failure, adding cilostazol is FDA approved and can improve walking distance by up to 50%.**\n"
+        "text": "Medical therapy for peripheral arterial disease (PAD) pairs an antiplatelet agent with a high-intensity statin to reduce cardiovascular events, while symptom relief starts with smoking cessation and supervised exercise. Cilostazol—a phosphodiesterase III inhibitor with vasodilator and antiplatelet effects—improves claudication walking distance by up to 50% (40%–60% in clinical trials) and is contraindicated in heart failure of any severity due to excess mortality with oral phosphodiesterase III inhibitors. **For persistent intermittent claudication despite supervised exercise in a patient without heart failure, adding cilostazol is the evidence-based pharmacologic option to increase walking distance.**\n\nThis 80-year-old woman already receives antiplatelet, statin, and exercise therapy, has no heart failure, and has no planned procedure—making cilostazol both indicated and safe.\n"
       },
       {
         "options": [
@@ -151846,7 +151846,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1210–1211."
+        "text": "\nTrap: antiplatelet therapy is essential in PAD, tempting confusion between cardiovascular protection and symptomatic walking gains—only exercise and cilostazol reliably increase walking distance.\n\nReference · Hazzard 8e, pp. 1210–1211. Harrison 22e, p. 2174. 2024 ACC/AHA PAD Guideline.\n\nKey note: Hazzard p. 1211 misprints cilostazol as a \"phosphodiesterase II inhibitor\" (it inhibits phosphodiesterase III) and advises \"caution\" in heart failure; FDA labeling and the 2024 ACC/AHA guideline (Class 3: Harm) contraindicate it in heart failure of any severity."
       }
     ],
     "content_changed": true
@@ -152051,7 +152051,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Elective abdominal aortic aneurysm repair in good-risk patients is generally indicated when diameter exceeds 5.5 cm in men (or 5 cm in women), or when rapid expansion occurs. **Expansion greater than 0.50 cm over 6 months is an accepted indication for elective intervention even before the diameter reaches 5.5 cm.**\n\n**A. Diameter of 5.3 cm with 0.2 cm expansion over 6 months.** The diameter remains below the 5.5 cm threshold for men and expansion is within the average growth rate of 0.1 to 0.4 cm per year, so 6-month surveillance applies.\n**B. Diameter of 5.1 cm with 0.7 cm expansion over 24 months.** Growth averages 0.35 cm per year (within the typical 0.1 to 0.4 cm/year range) and diameter is below 5.5 cm, warranting 6-month surveillance.\n**C. Diameter of 4.6 cm with 0.6 cm expansion over 24 months.** Growth averages 0.3 cm per year and diameter lies in the 4.0 to 4.9 cm range, which calls for 12-month surveillance.\n**D. Diameter of 4.9 cm with 0.6 cm expansion over 6 months.** Expansion exceeds 0.50 cm within 6 months, meeting the rapid-expansion criterion for elective repair.\n\nReference · Hazzard 8e, pp. 1215–1216.",
+    "explanation": "Abdominal aortic aneurysms (AAAs) expand at an average of 0.1 to 0.4 cm per year. Elective repair in good surgical candidates is indicated for diameter ≥5.5 cm in men (≥5.0 cm in women), aneurysm-related symptoms, or rapid growth. **Rapid AAA expansion exceeding 0.50 cm over 6 months (≥0.5 cm in 6 months or ≥1.0 cm per year in guidelines) is an accepted indication for elective repair even below 5.5 cm.**\n\nBecause all four measurements in this 85-year-old surgical candidate stay below 5.5 cm, calculating growth rate per 6 months identifies which aneurysm crosses the rapid-expansion threshold.\n\n**A. 5.3 cm with 0.2 cm growth over 6 months.** Wrong: below 5.5 cm with 0.4 cm/year growth (average range), warranting 6-month surveillance; repair would apply at ≥5.5 cm.\n**B. 5.1 cm with 0.7 cm growth over 24 months.** Wrong: averages 0.35 cm/year and stays in the 5.0–5.4 cm surveillance band (ultrasound every 6 months).\n**C. 4.6 cm with 0.6 cm growth over 24 months.** Wrong: averages 0.3 cm/year in the 4.0–4.9 cm band (annual ultrasound in men).\n**D. 4.9 cm with 0.6 cm growth over 6 months.** Right: 0.6 cm expansion within 6 months exceeds the 0.50 cm/6-month rapid-growth criterion, justifying elective repair despite diameter under 5.5 cm.\n\nTrap: larger raw diameters (5.3 cm) or larger 24-month totals (0.7 cm) distract from checking 6-month growth velocity.\n\nReference · Hazzard 8e, pp. 1215–1216, Table 78-2. 2022 ACC/AHA Aortic Disease Guideline.\n\nKey note: Hazzard p. 1215 states \"greater than 5.5 cm\" and \"greater than 0.50 cm in 6 months\"; the 2022 ACC/AHA guideline uses inclusive cutoffs (≥5.5 cm men, ≥5.0 cm women, ≥0.5 cm in 6 months or ≥1.0 cm/year).",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 17,
@@ -152072,34 +152072,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diameter of 5.3 cm with 0.2 cm expansion over 6 months.** The diameter remains below the 5.5 cm threshold for men and expansion is within the average growth rate of 0.1 to 0.4 cm per year, so 6-month surveillance applies."
+          "body": ". 5.3 cm with 0.2 cm growth over 6 months.** Wrong: below 5.5 cm with 0.4 cm/year growth (average range), warranting 6-month surveillance; repair would apply at ≥5.5 cm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Diameter of 5.1 cm with 0.7 cm expansion over 24 months.** Growth averages 0.35 cm per year (within the typical 0.1 to 0.4 cm/year range) and diameter is below 5.5 cm, warranting 6-month surveillance."
+          "body": ". 5.1 cm with 0.7 cm growth over 24 months.** Wrong: averages 0.35 cm/year and stays in the 5.0–5.4 cm surveillance band (ultrasound every 6 months)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Diameter of 4.6 cm with 0.6 cm expansion over 24 months.** Growth averages 0.3 cm per year and diameter lies in the 4.0 to 4.9 cm range, which calls for 12-month surveillance."
+          "body": ". 4.6 cm with 0.6 cm growth over 24 months.** Wrong: averages 0.3 cm/year in the 4.0–4.9 cm band (annual ultrasound in men)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Diameter of 4.9 cm with 0.6 cm expansion over 6 months.** Expansion exceeds 0.50 cm within 6 months, meeting the rapid-expansion criterion for elective repair."
+          "body": ". 4.9 cm with 0.6 cm growth over 6 months.** Right: 0.6 cm expansion within 6 months exceeds the 0.50 cm/6-month rapid-growth criterion, justifying elective repair despite diameter under 5.5 cm."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Elective abdominal aortic aneurysm repair in good-risk patients is generally indicated when diameter exceeds 5.5 cm in men (or 5 cm in women), or when rapid expansion occurs. **Expansion greater than 0.50 cm over 6 months is an accepted indication for elective intervention even before the diameter reaches 5.5 cm.**\n"
+        "text": "Abdominal aortic aneurysms (AAAs) expand at an average of 0.1 to 0.4 cm per year. Elective repair in good surgical candidates is indicated for diameter ≥5.5 cm in men (≥5.0 cm in women), aneurysm-related symptoms, or rapid growth. **Rapid AAA expansion exceeding 0.50 cm over 6 months (≥0.5 cm in 6 months or ≥1.0 cm per year in guidelines) is an accepted indication for elective repair even below 5.5 cm.**\n\nBecause all four measurements in this 85-year-old surgical candidate stay below 5.5 cm, calculating growth rate per 6 months identifies which aneurysm crosses the rapid-expansion threshold.\n"
       },
       {
         "options": [
@@ -152122,7 +152122,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1215–1216."
+        "text": "\nTrap: larger raw diameters (5.3 cm) or larger 24-month totals (0.7 cm) distract from checking 6-month growth velocity.\n\nReference · Hazzard 8e, pp. 1215–1216, Table 78-2. 2022 ACC/AHA Aortic Disease Guideline.\n\nKey note: Hazzard p. 1215 states \"greater than 5.5 cm\" and \"greater than 0.50 cm in 6 months\"; the 2022 ACC/AHA guideline uses inclusive cutoffs (≥5.5 cm men, ≥5.0 cm women, ≥0.5 cm in 6 months or ≥1.0 cm/year)."
       }
     ],
     "content_changed": true
@@ -152234,7 +152234,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Although carotid artery stenting is less invasive, natural aortic arch remodeling and calcific lesions make transfemoral catheter passage anatomically challenging in older adults. **Carotid endarterectomy is generally preferred in patients older than 80 years because transfemoral carotid stenting carries a higher risk of perioperative stroke in this age group.**\n\n**A. Higher risk of cranial nerve injury.** Carotid endarterectomy, not stenting, carries the highest rate of cranial nerve injury among carotid revascularization techniques, though complete recovery is typical.\n**B. Higher risk of myocardial infarction.** Myocardial infarction risk is higher with carotid endarterectomy than with transfemoral stenting.\n**C. Higher risk of perioperative stroke.** Multiple studies document increased perioperative stroke rates with transfemoral stenting in octogenarians and older patients, explaining why endarterectomy is generally preferred above age 80.\n**D. Contraindicated in coronary artery disease.** Significant coronary artery disease and congestive heart failure are actually listed as specific indications for considering carotid artery stenting.\n\nReference · Hazzard 8e, p. 1214.",
+    "explanation": "Carotid artery stenting (CAS) has specific indications—prior neck radiation, prior carotid or neck surgery, contralateral vocal cord injury, significant coronary artery disease (CAD), or congestive heart failure. Yet age-related aortic arch remodeling and calcification make transfemoral catheter navigation hazardous, and randomized trials show markedly higher 30-day death/stroke with transfemoral stenting in older adults (12.4% vs 5.5% with endarterectomy at age ≥80). **Carotid endarterectomy (CEA) is generally preferred over transfemoral stenting in patients older than 80 years because transfemoral stenting carries a higher risk of perioperative stroke.**\n\nAlthough this 81-year-old man has CAD—a factor that can favor stenting in younger high-risk patients—his age above 80 makes transfemoral perioperative stroke the decisive hazard favoring endarterectomy.\n\n**A. Higher risk of cranial nerve injury.** Reversed: endarterectomy carries the highest cranial nerve injury rate (typically transient), whereas stenting avoids neck nerve dissection.\n**B. Higher risk of myocardial infarction.** Reversed: myocardial infarction is higher with endarterectomy than with transfemoral stenting, which is why stenting is considered in younger patients with severe CAD.\n**C. Higher risk of perioperative stroke.** Right: arch calcification and catheter manipulation drive elevated perioperative stroke rates with transfemoral stenting in octogenarians.\n**D. Contraindicated in coronary artery disease.** Reversed: significant CAD and heart failure are indications to consider stenting, not contraindications, though advanced age still shifts preference to endarterectomy.\n\nTrap: coexisting CAD makes CAD contraindication or stent-related MI tempting, yet CAD favors stenting while age over 80 favors endarterectomy because of stroke.\n\nReference · Hazzard 8e, p. 1214. Harrison 22e, p. 3452. ESVS 2023 Carotid Guideline, Rec 42 & Table 22.\n\nKey note: Hazzard p. 1214 cites age >80 years for preferring CEA over transfemoral CAS; ESVS 2023 (Rec 42, Class I A) extends this preference to symptomatic patients aged ≥70 years.",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 38,
@@ -152255,34 +152255,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Higher risk of cranial nerve injury.** Carotid endarterectomy, not stenting, carries the highest rate of cranial nerve injury among carotid revascularization techniques, though complete recovery is typical."
+          "body": ". Higher risk of cranial nerve injury.** Reversed: endarterectomy carries the highest cranial nerve injury rate (typically transient), whereas stenting avoids neck nerve dissection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Higher risk of myocardial infarction.** Myocardial infarction risk is higher with carotid endarterectomy than with transfemoral stenting."
+          "body": ". Higher risk of myocardial infarction.** Reversed: myocardial infarction is higher with endarterectomy than with transfemoral stenting, which is why stenting is considered in younger patients with severe CAD."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Higher risk of perioperative stroke.** Multiple studies document increased perioperative stroke rates with transfemoral stenting in octogenarians and older patients, explaining why endarterectomy is generally preferred above age 80."
+          "body": ". Higher risk of perioperative stroke.** Right: arch calcification and catheter manipulation drive elevated perioperative stroke rates with transfemoral stenting in octogenarians."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Contraindicated in coronary artery disease.** Significant coronary artery disease and congestive heart failure are actually listed as specific indications for considering carotid artery stenting."
+          "body": ". Contraindicated in coronary artery disease.** Reversed: significant CAD and heart failure are indications to consider stenting, not contraindications, though advanced age still shifts preference to endarterectomy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Although carotid artery stenting is less invasive, natural aortic arch remodeling and calcific lesions make transfemoral catheter passage anatomically challenging in older adults. **Carotid endarterectomy is generally preferred in patients older than 80 years because transfemoral carotid stenting carries a higher risk of perioperative stroke in this age group.**\n"
+        "text": "Carotid artery stenting (CAS) has specific indications—prior neck radiation, prior carotid or neck surgery, contralateral vocal cord injury, significant coronary artery disease (CAD), or congestive heart failure. Yet age-related aortic arch remodeling and calcification make transfemoral catheter navigation hazardous, and randomized trials show markedly higher 30-day death/stroke with transfemoral stenting in older adults (12.4% vs 5.5% with endarterectomy at age ≥80). **Carotid endarterectomy (CEA) is generally preferred over transfemoral stenting in patients older than 80 years because transfemoral stenting carries a higher risk of perioperative stroke.**\n\nAlthough this 81-year-old man has CAD—a factor that can favor stenting in younger high-risk patients—his age above 80 makes transfemoral perioperative stroke the decisive hazard favoring endarterectomy.\n"
       },
       {
         "options": [
@@ -152305,7 +152305,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1214."
+        "text": "\nTrap: coexisting CAD makes CAD contraindication or stent-related MI tempting, yet CAD favors stenting while age over 80 favors endarterectomy because of stroke.\n\nReference · Hazzard 8e, p. 1214. Harrison 22e, p. 3452. ESVS 2023 Carotid Guideline, Rec 42 & Table 22.\n\nKey note: Hazzard p. 1214 cites age >80 years for preferring CEA over transfemoral CAS; ESVS 2023 (Rec 42, Class I A) extends this preference to symptomatic patients aged ≥70 years."
       }
     ],
     "content_changed": true
@@ -152326,7 +152326,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Ischemic rest pain is severe pain occurring without exertion when perfusion falls below baseline tissue needs. **After lower-extremity bypass surgery, new rest pain requires prompt evaluation for decreased arterial inflow**, along with neuromotor foot assessment because foot viability is determined by retention of muscular and neurologic function rather than pulses alone.\n\n**A. Increased arterial inflow to the painful tissue.** Restored arterial inflow improves tissue oxygenation rather than causing ischemic rest pain.\n**B. Decreased arterial inflow to the painful tissue.** Rest pain is defined as severe ischemic pain due to insufficient arterial inflow, making evaluation for graft failure or acute limb ischemia essential before diagnosing neuropathy.\n**C. Increased oxygen delivery to muscles at rest.** Greater oxygen delivery relieves ischemia and would not account for new ischemic pain at rest.\n**D. Decreased oxygen demand by muscles at rest.** Lower resting muscle demand typically relieves exertional claudication; pain persisting at rest points to critically reduced arterial supply.\n\nReference · Hazzard 8e, pp. 1210–1212.",
+    "explanation": "Ischemic rest pain is severe distal foot pain occurring without exertion when resting arterial perfusion cannot meet basal tissue metabolic needs, indicating chronic limb-threatening ischemia or acute limb ischemia. After lower-extremity arterial bypass, graft thrombosis or progressive inflow failure can abruptly trigger rest pain, coolness, pallor, numbness, or weakness. **New rest pain after arterial bypass must first be evaluated for decreased arterial inflow (graft occlusion or critical ischemia), alongside neuromotor foot testing because limb viability depends on retained motor and sensory function rather than pulses alone.**\n\nIn a 79-year-old woman after bypass for PAD, labeling new resting foot pain as neuropathic without excluding graft occlusion risks irreversible limb loss.\n\n**A. Increased arterial inflow to the painful tissue.** Reversed: restored inflow relieves ischemia rather than causing ischemic rest pain; hyperemia causes warmth or edema, not severe rest ischemia.\n**B. Decreased arterial inflow to the painful tissue.** Right: insufficient arterial inflow defines ischemic rest pain and warrants urgent vascular and Doppler assessment for bypass failure.\n**C. Increased oxygen delivery to muscles at rest.** Wrong: higher oxygen delivery relieves ischemia and cannot explain resting ischemic pain.\n**D. Decreased oxygen demand by muscles at rest.** Wrong: lower resting demand relieves exertional claudication; pain persisting at rest proves arterial supply has fallen below basal needs.\n\nTrap: empiric neuropathic analgesics for postoperative foot pain delay urgent revascularization of an occluded bypass graft.\n\nReference · Hazzard 8e, pp. 1210, 1212. Harrison 22e, pp. 2172, 2175.",
     "ref": "Hazzard Ch 78 — PERIPHERAL VASCULAR DISEASE",
     "images": [],
     "topic": 14,
@@ -152347,34 +152347,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased arterial inflow to the painful tissue.** Restored arterial inflow improves tissue oxygenation rather than causing ischemic rest pain."
+          "body": ". Increased arterial inflow to the painful tissue.** Reversed: restored inflow relieves ischemia rather than causing ischemic rest pain; hyperemia causes warmth or edema, not severe rest ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Decreased arterial inflow to the painful tissue.** Rest pain is defined as severe ischemic pain due to insufficient arterial inflow, making evaluation for graft failure or acute limb ischemia essential before diagnosing neuropathy."
+          "body": ". Decreased arterial inflow to the painful tissue.** Right: insufficient arterial inflow defines ischemic rest pain and warrants urgent vascular and Doppler assessment for bypass failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increased oxygen delivery to muscles at rest.** Greater oxygen delivery relieves ischemia and would not account for new ischemic pain at rest."
+          "body": ". Increased oxygen delivery to muscles at rest.** Wrong: higher oxygen delivery relieves ischemia and cannot explain resting ischemic pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Decreased oxygen demand by muscles at rest.** Lower resting muscle demand typically relieves exertional claudication; pain persisting at rest points to critically reduced arterial supply."
+          "body": ". Decreased oxygen demand by muscles at rest.** Wrong: lower resting demand relieves exertional claudication; pain persisting at rest proves arterial supply has fallen below basal needs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Ischemic rest pain is severe pain occurring without exertion when perfusion falls below baseline tissue needs. **After lower-extremity bypass surgery, new rest pain requires prompt evaluation for decreased arterial inflow**, along with neuromotor foot assessment because foot viability is determined by retention of muscular and neurologic function rather than pulses alone.\n"
+        "text": "Ischemic rest pain is severe distal foot pain occurring without exertion when resting arterial perfusion cannot meet basal tissue metabolic needs, indicating chronic limb-threatening ischemia or acute limb ischemia. After lower-extremity arterial bypass, graft thrombosis or progressive inflow failure can abruptly trigger rest pain, coolness, pallor, numbness, or weakness. **New rest pain after arterial bypass must first be evaluated for decreased arterial inflow (graft occlusion or critical ischemia), alongside neuromotor foot testing because limb viability depends on retained motor and sensory function rather than pulses alone.**\n\nIn a 79-year-old woman after bypass for PAD, labeling new resting foot pain as neuropathic without excluding graft occlusion risks irreversible limb loss.\n"
       },
       {
         "options": [
@@ -152397,7 +152397,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1210–1212."
+        "text": "\nTrap: empiric neuropathic analgesics for postoperative foot pain delay urgent revascularization of an occluded bypass graft.\n\nReference · Hazzard 8e, pp. 1210, 1212. Harrison 22e, pp. 2172, 2175."
       }
     ]
   },
@@ -192766,7 +192766,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Statin decisions in older adults start from whether atherosclerotic cardiovascular disease (ASCVD) is already present. A previous myocardial infarction, coronary stenting or symptomatic peripheral arterial disease is established ASCVD, and lowering LDL then is well supported by trials whatever the age. Diabetes at ages 40 to 75 is a primary-prevention indication for at least a moderate-intensity statin. **Above age 75 without ASCVD, starting a statin for primary prevention is an individual decision made after discussing risk, benefit and preferences, because randomized evidence in this age group is scant.**\n\nAll four have an LDL of 160 mg/dL. The 89-year-old after infarction and stenting and the 79-year-old with peripheral vascular disease have established ASCVD; the 75-year-old with diabetes is at the upper bound of the diabetic primary-prevention group. The 86-year-old smoker with hypertension has no ASCVD and is past 75, so for him a statin is a shared decision, not a standing indication.\n\n**A. Age 86, hypertension and smoking.** Right: both raise risk, but without established ASCVD and past 75, primary-prevention trials are sparse and a statin is considered after clinical assessment of risk and a discussion of life expectancy and preferences, so he is the one without a clear need.\n**B. Age 89 after infarction and stent.** Coronary disease with a past infarction is secondary prevention; LDL lowering is well supported, and in the immediate post-infarction period high-intensity therapy has benefited older patients. Age 89 adjusts intensity, not the indication.\n**C. Age 75 with controlled diabetes.** Diabetes from 40 to 75 years calls for a moderate-intensity statin, and high-intensity when other ASCVD risk factors are present; the indication rests on diabetes and age band, whatever the glucose control.\n**D. Age 79 with peripheral vascular disease.** Peripheral arterial disease is atherosclerotic disease, and its medical management combines an antiplatelet agent with a high-potency statin.\n\nTrap: age alone tempts excluding the 89-year-old; it is the absence of established ASCVD past 75, not age, that makes the 86-year-old's statin a discussion.\n\nReference · Hazzard 8e, pp. 1141, 1211. Harrison 22e, pp. 3228, 3250.",
+    "explanation": "Statin decisions in older adults depend on whether established atherosclerotic cardiovascular disease (ASCVD) or diabetes is present. Prior myocardial infarction with stenting and peripheral vascular disease (PVD/PAD) are established ASCVD requiring secondary-prevention statin therapy regardless of age. Diabetes at ages 40 to 75 warrants at least moderate-intensity statin therapy (high-intensity with added risk factors) irrespective of glycemic control. **Past age 75 without established ASCVD, primary-prevention statin evidence is insufficient at age 76 and older, making initiation an individualized shared decision rather than a standing indication.**\n\nAll four independent adults have LDL cholesterol of 160 mg/dL (4.14 mmol/L): two have established ASCVD and one is within the 40–75 diabetic band, leaving the 86-year-old smoker with hypertension as the sole patient without a clear standing statin indication.\n\n**A. Age 86 with hypertension and smoking.** Right: without established ASCVD past age 75, primary-prevention benefit is uncertain and requires weighing life expectancy, preferences, and pill burden; a statin would be clearly indicated if ASCVD were present.\n**B. Age 89 after myocardial infarction and stenting.** Wrong: established coronary disease warrants secondary-prevention statin therapy regardless of age, adjusting dose for tolerability.\n**C. Age 75 with controlled diabetes.** Wrong: diabetes aged 40–75 confers a clear primary-prevention statin indication regardless of glucose control.\n**D. Age 79 with peripheral vascular disease.** Wrong: PAD/PVD is established ASCVD requiring an antiplatelet agent plus a high-potency statin.\n\nTrap: age 89 tempts excluding the oldest patient, yet secondary prevention after myocardial infarction overrides age—it is primary prevention past 75 that lacks a routine indication.\n\nReference · Hazzard 8e, pp. 1141, 1211. Harrison 22e, pp. 3228, 3250–3251. USPSTF 2022 Statin Statement; 2026 ACC/AHA Dyslipidemia Guideline.",
     "ref": "GRS — Cardiovascular Disease",
     "images": [],
     "topic": 17,
@@ -192783,34 +192783,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age 86, hypertension and smoking.** Right: both raise risk, but without established ASCVD and past 75, primary-prevention trials are sparse and a statin is considered after clinical assessment of risk and a discussion of life expectancy and preferences, so he is the one without a clear need."
+          "body": ". Age 86 with hypertension and smoking.** Right: without established ASCVD past age 75, primary-prevention benefit is uncertain and requires weighing life expectancy, preferences, and pill burden; a statin would be clearly indicated if ASCVD were present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Age 89 after infarction and stent.** Coronary disease with a past infarction is secondary prevention; LDL lowering is well supported, and in the immediate post-infarction period high-intensity therapy has benefited older patients. Age 89 adjusts intensity, not the indication."
+          "body": ". Age 89 after myocardial infarction and stenting.** Wrong: established coronary disease warrants secondary-prevention statin therapy regardless of age, adjusting dose for tolerability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Age 75 with controlled diabetes.** Diabetes from 40 to 75 years calls for a moderate-intensity statin, and high-intensity when other ASCVD risk factors are present; the indication rests on diabetes and age band, whatever the glucose control."
+          "body": ". Age 75 with controlled diabetes.** Wrong: diabetes aged 40–75 confers a clear primary-prevention statin indication regardless of glucose control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Age 79 with peripheral vascular disease.** Peripheral arterial disease is atherosclerotic disease, and its medical management combines an antiplatelet agent with a high-potency statin."
+          "body": ". Age 79 with peripheral vascular disease.** Wrong: PAD/PVD is established ASCVD requiring an antiplatelet agent plus a high-potency statin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Statin decisions in older adults start from whether atherosclerotic cardiovascular disease (ASCVD) is already present. A previous myocardial infarction, coronary stenting or symptomatic peripheral arterial disease is established ASCVD, and lowering LDL then is well supported by trials whatever the age. Diabetes at ages 40 to 75 is a primary-prevention indication for at least a moderate-intensity statin. **Above age 75 without ASCVD, starting a statin for primary prevention is an individual decision made after discussing risk, benefit and preferences, because randomized evidence in this age group is scant.**\n\nAll four have an LDL of 160 mg/dL. The 89-year-old after infarction and stenting and the 79-year-old with peripheral vascular disease have established ASCVD; the 75-year-old with diabetes is at the upper bound of the diabetic primary-prevention group. The 86-year-old smoker with hypertension has no ASCVD and is past 75, so for him a statin is a shared decision, not a standing indication.\n"
+        "text": "Statin decisions in older adults depend on whether established atherosclerotic cardiovascular disease (ASCVD) or diabetes is present. Prior myocardial infarction with stenting and peripheral vascular disease (PVD/PAD) are established ASCVD requiring secondary-prevention statin therapy regardless of age. Diabetes at ages 40 to 75 warrants at least moderate-intensity statin therapy (high-intensity with added risk factors) irrespective of glycemic control. **Past age 75 without established ASCVD, primary-prevention statin evidence is insufficient at age 76 and older, making initiation an individualized shared decision rather than a standing indication.**\n\nAll four independent adults have LDL cholesterol of 160 mg/dL (4.14 mmol/L): two have established ASCVD and one is within the 40–75 diabetic band, leaving the 86-year-old smoker with hypertension as the sole patient without a clear standing statin indication.\n"
       },
       {
         "options": [
@@ -192833,7 +192833,7 @@
         ]
       },
       {
-        "text": "\nTrap: age alone tempts excluding the 89-year-old; it is the absence of established ASCVD past 75, not age, that makes the 86-year-old's statin a discussion.\n\nReference · Hazzard 8e, pp. 1141, 1211. Harrison 22e, pp. 3228, 3250."
+        "text": "\nTrap: age 89 tempts excluding the oldest patient, yet secondary prevention after myocardial infarction overrides age—it is primary prevention past 75 that lacks a routine indication.\n\nReference · Hazzard 8e, pp. 1141, 1211. Harrison 22e, pp. 3228, 3250–3251. USPSTF 2022 Statin Statement; 2026 ACC/AHA Dyslipidemia Guideline."
       }
     ]
   },
@@ -193752,7 +193752,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "A carotid stenosis is symptomatic when neurologic symptoms (unilateral weakness, paresthesias, aphasia, dysarthria, amaurosis fugax, a documented transient ischemic attack or stroke) occur with obstruction of 50% or more of the corresponding carotid artery. Every patient starts with maximal medical therapy. Medical management alone is advised below 50%; intervention is recommended for symptomatic stenosis of 70% or more in centers with excellent outcomes and with a life expectancy over 5 years; symptomatic 50% to 69% calls for careful risk-benefit analysis, with intervention supported only in centers with excellent perioperative outcomes. **In symptomatic 50% to 69% stenosis, medical therapy is the base, and endarterectomy is added only after careful risk-benefit analysis, at a center with excellent perioperative results, in a patient expected to live long enough to benefit.**\n\nA TIA with 50% right internal carotid stenosis is the symptomatic 50% to 69% gray zone. Frailty and diabetic nephropathy shrink the benefit of surgery (less pronounced in older, frail patients, particularly with renal failure), and patients should be expected to live 4 to 5 years after treatment. Medical therapy, endarterectomy after that analysis, and a decision tied to life expectancy are parts of one approach.\n\n**A. Medical therapy: antiplatelets, statins, diabetes and blood pressure control.** Antiplatelet agents, lipid lowering, smoking cessation, tight blood pressure control (systolic below 120 mm Hg) and optimized diabetes care are the initial management for every carotid patient and the whole treatment if surgery is not chosen; with frailty and renal failure shrinking the surgical benefit, this stands on its own.\n**B. Carotid artery stenting.** Stenting needs a specific indication (prior neck radiation, prior carotid surgery or neck lesions, contralateral vocal cord injury, significant coronary disease, heart failure), none of which she has; in older patients it carries a greater perioperative stroke risk than endarterectomy.\n**C. Carotid endarterectomy.** The gold-standard operation, generally preferred over stenting after 80; for symptomatic 50% to 69% stenosis it is supported in centers with excellent perioperative outcomes (30-day stroke and death risk should stay below 6%).\n**D. The decision depends on life expectancy.** The benefit accrues over time, and anticipated mortality from comorbidities and frailty is a deciding factor; frail patients with renal failure gain less, so her expected survival decides whether surgery is worth its upfront risk.\n\nTrap: stenting sounds gentler for a frail patient, but in older patients it carries more stroke risk than endarterectomy and needs a specific indication.\n\nReference · Hazzard 8e, pp. 1212–1214, Table 78-1. Harrison 22e, p. 3451.\n\nKey note: p. 1213 recommends intervention for symptomatic stenosis of “more than 70%” next to “50% to 69%”, which leaves 70% itself out; NASCET and ECST showed the surgical benefit at stenosis of 70% or more (Harrison 22e p. 3451).",
+    "explanation": "Carotid stenosis is symptomatic when focal ipsilateral retinal or hemispheric events (unilateral weakness, aphasia, amaurosis fugax, transient ischemic attack [TIA], or stroke) accompany ≥50% stenosis. Every patient requires maximal medical therapy (antiplatelet, statin, smoking cessation, blood pressure and diabetes control). Stenosis <50% is managed medically; symptomatic ≥70% (70%–99%) merits intervention when center 30-day stroke/death risk is <6% and expected survival exceeds 5 years (4–5 years minimum), whereas symptomatic 50%–69% requires careful risk-benefit analysis. **In symptomatic 50%–69% stenosis, medical therapy is foundational, and endarterectomy is added selectively only when expected survival and low center risk outweigh frailty and comorbidity hazards.**\n\nThis frail 78-year-old woman with diabetic nephropathy, a TIA, and 50% right internal carotid stenosis sits at the 50%–69% boundary where frailty and renal disease blunt surgical benefit; medical care, selective endarterectomy, and weighing longevity are all valid, leaving stenting inappropriate.\n\n**A. Medical therapy (antiplatelets, statins, diabetes and blood pressure control).** Accepted: mandatory baseline for every carotid patient, and standalone care if frailty precludes surgery.\n**B. Carotid artery stenting.** Wrong: requires specific indications (prior neck radiation/surgery, contralateral vocal cord injury, severe CAD, or CHF) and raises perioperative stroke in older adults.\n**C. Carotid endarterectomy.** Accepted: preferred over stenting for recent (≤14 days) ipsilateral symptomatic 50%–69% stenosis at low-risk centers (<6%).\n**D. Decision depends on life expectancy.** Accepted: stroke benefit accrues over 4–5+ years, and frailty plus renal failure raise competing mortality.\n\nTrap: stenting sounds gentler in frailty, yet causes more stroke in older adults and lacks an indication here.\n\nReference · Hazzard 8e, pp. 1212–1214, Table 78-1. Harrison 22e, p. 3451. ESVS 2023 Carotid Guideline, Rec 40–45.\n\nKey note: Hazzard p. 1213 pairs \"50% to 69%\" with \"more than 70%\", leaving 70% out; Harrison 22e (p. 3451) and ESVS 2023 (Rec 40) classify ≥70% (70%–99%) as severe.",
     "ref": "Hazzard 8e · p. 1213-1214",
     "images": [],
     "topic": 20,
@@ -193780,34 +193780,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Medical therapy: antiplatelets, statins, diabetes and blood pressure control.** Antiplatelet agents, lipid lowering, smoking cessation, tight blood pressure control (systolic below 120 mm Hg) and optimized diabetes care are the initial management for every carotid patient and the whole treatment if surgery is not chosen; with frailty and renal failure shrinking the surgical benefit, this stands on its own."
+          "body": ". Medical therapy (antiplatelets, statins, diabetes and blood pressure control).** Accepted: mandatory baseline for every carotid patient, and standalone care if frailty precludes surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Carotid artery stenting.** Stenting needs a specific indication (prior neck radiation, prior carotid surgery or neck lesions, contralateral vocal cord injury, significant coronary disease, heart failure), none of which she has; in older patients it carries a greater perioperative stroke risk than endarterectomy."
+          "body": ". Carotid artery stenting.** Wrong: requires specific indications (prior neck radiation/surgery, contralateral vocal cord injury, severe CAD, or CHF) and raises perioperative stroke in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Carotid endarterectomy.** The gold-standard operation, generally preferred over stenting after 80; for symptomatic 50% to 69% stenosis it is supported in centers with excellent perioperative outcomes (30-day stroke and death risk should stay below 6%)."
+          "body": ". Carotid endarterectomy.** Accepted: preferred over stenting for recent (≤14 days) ipsilateral symptomatic 50%–69% stenosis at low-risk centers (<6%)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The decision depends on life expectancy.** The benefit accrues over time, and anticipated mortality from comorbidities and frailty is a deciding factor; frail patients with renal failure gain less, so her expected survival decides whether surgery is worth its upfront risk."
+          "body": ". Decision depends on life expectancy.** Accepted: stroke benefit accrues over 4–5+ years, and frailty plus renal failure raise competing mortality."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "A carotid stenosis is symptomatic when neurologic symptoms (unilateral weakness, paresthesias, aphasia, dysarthria, amaurosis fugax, a documented transient ischemic attack or stroke) occur with obstruction of 50% or more of the corresponding carotid artery. Every patient starts with maximal medical therapy. Medical management alone is advised below 50%; intervention is recommended for symptomatic stenosis of 70% or more in centers with excellent outcomes and with a life expectancy over 5 years; symptomatic 50% to 69% calls for careful risk-benefit analysis, with intervention supported only in centers with excellent perioperative outcomes. **In symptomatic 50% to 69% stenosis, medical therapy is the base, and endarterectomy is added only after careful risk-benefit analysis, at a center with excellent perioperative results, in a patient expected to live long enough to benefit.**\n\nA TIA with 50% right internal carotid stenosis is the symptomatic 50% to 69% gray zone. Frailty and diabetic nephropathy shrink the benefit of surgery (less pronounced in older, frail patients, particularly with renal failure), and patients should be expected to live 4 to 5 years after treatment. Medical therapy, endarterectomy after that analysis, and a decision tied to life expectancy are parts of one approach.\n"
+        "text": "Carotid stenosis is symptomatic when focal ipsilateral retinal or hemispheric events (unilateral weakness, aphasia, amaurosis fugax, transient ischemic attack [TIA], or stroke) accompany ≥50% stenosis. Every patient requires maximal medical therapy (antiplatelet, statin, smoking cessation, blood pressure and diabetes control). Stenosis <50% is managed medically; symptomatic ≥70% (70%–99%) merits intervention when center 30-day stroke/death risk is <6% and expected survival exceeds 5 years (4–5 years minimum), whereas symptomatic 50%–69% requires careful risk-benefit analysis. **In symptomatic 50%–69% stenosis, medical therapy is foundational, and endarterectomy is added selectively only when expected survival and low center risk outweigh frailty and comorbidity hazards.**\n\nThis frail 78-year-old woman with diabetic nephropathy, a TIA, and 50% right internal carotid stenosis sits at the 50%–69% boundary where frailty and renal disease blunt surgical benefit; medical care, selective endarterectomy, and weighing longevity are all valid, leaving stenting inappropriate.\n"
       },
       {
         "options": [
@@ -193830,7 +193830,7 @@
         ]
       },
       {
-        "text": "\nTrap: stenting sounds gentler for a frail patient, but in older patients it carries more stroke risk than endarterectomy and needs a specific indication.\n\nReference · Hazzard 8e, pp. 1212–1214, Table 78-1. Harrison 22e, p. 3451.\n\nKey note: p. 1213 recommends intervention for symptomatic stenosis of “more than 70%” next to “50% to 69%”, which leaves 70% itself out; NASCET and ECST showed the surgical benefit at stenosis of 70% or more (Harrison 22e p. 3451)."
+        "text": "\nTrap: stenting sounds gentler in frailty, yet causes more stroke in older adults and lacks an indication here.\n\nReference · Hazzard 8e, pp. 1212–1214, Table 78-1. Harrison 22e, p. 3451. ESVS 2023 Carotid Guideline, Rec 40–45.\n\nKey note: Hazzard p. 1213 pairs \"50% to 69%\" with \"more than 70%\", leaving 70% out; Harrison 22e (p. 3451) and ESVS 2023 (Rec 40) classify ≥70% (70%–99%) as severe."
       }
     ]
   },
@@ -204381,7 +204381,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Intermittent claudication is reproducible exertional leg pain from peripheral artery disease (PAD), relieved by rest. The most important initial management is smoking cessation and continued walking: after stopping smoking, amputation risk becomes very low, progression stabilizes and walking distance often improves. **Structured exercise (walking beyond the onset of pain for as long as safely tolerated, in repeated bouts, about 30 minutes three times a week) increases walking distance by about 50% to 200%, more than any drug.** Supervised exercise therapy is recommended (class I) to improve walking performance, functional status and quality of life.\n\nA heavy smoker with claudication at fixed distances: stopping smoking and training by walking past the pain threshold give the largest gain in walking distance. Antiplatelet and statin therapy belong in his treatment for cardiovascular protection but add little walking.\n\n**A. Two weeks of rest with leg elevation.** Rest relieves an episode but does not train walking capacity; patients are encouraged to walk even with pain, which does not harm the legs and promotes collateral vessel formation.\n**B. Stop smoking and walk beyond the pain threshold.** Exercise training lengthens walking distance in virtually all studies, and stopping smoking stabilizes the disease and often improves walking as well.\n**C. Aspirin with atorvastatin.** An antiplatelet agent and a high-intensity statin are standard medical therapy for PAD, to lower cardiovascular and limb events, but antiplatelet agents give at most a marginal gain in walking distance compared with exercise; cilostazol, the drug with the most data for claudication, increases claudication distance by about 40–60%.\n**D. Full-dose apixaban.** In PAD without another indication such as atrial fibrillation, full-intensity oral anticoagulation should not be used to reduce cardiovascular or limb events (a recommendation of harm), and it does nothing to train walking capacity.\n\nTrap: aspirin and a statin are rightly part of his treatment, so the drug option sounds complete; the question asks what lengthens walking distance most.\n\nReference · Hazzard 8e, p. 1211. Harrison 22e, p. 2174. 2024 ACC/AHA PAD guideline, sections on exercise, antithrombotic and lipid-lowering therapy.",
+    "explanation": "Intermittent claudication causes reproducible leg cramping after a fixed walking distance, relieved within 10 minutes of rest. Smoking cessation stabilizes peripheral arterial disease (PAD), reduces amputation risk to exceedingly low levels, and often improves walking capacity. **Supervised exercise—walking beyond pain onset as safely tolerated in repeated bouts (30 minutes three times weekly)—increases walking distance by 50% to 200%, outperforming any drug.** Systemic therapy (antiplatelet, high-intensity statin, and low-dose rivaroxaban 2.5 mg twice daily plus aspirin in selected patients) prevents cardiovascular and limb events rather than training ambulation.\n\nThis 76-year-old heavy smoker with fixed-distance claudication achieves the largest walking gain from quitting smoking and walking past the pain threshold.\n\n**A. Two weeks of rest with leg elevation.** Wrong: resting causes deconditioning and never lengthens walking distance; elevation helps chronic venous insufficiency, not arterial claudication.\n**B. Smoking cessation and walking beyond the pain threshold.** Right: first-line therapy delivering the greatest sustainable increase in walking distance without injuring leg muscle.\n**C. Aspirin plus atorvastatin.** Wrong: mandatory for cardiovascular risk reduction in PAD, yet yields marginal walking-distance gains compared with exercise; it would be right for preventing infarction or stroke.\n**D. Full-dose apixaban.** Wrong: without another indication such as atrial fibrillation, full-intensity anticoagulation causes bleeding harm without net benefit, should not be used, and does not improve walking.\n\nTrap: aspirin and atorvastatin are genuinely indicated in PAD, making that option look complete, yet smoking cessation plus walking past pain—not preventive drugs—maximizes walking distance.\n\nReference · Hazzard 8e, p. 1211. Harrison 22e, pp. 2173–2174. 2024 ACC/AHA PAD Guideline.",
     "ref": "Hazzard 8e · p. 1211",
     "images": [],
     "topic": 17,
@@ -204407,34 +204407,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Two weeks of rest with leg elevation.** Rest relieves an episode but does not train walking capacity; patients are encouraged to walk even with pain, which does not harm the legs and promotes collateral vessel formation."
+          "body": ". Two weeks of rest with leg elevation.** Wrong: resting causes deconditioning and never lengthens walking distance; elevation helps chronic venous insufficiency, not arterial claudication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop smoking and walk beyond the pain threshold.** Exercise training lengthens walking distance in virtually all studies, and stopping smoking stabilizes the disease and often improves walking as well."
+          "body": ". Smoking cessation and walking beyond the pain threshold.** Right: first-line therapy delivering the greatest sustainable increase in walking distance without injuring leg muscle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aspirin with atorvastatin.** An antiplatelet agent and a high-intensity statin are standard medical therapy for PAD, to lower cardiovascular and limb events, but antiplatelet agents give at most a marginal gain in walking distance compared with exercise; cilostazol, the drug with the most data for claudication, increases claudication distance by about 40–60%."
+          "body": ". Aspirin plus atorvastatin.** Wrong: mandatory for cardiovascular risk reduction in PAD, yet yields marginal walking-distance gains compared with exercise; it would be right for preventing infarction or stroke."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Full-dose apixaban.** In PAD without another indication such as atrial fibrillation, full-intensity oral anticoagulation should not be used to reduce cardiovascular or limb events (a recommendation of harm), and it does nothing to train walking capacity."
+          "body": ". Full-dose apixaban.** Wrong: without another indication such as atrial fibrillation, full-intensity anticoagulation causes bleeding harm without net benefit, should not be used, and does not improve walking."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Intermittent claudication is reproducible exertional leg pain from peripheral artery disease (PAD), relieved by rest. The most important initial management is smoking cessation and continued walking: after stopping smoking, amputation risk becomes very low, progression stabilizes and walking distance often improves. **Structured exercise (walking beyond the onset of pain for as long as safely tolerated, in repeated bouts, about 30 minutes three times a week) increases walking distance by about 50% to 200%, more than any drug.** Supervised exercise therapy is recommended (class I) to improve walking performance, functional status and quality of life.\n\nA heavy smoker with claudication at fixed distances: stopping smoking and training by walking past the pain threshold give the largest gain in walking distance. Antiplatelet and statin therapy belong in his treatment for cardiovascular protection but add little walking.\n"
+        "text": "Intermittent claudication causes reproducible leg cramping after a fixed walking distance, relieved within 10 minutes of rest. Smoking cessation stabilizes peripheral arterial disease (PAD), reduces amputation risk to exceedingly low levels, and often improves walking capacity. **Supervised exercise—walking beyond pain onset as safely tolerated in repeated bouts (30 minutes three times weekly)—increases walking distance by 50% to 200%, outperforming any drug.** Systemic therapy (antiplatelet, high-intensity statin, and low-dose rivaroxaban 2.5 mg twice daily plus aspirin in selected patients) prevents cardiovascular and limb events rather than training ambulation.\n\nThis 76-year-old heavy smoker with fixed-distance claudication achieves the largest walking gain from quitting smoking and walking past the pain threshold.\n"
       },
       {
         "options": [
@@ -204457,7 +204457,7 @@
         ]
       },
       {
-        "text": "\nTrap: aspirin and a statin are rightly part of his treatment, so the drug option sounds complete; the question asks what lengthens walking distance most.\n\nReference · Hazzard 8e, p. 1211. Harrison 22e, p. 2174. 2024 ACC/AHA PAD guideline, sections on exercise, antithrombotic and lipid-lowering therapy."
+        "text": "\nTrap: aspirin and atorvastatin are genuinely indicated in PAD, making that option look complete, yet smoking cessation plus walking past pain—not preventive drugs—maximizes walking distance.\n\nReference · Hazzard 8e, p. 1211. Harrison 22e, pp. 2173–2174. 2024 ACC/AHA PAD Guideline."
       }
     ]
   },
@@ -224424,7 +224424,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Screening men older than 65 years with any smoking history is cost-effective and reduces aneurysm-related mortality. **Abdominal ultrasonography is the recommended initial screening study and preferred surveillance modality** because it is simple, noninvasive, painless, and carries no procedural risk.\n\n**A. Abdominal palpation.** Careful examination detects only 76% of aneurysms larger than 5 cm and 29% of those 3 to 3.9 cm, underscoring why imaging screening is required.\n**B. Abdominal ultrasonography.** Ultrasound is the initial screening study of choice in non-obese patients and accurately measures aortic diameter without contrast or radiation.\n**C. Contrast-enhanced CT angiography.** CTA provides 3D reconstruction key for planning open or endovascular repair, but it exposes patients to contrast dye and radiation; CT is reserved as an alternative when ultrasound is inadequate, and dye is not needed solely to assess presence or size.\n**D. Noncontrast magnetic resonance imaging.** Because of expense, time, and limited access, MRI should not be first-line imaging for abdominal aortic aneurysm and is reserved for patients in whom CT is contraindicated.\n\nReference · Hazzard 8e, p. 1215.",
+    "explanation": "One-time abdominal aortic aneurysm (AAA) screening in men aged 65 to 75 years (≥65 in vascular guidelines) with any smoking history (≥100 lifetime cigarettes) reduces aneurysm-related mortality by 35% to 42% and is cost-effective. AAA is defined as aortic dilation >50% above normal (≥3.0 cm), and most remain silent until rupture. **Abdominal ultrasonography is the initial screening study of choice and preferred surveillance modality because it is noninvasive, painless, near-100% sensitive in non-obese adults, and avoids radiation and contrast.**\n\nThis asymptomatic 68-year-old smoker with normal BMI (24 kg/m²) meets the strongest screening indication and has ideal habitus for ultrasound.\n\n**A. Abdominal palpation.** Wrong: detects only 76% of AAAs >5 cm and 29% of those 3.0–3.9 cm, making it far too insensitive for screening.\n**B. Abdominal ultrasonography.** Right: accurately measures maximal aortic diameter without contrast or radiation for initial screening and routine surveillance.\n**C. Contrast-enhanced CT angiography.** Wrong: carries radiation and iodinated contrast risks; reserved for 3D preoperative repair planning or when severe obesity blocks ultrasound, as dye is unnecessary simply to measure diameter.\n**D. Noncontrast MRI.** Wrong: expensive, time-consuming, and less accessible; reserved when ultrasound is inadequate and CT is contraindicated.\n\nTrap: CT angiography offers superior reproducibility and 3D detail, tempting selection for screening, yet it is reserved for preoperative planning rather than asymptomatic screening.\n\nReference · Hazzard 8e, p. 1215. Harrison 22e, p. 2168. USPSTF 2019 AAA Screening Statement; 2022 ACC/AHA Aortic Disease Guideline.",
     "ref": "USPSTF AAA screening, 2019; Hazzard 8e Ch78, p1215.",
     "images": [],
     "topic": 44,
@@ -224445,34 +224445,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Abdominal palpation.** Careful examination detects only 76% of aneurysms larger than 5 cm and 29% of those 3 to 3.9 cm, underscoring why imaging screening is required."
+          "body": ". Abdominal palpation.** Wrong: detects only 76% of AAAs >5 cm and 29% of those 3.0–3.9 cm, making it far too insensitive for screening."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Abdominal ultrasonography.** Ultrasound is the initial screening study of choice in non-obese patients and accurately measures aortic diameter without contrast or radiation."
+          "body": ". Abdominal ultrasonography.** Right: accurately measures maximal aortic diameter without contrast or radiation for initial screening and routine surveillance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Contrast-enhanced CT angiography.** CTA provides 3D reconstruction key for planning open or endovascular repair, but it exposes patients to contrast dye and radiation; CT is reserved as an alternative when ultrasound is inadequate, and dye is not needed solely to assess presence or size."
+          "body": ". Contrast-enhanced CT angiography.** Wrong: carries radiation and iodinated contrast risks; reserved for 3D preoperative repair planning or when severe obesity blocks ultrasound, as dye is unnecessary simply to measure diameter."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Noncontrast magnetic resonance imaging.** Because of expense, time, and limited access, MRI should not be first-line imaging for abdominal aortic aneurysm and is reserved for patients in whom CT is contraindicated."
+          "body": ". Noncontrast MRI.** Wrong: expensive, time-consuming, and less accessible; reserved when ultrasound is inadequate and CT is contraindicated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Screening men older than 65 years with any smoking history is cost-effective and reduces aneurysm-related mortality. **Abdominal ultrasonography is the recommended initial screening study and preferred surveillance modality** because it is simple, noninvasive, painless, and carries no procedural risk.\n"
+        "text": "One-time abdominal aortic aneurysm (AAA) screening in men aged 65 to 75 years (≥65 in vascular guidelines) with any smoking history (≥100 lifetime cigarettes) reduces aneurysm-related mortality by 35% to 42% and is cost-effective. AAA is defined as aortic dilation >50% above normal (≥3.0 cm), and most remain silent until rupture. **Abdominal ultrasonography is the initial screening study of choice and preferred surveillance modality because it is noninvasive, painless, near-100% sensitive in non-obese adults, and avoids radiation and contrast.**\n\nThis asymptomatic 68-year-old smoker with normal BMI (24 kg/m²) meets the strongest screening indication and has ideal habitus for ultrasound.\n"
       },
       {
         "options": [
@@ -224495,7 +224495,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1215."
+        "text": "\nTrap: CT angiography offers superior reproducibility and 3D detail, tempting selection for screening, yet it is reserved for preoperative planning rather than asymptomatic screening.\n\nReference · Hazzard 8e, p. 1215. Harrison 22e, p. 2168. USPSTF 2019 AAA Screening Statement; 2022 ACC/AHA Aortic Disease Guideline."
       }
     ],
     "content_changed": true
@@ -270770,40 +270770,40 @@
     ],
     "edition": 8,
     "readerReference": "Hazzard 8e · ch. 78 · pp. 1216-1217",
-    "explanation": "Bilateral brown discoloration around the lower shins and ankles suggests chronic venous hypertension, with hemosiderin deposited in the skin.\n\n**Duplex ultrasonography is the gold standard for the initial evaluation of chronic venous insufficiency**: it shows valvular dysfunction, narrowing or dilation of the veins, and venous reflux.\n\n**A. Duplex ultrasonography** — Reflux lasting 0.5 seconds or longer in a superficial venous segment is considered significant. Computed tomography (CT) venography is used when a proximal obstruction, such as extrinsic compression by a tumor, is suspected.\n**B. c-ANCA and p-ANCA** — These antineutrophil cytoplasmic antibody (ANCA) tests help assess selected patients with suspected small-vessel vasculitis. The bilateral stasis pattern gives a direct reason to examine venous flow first.\n**C. Troponin** — Troponin detects myocardial injury. It cannot characterize venous valve competence or explain the distribution of the pigmentation.\n**D. Rheumatology consultation** — Palpable purpura or systemic inflammatory features might justify specialist assessment. Venous duplex answers the question raised by these lower-leg findings.\n\nReference · Hazzard 8e, pp. 1216–1217, chronic venous insufficiency.",
+    "explanation": "Chronic venous insufficiency (CVI) stems from sustained distal venous hypertension—usually from incompetent venous valves (most commonly at the saphenofemoral junction or after deep vein thrombosis) and less commonly from proximal obstruction. Elevated hydrostatic pressure drives red blood cell extravasation into superficial tissues, leaving permanent brown malleolar and gaiter-area hyperpigmentation from hemosiderin deposition, often alongside woody lipodermatosclerosis, stasis dermatitis, and venous ulcers with typical forefoot sparing. **Duplex ultrasonography is the gold standard for initial CVI evaluation, demonstrating vein caliber, obstruction, valve incompetence, and venous reflux (≥0.5 seconds significant in superficial segments).**\n\nThe photograph of this healthy 78-year-old shows classic bilateral reddish-brown gaiter hyperpigmentation over both lower shins and ankles sparing the forefeet—textbook chronic venous stasis—making venous duplex the direct test of choice.\n\n**A. Duplex ultrasonography.** Right: noninvasively detects valvular dysfunction, narrowing or dilation, and pathologic superficial reflux (≥0.5 s); CT venography is reserved for suspected proximal obstruction (extrinsic tumor compression or May-Thurner syndrome).\n**B. c-ANCA and p-ANCA.** Wrong: evaluates small-vessel vasculitis, appropriate for palpable purpura or systemic renal-pulmonary disease rather than symmetric gaiter hemosiderin.\n**C. Troponin levels.** Wrong: detects myocardial injury and has no role in evaluating chronic venous skin changes.\n**D. Rheumatology consultation.** Wrong: unwarranted for classic bilateral venous stasis pigmentation without systemic inflammatory or vasculitic features.\n\nTrap: dramatic bilateral brown-violaceous shin discoloration can mimic vasculitis, tempting ANCA testing or rheumatology referral instead of a simple venous duplex.\n\nReference · Hazzard 8e, pp. 1216–1217. Harrison 22e, pp. 2180–2181.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Duplex ultrasonography** — Reflux lasting 0.5 seconds or longer in a superficial venous segment is considered significant. Computed tomography (CT) venography is used when a proximal obstruction, such as extrinsic compression by a tumor, is suspected."
+          "body": ". Duplex ultrasonography.** Right: noninvasively detects valvular dysfunction, narrowing or dilation, and pathologic superficial reflux (≥0.5 s); CT venography is reserved for suspected proximal obstruction (extrinsic tumor compression or May-Thurner syndrome)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". c-ANCA and p-ANCA** — These antineutrophil cytoplasmic antibody (ANCA) tests help assess selected patients with suspected small-vessel vasculitis. The bilateral stasis pattern gives a direct reason to examine venous flow first."
+          "body": ". c-ANCA and p-ANCA.** Wrong: evaluates small-vessel vasculitis, appropriate for palpable purpura or systemic renal-pulmonary disease rather than symmetric gaiter hemosiderin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Troponin** — Troponin detects myocardial injury. It cannot characterize venous valve competence or explain the distribution of the pigmentation."
+          "body": ". Troponin levels.** Wrong: detects myocardial injury and has no role in evaluating chronic venous skin changes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rheumatology consultation** — Palpable purpura or systemic inflammatory features might justify specialist assessment. Venous duplex answers the question raised by these lower-leg findings."
+          "body": ". Rheumatology consultation.** Wrong: unwarranted for classic bilateral venous stasis pigmentation without systemic inflammatory or vasculitic features."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Bilateral brown discoloration around the lower shins and ankles suggests chronic venous hypertension, with hemosiderin deposited in the skin.\n\n**Duplex ultrasonography is the gold standard for the initial evaluation of chronic venous insufficiency**: it shows valvular dysfunction, narrowing or dilation of the veins, and venous reflux.\n"
+        "text": "Chronic venous insufficiency (CVI) stems from sustained distal venous hypertension—usually from incompetent venous valves (most commonly at the saphenofemoral junction or after deep vein thrombosis) and less commonly from proximal obstruction. Elevated hydrostatic pressure drives red blood cell extravasation into superficial tissues, leaving permanent brown malleolar and gaiter-area hyperpigmentation from hemosiderin deposition, often alongside woody lipodermatosclerosis, stasis dermatitis, and venous ulcers with typical forefoot sparing. **Duplex ultrasonography is the gold standard for initial CVI evaluation, demonstrating vein caliber, obstruction, valve incompetence, and venous reflux (≥0.5 seconds significant in superficial segments).**\n\nThe photograph of this healthy 78-year-old shows classic bilateral reddish-brown gaiter hyperpigmentation over both lower shins and ankles sparing the forefeet—textbook chronic venous stasis—making venous duplex the direct test of choice.\n"
       },
       {
         "options": [
@@ -270826,7 +270826,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1216–1217, chronic venous insufficiency."
+        "text": "\nTrap: dramatic bilateral brown-violaceous shin discoloration can mimic vasculitis, tempting ANCA testing or rheumatology referral instead of a simple venous duplex.\n\nReference · Hazzard 8e, pp. 1216–1217. Harrison 22e, pp. 2180–2181."
       }
     ],
     "sourceOptionOrder": true
