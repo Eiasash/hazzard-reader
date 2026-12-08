@@ -18643,7 +18643,7 @@
     "id": "ch29-study-1",
     "chapter": "29",
     "front": "What should be established before telling an older patient that an operation is likely to be a success?",
-    "back": "Ask which outcomes the patient values, including survival, symptom relief, independent living and quality of life (p399, p404).",
+    "back": "Ask what matters most to the patient—whether survival and tumor control, living independently for as long as possible, preserving specific abilities and quality of life, or prioritizing symptom relief and palliative care, including the option to forgo surgery (p399, p404).",
     "questionIds": [],
     "recallKeys": [
       "29s:1"
@@ -18655,8 +18655,8 @@
   {
     "id": "ch29-study-2",
     "chapter": "29",
-    "front": "Which traditional surgical outcomes can miss a patient's main concern?",
-    "back": "Length of stay, complications and readmission can miss a lasting decline in independence (p399).",
+    "front": "Which traditional surgical outcomes can miss an older patient's main concern?",
+    "back": "Short hospital length of stay, few postoperative complications, and avoidance of 30-day readmission can all miss lasting functional decline, loss of independence, and reduced quality of life over the year or more after surgery (p399).",
     "questionIds": [],
     "recallKeys": [
       "29s:2"
@@ -18668,47 +18668,47 @@
   {
     "id": "ch29-study-3",
     "chapter": "29",
-    "front": "A patient has an acceptable anesthetic score. Which issue still deserves explicit assessment?",
-    "back": "Frailty, which may not correlate with the anesthetic classification and is associated with postoperative morbidity and mortality (p400).",
+    "front": "An older surgical candidate has an acceptable anesthetic physical-status score. Which domain still requires explicit preoperative assessment?",
+    "back": "Frailty (physiological decline and increased vulnerability to stressors). Frailty does not correlate with chronological age and may not correlate with the American Society of Anesthesiologists (ASA) physical status classification score, yet it is a stronger predictor of perioperative morbidity, mortality, prolonged stay, and institutionalization than age alone (pp399–400).",
     "questionIds": [],
     "recallKeys": [
       "29s:3"
     ],
     "fromRecall": true,
-    "anchor": "p400",
-    "page": 400
+    "anchor": "p399",
+    "page": 399
   },
   {
     "id": "ch29-study-4",
     "chapter": "29",
-    "front": "How should age affect consideration of a high-risk operation?",
-    "back": "Discuss physiologic reserve and goals. Appropriately selected older patients can benefit even from high-risk procedures (p400).",
+    "front": "How should advanced chronological age influence consideration of a high-risk operation?",
+    "back": "Chronological age alone is insufficient to predict risk or deny surgery. Evaluate physiologic reserve (frailty) and the patient's goals: appropriately selected older patients undergoing even very high-risk procedures can have good outcomes and benefit from surgery (pp399–400).",
     "questionIds": [],
     "recallKeys": [
       "29s:4"
     ],
     "fromRecall": true,
-    "anchor": "p400",
-    "page": 400
+    "anchor": "p399",
+    "page": 399
   },
   {
     "id": "ch29-study-5",
     "chapter": "29",
-    "front": "Which geriatric events should a surgical team anticipate?",
-    "back": "Delirium, dehydration, falls or fractures, failure to thrive and pressure injury (p400).",
+    "front": "Which five perioperative geriatric events should a surgical team anticipate in hospitalized older adults?",
+    "back": "Delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers (pressure injuries). In a large elective surgical admissions cohort of over 800,000 patients, the most common recorded event was dehydration (1.1%) in adults aged 65 or older and delirium (1.7%) in patients aged 75 or older (pp399–400).",
     "questionIds": [],
     "recallKeys": [
       "29s:5"
     ],
     "fromRecall": true,
-    "anchor": "p400",
-    "page": 400
+    "anchor": "p399",
+    "page": 399
   },
   {
     "id": "ch29-study-6",
     "chapter": "29",
-    "front": "Which outcomes have been associated with geriatric co-management?",
-    "back": "Shorter admissions and fewer complications and deaths with geriatric co-management in the chapter’s general discussion (p399–401).",
+    "front": "Which outcomes have been associated with geriatric co-management in surgical patients?",
+    "back": "Shorter length of stay and lower rates of complications and mortality in the chapter's general synthesis (pp399–401). In a retrospective study of over 1800 patients aged 75 or older undergoing elective cancer surgery, 90-day mortality was 4.3% with geriatric co-management versus 8.9% with surgical-service care alone despite no significant difference in recorded adverse surgical events (p401).",
     "questionIds": [],
     "recallKeys": [
       "29s:6"
@@ -18720,8 +18720,8 @@
   {
     "id": "ch29-study-7",
     "chapter": "29",
-    "front": "What does loss of independence at discharge include?",
-    "back": "Less ability to manage everyday activities or mobility, an increased need for help at home, or discharge to an institution (p401–402).",
+    "front": "What changes define loss of independence (LOI) at hospital discharge?",
+    "back": "Any of three overlapping changes: a decline in activities of daily living (ADLs) (26%), a decline in mobility requiring a new mobility aid (30%), or an increase in care needs (46%: 27.8% needing new supportive services at home and 18.2% discharged to a nonhome destination) (pp401–402).",
     "questionIds": [],
     "recallKeys": [
       "29s:7"
@@ -18733,8 +18733,8 @@
   {
     "id": "ch29-study-8",
     "chapter": "29",
-    "front": "What proportion had loss of independence in the surgical cohort?",
-    "back": "60% overall at discharge (rising from 50% at ages 65–74 to 84% at 85 and older); the estimate belongs to that cohort and time point (p402).",
+    "front": "What proportion of older surgical patients experienced loss of independence at discharge in the geriatric surgery pilot cohort, and how did it vary with age?",
+    "back": "60% overall at discharge (categories overlap, so this is not the sum of components and not permanent nursing-home placement). It rose significantly with age: 50% at ages 65–74, 67% at ages 75–84, and 84% at 85 years and older (p402).",
     "questionIds": [],
     "recallKeys": [
       "29s:8"
@@ -18746,8 +18746,8 @@
   {
     "id": "ch29-study-9",
     "chapter": "29",
-    "front": "How did readmission for another illness affect recovery in SAGES?",
-    "back": "It was associated with delayed functional recovery, as was readmission related to surgery (p401).",
+    "front": "How did hospital readmissions unrelated to the index operation affect functional recovery in the SAGES study?",
+    "back": "Readmissions—whether related to the index surgery or unrelated—were associated with progressive delays in functional recovery over 18 months (36% of participants had 345 unrelated readmissions), likely via repeated delirium, immobilization, sleep deprivation, malnutrition, and psychological stress (p401).",
     "questionIds": [],
     "recallKeys": [
       "29s:9"
@@ -18759,8 +18759,8 @@
   {
     "id": "ch29-study-10",
     "chapter": "29",
-    "front": "What outcome did frailty predict among patients scheduled for outpatient surgery?",
-    "back": "Unplanned admission in the large cohort (p400).",
+    "front": "In the large inpatient and outpatient frailty cohort, what adverse outcome did increasing frailty predict after outpatient surgery?",
+    "back": "Unplanned hospital admission (whereas in inpatient procedures, increasing frailty correlated with major morbidity, readmission, mortality, and facility discharge) (p400).",
     "questionIds": [],
     "recallKeys": [
       "29s:10"
@@ -18772,8 +18772,8 @@
   {
     "id": "ch29-study-11",
     "chapter": "29",
-    "front": "Which postoperative cognitive complication has a potentially preventable component?",
-    "back": "Delirium. Perioperative care adjustments may prevent up to 40% of cases (p402).",
+    "front": "Which common postoperative cognitive complication is substantially preventable with perioperative care adjustments, and by how much?",
+    "back": "Postoperative delirium, the most common surgical complication in older adults (affecting up to 50%), is preventable in up to 40% of patients through relatively simple perioperative care adjustments; do not confuse this prevention proportion with delirium incidence (p402).",
     "questionIds": [],
     "recallKeys": [
       "29s:11"
@@ -18785,8 +18785,8 @@
   {
     "id": "ch29-study-12",
     "chapter": "29",
-    "front": "How certain is the link between delirium and subsequent postoperative cognitive dysfunction?",
-    "back": "They share risk factors, but their longitudinal relationship remains uncertain (p402).",
+    "front": "What is the relationship between postoperative delirium and longer-term postoperative cognitive dysfunction (POCD)?",
+    "back": "They share risk factors and may co-occur, but their longitudinal relationship remains unclear: in one study after major noncardiac surgery, delirium increased POCD risk at 1 month, with no association at 2 and 6 months (p402). Current nomenclature (Evered et al., 2018) groups these under perioperative neurocognitive disorders (delayed neurocognitive recovery up to 30 days; postoperative neurocognitive disorder up to 12 months).",
     "questionIds": [],
     "recallKeys": [
       "29s:12"
@@ -18798,8 +18798,8 @@
   {
     "id": "ch29-study-13",
     "chapter": "29",
-    "front": "Can a person report improved quality of life despite a complication?",
-    "back": "Yes. Some studies describe quality of life above baseline despite complications or functional decline (p402).",
+    "front": "Can an older adult report improved quality of life after surgery even after functional decline or a complication?",
+    "back": "Yes. Studies show postoperative quality of life can equal or exceed the preoperative level even after transient functional decline or complications—for example, in colorectal or gastric cancer surgery at age 75 or older, quality of life recovered to baseline or better by 3 to 6 months even though 24% had ADL decline at 1 month (p402).",
     "questionIds": [],
     "recallKeys": [
       "29s:13"
@@ -18811,21 +18811,21 @@
   {
     "id": "ch29-study-14",
     "chapter": "29",
-    "front": "What can time at home add to a survival estimate?",
-    "back": "It reflects the portion of follow-up the person can actually spend outside hospitals and institutions (p403).",
+    "front": "What patient-centered information does time at home add to a survival estimate after cancer surgery?",
+    "back": "It shows how much of survival is actually spent outside hospitals and institutions: in over 80,000 older cancer-surgery patients, adults spent more than 98% of their time at home over 5 years (highest after breast surgery, lowest after gastrointestinal surgery), though by year 5 half of survivors experienced more than 14 institution days per year (pp402–403).",
     "questionIds": [],
     "recallKeys": [
       "29s:14"
     ],
     "fromRecall": true,
-    "anchor": "p403",
-    "page": 403
+    "anchor": "p402",
+    "page": 402
   },
   {
     "id": "ch29-study-15",
     "chapter": "29",
-    "front": "What information beyond medical diagnoses belongs in preoperative planning?",
-    "back": "Baseline function, cognition, mobility and falls, living arrangements, available caregivers, who can give consent and the patient's goals (p403–404).",
+    "front": "Which six geriatric risk factors were added to the ACS NSQIP Surgical Risk Calculator, and which four geriatric outcomes do they predict?",
+    "back": "Six added predictors from 21 pilot hospitals: living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent, and palliative care on admission. Four predicted postoperative geriatric outcomes: pressure ulcer, delirium, new mobility aid use, and functional decline (p403).",
     "questionIds": [],
     "recallKeys": [
       "29s:15"
@@ -19695,8 +19695,8 @@
   {
     "id": "ch41-study-1",
     "chapter": "41",
-    "front": "Why can adherence to several single-disease guidelines create a problem?",
-    "back": "Combined treatments can interact, impose excessive work and lead to goals or instructions that conflict (p609–610).",
+    "front": "Why can adherence to several single-disease clinical practice guidelines create a clinical problem?",
+    "back": "Combined single-disease recommendations can interact adversely, generate conflicting instructions (such as weight-bearing exercise for osteoporosis versus non-weight-bearing exercise for severe foot disease), and impose an impractical cumulative workload—illustrated by 12 medicines in 19 doses per day across 5 chronic conditions (p609–610).",
     "questionIds": [],
     "recallKeys": [
       "41s:1"
@@ -19708,8 +19708,8 @@
   {
     "id": "ch41-study-2",
     "chapter": "41",
-    "front": "What should be checked before applying trial evidence to a patient with multimorbidity?",
-    "back": "Enrollment criteria, baseline risk, outcomes meaningful to the patient, adverse effects and interactions with other treatments (p611).",
+    "front": "What should a clinician check before applying clinical trial evidence to a patient with multiple chronic conditions?",
+    "back": "Check whether older adults with multiple chronic conditions were enrolled and whether specific conditions (such as chronic renal disease) modified effectiveness or side effects, whether the evidence is strong and measures a patient-important outcome (such as stroke hospitalization or walking distance) rather than a disease marker (such as LDL or FEV1), and how harms, treatment interactions, financial cost, and treatment complexity weigh against benefits (p611).",
     "questionIds": [],
     "recallKeys": [
       "41s:2"
@@ -19721,8 +19721,8 @@
   {
     "id": "ch41-study-3",
     "chapter": "41",
-    "front": "If event risk falls from 2% to 1%, what are the absolute and relative reductions?",
-    "back": "The absolute reduction is 1 percentage point and the relative reduction is 50% (p611).",
+    "front": "If event risk falls from 2% with placebo to 1% with treatment, what are the absolute and relative risk reductions?",
+    "back": "The absolute risk reduction (ARR) is 1% (1 percentage point) and the relative risk reduction (RRR) is 50%; focusing on RRR alone promotes overestimation of treatment effect, so clinicians should ground interpretation in ARR (p611).",
     "questionIds": [],
     "recallKeys": [
       "41s:3"
@@ -19734,8 +19734,8 @@
   {
     "id": "ch41-study-4",
     "chapter": "41",
-    "front": "Why might the trial's absolute benefit differ for another patient?",
-    "back": "Multimorbidity may alter baseline risk and the size of the treatment effect (p611).",
+    "front": "Why might a trial's observed risk reduction differ for a specific patient with multiple chronic conditions?",
+    "back": "The presence of multiple chronic conditions can alter the patient's baseline risk of an outcome and may change the magnitude of the relative risk reduction, while competing risks and limited life expectancy can prevent the patient from realizing a delayed trial benefit (p611–612).",
     "questionIds": [],
     "recallKeys": [
       "41s:4"
@@ -19747,8 +19747,8 @@
   {
     "id": "ch41-study-5",
     "chapter": "41",
-    "front": "What is time to benefit?",
-    "back": "The interval before a treatment's expected benefit appears. Compare that interval with the person's likely health trajectory (p611–613).",
+    "front": "What are time to benefit and time to harm, and how do they guide prescribing?",
+    "back": "Time to benefit is the interval required to achieve an observable, clinically meaningful change in an outcome from a treatment, while time to harm is the interval to observe an adverse effect; if time to benefit (for example, 5 years) exceeds an older adult's likely life expectancy or health trajectory, starting the treatment may not help (p611–613).",
     "questionIds": [],
     "recallKeys": [
       "41s:5"
@@ -19760,8 +19760,8 @@
   {
     "id": "ch41-study-6",
     "chapter": "41",
-    "front": "What are the book's approximate time-to-benefit examples?",
-    "back": "About 10 years for many cancer screenings and 2 to 3 years for antihypertensive therapy (p613).",
+    "front": "What are the chapter's approximate time-to-benefit examples for preventive and chronic interventions?",
+    "back": "Estimated lag time is approximately 10 years for many cancer screenings compared with 2 to 3 years for antihypertensive therapy (p613).",
     "questionIds": [],
     "recallKeys": [
       "41s:6"
@@ -19773,8 +19773,8 @@
   {
     "id": "ch41-study-7",
     "chapter": "41",
-    "front": "How should a prognosis discussion begin?",
-    "back": "Ask permission and how much detail the person wants; use functional expectations as well as survival if meaningful (p613).",
+    "front": "How should a clinician begin a discussion about health trajectory and life expectancy?",
+    "back": "Ask permission and explore how much detail the patient wants (for example, offering a big-picture view, lots of details, or opting not to discuss it), and recognize that discussing general expectations for function, quality of life, repeated hospitalizations, or living support—framed in 1–2, 2–5, 6–10, or 10+ year horizons—can be just as helpful as a precise numeric prognosis (p613).",
     "questionIds": [],
     "recallKeys": [
       "41s:7"
@@ -19786,8 +19786,8 @@
   {
     "id": "ch41-study-8",
     "chapter": "41",
-    "front": "What does treatment burden mean?",
-    "back": "The adverse effect of managing treatments and health-related tasks on quality of life (p613).",
+    "front": "What does treatment burden mean, and how can it trigger a self-reinforcing cycle?",
+    "back": "Treatment burden is the negative effect of managing health-related treatments and tasks on quality of life. It increases the risk of nonadherence to effective treatments, which can lead to poor outcomes (such as uncontrolled blood pressure) that prompt clinicians to intensify therapy further (p613).",
     "questionIds": [],
     "recallKeys": [
       "41s:8"
@@ -19799,8 +19799,8 @@
   {
     "id": "ch41-study-9",
     "chapter": "41",
-    "front": "How common was some treatment burden in the evidence cited?",
-    "back": "Approximately 40% of older adults reported it (p613).",
+    "front": "How common is treatment burden among older adults, and how much time do patients and caregivers spend on health care tasks?",
+    "back": "Approximately 40% of older adults report some degree of treatment burden, and older adults and their caregivers spend an average of 2 hours per day on health care–related tasks and 2 hours per health care visit (p613).",
     "questionIds": [],
     "recallKeys": [
       "41s:9"
@@ -19812,8 +19812,8 @@
   {
     "id": "ch41-study-10",
     "chapter": "41",
-    "front": "What information should accompany the patient's health goals?",
-    "back": "Which activities and outcomes matter most, and what care tasks the patient is willing and able to take on (p612–613).",
+    "front": "What should accompany eliciting a patient's health goals and priorities, and when should they be revisited?",
+    "back": "Pair what matters most with what care tasks the patient is willing and able to take on, document priorities clearly in the medical record and share them across the entire care team, and revisit and update them after major clinical or life changes such as functional decline or loss of a spouse (p612–613).",
     "questionIds": [],
     "recallKeys": [
       "41s:10"
@@ -19825,8 +19825,8 @@
   {
     "id": "ch41-study-11",
     "chapter": "41",
-    "front": "What can trigger a medication dose review even if its indication remains sound?",
-    "back": "Changed kidney or liver function, adverse effects or an interaction may require a dose change or substitution (p611).",
+    "front": "What can trigger a medication dose review even when the original indication remains valid?",
+    "back": "Changes in hepatic or renal function, emergence of adverse drug events, or drug–drug, drug–food, or drug–disease interactions may require dose adjustment, substitution, or discontinuation (p611).",
     "questionIds": [],
     "recallKeys": [
       "41s:11"
@@ -19838,8 +19838,8 @@
   {
     "id": "ch41-study-12",
     "chapter": "41",
-    "front": "Which medications may be candidates for discontinuation?",
-    "back": "Those without a valid indication, duplicative therapy, harmful interactions or drugs with little likely benefit relative to time, burden or cost (p611).",
+    "front": "Which medications are candidates for deprescribing, and how do explicit and implicit assessment tools compare?",
+    "back": "Candidates include drugs with no valid indication, duplicative therapy (such as a proton pump inhibitor plus an H2-blocker), renal/hepatic dosing issues, interactions, lack of time to benefit, low magnitude of effect, adverse drug events, or prohibitive cost (p611). Explicit lists (AGS Beers Criteria, STOPP/START) are faster standardized references, whereas the implicit Medication Appropriateness Index (10 questions per drug) relies on physician judgment and is more patient-centered but much more time-consuming (p610–611).",
     "questionIds": [],
     "recallKeys": [
       "41s:12"
@@ -19851,8 +19851,8 @@
   {
     "id": "ch41-study-13",
     "chapter": "41",
-    "front": "What follows selection of a drug for deprescribing?",
-    "back": "Agree how to taper or stop it and how to monitor for consequences; incorporate patient and family priorities (p611).",
+    "front": "What steps follow selecting a medication for deprescribing?",
+    "back": "Incorporate patient and family preferences and therapy goals, establish a concrete plan to taper or stop the medication, and monitor for effects of the change—using algorithms and shared decision-making aids (such as Canadian Deprescribing Network tools) when available and communicating the plan across clinicians (p611, p613).",
     "questionIds": [],
     "recallKeys": [
       "41s:13"
@@ -19864,8 +19864,8 @@
   {
     "id": "ch41-study-14",
     "chapter": "41",
-    "front": "How can the caregiver's role be addressed?",
-    "back": "Identify what the caregiver does, their capacity and support needs, while respecting patient privacy and choice (p612).",
+    "front": "How should clinicians partner with informal caregivers or care partners in multiple chronic conditions?",
+    "back": "Because almost half of caregivers assist with health care tasks and almost half are never asked whether they need help, follow three practical best practices: routinely identify involved caregivers, assess their needs and capacity, and connect them to health system and community services, while respecting patient privacy, autonomy, and differing priorities (p612).",
     "questionIds": [],
     "recallKeys": [
       "41s:14"
@@ -19877,8 +19877,8 @@
   {
     "id": "ch41-study-15",
     "chapter": "41",
-    "front": "What should the team do when disease-specific recommendations conflict?",
-    "back": "Return to documented patient priorities, discuss feasible alternatives and share the agreed plan across clinicians (p612–613).",
+    "front": "How should disagreements be resolved when clinicians or patients and clinicians hold conflicting recommendations?",
+    "back": "For patient–clinician disagreement, explore any disconnect between the patient's goals and preferences (what they are willing to do), and if disagreement persists, accept the patient's decision and revisit later. For clinician–clinician disagreement, return to documented patient priorities using collaborative negotiation: define a common goal, ensure shared information, identify sources of differing recommendations, and brainstorm therapeutic alternatives (p612–613).",
     "questionIds": [],
     "recallKeys": [
       "41s:15"
@@ -21086,8 +21086,8 @@
   {
     "id": "ch12-study-1",
     "chapter": "12",
-    "front": "What are the four elements of age-friendly care?",
-    "back": "What Matters, Medication, Mentation and Mobility. Apply them together across settings. (p172–173)",
+    "front": "What are the four elements of age-friendly care, and how should they be implemented?",
+    "back": "What Matters, Medication, Mentation, and Mobility. They should be implemented consistently together as an integrated set across all settings of care and communicated at every care handoff to shift focus from isolated diseases to function and personal goals (p172–173).",
     "questionIds": [],
     "recallKeys": [
       "12s:1"
@@ -21099,8 +21099,8 @@
   {
     "id": "ch12-study-2",
     "chapter": "12",
-    "front": "What question can turn a general preference for independence into a treatment goal?",
-    "back": "Ask which activity the person most wants to keep doing and what aspects of care make that harder. Record the specific goal and align decisions with it. (p172–173)",
+    "front": "How do you translate a general value such as independence into an actionable What Matters care plan?",
+    "back": "Ask which specific activity the older adult wants to keep doing, what interferes with it, and which burdens or tradeoffs are acceptable, then document the specific health outcome goals and care preferences so every clinician can align decisions with them—covering everyday priorities as well as end-of-life care (p172–173).",
     "questionIds": [],
     "recallKeys": [
       "12s:2"
@@ -21112,8 +21112,8 @@
   {
     "id": "ch12-study-3",
     "chapter": "12",
-    "front": "What changed in the priorities-based care example?",
-    "back": "Patients were more likely to stop unnecessary medicines and underwent fewer tests, referrals and procedures than those receiving usual care. (p173)",
+    "front": "What outcomes changed in the Yale priorities-aligned care trial?",
+    "back": "Older adults who identified values-based health priorities and discussed them with their primary care physicians were more likely to have unnecessary medications deprescribed, had fewer diagnostic tests, referrals, and procedures than usual care, and showed a 5-point decrease in Treatment Burden Questionnaire score after 6 months compared with baseline (p173).",
     "questionIds": [],
     "recallKeys": [
       "12s:3"
@@ -21125,8 +21125,8 @@
   {
     "id": "ch12-study-4",
     "chapter": "12",
-    "front": "What communication preferences should be clarified before eliciting goals?",
-    "back": "Preferred language, form of address, literacy needs, cultural beliefs and how the person wants family involved. (p174)",
+    "front": "What communication and cultural factors should be clarified before eliciting What Matters?",
+    "back": "Preferred term for cultural identity, degree of formality (use title and surname unless asked otherwise), preferred language and permission for an interpreter or trusted literate person when literacy or language proficiency is limited, nonverbal cues and calm conservative body language, mistrust or fear of experimentation/side effects, trauma history with confidentiality reassurance, acculturation, alternative therapies, gender/gender identity, and family or community decision-making preferences (p174).",
     "questionIds": [],
     "recallKeys": [
       "12s:4"
@@ -21138,8 +21138,8 @@
   {
     "id": "ch12-study-5",
     "chapter": "12",
-    "front": "Why might a correctly indicated medicine still conflict with the care plan?",
-    "back": "Its effects on alertness, safe movement or treatment burden may interfere with the patient's goals. Also check access, understanding and ability to take it safely. (p173–175)",
+    "front": "Why can an indicated medication still conflict with an age-friendly care plan?",
+    "back": "Even an indicated drug conflicts with the 4Ms if it interferes with What Matters, Mobility, or Mentation (for example, causing sedation, falls, or delirium), adds unacceptable regimen complexity, or is financially inaccessible so the patient skips or reduces doses (p173–175).",
     "questionIds": [],
     "recallKeys": [
       "12s:5"
@@ -21151,8 +21151,8 @@
   {
     "id": "ch12-study-6",
     "chapter": "12",
-    "front": "What did the 2015 US dispensing-cohort figure of 29% measure?",
-    "back": "The estimated proportion who filled at least one prescription on the 2015 Beers list of drugs to avoid in older adults. (p174)",
+    "front": "How common is medication overload in older adults, and why can an explicit prescribing list or computerized alert not replace clinical review?",
+    "back": "Approximately 20% of older adults take 10 or more drugs, and polypharmacy is a risk factor for delirium after emergency admission. Explicit lists such as the American Geriatrics Society Beers Criteria or STOPP/START and computerized decision support alerts flag review opportunities—they cannot alone determine whether to stop abruptly, taper, substitute, or continue a drug without weighing indication, prognosis, function, and patient goals (p174–175).",
     "questionIds": [],
     "recallKeys": [
       "12s:6"
@@ -21164,8 +21164,8 @@
   {
     "id": "ch12-study-7",
     "chapter": "12",
-    "front": "What practical barriers can keep clinicians from deprescribing?",
-    "back": "Limited time or awareness of harms, concern about withdrawal and worry about the patient's reaction can all delay a review. (p174)",
+    "front": "What four barriers keep primary care physicians from deprescribing, and how does an age-friendly team address them?",
+    "back": "Primary care physicians report lack of time, poor awareness of medication harms, fear of withdrawal symptoms, and fear of patient criticism. Empowering all interprofessional team members to perform medication assessment helps alleviate these barriers across the team (p174).",
     "questionIds": [],
     "recallKeys": [
       "12s:7"
@@ -21177,8 +21177,8 @@
   {
     "id": "ch12-study-8",
     "chapter": "12",
-    "front": "How can a pharmacist involve the patient in deprescribing?",
-    "back": "Discuss risks and alternatives with the patient and communicate the same information to the prescriber so they can reach a shared decision. (p175)",
+    "front": "How did the pharmacist-led D-PRESCRIBE intervention engage older adults in deprescribing?",
+    "back": "Pharmacists distributed educational brochures to both patients and prescribers, giving older adults an active role in deprescribing decisions; the chapter reports discontinuation in almost half of intervention cases (printing 39% for controls, whereas the 2018 trial reported 43% versus 12% at 6 months) (p175).",
     "questionIds": [],
     "recallKeys": [
       "12s:8"
@@ -21190,8 +21190,8 @@
   {
     "id": "ch12-study-9",
     "chapter": "12",
-    "front": "What problems does the Mentation element address?",
-    "back": "Delirium, dementia and depression. Assessment and follow-up depend on which problem is suspected. (p173, p175–176)",
+    "front": "Which three conditions make up the Mentation element, and how does their time course guide clinical response?",
+    "back": "Dementia, delirium, and depression. Acute fluctuating inattention over hours to a few days warrants prompt evaluation for delirium and reversible precipitants (especially medical illness or medication toxicity); longstanding accelerated decline affecting daily living calls for dementia evaluation and support; persistent low mood or loss of interest requires depression assessment and follow-up—and more than one may coexist (p173, p175–176).",
     "questionIds": [],
     "recallKeys": [
       "12s:9"
@@ -21203,8 +21203,8 @@
   {
     "id": "ch12-study-10",
     "chapter": "12",
-    "front": "How does person-centered dementia care change a difficult interaction?",
-    "back": "Recognize the person's own experience and relationships, find a meaningful way to engage, and reassess the response. (p175)",
+    "front": "How does person-centered dementia care guide difficult clinical interactions?",
+    "back": "It applies six fundamentals: know the person beyond the diagnosis, recognize and accept their reality (viewing behavior as a form of communication), support ongoing meaningful engagement, build authentic caring relationships (\"doing with\" rather than \"doing for\"), maintain a supportive community, and regularly evaluate and adapt care practices—improving quality of life, neuropsychiatric symptoms, and agitation severity (p175).",
     "questionIds": [],
     "recallKeys": [
       "12s:10"
@@ -21216,8 +21216,8 @@
   {
     "id": "ch12-study-11",
     "chapter": "12",
-    "front": "Name two depression screening instruments discussed in the chapter.",
-    "back": "The Patient Health Questionnaire and Geriatric Depression Scale. A concerning result calls for follow-up assessment and a care plan. (p176)",
+    "front": "When should clinicians screen older adults for depression, and which four instruments are supported by evidence?",
+    "back": "Screen annually or when symptoms arise (including after a grief event), using the PHQ-2, PHQ-9, Geriatric Depression Scale (GDS), or GDS short form, and arrange follow-up evaluation and a treatment plan when positive (p176).",
     "questionIds": [],
     "recallKeys": [
       "12s:11"
@@ -21229,8 +21229,8 @@
   {
     "id": "ch12-study-12",
     "chapter": "12",
-    "front": "Why include vision or hearing care when the person's priority is mobility?",
-    "back": "The chapter includes sensory assessment among ways to support safe movement and independence alongside activity, strength and balance work. (p176)",
+    "front": "Why are vision, hearing, chronic disease, and benzodiazepines all addressed under Mobility?",
+    "back": "Safe daily movement can be limited by chronic diseases (such as diabetes mellitus, which increases fall risk and warrants education plus physical therapy-guided mobility), visual deficits, cognitive or mood impairment, environmental hazards, and sedating drugs such as benzodiazepines (which correlate with increased falls and should be avoided). Recommended preventive measures therefore combine regular vision and hearing examinations, continuous medication review, and tailored balance, gait, and strength exercise (p176).",
     "questionIds": [],
     "recallKeys": [
       "12s:12"
@@ -21242,21 +21242,21 @@
   {
     "id": "ch12-study-13",
     "chapter": "12",
-    "front": "What distinguishes a functioning team from a collection of referrals?",
-    "back": "Shared goals, clear roles, communication and mutual respect let different disciplines contribute to the same plan with the patient and caregiver. (p171–172)",
+    "front": "What two pillars define a high-functioning interprofessional team, and what happens if cohesion is overemphasized?",
+    "back": "High-functioning teams excel in both function (effectiveness: purpose, methods, role clarity, communication, awareness, responsiveness) and relationships (engagement: civility, respect, psychological safety, cohesiveness). Too little attention to relationships impairs trust and collaboration, whereas excessive focus on cohesion and collaboration may limit communication and prevent differing opinions from being openly discussed (p172).",
     "questionIds": [],
     "recallKeys": [
       "12s:13"
     ],
     "fromRecall": true,
-    "anchor": "p171",
-    "page": 171
+    "anchor": "p172",
+    "page": 172
   },
   {
     "id": "ch12-study-14",
     "chapter": "12",
-    "front": "What did staff training change in the Providence example?",
-    "back": "Fall-risk and cognitive impairment screening doubled, fall-risk interventions quadrupled, patients were more likely to engage in What Matters conversations, high-risk medication prescribing decreased by 3% when seen by a fellow, and hospitalizations fell by 2%–7% at participating clinics. (p177)",
+    "front": "What outcomes changed after provider training in the Providence primary care example, and how should they be interpreted?",
+    "back": "Across 12 primary care clinics trained via the Geriatric Mini-Fellowship, screening for fall risk and cognitive impairment doubled, fall-risk interventions quadrupled, patients engaged more in What Matters conversations, high-risk medication prescribing fell by 3% when seen by a fellow, and hospitalizations decreased by 2% to 7%. Separate process measures (higher screening rates) from clinical outcomes (interventions delivered and hospitalizations reduced) (p177).",
     "questionIds": [],
     "recallKeys": [
       "12s:14"
@@ -21268,8 +21268,8 @@
   {
     "id": "ch12-study-15",
     "chapter": "12",
-    "front": "Which routine primary care encounter can bring the elements together?",
-    "back": "A structured preventive primary care visit can bring patient goals, medication review, mentation and mobility into a coordinated discussion with the patient and family. (p177)",
+    "front": "How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when citing the Hartford ADAPT clinical data?",
+    "back": "Structured preventive primary care visits offer a coordinated opportunity to review What Matters, advance care planning, Medication, Mentation, and Mobility with patients and families, while hospital pathways such as Hartford's ADAPT couple repeated delirium screening (three times daily plus initial screen) with active multicomponent care and a registry. Keep Hartford's observational between-group comparison (delirium vs no delirium: 12 vs 4 days, 30% vs 70% discharged home, 10% vs less than 1% mortality) separate from ADAPT's program impact (delirium length of stay shortened from 16 to 10.6 days) (p177).",
     "questionIds": [],
     "recallKeys": [
       "12s:15"
@@ -21827,8 +21827,8 @@
   {
     "id": "ch21-study-1",
     "chapter": "21",
-    "front": "Who was represented by the poll described in this chapter?",
-    "back": "US adults aged 50–80, with some reports limited to particular age or symptom groups. Interpret each question using its own denominator. (p287)",
+    "front": "What four methodological details must a clinician check before applying a patient-survey result?",
+    "back": "Check the eligible population (all older adults versus a narrower age stratum or specific subgroup), the exact question wording, the time window, and whether the denominator is all respondents or a nested subgroup. Patient surveys suggest clinical questions to ask rather than providing diagnoses or drug efficacy estimates (p287–288, p291–294).",
     "questionIds": [],
     "recallKeys": [
       "21s:1"
@@ -21840,8 +21840,8 @@
   {
     "id": "ch21-study-2",
     "chapter": "21",
-    "front": "What mismatch did the brain-health poll bring to light?",
-    "back": "Many respondents worried about dementia but few aged 50–64 had discussed prevention with a physician, even among those with a family history. (p287–288)",
+    "front": "What clinical mismatch occurs around dementia worry, and what evidence-based prevention advice should replace memory supplements?",
+    "back": "Many midlife and older adults worry about dementia and use unproven memory supplements without ever raising prevention with their physician. No major research studies support supplements to enhance memory; evidence-based strategies for preventing or delaying cognitive decline are regular physical activity, controlling diabetes, quitting smoking, managing hypertension, and addressing hearing loss (p287–288).",
     "questionIds": [],
     "recallKeys": [
       "21s:2"
@@ -21854,7 +21854,7 @@
     "id": "ch21-study-3",
     "chapter": "21",
     "front": "How can care from several prescribers or pharmacies affect medication review?",
-    "back": "Each clinician or pharmacist may see an incomplete list. Reconstruct what the patient actually takes, including nonprescription items. (p288)",
+    "back": "When older adults see multiple doctors or use more than one pharmacy, no single clinician or dispensing list captures the full regimen. Reconstruct what the patient actually takes—including nonprescription products, supplements, and cost-related dose stretching or nonadherence—and promote a pharmacist-led comprehensive medication review (CMR) covering indications, adverse effects, interactions, and affordability (p288).",
     "questionIds": [],
     "recallKeys": [
       "21s:3"
@@ -21866,21 +21866,21 @@
   {
     "id": "ch21-study-4",
     "chapter": "21",
-    "front": "Why ask about leftover antibiotics?",
-    "back": "Some respondents saved them for a future illness or another person. Ask how they intend to use or dispose of them and explain appropriate use. (p289)",
+    "front": "Why should clinicians ask about leftover antibiotics?",
+    "back": "Patients who stop antibiotics early often retain unused tablets for a future infection or a family member, and unsupervised use risks serious drug interactions, adverse effects, and antimicrobial resistance. Prescribe appropriate pill quantities, counsel patients to complete courses and seek clinical evaluation before self-treating, address care-access concerns, and encourage safe take-back disposal (p288–289).",
     "questionIds": [],
     "recallKeys": [
       "21s:4"
     ],
     "fromRecall": true,
-    "anchor": "p289",
-    "page": 289
+    "anchor": "p288",
+    "page": 288
   },
   {
     "id": "ch21-study-5",
     "chapter": "21",
-    "front": "Which topics were less often discussed than opioid dosing frequency?",
-    "back": "Side effects, when to reduce the amount, risk of addiction, risk of overdose and what to do with leftover pills. Include safe storage and disposal in the conversation. (p289)",
+    "front": "Which opioid safety topics are often missed compared with dosing frequency?",
+    "back": "Side effects, when to reduce the amount, risk of addiction, risk of overdose, and safe storage and disposal of leftover pills. Prescribers and dispensers should discuss safe use and disposal in plain language, help patients identify specifically where and how they will dispose of extra tablets, and avoid using opioids as first-line treatment for most pain conditions (p289–290).",
     "questionIds": [],
     "recallKeys": [
       "21s:5"
@@ -21892,8 +21892,8 @@
   {
     "id": "ch21-study-6",
     "chapter": "21",
-    "front": "What can the marijuana poll tell a clinician about pain treatment?",
-    "back": "Self-reported medical use, whether a primary provider had asked about use, willingness to discuss it and beliefs about pain relief. It cannot establish the efficacy of an analgesic. (p290)",
+    "front": "What should a clinician distinguish when older patients raise medical cannabis for pain?",
+    "back": "Separate a patient's willingness to ask and personal beliefs about pain relief from clinical proof of analgesic efficacy or safety. Screen neutrally for cannabis use, ask which product is used for which symptom, and recognize the need for rigorous safety studies in older adults (p290).",
     "questionIds": [],
     "recallKeys": [
       "21s:6"
@@ -21905,8 +21905,8 @@
   {
     "id": "ch21-study-7",
     "chapter": "21",
-    "front": "Which two urinary-leakage estimates have different denominators?",
-    "back": "Among surveyed women, 46% reported leakage in the prior year. Among those reporting leakage, 31% had episodes almost daily. (p291)",
+    "front": "Why do urinary-leakage survey figures require checking the denominator, and how should clinicians assess severity?",
+    "back": "Leakage prevalence among all older women uses a different denominator from episode frequency, perceived bother, or doctor consultation among women who already report leakage. Because frequency, bother, and disclosure measure distinct dimensions, ask about practical effects, avoided activities, and treatment goals rather than judging severity by frequency alone (p291–292).",
     "questionIds": [],
     "recallKeys": [
       "21s:7"
@@ -21918,8 +21918,8 @@
   {
     "id": "ch21-study-8",
     "chapter": "21",
-    "front": "What commonly kept women from raising urinary leakage with a clinician?",
-    "back": "Many felt it was not serious enough, had other issues to discuss or did not consider it a health problem. (p291–292)",
+    "front": "What commonly keeps older women from raising urinary leakage with a clinician?",
+    "back": "Feeling the problem is not severe enough, prioritizing other visit topics, viewing incontinence as a normal part of aging rather than a health problem, the clinician not asking, discomfort or embarrassment, and doubting the clinician can help. Normalize the conversation without normalizing leakage as inevitable (p291–292).",
     "questionIds": [],
     "recallKeys": [
       "21s:8"
@@ -21931,8 +21931,8 @@
   {
     "id": "ch21-study-9",
     "chapter": "21",
-    "front": "What did older adults report about unnecessary testing and treatment?",
-    "back": "Only 14% agreed that more medical treatment is usually better. A quarter thought their own provider often recommended unnecessary care, and 54% said this of providers in general. (p292)",
+    "front": "What misconception about low-value testing and treatment should clinicians avoid?",
+    "back": "Do not assume patient demand drives overuse of low-value medications, tests, or procedures; most older adults do not believe \"more is usually better.\" Explore what the patient fears or hopes an investigation will establish, and explain clearly how the result would or would not alter management (p292).",
     "questionIds": [],
     "recallKeys": [
       "21s:9"
@@ -21944,8 +21944,8 @@
   {
     "id": "ch21-study-10",
     "chapter": "21",
-    "front": "Why distinguish the offer of telehealth from actual uptake?",
-    "back": "A service can be available while technology, privacy or the need for an examination makes a visit difficult to use. (p293)",
+    "front": "Why distinguish telehealth availability from clinical suitability and digital equity?",
+    "back": "Offering virtual care does not guarantee usable or appropriate visits: older adults face physical-examination limits, perceived lower quality, reduced personal connection, sensory barriers, and privacy worries—and in Israel 73.7% of adults aged 65+ (and only 64.7% aged 75+) used the internet in the prior 3 months (2022–2024 CBS Social Survey average, Brookdale Shnaton 2025). Match visit format to the clinical task and preserve reliable telephone access (p293–294, p300).",
     "questionIds": [],
     "recallKeys": [
       "21s:10"
@@ -21957,21 +21957,21 @@
   {
     "id": "ch21-study-12",
     "chapter": "21",
-    "front": "What are the three categories of everyday ageism discussed?",
-    "back": "Exposure to ageist messages, ageism in interpersonal interactions and internalized ageism (personally held beliefs about aging and older people), spanning nine specific forms. (p295)",
+    "front": "What are the three categories of everyday ageism, and how many specific forms do they span?",
+    "back": "Exposure to ageist messages (2 forms), ageism in interpersonal interactions (5 forms), and internalized ageism (2 forms), spanning nine specific forms in total. Never dismiss evaluable symptoms as normal aging, and actively challenge stereotypes (p294–296).",
     "questionIds": [],
     "recallKeys": [
       "21s:12"
     ],
     "fromRecall": true,
-    "anchor": "p295",
-    "page": 295
+    "anchor": "p294",
+    "page": 294
   },
   {
     "id": "ch21-study-13",
     "chapter": "21",
-    "front": "What is the financial dimension of food insecurity?",
-    "back": "Difficulty obtaining food because money is short. Ask about access to food and use of assistance programs. (p296)",
+    "front": "How is food insecurity defined, and what clinical misconception should clinicians avoid?",
+    "back": "Food insecurity is difficulty acquiring or accessing food due to a lack of money, with severe food insecurity involving reduced quality or quantity of food consumed. Do not assume an adequate body weight excludes unreliable food access; screen routinely and link patients to local food-assistance, congregate meal, and home-delivered meal resources (p296).",
     "questionIds": [],
     "recallKeys": [
       "21s:13"
@@ -21983,34 +21983,47 @@
   {
     "id": "ch21-study-14",
     "chapter": "21",
-    "front": "Which emergency-preparedness question matters particularly for electrically powered medical equipment?",
-    "back": "Ask about backup power. In the relevant poll subgroup, only 25% reported an alternative source. (p297)",
+    "front": "Which emergency-preparedness question is critical for electrically powered medical equipment, alongside standard supply planning?",
+    "back": "Ask specifically whether the patient has an alternative power source, separate from maintaining a 7-day supply of essential medications, health supplies, and food and water, enrolling in local emergency alerts, and making an evacuation and contact plan (p296–297).",
     "questionIds": [],
     "recallKeys": [
       "21s:14"
     ],
     "fromRecall": true,
-    "anchor": "p297",
-    "page": 297
+    "anchor": "p296",
+    "page": 296
   },
   {
     "id": "ch21-study-15",
     "chapter": "21",
-    "front": "How should the 2020 finding on isolation be interpreted?",
-    "back": "It describes self-reported isolation during the early pandemic compared with before it. Individual experiences varied, including respondents reporting no change. (p299)",
+    "front": "Why must clinicians separate subjective loneliness from living alone or raw contact frequency?",
+    "back": "Loneliness reflects subjective lack of companionship and feeling isolated rather than household size or contact count alone; someone living with others or having regular contact can still feel lonely, and in Israel 26.6% of adults aged 65+ report feeling lonely occasionally or often (2022–2024 CBS Social Survey average, Brookdale Shnaton 2025) while 15.7% of welfare-registered adults aged 65+ with a defined need had loneliness or lacked support in 2024 (CBS 320/2025). Ask whether connections feel meaningful and address hearing, mobility, and environmental barriers (p298–300).",
     "questionIds": [],
     "recallKeys": [
       "21s:15"
     ],
     "fromRecall": true,
-    "anchor": "p299",
-    "page": 299
+    "anchor": "p298",
+    "page": 298
+  },
+  {
+    "id": "ch21-study-16",
+    "chapter": "21",
+    "front": "How do informal advance care planning conversations differ from completed legal documents?",
+    "back": "Talking with family about serious-illness preferences is distinct from completing legal documentation (a medical durable power of attorney and/or advance directive). Common barriers include not getting around to it, not knowing how, discomfort with the topic, believing it unnecessary, no one asking, and cost; clinicians should facilitate both conversations and documentation, confirm surrogates understand values and can locate documents, and prompt regular review (p294–295).",
+    "questionIds": [],
+    "recallKeys": [
+      "21s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p294",
+    "page": 294
   },
   {
     "id": "ch13-study-1",
     "chapter": "13",
     "front": "Why do some less-developed countries face a compressed timetable for adapting to population aging?",
-    "back": "Their older populations are growing rapidly and in large absolute numbers, while health and social systems also face other priorities. (p179)",
+    "back": "Their older populations are growing over a much shorter time period and in larger absolute numbers than occurred in developed countries, while health and social systems must simultaneously manage competing priorities such as infectious diseases and maternal-child health (p179–180).",
     "questionIds": [],
     "recallKeys": [
       "13s:1"
@@ -22023,7 +22036,7 @@
     "id": "ch13-study-2",
     "chapter": "13",
     "front": "How does falling fertility interact with longer survival?",
-    "back": "There are fewer working-age adults relative to older people who may need support. Wealth and service arrangements affect what that means in practice. (p179)",
+    "back": "Widespread declines in fertility alongside longer survival leave fewer working-age adults for each older person who may need support. State which group is in the numerator when using dependency or support ratios, and note that wealth, employment, family capacity, and public services shape the practical impact (p179).",
     "questionIds": [],
     "recallKeys": [
       "13s:2"
@@ -22035,8 +22048,8 @@
   {
     "id": "ch13-study-3",
     "chapter": "13",
-    "front": "Why can treatment of each named disease leave disability unaddressed?",
-    "back": "Multimorbidity, cognitive problems, environment and functional limitations interact. Treating one pathology may not restore daily function. (p179–180)",
+    "front": "Why can treating each named disease leave disability unaddressed in complex older adults?",
+    "back": "Multimorbidity, cognitive deterioration, nutritional problems, geriatric syndromes (delirium, falls, incontinence), and limited social or financial support interact, so eliminating or treating a single acute pathology may not restore daily function or quality of life (p179–180).",
     "questionIds": [],
     "recallKeys": [
       "13s:3"
@@ -22049,7 +22062,7 @@
     "id": "ch13-study-4",
     "chapter": "13",
     "front": "Which historical observation helped establish geriatric medicine?",
-    "back": "Some people regarded as chronically disabled had treatable illnesses or function that improved with assessment and rehabilitation. (p180)",
+    "back": "Geriatric medicine emerged in the mid-twentieth century from recognizing that older adults living in institutions had a substantial prevalence of unrecognized diagnoses and functional impairments that were resolvable through careful diagnostic review and rehabilitation (p180).",
     "questionIds": [],
     "recallKeys": [
       "13s:4"
@@ -22061,8 +22074,8 @@
   {
     "id": "ch13-study-5",
     "chapter": "13",
-    "front": "How were the international data collected?",
-    "back": "National leaders reported on training, practice and support in 63 countries. Definitions and availability of information varied. (p181)",
+    "front": "How were the international survey data collected, and what are their main limitations?",
+    "back": "An online survey of national leaders across 63 countries collected estimates on training and certification, clinical practice, and institutional support (excluding aging research programs). Because health-system structures and specialty definitions vary widely, values are likely inexact, and missing countries reflect inability to identify a leader rather than proven absence of geriatrics (p181).",
     "questionIds": [],
     "recallKeys": [
       "13s:5"
@@ -22074,8 +22087,8 @@
   {
     "id": "ch13-study-6",
     "chapter": "13",
-    "front": "Which income group was missing from the survey?",
-    "back": "No low-income countries responded (0 of 28). Generalizing findings to low-income health systems therefore requires care. (p181)",
+    "front": "Which World Bank income group was missing from the international survey?",
+    "back": "No low-income countries responded (0 of 28), compared with 42 of 59 high-income, 17 of 55 upper-middle-income, and 4 of 44 lower-middle-income countries; survey percentages therefore describe participating nations rather than the global older population (p181).",
     "questionIds": [],
     "recallKeys": [
       "13s:6"
@@ -22087,8 +22100,8 @@
   {
     "id": "ch13-study-7",
     "chapter": "13",
-    "front": "What does the nearly 90% figure describe?",
-    "back": "The fraction of responding countries reporting formal geriatric training programs. It is not the fraction of older adults with access to a geriatrician. (p181)",
+    "front": "What does the nearly 90% figure in the training survey describe, and how does it compare with standardized exams?",
+    "back": "Nearly 90% (about 87%, 55 of 63 responding countries) require a defined period in a certified training program, whereas only about three-fifths (about 62%) require passing a standardized certification examination; neither figure measures the proportion of older adults with access to a geriatrician (p181–182).",
     "questionIds": [],
     "recallKeys": [
       "13s:7"
@@ -22100,8 +22113,8 @@
   {
     "id": "ch13-study-8",
     "chapter": "13",
-    "front": "What varies even when two countries both certify geriatricians?",
-    "back": "Entry after medical school or another specialty, training duration and the use of a standardized examination may differ. (p181–186)",
+    "front": "What training dimensions still vary even when two countries both certify geriatricians?",
+    "back": "Entry route (after internal medicine, family medicine, or other specialties versus combined programs after medical school), duration (commonly 1 to 4 years post-residency or 4 to 5 years combined), use of a standardized qualifying examination, and program structure (single national multisite program versus independent local programs) all differ (p181–186).",
     "questionIds": [],
     "recallKeys": [
       "13s:8"
@@ -22113,8 +22126,8 @@
   {
     "id": "ch13-study-9",
     "chapter": "13",
-    "front": "What denominator and model underlie the Royal College workforce estimate?",
-    "back": "Two per 100,000 people aged 75 or older, assuming a consultative model. The workforce table uses a different age cutoff. (p181, p183–186)",
+    "front": "What denominator and service model underlie the Royal College workforce benchmark cited in the chapter?",
+    "back": "The chapter cites 2 geriatricians per 100,000 persons aged 75 or older based on a consultative (not primary-care) model, which cannot be directly equated with Table 13-1's denominator of aged 65 or older and mixed roles (p181, p183–186). Current practice clarification: the 2013 RCP report actually cited a BGS minimum of 1 whole-time-equivalent per 50,000 total population (about 1 per 4,000 aged over 75), and BGS now recommends 1 full-time-equivalent consultant geriatrician per 500 aged over 85 (BGS, August 2026).",
     "questionIds": [],
     "recallKeys": [
       "13s:9"
@@ -22126,21 +22139,21 @@
   {
     "id": "ch13-study-10",
     "chapter": "13",
-    "front": "Why can the same number of specialists imply different access to care?",
-    "back": "Specialists may provide direct continuing care or consult for primary clinicians, and their distribution across cities and rural areas varies. (p181, p186)",
+    "front": "Why can the same national ratio of geriatricians imply very different access to care?",
+    "back": "Specialists may act as consultants advising primary clinicians or as direct continuing-care physicians with smaller caseloads, and geriatricians are heavily concentrated in larger hospitals, academic centers, and cities rather than rural communities or small residential facilities (p180–181, p186).",
     "questionIds": [],
     "recallKeys": [
       "13s:10"
     ],
     "fromRecall": true,
-    "anchor": "p181",
-    "page": 181
+    "anchor": "p180",
+    "page": 180
   },
   {
     "id": "ch13-study-11",
     "chapter": "13",
-    "front": "What is the most common setting for specialist geriatric practice in the survey?",
-    "back": "Hospital practice, often concentrated in larger urban or academic hospitals. (p186–187)",
+    "front": "What is the most common setting for specialist geriatric practice in the survey, and what caution applies to the practice-site bars?",
+    "back": "Hospital practice (about 97% of responding countries), typically concentrated in larger urban or academic hospitals and dedicated geriatrics wards. Because respondents could choose multiple settings, the bars represent the percentage of countries reporting each site rather than mutually exclusive shares of patients or specialist working hours (p186–187).",
     "questionIds": [],
     "recallKeys": [
       "13s:11"
@@ -22152,8 +22165,8 @@
   {
     "id": "ch13-study-12",
     "chapter": "13",
-    "front": "Who commonly provides medical care to residents of long-term care facilities?",
-    "back": "General practitioners in many settings. Some jurisdictions use geriatricians as primary physicians or consultants. (p181, p186)",
+    "front": "Who commonly manages medical care in long-term care facilities worldwide?",
+    "back": "General practitioners in many countries, although some jurisdictions deploy geriatricians as the primary physician workforce in long-term care or as consulting specialists, and France uses general physicians with specific geriatrics training in nursing homes (p181, p186, p189).",
     "questionIds": [],
     "recallKeys": [
       "13s:12"
@@ -22165,8 +22178,8 @@
   {
     "id": "ch13-study-13",
     "chapter": "13",
-    "front": "What does interRAI contribute to comparisons of care?",
-    "back": "Common assessments support comparisons of service use, clinical outcomes, medication use, quality issues, and caseloads across sites, settings, and nations. (p181)",
+    "front": "What dual contribution does the interRAI assessment suite make across settings and countries?",
+    "back": "Using compatible standardized instruments provides a clinical benefit (cross-setting continuity of care) and a policy benefit (comparing service use, clinical outcomes, medication use, quality issues, and caseloads across organizations, settings, and nations, as in two multination European projects) (p181).",
     "questionIds": [],
     "recallKeys": [
       "13s:13"
@@ -22178,8 +22191,8 @@
   {
     "id": "ch13-study-14",
     "chapter": "13",
-    "front": "Which country example illustrates compatible home and long-term care assessments?",
-    "back": "New Zealand used interRAI in both settings. Compatible instruments can also support communication across services. (p181, p189)",
+    "front": "Which country examples illustrate compatible cross-setting interRAI adoption?",
+    "back": "New Zealand adopted interRAI Home Care and Long-Term Care systems nationally, while Belgium (preparing bel-RAI) and Ontario, Canada implemented multiple compatible instruments from the suite (p181, p189).",
     "questionIds": [],
     "recallKeys": [
       "13s:14"
@@ -22191,8 +22204,8 @@
   {
     "id": "ch13-study-15",
     "chapter": "13",
-    "front": "How can a country expand geriatric capacity beyond training more physicians?",
-    "back": "Train other disciplines and improve referral, assessment and service organization across settings. Several countries described geriatric certification in other professions. (p181, p189)",
+    "front": "How can health systems expand geriatric capacity beyond simply training more physicians?",
+    "back": "By certifying and training non-physician disciplines (most commonly nurses, followed by physical therapists, occupational therapists, and social workers), equipping general physicians with geriatrics training, adopting standardized cross-setting assessments, and reorganizing referral, collaborative hospital teams, and community services (p181, p186–189).",
     "questionIds": [],
     "recallKeys": [
       "13s:15"

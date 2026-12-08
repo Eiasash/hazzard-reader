@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v536",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages (v2), full Cram panels, and practice explanations: Age-Friendly Care, Geriatrics Around the World, The Patient Perspective, Surgical Quality and Outcomes, and Managing the Care of Patients with Multiple Chronic Conditions"
+      ]
+    },
+    {
       "version": "v535",
       "date": "2026-12-08",
       "changes": [
