@@ -73,7 +73,7 @@ Definitions of constipation in older people in medical and nursing literature ha
 - Loose stools are rarely present without the use of laxatives
 - Insufficient criteria for irritable bowel syndrome
 
-  > Current practice (not the book): Rome IV (2016) and Rome V (2026) require two or more of straining, lumpy or hard stools, incomplete evacuation, anorectal blockage and manual maneuvers in more than 25% of defecations, or fewer than three spontaneous bowel movements a week, met for the last 3 months with onset at least 6 months before diagnosis; the table's "12 wk in the last 12 mo" is the Rome II window. Rome V renames the disorder chronic constipation. — Rome Foundation, Rome V, 2026; Simren et al., 2017.
+  > Current practice (not the book): Rome IV (2016) and Rome V (2026) require two or more of six features (straining, lumpy or hard stools, incomplete evacuation, anorectal blockage and manual maneuvers, each in more than 25% of defecations, and fewer than three spontaneous bowel movements a week; low frequency is one of the six and is not enough alone), met for the last 3 months with onset at least 6 months before diagnosis; the table's "12 wk in the last 12 mo" is the Rome II window. Rome V renames the disorder chronic constipation. — Rome Foundation, Rome V, 2026; Simren et al., 2017.
 
 *Clinical Constipation*
 
