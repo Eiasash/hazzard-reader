@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v537",
+      "version": "v538",
       "date": "2026-12-08",
       "changes": [
         "Study pages and Cram updated to v2: Institutional Long-Term and Post-Acute Care (ch 16), Value-Based Care (ch 19), Social Workers (ch 20), Integrative Medicine (ch 24), Chronic Disease Self-Management (ch 25), The Aging Brain (ch 56), and Hepatic, Pancreatic, and Biliary Diseases (ch 86)"
+      ]
+    },
+    {
+      "version": "v537",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages and Quick revision rewritten into one teaching flow: Dementia Including Alzheimer Disease, Delirium, Parkinson Disease and Related Disorders, Frailty, Falls, Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
       ]
     },
     {
