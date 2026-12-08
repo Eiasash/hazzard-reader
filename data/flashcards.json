@@ -3186,7 +3186,7 @@
     "id": "ch83-aki-drug-exception",
     "chapter": "83",
     "front": "An older adult with poor intake takes etoricoxib, candesartan, empagliflozin and escitalopram. Which is the exception to the usual perfusion or volume-related AKI mechanisms?",
-    "back": "Escitalopram. NSAIDs impair compensatory afferent dilation, ARBs can lower glomerular pressure during hypoperfusion, and osmotic diuresis with empagliflozin can worsen depletion. Hazzard 8e, p. 1282 and the empagliflozin prescribing information.",
+    "back": "Escitalopram. NSAIDs impair compensatory afferent dilation, ARBs can lower glomerular pressure during hypoperfusion; empagliflozin can deplete volume (label), although SGLT2 inhibitors do not appear to increase AKI risk overall. Hazzard 8e, p. 1282; Harrison 22e, pp. 2373–2374; empagliflozin prescribing information.",
     "page": 1282,
     "anchor": "ch83-aki-nephrotoxins",
     "questionIds": [
@@ -3209,7 +3209,7 @@
     "id": "ch83-cirrhosis-perfusion",
     "chapter": "83",
     "front": "How can a patient with cirrhosis and ascites have prerenal AKI?",
-    "back": "Portal hypertension and splanchnic vasodilation reduce effective arterial filling despite excess total-body fluid. Compensatory renal vasoconstriction can further lower filtration. The table places liver disease with fluid redistribution in the prerenal column. Hazzard 8e, p. 1281.",
+    "back": "Portal hypertension and splanchnic vasodilation reduce effective arterial filling despite excess total-body fluid. Compensatory renal vasoconstriction can further lower filtration. The table places liver disease with fluid redistribution in the prerenal column. Hazzard 8e, p. 1281; Harrison 22e, pp. 2374–2375.",
     "page": 1281,
     "anchor": "exam-p1281-mcq-37ef49b08af5012046c10790",
     "questionIds": [
@@ -3313,7 +3313,7 @@
     "id": "ch83-cognitive-trial",
     "chapter": "83",
     "front": "Advanced dementia and uremic delirium seem clinically indistinguishable. How can a dialysis trial inform the decision?",
-    "back": "Agree on goals, timeframe and reassessment. Improvement in cognition may take 3–4 weeks, and a predefined 4–6 week trial can clarify benefit or burden. Hazzard 8e, pp. 1291, 1293.",
+    "back": "Agree on goals, timeframe and reassessment. Uremic symptoms may take as long as 3–4 weeks to clear with dialysis, and a predefined trial (usually 4–6 weeks) can clarify benefit or burden. Hazzard 8e, pp. 1291, 1293.",
     "page": 1291,
     "anchor": "ch83-trial-dialysis",
     "questionIds": [
@@ -3373,7 +3373,7 @@
     "id": "ch83-vitamin-c-oxalate",
     "chapter": "83",
     "front": "What supplement can increase the risk of calcium oxalate arthritis in a dialysis patient?",
-    "back": "Vitamin C is converted to oxalate. Kidney failure and limited dialysis clearance allow oxalate accumulation and crystal deposition in the joint. Harrison 21e, ch. 372, p. 2867.",
+    "back": "Vitamin C is converted to oxalate. Kidney failure and limited dialysis clearance allow oxalate accumulation and crystal deposition in the joint. Harrison 22e, p. 2962.",
     "page": 2867,
     "anchor": "ch83-harrison-oxalate",
     "questionIds": [
@@ -3385,7 +3385,7 @@
     "id": "ch83-uremic-burr-cells",
     "chapter": "83",
     "front": "What red-cell shape on a peripheral smear is associated with uremia?",
-    "back": "Burr cells, or echinocytes, have small regularly spaced spines. Acanthocytes have irregular projections. Harrison 21e, ch. 63, p. 434, Figure 63-10.",
+    "back": "Burr cells, or echinocytes, have small regularly spaced spines. Acanthocytes have irregular projections. Harrison 22e, p. 446, Figure 66-10.",
     "page": 434,
     "anchor": "ch83-harrison-burr",
     "questionIds": [
@@ -4144,7 +4144,7 @@
     "id": "ch81-oxygen-rest",
     "chapter": "81",
     "front": "A stable patient has PaO₂ 58 mm Hg at rest and cor pulmonale. Why does he qualify for daily oxygen?",
-    "back": "Cor pulmonale extends eligibility to PaO₂ ≤59 mm Hg or SpO₂ ≤89%. Without a qualifying complication, use PaO₂ ≤55 or SpO₂ ≤88%. Daily oxygen in severe resting hypoxemia improves survival. Table 81-11, p1256.",
+    "back": "Cor pulmonale extends eligibility to PaO₂ ≤59 mm Hg (7.9 kPa) or SpO₂ ≤89%. Without a qualifying complication, use PaO₂ ≤55 mm Hg (7.3 kPa) or SpO₂ ≤88%. Daily oxygen in severe resting hypoxemia improves survival. Table 81-11, p1256.",
     "page": 1256,
     "anchor": "exam-p1256-mcq-26e8f15baa3a145e21c8d533",
     "questionIds": [
@@ -4167,7 +4167,7 @@
     "id": "ch81-cognition",
     "chapter": "81",
     "front": "A patient scores 23/30 on the MMSE. What should you ask him to do with his inhaler?",
-    "back": "Demonstrate the complete preparation and inhalation sequence. MMSE below 24 predicts difficulty learning the technique, but observed performance determines the change needed. Hazzard 8e teaching, p1255.",
+    "back": "Demonstrate the complete preparation and inhalation sequence. A Mini-Mental State Examination (MMSE) score below 24 is associated with impaired ability to learn inhaler technique, but observed performance determines the change needed. Hazzard 8e teaching, p1255.",
     "page": 1255,
     "anchor": "ch81-technique",
     "questionIds": [
@@ -4178,7 +4178,7 @@
     "id": "ch81-ics-bone",
     "chapter": "81",
     "front": "Which systemic adverse effect matters when an older adult uses high-dose inhaled fluticasone for years?",
-    "back": "Accelerated bone mineral loss and increased fracture risk have been observed above 1000 micrograms/day or equivalent. Review osteoporosis prevention and the continuing indication for ICS (inhaled corticosteroids). Hazzard 8e, p1253.",
+    "back": "Doses above 1000 micrograms/day of fluticasone or equivalent appear to be associated with accelerated bone mineral loss and increased fracture risk (studies on osteoporosis are mixed). Consider osteoporosis prevention and review the continuing indication for ICS (inhaled corticosteroids). Hazzard 8e, p1253.",
     "page": 1253,
     "anchor": "exam-p1253-mcq-0a8fce186272773039f15df2",
     "questionIds": [
@@ -4585,7 +4585,7 @@
     "id": "ch53-nail-or-sliding-screw",
     "chapter": "53",
     "front": "A short nail carries a screw into the native femoral head. Which fracture is most likely? What if the line lies below the lesser trochanter?",
-    "back": "The short cephalomedullary construct in the exam suggests an intertrochanteric fracture. A displaced subtrochanteric fracture generally needs a nail that spans the unstable fragments. Hazzard 8e, p. 794, and Bhandari and Swiontkowski, pp. 2054–2056, 2060.",
+    "back": "The short cephalomedullary construct in the exam suggests an intertrochanteric fracture. For a subtrochanteric fracture (within 5 cm below the lesser trochanter), an intramedullary nail spanning the fracture has become standard for most older patients, with less reoperation and nonunion than an extramedullary plate and screws. Hazzard 8e, p. 794, and Bhandari and Swiontkowski, pp. 2054–2056, 2060.",
     "page": 794,
     "anchor": "exam-p794-mcq-d59bcda0cc381a35cc3134db",
     "questionIds": [
@@ -4633,7 +4633,7 @@
     "id": "ch53-prognosis",
     "chapter": "53",
     "front": "An older man asks about survival and walking one year after hip fracture. What estimates apply?",
-    "back": "The chapter estimates first-year mortality at about 36% in men and 18% in women. Up to half of previously independent adults may still use a walking aid at a year. Hazzard 8e, pp. 793, 801.",
+    "back": "The chapter estimates first-year mortality at about 36% in men and 18% in women. Up to half of previously independent adults may depend on a cane or walker for walking at a year; counting any use of a walking aid, the 2017 review gives 80% of previously community-dwelling patients. Hazzard 8e, pp. 793, 801; Bhandari and Swiontkowski, p. 2054.",
     "page": 793,
     "anchor": "ch53-prognosis",
     "questionIds": [
@@ -4667,7 +4667,7 @@
     "id": "ch53-anesthetic-choice",
     "chapter": "53",
     "front": "An older adult taking apixaban needs hip surgery. Does choosing spinal anesthesia confer a survival advantage?",
-    "back": "No mortality advantage has been demonstrated. Apixaban dose and timing guide the safety of neuraxial puncture. Surgical bleeding risk still matters with general anesthesia. The examination accepted all choices. Hazzard 8e, p. 797 and ASRA 5th edition, apixaban guidance.",
+    "back": "No mortality advantage has been demonstrated. Apixaban dose and timing guide the safety of neuraxial puncture: the ASRA fourth edition suggests stopping apixaban 72 hours before a neuraxial block. Surgical bleeding risk still matters with general anesthesia. The examination accepted all choices. Hazzard 8e, p. 797; ASRA fourth edition, 2018, recommendation 7.1.",
     "page": 797,
     "anchor": "exam-p797-mcq-10163f2b99f5abe875d7d917",
     "questionIds": [
@@ -7791,7 +7791,7 @@
     "chapter": "97",
     "page": 1531,
     "anchor": "ch97-primary-adrenal-signs",
-    "front": "Weight loss, orthostasis, sodium 124 and potassium 5.4 suggest which response to ACTH (adrenocorticotropic hormone)?",
+    "front": "Weight loss, orthostasis, sodium 124 mmol/L and potassium 5.4 mmol/L suggest which response to ACTH (adrenocorticotropic hormone)?",
     "back": "An inadequate stimulated cortisol response. Hyperkalemia and orthostasis favor accompanying aldosterone deficiency in primary adrenal failure. Secondary failure generally spares aldosterone. Related Hazzard 8e, pp. 1531–1532.",
     "questionIds": [
       "mcq-bbadbe9e5282d5e1d70af0eb",
@@ -7818,7 +7818,7 @@
     "chapter": "97",
     "page": 1538,
     "anchor": "exam-p1538-mcq-d0fbd7b7469793665d39657d",
-    "front": "An older inpatient has confusion, calcium 11.5, creatinine 3 and PTH (parathyroid hormone) below normal. Which mechanism fits, and how does tertiary disease differ?",
+    "front": "An older inpatient has confusion, calcium 11.5 mg/dL (2.9 mmol/L), creatinine 3 mg/dL (265 µmol/L) and PTH (parathyroid hormone) below normal. Which mechanism fits, and how does tertiary disease differ?",
     "back": "Myeloma can cause osteolytic hypercalcemia and kidney injury. PTH is appropriately suppressed. Tertiary hyperparathyroidism follows longstanding secondary disease and produces autonomous PTH despite hypercalcemia. Hazzard 8e, pp. 1536–1538, Table 97-9.",
     "questionIds": [
       "mcq-d0fbd7b7469793665d39657d",
@@ -7843,7 +7843,7 @@
     "page": 1539,
     "anchor": "exam-p1539-mcq-22e94436a9815853eed097a3",
     "front": "Does a T-score of minus 2.1 by itself meet a parathyroid surgery criterion? What other skeletal finding matters?",
-    "back": "No. Mildly low bone mass alone falls short. A vertebral fracture is a separate criterion. The Fifth Workshop uses a T-score of minus 2.5 or lower. An informed patient can still elect surgery when medically suitable. Hazzard 8e, pp. 1538–1539, Table 97-10.",
+    "back": "No. Mildly low bone mass alone falls short. A vertebral fracture is a separate criterion. The Fifth Workshop keeps a T-score below minus 2.5 at any site, or a vertebral fracture. An informed patient can still elect surgery when medically suitable. Hazzard 8e, pp. 1538–1539, Table 97-10; Harrison 22e, Table 422-2.",
     "questionIds": [
       "mcq-22e94436a9815853eed097a3"
     ]
@@ -7854,7 +7854,7 @@
     "page": 1539,
     "anchor": "exam-p1539-mcq-474c586de9e8dcfbda4ad496",
     "front": "Which measurement supports parathyroidectomy: coronary calcium or urinary calcium above 400 mg over 24 hours?",
-    "back": "Urinary calcium. Table 97-10 treats this as renal involvement. The 2022 Fifth Workshop uses above 250 mg/day in women or 300 in men. Stones and creatinine clearance below 60 mL/min are independent renal criteria. Hazzard 8e, p. 1539.",
+    "back": "Urinary calcium. Table 97-10 treats this as renal involvement. The 2022 Fifth Workshop uses above 300 mg/day (7.5 mmol) in men or 250 mg/day (6.25 mmol) in women with increased stone risk on biochemical stone-risk analysis. Stones and creatinine clearance below 60 mL/min are independent renal criteria. Hazzard 8e, p. 1539; Harrison 22e, Table 422-2.",
     "questionIds": [
       "mcq-474c586de9e8dcfbda4ad496"
     ]
@@ -10588,7 +10588,7 @@
     "id": "ch97-study-recall-4",
     "chapter": "97",
     "front": "What serum prolactin range defines \"mild\" hyperprolactinemia that generally does not need treatment, and what should still be checked?",
-    "back": "Mild hyperprolactinemia is 20 to 50 ng/mL; check a serum TSH to exclude primary hypothyroidism as the cause (p1525, p1528).",
+    "back": "Mild hyperprolactinemia is 20 to 50 ng/mL (µg/L); check a serum TSH to exclude primary hypothyroidism as the cause (p1525, p1528).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-4"
@@ -10614,7 +10614,7 @@
     "id": "ch97-study-recall-8",
     "chapter": "97",
     "front": "In the Testosterone Trials, what was the baseline testosterone cutoff and the treatment target range?",
-    "back": "Participants had a baseline morning total testosterone below 275 ng/dL, and testosterone was dosed to a target range of 500 to 800 ng/dL (p1534).",
+    "back": "Participants had a baseline morning total testosterone below 275 ng/dL (9.5 nmol/L), and testosterone was dosed to a target range of 500 to 800 ng/dL (17.3 to 27.8 nmol/L) (p1534).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-8"
@@ -10627,7 +10627,7 @@
     "id": "ch97-study-recall-12",
     "chapter": "97",
     "front": "What laboratory and skeletal thresholds does Hazzard give for parathyroidectomy, and how do the current renal thresholds differ?",
-    "back": "The book gives serum calcium more than 1 mg/dL above the upper limit of normal, T-score below −2.5, creatinine clearance below 60 mL/min, or 24-hour urine calcium above 400 mg (p1526, p1538–p1539). For asymptomatic primary hyperparathyroidism, the Fifth International Workshop uses 24-hour urine calcium above 250 mg in women or above 300 mg in men and a T-score of −2.5 or lower (2022, recommendation 5.1).",
+    "back": "The book gives serum calcium more than 1 mg/dL above the upper limit of normal, T-score below −2.5, creatinine clearance below 60 mL/min, or 24-hour urine calcium above 400 mg (p1526, p1538–p1539). For asymptomatic primary hyperparathyroidism, the Fifth International Workshop (2022) uses 24-hour urine calcium above 300 mg a day in men or above 250 mg in women with increased stone risk on biochemical stone-risk analysis, and adds age below 50 (Harrison 22e, Table 422-2).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-12"
@@ -10640,7 +10640,7 @@
     "id": "ch97-study-recall-14",
     "chapter": "97",
     "front": "What is the safe upper limit of daily vitamin D3 intake per the Institute of Medicine, and above what level does early biochemical toxicity appear?",
-    "back": "The Institute of Medicine safe upper limit is 4,000 IU daily; early biochemical indications of toxicity have been reported when 25-hydroxyvitamin D exceeded 90 ng/mL, and the first indication of overtreatment is hypercalciuria (p1540).",
+    "back": "The Institute of Medicine safe upper limit is 4,000 IU daily; early biochemical indications of toxicity have been reported when 25-hydroxyvitamin D exceeded 90 ng/mL (225 nmol/L), and the first indication of overtreatment is hypercalciuria (p1540).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-14"
@@ -12063,7 +12063,7 @@
     "id": "ch83-study-recall-5",
     "chapter": "83",
     "front": "How is AKI classified by urine output, and which category has the best prognosis?",
-    "back": "Acute kidney injury is classified as nonoliguric (above 400 mL/day), oliguric (100 to 400 mL/day), and anuric (below 100 mL/day); nonoliguric AKI carries the better prognosis (p1280).",
+    "back": "Acute kidney injury is classified as nonoliguric (400 mL/day or more), oliguric (100 to below 400 mL/day), and anuric (below 100 mL/day); Harrison 22e (p. 2380) defines oliguria as below 400 mL/24 h, and the book prints nonoliguric as \"> 400\" and oliguric as \"100–400\"; nonoliguric AKI carries the better prognosis (p1280).",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-5"
