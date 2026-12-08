@@ -10130,7 +10130,7 @@
     "35s": [
       {
         "title": "Biopsychosocial Model, Epidemiology, Cognition, and Palliative Care",
-        "mnemonic": "IBM = Bio + Psycho + Social (Focal Woman + Partner); Israel: 48% women vs 76% men married (≥65 y, end-2024); NSHAP: 85% → 40% partnered; +3–6 y in good health",
+        "mnemonic": "IBM = Bio + Psycho + Social (Focal Woman + Partner); Israel: 48% women vs 76% men married (≥65 y, end-2024); partnership falls with age; good health adds sexually active years",
         "page": "503–508",
         "groups": [
           {
@@ -10146,17 +10146,17 @@
             "title": "Partnership, sexual activity, life expectancy, and problem rates (p504–508)",
             "items": [
               "Israel (CBS 344/2026): female life expectancy 85.9 y vs men 81.4 y (2025; at age 65: 23.0 y vs 20.2 y); women = 55.4% of 65+, 57.6% of 75+, 61.6% of 85+ (end-2025); married ≥65 (end-2024): 48% women vs 76% men (widowed 31% vs 9%; ~70% of women ≥85 widowed); living alone (2025): ~32% women vs ~14% men",
-              "In the NSHAP cohort (N = 1,550 women), ~85% aged 57–64 were partnered, dropping by age 85 to ~40% partnered and <20% of all women sexually active (earlier male mortality); check denominators (all women vs partnered women)",
+              "Partnership falls steeply with age (earlier male mortality), so only a minority of all women in their 80s are sexually active; check denominators (all women vs partnered women)",
               "Sexually inactive older heterosexual couples most commonly cite the male partner's health; healthier wives frequently assume a caregiver role that disrupts romantic dynamics",
-              "Among sexually active partnered women (NSHAP): frequency 1–3×/month, ~45% oral sex, ~25% aged 57–85 masturbated in prior year (identical with/without partner; 50% in older men); 5% ever / 0.3% (5 women) current female partner (underreported); lesbian/bisexual adults ≥50 less likely to be partnered",
-              "Sexually active life expectancy at age 55 (Lindau BMJ 2010): ~16 years for partnered women (~10.6 years all women overall), with good health adding 3–6 years",
-              "~50% of sexually active older women report one bothersome problem and nearly 1/3 report two; ages 65–74: 38% low interest, 43% lubrication difficulty, 33% inability to climax, 19% dyspareunia, 22% unpleasurable sex, 13% performance anxiety, 31% avoiding sex"
+              "Among sexually active partnered women, frequency is comparable to younger adults and masturbation persists regardless of partner status; same-sex partnership is likely underreported; lesbian/bisexual adults ≥50 less likely to be partnered",
+              "Sexually active life expectancy is longer for partnered women, and good health adds years of sexually active life",
+              "~50% of sexually active older women report one bothersome problem and nearly 1/3 report two"
             ]
           },
           {
             "title": "Cognitive impairment, long-term care, and palliative care (p505–507)",
             "items": [
-              "NSHAP Wave II cognitive impairment: men more likely partnered than women (83% vs 57%); ~50% of partnered adults (including 40% aged 80–91) are sexually active; 14% women and 17% men engage in obligatory sex; include sexual wishes in advance directives because consent capacity waxes and wanes",
+              "With cognitive impairment or dementia, men are more often partnered than women; many partnered adults remain sexually active into their 80s; sexual problems are common, some engage in obligatory sex, and few discuss it with a clinician",
               "Long-term care residents face partner scarcity, lack of privacy, dysfunction, negative staff attitudes, heightened LGBT stigma, and greater exploitation risk with cognitive impairment",
               "Palliative care exception (Hazzard): when intimacy is a patient goal near end of life, palliation may include sex hormone therapy even after estrogen-sensitive cancer or timing breakthrough pain medication before sex"
             ]
@@ -10193,7 +10193,7 @@
           {
             "title": "Sexual trauma, intimate partner violence, and elder sexual abuse (p509–510)",
             "items": [
-              "Lifetime IPV affects 20%–26% of older women (~40% severe); 9% aged 57–85 report lifetime forced sex (~40% ≤19 y, 16% >40 y); 3% aged ≥60 report coercion since age 55; risk factors for late-life rape/abuse include no partner, cognitive impairment, and institutionalization",
+              "Lifetime IPV affects 20%–26% of older women (~40% severe); lifetime forced sex and late-life coercion are reported by a minority; risk factors for late-life rape/abuse include no partner, cognitive impairment, and institutionalization",
               "Sexual trauma raises risk of vaginismus, dyspareunia, anorgasmia, lack of pleasure, and disturbing fantasies—treat with psychotherapy plus medical/pelvic physical therapy",
               "Screen privately at new/annual visits (USPSTF 2025: I statement for asymptomatic elder abuse; stay vigilant for red flags): normalize, state local mandatory-reporting limits (Israel Penal Law §368d for helpless older adults/facility residents), ask concrete questions on threats, physical harm, forced sex, and interference with assistive devices or basic care; suspect abuse in acute care with unexplained injury, recurrent vague visits, acute mental status change, or an interfering companion"
             ]
