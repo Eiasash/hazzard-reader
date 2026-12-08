@@ -11424,123 +11424,6 @@
     "page": 1556
   },
   {
-    "id": "ch101-study-recall-3",
-    "chapter": "101",
-    "front": "How does the male:female ratio of RA differ between typical (younger-onset) RA and LORA?",
-    "back": "Typical RA affects women 2 to 3 times more often than men, whereas female predominance narrows in late-onset disease (p1608), where LORA occurs with a roughly 1:1 male-to-female ratio (p1610).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1608",
-    "page": 1608
-  },
-  {
-    "id": "ch101-study-recall-4",
-    "chapter": "101",
-    "front": "What joint pattern and demographic features characterize LORA (Table 101-2)?",
-    "back": "LORA is characterized by onset after age 60, roughly 1:1 male-to-female ratio, acute-onset oligoarticular disease (2 to 6 joints) involving large and proximal joints (such as shoulders), systemic complaints such as weight loss, absence of rheumatoid nodules, common sicca symptoms, and elevated ESR (p1610). Note: Table 101-2 also lists \"often negative RF\", whereas the text on p1610 notes that lower RF frequency in LORA has not been confirmed in more recent studies.",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1610",
-    "page": 1610
-  },
-  {
-    "id": "ch101-study-recall-5",
-    "chapter": "101",
-    "front": "What is RS3PE syndrome and how does it typically respond to treatment?",
-    "back": "RS3PE stands for remitting, seronegative, symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is generally RF- and ANA-negative with high ESR, and responds promptly to low-dose prednisone (pp1610–1611).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1610",
-    "page": 1610
-  },
-  {
-    "id": "ch101-study-recall-8",
-    "chapter": "101",
-    "front": "At what glucocorticoid doses, and with what reported infection risks, did older adults (>75 years) with RA show increased serious-infection rates?",
-    "back": "For adults with RA older than 75 years, p1618 prints 20%, 32%, and 47% increased risk of serious infection at ≤5 mg/day, >5 to 10 mg/day, and >10 mg/day, respectively, compared with 13% without glucocorticoids. Current practice (not the book): in the source cohort (George et al., Ann Intern Med 2020, Table 3, adults ≥75 years on stable DMARDs), 12.8, 20.0, 32.0, and 46.8 are crude hospitalized-infection rates per 100 person-years (not % increased risk), with adjusted hazard ratios of 1.31, 1.74, and 2.23 versus no glucocorticoid.",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1618",
-    "page": 1618
-  },
-  {
-    "id": "ch101-study-recall-9",
-    "chapter": "101",
-    "front": "How is late-onset lupus (LOL) defined, and what fraction of all SLE cases does it represent?",
-    "back": "Symptom onset after age 55; it represents approximately 10% of all SLE cases (p1619).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1619",
-    "page": 1619
-  },
-  {
-    "id": "ch101-study-recall-11",
-    "chapter": "101",
-    "front": "When was belimumab first approved, and when was its indication expanded to lupus nephritis?",
-    "back": "Hazzard dates initial FDA approval to 2011 and the expanded active lupus nephritis indication to 2021 (pp1621–1622). Current practice (not the book): US supplemental FDA approval for active lupus nephritis was issued in December 2020 (FDA 2020; Harrison 22e, p. 2835).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-11"
-    ],
-    "fromRecall": true,
-    "anchor": "p1621",
-    "page": 1621
-  },
-  {
-    "id": "ch101-study-recall-12",
-    "chapter": "101",
-    "front": "What are the diagnostic thresholds for a positive Schirmer test and a positive minor salivary gland biopsy in Sjögren syndrome?",
-    "back": "Hazzard lists a positive Schirmer test as less than 5 mm wet after 5 minutes and a positive minor salivary gland biopsy as more than 1 focus (≥50 lymphocytes) per 4 mm² (p1622). Current practice (not the book): the 2016 ACR/EULAR primary Sjögren criteria use inclusive cut-offs of Schirmer ≤5 mm/5 min and focus score ≥1 focus/4 mm² (Shiboski et al., Arthritis Rheumatol 2017; Harrison 22e, p. 2879).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1622",
-    "page": 1622
-  },
-  {
-    "id": "ch101-study-recall-14",
-    "chapter": "101",
-    "front": "What dose thresholds define higher risk for hydralazine-induced lupus (HIL)?",
-    "back": "Risk is dose-dependent and highest in patients taking more than 200 mg/day or with a cumulative dose over 100 g (p1625).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1625",
-    "page": 1625
-  },
-  {
-    "id": "ch101-study-recall-15",
-    "chapter": "101",
-    "front": "What is the most common rheumatic syndrome associated with malignancy, and which cancer most often causes it?",
-    "back": "Hypertrophic osteoarthropathy—almost always caused by metastatic lung cancer in Western populations (p1625).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1625",
-    "page": 1625
-  },
-  {
     "id": "ch102-study-recall-3",
     "chapter": "102",
     "front": "What historical clue helps differentiate an osteoporotic sacral insufficiency fracture, and how often is there a preceding fall?",
@@ -11617,300 +11500,6 @@
     "fromRecall": true,
     "anchor": "p1639",
     "page": 1639
-  },
-  {
-    "id": "ch104-study-recall-2",
-    "chapter": "104",
-    "front": "In what fraction of older adults with serious infection is fever absent, and when can lower temperatures indicate fever in a nursing-home resident?",
-    "back": "Up to one-third may have a serious infection without reaching the conventional 38 °C threshold (p1669). Current practice (not the book): For nursing-home residents, a single oral temperature above 37.8 °C, repeated oral temperatures above 37.2 °C (or rectal above 37.5 °C), or a rise above usual baseline of more than 1.1 °C identifies fever earlier. IDSA long-term-care fever guideline.",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1669",
-    "page": 1669
-  },
-  {
-    "id": "ch104-study-recall-3",
-    "chapter": "104",
-    "front": "What two culture practices should almost always be avoided in older adults, and why?",
-    "back": "Hazzard says that, almost universally, skin surface swabs and urine cultures in patients with a long-term indwelling catheter should be avoided. Colonization makes these results misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671). Current practice (not the book): For suspected symptomatic CAUTI, IDSA advises culture before antibiotics when feasible (from the freshly placed catheter if replaced). In older adults with bacteriuria and isolated delirium or falls without local urinary or systemic signs, IDSA 2019 advises evaluating other causes rather than giving antibiotics. IDSA, recommendations 45–46.",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1668",
-    "page": 1668
-  },
-  {
-    "id": "ch104-study-recall-6",
-    "chapter": "104",
-    "front": "Compare fever and leukocytosis rates in infective endocarditis for older compared with younger adults, and state how much TEE improves diagnostic yield over TTE in seniors.",
-    "back": "In adults aged 65 years or older, infective endocarditis causes fever in 55% and leukocytosis in 25%, compared with 80% and 60% in younger adults. Transesophageal echocardiography (TEE) improves diagnostic yield by 45% over transthoracic echocardiography (TTE) in older adults (p1671).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1671",
-    "page": 1671
-  },
-  {
-    "id": "ch104-study-recall-7",
-    "chapter": "104",
-    "front": "What organisms predominate in early (<60 day) vs late (>60 day) prosthetic device infections?",
-    "back": "Early infections (fewer than 60 days after implantation) are caused mainly by skin flora (coagulase-negative staphylococci, Staphylococcus aureus, and diphtheroids). Late infections (more than 60 days) more often follow asymptomatic bacteremia seeding the implant from a wider array of organisms, including gastrointestinal and genitourinary sources, although staphylococci still predominate (p1671, p1674).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1671",
-    "page": 1671
-  },
-  {
-    "id": "ch104-study-recall-8",
-    "chapter": "104",
-    "front": "What defines a \"high risk\" prosthetic joint for the historical discussion of dental prophylaxis, and how does current guidance differ?",
-    "back": "Prosthetic joint (PJ) placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: In general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection (or for vascular grafts). Decisions on timing of dental care and rare prophylaxis in immunocompromised patients (prescribed by the orthopedic surgeon) should use shared decision-making with the patient and orthopedic team; the American Dental Association (ADA) does not endorse a blanket 3-month delay for nonurgent invasive dental procedures. For IE dental prophylaxis, AHA 2026 reserves antibiotics for highest-risk cardiac conditions only, no longer recommends clindamycin, and advises against routine GI/GU prophylaxis. ADA guideline, 2015 · ADA Council on Scientific Affairs position statement, April 2026.",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-8"
-    ],
-    "fromRecall": true,
-    "answerSource": {
-      "label": "ADA guideline, 2015",
-      "href": "https://pubmed.ncbi.nlm.nih.gov/25569493/"
-    },
-    "studyReference": {
-      "anchor": "current-practice-1",
-      "label": "Current practice note"
-    },
-    "anchor": "p1674",
-    "page": 1674
-  },
-  {
-    "id": "ch104-study-recall-9",
-    "chapter": "104",
-    "front": "What are the asymptomatic C. difficile carriage rates in the community, outpatient-exposed community, and hospital/long-term care settings?",
-    "back": "Asymptomatic carriage rates are about 2% in community residents, 10% in community dwellers with outpatient health care exposure, and 20% to 50% in hospital or long-term care settings (p1675).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-10",
-    "chapter": "104",
-    "front": "What proportion of asymptomatic C. difficile carriers develop symptomatic CDI after receiving antibiotics, and what is the success rate of FMT (fecal microbiota transplantation) for refractory relapse?",
-    "back": "About 15% of asymptomatic carriers develop symptomatic C. difficile infection after antibiotics, and fecal microbiota transplantation achieves an 80% to 90% success rate for refractory relapse (p1675).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-12",
-    "chapter": "104",
-    "front": "What is the classic definition of fever of unknown origin (FUO), and how does Harrison 22e refine the temperature threshold?",
-    "back": "Hazzard gives the classic definition as temperature above 38.3 °C lasting at least 3 weeks and undiagnosed after 1 week of medical evaluation (p1675). Harrison 22e defines FUO as temperature 38.3 °C or higher on at least two occasions over at least 3 weeks in an immunocompetent patient, undiagnosed after thorough history, examination, and obligatory baseline tests (Harrison 22e, p. 149).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-13",
-    "chapter": "104",
-    "front": "In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace systemic lupus erythematosus (SLE) as the leading autoimmune causes?",
-    "back": "Nearly one in four; giant cell arteritis (GCA) and polyarteritis nodosa (PAN) replace SLE, which is essentially absent as a cause of FUO in older cohorts (p1675).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-14",
-    "chapter": "104",
-    "front": "What percentage of FUO cases in older patients falls into each of the five major categories in Table 104-2?",
-    "back": "Infections 35%, inflammatory disorders 28% (temporal arteritis/polymyalgia rheumatica 19%, polyarteritis nodosa 6%), malignancy 19% (hematologic 10%, solid 9%), other causes (pulmonary emboli or drug fever) 5%, and no diagnosis 13% (Table 104-2, p1675).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-15",
-    "chapter": "104",
-    "front": "Which three vaccine examples illustrate protective immune responses in older adults in this chapter, and which newer adult vaccines have been added to current schedules?",
-    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (p1668, p1676). Current adult schedules additionally include PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024/2025; PCV20 in Israel from February 2025) and a single-dose RSV vaccine for all adults ≥75 years and those aged 50–74 years at increased risk (CDC 2025–2026).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1668",
-    "page": 1668
-  },
-  {
-    "id": "ch105-study-recall-2",
-    "chapter": "105",
-    "front": "What four items make up the Shorr MDRO risk score, and what does a score of zero mean?",
-    "back": "The four items are recent hospitalization (4 points), admission from long-term care (3 points), hemodialysis (2 points), and critical illness (1 point); a score of 0 carries an 84% negative predictive value for multidrug-resistant organisms (p1682).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1682",
-    "page": 1682
-  },
-  {
-    "id": "ch105-study-recall-3",
-    "chapter": "105",
-    "front": "What rates of ESBL-producing Klebsiella were found among pneumonia isolates in the United States versus Europe?",
-    "back": "In the cited surveillance study, 20% of isolated Klebsiella spp. in the United States and 35% in Europe were ESBL-producing (p1683).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1683",
-    "page": 1683
-  },
-  {
-    "id": "ch105-study-recall-4",
-    "chapter": "105",
-    "front": "In what fraction of cases can the initial chest x-ray be falsely negative, and what should be done if suspicion for pneumonia remains?",
-    "back": "Up to 30% (more often with dehydration or neutropenia); repeat the film at 24-48 hours (p1684).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1684",
-    "page": 1684
-  },
-  {
-    "id": "ch105-study-recall-6",
-    "chapter": "105",
-    "front": "What are the sensitivity and specificity of the pneumococcal urinary antigen test, and what limits its use in relapse or treatment-response assessment?",
-    "back": "Sensitivity is above 60% and specificity is above 90%, and it remains positive until 3 months after resolution of pneumonia (p1685).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1685",
-    "page": 1685
-  },
-  {
-    "id": "ch105-study-recall-8",
-    "chapter": "105",
-    "front": "What vital-sign criteria define readiness for hospital discharge, and by what day do most patients stabilize?",
-    "back": "Discharge criteria are heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2 °C, systolic blood pressure above 90 mm Hg, SpO2 above 90%, good awareness, and oral tolerance; most patients stabilize by hospital day 3 to 4 (up to 7 days if frail) (p1687).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1687",
-    "page": 1687
-  },
-  {
-    "id": "ch105-study-recall-9",
-    "chapter": "105",
-    "front": "How is antibiotic treatment failure defined, and what mortality risk does it carry?",
-    "back": "Treatment failure is defined as no clinical stability by 3 to 4 days, or clinical deterioration, respiratory failure, or septic shock in the first 72 hours, and carries a fivefold increase in mortality. However, in older patients with severe pneumonia or serious comorbidity such as severe COPD or untreated heart failure, stability may take longer without implying therapeutic failure (p1690).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1690",
-    "page": 1690
-  },
-  {
-    "id": "ch105-study-recall-10",
-    "chapter": "105",
-    "front": "What duration of antibiotic therapy is sufficient for most older adults with pneumonia, and when should it be extended?",
-    "back": "5-7 days; extend for infection by Legionella, resistant gram-negative bacilli, or MRSA, or for persistent fever beyond 72 hours, persistence of more than one criterion of clinical instability, inadequate initial coverage, or complications (p1690).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1690",
-    "page": 1690
-  },
-  {
-    "id": "ch105-study-recall-12",
-    "chapter": "105",
-    "front": "Roughly what fraction of the world's population is estimated to be infected with M tuberculosis, and what is the bimodal age pattern of TB incidence?",
-    "back": "About 25% of the world's population (more than 1.7 billion people) is infected; incidence peaks at ages 15 to 35 years and again after age 65 years (p1691).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1691",
-    "page": 1691
-  },
-  {
-    "id": "ch105-study-recall-13",
-    "chapter": "105",
-    "front": "What is the two-step tuberculin test protocol in older adults, and why is it used?",
-    "back": "Because older adults have increased cutaneous anergy, if the first tuberculin skin test is negative (induration less than 10 mm), a second test is performed at 2 weeks; a positive result requires induration of 10 mm or more with an increase of 6 mm or more over the first test (p1693).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1693",
-    "page": 1693
-  },
-  {
-    "id": "ch105-study-recall-14",
-    "chapter": "105",
-    "front": "What isoniazid hepatotoxicity rate is seen in patients over 65, compared with those under 65?",
-    "back": "Isoniazid hepatotoxicity occurs in up to 4% to 5% of patients older than 65 years, compared with less than 1% of patients younger than 65 years (p1694).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1694",
-    "page": 1694
-  },
-  {
-    "id": "ch105-study-recall-15",
-    "chapter": "105",
-    "front": "At what bilirubin or transaminase thresholds should hepatotoxic TB drugs be stopped?",
-    "back": "Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or if transaminases exceed 5 times the upper limit of normal (or 3 times the upper limit of normal with hepatitis symptoms) (p1696).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1696",
-    "page": 1696
   },
   {
     "id": "ch108-study-recall-1",
@@ -13358,71 +12947,6 @@
     "fromRecall": true,
     "anchor": "p798",
     "page": 798
-  },
-  {
-    "id": "ch67-study-recall-2",
-    "chapter": "67",
-    "front": "What distinguishes primary from specialist palliative care?",
-    "back": "All clinicians can provide core symptom management, coordination, goals discussions and caregiver support; specialists contribute an interprofessional team with palliative expertise. (p1045)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1045",
-    "page": 1045
-  },
-  {
-    "id": "ch67-study-recall-5",
-    "chapter": "67",
-    "front": "What did the noncancer palliative-care meta-analysis associate with palliative care?",
-    "back": "Less emergency department use, hospitalization and symptom burden; dementia trials had been least promising. (p1047)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1047",
-    "page": 1047
-  },
-  {
-    "id": "ch67-study-recall-6",
-    "chapter": "67",
-    "front": "What should precede medication for dementia-related behavioral symptoms?",
-    "back": "Identify the behavior and severity, identify and remove physiologic and environmental triggers when possible, and attempt nonpharmacologic interventions. (p1047)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1047",
-    "page": 1047
-  },
-  {
-    "id": "ch67-study-recall-7",
-    "chapter": "67",
-    "front": "What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?",
-    "back": "An empiric stepwise protocol; most patients received acetaminophen at the first step. Opioids may be tried for nonresponders, and PAINAD (Pain Assessment in Advanced Dementia) may help assessment. (p1048)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1048",
-    "page": 1048
-  },
-  {
-    "id": "ch67-study-recall-11",
-    "chapter": "67",
-    "front": "What domains structure care for multimorbidity?",
-    "back": "Patient preferences, interpretation of evidence, prognosis, clinical feasibility, and optimization of therapies and care plans. (p1049)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-11"
-    ],
-    "fromRecall": true,
-    "anchor": "p1049",
-    "page": 1049
   },
   {
     "id": "ch92-study-recall-1",
@@ -22852,1173 +22376,705 @@
     "page": 102
   },
   {
-    "id": "ch42-study-recall-1",
-    "chapter": "42",
-    "front": "How did the December 2012 international consensus define frailty, what boundaries did it set, and at what age did it support screening?",
-    "back": "Frailty is a medical syndrome with multiple causes and contributors characterized by diminished strength, endurance, and reduced physiologic function that increases vulnerability to dependency and/or death. Its definition should not overlap with disability, cannot be exhaustively defined by sarcopenia or multimorbidity alone, and supported screening for all adults aged 70 years and older (p617).",
+    "id": "ch101-study-recall-1",
+    "chapter": "101",
+    "front": "What are the mandatory entry prerequisites and score threshold for the 2010 ACR/EULAR rheumatoid arthritis classification criteria?",
+    "back": "Before scoring, the patient must have (1) at least 1 joint with definite clinical synovitis and (2) synovitis not better explained by another disease (p1607–1608). Hazzard's table prints a score of >6 (and \"1–3 large joints\" = 1 point); the original 2010 ACR/EULAR criteria classify definite RA at ≥6 out of 10 and score 2 to 10 large joints as 1 point (Harrison 22e, p. 2847).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-1"
+      "101s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p617",
-    "page": 617
+    "anchor": "p1607",
+    "page": 1607
   },
   {
-    "id": "ch42-study-recall-2",
-    "chapter": "42",
-    "front": "What are the five criteria of the Fried Physical Frailty Phenotype, and how many define frailty versus prefrailty?",
-    "back": "The five criteria are unintentional weight loss, weakness, exhaustion, slowness, and low physical activity (p619). Meeting 3 or more defines frailty and 0 defines robust; Table 42-3 scores 1 or 2 as intermediate/prefrail (p621), whereas the narrative on p619 calls 2 prefrail and 1 a risk factor.",
+    "id": "ch101-study-recall-3",
+    "chapter": "101",
+    "front": "How does the male-to-female ratio of RA differ between typical (younger-onset) RA and LORA?",
+    "back": "Typical RA affects women 2 to 3 times more often than men, whereas female predominance narrows in late-onset disease (p1608), where LORA occurs with a roughly 1:1 male-to-female ratio (p1610).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-2"
+      "101s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p619",
-    "page": 619
+    "anchor": "p1608",
+    "page": 1608
   },
   {
-    "id": "ch42-study-recall-3",
-    "chapter": "42",
-    "front": "What thresholds define the Fried unintentional weight-loss and weakness criteria?",
-    "back": "Unintentional weight loss is more than 4.5 kg (10 lb) lost unintentionally in the prior year, and weakness is measured handgrip strength in the lowest 20%, stratified by sex and body mass index (p620).",
+    "id": "ch101-study-recall-4",
+    "chapter": "101",
+    "front": "What joint pattern and demographic features characterize late-onset rheumatoid arthritis (LORA)?",
+    "back": "LORA is characterized by onset after age 60, roughly 1:1 male-to-female ratio, acute-onset oligoarticular disease (2 to 6 joints) involving large and proximal joints (such as shoulders), systemic complaints such as weight loss, absence of rheumatoid nodules, common sicca symptoms, and elevated ESR (p1610). Note: the summary table also lists \"often negative RF,\" whereas the accompanying text on p1610 states that earlier reports of lower RF frequency in LORA have not been confirmed in more recent studies.",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-3"
+      "101s:recall-4"
     ],
     "fromRecall": true,
-    "anchor": "p620",
-    "page": 620
+    "anchor": "p1610",
+    "page": 1610
   },
   {
-    "id": "ch42-study-recall-4",
-    "chapter": "42",
-    "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
-    "back": "Slowness is tested by timing a 4.6-m (15-ft) walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
+    "id": "ch101-study-recall-5",
+    "chapter": "101",
+    "front": "What is RS3PE syndrome and how does it typically respond to treatment?",
+    "back": "RS3PE stands for remitting, seronegative, and symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is generally RF- and ANA-negative with high ESR, and responds promptly to low-dose prednisone (p1610–1611).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-4"
+      "101s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p620",
-    "page": 620
+    "anchor": "p1610",
+    "page": 1610
   },
   {
-    "id": "ch42-study-recall-5",
-    "chapter": "42",
-    "front": "What weekly energy-expenditure cutoffs define the Fried low-activity criterion in men and women?",
-    "back": "Low physical activity is weekly energy expenditure in the lowest 20%, defined as below 383 kcal/week in men and below 270 kcal/week in women (p620).",
+    "id": "ch101-study-recall-6",
+    "chapter": "101",
+    "front": "Which airway safety evaluation is critical before endotracheal intubation in a patient with long-standing RA?",
+    "back": "Older patients with RA lasting more than 10 years are at particular risk of cervical spine disease and atlantoaxial (C1–C2) instability; evaluate the cervical spine before intubation because neck overextension can compress the brainstem or spinal cord (p1612).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-5"
+      "101s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p620",
-    "page": 620
+    "anchor": "p1612",
+    "page": 1612
   },
   {
-    "id": "ch42-study-recall-6",
-    "chapter": "42",
-    "front": "What three drawbacks of the Fried physical phenotype does Hazzard highlight?",
-    "back": "It omits a specific cognitive dimension despite the high disability risk of dual mobility-cognition decline, its weight-loss criterion can miss sarcopenic obesity, and several thresholds come from Cardiovascular Health Study cohort distributions that may not represent all clinical populations (p620).",
+    "id": "ch101-study-recall-7",
+    "chapter": "101",
+    "front": "Which mandatory infection screens must precede anticytokine (anti-TNF) and rituximab therapy in RA?",
+    "back": "Screen all patients for latent tuberculosis with a tuberculin skin test (Mantoux) or interferon-gamma release assay (IGRA) plus a chest radiograph before starting anticytokine therapy (treat latent TB for at least 1 month before starting anti-TNF; Harrison 22e, p. 2851), and screen for viral hepatitis (especially hepatitis B) before starting anti-TNF therapy or rituximab (p1614, p1617).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-6"
+      "101s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p620",
-    "page": 620
+    "anchor": "p1614",
+    "page": 1614
   },
   {
-    "id": "ch42-study-recall-7",
-    "chapter": "42",
-    "front": "How is Rockwood's Frailty Index calculated, how many deficits did the original index use, and what is its universal upper limit?",
-    "back": "The Frailty Index is the unweighted ratio of deficits present divided by total deficits considered, originally built from 70 measurements (p620, p623). It rises nonlinearly with age, is higher in women, and approaches a universal submaximal ceiling near 0.7 (p623).",
+    "id": "ch101-study-recall-8",
+    "chapter": "101",
+    "front": "At what glucocorticoid doses, and with what reported infection risks, did older adults (>75 years) with RA show increased serious-infection rates?",
+    "back": "For adults older than 75 years with RA on stable DMARDs, p1618 prints 20%, 32%, and 47% increased risk of serious infection at ≤5 mg/day, >5 to 10 mg/day, and >10 mg/day, respectively, compared with 13% without glucocorticoids. Current practice (not the book): in the source cohort (George et al., Ann Intern Med 2020, Table 3, adults ≥75 years with RA on stable DMARDs), 12.8, 20.0, 32.0, and 46.8 are crude hospitalized-infection rates per 100 person-years (not percentage increased risk), with adjusted hazard ratios of 1.31, 1.74, and 2.23 versus no glucocorticoid.",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-7"
+      "101s:recall-8"
     ],
     "fromRecall": true,
-    "anchor": "p620",
-    "page": 620
+    "anchor": "p1618",
+    "page": 1618
   },
   {
-    "id": "ch42-study-recall-8",
-    "chapter": "42",
-    "front": "On the original seven-category Clinical Frailty Scale, how do grades 4, 5, 6, and 7 differ?",
-    "back": "Grade 4 is apparently vulnerable (not frankly dependent, often \"slowed up\"), grade 5 is mildly frail (limited dependence for IADLs), grade 6 is moderately frail (help needed with both IADLs and basic ADLs), and grade 7 is severely frail (completely dependent for basic ADLs, or terminally ill) (p621).",
+    "id": "ch101-study-recall-9",
+    "chapter": "101",
+    "front": "How is late-onset lupus (LOL) defined, and what fraction of all SLE cases does it represent?",
+    "back": "Symptom onset after age 55; it represents approximately 10% of all SLE cases (p1619).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-8"
+      "101s:recall-9"
     ],
     "fromRecall": true,
-    "anchor": "p621",
-    "page": 621
+    "anchor": "p1619",
+    "page": 1619
   },
   {
-    "id": "ch42-study-recall-9",
-    "chapter": "42",
-    "front": "What are the frailty cutoffs and structures of the Edmonton Frail Scale, FRAIL Scale, and VES-13?",
-    "back": "The Edmonton Frail Scale covers 9 CGA-aligned domains scored 0 to 17 (p621, p623); the FRAIL Scale scores 5 self-report items (fatigue, resistance, ambulation, more than 5 illnesses, more than 5% weight loss) with 3 or higher indicating frailty (p622); and the VES-13 scores 0 to 10 with 3 or higher indicating frailty (p622).",
+    "id": "ch101-study-recall-11",
+    "chapter": "101",
+    "front": "When was belimumab first approved, and when was its indication expanded to lupus nephritis?",
+    "back": "Hazzard dates initial approval to 2011 and the expanded active lupus nephritis indication to 2021 (p1621–1622). Current practice (not the book): supplemental approval for active lupus nephritis was issued in December 2020 (Harrison 22e, p. 2835).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-9"
+      "101s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p621",
-    "page": 621
+    "anchor": "p1621",
+    "page": 1621
   },
   {
-    "id": "ch42-study-recall-10",
-    "chapter": "42",
-    "front": "What share of daily energy expenditure is resting metabolic rate (RMR), and how does RMR change as frailty develops?",
-    "back": "RMR accounts for 60% to 70% of total daily energy expenditure. It may initially rise above expected values during energetically costly homeostatic compensation (predicting mortality and multimorbidity), then falls as frailty develops when energy production becomes limiting (p626).",
+    "id": "ch101-study-recall-12",
+    "chapter": "101",
+    "front": "What are the diagnostic thresholds for a positive Schirmer test and a positive minor salivary gland biopsy in Sjögren syndrome?",
+    "back": "Hazzard lists a positive Schirmer test as less than 5 mm wet after 5 minutes and a positive minor salivary gland biopsy as more than 1 focus (≥50 lymphocytes) per 4 mm² (p1622). Current practice (not the book): the 2016 ACR/EULAR primary Sjögren criteria use inclusive cut-offs of Schirmer ≤5 mm/5 min and focus score ≥1 focus/4 mm² (Shiboski et al., Arthritis Rheumatol 2017; Harrison 22e, p. 2879).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-10"
+      "101s:recall-12"
     ],
     "fromRecall": true,
-    "anchor": "p626",
-    "page": 626
+    "anchor": "p1622",
+    "page": 1622
   },
   {
-    "id": "ch42-study-recall-11",
-    "chapter": "42",
-    "front": "What hormonal pattern defines multiple hormonal dysregulation in aging and frailty?",
-    "back": "Simultaneous mild declines in multiple anabolic hormones (DHEAS, testosterone, estrogens, growth hormone/IGF-1, and vitamin D) alongside relative preservation of catabolic hormones (thyroid hormones and cortisol); an isolated single hormonal alteration is unusual and suggests a specific impending disease (p625).",
+    "id": "ch101-study-recall-13",
+    "chapter": "101",
+    "front": "Which biologic class is NOT recommended for sicca symptoms in primary Sjögren syndrome, and what are the mainstays of dry-eye care?",
+    "back": "Anti-TNF agents are NOT recommended to treat sicca symptoms in primary Sjögren syndrome (etanercept and infliximab trials were negative). Dry-eye mainstays are preservative-free artificial tears, topical low-dose cyclosporine, and punctal occlusion (silicone implants or cautery); stop drying anticholinergic drugs (not \"cholinergic,\" as misprinted) and use oral pilocarpine or cevimeline for dry mouth (p1623).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-11"
+      "101s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p625",
-    "page": 625
+    "anchor": "p1623",
+    "page": 1623
   },
   {
-    "id": "ch42-study-recall-12",
-    "chapter": "42",
-    "front": "What is the community prevalence of frailty by age, and how often do older adults change Fried frailty states over 4.5 years?",
-    "back": "Average community prevalence at age 65 and older is 11% (range 4.0%–59%), rising to 16% at ages 80 to 84 and 26% at age 85 or older. Nearly 60% of adults older than 70 change frailty states at least once over 4.5 years, with progression more common than improvement and reversal from frail to nonfrail very unlikely (p626).",
+    "id": "ch101-study-recall-14",
+    "chapter": "101",
+    "front": "What dose thresholds define higher risk for hydralazine-induced lupus (HIL)?",
+    "back": "Risk is dose-dependent and highest in patients taking more than 200 mg/day or with a cumulative dose over 100 g (p1625).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-12"
+      "101s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p626",
-    "page": 626
+    "anchor": "p1625",
+    "page": 1625
   },
   {
-    "id": "ch42-study-recall-13",
-    "chapter": "42",
-    "front": "What three operational criteria define cognitive frailty, and how does frailty modify dementia risk?",
-    "back": "Cognitive frailty requires (1) physical frailty, (2) mild cognitive impairment (Clinical Dementia Rating 0.5), and (3) exclusion of Alzheimer disease and other dementias. Frailty also acts as an effect modifier: for a comparable neuroimaging burden of brain pathology, dementia risk is substantially higher in frail than nonfrail older adults (p627).",
+    "id": "ch101-study-recall-15",
+    "chapter": "101",
+    "front": "What is the most common rheumatic syndrome associated with malignancy, and which cancer most often causes it?",
+    "back": "Hypertrophic osteoarthropathy—almost always caused by metastatic lung cancer in Western populations (p1625).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-13"
+      "101s:recall-15"
     ],
     "fromRecall": true,
-    "anchor": "p627",
-    "page": 627
+    "anchor": "p1625",
+    "page": 1625
   },
   {
-    "id": "ch42-study-recall-14",
-    "chapter": "42",
-    "front": "What CD4+ T-cell count thresholds are linked to HIV-related frailty risk?",
-    "back": "A CD4 count below 350 cells/mm³ (a marker of advanced HIV disease) is independently associated with a frailty-related phenotype, and a CD4 count below 100 cells/mm³, clinical AIDS, and previous opportunistic illnesses are additional risk factors (p628).",
+    "id": "ch104-study-recall-1",
+    "chapter": "104",
+    "front": "What is the single most important risk factor for infection with age, when do vaccine responses and vaccine-preventable DALYs change, and what albumin level marks reduced outpatient vaccine response in Hazzard?",
+    "back": "Comorbid disease accumulation is the single most important risk factor (p1667). Adaptive immune senescence depletes naïve T cells as memory T cells accumulate, narrowing antigen diversity. Reduced vaccine responses begin as early as the third or fourth decade, while DALYs lost to vaccine-preventable illness inflect sharply at about age 70. Protein–energy malnutrition affects 30% to 60% of hospitalized adults older than 65 years, and Hazzard reports reduced outpatient vaccine responses even with mild malnutrition at a serum albumin of 3.0 to 3.5 g/dL (inflammation independently lowers albumin; p1668).",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-14"
+      "104s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p628",
-    "page": 628
+    "anchor": "p1667",
+    "page": 1667
   },
   {
-    "id": "ch42-study-recall-15",
-    "chapter": "42",
-    "front": "How does frailty affect postoperative risk and the timing and outcomes of dialysis initiation?",
-    "back": "Before surgery, frailty predicts postoperative pneumonia, delirium, urinary tract infection, prolonged hospital stay, nursing home discharge, and higher mortality (p627). In chronic kidney disease, frail patients start dialysis earlier on average (at a higher eGFR) with no proven survival or functional benefit, and frailty predicts higher hospitalization and death among incident dialysis patients (p628).",
+    "id": "ch104-study-recall-2",
+    "chapter": "104",
+    "front": "In what fraction of older adults with serious infection is fever absent, and when can lower temperatures indicate fever in a nursing-home resident?",
+    "back": "Fever (≥38 °C) is absent in up to one-third of older adults with serious infection because of lower baseline temperature (<37 °C) and a blunted pyrogenic response (p1669). Current practice (IDSA long-term-care guideline): a single oral temperature above 37.8 °C, repeated oral temperatures above 37.2 °C (or rectal above 37.5 °C), or a rise greater than 1.1 °C over usual baseline identifies fever earlier.",
     "questionIds": [],
     "recallKeys": [
-      "42s:recall-15"
+      "104s:recall-2"
     ],
     "fromRecall": true,
-    "anchor": "p627",
-    "page": 627
+    "anchor": "p1669",
+    "page": 1669
   },
   {
-    "id": "ch43-study-recall-1",
-    "chapter": "43",
-    "front": "How does the sex distribution of falls differ between the community and hospitals or institutions, and why do community-dwelling older women fall and fracture more often?",
-    "back": "In community-dwelling older adults, falls are associated with female gender (moderate evidence), attributed to more women living alone, being underweight, taking more psychotropic medications, and having lower muscle strength, with higher osteoporosis prevalence driving more fall-related fractures. In hospitals and institutions, fall incidence is similar between sexes or even higher in men (p633–634).",
+    "id": "ch104-study-recall-3",
+    "chapter": "104",
+    "front": "What two culture practices should almost always be avoided in older adults, and why?",
+    "back": "Hazzard advises avoiding skin surface swabs (e.g., pressure ulcers) and routine urine cultures in patients with a long-term indwelling catheter almost universally because colonization makes these cultures invariably positive and misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671). Current practice: when symptomatic catheter-associated UTI is clinically suspected, obtain a urine culture before antibiotics when feasible (from the freshly placed catheter if replaced); for bacteriuria with isolated delirium or falls without local urinary or systemic signs, IDSA 2019 recommends evaluating other causes and observing rather than prescribing antibiotics.",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-1"
+      "104s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p633",
-    "page": 633
+    "anchor": "p1668",
+    "page": 1668
   },
   {
-    "id": "ch43-study-recall-2",
-    "chapter": "43",
-    "front": "How strongly are orthostatic hypotension and vestibular disorders graded as community fall risk factors compared with dementia, stroke, and advanced age?",
-    "back": "In prospective community cohort studies, dementia, stroke, and advanced age carry strong evidence (three stars), whereas orthostatic hypotension and vestibular disorders carry only weak evidence (one star). Both remain clinically important in specific populations (such as orthostatic hypotension in Parkinson disease) and in an individual patient who falls on standing (p634–635).",
+    "id": "ch104-study-recall-4",
+    "chapter": "104",
+    "front": "Why does \"start low, go slow\" NOT apply to initial antibiotics in serious infection, what dosing frequency cuts adherence, and how does facility-level antibiotic use affect untreated LTC residents?",
+    "back": "Time to therapeutic blood levels is a major outcome determinant in serious infection (especially for concentration-dependent drugs such as fluoroquinolones), so give full initial (including loading) doses promptly and adjust subsequent maintenance doses for renal or hepatic function and drug interactions (Key Clinical Point 2, p1667; p1670). Studies suggest any regimen requiring more than twice-daily dosing reduces adherence, and residing in a high-antibiotic-use LTC facility raises a resident's 2-year risk of antibiotic-related adverse events (CDI, diarrhea, MDRO infection) even if that resident never received antibiotics (p1670).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-2"
+      "104s:recall-4"
     ],
     "fromRecall": true,
-    "anchor": "p634",
-    "page": 634
+    "anchor": "p1667",
+    "page": 1667
   },
   {
-    "id": "ch43-study-recall-3",
-    "chapter": "43",
-    "front": "How strongly does the chapter grade alcohol consumption and nonsteroidal anti-inflammatory drugs (NSAIDs) as fall risk factors, and what alcohol-related fall harms still matter clinically?",
-    "back": "Both alcohol consumption and NSAIDs carry a dash (little or no evidence) as fall risk factors (along with external hazards). For alcohol, cohort studies may reflect underreporting and selection bias; long-term heavy intake still causes osteoporosis, cerebellar atrophy, and peripheral neuropathy, and emergency department fall data show traumatic brain injuries are twice as prevalent when pre-fall alcohol use is indicated (p634–636).",
+    "id": "ch104-study-recall-6",
+    "chapter": "104",
+    "front": "Compare fever and leukocytosis rates in infective endocarditis for older versus younger adults, and state how much TEE improves diagnostic yield over TTE in older adults.",
+    "back": "In adults aged 65 years or older, infective endocarditis causes fever in 55% and leukocytosis in 25%, compared with 80% and 60% in younger adults. Transesophageal echocardiography (TEE) improves diagnostic yield by 45% over transthoracic echocardiography (TTE) in older adults (p1671).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-3"
+      "104s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p634",
-    "page": 634
+    "anchor": "p1671",
+    "page": 1671
   },
   {
-    "id": "ch43-study-recall-4",
-    "chapter": "43",
-    "front": "Which medication patterns carry strong evidence for falls, and how does antihypertensive timing affect fall risk?",
-    "back": "Psychoactive medications (benzodiazepines, antidepressants, and antipsychotics — two- to threefold higher fall risk and twofold higher hip-fracture risk) and use of four or more medications carry strong evidence (three stars). Antihypertensive findings conflict across classes and angiotensin-system blockers may even be protective, yet fall risk rises significantly within the 24 hours after starting an antihypertensive or changing its dose (p634–636).",
+    "id": "ch104-study-recall-7",
+    "chapter": "104",
+    "front": "What organisms predominate in early (<60 day) versus late (>60 day) prosthetic device infections?",
+    "back": "Early infections (fewer than 60 days after implantation) are caused mainly by skin flora (coagulase-negative staphylococci, Staphylococcus aureus, and diphtheroids). Late infections (more than 60 days) more often follow asymptomatic bacteremia seeding the implant from a wider array of organisms, including gastrointestinal and genitourinary sources, although staphylococci still predominate (p1671, p1674).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-4"
+      "104s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p634",
-    "page": 634
+    "anchor": "p1671",
+    "page": 1671
   },
   {
-    "id": "ch43-study-recall-5",
-    "chapter": "43",
-    "front": "Why is a carotid bruit not a strong-evidence fall risk factor, and which carotid-sinus condition benefits from cardiac pacing?",
-    "back": "A carotid bruit reflects arterial stenosis rather than a graded Table 43-1 risk factor. By contrast, cardioinhibitory carotid sinus hypersensitivity (an abnormal hemodynamic response to carotid sinus massage causing unexplained dizziness or syncope) is a reflex disorder in which pacemaker implantation reduced drop attacks, syncope, and fall frequency across three studies (p635, p641).",
+    "id": "ch104-study-recall-8",
+    "chapter": "104",
+    "front": "What defines a \"high risk\" prosthetic joint in Hazzard's historical discussion of dental prophylaxis, and how does current guidance differ?",
+    "back": "Hazzard describes a prosthetic joint placed within 2 years, immunosuppressed patients (diabetes mellitus, rheumatoid arthritis, or malnourishment), or a history of prior joint infection (pp1674–1675). Current practice (ADA 2015 and April 2026) advises against routine dental antibiotic prophylaxis for prosthetic joints or vascular grafts.",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-5"
+      "104s:recall-8"
     ],
     "fromRecall": true,
-    "anchor": "p635",
-    "page": 635
+    "anchor": "p1674",
+    "page": 1674
   },
   {
-    "id": "ch43-study-recall-6",
-    "chapter": "43",
-    "front": "Which visual impairment carries the strongest evidence for falls, and how does severe peripheral sensory loss present during walking?",
-    "back": "Reduced visual contrast sensitivity carries strong evidence (three stars) — stronger than visual acuity or visual field loss (two stars each) — and impairs judgment of low-contrast obstacles such as shallow steps. Reduced peripheral sensation (three stars; e.g., diabetic neuropathy or vitamin B12 deficiency) produces a wide-based gait in which the patient watches the feet to compensate for lost position sense and loses balance when looking away (p635–636).",
+    "id": "ch104-study-recall-5",
+    "chapter": "104",
+    "front": "What is the empiric regimen for acute bacterial meningitis in older adults, how do IV and oral vancomycin differ in severe post-hospitalization pneumonia, and what principle drives prosthetic joint infection management?",
+    "back": "Acute bacterial meningitis: ampicillin plus ceftriaxone plus vancomycin (with dexamethasone given with or before antibiotics; severe penicillin allergy: vancomycin plus aztreonam plus TMP-SMX; p1672). In severe HAP, IV vancomycin (paired with cefepime, piperacillin-tazobactam, or meropenem) provides systemic and pulmonary MRSA coverage without entering the colonic lumen, whereas oral vancomycin stays in the colonic lumen for C. difficile with zero lung activity (p1673, p1675). In stable prosthetic joint infection, withhold empiric antibiotics to obtain cultures first, and let baseline and anticipated function—never chronological age alone—drive the choice between curative surgery and long-term suppression (Key Clinical Point 4, p1668; p1674).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-6"
+      "104s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p635",
-    "page": 635
+    "anchor": "p1672",
+    "page": 1672
   },
   {
-    "id": "ch43-study-recall-7",
-    "chapter": "43",
-    "front": "Which spatiotemporal gait changes predict falls, and which lower-limb muscle groups matter most in the community versus residential aged care?",
-    "back": "Fall-predictive gait changes are slower walking speed, shorter step length, increased step-time variability, wider step width, and a greater proportion of time spent in double support (plus impaired obstacle adaptation and trunk/head acceleration control). Community studies highlight knee-extension weakness, whereas residential aged care studies identify both knee-extension and ankle-dorsiflexor weakness (p636).",
+    "id": "ch104-study-recall-9",
+    "chapter": "104",
+    "front": "What are the asymptomatic C. difficile carriage rates in the community, outpatient-exposed community, and hospital or long-term care settings?",
+    "back": "Asymptomatic carriage rates are about 2% in community residents, 10% in community dwellers with outpatient health care exposure, and 20% to 50% in hospital or long-term care settings (p1675).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-7"
+      "104s:recall-9"
     ],
     "fromRecall": true,
-    "anchor": "p636",
-    "page": 636
+    "anchor": "p1675",
+    "page": 1675
   },
   {
-    "id": "ch43-study-recall-8",
-    "chapter": "43",
-    "front": "How do cognition, dual-tasking, and fear of falling contribute to fall risk?",
-    "back": "Walking requires greater cognitive resources in older age: many residential care residents who cannot answer a simple question while walking face higher fall risk, fallers perform poorly on executive function and attention tests, and functional near-infrared spectroscopy shows increased prefrontal reliance with neural inefficiency. Fear of falling and depression restrict daily activities and promote maladaptive postural stiffening under threat (p636).",
+    "id": "ch104-study-recall-10",
+    "chapter": "104",
+    "front": "What proportion of asymptomatic C. difficile carriers develop symptomatic CDI after antibiotics, and what is the success rate of fecal microbiota transplantation for refractory relapse?",
+    "back": "About 15% of asymptomatic carriers develop symptomatic C. difficile infection after antibiotics, and fecal microbiota transplantation achieves an 80% to 90% success rate for refractory relapse (p1675).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-8"
+      "104s:recall-10"
     ],
     "fromRecall": true,
-    "anchor": "p636",
-    "page": 636
+    "anchor": "p1675",
+    "page": 1675
   },
   {
-    "id": "ch43-study-recall-9",
-    "chapter": "43",
-    "front": "What share of injurious falls involves extrinsic environmental factors, where do falls occur away from home, and how dangerous are stairs?",
-    "back": "Extrinsic factors are estimated to be involved in 35% to 45% of falls that cause injuries, and roughly one-quarter to one-half of falls occur away from home (where stairs, slipping or tripping, and unanticipated temporary hazards play a larger role). A fall on stairs is associated with a twofold increase in injury risk (p636–637).",
+    "id": "ch104-study-recall-12",
+    "chapter": "104",
+    "front": "What is the classic definition of fever of unknown origin (FUO), and how does Harrison 22e refine the temperature threshold?",
+    "back": "Hazzard gives the classic definition as temperature above 38.3 °C lasting at least 3 weeks and undiagnosed after 1 week of medical evaluation (p1675). Harrison 22e (p. 149) defines FUO as temperature 38.3 °C or higher on at least two occasions over at least 3 weeks in an immunocompetent patient, undiagnosed after thorough history, examination, and obligatory baseline tests.",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-9"
+      "104s:recall-12"
     ],
     "fromRecall": true,
-    "anchor": "p636",
-    "page": 636
+    "anchor": "p1675",
+    "page": 1675
   },
   {
-    "id": "ch43-study-recall-10",
-    "chapter": "43",
-    "front": "How is the Timed Up and Go (TUG) test performed, and what did the 25-study systematic review conclude about its predictive value in community-dwelling older adults?",
-    "back": "The patient rises from a chair, walks 3 m at normal pace with their usual assistive device, turns, returns, and sits down, with both time and gait/transfer quality recorded. Across 25 studies, the TUG had limited predictive value for falls in community-dwelling older adults and no cut-point for impaired performance could be recommended (p637).",
+    "id": "ch104-study-recall-13",
+    "chapter": "104",
+    "front": "In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace systemic lupus erythematosus (SLE) as the leading autoimmune causes?",
+    "back": "Nearly one in four cases in adults older than 60 years; giant cell arteritis (GCA) (nearly one in six at ≥60 years, absent in series under age 50) and polyarteritis nodosa (PAN) replace SLE, which is essentially absent in published older FUO cohorts (Key Clinical Point 5, p1668; p1675).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-10"
+      "104s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p637",
-    "page": 637
+    "anchor": "p1668",
+    "page": 1668
   },
   {
-    "id": "ch43-study-recall-11",
-    "chapter": "43",
-    "front": "What are the protocols and impairment thresholds for the Alternate Step Test, Sit to Stand Test, and Short Physical Performance Battery?",
-    "back": "The Alternate Step Test times eight alternating foot placements onto an 18-cm step (10 seconds or more impaired; the chapter assessment table prints more than 10 seconds). The Sit to Stand Test times five chair rises as fast as possible (12 seconds or more impaired; Table 43-2 prints more than 12 seconds). The Short Physical Performance Battery grades standing balance, chair rises, and gait from 0 to 4 each for a maximum total of 12 (p637).",
+    "id": "ch104-study-recall-14",
+    "chapter": "104",
+    "front": "What percentage of FUO cases in older patients falls into each of the five major etiologic categories in pooled older-adult data?",
+    "back": "Infections 35% (intraabdominal abscess 12%, infective endocarditis 10%, TB 6%, other 7%), inflammatory disorders 28% (temporal arteritis/polymyalgia rheumatica 19%, polyarteritis nodosa 6%, other 3%), malignancy 19% (hematologic 10%, solid 9%), other causes (pulmonary emboli or drug fever) 5%, and no diagnosis 13% (p1675).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-11"
+      "104s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p637",
-    "page": 637
+    "anchor": "p1675",
+    "page": 1675
   },
   {
-    "id": "ch43-study-recall-12",
-    "chapter": "43",
-    "front": "Who receives automatic inpatient fall assessment under UK NICE criteria, and what six items make up the CaHFRiS Fall Screen in residential aged care?",
-    "back": "UK NICE assumes fall risk and recommends automatic multifactorial assessment and intervention for all inpatients aged 65 years and older and those aged 50 to 64 with an underlying risk condition such as recent stroke. In care homes, CaHFRiS uses six items — MMSE below 17, impulsivity, reduced standing balance, walking-frame reliance, a prior-year fall, and antidepressant or hypnotic/anxiolytic use — with 6-month fall probability rising from zero (0 items) to 100% (six or more items) (p637).",
+    "id": "ch104-study-recall-15",
+    "chapter": "104",
+    "front": "Which three vaccine examples illustrate protective immune responses in older adults in this chapter, and which newer adult vaccines have been added to current schedules?",
+    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (Key Clinical Point 6, p1668; p1676). Current adult schedules add PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024–2025; Israel Ministry of Health PCV20 from February 2025 for age ≥65 years) and a single-dose RSV vaccine for all adults ≥75 years and those aged 50 to 74 years at increased risk (CDC 2025–2026).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-12"
+      "104s:recall-15"
     ],
     "fromRecall": true,
-    "anchor": "p637",
-    "page": 637
+    "anchor": "p1668",
+    "page": 1668
   },
   {
-    "id": "ch43-study-recall-13",
-    "chapter": "43",
-    "front": "How much does community exercise reduce falls, what program features maximize benefit, and in which populations did exercise alone fail or cause harm?",
-    "back": "Across 64 RCTs, well-designed community exercise reduced falls by 23% — with larger effects from a high balance challenge and three or more hours per week of prescribed exercise — and rapid-stepping training cut falls by 52% (seven RCTs). Exercise alone works in Parkinson disease and cognitive impairment, but did not reduce falls in long-term stroke survivors or recently discharged older adults, where one home program increased falls by 43% (p638–639).",
+    "id": "ch105-study-recall-1",
+    "chapter": "105",
+    "front": "Which host and medication factors increase microaspiration risk in older adults, and which drug class is protective?",
+    "back": "In a systematic review cited by Hazzard, microaspiration risk factors are male sex, dementia, chronic obstructive pulmonary disease (COPD), and medications including antipsychotics and proton pump inhibitors (PPIs); angiotensin-converting enzyme (ACE) inhibitor use was protective (likely by stimulating the cough reflex). Broader host risk factors also include indwelling devices, comorbidities, tobacco, malnutrition, splenectomy, swallowing disorders, sedatives, disability, and baseline functional status (p1680).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-13"
+      "105s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p638",
-    "page": 638
+    "anchor": "p1680",
+    "page": 1680
   },
   {
-    "id": "ch43-study-recall-14",
-    "chapter": "43",
-    "front": "Which visual interventions prevent falls, and which spectacle changes failed or increased falls?",
-    "back": "Expedited first-eye cataract surgery cut falls by 34% (second-eye 32%, not statistically significant; cohort benefit required cautious postoperative operated-eye lens updates less than ±0.75 diopter), single-lens distance glasses plus counseling cut all falls by 40% in regular multifocal wearers active outdoors, and targeted home safety modification cut falls by 41% in severe uncorrectable visual impairment. General spectacle-update trials showed no benefit or an approximate 50% increase in falls (p639–640).",
+    "id": "ch105-study-recall-2",
+    "chapter": "105",
+    "front": "What four items make up the Shorr multidrug-resistant organism (MDRO) risk score, and what does a score of zero mean?",
+    "back": "The four items are recent hospitalization (4 points), admission from long-term care (3 points), hemodialysis (2 points), and critical illness (1 point); in emergency department pneumonia patients, a total score of 0 carries an 84% negative predictive value for multidrug-resistant organisms (p1682).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-14"
+      "105s:recall-2"
     ],
     "fromRecall": true,
-    "anchor": "p639",
-    "page": 639
+    "anchor": "p1682",
+    "page": 1682
   },
   {
-    "id": "ch43-study-recall-15",
-    "chapter": "43",
-    "front": "Compare the fall-prevention evidence for drug withdrawal alone, vitamin D by setting, occupational therapy home safety, podiatry, cognitive-behavioral therapy, and multifactorial delivery.",
-    "back": "Drug withdrawal alone did not significantly cut falls in a five-trial review (rate ratio 0.98), underscoring preventing initial psychotropic uptake. Vitamin D does not prevent falls in community-dwelling older adults (even if deficient) but may help RACF residents with low levels. OT home safety cuts falls by 21% overall (39% high-risk), multifaceted podiatry by 23% (27% in multifactorial programs), CBT alone has not prevented falls, and multifactorial community programs cut falls by 23% (43 trials) — working better when delivered directly rather than via routine primary-care referral (p639–641).",
+    "id": "ch105-study-recall-3",
+    "chapter": "105",
+    "front": "What rates of extended-spectrum β-lactamase (ESBL)–producing Klebsiella were found among pneumonia isolates in the United States versus Europe?",
+    "back": "In the cited surveillance study of patients hospitalized with pneumonia, 20% of isolated Klebsiella species in the United States and 35% in Europe were ESBL-producing (p1683).",
     "questionIds": [],
     "recallKeys": [
-      "43s:recall-15"
+      "105s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p639",
-    "page": 639
+    "anchor": "p1683",
+    "page": 1683
   },
   {
-    "id": "ch58-study-recall-1",
-    "chapter": "58",
-    "front": "What are the characteristic EEG finding and neurotransmitter changes in delirium?",
-    "back": "EEG characteristically shows global functional derangement with generalized slowing of the cortical background (alpha) activity (p880). Neurotransmitter changes involve elevated brain dopaminergic function, reduced cholinergic function, or a relative imbalance between the two, while serotonin levels may be either increased or decreased (p881).",
+    "id": "ch105-study-recall-5",
+    "chapter": "105",
+    "front": "When should Pseudomonas aeruginosa be suspected in an older adult with pneumonia, and what COPD airflow threshold does Hazzard print?",
+    "back": "Pseudomonas aeruginosa causes only 1% to 2% of pneumonia in older adults overall, but should be suspected with severe COPD (forced expiratory volume in 1 second [FEV₁] below 35% predicted in Table 105-2 on p1682 and the p1683 text, whereas Figure 105-1 on p1684 and Table 104-1 print below 30%), more than 4 antibiotic courses in the past year (4 or more in Figure 105-1 and Chapter 81, p1260), bronchiectasis with prior colonization, nasogastric enteral feeding, intensive care unit admission, or prior colonization (pp1682–1684).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-1"
+      "105s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p880",
-    "page": 880
+    "anchor": "p1682",
+    "page": 1682
   },
   {
-    "id": "ch58-study-recall-2",
-    "chapter": "58",
-    "front": "What mortality multipliers are associated with delirium in the ICU and emergency department, and what fraction of cases do clinicians miss?",
-    "back": "ICU delirium carries a fourfold increased risk of in-hospital mortality and a sixfold increased risk at 6 months; emergency department delirium carries a sevenfold increased risk at 6 months. Clinicians fail to detect up to 70% to 85% of affected patients across settings (p880).",
+    "id": "ch105-study-recall-4",
+    "chapter": "105",
+    "front": "In what fraction of cases can the initial chest radiograph be falsely negative, and what should be done if suspicion for pneumonia remains?",
+    "back": "Radiologic signs may not be obvious in up to 30% of cases (more frequently with dehydration or neutropenia); repeat the chest radiograph after 24 to 48 hours if clinical suspicion persists (p1684).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-2"
+      "105s:recall-4"
     ],
     "fromRecall": true,
-    "anchor": "p880",
-    "page": 880
+    "anchor": "p1684",
+    "page": 1684
   },
   {
-    "id": "ch58-study-recall-3",
-    "chapter": "58",
-    "front": "What are the CAM (Confusion Assessment Method)'s sensitivity and specificity?",
-    "back": "The CAM has a sensitivity of 94% to 100% and a specificity of 90% to 95% (p880).",
+    "id": "ch105-study-recall-6",
+    "chapter": "105",
+    "front": "What are the sensitivity and specificity of the pneumococcal urinary antigen test, and what limits its use in relapse or treatment-response assessment?",
+    "back": "Estimated sensitivity is above 60% and specificity is above 90% in adult patients (unaffected by prior antibiotics or vaccination), but the test remains positive until 3 months after resolution of pneumonia, limiting its utility for recurrences or treatment-response monitoring (p1685).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-3"
+      "105s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p880",
-    "page": 880
+    "anchor": "p1685",
+    "page": 1685
   },
   {
-    "id": "ch58-study-recall-4",
-    "chapter": "58",
-    "front": "What are the five validated in-hospital precipitating factors for delirium, and what risk does each confer?",
-    "back": "Physical restraints, malnutrition, more than 3 medications added during the previous day (over 70% psychoactive), an indwelling bladder catheter, and any iatrogenic event—each independently confers a two- to fourfold increased risk with cumulative effects (p882).",
+    "id": "ch105-study-recall-8",
+    "chapter": "105",
+    "front": "What vital-sign and clinical criteria define readiness for hospital discharge, and by what day do most patients stabilize?",
+    "back": "Discharge readiness requires heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2 °C, systolic blood pressure above 90 mm Hg, oxygen saturation above 90%, baseline awareness, and oral intake tolerance; most hospitalized pneumonia patients stabilize by hospital day 3 to 4 (up to 7 days in frail older adults) (p1687).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-4"
+      "105s:recall-8"
     ],
     "fromRecall": true,
-    "anchor": "p882",
-    "page": 882
+    "anchor": "p1687",
+    "page": 1687
   },
   {
-    "id": "ch58-study-recall-5",
-    "chapter": "58",
-    "front": "In what share of delirium cases do medications contribute, and what are the risk multipliers by drug class?",
-    "back": "Medications contribute in 30% or more of cases. Risk multipliers from prior studies: any psychoactive drug fourfold, 2 or more psychoactive drugs fivefold, sedative-hypnotics 3- to 12-fold, narcotics threefold, and anticholinergics 5- to 12-fold (p882).",
+    "id": "ch105-study-recall-9",
+    "chapter": "105",
+    "front": "How is antibiotic treatment failure defined, and what mortality risk does it carry?",
+    "back": "Treatment failure is defined as no clinical stability after 3 to 4 days of antibiotics, or clinical deterioration, respiratory failure, or septic shock within the first 72 hours, and carries a fivefold increase in mortality. However, in older patients with severe pneumonia or serious comorbidity (such as severe COPD or untreated heart failure), stability may take longer without implying therapeutic failure (p1690).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-5"
+      "105s:recall-9"
     ],
     "fromRecall": true,
-    "anchor": "p882",
-    "page": 882
+    "anchor": "p1690",
+    "page": 1690
   },
   {
-    "id": "ch58-study-recall-6",
-    "chapter": "58",
-    "front": "Which medication classes appear on the 2019 AGS Beers delirium list in Hazzard, and how did the 2023 Beers update modify opioids?",
-    "back": "Hazzard lists anticholinergics, antipsychotics, benzodiazepines, corticosteroids, H2-receptor antagonists (cimetidine, famotidine, nizatidine, ranitidine), meperidine, nonbenzodiazepine hypnotics (zolpidem, eszopiclone, zaleplon), and tricyclic antidepressants (p883). AGS Beers 2023 expands meperidine to opioids generally (while advising balanced multimodal pain management) and removes ranitidine.",
+    "id": "ch105-study-recall-10",
+    "chapter": "105",
+    "front": "What duration of antibiotic therapy is sufficient for most older adults with pneumonia, and when should it be extended?",
+    "back": "Meta-analyses suggest 5 to 7 days is sufficient even in older adults; extend therapy for Legionella, resistant gram-negative bacilli, or MRSA, or for fever lasting beyond 72 hours, persistence of more than 1 instability criterion, inadequate initial coverage, or complications (p1690) (current practice, ATS 2025 for immunocompetent adults once stable: fewer than 5 days [minimum 3 days] conditionally suggested for outpatients and nonsevere inpatients; 5 or more days strongly recommended for severe CAP).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-6"
+      "105s:recall-10"
     ],
     "fromRecall": true,
-    "anchor": "p883",
-    "page": 883
+    "anchor": "p1690",
+    "page": 1690
   },
   {
-    "id": "ch58-study-recall-7",
-    "chapter": "58",
-    "front": "How strongly does dementia predispose to delirium, and what are the 6-month resolution and 1-year cognitive outcomes after delirium?",
-    "back": "Dementia carries a two- to fivefold increased risk of delirium and is present in about two-thirds of cases (p881, p883). After delirium, symptoms generally persist for a month or more, as few as 20% attain complete resolution at 6 months, and cognitive function remains affected for up to 1 year with increased risk of incident dementia (p884).",
+    "id": "ch105-study-recall-11",
+    "chapter": "105",
+    "front": "What pneumococcal vaccine sequence does Hazzard give for adults aged 65 and older, what oral/medication measures reduce aspiration risk, and why are fluoroquinolones avoided if tuberculosis is suspected?",
+    "back": "Hazzard cites giving PCV13 first, then PPSV23 at least 8 weeks later for all adults aged 65 and older (p1690), whereas Chapter 11 prints 6 to 12 months (p165) (current practice: Israel MoH Guide 330 [May 2025] gives a single PCV20 dose to all adults ≥65 years, at least 1 year after prior PCV13 or PPV23; CDC 2026 gives PCV15, PCV20, or PCV21 to PCV-naive adults ≥50 years, with PPSV23 1 year after PCV15 only). For aspiration prevention, daily oral care (brushing/sponging mucosa, chlorhexidine for gingivitis, denture soaking) may reduce pneumonia (though not proven in nursing-home RCTs), avoid sedatives and especially antipsychotics, justify PPIs, and consider ACE inhibitors for hypertension or heart failure (pp1690–1691). Avoid fluoroquinolones when pulmonary tuberculosis is suspected because their tuberculostatic activity can delay TB diagnosis (p1689).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-7"
+      "105s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p881",
-    "page": 881
+    "anchor": "p1690",
+    "page": 1690
   },
   {
-    "id": "ch58-study-recall-8",
-    "chapter": "58",
-    "front": "Which motor subtype of delirium is most common in older adults and carries the poorer prognosis?",
-    "back": "The hypoactive form (lethargy and reduced psychomotor functioning) is more common in older adults, is often misattributed to low mood or fatigue, and carries an overall poorer prognosis (p883).",
+    "id": "ch105-study-recall-12",
+    "chapter": "105",
+    "front": "Roughly what fraction of the world's population is estimated to be infected with Mycobacterium tuberculosis, and what is the bimodal age pattern of tuberculosis incidence?",
+    "back": "About 25% of the world's population (more than 1.7 billion people) is estimated to be infected; incidence shows two peaks, at ages 15 to 35 years and again after age 65 years (p1691).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-8"
+      "105s:recall-12"
     ],
     "fromRecall": true,
-    "anchor": "p883",
-    "page": 883
+    "anchor": "p1691",
+    "page": 1691
   },
   {
-    "id": "ch58-study-recall-9",
-    "chapter": "58",
-    "front": "What are the two questions of the UB-2 screen, and what score on the 4AT suggests possible delirium?",
-    "back": "The UB-2 asks (1) the day of the week and (2) the months of the year backward starting with December (1 or both wrong is positive and triggers the 3D-CAM). The 4AT ranges from 0 to 12, with a score of 4 or higher suggesting possible delirium (p884).",
+    "id": "ch105-study-recall-13",
+    "chapter": "105",
+    "front": "What is the two-step tuberculin skin test (TST) protocol in older adults, and why is it used?",
+    "back": "Because older adults have increased cutaneous anergy, if the initial TST is negative (induration less than 10 mm), perform a second test at 2 weeks; a positive result requires induration of 10 mm or more with an increase of 6 mm or more over the first test (p1693).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-9"
+      "105s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p884",
-    "page": 884
+    "anchor": "p1693",
+    "page": 1693
   },
   {
-    "id": "ch58-study-recall-10",
-    "chapter": "58",
-    "front": "What digit-span results indicate inattention, and when are lumbar puncture, brain imaging, and EEG indicated in delirium?",
-    "back": "Inattention on digit span is inability to repeat 5 digits forward or 3 digits backward. LP, CT/MRI, and EEG are indicated in fewer than 5% to 10% of cases: LP for febrile delirium with suspected meningitis or encephalitis; CT/MRI for new focal neurologic signs, head trauma, or no other identifiable cause; and EEG (17% false-negative, 22% false-positive) mainly for subclinical seizures or nonorganic psychiatric differentiation (p885).",
+    "id": "ch105-study-recall-14",
+    "chapter": "105",
+    "front": "What isoniazid hepatotoxicity rate is seen in patients older than 65 years compared with those younger than 65 years?",
+    "back": "Isoniazid causes hepatotoxicity in up to 4% to 5% of patients older than 65 years, compared with less than 1% of patients younger than 65 years (p1694).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-10"
+      "105s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p885",
-    "page": 885
+    "anchor": "p1694",
+    "page": 1694
   },
   {
-    "id": "ch58-study-recall-11",
-    "chapter": "58",
-    "front": "Which clinical feature best separates delirium from acute psychosis, and how do hallucinations differ between them?",
-    "back": "Level of consciousness cleanly separates them—altered (lethargic to hyperalert) in delirium versus normal in acute psychosis (whereas attention overlaps as impaired vs. variable). Hallucinations are usually visual in delirium (perceptual disturbances occur in about 15%) and usually auditory and more complex in acute psychosis (p886).",
+    "id": "ch105-study-recall-15",
+    "chapter": "105",
+    "front": "At what serum bilirubin or transaminase thresholds should hepatotoxic tuberculosis drugs be stopped?",
+    "back": "Discontinue all hepatotoxic tuberculosis drugs if serum bilirubin reaches 3 mg/dL or higher, or if serum transaminases exceed 5 times the upper limit of normal (or 3 times the upper limit of normal with hepatitis symptoms) (p1696; Harrison 22e, p1397: at least fivefold, or at least threefold with symptoms).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-11"
+      "105s:recall-15"
     ],
     "fromRecall": true,
-    "anchor": "p886",
-    "page": 886
+    "anchor": "p1696",
+    "page": 1696
   },
   {
-    "id": "ch58-study-recall-12",
-    "chapter": "58",
-    "front": "What are the three components of Hazzard's nonpharmacologic sleep protocol, and how much did it reduce hospital sleeping-medication use?",
-    "back": "(1) A glass of warm milk or herbal tea, (2) relaxation music or tapes, and (3) a back massage; it reduced sleeping-medication use from 54% to 31% in a hospital environment (p889).",
+    "id": "ch67-study-recall-1",
+    "chapter": "67",
+    "front": "What four goals are commonly balanced in geriatric palliative care, and can palliative care be provided alongside curative treatment?",
+    "back": "Geriatric palliative care balances life prolongation, functional status preservation and restoration, risk and harm mitigation, and symptom relief. Yes — palliative care is appropriate for any diagnosis and any stage of serious illness and can be provided together with curative treatment (p1045).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-12"
+      "67s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p889",
-    "page": 889
+    "anchor": "p1045",
+    "page": 1045
   },
   {
-    "id": "ch58-study-recall-13",
-    "chapter": "58",
-    "front": "What are Hazzard's haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?",
-    "back": "Start haloperidol at 0.25 mg PO/IM/IV every 30 minutes after rechecking vitals, titrating to an awake, manageable clinical endpoint (most antipsychotic-naïve older adults should require no more than 2.5 mg total load, not an absolute ceiling), followed by one-half the load divided over 24 hours and tapered over 48 hours (IV only in monitored settings). Atypical 24-hour ceilings: quetiapine 12.5 mg start / 25 mg max; olanzapine 2.5 mg start / 10 mg max; risperidone 0.25–0.5 mg start / 1.5 mg max (p889).",
+    "id": "ch67-study-recall-2",
+    "chapter": "67",
+    "front": "What distinguishes primary from specialist palliative care?",
+    "back": "All clinicians can provide primary palliative care (core symptom management, coordination of care, goals-of-care and advance care planning discussions, caregiver support, and referral when needed); specialty palliative care adds an interprofessional team (physicians, nurses, social workers, chaplains, and others) with palliative medicine expertise working alongside the patient's other clinicians (p1045).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-13"
+      "67s:recall-2"
     ],
     "fromRecall": true,
-    "anchor": "p889",
-    "page": 889
+    "anchor": "p1045",
+    "page": 1045
   },
   {
-    "id": "ch58-study-recall-14",
-    "chapter": "58",
-    "front": "In prior studies of postacute care admissions, what fraction of patients met full CAM criteria for delirium at admission, and what fraction of those admitted with delirium were still delirious a month later?",
-    "back": "16% met full CAM criteria on admission (another 50% had signs of subsyndromal delirium); of those admitted with delirium, over 50% were still delirious 1 month later (p890).",
+    "id": "ch67-study-recall-3",
+    "chapter": "67",
+    "front": "What outcomes were associated with early concurrent palliative care in metastatic non-small-cell lung cancer (Temel trial), and what did ENABLE III find for 1-year survival?",
+    "back": "In the Temel randomized trial of ambulatory patients with newly diagnosed metastatic non-small-cell lung cancer, early concurrent palliative care was associated with higher quality of life, less depression (16% vs 38%), and longer median survival of 11.6 versus 8.9 months (Hazzard prints rounded 12 months). In ENABLE III across multiple advanced cancer types, starting concurrent palliative care at diagnosis rather than delaying by 3 months improved 1-year survival from 48% to 63% (p1047).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-14"
+      "67s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p890",
-    "page": 890
+    "anchor": "p1047",
+    "page": 1047
   },
   {
-    "id": "ch58-study-recall-15",
-    "chapter": "58",
-    "front": "When are benzodiazepines the treatment of choice in delirium, and what dose of lorazepam does Hazzard recommend for severe agitated delirium at the end of life?",
-    "back": "Benzodiazepines remain treatment of choice for delirium from seizures or alcohol- or medication-related withdrawal (p889). At the end of life (where delirium affects more than 80% / up to 83%), Hazzard recommends short-acting, easily titrated sedation as additional therapy for severe agitated delirium, naming lorazepam 0.5 to 1.0 mg PO, IV, or SQ (p890).",
+    "id": "ch67-study-recall-4",
+    "chapter": "67",
+    "front": "After what enrollment duration do the highest-quality hospice outcomes tend to occur, and what two benefits are reported in nursing-home residents with dementia?",
+    "back": "The highest-quality hospice outcomes tend to occur with enrollment longer than 30 days, and a major benefit is letting patients die in their own place of residence when wished. Nursing-home residents with dementia and cancer who received hospice in the last 30 days were less likely to die in a hospital, and hospice enrollment increases the likelihood that a patient with dementia who has pain receives an opioid (p1047).",
     "questionIds": [],
     "recallKeys": [
-      "58s:recall-15"
+      "67s:recall-4"
     ],
     "fromRecall": true,
-    "anchor": "p889",
-    "page": 889
+    "anchor": "p1047",
+    "page": 1047
   },
   {
-    "id": "ch59-study-recall-1",
-    "chapter": "59",
-    "front": "What global dementia prevalence, late-onset Alzheimer disease share, and median survival does Hazzard report?",
-    "back": "Hazzard cites standardized global dementia prevalence of 5% to 9% in adults older than 60, with more than 44 million people affected worldwide (projected to reach 115 million by 2050, doubling every 20 years); late-onset (sporadic) Alzheimer disease (onset after age 65) accounts for more than 95% of cases, and median survival from diagnosis is 7 to 10 years (pp893–894, p897, p901).",
+    "id": "ch67-study-recall-5",
+    "chapter": "67",
+    "front": "What did the noncancer palliative-care meta-analysis associate with palliative care?",
+    "back": "Across 28 trials of adults with chronic noncancer illness (13,664 patients, mean age 74; heart failure, multimorbidity, dementia, and COPD), palliative care was associated with less emergency department use, less hospitalization, and lower symptom burden; trials to date had been least promising in dementia (p1047).",
     "questionIds": [],
     "recallKeys": [
-      "59s:recall-1"
+      "67s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p893",
-    "page": 893
+    "anchor": "p1047",
+    "page": 1047
   },
   {
-    "id": "ch59-study-recall-2",
-    "chapter": "59",
-    "front": "Which three genes cause autosomal dominant familial Alzheimer disease, on which chromosomes do they lie, and what share of cases does each explain?",
-    "back": "Mutations in PSEN1 (chromosome 14, about 200 mutations) account for 78% of familial Alzheimer disease mutations, APP (chromosome 21, near the Down syndrome region; about 33 mutations) accounts for about 18% of younger-onset autosomal dominant cases, and PSEN2 (chromosome 1, about 22 mutations) accounts for about 4%; together, more than 250 mutations explain about 40% of familial cases and 0.5% of all Alzheimer disease (p897, p898, p900).",
+    "id": "ch67-study-recall-6",
+    "chapter": "67",
+    "front": "What should precede medication for dementia-related behavioral symptoms?",
+    "back": "Follow four steps before drugs: (1) identify the specific problem behavior and its severity, (2) identify potential triggers, (3) remove underlying physiologic and environmental triggers whenever possible, and (4) attempt nonpharmacologic interventions. Targeted pharmacotherapy is a final resort when safety is at risk, and the American Geriatrics Society recommends against antipsychotics as first-line treatment (pp1047–1048).",
     "questionIds": [],
     "recallKeys": [
-      "59s:recall-2"
+      "67s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p897",
-    "page": 897
+    "anchor": "p1047",
+    "page": 1047
   },
   {
-    "id": "ch59-study-recall-3",
-    "chapter": "59",
-    "front": "In the Framingham study, what percentage of APOE (apolipoprotein E) ε4 homozygotes developed AD (Alzheimer disease), versus heterozygotes and noncarriers?",
-    "back": "In the Framingham study, 55% of APOE ε4 homozygotes developed Alzheimer disease by age 80, and 27% of heterozygotes and 9% of noncarriers by age 85 (p895 prints all three by age 85).",
+    "id": "ch67-study-recall-7",
+    "chapter": "67",
+    "front": "What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?",
+    "back": "An empiric stepwise pain protocol in nursing-home residents with moderate-to-severe dementia and behavioral disturbances decreased behavioral symptoms (reducing agitation by 17% in Husebo, 2011); most patients were treated at step 1 with acetaminophen, opioids may be tried for nonresponders, and the Pain Assessment in Advanced Dementia (PAINAD) scale may help assess pain (p1048).",
     "questionIds": [],
     "recallKeys": [
-      "59s:recall-3"
+      "67s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p895",
-    "page": 895
+    "anchor": "p1048",
+    "page": 1048
   },
   {
-    "id": "ch59-study-recall-4",
-    "chapter": "59",
-    "front": "How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk in Hazzard, and when is genetic testing recommended?",
-    "back": "In Hazzard's estimates, at least one APOE ε4 allele (chromosome 19) raises Alzheimer disease risk about fourfold and two copies about 12-fold, whereas ε2 is protective (p895, p898). Routine clinical APOE ε4 testing is not recommended (outside risk counseling before anti-amyloid antibody therapy), and PSEN1, PSEN2, or APP testing is reserved for specialists evaluating suspected familial disease (p906).",
+    "id": "ch67-study-recall-8",
+    "chapter": "67",
+    "front": "What five behaviors does PAINAD score, and how do percutaneous feeding tubes affect outcomes in advanced dementia (plus how does Israeli law compare)?",
+    "back": "PAINAD (0–10) scores breathing, negative vocalization, facial expression, body language, and consolability. In advanced dementia, guidelines favor oral assisted feeding because feeding tubes have not improved survival, quality of life, aspiration prevention, nutritional markers, or pressure-ulcer healing, and are associated with new pressure ulcers and restraints (p1048). Under Israeli law (Dying Patient Act §§16(b), 17 and the 2016 National Committee), adapted oral feeding is preferred first, nutrition and fluids remain mandatory for statutory dying patients unless medically contraindicated (fluids only in the final stage unless causing suffering or harm), and PEG must never be inserted during an acute illness or in the statutory final stage.",
     "questionIds": [],
     "recallKeys": [
-      "59s:recall-4"
+      "67s:recall-8"
     ],
     "fromRecall": true,
-    "anchor": "p895",
-    "page": 895
+    "anchor": "p1048",
+    "page": 1048
   },
   {
-    "id": "ch59-study-recall-5",
-    "chapter": "59",
-    "front": "What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?",
-    "back": "Hazzard reports relative risks of 1.60 for midlife obesity and 1.82 for physical inactivity, a twofold risk after moderate traumatic brain injury and fourfold risk after severe traumatic brain injury with loss of consciousness (in longitudinal studies of World War II veterans), a pooled odds ratio of 1.65 for late-life depression (with more than 30% of Alzheimer disease patients developing depression), and a pooled relative risk of 1.80 for low education (p896, p897).",
+    "id": "ch67-study-recall-10",
+    "chapter": "67",
+    "front": "How are the three stages of frailty distinguished and managed?",
+    "back": "Latent/pre-frail (1–2 criteria, not apparent without stressors): most responsive to prevention (resistance + aerobic/balance exercise, nutrition/vitamin D, treat depression, reduce polypharmacy). Early/frail (3 criteria: weakness, slowed walking, low activity): most responsive to intervention (resistance exercise, Tai chi/stretching/aerobic, nutritional supplementation—effective only with resistance exercise—and preoperative prehabilitation). End-stage/severe frailty (4–5 criteria with low cholesterol and albumin): irreversible pre-death phase in severely frail older adults with high 6- to 12-month mortality → consider palliative approaches (optimize goal-directed abilities, home modification, caregiver support) (p1049).",
     "questionIds": [],
     "recallKeys": [
-      "59s:recall-5"
+      "67s:recall-10"
     ],
     "fromRecall": true,
-    "anchor": "p896",
-    "page": 896
+    "anchor": "p1049",
+    "page": 1049
   },
   {
-    "id": "ch59-study-recall-6",
-    "chapter": "59",
-    "front": "What are the three components of the 2012 NIA-AA neuropathologic ABC score, and how often does sporadic cerebral amyloid angiopathy co-occur with Alzheimer disease?",
-    "back": "The 2012 National Institute on Aging–Alzheimer's Association ABC score combines Amyloid plaque score (Thal), Braak neurofibrillary tangle stage, and CERAD neuritic plaque score to grade autopsy change as none, low, intermediate, or high (p899). Sporadic cerebral amyloid angiopathy co-occurs in 80% to 90% of Alzheimer disease patients and is reported separately from the ABC score (p898, p899).",
+    "id": "ch67-study-recall-11",
+    "chapter": "67",
+    "front": "What domains structure care for multimorbidity?",
+    "back": "The American Geriatrics Society stepwise approach uses five domains: (1) patient preferences, (2) interpreting the evidence (recognizing limits in older adults), (3) prognosis framing management decisions, (4) treatment complexity and clinical feasibility, and (5) optimizing therapies and care plans (p1045, p1049).",
     "questionIds": [],
     "recallKeys": [
-      "59s:recall-6"
+      "67s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p899",
-    "page": 899
+    "anchor": "p1045",
+    "page": 1045
   },
   {
-    "id": "ch59-study-recall-7",
-    "chapter": "59",
-    "front": "What distinguishes subjective cognitive decline, mild cognitive impairment, and all-cause dementia in the NIA-AA clinical criteria?",
-    "back": "In subjective cognitive decline, the person reports persistent decline while standardized cognitive tests remain normal and daily function stays intact (p907). In mild cognitive impairment, there is cognitive concern and objective impairment in 1 or more domains, but independence in daily function is preserved (p896). In all-cause dementia, decline affects at least 2 of 5 domains, interferes with work or usual daily activities, and is not explained by delirium or a major psychiatric disorder (p895).",
+    "id": "ch67-study-recall-12",
+    "chapter": "67",
+    "front": "What drives disparities in palliative care, and why should trained medical interpreters be used?",
+    "back": "Patients' attitudes and preferences are not the major source of disparities; clinical-encounter factors (bias/prejudice, stereotypes, uncertainty about preferences) and health-system factors (cultural and linguistic barriers, fragmentation, misaligned incentives) drive unequal care. Using family members as interpreters risks withheld information or incomplete translation, so a trained medical interpreter (bedside or telephone) is recommended (p1050).",
     "questionIds": [],
     "recallKeys": [
-      "59s:recall-7"
+      "67s:recall-12"
     ],
     "fromRecall": true,
-    "anchor": "p907",
-    "page": 907
+    "anchor": "p1050",
+    "page": 1050
   },
   {
-    "id": "ch59-study-recall-8",
-    "chapter": "59",
-    "front": "How common is mild cognitive impairment in older adults, what is its annual progression rate to dementia, and how does subtype affect trajectory?",
-    "back": "Mild cognitive impairment occurs in up to 15% to 20% of older adults and progresses to Alzheimer disease or another dementia at approximately 12% to 15% per year; amnestic mild cognitive impairment is more likely to progress to Alzheimer disease, whereas nonamnestic mild cognitive impairment may be more likely to progress to frontotemporal dementia, dementia with Lewy bodies, or vascular dementia (p907).",
+    "id": "ch67-study-recall-13",
+    "chapter": "67",
+    "front": "By how much do clinicians tend to overestimate survival, and how does time to benefit guide preventive care?",
+    "back": "Clinicians tend to overestimate patient survival by a factor of 3 to 5 (prognostic indices such as ePrognosis.org may improve accuracy; p1051). Interventions whose time horizon to benefit takes years (such as cancer screening or tight glycemic control) expose frail older adults with shorter life expectancy to immediate harms without the possibility of benefit (p1050).",
     "questionIds": [],
     "recallKeys": [
-      "59s:recall-8"
+      "67s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p907",
-    "page": 907
+    "anchor": "p1051",
+    "page": 1051
   },
   {
-    "id": "ch59-study-recall-9",
-    "chapter": "59",
-    "front": "Which clinical features distinguish frontotemporal dementia and dementia with Lewy bodies from Alzheimer disease?",
-    "back": "Frontotemporal dementia presents insidiously with early behavioral disinhibition, apathy, loss of empathy, perseveration, and hyperorality (frontal predominance) or early prominent language deficits (temporal predominance), chiefly impairing executive tasks while relatively sparing memory and visuospatial skills; dementia with Lewy bodies features fluctuating cognition, attention, and alertness, prominent visuospatial and executive deficits, recurrent well-formed visual hallucinations, parkinsonism, falls and syncope, rapid eye movement (REM) sleep behavior disorder, and neuroleptic sensitivity (p908).",
+    "id": "ch67-study-recall-15",
+    "chapter": "67",
+    "front": "What are the reported in-hospital CPR outcomes in adults older than 65 years, and what do ICARE and FICA stand for?",
+    "back": "Among adults older than 65 years undergoing in-hospital cardiopulmonary resuscitation, 17% survive to hospital discharge and 7% are discharged home (worse with metastatic cancer, sepsis, or multiple organ failure). ICARE structures code-status discussions (Introduction, Care goals, Alignment, Recommendation, Exploration), and FICA screens spiritual history (Faith, Importance, Community, Address in care) (p1053).",
     "questionIds": [],
     "recallKeys": [
-      "59s:recall-9"
+      "67s:recall-15"
     ],
     "fromRecall": true,
-    "anchor": "p908",
-    "page": 908
-  },
-  {
-    "id": "ch59-study-recall-10",
-    "chapter": "59",
-    "front": "Which routine laboratory tests and brain imaging does Hazzard recommend for a patient with documented cognitive impairment?",
-    "back": "Hazzard recommends vitamin B12, folate, thyroid-stimulating hormone (TSH), 25-hydroxyvitamin D, complete blood count, electrolytes/basic metabolic profile, and liver enzymes—adding HIV and syphilis testing for atypical features or risk factors and thiamine in assumed heavy alcohol use—along with a brain CT or MRI (p903, p906).",
-    "questionIds": [],
-    "recallKeys": [
-      "59s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p903",
-    "page": 903
-  },
-  {
-    "id": "ch59-study-recall-11",
-    "chapter": "59",
-    "front": "What ARIA (amyloid-related imaging abnormality) rate was seen with high-dose aducanumab, and what fraction of those cases were symptomatic?",
-    "back": "Hazzard reports ARIA in 34% to 36% of high-dose participants; of those with ARIA, approximately 80% were asymptomatic and about 20% were symptomatic (p911).",
-    "questionIds": [],
-    "recallKeys": [
-      "59s:recall-11"
-    ],
-    "fromRecall": true,
-    "anchor": "p911",
-    "page": 911
-  },
-  {
-    "id": "ch59-study-recall-12",
-    "chapter": "59",
-    "front": "What response should families expect from cholinesterase inhibitors, how can gastrointestinal effects be eased, and which adverse effects trigger deprescribing?",
-    "back": "Although 18% to 48% of patients may improve cognitively, most plateau or decline more slowly, so families should expect delayed symptom progression rather than marked improvement (cholinesterase inhibitors are not shown to delay progression from mild cognitive impairment). Taking them with food can ease nausea, anorexia, and diarrhea, whereas bradycardia, atrioventricular nodal block, syncope, and unintentional weight loss are potentially serious triggers to deprescribe (p911).",
-    "questionIds": [],
-    "recallKeys": [
-      "59s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p911",
-    "page": 911
-  },
-  {
-    "id": "ch59-study-recall-13",
-    "chapter": "59",
-    "front": "What are the renal dosing limits for galantamine and memantine, and how is oral rivastigmine converted to the transdermal patch?",
-    "back": "For galantamine, cap the dose at 16 mg daily in moderate renal or hepatic impairment (creatinine clearance 9 to 59 mL/min) and avoid if creatinine clearance is below 9 mL/min (p912). For memantine in severe renal impairment (creatinine clearance 5 to 29 mL/min), target 5 mg twice daily (or extended-release 14 mg once daily) (p913, p914). When switching oral rivastigmine to the patch the next day, patients taking less than 6 mg daily switch to the 4.6 mg per 24 hours patch, and those taking 6 to 12 mg daily switch to the 9.5 mg per 24 hours patch (p913).",
-    "questionIds": [],
-    "recallKeys": [
-      "59s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p912",
-    "page": 912
-  },
-  {
-    "id": "ch59-study-recall-14",
-    "chapter": "59",
-    "front": "For which stage of Alzheimer disease is memantine approved, what does Hazzard say about combining it with a cholinesterase inhibitor, and when may it be used first-line?",
-    "back": "Memantine (an uncompetitive N-methyl-D-aspartate [NMDA] receptor antagonist) is approved for moderate-to-severe Alzheimer disease; Hazzard notes that combining it with a cholinesterase inhibitor in moderate-to-severe disease has not been shown superior to either agent alone for cognition, function, or behavior, and allows memantine first-line when cholinesterase inhibitors are not tolerated because of gastrointestinal effects or bradycardia (p911).",
-    "questionIds": [],
-    "recallKeys": [
-      "59s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p911",
-    "page": 911
-  },
-  {
-    "id": "ch59-study-recall-15",
-    "chapter": "59",
-    "front": "What did SPRINT-MIND show for intensive blood pressure control, and what are Hazzard's triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?",
-    "back": "In SPRINT-MIND, a systolic goal below 120 mm Hg versus below 140 mm Hg reduced incident mild cognitive impairment by 19% (p915). Recommend 24-hour supervision once a patient cannot identify what to do in an emergency, consider discontinuing cholinesterase inhibitors and/or memantine when the patient can no longer engage meaningfully in social interactions or participate in self-care, and avoid feeding tubes in advanced Alzheimer disease because they do not prolong survival, improve comfort, or reduce pressure sores, infection, or aspiration (p916).",
-    "questionIds": [],
-    "recallKeys": [
-      "59s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p915",
-    "page": 915
-  },
-  {
-    "id": "ch60-study-recall-1",
-    "chapter": "60",
-    "front": "How common are neuropsychiatric symptoms (NPS) in dementia, which three are most common, and what defines mild behavioral impairment (MBI)?",
-    "back": "NPS occur in up to 98% of dementia patients over the course of illness, with depression, apathy, and anxiety most common. MBI is late-life onset of NPS of any severity lasting more than 6 months in a person without dementia and not attributable to another concurrent psychiatric disorder (p919).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-1"
-    ],
-    "fromRecall": true,
-    "anchor": "p919",
-    "page": 919
-  },
-  {
-    "id": "ch60-study-recall-2",
-    "chapter": "60",
-    "front": "Which brief informant tool quantifies NPS in clinic, how many domains does it cover, and what key history element separates dementia behaviors from delirium?",
-    "back": "The Neuropsychiatric Inventory-Questionnaire (NPI-Q) is a brief self-administered informant screen covering 12 NPS domains plus informant distress (p922). Time course from a reliable informant separates the syndromes: years of gradual decline fit dementia, whereas an acute onset over hours to days with a fluctuating course warrants ruling out delirium first (p922–p923).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p922",
-    "page": 922
-  },
-  {
-    "id": "ch60-study-recall-3",
-    "chapter": "60",
-    "front": "Which non-obvious medications appear on Hazzard's anticholinergic and delirium-risk list, and which Parkinson drugs worsen psychosis?",
-    "back": "Alongside classic anticholinergics, the delirium-risk list includes digoxin, furosemide, metoclopramide, ranitidine, dipyridamole, and theophylline (p922). In Parkinson disease, anticholinergics, amantadine, dopaminergic agents, and COMT inhibitors can exacerbate visual hallucinations and delusions (p922, p924).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p922",
-    "page": 922
-  },
-  {
-    "id": "ch60-study-recall-4",
-    "chapter": "60",
-    "front": "How common are psychotic symptoms in AD (Alzheimer disease) versus in dementia with Lewy bodies or Parkinson disease dementia?",
-    "back": "Psychotic symptoms occur in 20% to 30% of patients with Alzheimer disease and in more than 50% of patients with dementia with Lewy bodies or Parkinson disease dementia (p923).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p923",
-    "page": 923
-  },
-  {
-    "id": "ch60-study-recall-5",
-    "chapter": "60",
-    "front": "How does depression often present atypically in dementia, and what hallucination feature best distinguishes dementia with Lewy bodies (DLB) from Alzheimer disease?",
-    "back": "Depression affects up to 50% of dementia patients and is more likely to present with agitation, irritability, and anxiety than in cognitively intact older adults (p923). Well-formed visual hallucinations (people, animals, or objects) are more common in DLB than AD and may be the most clinically useful feature distinguishing the two; try a cholinesterase inhibitor first and avoid dopamine-blocking antipsychotics (p923–p924, p928).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p923",
-    "page": 923
-  },
-  {
-    "id": "ch60-study-recall-6",
-    "chapter": "60",
-    "front": "What does DICE stand for, and what belongs in the Investigate step?",
-    "back": "DICE stands for Describe, Investigate, Create, and Evaluate. In Investigate, the clinician examines the patient and looks for modifiable causes — delirium, pain, undiagnosed medical conditions (such as dehydration, infection, and constipation), medication side effects, psychiatric comorbidity, poor sleep hygiene, sensory impairment, fear/boredom, environmental factors, and unmet needs (p924).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p924",
-    "page": 924
-  },
-  {
-    "id": "ch60-study-recall-7",
-    "chapter": "60",
-    "front": "What were the unmet-need rates in MIND at Home, and what caregiver strategies help with delusions/hallucinations and task overwhelm?",
-    "back": "In MIND at Home, 99% of community-dwelling dementia patients and 97% of caregivers had unmet needs (p924). For delusions or hallucinations, go along with the patient's point of view rather than arguing and ignore non-distressing symptoms; for task overwhelm, offer no more than two choices at a time and one- or two-step verbal commands (p926).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p924",
-    "page": 924
-  },
-  {
-    "id": "ch60-study-recall-8",
-    "chapter": "60",
-    "front": "What are the three exceptions allowing psychotropic medication before exhausting nonpharmacologic strategies?",
-    "back": "The three exceptions are: (1) clear-cut major depression; (2) psychosis causing harm or with significant potential of harm to self or others; and (3) aggression causing harm or risk of harm to self or others (p925).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p925",
-    "page": 925
-  },
-  {
-    "id": "ch60-study-recall-9",
-    "chapter": "60",
-    "front": "What are the APA antipsychotic trial duration, tapering, follow-up, and long-acting injectable rules cited in Hazzard?",
-    "back": "If there is no clinically significant response after a 4-week trial at an adequate dose, taper and withdraw the antipsychotic; reassess symptoms at least monthly during tapering and for at least 4 months after stopping, and avoid long-acting injectables unless treating a co-occurring chronic psychotic disorder (p927–p928).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p927",
-    "page": 927
-  },
-  {
-    "id": "ch60-study-recall-10",
-    "chapter": "60",
-    "front": "How does antipsychotic mortality behave over time and dose, and what did CATIE-AD show at 36 weeks?",
-    "back": "The black-box mortality warning covers both typical and atypical antipsychotics; mortality risk is highest soon after initiation, appears dose-dependent, and is higher with haloperidol than atypicals in retrospective cohorts (p927). In CATIE-AD, 36 weeks of atypical antipsychotic therapy produced no functional gain while worsening cognition at a magnitude equal to 1 year of deterioration on placebo (p928).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p927",
-    "page": 927
-  },
-  {
-    "id": "ch60-study-recall-11",
-    "chapter": "60",
-    "front": "What are the recommended daily dementia NPS doses and hallmark harms of risperidone, olanzapine, quetiapine, haloperidol, and clozapine?",
-    "back": "Risperidone 0.25–1 mg (dose-dependent EPS, cerebrovascular risk); olanzapine 2.5–10 mg (high weight gain/hyperglycemia/diabetes, anticholinergic at higher doses); quetiapine 12.5–150 mg (sedation, orthostasis, less likely to worsen parkinsonism); haloperidol 0.5–5 mg (high EPS, lowers seizure threshold, not first-line nonemergent); clozapine 6.25–75 mg (low EPS, agranulocytosis requiring weekly blood draws for the first 6 months) (p928).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-11"
-    ],
-    "fromRecall": true,
-    "anchor": "p928",
-    "page": 928
-  },
-  {
-    "id": "ch60-study-recall-12",
-    "chapter": "60",
-    "front": "Why is citalopram capped at 20 mg/day above age 60, and why should paroxetine be avoided in older adults?",
-    "back": "Citalopram (start 5–10 mg, max 20 mg/day above age 60) causes dose-dependent QTc prolongation at doses above 20 mg (p929). Paroxetine has strong anticholinergic effects that increase delirium and urinary retention risk, plus a short half-life causing withdrawal symptoms (p929–p930).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p929",
-    "page": 929
-  },
-  {
-    "id": "ch60-study-recall-13",
-    "chapter": "60",
-    "front": "Which antidepressants list hyponatremia/SIADH in Hazzard, and what are the therapeutic serum windows of nortriptyline and desipramine?",
-    "back": "Hazzard lists hyponatremia/SIADH for every SSRI and SNRI (and neither mirtazapine nor bupropion, though current Beers Criteria include mirtazapine and TCAs while excluding bupropion) (p929). Therapeutic serum windows are 50–150 ng/mL for nortriptyline and 150–300 ng/mL for desipramine (p929).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p929",
-    "page": 929
-  },
-  {
-    "id": "ch60-study-recall-14",
-    "chapter": "60",
-    "front": "What is the evidence for valproate, carbamazepine, cholinesterase inhibitors/memantine, and stimulants in dementia NPS?",
-    "back": "Valproate is ineffective for dementia agitation and poorly tolerated; carbamazepine helped in one small antipsychotic-resistant RCT (n = 51) but is a potent hepatic enzyme inducer with marrow-toxicity risk (p930). Cholinesterase inhibitors and memantine modestly reduce NPS emergence (combination superior to monotherapy) and suit chronic but not acute severe NPS; for AD apathy, methylphenidate helped in 6- and 12-week RCTs whereas modafinil did not (p931).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p930",
-    "page": 930
-  },
-  {
-    "id": "ch60-study-recall-15",
-    "chapter": "60",
-    "front": "Benzodiazepines are used in what proportion of AD (Alzheimer disease) patients despite limited efficacy evidence, and which ones are preferred if used?",
-    "back": "Benzodiazepines are used in 8.5% to 20% of patients with Alzheimer disease; if used, short-acting preparations are preferred, and agents metabolized by glucuronidation without active metabolites—oxazepam, temazepam, or lorazepam—are preferable in patients with complex medical comorbidities (p931).",
-    "questionIds": [],
-    "recallKeys": [
-      "60s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p931",
-    "page": 931
-  },
-  {
-    "id": "ch61-study-recall-1",
-    "chapter": "61",
-    "front": "What are the six independent motor features of parkinsonism, and which one is central?",
-    "back": "Parkinsonism is a variable combination of six motor features: bradykinesia (appendicular or axial), rest tremor, rigidity, loss of postural reflexes, flexed posture, and freezing of gait. Bradykinesia is the most central element and reflects loss of dopaminergic neurons in the substantia nigra pars compacta (p935).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-1"
-    ],
-    "fromRecall": true,
-    "anchor": "p935",
-    "page": 935
-  },
-  {
-    "id": "ch61-study-recall-2",
-    "chapter": "61",
-    "front": "How common is Parkinson disease after age 60, what is its sex ratio, and what proportion is sporadic?",
-    "back": "Incidence rises from 4.5 to 19 per 100,000 person-years overall to 27.2 to 107.2 per 100,000 person-years after age 60, with prevalence rising from 100 to 200 per 100,000 overall to more than 1 in 100 (an estimated 1% to 2%) after age 60 (pp935–936). Parkinson disease is about 1.5 times as common in men as in women (p936), and more than 90% of cases are sporadic (p937).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p935",
-    "page": 935
-  },
-  {
-    "id": "ch61-study-recall-3",
-    "chapter": "61",
-    "front": "How does nigrostriatal terminal loss in Parkinson disease differ from normal aging, and what do Braak stages 1–2, 3, and 5–6 represent?",
-    "back": "Normal aging loses an estimated 0.5% to 1% of nigrostriatal nerve terminals per year after the third decade in a mild, diffuse pattern, whereas Parkinson disease preferentially targets the posterior and dorsal putamen, with more than 60% to 80% of posterior-putaminal terminals lost by motor onset (p938). In the six-stage Braak model, stages 1–2 involve the medulla and olfactory tubercle (premotor olfactory, sleep, and autonomic symptoms), stage 3 involves the substantia nigra (onset of motor features; Braak 2004 places nigral changes in stages 3–4), and stages 5–6 involve the cortex (cognitive impairment and dementia) (p939).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p938",
-    "page": 938
-  },
-  {
-    "id": "ch61-study-recall-4",
-    "chapter": "61",
-    "front": "What are the three most helpful clinical clues to an alternative cause of parkinsonism, and which motor features respond best versus poorly to levodopa?",
-    "back": "The three most helpful clues pointing away from idiopathic Parkinson disease are symmetric onset, lack of a substantial response to adequate levodopa, and absence of rest tremor (less specific) (p939). Bradykinesia (especially fine distal dexterity) and limb rigidity respond best to levodopa, rest tremor responds variably, and axial features such as hypophonia, dysphagia, and postural instability are often medication-refractory because of nondopaminergic injury (p939).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p939",
-    "page": 939
-  },
-  {
-    "id": "ch61-study-recall-5",
-    "chapter": "61",
-    "front": "What are the four supportive criteria in the 2015 Movement Disorders Society (MDS) criteria, and how do the UK Brain Bank and Gelb criteria differ on postural instability?",
-    "back": "Across all three criteria sets, bradykinesia is required and alternative causes should be excluded. The 2015 MDS criteria for clinically established Parkinson disease require no exclusion criterion, bradykinesia, and at least two of four supportive criteria: a levodopa treatment response, levodopa-induced dyskinesia, rest tremor, and olfactory loss or cardiac sympathetic denervation (p940). The UK Brain Bank criteria include postural instability as an inclusion criterion, whereas the Gelb criteria deemphasize postural instability and emphasize asymmetric motor onset (pp939–940).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p940",
-    "page": 940
-  },
-  {
-    "id": "ch61-study-recall-6",
-    "chapter": "61",
-    "front": "What can dopamine transporter single-photon emission computed tomography (DaT SPECT) distinguish, and what can it not distinguish?",
-    "back": "DaT SPECT (I-123 ioflupane) confirms nigrostriatal dopaminergic terminal loss and is approved to distinguish essential tremor (where uptake is normal) from Parkinson disease in patients with atypical tremor; it can also help separate Parkinson disease from drug-induced parkinsonism (pp940–941). It cannot differentiate Parkinson disease from other neurodegenerative parkinsonisms such as progressive supranuclear palsy, multiple system atrophy, or dementia with Lewy bodies, because all of them reduce striatal uptake (pp940–941).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p940",
-    "page": 940
-  },
-  {
-    "id": "ch61-study-recall-7",
-    "chapter": "61",
-    "front": "What signature clinical and magnetic resonance imaging (MRI) features distinguish progressive supranuclear palsy (PSP), multiple system atrophy (MSA), and corticobasal syndrome (CBS)?",
-    "back": "PSP (tauopathy) presents with early falls in the first year, supranuclear downgaze palsy and slowed vertical saccades, symmetric axial/neck rigidity, frontal cognitive deficits, and the sagittal MRI hummingbird sign (p941, p943). MSA (glial alpha-synuclein inclusions; mean ~5 years to severe disability) causes severe early autonomic failure (orthostatic hypotension, bladder/erectile dysfunction), cerebellar ataxia (MSA-C), life-threatening nocturnal laryngeal stridor, typically spared cognition, and the axial brainstem MRI hot cross bun sign (pp941–943). CBS (tauopathy; an exception to asymmetry favoring PD) shows asymmetric rigidity or dystonia, limb myoclonus, alien-limb phenomenon, apraxia, cortical sensory loss, and focal parietofrontal atrophy on MRI (p941, p943).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p941",
-    "page": 941
-  },
-  {
-    "id": "ch61-study-recall-8",
-    "chapter": "61",
-    "front": "What is the \"1-year rule\" used to distinguish Parkinson disease dementia (PDD) from dementia with Lewy bodies (DLB), and what defines probable DLB?",
-    "back": "In PDD, established motor parkinsonism begins more than 1 year before dementia, whereas dementia preceding, accompanying, or beginning within 1 year of motor onset fits DLB (p939; DLB Consortium 2017). Under the 2017 criteria, probable DLB requires progressive dementia plus at least two of four core features—parkinsonism, cognitive fluctuations, rapid eye movement (REM) sleep behavior disorder, or recurrent visual hallucinations—or one core feature plus an indicative biomarker (abnormal DaT SPECT, polysomnography-confirmed REM sleep behavior disorder, or cardiac sympathetic denervation on myocardial scintigraphy); neuroleptic sensitivity is supportive, not required (pp941–942).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p939",
-    "page": 939
-  },
-  {
-    "id": "ch61-study-recall-9",
-    "chapter": "61",
-    "front": "Why does Hazzard favor levodopa over dopamine agonists after age 70, and which adverse effects are more common with dopamine agonists?",
-    "back": "Levodopa is the most powerful oral antiparkinsonian drug and is safer than dopamine agonists in patients older than 70 years, because dopamine agonists more frequently cause hallucinations, confusion, and psychosis in older adults (pp943–944). Although agonists cause fewer dyskinesias and less wearing-off than levodopa, they are more likely to cause sudden sleep attacks (including while driving), daytime somnolence, ankle edema, and partly dose-dependent impulse control disorders (compulsive gambling, shopping, binge eating, and hypersexuality) that typically require lowering or stopping the agonist (p944, p946).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p943",
-    "page": 943
-  },
-  {
-    "id": "ch61-study-recall-10",
-    "chapter": "61",
-    "front": "How is levodopa wearing-off defined and treated, and how does management differ for peak-dose versus diphasic dyskinesia?",
-    "back": "Wearing-off is defined as an adequate levodopa dose that does not last at least 6 hours (p944); management includes shortening the dosing interval (often simplest), adding a catechol-O-methyltransferase (COMT) inhibitor (entacapone 200 mg with each levodopa dose or once-daily opicapone), adding a monoamine oxidase type B (MAO-B) inhibitor, dopamine agonist, or once-daily istradefylline, or using continuous duodenal levodopa infusion when six or more doses per day fail from poor gastric emptying (pp944–945). Peak-dose dyskinesia is managed by reducing each individual levodopa dose (often more frequently) or adding amantadine (p946), whereas diphasic dyskinesias occur at the start and end of a dose and predominantly affect the legs with mixed chorea and dystonia (p946).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p944",
-    "page": 944
-  },
-  {
-    "id": "ch61-study-recall-11",
-    "chapter": "61",
-    "front": "Which ergot dopamine agonists carry a fibrosis risk, and which one was withdrawn for valvular fibrosis?",
-    "back": "Pergolide, bromocriptine, and cabergoline carry a risk of cardiac valvulopathy and retroperitoneal, pleuropulmonary, or pericardial fibrosis and are not recommended; pergolide was withdrawn from the market for valvular fibrosis (p944).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-11"
-    ],
-    "fromRecall": true,
-    "anchor": "p944",
-    "page": 944
-  },
-  {
-    "id": "ch61-study-recall-12",
-    "chapter": "61",
-    "front": "Why should antimuscarinics be avoided after age 70, and what is the geriatric safety caveat for antidyskinetic amantadine?",
-    "back": "Antimuscarinics (trihexyphenidyl and benztropine) have limited tremor efficacy, frequently cause cognitive impairment and hallucinations in older adults, and are linked to a higher risk of freezing of gait, so they should be avoided after age 70 (pp946–947). Hazzard lists immediate-release amantadine at 100 mg twice daily for anti-Parkinson effect and 100 to 200 mg twice daily (300 to 400 mg/day) for peak-dose dyskinesia, while noting confusion, hallucinations, livedo reticularis, and ankle edema are poorly tolerated in older adults (p944, p946); because amantadine is renally cleared, current prescribing information requires dose reduction in renal impairment and at age 65 or older.",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p946",
-    "page": 946
-  },
-  {
-    "id": "ch61-study-recall-13",
-    "chapter": "61",
-    "front": "What is the stepwise management of Parkinson disease psychosis, including the safe drug-withdrawal rule and antipsychotic selection?",
-    "back": "First consider reducing the total dopaminergic dose as tolerated and review all medicines that worsen encephalopathy (benzodiazepines, anticholinergics, opioids) (p946). If severe psychosis or acute delirium requires temporary withdrawal of antiparkinsonian drugs, taper stepwise over a 3-day period because abrupt levodopa withdrawal risks a neuroleptic-malignant-like syndrome (p946). Avoid typical and other atypical neuroleptics; start bedtime quetiapine (25 mg) or pimavanserin, and consider clozapine if they fail or hallucinations are frightening (1% to 2% agranulocytosis risk; Hazzard specifies weekly blood counts and stopping for leukopenia) (pp946–947).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p946",
-    "page": 946
-  },
-  {
-    "id": "ch61-study-recall-14",
-    "chapter": "61",
-    "front": "How are rapid eye movement (REM) sleep behavior disorder and depression managed differently in Parkinson disease?",
-    "back": "REM sleep behavior disorder stems from loss of normal REM skeletal-muscle paralysis and is managed by withdrawing precipitating antidepressants, securing bedroom safety, and giving bedtime clonazepam (0.5 to 2 mg) as the mainstay (with caution for cognition, falls, rebound anxiety, and dependence) or melatonin (less effective, may be tried first or combined); dopaminergic drugs probably have little or no effect (p947). Depression often precedes motor onset, can be a behavioral “off” symptom, and does not improve with lowering dopaminergic therapy; treat directly with SSRIs, SNRIs, bupropion, tricyclics (nortriptyline preferred over amitriptyline), low-dose mirtazapine, electroconvulsive therapy, or cognitive behavioral therapy (p945, p947).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p947",
-    "page": 947
-  },
-  {
-    "id": "ch61-study-recall-15",
-    "chapter": "61",
-    "front": "Who is a good versus poor candidate for deep brain stimulation (DBS), and how does focused ultrasound compare?",
-    "back": "DBS of the subthalamic nucleus or globus pallidus internus (FDA-approved 2002) is indicated for disabling motor fluctuations or dyskinesias or medication-refractory tremor (the exception to the rule that levodopa-unresponsive symptoms—such as postural instability and axial deficits—do not improve) (p949). Poor candidates include patients with significant speech, gait, or cognitive deficits, depression with suicidal ideation (which can worsen after surgery, including suicide risk), or atypical parkinsonisms (p949). Focused ultrasound avoids future pulse-generator replacements and programming but produces a permanent, nonprogrammable lesion (p949).",
-    "questionIds": [],
-    "recallKeys": [
-      "61s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p949",
-    "page": 949
+    "anchor": "p1053",
+    "page": 1053
   }
 ]
