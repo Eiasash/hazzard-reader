@@ -75,7 +75,7 @@ Because acute stays are short, hospital priorities center on **high-risk screeni
 Hospice and palliative social workers practice across hospitals, nursing homes, assisted-living facilities, outpatient clinics, residential hospices, and private homes (p281). Across all levels of care, core hospice social work services are psychosocial support, advocating for patient wishes, activating social supports, locating resources, and facilitating medically appropriate transitions between levels of care (<a href="?chapter=20#book-table-20-3">Table 20-3</a>, p281). Four hospice settings match differing patient needs (p281):
 
 - **Home:** Preferred by most patients (**80%** endorse wishing to die at home) when able to function independently or receive caregiver support—though a wish to die at home still requires assessing caregiver fears (such as overnight symptom control) and confirming sustainable help (p281).
-- **Assisted living and nursing homes:** Provide round-the-clock access to nurses and nursing assistance, without continuous **1:1** bedside support; the hospice recipient remains responsible for room and board (p281).
+- **Assisted living and nursing homes:** Provide round-the-clock access to nurses and nursing assistance, without continuous **1:1** bedside support (p281).
 - **General inpatient care:** Reserved for intensive symptom control that cannot be managed safely outside an inpatient setting, such as aggressive pain management, uncontrolled nausea or vomiting, or severe shortness of breath (p281).
 - **Hospice home (residential hospice):** Shares similar entry criteria with general inpatient care and generally serves patients very near the end of life (p281).
 
@@ -183,7 +183,7 @@ Hazzard 8e, p285.
 
 **Hospice and age-related risk thresholds**
 
-- **80%** of hospice patients endorse wishing to die at home; long-term care offers 24-hour nursing access without continuous **1:1** bedside support (p281).
+- Most hospice patients prefer to die at home; long-term care offers 24-hour nursing access without continuous **1:1** bedside support (p281).
 - Poverty risk is heightened in adults older than **75 years**, alongside marginalized racial/ethnic groups, LGBT older adults, rural residents, and women (p282).
 - Late-life migration **after age 60** brings distinct work-history, institutional, and language barriers (p282).
 

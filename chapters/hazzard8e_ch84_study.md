@@ -72,7 +72,7 @@ Some older patients develop new fecal urgency and frequency resembling diarrhea-
 
 ### Who gets it and why
 
-Clostridioides (Clostridium) difficile is an anaerobic gram-positive, spore-forming toxigenic bacillus and the single most important cause of nosocomial infectious diarrhea in the US. It is more common in older adults because of more frequent hospitalization, more antibiotic use and more time in institutions; colonization in US long-term care facilities has been estimated at 50% or more, and about two of three infections occur at age 65 or older (p1304).
+Clostridioides (Clostridium) difficile is an anaerobic gram-positive, spore-forming toxigenic bacillus and the single most important cause of nosocomial infectious diarrhea. It is more common in older adults because of more frequent hospitalization, more antibiotic use, and institutional care; colonization is frequent in long-term care facilities, and most infections occur at age 65 or older (p1304).
 
 The infection follows a sequence. An agent, most often an antibiotic, alters the normal colonic flora; ampicillin, amoxicillin, cephalosporins and clindamycin are the most common culprits, but virtually all antibiotics, including those used to treat C. difficile, have been implicated (p1304; Harrison 22e, p1082). People with intact immunity who mount an early antibody response to the toxin usually become asymptomatic carriers, whereas those who cannot mount an adequate response develop diarrhea and colitis (p1304; Harrison 22e, p1083). Efforts to prevent infection therefore focus on reducing reflexive antibiotic use in high-risk groups such as nursing-home residents (p1304).
 
@@ -191,15 +191,15 @@ Management is based on early diagnosis and continued monitoring of the radiologi
 
 **Mechanical obstruction.** Colonic obstruction dilates the colon, distends the abdomen and can perforate it. Most colonic obstructions are mechanical, from cancer, volvulus, stricture, impacted stool, surgical adhesions or intussusception, and they are more common in older patients because the underlying conditions are (p1310). Megacolon is diagnosed at a cecal diameter of **12 cm or greater**. As fluid and gas accumulate, the radius of the colon increases, and wall tension, and with it the risk of perforation, is greatest where the radius is greatest, usually the cecum, which is therefore the segment most susceptible to ischemia and perforation (p1310; Harrison 22e, p2487: the risk of cecal perforation rises when the diameter exceeds 12 cm).
 
-**Ogilvie syndrome.** Acute colonic pseudo-obstruction is colonic ileus with massive dilation from a relative increase in sympathetic inhibitory motor input, after surgery or in severe illness such as stroke, myocardial infarction or sepsis. It is most common in older people after abdominal surgery or orthopedic surgery of the pelvis, hips or knees (p1310), and most likely in frail hospitalized people with chronic constipation (p1362). The characteristic picture is severe abdominal distention with failure to pass flatus or stool, but some patients have only mild distention and little pain, and perioperative bowel cleansing makes the absence of stool unremarkable, so suspicion must be high (p1310). The hallmark is colonic dilation on a plain radiograph, of the whole colon or only the right colon, with a cecal diameter of 10 cm or more (p1310, p1362); air in the rectum implies no mechanical obstruction and is noted before the diagnosis is made (p1310). A dilated colon on a radiograph is not specific, so volvulus, tumor, stricture and impacted stool are excluded, and peritoneal signs, fever and instability are looked for.
+**Ogilvie syndrome.** Acute colonic pseudo-obstruction is colonic ileus with massive dilation from a relative increase in sympathetic inhibitory motor input, after surgery or in severe illness such as stroke, myocardial infarction or sepsis. It is most common in older people after abdominal surgery or orthopedic surgery of the pelvis, hips or knees (p1310), and most likely in frail hospitalized people with chronic constipation (<a href="?chapter=87#p1362">Ch 87 p1362</a>). The characteristic picture is severe abdominal distention with failure to pass flatus or stool, but some patients have only mild distention and little pain, and perioperative bowel cleansing makes the absence of stool unremarkable, so suspicion must be high (p1310). The hallmark is colonic dilation on a plain radiograph, of the whole colon or only the right colon, with a cecal diameter of 10 cm or more (p1310, <a href="?chapter=87#p1362">Ch 87 p1362</a>); air in the rectum implies no mechanical obstruction and is noted before the diagnosis is made (p1310). A dilated colon on a radiograph is not specific, so volvulus, tumor, stricture and impacted stool are excluded, and peritoneal signs, fever and instability are looked for.
 
-**Management.** Initial management corrects reversible causes of colonic ileus, electrolyte imbalances (particularly potassium and magnesium), hypoxemia, hypovolemia and drugs that worsen the ileus, with bowel rest, nothing by mouth, a flatus tube and intravenous hydration; the vast majority of patients recover with these measures (p1311, p1362). Hypokalemia causes neuronal dysfunction that minimizes acetylcholine stimulation of gut smooth muscle and prolongs transit, so it should be excluded in colonic pseudo-obstruction and sigmoid volvulus (p1361). It occurs in up to 5% of older adults (diuretics, low-potassium diet) and in 21% of hospitalized patients, and intestinal ileus is one of its manifestations (p1270). Hyponatremia is the more common electrolyte disorder in hospitalized and postoperative older patients (p586–587), but it is the potassium that is named for the dilated colon. *Asked June 2023.*
+**Management.** Initial management corrects reversible causes of colonic ileus, electrolyte imbalances (particularly potassium and magnesium), hypoxemia, hypovolemia and drugs that worsen the ileus, with bowel rest, nothing by mouth, a flatus tube and intravenous hydration; the vast majority of patients recover with these measures (p1311, <a href="?chapter=87#p1362">Ch 87 p1362</a>). Hypokalemia causes neuronal dysfunction that minimizes acetylcholine stimulation of gut smooth muscle and prolongs transit, so it should be excluded in colonic pseudo-obstruction and sigmoid volvulus (<a href="?chapter=87#p1361">Ch 87 p1361</a>). It occurs in up to 5% of older adults (diuretics, low-potassium diet) and in 21% of hospitalized patients, and intestinal ileus is one of its manifestations (<a href="?chapter=82#p1270">Ch 82 p1270</a>). Hyponatremia is the more common electrolyte disorder in hospitalized and postoperative older patients (<a href="?chapter=39#p586">Ch 39 pp586–587</a>), but it is the potassium that is named for the dilated colon. *Asked June 2023.*
 
 Neostigmine, a cholinesterase inhibitor, **1 to 2 mg IV or subcutaneously**, is effective; the patient is monitored closely afterwards, and a second dose can be given if the response is partial or absent (p1311). In <a href="?chapter=84#book-table-84-14">Table 84-14</a>, the absolute contraindications are hypersensitivity to neostigmine and mechanical urinary or intestinal obstruction, and the relative contraindications are recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer disease and beta-blocker therapy (p1311).
 
 > Current practice (not the book): for acute colonic pseudo-obstruction that has not responded to conservative treatment for up to 72 hours, give neostigmine 2 mg IV over 3 to 5 minutes with cardiac monitoring and atropine immediately available for bradycardia, once mechanical obstruction is excluded; a second dose is suggested for nonresponders — ASGE guideline, 2020; Harrison 22e, p2593.
 
-Selected patients who fail conservative and medical treatment can have colonoscopic decompression of the unprepared colon, with care because insufflating air into an already dilated colon raises the perforation risk, or surgical decompression, sometimes with a cecostomy tube (p1311). Polyethylene glycol after the dilation resolves reduces recurrence (p1362). The prognosis is poor: in-hospital mortality approaches 30%, mainly from the underlying illness, and colonic perforation, the most serious complication, occurred in 3% of cases in one retrospective series (p1311).
+Selected patients who fail conservative and medical treatment can have colonoscopic decompression of the unprepared colon, with care because insufflating air into an already dilated colon raises the perforation risk, or surgical decompression, sometimes with a cecostomy tube (p1311). Polyethylene glycol after the dilation resolves reduces recurrence (<a href="?chapter=87#p1362">Ch 87 p1362</a>). The prognosis is poor: in-hospital mortality approaches 30%, mainly from the underlying illness, and colonic perforation, the most serious complication, occurred in 3% of cases in one retrospective series (p1311).
 
 ## Lower gastrointestinal bleeding
 
@@ -269,9 +269,9 @@ Vascular ectasias are an age-related degeneration of previously normal vessels, 
 - **Within 24 hours:** bleeding follows the pain in CI; sigmoid involved in **50% to 60%**, rectum in **less than 10%** (p1310).
 - **24 to 48 hours:** timing of colonoscopy in CI once safe (p1310).
 - **Up to 3** risk factors = moderate CI, **more than 3** = severe: systolic pressure **below 90 mm Hg**, heart rate **above 100/min**, BUN **above 20 mg/dL (7.1 mmol/L)**, hemoglobin **below 12 g/dL (120 g/L)**, LDH **above 350 U/L**, sodium **below 136 mmol/L**, WBC **above 15 × 10⁹/L** (p1311; ACG guideline, 2015).
-- **12 cm or greater:** cecal diameter that defines megacolon; **10 cm or more** in the constipation chapter's description of pseudo-obstruction (p1310, p1362).
+- **12 cm or greater:** cecal diameter that defines megacolon; **10 cm or more** in the constipation chapter's description of pseudo-obstruction (p1310, <a href="?chapter=87#p1362">Ch 87 p1362</a>).
 - **1 to 2 mg** IV or subcutaneous neostigmine in the book; **2 mg IV over 3 to 5 minutes** in current practice (p1311; ASGE guideline, 2020).
-- **Up to 5%** of older adults and **21%** of hospitalized patients are hypokalemic (p1270).
+- **Up to 5%** of older adults and **21%** of hospitalized patients are hypokalemic (<a href="?chapter=82#p1270">Ch 82 p1270</a>).
 - **Approaching 30%:** in-hospital mortality of acute colonic pseudo-obstruction; perforation **3%** in one series (p1311).
 
 **Lower GI bleeding**
@@ -350,7 +350,7 @@ Increasing cramping pain with eating (intestinal angina), later diarrhea after e
 
 <details class="study-self-check" data-check-key="84s:11"><summary>Which setting should raise suspicion for Ogilvie syndrome?</summary>
 
-New severe abdominal distention with failure to pass flatus or stool in severe illness (stroke, myocardial infarction, sepsis) or after abdominal or orthopedic surgery of the pelvis, hips or knees, especially in frail patients with chronic constipation (p1310, p1362).
+New severe abdominal distention with failure to pass flatus or stool in severe illness (stroke, myocardial infarction, sepsis) or after abdominal or orthopedic surgery of the pelvis, hips or knees, especially in frail patients with chronic constipation (p1310, <a href="?chapter=87#p1362">Ch 87 p1362</a>).
 
 </details>
 
@@ -362,7 +362,7 @@ Wall tension is greatest where the colonic radius is largest, usually the cecum,
 
 <details class="study-self-check" data-check-key="84s:13"><summary>What reversible causes should be addressed in acute pseudo-obstruction?</summary>
 
-Electrolyte imbalances (particularly potassium and magnesium), hypoxemia, hypovolemia and drugs that worsen ileus, with bowel rest and intravenous hydration; most patients recover with these measures (p1311, p1362).
+Electrolyte imbalances (particularly potassium and magnesium), hypoxemia, hypovolemia and drugs that worsen ileus, with bowel rest and intravenous hydration; most patients recover with these measures (p1311, <a href="?chapter=87#p1362">Ch 87 p1362</a>).
 
 </details>
 
@@ -380,7 +380,7 @@ Systemic glucocorticoids have no proven value and increase the risk of perforati
 
 <details class="study-self-check" data-check-key="84s:16"><summary>Which electrolyte disorder is named for a dilated colon after hip surgery, and why not hyponatremia?</summary>
 
-Hypokalemia: it minimizes acetylcholine stimulation of gut smooth muscle and prolongs transit, and it should be excluded in colonic pseudo-obstruction and sigmoid volvulus. Hyponatremia is the more common electrolyte disorder in hospitalized and postoperative patients, but it is a secondary cause of ileus (p1361; p586–587).
+Hypokalemia: it minimizes acetylcholine stimulation of gut smooth muscle and prolongs transit, and it should be excluded in colonic pseudo-obstruction and sigmoid volvulus. Hyponatremia is the more common electrolyte disorder in hospitalized and postoperative patients, but it is a secondary cause of ileus (<a href="?chapter=87#p1361">Ch 87 p1361</a>; <a href="?chapter=39#p586">Ch 39 pp586–587</a>).
 
 </details>
 

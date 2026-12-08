@@ -98,11 +98,11 @@ Near the end of life, confirm and document preferences for **CPR and ICU care**,
 - Desire for disclosure: **>50%** (Fried et al., 2003: **60%** wanted, **40%** declined) of frail elders (mean age **73**, ≥1 IADL need) wanted prognosis; **75%–90%** of patients want difficult news (<a href="?chapter=71#p1093">p1093</a>–<a href="?chapter=71#p1094">1094</a>).
 - SPIKES Knowledge pause: **10–15 seconds** of silence immediately after stating difficult news (<a href="?chapter=71#p1095">p1095</a>).
 
-**Israeli statutory thresholds**
+## Israeli context
+
+### Key Israeli statutory thresholds
 - **Dying Patient Law (2005):** dying patient **`≤6` months** (§8(a)); final stage **`≤2` weeks** (§8(b)); capacity age **17** (§6); AD and power of attorney binding validity **5 years** (renewable, §§34, 39).
 - **Other instruments:** unfiled medical power of attorney validity **1 year** (Legal Capacity Law §32יז(ב)); temporary medical decision-maker **6 months** (Patient's Rights Law §14א).
-
-## Israeli context
 
 **תמותה, תלות ורשתות תמיכה בזקנה בישראל (למ"ס 344/2026 — נתוני 2025).** בשנת 2025 אירעו **42,790** פטירות בקרב בני 65 ומעלה, המהוות **83.3%** מכלל הפטירות בישראל (למ"ס, הודעה 344/2026). כ-**292,000** בני 65 ומעלה (**כ-24%**) חיים בגפם (כ-**32%** מהנשים לעומת כ-**14%** מהגברים; למ"ס 344/2026), וכ-**201,200** בני 65 ומעלה היו רשומים בשירותי הרווחה בשנת 2025—מקרב בעלי צורך מוגדר, **34.9%** נזקקו לסיוע בטיפול אישי ובתפקוד יומיומי ו-**14.9%** סבלו מבדידות או היעדר תמיכה (למ"ס 344/2026) — מה שמחייב בירור יזום ומוקדם של מיופה כוח, רשת תמיכה ותכנון טיפול מקדים.
 

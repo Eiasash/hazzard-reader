@@ -22,7 +22,7 @@ Kevin P. High
 5. The causes of FUO differ in old versus young adults; giant cell arteritis (GCA) accounts for nearly one in every six cases of FUO in those 60 years and older, but is absent in published FUO series of adults younger than 50 years.
 6. Specific strategies for novel vaccines are beginning to overcome immune senescence; recent examples include the high-dose influenza vaccine, novel adjuvants in influenza and recombinant zoster protein vaccines, and mRNA-based strategies for SARS-CoV-2. These strategies result in greater efficacy even in frail, older adults.
 
-> **When a catheterized patient develops symptoms.** Key point 3 concerns colonization and unnecessary testing. A suspected symptomatic catheter-associated UTI is an indication for a urine culture, even without sepsis. [IDSA, recommendations 45–46](https://academic.oup.com/cid/article/50/5/625/324341)
+> **Current guidance — When a catheterized patient develops symptoms.** Key point 3 concerns colonization and unnecessary testing. A suspected symptomatic catheter-associated UTI is an indication for a urine culture, even without sepsis. [IDSA, recommendations 45–46](https://academic.oup.com/cid/article/50/5/625/324341)
 
 ## Predisposition Of Older Adults To Infection
 
@@ -56,7 +56,7 @@ Living condition/setting also plays a major role for many seniors. Long-term car
 
 <span id="ch104-afebrile" data-reader-metadata="exam"></span>Even serious, life-threatening infection often presents atypically in older adults. Exacerbations of underlying illness or nonspecific declines in function or mentation may lead older adult patients to seek medical attention for symptoms related to comorbidity rather than infection. The predominant indicator of infection, fever, is absent in up to one-third of older adults with serious infection. Older adults, particularly frail older adults, have lower baseline body temperatures than the “normal” 98.6°F (37°C). Further, temperature increases in response to inflammatory stimuli are dampened with advanced age, and the combination of lower basal temperature and a blunted response makes it less likely that an older adult will reach the definition of fever (≥ 100.4°F/38°C) delaying diagnosis and treatment.
 
-> **Fever in a nursing-home resident.** A temperature below 38°C can still warrant evaluation. IDSA criteria include a single oral temperature above 37.8°C, repeated oral temperatures above 37.2°C, repeated rectal temperatures above 37.5°C, or an increase greater than 1.1°C above baseline. A change in function or mental status can also be a presenting clue. [IDSA long-term-care guideline](https://www.idsociety.org/practice-guideline/fever-and-infection-in-long-term-care-facilities/)
+> **Current guidance — Fever in a nursing-home resident.** A temperature below 38°C can still warrant evaluation. IDSA criteria include a single oral temperature above 37.8°C, repeated oral temperatures above 37.2°C, repeated rectal temperatures above 37.5°C, or an increase greater than 1.1°C above baseline. A change in function or mental status can also be a presenting clue. [IDSA long-term-care guideline](https://www.idsociety.org/practice-guideline/fever-and-infection-in-long-term-care-facilities/)
 
 Cognitive impairment may also contribute to the difficulty of diagnosing infection in older adults. While a high index of suspicion for infection is warranted in such patients, clinicians should be cautioned to thoughtfully order tests and interpret results carefully. For example, subtle symptoms often lead to overdiagnosis when ill-advised cultures identify colonization (eg, asymptomatic bacteriuria) rather than true infection. Those positive cultures are assumed to be causing the nonspecific symptoms, when dehydration, medication changes, and other factors may truly be the cause. Further, the utility of culture data in some situations is very poor (eg, swab cultures of skin surface wounds or urine cultures when catheters are present), leading to overdiagnosis and overtreatment (see specific syndromes below).
 
@@ -71,8 +71,6 @@ Cognitive impairment may also contribute to the difficulty of diagnosing infecti
 ### Outpatient Parenteral Antibiotic Therapy
 
 Outpatient parenteral antibiotic therapy (OPAT) is commonly used for infections that occur in older adults (eg, endocarditis, osteomyelitis, PJ infection), but this modality is underused in older adults in the United States. Instead, patients are often admitted to nursing homes to achieve insurance/Medicare “coverage.” Medicare Part D, however, does cover OPAT at home, although navigating the system to obtain reimbursement for both the antibiotic and the necessary supplies/home health assistance for drug administration takes considerable skill. OPAT is safe and effective therapy in seniors that have adequate support and monitoring and can often avoid long-term care admission. In addition, oral regimens with high bioavailability and reliable pharmacokinetics can be used in specific situations—an infectious disease consultation may help avoid the need for long-term IV therapy.
-
-> **U.S. home infusion coverage.** Coverage for an antimicrobial and coverage for the equipment, supplies and nursing needed to administer it are separate. Part B covers qualifying home infusion drugs and services under its eligibility rules. Verify the full plan before discharge. [Medicare home infusion benefits](https://www.medicare.gov/coverage/home-infusion-therapy-services-equipment-supplies)
 
 ### Antibiotic And Culture Stewardship
 
@@ -150,7 +148,7 @@ Antimicrobial prophylaxis to reduce the risk of device infection around dental, 
 
 > **Prophylaxis depends on the device and the procedure.** U.S. guidance generally advises against antibiotics before dental work solely because of a prosthetic joint or vascular graft. A prosthetic heart valve is a separate high-risk cardiac indication for qualifying dental procedures. Without active infection, antibiotic prophylaxis solely to prevent endocarditis is not recommended before routine GI or GU procedures such as colonoscopy or cystoscopy. [ADA dental guidance](https://www.ada.org/resources/ada-library/oral-health-topics/antibiotic-prophylaxis) · [AHA vascular graft statement](https://doi.org/10.1161/CIR.0000000000000457) · [AHA endocarditis prevention card](https://www.heart.org/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf)
 
-> **Clinical practice in Israel.** לפי נוהל סורוקה, בחשד לזיהום חמור בקלוסטרידיואידס דיפיצילה מתחילים טיפול בלי להמתין לתוצאת המעבדה. בחשד למגה־קולון טוקסי נדרשים הדמיה וייעוץ כירורגי. [סורוקה, הנחיות אנטיביוטיות, 22.11.2023, ״בירור נדרש״ ו״קווים מנחים לטיפול״](https://soroka.dag.anova.co.il/2018/05/02/gastrointestinal-infections/).
+> **Current guidance — Clinical practice in Israel.** לפי נוהל סורוקה, בחשד לזיהום חמור בקלוסטרידיואידס דיפיצילה מתחילים טיפול בלי להמתין לתוצאת המעבדה. בחשד למגה־קולון טוקסי נדרשים הדמיה וייעוץ כירורגי. [סורוקה, הנחיות אנטיביוטיות, 22.11.2023, ״בירור נדרש״ ו״קווים מנחים לטיפול״](https://soroka.dag.anova.co.il/2018/05/02/gastrointestinal-infections/).
 
 ### Gastrointestinal Infections
 

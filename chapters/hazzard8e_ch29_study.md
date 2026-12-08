@@ -71,7 +71,7 @@ Hospital readmissions compound this risk. In the **Successful Aging after Electi
 
 ### Loss of independence at discharge
 
-**Loss of independence (LOI)** measures functional decline or increased care needs after surgery (pp401–402). In hospitals participating in the **ACS NSQIP Geriatric Surgery Pilot Project**, LOI at discharge was defined by any of three overlapping changes (p402):
+**Loss of independence (LOI)** measures functional decline or increased care needs after surgery (pp401–402). In geriatric surgery quality initiatives, LOI at discharge is defined by any of three overlapping changes (p402):
 
 - **Decline in ADLs**.
 - **Decline in mobility requiring a new mobility aid**.
@@ -107,7 +107,7 @@ Minimally invasive surgery does not automatically guarantee superior long-term Q
 
 ### Geriatric-enhanced risk prediction and personalized surgical care
 
-Guiding older adults through surgical decisions requires predicting geriatric outcomes alongside traditional morbidity and mortality (p403). The standard **ACS NSQIP Surgical Risk Calculator** estimates **12 30-day outcomes** from **21 preoperative predictors** (p403; also noted alongside cardiac indices in Harrison 22e, p3905). Using data from **21 ACS NSQIP Geriatric Surgery Pilot Project hospitals**, **six geriatric predictors** were added—**living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent, and palliative care on admission**—to predict **four postoperative geriatric outcomes**: **pressure ulcer, delirium, new mobility aid use, and functional decline** (p403). These six variables are neither complications nor automatic contraindications to surgery; they quantify consequences that directly determine whether an operation fits the patient's priorities (p403).
+Guiding older adults through surgical decisions requires predicting geriatric outcomes alongside traditional morbidity and mortality (p403). Geriatric surgical risk prediction pairs traditional surgical risk factors with **six geriatric predictors**—**living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent, and palliative care on admission**—to predict **four postoperative geriatric outcomes**: **pressure ulcer, delirium, new mobility aid use, and functional decline** (p403). These six variables are neither complications nor automatic contraindications to surgery; they quantify consequences that directly determine whether an operation fits the patient's priorities (p403).
 
 <a href="?chapter=29#book-figure-29-1">Figure 29-1</a> places risk calculation within a longitudinal **personalized surgical care model** spanning the full surgical episode (p403):
 
@@ -151,14 +151,14 @@ Older adults grow increasingly diverse in health status and personal priorities 
 - PICNIC study (**219** cancer surgery patients ≥65 years, tested at ~2 weeks preoperatively and **3 months**): **12%** (26) cognitive decline, **53%** (117) improved, **10%** delirium; decline **18%** with age **>75** or anesthesia **>210 minutes**, **37%** if lower preoperative MMSE also present (p402).
 - Colorectal/gastric cancer surgery ≥75 years: ADL decline **24%** at **1 month**, **3%** at **6 months**; QOL equal or better than baseline by **3–6 months** (p402). Colon/rectal cancer ≥70 years: EORTC-QLQ-C30 improved at **3 months** and remained above baseline at **median 22 months** (p402).
 - Time at home after oncologic surgery (**>80,000** adults): **>98%** time at home over **5 years**; most survivors had **≤14 institution days/year** in years **1–4**, vs **50%** with **>14 days/year** in year **5** (p403).
-- ACS NSQIP Surgical Risk Calculator: **21** standard predictors → **12** 30-day outcomes; geriatric pilot (**21** hospitals) added **6** geriatric predictors → **4** geriatric outcomes (p403).
+- Geriatric surgical risk prediction: **6** geriatric predictors (living situation, falls, mobility aid, cognition, surrogate consent, palliative care) → **4** postoperative geriatric outcomes (pressure ulcer, delirium, new mobility aid, functional decline) (p403).
 
 ## Israeli context
 
 <div lang="he" dir="rtl">
 <p><strong>הנחיות קליניות ישראליות להערכה והכנה של המטופל המבוגר לקראת ניתוח (דצמבר 2024).</strong> המכון לאיכות ברפואה של ההסתדרות הרפואית בישראל (הר״י) פרסם בדצמבר 2024 קווים מנחים משותפים בשם החברה הישראלית לכירורגיה גריאטרית, איגוד הכירורגים בישראל, האיגוד הישראלי לרפואה גריאטרית ואיגוד הרופאים המרדימים בישראל (בהשתתפות אגף הגריאטריה במשרד הבריאות) להערכה והכנה של מבוגרים לקראת ניתוח אלקטיבי.</p>
 <p><strong>אוכלוסיית היעד לאיתור סיכון והפניה להערכה גריאטרית טרום-ניתוחית.</strong> ההנחיה מגדירה מטופלים בסיכון בגיל <strong>75 ומעלה</strong> עם אחד או יותר מהמצבים הבאים: ירידה קוגניטיבית קודמת או דמנציה (כולל מבחן סקר כגון Mini-Cog), ירידה תפקודית משמעותית או ירידה משמעותית בניידות, בעיות תזונתיות (ירידה משמעותית במשקל, קושי בבליעה או אספירציות), ריבוי מחלות רקע משמעותיות, ריבוי תרופות, מועמדות לניתוח נרחב (major surgery), או לפי שיקול דעת הרופא המפנה. לאיתור שבריריות ממליצה ההנחיה להיעזר בכלים כגון FRAIL Scale, Clinical Frailty Scale (CFS), G8, fTRST, Pictorial Fit-Frail Scale, Frailty Index או Frailty Phenotype.</p>
-<p><strong>רכיבי ההערכה, חישוב הסיכון וההכנה הרב-צוותית.</strong> ההערכה הגריאטרית הטרום-ניתוחית כוללת סקירת תחלואה, ריבוי תרופות ותרופות ברות-סיכון (בעיקר מעלות סיכון לדליריום), הערכה קוגניטיבית וסיכון לדליריום, איתור חרדה ודיכאון, תפקוד וניידות, תזונה (כולל עירוב מוקדם של דיאטנית ובחינת השהיית ניתוח לטיוב תזונתי בניתוחי ושט, קיבה, לבלב וראש-צוואר), תמיכה סוציאלית (עירוב מוקדם של עו״ס למיצוי זכויות וחוק סיעוד ותכנון שיקום או שיקום בית), ודיון מתועד על מה חשוב למטופל (what matters most), כולל הפניה לשקילת <strong>ייפוי כוח מתמשך</strong> ו<strong>הנחיות מקדימות</strong>. בסיום ההערכה מומלץ דיון רב-צוותי (כירורגיה, גריאטריה, הרדמה ואונקולוגיה), ובנספח ב׳ ממליצה ההנחיה להיעזר ב-<strong>ACS NSQIP Surgical Risk Calculator</strong> וב-<strong>ePrognosis</strong>.</p>
+<p><strong>רכיבי ההערכה, חישוב הסיכון וההכנה הרב-צוותית.</strong> ההערכה הגריאטרית הטרום-ניתוחית כוללת סקירת תחלואה, ריבוי תרופות ותרופות ברות-סיכון (בעיקר מעלות סיכון לדליריום), הערכה קוגניטיבית וסיכון לדליריום, איתור חרדה ודיכאון, תפקוד וניידות, תזונה (כולל עירוב מוקדם של דיאטנית ובחינת השהיית ניתוח לטיוב תזונתי בניתוחי ושט, קיבה, לבלב וראש-צוואר), תמיכה סוציאלית (עירוב מוקדם של עו״ס למיצוי זכויות וחוק סיעוד ותכנון שיקום או שיקום בית), ודיון מתועד על מה חשוב למטופל (what matters most), כולל הפניה לשקילת <strong>ייפוי כוח מתמשך</strong> ו<strong>הנחיות מקדימות</strong>. בסיום ההערכה מומלץ דיון רב-צוותי (כירורגיה, גריאטריה, הרדמה ואונקולוגיה), ובנספח ב׳ ממליצה ההנחיה להיעזר בכלי הערכת סיכון כירורגי וב-<strong>ePrognosis</strong>.</p>
 <p><strong>זכאות בסל הבריאות.</strong> לפי משרד הבריאות (דצמבר 2023), ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית רב-מקצועית כלולים בסל הבריאות ונמצאים באחריות קופות החולים בהפניית רופא המשפחה.</p>
 </div>
 
@@ -250,7 +250,7 @@ It shows how much of survival is actually spent outside hospitals and institutio
 
 </details>
 
-<details class="study-self-check" data-check-key="29s:15"><summary>Which six geriatric risk factors were added to the ACS NSQIP Surgical Risk Calculator, and which four geriatric outcomes do they predict?</summary>
+<details class="study-self-check" data-check-key="29s:15"><summary>Which six geriatric preoperative risk factors predict postoperative geriatric outcomes, and which four outcomes do they predict?</summary>
 
 Six added predictors from 21 pilot hospitals: <strong>living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent, and palliative care on admission</strong>. Four predicted postoperative geriatric outcomes: <strong>pressure ulcer, delirium, new mobility aid use, and functional decline</strong> (p403).
 

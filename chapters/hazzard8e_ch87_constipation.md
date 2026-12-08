@@ -177,7 +177,7 @@ Level [3] indicates poor evidence, that is, insufficient because of limited numb
 
 Physiologic studies suggest that changes in the lower bowel predisposing toward constipation in older people are not primarily age-related. This is compatible with the epidemiology showing that (1) bowel movement frequency does alter with aging, and (2) constipation symptoms are more prevalent in older people with comorbidities. Extrinsic causes such as reduced mobility, reduced fluid intake and dietary fiber, medical comorbidities, and related medications all impact colonic motility and transit and influence the pathophysiology of constipation.
 
-> **Bowel frequency with aging.** The phrase “does alter” above conflicts with the epidemiology on p1355, which states that weekly bowel-movement frequency is unchanged with age. Ask about straining and stool consistency as well as frequency.
+> **Current clinical distinction — Bowel frequency with aging.** The phrase “does alter” above conflicts with the epidemiology on p1355, which states that weekly bowel-movement frequency is unchanged with age. Ask about straining and stool consistency as well as frequency.
 
 ### Colonic Function
 
@@ -406,7 +406,7 @@ Chronic constipation in frail older people is the leading cause of sigmoid volvu
 
 > Current practice (not the book): conservative care for up to 48–72 hours in uncomplicated cases; then neostigmine 2 mg intravenously over 3–5 minutes with continuous cardiac monitoring and atropine at hand (a second dose if needed; subcutaneous or continuous intravenous infusion only when bolus doses fail), or colonic decompression with a decompression tube when neostigmine is contraindicated or fails; the risk of ischemia and perforation rises above a cecal diameter of 10–12 cm, and a cecum over 12 cm, peritonitis, ischemia or perforation calls for surgical referral. — ASGE guideline, 2020; Harrison 22e, p. 2590.
 
-> **Drug names.** Hazzard specifies neostigmine for persistent acute colonic pseudo-obstruction. The June 2025 question pairs it with the brand name Mestinon. Mestinon tablets contain pyridostigmine bromide 60 mg, a cholinesterase inhibitor indicated for myasthenia gravis. [Mestinon US prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a851795e-b7a8-40c3-9922-5e79d3eb4d92).
+> **Current clinical distinction — Drug names.** Hazzard specifies neostigmine for persistent acute colonic pseudo-obstruction. The June 2025 question pairs it with the brand name Mestinon. Mestinon tablets contain pyridostigmine bromide 60 mg, a cholinesterase inhibitor indicated for myasthenia gravis. [Mestinon US prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a851795e-b7a8-40c3-9922-5e79d3eb4d92).
 
 ### Rectal Prolapse
 

@@ -30,7 +30,7 @@ Study summary of Chapter 6; the book and the full chapter are the reference.
 
 One person's fall can have causes at several levels. Ask what the person is able to do at home, whether the rental agreement allows repairs and whether safe, affordable housing is available locally. The same housing hazard can persist because of an interpersonal agreement, organizational practice or public policy. A community intervention may reach people who would never be identified through office screening alone (p95–97, p101).
 
-The chapter's US demographic overview placed older-adult poverty around **10%** at the time described, with rates nearly twice as high among racial and ethnic minorities in aggregate. That comparison prompts inquiry about structural exposure. It cannot tell a clinician what a particular patient earns or whether the person wants assistance. Historical restrictions on lending and homeownership affected where families could live and the wealth they could pass on (p98–100).
+Socioeconomic disparities—including higher poverty rates among marginalized groups—prompt inquiry about structural exposure. It cannot tell a clinician what a particular patient earns or whether the person wants assistance. Historical restrictions on lending and homeownership affected where families could live and the wealth they could pass on (p98–100).
 
 Ask what an older adult's neighborhood was like growing up, what work they did and who helps them now. These questions can uncover a barrier as well as a source of support. A clinic that asks about transportation or food needs should identify a community partner, document the referral and follow up on whether the person obtained help (p101–104).
 
@@ -56,7 +56,7 @@ The chapter's historical examples connect a policy with later opportunities. Dis
 
 Other examples include colonial dispossession, slavery and segregation, coercive treatment of people with disabilities, exclusion from benefits and disproportionate incarceration. They affect health through different routes, such as separation from family, trauma, loss of income or barriers to treatment. A patient who has previously been denied respectful care may have good reason to hesitate when a new clinician requests sensitive information. Describing this only as a patient's “mistrust” obscures what the institution must do to earn trust. Explain why a question is being asked, whom an answer will be shared with and how the information could help (p98–102).
 
-The chapter's U.S. population figures illustrate why a uniform older-adult profile is inadequate. At the time described, roughly **10%** of older adults lived in poverty, with nearly double that rate among racial and ethnic minority populations in aggregate. Its demographic projection for **2060** placed people aged 65 or older at **23%** of the total U.S. population. These are a historical estimate and a projection, respectively. A high group-level risk supports attention to barriers and allocation of resources; it does not establish one patient's income, need for assistance or desire for a particular service (p99).
+Population-level demographic disparities illustrate why a uniform older-adult profile is inadequate: a high group-level risk supports attention to barriers and allocation of resources; it does not establish one patient's income, need for assistance or desire for a particular service (p99).
 
 ### Developmental timing, cumulative exposure and resilience
 

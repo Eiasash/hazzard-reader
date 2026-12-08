@@ -7,7 +7,7 @@ if __package__:
 else:
     from build_exam_references import build as build_exam_references
 ROOT = Path(__file__).resolve().parents[1]
-FIELDS = set('id sourceIndex kind q c accepted t topic topics law chapter source examNumber retired mockEligible content_changed'.split())
+FIELDS = set('id sourceIndex kind q c accepted t topic topics law chapter source examNumber retired mockEligible content_changed suppliedArticle'.split())
 SOURCE_CHECKED_KEYS = ('release', 'route', 'source', 'locator', 'outcome', 'changedAt')
 HAZZARD_TITLE = "Hazzard's Geriatric Medicine and Gerontology, 8th ed."
 BEERS_TITLE = 'American Geriatrics Society 2023 Updated AGS Beers Criteria'

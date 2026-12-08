@@ -196,7 +196,7 @@
       "TENS": "transcutaneous electrical nerve stimulation",
       "WPI": "Widespread Pain Index",
       "SS": "Symptom Severity score",
-      "SSS": "Symptom Severity Scale",
+      "SSS": "symptom severity score",
       "MTrP": "myofascial trigger point"
     },
     "104": {
@@ -267,7 +267,8 @@
       "ACE": "angiotensin-converting enzyme",
       "ARB": "angiotensin receptor blocker",
       "ARNI": "angiotensin receptor-neprilysin inhibitor",
-      "FDG-PET": "fluorodeoxyglucose positron emission tomography"
+      "FDG-PET": "fluorodeoxyglucose positron emission tomography",
+      "LP": "lumbar puncture"
     },
     "105": {
       "GNB": "gram-negative bacilli",
@@ -337,8 +338,7 @@
       "CAM": "Confusion Assessment Method",
       "TMP-SMX": "trimethoprim–sulfamethoxazole",
       "ESBL": "extended-spectrum beta-lactamase",
-      "RR": "relative risk",
-      "McGeer": "McGeer surveillance criteria"
+      "RR": "relative risk"
     },
     "107": {
       "ART": "Antiretroviral therapy",
@@ -867,7 +867,7 @@
       "eGFR": "estimated glomerular filtration rate",
       "AF": "atrial fibrillation",
       "OA": "osteoarthritis",
-      "ED": "erectile dysfunction / emergency department"
+      "ED": "emergency department"
     },
     "23": {
       "AA": "Alcoholics Anonymous",
@@ -1701,7 +1701,7 @@
       "TUG": "Timed Up and Go",
       "STRIDE": "Strategies to Reduce Injuries and Develop Confidence in Elders",
       "OH": "orthostatic hypotension",
-      "CaHFRiS": "Calcium and Heart Failure Risk Score / falls risk (check ch43)"
+      "CaHFRiS": "Care Home Falls Risk Screen"
     },
     "44": {
       "OSA": "obstructive sleep apnea",
@@ -2062,8 +2062,8 @@
       "T4": "thyroxine",
       "WHI": "Women's Health Initiative",
       "WHO": "World Health Organization",
-      "FRAXplus": "Fracture Risk Assessment Tool Plus",
-      "OH": "orthostatic hypotension"
+      "OH": "orthostatic hypotension",
+      "FIT": "Fracture Intervention Trial"
     },
     "52": {
       "ACE": "angiotensin-converting enzyme",
@@ -2246,8 +2246,8 @@
       "VO2": "oxygen consumption",
       "VO2max": "maximal oxygen consumption",
       "WHO": "World Health Organization",
-      "B-NR": "best non-randomized evidence",
-      "B-R": "best randomized evidence"
+      "B-NR": "Level B (moderate-quality evidence from nonrandomized studies)",
+      "B-R": "Level B (moderate-quality evidence from randomized trials)"
     },
     "56": {
       "AD": "Alzheimer disease",
@@ -2422,7 +2422,7 @@
       "PET": "positron emission tomography",
       "ARIA": "amyloid-related imaging abnormalities",
       "YKL-40": "chitinase-3-like protein 1 (neuroinflammatory CSF biomarker)",
-      "VCID": "vascular contributions to cognitive impairment and dementia",
+      "VCID": "vascular cognitive impairment and dementia",
       "VaD": "vascular dementia",
       "PSEN1": "presenilin 1 gene",
       "PSEN2": "presenilin 2 gene",
@@ -2430,7 +2430,7 @@
       "IWG": "International Working Group",
       "CDR-SB": "Clinical Dementia Rating–Sum of Boxes",
       "AA": "Alzheimer's Association",
-      "AD8": "Ascertain Dementia 8-Item Informant Questionnaire"
+      "AD8": "Eight-Item Interview to Differentiate Aging and Dementia"
     },
     "5": {
       "YLD": "years living with disability"
@@ -2454,7 +2454,7 @@
       "MAOI": "monoamine oxidase inhibitor",
       "AD": "Alzheimer disease",
       "CAM": "Confusion Assessment Method",
-      "IPA": "International Psychogeriatric Association / Investigate–Plan–Act algorithm",
+      "IPA": "International Psychogeriatric Association",
       "CitAD": "Citalopram for Agitation in Alzheimer Disease trial",
       "DTS": "Delirium Triage Screen"
     },
@@ -2560,7 +2560,7 @@
       "ANH": "artificial nutrition and hydration",
       "AD": "Alzheimer disease",
       "ASA": "American Stroke Association",
-      "VCID": "vascular contributions to cognitive impairment and dementia",
+      "VCID": "vascular cognitive impairment and dementia",
       "VaD": "vascular dementia",
       "GCS": "Glasgow Coma Scale",
       "CREST-2": "Carotid Revascularization and Medical Management for Asymptomatic Carotid Stenosis Trial 2",
@@ -2636,8 +2636,7 @@
       "TDP-43": "TAR DNA binding protein 43",
       "TNF": "tumor necrosis factor",
       "UMN": "upper motor neuron",
-      "VCP": "valosin-containing protein",
-      "McKeith": "McKeith consensus criteria for dementia with Lewy bodies"
+      "VCP": "valosin-containing protein"
     },
     "64": {
       "TBI": "traumatic brain injury",
@@ -3080,7 +3079,8 @@
       "URL": "upper reference limit",
       "VLDL": "very low-density lipoprotein",
       "NSTE-ACS": "non-ST-elevation acute coronary syndrome",
-      "STAREE": "Statin Therapy for Reducing Events in the Elderly"
+      "STAREE": "Statin Therapy for Reducing Events in the Elderly",
+      "RV": "right ventricular"
     },
     "75": {
       "ACC": "American College of Cardiology",
@@ -3147,7 +3147,7 @@
       "PVL": "paravalvular leak",
       "RCT": "randomized controlled trial",
       "RF": "regurgitant fraction",
-      "RV": "regurgitant volume",
+      "RV": "right ventricular",
       "SAVR": "surgical aortic valve replacement",
       "STS": "Society of Thoracic Surgeons",
       "STS-PROM": "Society of Thoracic Surgeons Predicted Risk of Mortality",
@@ -3305,7 +3305,7 @@
       "QOL": "quality of life",
       "QTc": "corrected QT interval",
       "RBBB": "right bundle branch block",
-      "RV": "right ventricle",
+      "RV": "right ventricular",
       "SA": "sinoatrial",
       "SBP": "systolic blood pressure",
       "SCAI": "Society for Cardiovascular Angiography and Interventions",
@@ -3448,7 +3448,8 @@
       "PaO2": "arterial oxygen tension",
       "TLC": "total lung capacity",
       "TSANZ": "Thoracic Society of Australia and New Zealand",
-      "UIP": "usual interstitial pneumonia"
+      "UIP": "usual interstitial pneumonia",
+      "RV": "residual volume"
     },
     "81": {
       "GOLD": "Global Initiative for Obstructive Lung Disease",
@@ -4089,10 +4090,8 @@
       "WBRT": "whole-brain radiation therapy",
       "WHO": "World Health Organization",
       "5-HT3": "5-hydroxytryptamine type 3 (serotonin receptor)",
-      "PACIFIC": "PACIFIC consolidation durvalumab trial",
-      "LAURA": "LAURA osimertinib consolidation trial",
-      "G12C": "KRAS G12C mutation",
-      "ART": "antiretroviral therapy / radiation (check context)"
+      "G12C": "glycine-to-cysteine substitution at codon 12",
+      "ART": "Adjuvant Radiotherapy Trial"
     },
     "92": {
       "CRC": "colorectal cancer",
@@ -4483,7 +4482,9 @@
       "SNRI": "serotonin-norepinephrine reuptake inhibitor",
       "SPF": "sun protection factor",
       "UVB": "ultraviolet B",
-      "eGFR": "estimated glomerular filtration rate"
+      "eGFR": "estimated glomerular filtration rate",
+      "T3": "triiodothyronine",
+      "T4": "thyroxine"
     },
     "98": {
       "ACR": "American College of Radiology",
@@ -4637,7 +4638,9 @@
     "9": {
       "QDRS": "Quick Dementia Rating System",
       "NEO-FFI": "Neuroticism-Extroversion-Openness Five-Factor Inventory",
-      "NPI": "Neuropsychiatric Inventory"
+      "NPI": "Neuropsychiatric Inventory",
+      "LP": "lumbar puncture",
+      "AD8": "Eight-Item Interview to Differentiate Aging and Dementia"
     },
     "53": {
       "ASA": "American Society of Anesthesiologists",
@@ -4657,8 +4660,7 @@
       "SF-36": "Short Form-36",
       "THA": "total hip arthroplasty",
       "VTE": "venous thromboembolism",
-      "REGAIN": "Regional versus General Anesthesia for Promoting Independence after Hip Fracture",
-      "ATTACK": "ATTACK trial"
+      "REGAIN": "Regional versus General Anesthesia for Promoting Independence after Hip Fracture"
     },
     "71": {
       "ACP": "advance care planning",
@@ -4699,7 +4701,6 @@
       "SPIKES": "Setup, Perception, Invitation, Knowledge, Empathize, Summarize and Strategize",
       "WHO": "World Health Organization",
       "P-SPIKES": "Preparation + SPIKES six-step protocol for delivering serious news",
-      "VitalTalk": "VitalTalk serious-illness communication curriculum",
       "POA": "power of attorney (medical proxy / durable power of attorney for healthcare)"
     },
     "law": {
@@ -5331,7 +5332,6 @@
     "CBC": "complete blood count",
     "CHF": "congestive heart failure",
     "LV": "left ventricular",
-    "RV": "right ventricular",
     "HbA1c": "glycated hemoglobin",
     "A1c": "glycated hemoglobin (HbA1c)",
     "WBC": "white blood cell count",
@@ -5374,10 +5374,6 @@
     "AD8": "Ascertain Dementia 8-Item Informant Questionnaire",
     "NIS": "new Israeli shekel",
     "O2": "oxygen",
-    "D3": "cholecalciferol (vitamin D3)",
-    "D2": "ergocalciferol (vitamin D2)",
-    "T4": "thyroxine",
-    "T3": "triiodothyronine",
     "TNF-α": "tumor necrosis factor alpha",
     "IL-1": "interleukin-1",
     "IL-4": "interleukin-4",
@@ -5412,7 +5408,6 @@
     "PaO2": "arterial partial pressure of oxygen",
     "CO2": "carbon dioxide",
     "IVIG": "intravenous immunoglobulin",
-    "LP": "lumbar puncture",
     "ANC": "absolute neutrophil count",
     "LVH": "left ventricular hypertrophy",
     "CMV": "cytomegalovirus",
@@ -5431,7 +5426,6 @@
     "ACG": "American College of Gastroenterology",
     "RZV": "recombinant zoster vaccine",
     "P2Y12": "purinergic P2Y12 platelet receptor",
-    "McGeer": "McGeer long-term care infection surveillance criteria",
     "FIT": "fecal immunochemical test",
     "HER2": "human epidermal growth factor receptor 2",
     "BRAF": "B-Raf proto-oncogene",
