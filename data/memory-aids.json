@@ -24325,242 +24325,565 @@
     ],
     "82s": [
       {
-        "title": "Normal human kidney aging: epidemiology, structure, perfusion & GFR variability",
-        "mnemonic": "RBF & GFR fall ~10%/decade (bulk); 30% stable, 5–10% fast; Cortex shrinks, resistance rises in BOTH arterioles, NO proteinuria",
-        "page": "1267–1269, 1271",
+        "title": "Why kidney aging matters: US kidney-failure epidemiology, the key clinical points and how aging is studied",
+        "mnemonic": "In the US, ESKD starts 1.27/1000 at 65–69, 1.43/1000 at 70–75, peak 1.82/1000 at 80–84; kidney replacement up 35% at 75 or older and 43% over 80 in 10 years; rat kidneys keep growing, human kidneys shrink after the fourth decade",
+        "page": "1267–1268",
         "groups": [
           {
-            "title": "USRDS epidemiology & core aging principles (p1267)",
+            "title": "Kidney failure in older people (p1267)",
             "items": [
-              "2020 USRDS (US Renal Data System) annual data report: ESKD (end-stage kidney disease) treatment initiation is approximately 1.27 per 1000 at ages 65–69, 1.43 per 1000 in the 70- to 75-year-old group, and peaks at 1.82 per 1000 in the 80–84 age group (ages 76–79 not listed in text).",
-              "Over the preceding 10 years, older adults receiving renal replacement therapy increased by 35% in those 75 years or older and by 43% in those older than 80 years (incidence remained flat in ages 20–44 with only modest growth in ages 45–64), driven largely by longer survival to experience chronic aging changes alongside greater willingness to treat.",
-              "Older patients can typically maintain normal baseline fluid and electrolyte homeostasis, but progressive loss of renal reserve compromises their ability to respond to salt and water loads or deficits and increases susceptibility to acute injury; hypertension and diabetes accelerate these changes (p1267–1268).",
-              "Animal models do not always mirror human aging: rat kidney weight increases throughout life, whereas human kidney mass and size decline after the fourth decade (p1267 places peak human mass/size in the fourth decade; p1271 places maximum weight/volume in the third decade)."
+              "In the US, the 2020 US Renal Data System (USRDS) annual report shows that approximately 1.27 per 1000 people aged 65 to 69 start treatment for end-stage kidney disease (ESKD) each year, 1.43 per 1000 at ages 70 to 75, and a peak of 1.82 per 1000 at ages 80 to 84 (p1267).",
+              "Over the preceding 10 years, the number of older people receiving kidney replacement therapy rose by 35% in those 75 or older and by 43% in those older than 80, whereas ESKD incidence at ages 20 to 44 stayed flat with only modest growth at 45 to 64 (p1267).",
+              "Some of the rise reflects greater willingness to offer treatment to older people, but much of it reflects people surviving long enough to experience the chronic changes of aging; other common age-related diseases, hypertension and diabetes, accelerate these changes (p1267)."
             ]
           },
           {
-            "title": "Gross anatomy, nephron count & microscopy (p1268, 1271–1272)",
+            "title": "The chapter's key clinical points (p1267)",
             "items": [
-              "Young healthy human kidneys contain roughly 1 million nephrons with no evidence of postnatal nephrogenesis; the hypothesis that low-birth-weight infants start with fewer nephrons and face higher later renal failure risk has observational support but no proven causal relationship (p1271–1272).",
-              "Human renal mass declines after the fourth decade and continues declining throughout the lifespan, predominantly in the cortex with relative sparing of the medulla (p1271).",
-              "Hallmark histologic pattern: thickening of the glomerular basement membrane, mesangial expansion, and progressive focal-to-global glomerulosclerosis; sclerotic glomeruli typically first appear in the fourth decade, and by age 50 all autopsy subjects without known renal disease had some sclerosis with the percentage rising steadily with age (p1268, 1272).",
-              "Historical human autopsy series did not exclude kidney disease or comorbidities; modern healthy-aging data come from longitudinal cohorts (such as the Baltimore Longitudinal Aging Study) and thoroughly screened older living kidney donors (p1268)."
+              "(1) All older adults have some decline in renal function; (2) older patients can typically maintain normal physiologic homeostasis but are compromised in their ability to respond to challenges; (3) kidneys become more susceptible to injury with advancing age (p1267).",
+              "(4) Rates of decline in renal function with aging are quite variable and shaped by genetic and environmental factors; (5) preventing people from reaching end-stage renal disease reduces care costs and dramatically improves quality of life (p1267).",
+              "Point 1 is broader than the chapter's own population data, in which approximately 30% of the population shows no measurable decline in renal function with normal aging (p1267–1268, 1273)."
             ]
           },
           {
-            "title": "Renal blood flow, GFR distribution & tubular reserve (p1268–1270)",
+            "title": "Animal models, autopsies and healthy donors (p1267–1268)",
             "items": [
-              "Average renal blood flow decreases about 10% per decade, falling from 600 to 300 mL/min/1.73 m² by the ninth decade, accompanied by increasing resistance in BOTH afferent and efferent arterioles independently of declining cardiac output or reduced renal mass (p1268).",
-              "Wide population variability in GFR aging: the bulk of the population loses about 10% of GFR and 10% of renal plasma flow per decade after the fourth decade; approximately 30% show no measurable decline with normal aging; and 5% to 10% show accelerated loss even without identifiable comorbidities (p1268, 1273).",
-              "Tubular reserve declines: animal and human studies demonstrate impaired urine concentrating ability (intrinsic tubular defect vs. impaired ADH (antidiuretic hormone) response unclear) and impaired capacity to acidify urine (reduced excretion of an acid load); declines in glucose and amino acid transport closely parallel GFR decline and are attributed to nephron loss rather than intrinsic tubular aging (p1269–1270).",
-              "Functional MRI in older volunteers shows decreased ability to modulate renal medullary oxygenation (fixed vascular changes vs. prostaglandins, dopamine, NO, natriuretic peptides, or endothelin unclear), increasing sensitivity to acute ischemic renal failure; older adults are also more sensitive to nephrotoxic drugs (including antibiotics) and iodinated contrast (p1269–1270)."
-            ]
-          },
-          {
-            "title": "Proteinuria rule & rodent-vs-human caution (p1269)",
-            "items": [
-              "Despite the significant age-related decline in GFR, proteinuria is NOT a normal feature of human aging; proteinuria is always a pathological finding and requires a full work-up (p1269).",
-              "In contrast, most rodent models (particularly rats) spontaneously develop proteinuria with aging, and this protein load is believed toxic to tubules — so rodent tubular-aging studies may not accurately reflect normal human aging (p1269).",
-              "Many experimental animal findings of altered renal vascular and autocrine responses (impaired responses to ANP and acetylcholine, blunted cAMP response to beta-adrenergic stimulation) have virtually not been confirmed in humans (p1269)."
+              "Rodents age quite differently from humans: kidney weight increases throughout life in rats, whereas human kidney mass and size peak (p1267: fourth decade; p1271: maximum weight and volume in the third decade) and decline after the fourth decade (p1267–1268, 1271).",
+              "Historical human postmortem studies made no effort to exclude kidney disease or significant comorbidity; better data on healthy aging come from longitudinal studies with well-documented volunteers, such as the Baltimore Longitudinal Aging Study, and from rigorously worked-up older living kidney donors (p1268).",
+              "The aging kidney is generally characterized by a spontaneous, progressive decline in renal function accompanied by thickening of the basement membrane, mesangial expansion and progressive glomerulosclerosis (p1268)."
             ]
           }
         ],
-        "note": "Two internal book tensions to remember: Key Clinical Point 1 (p1267) states 'All older adults have some decline in renal function,' whereas detailed population data (p1268, 1273) state about 30% have no measurable decline; similarly, peak human kidney size/weight is placed in the fourth decade on p1267 versus the third decade on p1271 (both state decline starts after the fourth decade).",
-        "source": "Hazzard 8e, Chapter 82, p1267–1273",
-        "tested": {
-          "sitting": "2024-Sep",
-          "number": 44,
-          "questionId": "mcq-9d2304f27d614fa4907fbfd2"
-        },
-        "revisionGroup": "Structure and blood flow",
-        "revisionRepeats": [
-          "3.1",
-          "3.2",
-          "4.1"
-        ]
+        "note": "Two internal tensions: Key Clinical Point 1 (p1267) says all older adults have some decline, whereas p1268 and p1273 say about 30% show no measurable decline; and peak human kidney mass is placed in the fourth decade on p1267 but maximum weight and volume in the third decade on p1271 (both put the decline after the fourth decade).",
+        "source": "Hazzard 8e, Chapter 82, p1267–1268, 1271, 1273",
+        "tested": [
+          {
+            "sitting": "2024-Sep",
+            "number": 44,
+            "questionId": "mcq-9d2304f27d614fa4907fbfd2"
+          }
+        ],
+        "revisionGroup": "Structure and blood flow"
       },
       {
-        "title": "The normal-creatinine trap, GFR assessment & NKF CKD staging",
-        "mnemonic": "Cr stays flat (muscle falls with GFR); early Cr rise = steepest GFR drop; 24-h CrCl > formulas in frail; Stage 4 → nephrology",
+        "title": "Renal reserve, renal blood flow and the variable fall in GFR",
+        "mnemonic": "Reserve falls, baseline holds; renal blood flow falls about 10% per decade, 600 → 300 mL/min/1.73 m² by the ninth decade, resistance up in BOTH arterioles; GFR: about 30% no measurable decline, most lose about 10% per decade after the fourth decade, 5% to 10% accelerated",
+        "page": "1268, 1273",
+        "groups": [
+          {
+            "title": "Renal reserve (p1268)",
+            "items": [
+              "Baseline fluid and electrolyte homeostasis is maintained with normal aging, but renal reserve declines progressively, so the kidney is less able to respond to a salt or water load or deficit (p1268).",
+              "Clinically, older patients are vulnerable to superimposed renal complications during acute illness; chronic conditions such as hypertension accelerate the age-related loss of reserve, and the extra vulnerability should be anticipated (p1268)."
+            ]
+          },
+          {
+            "title": "Renal blood flow (p1268)",
+            "items": [
+              "Average renal blood flow falls about 10% per decade, from 600 to 300 mL/min/1.73 m² by the ninth decade, with increasing resistance in both the afferent and the efferent arterioles (p1268).",
+              "These changes occur independently of any fall in cardiac output or renal mass, and the lower renal blood flow makes the aging kidney less efficient at handling fluid and electrolyte loads and losses (p1268)."
+            ]
+          },
+          {
+            "title": "Glomerular filtration rate: wide variation (p1268, 1273)",
+            "items": [
+              "Approximately 30% of the population shows no measurable decline in renal function with normal aging (p1268, 1273).",
+              "The bulk of the population loses about 10% of the glomerular filtration rate (GFR) and 10% of renal plasma flow per decade after the fourth decade of life (p1268).",
+              "Between 5% and 10% of the population shows accelerated loss even without identifiable comorbidity or accelerating factors such as hypertension (p1268, 1273)."
+            ]
+          }
+        ],
+        "note": "Exam pattern: decline is common but not universal; the remaining roughly 70% (the bulk at about 10% per decade plus the 5% to 10% with accelerated loss) do decline, and about 30% do not decline measurably (p1268).",
+        "source": "Hazzard 8e, Chapter 82, p1268, 1273",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 91,
+            "questionId": "mcq-ed04f987b65bb44e392ebaeb"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 64,
+            "questionId": "mcq-644ec3dbed6cc9d59591d245"
+          }
+        ],
+        "revisionGroup": "Structure and blood flow"
+      },
+      {
+        "title": "The normal-creatinine trap and the Cockcroft–Gault equation",
+        "mnemonic": "Muscle and GFR fall together, so creatinine stays flat: any rise is real loss; Cockcroft–Gault = (140 − age) × kg / (72 × creatinine in mg/dL), × 0.85 for women; at creatinine 1.0 mg/dL (88 µmol/L) a 70-kg man clears about 102, 73 and 53 mL/min at 35, 65 and 85; the curve is steepest at the low end",
+        "page": "1268",
+        "groups": [
+          {
+            "title": "Why serum creatinine stays flat (p1268)",
+            "items": [
+              "Because muscle mass, and with it creatinine production, falls steadily with age while GFR falls, serum creatinine should remain relatively constant with normal aging; elevations in serum creatinine must be taken seriously and not dismissed as normal aging (p1268).",
+              "A serum creatinine at the upper limit of the laboratory normal range in an older person already represents a significant decline in renal function, and renal dosing of medications should be considered (p1268); in older people even a mild rise in creatinine often signifies a substantial fall in GFR, and a woman in her eighties with a normal-range creatinine may have a GFR below 50 mL/min/1.73 m² (Harrison 22e, p2387)."
+            ]
+          },
+          {
+            "title": "Cockcroft–Gault and Figure 82-1 (p1268)",
+            "items": [
+              "Cockcroft–Gault creatinine clearance (mL/min) = [(140 − age) × weight in kg] / [72 × serum creatinine in mg/dL], multiplied by 0.85 for women, which shifts the curves downward; serum creatinine in µmol/L divided by 88.4 gives mg/dL; it needs body weight and gives mL/min, not a value indexed to 1.73 m² (p1268).",
+              "In frail older women with very little residual muscle mass, the Cockcroft–Gault equation probably overestimates GFR (p1268); creatinine-based estimates overestimate GFR with sarcopenia, risking drug overdosing (KDIGO CKD guideline, 2024), whereas in older adults generally Cockcroft–Gault tends to underestimate creatinine clearance and is considered the safer dosing formula (Harrison 22e, p3887).",
+              "Figure 82-1 plots calculated creatinine clearance against serum creatinine for a 70-kg man aged 35, 65 and 85: at a creatinine of 1.0 mg/dL (88 µmol/L) the curves read about 102 mL/min at 35, 73 mL/min at 65 and 53 mL/min at 85 (p1268).",
+              "The relationship is a curve, not a straight line: at every age clearance falls most steeply at the low end of the creatinine range and flattens at higher values, so a small early rise (for example 0.8 to 1.5 mg/dL, 71 to 133 µmol/L) marks a far larger loss of clearance than an equal or larger rise at higher creatinine values (p1268).",
+              "Falling filtration also impairs the excretion of a salt or water load, so take extra care when replacing fluids in an older person to prevent extracellular fluid overload (p1268)."
+            ]
+          }
+        ],
+        "note": "Exam pattern: creatinine rising from 0.8 to 1.1 mg/dL (71 to 97 µmol/L) in a 79-year-old is a real fall in filtration, not normal aging, because shrinking muscle would if anything lower creatinine (p1268).",
+        "source": "Hazzard 8e, Chapter 82, Figure 82-1, p1268",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 3,
+            "questionId": "mcq-379839aaebec0e3a1494bbd7"
+          },
+          {
+            "sitting": "2020",
+            "number": 3,
+            "questionId": "mcq-3000a3b52a1c7be7af13bd6b"
+          }
+        ],
+        "revisionGroup": "GFR, creatinine and measurement"
+      },
+      {
+        "title": "Estimating GFR in older adults: MDRD, 24-hour clearance, iothalamate, CKD-EPI and cystatin C",
+        "mnemonic": "MDRD (1999) built on ages 18–70, never validated in the very old or frail; iothalamate = gold standard, impractical; 24-hour urine creatinine clearance always overestimates GFR (tubular secretion); CKD-EPI (2009) more accurate; cystatin C sidesteps low muscle mass",
         "page": "1268–1269",
         "groups": [
           {
-            "title": "Why serum creatinine stays flat & nonlinear clearance curve (p1268)",
+            "title": "The book's comparison of methods (p1268–1269)",
             "items": [
-              "Steady age-related loss of muscle mass lowers creatinine production in parallel with declining GFR, so serum creatinine should remain relatively constant with normal aging; elevations in serum creatinine must be taken seriously and not dismissed as normal aging.",
-              "Serum creatinine at the upper limit of the laboratory normal range in an older individual already represents a significant decline in renal function and should prompt consideration of renal medication dosing.",
-              "Figure 82-1 (Cockcroft-Gault curves for a 70-kg man at ages 35, 65, and 85) shows a hyperbolic inverse curve: at every age, creatinine clearance falls most steeply at the low end of the creatinine range and flattens at higher creatinine values — so a small early rise in creatinine (e.g., 0.8 to 1.5 mg/dL) marks a far larger absolute GFR loss than an equal or larger rise at higher creatinine values.",
-              "At a serum creatinine of 1.0 mg/dL in Figure 82-1 (70-kg man), calculated creatinine clearance (CrCl) is about 102 mL/min at age 35, about 73 mL/min at age 65, and only about 53 mL/min at age 85 (curves shift downward by multiplying by 0.85 for women). Declining glomerular filtration rate (GFR) also impairs salt and water excretion, requiring extra care during fluid replacement to prevent extracellular fluid overload."
-            ]
-          },
-          {
-            "title": "Comparing GFR equations, 24-hour clearance & cystatin C (p1268–1269)",
-            "items": [
-              "Cockcroft-Gault equation: CrCl = [(140 − age) × weight (kg)] / [72 × serum creatinine (mg/dL)], multiplied by 0.85 for women; in frail older women with very little residual muscle mass, this equation probably overestimates GFR (p1268).",
-              "MDRD formula (1999): derived from community-dwelling volunteers aged 18 to 70 and never validated in a very old or frail population; studies show significant discrepancies across MDRD, Cockcroft-Gault, 24-hour urine, and iothalamate clearance at advanced age and both extremes of body weight (p1268–1269).",
-              "Iothalamate clearance is the gold standard but is expensive and impractical for routine use; 24-hour urine creatinine clearance gives the most reliable routine results in very old and frail patients, although it will ALWAYS overestimate GFR because some urinary creatinine is actively secreted by the proximal tubule rather than filtered (p1269).",
-              "CKD-EPI (2009 modification of MDRD) is more accurate than the original MDRD formula and is now used in routine clinical practice by most laboratories; cystatin C circumvents the age-related decline in creatinine production and has gained popularity in many clinical settings (p1269)."
-            ]
-          },
-          {
-            "title": "NKF CKD staging, complications & nephrology referral (p1269)",
-            "items": [
-              "2002 National Kidney Foundation (NKF) guidelines renamed chronic renal insufficiency to chronic kidney disease (CKD) and end-stage renal disease (ESRD) to kidney failure: CKD is defined as kidney damage (primarily proteinuria) or decreased kidney function for 3 or more months; kidney failure is a glomerular filtration rate (GFR) below 15 mL/min or the need to start kidney replacement therapy.",
-              "Table 82-1 National Kidney Foundation (NKF) chronic kidney disease (CKD) stages (glomerular filtration rate [GFR] in mL/min/1.73 m², regardless of underlying diagnosis): Stage 1 is kidney damage with normal or increased GFR above 90 [sic — table prints '> 90' rather than '90 or higher', leaving exact 90 uncovered]; Stage 2 is kidney damage with mild reduction of 60 to 89; Stage 3 is a moderate decrease of 30 to 59 (subdivided in 2007 into Stage 3A at 45 to 59 and Stage 3B at 30 to 44 because of large patient volume and complication heterogeneity); Stage 4 is a severe decrease of 15 to 29; and Stage 5 is kidney failure below 15 (or dialysis).",
-              "Table 82-2 complications of CKD (9 items): hypertension, anemia, increased cardiovascular mortality and morbidity, disorders of calcium and phosphorus metabolism, compromised nutritional status, metabolic bone disease, neuropathy, impaired functioning and well-being, and depression.",
-              "NKF guidelines recommend referral to a nephrologist at Stage 4 CKD to manage complications such as acidosis, phosphorus retention, and anemia; an informed discussion regarding kidney replacement therapy should also begin during Stage 4."
+              "The Modification of Diet in Renal Disease (MDRD) formula (1999) is calculated automatically by many laboratories, but it was based on community-dwelling volunteers aged 18 to 70 and has never been validated in a very old or frail population (p1268).",
+              "Studies comparing MDRD with Cockcroft–Gault, 24-hour urine creatinine clearance and iothalamate clearance have all shown significant discrepancies between the methods at advanced age and at both extremes of body weight (p1268–1269).",
+              "Iothalamate clearance is the gold standard but is expensive and impractical for routine use; the book calls creatinine clearance from a 24-hour urine collection the most reliable routine result and more reliable than formula estimates in the very old and frail (p1269), a preference of its time: timed urine collections are now considered cumbersome and unreliable (Harrison 22e, p2387).",
+              "A measured creatinine clearance overestimates GFR because the proximal tubule actively secretes some creatinine into the urine, so not all urinary creatinine is filtered (p1269; more so in advanced CKD, Harrison 22e, p337); the book says it will \"always\" overestimate.",
+              "The CKD-EPI (Chronic Kidney Disease Epidemiology Collaboration) equation, developed in 2009 as a modification of MDRD, is more accurate than the original formula and is reported by most laboratories; cystatin C circumvents the age-related fall in creatinine production (p1269).",
+              "Current practice for drug dosing: for most people a validated creatinine-based eGFR is appropriate, with eGFRcr-cys or measured GFR where more accuracy is needed; many drug labels and pharmacokinetic studies were based on Cockcroft–Gault creatinine clearance (KDIGO CKD guideline, 2024, Practice Points 4.2.2–4.2.3)."
             ]
           }
         ],
-        "note": "Exam trap: an eGFR of about 51 mL/min/1.73 m² falls in Stage 3A (45–59), not Stage 2 (60–89), and requires persistence for 3 months or more to diagnose CKD (p1269); a rising serum creatinine (even near the normal range) is abnormal because reduced muscle mass normally keeps creatinine stable as GFR falls (p1268).",
-        "source": "Hazzard 8e, Chapter 82, Figure 82-1 and Tables 82-1 and 82-2, p1268–1269",
-        "tested": {
-          "sitting": "2025-Jun",
-          "number": 3,
-          "questionId": "mcq-379839aaebec0e3a1494bbd7"
-        },
-        "revisionGroup": "GFR, creatinine and measurement",
-        "revisionRepeats": [
-          "1.1"
-        ]
+        "note": "Current practice (not the book): laboratories report race-free equations (the 2021 CKD-EPI creatinine equation was refitted without race); where creatinine-based eGFR is less accurate, as with low muscle mass, and GFR affects a decision such as drug dosing, KDIGO recommends combined creatinine–cystatin C (eGFRcr-cys), and measured GFR where more accuracy will change treatment; timed urine collections have proven cumbersome and unreliable (KDIGO CKD guideline, 2024, Recommendation 1.2.2.1 and Practice Point 1.2.2.2; Harrison 22e, p2387).",
+        "source": "Hazzard 8e, Chapter 82, p1268–1269; KDIGO CKD guideline, 2024",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 3,
+            "questionId": "mcq-379839aaebec0e3a1494bbd7"
+          }
+        ],
+        "revisionGroup": "GFR, creatinine and measurement"
       },
       {
-        "title": "Potassium physiology & hypokalemia: renal reserve, shift traps & safe replacement",
-        "mnemonic": "K+ <3.5 (up to 5% older, 21% inpatients); Urine K+ >40 = renal loss; Oral safest; IV 10–20 mEq + recheck",
+        "title": "Classifying chronic kidney disease: definition, stages, complications and referral",
+        "mnemonic": "CKD = damage or low function for 3 months or more; G1 90 or more, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 below 15 or dialysis (mL/min/1.73 m²); albuminuria A1 below 30, A2 30–300, A3 above 300 mg/g; nephrology and the dialysis talk at stage 4",
+        "page": "1269",
+        "groups": [
+          {
+            "title": "Definition and stages (p1269)",
+            "items": [
+              "The 2002 National Kidney Foundation guidelines renamed chronic renal insufficiency chronic kidney disease (CKD) and end-stage renal disease kidney failure; CKD is kidney damage (primarily proteinuria) or decreased kidney function for 3 or more months, and kidney failure is a GFR below 15 mL/min or the need to start kidney replacement therapy (p1269).",
+              "Table 82-1 stages CKD by GFR (mL/min/1.73 m²) regardless of diagnosis: stage 1 is kidney damage with normal or increased GFR, 90 or more (the table prints '> 90'); stage 2 is kidney damage with a mild reduction, 60 to 89; stage 3 is a moderate decrease, 30 to 59; stage 4 is a severe decrease, 15 to 29; stage 5 is kidney failure, below 15 or dialysis (p1269; KDIGO 2024 G1 is 90 or more).",
+              "Stage 3 was subdivided in 2007 into 3A (45 to 59) and 3B (30 to 44), because it holds by far the largest number of patients and their complications vary widely (p1269).",
+              "Current practice: KDIGO classifies CKD by Cause, GFR category (G1 90 or more, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 below 15 mL/min/1.73 m²) and Albuminuria category (urine albumin-to-creatinine ratio A1 below 30, A2 30–300, A3 above 300 mg/g; below 3, 3–30, above 30 mg/mmol); without evidence of kidney damage, neither G1 nor G2 fulfils the criteria for CKD (KDIGO CKD guideline, 2024).",
+              "Current practice on testing: use a spot urine albumin-to-creatinine ratio (ACR), preferably on a first-morning sample, which has replaced the 24-hour collection (in sarcopenia the low urine creatinine can make the ACR falsely high); repeat an incidental low eGFR or raised ACR to confirm CKD; the same GFR thresholds apply at all ages, and most older people with eGFR in the stage 2–3 range show no further deterioration (KDIGO CKD guideline, 2024, Practice Points 1.1.1.2, 1.3.1.1; Harrison 22e, pp2387–2388)."
+            ]
+          },
+          {
+            "title": "Complications and referral (p1269)",
+            "items": [
+              "Table 82-2 lists nine complications of CKD: hypertension, anemia, increased cardiovascular mortality and morbidity, disorders of calcium and phosphorus metabolism, compromised nutritional status, metabolic bone disease, neuropathy, impaired functioning and well-being, and depression (p1269).",
+              "Early recognition of impaired kidney function lets the physician screen for and manage these complications and so prevent comorbidity and loss of quality of life (p1269).",
+              "The National Kidney Foundation guidelines recommend referral to a nephrologist at stage 4 CKD to manage complications such as acidosis, phosphorus retention and anemia; an informed discussion about kidney replacement therapy should also begin during stage 4 (p1269); KDIGO 2024 also refers at eGFR below 30 mL/min/1.73 m², a 5-year risk of kidney replacement therapy above 3% to 5%, a consistent ACR of 300 mg/g or more with hematuria, or a consistent ACR above 700 mg/g (KDIGO CKD guideline, 2024, Figure 48)."
+            ]
+          }
+        ],
+        "note": "Exam pattern: an eGFR of 51 mL/min/1.73 m² is G3a (45–59), not G2 (60–89), and CKD needs abnormal structure or function for 3 months or more, so a single value is repeated before the diagnosis is made, and albuminuria is tested by spot ACR, not a 24-hour collection (p1269; KDIGO 2024, Practice Points 1.1.1.2, 1.3.1.1). Neighbouring bands meet with no gap: 59 is 3A, 60 is stage 2; 90 is stage 1 (the book's table prints '> 90', which leaves exactly 90 uncovered).",
+        "source": "Hazzard 8e, Chapter 82, Tables 82-1 and 82-2, p1269; KDIGO CKD guideline, 2024",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 3,
+            "questionId": "mcq-379839aaebec0e3a1494bbd7"
+          }
+        ],
+        "revisionGroup": "CKD staging and kidney protection"
+      },
+      {
+        "title": "Proteinuria is not normal aging; tubular function and nephrotoxic risk",
+        "mnemonic": "Proteinuria in an older person is pathological: work it up (rats are different); tubules: weaker concentrating and acidifying, glucose and amino acid transport fall with nephron number; medullary oxygenation poorly modulated, so ischemic and nephrotoxic injury come easily",
+        "page": "1269–1270",
+        "groups": [
+          {
+            "title": "Proteinuria (p1269)",
+            "items": [
+              "Despite the significant decline in GFR with age, proteinuria is not a normal feature of the human aging process; sustained proteinuria is pathological and requires a full work-up (p1269; the book words it as \"always a pathological finding\").",
+              "In most rodent models, particularly the rat, proteinuria is a normal feature of the aging kidney, and this protein load is believed to be toxic to the tubule, so rat tubular-aging studies may not reflect normal human aging (p1269).",
+              "The rule applies to sustained proteinuria: nonsustained (functional or transient) proteinuria, generally below 1 g/24 h, with fever, exercise, obesity, sleep apnea, emotional stress or congestive heart failure, and orthostatic proteinuria have a benign prognosis (Harrison 22e, p2414)."
+            ]
+          },
+          {
+            "title": "Tubular function and vulnerability to injury (p1269–1270)",
+            "items": [
+              "Older people are more susceptible to acute renal failure; animal findings of impaired responses to atrial natriuretic peptide (ANP) and acetylcholine and blunted cyclic AMP responses to β-adrenergic stimulation have virtually not been confirmed in humans (p1269).",
+              "Functional magnetic resonance imaging (MRI) in older volunteers shows a decreased ability to modulate renal medullary oxygenation (whether from fixed vascular changes or from autocrine systems such as prostaglandins, dopamine, nitric oxide, natriuretic peptides or endothelin is unclear), with increased sensitivity to acute ischemic renal failure as the clinical result (p1269).",
+              "Animal and human studies show impaired urine-concentrating ability (intrinsic tubular defect versus impaired response to antidiuretic hormone [ADH] is unclear) and impaired urine acidification, seen clinically as reduced excretion of an acid load (p1269–1270).",
+              "Declines in glucose and amino acid transport closely parallel the fall in GFR and are believed to reflect nephron loss rather than aging of the tubule itself (p1270).",
+              "Older people are more sensitive to nephrotoxic injury, so choose and dose antibiotics and other nephrotoxic drugs, including iodinated contrast, with care (p1270); current practice: the risk of acute kidney injury from intravenous contrast has been overstated, and saline prophylaxis is for acute kidney injury or eGFR below 30 mL/min/1.73 m² (American College of Radiology and National Kidney Foundation consensus, 2020)."
+            ]
+          }
+        ],
+        "note": "Exam pattern: of the options offered, proteinuria 'as a physiological consequence of the fall in GFR' is wrong every time it appears (p1269).",
+        "source": "Hazzard 8e, Chapter 82, p1269–1270; Harrison 22e, p2414",
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 16,
+            "questionId": "mcq-03e515ea1394f1b7d0176064"
+          },
+          {
+            "sitting": "2024-Sep",
+            "number": 44,
+            "questionId": "mcq-9d2304f27d614fa4907fbfd2"
+          },
+          {
+            "sitting": "2020",
+            "number": 91,
+            "questionId": "mcq-ed04f987b65bb44e392ebaeb"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 64,
+            "questionId": "mcq-644ec3dbed6cc9d59591d245"
+          }
+        ],
+        "revisionGroup": "CKD staging and kidney protection"
+      },
+      {
+        "title": "Potassium balance in aging and hypokalemia",
+        "mnemonic": "Fractional potassium excretion rises LESS as GFR falls (low aldosterone or resistance); hypokalemia below 3.5 mmol/L: up to 5% of older people, 21% of inpatients; weakness, ileus, arrhythmia, polyuria, fatigue; urine potassium above 40 mmol/L = renal loss; refeeding, insulin or bicarbonate can drop it; oral is safest, IV 10–20 mmol at a time",
         "page": "1270",
         "groups": [
           {
-            "title": "Physiologic potassium regulation & blunted reserve in aging (p1270)",
+            "title": "Physiologic potassium regulation (p1270)",
             "items": [
-              "Potassium is the major intracellular cation and primary determinant of transmembrane potential (neural, muscular, and neuromuscular currents); because the vast majority of body potassium is stored in skeletal muscle cells, serum potassium reflects total body stores imperfectly, especially under stress.",
-              "Serum potassium depends on two sets of factors: kidney function and transmembrane movement into/out of cells (regulated by insulin and glucagon, alpha- and beta-adrenergic stimulation, acid-base balance, and alterations in serum osmolality).",
-              "With relatively well-preserved kidney function, unstressed older adults maintain normal serum potassium; however, as GFR declines, the fractional excretion of potassium does NOT rise as much as in younger individuals, in part due to lower aldosterone levels and/or aldosterone resistance in older adults (blunted compensatory rise, not a baseline drop)."
+              "Potassium is the major intracellular cation and the major determinant of transmembrane potential; most body potassium is stored in skeletal muscle cells, so serum potassium reflects total body stores imperfectly, especially under stress (p1270).",
+              "Serum potassium depends on kidney function and on movement of potassium into and out of cells, which is regulated by insulin and glucagon, α- or β-adrenergic stimulation, acid–base balance and serum osmolality (p1270).",
+              "With relatively well-preserved kidney function, unstressed older people have a normal serum potassium, but as GFR declines, fractional potassium excretion does not rise as much as in young people, partly because of lower aldosterone levels or aldosterone resistance (a blunted compensatory rise, not a fall) (p1270)."
             ]
           },
           {
-            "title": "Hypokalemia definition, presentation, causes & urinary work-up (p1270)",
+            "title": "Hypokalemia: definition, features and causes (p1270)",
             "items": [
-              "Defined as serum potassium below 3.5 mEq/L; occurs rarely in healthy adults, but reaches up to 5% in older adults (commonly due to diuretics or low-potassium diet) and has been reported in 21% of hospitalized patients (associated with medications, underlying disease, or diet).",
-              "Many patients are clinically asymptomatic; manifestations include muscle weakness (including proximal muscle weakness and intestinal ileus), cardiac arrhythmias, polyuria, and fatigue, frequently accompanied by hyper- or hyponatremia, metabolic acidosis or alkalosis, and hypomagnesemia.",
-              "Causes fall into three groups: poor intake (eating disorders, alcoholism), increased renal or GI losses (diuretics, mineralocorticoid excess, diarrhea), and extracellular-to-intracellular shift (insulin therapy).",
-              "History often identifies the cause, while urine potassium, creatinine, and osmolality narrow the differential by detecting renal wasting; an isolated urine potassium greater than 40 mEq/L suggests excessive renal potassium losses."
+              "Hypokalemia is a serum potassium below 3.5 mEq/L (3.5 mmol/L); it is rare in healthy adults, but because older people often take drugs such as diuretics or eat a diet low in potassium, its frequency can be as high as 5%, and hypokalemia associated with medicines, underlying disease or diet has been reported in 21% of hospitalized patients (p1270; Harrison 22e, p354: up to 20%).",
+              "Many patients are asymptomatic; manifestations include muscle weakness (including proximal muscle weakness and intestinal ileus), cardiac arrhythmias, polyuria and fatigue, often with high or low sodium, metabolic acidosis or alkalosis, and hypomagnesemia (p1270); hypomagnesemic patients do not respond to potassium replacement until magnesium is repleted (Harrison 22e, p356).",
+              "Causes are poor intake (eating disorders, alcoholism), increased losses (diuretics, mineralocorticoid excess, diarrhea) and a shift into cells (insulin therapy); urine potassium, creatinine and osmolality show whether there is renal wasting, and an isolated urine potassium greater than 40 mEq/L (40 mmol/L) suggests excessive renal loss (p1270); diuretics waste potassium by raising distal sodium delivery and flow and through secondary hyperaldosteronism, thiazides more than loop diuretics (Harrison 22e, p355).",
+              "The chapter does not describe the electrocardiogram (ECG) of hypokalemia; Harrison describes prolonged ventricular repolarization with prominent U waves, broad flat T waves, ST depression and QT prolongation, most marked below 2.7 mmol/L, and notes that amiodarone and other drugs can produce similar changes (Harrison 22e, pp356, 1874–1875, Figure 247-15)."
             ]
           },
           {
-            "title": "Abrupt intracellular-shift traps & potassium replacement (p1270)",
+            "title": "Hidden deficits and safe replacement (p1270)",
             "items": [
-              "Severely malnourished patients (such as those with alcoholism or eating disorders) may present with normal or minimally reduced serum potassium that masks severe total-body depletion; serum potassium may plummet during refeeding (risking potentially catastrophic cardiac events, especially with underlying organic heart disease), aggressive insulin therapy, or aggressive bicarbonate replacement.",
-              "Initiate potassium replacement (parenteral, enteral, or both) immediately when refeeding, aggressive insulin, or aggressive bicarbonate is anticipated; consider avoiding dextrose-containing parenteral fluids in severe hypokalemia until at least partially corrected.",
-              "Oral replacement (potassium-rich foods or supplements) is the safest method because overdose is unlikely; severe hypokalemia or acute cardiac arrhythmias may require parenteral potassium, for which giving relatively small doses (10 or 20 mEq at a time) with frequent repeat measurements is the safest approach.",
-              "In patients needing continuous diuretic therapy, adding a low-dose potassium-sparing diuretic may blunt potassium losses, but these agents must be used carefully in CKD or alongside other drugs that blunt renal potassium excretion."
+              "Severely malnourished patients (alcoholism, eating disorders) may have a normal or minimally low serum potassium that hides a large deficit; potassium may plummet with refeeding, aggressive insulin therapy or aggressive bicarbonate replacement, with potentially catastrophic cardiac events, especially with underlying organic heart disease (p1270).",
+              "Start potassium replacement (parenteral, enteral or both) immediately when these therapies are anticipated, and consider avoiding dextrose-containing parenteral fluids in severe hypokalemia until it is at least partly corrected (p1270); give IV potassium chloride in saline, because dextrose-induced insulin release can acutely worsen hypokalemia (Harrison 22e, p357).",
+              "Oral replacement with potassium-rich foods or supplements is the safest method because overdose is unlikely; severe hypokalemia or hypokalemia with acute arrhythmias may need parenteral potassium, given most safely as relatively small doses such as 10 or 20 mEq (10 or 20 mmol) at a time with frequent repeat measurements (p1270); Harrison limits IV potassium to patients who cannot take it enterally or have severe complications and restricts the amount (for example 20 mmol in 100 mL of saline) (Harrison 22e, p357).",
+              "For patients on continuous diuretic therapy, a low-dose potassium-sparing diuretic may blunt potassium losses, but use it carefully in CKD or with other drugs that blunt renal potassium excretion (p1270)."
             ]
           }
         ],
-        "note": "Hazzard 8e (p1270) links hypokalemia to arrhythmias and proximal weakness, ileus and polyuria but does not detail specific hypokalemic ECG waveforms; age-related sodium and water handling is cross-referenced to Chapter 39 (p1270).",
-        "source": "Hazzard 8e, Chapter 82, p1270",
-        "tested": {
-          "sitting": "2024-Sep",
-          "number": 66,
-          "questionId": "mcq-a1aa8dc766d2c3afb2e30713"
-        },
+        "note": "Exam pattern: an older man on furosemide with extreme weakness, ileus and polyuria has hypokalemia (p1270). The chapter refers age-related sodium and water handling to Chapter 39 (p1270).",
+        "source": "Hazzard 8e, Chapter 82, p1270; Harrison 22e, pp1874–1875",
+        "tested": [
+          {
+            "sitting": "2024-Sep",
+            "number": 66,
+            "questionId": "mcq-a1aa8dc766d2c3afb2e30713"
+          },
+          {
+            "sitting": "2023-Jun-Basic",
+            "number": 105,
+            "questionId": "mcq-8af38ea7cc6ef7cd16c20dde"
+          },
+          {
+            "sitting": "2023-Jun",
+            "number": 16,
+            "questionId": "mcq-03e515ea1394f1b7d0176064"
+          }
+        ],
         "revisionGroup": "Potassium handling and hypokalemia"
       },
       {
-        "title": "Hyperkalemia: pseudohyperkalemia, high-risk settings, ECG pitfalls & treatment tiers",
-        "mnemonic": "K+ >5.3; if spurious suspected → plasma K+; ECG unreliable; Stabilize (Ca), Shift (insulin 15 min / beta-agonist / bicarb if acidosis), Remove (loop / resin / dialysis)",
+        "title": "Hyperkalemia: why older people are prone, spurious results, ECG pitfalls and high-risk settings",
+        "mnemonic": "Hyperkalemia 5.5 mmol/L or more (the book: above 5.3), up to 10% of inpatients; prone: low GFR and muscle, low renin and aldosterone, ACE inhibitors, ARBs, potassium-sparing diuretics, glucose intolerance, type IV RTA; spurious: hemolysis, platelets, white cells → plasma potassium; a normal ECG proves nothing; danger: TMP-SMX + spironolactone, two RAAS blockers, NSAIDs, type 2 diabetes; think adrenal insufficiency",
         "page": "1270–1271",
         "groups": [
           {
-            "title": "Susceptibility, threshold & spurious hyperkalemia (p1270–1271)",
+            "title": "Susceptibility and definition (p1270–1271)",
             "items": [
-              "Rarely occurs with normal kidney function; generally defined as serum potassium greater than 5.3 mEq/L (though laboratory definitions vary) and seen in up to 10% of hospitalized patients.",
-              "Older adults have heightened theoretical susceptibility from reduced GFR, loss of muscle mass, altered muscle ion regulation, lower renin and aldosterone, hyperkalemic drugs (ACE (angiotensin-converting enzyme) inhibitors, ARBs, potassium-sparing diuretics), glucose intolerance (may blunt intracellular translocation), and type IV renal tubular acidosis (impairs excretion even with relatively normal GFR) — yet studies have had difficulty proving a higher hyperkalemia incidence in older vs. younger RAAS-inhibitor users.",
-              "Spurious hyperkalemia (elevated measured potassium despite normal ambient serum potassium) can result from hemolysis (difficult phlebotomy or sample deterioration), severe thrombocytosis, severe leukocytosis, or red cell disorders; if suspected, the next appropriate step is obtaining a plasma potassium."
+              "Hyperkalemia rarely occurs with normal kidney function; older people are more susceptible because of lower kidney function and muscle mass, altered regulation of muscle ion content, lower renin and aldosterone levels, and drugs such as angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs) and potassium-sparing diuretics (p1270).",
+              "Glucose intolerance may blunt the movement of potassium into cells, and type IV renal tubular acidosis reduces renal potassium excretion even when kidney function is relatively normal (p1270–1271).",
+              "Hyperkalemia is seen in up to 10% of hospitalized patients, yet studies have had difficulty showing a higher incidence in older than in younger users of renin–angiotensin–aldosterone system (RAAS) inhibitors, alone or combined (p1271).",
+              "Definitions vary; hyperkalemia is commonly defined as a potassium of 5.5 mmol/L or more (Harrison 22e, p358; UK Kidney Association, July 2026: mild 5.5–5.9, moderate 6.0–6.4, severe 6.5 or more), and the book generally accepts greater than 5.3 mEq/L (5.3 mmol/L) (p1271)."
             ]
           },
           {
-            "title": "Clinical presentation, ECG traps & high-risk triggers (p1271)",
+            "title": "Spurious hyperkalemia (p1271)",
             "items": [
-              "Often asymptomatic; muscle weakness and fatigue are the most common symptoms, and physical exam may show muscle weakness, reduced deep tendon reflexes, and bradycardia.",
-              "The heart is the major target of significant hyperkalemia (varying degrees of heart block progressing to cardiac arrest): electrocardiogram (ECG) changes may be subtle or missed, and the same potassium level can produce vastly different findings (sinus bradycardia, complete heart block, wide-QRS tachycardia, or classic sine-wave pattern); the widely taught progression (peaked T waves, then prolonged PR interval, absent P wave, and QRS widening) is seldom seen, so absence of ECG findings must NOT lead the clinician to dismiss hyperkalemia as erroneous or insignificant.",
-              "Significant hyperkalemia is usually multifactorial (reduced kidney function plus excess intake, medications impairing excretion/cellular uptake, or AKI superimposed on CKD); particularly high-risk settings in older adults include trimethoprim/sulfamethoxazole in patients on spironolactone, dual RAAS inhibitors, NSAIDs, and type 2 diabetes.",
-              "In unexpected hyperkalemia, consider modest adrenal insufficiency: may present episodically in older adults with recurrent volume depletion and AKI with variable hyponatremia and hyperkalemia that correct easily with parenteral sodium chloride; fatigue is often the only symptom."
+              "Spurious hyperkalemia (a high measured potassium with a normal potassium in the circulation) occurs with hemolysis of the sample from difficult phlebotomy or sample deterioration, severe thrombocytosis, severe leukocytosis or red cell disorders; if it is suspected, the next step is a plasma potassium (p1271)."
             ]
           },
           {
-            "title": "Outpatient management & immediate stabilization and shift tiers (p1271)",
+            "title": "Presentation and the ECG (p1271)",
             "items": [
-              "Asymptomatic, non-life-threatening hyperkalemia can be managed outpatient by stopping causative medications, improving hydration status, and addressing reversible causes of reduced kidney function (medications, volume depletion).",
-              "Severe hyperkalemia (manifested by advanced conduction delays or bradycardia) requires immediate interventions in addition to the measures above.",
-              "Myocardial membrane stabilization: IV calcium gluconate decreases cardiac arrest risk immediately, but its effect is transient and it does NOT lower serum potassium.",
-              "Temporary intracellular shift: IV insulin (works fastest, within 15 minutes, but is more transient than beta-agonists), inhaled beta-agonists, and IV bicarbonate (if the patient also has metabolic acidosis) lower serum potassium temporarily."
+              "Hyperkalemia is often asymptomatic; muscle weakness and fatigue are the most common symptoms, and examination may show muscle weakness, reduced deep tendon reflexes and bradycardia (p1271).",
+              "The heart is the main target: rising potassium causes increasing degrees of heart block progressing to cardiac arrest; ECG changes may be subtle and missed, and the same level can produce sinus bradycardia, complete heart block, wide-QRS tachycardia or the classic sine-wave pattern (p1271).",
+              "The widely taught progression of peaked T waves, a prolonged PR interval, absent P waves and QRS prolongation is seldom seen, so a normal ECG with a high potassium must not lead the clinician to dismiss the result as erroneous or insignificant (p1271); Harrison calls the ECG changes notoriously insensitive, especially in CKD, and manages 6.5 mmol/L or more aggressively even without ECG changes (Harrison 22e, pp359–360)."
             ]
           },
           {
-            "title": "Eliminating excess potassium from the body (p1271)",
+            "title": "Causes and high-risk settings (p1271)",
             "items": [
-              "Because membrane stabilization and cellular shifting are temporary, definitive therapy removes excess potassium from the body via three options listed in order of aggressiveness: (1) forced diuresis with loop diuretics, (2) exchange resins such as sodium polystyrene sulfonate, or (3) dialysis.",
-              "Modality choice depends on hyperkalemia severity, level of kidney function, presence or absence of intestinal disease, and patient and physician preference.",
-              "Forced diuresis (least invasive) is highly effective when kidney function is preserved; when kidney function is impaired, exchange resins and/or dialysis can be considered; severe hyperkalemia requires immediate therapies as well as oral exchange resins."
+              "Most significant hyperkalemia is multifactorial: reduced kidney function plus excess potassium intake, drugs that reduce potassium excretion or movement into cells, or acute kidney injury superimposed on CKD (p1271).",
+              "Recent studies identify particularly high-risk situations in older adults: trimethoprim–sulfamethoxazole in a patient on spironolactone, two inhibitors of the renin–angiotensin–aldosterone axis, nonsteroidal anti-inflammatory drugs (NSAIDs), and type 2 diabetes (p1271); spironolactone blocks the mineralocorticoid receptor, trimethoprim blocks the epithelial sodium channel (ENaC) like amiloride, and NSAIDs cause hyporeninemic hypoaldosteronism (Harrison 22e, pp358–359).",
+              "In unexpected hyperkalemia, consider adrenal insufficiency: in older people it may present episodically with recurrent volume depletion and acute kidney injury, with varying hyponatremia and hyperkalemia that correct easily with parenteral sodium chloride; fatigue is often the only symptom (p1270–1271)."
             ]
           }
         ],
-        "note": "Distinguish true vs. spurious hyperkalemia (obtain plasma K+ if hemolysis, severe thrombocytosis, severe leukocytosis, or red cell disorder is suspected), and do not rely on a normal ECG to exclude dangerous hyperkalemia (p1271).",
+        "note": "Exam pattern: an 84-year-old with a potassium of 6.4 mmol/L on a routine test and no obvious cause may have spurious hyperkalemia from thrombocytosis; check a plasma potassium (p1271). Cut-off form: teach 5.5 mmol/L or more (Harrison 22e, p358; UKKA, July 2026); the book accepts greater than 5.3 mEq/L while noting that definitions vary (p1271).",
         "source": "Hazzard 8e, Chapter 82, p1270–1271",
-        "tested": {
-          "sitting": "2024-May",
-          "number": 55,
-          "questionId": "mcq-f7f1da57f641c281b8dd1d40"
-        },
-        "revisionGroup": "Hyperkalemia",
-        "revisionRepeats": [
-          "3.3"
-        ]
+        "tested": [
+          {
+            "sitting": "2024-May",
+            "number": 55,
+            "questionId": "mcq-f7f1da57f641c281b8dd1d40"
+          },
+          {
+            "sitting": "2025-Jun-Basic",
+            "number": 131,
+            "questionId": "mcq-a048ac58a4684acecde15357"
+          },
+          {
+            "sitting": "2024-Sep-Basic",
+            "number": 107,
+            "questionId": "mcq-99459c812e2b52319571977f"
+          }
+        ],
+        "revisionGroup": "Hyperkalemia"
       },
       {
-        "title": "Glomerulosclerosis mechanisms, genetics and diet, CKD management & transplantation",
-        "mnemonic": "Podocytes postmitotic → sclerosis; APOL1 variants; 9× familial risk; Caloric > protein restriction (rodents); SBP <120 + ACEi/ARB + SGLT2i; Older donor > dialysis",
-        "page": "1272–1276",
+        "title": "Treating hyperkalemia: stabilize, shift, remove",
+        "mnemonic": "Mild and asymptomatic: stop the culprit drugs, hydrate, fix reversible causes; severe (conduction delay, bradycardia): IV calcium (1–3 minutes, lasts 30–60, potassium unchanged), shift with IV insulin (fastest, within 15 minutes, shorter than β-agonists) and inhaled β-agonists (the book adds bicarbonate with acidosis; now no acute role); remove by loop diuresis, a binder (patiromer or SZC now preferred) or dialysis",
+        "page": "1271",
         "groups": [
           {
-            "title": "Podocyte-driven sclerosis, tubular and vascular remodeling & emboli (p1272–1273)",
+            "title": "Who needs what (p1271)",
             "items": [
-              "Age-related glomerulosclerosis starts segmentally (often 4th decade, scattered randomly in cortex) as acellular extracellular matrix replaces normal architecture and the glomerular tuft adheres to Bowman capsule (Figure 82-2), progressing to global sclerosis and nephron loss.",
-              "Mechanism: as the glomerular tuft enlarges with age, endothelial and mesangial cells multiply proportionally, whereas postmitotic podocytes cannot replace themselves — it is believed that they may detach, leaving bare basement membrane that triggers sclerosis (supported by transgenic diphtheria-toxin rat models showing urine podocyte markers before global sclerosis, selective podocyte loss in type 1 diabetes, and podocyte count predicting nephropathy progression in Pima Indians with type 2 diabetes; aging-human studies ongoing); mesangial expansion is just as marked in sclerosis-resistant rat strains, little or no mesangial cell activation is found in rat models of glomerulosclerosis, and it appears to be a benign aging manifestation (p1272).",
-              "Tubular changes: lost glomeruli lead to tubular degeneration/connective-tissue replacement and generalized tubulointerstitial fibrosis, while remaining nephrons show proximal convoluted tubule hypertrophy and hyperplasia; cortical thinning shortens tubules and produces distal convoluted tubule diverticuli [sic] (while text also notes distal tubule structure changes little overall) (p1272).",
-              "Vascular changes: arterial thickening, small-artery tortuosity, and afferent–efferent arteriovenous shunts across sclerosed glomeruli that help maintain medullary blood flow; perfusion declines exceed mass loss in healthy kidney donors; central arterial stiffness transmits damaging pressure pulsatility; because one-fifth of circulating volume passes through the kidney each minute, consider renal embolization in widespread vascular disease with accelerated GFR loss, especially if extrarenal emboli are visible (p1272–1273)."
+              "Treatment depends on severity and on significant cardiac effects: asymptomatic, non–life-threatening hyperkalemia can be managed as an outpatient by stopping medicines that cause it, improving hydration and correcting reversible causes of reduced kidney function such as medicines and volume depletion (p1271); current practice: in CKD, hyperkalemia with RAS inhibitors can often be managed by lowering potassium (diet, kaliuretic diuretics, binders) rather than reducing or stopping the inhibitor (KDIGO CKD guideline, 2024, Practice Points 3.6.3, 3.6.5).",
+              "Severe hyperkalemia shown by advanced conduction delay or bradycardia needs, in addition, immediate interventions (p1271)."
             ]
           },
           {
-            "title": "Genetic susceptibility (APOL1) & dietary and hyperfiltration hypotheses (p1273–1275)",
+            "title": "Stabilize and shift (p1271)",
             "items": [
-              "Genetics: no genes are yet known to cause age-related glomerulosclerosis (childhood focal segmental glomerulosclerosis [FSGS] podocyte genes are known; insulin-like growth factor 1 [IGF-1] and target of rapamycin [TOR] are implicated). Rat strains on uniform diets vary starkly: Milan normotensive rats develop sclerosis at 5 to 10 months without hypertension and do not respond to angiotensin-converting enzyme (ACE) inhibitors, Sprague-Dawley at 9 to 18 months, Fischer 344 around 2 years, and Brown Norway rats have minimal sclerosis at 32 months. In humans, African-Americans have higher kidney disease rates, with a 9-fold higher risk in an African-American with hypertension, diabetes mellitus, or lupus who has a first-degree relative on renal replacement therapy (RRT) than in one with the same disease burden and no family history, and much of the African-American excess is attributed to APOL1 variants (recent African ancestry), which greatly increase hypertension-associated ESKD, FSGS, and HIV-associated glomerulosclerosis (whereas HIV mesangial hyperplasia and immune-complex glomerulonephritis affect all ethnic groups equally) (p1273).",
-              "Caloric restriction & free radicals: feeding rodents 2/3 of ad libitum calories completely abolishes anatomical and functional kidney aging despite 1/3 longer lifespan; free-radical-driven lipid peroxidation damages cellular proteins, lipids, and nucleic acids — vitamin E lowered rat oxidative stress and slowed GFR decline but did NOT prevent glomerulosclerosis, and human vitamin E studies were disappointing (p1273–1274).",
-              "Protein restriction and lipids: rodent protein-restriction benefits were small compared with caloric restriction (often confounded by calories or phosphate; high-protein rats at 60% calories still had dramatic protection). In one observational study including people up to age 80, healthy vegetarians (averaging 30 g/day of protein) compared with nonvegetarians (averaging 100 g/day) showed no kidney function difference — evidence supports protein restriction in established renal disease to reduce uremic symptoms, NOT to prevent normal human kidney aging. Hyperlipidemia speeds deterioration in established renal disease (relevance to normal aging unestablished, but low-fat diet and lipid control are reasonable when GFR declines) (p1274).",
-              "Hyperfiltration and angiotensin-converting enzyme (ACE) inhibition: remnant-kidney animal models show intraglomerular hypertension and accelerated sclerosis, and protein meals raise renal blood flow (RBF) and glomerular filtration rate (GFR), yet human living kidney donor follow-up longer than 20 years shows NO accelerated GFR decline despite hypertrophy. ACE inhibitors reduce efferent angiotensin II vasoconstriction and intraglomerular pressure (dramatically cutting sclerosis in Munich-Wistar rats at blood-pressure-lowering doses) and clearly slow progression in underlying disease, but any role in modifying normal human kidney aging remains unproven (p1274–1275)."
+              "Intravenous (IV) calcium gluconate stabilizes the myocardial cell membrane and lowers the risk of cardiac arrest; the effect is essentially immediate but transient, and it does not lower potassium (p1271); it starts in 1–3 minutes and lasts 30–60 minutes, is repeated if the ECG does not change, and is used with great caution with digoxin (Harrison 22e, p361).",
+              "IV insulin, inhaled β-agonists and, if the patient also has metabolic acidosis, IV bicarbonate move potassium into cells; insulin works fastest, within 15 minutes, but is more transient than β-agonists (p1271); Harrison gives onset 10–20 minutes, peak 30–60 minutes, duration 4–6 hours (Harrison 22e, p361).",
+              "Current practice: IV bicarbonate has no role in the acute treatment of hyperkalemia and should not be given as a hypertonic bolus; in metabolic acidosis an isotonic infusion lowers potassium only after 4–6 hours (Harrison 22e, p361), and the UK Kidney Association suggests it is not used routinely for acute hyperkalemia (UKKA, July 2026, Guideline 16.5); after IV insulin with glucose, monitor blood glucose for hypoglycemia."
             ]
           },
           {
-            "title": "Dialysis prognosis & aggressive CKD management (p1275–1276)",
+            "title": "Remove potassium from the body (p1271)",
             "items": [
-              "Dialysis carries a 4- to 5-fold mortality rate compared with age-matched controls, a 10-fold risk of a cardiovascular event, and direct maintenance costs exceeding $80,000 per year (excluding other health problems) (p1275). In Table 82-3, life expectancy for dialysis patients compared with the general US population is: at ages 40 to 44, 6.7 to 9.2 years compared with 30.1 to 40.8 years; at ages 50 to 54, 5.1 to 6.9 years compared with 22.5 to 31.5 years; at ages 60 to 64, 3.7 to 5.1 years compared with 16.0 to 22.8 years; at ages 70 to 74, 2.7 to 3.5 years compared with 10.8 to 15.2 years; and at ages 80 to 84, 2.0 to 2.4 years compared with 6.9 to 8.8 years.",
-              "Manage impaired kidney function aggressively regardless of age to preserve residual function: target systolic blood pressure below 120 mm Hg with a regimen including an ACE inhibitor or angiotensin receptor blocker (ARB), particularly with albuminuria — neither confers significant renal protection without good blood pressure control (p1275).",
-              "Aggressively manage lipids, blood glucose, and excess weight; novel SGLT2 inhibitors reduce CKD progression and cardiovascular disease incidence in diabetic kidney disease patients already taking ACE inhibitors (p1275).",
-              "Avoid potential nephrotoxins (aminoglycoside antibiotics, NSAIDs, and radiocontrast dyes), adjust renally excreted medications in BOTH amount and dosing frequency, and obtain an eGFR estimate in all older patients (p1275–1276)."
-            ]
-          },
-          {
-            "title": "Kidney donation & transplantation in older adults (p1275–1276)",
-            "items": [
-              "Kidneys from older donors have shorter recipient graft life expectancy — ischemia/reperfusion injury around donation and transplantation plus subsequent immune and nonimmune stresses likely accentuate pre-existing age-related structural abnormalities (regulatory outcome penalties also deter older deceased-donor use).",
-              "Living donors older than 55 years increased from about 13% (2008) to 22% (2020), while older deceased-donor utilization stayed constant — yet studies show recipients of older-donor kidneys on average STILL do better than patients remaining on dialysis (p1275).",
-              "Transplant waitlist representation of adults older than 65 years rose from 18% (2009) to 24% (2019), reflecting rising chronic kidney disease (CKD) burden, greater center willingness to list, and lower waitlist mortality; many programs routinely offer transplantation to healthy adults in their late 60s and early 70s, with donor transplant rates among those older than 65 years rising from about 10 per 100 waitlist years (2015) to 17 per 100 waitlist years (2019) (p1275–1276)."
+              "All shifting measures are transient, so treatment must ultimately remove potassium; the three options, in order of aggressiveness, are forced diuresis with loop diuretics, exchange resins such as sodium polystyrene sulfonate, and dialysis (p1271).",
+              "The choice depends on severity, kidney function, intestinal disease, and patient and physician preference; forced diuresis, the least invasive, is highly effective with preserved kidney function, whereas impaired function calls for exchange resins, dialysis or both, and severe hyperkalemia needs the immediate therapies as well as oral exchange resins (p1271).",
+              "Current practice: sodium polystyrene sulfonate acts slowly (full effect up to 24 hours) and carries a rare but usually fatal risk of intestinal necrosis, so the newer binders patiromer and sodium zirconium cyclosilicate (SZC) are preferred, and hemodialysis is the most effective and reliable method (Harrison 22e, p361); the UK Kidney Association recommends that calcium resonium no longer be used routinely for acute hyperkalemia (2B) and suggests it no longer be used for chronic hyperkalemia (2C), recommends SZC in the emergency management of severe hyperkalemia (6.5 mmol/L or more), and from July 2026 allows SZC for persistent hyperkalemia of 5.5 mmol/L or more in CKD stage 3b–5 or heart failure on a suboptimal RAAS-inhibitor dose (patiromer 6.0 or more) (UKKA hyperkalaemia guideline, July 2026)."
             ]
           }
         ],
-        "note": "Do not conflate disease management with normal-aging prevention: protein restriction relieves uremic symptoms in established CKD and ACE inhibitors or ARBs slow disease progression, but neither is proven to prevent normal age-related decline in healthy human kidneys (p1274–1275).",
-        "source": "Hazzard 8e, Chapter 82, Figure 82-2 and Table 82-3, p1272–1276",
+        "note": "Order of action: stabilize the heart (calcium), shift potassium into cells (insulin, β-agonist), then remove it (diuretic, binder, dialysis). The 2024 basic-track exam treated an IV bicarbonate bolus (50 mL over 5 minutes) as not part of the acute protocol (Harrison 22e, p361); after the 2025 ILCOR review the UK Kidney Association downgraded IV calcium to a weak suggestion (2C), but it is still given for ECG changes (UKKA, July 2026, Guidelines 16.2a, 25.1).",
+        "source": "Hazzard 8e, Chapter 82, p1271; Harrison 22e, p361",
+        "tested": [
+          {
+            "sitting": "2024-Sep-Basic",
+            "number": 145,
+            "questionId": "mcq-4ad821566fb38aba47438d71"
+          }
+        ],
+        "revisionGroup": "Hyperkalemia"
+      },
+      {
+        "title": "Structural changes: kidney mass, nephrons, podocytes and glomerulosclerosis, tubules and vessels",
+        "mnemonic": "Mass falls after the fourth decade, CORTEX more than medulla; about 1 million nephrons, none made after birth; postmitotic podocytes detach → bare basement membrane → sclerosis; all have some sclerosis by 50; mesangial expansion benign; afferent–efferent shunts keep medullary flow; one-fifth of cardiac output → emboli",
+        "page": "1271–1273",
+        "groups": [
+          {
+            "title": "Gross anatomy and nephron number (p1271–1272)",
+            "items": [
+              "Kidneys grow vigorously from birth through adolescence and reach maximum weight and volume in the third decade; in humans, though not in most laboratory animals, renal mass declines after the fourth decade and throughout the rest of life, mostly in the cortex with relative sparing of the medulla (p1271).",
+              "The young healthy human kidney contains roughly 1 million nephrons and there is no evidence of postnatal nephrogenesis; the hypothesis that low-birth-weight babies start with fewer nephrons and face more renal failure later has some observational support, but no causal relationship has been proved (p1271–1272).",
+              "Nephron number declines steadily from about the fourth decade, apparently driven by podocyte loss, and this decline is believed to underlie the fall in GFR (p1272)."
+            ]
+          },
+          {
+            "title": "Age-related glomerulosclerosis (p1272)",
+            "items": [
+              "In autopsy kidneys from people without known renal disease, light microscopy shows a focal sclerosing process with thickening of the glomerular basement membrane; by age 50, all subjects examined had some sclerosis, and the percentage of sclerotic glomeruli rises steadily with age (p1272).",
+              "Sclerotic glomeruli typically first appear in the fourth decade: part of a glomerulus becomes acellular and is replaced by extracellular matrix, the tuft adheres to Bowman capsule (Figure 82-2, a 24-month Fischer 344 rat), and gradually the whole glomerulus scleroses and its nephron is lost; what triggers this randomly scattered focal pattern is unknown (p1272).",
+              "As the tuft enlarges with age, endothelial and mesangial cells multiply in proportion, but postmitotic podocytes cannot; as the area each must cover grows, they are believed to detach and leave bare basement membrane that triggers sclerosis (p1272).",
+              "Supporting evidence: in a transgenic rat that depletes podocytes, podocyte loss precedes sclerosis and podocyte markers appear in urine before global sclerosis; podocytes are selectively lost as nephropathy progresses in type 1 diabetes, and podocyte number per glomerulus best predicts progression of diabetic nephropathy in Pima Indians with type 2 diabetes; studies in aging humans were under way (p1272).",
+              "Mesangial matrix and cells increase with age, but just as much in rat strains that never develop glomerulosclerosis, and little or no mesangial cell activation is found in rat models, so mesangial expansion appears to be a benign manifestation of aging (p1272)."
+            ]
+          },
+          {
+            "title": "Tubules, vessels and emboli (p1272–1273)",
+            "items": [
+              "When a glomerulus is lost, its tubule usually degenerates and is replaced by connective tissue; the remaining nephrons show tubular hypertrophy, principally in the proximal convoluted tubule, through both hypertrophy and hyperplasia (p1272).",
+              "Cortical thinning shortens tubules and produces diverticula in the distal convoluted tubule (the book prints 'diverticuli'), nephron loss brings generalized tubulointerstitial fibrosis, and the structure of the distal tubule otherwise does not appear to change significantly with age (p1272).",
+              "Renal arteries thicken with age and small arteries may become tortuous; when a glomerulus scleroses, the afferent and efferent arterioles often join directly into an arteriovenous shunt, which is very important in maintaining medullary blood flow (p1272).",
+              "In healthy potential kidney donors, renal perfusion fell with age more than renal mass did, suggesting reduced blood flow is a significant factor in age-related loss of function; central arterial stiffness transmits damaging pressure pulsatility to small renal vessels and may contribute to kidney injury (p1272–1273).",
+              "Because one-fifth of the circulating volume passes through the kidneys each minute, they are particularly susceptible to embolization: keep embolic disease in mind in an older person with widespread vascular disease and accelerated loss of renal function, especially if embolization is visible elsewhere (p1273)."
+            ]
+          }
+        ],
+        "note": "Exam pattern: the age-related loss of mass is mainly cortical with relative medullary sparing (not the reverse), and basement-membrane thickening is the expected pathology (p1271–1272).",
+        "source": "Hazzard 8e, Chapter 82, Figure 82-2, p1271–1273",
+        "tested": [
+          {
+            "sitting": "2024-Sep",
+            "number": 44,
+            "questionId": "mcq-9d2304f27d614fa4907fbfd2"
+          },
+          {
+            "sitting": "2023-Jun",
+            "number": 16,
+            "questionId": "mcq-03e515ea1394f1b7d0176064"
+          },
+          {
+            "sitting": "2020",
+            "number": 91,
+            "questionId": "mcq-ed04f987b65bb44e392ebaeb"
+          }
+        ],
         "revisionGroup": "Structure and blood flow"
+      },
+      {
+        "title": "Genetic predisposition: rat strains, family history and APOL1",
+        "mnemonic": "No gene yet known for age-related glomerulosclerosis; rat strains: Milan 5–10 months, Sprague-Dawley 9–18 months, Fischer 344 about 2 years, Brown Norway minimal at 32 months; ninefold risk with a first-degree relative on kidney replacement; APOL1 variants (recent African ancestry)",
+        "page": "1273",
+        "groups": [
+          {
+            "title": "Genes and animal strains (p1273)",
+            "items": [
+              "No genes are yet known to cause age-related glomerulosclerosis, although several podocyte genes cause childhood focal segmental glomerulosclerosis (FSGS); aging genes such as insulin-like growth factor 1 (IGF-1) and target of rapamycin (TOR) also seem to play a role in kidney aging (p1273).",
+              "Rat strains kept pathogen-free on uniform diets differ markedly, which strongly suggests a genetic basis: sclerosis appears as early as 5 months in the Milan normotensive rat (extensive by 10 months, without hypertension and not prevented by ACE inhibitors), around 9 months in Sprague-Dawley rats (widespread by 18 months), and not until almost 2 years in Fischer 344 rats, whereas Brown Norway rats show minimal sclerosis even at 32 months (p1273)."
+            ]
+          },
+          {
+            "title": "Human susceptibility (p1273)",
+            "items": [
+              "Cross-sectional, donor and longitudinal data show wide variation in kidney function with age, and some people with diabetes never develop nephropathy while others progress rapidly early on, suggesting genetic susceptibility (p1273).",
+              "An African-American with hypertension, diabetes or lupus who has a first-degree relative on kidney replacement therapy has a ninefold higher risk of kidney disease than another African-American with the same disease burden and no family history (p1273).",
+              "HIV-associated glomerulosclerosis occurs almost exclusively in African-Americans, whereas HIV-associated mesangial hyperplasia and immune-complex glomerulonephritis occur equally in all ethnic groups; much of the disparity is attributed to APOL1 (apolipoprotein L1) gene variants, found only in people with recent African ancestry, which greatly increase hypertension-associated ESKD, FSGS, HIV-associated nephropathy and other nondiabetic kidney disease (p1273)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Chapter 82, p1273",
+        "revisionGroup": "Structure and blood flow"
+      },
+      {
+        "title": "Environmental factors: caloric restriction, free radicals, protein, lipids, hyperfiltration and ACE inhibition",
+        "mnemonic": "Hypertension and diabetes accelerate most; rodents on two-thirds of calories: no kidney aging and one-third longer life; vitamin E slowed GFR loss but not sclerosis; protein restriction small benefit (vegetarians 30 g/day vs 100 g/day: no difference up to age 80); donors followed more than 20 years: no accelerated decline; ACE inhibitors proven in disease, unproven for normal aging",
+        "page": "1273–1275",
+        "groups": [
+          {
+            "title": "Caloric restriction and free radicals (p1273–1274)",
+            "items": [
+              "By far the most prevalent accelerators of age-related glomerulosclerosis are hypertension and diabetes (p1273).",
+              "In rodents fed two-thirds of the calories of ad libitum-fed littermates, both the anatomical and the functional changes of kidney aging are completely abolished, even though these animals live one-third longer (p1273–1274).",
+              "One explanation is less generation of free radicals, whose main consequence is lipid peroxidation that damages cellular proteins, lipids and nucleic acids; vitamin E in Sprague-Dawley rats reduced oxidative-stress markers and slowed GFR decline, but glomerulosclerosis still developed, and human vitamin E studies have been disappointing (p1274)."
+            ]
+          },
+          {
+            "title": "Protein and lipids (p1274)",
+            "items": [
+              "Much of the older animal literature confounded protein with calorie restriction; in Fischer 344 rats protein restriction was much less effective than caloric restriction, rats fed a high-protein diet at 60% of ad libitum calories were still dramatically protected, and many effects of protein restriction can be reproduced by phosphate restriction (p1274).",
+              "In one observational study including people up to 80 years of age, healthy vegetarians eating an average of 30 g/day of protein and nonvegetarians eating 100 g/day showed no differences in kidney function; protein restriction is supported to reduce uremic symptoms in established renal disease, but not to prevent age-related change in the human kidney (p1274); current practice: KDIGO suggests 0.8 g/kg/day of protein in CKD G3–G5, advises avoiding more than 1.3 g/kg/day when progression is a risk, and higher protein and calorie targets in older adults with frailty or sarcopenia (KDIGO CKD guideline, 2024, Recommendation 3.3.1.1, Practice Points 3.3.1.1, 3.3.1.5).",
+              "Hyperlipidemia accompanies faster loss of function in established renal disease with or without diabetes; its relevance to age-related decline is not established, but a low-fat diet and lipid management are reasonable in patients with declining renal function (p1274)."
+            ]
+          },
+          {
+            "title": "Hyperfiltration and ACE inhibition (p1274–1275)",
+            "items": [
+              "Hyperfiltration is the proposed glomerular injury from long-term raised intraglomerular pressure as remaining glomeruli hypertrophy; most supporting evidence comes from remnant-kidney animal models, which develop lesions indistinguishable from age-related glomerulosclerosis over an accelerated course (p1274).",
+              "In people who donated a kidney, follow-up of more than 20 years has not shown accelerated decline in renal function, even though the remaining kidney hypertrophies; a protein meal raises renal blood flow and GFR in animals and humans, so high animal-protein intake could in theory cause constant hyperperfusion (p1274).",
+              "Angiotensin II maintains filtration pressure by constricting the efferent arteriole; ACE inhibition is believed to preserve function by blocking that constriction and lowering intraglomerular pressure, and long-term ACE inhibition dramatically reduced age-related glomerulosclerosis in Munich-Wistar rats, but at doses that also lowered systolic blood pressure (p1275).",
+              "ACE inhibitors clearly prevent progressive decline when there is an underlying disease; whether they modify normal age-related change remains to be seen (p1275)."
+            ]
+          }
+        ],
+        "note": "Do not confuse disease management with prevention of normal aging: protein restriction relieves uremic symptoms in established disease and ACE inhibitors slow disease progression, but neither is shown to prevent normal age-related decline; hyperfiltration is a hypothesis, not a feature of normal aging (p1274–1275).",
+        "source": "Hazzard 8e, Chapter 82, p1273–1275",
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 16,
+            "questionId": "mcq-03e515ea1394f1b7d0176064"
+          }
+        ],
+        "revisionGroup": "Structure and blood flow"
+      },
+      {
+        "title": "Consequences of impaired kidney function and how to protect the kidney",
+        "mnemonic": "Dialysis: mortality four to five times age-matched controls, 10 times the cardiovascular risk; at 70–74, 2.7–3.5 years on dialysis vs 10.8–15.2 in the US population; protect: systolic below 120 mm Hg, ACE inhibitor or ARB (albuminuria), SGLT2 inhibitor, lipids, glucose, weight; avoid aminoglycosides, NSAIDs, contrast; dose by kidney function",
+        "page": "1275–1276",
+        "groups": [
+          {
+            "title": "Prognosis on dialysis (p1275, Table 82-3)",
+            "items": [
+              "Patients with significantly diminished kidney function should be managed aggressively regardless of age: people who reach dialysis have a mortality rate four to five times that of age-matched controls and 10 times the risk of a cardiovascular event; in the US, maintenance dialysis costs more than $80,000 per year, excluding other care (p1275).",
+              "Table 82-3 compares life expectancy on dialysis with the general US population: at 40–44, 6.7 to 9.2 versus 30.1 to 40.8 years; at 50–54, 5.1 to 6.9 versus 22.5 to 31.5; at 60–64, 3.7 to 5.1 versus 16.0 to 22.8; at 70–74, 2.7 to 3.5 versus 10.8 to 15.2; at 80–84, 2.0 to 2.4 versus 6.9 to 8.8 years (ranges cover sex and ethnic group) (p1275)."
+            ]
+          },
+          {
+            "title": "Preserving residual function (p1275–1276)",
+            "items": [
+              "Aim to keep patients from reaching end-stage disease: lower blood pressure aggressively to a systolic goal of less than 120 mm Hg with a regimen that includes an ACE inhibitor or angiotensin receptor blocker (ARB), particularly with albuminuria, remembering that neither class confers significant renal protection without good blood-pressure control (p1275).",
+              "Current practice: KDIGO suggests a systolic target below 120 mm Hg when tolerated, using standardized office measurement, with less intensive lowering in frailty, high risk of falls and fractures, very limited life expectancy or symptomatic postural hypotension; it recommends an ACE inhibitor or ARB for CKD with A3 albuminuria without diabetes and A2–A3 with diabetes, and recommends against combining an ACE inhibitor, an ARB and a direct renin inhibitor (KDIGO CKD guideline, 2024, Recommendations 3.4.1, 3.6.1–3.6.4).",
+              "Manage lipids, blood glucose and other accelerators aggressively and encourage overweight patients to lose weight; sodium–glucose cotransporter-2 (SGLT2) inhibitors reduce kidney disease progression in diabetic kidney disease in patients already taking ACE inhibitors, as well as the incidence of cardiovascular disease (p1275).",
+              "Current practice: KDIGO recommends an SGLT2 inhibitor for type 2 diabetes with CKD and an eGFR of 20 mL/min/1.73 m² or more, and for any adult with CKD and an eGFR of 20 or more with a urine ACR of 200 mg/g (20 mg/mmol) or more or with heart failure; it suggests one at eGFR 20–45 with ACR below 200 mg/g, continues it below 20 once started, and suggests finerenone for type 2 diabetes with eGFR above 25, normal potassium and albuminuria above 30 mg/g despite a maximum tolerated RAAS inhibitor (KDIGO CKD guideline, 2024, Recommendations 3.7.1–3.7.3, 3.8.1).",
+              "Avoid potential renal toxins such as aminoglycoside antibiotics, nonsteroidal anti-inflammatory drugs (NSAIDs) and radiocontrast dyes, and dose renally excreted medicines appropriately in both amount and frequency (p1275).",
+              "Every older patient should have an estimate of GFR; if kidney function is impaired, manage aggressively to prevent kidney failure, and as CKD progresses pay special attention to drug choice and dosing and to contrast dyes for imaging (p1276); KDIGO notes that testing without regard to age is controversial and that detection should be individualized to the person's goals of care (KDIGO CKD guideline, 2024)."
+            ]
+          }
+        ],
+        "note": "Current practice on contrast: the risk of acute kidney injury caused by IV iodinated contrast has been overstated; IV normal saline prophylaxis is indicated for acute kidney injury or an eGFR below 30 mL/min/1.73 m² not on maintenance dialysis, and may be considered at 30–44 in high-risk circumstances (American College of Radiology and National Kidney Foundation consensus, 2020). Life expectancy figures in Table 82-3 are US data (p1275).",
+        "source": "Hazzard 8e, Chapter 82, Table 82-3, p1275–1276; KDIGO CKD guideline, 2024",
+        "revisionGroup": "CKD staging and kidney protection"
+      },
+      {
+        "title": "Kidney donation and transplantation in older adults",
+        "mnemonic": "Older-donor kidneys last less but still beat dialysis; living donors older than 55: 13% (2008) → 22% (2020), older deceased-donor use flat; waitlist older than 65: 18% (2009) → 24% (2019); transplant rate older than 65: about 10 → 17 per 100 waitlist years (2015 → 2019)",
+        "page": "1275–1276",
+        "groups": [
+          {
+            "title": "Older donors (p1275)",
+            "items": [
+              "Kidneys from older donors have a lower life expectancy in recipients than kidneys from younger donors, but the gap between demand and supply has increased the use of organs from older living and deceased donors (p1275).",
+              "In the US transplant data the chapter cites, use of living donors older than 55 years rose from approximately 13% in 2008 to 22% in 2020, whereas use of kidneys from older deceased donors remained constant (p1275).",
+              "The difference is partly due to concern that age-related changes are accentuated by peri-donation and peri-transplant ischemia and reperfusion injury and by later immune and nonimmune stresses, with early graft loss or recipient death, and partly to concern about being penalized by regulatory bodies for poor outcomes; yet recipients of such kidneys on average still do better than those who remain on dialysis (p1275)."
+            ]
+          },
+          {
+            "title": "Older recipients (p1275–1276)",
+            "items": [
+              "In the same US data, people older than 65 made up 18% of the transplant waitlist in 2009 and 24% in 2019, reflecting a growing burden of kidney disease, greater willingness of centers to list them and lower waitlist mortality (p1275–1276).",
+              "Many programs routinely offer transplantation to otherwise healthy people in their late sixties and early seventies; donor transplant rates among those older than 65 rose from approximately 10 per 100 waitlist years in 2015 to 17 per 100 waitlist years in 2019 (p1276)."
+            ]
+          }
+        ],
+        "source": "Hazzard 8e, Chapter 82, p1275–1276",
+        "revisionGroup": "CKD staging and kidney protection"
       }
     ],
     "83s": [
@@ -31425,207 +31748,543 @@
     ],
     "106s": [
       {
-        "title": "Definitions, epidemiology and risk factors",
-        "mnemonic": "ASB women: 2 voided ≥10⁵; men: 1 voided ≥10⁵; catheter specimen ≥10²; pyuria ≥10 WBC/hpf",
-        "page": "1699–1702",
+        "title": "Definitions: bacteriuria, pyuria, asymptomatic bacteriuria, the UTI syndromes and recurrent UTI",
+        "mnemonic": "Pyuria: more than 10 WBC per hpf (the book's definition: 10 or more); ASB: women 2 voided specimens at 10⁵ cfu/mL or more, men 1 voided at 10⁵ or more, either sex 1 catheter specimen at 10² or more; cystitis = symptoms confined to the bladder; complicated = beyond the bladder (pyelonephritis is complicated); CAUTI = catheter now or removed within 48 h + compatible signs + culture (clinical threshold 10³ cfu/mL or more); recurrent = 3 or more in 12 months or 2 or more in 6",
+        "page": "1699–1701",
         "groups": [
           {
-            "title": "Definitions (p1699–1701)",
+            "title": "Bacteriuria, pyuria and asymptomatic bacteriuria (p1699–1701, Table 106-1)",
             "items": [
-              "Pyuria is defined as 10 or more white blood cells (WBC/mm³) per high-power field; asymptomatic bacteriuria (ASB) is bacteria in the urine with or without pyuria and without localizing genitourinary signs or symptoms",
-              "Asymptomatic bacteriuria (ASB) in women requires two consecutive clean-catch voided specimens growing the same uropathogen at 10⁵ cfu/mL or higher; in men it requires one clean-catch specimen at 10⁵ cfu/mL or higher; in both sexes, a single catheterized specimen with one uropathogen at 10² cfu/mL or higher defines ASB",
-              "Acute simple cystitis: pyuria and bacteriuria with symptoms confined to the bladder (dysuria, frequency, gross hematuria, suprapubic pain, new or worsening incontinence or urgency); complicated UTI extends beyond the bladder (fever, rigors, marked malaise, nausea and vomiting, flank or CVA pain, pelvic or perineal pain in men) and may present without cystitis symptoms",
-              "Recurrent urinary tract infection (UTI) is defined as 3 or more symptomatic UTIs within 12 months, or 2 or more within 6 months, after clinical resolution of each episode"
+              "Bacteriuria is bacteria in the urine; pyuria, a marker of genitourinary inflammation, is more than 10 white blood cells (WBC) per high-power field (hpf) (Harrison 22e, p1092; Figure 106-1, p1704); the book's definition reads 10 or more WBC/mm³ per hpf (p1699, Table 106-1), and Harrison notes this cutoff has poor specificity (36%) for UTI in older women.",
+              "Asymptomatic bacteriuria (ASB) is bacteria in the urine, with or without pyuria, in the absence of localizing genitourinary signs or symptoms; in older adults bacteriuria is usually asymptomatic and considered a colonization state (p1699).",
+              "ASB by culture: in women, two consecutive voided specimens growing the same uropathogen at 10⁵ colony-forming units (cfu)/mL or more; in men, one clean-catch voided specimen with one uropathogen at 10⁵ cfu/mL or more; in either sex, one catheterized specimen with one uropathogen at 10² cfu/mL or more (p1699–1700); Table 106-1 adds no more than two species in the voided samples (p1701).",
+              "On the dipstick, leukocyte esterase detects a substance suggesting white blood cells in the urine, and nitrite indicates that bacteria may be present in significant numbers; neither shows that the present illness comes from the urinary tract (Table 106-1, p1701)."
             ]
           },
           {
-            "title": "Epidemiology (p1700–1701)",
+            "title": "Symptomatic syndromes and recurrent UTI (p1700–1701)",
             "items": [
-              "In the United States, urinary tract infections (UTIs) account for more than 8 million outpatient and emergency department (ED) visits and more than 100,000 hospitalizations a year; in a survey of 161 nursing homes, 1 in 38 residents was receiving an antibiotic for UTI and a quarter of antibiotic use was for UTI prophylaxis",
-              "Asymptomatic bacteriuria (ASB) affects 5% to 20% of healthy women aged 65 to 90 years and nearly 45% over age 90, about 5% of community-dwelling men rising to 20% over age 80, 15% to 50% of residents in long-term care, and essentially 100% of chronically catheterized older adults within 1 month",
-              "Asymptomatic bacteriuria (ASB) often resolves spontaneously: in one large community cohort, almost 30% of older adults with ASB were culture-negative at 6 months, while 6% of culture-negative adults became bacteriuric. Urinary tract infection (UTI) incidence is 0.07 per person-year in postmenopausal women, and in postacute and long-term care (PALTC) is an estimated 0.15 per patient-year in women and 0.11 per patient-year in men"
-            ]
-          },
-          {
-            "title": "Pathophysiology and risk factors (p1701–1702)",
-            "items": [
-              "Urination is the most effective defense; infection usually ascends; S aureus without a catheter makes the rare hematogenous spread from bacteremia elsewhere a particular consideration",
-              "The most common risk factor is a history of urinary tract infection (UTI); a prior UTI before menopause carried an odds ratio (OR) of 4.20. An indwelling catheter is a strong risk factor, whereas postvoid residual has not consistently been shown to increase symptomatic UTI risk",
-              "Diabetes appears to have the strongest comorbid association (odds ratio [OR] 2.78 in postmenopausal women), with more unusual organisms (Pseudomonas, Proteus) and upper-tract disease; estrogen decline is associated with vaginal Escherichia coli and Enterococcus colonization",
-              "Persistent asymptomatic colonization does not increase the risk of renal failure or hypertension; four RCTs showed no benefit from treating ASB in older adults"
+              "Acute simple (uncomplicated) cystitis, the most common syndrome, is pyuria and bacteriuria with symptoms confined to the bladder: dysuria, frequency, gross hematuria, suprapubic pain, and new or worsening incontinence or urgency (p1700).",
+              "Complicated urinary tract infection (UTI) is pyuria and bacteriuria with signs of extension beyond the bladder: fever, chills or rigors, marked fatigue or malaise, nausea or vomiting, flank pain, costovertebral angle tenderness, or pelvic or perineal pain in men (possible prostatitis); acute pyelonephritis is a complicated UTI, and complicated UTI may present without cystitis symptoms (p1700).",
+              "Catheter-associated UTI (CAUTI): an indwelling urethral or suprapubic catheter or intermittent catheterization with compatible signs (fever, rigors, clear-cut delirium with no other cause, suprapubic, flank or costovertebral angle tenderness, pelvic or perineal pain), or genitourinary symptoms within 48 hours of catheter removal with no other source, plus a qualifying catheter culture (p1700): 10³ cfu/mL or more for the clinical diagnosis (Infectious Diseases Society of America [IDSA] criteria, p1707; Harrison 22e, p1090); the book's general definition (p1700, Table 106-1) gives 10⁵ cfu/mL or more, the clinical threshold of AMDA (the Society for Post-Acute and Long-Term Care Medicine) and the surveillance threshold of the Society for Healthcare Epidemiology of America (SHEA).",
+              "Recurrent UTI is 3 or more symptomatic UTIs within 12 months, or 2 or more within 6 months, each after clinical resolution of the previous episode with antimicrobial treatment (p1700, Table 106-1)."
             ]
           }
         ],
-        "note": "",
-        "source": "Hazzard 8e, Table 106-1, p1699–1702",
-        "tested": {
-          "sitting": "2023-Jun-Basic",
-          "number": 126,
-          "questionId": "mcq-d4b7c6cbda3fa63a7b531e1f"
-        },
-        "revisionGroup": "Definitions and organisms",
-        "revisionRepeats": [
-          "1.1",
-          "1.4"
-        ]
+        "note": "Pyuria accompanies both ASB and UTI; its presence or degree does not turn asymptomatic bacteriuria into symptomatic UTI (p1699; Harrison 22e, p1089).",
+        "source": "Hazzard 8e, Table 106-1, Figure 106-1, p1699–1701, 1704, 1707; Harrison 22e, pp1089–1092",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 84,
+            "questionId": "mcq-f7b82a0ad50cab63832650a2"
+          },
+          {
+            "sitting": "2024-May",
+            "number": 19,
+            "questionId": "mcq-81abf0ac32298245ce5a44eb"
+          }
+        ],
+        "revisionGroup": "Definitions and epidemiology"
       },
       {
-        "title": "ASB screening & treatment rules",
-        "mnemonic": "Screen and treat ASB only before mucosa-breaching urologic procedures",
-        "page": "1702–1708",
+        "title": "Epidemiology: burden, how common asymptomatic bacteriuria is, and UTI rates",
+        "mnemonic": "ASB: women 5% to 20% at 65–90, nearly 45% after 90; community men about 5%, 20% after 80; long-term care 15% to 50%; chronic catheter essentially 100% within 1 month; about 30% of ASB clears by 6 months; UTI 0.07 per person-year after menopause, 0.15 (women) and 0.11 (men) per patient-year in PALTC",
+        "page": "1700–1701",
         "groups": [
           {
-            "title": "When to screen and treat asymptomatic bacteriuria (p1703, 1707–1708)",
+            "title": "Burden (p1700)",
             "items": [
-              "The sole established exception for older adults is screening for and treating asymptomatic bacteriuria (ASB) before endoscopic urologic procedures associated with mucosal trauma (such as transurethral resection of the prostate [TURP]). Obtain a preprocedure urine culture and administer 1 to 2 doses of targeted antimicrobial therapy started 30 to 60 minutes before the procedure.",
-              "Randomized trials show no morbidity or mortality benefit from treating asymptomatic bacteriuria in older adults outside mucosa-breaching urologic procedures; in one prospective cohort of older adults hospitalized with delirium, treating asymptomatic urinary tract infection (UTI) was associated with poor functional recovery (relative risk 1.30)."
+              "In the US, UTIs account for more than 8 million outpatient and emergency department visits and more than 100,000 hospitalizations a year; UTI is one of the most frequently listed diagnoses among hospitalized patients aged 50 or older (p1700).",
+              "UTI is the most commonly diagnosed infection in postacute and long-term care (PALTC): in a 1-day survey of 161 nursing homes (2017), 1 in 38 residents was on an antibiotic for UTI, and a quarter of antibiotic use was for UTI prophylaxis (p1700)."
             ]
           },
           {
-            "title": "Do NOT screen or treat asymptomatic bacteriuria — 10 IDSA adult groups (p1703)",
+            "title": "Asymptomatic bacteriuria and UTI rates (p1700–1701)",
             "items": [
-              "Older-adult and residential cohorts: (1) healthy postmenopausal women, (2) functionally impaired older community-dwelling men and women, and (3) older adults residing in long-term care facilities (where asymptomatic bacteriuria prevalence is approximately 15% to 50%; in a community cohort asymptomatic bacteriuria often cleared spontaneously).",
-              "Comorbid, transplant, and device groups: (4) patients with diabetes mellitus, (5) renal transplant recipients more than 1 month posttransplant, (6) nonrenal solid organ transplant recipients, (7) patients with spinal cord injury, and (8) patients with indwelling urinary catheters.",
-              "Surgical and urologic-device groups: (9) patients undergoing elective nonurologic surgery (such as orthopedic arthroplasty or cataract surgery) and (10) patients living with implanted urologic devices or undergoing artificial urinary sphincter or penile prosthesis implantation (who should still receive standard perioperative antimicrobial prophylaxis)."
-            ]
-          },
-          {
-            "title": "Community-dwelling presentation, dipstick pitfalls & culture stewardship (p1703–1705)",
-            "items": [
-              "Cognitively intact older adults present with typical bladder symptoms (acute dysuria, frequency, urgency, suprapubic pain, gross hematuria); nonspecific confusion, falls, anorexia, or functional decline alone do not establish UTI without localizing or systemic features.",
-              "Pyuria (10 or more white blood cells per high-power field) reflects urinary inflammation, leukocyte esterase detects white-cell enzyme, and nitrites indicate that bacteria may be present in significant numbers, but none of these distinguish asymptomatic colonization from symptomatic infection. A dipstick negative for both leukocyte esterase and nitrite makes UTI unlikely.",
-              "Clinical resolution is the endpoint after successful therapy; do not obtain routine test-of-cure urine cultures after asymptomatic clinical recovery because they may merely document returning asymptomatic bacteriuria."
+              "ASB affects approximately 5% to 20% of healthy women aged 65 to 90 and nearly 45% after 90, about 5% of community-dwelling men rising to 20% after 80, and approximately 15% to 50% of long-term care (LTC) residents, probably an underestimate because people with incontinence and dementia are less often studied (p1700).",
+              "Essentially 100% of chronically catheterized older adults develop bacteriuria within 1 month of catheterization (p1700–1701).",
+              "ASB often resolves without treatment: in a large community cohort, almost 30% with ASB at baseline had negative cultures at 6 months, while 6% of those negative at baseline became bacteriuric (p1701).",
+              "UTI incidence is 0.07 per person-year in postmenopausal women; in PALTC an estimated 0.15 per patient-year in women and 0.11 in men; in one study of nursing-home residents with advanced dementia, 27% were diagnosed with UTI over 2 years (p1701)."
             ]
           }
         ],
-        "note": "ASB is bacteriuria with or without pyuria in the absence of localizing genitourinary symptoms (p1699).",
-        "source": "Hazzard 8e, Table 106-2, p1703, 1707–1708",
-        "tested": {
-          "sitting": "2023-Jun",
-          "number": 55,
-          "questionId": "mcq-526291ef04bcef123eab45db"
-        },
+        "note": "Prevalence estimates depend on the definition: a Brazilian study that counted foul-smelling urine, which guidelines do not accept as a criterion, found about 17% over 2 years (p1701).",
+        "source": "Hazzard 8e, p1700–1701",
+        "revisionGroup": "Definitions and epidemiology"
+      },
+      {
+        "title": "Pathophysiology and risk factors: ascending versus hematogenous infection, residual urine, prior UTI, estrogen and diabetes",
+        "mnemonic": "Urination is the best defense; ascending route usual; S. aureus without a catheter: think hematogenous; prior UTI before menopause OR 4.20; diabetes OR 2.78; postvoid residual not consistently a risk (above 200 mL vs below 50 mL: no significant difference; 100 mL or more: no association)",
+        "page": "1701–1702",
+        "groups": [
+          {
+            "title": "Defenses and routes (p1701–1702)",
+            "items": [
+              "Urination is the most effective defense against bacteria from the gastrointestinal tract; urine acidity, ureteric peristalsis, a competent vesicoureteral valve and mucosal and immunologic barriers add to it (p1701).",
+              "UTI most often ascends from the periurethral area into the bladder and sometimes the kidneys; rarely it is hematogenous, secondary to bacteremia from a nonurinary source, particularly a consideration when Staphylococcus aureus grows in a patient without an indwelling catheter (p1701–1702); hematogenous spread accounts for less than 2% of documented UTIs, usually from S. aureus or Salmonella (Harrison 22e, p1088)."
+            ]
+          },
+          {
+            "title": "Risk factors in older adults (p1702)",
+            "items": [
+              "Declining B- and T-cell function, health care exposure and genitourinary instrumentation raise risk; an indwelling catheter has consistently been a strong risk factor for symptomatic UTI in men and women (p1702).",
+              "A high postvoid residual (PVR) has not consistently been shown to increase symptomatic UTI: a PVR above 200 mL was not significantly associated with UTI compared with below 50 mL in ambulatory women aged 55 to 75, and in Norwegian nursing homes a PVR of 100 mL or more was not associated with increasing risk (p1702).",
+              "The most common risk factor is a history of UTI: infection before menopause carried over a fourfold higher risk after menopause (odds ratio [OR] 4.20; 95% confidence interval [CI] 3.25–5.42) (p1702).",
+              "Declining estrogen is associated with fewer vaginal lactobacilli and more colonization with Escherichia coli and enterococci; diabetes appears to have the strongest comorbid association (OR 2.78 in postmenopausal women), with more unusual organisms (Pseudomonas, Proteus) and more upper-tract disease (p1702)."
+            ]
+          }
+        ],
+        "note": "Persistent asymptomatic colonization is not associated with renal failure or hypertension (p1702).",
+        "source": "Hazzard 8e, p1701–1702; Harrison 22e, p1088",
+        "tested": [
+          {
+            "sitting": "2023-Jun-Basic",
+            "number": 126,
+            "questionId": "mcq-d4b7c6cbda3fa63a7b531e1f"
+          }
+        ],
+        "revisionGroup": "Definitions and epidemiology"
+      },
+      {
+        "title": "Asymptomatic bacteriuria: do not screen or treat, with one exception",
+        "mnemonic": "Do not screen or treat ASB in older adults (10 IDSA groups, including diabetes, long-term care, catheters, spinal cord injury, renal transplant more than 1 month out, elective nonurologic surgery); the exception: an endoscopic urologic procedure with mucosal trauma: culture first, 1 or 2 targeted doses started 30 to 60 minutes before",
+        "page": "1702–1703, 1707–1708",
+        "groups": [
+          {
+            "title": "Why not (p1702–1703)",
+            "items": [
+              "In four prospective randomized studies in older adults, treating ASB made no difference in morbidity or mortality, and persistent asymptomatic colonization is not associated with renal failure or hypertension; the USPSTF (US Preventive Services Task Force), SHEA (Society for Healthcare Epidemiology of America), IDSA (Infectious Diseases Society of America), the AMDA consensus statement and Choosing Wisely all recommend against screening and treatment (p1702).",
+              "In a prospective cohort of older adults admitted with delirium, treating asymptomatic UTI was associated with poor functional recovery (relative risk [RR] 1.30; 95% CI 1.14–1.48) (p1703)."
+            ]
+          },
+          {
+            "title": "The 10 IDSA groups not to screen or treat (Table 106-2, p1703)",
+            "items": [
+              "(1) Healthy postmenopausal women, (2) functionally impaired older community-dwelling men and women, (3) older adults in long-term care facilities, (4) patients with diabetes, and (5) renal transplant recipients more than 1 month after transplant (p1703).",
+              "(6) Nonrenal solid organ transplant recipients, (7) spinal cord injury, (8) indwelling catheters, (9) elective nonurologic surgery, and (10) implanted urologic devices or planned artificial urinary sphincter or penile prosthesis implantation, who still receive standard perioperative prophylaxis (p1703).",
+              "The USPSTF recommends against screening and treatment in nonpregnant adults; Choosing Wisely advises against antimicrobials for bacteriuria in older adults unless specific urinary tract symptoms are present (p1703)."
+            ]
+          },
+          {
+            "title": "The exception (p1703, 1707–1708)",
+            "items": [
+              "Screen for and treat ASB before an endoscopic urologic procedure associated with mucosal trauma, such as transurethral resection of the prostate: obtain a preprocedure culture and give one or two doses targeted to the organism, started 30 to 60 minutes before the procedure (p1707–1708).",
+              "Catheter-associated ASB is not screened for either, except before urologic instrumentation or procedures (p1707); the IDSA 2019 guideline counts uncomplicated catheter removal or exchange, diagnostic cystoscopy and cystoscopic stent removal as low-risk procedures (IDSA ASB guideline, 2019).",
+              "Outside older adults, pregnancy is the other setting in which ASB is screened for and treated (Harrison 22e, p1092)."
+            ]
+          }
+        ],
+        "note": "Risk factors for UTI (diabetes, catheter, spinal cord injury, transplant, long-term care) are not indications to screen (p1703).",
+        "source": "Hazzard 8e, Table 106-2, p1702–1703, 1707–1708; Harrison 22e, p1092; IDSA asymptomatic bacteriuria guideline, 2019",
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 55,
+            "questionId": "mcq-526291ef04bcef123eab45db"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 84,
+            "questionId": "mcq-f7b82a0ad50cab63832650a2"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 69,
+            "questionId": "mcq-3cb8fac0718a2905aacae94c"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 16,
+            "questionId": "mcq-88049e9258702f86458e6b46"
+          }
+        ],
         "revisionGroup": "Whom to test"
       },
       {
-        "title": "CAUTI exposure window, symptoms & colony thresholds",
-        "mnemonic": "Catheter now or ≤48 h; IDSA 10³, AMDA/SHEA 10⁵",
-        "page": "1700–1708",
+        "title": "Community-dwelling older adults: presentation, nonspecific symptoms and the assessment pathway",
+        "mnemonic": "Cognitively intact: new or worsening urinary symptoms, as in younger adults; confusion, falls, anorexia or functional decline alone do not start UTI treatment; warning signs = fever, rigors, acute delirium, unstable vital signs; nonspecific and stable: hydrate, review drugs, look elsewhere, antibiotics deferrable up to 1 week; dipstick negative for both leukocyte esterase and nitrite = stop; no test of cure",
+        "page": "1703–1705",
         "groups": [
           {
-            "title": "Catheter exposure & compatible symptoms (p1700)",
+            "title": "Presentation (p1703)",
             "items": [
-              "Indwelling urethral, suprapubic, or intermittent catheterization with fever, rigors/chills, clear-cut delirium without another identified cause, suprapubic tenderness, flank/CVA tenderness, or pelvic or perineal pain",
-              "Catheter removed within the previous 48 hours with dysuria, urgency, frequency, gross hematuria, suprapubic tenderness, or flank/CVA tenderness and no other infection source"
+              "In cognitively intact older adults, symptomatic UTI begins with new or worsening genitourinary symptoms, usually dysuria with or without frequency, urgency, suprapubic pain or hematuria; pyelonephritis typically adds fever, chills, nausea or vomiting, and flank pain (p1703).",
+              "Unless more specific localizing signs are present, do not start UTI treatment for nonspecific signs such as confusion, falls, anorexia or functional decline; warning signs (fever, rigors, acute delirium, unstable vital signs) should prompt evaluation for infection, and other causes of delirium should be considered before attributing it to UTI (p1703).",
+              "In older adults, chronic urinary symptoms (incontinence, urgency, nocturia) are common, so treating without evaluating for bacteriuria and pyuria leads to overtreatment (p1703)."
             ]
           },
           {
-            "title": "Colony-count thresholds (p1708)",
+            "title": "Delayed antibiotics and the pathway (p1703–1705, Figure 106-1)",
             "items": [
-              "Infectious Diseases Society of America (IDSA) 2009 clinical criteria require 10³ cfu/mL or higher of 1 or more bacterial species from a catheter specimen or a midstream specimen collected within 48 hours of catheter removal",
-              "Society for Healthcare Epidemiology of America (SHEA) 2012 surveillance criteria require 10⁵ cfu/mL or higher of 1 or more organisms from a urinary catheter specimen",
-              "AMDA 2019 consensus criteria require 10⁵ cfu/mL or higher of 1 or more bacterial species, while noting that some patients with symptomatic catheter-associated urinary tract infection (CAUTI) have 10² cfu/mL or higher"
-            ]
-          },
-          {
-            "title": "Presentation and microbiology (p1707)",
-            "items": [
-              "CAUTI is the most common health care-associated infection; catheterized patients often present with nonspecific symptoms such as fever (33%) or mental status change (13%); almost all with a chronic catheter have bacteriuria and pyuria",
-              "Escherichia coli causes 75% to 95% of infections in ambulatory older women, and over 95% of uncomplicated urinary tract infections (UTIs) are single-organism. In long-term care (LTC), common pathogens are E. coli, Proteus, Klebsiella, Enterococcus, Staphylococcus, and Pseudomonas, and LTC residents, especially those with a chronic catheter, have more than one organism in 10% to 25% of bacteriuric subjects",
-              "When methicillin-resistant Staphylococcus aureus (MRSA) is isolated in the urine of an older adult, consider staphylococcal bacteremia as a potential source. In National Healthcare Safety Network (NHSN) nursing-home data from 2013 to 2017, E. coli accounted for 41%, Proteus 14%, and Klebsiella 13%; 36% of infections involved a resistant pathogen, with E. coli resistance at 50% for fluoroquinolones and 20% for extended-spectrum cephalosporins"
+              "Among outpatient women (up to age 89) asked to delay antibiotics, over half never needed them, 71% of them improved or were cured without antibiotics, and none developed pyelonephritis or bacteremia from the delay; in another trial in women aged 18 to 70, five testing and prescribing strategies gave similar symptom control (p1703).",
+              "Antibiotics are superior to placebo for symptom resolution (five RCTs) and more effective than nonsteroidal anti-inflammatory drugs (NSAIDs), with significantly higher odds of upper-tract complications on NSAIDs (four RCTs) (p1704).",
+              "Delay empirical antibiotics while evaluating when the diagnosis is unclear; start them without delay, after urinalysis and culture are sent, in a UTI-specific presentation (p1704).",
+              "Nonspecific presentation without systemic signs: no routine urine testing; hydrate, review medications (such as diuretics and antipsychotics), consider other causes; Figure 106-1 allows antibiotics to be deferred for up to 1 week if not seriously ill; if symptoms persist, a dipstick negative for both leukocyte esterase and nitrite makes UTI unlikely (p1704).",
+              "After treatment, clinical resolution is the endpoint: a routine test-of-cure urinalysis or culture is not recommended and may only document returning ASB (Figure 106-1, p1704).",
+              "Collect a clean-catch midstream specimen; a sexually active woman with dysuria but no pyuria or bacteriuria should be evaluated for a sexually transmitted infection (p1704–1705)."
             ]
           }
         ],
-        "note": "Essentially 100% of chronically catheterized older adults develop bacteriuria within 1 month (p1700–1701). Odorous or cloudy urine does not differentiate CA-ASB from CAUTI (p1707); replace catheters more than 2 weeks old if still needed before culturing (p1704).",
-        "source": "Hazzard 8e, p1700, 1707–1708",
-        "tested": {
-          "sitting": "2024-May",
-          "number": 19,
-          "questionId": "mcq-81abf0ac32298245ce5a44eb"
-        },
+        "note": "A positive culture with a susceptibility report, sent for weakness or functional decline without urinary or systemic signs, does not make the decline a UTI: hydrate, review medications and look for other causes; repeating the culture adds nothing (p1704–1705).",
+        "source": "Hazzard 8e, Figure 106-1, p1703–1705",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 84,
+            "questionId": "mcq-f7b82a0ad50cab63832650a2"
+          }
+        ],
+        "revisionGroup": "Whom to test"
+      },
+      {
+        "title": "Postacute and long-term care residents: what should not trigger a work-up, surveillance versus clinical criteria, and active monitoring",
+        "mnemonic": "No work-up for behavioral change (excluding delirium), functional decline, falls, anorexia or changed urine character; McGeer = surveillance, Loeb = when to start antibiotics; Loeb without catheter: acute dysuria alone OR fever + 1 new or worse urinary sign; with catheter: fever, rigors, new delirium or costovertebral angle tenderness",
+        "page": "1705–1707",
+        "groups": [
+          {
+            "title": "Non-triggers (p1705)",
+            "items": [
+              "In a postacute and long-term care (PALTC) resident without specific urinary signs or symptoms, behavioral change (excluding delirium), functional decline, falls or anorexia should not prompt evaluation for UTI (p1705).",
+              "A change in the character of the urine (color, cloudiness, odor) is not sufficient to indicate UTI and may reflect mild dehydration or changes in diet or medication (p1705).",
+              "Current practice (not the book): with bacteriuria and delirium or a fall but no local urinary symptoms, fever or hemodynamic instability, look for other causes and observe; suspected sepsis needs prompt assessment and empirical treatment (IDSA asymptomatic bacteriuria guideline, 2019)."
+            ]
+          },
+          {
+            "title": "Surveillance versus clinical criteria (p1705–1706, Tables 106-3 and 106-4)",
+            "items": [
+              "Original and revised McGeer criteria (SHEA 2012 revision, adding culture confirmation) are for nursing-home surveillance, not clinical decisions; Loeb minimum criteria (2001) were built for clinical decisions and require localizing signs (p1705); the chapter dates McGeer to 1996, but it was published in 1991 (McGeer et al., 1991).",
+              "Table 106-3 surveillance without a catheter: acute dysuria or acute testicular, epididymal or prostatic pain, swelling or tenderness; OR fever or leukocytosis plus 1 or more local signs; OR 2 or more local signs; plus 10⁵ cfu/mL or more of no more than 2 species (voided) or 10² cfu/mL or more of any organisms (in-and-out catheter) (p1705).",
+              "Loeb without a catheter: acute dysuria alone, OR fever (37.8 °C [100 °F] or a rise of 1.3 °C [2.4 °F] over baseline) plus at least one new or worsening urgency, frequency, gross hematuria, suprapubic tenderness, costovertebral angle tenderness or incontinence; with a catheter: at least one of fever, rigors, new-onset delirium or costovertebral angle tenderness (Table 106-4, p1706).",
+              "Newer tools build in active monitoring: the AHRQ (Agency for Healthcare Research and Quality) decision tool also accepts two or more new urinary symptoms without fever; IOU (Improving Outcomes of UTI) consensus: dysuria plus gross hematuria, suprapubic pain or frequency or urgency, or hematuria plus suprapubic pain; the International Delphi tool: with a catheter, fever lasting 24 hours or more, rigors or clear-cut delirium with no other focus, and remove or replace the catheter and culture before antibiotics (Table 106-4, p1706)."
+            ]
+          },
+          {
+            "title": "Active monitoring and testing (p1705, 1707)",
+            "items": [
+              "Residents with vague symptoms are first observed, hydrated and assessed for other diagnoses, with antipsychotics or diuretics held where possible; an active-monitoring order set specifies checks of vital signs, fluid intake and symptoms, fluids to offer at set intervals, and when to notify the physician (p1705).",
+              "If symptoms persist without another cause: a dipstick negative for both leukocyte esterase and nitrite ends the UTI evaluation; if either is positive, urinalysis and culture may be appropriate; use in-and-out catheterization in severe dementia or incontinence when UTI is likely and a voided specimen cannot be obtained (p1707)."
+            ]
+          }
+        ],
+        "note": "Fever in Table 106-3: a single oral temperature above 37.8 °C, repeated oral above 37.2 °C, rectal above 37.5 °C, or more than 1.1 °C over baseline (p1705).",
+        "source": "Hazzard 8e, Tables 106-3 and 106-4, p1705–1707",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 24,
+            "questionId": "mcq-6cd2288bce5f4bc9856bf941"
+          },
+          {
+            "sitting": "2026-Jun",
+            "number": 84,
+            "questionId": "mcq-f7b82a0ad50cab63832650a2"
+          }
+        ],
+        "revisionGroup": "Whom to test"
+      },
+      {
+        "title": "Indwelling urinary catheters: presentation and the three culture thresholds for CAUTI",
+        "mnemonic": "Catheter now, or removed within 48 h; IDSA 2009: 10³ cfu/mL or more; AMDA 2019 and SHEA 2012: 10⁵ or more (some CAUTI at 10² or more); odor or cloudiness does not separate CA-ASB from CAUTI; catheter in more than 2 weeks: replace before culturing",
+        "page": "1700, 1704, 1707–1708",
+        "groups": [
+          {
+            "title": "Presentation and applying the definition (p1700, 1707)",
+            "items": [
+              "CAUTI is the most common health care–associated infection; catheterized older adults often present nonspecifically, with fever (33%) or mental-status change (13%), and almost all with a chronic catheter have bacteriuria and pyuria (p1707).",
+              "CAUTI needs three elements: urinary catheter exposure (a Penrose or other nonurinary drain does not count; removal more than 48 hours earlier is outside the window), compatible signs or symptoms, and a qualifying culture; heavy growth without compatible symptoms is catheter-associated asymptomatic bacteriuria (CA-ASB), not CAUTI (p1700, 1707).",
+              "Odorous or cloudy urine should not be used to distinguish CA-ASB from CAUTI, and CA-ASB is not screened for except before urologic instrumentation or procedures (p1707)."
+            ]
+          },
+          {
+            "title": "Culture thresholds (Table 106-5, p1707–1708)",
+            "items": [
+              "Infectious Diseases Society of America (IDSA) 2009 clinical criteria: 10³ cfu/mL or more of 1 or more bacterial species in a single catheter specimen, or in a midstream voided specimen within 48 hours of catheter removal (p1707–1708).",
+              "AMDA 2019 consensus: 10⁵ cfu/mL or more of 1 or more species, while warning that CAUTI can present with lower counts (10² cfu/mL or more) (p1707–1708).",
+              "Society for Healthcare Epidemiology of America (SHEA) 2012 surveillance definition: 10⁵ cfu/mL or more of any organism(s) from a urinary catheter specimen (p1707–1708)."
+            ]
+          },
+          {
+            "title": "Collection (p1704, 1706)",
+            "items": [
+              "If a catheter has been in place for more than 2 weeks, replace it (or remove it if no longer needed) before collecting the specimen, and culture from the new catheter (Figure 106-1, p1704; Table 106-4, p1706); in acute-care hospitals, replacement at specimen collection can be considered for a catheter in place more than 7 days (SHEA/IDSA/APIC CAUTI prevention update, 2022).",
+              "Treat CAUTI by the culture, exchange or remove the catheter during treatment (ideally before the culture), and treat for 7 to 14 days according to the clinical response (Harrison 22e, p1094)."
+            ]
+          }
+        ],
+        "note": "Essentially 100% of chronically catheterized older adults are bacteriuric within 1 month (p1700–1701).",
+        "source": "Hazzard 8e, Table 106-5, p1700, 1704, 1707–1708; Harrison 22e, pp1090, 1094; SHEA/IDSA/APIC CAUTI prevention update, 2022",
+        "tested": [
+          {
+            "sitting": "2024-May",
+            "number": 19,
+            "questionId": "mcq-81abf0ac32298245ce5a44eb"
+          }
+        ],
         "revisionGroup": "Catheter-associated UTI"
       },
       {
-        "title": "PALTC suspected UTI: non-triggers vs Loeb minimum criteria",
-        "mnemonic": "No catheter: dysuria OR fever + local; Catheter: fever, rigors, delirium, flank",
-        "page": "1705",
+        "title": "Microbiology: E. coli first everywhere, single organisms, MRSA in the urine and nursing-home resistance",
+        "mnemonic": "E. coli 75% to 95% in ambulatory older women; more than 95% of uncomplicated UTI single-organism; long-term care: E. coli, then Proteus, Klebsiella, Enterococcus; polymicrobial 10% to 25%; MRSA in urine: consider staphylococcal bacteremia; NHSN: E. coli 41%, resistant pathogen 36%, E. coli fluoroquinolone resistance 50%",
+        "page": "1707",
         "groups": [
           {
-            "title": "Non-triggers that should NOT prompt UTI workup in isolation (p1705, 1712)",
+            "title": "Community (p1707)",
             "items": [
-              "Do not order urine testing or start antibiotics solely for nonspecific behavioral change (excluding clear-cut delirium), functional decline, falls, or anorexia in a postacute and long-term care (PALTC) resident who lacks specific urinary signs or systemic warning signs.",
-              "A change in urine color, cloudiness, or odor alone does not indicate urinary tract infection and may reflect mild dehydration, dietary changes, or medication effects; instead initiate active monitoring with vital-sign checks, hydration support, medication review, and evaluation of alternative causes.",
-              "Warning signs that prevent routine observation alone and warrant prompt evaluation for infectious and noninfectious causes include fever, rigors or chills, unstable vital signs, or new-onset clear-cut delirium."
+              "E. coli causes 75% to 95% of asymptomatic and symptomatic infections in ambulatory older women; other Enterobacteriaceae (Klebsiella pneumoniae, Proteus mirabilis) and Enterococcus are occasional, Pseudomonas aeruginosa and group B and D streptococci rare (p1707).",
+              "Over 95% of uncomplicated UTIs are due to a single organism, so skin flora usually mean contamination, especially when several organisms grow (p1707).",
+              "Risk factors for non-E. coli UTI in the community: male sex, a severe presentation (symptoms for more than 7 days, fever, nausea or vomiting, flank pain), UTI in the past 12 months, diabetes, previous trimethoprim-sulfamethoxazole (TMP-SMX) failure, and functional or anatomical abnormalities (p1707)."
             ]
           },
           {
-            "title": "Loeb minimum criteria to initiate antibiotics vs surveillance criteria (p1705–1706)",
+            "title": "Long-term care and resistance (p1707)",
             "items": [
-              "Without an indwelling catheter (Loeb clinical criteria): acute dysuria alone, OR fever (temperature 37.8 °C or higher, or a rise of 1.3 °C or more over baseline) plus at least 1 new or worsening symptom of urgency, frequency, gross hematuria, suprapubic tenderness, costovertebral angle (CVA) tenderness, or urinary incontinence.",
-              "With an indwelling catheter (Loeb clinical criteria): at least 1 of fever, rigors, new-onset delirium, or costovertebral angle tenderness.",
-              "Distinguish framework purpose: original and revised McGeer criteria (Table 106-3) serve nursing-home infection surveillance rather than clinical prescribing, whereas Loeb criteria guide clinical antibiotic initiation; newer tools include the Agency for Healthcare Research and Quality (AHRQ) algorithm, Improving Outcomes of UTI (IOU) consensus, and Delphi criteria."
+              "In long-term care facility (LTCF) residents E. coli is still the most frequent isolate, followed by Proteus, Klebsiella, Enterococcus, Staphylococcus and Pseudomonas; Acinetobacter, Candida and methicillin-resistant S. aureus (MRSA) are less common (p1707).",
+              "With MRSA in the urine of an older adult, consider staphylococcal bacteremia as a potential source; polymicrobial bacteriuria, commoner with a chronic catheter, is found in 10% to 25% of bacteriuric residents, a minority (p1707).",
+              "In US National Healthcare Safety Network (NHSN) data from 243 nursing homes (2013–2017), E. coli caused 41%, Proteus 14% and Klebsiella 13% of UTIs; 36% involved a resistant pathogen, and E. coli resistance was 50% to fluoroquinolones and 20% to extended-spectrum cephalosporins (p1707)."
             ]
           }
         ],
-        "note": "Original and revised McGeer criteria (Table 106-3, p1705) are for nursing-home surveillance, not clinical antibiotic decisions. When criteria and warning signs are absent, use active monitoring: hydration, medication review (eg, diuretics, antipsychotics), repeated assessments, and physician-notification triggers (p1705, p1712).",
-        "source": "Hazzard 8e, Table 106-4, p1705–1706, 1712",
-        "tested": {
-          "sitting": "2026-Jun",
-          "number": 84,
-          "questionId": "mcq-f7b82a0ad50cab63832650a2"
-        },
-        "revisionGroup": "Whom to test"
+        "note": "Mixed growth is unusual in uncomplicated UTI and a minority finding even with a chronic catheter (p1707).",
+        "source": "Hazzard 8e, p1702, 1707",
+        "tested": [
+          {
+            "sitting": "2023-Jun-Basic",
+            "number": 126,
+            "questionId": "mcq-d4b7c6cbda3fa63a7b531e1f"
+          }
+        ],
+        "revisionGroup": "Organisms and resistance"
       },
       {
-        "title": "Oral UTI regimens & complicated-UTI exclusions",
-        "mnemonic": "Simple: Nitro 5d (avoid CrCl <30), TMP/SMX 3d (<20% resist), Fosfo 3g ×1; Complicated: NO Nitro/Fosfo — FQ 5–7d (parenteral first if >10% resist); Men simple: 7d if better by 72h",
-        "page": "1708–1717",
+        "title": "Acute simple cystitis: first-line and second-line drugs, renal limits, duration, complicating factors and men",
+        "mnemonic": "Nitrofurantoin 100 mg twice daily 5 days (avoid if CrCl below 30); TMP-SMX 160/800 mg twice daily 3 days (not if local resistance above 20%); fosfomycin 3 g once (reserve); Table 106-6 doses assume CrCl above 60; fluoroquinolones second-line; under 7 days works; complicating factors: 7 days if better within 72 h, 10–14 if slow; men: 7 days if better within 72 h",
+        "page": "1707–1711",
         "groups": [
           {
-            "title": "Acute simple cystitis — first-line oral regimens (p1708–1709)",
+            "title": "First-line drugs (p1708–1709, Table 106-6)",
             "items": [
-              "Nitrofurantoin monohydrate/macrocrystals 100 mg orally twice daily for 5 days (assuming creatinine clearance [CrCl] above 60 mL/min in Table 106-6); avoid if CrCl is below 30 mL/min and avoid long-term suppressive use (AGS Beers Criteria warn of pulmonary, hepatic, and peripheral neuropathy toxicity).",
-              "Trimethoprim-sulfamethoxazole (TMP/SMX) 160/800 mg orally twice daily for 3 days (printed as 800/160 mg in Table 106-6); avoid empiric use when local uropathogen resistance exceeds 20%. Monitor closely for warfarin interaction (most PALTC residents require at least 50% warfarin dose reduction for the entire course), sulfonylurea hypoglycemia, and serum creatinine rise; current practice (not the book): hyperkalemia risk with ACE inhibitors, ARBs and ARNIs.",
-              "Fosfomycin 3 g as a single oral dose is generally reserved for highly resistant lower-tract pathogens (such as extended-spectrum beta-lactamase [ESBL] producers or vancomycin-resistant enterococci [VRE]) or when other first-line agents cannot be used (current practice, not the book: for ESBL cystitis IDSA 2026 prefers nitrofurantoin, TMP/SMX, pivmecillinam, gepotidacin, sulopenem or a single aminoglycoside dose, keeping oral fosfomycin as an alternative for ESBL-producing E. coli only); second-line oral options for simple cystitis are amoxicillin-clavulanate 500/125 mg twice daily, cefpodoxime 100 mg twice daily, or cefixime 400 mg orally, each for 5 to 7 days."
+              "Culture before treating older adults, who more often carry multidrug-resistant organisms (MDROs); first-line: nitrofurantoin monohydrate/macrocrystals 100 mg twice daily for 5 days, or TMP-SMX 160/800 mg twice daily for 3 days (printed 800/160 mg in Table 106-6) (p1708).",
+              "Avoid empirical TMP-SMX when local uropathogen resistance exceeds 20%; choose from prior cultures where possible (three-quarters of regimens chosen from susceptibilities in the preceding 6 to 24 months covered the new UTI, against one-third when the drug was inactive against the earlier pathogen) (p1708).",
+              "Nitrofurantoin is on the AGS Beers Criteria (pulmonary toxicity, hepatotoxicity, peripheral neuropathy, especially with long-term use): avoid it when creatinine clearance (CrCl) is below 30 mL/min and for long-term suppression; E. coli resistance stays low (below 10%), and it remains a good option at a CrCl of 30 mL/min or more (p1708–1709); Harrison 22e (p1093) and the 2023 Beers Criteria use the same limit, while US product labeling still lists a CrCl under 60 mL/min as a contraindication.",
+              "Fosfomycin 3 g as a single oral dose is an acceptable alternative, generally reserved for highly resistant pathogens (extended-spectrum β-lactamase [ESBL] producers, vancomycin-resistant enterococci) or when other first-line drugs cannot be used; not for complicated UTI; for courses longer than 3 days, doses are repeated every 2 to 3 days (p1708–1709); in one randomized trial in E. coli cystitis, single-dose fosfomycin had lower clinical success than 5 days of nitrofurantoin (58% vs 70%; IDSA guidance, 2026).",
+              "Current practice (not the book): for ESBL-producing Enterobacterales cystitis, IDSA (2026) prefers nitrofurantoin, TMP-SMX, pivmecillinam, gepotidacin, sulopenem or a single aminoglycoside dose, keeping oral fosfomycin as an alternative for ESBL-producing E. coli only."
             ]
           },
           {
-            "title": "Complicated UTI / pyelonephritis rules (p1709–1711)",
+            "title": "Interactions and renal dosing (p1709, 1711)",
             "items": [
-              "Neither nitrofurantoin nor oral fosfomycin should be used for complicated UTI or pyelonephritis because both achieve inadequate renal parenchymal tissue penetration.",
-              "Hospitalize patients with complicated UTI who have severe symptoms (such as persistent vomiting impairing oral absorption), suspected sepsis, uncertain diagnosis, ongoing urinary tract obstruction (which requires source control), or significant frailty; initial parenteral options include intravenous ceftriaxone or ertapenem (aminoglycosides are generally avoided due to toxicity, although the risk is very low when limited to 48 to 72 hours).",
-              "Fluoroquinolones (ciprofloxacin 500 mg orally twice daily for 5 to 7 days in Table 106-6) are the only oral antibiotics recommended for empiric complicated UTI; give an initial long-acting parenteral dose first if local fluoroquinolone resistance exceeds 10% or when using oral TMP/SMX (160/800 mg twice daily for 7 to 14 days) or oral beta-lactams (10 to 14 days, less effective). Avoid fluoroquinolones as first-line therapy for simple cystitis because of tendon rupture, neuropathy, dysglycemia, aortic aneurysm, QT prolongation, and Clostridioides difficile risks."
+              "TMP-SMX raises the international normalized ratio (INR) with warfarin (close INR monitoring; in most cases the warfarin dose has to be reduced by at least 50% for the whole course), increases hypoglycemia with sulfonylureas, and can raise serum creatinine (p1709, 1711).",
+              "Current practice (not the book): TMP-SMX increases hyperkalemia risk with angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs) and angiotensin receptor–neprilysin inhibitors (ARNIs), especially with impaired kidney function; avoid the warfarin combination when possible and, if used, monitor the INR closely (AGS Beers Criteria, 2023).",
+              "Table 106-6 doses assume a CrCl above 60 mL/min (p1709); current practice (not the book): ciprofloxacin doses typically need reduction below a CrCl of 30 mL/min (the US label gives 250 to 500 mg every 12 hours at 30 to 50 and every 18 hours at 5 to 29), reduce TMP-SMX at 15 to 29 mL/min and avoid it below 15 mL/min, and avoid nitrofurantoin below 30 mL/min (AGS Beers Criteria, 2023, Table 6)."
             ]
           },
           {
-            "title": "Choosing and timing therapy (p1708–1712)",
+            "title": "Second-line drugs and fluoroquinolones (p1709)",
             "items": [
-              "Base empiric choice on prior cultures (in one study, adequate coverage three-quarters of the time vs one-third when the chosen antibiotic was not effective against previously identified pathogens) or local resistance; nitrofurantoin is on Beers (pulmonary, hepatic, neuropathy with long-term use)",
-              "Second-line oral regimens for acute simple cystitis: amoxicillin-clavulanate 500/125 mg twice daily for 5 to 7 days, cefpodoxime 100 mg twice daily for 5 to 7 days, or cefixime 400 mg orally for 5 to 7 days. Fluoroquinolones are no longer first-line for simple cystitis because of QT prolongation, tendon rupture, dysglycemia, aortic aneurysm, peripheral neuropathy, and central nervous system (CNS) side effects",
-              "Short courses (fewer than 7 days) work as well as longer courses for acute simple cystitis in older women: in a randomized trial of ciprofloxacin for 3 days compared with 7 days, cure rates were similar with fewer adverse events. 10 to 14 days is reasonable for delayed response or bacteremia; for complicated urinary tract infection (UTI), treat with a fluoroquinolone (FQ) for 5 to 7 days, trimethoprim-sulfamethoxazole (TMP/SMX) for 7 to 14 days, or oral beta-lactams for 10 to 14 days",
-              "When giving trimethoprim-sulfamethoxazole (TMP/SMX) with warfarin, monitor the international normalized ratio (INR) closely because most patients need the warfarin dose reduced by at least 50% for the entire course. Aminoglycosides are usually avoided for the initial parenteral dose because of toxicity (risk is very low when limited to 48 to 72 hours)"
+              "Second-line: amoxicillin–clavulanate 500/125 mg twice daily, cefpodoxime 100 mg twice daily, or cefixime 400 mg, each for 5 to 7 days (p1709).",
+              "Fluoroquinolones are no longer first-line for simple cystitis because of resistance and serious side effects (QT prolongation, tendon rupture, hypoglycemia and hyperglycemia, aortic aneurysm rupture or dissection, peripheral neuropathy, other central nervous system effects, C. difficile colitis); ciprofloxacin 250 mg twice daily for 3 days remains a second-line option (p1709); the US Food and Drug Administration (FDA) advises against fluoroquinolones for uncomplicated cystitis when other options exist (Harrison 22e, p1093).",
+              "Current practice (not the book): pivmecillinam was approved in the US for cystitis in 2024; it often retains activity against multidrug-resistant E. coli, including some ESBL producers, and is not used for pyelonephritis (Harrison 22e, pp1093–1094)."
             ]
           },
           {
-            "title": "Prevention, catheter stewardship & end-of-life care (p1713–1717)",
+            "title": "Duration, complicating factors and men (p1709–1711, Table 106-7)",
             "items": [
-              "Nonantibiotic prevention of recurrent UTI in older women: topical vaginal estrogen (trials studied 0.5 mg estriol cream — reducing UTI rates from 5.9 to 0.5 episodes per patient-year — and 2 mg estradiol ring) is recommended for consideration after weighing estrogen-dependent cancer risk; cranberry evidence is conflicting (PALTC consensus does not support routine cranberry prophylaxis; LTC capsule study used 36 to 108 mg proanthocyanidins with only a trend in bacteriuria/pyuria), and evidence for methenamine salts, probiotics, vitamin C, and D-mannose was uncertain in the chapter.",
-              "Antibiotic prophylaxis is seldom indicated; it may be considered for burdensome, documented, resolved recurrent symptomatic UTIs or with an uncorrectable genitourinary abnormality or persistent infected stones, weighing antimicrobial resistance and C. difficile risk. Prevent catheter-associated UTI (CAUTI) by avoiding unnecessary catheters, maintaining closed drainage below bladder level, removing promptly when no longer indicated, and avoiding routine irrigation or fixed-interval catheter replacement.",
-              "At the end of life, align UTI testing and therapy with comfort goals: treat distressing dysuria when burdens match goals, but avoid invasive sampling or intravenous access in advanced dementia when nonspecific symptoms cannot be attributed to UTI."
+              "A course shorter than 7 days works as well as 7 days or more for acute simple cystitis in older adults, with fewer side effects: 3 versus 7 days of ciprofloxacin in older women gave similar cure, reinfection and relapse rates, with significantly fewer adverse events on 3 days (p1709–1710).",
+              "Table 106-7 factors that predispose to failure or complications: ongoing obstruction, instrumentation (catheter, stent, nephrostomy), impaired voiding (neurogenic bladder, cystocele, reflux), metabolic disease (renal failure with CrCl below 30 mL/min, diabetes) and immunocompromise (renal transplant) (p1710).",
+              "With such factors, 7 days is adequate for most who respond promptly (within 72 hours), and 10 to 14 days is reasonable for a delayed response or a more complicated infection such as bacteremia (p1710).",
+              "Men can have acute simple cystitis, with the same first-line drugs; look carefully for extension beyond the bladder; for most older men, 7 days is adequate if they respond within 72 hours (p1710–1711); Harrison: 7 days for true uncomplicated cystitis in afebrile men, shorter courses not adequately studied in men, and a urine culture in every male UTI (Harrison 22e, pp1089, 1093).",
+              "Suspect prostatitis, which needs a longer course, with recurrent cystitis, fever, or pelvic or perineal pain (Table 106-7, p1710); acute bacterial prostatitis is treated for at least 2 and up to 4 weeks with a fluoroquinolone or TMP-SMX (Harrison 22e, p1094)."
             ]
           }
         ],
-        "note": "In most older men with bladder-confined simple cystitis, 7 days suffices if symptoms respond promptly within 72 hours (p1710–1711).",
-        "source": "Hazzard 8e, Tables 106-6 and 106-7, Figures 106-2 and 106-3, p1708–1717",
-        "tested": {
-          "sitting": "2025-Jun",
-          "number": 12,
-          "questionId": "mcq-60d358f39722f9df5a3990cc"
-        },
-        "revisionGroup": "Treating simple cystitis",
-        "revisionRepeats": [
-          "2.1"
-        ]
+        "note": "Nitrofurantoin and fosfomycin do not reach renal tissue, so neither treats complicated UTI or pyelonephritis (p1711).",
+        "source": "Hazzard 8e, Tables 106-6 and 106-7, p1707–1711; Harrison 22e, pp1089, 1093–1094; AGS Beers Criteria, 2023; IDSA guidance on antimicrobial-resistant gram-negative infections, 2026",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 12,
+            "questionId": "mcq-60d358f39722f9df5a3990cc"
+          },
+          {
+            "sitting": "2020",
+            "number": 46,
+            "questionId": "mcq-c2587af5add4e2fcc0bfd570"
+          },
+          {
+            "sitting": "2021-Dec",
+            "number": 88,
+            "questionId": "mcq-ae154a823b266b763176fd45"
+          }
+        ],
+        "revisionGroup": "Treating simple cystitis"
+      },
+      {
+        "title": "Complicated UTI and pyelonephritis: when to admit, parenteral first, and which oral drugs",
+        "mnemonic": "Admit for persistent vomiting, suspected sepsis, uncertain diagnosis, obstruction or significant frailty; no nitrofurantoin or fosfomycin; the book's only empirical oral drug is a fluoroquinolone, not where resistance exceeds 10% without a first long-acting parenteral dose (ceftriaxone, ertapenem); book durations: fluoroquinolone 5–7 days, TMP-SMX 7–14, oral beta-lactam 10–14; IDSA 2025: 5–7 days fluoroquinolone or 7 days other if improving",
+        "page": "1709–1712",
+        "groups": [
+          {
+            "title": "Where to treat (p1711)",
+            "items": [
+              "Age over 60 has been described as a relative indication for admission with pyelonephritis, but outpatient care is likely as safe for mild to moderate illness with support and clinical stability; admit older adults with complicated UTI who have severe symptoms (such as persistent vomiting), suspected sepsis, an uncertain diagnosis, urinary obstruction or significant frailty (p1711)."
+            ]
+          },
+          {
+            "title": "Drug choice (p1709, 1711, Table 106-6)",
+            "items": [
+              "Nitrofurantoin and fosfomycin should not be used for complicated UTI because of inadequate renal penetration (p1711).",
+              "In the book, fluoroquinolones are the only oral antibiotics recommended for empirical treatment of complicated UTI (ciprofloxacin 500 mg twice daily for 5 to 7 days); avoid empirical use where local resistance exceeds 10%, with high MDRO risk or with adverse-event risk, and give an initial long-acting parenteral dose (ceftriaxone, ertapenem) first where resistance exceeds 10% or before any other empirical oral drug such as TMP-SMX (160/800 mg twice daily for up to 14 days) (p1709, 1711).",
+              "Oral beta-lactams are usually less effective than fluoroquinolones and TMP-SMX and should be avoided when other options exist (amoxicillin–clavulanate 875 mg twice daily for 10 to 14 days only after parenteral therapy); aminoglycosides are usually avoided for the first parenteral dose because of toxicity, although the risk is very low when limited to 48 to 72 hours (p1709, 1711).",
+              "Table 106-6 doses assume a creatinine clearance (CrCl) above 60 mL/min (p1709); current practice (not the book): ciprofloxacin doses typically need reduction below a CrCl of 30 mL/min, so 500 mg twice daily is the ceiling at 30 to 50 mL/min (US label), reduce TMP-SMX at 15 to 29 mL/min and avoid it below 15 mL/min (AGS Beers Criteria, 2023, Table 6).",
+              "With dysuria plus fever, persistent vomiting and hemodynamic compromise, start a parenteral agent such as intravenous ceftriaxone (or ertapenem), then narrow or switch to oral treatment by susceptibility and response (p1711)."
+            ]
+          },
+          {
+            "title": "Duration and current practice (p1712)",
+            "items": [
+              "When treating complicated UTI, fluoroquinolones are usually given for 5 to 7 days, TMP-SMX for 7 to 14 days and oral beta-lactams for 10 to 14 days (p1712).",
+              "Current practice (not the book): choose empirical therapy by severity, prior cultures, fluoroquinolone exposure in the past 12 months and patient risks; without sepsis, third- or fourth-generation cephalosporins, piperacillin-tazobactam or fluoroquinolones, with other oral agents (TMP-SMX, amoxicillin–clavulanate, first- or second-generation cephalosporins) less well studied but appropriate in select settings (IDSA complicated UTI guideline, 2025).",
+              "Current practice (not the book): for patients improving on effective therapy, 5 to 7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone rather than 10 to 14 days, counted from the first effective dose, and 7 rather than 14 days with gram-negative bacteremia (IDSA complicated UTI guideline, 2025)."
+            ]
+          }
+        ],
+        "note": "Tachycardia and renal dysfunction are not in the chapter's list of signs of complicated UTI, but with fever and vomiting they point the same way (p1700, 1711).",
+        "source": "Hazzard 8e, Table 106-6, p1709–1712; AGS Beers Criteria, 2023; IDSA complicated UTI guideline, 2025",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 12,
+            "questionId": "mcq-60d358f39722f9df5a3990cc"
+          }
+        ],
+        "revisionGroup": "Treating complicated UTI"
+      },
+      {
+        "title": "Postacute and long-term care residents: treatment, warning signs, Figure 106-2 and duration",
+        "mnemonic": "Higher resistance: know the local antibiogram; dose by GFR; TMP-SMX with warfarin: cut warfarin by at least 50%; SHEA: evaluate fever, hypothermia, hypotension, hyperglycemia, unequivocal delirium, not a fall, functional decline or anorexia; AMDA: no criteria and no warning signs = active monitoring; simple cystitis fewer than 7 days",
+        "page": "1711–1712",
+        "groups": [
+          {
+            "title": "What changes in PALTC (p1711–1712)",
+            "items": [
+              "Resistance is much higher than in the community, so know local resistance rates and adjust to culture results; larger volume of distribution and lower renal clearance call for dosing by the glomerular filtration rate (GFR) (p1711).",
+              "Check every drug interaction: TMP-SMX and many other antibiotics interact with anticoagulants, so monitor the INR closely with warfarin and in most cases reduce the warfarin dose by at least 50% for the whole course (p1711); current practice (not the book): avoid the combination when possible (AGS Beers Criteria, 2023).",
+              "AMDA recommends standard clinical algorithms (Table 106-4) to decide on antibiotics; with no head-to-head comparison, each facility should choose the one closest to its practice; the AHRQ tool is built into an SBAR (situation–background–assessment–recommendation) communication format (p1711–1712)."
+            ]
+          },
+          {
+            "title": "Warning signs and Figure 106-2 (p1712)",
+            "items": [
+              "SHEA guidance: evaluate residents with fever, hypothermia, hypotension, hyperglycemia and/or unequivocal delirium for infection (and for noninfectious causes); do not evaluate for infection for a fall, functional decline or anorexia; identify delirium with the Confusion Assessment Method (CAM) (p1712).",
+              "AMDA: do not start empirical UTI treatment when clinical criteria are not met and there are no warning signs (fever, rigors or chills, unstable vital signs, new-onset clear-cut delirium); use active monitoring, and improvement with hydration and supportive care removes the need to treat (p1712).",
+              "Figure 106-2: warning signs and a UTI-consistent picture: cultures, then empirical broad-spectrum treatment adjusted to results; criteria met without warning signs: cultures and treatment guided by previous organisms or the antibiogram; neither: active monitoring, testing only if symptoms persist, and if a short course does not resolve them, UTI is unlikely (p1712)."
+            ]
+          },
+          {
+            "title": "Duration (p1712)",
+            "items": [
+              "AMDA recommends fewer than 7 days for residents with acute simple cystitis who are not severely ill and not at high risk of complications; 7 days for most at higher risk or with complicated UTI who respond within 72 hours; 10 to 14 days for severe illness such as bacteremia or a delayed response (p1712)."
+            ]
+          }
+        ],
+        "note": "Once delirium has been excluded, further evaluation for infection is not needed unless more specific signs are present (p1712).",
+        "source": "Hazzard 8e, Figure 106-2, p1711–1712",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 84,
+            "questionId": "mcq-f7b82a0ad50cab63832650a2"
+          }
+        ],
+        "revisionGroup": "Treating complicated UTI"
+      },
+      {
+        "title": "Preventing recurrent UTI: cranberry, vaginal estrogen, suppressive antibiotics and other agents",
+        "mnemonic": "Cranberry: conflicting in the book (pooled RR 0.74 in healthy women at risk; AMDA does not support it in PALTC), beneficial in recurrent UTI in a newer Cochrane review; vaginal estrogen: consider (estriol 0.5 vs placebo 5.9 episodes per patient-year); suppressive antibiotics: seldom (harms: HR 1.31 to 1.62); methenamine: non-inferior to antibiotic prophylaxis in women (2022); D-mannose: no benefit (2024)",
+        "page": "1713–1714",
+        "groups": [
+          {
+            "title": "Cranberry and vaginal estrogen (p1713)",
+            "items": [
+              "Cranberry proanthocyanidin (PAC) is thought to block adherence of P-fimbriated E. coli; a Cochrane review found no significant evidence of prevention in women; capsules with 36 to 108 mg of PAC showed only a trend toward less bacteriuria plus pyuria in LTC residents; a meta-analysis of seven RCTs in healthy women at risk found a 26% reduction (pooled RR 0.74; 95% CI 0.55–0.98) (p1713).",
+              "Urology guidelines say clinicians may offer cranberry prophylaxis, but the AMDA consensus for PALTC found that current evidence does not support cranberry products for prevention (p1713).",
+              "Vaginal estrogen (0.5 mg estriol cream; 2 mg estradiol ring) significantly reduced UTI in each RCT (RR 0.25 and 0.64), though the pooled effect was not significant (RR 0.42; 95% CI 0.16–1.10); in the estriol trial there were 0.5 UTI episodes per patient-year with estriol vs 5.9 with placebo (p1713).",
+              "Most experts, urology guidelines and AMDA recommend considering vaginal estrogen for recurrent UTI in older women; it has not been shown to increase estrogen-dependent cancer, but coordinate with the oncologist when there is a personal history or high risk (p1713); oral estrogen should not be used to prevent UTI (Harrison 22e, p1088).",
+              "Current practice (not the book): a more recent Cochrane review found a significant benefit of cranberry products for adult women and children with recurrent UTI; the best product and dose are unclear (Harrison 22e, p1095)."
+            ]
+          },
+          {
+            "title": "Suppressive antibiotics and other agents (p1713–1714)",
+            "items": [
+              "Prolonged suppressive antibiotics should generally be avoided; consider them only for persistent or recurrent morbidity from UTI (uncorrectable genitourinary abnormality with recurrent invasive infection, infected stones, prostatic source, chronic renal failure), weighing C. difficile, MDROs and other adverse effects (p1713).",
+              "In a matched cohort of older adults, prophylaxis for at least 30 days was associated with more emergency visits or admissions for UTI or sepsis (hazard ratio [HR] 1.33), resistance (HR 1.31), C. difficile infection (HR 1.56) and adverse events (HR 1.62); AMDA argues against long-term prophylaxis in PALTC (p1713–1714).",
+              "Methenamine salts, probiotics, ascorbic acid and D-mannose have uncertain benefit: a 2019 structured review in women aged 45 or older found too little evidence for or against them (p1714).",
+              "Current practice (not the book): in women aged 18 or older with recurrent UTI, methenamine hippurate was non-inferior to daily low-dose antibiotic prophylaxis (1.38 vs 0.89 antibiotic-treated UTIs per person-year, methenamine first; ALTAR trial, 2022), and daily D-mannose 2 g did not reduce medically attended suspected UTI (51.0% vs 55.7% with placebo; 2024 trial); evidence in frail older adults is limited."
+            ]
+          }
+        ],
+        "note": "A fall in bacteria or white cells in the urine is not the same as fewer symptomatic infections (p1713).",
+        "source": "Hazzard 8e, p1713–1714; Harrison 22e, pp1088, 1095; ALTAR trial, 2022; D-mannose trial, 2024",
+        "revisionGroup": "Prevention, stewardship and end of life"
+      },
+      {
+        "title": "Preventing catheter-associated UTI",
+        "mnemonic": "Avoid the catheter, remove it as soon as possible; aseptic insertion, smallest catheter, closed system, bag below the bladder, no routine irrigation, no fixed-interval changes; coated catheters: no significant CAUTI benefit; nursing-home bundles 6.42 to 3.33 per 1,000 catheter-days",
+        "page": "1714",
+        "groups": [
+          {
+            "title": "Catheter care (p1714)",
+            "items": [
+              "The most effective prevention is to avoid catheterization and to remove an indicated catheter as soon as possible (p1714).",
+              "The 2009 guideline of the CDC (Centers for Disease Control and Prevention) Healthcare Infection Control Practices Advisory Committee: aseptic insertion by trained staff, the smallest diameter possible, hand washing, a closed system, no irrigation unless obstruction is anticipated, the bag below the bladder and good hydration; change catheters and bags for infection, obstruction or a breached system, not at fixed intervals (p1714).",
+              "Antimicrobial-coated catheters delay colonization, but an RCT of two antibiotic-coated catheters found no significant benefit for CAUTI; computerized decision support shortened catheter use and reduced CAUTI in hospitals (p1714)."
+            ]
+          },
+          {
+            "title": "Nursing homes (p1714)",
+            "items": [
+              "Among 228 long-stay residents with a catheter, 86% had a documented indication, and 99% of those had an appropriate one (retention 83%, pressure ulcer 21%, hospice 10%, intake and output measurement 6%) (p1714).",
+              "Technical plus socioadaptive bundles cut CAUTI in 404 community nursing homes from 6.42 to 3.33 per 1,000 catheter-days (incidence rate ratio 0.46) but not significantly in US Veterans Affairs homes with a lower baseline (incidence rate ratio 0.99), so check the baseline rate first (p1714)."
+            ]
+          }
+        ],
+        "note": "Replace a catheter only if it is still indicated (p1714).",
+        "source": "Hazzard 8e, p1714",
+        "revisionGroup": "Catheter-associated UTI"
+      },
+      {
+        "title": "Outcomes, antibiotic resistance, stewardship and care near the end of life",
+        "mnemonic": "CAUTI mortality 19% vs 11% without a catheter; bacteremic UTI 14% to 33%; after an antibiotic for UTI, over 4 times the odds of a resistant organism at 1 month, lasting up to 12 months; CDC core elements: 7 for hospitals and nursing homes, 4 outpatient; hospice alone does not bar treatment",
+        "page": "1714–1717",
+        "groups": [
+          {
+            "title": "Outcomes and resistance (p1714–1715)",
+            "items": [
+              "In hospitalized adults aged 65 or older, CAUTI was associated with significantly higher mortality than UTI without a catheter (19% vs 11%); mortality in bacteremic UTI has been described at 14% to 33%, though better than bacteremia from other sources (p1715).",
+              "Adults given an antibiotic for UTI are over four times more likely to develop a resistant organism within 1 month, and resistance persists for up to 12 months in many (p1715).",
+              "In five Connecticut nursing homes, 26% of urinary isolates were resistant to TMP-SMX, 40% to fluoroquinolones and 25% to cefazolin; nearly 60% of E. coli were fluoroquinolone-resistant, while 93% of E. coli were susceptible to nitrofurantoin (68% of all organisms) (p1715)."
+            ]
+          },
+          {
+            "title": "Stewardship (p1715–1716, Figure 106-3)",
+            "items": [
+              "CDC core elements for hospitals and nursing homes: leadership commitment, accountability, pharmacy or drug expertise, action, tracking, reporting and education; for outpatient care: commitment, action for policy and practice, tracking and reporting, and education and expertise (p1715).",
+              "Match the intervention to the cause: a decision aid if antibiotics start without clinical criteria; facility guidance on regimens and durations if the problem is broad-spectrum or prolonged use (p1716).",
+              "In 25 nursing homes, a multifaceted stewardship program for uncomplicated cystitis lowered antibiotic use and treatment of unlikely cystitis without more hospitalizations or deaths, and lowered C. difficile infection (p1716)."
+            ]
+          },
+          {
+            "title": "End of life (p1716–1717)",
+            "items": [
+              "If a patient can report symptoms reliably and will live long enough to benefit, routine care is appropriate; hospice enrollment alone should not bar work-up and treatment; discuss side effects, resistance and monitoring (p1716–1717).",
+              "Treat distressing dysuria when the burdens fit the goals of care, even in hospice; when dementia or aphasia prevents a reliable history, learn the patient's wishes first; if the goal is comfort, deferring work-up and treating symptoms may be most appropriate, and invasive sampling or intravenous access in advanced dementia can impose burdens without clear benefit when symptoms cannot be attributed to UTI (p1716–1717)."
+            ]
+          }
+        ],
+        "note": "Bacteriuria is associated with significant morbidity, often from antibiotic use itself (p1714–1715).",
+        "source": "Hazzard 8e, Figure 106-3, p1714–1717",
+        "revisionGroup": "Prevention, stewardship and end of life"
       }
     ],
     "107s": [
