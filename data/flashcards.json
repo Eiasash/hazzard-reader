@@ -10471,32 +10471,6 @@
     "page": 689
   },
   {
-    "id": "ch47-study-recall-12",
-    "chapter": "47",
-    "front": "What proportion of nursing home residents respond to daytime prompted voiding, and how are responders identified?",
-    "back": "Between 25% and 40% of nursing home residents respond well to daytime prompted voiding, and responders are identified with a 3-day trial (p710, Table 47-10; p711).",
-    "questionIds": [],
-    "recallKeys": [
-      "47s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p710",
-    "page": 710
-  },
-  {
-    "id": "ch47-study-recall-13",
-    "chapter": "47",
-    "front": "What reduction in incontinence episode frequency is typical with bladder-relaxant drug therapy, and how long should a trial run before judging it a failure?",
-    "back": "Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-week trial should be undertaken when a new drug is prescribed (p711).",
-    "questionIds": [],
-    "recallKeys": [
-      "47s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p711",
-    "page": 711
-  },
-  {
     "id": "ch55-study-recall-7",
     "chapter": "55",
     "front": "What is the MIRE (monochromatic infrared energy) protocol, and how did sensation after treatment compare with placebo?",
@@ -22899,6 +22873,201 @@
     "fromRecall": true,
     "anchor": "p102",
     "page": 102
+  },
+  {
+    "id": "ch47-study-recall-1",
+    "chapter": "47",
+    "front": "What is the prevalence of urinary incontinence in community-dwelling older adults and nursing home residents?",
+    "back": "Among community-dwelling older adults, any urinary incontinence affects approximately 35% of women and 22% of men (daily incontinence affects about 12% of women and 5% of men), while prevalence among nursing home residents approaches 60% (p699).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p699",
+    "page": 699
+  },
+  {
+    "id": "ch47-study-recall-2",
+    "chapter": "47",
+    "front": "Which neural pathways govern bladder storage versus emptying?",
+    "back": "During storage, sympathetic (T11–L2) fibers relax the bladder dome via beta-adrenergic tone and parasympathetic inhibition while closing the bladder neck and urethra via alpha-adrenergic tone, and somatic (S2–S4) nerves maintain striated pelvic-floor and external sphincter tone; for emptying, sympathetic and somatic tone diminish while parasympathetic cholinergic (S2–S4) fibers contract the detrusor (p700).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p700",
+    "page": 700
+  },
+  {
+    "id": "ch47-study-recall-3",
+    "chapter": "47",
+    "front": "What are the normal bladder filling pressure, first urge volume, capacity, waking voiding interval, and flow duration?",
+    "back": "Normal filling pressure stays ≤15 cm H₂O, first urge generally occurs at 150 to 350 mL, normal bladder capacity is 300 to 600 mL, waking voiding typically occurs every 3 to 4 hours, and urine flow lasts <2 minutes (p701).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p701",
+    "page": 701
+  },
+  {
+    "id": "ch47-study-recall-4",
+    "chapter": "47",
+    "front": "How common are involuntary bladder contractions with aging, and what defines detrusor hyperactivity with impaired contractility (DHIC)?",
+    "back": "Involuntary contractions occur in 40% to 75% of older incontinent patients (and 5% to 10% of continent older women and up to one-third of older men with minimal or no symptoms); patients with DHIC have widespread detrusor muscle degeneration on biopsy and empty <1/3 of bladder volume during involuntary contractions on urodynamics (p701, p703).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p701",
+    "page": 701
+  },
+  {
+    "id": "ch47-study-recall-5",
+    "chapter": "47",
+    "front": "Which calcium and vascular disorders cause acute reversible urinary incontinence, and should asymptomatic bacteriuria be treated in nursing home residents with chronic incontinence?",
+    "back": "Hypercalcemia (not hypocalcemia) causes metabolic polyuria and venous insufficiency with edema (not peripheral arterial disease) drives nocturnal polyuria; asymptomatic bacteriuria (with or without pyuria) in clinically stable nursing home residents with chronic incontinence gains no benefit from antibiotics and should not be treated (p702, p705).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p702",
+    "page": 702
+  },
+  {
+    "id": "ch47-study-recall-6",
+    "chapter": "47",
+    "front": "How do ACE inhibitors, cholinesterase inhibitors, and antimuscarinics each worsen urinary continence?",
+    "back": "ACE inhibitors provoke a cough precipitating stress leakage (switch rather than adding an antimuscarinic); cholinesterase inhibitors (such as donepezil) increase cholinergic detrusor activity causing frequency and urgency; and antimuscarinics (such as oxybutynin) can cause urinary retention, overflow incontinence, and stool impaction, especially in men with BPH (p702–p703).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p702",
+    "page": 702
+  },
+  {
+    "id": "ch47-study-recall-7",
+    "chapter": "47",
+    "front": "How is the cough stress test performed, and what does delayed leakage indicate?",
+    "back": "It is most sensitive standing with a comfortably full bladder at roughly half-capacity (approximately 200 mL), coughing vigorously once (plus 3 additional coughs if negative); simultaneous leakage documents stress incontinence, whereas delayed leakage (for example, after 3 seconds) indicates a cough-induced detrusor contraction (p705).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p705",
+    "page": 705
+  },
+  {
+    "id": "ch47-study-recall-8",
+    "chapter": "47",
+    "front": "What are the postvoid residual (PVR) interpretation cutoffs and key specialist referral criteria?",
+    "back": "A PVR <100 mL without straining reflects adequate emptying, 100 to 200 mL is interpreted with symptoms, and >200 mL is abnormal (p707); refer for PVR ≥200 mL, difficulty passing a 14-French straight catheter, hematuria (≥3 RBC/HPF without infection), ≥2 symptomatic UTIs in 12 months, pelvic/urinary surgery or irradiation within 6 to 12 months, marked prolapse, suspected prostate cancer, or failed conservative/drug therapy (p708).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p707",
+    "page": 707
+  },
+  {
+    "id": "ch47-study-recall-9",
+    "chapter": "47",
+    "front": "What pelvic floor (Kegel) exercise regimen does Hazzard describe, and how are contractions timed for stress versus urgency leakage?",
+    "back": "One regimen is 3 sets daily of 15 contractions building holds from 3 to 10 seconds without a Valsalva maneuver (p709); use a single squeeze immediately before a cough, laugh, or sneeze for stress leakage and rapid serial contractions to abort detrusor contractions in urgency incontinence (p710).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p709",
+    "page": 709
+  },
+  {
+    "id": "ch47-study-recall-10",
+    "chapter": "47",
+    "front": "In postcatheter bladder retraining, is clamping required before removal, and what PVR thresholds guide monitoring and re-catheterization?",
+    "back": "Clamping is unnecessary; if retention or very low output (≤240 mL in 8 hours with adequate fluids) occurs, measure PVR every 6 to 8 hours until ≤200 mL, and insert a Foley catheter with another voiding trial in a few days if PVR exceeds 300 to 400 mL (p711).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p711",
+    "page": 711
+  },
+  {
+    "id": "ch47-study-recall-11",
+    "chapter": "47",
+    "front": "How do scheduled toileting, habit training, and prompted voiding differ?",
+    "back": "Scheduled toileting assists the patient at fixed intervals (usually every 2 to 3 hours daytime) regardless of urge; habit training adjusts a variable schedule to the patient's recorded voiding pattern; and prompted voiding checks wetness and prompts up to 3 times every 2 hours daytime, toileting on request with social praise and routine fluids (p710–p711).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p710",
+    "page": 710
+  },
+  {
+    "id": "ch47-study-recall-12",
+    "chapter": "47",
+    "front": "What proportion of nursing home residents respond to daytime prompted voiding, and how are responders identified?",
+    "back": "Between 25% and 40% of nursing home residents respond well to daytime prompted voiding, and responders are identified with a 3-day trial (p710–p711).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p710",
+    "page": 710
+  },
+  {
+    "id": "ch47-study-recall-13",
+    "chapter": "47",
+    "front": "What reduction in incontinence episode frequency is typical with bladder-relaxant drug therapy, and how long should a trial run before judging it a failure?",
+    "back": "Most studies suggest a 60% to 70% reduction in selected older adults; a 2- to 4-week trial should be undertaken when a new drug is prescribed (p711).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p711",
+    "page": 711
+  },
+  {
+    "id": "ch47-study-recall-14",
+    "chapter": "47",
+    "front": "How do mirabegron and vibegron differ in blood pressure, renal/hepatic dosing, and drug interactions, and how is trospium timed with meals?",
+    "back": "Mirabegron (25 to 50 mg daily) can raise blood pressure (current label: avoid if ≥180/110 mm Hg, cap at 25 mg for eGFR 15–29 or Child-Pugh B, avoid <15 or Child-Pugh C, moderate CYP2D6 inhibitor), whereas vibegron (75 mg daily) carries no hypertension warning and does not inhibit CYP2D6 but increases digoxin levels and may be crushed in applesauce; trospium (20 mg twice daily; 20 mg at bedtime if CrCl <30 mL/min) is taken on an empty stomach (>1 hour before a meal in Hazzard; at least 1 hour before meals per label) (p712, p714).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p712",
+    "page": 712
+  },
+  {
+    "id": "ch47-study-recall-15",
+    "chapter": "47",
+    "front": "What are the targets for intermittent catheterization, the removal interval for an external penile clamp, and the key behavioral rule for fecal incontinence in dependent patients?",
+    "back": "Intermittent straight catheterization is performed 2 to 4 or more times daily to keep residual volume generally <300 to 400 mL (p715); an external penile clamp must be removed every 2 hours (p716); and for fecal incontinence (coexisting in 30% to 50% of institutionalized patients with frequent UI), toilet functionally dependent patients regularly after meals to leverage the gastrocolic reflex (p716–p717).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p715",
+    "page": 715
   },
   {
     "id": "ch68-study-recall-1",
