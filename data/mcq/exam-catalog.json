@@ -26376,8 +26376,8 @@
       ],
       "explanation": "**Official answer:** A (IMA 2023-Jun Basic official answer key after appeals, Q105).\n\n**Official source:** הזארד 1829-1830.",
       "explanationIncomplete": true,
-      "chapter": "82",
-      "chapterTitle": "Aging of the Kidney",
+      "chapter": "ima-harrison-22e-ch247",
+      "chapterTitle": "Harrison 22e ch. 247 – Electrocardiography",
       "topic": 24,
       "mockEligible": false,
       "referenceSource": "IMA 2023-Jun Basic reference list, Q105",
@@ -26413,7 +26413,8 @@
           1270,
           1271
         ],
-        "bankChapter": "82"
+        "bankChapter": "ima-harrison-22e-ch247",
+        "bankChapterTitle": "Harrison 22e ch. 247 – Electrocardiography"
       }
     },
     "5099": {
