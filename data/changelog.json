@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v549",
+      "date": "2026-12-08",
+      "changes": [
+        "Surgical Quality and Outcomes: US registry risk multipliers removed from Study and Cram"
+      ]
+    },
+    {
       "version": "v548",
       "date": "2026-12-08",
       "changes": [
