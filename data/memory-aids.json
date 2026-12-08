@@ -5266,28 +5266,27 @@
     ],
     "18s": [
       {
-        "title": "Fragmentation, Risks & Policy Drivers in Transitions of Care",
-        "mnemonic": "30–50% Meds, 1/3 Pending Labs, 20–25% Readmit — Fragmentation Costs $25–45B",
+        "title": "Fragmentation, Adverse Outcomes & Rehospitalization Risk",
+        "mnemonic": "8 MDs/yr · 1/5 AE (3 wk) · 1/3 Pending Labs · 30–50% Med Errors · 20–25% 30-d Readmit",
         "page": "249–254",
         "groups": [
           {
-            "title": "Scope, System Fragmentation & Types of Transitions (p249–250, 252–254)",
+            "title": "System Fragmentation & Scope of Transitions (p249–250, 252–254)",
             "items": [
-              "Transitional care is a set of actions designed to ensure coordination and continuity of health care as patients transfer between different locations or different levels of care in the same location, requiring the entire interdisciplinary team.",
-              "Inadequate care coordination and management of transitions contribute to $25 to $45 billion in unnecessary US care costs from readmissions and other avoidable complications.",
-              "Payment structures incentivizing shorter hospital stays expanded postacute, subacute, hospice and rehab settings and single-site specialists (hospitalists, SNF specialists, EM physicians), leaving older adults to move across settings without a consistent accompanying provider.",
-              "Older adults with one or more chronic conditions see an average of 8 different physicians annually and frequently act as the only link between fragmented systems (Fig. 18-1).",
-              "Following hospitalization, approximately 25% of older adults are discharged to a different institution and 12% are discharged home with home health services. Transitions occur within acute care (emergency department to intensive care unit, or intensive care unit to medical unit), out of acute care (to a skilled nursing facility, community with or without home health services, or inpatient hospice, and from an acute rehabilitation hospital, long-term acute care hospital, or psychiatric hospital to any of these settings), and from nursing facilities (to community, emergency room, hospital, urgent care, primary care physician, or inpatient hospice; Table 18-3)."
+              "Transitional care is the set of interdisciplinary actions ensuring coordination and continuity as patients transfer between different locations or different levels of care within the same location.",
+              "Single-site specialization (hospitalists, emergency physicians, post-acute clinicians) and shorter hospital stays discharge patients sooner and more acutely ill without an accompanying clinician, opening responsibility gaps.",
+              "Older adults with ≥1 chronic condition see an average of 8 different physicians annually and frequently act as the sole link between fragmented acute, primary, specialty, and home services.",
+              "After hospitalization, ~25% of older adults discharge to another institution and ~12% discharge home with home health services. Transitions occur within acute care (ED→ICU, ICU→ward), out of acute care (to SNF, community with/without home health, or inpatient hospice; and from rehab/extended-care/psychiatric hospitals), and from nursing facilities (to community, ER, acute ward, urgent care, PCP, or inpatient hospice)."
             ]
           },
           {
-            "title": "Quantified Consequences & Rehospitalization Risk Factors (p250, 252–253)",
+            "title": "Quantified Harms & Rehospitalization Risk Factors (p250, 252–253)",
             "items": [
-              "Hospital discharge results in an adverse event for approximately 1 in 5 adult medical patients within 3 weeks of discharge, and more than half of all avoidable postdischarge events relate to poor communication among providers.",
-              "Approximately one-third of patients discharge with pending laboratory tests not communicated to the next care setting, and at least 10% of these could have led to actionable changes in care plans.",
-              "Posthospital medication errors and/or discrepancies occur in 30% to 50% of patients and may be the result of poor medication reconciliation or insufficient patient and caregiver education and support.",
-              "Rehospitalization within 30 days of discharge occurs in 20% to 25% of Medicare beneficiaries (nearly 20% of Medicare beneficiaries aged 65 and older, accounting for over $17 billion in annual spending); research suggests nearly half of these rehospitalizations could be avoided with better transitional care.",
-              "Older adults at increased risk for rehospitalization include those with ADL difficulty, socioeconomic disadvantage, depression, substance abuse disorders, prior hospitalization, treatment adherence or medication compliance difficulties, or cognitive impairment."
+              "~1 in 5 adult medical patients (19%; 66% ADEs) suffer an adverse event within 3 weeks of hospital discharge; >50% of avoidable postdischarge events stem from poor inter-provider communication.",
+              "~1/3 of patients discharge with uncommunicated pending laboratory tests, and ≥10% of those results could have led to actionable changes in care.",
+              "Posthospital medication errors and discrepancies occur in 30%–50% of patients and can cause avoidable rehospitalization, ED visits, and death.",
+              "30-day rehospitalization affects 20%–25% of older adults (19.6% at 30 d, 34.0% at 90 d; 50.2% of medical 30-day readmissions had no prior outpatient visit); Hazzard cites nearly half as potentially avoidable (systematic reviews / Ham's 8e: ~25%).",
+              "High-risk clinical predictors: ADL difficulty, socioeconomic disadvantage, depression, substance use disorders, prior hospitalization, adherence/medication compliance difficulties, and cognitive impairment."
             ]
           }
         ],
@@ -5298,124 +5297,132 @@
         ]
       },
       {
-        "title": "Postacute Care Continuum: Clinical Settings & Staffing",
-        "mnemonic": "Intensive rehab (frequent MD + multi-therapy) vs Skilled nursing (24h nursing, ADL deficits) vs Assisted living vs Hospice (nurse or physician available or on call 24/7; custodial care excluded outside the inpatient unit)",
-        "page": "251–253",
+        "title": "Post-Acute & Long-Term Care Clinical Continuum",
+        "mnemonic": "Match Staffing & Acuity: Complex Hospital (daily MD) → Intensive Rehab (≥3 h/d) → SNF (24h RN, 14–25 d) → Home/Hospice (no 24/7 custodial)",
+        "page": "251–252",
         "groups": [
           {
-            "title": "Clinical settings across postacute & long-term care (p251)",
+            "title": "Clinical Settings by Acuity, Staffing & Typical Stay (p251)",
             "items": [
-              "Extended complex hospital care: multidisciplinary care for medically complex patients (e.g., prolonged mechanical ventilation) with daily physician visits.",
-              "Inpatient rehabilitation: intensive multidisciplinary rehabilitation (RN, OT, PT, SLP, SW) typically for acute orthopedic or neurologic injury with frequent physician oversight.",
-              "Skilled nursing and institutional long-term care: 24-hour nursing support for patients with significant deficits in activities of daily living (ADLs) who require skilled nursing care or ongoing custodial nursing care.",
-              "Assisted living & hospice: assisted living offers group residential support with minimal on-site nursing; hospice provides palliative care at home or in an inpatient unit, with a nurse or physician available or on call around the clock. It excludes custodial care outside the inpatient unit.",
-              "For the Israeli rules, see [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) and [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing). For the Israeli rules, see [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing), [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02), and [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009)."
+              "Extended complex-care hospital: extended multidisciplinary care for medically complex patients (e.g., prolonged mechanical ventilation) with daily physician visits; typical stay ~27 days.",
+              "Intensive inpatient rehabilitation: intensive multidisciplinary therapy (RN, OT, PT, ST, SW; typically ≥3 h/day, 5 days/week) for acute orthopedic or neurologic injury with frequent physician oversight (≥3 days/week); typical stay ~12 days.",
+              "Skilled nursing facility (SNF): 24-hour nursing support for significant ADL deficits with limited therapy capacity, much higher patient-to-RN ratios than acute hospitals, intermittent physician visits, and typical post-acute stays of 14–25 days.",
+              "Institutional long-term care (nursing home): ongoing 24-hour supportive RN/CNA care for chronic physical or cognitive impairment above room and board; typical stay ~26 months.",
+              "Home health care & assisted living: home health delivers intermittent skilled visits (once daily or less) for homebound patients; assisted living offers group residential support with minimal licensed nursing (often no RN/MD on site; ~28 months)—neither provides continuous 24/7 skilled or custodial supervision.",
+              "Hospice / palliative care: symptom-focused care for terminally ill patients (expected survival ≤6 months; book p251 misprints <6 mo) at home or in an inpatient unit, with nursing/physician support on call 24/7; excludes custodial care outside an inpatient unit (~72 days)."
             ]
           }
         ],
-        "note": "Poorly matched postacute placement risks rehospitalization in both directions: under-resourced settings may lead to clinical deterioration or family loss of confidence, whereas overly intensive settings may lead to rapid step-down transfers and the attendant risks of an extra handoff (p252).",
+        "note": "Misplaced discharge raises rehospitalization risk in both directions: under-resourced settings risk clinical deterioration or family loss of confidence, while overly intensive settings occupy scarce beds and trigger rapid step-down transfer with another risky handoff (p252). See Israeli context for Israeli MoH rehab (4/2009), complex nursing (4/2010), chronic nursing code (20/2009, 8/2018), and 24/7 home hospice (30/2009) rules.",
         "revisionGroup": "Why transitions fail"
       },
       {
-        "title": "Core Pillars of High-Quality Transitional Care & Discharge Communication",
-        "mnemonic": "4 Pillars (Involve, Empower, Communicate, Reconcile) + 4 Tasks (Meds, Follow-up, Red Flags, Contacts)",
+        "title": "Core Transitional Care Pillars & Discharge Communication",
+        "mnemonic": "4 Pillars (Involve, Empower, Communicate, Reconcile) · 4 Tasks (Meds, Follow-up, Red Flags, Contacts)",
         "page": "252–257",
         "groups": [
           {
             "title": "Four Core Elements & Optimal vs Typical Care (p255–256)",
             "items": [
-              "Multicomponent interventions tailored to individual needs and integrated with both sending and receiving settings are likely most effective; elements of high-quality transitional care include, but are not limited to: (1) patient and caregiver involvement in care plan decisions, (2) patient and caregiver empowerment and preparation reinforced across repeated contacts, (3) timely, complete, accurate communication with clarification mechanisms, and (4) high-quality medication reconciliation.",
-              "High-quality discharge planning involves the patient and caregiver throughout hospitalization to verify acceptability and feasibility rather than simply finding any accepting nursing home to shorten length of stay (Table 18-5).",
-              "High-quality discharge education uses tailored, simple, consistent, goal-directed messaging over time (in-hospital and posthospital) with observed task performance and full caregiver engagement, rather than handing out an overwhelming paper binder on discharge day (Table 18-5).",
-              "High-quality postdischarge contact uses intensive, structured, evidence-based protocols (phone and/or home visit) addressing medication discrepancies, worsening symptoms, and follow-up adherence rather than routine 1–5 minute generic satisfaction calls (Table 18-5)."
+              "Multicomponent, tailored interventions integrated across sending and receiving teams are most effective: (1) early patient/caregiver involvement in care-plan decisions, (2) patient/caregiver empowerment reinforced over time, (3) timely, complete, accurate team communication with clarification channels, and (4) high-quality medication reconciliation.",
+              "Empowerment covers 4 domains reinforced across early postdischarge contacts: (1) medication management, (2) scheduled follow-up and active participation, (3) worsening signs (red flags) and prompt action, and (4) whom and how to contact.",
+              "Optimal vs typical care: engage patient/caregiver throughout admission for feasibility (not just any accepting facility); deliver simple, tailored, repeated teaching with observed task performance and full caregiver engagement (not a discharge-day paper binder); conduct structured evidence-based follow-up phone/home contacts (not 1–5 min generic satisfaction calls)."
             ]
           },
           {
-            "title": "Four Patient and Caregiver Empowerment Domains (p256)",
+            "title": "Discharge Summary Quality & Receiving-Nurse Essentials (p252–253, 256–257)",
             "items": [
-              "Medication management education and empowerment, ideally using in-person assessments or patient-/caregiver-led medication reconciliation techniques.",
-              "Ensuring adequate follow-up care is scheduled and that the patient and caregiver are prepared to participate actively.",
-              "Educating the patient and caregiver on signs of a worsening condition (red flags) and empowering them to act promptly.",
-              "Ensuring the patient and caregiver know exactly whom to contact with follow-up questions and how to reach them—reinforced across early postdischarge contacts per adult learning principles."
-            ]
-          },
-          {
-            "title": "Written & Verbal Team Communication and SNF Nurse Priorities (p252–253, 256–257)",
-            "items": [
-              "Hospital discharge summaries have no mandated standard format and routinely omit code status, diet, warfarin instructions, and pending laboratory tests; SNF nurses report receiving untimely, incomplete, inaccurate, or conflicting information that takes days to clarify.",
-              "Quality-improvement strategies include having a single provider familiar with the patient create and sign the summary, using a standardized template, soliciting interdisciplinary EMR (electronic medical record) input (e.g., dementia agitation or behaviors for staffing), conducting nurse-to-nurse verbal handoffs, and minimizing last-minute order changes (calling the receiving facility before transport when unavoidable, because SNFs lack on-site pharmacies and central supply).",
-              "Table 18-2 essential SNF handoff domains: contacts (unit, attending, specialists, RN, spouse or family, activated POA), history/hospital events/code status, complete medication list (name, dose, rationale, start and stop dates, last dose, signed hard-copy opioid scripts, psychiatric and opioid changes, withdrawals for side effects), allergies (drugs, food, latex), functional status (ADLs, dentures, glasses and hearing aids, mobility, equipment and fall risk), psychosocial and behavioral details (cognition, dementia behaviors, personal safety attendant, comforting and reorientation strategies), treatments (wound and PICC line care), elimination (incontinence, perineal skin, last BM and bowel meds, urinary catheter), nutrition (swallowing, eating devices, appetite, weight, dentures), scheduled follow-up appointments, pending or needed labs, and insurance."
+              "Discharge summaries routinely omit code status, diet, anticoagulation instructions, and pending labs; the traditional 30-day completion window is far too long (NICE NG27: send within 24 h and give patient a discharge-day copy).",
+              "Quality strategies: single familiar clinician authors/signs summary; standardized template; interdisciplinary EMR input (including dementia behaviors for staffing); verbal nurse-to-nurse handoff; minimize last-minute order changes and phone receiving SNF before transport when unavoidable (SNFs lack on-site pharmacies and central supply).",
+              "Essential SNF nurse handoff domains: contacts (unit, attending, specialists, RN, family, activated POA); hospital course & code status; complete drug list (dose, rationale, start/stop dates, last dose, signed hard-copy opioid scripts, psych/opioid changes, drugs stopped for side effects); allergies (drugs, food, latex); ADLs, dentures/glasses/hearing aids, mobility/equipment/fall risk; cognition, dementia behaviors, personal safety attendant, calming/reorientation strategies; wound & PICC care; continence, perineal skin, last BM & bowel meds, catheter; swallowing/diet/eating devices/weight; scheduled follow-up & pending/needed labs."
             ]
           }
         ],
-        "note": "Patients and caregivers may feel anxious when discharge occurs quickly or with little notice, overwhelmed by technical discharge documents written for PCPs, unsure what questions to ask, and unaware they are unprepared until a care failure occurs at the next setting (p252, 254–255, Table 18-4).",
+        "note": "Patients/caregivers often feel anxious after rushed discharges, overwhelmed by clinician-oriented jargon, unsure what questions to ask, and unaware they are unprepared until a care failure occurs at the next setting (p252, 254–255).",
         "revisionGroup": "Make the handoff usable",
         "revisionRepeats": [
           "2.2"
         ]
       },
       {
-        "title": "High-Quality Medication Reconciliation: 5 Steps & Preadmission History",
-        "mnemonic": "5 TJC Steps: Current, then Prescribed, then Compare, then Decide, then Communicate",
+        "title": "High-Quality Medication Reconciliation: 5 Steps & History",
+        "mnemonic": "5 Steps (Current → Prescribed → Compare → Decide → Communicate) · 3 Sources (Patient/Family, Records, Pharmacy)",
         "page": "257",
         "groups": [
           {
-            "title": "5-Step Medication Reconciliation Process & Scope (p257)",
+            "title": "5-Step Process & Scope Across All Settings (p257)",
             "items": [
-              "Structured medication reconciliation applies across all care transitions and settings (ambulatory, inpatient, emergency or urgent care, long-term care, and home care).",
-              "The process prevents adverse drug events by identifying and resolving discrepancies including omissions, additions, duplications, and frequency or dosing errors.",
-              "Five recommended steps (Table 18-6): (1) develop a list of current medications (medication history); (2) develop a list of medications to be prescribed; (3) compare the medications on the two lists; (4) make clinical decisions based on the comparison; and (5) communicate the new list to appropriate caregivers, the patient, and the next provider or team while documenting regimen changes in the medical chart."
+              "Applies across every transition and setting (ambulatory, inpatient, emergency/urgent care, long-term care, and home care) to catch omissions, additions, duplications, and frequency/dosing errors before ADEs occur.",
+              "Five steps: (1) develop list of current medications (medication history), (2) develop list of medications to be prescribed, (3) compare the two lists, (4) make clinical decisions on every discrepancy, and (5) communicate the unified list to patient, caregivers, and next care team while documenting changes.",
+              "Transition safety checks (WHO Medication Without Harm / Harrison 22e): explicitly document stop dates for temporary hospital drugs, hold parameters, required monitoring labs, and temporarily held chronic drugs needing outpatient reassessment."
             ]
           },
           {
-            "title": "Sources & Elements of the Preadmission Medication History (p257)",
+            "title": "3 Sources & Preadmission History Elements (p257)",
             "items": [
-              "Physicians, pharmacists, or nurses build the medication history via three complementary sources: (1) interviewing the patient and caregivers, (2) accessing past medical records, and (3) contacting other treating providers and the patient's community pharmacy for recently dispensed medications.",
-              "Required history elements (Table 18-7): exact medications taken and timing; identities of prescribing providers and dispensing pharmacies; nonoral medications (eye drops, suppositories, patches, inhalers, creams); over-the-counter medications, herbals, vitamins, and supplements.",
-              "Also assess patient and caregiver understanding of drug indications, allergy and adverse drug reaction history, adherence (such as missed doses per week), and how the regimen is managed at home (such as pillbox use)."
+              "Three complementary sources: (1) interview patient and caregivers, (2) review past medical records, and (3) contact other treating providers and the community pharmacy for recently dispensed medications.",
+              "Must capture: exact drugs and timing; prescribing providers and dispensing pharmacies; nonoral medications (eye drops, suppositories, patches, inhalers, creams); OTC drugs, herbals, vitamins, and supplements.",
+              "Also assess: patient/caregiver understanding of drug indications, allergy/ADR history, adherence (missed doses per week), and home regimen management (such as pillbox use)."
             ]
           }
         ],
-        "note": "Despite accreditation mandates, medication reconciliation has been challenging to perform effectively and consistently, as evidenced by a continuing high prevalence of medication discrepancies across transitions (p257).",
+        "note": "Israeli MoH Circular 3/2013 mandates full medication-regimen review (including OTCs, supplements, and pharmacy dispensing records) before hospital discharge and delivery of a written Hebrew summary with Latin-letter drug names.",
         "revisionGroup": "Make the handoff usable"
       },
       {
-        "title": "Evidence-Based Transitional Care Models & Special Populations (Dementia & End of Life)",
-        "mnemonic": "CTI/TCM Home NP (-1/3 to 180d), C-TraC Phone RN (-1/3 30d), RED In-Hosp (ER only, age 50), INTERACT NH (-30% w/ NP)",
-        "page": "258–261",
+        "title": "Evidence-Based Transitional Care Models",
+        "mnemonic": "CTI/TCM Home (−1/3 to 180 d) · C-TraC Phone RN (−1/3 30 d) · RED (ER only, age 50) · BOOST (8P) · INTERACT (needs embedded NP)",
+        "page": "257–259",
         "groups": [
           {
-            "title": "Hospital-to-Community Transitional Care Interventions (p258–259)",
+            "title": "Hospital-to-Community Models (p258–259)",
             "items": [
-              "Home-visit randomized controlled trial (RCT) models—Coleman's Transitions of Care Intervention (CTI; published as Care Transitions Intervention) and Naylor's Transitional Care Model (TCM)—use posthospital nurse practitioner in-home visits to educate high-risk patients on medications, follow-up, worsening symptoms, and provider contacts. Both reduce rehospitalizations by about one-third, with effects lasting up to 180 days despite only a few weeks of contact, though they are limited to patients who accept home visits and live within geographic reach.",
-              "Coordinated-Transitional Care (C-TraC) is a low-cost telephone-based program led by a nurse case manager (protocol-driven in-hospital visits, intensive posthospital phone calls, and team integration) reaching vulnerable, remote, or home-visit-refusing patients and persons with dementia (using spaced retrieval, p261). Preliminary testing showed a one-third reduction in 30-day rehospitalizations, though more rigorous testing is needed.",
-              "Project Re-Engineered Discharge (RED) enhances in-hospital discharge processes and education with limited posthospital support. A randomized controlled trial reduced 30-day emergency room visits without a significant effect on rehospitalizations, and the mean participant age was 50 years, leaving its role in high-risk older adults unclear.",
-              "Clinical decision support tools show promise for identifying postacute care needs and guiding discharge-setting selection to potentially reduce inpatient rehospitalizations, though broader replication is still needed."
+              "Coleman's Care Transitions Intervention (CTI; misprinted 'Transitions of Care Intervention' p258) & Naylor's Transitional Care Model (TCM): RCT home-visit models coaching high-risk patients on medications, follow-up, red flags, and contacts; cut rehospitalizations by ~1/3 with effects lasting up to 180 days (TCM: 52 weeks) despite weeks of contact. Limited to patients accepting home visits within geographic reach.",
+              "Clinician-role distinction: Hazzard p258 says both CTI and TCM use nurse practitioner home visits; in primary trials/practice, TCM uses master's-prepared APNs delivering clinical care, whereas CTI uses a 'transition coach' (nurse, social worker, or community health worker) focused on self-management.",
+              "Coordinated-Transitional Care (C-TraC): low-cost telephone-based model led by a nurse case manager (protocol-driven in-hospital visits, intensive posthospital phone calls, cross-team integration) reaching remote, home-visit-refusing, and cognitively impaired patients (spaced retrieval); preliminary ~1/3 reduction in 30-day rehospitalizations (needs rigorous RCT).",
+              "Project Re-Engineered Discharge (RED): inpatient discharge advocate + individualized booklet + pharmacist call (2–4 d); RCT reduced 30-day ER visits (combined utilization IRR 0.695) without significant standalone rehospitalization reduction; mean age 50 years (49.9 y) and limited posthospital support leave geriatric role unclear.",
+              "Project BOOST (current practice, Hansen 2013 / Harrison 22e): 8P high-risk screening tool + teach-back + med rec + timely PCP communication + 72-h follow-up call; pre–post 30-day readmissions fell 14.7%→12.7% across 11 hospitals."
             ]
           },
           {
-            "title": "Nursing Home-to-Hospital Models: INTERACT & Multicomponent Demonstrations (p259)",
+            "title": "Nursing Home-to-Hospital Model: INTERACT & Clinical Capacity (p259)",
             "items": [
-              "INTERACT (Interventions to Reduce Acute Care Transfers; free toolkit at interact-pathway.com) helps nursing home staff identify, assess, and communicate changes in condition using four tools: (1) SBAR (Situation-Background-Assessment-Recommendation) nurse-physician communication tool, (2) early warning tool, (3) hospital transfer review tool, and (4) standardized patient transfer form.",
-              "Data suggest INTERACT tools can decrease rehospitalizations in engaged facilities that implement the interventions fully.",
-              "A multisite demonstration across 7 sites and over 140 nursing homes combined INTERACT components with additional on-site personnel (plus interventions such as advance care planning, medication reconciliation, oral health care, and telemedicine) and significantly reduced all-cause hospitalizations among long-stay residents; one site deploying on-site nurse practitioners achieved a 30% reduction in all-cause hospitalizations."
-            ]
-          },
-          {
-            "title": "Dementia, End-of-Life Transitions & Caregiver Support (p259–261)",
-            "items": [
-              "Dementia may increase rehospitalization risk by 40%; impaired ability to learn, recall, and communicate care plans may play a role, and persons with dementia tolerate stressors poorly; sudden environmental changes (such as nursing home to hospital) can worsen agitation or depressive symptoms, whereas consistency in caregivers and surroundings is protective.",
-              "Do not assume persons with mild-to-moderate dementia cannot participate in transition discussions—providing input into permanent nursing home placement leads to greater acceptance; longitudinal care plans and dementia-specific advance directives (suggested) may help guide later surrogate decisions on whether acute transfer benefits outweigh harms.",
-              "End-of-life transitions are frequent and often burdensome: more than 80% of individuals experience at least one care-setting transition in the last 6 months of life, about one-third experience four or more, and persons with dementia experience more transitions in the last 3 months of life than those without; earlier advance care planning may reduce burdensome transitions.",
-              "Informal caregivers of persons with dementia face guilt, frustration, and bereavement around nursing home placement yet wish to stay involved; enhanced counseling and support offers short- and long-term benefits, alongside curated educational guides (caregiver and patient-advocacy educational guides; Table 18-8)."
+              "INTERACT (Interventions to Reduce Acute Care Transfers) equips nursing-home staff with 4 tools: (1) SBAR nurse–physician communication tool, (2) early warning tool, (3) hospital transfer review tool, and (4) standardized patient transfer form.",
+              "Multisite demonstration (>140 nursing homes combining INTERACT with on-site clinicians, advance care planning, med rec, oral care, telemedicine): one site with embedded full-time on-site nurse practitioners (Missouri Quality Initiative) achieved a 30% reduction in all-cause hospitalizations.",
+              "Current practice update (Kane et al., JAMA Intern Med 2017 cluster RCT across 85 nursing homes): INTERACT training and support alone did NOT significantly reduce all-cause hospitalizations or ED visits—embedded on-site clinical capacity and engaged leadership are required."
             ]
           }
         ],
-        "note": "Case example (Table 18-9, p260): an 87-year-old woman with Alzheimer disease (cognitive score 23 out of 30, mild impairment) was discharged to a skilled nursing facility after pneumonia without thickened-liquid orders on her discharge orders or summary. Clinicians wrongly assumed she could not understand or that others reviewed diet changes, facility staff could not reach off-shift hospital providers and her outpatient physician, when called, had not been informed of her hospital stay, and she was readmitted 5 days later for recurrent aspiration pneumonia.",
         "revisionGroup": "Models and vulnerable groups",
         "revisionRepeats": [
           "2.2"
         ]
+      },
+      {
+        "title": "Cognitive Impairment (Dementia) & End-of-Life Transitions",
+        "mnemonic": "Dementia +40% Readmit · Consistent Team/Cues · Include Mild–Mod · >80% Transition Last 6 mo",
+        "page": "259–261",
+        "groups": [
+          {
+            "title": "Dementia Vulnerability, Inclusion & Caregiver Support (p259–261)",
+            "items": [
+              "Dementia increases rehospitalization risk by ~40%; impaired learning, recall, and communication prevent patients from compensating for fragmented team handoffs.",
+              "Abrupt shifts in surroundings (e.g., nursing home to hospital) provoke agitation or depressive symptoms; preserving consistent caregiver teams and familiar environmental cues buffers distress.",
+              "Do not exclude persons with mild-to-moderate dementia from placement decisions—soliciting their input improves acceptance; use longitudinal care plans and dementia-specific advance directives to guide future surrogate choices.",
+              "Adapt teaching with spaced retrieval (e.g., C-TraC) and engage informal caregivers actively; counsel caregivers on guilt, frustration, and bereavement around nursing-home placement (short- and long-term benefit), as most want to stay involved."
+            ]
+          },
+          {
+            "title": "End-of-Life Transitions & Cascading Failure Lesson (p259–260)",
+            "items": [
+              "Over 80% of individuals experience ≥1 care-setting transition in the last 6 months of life, and ~1/3 experience ≥4; persons with dementia undergo more transitions in the last 3 months of life than those without.",
+              "Burdensome late-life transitions (last 3 days of life, multiple hospitalizations in last 90 days, loss of nursing-home continuity — Gozalo NEJM 2011) associate with feeding tubes, ICU stays, and stage IV pressure ulcers; early advance care planning reduces avoidable transfers.",
+              "Cascading failure lesson: an 87-year-old woman with Alzheimer disease (score 23/30, mild impairment) discharged to an SNF after pneumonia without thickened-liquid orders (omitted summary/orders, assumptions that others taught her or she couldn't understand, unreachable off-shift staff, uninformed PCP) → readmitted 5 days later for recurrent aspiration pneumonia."
+            ]
+          }
+        ],
+        "note": "A cognitive screening score (e.g., 23/30) is never a standalone verdict of incapacity, and the vignette teaches reliable handoff transmission rather than universal thickened liquids in dementia.",
+        "revisionGroup": "Models and vulnerable groups"
       }
     ],
     "19s": [
@@ -6213,39 +6220,37 @@
     "23s": [
       {
         "title": "Alcohol Limits, Prevalence Trends & Prescription Drug Misuse",
-        "mnemonic": "14 g = 355/148/44 mL; 2M/1W; Alcohol 56% > Tobacco 13% = Benzos 13% > Cannabis 5% > Rx Misuse 2.1% (Opioids 1.6%)",
+        "mnemonic": "14 g = 355/148/44 mL; 2M/1W (2025-30: drink less); Alcohol 56% > Tobacco 13% = Benzos 13% > Cannabis 5% > Rx Misuse 2.1% (Opioids 1.6%)",
         "page": "317–319",
         "groups": [
           {
-            "title": "Standard drink & low-risk alcohol guidelines (p317)",
+            "title": "Standard drink & alcohol guidelines (p317–318)",
             "items": [
-              "A standard drink contains 14 g (about 18 mL) of pure ethanol, which equals 355 mL of beer, 148 mL of table wine, or 44 mL of distilled spirits (86 proof).",
-              "Previous National Institute on Alcohol Abuse and Alcoholism (NIAAA) limit for healthy older adults (age 65 years or older) not taking medications: no more than 3 drinks per day or 7 drinks per week.",
-              "2020–2025 dietary guidelines (replacing the prior National Institute on Alcohol Abuse and Alcoholism limit): 2 drinks or less per day for men and 1 drink or less per day for women on days when alcohol is consumed.",
-              "Complete abstinence recommended if planning to drive or operate machinery, taking certain medications, having certain medical conditions, recovering from AUD, or unable to control drinking amount",
-              "Cannabis at-risk threshold is not clear in adults, so any cannabis use could be considered at-risk for older adults (p317–318)"
+              "A standard drink contains 14 g (about 18 mL) of pure ethanol: 355 mL of beer, 148 mL of table wine, or 44 mL of distilled spirits.",
+              "Prior National Institute on Alcohol Abuse and Alcoholism (NIAAA) older-adult limit (healthy, age 65 years or older, no interacting medications): no more than 3 drinks per day or 7 drinks per week; replaced in Hazzard by the 2020–2025 Dietary Guidelines (2 drinks or less per day for men, 1 drink or less per day for women on drinking days).",
+              "Current practice (2025–2030 Dietary Guidelines, p. 5): consume less alcohol for better overall health without sex-specific daily targets; retain complete avoidance when driving or operating machinery, taking interacting medications, having contraindicating conditions, recovering from alcohol use disorder (AUD), or unable to control intake.",
+              "Cannabis has no established low-risk threshold; given rising potency and age-related vulnerability, any cannabis use can be considered at-risk in older adults."
             ]
           },
           {
-            "title": "Survey prevalence in adults age 65 and older (p318–319)",
+            "title": "Survey prevalence in adults aged 65 years and older (p318–319)",
             "items": [
-              "Alcohol (most commonly used substance): past-year use rose from 52% in 2010 to 56% in 2019; past-30-day binge drinking (5 or more drinks on the same occasion for men, and 4 or more for women) was 11% in 2019; and Diagnostic and Statistical Manual of Mental Disorders 5th Edition (DSM-5) alcohol use disorder (AUD) prevalence was 2% (likely underestimated).",
-              "Tobacco (2nd most common, mainly cigarettes): unlike general adults where smoking declined, older-adult past-year use stayed stable over 10 years at 13% (2019)",
-              "Cannabis: past-year use in older adults rose from 0.3% (2007) to 5% (2019); co-use among older adults who also use alcohol rose from 2.9% (2015) to 6.3% (2018).",
-              "Other illegal drugs (cocaine, methamphetamine, heroin, hallucinogens): less than 1% prevalence in 2019, though hazardous especially with comorbidities; all non-alcohol use substance use disorders (SUDs) combined had a national prevalence of 0.5%, with much higher rates among criminal justice-involved older adults, those experiencing homelessness, and older persons living with HIV."
+              "Alcohol (most common): past-year use rose from 52% (2010) to 56% (2019); past-30-day binge drinking (5 or more drinks for men, 4 or more for women) was 11% (2019); Diagnostic and Statistical Manual of Mental Disorders 5th Edition (DSM-5) AUD was 2% (likely underestimated).",
+              "Tobacco (second most common, mainly cigarettes): stayed stable over 10 years at 13% (2019), unlike the decline in younger adults.",
+              "Cannabis: past-year use rose from 0.3% (2007) to 5% (2019); co-use among older adults who also drink alcohol rose from 2.9% (2015) to 6.3% (2018).",
+              "Other illicit drugs (cocaine, methamphetamine, heroin, hallucinogens): less than 1% in 2019; all non-alcohol substance use disorders (SUDs) combined were 0.5%, with much higher rates among criminal justice–involved older adults, people experiencing homelessness, and older adults living with human immunodeficiency virus (HIV)."
             ]
           },
           {
             "title": "Prescription psychotherapeutic misuse & benzodiazepines (p319)",
             "items": [
-              "Past-year prescription psychotherapeutic misuse in adults aged 65 years and older was 2.1% in 2019, led by prescription opioids at 1.6%; true rates are likely higher because patients may not recognize taking more or longer than directed as misuse.",
-              "Older adults who misuse psychoactive medications are much more likely to rely on physician sources than younger adults; misuse may signal undertreated symptoms",
-              "Benzodiazepines are disproportionately prescribed to older adults despite contraindications: estimated prevalence 13%, with up to one-third using them long term; female gender is consistently associated with prescription benzodiazepine misuse",
-              "Prescription misuse in later life is commonly driven by overprescription, misdiagnosis (symptoms mistaken for depression or dementia), accidentally taking more than intended, mixing up medications/OTC drugs/supplements, and potentially inappropriate prescribing rather than intentional misuse"
+              "Past-year prescription psychotherapeutic misuse was 2.1% (2019), led by prescription opioids at 1.6%; older adults rely far more on physician sources than younger adults, and misuse may reflect undertreated pain, insomnia, or anxiety.",
+              "Benzodiazepines are disproportionately prescribed to older adults despite Beers Criteria contraindications: estimated prevalence 13%, with up to one-third using them long term; female sex is consistently linked to prescription benzodiazepine misuse.",
+              "Unintentional drivers dominate late-life prescription misuse: overprescription, misdiagnosis (symptoms mistaken for depression or dementia), accidentally taking more than intended, mixing up prescriptions/over-the-counter (OTC) drugs/supplements, and potentially inappropriate prescribing."
             ]
           }
         ],
-        "note": "Normal alertness on a single clinic visit does not eliminate the cumulative fall, delirium, and physical-dependence risks of scheduled long-acting benzodiazepines such as clonazepam; prioritize tapering gradually rather than stopping abruptly.",
+        "note": "Normal alertness at a single clinic visit does not remove the cumulative delirium, fall, fracture, and physical-dependence risks of scheduled benzodiazepines such as clonazepam; prioritize gradual tapering (ASAM/JGIM 2025: typically 5%–10% reductions every 2–4 weeks, generally ≤25% every 2 weeks) rather than abrupt cessation.",
         "source": "Hazzard 8e, p317–319",
         "tested": [
           {
@@ -6267,24 +6272,24 @@
           {
             "title": "DSM-5 diagnosis & severity grading (p318)",
             "items": [
-              "Substance use disorder (SUD) requires 2 or more of 11 Diagnostic and Statistical Manual of Mental Disorders 5th Edition (DSM-5) criteria occurring within the last 12 months, reflecting clinically significant impairment in health and social function and impaired control.",
-              "Severity by criterion count: mild is 2 to 3 criteria, moderate is 4 to 5 criteria, and severe is 6 or more criteria.",
-              "Core domains: larger amounts or longer period than intended, unsuccessful efforts to cut down, excessive time spent, craving, failure to fulfill major role obligations, social and interpersonal problems, activities given up, physically hazardous use, continued use despite physical or psychological harm, tolerance, and withdrawal"
+              "Substance use disorder (SUD) requires 2 or more of 11 Diagnostic and Statistical Manual of Mental Disorders 5th Edition (DSM-5) criteria within the past 12 months, reflecting clinically significant health/social impairment and impaired control.",
+              "Severity by criterion count: mild 2–3, moderate 4–5, severe 6 or more.",
+              "Eleven criteria span: larger amounts/longer period than intended, unsuccessful efforts to cut down, excessive time spent, craving, failure to fulfill major role obligations, social/interpersonal problems, activities given up, physically hazardous use, continued use despite physical or psychological harm, tolerance, and withdrawal."
             ]
           },
           {
             "title": "Why DSM-5 underdiagnoses older adults & diagnostic orphans (p318, 322)",
             "items": [
-              "Reduced tolerance: age-related physiologic sensitivity makes older adults appear to have lowered rather than increased tolerance, eliminating a classic DSM-5 hallmark",
-              "Changed social and vocational roles: retirement removes workplace clues (late-life obligations are more often caregiving for an ill spouse or grandchild), and older adults may engage in fewer baseline activities regardless of substance use",
-              "Misattribution & cognitive barriers: cognitive impairment hampers self-monitoring; consequences occur at relatively small amounts; older adults may attribute problems to normal aging rather than the substance and may not recognize cravings in entrenched habits",
-              "Subtle and protracted withdrawal & physical dependence without SUD: withdrawal can be subtle and protracted; late-onset users may lack physiologic dependence, whereas nonproblematic users of prescribed benzodiazepines may develop physiologic dependence without meeting SUD criteria",
-              "Diagnostic orphans: older adults qualifying for only 1 Diagnostic and Statistical Manual of Mental Disorders 5th Edition (DSM-5) criterion (subthreshold) (p322)."
+              "Lowered tolerance: age-related physiologic sensitivity lowers rather than raises tolerance, eliminating a classic DSM-5 hallmark.",
+              "Changed social and vocational roles: retirement removes workplace clues (late-life roles more often involve caregiving for an ill spouse or grandchild), and baseline activities may already be reduced by illness.",
+              "Misattribution & cognitive barriers: cognitive impairment impairs self-monitoring; harm occurs at smaller amounts; patients attribute problems to normal aging rather than substances and may not recognize cravings in entrenched habits.",
+              "Subtle withdrawal & physical dependence without SUD: withdrawal can be subtle and protracted; late-onset users may lack physiologic dependence, whereas patients taking prescribed benzodiazepines or opioids as directed may develop physiologic dependence without having an SUD.",
+              "Diagnostic orphans: older adults meeting only 1 DSM-5 criterion (subthreshold) still warrant intervention for unhealthy use."
             ]
           }
         ],
-        "note": "Unhealthy substance use (hazardous or at-risk use, or harmful use) warrants clinical intervention in older adults even when Diagnostic and Statistical Manual of Mental Disorders 5th Edition (DSM-5) substance use disorder (SUD) criteria are not met.",
-        "source": "Hazzard 8e, Table 23-1, p318, 322",
+        "note": "Hazardous (at-risk) use and harmful use warrant clinical intervention in older adults even when DSM-5 SUD criteria are not met.",
+        "source": "Hazzard 8e, p318, 322",
         "revisionGroup": "Identify unhealthy use",
         "revisionRepeats": [
           "1.2"
@@ -6292,69 +6297,68 @@
       },
       {
         "title": "Risk Factors, Sick Quitter Bias & Age-Related Vulnerabilities",
-        "mnemonic": "Less Water = Higher Alcohol; More Fat = Longer Benzos; Less Liver/Kidney + Leaky BBB = Delirium & Falls",
+        "mnemonic": "Less Water = Higher Alcohol; More Fat = Longer Benzos/THC; Less Liver/Kidney + Leaky BBB = Delirium & Falls",
         "page": "319–321",
         "groups": [
           {
             "title": "Demographic, social & health-related risk factors (p319–320)",
             "items": [
-              "Demographics: adults aged 65 to 74 are more likely than those aged 75 and older to engage in unhealthy alcohol use; male sex and Caucasian race are strongly linked to late-life drinking (though unhealthy alcohol use rose sharply in older women over the past decade); male sex is linked to tobacco and cannabis use; and female sex is consistently linked to prescription benzodiazepine misuse.",
-              "Social factors & late-life transitions: single, divorced, or separated status (especially men); affluence or high socioeconomic status; active social life in retirement communities; social network of substance users; bereavement, living-arrangement transitions, declining health and function, caregiving stress, involuntary retirement, and preretirement workplace stress",
-              "Health & symptom motives: chronic pain (treated with alcohol, cannabis, opioids; pain relief is the overwhelming motive for prescription opioid misuse), insomnia (alcohol, benzodiazepines, cannabis), undertreated insomnia or anxiety (prescription tranquilizer or sedative misuse), physical and psychiatric comorbidities (higher in non-alcohol substance users), prior SUD history, cognitive impairment, avoidance coping, loneliness (risk factor for cannabis, alcohol, and prescription misuse), and boredom",
-              "Sick quitter hypothesis: observational studies often show drinkers have fewer comorbidities because people with illness tend to stop drinking, creating selection bias comparing healthy older drinkers to unhealthy older nondrinkers (p320)"
+              "Demographics: ages 65–74 engage in unhealthy alcohol use more than ages 75 and older; male sex and Caucasian race strongly associate with late-life drinking (though unhealthy alcohol use rose sharply in older women); male sex associates with tobacco and cannabis; female sex consistently associates with prescription benzodiazepine misuse.",
+              "Social factors & transitions: single, divorced, or separated status (especially men), high socioeconomic status/affluence, active social life in retirement communities, social network of users, bereavement, living-arrangement transitions, declining health/function, caregiving stress, involuntary retirement, and preretirement workplace stress.",
+              "Health & symptom motives: chronic pain (alcohol, cannabis, opioids; pain relief is the overwhelming motive for prescription opioid misuse), insomnia (alcohol, benzodiazepines, cannabis), undertreated anxiety/insomnia (sedative misuse), physical/psychiatric comorbidities (higher in non-alcohol substance users), prior SUD, cognitive impairment, avoidance coping, loneliness (cannabis, alcohol, prescription misuse), and boredom.",
+              "Sick quitter hypothesis: observational studies often show drinkers have fewer comorbidities because ill older adults stop drinking, biasing comparisons between healthy drinkers and sicker nondrinkers."
             ]
           },
           {
             "title": "Physiologic aging & pharmacokinetic changes (p320–321)",
             "items": [
-              "Body composition: decreased total body water and lean body mass produce higher blood alcohol levels for a given dose of water-soluble alcohol; increased total body fat prolongs the duration of fat-soluble drugs such as benzodiazepines (long-half-life agents like diazepam can be excessively sedating)",
-              "Metabolism & CNS sensitivity: diminished liver and kidney metabolism; brain changes (diminished white matter, increased blood-brain barrier permeability, altered dopaminergic, glutaminergic, and serotoninergic systems) heighten psychoactive sensitivity",
-              "Clinical consequences: greater impairment, lower tolerance, and less awareness of impairment lead to confusion or delirium, falls, intoxicated driving, injuries and accidents, functional decline, emergency department (ED) visits, hospitalizations, and nursing home admissions."
+              "Body composition: decreased total body water and lean body mass produce higher blood alcohol levels for a given dose of water-soluble alcohol; increased total body fat prolongs fat-soluble drugs such as benzodiazepines (long-half-life agents like diazepam cause prolonged sedation) and Δ9-tetrahydrocannabinol (Δ9-THC).",
+              "Clearance & CNS sensitivity: diminished hepatic and renal metabolism plus brain aging (diminished white matter, increased blood-brain barrier [BBB] permeability, altered dopaminergic, glutaminergic, and serotoninergic systems) heighten psychoactive sensitivity.",
+              "Clinical consequences: greater impairment, lower tolerance, and reduced awareness of impairment increase delirium, falls, intoxicated driving, injuries, functional decline, emergency department (ED) visits, hospitalizations, and nursing home admissions."
             ]
           },
           {
-            "title": "Comorbidity exacerbation, drug interactions & improper medication use (p321)",
+            "title": "Comorbidity exacerbation, drug interactions & medication errors (p321)",
             "items": [
-              "Exacerbated conditions (Table 23-3 partial list): cardiovascular disease, COPD (worsened by tobacco), gout (worsened by alcohol), liver disease, gastroesophageal disease, cognitive impairment/memory (worsened by benzodiazepines, cannabis), mood disorders, insomnia (worsened by alcohol, stimulants), gait impairment",
-              "High-risk interacting medications (Table 23-3 partial list): antihypertensives, antiplatelets, blood thinners (e.g., warfarin), CNS depressants, NSAIDs, serotonin reuptake inhibitors",
-              "Specific interaction examples: alcohol plus niacin can cause flushing and itching; alcohol plus nitrates can cause hypotension; opioids plus other sedating medications can cause excessive sedation; and concurrent alcohol plus benzodiazepines magnifies the risk of injury and cognitive impairment.",
-              "System & adherence hazards: multiple prescribers without full medication reconciliation, borrowing household medications, using drugs for unintended reasons, unintentional dosing errors, and stockpiling; harms data in older adults are strongest for alcohol and sedating medications, while evidence for other substances comes mainly from younger adults (p320–321)"
+              "Exacerbated conditions: cardiovascular disease, chronic obstructive pulmonary disease (COPD; worsened by tobacco), gout (worsened by alcohol), liver disease, gastroesophageal disease, cognitive/memory impairment (worsened by benzodiazepines, cannabis), mood disorders, insomnia (worsened by alcohol, stimulants), and gait impairment.",
+              "High-risk interacting medications: antihypertensives, antiplatelets, anticoagulants (e.g., warfarin), central nervous system (CNS) depressants, nonsteroidal anti-inflammatory drugs (NSAIDs), and serotonin reuptake inhibitors.",
+              "Specific interactions: alcohol + niacin (flushing/itching), alcohol + nitrates (hypotension), opioids + sedating drugs (excessive sedation/respiratory depression), alcohol + benzodiazepines (magnified injury and cognitive impairment), and smoking + cytochrome P450 (CYP450) substrates such as warfarin.",
+              "System hazards: multiple prescribers without reconciliation, borrowing household medications, stockpiling, and unintended dosing errors; geriatric harms evidence is strongest for alcohol and sedating drugs, whereas cannabis/other drug data come mainly from younger adults."
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 23-2 and 23-3, p319–321",
+        "source": "Hazzard 8e, p319–321",
         "revisionGroup": "Identify unhealthy use"
       },
       {
         "title": "Nonstigmatizing Approach, Screening Instruments & Comprehensive Assessment",
-        "mnemonic": "AUDIT >=5 (8 gen) / C >=3; MAST-G 5/24 (SMAST 2/10); CAGE >=1 (lifetime); CARET = Alcohol + Comorbidities + Meds",
+        "mnemonic": "AUDIT >=5 (8 gen) / C >=3 (>=4M/3W); MAST-G 5/24 (SMAST-G 2/10); CAGE >=1 (lifetime); CARET = Alcohol + Comorbidities + Meds",
         "page": "321–323",
         "groups": [
           {
-            "title": "Stigma, generational cohorts & screening mandates (p321–322)",
+            "title": "Stigma, generational cohorts & screening principles (p321–322)",
             "items": [
-              "Cohort differences: older adults born before or during World War II (Prohibition and Temperance era) are more likely to view substance use as moral failure and need extra sensitivity; Baby Boomers (1946–1964) hold more permissive views and may engage more readily in screening.",
-              "Avoid stigmatizing terminology (American Society of Addiction Medicine [ASAM] and national statements): avoid 'abuse or abuser,' 'user,' 'addict,' 'junkie,' and 'clean versus dirty'; the National Institute on Drug Abuse (NIDA) frames substance use disorder (SUD) as a chronic brain disease with periods of recurrence and a strong genetic component — discuss it like diabetes or cardiovascular disease to optimize health, function, independence, and quality of life.",
-              "Screening recommendations: the United States Preventive Services Task Force (USPSTF) recommends screening all adults aged 18 years and older for unhealthy alcohol, tobacco, and drug use; the Substance Abuse and Mental Health Services Administration (SAMHSA) recommends screening all older persons at least annually.",
-              "Barriers: older adults are screened less often; screening barriers include limited time, competing comorbidities, stigma, and attributing signs (weight loss, depression, insomnia, cognitive impairment) to normal aging or chronic disease; many general tools use thresholds too high for older adults"
+              "Cohort attitudes: older adults born before/during World War II often view substance use as a moral failure and require heightened sensitivity; Baby Boomers (1946–1964) hold more permissive views and may engage more readily in screening.",
+              "Nonstigmatizing language: avoid 'abuse/abuser,' 'user,' 'addict,' 'junkie,' and 'clean vs dirty'; frame SUD as a chronic, relapsing brain disease with a strong genetic component—discussed like diabetes or cardiovascular disease to preserve health, function, and independence.",
+              "Universal screening: US Preventive Services Task Force (USPSTF) recommends screening all adults aged 18 years and older for unhealthy alcohol (Grade B), unhealthy drug use (Grade B, via questionnaire when care is available), and tobacco use (Grade A); barriers include limited time, competing comorbidities, stigma, misattribution to normal aging, and adult cutoffs set too high for older patients."
             ]
           },
           {
             "title": "Alcohol-focused & multi-substance screening tools (p322–323)",
             "items": [
-              "Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, scored 0 to 40 over the past year; recommended by USPSTF and SAMHSA): general alcohol use disorder (AUD) cutoff is 8 or higher, but 5 or higher is more accurate for older adults with potential unhealthy drinking; AUDIT-C (first 3 consumption items) uses a cutoff of 3 or higher.",
-              "Michigan Alcohol Screening Test-Geriatric Version (MAST-G; first tool designed for older adults): 24 yes/no items focusing on late-life stressors and behaviors, with 5 or more positive responses indicating problematic alcohol use (sensitivity 95%, specificity 78%); Short MAST-G (SMAST) has 10 items, with 2 or more positive responses.",
-              "Comorbidity Alcohol Risk Evaluation Tool (CARET; developed for older adults): algorithm combining alcohol quantity with alcohol-worsened conditions (liver disease, gout, hypertension, stomach pain, memory issues), interacting medications (pain and sedating drugs), and risky behaviors (drinking and driving); book prints sensitivity 91% and 'sensitivity' [sic] 68%.",
-              "CAGE questionnaire: 4 items (scored 0 to 4), with a suggested cutoff of 1 or higher for older adults and women (sensitivity 86%, specificity 78% for lifetime alcohol use disorder [AUD]); limitations include poor performance for binge drinking and inability to distinguish lifetime versus current use; CAGE-AID adds drug use (not studied in older adults).",
-              "Multi-substance tools (not specifically validated in older adults): National Institute on Drug Abuse (NIDA) Quick Screen V1.0 (interviewer past-year screen for alcohol, tobacco, nonmedical prescription drugs, and illegal drugs, prompting follow-up if more than never); Tobacco, Alcohol, Prescription Medication, and Other Substance Use (TAPS) tool (4-item screen plus substance-specific risk score, face-to-face or tablet; validated in adult primary care); and Alcohol, Smoking, and Substance Involvement Screening Test (ASSIST; World Health Organization [WHO] 8-item interview for tobacco, alcohol, and illegal drugs)."
+              "Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, 0–40 over past year): conventional potential AUD cutoff is 8 or more, while 5 or more is more accurate for older adults with unhealthy drinking; AUDIT-Consumption (AUDIT-C; first 3 items, 0–12) uses 3 or more in Hazzard (clinical/sex-specific thresholds: 4 or more in men, 3 or more in women).",
+              "Michigan Alcohol Screening Test–Geriatric Version (MAST-G; first older-adult tool): 24 yes/no items, positive at 5 or more (sensitivity 95%, specificity 78%); Short MAST-G (SMAST-G) has 10 items, positive at 2 or more.",
+              "Comorbidity Alcohol Risk Evaluation Tool (CARET): geriatric algorithm combining alcohol quantity with alcohol-worsened conditions (liver disease, gout, hypertension, stomach pain, memory issues), interacting medications (pain/sedating drugs), and risky behaviors (drinking and driving); book prints sensitivity 91% and 'sensitivity' [sic] 68% (Moore 2002 shARPS validation: 91% sensitivity, 66% specificity).",
+              "CAGE (4 items, 0–4): cutoff 1 or more suggested for older adults and women (sensitivity 86%, specificity 78% for lifetime AUD); misses binge drinking and does not distinguish lifetime from current use; CAGE-AID adds drugs (not validated in older adults).",
+              "Multi-substance tools (not specifically validated in older adults): National Institute on Drug Abuse (NIDA) Quick Screen V1.0; Tobacco, Alcohol, Prescription Medication, and Other Substance Use (TAPS; 4-item screen + brief risk assessment, face-to-face or tablet); and WHO Alcohol, Smoking, and Substance Involvement Screening Test (ASSIST; 8-item interview)."
             ]
           },
           {
-            "title": "Post-screen assessment components (p323)",
+            "title": "Post-screen comprehensive assessment (p323)",
             "items": [
-              "Evaluate positive screens for substance use disorder (SUD) using Diagnostic and Statistical Manual of Mental Disorders 5th Edition (DSM-5) criteria (Table 23-1).",
-              "Assess circumstances of use (when, with whom, why), medical and psychiatric history, prior and current substance history, all medications, symptoms caused or exacerbated by substances, and self-treated symptoms (chronic pain, insomnia, anxiety, depression, loneliness)",
-              "Assess social support and functional status, complemented by a physical examination that includes cognitive assessment and fall-risk assessment"
+              "Evaluate positive screens for DSM-5 SUD criteria rather than treating a screen as diagnostic.",
+              "Assess circumstances (when, with whom, why), medical/psychiatric history, prior and current substance history, full medication reconciliation, substance-exacerbated symptoms, and self-treated symptoms (chronic pain, insomnia, anxiety, depression, loneliness).",
+              "Assess social support and functional status, paired with a physical examination including cognitive and fall-risk assessments."
             ]
           }
         ],
@@ -6363,66 +6367,65 @@
       },
       {
         "title": "SBIRT, Psychosocial Interventions & Medications for Alcohol Use Disorder",
-        "mnemonic": "Naltrexone (no opioids or liver failure; OK while drinking) | Acamprosate (TID, renal <30 avoid, OK in liver and opioids) | Disulfiram (generally avoid in older adults)",
+        "mnemonic": "Naltrexone (no opioids/liver failure; oral OK while drinking) | Acamprosate (TID, CrCl <=30 contraindicated, >30-50 half dose; OK in liver/opioids) | Disulfiram (avoid in older)",
         "page": "323–325",
         "groups": [
           {
-            "title": "SBIRT, brief interventions, counseling & specialty referral (p323–324)",
+            "title": "SBIRT, brief counseling, referral & withdrawal safety (p323–324)",
             "items": [
-              "Screening, Brief Intervention, and Referral to Treatment (SBIRT): brief interventions (15 minutes of brief advice up to four 1-hour sessions, usually in person) are best for unhealthy users without substance use disorder (SUD) and are effective in older adults for alcohol and prescription misuse.",
-              "Brief advice (NIAAA, NIDA, USPSTF for tobacco): share screening results nonjudgmentally, link to health/older-adult limits, and give clear medical recommendation",
-              "Motivational interviewing (MI): patient-centered shared decision-making to reduce ambivalence; can be harder in older adults due to perceiving substance use as 'one last pleasure' and low self-efficacy when viewing aging consequences as nonmodifiable",
-              "CBT (cognitive-behavioral therapy) & PST: adapt CBT for older adults by encouraging note-taking, slower pace, and summarizing and repeating; problem-solving therapy (PST) defines the problem, brainstorms and selects a solution, and tracks and adjusts it",
-              "Referral and detoxification safety: refer suspected substance use disorder (SUD) to specialized treatment (findtreatment.gov; older adults may do better than younger adults, especially in age-tailored programs; Alcoholics Anonymous [A.A.] and Narcotics Anonymous [N.A.] 12-step groups support abstinence and self-efficacy); older adults REQUIRE inpatient or closely monitored specialty care for alcohol or benzodiazepine withdrawal or detoxification."
+              "Screening, Brief Intervention, and Referral to Treatment (SBIRT): brief interventions (15 minutes of brief advice up to four 1-hour sessions) are best for unhealthy use without SUD and are effective in older adults for alcohol and prescription misuse.",
+              "Brief advice: share screening results nonjudgmentally, connect harms to chronic illness and function, and give a clear medical recommendation.",
+              "Motivational interviewing (MI): patient-centered shared decision-making to reduce ambivalence; harder in older adults when substances are viewed as 'one last pleasure' or when low self-efficacy makes aging consequences feel unmodifiable.",
+              "Cognitive-behavioral therapy (CBT) & problem-solving therapy (PST): adapt CBT for older adults with note-taking, slower pace, and summarizing/repeating; PST defines the problem, selects a feasible solution, and tracks/adjusts it.",
+              "Specialty referral & acute withdrawal: refer suspected SUD to specialized care (older adults do well, especially in age-tailored programs; Alcoholics Anonymous [AA] and Narcotics Anonymous [NA] support abstinence); older adults REQUIRE inpatient or closely monitored specialty care for acute alcohol or benzodiazepine withdrawal/detoxification."
             ]
           },
           {
-            "title": "FDA-approved medications for moderate-to-severe AUD (p324–325)",
+            "title": "Approved medications for moderate-to-severe AUD (p324–325)",
             "items": [
-              "None of the 3 FDA-approved alcohol use disorder (AUD) medications have been studied in long-term randomized controlled trials (RCTs) in older adults; pharmacotherapy is severely underutilized despite robust evidence.",
-              "Naltrexone (50 to 100 mg orally daily or 380 mg intramuscularly in the gluteal muscle monthly): opioid antagonist reducing alcohol reward and craving; ONLY alcohol use disorder (AUD) drug tested in short-term older-adult randomized controlled trials (RCTs); first-line for many, can start while still drinking, and safe with HIV medications. It is CONTRAINDICATED with concurrent opioids (must be opioid-free for 7 to 10 days or precipitates severe withdrawal), acute hepatitis, decompensated cirrhosis, or liver failure (use with caution in compensated cirrhosis or hepatitis; hepatotoxicity occurs at supratherapeutic doses).",
-              "Acamprosate (666 mg orally three times daily; reduce to 333 mg three times daily if creatinine clearance [CrCl] is 30 to 50 mL/min; Table 23-4 says avoid if CrCl is less than 30 mL/min, while the FDA label contraindicates 30 mL/min or less): may antagonize glutamate-mediated neuronal hyperexcitability to ease protracted withdrawal (sleep and mood) and craving; most effective after initial abstinence (younger-adult trials); safe in alcohol-related liver disease and in patients needing opioids; can be combined with naltrexone; three-times-daily dosing challenges adherence.",
-              "Disulfiram (250 mg orally daily; range 125 to 500 mg): aldehyde dehydrogenase inhibitor causing acetaldehyde buildup (flushing, tachycardia, nausea, chest pain, dizziness, and blood pressure changes) with alcohol; requires at least 12 hours of abstinence and full patient knowledge (never give while intoxicated or covertly); avoid in hepatic impairment or cardiovascular disease; generally NOT recommended in older adults (use only with great caution)."
+              "None of the 3 approved AUD medications have been tested in long-term randomized controlled trials (RCTs) in older adults, yet pharmacotherapy is severely underutilized.",
+              "Naltrexone (50–100 mg orally daily [FDA standard 50 mg/day] or 380 mg deep gluteal intramuscular [IM] monthly): opioid antagonist reducing alcohol reward/craving; ONLY AUD drug tested in short-term older-adult RCTs; first-line for many, safe with HIV drugs, and oral form can start while still drinking (IM label advises not actively drinking at initial injection). CONTRAINDICATED with current opioids (must be opioid-free 7–10 days, up to 14 days from methadone/buprenorphine, or precipitates severe withdrawal); avoid in acute hepatitis, liver failure, or decompensated cirrhosis.",
+              "Acamprosate (666 mg orally three times daily [TID] if creatinine clearance [CrCl] >50 mL/min; 333 mg TID if CrCl >30–50 mL/min; CONTRAINDICATED if CrCl ≤30 mL/min per FDA label [Hazzard prints 30–50 and avoid <30 mL/min]): modulates glutamate hyperexcitability to ease protracted withdrawal and craving; most effective after initial abstinence; safe in liver disease and patients needing opioids; can combine with naltrexone; TID dosing challenges adherence.",
+              "Disulfiram (250 mg orally daily; range 125–500 mg): inhibits aldehyde dehydrogenase (acetaldehyde reaction with alcohol: flushing, tachycardia, nausea, chest pain, blood pressure changes); requires at least 12 hours of abstinence (reactions possible up to 14 days post-stop) and full informed consent (never covert or while intoxicated); avoid in hepatic or cardiovascular disease; generally NOT recommended in older adults."
             ]
           }
         ],
-        "note": "Side effects to monitor: naltrexone causes nausea, vomiting, headache, fatigue, somnolence, injection-site reactions; acamprosate causes nausea, vomiting, diarrhea, myalgia, rash, dizziness; disulfiram causes many drug-drug interactions, hepatotoxicity, drowsiness, rash.",
-        "source": "Hazzard 8e, Table 23-4, p323–325",
+        "note": "Monitor side effects: naltrexone—nausea, vomiting, headache, fatigue, somnolence, injection-site reactions; acamprosate—diarrhea, nausea, vomiting, myalgia, rash, dizziness; disulfiram—drug interactions, hepatotoxicity, drowsiness, rash.",
+        "source": "Hazzard 8e, p323–325",
         "revisionGroup": "Treatment"
       },
       {
         "title": "Opioid Use Disorder (MOUD), Naloxone Overdose Reversal, Tobacco & Follow-Up",
-        "mnemonic": "Methadone (Full, OTP, QTc) vs Buprenorphine (Partial, ceiling = may be safer in older) vs Naltrexone (Antag, 7–10 d opioid-free); Naloxone >=50 MME or +Benzo",
+        "mnemonic": "Methadone (Full, OTP, QTc) vs Buprenorphine (Partial, ceiling = safer in older, OUD-only) vs Naltrexone (Antag, >=7-10 d opioid-free); Naloxone >=50 MME or +Benzo",
         "page": "324–326",
         "groups": [
           {
             "title": "Medications for opioid use disorder — MOUD (p324–326)",
             "items": [
-              "Medications for opioid use disorder (MOUD) are first-line treatment for opioid use disorder (OUD; preferred over psychosocial treatment alone and often improved when combined with counseling and mutual help), reduce opioid use and all-cause mortality, and have sharply increased among adults aged 55 years and older (no long-term older-adult randomized controlled trials [RCTs]).",
-              "Methadone: full long-acting opioid agonist; outpatient opioid use disorder (OUD) dispensing occurs through specialized opioid treatment programs (OTPs); may be slightly more effective than buprenorphine for treatment retention; adverse effects include sedation, respiratory depression and overdose, QTc prolongation, cytochrome P450 (CYP450) drug interactions, constipation, weight gain, edema, amenorrhea, decreased bone density, and decreased libido.",
-              "Buprenorphine-Naloxone: partial opioid agonist (naloxone component discourages injection); Table 23-4 regimen starts at 4 mg/1 mg sublingually, totaling 8 mg/2 mg on day 1, with typical maintenance of 16 to 24 mg per day of buprenorphine. It is likely the SAFER choice for older adults initiating medications for opioid use disorder (MOUD) because the ceiling effect lowers respiratory depression and overdose risk, it has a shorter half-life, is likely safer with ventricular arrhythmias, and needs no dose adjustment in renal impairment or dialysis (rare hepatotoxicity — monitor liver enzymes and may reduce dose in severe hepatic impairment); overdose is still possible with concurrent sedatives such as benzodiazepines; also approved for pain.",
-              "Naltrexone (380 mg intramuscularly in the gluteal muscle monthly for opioid use disorder [OUD]): full opioid antagonist blocking euphoria without causing physiologic dependence or withdrawal when stopped; requires an opioid-free period (7 to 10 days) to avoid precipitated withdrawal; useful for concurrent alcohol use disorder (AUD) and OUD; contraindicated if prescribed opioids are needed for pain; more effective than placebo (comparisons with methadone or buprenorphine are limited)."
+              "Medications for opioid use disorder (MOUD) are first-line treatment for OUD (preferred over psychosocial therapy alone and enhanced by counseling/mutual help), decrease opioid use and all-cause mortality, and are increasingly used in adults aged 55 years and older (no long-term older-adult RCTs).",
+              "Methadone: full, long-acting μ-opioid agonist dispensed via licensed opioid treatment programs (OTPs); slightly higher retention than buprenorphine, but carries respiratory depression/overdose risk, QTc prolongation, CYP450 interactions, sedation, constipation, weight gain, edema, amenorrhea, lower bone density, and decreased libido.",
+              "Buprenorphine–naloxone: partial μ-opioid agonist co-formulated 4:1 with naloxone to deter injection misuse (example induction 4 mg/1 mg sublingually after withdrawal starts, up to 8 mg/2 mg day 1; typical maintenance 16–24 mg/day buprenorphine). Often SAFER in older adults initiating MOUD due to its partial-agonist respiratory-depression ceiling, lower arrhythmia risk, and no renal/dialysis adjustment (monitor liver enzymes; combination NOT recommended in severe hepatic impairment; FDA-approved for OUD only—not pain, unlike single-ingredient buprenorphine); overdose still occurs with concurrent benzodiazepines or sedatives.",
+              "Extended-release naltrexone (380 mg deep gluteal IM monthly): full opioid antagonist blocking euphoria without physical dependence or withdrawal on stopping; requires 7–10 opioid-free days (up to 14 days from long-acting opioids); useful for co-occurring AUD + OUD; contraindicated when prescribed opioids are needed for pain; warn of overdose risk from lost tolerance if discontinued."
             ]
           },
           {
             "title": "Opioid overdose reversal with naloxone (p326)",
             "items": [
-              "Naloxone does NOT treat OUD, but reverses potentially fatal opioid overdoses; low-dose naloxone is safe and effective in older adults",
-              "Prescribe intranasal naloxone kits and overdose prevention education to high-risk patients: daily opioid doses of 50 morphine milligram equivalents (MME) per day or more, or concurrent benzodiazepine use.",
-              "Comorbidities increasing opioid-related death risk: chronic obstructive pulmonary disease (COPD), obstructive sleep apnea (OSA), other substance use disorders (SUDs), and mental health disorders.",
-              "Friends, family members, and caregivers may also receive naloxone prescriptions and training"
+              "Naloxone does NOT treat OUD, but low-dose naloxone safely and effectively reverses potentially fatal opioid overdose alongside ventilatory support (monitor for renarcotization because naloxone wears off faster than most opioids).",
+              "Offer/prescribe intranasal naloxone kits and overdose education for opioid doses of 50 morphine milligram equivalents (MME) per day or more, concurrent benzodiazepines, COPD, obstructive sleep apnea (OSA), other SUDs, or mental health disorders.",
+              "Train friends, family members, and caregivers; 4 mg intranasal naloxone (Narcan) is also FDA-approved for over-the-counter (OTC) access (March 2023)."
             ]
           },
           {
-            "title": "Tobacco use disorder & chronic-disease follow-up (p326)",
+            "title": "Tobacco use disorder & longitudinal follow-up (p326)",
             "items": [
-              "Offer at least 1 of 7 approved tobacco-cessation medications to all smokers without contraindications (none explicitly tested in older adults).",
-              "In adult populations: varenicline is more efficacious than other single agents; varenicline combined with nicotine replacement therapy (NRT) is the most effective therapy; dual NRT (short-acting plus long-acting) beats single NRT; and starting varenicline before stopping smoking may increase quit rates.",
-              "Follow-up: check in regularly; if not ready to change, stay supportive and available; return to use is common (like exacerbations in congestive heart failure [CHF] or diabetes) — respond with nonjudgmental language and re-engage patients in treatment."
+              "Offer all smokers without contraindications at least 1 of 7 approved pharmacotherapies (5 nicotine replacement therapies [NRTs] + bupropion SR + varenicline) plus behavioral support (USPSTF 2021 Grade A; none explicitly tested in older-adult-only trials).",
+              "In adult data: varenicline beats other single agents; varenicline + NRT is most efficacious; dual NRT (long-acting + short-acting) beats single NRT; starting varenicline 1–2 weeks before quit date increases cessation.",
+              "Follow-up: check in regularly; stay supportive if not ready to change; treat return to use like an exacerbation of congestive heart failure (CHF) or diabetes—respond nonjudgmentally and re-engage in care."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 23-4, p324–326",
+        "source": "Hazzard 8e, p324–326",
         "revisionGroup": "Treatment",
         "revisionRepeats": [
           "2.2"
@@ -9979,43 +9982,43 @@
     "35s": [
       {
         "title": "Biopsychosocial Model, Epidemiology, Cognition, and Palliative Care",
-        "mnemonic": "IBM = Biological + Psychological + Social (Focal Individual + Partner); 85% falls to 40% partnered (from 57–64 to 85 y); 3–6 y gained in good health",
+        "mnemonic": "IBM = Bio + Psycho + Social (Focal Woman + Partner); 85% drops to 40% partnered (ages 57–64 to 85); +3–6 y gained in good health",
         "page": "503–508",
         "groups": [
           {
-            "title": "Interactive Biopsychosocial Model (IBM) and consultation barriers (p503–506)",
+            "title": "Interactive biopsychosocial model and consultation barriers (p503–506)",
             "items": [
-              "IBM frames a bidirectional link between sexuality and health: illness, aging, and treatment can impair sexual function, while sexuality can also promote health and aging may bring sexual advantages",
-              "Health is jointly produced by the focal woman and her spouse or intimate partner(s) as assets or liabilities in a shared health endowment; the hourglass shape reflects dynamic change over time across Attitude/Interest, Capacity/Function, and Opportunity",
-              "Older women — including those without a partner — value sexual function, consider it an appropriate medical topic, and expect physicians rather than patients to initiate discussion",
-              "Beneficial views of aging on sexuality (Table 35-1): partners know each other better, decreased sexual inhibition, more time, fewer distractions, knowing one's own body; perceived health benefits include better circulation, exercise, endorphins and happiness, and alleviation of arthritic pain",
-              "Bidirectional barriers (Table 35-2): patients feel intimidated, uncomfortable with male or younger doctors, fear painful or embarrassing exams, or wait for the doctor to ask; women perceive doctors as assuming older adults are asexual, viewing them as parents, lacking training or time, or focusing only on illness"
+              "IBM frames a bidirectional link between sexuality and health: aging, illness, and treatment can impair sexual function, while sexuality can promote health and aging can confer sexual benefits",
+              "Health is jointly produced by the woman and her partner(s) as assets or liabilities in a shared health endowment across Attitude/Interest, Capacity/Function, and Opportunity",
+              "Older women—including unpartnered women—value sexual function, consider it an appropriate medical topic, and expect physicians rather than patients to initiate discussion",
+              "Perceived aging benefits: partners know each other better, lower inhibition, more time, fewer distractions, knowing one's body; perceived health gains include better circulation, exercise, endorphins/happiness, and relief of arthritic pain",
+              "Bidirectional barriers: patients feel intimidated, uncomfortable with male/younger doctors, fear painful/embarrassing exams, or wait for the doctor; women perceive doctors as assuming older adults are asexual, viewing them like parents, lacking training/time, or focusing only on illness"
             ]
           },
           {
             "title": "Partnership, sexual activity, sexually active life expectancy, and problem rates (p504–508)",
             "items": [
-              "In the 2005–2006 US NSHAP study (N = 1,550 women), about 85% of women aged 57–64 had a spouse or intimate partner, declining by age 85 to about 40% partnered and fewer than 20% of all women sexually active, largely due to earlier male mortality",
-              "Older heterosexual couples who are not sexually active most commonly attribute inactivity to the male partner's health problems; older married women are often healthier than spouses and frequently assume a caregiver role that disrupts romantic dynamics",
-              "Among sexually active partnered women, frequency averages 1–3 times per month (similar to younger adults), about 45% engage in oral sex, and about 25% of women aged 57–85 masturbated in the prior year (same prevalence with or without a partner; 50% in older men)",
-              "In the National Social Life, Health and Aging Project (NSHAP) baseline study, 5% of women reported ever having a female partner and 0.3% (5 women) reported a current female partner (likely underreported); the 2010 Caring and Aging with Pride study found that lesbian and bisexual adults aged 50 years or older were less likely to be partnered or married than heterosexual adults",
-              "At age 55, sexually active life expectancy is about 16 years for partnered women, and among sexually active women good health is associated with a gain of 3 to 6 years of expected future sexually active life (Fig. 35-3)",
-              "Roughly half of sexually active older women report one bothersome sexual problem and nearly one-third report two; at ages 65–74 (Table 35-3), prevalence is 38% lack of interest, 43% lubrication difficulty, 33% inability to climax, 19% pain during intercourse, 22% unpleasurable sex, 13% performance anxiety, and 31% avoiding sex due to problems"
+              "In US NSHAP (N = 1,550 women), ~85% of women aged 57–64 were partnered, falling by age 85 to ~40% partnered and <20% of all women sexually active (driven largely by earlier male mortality); check denominators carefully (all women vs partnered women)",
+              "Sexually inactive older heterosexual couples most commonly attribute inactivity to the male partner's health problems; healthier older wives often become caregivers, disrupting romantic dynamics",
+              "Among sexually active partnered women, frequency averages 1–3 times/month (similar to younger adults), ~45% engage in oral sex, and ~25% aged 57–85 masturbated in the prior year (identical with or without a partner; 50% in older men)",
+              "In NSHAP baseline, 5% ever had a female partner and 0.3% (5 women) reported a current female partner (likely underreported); Caring and Aging with Pride found lesbian and bisexual adults aged ≥50 were less likely to be partnered or married than heterosexual peers",
+              "At age 55, sexually active life expectancy is ~16 years for partnered women (~10.6 years overall across all women), and good health is associated with a gain of 3–6 years among sexually active women",
+              "Roughly half of sexually active older women report one bothersome sexual problem and nearly one-third report two; at ages 65–74: 38% low interest, 43% lubrication difficulty, 33% inability to climax, 19% dyspareunia, 22% unpleasurable sex, 13% performance anxiety, and 31% avoiding sex due to problems"
             ]
           },
           {
             "title": "Cognitive impairment, long-term care, and palliative care (p505–507)",
             "items": [
-              "In National Social Life, Health and Aging Project (NSHAP) Wave II of community-dwelling adults with cognitive impairment or dementia, men were far more likely than women to be partnered (83% compared with 57%), and about half of partnered women and men with cognitive impairment—including 40% of those aged 80 to 91—were sexually active",
-              "Sexual problems including low interest were reported by 1 in 4 men and 1 in 10 women with cognitive impairment, and 14% of women and 17% of men engaged in obligatory sex or sex without arousal; few discussed concerns with a partner or physician",
-              "An estimated 3 million community-dwelling older adults with cognitive impairment or dementia are sexually active (projected to double by 2050); because capacity to consent waxes and wanes, include wishes for sexual activity in advance directives",
-              "Long-term care residents are less sexually active due to lack of partners, lack of privacy, dysfunction, and negative staff attitudes; older lesbian, bisexual, and transgender residents face heightened stigma and discrimination, and cognitive impairment increases vulnerability to sexual exploitation and abuse",
-              "Palliative care offers an opportunity to support desired intimacy: palliation for sexual function may include providing sex hormone therapy even with a history of an estrogen-sensitive cancer, or alleviating nonhormonal dyspareunia such as timing breakthrough pain medications before sexual activity"
+              "In NSHAP Wave II of community-dwelling older adults with cognitive impairment or dementia, men were more likely to be partnered than women (83% vs 57%), and ~50% of partnered adults—including 40% aged 80–91—were sexually active",
+              "Sexual problems were reported by 1 in 4 men and 1 in 10 women with cognitive impairment; 14% of women and 17% of men engaged in obligatory sex or sex without arousal; few discussed concerns with a partner or physician",
+              "An estimated 3 million community-dwelling older adults with cognitive impairment are sexually active (projected to double by 2050); because consent capacity waxes and wanes, document sexual wishes in advance directives",
+              "Long-term care residents are less sexually active due to partner scarcity, lack of privacy, dysfunction, and negative staff attitudes; older LGBT residents face heightened stigma/discrimination, and cognitive impairment raises risk of sexual exploitation",
+              "Palliative care supports goal-concordant intimacy: Hazzard notes palliation for sexual function may include sex hormone therapy even after an estrogen-sensitive cancer, or timing breakthrough pain medication before sexual activity"
             ]
           }
         ],
-        "note": "Always check the denominator in Figure 35-2: Panel A shows partnership among all respondents, while Panel B shows sexual activity among partnered respondents. Low overall activity at age 85 reflects partner loss as well as health or interest.",
-        "source": "Hazzard 8e, Chapter 35, Figures 35-1 to 35-3, Tables 35-1 to 35-3, p503–508",
+        "note": "Always check survey denominators: low overall sexual activity at age 85 (<20%) reflects partner loss as much as health or desire. Outside palliative care, nonhormonal GSM options remain first-line after breast cancer.",
+        "source": "Hazzard 8e, Chapter 35, p503–508",
         "revisionGroup": "Ask without assumptions",
         "revisionRepeats": [
           "2.5"
@@ -10027,114 +10030,110 @@
         "page": "508–510",
         "groups": [
           {
-            "title": "STI epidemiology in older women (p508–509)",
+            "title": "STI epidemiology in older women and CDC 2021 update (p508–509)",
             "items": [
-              "Population prevalence of bacterial sexually transmitted infections in older adults is very low (less than 1% for Chlamydia trachomatis, Neisseria gonorrhoeae [printed gonorrhea], and syphilis), though rates may be higher in retirement communities or regions with dense sexually active older populations (such as Florida and Hawaii); estrogen-loss cervical epithelial changes may lower susceptibility",
-              "Viral sexually transmitted infections are more prevalent: in the Third National Health and Nutrition Examination Survey (NHANES III), herpes simplex virus 2 seroprevalence among adults aged 70 years or older was 28% overall, higher in women than men, and markedly higher in African-Americans (74%) and Mexican Americans (45%)",
-              "High-risk oncogenic HPV (HR-HPV) prevalence in women aged 57–85 (NSHAP) was 6% without significant age or racial and ethnic variation, similar to NHANES rates for ages 50–59",
-              "In the US, about 20% of cervical cancer cases but more than one-third of cervical cancer deaths occur in women aged 65 and older, yet most screening and HPV vaccination eligibility rules exclude older women",
-              "New HIV infections have increased in older US women (especially racial and ethnic minorities), primarily via heterosexual transmission; menopausal vaginal and rectal mucosal atrophy increases susceptibility to tears and abrasions that can facilitate HIV transmission; in 2010, 27% of Americans diagnosed with HIV/AIDS after age 50 were women"
+              "Bacterial STI prevalence in older adults is very low (<1% for Chlamydia trachomatis, Neisseria gonorrhoeae, and syphilis), though rates may cluster in dense retirement communities and hypoestrogenic cervical epithelium may reduce susceptibility",
+              "Viral STIs are far more prevalent: NHANES III HSV-2 seroprevalence at age ≥70 was 28% overall (higher in women than men; 74% African-American, 45% Mexican American)",
+              "High-risk oncogenic HPV (HR-HPV) prevalence in women aged 57–85 (NSHAP) was 6% without age or racial variation; women aged ≥65 account for ~20% of US cervical cancer cases but more than one-third of cervical cancer deaths",
+              "New HIV infections have increased in older women—mostly via heterosexual transmission—facilitated by menopausal vaginal and rectal mucosal atrophy causing microtears; in 2010, 27% of US HIV/AIDS diagnoses after age 50 were women",
+              "Current practice (CDC 2021): screen older women with new/multiple/concurrent partners; first-line regimens are doxycycline 100 mg PO BID × 7 d (chlamydia), ceftriaxone 500 mg IM once [1 g if ≥150 kg] (gonorrhea), and benzathine penicillin G 2.4 million units IM once (primary/secondary syphilis)"
             ]
           },
           {
-            "title": "Barrier methods, lubricants, and STI prevention (p509)",
+            "title": "Barrier methods, lubricants, and safer-sex counseling (p509)",
             "items": [
-              "Counsel older women with new or multiple partners on male condoms, nitrile female condoms, and dental dams for oral sex (all single-use only); few older adults use condoms, often assuming no pregnancy risk means no need",
-              "Male condoms work best on a fully erect penis (which some older men do not achieve until after coitus begins); female condoms do not require a full erection and may be preferable for some couples",
-              "Encourage foreplay and water- or silicone-based lubricants with condoms to reduce irritation from atrophic mucosa; oil-based lubricants degrade condoms, and water-based lubricants dry quickly and may increase friction if not reapplied",
-              "Avoid spermicide-coated condoms in postmenopausal women: unnecessary for contraception, shorter shelf-life, and associated with UTIs in younger women; nonlatex options exist for latex allergy"
+              "Counsel women with new or multiple partners on single-use male condoms, nitrile female condoms, and dental dams for oral sex; few older adults use condoms, often assuming no pregnancy risk means no need",
+              "Male condoms work best on a fully erect penis (which some older men reach only after coitus begins); female condoms do not require a full erection and may suit some couples better",
+              "Recommend foreplay plus water- or silicone-based lubricants with latex condoms (oil-based lubricants degrade latex; water-based dries quickly and can raise friction unless reapplied)",
+              "Avoid spermicide-coated condoms in postmenopausal women (unnecessary for contraception, shorter shelf-life, UTI association in younger women); offer nonlatex barriers for latex allergy"
             ]
           },
           {
             "title": "Sexual trauma, intimate partner violence, and elder sexual abuse (p509–510)",
             "items": [
-              "Lifetime intimate partner violence affects an estimated 20% to 26% of older women, with nearly 40% reporting severe violence in one study. In the National Social Life, Health and Aging Project (NSHAP), 9% of women aged 57 to 85 reported a lifetime history of forced sex (nearly 40% had the most recent event at age 19 or younger and 16% after age 40), and 3% of women aged 60 years or older in one study reported sexual coercion since age 55",
-              "History of sexual trauma or violence increases risk of vaginismus, dyspareunia, anorgasmia, lack of pleasure, and disturbing fantasies; psychotherapy combined with medical care and/or physical therapy can help",
-              "Risk factors for later-life sexual abuse and rape include lack of a partner, cognitive impairment, and institutionalization; few older women have ever been asked about victimization by a physician",
-              "Screen privately during new and annual visits (Table 35-4): normalize the topic, explain confidentiality and state mandatory-disclosure limits, ask concrete questions on threats/physical injury/forced sex, plus disability-specific interference (assistive devices, toileting, medications) and Elder Abuse Suspicion Index items (food, clothes, glasses, hearing aids, unwanted touch)",
-              "In acute or emergency care, suspect IPV or sexual abuse when an older woman presents with physical injury, vague symptoms on recurrent visits, acute mental status changes, or an accompanying person who interferes with clinician interaction"
+              "Lifetime IPV affects 20%–26% of older women (nearly 40% severe in one study); in NSHAP, 9% of women aged 57–85 reported lifetime forced sex (nearly 40% most recently at age ≤19, 16% after age 40), and 3% aged ≥60 reported coercion since age 55",
+              "Prior sexual trauma increases risk of vaginismus, dyspareunia, anorgasmia, lack of pleasure, and disturbing fantasies; combine psychotherapy with medical care and/or pelvic physical therapy",
+              "Risk factors for later-life sexual abuse and rape include lack of a partner, cognitive impairment, and institutionalization; few older women are ever asked about victimization",
+              "Screen privately at new/annual visits: normalize the topic, state confidentiality and local mandatory-reporting limits (Israel Penal Law §368d requires reporting abuse/sexual offenses against helpless older adults or facility residents), and ask concrete questions on threats, physical harm, forced sex, and interference with assistive devices, medications, food, or care (USPSTF 2025: I statement for asymptomatic elder abuse screening; stay alert to clinical red flags)",
+              "Acute-care red flags: unexplained physical injury, recurrent visits with vague symptoms, acute mental status change, or an accompanying person interfering with clinician interaction"
             ]
           }
         ],
-        "note": "Postmenopausal status never eliminates STI risk. Ask about partner concurrency and exposure types (genital, anal, oral) rather than using age to decide on STI testing or counseling.",
-        "source": "Hazzard 8e, Chapter 35, Figure 35-4, Table 35-4, p508–510",
+        "note": "Postmenopausal status never eliminates STI risk. Assess partner concurrency and genital/anal/oral exposure types rather than relying on age.",
+        "source": "Hazzard 8e, Chapter 35, p508–510; CDC STI Guidelines 2021; USPSTF 2025",
         "revisionGroup": "Ask without assumptions"
       },
       {
         "title": "Female Sexual Response Models and Systemic Aging Physiology",
-        "mnemonic": "Linear (Masters & Johnson: E-P-O-R) vs Cyclical (Basson: Intimacy leads to Arousal, and Arousal and Desire feed each other); Heart/AMI: resume within 1 wk, MD counseling #1 predictor",
+        "mnemonic": "Linear (Masters & Johnson: E-P-O-R) vs Cyclical (Basson: Intimacy → Arousal ↔ Desire); Uncomplicated AMI: resume ≤1 wk, MD counseling #1 predictor",
         "page": "511–516",
         "groups": [
           {
-            "title": "Masters & Johnson vs Basson models and aging male partner changes (p511–512)",
+            "title": "Sexual response models and aging male partner changes (p511–512)",
             "items": [
-              "Masters & Johnson's linear 4-phase model (excitement, plateau, orgasm, resolution; Kaplan 1979 added desire) shows three variable female response patterns (single or multiple peaks, plateau undulations, gradual rise) versus a more uniform single-peak male pattern with a refractory period",
-              "Female arousal and orgasm typically require direct clitoral or periclitoral stimulation (and for many women, nipple-areolar stimulation) before, during, and/or after penetration; adequate lubrication before penetration is especially important when an older male partner's erection is less firm",
-              "Aging brings 'feminization of the male sexual response cycle': greater need for tactile stimulation and foreplay, longer time to erection and orgasm, and longer refractory period — educating couples prevents anxiety and shame, and the mutual need for foreplay and longer male arousal can facilitate simultaneous orgasm for some couples",
-              "Basson's cyclical intimacy-based model describes overlapping phases where sexual desire may occur before OR after arousal, emphasizing relationship quality and intimacy; Hazzard's adaptation for older women (blue boxes, Fig. 35-5B) adds partner availability and capacity, ability to consent, and both sexual and nonsexual satisfaction (closeness, pleasing partner, fulfilling obligation, exerting control)"
+              "Masters & Johnson linear 4-phase model (excitement, plateau, orgasm, resolution; Kaplan 1979 added desire) shows three variable female patterns (single/multiple peaks, plateau undulations, gradual rise) vs a uniform single-peak male pattern with a refractory period",
+              "Female arousal and orgasm typically require direct clitoral/periclitoral stimulation (and often nipple-areolar stimulation) before, during, or after penetration; adequate lubrication before penetration helps when an older male partner's erection is less firm",
+              "Aging brings 'feminization of the male sexual response cycle': greater need for tactile stimulation/foreplay, longer time to erection and orgasm, and longer refractory period—educating couples prevents anxiety/shame and can facilitate simultaneous orgasm",
+              "Basson's cyclical intimacy-based model emphasizes overlapping phases where desire may occur before OR after arousal; Hazzard's geriatric adaptation adds partner availability/capacity, ability to consent, and both sexual and nonsexual satisfaction (closeness, pleasing partner, obligation, control)"
             ]
           },
           {
-            "title": "Neurovascular, cardiovascular, and diabetes effects (p514–515)",
+            "title": "Neurovascular, cardiovascular, and diabetes physiology (p514–515)",
             "items": [
-              "Central mediators (Fig. 35-6): dopamine, norepinephrine, melanocortins, oxytocin, estrogen, and testosterone generally promote desire, excitement, or orgasm; prolactin and 5-HT are generally inhibitory; peripheral genital vasocongestion is promoted by NO, VIP (Vasoactive intestinal peptide), prostaglandin E, and cholinergic fibers and inhibited by 5-HT",
-              "Microvascular disease from chronic smoking, hypercholesterolemia, or diabetes can impair clitoral sensation and orgasm; women with diabetes are less likely than men to discuss sex with a physician and more likely to stop sexual activity completely",
-              "Both treated and untreated hypertension are associated with lower sexual activity rates, but among sexually active older women, sexual problem rates are similar across treated HTN, untreated HTN, and normotensive groups; no antihypertensive class is consistently linked to female sexual dysfunction, and expert opinion supports counseling that treating HTN likely improves sexual function and longevity",
-              "US and European guidelines state patients with uncomplicated acute myocardial infarction (AMI) can resume sexual activity within 1 week; most previously active older women resume within 1 year, and receipt of physician counseling about resuming sex is the single most important predictor of resumption",
-              "Phosphodiesterase inhibitors have not demonstrated comparable efficacy in women; the Eros Therapy (UroMetrics) clitoral pump is the only FDA-approved device for female sexual dysfunction and may assist some women with microvascular disease"
+              "Central mediators: dopamine, norepinephrine, melanocortins, oxytocin, estrogen, and testosterone generally facilitate desire, subjective excitement, or orgasm; serotonin (5-HT) and prolactin are generally inhibitory; peripheral genital vasocongestion is promoted by NO, VIP, prostaglandin E, and cholinergic fibers and inhibited by 5-HT",
+              "Microvascular disease (smoking, hypercholesterolemia, diabetes) impairs clitoral sensation and orgasm; women with diabetes are less likely than men to discuss sex with a physician and more likely to stop sexual activity completely",
+              "Both treated and untreated hypertension lower sexual activity rates, but among sexually active older women problem rates are similar across treated HTN, untreated HTN, and normotensive groups; no antihypertensive class consistently causes female sexual dysfunction—counsel that treating HTN likely improves sexual function and longevity",
+              "After uncomplicated AMI, US and European guidelines allow resuming sex within 1 week; most previously active older women resume within 1 year, and physician counseling is the single most important predictor of resumption",
+              "PDE inhibitors lack comparable efficacy in women; the Eros Therapy clitoral vacuum pump is the only FDA-approved device for female sexual dysfunction"
             ]
           },
           {
-            "title": "Musculoskeletal, gastrointestinal, and cancer effects (p515–516)",
+            "title": "Musculoskeletal, gastrointestinal, and oncology effects (p515–516)",
             "items": [
-              "Parity, childbirth injury, trauma, obesity, and sedentariness weaken pelvic floor musculature (promoting prolapse and incontinence); hip arthritis, hip fracture, osteoporosis, and vertebral compression fractures make the supine 'missionary' position difficult — suggest side-lying or nonpenetrative sex; endorphin release during pleasurable sex may alleviate musculoskeletal pain",
-              "More than one-third of women aged 65 years or older are obese, though obesity's direct effect on older women's sexual function and satisfaction remains poorly defined due to body-image variation and comorbid chronic illness",
-              "GI contributors include stool and flatus incontinence (often causes cessation of sex; screen all older women who stopped or want to resume sex after a hiatus for anal and urinary incontinence), hemorrhoids (can bleed, especially with anal intercourse), borborygmi (time meals), and constipation (a treatable cause of dyspareunia — time sex after moving bowels)",
-              "Cancer treatments frequently impair or remove sexual organs and cause severe vulvovaginal atrophy (VVA)/dyspareunia and low libido; counsel all women regardless of age or partner status, document baseline sexual function before treatment, and offer vaginal dilation therapy to women undergoing pelvic radiation to preserve capacity for sex and future exams"
+              "Parity, childbirth injury, trauma, obesity (>1/3 of women aged ≥65), and sedentariness weaken pelvic floor muscles (prolapse, incontinence); hip arthritis/fracture and osteoporotic vertebral fractures hinder the supine 'missionary' position—advise side-lying or nonpenetrative sex; endorphin release may ease musculoskeletal pain",
+              "GI barriers: screen all older women who stopped or wish to resume sex after a hiatus for anal (stool/flatus) and urinary incontinence; hemorrhoids can bleed (especially with anal sex); time meals for borborygmi and treat constipation (time sex after bowel movements) to prevent constipation-related dyspareunia",
+              "Cancer care: counsel all women regardless of age or partner status, document baseline sexual function before treatment, and offer vaginal dilation therapy during/after pelvic radiation to preserve vaginal capacity for sex and exams; physician counseling cuts sexual avoidance and morbidity"
             ]
           }
         ],
-        "note": "Physician counseling is a modifiable determinant of outcomes in both cardiovascular disease and oncology: women who discuss sex with a physician are significantly more likely to resume sex after AMI and less likely to avoid sex or develop complex sexual morbidity after cancer.",
-        "source": "Hazzard 8e, Chapter 35, Figures 35-5 and 35-6, p511–516",
+        "note": "Physician counseling is a top modifiable predictor of sexual recovery after both AMI and cancer treatment.",
+        "source": "Hazzard 8e, Chapter 35, p511–516",
         "revisionGroup": "Evaluate the concern"
       },
       {
-        "title": "Menopause, Endocrine Physiology, and Genitourinary Syndrome of Menopause (GSM)",
-        "mnemonic": "Menopause 51 y (lifespan 81 y, 1 in 5 surgical); Low E2 causes Thin/Dry/Short/High pH/Low Glycogen & Lactobacilli, leading to GSM (rule out dermatosis and cancer)",
+        "title": "Menopause, Endocrine Physiology, Skin Aging, and GSM",
+        "mnemonic": "Menopause 51 y (lifespan 81 y, 1 in 5 surgical); Low E2 → Thin/Dry/Short/High pH/Low Glycogen & Lactobacilli + 1/3 skin collagen lost in first 5 y",
         "page": "513–514",
         "groups": [
           {
-            "title": "Menopause, surgical menopause, and systemic estrogen/neuroendocrine actions (p513–514)",
+            "title": "Menopause, surgical menopause, skin collagen, and neuroendocrine axes (p513–514)",
             "items": [
-              "Median age of natural menopause in the US is 51 years and average female lifespan is 81 years, so women can live one-third or more of life in menopause",
-              "About 1 in 5 US women aged 57–85 in NSHAP reported surgical menopause (bilateral oophorectomy, chemotherapy, or radiation before natural menopause); bilateral oophorectomy pre- or postmenopause also causes an abrupt, irreversible loss of ovarian androgen production",
-              "Estrogen maintains skin, subcutaneous, mucosal (vaginal, bladder, rectal), and musculoskeletal integrity, vaginal pH and microflora, vaginal and clitoral blood flow via nitric oxide synthase regulation, and sensory perception",
-              "Centrally, estrogen appears to exert neurotrophic and neuroprotective effects mitigating age-related hypothalamic damage and modulates serotonin and norepinephrine metabolism (which may explain effects on sleep, mood, memory, and sexual response); loss of HPA (hypothalamic-pituitary-adrenal) neural pulsatility and waning rhythmic central VIP synthesis by middle age also accompany menopause"
+              "US median natural menopause age is 51 years and average female lifespan is 81 years, so women spend one-third or more of life postmenopausal",
+              "About 1 in 5 women aged 57–85 report surgical menopause (bilateral oophorectomy, chemotherapy, or radiation before natural menopause); bilateral oophorectomy pre- or postmenopause causes an abrupt, irreversible loss of ovarian androgen production",
+              "Estrogen maintains skin, subcutaneous, mucosal (vaginal, bladder, rectal), and musculoskeletal integrity, vaginal pH/microflora, nitric oxide synthase-mediated genital blood flow, and sensation; skin collagen drops sharply after menopause—nearly one-third lost in the first 5 years (~2.1%/year across 15 postmenopausal years; linked to postmenopausal duration, not chronological age; natural menopause shifts toward relative androgen excess)",
+              "Centrally, estrogen has neurotrophic/neuroprotective effects and modulates serotonin and norepinephrine (affecting sleep, mood, memory, and sexual response); waning central VIP rhythms and loss of hypothalamic-pituitary-ovarian (HPO) axis pulsatility mark menopause (note Hazzard p514 slips by writing HPA instead of HPO for sex-hormone pacing)"
             ]
           },
           {
-            "title": "GSM anatomic changes, physiologic changes, and symptoms (p513)",
+            "title": "Genitourinary syndrome of menopause (GSM) changes and symptoms (p513)",
             "items": [
-              "Genitourinary syndrome of menopause (GSM, adopted 2014) describes the genital and urinary signs and symptoms of estrogen deficiency and aging",
-              "Anatomic changes: narrowing and shortening of the vaginal barrel, decreased mucosal elasticity, mucosal atrophy, hypopigmentation and erythema, loss of vaginal folds, increased fragility, friability, fissures and petechiae, thinning or loss of labia minora, diminished mons pubis fat pad, uterine or vaginal prolapse, and urethral eversion, prolapse or atrophy",
-              "Physiologic changes: decreased lubrication, reduced vaginal blood flow, decreased epithelial glycogen and lactobacilli, and increased vaginal pH (loss of acidity increases propensity for bacterial vaginitis)",
-              "Symptoms: vulvovaginal dryness, irritation, burning and tenderness, itching, dyspareunia, postcoital bleeding, decreased arousal and libido, orgasm difficulty, plus urinary symptoms (recurrent UTIs, dysuria, frequency and urgency) and exacerbated urinary or fecal incontinence",
-              "Maintaining sexual activity in later life appears to help offset some local genital changes by preserving vulvovaginal tissue elasticity, pelvic floor musculature, and pelvic joint flexibility, and may mitigate estrogen-related sensory decline"
+              "GSM (adopted 2014) encompasses genital and urinary signs and symptoms caused by estrogen loss and aging",
+              "Anatomic changes: narrowed/shortened vaginal barrel, reduced elasticity, mucosal atrophy, hypopigmentation/erythema, loss of vaginal folds, fragility/friability/fissures/petechiae, thinning/loss of labia minora, reduced mons pubis fat pad, pelvic organ prolapse, and urethral eversion/prolapse/atrophy",
+              "Physiologic changes: decreased lubrication, reduced vaginal blood flow, decreased epithelial glycogen and lactobacilli, and increased vaginal pH (raising bacterial vaginitis propensity)",
+              "Symptoms: dryness, irritation, burning, tenderness, itching, dyspareunia, postcoital bleeding, decreased arousal/libido, orgasm difficulty, plus dysuria, urgency/frequency, recurrent UTIs, and worsened urinary/fecal incontinence; ongoing sexual activity helps preserve local tissue elasticity and pelvic floor tone"
             ]
           },
           {
             "title": "Differential diagnosis and androgen physiology (p513)",
             "items": [
-              "Table 35-5 explicitly warns that GSM-like symptoms warrant medical evaluation to rule out contact irritant dermatitis, vulvar dermatoses, infections, and dysplasia or cancer of the urogenital tract",
-              "Exogenous estrogen is FDA-approved for moderate-to-severe dyspareunia (detailed regimens and preparations are covered in Chapter 36, Table 36-3, p536)",
-              "Testosterone and DHEA support female libido, arousal, genital sensation, and orgasm; testosterone loss can worsen vaginal atrophy, thin pubic hair, and impair well-being, though endogenous androgen levels do not reliably predict sexual function",
-              "A large meta-analysis confirmed testosterone therapy improved low libido in women with bilateral oophorectomy/ovarian loss and in postmenopausal women with or without estrogen (estrogen lowers bioavailable testosterone by raising SHBG)",
-              "Testosterone and DHEA remain off-label for female sexual dysfunction in the US and most countries and require close monitoring for side effects; testosterone carries a rare risk of irreversible deepening of the voice and facial hair growth and lacks established long-term safety and efficacy in postmenopausal women (2019 Global Consensus Position Statement noted physiologic dosing lacked severe short-term side effects)"
+              "Always examine persistent GSM symptoms or postcoital bleeding to exclude contact irritant dermatitis, vulvar dermatoses (e.g., lichen sclerosus), infections, and urogenital dysplasia or cancer",
+              "Testosterone and DHEA support female libido, arousal, genital sensation, and orgasm, but endogenous serum androgen levels do not reliably predict sexual function (and oral estrogen raises SHBG, reducing bioavailable testosterone)",
+              "Meta-analyses and the 2019 Global Consensus Position Statement confirm physiologic-dose testosterone improves low libido in postmenopausal HSDD (natural or surgical, with or without estrogen) without severe short-term adverse events, but serum testosterone must not be used to diagnose HSDD, therapy remains off-label, rare irreversible virilization (deep voice, facial hair) can occur, and long-term safety in older women is unestablished"
             ]
           }
         ],
-        "note": "Do not assume postcoital bleeding or persistent vulvar irritation after menopause is purely GSM — always examine and rule out dermatoses, infection, or malignancy.",
-        "source": "Hazzard 8e, Chapter 35, Table 35-5, p513–514",
+        "note": "Never assume postmenopausal postcoital bleeding or chronic vulvar irritation is simple GSM—always inspect and rule out dermatoses, infection, or malignancy.",
+        "source": "Hazzard 8e, Chapter 35, p513–514; Kamp et al. 2022; Davis et al. JCEM 2019",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -10148,80 +10147,79 @@
         ]
       },
       {
-        "title": "Sexual History-Taking, PLISSIT, DSM-5 Criteria, and Clinical Evaluation",
-        "mnemonic": "PLISSIT (P-LI-SS-IT) + Therapeutic Moment (E-V-H-E-H); DSM-5 = >=6 mo + Personal Distress + Exclude other causes (Interest/Arousal >=3 of 6)",
+        "title": "Sexual History-Taking, Counseling Models, DSM-5 Criteria, and Evaluation",
+        "mnemonic": "PLISSIT (P-LI-SS-IT) + Therapeutic Moment (E-V-H-E-H); DSM-5 = ≥6 mo + Personal Distress + Exclude other causes (Interest/Arousal ≥3 of 6)",
         "page": "516–522",
         "groups": [
           {
-            "title": "Routine sexual history, LGBT inclusivity, and counseling models (p516–518)",
+            "title": "Routine sexual history, LGBT inclusivity, and counseling frameworks (p516–518)",
             "items": [
-              "Signal openness to sexual minorities with visible cues such as a rainbow flag icon or explicit nondiscrimination statement (Fig. 35-7) and add 'Do you have any sexual problems or concerns?' to intake checklists",
-              "Table 35-6 routine history: ensure privacy, transition smoothly from home and safety questions, ask about partner number and gender (signaling nonjudgment on nonmonogamy and same-sex relationships), last sexual activity and reasons for stopping, contact types (genital, anal, oral), satisfaction, partner health and problems, forced sex, STI (Sexually Transmitted Infections) testing and barriers, and leave the door open or schedule a dedicated follow-up visit",
-              "PLISSIT model (Table 35-7A): Permission (legitimize concerns), Limited Information (NIA AgePage, AARP (American Association of Retired Persons), WomanLab.org, ACS booklets), Specific Suggestions (tailored actions for dysfunction or resumption), Intensive Therapy (referral to ISSWSH, SSTAR, or women's health pelvic PT); Ex-PLISSIT embeds permission-giving at every stage",
-              "Therapeutic Moment model (Table 35-7B): Empathy (acknowledge pain and concern), Validation (share normative data), Healing (convey willingness to treat), Expectations (multiple visits, limits of evidence), Hope (optimistic, realistic prognosis)"
+              "Signal openness to LGBT patients with visible cues (nondiscrimination statement or rainbow flag) and include 'Do you have any sexual problems or concerns?' on intake checklists",
+              "Routine history: ensure privacy, transition from home/safety questions, ask neutrally about partner number and gender (nonmonogamy, same-sex), last sex and reasons for stopping, contact types (genital/anal/oral), satisfaction, partner health/problems, forced sex, and STI testing/barriers; offer a dedicated follow-up visit when needed",
+              "PLISSIT model: Permission (legitimize concerns), Limited Information (normative/condition-specific resources), Specific Suggestions (tailored steps), Intensive Therapy (referral to sexual-health specialist or pelvic PT); Ex-PLISSIT embeds permission-giving at every stage",
+              "Therapeutic Moment model: Empathy (acknowledge pain/concern), Validation (normative data), Healing (willingness to treat), Expectations (multiple visits, evidence limits), Hope (realistic optimism)"
             ]
           },
           {
-            "title": "DSM-5 definitions of female sexual dysfunction (p516–520)",
+            "title": "DSM-5 diagnostic criteria for female sexual dysfunction (p516–520)",
             "items": [
-              "DSM-5 merged dyspareunia and vaginismus into Genito-Pelvic Pain/Penetration Disorder, and merged hypoactive sexual desire disorder and arousal disorder into Female Sexual Interest/Arousal Disorder",
-              "All three DSM-5 disorders require: Criterion B minimum duration of approximately 6 months; Criterion C clinically significant distress in the individual (NOT partner dissatisfaction alone, unlike criteria in use as recently as the early 1990s); and Criterion D not better explained by a nonsexual mental disorder, severe relationship distress (e.g., partner violence), substance/medication, or another medical condition",
-              "Female Sexual Interest/Arousal Disorder requires at least 3 of 6 Criterion A symptoms: absent or reduced interest, erotic thoughts or fantasies, initiation or receptivity, excitement or pleasure in approximately 75% to 100% of encounters, response to internal or external cues, or genital or nongenital sensations in approximately 75% to 100% of encounters. Specify whether lifelong or acquired, generalized or situational, and mild, moderate, or severe distress",
-              "Female Orgasmic Disorder requires marked delay, infrequency, or absence of orgasm or markedly reduced intensity on approximately 75% to 100% of occasions. Specify whether lifelong or acquired, generalized or situational, never experienced orgasm under any situation, and severity",
-              "Genito-Pelvic Pain/Penetration Disorder requires 1 or more of 4 persistent or recurrent difficulties: vaginal penetration, marked vulvovaginal or pelvic pain, marked anticipatory fear or anxiety of pain, or marked pelvic floor muscle tensing. Specify whether lifelong or acquired and severity (there is no generalized or situational specifier)",
-              "Figure 35-8 highlights that the percentage of women experiencing a sexual problem is substantially higher than the percentage both experiencing and bothered by it"
+              "DSM-5 merged dyspareunia + vaginismus into Genito-Pelvic Pain/Penetration Disorder, and merged HSDD + arousal disorder into Female Sexual Interest/Arousal Disorder",
+              "All three disorders require: duration ≥~6 months; clinically significant distress in the individual (NOT partner dissatisfaction alone); and not better explained by a nonsexual mental disorder, severe relationship distress/partner violence, substance/medication, or another medical condition (low sexual frequency is NOT a criterion)",
+              "Female Sexual Interest/Arousal Disorder: ≥3 of 6 symptoms (reduced interest, erotic thoughts/fantasies, initiation/receptivity, excitement/pleasure in ~75%–100% of encounters, response to cues, genital/nongenital sensations in ~75%–100% of encounters); specify lifelong/acquired, generalized/situational, severity",
+              "Female Orgasmic Disorder: marked delay/infrequency/absence or reduced intensity on ~75%–100% of occasions; specify lifelong/acquired, generalized/situational, never experienced orgasm under any situation, severity",
+              "Genito-Pelvic Pain/Penetration Disorder: ≥1 of 4 persistent/recurrent difficulties (vaginal penetration, marked vulvovaginal/pelvic pain, marked anticipatory fear/anxiety, marked pelvic floor tensing); specify lifelong/acquired and severity (NO generalized/situational specifier)",
+              "Population prevalence of experiencing a sexual problem substantially exceeds the proportion both experiencing and bothered by it"
             ]
           },
           {
-            "title": "Etiology, implicated drugs, distress assessment, and physical exam (p518, 521–522)",
+            "title": "Etiology, implicated drugs, distress tools, and educational exam (p518, 521–522)",
             "items": [
-              "Secondary causes span psychological (depression, substance use), biological (illness, disability, surgery, cancer therapy), and social and partner factors; treating underlying conditions (incontinence, vaginal atrophy, sleep dysfunction, depression) is an essential first step, as disease control can offset medication side effects",
-              "Table 35-9 lists drugs implicated in sexual dysfunction (with limited evidence in older women): antiepileptics (carbamazepine, phenobarbital, phenytoin, primidone), cardiovascular/antihypertensives (amiodarone, beta-blockers with footnote that no antihypertensive class is consistently linked in older women, CCBs, clonidine, digoxin, HCTZ, lipid-lowering agents, methyldopa, prazosin, reserpine, spironolactone), hormone-affecting drugs (aromatase inhibitors, cimetidine, raloxifene, spironolactone, tamoxifen), H2 blockers, hormones, ketoconazole, narcotic analgesics, psychoactive drugs (amphetamines, antipsychotics, barbiturates, benzodiazepines, lithium, MAOIs, opioids, SSRIs, SNRIs, TCAs), and steroids",
-              "Assess distress informally ('How much does this problem bother you?': a lot, somewhat, not at all) or with PROMIS sexual function measures (the Derogatis Female Sexual Distress Scale is not validated in geriatric women); interview patient alone first and partner alone only with patient permission (Table 35-10)",
-              "Perform a skilled gynecologic exam to identify underlying pathology: a vulvar cotton-swab test can localize and quantify vulvar pain (though specificity is questioned), a hand mirror or diagram educates the patient on anatomy and penetration depth, and graded vaginal dilators demonstrate vaginal capacity"
+              "Treat underlying biological, psychological, and relational conditions (incontinence, VVA, sleep dysfunction, depression) as the essential first step—disease control can offset medication side effects",
+              "Implicated drug classes (limited evidence in older women): antiepileptics (carbamazepine, phenobarbital, phenytoin, primidone), cardiovascular/antihypertensives (no class consistently linked in older women), hormone-affecting drugs (aromatase inhibitors, tamoxifen, raloxifene, cimetidine, spironolactone), H2 blockers, exogenous hormones/GnRH agonists, ketoconazole, steroids, opioids, and psychoactive drugs (SSRIs, SNRIs, TCAs, MAOIs, antipsychotics, benzodiazepines, lithium)",
+              "Gauge distress informally ('How much does this problem bother you?': a lot, somewhat, not at all) or with PROMIS sexual function measures (Derogatis scale is not validated in geriatric women); interview patient alone first and partner alone only with permission",
+              "Educational gynecologic exam: cotton-swab test localizes/quantifies vulvar tenderness (specificity questioned), hand mirror or diagram teaches anatomy and penetration depth, and graded vaginal dilators demonstrate capacity"
             ]
           }
         ],
-        "note": "Low frequency of sexual activity is NOT a DSM-5 diagnostic criterion for female sexual dysfunction, and a medication's presence in Table 35-9 does not prove causality in an individual patient without checking timing and underlying disease.",
-        "source": "Hazzard 8e, Chapter 35, Figures 35-7 and 35-8, Tables 35-6 to 35-10, p516–522",
+        "note": "Low frequency of sex is never a DSM-5 criterion, and a drug appearing on an implicated-medications list does not prove causality without evaluating timing and underlying illness.",
+        "source": "Hazzard 8e, Chapter 35, p516–522",
         "revisionGroup": "Evaluate the concern"
       },
       {
         "title": "Clinical Management of Pain, Orgasm, and Medical Therapies",
-        "mnemonic": "3 FDA-approved postmenopausal drugs = CEE, Ospemifene, Intravaginal Prasterone; Lubricants (at sex) vs Moisturizers (2–3x/wk); NO FDA approval for CO2 laser or postmenopausal HSDD drugs (book)",
+        "mnemonic": "Lubricants (at sex) vs Moisturizers (2–3×/wk); GSM: nonhormonal → local E2 / prasterone / ospemifene (CHECK breast-cancer labels!); NO CO2 laser; Flibanserin <65 y only",
         "page": "522–523",
         "groups": [
           {
-            "title": "Genitopelvic pain/penetration disorder, lubricants, moisturizers, and devices (p522–523)",
+            "title": "Genitopelvic pain, lubricants, moisturizers, physical therapy, and lasers (p522–523)",
             "items": [
-              "Management follows the American College of Obstetricians and Gynecologists (ACOG) Practice Bulletin No. 213 (printed as '2013' on p522 and corrected to 213 in Further Reading, p524) and the 2018 International Menopause Society White Paper, ideally using an interdisciplinary approach of medical care, pelvic physical therapy, and psychotherapy (cognitive-behavioral therapy, mindfulness, and sensate focus); note that few trials enroll women aged 65 years or older",
-              "Lubricants are used immediately before or during intercourse to reduce friction (Table 35-11): water-based (inexpensive, compatible with latex and silicone, best for yeast-prone women, dries quickly/tacky, may contain glycerin or paraben), silicone-based (long-lasting, usable in water, compatible with latex, incompatible with silicone and rubber, not recommended for yeast-prone women), oil-based (long-lasting, good for masturbation, degrades condoms)",
-              "Moisturizers are used routinely 2–3 times per week (Table 35-11): hydrate vaginal lining, work for several days, may make tissue more pliable, condom-compatible, may contain glycerin; both moisturizers and lubricants can be combined with hormone therapy",
-              "Pelvic physical therapy is effective for dyspareunia with a pelvic, abdominal, or low-back component and for vaginismus; graded vaginal dilators help women resuming intercourse after a long hiatus, vaginal stenosis from radiation or extreme atrophy, and vaginismus",
-              "Microablative fractional CO2 and Erbium YAG vaginal lasers show short-term VVA symptom data but are NOT FDA-approved for VVA, and in 2018 the US FDA issued warnings about injuries from intravaginal lasers"
+              "Interdisciplinary care (ACOG Practice Bulletin No. 213 [misprinted 2013 on p522] & 2018 IMS White Paper) combines medical treatment, pelvic physical therapy (for pelvic/abdominal/low-back pain and vaginismus), and psychotherapy (CBT, mindfulness, sensate focus); few trials enroll women ≥65",
+              "Lubricants (immediately before/during sex): water-based (inexpensive, latex/silicone-compatible, best if yeast-prone, dries quickly/tacky), silicone-based (long-lasting, usable in water, latex-compatible, incompatible with silicone/rubber toys, avoid if yeast-prone), oil-based (long-lasting, good for masturbation, degrades latex condoms)",
+              "Moisturizers (routinely 2–3×/week): hydrate vaginal lining for several days, may strengthen tissue, condom-compatible; both lubricants and moisturizers can be combined with hormone therapy",
+              "Graded vaginal dilators help women resuming sex after a long hiatus, post-radiation stenosis, extreme atrophy, and vaginismus",
+              "Microablative fractional CO2 and Erbium YAG vaginal lasers are NOT FDA-approved for VVA; the 2018 FDA safety warning cited injuries (NAMS 2020: insufficient placebo-controlled evidence)"
             ]
           },
           {
-            "title": "Orgasm disorder management (p523)",
+            "title": "Orgasmic disorder management (p523)",
             "items": [
-              "Tailor care to lifelong vs acquired and situational vs generalized patterns; acquired situational orgasmic disorder is most common and typically arises with decreased libido and/or relational strain",
-              "Primary treatment focuses on masturbation instruction ('sexual skills training', manual or with a vibrator), sensitive to the woman's attitudes and experience, as women aged 75 years or older often report less or no prior masturbation",
-              "Supplement with vulvar and clitoral anatomy education, variations in female orgasm, psychotherapy, evaluation for concurrent arousal disorder, and screening for comorbid sleep dysfunction (common across libido, arousal, and orgasm disorders)"
+              "Tailor to lifelong vs acquired and situational vs generalized; acquired situational orgasmic disorder is most common (typically with low libido and/or relationship strain)",
+              "Primary intervention is sensitive masturbation / 'sexual skills training' (manual or vibrator), accounting for less or no prior masturbation experience in women aged ≥75",
+              "Add vulvar/clitoral anatomy education, orgasm-variation counseling, psychotherapy, arousal evaluation, and screening for comorbid sleep dysfunction"
             ]
           },
           {
-            "title": "Medical therapy for female sexual dysfunction (p513, 523)",
+            "title": "Medical therapy, FDA label safety, and breast cancer survivorship (p513, 523)",
             "items": [
-              "Hazzard lists three FDA-approved medical treatments for postmenopausal sexual dysfunction and dyspareunia: conjugated equine estrogen, ospemifene, and intravaginal prasterone. Other local vulvovaginal estrogen creams, tablets, and rings are commonly used off-label for menopausal dyspareunia (specific local regimens in Chapter 36 Table 36-3, p536: 10 mcg estradiol tablet daily for 2 weeks then twice weekly, low-dose ring every 90 days, or prasterone 6.5 mg daily)",
-              "Hormone products are NOT approved for female sexual interest/arousal disorder, though relieving VVA-related dyspareunia can secondarily improve desire and arousal",
-              "Flibanserin (a daily oral serotonin agonist and antagonist) and bremelanotide (an as-needed self-injected melanocortin-4 receptor agonist) were approved for premenopausal hypoactive sexual desire disorder and not for postmenopausal women in Hazzard (current practice update, 2025 US FDA label: flibanserin now includes postmenopausal women younger than 65 years at 100 mg orally at bedtime, is contraindicated with hepatic impairment or moderate or strong CYP3A4 inhibitors, and carries an increased risk of syncope with alcohol)",
-              "Off-label androgen therapy for interest/arousal disorder: systematic reviews show NO efficacy for DHEA formulations (distinct from local intravaginal prasterone for VVA/dyspareunia), whereas testosterone shows some benefit for low libido but carries risk of irreversible virilization and unestablished safety in older women",
-              "Tibolone has limited evidence and no FDA approval; off-label PDE inhibitors lack established safety or convincing benefit in older women; for SSRI-induced dysfunction consider lowering or stopping the SSRI, switching antidepressants, or adding bupropion; use TCAs and anticonvulsants for vulvovestibulitis cautiously in older women due to exaggerated CNS side effects"
+              "GSM pharmacotherapy: low-dose vaginal estradiol (4 µg/10 µg insert/tablet daily × 2 wk then 2×/wk; 7.5 µg/d Estring every 90 d [not systemic Femring]), CEE cream, intravaginal prasterone (6.5 mg daily at bedtime), or oral ospemifene (60 mg daily with food); note Hazzard p523 mistakenly calls local estradiol tablets/rings/creams off-label, whereas they are FDA-approved (2025–2026 FDA updates also removed CV/breast/dementia boxed warnings from low-dose vaginal estrogen labels)",
+              "Breast cancer safety (FDA 2026 / ACOG 2021 / NAMS 2020): start nonhormonal moisturizers/lubricants first; ospemifene carries a BOXED WARNING (endometrial cancer, stroke, DVT), is CONTRAINDICATED in estrogen-dependent neoplasia, and should NOT be used in active or prior breast cancer; intravaginal prasterone is contraindicated in undiagnosed bleeding and NOT studied after breast cancer (estrogen is a metabolite); low-dose vaginal estrogen requires oncologist coordination",
+              "Central HSDD drugs: Hazzard notes neither flibanserin nor bremelanotide was approved postmenopause; under updated FDA labels, flibanserin (100 mg PO qHS, stop at 8 wk if no benefit; boxed warning: alcohol hypotension/syncope, contraindicated with mod/strong CYP3A4 inhibitors or hepatic impairment) now includes postmenopausal women <65 y ONLY (NOT indicated in geriatric ≥65 y), while bremelanotide (1.75 mg SC ≥45 min pre-sex, max 1/24 h & ≤8/mo; contraindicated in uncontrolled HTN/CVD; nausea 40%, hyperpigmentation 1%) remains premenopausal only",
+              "Off-label & cautions: systemic DHEA shows NO efficacy for interest/arousal disorder (distinct from local prasterone for VVA); testosterone helps postmenopausal HSDD off-label but risks irreversible virilization and lacks long-term geriatric safety; tibolone is not FDA-approved; PDE inhibitors lack benefit/safety; for SSRI-induced dysfunction consider dose reduction, switching, or adding bupropion; use TCAs/anticonvulsants cautiously for vulvovestibulitis due to CNS adverse effects"
             ]
           }
         ],
-        "note": "Distinguish local intravaginal prasterone (FDA-approved for postmenopausal dyspareunia due to VVA) from systemic DHEA supplements (no proven efficacy for sexual interest/arousal disorder), and match every intervention to whether the primary complaint is pain, arousal, orgasm, or desire.",
-        "source": "Hazzard 8e, Chapter 35, Table 35-11, p513, 522–523",
+        "note": "Distinguish local intravaginal prasterone (for VVA dyspareunia; unstudied after breast cancer) from systemic DHEA (no efficacy for low desire), and verify FDA contraindications before prescribing ospemifene or flibanserin in older women.",
+        "source": "Hazzard 8e, Chapter 35, p513, 522–523; Ch 36 p536; FDA Labels 2025–2026; ACOG 2021; NAMS 2020",
         "revisionGroup": "Tailor treatment"
       }
     ],
@@ -22522,43 +22520,42 @@
     ],
     "71s": [
       {
-        "title": "Goals-of-Care Conversations: Gaps, Barriers, and the 6-Step Approach",
-        "mnemonic": "Prepare, then Clarify (Ask), then Educate & Explore (Ask-Tell-Ask), then Respond (NURSE), then Guide, then Summarize",
+        "title": "Goals-of-Care Conversations: Gaps, Barriers, and the Six-Step Approach",
+        "mnemonic": "Prepare -> Clarify (Ask) -> Educate & Explore (ASK-TELL-ASK) -> Respond (NURSE) -> Guide -> Summarize",
         "page": "1089–1092",
         "groups": [
           {
-            "title": "Epidemiology, Benefits, and Current Communication Gaps (p1089)",
+            "title": "Chronic Illness Burden, Benefits, and Communication Gaps (p1089)",
             "items": [
-              "The number of Americans aged 65 and older is projected to double from 52 million in 2018 to 95 million by 2060, and average US life expectancy rose from 68 years in 1950 to 79 years in 2017.",
-              "Approximately 80% of older adults have at least one chronic medical condition and 77% have at least two; the majority of hospice diagnoses are now noncancer related, such as congestive heart failure, chronic obstructive pulmonary failure, or dementia.",
-              "Effective communication improves diagnostic accuracy, health outcomes, treatment adherence, and patient satisfaction, and effective end-of-life communication is associated with decreased intensity of care, increased quality of life, and improved quality of dying.",
-              "In a systematic review of advance care planning in older adults, 61% to 91% wanted to discuss end-of-life care with their providers—preferring open, honest discussions started early by physicians before cognitive impairment or severe illness—yet in studies only an estimated 2% to 29% of frail older adults had discussed end-of-life plans with a health care professional.",
-              "In one study of 60 recorded patient-internist advance directive discussions, physicians spent 70% of the time talking and initiated more detailed discussions about patient values and goals less than 33% of the time."
+              "Approximately 80% of older adults have >=1 chronic medical condition and 77% have >=2; noncancer illnesses (congestive heart failure, chronic obstructive pulmonary disease, dementia) now comprise the majority of hospice diagnoses.",
+              "Effective communication improves diagnostic accuracy, health outcomes, treatment adherence, and satisfaction; effective end-of-life communication is associated with lower care intensity, better quality of life, and improved quality of dying (without increasing patient depression or worry — Wright et al., JAMA 2008).",
+              "Desire vs delivery gap: 61%–91% of older adults want to discuss end-of-life care early with clinicians (to honor wishes before decline and ease loved ones' burden), yet only an estimated 2%–29% of frail older adults have discussed end-of-life plans with a health professional.",
+              "Clinician dominance: in one study of 60 recorded advance-directive visits, physicians talked 70% of the time and explored patient values and goals in detail <33% of the time."
             ]
           },
           {
-            "title": "Provider Barriers and Suggested Solutions (p1090)",
+            "title": "Provider Barriers and Practical Solutions (p1090)",
             "items": [
-              "Provider time: reserve specific (and if possible longer) visits for goals-of-care and advance care planning discussions, hold conversations over time in small chunks rather than in crisis only, and use pre-/post-visit reflection resources such as prepareforyourcare.org.",
-              "Provider training: engage in standardized communication training during medical school and residency and continuing medical education such as Vital Talk and the American Academy of HealthCare Communication.",
-              "Prognostic uncertainty: acknowledge uncertainty upfront, frame discussions within best, worst, and most likely scenarios, and use prognostic calculators such as eprognosis.org.",
-              "Fear of offending patients: routinize goals-of-care and advance care planning conversations with all patients, and ask permission to have the conversation and how much information they want."
+              "Provider time: schedule dedicated (ideally longer) visits for goals-of-care and advance care planning discussions, talk iteratively in small chunks rather than only in crisis, and use pre-/post-visit reflection tools (e.g., prepareforyourcare.org).",
+              "Provider training: complete standardized communication training in medical school, residency, and continuing medical education (e.g., VitalTalk, Academy of Communication in Healthcare).",
+              "Prognostic uncertainty: acknowledge uncertainty upfront, frame expectations in best-case, worst-case, and most likely scenarios, and supplement judgment with prognostic calculators (e.g., eprognosis.org / eprognosis.ucsf.edu).",
+              "Fear of offending patients: make goals-of-care and advance care planning routine for all older patients, and explicitly ask permission to discuss and how much information they want."
             ]
           },
           {
-            "title": "Suggested Six-Step Approach and ASK-TELL-ASK (p1090–1092)",
+            "title": "The Six-Step Approach and ASK-TELL-ASK (p1090–1092)",
             "items": [
-              "Step 1 (Prepare): secure protected clinic time (outpatient) or a private space (inpatient), invite patient-chosen family and caregivers and relevant clinicians (consulting MDs, nurses, chaplains), clarify treatment options and prognosis beforehand, and hold a brief inpatient provider premeeting to align agenda and prognosis.",
-              "Step 2 (Clarify understanding and preferences): first assess illness understanding with open-ended questions (Table 71-2), then clarify separately how much information the patient wants and how involved they want to be in medical decisions (Table 71-3).",
-              "Step 3 (Education and exploration): use ASK-TELL-ASK—the first ASK elicits understanding (Step 2), TELL delivers straightforward information in short digestible chunks, and the second ASK checks understanding (e.g., asking the patient to summarize what was explained)—repeating the cycle as needed while exploring hopes and values (Table 71-4).",
-              "Step 4 (Respond to emotions): attend to emotional cues using nonverbal empathy and verbal NURSE statements (Table 71-5) before advancing medical details.",
-              "Step 5 (Guide decision making): present options consistent with the patient's expressed goals, avoid jargon, check comprehension with ASK-TELL-ASK, ask permission to make a goal-concordant recommendation (Table 71-6), and allow multiple discussions for major transitions such as hospice or nursing home placement.",
-              "Step 6 (Summarize and plan): summarize decisions made, offer to answer questions, arrange follow-up, reaffirm nonabandonment regardless of the goals chosen, and thank the patient while framing the process as ongoing."
+              "Step 1 (Prepare): reserve protected clinic time (outpatient) or a private room (inpatient); invite patient-chosen family/caregivers and relevant clinicians (consulting physicians, nurses, chaplains); clarify options and prognosis beforehand; hold a brief inpatient provider premeeting to align agenda and prognosis.",
+              "Step 2 (Clarify understanding and preferences): elicit illness understanding first with open-ended questions, then ask TWO separate questions—how much information the patient wants and how involved they want to be in medical decisions.",
+              "Step 3 (Education and exploration): apply ASK-TELL-ASK—first ASK elicits baseline understanding, TELL delivers plain-language information in short chunks, and second ASK checks comprehension (e.g., teach-back)—while exploring hopes, values, and meaning.",
+              "Step 4 (Respond to emotions): address emotional cues with nonverbal empathy and verbal NURSE statements before advancing medical details.",
+              "Step 5 (Guide decision-making): offer only options aligned with the patient's expressed goals, avoid jargon, check understanding, ask permission before recommending a plan, and allow multiple discussions for major transitions (hospice, nursing home).",
+              "Step 6 (Summarize and plan): summarize agreed decisions, answer questions, set follow-up, reaffirm nonabandonment regardless of chosen goals, thank the patient, and frame planning as ongoing."
             ]
           }
         ],
-        "note": "Clarifying how much information a patient wants and how they prefer to make medical decisions are two separate questions (Table 71-3, p1091); while most patients want information and involvement, a significant minority do not. On p1091 the text prints 'second TELL' as a misprint for the second 'ASK' comprehension check.",
-        "source": "Hazzard 8e, Chapter 71, Tables 71-1 to 71-3, p1089–1092",
+        "note": "Information preference and decision-making involvement are two separate questions (p1091). Book misprint on p1091 prints 'second TELL' [sic] for the second 'ASK' comprehension check.",
+        "source": "Hazzard 8e, Chapter 71, p1089–1092",
         "revisionGroup": "Prepare and understand",
         "revisionRepeats": [
           "1.5"
@@ -22572,35 +22569,71 @@
           {
             "title": "Nonverbal Empathy and Verbal NURSE Statements (p1091)",
             "items": [
-              "Nonverbal empathy tools include eye contact, open body position, leaning in toward the patient, and light touch when appropriate.",
-              "N (Name): state the patient's emotion (e.g., 'It sounds like this experience has been frustrating.').",
-              "U (Understand): empathize with and legitimize the emotion (e.g., 'I can understand why you're nervous.').",
-              "R (Respect): praise the patient for things they are proud of or have done well (e.g., 'You've taken incredible care of your mother.' or 'I'm impressed by how thoughtfully you've approached this decision.').",
-              "S (Support): show ongoing commitment and nonabandonment (e.g., 'No matter what decision we make, I'll be here for you.').",
-              "E (Explore): ask the patient to elaborate on the emotion (e.g., 'Tell me more about how you're feeling.')."
+              "Nonverbal empathy: maintain eye contact, open body posture, lean in toward the patient, and use light touch when appropriate.",
+              "N (Name): state the patient's emotion tentatively ('It sounds like this experience has been frustrating.').",
+              "U (Understand): empathize with and legitimize the feeling ('I can understand why you're nervous.').",
+              "R (Respect): praise what the patient or caregiver has done well ('You've taken incredible care of your mother.' / 'I'm impressed by how thoughtfully you've approached this decision.').",
+              "S (Support): reaffirm commitment and nonabandonment ('No matter what decision we make, I'll be here for you.').",
+              "E (Explore): invite the patient to elaborate ('Tell me more about how you're feeling.')."
             ]
           },
           {
             "title": "Exploring Hopes, Values, and Meaning (p1091)",
             "items": [
-              "Psychosocial aspects of illness: ask what is the most difficult part of the illness for the patient and their family.",
-              "What gives life meaning: ask what is most important as they think about what lies ahead, what they enjoy, how they weigh quantity versus quality of life, and what quality of life means to them.",
-              "Hopes and concerns: ask what they hope for when thinking about the future, what they fear about their illness, and what worries them most when thinking about getting very sick."
+              "Psychosocial aspects of illness: ask what has been the most difficult part of the illness for the patient and their family.",
+              "What gives life meaning: ask what is most important looking ahead, what they enjoy, how they weigh quantity versus quality of life, and what quality of life specifically means to them.",
+              "Hopes and concerns: ask what they hope for in the future, what they fear about their illness, and what worries them most if they become very sick."
             ]
           },
           {
-            "title": "Providing a Goal-Concordant Recommendation (p1091–1092)",
+            "title": "Delivering a Goal-Concordant Recommendation (p1091–1092)",
             "items": [
-              "Providers do not need to list every technically possible option, especially those inconsistent with the patient's expressed goals.",
-              "Restate primary goal(s) and confirm understanding before recommending a plan (e.g., confirming whether the priority is extending life at current quality of life even with hospital returns, or remaining comfortable at home).",
-              "Ask permission to offer a recommendation based on the patient's values and medical circumstances, then propose matching care plans—such as hospice for symptom management and home care, or focusing on symptom control rather than life support or CPR if breathing worsens.",
-              "Do not expect major care decisions (such as hospice enrollment or moving to a nursing home) to be finalized in a single visit; reaffirm nonabandonment when closing."
+              "Clinicians do not need to list every technically possible treatment, especially options inconsistent with the patient's expressed goals.",
+              "Restate primary goals and verify understanding before recommending a plan (e.g., extending life at current function even with hospital readmissions vs staying comfortable at home).",
+              "Ask permission to offer a recommendation tailored to the patient's values and clinical picture—such as introducing home hospice for comfort and symptom relief, or focusing on symptom control rather than life support or cardiopulmonary resuscitation.",
+              "Expect major transitions (hospice enrollment, nursing home placement) to take more than one conversation, and always reaffirm nonabandonment when closing."
             ]
           }
         ],
-        "note": "Exploring hopes, values, and emotions is clinically valuable even when no immediate medical decision needs to be made (p1091).",
-        "source": "Hazzard 8e, Chapter 71, Tables 71-4 and 71-5, p1091–1092",
+        "note": "Exploring hopes, values, and emotions is clinically beneficial even when no immediate medical decision needs to be made (p1091).",
+        "source": "Hazzard 8e, Chapter 71, p1091–1092",
         "revisionGroup": "Values, emotion and decisions"
+      },
+      {
+        "title": "Age-Specific Communication Barriers, Support Networks, and Surrogate Decision-Making",
+        "mnemonic": "Face & Don't Shout -> Standalone Sentences -> Redirect to Patient -> Surrogate Ladder (Directive -> Substituted Judgment -> Best Interest)",
+        "page": "1092–1093",
+        "groups": [
+          {
+            "title": "Age-Related Barriers and Hearing Loss Strategies (p1092)",
+            "items": [
+              "Sensory/cognitive aging (hearing and vision loss, working-memory decline, slower processing) and psychosocial stressors (loss of identity, reduced autonomy, isolation) hinder communication; clinicians often spend less time and act more paternalistically, while patients may withhold symptoms like pain as 'normal for their age.'",
+              "Hearing loss is the 3rd most common chronic condition reported by older adults; extra cognitive effort spent listening impairs long-term memory encoding, drawing inferences (book misprint: 'interferences'), and following complex discussions.",
+              "Hearing adaptations: speak slightly louder, slightly slower, and clearly; AVOID shouting (speaking loudly raises voice pitch and worsens comprehension); sit directly facing with eye contact and lips at face level for lip-reading; minimize computer use; ensure a quiet room (close doors, turn off TV/music); use pocket-talkers and hearing aids (book misprint: 'aides')."
+            ]
+          },
+          {
+            "title": "Working Memory Decline and Engaging the Supportive Network (p1092–1093)",
+            "items": [
+              "Working memory declines with age and impairs processing of complex sentences with multiple embedded clauses; break information into short, separate standalone sentences and verify comprehension with ASK-TELL-ASK.",
+              "Invite chosen family, caregivers, and future surrogates into key goals-of-care conversations so they understand the patient's priorities firsthand.",
+              "Prevent caregivers from 'speaking for' a capable older adult: maintain direct eye contact with the patient, allow extra response time, avoid talking about the patient in the third person, and continually redirect back to the patient."
+            ]
+          },
+          {
+            "title": "Surrogate Decision-Making in Advanced Dementia or Incapacity (p1092–1093)",
+            "items": [
+              "In a prospective cohort of 323 advanced-dementia proxies (Givens et al., JAGS 2009), 40% (38.1% exact) recalled >=1 medical decision—most commonly feeding (27%) and infections (21%).",
+              "In the last 3 months of life (Mitchell et al., NEJM 2009), proxies who understood the poor prognosis and expected complications were far less likely to choose burdensome interventions (adjusted OR 0.12)—supporting early longitudinal family education.",
+              "Step 1 (Background & advance directive): review any advance directive and prior discussions; honor applicable directives in most situations.",
+              "Step 2 (Substituted judgment): bring the patient's voice in ('Tell us about your mother'; 'What would she choose if she could tell us?') to guide decisions and reduce surrogate emotional burden.",
+              "Step 3 (Best interest): only when no reasonable basis exists to infer the patient's choice, weigh harms, pain/suffering, degree and likelihood of benefit, and impairments within the patient's relationships, values, culture, and spirituality; offer a values-informed recommendation and consult ethics/administration if conflict persists."
+            ]
+          }
+        ],
+        "note": "Never shout at a hearing-impaired older adult: shouting raises vocal pitch and impairs speech comprehension in presbycusis (p1092). Under Israeli Legal Capacity Law §32ט(ב), medical proxies follow the same ladder (prior directives -> patient's current wishes if ascertainable -> prior wishes/worldview -> best interest).",
+        "source": "Hazzard 8e, Chapter 71, p1092–1093",
+        "revisionGroup": "Adapt communication"
       },
       {
         "title": "Delivering Difficult News (SPIKES) and Addressing Prognostic Uncertainty",
@@ -22608,110 +22641,71 @@
         "page": "1093–1095",
         "groups": [
           {
-            "title": "Difficult News: Scope, Disclosure Preferences, and Provider Impact (p1093–1094)",
+            "title": "Difficult News: Scope, Disclosure Preferences, and Clinician Impact (p1093–1094)",
             "items": [
-              "Difficult news is any news that drastically and negatively alters a patient's view of their future—including diagnoses, prognosis, disease progression, bad outcomes, medical mistakes, and geriatric losses of independence such as driving cessation or moving from a longtime home.",
-              "In studies, 75% to 90% of patients want to know difficult news; how a patient responds depends on perspective, life experiences, occupation, personality, coping skills, religion, and social support, while desire for disclosure is also shaped by culture, ethnicity, religion, and past illness experiences.",
-              "Effective delivery can improve patient satisfaction and decrease patient anxiety and depression; poor delivery can harm patient outcomes and cause provider short-term anxiety and long-term feelings of failure, regret, identification, and higher burnout.",
-              "Core challenges include matching information to the patient's disease understanding, worries about taking away hope, and addressing emotion; alongside SPIKES, the GUIDE framework from VitalTalk (www.vitaltalk.org) can be useful."
+              "Difficult news is any news that drastically and negatively alters a patient's view of their future—including diagnoses, prognosis, disease progression, bad outcomes, medical mistakes, and geriatric losses of independence (driving cessation, leaving a longtime home).",
+              "In studies, 75%–90% of patients want to know difficult news; desire for disclosure and emotional responses are shaped by culture, ethnicity, religion, coping skills, personality, social support, and prior illness experiences.",
+              "Effective delivery improves patient satisfaction and lowers anxiety and depression; poor delivery harms patients and increases clinician short-term anxiety and long-term regret, sense of failure, and burnout.",
+              "Alongside SPIKES (and Harrison 22e P-SPIKES adding mental Preparation), the VitalTalk GUIDE framework (Get ready, Understand, Inform, Demonstrate empathy, Equip) provides a practical structure."
             ]
           },
           {
-            "title": "SPIKES Roadmap for Difficult News (p1095)",
+            "title": "The SPIKES Roadmap (p1095)",
             "items": [
-              "S (Setup): ensure a private space where everyone can be seated, obtain collateral information from other providers, and check in with yourself regarding your own emotional status and worries.",
-              "P (Perception): use ASK-TELL-ASK to assess the patient's current understanding of their condition and clarify misunderstandings.",
-              "I (Invitation): find out how much information the patient wants to know and whether they prefer the news discussed with them or someone else.",
-              "K (Knowledge): convey the difficult news in plain language without jargon, then pause for 10 to 15 seconds immediately after delivering the news to allow time for processing and emotion.",
-              "E (Empathize): respond to emotion with NURSE statements (Table 71-5), resist the temptation to make things better, and consider 'I wish' statements (e.g., 'I wish I had better news.').",
-              "S (Summarize and Strategize): summarize clinical information and plan next steps, provide reassurance of nonabandonment, and ask the patient to summarize information in their own words to check understanding."
+              "S (Setup): arrange a private space where all can sit, gather collateral clinical details beforehand, and check your own emotional state and worries.",
+              "P (Perception): use ASK-TELL-ASK to assess current illness understanding and correct misunderstandings.",
+              "I (Invitation): ask how much detail the patient wants and whether they prefer the news shared with them or someone else.",
+              "K (Knowledge): share the news plainly without jargon, then pause silently for 10–15 seconds immediately afterward to allow processing and emotional reaction.",
+              "E (Empathize): respond with NURSE statements, resist the temptation to 'make things better,' and consider 'I wish' statements ('I wish I had better news.').",
+              "S (Summarize and Strategize): summarize clinical information and next steps, reaffirm nonabandonment, and ask the patient to summarize in their own words."
             ]
           },
           {
-            "title": "Addressing Prognostic Uncertainty in Multimorbid Older Adults (p1093–1094)",
+            "title": "Communicating Prognostic Uncertainty in Multimorbidity (p1093–1094)",
             "items": [
-              "Multiple chronic conditions can make prognostication harder than in metastatic cancer, and the uncertainty may heighten provider hesitancy, yet in one study of frail older patients (mean age 73, life-limiting illness, and at least one instrumental activities of daily living [IADL] assistance need), over half whose physician had never discussed prognosis wanted to discuss it.",
-              "Prognosis informs medical decisions (chronic disease management, cancer screening, dialysis initiation, advance care planning) and older adults' life choices (finances, long-term care and housing, spending time with family); prognostic indexes on E-Prognosis (www.eprognosis.com / eprognosis.org) can inform estimates alongside clinical judgment.",
-              "Table 71-7 strategies: acknowledge it is hard to be 100% certain (like the weather), use NURSE statements for frustration around uncertainty, give ranges (days to weeks, weeks to months, months to years), frame estimates around similar patient populations rather than just the individual, ask open-ended quality-of-life and goals questions, and after addressing emotion gently refocus on what can be done in the present."
+              "Multimorbidity makes prognostication less predictable than in metastatic cancer, yet in a study of frail older adults (mean age 73, life-limiting illness, >=1 IADL need), over half without a prior discussion wanted to discuss prognosis (Fried et al., JAGS 2003: 60% wanted, 40% did not—always ask permission first).",
+              "Prognosis guides medical choices (chronic disease targets, cancer screening, dialysis, advance care planning) and life choices (finances, housing/long-term care, family time); use prognostic indexes (e.g., ePrognosis) alongside clinical judgment.",
+              "Six uncertainty strategies: acknowledge 100% accuracy is impossible (weather analogy); use NURSE for frustration; give time ranges (days–weeks, weeks–months, months–years); frame around similar patient populations; ask open-ended quality-of-life and goals questions; gently refocus on what can be done now."
             ]
           }
         ],
-        "note": "Holding a silent 10 to 15 second pause after delivering difficult news (SPIKES Knowledge step, p1095) lets the news register and gives the patient space to express emotion.",
-        "source": "Hazzard 8e, Chapter 71, Tables 71-7 and 71-8, p1093–1095",
+        "note": "Holding a silent 10–15 second pause after stating difficult news (SPIKES Knowledge step, p1095) lets the news register and gives the patient space to express emotion. Under Israel's Patient's Rights Law §13(ד), withholding medical information requires ethics committee approval for serious physical/mental harm.",
+        "source": "Hazzard 8e, Chapter 71, p1093–1095",
         "revisionGroup": "Difficult situations"
       },
       {
-        "title": "Age-Specific Communication Barriers, Support Networks, and Surrogate Decision Making",
-        "mnemonic": "Hear Clearly, then Short Standalone Sentences, then Redirect to Patient, then Surrogate Ladder (Directive, then Substituted Judgment, then Best Interest)",
-        "page": "1092–1093",
-        "groups": [
-          {
-            "title": "Age-Related Barriers and Hearing Loss Strategies (p1092)",
-            "items": [
-              "Communication with older adults is affected by age-related sensory and cognitive changes (hearing and vision loss, memory decline, slower information processing) and psychosocial factors (loss of identity, reduced power and influence, separation from family and friends).",
-              "Studies find providers generally spend less time and take a more paternalistic approach with older patients, and older patients may withhold symptoms like pain they consider 'normal for their age.'",
-              "Hearing loss is the third most common chronic condition reported by older adults; extra cognitive effort spent compensating may limit encoding into long-term memory, drawing inferences, and following complex conversations.",
-              "Practical hearing tips: speak slightly louder, slightly slower, and clearly; avoid shouting because speaking loudly raises voice pitch and worsens comprehension; sit directly facing the patient with eye contact and lips at face level for lip-reading; minimize computer use; keep the room quiet (close doors, turn off TV and music); and use pocket-talkers and hearing aids when available."
-            ]
-          },
-          {
-            "title": "Working Memory Decline and Engaging the Supportive Network (p1092–1093)",
-            "items": [
-              "Working memory declines with age and impairs processing of complex sentences with multiple embedded clauses; break information into separate standalone sentences and confirm comprehension with ASK-TELL-ASK.",
-              "Include family, caregivers, and especially surrogate decision makers in key goals-of-care conversations so they understand the patient's preferences.",
-              "Guard against caregivers speaking for a capable older adult: maintain direct eye contact with the patient, allow extra time to answer, avoid speaking about the patient in the third person, and continually redirect the conversation back to the patient if a caregiver talks over them."
-            ]
-          },
-          {
-            "title": "Surrogate Decision-Making Approach in Advanced Dementia or Incapacity (p1092–1093)",
-            "items": [
-              "In a study of 323 health care proxies for patients with advanced dementia, 40% recalled making at least one medical decision, most commonly regarding feeding (27%) and infections (21%).",
-              "In a study of nursing home residents with advanced dementia in their last 3 months of life, surrogates who understood the poor prognosis and expected clinical complications were much less likely to elect burdensome interventions—highlighting the need to educate families over time and foreshadow upcoming decisions.",
-              "Step 1 (Background and advance directive): review any advance directive and prior patient-surrogate conversations about values and preferences; in most situations, preferences in an advance directive should be honored.",
-              "Step 2 (Substituted judgment): ask what the patient would choose if able to speak ('Tell us about your mother'; 'What would your mother choose if she could tell us?'), bringing the patient's voice in to reduce the surrogate's emotional burden.",
-              "Step 3 (Best interest): when there is no reasonable basis to infer the patient's choice, promote the patient's well-being in context of relationships, values, spirituality, and culture by weighing harms, pain and suffering, potential benefit, and resulting impairments; offer a values-informed provider recommendation, and consult medical center administration if ethical conflict persists over whether a surrogate is acting in the patient's best interest."
-            ]
-          }
-        ],
-        "note": "Avoid shouting at patients with hearing loss—shouting raises pitch, making speech harder for older adults with hearing impairment to understand (p1092).",
-        "source": "Hazzard 8e, Chapter 71, Table 71-6, p1092–1093",
-        "revisionGroup": "Adapt communication"
-      },
-      {
-        "title": "Tube Feeding in Advanced Dementia and End-of-Life Preferences",
-        "mnemonic": "Oral Assisted Feeding Instead (AGS Choosing Wisely) + Surrogate-Included EOL Wishes Beyond Code Status",
+        "title": "Tube Feeding in Advanced Dementia, End-of-Life Preferences, and Israeli Law",
+        "mnemonic": "Careful Hand Feeding First (AGS / Cochrane / ESPEN) + EOL Wishes Beyond Code Status + Israel Dying Patient Law",
         "page": "1094–1095",
         "groups": [
           {
-            "title": "Evidence and Guideline on Tube Feeding in Advanced Dementia (p1094)",
+            "title": "Tube Feeding vs Careful Hand Feeding in Advanced Dementia (p1094–1095)",
             "items": [
-              "Advanced dementia features include being bed-bound, unable to ambulate, limited or no verbal communication, and feeding difficulties such as refusal of food, dysphagia, and/or recurrent aspiration.",
-              "Outcomes including death, aspiration pneumonia, functional status, and patient comfort are similar—and in some cases better—with careful hand feeding compared with tube feeding.",
-              "Risks of hospitalization, emergency room visits, agitation, physical and chemical restraints, and incidence of pressure ulcers all appear to be higher with tube feeding than with careful hand feeding.",
-              "In its Choosing Wisely Campaign, the American Geriatrics Society does not recommend percutaneous feeding tubes in patients with advanced dementia and recommends oral assisted feeding instead."
-            ]
-          },
-          {
-            "title": "Communicating Around Feeding Difficulties Early and in Crisis (p1094–1095)",
-            "items": [
-              "Communication challenges likely stem from insufficient education on tube-feeding risks and the important social and symbolic role of food across cultures and religions.",
-              "Start conversations early—ideally while cognition is intact enough to express preferences—rather than waiting for a crisis; document decisions in the medical record and an advance directive.",
-              "After ruling out reversible causes, continually educate patients (if able), families, and surrogates over months to years using ASK-TELL-ASK that feeding difficulty is an expected sign of progressive advanced dementia that will worsen.",
-              "Align hopes with realistic expectations using key questions: 'What do you hope a feeding tube would do for you (or your loved one)?', 'What worries do you have about feeding tubes?', and 'Have you seen any other patients with severe dementia with a feeding tube? What do you think that experience was like for them?'"
+              "In advanced dementia (bed-bound, nonambulatory, minimal verbal speech, food refusal/dysphagia/recurrent aspiration), careful hand feeding yields similar or better survival, aspiration pneumonia, functional status, and comfort than tube feeding.",
+              "Tube feeding carries higher risks of hospitalization, emergency department visits, agitation, physical/chemical restraints, and pressure ulcers (Cochrane 2021: no survival benefit across 36,816 PEG patients; moderate-certainty evidence of higher pressure ulcers).",
+              "AGS Choosing Wisely (and ESPEN 2022) recommend oral assisted/comfort feeding rather than percutaneous feeding tubes in advanced dementia, and ESPEN 2022 explicitly prohibits restraints or sedation to maintain tube feeding.",
+              "Communication strategy: rule out reversible causes, start early while cognition permits, educate longitudinally via ASK-TELL-ASK that dysphagia reflects disease progression, explore hopes/worries ('What do you hope a feeding tube would do?'), and frame hand feeding as active comfort care."
             ]
           },
           {
             "title": "End-of-Life Preferences Beyond Resuscitation (p1095)",
             "items": [
-              "Confirm and document wishes regarding resuscitation and ICU care, and equally or more importantly explore desire for hospitalization, hopes for what the end of life looks like, and preferred place of death.",
-              "Teno et al. reported an evolving trend among Medicare beneficiaries near the end of life toward less in-hospital care, more deaths at home and in assisted living facilities, and fewer transitions of care.",
-              "Revisit preferences as health status evolves because preferences change over time, and include surrogate decision makers whenever possible so they appreciate nuances uncaptured on written advance care planning documents.",
-              "Suggested questions beyond resuscitation: 'If you were close to the end of your life, what would be most important to you?', 'Do you have a sense of where you would prefer to be at the end of your life?', and 'Some patients feel strongly they'd like to die at home, while others don't have a preference. Do you?'"
+              "Confirm and document cardiopulmonary resuscitation and intensive care unit preferences, and equally explore desire for hospitalization, hopes for the end of life, and preferred place of care/death.",
+              "Although acute-hospital deaths have fallen and home/assisted-living deaths have risen (Teno et al., JAMA 2018), last-30-day ICU admissions increased and stabilized (~29%)—making explicit ICU and transfer discussions essential.",
+              "Revisit preferences over time as health evolves, and include surrogate decision-makers so they understand nuances (book misprint: 'nuisances') uncaptured on written forms."
+            ]
+          },
+          {
+            "title": "Israeli Legal & Palliative Care Framework (Israel-Specific)",
+            "items": [
+              "Dying Patient Law (2005): dying patient = incurable illness with life expectancy <=6 months (§8(a)); final stage = multiorgan failure with <=2 weeks (§8(b)); advance directives and power of attorney under the law are binding for 5 years (renewable); ordinary enduring medical power of attorney (Legal Capacity Law §32ו(ב)(5)) does NOT authorize Dying Patient Law actions.",
+              "Feeding in Israel (Dying Patient Law §§16(ב), 17 & MoH National Panel 11.08.2016): food and fluids are legally 'accompanying treatment' that cannot be withheld in a non-final-stage dying patient based on prior directives or cognitive status; however, the MoH panel affirms careful slow oral feeding with a multidisciplinary team as preferred, confirms there is NO automatic obligation to insert a PEG, permits avoiding artificial feeding when there is a clear medical contraindication (risk/suffering), and prohibits PEG during acute illness or the final stage.",
+              "Home hospice & palliative care (MoH Circular 30/2009): 24/7 home palliative/hospice services are covered under the National Health Insurance Law basket by health funds for both cancer and end-stage heart, lung, liver, kidney, stroke, and advanced neurodegenerative diseases."
             ]
           }
         ],
-        "note": "Careful hand feeding is an active comfort-oriented alternative rather than withholding care; ask what a family hopes a feeding tube would achieve before countering with risk statistics (p1094–1095).",
-        "source": "Hazzard 8e, Chapter 71, p1094–1095",
+        "note": "Always distinguish Hazzard's US-based AGS guidance (where proxies may decline artificial nutrition via advance directives) from Israel's Dying Patient Law §16(ב) + 2016 MoH National Panel (oral hand feeding preferred; no automatic PEG; artificial feeding withheld only for medical contraindication/harm or in the <=2-week final stage).",
+        "source": "Hazzard 8e, Chapter 71, p1094–1095; Israel Dying Patient Law 2005; MoH Panel 2016; MoH Circular 30/2009",
         "revisionGroup": "Difficult situations",
         "revisionRepeats": [
           "1.2",
