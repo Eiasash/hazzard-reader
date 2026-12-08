@@ -94,7 +94,7 @@ A separate double-blind trial of 239 outpatients with life-limiting illness, ref
 
 ## Multimorbidity and the prescribing cascade
 
-**Multimorbidity magnifies the harms of symptom drugs.** Multimorbidity is the norm: in the US, over **90%** of adults aged **65 or older** have **two or more** chronic conditions, and symptom burden rises with the number of co-occurring conditions and is associated with doubled mortality and reduced QoL (<a href="?chapter=69#p1074">p1074</a>). Many symptom drugs have adverse effects magnified in multimorbidity: **nonsteroidal anti-inflammatory drugs (NSAIDs)** often exacerbate heart failure or hypertension, and opioids may make confusion more marked in cognitive impairment (<a href="?chapter=69#p1074">p1074</a>). Review the entire regimen when a new symptom appears.
+**Multimorbidity magnifies the harms of symptom drugs.** Multimorbidity is the norm: most older adults have **two or more** chronic conditions, and symptom burden rises with the number of co-occurring conditions and is associated with doubled mortality and reduced QoL (<a href="?chapter=69#p1074">p1074</a>). Many symptom drugs have adverse effects magnified in multimorbidity: **nonsteroidal anti-inflammatory drugs (NSAIDs)** often exacerbate heart failure or hypertension, and opioids may make confusion more marked in cognitive impairment (<a href="?chapter=69#p1074">p1074</a>). Review the entire regimen when a new symptom appears.
 
 **Expect the prescribing cascade.** Starting one medication for a condition or symptom often causes side effects that require a second medication. The book's NSAID example adds a proton pump inhibitor against gastrointestinal bleeding, or aspirin against myocardial infarction or stroke; with opioids, patients must routinely be started on bowel stimulants or other laxatives to prevent the expected constipation (<a href="?chapter=69#p1074">p1074–1075</a>). The aspirin example is the practice of its time: nonselective NSAIDs such as ibuprofen may make low-dose aspirin less effective for cardioprotection and stroke prevention (<a href="?chapter=52#p788">p788</a>).
 
@@ -149,7 +149,7 @@ Treatment decisions are preference sensitive: there is often more than one reaso
 
 **Multimorbidity and decisions**
 
-- In the US, over **90%** of adults aged **65 or older** have **2 or more** chronic conditions; more conditions bring more symptoms and **doubled** mortality (<a href="?chapter=69#p1074">p1074</a>).
+- Most older adults live with multimorbidity (**≥2** chronic conditions); higher symptom burden is associated with **doubled** mortality (<a href="?chapter=69#p1074">p1074</a>).
 - Constipation in up to **70% to 100%** of palliative care patients; start a laxative with every opioid (Harrison 22e, p. 82; <a href="?chapter=69#p1075">p1075</a>). *Asked December 2021.*
 - Universal outcomes: survival, function, cognition, comfort (<a href="?chapter=69#p1075">p1075</a>).
 

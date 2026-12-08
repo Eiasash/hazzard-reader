@@ -18,7 +18,7 @@ Then describe the interval after injury. Persistent difficulty beginning at the 
 
 For decades TBI was considered a risk factor for Alzheimer disease (AD), and recent large cohort studies indicate that TBIs of **all severities** (mild, moderate and severe) are a risk factor for dementia, but the neuropathology underlying this risk is largely unknown (p997). Harrison puts the size of the association at a **63–96%** increased risk of all-cause dementia for mild to severe TBI aggregated, greatest after severe injury, and still lists a history of mild-to-severe TBI as raising the risk of AD (Harrison 22e, pp3478, 3576). *Asked May 2024.*
 
-The autopsy cohorts point the other way for AD itself. In a pooled analysis of **7130** participants from the Religious Orders Study, Memory and Aging Project (ROSMAP) and Adult Changes in Thought (ACT), TBI with loss of consciousness was not associated with a clinical diagnosis of AD dementia or with AD neuropathological changes at autopsy. A National Alzheimer's Coordinating Center (NACC) study of **more than 4000** autopsies found no association between TBI and AD neuropathological change or AD-related dementias, using CERAD (Consortium to Establish a Registry for Alzheimer's Disease) neuritic-plaque scores and Braak neurofibrillary-tangle stage, and no association with cortical Lewy bodies, hippocampal sclerosis, infarcts, microinfarcts or amyloid angiopathy (p997).
+Large autopsy cohorts point the other way for AD itself: pooled clinicopathologic cohorts found no association between TBI with loss of consciousness and clinical AD dementia or AD neuropathologic change (CERAD neuritic plaques, Braak tangle stage), nor consistent associations with hippocampal sclerosis, infarcts, or amyloid angiopathy (p997).
 
 When explaining these results, name the endpoint: a diagnosis made during life, the microscopic changes typical of AD, or all-cause dementia. Those three endpoints need not behave alike, and a cohort association with all-cause dementia does not identify Alzheimer neuropathology in an individual (p997–998). The exam has tested exactly this: the strong link of TBI is with dementia as a whole and with CTE, while its link with Alzheimer pathology is weaker than its reputation.
 
@@ -36,39 +36,9 @@ Axonal injury is one of the most common neuropathologies after TBI of any severi
 
 Multiple studies implicate any lifetime history of TBI as a risk factor for Parkinson disease (PD); whether TBI in older adulthood raises short-term risk can be obscured by recall bias or reverse causation, because early movement impairment may itself make an injury more likely (p999). Gardner et al. found, among middle-aged and older patients, a **44%** increased risk of a PD diagnosis after TBI compared with **nonbrain-related traumatic injury**, and the risk was significantly higher with more severe or more frequent TBI, supporting a causal association. It is a relative difference between groups, not a 44% absolute chance of PD; keep the comparator when you quote it (p999).
 
-The findings also depended on which cohort and endpoint were examined. In the pooled ROSMAP and ACT analysis (Crane et al.), TBI with loss of consciousness of **1 hour or less** was associated with cortical Lewy bodies, and loss of consciousness of **more than 1 hour** with cerebral microinfarcts; in the ACT cohort, the longer loss of consciousness was also associated with Lewy bodies and with a clinical diagnosis of PD (p999). The book prints the shorter category as "LOC < 1 hour"; the study defined it as no more than 1 hour (Crane et al., JAMA Neurology 2016). Harrison likewise reports a significant relationship between TBI with loss of consciousness of more than 1 hour and later PD, faster progression of parkinsonism and Lewy body accumulation (Harrison 22e, p3576). Do not turn these observations into a duration rule for diagnosing PD after trauma; the NACC autopsy series on p997 found no association with cortical Lewy bodies, and different case definitions explain why both results appear in the chapter (p997, p999).
+The findings also depended on which cohort and endpoint were examined. In Crane et al., TBI with loss of consciousness of **1 hour or less** was associated with cortical Lewy bodies, and loss of consciousness of **more than 1 hour** with cerebral microinfarcts, Lewy bodies, and a clinical diagnosis of PD (p999). The book prints the shorter category as "LOC < 1 hour"; the study defined it as no more than 1 hour (Crane et al., JAMA Neurology 2016). Harrison likewise reports a significant relationship between TBI with loss of consciousness of more than 1 hour and later PD, faster progression of parkinsonism and Lewy body accumulation (Harrison 22e, p3576). Do not turn these observations into a duration rule for diagnosing PD after trauma; another large autopsy series on p997 found no association with cortical Lewy bodies, and different case definitions explain why both results appear in the chapter (p997, p999).
 
-Contact-sport athletes are at increased risk of PD and parkinsonism. Repetitive head impacts (RHI) from contact sports carry a dose-related association with neocortical Lewy body disease (LBD), which in turn is linked to parkinsonism and dementia (Adams et al.). In the Framingham Heart Study community cohort, years of contact-sport play were associated with neocortical LBD with an odds ratio of **1.30 per year** (p = **0.012**). In a pooled receiver operating characteristic analysis adjusting for age, sex and apolipoprotein E (*APOE*) ε4 status, **more than 8 years** of play best predicted neocortical LBD, with an odds ratio of **6.24** (95% confidence interval **1.5 to 25**, p = **0.011**) (<a href="?chapter=64#p999">p999</a>). *Asked September 2024.*
-
-## Head injury in older adults: current practice beside the chapter — not from Hazzard
-
-The chapter covers the late consequences of TBI, not its acute care. These are the acute points a geriatrician needs beside it.
-
-### Grading severity and deciding on a CT head scan
-
-The GCS scores eye opening (1–4), verbal response (1–5) and best motor response (1–6), for a total of 3 to 15; since its 2014 revision an individual patient is best described by the three components (for example E3V4M6) rather than by the total (Harrison 22e, p3571). After a minor head injury with full alertness, several hours of observation and then home with a family member and written instructions to return if symptoms worsen is reasonable; persistent severe headache or repeated vomiting calls for CT and a longer period of observation (Harrison 22e, p3574).
-
-> Current practice (not the book): For adults, NICE advises a CT head scan within 1 hour for a GCS of 12 or less on initial assessment, a GCS below 15 at 2 hours after the injury, a suspected open, depressed or basal skull fracture, a post-traumatic seizure, a focal neurological deficit, or more than 1 episode of vomiting. After any loss of consciousness or amnesia, it advises a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it, if the person is aged 65 or over, has a current bleeding or clotting disorder, had a dangerous mechanism (including a fall from more than 1 m or 5 stairs) or has more than 30 minutes' retrograde amnesia — NICE NG232 Head injury, 2023. Harrison gives older age above 65 years among the indicators that justify CT (Harrison 22e, p3574).
-
-### Anticoagulants and their reversal
-
-Acute subdural hemorrhage can follow minor trauma, or even acceleration without a direct blow, especially in older people and those taking anticoagulants (Harrison 22e, p3572). Dabigatran is reversed with idarucizumab, given intravenously as a 5-g bolus (Harrison 22e, p953); for the factor Xa inhibitors rivaroxaban and apixaban, four-factor prothrombin complex concentrate (25–50 units/kg) is effective at restoring hemostasis (Harrison 22e, p954).
-
-> Current practice (not the book): For a head injury in a person taking an anticoagulant (vitamin K antagonist, direct oral anticoagulant, heparin or low-molecular-weight heparin) or an antiplatelet drug other than aspirin alone, with no other indication for CT, consider a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it — NICE NG232 Head injury, 2023.
-
-> Current practice (not the book): AstraZeneca ended US commercial sales of andexanet alfa (Andexxa) on 22.12.2025 after the FDA judged that its risks, including thrombosis in 14.6% versus 6.9% with usual care at day 30 in the ANNEXA-I trial, outweigh its benefits; four-factor prothrombin complex concentrate is used to reverse factor Xa inhibitors instead — FDA safety communication, 2025.
-
-### Chronic subdural hematoma
-
-A chronic subdural hematoma presents days to weeks after an injury with drowsiness, headache, confusion or mild hemiparesis, usually in older people with age-related atrophy and often after only minor or unnoticed trauma, particularly in those with clotting disorders. Between 2 and 6 weeks after the bleed, the clot becomes isodense with the brain on CT and may be missed. Small collections with few symptoms and no mass effect can be followed with serial imaging, and surgical evacuation through burr holes is usually successful (Harrison 22e, pp3572–3573).
-
-> Current practice (not the book): Dexamethasone is not used for chronic subdural hematoma. In the Dex-CSDH trial (748 adults, mean age 74, most operated on), a 2-week dexamethasone taper gave fewer favorable outcomes at 6 months than placebo (83.9% vs 90.3%) and more adverse events, though fewer repeat operations (1.7% vs 7.1%) — Dex-CSDH, N Engl J Med 2020.
-
-> Current practice (not the book): Middle meningeal artery embolization added to standard care lowered reoperation for recurrence or progression within 90 days in EMBOLISE (4.1% vs 11.3%, patients needing surgery) and treatment failure at 180 days in STEM (16% vs 36%), while in MAGIC-MT the 90-day symptomatic recurrence or progression (6.7% vs 9.9%) did not differ significantly, with fewer serious adverse events; longer-term safety still needs study — EMBOLISE, MAGIC-MT and STEM, N Engl J Med 2024–2025.
-
-### Seizures after head injury
-
-About **17%** of people with a brain contusion, subdural hematoma or prolonged loss of consciousness develop a seizure disorder, against **2% or less** after mild injury. After severe head injury, prophylactic antiepileptic drugs are recommended for **7 days** and stopped unless there are multiple seizures after the injury (Harrison 22e, pp3574, 3576).
+Contact-sport athletes are at increased risk of PD and parkinsonism. Repetitive head impacts (RHI) from contact sports carry a dose-related association with neocortical Lewy body disease (LBD), which in turn is linked to parkinsonism and dementia (Adams et al.). In a pooled receiver operating characteristic analysis adjusting for age, sex and apolipoprotein E (*APOE*) ε4 status, **more than 8 years** of play best predicted neocortical LBD, with an odds ratio of **6.24** (95% confidence interval **1.5 to 25**, p = **0.011**) (<a href="?chapter=64#p999">p999</a>). *Asked September 2024.*
 
 ## Chronic traumatic encephalopathy: exposure and clinical picture
 
@@ -102,7 +72,7 @@ The diagnosis requires a particular spatial relationship. The pathognomonic lesi
 
 CTE is a primary tauopathy. Early-stage CTE shows p-tau in neurons as NFTs and dot-shaped neuropil threads around small arterioles **in the absence of any amyloid-beta pathology**; the arteriole at the center of the lesion is often thickened and surrounded by a wide perivascular space with occasional hemosiderin-laden macrophages. Amyloid is not a feature of early CTE, but diffuse amyloid plaques commonly develop with aging and may occur in parallel with the tau pathology (p1004). <a href="?chapter=64#book-figure-64-1">Figure 64-1</a> uses a stage II example to show the focal perivascular lesions, the dot-like and thread-like neurites around arterioles, subpial astrocytic tangles (nondiagnostic but supportive), and astrocytosis and microglia in the white matter (p998).
 
-The consensus panel listed five **supportive** features: (1) p-tau pretangles and NFTs preferentially in the superficial cortical layers II–III, unlike the laminar distribution of NFTs in layers III and V in AD; (2) in the hippocampus, pretangles, NFTs or extracellular tangles preferentially in CA2, and pretangles with prominent proximal dendritic swellings in CA4; (3) neuronal and astrocytic p-tau aggregates in subcortical nuclei: the mammillary bodies and other hypothalamic nuclei, amygdala, nucleus accumbens, thalamus, midbrain tegmentum, and the isodendritic core (nucleus basalis of Meynert, raphe nuclei, substantia nigra, locus coeruleus); (4) p-tau-positive thorny astrocytes at the glia limitans, most often subpial and periventricular; and (5) large grain-like and dot-like p-tau structures, with some thread-like neurites (p997–998, p1003–1004). Superficial cortical tangles support the diagnosis, but superficial tangles alone do not substitute for the lesion. The panel added that inspection of the slide at low power often reveals the distinctively irregular pattern, and that the TDP-43 inclusions of CTE are distinctive (p1004).
+The consensus panel listed five **supportive** features: (1) p-tau pretangles and NFTs preferentially in the superficial cortical layers II–III, unlike the laminar distribution of NFTs in layers III and V in AD; (2) in the hippocampus, pretangles, NFTs or extracellular tangles preferentially in CA2, and pretangles with prominent proximal dendritic swellings in hippocampal cornu ammonis region 4 (CA4); (3) neuronal and astrocytic p-tau aggregates in subcortical nuclei: the mammillary bodies and other hypothalamic nuclei, amygdala, nucleus accumbens, thalamus, midbrain tegmentum, and the isodendritic core (nucleus basalis of Meynert, raphe nuclei, substantia nigra, locus coeruleus); (4) p-tau-positive thorny astrocytes at the glia limitans, most often subpial and periventricular; and (5) large grain-like and dot-like p-tau structures, with some thread-like neurites (p997–998, p1003–1004). Superficial cortical tangles support the diagnosis, but superficial tangles alone do not substitute for the lesion. The panel added that inspection of the slide at low power often reveals the distinctively irregular pattern, and that the TDP-43 inclusions of CTE are distinctive (p1004).
 
 <a href="?chapter=64#book-figure-64-2">Figure 64-2</a> compares the three-repeat (3R) and four-repeat (4R) forms of tau in the frontal and temporal lobes (middle frontal cortex and hippocampus): scattered neurons on the 3R stains, many neurons and astrocytic tangles in the subpial region and at the depth of the sulcus on the 4R stains, and both forms on a broader p-tau stain (p999). Different stains show different components of the same process; the diagnosis depends on the cellular and regional pattern, not on a positive 3R or 4R stain.
 
@@ -137,13 +107,43 @@ Among the donated brains, stage correlated significantly with the **duration of 
 
 Neuroinflammation, p-tau staining density and white-matter rarefaction increase with stage and correlate with dementia, and McKee stage correlates with quantitative regional p-tau and dementia status (p1005). When someone already has dementia, an additional microscopic diagnosis need not explain the whole syndrome: comorbidities that develop with advancing age may also drive clinical progression (p1005), and a variety of neurodegenerative pathologies are commonly found with CTE (Harrison 22e, p3577). Measured tau burden, premortem symptoms and other diseases are separate observations, all worth keeping in the explanation.
 
+## Head injury in older adults: current practice beside the chapter — not from Hazzard
+
+The chapter covers the late consequences of TBI, not its acute care. These are the acute points a geriatrician needs beside it.
+
+### Grading severity and deciding on a CT head scan
+
+The GCS scores eye opening (1–4), verbal response (1–5) and best motor response (1–6), for a total of 3 to 15; since its 2014 revision an individual patient is best described by the three components (for example E3V4M6) rather than by the total (Harrison 22e, p3571). After a minor head injury with full alertness, several hours of observation and then home with a family member and written instructions to return if symptoms worsen is reasonable; persistent severe headache or repeated vomiting calls for CT and a longer period of observation (Harrison 22e, p3574).
+
+> Current practice (not the book): For adults, NICE advises a CT head scan within 1 hour for a GCS of 12 or less on initial assessment, a GCS below 15 at 2 hours after the injury, a suspected open, depressed or basal skull fracture, a post-traumatic seizure, a focal neurological deficit, or more than 1 episode of vomiting. After any loss of consciousness or amnesia, it advises a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it, if the person is aged 65 or over, has a current bleeding or clotting disorder, had a dangerous mechanism (including a fall from more than 1 m or 5 stairs) or has more than 30 minutes' retrograde amnesia — NICE NG232 Head injury, 2023. Harrison gives older age above 65 years among the indicators that justify CT (Harrison 22e, p3574).
+
+### Anticoagulants and their reversal
+
+Acute subdural hemorrhage can follow minor trauma, or even acceleration without a direct blow, especially in older people and those taking anticoagulants (Harrison 22e, p3572). Dabigatran is reversed with idarucizumab, given intravenously as a 5-g bolus (Harrison 22e, p953); for the factor Xa inhibitors rivaroxaban and apixaban, four-factor prothrombin complex concentrate (25–50 units/kg) is effective at restoring hemostasis (Harrison 22e, p954).
+
+> Current practice (not the book): For a head injury in a person taking an anticoagulant (vitamin K antagonist, direct oral anticoagulant, heparin or low-molecular-weight heparin) or an antiplatelet drug other than aspirin alone, with no other indication for CT, consider a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it — NICE NG232 Head injury, 2023.
+
+> Current practice (not the book): andexanet alfa was withdrawn in December 2025 after the ANNEXA-I trial showed excess thrombosis (14.6% versus 6.9% with usual care at day 30); four-factor prothrombin complex concentrate is used to reverse factor Xa inhibitors instead.
+
+### Chronic subdural hematoma
+
+A chronic subdural hematoma presents days to weeks after an injury with drowsiness, headache, confusion or mild hemiparesis, usually in older people with age-related atrophy and often after only minor or unnoticed trauma, particularly in those with clotting disorders. Between 2 and 6 weeks after the bleed, the clot becomes isodense with the brain on CT and may be missed. Small collections with few symptoms and no mass effect can be followed with serial imaging, and surgical evacuation through burr holes is usually successful (Harrison 22e, pp3572–3573).
+
+> Current practice (not the book): Dexamethasone is not used for chronic subdural hematoma. In the Dex-CSDH trial (748 adults, mean age 74, most operated on), a 2-week dexamethasone taper gave fewer favorable outcomes at 6 months than placebo (83.9% vs 90.3%) and more adverse events, though fewer repeat operations (1.7% vs 7.1%) — Dex-CSDH, N Engl J Med 2020.
+
+> Current practice (not the book): Middle meningeal artery embolization added to standard care lowered reoperation for recurrence or progression within 90 days in EMBOLISE (4.1% vs 11.3%, patients needing surgery) and treatment failure at 180 days in STEM (16% vs 36%), while in MAGIC-MT the 90-day symptomatic recurrence or progression (6.7% vs 9.9%) did not differ significantly, with fewer serious adverse events; longer-term safety still needs study — EMBOLISE, MAGIC-MT and STEM, N Engl J Med 2024–2025.
+
+### Seizures after head injury
+
+About **17%** of people with a brain contusion, subdural hematoma or prolonged loss of consciousness develop a seizure disorder, against **2% or less** after mild injury. After severe head injury, prophylactic antiepileptic drugs are recommended for **7 days** and stopped unless there are multiple seizures after the injury (Harrison 22e, pp3574, 3576).
+
 ## Key numbers
 
 **TBI and later-life disease**
 
 - Mild, moderate and severe TBI are GCS **13–15**, **9–12** and **3–8** (Harrison 22e, p3571); the chapter grades severity by GCS, duration of loss of consciousness and posttraumatic amnesia without giving bands (p997).
 - TBI of all severities is a risk factor for dementia (p997); mild to severe TBI aggregated carries a **63–96%** increased risk of all-cause dementia, greatest after severe injury (Harrison 22e, p3576). *Asked May 2024.*
-- **7130** pooled ROSMAP and ACT participants: TBI with loss of consciousness was not associated with clinical AD dementia or AD neuropathology; **more than 4000** NACC autopsies: no association with AD neuropathological change (p997).
+- Large autopsy cohorts found no association between TBI with loss of consciousness and clinical AD dementia or AD neuropathologic change (p997).
 - Current practice (not the book): the 2024 Lancet Commission counts TBI among **14** modifiable risk factors that together account for about **45%** of dementia; relative risk of dementia after TBI **1.66** (Lancet Commission, 2024).
 - **39** brains after a single moderate–severe TBI, **1–47 years'** survival: denser amyloid plaques; more NFTs in those **60 or younger** at death (p998).
 - **47%** of survivors of a single moderate–severe TBI (1 year or more) had chronic blood–brain barrier disruption (p998).
@@ -155,7 +155,7 @@ Neuroinflammation, p-tau staining density and white-matter rarefaction increase 
 
 - CT head within **1 hour** for GCS **12 or less** on arrival, GCS **below 15** at **2 hours**, skull-fracture signs, seizure, focal deficit or **more than 1** episode of vomiting; after loss of consciousness or amnesia, CT within **8 hours** at age **65 or over**, or within **1 hour** for someone presenting more than 8 hours after the injury (NICE NG232, 2023).
 - On an anticoagulant or a non-aspirin antiplatelet drug: consider CT head within **8 hours** of the injury, or within **1 hour** for someone presenting more than 8 hours after it (NICE NG232, 2023).
-- Idarucizumab **5 g** IV reverses dabigatran; four-factor prothrombin complex concentrate **25–50 units/kg** for factor Xa inhibitors (Harrison 22e, pp953–954); andexanet alfa US sales ended **22.12.2025** (FDA, 2025).
+- Idarucizumab **5 g** IV reverses dabigatran; four-factor prothrombin complex concentrate **25–50 units/kg** for factor Xa inhibitors (Harrison 22e, pp953–954); andexanet alfa was withdrawn in **December 2025**.
 - Chronic subdural hematoma turns isodense on CT **2–6 weeks** after the bleed (Harrison 22e, p3573); dexamethasone: favorable outcome **83.9% vs 90.3%** with placebo (Dex-CSDH, 2020).
 - Post-traumatic seizure disorder in about **17%** after contusion, subdural hematoma or prolonged loss of consciousness, **2% or less** after mild injury; prophylaxis for **7 days** after severe injury (Harrison 22e, pp3574, 3576).
 
@@ -193,13 +193,13 @@ TBI of all severities is a risk factor for dementia, but the pathology responsib
 
 <details class="study-self-check" data-check-key="64s:3"><summary>What did the pooled study of people with TBI and loss of consciousness find about Alzheimer disease?</summary>
 
-In 7130 ROSMAP and ACT participants, TBI with loss of consciousness was not associated with a clinical diagnosis of Alzheimer dementia or with Alzheimer neuropathological changes at autopsy (p997).
+In large clinicopathologic autopsy cohorts, TBI with loss of consciousness was not associated with a clinical diagnosis of Alzheimer dementia or with Alzheimer neuropathological changes at autopsy (p997).
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:4"><summary>How do the cohort and autopsy findings distinguish all-cause dementia from Alzheimer disease after TBI?</summary>
 
-Large cohort studies show TBI of all severities is a risk factor for dementia overall, whereas the pooled ROSMAP and ACT cohorts and a NACC study of more than 4000 autopsies found no association with Alzheimer dementia or Alzheimer neuropathology (p997).
+Large cohort studies show TBI of all severities is a risk factor for dementia overall, whereas large clinicopathologic autopsy cohorts found no association with Alzheimer dementia or Alzheimer neuropathology (p997).
 
 </details>
 
@@ -283,7 +283,7 @@ Substantial exposure to repetitive head impacts, core features of cognitive impa
 
 <details class="study-self-check" data-check-key="64s:18"><summary>An 82-year-old on apixaban hits her head without loss of consciousness and has no other CT indication. What does current practice advise, and how is apixaban reversed if she bleeds?</summary>
 
-Consider a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it (NICE NG232, 2023). For a factor Xa inhibitor, four-factor prothrombin complex concentrate (25–50 units/kg) restores hemostasis (Harrison 22e, p954); andexanet alfa's US sales ended on 22.12.2025 (FDA, 2025; acute head-injury note beside Hazzard <a href="?chapter=64#p997">p997</a>).
+Consider a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it (NICE NG232, 2023). For a factor Xa inhibitor, four-factor prothrombin complex concentrate (25–50 units/kg) restores hemostasis (Harrison 22e, p954); andexanet alfa was withdrawn in December 2025 (acute head-injury note beside Hazzard <a href="?chapter=64#p997">p997</a>).
 
 </details>
 

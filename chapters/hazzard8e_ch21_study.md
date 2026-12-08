@@ -146,7 +146,9 @@ Hazzard 8e: <a href="?chapter=21#p294">p294–300</a> · <a href="?chapter=21#bo
 - **7-day** emergency preparedness supply benchmark for essential medications, health supplies, and food and water—plus explicit screening for an **alternative power source** for electrically powered medical equipment (p296–297).
 - **Once a week or less** outside the home defines infrequent social contact alongside subjective lack of companionship and perceived isolation (p298–299).
 
-**Israeli older-adult population benchmarks (newest CBS, State Comptroller, and Brookdale Shnaton 2025 data)**
+## Israeli context
+
+### Key Israeli older-adult population benchmarks (CBS 2026, State Comptroller 2026, Brookdale 2025)
 
 - **Older-adult population, living alone, and disability**: About **1,316,700** residents aged 65+ (**13.3%** of Israel's population) at end-2025; about **24%** (~**292,000**) live alone (**about 32%** women versus **about 14%** men); about **583,700** aged 65+ are in the disability register (**42.2%** of all registered) (CBS 344/2026, 2025 data).
 - **Home caregiving and long-term care**: **95%** of care-dependent older adults in Israel are cared for at home (versus **about 70%** across the OECD), with about **392,000** National Insurance long-term care benefit recipients (**about 30%** of pension-age adults) at end-2025 (State Comptroller, June 2026).
@@ -155,8 +157,6 @@ Hazzard 8e: <a href="?chapter=21#p294">p294–300</a> · <a href="?chapter=21#bo
 - **Financial strain and cost-related care avoidance (aged 65+)**: **19.9%** had difficulty covering monthly household expenses; over the prior year, **8.0%** of those needing non-dental medical care forwent care, **5.7%** of those needing medications forwent medications, and **4.0%** forwent a hot meal at least once every two days due to cost (2022–2024 CBS Social Survey average, Shnaton 2025, p233); dental care comprised **25.1%** of household health spending (**29.3%** among adults 65+ living alone) (2022, Shnaton 2025, p231).
 - **Digital access (aged 65+)**: **73.7%** used the internet in the prior 3 months (versus **89.0%** aged 20+), falling from **79.9%** (ages 65–74) to **64.7%** (ages 75+); among older internet users, **67.3%** used video/phone calls and **67.2%** searched health information (2022–2024 CBS Social Survey average, Shnaton 2025, p255), while **95.9%** of 65+ households (**91.0%** living alone) owned a mobile phone (2022, Shnaton 2025, p187).
 - **Loneliness and neighborhood safety (aged 65+)**: **26.6%** felt lonely occasionally or often (**32.2%** women versus **19.9%** men; **23.1%** ages 65–74 versus **31.6%** ages 75+), **7.6%** felt they had no one to rely on in a crisis (**9.1%** of men), and **22.3%** did not feel safe walking alone after dark (2022–2024 CBS Social Survey average, Shnaton 2025, p187, p257); among about **201,200** welfare-registered adults aged 65+ in 2025, **14.9%** of those with a defined need had loneliness or lacked support (CBS 344/2026).
-
-## Israeli context
 
 <div lang="he" dir="rtl">
 <p><strong>מיניות בגיל השלישי — עמדת משרד הבריאות.</strong> בדומה למסר המרכזי בפרק שלפיו מטופלים מבוגרים אינם נוטים להעלות קשיים מיניים מיוזמתם, דף פורטל ״הגיל השלישי״ של משרד הבריאות (בשיתוף אשל-ג׳וינט) מדגיש כי מיניות, יחסי מין ואינטימיות הם חלק טבעי ובלתי נפרד מהחיים גם בגיל המבוגר, וקורא לשנות סטריאוטיפים ודעות קדומות בנושא. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/">משרד הבריאות, הגיל השלישי: ״מיניות בגיל השלישי״, 20 בנובמבר 2025</a>.</p>

@@ -361,7 +361,6 @@ window.HazzardMCQ = (() => {
   // Items whose tested decision has no separate P005 source. Lin (2024), pp. 1505–1509,
   // covers presbycusis, hearing aids and conductive loss from complete cerumen impaction.
   const P005_IDS=new Set([
-    'mcq-445940e74ca4e81988f72948',
     'mcq-1bb58ede597bcaa0792a5057',
     'mcq-fb203b324e8a2bd294d852d4',
     'mcq-128e49cd60a18dd603a134ce',
@@ -371,7 +370,6 @@ window.HazzardMCQ = (() => {
     'mcq-2104f7bc0e98089cbf014728',
     'mcq-1c41bd6a784295d55f4c2596',
     'mcq-f30028539307c40ad42d8153',
-    'mcq-27c9522f7399889d7b6d97f2',
     'mcq-22f162fd1a7df7479fe1bdb8',
     'mcq-b4f4cd298cb9dc69bfec895a',
     'mcq-4326a9fd491a4053b9910ae4',
@@ -397,9 +395,12 @@ window.HazzardMCQ = (() => {
   for(const id of ["mcq-3afbf0f9b72106238069c283", "mcq-eb930fa58023870834e4de2a", "mcq-87ded8958c78f614611129e7", "mcq-d83b57579731130f5223d128", "mcq-5590fc958a0c9be33349042f", "mcq-a7166eeee0950320121fee29", "mcq-019bf231802c4f0babcf3e65", "mcq-10e277586d2f7f61487d08fa", "mcq-5507c165c4e52230feb53668", "mcq-dbca0ec187cc977ffcb45a5e", "mcq-a9ee28406aba3bbef8715ceb", "mcq-06686a5c7dc4ec3d4dc6d195", "mcq-c34569120a71dde31a3d8c16"])RETIRED_IDS.add(id);
   for(const id of ["mcq-4eb7d8c6ec78250e52740308", "mcq-297fb7e6f60e37619a03938c", "mcq-8d25fea5556f4c89b2cf5562", "mcq-0ffda5fbb58a859d45f59ae2", "mcq-14e2e5ff163e497053d7130d", "mcq-3aa4068599e84cb1fc02b213", "mcq-6f8b4823d7eda84189604783", "mcq-db0c9a824f90f89b3788d4ac"])RETIRED_IDS.add(id);
   for(const id of ["mcq-33ddccb3cf8b212727819548"])RETIRED_IDS.add(id);
-  const retired=id=>RETIRED_IDS.has(currentId(id));
+  for(const id of ["mcq-445940e74ca4e81988f72948", "mcq-cfcb08dc21c429cd1042b522", "mcq-9ed22b7ade1cc183850a9d59", "mcq-9f3576cbe0819766129ac2e3", "mcq-d6e4989704d2ecdd8b9bcf09", "mcq-27c9522f7399889d7b6d97f2", "mcq-0f5a41d1ea056cf046c126a8", "mcq-2b057944259328001d2b7de2", "mcq-ab85e9f80243ed93ba23123b", "mcq-035772140143b94b98a3cfcc", "mcq-62185f4e4e3506551c73d2aa", "mcq-e74765c6da8535f2c44c9733"])RETIRED_IDS.add(id);
+  for(const id of ["mcq-cd6be951aac49e6e00a15063", "mcq-2c327c2b9f89ad81edc2adb4"])RETIRED_IDS.add(id);
+  for(const id of ["mcq-2a0e19fa9b6faf6858428b34", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-b76c93838a260bf35155ca1f", "mcq-c896abd73d775364b49421ad"])RETIRED_IDS.add(id);
+const retired=id=>RETIRED_IDS.has(currentId(id));
   const STANDOUT_IDS=new Set(["mcq-06a15a9053f355094b929a71","mcq-200f8271168f1ad2caf96ecd","mcq-7b70f07311595f68ed7aa9ea","mcq-8e03aa83677e26959c3ac715","mcq-d3b0cdb450de242399ac74be"]);
-  const STANDOUT_CHAPTER_COUNTS={"27":1,"31":1,"67":1,"7":1,"88":1};
+  const STANDOUT_CHAPTER_COUNTS={"27":1,"31":1,"67":1,"88":1,"law":1};
   for(const id of RETIRED_IDS)STANDOUT_IDS.delete(id);
   const SETTINGS_KEY='hazzard-practice-settings-v1',PLACE_KEY='hazzard-practice-place-v1';
   const settingNames=['includeStandout','shufflePastOptions','generatedSelected','drillSelected'];
@@ -2523,7 +2524,7 @@ window.HazzardMCQ = (() => {
       position=0;render();saveView();host.scrollTop=0;
     });
     listen(host,'click',event=>{
-      const link=event.target.closest('.mcq-citations a[href], .mcq-explanation a[href]');
+      const link=event.target.closest('.mcq-citations a[href]:not(.study-abbr), .mcq-explanation a[href]:not(.study-abbr)');
       if(link&&host.contains(link)&&!event.defaultPrevented&&event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){
         const url=new URL(link.href,location.href),ch=url.searchParams.get('chapter');
         if(url.origin===location.origin&&ch&&/^(?:\d+s?|laws?|articles)$/.test(ch)){event.preventDefault();flushErrorRule();saveView();save();openPreview(url.href,host,link);return;}

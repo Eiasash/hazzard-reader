@@ -116,7 +116,7 @@ A PHQ-9 (Patient Health Questionnaire-9) score of **10 or more** has **88%** sen
 
 ## Goals of care and advance directives
 
-**Make the next visit actionable.** Ask about spiritual or personal priorities and a concrete goal such as bathing safely or returning to an activity. Goals of care are patient-directed wishes for a state of wellbeing to attain (sleeping through the night without pain) or maintain (continuing volunteer work), or for specific accomplishments (walking again after a stroke); they may be short or long term but should be realistic. In frail or multimorbid people goals are overarching, span several diseases and are often nonmedical (time with family, a grandchild's wedding); once elicited they focus care planning, their attainment can be measured, and they can be modified or replaced. Advance directives concern care in serious, usually acute, illness and allow the patient to appoint a durable power of attorney for health care (health care proxy). Discuss preferences for future care early, while the person can participate (before progressive cognitive impairment or acute illness), and especially before surgery, when complications or postoperative delirium may prevent a later discussion; focus on overall goals rather than detailed interventions, revisit them whenever the condition or prognosis changes, and respect cultural differences. <a href="?chapter=8#p126">Pp. 126</a>–<a href="?chapter=8#p127">127</a>.
+**Make the next visit actionable.** Ask about spiritual or personal priorities and a concrete goal such as bathing safely or returning to an activity. Goals of care are patient-directed wishes for a state of wellbeing to attain (sleeping through the night without pain) or maintain (continuing volunteer work), or for specific accomplishments (walking again after a stroke); they may be short or long term but should be realistic. In frail or multimorbid people goals are overarching, span several diseases and are often nonmedical (time with family, a grandchild's wedding); once elicited they focus care planning, their attainment can be measured, and they can be modified or replaced. Advance directives concern care in serious, usually acute, illness and allow the patient to appoint an enduring health-care proxy. Discuss preferences for future care early, while the person can participate (before progressive cognitive impairment or acute illness), and especially before surgery, when complications or postoperative delirium may prevent a later discussion; focus on overall goals rather than detailed interventions, revisit them whenever the condition or prognosis changes, and respect cultural differences. <a href="?chapter=8#p126">Pp. 126</a>–<a href="?chapter=8#p127">127</a>.
 
 ## Assessment in the office and by telehealth
 
@@ -204,11 +204,11 @@ A PHQ-9 (Patient Health Questionnaire-9) score of **10 or more** has **88%** sen
 
 - The **Confusion Assessment Method** (it has an Intensive Care Unit version) assesses acute change or fluctuating course, inattention, disorganized thinking and altered level of consciousness (<a href="?chapter=8#p123">p123</a>).
 
-- Ultra-Brief 2-Item Screen (UB-2): today's weekday and the **months backward from December** (Table 58-3, p884; p123 prints days backward).
+- Ultra-Brief 2-Item Screen (UB-2): today's weekday and the **months backward from December** (<a href="?chapter=58#p884">Ch 58 Table 58-3, p884</a>; <a href="?chapter=8#p123">p123</a> prints days backward).
 
 - Ask about depressed mood and loss of interest over **2 weeks** (<a href="?chapter=8#p123">p123</a>).
 
-- PHQ-9 (Patient Health Questionnaire-9) score of **10 or more**: sensitivity **88%** and specificity **88%** for major depression (p123 prints "more than 10"; p1012 and Kroenke 2001: 10 or higher); clinician-rated Cornell scale score of **6** or more: sensitivity **93%** and specificity **97%** for depression in dementia (<a href="?chapter=8#p123">p123</a>).
+- PHQ-9 (Patient Health Questionnaire-9) score of **10 or more**: sensitivity **88%** and specificity **88%** for major depression (<a href="?chapter=8#p123">p123</a> prints "more than 10"; <a href="?chapter=65#p1012">Ch 65 p1012</a> and Kroenke 2001: 10 or higher); clinician-rated Cornell scale score of **6** or more: sensitivity **93%** and specificity **97%** for depression in dementia (<a href="?chapter=8#p123">p123</a>).
 
 **Function and frailty**
 
@@ -268,6 +268,36 @@ A PHQ-9 (Patient Health Questionnaire-9) score of **10 or more** has **88%** sen
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
+<details class="study-self-check" data-check-key="8s:1"><summary>How is office vision screening performed with a Snellen chart, and what defines failure?</summary>Read the Snellen chart at <strong>6 m</strong> wearing the patient's own glasses; failing to read every letter on the <strong>20/40</strong> line is a positive screen (<a href="?chapter=8#p119">p119</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:2"><summary>What are the AudioScope 3 tone settings and referral criteria for formal audiometry?</summary>Set at <strong>40 dB</strong> after a <strong>60 dB</strong> pretone across 500, 1,000, 2,000, and 4,000 Hz; failing <strong>1,000 or 2,000 Hz in both ears</strong>, or <strong>both frequencies in one ear</strong>, calls for formal audiometry (<a href="?chapter=8#p119">p119</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:3"><summary>How is the bedside whispered voice test performed and scored?</summary>Stand behind the patient and whisper <strong>three to six</strong> random words; inability to repeat <strong>half</strong> of the whispered words correctly is a failed screen (positive LR 5.1, negative LR 0.03) (<a href="?chapter=8#p119">p119</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:4"><summary>What outpatient and nursing-home weight-change thresholds trigger nutritional evaluation?</summary>Outpatient weight loss of <strong>more than 4%</strong> in the previous year, or in a nursing home a weight loss or gain of <strong>5% or more in 30 days</strong> or <strong>10% or more in 180 days</strong> (<a href="?chapter=8#p120">p120</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:5"><summary>What time window and incontinence types does the Three Incontinence Questions (3IQ) instrument evaluate?</summary>It asks about leakage over the past <strong>3 months</strong> and classifies <strong>stress, urge, or mixed</strong> urinary incontinence (<a href="?chapter=8#p120">p120</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:6"><summary>Which three fall-screening questions are asked at the initial visit and annually, and which best predicts fall-related injury?</summary>Ask about an injurious fall, <strong>two or more falls in the past year</strong> (the single best predictor of fall-related injury), and fear of falling due to balance or gait problems (<a href="?chapter=8#p120">p120</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:7"><summary>What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?</summary>Rise from an armchair, walk <strong>3 m</strong>, turn, walk back, and sit down; taking <strong>longer than 12 seconds</strong> (≥12 seconds in STEADI) flags fall risk and warrants further evaluation (<a href="?chapter=8#p121">p121</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:8"><summary>What gait-speed threshold on a 10-m walk predicts recurrent falls, and what are the three components of the SPPB?</summary>Taking <strong>more than 13 seconds to walk 10 m</strong> (slower than ~0.8 m/s; LR 2.0) predicts recurrent falls; the <strong>Short Physical Performance Battery (SPPB, 0–12)</strong> combines <strong>chair stands, standing balance, and gait speed</strong> (<a href="?chapter=8#p121">p121</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:9"><summary>What is a prescribing cascade, and what clinical action should every new symptom prompt?</summary>A <strong>prescribing cascade</strong> occurs when a new drug is started to treat an adverse effect of another medication; every new symptom should prompt a <strong>medication review</strong> and consideration of stopping the suspected culprit (<a href="?chapter=8#p121">p121</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:10"><summary>How do Mini-Cog, MMSE, and MoCA compare in administration time and sensitivity/specificity?</summary><strong>Mini-Cog</strong> takes 2–4 min (76% sens / 89% spec), <strong>MMSE</strong> 7–10 min (88% / 94%), and <strong>MoCA</strong> 10–15 min (94% / 94%) (<a href="?chapter=8#p122">p122</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:11"><summary>Which four features comprise the Confusion Assessment Method (CAM) for delirium?</summary><strong>Acute onset or fluctuating course</strong>, <strong>inattention</strong>, <strong>disorganized thinking</strong>, and <strong>altered level of consciousness</strong> (<a href="?chapter=8#p123">p123</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:12"><summary>How is the physical frailty phenotype scored, and what distinguishes Clinical Frailty Scale levels 6, 7, and 9?</summary>Phenotype (weight loss, weakness, exhaustion, slow walking, low activity): <strong>0 = robust, 1–2 = prefrail, ≥3 = frail</strong> (<a href="?chapter=8#p125">p125</a>). On the 9-level <strong>Clinical Frailty Scale</strong>, level <strong>6</strong> needs help with outside activities/housekeeping/bathing, level <strong>7</strong> is completely dependent for personal care, and level <strong>9</strong> is terminally ill (<a href="?chapter=8#p123">p123</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:13"><summary>What score on the Vulnerable Elders Survey-13 (VES-13) identifies a vulnerable older adult?</summary>A score of <strong>3 or more</strong> out of 10 points (based on age, self-rated health, physical tasks, and functional difficulties) identifies vulnerability (<a href="?chapter=8#p126">p126</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:14"><summary>What are the three essential steps and four dimensions of Comprehensive Geriatric Assessment (CGA)?</summary>Three steps: <strong>targeting appropriate patients, assessment with recommendations, and implementation/adherence</strong>; four dimensions: <strong>physical health, function, psychological health, and socioenvironmental factors</strong> (<a href="?chapter=8#p129">p129</a>).</details>
+
+<details class="study-self-check" data-check-key="8s:15"><summary>In which two settings is the evidence for Comprehensive Geriatric Assessment (CGA) strongest?</summary><strong>Inpatient geriatric units</strong> (higher likelihood of living at home, RR 1.06, and lower nursing-home admission, RR 0.80) and <strong>preventive home assessments</strong> in young-old patients (73–78 years) (<a href="?chapter=8#p118">p118</a>, <a href="?chapter=8#p130">pp130–131</a>).</details>
+
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
 <p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
@@ -290,7 +320,6 @@ A PHQ-9 (Patient Health Questionnaire-9) score of **10 or more** has **88%** sen
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Mind and mobility</strong></p>
 <ul>
-<li>US dementia prevalence: about <strong>3%</strong> at age 65 and older, <strong>10%</strong> at 75 and older, <strong>29%</strong> at 85 and older. <span class="hams-cite">(Ham's p. 55)</span></li>
 <li>Ask whether the patient has ever had <strong>delirium</strong> in a previous illness or hospitalization as part of the cognitive history. <span class="hams-cite">(Ham's p. 55)</span></li>
 <li>Low performance on the <strong>Timed Up and Go</strong> is associated not only with falls risk but also with <strong>long-term care use and mortality</strong>; the <strong>30-second chair stand</strong> is the other named fall-risk test. <span class="hams-cite">(Ham's p. 56)</span></li>
 </ul>

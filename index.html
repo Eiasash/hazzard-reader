@@ -7383,7 +7383,7 @@ function extractStudyLinksAndPages(el,base){
   const clone=el.cloneNode(true);
   for(const junk of clone.querySelectorAll(COMPANION_STRIP_SEL+',.study-current-practice,.note,.reader-guidance'))junk.remove();
   const cites=[],pageLinks=[];
-  for(const a of clone.querySelectorAll('a[href]')){
+  for(const a of clone.querySelectorAll('a[href]:not(.study-abbr)')){
     let u;try{u=new URL(a.getAttribute('href'),location.href);}catch{continue;}
     if(u.origin!==location.origin)continue;
     const ch=u.searchParams.get('chapter')||base;

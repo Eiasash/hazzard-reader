@@ -546,7 +546,7 @@ window.HazzardStudyPage = (() => {
         }
         event.stopPropagation();
         showAbbrTip(abbr, true);
-      });
+      }, true);
       document.addEventListener('keydown', event => {
         if (event.key === 'Escape' && tipEl && !tipEl.hidden) {
           event.preventDefault();
