@@ -7843,7 +7843,7 @@
     "page": 1539,
     "anchor": "exam-p1539-mcq-22e94436a9815853eed097a3",
     "front": "Does a T-score of minus 2.1 by itself meet a parathyroid surgery criterion? What other skeletal finding matters?",
-    "back": "No. Mildly low bone mass alone falls short. A vertebral fracture is a separate criterion. The Fifth Workshop keeps a T-score below minus 2.5 at any site, or a vertebral fracture. An informed patient can still elect surgery when medically suitable. Hazzard 8e, pp. 1538–1539, Table 97-10; Harrison 22e, Table 422-2.",
+    "back": "No. Mildly low bone mass alone falls short. A vertebral fracture is a separate criterion. The Fifth Workshop uses a T-score of minus 2.5 or lower at any site, or a vertebral fracture. An informed patient can still elect surgery when medically suitable. Hazzard 8e, pp. 1538–1539, Table 97-10; Harrison 22e, Table 422-2.",
     "questionIds": [
       "mcq-22e94436a9815853eed097a3"
     ]
@@ -7854,7 +7854,7 @@
     "page": 1539,
     "anchor": "exam-p1539-mcq-474c586de9e8dcfbda4ad496",
     "front": "Which measurement supports parathyroidectomy: coronary calcium or urinary calcium above 400 mg over 24 hours?",
-    "back": "Urinary calcium. Table 97-10 treats this as renal involvement. The 2022 Fifth Workshop uses above 300 mg/day (7.5 mmol) in men or 250 mg/day (6.25 mmol) in women with increased stone risk on biochemical stone-risk analysis. Stones and creatinine clearance below 60 mL/min are independent renal criteria. Hazzard 8e, p. 1539; Harrison 22e, Table 422-2.",
+    "back": "Urinary calcium. Table 97-10 treats this as renal involvement. The 2022 Fifth Workshop uses above 300 mg/day (7.5 mmol) in men or 250 mg/day (6.25 mmol) in women. Stones and creatinine clearance below 60 mL/min are independent renal criteria. Hazzard 8e, p. 1539; Harrison 22e, Table 422-2.",
     "questionIds": [
       "mcq-474c586de9e8dcfbda4ad496"
     ]
@@ -10627,7 +10627,7 @@
     "id": "ch97-study-recall-12",
     "chapter": "97",
     "front": "What laboratory and skeletal thresholds does Hazzard give for parathyroidectomy, and how do the current renal thresholds differ?",
-    "back": "The book gives serum calcium more than 1 mg/dL above the upper limit of normal, T-score below −2.5, creatinine clearance below 60 mL/min, or 24-hour urine calcium above 400 mg (p1526, p1538–p1539). For asymptomatic primary hyperparathyroidism, the Fifth International Workshop (2022) uses 24-hour urine calcium above 300 mg a day in men or above 250 mg in women with increased stone risk on biochemical stone-risk analysis, and adds age below 50 (Harrison 22e, Table 422-2).",
+    "back": "The book gives serum calcium more than 1 mg/dL above the upper limit of normal, T-score below −2.5, creatinine clearance below 60 mL/min, or 24-hour urine calcium above 400 mg (p1526, p1538–p1539). For asymptomatic primary hyperparathyroidism, the Fifth International Workshop (2022) uses 24-hour urine calcium above 300 mg a day in men or above 250 mg in women and a T-score of −2.5 or lower, and adds age below 50.",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-12"

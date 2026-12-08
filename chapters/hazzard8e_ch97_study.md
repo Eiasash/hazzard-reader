@@ -115,7 +115,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 **Renal indications in the book.** Table 97-10 lists creatinine clearance below 60 mL/min, stones or nephrocalcinosis on imaging, or urinary calcium above 400 mg (10 mmol) in 24 hours (<a href="?chapter=97#p1539">p1539</a>).
 
-> Current practice (not the book): For asymptomatic primary hyperparathyroidism, 24-hour urine calcium above 300 mg (7.5 mmol) a day in men or above 250 mg (6.25 mmol) in women, with increased stone risk on biochemical stone-risk analysis, is a renal surgical indication. Other indications include creatinine clearance below 60 mL/min, nephrolithiasis or nephrocalcinosis on imaging, calcium more than 1 mg/dL (0.25 mmol/L) above the upper limit, a DXA T-score below −2.5 at any site or a vertebral fracture, or age below 50. [Fifth International Workshop, 2022](https://doi.org/10.1002/jbmr.4677), as reproduced in Harrison 22e, Table 422-2.
+> Current practice (not the book): For asymptomatic primary hyperparathyroidism, 24-hour urine calcium above 300 mg (7.5 mmol) a day in men or above 250 mg (6.25 mmol) in women is a renal surgical indication on its own. Other indications include creatinine clearance below 60 mL/min, nephrolithiasis or nephrocalcinosis on imaging, calcium more than 1 mg/dL (0.25 mmol/L) above the upper limit, a DXA T-score of −2.5 or lower at any site or a vertebral fracture, or age below 50. [Fifth International Workshop, 2022](https://doi.org/10.1002/jbmr.4677), as reproduced in Diagnostics (Basel) 2026, Table 3; Harrison 22e, Table 422-2, adds increased stone risk on biochemical stone-risk analysis and prints the T-score as < −2.5.
 
 **If observing.** Maintain hydration and normal recommended calcium intake, avoid excess calcium or vitamin D, minimize immobilization and review thiazides. Follow renal function and serum calcium annually and assess bone density at one- to two-year intervals. Cinacalcet can lower serum calcium and PTH. Bisphosphonates can improve bone density. Neither effect by itself proves fracture prevention in this disorder (<a href="?chapter=97#p1538">p1538</a>–<a href="?chapter=97#p1539">p1539</a>).
 
@@ -245,7 +245,7 @@ Participants had a baseline morning total testosterone below 275 ng/dL (9.5 nmol
 
 <details><summary>Answer</summary>
 
-The book gives serum calcium more than 1 mg/dL above the upper limit of normal, T-score below −2.5, creatinine clearance below 60 mL/min, or 24-hour urine calcium above 400 mg (<a href="?chapter=97#p1526">p1526</a>, <a href="?chapter=97#p1538">p1538</a>–<a href="?chapter=97#p1539">p1539</a>). For asymptomatic primary hyperparathyroidism, the Fifth International Workshop (2022) uses 24-hour urine calcium above 300 mg a day in men or above 250 mg in women with increased stone risk on biochemical stone-risk analysis, and adds age below 50 (Harrison 22e, Table 422-2).
+The book gives serum calcium more than 1 mg/dL above the upper limit of normal, T-score below −2.5, creatinine clearance below 60 mL/min, or 24-hour urine calcium above 400 mg (<a href="?chapter=97#p1526">p1526</a>, <a href="?chapter=97#p1538">p1538</a>–<a href="?chapter=97#p1539">p1539</a>). For asymptomatic primary hyperparathyroidism, the Fifth International Workshop (2022) uses 24-hour urine calcium above 300 mg a day in men or above 250 mg in women and a T-score of −2.5 or lower, and adds age below 50.
 
 </details>
 
