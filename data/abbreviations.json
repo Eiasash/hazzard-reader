@@ -186,7 +186,7 @@
       "AHRQ": "Agency for Healthcare Research and Quality",
       "IOU": "Improving Outcomes of UTI",
       "CA-ASB": "catheter-associated asymptomatic bacteriuria",
-      "MRSA": "methicillin-resistant S aureus",
+      "MRSA": "methicillin-resistant Staphylococcus aureus",
       "NHSN": "National Healthcare Safety Network",
       "MDRO": "multidrug-resistant organisms",
       "CAM": "Confusion Assessment Method"
@@ -216,7 +216,7 @@
       "DFA": "direct fluorescent antigen",
       "ELISA": "enzyme-linked immunosorbent assay",
       "POC": "point-of-care",
-      "PPE": "protective equipment",
+      "PPE": "personal protective equipment",
       "CAP": "community-acquired pneumonia"
     },
     "10": {
