@@ -324,3 +324,25 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 
 - Isoniazid causes hepatotoxicity in up to **4% to 5%** of patients older than **65 years** compared with **less than 1%** in those younger than **65 years** (<a href="?chapter=105#p1694">p1694</a>); stop hepatotoxic tuberculosis drugs when bilirubin is **3 mg/dL or higher** or transaminases exceed **5 times** the upper limit of normal (**3 times** with hepatitis symptoms) (<a href="?chapter=105#p1696">p1696</a>; Harrison 22e, p1397: at least fivefold, or at least threefold with symptoms).
 
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia: presentation and severity</strong></p>
+<ul>
+<li>In nursing-home pneumonia only <strong>56%</strong> have the triad of cough, dyspnoea and fever; <strong>60%</strong> have cough alone, <strong>40%</strong> dyspnoea alone, and crackles are missing in <strong>45%</strong>. Tachypnoea with tachycardia appears in <strong>66%</strong>; a respiratory rate of <strong>25</strong> or more with oxygen saturation below <strong>90%</strong> predicts respiratory failure. A chest film, whatever its quality, confirms the infection in more than <strong>90%</strong> of residents. <span class="hams-cite">(Ham's p. 543)</span></li>
+<li>Differs from Hazzard p. 1687: Ham's sends to hospital, for possible admission, every older adult scoring <strong>1</strong> or more on CURB-65 (age alone gives 1) or with oxygen saturation of <strong>90%</strong> or less; Hazzard sets the admission thresholds at PSI class III or more or CURB-65 of <strong>2</strong> or more. <span class="hams-cite">(Ham's p. 544)</span></li>
+<li>In the 2019 ATS/IDSA definition, pneumonia is severe with one major criterion or at least <strong>3</strong> minor ones: minor are respiratory rate of <strong>30</strong> or more, PaO2/FiO2 of <strong>250</strong> or less, multilobar infiltrates, confusion, urea nitrogen above <strong>20 mg/dL</strong>, white count below <strong>4000</strong>, platelets below <strong>100,000</strong>, temperature below <strong>36 °C</strong>, hypotension needing aggressive fluids; major are vasopressor-dependent shock and mechanical ventilation. <span class="hams-cite">(Ham's p. 544)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pneumonia: treatment and prevention</strong></p>
+<ul>
+<li>Outpatient community-acquired pneumonia (2019 ATS/IDSA): a healthy patient gets amoxicillin, doxycycline, or a macrolide where local macrolide resistance is under <strong>20%</strong>. With comorbidity (heart, lung, liver or kidney disease, diabetes, alcoholism, cancer, asplenia) give a beta-lactam (amoxicillin-clavulanate or a cephalosporin) together with doxycycline or a macrolide, or a respiratory fluoroquinolone on its own. Add MRSA or <em>Pseudomonas</em> cover only after a previous respiratory isolate; after hospitalisation with IV antibiotics within <strong>90 days</strong>, culture first. <span class="hams-cite">(Ham's p. 545)</span></li>
+<li>Pneumococcal vaccination: one dose of a conjugate vaccine (PCV15, PCV20 or PCV21) for every older adult, whatever older vaccines they had; after PCV15 alone, add the 23-valent polysaccharide vaccine at least <strong>1 year</strong> later. <span class="hams-cite">(Ham's p. 546)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tuberculosis</strong></p>
+<ul>
+<li>Of more than <strong>8000</strong> US tuberculosis cases in <strong>2022</strong>, <strong>27%</strong> were in people aged <strong>65</strong> or more and almost <strong>2%</strong> in nursing-home residents, who fare worst. <span class="hams-cite">(Ham's p. 542)</span></li>
+<li>In older patients with active tuberculosis <strong>25%</strong> of skin tests are negative, so negative screening tests never exclude disease; lower-lobe infiltrates, nodes and effusions occur as well as apical disease. <span class="hams-cite">(Ham's p. 546)</span></li>
+<li>Latent tuberculosis: consider screening and treating all older adults. Regimens: isoniazid with a rifamycin weekly or isoniazid with rifampin daily for <strong>3 months</strong>, rifampin daily for <strong>4 months</strong>, or isoniazid alone for <strong>6–9 months</strong>. <span class="hams-cite">(Ham's p. 546)</span></li>
+</ul>
+</div>

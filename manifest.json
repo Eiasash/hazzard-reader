@@ -251,7 +251,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Evaluation and management of syncope and dizziness in older adults",
       "markUnits": "data/mark-units/45.json",
-      "textLayout": "data/chapter-layout/45.json"
+      "textLayout": "data/chapter-layout/45.json",
+      "hamsNotes": true
     },
     {
       "number": "51",
@@ -268,7 +269,8 @@
       "file": "hazzard8e_ch52_osteoarthritis.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Pathophysiology, diagnosis and management",
-      "markUnits": "data/mark-units/52.json"
+      "markUnits": "data/mark-units/52.json",
+      "hamsNotes": true
     },
     {
       "number": "57",
@@ -293,7 +295,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Diagnosis, staging and management in older adults",
       "markUnits": "data/mark-units/81.json",
-      "textLayout": "data/chapter-layout/81.json"
+      "textLayout": "data/chapter-layout/81.json",
+      "hamsNotes": true
     },
     {
       "number": "97",
@@ -317,7 +320,8 @@
       "title": "Rheumatoid Arthritis and Other Autoimmune Diseases",
       "file": "hazzard8e_ch101_ra_autoimmune.md",
       "kind": "chapter",
-      "description": "Lane-reviewed 25 Sep. RA and other autoimmune disease in older adults"
+      "description": "Lane-reviewed 25 Sep. RA and other autoimmune disease in older adults",
+      "hamsNotes": true
     },
     {
       "number": "102",
@@ -334,7 +338,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Infection presentation and antimicrobial selection in older adults",
       "markUnits": "data/mark-units/104.json",
-      "textLayout": "data/chapter-layout/104.json"
+      "textLayout": "data/chapter-layout/104.json",
+      "hamsNotes": true
     },
     {
       "number": "105",
@@ -342,7 +347,8 @@
       "file": "hazzard8e_ch105_pneumonia_tb.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Presentation, diagnosis and management",
-      "markUnits": "data/mark-units/105.json"
+      "markUnits": "data/mark-units/105.json",
+      "hamsNotes": true
     },
     {
       "number": "108",
@@ -350,7 +356,8 @@
       "file": "hazzard8e_ch108_influenza_covid_respiratory_viruses.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Presentation, prevention and management in older adults",
-      "markUnits": "data/mark-units/108.json"
+      "markUnits": "data/mark-units/108.json",
+      "hamsNotes": true
     },
     {
       "number": "45s",
@@ -477,7 +484,8 @@
       "file": "hazzard8e_ch65_major_depression.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Diagnosis and management of major depression in older adults",
-      "markUnits": "data/mark-units/65.json"
+      "markUnits": "data/mark-units/65.json",
+      "hamsNotes": true
     },
     {
       "number": "75",
@@ -901,7 +909,8 @@
       "file": "hazzard8e_ch106_urinary_tract_infections.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Asymptomatic bacteriuria, cystitis, complicated UTI, CAUTI, PALTC criteria and stewardship",
-      "markUnits": "data/mark-units/106.json"
+      "markUnits": "data/mark-units/106.json",
+      "hamsNotes": true
     },
     {
       "number": "80",
@@ -909,7 +918,8 @@
       "file": "hazzard8e_ch80_respiratory_system_and_selected_pulmonary_disorders.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Cellular and mechanical lung aging, pulmonary function testing, IPF, COVID-19 and preventive pulmonary care",
-      "markUnits": "data/mark-units/80.json"
+      "markUnits": "data/mark-units/80.json",
+      "hamsNotes": true
     },
     {
       "number": "80s",
@@ -1196,7 +1206,8 @@
       "file": "hazzard8e_ch62_cerebrovascular_disease.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/62.json"
+      "markUnits": "data/mark-units/62.json",
+      "hamsNotes": true
     },
     {
       "number": "62s",
@@ -1302,7 +1313,8 @@
       "file": "hazzard8e_ch100_myopathies_polymyalgia_rheumatica_and_giant_cell_arteritis.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Myopathies, polymyalgia rheumatica, and giant cell arteritis: all 18 printed pages (pp. 1589–1606) and all 6 crops verified; 9 dropped OCR line-break hyphens fixed in Read, 5 accuracy/citation refinements on Study, 5 practice items audited (1 reworded), and 4 Memory aids added.",
-      "markUnits": "data/mark-units/100.json"
+      "markUnits": "data/mark-units/100.json",
+      "hamsNotes": true
     },
     {
       "number": "100s",

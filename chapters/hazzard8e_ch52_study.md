@@ -243,3 +243,25 @@ Approximately 25% failure rate at 10 years for high tibial osteotomy; trapeziect
 **הסבר למטופלים.** משרד הבריאות מתאר אוסטאוארתריטיס כמחלת מפרקים שכיחה בגיל המבוגר. פגיעה בסחוס ושינוי הדרגתי במבנה המפרק עשויים להתבטא בכאב ובהגבלת תנועה. השינוי יכול להתקדם לאורך שנים, ולעיתים להתפתח לאחר פגיעה במפרק. ראו בפרק ״סוגי דלקת מפרקים״ את הסעיף ״אוסטאו - ארתריטיס (דלקת מפרקים ניוונית)״. [משרד הבריאות, תסמינים וגורמים לדלקת מפרקים, 9.10.2024](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/).
 
 **מה אפשר להציע בשיחה במרפאה.** בסעיף ״פיזיותרפיה״ מוסבר שאפשר לעבוד על שימור טווח התנועה ועל חיזוק השרירים שסביב המפרק. בסעיף ״ניתוחים״ מתוארת האפשרות לשקול החלפת מפרק כאשר הטיפול השמרני אינו מספיק. זהו דף מידע לציבור העוסק בכמה סוגי דלקת מפרקים. את בחירת התרופה והמינון יש להתאים למפרק הכואב ולמחלות הרקע. [משרד הבריאות, ״הטיפול בדלקת מפרקים״, תתי־הסעיפים ״פיזיותרפיה״ ו״ניתוחים״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/).
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Osteoarthritis: diagnosis and joint fluid</strong></p>
+<ul>
+<li>Radiographic osteoarthritis is present in two-thirds of people aged <strong>65</strong> or more and <strong>90%</strong> of those aged <strong>90</strong> or more, and films correlate poorly with symptoms, so imaging is rarely needed for the diagnosis. <span class="hams-cite">(Ham's p. 423)</span></li>
+<li>Joint fluid: <strong>1000</strong> white cells/mm³ or fewer is non-inflammatory, <strong>2000</strong> or more inflammatory, and <strong>100,000</strong> or more is septic until proven otherwise. Use an <strong>18- to 21-gauge</strong> needle for the knee, <strong>22- or 25-gauge</strong> in an anticoagulated patient; anticoagulation need not be stopped. <span class="hams-cite">(Ham's p. 424)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Osteoarthritis: drug and injection details</strong></p>
+<ul>
+<li>First-line drugs are topical NSAIDs and paracetamol (up to <strong>4 g</strong> a day, cumulatively under <strong>3–4 g</strong>); if an oral NSAID is used beyond <strong>2 weeks</strong>, add gastric protection. Opioids, tramadol included, do not improve symptoms or function. <span class="hams-cite">(Ham's p. 425)</span></li>
+<li>Intra-articular steroid helps knee pain for only <strong>1–2 weeks</strong>, and injections every <strong>3 months</strong> for <strong>2 years</strong> caused slightly more cartilage loss than placebo; they do little for hand osteoarthritis. Hyaluronic acid injection gives a small, clinically unimportant effect and can cause effusions that bring patients to the emergency department. <span class="hams-cite">(Ham's p. 425)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Gout and calcium pyrophosphate disease</strong></p>
+<ul>
+<li>Crystals: urate crystals are needle-shaped and negatively birefringent (yellow when parallel to the axis), with punched-out erosions and overhanging edges on films; calcium pyrophosphate crystals are rod- or rhomboid-shaped and positively birefringent (blue when parallel), with chondrocalcinosis in hands, wrists, pelvis and knees. The crowned dens (calcification around the odontoid) causes acute neck pain, stiffness and fever with raised inflammatory markers. <span class="hams-cite">(Ham's p. 423)</span></li>
+<li>Start urate-lowering treatment after two to three attacks, with urate kidney complications, tophi or erosions; aim for urate of <strong>6 mg/dL</strong> or less. Allopurinol is first line and can be titrated up despite kidney impairment; febuxostat is second line. Cover the first <strong>3–6 months</strong> with colchicine <strong>0.6 mg</strong> daily or low-dose steroid, and never stop urate lowering during a flare. <span class="hams-cite">(Ham's p. 427)</span></li>
+<li>Acute gout or pseudogout in one or two joints: intra-articular steroid; in more joints, colchicine or a short steroid course. Indomethacin is not advised in older patients; for a severe flare when other drugs are contraindicated, the IL-1 blocker anakinra. <span class="hams-cite">(Ham's p. 427)</span></li>
+</ul>
+</div>

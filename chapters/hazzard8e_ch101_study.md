@@ -273,3 +273,16 @@ Risk is dose-dependent and highest in patients taking more than 200 mg/day or wi
 Hypertrophic osteoarthropathy — almost always caused by metastatic lung cancer in the Western world (p1625).
 
 </details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treating rheumatoid arthritis in older adults</strong></p>
+<ul>
+<li>Prednisone of <strong>7.5 mg</strong> a day or more for <strong>3 months</strong> or longer calls for osteoporosis prevention. Methotrexate is the first DMARD; if the response is inadequate within <strong>3 months</strong>, add agents (triple therapy: methotrexate or leflunomide with hydroxychloroquine and sulfasalazine). <span class="hams-cite">(Ham's p. 425)</span></li>
+<li>Methotrexate <strong>7.5–25 mg</strong> once weekly, raised by <strong>5 mg</strong> every <strong>1–2 months</strong>, with daily folic acid; laboratory monitoring every <strong>8–12 weeks</strong> for methotrexate, sulfasalazine and leflunomide. Hydroxychloroquine: no more than <strong>6.5 mg/kg</strong> of actual weight, avoided with macular degeneration, yearly eye checks. Check TPMT before azathioprine. <span class="hams-cite">(Ham's p. 426)</span></li>
+<li>Before a biologic, test for tuberculosis and hepatitis B and C and bring pneumococcal, influenza and varicella vaccines up to date; holding methotrexate for <strong>2 weeks</strong> after the influenza vaccine improves the response. JAK inhibitors carry excess cardiovascular events, thrombosis, infection and mortality, a concern from age <strong>65</strong>, in smokers or with a family history of heart disease. <span class="hams-cite">(Ham's p. 427)</span></li>
+<li>Nodules, interstitial lung disease, rheumatoid vasculitis, deformity or erosions signal more aggressive disease. Treating to remission prevents deformity, and lower disease activity also means fewer cardiovascular events. <span class="hams-cite">(Ham's p. 427)</span></li>
+</ul>
+</div>

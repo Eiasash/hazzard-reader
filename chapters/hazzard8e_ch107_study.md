@@ -244,4 +244,11 @@ Book images cited by past exams. Tap an image to zoom.
 <li>PHN treatment (<strong>2015</strong> NeuPSIG): <strong>first line</strong> gabapentin or pregabalin (renal dosing; taper over <strong>7 days</strong>), TCAs (avoid with arrhythmia, glaucoma, seizures, suicide risk, and with tramadol, SSRIs or SNRIs), SNRIs, and the <strong>lidocaine 5% patch</strong> (up to <strong>3</strong> patches a day; first or second line). <strong>Second line</strong>: capsaicin (the <strong>8%</strong> patch applied by trained clinicians every <strong>3 months</strong>). <strong>Third line</strong>: opioids. Acetaminophen, NSAIDs and antivirals are ineffective. <span class="hams-cite">(Ham's p. 505)</span></li>
 <li>For severe refractory PHN, refer to a pain or neurosurgery clinic for <strong>sympathetic block or spinal cord stimulation</strong>. <span class="hams-cite">(Ham's p. 504)</span></li>
 </ul>
+<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>HIV in older adults</strong></p>
+<ul>
+<li>Half of people living with HIV are aged <strong>50</strong> or more, and late diagnosis means more older patients progress to AIDS or death (<strong>53%</strong> against <strong>39%</strong>). Exclude HIV in an older adult with wasting or encephalopathy (or dementia) rather than blaming age. <span class="hams-cite">(Ham's p. 552)</span></li>
+<li>Offer <strong>PrEP</strong> to older adults at high risk: <strong>99%</strong> effective with multiple partners and unreliable condom use, <strong>74%</strong> with shared injecting equipment; daily tenofovir-based tablets or cabotegravir injection every other month, with HIV, STI and kidney checks every <strong>3 months</strong>. <span class="hams-cite">(Ham's p. 552)</span></li>
+<li>On antiretroviral therapy, once CD4 counts stay above <strong>200</strong>/mm³ for about <strong>12 months</strong>, opportunistic-infection prophylaxis can stop; antiretrovirals are linked to aseptic necrosis of the hip, so screen for osteopenia. <span class="hams-cite">(Ham's p. 553)</span></li>
+</ul>
 </div>
