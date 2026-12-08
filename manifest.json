@@ -651,7 +651,9 @@
       "file": "hazzard8e_ch73_study.md",
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
-      "markUnits": "data/mark-units/73s.json"
+      "markUnits": "data/mark-units/73s.json",
+      "textLayout": "data/chapter-layout/73s.json",
+      "drillCount": 7
     },
     {
       "number": "82s",
@@ -993,7 +995,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/93s.json",
-      "drillCount": 15
+      "drillCount": 7,
+      "textLayout": "data/chapter-layout/93s.json"
     },
     {
       "number": "107",
@@ -1318,7 +1321,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/94s.json",
-      "textLayout": "data/chapter-layout/94s.json"
+      "textLayout": "data/chapter-layout/94s.json",
+      "drillCount": 7
     },
     {
       "number": "100",
