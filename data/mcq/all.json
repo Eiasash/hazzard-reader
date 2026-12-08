@@ -4199,7 +4199,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "In advanced dementia, careful hand feeding is at least as good as tube feeding for death, aspiration pneumonia, functional status and comfort, and food is the preferred nutrient; hence the recommendation not to place percutaneous feeding tubes but to offer assisted oral feeding. Tube feeding has not been shown to improve survival, quality of life, nutrition, function, the prevention of aspiration, or the prevention and healing of pressure ulcers, and it brings its own harms: agitation, physical and chemical restraint when the patient pulls at the tube, diarrhea, more pressure ulcers with slower healing, and procedure and tube complications. **A feeding tube in advanced dementia brings agitation and the use of physical and chemical restraints, without reducing aspiration pneumonia or improving nutrition.**\n\nThe stem asks for a true advantage or disadvantage of tube feeding against oral feeding in advanced dementia. A patient who does not understand the tube tends to pull at it, and keeping it in place leads to restraint or sedating drugs; that burden is the one statement the evidence supports. The other three claim benefits that tube feeding has not shown.\n\n**A. Marked improvement in nutritional status.** Evidence does not support a nutritional benefit of tube feeding in advanced dementia, nor a gain in survival or function. Hand feeding aims at comfortable intake rather than a prescribed caloric target.\n**B. May require chemical or physical restraint.** Correct: agitated patients try to remove the tube, and the response is often physical restraint or sedating medication. Self-removal of nasogastric tubes is particularly common with cognitive impairment or delirium, and such restraints are not justified merely to keep a nasogastric tube in place.\n**C. Lower risk of pressure ulcers.** Reversed: tube-fed patients with advanced dementia develop more new pressure ulcers and heal existing ones less often. Both nasogastric and gastrostomy tubes raise the risk of diarrhea and of pressure ulcers, with slower healing of existing sores.\n**D. Less aspiration pneumonia than oral feeding.** Careful hand feeding is at least as good as tube feeding for aspiration pneumonia, and tube feeding has not been shown to prevent aspiration. Saliva carrying oral bacteria and refluxed gastric contents still reach the lungs, and feeding-tube placement is itself a recognized risk factor for aspiration.\n\nTrap: a tube bypasses the mouth, so it seems to protect the lungs, but secretions and reflux are still aspirated, and hand feeding does at least as well for aspiration pneumonia.\n\nReference · American Geriatrics Society, Choosing Wisely, recommendation 1 (J Am Geriatr Soc. 2013, doi:10.1111/jgs.12226). Hazzard 8e, pp. 431, 444, 451. Mitchell, Advanced dementia, N Engl J Med 2015.",
+    "explanation": "In advanced dementia, careful hand feeding is at least as good as tube feeding for death, aspiration pneumonia, functional status and comfort, and food is the preferred nutrient; hence the recommendation not to place percutaneous feeding tubes but to offer assisted oral feeding. Tube feeding has not been shown to improve survival, quality of life, nutrition, function, the prevention of aspiration, or the prevention and healing of pressure ulcers, and it is associated with its own harms: agitation, physical and chemical restraint when the patient pulls at the tube, diarrhea, more pressure ulcers with slower healing, and procedure and tube complications. **A feeding tube in advanced dementia is associated with agitation and with the use of physical and chemical restraints, without reducing aspiration pneumonia or improving nutrition.**\n\nThe stem asks for a true advantage or disadvantage of tube feeding against oral feeding in advanced dementia. A patient who does not understand the tube tends to pull at it, and keeping it in place leads to restraint or sedating drugs; that burden is the one statement the evidence supports. The other three claim benefits that tube feeding has not shown.\n\n**A. Marked improvement in nutritional status.** Evidence does not support a nutritional benefit of tube feeding in advanced dementia, nor a gain in survival or function. Hand feeding aims at comfortable intake rather than a prescribed caloric target.\n**B. May require chemical or physical restraint.** Correct: agitated patients try to remove the tube, and the response is often physical restraint or sedating medication. Self-removal of nasogastric tubes is particularly common with cognitive impairment or delirium, and such restraints are not justified merely to keep a nasogastric tube in place.\n**C. Lower risk of pressure ulcers.** Reversed: tube-fed patients with advanced dementia develop more new pressure ulcers and heal existing ones less often. Both nasogastric and gastrostomy tubes raise the risk of diarrhea and of pressure ulcers, with slower healing of existing sores.\n**D. Less aspiration pneumonia than oral feeding.** Careful hand feeding is at least as good as tube feeding for aspiration pneumonia: a tube does not protect against aspiration of saliva carrying oral bacteria or of refluxed gastric contents, and feeding-tube placement is itself a risk factor for aspiration. Enteral feeding is chosen to keep food out of the airway only temporarily, in an acutely ill patient; in advanced dementia it does not lower aspiration pneumonia.\n\nTrap: a tube bypasses the mouth, so it seems to protect the lungs, but secretions and reflux are still aspirated, and hand feeding does at least as well for aspiration pneumonia.\n\nReference · American Geriatrics Society, Choosing Wisely, recommendation 1 (J Am Geriatr Soc. 2013, doi:10.1111/jgs.12226). Hazzard 8e, pp. 431, 444, 451. Harrison 22e, p. 296. American Geriatrics Society feeding tubes in advanced dementia position statement, J Am Geriatr Soc 2014. Mitchell, Advanced dementia, N Engl J Med 2015.",
     "ref": "Choosing Wisely",
     "images": [],
     "topic": 42,
@@ -4243,13 +4243,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less aspiration pneumonia than oral feeding.** Careful hand feeding is at least as good as tube feeding for aspiration pneumonia, and tube feeding has not been shown to prevent aspiration. Saliva carrying oral bacteria and refluxed gastric contents still reach the lungs, and feeding-tube placement is itself a recognized risk factor for aspiration."
+          "body": ". Less aspiration pneumonia than oral feeding.** Careful hand feeding is at least as good as tube feeding for aspiration pneumonia: a tube does not protect against aspiration of saliva carrying oral bacteria or of refluxed gastric contents, and feeding-tube placement is itself a risk factor for aspiration. Enteral feeding is chosen to keep food out of the airway only temporarily, in an acutely ill patient; in advanced dementia it does not lower aspiration pneumonia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In advanced dementia, careful hand feeding is at least as good as tube feeding for death, aspiration pneumonia, functional status and comfort, and food is the preferred nutrient; hence the recommendation not to place percutaneous feeding tubes but to offer assisted oral feeding. Tube feeding has not been shown to improve survival, quality of life, nutrition, function, the prevention of aspiration, or the prevention and healing of pressure ulcers, and it brings its own harms: agitation, physical and chemical restraint when the patient pulls at the tube, diarrhea, more pressure ulcers with slower healing, and procedure and tube complications. **A feeding tube in advanced dementia brings agitation and the use of physical and chemical restraints, without reducing aspiration pneumonia or improving nutrition.**\n\nThe stem asks for a true advantage or disadvantage of tube feeding against oral feeding in advanced dementia. A patient who does not understand the tube tends to pull at it, and keeping it in place leads to restraint or sedating drugs; that burden is the one statement the evidence supports. The other three claim benefits that tube feeding has not shown.\n"
+        "text": "In advanced dementia, careful hand feeding is at least as good as tube feeding for death, aspiration pneumonia, functional status and comfort, and food is the preferred nutrient; hence the recommendation not to place percutaneous feeding tubes but to offer assisted oral feeding. Tube feeding has not been shown to improve survival, quality of life, nutrition, function, the prevention of aspiration, or the prevention and healing of pressure ulcers, and it is associated with its own harms: agitation, physical and chemical restraint when the patient pulls at the tube, diarrhea, more pressure ulcers with slower healing, and procedure and tube complications. **A feeding tube in advanced dementia is associated with agitation and with the use of physical and chemical restraints, without reducing aspiration pneumonia or improving nutrition.**\n\nThe stem asks for a true advantage or disadvantage of tube feeding against oral feeding in advanced dementia. A patient who does not understand the tube tends to pull at it, and keeping it in place leads to restraint or sedating drugs; that burden is the one statement the evidence supports. The other three claim benefits that tube feeding has not shown.\n"
       },
       {
         "options": [
@@ -4272,7 +4272,7 @@
         ]
       },
       {
-        "text": "\nTrap: a tube bypasses the mouth, so it seems to protect the lungs, but secretions and reflux are still aspirated, and hand feeding does at least as well for aspiration pneumonia.\n\nReference · American Geriatrics Society, Choosing Wisely, recommendation 1 (J Am Geriatr Soc. 2013, doi:10.1111/jgs.12226). Hazzard 8e, pp. 431, 444, 451. Mitchell, Advanced dementia, N Engl J Med 2015."
+        "text": "\nTrap: a tube bypasses the mouth, so it seems to protect the lungs, but secretions and reflux are still aspirated, and hand feeding does at least as well for aspiration pneumonia.\n\nReference · American Geriatrics Society, Choosing Wisely, recommendation 1 (J Am Geriatr Soc. 2013, doi:10.1111/jgs.12226). Hazzard 8e, pp. 431, 444, 451. Harrison 22e, p. 296. American Geriatrics Society feeding tubes in advanced dementia position statement, J Am Geriatr Soc 2014. Mitchell, Advanced dementia, N Engl J Med 2015."
       }
     ]
   },
@@ -8598,7 +8598,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Pneumonia in older adults is most often produced by microaspiration of the flora that colonizes the oropharynx, so prevention aims at the drugs and conditions that make aspiration more likely and at what is aspirated. In a systematic review, microaspiration risk factors were male gender, dementia, COPD and drugs such as antipsychotics and proton pump inhibitors; ACE inhibitor use was protective. **All medications that could potentiate aspiration, such as sedatives and especially antipsychotics, should be avoided; proton pump inhibitors are associated with more pneumonia, while ACE inhibitors may reduce the risk by stimulating the cough reflex.** In older adults at risk of aspiration oral care may reduce pneumonia, although efficacy in nursing home residents was not shown in a high-quality randomized study.\n\nHe lives in a nursing ward and aspirates repeatedly. Two measures do not lower his risk: starting omeprazole adds a drug linked to microaspiration and pneumonia, and chlorhexidine rinsing, though part of oral care for gingivitis, did not reduce pneumonia in nursing-home residents. Stopping quetiapine and starting enalapril both act in the protective direction.\n\n**A. Stop quetiapine.** Antipsychotics are the drugs that most potentiate aspiration, through sedation and through effects on the tongue and bulbar muscles, so stopping quetiapine where possible removes a modifiable risk factor.\n**B. Start enalapril.** ACE inhibitors were protective against microaspiration in the systematic review, probably by stimulating the cough reflex, so when an older person at risk of pneumonia needs treatment for hypertension or heart failure, an ACE inhibitor may also lower that risk. It counts among the risk-reducing measures.\n**C. Start omeprazole.** Proton pump inhibitors are a microaspiration risk factor and are associated with a higher incidence of pneumonia, through achlorhydria and bacteria in the stomach. Acid suppression does not prevent aspiration and needs a clear indication of its own.\n**D. Chlorhexidine rinses for gingivitis.** Rinsing with chlorhexidine for gingivitis is part of daily oral care, but in a cluster-randomized trial in 36 nursing homes, twice-daily tooth and gum brushing with 0.12% chlorhexidine rinse and upright positioning during feeding did not reduce pneumonia. For this resident it is not a measure shown to lower aspiration pneumonia.\n\nTrap: an except question with two exceptions; chlorhexidine is good oral care for gingivitis, but it has not been shown to prevent pneumonia in nursing-home residents.\n\nReference · Hazzard 8e, pp. 446, 1680, 1690–1691. Harrison 22e, p. 3883. Juthani-Mehta et al., Clin Infect Dis 2015 (PMID 25520333).\n\nKey note: Two options are keyed. Daily oral care, including chlorhexidine rinsing for gingivitis, is still part of recommended care in the book; the chlorhexidine option is keyed because oral care was not shown to reduce pneumonia in nursing-home residents, not because chlorhexidine causes harm.",
+    "explanation": "Pneumonia in older adults is most often produced by microaspiration of the flora that colonizes the oropharynx, so prevention aims at the drugs and conditions that make aspiration more likely and at what is aspirated. In a systematic review, microaspiration risk factors were male gender, dementia, COPD and drugs such as antipsychotics and proton pump inhibitors; ACE inhibitor use was protective. **All medications that could potentiate aspiration, such as sedatives and especially antipsychotics, should be avoided; proton pump inhibitors are associated with more pneumonia, while ACE inhibitors may reduce the risk by stimulating the cough reflex.** In older adults at risk of aspiration oral care may reduce pneumonia, although efficacy in nursing home residents was not shown in a high-quality randomized study.\n\nHe lives in a nursing ward and aspirates repeatedly. Two measures do not lower his risk: starting omeprazole adds a drug linked to microaspiration and pneumonia, and chlorhexidine rinsing, though part of oral care for gingivitis, did not significantly reduce pneumonia in nursing-home residents. Stopping quetiapine and starting enalapril both act in the protective direction.\n\n**A. Stop quetiapine.** Antipsychotics are the drugs that most potentiate aspiration, through sedation and through effects on the tongue and bulbar muscles, so stopping quetiapine where possible removes a modifiable risk factor.\n**B. Start enalapril.** ACE-inhibitor use was protective against microaspiration in the systematic review. Inhibiting ACE lets bradykinin and substance P accumulate and sensitize sensory nerve endings, the mechanism of ACE-inhibitor cough; in an aspirating patient that stimulated cough reflex protects. When he needs treatment for hypertension or heart failure, an ACE inhibitor may also lower his pneumonia risk, so it is a risk-reducing measure, not the exception.\n**C. Start omeprazole.** Proton pump inhibitors are a microaspiration risk factor and are associated with a higher incidence of pneumonia, through achlorhydria and bacteria in the stomach. Acid suppression does not prevent aspiration and needs a clear indication of its own.\n**D. Chlorhexidine rinses for gingivitis.** Rinsing with chlorhexidine for gingivitis is part of daily oral care, but in a cluster-randomized trial in 36 nursing homes, twice-daily tooth and gum brushing with 0.12% chlorhexidine rinse and upright positioning during feeding did not significantly reduce pneumonia (first pneumonia 27.4% vs 23.5% with usual care). For this resident it is not a measure shown to lower aspiration pneumonia.\n\nTrap: an except question with two exceptions; chlorhexidine is good oral care for gingivitis, but it has not been shown to prevent pneumonia in nursing-home residents.\n\nReference · Hazzard 8e, pp. 446, 1680, 1690–1691. Harrison 22e, pp. 273, 3883. Juthani-Mehta et al., Clin Infect Dis 2015 (PMID 25520333).\n\nKey note: Two options are keyed. Daily oral care, including chlorhexidine rinsing for gingivitis, is still part of recommended care in the book; the chlorhexidine option is keyed because oral care was not shown to reduce pneumonia in nursing-home residents, not because chlorhexidine causes harm.",
     "ref": "Hazzard 7e · p. 1969",
     "images": [],
     "topic": 42,
@@ -8635,7 +8635,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start enalapril.** ACE inhibitors were protective against microaspiration in the systematic review, probably by stimulating the cough reflex, so when an older person at risk of pneumonia needs treatment for hypertension or heart failure, an ACE inhibitor may also lower that risk. It counts among the risk-reducing measures."
+          "body": ". Start enalapril.** ACE-inhibitor use was protective against microaspiration in the systematic review. Inhibiting ACE lets bradykinin and substance P accumulate and sensitize sensory nerve endings, the mechanism of ACE-inhibitor cough; in an aspirating patient that stimulated cough reflex protects. When he needs treatment for hypertension or heart failure, an ACE inhibitor may also lower his pneumonia risk, so it is a risk-reducing measure, not the exception."
         }
       ],
       [
@@ -8649,13 +8649,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chlorhexidine rinses for gingivitis.** Rinsing with chlorhexidine for gingivitis is part of daily oral care, but in a cluster-randomized trial in 36 nursing homes, twice-daily tooth and gum brushing with 0.12% chlorhexidine rinse and upright positioning during feeding did not reduce pneumonia. For this resident it is not a measure shown to lower aspiration pneumonia."
+          "body": ". Chlorhexidine rinses for gingivitis.** Rinsing with chlorhexidine for gingivitis is part of daily oral care, but in a cluster-randomized trial in 36 nursing homes, twice-daily tooth and gum brushing with 0.12% chlorhexidine rinse and upright positioning during feeding did not significantly reduce pneumonia (first pneumonia 27.4% vs 23.5% with usual care). For this resident it is not a measure shown to lower aspiration pneumonia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Pneumonia in older adults is most often produced by microaspiration of the flora that colonizes the oropharynx, so prevention aims at the drugs and conditions that make aspiration more likely and at what is aspirated. In a systematic review, microaspiration risk factors were male gender, dementia, COPD and drugs such as antipsychotics and proton pump inhibitors; ACE inhibitor use was protective. **All medications that could potentiate aspiration, such as sedatives and especially antipsychotics, should be avoided; proton pump inhibitors are associated with more pneumonia, while ACE inhibitors may reduce the risk by stimulating the cough reflex.** In older adults at risk of aspiration oral care may reduce pneumonia, although efficacy in nursing home residents was not shown in a high-quality randomized study.\n\nHe lives in a nursing ward and aspirates repeatedly. Two measures do not lower his risk: starting omeprazole adds a drug linked to microaspiration and pneumonia, and chlorhexidine rinsing, though part of oral care for gingivitis, did not reduce pneumonia in nursing-home residents. Stopping quetiapine and starting enalapril both act in the protective direction.\n"
+        "text": "Pneumonia in older adults is most often produced by microaspiration of the flora that colonizes the oropharynx, so prevention aims at the drugs and conditions that make aspiration more likely and at what is aspirated. In a systematic review, microaspiration risk factors were male gender, dementia, COPD and drugs such as antipsychotics and proton pump inhibitors; ACE inhibitor use was protective. **All medications that could potentiate aspiration, such as sedatives and especially antipsychotics, should be avoided; proton pump inhibitors are associated with more pneumonia, while ACE inhibitors may reduce the risk by stimulating the cough reflex.** In older adults at risk of aspiration oral care may reduce pneumonia, although efficacy in nursing home residents was not shown in a high-quality randomized study.\n\nHe lives in a nursing ward and aspirates repeatedly. Two measures do not lower his risk: starting omeprazole adds a drug linked to microaspiration and pneumonia, and chlorhexidine rinsing, though part of oral care for gingivitis, did not significantly reduce pneumonia in nursing-home residents. Stopping quetiapine and starting enalapril both act in the protective direction.\n"
       },
       {
         "options": [
@@ -8678,7 +8678,7 @@
         ]
       },
       {
-        "text": "\nTrap: an except question with two exceptions; chlorhexidine is good oral care for gingivitis, but it has not been shown to prevent pneumonia in nursing-home residents.\n\nReference · Hazzard 8e, pp. 446, 1680, 1690–1691. Harrison 22e, p. 3883. Juthani-Mehta et al., Clin Infect Dis 2015 (PMID 25520333).\n\nKey note: Two options are keyed. Daily oral care, including chlorhexidine rinsing for gingivitis, is still part of recommended care in the book; the chlorhexidine option is keyed because oral care was not shown to reduce pneumonia in nursing-home residents, not because chlorhexidine causes harm."
+        "text": "\nTrap: an except question with two exceptions; chlorhexidine is good oral care for gingivitis, but it has not been shown to prevent pneumonia in nursing-home residents.\n\nReference · Hazzard 8e, pp. 446, 1680, 1690–1691. Harrison 22e, pp. 273, 3883. Juthani-Mehta et al., Clin Infect Dis 2015 (PMID 25520333).\n\nKey note: Two options are keyed. Daily oral care, including chlorhexidine rinsing for gingivitis, is still part of recommended care in the book; the chlorhexidine option is keyed because oral care was not shown to reduce pneumonia in nursing-home residents, not because chlorhexidine causes harm."
       }
     ]
   },
@@ -32590,7 +32590,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Focused swallowing assessment after stroke follows a two-part sequence typically led by a speech-language pathologist. **Begin with a noninstrumental clinical (bedside) evaluation of history, voice, oropharyngeal sensorimotor function, and carefully selected trial swallows.**\n\n**A. Insert a nasogastric feeding tube for temporary nutrition.** Placing an enteral feeding tube is a management decision made only after evaluating swallowing function, expected recovery, tube-related harms, and the patient's goals.\n**B. Perform a noninstrumental bedside clinical evaluation.** The clinical noninstrumental examination identifies immediate signs of impairment and determines whether an instrumental study is needed to characterize bolus flow or exclude silent aspiration.\n**C. Observe tolerance of a regular diet during usual meals.** Allowing an unassessed regular meal exposes the patient to a full bolus before airway protection is evaluated, and poststroke aspiration can occur without overt coughing.\n**D. Proceed directly to an oropharyngeal videofluoroscopic study.** Start at the bedside when the patient can participate. After acute ischemic stroke, if the patient fails the bedside swallow screen or neurologic deficits prevent participation, either flexible endoscopic evaluation of swallowing (FEES) or videofluoroscopy is reasonable to assess aspiration risk and dysphagia severity.\n\nReference · Hazzard 8e, pp. 447–448, Focused Assessment of Swallowing and Table 31-7. Stroke 2026;57:e461–e467, doi:10.1161/STR.0000000000000530.",
+    "explanation": "Swallowing assessment is usually a two-part examination led by a speech-language pathologist: first a noninstrumental clinical (bedside) evaluation, then often an instrumental study. The bedside evaluation has four parts (history; speech and voice; oropharyngeal sensorimotor examination; trial swallows of thin and thick liquid, puree and solid, ending with observation of a meal), and it can only raise the suspicion of aspiration, because silent aspiration produces no cough. **The focused swallowing evaluation starts with the bedside clinical examination; videofluoroscopy or endoscopy follows when it shows a risk of pharyngeal dysphagia or poor airway protection.**\n\nTwo days after an ischemic stroke she reports difficulty swallowing and can describe it, so she can take part in a bedside examination; between 50% and 75% of patients with a recent acute stroke develop eating and swallowing problems. The bedside findings decide whether an instrumental study is needed and which one.\n\n**A. Nasogastric feeding tube.** A feeding tube is a management decision, not an assessment step: it is weighed after swallowing has been characterized, against its own harms (agitation, nasal irritation, sinus infection, diarrhea, pressure ulcers) and the patient's goals. Early tube placement has not been shown to improve functional recovery or length of stay after stroke.\n**B. Bedside clinical evaluation.** The right first step: history, voice, oral motor function and carefully chosen trial swallows identify signs of impairment and select the patients who need an instrumental study to define bolus flow or exclude silent aspiration.\n**C. Regular diet at usual meals.** Serving a full regular meal before airway protection has been assessed exposes her to large boluses, and after stroke aspiration can be silent, so the absence of coughing at meals proves nothing. Observation of a meal comes at the end of the bedside examination, after graded trial swallows.\n**D. Videofluoroscopy straight away.** Videofluoroscopy is the most commonly used instrumental study and shows bolus flow and the effect of adjustments, but it follows the bedside assessment, for patients judged at risk of pharyngeal dysphagia or poor airway protection, and the patient must be able to cooperate. It would be the next step if the bedside examination showed a wet voice, coughing with swallows or other signs of aspiration.\n\nTrap: the most informative test is not the first step; the instrumental study is chosen on the bedside findings.\n\nReference · Hazzard 8e, pp. 438, 445, 448–449, 451, Table 31-7. Canadian Stroke Best Practice Recommendations, 2019, as quoted in the Stroke Rehabilitation Clinician Handbook, 2020, chapter 6, pp. 10, 12.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -32611,34 +32611,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Insert a nasogastric feeding tube for temporary nutrition.** Placing an enteral feeding tube is a management decision made only after evaluating swallowing function, expected recovery, tube-related harms, and the patient's goals."
+          "body": ". Nasogastric feeding tube.** A feeding tube is a management decision, not an assessment step: it is weighed after swallowing has been characterized, against its own harms (agitation, nasal irritation, sinus infection, diarrhea, pressure ulcers) and the patient's goals. Early tube placement has not been shown to improve functional recovery or length of stay after stroke."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Perform a noninstrumental bedside clinical evaluation.** The clinical noninstrumental examination identifies immediate signs of impairment and determines whether an instrumental study is needed to characterize bolus flow or exclude silent aspiration."
+          "body": ". Bedside clinical evaluation.** The right first step: history, voice, oral motor function and carefully chosen trial swallows identify signs of impairment and select the patients who need an instrumental study to define bolus flow or exclude silent aspiration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Observe tolerance of a regular diet during usual meals.** Allowing an unassessed regular meal exposes the patient to a full bolus before airway protection is evaluated, and poststroke aspiration can occur without overt coughing."
+          "body": ". Regular diet at usual meals.** Serving a full regular meal before airway protection has been assessed exposes her to large boluses, and after stroke aspiration can be silent, so the absence of coughing at meals proves nothing. Observation of a meal comes at the end of the bedside examination, after graded trial swallows."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Proceed directly to an oropharyngeal videofluoroscopic study.** Start at the bedside when the patient can participate. After acute ischemic stroke, if the patient fails the bedside swallow screen or neurologic deficits prevent participation, either flexible endoscopic evaluation of swallowing (FEES) or videofluoroscopy is reasonable to assess aspiration risk and dysphagia severity."
+          "body": ". Videofluoroscopy straight away.** Videofluoroscopy is the most commonly used instrumental study and shows bolus flow and the effect of adjustments, but it follows the bedside assessment, for patients judged at risk of pharyngeal dysphagia or poor airway protection, and the patient must be able to cooperate. It would be the next step if the bedside examination showed a wet voice, coughing with swallows or other signs of aspiration."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Focused swallowing assessment after stroke follows a two-part sequence typically led by a speech-language pathologist. **Begin with a noninstrumental clinical (bedside) evaluation of history, voice, oropharyngeal sensorimotor function, and carefully selected trial swallows.**\n"
+        "text": "Swallowing assessment is usually a two-part examination led by a speech-language pathologist: first a noninstrumental clinical (bedside) evaluation, then often an instrumental study. The bedside evaluation has four parts (history; speech and voice; oropharyngeal sensorimotor examination; trial swallows of thin and thick liquid, puree and solid, ending with observation of a meal), and it can only raise the suspicion of aspiration, because silent aspiration produces no cough. **The focused swallowing evaluation starts with the bedside clinical examination; videofluoroscopy or endoscopy follows when it shows a risk of pharyngeal dysphagia or poor airway protection.**\n\nTwo days after an ischemic stroke she reports difficulty swallowing and can describe it, so she can take part in a bedside examination; between 50% and 75% of patients with a recent acute stroke develop eating and swallowing problems. The bedside findings decide whether an instrumental study is needed and which one.\n"
       },
       {
         "options": [
@@ -32661,7 +32661,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 447–448, Focused Assessment of Swallowing and Table 31-7. Stroke 2026;57:e461–e467, doi:10.1161/STR.0000000000000530."
+        "text": "\nTrap: the most informative test is not the first step; the instrumental study is chosen on the bedside findings.\n\nReference · Hazzard 8e, pp. 438, 445, 448–449, 451, Table 31-7. Canadian Stroke Best Practice Recommendations, 2019, as quoted in the Stroke Rehabilitation Clinician Handbook, 2020, chapter 6, pp. 10, 12."
       }
     ],
     "content_changed": true
@@ -96404,7 +96404,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Increasing liquid viscosity slows bolus transit and can allow safer airway closure when thin liquids are aspirated. **Thickened liquids (nectar or honey viscosity) are a supported compensatory strategy in Parkinson disease, paired with monitoring of intake, hydration, and patient goals.**\n\n**A. Enteral tubes improve pressure-ulcer healing and should be prioritized early.** Both nasogastric and gastrostomy tubes increase the risk of pressure ulcers and are associated with slower healing of existing sores rather than improved healing.\n**B. Thickened liquids are an effective compensatory option in Parkinson disease.** Both chin-down posture and thickened liquids have been shown to be effective compensatory interventions in patients with Parkinson disease and/or dementia; supervised oral intake should be reassessed for acceptability and hydration as delirium resolves.\n**C. Nasogastric feeding reduces agitation and provides a calmer hospital course.** Nasogastric tubes can provoke agitation, nasal irritation, and sinus infection rather than calming a hospitalized older adult.\n**D. Instrumental swallow results outweigh patient autonomy and quality of life.** Swallowing test findings are only one factor in feeding decisions and must be weighed alongside patient autonomy, self-respect, dignity, and quality of life.\n\nReference · Hazzard 8e, pp. 450–451, Diet Modification and Oral Versus Nonoral Intake.",
+    "explanation": "Diet modification is the most common compensatory intervention: thickened liquids flow more slowly than thin liquids, which older adults aspirate most easily. In patients with Parkinson disease or dementia who aspirated thin liquids, aspiration on videofluoroscopy was eliminated most often with honey-thick liquids, then nectar-thick liquids, then chin-down posture; over 3 months pneumonia did not differ significantly between thickened liquids and chin-down posture, and thickened liquids brought more dehydration (6% vs 2%). **Thickened liquids are an effective compensatory option in Parkinson disease when videofluoroscopy shows a thicker consistency she swallows safely, provided intake, hydration and acceptability are watched.**\n\nVideofluoroscopy shows aspiration of thin liquids but safe swallowing of nectar-thick liquids, so a thicker consistency is the targeted change; her 6-kg weight loss and recent delirium make intake and hydration the things to monitor. A request for a feeding tube is answered with the patient's goals and the harms of tubes, not with the swallow study alone.\n\n**A. Tubes improve pressure-ulcer healing.** Reversed: nasogastric and gastrostomy tubes both increase the risk of pressure ulcers, with slower healing of existing sores, and both raise the risk of diarrhea, so pressure-ulcer care is no reason to place a tube early.\n**B. Thickened liquids in Parkinson disease.** Right: the study found a consistency she swallows safely, and thickened liquids reduce immediate aspiration in Parkinson disease and dementia. Offer them with monitoring of fluid intake, since dehydration was more common with thickening than with chin-down posture.\n**C. Nasogastric feeding calms agitation.** Reversed: nasogastric tubes can cause agitation, nasal irritation and sinus infection, and in confused patients agitation and self-removal of the tube are particularly common, sometimes leading to restraints.\n**D. Instrumental results outweigh autonomy.** Swallowing ability, even when measured instrumentally, is only one factor in a feeding decision; autonomy, self-respect, dignity and quality of life weigh as much, and the competent patient's view comes before the family's.\n\nReference · Hazzard 8e, pp. 431, 450–451. Logemann, J Speech Lang Hear Res 2008. Robbins, Ann Intern Med 2008. Cichero, Dysphagia 2017 (IDDSI framework).\n\nKey note: Hazzard (p. 450) calls chin-down posture and thickened liquids \"equally effective in pneumonia prevention over 3 months\"; the trial found no significant difference (9.8% vs 11.6%) and had no untreated control. The labels nectar-thick and honey-thick used here and in the trials are now replaced by numbered IDDSI drink levels.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -96425,34 +96425,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Enteral tubes improve pressure-ulcer healing and should be prioritized early.** Both nasogastric and gastrostomy tubes increase the risk of pressure ulcers and are associated with slower healing of existing sores rather than improved healing."
+          "body": ". Tubes improve pressure-ulcer healing.** Reversed: nasogastric and gastrostomy tubes both increase the risk of pressure ulcers, with slower healing of existing sores, and both raise the risk of diarrhea, so pressure-ulcer care is no reason to place a tube early."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thickened liquids are an effective compensatory option in Parkinson disease.** Both chin-down posture and thickened liquids have been shown to be effective compensatory interventions in patients with Parkinson disease and/or dementia; supervised oral intake should be reassessed for acceptability and hydration as delirium resolves."
+          "body": ". Thickened liquids in Parkinson disease.** Right: the study found a consistency she swallows safely, and thickened liquids reduce immediate aspiration in Parkinson disease and dementia. Offer them with monitoring of fluid intake, since dehydration was more common with thickening than with chin-down posture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nasogastric feeding reduces agitation and provides a calmer hospital course.** Nasogastric tubes can provoke agitation, nasal irritation, and sinus infection rather than calming a hospitalized older adult."
+          "body": ". Nasogastric feeding calms agitation.** Reversed: nasogastric tubes can cause agitation, nasal irritation and sinus infection, and in confused patients agitation and self-removal of the tube are particularly common, sometimes leading to restraints."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Instrumental swallow results outweigh patient autonomy and quality of life.** Swallowing test findings are only one factor in feeding decisions and must be weighed alongside patient autonomy, self-respect, dignity, and quality of life."
+          "body": ". Instrumental results outweigh autonomy.** Swallowing ability, even when measured instrumentally, is only one factor in a feeding decision; autonomy, self-respect, dignity and quality of life weigh as much, and the competent patient's view comes before the family's."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Increasing liquid viscosity slows bolus transit and can allow safer airway closure when thin liquids are aspirated. **Thickened liquids (nectar or honey viscosity) are a supported compensatory strategy in Parkinson disease, paired with monitoring of intake, hydration, and patient goals.**\n"
+        "text": "Diet modification is the most common compensatory intervention: thickened liquids flow more slowly than thin liquids, which older adults aspirate most easily. In patients with Parkinson disease or dementia who aspirated thin liquids, aspiration on videofluoroscopy was eliminated most often with honey-thick liquids, then nectar-thick liquids, then chin-down posture; over 3 months pneumonia did not differ significantly between thickened liquids and chin-down posture, and thickened liquids brought more dehydration (6% vs 2%). **Thickened liquids are an effective compensatory option in Parkinson disease when videofluoroscopy shows a thicker consistency she swallows safely, provided intake, hydration and acceptability are watched.**\n\nVideofluoroscopy shows aspiration of thin liquids but safe swallowing of nectar-thick liquids, so a thicker consistency is the targeted change; her 6-kg weight loss and recent delirium make intake and hydration the things to monitor. A request for a feeding tube is answered with the patient's goals and the harms of tubes, not with the swallow study alone.\n"
       },
       {
         "options": [
@@ -96475,7 +96475,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 450–451, Diet Modification and Oral Versus Nonoral Intake."
+        "text": "\nReference · Hazzard 8e, pp. 431, 450–451. Logemann, J Speech Lang Hear Res 2008. Robbins, Ann Intern Med 2008. Cichero, Dysphagia 2017 (IDDSI framework).\n\nKey note: Hazzard (p. 450) calls chin-down posture and thickened liquids \"equally effective in pneumonia prevention over 3 months\"; the trial found no significant difference (9.8% vs 11.6%) and had no untreated control. The labels nectar-thick and honey-thick used here and in the trials are now replaced by numbered IDDSI drink levels."
       }
     ],
     "content_changed": true
@@ -97687,7 +97687,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Dysphagia is an independent risk factor for aspiration pneumonia, and impaired sensation or altered attention after stroke frequently blunts airway defense. **Aspiration can reach the lungs and cause pneumonia even when no overt choking or coughing is observed.**\n\n**A. Dysphagia increases aspiration-pneumonia risk even when aspiration is silent.** Food pocketing, acute confusion during meals, hypoxemia, and a dependent infiltrate reflect high risk for aspiration pneumonia even without a witnessed choking episode.\n**B. Aspiration is defined as entry of material remaining above the true vocal folds.** Aspiration is specifically defined as entry of material into the airway below the level of the true vocal folds, not confined above them.\n**C. Aspiration episodes reliably trigger coughing or throat clearing during meals.** In silent aspiration, saliva, food, liquid, or medication passes below the vocal folds without triggering coughing or throat clearing.\n**D. Unilateral hemispheric strokes spare swallowing and do not cause dysphagia.** While brainstem and bilateral hemispheric strokes predictably cause dysphagia, unilateral hemispheric lesions can also contribute to dysphagia.\n\nReference · Hazzard 8e, pp. 438, 445, and 448, Impact of Dysphagia and Age-Related Disease.",
+    "explanation": "Aspiration is entry of material into the airway below the level of the true vocal folds; in silent aspiration saliva, food, liquid or medication passes below the folds without coughing or throat clearing, because sensation or cognition is reduced. Dysphagia is an independent risk factor for aspiration pneumonia (dysphagia is reported in 55% to 86% of older patients hospitalized for pneumonia), and after stroke aspiration can be silent in up to one-third of patients with dysphagia. **Dysphagia raises the risk of aspiration pneumonia even when no cough or choking is seen.**\n\nAfter a left middle cerebral artery stroke he pockets food and fails to swallow, then becomes confused and hypoxemic with a right lower-lobe infiltrate: aspiration pneumonia in a man whose stroke impaired swallowing. His confusion during the meal adds risk, since feeding an inattentive patient makes aspiration likely.\n\n**A. Risk persists with silent aspiration.** Right: pocketing and failed swallows are warning signs of dysphagia, and an infiltrate in a dependent lobe after a meal fits aspiration pneumonia whether or not a cough was witnessed.\n**B. Material above the true vocal folds.** Reversed level: aspiration is defined as entry below the true vocal folds, the lowest of the three sphincters (aryepiglottic folds, false vocal folds, true vocal folds) and the last line of defense; material held above them has not been aspirated.\n**C. Aspiration always triggers coughing.** Silent aspiration is defined by the absence of coughing or throat clearing, so a quiet meal does not exclude it; this is why bedside findings can only raise suspicion and an instrumental study is often needed to rule aspiration out.\n**D. Unilateral strokes spare swallowing.** Brainstem and bilateral hemispheric strokes predictably cause dysphagia, but unilateral lesions also can contribute; between 50% and 75% of patients with a recent acute stroke develop eating and swallowing problems.\n\nReference · Hazzard 8e, pp. 438, 440, 445–446, 448, 831, Table 31-4.",
     "ref": "Hazzard 8e (marked) · p.438",
     "images": [],
     "topic": 42,
@@ -97710,34 +97710,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dysphagia increases aspiration-pneumonia risk even when aspiration is silent.** Food pocketing, acute confusion during meals, hypoxemia, and a dependent infiltrate reflect high risk for aspiration pneumonia even without a witnessed choking episode."
+          "body": ". Risk persists with silent aspiration.** Right: pocketing and failed swallows are warning signs of dysphagia, and an infiltrate in a dependent lobe after a meal fits aspiration pneumonia whether or not a cough was witnessed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Aspiration is defined as entry of material remaining above the true vocal folds.** Aspiration is specifically defined as entry of material into the airway below the level of the true vocal folds, not confined above them."
+          "body": ". Material above the true vocal folds.** Reversed level: aspiration is defined as entry below the true vocal folds, the lowest of the three sphincters (aryepiglottic folds, false vocal folds, true vocal folds) and the last line of defense; material held above them has not been aspirated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aspiration episodes reliably trigger coughing or throat clearing during meals.** In silent aspiration, saliva, food, liquid, or medication passes below the vocal folds without triggering coughing or throat clearing."
+          "body": ". Aspiration always triggers coughing.** Silent aspiration is defined by the absence of coughing or throat clearing, so a quiet meal does not exclude it; this is why bedside findings can only raise suspicion and an instrumental study is often needed to rule aspiration out."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unilateral hemispheric strokes spare swallowing and do not cause dysphagia.** While brainstem and bilateral hemispheric strokes predictably cause dysphagia, unilateral hemispheric lesions can also contribute to dysphagia."
+          "body": ". Unilateral strokes spare swallowing.** Brainstem and bilateral hemispheric strokes predictably cause dysphagia, but unilateral lesions also can contribute; between 50% and 75% of patients with a recent acute stroke develop eating and swallowing problems."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Dysphagia is an independent risk factor for aspiration pneumonia, and impaired sensation or altered attention after stroke frequently blunts airway defense. **Aspiration can reach the lungs and cause pneumonia even when no overt choking or coughing is observed.**\n"
+        "text": "Aspiration is entry of material into the airway below the level of the true vocal folds; in silent aspiration saliva, food, liquid or medication passes below the folds without coughing or throat clearing, because sensation or cognition is reduced. Dysphagia is an independent risk factor for aspiration pneumonia (dysphagia is reported in 55% to 86% of older patients hospitalized for pneumonia), and after stroke aspiration can be silent in up to one-third of patients with dysphagia. **Dysphagia raises the risk of aspiration pneumonia even when no cough or choking is seen.**\n\nAfter a left middle cerebral artery stroke he pockets food and fails to swallow, then becomes confused and hypoxemic with a right lower-lobe infiltrate: aspiration pneumonia in a man whose stroke impaired swallowing. His confusion during the meal adds risk, since feeding an inattentive patient makes aspiration likely.\n"
       },
       {
         "options": [
@@ -97760,7 +97760,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 438, 445, and 448, Impact of Dysphagia and Age-Related Disease."
+        "text": "\nReference · Hazzard 8e, pp. 438, 440, 445–446, 448, 831, Table 31-4."
       }
     ],
     "content_changed": true
@@ -97873,7 +97873,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "In older adults with confirmed achalasia (after excluding malignant pseudoachalasia) who are not candidates for definitive therapies such as pneumatic dilation, Heller myotomy, or POEM, endoscopic therapy remains preferred over oral smooth-muscle relaxants. **Botulinum toxin injection into the lower esophageal sphincter is the recommended first-line option for patients unfit for definitive intervention**, though symptom relief is temporary and repeat injections may be required.\n\n**A. Sublingual nifedipine before every meal.** Calcium channel blockers provide limited, short-lived symptom relief and risk hypotension and peripheral edema in older adults.\n**B. Daily scheduled oral sildenafil.** Phosphodiesterase-5 inhibitors are not standard guideline-recommended therapy for achalasia.\n**C. Endoscopic botulinum toxin injection into the lower esophageal sphincter.** Botulinum toxin inhibits presynaptic acetylcholine release at the lower esophageal sphincter and is recommended for patients who are poor candidates for pneumatic dilation, myotomy, or POEM.\n**D. Sublingual isosorbide dinitrate before every meal.** Nitrates have lower efficacy than botulinum toxin and frequently cause headache and orthostatic hypotension in older patients.\n\nReference · ACG Clinical Guidelines: Diagnosis and Management of Achalasia, Am J Gastroenterol 2020 (PMID 32773454); Hazzard 8e, Ch. 31, pp. 445–447.",
+    "explanation": "In achalasia the lower esophageal sphincter (LES) fails to relax, giving dysphagia to both solids and liquids; the durable treatments are pneumatic dilation and myotomy (laparoscopic Heller myotomy or peroral endoscopic myotomy, POEM). Drug therapy is the least effective option and only temporizing: sublingual nifedipine or isosorbide dinitrate before meals acts for 30–120 minutes and causes headache, hypotension and pedal edema. **When pneumatic dilation, myotomy and POEM are not possible, endoscopic botulinum toxin injection into the LES is the first-line therapy.** It blocks presynaptic acetylcholine release, improves dysphagia in about two-thirds of patients for at least 6 months, and relief wanes (about 70% at 3 months, 53% at 6 months, 41% at 12 months), so injections are often repeated.\n\nProgressive dysphagia to both solids and liquids points to a motility disorder; malignancy has been excluded and high-resolution manometry confirms achalasia. He is unfit for every definitive therapy, which is exactly the group in which injection is preferred to oral smooth-muscle relaxants.\n\n**A. Sublingual nifedipine before meals.** A calcium channel blocker before meals lowers LES pressure for a short time, but drug therapy is the least effective treatment, and hypotension, headache and edema limit it in an older man; oral drugs are kept for patients unfit for definitive therapy who have also failed botulinum toxin.\n**B. Daily sildenafil.** Phosphodiesterase-5 inhibitors do lower LES pressure, but practical limits restrict their clinical use in achalasia, and they are not a recommended first-line option for patients unfit for definitive therapy.\n**C. Endoscopic botulinum toxin into the LES.** Right: the most effective drug treatment, given endoscopically with low complication rates; its benefit is temporary, which matters less when no definitive therapy can be offered.\n**D. Sublingual isosorbide dinitrate before meals.** A nitrate relaxes the LES through nitric oxide but, like nifedipine, is short-acting, less effective than botulinum toxin, and causes headache and hypotension; it is a fallback after botulinum toxin fails, not the first choice.\n\nReference · Hazzard 8e, pp. 446–447. Harrison 22e, p. 2508. ACG Clinical Guidelines: Diagnosis and Management of Achalasia, Am J Gastroenterol 2020 (PMID 32773454), Recommendation 4.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING · Harrison Ch 50 — Unintentional Weight Loss",
     "images": [],
     "topic": 42,
@@ -97886,34 +97886,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sublingual nifedipine before every meal.** Calcium channel blockers provide limited, short-lived symptom relief and risk hypotension and peripheral edema in older adults."
+          "body": ". Sublingual nifedipine before meals.** A calcium channel blocker before meals lowers LES pressure for a short time, but drug therapy is the least effective treatment, and hypotension, headache and edema limit it in an older man; oral drugs are kept for patients unfit for definitive therapy who have also failed botulinum toxin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Daily scheduled oral sildenafil.** Phosphodiesterase-5 inhibitors are not standard guideline-recommended therapy for achalasia."
+          "body": ". Daily sildenafil.** Phosphodiesterase-5 inhibitors do lower LES pressure, but practical limits restrict their clinical use in achalasia, and they are not a recommended first-line option for patients unfit for definitive therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Endoscopic botulinum toxin injection into the lower esophageal sphincter.** Botulinum toxin inhibits presynaptic acetylcholine release at the lower esophageal sphincter and is recommended for patients who are poor candidates for pneumatic dilation, myotomy, or POEM."
+          "body": ". Endoscopic botulinum toxin into the LES.** Right: the most effective drug treatment, given endoscopically with low complication rates; its benefit is temporary, which matters less when no definitive therapy can be offered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sublingual isosorbide dinitrate before every meal.** Nitrates have lower efficacy than botulinum toxin and frequently cause headache and orthostatic hypotension in older patients."
+          "body": ". Sublingual isosorbide dinitrate before meals.** A nitrate relaxes the LES through nitric oxide but, like nifedipine, is short-acting, less effective than botulinum toxin, and causes headache and hypotension; it is a fallback after botulinum toxin fails, not the first choice."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In older adults with confirmed achalasia (after excluding malignant pseudoachalasia) who are not candidates for definitive therapies such as pneumatic dilation, Heller myotomy, or POEM, endoscopic therapy remains preferred over oral smooth-muscle relaxants. **Botulinum toxin injection into the lower esophageal sphincter is the recommended first-line option for patients unfit for definitive intervention**, though symptom relief is temporary and repeat injections may be required.\n"
+        "text": "In achalasia the lower esophageal sphincter (LES) fails to relax, giving dysphagia to both solids and liquids; the durable treatments are pneumatic dilation and myotomy (laparoscopic Heller myotomy or peroral endoscopic myotomy, POEM). Drug therapy is the least effective option and only temporizing: sublingual nifedipine or isosorbide dinitrate before meals acts for 30–120 minutes and causes headache, hypotension and pedal edema. **When pneumatic dilation, myotomy and POEM are not possible, endoscopic botulinum toxin injection into the LES is the first-line therapy.** It blocks presynaptic acetylcholine release, improves dysphagia in about two-thirds of patients for at least 6 months, and relief wanes (about 70% at 3 months, 53% at 6 months, 41% at 12 months), so injections are often repeated.\n\nProgressive dysphagia to both solids and liquids points to a motility disorder; malignancy has been excluded and high-resolution manometry confirms achalasia. He is unfit for every definitive therapy, which is exactly the group in which injection is preferred to oral smooth-muscle relaxants.\n"
       },
       {
         "options": [
@@ -97936,7 +97936,7 @@
         ]
       },
       {
-        "text": "\nReference · ACG Clinical Guidelines: Diagnosis and Management of Achalasia, Am J Gastroenterol 2020 (PMID 32773454); Hazzard 8e, Ch. 31, pp. 445–447."
+        "text": "\nReference · Hazzard 8e, pp. 446–447. Harrison 22e, p. 2508. ACG Clinical Guidelines: Diagnosis and Management of Achalasia, Am J Gastroenterol 2020 (PMID 32773454), Recommendation 4."
       }
     ],
     "sourceChecked": {
@@ -97965,7 +97965,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "More than 2000 medications can reduce salivary flow via anticholinergic mechanisms, impairing oral lubrication, bolus formation, and clearance of secretions. **Amitriptyline, a tricyclic antidepressant, causes xerostomia through muscarinic receptor blockade.**\n\n**A. Increased alveolar fluid production.** Amitriptyline does not impair oral secretion clearance by increasing alveolar fluid production.\n**B. Reduced respiratory-muscle acetylcholine release.** Reduced acetylcholine release at respiratory neuromuscular junctions is not the mechanism by which tricyclic antidepressants produce xerostomia.\n**C. Reduced salivary flow from muscarinic blockade.** Anticholinergic blockade by tricyclic antidepressants reduces salivary flow and alters oral lubrication, worsening dry mouth and compounding swallowing impairment.\n**D. Loss of swallowing coordination from dopamine blockade.** Extrapyramidal effects that delay neuromuscular swallowing responses are associated with dopamine-blocking antipsychotics rather than tricyclic antidepressants.\n\nReference · Hazzard 8e, p. 446, Etiologies and Table 31-5.",
+    "explanation": "Drugs impair swallowing in four ways: xerostomia (anticholinergic drugs such as tricyclic antidepressants, antipsychotics, antihistamines, antispasmodics, antiparkinsonian drugs and antiemetics, and, by other mechanisms, antihypertensives such as diuretics and calcium channel blockers); reduced esophageal or laryngeal peristalsis (dihydropyridine calcium channel blockers, nitrates); delayed neuromuscular responses (delirium-promoting drugs, and antipsychotics through extrapyramidal effects on the tongue and bulbar muscles); and esophageal injury (LES relaxants, large pills). More than 2000 drugs can reduce salivary flow. **Amitriptyline dries the mouth by muscarinic (anticholinergic) blockade of salivary secretion, which impairs bolus formation and the clearance of oral secretions.**\n\nDry mouth, dysphagia and recurrent pneumonia in a patient taking a tricyclic point to the anticholinergic route: less saliva means a poorly formed bolus and oral residue, and aspirated saliva carrying oral bacteria raises the likelihood of pneumonia.\n\n**A. More alveolar fluid.** Alveolar fluid plays no part in the ways drugs impair swallowing; the problem here sits in the mouth, where saliva is lacking, not in the lung.\n**B. Less acetylcholine released to respiratory muscles.** Inhibiting presynaptic acetylcholine release is how botulinum toxin works, not tricyclics; amitriptyline blocks muscarinic receptors on salivary glands and does not weaken the respiratory muscles.\n**C. Less saliva from muscarinic blockade.** Right: anticholinergic blockade reduces salivary flow, the most common cause of drug-induced dry mouth, and the dry mouth compounds the swallowing impairment.\n**D. Lost coordination from dopamine blockade.** Extrapyramidal effects on the tongue and bulbar muscles come from dopamine-blocking antipsychotic drugs and fall under delayed neuromuscular responses, a different mechanism from the anticholinergic dry mouth of amitriptyline.\n\nReference · Hazzard 8e, pp. 446, 451, Table 31-5. Harrison 22e, p. 266.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -97986,34 +97986,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased alveolar fluid production.** Amitriptyline does not impair oral secretion clearance by increasing alveolar fluid production."
+          "body": ". More alveolar fluid.** Alveolar fluid plays no part in the ways drugs impair swallowing; the problem here sits in the mouth, where saliva is lacking, not in the lung."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduced respiratory-muscle acetylcholine release.** Reduced acetylcholine release at respiratory neuromuscular junctions is not the mechanism by which tricyclic antidepressants produce xerostomia."
+          "body": ". Less acetylcholine released to respiratory muscles.** Inhibiting presynaptic acetylcholine release is how botulinum toxin works, not tricyclics; amitriptyline blocks muscarinic receptors on salivary glands and does not weaken the respiratory muscles."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced salivary flow from muscarinic blockade.** Anticholinergic blockade by tricyclic antidepressants reduces salivary flow and alters oral lubrication, worsening dry mouth and compounding swallowing impairment."
+          "body": ". Less saliva from muscarinic blockade.** Right: anticholinergic blockade reduces salivary flow, the most common cause of drug-induced dry mouth, and the dry mouth compounds the swallowing impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Loss of swallowing coordination from dopamine blockade.** Extrapyramidal effects that delay neuromuscular swallowing responses are associated with dopamine-blocking antipsychotics rather than tricyclic antidepressants."
+          "body": ". Lost coordination from dopamine blockade.** Extrapyramidal effects on the tongue and bulbar muscles come from dopamine-blocking antipsychotic drugs and fall under delayed neuromuscular responses, a different mechanism from the anticholinergic dry mouth of amitriptyline."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "More than 2000 medications can reduce salivary flow via anticholinergic mechanisms, impairing oral lubrication, bolus formation, and clearance of secretions. **Amitriptyline, a tricyclic antidepressant, causes xerostomia through muscarinic receptor blockade.**\n"
+        "text": "Drugs impair swallowing in four ways: xerostomia (anticholinergic drugs such as tricyclic antidepressants, antipsychotics, antihistamines, antispasmodics, antiparkinsonian drugs and antiemetics, and, by other mechanisms, antihypertensives such as diuretics and calcium channel blockers); reduced esophageal or laryngeal peristalsis (dihydropyridine calcium channel blockers, nitrates); delayed neuromuscular responses (delirium-promoting drugs, and antipsychotics through extrapyramidal effects on the tongue and bulbar muscles); and esophageal injury (LES relaxants, large pills). More than 2000 drugs can reduce salivary flow. **Amitriptyline dries the mouth by muscarinic (anticholinergic) blockade of salivary secretion, which impairs bolus formation and the clearance of oral secretions.**\n\nDry mouth, dysphagia and recurrent pneumonia in a patient taking a tricyclic point to the anticholinergic route: less saliva means a poorly formed bolus and oral residue, and aspirated saliva carrying oral bacteria raises the likelihood of pneumonia.\n"
       },
       {
         "options": [
@@ -98036,7 +98036,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 446, Etiologies and Table 31-5."
+        "text": "\nReference · Hazzard 8e, pp. 446, 451, Table 31-5. Harrison 22e, p. 266."
       }
     ]
   },
@@ -98240,7 +98240,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Incomplete esophageal transit of tablets can cause local pill-induced esophageal injury. **Review each medication to identify which formulations can safely be crushed, mixed with food, or switched to liquid form, and ensure upright posture with adequate fluid.**\n\n**A. Check which tablets can be crushed, mixed with food, or changed to liquid.** Patients with pill dysphagia should be informed specifically which drugs can be crushed, mixed with foods, or provided in liquid formulations.\n**B. Take tablets while lying flat so gravity does not speed esophageal transit.** Taking pills while lying down prolongs mucosal contact and increases the risk of pill-induced esophageal damage; an upright posture facilitates safe vertical transit.\n**C. Limit fluid taken with each tablet to minimize total volume swallowed.** Taking pills with inadequate amounts of liquid predisposes to incomplete esophageal transit and mucosal injury.\n**D. Consider crushing modified-release tablets first because their effects last longer.** Crushing can defeat the controlled-release mechanism. Check the formulation before altering a tablet.\n\nReference · Hazzard 8e, p. 451, Medications.",
+    "explanation": "Pills are often hard to swallow, and a tablet that does not traverse the whole esophagus can lodge and injure the mucosa (pill esophagitis), usually through poor pill-taking habits: too little liquid, or lying down right after the pill; doxycycline, tetracycline, potassium chloride, iron, NSAIDs and bisphosphonates are common culprits. Minimizing drugs that put a patient at risk for dysphagia comes first. **Tell the patient which of his drugs can be crushed, mixed with food or given as a liquid, and have him take pills upright with enough fluid.**\n\nHis tablets feel stuck, yet no drug can be stopped for now, so the practical step is to change how each drug is taken, one by one, checking which formulations allow crushing, mixing or a liquid form.\n\n**A. Check which tablets can be crushed, mixed or made liquid.** Right: knowing which tablets can be crushed, mixed with food or replaced by a liquid formulation makes each dose easier to swallow without stopping treatment.\n**B. Take tablets lying flat.** Reversed: taking pills lying down is one of the habits behind pill-induced esophageal injury; an upright posture lets gravity carry the tablet through the esophagus.\n**C. Limit fluid with each tablet.** Reversed: too little liquid with a pill is the other main cause of incomplete esophageal transit and mucosal injury; more fluid, not less, helps the tablet pass.\n**D. Crush modified-release tablets first.** A longer-acting product is a reason to check before crushing, not to crush first: modified-release forms often carry instructions against it; the 23-mg donepezil tablet, for example, should not be split, crushed or chewed.\n\nReference · Hazzard 8e, pp. 446, 451, 912, Table 31-5. Harrison 22e, p. 2513.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 8,
@@ -98261,34 +98261,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Check which tablets can be crushed, mixed with food, or changed to liquid.** Patients with pill dysphagia should be informed specifically which drugs can be crushed, mixed with foods, or provided in liquid formulations."
+          "body": ". Check which tablets can be crushed, mixed or made liquid.** Right: knowing which tablets can be crushed, mixed with food or replaced by a liquid formulation makes each dose easier to swallow without stopping treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Take tablets while lying flat so gravity does not speed esophageal transit.** Taking pills while lying down prolongs mucosal contact and increases the risk of pill-induced esophageal damage; an upright posture facilitates safe vertical transit."
+          "body": ". Take tablets lying flat.** Reversed: taking pills lying down is one of the habits behind pill-induced esophageal injury; an upright posture lets gravity carry the tablet through the esophagus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Limit fluid taken with each tablet to minimize total volume swallowed.** Taking pills with inadequate amounts of liquid predisposes to incomplete esophageal transit and mucosal injury."
+          "body": ". Limit fluid with each tablet.** Reversed: too little liquid with a pill is the other main cause of incomplete esophageal transit and mucosal injury; more fluid, not less, helps the tablet pass."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Consider crushing modified-release tablets first because their effects last longer.** Crushing can defeat the controlled-release mechanism. Check the formulation before altering a tablet."
+          "body": ". Crush modified-release tablets first.** A longer-acting product is a reason to check before crushing, not to crush first: modified-release forms often carry instructions against it; the 23-mg donepezil tablet, for example, should not be split, crushed or chewed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Incomplete esophageal transit of tablets can cause local pill-induced esophageal injury. **Review each medication to identify which formulations can safely be crushed, mixed with food, or switched to liquid form, and ensure upright posture with adequate fluid.**\n"
+        "text": "Pills are often hard to swallow, and a tablet that does not traverse the whole esophagus can lodge and injure the mucosa (pill esophagitis), usually through poor pill-taking habits: too little liquid, or lying down right after the pill; doxycycline, tetracycline, potassium chloride, iron, NSAIDs and bisphosphonates are common culprits. Minimizing drugs that put a patient at risk for dysphagia comes first. **Tell the patient which of his drugs can be crushed, mixed with food or given as a liquid, and have him take pills upright with enough fluid.**\n\nHis tablets feel stuck, yet no drug can be stopped for now, so the practical step is to change how each drug is taken, one by one, checking which formulations allow crushing, mixing or a liquid form.\n"
       },
       {
         "options": [
@@ -98311,7 +98311,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 451, Medications."
+        "text": "\nReference · Hazzard 8e, pp. 446, 451, 912, Table 31-5. Harrison 22e, p. 2513."
       }
     ],
     "content_changed": true
@@ -98332,7 +98332,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Free-water protocols were developed to encourage hydration in selected patients who otherwise require thickened liquids. **They combine intensive oral hygiene with thin water between meals while maintaining thickened liquids during meals.**\n\n**A. Thin water during meals and thickened liquids between meals.** This reverses the protocol schedule by introducing thin liquids alongside food during meals rather than reserving them for between meals.\n**B. Intensive oral care with thin water allowed between meals.** Intensive oral care reduces oral bacterial burden before thin water is consumed between meals; initial safety data come from small studies restricted to ambulatory, cognitively intact acute-rehabilitation inpatients.\n**C. Thin water between meals as a replacement for oral care.** Water intake does not substitute for oral hygiene; thorough oral care is a required component to lower the infectious risk of any aspirated water.\n**D. Thin water with each meal after cleaning the mouth.** Even after oral care, thin water is restricted to between meals while thickened liquids remain prescribed during meals.\n\nReference · Hazzard 8e, p. 450, Free Water Protocols.",
+    "explanation": "Free-water protocols (the Frazier Free Water Protocol) let patients who need thickened liquids drink plain water, to avoid dehydration: intensive oral care first, thin water between meals, and thickened liquids kept during meals. A systematic review found low-quality evidence that, in carefully selected adult rehabilitation inpatients, the protocol did not increase lung complications and fluid intake may rise; the early studies were small and limited to ambulatory, cognitively intact acute-rehabilitation patients, so safety in other older populations is not established. **A free-water protocol means intensive oral care, then thin water between meals, with thickened liquids still at meals.**\n\nThe stem describes the population that was studied: an ambulatory acute-rehabilitation inpatient without cognitive impairment who needs thickened liquids. Oral care lowers the bacterial load of whatever is aspirated, and keeping water to between meals avoids mixing thin liquid with food.\n\n**A. Thin water at meals, thick between.** This reverses the timing: thin water is allowed between meals, and thickened liquids stay with food at mealtimes.\n**B. Oral care, then thin water between meals.** Right: intensive oral care followed by water between meals, with thickened liquids at meals, is the protocol, in the selected population it was tested in.\n**C. Water instead of oral care.** Oral care is part of the protocol, not optional: it is paired with the water because aspirated saliva carrying oral bacteria raises the likelihood of infection.\n**D. Thin water with each meal after mouth cleaning.** Even after oral care, thin water is kept to between meals; thickened liquids remain the prescribed drink at mealtimes.\n\nReference · Hazzard 8e, pp. 450–451. Gillman, Dysphagia 2017 (systematic review of the Frazier Free Water Protocol).",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -98353,34 +98353,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thin water during meals and thickened liquids between meals.** This reverses the protocol schedule by introducing thin liquids alongside food during meals rather than reserving them for between meals."
+          "body": ". Thin water at meals, thick between.** This reverses the timing: thin water is allowed between meals, and thickened liquids stay with food at mealtimes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intensive oral care with thin water allowed between meals.** Intensive oral care reduces oral bacterial burden before thin water is consumed between meals; initial safety data come from small studies restricted to ambulatory, cognitively intact acute-rehabilitation inpatients."
+          "body": ". Oral care, then thin water between meals.** Right: intensive oral care followed by water between meals, with thickened liquids at meals, is the protocol, in the selected population it was tested in."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Thin water between meals as a replacement for oral care.** Water intake does not substitute for oral hygiene; thorough oral care is a required component to lower the infectious risk of any aspirated water."
+          "body": ". Water instead of oral care.** Oral care is part of the protocol, not optional: it is paired with the water because aspirated saliva carrying oral bacteria raises the likelihood of infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Thin water with each meal after cleaning the mouth.** Even after oral care, thin water is restricted to between meals while thickened liquids remain prescribed during meals."
+          "body": ". Thin water with each meal after mouth cleaning.** Even after oral care, thin water is kept to between meals; thickened liquids remain the prescribed drink at mealtimes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Free-water protocols were developed to encourage hydration in selected patients who otherwise require thickened liquids. **They combine intensive oral hygiene with thin water between meals while maintaining thickened liquids during meals.**\n"
+        "text": "Free-water protocols (the Frazier Free Water Protocol) let patients who need thickened liquids drink plain water, to avoid dehydration: intensive oral care first, thin water between meals, and thickened liquids kept during meals. A systematic review found low-quality evidence that, in carefully selected adult rehabilitation inpatients, the protocol did not increase lung complications and fluid intake may rise; the early studies were small and limited to ambulatory, cognitively intact acute-rehabilitation patients, so safety in other older populations is not established. **A free-water protocol means intensive oral care, then thin water between meals, with thickened liquids still at meals.**\n\nThe stem describes the population that was studied: an ambulatory acute-rehabilitation inpatient without cognitive impairment who needs thickened liquids. Oral care lowers the bacterial load of whatever is aspirated, and keeping water to between meals avoids mixing thin liquid with food.\n"
       },
       {
         "options": [
@@ -98403,7 +98403,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 450, Free Water Protocols."
+        "text": "\nReference · Hazzard 8e, pp. 450–451. Gillman, Dysphagia 2017 (systematic review of the Frazier Free Water Protocol)."
       }
     ],
     "content_changed": true
@@ -98424,7 +98424,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Dysphagia interventions are divided into compensatory strategies, which alter bolus flow or the eating environment, and rehabilitative interventions, which target underlying biology. **Rehabilitative therapy exercises swallowing muscles or neural circuitry directly to improve physiologic function and reserve.**\n\n**A. Adjust mealtime lighting, distractions, and verbal cueing.** Environmental adaptations such as reducing distractions and providing cues are compensatory measures that do not directly remodel swallowing physiology.\n**B. Modify bolus volume, liquid viscosity, or food texture.** Diet modification and altering bolus size or consistency are passive compensatory adjustments designed to make an individual swallow safer.\n**C. Train swallowing muscles to improve physiologic function.** Progressive resistance regimens—such as systematic tongue strengthening (8 weeks), expiratory muscle strength training (5 weeks), or supine head-lift neck exercises (6 weeks)—target anatomic structures and physiology directly.\n**D. Turn the head during swallowing to redirect bolus flow.** Postural maneuvers such as a head turn toward the weaker side compensate biomechanically for disordered bolus flow during the meal rather than strengthening underlying musculature.\n\nReference · Hazzard 8e, pp. 449–450, Dysphagia Intervention.",
+    "explanation": "Dysphagia treatment is compensatory, rehabilitative or both. Compensatory measures change bolus flow or the environment without changing the underlying biology: posture (upright; head turn toward the weaker side; 45-degree chin tuck), bolus size, food texture and liquid viscosity, pacing, equipment and a quiet setting. Rehabilitative interventions target muscle or neural circuitry directly with progressive resistance: in older adults, systematic tongue strengthening over 8 weeks, expiratory muscle strength training over 5 weeks, and a head-lift neck exercise lying flat with shoulders down over 6 weeks. **Rehabilitative therapy trains the swallowing muscles to improve physiologic function; whatever only makes the current swallow safer is compensatory.**\n\nVallecular residue and delayed swallow initiation reflect weak, slow pharyngeal physiology; the question asks which choice works on that physiology itself, and only muscle training does. Rehabilitation is often withheld from older patients on the untested assumption that it depletes their swallowing reserve.\n\n**A. Lighting, distractions and verbal cues.** These adapt the environment, a compensatory measure that helps attention at meals without strengthening any swallowing muscle.\n**B. Bolus volume, viscosity or texture.** Changing bolus size, liquid viscosity or food texture is diet modification, the most common compensatory intervention; it makes each swallow safer while the physiology stays as it is.\n**C. Muscle training to improve function.** Right: progressive resistance exercise of the tongue, the expiratory muscles or the neck muscles aims to remodel the swallowing mechanism and build functional reserve.\n**D. Head turn during swallowing.** A head turn is a postural compensation, used in hemiparesis by turning toward the weaker side to close it off and route the bolus down the stronger side; it changes nothing in muscle strength.\n\nReference · Hazzard 8e, pp. 449–450.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -98445,34 +98445,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adjust mealtime lighting, distractions, and verbal cueing.** Environmental adaptations such as reducing distractions and providing cues are compensatory measures that do not directly remodel swallowing physiology."
+          "body": ". Lighting, distractions and verbal cues.** These adapt the environment, a compensatory measure that helps attention at meals without strengthening any swallowing muscle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Modify bolus volume, liquid viscosity, or food texture.** Diet modification and altering bolus size or consistency are passive compensatory adjustments designed to make an individual swallow safer."
+          "body": ". Bolus volume, viscosity or texture.** Changing bolus size, liquid viscosity or food texture is diet modification, the most common compensatory intervention; it makes each swallow safer while the physiology stays as it is."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Train swallowing muscles to improve physiologic function.** Progressive resistance regimens—such as systematic tongue strengthening (8 weeks), expiratory muscle strength training (5 weeks), or supine head-lift neck exercises (6 weeks)—target anatomic structures and physiology directly."
+          "body": ". Muscle training to improve function.** Right: progressive resistance exercise of the tongue, the expiratory muscles or the neck muscles aims to remodel the swallowing mechanism and build functional reserve."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Turn the head during swallowing to redirect bolus flow.** Postural maneuvers such as a head turn toward the weaker side compensate biomechanically for disordered bolus flow during the meal rather than strengthening underlying musculature."
+          "body": ". Head turn during swallowing.** A head turn is a postural compensation, used in hemiparesis by turning toward the weaker side to close it off and route the bolus down the stronger side; it changes nothing in muscle strength."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Dysphagia interventions are divided into compensatory strategies, which alter bolus flow or the eating environment, and rehabilitative interventions, which target underlying biology. **Rehabilitative therapy exercises swallowing muscles or neural circuitry directly to improve physiologic function and reserve.**\n"
+        "text": "Dysphagia treatment is compensatory, rehabilitative or both. Compensatory measures change bolus flow or the environment without changing the underlying biology: posture (upright; head turn toward the weaker side; 45-degree chin tuck), bolus size, food texture and liquid viscosity, pacing, equipment and a quiet setting. Rehabilitative interventions target muscle or neural circuitry directly with progressive resistance: in older adults, systematic tongue strengthening over 8 weeks, expiratory muscle strength training over 5 weeks, and a head-lift neck exercise lying flat with shoulders down over 6 weeks. **Rehabilitative therapy trains the swallowing muscles to improve physiologic function; whatever only makes the current swallow safer is compensatory.**\n\nVallecular residue and delayed swallow initiation reflect weak, slow pharyngeal physiology; the question asks which choice works on that physiology itself, and only muscle training does. Rehabilitation is often withheld from older patients on the untested assumption that it depletes their swallowing reserve.\n"
       },
       {
         "options": [
@@ -98495,7 +98495,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 449–450, Dysphagia Intervention."
+        "text": "\nReference · Hazzard 8e, pp. 449–450."
       }
     ],
     "content_changed": true
@@ -98883,7 +98883,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Immediate aspiration reduction on videofluoroscopy does not automatically translate into superior long-term clinical outcomes. **In trials of patients with Parkinson disease and/or dementia, chin-down posture and thickened liquids were equally effective in pneumonia prevention over 3 months.**\n\n**A. Honey-thick liquids reduce 3-month pneumonia more than chin-down posture.** Although honey-thick liquids reduced short-term aspiration during testing more than nectar-thick liquids or chin-down posture, they did not outperform chin-down posture in 3-month pneumonia prevention.\n**B. Thickened liquids and chin-down posture match in 3-month pneumonia rates.** Over 3 months of follow-up, both chin-down posture and thickened liquids demonstrated equal effectiveness in preventing pneumonia, so patient acceptability, hydration, and quality of life remain central.\n**C. Three-month pneumonia reduction occurs specifically in dementia patients.** Both strategies were evaluated in patients with Parkinson disease and/or dementia without demonstrating a dementia-only superiority for honey-thick liquids.\n**D. Honey-thick liquids match enteral feeding tubes in preventing pneumonia.** The comparison evaluated chin-down posture against thickened liquids rather than establishing equivalence to enteral tube feeding.\n\nReference · Hazzard 8e, p. 450, Diet Modification.",
+    "explanation": "In patients with dementia or Parkinson disease who aspirate thin liquids, honey-thick liquids eliminate aspiration on videofluoroscopy most often, ahead of nectar-thick liquids and chin-down posture. In a randomized trial of 515 such patients followed for 3 months, pneumonia incidence did not differ significantly between chin-down posture and thickened liquids (9.8% vs 11.6%); within the thickened arm pneumonia was 8.4% with nectar-thick and 15.0% with honey-thick liquids (not significant), and thickened liquids brought more dehydration (6% vs 2%). **A better immediate swallow on videofluoroscopy did not mean fewer pneumonias at 3 months: chin-down posture and thickened liquids did not differ.**\n\nThe stem moves from the videofluoroscopic result to the clinical outcome 3 months later; the option that fits keeps the two apart and says the strategies were alike for pneumonia.\n\n**A. Honey-thick beats chin-down at 3 months.** No 3-month outcome favored honey-thick liquids: the honey-thick group had the highest pneumonia rate (15.0%, against 9.8% with chin-down posture and 8.4% with nectar-thick liquids), although these differences were not shown to be significant.\n**B. Thickened liquids and chin-down alike.** Right in substance: chin-down posture and thickened liquids gave similar 3-month pneumonia rates with no significant difference; with no untreated control, neither was shown to prevent pneumonia.\n**C. Benefit only in dementia.** Patients with dementia or Parkinson disease were studied together and no dementia-only pneumonia benefit was shown; patients with the most severe dementia responded least to all three interventions on videofluoroscopy.\n**D. Honey-thick as good as tube feeding.** Tube feeding was not a comparator; the trial compared chin-down posture with nectar-thick and honey-thick liquids. Feeding-tube placement is itself an aspiration risk factor and does not protect against aspiration of saliva or reflux.\n\nTrap: the best immediate result on videofluoroscopy, honey-thick liquid, is not the best 3-month outcome.\n\nReference · Hazzard 8e, pp. 444, 450. Harrison 22e, p. 296. Robbins, Ann Intern Med 2008. Logemann, J Speech Lang Hear Res 2008.\n\nKey note: Hazzard (p. 450) states that chin-down posture and thickened liquids \"were equally effective in pneumonia prevention over 3 months\"; the trial found no significant difference (9.8% vs 11.6%, P = 0.53) and had no untreated control. Nectar-thick and honey-thick are older labels, now replaced by numbered IDDSI drink levels.",
     "ref": "Hazzard 8e (marked) · p.450",
     "images": [],
     "topic": 42,
@@ -98906,34 +98906,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Honey-thick liquids reduce 3-month pneumonia more than chin-down posture.** Although honey-thick liquids reduced short-term aspiration during testing more than nectar-thick liquids or chin-down posture, they did not outperform chin-down posture in 3-month pneumonia prevention."
+          "body": ". Honey-thick beats chin-down at 3 months.** No 3-month outcome favored honey-thick liquids: the honey-thick group had the highest pneumonia rate (15.0%, against 9.8% with chin-down posture and 8.4% with nectar-thick liquids), although these differences were not shown to be significant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thickened liquids and chin-down posture match in 3-month pneumonia rates.** Over 3 months of follow-up, both chin-down posture and thickened liquids demonstrated equal effectiveness in preventing pneumonia, so patient acceptability, hydration, and quality of life remain central."
+          "body": ". Thickened liquids and chin-down alike.** Right in substance: chin-down posture and thickened liquids gave similar 3-month pneumonia rates with no significant difference; with no untreated control, neither was shown to prevent pneumonia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Three-month pneumonia reduction occurs specifically in dementia patients.** Both strategies were evaluated in patients with Parkinson disease and/or dementia without demonstrating a dementia-only superiority for honey-thick liquids."
+          "body": ". Benefit only in dementia.** Patients with dementia or Parkinson disease were studied together and no dementia-only pneumonia benefit was shown; patients with the most severe dementia responded least to all three interventions on videofluoroscopy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Honey-thick liquids match enteral feeding tubes in preventing pneumonia.** The comparison evaluated chin-down posture against thickened liquids rather than establishing equivalence to enteral tube feeding."
+          "body": ". Honey-thick as good as tube feeding.** Tube feeding was not a comparator; the trial compared chin-down posture with nectar-thick and honey-thick liquids. Feeding-tube placement is itself an aspiration risk factor and does not protect against aspiration of saliva or reflux."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Immediate aspiration reduction on videofluoroscopy does not automatically translate into superior long-term clinical outcomes. **In trials of patients with Parkinson disease and/or dementia, chin-down posture and thickened liquids were equally effective in pneumonia prevention over 3 months.**\n"
+        "text": "In patients with dementia or Parkinson disease who aspirate thin liquids, honey-thick liquids eliminate aspiration on videofluoroscopy most often, ahead of nectar-thick liquids and chin-down posture. In a randomized trial of 515 such patients followed for 3 months, pneumonia incidence did not differ significantly between chin-down posture and thickened liquids (9.8% vs 11.6%); within the thickened arm pneumonia was 8.4% with nectar-thick and 15.0% with honey-thick liquids (not significant), and thickened liquids brought more dehydration (6% vs 2%). **A better immediate swallow on videofluoroscopy did not mean fewer pneumonias at 3 months: chin-down posture and thickened liquids did not differ.**\n\nThe stem moves from the videofluoroscopic result to the clinical outcome 3 months later; the option that fits keeps the two apart and says the strategies were alike for pneumonia.\n"
       },
       {
         "options": [
@@ -98956,7 +98956,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 450, Diet Modification."
+        "text": "\nTrap: the best immediate result on videofluoroscopy, honey-thick liquid, is not the best 3-month outcome.\n\nReference · Hazzard 8e, pp. 444, 450. Harrison 22e, p. 296. Robbins, Ann Intern Med 2008. Logemann, J Speech Lang Hear Res 2008.\n\nKey note: Hazzard (p. 450) states that chin-down posture and thickened liquids \"were equally effective in pneumonia prevention over 3 months\"; the trial found no significant difference (9.8% vs 11.6%, P = 0.53) and had no untreated control. Nectar-thick and honey-thick are older labels, now replaced by numbered IDDSI drink levels."
       }
     ],
     "content_changed": true
@@ -99712,7 +99712,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Food pocketing and prolonged chewing are warning signs of dysphagia, but effective therapy cannot be chosen from symptoms alone. **Select interventions according to the specific underlying swallowing pathophysiology and the impaired phase of bolus transit.**\n\n**A. The impaired phase of bolus transit.** Defining the specific movement disorder and how it alters bolus direction, duration, and clearance allows targeted compensatory or rehabilitative remediation.\n**B. The time allotted for each meal.** Prolonged mealtime is a warning sign of swallowing difficulty (Table 31-4) but does not identify which biomechanical component is failing.\n**C. The stage of the underlying dementia.** Dementia can impair self-feeding, attention, and oral or pharyngeal mechanics differently across individuals, so dementia stage alone cannot dictate a specific swallowing modification.\n**D. The magnitude of recent weight loss.** Weight loss quantifies a nutritional consequence of dysphagia rather than localizing the disordered physiology to target.\n\nReference · Hazzard 8e, pp. 445, 447–448, Warning Signs and Focused Assessment of Swallowing.",
+    "explanation": "Warning signs such as pocketing, laborious chewing and prolonged meals flag dysphagia but do not say what is failing. Effective treatment relies on an accurate diagnosis of the specific pathophysiology: the movement disorder that disturbs the direction, duration and clearance of bolus flow, placed by phase (oral: chewing, gathering the bolus, starting the swallow; pharyngeal; esophageal) and often defined only by an instrumental study. **Choose swallowing reminders, texture changes or exercises by the phase of bolus transit that is impaired.**\n\nPocketing and prolonged chewing point toward the oral phase, but in dementia the whole eating process, self-feeding included, may be affected, and the same signs can arise from different deficits; defining the impaired mechanism tells whether cues, a texture change or another approach fits her.\n\n**A. The impaired phase of bolus transit.** Right: the impaired phase and mechanism direct targeted compensation or rehabilitation; bedside findings raise suspicion, and an instrumental study often shows what must change.\n**B. Time allotted for meals.** A prolonged mealtime is itself a warning sign of dysphagia; allotting more or less time does not show which part of the swallow is failing.\n**C. Stage of the dementia.** Dementia affects self-feeding, attention and oral or pharyngeal function differently in different patients, so the stage alone does not tell which modification is needed.\n**D. Size of the weight loss.** Unexplained weight loss is a warning sign and a consequence of dysphagia; its size measures the nutritional effect, not the site of the problem.\n\nReference · Hazzard 8e, pp. 445, 447–448, Tables 31-4, 31-6.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -99733,34 +99733,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The impaired phase of bolus transit.** Defining the specific movement disorder and how it alters bolus direction, duration, and clearance allows targeted compensatory or rehabilitative remediation."
+          "body": ". The impaired phase of bolus transit.** Right: the impaired phase and mechanism direct targeted compensation or rehabilitation; bedside findings raise suspicion, and an instrumental study often shows what must change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The time allotted for each meal.** Prolonged mealtime is a warning sign of swallowing difficulty (Table 31-4) but does not identify which biomechanical component is failing."
+          "body": ". Time allotted for meals.** A prolonged mealtime is itself a warning sign of dysphagia; allotting more or less time does not show which part of the swallow is failing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The stage of the underlying dementia.** Dementia can impair self-feeding, attention, and oral or pharyngeal mechanics differently across individuals, so dementia stage alone cannot dictate a specific swallowing modification."
+          "body": ". Stage of the dementia.** Dementia affects self-feeding, attention and oral or pharyngeal function differently in different patients, so the stage alone does not tell which modification is needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The magnitude of recent weight loss.** Weight loss quantifies a nutritional consequence of dysphagia rather than localizing the disordered physiology to target."
+          "body": ". Size of the weight loss.** Unexplained weight loss is a warning sign and a consequence of dysphagia; its size measures the nutritional effect, not the site of the problem."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Food pocketing and prolonged chewing are warning signs of dysphagia, but effective therapy cannot be chosen from symptoms alone. **Select interventions according to the specific underlying swallowing pathophysiology and the impaired phase of bolus transit.**\n"
+        "text": "Warning signs such as pocketing, laborious chewing and prolonged meals flag dysphagia but do not say what is failing. Effective treatment relies on an accurate diagnosis of the specific pathophysiology: the movement disorder that disturbs the direction, duration and clearance of bolus flow, placed by phase (oral: chewing, gathering the bolus, starting the swallow; pharyngeal; esophageal) and often defined only by an instrumental study. **Choose swallowing reminders, texture changes or exercises by the phase of bolus transit that is impaired.**\n\nPocketing and prolonged chewing point toward the oral phase, but in dementia the whole eating process, self-feeding included, may be affected, and the same signs can arise from different deficits; defining the impaired mechanism tells whether cues, a texture change or another approach fits her.\n"
       },
       {
         "options": [
@@ -99783,7 +99783,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 445, 447–448, Warning Signs and Focused Assessment of Swallowing."
+        "text": "\nReference · Hazzard 8e, pp. 445, 447–448, Tables 31-4, 31-6."
       }
     ],
     "content_changed": true
@@ -99897,7 +99897,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Evaluating swallowing interventions requires separating immediate physiologic effects during instrumental testing from longer-term clinical outcomes. **Honey-thick liquids most clearly reduced short-term aspiration compared with nectar-thick liquids and chin-down posture, without superior 3-month pneumonia prevention.**\n\n**A. Lower 3-month pneumonia incidence during follow-up.** Over 3 months, thickened liquids and chin-down posture were equally effective in preventing pneumonia rather than showing a clear advantage for honey-thick liquids.\n**B. Improved hydration and oral fluid intake over time.** Thicker liquids can be unappealing and reduce patient adherence and fluid intake rather than clearly improving hydration.\n**C. Short-term aspiration reduction on videofluoroscopy.** In the short term, aspiration was reduced with honey-thick liquids compared with both nectar-thick liquids and chin-down posture.\n**D. More hospital-free days during longitudinal follow-up.** Longitudinal hospital-free days were not established as a superior outcome favoring honey-thick liquids.\n\nReference · Hazzard 8e, p. 450, Diet Modification.",
+    "explanation": "The trials in Parkinson disease and dementia measured two different things. On videofluoroscopy, immediate elimination of thin-liquid aspiration was most frequent with honey-thick liquids, then nectar-thick liquids, then chin-down posture, while patients preferred chin-down posture and nectar-thick liquids. Over 3 months, pneumonia did not differ significantly between chin-down posture and thickened liquids (9.8% vs 11.6%), honey-thick liquids had the highest rate (15.0% vs 8.4% with nectar-thick, not significant), and thickened liquids brought more dehydration (6% vs 2%), urinary infection and fever. **Honey-thick liquids were best only for short-term aspiration on videofluoroscopy, not for any longer-term outcome.**\n\nThe stem asks which outcome most clearly favored honey-thick liquids; the only measure on which they led was the immediate swallow study.\n\n**A. Lower 3-month pneumonia.** Not shown: the honey-thick group had the highest 3-month pneumonia incidence, and chin-down posture and thickened liquids did not differ significantly.\n**B. Better hydration and fluid intake.** Reversed: thickened liquids were associated with more dehydration than chin-down posture (6% vs 2%), and unappealing drinks can reduce intake; free-water protocols exist to counter this.\n**C. Short-term aspiration on videofluoroscopy.** Right: honey-thick liquids most often eliminated aspiration of thin liquids during the videofluoroscopic study, ahead of nectar-thick liquids and chin-down posture.\n**D. More hospital-free days.** No longer-term advantage of honey-thick liquids was shown; the 3-month follow-up favored neither strategy for pneumonia and recorded more dehydration, urinary infection and fever with thickened liquids.\n\nReference · Hazzard 8e, p. 450. Logemann, J Speech Lang Hear Res 2008. Robbins, Ann Intern Med 2008.\n\nKey note: Hazzard (p. 450) states that chin-down posture and thickened liquids \"were equally effective in pneumonia prevention over 3 months\"; the trial found no significant difference (9.8% vs 11.6%, P = 0.53) and had no untreated control. Nectar-thick and honey-thick are older labels, now replaced by numbered IDDSI drink levels.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -99918,34 +99918,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lower 3-month pneumonia incidence during follow-up.** Over 3 months, thickened liquids and chin-down posture were equally effective in preventing pneumonia rather than showing a clear advantage for honey-thick liquids."
+          "body": ". Lower 3-month pneumonia.** Not shown: the honey-thick group had the highest 3-month pneumonia incidence, and chin-down posture and thickened liquids did not differ significantly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Improved hydration and oral fluid intake over time.** Thicker liquids can be unappealing and reduce patient adherence and fluid intake rather than clearly improving hydration."
+          "body": ". Better hydration and fluid intake.** Reversed: thickened liquids were associated with more dehydration than chin-down posture (6% vs 2%), and unappealing drinks can reduce intake; free-water protocols exist to counter this."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Short-term aspiration reduction on videofluoroscopy.** In the short term, aspiration was reduced with honey-thick liquids compared with both nectar-thick liquids and chin-down posture."
+          "body": ". Short-term aspiration on videofluoroscopy.** Right: honey-thick liquids most often eliminated aspiration of thin liquids during the videofluoroscopic study, ahead of nectar-thick liquids and chin-down posture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More hospital-free days during longitudinal follow-up.** Longitudinal hospital-free days were not established as a superior outcome favoring honey-thick liquids."
+          "body": ". More hospital-free days.** No longer-term advantage of honey-thick liquids was shown; the 3-month follow-up favored neither strategy for pneumonia and recorded more dehydration, urinary infection and fever with thickened liquids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Evaluating swallowing interventions requires separating immediate physiologic effects during instrumental testing from longer-term clinical outcomes. **Honey-thick liquids most clearly reduced short-term aspiration compared with nectar-thick liquids and chin-down posture, without superior 3-month pneumonia prevention.**\n"
+        "text": "The trials in Parkinson disease and dementia measured two different things. On videofluoroscopy, immediate elimination of thin-liquid aspiration was most frequent with honey-thick liquids, then nectar-thick liquids, then chin-down posture, while patients preferred chin-down posture and nectar-thick liquids. Over 3 months, pneumonia did not differ significantly between chin-down posture and thickened liquids (9.8% vs 11.6%), honey-thick liquids had the highest rate (15.0% vs 8.4% with nectar-thick, not significant), and thickened liquids brought more dehydration (6% vs 2%), urinary infection and fever. **Honey-thick liquids were best only for short-term aspiration on videofluoroscopy, not for any longer-term outcome.**\n\nThe stem asks which outcome most clearly favored honey-thick liquids; the only measure on which they led was the immediate swallow study.\n"
       },
       {
         "options": [
@@ -99968,7 +99968,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 450, Diet Modification."
+        "text": "\nReference · Hazzard 8e, p. 450. Logemann, J Speech Lang Hear Res 2008. Robbins, Ann Intern Med 2008.\n\nKey note: Hazzard (p. 450) states that chin-down posture and thickened liquids \"were equally effective in pneumonia prevention over 3 months\"; the trial found no significant difference (9.8% vs 11.6%, P = 0.53) and had no untreated control. Nectar-thick and honey-thick are older labels, now replaced by numbered IDDSI drink levels."
       }
     ],
     "content_changed": true
@@ -117487,7 +117487,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Thin drinks can flow into the airway before protection is complete. Thickening can improve the immediate swallow yet reduce enjoyment or willingness to drink. **Discuss aspiration risk alongside what the patient enjoys and how much she will actually eat and drink.**\n\n**A. Explain the risk and explore acceptability** — Involve the patient as far as she can participate, her daughter and the swallowing team. Discuss safe ways to preserve preferred flavors, and monitor intake and hydration.\n**B. Thickened drinks are more easily aspirated** — The usual rationale for thickening is to slow flow. Individual response should be assessed.\n**C. Viscosity is irrelevant** — Changing viscosity can alter swallowing safety. Family preference alone cannot identify which consistency the patient tolerates.\n**D. Thin drinks protect the airway** — Thin coffee can be difficult to control when airway protection is delayed. Its value to this patient belongs in the discussion along with that risk.\n\nReference · Hazzard 8e, pp. 449–451, adherence, diet modification and patient goals.",
+    "explanation": "Thin liquids such as water, tea and coffee are the most easily aspirated by older adults, because they move faster than slowed swallowing physiology can protect against; thickening slows the bolus and reduces immediate aspiration on videofluoroscopy. But restricting liquids to thickened drinks has a large impact on quality of life and was adopted without efficacy data; in a trial in dementia and Parkinson disease it did not lower 3-month pneumonia compared with chin-down posture and was linked to more dehydration (6% vs 2%). Poor adherence often comes from therapy that ignores the patient's goals. **Explain the thin-liquid risk and weigh it with the patient's preferences, enjoyment and actual intake.**\n\nShe still coughs when drinking after aspiration pneumonia, so thin coffee carries a real risk; her daughter speaks for what gives her pleasure. A swallowing result is one factor in the decision, beside dignity and quality of life, and the patient takes part as far as she can.\n\n**A. Explain the risk and explore acceptability.** Right: it states the thin-liquid risk honestly and opens the choices with the patient, her daughter and the swallowing team, while intake and hydration are watched.\n**B. Thickened drinks are more easily aspirated.** Reversed: thin liquids are the most easily aspirated, and thickening slows bolus flow and reduces immediate aspiration on videofluoroscopy.\n**C. Viscosity does not affect aspiration.** Viscosity matters: altering the consistency of food and liquid can reduce aspiration risk, and a swallow study finds the consistency a patient handles safely, which family preference alone cannot show.\n**D. Thin liquids protect the airway.** Reversed: thin liquids move fastest and are aspirated most easily when airway closure is delayed; their value to her is a reason to discuss the risk, not to leave out the burden of the diet.\n\nReference · Hazzard 8e, pp. 442–444, 449–451. Harrison 22e, p. 296. Robbins, Ann Intern Med 2008.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -117508,34 +117508,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Explain the risk and explore acceptability** — Involve the patient as far as she can participate, her daughter and the swallowing team. Discuss safe ways to preserve preferred flavors, and monitor intake and hydration."
+          "body": ". Explain the risk and explore acceptability.** Right: it states the thin-liquid risk honestly and opens the choices with the patient, her daughter and the swallowing team, while intake and hydration are watched."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Thickened drinks are more easily aspirated** — The usual rationale for thickening is to slow flow. Individual response should be assessed."
+          "body": ". Thickened drinks are more easily aspirated.** Reversed: thin liquids are the most easily aspirated, and thickening slows bolus flow and reduces immediate aspiration on videofluoroscopy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Viscosity is irrelevant** — Changing viscosity can alter swallowing safety. Family preference alone cannot identify which consistency the patient tolerates."
+          "body": ". Viscosity does not affect aspiration.** Viscosity matters: altering the consistency of food and liquid can reduce aspiration risk, and a swallow study finds the consistency a patient handles safely, which family preference alone cannot show."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Thin drinks protect the airway** — Thin coffee can be difficult to control when airway protection is delayed. Its value to this patient belongs in the discussion along with that risk."
+          "body": ". Thin liquids protect the airway.** Reversed: thin liquids move fastest and are aspirated most easily when airway closure is delayed; their value to her is a reason to discuss the risk, not to leave out the burden of the diet."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Thin drinks can flow into the airway before protection is complete. Thickening can improve the immediate swallow yet reduce enjoyment or willingness to drink. **Discuss aspiration risk alongside what the patient enjoys and how much she will actually eat and drink.**\n"
+        "text": "Thin liquids such as water, tea and coffee are the most easily aspirated by older adults, because they move faster than slowed swallowing physiology can protect against; thickening slows the bolus and reduces immediate aspiration on videofluoroscopy. But restricting liquids to thickened drinks has a large impact on quality of life and was adopted without efficacy data; in a trial in dementia and Parkinson disease it did not lower 3-month pneumonia compared with chin-down posture and was linked to more dehydration (6% vs 2%). Poor adherence often comes from therapy that ignores the patient's goals. **Explain the thin-liquid risk and weigh it with the patient's preferences, enjoyment and actual intake.**\n\nShe still coughs when drinking after aspiration pneumonia, so thin coffee carries a real risk; her daughter speaks for what gives her pleasure. A swallowing result is one factor in the decision, beside dignity and quality of life, and the patient takes part as far as she can.\n"
       },
       {
         "options": [
@@ -117558,7 +117558,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 449–451, adherence, diet modification and patient goals."
+        "text": "\nReference · Hazzard 8e, pp. 442–444, 449–451. Harrison 22e, p. 296. Robbins, Ann Intern Med 2008."
       }
     ]
   },
@@ -195529,7 +195529,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Myasthenia gravis is an autoimmune disorder most commonly caused by antibodies against the acetylcholine receptor (AChR), which reduce the number of available receptors at the neuromuscular junction. Its cardinal features are weakness and fatigability: worse with repeated use or late in the day, better after rest. Lids and extraocular muscles are involved early (ptosis, diplopia), speech becomes nasal or dysarthric, swallowing fails from palate, tongue or pharynx weakness, and in about 85% the weakness generalizes to the limbs, often proximally, with reflexes preserved. **The diagnostic blood test is serum anti-AChR antibody by radioimmunoassay: positive in about 85% of generalized and 50% of ocular myasthenia, a definite diagnosis when positive, though a negative result does not exclude the disease.** About 40% of AChR antibody–negative patients (about 10% of all patients) have anti-MuSK antibodies, and 1–3% of patients have LRP4 antibodies; repetitive nerve stimulation (a decrement of more than 10% at 3 Hz) and the ice-pack test support the diagnosis.\n\nThe stem’s clues are fatigue after light exertion, ptosis, dysarthria, dysphagia and proximal weakness, without cognitive impairment, together: generalized fatigable weakness. The normal head CT covers the rule that cranial or ocular myasthenia needs an intracranial lesion excluded by imaging.\n\n**A. Serum anti-AChR radioimmunoassay.** It detects the antibody behind the disease; with generalized weakness, as here, sensitivity is at its highest (about 85%), and a positive result makes the diagnosis.\n**B. CSF oligoclonal bands.** They show intrathecal IgG production and are found in more than 90% of patients with multiple sclerosis, a central demyelinating disease, and an age over 60 should prompt consideration of another diagnosis. They say nothing about the neuromuscular junction.\n**C. Serum ceruloplasmin.** Low ceruloplasmin and copper point to Wilson disease, an inherited copper disorder whose neurologic onset is usually in the second decade, with tremor, rigidity and dystonia. It belongs in the workup of a movement disorder in the first decades of life.\n**D. Serum anti-GQ1b IgG.** Found in more than 90% of patients with Miller Fisher syndrome, the Guillain-Barré variant of ophthalmoplegia, ataxia and areflexia. The stem describes no ataxia or areflexia, and fatigue on exertion points to the junction.\n\nTrap: ptosis with bulbar signs in an older patient also tempts Miller Fisher syndrome; fatigability, without ataxia or areflexia, points to myasthenia.\n\nReference · Harrison 22e, pp. 3625–3627, Table 459-1; pp. 3518, 3583–3584, 3617–3619, Table 458-2.\n\nKey note: Table 459-1 (p. 3627) attaches about 2% LRP4 antibodies to AChR antibody–negative patients with generalized disease; the text (p. 3625) gives 1–3% of all patients.",
+    "explanation": "Myasthenia gravis is an autoimmune disorder most commonly caused by antibodies against the acetylcholine receptor (AChR), which reduce the number of available receptors at the neuromuscular junction. Its cardinal features are weakness and fatigability: worse with repeated use or late in the day, better after rest. Lids and extraocular muscles are involved early (ptosis, diplopia), speech becomes nasal or dysarthric, swallowing fails from palate, tongue or pharynx weakness, and in about 85% the weakness generalizes to the limbs, often proximally, with reflexes preserved. **The diagnostic blood test is serum anti-AChR antibody by radioimmunoassay: positive in about 85% of generalized and 50% of ocular myasthenia, a definite diagnosis when positive, though a negative result does not exclude the disease.** About 40% of AChR antibody–negative patients with generalized myasthenia (about 10% of all patients) have anti-MuSK antibodies, and 1–3% of patients have LRP4 antibodies; repetitive nerve stimulation (a decrement of more than 10% at 3 Hz) and the ice-pack test support the diagnosis.\n\nThe stem’s clues are fatigue after light exertion, ptosis, dysarthria, dysphagia and proximal weakness, without cognitive impairment, together: generalized fatigable weakness. The normal head CT covers the rule that cranial or ocular myasthenia needs an intracranial lesion excluded by imaging.\n\n**A. Serum anti-AChR radioimmunoassay.** It detects the antibody behind the disease; with generalized weakness, as here, sensitivity is at its highest (about 85%), and a positive result makes the diagnosis.\n**B. CSF oligoclonal bands.** They show intrathecal IgG production and are found in more than 90% of patients with multiple sclerosis, a central demyelinating disease, and an age over 60 should prompt consideration of another diagnosis. They say nothing about the neuromuscular junction.\n**C. Serum ceruloplasmin.** Low ceruloplasmin and copper point to Wilson disease, an inherited copper disorder whose neurologic onset is usually in the second decade, with tremor, rigidity and dystonia. It is considered in the workup of a movement disorder, particularly one arising in the first decades of life.\n**D. Serum anti-GQ1b IgG.** Found in more than 90% of patients with Miller Fisher syndrome, the Guillain-Barré variant of ophthalmoplegia, ataxia and areflexia. The stem describes no ataxia or areflexia, and fatigue on exertion points to the junction.\n\nTrap: ptosis with bulbar signs in an older patient also tempts Miller Fisher syndrome; fatigability, without ataxia or areflexia, points to myasthenia.\n\nReference · Harrison 22e, pp. 3625–3627, Table 459-1; pp. 3518, 3583–3584, 3617–3619, Table 458-2.\n\nKey note: Table 459-1 (p. 3627) attaches about 2% LRP4 antibodies to AChR antibody–negative patients with generalized disease; the text (p. 3625) gives 1–3% of all patients.",
     "ref": "Harrison · p. 3511",
     "images": [],
     "topic": 42,
@@ -195560,7 +195560,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum ceruloplasmin.** Low ceruloplasmin and copper point to Wilson disease, an inherited copper disorder whose neurologic onset is usually in the second decade, with tremor, rigidity and dystonia. It belongs in the workup of a movement disorder in the first decades of life."
+          "body": ". Serum ceruloplasmin.** Low ceruloplasmin and copper point to Wilson disease, an inherited copper disorder whose neurologic onset is usually in the second decade, with tremor, rigidity and dystonia. It is considered in the workup of a movement disorder, particularly one arising in the first decades of life."
         }
       ],
       [
@@ -195573,7 +195573,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Myasthenia gravis is an autoimmune disorder most commonly caused by antibodies against the acetylcholine receptor (AChR), which reduce the number of available receptors at the neuromuscular junction. Its cardinal features are weakness and fatigability: worse with repeated use or late in the day, better after rest. Lids and extraocular muscles are involved early (ptosis, diplopia), speech becomes nasal or dysarthric, swallowing fails from palate, tongue or pharynx weakness, and in about 85% the weakness generalizes to the limbs, often proximally, with reflexes preserved. **The diagnostic blood test is serum anti-AChR antibody by radioimmunoassay: positive in about 85% of generalized and 50% of ocular myasthenia, a definite diagnosis when positive, though a negative result does not exclude the disease.** About 40% of AChR antibody–negative patients (about 10% of all patients) have anti-MuSK antibodies, and 1–3% of patients have LRP4 antibodies; repetitive nerve stimulation (a decrement of more than 10% at 3 Hz) and the ice-pack test support the diagnosis.\n\nThe stem’s clues are fatigue after light exertion, ptosis, dysarthria, dysphagia and proximal weakness, without cognitive impairment, together: generalized fatigable weakness. The normal head CT covers the rule that cranial or ocular myasthenia needs an intracranial lesion excluded by imaging.\n"
+        "text": "Myasthenia gravis is an autoimmune disorder most commonly caused by antibodies against the acetylcholine receptor (AChR), which reduce the number of available receptors at the neuromuscular junction. Its cardinal features are weakness and fatigability: worse with repeated use or late in the day, better after rest. Lids and extraocular muscles are involved early (ptosis, diplopia), speech becomes nasal or dysarthric, swallowing fails from palate, tongue or pharynx weakness, and in about 85% the weakness generalizes to the limbs, often proximally, with reflexes preserved. **The diagnostic blood test is serum anti-AChR antibody by radioimmunoassay: positive in about 85% of generalized and 50% of ocular myasthenia, a definite diagnosis when positive, though a negative result does not exclude the disease.** About 40% of AChR antibody–negative patients with generalized myasthenia (about 10% of all patients) have anti-MuSK antibodies, and 1–3% of patients have LRP4 antibodies; repetitive nerve stimulation (a decrement of more than 10% at 3 Hz) and the ice-pack test support the diagnosis.\n\nThe stem’s clues are fatigue after light exertion, ptosis, dysarthria, dysphagia and proximal weakness, without cognitive impairment, together: generalized fatigable weakness. The normal head CT covers the rule that cranial or ocular myasthenia needs an intracranial lesion excluded by imaging.\n"
       },
       {
         "options": [
@@ -226085,7 +226085,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "A noninstrumental assessment can only increase the suspicion of aspiration, for example through a wet or gurgly voice quality. Because of diminished sensation, coughing and throat clearing may be absent in silent aspiration.\n\n**A videofluoroscopic swallowing study records the swallow in motion, shows bolus flow and allows trials of proposed interventions during the study.**\n\n**A. Videofluoroscopy with adjustment trials.** The clinician can vary bolus characteristics and test postural adjustments, such as a chin tuck, under fluoroscopy.\n**B. Bedside voice assessment.** Voice quality can raise suspicion of aspiration but cannot show bolus flow.\n**C. Observation of a meal.** A noninstrumental observation cannot rule out silent aspiration or show bolus flow through the pharynx.\n**D. Oral motor examination.** This is part of the bedside examination and does not display bolus flow.\n\nReference · Hazzard 8e, p. 448.",
+    "explanation": "A noninstrumental (bedside) assessment can only raise the suspicion of aspiration, through increased secretions or a wet, gurgly voice; because of silent aspiration, cough and throat clearing may be absent, so an instrumental assessment is often needed to rule aspiration out. Videofluoroscopy (the modified barium swallow) is the most commonly used instrumental study: it records the swallow in motion for replay, shows timing, range of motion and bolus flow, and lets the clinician vary bolus characteristics and test postural adjustments such as a chin tuck during the study. **Videofluoroscopy shows bolus flow and allows real-time trials of swallowing adjustments.**\n\nAfter stroke the patient has a wet voice after drinking but no cough: suspected silent aspiration, which a bedside examination cannot confirm. The team wants to see bolus flow and test adjustments, which only an instrumental study can do.\n\n**A. Videofluoroscopy with adjustment trials.** Right: under fluoroscopy the clinician changes volume and consistency and tries postures, seeing at once whether bolus direction and clearance improve; a wet, hoarse voice after drinking is a recognized indication.\n**B. Bedside voice assessment.** Voice quality after swallowing is part of the bedside examination and can raise suspicion, but it cannot show bolus flow or prove that an adjustment works.\n**C. Observation of a regular meal.** Observing a meal is the last element of the bedside examination; without imaging it cannot detect silent aspiration or show where the bolus goes.\n**D. Oral motor examination.** The oral motor examination (tongue, lips, jaw, palate, volitional cough) is part of the bedside assessment and does not display bolus flow through the pharynx.\n\nReference · Hazzard 8e, pp. 448–449, Table 31-7. Harrison 22e, p. 296. Stroke Rehabilitation Clinician Handbook, 2020, chapter 6, p. 10.",
     "ref": "Hazzard Ch 31 — DISORDERS OF SWALLOWING",
     "images": [],
     "topic": 42,
@@ -226106,34 +226106,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Videofluoroscopy with adjustment trials.** The clinician can vary bolus characteristics and test postural adjustments, such as a chin tuck, under fluoroscopy."
+          "body": ". Videofluoroscopy with adjustment trials.** Right: under fluoroscopy the clinician changes volume and consistency and tries postures, seeing at once whether bolus direction and clearance improve; a wet, hoarse voice after drinking is a recognized indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bedside voice assessment.** Voice quality can raise suspicion of aspiration but cannot show bolus flow."
+          "body": ". Bedside voice assessment.** Voice quality after swallowing is part of the bedside examination and can raise suspicion, but it cannot show bolus flow or prove that an adjustment works."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Observation of a meal.** A noninstrumental observation cannot rule out silent aspiration or show bolus flow through the pharynx."
+          "body": ". Observation of a regular meal.** Observing a meal is the last element of the bedside examination; without imaging it cannot detect silent aspiration or show where the bolus goes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral motor examination.** This is part of the bedside examination and does not display bolus flow."
+          "body": ". Oral motor examination.** The oral motor examination (tongue, lips, jaw, palate, volitional cough) is part of the bedside assessment and does not display bolus flow through the pharynx."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "A noninstrumental assessment can only increase the suspicion of aspiration, for example through a wet or gurgly voice quality. Because of diminished sensation, coughing and throat clearing may be absent in silent aspiration.\n\n**A videofluoroscopic swallowing study records the swallow in motion, shows bolus flow and allows trials of proposed interventions during the study.**\n"
+        "text": "A noninstrumental (bedside) assessment can only raise the suspicion of aspiration, through increased secretions or a wet, gurgly voice; because of silent aspiration, cough and throat clearing may be absent, so an instrumental assessment is often needed to rule aspiration out. Videofluoroscopy (the modified barium swallow) is the most commonly used instrumental study: it records the swallow in motion for replay, shows timing, range of motion and bolus flow, and lets the clinician vary bolus characteristics and test postural adjustments such as a chin tuck during the study. **Videofluoroscopy shows bolus flow and allows real-time trials of swallowing adjustments.**\n\nAfter stroke the patient has a wet voice after drinking but no cough: suspected silent aspiration, which a bedside examination cannot confirm. The team wants to see bolus flow and test adjustments, which only an instrumental study can do.\n"
       },
       {
         "options": [
@@ -226156,7 +226156,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 448."
+        "text": "\nReference · Hazzard 8e, pp. 448–449, Table 31-7. Harrison 22e, p. 296. Stroke Rehabilitation Clinician Handbook, 2020, chapter 6, p. 10."
       }
     ]
   },
@@ -242246,7 +242246,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Myasthenia gravis (MG) is an autoimmune disease of the neuromuscular junction, most often caused by antibodies against the acetylcholine receptor (AChR). It is suspected from weakness and fatigability in a typical distribution, without loss of tendon reflexes or sensory signs. Cranial muscles are involved early: diplopia and ptosis are common first symptoms, chewing weakness is most noticeable after prolonged effort or with tough foods like meat, and palate, tongue or pharyngeal weakness causes dysphagia; in about 85% the weakness becomes generalized. **Serum anti-AChR antibodies, found in about 85% of patients with myasthenia, are the first test: a positive result is virtually diagnostic, while a negative one does not exclude the disease.**\n\nShe lost weight because chewing and swallowing tire her, so she stopped eating meat, and she has diplopia on direct questioning: ocular and bulbar fatigable weakness, the myasthenic pattern. The antibody test comes first; if it is negative, MuSK antibodies (in up to 40% of AChR-negative generalized MG) and electrodiagnostic testing follow, and once MG is confirmed the chest is imaged by CT or MRI for thymoma.\n\n**A. PET-CT.** Weight loss might prompt a search for cancer, but whole-body metabolic imaging does not test the neuromuscular junction. Imaging in MG comes after the diagnosis: chest CT or MRI for thymoma, present in about 10% to 15% of patients.\n**B. EEG.** Electroencephalography records cortical electrical activity for suspected seizures or encephalopathy and says nothing about neuromuscular transmission; the electrical test for MG is repetitive nerve stimulation, which shows a decremental response.\n**C. Anti-acetylcholine receptor antibodies.** The test that matches the pattern: virtually diagnostic when positive. Sensitivity falls to about 50% when weakness is confined to the eye muscles, but she has bulbar weakness as well.\n**D. Anti-NMDA receptor antibodies.** They mark anti-NMDA receptor encephalitis, which usually affects young women and children and brings severe psychiatric symptoms, insomnia, memory loss, seizures, abnormal movements and decreased consciousness; nothing in her story suggests an encephalitis.\n\nTrap: weight loss in an older woman pulls toward a cancer search; the clue is why she eats less: chewing tires her and she sees double.\n\nReference · Harrison 22e, ch. 459, pp. 3626–3627, Table 459-1; ch. 99, p. 746.",
+    "explanation": "Myasthenia gravis (MG) is an autoimmune disease of the neuromuscular junction, most often caused by antibodies against the acetylcholine receptor (AChR). It is suspected from weakness and fatigability in a typical distribution, without loss of tendon reflexes or sensory signs. Cranial muscles are involved early: diplopia and ptosis are common first symptoms, chewing weakness is most noticeable after prolonged effort or with tough foods like meat, and palate, tongue or pharyngeal weakness causes dysphagia; in about 85% the weakness becomes generalized. **Serum anti-AChR antibodies, found in about 85% of patients with myasthenia, are the first test: a positive result is virtually diagnostic, while a negative one does not exclude the disease.**\n\nShe lost weight because chewing and swallowing tire her, so she stopped eating meat, and she has diplopia on direct questioning: ocular and bulbar fatigable weakness, the myasthenic pattern. The antibody test comes first; if it is negative, MuSK antibodies (in up to 40% of AChR-negative generalized MG) and electrodiagnostic testing follow, and once MG is confirmed the chest is imaged by CT or MRI for thymoma.\n\n**A. PET-CT.** Weight loss might prompt a search for cancer, but whole-body metabolic imaging does not test the neuromuscular junction. Imaging in MG comes after the diagnosis: chest CT or MRI for thymoma, present in about 10% to 15% of patients.\n**B. EEG.** Electroencephalography records cortical electrical activity for suspected seizures or encephalopathy and says nothing about neuromuscular transmission; the electrical test for MG is repetitive nerve stimulation, which shows a decremental response.\n**C. Anti-acetylcholine receptor antibodies.** The test that matches the pattern: virtually diagnostic when positive. Sensitivity falls to about 50% when weakness is confined to the eye muscles, but she has bulbar weakness as well.\n**D. Anti-NMDA receptor antibodies.** They mark anti-NMDA receptor encephalitis, which usually affects young women and children and brings severe psychiatric symptoms, insomnia, memory loss, seizures, abnormal movements and decreased consciousness; nothing in her story suggests an encephalitis.\n\nTrap: weight loss in an older woman pulls toward a cancer search; the clue is why she eats less: chewing tires her and she sees double.\n\nReference · Harrison 22e, ch. 459, pp. 3626–3628, Table 459-1; ch. 99, p. 746.",
     "ref": "Harrison · ch. 448 · pp. 3510-3511",
     "images": [],
     "topic": 42,
@@ -242313,7 +242313,7 @@
         ]
       },
       {
-        "text": "\nTrap: weight loss in an older woman pulls toward a cancer search; the clue is why she eats less: chewing tires her and she sees double.\n\nReference · Harrison 22e, ch. 459, pp. 3626–3627, Table 459-1; ch. 99, p. 746."
+        "text": "\nTrap: weight loss in an older woman pulls toward a cancer search; the clue is why she eats less: chewing tires her and she sees double.\n\nReference · Harrison 22e, ch. 459, pp. 3626–3628, Table 459-1; ch. 99, p. 746."
       }
     ]
   },

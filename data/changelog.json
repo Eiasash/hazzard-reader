@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v520",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Respiratory System and Selected Pulmonary Disorders; Hypertension; Prevention and Screening; Disorders of Swallowing"
+      ]
+    },
+    {
       "version": "v519",
       "date": "2026-12-08",
       "changes": [
