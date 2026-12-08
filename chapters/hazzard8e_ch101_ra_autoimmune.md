@@ -156,7 +156,7 @@ Radiographic joint examination is an integral part of the evaluation of patients
 
 ![Figure 101-3](hazzard8e_ch101_figure101-3.webp)
 
-> *FIGURE 101-3. Radiographic changes of rheumatoid arthritis. **(A)** An x-ray of the cervical spine in the flexed position showing severe atlantoaxial joint subluxation in a patient with chronic rheumatoid arthritis, with _arrows_ highlighting the abnormal distance between the posterior surface of the anterior arch of the atlas and the anterior surface of the odontoid process. _Arrowhead_ points to the erosion on the surface of C5. **(B)** Early erosive changes in the metacarpal phalangeal joints affecting the “bare area” of the bone not protected by cartilage. **(C)** Bilateral hand x-ray with advanced rheumatoid arthritis. Some of the features include juxta-articular osteoporosis, collapse of the carpal bones, radial deviation of the radiocarpal joint of the wrist ( _arrows_ ), and erosion and destruction of metacarpal phalangeal joints ( _arrowheads_ ). Note also the symmetric nature of the disease. (Reproduced with permission from Curtis Hayes, MD, University of Michigan.)*
+> *FIGURE 101-3. Radiographic changes of rheumatoid arthritis. **(A)** An x-ray of the cervical spine in the flexed position showing severe atlantoaxial joint subluxation in a patient with chronic rheumatoid arthritis, with _arrows_ highlighting the abnormal distance between the posterior surface of the anterior arch of the atlas and the anterior surface of the odontoid process. _Arrowhead_ points to the erosion on the surface of C5. **(B)** Early erosive changes in the metacarpal phalangeal joints affecting the “bare area” of the bone not protected by cartilage. **(C)** Bilateral hand x-ray with advanced rheumatoid arthritis. Some of the features include juxta-articular osteoporosis, collapse of the carpal bones, radial deviation of the radiocarpal joint of the wrist (_arrows_), and erosion and destruction of metacarpal phalangeal joints (_arrowheads_). Note also the symmetric nature of the disease. (Reproduced with permission from Curtis Hayes, MD, University of Michigan.)*
 
 Because of the limitation of clinical examination in detecting subtle signs of inflammation, peripheral joint ultrasound and magnetic resonance imaging have been increasingly used for detecting early or mild synovitis. The majority of patients with treated disease and considered by their physicians to be in remission continue to have evidence of active synovitis in advanced imaging such as ultrasound and magnetic resonance imaging. The unanswered question is whether more aggressive treatments of patient with clinically inactive disease but imaging evidence of ongoing synovitis affect patient outcomes such as overtreatment (and drug side effects), and long-term disability. Moreover, older patients with RA have additional facets that need to be taken into consideration, such as a more limited lifespan and greater infection risk with immunosuppression. Although embraced by many rheumatologists, the utility of these sensitive imaging modalities in clinical practice remains incompletely defined. The ACR “Choosing Wisely” recommendations recommend that MRI of the peripheral joints should not be used to routinely monitor
 
@@ -346,7 +346,7 @@ Systemic lupus erythematosus (SLE) is a prototypic autoimmune disease that predo
 
 ![Figure 101-4](hazzard8e_ch101_figure101-4.webp)
 
-> *FIGURE 101-4. Age-specific annual incidence ( **A** ) and prevalence ( **B** ) rates (per 100,000 persons) of systemic lupus erythematosus in southeastern Michigan, United States, 2002–2004 (Reproduced with permission from Somers EC, Thomas SL, Smeeth L, et al. Incidence of systemic lupus erythematosus in the United Kingdom, 1990–1999. _Arthritis Rheum_ . 2007;57[4]:612–618.)* *[sic — wrong source citation in caption: Figure 101-4 plots southeastern Michigan 2002–2004 data from Somers EC, Marder W, Cagnoli P, et al., Arthritis Rheumatol 2014;66(2):369–378 (listed in Further Reading, p. 1628), not the 2007 UK GPRD paper.]*
+> *FIGURE 101-4. Age-specific annual incidence ( **A** ) and prevalence ( **B** ) rates (per 100,000 persons) of systemic lupus erythematosus in southeastern Michigan, United States, 2002–2004 (Reproduced with permission from Somers EC, Thomas SL, Smeeth L, et al. Incidence of systemic lupus erythematosus in the United Kingdom, 1990–1999. _Arthritis Rheum_. 2007;57[4]:612–618.)* *[sic — wrong source citation in caption: Figure 101-4 plots southeastern Michigan 2002–2004 data from Somers EC, Marder W, Cagnoli P, et al., Arthritis Rheumatol 2014;66(2):369–378 (listed in Further Reading, p. 1628), not the 2007 UK GPRD paper.]*
 
 ### Diagnosis
 
@@ -578,28 +578,28 @@ _Data from Curtis JR, Johnson SR, Anthony DD, et al. American College of Rheumat
 
 ## Further Reading
 
-- 2010 Rheumatoid Arthritis Classification Criteria: An American College of Rheumatology/European League Against Rheumatism Collaborative Initiative. _Arthritis Rheum_ . 2010;62:2569–2581.
+- 2010 Rheumatoid Arthritis Classification Criteria: An American College of Rheumatology/European League Against Rheumatism Collaborative Initiative. _Arthritis Rheum_. 2010;62:2569–2581.
 
 - American College of Rheumatology COVID-19 Vaccine Clinical Guidance Summary for Patients with Rheumatic and Musculoskeletal Disease (updated April 28, 2021), https://www.rheumatology.org/Portals/0/Files/COVID-19-Vaccine-Clinical-Guidance-Rheumatic-Diseases-Summary.pdf.
 
-- Cappelli LC, Gutierrez AK, Bingham CO, et al. Rheumatic and musculoskeletal immune-related adverse vents due to immune checkpoint inhibitors: a systematic review of the literature. _Arthritis Care Res_ . 2017;69:1751–1763.
+- Cappelli LC, Gutierrez AK, Bingham CO, et al. Rheumatic and musculoskeletal immune-related adverse vents due to immune checkpoint inhibitors: a systematic review of the literature. _Arthritis Care Res_. 2017;69:1751–1763.
 
-- Fraenkel L, Bathon JM, England BR, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. _Arthritis Care Res_ . 2021;73(7): 924–939.
+- Fraenkel L, Bathon JM, England BR, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. _Arthritis Care Res_. 2021;73(7): 924–939.
 
 - Furer V, Rondaan C, Heijstek MW, et al. 2019 update of EULAR recommendations for vaccination in adult patients with autoimmune inflammatory rheumatic diseases. Ann Rheum Dis. 2020;79:39–52.
 
-- George MD, Baker JF, Winthrop K, et al. Risk for serious infection with low-dose glucocorticoids in patients with rheumatoid arthritis: a cohort study. _Ann Intern Med_ . 2020;173:870–878.
+- George MD, Baker JF, Winthrop K, et al. Risk for serious infection with low-dose glucocorticoids in patients with rheumatoid arthritis: a cohort study. _Ann Intern Med_. 2020;173:870–878.
 
-- Kammer GM, Mishra N. Systemic lupus erythematosus in the elderly. _Rheum Dis Clin North Am_ . 2000;266: 475–492.
+- Kammer GM, Mishra N. Systemic lupus erythematosus in the elderly. _Rheum Dis Clin North Am_. 2000;266: 475–492.
 
 - Manasson J, Blank RB, Scher JU. The microbiome in rheumatology: where are we and where should we go? _Ann Rheum Dis._ 2020;79:727–733.
 
-- Mohan C, Putterman C. Genetics and pathogenesis of systemic lupus erythematosus and lupus nephritis. _Nat Rev Nephrol_ . 2015;11(6):329–341.
+- Mohan C, Putterman C. Genetics and pathogenesis of systemic lupus erythematosus and lupus nephritis. _Nat Rev Nephrol_. 2015;11(6):329–341.
 
-- Ranganath VK, Maranian P, Elashoff DA, et al. Comorbidities are associated with poorer outcomes in community patients with rheumatoid arthritis. _Rheumatology_ . 2013;52:1809–1817.
+- Ranganath VK, Maranian P, Elashoff DA, et al. Comorbidities are associated with poorer outcomes in community patients with rheumatoid arthritis. _Rheumatology_. 2013;52:1809–1817.
 
-- Somers EC, Marder W, Cagnoli P, et al. Population-based incidence and prevalence of systemic lupus erythematosus: the Michigan Lupus Epidemiology and Surveillance program. _Arthritis Rheumatol_ . 2014;66(2):369–378.
+- Somers EC, Marder W, Cagnoli P, et al. Population-based incidence and prevalence of systemic lupus erythematosus: the Michigan Lupus Epidemiology and Surveillance program. _Arthritis Rheumatol_. 2014;66(2):369–378.
 
-- Vivino FB, Carsons SE, Foulks G, et al. New treatment guidelines for Sjögren’s disease. _Rheum Dis Clin North Am_ . 2016;42(3):531–551.
+- Vivino FB, Carsons SE, Foulks G, et al. New treatment guidelines for Sjögren’s disease. _Rheum Dis Clin North Am_. 2016;42(3):531–551.
 
-- Yung RL, Richardson BC. Drug-induced rheumatic syndromes. _Bull Rheum Dis_ . 2002;51(4):1–5.
+- Yung RL, Richardson BC. Drug-induced rheumatic syndromes. _Bull Rheum Dis_. 2002;51(4):1–5.
