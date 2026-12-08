@@ -128,6 +128,14 @@ window.HazzardPrivateBank = (() => {
   let bankTopics = null, extraTopics = [];
   const bankTopicList = () => bankTopics ||= fetch('data/mcq/topics.json').then(r => r.json()).catch(() => []);
   const topicName = rec => rec.bankTopic || 'Harrison: ' + (rec.topic || 'Other');
+  // Bank id of an imported question: its pack and its own id together (two packs' "q1" stay apart), in the one
+  // shape the bank's stores accept. Same pack and id -> same bank id on every load and device.
+  function bankId(pack, id) {
+    const text = pack + '|' + id;
+    let a = 0x811c9dc5, b = 0x9747b28c;
+    for (let i = 0; i < text.length; i++) { const c = text.charCodeAt(i); a = Math.imul(a ^ c, 0x01000193); b = Math.imul(b ^ c, 0x5bd1e995); b ^= b >>> 15; }
+    return 'pq-' + (a >>> 0).toString(16).padStart(8, '0') + (b >>> 0).toString(16).padStart(8, '0');
+  }
   async function questions() {
     const data = await load();
     if (!data.questions.length) return [];
@@ -138,7 +146,7 @@ window.HazzardPrivateBank = (() => {
     const items = data.questions.map(rec => {
       const topic = indexOf(topicName(rec)), wrap = value => MARK + rec.pack + MARK + strip(value);
       const label = LABELS[rec.pack] || (data.packs.find(p => p.id === rec.pack)?.title || 'Private pack question');
-      return {id: rec.id, kind: 'practice', privatePack: rec.pack, t: label, sourceLine: rec.sourceLine || label,
+      return {id: bankId(rec.pack, rec.id), packQuestionId: rec.id, kind: 'practice', privatePack: rec.pack, t: label, sourceLine: rec.sourceLine || label,
         source: 'private-pack', topic, topics: [topic], ...(rec.hazzardChapter ? {chapter: rec.hazzardChapter} : {}),
         q: wrap(rec.stem), o: rec.options.map(wrap), c: rec.answer, accepted: [rec.answer],
         explanation: wrap(rec.explanation), mockEligible: false, harrisonChapters: rec.chapters || []};
