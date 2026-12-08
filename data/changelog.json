@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v538",
+      "version": "v539",
       "date": "2026-12-08",
       "changes": [
         "Study pages, Quick revision, and Key numbers updated to the v2 format: Diabetes Mellitus, Medication Prescribing and De-Prescribing, Heart Failure, Decision Making and Advance Care Planning, and Community-Based Long-Term Services and Support"
+      ]
+    },
+    {
+      "version": "v538",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages and Quick revision rewritten into one fluid teaching flow: Biology of Aging and Longevity; Kidney Diseases; Hip Fractures; Perioperative Care: Evaluation and Management; Osteoporosis; Sleep Disorders"
       ]
     },
     {

@@ -10393,45 +10393,6 @@
     "page": 1462
   },
   {
-    "id": "ch44-study-recall-1",
-    "chapter": "44",
-    "front": "What AHI value alone is diagnostic of SDB, and what value defines severe disease?",
-    "back": "AHI greater than 15/hour, or greater than 5/hour with significant symptoms or related comorbidities. An AHI greater than 30/hour generally indicates severe SDB (p645). Current practice (not the book): OSA is diagnosed at 15 or more/hour, or 5 or more/hour with symptoms or comorbidities; severe OSA is 30 or more/hour (Harrison 22e, pp2277, 2280).",
-    "questionIds": [],
-    "recallKeys": [
-      "44s:recall-1"
-    ],
-    "fromRecall": true,
-    "anchor": "p645",
-    "page": 645
-  },
-  {
-    "id": "ch44-study-recall-5",
-    "chapter": "44",
-    "front": "Below which ejection fraction (EF) does Hazzard generally advise against ASV for central sleep apnea in heart failure?",
-    "back": "Hazzard reports greater mortality with adaptive servo-ventilation (ASV) for central sleep apnea in heart failure with an ejection fraction below 45% and generally advises against ASV in this group (p649). Current practice (not the book): SERVE-HF enrolled patients with LVEF ≤45% in symptomatic chronic heart failure with predominantly central sleep apnea. SERVE-HF found higher mortality with its ASV device in this population. The AASM limits consideration of ASV for central apnea in HFrEF to experienced centers with shared decision-making and close follow-up. AASM 2025, recommendation 4",
-    "questionIds": [],
-    "recallKeys": [
-      "44s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p649",
-    "page": 649
-  },
-  {
-    "id": "ch44-study-recall-8",
-    "chapter": "44",
-    "front": "What is \"augmentation\" in RLS pharmacotherapy, and how often does it occur per year on long-acting dopamine agonists?",
-    "back": "Augmentation is worsening of restless legs syndrome with earlier symptom onset, increased intensity, or spread to the arms or trunk; it occurs in an estimated 2% to 15% of patients per year on long-acting dopamine agonists and is more likely with higher doses and longer duration (p652).",
-    "questionIds": [],
-    "recallKeys": [
-      "44s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p652",
-    "page": 652
-  },
-  {
     "id": "ch46-study-recall-12",
     "chapter": "46",
     "front": "What percentage of Stage 2 pressure injuries heal within 60 days, compared to Stage 3/4?",
@@ -10664,32 +10625,6 @@
     "fromRecall": true,
     "anchor": "p671",
     "page": 671
-  },
-  {
-    "id": "ch51-study-recall-3",
-    "chapter": "51",
-    "front": "What proportion of women and men will suffer a hip fracture by age 90, and what is the lifetime vertebral fracture risk?",
-    "back": "One-third of women and one-sixth of men will have a hip fracture by age 90; lifetime vertebral fracture risk is about 12% and similar in both sexes (p760).",
-    "questionIds": [],
-    "recallKeys": [
-      "51s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p760",
-    "page": 760
-  },
-  {
-    "id": "ch51-study-recall-4",
-    "chapter": "51",
-    "front": "What is a major limitation of the FRAX tool, and which tool addresses it?",
-    "back": "FRAX does not include falls as a risk factor, which can underestimate risk in frequent fallers; the Garvan tool includes a history of previous falls and reports risk at both 5 and 10 years (p770).",
-    "questionIds": [],
-    "recallKeys": [
-      "51s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p770",
-    "page": 770
   },
   {
     "id": "ch52-study-recall-1",
@@ -12051,45 +11986,6 @@
     "page": 1206
   },
   {
-    "id": "ch83-study-recall-5",
-    "chapter": "83",
-    "front": "How is AKI classified by urine output, and which category has the best prognosis?",
-    "back": "Acute kidney injury is classified as nonoliguric (400 mL/day or more), oliguric (100 to below 400 mL/day), and anuric (below 100 mL/day); Harrison 22e (p. 2380) defines oliguria as below 400 mL/24 h, and the book prints nonoliguric as \"> 400\" and oliguric as \"100–400\"; nonoliguric AKI carries the better prognosis (p1280).",
-    "questionIds": [],
-    "recallKeys": [
-      "83s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1280",
-    "page": 1280
-  },
-  {
-    "id": "ch83-study-recall-10",
-    "chapter": "83",
-    "front": "What proportion of older patients with acute interstitial nephritis recover partially or completely within 6 months, and what is the single most important management step?",
-    "back": "About 80%; the most important step is stopping the offending drug (p1287).",
-    "questionIds": [],
-    "recallKeys": [
-      "83s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1287",
-    "page": 1287
-  },
-  {
-    "id": "ch83-study-recall-13",
-    "chapter": "83",
-    "front": "Around what GFR does renal anemia typically develop, and what type of anemia is it?",
-    "back": "Around GFR 35 mL/min; a normochromic, normocytic anemia due to inadequate erythropoietin production (p1294).",
-    "questionIds": [],
-    "recallKeys": [
-      "83s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1294",
-    "page": 1294
-  },
-  {
     "id": "ch88-study-recall-1",
     "chapter": "88",
     "front": "What two summary statistics from the National Cancer Institute establish cancer as a disease of aging?",
@@ -12485,45 +12381,6 @@
     "page": 214
   },
   {
-    "id": "ch27-study-recall-2",
-    "chapter": "27",
-    "front": "What weight-loss thresholds prompt further nutritional evaluation?",
-    "back": "More than 10% over 6 months or more than 5% over 1 month before surgery; screen even patients with obesity (p373).",
-    "questionIds": [],
-    "recallKeys": [
-      "27s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p373",
-    "page": 373
-  },
-  {
-    "id": "ch27-study-recall-14",
-    "chapter": "27",
-    "front": "After DVT/PE, how long should elective surgery ideally wait, and when does the discussed warfarin bridging pathway apply?",
-    "back": "Elective surgery should ideally wait at least 3 months after a deep vein thrombosis or pulmonary embolism. If delay is impossible, the book describes low-molecular-weight heparin bridging while the INR is below 2.0, stopped 24 hours before surgery and considered again 24 to 48 hours afterward according to procedure, bleeding, and thrombotic risks (p380).",
-    "questionIds": [],
-    "recallKeys": [
-      "27s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p380",
-    "page": 380
-  },
-  {
-    "id": "ch27-study-recall-12",
-    "chapter": "27",
-    "front": "Does off-pump bypass eliminate later cognitive decline?",
-    "back": "No. The chapter reports that off-pump bypass seems to have lower short-term cognitive decline than on-pump bypass (21% compared with 29%), but similar decline at 6 months (31% compared with 38%). Cognitive risk belongs in decisions about nonemergency surgery in patients with dementia (p380).",
-    "questionIds": [],
-    "recallKeys": [
-      "27s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p380",
-    "page": 380
-  },
-  {
     "id": "ch49-study-recall-2",
     "chapter": "49",
     "front": "Under the chapter's EWGSOP2 approach, what comes first, what confirms muscle involvement, and what indicates severity?",
@@ -12718,32 +12575,6 @@
     "fromRecall": true,
     "anchor": "p1271",
     "page": 1271
-  },
-  {
-    "id": "ch53-study-recall-7",
-    "chapter": "53",
-    "front": "Is nonsurgical care excluded for every hip fracture?",
-    "back": "No. It may be considered for selected patients, including those with very high surgical risk, very short life expectancy, or advanced dementia with contractures; prior function and goals matter (p797).",
-    "questionIds": [],
-    "recallKeys": [
-      "53s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p797",
-    "page": 797
-  },
-  {
-    "id": "ch53-study-recall-12",
-    "chapter": "53",
-    "front": "What nonmedical factors can determine safe discharge home?",
-    "back": "Home layout, social support, caregiver availability and resources, alongside mobility and self-care ability; a home assessment by therapy staff supplies essential information (p798).",
-    "questionIds": [],
-    "recallKeys": [
-      "53s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p798",
-    "page": 798
   },
   {
     "id": "ch92-study-recall-1",
@@ -19469,45 +19300,6 @@
     "page": 849
   },
   {
-    "id": "ch1-study-5",
-    "chapter": "1",
-    "front": "What did primate studies show, and where did they disagree?",
-    "back": "Reduced intake could delay several indices of aging or disease; studies differed on whether lifespan increased (p6).",
-    "questionIds": [],
-    "recallKeys": [
-      "1s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p6",
-    "page": 6
-  },
-  {
-    "id": "ch1-study-10",
-    "chapter": "1",
-    "front": "Why does antioxidant activity alone fail to establish an anti-aging treatment?",
-    "back": "Damage and stress responses involve multiple pathways; antioxidant administration to mice or people does not extend lifespan (and may in some circumstances increase mortality), and most mouse strains with increased ROS defenses do not live longer, with the exception of mitochondrial catalase overexpression (p12–13).",
-    "questionIds": [],
-    "recallKeys": [
-      "1s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p12",
-    "page": 12
-  },
-  {
-    "id": "ch1-study-15",
-    "chapter": "1",
-    "front": "Why do progeroid syndromes provide incomplete models of normal aging?",
-    "back": "They reproduce selected changes, while other features of normal aging are absent or differ (p20).",
-    "questionIds": [],
-    "recallKeys": [
-      "1s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p20",
-    "page": 20
-  },
-  {
     "id": "ch40-study-1",
     "chapter": "40",
     "front": "What is the central geroscience hypothesis?",
@@ -24043,6 +23835,1176 @@
     "fromRecall": true,
     "anchor": "p949",
     "page": 949
+  },
+  {
+    "id": "ch44-study-recall-1",
+    "chapter": "44",
+    "front": "What AHI value alone is diagnostic of SDB, and what value defines severe disease?",
+    "back": "In Hazzard, sleep-disordered breathing is diagnosed at an apnea-hypopnea index (AHI) greater than 15 events/hour alone, or greater than 5 events/hour with significant symptoms or related comorbidities; an AHI greater than 30 events/hour generally indicates severe disease (p645). Current practice (not the book): adult OSA is diagnosed at 15 or more events/hour, or 5 or more events/hour with symptoms or comorbidities; severe OSA is 30 or more events/hour (Harrison 22e, pp. 2277, 2280).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p645",
+    "page": 645
+  },
+  {
+    "id": "ch44-study-recall-2",
+    "chapter": "44",
+    "front": "Which sleep architecture changes occur with normal aging, and what happens to daytime nap propensity in healthy older adults?",
+    "back": "Normal aging brings longer sleep latency, more fragmented sleep with higher wake after sleep onset (WASO), lower sleep efficiency, and declining N3 (slow-wave) sleep from early adulthood—more prominently in men (and N3 may be absent; Harrison 22e, p. 210)—while whether REM sleep changes is less clear (p643–644). Healthy older adults actually have a lower propensity to fall asleep at nap opportunities, whereas daytime naps are associated with comorbidities such as depression, pain, and nocturia (p643–644).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p643",
+    "page": 643
+  },
+  {
+    "id": "ch44-study-recall-3",
+    "chapter": "44",
+    "front": "How can OSA present atypically in older adults, what exam cut-offs predict SDB, and why does a negative home sleep apnea test not rule out OSA?",
+    "back": "Older adults may present with nocturia, morning headaches, insomnia, nocturnal confusion, or daytime cognitive and mood changes rather than classic snoring and obesity (p646). Neck circumference greater than 43 cm in men or greater than 41 cm in women and Friedman palate positions III and IV predict OSA risk, though neck size and BMI are less predictive in older adults (p647). A negative home sleep apnea test does not exclude OSA because it usually does not measure sleep directly (the patient may not have slept or data may be technically inadequate); attended in-laboratory polysomnography is the gold standard (p647–649).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p646",
+    "page": 646
+  },
+  {
+    "id": "ch44-study-recall-4",
+    "chapter": "44",
+    "front": "What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is 1-year adherence, and what pharmacotherapy is now approved for OSA with obesity?",
+    "back": "Positive airway pressure (CPAP, typically 5 to 20 cm H2O) is first-line therapy; mild-to-moderate dementia is not a contraindication, and observational studies show CPAP is well tolerated above age 80 (p649). An estimated 50% to 70% of adults remain adherent at 1 year, improved by early follow-up, education, humidification, interface comfort, expiratory pressure relief, and desensitization (p649). Hazzard notes no drug is approved for SDB itself (only modafinil/armodafinil for residual sleepiness; p650); current practice (not the book): once-weekly tirzepatide (with diet and physical activity) is FDA-approved for moderate-to-severe OSA in adults with obesity (SURMOUNT-OSA, 2024; Zepbound label, 2026).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p649",
+    "page": 649
+  },
+  {
+    "id": "ch44-study-recall-5",
+    "chapter": "44",
+    "front": "Below which ejection fraction (EF) does Hazzard generally advise against ASV for central sleep apnea in heart failure?",
+    "back": "Hazzard reports greater mortality with adaptive servo-ventilation (ASV) for central sleep apnea in heart failure with an ejection fraction below 45% and generally advises against ASV in this group (p649). Current practice (not the book): SERVE-HF enrolled patients with symptomatic chronic heart failure, LVEF 45% or less, and predominantly central sleep apnea and found higher all-cause and cardiovascular mortality with ASV; the 2025 AASM central sleep apnea guideline limits consideration of ASV in HFrEF to experienced centers with shared decision-making and close monitoring and follow-up (SERVE-HF, 2015; AASM 2025).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p649",
+    "page": 649
+  },
+  {
+    "id": "ch44-study-recall-6",
+    "chapter": "44",
+    "front": "How do restless legs syndrome (RLS) and periodic limb movement disorder (PLMD) differ in timing and diagnosis?",
+    "back": "RLS is an urge to move the legs while awake—worsened by rest, relieved by movement, and worst in the evening or night—and is a purely clinical diagnosis with no objective test (nighttime onset and movement relief distinguish it from peripheral neuropathy) (p651–652). PLMD involves stereotyped limb flexions during sleep and is a diagnosis of exclusion requiring polysomnography with limb leads showing at least 15 PLMS/hour in Hazzard (current practice: more than 15/hour, AASM 2025) plus clinically significant sleep disturbance after excluding RLS, untreated OSA, RBD, and narcolepsy (p651–652).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p651",
+    "page": 651
+  },
+  {
+    "id": "ch44-study-recall-7",
+    "chapter": "44",
+    "front": "What iron threshold guides RLS supplementation, which drug class is now favored first-line, and is magnesium a recommended treatment?",
+    "back": "Hazzard advises checking serum ferritin and giving iron if ferritin is below 75 µg/L (p652); current practice (AASM 2025) checks ferritin and transferrin saturation and suggests oral or IV iron at ferritin ≤75 µg/L or transferrin saturation <20%, and IV iron only at ferritin 75–100 µg/L. Hazzard notes recent guidelines favor limiting dopamine agonists and considering α2δ calcium channel ligands (gabapentin enacarbil, gabapentin, pregabalin) first-line—which AASM 2025 strongly recommends while conditionally suggesting against standard use of dopamine agonists and levodopa (p652–653). Magnesium is not listed among RLS drugs (p653).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p652",
+    "page": 652
+  },
+  {
+    "id": "ch44-study-recall-8",
+    "chapter": "44",
+    "front": "What is \"augmentation\" in RLS pharmacotherapy, and how often does it occur per year on long-acting dopamine agonists?",
+    "back": "Augmentation is worsening of restless legs syndrome with earlier daily symptom onset, increased intensity, or spread to the arms or trunk; it is much more frequent with carbidopa/levodopa and occurs in an estimated 2% to 15% of patients per year on long-acting dopamine agonists, rising with higher doses and longer duration (p652).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p652",
+    "page": 652
+  },
+  {
+    "id": "ch44-study-recall-9",
+    "chapter": "44",
+    "front": "What confirms a diagnosis of REM sleep behavior disorder (RBD), when in the night does it appear, and what is its long-term neurodegenerative risk?",
+    "back": "Diagnosis requires REM sleep without atonia on attended in-laboratory polysomnography plus dream-enactment behavior (p654–655). Because it arises from REM sleep, RBD typically begins at least 90 minutes after sleep onset and later in the night (p654). In longitudinal cohorts, up to 90% of patients presenting with isolated RBD developed an α-synucleinopathy (Parkinson disease, dementia with Lewy bodies, or multiple system atrophy) over 10 to 15 years (Harrison 22e, p. 218: half within 12 years, >90% by 25 years); hyposmia and constipation are other early signs (p654).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p654",
+    "page": 654
+  },
+  {
+    "id": "ch44-study-recall-10",
+    "chapter": "44",
+    "front": "What is the first-line pharmacologic and nonpharmacologic management of RBD in older adults, and which antidepressant is the exception among RBD precipitants?",
+    "back": "Bedroom safety comes first (separate sleeping if needed, removing sharp furniture/objects and weapons, mattress on the floor after falls, bed-exit alarms) (p655). Melatonin is the primary first-choice drug in most older adults because avoiding benzodiazepines is preferable, and in a retrospective study only melatonin was associated with fewer injuries and falls (current practice: AASM 2023 conditionally supports immediate-release melatonin 3–15 mg, whereas prolonged-release melatonin lacks sufficient evidence) (p655). SSRIs, venlafaxine, mirtazapine, and other antidepressants precipitate RBD except bupropion—consider tapering them or switching to bupropion (p655).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p655",
+    "page": 655
+  },
+  {
+    "id": "ch44-study-recall-11",
+    "chapter": "44",
+    "front": "How do NREM parasomnias differ from RBD, and how is bright light timed in circadian phase disorders?",
+    "back": "NREM parasomnias (sleepwalking, confusional arousals, sleep terrors) occur in the first part of the night with difficulty arousing and no recall of the event or dream imagery, rarely starting de novo in old age unless triggered by Z-drugs (p655). In circadian rhythm disorders, morning bright light advances the clock (for delayed sleep-wake phase disorder), whereas evening bright light delays it (for advanced sleep-wake phase disorder: sunglasses in the morning, late afternoons outdoors without sunglasses) (p657).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p655",
+    "page": 655
+  },
+  {
+    "id": "ch44-study-recall-12",
+    "chapter": "44",
+    "front": "Is polysomnography needed to diagnose insomnia, and which antihypertensive drug classes are listed as alerting in Hazzard?",
+    "back": "Polysomnography is not necessary to evaluate insomnia; obtain a sleep study only if a comorbid sleep disorder such as OSA is suspected, and use a 1- to 2-week sleep diary (with actigraphy if doubtful) (p658). In Table 44-3, β-blockers and calcium channel blockers appear in the alerting column (alongside alcohol/nicotine, CNS stimulants, thyroid hormones, bronchodilators, and corticosteroids), whereas antihypertensives generally appear in the sedating column (p658).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p658",
+    "page": 658
+  },
+  {
+    "id": "ch44-study-recall-13",
+    "chapter": "44",
+    "front": "What is first-line treatment for chronic insomnia in older adults, and what are the exact time rules for stimulus control and sleep restriction?",
+    "back": "Cognitive behavioral therapy for insomnia (CBT-I)—combining sleep hygiene, stimulus control, sleep restriction, and cognitive therapy—is first-line for all adults; sleep hygiene alone is not generally effective for chronic insomnia (p659, p661). In stimulus control, get out of bed if unable to fall asleep within about 20 minutes (p662). In sleep restriction, start with time in bed equal to diary-measured average sleep time plus 15 minutes (fixed rise time, no naps), and advance bedtime by 15 minutes once sleep efficiency reaches 80% to 85% until reaching roughly 8 hours (p662).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p659",
+    "page": 659
+  },
+  {
+    "id": "ch44-study-recall-14",
+    "chapter": "44",
+    "front": "How should long-term hypnotic use with falls be managed, and which short-term medications are potentially safer if CBT-I fails?",
+    "back": "In a patient taking a nightly benzodiazepine for years with falls, do not stop abruptly (withdrawal/rebound insomnia) and do not simply switch hypnotics: agree on an individualized gradual taper supported by CBT-I (p659–662; Joint tapering guideline, 2025). Beers 2023 strongly avoids benzodiazepines, Z-drugs (minimal latency/duration gain with delirium, falls, and fractures), first-generation antihistamines, doxepin >6 mg/day, barbiturates, and ≥3 CNS-active drugs; if CBT-I fails, AGS Alternatives 2025 identifies short-term low-dose doxepin (≤6 mg), dual orexin receptor antagonists (daridorexant, lemborexant, suvorexant), or ramelteon as potentially safer options, with insufficient evidence for trazodone, mirtazapine, or melatonin (p659–661).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p659",
+    "page": 659
+  },
+  {
+    "id": "ch44-study-recall-15",
+    "chapter": "44",
+    "front": "What are the most promising approaches and key sleep-hygiene rules for disturbed sleep in nursing-home residents with dementia?",
+    "back": "Most insomnia drugs are relatively contraindicated in significant dementia and formal CBT-I is often impractical, though caregiver-delivered behavioral programs exist and CPAP can still succeed in mild-to-moderate dementia (p663). Nursing-home rules include limiting daytime time in bed, limiting naps to 1 hour once daily in the early afternoon, regular sleep-wake and meal schedules, avoiding caffeine, dark quiet nights, and brightly lit daytime environments; recent data suggest the most promising approaches are increased daytime light exposure, nighttime melatonin, and acupressure (p663).",
+    "questionIds": [],
+    "recallKeys": [
+      "44s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p663",
+    "page": 663
+  },
+  {
+    "id": "ch51-study-recall-1",
+    "chapter": "51",
+    "front": "How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?",
+    "back": "Normal is a T-score of −1.0 or higher, osteopenia (low bone mass) is below −1.0 and above −2.5, osteoporosis is −2.5 or lower, and severe (established) osteoporosis is −2.5 or lower plus a fragility fracture. Older adults are classified by the young-adult-referenced T-score rather than the age-matched Z-score (Harrison 22e, p3297), yet more than 50% of all hip fractures occur at T-scores better than −2.5 (pp759–760).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p759",
+    "page": 759
+  },
+  {
+    "id": "ch51-study-recall-2",
+    "chapter": "51",
+    "front": "How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?",
+    "back": "Osteoclastic resorption lasts about 30 days in cortical bone and 43 days in trabecular bone, and one coupled basic multicellular unit remodeling cycle lasts 6 to 9 months (pp762–763). RANKL activates RANK to drive osteoclast differentiation and survival, osteoprotegerin (OPG) acts as a decoy receptor blocking RANKL (p764), and osteocyte-secreted sclerostin and Dickkopf-1 inhibit Wnt signaling and osteoblast formation—effects suppressed by mechanical loading (p763).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p762",
+    "page": 762
+  },
+  {
+    "id": "ch51-study-recall-3",
+    "chapter": "51",
+    "front": "What proportion of women and men will suffer a hip fracture by age 90, and what is the lifetime vertebral fracture risk?",
+    "back": "One-third of women and one-sixth of men will have a hip fracture by age 90; lifetime vertebral fracture risk is about 12% and similar in both sexes (p760).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p760",
+    "page": 760
+  },
+  {
+    "id": "ch51-study-recall-4",
+    "chapter": "51",
+    "front": "What is a major limitation of the FRAX tool, and which tool addresses it?",
+    "back": "FRAX does not include falls as a risk factor, which can underestimate risk in frequent fallers; the Garvan tool includes a history of previous falls and reports risk at both 5 and 10 years (p770). (Current practice: FRAXplus also adjusts FRAX for falls in the prior year.)",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p770",
+    "page": 770
+  },
+  {
+    "id": "ch51-study-recall-5",
+    "chapter": "51",
+    "front": "Which fragility fractures trigger osteoporosis pharmacotherapy without requiring a DXA scan first, and what is the first-year repeat fracture risk?",
+    "back": "Hazzard lists fragility fractures of the wrist, vertebrae, or hip as sufficient to start approved therapy without waiting for BMD testing (with baseline DXA helpful for monitoring), and cites an overall 20% first-year repeat fracture risk (p768). Current BHOF (2022) guidance treats hip or vertebral fractures regardless of BMD, and treats proximal humerus, pelvis, or distal forearm fractures when osteopenia is present.",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p768",
+    "page": 768
+  },
+  {
+    "id": "ch51-study-recall-6",
+    "chapter": "51",
+    "front": "When should secondary causes of osteoporosis be investigated, and what are the diagnostic tests for hyperthyroidism, primary hyperparathyroidism, multiple myeloma, and male hypogonadism?",
+    "back": "Evaluate secondary causes after an acute compression fracture, low BMD with a Z-score of −2.0 or lower, or in men (most commonly hypogonadism and malabsorption; LHRH agonists accelerate bone loss 3- to 4-fold) (p768). Key pairings: hyperthyroidism → T4 and TSH; primary hyperparathyroidism → ionized calcium and PTH; multiple myeloma → CBC, serum and urine protein electrophoresis; male hypogonadism → bioavailable testosterone and prolactin (p769).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p768",
+    "page": 768
+  },
+  {
+    "id": "ch51-study-recall-7",
+    "chapter": "51",
+    "front": "At what glucocorticoid exposure does bone loss typically occur, how is glucocorticoid-induced osteoporosis prevented, and what is the sick-day rule for chronic steroid users?",
+    "back": "Osteoporosis occurs in about 30% of adults on glucocorticoids, with loss chiefly in the first 6 months at doses of 7.5 mg/day or higher for more than 3 months; prevent at steroid initiation with bisphosphonates, denosumab, intermittent PTH, or gonadal hormones plus calcium, vitamin D, and the lowest effective steroid dose (p769; ACR 2022 assesses risk at ≥2.5 mg/day for >3 months). For fever ≥38.6 °C (101.5 °F), Hazzard triples replacement dosing for 3 days and exempts patients taking >10 mg/day prednisone (Ch 97, p1532; ESE/Endocrine Society 2024 raises <10 mg/day to 10 mg/day for 2–5 days and uses parenteral steroids for vomiting or hemodynamic instability).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p769",
+    "page": 769
+  },
+  {
+    "id": "ch51-study-recall-8",
+    "chapter": "51",
+    "front": "Which office performance cut-offs flag high fall risk, and what SARC-F score predicts clinically important sarcopenia?",
+    "back": "Fall-risk red flags are inability to hold an eyes-open semi-tandem stand for 10 seconds, gait speed below 0.8 m/s, Timed Up and Go over 14 seconds, one-leg stand under 5 seconds, and POMA score below 19; a SARC-F score of 4 or higher (out of 10) predicts clinically important sarcopenia with about 95% specificity (p771).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p771",
+    "page": 771
+  },
+  {
+    "id": "ch51-study-recall-9",
+    "chapter": "51",
+    "front": "What are Hazzard's vs current calcium and vitamin D targets, why are supplements alone inadequate for osteoporosis, and why are bolus vitamin D regimens avoided?",
+    "back": "Hazzard targets 1,200 to 1,500 mg/day elemental calcium (postmenopausal women and men >65) and at least 800 IU/day vitamin D (p772); current BHOF (2022) targets are 1,200 mg/day total calcium (women ≥51, men ≥71; 1,000 mg/day for men 50–70, diet first) and 800–1,000 IU/day vitamin D. Calcium and vitamin D alone are never recommended when drug therapy is indicated—all pivotal drug trials gave them alongside active drugs (p772). High-dose bolus vitamin D (500,000 IU/year or 60,000 IU/month) increases fall risk (and fractures in the annual trial) (p773).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p772",
+    "page": 772
+  },
+  {
+    "id": "ch51-study-recall-10",
+    "chapter": "51",
+    "front": "What is the renal contraindication for alendronate and zoledronic acid, what is alendronate's time to benefit at age 70 or older, and what mortality benefit did zoledronic acid show after hip fracture?",
+    "back": "Alendronate and zoledronic acid are avoided/contraindicated below an eGFR or creatinine clearance of 35 mL/min (and acute renal impairment for IV zoledronic acid) (p774). Alendronate's time to benefit at age 70 or older is 8 months (p775). After hip-fracture repair, yearly IV zoledronic acid 5 mg reduced all-cause mortality to 9.6% versus 13% with placebo (13.3% unrounded in HORIZON) (p776).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p774",
+    "page": 774
+  },
+  {
+    "id": "ch51-study-recall-11",
+    "chapter": "51",
+    "front": "Why do missed denosumab doses trigger rapid bone loss and multiple vertebral fractures, and what does the 2024 FDA boxed warning add for advanced CKD?",
+    "back": "Unlike bisphosphonates, denosumab (60 mg SC every 6 months) is not incorporated into bone; its antifracture effect declines to pretreatment levels within 12 months of stopping, unleashing rebound bone resorption and multiple vertebral compression fractures, so it is never given a drug holiday and must be followed by another antiresorptive if stopped (pp774, 776). The January 2024 FDA boxed warning highlights severe, sometimes fatal hypocalcemia in advanced CKD (eGFR <30 mL/min/1.73 m², especially dialysis/CKD-MBD), requiring pre-treatment CKD-MBD assessment, calcium/activated vitamin D correction, and calcium monitoring weekly for month 1 then monthly (peak risk weeks 2–5).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p774",
+    "page": 774
+  },
+  {
+    "id": "ch51-study-recall-12",
+    "chapter": "51",
+    "front": "What are Hazzard's indications for teriparatide, why was it limited to 2 years (and what changed in 2020), and what must follow an anabolic course?",
+    "back": "Indications include a T-score worse than −3.5, prevalent fractures with a T-score worse than −2.5, ongoing fracture or BMD loss after 2 years of bisphosphonate therapy, or initial therapy for very high fracture risk/multiple fractures (pp776–777). It should not be combined with bisphosphonates (which blunt BMD gain), and its 2-year limit stemmed from rat osteosarcoma (p776); the 2020 FDA label update removed the boxed warning and allows use beyond 2 years only if high fracture risk persists or returns. Transitioning to an antiresorptive afterward is imperative to maintain BMD gains (p776).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p776",
+    "page": 776
+  },
+  {
+    "id": "ch51-study-recall-13",
+    "chapter": "51",
+    "front": "How does romosozumab act on bone, why is it limited to 12 monthly doses, and what is its boxed warning?",
+    "back": "Romosozumab (210 mg SC monthly) is a monoclonal antibody to sclerostin with dual action—increasing bone formation while decreasing resorption—reducing vertebral fractures by 75% when followed by denosumab (p777). Hazzard restricts it to 12 months citing cardiovascular events and extrapolated rodent oncogenesis (p777); current labeling notes its anabolic effect wanes after 12 doses, mandates follow-on antiresorptive therapy, and carries a boxed warning for MI, stroke, and cardiovascular death (do not initiate within 1 year of MI or stroke).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p777",
+    "page": 777
+  },
+  {
+    "id": "ch51-study-recall-14",
+    "chapter": "51",
+    "front": "How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?",
+    "back": "Osteonecrosis of the jaw (ONJ) is exposed, necrotic maxillofacial bone failing to heal within 8 weeks; it occurs rarely with both bisphosphonates and denosumab at osteoporosis doses (0.001%–0.01%; 0.02%–0.06% oral bisphosphonates), and dental checks should not delay therapy (pp776–777). Atypical femoral fractures (AFFs) are lateral-cortex, transverse or short oblique subtrochanteric/diaphyseal stress fractures with cortical thickening (3.2–50 per 100,000 person-years; ~100 long-term); evaluate new thigh or groin pain promptly with plain femur radiographs (checking both femurs), followed by bone scan or MRI if inconclusive (pp776–777).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p776",
+    "page": 776
+  },
+  {
+    "id": "ch51-study-recall-15",
+    "chapter": "51",
+    "front": "When is a bisphosphonate drug holiday considered, and what are Hazzard's vitamin D repletion thresholds and first-line drugs in nursing homes?",
+    "back": "Hazzard considers a drug holiday after 3 to 5 years in moderate/low-risk patients while continuing beyond 5 years in high-risk patients (p777); BHOF (2022) reassesses after 5 years oral or 3 years IV bisphosphonate (continuing up to 10 years oral / 6 years IV if risk remains high) and never pauses denosumab or anabolics. In nursing homes, give all residents ≥800 IU/day vitamin D plus 1,200 mg/day calcium, checking 25(OH)D first: give 2,000 IU/day if ≤50 nmol/L, or a 50,000 IU load then 3,000–4,000 IU/day if ≤30 nmol/L; bisphosphonates are first-line (IV improves adherence), denosumab is an alternative, and anabolics are not first-line (p778).",
+    "questionIds": [],
+    "recallKeys": [
+      "51s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p777",
+    "page": 777
+  },
+  {
+    "id": "ch83-study-recall-1",
+    "chapter": "83",
+    "front": "What criteria define chronic kidney disease (CKD), for how long must they persist, and at what GFR do symptoms usually appear?",
+    "back": "Any of the following persisting for more than 3 months: eGFR below 60 mL/min/1.73 m², albuminuria (urine ACR ≥30 mg/g [3 mg/mmol]; text prints >30 mg/g), hematuria of any degree, urinary casts, or structural abnormalities on kidney imaging. CKD is usually asymptomatic until GFR falls below approximately 15 to 20 mL/min/1.73 m² (p1278).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1278",
+    "page": 1278
+  },
+  {
+    "id": "ch83-study-recall-2",
+    "chapter": "83",
+    "front": "What are the main triggers for nephrology referral in CKD, and at what eGFR should dialysis preferences be discussed?",
+    "back": "Refer to nephrology for AKI, GFR below 30 mL/min/1.73 m² (CKD stages 4 to 5), severely increased/significant albuminuria, CKD progression, urinary red-cell casts, refractory hypertension, persistent potassium abnormalities, recurrent or extensive nephrolithiasis, or hereditary kidney disease (p1278, p1290). Begin discussing dialysis preferences once eGFR falls below approximately 20 mL/min/1.73 m² (p1280).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1278",
+    "page": 1278
+  },
+  {
+    "id": "ch83-study-recall-3",
+    "chapter": "83",
+    "front": "What are Hazzard's vs current KDIGO 2024 blood pressure targets in CKD, and why should an ACE inhibitor and an ARB not be combined?",
+    "back": "Hazzard targets systolic 120 to 130 mm Hg and diastolic below 90 mm Hg in CKD (p1279) and below 130/80 mm Hg with diabetes (p1286); KDIGO 2024 suggests standardized office systolic BP below 120 mm Hg if tolerated, using less intensive targets in frailty, orthostasis, or limited life expectancy. Combining an ACE inhibitor with an ARB is generally not advised because dual blockade is associated with increased complications (p1279).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1279",
+    "page": 1279
+  },
+  {
+    "id": "ch83-study-recall-4",
+    "chapter": "83",
+    "front": "How does dietary protein restriction differ by CKD stage in Hazzard vs KDIGO 2024, and how is pre-dialysis hyperphosphatemia managed?",
+    "back": "In Hazzard, low-protein diets do not appear to slow nondiabetic CKD at stage 3 or lower, whereas 0.5 to 0.6 g/kg per day (or very-low 0.3 to 0.4 g/kg per day) may slow ESKD progression in stages 4 to 5 with malnutrition monitoring (KDIGO 2024 suggests 0.8 g/kg/day in G3–G5 and higher targets in frailty or sarcopenia). Treat hyperphosphatemia with a low-phosphate diet first, then an oral phosphate binder with meals (calcium acetate, sevelamer, or lanthanum carbonate); reserve calcitriol carefully for markedly elevated PTH unresponsive to plain vitamin D (p1280).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1280",
+    "page": 1280
+  },
+  {
+    "id": "ch83-study-recall-5",
+    "chapter": "83",
+    "front": "How is AKI classified by urine output, and which category has the best prognosis?",
+    "back": "Acute kidney injury is classified as nonoliguric (400 mL/day or more), oliguric (100 to below 400 mL/day), and anuric (below 100 mL/day); Harrison 22e (p2380) defines oliguria as below 400 mL/24 h, and the book prints nonoliguric as >400 and oliguric as 100–400; nonoliguric AKI carries the better prognosis (p1280).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1280",
+    "page": 1280
+  },
+  {
+    "id": "ch83-study-recall-6",
+    "chapter": "83",
+    "front": "In Hazzard's AKI classification, how are liver disease, malnutrition, acute cardiac failure from malignant hypertension, hepatorenal syndrome, hemolytic–uremic syndrome, and hypercalcemia vs hypocalcemia categorized?",
+    "back": "Prerenal: liver diseases (extracellular volume redistribution/low oncotic pressure), malnutrition (hypoalbuminemia), and acute cardiac failure from malignant hypertension. Intrinsic (renal): hepatorenal syndrome, hemolytic–uremic syndrome (under vasculitis), and hypercalcemia (hypocalcemia is not listed). Postrenal (obstructive): includes extrinsic ureteral/pelvic compression from fecal impaction or pelvic malignancy (p1281–p1282).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1281",
+    "page": 1281
+  },
+  {
+    "id": "ch83-study-recall-7",
+    "chapter": "83",
+    "front": "Which drugs most commonly cause AKI in older adults, how do NSAIDs affect risk after age 65, and what are the indications for urgent dialysis in AKI?",
+    "back": "Common AKI drugs are NSAIDs, diuretics, ACE inhibitors, ARBs, and antibiotics; NSAID use doubles the risk of AKI after age 65 and is especially hazardous alongside an ACE inhibitor or ARB (p1280, p1282). Urgent dialysis is indicated for life-threatening, medically refractory fluid overload, hyperkalemia, or acid–base abnormalities, or symptomatic uremia—never for a creatinine level alone (p1283).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1280",
+    "page": 1280
+  },
+  {
+    "id": "ch83-study-recall-8",
+    "chapter": "83",
+    "front": "How do IgA nephropathy and postinfectious glomerulonephritis (PIGN) behave in older adults?",
+    "back": "IgA nephropathy is the most common primary GN worldwide: 30% to 40% reach ESKD within 20 years, and ESKD incidence is nearly 2 times higher after age 50. PIGN presents 10 to 14 days after infection with hematuria and proteinuria, hypocomplementemia in more than 70%, acute dialysis in nearly half, complete recovery in only about 20%, persistent dysfunction in half, and ESKD in about 30% (p1283).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1283",
+    "page": 1283
+  },
+  {
+    "id": "ch83-study-recall-9",
+    "chapter": "83",
+    "front": "Why does the commonest clinical cause of nephrotic syndrome in adults differ from the commonest biopsy findings in older adults, and what features prompt biopsy in a patient with diabetes?",
+    "back": "Clinically, diabetic nephropathy is the most common cause of adult nephrotic syndrome, but typical diabetic nephropathy is seldom biopsied unless atypical features appear: onset within 5 years of diabetes discovery, rapid loss of kidney function, or absence of proliferative retinopathy and other microvascular complications. Among older adults biopsied for isolated nephrotic syndrome, membranous nephropathy (30%–40%), minimal change disease (15%), and amyloidosis (~10%) together account for about 60% of cases (p1285–p1286).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1285",
+    "page": 1285
+  },
+  {
+    "id": "ch83-study-recall-10",
+    "chapter": "83",
+    "front": "What proportion of older patients with acute interstitial nephritis recover partially or completely within 6 months, and what is the single most important management step?",
+    "back": "About 80% recover partially or completely within 6 months; the single most important step is stopping the offending drug (including reviewing long-term proton pump inhibitors, NSAIDs, antibiotics, and diuretics), with corticosteroids potentially improving outcomes if started within 14 days of first symptoms (p1287).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1287",
+    "page": 1287
+  },
+  {
+    "id": "ch83-study-recall-11",
+    "chapter": "83",
+    "front": "In renovascular disease, how is a renal vein renin ratio ≥1.5 interpreted, what did the CORAL trial show, and at what creatinine is revascularization not worthwhile for renal salvage?",
+    "back": "A renal vein renin ratio ≥1.5 predicts a beneficial blood pressure response to revascularization, but failure to lateralize does not predict a negative response, so individual blood pressure response remains uncertain. In CORAL (947 patients, median 3.6 years), revascularization showed no benefit over first-line medical therapy in largely unilateral stable disease. In bilateral non-occlusive or solitary-kidney stenosis, surgery improves function in 75% to 89%, but revascularization for renal salvage is not worthwhile if serum creatinine exceeds 4 mg/dL (354 µmol/L) (p1289).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1289",
+    "page": 1289
+  },
+  {
+    "id": "ch83-study-recall-12",
+    "chapter": "83",
+    "front": "How can uremia present atypically in older adults, what did early vs late dialysis start trials show, and how long is a time-limited dialysis trial?",
+    "back": "Older adults may present with behavioral change, unexplained cognitive impairment, adult failure to thrive, or unexplained worsening heart failure (stop metformin below eGFR 30). Trials comparing earlier start (GFR 10 to 15) with later start (GFR 7) showed no significant benefit. When dementia and uremic delirium cannot be distinguished, set a time-limited trial of 4 to 6 weeks (uremic symptoms may take 3 to 4 weeks to clear) with predetermined goals shared with the team and family (p1291, p1293).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1291",
+    "page": 1291
+  },
+  {
+    "id": "ch83-study-recall-13",
+    "chapter": "83",
+    "front": "Around what GFR does renal anemia typically develop, what type of anemia is it, and what hemoglobin and iron targets apply on hemodialysis?",
+    "back": "Renal anemia typically develops around GFR 35 mL/min and is a normochromic, normocytic, hypoproliferative anemia from inadequate erythropoietin (p1294). Hazzard cites a conservative hemoglobin target near 11.5 g/dL (printed as mg/dL) and iron depletion during erythropoietin therapy (ferritin <500 ng/mL or saturation <30%); KDIGO 2026 targets hemoglobin below 11.5 g/dL (115 g/L) on an ESA (boxed warning above 11 g/dL) and starts IV iron on hemodialysis when both ferritin is ≤500 ng/mL and TSAT is ≤30% (p1294).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1294",
+    "page": 1294
+  },
+  {
+    "id": "ch83-study-recall-14",
+    "chapter": "83",
+    "front": "How does bone disease differ between older and younger dialysis patients, and how should nutrition be monitored on dialysis?",
+    "back": "Older and younger dialysis patients show no difference in hyperphosphatemia, severity of renal osteodystrophy, or 1,25-dihydroxyvitamin D3 levels, but older patients have more bone pain, pathologic fractures, and vascular or metastatic calcification (and older women have lower bone mineral content and width; avoid bisphosphonates below eGFR 30–35). For nutrition, follow periodic body weight, dietary interviews, and serum albumin together (low albumin alone is insufficient) and involve a renal dietitian to balance restrictions against adequate protein and calories (p1291, p1295).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1291",
+    "page": 1291
+  },
+  {
+    "id": "ch83-study-recall-15",
+    "chapter": "83",
+    "front": "What is the preferred pharmacologic treatment for uremic pruritus on hemodialysis, which drugs should be avoided, and what are the first steps when a cognitively intact patient asks to stop dialysis?",
+    "back": "Uremic pruritus affects up to 40% of kidney failure patients: optimize dialysis dose, control phosphate/iron/anemia, moisturize, and use low-dose gabapentin (or a kappa-opioid agonist); avoid diphenhydramine and hydroxyzine because of anticholinergic adverse events (p1296). When a cognitively intact patient asks to stop dialysis, first explore depression and remediable burdens (pain, transport, independence), document decisional capacity, involve family, and arrange palliative care (1-year survival is 54% in octogenarians/nonagenarians; 87% of nursing-home residents die or decline within 1 year) (p1296–p1297).",
+    "questionIds": [],
+    "recallKeys": [
+      "83s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1296",
+    "page": 1296
+  },
+  {
+    "id": "ch27-study-recall-1",
+    "chapter": "27",
+    "front": "How should age over 80 years and frailty scales be interpreted before surgery?",
+    "back": "Chronologic age alone should never decide surgical eligibility, yet among patients older than 80 years undergoing major noncardiac surgery, 30-day all-cause mortality was 26% with any postoperative complication versus 4% without (p372). Match the frailty tool to the outcome: the Frailty phenotype predicts postoperative delirium, the Edmonton Frail Scale (10 domains, 11 items, maximum score 17) better predicts postoperative complications, and the 9-point Clinical Frailty Scale most strongly predicts mortality and nonhome discharge (p373).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p372",
+    "page": 372
+  },
+  {
+    "id": "ch27-study-recall-2",
+    "chapter": "27",
+    "front": "What weight-loss thresholds prompt further nutritional evaluation?",
+    "back": "More than 10% over 6 months or more than 5% over 1 month before surgery; screen every older surgical patient, including those with obesity (p373).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p373",
+    "page": 373
+  },
+  {
+    "id": "ch27-study-recall-3",
+    "chapter": "27",
+    "front": "How strongly do a single basic ADL dependency and a single recent fall predict surgical risk, and what are the four functional screening questions?",
+    "back": "Dependency in even 1 basic ADL before surgery carries 75% greater odds of postoperative death, and falling even once in the 6 months before elective colorectal or cardiac surgery raises complications, 30-day readmissions, and institutional discharge (p373–374). The four screening questions ask whether the patient can get out of a bed or chair, dress and bathe, make meals, and shop without help (p374).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p373",
+    "page": 373
+  },
+  {
+    "id": "ch27-study-recall-4",
+    "chapter": "27",
+    "front": "What are Hazzard's key cardiac predictors of perioperative death, MACE, and stroke?",
+    "back": "An estimated 25% to 30% of all perioperative deaths are cardiac (p375). Left ventricular ejection fraction (LVEF) independently predicts major adverse cardiac events (MACE), with higher death risk below 40%, yet heart failure with preserved LVEF (present in two-thirds of older adults with HF) also increases MACE compared with no HF (p375). Age older than 65 years independently predicts perioperative stroke, while a history of stroke predicts perioperative MACE (p375).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p375",
+    "page": 375
+  },
+  {
+    "id": "ch27-study-recall-5",
+    "chapter": "27",
+    "front": "Which renal cut-off scores on the Revised Cardiac Risk Index, and when should pharmacologic stress testing be ordered before noncardiac surgery?",
+    "back": "A preoperative serum creatinine above 2.0 mg/dL (177 µmol/L) scores 1 point on the Revised Cardiac Risk Index (alongside high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, and insulin-treated diabetes; ≥3 points ≈ 11% MACE) (p377; related teaching; Harrison 22e, pp. 3905–3907). Order pharmacologic stress imaging (such as dobutamine stress echocardiography when hip arthritis precludes exercise) only in elevated-risk patients with poor (<4 METs) or unknown functional capacity if the result would change management (related teaching; Harrison 22e, p. 3906).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p377",
+    "page": 377
+  },
+  {
+    "id": "ch27-study-recall-6",
+    "chapter": "27",
+    "front": "How do skin, pulmonary, hepatic, and renal aging affect perioperative care, and what two misprints appear in Table 27-3?",
+    "back": "Fewer dermal blood vessels and slower re-epithelialization slow wound healing; a stiffer chest wall, lower elastic recoil, and greater ventilation–perfusion (V/Q) mismatch raise the risk of respiratory failure (especially with sedatives); and lower hepatic blood flow and microsomal oxidation lengthen hepatic drug half-lives (p375). Two table misprints to watch for: reduced renal clearance lengthens (not shortens) the half-life of renally cleared drugs (p375–376), and conduction aging causes atrioventricular (not arteriovenous) blocks (p375).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p375",
+    "page": 375
+  },
+  {
+    "id": "ch27-study-recall-7",
+    "chapter": "27",
+    "front": "How common are postoperative pulmonary complications and pneumonia mortality, and which patient factors drive perioperative aspiration?",
+    "back": "An estimated 14% of older surgical patients develop a major pulmonary complication, and postoperative pneumonia carries 15% to 20% mortality (p375). Perioperative aspiration is driven by neurologic injury (such as stroke) impairing swallowing and secretion control and by aging upper-gastrointestinal changes—weaker esophageal peristalsis, lower sphincter tone, hiatal hernia, delayed gastric emptying, and reflux (p375–376).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p375",
+    "page": 375
+  },
+  {
+    "id": "ch27-study-recall-8",
+    "chapter": "27",
+    "front": "Why can a normal serum creatinine mislead before surgery, what is the leading cause of postoperative renal dysfunction, and what is the hazard of prolonged preoperative optimization?",
+    "back": "Lower skeletal muscle mass decreases creatinine production, hiding reduced filtration behind a reassuring serum creatinine (p376). Acute tubular necrosis (triggered by dehydration, fluid shifts, hypotension, and hypovolemia) is the most frequent cause of postoperative renal dysfunction (p376). Extending preoperative optimization too long risks converting a needed elective operation into a higher-risk emergency surgery (p376).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p376",
+    "page": 376
+  },
+  {
+    "id": "ch27-study-recall-9",
+    "chapter": "27",
+    "front": "When do most postoperative adverse events occur, and what best predicts 7-day mortality?",
+    "back": "The greatest period of risk is immediately after surgery, with half of adverse events occurring within 3 weeks (p376). Preoperative risk factors predict 7-day mortality better than anesthesia duration or the anesthesiologist's experience, and once baseline risk is controlled for, spinal versus general anesthesia fails to predict overall outcomes (p376).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p376",
+    "page": 376
+  },
+  {
+    "id": "ch27-study-recall-10",
+    "chapter": "27",
+    "front": "What are the rules for postoperative pain dosing, mobilization, and urinary catheter removal?",
+    "back": "Give analgesics for anticipated needs or on a schedule rather than \"as needed\" (p379). Mobilize out of bed early (or use physical therapy for range of motion and upright chair sitting) to prevent multisystem deconditioning (p379). Aim to remove indwelling urinary catheters by the morning after surgery, avoid use beyond 48 hours unless retention cannot be managed otherwise, and never give prophylactic antimicrobials solely for a chronic catheter (p379).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p379",
+    "page": 379
+  },
+  {
+    "id": "ch27-study-recall-11",
+    "chapter": "27",
+    "front": "How frequent is postoperative delirium by surgical type, and what is the first-line and pharmacologic management?",
+    "back": "Postoperative delirium affects 10% to 15% after general surgery, 30% after cardiac surgery, and in one study up to 50% after hip fracture repair (p379). Multicomponent environmental and nonpharmacologic measures come first; avoid low-potency antipsychotics (chlorpromazine, thioridazine) and keep benzodiazepines for alcohol (or benzodiazepine) withdrawal (p379). Current guidelines recommend against antipsychotics for preventing or hastening resolution of delirium, reserving the lowest dose for the shortest time only for severe agitation threatening harm (AGS 2015; APA 2025).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p379",
+    "page": 379
+  },
+  {
+    "id": "ch27-study-recall-12",
+    "chapter": "27",
+    "front": "Does off-pump bypass eliminate later cognitive decline?",
+    "back": "No. The chapter reports that off-pump bypass seems to have lower short-term cognitive decline than on-pump bypass (21% compared with 29%), but similar decline at 6 months (31% compared with 38%); in noncardiac intra-abdominal or orthopedic surgery, 26% of patients older than 60 years had cognitive decline at 1 week. Cognitive risk belongs in decisions about nonemergency surgery in patients with dementia (p380).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p380",
+    "page": 380
+  },
+  {
+    "id": "ch27-study-recall-13",
+    "chapter": "27",
+    "front": "How common is postoperative atrial fibrillation, and what hemoglobin thresholds trigger red-cell transfusion?",
+    "back": "Postoperative atrial fibrillation develops in approximately 25% of older patients (beta-blocker or amiodarone prophylaxis is not routinely recommended) (p380). Hazzard reserves red-cell transfusion for symptoms and possibly hemoglobin below 7 g/dL (70 g/L) (p380); the 2023 AABB guideline recommends <7 g/dL generally and allows 7.5 g/dL (75 g/L) for cardiac surgery and 8 g/dL (80 g/L) for orthopedic surgery or preexisting cardiovascular disease.",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p380",
+    "page": 380
+  },
+  {
+    "id": "ch27-study-recall-14",
+    "chapter": "27",
+    "front": "After DVT/PE, how long should elective surgery ideally wait, and when does the discussed warfarin bridging pathway apply?",
+    "back": "Elective surgery should ideally wait at least 3 months after a deep vein thrombosis or pulmonary embolism. If delay is impossible, the book describes low-molecular-weight heparin bridging while the INR is below 2.0, stopped 24 hours before surgery and considered again 24 to 48 hours afterward according to procedure, bleeding, and thrombotic risks (p380). In current practice, heparin bridging is reserved for high thrombotic risk and omitted in atrial fibrillation (BRIDGE 2015; CHEST 2022).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p380",
+    "page": 380
+  },
+  {
+    "id": "ch27-study-recall-15",
+    "chapter": "27",
+    "front": "How are warfarin, DOACs, clopidogrel, and SGLT2 inhibitors held before elective surgery?",
+    "back": "Warfarin (INR 2.0–3.0): hold 4 scheduled doses to reach INR <1.5 (vitamin K 1 mg IV or 2.5 mg PO reverses within 24 hours; four-factor PCC + IV vitamin K for serious bleeding) (p380; Harrison 22e, p. 952). DOACs (dabigatran, rivaroxaban, apixaban): no bridging; hold 1 to 4 days per Hazzard (p380) or 1 day (low risk) / 2 days (high risk) per PAUSE 2019. Clopidogrel: stop 5–7 days before major surgery when interrupted (keep aspirin after a stent; enoxaparin does not replace platelet inhibition), and hold SGLT2 inhibitors at least 3–4 days before planned surgery (Harrison 22e, pp. 944, 3908; 2024 AHA/ACC).",
+    "questionIds": [],
+    "recallKeys": [
+      "27s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p380",
+    "page": 380
+  },
+  {
+    "id": "ch53-study-recall-1",
+    "chapter": "53",
+    "front": "How does first-year mortality after hip fracture differ by sex, and how long does excess mortality persist?",
+    "back": "Approximately 18% of women and 36% of men die within the first year—highest in the first few months and among those in poorest health (p793). In women, the fracture itself causes nine extra deaths per 100 patients over the first 4 years, and excess mortality continues rising beyond year 1 even in the healthiest, best-functioning women (p793–794).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p793",
+    "page": 793
+  },
+  {
+    "id": "ch53-study-recall-2",
+    "chapter": "53",
+    "front": "An older adult falls onto the hip, has pain on gentle log-rolling, can still bear weight, and has negative plain radiographs. What is the next step?",
+    "back": "Obtain MRI (more sensitive than CT) to look for bone marrow edema and an occult nondisplaced (\"hairline\") fracture. Ability to walk does not exclude a nondisplaced fracture, which can propagate into a displaced fracture if missed; once identified, treat with non–weight bearing or in situ fixation (p794).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p794",
+    "page": 794
+  },
+  {
+    "id": "ch53-study-recall-3",
+    "chapter": "53",
+    "front": "Why are displaced femoral-neck fractures usually treated with arthroplasty whereas intertrochanteric fractures are treated with internal fixation?",
+    "back": "The femoral neck and head depend on fine retinacular arteries from the medial circumflex femoral artery lying closely apposed to the neck, so a displaced neck fracture disrupts this blood supply and risks nonunion and osteonecrosis—making arthroplasty (prosthetic head and stem) preferred (p794–795). In contrast, the intertrochanteric region has a plentiful, redundant blood supply and heals well after internal fixation preserving the native head (p794).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p794",
+    "page": 794
+  },
+  {
+    "id": "ch53-study-recall-4",
+    "chapter": "53",
+    "front": "How does fracture pattern guide surgical implant choice across Garden I–II, Garden III–IV, intertrochanteric, and subtrochanteric fractures?",
+    "back": "Nondisplaced femoral-neck fractures (Garden I–II) are treated with in situ internal fixation (cancellous screws or sliding hip screw; p794; Bhandari 2017). Displaced neck fractures (Garden III–IV) in older adults receive arthroplasty—THA for active, healthy, cognitively intact independent walkers (better 12–48 month function in earlier trials, though HEALTH 2019 showed clinically small 24-month gain with more dislocation, 4.7% vs. 2.4%) and hemiarthroplasty for limited ambulation or cognitive impairment, with cemented stems recommended (p794; AAOS 2021). Stable intertrochanteric fractures receive a sliding hip screw (or cephalomedullary device), whereas unstable intertrochanteric, reverse-oblique, and subtrochanteric fractures (within 5 cm below the lesser trochanter) receive an intramedullary (cephalomedullary) nail (p794; Bhandari 2017; AAOS 2021).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p794",
+    "page": 794
+  },
+  {
+    "id": "ch53-study-recall-5",
+    "chapter": "53",
+    "front": "How common is delirium after hip fracture repair, and how effective is proactive geriatric consultation?",
+    "back": "Delirium occurs at presentation or postoperatively in up to 60% of patients after hip fracture repair, with underlying dementia as a major risk factor (plus admission from an institution and CHF specifically in hip fracture) (p795). Multicomponent nonpharmacologic proactive geriatric consultation reduces overall delirium incidence by one-third and, in one trial, cut severe delirium by half (p795).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p795",
+    "page": 795
+  },
+  {
+    "id": "ch53-study-recall-6",
+    "chapter": "53",
+    "front": "What happens to muscle mass, fat mass, and contralateral hip bone density in the year after a hip fracture?",
+    "back": "The average woman loses 3% to 6% of muscle mass within 2 months and gains 3% to 4% fat mass over the year (p796). Older women also lose nearly 3% of total hip BMD and more than 4.5% of contralateral femoral-neck BMD—far exceeding the 0.5% expected (primary study: 4.9% vs. 0.4%, 11.8× adjusted)—and older men also have accelerated contralateral loss, warranting pharmacologic secondary prevention in both sexes (p796).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p796",
+    "page": 796
+  },
+  {
+    "id": "ch53-study-recall-7",
+    "chapter": "53",
+    "front": "Is nonsurgical care excluded for every hip fracture?",
+    "back": "No. It may be considered for selected patients, including those unable to walk before the fracture, those with advanced dementia and contractures, those with little pain from the fracture, or those with very high surgical risk or very short life expectancy; prior function and goals matter (p797).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p797",
+    "page": 797
+  },
+  {
+    "id": "ch53-study-recall-8",
+    "chapter": "53",
+    "front": "What outcomes did orthogeriatric comanagement improve in the 18-study meta-analysis and the randomized ward trial?",
+    "back": "In the 18-study meta-analysis, orthogeriatric collaboration was associated with lower in-hospital mortality (RR 0.60), lower long-term mortality (RR 0.83), and shorter hospital stay (p796). In the randomized geriatric-ward trial, it improved 4-month mobility without reducing in-hospital delirium (p796–797).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p796",
+    "page": 796
+  },
+  {
+    "id": "ch53-study-recall-9",
+    "chapter": "53",
+    "front": "What is the evidence on surgical timing (6 h vs. 24–48 h) and spinal versus general anesthesia, including when a patient takes apixaban?",
+    "back": "Hazzard advises rapid surgical repair (p795); guidelines target 24 to 48 hours, while HIP ATTACK (2020) showed accelerated surgery at median 6 h vs. 24 h did not reduce 90-day mortality or major complications. General and spinal anesthesia show no difference in mortality (or delirium/walking recovery in REGAIN and RAGA), while a preoperative nerve block reduces pain (p797). For neuraxial or deep plexus blocks after apixaban, ASRA 2018 advises a 72-hour hold (ASRA 2026 keeps ≥72 h for AF stroke-prevention dosing), so general anesthesia plus a nerve block avoids delaying surgery (p797).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p795",
+    "page": 795
+  },
+  {
+    "id": "ch53-study-recall-10",
+    "chapter": "53",
+    "front": "When should patients mobilize and have urinary catheters removed postoperatively, and what serious complications can subtle delirium herald?",
+    "back": "Mobilize on the day of surgery if possible and certainly by postoperative day 1, and remove an inserted urinary catheter the morning after surgery (p797). Subtle postoperative delirium can be the first sign of pulmonary embolism, urinary tract infection, or pneumonia; CHF and atrial fibrillation are also typical, and CHF often worsens after discharge (p797).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p797",
+    "page": 797
+  },
+  {
+    "id": "ch53-study-recall-11",
+    "chapter": "53",
+    "front": "What laboratory step is mandatory before starting a bisphosphonate after hip fracture, and what did HORIZON-RFT show for zoledronic acid?",
+    "back": "Replete vitamin D before starting a bisphosphonate, checking serum vitamin D during the acute admission if not measured recently (p798). In HORIZON-RFT (current practice, not the book), yearly IV zoledronic acid 5 mg started within 90 days after repair (with calcium and vitamin D) cut new clinical fractures by 35% (13.9% to 8.6%) and all-cause mortality by 28% (13.3% to 9.6%).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p798",
+    "page": 798
+  },
+  {
+    "id": "ch53-study-recall-12",
+    "chapter": "53",
+    "front": "What nonmedical factors can determine safe discharge home?",
+    "back": "Home layout, social support, caregiver availability and resources, alongside mobility and self-care ability; for a multistory home with bedroom and bathroom upstairs, one of four arrangements is needed (safe full flight of stairs, ground-floor living with safe transfers/walking, a responsible caregiver, or staying with family on one floor), and an OT/PT home assessment supplies essential information (p798).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p798",
+    "page": 798
+  },
+  {
+    "id": "ch53-study-recall-13",
+    "chapter": "53",
+    "front": "In what sequence do functional domains peak after hip fracture, and what should you assess when recovery stalls?",
+    "back": "Depression, upper-extremity ADLs, and cognition peak by approximately 4 months; balance and gait plateau at approximately 9 months; and lower-extremity ADLs and instrumental tasks recover by approximately 1 year (p800). Depressive symptoms may be reported up to 6 months and even transient symptoms worsen recovery (p799). When recovery is slower than expected, evaluate for persistent delirium, depression, polypharmacy, vitamin D and other nutritional deficiencies, and social isolation (p800).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p800",
+    "page": 800
+  },
+  {
+    "id": "ch53-study-recall-14",
+    "chapter": "53",
+    "front": "How long should DVT prophylaxis continue after hip fracture surgery, and how should the reported 5% pressure-ulcer rate be interpreted?",
+    "back": "Continue DVT prophylaxis for 21 to 31 days after surgery, counted from the operation date (NICE NG89 advises 1 month) (p801). The chapter's ~5% incidence rate of stage II+ pressure ulcers within 21 days is a rate per skin examination; counted per patient, about one-third (36.1%) develop a new stage 2 or worse ulcer by 32 days (p801; Baumgarten 2009).",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p801",
+    "page": 801
+  },
+  {
+    "id": "ch53-study-recall-15",
+    "chapter": "53",
+    "front": "How is the Functional Independence Measure (FIM) structured, why must motor and cognitive subscores be read separately, and what walking/stair thresholds blunt its responsiveness?",
+    "back": "FIM (Cournan 2011; cross-referenced to rehabilitation assessment on p800) has 18 items—13 motor and 5 cognitive—each scored 1 (total assistance, <25% effort) to 7 (complete independence) to measure burden of care. Motor and cognitive subscores must be read separately because independent walking (level 6) paired with impaired problem solving or memory (levels 2–3) still requires supervision for safety. Scoring above 2 requires walking 46 m (150 ft) or climbing 12 to 14 stairs (so progressing from 3 m [10 ft] to 30 m [100 ft] still scores 2), and the level-5 household exception (independent ≥15 m [50 ft] or 6–8 steps) gives level 5 two distinct meanings.",
+    "questionIds": [],
+    "recallKeys": [
+      "53s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p800",
+    "page": 800
+  },
+  {
+    "id": "ch1-study-1",
+    "chapter": "1",
+    "front": "How does biological aging differ from both disease and development?",
+    "back": "Aging is not a disease (it produces non-disease changes such as declining aerobic capacity and muscle strength, while many diseases strike young adults) and differs from development, which is directly molded by natural selection; aging reflects the failure of selection to preserve function at ages seldom reached in the wild (p3–4).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p3",
+    "page": 3
+  },
+  {
+    "id": "ch1-study-2",
+    "chapter": "1",
+    "front": "What two lines of mammalian evidence support viewing aging as a single coordinated, modifiable process?",
+    "back": "Caloric restriction (rodents allowed 60% of voluntary intake live about 40% longer with parallel delay across dividing, inducible, nondividing, and extracellular tissues) and single-gene pituitary dwarf mutations (Ames and Snell dwarf mice live more than 40% longer with coordinated delays in kidney disease, arthritis, cancer, cataracts, immune senescence, collagen cross-linking, and cognitive decline) (p4–5).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p4",
+    "page": 4
+  },
+  {
+    "id": "ch1-study-3",
+    "chapter": "1",
+    "front": "In animal studies, what dietary feature best predicts the longest lifespan, and why has \"dietary restriction\" replaced \"caloric restriction\"?",
+    "back": "Macronutrient balance—specifically a diet relatively low in protein compared with other macronutrients—commonly yields the longest lifespan; in flies across 25 diets, isocaloric diets produced markedly different lifespans, and lifespan tracked dietary imbalance rather than total calories (p5–6).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p5",
+    "page": 5
+  },
+  {
+    "id": "ch1-study-4",
+    "chapter": "1",
+    "front": "How do methionine-restricted rats prove that nutrient-specific signals—not just lower calories—extend mammalian lifespan?",
+    "back": "Rats fed a low-methionine diet live 40% longer than standard-diet controls even though they consume more calories per gram of lean mass, whereas pair-fed controls eating standard chow matched for total calories gain far less extra lifespan (p6–7).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p6",
+    "page": 6
+  },
+  {
+    "id": "ch1-study-5",
+    "chapter": "1",
+    "front": "What did primate studies show, and where did they disagree?",
+    "back": "Reduced intake delayed several indices of aging and age-related disease in rhesus monkeys, but the studies disagreed on whether lifespan increased—likely because of differences in diet composition, control-animal food intake, and veterinary care intensity (p6).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p6",
+    "page": 6
+  },
+  {
+    "id": "ch1-study-6",
+    "chapter": "1",
+    "front": "What can clinicians tell an older patient who asks whether dietary restriction prolongs human life?",
+    "back": "Dietary restriction improves human cardiovascular measures such as blood pressure and lipids (confirmed in non-obese adults in CALERIE), but whether restriction without malnutrition extends human lifespan is unknown, and prolonged restriction carries risks such as impaired wound healing, weaker infection defense, and osteoporosis (p6; Harrison 22e, p. 3874).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p6",
+    "page": 6
+  },
+  {
+    "id": "ch1-study-7",
+    "chapter": "1",
+    "front": "How does insulin/IGF signaling regulate FoxO, and what did early-life GH injections and crowded-litter studies show in mice?",
+    "back": "Insulin/IGF receptor activation stimulates AKT, which phosphorylates FoxO and causes its nuclear export and inactivation; when active in the nucleus, FoxO regulates stress-resistance genes (over 100 in mutant worms). Daily GH injections in Ames dwarf mice starting at 2 weeks (for 6 weeks in Panici et al., 2010) abolish longevity and cellular stress resistance (starting at 4 weeks does not), while normal mice given less milk in their first 3 weeks live 10% to 20% longer (p7–8, p10–11).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p7",
+    "page": 7
+  },
+  {
+    "id": "ch1-study-8",
+    "chapter": "1",
+    "front": "How do mTORC1 and autophagy act in longevity regulation?",
+    "back": "mTORC1 promotes protein translation (via 4EBP1 and S6K1) and inhibits autophagy; inhibiting mTORC1 (for example with rapamycin) lowers translation, boosts lysosomal autophagy, and extends lifespan. In invertebrates, intact autophagy is required for nearly all lifespan-extending interventions, and raising ATG5 extends mouse lifespan (p8–9, p11).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p8",
+    "page": 8
+  },
+  {
+    "id": "ch1-study-9",
+    "chapter": "1",
+    "front": "How do mammalian sirtuins affect mouse lifespan when overexpressed?",
+    "back": "Mammals have seven NAD+-consuming sirtuins (three mitochondrial). Whole-body SIRT1 overexpression does not extend overall mouse lifespan (though it improves metabolic health and reduces some neoplasia), whereas brain-specific SIRT1 (BRASTO) extends lifespan and whole-body SIRT6 extends lifespan in male mice (p9–10).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p9",
+    "page": 9
+  },
+  {
+    "id": "ch1-study-10",
+    "chapter": "1",
+    "front": "Why does antioxidant activity alone fail to establish an anti-aging treatment?",
+    "back": "Damage and stress responses involve multiple pathways; administering antioxidants to mice or people does not extend lifespan (and may in some circumstances increase mortality), and most mouse strains with enhanced ROS defenses do not live longer—the sole noted exception being overexpression of catalase in mitochondria (p12–13).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p12",
+    "page": 12
+  },
+  {
+    "id": "ch1-study-11",
+    "chapter": "1",
+    "front": "What two pathways follow critical telomere shortening, and what trade-off does p16/INK4a create?",
+    "back": "Critically short, uncapped telomeres trigger either Pathway 1 (senescence) with intact checkpoints (permanent arrest, mitochondrial dysfunction, bone marrow failure, pulmonary fibrosis, atherosclerosis, cirrhosis) or Pathway 2 (neoplasia) when checkpoints such as p53 fail (chromosome fusions and genomic instability). Rising p16/INK4a suppresses cancer at the cost of diminishing stem-cell renewal in bone marrow, brain, and pancreas (p13–14).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p13",
+    "page": 13
+  },
+  {
+    "id": "ch1-study-12",
+    "chapter": "1",
+    "front": "How does stature relate to mortality in humans, and what does Ecuadorian Laron dwarfism show?",
+    "back": "Socioeconomic status confounds human stature and longevity: tall stature associates with lower cardiovascular mortality (and lower all-cause mortality in two populations), whereas short stature consistently associates with lower mortality across multiple cancers. Individuals with Laron dwarfism (GH-receptor defect, very low IGF-1 and IGF-2) have markedly lower cancer mortality and adult-onset diabetes (p15–16).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p15",
+    "page": 15
+  },
+  {
+    "id": "ch1-study-13",
+    "chapter": "1",
+    "front": "Which four drugs extended lifespan in the Interventions Testing Program, and how did their effects vary by sex?",
+    "back": "Rapamycin extended lifespan in both sexes (up to 26%); acarbose extended male lifespan by 22% with a smaller significant effect in females; canagliflozin (14% median) and 17-α-estradiol (19%) benefited males only (p17).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p17",
+    "page": 17
+  },
+  {
+    "id": "ch1-study-14",
+    "chapter": "1",
+    "front": "Which genes are linked to human longevity, and why is age at death a flawed phenotype?",
+    "back": "Candidate-gene studies found variants near FOXO3A, APOE, and SIRT3 enriched in long-lived people, while across genome-wide screens only APOE replicated consistently (Broer et al., 2015 confirmed only APOE and FOXO3 across multiple studies). Age at death is flawed because deleterious disease alleles are depleted by age 90 to 100, enriching disease-susceptibility genes rather than true aging-rate genes (p19–20).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p19",
+    "page": 19
+  },
+  {
+    "id": "ch1-study-15",
+    "chapter": "1",
+    "front": "Why do progeroid syndromes provide incomplete models of normal aging?",
+    "back": "Hutchinson–Gilford progeria (lamin A) and Werner syndrome (WRN helicase/endonuclease) copy selected changes early while lacking others (for example, Werner syndrome lacks Alzheimer disease, hypertension, and immune failure, has ~100-fold more rare mesenchymal tumors rather than common epithelial/hematopoietic cancers, and displays non-aging features such as malleolar ulcers and high urinary hyaluronic acid) (p20).",
+    "questionIds": [],
+    "recallKeys": [
+      "1s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p20",
+    "page": 20
   },
   {
     "id": "ch99-study-recall-16",
