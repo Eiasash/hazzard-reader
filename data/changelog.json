@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v538",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages and Quick revision rewritten into one fluid teaching flow: Biology of Aging and Longevity; Kidney Diseases; Hip Fractures; Perioperative Care: Evaluation and Management; Osteoporosis; Sleep Disorders"
+      ]
+    },
+    {
       "version": "v537",
       "date": "2026-12-08",
       "changes": [
