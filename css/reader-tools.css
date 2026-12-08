@@ -164,6 +164,7 @@ body.mark-bar-open .mcq-docked-actions {visibility:hidden;pointer-events:none}
 #chapterHeader[data-library="chapters"]>:not(#navBack,#navForward,.library-header,#findToggle,#headerNotebook){display:none!important}
 .library-header:not([hidden]){display:flex;gap:6px;flex:1;min-inline-size:0;width:auto;align-items:center}
 .library-header strong{font:700 var(--type-body)/1.2 var(--ui);color:var(--ink)}
+.library-header input:focus-visible{outline-offset:-2px}
 .library-header input{flex:1;min-inline-size:0;min-height:44px;margin:0;padding:7px 10px;border:1px solid var(--control);border-radius:8px;background:var(--surface);color:var(--ink);font:500 var(--type-body)/1.2 var(--ui)}
 #library>.eyebrow,#library>h1,.drug-index>h1{display:none}
 #library .library-search{position:static;padding:0}
@@ -324,7 +325,7 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
   z-index: 8;
   right: max(4px, env(safe-area-inset-right, 0px));
   left: auto;
-  top: calc(var(--vv-top, 0px) + var(--active-header-height, 52px) + 8px);
+  top: calc(var(--vv-top, 0px) + var(--active-header-height, 52px) + var(--find-clearance, 0px) + 8px);
   bottom: calc(var(--vv-bottom-gap, 0px) + var(--tabs-height, 52px) + var(--update-gap, 0px) + 8px);
   display: flex;
   flex-direction: column;

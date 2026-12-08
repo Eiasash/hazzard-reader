@@ -78,7 +78,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   if(query.has('home')||query.has('tab')||query.has('stats')||query.get('review')==='1'||id==='bank'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
   if(/^\d+s$/.test(id)&&!query.has('tab')&&!query.has('view')){
-    urls.push('data/memory-aids/'+id+'.json','data/cram-key-numbers.json');
+    urls.push('data/cram-key-numbers.json');
   }
   const early=window.HazzardEarlyFetch=new Map(),rawEarlyGet=early.get.bind(early);
   early.get=key=>rawEarlyGet(key)?.then(r=>r.clone());
@@ -91,6 +91,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
     early.get('manifest.json').then(response=>response.json()).then(manifest=>{
       const chapter=manifest.chapters.find(row=>String(row.number)===id);
       if(!chapter)return;
+      if(/s$/.test(id))start('data/memory-aids/'+id+'.json');
       start('chapters/'+chapter.file);start(chapter.textLayout);start(chapter.markUnits);
       start('data/reader-references/'+id.replace(/s$/,'')+'.json');
     }).catch(()=>{}); // The regular route loader handles an unavailable manifest.
@@ -693,7 +694,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 </div></div>
 <div id="desk" class="page" hidden>
   <h1 class="sr-only">Study today</h1>
-  <a id="homeGuide" class="home-guide" href="guide.html" aria-label="How to use this site"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Quick guide</span></a>
+  <a id="homeGuide" class="home-guide" href="guide.html" aria-label="Quick guide: how to use this site"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><span>Quick guide</span></a>
   <div class="home-priorities">
     <section class="resume-card" aria-label="Chapter summary">
       <p class="eyebrow" hidden>Continue studying</p><h2 id="resumeTitle" hidden></h2>
@@ -711,7 +712,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <a class="home-coverage" id="homeCoverage" href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>first try</span></span><span class="home-bars"><span class="home-bars-title">Exam coverage</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Chapters</span><span id="homeReadCount">…</span><progress id="homeRead" aria-label="Chapters" max="1" value="0"></progress></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><progress id="homeStudied" aria-label="Summaries" max="1" value="0"></progress></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Questions</span><span id="homeAnsweredCount">…</span><progress id="homeAnswered" aria-label="Questions" max="1" value="0"></progress></span></span></a>
   <p class="meta" id="homeExamPace" hidden></p>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
-  <p class="home-foot"><a id="homeStatusLink" href="?tab=settings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span id="homeStatus" role="status"></span></a><a id="homeBackup" href="?tab=settings&amp;panel=backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="homeBackupLabel">Backup</span></a><span id="homeBackupReminder" hidden><button type="button" id="homeSendBackup" aria-label="Send backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></svg><span>Send</span></button><button type="button" id="homeDeferBackup" class="quiet" aria-label="Remind me in a week"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Later</span></button></span></p>
+  <p class="home-foot"><a id="homeStatusLink" href="?tab=settings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span id="homeStatus" role="status"></span></a><a id="homeBackup" href="?tab=settings&amp;panel=backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="homeBackupLabel">Backup</span></a><span id="homeBackupReminder" hidden><button type="button" id="homeSendBackup" aria-label="Send backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></svg><span>Send</span></button><button type="button" id="homeDeferBackup" class="quiet" aria-label="Later: remind me in a week"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Later</span></button></span></p>
 </div>
 <div id="library" class="page" hidden="">
 
@@ -786,8 +787,8 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     <li><button data-mock="builder"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 7h9M18 7h1M5 17h1M10 17h9"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>Mock builder</strong><small>25 · 50 · 100 questions</small></button></li>
   </ul>
 </details>
-</section><section data-pane="revision" data-title="Quick revision" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search notebook" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel" href="?home=1"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10v16l-5-4-5 4z"/></svg>Nothing saved yet</h2><a href="?tab=chapters" aria-label="Browse chapters"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg>Chapters</a><a href="?chapter=bank" aria-label="Find a question"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg>Questions</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
-<div class="notebook-backup"><p id="backupOverview" role="status" hidden>Saved on this phone</p><p class="card-status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="backupSentStatus">No backup yet</span><button type="button" class="tip" popovertarget="tipBackup" aria-label="About backups"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button></p><div class="card-actions"><button id="backupNotebook" aria-label="Back up notebook"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span>Save file</span></button><button id="sendNotebook" aria-label="Send backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></svg><span>Send</span></button><button id="restoreNotebook" aria-label="Restore from backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V5M8 8.5l4-4 4 4M5 19h14"/></svg><span>Restore</span></button></div><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p id="tipBackup" popover class="tip-text">Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
+</section><section data-pane="revision" data-title="Quick revision" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search notebook" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel" href="?home=1"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10v16l-5-4-5 4z"/></svg>Nothing saved yet</h2><a href="?tab=chapters" aria-label="Browse chapters"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg>Chapters</a><a href="?chapter=bank" aria-label="Questions: find a question"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg>Questions</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
+<div class="notebook-backup"><p id="backupOverview" role="status" hidden>Saved on this phone</p><p class="card-status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="backupSentStatus">No backup yet</span><button type="button" class="tip" popovertarget="tipBackup" aria-label="About backups"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button></p><div class="card-actions"><button id="backupNotebook" aria-label="Save file: back up notebook"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span>Save file</span></button><button id="sendNotebook" aria-label="Send backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></svg><span>Send</span></button><button id="restoreNotebook" aria-label="Restore from backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V5M8 8.5l4-4 4 4M5 19h14"/></svg><span>Restore</span></button></div><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p id="tipBackup" popover class="tip-text">Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
 <div id="backupRecovery"></div>
 <details id="appearanceStatus">
 <summary id="appearanceSummary" title="Show release, storage and snapshot details">Storage and offline status</summary>
@@ -1008,7 +1009,7 @@ for(const entry of orderedChapters){
   if(entry.studyOnly){const note=document.createElement('small');note.className='library-progress';note.textContent='Summary only';name.append(note);}
   const actions=document.createElement('span');actions.className='chapter-actions';li.append(actions);
   // The row's title is the tap that opens the chapter (the Summary, or the Book text when there is no Summary).
-  name.setAttribute('aria-label',(hasSummary?'Summary':'Book text')+' · '+(isSpecialChapter(id)?'':id+' · ')+entry.title);
+  name.setAttribute('aria-label',(isSpecialChapter(id)?'':id+' · ')+entry.title+[...name.querySelectorAll('small')].map(n=>' · '+n.textContent).join('')+' · '+(hasSummary?'Summary':'Book text'));
   li.dataset.chapterRow=id;li.dataset.readingChapter=hasSummary?studyId:id;li.dataset.search=id+' '+entry.title+' '+name.textContent+' '+(chapterSearchNames[id]||'');$('#chapterRows').append(li);
 }
 const CHAPTER_SORT_KEY='hazzard-chapters-sort-v1';
@@ -1522,11 +1523,11 @@ bookMarkInput.type='checkbox';bookMarkInput.id='showPrintedMarks';bookMarkChoice
 bookMarkInput.checked=false;
 
 const offlineGroup=document.createElement('section');offlineGroup.className='settings-appearance';offlineGroup.setAttribute('aria-labelledby','offlineHeading');
-offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span>Offline</span><button type="button" class="tip" popovertarget="offlineNotebookNote" aria-label="About the offline copy">'+HazzardIcon('info')+'</button></h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" disabled aria-describedby="offlineNotebookNote" aria-label="Download the offline copy again">'+HazzardIcon('redo')+'<span>Download again</span></button></div><p id="offlineNotebookNote" popover class="tip-text">The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.</p>';
+offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span>Offline</span><button type="button" class="tip" popovertarget="offlineNotebookNote" aria-label="About the offline copy">'+HazzardIcon('info')+'</button></h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" disabled aria-describedby="offlineNotebookNote" aria-label="Download again: the offline copy">'+HazzardIcon('redo')+'<span>Download again</span></button></div><p id="offlineNotebookNote" popover class="tip-text">The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.</p>';
 settingsPage.insertBefore(offlineGroup,settingsParts.get('whatsNew'));
 // Private question packs live on a page of their own (private-pack.html) and in their own database; nothing here reads them.
 const privatePackGroup=document.createElement('section');privatePackGroup.className='settings-appearance';privatePackGroup.setAttribute('aria-labelledby','privatePackHeading');
-privatePackGroup.innerHTML='<h2 id="privatePackHeading">'+HazzardIcon('lock')+'<span>Private question packs</span>'+HazzardTip('tipPrivatePacks','About private question packs','Import a pack file you hold for personal study. It stays in this browser on this phone: never uploaded, synced or saved in notebook backups. Its questions join the question bank as practice items and its notes appear at the end of their chapter\u2019s Summary, on this phone only.')+'</h2><p class="meta" id="privatePackSummary" hidden></p><div class="card-actions"><a class="card-link" href="private-pack.html" aria-label="Import, practise or remove private question packs">'+HazzardIcon('upload')+'<span>Open</span></a></div>';
+privatePackGroup.innerHTML='<h2 id="privatePackHeading">'+HazzardIcon('lock')+'<span>Private question packs</span>'+HazzardTip('tipPrivatePacks','About private question packs','Import a pack file you hold for personal study. It stays in this browser on this phone: never uploaded, synced or saved in notebook backups. Its questions join the question bank as practice items and its notes appear at the end of their chapter\u2019s Summary, on this phone only.')+'</h2><p class="meta" id="privatePackSummary" hidden></p><div class="card-actions"><a class="card-link" href="private-pack.html" aria-label="Open: import, practise or remove private question packs">'+HazzardIcon('upload')+'<span>Open</span></a></div>';
 settingsPage.insertBefore(privatePackGroup,settingsParts.get('whatsNew'));
 // This device's imported packs, if any: questions in the bank and chapters with Study notes.
 window.HazzardPrivateBank?.summary().then(s=>{const line=$('#privatePackSummary');if(!line||!(s.questions||s.noteChapters))return;line.textContent=[s.questions?s.questions.toLocaleString('en-GB')+' questions in the bank':'',s.noteChapters?'Ham\u2019s notes in '+s.noteChapters+' chapters':''].filter(Boolean).join(' \u00b7 ');line.hidden=false;}).catch(()=>{});
@@ -1622,7 +1623,7 @@ function displayPane(name,snap=null){
     settingsPage.classList.toggle('settings-subpage',!!sectionPage);
     for(const node of settingsPage.children)node.classList.toggle('settings-active-section',node===sectionPage);
     $('#readerDebug').open=debug||section===$('#readerDebug');$('#whatsNewGroup').open=section===$('#whatsNewGroup');
-    const backupGroup=settingsParts.get('backup');if(backupGroup)backupGroup.open=true;
+    const backupGroup=settingsParts.get('backup');if(backupGroup){backupGroup.open=true;backupGroup.querySelector('[data-pane]').hidden=false;}
     if(section||debug)sectionTitle.textContent=debug?'Diagnostics':section.querySelector(':scope>summary')?.textContent||'Settings';
     if(section){section.open=true;const child=section.querySelector('[data-pane]');if(child)child.hidden=false;requestAnimationFrame(()=>{
       section.scrollIntoView({block:'start'});
@@ -2041,6 +2042,7 @@ function syncMarkingUI(){
   const underline=!erasing&&colour==='green';document.documentElement.dataset.markStyle=erasing?'erase':underline?'underline':'fill';
   document.documentElement.style.setProperty('--current-mark',erasing||underline?'transparent':'var(--hl-'+colour+')');
   markBar.hidden=panel.open||currentView!=='reader'||$('#highlightEditor').hidden;
+  if(markBar.hidden&&markBar._watcher){markBar._watcher.destroy();markBar._watcher=null;}
   appTabs.hidden=(!examBar.hidden&&!panel.open)||Boolean(document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])'));
   document.body.classList.toggle('mark-bar-open',!markBar.hidden);
 }
@@ -4742,6 +4744,8 @@ addEventListener('hazzard-flashcards-change',refreshCardMarks);
 addEventListener('storage',e=>{if(e.key===HazzardFlashcards.KEY)refreshCardMarks();});
 function showMark(kind,id,mark){
   activeMark={kind,id,mark};editor.hidden=false;scrollIntentUntil=0;syncMarkingUI();
+  // Phone Back closes the highlight menu first (Chrome's CloseWatcher; without it Back leaves the page as before).
+  if(window.CloseWatcher&&!markBar._watcher&&!markBar.hidden){markBar._watcher=new CloseWatcher();markBar._watcher.onclose=()=>{markBar._watcher=null;dismissMarkBar(true);};}
   const root=kind==='answer'?document.querySelector('.mcq-explanation'):copy;
   const placed=root?.querySelector('[data-mark-key="'+CSS.escape(id)+'"][data-point]')?.dataset.point;
   const pointLabel=mark.number?'Remove number '+(placed||mark.number):'Add number';
@@ -5195,10 +5199,10 @@ function paintReadingToggle(button,chapter,study,inLibrary=false){
   const read=manualRead(chapter),action=read?'Mark as unread':'Mark as read';
   if(inLibrary){
     button.textContent=read?'✓ Completed':'Mark read';
-    button.setAttribute('aria-label',(read?'Completed. ':'Not yet read. ')+action);
+    button.setAttribute('aria-label',read?'Completed. '+action:'Mark read. Not yet read');
   }else{
     button.textContent=read?'✓ Marked as read':(study?'Mark summary as read':'Mark as read');
-    button.setAttribute('aria-label',(read?'Marked as read. ':'Not marked as read. ')+action);
+    button.setAttribute('aria-label',read?'Marked as read. '+action:button.textContent+'. Not marked as read');
   }
   button.title=action;button.setAttribute('aria-pressed',String(read));
 }
@@ -6093,13 +6097,14 @@ function refreshResume(){
   const study=base==='articles'?'articles':base==='law'?'laws':base?base+'s':null;
   const book=manifestChapters.find(c=>String(c.number)===base);
   const heading=$('#resumeTitle'),context=$('.resume-card .eyebrow'),resume=$('#resume');
-  heading.hidden=context.hidden=!study;
+  heading.hidden=false;context.hidden=!study;
+  if(!study)heading.textContent='Choose a chapter';
   if(study){
     context.textContent=isSpecialChapter(base)?'Continue':'Chapter '+base;
     heading.textContent=book?.title||chapterLabel(base);
   }
   resume.innerHTML=HazzardIcon(study?'play':'book')+'<span>'+(study?'Resume':'Chapters')+'</span>';
-  resume.setAttribute('aria-label',study?'Resume chapter summary':'Choose a chapter');
+  if(study)resume.setAttribute('aria-label','Resume chapter summary');else resume.removeAttribute('aria-label');
   resume.href=study?'?chapter='+encodeURIComponent(study)+'&resume=1':'?tab=chapters';
   HazzardStudyHome.refresh(manifestChapters,homeReadingKeys);
   refreshHomeStatus();
@@ -6113,7 +6118,7 @@ function refreshHomeStatus(){
   const offline=$('#offlineReady'),full=(offline.hidden?'Preparing offline reading':offline.textContent)+' · '+$('#storageProtection').textContent.replace(/^Storage:\s*/,'');
   const state=$('#releaseStatus').dataset.status,percent=/\d+%/.exec(offline.textContent)?.[0];
   $('#homeStatus').textContent=state==='ready'||state==='offline'?'Offline ready':state==='waiting'?'Update ready':percent?'Saving '+percent:state==='downloading'||offline.hidden?'Preparing':'Online only';
-  $('#homeStatusLink').title=full;$('#homeStatusLink').setAttribute('aria-label',full);
+  $('#homeStatusLink').title=full;$('#homeStatusLink').setAttribute('aria-label',$('#homeStatus').textContent+' · '+full);
 }
 new MutationObserver(refreshHomeStatus).observe($('#storageProtection'),{childList:true,subtree:true,characterData:true});
 new MutationObserver(refreshHomeStatus).observe($('#offlineReady'),{attributes:true,childList:true,subtree:true});
@@ -6172,9 +6177,9 @@ function chapterNavigation(){
   const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();
   const findLabel=mcq?.active?'Find questions':'Find on this page';
   $('#findToggle').setAttribute('aria-label',findLabel);$('#findToggle').title=findLabel;
-  title.disabled=!chapter;
+  title.disabled=!chapter||!!copy.dataset.notLoaded;
   if(!chapter){delete title.dataset.panel;return;}
-  title.dataset.panel='contents';title.setAttribute('aria-expanded','false');
+  if(copy.dataset.notLoaded)delete title.dataset.panel;else{title.dataset.panel='contents';title.setAttribute('aria-expanded','false');}
   const study=base==='law'?'laws':base==='articles'?'articles':base+'s',isStudy=cid==='articles'||cid!==base;
   if(base==='articles'){
     const b=document.createElement('button');b.dataset.chapter='articles';b.textContent='Summary';
@@ -6206,7 +6211,7 @@ function chapterNavigation(){
     b.title=label;b.setAttribute('aria-label',(side==='previous'?'Previous':'Next')+' '+(isStudy?'chapter summary':'book chapter')+': '+label);nav.append(b);
   }
   nav.classList.add('endcap');copy.after(nav);
-  if(currentMode!=='questions')nav.prepend(readingToggle(cid,isStudy,false));
+  if(currentMode!=='questions'&&!copy.dataset.notLoaded)nav.prepend(readingToggle(cid,isStudy,false));
 }
 syncTabs();
 // Notebook backups still round-trip legacy opaque values. No timer runs or creates a store.
@@ -7882,7 +7887,7 @@ function bindChapterTools(){
   const info=document.getElementById('chapterInfoButton'),nodes=articleInfo.get(copy)||[];
   info.hidden=!nodes.length;info.onclick=showChapterInfo;
   const list=$('[data-pane="contents"] .rows');list.replaceChildren();
-  HazzardSections.mount({copy,scroll:readerScroll,title:()=>chapterTitle,landOnHeading:heading=>{
+  HazzardSections.mount({copy,scroll:readerScroll,title:()=>chapterTitle,questions:()=>currentMode==='questions',landOnHeading:heading=>{
     revealReading(heading,{block:'nearest',inline:'nearest'});
     const align=()=>{if(heading.isConnected&&!readerScroll.inert)readerScroll.scrollTop+=heading.getBoundingClientRect().top-(readingTopEdge()+8);};
     align();requestAnimationFrame(()=>requestAnimationFrame(align));
