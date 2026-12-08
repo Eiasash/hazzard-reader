@@ -9,6 +9,8 @@
   const version = () => window.HazzardRelease?.version || '';
   function dot() {
     try { seen = localStorage.getItem(KEY) || ''; } catch {}
+    // A first visit has no earlier release to announce: start from the current one.
+    if (!seen && version()) { seen = version(); try { localStorage.setItem(KEY, seen); } catch {} }
     button.textContent = 'What’s new';
     const unread = !!version() && seen !== version();
     const gear = document.querySelector('#appTabs [data-tab="tools"], #settingsGear');
