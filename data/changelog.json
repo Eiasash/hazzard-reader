@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v538",
+      "version": "v539",
       "date": "2026-12-08",
       "changes": [
         "Study and Quick revision flow rewrite with 15-item recall drills: Pressure Injuries, Rehabilitation, Major Depression, Incontinence, Pain Management"
+      ]
+    },
+    {
+      "version": "v538",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages and Quick revision rewritten into one fluid teaching flow: Biology of Aging and Longevity; Kidney Diseases; Hip Fractures; Perioperative Care: Evaluation and Management; Osteoporosis; Sleep Disorders"
       ]
     },
     {
