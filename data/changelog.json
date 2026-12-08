@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v536",
+      "version": "v537",
       "date": "2026-12-08",
       "changes": [
         "Study pages and Quick revision rewritten into one fluid teaching flow: Biology of Aging and Longevity; Kidney Diseases; Hip Fractures; Perioperative Care: Evaluation and Management; Osteoporosis; Sleep Disorders"
+      ]
+    },
+    {
+      "version": "v536",
+      "date": "2026-12-08",
+      "changes": [
+        "Study v2 layout, Key numbers, and full Cram panels for Palliative Care, Rheumatoid Arthritis & Autoimmune Diseases, Infection & Antimicrobials, and Pneumonia & Tuberculosis"
       ]
     },
     {
