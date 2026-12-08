@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v523",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Kidney Diseases; Chronic Obstructive Pulmonary Disease; Hip Fractures; Aging of the Endocrine System and Non-Thyroid Endocrine Disorders"
+      ]
+    },
+    {
       "version": "v522",
       "date": "2026-12-08",
       "changes": [
