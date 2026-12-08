@@ -4121,203 +4121,226 @@
     ],
     "14s": [
       {
-        "title": "Model Selection, Age-Friendly 4Ms & QI vs Research",
-        "mnemonic": "4Ms (Matters, Medication, Mentation, Mobility) + Fit Payment to Model",
+        "title": "Model Selection, Age-Friendly 4Ms & Quality Improvement vs. Research",
+        "mnemonic": "4Ms (Matters, Medication, Mentation, Mobility) + Match Local Problem & Incentives",
         "page": "191–194",
         "groups": [
           {
-            "title": "Common Goals & Key Components (p191–192)",
+            "title": "Common Goals & Model Selection (p191–192)",
             "items": [
-              "Common goals of geriatrics models: engage patients and families in care plans, enable patients to remain safely in the least restrictive site of care, and focus on prevention strategies that optimize functional status and quality of life.",
-              "Table 14-1 seven key components of successful geriatric best practice models: (1) enable older adults to remain safely at home, (2) prevent functional disability, (3) preserve patient quality of life, (4) respect patient values, preferences, and goals, (5) consider patient safety, (6) address the needs of family caregivers, and (7) appreciate and address the patient's psychosocial needs.",
-              "Choosing a model: define the local problem and scope and costs, gain leader and stakeholder buy-in, select an evidence-based model, verify local feasibility (team and resources), gather older adult and family caregiver input, and ensure ability to measure outcomes."
+              "Overarching goals: engage patients and families, keep older adults safely in the least restrictive site of care, and optimize function and quality of life.",
+              "Seven core best-practice elements: remain safely at home, prevent functional disability, preserve quality of life, respect values and goals, ensure patient safety, support family caregivers, and address psychosocial needs.",
+              "Six selection steps: define local problem and scope, gain leader and stakeholder support, pick an evidence-based model, verify local team and resource feasibility, gather older adult and caregiver input, and measure outcomes."
             ]
           },
           {
             "title": "Age-Friendly Frameworks (p192)",
             "items": [
-              "WHO Age-Friendly Systems and Communities: global policy framework addressing outdoor spaces and public buildings, transportation, housing, social participation, respect and social inclusion, civic participation and employment, communication and information, community support, and health services.",
-              "Age-Friendly Health Systems (AFHS; John A. Hartford Foundation and Institute for Healthcare Improvement): applies evidence-based geriatric models across emergency, inpatient, post-acute, home, and ambulatory care using the 4Ms: What Matters to the older person, Medication, Mentation, and Mobility."
+              "WHO Age-Friendly Systems and Communities: policy framework covering outdoor spaces and public buildings, transportation, housing, social participation, respect and inclusion, civic participation and employment, communication and information, community support, and health services.",
+              "Age-Friendly Health Systems (IHI/JAHF): embeds evidence-based models across emergency, inpatient, post-acute, home, and clinic settings via the 4Ms—What Matters, Medication, Mentation, and Mobility (Harrison's 22e adds Multicomplexity for the 5Ms)."
             ]
           },
           {
-            "title": "Geriatrics Models vs Quality Improvement vs Research (p192–193)",
+            "title": "Models vs. Quality Improvement vs. Research & Financing Alignment (p192–194)",
             "items": [
-              "Quality improvement (QI): changes performance for a local gap, often shorter-term using Plan-Do-Study-Act (PDSA) experiential cycles; funded by hospital quality or patient safety departments; requires IRB (institutional review board) exemption; tracks how relevant outcomes change over time.",
-              "Geriatrics models of care: replicate proven interventions (such as ACE or HELP) for a unique older population over longer periods; initially supported by grants or philanthropy then yearly budgets; requires IRB exemption to record and share outcomes; tracks predetermined outcomes over time and lessons learned.",
-              "Research: discovers new knowledge; funded by grants or organizational support; requires formal IRB review; compares predetermined clinical outcomes against a nontreatment group.",
-              "Models can incorporate QI methods—for example, a community HELP site whose outcomes fell short used QI to assess and manage fidelity to key ingredients and improve results."
+              "Quality improvement (QI): shorter-term local performance change using Plan-Do-Study-Act (PDSA) cycles; IRB exemption; tracks outcome change over time.",
+              "Geriatrics models: replicate proven interventions (e.g., ACE, HELP) over longer periods for defined older populations; IRB exemption to record/share outcomes; often integrate QI to audit fidelity.",
+              "Research: discovers generalizable new knowledge; formal IRB review; compares predetermined outcomes against a control group.",
+              "Financial alignment: volume-based fee-for-service payment underfunds prevention and team coordination, whereas episode-based, value-based, or capitated integrated financing rewards preventing avoidable hospitalizations and functional decline."
             ]
           }
         ],
-        "note": "A clinically effective model can fail financially if deployed in a payment system that penalizes reduced hospital utilization; always check who bears startup costs and who captures downstream savings.",
-        "revisionGroup": "Choose a model that fits"
+        "note": "Start with the local clinical failure—not a program acronym—and confirm that the organization funding the team benefits when avoidable admissions fall.",
+        "revisionGroup": "Framework for geriatric care models"
       },
       {
-        "title": "Acute Care for Elders (ACE): Unit, MACE, Consult & ACE Tracker",
-        "mnemonic": "ACE = 4 Pillars (Prepared Environment, Patient-Centered Nursing, Medical Review, Early Transition IDT)",
+        "title": "Acute Care for Elders: Dedicated Unit, Mobile ACE, Consult & Tracker",
+        "mnemonic": "ACE = 4 Pillars (Prepared Environment, Patient-Centered Nursing, Medical Review, Early-Transition IDT)",
         "page": "194–198",
         "groups": [
           {
-            "title": "ACE Unit Core Components & Team (p194, 197)",
+            "title": "Dedicated ACE Unit Core Design (p194, 197)",
             "items": [
-              "Purpose: prevent functional decline and restore independent physical functioning in hospitalized, medically ill older adults by merging geriatric assessment with continuous quality improvement.",
-              "Four core components: (1) prepared physical environment enhancing safety and independence, (2) patient-centered nursing guidelines for assessment and management, (3) medical care review to ensure safe, appropriate care, and (4) interdisciplinary team (IDT)-based care including early planning for transition to home or post-acute care.",
-              "Core IDT: geriatrician medical director (paid via legal contract with sponsoring hospital), geriatrics clinical nurse specialist (CNS), trained registered nurses, social worker, dietitian, and physical and occupational therapists; later iterations add clinical pharmacists, chaplains, hospitalists, and case managers.",
-              "Daily IDT rounds briefly review functional status, principal diagnoses and treatments, anticipated length of stay, and post-acute needs; clinicians find it most feasible to define exclusions (such as need for ICU care or unstable vital signs) rather than narrow inclusion rules."
+              "Purpose: prevent hospital-associated disability and restore independent physical functioning in acutely ill medical inpatients.",
+              "Four pillars: (1) prepared physical environment, (2) patient-centered nursing guidelines, (3) medical care review (deprescribing, tether removal), and (4) daily interdisciplinary team (IDT) rounds with transition planning starting on admission.",
+              "Core IDT: geriatrician medical director, geriatrics clinical nurse specialist (CNS), trained RNs, social worker, dietitian, physical and occupational therapists (later adding clinical pharmacists, chaplains, hospitalists, case managers).",
+              "Admission triage: most practical to define exclusions (ICU need, unstable vital signs) rather than narrow inclusions."
             ]
           },
           {
-            "title": "Clinical Trial Evidence & Limitations (p194–195)",
+            "title": "Clinical Outcomes & Limitations (p194–195)",
             "items": [
-              "Three randomized clinical trials confirmed that ACE unit patients, compared with usual care, were discharged with less disability, shorter hospital length of stay, lower likelihood of skilled nursing facility (SNF) transition, and slightly lower total hospitalization costs.",
-              "Additional reported benefits across trials and ACE-like programs: higher satisfaction among caregivers, nurses, and physicians; fewer falls and physical restraints; better performance-based mobility; reduced 30-day readmissions; and in one study, trends toward less hospital-associated disability at discharge with lower disability or nursing home placement at 1 year.",
-              "Most consistent outcomes across ACE trials: significant reductions in hospital length of stay and costs (aligning with the triple aim).",
-              "Limitations: limited bed capacity on a small unit, initial rollout and staff training costs, assembling and maintaining the IDT, and capturing metrics to prove the value proposition."
+              "Three RCTs: less disability at discharge, shorter length of stay (LOS), fewer skilled nursing facility (SNF) transfers, slightly lower total hospital costs, and higher caregiver, nurse, and physician satisfaction; LOS and cost reductions are the most consistent outcomes.",
+              "13-trial meta-analysis (6,839 adults): fewer falls (RR 0.51), less delirium (RR 0.73), less functional decline from 2-week prehospital baseline (RR 0.87), shorter stay (−0.61 days), fewer nursing home discharges (RR 0.82), lower costs—and NO mortality reduction (correcting the book's summary table).",
+              "Limitations: limited bed capacity on a small unit, startup and training costs, IDT staffing maintenance, and proving value metrics."
             ]
           },
           {
-            "title": "ACE Adaptations Without a Dedicated Unit (p194, 197–198)",
+            "title": "Hospital-Wide Adaptations Without a Dedicated Unit (p194, 197–198)",
             "items": [
-              "Virtual ACE / ACE without walls / Mobile ACE (MACE): preserves fidelity to core ACE components despite lacking dedicated unit environmental adaptations.",
-              "MACE: mobile IDT (geriatrician, social workers, clinical nurse specialists, consulting PT/OT/dietitian as needed) seeing older adults on medical-surgical units to reduce hospitalization hazards, facilitate transitions, and educate patients and families; a clinical trial showed lower adverse events, shorter hospital stays, and improved satisfaction with transitions.",
-              "ACE Tracker and e-geriatrician: automated EHR spreadsheet flagging geriatric conditions, quality measures, and risk factors (falls, pressure ulcers, Beers meds, readmission risk) paired with off-campus e-geriatrician consultation—disseminating ACE principles to remote and rural hospitals without on-site geriatricians.",
-              "ACE Consult Service: geriatrician (or nurse practitioner under geriatrician supervision) across hospital settings to clarify diagnoses, address geriatric syndromes (delirium, dementia, BPSD, polypharmacy, frailty, falls, malnutrition, elder abuse and neglect, depression), identify goals of care, and advise the primary team."
+              "Mobile ACE (MACE): mobile IDT (geriatrician, social workers, clinical nurse specialists; consulting PT/OT/dietitian) rounding on medical-surgical wards; prospective matched cohort study showed fewer adverse events (9.5% vs. 17.0%), 0.8-day shorter stay, and higher transition satisfaction (no change in 30-day readmission or function).",
+              "ACE Consult Service: geriatrician (or supervised NP) advises primary teams across wards on polypharmacy, delirium, dementia/BPSD, frailty, falls, malnutrition, abuse/neglect, depression, and goals of care.",
+              "ACE Tracker + e-Geriatrician: automated EHR risk spreadsheet paired with off-site e-geriatrician teleconferencing to spread ACE principles to remote/rural hospitals."
             ]
           }
         ],
-        "note": "Unlike an ACE unit, MACE and ACE Consult extend geriatric expertise across wards without dedicated environmental redesign; ACE Consult relies on primary teams to act on recommendations.",
-        "revisionGroup": "Hospital and perioperative care"
+        "note": "MACE and ACE Consult extend ACE principles across standard wards without physical redesign; unlike a unit, ACE Consult depends on primary teams implementing recommendations.",
+        "revisionGroup": "Hospital-based models"
       },
       {
-        "title": "Inpatient Delirium, Nursing & Mobility Models: HELP, NICHE & VA STRIDE",
-        "mnemonic": "HELP = Age 70+ & 6 Risks (Delirium 15% → 9.9%); NICHE = GRN Nurses; VA STRIDE = Early Supervised Walks",
+        "title": "Inpatient Delirium, Nursing Competence & Early Mobility: HELP, NICHE & Hospital STRIDE",
+        "mnemonic": "HELP = Age 70+ & 6 Risks (15.0% → 9.9%); NICHE = GRN Nurses; Hospital STRIDE = ≤24 h Eval + Daily Walks",
         "page": "195, 198–200",
         "groups": [
           {
-            "title": "AGS CoCare: Hospital Elder Life Program (HELP) (p195, 198–199)",
+            "title": "Hospital Elder Life Program (AGS CoCare: HELP) (p195, 198–199)",
             "items": [
-              "Target population: hospitalized patients aged 70 and older with at least one risk factor for delirium.",
-              "Six standardized risk-factor protocols: (1) cognitive impairment (orientation, cognitive stimulation, socialization), (2) sleep deprivation (warm drink, relaxation, music, unit noise reduction, back massage), (3) immobility (early mobilization, minimal tethers, exercises), (4) visual impairment (visual aids, adaptive equipment, large print), (5) hearing impairment (amplifying devices, earwax removal, communication techniques), and (6) dehydration (oral volume repletion, feeding assistance).",
-              "Team structure: advanced practice or geriatric-trained nurse (program coordinator / Elder Life Nurse specialist who trains volunteers and oversees protocols), Elder Life specialist, geriatrician (paid via hospital contract), and trained supervised volunteers collaborating with the unit IDT (recent adaptations allow non-volunteers).",
-              "Evidence: in the prospective individual-matched Delirium Prevention Trial, delirium incidence fell from 15.0% to 9.9% versus usual care (matched odds ratio 0.60; the chapter calls it a 40% reduction), with significantly fewer delirious days and total episodes, though delirium severity and recurrence rates were NOT reduced. Across studies, HELP is consistently associated with lower delirium, functional decline, cognitive decline, hospital length of stay, and falls (Table 14-4 also lists decreased sitter use), and is effective and cost-effective for moderate-risk patients.",
-              "Effectiveness correlates directly with adherence to protocols; HELP has been replicated across medical, surgical, telemetry, ICU, ED, nursing home, and home care settings."
+              "Target: hospitalized adults aged ≥70 years with ≥1 delirium risk factor.",
+              "Six standardized nonpharmacologic protocols: cognitive impairment (orientation, stimulation, socialization), sleep deprivation (warm drink, relaxation, music, noise reduction, back massage), immobility (early mobilization, minimal tethers, exercises), visual impairment (aids, adaptive equipment, large print), hearing impairment (amplifiers, cerumen removal, communication), and dehydration (oral repletion, feeding assistance).",
+              "Team: Elder Life Nurse specialist (trains/oversees volunteers), Elder Life specialist, geriatrician, and trained supervised volunteers (newer adaptations permit non-volunteer staff) partnering with ward IDT.",
+              "Evidence: Delirium Prevention Trial cut delirium incidence from 15.0% to 9.9% (matched OR 0.60; 34% RRR; chapter states 40% reduction), with fewer delirious days (105 vs. 161) and episodes (62 vs. 90), but NO change in severity or recurrence. Meta-analysis (14 studies): delirium OR 0.47, falls OR 0.58. Effectiveness depends directly on protocol adherence."
             ]
           },
           {
             "title": "Nurses Improving Care for Health System Elders (NICHE) (p195, 199)",
             "items": [
-              "Nursing care model improving hospital care quality and geriatric nursing competence; foundational role is the Geriatric Resource Nurse (GRN), a staff nurse trained as the unit's clinical geriatric resource via education and modeling by a NICHE coordinator.",
-              "Provides evidence-based tools for pain management, pressure ulcer prevention, adverse medication events, delirium, falls, and urinary incontinence; promotes IDT collaboration and benchmarking.",
-              "Implemented in hospitals (nearly 500 NICHE-designated hospitals in the US and several other countries; many ACE units and HELP programs are based in NICHE-designated hospitals), long-term care facilities, and home health care; hospitals pay an annual fee to NICHE."
+              "Nursing workforce model anchored by the Geriatric Resource Nurse (GRN), preparing bedside nurses as unit clinical resources through education and modeling by a NICHE coordinator.",
+              "Evidence-based tools target pain, pressure injuries, adverse drug events, delirium, falls, and urinary incontinence across hospitals (nearly 500 designated sites), long-term care, and home health."
             ]
           },
           {
-            "title": "VA-Based STRIDE Program (p195, 199–200)",
+            "title": "Inpatient Early Supervised Walking (Hospital STRIDE) (p195, 199–200)",
             "items": [
-              "Assisted Early Mobility for Hospitalized Older Veterans: supervised inpatient walking program maintaining musculoskeletal strength and mobility.",
-              "Core workflow: physician referral, early PT gait and balance assessment within 24 hours of admission, daily supervised walks by a therapy assistant or physical therapy aide following vital-sign and safety protocols, plus patient and family education on daily ambulation.",
-              "Exclusions: admission from a nursing home, planned surgery, bed rest order, chest pain or angina pectoris, new neurologic deficit, inability to follow a one-step command, or inability to walk.",
-              "Outcomes: feasible and safe; participants were less likely to be discharged to a skilled nursing facility than a demographically and clinically similar comparison group, without requiring a nurse or PT to lead daily walks."
+              "Workflow: physician referral, PT gait/balance assessment within 24 hours of admission, daily supervised walks by a therapy assistant or aide using vital-sign/safety protocols, plus patient/family ambulation education.",
+              "Safety exclusions for aide-led protocol: nursing home admission, planned surgery, bed-rest order, chest pain/angina, new neurologic deficit, inability to follow a one-step command, or inability to walk.",
+              "Outcomes: feasible, safe, lower SNF discharge; 2023 8-hospital stepped-wedge trial confirmed lower SNF discharge (8% vs. 13%; adjusted OR 0.6) with no change in LOS (rate ratio 1.0) or inpatient falls (OR 0.8)."
             ]
           }
         ],
-        "note": "Do not confuse hospital VA STRIDE (early supervised inpatient walking, p199–200) with outpatient STRIDE (nurse-led multifactorial fall-injury prevention trial, p202).",
-        "revisionGroup": "Hospital and perioperative care",
-        "revisionRepeats": [
-          "1.1"
-        ]
+        "note": "Keep inpatient hospital STRIDE (early supervised walking, p199–200) strictly separate from outpatient STRIDE (community fall-injury trial, p202).",
+        "revisionGroup": "Hospital-based models"
       },
       {
-        "title": "Perioperative Geriatrics Models: CoCare: Ortho, ACS GSV & Duke POSH",
-        "mnemonic": "Ortho = Urgent Hip Fracture Co-Mgmt; GSV = Hospital Standards; POSH = Elective Preop Optimization",
+        "title": "Perioperative Geriatric Models: CoCare: Ortho, Surgery Verification & POSH",
+        "mnemonic": "Ortho = Urgent Hip Fracture Co-Mgmt; GSV = Hospital Standards; POSH = Elective Preop Clinic",
         "page": "195, 200",
         "groups": [
           {
             "title": "AGS CoCare: Ortho (p195, 200)",
             "items": [
-              "Geriatrics-Orthopedics co-management model pairing geriatricians or specially trained physicians, nurse practitioners, and physician assistants with orthopedic surgeons during the perioperative care of older adults with hip fractures and multimorbidity.",
-              "Demonstrated outcomes: shorter time to surgery, reduced length of stay, reduced 30-day re-hospitalization, lower complication rates, lower mortality, and institutional cost savings."
+              "Orthogeriatric co-management pairing geriatricians or trained physicians, NPs, and PAs with orthopedic surgeons throughout perioperative hip fracture care.",
+              "Outcomes: shorter time to surgery, reduced LOS, fewer 30-day rehospitalizations, fewer complications, lower mortality (meta-analysis: in-hospital RR 0.60, long-term RR 0.83), and institutional savings."
             ]
           },
           {
             "title": "ACS Geriatric Surgery Verification (GSV) Program (p195, 200)",
             "items": [
-              "Hospital-level verification framework created by the American College of Surgeons establishing evidence-based standards for interdisciplinary perioperative geriatric surgical care.",
-              "Core standards include preoperative communication focused on outcomes that matter most to the patient, screening for geriatric vulnerabilities, improved medication management, geriatric-friendly rooms, revisiting goals of care for patients admitted to the ICU, discharge planning coordination, and effective transitions of care."
+              "Institution-level quality standards for geriatric surgical care: goal-aligned preoperative communication (what matters most), geriatric vulnerability screening, medication optimization, geriatric-friendly rooms, revisiting goals of care on ICU admission, discharge coordination, and safe transitions."
             ]
           },
           {
             "title": "Duke Perioperative Optimization of Senior Health (POSH) (p195, 200)",
             "items": [
-              "Quality improvement model integrating geriatrics, general surgery, and anesthesia teams for high-risk older adults undergoing elective surgeries.",
-              "Preoperative IDT (geriatrician, geriatric resource nurse, social worker, program administrator, nurse practitioner) targets multimorbidity, polypharmacy reduction, mobility, nutrition, and delirium prevention; POSH physicians also consult postoperatively on medications, pain, chronic disease, and complications.",
-              "Demonstrated outcomes: shorter hospital stays, lower readmission rates, fewer in-hospital complications, and greater likelihood of discharge home without a nursing home stay or home health care."
+              "Interdisciplinary preoperative optimization (geriatrician, GRN, social worker, program administrator, NP) partnering with surgery and anesthesia for high-risk older adults undergoing elective operations, plus postoperative consultation.",
+              "Targets multimorbidity, polypharmacy, mobility, nutrition, and delirium prevention; demonstrated shorter median LOS (4 vs. 6 days), fewer 7-day (2.8% vs. 9.9%) and 30-day (7.8% vs. 18.3%) readmissions, fewer mean complications (0.9 vs. 1.4), and more discharges home with self-care (62.3% vs. 51.1%)."
             ]
           }
         ],
-        "note": "Match the perioperative model to the clinical context: acute hip fracture (AGS CoCare: Ortho), elective high-risk surgery optimization (Duke POSH), or institution-wide surgical quality standards (ACS GSV).",
-        "revisionGroup": "Hospital and perioperative care"
+        "note": "Match model to surgical context: acute hip fracture (CoCare: Ortho), elective high-risk preop optimization (POSH), or hospital-wide standards (ACS GSV).",
+        "revisionGroup": "Hospital-based models"
       },
       {
-        "title": "Community Models: GRACE, STEADI & Outpatient STRIDE",
-        "mnemonic": "GRACE = 12 Protocols; STEADI vs STRIDE Falls",
+        "title": "Community Primary-Geriatric & Comprehensive Models: GRACE & PACE",
+        "mnemonic": "GRACE = Keeps PCP + NP/SW Home Visits + 12 Protocols; PACE = Transfers PCP + Day Center (Age ≥55)",
         "page": "196, 200–202",
         "groups": [
           {
             "title": "GRACE (Geriatric Resources for Assessment and Care of Elders) (p196, 200–201)",
             "items": [
-              "Original eligibility: age 65 or older, established primary care physician in community health centers of a large health system, and income below 200% of the federal poverty level.",
-              "Intervention: nurse practitioner and social worker support team perform initial and annual in-home comprehensive geriatric assessments, reviewed with a geriatrician-led IDT (pharmacist, PT, mental health social worker, community-based services liaison) and discussed with the PCP; uses integrated EMR and web-based tracking.",
-              "Twelve GRACE protocols: advance care planning, health maintenance, medication management, difficulty walking or falls, chronic pain, urinary incontinence, depression, hearing loss, visual impairment, malnutrition or weight loss, dementia, and caregiver burden.",
-              "RCT results: in high-risk patients, fewer ED visits, hospitalizations, and readmissions, with significantly reduced costs per high-risk enrollee by the second year; higher patient QoL (general health, vitality, social function, mental health) and high PCP ratings; 85% had IDT review within 30 days and an average of 5.3 protocols were activated per patient."
+              "Target: vulnerable, low-income community-dwelling adults aged ≥65 years who keep their established primary care physician (PCP).",
+              "Workflow: nurse practitioner (NP) and social worker (SW) perform initial and annual in-home comprehensive geriatric assessments, reviewed within 30 days (85% achieved) by a geriatrician-led IDT (pharmacist, PT, mental health SW, community liaison) and coordinated with the PCP via shared EMR/tracking.",
+              "12 standardized protocols (mean 5.3/patient): advance care planning, health maintenance, medication management, difficulty walking/falls, chronic pain, urinary incontinence, depression, hearing loss, visual impairment, malnutrition/weight loss, dementia, and caregiver burden.",
+              "2-year RCT (951 adults): higher QoL (general health, vitality, social function, mental health) and fewer ED visits overall; in the high-risk subgroup, fewer ED visits, hospitalizations, readmissions, and lower costs by year 2 (no overall change in ADLs or mortality)."
             ]
           },
+          {
+            "title": "PACE (Program of All-Inclusive Care for the Elderly) (p196, 201–202)",
+            "items": [
+              "Target: frail community-dwelling adults aged ≥55 years meeting institutional nursing-home care criteria yet able to live safely at home with support (~50% have dementia).",
+              "Structure: comprehensive primary, acute, rehabilitative, social, and long-term care anchored at an interdisciplinary day health center under pooled capitated financing—allowing flexible funding of nonmedical supports and equipment.",
+              "Key distinction & barriers: enrollees MUST transfer primary care to the PACE team (a major barrier alongside limited rural reach, enrollment delays, and low awareness). Mature programs show lower hospitalization/readmission, less institutionalization, and improved survival."
+            ]
+          }
+        ],
+        "note": "Primary-care ownership is the cleanest separator: GRACE preserves the patient's own PCP; PACE replaces the PCP with its day-center interdisciplinary team.",
+        "revisionGroup": "Community-based models"
+      },
+      {
+        "title": "Fall Prevention, Home Care, Dementia & Exercise Models",
+        "mnemonic": "STEADI 3 Steps; HBPC = Longitudinal Home PCP; IAH = 24–72 h Postdischarge; CAPABLE = OT-RN-Handyman; ADC = q4mo",
+        "page": "196, 202–203",
+        "groups": [
           {
             "title": "Community Fall Prevention: STEADI & Outpatient STRIDE (p196, 202)",
             "items": [
-              "CDC STEADI (Stopping Elderly Accidents, Death and Injuries): three core elements—(1) screen older adults at risk for falls, (2) assess modifiable risk factors, and (3) intervene (gait, balance and strength, optimizing or stopping fall-risk medications, ophthalmology for vision, podiatry for footwear, home safety). Demonstrated to reduce falls, improve health outcomes, and lower expenditures.",
-              "Outpatient STRIDE (Strategies to Reduce Injuries and Develop Confidence in Elders): nurse-led multifactorial fall-injury prevention partnering with PCPs, using standardized protocols for gait impairment, postural hypotension, vitamin D deficiency, home hazards, sensory impairment, and high-risk medications, with phone or in-person follow-up.",
-              "Outpatient STRIDE evidence conflict in book: the chapter text (p202) accurately reports that the pragmatic cluster-randomized trial did NOT show a significantly lower rate of a first adjudicated serious fall injury (whereas Table 14-4 on p196 erroneously prints the opposite)."
+              "CDC STEADI: (1) screen fall risk, (2) assess modifiable factors (gait/balance, postural BP, fall-risk drugs, vision, footwear, home hazards), (3) intervene across disciplines; reduces falls and costs.",
+              "Outpatient STRIDE: nurse-led multifactorial fall-injury prevention partnering with PCPs; cluster-RCT (5,451 adults ≥70 y) showed NO significant reduction in first adjudicated serious fall injury (4.9 vs. 5.3 per 100 person-years, HR 0.92, P = 0.25—correcting the book's summary table)."
+            ]
+          },
+          {
+            "title": "Home Medical & Functional Models: HBPC, IAH, Hospital at Home & CAPABLE (p193, 196, 202–203)",
+            "items": [
+              "Home-Based Primary Care (HBPC): longitudinal home primary care by geriatricians, NPs, social workers, LPNs, and coordinators with periodic follow-up and on-call coverage for frail homebound elders (dementia, HF, diabetes, COPD, stroke, severe arthritis); improves QoL and reduced 2-year total costs by 17% in a matched study.",
+              "Independence at Home (IAH): longitudinal home primary care for frail adults with ≥2 chronic conditions, ≥2 basic ADL deficits, and prior 12-month nonelective hospitalization + rehab; first home visit within 24–72 hours of discharge.",
+              "Hospital at Home: episodic acute hospital-level care at home substituting for admission; 2020 RCT showed 38% lower acute costs, less sedentary time, and lower 30-day readmissions (7% vs. 23%); 2024 Cochrane (20 RCTs) showed unchanged 6-month mortality (RR 0.88), lower residential care at 6 months (RR 0.53), and lower costs.",
+              "CAPABLE: occupational therapist (ADLs/IADLs, task barriers), registered nurse (pain, mood, meds, falls, incontinence, PCP communication), and handyman (home repairs) targeting self-identified daily goals; 2019 RCT (10 visits over 5 months) cut ADL disability scores by 30% (RR 0.70)."
+            ]
+          },
+          {
+            "title": "Specialty Outpatient & Group Exercise Models (p196, 203)",
+            "items": [
+              "UCLA Alzheimer's and Dementia Care (ADC): specialist-supervised NP co-management with PCPs/specialists; structured patient and caregiver assessment, care plans, caregiver training/support, and active monitoring at least every 4 months by phone; 1-year benefit in 58% of patients and 63% of caregivers.",
+              "Gerofit: outpatient group exercise for deconditioned adults aged ≥65 years able to function independently in a group; excludes inability to perform basic ADLs, inability to transfer, oxygen dependence, unstable cardiac disease, and moderate-to-severe cognitive impairment; sustains function, delays institutional care, and lowers mortality."
             ]
           }
         ],
-        "note": "Outpatient STRIDE had a negative primary endpoint for first adjudicated serious fall injury (p202).",
-        "revisionGroup": "Community and home models",
-        "revisionRepeats": [
-          "1.1"
-        ]
+        "note": "Outpatient STRIDE had a negative primary endpoint for first adjudicated serious fall injury (p202), whereas CAPABLE cut ADL disability by 30% in its RCT.",
+        "revisionGroup": "Home care and specialized outpatient models"
       },
       {
-        "title": "Home Care, Dementia & Exercise Models plus Implementation & Spread",
-        "mnemonic": "Home = HBPC / IAH (24–72h) / CAPABLE (OT-RN-Handyman); Spread = ECHO 4 Pillars",
-        "page": "196, 202–205",
+        "title": "Implementation, Sustainability & Dissemination",
+        "mnemonic": "3 Launch Steps + 6 Sustainability Keys (Patient on Advisory Board) + 4 Project ECHO Pillars",
+        "page": "203–205",
         "groups": [
           {
-            "title": "Home-Based Medical & Functional Models (p196, 202–203)",
+            "title": "Launching a Model (3 Steps) (p203–204)",
             "items": [
-              "Home-Based Primary Care (HBPC): longitudinal home primary care for the frailest older adults with severe disabling chronic illnesses (dementia, CHF, diabetes, COPD, stroke, severe arthritis); implemented in over 150 VA Medical Center sites; IDT includes geriatricians, NPs, social workers, LPNs, and office coordinators with periodic follow-up plus on-call telephone coverage; improves QoL without added cost.",
-              "CAPABLE (Community Aging in Place—Advancing Better Living for Elders): low-income community-dwelling seniors; interprofessional team of occupational therapist (ADLs/IADLs and task barriers), registered nurse (pain, mood, falls, medications, incontinence, sexual health, smoking cessation; communicates with PCP), and handyman (targeted home repairs). Improves ADLs/IADLs and QoL, lowers hospitalizations, and reduces falls."
+              "(1) Match the model to a local delivery problem using a patient story and organizational/financing context.",
+              "(2) Measure baseline performance and benchmark against other sites (partnering with hospital administration and using IHI tools).",
+              "(3) Build a business plan (costs/savings; philanthropy for startup) and communication plan, securing executive agreement before defining team roles and launching."
             ]
           },
           {
-            "title": "Specialty Outpatient & Exercise Models (p196, 203)",
+            "title": "Sustaining a Model (6 Keys) (p204)",
             "items": [
-              "UCLA Alzheimer's and Dementia Care (ADC) Program: health system-based co-management using an NP supervised by a physician dementia specialist partnering with PCPs and specialists; provides structured patient and caregiver needs assessment, individualized care plans, caregiver education and support groups, community referrals, and active monitoring with at least one telephone contact every 4 months. Improves care quality and clinical outcomes while lowering expenditures.",
-              "Gerofit: VA exercise and health-promotion program for deconditioned older veterans aged 65 and older able to function independently in a group setting. Exclusions: inability to perform basic ADLs, inability to transfer, oxygen dependence, unstable cardiac disease, and moderate to severe cognitive impairment. Dissemination study showed delayed institutional care, sustained physical function, improved well-being, and lower mortality."
+              "(1) Convert planning team to an advisory committee including a patient (oversight and annual report, not daily HR).",
+              "(2) Track validated benchmarked outcomes; if gains lag, audit measure reliability, stakeholder communication, staff training, and protocol fidelity.",
+              "(3) Align yearly personnel goals with model protocols (e.g., HELP adherence to all 6 protocols).",
+              "(4) Sustain communication with clinicians and community partners (aging services, dementia associations).",
+              "(5) Track budgets and direct variable costs per patient versus matched usual care.",
+              "(6) Benchmark standardized outcomes across sites to identify best practices."
             ]
           },
           {
-            "title": "Implementation, 6 Sustainability Keys & Dissemination (p203–205)",
+            "title": "Scaling Up & Project ECHO (4 Pillars) (p204–205)",
             "items": [
-              "Implementing a model (3 steps): (1) match the model to a local delivery problem using a patient story and organizational and payment context, (2) benchmark baseline local performance against other sites (e.g., IHI tools, partnering with hospital administration), and (3) build a business plan (costs and savings; philanthropy for startup) and communication plan, securing executive agreement before defining roles and launching.",
-              "Sustaining a model (6 points): (1) convert planning team to an advisory committee including a patient (oversight and annual report, not day-to-day HR), (2) track validated benchmarked outcomes and audit model fidelity and reliability if gains lag (focus on communication, staff training, and fidelity), (3) align yearly personnel goals with model protocols, (4) sustain stakeholder and community partnerships (department on aging, Alzheimer's Association), (5) track funding and direct variable costs per patient versus matched usual-care cohorts, and (6) benchmark standardized outcomes across sites to identify best practices.",
-              "Disseminating / scaling up: align spread with organizational mission, recruit early adopters and opinion leaders with clear scope, eligibility and metrics, and use methods like Project ECHO's 4 components: (1) technology to leverage scarce resources, (2) sharing best practices to reduce disparity, (3) case-based learning to master complexity, and (4) monitoring outcomes via a web-based database."
+              "Align spread with organizational mission; recruit early adopters and opinion leaders with clear scope (what is done, who is eligible/excluded, which outcomes prove success).",
+              "Project ECHO 4 components: (1) technology to leverage scarce resources, (2) sharing best practices to reduce disparity, (3) case-based learning to master complexity, and (4) web-based outcome monitoring."
             ]
           }
         ],
-        "note": "If a disseminated model initially fails to improve outcomes, evaluate measure reliability, stakeholder communication, staff training, and protocol fidelity before concluding the model does not work.",
-        "revisionGroup": "Community and home models"
+        "note": "If a replicated model initially falls short, audit communication, staff training, measure reliability, and protocol fidelity before concluding the model does not work.",
+        "revisionGroup": "Implementation, sustainability, and dissemination"
       }
     ],
     "15s": [
@@ -10696,177 +10719,171 @@
     ],
     "37s": [
       {
-        "title": "Male Sexual Aging, Physiology, and GBT Men",
-        "mnemonic": "70% find it appropriate to discuss (<2% noted); ~40% active at 75-80; SLOW response (4 T-sensitive items)",
-        "page": "547–550",
+        "title": "Sexual Activity, Aging Physiology, and Gay, Bisexual, or Transgender Men",
+        "mnemonic": "70% open to talk (<2% charted); ~40% active at 75-80; 4 T-sensitive vs 6 hormone-independent changes",
+        "page": "547–549",
         "groups": [
           {
-            "title": "Epidemiology and screening gap (p547–548, 550)",
+            "title": "Epidemiology and clinician screening gap (p547–548)",
             "items": [
-              "In a large sample study, 70% of adult patients considered sexual matters appropriate for a general clinician or geriatrician to discuss, yet sexual problems were noted in fewer than 2% of primary care physicians' notes.",
-              "Sexual activity with a partner within the past 12 months declines with age, yet nearly 40% of men aged 75 to 80 reported some partnered sexual activity, and 54% of these reported sex at least two to three times a month.",
-              "Reasons older men report for not engaging in sexual activity include partner availability (no partner, partner not interested, or partner with physical limitations), psychological conditions (anxiety, depression), and medical problems.",
-              "In the University of Chicago study, inability to reach climax or resolution without ejaculation occurred in about 16% of men aged 57 to 64 and rose to 33% in men aged 75 and older (p550)."
+              "70% of adult patients considered sexual matters appropriate for a general clinician or geriatrician to discuss, yet sexual problems were noted in fewer than 2% of primary care notes.",
+              "Partnered sexual activity within the past 12 months declines with age, yet nearly 40% of men aged 75 to 80 remained active, and 54% of them reported sex at least 2 to 3 times per month.",
+              "Main reasons for sexual inactivity: partner availability (no partner, uninterested partner, or partner with physical limitations), psychological factors (anxiety, depression), and comorbid medical illness."
             ]
           },
           {
-            "title": "Age-related changes in the male sexual response cycle (p547, p549)",
+            "title": "Male sexual response cycle changes with age (p547, p549)",
             "items": [
-              "Overall gradual slowing of sexual physical response time: more time needed to achieve arousal, complete the sexual act, and become rearoused.",
-              "Changes that may be somewhat affected by testosterone levels (4 items in Table 37-1): decreased penile rigidity; less well-defined sense of impending orgasm; shortening of the ejaculatory event and orgasmic phase; increased occurrence of resolution without ejaculation.",
-              "Changes unaffected by hormone levels (6 items in Table 37-1): lengthening of the excitement (plateau) phase; longer interval to ejaculation (plateau) phase; fewer and less forceful contractions of the urethra; lower ejaculatory volume; more rapid detumescence; lengthening of the refractory period."
+              "Overall gradual slowing of physical sexual response time: longer to achieve arousal, complete sex, and become rearoused.",
+              "Four changes potentially affected by testosterone levels: decreased penile rigidity; less well-defined sense of impending orgasm; shortening of the ejaculatory event and orgasmic phase; increased occurrence of resolution without ejaculation.",
+              "Six hormone-independent changes: lengthening of the excitement (plateau) phase; longer interval to ejaculation (plateau) phase; fewer and less forceful urethral contractions; lower ejaculatory volume; more rapid detumescence; lengthening of the refractory period."
             ]
           },
           {
-            "title": "The aging gay, bisexual, or transgender (GBT) male (p547–549)",
+            "title": "Aging gay, bisexual, or transgender (GBT) men (p547–549)",
             "items": [
-              "As of 2017, between 1.4% and 2.4% of older men identified as GBT; they face similar sexual problems as heterosexual men plus possible health care discrimination, poorly prepared providers, and added stress finding a partner, especially when moving to assisted living or nursing homes.",
-              "Unprotected sex occurs in approximately 10% of older gay men, yet older gay men get tested less often than younger gay men for sexually transmitted diseases (STDs) including acquired immunodeficiency syndrome (AIDS), while AIDS incidence is increasing in older men.",
-              "Older men with a history of anal sex need regular examinations for anal cancer because prevalence increases in this group.",
-              "Encourage older GBT men to complete advance directives and specifically designate a durable power of attorney for health care so their partners can make health decisions."
+              "1.4% to 2.4% of older men identified as GBT (as of 2017); they face similar medical sexual problems plus health care discrimination, unprepared providers, and partner stress in assisted living or nursing homes.",
+              "About 10% of older gay men report unprotected sex yet undergo less testing for sexually transmitted diseases (STDs) including HIV/AIDS while AIDS incidence rises in older men; older men with a history of anal sex need regular anal cancer examinations.",
+              "Encourage advance directives and formal designation of a durable power of attorney for health care so partners can make health decisions."
             ]
           }
-        ],
-        "note": "Start evaluation by normalizing the conversation with brief screening questions such as asking whether the patient is satisfied with his sexual activity or how an illness has affected his sex life (p551).",
-        "revisionGroup": "Assessment and context"
+        ]
       },
       {
-        "title": "Sex in Long-Term Care, Dementia, and ISB",
-        "mnemonic": "Consent = Knowledge + Capacity + Voluntariness (NO surrogate); ISB 7%-25%, with no protocols, no drug RCTs",
+        "title": "Long-Term Care, Dementia, and Inappropriate Sexual Behavior",
+        "mnemonic": "Consent = Knowledge + Capacity + Voluntariness (NO surrogates); ISB 7%-25%, behavioral first",
         "page": "548–549",
         "groups": [
           {
             "title": "Long-term care privacy and sexual consent (p549)",
             "items": [
-              "Desire for intimacy is not lost on entering a residential long-term care facility, yet couples are often separated and barriers to privacy and sexual expression remain significant despite regulatory protections for resident privacy.",
-              "When one or both partners have cognitive impairment, individual capacity to consent to sexual activity must be assessed; legal definitions vary across jurisdictions and involve knowledge, capacity, and voluntariness.",
-              "There are no surrogate decision makers for sexual relations; psychological evaluation for capacity to consent may need to be sought."
+              "Desire for intimacy persists in long-term care, yet couples are often separated and privacy barriers remain major obstacles.",
+              "When one or both partners have cognitive impairment, assess individual capacity to consent—involving knowledge, capacity, and voluntariness (legal standards vary across jurisdictions).",
+              "There are no surrogate decision makers for sexual relations; formal psychological evaluation of consent capacity may be needed."
             ]
           },
           {
             "title": "Sexuality in cognitive impairment and dementia (p548–549)",
             "items": [
-              "Cognitive impairment does not equate with loss of sexuality; although age-adjusted rates are lower with worse cognition, the majority of community-dwelling partnered older men with dementia remain sexually active.",
-              "In one study (Figure 37-1B), more than 40% of partnered men aged 80 to 91 who screened positive for dementia were sexually active, though compared with cognitively normal peers they were more likely to report obligatory sex and sex without arousal.",
-              "Significant dementia creates complex challenges including loss of partner recognition, loss of memory of past sexual activity, and role changes when a sexual partner becomes a caregiver; physicians should ask the spouse or partner about conflicts and may suggest nonsexual intimacy (touching, holding hands, massages)."
+              "Cognitive impairment does not equate with loss of sexuality; most community-dwelling partnered men with dementia remain sexually active (> 40% of partnered men aged 80–91 screening positive for dementia), though they more often report obligatory sex and sex without arousal.",
+              "Severe dementia brings loss of partner recognition, forgotten past sexual activity, and partner-to-caregiver role shifts; ask partners about conflicts and suggest nonsexual intimacy (touching, holding hands, massages)."
             ]
           },
           {
             "title": "Inappropriate sexual behavior (ISB) in dementia (p549)",
             "items": [
-              "Reported prevalence in dementia ranges from 7% to 25%, with higher prevalence in men, nursing facility residents, and persons with more severe cognitive impairment.",
-              "No universally accepted definition; includes unwanted verbal remarks, unwanted touching, disrobing, public masturbation, unwanted sexual advances, and sexual aggression that interfere with function and are pursued at inappropriate times or with nonconsenting persons.",
-              "No established treatment protocols; environmental and behavioral strategies tried include redirection, distraction, clothing modification, avoidance of external cues, single rooms in long-term care, and supportive psychotherapy for spouses and families.",
-              "No controlled trials of pharmacologic therapy exist; medications reported to reduce ISB include selective serotonin reuptake inhibitors (SSRIs), venlafaxine, first-generation and atypical antipsychotics, medroxyprogesterone acetate, gonadotropin-releasing hormone (GnRH) analogues, cyproterone acetate, cholinesterase inhibitors, pindolol, and gabapentin."
+              "Prevalence 7% to 25% in dementia; higher in men, nursing facility residents, and more severe cognitive impairment.",
+              "Includes unwanted verbal remarks, unwanted touching, disrobing, public masturbation, unwanted sexual advances, and sexual aggression pursued at inappropriate times or with nonconsenting persons.",
+              "No established treatment protocols; first-line environmental/behavioral steps include redirection, distraction, clothing modification, avoiding external cues, single rooms in long-term care, and supportive family psychotherapy.",
+              "No controlled pharmacologic trials in Hazzard (only 1 small RCT in a 2025 systematic review); agents reported off-label include selective serotonin reuptake inhibitors (SSRIs), venlafaxine, first-generation and atypical antipsychotics, medroxyprogesterone acetate, gonadotropin-releasing hormone (GnRH) analogues, cyproterone acetate, cholinesterase inhibitors, pindolol, and gabapentin."
             ]
           }
-        ],
-        "note": "ISB can create ethical conflict between a resident's autonomy and preventing psychological or physical trauma to families, staff, and other residents who cannot or will not give informed consent.",
-        "revisionGroup": "Assessment and context"
+        ]
       },
       {
-        "title": "Erectile Dysfunction: Epidemiology and Major Etiologies",
-        "mnemonic": "Vascular #1 (sentinel CVD if <70); Diabetes #1 single disease; MS relapses; Renal failure = neither HD nor T",
-        "page": "549–551",
+        "title": "Erectile Dysfunction: Prevalence, Vascular Sentinel Risk, and Diabetes",
+        "mnemonic": "Vascular #1 (sentinel CVD <70 y); Diabetes #1 single disease (age/duration/neuropathy > HbA1c)",
+        "page": "549–550",
         "groups": [
           {
-            "title": "Prevalence and psychogenic categories (p549–550)",
+            "title": "Major categories and prevalence (p549–550)",
             "items": [
-              "Major categories of male sexual dysfunction: ED (by far the most prevalent), low libido, performance anxiety, and inability to climax.",
-              "Massachusetts Male Aging Study: some degree of erectile dysfunction (ED) occurred in 55% of men at age 60 and 65% at age 70; total ED prevalence was 15% at age 70.",
-              "Olmsted County prospective cohort (Figure 37-2): erectile dysfunction (ED) prevalence was 6% in men aged 50 to 59, 17% in men aged 60 to 69, and 39% in men aged 70 and older.",
-              "Performance anxiety often stems from equating masculinity with speed and magnitude of sexual activity; widower's syndrome refers to failure to achieve erection after the death of a spouse."
+              "Four categories: erectile dysfunction (ED, most prevalent—inability to obtain and sustain an erection adequate for intercourse), low libido, performance anxiety, and inability to climax.",
+              "Massachusetts Male Aging Study: some ED in 55% at age 60 and 65% at age 70; total ED in 15% at age 70.",
+              "Olmsted County cohort: ED prevalence 6% (50–59 y), 17% (60–69 y), and 39% (≥ 70 y).",
+              "Inability to climax or resolution without ejaculation (University of Chicago): ~16% (57–64 y) rising to 33% (≥ 75 y).",
+              "Performance anxiety is self-reinforcing; widower's syndrome is failure to achieve erection after spousal death."
             ]
           },
           {
             "title": "Vascular disease and diabetes mellitus (p550)",
             "items": [
-              "Vascular disease (atherosclerotic arterial occlusive disease and corpora cavernosal venous leak) is the most common cause of ED; penile hypoxia likely replaces cavernosal smooth muscle with connective tissue, impairing expandability and subtunical venule compression.",
-              "Erectile dysfunction (ED) and cardiovascular disease (CVD) share risk factors (diabetes, hypertension, hyperlipidemia, smoking); ED is a sentinel symptom of occult CVD particularly in men under age 70, who should receive appropriate screening and treatment for CVD.",
-              "Diabetes mellitus is the most common single disease causing ED (both vascular and neurologic effects); age, duration of diabetes, autonomic neuropathy, and other diabetic complications appear to be better predictors than hyperglycemia severity. Evaluate all men with newly diagnosed ED for possible diabetes."
+              "Vascular disease (atherosclerotic arterial occlusive disease and corpora cavernosal venous leak) is the most common cause of ED; penile hypoxia replaces cavernosal smooth muscle with connective tissue, preventing subtunical venule compression.",
+              "Shared risk factors with cardiovascular disease (CVD): diabetes, hypertension, hyperlipidemia, smoking. ED is a sentinel symptom of occult CVD especially in men < 70 years—screen and treat for CVD (prioritize ischemic evaluation if exertional chest pain is present).",
+              "Diabetes mellitus is the #1 single disease causing ED via both vascular and neurologic effects; age, diabetes duration, autonomic neuropathy, and other complications predict ED better than hyperglycemia severity alone. Screen all men with newly diagnosed ED for diabetes."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Neurologic, Systemic, Endocrine, Urologic, Lifestyle, and Drug Causes",
+        "mnemonic": "MS relapses (~50% initial); ESRD neither HD nor T; COPD low PaO2 -> low NO; Drugs = class effects",
+        "page": "550–551",
+        "groups": [
+          {
+            "title": "Neurologic and systemic diseases (p550–551)",
+            "items": [
+              "Neurologic: peripheral neuropathy, spinal cord injury, stroke (also tends to cause ejaculatory problems), multiple sclerosis (~50% of men developing MS present initially with ED that may remit and recur with exacerbations), temporal lobe epilepsy, Parkinson disease.",
+              "Chronic renal failure: vascular disease + autonomic neuropathy + often severe hypogonadism; neither hemodialysis nor testosterone replacement has been shown to improve ED in renal failure.",
+              "Hypoxemic chronic obstructive pulmonary disease (COPD): low arterial oxygen tension (PaO2) reduces cavernosal nitric oxide; oxygen therapy may improve erectile function in some men."
             ]
           },
           {
-            "title": "Neurologic, systemic, endocrine, urologic, lifestyle, and medication causes (p550–551)",
+            "title": "Endocrine, urologic, surgical, and structural causes (p551)",
             "items": [
-              "Neurologic: peripheral neuropathy, spinal cord injury, stroke (also tends to cause ejaculatory problems), multiple sclerosis (about half of men developing MS present initially with ED, which may resolve and recur with exacerbations), temporal lobe epilepsy, Parkinson disease.",
-              "Systemic: chronic renal failure causes vascular disease and autonomic neuropathy, many men with end-stage renal disease are severely hypogonadal, and neither hemodialysis nor testosterone replacement has been shown to improve ED; hypoxemic COPD lowers cavernosal nitric oxide, and oxygen therapy may improve ED in some men.",
-              "Endocrine: hypercortisolemia and hyper- or hypothyroidism cause low libido and ED; hypothyroidism is associated with delayed ejaculation and hyperthyroidism with premature ejaculation; normalization of thyroid function frequently improves ED and ejaculation but may take up to 6 months after reaching a euthyroid state.",
-              "Urologic and surgical: erectile dysfunction (ED) frequently coassociates with lower urinary tract symptoms (LUTS) due to benign prostatic hyperplasia (BPH; sildenafil improved both in one study). Transurethral resection of the prostate (TURP) seldom causes ED, whereas prostate cancer surgery causes some degree of ED in about 60% of men (nerve-sparing surgery and immediate postoperative phosphodiesterase-5 [PDE-5] penile rehabilitation help). Pelvic radiation is associated with ED in up to 36%, and Peyronie disease causes cavernosal fibrosis.",
-              "Lifestyle and medications: obesity is associated with a 20% higher erectile dysfunction (ED) risk (weight loss may improve function), smoking acts via nicotine on smooth muscle and atherosclerosis, heavy alcohol consumption (more than 3 drinks per day) is linked to ED, and physical activity alone can improve or delay ED regardless of weight. Common drug classes (class effects, usually unmasking mild preexisting ED) include beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (particularly selective serotonin reuptake inhibitors [SSRIs], venlafaxine, and tricyclics)."
+              "Hypercortisolemia, hyperthyroidism, and hypothyroidism cause low libido and ED; hypothyroidism is linked to delayed ejaculation and hyperthyroidism to premature ejaculation; recovery may take up to 6 months after achieving euthyroidism.",
+              "Lower urinary tract symptoms (LUTS) due to benign prostatic hyperplasia (BPH) frequently coassociate with ED (sildenafil improved both in one study).",
+              "Transurethral resection of the prostate (TURP) seldom causes ED, whereas radical prostate cancer surgery causes ED in ~60% (nerve-sparing helps); pelvic radiation is associated with ED in up to 36%; Peyronie disease causes cavernosal fibrosis."
+            ]
+          },
+          {
+            "title": "Lifestyle factors and medication classes (p551)",
+            "items": [
+              "Obesity increases ED risk by 20% (weight loss helps); smoking injures smooth muscle via nicotine and accelerates atherosclerosis; heavy alcohol (> 3 drinks/day) is linked to ED; physical activity alone improves or delays ED regardless of weight.",
+              "Drug-induced ED is largely a class effect that usually unmasks mild preexisting ED: beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (SSRIs, venlafaxine, tricyclics). Review lifestyle, drugs, and reversible causes before direct ED therapy."
             ]
           }
-        ],
-        "note": "Address lifestyle modifications, contributing medications, depression or partner issues, and reversible medical causes before proceeding to direct medical treatments for ED (p551).",
-        "revisionGroup": "Assessment and context"
+        ]
       },
       {
-        "title": "Medical and Device Treatments for Erectile Dysfunction",
-        "mnemonic": "PDE-5i 1st-line (NO nitrates; S+V empty stomach & blue haze); VED ring <=30 min; Local PGE1",
+        "title": "Evaluation and Medical or Device Treatments for Erectile Dysfunction",
+        "mnemonic": "PDE-5i 1st-line (NO nitrates / GC stimulators; S+V blue haze); VED ring <=30 min; Local PGE1",
         "page": "551–552",
         "groups": [
           {
-            "title": "Oral PDE-5 inhibitors — first-line therapy (p551–552)",
+            "title": "Oral phosphodiesterase-5 (PDE-5) inhibitors (p551–552)",
             "items": [
-              "Sildenafil, vardenafil, tadalafil, and avanafil are the most common first-line erectile dysfunction (ED) therapies (efficacy 45% to 90%); pooled trial data show similar efficacy across all four, and all require sexual stimulation.",
-              "Pharmacokinetic differences: tadalafil has a longer duration of action; avanafil may have a faster onset; sildenafil and vardenafil must be taken on an empty stomach because high-fat meals and/or alcohol delay absorption, whereas food does not significantly interfere with tadalafil or avanafil.",
-              "Men with diabetes mellitus or post-prostatectomy generally have more severe baseline ED and respond less well; hypogonadal men may respond better when PDE-5 inhibitors are combined with testosterone.",
-              "Contraindicated in men taking nitrates (vasodilatory interaction); use with caution in men taking alpha-adrenergic blockers for LUTS/BPH due to blood pressure lowering.",
-              "Common adverse effects: headaches, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil have some cross-reactivity with PDE-6, which may explain reported visual disturbances (usually a blue haze)."
+              "Sildenafil, vardenafil, tadalafil, and avanafil are first-line therapy (45%–90% efficacy); pooled trials show similar efficacy and all require sexual stimulation.",
+              "Tadalafil has longer duration; avanafil may act faster. Hazzard directs sildenafil and vardenafil on an empty stomach because high-fat meals or alcohol delay absorption (current FDA labels allow with or without food, noting high-fat meals delay peak absorption).",
+              "Men with diabetes or post-prostatectomy respond less well; hypogonadal men may respond better with added testosterone.",
+              "Strictly contraindicated with nitrates (and soluble guanylate cyclase stimulators such as riociguat per FDA labels); use caution with alpha-adrenergic blockers (additive hypotension).",
+              "Adverse effects: headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, lowered blood pressure; sildenafil and vardenafil cross-react with PDE-6 ('blue haze')."
             ]
           },
           {
-            "title": "Local pharmacologic and rarely used oral options (p552)",
+            "title": "Local pharmacotherapy, vacuum devices, and implants (p552)",
             "items": [
-              "Intracavernous injection (alprostadil, which is prostaglandin E1 [PGE1], or papaverine [a phosphodiesterase inhibitor] with or without phentolamine per Table 37-3): 65% to 90% efficacy; local side effects include mild local pain (10% to 15%), penile fibrosis, and prolonged erections.",
-              "Transurethral alprostadil (PGE1) followed by vigorous penile massage: 45% to 65% efficacy; side effects include mild pain, minor urethral bleeding, dizziness, and lowered blood pressure.",
-              "Oral alpha-adrenergic blockers (yohimbine, phentolamine) have low efficacy (10% to 20%) and are rarely used."
-            ]
-          },
-          {
-            "title": "Vacuum erection devices and penile prosthetic implants (p552)",
-            "items": [
-              "Vacuum erection devices use negative pressure plus base constriction rings; the ring must not be left on for more than 30 minutes.",
-              "Vacuum devices yield satisfactory erection in 75% to 90% of users and 65% to 70% overall satisfaction when used, but only about 12% of men select them initially; drawbacks include pain, inconvenience, and premature loss of rigidity; use with care in men on anticoagulants.",
-              "Penile prosthetic implants (semirigid or inflatable) have low 5-year failure rates for inflatable designs; infection is the most significant complication (less than 1% to 16%)."
+              "Intracavernous alprostadil (prostaglandin E1, PGE1) or papaverine (nonselective PDE inhibitor) ± phentolamine: 65%–90% efficacy; local side effects are mild pain (10%–15%), penile fibrosis, and prolonged erections/priapism. Safe option (via cAMP) for cardiac-cleared men requiring nitrates.",
+              "Transurethral alprostadil (PGE1) + vigorous penile massage: 45%–65% efficacy (pain, minor urethral bleeding, dizziness, hypotension); note MUSE urethral suppositories were discontinued in June 2024.",
+              "Vacuum erection devices: constriction ring must not stay on > 30 minutes; 75%–90% satisfactory erection, 65%–70% satisfaction when used, ~12% initial selection; use with care on anticoagulants (contraindicated per EAU 2026).",
+              "Penile prostheses (semirigid or inflatable): low 5-year inflatable failure rate; infection (< 1% to 16%) is the main complication. Oral alpha-blockers (yohimbine, phentolamine) have only 10%–20% efficacy and are rarely used."
             ]
           }
-        ],
-        "note": "In men requiring nitrates who are medically fit for sexual activity, local alprostadil (intracavernous or transurethral) and vacuum erection devices avoid the PDE-5 inhibitor-nitrate interaction.",
-        "revisionGroup": "Assessment and context"
+        ]
       },
       {
-        "title": "Testosterone, Hypogonadism, and Male Sexual Function",
-        "mnemonic": "Diagnose = Symptoms + >=2 low AM (preferably fasting) T; Sexual-function threshold <100 ng/dL (one study); T Trials <275 (NOT for eugonadal)",
+        "title": "Testosterone, Male Hypogonadism, and Trial Evidence",
+        "mnemonic": "Symptoms + >=2 low AM fasting T; Threshold <3.5 nmol/L (<100 ng/dL); NO benefit in eugonadal men",
         "page": "551–553",
         "groups": [
           {
-            "title": "Physiologic threshold and observational evidence (p550–552)",
+            "title": "Physiology and diagnostic criteria (p550–552)",
             "items": [
-              "Both testosterone and its active metabolite estradiol help maintain male sexual function; castration-range testosterone from androgen deprivation therapy (ADT) for prostate cancer reduces libido, sexual activity, and erectile function.",
-              "In a 16-week study using a GnRH agonist plus graded testosterone doses in healthy older men, sexual desire and erectile function declined slightly below 200 ng/dL but were not significantly reduced relative to controls until levels fell below 100 ng/dL, showing a relatively low threshold.",
-              "Observational links between aging testosterone decline and erectile dysfunction (ED) are inconsistent. In the Massachusetts Male Aging Study, 16% developed ED over 8 years (of the men who developed ED, 22% were in the lowest testosterone tertile and 12% in the highest); the Concord Health and Ageing in Men study at age 70 and older found no association; and the European Male Ageing Study (ages 40 to 79) found becoming hypogonadal (serum total testosterone below 10.5 nmol/L) was significantly associated with ED. In contrast, libido tends to correlate with serum testosterone in healthy older men."
+              "Testosterone and its active metabolite estradiol maintain male sexual function; castration-range androgen deprivation therapy (ADT) severely reduces libido, sexual activity, and erections.",
+              "Experimental GnRH-agonist suppression study: slight decline below 6.9 nmol/L (200 ng/dL), significant decline only below 3.5 nmol/L (100 ng/dL). Libido correlates more consistently with testosterone than ED (EMAS linked total T < 10.5 nmol/L to ED).",
+              "Endocrine Society diagnostic criteria: compatible clinical manifestations (symptoms/signs) PLUS consistently low morning (preferably fasting) serum testosterone on at least 2 occasions. Evaluate free testosterone in obesity (low SHBG), reversible functional causes, and untreated severe obstructive sleep apnea (Ch. 44 p647; Ch. 97 p1534)."
             ]
           },
           {
-            "title": "Diagnostic criteria for hypogonadism (p552)",
+            "title": "Randomized trial evidence and TRAVERSE / FDA 2025 update (p553)",
             "items": [
-              "Testosterone therapy is only indicated for men with hypogonadism (detailed workup and precautions are in Chapter 97).",
-              "Endocrine Society guidelines require clinical manifestations (symptoms and signs such as low libido, loss of spontaneous erections, ED, and reduced sexual activity) PLUS consistently low morning (preferably fasting) serum testosterone concentrations on at least two occasions."
-            ]
-          },
-          {
-            "title": "Randomized trial evidence and limits of benefit (p553)",
-            "items": [
-              "A meta-analysis of randomized placebo-controlled trials (1779 symptomatic men with morning testosterone of 300 ng/dL or less treated for 12 weeks or more) showed modest but significant improvements in libido, erectile function, and sexual satisfaction compared with placebo.",
-              "Testosterone Trials (mean age 72; unequivocal age-associated hypogonadism with symptoms and signs plus two morning mass-spectrometry total testosterone levels below 275 ng/dL; 459 men with low libido in the Sexual Function Trial for 1 year): moderate sustained improvements in sexual activity, libido, and erectile function.",
-              "In the Testosterone Trials, International Index of Erectile Function (IIEF) erectile improvement was clinically meaningful but smaller than with phosphodiesterase-5 (PDE-5) inhibitors; gains in libido and sexual activity correlated with incremental rises in total and free testosterone and estradiol, whereas erectile dysfunction improvement did not correlate with sex steroid levels and no threshold concentration was apparent.",
-              "Testosterone does not improve libido, sexual activity, or erectile function in eugonadal men (normal testosterone). In PDE-5 inhibitor nonresponders, adding testosterone may improve ED, libido, and sexual activity in severe hypogonadism, but not in eugonadal men."
+              "Meta-analysis (1,779 symptomatic men, morning T ≤ 10.4 nmol/L [≤ 300 ng/dL], ≥ 12 weeks): modest significant improvement in libido, ED, and sexual satisfaction.",
+              "Testosterone Trials (mean age 72, two morning LC-MS/MS T < 9.5 nmol/L [< 275 ng/dL], n = 459 Sexual Function Trial, 1 year): moderate sustained gains in sexual activity, libido, and IIEF ED (less than PDE-5 inhibitors; ED gain did not correlate with incremental sex-steroid levels).",
+              "Testosterone does NOT improve libido, sexual activity, or ED in eugonadal men. In PDE-5 inhibitor nonresponders, adding testosterone may help severe hypogonadism, not eugonadal men.",
+              "Current practice (TRAVERSE 2023–2024 & FDA Feb 2025): noninferior to placebo for MACE (FDA removed Boxed CV warning, retained age-related Limitation of Use, added class-wide blood-pressure warning); higher AFib, AKI, pulmonary embolism/VTE, and clinical fractures (HR 1.43); 2-year sexual-function substudy improved sexual activity and desire but NOT erectile function."
             ]
           }
-        ],
-        "note": "Most ED in older men is vascular rather than hormonal (Key Clinical Point 2, p547). Confirm at least two low morning levels and evaluate reversible functional causes and contraindications (Chapter 97) before starting testosterone.",
-        "revisionGroup": "Assessment and context"
+        ]
       }
     ],
     "38s": [
@@ -11789,155 +11806,154 @@
     ],
     "40s": [
       {
-        "title": "Geroscience Hypothesis, Eight Hallmarks, and Lifespan vs Healthspan",
-        "mnemonic": "M-A-P I-S E-C-S: 8 interacting hallmarks drive multiple diseases and geriatric syndromes",
-        "page": "593–597",
+        "title": "Geroscience Hypothesis, Lifespan vs Healthspan, and Hallmarks of Aging",
+        "mnemonic": "M-A-P I-S E-C-S: 8 book pillars (separate 2013→2023 canonical hallmarks: 9→12)",
+        "page": "593–595",
         "groups": [
           {
             "title": "Core Definitions and Supporting Evidence (p593–595)",
             "items": [
-              "Geroscience hypothesis: fundamental biological mechanisms of aging drive susceptibility of aged individuals to multiple chronic diseases (such as cardiovascular disease, type 2 diabetes, malignancy, and dementia) rather than a single condition.",
-              "Healthspan: duration of healthy, active life before the occurrence of functional limitation and dependence.",
-              "Lifespan: normal duration of life of members of a given species, typically expressed as median lifespan.",
-              "Four supporting observations (Table 40-2): (1) biological aging involves distinct processes called hallmarks or pillars; (2) these can be manipulated in animal models using genetics and drugs; (3) such manipulations can favorably change lifespan and/or healthspan; (4) biological aging is the greatest shared risk factor for multiple chronic diseases.",
-              "Aging is malleable across model organisms (C. elegans, Drosophila, rodents, non-human primates); dietary restriction without malnutrition extended laboratory rodent lifespan up to 40% (first observed in the 1930s)."
+              "Geroscience hypothesis: fundamental biological mechanisms of aging drive susceptibility to multiple chronic diseases (cardiovascular disease, type 2 diabetes, malignancy, dementia) rather than a single condition.",
+              "Healthspan: duration of healthy, active life before functional limitation and dependence; Lifespan: normal duration of life for a species (typically median lifespan, which may include years with disability).",
+              "Four supporting observations: (1) biological aging comprises distinct hallmarks/pillars; (2) they are modifiable genetically and pharmacologically in animals; (3) modulation improves lifespan and/or healthspan; (4) biological aging is the greatest shared risk factor across chronic diseases (note: age-mortality graph plots age on x-axis and deaths per 100,000/year on y-axis despite caption error).",
+              "Dietary restriction without malnutrition in rodents (since 1930s) extended lifespan up to 40% and replicated across species including non-human primates via pathways such as mechanistic target of rapamycin (mTOR)."
             ]
           },
           {
-            "title": "The Eight Hallmarks or Pillars of Biological Aging (p593–594)",
+            "title": "The Eight Book Hallmarks and 2023 Update (p593–594)",
             "items": [
-              "Macromolecular damage: accumulation of damaged proteins, lipids, and DNA often attributed to oxidative damage.",
-              "Altered metabolism: cellular biochemistry, signal transduction, and energy homeostasis processes causing age-related changes in growth, metabolism, and nutrient sensing.",
-              "Proteostasis: impaired protein folding during synthesis and failure to renew or degrade misfolded proteins, leading to damaged cellular components.",
-              "Inflammation: non-cell-autonomous processes leading to elevated blood inflammatory markers that are both consequent of and causative to chronic disease.",
-              "Stress adaptation: continuum from psychological to molecular stresses, where short-term stress can be beneficial but prolonged exposure overwhelms compensatory responses.",
-              "Epigenetics: changes in how genes are turned on or expressed, including DNA methylation, histone modification, chromatin remodeling, and enzymatic systems.",
-              "Cellular senescence: cell cycle arrest and a proinflammatory senescent cell phenotype triggered by molecular damage and metabolic stressors.",
-              "Stem cells / regeneration: loss of adult stem cells and reduced ability of cells or tissues to regenerate."
-            ]
-          },
-          {
-            "title": "Multifactorial Geriatric Syndromes and Upstream vs Downstream Targeting (p595–597)",
-            "items": [
-              "Unlike traditional linear single-factor inherited diseases (such as phenylketonuria [PKU], which is averted by early dietary phenylalanine control), adult chronic diseases and geriatric syndromes (frailty, falls, delirium, incontinence, pressure ulcers, functional decline) are highly multifactorial, span distant organ systems, and reflect modest contributions from multiple chronic predisposing factors plus acute precipitating events.",
-              "Shared functional risk factors (Tinetti et al.): four independent predisposing factors — slow-timed chair stands, decreased arm strength, decreased vision and hearing, and a high anxiety or depression score — predict disparate geriatric syndromes (urinary incontinence, falls, functional dependence), explaining why interventions like exercise improve multiple outcomes.",
-              "Upstream vs downstream targeting: hallmarks are interconnected, and targeting an upstream pathway (such as cellular senescence) may have broader functional and clinical effects across multiple downstream pathways (including inflammation) than targeting a more downstream pathway alone."
+              "Macromolecular damage: accumulated damage to proteins, lipids, and DNA (often oxidative).",
+              "Altered metabolism: altered biochemistry, signal transduction, energy homeostasis, and nutrient sensing.",
+              "Proteostasis: impaired protein folding and failure to renew/degrade misfolded proteins.",
+              "Inflammation: non-cell-autonomous chronic low-grade elevation of circulating inflammatory markers (both cause and consequence of chronic disease).",
+              "Stress adaptation: continuum where brief stress can be beneficial but prolonged stress overwhelms compensation.",
+              "Epigenetics: altered gene expression via DNA methylation, histone modification, and chromatin remodeling.",
+              "Cellular senescence: irreversible cell-cycle arrest plus proinflammatory senescence-associated secretory phenotype (SASP).",
+              "Stem cells and regeneration: adult stem cell loss and impaired tissue repair. (Separately, the 2023 López-Otín consensus expanded the distinct 2013 9-hallmark framework to 12 canonical hallmarks by adding disabled macroautophagy, chronic inflammation, and dysbiosis.)"
             ]
           }
-        ],
-        "note": "Figure 40-2 illustrates age as the major shared risk factor for death from most chronic diseases; although its printed caption calls age the y axis, the graph plots age groups on the horizontal axis and deaths per 100,000 per year on the vertical axis.",
-        "revisionGroup": "The geroscience hypothesis"
+        ]
       },
       {
-        "title": "Preclinical Evidence and Early Human Geroscience Studies",
-        "mnemonic": "ITP 7 + 1 in mice; Human studies = Rapalog (flu/infections), CALERIE (25%), D+Q (IPF pilot)",
-        "page": "594, 597–599",
+        "title": "Multifactorial Geriatric Syndromes and Upstream vs Downstream Targeting",
+        "mnemonic": "4 Shared Functional RFs (Chair stands, Arm strength, Vision/Hearing, Mood) → Many Syndromes",
+        "page": "595–597",
         "groups": [
           {
-            "title": "Preclinical Models and NIA Interventions Testing Program (p594, 597–598)",
+            "title": "Linear Single-Gene Model vs Multifactorial Complexity (p595–597)",
             "items": [
-              "Mouse studies show low-dose rapamycin (mechanistic target of rapamycin [mTOR] inhibitor) extends both lifespan and healthspan; senolytics (such as dasatinib and quercetin) clear potentially harmful senescent cells, increase lifespan, and improve mobility, cognition, frailty, sarcopenia, and late-life osteoporosis.",
-              "National Institute on Aging (NIA) Interventions Testing Program (ITP) tests drugs in genetically heterogeneous (outbred) mice: of 26 drugs tested to date, 7 extended lifespan significantly — nordihydroguaiaretic acid (NDGA), aspirin, acarbose (mainly males), protandim (mainly males), rapamycin, 17-alpha-estradiol (mainly males), and glycine — plus a synergistic combination of rapamycin plus metformin.",
-              "Repurposed pharmacologic agents being studied for human aging include rapamycin, ACE (angiotensin-converting enzyme) inhibitors or angiotensin receptor blockers (ARBs), metformin, and senolytic compounds."
+              "Single-gene linear diseases (e.g., phenylketonuria [PKU], avertable via early lifelong dietary phenylalanine control and pharmacotherapy) contrast sharply with adult chronic diseases and geriatric syndromes.",
+              "Geriatric syndromes (delirium, falls, urinary incontinence, pressure ulcers, frailty, functional decline) are highly prevalent in frail older adults, span distant organ systems, and combine multiple modest chronic predisposing factors with acute precipitating events.",
+              "Four independent shared predisposing functional factors: (1) slow-timed chair stands, (2) decreased arm strength, (3) decreased vision and hearing, and (4) high anxiety or depression score — jointly predicting falls, urinary incontinence, and functional dependence."
             ]
           },
           {
-            "title": "Preclinical Evidence Categories (p598)",
+            "title": "Pleiotropic Interventions and Upstream Targeting (p596–597)",
             "items": [
-              "Extension of healthspan and lifespan: caloric restriction, food-clocking and ketogenic diets; exercise; rapamycin; 17-alpha-estradiol; ACE inhibitors and ARBs; metformin; senolytics (dasatinib, quercetin, navitoclax, piperlongumine, fisetin, A1331852, A1155463, FOXO4-related peptide, others).",
-              "Extension of healthspan (lifespan data unavailable in some cases): flavonoids/resveratrol/sirtuin activators; senescence-associated secretory phenotype (SASP) inhibitors (ruxolitinib, rapamycin, metformin).",
-              "Extension of lifespan (healthspan data unavailable in some cases): acarbose; NDGA (median lifespan only); protandim; methionine restriction; aspirin (median lifespan only) and salicylic acid.",
-              "Other potential interventions: anti-growth differentiation factor 8 (GDF8), GDF11, anti-activin A; CD38 inhibitors and nicotinamide adenine dinucleotide (NAD) mimetics; humanins; protein aggregation inhibitors."
-            ]
-          },
-          {
-            "title": "Senotherapeutics and Early Human Translational Studies (p598–599)",
-            "items": [
-              "Senolytic agents were first described based on inhibiting senescent cell apoptotic pathways; early human translation focuses on safety and target engagement.",
-              "Rapamycin analogue in community-dwelling older adults improved influenza vaccine responses, enhanced general immune responses, and decreased reported infections.",
-              "Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy (CALERIE) randomized controlled trial of 25% calorie restriction in nonobese adults was safe and well tolerated and can improve clinical measures of aging-related diseases and aging biomarkers.",
-              "Intermittent dasatinib plus quercetin was safe and well tolerated in an open-label pilot study of idiopathic pulmonary fibrosis (a chronic, ultimately fatal condition driven mostly by cellular senescence); trials of dasatinib plus quercetin for Alzheimer disease and fisetin for frailty were underway.",
-              "COVID-19 studies in community and nursing-home older adults were testing a rapamycin analogue, fisetin, or metformin; the Targeting Aging with Metformin (TAME) trial was designed to forge a regulatory pathway for aging biology as a drug-development target."
+              "Shared risk architecture explains why exercise improves multiple disparate geriatric syndromes simultaneously.",
+              "Biological hallmarks act as shared, modifiable upstream drivers across multiple diseases and syndromes.",
+              "Upstream vs downstream targeting: modifying an upstream hallmark (e.g., cellular senescence) can attenuate multiple downstream pathways (including inflammation) with broader functional effect than blocking a single downstream pathway alone."
             ]
           }
-        ],
-        "note": "Check Table 40-3 footnotes before interpreting missing categories: absence of healthspan or lifespan data in some cases reflects unavailable information rather than proof of no effect, and open-label pilot tolerability does not establish routine clinical efficacy.",
-        "revisionGroup": "Evidence and trial design"
+        ]
       },
       {
-        "title": "Translational Geroscience Principles and Clinical Trial Frameworks",
-        "mnemonic": "Two Trial Paths: Healthspan (gradual multimorbidity) vs Resilience (acute stressor rebound)",
-        "page": "598–601",
+        "title": "Preclinical Models, NIA ITP, and Intervention Evidence Categories",
+        "mnemonic": "ITP = Outbred Mice; 7 Single + 1 Combo (Rapa+Met); Metformin Alone & Fisetin Negative",
+        "page": "594, 597–598",
         "groups": [
           {
-            "title": "Six Principles of Translational Geroscience (p599)",
+            "title": "NIA Interventions Testing Program (ITP) Findings (p597–598)",
             "items": [
-              "Includes any pharmacologic, dietary, or exercise-derived intervention targeting fundamental aging processes.",
-              "Built on strong preclinical animal-model data and/or human single-disease efficacy with evidence of age-related pleiotropic effects.",
-              "Aims ultimately to prevent, delay, ameliorate, or reverse multiple chronic conditions or geriatric syndromes (shifting comorbidity incidence curves to older ages, Figure 40-6).",
-              "Judges efficacy by clinically meaningful outcomes benefiting healthspan, resiliency, and possibly lifespan.",
-              "Uses pilot or proof-of-concept human studies to establish safety, dosing, surrogate biological outcomes, mechanistic target engagement, and preliminary clinical data to de-risk larger trials.",
-              "Targets broad real-world applicability across older adults with multimorbidity, functional decline, decreased resilience, racial, ethnic and gender diversity, and diverse residential settings."
+              "Low-dose rapamycin (mTOR inhibitor) and senolytics (dasatinib + quercetin) extend mouse lifespan and healthspan (mobility, cognition, frailty, sarcopenia, late-life osteoporosis).",
+              "NIA ITP tests drugs at 3 sites in genetically heterogeneous (outbred) mice: of 26 drugs tested in Hazzard's count, 7 single agents extended lifespan — nordihydroguaiaretic acid (NDGA), aspirin, acarbose, protandim, rapamycin, 17-alpha-estradiol, and glycine — plus synergistic rapamycin + metformin.",
+              "Sex specificity & replication nuances: NDGA, aspirin, acarbose (stronger in males), protandim, and 17-alpha-estradiol acted mainly/only in males; aspirin failed to replicate in 2019; rapamycin and glycine (4%–6%) worked in both sexes; metformin alone did NOT extend lifespan in ITP.",
+              "Subsequent ITP updates: canagliflozin (+14% male median, +9% 90th percentile), astaxanthin (+12% male median), and meclizine (+8% male median) extended male lifespan; fisetin did not extend lifespan in either sex."
             ]
           },
           {
-            "title": "Healthspan vs Resilience Clinical Trial Frameworks (p598–600)",
+            "title": "Preclinical Evidence Categories and Caveats (p598)",
             "items": [
-              "Figure 40-5 groups geroscience trials into three clinical targets: geriatric syndromes (frailty, delirium, mobility decline, incontinence, falls, cognitive decline), multimorbidity (cardiovascular disease, diabetes, osteoarthritis, Alzheimer disease), and resilience (hospitalization, chemotherapy, stroke, hip fracture, vaccination).",
-              "Healthspan trials target gradual loss of physiological and physical function and accumulation of chronic diseases and geriatric syndromes to delay disability and dependence. Strengths: high impact on multimorbidity and quality of life, leverages known pathophysiology, suits diverse interventions. Weaknesses: hard to separate single-disease benefit from primary aging effect and hard to run mechanistic studies in multifactorial conditions.",
-              "Resilience trials target rebound to baseline function after acute physiological stressors (surgery, trauma, myocardial infarction). Strengths: focuses on high-disability events and allows short-term, high-impact endpoints (such as 30-day survival after myocardial infarction or length of stay after elective surgery). Weaknesses: heterogeneity of stressors, populations, and circumstances and greater potential for harm with serious stressors."
-            ]
-          },
-          {
-            "title": "Outcome Measures and Geriatric-Centric Populations (p600–601)",
-            "items": [
-              "Endorsed outcome domains include: (1) mortality; (2) active life expectancy or disability-free survival; (3) geriatric syndrome markers (gait speed, grip strength, frailty indices, mobility stress test, physical and cognitive function such as digit symbol substitution test, basic and instrumental activities of daily living (ADLs)); (4) disease accumulation and co-occurrence with disability; (5) composite outcomes across diverse chronic disease families not sharing single-pathway etiology; and (6) rate of new disease accumulation and multimorbidity indices (Charlson Comorbidity Index, chronic prescription count).",
-              "Recommended hierarchy: primary clinical outcome = time to onset of a new age-related chronic disease across diverse disease families; secondary outcomes = major functional outcomes (mobility, cognition, ADL limitation); tertiary/intermediate outcomes = biomarkers of aging (Table 40-4 also lists longer-trial endpoints such as time between disability and death, end-of-life functional trajectory, and quality of death).",
-              "Geriatric-centric enrollment avoids arbitrarily excluding very old adults, multimorbid patients, or non-community residents (in-hospital, skilled nursing facilities). Stratification by function, comorbidities, or biomarkers and targeting higher-risk patients can improve power and shorten follow-up.",
-              "Balance enrollment carefully: including patients with profound impairment and very limited life expectancy risks futility or harm, whereas enrolling only very healthy older adults minimizes event detection during follow-up."
+              "Healthspan and lifespan category: caloric restriction/food-clocking/ketogenic diets, exercise (note: improves healthspan/independent living without extending maximal lifespan in rodents), rapamycin, 17-alpha-estradiol, ACE inhibitors/ARBs, metformin (inbred strains only), and senolytics.",
+              "Healthspan category (lifespan data sometimes unavailable): flavonoids/resveratrol/sirtuin activators; SASP inhibitors (ruxolitinib, rapamycin, metformin).",
+              "Lifespan category (healthspan data sometimes unavailable): acarbose, NDGA (median only), protandim, methionine restriction, aspirin (median only), salicylic acid.",
+              "Other candidates: anti-GDF8, GDF11, anti-activin A; CD38 inhibitors/NAD mimetics; humanins; protein aggregation inhibitors. Always distinguish unavailable data from proven lack of effect."
             ]
           }
-        ],
-        "note": "Standardizing core outcome measures across trials enables comparison of efficacy, safety, target engagement, and reproducibility, with minor adaptations by setting (community-dwelling, hospital, or skilled nursing facility).",
-        "revisionGroup": "Evidence and trial design"
+        ]
       },
       {
-        "title": "Biomarkers of Aging for Clinical Trials",
-        "mnemonic": "6 Criteria Ladder: Age, then Mortality, then Multiple Outcomes, then Change, then Risk Change, then Mediation",
-        "page": "601–602",
+        "title": "Senotherapeutics and Early Human Translational Studies",
+        "mnemonic": "SCAPs (Anti-Apoptotic!); Rapalog Ph3 Negative; CALERIE ~12% (Age 21–51); D+Q Ph2 Negative",
+        "page": "598–599",
         "groups": [
           {
-            "title": "Geroscience Biomarkers vs Single-Disease Biomarkers (p601–602)",
+            "title": "Senolytic Mechanism and Early Senolytic Trials (p598–599)",
             "items": [
-              "Because definitive clinical aging endpoints can be impractical in many trials, biomarkers are sought to: (1) change over shorter timeframes, (2) identify promising candidate interventions, and (3) inform mechanisms or change in underlying aging biology.",
-              "Geroscience biomarkers reflect the interaction between change in underlying aging biology and change in clinical endpoint (healthspan, lifespan) and must have a strong statistical link to outcomes, even if not strictly single-pathway causal.",
-              "Inflammation example: specific cytokine blockers (anakinra [interleukin-1 receptor antagonist, IL-1RA], canakinumab [anti-interleukin-1β], tocilizumab [anti-interleukin-6 receptor]) treat inflammatory diseases but have little evidence of direct lifespan or aging benefit without underlying disease; yet inflammatory markers remain useful geroscience biomarkers because broader aging interventions reduce systemic inflammation that precedes morbidity and mortality.",
-              "Contrast with LDL-C (low-density lipoprotein cholesterol): LDL-C has an established causal role in atherosclerosis so drugs can be approved for lowering LDL-C alone, whereas no single pathway or mechanism leading to human longevity has been identified."
+              "Senolytics selectively kill senescent cells by inhibiting senescent cell anti-apoptotic pathways (SCAPs) to induce apoptosis (correcting book omission of 'anti-'). Early human translation prioritizes safety and target engagement.",
+              "Dasatinib plus quercetin (D+Q): intermittent dosing was feasible/tolerated in an open-label idiopathic pulmonary fibrosis (IPF, n = 14) pilot; subsequent small IPF RCT pilot (n = 12) and Alzheimer pilot (SToMP-AD, n = 5; dasatinib entered CSF, quercetin undetected) showed feasibility, but a phase 2 postmenopausal osteoporosis RCT (n = 60) did not meet its primary bone-resorption endpoint (CTx at 20 weeks).",
+              "Fisetin (studied for frailty) and other senolytics remain investigational; no senolytic is approved for aging or any clinical disease."
             ]
           },
           {
-            "title": "Six Criteria for Biomarkers of Aging in Clinical Trials (p602)",
+            "title": "Rapalogs, CALERIE, and TAME (p599)",
             "items": [
-              "1. Association with chronologic age.",
-              "2. Association with long-term mortality.",
-              "3. Association with multiple age-related conditions and outcomes.",
-              "4. Sensitivity to change.",
-              "5. Changes in the biomarker associated with change in risk of outcome.",
-              "6. Evidence of mediation in the context of effective interventions — the hardest criterion, requiring both (a) an accepted geroscience trial outcome and (b) an intervention proven effective at changing risk of that outcome."
-            ]
-          },
-          {
-            "title": "Candidate Biomarker Classes and Limitations (p602)",
-            "items": [
-              "Multivariable blood-based panels capture multiple pathways (via statistical modeling, principal component analysis, or rank-based indices). In the Cardiovascular Health Study, a 5-biomarker index had a mortality hazard ratio of 1.30 per point (95% confidence interval 1.25 to 1.34) and attenuated the age-mortality association by 25%.",
-              "Multisystem physiological and phenotypic composite scores (homeostatic dysregulation, phenotypic age, Klemera-Doubal method) combine clinical and biochemical measures against a reference population; a post-hoc Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy (CALERIE) analysis using the Klemera-Doubal method showed 2 years of caloric restriction slowed advancement of physiologic age compared with controls.",
-              "Telomere length: gradual telomere erosion limits in vitro cellular replicative capacity (the Hayflick limit), but in vivo peripheral white blood cell telomere length has substantial variability that has limited clinical applications so far.",
-              "Epigenetic (DNA methylation) clocks are calibrated to chronologic age, multifactorial aging phenotypes, or aging biomarkers; they detect age-related diseases, predict mortality and adverse events, and identify physiologically older individuals, though evidence that interventions alter methylomic patterns comes from only a few small studies."
+              "Rapamycin analogues (everolimus / RTB101): improved influenza vaccine antibody responses and lowered reported infections in phase 2a and lab-confirmed RTIs in phase 2b, but phase 3 RTB101 (n = 1,024) failed to reduce clinically symptomatic respiratory illness (26% vs. 25%, p = 0.65).",
+              "CALERIE RCT: prescribed 25% calorie restriction for 2 years in 218 nonobese adults aged 21–51 years (BMI 21.9–28.0 kg/m²); achieved ~11.7%–11.9% CR, improving cardiometabolic markers and modeled aging rates, but prolonged CR risks bone loss, lean-mass loss, and malnutrition in older adults.",
+              "Targeting Aging with Metformin (TAME): planned ~3,000 nondiabetic adults aged 65–79 years over 6 years to forge a regulatory pathway for aging biology; not yet launched pending full funding."
             ]
           }
-        ],
-        "note": "Criteria 4 through 6 are the hardest to satisfy because non-disease-specific aging biomarkers are rarely measured longitudinally in clinical care or large cohorts, and mediation cannot be proven until an intervention demonstrates efficacy on an accepted aging outcome.",
-        "revisionGroup": "Biomarkers and counseling"
+        ]
+      },
+      {
+        "title": "Translational Geroscience Principles and Healthspan vs Resilience Trial Frameworks",
+        "mnemonic": "Two Paths: Healthspan (Slow Multimorbidity) vs Resilience (Acute Stressor Rebound)",
+        "page": "598–600",
+        "groups": [
+          {
+            "title": "Six Translational Principles (p599)",
+            "items": [
+              "Targets fundamental aging processes via pharmacologic, dietary, or exercise interventions.",
+              "Grounded in strong preclinical animal models and/or human single-disease efficacy with pleiotropic aging effects.",
+              "Aims to prevent, delay, ameliorate, or reverse multiple chronic diseases or geriatric syndromes.",
+              "Judges efficacy by clinically meaningful healthspan, resilience, and possibly lifespan endpoints.",
+              "De-risks interventions through proof-of-concept pilots assessing safety, dosing, surrogate outcomes, and target engagement.",
+              "Designed for broad real-world applicability across multimorbidity, functional decline, demographic diversity, and residential settings."
+            ]
+          },
+          {
+            "title": "Healthspan vs Resilience Clinical Trials (p598–600)",
+            "items": [
+              "Three clinical trial target arenas: geriatric syndromes (frailty, delirium, mobility/cognitive decline, incontinence, falls), multimorbidity (cardiovascular disease, diabetes, osteoarthritis, Alzheimer disease), and resilience (hospitalization, chemotherapy, stroke, hip fracture, vaccination).",
+              "Healthspan trials target gradual functional decline and multimorbidity accumulation. Pros: high impact on multimorbidity/quality of life, suits diverse interventions. Cons: hard to separate single-disease effect from primary aging effect.",
+              "Resilience trials target rebound to baseline function after acute stressors (surgery, trauma, myocardial infarction). Pros: focuses on major disability events with short-term high-impact outcomes (30-day survival, elective-surgery length of stay). Cons: heterogeneous stressors/populations and higher risk of harm."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Outcome Measures, Geriatric-Centric Populations, and Biomarkers of Aging",
+        "mnemonic": "Biomarker Ladder 1–6: Age → Mortality → Multi-Disease → Change → Risk Shift → Mediation",
+        "page": "600–602",
+        "groups": [
+          {
+            "title": "Outcome Hierarchy and Geriatric-Centric Enrollment (p600–601)",
+            "items": [
+              "Outcome hierarchy: primary = time to new chronic disease across diverse disease families (or mortality / disability-free survival); secondary = functional outcomes (gait speed, grip strength, mobility stress test, frailty indices, cognition [digit symbol substitution test], ADLs/IADLs) plus Charlson Comorbidity Index / chronic medication count; tertiary = biomarkers of aging.",
+              "Longer-trial endpoints include time between disability and death, end-of-life functional trajectory, and quality of death; core measures should be standardized across community, hospital, and skilled-nursing settings.",
+              "Geriatric-centric enrollment includes very old, multimorbid, diverse, and non-community residents; stratification/high-risk targeting increases power, while avoiding both futility/harm (profound impairment, limited life expectancy) and low-event ultra-healthy cohorts."
+            ]
+          },
+          {
+            "title": "Biomarkers of Aging, Six Criteria, and Candidate Classes (p601–602)",
+            "items": [
+              "Contrast with LDL-C: LDL-C is causal in atherosclerosis (allowing approval on LDL-C lowering alone), whereas no single longevity pathway is known. Targeted anti-cytokine biologics (anakinra, canakinumab, tocilizumab) treat inflammatory disease without proving direct lifespan extension, yet inflammatory markers still track broad aging-biology change.",
+              "Six biomarker criteria: (1) chronologic age, (2) long-term mortality, (3) multiple age-related conditions, (4) sensitivity to change, (5) biomarker change tracking outcome risk change, (6) mediation in effective interventions — requiring BOTH an accepted trial outcome AND a proven effective therapy.",
+              "Cardiovascular Health Study 5-biomarker index (IGF-1, IGFBP-3, NT-proBNP, DHEAS, IL-6): mortality HR 1.30 per point (95% CI 1.25–1.34), attenuating age–mortality link by 25%.",
+              "Composites (homeostatic dysregulation, phenotypic age, Klemera-Doubal method slowed over 2 years in CALERIE); Telomeres (Hayflick limit ~50 in vitro divisions, but high peripheral leukocyte variability limits individual clinical use); Epigenetic DNA methylation clocks (calibration-dependent; CALERIE slowed DunedinPACE but not PhenoAge or GrimAge)."
+            ]
+          }
+        ]
       },
       {
         "title": "Counseling Patients on Anti-Aging Therapies and Field Barriers",
@@ -11945,29 +11961,22 @@
         "page": "593–594, 602–603",
         "groups": [
           {
-            "title": "Patient Counseling Principles (p593–594, 602–603, Key Clinical Points)",
+            "title": "Clinical Counseling Rules (p593–594, 602–603)",
             "items": [
-              "Early geroscience candidates include repurposed drugs and over-the-counter agents, in a field where aging looms large in popular and commercial culture.",
-              "Apply common-sense clinical judgment before recommending or endorsing substances ahead of rigorous clinical trial data and regulatory approvals.",
-              "A biologically plausible link to aging mechanisms does not mean an intervention is effective or risk-free.",
-              "Unregulated anti-aging clinics are not equivalent to carefully controlled and regulated clinical trials.",
-              "Attempting to reverse age-related bodily changes is not always appropriate or helpful because some changes may be adaptive or represent consequences rather than causes of aging.",
-              "Most investigational drugs and therapies fail, and older adults are typically at greater risk for harm from misuse of medications or procedures."
+              "Exercise common-sense clinical judgment when patients ask about repurposed drugs or over-the-counter supplements ahead of controlled trial proof and regulatory approvals.",
+              "A plausible link to an aging hallmark does not establish human efficacy or safety; animal survival and surrogate biomarkers cannot substitute for controlled clinical outcomes.",
+              "Unregulated anti-aging clinics and testimonials are not equivalent to controlled, regulated clinical trials.",
+              "Do not assume every age-related change should be reversed: some changes are adaptive or represent consequences rather than causes of aging.",
+              "Most investigational drugs and therapies fail, and older adults carry disproportionate risk of harm from medication or procedure misuse."
             ]
           },
           {
             "title": "Barriers to Progress and the Geriatrician's Role (p594, 603)",
             "items": [
-              "Translational progress has been slow largely because geroscience is a new interdisciplinary field.",
-              "Advancing clinical geroscience requires a rare combination of expertise in geriatric medicine, biology of aging, clinical research methods, and clinical research in older adults.",
-              "Geriatricians and clinicians caring for older adults need to acquire and maintain content expertise in geroscience so they can serve as informed specialists as geroscience-guided therapies are tested and approved."
+              "Translational progress has been slow because clinical geroscience is young and requires rare combined expertise in geriatric medicine, biology of aging, clinical research methods, and older-adult trials.",
+              "Geriatricians must build and maintain content expertise in geroscience to counsel patients today and function as specialists as validated therapies emerge."
             ]
           }
-        ],
-        "note": "Even when an intervention shows favorable biomarker or animal results, clinical guidance must prioritize verified human clinical outcomes, safety, and protection of older adults from premature or unproven commercial treatments.",
-        "revisionGroup": "Biomarkers and counseling",
-        "revisionRepeats": [
-          "1.4"
         ]
       }
     ],
@@ -16556,183 +16565,174 @@
     ],
     "54s": [
       {
-        "title": "Mortality benefits, sedentary behavior, and aging physiology",
-        "mnemonic": "28% MVPA, 40-46% combo; VO2peak drops >20%/decade in 70s, strength 30-40% of peak by 80; curve has a threshold",
-        "page": "805–807",
+        "title": "Mortality benefits and sedentary behavior",
+        "mnemonic": "28% MVPA, 40-46% combo, 80% elite; only 35% meet goal; sitting <=1.5 METs for 8-9 h/d (60%)",
+        "page": "805–806",
         "groups": [
           {
-            "title": "Mortality reductions and sedentary time (p805–806)",
+            "title": "All-cause mortality reductions (p805)",
             "items": [
-              "Adults older than 60 years doing at least 150 minutes per week of moderate-to-vigorous physical activity have a 28% reduction in all-cause mortality, and even modest doses confer benefit compared with no activity. Elite cardiorespiratory fitness (more than 2 standard deviations above the age- and sex-matched mean) is associated with an 80% mortality reduction compared with the lowest performers.",
-              "Guideline-concordant strength training is associated with 46% lower odds of all-cause mortality. A meta-analysis (more than 1400 studies) reported a 21% reduction with any resistance training alone and a 40% reduction with combined resistance plus aerobic exercise; in older women, strength training plus at least 150 minutes per week of aerobic activity conferred 46% lower all-cause mortality.",
-              "Only 35% of adults older than 60 years meet physical activity recommendations, and the proportion drops significantly in older age groups.",
-              "National Health and Nutrition Examination Survey (NHANES) objective data show adults aged 60 years and older spend 8 to 9 hours per day (60% of waking time) in sedentary behavior—more than any other age group. Sedentary time is associated with increased risk of sarcopenia and functional limitations, and prolonged sedentary periods appear particularly harmful metabolically, while more breaks in sedentary time correlate with higher physical function independent of moderate-to-vigorous activity.",
-              "Reducing sedentary time over 2 years was associated with lower all-cause mortality in one study compared with increasing or not changing sedentary time. (Book misprint on p805: text reverses the inequality as more than or equal to 1.5 times resting energy expenditure; the standard definition is 1.5 metabolic equivalents [METs] or less during waking sitting, reclining, or lying.)"
+              "Adults >60 years achieving >=150 minutes/week of moderate-to-vigorous physical activity (MVPA) have 28% lower all-cause mortality; even modest doses confer benefit vs inactivity.",
+              "Elite cardiorespiratory fitness (>2 standard deviations above age/sex mean) carries 80% lower mortality risk than the lowest performers.",
+              "Guideline-concordant strength training is associated with 46% lower odds of all-cause mortality; a meta-analysis (>1400 studies) reported 21% reduction with resistance alone vs 40% with resistance plus aerobic exercise (46% lower risk in older women doing both strength training and >=150 min/wk aerobic activity).",
+              "Only 35% of adults >60 years meet physical activity recommendations, and participation falls further at older ages."
             ]
           },
           {
-            "title": "Aerobic capacity (VO2max/VO2peak) and muscle strength vs power (p806)",
+            "title": "Sedentary behavior and breaks (p805–806)",
             "items": [
-              "Longitudinal decline in peak oxygen consumption (VO2peak) accelerates with each decade, reaching more than 20% per decade from the seventies onward (Figure 54-1; p806 misprints '1970s'), driven by central declines in maximal heart rate and peripheral declines in muscle oxygen extraction largely from loss of muscle mass.",
-              "Previously sedentary healthy older adults retain a comparable aerobic training response to younger adults: maximal oxygen consumption (VO2max) improves by 6% to 30%, with significant gains observed in as little as 3 weeks, via both central and peripheral adaptations.",
-              "Muscle strength (maximum force exerted) accelerates in decline with age and is about 30% to 40% of peak by age 80; muscle power (rate of force development) appears to decline even faster than strength and is a stronger determinant of physical function in older age.",
-              "In the Health ABC Study, 3-year decline in muscle strength was 3 times greater than the parallel decline in muscle mass; resistance training improves strength through both muscle hypertrophy (comparable fiber size and cross-sectional area gains to younger adults) proposed learning effects and neural adaptations (motor skill coordination, voluntary activation via motor unit recruitment, firing, and synchronization, and better coordination of synergist and antagonist cocontraction)."
-            ]
-          },
-          {
-            "title": "Nonlinear threshold relationship and LIFE trial (p806–807)",
-            "items": [
-              "Physiologic fitness and functional status follow a curvilinear threshold: above threshold, function is normal; below threshold, function is impaired (for example, level walking at 5 km/h requires 3.2 metabolic equivalents [METs], where 1 MET equals 3.5 mL O2/kg/min; increasing maximal oxygen consumption [VO2max] improves walking only if capacity fell below 3.2 METs).",
-              "Equal absolute fitness gains produce large functional improvements in frail adults (Study 1), intermediate gains in near-frail adults (Study 2), and no basic activities of daily living (ADL) gain in healthy adults already above threshold (Study 3; Figure 54-2 legend misprints 'Study 1' for healthy adults).",
-              "In the LIFE (Lifestyle Interventions and Independence for Elders) study of frail older adults (aged 70 to 89 years), a structured moderate-intensity activity program reduced mobility disability compared with health education, with the greatest reported risk reduction in lower baseline function (hazard ratio 0.75) compared with moderate baseline impairment (hazard ratio 0.95)."
+              "Consensus definition (SBRN 2017): waking sitting, reclining, or lying posture at <=1.5 metabolic equivalents (METs) (Hazzard p. 805 misprints the inequality in reverse as >=1.5).",
+              "Objective NHANES data show adults >=60 years spend 8–9 hours/day (60% of waking time) sedentary—the most of any age group.",
+              "Sedentary time increases sarcopenia, metabolic risk, and functional limitations; more frequent breaks in sedentary time correlate with higher physical function independent of MVPA, and reducing sedentary time over 2 years lowered all-cause mortality."
             ]
           }
-        ],
-        "note": "Key Clinical Points (p805): physiologic responses to aerobic and resistance training are preserved in older adults, frail adults with little reserve can realize large functional improvements, and older adults can safely engage in even high-intensity exercise, with recommendations tailored to the individual to enhance long-term adherence.",
-        "revisionGroup": "Why and how exercise helps",
-        "revisionRepeats": [
-          "3.3"
         ]
       },
       {
-        "title": "Cardiovascular disease and hypertension",
-        "mnemonic": "Short = long bouts for CHD; strength J-shape 1-50 min/wk; Stage 1 HTN drops 4-10 / 3-8 mm Hg; 7 cardiac contraindications",
-        "page": "807–810",
+        "title": "Aerobic capacity, muscle power, and the functional threshold",
+        "mnemonic": "VO2peak drops >20%/decade in 70s, improves 6-30% in 3 wk; power > strength; 5 km/h = 3.2 METs; LIFE HR 0.82 (0.75 vs 0.95)",
+        "page": "806–807",
         "groups": [
           {
-            "title": "Coronary disease, heart failure, and peripheral arterial disease (p807–809)",
+            "title": "Aerobic reserve and muscle power vs strength (p806)",
             "items": [
-              "Aerobic fitness and activity inversely predict CVD mortality; short bouts and longer continuous sessions are equally effective for reducing CHD risk at similar total energy expenditure; even low-to-moderate activity reduces CVD mortality with no additional protection from more vigorous activity.",
-              "Strength training is generally associated with reduced cardiovascular disease mortality, though the relationship may be J-shaped with 1 to 50 minutes per week showing the lowest risk. In stable coronary artery disease, randomized exercise training improved aerobic capacity and yielded higher event-free survival (fewer repeat revascularizations and hospitalizations) than percutaneous coronary intervention.",
-              "In coronary heart disease, aerobic and strength training improve aerobic capacity similarly, with greater gains when combined; in chronic heart failure, supervised aerobic training is associated with 35% reduced mortality and 28% reduced hospital readmission.",
-              "In peripheral arterial disease (PAD), any activity greater than light intensity is associated with reduced mortality compared with none or light-only activity. Guidelines recommend supervised walking with gradual speed and distance increases as initial noninvasive therapy to improve absolute claudication distance (ACD), using claudication pain (onset, mild to moderate, or maximal tolerable) to set intensity; resistance-training data in PAD are insufficient for clinical recommendations (Table 54-1: aerobic beneficial, resistance unknown, combined unknown)."
+              "Longitudinal peak oxygen consumption (VO2peak) decline accelerates with age, exceeding 20% per decade from the seventies onward (p. 806 misprints '1970s'), driven by lower maximal heart rate and reduced peripheral muscle oxygen extraction.",
+              "Healthy sedentary older adults retain a preserved aerobic training response: VO2max improves 6%–30%, with measurable gains in as little as 3 weeks.",
+              "Muscle strength drops to 30%–40% of peak by age 80; muscle power (rate of force development) declines even faster and is a stronger determinant of physical function in older age than strength.",
+              "Health ABC Study: 3-year strength decline was 3 times greater than muscle-mass decline. Resistance training improves strength via muscle hypertrophy plus motor-skill learning and neural adaptations (motor-unit recruitment, firing, synchronization, cocontraction)."
             ]
           },
           {
-            "title": "Cardiovascular adaptations and contraindications (p808–809)",
+            "title": "Nonlinear threshold and LIFE trial (p807)",
             "items": [
-              "Exercise training in cardiovascular disease improves maximal oxygen consumption (VO2max) by 15% to 25% via central adaptations (myocardial oxygenation and enhanced left ventricular function), peripheral adaptations, or both; in coronary artery disease or heart failure with depressed left ventricular function, gains come largely from improved maximal arteriovenous oxygen difference via mitochondrial oxidative enzyme capacity.",
-              "Table 54-2 cardiovascular effects: improved maximal oxygen consumption (VO2max), insulin sensitivity, glucose homeostasis, endothelial function, and blood lipid profile (increased high-density lipoprotein cholesterol [HDL-C and HDL2-C], reduced triglycerides and very-low-density lipoprotein [VLDL]; Table 54-2 misprints 'Reduced apolipoprotein A-I'), plus reduced arterial stiffness; also possibly increased circulating endothelial progenitor cells (EPCs), stenosis regression, and collateral vessels.",
-              "Sex difference in vascular response: aerobic training nearly restores endothelial function to youthful levels in healthy older men, but yields attenuated or minimal improvement in postmenopausal women not on estrogen-based hormone therapy. Resistance training has no consistent effect on lipoproteins.",
-              "Contraindications to exercise training (p809): unstable angina, uncontrolled hypertension, uncontrolled cardiac arrhythmias, recent myocardial infarction, severe aortic stenosis and other valvular diseases, acute pericarditis, and decompensated heart failure."
-            ]
-          },
-          {
-            "title": "Hypertension (p809–810)",
-            "items": [
-              "Over 80% of hypertensive adults aged 60 years and older take antihypertensives, and more than 30% of those aged 80 years and older take 3 or more classes. JNC 8 recommends aerobic physical activity as initial therapy to prevent, treat, and control hypertension (vigorous regular exercise in hypertensive older Swedish men carried an adjusted relative risk of 0.43 for total mortality and 0.33 for cardiovascular disease mortality).",
-              "In stage 1 hypertension, moderate-intensity aerobic training of adequate volume lowers systolic blood pressure by 4 to 10 mm Hg and diastolic blood pressure by 3 to 8 mm Hg regardless of age or sex; effects in stage 2 and resistant hypertension are less clear (though moderate training lowered 24-hour ambulatory blood pressure in resistant hypertension similarly to mild-to-moderate hypertension).",
-              "Low-to-moderate intensity activity may lower BP more effectively than vigorous exercise, and even light Tai chi or increased daily walking can reduce and even normalize BP in sedentary older hypertensives; weight loss alone or combined with exercise lowers BP more than exercise alone.",
-              "Progressive resistance training lowers systolic and diastolic blood pressure by 3 mm Hg overall, but effects on systolic blood pressure in adults older than 50 years and on systolic and diastolic blood pressure in hypertensives are smaller and not significant; avoid excessive blood pressure spikes from high-intensity lifting with Valsalva by using low-to-moderate intensity and proper breathing."
+              "Fitness vs function follows a curvilinear threshold: above threshold function is normal; below threshold function is impaired (level walking at 5 km/h = 3.2 METs, where 1 MET = 3.5 mL O2/kg/min).",
+              "Equal absolute fitness gains yield large ADL improvements in frail adults (Study 1), intermediate gains in near-frail (Study 2), and no basic ADL gain in healthy adults already above threshold (Study 3; legend misprints 'Study 1').",
+              "LIFE trial (ages 70–89): structured moderate physical activity reduced major mobility disability vs health education (overall HR 0.82, P = 0.03; baseline SPPB <8 HR 0.75 vs SPPB 8–9 HR 0.95, interaction P = 0.19)."
             ]
           }
-        ],
-        "note": "In Table 54-1 (p808), aerobic exercise is marked beneficial (+) for all 15 listed geriatric disorders, whereas resistance, combined exercise, or both remain unknown (?) for peripheral arterial disease, hypertension, falls, and sleep disorders (both unknown), obesity and arthritis (resistance unknown), and Parkinson disease (combined unknown).",
-        "revisionGroup": "Cardiovascular disease and blood pressure"
+        ]
+      },
+      {
+        "title": "Cardiovascular disease, heart failure, and peripheral arterial disease",
+        "mnemonic": "Short = long bouts for CHD; strength J-curve 1-50 min/wk; HF -35% mortality/-28% readmit; PAD supervised walking; 7 cardiac contraindications",
+        "page": "807–809",
+        "groups": [
+          {
+            "title": "CHD, heart failure, and PAD (p807–809)",
+            "items": [
+              "Short bouts and longer continuous sessions are equally effective for reducing coronary heart disease (CHD) risk at similar total energy expenditure; even low-to-moderate activity lowers CVD mortality with no extra protection from vigorous exertion.",
+              "Strength training shows a possible J-shaped CVD mortality curve with lowest risk at 1–50 min/wk; in stable CAD, aerobic and strength training improve aerobic capacity similarly and best when combined.",
+              "Chronic heart failure: supervised aerobic training is associated with 35% lower mortality and 28% fewer hospital readmissions (AHA/ACC/HFSA 2022 Class 1 recommendation; HF-ACTION confirmed safety and 12-month VO2peak gains).",
+              "Peripheral arterial disease (PAD): any activity above light intensity reduces mortality; first-line therapy is supervised walking (typically 3x/wk for >=12 wk) using claudication pain (onset, mild-to-moderate, or maximal tolerable) to improve absolute claudication distance (ACD); resistance-training evidence in PAD remains insufficient."
+            ]
+          },
+          {
+            "title": "Adaptations and 7 cardiac contraindications (p808–809)",
+            "items": [
+              "Exercise in CVD increases VO2max by 15%–25% (in depressed LV function, mainly peripheral arteriovenous oxygen extraction via mitochondrial enzymes), lowers arterial stiffness, improves endothelial function (nearly restored in older men; attenuated in postmenopausal women not on estrogen), raises EPCs, and improves lipids (higher HDL-C/HDL2-C, lower triglycerides/VLDL; apoA-I rises—printed table misprints 'Reduced apolipoprotein A-I').",
+              "Seven contraindications (p. 809): unstable angina, uncontrolled hypertension, uncontrolled cardiac arrhythmias, recent MI, severe aortic stenosis and other valvular diseases, acute pericarditis, and decompensated HF.",
+              "Current practice: refer eligible stabilized ACS patients to outpatient cardiac rehabilitation before discharge (ACC/AHA 2025); exercise testing is Class 3: Harm in symptomatic severe AS (Stage D1: velocity >=4.0 m/s or mean gradient >=40 mm Hg, ACC/AHA 2020)."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hypertension and antihypertensive medication interactions",
+        "mnemonic": "Stage 1 HTN drops 4-10 / 3-8 mm Hg (~5 mm Hg SBP avg); avoid Valsalva; beta-blockers → use Borg RPE; review meds in CKD",
+        "page": "809–810, 813–814",
+        "groups": [
+          {
+            "title": "Blood pressure effects of aerobic vs resistance exercise (p809–810)",
+            "items": [
+              "Over 80% of hypertensive adults >=60 years take antihypertensives, and >30% of those >=80 take >=3 classes.",
+              "Moderate aerobic training lowers BP by 4–10 mm Hg systolic and 3–8 mm Hg diastolic in stage 1 hypertension (older staging); low-to-moderate intensity (even walking or Tai chi) lowers BP effectively, and weight loss + exercise lowers BP more than exercise alone.",
+              "Current practice (Harrison 22e & AHA/ACC 2025, stage 1 = 130–139/80–89 mm Hg): aerobic training lowers SBP ~5 mm Hg, combined aerobic + dynamic resistance lowers SBP ~6.5–7 mm Hg, and isometric resistance also lowers BP. Avoid Valsalva breath-holding during lifting to prevent BP spikes."
+            ]
+          },
+          {
+            "title": "Medication interactions and CKD preparation (p813–814)",
+            "items": [
+              "Patients on medications must notify their clinician before starting exercise: BP lowering may require antihypertensive adjustment guided by measured seated and standing BPs—never unilaterally by planned walking minutes or empirically increased with fitness.",
+              "Beta-blockers blunt heart-rate response → monitor intensity with Borg Rating of Perceived Exertion (RPE) 6–20 scale (12–14 continuous aerobic; 15–18 resistance) or talk test (ICFSR 2025).",
+              "Diuretics, RAAS inhibitors, and alpha-blockers require attention to volume, electrolytes, and post-exercise/orthostatic hypotension; KDIGO 2024 recommends >=150 min/wk moderate activity (or tolerated level) in CKD, with ACSM medical clearance before inactive CKD patients start."
+            ]
+          }
+        ]
       },
       {
         "title": "Obesity, osteoporosis, and cancer",
-        "mnemonic": "Villareal: diet + exercise wins function, attenuates (not reverses) FFM/BMD loss; bone wants dynamic, fast, high-load, rested cycles; cancer survivorship +50-60%",
+        "mnemonic": "Villareal diet+ex attenuates FFM/BMD loss; Bone = dynamic, fast, high-load, local, rested; postmenopausal BMD +1-3%; colon RR 0.4-0.9",
         "page": "810–811",
         "groups": [
           {
             "title": "Obesity and weight loss (p810)",
             "items": [
-              "Weight loss alone improves cardiometabolic risk factors, fitness, function, and quality of life in obese older adults, but also reduces fat-free mass (FFM) and bone mineral density (BMD); exercise should be part of any weight loss intervention to minimize muscle and bone loss.",
-              "Diabetes Prevention Program (DPP): moderate-intensity exercise plus modest weight loss (7%) effectively prevented diabetes progression in older participants (aged 60 to 85 years), who had greater waist-circumference reductions, lost more weight, and were more likely to reach at least 150 minutes per week of exercise than younger participants.",
-              "Villareal et al. 52-week randomized controlled trial (more than 100 obese older adults with mild-to-moderate functional impairment): diet groups lost weight while exercise-only stayed weight-stable. Physical and metabolic function improved in all groups and was greatest with diet plus exercise; expected fat-free mass and bone mineral density decreases were attenuated, but not completely reversed, by adding exercise."
+              "Weight loss alone causes loss of fat-free mass (FFM) and bone mineral density (BMD); always pair diet with exercise in older obese adults.",
+              "Diabetes Prevention Program (DPP): moderate exercise (>=150 min/wk) plus 7% weight loss prevented diabetes effectively in adults aged 60–85 years.",
+              "Villareal 52-week RCT (>100 obese impaired older adults): diet plus aerobic and resistance exercise achieved the greatest physical and metabolic gains and attenuated—but did not completely reverse—FFM and BMD losses."
             ]
           },
           {
-            "title": "Osteoporosis, bone loading principles, and fractures (p810–811)",
+            "title": "Osteoporosis, bone loading, and vertebral fracture safety (p810–811)",
             "items": [
-              "Animal loading principles: osteogenic response is optimized by (1) relatively few repetitions of high-magnitude forces, (2) dynamic rather than static loading, (3) fast rather than slow strain rates, (4) local site-specific loading of fracture-prone regions, and (5) rest intervals because bone cells desensitize after few cycles (4 sets of 90 loads beat 1 set of 360; 8-hour rest beat 0.5-hour rest; cycling 1 set per exercise before repeating sets 2 and 3 may benefit bone more than 3 consecutive sets).",
-              "Exercise in youth may raise peak bone mass (for example, about 30% greater cortical bone thickness in tennis players' dominant humerus). In older adults, the primary benefit may be preserving rather than increasing bone mass, and bone mineral density (BMD) gains appear to require vigorous weight-bearing aerobic or resistance training (postmenopausal BMD rises 1% to 3% on average, and up to 5% compared with controls).",
-              "Prospective cohorts (Nurses' Health Study, Study of Osteoporotic Fractures) show approximately 50% lower hip fracture risk in the most active quintile, with dose-response benefits for walking duration, walking speed, and even hours standing; multi-year increases or decreases in activity tracked fracture risk accordingly.",
-              "Pooled analysis of 11 intervention trials reporting fractures found approximately 50% lower overall fractures and approximately 40% lower vertebral fractures, though authors cautioned about strong likelihood of publication bias. The 12-year Erlangen Fitness and Osteoporosis Prevention Study (137 postmenopausal osteopenic women) had fewer fractures in the exercise group without reaching statistical significance."
+              "Five osteogenic loading principles: few reps of high-magnitude force, dynamic (not static), fast strain rate, local site-specific loading, and rest intervals between cycles (4x90 > 1x360; 8-h rest > 0.5-h; cycling 1 set per exercise before repeating sets 2 and 3).",
+              "Older-adult goal is preserving bone mass; postmenopausal BMD gains require vigorous loading and average 1%–3% (up to 5%; Harrison 22e: 3%–4%). Cohort studies show ~50% lower hip fracture risk in the most active quintile, but fracture RCT analyses suffer from publication bias.",
+              "Current practice (BHOF 2022, ICFSR 2025): after vertebral fracture, use multicomponent balance/strength/back-extensor training with spine-sparing mechanics—avoid high-impact jumping, slouching, and loaded forward spinal flexion or twisting."
             ]
           },
           {
             "title": "Cancer prevention and survivorship (p811)",
             "items": [
-              "Cohort and case-control studies consistently show inverse links between physical activity and overall cancer incidence and mortality (stronger in men, though many studies excluded women): 30% independent protective effect for occupational and leisure activity in men, and 20% reduction with regular vigorous activity. In the NIH-AARP study (more than 15,000 cancer deaths over 12 years), more than 7 hours per week of moderate-to-vigorous activity lowered cancer mortality (hazard ratio 0.89).",
-              "After a cancer diagnosis, exercise is associated with better surgical outcomes, fewer treatment symptoms and side effects, improved physical function and psychological health, and an estimated 50% to 60% increase in cancer survivorship.",
-              "Colon cancer: high compared with low activity lowers risk (relative risk 0.4 to 0.9) after controlling for tobacco, alcohol, age, obesity, and diet; prediagnosis activity lowers colon-cancer mortality by 25% and all-cause mortality by 26%; moderate-to-high postdiagnosis activity lowers all-cause mortality by 24% to 39%.",
-              "Breast cancer: overall risk is reduced by 15% to 20%, strongest in postmenopausal breast cancer (20% to 80% reduction for the most active compared with the least active) with a dose-response relationship after adjusting for confounders, plus improved function and fewer treatment side effects."
+              "Observational studies link physical activity to 30% lower overall cancer risk in men (20% with vigorous activity), NIH-AARP cancer mortality HR 0.89 (>7 h/wk MVPA), colon cancer RR 0.4–0.9 (postdiagnosis all-cause mortality -24% to -39%), and breast cancer risk -15% to -20% (-20% to -80% postmenopausal).",
+              "Postdiagnosis exercise improves surgical outcomes, treatment side effects, function, and psychological health (avoid high-impact exercise in primary or metastatic bone cancer)."
             ]
           }
-        ],
-        "note": "Because exercise attenuates but does not completely offset FFM and BMD loss during weight reduction in obese older adults, an open question is whether exercise alone can confer most cardiometabolic and functional benefits without the risks of weight loss (p810).",
-        "revisionGroup": "Metabolic disease, weight reduction and skeletal health"
+        ]
       },
       {
-        "title": "Depressed mood, cognition, sleep, Parkinson disease, and stroke",
-        "mnemonic": "Depression = comparable to meds or behavioral therapy; Cognition = Framingham HR 0.55, executive control + mixed training; Sleep = SWS on exercise days + circular link; PD = eccentric +24% torque; Stroke = AHA 3 goals",
+        "title": "Mood, cognition, sleep, Parkinson disease, and stroke",
+        "mnemonic": "Depression = comparable to meds/therapy; Framingham HR 0.55 & executive control; Sleep = SWS on exercise days; PD eccentric +24% torque; Stroke = AHA 3 goals",
         "page": "811–813",
         "groups": [
           {
-            "title": "Depressed mood and impaired cognition (p811–812)",
+            "title": "Depression, cognition, and sleep (p811–812)",
             "items": [
-              "Depressed mood: low physical activity independently predicts depressive symptoms (NHANES I Follow-Up: inactive White women were twice as likely to develop depressive symptoms 8 years later); structured mixed exercise programs modestly reduce clinical depression severity, with effects comparable to behavioral or pharmacologic therapy (proposed mechanisms: endorphins, monoamines, social engagement, self-efficacy, self-esteem).",
-              "Impaired cognition: the Framingham Study (1200 older adults, 10-year follow-up) found a hazard ratio of 0.55 for incident all-cause dementia with moderate-to-heavy activity compared with less active peers, and a hazard ratio of 1.45 in the lowest activity quintile.",
-              "Intervention trial results are mixed, but the balance supports moderate positive effects in both cognitively normal adults (8 of 11 aerobic trials positive, coinciding with maximal oxygen consumption [VO2max] gains) and cognitively impaired adults; a meta-analysis of 16 dementia trials showed a significant positive effect, though substantial heterogeneity calls for caution.",
-              "Greatest cognitive effects occur with mixed training paradigms and are strongest in executive control functions; animal studies support neuroplasticity, increased brain-derived neurotrophic factor, and enhanced neurogenesis."
-            ]
-          },
-          {
-            "title": "Sleep disorders (p812)",
-            "items": [
-              "Higher fitness and activity are associated with better subjective sleep quality and, in fit older men, better objective sleep quality (sleep onset latency, wake time after sleep onset, sleep efficiency) and protect against insomnia; a meta-analysis of 6 studies (adults older than 40 years) showed 10 to 16 weeks of aerobic exercise improved Pittsburgh Sleep Quality Index scores.",
-              "Slow wave sleep (SWS) is particularly sensitive to exercise training; a 12-month study in older adults with mild-to-moderate sleep problems showed less stage 1 sleep, more stage 2 sleep, and fewer awakenings.",
-              "Lower-intensity activities (yoga, Tai chi, stretching and flexibility) also improve self-reported sleep quality, with stretching and flexibility yielding greater subjective improvement than exercise at 60% to 75% of maximal heart rate; after 16 weeks of training in older men (about 64 years old), slow wave sleep (SWS) rose on exercise days but not sedentary days, suggesting activity on most days of the week.",
-              "Reciprocal or circular relationship (Healthy Women Study, about 73 years old): higher self-reported sleep efficiency and less fragmentation were associated with greater next-day physical activity, while regular activity improves sleep."
+              "Depressed mood: inactivity doubles 8-year depressive symptom risk (NHANES I); structured mixed exercise reduces clinical depression severity comparably to behavioral or pharmacologic therapy.",
+              "Cognition: Framingham 10-year dementia HR 0.55 (moderate-to-heavy activity) vs 1.45 (lowest quintile). Trials show moderate positive effects (16-trial dementia meta-analysis positive with substantial heterogeneity), strongest with mixed training in executive control functions.",
+              "Sleep: 10–16 weeks aerobic training improves Pittsburgh Sleep Quality Index scores; slow wave sleep (SWS) increases on exercise days (not sedentary days), favoring activity most days; sleep and activity reinforce each other circularly."
             ]
           },
           {
             "title": "Parkinson disease and stroke (p812–813)",
             "items": [
-              "Parkinson disease: exercise is associated with lower mortality and improved mobility, gait, activities of daily living (ADLs), and quality of life; patients can safely perform high-intensity resistance training (one 12-week high-force eccentric resistance trial yielded 6% muscle hypertrophy, 24% torque increase, and 18% improvement in 6-minute walk time compared with standard exercise); aerobic treadmill training consistently improves gait, mobility, and quality of life.",
-              "Stroke: 20% to 25% of stroke survivors need at least some assistance with activities of daily living, predisposing to a sedentary lifestyle and recurrent stroke or cardiovascular disease; aerobic capacity and sensorimotor function can continue improving beyond the first few poststroke months with ongoing rehabilitation.",
-              "American Heart Association (AHA) 3 primary goals for stroke survivors: (1) prevent complications of prolonged inactivity, (2) decrease risk of recurrent stroke and cardiovascular events, and (3) increase aerobic fitness. Use standard adult aerobic and strength targets plus stretching (prevent contractures) and balance and coordination exercises (safe activities of daily living)."
+              "Parkinson disease: treadmill aerobic and resistance training improve gait, mobility, ADLs, and quality of life; high-intensity eccentric resistance training (12 wk) safely yielded +6% hypertrophy, +24% torque, and +18% 6-minute walk improvement.",
+              "Stroke: 20%–25% of survivors need ADL assistance; aerobic and sensorimotor gains continue beyond the first few post-stroke months. AHA 3 goals: (1) prevent inactivity complications, (2) reduce recurrent stroke/CVD, (3) increase aerobic fitness—plus stretching (prevent contractures) and balance/coordination."
             ]
           }
-        ],
-        "note": "Optimal exercise intensity remains an active area of investigation across impaired cognition, sleep disorders, and Parkinson disease; duration and sex differences are also open for cognition, and frequency and sex differences for sleep (p812).",
-        "revisionGroup": "Cancer, depression, cognition and sleep"
+        ]
       },
       {
-        "title": "Exercise risks, guidelines, and adherence strategies",
-        "mnemonic": "150-300 mod / 75-150 vig, 8-10 strength 2d, stretch 2d, 4 balance types; 24-48 h DM hypoglycemia; 6 recidivism reducers",
+        "title": "Risks, pre-exercise screening, prescription targets, and adherence",
+        "mnemonic": "150-300 mod / 75-150 vig (any bout), 8-10 strength 2d, multicomponent balance >=3d; 24-48 h DM hypo; written Rx + 6 adherence keys",
         "page": "813–814",
         "groups": [
           {
-            "title": "Risks, diabetes precautions, and pre-exercise screening (p813–814)",
+            "title": "Risks, diabetes precautions, and screening (p813–814)",
             "items": [
-              "Soft-tissue overuse injuries are by far the most common exercise injuries and are likely to increase with age; eccentric exercise (eg, lowering a weight) may predispose to excess muscle injury; warm-up, cool-down, and stretching/flexibility are likely to help reduce soft-tissue injury.",
-              "Vigorous exercise transiently raises sudden-death risk during the bout (especially in previously sedentary adults), but nonexercising risk drops far more: overall sudden-death risk in active men is only 30% that of sedentary men.",
-              "Diabetes precautions: monitor for exercise-induced hypoglycemia because improved insulin sensitivity persists for 24 to 48 hours after vigorous exercise; ensure meticulous foot care and supportive, well-fitted shoes; patients with proliferative retinopathy should avoid anaerobic or isometric exercise (eg, power lifting) due to Valsalva-induced ocular and systemic pressure spikes.",
-              "Screening: asymptomatic individuals planning moderate-intensity exercise do not need routine pre-exercise screening or stress testing; follow 'start low and go slow' and notify health care providers because medication or dosage adjustments may be needed."
+              "Soft-tissue overuse injuries are most common and rise with age (eccentric lifting increases muscle injury risk); prevent with warm-up, cool-down, stretching, and slow progression. Vigorous bouts transiently raise sudden-death risk, yet overall sudden-death risk in active men is only 30% of sedentary men.",
+              "Diabetes: sustained 24–48 h post-exercise insulin sensitivity risks delayed hypoglycemia (insulin/secretagogues); check glucose (delay if >14 mmol/L [250 mg/dL] with ketones; carbohydrate if <5.0 mmol/L [90 mg/dL], Harrison 22e); inspect feet/footwear; avoid isometric/Valsalva lifting in proliferative retinopathy.",
+              "Screening: asymptomatic adults without known CV, metabolic, or renal disease need no routine stress test before moderate exercise; under ACSM 2015, inactive adults with known CV, metabolic, or renal disease or anyone with symptoms need medical clearance first."
             ]
           },
           {
-            "title": "Older-adult exercise prescription targets (p813–814)",
+            "title": "Prescription targets and 6 adherence strategies (p813–814)",
             "items": [
-              "Endurance: perform at least 30 minutes per day of moderate-intensity activity (in bouts of at least 10 minutes) totaling 150 to 300 minutes per week, or at least 20 to 30 minutes per day of vigorous-intensity activity totaling 75 to 150 minutes per week, or an equivalent combination; multiple bouts of at least 10 minutes may be effective for certain outcomes, though longer sessions remain preferable if tolerated.",
-              "Strength: 8 to 10 activities of major muscle groups at moderate-to-vigorous intensity, 8 to 12 repetitions, at least 2 days per week. Flexibility: sustained static stretches of major muscle groups at moderate intensity at least 2 days per week.",
-              "Balance (for frequent fallers or mobility problems — 4 types): (1) progressively reduced base of support (two-legged, semitandem, tandem, one-legged stand), (2) dynamic center-of-gravity perturbations (tandem walk, circle turns), (3) stressing postural muscles (heel stands, toe stands), (4) reducing sensory input (standing with eyes closed).",
-              "Four 2018 physical activity guideline modifications for older adults: (1) be as active as conditions allow if 150 minutes per week is precluded; (2) do balance exercises if at fall risk; (3) judge effort relative to fitness level; (4) understand how chronic conditions affect safe activity. In very frail adults, strength and/or balance training may need to precede aerobic training; sustained low-intensity programs still yield meaningful cardiometabolic benefits and better compliance."
-            ]
-          },
-          {
-            "title": "Written prescriptions and 6 recidivism-reducing strategies (p814)",
-            "items": [
-              "Specific instructions and written exercise prescriptions from clinicians increase activity levels among previously sedentary adults more effectively than general advice to 'increase physical activity'; real-time tracking technologies also aid goal setting.",
-              "Six strategies to reduce high recidivism rates: (1) careful warm-up periods and slow progression to reduce early injuries; (2) enthusiastic leadership; (3) regular assessment of improvement with personalized feedback and praise; (4) spousal and family support; (5) flexible goals (time rather than distance) set by the participant; (6) distraction techniques such as music."
+              "Endurance: 150–300 min/wk moderate or 75–150 min/wk vigorous (WHO 2020 / 2018 PAG: bouts of ANY duration count, replacing the older >=10-min minimum). Strength: 8–10 major-muscle exercises, 8–12 reps, >=2 d/wk. Flexibility: >=2 d/wk. Balance: 4 progressions (narrow base, dynamic perturbations, heel/toe stands, eyes closed); WHO 2020 recommends multicomponent balance + strength >=3 d/wk for all adults >=65.",
+              "Four older-adult modifications: stay as active as conditions allow, add balance if fall-prone, judge effort relative to fitness, account for chronic disease. In very frail adults, strength/balance may precede aerobic training; sustained low-intensity programs still benefit.",
+              "Written exercise prescriptions outperform generic advice. Six recidivism-reducers: (1) warm-up + slow progression, (2) enthusiastic leadership, (3) regular assessment + personalized feedback/praise, (4) spousal/family support, (5) participant-set flexible TIME-based goals, (6) distraction (music)."
             ]
           }
-        ],
-        "note": "Common barriers in older adults include perceptions of safety, chronic conditions and physical limitations, and access to programs or facilities; individualizing starting intensity and progression promotes both safety and long-term adherence (p813–814).",
-        "revisionGroup": "Translating exercise guidelines into an individual prescription"
+        ]
       }
     ],
     "55s": [
