@@ -406,7 +406,7 @@ In Hazzard's estimates, at least one <strong>APOE ε4</strong> allele (chromosom
 
 <details class="study-self-check" data-check-key="59s:recall-5"><summary>What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?</summary>
 
-Hazzard reports relative risks of <strong>1.60</strong> for midlife obesity and <strong>1.82</strong> for physical inactivity, a <strong>twofold</strong> risk after moderate traumatic brain injury and <strong>fourfold</strong> risk after severe traumatic brain injury with loss of consciousness, a pooled odds ratio of <strong>1.65</strong> for late-life depression (with more than <strong>30%</strong> of Alzheimer disease patients developing depression), and a pooled relative risk of <strong>1.80</strong> for low education (<a href="?chapter=59#p896">p896</a>, <a href="?chapter=59#p897">p897</a>).
+Hazzard reports relative risks of <strong>1.60</strong> for midlife obesity and <strong>1.82</strong> for physical inactivity, a <strong>twofold</strong> risk after moderate traumatic brain injury and <strong>fourfold</strong> risk after severe traumatic brain injury with loss of consciousness (in longitudinal studies of <strong>World War II veterans</strong>), a pooled odds ratio of <strong>1.65</strong> for late-life depression (with more than <strong>30%</strong> of Alzheimer disease patients developing depression), and a pooled relative risk of <strong>1.80</strong> for low education (<a href="?chapter=59#p896">p896</a>, <a href="?chapter=59#p897">p897</a>).
 
 </details>
 

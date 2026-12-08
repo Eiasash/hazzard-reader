@@ -18475,14 +18475,14 @@
       },
       {
         "title": "Pharmacologic treatment, capacity, and end-of-life care",
-        "mnemonic": "Halo 0.25 q30m (≤2.5 load, ½/24h, taper 48h); Quet 12.5/25, Olanz 2.5/10, Risp 0.25–0.5/1.5; EOL lorazepam 0.5–1.0",
+        "mnemonic": "Halo 0.25 q30m (most naïve ≤2.5 load, ½/24h, taper 48h); Quet 12.5/25, Olanz 2.5/10, Risp 0.25–0.5/1.5; EOL lorazepam 0.5–1.0",
         "page": "887–890",
         "groups": [
           {
             "title": "Antipsychotics: strict indications, dosing, and warnings (p887–889)",
             "items": [
               "Last resort ONLY for severe agitation interrupting essential therapies (mechanical ventilation, central lines) or endangering patient/staff safety after nonpharmacologic care fails; trials (including ICU haloperidol/ziprasidone RCT) show no consistent benefit on duration, severity, LOS, or mortality. Current practice (APA 2025): only for significant distress or risk of harm after de-escalation fails and causes are addressed, never to prevent or hasten resolution.",
-              "Haloperidol (endpoint: awake, manageable patient): start 0.25 mg PO/IM/IV, repeat every 30 minutes after rechecking vitals, total loading dose 2.5 mg or less in naïve older adults, maintenance one-half of load divided over 24 hours, taper over 48 hours.",
+              "Haloperidol (endpoint: awake, manageable patient): start 0.25 mg PO/IM/IV, repeat every 30 minutes after rechecking vitals, most antipsychotic-naïve older adults should require no more than 2.5 mg total load (guided by an awake, manageable endpoint rather than an absolute ceiling), maintenance one-half of load divided over 24 hours, taper over 48 hours.",
               "Atypical alternatives (lowest starting dose, continual reassessment): quetiapine 12.5 mg (24-hour max 25 mg), olanzapine 2.5 mg (24-hour max 10 mg), risperidone 0.25 to 0.5 mg (24-hour max 1.5 mg). The p887 evaluation algorithm prints risperidone 0.25 mg and omits 24-hour ceilings.",
               "Cautions: reserve IV haloperidol for monitored settings (torsades de pointes, sudden death); EPS and acute dystonias plus sedation, orthostatic hypotension, and seizure ([ch60 p928](?chapter=60#p928)); official mortality warning in dementia; avoid in Parkinson disease and Lewy body dementia ([ch60 p928](?chapter=60#p928): clozapine exception with serious neutropenia risk; quetiapine less likely to worsen parkinsonism)."
             ]
@@ -18613,7 +18613,7 @@
               "Apolipoprotein E (APOE, chromosome 19; clustered with TOMM40, APOC1, APOC2) is the only established susceptibility gene consistently linked to late-onset AD (>40 GWAS polymorphisms are not uniformly confirmed across populations). At least one ε4 allele raises AD risk ~4-fold and two copies ~12-fold in Hazzard (Harrison 22e: ~3-fold and 10- to 15-fold); ε2 is protective.",
               "Framingham study: AD developed in 55% of ε4 homozygotes by age 80, and in 27% of heterozygotes and 9% of noncarriers by age 85 (Hazzard p895 prints all three by age 85). APOE ε4 is neither necessary nor sufficient; routine diagnostic APOE testing is NOT recommended (p906).",
               "Midlife vascular risk factors act additively: high cholesterol and blood pressure carry a 2- to nearly 3-fold risk decades later; midlife obesity (RR 1.60, 95% CI 1.34–1.92) and physical inactivity (RR 1.82, 95% CI 1.19–2.78) independently raise late-life AD risk.",
-              "Moderate TBI carries a 2-fold risk and severe TBI with loss of consciousness a 4-fold risk in longitudinal veteran cohorts; repetitive concussions may cause distinct chronic traumatic encephalopathy (CTE).",
+              "Moderate TBI carries a 2-fold risk and severe TBI with loss of consciousness a 4-fold risk in longitudinal studies of World War II veterans; repetitive concussions may cause distinct chronic traumatic encephalopathy (CTE).",
               "Depression: >30% of AD patients develop depression (sometimes first presentation; early signs include irritability, altered appetite/sleep, poor concentration, low energy, withdrawal, functional decline); late-life depression carries pooled OR 1.65 (95% CI 1.42–1.92). Low education carries pooled RR 1.80 (95% CI 1.45–2.27; cohort 1.59 vs. case-control 2.40) and reflects cognitive reserve."
             ]
           },
