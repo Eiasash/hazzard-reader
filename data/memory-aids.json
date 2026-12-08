@@ -35572,7 +35572,7 @@
           {
             "title": "Duration, complicating factors and men (p1709–1711, Table 106-7)",
             "items": [
-              "A course shorter than 7 days works as well as 7 days or more for acute simple cystitis in older adults, with fewer side effects: 3 versus 7 days of ciprofloxacin in older women gave similar cure, reinfection and relapse rates, with significantly fewer adverse events on 3 days (p1709–1710).",
+              "A course shorter than 7 days works as well as 7 days or more for acute simple cystitis in older adults, with fewer side effects: 3 versus 7 days of ciprofloxacin in older women (aged 65 or older) gave similar bacterial eradication 2 days after treatment (98% [91/93] vs 93% [83/89], p = 0.16; the book prints 83% [sic — the 7-day count]) and similar 6-week reinfection and relapse rates, with significantly fewer adverse events on 3 days (p1709–1710; Vogel, CMAJ 2004).",
               "Table 106-7 factors that predispose to failure or complications: ongoing obstruction, instrumentation (catheter, stent, nephrostomy), impaired voiding (neurogenic bladder, cystocele, reflux), metabolic disease (renal failure with CrCl below 30 mL/min, diabetes) and immunocompromise (renal transplant) (p1710).",
               "With such factors, 7 days is adequate for most who respond promptly (within 72 hours), and 10 to 14 days is reasonable for a delayed response or a more complicated infection such as bacteremia (p1710).",
               "Men can have acute simple cystitis, with the same first-line drugs; look carefully for extension beyond the bladder; for most older men, 7 days is adequate if they respond within 72 hours (p1710–1711); Harrison: 7 days for true uncomplicated cystitis in afebrile men, shorter courses not adequately studied in men, and a urine culture in every male UTI (Harrison 22e, pp1089, 1093).",
@@ -35581,7 +35581,7 @@
           }
         ],
         "note": "Nitrofurantoin and fosfomycin do not reach renal tissue, so neither treats complicated UTI or pyelonephritis (p1711).",
-        "source": "Hazzard 8e, Tables 106-6 and 106-7, p1707–1711; Harrison 22e, pp1089, 1093–1094; AGS Beers Criteria, 2023; IDSA guidance on antimicrobial-resistant gram-negative infections, 2026",
+        "source": "Hazzard 8e, Tables 106-6 and 106-7, p1707–1711; Harrison 22e, pp1089, 1093–1094; Vogel, CMAJ 2004; AGS Beers Criteria, 2023; IDSA guidance on antimicrobial-resistant gram-negative infections, 2026",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -36496,7 +36496,7 @@
           {
             "title": "Community cohort (p1737)",
             "items": [
-              "In Rochester, New York (1999–2003), 46 of 608 healthy people aged 65 or older (8%) and 56 high-risk older participants (10%; heart failure or chronic pulmonary disease) developed RSV; 17% (healthy) and 23% (high-risk) of those with RSV made office visits, and 16% of the high-risk group were hospitalized (p1737).",
+              "In Rochester, New York (1999–2003; Falsey, N Engl J Med 2005), prospective surveillance enrolled two separate cohorts over four winters: 608 healthy elderly patients aged 65 or older (46 [8%] developed RSV; 3% to 7% annually) and 540 high-risk adults with chronic heart or lung disease, not restricted to age 65 or older (56 [10%] developed RSV; 4% to 10% annually; the book calls them \"high-risk older participants\" [sic]); 17% (healthy) and 23% (high-risk) of those with RSV made office visits, and 16% of high-risk adults with RSV were hospitalized (p1737).",
               "In the same cohort, office visits for influenza were 42% (healthy) and 60% (high-risk), statistically significantly higher than for RSV; later studies show RSV causes similar if not higher hospitalization rates than influenza in older adults (p1737)."
             ]
           },
@@ -36509,7 +36509,7 @@
           }
         ],
         "note": "The fever and hospitalization comparisons with influenza are the exam's favorite RSV questions.",
-        "source": "Hazzard 8e, Chapter 108, p1736–1737; Harrison 22e, p1533; Ellis, J Am Geriatr Soc 2003",
+        "source": "Hazzard 8e, Chapter 108, p1736–1737; Harrison 22e, p1533; Falsey, N Engl J Med 2005; Ellis, J Am Geriatr Soc 2003",
         "tested": [
           {
             "sitting": "2024-May",
