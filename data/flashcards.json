@@ -24445,8 +24445,8 @@
   {
     "id": "ch100-study-recall-15",
     "chapter": "100",
-    "front": "What are the 1990 ACR GCA criteria, what temporal artery biopsy length is required, and what emergency steroid dose treats active visual loss?",
-    "back": "≥3 of 5: age ≥50, new headache, temporal artery tenderness/reduced pulse, ESR ≥50 mm/h, abnormal biopsy (biopsy length ≥1 cm, ideally >2 cm, within 1–2 wk); give immediate oral prednisone 40–60 mg/day or IV methylprednisolone 15 mg/kg (1,000 mg/day) for active visual loss (pp1604–1606).",
+    "front": "What are the 1990 ACR GCA criteria, what temporal artery biopsy length is needed, and how do standard initial steroids differ from dosing for active visual symptoms?",
+    "back": "≥3 of 5: age ≥50, new headache, temporal artery tenderness/reduced pulse, ESR ≥50 mm/h, abnormal biopsy (biopsy length ≥1 cm, ideally >2 cm, ideally within 1 wk without delaying steroids); standard initial dosing is oral prednisone 1 mg/kg (40–60 mg/day), whereas active visual symptoms prompt substantially higher IV methylprednisolone 15 mg/kg (e.g., 1,000 mg/day) (pp1604–1605).",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-15"
