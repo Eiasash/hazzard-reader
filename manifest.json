@@ -442,7 +442,8 @@
       "file": "hazzard8e_ch101_study.md",
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
-      "markUnits": "data/mark-units/101s.json"
+      "markUnits": "data/mark-units/101s.json",
+      "drillCount": 15
     },
     {
       "number": "102s",
@@ -461,7 +462,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/104s.json",
-      "textLayout": "data/chapter-layout/104s.json"
+      "textLayout": "data/chapter-layout/104s.json",
+      "drillCount": 15
     },
     {
       "number": "105s",
@@ -469,7 +471,8 @@
       "file": "hazzard8e_ch105_study.md",
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
-      "markUnits": "data/mark-units/105s.json"
+      "markUnits": "data/mark-units/105s.json",
+      "drillCount": 15
     },
     {
       "number": "108s",
@@ -683,7 +686,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/67s.json",
-      "drillCount": 7,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/67s.json"
     },
     {

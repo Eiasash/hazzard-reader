@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v536",
+      "version": "v537",
       "date": "2026-12-08",
       "changes": [
         "Study pages, Quick revision, and Key numbers updated to the v2 format: Diabetes Mellitus, Medication Prescribing and De-Prescribing, Heart Failure, Decision Making and Advance Care Planning, and Community-Based Long-Term Services and Support"
+      ]
+    },
+    {
+      "version": "v536",
+      "date": "2026-12-08",
+      "changes": [
+        "Study v2 layout, Key numbers, and full Cram panels for Palliative Care, Rheumatoid Arthritis & Autoimmune Diseases, Infection & Antimicrobials, and Pneumonia & Tuberculosis"
       ]
     },
     {
