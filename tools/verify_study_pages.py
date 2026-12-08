@@ -26,73 +26,55 @@ markdown link-anchor target like "[p. 695](#p695)" in a Drill question header, n
 extract_pages() pulls every page number out of that group's content, expanding a "pNNN-MMM" or
 "pNNN-pMMM" range to every integer in between (all observed ranges are 2-3 pages) and picking up
 every other bare "pNNN" in the same parens, so "(pNNN, image)", "(Table X, pNNN)" and multi-page
-"(p894, p897)" are all read correctly regardless of where the page number sits or what else share
-the parens with it. Proven with an injected-defect fixture (test_verify_fix.py) before trusting it,
-the same way as the per-line fix above: a wrong number under each of the three new citation styles
-must be caught, and a correct one under each style must not be flagged.
+"(p894, p897)" are all read correctly regardless of where the page number sits or what else shares
+the parens with it.
 """
 import re, os, sys, json
+from pathlib import Path
 
-REPO = os.environ.get("HAZZARD_CHAPTERS") or (r"C:\Users\eiasa\repos\hazzard-reader\chapters" if os.name == "nt" else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "chapters"))
+ROOT = Path(__file__).resolve().parents[1]
+REPO = os.environ.get("HAZZARD_CHAPTERS") or str(ROOT / "chapters")
 
-CHAPTERS = [
-    ("42", "hazzard8e_ch42_frailty.md", "hazzard8e_ch42_study.md"),
-    ("43", "hazzard8e_ch43_falls.md", "hazzard8e_ch43_study.md"),
-    ("44", "hazzard8e_ch44_sleep_disorders.md", "hazzard8e_ch44_study.md"),
-    ("45", "hazzard8e_ch45_syncope_and_dizziness.md", "hazzard8e_ch45_study.md"),
-    ("46", "hazzard8e_ch46_pressure_injuries.md", "hazzard8e_ch46_study.md"),
-    ("47", "hazzard8e_ch47_incontinence.md", "hazzard8e_ch47_study.md"),
-    ("51", "hazzard8e_ch51_osteoporosis.md", "hazzard8e_ch51_study.md"),
-    ("52", "hazzard8e_ch52_osteoarthritis.md", "hazzard8e_ch52_study.md"),
-    ("55", "hazzard8e_ch55_rehabilitation.md", "hazzard8e_ch55_study.md"),
-    ("57", "hazzard8e_ch57_cognitive_changes_in_aging.md", "hazzard8e_ch57_study.md"),
-    ("58", "hazzard8e_ch58_delirium.md", "hazzard8e_ch58_study.md"),
-    ("59", "hazzard8e_ch59_dementia_including_alzheimer_disease.md", "hazzard8e_ch59_study.md"),
-    ("60", "hazzard8e_ch60_bpsd_psychoactive.md", "hazzard8e_ch60_study.md"),
-    ("61", "hazzard8e_ch61_parkinson.md", "hazzard8e_ch61_study.md"),
-    ("63", "hazzard8e_ch63_other_neurodegenerative_disorders.md", "hazzard8e_ch63_study.md"),
-    ("65", "hazzard8e_ch65_major_depression.md", "hazzard8e_ch65_study.md"),
-    ("68", "hazzard8e_ch68_pain_management.md", "hazzard8e_ch68_study.md"),
-    ("75", "hazzard8e_ch75_valvular_heart_disease.md", "hazzard8e_ch75_study.md"),
-    ("76", "hazzard8e_ch76_heart_failure.md", "hazzard8e_ch76_study.md"),
-    ("77", "hazzard8e_ch77_cardiac_arrhythmias.md", "hazzard8e_ch77_study.md"),
-    ("81", "hazzard8e_ch81_copd.md", "hazzard8e_ch81_study.md"),
-    ("83", "hazzard8e_ch83_kidney_diseases.md", "hazzard8e_ch83_study.md"),
-    ("87", "hazzard8e_ch87_constipation.md", "hazzard8e_ch87_study.md"),
-    ("88", "hazzard8e_ch88_cancer_and_aging_general_principles.md", "hazzard8e_ch88_study.md"),
-    ("97", "hazzard8e_ch97_endocrine_non_thyroid.md", "hazzard8e_ch97_study.md"),
-    ("98", "hazzard8e_ch98_thyroid_diseases.md", "hazzard8e_ch98_study.md"),
-    ("99", "hazzard8e_ch99_diabetes.md", "hazzard8e_ch99_study.md"),
-    ("101", "hazzard8e_ch101_ra_autoimmune.md", "hazzard8e_ch101_study.md"),
-    ("102", "hazzard8e_ch102_back_pain_and_spinal_stenosis.md", "hazzard8e_ch102_study.md"),
-    ("104", "hazzard8e_ch104_infection_and_appropriate_antimicrobial_selection.md", "hazzard8e_ch104_study.md"),
-    ("105", "hazzard8e_ch105_pneumonia_tb.md", "hazzard8e_ch105_study.md"),
-    ("108", "hazzard8e_ch108_influenza_covid_respiratory_viruses.md", "hazzard8e_ch108_study.md"),
-]
+
+def load_chapters():
+    manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+    by_num = {str(c["number"]): c["file"] for c in manifest["chapters"] if c.get("file")}
+    pairs = []
+    for c in manifest["chapters"]:
+        num = str(c["number"])
+        if c.get("kind") == "chapter" and num.isdigit() and (num + "s") in by_num:
+            pairs.append((num, c["file"], by_num[num + "s"]))
+    return sorted(pairs, key=lambda x: int(x[0]))
+
+
+CHAPTERS = load_chapters()
 
 PAGE_ANCHOR_RE = re.compile(r'<a id="p(\d+)"></a>')
 NUM_RE = re.compile(r'\d[\d,.]*')
 BOLD_RE = re.compile(r"\*\*([^*\n]+)\*\*")
-CITE_GROUP_RE = re.compile(r"\(([^)]*p\d+[^)]*)\)")
-PAGE_IN_GROUP_RE = re.compile(r"p(\d+)(?:\s*[–-]\s*p?(\d+))?")
+ANCHOR_TAG_RE = re.compile(r'<a\b[^>]*>(.*?)</a>', re.I)
+CITE_GROUP_RE = re.compile(r"\(([^)]*\b(?:[Pp]ages?\.?\s*|[Pp]p?\.\s*|pp?\s+|pp?(?=\d))\d+[^)]*)\)")
+PAGE_LIST_RE = re.compile(r"\b(?:[Pp]ages?\.?\s*|[Pp]p?\.\s*|pp?\s+|pp?(?=\d))(\d+(?:\s*[–-]\s*p?\d+)?(?:\s*,\s*(?:p\.?\s*)?\d+(?:\s*[–-]\s*p?\d+)?)*)")
 
 def extract_pages(group_content):
-    """Every page number mentioned inside one citation's parens, range-expanded. Handles a bare
-    page, 'Table X, pNNN', 'pNNN, image', 'pNNN-MMM' / 'pNNN-pMMM' ranges (expanded to every page
-    in between -- all seen so far are 2-3 pages, so this stays cheap), and multiple page mentions
-    in one group like 'p894, p897' or 'KCP #3, p1667; detail p1674'."""
+    """Every page number mentioned inside one citation's parens, range- and comma-list expanded."""
+    cleaned = ANCHOR_TAG_RE.sub(r"\1", group_content)
     pages = set()
-    for m in PAGE_IN_GROUP_RE.finditer(group_content):
-        start = int(m.group(1))
-        pages.add(start)
-        if m.group(2):
-            end = int(m.group(2))
-            if end < start:  # e.g. a typo'd or truncated range -- don't silently invert it
-                end = start
-            if end - start <= 10:
-                pages.update(range(start, end + 1))
-            else:
-                pages.add(end)
+    for m in PAGE_LIST_RE.finditer(cleaned):
+        for seg in m.group(1).split(","):
+            ds = [int(x) for x in re.findall(r"\d+", seg)]
+            if not ds:
+                continue
+            start = ds[0]
+            pages.add(start)
+            if len(ds) >= 2:
+                end = ds[1]
+                if end < start:
+                    end = start
+                if end - start <= 10:
+                    pages.update(range(start, end + 1))
+                else:
+                    pages.add(end)
     return pages
 
 def page_buckets(src_text):
@@ -125,7 +107,8 @@ def find_bold_number_claims(study_text):
     line is skipped -- unchanged from the original design, which never required every bolded term
     to carry a citation (eg a bolded drug name alone)."""
     claims = []
-    for line in study_text.split("\n"):
+    for raw_line in study_text.split("\n"):
+        line = ANCHOR_TAG_RE.sub(r"\1", raw_line)
         cites = []
         for m in CITE_GROUP_RE.finditer(line):
             if m.group(1).lstrip().startswith("#"):

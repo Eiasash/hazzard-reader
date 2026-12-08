@@ -305,7 +305,8 @@
       "file": "hazzard8e_ch97_endocrine_non_thyroid.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Adrenal, gonadal, pituitary and glucose-related endocrine changes",
-      "markUnits": "data/mark-units/97.json"
+      "markUnits": "data/mark-units/97.json",
+      "textLayout": "data/chapter-layout/97.json"
     },
     {
       "number": "98",
@@ -1350,7 +1351,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Myopathies, polymyalgia rheumatica, and giant cell arteritis: all 18 printed pages (pp. 1589–1606) and all 6 crops verified; 9 dropped OCR line-break hyphens fixed in Read, 5 accuracy/citation refinements on Study, 5 practice items audited (1 reworded), and 4 Memory aids added.",
       "markUnits": "data/mark-units/100.json",
-      "hamsNotes": true
+      "hamsNotes": true,
+      "textLayout": "data/chapter-layout/100.json"
     },
     {
       "number": "100s",

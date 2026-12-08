@@ -279,19 +279,25 @@ window.HazzardStudyPage = (() => {
   // Israel/Hebrew sections form one block at the end of every Study page, followed by
   // any self-test sections. Moved at display time, after highlight units were registered
   // in source order, so saved marks keep their ids and the chapter files keep their sentences.
-  const TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
-  const SECTION_END='h2,details.study-group,details.study-test,details.study-numbers,details.chapter-exam-membership,'+TRAILING;
-  const SELF_TEST_TITLES=new Set(['test yourself','past exam questions','recall drill','recall','exam questions','past-paper questions on this chapter']);
+  const TRAILING='.chapter-nav,.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
+  const SECTION_END='h2,details.study-group,details.study-test,details.study-numbers,details.chapter-exam-membership,.study-flashcards,[data-study-flashcards],'+TRAILING;
+  const EXAM_LIST_TITLES=new Set(['past exam questions','exam questions','past-paper questions on this chapter']);
+  const TEST_TITLES=new Set(['test yourself','recall drill','recall']);
   function israelHeading(el){
     if(el.matches('details.study-group[data-study-group="israel"]'))return true;
     if(!el.matches('h2'))return false;
     const text=sourceText(el),he=(text.match(/[א-ת]/g)||[]).length,en=(text.match(/[A-Za-z]/g)||[]).length;
     return family(text)==='israel'||/^israel/i.test(text)||he>en;
   }
-  function selfTestHeading(el){
-    if(el.matches('details.study-test,details.chapter-exam-membership'))return true;
+  function examListHeading(el){
+    if(el.matches('details.chapter-exam-membership'))return true;
     const h=el.matches('h2')?el:el.matches('details.study-group')?el.querySelector(':scope > summary > h2'):null;
-    return !!h&&SELF_TEST_TITLES.has(sourceText(h).toLowerCase());
+    return !!h&&EXAM_LIST_TITLES.has(sourceText(h).toLowerCase());
+  }
+  function testYourselfHeading(el){
+    if(el.matches('details.study-test'))return true;
+    const h=el.matches('h2')?el:el.matches('details.study-group')?el.querySelector(':scope > summary > h2'):null;
+    return !!h&&TEST_TITLES.has(sourceText(h).toLowerCase());
   }
   function moveSectionsLast(copy,match){
     const kids=[...copy.children],sections=[];
@@ -310,34 +316,18 @@ window.HazzardStudyPage = (() => {
     for(const el of sections.flat().flatMap(withSpace))anchor?anchor.before(el):copy.append(el);
   }
   function moveIsraelLast(copy){
-    // Ham's Primary Care Geriatrics notes (English) go before the Israel block; Test yourself closes the page.
+    // Ham's Primary Care Geriatrics notes (English) go before the Israel block; exam list and flashcards sit before Test yourself, which closes the page.
     moveSectionsLast(copy,el=>el.matches('h2#hams-8e'));
     moveSectionsLast(copy,israelHeading);
-    moveSectionsLast(copy,selfTestHeading);
+    moveSectionsLast(copy,examListHeading);
+    moveSectionsLast(copy,el=>el.matches('.study-flashcards,[data-study-flashcards]'));
+    moveSectionsLast(copy,testYourselfHeading);
   }
   // A moved block takes the line break that follows it, so the page text keeps a space between blocks.
   function withSpace(el){const n=el.nextSibling;return n&&n.nodeType===3&&!n.data.trim()?[el,n]:[el];}
-  // Topic order: these Study sections show in the book's topic order, but their chapter files keep the
-  // published v387 order, because unregistered highlight units take running ids in source order. The
-  // sections are moved here, after the units were registered, so saved marks and #hl- links keep their ids.
-  // Each move [first, end, before]: the run from block first up to block end (exclusive) goes in front of block
-  // before. A block is '#<heading id>', 'b:<bold label line>', or 'END' (the trailing metadata, or the end).
+  // Topic order: v1 Study sections shown in the book's topic order while keeping published v387 source order.
   const TOPIC_MOVES={
-    "18s":[["#past-exam-questions","END","#recall-drill"]],
-    "30s":[["#refeeding-after-prolonged-poor-intake","#weight-loss-bmi-and-serum-proteins","#summary"],["#obesity-muscle-and-function","#choosing-and-monitoring-nutritional-support","#weight-loss-bmi-and-serum-proteins"]],
-    "34s":[["b:Prevention, drugs & exam traps","#past-exam-questions","#reading-an-audiogram-alongside-the-history"],["#prevention-and-emerging-treatments","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#hearing-aids-and-referral-for-an-implant"],["#inner-ear-brain-and-cognition","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#recognizing-speech-in-noise"]],
-    "37s":[["#sexuality-aging-and-the-care-setting","#recall-drill","#new-erectile-dysfunction-and-cardiovascular-risk"]],
-    "38s":[["#before-prostate-surgery-in-a-man-with-neurologic-disease","#summary","#watchful-waiting-and-indications-for-referral"]],
-    "39s":[["b:Drugs & exam traps","#reading-physiological-reserve-as-a-response-to-a-challenge","#which-compensatory-response-is-lost"]],
-    "50s":[["#mobility-assessment-in-older-adults-james-et-al-nejm-2021-not-from-hazzard","#working-backward-from-an-abnormal-task","#what-the-footprints-and-joint-movements-reveal"]],
-    "66s":[["#persistent-worry-in-a-resident-with-mild-dementia","#sorting-new-psychosis-by-its-time-course","#sorting-the-sleep-complaint-before-prescribing"],["#sorting-new-psychosis-by-its-time-course","#who-appears-in-the-epidemiologic-figures","#psychotic-syndromes-and-diagnostic-error"]],
-    "74s":[["#from-silent-plaque-to-acute-coronary-syndrome","#revascularization-frailty-and-recovery","#stable-chest-pressure-and-the-choice-of-test"]],
-    "78s":[["#bilateral-gaiter-pigmentation-and-venous-duplex","#lipid-lowering-in-later-life","#summary"],["#lipid-lowering-in-later-life","#abdominal-aortic-aneurysm","#carotid-stenosis-after-a-tia-or-an-incidental-bruit"]],
-    "85s":[["#ulcer-treatment-and-bleeding-decisions","#when-reflux-is-severe-but-heartburn-is-modest","#h-pylori-establish-active-infection-and-document-clearance"],["#reflux-despite-acid-suppression","#when-reflux-is-severe-but-heartburn-is-modest","#what-each-investigation-contributes"]],
-    "89s":[["#treatment-toxicities-that-distinguish-the-drugs","#who-is-at-risk-and-who-benefits-from-screening","#survivorship-prevention-and-access"]],
-    "91s":[["#matching-treatment-to-what-the-patient-can-tolerate","#estimate-the-benefit-of-screening-before-investigating-the-finding","#local-treatment-and-consolidation-in-nsclc"],["#estimate-the-benefit-of-screening-before-investigating-the-finding","#symptoms-suggest-a-location-or-mechanism-not-a-histologic-diagnosis","#separating-screening-evidence-from-staging"]],
-    "94s":[["#anemia-after-a-hip-fracture","#from-the-first-blood-count-to-a-cause","#renal-anemia-and-inflammation"],["#why-the-aging-marrow-matters","#summary","#anemia-after-a-hip-fracture"]],
-    "107s":[["#a-painful-facial-eruption-or-visual-change","#two-reasons-an-older-adult-may-first-come-to-hiv-care","#who-develops-zoster-and-why-the-site-of-pain-matters"]]
+    "34s":[["b:Prevention, drugs & exam traps","#past-exam-questions","#reading-an-audiogram-alongside-the-history"],["#prevention-and-emerging-treatments","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#hearing-aids-and-referral-for-an-implant"],["#inner-ear-brain-and-cognition","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#recognizing-speech-in-noise"]]
   };
   function topicBlock(copy,key){
     const kids=[...copy.children];
@@ -356,6 +346,7 @@ window.HazzardStudyPage = (() => {
   function applyTopicOrder(copy,chapter){
     if(!copy||'topicOrdered' in copy.dataset)return;
     copy.dataset.topicOrdered='';
+    if(structured(copy))return;
     for(const [first,end,before] of TOPIC_MOVES[chapter]||[]){
       const from=topicBlock(copy,first),anchor=topicBlock(copy,before);
       let stop=topicBlock(copy,end);
@@ -445,6 +436,7 @@ window.HazzardStudyPage = (() => {
       mergeRepeats(copy);
     }
     if(/^\d+s$/.test(String(chapter))){moveIsraelLast(copy);groupTested(copy);}
+    else if(String(chapter)==='laws'){moveSectionsLast(copy,el=>el.matches('.study-flashcards,[data-study-flashcards]'));moveSectionsLast(copy,testYourselfHeading);}
     tagPageCitations(copy);
       if (location.hash === '#chapter-cram' && !copy.querySelector('#chapter-cram')) {
         const numbers = copy.querySelector('#study-key-numbers');
@@ -454,7 +446,7 @@ window.HazzardStudyPage = (() => {
         }
       }
     }
-    let abbrPromise = null, tipEl = null, activeAbbr = null, tipListenersInstalled = false;
+    let abbrPromise = null, tipEl = null, activeAbbr = null, tipListenersInstalled = false, tipPinned = false;
     function loadAbbreviations() {
       return abbrPromise ||= fetch('data/abbreviations.json').then(r => {
         if (!r.ok) throw Error('unavailable');
@@ -462,13 +454,14 @@ window.HazzardStudyPage = (() => {
       }).catch(err => { abbrPromise = null; throw err; });
     }
     function hideAbbrTip() {
+      tipPinned = false;
       if (tipEl) tipEl.hidden = true;
       if (activeAbbr) { activeAbbr.removeAttribute('aria-describedby'); activeAbbr = null; }
     }
-    function showAbbrTip(target) {
+    function showAbbrTip(target, pinned = true) {
       const expansion = target?.dataset?.abbr;
       if (!expansion) return;
-      if (activeAbbr === target && tipEl && !tipEl.hidden) { hideAbbrTip(); return; }
+      if (pinned && activeAbbr === target && tipEl && !tipEl.hidden && tipPinned) { hideAbbrTip(); return; }
       if (!tipEl) {
         tipEl = document.createElement('div');
         tipEl.id = 'abbrTip';
@@ -479,8 +472,27 @@ window.HazzardStudyPage = (() => {
       }
       if (activeAbbr) activeAbbr.removeAttribute('aria-describedby');
       activeAbbr = target;
+      tipPinned = pinned;
       target.setAttribute('aria-describedby', 'abbrTip');
-      tipEl.textContent = target.textContent + ' — ' + expansion;
+      tipEl.replaceChildren(document.createTextNode(target.textContent + ' — ' + expansion));
+      const href = target.tagName === 'A' ? target.getAttribute('href') : '';
+      if (href && href.startsWith('#')) {
+        const jump = document.createElement('a');
+        jump.className = 'abbr-tip-jump';
+        jump.href = href;
+        jump.textContent = 'First use ↑';
+        jump.addEventListener('click', ev => {
+          ev.preventDefault();
+          ev.stopPropagation();
+          hideAbbrTip();
+          const defEl = document.getElementById(href.slice(1));
+          if (defEl) {
+            reveal(defEl);
+            defEl.scrollIntoView({block: 'center', behavior: 'smooth'});
+          }
+        });
+        tipEl.append(' ', jump);
+      }
       tipEl.hidden = false;
       tipEl.style.left = '8px';
       tipEl.style.top = '8px';
@@ -497,35 +509,43 @@ window.HazzardStudyPage = (() => {
       tipEl.style.left = Math.round(left) + 'px';
       tipEl.style.top = Math.round(Math.max(headerBottom, top)) + 'px';
     }
-    const isMarkedAbbr = el => !el || !!el.closest('[data-marked],a,button,summary') || !!el.querySelector('[data-marked]');
+    const ABBR_SEL = ':is(abbr,a).study-abbr';
+    const isMarkedAbbr = el => !el || !!el.closest('[data-marked],a:not(.study-abbr),button,summary') || !!el.querySelector('[data-marked]');
     function showAbbrHover(target) {
       const expansion = target?.dataset?.abbr;
       if (!expansion || activeAbbr === target && tipEl && !tipEl.hidden) return;
       if (activeAbbr) activeAbbr.removeAttribute('aria-describedby');
       activeAbbr = null;
-      showAbbrTip(target);
+      showAbbrTip(target, false);
     }
     function ensureAbbrListeners() {
       if (tipListenersInstalled) return;
       tipListenersInstalled = true;
       document.addEventListener('pointerover', event => {
         if (event.pointerType !== 'mouse') return;
-        const abbr = event.target?.closest?.('abbr.study-abbr');
+        const abbr = event.target?.closest?.(ABBR_SEL);
         if (abbr && !isMarkedAbbr(abbr)) showAbbrHover(abbr);
       });
       document.addEventListener('pointerout', event => {
-        if (event.pointerType !== 'mouse') return;
-        const abbr = event.target?.closest?.('abbr.study-abbr');
-        if (abbr && abbr === activeAbbr && (!event.relatedTarget || !abbr.contains(event.relatedTarget))) hideAbbrTip();
+        if (event.pointerType !== 'mouse' || tipPinned) return;
+        const abbr = event.target?.closest?.(ABBR_SEL);
+        const to = event.relatedTarget;
+        if (abbr && abbr === activeAbbr && (!to || (!abbr.contains(to) && !tipEl?.contains(to)))) hideAbbrTip();
+        else if (tipEl && !tipEl.hidden && tipEl.contains(event.target) && (!to || (!tipEl.contains(to) && !activeAbbr?.contains(to)))) hideAbbrTip();
       });
       document.addEventListener('click', event => {
-        const abbr = event.target?.closest?.('abbr.study-abbr');
-        if (!abbr || isMarkedAbbr(abbr)) {
+        const abbr = event.target?.closest?.(ABBR_SEL);
+        if (!abbr) {
+          if (!event.target?.closest?.('#abbrTip')) hideAbbrTip();
+          return;
+        }
+        if (abbr.tagName === 'A') event.preventDefault();
+        if (document.body.classList.contains('marking') || isMarkedAbbr(abbr)) {
           if (!event.target?.closest?.('#abbrTip')) hideAbbrTip();
           return;
         }
         event.stopPropagation();
-        showAbbrTip(abbr);
+        showAbbrTip(abbr, true);
       });
       document.addEventListener('keydown', event => {
         if (event.key === 'Escape' && tipEl && !tipEl.hidden) {
@@ -534,9 +554,9 @@ window.HazzardStudyPage = (() => {
           hideAbbrTip();
           return;
         }
-        if ((event.key === 'Enter' || event.key === ' ') && event.target?.matches?.('abbr.study-abbr') && !isMarkedAbbr(event.target)) {
+        if ((event.key === 'Enter' || event.key === ' ') && event.target?.matches?.(ABBR_SEL) && !isMarkedAbbr(event.target)) {
           event.preventDefault();
-          showAbbrTip(event.target);
+          showAbbrTip(event.target, true);
         }
       }, true);
       document.addEventListener('scroll', hideAbbrTip, {capture: true, passive: true});
@@ -627,6 +647,70 @@ window.HazzardStudyPage = (() => {
         return info;
       };
       const tokenRe = /(?<![A-Za-z0-9₀-₉–-])([A-Z][A-Za-z0-9₀-₉–-]{1,13})(?![A-Za-z0-9₀-₉–-])/gu;
+      const usedDefIds = new Set();
+      const makeDefId = ab => {
+        const slug = ab.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'term';
+        let id = 'abbr-def-' + slug, n = 2;
+        while (usedDefIds.has(id) || document.getElementById(id) || root.querySelector('#' + CSS.escape(id))) {
+          id = 'abbr-def-' + slug + '-' + (n++);
+        }
+        usedDefIds.add(id);
+        return id;
+      };
+      const classifyToken = (node, m, blockInfo, nodeStart) => {
+        const rawTok = m[1], exactAb = normAbbr(rawTok);
+        let ab = exactAb, exp = defs.get(exactAb), isPlural = false;
+        if (!exp && rawTok.length >= 3 && rawTok.endsWith('s')) {
+          const singAb = normAbbr(rawTok.slice(0, -1));
+          const singExp = defs.get(singAb);
+          if (singExp) { ab = singAb; exp = singExp; isPlural = true; }
+        }
+        if (!exp) return null;
+        const absStart = nodeStart + m.index;
+        const absEnd = absStart + m[0].length;
+        const beforeBlock = blockInfo.full.slice(0, absStart);
+        const afterBlock = blockInfo.full.slice(absEnd);
+        if (!isPlural && isRomanNumeral(ab) && isRomanNumeralContext(beforeBlock, afterBlock)) return null;
+        const normExp = normPhrase(exp);
+        const expPrefix = normExp.slice(0, Math.min(12, normExp.length));
+        const initAb = !isPlural && ab.length >= 3 && ab.endsWith('s') ? ab.slice(0, -1) : ab;
+        const parenAfter = afterBlock.match(/^\s*[\(\[]\s*([A-Za-z][^)\]]{1,110})[\)\]]/);
+        const followedByExpansion = Boolean(
+          parenAfter && (normPhrase(parenAfter[1]).includes(expPrefix) || matchesInitials(initAb, parenAfter[1]))
+        );
+        const normBeforeTail = normPhrase(beforeBlock.slice(-120));
+        let insideParenAfterExpansion = false;
+        if (/[\(\[]\s*$/.test(beforeBlock)) {
+          if (normBeforeTail.includes(expPrefix)) {
+            insideParenAfterExpansion = true;
+          } else {
+            const tailWords = beforeBlock.replace(/[\(\[]\s*$/, '').trim().slice(-100).split(/\s+/);
+            for (let k = Math.min(tailWords.length, 8); k >= 2; k--) {
+              if (matchesInitials(initAb, tailWords.slice(-k).join(' '))) { insideParenAfterExpansion = true; break; }
+            }
+          }
+        }
+        return { rawTok, ab, exp, isExpansion: followedByExpansion || insideParenAfterExpansion };
+      };
+      // Pass 1: locate the first inline expansion per abbreviation without mutating the DOM.
+      const definedAnchors = new Map();
+      const firstExpansion = new Map();
+      for (const node of textNodes) {
+        const text = node.data;
+        if (!/[A-Z]/.test(text)) continue;
+        const blockInfo = getBlockContext(node);
+        const nodeStart = blockInfo.offsets.get(node) ?? 0;
+        tokenRe.lastIndex = 0;
+        let m;
+        while ((m = tokenRe.exec(text))) {
+          const hit = classifyToken(node, m, blockInfo, nodeStart);
+          if (!hit || !hit.isExpansion || definedAnchors.has(hit.ab)) continue;
+          const id = makeDefId(hit.ab);
+          definedAnchors.set(hit.ab, id);
+          firstExpansion.set(hit.ab, { node, index: m.index, id });
+        }
+      }
+      // Pass 2: anchor first inline expansions and link subsequent uses (preserving exact textContent).
       for (const node of textNodes) {
         const text = node.data;
         if (!/[A-Z]/.test(text)) continue;
@@ -636,46 +720,35 @@ window.HazzardStudyPage = (() => {
         tokenRe.lastIndex = 0;
         let m;
         while ((m = tokenRe.exec(text))) {
-          const rawTok = m[1], exactAb = normAbbr(rawTok);
-          let ab = exactAb, exp = defs.get(exactAb), isPlural = false;
-          if (!exp && rawTok.length >= 3 && rawTok.endsWith('s')) {
-            const singAb = normAbbr(rawTok.slice(0, -1));
-            const singExp = defs.get(singAb);
-            if (singExp) { ab = singAb; exp = singExp; isPlural = true; }
+          const hit = classifyToken(node, m, blockInfo, nodeStart);
+          if (!hit) continue;
+          const first = firstExpansion.get(hit.ab);
+          if (first && first.node === node && first.index === m.index) {
+            frag ||= document.createDocumentFragment();
+            if (m.index > last) frag.append(text.slice(last, m.index));
+            const span = document.createElement('span');
+            span.className = 'abbr-def';
+            span.id = first.id;
+            span.textContent = hit.rawTok;
+            frag.append(span);
+            last = m.index + m[0].length;
+            continue;
           }
-          if (!exp) continue;
-          const absStart = nodeStart + m.index;
-          const absEnd = absStart + m[0].length;
-          const beforeBlock = blockInfo.full.slice(0, absStart);
-          const afterBlock = blockInfo.full.slice(absEnd);
-          if (!isPlural && isRomanNumeral(ab) && isRomanNumeralContext(beforeBlock, afterBlock)) continue;
-          const normExp = normPhrase(exp);
-          const expPrefix = normExp.slice(0, Math.min(12, normExp.length));
-          const initAb = !isPlural && ab.length >= 3 && ab.endsWith('s') ? ab.slice(0, -1) : ab;
-          const parenAfter = afterBlock.match(/^\s*[\(\[]\s*([A-Za-z][^)\]]{1,110})[\)\]]/);
-          const followedByExpansion = Boolean(
-            parenAfter && (normPhrase(parenAfter[1]).includes(expPrefix) || matchesInitials(initAb, parenAfter[1]))
-          );
-          const normBeforeTail = normPhrase(beforeBlock.slice(-120));
-          let insideParenAfterExpansion = false;
-          if (/[\(\[]\s*$/.test(beforeBlock)) {
-            if (normBeforeTail.includes(expPrefix)) {
-              insideParenAfterExpansion = true;
-            } else {
-              const tailWords = beforeBlock.replace(/[\(\[]\s*$/, '').trim().slice(-100).split(/\s+/);
-              for (let k = Math.min(tailWords.length, 8); k >= 2; k--) {
-                if (matchesInitials(initAb, tailWords.slice(-k).join(' '))) { insideParenAfterExpansion = true; break; }
-              }
-            }
-          }
-          if (followedByExpansion || insideParenAfterExpansion) continue;
+          if (hit.isExpansion) continue;
           frag ||= document.createDocumentFragment();
           if (m.index > last) frag.append(text.slice(last, m.index));
-          const el = document.createElement('abbr');
+          const defId = definedAnchors.get(hit.ab);
+          let el;
+          if (defId) {
+            el = document.createElement('a');
+            el.href = '#' + defId;
+          } else {
+            el = document.createElement('abbr');
+            el.tabIndex = 0;
+          }
           el.className = 'study-abbr';
-          el.tabIndex = 0;
-          el.dataset.abbr = exp;
-          el.textContent = rawTok;
+          el.dataset.abbr = hit.exp;
+          el.textContent = hit.rawTok;
           frag.append(el);
           last = m.index + m[0].length;
         }
