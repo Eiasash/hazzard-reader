@@ -10458,19 +10458,6 @@
     "page": 652
   },
   {
-    "id": "ch46-study-recall-12",
-    "chapter": "46",
-    "front": "What percentage of Stage 2 pressure injuries heal within 60 days, compared to Stage 3/4?",
-    "back": "75% of stage 2 pressure injuries heal within 60 days, compared with only 17% of stage 3 or 4 injuries (p689).",
-    "questionIds": [],
-    "recallKeys": [
-      "46s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p689",
-    "page": 689
-  },
-  {
     "id": "ch58-study-recall-3",
     "chapter": "58",
     "front": "What are the CAM (Confusion Assessment Method)'s sensitivity and specificity?",
@@ -22860,6 +22847,201 @@
     "fromRecall": true,
     "anchor": "p102",
     "page": 102
+  },
+  {
+    "id": "ch46-study-recall-1",
+    "chapter": "46",
+    "front": "What are the overall mortality rates for pressure-injury bacteremia and for nursing home residents whose pressure injury fails to heal within 6 months?",
+    "back": "Overall mortality is 48% when a pressure injury is the source of bacteremia (septicemia occurs in 40% of pressure-injury–associated deaths), and nursing home residents whose injury did not heal within 6 months had 64% mortality compared with 11% when it healed (p680).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p680",
+    "page": 680
+  },
+  {
+    "id": "ch46-study-recall-2",
+    "chapter": "46",
+    "front": "Why can irreversible deep muscle damage occur before the overlying skin breaks down, and how long before breakdown can preclinical edema begin?",
+    "back": "Single muscle cell membranes rupture at >80% deformation and 2 hours of sustained strain >50% irreversibly damages whole muscle; ischemic muscle is metabolically active and more sensitive to deformation than skin, while preclinical inflammatory edema can precede visible skin breakdown by 2 to 7 days (p681).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p681",
+    "page": 681
+  },
+  {
+    "id": "ch46-study-recall-3",
+    "chapter": "46",
+    "front": "How much tensile strength does healed full-thickness scar tissue retain compared with native tissue?",
+    "back": "Healed full-thickness scar tissue retains only 40% of native tensile strength, leaving previously healed sites (such as a prior stage 4 sacral injury) at persistently increased risk for future pressure injuries (p682).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p682",
+    "page": 682
+  },
+  {
+    "id": "ch46-study-recall-4",
+    "chapter": "46",
+    "front": "What is the single most important risk factor for pressure injury, and what nocturnal movement thresholds separated risk in the monitored geriatric study?",
+    "back": "Severely restricted mobility is the most important risk factor and a necessary condition; none (0%) of patients with >50 spontaneous nocturnal movements developed a pressure injury, compared with 90% of those with ≤20 movements per night (p682).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p682",
+    "page": 682
+  },
+  {
+    "id": "ch46-study-recall-5",
+    "chapter": "46",
+    "front": "What were the turning-schedule results in the 942-resident nursing home randomized trial, and what side-lying angle and chair intervals does Hazzard teach?",
+    "back": "On high-density foam mattresses, pressure-injury incidence did not differ significantly across turning every 2 hours (2.5%), 3 hours (0.6%), or 4 hours (3.1%); Hazzard teaches a 30-degree side-lying angle in bed and repositioning every hour (with weight shifts every 15 minutes and 90-degree hip flexion) in chairs (p683–p684).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p683",
+    "page": 683
+  },
+  {
+    "id": "ch46-study-recall-6",
+    "chapter": "46",
+    "front": "How do reactive and active support surfaces differ, and how should heels be protected for prevention versus an established heel wound?",
+    "back": "Reactive surfaces (e.g., foam, low-air-loss) redistribute pressure via immersion and envelopment only in response to applied load, whereas active surfaces (e.g., alternating air mattresses) periodically inflate and deflate air cells for high-risk patients who cannot be turned frequently (p684). Heel protectors reduce friction only and do nothing for pressure (p685); float heels off the mattress with suspension devices or calf pillows for prevention (p684), and use a heel off-loading device (HOLD) rather than pillows for an established heel pressure injury (p690).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p684",
+    "page": 684
+  },
+  {
+    "id": "ch46-study-recall-7",
+    "chapter": "46",
+    "front": "How do you distinguish Deep Tissue Pressure Injury (DTPI) from Stage 1 and Unstageable pressure injuries, and what precedes DTPI?",
+    "back": "DTPI shows persistent nonblanchable deep red, maroon, or purple discoloration, a dark wound bed, or a blood-filled blister—almost always preceded by intense pressure 48 to 72 hours earlier (p685, p688). Stage 1 excludes purple or maroon color (p687), whereas unstageable injury is an open full-thickness wound whose depth is obscured by slough or eschar (p688).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p685",
+    "page": 685
+  },
+  {
+    "id": "ch46-study-recall-8",
+    "chapter": "46",
+    "front": "When should you reconsider a pressure-injury treatment plan, and what are the daily calorie and protein targets for healing in Hazzard?",
+    "back": "Reconsider treatment if there are no signs of healing in 2 weeks (or immediately if deteriorating; p689). Hazzard's healing targets are 30 to 35 kcal/kg of energy and 1.3 to 1.5 g/kg of protein daily, preferably orally, with high-energy, high-protein supplements containing arginine, zinc, antioxidants, and micronutrients beneficial when given for >4 weeks (p692).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p689",
+    "page": 689
+  },
+  {
+    "id": "ch46-study-recall-9",
+    "chapter": "46",
+    "front": "What are the major complications of enteral tube feeding in patients with pressure injuries, and what is the role of isolated vitamin or mineral supplements?",
+    "back": "Tube feeding (PEG or NG) lacks consistent healing benefit and carries significantly more weight loss, aspiration pneumonia, recurrent tube displacement, and death, plus formula-related diarrhea that contaminates wounds (constipation is also a recognized enteral-nutrition complication); there is no evidence for isolated vitamins or minerals (A, E, C, iron) without a specific deficiency (p692).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p692",
+    "page": 692
+  },
+  {
+    "id": "ch46-study-recall-10",
+    "chapter": "46",
+    "front": "How should you match moisture-retentive dressings to exudate level and macerated margins, and how fast do moist wounds re-epithelialize?",
+    "back": "Moist dressings re-epithelialize up to 40% faster than open air (p693). Use transparent films only for minimal exudate (nonabsorbent), hydrocolloids or hydrogels for low-to-moderate exudate (hydrogels cool and relieve pain), and switch to highly absorptive alginates, hydrofibers, foams, or wound fillers for moderate-to-heavy exudate, cavities, or white macerated margins—never use alginates on low-exudate wounds (p693–p694).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p693",
+    "page": 693
+  },
+  {
+    "id": "ch46-study-recall-11",
+    "chapter": "46",
+    "front": "How is infection diagnosed in Stage 3, Stage 4, and unstageable pressure injuries, and how common is osteomyelitis in Stage 4 wounds?",
+    "back": "Use tissue biopsy (gold standard) or a quantitative swab (Levine's technique)—never surface or drainage swabs (p695). Osteomyelitis occurs in 32% of stage 4 pressure injuries; palpable soft/rough or visible bone is the strongest clinical sign, and definitive diagnosis is best made by MRI and bone biopsy with cultures (p695).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p695",
+    "page": 695
+  },
+  {
+    "id": "ch46-study-recall-12",
+    "chapter": "46",
+    "front": "What percentage of Stage 2 pressure injuries heal within 60 days, compared to Stage 3/4?",
+    "back": "75% of stage 2 pressure injuries heal within 60 days, compared with only 17% of stage 3 or 4 injuries (p689).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p689",
+    "page": 689
+  },
+  {
+    "id": "ch46-study-recall-13",
+    "chapter": "46",
+    "front": "When is surgical or sharp debridement indicated, when is autolytic debridement contraindicated, and what is the rule for stable ischemic heel eschar?",
+    "back": "Surgical/sharp debridement is indicated for extensive necrosis, undetermined undermining or sinus tracts, advancing cellulitis, infected bone or hardware, or sepsis (relative contraindications: anticoagulants, bleeding disorders); autolytic debridement is contraindicated in untreated infection, extensive necrosis, large undermining/sinus tracts, immunocompromised hosts, or severe malnutrition (p696). Stable dry eschar on an ischemic limb or heel must not be debrided (nor softened) without arterial inflow (p688, p696).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p696",
+    "page": 696
+  },
+  {
+    "id": "ch46-study-recall-14",
+    "chapter": "46",
+    "front": "Which topical agents inhibit collagenase during enzymatic debridement, and which topical antiseptics are preferred for full-thickness wounds versus avoided on clean healing wounds?",
+    "back": "Iodine (p696) and heavy metals such as silver inhibit collagenase (rinse thoroughly with normal saline after silver dressings). Preferred topical antiseptics for full-thickness wounds are cadexomer iodine, silver, medical-grade honey, and PHMB dressings (plus mupirocin for MRSA); avoid povidone-iodine, iodophor, sodium hypochlorite, hydrogen peroxide, and acetic acid on clean, healing wounds due to fibroblast toxicity (p697).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p696",
+    "page": 696
+  },
+  {
+    "id": "ch46-study-recall-15",
+    "chapter": "46",
+    "front": "How are pain and offensive odor managed in procedural and palliative pressure-injury care?",
+    "back": "Keep the bed moist with nonadherent pain-reducing dressings (hydrogels [cooling], hydrocolloids, alginates, hydrofibers, polymeric membrane foams, soft silicone); give systemic opioids/NSAIDs 30 minutes before procedures or use topical EMLA cream or diamorphine gel (p697–p698). In palliative care, treat offensive odor with topical metronidazole in the wound bed plus room deodorizers, use highly absorptive dressings for fewer changes, and give analgesia 30 to 40 minutes before repositioning (p698).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p697",
+    "page": 697
   },
   {
     "id": "ch47-study-recall-1",
