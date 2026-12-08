@@ -28258,7 +28258,7 @@
           {
             "title": "Skeletal",
             "items": [
-              "Dual-energy x-ray absorptiometry (DXA) T-score below −2.5 at any site (lumbar spine, total hip or femoral neck, or radius)",
+              "Dual-energy x-ray absorptiometry (DXA) T-score of −2.5 or lower at any site (lumbar spine, total hip or femoral neck, or radius); Table 97-10 prints < −2.5",
               "Clinical or radiographic vertebral compression fracture, especially with minimal trauma"
             ]
           },
@@ -28279,7 +28279,7 @@
             ]
           }
         ],
-        "note": "Current practice (not the book): for asymptomatic primary hyperparathyroidism, 24-hour urine calcium above 300 mg (7.5 mmol) a day in men or above 250 mg (6.25 mmol) in women with increased stone risk on biochemical stone-risk analysis, and age below 50, are surgical indications. Fifth International Workshop, 2022, as reproduced in Harrison 22e Table 422-2.",
+        "note": "Current practice (not the book): for asymptomatic primary hyperparathyroidism, 24-hour urine calcium above 300 mg (7.5 mmol) a day in men or above 250 mg (6.25 mmol) in women, a T-score of −2.5 or lower and age below 50 are surgical indications. Fifth International Workshop, 2022 (Harrison 22e Table 422-2 adds increased stone risk on biochemical stone-risk analysis).",
         "source": "Hazzard 8e, Table 97-10, p1526, 1538–1539; Harrison 22e, Tables 422-2 and 422-3, p. 3278",
         "tested": [
           {
