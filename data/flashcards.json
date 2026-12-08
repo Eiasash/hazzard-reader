@@ -6795,7 +6795,7 @@
     "id": "ch26-certificate",
     "chapter": "26",
     "front": "הפנימית מבקשת תעודה למינוי אפוטרופוס לפני הכנסת צנתר. האם להמתין לגריאטר?",
-    "back": "מומחה ברפואה פנימית הוא אחד מחמשת המומחים המנויים בחוזר 10/2006, שחל על הליך לא דחוף באשפוז ממושך. דחיפות הדיאליזה קובעת אם נדרש מסלול אחר. בדקו את היכולת להבין את הצנתר והדיאליזה, תקנו גורמים הפיכים ותעדו את הממצאים. חוזר מינהל רפואה 10/2006, סעיף 9.3.1, עמ׳ 4.\nיש לבדוק אם יש ייפוי כוח מתאים ואם ניתן להשיג את מטרת ההחלטה בדרך מגבילה פחות. בטיפול דחוף ניתן לבדוק את מסלול מקבל ההחלטות הזמני לפי §14א–14ב. מינוי אפוטרופוס בידי בית המשפט מוגבל לעניינים ולזמן הנחוצים לפי §33א.",
+    "back": "מומחה ברפואה פנימית הוא אחד מחמשת המומחים המנויים בחוזר 10/2006, שחל על הליך לא דחוף באשפוז ממושך. דחיפות הדיאליזה קובעת אם נדרש מסלול אחר. בדקו את היכולת להבין את הצנתר והדיאליזה, תקנו גורמים הפיכים ותעדו את הממצאים. חוזר מינהל רפואה 10/2006, סעיף 9.3.1, עמ׳ 4.\nיש לבדוק אם יש ייפוי כוח מתאים ואם ניתן להשיג את מטרת ההחלטה בדרך מגבילה פחות. בטיפול דחוף ניתן לבדוק את מסלול מקבל ההחלטות הזמני לפי §14א–14ב. מינוי אפוטרופוס בידי בית המשפט מוגבל לעניינים ולזמן הנחוצים לפי §33א. הסכמה בעל פה של קרוב אינה מספיקה: קרבה לבדה אינה מסמיכה, ודיאליזה מנויה בתוספת הראשונה, ולכן ההסכמה לה ניתנת בכתב (חוק זכויות החולה, סעיף 14(ב)).",
     "page": 4,
     "anchor": "ch26-certificate",
     "questionIds": [
@@ -6843,7 +6843,7 @@
     "id": "ch26-oxygen-driving",
     "chapter": "26",
     "front": "איזה פרט בחולה עם פיברוזיס ריאתי הוא עילה לדיווח למרב״ד?",
-    "back": "אי־ספיקה נשימתית המחייבת חמצן בזמן נהיגה. השתמשו בטופס המעודכן. ישנוניות זמנית מתרופה מחייבת אזהרה והערכה עד להתייצבות. חוזר 6/2023, סעיפים 7–11, עמ׳ 3–4, וטופס הדיווח המעודכן, ״נשימה״.",
+    "back": "אי־ספיקה נשימתית המחייבת חמצן בזמן נהיגה. השתמשו בטופס המעודכן. ישנוניות זמנית מתרופה מחייבת אזהרה והערכה עד להתייצבות. חוזר 6/2023, סעיפים 7–11, עמ׳ 3–4, וטופס הדיווח המעודכן, ״נשימה״. צניחת כף רגל קבועה אינה עילה לדיווח בשל קביעותה בלבד: הטופס מונה צניחת כף רגל ימין, וצניחה משמאל מדווחת רק כשהיא פוגעת משמעותית בהפעלת הרכב.",
     "page": 3,
     "anchor": "ch26-oxygen-driving",
     "questionIds": [
@@ -9554,7 +9554,7 @@
     "id": "ch106-cauti-definition",
     "chapter": "106",
     "front": "What defines CAUTI (Catheter-associated UTI) in the chapter?",
-    "back": "A catheter carrier with compatible signs or symptoms (fever, rigors, clear-cut delirium without another cause, suprapubic or flank pain, pelvic pain), or urinary symptoms within 48 hours of removal, together with at least 10^5 cfu/mL in a single catheter specimen. Hazzard 8e, p. 1700.",
+    "back": "A patient with an indwelling urethral or suprapubic catheter or on intermittent catheterization who has compatible signs or symptoms with no other cause (fever, rigors, clear-cut delirium, suprapubic tenderness, flank or costovertebral angle pain, pelvic or perineal pain), or urinary symptoms within 48 hours of catheter removal, together with a qualifying catheter culture: at least 10^3 cfu/mL for the clinical diagnosis (IDSA criteria, p. 1707; Harrison 22e, p. 1090); the book's general definition (p. 1700) and the AMDA and SHEA criteria use at least 10^5 cfu/mL. Hazzard 8e, pp. 1700, 1707–1708.",
     "page": 1700,
     "anchor": "p1700",
     "questionIds": [
@@ -9615,7 +9615,7 @@
     "id": "ch106-complicated-uti-drugs",
     "chapter": "106",
     "front": "Why are nitrofurantoin and fosfomycin wrong for complicated UTI?",
-    "back": "Nitrofurantoin and oral fosfomycin lack adequate renal-tissue concentrations for pyelonephritis. The chapter recommends an initial long-acting parenteral agent when local fluoroquinolone resistance exceeds 10% or when oral trimethoprim-sulfamethoxazole is started empirically. Serious illness, possible sepsis and frailty can require admission. Hazzard 8e, p1711.\nCurrent practice (not the book): Choose initial therapy by severity, prior cultures, resistance risk and local susceptibility. Transition to an effective oral agent after improvement when the patient can take it and source control is adequate. IDSA (Infectious Diseases Society of America) complicated UTI guideline, 2025.",
+    "back": "Nitrofurantoin and oral fosfomycin lack adequate renal-tissue concentrations for pyelonephritis. The chapter recommends an initial long-acting parenteral agent when local fluoroquinolone resistance exceeds 10% or when oral trimethoprim-sulfamethoxazole is started empirically. Serious illness, possible sepsis and frailty can require admission. Hazzard 8e, p1711.\nCurrent practice (not the book): Choose initial therapy by severity, prior cultures, fluoroquinolone exposure in the past 12 months, resistance risk and local susceptibility; other oral agents (TMP-SMX, amoxicillin–clavulanate, first- or second-generation cephalosporins) are less well studied but may be appropriate in select settings. Transition to an effective oral agent after improvement when the patient can take it and source control is adequate. IDSA (Infectious Diseases Society of America) complicated UTI guideline, 2025.",
     "page": 1711,
     "anchor": "p1711",
     "questionIds": [
@@ -11389,7 +11389,7 @@
     "id": "ch108-study-recall-7",
     "chapter": "108",
     "front": "How does the high-dose influenza vaccine (HD-IIV4) differ from standard-dose quadrivalent inactivated vaccine (SD-IIV4), and what were the results of the nursing-home prophylaxis trial comparing zanamivir with rimantadine?",
-    "back": "HD-IIV4 contains four times the antigen dose per component and generates higher antibody levels and greater clinical effectiveness in older adults. In the nursing-home randomized trial, influenza risk was 3% with zanamivir chemoprophylaxis compared with 8% with rimantadine (p = 0.038) (p1735).",
+    "back": "HD-IIV4 contains four times the antigen dose per component and generates higher antibody levels and greater clinical effectiveness in older adults (current US high-dose vaccine is trivalent, HD-IIV3; CDC, 2026–27). In the nursing-home randomized trial, influenza risk was 3% with zanamivir chemoprophylaxis compared with 8% with rimantadine (p = 0.038) (p1735).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-7"
@@ -11481,7 +11481,7 @@
     "id": "ch108-study-recall-15",
     "chapter": "108",
     "front": "What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?",
-    "back": "The Clinical Frailty Scale was a better predictor of 7-day mortality in hospitalized SARS-CoV-2 patients than age or comorbidity alone. As of November 2020, the postacute and long-term care sector accounted for more than 25% of deaths despite only about 2% of total confirmed cases (p1739).",
+    "back": "Frailty on the Clinical Frailty Scale was associated with 7-day mortality in adults hospitalized with SARS-CoV-2 and was a better predictor of disease outcome than age or comorbidity alone (in one study). As of November 2020, the postacute and long-term care sector accounted for more than 25% of deaths despite only about 2% of total confirmed cases (p1739).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-15"
@@ -12810,7 +12810,7 @@
     "id": "ch82-study-recall-12",
     "chapter": "82",
     "front": "What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?",
-    "back": "Calcium stabilizes the myocardial membrane without lowering potassium. Insulin, beta-agonists, and bicarbonate in metabolic acidosis shift potassium into cells; loop-diuretic-driven excretion, exchange resins, and dialysis remove it (p1271).",
+    "back": "Calcium stabilizes the myocardial membrane without lowering potassium. Insulin, beta-agonists, and bicarbonate in metabolic acidosis shift potassium into cells; loop-diuretic-driven excretion, exchange resins, and dialysis remove it (p1271). Current practice: IV bicarbonate has no role in acute treatment, and patiromer or sodium zirconium cyclosilicate is preferred over sodium polystyrene sulfonate (Harrison 22e, p. 361).",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-12"
@@ -13278,7 +13278,7 @@
     "id": "ch106-study-recall-11",
     "chapter": "106",
     "front": "Which important TMP/SMX interactions should be recognized?",
-    "back": "Warfarin, with increased INR, and sulfonylureas, with increased hypoglycemia risk. (p1709)",
+    "back": "Warfarin, with increased INR (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p1711), and sulfonylureas, with increased hypoglycemia risk. (p1709) Current practice (not the book): avoid the warfarin combination when possible, and expect hyperkalemia with ACE inhibitors, ARBs or ARNIs when creatinine clearance is reduced (AGS Beers Criteria, 2023).",
     "questionIds": [],
     "recallKeys": [
       "106s:recall-11"
