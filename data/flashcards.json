@@ -10396,7 +10396,7 @@
     "id": "ch42-study-recall-4",
     "chapter": "42",
     "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
-    "back": "Slowness is tested by timing a 15-ft (4.6-m) walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
+    "back": "Slowness is tested by timing a 4.6-m (15-ft) walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-4"
@@ -11189,15 +11189,15 @@
     "id": "ch81-study-recall-5",
     "chapter": "81",
     "front": "What eosinophil threshold favors adding inhaled corticosteroid (ICS) to bronchodilator therapy, and what eosinophil level increases ICS-associated pneumonia risk?",
-    "back": "Hazzard reports benefit from ICS plus LABA when blood eosinophils are at least 300 cells/mL alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are below 100 cells/mL or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are below 300 cells/mL, particularly below 100 cells/mL (pp1253–1254). [sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.] Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. GOLD Figure 3.10.",
+    "back": "Hazzard reports benefit from ICS plus LABA when blood eosinophils are at least 300 cells/mL alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are below 100 cells/mL or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are below 300 cells/mL, particularly below 100 cells/mL (pp1253–1254). [sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.] Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. GOLD 2027 report, Figure 3.10.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-5"
     ],
     "fromRecall": true,
     "answerSource": {
-      "label": "GOLD Figure 3.10",
-      "href": "https://goldcopd.org/wp-content/uploads/2025/11/GOLD-Pocket-Guide-2026-v1.1-20Nov2025_WMV.pdf#page=32"
+      "label": "GOLD 2027 report, Figure 3.10",
+      "href": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=82"
     },
     "anchor": "p1253",
     "page": 1253
@@ -11258,7 +11258,7 @@
     "id": "ch81-study-recall-11",
     "chapter": "81",
     "front": "What PaO2/SpO2 thresholds indicate daily long-term oxygen therapy (LTOT), and how many hours per day are needed for a survival benefit?",
-    "back": "Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day improves survival (p1256). Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. REDOX randomized trial, 2024.",
+    "back": "Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day (at least 16 hours a day in Table 81-11) improves survival (p1256). Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. REDOX randomized trial, 2024.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-11"
@@ -13135,7 +13135,7 @@
     "id": "ch0-study-13",
     "chapter": "law",
     "front": "מהי תוחלת החיים בלידה בישראל (2022) לנשים ולגברים?",
-    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ׳ 131).",
+    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ׳ 131). בשנתון 2025 (נתוני 2023): נשים 85.7, גברים 81.7 (עמ׳ 129).",
     "questionIds": [],
     "recallKeys": [
       "laws:13"
@@ -13163,7 +13163,7 @@
     "id": "ch0-study-15",
     "chapter": "law",
     "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024)?",
-    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ׳ 134).",
+    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132).",
     "questionIds": [],
     "recallKeys": [
       "laws:15"
@@ -13191,7 +13191,7 @@
     "id": "ch0-study-17",
     "chapter": "law",
     "front": "מטופל סיעודי המאושפז ב\"קוד\" משרד הבריאות בבית חולים גריאטרי זקוק כעת למעבר למחלקה סיעודית-מורכבת בשל צורך בהמודיאליזה סדירה. מי מחליט על שינוי הסטטוס?",
-    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלבנטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, סעיף 3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, סעיף 3.3).",
+    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלוונטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, סעיף 3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, סעיף 3.3).",
     "questionIds": [],
     "recallKeys": [
       "laws:17"
