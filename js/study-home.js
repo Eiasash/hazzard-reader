@@ -4,6 +4,14 @@ window.HazzardStudyHome = (() => {
   const element = id => document.getElementById(id);
   let generation = 0, dayTimer;
 
+  function meter(id,count,total){
+    const bar=element(id),known=Number.isInteger(count)&&total>0;
+    bar.closest('.home-bar').hidden=!known;
+    if(!known)return;
+    element(id+'Count').textContent=count.toLocaleString('en-GB')+' / '+total.toLocaleString('en-GB');
+    bar.setAttribute('aria-valuemax',total);bar.setAttribute('aria-valuenow',count);
+    bar.style.setProperty('--home-fill',(100*count/total)+'%');
+  }
   function notebook(key, fallback) {
     const raw = localStorage.getItem(key);
     if (raw === null) return fallback;
@@ -111,12 +119,19 @@ window.HazzardStudyHome = (() => {
       element('desk').dataset.answered=String(tried);
       window.dispatchEvent(new Event('hazzard-home-counted'));
       const card=element('homeCoverage');
-      card.hidden=tried<10||!answered;
+      for(const button of element('desk').querySelectorAll('[data-home-experienced]'))button.hidden=tried===0;
+      const measure=model.measure(coverage.current),accuracy=HazzardStats.firstTry(measure);
+      card.hidden=!accuracy.enough||!total;
       if(!card.hidden){
-        const measure=model.measure(coverage.current);
-        const pct=measure.answered?Math.round(measure.clean*100/measure.answered):0;
-        element('homeCoverageLine').textContent=answered+' of '+total.toLocaleString('en-GB')+' exam questions · '+pct+'% right first time';
-        element('homeAnswered').max=total;element('homeAnswered').value=answered;
+        meter('homeRead',reading?.[0].read,reading?.[0].total);
+        meter('homeStudied',reading?.[1].read,reading?.[1].total);
+        meter('homeAnswered',answered,total);
+        element('homeFirstTry').textContent=accuracy.percent+'%';
+        element('homeArc').setAttribute('stroke-dasharray',accuracy.percent+' 100');
+        const completed=(reading||[]).filter(row=>Number.isInteger(row.read)&&row.total>0)
+          .map(row=>row.read+' of '+row.total+' '+row.label.toLowerCase());
+        card.setAttribute('aria-label',['Progress: '+answered+' of '+total.toLocaleString('en-GB')+' exam questions',
+          accuracy.percent+'% right first time',...completed].join(', '));
       }
       // Shown only when Eias has entered an exam date.
       if(left!==null&&left!==undefined){
@@ -127,6 +142,7 @@ window.HazzardStudyHome = (() => {
         pace.hidden=false;
       }
     }
+    if(answered===null)element('homeCoverage').hidden=true;
     if(answered===null)element('homeCoverage').hidden=true;
     element('homeRetry').hidden = stores.review.ok && stores.log.ok && answered != null && !!reading;
     watchDay(today, chapters, keys);

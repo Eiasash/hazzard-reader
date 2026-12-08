@@ -160,7 +160,11 @@ window.HazzardMemoryAids = (() => {
       } else if (aid.source) {
         section.dataset.nonHazzard = '1';
         const citation = document.createElement('p'); citation.className = 'memory-aid-source';
-        citation.textContent = aid.source;
+        const prefix=String(aid.source).match(/^not in Hazzard\s+(?:chapter|ch\.?)\s*\d+\s*:\s*/i);
+        if(prefix){
+          const scope=document.createElement('span');scope.hidden=true;scope.textContent=prefix[0];
+          citation.append(scope,String(aid.source).slice(prefix[0].length));
+        }else citation.textContent=aid.source;
         formatHebrewAidNode(citation);
         section.append(citation);
       }

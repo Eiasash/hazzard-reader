@@ -58,7 +58,7 @@ body:has(#desk:not([hidden])[data-answered="0"]) #headerNotebook{display:none!im
 #library :is(#chapterRows,#offSyllabusRows) .library-row{display:block;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);border-radius:0;background:transparent}
 #library :is(#chapterRows,#offSyllabusRows) .library-row[hidden]{display:none}
 #library #chapterRows .library-row>.chapter-name{display:grid!important;grid-template-columns:2.5em minmax(0,1fr) auto;align-items:center;gap:10px;
-  box-sizing:border-box;min-block-size:86px!important;padding:12px 0!important;line-height:1.35;border:0;background:transparent;box-shadow:none;text-decoration:none}
+  box-sizing:border-box;min-block-size:102px!important;padding:12px 0!important;line-height:1.35;border:0;background:transparent;box-shadow:none;text-decoration:none}
 #library .chapter-name .chapter-row-context{min-inline-size:0;color:var(--muted);font:400 var(--type-small)/1.3 var(--ui);font-variant-numeric:tabular-nums}
 #library .chapter-name .chapter-row-context:empty{display:none}
 #library .chapter-name:has(.chapter-row-context:empty){grid-template-columns:minmax(0,1fr) auto!important}
@@ -157,7 +157,7 @@ body:has(#library:not([hidden])) #findToggle,body:has(#copy.drug-index) #findTog
 #desk .progress-card progress {accent-color:var(--feature-ink)}
 body #bottomSlot #appTabs :is(button,button>span:not(.review-due-count)){font-size:var(--type-small)!important}
 #chapterHeader :is(.chapter-heading #chapterHeaderTitle,.library-header:is(div)>h1,.library-header>strong,.nav-page-title>h1) {font:600 var(--type-heading)/1.3 var(--ui)}
-body .review-due-count {background:var(--action-fill)!important;color:var(--ink)!important}
+body .review-due-count {background:var(--action-fill)!important;color:var(--on-accent)!important}
 #readerViewport #mcqViewport .mcq-option-row:is(:has(.correct),:has(.wrong)) .mcq-option {color:var(--ink)}
 #reader #copy :is(h1,h2,h3,a,strong,span,small,p,li,summary) {font-synthesis:weight}
 #reader #copy :is(strong,b),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
@@ -203,3 +203,93 @@ body #panel[open] [data-pane=tools]:not([hidden]){display:flex;flex-direction:co
 #panel #settingsMore>summary,#panel #settingsBackup>summary{padding:0;min-height:36px;align-content:center;font-weight:600}
 
 .daily-task-content [data-today-extras]:empty{display:none}
+
+body #chapterHeader[data-tab-root]{padding-inline:16px!important}
+body #chapterHeader[data-tab-root] :is(.library-header,.nav-page-title){padding-inline:0!important;margin-inline:0}
+body #chapterHeader[data-tab-root] :is(.library-header,.nav-page-title)>:is(h1,strong){margin-inline:0!important;padding-inline:0!important}
+body :is(#desk,#panel) a.daily-task .daily-task-content>.daily-task-title{display:block;color:inherit;font:400 var(--type-body)/1.5 var(--ui)}
+body :is(#desk,#panel) .daily-task-title .task-separator{color:inherit;font:inherit}
+
+/* Preserve the v556 Practice and Settings surfaces and spacing. The shared font and accessibility roles still apply. */
+body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])) {
+  --page:#f7f6f1;--surface:#fffefa;--soft:#eff1e9;--rule:#7c8892;
+  --action-fill:#08699c;--on-accent:#fff;--ink:#101419;--muted:var(--ink);--accent:#08699c;
+}
+:root[data-theme=dark] body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])){
+  --page:#121212;--surface:#1d1d1d;--soft:#292929;--rule:#78848d;
+  --action-fill:#5594d7;--on-accent:#0b121a;--ink:#fafafa;--muted:var(--ink);--accent:#5594d7;
+}
+body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
+  box-sizing:border-box;width:100%!important;max-width:760px!important;padding:calc(var(--active-header-height,48px) + 4px) 16px calc(var(--tabs-height) + 14px);
+}
+#panel [data-pane=practice] .practice-due {
+  display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:2px 8px;
+  min-height:48px!important;margin:0 0 4px;padding:5px 12px!important;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink)
+}
+#panel [data-pane=practice] .practice-due[data-review-link]{background:var(--action-fill);border-color:var(--action-fill);color:var(--on-accent)}
+#panel [data-pane=practice] .practice-due strong{grid-column:1;grid-row:1;font:600 var(--type-body)/1.3 var(--ui)}
+#panel [data-pane=practice] .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
+#panel [data-pane=practice] .practice-due strong [data-practice-due]{font:400 var(--type-body)/1.3 var(--ui);color:inherit}
+#panel [data-pane=practice] .practice-due>small,#panel [data-pane=practice] .practice-due>[data-flash-due]{grid-column:1;grid-row:2;font:400 var(--type-small)/1.3 var(--ui);color:inherit}
+#panel [data-pane=practice] .practice-due>span:last-child {grid-column:2;grid-row:1 / span 2;align-self:center;color:inherit}
+#panel [data-pane=practice] .practice-group{border:0;margin:4px 0;padding:0;background:transparent}
+#panel [data-pane=practice] .practice-group>summary{min-height:36px;padding:4px 6px;color:var(--muted);font:600 var(--type-body)/1.3 var(--ui)}
+#panel [data-pane=practice] .practice-routes{overflow:hidden;border:1px solid var(--rule);border-radius:10px;background:var(--surface);margin:0 0 8px;padding:0}
+#panel [data-pane=practice] .practice-routes>li>:is(a,button){box-sizing:border-box;display:flex!important;align-items:center;min-height:40px!important;
+ padding:7px 12px!important;border:0;border-block-end:1px solid var(--rule);background:var(--surface);color:var(--ink);font:600 var(--type-body)/1.35 var(--ui)}
+#panel [data-pane=practice] .practice-routes>li:last-child>:is(a,button){border-block-end:0}
+#panel [data-pane=practice] .practice-routes>li strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:var(--muted)}
+#panel [data-pane=practice] #practiceAccuracy:not([hidden]){display:flex;align-items:center;gap:6px}
+.mini-progress{width:18px;height:18px;flex:none}
+.mini-track,.mini-value{fill:none;stroke-width:2}
+.mini-track{stroke:var(--control);opacity:.55}
+.mini-value{stroke:var(--accent);stroke-linecap:round;transform:rotate(-90deg);transform-origin:center}
+#library #chapterRows .library-row .chapter-row-context{position:relative;width:38px;height:38px;display:grid!important;place-items:center;background:transparent;border-radius:50%}
+.chapter-row-context .chapter-ring{position:absolute;inset:0;width:100%;height:100%}
+.chapter-ring .mini-value{stroke-dasharray:var(--chapter-progress,0) 100;transition:stroke-dasharray .65s ease-out}
+.chapter-row-context>span{display:inline-grid;place-items:center}.chapter-row-context>span>.ic{width:15px;height:15px}
+@media(prefers-reduced-motion:reduce){.chapter-ring .mini-value{transition:none}}
+#panel[open][data-primary=true]>[data-pane=tools]:not([hidden]){max-width:760px!important;padding-inline:clamp(16px,6.8vw,28px);padding-block-start:calc(var(--active-header-height,48px) + 4px);gap:12px}
+#panel [data-pane=tools]>:is(.settings-appearance,.settings-exam-date,#settingsBackup,#settingsMore){padding:8px 12px;border-color:var(--rule);border-radius:10px;background:var(--surface)}
+#panel [data-pane=tools] .settings-controls{display:grid;grid-template-columns:minmax(4.5em,1fr) auto;align-items:center;gap:7px 8px}
+#panel [data-pane=tools] :is(#sizeChoices,#themeChoices){justify-self:end}
+#panel [data-pane=tools] [data-theme-choice]{min-width:44px!important;height:auto!important;min-height:40px!important;gap:2px;padding:3px}
+#panel [data-pane=tools] [data-theme-choice] span{font:400 var(--type-small)/1.15 var(--ui)}
+#panel [data-pane=tools] :is(.settings-appearance>h2,#settingsBackup>summary,#settingsMore>summary){margin:0;font:600 var(--type-body)/1.45 var(--ui)}
+#panel [data-pane=tools] .settings-exam-date{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 8px}
+#panel [data-pane=tools] .settings-exam-date>label{margin:0}
+#panel [data-pane=tools] .settings-exam-date #examDateInput{width:100%;min-width:0;height:40px}
+#panel [data-pane=tools] .settings-exam-date :is(.exam-date-purpose,#examDateNote){grid-column:1/-1}
+#panel [data-pane=tools] .settings-exam-date #examDateNote:empty{display:none}
+#chapterHeader[data-tab-root]>:is(.library-header,.nav-page-title){order:-1;flex:1}
+body #chapterHeader :is(#navBack,#navForward):not([hidden]){
+  display:inline-flex!important;align-items:center;justify-content:center;border:2px solid var(--accent)!important;border-radius:50%!important;
+  background:var(--surface)!important;color:var(--accent)!important;padding:0!important;flex:0 0 48px!important;
+}
+#chapterHeader :is(#navBack,#navForward)>svg {width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+#chapterHeader #navBack:not([hidden])+#navForward:not([hidden]){margin-inline-start:16px!important}
+body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){
+  grid-template-columns:var(--back-column,0px) var(--next-column,0px) minmax(0,1fr) auto 44px!important;
+}
+#chapterHeader:has(#navBack:not([hidden])){--back-column:48px}
+#chapterHeader:has(#navForward:not([hidden])){--next-column:48px}
+#chapterHeader:has(#navBack:not([hidden])+#navForward:not([hidden])){--next-column:64px}
+#chapterHeader.study-header #navForward{justify-self:end}
+
+body #panel[open][data-primary=true]:is([data-current-pane=practice],[data-current-pane=tools]){padding-inline:0!important}
+body #panel[open][data-current-pane=practice]>[data-pane=practice]:not([hidden]){width:min(100vw,760px)!important;max-width:100vw!important;padding-inline:16px!important;margin-inline:auto}
+body #panel[open][data-current-pane=tools]>[data-pane=tools]:not([hidden]){width:min(100vw,760px)!important;max-width:100vw!important;padding-inline:clamp(16px,6.8vw,28px)!important;margin-inline:auto}
+body #panel[open][data-current-pane=practice] [data-pane=practice] .practice-routes>li>:is(a,button) {
+  display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:0 8px;justify-items:start;
+  align-content:center;align-items:center;text-align:start;min-height:40px!important
+}
+body #panel[open][data-current-pane=practice] .practice-routes>li>:is(a,button)>strong{grid-area:1/1;font:600 var(--type-body)/1.35 var(--ui);text-align:start}
+body #panel[open][data-current-pane=practice] .practice-routes>li>:is(a,button)>small{grid-area:2/1;font:400 var(--type-small)/1.3 var(--ui)}
+body #panel[open][data-current-pane=practice] .practice-routes>li>:is(a,button)::after{grid-area:1/2/3/3;justify-self:end;align-self:center}
+body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date{
+  display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 8px;align-items:center
+}
+body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date :is(label,input){grid-row:1}
+body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date label{grid-column:1}
+body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date #examDateInput{grid-column:2}
+body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date #examDateClear{grid-column:3;grid-row:1}

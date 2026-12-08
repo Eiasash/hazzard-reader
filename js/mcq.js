@@ -538,7 +538,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       seen.add(key);sources.push({label,href});
     }
     function hide(node){
-      node.classList.add('answer-source-original');
+      node.classList.add('answer-source-original','reading-source-former');
     }
     // These expressions consume locators only. For example, "Table 95-1 prints..." is clinical prose.
     const point=String.raw`(?:pp?\.?|pages?|עמ[׳']?|עמודים)\s*\d+(?:[–−—-]\s*\d+)?(?:\s*,\s*\d+(?:[–−—-]\s*\d+)?)*`;
@@ -588,6 +588,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         if(a.matches('[href^="http"]')&&!/source|label|guid|guideline|study|trial|recommend|Harrison|Hazzard|et al|20\d{2}|MoH|Brookdale|ברוקדייל|משרד הבריאות|למ״ס|מקור/i.test(a.textContent))continue;
         add(a.textContent,a.getAttribute('href'));hide(a);
       }
+      if(p.querySelector('.reading-source-former'))HazzardReading.cleanSourceGaps(p);
     }
     return sources;
   }
@@ -2412,7 +2413,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(mark&&!arrivalShown){
         arrivalShown=true;
         requestAnimationFrame(()=>{
-          if(!mark.isConnected)return;const fold=mark.closest('.answer-full');if(fold)fold.open=true;mark.closest('.answer-source-original,.answer-option-original')?.classList.add('show-saved-reference');mark.scrollIntoView({block:'center'});mark.classList.add('notebook-arrival-fallback');
+          if(!mark.isConnected)return;const fold=mark.closest('.answer-full');if(fold)fold.open=true;mark.closest('.answer-source-original,.answer-option-original,.reading-source-former')?.classList.add('show-saved-reference','reading-revealed-target');mark.scrollIntoView({block:'center'});mark.classList.add('notebook-arrival-fallback');
           setTimeout(()=>mark.classList.remove('notebook-arrival-fallback'),1400);
         });
       }
@@ -2575,7 +2576,11 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         :(!state.checked
           ?(script.lang==='en'?'Unanswered · Answer: '+acceptedLabels:'לא נענתה · '+(accepted.length>1?'תשובות מתקבלות: ':'התשובה הנכונה: ')+acceptedLabels)
           :(script.lang==='en'?(correct?'✓ Correct · '+acceptedLabels:'✕ Incorrect · '+acceptedLabels):correct?'✓ תשובה נכונה · '+acceptedLabels:'✕ תשובה שגויה · '+(accepted.length>1?'תשובות מתקבלות: ':'התשובה הנכונה: ')+acceptedLabels));
-      content.innerHTML=(!reviewMode&&list.length>1?'<button type="button" class="question-counter" data-mcq="navigate" aria-label="Question navigator, '+(position+1)+' of '+list.length+'">'+(position+1)+' / '+list.length+'</button>':'')+(redoMode?'<p class="meta mcq-redo-progress">Changed question '+(position+1)+' of '+list.length+'</p>':'')+'<p class="meta mcq-topic-label"><span class="mcq-topic-text"><span class="'+(q.kind==='past'?'exam-badge':'mcq-practice-tag')+'">'+(escape(sourceLabel(q)))+'</span>'+(chapterTitles[q.chapter]?' · '+escape('Ch '+q.chapter+' '+chapterTitles[q.chapter].split(' (')[0]):q.chapterTitle?' · '+escape(q.chapterTitle):'')+'</span>'+' <button class="mcq-topic-flag" data-mcq="flag" aria-label="Wrong topic: '+escape(topics[topicChoicesOf(topic).find(t=>membership(q).includes(Number(t)))??q.topic]||'this question')+'">'+(personal.flags[q.id]?.hidden||systemPrefs.flags[q.id]?.hidden?'Flagged':'Wrong topic')+'</button></p>'+(generated(q)?answerFlagButton(q)+'<span class="meta" data-generated-status role="status"></span>':'')+(mockUnscored&&shown?'<p class="meta">Not scored</p>':'')+(q.label&&q.kind==='past'&&(!mockMode||shown)?'<p class="mcq-source-note" role="note" hidden>'+sourceHTML(sourceTitle(q.label))+'</p>':'')+'<div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
+      const fixedSession=mockMode||redoMode||sessionIds!==null||!!sitting||savedOnly||params.has('weakDrill');
+      const navigatorLabel=fixedSession?(position+1)+' / '+list.length:'Question list';
+      const navigatorName=fixedSession?'Question navigator, '+(position+1)+' of '+list.length:'Question list';
+      const navigator=reviewMode?'':'<button type="button" class="question-counter" data-mcq="navigate" aria-label="'+navigatorName+'">'+navigatorLabel+'</button>';
+      content.innerHTML=navigator+(redoMode?'<p class="meta mcq-redo-progress">Changed question '+(position+1)+' of '+list.length+'</p>':'')+'<p class="meta mcq-topic-label"><span class="mcq-topic-text"><span class="'+(q.kind==='past'?'exam-badge':'mcq-practice-tag')+'">'+(escape(sourceLabel(q)))+'</span>'+(chapterTitles[q.chapter]?' · '+escape('Ch '+q.chapter+' '+chapterTitles[q.chapter].split(' (')[0]):q.chapterTitle?' · '+escape(q.chapterTitle):'')+'</span>'+' <button class="mcq-topic-flag" data-mcq="flag" aria-label="Wrong topic: '+escape(topics[topicChoicesOf(topic).find(t=>membership(q).includes(Number(t)))??q.topic]||'this question')+'">'+(personal.flags[q.id]?.hidden||systemPrefs.flags[q.id]?.hidden?'Flagged':'Wrong topic')+'</button></p>'+(generated(q)?answerFlagButton(q)+'<span class="meta" data-generated-status role="status"></span>':'')+(mockUnscored&&shown?'<p class="meta">Not scored</p>':'')+(q.label&&q.kind==='past'&&(!mockMode||shown)?'<p class="mcq-source-note" role="note" hidden>'+sourceHTML(sourceTitle(q.label))+'</p>':'')+'<div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
         (state.previouslyMissed?'<p class="mcq-source-note">Previously missed. The choices have since changed.</p>':state.olderVersion?'<p class="mcq-source-note" role="note">Answered on an older version. Saved answer retained; answer again to check this version.</p>':'')+(redoMode||paperReview?'<div class="mcq-confidence">'+revisionButtons(q)+'</div>':'<div class="mcq-confidence"><button data-mcq="unsure" title="Add to review without changing your answer" aria-pressed="'+unsurePressed+'">'+(unsurePressed?'✓ Unsure':'Unsure')+'</button>'+(canUndo?'<button class="mcq-answer-undo" data-mcq="undo">'+(lastAnswer.kind==='unsure'?'Undo Unsure':'Undo answer')+'</button>':'')+revisionButtons(q)+'</div>')+revisionStatus()+
         (q.images||[]).map((url,i)=>questionImageHTML(url,i)).join('')+
         '<div class="mcq-options" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+order.map((i,display)=>'<div class="mcq-option-row'+(crossed.has(q.id,i)?' is-crossed':'')+'"><button class="mcq-option '+(state.checked&&state.selected===i?'selected ':'')+(shown&&accepted.includes(i)?'correct ':'')+(shown&&state.checked&&state.selected===i&&!accepted.includes(i)?'wrong':'')+'" data-option="'+i+'" aria-pressed="'+(state.checked&&state.selected===i)+'" aria-describedby="mcq-option-note-'+q.id+'-'+i+'" '+(lockOptions?'disabled':'')+'><span class="mcq-choice-id"><span class="mcq-letter" aria-hidden="true">'+(letters[display]||String(display+1))+'</span>'+(shown&&(accepted.includes(i)||(state.checked&&state.selected===i))?'<span class="mcq-answer-mark" aria-hidden="true">'+(accepted.includes(i)?'✓':'✕')+'</span>':'')+'</span><span class="mcq-option-note" id="mcq-option-note-'+q.id+'-'+i+'" hidden>Option '+(letters[display]||String(display+1))+(crossed.has(q.id,i)?', crossed out':'')+(shown&&accepted.includes(i)?(state.checked&&state.selected===i?', your choice, the answer':', the answer'):shown&&state.checked&&state.selected===i?', your choice, wrong':'')+'</span><span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+rich(q.o[i])+'</span></button><button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+crossed.has(q.id,i)+'" aria-label="'+(crossed.has(q.id,i)?'Restore':'Cross out')+' option '+(letters[display]||String(display+1))+'" '+(lockOptions?'hidden':'')+' ><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg><span>'+(crossed.has(q.id,i)?'Restore':'Cross out')+'</span></button></div>').join('')+'</div>'+
@@ -2601,7 +2606,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(savedArrival&&!arrivalShown){
         const mark=content.querySelector('[data-answer-highlight="'+CSS.escape(arrivalId)+'"]');
         if(mark){arrivalShown=true;requestAnimationFrame(()=>{
-          if(!mark.isConnected)return;const fold=mark.closest('.answer-full');if(fold)fold.open=true;mark.closest('.answer-source-original,.answer-option-original')?.classList.add('show-saved-reference');mark.scrollIntoView({block:'center'});mark.classList.add('notebook-arrival-fallback');
+          if(!mark.isConnected)return;const fold=mark.closest('.answer-full');if(fold)fold.open=true;mark.closest('.answer-source-original,.answer-option-original,.reading-source-former')?.classList.add('show-saved-reference','reading-revealed-target');mark.scrollIntoView({block:'center'});mark.classList.add('notebook-arrival-fallback');
           setTimeout(()=>mark.classList.remove('notebook-arrival-fallback'),1400);
         });}
       }
