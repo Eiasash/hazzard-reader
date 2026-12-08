@@ -10681,8 +10681,8 @@
   {
     "id": "ch87-study-recall-1",
     "chapter": "87",
-    "front": "What does Hazzard print for functional constipation criteria, and how do Rome IV and Rome V differ?",
-    "back": "Hazzard prints at least two of six features on more than 25% of occasions for at least 12 weeks in the last 12 months, including 2 or fewer bowel movements per week, straining, hard stool (Bristol types 1–2), incomplete evacuation, blockage, or manual maneuvers (p1354). Current practice (not the book): Rome IV and Rome V require two or more of six features (five symptoms each in more than 25% of defecations plus fewer than 3 spontaneous bowel movements/week, not sufficient alone) for the last 3 months with onset at least 6 months earlier; Rome V (May 2026) renames category C2 chronic constipation.",
+    "front": "How do Hazzard's printed functional constipation criteria differ from Rome IV and Rome V?",
+    "back": "Hazzard prints ≥2 of 6 features on >25% of occasions for ≥12 weeks in 12 months, including ≤2 bowel movements/week (p1354). Rome IV and Rome V (renamed chronic constipation) require ≥2 of 6 features (five symptoms >25% of defecations + <3 spontaneous bowel movements/week) for the last 3 months with onset ≥6 months earlier.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-1"
@@ -10694,8 +10694,8 @@
   {
     "id": "ch87-study-recall-2",
     "chapter": "87",
-    "front": "Roughly what proportion of North Americans have constipation, and how many meet formal criteria?",
-    "back": "Constipation prevalence in North America is 12% to 19%, and approximately 63 million people meet Rome II criteria, disproportionately older than 65 (p1354).",
+    "front": "How does self-reported constipation prevalence change with age, and does weekly stool frequency fall with normal aging?",
+    "back": "Self-reported constipation rises from 26% of women and 16% of men at ≥65 to 34% and 26% at ≥84 (equalizing after age 80), yet weekly bowel frequency does not fall with normal aging: only 1%–7% across ages pass ≤2 stools/week, whereas straining (65%) and hard stools (39%) drive the complaint (p1354–p1355).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-2"
@@ -10708,7 +10708,7 @@
     "id": "ch87-study-recall-3",
     "chapter": "87",
     "front": "Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?",
-    "back": "Slower propulsion may reflect fewer enteric neurons producing acetylcholine and nitric oxide; intrinsic age-related changes include increased left-colonic collagen deposition (altering compliance/motility), reduced inhibitory nerve input to circular smooth muscle (smaller inhibitory junction potential, earlier in women), and increased plasma beta-endorphin binding to gut opiate receptors after age 60 (p1356–p1357).",
+    "back": "Fewer enteric neurons producing acetylcholine and nitric oxide may slow propulsion; intrinsic age-related changes are increased left-colonic collagen deposition, reduced inhibitory nerve input to circular muscle (earlier in women), and increased plasma beta-endorphin binding after age 60 (p1356–p1357).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-3"
@@ -10721,7 +10721,7 @@
     "id": "ch87-study-recall-4",
     "chapter": "87",
     "front": "How do rectal dysmotility and pelvic floor dyssynergia differ mechanistically in an older adult who strains without leakage?",
-    "back": "Rectal dysmotility (commonest in older adults) features reduced rectal motility (contractions elicited in only 14% with prior impaction), increased rectal compliance with dilatation, and blunted sensation—postulated from diminished sacral parasympathetic outflow or urge suppression. Pelvic floor dyssynergia features paradoxical contraction or failure to relax the pelvic floor and external anal sphincter (<20% relaxation of resting anal sphincter pressure) with discoordinated abdominal–rectoanal–pelvic-floor propulsion (p1357–p1358).",
+    "back": "Rectal dysmotility combines reduced rectal motility (contractions elicited in only 14% with prior impaction), increased compliance/dilatation, and blunted urge—linked to diminished sacral parasympathetic outflow or urge suppression. Pelvic floor dyssynergia features paradoxical pelvic-floor/EAS contraction (<20% resting sphincter relaxation) with discoordinated abdomino-rectoanal propulsion (p1357–p1358).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-4"
@@ -10734,7 +10734,7 @@
     "id": "ch87-study-recall-5",
     "chapter": "87",
     "front": "How prolonged is total gut transit time in bedridden or institutionalized older adults with constipation, versus normal?",
-    "back": "Total gut transit extends to 6 to more than 14 days in bedridden or institutionalized older adults with constipation (and 4 to 9 days in ambulatory constipated older adults), compared with a normal total transit time of under 72 hours (p1356).",
+    "back": "Total transit extends to 6 to more than 14 days in bedridden or institutionalized constipated older adults (4–9 days in ambulatory constipated older adults), compared with under 72 hours normally (p1356).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-5"
@@ -10746,8 +10746,8 @@
   {
     "id": "ch87-study-recall-6",
     "chapter": "87",
-    "front": "Which medication class has Level 1 evidence for causing constipation, and how does black coffee compare with constipating drugs?",
-    "back": "Anticholinergic drugs (tricyclics, antipsychotics such as quetiapine, antihistamines, antiemetics, detrusor drugs) are the only Level 1 medication class; verapamil and nifedipine are the most potent constipating calcium channel blockers, and oral iron sulfate >325 mg/day adds gastrointestinal side effects without extra absorption. In contrast, black coffee increased rectosigmoid motility within 4 minutes in young healthy volunteers (not seen with hot water; decaf also raised motility in Brown 1990) (p1358–p1360).",
+    "front": "Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?",
+    "back": "Anticholinergics (tricyclics, antipsychotics such as quetiapine, antihistamines, antiemetics, detrusor drugs) are the only Level 1 drug class; verapamil/nifedipine are the most potent calcium channel blockers, and oral iron sulfate >325 mg/day adds gastrointestinal harms without extra absorption. In contrast, black coffee raised rectosigmoid motility within 4 minutes in young volunteers (not hot water; decaf also stimulated motility) (p1358–p1360).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-6"
@@ -10759,8 +10759,8 @@
   {
     "id": "ch87-study-recall-7",
     "chapter": "87",
-    "front": "What is the first bedside examination for watery fecal leakage in an older adult with dementia, and what if the rectum is empty?",
-    "back": "Perform a digital rectal examination first to rule out overflow fecal incontinence from impaction (which underlay 52% of long-standing nursing-home fecal incontinence, with enemas plus lactulose resolving 94% of adherent cases). Retained stool may be soft, and an empty rectum does not exclude proximal colonic loading—order a plain abdominal radiograph when suspicion persists (p1361, p1364–p1365).",
+    "front": "What is the first bedside examination for watery leakage in dementia, and what if the rectum is empty?",
+    "back": "Perform a digital rectal examination first to rule out overflow fecal incontinence (underlying 52% of long-standing nursing-home fecal incontinence; enemas + lactulose resolved 94% of adherent cases). Retained stool may be soft, and an empty rectum does not exclude proximal colonic loading—order a plain abdominal radiograph when suspicion persists (p1361, p1364–p1365).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-7"
@@ -10773,7 +10773,7 @@
     "id": "ch87-study-recall-8",
     "chapter": "87",
     "front": "What percentage of Parkinson disease patients meet Rome criteria for constipation, versus age-matched controls?",
-    "back": "In a Parkinson disease clinic study, 59% of patients met Rome criteria for constipation, compared with 21% of age-matched controls without neurologic disease; pelvic dyssynergia affects 60%, and constipation can precede motor signs by 10 to 20 years (p1360).",
+    "back": "In a Parkinson clinic cohort, 59% met Rome criteria versus 21% of controls; pelvic dyssynergia affects 60%, and constipation may precede motor signs by 10–20 years (p1360).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-8"
@@ -10785,8 +10785,8 @@
   {
     "id": "ch87-study-recall-9",
     "chapter": "87",
-    "front": "Why must metoclopramide use in older adults be time-limited, and what limit does Hazzard state versus current labeling?",
-    "back": "Older adults face a higher risk of potentially irreversible tardive dyskinesia. Hazzard advises avoiding continuous metoclopramide for more than 12 weeks and encourages a 2-week drug holiday or tolerated dose reduction alongside tight glucose control (p1361). Current practice (not the book): the FDA boxed warning limits total treatment duration to 12 weeks; a drug holiday does not reset cumulative exposure.",
+    "front": "Why must metoclopramide be time-limited in older adults, and how does Hazzard compare with current boxed-warning guidance?",
+    "back": "Older adults face heightened risk of irreversible tardive dyskinesia. Hazzard advises avoiding continuous treatment >12 weeks with a 2-week holiday or dose reduction (p1361); current boxed-warning labeling limits total treatment duration to 12 weeks because a holiday does not reset cumulative exposure.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-9"
@@ -10798,8 +10798,8 @@
   {
     "id": "ch87-study-recall-10",
     "chapter": "87",
-    "front": "How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and treated in stages, and why is Mestinon a trap?",
-    "back": "It presents in acutely ill or postoperative frail older adults with a cecal diameter ≥10 cm (vs ≥12 cm acute mechanical megacolon and >6.5 cm chronic megacolon); exclude hypokalemia (which blunts acetylcholine stimulation) and hypomagnesemia. Treat in stages: nothing by mouth (NPO), flatus tube, and electrolyte correction → neostigmine (1–2 mg IV or subcutaneously; ASGE 2020: 2 mg IV over 3–5 min with cardiac monitoring and atropine) if no contraindications → endoscopic decompression → PEG after resolution. Mestinon is pyridostigmine (for myasthenia gravis), not neostigmine (p1361–p1362, p1365).",
+    "front": "How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and staged, and why is Mestinon a trap?",
+    "back": "It presents in acutely ill or postoperative frail older adults with cecal diameter ≥10 cm (vs ≥12 cm mechanical megacolon and >6.5 cm chronic megacolon); exclude hypokalemia and hypomagnesemia. Treat stepwise: NPO + flatus tube + electrolytes → neostigmine (ASGE 2020: 2 mg IV over 3–5 min with monitoring and atropine) → endoscopic decompression → PEG after resolution. Mestinon is pyridostigmine (for myasthenia gravis), not neostigmine (p1361–p1362, p1365).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-10"
@@ -10812,7 +10812,7 @@
     "id": "ch87-study-recall-11",
     "chapter": "87",
     "front": "What postvoid residual (PVR) cutoff and relative risk link constipation to urinary retention in hospitalized older women?",
-    "back": "A portable-ultrasound postvoid residual (PVR) greater than 100 mL defined urinary retention; constipation increased retention risk 4-fold in hospitalized women aged 65 and older, and 4 months of constipation treatment lowered mean PVR from 85 mL to 30 mL (p1362).",
+    "back": "Portable-ultrasound PVR >100 mL defined urinary retention; constipation raised retention risk 4-fold in hospitalized women ≥65, and 4 months of constipation therapy lowered mean PVR from 85 mL to 30 mL (p1362).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-11"
@@ -10824,8 +10824,8 @@
   {
     "id": "ch87-study-recall-12",
     "chapter": "87",
-    "front": "What are the normal cutoffs for colonic transit and balloon expulsion, and when is colonoscopy indicated in constipation?",
-    "back": "On the Hinton radiopaque-marker test, 5 or fewer of 24 markers remaining on day 5 is normal (scintigraphy takes 48 hours). Hazzard gives normal balloon expulsion as 1 to 5 minutes (current practice, Harrison 22e p313: <1 minute normal, >60 seconds abnormal). Chronic constipation alone is not an indication for colonoscopy (cancer yield 2% for non-bleeding symptoms vs 12% for bleeding in 400 patients aged 80 years and older); perform colonoscopy for alarm features (weight loss, anemia, rectal bleeding, recent unexplained habit change) and avoid sodium phosphate prep in renal impairment (p1365, p1368).",
+    "front": "What are the normal transit and balloon expulsion cutoffs, and when is colonoscopy indicated in constipation?",
+    "back": "Hinton radiopaque markers: ≤5 of 24 remaining at day 5 is normal (scintigraphy: 48 hours). Hazzard gives normal balloon expulsion as 1–5 minutes (Harrison 22e: <1 min normal, >60 s abnormal). Colonoscopy is not indicated for constipation alone (2% cancer for non-bleeding vs 12% for bleeding in 400 adults ≥80); reserve for alarm features and avoid sodium phosphate prep in renal impairment (p1365, p1368).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-12"
@@ -10837,8 +10837,8 @@
   {
     "id": "ch87-study-recall-13",
     "chapter": "87",
-    "front": "Which laxative has the highest evidence grade in Hazzard, and what key harms match senna, mineral oil, and bisacodyl?",
-    "back": "Hazzard assigns Level 1 evidence to PEG and Level 2 to lactulose and psyllium (poor published evidence for senna, magnesium hydroxide, bisacodyl, and stool softeners). Senna (anthraquinone; bedtime onset 8–12 h) causes melanosis coli; aspirated oral mineral oil causes lipoid pneumonia (AGS Beers 2023: avoid); lactulose is fermented by colonic bacteria to organic acids (gas/cramps); and bisacodyl (brush-border enzyme activation) causes cramps and rectal burning with daily suppositories (Table 87-9 misprints hyperkalemia; chronic laxative abuse causes hypokalemia) (p1372–p1374).",
+    "front": "Which laxative has the highest evidence grade in Hazzard, and what signature harms match senna, mineral oil, and bisacodyl?",
+    "back": "Hazzard grades PEG Level 1 and lactulose/psyllium Level 2 (poor published evidence for senna, magnesium hydroxide, bisacodyl, softeners). Senna (8–12 h bedtime) causes melanosis coli; aspirated oral mineral oil causes lipoid pneumonia (2023 Beers: avoid); lactulose is fermented by colonic bacteria (gas/cramps); bisacodyl (brush-border activation) causes cramps/rectal burning (Table 87-9 misprints hyperkalemia; chronic abuse causes hypokalemia) (p1372–p1374).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-13"
@@ -10850,8 +10850,8 @@
   {
     "id": "ch87-study-recall-14",
     "chapter": "87",
-    "front": "What daily fiber intake does Hazzard recommend, and what fluid intake enhanced fiber's effect in trials?",
-    "back": "Hazzard recommends 20 to 35 g daily of dietary fiber (starting at 3 to 4 g daily and titrating gradually; Figure 87-6 prints 20–30 g/day). A fluid intake of 1.5 to 2 L daily enhanced fiber's effect in an RCT of adults aged 18 to 50 years, though this volume is often impractical for frail older adults; adding two 240-mL drinks daily for 5 weeks helped dependent nursing-home residents (p1370).",
+    "front": "What daily fiber intake does Hazzard recommend, and what fluid volume enhanced fiber in trials?",
+    "back": "Target 20–35 g/day of fiber (starting at 3–4 g/day; Figure 87-6 prints 20–30 g/day). Drinking 1.5–2 L/day enhanced fiber in an RCT of adults aged 18–50 (often impractical in frail older adults; adding two 240-mL drinks daily for 5 weeks helped nursing-home residents) (p1370).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-14"
@@ -10863,8 +10863,8 @@
   {
     "id": "ch87-study-recall-15",
     "chapter": "87",
-    "front": "Which enemas and suppositories are safest or contraindicated in older adults, and how is refractory opioid-induced constipation managed?",
-    "back": "Tap-water enemas are safest for regular use; avoid regular phosphate enemas in renal impairment (hyperphosphatemia); never give soapsuds enemas; manually evacuate a firm large rectal plug first; use glycerin first-line (bisacodyl second-line) suppositories for rectal outlet delay; and avoid docusate and long-term magnesium salts in CKD. For opioid-induced constipation (41%–94%), give laxatives first-line, then a peripherally acting μ-opioid receptor antagonist (PAMORA; current practice, AGA 2019: recommend naldemedine [52% vs 35%] or naloxegol [42% vs 29%], suggest methylnaltrexone, reserve alvimopan for postoperative ileus) (p1376–p1378).",
+    "front": "Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?",
+    "back": "Tap-water enemas are safest for regular use; avoid regular phosphate enemas in renal impairment (hyperphosphatemia); never give soapsuds enemas; manually clear firm large rectal plugs first; use glycerin first-line (bisacodyl second-line) suppositories for outlet delay; avoid docusate and long-term magnesium salts in CKD. For opioid-induced constipation (41%–94%), start laxatives, then a peripherally acting μ-opioid receptor antagonist (PAMORA; 2019 AGA: recommend naldemedine [52% vs 35%] or naloxegol [42% vs 29%], suggest methylnaltrexone, reserve alvimopan for postoperative ileus) (p1376–p1378).",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-15"
@@ -10980,8 +10980,8 @@
   {
     "id": "ch52-study-recall-1",
     "chapter": "52",
-    "front": "How many people worldwide and in the United States have symptomatic OA, and what is its disability rank in the US data cited by Hazzard?",
-    "back": "The chapter estimates approximately 240 million people worldwide and at least 32 million in the United States have symptomatic OA; in the US estimates it cites, OA ranked third for years lived with disability and was the most common cause of mobility limitation in older adults (p779).",
+    "front": "How many people worldwide have symptomatic OA, what is the lifetime risk of symptomatic knee OA, and what excess mortality accompanies hip or knee OA?",
+    "back": "Approximately 240 million people worldwide have symptomatic OA (the most common cause of mobility limitation in older adults); lifetime risk of symptomatic knee OA is 1 in 2, and hip or knee OA carries 20% excess mortality, partly from reduced physical activity (p779).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-1"
@@ -11111,7 +11111,7 @@
     "id": "ch52-study-recall-11",
     "chapter": "52",
     "front": "Which OA drugs do the chapter's guideline figures recommend against, and where do the two figures contradict each other?",
-    "back": "Figure 52-5 (panel B) strongly recommends against glucosamine, bisphosphonates, hydroxychloroquine, methotrexate, TNF inhibitors, and IL-1 receptor antagonists for all three joints, and strongly against chondroitin, PRP, and stem-cell injections for knee and hip OA and hyaluronic acid for hip OA (p786, p788). For hand OA, Figure 52-4 (p785) lists chondroitin as conditionally recommended, whereas Figure 52-5 (panel B) lists it as conditionally against (a printing error from the 2020 figure). Current practice (not the book): the 2026 ACR update now strongly recommends against glucosamine, chondroitin, and their combination for all three joints, and conditionally recommends methotrexate for erosive hand OA (ACR 2026).",
+    "back": "Figure 52-5 (panel B) strongly recommends against glucosamine, bisphosphonates, hydroxychloroquine, methotrexate, TNF inhibitors, and IL-1 receptor antagonists for all three joints, and strongly against chondroitin, PRP, and stem-cell injections for knee and hip OA and hyaluronic acid for hip OA (p786, p788). For hand OA, Figure 52-4 (p785) lists chondroitin as conditionally recommended, whereas Figure 52-5 (panel B) lists it as conditionally against (a printing error from the 2020 figure). Current practice (2026 ACR): strongly against glucosamine, chondroitin, and their combination for all three joints, and conditionally recommends methotrexate for erosive hand OA.",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-11"
@@ -11137,7 +11137,7 @@
     "id": "ch52-study-recall-13",
     "chapter": "52",
     "front": "Below what eGFR should systemic NSAIDs be avoided, and what harms (and mechanism misprint) does Hazzard list for tramadol?",
-    "back": "Avoid systemic NSAIDs in CKD stage IV or V (eGFR <30 mL/min/1.73 m²; book prints cc/min). Hazzard lists tramadol harms as nausea, dizziness, somnolence, vomiting, increased mortality risk (an observational association in Zeng et al., 2019), and physical dependence, with less respiratory depression and constipation, and misprints tramadol as a weak μ-opioid receptor \"inhibitor\" (it is an agonist + SNRI; FDA label also warns of seizures and serotonin syndrome, and ACR 2026 recommends conditionally against all opioids including tramadol) (p788).",
+    "back": "Avoid systemic NSAIDs in CKD stage IV or V (eGFR <30 mL/min/1.73 m²; book prints cc/min). Hazzard lists tramadol harms as nausea, dizziness, somnolence, vomiting, increased mortality risk (observational association in Zeng et al., 2019), and physical dependence, with less respiratory depression and constipation, and misprints tramadol as a weak μ-opioid receptor \"inhibitor\" (it is an agonist + SNRI; prescribing information also warns of seizures and serotonin syndrome, and 2026 ACR conditionally recommends against all opioids including tramadol) (p788).",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-13"
@@ -11150,7 +11150,7 @@
     "id": "ch52-study-recall-14",
     "chapter": "52",
     "front": "How many intra-articular glucocorticoid injections are recommended within 6 months, and roughly how long does pain relief last?",
-    "back": "Hazzard advises against more than 3 injections within 6 months and describes pain relief typically lasting up to 2 months (p789). Current practice (not the book): EULAR (2021) cites a generally accepted rule (no research evidence) of avoiding more than 3 to 4 injections in the same joint per year, and NICE describes relief as 2 to 10 weeks.",
+    "back": "Hazzard advises against more than 3 injections within 6 months and describes pain relief typically lasting up to 2 months (p789). Current practice: EULAR (2021) cites a generally accepted rule (no research evidence) of avoiding more than 3 to 4 injections in the same joint per year, and NICE describes relief as 2 to 10 weeks.",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-14"
@@ -12384,8 +12384,8 @@
   {
     "id": "ch108-study-recall-11",
     "chapter": "108",
-    "front": "In the Rochester community cohort, what proportion of high-risk older adults (congestive heart failure [CHF] or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?",
-    "back": "10% (56 high-risk participants, a group separate from the 608 healthy participants, of whom 46 [8%] developed RSV); 16% of high-risk participants with RSV required hospitalization (p1737).",
+    "front": "In the Rochester prospective cohorts (Falsey 2005), what proportion of high-risk adults (chronic heart or lung disease) developed RSV, and what fraction were hospitalized?",
+    "back": "10% (56 of 540 high-risk adults with chronic heart or lung disease, not restricted to age 65 or older, 4% to 10% annually — a cohort separate from the 608 healthy elderly patients aged 65 or older, of whom 46 [8%; 3% to 7% annually] developed RSV; the book calls them \"high-risk older participants\" [sic]); 16% of high-risk adults with RSV required hospitalization (p1737).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-11"
@@ -12544,7 +12544,7 @@
     "id": "ch75-study-recall-4",
     "chapter": "75",
     "front": "What STS risk cutoff defines prohibitive surgical risk for TAVR consideration, and what durability caveat does Hazzard note?",
-    "back": "Hazzard defines prohibitive SAVR risk as an STS Predicted Risk of Morbidity and Mortality over 50% due to comorbidity or serious irreversible conditions, and states that TAVR durability beyond 5 years is unknown (p1153). Current practice (not the book): the randomized NOTION trial subsequently reported no difference in death, stroke, or MI at 10 years between TAVI and SAVR in lower-risk patients (Thyregod et al., 2024).",
+    "back": "Hazzard defines prohibitive SAVR risk as an STS Predicted Risk of Morbidity and Mortality over 50% due to comorbidity or serious irreversible conditions, and states that TAVR durability beyond 5 years is unknown (p1153) (2024 NOTION trial: no difference in death, stroke, or MI at 10 years between TAVI and SAVR in lower-risk patients).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-4"
@@ -12583,7 +12583,7 @@
     "id": "ch75-study-recall-7",
     "chapter": "75",
     "front": "In asymptomatic severe aortic regurgitation with preserved LV function, how do ventricular dimensions guide surgical referral?",
-    "back": "Table 75-6 lists LVESD >50 mm as a reason to consider surgery and progressive LV dilatation >65 mm as a possible indication when surgical risk is low (confirm with two consecutive studies); the prose prints LVESD >65 mm (sic) (p1155). Current practice (not the book): ACC/AHA 2020 uses LVEF ≤55% for Stage C2 severe AR and distinguishes LVESD >50 mm (or >25 mm/m²) from progressive LVEDD >65 mm (Harrison 22e, p. 2046).",
+    "back": "Table 75-6 lists LVESD >50 mm as a reason to consider surgery and progressive LV dilatation >65 mm as a possible indication when surgical risk is low (confirm with two consecutive studies); the prose prints LVESD >65 mm (sic) (p1155) (2020 ACC/AHA & Harrison 22e: Stage C2 uses LVEF ≤55% and distinguishes LVESD >50 mm [or >25 mm/m²] from progressive LVEDD >65 mm).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-7"
@@ -12596,7 +12596,7 @@
     "id": "ch75-study-recall-8",
     "chapter": "75",
     "front": "What is the normal mitral valve area, and at what area do symptoms usually begin in mitral stenosis?",
-    "back": "Normal mitral valve area is 4.0 to 5.0 cm², and symptoms usually develop once the area falls to 2.5 to 1.5 cm² (note that this overlaps the book's mild cutoff of >1.5 cm²) (p1156).",
+    "back": "Normal mitral valve area is 4.0 to 5.0 cm², and symptoms usually develop once the area falls to 2.5 to 1.5 cm² (overlapping the book's mild cutoff of >1.5 cm²) (p1156).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-8"
@@ -12661,7 +12661,7 @@
     "id": "ch75-study-recall-13",
     "chapter": "75",
     "front": "What INR range, duration, and aspirin regimen does the book give for bioprosthetic and mechanical aortic valves, and how does current practice differ?",
-    "back": "Table 75-15 gives INR 2 to 3 for 3 months plus aspirin 75 to 100 mg daily for a bioprosthetic aortic valve without risk factors, and INR 2 to 3 (2.5 to 3.5 with risk factors; On-X allows 1.5–2.0 with aspirin after 3 months) plus aspirin 75 to 325 mg daily for a mechanical aortic valve (p1161–1162). Current practice (not the book): target INR 2.5 for a current-generation bileaflet mechanical aortic valve without risk factors and 3.0 for a mechanical mitral valve or aortic valve with risk factors; VKA to INR 2.5 for 3–6 months is reasonable after surgical bioprosthetic aortic or mitral replacement at low bleeding risk; routine aspirin is no longer added to VKA for mechanical valves—low-dose aspirin (75–100 mg/day) is added only for a separate indication such as symptomatic atherosclerotic disease at low bleeding risk (ACC/AHA 2020 Class 2b; ESC/EACTS 2025 Class IIa).",
+    "back": "Table 75-15 gives INR 2 to 3 for 3 months plus aspirin 75 to 100 mg daily for a bioprosthetic aortic valve without risk factors, and INR 2 to 3 (2.5 to 3.5 with risk factors; On-X allows 1.5–2.0 with aspirin after 3 months) plus aspirin 75 to 325 mg daily for a mechanical aortic valve (p1161–1162) (2020 ACC/AHA & 2025 ESC/EACTS: target INR 2.5 for current-generation bileaflet mechanical aortic valves without risk factors and 3.0 for mechanical mitral valves or aortic valves with risk factors; VKA to INR 2.5 for 3–6 months is reasonable after surgical bioprosthetic aortic or mitral replacement at low bleeding risk; routine aspirin is no longer added to VKA for mechanical valves—add low-dose aspirin 75–100 mg/day only for a separate indication such as symptomatic atherosclerotic disease at low bleeding risk).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-13"
@@ -12674,7 +12674,7 @@
     "id": "ch75-study-recall-14",
     "chapter": "75",
     "front": "Before elective surgery in a patient with a mechanical aortic valve and no risk factors, how does Hazzard manage warfarin interruption and bridging, and how does current practice differ?",
-    "back": "Hazzard recommends holding warfarin 48 to 72 hours preoperatively and restarting within 24 hours after surgery with no heparin bridge (p1162). Current practice (not the book): continue warfarin for minor low-bleeding-risk procedures (e.g., simple dental extraction); for major surgery stop warfarin ~5 days beforehand (ESC ≥4 days) and resume within 24 hours without routine bridging for a low-risk bileaflet mechanical aortic valve (Harrison 22e, p. 952; ACC/AHA 2020; CHEST 2022/2023; ESC/EACTS 2025).",
+    "back": "Hazzard holds warfarin 48 to 72 hours preoperatively and restarts within 24 hours after surgery with no heparin bridge (p1162) (Harrison 22e, 2020 ACC/AHA, 2022/2023 CHEST, 2025 ESC/EACTS: continue warfarin for minor low-bleeding-risk procedures such as simple dental extraction; for major surgery stop warfarin ~5 days ahead [ESC ≥4 days] and resume within 24 hours without routine bridging for low-risk bileaflet mechanical aortic valves).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-14"
@@ -12687,7 +12687,7 @@
     "id": "ch75-study-recall-15",
     "chapter": "75",
     "front": "Which oral dental endocarditis prophylaxis regimens does the book list for penicillin allergy, and how has AHA guidance changed?",
-    "back": "Table 75-14 lists clindamycin 600 mg or cephalexin 2 g orally 1 hour before the procedure (p1161). Current practice (not the book): AHA 2026 removes clindamycin; for eligible penicillin-allergic adults give a single oral dose 30–60 minutes before of cephalexin 2 g (not after anaphylaxis, angioedema, or urticaria with penicillin/ampicillin), azithromycin or clarithromycin 500 mg, or doxycycline 100 mg (AHA Wallet Card, 2026).",
+    "back": "Table 75-14 lists clindamycin 600 mg or cephalexin 2 g orally 1 hour before the procedure (p1161) (2026 AHA: removes clindamycin; for eligible penicillin-allergic adults give a single oral dose 30–60 minutes before of cephalexin 2 g [not after anaphylaxis, angioedema, or urticaria with penicillin/ampicillin], azithromycin or clarithromycin 500 mg, or doxycycline 100 mg).",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-15"
@@ -13007,7 +13007,7 @@
     "id": "ch77-study-recall-13",
     "chapter": "77",
     "front": "Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?",
-    "back": "Apixaban and edoxaban show lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban increase GI bleeding (Hazzard recommends a PPI; 2023 Beers advises avoiding long-term rivaroxaban in favor of apixaban). US commercial sales of andexanet alfa (Andexxa) ended December 22, 2025; revised labels list procoagulant agents such as 4-factor PCC or aPCC when reversal is needed (p1202, p1204–1205).",
+    "back": "Apixaban and edoxaban show lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban increase GI bleeding (Hazzard recommends a PPI; 2023 Beers advises avoiding long-term rivaroxaban in favor of apixaban). Andexanet alfa (Andexxa) was withdrawn from the market in December 2025 after FDA safety review; 4-factor PCC (25–50 units/kg) or aPCC is used for factor Xa inhibitor reversal (p1202, p1204–1205).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-13"
