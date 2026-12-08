@@ -47,7 +47,7 @@ window.HazzardEvidence = (() => {
       const entry = data.questions[id];
       if (entry) totals.set(entry.sitting, (totals.get(entry.sitting) || 0) + 1);
     }
-    return [...totals].sort((a,b) => sittingDate(b[0])-sittingDate(a[0]));
+    return [...totals].sort((a,b) => sittingDate(b[0])-sittingDate(a[0]) || a[0].localeCompare(b[0]));
   }
   async function citationLine(chapter, open, reader=false) {
     const data = window.HazzardHomeSummary?await forChapter(chapter):await load(), entries = counts(data, chapter);
@@ -284,23 +284,44 @@ window.HazzardEvidence = (() => {
       button.setAttribute('aria-label',showEvidence?badge.dataset.evidenceDescription:badge.dataset.caseLabel+' · exam question');
     }
   }
+  function bindExamReturnClick(copy){
+    if(copy._examClickBound)return;
+    copy._examClickBound=true;
+    copy.addEventListener('click',event=>{
+      const link=event.target.closest('.exam-links a,.exam-count a,.section-practice a,.read-exam-attempt-link,.study-question-row a[href*="chapter=bank"],.chapter-exam-membership a');
+      if(!link||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      const group=link.closest('.exam-links,.exam-count,.section-practice,.read-inline-question,.study-question-row,.chapter-exam-membership')||link,scroller=document.getElementById('readerScroll');
+      const anchorId=group.id||group.closest('[id]')?.id||'';
+      const url=new URL(location.href);if(anchorId)url.hash=anchorId;
+      const offset=group.getBoundingClientRect().top-scroller.getBoundingClientRect().top;
+      const expanded=group.querySelector('button[aria-expanded="true"]')!==null||Boolean(group.closest('details[open]'));
+      history.replaceState({...history.state,hazzardReaderY:scroller.scrollTop,examReturn:{anchor:anchorId,offset,expanded}},'',url);
+    });
+  }
+  const EXAM_LIST_TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
   function refreshExamList(copy,chapter,data){
-    const original=[...copy.querySelectorAll('p')].find(p=>/^(?:No past-exam questions are currently linked to this chapter|Past-exam questions linked to this chapter \(\d+\))/.test(p.textContent.trim()));
-    if(!original)return;
-    const ids=data.study[chapter]?.ids||[], list=original.nextElementSibling;
-    const old=list?.tagName==='UL'?[...list.querySelectorAll('a[href*="q="]')].map(a=>new URL(a.getAttribute('href'),location.href).searchParams.get('q')):[];
-    const current=new Set(ids),previous=new Set(old);
-    if(current.size===previous.size&&[...current].every(id=>previous.has(id)))return;
-    original.hidden=true;
-    if(list?.tagName==='UL'&&old.length)list.hidden=true;
+    copy.querySelector('.chapter-exam-membership')?.remove();
+    const original=[...copy.querySelectorAll('p')].find(p=>/^(?:No past-exam questions are currently linked to this chapter|Past-exam questions linked to this chapter \(\d+\)|[A-Za-z]+ past-exam questions? (?:is|are) linked to this chapter\.?$)/i.test(p.textContent.trim()));
+    const ordered=[...new Set(studyIds(data,chapter))].map(id=>[id,data.questions[id]]).filter(([,entry])=>entry)
+      .sort((a,b)=>sittingDate(b[1].sitting)-sittingDate(a[1].sitting)||a[1].sitting.localeCompare(b[1].sitting)||a[1].number-b[1].number);
+    const list=original?.nextElementSibling;
+    const hasBareList=list?.tagName==='UL'&&!!list.querySelector('a[href*="q="]');
+    if(!ordered.length){
+      if(original&&!/^No past-exam/i.test(original.textContent.trim())){
+        original.hidden=true;
+        if(hasBareList)list.hidden=true;
+      }
+      return;
+    }
     const details=document.createElement('details'),summary=document.createElement('summary');
+    details.id='chapter-exam-membership';
     details.dataset.readerMetadata='exam';
     details.className='chapter-exam-membership';
-    summary.textContent=ids.length+' past-exam question'+(ids.length===1?'':'s');
+    details.dir='ltr';details.lang='en';
+    summary.id='chapter-exam-membership-summary';
+    summary.textContent='Past-exam questions linked to this chapter ('+ordered.length+')';
     details.append(summary);
-    const ordered=ids.map(id=>[id,data.questions[id]]).filter(([,entry])=>entry)
-      .sort((a,b)=>b[1].sitting.localeCompare(a[1].sitting)||a[1].number-b[1].number);
-    // One row per sitting: "June 2025: Q30, Q54"; each question keeps its own link.
+    // One row per sitting (newest sitting first, Subspec before Basic): "June 2025: Q30, Q54"; each question keeps its own link.
     const items=document.createElement('ul'),rows=new Map();
     for(const [id,entry] of ordered){
       let item=rows.get(entry.sitting);
@@ -309,14 +330,36 @@ window.HazzardEvidence = (() => {
       const link=document.createElement('a');
       link.href=questionURL(id);link.textContent='Q'+entry.number;link.setAttribute('aria-label',label(entry));item.append(link);
     }
-    details.append(items);original.after(details);
+    details.append(items);
+    if(original){
+      original.hidden=true;
+      if(hasBareList)list.hidden=true;
+      details.open=true;
+      original.after(details);
+      return;
+    }
+    const examHeading=[...copy.querySelectorAll(':scope > h2')].find(h=>/^(?:(?:\d{4}\s+)?exam questions?|past[- ](?:paper|exam) questions?)\b/i.test(h.textContent.trim()));
+    if(examHeading){
+      details.open=true;
+      examHeading.after(details);
+      return;
+    }
+    details.dataset.examListStandalone='1';
+    const hams=copy.querySelector(':scope > h2#hams-8e');
+    const anchor=hams||[...copy.children].find(el=>el.matches(EXAM_LIST_TRAILING))||null;
+    if(anchor)anchor.before(details);else copy.append(details);
   }
   async function decorate(copy, chapter) {
     copy._disposeEvidence?.();
     const sourceChapter=chapter.replace(/s$/,''), study=sourceChapter!==chapter, compact=isRebuilt(sourceChapter);
-    if(!/^\d+$/.test(sourceChapter)||study&&HazzardStudyPage.structured(copy))return;
-    const data=await forChapter(sourceChapter), byPage=new Map(), earlier=[], chapterOnly=[], related=[];
+    if(!/^\d+$/.test(sourceChapter))return;
+    const data=await forChapter(sourceChapter);
     if(study)refreshExamList(copy,sourceChapter,data);
+    if(study&&HazzardStudyPage.structured(copy)){
+      bindExamReturnClick(copy);
+      return;
+    }
+    const byPage=new Map(), earlier=[], chapterOnly=[], related=[];
     if(!study){await addPassages(copy,sourceChapter,data);await new Promise(r=>setTimeout(r,0));}
     const memberIds=new Set(data.study[sourceChapter]?.ids||[]);
     const explicit=new Map();
@@ -456,16 +499,7 @@ window.HazzardEvidence = (() => {
     if(earlier.length)labelAt(copy.querySelector('h1'),earlier,'Asked in this chapter','asked-chapter');
     if(chapterOnly.length)labelAt(copy.querySelector('h1'),chapterOnly,'Chapter reference without a matching printed passage','cited-chapter','Cited');
     if(related.length)labelAt(copy.querySelector('h1'),related,'Exam questions related by topic; their bibliography is shown with the question','related-exams','Related exam');
-    copy.addEventListener('click',event=>{
-      const link=event.target.closest('.exam-links a,.exam-count a,.section-practice a,.read-exam-attempt-link,.study-question-row a[href*="chapter=bank"]');
-      if(!link||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
-      const group=link.closest('.exam-links,.exam-count,.section-practice,.read-inline-question,.study-question-row')||link,scroller=document.getElementById('readerScroll');
-      const anchorId=group.id||group.closest('[id]')?.id||'';
-      const url=new URL(location.href);if(anchorId)url.hash=anchorId;
-      const offset=group.getBoundingClientRect().top-scroller.getBoundingClientRect().top;
-      const expanded=group.querySelector('button[aria-expanded="true"]')!==null||Boolean(group.closest('details[open]'));
-      history.replaceState({...history.state,hazzardReaderY:scroller.scrollTop,examReturn:{anchor:anchorId,offset,expanded}},'',url);
-    });
+    bindExamReturnClick(copy);
     if(study&&!compact){
       // Older Study notes cite their pages inline. Attach links to the first
       // matching passage and keep the original sentence/highlight units intact.

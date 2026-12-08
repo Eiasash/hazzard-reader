@@ -13214,7 +13214,9 @@
       "reason": "The bibliography gives no Hazzard 8e page for this question.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "bankChapter": "ima-harrison-22e-ch433",
+      "bankChapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease"
     },
     "mcq-0dd3353be9d7e981544cb1cf": {
       "sitting": "2026-Jun",
@@ -13547,7 +13549,9 @@
       "reason": "The bibliography gives no Hazzard 8e page for this question.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "bankChapter": "ima-harrison-22e-ch439",
+      "bankChapterTitle": "Harrison 22e ch. 439 – Intracerebral Hemorrhage"
     },
     "mcq-34b4e39adec6e653936a4380": {
       "sitting": "2026-Jun",
@@ -13693,7 +13697,7 @@
       "edition": 8,
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Hazzard 8e · ch. 8, p. 124, Figure 8-2; ch. 42, p. 621, Table 42-3",
-      "questionRef": "Hazzard 8e · p. 124,621 · Figure 8-2,42-3",
+      "questionRef": "Hazzard 8e · p. 124,621 · Figure 8-2, Table 42-3",
       "status": "resolved",
       "reason": "",
       "pages": [
@@ -17027,7 +17031,7 @@
       ],
       "tables": [],
       "chapters": [
-        "57"
+        "53"
       ],
       "bankChapter": "53",
       "referenceNote": "The published row names chapter 57, p. 869 (dementia). Chapter 53, p. 797 compares anesthesia for hip fracture and does not prescribe an apixaban interruption interval.",
@@ -21547,7 +21551,7 @@
       ],
       "tables": [],
       "chapters": [
-        "30"
+        "83"
       ],
       "bankChapter": "83",
       "relatedTeaching": [
@@ -23418,12 +23422,11 @@
         "mcq-5a499e769081989f66f37ce2",
         "mcq-5e8b2616064c7017b1a9e357",
         "mcq-9133456e88257f8d41edd4d4",
-        "mcq-7b26cdc007e22b5187d35b3b",
-        "mcq-28b6d2af7cf87462379ebe90"
+        "mcq-7b26cdc007e22b5187d35b3b"
       ],
       "before": 4,
-      "past": 7,
-      "resolved": 3,
+      "past": 6,
+      "resolved": 2,
       "fallback": 1,
       "practice": 34,
       "chapterLinked": 3
@@ -23888,13 +23891,12 @@
         "mcq-2c222ff05e233d6a6fe09f61",
         "mcq-8e48e83c0431ef1068a73da5",
         "mcq-2123175e42ed252688cfa361",
-        "mcq-10163f2b99f5abe875d7d917",
         "mcq-d6cc2532e17ec18447c17651",
         "mcq-2a3ea14e94c9dbd28fcf1c08"
       ],
       "before": 1,
-      "past": 14,
-      "resolved": 11,
+      "past": 13,
+      "resolved": 10,
       "fallback": 0,
       "practice": 10,
       "chapterLinked": 3
