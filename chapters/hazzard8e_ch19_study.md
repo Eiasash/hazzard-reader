@@ -221,19 +221,19 @@ It statistically accounts for enrollees' underlying illness burden and expected 
 
 </details>
 
-<details class="study-self-check" data-check-key="19s:7"><summary>Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?</summary>
+<details class="study-self-check" data-check-key="19s:16"><summary>Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?</summary>
 
 Avoiding percutaneous feeding tubes in advanced dementia (offer <strong>oral assisted feeding</strong>); avoiding drugs other than metformin to push <strong>HbA1c below 7.5%</strong> (58 mmol/mol) in most older adults; avoiding benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium; not treating asymptomatic bacteriuria; periodically reassessing cholinesterase inhibitors for cognitive benefit and gastrointestinal effects; weighing life expectancy, overdiagnosis, and overtreatment before cancer screening; avoiding prescription appetite stimulants or high-calorie supplements in anorexia or cachexia (instead optimizing social support, stopping interfering drugs, providing appealing food/assistance, and clarifying goals); reviewing the drug regimen before prescribing; and avoiding physical restraints for delirium (p264). In current practice (Harrison 22e, p3878), the genuine second AGS item—omitted by a printing duplication in the book—advises <strong>against antipsychotics as first choice for behavioral and psychological symptoms of dementia</strong>.
 
 </details>
 
-<details class="study-self-check" data-check-key="19s:8"><summary>How do care coordination and population health risk stratification work together in value-based care?</summary>
+<details class="study-self-check" data-check-key="19s:17"><summary>How do care coordination and population health risk stratification work together in value-based care?</summary>
 
 <strong>Care coordination</strong> reduces cost by preventing duplicative testing (and false-positive follow-up cascades) through shared electronic health records and aiding postdischarge follow-up via navigators or community health workers, while improving outcomes through medication reconciliation and linkage to meals or transportation (p265–266). Because a <strong>relatively small proportion of older adults can account for the majority of costs</strong>, <strong>population health risk stratification</strong> uses predictive models (for hospitalizations, readmissions, and injurious falls) to target those high-need patients with proactive, tailored interventions (p266).
 
 </details>
 
-<details class="study-self-check" data-check-key="19s:9"><summary>Why can rigid single-disease targets harm multimorbid older adults, and what five domains govern quality-improvement implementation?</summary>
+<details class="study-self-check" data-check-key="19s:18"><summary>Why can rigid single-disease targets harm multimorbid older adults, and what five domains govern quality-improvement implementation?</summary>
 
 Tight targets for diabetes or hypertension require years to yield benefit—making sense at <strong>age 50</strong> with 25 or more years' life expectancy, but less at <strong>age 75</strong>, where potential benefit in 5 to 10 years may be offset by immediate <strong>hypoglycemia, hypotension, near-syncope, and falls</strong>, compounded by drug–drug and drug–disease interactions (p273–274). Because improvement is context-sensitive with no universal cookbook, the <strong>Consolidated Framework for Implementation Research (CFIR)</strong> evaluates <strong>five domains</strong>: intervention characteristics, outer setting, inner setting, characteristics of individuals, and process (p274).
 

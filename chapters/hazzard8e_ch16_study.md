@@ -300,7 +300,7 @@ Mental and functional status are at least as important as medical diagnoses in t
 
 </details>
 
-<details class="study-self-check" data-check-key="16s:5"><summary>What tops the differential diagnosis of an acute change in status, and why is onsite evaluation preferred over telephone management?</summary>
+<details class="study-self-check" data-check-key="16s:16"><summary>What tops the differential diagnosis of an acute change in status, and why is onsite evaluation preferred over telephone management?</summary>
 
 <strong>Infection, dehydration, and adverse drug effects</strong> top the differential diagnosis. Onsite clinical assessment by a physician, nurse practitioner, or physician assistant yields more accurate diagnoses, more appropriate treatment, and fewer unnecessary emergency room visits and hospitalizations than telephone consultation alone (p226).
 
@@ -324,7 +324,7 @@ Evaluating food preferences and whether a <strong>restrictive diet</strong> is m
 
 </details>
 
-<details class="study-self-check" data-check-key="16s:9"><summary>What clinical factors determine whether an acute change in a nursing home resident can be managed on site rather than transferring to a hospital?</summary>
+<details class="study-self-check" data-check-key="16s:17"><summary>What clinical factors determine whether an acute change in a nursing home resident can be managed on site rather than transferring to a hospital?</summary>
 
 Management decisions balance <strong>clinical severity</strong>, <strong>facility and staff capabilities</strong> (such as trained staff or an outside agency for intravenous therapy plus nurse practitioner or physician assistant follow-up), <strong>resident and family preferences and advance directives</strong> (including palliative or comfort-focused care), and <strong>logistic arrangements</strong> (p230, p232).
 
