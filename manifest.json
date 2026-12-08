@@ -476,7 +476,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "drillCount": 8,
-      "markUnits": "data/mark-units/108s.json"
+      "markUnits": "data/mark-units/108s.json",
+      "textLayout": "data/chapter-layout/108s.json"
     },
     {
       "number": "65",
