@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v552', RELEASED = '08.12.2026';
+  const VERSION = 'v553', RELEASED = '08.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -192,10 +192,20 @@
         rebuilding=false;preparing=false;starting=null;requestStatus();
       });
     }
-    async function yieldToReader(){
+    async function yieldToReader(cold=false){
       if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));
       // One painted frame first (a hidden tab paints nothing, so cap the wait), then an idle moment.
       await new Promise(r=>{const cap=setTimeout(r,1000);requestAnimationFrame(()=>setTimeout(()=>{clearTimeout(cap);r();},0));});
+      if(cold){
+        // Keep cold first-open network and CPU free for the first painted screen before starting the 132 MB pack worker.
+        await new Promise(r=>{
+          let timer;
+          const finish=()=>{document.removeEventListener('reader-route-ready',bump);clearTimeout(timer);r();};
+          const bump=()=>{clearTimeout(timer);timer=setTimeout(finish,1200);};
+          document.addEventListener('reader-route-ready',bump);
+          bump();
+        });
+      }
       await new Promise(r=>window.requestIdleCallback?requestIdleCallback(r,{timeout:3000}):setTimeout(r,200));
     }
     function registerReader(manual=false){
@@ -206,7 +216,7 @@
         const prior=await sw.getRegistration();
         const slowNet=!manual&&isSlowNet();
         if(!prior&&!manual){
-          await yieldToReader();
+          await yieldToReader(true);
           if(!navigator.onLine)return;
         }
         const reg=await sw.register('sw.js');

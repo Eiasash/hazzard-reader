@@ -2257,7 +2257,11 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           setTimeout(()=>mark.classList.remove('notebook-arrival-fallback'),1400);
         });}
       }
-      if(shown)Promise.resolve(HazzardLawCards.questionLinks(content,q.id,q,mockMode)).then(()=>{if(!lifetime.signal.aborted&&content.dataset.bankId===q.id)enhanceCardReadingLinks(content,q);});
+      if(shown){
+        const runLawLinks=()=>{if(!lifetime.signal.aborted&&content.dataset.bankId===q.id&&window.HazzardLawCards?.questionLinks)Promise.resolve(HazzardLawCards.questionLinks(content,q.id,q,mockMode)).then(()=>{if(!lifetime.signal.aborted&&content.dataset.bankId===q.id)enhanceCardReadingLinks(content,q);});};
+        if(window.HazzardLawCards?.questionLinks)runLawLinks();
+        else window.HazzardLoadScript?.('js/law-cards.js').then(runLawLinks).catch(()=>{});
+      }
       dockActions(host);
       saveView();
     }
