@@ -32,7 +32,9 @@ As populations worldwide age, older adults seek emergency care with increasing f
 
 5. Multiple measures exist to predict post-ED vulnerability to adverse outcomes, such as preventable returns or functional decline, but currently lack sufficient accuracy to identify either high-risk or low-risk subsets.
 
-The aforementioned Geriatric Emergency Department Guidelines, endorsed by the American College of Emergency Physicians (ACEP), American Geriatrics Society, and Society for Academic Emergency Medicine in 2013, provided the requisite framework for ACEP’s Geriatric Emergency Department Accreditation (GEDA) program that launched in 2018 and has accredited nearly 300 EDs worldwide (https://www.acep.org/geda/). In order to attain accreditation, hospitals (not just EDs) must demonstrate a commitment to focused geriatric care processes via quality improvement efforts and their associated metrics that often require transdisciplinary coordination between geriatrics, emergency medicine, physiotherapy, nutrition services, hospitalists, primary care teams, and outpatient services. In addition, the Geriatric Emergency Department Collaborative (GEDC) arose to provide a transdisciplinary learning network of geriatric ED teams to share innovative ideas, solutions, and common lessons around the cost-effective improvement of older adult emergency care (https://gedcollaborative.com/). Internationally, the Silver Book II synthesizes best practices for the acute care of frail older adults from a multidisciplinary perspective. This chapter will review components of the Geriatric Emergency Department Guidelines and Silver Book II, as well as facilitators and barriers to widespread implementation of these guidelines.
+The aforementioned Geriatric Emergency Department Guidelines, endorsed by the American College of Emergency Physicians (ACEP), American Geriatrics Society, and Society for Academic Emergency Medicine in 2013 *[sic — endorsed by four societies: ACEP, AGS, the Emergency Nurses Association (ENA), and SAEM; published in Ann Emerg Med. 2014;63(5):e7–e25]*, provided the requisite framework for ACEP’s Geriatric Emergency Department Accreditation (GEDA) program that launched in 2018 and has accredited nearly 300 EDs worldwide (https://www.acep.org/geda/). In order to attain accreditation, hospitals (not just EDs) must demonstrate a commitment to focused geriatric care processes via quality improvement efforts and their associated metrics that often require transdisciplinary coordination between geriatrics, emergency medicine, physiotherapy, nutrition services, hospitalists, primary care teams, and outpatient services. In addition, the Geriatric Emergency Department Collaborative (GEDC) arose to provide a transdisciplinary learning network of geriatric ED teams to share innovative ideas, solutions, and common lessons around the cost-effective improvement of older adult emergency care (https://gedcollaborative.com/). Internationally, the Silver Book II synthesizes best practices for the acute care of frail older adults from a multidisciplinary perspective. This chapter will review components of the Geriatric Emergency Department Guidelines and Silver Book II, as well as facilitators and barriers to widespread implementation of these guidelines.
+
+> Current practice (not the book): Geriatric Emergency Department (GED) Guidelines 2.0 Delirium (all 6 recommendations conditional, very low certainty) states that the Delirium Triage Screen (DTS) may be used to rule out (not rule in) delirium; 4AT, bCAM, CAM-ICU, mCAM, AMT-4, or RASS may be used to rule delirium in or out; Delirium Risk Score, Zucchelli (≥4 in ED observation), and REDEEM (>75 y) may stratify risk; and evidence is insufficient for or against routine noncontrast head CT in undifferentiated ED delirium. The APA 2025 Delirium Guideline recommends multicomponent nonpharmacologic prevention (1B) and recommends against antipsychotics to prevent delirium or hasten resolution (1C) — GED Guidelines 2.0, Acad Emerg Med 2026; APA Delirium Guideline, 2025.
 
 <a id="p208"></a>**[p. 208]**
 
@@ -70,11 +72,11 @@ ED nurse or physician judgment alone is inadequate to identify delirium accurate
 
 ![Table 15-3](hazzard8e_ch15_table-15-3_p210.webp)
 
-*Table 15-3, printed p. 210.*
+*Table 15-3, printed p. 210.* *[sic — under Physiological Stressors, Table 15-3 prints 'Systematic' for 'Systemic' (infection, oligoanalgesia, hypo- or hyperthermia)]*
 
 ![Figure 15-2](hazzard8e_ch15_figure-15-2_p210.webp)
 
-*Figure 15-2, printed p. 210.*
+*Figure 15-2, printed p. 210.* *[sic — Figure 15-2's bCAM diagram contains printing errors: Step II adds 'spell "lunch" backward' (the Delirium Triage Screen item) and an 'or If Patient Agitated/Sedated' shortcut, whereas the validated bCAM (Han et al., Ann Emerg Med 2013; bCAM Training Manual v1.0) evaluates inattention independently of arousal via months backward December to July (>1 error or unable to perform; 0–1 errors makes bCAM negative regardless of RASS); Step III's side arrow reads 'If 0 → No Delirium', whereas RASS ≠ 0 after acute/fluctuating AMS and inattention establishes Delirium Present and RASS = 0 proceeds to Step IV (Disorganized Thinking, where ≥1 error = Delirium Present and 0 errors = No Delirium); Box IV also duplicates the 'months backward' line from Step II and reverses two yes/no logic items ('sink in water', '2 pounds > 1 pound') relative to original CAM-ICU/bCAM wording ('float on water', 'one pound > two pounds')]*
 
 <a id="p211"></a>**[p. 211]**
 
@@ -82,7 +84,7 @@ ED nurse or physician judgment alone is inadequate to identify delirium accurate
 
 *Figure 15-2 continued, printed p. 211.*
 
-> The RASS panel prints "Score other than 0 = Delirium" *[sic — RASS rates the level of consciousness: the same figure's bCAM (p210) scores it only as step III, after an acute or fluctuating change and inattention, and in older ED patients a RASS other than 0 was 84% sensitive and 88% specific for delirium (Han et al., Acad Emerg Med 2015), so a nonzero score flags possible delirium for a delirium assessment such as the bCAM, CAM-ICU or 4AT rather than establishing it]*.
+> The RASS panel prints "Score other than 0 = Delirium" *[sic — RASS rates the level of consciousness: the same figure's bCAM (p210) scores it only as step III, after an acute or fluctuating change and inattention, and in older ED patients a RASS other than 0 was 84% sensitive and 88% specific for delirium (Han et al., Acad Emerg Med 2015), so a nonzero score flags possible delirium for a delirium assessment such as the bCAM, CAM-ICU or 4AT rather than establishing it]*. In addition, the 4AT panel prints '4 Assessment Test' (official 4AT v1.2 title: '4AT — Assessment test for delirium & cognitive impairment', and score 0 reads 'delirium or severe cognitive impairment unlikely'), and the RASS panel omits '+4 Combative' (full scale +4 to −5) and prints '> 10 seconds' for −1 versus '< 10 seconds' for −2 *[sic — Sessler et al., AJRCCM 2002 defines −1 Drowsy as sustained eye opening/contact ≥ 10 seconds and −2 Light sedation as < 10 seconds, with no gap at 10 seconds]*.
 
 Accurately identifying and treating the cause of delirium will require collaboration with inpatient services because patients with delirium who are discharged home without treating the delirium will return to the ED.
 
@@ -114,6 +116,8 @@ Pragmatic and unanswered barriers exist to widespread dementia screening for old
 
 Abuse of the older adult can take many forms, including physical or psychological harms, financial exploitation, or neglect. Although up to 10% of older adults in the United States experience some form of abuse each year, as few as 1 in 14 cases are reported. Screening for elder abuse in ED settings is frequently fraught with challenges, including a paucity of research to guide screening protocols and effective interventions as well as the ethical quandary of patient denial motivated by fear of retribution by the perpetrator. Nonetheless, the clinical and forensic science of detecting and preventing elder abuse continues to evolve. The Senior Aid Tool (Figure 15-4) is a sensitive and reasonably specific screening instrument for elder abuse, but awaits external validation, feasibility assessment, and impact analysis demonstrating benefits beyond improved detection rates.
 
+> Current practice (not the book): In a subsequent 3-center US ED validation study (N = 916), the ED Senior AID tool demonstrated 94.1% sensitivity (95% CI 71.3%–99.9%) and 84.3% specificity (95% CI 76.0%–90.6%) against a blinded longitudinal expert panel, though wide confidence intervals and outcome-impact evaluation remain active research priorities — Platts-Mills et al., Ann Emerg Med, 2020.
+
 Preventing elder abuse requires a team-based approach that begins in the pre-hospital environment and continues through the ED into the post-ED setting with coordinated communication between social work, nursing, physicians, and law enforcement. Some hospitals have established “Vulnerable Elder Protection Teams” to standardize and coordinate the detection, comprehensive evaluation, and treatment for potential victims of elder abuse. ED elder abuse experts recommend simplifying data collection forms that include photographic evidence of visible injuries as well as documented and coordinated communication with radiologists when common injury patterns appear.
 
 ## FALLS
@@ -126,7 +130,7 @@ Individuals over age 65 comprise one-fourth of trauma admissions with ground-lev
 
 ![Figure 15-4](hazzard8e_ch15_figure-15-4_p214.webp)
 
-*Figure 15-4, printed p. 214.*
+*Figure 15-4, printed p. 214.* *[sic — the 'Suspect elder abuse?' box prints 'and day observations you have made' as a typesetting misprint for 'and any observations you have made']*
 
 However, another academic ED protocol that incorporated physical therapy and pharmacy to formulate a brief and individualized intervention during a visit for a fall reduced both overall and fall-related revisits at 6 months. Feasible approaches for ED initiated secondary falls prevention undoubtedly require a local champion, transdisciplinary coordination, and accessible resources to promote patient cooperation (Figure 15-6).
 
@@ -140,7 +144,7 @@ As the proportion of older adults presenting to EDs increases in coming decades,
 
 ![Figure 15-5](hazzard8e_ch15_figure-15-5_p215.webp)
 
-*Figure 15-5, printed p. 215.*
+*Figure 15-5, printed p. 215.* *[sic — Figure 15-5C's caption prints '(B) spinal cord stenosis and cervical spine degenerative disc disease = spinal cord contusion (anterior cord syndrome)'; hyperextension injury in preexisting degenerative cervical canal stenosis classically produces central cord syndrome (disproportionate upper > lower extremity weakness; Harrison 22e, p. 3564), not anterior cord syndrome; in Figure 15-5A's caption, label (Q) (wall lamp/lighting in the drawing) was also skipped]*
 
 <a id="p216"></a>**[p. 216]**
 
@@ -156,13 +160,15 @@ As the proportion of older adults presenting to EDs increases in coming decades,
 
 ![Table 15-4](hazzard8e_ch15_table-15-4_p217.webp)
 
-*Table 15-4, printed p. 217.*
+*Table 15-4, printed p. 217.* *[sic — Table 15-4 lists Clinical Frailty Scale as 'Year Derived: 2020'; the CFS was originally derived by Rockwood et al. in 2005 (CMAJ; 7-point, later 9-point, updated to CFS 2.0 in 2020), while '2020' and 'English, German' reflect the Swiss ED validation study by Kaeppeli et al., Ann Emerg Med 2020 (N = 2,393; frailty ≥ 5; AUC 0.81 for 30-day mortality, 0.72 for hospitalization, 0.69 for ICU admission)]*
 
 Frailty is an increased vulnerability to incomplete homeostasis after a physiological stressor. While early constructs of frailty failed to identify ED older adults at increased risk of preventable short-term adverse outcomes to the same extent as the instruments described in Table 15-4, the Clinical Frailty Scale appears to be a feasible, accurate, and reliable instrument to predict 30-day mortality. Whether the Clinical Frailty Scale can stratify older adults into higher or lower risk of return visits or functional decline, or if such identification can be linked to interventions that alter that trajectory, remains to be determined.
 
 ## MEDICATION SAFETY
 
 The ACEP Geriatric Emergency Department Guidelines and emergency medicine resident core curriculum both emphasize the importance of identifying and deprescribing high-risk medications primarily guided by Beers Criteria. However, Beers Criteria generally apply to the longer duration prescriptions provided in long-term care or outpatient clinic settings. The short time frame prescriptions commonly provided in the ED may represent a unique risk–benefit profile that remains relatively untested. Therefore, Beers Criteria are not unquestionably accepted as an indication of high-risk medications by ED teams.
+
+> Current practice (not the book): The AGS Beers Criteria were updated in 2023 (replacing the 2019 edition cited in this volume) and paired with AGS 2025 clinical alternatives to Beers-listed medications — AGS Beers Criteria, 2023; AGS Alternatives, 2025.
 
 <a id="p218"></a>**[p. 218]**
 
