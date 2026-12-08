@@ -9,8 +9,10 @@ import unicodedata
 
 if __package__:
     from .generate_question_data import clean_question
+    from .build_exam_references import compute_exam_shares
 else:
     from generate_question_data import clean_question
+    from build_exam_references import compute_exam_shares
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -22,18 +24,7 @@ def _normalize_search(value):
     return " ".join(cleaned.split())
 
 
-def _extract_cram_key_numbers(src, manifest, evidence):
-    years = sorted({q["sitting"][:4] for q in evidence["questions"].values()}, reverse=True)
-
-    def exam_yield_key(chapter):
-        ids = set(evidence["study"].get(chapter, {}).get("ids", []))
-        per_year = Counter(evidence["questions"][ident]["sitting"][:4] for ident in ids if ident in evidence["questions"])
-        return (-len(ids), *(-per_year[year] for year in years), int(chapter))
-
-    yield_order = sorted(
-        (str(item["number"]) for item in manifest["chapters"] if item.get("kind") == "chapter" and str(item["number"]).isdigit()),
-        key=exam_yield_key,
-    )
+def _extract_cram_key_numbers(src, manifest, evidence, yield_order):
     titles = {str(c["number"]): c["title"] for c in manifest["chapters"] if c.get("kind") == "chapter"}
     studies = {str(c["number"]): c["file"] for c in manifest["chapters"] if c.get("kind") == "study"}
     cram_rows = []
@@ -186,8 +177,9 @@ def generate(out, paths):
     collections = json.loads((src / "data/mcq/collections.json").read_text(encoding="utf-8"))
     assignments = json.loads((src / "data/mcq/reader-chapters.json").read_bytes())
     manifest = json.loads((src / "manifest.json").read_text(encoding="utf-8"))
+    exam_shares, exam_share_order, exam_yield_order = compute_exam_shares(manifest, evidence, collections)
     cram_file = "data/cram-key-numbers.json"
-    cram_rows = _extract_cram_key_numbers(src, manifest, evidence)
+    cram_rows = _extract_cram_key_numbers(src, manifest, evidence, exam_yield_order)
     (out / cram_file).write_text(json.dumps(cram_rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     paths.add(cram_file)
     memory_aids = json.loads((src / "data/memory-aids.json").read_text(encoding="utf-8")).get("chapters", {})
@@ -253,6 +245,8 @@ def generate(out, paths):
     compact["topics"] = json.loads((src / "data/mcq/topics.json").read_bytes())
     compact["toc"] = json.loads((src / "data/mcq/hazzard8e-toc.json").read_bytes())["chapters"]
     compact["studyIds"] = list(evidence["study"])
+    compact["examShares"] = exam_shares
+    compact["examShareOrder"] = exam_share_order
     compact["studyPassages"] = _extract_study_passages(src, manifest, compact["toc"], memory_aids, positions)
     compact["articles"] = [positions[k] for k in collections["suppliedArticles"]["ids"] if k in positions]
     # Share the official sitting directory with the chooser. Question bodies are

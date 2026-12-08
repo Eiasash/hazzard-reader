@@ -747,7 +747,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v534</small>
+  <small id="settingsVersion">Version v536</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -845,12 +845,12 @@ function routeFetch(url){const early=window.HazzardEarlyFetch?.get(url);window.H
 const manifestRequest=(window.HazzardEarlyFetch?.get('manifest.json')||fetch('manifest.json',{cache:'no-store'})).then(r=>{
   if(!r.ok)throw Error('Chapter list unavailable');
   return r.json();
-}).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,order:m.examYieldOrder||[],loaded:true})).catch(()=>({chapters:[],order:[],loaded:false}));
+}).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,order:m.examYieldOrder||[],shareOrder:m.examShareOrder||m.examYieldOrder||[],examShares:m.examShares||{},loaded:true})).catch(()=>({chapters:[],order:[],shareOrder:[],examShares:{},loaded:false}));
 await HazzardStorage.ready;
 const PLACE_KEY='hazzard-place-v1',BOOKMARK_KEY='hazzard-bookmarks-v1',READING_KEY='hazzard-reading-progress-v1';
 const homeReadingKeys={reading:READING_KEY,place:PLACE_KEY,bookmarks:BOOKMARK_KEY};
 const manifestData=await manifestRequest;
-const examYieldRank=new Map(manifestData.order.map((chapter,index)=>[chapter,index]));
+const examYieldRank=new Map(manifestData.shareOrder.map((chapter,index)=>[chapter,index]));
 const tabDestinations={chapters:['library',null],notebook:['desk','notebook'],settings:['desk','tools'],flashcards:['desk','flashcards']};
 let requestedChapter=launchParams.get('chapter'),currentMode='read',opensOnHome=false;
 const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
@@ -1040,34 +1040,21 @@ async function sortChapterRows(){
         if((p?.read||p?.ratio>0)&&!recent.has(chapter))recent.set(chapter,0);
       }
     }
-    const asked=new Map();
-    if(mode==='yield'){
-      if(!examYieldRank.size)throw Error('Exam counts unavailable');
-      try{
-        const {evidence,law,articles}=await HazzardStudyHome.libraryStats();
-        for(const [id,ids] of [['law',law],['articles',articles||[]]]){
-          asked.set(id,[...new Set(ids.map(HazzardMCQ.currentId))].filter(q=>evidence.questions[q]).length);
-        }
-        for(const row of rows){
-          const id=row.dataset.chapterRow;
-          if(!asked.has(id))asked.set(id,HazzardEvidence.counts(evidence,id).reduce((sum,[,n])=>sum+n,0));
-        }
-      }catch{asked.clear();}
-    }
+    if(mode==='yield'&&!examYieldRank.size)throw Error('Exam counts unavailable');
     if(ticket!==sortTicket)return;
     const titles=new Map(orderedChapters.map(c=>[String(c.number),c.title.replace(/^(the|an|a)\s+/i,'')]));
-    const numeric=id=>/^\d+$/.test(id),ranked=id=>numeric(id)||asked.has(id);
+    const numeric=id=>/^\d+$/.test(id);
     rows.sort((a,b)=>{
       const x=a.dataset.chapterRow,y=b.dataset.chapterRow;
       if(mode==='recent'){const delta=(recent.get(y)??-1)-(recent.get(x)??-1);if(delta)return delta;}
       // Chapters off the 2026 syllabus come last, as in Weakest chapters.
-      if(mode==='yield'){const off=Number(excludedSyllabusChapters.has(x))-Number(excludedSyllabusChapters.has(y));if(off)return off;}
-      if(mode==='yield'&&ranked(x)&&ranked(y)&&(!numeric(x)||!numeric(y))){
-        return (asked.get(y)??0)-(asked.get(x)??0)||(numeric(x)?-1:numeric(y)?1:x.localeCompare(y));
+      if(mode==='yield'){
+        const off=Number(excludedSyllabusChapters.has(x))-Number(excludedSyllabusChapters.has(y));
+        if(off)return off;
+        return (examYieldRank.get(x)??9999)-(examYieldRank.get(y)??9999)||x.localeCompare(y,'en',{numeric:true});
       }
       if(!numeric(x)||!numeric(y))return numeric(x)?-1:numeric(y)?1:nonNumericRank(x)-nonNumericRank(y)||x.localeCompare(y);
       if(mode==='title')return titles.get(x).localeCompare(titles.get(y),'en',{sensitivity:'base'})||Number(x)-Number(y);
-      if(mode==='yield')return (examYieldRank.get(x)??9999)-(examYieldRank.get(y)??9999)||Number(x)-Number(y);
       return Number(x)-Number(y);
     });
     $('#chapterRows').append(...rows);
@@ -5258,12 +5245,12 @@ async function refreshLibraryMarks(){
 
   }
   try{
-    const {stats,evidence,law,articles}=await HazzardStudyHome.libraryStats();
-    const model=HazzardStats.model(stats),weak=chapterSort==='weak',scores=new Map();
+    const {stats,evidence,law,articles,examShares,examShareOrder}=await HazzardStudyHome.libraryStats();
+    const model=HazzardStats.model(stats),weak=chapterSort==='weak',weakItems=[];
     $('#library').toggleAttribute('data-weakest',weak);
     if(weak){
       $('#chapterSortStatus').hidden=false;
-      $('#chapterSortStatus').textContent=model.ready?'Ranked by Asked × first-try miss rate. Untried chapters rank by Asked.':'Question history unavailable.';
+      $('#chapterSortStatus').textContent=model.ready?'Chapters with 5+ answers first by weakness and exam share; untried chapters follow by share of past exam questions (2023–26 cited pages, 2020–22 chapter label), highest first; off-syllabus chapters last.':'Question history unavailable.';
     }
     for(const row of rows){
       const key=row.dataset.chapterRow;
@@ -5277,7 +5264,7 @@ async function refreshLibraryMarks(){
       row.querySelector('.weak-actions')?.remove();
       if(weak){
         status.textContent=model.ready?'Asked '+entries.length+' · '+measured.answered+' tried · '+(firstTry.enough?firstTry.percent+'% first try':measured.answered?'too few answers':'— first try')+' · '+measured.missedIds.length+' missed':'Question history unavailable';
-        scores.set(row,entries.length*(measured.answered?measured.missedIds.length/measured.answered:1));
+        weakItems.push({row,id:key,answered:measured.answered,clean:measured.clean});
         // The row opens the Summary; Practice missed is a small link on the stats line, only when something was missed.
         if(model.ready&&measured.missedIds.length){
           const retry=notebookElement('button','weak-actions','Practice missed');
@@ -5298,10 +5285,10 @@ async function refreshLibraryMarks(){
       exams.hidden=!entries.length;
     }
     if(weak&&model.ready){
-      // Chapters off the 2026 syllabus come last, after the untried ones.
-      const offSyllabus=row=>Number(excludedSyllabusChapters.has(row.dataset.chapterRow));
-      rows.sort((a,b)=>offSyllabus(a)-offSyllabus(b)||scores.get(b)-scores.get(a)||a.dataset.chapterRow.localeCompare(b.dataset.chapterRow,'en',{numeric:true}));
-      $('#chapterRows').append(...rows);
+      const shares=examShares&&Object.keys(examShares).length?examShares:manifestData.examShares;
+      const shareOrder=examShareOrder?.length?examShareOrder:manifestData.shareOrder;
+      const ordered=HazzardStats.rankChapters(weakItems,shares,shareOrder);
+      $('#chapterRows').append(...ordered.map(x=>x.row));
     }
   }catch{for(const row of rows)row.querySelector('.library-status').textContent='Question history unavailable';}
 }
@@ -6994,7 +6981,10 @@ async function landAtRoute(url,state,back,snap=null){
     if(t){
       if(chapterInfo().contains(t))showChapterInfo();
       const exam=t.closest('.exam-links,.exam-count,.chapter-exam-membership');if(exam)exam.dataset.examDestination='';
-      if(examBack?.anchor===h&&examBack.expanded)exam?.querySelector('.exam-count-toggle[aria-expanded="false"]')?.click();
+      if(examBack?.anchor===h&&examBack.expanded){
+        for(let d=t.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;
+        exam?.querySelector('.exam-count-toggle[aria-expanded="false"]')?.click();
+      }
       setTimeout(()=>{
         if(examBack?.anchor===h && Number.isFinite(examBack.offset)){
           const offset=t.getBoundingClientRect().top-readerScroll.getBoundingClientRect().top;

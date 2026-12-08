@@ -245,16 +245,16 @@
     },
     "2485": {
       "accepted": [
+        2,
         3
       ],
       "source": {
-        "title": "IMA 2022-Jun Subspecialty official answer key",
-        "url": "https://ima-files.s3.amazonaws.com/644201_18e8912b-8b76-4dcf-9869-99a4e773e8d3.pdf",
-        "file": "2022-Jun official IMA key.pdf",
+        "title": "IMA 2022-Jun Basic official answer key after appeals",
+        "url": "https://ima-files.s3.amazonaws.com/639902_9a12e7aa-9876-40e1-bdea-0786dc417406.pdf",
+        "file": "2022/key_after_appeal.pdf",
         "readMethod": "rendered page images",
         "question": 25
-      },
-      "explanation": "Official IMA key: ד. IMA 2022-Jun Subspecialty official answer key, Q25. The conflicting bank explanation is hidden."
+      }
     },
     "3173": {
       "accepted": [
@@ -315,12 +315,13 @@
     },
     "2546": {
       "accepted": [
+        0,
         1
       ],
       "source": {
-        "title": "IMA 2022-Jun Subspecialty official answer key",
-        "url": "https://ima-files.s3.amazonaws.com/644201_18e8912b-8b76-4dcf-9869-99a4e773e8d3.pdf",
-        "file": "2022-Jun official IMA key.pdf",
+        "title": "IMA 2022-Jun Basic official answer key after appeals",
+        "url": "https://ima-files.s3.amazonaws.com/639902_9a12e7aa-9876-40e1-bdea-0786dc417406.pdf",
+        "file": "2022/key_after_appeal.pdf",
         "readMethod": "rendered page images",
         "question": 95
       }
