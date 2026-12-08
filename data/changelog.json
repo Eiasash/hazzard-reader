@@ -2,10 +2,31 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v545",
+      "version": "v548",
       "date": "2026-12-08",
       "changes": [
         "Study pages (v2), full Cram panels, and practice explanations: Age-Friendly Care, Geriatrics Around the World, The Patient Perspective, Surgical Quality and Outcomes, and Managing the Care of Patients with Multiple Chronic Conditions"
+      ]
+    },
+    {
+      "version": "v547",
+      "date": "2026-12-08",
+      "changes": [
+        "Study flow rewrite, 15 recall checks, and updated Cram panels for Syncope and Dizziness, Back Pain and Spinal Stenosis, Influenza, COVID-19, and Other Respiratory Viruses, Cancer and Aging: General Principles, and Aging of the Kidney"
+      ]
+    },
+    {
+      "version": "v546",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages (v2 format), Key numbers, and full Cram panels updated for Chapters 81 (COPD), 97 (Non-Thyroid Endocrine), 80 (Respiratory Aging and IPF), 79 (Hypertension), and 31 (Disorders of Swallowing)"
+      ]
+    },
+    {
+      "version": "v545",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages and Cram updated to v2: Institutional Long-Term and Post-Acute Care (ch 16), Value-Based Care (ch 19), Social Workers (ch 20), Integrative Medicine (ch 24), Chronic Disease Self-Management (ch 25), The Aging Brain (ch 56), and Hepatic, Pancreatic, and Biliary Diseases (ch 86)"
       ]
     },
     {
