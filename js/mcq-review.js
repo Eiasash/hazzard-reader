@@ -111,7 +111,7 @@ window.HazzardReview = (() => {
     const past = new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id)));
     return catalogDue(all, now).filter(id=>past.has(id));
   }
-  function dailySize(){try{return read().settings.size;}catch{return 30;}}
+  function dailySize(){try{const s=read().settings;return s.at>0?s.size:15;}catch{return 15;}}
   function cleanBatchAnswers(ids, rawAnswers){
     const idSet=new Set(ids),out={};
     for(const [rawId,a] of Object.entries(rawAnswers||{})){

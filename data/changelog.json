@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v554",
+      "date": "2026-12-08",
+      "changes": [
+        "Start today daily session (due reviews plus untried past-paper questions by exam yield) and Weak concepts mistake cards"
+      ]
+    },
+    {
       "version": "v553",
       "date": "2026-12-08",
       "changes": [
