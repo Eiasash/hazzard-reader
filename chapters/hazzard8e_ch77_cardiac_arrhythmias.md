@@ -40,7 +40,7 @@ Orthostatic hypotension (OH) is a common cause of syncope in the geriatric popul
 
 <a id="p1194"></a>**[p. 1194]**
 
-polypharmacy (diuretics and vasodilators), place older patients at risk of volume depletion. Underlying autonomic insufficiency such as autonomic neuropathy, diabetic neuropathy, amyloidosis, or neurologic disorders like Parkinson disease (Shy-Drager Syndrome) should be considered in older patients presenting with recurrent orthostatic syncope. Postprandial syncope is a subtype of orthostatic syncope occurring within 30 to 90 minutes of food consumption resulting from pooling of blood in splanchnic circulation. Treatments include withdrawing offending medications, liberalization of salt and fluid intake, slowly rising from a supine position, avoidance of prolonged standing, wearing compression stockings and physical countermeasures like crossing legs when standing. Pharmacologic therapy includes midodrine or fludrocortisone to improve hypotension. Small and frequent meals as well as cold water ingestion are recommended to alleviate postprandial syncope and octreotide may be beneficial to those with recurrent postprandial syncope. These treatment options need to be individualized due to the frequent presence of comorbid conditions in older patients.
+polypharmacy (diuretics and vasodilators), place older patients at risk of volume depletion. Underlying autonomic insufficiency such as autonomic neuropathy, diabetic neuropathy, amyloidosis, or neurologic disorders like Parkinson disease (Shy-Drager Syndrome)  *[sic — Shy-Drager syndrome is the former name of multiple system atrophy, a separate autonomic synucleinopathy, not Parkinson disease (Harrison 22e, p. 159).]* should be considered in older patients presenting with recurrent orthostatic syncope. Postprandial syncope is a subtype of orthostatic syncope occurring within 30 to 90 minutes of food consumption resulting from pooling of blood in splanchnic circulation. Treatments include withdrawing offending medications, liberalization of salt and fluid intake, slowly rising from a supine position, avoidance of prolonged standing, wearing compression stockings and physical countermeasures like crossing legs when standing. Pharmacologic therapy includes midodrine or fludrocortisone to improve hypotension. Small and frequent meals as well as cold water ingestion are recommended to alleviate postprandial syncope and octreotide may be beneficial to those with recurrent postprandial syncope. These treatment options need to be individualized due to the frequent presence of comorbid conditions in older patients.
 
 ### Neurocardiogenic Syncope (Vasovagal Syncope or VVS)
 
@@ -157,6 +157,8 @@ Other physiologic pacing methodology is evolving such as HIS bundle pacing (HBP)
 
 ![Table 77-4](hazzard8e_ch77_table77-4_p1199.webp)
 
+> *[sic — Table 77-4 restricts pacing to "symptomatic" Mobitz II, high-grade or third-degree AVB; the 2018 ACC/AHA/HRS guideline it summarizes recommends permanent pacing for these blocks regardless of symptoms (Harrison 22e, p. 1930).]*
+
 <details><summary>View printed Table 77-5</summary>
 
 ![Table 77-5](hazzard8e_ch77_table77-5_p1199.webp)
@@ -221,13 +223,19 @@ older population has higher prevalence of comorbidities in addition to higher st
 
 In the older population, neither rate nor rhythm control strategies by pharmacologic therapy was proven to be superior based on several studies including the AFFIRM (Atrial Fibrillation Follow-up Investigation of Rhythm Management) trial. Rate control appears safer with same efficacy to rhythm control in older patients especially if they are asymptomatic or only mildly symptomatic. Long-term rhythm control relies on antiarrhythmic drugs (AAD) or catheter ablation (CA). However, AAD are associated with increased incidence of adverse events in older patients due to variable pharmacokinetics, pharmacodynamics, drug interactions from polypharmacy, and impaired renal or hepatic function. In the AFFIRM study, subgroup analysis of population older than 70 years showed that AAD therapy was associated with higher all-cause mortality. Rate control is generally preferred in older patients with mild or no symptoms. Rhythm control is preferred in older patients with symptoms associated with AF.
 
+> Current practice (not the book): early rhythm control (within 1 year of diagnosis) reduced cardiovascular events compared with standard rate control in a randomized trial, and rhythm control is favoured more in younger patients than in sedentary or elderly ones — Harrison 22e, p. 1951; ACC/AHA/ACCP/HRS AF guideline, 2023.
+
 ### Rate Control
 
 β-Blockers (BB) and non-dihydropyridine calcium channel blockers (CCB) slow down the AV nodal conduction and are first-line agents for rate control. The optimal heart rate goal is between 80 and 110 bpm in the absence of significant symptoms such as palpitations, shortness of breath, lightheadedness, chest discomfort, or signs of HF. Although less effective, digoxin can also be considered for rate control, but caution must be taken due to narrowed therapeutic index, especially in the setting of unstable renal function. Rapid up-titration or use of higher doses of BB and CCB can be associated with adverse events related to hypotension, attenuation of baroreceptor reflex, impaired conduction, or autonomic function. CCB are related to higher mortality in patients with LVEF less than 40%. In patients with severe symptoms and in whom drug therapy fails for rate control, ablation of the AVN followed by implantation of PPM are effective for controlling ventricular rate. Although ablation of the AVN does not eliminate AF or the need for anticoagulation, it relieves symptoms and improves QOL, exercise tolerance, and LVEF in patients with tachycardia-induced cardiomyopathy. Biventricular pacing after AVN ablation is associated with improved 6-minute walk distance compared with conventional RV apex pacing in patients with preexisting HF symptoms.
 
+> Current practice (not the book): lenient rate control aims at a resting heart rate below 110 bpm (stricter if symptoms persist), with no lower limit of 80; verapamil and diltiazem are used only when LVEF is above 40%; digoxin is not a first-line drug, is kept at 0.125 mg/day or less, and when levels are measured they are kept below 1.2 ng/mL — ESC AF guideline, 2024; ACC/AHA/ACCP/HRS AF guideline, 2023; AGS Beers Criteria, 2023.
+
 ### Rhythm Control
 
 Rate control alone may be insufficient to alleviate symptoms in some older patients. In those select patients, restoration of sinus rhythm can be beneficial. Approaches to rhythm control includes AAD therapy, catheter ablation (CA), surgical ablation, and direct current electrical cardioversion (DCCV). In the acute setting, the efficacy of intravenous and oral AAD is highly variable, ranging from 30% to 75%. Efficacy also varies with the age of the patient, duration of the arrhythmia, underlying LVEF, and left atrial size. External DCCV can restore sinus rhythm in 75% to 90% of patients with AF. For maintenance of sinus rhythm in patients with recurrent AF, consideration for AAD can be given. AAD therapy for rhythm control is summarized in **Table 77-6** .
+
+> Current practice (not the book): flecainide and propafenone should not be given after MI or with significant structural heart disease including HFrEF (LVEF ≤40%); dronedarone should not be given in NYHA class III–IV HF or after an episode of decompensated HF in the past 4 weeks; dofetilide or amiodarone is reasonable in HFrEF — ACC/AHA/ACCP/HRS AF guideline, 2023.
 
 ### Role of Ablation
 
@@ -239,13 +247,19 @@ It has been shown in multiple randomized controlled trials that catheter ablatio
 
 of catheter ablation to reduce risk of stroke, especially in patients with high CHA2DS2-VASc score.
 
+> Current practice (not the book): catheter ablation is useful as first-line therapy in selected patients (generally younger, with few comorbidities) with symptomatic paroxysmal AF, and beneficial in appropriate patients with AF and HFrEF on guideline-directed therapy to improve symptoms, quality of life, ventricular function and cardiovascular outcomes — ACC/AHA/ACCP/HRS AF guideline, 2023.
+
 Cox maze procedure is another strategy of AF ablation that can be considered in patient with symptomatic AF undergoing cardiac surgery. The standalone surgical ablation with minimally invasive techniques is rapidly evolving. Limited data suggest it is reasonable for patients with persistent or long-standing persistent AF and paroxysmal AF who have failed one or more attempts of catheter ablation.
 
 ### Stroke Prevention
 
 The risk of stroke is five times higher in patients with AF. Anticoagulant therapy reduces stroke risk and mortality associated with AF. Although older patients are more vulnerable to stroke, less than two-thirds of octogenarians with AF are anticoagulated. One of the challenges is to maintain INR within the therapeutic range. The need for anticoagulation is determined by the validated CHA2DS2-VASc score ( **Table 77-7A** ). Risk of bleeding on anticoagulation is commonly assessed by the HAS-BLED score with a 0–2 score reflecting low, and a 3–9 score high risk ( **Table 77-7B** ). Advanced age is a major risk factor for stroke and for bleeding. Although stroke and bleeding risk coexist, benefits of anticoagulation outweigh bleeding risk in most scenarios. Before initiation of anticoagulation, a thorough assessment of frailty, cognitive function, life expectancy, polypharmacy/drug interaction, nutritional assessment, liver function, and renal function is warranted to ensure individualized optimal approach.
 
+> Current practice (not the book): the ESC 2024 guideline uses CHA2DS2-VA (no sex point, maximum 8), recommending oral anticoagulation at 2 or more and considering it at 1; the 2023 ACC/AHA/ACCP/HRS guideline keeps CHA2DS2-VASc (anticoagulation recommended at 2 or more in men and 3 or more in women, reasonable at 1 in men and 2 in women) — ESC AF guideline, 2024; ACC/AHA/ACCP/HRS AF guideline, 2023.
+
 The available anticoagulation drugs include vitamin K antagonist (warfarin) and direct oral anticoagulants (DOACs). DOACs include factor Xa inhibitors (apixaban, rivaroxaban, edoxaban) and direct thrombin inhibitor (dabigatran). The disadvantages of warfarin therapy include the need for monitoring INR, narrow therapeutic range, interaction with different food and medications especially in the setting of polypharmacy in older patients, and there is increased tendency for unintentional overdose due to inter- or intraindividual variability in pharmacokinetics and pharmacodynamics. There have been four randomized <mark>controlled trials comparing DOACs with warfarin.</mark> Patients 75 years or older represent almost 40% of the population in these trials. There was consistent evidence of at least noninferiority for the combined endpoint of stroke or systemic embolism and superior safety profile with less intracranial bleeding risk compared to warfarin. DOACs are recommended as first-line therapy for stroke prevention in eligible patients with AF. <span id="ch77-beers-anticoagulant" data-practice-ids="mcq-102e4ab82b9fd8d644e4dbbb" data-reader-metadata="exam"></span>For patients 75 years or older, there is <mark>lower risk</mark> of major bleeding especially with apixaban and edoxaban. However, full-dose dabigatran and rivaroxaban are significantly associated with an increased risk of gastrointestinal (GI) bleeding. A proton pump inhibitor is recommended when these two DOACs are used.
+
+> Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding rivaroxaban for long-term treatment of AF in favour of safer alternatives, particularly apixaban, and using dabigatran with caution; gastroprotection is individualized to the patient's overall bleeding risk — AGS Beers Criteria, 2023; ESC AF guideline, 2024.
 
 ![Table 77-7](hazzard8e_ch77_table77-7_p1202.webp)
 
@@ -256,11 +270,19 @@ A bleeding risk assessment using the HAS-BLED score has been shown to be clinica
 <a id="p1203"></a>**[p. 1203]**
 used in patients with Child-Pugh class C cirrhosis (Child-Pugh class B for rivaroxaban due to a more than a twofold increase in drug exposure). In patients with severe thrombocytopenia (< 50000/μL), the anticoagulation should be individualized and closely monitored given the lack of evidence from trials.
 
+> Current practice (not the book): bleeding-risk scores are not used to decide whether to start or stop oral anticoagulation; a HAS-BLED score of 3 or more prompts correction of modifiable bleeding risks and earlier, more frequent review — ESC AF guideline, 2024.
+
 For those who have indication for anticoagulation but has contraindication for chronic anticoagulation but are able to tolerate short-term warfarin therapy, the percutaneously inserted left atrial appendage (LAA) occlusion device, the Watchman device, has been approved by FDA. Anticoagulation with warfarin to target INR between 2 and 3 is indicated for 45 days after the Watchman implantation and then discontinued if complete closure of LAA is confirmed by transesophageal echocardiogram (TEE). After warfarin, aspirin and clopidogrel are recommended for 6 months followed by long-term aspirin. For those with high bleeding risk, clopidogrel can be used for 6 months along with long-term aspirin therapy without oral anticoagulation. The surgical LAA amputation can also be considered for patients with AF undergoing cardiac surgeries.
+
+> Current practice (not the book): percutaneous left atrial appendage occlusion is reasonable in nonvalvular AF with a contraindication to long-term oral anticoagulation due to a nonreversible cause — ACC/AHA/ACCP/HRS AF guideline, 2023.
 
 The synopsis of recommendations for stroke prevention in AF is described in **Table 77-8** and summary of DOACs can be found in **Table 77-9** .
 
+> Current practice (not the book): the 2023 ACC/AHA/ACCP/HRS guideline (Table 19) also lists rivaroxaban 15 mg once daily at a CrCl below 15 mL/min or on dialysis, a dose not studied in the pivotal trials, and limited experience shows safety and efficacy of apixaban and rivaroxaban in chronic hemodialysis — ACC/AHA/ACCP/HRS AF guideline, 2023; Harrison 22e, p. 1951.
+
 > *[sic — Table 77-8 lists apixaban dose reduction under serum creatinine ≥ 1.5 mg/dL alone; the book's own Table 77-9, p. 1205, reduces apixaban to 2.5 mg twice daily only with at least two of age ≥ 80, low body weight and serum creatinine ≥ 1.5 mg/dL. Table 77-9 prints the weight criterion as '< 60 kg'; Harrison 22e Table 258-2 (p. 1951) and the 2024 ESC AF guideline (Table 11) give ≤ 60 kg.]*
+
+> *[sic — Table 77-8 also gives rivaroxaban reduction at CrCl ≤ 50 mL/min and edoxaban at 15 to 50 mL/min, while Table 77-9 prints 30–49 and 30–50 mL/min; the 2023 ACC/AHA/ACCP/HRS AF guideline (Table 19) and the US labels use 15–50 mL/min for edoxaban and 50 mL/min or less for rivaroxaban; Harrison 22e Table 258-2 and the 2024 ESC AF guideline (Table 11) give rivaroxaban 15–49 mL/min.]*
 
 ![Table 77-8](hazzard8e_ch77_table77-8_p1203.webp)
 
@@ -276,11 +298,15 @@ The cause of embolic stroke may not be apparent in approximately 30% of patients
 
 Older patients without a history of AF frequently have implanted cardiac devices such as a pacemaker or defibrillator with capabilities of continuous rhythm monitoring. Some patients have device detected intermittent atrial high-rate events (AHREs) with or without symptoms. Most devices detect AHREs when atrial rates exceed 180 to 190 bpm. An association between increased risk of stroke or systemic embolism and AHREs has been consistently observed. AHREs lasting a minimum of 5 to 6 minutes have been associated with an increased risk of ischemic stroke, cardiovascular events, and death. AHREs should prompt a careful review of the documented electrograms to confirm AF or to consider additional ambulatory monitoring if the data from the implanted device are equivocal. The data on the correlation between the risk of thromboembolic complications and AF burden (frequency, duration, and pattern) continue to evolve rapidly. At this time it is generally recommended that anticoagulation therapy should be considered when AF is confirmed in patients with AHRE greater than 6 minutes and CHA2DS2-VASc > 2 or > 24 hours with CHA2DS2-VASc > 1 after goals and risks of long-term anticoagulation are reviewed with the patient.
 
+> Current practice (not the book): in subclinical AF lasting 6 minutes to 24 hours, apixaban has been shown to decrease stroke or systemic embolism but to increase major bleeding — Harrison 22e, p. 1950.
+
 <a id="p1204"></a>**[p. 1204]**
 
 ![Table 77-9](hazzard8e_ch77_table77-9_p1204.webp)
 
 > *Table 77-9 (printed p. 1204). Note: column header prints "RTC" [sic - RCT]; dabigatran 150 mg prints "1.115%" [sic - 1.11% in RE-LY].*
+
+> Current practice (not the book): dabigatran 110 mg twice daily is the non-US (European) regimen; the US label gives 75 mg twice daily at a CrCl of 15–30 mL/min — ACC/AHA/ACCP/HRS AF guideline, 2023 (Table 19).
 
 <a id="p1205"></a>**[p. 1205]**
 
@@ -289,6 +315,8 @@ Older patients without a history of AF frequently have implanted cardiac devices
 ![Table 77-9](hazzard8e_ch77_table77-9_p1205.webp)
 
 > *Table 77-9 (continued, printed p. 1205). Note: table prints "Endoxaban" [sic - Edoxaban] and, under Apixaban major bleeding, "2.13% vs 2.09% per year" [sic - 3.09% per year in ARISTOTLE, consistent with HR 0.69 / 31% reduction].*
+
+> Current practice (not the book): US commercial sales of andexanet alfa (Andexxa) ended on 22 December 2025 — FDA safety communication, 2025.
 
 <a id="p1206"></a>**[p. 1206]**
 ### Atrial Flutter
@@ -312,6 +340,8 @@ Indications for implantation of an ICD for primary SCD prevention include: (1) i
 <a id="p1207"></a>**[p. 1207]**
 
 comparing AAD therapy to ICD have demonstrated the usefulness of ICD in reducing the risk of SCD and total mortality for both primary and secondary prevention in selected populations.
+
+> Current practice (not the book): the 2017 AHA/ACC/HRS guideline uses at least 40 days after MI and at least 90 days after revascularization, an LVEF of 30% or less for NYHA class I, and expects meaningful survival of more than 1 year — ACC VA/SCD guideline tool, 2018.
 
 Advanced age alone should not be a sole limiting factor for ICD implantation. However, data on survival benefit are limited from ICD trials in octogenarians and nonagenarians—the very old patient population. Individualized and shared decision with very old patients is important based on patient’s preference, functional capacity, cognitive function, and underlying comorbidities.
 
