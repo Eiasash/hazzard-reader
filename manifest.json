@@ -416,7 +416,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/81s.json",
-      "textLayout": "data/chapter-layout/81s.json"
+      "textLayout": "data/chapter-layout/81s.json",
+      "drillCount": 15
     },
     {
       "number": "97s",
@@ -425,7 +426,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/97s.json",
-      "drillCount": 7,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/97s.json"
     },
     {
@@ -815,7 +816,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/31s.json",
-      "textLayout": "data/chapter-layout/31s.json"
+      "textLayout": "data/chapter-layout/31s.json",
+      "drillCount": 15
     },
     {
       "number": "85s",
@@ -948,7 +950,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/80s.json",
-      "textLayout": "data/chapter-layout/80s.json"
+      "textLayout": "data/chapter-layout/80s.json",
+      "drillCount": 15
     },
     {
       "number": "96",
@@ -1318,7 +1321,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/79s.json",
-      "textLayout": "data/chapter-layout/79s.json"
+      "textLayout": "data/chapter-layout/79s.json",
+      "drillCount": 15
     },
     {
       "number": "94",
