@@ -246,7 +246,7 @@ A deprescribing decision that removes gastroprotection while the patient continu
 
 **PPI schemes for gastric disease** (Figure 85-19, p1331). For H. pylori eradication, a PPI with antimicrobials for 7–14 days; for a non-H. pylori ulcer, a standard dose for 4–8 weeks; for stress-ulcer prophylaxis, a standard IV dose during the intensive care stay; for peptic ulcer bleeding, an 80 mg IV bolus of an injectable PPI followed by 8 mg per hour for 72 hours. For drug-related damage, start a standard or half-dose PPI with the very first NSAID dose for prevention and continue it long term; treat NSAID lesions with a standard dose for 8 weeks; give antiplatelet users a standard or half-dose PPI long term from the first dose. **Steroids alone need no gastroprotection unless combined with NSAIDs, and anticoagulants alone none unless combined with antiplatelet therapy.**
 
-> Current practice (not the book): Stress-ulcer prophylaxis with a PPI is suggested only for critically ill patients at high risk of bleeding (at least 4%), such as mechanical ventilation without enteral nutrition, cirrhosis or portal hypertension, platelets below 50 × 10⁹/L or an international normalized ratio above 1.5 — Harrison 22e, p. 318.
+> Current practice (not the book): Stress-ulcer prophylaxis with a PPI is suggested for critically ill patients at high risk of bleeding (4% or more), such as mechanical ventilation without enteral nutrition, cirrhosis or portal hypertension, platelets below 50 × 10⁹/L or an international normalized ratio above 1.5 — Harrison 22e, p. 318.
 
 ## Upper GI bleeding: causes, presentation and first assessment
 
