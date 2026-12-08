@@ -14950,7 +14950,7 @@
     "id": "ch103-study-8",
     "chapter": "103",
     "front": "How do the authors start duloxetine in an older adult?",
-    "back": "Start at 20 mg daily and increase slowly toward 60 mg over at least several weeks if tolerated. Monitor blood pressure and orthostatic symptoms. (p1647, p1649)",
+    "back": "Start at 20 mg daily and increase slowly toward 60 mg over at least several weeks if tolerated. Monitor blood pressure and orthostatic symptoms. Current practice (not the book): the label starts at 30 mg daily for 1 week, then 60 mg, and duloxetine is avoided when creatinine clearance is below 30 mL/min (Cymbalta label, 2023; AGS Beers Criteria, 2023). (p1647, p1649)",
     "questionIds": [],
     "recallKeys": [
       "103s:8"
@@ -14989,7 +14989,7 @@
     "id": "ch103-study-11",
     "chapter": "103",
     "front": "Why start a gabapentinoid cautiously?",
-    "back": "Sedation and dizziness can impair balance. Titrate gradually and consider renal function. (p1649, p1653)",
+    "back": "Sedation and dizziness can impair balance. Titrate gradually and consider renal function: current practice (not the book) reduces the gabapentin or pregabalin dose when creatinine clearance is below 60 mL/min and avoids combining either with an opioid (AGS Beers Criteria, 2023). (p1649, p1653)",
     "questionIds": [],
     "recallKeys": [
       "103s:11"
@@ -15704,7 +15704,7 @@
     "id": "ch69-study-1",
     "chapter": "69",
     "front": "What is the difference between fatigue and fatigability?",
-    "back": "Fatigue is the patient's symptom. Fatigability relates that symptom to a defined activity, such as a standardized walking task. (p1072–1073)",
+    "back": "Fatigue is the patient's symptom. Fatigability relates that symptom to a defined activity, such as how fatigued a person feels after a 5-minute treadmill test. (p1072–1073)",
     "questionIds": [],
     "recallKeys": [
       "69s:1"
@@ -15743,7 +15743,7 @@
     "id": "ch69-study-4",
     "chapter": "69",
     "front": "What limits enthusiasm for psychostimulants in fatigue?",
-    "back": "Trial results are inconsistent. Hypertension and tachycardia are important potential harms, especially with cardiovascular disease or arrhythmia. (p1073)",
+    "back": "Trial results are inconsistent, and some patients stop methylphenidate because of raised blood pressure and tachycardia; psychostimulants should not be used in older adults with known cardiovascular disease or arrhythmias. (Current practice: ASCO–SIO 2024 advises against routine psychostimulants for cancer-related fatigue.) (p1073)",
     "questionIds": [],
     "recallKeys": [
       "69s:4"
@@ -15834,7 +15834,7 @@
     "id": "ch69-study-11",
     "chapter": "69",
     "front": "What does refractory dyspnea mean in this discussion?",
-    "back": "Breathlessness that persists despite appropriate treatment directed at the underlying condition. (p1074)",
+    "back": "Breathlessness that persists at rest or on minimal exertion despite optimal treatment of the underlying chronic condition. (p1074)",
     "questionIds": [],
     "recallKeys": [
       "69s:11"
@@ -15860,7 +15860,7 @@
     "id": "ch69-study-13",
     "chapter": "69",
     "front": "Which findings suggest morphine metabolite accumulation in renal impairment?",
-    "back": "Myoclonus, hyperalgesia or allodynia may indicate neurotoxicity. (p1074)",
+    "back": "Myoclonus, hyperalgesia or allodynia may indicate neurotoxicity from morphine-3-glucuronide, which builds up in renal insufficiency. (p1074)",
     "questionIds": [],
     "recallKeys": [
       "69s:13"
@@ -17017,7 +17017,7 @@
     "id": "ch91-study-9",
     "chapter": "91",
     "front": "Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?",
-    "back": "Actionable drivers (EGFR, ALK, ROS1, RET, MET, NTRK, BRAF, plus KRAS G12C, HER2/ERBB2, EGFR exon 20) respond far better to matched oral targeted agents than to chemotherapy or immunotherapy, even at high PD-L1. In metastatic EGFR+ NSCLC, FLAURA showed first-line osimertinib prolonged PFS (18.9 vs 10.2 mo) and OS (38.6 vs 31.8 mo) with CNS activity; monitor for pneumonitis, cardiomyopathy, and QTc prolongation (and in resected IB–IIIA EGFR+ disease, ADAURA confirmed 5-year OS 85% vs 73% in II–IIIA) (p1425, p1427–1429).",
+    "back": "Actionable drivers (EGFR, ALK, ROS1, RET, MET, NTRK, BRAF, plus KRAS G12C, HER2/ERBB2, EGFR exon 20) respond far better to matched oral targeted agents than to chemotherapy or immunotherapy, even at high PD-L1. In metastatic EGFR+ NSCLC, FLAURA showed first-line osimertinib prolonged PFS (18.9 vs 10.2 mo) and OS (38.6 vs 31.8 mo) with CNS activity; monitor for pneumonitis, cardiomyopathy, and QTc prolongation (and in resected 7th-edition stage IB–IIIA EGFR+ disease, ADAURA confirmed 5-year OS 85% vs 73% in II–IIIA) (p1425, p1427–1429).",
     "questionIds": [],
     "recallKeys": [
       "91s:9"

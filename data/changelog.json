@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v530",
+      "version": "v531",
       "date": "2026-12-08",
       "changes": [
         "Explanations rewritten to teach: Mobility Assessment and Management, Low Vision: Assessment and Rehabilitation, Lung Cancer, and Palliative Care Across Care Settings"
+      ]
+    },
+    {
+      "version": "v530",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Elder Mistreatment; Principles of Geriatric Assessment; Management of Common Nonpain Symptoms; Fibromyalgia and Myofascial Pain Syndromes"
       ]
     },
     {
