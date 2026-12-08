@@ -312,6 +312,8 @@ window.HazzardStudyPage = (() => {
   function moveIsraelLast(copy){
     moveSectionsLast(copy,israelHeading);
     moveSectionsLast(copy,selfTestHeading);
+    // The Ham's Primary Care Geriatrics notes close the page; they are also last in the chapter file.
+    moveSectionsLast(copy,el=>el.matches('h2#hams-8e'));
   }
   // A moved block takes the line break that follows it, so the page text keeps a space between blocks.
   function withSpace(el){const n=el.nextSibling;return n&&n.nodeType===3&&!n.data.trim()?[el,n]:[el];}
@@ -737,7 +739,7 @@ window.HazzardStudyPage = (() => {
       if(!root||!/^\d+$/.test(base))return;
       const ownIdx=Number(base)-1;
       if(ownIdx<0||ownIdx>=CHAPTER_RANGES.length)return;
-      const skipBase='a,button,summary,code,pre,script,style,textarea,input,select,template,.pg,.sr-only,cite.study-locator,.study-current-practice,.note,blockquote,.law-cards,.article-cards,.law-lessons,.memory-aid-source';
+      const skipBase='a,button,summary,code,pre,script,style,textarea,input,select,template,.pg,.sr-only,cite.study-locator,.hams-cite,.study-current-practice,.note,blockquote,.law-cards,.article-cards,.law-lessons,.memory-aid-source';
       const skipSelector=options.allowCram?skipBase+',[data-reader-metadata]:not([data-reader-metadata="cram-panel"])':skipBase+',[data-reader-metadata]';
       const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{
         acceptNode(n){

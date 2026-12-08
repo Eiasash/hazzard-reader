@@ -255,3 +255,39 @@ Table 98-7, p1553 · [Read source](?chapter=98#p1553)
 לפי העלון הישראלי לאלטרוקסין, נוטלים את הטבלייה על קיבה ריקה עם כוס מים, רצוי לפני ארוחת הבוקר. כשערכי TSH משתנים, כדאי לברר אם המטופל נוטל גם ברזל, סידן או תרופה להפחתת חומציות הקיבה. העלון מציין שאזומפרזול ותרופות נוספות מקבוצת מעכבי משאבת הפרוטונים עלולים להפחית את ספיגת הלבותירוקסין, ומנחה לעקוב אחר תפקודי התריס ולשקול התאמת מינון. [מאגר התרופות של משרד הבריאות, אלטרוקסין 50 ו־100 מק״ג, ינואר 2024, סעיף 2 ״אינטראקציות/תגובות בין תרופתיות״ וסעיף 3 ״צורת הנטילה״](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum01_14_102267524.pdf)
 
 אם הוחלף תכשיר הלבותירוקסין, העלון מנחה לבצע את ההחלפה בייעוץ רפואי אישי ולעקוב אחר המצב הקליני ובדיקות הדם בתקופת המעבר. לפני שינוי מינון על סמך תוצאה מפתיעה, מבררים גם על נטילת ביוטין, כולל תוספים לשיער ולציפורניים. הביוטין עלול לשבש את בדיקת המעבדה ולגרום לתוצאה גבוהה או נמוכה, בהתאם לשיטת הבדיקה. [מאגר התרופות של משרד הבריאות, אלטרוקסין, ינואר 2024, סעיף 2 ״לפני השימוש בתרופה״ ו״אזהרות מיוחדות הנוגעות לשימוש בתרופה״](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum01_14_102267524.pdf)
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch57">Ham's chapter 57: Thyroid Disorders</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Epidemiology and aging physiology</strong></p>
+<ul>
+<li>Hypothyroidism (including subclinical) affects nearly <strong>24%</strong> of adults <strong>65</strong> and over, <strong>three times</strong> more often in women; hyperthyroidism up to <strong>1%–3%</strong>. Abnormal TSH appears in up to <strong>40%</strong> of acutely ill older patients, mostly nonthyroidal illness. <span class="hams-cite">(Ham's p. 626)</span></li>
+<li>With age T4 production falls but so does its clearance, so T4 is unchanged; T3 is often lower (less deiodinase conversion), and TSH tends to drift upward. <span class="hams-cite">(Ham's p. 627)</span></li>
+<li>Check lipids in every hypothyroid patient and thyroid function in every patient with high cholesterol; look for thyroid disease when evaluating mental illness in older adults. <span class="hams-cite">(Ham's p. 626–627)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nodules and cancer</strong></p>
+<ul>
+<li>At least half of people aged <strong>60</strong> or older have a thyroid nodule, and over <strong>70%</strong> of centenarians. Risk features for cancer: female sex, solitary nodule, childhood head/neck or whole-body radiation, hoarseness, rapid growth, MEN <strong>2</strong> or PTEN syndrome. A nodule shown to be hyperfunctioning on uptake imaging needs no cancer work-up. <span class="hams-cite">(Ham's p. 627)</span></li>
+<li>Age over <strong>55</strong> raises AJCC stage, but in those over <strong>65</strong> competing illness and tumour features (non-papillary histology, size over <strong>4 cm</strong>, nodal or distant spread) drive thyroid-cancer mortality. Five-year relative survival exceeds <strong>98%</strong>; anaplastic cancer (under <strong>2%</strong> of US cases) peaks after <strong>60</strong> as a rapidly growing neck mass with poor survival. <span class="hams-cite">(Ham's p. 627)</span></li>
+<li>USPSTF advises against screening asymptomatic adults for thyroid cancer by palpation or imaging (overdiagnosis of indolent cancer). <span class="hams-cite">(Ham's p. 629)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hypothyroidism</strong></p>
+<ul>
+<li>Overt hypothyroidism in older people: <strong>0.2%–5.7%</strong>; subclinical <strong>1.5%–12.5%</strong>. Older patients have far fewer symptoms (constipation and globus less common; labile mood, dry skin, fatigue, hair loss and dysphagia much less common). Causes besides Hashimoto: iodine load (amiodarone, potassium iodide, contrast), lithium, immune checkpoint inhibitors. <span class="hams-cite">(Ham's p. 627–628)</span></li>
+<li>Subclinical hypothyroidism: in a 2023 study most older adults normalized TSH within <strong>12 months</strong> untreated, so repeat before acting. Treat at persistent TSH <strong>≥10</strong> (especially with cardiovascular risk, positive TPO antibodies or symptoms); at <strong>7.0–10</strong> a trial may be considered for symptoms or CV risk; do not treat below <strong>7.0 mIU/L</strong>. <span class="hams-cite">(Ham's p. 628)</span></li>
+<li>Levothyroxine: with high coronary risk and long-standing hypothyroidism consider a stress test first; start <strong>12.5–25 mcg</strong>/day, raise every <strong>6 weeks</strong>; doses above <strong>75–125 mcg</strong> are rarely needed; no case for adding T3; aim for TSH in the upper normal range. <span class="hams-cite">(Ham's p. 628)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hyperthyroidism</strong></p>
+<ul>
+<li>In older adults toxic nodules outnumber Graves disease as the cause. Presentation is often apathetic: less goiter, tremor, anxiety, heat intolerance or hyperphagia, more AF and weight loss; myopathy, osteoporosis and cognitive decline complicate it. Thyroid storm is rarer in older people but deadlier. <span class="hams-cite">(Ham's p. 628)</span></li>
+<li>Subclinical hyperthyroidism: treat everyone with TSH <strong>&lt;0.1</strong>; over <strong>65</strong>, treatment should be strongly considered even for TSH between <strong>0.1</strong> and the lower reference limit, since cardiovascular and overall mortality remain raised. <span class="hams-cite">(Ham's p. 628–629)</span></li>
+<li>Treatment: methimazole first, with a beta-blocker meanwhile (propranolol also lowers T4→T3 conversion); radioiodine for definitive therapy, then watch for hypothyroidism; surgery if drugs or radioiodine are not tolerated or nodules are large. Thyroiditis settles over weeks to months, sometimes with a transient hypothyroid phase. <span class="hams-cite">(Ham's p. 629)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nonthyroidal illness, screening, surgery</strong></p>
+<ul>
+<li>Nonthyroidal illness: low T3 with low-normal TSH and T4 during severe illness; tests normalize <strong>4–6 weeks</strong> after recovery (the case discussion suggests rechecking <strong>2–4 weeks</strong> after the illness resolves). <span class="hams-cite">(Ham's p. 629–630)</span></li>
+<li>No consensus on population screening (USPSTF: insufficient evidence). ATA/AACE case-finding in asymptomatic older adults with: adrenal insufficiency, autoimmune disease (personal or first-degree relative), neck or thyroid radiation, depression or dementia, amiodarone or lithium, dyslipidemia, long QT, hypertension, heart failure, arrhythmia. <span class="hams-cite">(Ham's p. 629)</span></li>
+<li>Surgery: check TSH preoperatively only with known thyroid disease; prepare hypothyroid patients for <strong>2–4 weeks</strong> before elective surgery; a missed levothyroxine dose on the day is harmless, but after more than <strong>5 days</strong> without oral intake give IV levothyroxine at <strong>60%–80%</strong> of the oral dose. Hyperthyroid patients continue antithyroid drugs (stop thionamides only for thyroidectomy). <span class="hams-cite">(Ham's p. 630)</span></li>
+</ul>
+</div>

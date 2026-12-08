@@ -65,7 +65,7 @@ window.HazzardMCQ = (() => {
   const FLAGS_KEY='hazzard-mcq-flags-v1',LAW_TOPICS=[30,31,32,33,34];
   const SAVED_KEY='hazzard-mcq-saved-v1';
   const emptySaved=()=>({version:1,questions:{},topics:{}});
-  function validSaved(v){return record(v)&&v.version===1&&['questions','topics'].every(kind=>record(v[kind])&&Object.entries(v[kind]).every(([id,r])=>(kind==='questions'?/^mcq-[a-f0-9]{24}$/:/^\d{1,3}$/).test(id)&&record(r)&&typeof r.saved==='boolean'&&Number.isFinite(r.at)&&r.at>=0));}
+  function validSaved(v){return record(v)&&v.version===1&&['questions','topics'].every(kind=>record(v[kind])&&Object.entries(v[kind]).every(([id,r])=>(kind==='questions'?/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/:/^\d{1,3}$/).test(id)&&record(r)&&typeof r.saved==='boolean'&&Number.isFinite(r.at)&&r.at>=0));}
   function mergeSaved(a,b){
     const out=emptySaved();
     for(const kind of ['questions','topics'])for(const source of [b,a])for(const[id,r]of Object.entries(source[kind])){
@@ -278,7 +278,7 @@ window.HazzardMCQ = (() => {
 
   const LOG_KEY='hazzard-mcq-log-v1',BAD_KEY='hazzard-mcq-bad-v1';
   const emptyLog=()=>({version:1,items:{}}),emptyBad=()=>({version:1,items:{}});
-  const questionId=id=>/^mcq-[a-f0-9]{24}$/.test(id);
+  const questionId=id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id);
   function validLog(v){return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,entries])=>questionId(id)&&Array.isArray(entries)&&entries.every(e=>Array.isArray(e)&&e.length===6&&Number.isInteger(e[0])&&e[0]>=0&&['c','w','u'].includes(e[1])&&[0,1].includes(e[2])&&typeof e[3]==='string'&&e[3].length>0&&e[3].length<200&&['answer','unsure'].includes(e[4])&&typeof e[5]==='boolean'&&(e[4]!=='unsure'||e[1]==='u'&&e[2]===0)));}
   function mergeLog(a,b){
     const maps=new Map();
@@ -350,7 +350,7 @@ window.HazzardMCQ = (() => {
   const validTopics=value=>/^(all|\d{1,3})$/.test(value)&&!Array.isArray(value)||Array.isArray(value)&&new Set(value.map(String)).size===value.length&&value.every(v=>/^[0-9]{1,3}$/.test(v));
   const topicChoicesOf=value=>choicesOf(value).map(String);
   const newSeed=previous=>{let seed;do{seed=crypto.getRandomValues(new Uint32Array(1))[0];}while(seed===previous);return seed;};
-  function validView(v){return record(v)&&v.version===1&&/^mcq-[a-f0-9]{24}$/.test(v.id)&&['all','past','practice','drill','law','articles'].includes(v.filter)&&validYears(v.year)&&validLevels(v.level)&&validTopics(v.topic)&&['source','topic','shuffled'].includes(v.sort)&&(v.seed===undefined||Number.isInteger(v.seed)&&v.seed>=0&&v.seed<=0xffffffff)&&(v.sortChosen===undefined||typeof v.sortChosen==='boolean')&&typeof v.missedOnly==='boolean'&&typeof v.flagsView==='boolean'&&Number.isFinite(v.scroll)&&v.scroll>=0&&Number.isFinite(v.at)&&v.at>=0&&(v.missedIds==null||Array.isArray(v.missedIds)&&v.missedIds.every(id=>/^mcq-[a-f0-9]{24}$/.test(id)));}
+  function validView(v){return record(v)&&v.version===1&&/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(v.id)&&['all','past','practice','drill','law','articles'].includes(v.filter)&&validYears(v.year)&&validLevels(v.level)&&validTopics(v.topic)&&['source','topic','shuffled'].includes(v.sort)&&(v.seed===undefined||Number.isInteger(v.seed)&&v.seed>=0&&v.seed<=0xffffffff)&&(v.sortChosen===undefined||typeof v.sortChosen==='boolean')&&typeof v.missedOnly==='boolean'&&typeof v.flagsView==='boolean'&&Number.isFinite(v.scroll)&&v.scroll>=0&&Number.isFinite(v.at)&&v.at>=0&&(v.missedIds==null||Array.isArray(v.missedIds)&&v.missedIds.every(id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)));}
   const mergeView=(a,b)=>a.at>=b.at?a:b;
   // Compare saved content, not freshness; key order is not a change either.
   function savedContent(value){
@@ -434,9 +434,9 @@ window.HazzardMCQ = (() => {
   const practiceScreens=['bank','review','saved','saved-practice','flags','missed','changed','mock','simulation'];
   function validPracticePlace(p){
     if(!record(p)||p.version!==1||!practiceScreens.includes(p.screen)||!Number.isFinite(p.scroll)||p.scroll<0)return false;
-    if(p.id!=null&&!/^mcq-[a-f0-9]{24}$/.test(p.id))return false;
+    if(p.id!=null&&!/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(p.id))return false;
     if(p.view!=null&&!validView(p.view))return false;
-    for(const key of ['redoIds','missedIds'])if(p[key]!=null&&(!Array.isArray(p[key])||!p[key].every(id=>/^mcq-[a-f0-9]{24}$/.test(id))))return false;
+    for(const key of ['redoIds','missedIds'])if(p[key]!=null&&(!Array.isArray(p[key])||!p[key].every(id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id))))return false;
     if(p.retryAnswers!=null&&!validStore({version:1,answers:p.retryAnswers}))return false;
     return true;
   }
@@ -451,10 +451,12 @@ window.HazzardMCQ = (() => {
     return q.o.some(o=>/(?:\b(?:all|none) of (?:the )?(?:above|these)|\bboth\s+[A-D]\s+(?:and|&)\s+[A-D]\b|כל (?:התשובות|האפשרויות|האמור לעיל|הנ["״']ל)|אף (?:אחת|אחד) (?:מהתשובות|מהאפשרויות|מהנ["״']ל)|(?:תשובות|אפשרויות)\s+[א-דA-D]['׳״"]?\s*(?:ו[- ]?|and|&)\s*[א-דA-D](?![\p{L}\p{N}]))/iu.test(o));
   }
   function questionScript(q){
-    const text=String(q.q||'').replace(/<[^>]+>/g,'');
+    const text=plainText(q.q).replace(/<[^>]+>/g,'');
     const hebrew=(text.match(/[א-ת]/g)||[]).length;
     const latin=(text.match(/[A-Za-z]/g)||[]).length;
     const isHebrew=hebrew>0&&(hebrew>=latin/3||/^\s*[^A-Za-zא-ת]*[א-ת]/u.test(text));
+    // An imported pack question may have up to ten options; the bank's own questions keep five letters.
+    if(q.privatePack)return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדהוזחטי'}:{dir:'ltr',lang:'en',letters:'ABCDEFGHIJ'};
     return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדה'}:{dir:'ltr',lang:'en',letters:'ABCDE'};
   }
   function optionOrder(q,allowPast=true){
@@ -625,7 +627,7 @@ window.HazzardMCQ = (() => {
   const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   function validStore(value) {
     return record(value) && value.version === 1 && record(value.answers) && Object.entries(value.answers).every(([id,a]) =>
-      /^mcq-[a-f0-9]{24}$/.test(id) && record(a) && (a.selected === null || Number.isInteger(a.selected) && a.selected >= 0 && a.selected <= 4) &&
+      /^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id) && record(a) && (a.selected === null || Number.isInteger(a.selected) && a.selected >= 0 && a.selected <= (id.startsWith('pq-') ? 9 : 4)) &&
       typeof a.checked === 'boolean' && (!a.checked || a.selected !== null) && Number.isFinite(a.at) && a.at >= 0);
   }
   function readStore(resolve=true) {
@@ -639,11 +641,11 @@ window.HazzardMCQ = (() => {
     return {version:1,answers};
   }
   function validFlags(value){
-    return record(value)&&value.version===1&&record(value.flags)&&record(value.lawTopics)&&Array.isArray(value.lawTopics.ids)&&new Set(value.lawTopics.ids).size===value.lawTopics.ids.length&&value.lawTopics.ids.every(t=>LAW_TOPICS.includes(t))&&Number.isFinite(value.lawTopics.at)&&Object.entries(value.flags).every(([id,f])=>/^mcq-[a-f0-9]{24}$/.test(id)&&record(f)&&typeof f.hidden==='boolean'&&Number.isFinite(f.at)&&Array.isArray(f.scopes)&&f.scopes.length>0&&new Set(f.scopes).size===f.scopes.length&&f.scopes.every(s=>/^(?:topic:\d{1,3}|source:(?:past|practice|law|articles)|chapter:(?:\d+|law|articles)|mock)$/.test(s)));
+    return record(value)&&value.version===1&&record(value.flags)&&record(value.lawTopics)&&Array.isArray(value.lawTopics.ids)&&new Set(value.lawTopics.ids).size===value.lawTopics.ids.length&&value.lawTopics.ids.every(t=>LAW_TOPICS.includes(t))&&Number.isFinite(value.lawTopics.at)&&Object.entries(value.flags).every(([id,f])=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)&&record(f)&&typeof f.hidden==='boolean'&&Number.isFinite(f.at)&&Array.isArray(f.scopes)&&f.scopes.length>0&&new Set(f.scopes).size===f.scopes.length&&f.scopes.every(s=>/^(?:topic:\d{1,3}|source:(?:past|practice|law|articles)|chapter:(?:\d+|law|articles)|mock)$/.test(s)));
   }
   function readFlags(){const value=HazzardStorage.readProtected(FLAGS_KEY,()=>({version:1,flags:{},lawTopics:{ids:[],at:0}}));if(!validFlags(value))throw Error('Unreadable personal topic flags');return value;}
   function mergeFlags(current,incoming){const flags={...incoming.flags};for(const[id,f]of Object.entries(current.flags))if(!flags[id]||f.at>=flags[id].at)flags[id]=f;return{version:1,flags,lawTopics:current.lawTopics.at>=incoming.lawTopics.at?current.lawTopics:incoming.lawTopics};}
-  function validSystem(value){return record(value)&&value.version===1&&typeof value.selected==='boolean'&&Number.isFinite(value.at)&&record(value.flags)&&Object.entries(value.flags).every(([id,f])=>/^mcq-[a-f0-9]{24}$/.test(id)&&record(f)&&typeof f.hidden==='boolean'&&Number.isFinite(f.at));}
+  function validSystem(value){return record(value)&&value.version===1&&typeof value.selected==='boolean'&&Number.isFinite(value.at)&&record(value.flags)&&Object.entries(value.flags).every(([id,f])=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)&&record(f)&&typeof f.hidden==='boolean'&&Number.isFinite(f.at));}
   function readSystem(){const value=HazzardStorage.readProtected(SYSTEM_KEY,()=>({version:1,selected:false,at:0,flags:{}}));if(!validSystem(value))throw Error('Unreadable Israeli law & system choices');return value;}
   function mergeSystem(current,incoming){const flags={...incoming.flags};for(const[id,f]of Object.entries(current.flags))if(!flags[id]||f.at>=flags[id].at)flags[id]=f;const newest=current.at>=incoming.at?current:incoming;return{version:1,selected:newest.selected,at:newest.at,flags};}
   let catalogPromise;
@@ -660,9 +662,10 @@ window.HazzardMCQ = (() => {
   }
   let startupMetadata;
   function preload() {
-    return startupMetadata ||= Promise.all([loadIndex(),json('data/mcq/hazzard8e-toc.json'),json('data/mcq/topics.json'),json('data/mcq/collections.json')]).catch(error=>{startupMetadata=null;throw error;});
+    return startupMetadata ||= Promise.all([loadIndex(),json('data/mcq/hazzard8e-toc.json'),json('data/mcq/topics.json').then(list=>window.HazzardPrivateBank?HazzardPrivateBank.topics(list):list),json('data/mcq/collections.json')]).catch(error=>{startupMetadata=null;throw error;});
   }
   function sourceLabel(q) {
+    if (q.privatePack) return q.sourceLine || q.t;
     if (q.sourceChecked) return 'Book-verified practice';
     if (q.kind === 'practice' && (q.t === 'Israeli law' || q.t === 'Israeli law / MoH')) return 'Israeli law practice';
     if (q.source === 'drill') return 'Hazzard practice · Drill';
@@ -711,7 +714,13 @@ window.HazzardMCQ = (() => {
     const atom = `(?:${bracketed}|${quoted}|${minus}|${tail}|${token}%?)`;
     return new RegExp(`${atom}(?:(?:[.,;:]?[ \\t]+(?:[<>=≤≥±×→←]+[ \\t]*)?|${connector}|${plus}|(?<=[\\p{Script=Latin}0-9+-])(?=\\()|(?<=\\))[;:]?(?=[\\p{Script=Latin}0-9]))${atom})*${terminal?'[.,;:!?]?':''}`, 'gu');
   }
+  // Plain-text view of a stem or option: a private pack's envelope (marker, pack id, HTML) becomes its text only.
+  function plainText(value) {
+    return String((window.HazzardPrivateBank ? HazzardPrivateBank.plain(value) : value) ?? '');
+  }
   function rich(value) {
+    // A private pack's HTML (this device only) is rebuilt from an allow-list, never parsed as Markdown.
+    if(typeof value==='string'&&window.HazzardPrivateBank&&value.startsWith(HazzardPrivateBank.MARK))return HazzardPrivateBank.html(value);
     const box = document.createElement('div');
     const decoder = document.createElement('textarea');
     let text = String(value).replace(/\\n/g, '\n').replace(/\\t/g, ' ');
@@ -959,6 +968,7 @@ window.HazzardMCQ = (() => {
     return output+text.slice(end);
   }
   function stemHTML(q){
+    if(q.privatePack)return rich(q.q);
     const table=q.labTable;
     if(!table||!table.span||!q.q.includes(table.span))return rich(table?q.q:boldLabResults(q.q));
     const at=q.q.indexOf(table.span);
@@ -979,7 +989,7 @@ window.HazzardMCQ = (() => {
     for(const entry of saved){
       // Older tabs kept only a question ID, without the draft text.
       const [id,draft]=Array.isArray(entry)?entry:[entry,null];
-      if(/^mcq-[a-f0-9]{24}$/.test(id)&&(!draft||typeof draft.rule==='string'&&typeof draft.tag==='string'&&Number.isFinite(draft.at)))failedNotes.set(id,draft);
+      if(/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)&&(!draft||typeof draft.rule==='string'&&typeof draft.tag==='string'&&Number.isFinite(draft.at)))failedNotes.set(id,draft);
     }
   }catch{}
   function rememberFailedNote(id,draft){
@@ -1100,7 +1110,7 @@ window.HazzardMCQ = (() => {
       url.searchParams.set('browse','1');url.hash='';return url.search+url.hash;
     }
     let savedView=bankMode&&location.hash==='#saved',savedOnly=bankMode&&new URL(location.href).searchParams.get('saved')==='1';
-    let sitting=params.get('sitting')||'',sessionIds=params.has('session')?[...new Set(params.get('session').split(',').filter(id=>/^mcq-[a-f0-9]{24}$/.test(id)))]:null;
+    let sitting=params.get('sitting')||'',sessionIds=params.has('session')?[...new Set(params.get('session').split(',').filter(id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)))]:null;
     const retrySession=sessionIds!==null&&params.get('retry')==='1';
     let quick=params.get('focus')==='weak'?'weak':['unanswered','missed','unsure'].includes(params.get('quick'))?params.get('quick'):'all',quickIds=null;
     const scoped=()=>!!sitting||sessionIds!==null||params.has('statsFilter')||savedOnly;
@@ -1645,7 +1655,7 @@ window.HazzardMCQ = (() => {
         const textMap=activePool.some(q=>!HazzardQuestionData.ready(q))?await HazzardQuestionData.loadSearchText():null;
         return activePool.map(q=>{
           const entry=textMap?.get(q.id);
-          const stem=q.q||entry?.stem||'';
+          const stem=(q.q&&plainText(q.q))||entry?.stem||'';
           const opts=HazzardQuestionData.ready(q)?q.o:(entry?.options||[]);
           const expl=HazzardQuestionData.ready(q)?(q.explanation||''):(entry?.extra||'');
           return {id:q.id,label:sourceLabel(q),stem,note:excluded(q.id)?EXCLUDED_NOTE:standoutHidden(q.id)?'Hidden by Practice settings':'',text:[q.id,sourceLabel(q),q.t,q.chapter?'Chapter '+q.chapter:'',stem,...opts,expl].join(' ')};
@@ -1699,7 +1709,7 @@ window.HazzardMCQ = (() => {
         const date=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
         if(!entries.length)return '';
         return '<h2>Answer looks wrong ('+entries.length+')</h2>'+(entries.length?entries.map(f=>{
-          const q=byId.get(f.id),stem=Array.from(q?q.q:'Question no longer in the current bank');
+          const q=byId.get(f.id),stem=Array.from(q?plainText(q.q):'Question no longer in the current bank');
           const chapter=q?membership(q).map(t=>topics[t]||'').join(' · ')+(q.chapter?' · Chapter '+q.chapter:''):'';
           return '<section class="mcq-flag-row mcq-answer-flag-row"><a href="?chapter=bank&q='+encodeURIComponent(f.id)+'"><span class="mcq-mixed" dir="auto">'+escape(stem.slice(0,90).join(''))+(stem.length>90?'…':'')+'</span><span class="meta" dir="auto">'+escape(chapter)+'</span><time class="meta">'+escape(date.format(f.at).replaceAll('/','.'))+'</time></a><button class="quiet" data-unflag-answer="'+escape(f.id)+'" data-flag-at="'+f.at+'">Unflag</button></section>';
         }).join(''):'');
@@ -1721,7 +1731,7 @@ window.HazzardMCQ = (() => {
         html+='<div class="mcq-saved-actions"><button type="button" class="primary" data-mcq="practice-saved">Practice saved questions ('+savedQs.length+')</button></div>';
         html+=savedQs.map(q=>{
           const script=questionScript(q);
-          const stem=Array.from(String(q.q||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim());
+          const stem=Array.from(plainText(q.q).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim());
           const topicNames=membership(q).map(t=>topics[t]||'').filter(Boolean).join(' · ');
           const chapterNote=/^\d+$/.test(String(q.chapter||''))?' · Ch '+q.chapter:'';
           return '<section class="mcq-saved-row"><div class="mcq-mixed" dir="'+script.dir+'" lang="'+script.lang+'">'+escape(stem.slice(0,180).join(''))+(stem.length>180?'…':'')+'</div><p class="meta">'+escape(sourceLabel(q))+(topicNames?' · '+escape(topicNames):'')+escape(chapterNote)+'</p><div class="mcq-saved-row-actions"><a href="?chapter=bank&amp;q='+encodeURIComponent(q.id)+'">Open</a><button type="button" class="quiet" data-revision="questions" data-revision-ids="'+escape(currentId(q.id))+'" data-revision-remove="">Remove</button></div></section>';
@@ -1829,12 +1839,17 @@ window.HazzardMCQ = (() => {
     }
     function selection(name,value,choices,label){return '<label>'+label+'<select data-select="'+name+'">'+choices.map(([v,text])=>'<option value="'+escape(v)+'" '+(String(v)===value?'selected':'')+'>'+escape(text)+'</option>').join('')+'</select></label>';}
     let sessionTopics=null;
+    // Imported pack topics sit outside the built-in categories: one group of their own, only on a device with a pack.
+    function privateTopicGroup(option){
+      const extra=window.HazzardPrivateBank?.extraTopicChoices?.()||[];
+      return extra.length?'<details data-topic-category="private-packs"><summary>Private packs</summary>'+extra.map(([id,name])=>option(id,name)).join('')+'</details>':'';
+    }
     function topicFilter(value,choices){
       const selected=sessionTopics||topicChoicesOf(value),byId=new Map(choices);
       byId.set('law','Israeli law & ethics');byId.set('articles','Required articles');
       const option=(v,text,category=false)=>'<label><input type="checkbox" data-select="'+(category?'topic-category':'topic')+'" value="'+escape(v)+'" '+((category?HazzardTopicCategories.find(c=>c.id===v).topics.every(t=>selected.includes(t)):v==='all'?!selected.length:selected.includes(v))?'checked':'')+'><span>'+escape(text)+'</span></label>';
       const labels=selected.map(t=>byId.get(t)||t),summary=labels.length>2?labels.length+' topics':labels.join(', ')||'All topics';
-      return '<div class="mcq-multi"><span>Topic</span><details data-multi="topic"><summary aria-label="Topic: '+escape(summary)+'">'+escape(summary)+'</summary><div class="mcq-multi-options" role="group" aria-label="Topic">'+option('all','All topics')+HazzardTopicCategories.map(c=>'<details data-topic-category="'+c.id+'"><summary>'+escape(c.name)+'</summary>'+option(c.id,'All in '+c.name,true)+c.topics.map(t=>option(t,byId.get(t)||topics[t])).join('')+'</details>').join('')+'</div></details></div>';
+      return '<div class="mcq-multi"><span>Topic</span><details data-multi="topic"><summary aria-label="Topic: '+escape(summary)+'">'+escape(summary)+'</summary><div class="mcq-multi-options" role="group" aria-label="Topic">'+option('all','All topics')+HazzardTopicCategories.map(c=>'<details data-topic-category="'+c.id+'"><summary>'+escape(c.name)+'</summary>'+option(c.id,'All in '+c.name,true)+c.topics.map(t=>option(t,byId.get(t)||topics[t])).join('')+'</details>').join('')+privateTopicGroup(option)+'</div></details></div>';
     }
     function topicMatches(q){const chosen=sessionTopics||topicChoicesOf(topic);return !chosen.length||chosen.some(t=>t==='law'?lawIds.has(q.id):t==='articles'?articleIds.has(q.id):membership(q).includes(Number(t))&&!flagged(q,'topic:'+t));}
     function multiSelection(name,value,choices,label){

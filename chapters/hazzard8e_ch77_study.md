@@ -348,3 +348,34 @@ After myocardial infarction, the book specifies <strong>more than 40 days after 
 **אפיקסבן בפרפור פרוזדורים שאינו מסתמי.** לפי המדריך לרופא של אפיקסבן תרו, מינון המניעה הרגיל הוא 5 מ״ג פעמיים ביום. מפחיתים ל־2.5 מ״ג פעמיים ביום כשמתקיימים לפחות שניים משלושה תנאים: גיל 80 ומעלה, משקל 60 ק״ג ומטה וקריאטינין בסרום 1.5 מ״ג לד״ל ומעלה. באותה התוויה, פינוי קריאטינין של 15–29 מ״ל לדקה מצדיק את המינון המופחת גם בלי שני תנאים. התכשיר אינו מומלץ בפינוי נמוך מ־15 או בדיאליזה. בשחרור יש להסביר למטופל או למטפל כיצד לזהות דימום, מתי לפנות לעזרה ולמה חשוב להציג את כרטיס הבטיחות לפני פעולה פולשנית. [אפיקסבן תרו, מדריך לרופא, ינואר 2026, עמ׳ 2–3 ואיור 2](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/apixaban-taro-hcp/he/files_safety_information-library_apixaban-taro-hcp.pdf).
 
 **דפיברילטור מושתל בסוף החיים.** בחולה הנוטה למות המבקש להימנע מהארכת חייו אפשר לבטל את הטיפול בשוקים עתידיים ולהשאיר את פעולת הקיצוב. השיחה נועדה לברר את מטרות החולה ולהסביר אילו טיפולים המכשיר ימשיך לתת. רצוי לדון באפשרות כבר לפני ההשתלה ולתכנן, במידת האפשר, תכנות אלקטיבי בתיאום עם קרדיולוג ואיש צוות שהוכשר לכך. ההנחיה עוסקת בביטול שוקים ואינה משמשת היתר להפסקת קיצוב רציף במטופל התלוי בו. [הר״י, כיבוי דפיברילטור מושתל, יולי 2020, עמ׳ 3–4](https://www.ima.org.il/userfiles/image/Ne158_Defibrillator.pdf).
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch18">Ham's chapter 18: Anticoagulation</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>AF burden and the evidence for anticoagulation</strong></p>
+<ul>
+<li>Nearly <strong>10%</strong> of people aged <strong>65</strong> and older have AF, and about <strong>15%–20%</strong> of strokes occur in patients with underlying AF. <span class="hams-cite">(Ham's p. 185)</span></li>
+<li>Anticoagulants are far more effective than antiplatelet agents. In <strong>BAFTA</strong> (AF patients <strong>≥ 75</strong> in primary care, <strong>973</strong> randomized), warfarin versus aspirin <strong>75 mg</strong> reduced thromboembolism by <strong>&gt; 50%</strong>. <span class="hams-cite">(Ham's p. 185)</span></li>
+<li>Versus placebo or control, warfarin reduces stroke and systemic embolism by <strong>67%</strong>, ischemic stroke by <strong>65%</strong> and all-cause mortality by <strong>26%</strong>. <span class="hams-cite">(Ham's p. 185)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk stratification</strong></p>
+<ul>
+<li>The 2019 AHA/ACC/HRS recommendation for anticoagulation at CHA<sub>2</sub>DS<sub>2</sub>-VASc ≥ 2 (men) or ≥ 3 (women) is class I, LOE A; anticoagulation <em>should be considered</em> at a score of <strong>1</strong> in men and <strong>2</strong> in women. <span class="hams-cite">(Ham's p. 185)</span></li>
+<li>HAS-BLED has only limited predictive power; in the chapter's case a score of <strong>2</strong> carries a <strong>4.1%</strong> risk. <span class="hams-cite">(Ham's p. 185–187)</span></li>
+<li>In a 2018 cohort of people <strong>≥ 90</strong> with AF, anticoagulation averted <strong>fifteen strokes per 1000</strong> (NNT = <strong>67</strong>); warfarin gave a positive net clinical benefit and oral anticoagulants were also linked to less intracranial hemorrhage, so anticoagulation should still be considered at this age. <span class="hams-cite">(Ham's p. 185–186)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Falls, frailty and deprescribing</strong></p>
+<ul>
+<li>In older adults with frequent falls, those on anticoagulants bled at a similar rate to those not on them, but those who did bleed had higher mortality (NNH = <strong>7</strong>). <span class="hams-cite">(Ham's p. 187)</span></li>
+<li>Stopping anticoagulation is worth considering in severe frailty, short life expectancy or rising bleeding risk. <span class="hams-cite">(Ham's p. 187)</span></li>
+</ul>
+<h3 id="hams-ch42">Ham's chapter 42: Coronary Artery Disease and Atrial Fibrillation</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Atrial fibrillation</strong></p>
+<ul>
+<li>About <strong>12%</strong> of adults over <strong>75</strong> have AF; it doubles yearly hospitalisation and raises stroke risk <strong>4–5</strong>-fold, and in older adults is linked to cognitive decline, disability and falls. It may present as falls, delirium or syncope. Workup: blood count, liver, electrolytes, renal function, TSH, chest film, echo, and overnight oximetry or sleep study. <span class="hams-cite">(Ham's p. 446)</span></li>
+<li>Ham's CHA₂DS₂-VASc table gives yearly stroke risks of about <strong>2.2%</strong> at two points, <strong>4.8%</strong> at four and <strong>9.7%</strong> at six. Anticoagulate at a yearly risk of <strong>2%</strong> or more; consider it at <strong>1%</strong> to under <strong>2%</strong>. Risk outside the score: high AF burden, obesity, hypertrophic cardiomyopathy, amyloid, uncontrolled hypertension, eGFR below <strong>45</strong>. <span class="hams-cite">(Ham's p. 447)</span></li>
+<li>Bleeding scores (HAS-BLED, HEMORR₂HAGES) predict only modestly and share factors with the stroke scores, so do not use them alone; bleeding risk is often overstated in frailty or falls. Apixaban has FDA dose reduction for age, low weight and renal impairment. Patients stable on warfarin with a therapeutic INR gain nothing proven from a late switch to a DOAC; aspirin, with or without clopidogrel, is not an adequate substitute. <span class="hams-cite">(Ham's p. 448)</span></li>
+<li>For device-detected AF lasting <strong>6 to 24 hours</strong>, anticoagulation prevented more strokes but caused more bleeding, with most benefit at a score above <strong>4</strong>. Rate control: beta-blocker or diltiazem or verapamil, but no calcium channel blocker with ejection fraction below <strong>40%</strong>; rate control is favoured in older adults, rhythm control within the first year or with poor LV function, and ablation has a less certain role at older ages. <span class="hams-cite">(Ham's p. 448)</span></li>
+</ul>
+</div>
