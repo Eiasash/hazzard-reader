@@ -1560,7 +1560,8 @@
       "file": "hazzard8e_ch29_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/29s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/29s.json"
     },
     {
       "number": "32",
@@ -1657,7 +1658,8 @@
       "file": "hazzard8e_ch41_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/41s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/41s.json"
     },
     {
       "number": "71",
@@ -1801,7 +1803,8 @@
       "file": "hazzard8e_ch12_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/12s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/12s.json"
     },
     {
       "number": "24",
@@ -1861,7 +1864,8 @@
       "file": "hazzard8e_ch21_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/21s.json",
-      "drillCount": 10
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/21s.json"
     },
     {
       "number": "13",
