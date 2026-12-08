@@ -95573,7 +95573,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Tramadol acts as a weak mu-opioid receptor agonist with dual serotonin and norepinephrine reuptake inhibition. Combining tramadol with an SSRI such as sertraline increases serotonergic activity and creates a risk of **serotonin syndrome**.\n\n**A. Neuroleptic malignant syndrome.** This syndrome results from dopamine receptor blockade or abrupt withdrawal of dopaminergic therapy rather than combined serotonergic reuptake inhibition.\n**B. Serotonin syndrome.** Combining tramadol with SSRIs or other antidepressants can precipitate serotonin syndrome because both agents increase synaptic serotonin.\n**C. Opioid withdrawal syndrome.** Withdrawal occurs when opioid exposure is abruptly reduced or interrupted in a dependent patient, not when tramadol is initiated.\n**D. Anticholinergic syndrome.** Muscarinic blockade produces dry skin, confusion, and urinary retention; tramadol plus an SSRI poses a serotonergic rather than anticholinergic interaction risk.\n\nReference · Hazzard 8e, pp. 1649, 1653, Table 103-6.",
+    "explanation": "Tramadol is a weak mu-opioid receptor agonist that also inhibits serotonin and norepinephrine reuptake, and it is the only analgesic with fibromyalgia trial support (three randomized controlled trials). **Adding tramadol to an SSRI (selective serotonin reuptake inhibitor) or another antidepressant can cause serotonin syndrome, a potentially life-threatening toxicity.** Serotonin syndrome combines mental status changes (confusion, agitation, hallucinations), autonomic instability (sweating, tachycardia, labile blood pressure, hyperthermia) and neuromuscular signs (tremor, hyperreflexia, clonus, rigidity). Tramadol also causes sedation and confusion and can cause seizures within the recommended dose range. In older adults the immediate-release label caps the total at 300 mg/day over age 75 and, with creatinine clearance below 30 mL/min, gives it every 12 hours up to 200 mg/day; both tramadol and SSRIs can cause hyponatremia, so check sodium when starting or changing doses.\n\nSertraline raises synaptic serotonin by blocking its reuptake; tramadol adds a second serotonin reuptake blocker. Two serotonergic drugs together are the classic setting for serotonin toxicity, so the adverse syndrome to anticipate is serotonin syndrome.\n\n**A. Neuroleptic malignant syndrome.** Rigidity, hyperthermia, altered mental status and autonomic instability with a very high creatine kinase, caused by neuroleptic (dopamine-blocking) drugs or by abrupt withdrawal of dopaminergic drugs in Parkinson disease. Neither sertraline nor tramadol blocks dopamine; this would be right if an antipsychotic had been started or levodopa stopped suddenly.\n**B. Serotonin syndrome.** Both drugs increase synaptic serotonin, and serotonin syndrome is a listed warning for tramadol with SSRIs, SNRIs (serotonin-norepinephrine reuptake inhibitors) and tricyclics. If the combination is used, start low, titrate slowly and stop both drugs if mental status, autonomic or neuromuscular signs appear.\n**C. Opioid withdrawal syndrome.** Withdrawal follows rapid reduction or abrupt discontinuation of an opioid in a physically dependent patient, not the start of a new one. This would be right if she had taken tramadol for a long time and stopped it suddenly.\n**D. Anticholinergic syndrome.** Muscarinic blockade causes dry mouth and skin, constipation, urinary retention, tachycardia, confusion and delirium. It comes from strongly anticholinergic drugs such as amitriptyline or cyclobenzaprine, not from sertraline with tramadol; it would be right if one of those had been added.\n\nTrap: tramadol is an opioid, so opioid-type syndromes attract attention, but its interaction with an SSRI runs through its serotonin reuptake inhibition.\n\nReference · Hazzard 8e, pp. 1649, 1653, Table 103-6. Harrison 22e, p. 3517. FDA label (tramadol hydrochloride tablets, Teva), 2025, sections 2.3, 2.5, 5.9, 5.10. AGS Beers Criteria, 2023.",
     "ref": "Hazzard Ch 103 — FIBROMYALGIA AND MYOFASCIAL PAIN SYNDROMES",
     "images": [],
     "topic": 38,
@@ -95598,34 +95598,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Neuroleptic malignant syndrome.** This syndrome results from dopamine receptor blockade or abrupt withdrawal of dopaminergic therapy rather than combined serotonergic reuptake inhibition."
+          "body": ". Neuroleptic malignant syndrome.** Rigidity, hyperthermia, altered mental status and autonomic instability with a very high creatine kinase, caused by neuroleptic (dopamine-blocking) drugs or by abrupt withdrawal of dopaminergic drugs in Parkinson disease. Neither sertraline nor tramadol blocks dopamine; this would be right if an antipsychotic had been started or levodopa stopped suddenly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serotonin syndrome.** Combining tramadol with SSRIs or other antidepressants can precipitate serotonin syndrome because both agents increase synaptic serotonin."
+          "body": ". Serotonin syndrome.** Both drugs increase synaptic serotonin, and serotonin syndrome is a listed warning for tramadol with SSRIs, SNRIs (serotonin-norepinephrine reuptake inhibitors) and tricyclics. If the combination is used, start low, titrate slowly and stop both drugs if mental status, autonomic or neuromuscular signs appear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Opioid withdrawal syndrome.** Withdrawal occurs when opioid exposure is abruptly reduced or interrupted in a dependent patient, not when tramadol is initiated."
+          "body": ". Opioid withdrawal syndrome.** Withdrawal follows rapid reduction or abrupt discontinuation of an opioid in a physically dependent patient, not the start of a new one. This would be right if she had taken tramadol for a long time and stopped it suddenly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anticholinergic syndrome.** Muscarinic blockade produces dry skin, confusion, and urinary retention; tramadol plus an SSRI poses a serotonergic rather than anticholinergic interaction risk."
+          "body": ". Anticholinergic syndrome.** Muscarinic blockade causes dry mouth and skin, constipation, urinary retention, tachycardia, confusion and delirium. It comes from strongly anticholinergic drugs such as amitriptyline or cyclobenzaprine, not from sertraline with tramadol; it would be right if one of those had been added."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Tramadol acts as a weak mu-opioid receptor agonist with dual serotonin and norepinephrine reuptake inhibition. Combining tramadol with an SSRI such as sertraline increases serotonergic activity and creates a risk of **serotonin syndrome**.\n"
+        "text": "Tramadol is a weak mu-opioid receptor agonist that also inhibits serotonin and norepinephrine reuptake, and it is the only analgesic with fibromyalgia trial support (three randomized controlled trials). **Adding tramadol to an SSRI (selective serotonin reuptake inhibitor) or another antidepressant can cause serotonin syndrome, a potentially life-threatening toxicity.** Serotonin syndrome combines mental status changes (confusion, agitation, hallucinations), autonomic instability (sweating, tachycardia, labile blood pressure, hyperthermia) and neuromuscular signs (tremor, hyperreflexia, clonus, rigidity). Tramadol also causes sedation and confusion and can cause seizures within the recommended dose range. In older adults the immediate-release label caps the total at 300 mg/day over age 75 and, with creatinine clearance below 30 mL/min, gives it every 12 hours up to 200 mg/day; both tramadol and SSRIs can cause hyponatremia, so check sodium when starting or changing doses.\n\nSertraline raises synaptic serotonin by blocking its reuptake; tramadol adds a second serotonin reuptake blocker. Two serotonergic drugs together are the classic setting for serotonin toxicity, so the adverse syndrome to anticipate is serotonin syndrome.\n"
       },
       {
         "options": [
@@ -95648,7 +95648,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1649, 1653, Table 103-6."
+        "text": "\nTrap: tramadol is an opioid, so opioid-type syndromes attract attention, but its interaction with an SSRI runs through its serotonin reuptake inhibition.\n\nReference · Hazzard 8e, pp. 1649, 1653, Table 103-6. Harrison 22e, p. 3517. FDA label (tramadol hydrochloride tablets, Teva), 2025, sections 2.3, 2.5, 5.9, 5.10. AGS Beers Criteria, 2023."
       }
     ]
   },
@@ -136441,7 +136441,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Tramadol combines weak mu-opioid activity with serotonin and norepinephrine reuptake inhibition. Safe prescribing in an older adult taking an SSRI with renal impairment requires **adjusting the dose for renal failure and assessing the risk of serotonin syndrome**.\n\n**A. Keep standard dosing despite renal failure and assess serotonin syndrome risk.** Although serotonergic toxicity must be weighed, tramadol also requires dose adjustment for renal failure.\n**B. Adjust tramadol dosing for renal failure and dismiss SSRI interaction risk.** Renal adjustment is necessary, but combining tramadol with SSRIs or other antidepressants can cause serotonin syndrome and cannot be dismissed.\n**C. Adjust tramadol dosing for renal failure and assess serotonin syndrome risk.** Both renal dose adjustment and evaluation of the serotonergic interaction with SSRIs are explicitly required precautions for tramadol.\n**D. Keep standard dosing despite renal failure and dismiss SSRI interaction risk.** This omits both required safeguards, exposing the patient to drug accumulation and serotonergic toxicity.\n\nReference · Hazzard 8e, pp. 1649, 1653, Table 103-6.",
+    "explanation": "Tramadol carries two separate cautions in the fibromyalgia drug table: dose adjustment for renal failure, and serotonin syndrome when combined with an SSRI (selective serotonin reuptake inhibitor) or another antidepressant; it can also cause sedation, confusion and seizures. Tramadol and its active metabolite are cleared by the kidney, so they accumulate in renal failure: with creatinine clearance below 30 mL/min the immediate-release label lengthens the dosing interval to every 12 hours with a maximum of 200 mg/day (instead of 50 to 100 mg every 4 to 6 hours up to 400 mg/day), the Beers Criteria advise avoiding the extended-release form, and over age 75 the total is capped at 300 mg/day. **In an older adult with renal failure who takes an SSRI, tramadol needs both a renal dose adjustment and an active assessment of serotonin-syndrome risk.**\n\nThe stem names two independent hazards: renal failure, which raises drug levels, and a concurrent SSRI, which adds a serotonergic interaction. A safe plan must answer both, and only one approach adjusts the dose and assesses the interaction.\n\n**A. Standard dose, assess serotonin risk.** Watching for serotonin syndrome is right, but standard dosing in renal failure lets tramadol and its metabolite accumulate, raising the risk of sedation, seizures and serotonergic toxicity. This would be right only if kidney function were normal (creatinine clearance 30 mL/min or more).\n**B. Adjust for renal failure, dismiss the SSRI risk.** The renal adjustment is right, but the interaction cannot be dismissed: serotonin syndrome is reported with tramadol particularly alongside serotonergic drugs such as SSRIs. This would be acceptable only in a patient taking no serotonergic drug.\n**C. Adjust for renal failure and assess serotonin risk.** Lengthen the interval to every 12 hours with no more than 200 mg/day when creatinine clearance is below 30 mL/min, avoid the extended-release form, and review the SSRI, warning the patient and family about agitation, sweating, tremor or confusion. Monitor sodium as well, since both drugs can cause hyponatremia.\n**D. Standard dose, dismiss the SSRI risk.** This ignores both hazards, exposing the patient to accumulation and to serotonergic toxicity at once. It would fit only a patient with normal kidney function taking no serotonergic drug.\n\nTrap: an option that gets one of the two precautions right is still unsafe; each hazard needs its own answer.\n\nReference · Hazzard 8e, pp. 1649, 1653, Table 103-6. FDA label (tramadol hydrochloride tablets, Teva), 2025, sections 2.3, 5.9, 5.10. AGS Beers Criteria, 2023.",
     "ref": "Hazzard Ch 103 — FIBROMYALGIA AND MYOFASCIAL PAIN SYNDROMES",
     "images": [],
     "topic": 8,
@@ -136463,34 +136463,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep standard dosing despite renal failure and assess serotonin syndrome risk.** Although serotonergic toxicity must be weighed, tramadol also requires dose adjustment for renal failure."
+          "body": ". Standard dose, assess serotonin risk.** Watching for serotonin syndrome is right, but standard dosing in renal failure lets tramadol and its metabolite accumulate, raising the risk of sedation, seizures and serotonergic toxicity. This would be right only if kidney function were normal (creatinine clearance 30 mL/min or more)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Adjust tramadol dosing for renal failure and dismiss SSRI interaction risk.** Renal adjustment is necessary, but combining tramadol with SSRIs or other antidepressants can cause serotonin syndrome and cannot be dismissed."
+          "body": ". Adjust for renal failure, dismiss the SSRI risk.** The renal adjustment is right, but the interaction cannot be dismissed: serotonin syndrome is reported with tramadol particularly alongside serotonergic drugs such as SSRIs. This would be acceptable only in a patient taking no serotonergic drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Adjust tramadol dosing for renal failure and assess serotonin syndrome risk.** Both renal dose adjustment and evaluation of the serotonergic interaction with SSRIs are explicitly required precautions for tramadol."
+          "body": ". Adjust for renal failure and assess serotonin risk.** Lengthen the interval to every 12 hours with no more than 200 mg/day when creatinine clearance is below 30 mL/min, avoid the extended-release form, and review the SSRI, warning the patient and family about agitation, sweating, tremor or confusion. Monitor sodium as well, since both drugs can cause hyponatremia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep standard dosing despite renal failure and dismiss SSRI interaction risk.** This omits both required safeguards, exposing the patient to drug accumulation and serotonergic toxicity."
+          "body": ". Standard dose, dismiss the SSRI risk.** This ignores both hazards, exposing the patient to accumulation and to serotonergic toxicity at once. It would fit only a patient with normal kidney function taking no serotonergic drug."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Tramadol combines weak mu-opioid activity with serotonin and norepinephrine reuptake inhibition. Safe prescribing in an older adult taking an SSRI with renal impairment requires **adjusting the dose for renal failure and assessing the risk of serotonin syndrome**.\n"
+        "text": "Tramadol carries two separate cautions in the fibromyalgia drug table: dose adjustment for renal failure, and serotonin syndrome when combined with an SSRI (selective serotonin reuptake inhibitor) or another antidepressant; it can also cause sedation, confusion and seizures. Tramadol and its active metabolite are cleared by the kidney, so they accumulate in renal failure: with creatinine clearance below 30 mL/min the immediate-release label lengthens the dosing interval to every 12 hours with a maximum of 200 mg/day (instead of 50 to 100 mg every 4 to 6 hours up to 400 mg/day), the Beers Criteria advise avoiding the extended-release form, and over age 75 the total is capped at 300 mg/day. **In an older adult with renal failure who takes an SSRI, tramadol needs both a renal dose adjustment and an active assessment of serotonin-syndrome risk.**\n\nThe stem names two independent hazards: renal failure, which raises drug levels, and a concurrent SSRI, which adds a serotonergic interaction. A safe plan must answer both, and only one approach adjusts the dose and assesses the interaction.\n"
       },
       {
         "options": [
@@ -136513,7 +136513,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1649, 1653, Table 103-6."
+        "text": "\nTrap: an option that gets one of the two precautions right is still unsafe; each hazard needs its own answer.\n\nReference · Hazzard 8e, pp. 1649, 1653, Table 103-6. FDA label (tramadol hydrochloride tablets, Teva), 2025, sections 2.3, 5.9, 5.10. AGS Beers Criteria, 2023."
       }
     ]
   },
@@ -137084,7 +137084,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Duloxetine is an FDA-approved SNRI for fibromyalgia that increases central serotonin and norepinephrine to modulate pain signaling and mood. In fibromyalgia, duloxetine **improves pain, depression, and health-related quality of life** (as well as sleep).\n\n**A. Improves pain, depression, and health-related quality of life.** Duloxetine shows strong benefit across pain, mood, sleep, and health-related quality of life.\n**B. Improves pain and sleep, without helping depressive symptoms.** Duloxetine treats depression as well as fibromyalgia pain and is rated strongly effective for mood.\n**C. Improves depressive symptoms only, without fibromyalgia analgesia.** Unlike agents acting solely on mood, SNRIs reduce peripheral pain signaling centrally and provide established fibromyalgia analgesia.\n**D. Improves fatigue more strongly than pain or depressive mood.** Duloxetine has a stronger effect on pain and mood than on fatigue; milnacipran, a more potent norepinephrine reuptake inhibitor, is rated stronger for fatigue than for pain or mood.\n\nReference · Hazzard 8e, pp. 1647, 1653, Table 103-7.",
+    "explanation": "Duloxetine is a serotonin-norepinephrine reuptake inhibitor (SNRI) and one of three FDA-approved fibromyalgia drugs, with milnacipran and pregabalin. Raising central nervous system serotonin and norepinephrine may block pain signals arriving from the periphery, and antidepressants may also improve sleep and emotional well-being. **Duloxetine improves pain, depression and quality of life in fibromyalgia, so it suits a patient whose pain comes with depressive symptoms.** In the comparison table of the three approved drugs, duloxetine has the higher grade (++) for pain, sleep, mood and health-related quality of life (HRQOL) and the lower grade (+) for fatigue; its adverse effects include headache, nausea, diarrhea and hepatotoxicity. A cautious start in older adults is 20 mg daily, rising slowly to 60 mg over several weeks (the label starts at 30 mg daily for 1 week); monitor blood pressure and orthostatic symptoms, and avoid duloxetine when creatinine clearance is below 30 mL/min or with chronic liver disease.\n\nShe has fibromyalgia with depressive symptoms and asks what duloxetine will do. The profile that matches is analgesia plus an antidepressant effect, with better health-related quality of life.\n\n**A. Pain, depression and quality of life.** This is duloxetine's documented profile in fibromyalgia: higher-grade benefit for pain, mood and HRQOL (and sleep), so one drug addresses both her pain and her depressive symptoms.\n**B. Pain and sleep, not depression.** Duloxetine has the higher grade for mood, so excluding depressive symptoms is wrong. A profile led by pain and sleep with a weaker mood effect fits pregabalin, which has the higher grade for pain, sleep, fatigue and HRQOL and the lower grade for mood.\n**C. Depression only, no analgesia.** Duloxetine is approved for fibromyalgia because it relieves pain, not only mood. A drug that may help depression more than chronic pain is closer to how SSRIs (selective serotonin reuptake inhibitors) are described, since they may be less effective than SNRIs for chronic pain.\n**D. Fatigue more than pain or mood.** Fatigue is duloxetine's weaker domain (+), not its strongest. This profile describes milnacipran, a more potent norepinephrine reuptake inhibitor with the higher grade for fatigue and HRQOL and the lower grade for pain, sleep and mood.\n\nReference · Hazzard 8e, pp. 1647, 1649, 1653, Table 103-7. FDA label (Cymbalta), 2023, sections 2.5, 2.7, 5.3. AGS Beers Criteria, 2023.",
     "ref": "Hazzard Ch 103 — FIBROMYALGIA AND MYOFASCIAL PAIN SYNDROMES",
     "images": [],
     "topic": 7,
@@ -137106,34 +137106,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Improves pain, depression, and health-related quality of life.** Duloxetine shows strong benefit across pain, mood, sleep, and health-related quality of life."
+          "body": ". Pain, depression and quality of life.** This is duloxetine's documented profile in fibromyalgia: higher-grade benefit for pain, mood and HRQOL (and sleep), so one drug addresses both her pain and her depressive symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Improves pain and sleep, without helping depressive symptoms.** Duloxetine treats depression as well as fibromyalgia pain and is rated strongly effective for mood."
+          "body": ". Pain and sleep, not depression.** Duloxetine has the higher grade for mood, so excluding depressive symptoms is wrong. A profile led by pain and sleep with a weaker mood effect fits pregabalin, which has the higher grade for pain, sleep, fatigue and HRQOL and the lower grade for mood."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Improves depressive symptoms only, without fibromyalgia analgesia.** Unlike agents acting solely on mood, SNRIs reduce peripheral pain signaling centrally and provide established fibromyalgia analgesia."
+          "body": ". Depression only, no analgesia.** Duloxetine is approved for fibromyalgia because it relieves pain, not only mood. A drug that may help depression more than chronic pain is closer to how SSRIs (selective serotonin reuptake inhibitors) are described, since they may be less effective than SNRIs for chronic pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Improves fatigue more strongly than pain or depressive mood.** Duloxetine has a stronger effect on pain and mood than on fatigue; milnacipran, a more potent norepinephrine reuptake inhibitor, is rated stronger for fatigue than for pain or mood."
+          "body": ". Fatigue more than pain or mood.** Fatigue is duloxetine's weaker domain (+), not its strongest. This profile describes milnacipran, a more potent norepinephrine reuptake inhibitor with the higher grade for fatigue and HRQOL and the lower grade for pain, sleep and mood."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Duloxetine is an FDA-approved SNRI for fibromyalgia that increases central serotonin and norepinephrine to modulate pain signaling and mood. In fibromyalgia, duloxetine **improves pain, depression, and health-related quality of life** (as well as sleep).\n"
+        "text": "Duloxetine is a serotonin-norepinephrine reuptake inhibitor (SNRI) and one of three FDA-approved fibromyalgia drugs, with milnacipran and pregabalin. Raising central nervous system serotonin and norepinephrine may block pain signals arriving from the periphery, and antidepressants may also improve sleep and emotional well-being. **Duloxetine improves pain, depression and quality of life in fibromyalgia, so it suits a patient whose pain comes with depressive symptoms.** In the comparison table of the three approved drugs, duloxetine has the higher grade (++) for pain, sleep, mood and health-related quality of life (HRQOL) and the lower grade (+) for fatigue; its adverse effects include headache, nausea, diarrhea and hepatotoxicity. A cautious start in older adults is 20 mg daily, rising slowly to 60 mg over several weeks (the label starts at 30 mg daily for 1 week); monitor blood pressure and orthostatic symptoms, and avoid duloxetine when creatinine clearance is below 30 mL/min or with chronic liver disease.\n\nShe has fibromyalgia with depressive symptoms and asks what duloxetine will do. The profile that matches is analgesia plus an antidepressant effect, with better health-related quality of life.\n"
       },
       {
         "options": [
@@ -137156,7 +137156,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1647, 1653, Table 103-7."
+        "text": "\nReference · Hazzard 8e, pp. 1647, 1649, 1653, Table 103-7. FDA label (Cymbalta), 2023, sections 2.5, 2.7, 5.3. AGS Beers Criteria, 2023."
       }
     ]
   },
@@ -233983,7 +233983,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Fibromyalgia has no single first-line drug: treatment starts with education, combines drug and non-drug therapy, and targets the patient's most bothersome symptoms. Duloxetine, milnacipran and pregabalin are the FDA-approved fibromyalgia drugs. **SNRIs such as duloxetine may be favored over tricyclics because they have fewer adverse effects, and duloxetine improves pain, depression and quality of life.** Strong opioids, by contrast, have no demonstrated efficacy in fibromyalgia.\n\nAge 75 makes sedating, anticholinergic and fall-provoking drugs the main hazard, and severe widespread pain is the leading symptom; duloxetine treats that pain without a tricyclic's anticholinergic burden.\n\n**A. Oxycodone with naloxone.** Strong opioids have no demonstrated efficacy in fibromyalgia, and their adverse effects can worsen both symptoms and function, so they are avoided. Tramadol has some trial support but is generally discouraged for its opioid-related adverse effects.\n**B. Duloxetine.** An approved fibromyalgia drug that improves pain, depression and quality of life, with fewer adverse effects than a tricyclic. It is started at 30 mg daily for 1 week, then raised to the 60 mg target. Nausea and orthostatic hypotension are common side effects that slow titration may reduce (orthostatic hypotension tends to appear in the first week and after dose increases); blood pressure should be monitored.\n**C. Clonazepam.** Benzodiazepines are not among the drugs with demonstrated effect in fibromyalgia, and in older adults the Beers Criteria advise avoiding them: they increase the risk of cognitive impairment, delirium, falls and fractures.\n**D. Amitriptyline.** Low-dose tricyclics (10 to 50 mg at night) do relieve fibromyalgia pain, and a sedating agent suits pain dominated by sleep disturbance. But even low doses cause anticholinergic sedation, confusion and constipation, may contribute to falls and prolong the QT interval, and the Beers Criteria advise avoiding amitriptyline in older adults.\n\nTrap: “severe pain” pulls toward an opioid, but severity does not make strong opioids effective in fibromyalgia.\n\nReference · Hazzard 8e, pp. 659, 1647, 1649, 1653, Tables 103-6, 103-7. Harrison 22e, pp. 2965–2966, Table 385-3. AGS Beers Criteria 2023, Tables 2–3. Cymbalta (duloxetine) prescribing information 2023, sections 2.5, 5.3.\n\nKey note: Hazzard 8e lists tramadol among fibromyalgia medications (Table 103-6, p. 1653) and recommends starting duloxetine at 20 mg daily and increasing to 60 mg slowly over at least several weeks (p. 1649).",
+    "explanation": "Fibromyalgia has no single first-line drug: treatment starts with education, combines drug and non-drug therapy, and targets the patient's most bothersome symptoms; exercise is the only strongly recommended therapy, and a drug is added mainly for severe pain or sleep disturbance. Duloxetine, milnacipran and pregabalin are the FDA-approved fibromyalgia drugs. **SNRIs such as duloxetine may be favored over tricyclics because they have fewer adverse effects, and duloxetine improves pain, depression and quality of life.** Strong opioids, by contrast, have no demonstrated efficacy in fibromyalgia.\n\nAge 75 makes sedating, anticholinergic and fall-provoking drugs the main hazard, and severe widespread pain is the leading symptom; duloxetine treats that pain without a tricyclic's anticholinergic burden.\n\n**A. Oxycodone with naloxone.** Strong opioids have no demonstrated efficacy in fibromyalgia, and their adverse effects can worsen both symptoms and function, so they are avoided. Tramadol has some trial support but is generally discouraged for its opioid-related adverse effects.\n**B. Duloxetine.** An approved fibromyalgia drug that improves pain, depression and quality of life, with fewer adverse effects than a tricyclic. It is started at 30 mg daily for 1 week, then raised to the 60 mg target, and avoided when creatinine clearance is below 30 mL/min or with chronic liver disease. Nausea and orthostatic hypotension (mostly in the first week and after dose increases) may be reduced by slow titration; blood pressure should be monitored.\n**C. Clonazepam.** Benzodiazepines are not among the drugs with demonstrated effect in fibromyalgia, and in older adults the Beers Criteria advise avoiding them: they increase the risk of cognitive impairment, delirium, falls and fractures.\n**D. Amitriptyline.** Low-dose tricyclics (10 to 50 mg at night) do relieve fibromyalgia pain, and a sedating agent suits pain dominated by sleep disturbance. But even low doses cause anticholinergic sedation, confusion and constipation, may contribute to falls and prolong the QT interval, and the Beers Criteria advise avoiding amitriptyline in older adults.\n\nTrap: “severe pain” pulls toward an opioid, but severity does not make strong opioids effective in fibromyalgia.\n\nReference · Hazzard 8e, pp. 659, 1647, 1649, 1653, Tables 103-6, 103-7. Harrison 22e, pp. 2965–2966, Table 385-3. EULAR revised fibromyalgia recommendations, 2017. AGS Beers Criteria, 2023, Tables 2, 3 and 6. Cymbalta (duloxetine) prescribing information 2023, sections 2.5, 2.7, 5.3.\n\nKey note: Hazzard 8e lists tramadol among fibromyalgia medications (Table 103-6, p. 1653) and recommends starting duloxetine at 20 mg daily and increasing to 60 mg slowly over at least several weeks (p. 1649).",
     "ref": "Hazzard 8e · p. 1647-1650",
     "images": [],
     "topic": 14,
@@ -234008,7 +234008,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Duloxetine.** An approved fibromyalgia drug that improves pain, depression and quality of life, with fewer adverse effects than a tricyclic. It is started at 30 mg daily for 1 week, then raised to the 60 mg target. Nausea and orthostatic hypotension are common side effects that slow titration may reduce (orthostatic hypotension tends to appear in the first week and after dose increases); blood pressure should be monitored."
+          "body": ". Duloxetine.** An approved fibromyalgia drug that improves pain, depression and quality of life, with fewer adverse effects than a tricyclic. It is started at 30 mg daily for 1 week, then raised to the 60 mg target, and avoided when creatinine clearance is below 30 mL/min or with chronic liver disease. Nausea and orthostatic hypotension (mostly in the first week and after dose increases) may be reduced by slow titration; blood pressure should be monitored."
         }
       ],
       [
@@ -234028,7 +234028,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Fibromyalgia has no single first-line drug: treatment starts with education, combines drug and non-drug therapy, and targets the patient's most bothersome symptoms. Duloxetine, milnacipran and pregabalin are the FDA-approved fibromyalgia drugs. **SNRIs such as duloxetine may be favored over tricyclics because they have fewer adverse effects, and duloxetine improves pain, depression and quality of life.** Strong opioids, by contrast, have no demonstrated efficacy in fibromyalgia.\n\nAge 75 makes sedating, anticholinergic and fall-provoking drugs the main hazard, and severe widespread pain is the leading symptom; duloxetine treats that pain without a tricyclic's anticholinergic burden.\n"
+        "text": "Fibromyalgia has no single first-line drug: treatment starts with education, combines drug and non-drug therapy, and targets the patient's most bothersome symptoms; exercise is the only strongly recommended therapy, and a drug is added mainly for severe pain or sleep disturbance. Duloxetine, milnacipran and pregabalin are the FDA-approved fibromyalgia drugs. **SNRIs such as duloxetine may be favored over tricyclics because they have fewer adverse effects, and duloxetine improves pain, depression and quality of life.** Strong opioids, by contrast, have no demonstrated efficacy in fibromyalgia.\n\nAge 75 makes sedating, anticholinergic and fall-provoking drugs the main hazard, and severe widespread pain is the leading symptom; duloxetine treats that pain without a tricyclic's anticholinergic burden.\n"
       },
       {
         "options": [
@@ -234051,7 +234051,7 @@
         ]
       },
       {
-        "text": "\nTrap: “severe pain” pulls toward an opioid, but severity does not make strong opioids effective in fibromyalgia.\n\nReference · Hazzard 8e, pp. 659, 1647, 1649, 1653, Tables 103-6, 103-7. Harrison 22e, pp. 2965–2966, Table 385-3. AGS Beers Criteria 2023, Tables 2–3. Cymbalta (duloxetine) prescribing information 2023, sections 2.5, 5.3.\n\nKey note: Hazzard 8e lists tramadol among fibromyalgia medications (Table 103-6, p. 1653) and recommends starting duloxetine at 20 mg daily and increasing to 60 mg slowly over at least several weeks (p. 1649)."
+        "text": "\nTrap: “severe pain” pulls toward an opioid, but severity does not make strong opioids effective in fibromyalgia.\n\nReference · Hazzard 8e, pp. 659, 1647, 1649, 1653, Tables 103-6, 103-7. Harrison 22e, pp. 2965–2966, Table 385-3. EULAR revised fibromyalgia recommendations, 2017. AGS Beers Criteria, 2023, Tables 2, 3 and 6. Cymbalta (duloxetine) prescribing information 2023, sections 2.5, 2.7, 5.3.\n\nKey note: Hazzard 8e lists tramadol among fibromyalgia medications (Table 103-6, p. 1653) and recommends starting duloxetine at 20 mg daily and increasing to 60 mg slowly over at least several weeks (p. 1649)."
       }
     ]
   },

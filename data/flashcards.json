@@ -14950,7 +14950,7 @@
     "id": "ch103-study-8",
     "chapter": "103",
     "front": "How do the authors start duloxetine in an older adult?",
-    "back": "Start at 20 mg daily and increase slowly toward 60 mg over at least several weeks if tolerated. Monitor blood pressure and orthostatic symptoms. (p1647, p1649)",
+    "back": "Start at 20 mg daily and increase slowly toward 60 mg over at least several weeks if tolerated. Monitor blood pressure and orthostatic symptoms. Current practice (not the book): the label starts at 30 mg daily for 1 week, then 60 mg, and duloxetine is avoided when creatinine clearance is below 30 mL/min (Cymbalta label, 2023; AGS Beers Criteria, 2023). (p1647, p1649)",
     "questionIds": [],
     "recallKeys": [
       "103s:8"
@@ -14989,7 +14989,7 @@
     "id": "ch103-study-11",
     "chapter": "103",
     "front": "Why start a gabapentinoid cautiously?",
-    "back": "Sedation and dizziness can impair balance. Titrate gradually and consider renal function. (p1649, p1653)",
+    "back": "Sedation and dizziness can impair balance. Titrate gradually and consider renal function: current practice (not the book) reduces the gabapentin or pregabalin dose when creatinine clearance is below 60 mL/min and avoids combining either with an opioid (AGS Beers Criteria, 2023). (p1649, p1653)",
     "questionIds": [],
     "recallKeys": [
       "103s:11"
