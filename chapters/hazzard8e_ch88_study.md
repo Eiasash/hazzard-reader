@@ -270,3 +270,39 @@ A T-score <strong>less than −2.0 SD</strong> alone, or <strong>less than −1.
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch41">Ham's chapter 41: Geriatric Oncology</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frailty and outcomes</strong></p>
+<ul>
+<li>In a meta-analysis of more than <strong>70</strong> studies, frail patients undergoing cancer surgery were about <strong>three times</strong> more likely to die within <strong>30 days</strong> and twice as likely to be discharged to a facility, stay longer or have complications. <span class="hams-cite">(Ham's p. 430)</span></li>
+<li>Before surgery, impaired ADLs/IADLs and cognitive impairment are associated with postoperative complications. <span class="hams-cite">(Ham's p. 430)</span></li>
+<li>Frail patients are almost <strong>five times</strong> more likely than fit patients to be intolerant of cancer treatment; among women aged <strong>65</strong> and older with breast cancer, those assessed as fit were more likely to receive hormonal treatment and were three times less likely to die of breast cancer. <span class="hams-cite">(Ham's p. 430)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Performance status and triage</strong></p>
+<ul>
+<li>Performance-status cut-offs: ECOG <strong>0–5</strong>, with <strong>&lt; 2</strong> = good performance; Karnofsky <strong>0–100</strong> (<strong>0</strong> = death, <strong>100</strong> = normal activity), with <strong>≥ 80</strong> = good performance. Both are subjective and miss comorbidity and cognition. <span class="hams-cite">(Ham's p. 430–431)</span></li>
+<li>Decision tree for patients aged <strong>&gt; 70</strong>: VES-13 <strong>&lt; 3</strong> → screen gait, cognition and geriatric syndromes (positive → CGA); VES-13 <strong>≥ 3</strong> → CGA, and if vulnerable, dose reduction plus geriatric interventions; obviously frail → CGA, then palliative care if confirmed frail. <span class="hams-cite">(Ham's p. 431)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cancer screening</strong></p>
+<ul>
+<li>PSA: USPSTF advises individualized decisions at <strong>55–69</strong> and no screening over <strong>70</strong>; the ACS offers informed decision-making to men over <strong>50</strong> with at least a <strong>10-year</strong> life expectancy. <span class="hams-cite">(Ham's p. 431)</span></li>
+<li>PLCO (yearly PSA for <strong>6 years</strong> in men <strong>55–74</strong>) showed no fall in prostate-cancer deaths, even after <strong>15 years</strong>. About <strong>30%–40%</strong> of positive PSA tests are false, and an estimated <strong>40%–60%</strong> of screen-found prostate cancers are overdiagnosed. <span class="hams-cite">(Ham's p. 431)</span></li>
+<li>Mammography: the ACS recommends biennial screening for women over <strong>55</strong> with a life expectancy of more than <strong>10 years</strong>, with no upper age cut-off; the USPSTF finds insufficient evidence over <strong>75</strong>. Observational benefit in older women may reflect lead-time or length-time bias. <span class="hams-cite">(Ham's p. 431)</span></li>
+<li>Colorectal: the ACS starts at <strong>45</strong> and continues to <strong>75</strong> if life expectancy is <strong>&gt; 10 years</strong>; at <strong>76–85</strong> the decision is individual, and screening is discouraged over <strong>85</strong> or with a life expectancy under <strong>10 years</strong>. Benefit is greatest in never-screened, treatment-fit older adults; before FOBT or FIT, confirm that they would accept colonoscopy if the result is positive. <span class="hams-cite">(Ham's p. 431–432)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Comorbidity and polypharmacy</strong></p>
+<ul>
+<li>In older cancer patients, diabetes is associated with higher overall mortality and cancer recurrence, and cardiovascular comorbidity raises mortality with neoadjuvant hormonal therapy for prostate cancer. Use the <strong>Charlson Comorbidity Index</strong> or <strong>CIRS</strong> to grade comorbidity and predict tolerance. <span class="hams-cite">(Ham's p. 432)</span></li>
+<li>Pharmacist-led deprescribing in older adults with cancer combines <strong>Beers</strong>, <strong>STOPP/START</strong> and the <strong>Medication Appropriateness Index</strong>; a pilot study reported symptom reduction and cost savings. Medication reconciliation at admission and discharge reduces clinically significant drug-related problems. <span class="hams-cite">(Ham's p. 433)</span></li>
+<li>ASCO-recommended CGA-guided management reduces both serious chemotherapy toxicity and <strong>falls</strong>. <span class="hams-cite">(Ham's p. 433)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Supportive care and decisions</strong></p>
+<ul>
+<li>If predicted life span is shorter than the expected time to recurrence, adjuvant treatment offers limited benefit. <span class="hams-cite">(Ham's p. 432)</span></li>
+<li>Older cancer patients face untreated pain, depression and a <strong>higher likelihood of suicide</strong> than younger patients. Screen for psychosocial risk routinely, especially at diagnostic and treatment junctures. <span class="hams-cite">(Ham's p. 433–434)</span></li>
+<li>ASCO advance care planning in advanced cancer: discuss prognosis, document a surrogate decision maker and complete advance directives early, because altered mental status may later limit capacity. <span class="hams-cite">(Ham's p. 434)</span></li>
+</ul>
+</div>

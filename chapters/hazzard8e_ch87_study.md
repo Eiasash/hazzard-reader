@@ -249,3 +249,47 @@ A postvoid residual (PVR) <strong>greater than 100 mL</strong> defined urinary r
 The chapter recommends <strong>20 to 35 g daily</strong> of fiber (starting at <strong>3 to 4 g daily</strong> and titrating upward). A fluid intake of <strong>1.5 to 2 L daily</strong> enhanced the effect of fiber in a randomized controlled trial of adults aged <strong>18 to 50 years</strong>, although this volume is often impractical for frail older adults (<a href="?chapter=87#p1370">p1370</a>).
 
 </details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch20">Ham's chapter 20: Constipation and Fecal Incontinence</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definitions</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1354: Ham's Rome IV requires the symptoms for the <strong>last 3 consecutive months</strong> with onset at least <strong>6 months</strong> before diagnosis (frequency item: fewer than three bowel movements per week); Hazzard's Rome IV table prints <strong>more than 25%</strong> of occasions for at least <strong>12 weeks in the last 12 months</strong>. <span class="hams-cite">(Ham's p. 200–201)</span></li>
+<li>Differs from Hazzard p. 1354: Ham's defines IBS-C by recurrent abdominal pain or discomfort at least <strong>3 days per month</strong> in the previous <strong>3 months</strong> (onset <strong>≥ 6 months</strong> before); Hazzard requires abdominal pain at least <strong>one day per week</strong> in the last three months. <span class="hams-cite">(Ham's p. 200)</span></li>
+<li>Ham's three primary constipation subtypes: <strong>slow transit</strong>, <strong>dyssynergic defecation</strong> and <strong>IBS-C</strong>; abdominal pain makes IBS-C more likely. IBS is less frequent from age <strong>≥ 50</strong>, so separating it from chronic idiopathic constipation matters less in older adults. <span class="hams-cite">(Ham's p. 200–201)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Evaluation</strong></p>
+<ul>
+<li>Alarm features that warrant weighing colonoscopy: hematochezia, positive fecal occult blood, obstructive symptoms, acute-onset or severe persistent treatment-resistant constipation, weight loss <strong>≥ 10 lb</strong>, change in stool caliber, family history of colon cancer or IBD; decide by shared decision-making in multimorbid older adults. <span class="hams-cite">(Ham's p. 202)</span></li>
+<li>The ACG finds inadequate evidence for routine laboratory tests in chronic constipation without alarm features, but most GI societies recommend a CBC as a screen, because new iron-deficiency anemia with bowel symptoms may call for colonoscopy. <span class="hams-cite">(Ham's p. 202)</span></li>
+<li>When slow transit and dyssynergic defecation coexist, treat the dyssynergia first. <span class="hams-cite">(Ham's p. 203)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Fiber and fluids</strong></p>
+<ul>
+<li>Raise fiber by <strong>5 g/day</strong> at <strong>1-week</strong> intervals to <strong>25–30 g/day</strong> (recommended intake <strong>20 to 35 g/day</strong>; most Americans eat <strong>5 to 10 g/day</strong>). A bran plus prune or pear juice "constipation recipe" (<strong>1 to 2 tablespoons</strong> daily) can help. <span class="hams-cite">(Ham's p. 202–203)</span></li>
+<li>Consensus total fluid intake is <strong>91 ounces</strong>/day from all beverages and food; patients on fiber should drink <strong>30 mL/kg</strong> body weight daily to avoid worsening constipation or impaction. <span class="hams-cite">(Ham's p. 203–204)</span></li>
+<li>Take fiber <strong>1 hour before or 2 hours after</strong> other medicines, as it can inhibit their absorption. <span class="hams-cite">(Ham's p. 204)</span></li>
+<li>Bulk agents are first-line, but not for: high-dose opioid users, dysphagia, resection of most of the colon, suspected rectal mass or bowel obstruction, limited mobility, or inadequate fluid intake. Stool softeners alone are also poor treatment for constipation on narcotics. <span class="hams-cite">(Ham's p. 204–205)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Laxatives</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1372: Ham's grades <strong>senna</strong>, <strong>bisacodyl</strong>, <strong>psyllium</strong> and <strong>lactulose</strong> as Grade A (PEG also A; docusate Grade B; magnesium hydroxide and mineral oil Grade C); Hazzard calls published evidence poor for senna, magnesium hydroxide, bisacodyl and stool softeners and gives lactulose and psyllium level 2 (PEG level 1). <span class="hams-cite">(Ham's p. 204)</span></li>
+<li>Ham's also grades the secretagogues <strong>lubiprostone</strong>, <strong>linaclotide</strong>, <strong>plecanatide</strong> and the 5-HT<sub>4</sub> agonist <strong>prucalopride</strong> Grade A, and calcium polycarbophil and methylcellulose Grade B. <span class="hams-cite">(Ham's p. 204)</span></li>
+<li>Low-dose PEG <strong>17 g/day</strong> is well tolerated in older adults; <strong>34 g/day</strong> may cause bloating, cramping and flatulence. Lactulose is less effective than low-dose PEG. <span class="hams-cite">(Ham's p. 205)</span></li>
+<li>Use PEG or magnesium hydroxide with <strong>extreme caution in heart failure or chronic kidney disease</strong>: electrolyte imbalance (e.g., hypokalemia) and diarrhea. <span class="hams-cite">(Ham's p. 205)</span></li>
+<li>Linaclotide: in two phase 3 trials, diarrhea was the commonest adverse event and led to discontinuation in <strong>4%</strong>; long-term risks and benefits are unknown. <span class="hams-cite">(Ham's p. 205)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Enemas and fecal impaction</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1376: Ham's bans sodium phosphate enemas in older adults (hypotension, volume depletion, electrolyte disturbance, renal failure, long QT) and allows tap-water and soapsuds enemas sparingly; Hazzard avoids only <em>regular</em> phosphate enemas in renal impairment, reports daily phosphate enemas clearing overflow incontinence in <strong>94%</strong>, and forbids soapsuds enemas. <span class="hams-cite">(Ham's p. 205)</span></li>
+<li>An impaction can be soft: what defines it is a large stool mass. A mass high in the rectum or in the sigmoid escapes the rectal examination, so order an abdominal X-ray when impaction is suspected. <span class="hams-cite">(Ham's p. 205)</span></li>
+<li>Disimpaction sequence: digital fragmentation, then a warm-water enema with mineral oil; if these fail, local anesthesia of the anal canal with abdominal massage; rarely colonoscopy with a snare. Abdominal tenderness or bleeding suggests perforation or ischemia. <span class="hams-cite">(Ham's p. 205–206)</span></li>
+</ul>
+<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Constipation</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1372: Ham's says stimulant laxatives (senna, bisacodyl) should be avoided if possible, after fiber and osmotic agents such as PEG; Hazzard calls senna a cheap and safe agent for older patients. <span class="hams-cite">(Ham's p. 477)</span></li>
+</ul>
+</div>

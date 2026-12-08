@@ -15,9 +15,12 @@ window.HazzardQuestionData = (() => {
       return assignment?{...q,chapter:assignment[0],chapterTitle:assignment[1]}:q;
     }));
   }
-  function catalog(){return catalogPromise ||= readerRows('data/mcq/catalog.json').then(items=>{byId=new Map(items.map(q=>[q.id,q]));for(const [id,q] of bodies)if(byId.has(id))Object.assign(byId.get(id),q);return items;}).catch(e=>{catalogPromise=null;throw e;});}
+  // Questions of a private pack imported on this device join as practice items; their bodies come with them.
+  const privateRows=()=>window.HazzardPrivateBank?HazzardPrivateBank.questions().catch(()=>[]):Promise.resolve([]);
+  function catalog(){return catalogPromise ||= Promise.all([readerRows('data/mcq/catalog.json'),privateRows()]).then(([items,extra])=>{if(extra.length){const known=new Set(items.map(q=>q.id));for(const q of extra)if(!known.has(q.id)){items.push(q);bodies.set(q.id,q);}}byId=new Map(items.map(q=>[q.id,q]));for(const [id,q] of bodies)if(byId.has(id))Object.assign(byId.get(id),q);return items;}).catch(e=>{catalogPromise=null;throw e;});}
   function ready(q){return bodies.has(q.id)&&Array.isArray(q.o)&&Object.hasOwn(q,'explanation');}
   async function hydrate(items){
+    for(const q of items)if(q.privatePack&&!bodies.has(q.id))bodies.set(q.id,q);
     await Promise.all([...new Set(items.filter(q=>!bodies.has(q.id)).map(q=>q.id.slice(4,6)))].map(key=>{
       if(!chunks.has(key))chunks.set(key,readerRows('data/mcq/chunks/'+key+'.json').then(rows=>{
         for(const q of rows){bodies.set(q.id,q);const item=byId?.get(q.id);if(item)Object.assign(item,q);}
@@ -57,7 +60,7 @@ window.HazzardQuestionData = (() => {
         if(q.retired)continue;
         const opts=options?.[q.id]||(Array.isArray(q.o)&&q.o.every(x=>typeof x==='string')?q.o:[]);
         const ext=extraById.get(q.id)||q.explanation||'';
-        map.set(q.id,{stem:q.q||'',options:opts,extra:ext});
+        map.set(q.id,q.privatePack?{stem:HazzardPrivateBank.plain(q.q),options:q.o.map(HazzardPrivateBank.plain),extra:HazzardPrivateBank.plain(q.explanation)}:{stem:q.q||'',options:opts,extra:ext});
       }
       return map;
     }).catch(e=>{searchTextPromise=null;throw e;});

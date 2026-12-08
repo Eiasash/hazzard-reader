@@ -73,7 +73,11 @@ window.HazzardStudyHome = (() => {
       for(const [ch,row] of Object.entries(data.studyPassages||{})){
         studyPassages[ch]={q:new Set(ids(row.q||[])),p:new Set(row.p||[]),o:new Set(row.o||[])};
       }
-      const review={catalog,toc:{chapters:data.toc},topics:data.topics,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
+      // A private pack imported on this device adds its questions (and any topics the bank lacks); none otherwise.
+      const extra=window.HazzardPrivateBank?await HazzardPrivateBank.questions().catch(()=>[]):[];
+      if(extra.length){const known=new Set(catalog.map(q=>q.id));for(const q of extra)if(!known.has(q.id))catalog.push(q);}
+      const topicList=extra.length?await HazzardPrivateBank.topics(data.topics):data.topics;
+      const review={catalog,toc:{chapters:data.toc},topics:topicList,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
         evidence:{questions:{},study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true])),studyPassages}};
       return {catalog,review,changes:[...changes,...HazzardChanged.legacy()],evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[])};
     }).catch(error=>{window.HazzardEarlyFetch?.delete(window.HazzardHomeSummary);homeSummary=null;throw error;});

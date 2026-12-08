@@ -42,7 +42,8 @@ def _extract_cram_key_numbers(src, manifest, evidence):
         if not study_file:
             continue
         md = (src / "chapters" / study_file).read_text(encoding="utf-8").replace("\r\n", "\n")
-        match = re.search(r"^## Key numbers[ \t]*\n([\s\S]*?)(?=^## |^<nav\b[^>]*\bchapter-nav\b|\Z)", md, re.M)
+        # The Ham's 8e section (<h2 id="hams-8e">) closes a Study file and is never part of its Key numbers.
+        match = re.search(r"^## Key numbers[ \t]*\n([\s\S]*?)(?=^## |^<h2 id=\"hams-8e\">|^<nav\b[^>]*\bchapter-nav\b|\Z)", md, re.M)
         if not match:
             continue
         body_md = match.group(1)

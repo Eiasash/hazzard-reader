@@ -300,3 +300,67 @@ HLA-B&#42;15:02 is linked to carbamazepine- and oxcarbazepine-associated SJS/TEN
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch32">Ham's chapter 32: Persistent Pain</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and pain types</strong></p>
+<ul>
+<li>About <strong>65%</strong> of nursing home residents say their pain is undertreated. Persistent pain carries <strong>five times</strong> the odds of ongoing depression or anxiety, and in dementia it speeds functional loss and worsens anxiety, aggression and depression. <span class="hams-cite">(Ham's p. 318)</span></li>
+<li><strong>Nociplastic pain</strong> (newer category): pain from altered nociception <strong>without</strong> evidence of tissue damage or of a somatosensory lesion; often widespread, with fatigue, mood and cognitive change and poor sleep. Examples: <strong>fibromyalgia</strong>, complex regional pain syndrome, irritable bowel syndrome. <span class="hams-cite">(Ham's p. 319)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment</strong></p>
+<ul>
+<li>Structured history <strong>OPQRST(U)</strong>: Onset (acute vs persistent), Provoking and palliating factors, Quality (in the patient's own words), Region and radiation, Severity (now, yesterday, last week, after medication), Timing, and Understanding (impact on function and ADLs). In dementia, observe behavior and activity change and minimize reliance on vital signs. <span class="hams-cite">(Ham's p. 320–321)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>NSAIDs, corticosteroids and acetaminophen</strong></p>
+<ul>
+<li>In a meta-analysis of NSAID cardiovascular safety, <strong>naproxen</strong> was least harmful. <strong>Celecoxib</strong> is the only COX-2 inhibitor left on the US market and is listed as preferred when an older adult needs an NSAID (less GI toxicity). Beers: avoid <strong>scheduled</strong> nonselective NSAIDs, even short-term, with a corticosteroid, antiplatelet or anticoagulant. <span class="hams-cite">(Ham's p. 321–322)</span></li>
+<li>NSAID doses: ibuprofen <strong>400–800 mg</strong> q6–8h, max <strong>3200 mg/day</strong>; naproxen <strong>220–500 mg</strong> BID; celecoxib <strong>100–200 mg</strong> daily to BID. <span class="hams-cite">(Ham's p. 322)</span></li>
+<li><strong>Dexamethasone</strong> is the preferred steroid for pain (low mineralocorticoid effect, long half-life); use short-term, especially in frail patients, though benefit may outweigh risk in palliative care. Do <strong>not combine</strong> corticosteroids with NSAIDs. <span class="hams-cite">(Ham's p. 321–323)</span></li>
+<li>Differs from Hazzard p. 1062: Ham's gives a suggested maximum acetaminophen dose of <strong>3000 mg/day</strong> in older adults (lower in severe liver disease or active alcohol misuse); Hazzard gives a maximum of <strong>4000 mg/day</strong>, with <strong>2000 to 3000 mg</strong> only in hepatic impairment or a history of alcohol use. <span class="hams-cite">(Ham's p. 323)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Topical agents</strong></p>
+<ul>
+<li><strong>Lidocaine 5% patch</strong>: up to <strong>3 patches</strong> on intact skin, <strong>12 h on, 12 h off</strong>; less than <strong>5%</strong> is absorbed systemically. A meta-analysis found topical lidocaine the <strong>preferred agent for postherpetic neuralgia</strong>; 5% gel may be more cost-effective; evidence for other conditions is limited. <span class="hams-cite">(Ham's p. 322–323)</span></li>
+<li><strong>Capsaicin</strong> desensitizes TRPV1: low-strength gel (<strong>0.025%</strong> or <strong>0.075%</strong>) needs regular use for <strong>4–6 weeks</strong> before effect; a clinician-applied <strong>8% patch</strong> for PHN gives analgesia for up to <strong>3 months</strong>. <span class="hams-cite">(Ham's p. 322–323)</span></li>
+<li>Topical NSAIDs (diclofenac gel <strong>1%</strong>, <strong>3%</strong>; up to <strong>4 times daily</strong>) suit localized hand/knee osteoarthritis and acute strains and sprains; safer than oral NSAIDs but still absorbed, so use caution in severe renal insufficiency. <span class="hams-cite">(Ham's p. 322–323)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Before starting an opioid</strong></p>
+<ul>
+<li>Universal precautions before opioids for persistent pain: comprehensive pain assessment, opioid risk screening (e.g., <strong>Opioid Risk Tool-Revised</strong>), informed consent with a treatment agreement, prescription drug monitoring program review, <strong>urine drug screen</strong>, education including naloxone, and reassessment of benefit vs risk. <span class="hams-cite">(Ham's p. 324)</span></li>
+<li>Co-prescribe <strong>naloxone</strong> with current or past substance use disorder, high-dose opioids (typically <strong>&gt;50 mg</strong> oral morphine equivalent), increased overdose risk (frail older adults, organ dysfunction) or home safety risks (young children or family members with substance use). <span class="hams-cite">(Ham's p. 324)</span></li>
+<li>Aging body composition changes opioid handling: <strong>fat-soluble</strong> opioids (fentanyl, codeine, methadone) spread more widely, giving lower blood levels and a <strong>longer half-life</strong>; <strong>water-soluble</strong> ones (morphine, oxycodone, hydromorphone) reach <strong>higher blood levels</strong>. Begin with a short-acting opioid at the smallest dose that works. <span class="hams-cite">(Ham's p. 324)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Choosing an opioid</strong></p>
+<ul>
+<li><strong>Morphine</strong>: renally excreted metabolites (morphine-3- and -6-glucuronide) accumulate; avoid in renal failure, and most use caution at <strong>GFR &lt;50</strong>; <strong>7.5 mg</strong> is often used in the opioid-naive. <strong>Hydromorphone</strong> (about <strong>4×</strong> morphine potency) is preferred in renal or liver impairment. <span class="hams-cite">(Ham's p. 323–324)</span></li>
+<li><strong>Tramadol</strong> is a prodrug (CYP2D6) that also blocks serotonin and norepinephrine reuptake: serotonin syndrome, many interactions, lower seizure threshold; max <strong>400 mg/day</strong>, <strong>300 mg</strong> in older adults. <strong>Codeine</strong>: up to <strong>10%</strong> of people cannot convert it to morphine (ineffective), while rapid metabolizers get excess effect. <strong>Meperidine</strong>: do not use (delirium, seizures). <span class="hams-cite">(Ham's p. 323–325)</span></li>
+<li>Most extended-release opioids are for <strong>opioid-tolerant</strong> patients only: at least <strong>60 mg</strong> oral morphine, <strong>30 mg</strong> oral oxycodone or <strong>8 mg</strong> hydromorphone daily; move to them after an initial immediate-release trial. <span class="hams-cite">(Ham's p. 325)</span></li>
+<li><strong>Methadone</strong>: mu agonist plus <strong>NMDA antagonist</strong> and serotonin/norepinephrine reuptake inhibitor (useful in neuropathic pain); usable in renal impairment. Half-life <strong>12 to 190 hours</strong>, so titrate no more often than every <strong>5 days</strong>; analgesia lasts only <strong>6–12 hours</strong>. Get an <strong>ECG</strong> first (QT, torsades) and involve a pain or palliative specialist; table start <strong>2.5 mg</strong> every 6–12 h. <span class="hams-cite">(Ham's p. 323–325)</span></li>
+<li><strong>Buprenorphine</strong> is recommended as a <strong>first-line analgesic</strong>: a high-affinity partial mu agonist with a <strong>ceiling on respiratory depression</strong> and fewer adverse effects; relatively safe in renal failure and mild–moderate hepatic impairment; <strong>no age-based dose adjustment</strong>. The low-dose patch and buccal film can start in the opioid-naive or up to <strong>80</strong> and <strong>160 mg</strong> oral morphine equivalent daily, respectively. <span class="hams-cite">(Ham's p. 325)</span></li>
+<li>Patch intervals: buprenorphine <strong>5 mcg/hr q7d</strong> (may need q5d for end-of-dose failure); fentanyl <strong>12.5–25 mcg/hr q3d</strong> (may need q48h), not for the opioid-naive (less than <strong>60 mg</strong> morphine equivalent). <span class="hams-cite">(Ham's p. 322)</span></li>
+<li><strong>Fentanyl patch</strong> (up to <strong>100×</strong> morphine potency, lasts up to <strong>72 hours</strong>): absorption is unpredictable in <strong>cachexia</strong>; avoid heating pads over the patch; unsuitable for acute or rapidly changing pain; serotonin syndrome risk with SSRIs, SNRIs or TCAs. <span class="hams-cite">(Ham's p. 325)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Opioid adverse effects</strong></p>
+<ul>
+<li>Typical duration of opioid side effects: nausea <strong>3–7 days</strong>, pruritus <strong>7–10 days</strong> (rotate if persistent), drowsiness <strong>2–3 days</strong>, constipation <strong>indefinite</strong> (no tolerance develops). Treat nausea with D2 antagonists (haloperidol, prochlorperazine) or ondansetron. <span class="hams-cite">(Ham's p. 325–326)</span></li>
+<li>Laxatives are always recommended with opioids: stimulant (senna, bisacodyl) and/or osmotic (PEG, lactulose, milk of magnesia); <strong>docusate is ineffective</strong> for opioid-induced constipation. <span class="hams-cite">(Ham's p. 325)</span></li>
+<li>Prophylactic bowel regimen with any opioid: <strong>senna 8.6 mg</strong> daily, increasing up to <strong>8 tablets</strong> daily. <span class="hams-cite">(Ham's p. 323)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Adjuvant analgesics</strong></p>
+<ul>
+<li>Gabapentinoids: pregabalin bioavailability <strong>&gt;90%</strong> vs gabapentin <strong>30%–60%</strong>; switch gabapentin to pregabalin at <strong>1:6</strong>; an adequate trial at a therapeutic dose is about <strong>4 weeks</strong>. <span class="hams-cite">(Ham's p. 325)</span></li>
+<li>Ham's titration: gabapentin <strong>100–300 mg</strong> at bedtime, increase by 100–300 mg <strong>q3d</strong> up to <strong>1800–3600 mg/day</strong> in three doses; pregabalin <strong>50–75 mg</strong> two to three times daily, up to <strong>200 mg</strong> three times daily; both renally excreted, so reduce the dose in renal failure. <span class="hams-cite">(Ham's p. 322)</span></li>
+<li>SNRI dosing: duloxetine start <strong>20–30 mg</strong>, then <strong>60 mg</strong> daily with food (hyponatremia; serotonin syndrome with SSRIs); venlafaxine <strong>37.5 mg</strong> rising weekly to max <strong>225 mg</strong> (hypertension, seizures), serotonergic only below <strong>150 mg/day</strong> and noradrenergic above. <strong>SSRIs</strong> have not shown efficacy for pain. <span class="hams-cite">(Ham's p. 322)</span></li>
+<li>Duloxetine has the most robust SNRI evidence for neuropathic pain; dose at <strong>bedtime</strong> to limit sedation; time to efficacy may be <strong>4 to 6 weeks</strong>. <span class="hams-cite">(Ham's p. 326)</span></li>
+<li>Muscle relaxants: avoid <strong>cyclobenzaprine</strong> (a tricyclic with anticholinergic effects); <strong>baclofen</strong> and <strong>tizanidine</strong> are the preferred long-term agents for spasm, used cautiously. Baclofen causes withdrawal if tapered too fast; tizanidine is better tolerated but causes <strong>orthostatic hypotension</strong>. <span class="hams-cite">(Ham's p. 326)</span></li>
+<li><strong>Cannabis</strong>: efficacy uncertain and seen only in <strong>neuropathic</strong> pain; THC content varies, so it cannot be prescribed and monitored. <strong>CBD oil</strong> has mixed results in older adults, with minimal psychoactive effects. <span class="hams-cite">(Ham's p. 326)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nonpharmacologic and interventional treatment</strong></p>
+<ul>
+<li>A systematic review of over <strong>2600</strong> older adults found <strong>CBT</strong> lowered pain and catastrophizing and raised self-efficacy. Short mindfulness programs in primary care gave inconclusive results, possibly helping when delivered by a clinician for <strong>5 minutes</strong> or more. Water-based exercise helps chronic low back pain long term. <span class="hams-cite">(Ham's p. 326–327)</span></li>
+<li>Procedures: epidural steroid for lumbosacral radicular pain helps briefly and may postpone surgery, <strong>without lasting benefit</strong>; visceral pain may respond to sympathetic blocks (<strong>celiac plexus</strong>, lumbar sympathetic, superior hypogastric, stellate ganglion); epidural or intrathecal pumps suit hard-to-control pain, including noncancer pain; joint and trigger-point injections are primary-care procedures. <span class="hams-cite">(Ham's p. 327)</span></li>
+</ul>
+</div>

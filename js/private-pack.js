@@ -1,8 +1,10 @@
 /* Private question packs (private-pack.html, opened from Settings and from Practice > More tools).
-   A pack is a JSON file ("hazzard-private-pack-v1") the reader imports from this device with a file picker.
-   Its questions, images, the answers given to them and the current session live only in this browser's
-   IndexedDB database hazzard-private-packs-v1. Nothing here fetches or uploads anything; the pack is never
-   cached by the worker, backed up with the notebook, synced, searched or counted with the bank's questions.
+   A pack is a JSON file ("hazzard-private-pack-v1": questions; "-v2": questions and/or Study notes) the reader
+   imports from this device with a file picker. Its questions, notes, images, the answers given here and the
+   current session live only in this browser's IndexedDB database hazzard-private-packs-v1. Nothing here fetches
+   or uploads anything; the pack is never cached by the worker, backed up with the notebook or synced.
+   In the reader, js/private-bank.js adds the imported questions to the question bank as practice items and shows
+   the notes at the end of their chapter's Summary, on this device only.
    The reader's localStorage is only read (stage-a-display-v4: theme and text size), never written. */
 (() => {
 'use strict';
@@ -27,8 +29,9 @@ darkQuery.addEventListener?.('change', applyDisplay);
 addEventListener('storage', event => { if (event.key === null || event.key === 'stage-a-display-v4') { readDisplay(); applyDisplay(); } });
 
 // ---- Storage: one IndexedDB database, keys are "<pack id>|<item id>" --------------------------------
-const DB_NAME = 'hazzard-private-packs-v1', FORMAT = 'hazzard-private-pack-v1';
-const STORES = ['packs', 'questions', 'images', 'answers', 'sessions'];
+// v1 packs hold questions; v2 packs may also hold Study notes (shown by js/private-bank.js in the reader's Study pages).
+const DB_NAME = 'hazzard-private-packs-v1', FORMAT = 'hazzard-private-pack-v1', FORMAT_V2 = 'hazzard-private-pack-v2';
+const STORES = ['packs', 'questions', 'images', 'answers', 'sessions', 'notes'];
 const PACK_ID = /^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$/, QUESTION_ID = /^[A-Za-z0-9_.-]{1,80}$/;
 const IMAGE_URI = /^data:(image\/(?:png|jpeg|gif|webp));base64,([A-Za-z0-9+/=\s]+)$/;
 const key = (pack, id) => pack + '|' + id;
@@ -37,12 +40,13 @@ let opening = null;
 function db() {
   opening ||= new Promise((resolve, reject) => {
     if (!self.indexedDB) { reject(new UserError('This browser cannot store question packs.')); return; }
-    const request = indexedDB.open(DB_NAME, 1);
+    // Version 2 adds the notes store; an existing version-1 database keeps every store and record as it is.
+    const request = indexedDB.open(DB_NAME, 2);
     request.onupgradeneeded = () => {
-      const base = request.result;
-      base.createObjectStore('packs', {keyPath: 'id'});
-      for (const name of ['questions', 'images', 'answers']) base.createObjectStore(name, {keyPath: 'key'});
-      base.createObjectStore('sessions', {keyPath: 'pack'});
+      const base = request.result, has = name => base.objectStoreNames.contains(name);
+      if (!has('packs')) base.createObjectStore('packs', {keyPath: 'id'});
+      for (const name of ['questions', 'images', 'answers', 'notes']) if (!has(name)) base.createObjectStore(name, {keyPath: 'key'});
+      if (!has('sessions')) base.createObjectStore('sessions', {keyPath: 'pack'});
     };
     request.onsuccess = () => { const base = request.result; base.onversionchange = () => { base.close(); opening = null; }; resolve(base); };
     request.onerror = () => reject(request.error);
@@ -131,10 +135,33 @@ function imageBlob(uri) {
 }
 
 // ---- Pack file check ---------------------------------------------------------------------------------
+const CHAPTER_ID = /^\d{1,3}$/;
+// v2 notes: [{id, hazzardChapter, source, sourceChapter, title, sections: [{heading, points: [{html, page}]}]}].
+function readNotes(list) {
+  const seen = new Set(), notes = [];
+  let skipped = 0;
+  const text = (value, max) => typeof value === 'string' ? value.trim().slice(0, max) : '';
+  for (const n of Array.isArray(list) ? list : []) {
+    const sections = (Array.isArray(n?.sections) ? n.sections : []).map(s => ({
+      heading: text(s?.heading, 200),
+      points: (Array.isArray(s?.points) ? s.points : []).filter(p => typeof p?.html === 'string' && p.html.trim())
+        .map(p => ({html: p.html, page: text(String(p.page ?? ''), 40)})),
+    })).filter(s => s.points.length);
+    const ok = n && typeof n.id === 'string' && QUESTION_ID.test(n.id) && !seen.has(n.id) && CHAPTER_ID.test(String(n.hazzardChapter ?? '')) && sections.length;
+    if (!ok) { skipped++; continue; }
+    seen.add(n.id);
+    notes.push({id: n.id, hazzardChapter: String(n.hazzardChapter), source: text(n.source, 160), sourceChapter: text(String(n.sourceChapter ?? ''), 40),
+      title: text(n.title, 200), sections});
+  }
+  return {notes, skipped};
+}
 function readPack(data) {
-  if (!data || typeof data !== 'object' || data.format !== FORMAT) throw new UserError('This file is not a question pack (format ' + FORMAT + ').');
+  const v2 = data?.format === FORMAT_V2;
+  if (!data || typeof data !== 'object' || (data.format !== FORMAT && !v2)) throw new UserError('This file is not a question pack (format ' + FORMAT + ' or ' + FORMAT_V2 + ').');
   if (typeof data.id !== 'string' || !PACK_ID.test(data.id)) throw new UserError('The pack has no valid id.');
-  if (!Array.isArray(data.questions) || !data.questions.length) throw new UserError('The pack holds no questions.');
+  const read = v2 ? readNotes(data.notes) : {notes: [], skipped: 0};
+  if (v2 && Array.isArray(data.notes) && data.notes.length && !read.notes.length) throw new UserError('None of the pack’s notes could be read.');
+  if (!Array.isArray(data.questions) || (!data.questions.length && !read.notes.length)) throw new UserError('The pack holds no questions.');
   const seen = new Set(), questions = [];
   let skipped = 0;
   for (const q of data.questions) {
@@ -149,11 +176,16 @@ function readPack(data) {
       explanation: typeof q.explanation === 'string' ? q.explanation : '',
       topic: typeof q.topic === 'string' && q.topic.trim() ? q.topic.trim().slice(0, 120) : 'Other',
       chapters: Array.isArray(q.chapters) ? q.chapters.filter(n => Number.isInteger(n) && n > 0 && n < 10000).slice(0, 20) : [],
+      // Optional reader placement (Hazzard chapter, bank topic, source line); kept only when the pack carries it.
+      ...(CHAPTER_ID.test(String(q.hazzardChapter ?? '')) ? {hazzardChapter: String(q.hazzardChapter)} : {}),
+      ...(typeof q.bankTopic === 'string' && q.bankTopic.trim() ? {bankTopic: q.bankTopic.trim().slice(0, 120)} : {}),
+      ...(typeof q.sourceLine === 'string' && q.sourceLine.trim() ? {sourceLine: q.sourceLine.trim().slice(0, 240)} : {}),
     });
   }
-  if (!questions.length) throw new UserError('None of the pack’s questions could be read.');
+  if (!questions.length && !read.notes.length) throw new UserError('None of the pack’s questions could be read.');
   const text = (value, max) => typeof value === 'string' ? value.trim().slice(0, max) : '';
-  return {id: data.id, title: text(data.title, 160) || data.id, note: text(data.note, 400), createdAt: text(data.createdAt, 40), questions, skipped};
+  return {id: data.id, title: text(data.title, 160) || data.id, note: text(data.note, 400), createdAt: text(data.createdAt, 40), questions, skipped,
+    notes: read.notes, notesSkipped: read.skipped};
 }
 
 const nextTurn = () => new Promise(resolve => setTimeout(resolve, 0));
@@ -168,10 +200,15 @@ async function importFile(file, progress) {
   for (let i = 0; i < pack.questions.length; i++) {
     const q = pack.questions[i];
     records.push({key: key(pack.id, q.id), pack: pack.id, id: q.id, topic: q.topic, chapters: q.chapters, answer: q.answer,
-      stem: importHTML(q.stem, images), options: q.options.map(o => importHTML(o, images)), explanation: importHTML(q.explanation, images)});
+      stem: importHTML(q.stem, images), options: q.options.map(o => importHTML(o, images)), explanation: importHTML(q.explanation, images),
+      ...(q.hazzardChapter ? {hazzardChapter: q.hazzardChapter} : {}), ...(q.bankTopic ? {bankTopic: q.bankTopic} : {}),
+      ...(q.sourceLine ? {sourceLine: q.sourceLine} : {})});
     topics.set(q.topic, (topics.get(q.topic) || 0) + 1);
     if (i % 50 === 49) { progress('Preparing questions: ' + (i + 1) + ' of ' + pack.questions.length + '…'); await nextTurn(); }
   }
+  const notes = pack.notes.map(n => ({key: key(pack.id, n.id), pack: pack.id, id: n.id, hazzardChapter: n.hazzardChapter, source: n.source,
+    sourceChapter: n.sourceChapter, title: n.title,
+    sections: n.sections.map(s => ({heading: s.heading, points: s.points.map(p => ({html: importHTML(p.html, images), page: p.page}))}))}));
   progress('Preparing ' + images.size + ' images…'); await nextTurn();
   const blobs = [];
   for (const [uri, number] of images) {
@@ -183,12 +220,16 @@ async function importFile(file, progress) {
   const meta = {id: pack.id, title: pack.title, note: pack.note, createdAt: pack.createdAt, importedAt: Date.now(),
     count: records.length, skipped: pack.skipped, images: blobs.length,
     topics: [...topics].sort((a, b) => a[0].localeCompare(b[0])).map(([name, count]) => ({name, count}))};
+  // A v1 pack's record keeps exactly the v1 fields; only a pack with notes records them.
+  if (notes.length) Object.assign(meta, {notes: notes.length, notesSkipped: pack.notesSkipped,
+    noteChapters: [...new Set(notes.map(n => n.hazzardChapter))].sort((a, b) => a - b)});
   progress('Saving on this device…');
   await tx(STORES, 'readwrite', t => {
-    const questions = t.objectStore('questions'), stored = t.objectStore('images');
-    questions.delete(range(pack.id)); stored.delete(range(pack.id));
+    const questions = t.objectStore('questions'), stored = t.objectStore('images'), notesStore = t.objectStore('notes');
+    questions.delete(range(pack.id)); stored.delete(range(pack.id)); notesStore.delete(range(pack.id));
     for (const record of records) questions.put(record);
     for (const record of blobs) stored.put(record);
+    for (const record of notes) notesStore.put(record);
     t.objectStore('packs').put(meta);
     // A session survives a re-import only when every one of its questions is still in the pack.
     if (session && !session.order.every(id => ids.has(id))) t.objectStore('sessions').delete(pack.id);
@@ -199,7 +240,7 @@ async function importFile(file, progress) {
 async function removePack(pack) {
   await tx(STORES, 'readwrite', t => {
     t.objectStore('packs').delete(pack);
-    for (const name of ['questions', 'images', 'answers']) t.objectStore(name).delete(range(pack));
+    for (const name of ['questions', 'images', 'answers', 'notes']) t.objectStore(name).delete(range(pack));
     t.objectStore('sessions').delete(pack);
   });
   cache.delete(pack);
@@ -298,7 +339,9 @@ async function renderHome(message = '') {
     importButton.disabled = true;
     try {
       const meta = await importFile(file, text => { status.textContent = text; });
-      await renderHome('Imported “' + meta.title + '”: ' + number(meta.count) + ' questions' + (meta.skipped ? ' (' + number(meta.skipped) + ' incomplete question' + (meta.skipped === 1 ? '' : 's') + ' left out)' : '') + '.');
+      const noteText = meta.noteChapters?.length ? 'Study notes for ' + number(meta.noteChapters.length) + ' chapters' : '';
+      await renderHome('Imported “' + meta.title + '”: ' + [meta.count ? number(meta.count) + ' questions' : '', noteText].filter(Boolean).join(' and ') +
+        (meta.skipped ? ' (' + number(meta.skipped) + ' incomplete question' + (meta.skipped === 1 ? '' : 's') + ' left out)' : '') + '.');
     } catch (error) {
       importButton.disabled = false;
       status.textContent = error instanceof UserError ? error.message :
@@ -310,7 +353,7 @@ async function renderHome(message = '') {
   const cards = [];
   for (const pack of packs) cards.push(await packCard(pack));
   show([
-    el('p', {class: 'pp-intro', text: 'Questions you import stay in this browser on this device only. They are never uploaded, synced, saved in notebook backups or counted in the question bank, and they work offline.'}),
+    el('p', {class: 'pp-intro', text: 'Packs you import stay in this browser on this device only. They are never uploaded, synced or saved in notebook backups, and they work offline. Imported questions also join the question bank as practice items, and notes appear at the end of their chapter’s Summary.'}),
     ...cards,
     el('section', {class: 'pp-import', 'aria-label': 'Import'}, importButton, input, status,
       el('p', {class: 'pp-meta', text: 'Choose the pack file (.json) saved on this device, for example in Downloads.'})),
@@ -335,9 +378,14 @@ async function packCard(pack) {
     try { await removePack(pack.id); await renderHome('Removed “' + pack.title + '” from this device.'); }
     catch (error) { await renderHome('The pack could not be removed: ' + (error?.message || error)); }
   }}, 'Remove pack');
+  const chapters = pack.noteChapters?.length || 0;
+  const notesLine = chapters ? el('p', {class: 'pp-meta', text: 'Study notes for ' + number(chapters) + ' chapter' + (chapters === 1 ? '' : 's') +
+    ' (shown at the end of each chapter’s Summary)' + (pack.count ? '' : ' · imported ' + day(pack.importedAt))}) : null;
+  if (!pack.count) return el('section', {class: 'pp-card', 'aria-label': pack.title}, el('h2', {text: pack.title}), notesLine, remove);
   return el('section', {class: 'pp-card', 'aria-label': pack.title},
     el('h2', {text: pack.title}),
     el('p', {class: 'pp-meta', text: number(pack.count) + ' questions · imported ' + day(pack.importedAt) + (pack.skipped ? ' · ' + number(pack.skipped) + ' left out' : '')}),
+    notesLine,
     counts.answered ? el('p', {class: 'pp-meta', text: 'Answered ' + number(counts.answered) + ' · right ' + number(counts.right) + ' · missed ' + number(counts.missed)}) : null,
     el('label', {class: 'pp-field'}, el('span', {text: 'Topic'}), select),
     actions, remove);
