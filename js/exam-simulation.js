@@ -205,7 +205,10 @@ window.HazzardSimulation = (() => {
         sourceEl.prepend(wrap);
       }
       const qEl=host.querySelector('.mcq-question');
-      if(qEl&&window.HazzardLawCards?.questionLinks)HazzardLawCards.questionLinks(qEl,q.id,q,false);
+      if(qEl){
+        if(window.HazzardLawCards?.questionLinks)HazzardLawCards.questionLinks(qEl,q.id,q,false);
+        else window.HazzardLoadScript?.('js/law-cards.js').then(()=>{if(qEl.isConnected)window.HazzardLawCards?.questionLinks?.(qEl,q.id,q,false);}).catch(()=>{});
+      }
     }
     async function load(){host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">Loading exam simulation…</div>';try{await HazzardMCQ.loadAliases();all=await bank();loaded=true;await check();const resume=place?.screen==='simulation'&&place.sessionId===(read().session?.id||null);if(resume){setup=!!place.setup;reviewing=!!place.reviewing;gridOpen=!!place.gridOpen;}render();search.restore();await Promise.all([...host.querySelectorAll('img')].map(img=>img.decode().catch(()=>{})));requestAnimationFrame(()=>{if(resume)host.scrollTop=place.scroll;restoringPlace=false;remember();});}catch(e){error=HazzardHealth.plain(e,'The exam simulation could not be opened. Reload the reader and try again.');host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(error)+'</p><button data-sim="load">Try again</button></div>';}}
     const search=HazzardQuestionSearch.mount({host,allowAll:false,
