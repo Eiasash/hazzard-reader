@@ -198,6 +198,6 @@ The treatment table in the next chapter also distinguishes **6.5 mg** of intrava
 <li>Topical vaginal estrogen also reduces recurrent UTI risk, but has little direct effect on libido. <span class="hams-cite">(Ham's p. 292)</span></li>
 <li>Vaginal DHEA and ospemifene (a SERM that does not affect breast cancer risk) treat moderate-severe GSM and are described as safe in breast cancer survivors. <span class="hams-cite">(Ham's p. 292)</span></li>
 <li>Vulvar dermatoses should generally be biopsied to exclude malignancy; lichen sclerosus and lichen planus are treated with superpotent topical steroids. <span class="hams-cite">(Ham's p. 291–292)</span></li>
-<li>The Global Consensus Position Statement on Testosterone for Women advised against its use for desire problems; if prescribed for postmenopausal HSDD, use a fractionated male product, e.g., <strong>1% cream 0.5–1 mL</strong> once daily. <span class="hams-cite">(Ham's p. 292)</span></li>
+<li>No therapy is approved in the US for low desire in postmenopausal women; testosterone is used off label (adverse effects: acne, hair growth, weight gain). If it is prescribed for hypoactive sexual desire disorder, use a fractionated dose of a male product, e.g., <strong>1% cream 0.5–1 mL</strong> once daily. <span class="hams-cite">(Ham's p. 292)</span></li>
 </ul>
 </div>
