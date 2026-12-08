@@ -26271,15 +26271,15 @@
   {
     "id": "ch88-study-recall-15",
     "chapter": "88",
-    "front": "How is the age distribution of cancer patients and survivors projected to shift by 2030 and 2040, and what accelerated-aging outcomes affect older survivors?",
-    "back": "By 2030, 70% of cancer patients are projected to be aged 65 or older (with incidence rising nearly 70% from 2010 to 2030), and by 2040, 73% of cancer survivors are projected to be aged 65 or older and almost 50% aged 75 or older (p1392–1393). Cancer and its treatments can produce an accelerated or accentuated aging phenotype with frailty, myocardial infarction, congestive heart failure, ADL and mobility limits, comorbidities, second malignancies, late organ effects, and poorer physical and mental quality of life (p1393).",
+    "front": "What accelerated-aging outcomes affect older cancer survivors, and how does caregiver burden impact patients and caregivers?",
+    "back": "Cancer and its treatments can produce an accelerated or accentuated aging phenotype with frailty, myocardial infarction, congestive heart failure, ADL and mobility limits, increased comorbidities, second malignancies, late effects across any organ system, and poorer physical and mental quality of life (p1393). Caregivers of older cancer patients tend to be older themselves—nearly 40% have comorbidities and rate their health fair or poor, with higher anxiety, depression, and worse health behaviors—and caregiver burden is associated with increased all-cause mortality in patients as well as more hospitalizations and inappropriate end-of-life care (p1393).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-15"
     ],
     "fromRecall": true,
-    "anchor": "p1392",
-    "page": 1392
+    "anchor": "p1393",
+    "page": 1393
   },
   {
     "id": "ch82-study-recall-1",
@@ -26467,7 +26467,7 @@
     "id": "ch82-study-recall-15",
     "chapter": "82",
     "front": "What mortality and cardiovascular risks accompany dialysis, what are the key pillars of kidney protection, and how do older-donor kidneys compare with staying on dialysis?",
-    "back": "Dialysis carries four to five times age-matched mortality and 10 times cardiovascular event risk (p1275). Preserve residual function via systolic blood pressure <120 mm Hg (KDIGO 2024: when tolerated; less intensive in frailty, fall risk, or postural hypotension) with an ACE inhibitor or ARB for albuminuria, SGLT2 inhibitors (KDIGO 2024: eGFR ≥20 in type 2 diabetes with CKD, ACR ≥200 mg/g, or heart failure; finerenone in type 2 diabetes with eGFR >25 and ACR >30 mg/g), lipid/glucose/weight control, avoiding nephrotoxins, and renal drug dosing (pp1275–1276). Older-donor kidneys have shorter graft longevity than younger-donor organs, yet recipients still do better on average than patients remaining on dialysis, and healthy older adults in their late sixties and early seventies are routinely offered transplantation (pp1275–1276).",
+    "back": "Dialysis carries four to five times age-matched mortality and 10 times cardiovascular event risk (p1275). Preserve residual function via systolic blood pressure <120 mm Hg (KDIGO 2024: when tolerated; less intensive in frailty, fall risk, or postural hypotension) with an ACE inhibitor or ARB for albuminuria, SGLT2 inhibitors (KDIGO 2024: eGFR ≥20 in type 2 diabetes with CKD, ACR ≥200 mg/g, or heart failure; finerenone in type 2 diabetes with eGFR >25, normal potassium, and persistent ACR >30 mg/g despite maximum tolerated RAAS blockade), lipid/glucose/weight control, avoiding nephrotoxins, and renal drug dosing (pp1275–1276). Older-donor kidneys have shorter graft longevity than younger-donor organs, yet recipients still do better on average than patients remaining on dialysis, and healthy older adults in their late sixties and early seventies are routinely offered transplantation (pp1275–1276).",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-15"
