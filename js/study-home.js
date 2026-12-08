@@ -45,7 +45,7 @@ window.HazzardStudyHome = (() => {
     // Jerusalem changes day on a UTC hour boundary, including across DST.
     dayTimer = setTimeout(() => {
       if (element('desk').hidden || document.hidden) return;
-      if (HazzardReview.day() !== today) { refreshReview(); refresh(chapters, keys); }
+      if (HazzardReview.day() !== today) window.dispatchEvent(new Event('hazzard-review-change'));
       else watchDay(today, chapters, keys);
     }, 3600000 - Date.now() % 3600000 + 100);
   }
