@@ -10349,7 +10349,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Localized prostate cancer is treated locally by radical prostatectomy (open, laparoscopic or robotic), external-beam radiotherapy (EBRT) or brachytherapy, with similar 5-year biochemical relapse-free survival, so the choice turns on fitness, logistics and each treatment's side effects. **Relative contraindications to EBRT are active collagen vascular disease, inflammatory bowel disease and microvascular damage from hypertension or diabetes, because bowel dysfunction is a short- or long-term effect of pelvic radiation.** Incontinence is the primary side effect of prostatectomy (about 1 in 5 men long-term), EBRT causes short-term irritative bladder symptoms with rare long-term incontinence, and impotence occurs in up to 50% after any of the three.\n\nCrohn disease in remission is still inflammatory bowel disease, so it counts as a relative contraindication to EBRT and must enter the choice between local treatments. In current series of prostate radiotherapy in people with inflammatory bowel disease, late severe (grade 3 or more) bowel toxicity was below 5% in all but one study, but lower-grade toxicity occurred; radiation is therefore an individualized decision with bowel-sparing technique, not a forbidden one.\n\n**A. Open prostatectomy is more effective than laparoscopic.** In experienced hands laparoscopic and robotic prostatectomy are comparable to open surgery and may involve less morbidity; cancer control, recovery of continence and erectile function are similar, and the surgeon matters more than the approach.\n**B. Inflammatory bowel disease is a relative contraindication to EBRT.** Inflammatory bowel disease is listed with active collagen vascular disease and microvascular damage among the relative contraindications. In his case it calls for a discussion of bowel toxicity, technique and the surgical or brachytherapy alternatives.\n**C. Brachytherapy carries a high risk of long-term incontinence.** Long-term incontinence is the hallmark of prostatectomy, not of radiation. Brachytherapy is generally well tolerated, with urinary frequency and urgency that can persist for months, retention in men with obstructive symptoms, and more complications after a previous transurethral resection of the prostate.\n**D. Neoadjuvant hormones reduce complications of both treatments.** Androgen deprivation is not used to reduce complications. Before prostatectomy randomized trials showed no benefit from neoadjuvant hormonal therapy; with EBRT, 4 to 6 months for intermediate-risk and 2 to 3 years for high-risk disease improve cancer control, adding the side effects of androgen deprivation.\n\nTrap: remission does not remove inflammatory bowel disease from the relative contraindications to external-beam radiotherapy; incontinence belongs mainly to surgery, not to brachytherapy.\n\nReference · Hazzard 8e, pp. 1414–1415. Harrison 22e, pp. 699–700. USPSTF prostate cancer screening recommendation, 2018. Systematic review of prostate radiotherapy in inflammatory bowel disease, Pract Radiat Oncol 2023 (PMID 37100389).",
+    "explanation": "Localized prostate cancer is treated locally by radical prostatectomy (open, laparoscopic or robotic), external-beam radiotherapy (EBRT) or brachytherapy, with similar 5-year biochemical relapse-free survival, so the choice turns on fitness, logistics and each treatment's side effects. **Relative contraindications to EBRT are active collagen vascular disease, inflammatory bowel disease and microvascular damage from hypertension or diabetes, because bowel dysfunction is a short- or long-term effect of pelvic radiation.** Incontinence is the primary side effect of prostatectomy (about 1 in 5 men long-term), EBRT causes short-term irritative bladder symptoms with rare long-term incontinence, and impotence occurs in up to 50% after any of the three.\n\nCrohn disease in remission is still inflammatory bowel disease, so it counts as a relative contraindication to EBRT and must enter the choice between local treatments. In current series of prostate radiotherapy in people with inflammatory bowel disease, late severe (grade 3 or more) bowel toxicity was below 5% in all but one study, but lower-grade toxicity occurred; radiation is therefore an individualized decision with bowel-sparing technique, not a forbidden one.\n\n**A. Open prostatectomy is more effective than laparoscopic.** In experienced hands laparoscopic and robotic prostatectomy are comparable to open surgery and may involve less morbidity; cancer control, recovery of continence and erectile function are similar, and the surgeon matters more than the approach.\n**B. Inflammatory bowel disease is a relative contraindication to EBRT.** Inflammatory bowel disease is listed with active collagen vascular disease and microvascular damage among the relative contraindications. In his case it calls for a discussion of bowel toxicity, technique and the surgical or brachytherapy alternatives.\n**C. Brachytherapy carries a high risk of long-term incontinence.** Long-term incontinence is the hallmark of prostatectomy, not of radiation. Brachytherapy is generally well tolerated, with urinary frequency and urgency that can persist for months, retention in men with obstructive symptoms, and more complications after a previous transurethral resection of the prostate.\n**D. Neoadjuvant hormones reduce complications of both treatments.** Androgen deprivation is not used to reduce complications. Before prostatectomy randomized trials showed no benefit from neoadjuvant hormonal therapy; with EBRT, short-course ADT (4 to 6 months) for unfavorable intermediate-risk and 18 to 36 months for high-risk disease improve cancer control, adding the side effects of androgen deprivation.\n\nTrap: remission does not remove inflammatory bowel disease from the relative contraindications to external-beam radiotherapy; incontinence belongs mainly to surgery, not to brachytherapy.\n\nReference · Hazzard 8e, pp. 1414–1415. Harrison 22e, pp. 699–700. USPSTF prostate cancer screening recommendation, 2018. Systematic review of prostate radiotherapy in inflammatory bowel disease, Pract Radiat Oncol 2023 (PMID 37100389). AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 gives 4 to 6 months of ADT with EBRT for intermediate-risk disease as a whole and 2 to 3 years for high-risk disease; current AUA/ASTRO practice limits short-course ADT to unfavorable intermediate risk and gives 18 to 36 months for high risk.",
     "ref": "Hazzard 7e · p. 1463-1464",
     "images": [],
     "topic": 26,
@@ -10393,7 +10393,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neoadjuvant hormones reduce complications of both treatments.** Androgen deprivation is not used to reduce complications. Before prostatectomy randomized trials showed no benefit from neoadjuvant hormonal therapy; with EBRT, 4 to 6 months for intermediate-risk and 2 to 3 years for high-risk disease improve cancer control, adding the side effects of androgen deprivation."
+          "body": ". Neoadjuvant hormones reduce complications of both treatments.** Androgen deprivation is not used to reduce complications. Before prostatectomy randomized trials showed no benefit from neoadjuvant hormonal therapy; with EBRT, short-course ADT (4 to 6 months) for unfavorable intermediate-risk and 18 to 36 months for high-risk disease improve cancer control, adding the side effects of androgen deprivation."
         }
       ]
     ],
@@ -10422,7 +10422,7 @@
         ]
       },
       {
-        "text": "\nTrap: remission does not remove inflammatory bowel disease from the relative contraindications to external-beam radiotherapy; incontinence belongs mainly to surgery, not to brachytherapy.\n\nReference · Hazzard 8e, pp. 1414–1415. Harrison 22e, pp. 699–700. USPSTF prostate cancer screening recommendation, 2018. Systematic review of prostate radiotherapy in inflammatory bowel disease, Pract Radiat Oncol 2023 (PMID 37100389)."
+        "text": "\nTrap: remission does not remove inflammatory bowel disease from the relative contraindications to external-beam radiotherapy; incontinence belongs mainly to surgery, not to brachytherapy.\n\nReference · Hazzard 8e, pp. 1414–1415. Harrison 22e, pp. 699–700. USPSTF prostate cancer screening recommendation, 2018. Systematic review of prostate radiotherapy in inflammatory bowel disease, Pract Radiat Oncol 2023 (PMID 37100389). AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 gives 4 to 6 months of ADT with EBRT for intermediate-risk disease as a whole and 2 to 3 years for high-risk disease; current AUA/ASTRO practice limits short-course ADT to unfavorable intermediate risk and gives 18 to 36 months for high risk."
       }
     ]
   },
@@ -58145,7 +58145,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Active surveillance monitors low-risk localized prostate cancer with regular follow-up while preserving the option of delayed, potentially curative therapy. **Scheduled PSA testing, rectal examination, and repeat biopsy as warranted** match this man's T1c Gleason 6 low-risk disease.\n\n**A. Immediate radical prostatectomy.** Surgery initiates definitive local therapy immediately rather than deferring treatment with structured monitoring.\n**B. Active surveillance.** Regular PSA checks every 3 months, DRE every 6 months, and repeat biopsy as indicated detect progression while maintaining baseline quality of life.\n**C. External-beam radiation with ADT.** Combined radiation and hormonal therapy starts active tumor-directed treatment immediately and is typically used for intermediate- or high-risk disease.\n**D. Watchful waiting.** Treatment is deferred until symptomatic disease emerges, with palliative rather than curative intent.\n\nReference · Hazzard 8e, p. 1414.",
+    "explanation": "Localized prostate cancer can be observed in two ways that differ in intent. Active surveillance follows low-risk disease with scheduled PSA testing, rectal examination, MRI and repeat biopsy, and switches to curative treatment (prostatectomy or radiation) when a repeat biopsy shows a primary Gleason pattern of 4 or 5, more or larger positive cores, or the PSA doubling time falls below 3 years. **For low-risk prostate cancer, active surveillance is the preferred option, because no treatment has proven superior to it for grade group 1 disease.** Low risk means T1–T2a, grade group 1 (Gleason 6 or less) and PSA below 10 ng/mL; current monitoring is PSA in general no more often than every 6 months, DRE every 1 to 2 years, and MRI to refine risk without replacing periodic biopsy.\n\nHis tumor is T1c, Gleason 6 (grade group 1), PSA 6.2 ng/mL with 2 of 12 cores positive: low-risk disease. He is fit (ECOG 0, controlled diabetes and hypertension) and worried about quality of life, and the stem asks for scheduled monitoring that keeps curative treatment for later if progression is found: active surveillance.\n\n**A. Immediate radical prostatectomy.** Prostatectomy is immediate curative treatment for organ-confined disease in a man with more than 10 years to live; it skips monitoring and brings the incontinence and erectile dysfunction his quality-of-life concern weighs against, and is the step taken if surveillance later shows progression.\n**B. Active surveillance.** Scheduled PSA, examination, MRI and repeat biopsy re-check whether the low-risk classification still holds and trigger curative treatment at signs of progression, while sparing treatment side effects as long as the cancer stays indolent.\n**C. External-beam radiation with ADT.** This is immediate definitive treatment; ADT is added to radiation for unfavorable intermediate-risk (4 to 6 months) and high-risk disease (18 to 36 months), not for low-risk disease, where it adds hot flashes, bone loss and metabolic harm without benefit.\n**D. Watchful waiting.** Watchful waiting defers all treatment until symptoms appear and then palliates; with no scheduled testing and no plan for cure, it suits men with limited life expectancy, not a fit 68-year-old.\n\nTrap: both observation strategies defer treatment; only active surveillance keeps scheduled testing and curative intent.\n\nReference · Hazzard 8e, pp. 1412–1414, Table 90-2. Harrison 22e, pp. 698, 700. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 gives the surveillance schedule as PSA every 3 months, DRE every 6 months and repeat biopsy as often as once a year, and calls active surveillance a reasonable approach for low-risk disease (the practice of its time).",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -58166,34 +58166,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Immediate radical prostatectomy.** Surgery initiates definitive local therapy immediately rather than deferring treatment with structured monitoring."
+          "body": ". Immediate radical prostatectomy.** Prostatectomy is immediate curative treatment for organ-confined disease in a man with more than 10 years to live; it skips monitoring and brings the incontinence and erectile dysfunction his quality-of-life concern weighs against, and is the step taken if surveillance later shows progression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Active surveillance.** Regular PSA checks every 3 months, DRE every 6 months, and repeat biopsy as indicated detect progression while maintaining baseline quality of life."
+          "body": ". Active surveillance.** Scheduled PSA, examination, MRI and repeat biopsy re-check whether the low-risk classification still holds and trigger curative treatment at signs of progression, while sparing treatment side effects as long as the cancer stays indolent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". External-beam radiation with ADT.** Combined radiation and hormonal therapy starts active tumor-directed treatment immediately and is typically used for intermediate- or high-risk disease."
+          "body": ". External-beam radiation with ADT.** This is immediate definitive treatment; ADT is added to radiation for unfavorable intermediate-risk (4 to 6 months) and high-risk disease (18 to 36 months), not for low-risk disease, where it adds hot flashes, bone loss and metabolic harm without benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Watchful waiting.** Treatment is deferred until symptomatic disease emerges, with palliative rather than curative intent."
+          "body": ". Watchful waiting.** Watchful waiting defers all treatment until symptoms appear and then palliates; with no scheduled testing and no plan for cure, it suits men with limited life expectancy, not a fit 68-year-old."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Active surveillance monitors low-risk localized prostate cancer with regular follow-up while preserving the option of delayed, potentially curative therapy. **Scheduled PSA testing, rectal examination, and repeat biopsy as warranted** match this man's T1c Gleason 6 low-risk disease.\n"
+        "text": "Localized prostate cancer can be observed in two ways that differ in intent. Active surveillance follows low-risk disease with scheduled PSA testing, rectal examination, MRI and repeat biopsy, and switches to curative treatment (prostatectomy or radiation) when a repeat biopsy shows a primary Gleason pattern of 4 or 5, more or larger positive cores, or the PSA doubling time falls below 3 years. **For low-risk prostate cancer, active surveillance is the preferred option, because no treatment has proven superior to it for grade group 1 disease.** Low risk means T1–T2a, grade group 1 (Gleason 6 or less) and PSA below 10 ng/mL; current monitoring is PSA in general no more often than every 6 months, DRE every 1 to 2 years, and MRI to refine risk without replacing periodic biopsy.\n\nHis tumor is T1c, Gleason 6 (grade group 1), PSA 6.2 ng/mL with 2 of 12 cores positive: low-risk disease. He is fit (ECOG 0, controlled diabetes and hypertension) and worried about quality of life, and the stem asks for scheduled monitoring that keeps curative treatment for later if progression is found: active surveillance.\n"
       },
       {
         "options": [
@@ -58216,7 +58216,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1414."
+        "text": "\nTrap: both observation strategies defer treatment; only active surveillance keeps scheduled testing and curative intent.\n\nReference · Hazzard 8e, pp. 1412–1414, Table 90-2. Harrison 22e, pp. 698, 700. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 gives the surveillance schedule as PSA every 3 months, DRE every 6 months and repeat biopsy as often as once a year, and calls active surveillance a reasonable approach for low-risk disease (the practice of its time)."
       }
     ],
     "content_changed": true
@@ -58237,7 +58237,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Watchful waiting defers cancer treatment in asymptomatic men with limited life expectancy until symptoms require palliation. **Emergence of clinical symptoms such as bone pain or urinary obstruction** is the trigger for intervention.\n\n**A. PSA doubling time under 3 years.** Accelerated PSA velocity signals progression during active surveillance, prompting curative-intent intervention rather than defining watchful waiting.\n**B. More positive biopsy cores or greater core involvement.** Serial biopsy progression is an active surveillance trigger and is not the basis for initiating palliative care in watchful waiting.\n**C. Clinically apparent bone pain or urinary obstruction.** Watchful waiting specifically defers therapy until patients develop symptomatic disease requiring symptom-directed treatment.\n**D. Primary Gleason pattern 4 or 5 on repeat biopsy.** Histologic upgrading on repeat biopsy triggers definitive treatment during active surveillance rather than watchful waiting.\n\nReference · Hazzard 8e, p. 1414.",
+    "explanation": "Watchful waiting (observation) defers all cancer treatment until the disease causes symptoms and then treats with palliative intent, for example androgen deprivation, radiation to a painful site or analgesia. It has no routine cancer surveillance, no scheduled biopsies and no PSA-kinetics triggers, because no curative treatment is planned. **In watchful waiting, the trigger for treatment is symptomatic disease, such as bone pain or urinary obstruction, not a change in PSA or biopsy findings.** It is recommended for asymptomatic men whose limited life expectancy, judged individually, makes death from other causes more likely than death from prostate cancer; men with a life expectancy of 5 years or less do not benefit from treating localized disease.\n\nHe is 82, asymptomatic, with high-risk nonmetastatic disease and an estimated 3 to 4 years to live, and has chosen watchful waiting. The question asks what starts treatment within that approach; only the emergence of clinical symptoms does.\n\n**A. PSA doubling time under 3 years.** A doubling time shorter than 3 years is a progression trigger in active surveillance, where it leads to curative treatment; in watchful waiting PSA kinetics are not used as a trigger, so this alone starts nothing.\n**B. More positive cores or greater core involvement.** More or larger positive cores on a repeat biopsy signal progression in active surveillance; watchful waiting includes no repeat biopsies, so this finding would not arise and would not trigger treatment.\n**C. Clinically apparent symptoms.** Bone pain, urinary obstruction or other symptoms of progression are the point at which watchful waiting starts treatment, aimed at relieving the symptoms rather than at cure.\n**D. Primary Gleason pattern 4 or 5 on repeat biopsy.** Upgrading to a primary pattern of 4 or 5 on a surveillance biopsy calls for curative treatment in active surveillance; his disease is already high risk and watchful waiting plans no further biopsies.\n\nTrap: three options are the active-surveillance triggers; they belong to a strategy with curative intent.\n\nReference · Hazzard 8e, p. 1414. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 limits watchful waiting in high-risk disease to asymptomatic men with a life expectancy of 5 years or less and cites the AUA as recommending it for low- or intermediate-risk disease with a life expectancy of 5 years or more; the current AUA/ASTRO criterion is an asymptomatic man with limited life expectancy judged on a patient-specific basis.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -58258,34 +58258,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". PSA doubling time under 3 years.** Accelerated PSA velocity signals progression during active surveillance, prompting curative-intent intervention rather than defining watchful waiting."
+          "body": ". PSA doubling time under 3 years.** A doubling time shorter than 3 years is a progression trigger in active surveillance, where it leads to curative treatment; in watchful waiting PSA kinetics are not used as a trigger, so this alone starts nothing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More positive biopsy cores or greater core involvement.** Serial biopsy progression is an active surveillance trigger and is not the basis for initiating palliative care in watchful waiting."
+          "body": ". More positive cores or greater core involvement.** More or larger positive cores on a repeat biopsy signal progression in active surveillance; watchful waiting includes no repeat biopsies, so this finding would not arise and would not trigger treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Clinically apparent bone pain or urinary obstruction.** Watchful waiting specifically defers therapy until patients develop symptomatic disease requiring symptom-directed treatment."
+          "body": ". Clinically apparent symptoms.** Bone pain, urinary obstruction or other symptoms of progression are the point at which watchful waiting starts treatment, aimed at relieving the symptoms rather than at cure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Primary Gleason pattern 4 or 5 on repeat biopsy.** Histologic upgrading on repeat biopsy triggers definitive treatment during active surveillance rather than watchful waiting."
+          "body": ". Primary Gleason pattern 4 or 5 on repeat biopsy.** Upgrading to a primary pattern of 4 or 5 on a surveillance biopsy calls for curative treatment in active surveillance; his disease is already high risk and watchful waiting plans no further biopsies."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Watchful waiting defers cancer treatment in asymptomatic men with limited life expectancy until symptoms require palliation. **Emergence of clinical symptoms such as bone pain or urinary obstruction** is the trigger for intervention.\n"
+        "text": "Watchful waiting (observation) defers all cancer treatment until the disease causes symptoms and then treats with palliative intent, for example androgen deprivation, radiation to a painful site or analgesia. It has no routine cancer surveillance, no scheduled biopsies and no PSA-kinetics triggers, because no curative treatment is planned. **In watchful waiting, the trigger for treatment is symptomatic disease, such as bone pain or urinary obstruction, not a change in PSA or biopsy findings.** It is recommended for asymptomatic men whose limited life expectancy, judged individually, makes death from other causes more likely than death from prostate cancer; men with a life expectancy of 5 years or less do not benefit from treating localized disease.\n\nHe is 82, asymptomatic, with high-risk nonmetastatic disease and an estimated 3 to 4 years to live, and has chosen watchful waiting. The question asks what starts treatment within that approach; only the emergence of clinical symptoms does.\n"
       },
       {
         "options": [
@@ -58308,7 +58308,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1414."
+        "text": "\nTrap: three options are the active-surveillance triggers; they belong to a strategy with curative intent.\n\nReference · Hazzard 8e, p. 1414. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 limits watchful waiting in high-risk disease to asymptomatic men with a life expectancy of 5 years or less and cites the AUA as recommending it for low- or intermediate-risk disease with a life expectancy of 5 years or more; the current AUA/ASTRO criterion is an asymptomatic man with limited life expectancy judged on a patient-specific basis."
       }
     ],
     "content_changed": true
@@ -58420,7 +58420,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "New or worsening back pain and bilateral leg weakness in a man with metastatic prostate cancer indicate suspected malignant spinal cord compression. **Initiate corticosteroids immediately and obtain urgent definitive spinal imaging, preferably MRI or CT myelography**, while maintaining steroids until compression is ruled out.\n\n**A. Withhold corticosteroids and order a bone scan.** A radionuclide bone scan cannot exclude epidural cord compression, and steroids should be started before imaging confirms the diagnosis.\n**B. Start corticosteroids and obtain MRI or CT myelography.** Prompt steroids protect neurologic function while definitive cross-sectional spinal imaging establishes whether urgent decompression or radiation is needed.\n**C. Give zoledronic acid and repeat plain x-rays.** Zoledronic acid prevents future skeletal-related events rather than relieving acute compression, and plain radiographs cannot visualize epidural tumor.\n**D. Switch hormonal therapy and defer MRI.** Adjusting systemic therapy for castration-resistant disease does not address acute neural compression, and waiting for sphincter dysfunction risks permanent paralysis.\n\nReference · Hazzard 8e, pp. 1416, 1418.",
+    "explanation": "Spinal cord compression should be suspected in any man with prostate cancer and new back pain; the pain is often severe and usually precedes neurologic deficits, and lost function may be permanent if treatment is late. Diagnosis needs imaging of the epidural space: MRI, preferably of the whole spine, or CT myelography when MRI is not possible; plain films and bone scans show bone metastases but cannot exclude epidural tumor. **Start corticosteroids as soon as compression is suspected, even before imaging (typically dexamethasone 10 mg IV, then about 4 mg every 6 hours), and continue them until compression is excluded or definitive radiotherapy or surgery is done.**\n\nA month of worsening back pain, L2–L3 tenderness, bilateral leg weakness (4/5) and reduced reflexes in a man with bone metastases and a PSA rising on ADT (castration-resistant disease) make epidural compression likely. The immediate plan is steroids now plus MRI or CT myelography, followed by urgent radiation or decompressive surgery.\n\n**A. Withhold steroids; order a bone scan.** A bone scan shows skeletal metastases but not the epidural space, and steroids should not wait for confirmation once compression is suspected; this plan delays both the diagnosis and the treatment that protects the cord.\n**B. Steroids now; MRI or CT myelography.** Corticosteroids reduce cord edema while MRI (or CT myelography) defines the level and extent of epidural tumor, which then guides urgent radiation or decompressive surgery.\n**C. IV zoledronic acid; repeat plain films.** Zoledronic acid lowers the rate of future skeletal-related events in castration-resistant disease but does nothing for an established compression, and plain radiographs cannot show epidural tumor; it belongs to his long-term bone care after the emergency.\n**D. Second-line hormonal agent; defer MRI.** A PSA rising on ADT does call for a change of systemic therapy, but later; waiting for bladder symptoms before imaging lets the weakness progress toward permanent paralysis.\n\nTrap: a test that shows bone metastases (bone scan, plain film) is not a test that excludes cord compression.\n\nReference · Hazzard 8e, pp. 1416–1418. Harrison 22e, pp. 703, 725, 3562.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -58441,34 +58441,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold corticosteroids and order a bone scan.** A radionuclide bone scan cannot exclude epidural cord compression, and steroids should be started before imaging confirms the diagnosis."
+          "body": ". Withhold steroids; order a bone scan.** A bone scan shows skeletal metastases but not the epidural space, and steroids should not wait for confirmation once compression is suspected; this plan delays both the diagnosis and the treatment that protects the cord."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start corticosteroids and obtain MRI or CT myelography.** Prompt steroids protect neurologic function while definitive cross-sectional spinal imaging establishes whether urgent decompression or radiation is needed."
+          "body": ". Steroids now; MRI or CT myelography.** Corticosteroids reduce cord edema while MRI (or CT myelography) defines the level and extent of epidural tumor, which then guides urgent radiation or decompressive surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give zoledronic acid and repeat plain x-rays.** Zoledronic acid prevents future skeletal-related events rather than relieving acute compression, and plain radiographs cannot visualize epidural tumor."
+          "body": ". IV zoledronic acid; repeat plain films.** Zoledronic acid lowers the rate of future skeletal-related events in castration-resistant disease but does nothing for an established compression, and plain radiographs cannot show epidural tumor; it belongs to his long-term bone care after the emergency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch hormonal therapy and defer MRI.** Adjusting systemic therapy for castration-resistant disease does not address acute neural compression, and waiting for sphincter dysfunction risks permanent paralysis."
+          "body": ". Second-line hormonal agent; defer MRI.** A PSA rising on ADT does call for a change of systemic therapy, but later; waiting for bladder symptoms before imaging lets the weakness progress toward permanent paralysis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "New or worsening back pain and bilateral leg weakness in a man with metastatic prostate cancer indicate suspected malignant spinal cord compression. **Initiate corticosteroids immediately and obtain urgent definitive spinal imaging, preferably MRI or CT myelography**, while maintaining steroids until compression is ruled out.\n"
+        "text": "Spinal cord compression should be suspected in any man with prostate cancer and new back pain; the pain is often severe and usually precedes neurologic deficits, and lost function may be permanent if treatment is late. Diagnosis needs imaging of the epidural space: MRI, preferably of the whole spine, or CT myelography when MRI is not possible; plain films and bone scans show bone metastases but cannot exclude epidural tumor. **Start corticosteroids as soon as compression is suspected, even before imaging (typically dexamethasone 10 mg IV, then about 4 mg every 6 hours), and continue them until compression is excluded or definitive radiotherapy or surgery is done.**\n\nA month of worsening back pain, L2–L3 tenderness, bilateral leg weakness (4/5) and reduced reflexes in a man with bone metastases and a PSA rising on ADT (castration-resistant disease) make epidural compression likely. The immediate plan is steroids now plus MRI or CT myelography, followed by urgent radiation or decompressive surgery.\n"
       },
       {
         "options": [
@@ -58491,7 +58491,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1416, 1418."
+        "text": "\nTrap: a test that shows bone metastases (bone scan, plain film) is not a test that excludes cord compression.\n\nReference · Hazzard 8e, pp. 1416–1418. Harrison 22e, pp. 703, 725, 3562."
       }
     ],
     "content_changed": true
@@ -58512,7 +58512,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Comorbidities directly affect the safety of local prostate cancer therapies. **Inflammatory bowel disease such as ulcerative colitis is a relative contraindication to external-beam radiation therapy** because of increased risk of bowel injury.\n\n**A. Prostatectomy cannot confirm margins.** Surgical removal of the prostate and seminal vesicles permits pathologic verification of organ confinement, margin status, and complete histology.\n**B. Brachytherapy monotherapy for high-risk disease.** High-risk patients are generally considered poor candidates for brachytherapy; monotherapy is indicated for low-risk disease with a small prostate (< 60 g).\n**C. Relative contraindication to external-beam radiation.** Active collagen vascular disease, inflammatory bowel disease, and microvascular damage from hypertension or diabetes are relative contraindications to EBRT.\n**D. Neoadjuvant hormonal therapy before surgery.** Randomized clinical trials have shown no benefit for neoadjuvant hormonal therapy prior to radical prostatectomy.\n\nReference · Hazzard 8e, pp. 1414–1415.",
+    "explanation": "Localized prostate cancer has three local treatments with similar 5-year biochemical relapse-free survival: radical prostatectomy, external-beam radiotherapy (EBRT) and brachytherapy, so fitness, logistics and side effects decide. **Relative contraindications to EBRT are active collagen vascular disease, inflammatory bowel disease and microvascular damage from hypertension or diabetes, because pelvic radiation can injure the adjacent bowel.** In current series of prostate radiotherapy in inflammatory bowel disease, late severe (grade 3 or worse) bowel toxicity was below 5% in all but one study, but lower-grade toxicity occurred, so radiation remains an individualized choice with bowel-sparing technique.\n\nUlcerative colitis is an inflammatory bowel disease. For this 74-year-old weighing local options, the accurate counseling point is that it is a relative contraindication to external radiation and must enter the comparison with surgery.\n\n**A. Prostatectomy cannot confirm margins.** Reversed: removing the prostate and seminal vesicles allows full pathologic examination of organ confinement, margins and grade (almost half of biopsy Gleason 6 tumors are upgraded); it is radiation that gives no pathologic confirmation.\n**B. Brachytherapy monotherapy standard for high risk.** Brachytherapy alone is for low-risk disease with a prostate below 60 g; high-risk patients are generally poor candidates for it, and colitis does not change that.\n**C. Inflammatory bowel disease, relative contraindication to EBRT.** Inflammatory bowel disease is listed with active collagen vascular disease and microvascular damage among the relative contraindications to EBRT because of bowel toxicity; it calls for a discussion of technique and of surgery as an alternative.\n**D. Neoadjuvant hormones before prostatectomy.** Randomized trials have not shown a benefit of neoadjuvant hormonal therapy before radical prostatectomy, so it is not standard of care; colitis gives no reason to add it.\n\nReference · Hazzard 8e, pp. 1414–1415. Harrison 22e, p. 699. Systematic review of prostate radiotherapy in inflammatory bowel disease, Pract Radiat Oncol 2023.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -58533,34 +58533,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prostatectomy cannot confirm margins.** Surgical removal of the prostate and seminal vesicles permits pathologic verification of organ confinement, margin status, and complete histology."
+          "body": ". Prostatectomy cannot confirm margins.** Reversed: removing the prostate and seminal vesicles allows full pathologic examination of organ confinement, margins and grade (almost half of biopsy Gleason 6 tumors are upgraded); it is radiation that gives no pathologic confirmation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Brachytherapy monotherapy for high-risk disease.** High-risk patients are generally considered poor candidates for brachytherapy; monotherapy is indicated for low-risk disease with a small prostate (< 60 g)."
+          "body": ". Brachytherapy monotherapy standard for high risk.** Brachytherapy alone is for low-risk disease with a prostate below 60 g; high-risk patients are generally poor candidates for it, and colitis does not change that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Relative contraindication to external-beam radiation.** Active collagen vascular disease, inflammatory bowel disease, and microvascular damage from hypertension or diabetes are relative contraindications to EBRT."
+          "body": ". Inflammatory bowel disease, relative contraindication to EBRT.** Inflammatory bowel disease is listed with active collagen vascular disease and microvascular damage among the relative contraindications to EBRT because of bowel toxicity; it calls for a discussion of technique and of surgery as an alternative."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Neoadjuvant hormonal therapy before surgery.** Randomized clinical trials have shown no benefit for neoadjuvant hormonal therapy prior to radical prostatectomy."
+          "body": ". Neoadjuvant hormones before prostatectomy.** Randomized trials have not shown a benefit of neoadjuvant hormonal therapy before radical prostatectomy, so it is not standard of care; colitis gives no reason to add it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Comorbidities directly affect the safety of local prostate cancer therapies. **Inflammatory bowel disease such as ulcerative colitis is a relative contraindication to external-beam radiation therapy** because of increased risk of bowel injury.\n"
+        "text": "Localized prostate cancer has three local treatments with similar 5-year biochemical relapse-free survival: radical prostatectomy, external-beam radiotherapy (EBRT) and brachytherapy, so fitness, logistics and side effects decide. **Relative contraindications to EBRT are active collagen vascular disease, inflammatory bowel disease and microvascular damage from hypertension or diabetes, because pelvic radiation can injure the adjacent bowel.** In current series of prostate radiotherapy in inflammatory bowel disease, late severe (grade 3 or worse) bowel toxicity was below 5% in all but one study, but lower-grade toxicity occurred, so radiation remains an individualized choice with bowel-sparing technique.\n\nUlcerative colitis is an inflammatory bowel disease. For this 74-year-old weighing local options, the accurate counseling point is that it is a relative contraindication to external radiation and must enter the comparison with surgery.\n"
       },
       {
         "options": [
@@ -58583,7 +58583,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1414–1415."
+        "text": "\nReference · Hazzard 8e, pp. 1414–1415. Harrison 22e, p. 699. Systematic review of prostate radiotherapy in inflammatory bowel disease, Pract Radiat Oncol 2023."
       }
     ],
     "content_changed": true
@@ -58604,7 +58604,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Testosterone suppression accelerates hip and spine bone mineral loss and raises fracture risk. **Men with osteopenia or osteoporosis on androgen-deprivation therapy should be considered for treatment with an oral bisphosphonate** alongside calcium, vitamin D, and fall prevention.\n\n**A. Switch to bilateral orchiectomy.** Decreased testosterone from either surgical castration or LHRH therapy causes a significant increase in bone loss and fracture risk.\n**B. Oral bisphosphonate during ADT.** Oral bisphosphonate therapy addresses established osteoporosis and helps reduce fracture risk during ongoing testosterone suppression.\n**C. Add diethylstilbestrol.** Estrogen therapy predisposes patients to thromboembolic complications including DVT, pulmonary embolism, and myocardial infarction, and has fallen out of favor.\n**D. Administer radium-223 dichloride.** Radium-223 is an alpha-emitter indicated for symptomatic bone metastases in metastatic castration-resistant prostate cancer, not for osteoporosis.\n\nReference · Hazzard 8e, pp. 1417–1418.",
+    "explanation": "Lowering testosterone by orchiectomy or by an LHRH agonist or antagonist accelerates bone loss: hip and spine density falls 2% to 3% a year early in treatment and keeps falling, and LHRH treatment is independently associated with fractures. Bone care on ADT means fracture-risk assessment (BMD, FRAX), fall prevention, adequate calcium and vitamin D, and drug treatment when risk is high. **A man on ADT who has osteoporosis should receive antiresorptive treatment, a bisphosphonate or denosumab, while the androgen deprivation continues.** The current targets are a total calcium intake of 1200 mg a day for men 71 and older and vitamin D 800 to 1000 IU a day; denosumab 60 mg every 6 months is approved to increase bone mass in men on ADT for nonmetastatic prostate cancer.\n\nHe is 81, on ADT for nonmetastatic disease, and has osteoporosis on BMD testing. Beyond fall evaluation, calcium and vitamin D, the supported measure is an oral bisphosphonate (or denosumab) alongside continued androgen deprivation.\n\n**A. Switch to bilateral orchiectomy.** Surgical castration lowers testosterone just as an LHRH agonist does, so bone loss and fracture risk are the same; orchiectomy changes the route of castration, not the skeletal effect.\n**B. Oral bisphosphonate during ADT.** An oral bisphosphonate treats the osteoporosis and lowers fracture risk without stopping the androgen deprivation his cancer needs; denosumab is the alternative when a bisphosphonate is unsuitable.\n**C. Low-dose diethylstilbestrol.** Estrogens such as diethylstilbestrol cause thromboembolism (deep vein thrombosis, pulmonary embolism), myocardial infarction and stroke, and are no longer used for prostate cancer; they are not a bone treatment.\n**D. Radium-223.** Radium-223 is a calcium-mimetic alpha emitter built into hydroxyapatite at metastases to irradiate them; it prolongs survival in castration-resistant prostate cancer with symptomatic bone metastases, does not strengthen bone, and he has nonmetastatic disease.\n\nReference · Hazzard 8e, pp. 1417–1419. Harrison 22e, pp. 701, 703, 3306. BHOF clinician's guide to osteoporosis, 2022. Prolia US prescribing information, 2026.\n\nKey note: p. 1417 advises daily calcium 500 mg and vitamin D 400 IU supplements and oral bisphosphonates for men with osteopenia or osteoporosis on ADT (the regimen of its time).",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 4,
@@ -58628,34 +58628,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Switch to bilateral orchiectomy.** Decreased testosterone from either surgical castration or LHRH therapy causes a significant increase in bone loss and fracture risk."
+          "body": ". Switch to bilateral orchiectomy.** Surgical castration lowers testosterone just as an LHRH agonist does, so bone loss and fracture risk are the same; orchiectomy changes the route of castration, not the skeletal effect."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral bisphosphonate during ADT.** Oral bisphosphonate therapy addresses established osteoporosis and helps reduce fracture risk during ongoing testosterone suppression."
+          "body": ". Oral bisphosphonate during ADT.** An oral bisphosphonate treats the osteoporosis and lowers fracture risk without stopping the androgen deprivation his cancer needs; denosumab is the alternative when a bisphosphonate is unsuitable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add diethylstilbestrol.** Estrogen therapy predisposes patients to thromboembolic complications including DVT, pulmonary embolism, and myocardial infarction, and has fallen out of favor."
+          "body": ". Low-dose diethylstilbestrol.** Estrogens such as diethylstilbestrol cause thromboembolism (deep vein thrombosis, pulmonary embolism), myocardial infarction and stroke, and are no longer used for prostate cancer; they are not a bone treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Administer radium-223 dichloride.** Radium-223 is an alpha-emitter indicated for symptomatic bone metastases in metastatic castration-resistant prostate cancer, not for osteoporosis."
+          "body": ". Radium-223.** Radium-223 is a calcium-mimetic alpha emitter built into hydroxyapatite at metastases to irradiate them; it prolongs survival in castration-resistant prostate cancer with symptomatic bone metastases, does not strengthen bone, and he has nonmetastatic disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Testosterone suppression accelerates hip and spine bone mineral loss and raises fracture risk. **Men with osteopenia or osteoporosis on androgen-deprivation therapy should be considered for treatment with an oral bisphosphonate** alongside calcium, vitamin D, and fall prevention.\n"
+        "text": "Lowering testosterone by orchiectomy or by an LHRH agonist or antagonist accelerates bone loss: hip and spine density falls 2% to 3% a year early in treatment and keeps falling, and LHRH treatment is independently associated with fractures. Bone care on ADT means fracture-risk assessment (BMD, FRAX), fall prevention, adequate calcium and vitamin D, and drug treatment when risk is high. **A man on ADT who has osteoporosis should receive antiresorptive treatment, a bisphosphonate or denosumab, while the androgen deprivation continues.** The current targets are a total calcium intake of 1200 mg a day for men 71 and older and vitamin D 800 to 1000 IU a day; denosumab 60 mg every 6 months is approved to increase bone mass in men on ADT for nonmetastatic prostate cancer.\n\nHe is 81, on ADT for nonmetastatic disease, and has osteoporosis on BMD testing. Beyond fall evaluation, calcium and vitamin D, the supported measure is an oral bisphosphonate (or denosumab) alongside continued androgen deprivation.\n"
       },
       {
         "options": [
@@ -58678,7 +58678,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1417–1418."
+        "text": "\nReference · Hazzard 8e, pp. 1417–1419. Harrison 22e, pp. 701, 703, 3306. BHOF clinician's guide to osteoporosis, 2022. Prolia US prescribing information, 2026.\n\nKey note: p. 1417 advises daily calcium 500 mg and vitamin D 400 IU supplements and oral bisphosphonates for men with osteopenia or osteoporosis on ADT (the regimen of its time)."
       }
     ],
     "content_changed": true
@@ -58699,7 +58699,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Biochemical recurrence after definitive local therapy has a variable natural history, ranging from indolent to lethal progression. **PSA-doubling time** is a useful parameter for monitoring patients and deciding when to initiate treatment, with a doubling time of 3 months or less predicting cancer-specific mortality.\n\n**A. Free-to-total PSA ratio.** This ratio stratifies initial cancer risk before biopsy in men with a total PSA of 4 to 10 ng/mL, not post-prostatectomy biochemical recurrence.\n**B. PSA-doubling time.** Tracking how rapidly PSA doubles distinguishes aggressive recurrence from an indolent rise and guides timing of salvage or hormonal therapy.\n**C. Serum dihydrotestosterone level.** Serum hormone levels show no dose-response relationship in risk stratification and do not guide treatment timing after biochemical recurrence.\n**D. Calculated PSA density.** PSA density (< 0.15 ng/mL) is a pretreatment criterion for very-low-risk stratification and does not apply after the prostate has been removed.\n\nReference · Hazzard 8e, pp. 1410, 1412–1413, 1416.",
+    "explanation": "Biochemical recurrence after radical prostatectomy is a PSA of 0.2 ng/mL or more that rises on two or more measurements; after radiation it is a rise of 2 ng/mL or more above the nadir. Its course ranges from indolent to lethal, and prognosis rests on initial stage, Gleason grade, the PSA level at recurrence and above all the PSA doubling time. **PSA doubling time is the parameter used to monitor biochemical recurrence and to decide when to start treatment; a doubling time of 3 months or less predicts death from prostate cancer.** A doubling time of 14 months or more carries a low risk of clinical consequences, and many clinicians start treatment when it is 10 months or less.\n\nTwo years after prostatectomy his PSA is rising with no symptoms and no metastases on imaging: an isolated biochemical recurrence, followed with serial PSA values and their doubling time.\n\n**A. Free-to-total PSA ratio.** This ratio refines the chance of cancer before a first biopsy in men with a total PSA of 4 to 10 ng/mL; after prostatectomy it has no role in tracking recurrence.\n**B. PSA doubling time.** Serial PSA values give the doubling time, which separates indolent from aggressive recurrence and guides when to start salvage radiation or androgen deprivation.\n**C. Serum dihydrotestosterone.** Serum hormone levels, dihydrotestosterone included, show no dose-response relation with prostate cancer and may not be useful even for risk stratification; they do not time treatment.\n**D. PSA density.** PSA density (PSA divided by prostate volume; below 0.15 ng/mL/cc is one very-low-risk criterion at diagnosis) needs a gland to measure; after prostatectomy there is none, so it cannot apply.\n\nReference · Hazzard 8e, pp. 1410, 1412–1413, 1415–1416, Table 90-2. Harrison 22e, pp. 699–701. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: Table 90-2 (p. 1413) prints the PSA density threshold as \"< 0.15 ng/mL\", without the per-volume unit; PSA density is PSA (ng/mL) divided by prostate volume (cc).",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -58720,34 +58720,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Free-to-total PSA ratio.** This ratio stratifies initial cancer risk before biopsy in men with a total PSA of 4 to 10 ng/mL, not post-prostatectomy biochemical recurrence."
+          "body": ". Free-to-total PSA ratio.** This ratio refines the chance of cancer before a first biopsy in men with a total PSA of 4 to 10 ng/mL; after prostatectomy it has no role in tracking recurrence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PSA-doubling time.** Tracking how rapidly PSA doubles distinguishes aggressive recurrence from an indolent rise and guides timing of salvage or hormonal therapy."
+          "body": ". PSA doubling time.** Serial PSA values give the doubling time, which separates indolent from aggressive recurrence and guides when to start salvage radiation or androgen deprivation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum dihydrotestosterone level.** Serum hormone levels show no dose-response relationship in risk stratification and do not guide treatment timing after biochemical recurrence."
+          "body": ". Serum dihydrotestosterone.** Serum hormone levels, dihydrotestosterone included, show no dose-response relation with prostate cancer and may not be useful even for risk stratification; they do not time treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Calculated PSA density.** PSA density (< 0.15 ng/mL) is a pretreatment criterion for very-low-risk stratification and does not apply after the prostate has been removed."
+          "body": ". PSA density.** PSA density (PSA divided by prostate volume; below 0.15 ng/mL/cc is one very-low-risk criterion at diagnosis) needs a gland to measure; after prostatectomy there is none, so it cannot apply."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Biochemical recurrence after definitive local therapy has a variable natural history, ranging from indolent to lethal progression. **PSA-doubling time** is a useful parameter for monitoring patients and deciding when to initiate treatment, with a doubling time of 3 months or less predicting cancer-specific mortality.\n"
+        "text": "Biochemical recurrence after radical prostatectomy is a PSA of 0.2 ng/mL or more that rises on two or more measurements; after radiation it is a rise of 2 ng/mL or more above the nadir. Its course ranges from indolent to lethal, and prognosis rests on initial stage, Gleason grade, the PSA level at recurrence and above all the PSA doubling time. **PSA doubling time is the parameter used to monitor biochemical recurrence and to decide when to start treatment; a doubling time of 3 months or less predicts death from prostate cancer.** A doubling time of 14 months or more carries a low risk of clinical consequences, and many clinicians start treatment when it is 10 months or less.\n\nTwo years after prostatectomy his PSA is rising with no symptoms and no metastases on imaging: an isolated biochemical recurrence, followed with serial PSA values and their doubling time.\n"
       },
       {
         "options": [
@@ -58770,7 +58770,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1410, 1412–1413, 1416."
+        "text": "\nReference · Hazzard 8e, pp. 1410, 1412–1413, 1415–1416, Table 90-2. Harrison 22e, pp. 699–701. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: Table 90-2 (p. 1413) prints the PSA density threshold as \"< 0.15 ng/mL\", without the per-volume unit; PSA density is PSA (ng/mL) divided by prostate volume (cc)."
       }
     ],
     "content_changed": true
@@ -58791,7 +58791,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Active surveillance aims to defer treatment for low-risk prostate cancer while preserving the chance of cure. **Local or metastatic progression remains possible despite careful monitoring**, so the plan and triggers need discussion.\n\n**A. Negligible progression risk.** Serial tests reduce uncertainty but cannot guarantee detection before significant progression.\n**B. Low-intensity palliation.** That description fits watchful waiting rather than a surveillance plan with potential curative treatment.\n**C. Residual risk during surveillance.** PSA, examination and periodic biopsy can detect worsening while still leaving some chance of missing a curative window.\n**D. Expected metastasis despite curative therapy.** Surveillance is selected for relatively favorable disease, not disease assumed to metastasize regardless of treatment.\n\nReference · Hazzard 8e, p. 1414.",
+    "explanation": "Active surveillance differs from watchful waiting in the intensity of monitoring and in the expectation of delayed but potentially curative treatment: PSA, rectal examination, MRI and repeat biopsy look for progression (a primary Gleason pattern of 4 or 5, more or larger positive cores, or a PSA doubling time under 3 years), and treatment follows when it appears. It avoids overtreatment and preserves baseline quality of life. **Active surveillance carries a risk of local or metastatic progression before treatment starts, and even the most careful monitoring may miss the window for cure, so patients must be told this.**\n\nHe has low-risk-range disease (T1c, Gleason 6, PSA 4.8 ng/mL, 3 of 12 cores) and fears losing the chance of cure. The accurate counseling statement is that this risk remains despite careful monitoring.\n\n**A. Progression a negligible concern.** Serial PSA and biopsies lower the uncertainty but do not remove it: progression can occur, and be missed, between examinations, so calling it negligible misleads him.\n**B. Low-intensity follow-up, palliative intent.** That describes watchful waiting, which has no surveillance testing and treats only symptoms; active surveillance is more intensive and keeps a curative goal.\n**C. Progression remains a risk.** Local or metastatic progression before treatment is the inherent risk of deferring treatment, and he must accept it knowingly when choosing surveillance.\n**D. For disease expected to metastasize despite cure.** Surveillance is chosen for favorable, low-risk disease likely to stay indolent; disease expected to metastasize regardless would be high risk and would not be observed for later cure.\n\nReference · Hazzard 8e, p. 1414. AUA/ASTRO clinically localized prostate cancer guideline, 2022.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -58812,34 +58812,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Negligible progression risk.** Serial tests reduce uncertainty but cannot guarantee detection before significant progression."
+          "body": ". Progression a negligible concern.** Serial PSA and biopsies lower the uncertainty but do not remove it: progression can occur, and be missed, between examinations, so calling it negligible misleads him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low-intensity palliation.** That description fits watchful waiting rather than a surveillance plan with potential curative treatment."
+          "body": ". Low-intensity follow-up, palliative intent.** That describes watchful waiting, which has no surveillance testing and treats only symptoms; active surveillance is more intensive and keeps a curative goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Residual risk during surveillance.** PSA, examination and periodic biopsy can detect worsening while still leaving some chance of missing a curative window."
+          "body": ". Progression remains a risk.** Local or metastatic progression before treatment is the inherent risk of deferring treatment, and he must accept it knowingly when choosing surveillance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Expected metastasis despite curative therapy.** Surveillance is selected for relatively favorable disease, not disease assumed to metastasize regardless of treatment."
+          "body": ". For disease expected to metastasize despite cure.** Surveillance is chosen for favorable, low-risk disease likely to stay indolent; disease expected to metastasize regardless would be high risk and would not be observed for later cure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Active surveillance aims to defer treatment for low-risk prostate cancer while preserving the chance of cure. **Local or metastatic progression remains possible despite careful monitoring**, so the plan and triggers need discussion.\n"
+        "text": "Active surveillance differs from watchful waiting in the intensity of monitoring and in the expectation of delayed but potentially curative treatment: PSA, rectal examination, MRI and repeat biopsy look for progression (a primary Gleason pattern of 4 or 5, more or larger positive cores, or a PSA doubling time under 3 years), and treatment follows when it appears. It avoids overtreatment and preserves baseline quality of life. **Active surveillance carries a risk of local or metastatic progression before treatment starts, and even the most careful monitoring may miss the window for cure, so patients must be told this.**\n\nHe has low-risk-range disease (T1c, Gleason 6, PSA 4.8 ng/mL, 3 of 12 cores) and fears losing the chance of cure. The accurate counseling statement is that this risk remains despite careful monitoring.\n"
       },
       {
         "options": [
@@ -58862,7 +58862,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1414."
+        "text": "\nReference · Hazzard 8e, p. 1414. AUA/ASTRO clinically localized prostate cancer guideline, 2022."
       }
     ]
   },
@@ -58882,7 +58882,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "When severe comorbidities limit life expectancy, deferring therapy avoids treatment toxicity that would outpace any survival gain. **Foregoing immediate intervention and treating only if clinical symptoms develop defines watchful waiting.**\n\n**A. Radical prostatectomy.** Surgery delivers immediate curative-intent therapy and is reserved for men with organ-confined disease, life expectancy over 10 years, and no surgical contraindications.\n**B. External-beam radiation.** Definitive irradiation initiates immediate local cancer treatment rather than deferring therapy until complications emerge.\n**C. Watchful waiting.** This observation approach defers treatment until symptomatic disease develops, focusing on symptom relief when competing illness limits life expectancy.\n**D. Active surveillance.** Intensive monitoring with serial PSA, DRE, and repeat biopsies aims to preserve a window for delayed, potentially curative therapy.\n\nReference · Hazzard 8e, p. 1414.",
+    "explanation": "Observation of localized prostate cancer takes two forms. Watchful waiting defers treatment until symptoms appear and then palliates (androgen deprivation, radiation, analgesia), with no routine cancer surveillance; active surveillance keeps scheduled PSA, examination and repeat biopsy so that curative treatment can follow progression. **Watchful waiting is the recommended strategy for an asymptomatic man whose limited life expectancy, judged individually, makes death from other causes far more likely than death from prostate cancer.** Men with a life expectancy of 5 years or less gain nothing from treating localized disease, whereas radical prostatectomy is for men expected to live more than 10 years.\n\nHe is 85 with heart failure, diabetes, CKD, two admissions this year, ADL dependence and an estimated 2 to 3 years to live; his tumor (Gleason 3+4, PSA 12 ng/mL, abnormal DRE) is intermediate risk and asymptomatic. The agreed plan is to act only if pain or obstruction appears: watchful waiting.\n\n**A. Radical prostatectomy.** Prostatectomy is immediate curative treatment for organ-confined disease in men with more than 10 years to live and no surgical contraindication; with 2 to 3 years he would bear its morbidity without a survival gain.\n**B. External-beam radiation.** Definitive radiation (with short-course ADT for unfavorable intermediate-risk disease) is also immediate curative treatment; it does not match a plan to treat only later complications.\n**C. Watchful waiting.** No treatment until symptoms, then symptom-directed therapy: this is exactly what he and his clinician agreed, and it fits his short life expectancy.\n**D. Active surveillance.** Active surveillance keeps scheduled PSA, examinations and repeat biopsies to catch progression in time for cure; he wants no curative treatment, so those tests would serve no purpose.\n\nReference · Hazzard 8e, pp. 1413–1414, Table 90-2. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 cites the AUA as recommending watchful waiting for men with a life expectancy of 5 years or more with low- or intermediate-risk disease; the current AUA/ASTRO criterion is an asymptomatic man with limited life expectancy judged individually.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -58903,34 +58903,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Radical prostatectomy.** Surgery delivers immediate curative-intent therapy and is reserved for men with organ-confined disease, life expectancy over 10 years, and no surgical contraindications."
+          "body": ". Radical prostatectomy.** Prostatectomy is immediate curative treatment for organ-confined disease in men with more than 10 years to live and no surgical contraindication; with 2 to 3 years he would bear its morbidity without a survival gain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". External-beam radiation.** Definitive irradiation initiates immediate local cancer treatment rather than deferring therapy until complications emerge."
+          "body": ". External-beam radiation.** Definitive radiation (with short-course ADT for unfavorable intermediate-risk disease) is also immediate curative treatment; it does not match a plan to treat only later complications."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Watchful waiting.** This observation approach defers treatment until symptomatic disease develops, focusing on symptom relief when competing illness limits life expectancy."
+          "body": ". Watchful waiting.** No treatment until symptoms, then symptom-directed therapy: this is exactly what he and his clinician agreed, and it fits his short life expectancy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Active surveillance.** Intensive monitoring with serial PSA, DRE, and repeat biopsies aims to preserve a window for delayed, potentially curative therapy."
+          "body": ". Active surveillance.** Active surveillance keeps scheduled PSA, examinations and repeat biopsies to catch progression in time for cure; he wants no curative treatment, so those tests would serve no purpose."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "When severe comorbidities limit life expectancy, deferring therapy avoids treatment toxicity that would outpace any survival gain. **Foregoing immediate intervention and treating only if clinical symptoms develop defines watchful waiting.**\n"
+        "text": "Observation of localized prostate cancer takes two forms. Watchful waiting defers treatment until symptoms appear and then palliates (androgen deprivation, radiation, analgesia), with no routine cancer surveillance; active surveillance keeps scheduled PSA, examination and repeat biopsy so that curative treatment can follow progression. **Watchful waiting is the recommended strategy for an asymptomatic man whose limited life expectancy, judged individually, makes death from other causes far more likely than death from prostate cancer.** Men with a life expectancy of 5 years or less gain nothing from treating localized disease, whereas radical prostatectomy is for men expected to live more than 10 years.\n\nHe is 85 with heart failure, diabetes, CKD, two admissions this year, ADL dependence and an estimated 2 to 3 years to live; his tumor (Gleason 3+4, PSA 12 ng/mL, abnormal DRE) is intermediate risk and asymptomatic. The agreed plan is to act only if pain or obstruction appears: watchful waiting.\n"
       },
       {
         "options": [
@@ -58953,7 +58953,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1414."
+        "text": "\nReference · Hazzard 8e, pp. 1413–1414, Table 90-2. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 cites the AUA as recommending watchful waiting for men with a life expectancy of 5 years or more with low- or intermediate-risk disease; the current AUA/ASTRO criterion is an asymptomatic man with limited life expectancy judged individually."
       }
     ],
     "content_changed": true
@@ -163365,7 +163365,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Observation strategies for localized prostate cancer differ in monitoring intensity and therapeutic intent. **Declining repeated biopsies and curative procedures in favor of symptom-driven therapy represents watchful waiting aimed at palliative care if needed.**\n\n**A. Radical prostatectomy.** Surgery provides immediate curative-intent local therapy and is generally considered when life expectancy exceeds 10 years without surgical contraindications.\n**B. External-beam radiation plus ADT.** Radiation with 4 to 6 months of androgen deprivation is immediate definitive treatment for intermediate-risk disease rather than observation.\n**C. Active surveillance.** This approach uses scheduled PSA tests, DREs, and repeat biopsies to detect progression early enough for delayed, potentially curative intervention.\n**D. Watchful waiting.** Treatment is deferred until symptomatic disease develops, avoiding the burdens of intensive surveillance and immediate local therapy.\n\nReference · Hazzard 8e, p. 1414.",
+    "explanation": "Observation strategies for localized prostate cancer differ in monitoring and intent. Active surveillance uses scheduled PSA, examination, MRI and repeat biopsy so that curative treatment can follow progression; watchful waiting has no surveillance testing and starts palliative treatment only when the cancer causes symptoms such as bone pain or urinary obstruction. **When a man declines repeat biopsies and any future curative procedure and wants treatment only for symptoms, his strategy is watchful waiting, whatever his tumor's risk group.** The choice rests on his values and competing illness as well as on life expectancy.\n\nHe is 79 with grade group 2 disease and a PSA of 8.2 ng/mL (intermediate risk), stage 3b CKD, ECOG 2 after a hip fracture and an estimated 6 years to live. He refuses immediate local therapy, repeat biopsies and future curative procedures and wants treatment only for bone pain or obstruction.\n\n**A. Radical prostatectomy.** Prostatectomy is immediate curative surgery for organ-confined disease in men with more than 10 years to live and no surgical contraindication; he declines curative procedures, and his frailty after a hip fracture adds operative risk.\n**B. EBRT plus a short course of ADT.** Radiation is immediate definitive treatment; short-course ADT (4 to 6 months) is added for unfavorable intermediate-risk disease, while grade group 2 with PSA below 10 is usually favorable, where ADT is not routine; in any case he refuses curative treatment.\n**C. Active surveillance.** Active surveillance depends on the repeat biopsies and possible later curative treatment that he has explicitly declined, so it does not match his decision.\n**D. Watchful waiting.** Deferring treatment until bone pain or obstruction and then treating to relieve symptoms is watchful waiting; it matches his preferences and spares him testing he would not act on.\n\nReference · Hazzard 8e, pp. 1413–1414, Table 90-2. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 gives 4 to 6 months of ADT with EBRT for intermediate-risk disease as a whole; current AUA/ASTRO practice limits it to unfavorable intermediate risk.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -163386,34 +163386,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Radical prostatectomy.** Surgery provides immediate curative-intent local therapy and is generally considered when life expectancy exceeds 10 years without surgical contraindications."
+          "body": ". Radical prostatectomy.** Prostatectomy is immediate curative surgery for organ-confined disease in men with more than 10 years to live and no surgical contraindication; he declines curative procedures, and his frailty after a hip fracture adds operative risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". External-beam radiation plus ADT.** Radiation with 4 to 6 months of androgen deprivation is immediate definitive treatment for intermediate-risk disease rather than observation."
+          "body": ". EBRT plus a short course of ADT.** Radiation is immediate definitive treatment; short-course ADT (4 to 6 months) is added for unfavorable intermediate-risk disease, while grade group 2 with PSA below 10 is usually favorable, where ADT is not routine; in any case he refuses curative treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Active surveillance.** This approach uses scheduled PSA tests, DREs, and repeat biopsies to detect progression early enough for delayed, potentially curative intervention."
+          "body": ". Active surveillance.** Active surveillance depends on the repeat biopsies and possible later curative treatment that he has explicitly declined, so it does not match his decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Watchful waiting.** Treatment is deferred until symptomatic disease develops, avoiding the burdens of intensive surveillance and immediate local therapy."
+          "body": ". Watchful waiting.** Deferring treatment until bone pain or obstruction and then treating to relieve symptoms is watchful waiting; it matches his preferences and spares him testing he would not act on."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Observation strategies for localized prostate cancer differ in monitoring intensity and therapeutic intent. **Declining repeated biopsies and curative procedures in favor of symptom-driven therapy represents watchful waiting aimed at palliative care if needed.**\n"
+        "text": "Observation strategies for localized prostate cancer differ in monitoring and intent. Active surveillance uses scheduled PSA, examination, MRI and repeat biopsy so that curative treatment can follow progression; watchful waiting has no surveillance testing and starts palliative treatment only when the cancer causes symptoms such as bone pain or urinary obstruction. **When a man declines repeat biopsies and any future curative procedure and wants treatment only for symptoms, his strategy is watchful waiting, whatever his tumor's risk group.** The choice rests on his values and competing illness as well as on life expectancy.\n\nHe is 79 with grade group 2 disease and a PSA of 8.2 ng/mL (intermediate risk), stage 3b CKD, ECOG 2 after a hip fracture and an estimated 6 years to live. He refuses immediate local therapy, repeat biopsies and future curative procedures and wants treatment only for bone pain or obstruction.\n"
       },
       {
         "options": [
@@ -163436,7 +163436,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1414."
+        "text": "\nReference · Hazzard 8e, pp. 1413–1414, Table 90-2. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 gives 4 to 6 months of ADT with EBRT for intermediate-risk disease as a whole; current AUA/ASTRO practice limits it to unfavorable intermediate risk."
       }
     ],
     "content_changed": true
@@ -163548,7 +163548,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "New severe back pain in a man with prostate cancer raises immediate concern for spinal cord compression, because pain generally predates neurologic deficits. **Initiate corticosteroids immediately and obtain definitive spinal imaging (preferably MRI or CT myelography)** despite a normal neurologic examination.\n\n**A. Withhold corticosteroids until deficits appear.** Patients with suspected cord compression should be initiated and maintained on steroids until compression is ruled out, even without weakness.\n**B. Start corticosteroids and obtain MRI or CT myelography.** A negative neurologic examination must never delay definitive radiologic imaging, and immediate steroids help prevent irreversible injury.\n**C. Order a bone scan first.** Radionuclide bone scanning identifies osseous metastases but cannot exclude epidural spinal cord compression and should not delay steroids or MRI.\n**D. Plain radiographs and immediate radiation.** Plain x-rays assess impending pathologic fracture rather than epidural cord compression; definitive spinal imaging is needed first.\n\nReference · Hazzard 8e, p. 1416.",
+    "explanation": "In a man with prostate cancer, new back pain is spinal cord compression until proven otherwise: the pain is often severe and generally precedes weakness, sensory loss or sphincter dysfunction, sometimes by weeks or months. **A normal neurologic examination must not delay definitive imaging, MRI (ideally of the whole spine) or CT myelography, and corticosteroids should be started when compression is suspected and continued until it is ruled out.** Dexamethasone (typically 10 mg IV, then about 4 mg every 6 hours) can be given before the scan; radiation or decompressive surgery follows if compression is found.\n\nNew, severe mid-thoracic pain in metastatic prostate cancer is the warning symptom. His normal strength, sensation, reflexes and sphincter tone do not exclude early epidural compression; the pain alone justifies steroids and urgent MRI.\n\n**A. MRI, steroids only if deficits appear.** Waiting for deficits forfeits the window in which function is preserved; steroids are given on suspicion and maintained until compression is excluded, not held back until weakness appears.\n**B. Steroids now; MRI or CT myelography.** Immediate steroids protect the cord while definitive imaging shows whether epidural tumor is present and where, guiding urgent radiotherapy or surgery.\n**C. Bone scan first; steroids if metastases.** A bone scan shows skeletal metastases, which he is already known to have, but cannot delineate the epidural space; using it first delays both the right test and the steroids.\n**D. Plain films and same-day radiation.** Plain films assess an impending pathologic fracture in a painful weight-bearing bone but cannot show epidural tumor; radiation is planned from MRI findings, not started on a plain film.\n\nTrap: a normal neurologic examination reassures about function today, not about the epidural space.\n\nReference · Hazzard 8e, p. 1416. Harrison 22e, pp. 725, 3562.",
     "ref": "Hazzard 8e Ch90, p1416.",
     "images": [],
     "topic": 26,
@@ -163569,34 +163569,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold corticosteroids until deficits appear.** Patients with suspected cord compression should be initiated and maintained on steroids until compression is ruled out, even without weakness."
+          "body": ". MRI, steroids only if deficits appear.** Waiting for deficits forfeits the window in which function is preserved; steroids are given on suspicion and maintained until compression is excluded, not held back until weakness appears."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start corticosteroids and obtain MRI or CT myelography.** A negative neurologic examination must never delay definitive radiologic imaging, and immediate steroids help prevent irreversible injury."
+          "body": ". Steroids now; MRI or CT myelography.** Immediate steroids protect the cord while definitive imaging shows whether epidural tumor is present and where, guiding urgent radiotherapy or surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Order a bone scan first.** Radionuclide bone scanning identifies osseous metastases but cannot exclude epidural spinal cord compression and should not delay steroids or MRI."
+          "body": ". Bone scan first; steroids if metastases.** A bone scan shows skeletal metastases, which he is already known to have, but cannot delineate the epidural space; using it first delays both the right test and the steroids."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Plain radiographs and immediate radiation.** Plain x-rays assess impending pathologic fracture rather than epidural cord compression; definitive spinal imaging is needed first."
+          "body": ". Plain films and same-day radiation.** Plain films assess an impending pathologic fracture in a painful weight-bearing bone but cannot show epidural tumor; radiation is planned from MRI findings, not started on a plain film."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "New severe back pain in a man with prostate cancer raises immediate concern for spinal cord compression, because pain generally predates neurologic deficits. **Initiate corticosteroids immediately and obtain definitive spinal imaging (preferably MRI or CT myelography)** despite a normal neurologic examination.\n"
+        "text": "In a man with prostate cancer, new back pain is spinal cord compression until proven otherwise: the pain is often severe and generally precedes weakness, sensory loss or sphincter dysfunction, sometimes by weeks or months. **A normal neurologic examination must not delay definitive imaging, MRI (ideally of the whole spine) or CT myelography, and corticosteroids should be started when compression is suspected and continued until it is ruled out.** Dexamethasone (typically 10 mg IV, then about 4 mg every 6 hours) can be given before the scan; radiation or decompressive surgery follows if compression is found.\n\nNew, severe mid-thoracic pain in metastatic prostate cancer is the warning symptom. His normal strength, sensation, reflexes and sphincter tone do not exclude early epidural compression; the pain alone justifies steroids and urgent MRI.\n"
       },
       {
         "options": [
@@ -163619,7 +163619,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1416."
+        "text": "\nTrap: a normal neurologic examination reassures about function today, not about the epidural space.\n\nReference · Hazzard 8e, p. 1416. Harrison 22e, pp. 725, 3562."
       }
     ],
     "content_changed": true
@@ -164648,7 +164648,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Active surveillance is structured follow-up of localized cancer with a possible later curative intervention. **Schedule PSA and examinations, repeat biopsy when indicated and evaluate progression for treatment**.\n\n**A. Scheduled surveillance.** Serial clinical, biochemical and histologic findings help determine whether the original risk assessment still holds.\n**B. Symptom-based observation.** This is watchful waiting, a different treatment goal.\n**C. No further biopsy.** An initially favorable biopsy does not prevent later upgrading.\n**D. Guaranteed curative options.** Regular assessment cannot guarantee that progression will always be caught in time.\n\nReference · Hazzard 8e, p. 1414.",
+    "explanation": "Active surveillance (expectant management) follows localized low-risk cancer with scheduled PSA tests and rectal examinations, MRI, and repeat biopsy as warranted, and moves to curative treatment when progression appears: a primary Gleason pattern of 4 or 5, more or larger positive cores, or a PSA doubling time under 3 years. Current monitoring is PSA in general no more often than every 6 months and DRE every 1 to 2 years, with MRI refining risk but not replacing periodic biopsy. **Active surveillance means scheduled PSA and examinations with repeat biopsy, and treatment when progression is detected, while accepting that progression can still be missed.** Watchful waiting, in contrast, has no scheduled testing and treats only symptoms.\n\nHe asks what active surveillance is and whether later cure stays possible; the description must include scheduled testing, repeat biopsy and treatment at progression. His frailty (falls, declining function, COPD, polypharmacy) would make watchful waiting worth discussing with him, but the question asks only for the definition.\n\n**A. Scheduled PSA and examinations, biopsy, treat at progression.** This is the strategy: serial clinical, PSA and biopsy findings check whether the low-risk classification still holds, and curative treatment follows if it does not.\n**B. Symptom-based observation.** Deferring treatment until symptoms appear describes watchful waiting, a different strategy with palliative rather than curative intent.\n**C. Repeat biopsy omitted after a low-risk biopsy.** Repeat biopsy is a core part of surveillance because a favorable first biopsy can miss higher-grade cancer; upgrading on repeat biopsy is one of the triggers for treatment.\n**D. Curative options preserved despite any progression.** Monitoring does not guarantee cure: local or metastatic progression can occur before treatment, and even careful surveillance may miss the curative window.\n\nReference · Hazzard 8e, p. 1414. Harrison 22e, p. 700. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 gives the surveillance schedule as PSA every 3 months, DRE every 6 months and repeat biopsies as warranted (as often as once a year), the schedule of its time.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -164669,34 +164669,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scheduled surveillance.** Serial clinical, biochemical and histologic findings help determine whether the original risk assessment still holds."
+          "body": ". Scheduled PSA and examinations, biopsy, treat at progression.** This is the strategy: serial clinical, PSA and biopsy findings check whether the low-risk classification still holds, and curative treatment follows if it does not."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Symptom-based observation.** This is watchful waiting, a different treatment goal."
+          "body": ". Symptom-based observation.** Deferring treatment until symptoms appear describes watchful waiting, a different strategy with palliative rather than curative intent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". No further biopsy.** An initially favorable biopsy does not prevent later upgrading."
+          "body": ". Repeat biopsy omitted after a low-risk biopsy.** Repeat biopsy is a core part of surveillance because a favorable first biopsy can miss higher-grade cancer; upgrading on repeat biopsy is one of the triggers for treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Guaranteed curative options.** Regular assessment cannot guarantee that progression will always be caught in time."
+          "body": ". Curative options preserved despite any progression.** Monitoring does not guarantee cure: local or metastatic progression can occur before treatment, and even careful surveillance may miss the curative window."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Active surveillance is structured follow-up of localized cancer with a possible later curative intervention. **Schedule PSA and examinations, repeat biopsy when indicated and evaluate progression for treatment**.\n"
+        "text": "Active surveillance (expectant management) follows localized low-risk cancer with scheduled PSA tests and rectal examinations, MRI, and repeat biopsy as warranted, and moves to curative treatment when progression appears: a primary Gleason pattern of 4 or 5, more or larger positive cores, or a PSA doubling time under 3 years. Current monitoring is PSA in general no more often than every 6 months and DRE every 1 to 2 years, with MRI refining risk but not replacing periodic biopsy. **Active surveillance means scheduled PSA and examinations with repeat biopsy, and treatment when progression is detected, while accepting that progression can still be missed.** Watchful waiting, in contrast, has no scheduled testing and treats only symptoms.\n\nHe asks what active surveillance is and whether later cure stays possible; the description must include scheduled testing, repeat biopsy and treatment at progression. His frailty (falls, declining function, COPD, polypharmacy) would make watchful waiting worth discussing with him, but the question asks only for the definition.\n"
       },
       {
         "options": [
@@ -164719,7 +164719,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1414."
+        "text": "\nReference · Hazzard 8e, p. 1414. Harrison 22e, p. 700. AUA/ASTRO clinically localized prostate cancer guideline, 2022.\n\nKey note: p. 1414 gives the surveillance schedule as PSA every 3 months, DRE every 6 months and repeat biopsies as warranted (as often as once a year), the schedule of its time."
       }
     ]
   },
@@ -164739,7 +164739,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Complete removal of the prostate should reduce serum PSA to an undetectable level. **Persistent detectable PSA after radical prostatectomy warrants evaluation for adjuvant salvage therapy, including external-beam radiotherapy with or without ADT, or ADT alone.**\n\n**A. First-line docetaxel chemotherapy.** There is no standard adjuvant chemotherapy after radical prostatectomy; docetaxel is first-line chemotherapy for castration-resistant disease.\n**B. Evaluate for salvage EBRT with or without ADT, or ADT alone.** Persistent postoperative PSA indicates residual or recurrent disease requiring prompt evaluation for salvage therapy.\n**C. Prostate bed brachytherapy.** Brachytherapy implants radioactive seeds into an intact prostate gland and is not used after surgical prostate removal.\n**D. Wait for nadir plus 2 ng/mL.** A rise of 2 ng/mL above nadir is the consensus definition of biochemical recurrence after external-beam radiation, not after prostatectomy.\n\nReference · Hazzard 8e, pp. 1414–1415, 1418.",
+    "explanation": "After a complete radical prostatectomy no PSA-producing tissue should remain, so PSA should become undetectable within about 6 weeks. **A PSA that does not fall to an undetectable level after prostatectomy means persistent disease, local or distant, and calls for evaluation for salvage therapy: external-beam radiotherapy to the prostate bed with or without ADT, or ADT alone.** Biochemical recurrence after surgery is a PSA of 0.2 ng/mL or more rising on two or more measurements; after radiation, where benign tissue keeps making PSA, it is a rise of 2 ng/mL or more above the nadir. Early salvage radiation cures about 20% to 25% of local recurrences after prostatectomy, best with positive margins, Gleason 7 or less and negative nodes; PSMA PET helps locate disease when it will change management.\n\nTwo months after surgery his PSA has never become undetectable: persistent disease after prostatectomy, which needs prompt evaluation for salvage treatment rather than further waiting.\n\n**A. First-line docetaxel.** There is no standard adjuvant chemotherapy after prostatectomy; docetaxel is used in metastatic disease (first-line in castration-resistant disease, or with ADT plus abiraterone or darolutamide in hormone-sensitive metastatic disease), not for a persistent PSA without known metastases.\n**B. Salvage EBRT with or without ADT, or ADT alone.** These are the options for persistent PSA after prostatectomy; radiation to the prostate bed can still cure disease confined to the pelvis, and ADT is added or used alone depending on risk and imaging.\n**C. Prostate bed brachytherapy.** Brachytherapy implants radioactive sources into the prostate itself; after prostatectomy there is no gland to implant, so salvage local treatment is external-beam radiation.\n**D. Monitor until PSA rises 2 ng/mL above nadir.** A rise of 2 ng/mL above the nadir defines biochemical failure after radiation, where benign tissue keeps producing PSA; after prostatectomy a detectable, rising PSA of 0.2 ng/mL already counts, and waiting for 2 ng/mL would lose the window for curative salvage.\n\nTrap: the post-radiation definition (nadir plus 2 ng/mL) applied after prostatectomy.\n\nReference · Hazzard 8e, pp. 1414–1416, 1418. Harrison 22e, pp. 696, 699–702. EAU prostate cancer guideline, 2026.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -164760,34 +164760,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". First-line docetaxel chemotherapy.** There is no standard adjuvant chemotherapy after radical prostatectomy; docetaxel is first-line chemotherapy for castration-resistant disease."
+          "body": ". First-line docetaxel.** There is no standard adjuvant chemotherapy after prostatectomy; docetaxel is used in metastatic disease (first-line in castration-resistant disease, or with ADT plus abiraterone or darolutamide in hormone-sensitive metastatic disease), not for a persistent PSA without known metastases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Evaluate for salvage EBRT with or without ADT, or ADT alone.** Persistent postoperative PSA indicates residual or recurrent disease requiring prompt evaluation for salvage therapy."
+          "body": ". Salvage EBRT with or without ADT, or ADT alone.** These are the options for persistent PSA after prostatectomy; radiation to the prostate bed can still cure disease confined to the pelvis, and ADT is added or used alone depending on risk and imaging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prostate bed brachytherapy.** Brachytherapy implants radioactive seeds into an intact prostate gland and is not used after surgical prostate removal."
+          "body": ". Prostate bed brachytherapy.** Brachytherapy implants radioactive sources into the prostate itself; after prostatectomy there is no gland to implant, so salvage local treatment is external-beam radiation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Wait for nadir plus 2 ng/mL.** A rise of 2 ng/mL above nadir is the consensus definition of biochemical recurrence after external-beam radiation, not after prostatectomy."
+          "body": ". Monitor until PSA rises 2 ng/mL above nadir.** A rise of 2 ng/mL above the nadir defines biochemical failure after radiation, where benign tissue keeps producing PSA; after prostatectomy a detectable, rising PSA of 0.2 ng/mL already counts, and waiting for 2 ng/mL would lose the window for curative salvage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Complete removal of the prostate should reduce serum PSA to an undetectable level. **Persistent detectable PSA after radical prostatectomy warrants evaluation for adjuvant salvage therapy, including external-beam radiotherapy with or without ADT, or ADT alone.**\n"
+        "text": "After a complete radical prostatectomy no PSA-producing tissue should remain, so PSA should become undetectable within about 6 weeks. **A PSA that does not fall to an undetectable level after prostatectomy means persistent disease, local or distant, and calls for evaluation for salvage therapy: external-beam radiotherapy to the prostate bed with or without ADT, or ADT alone.** Biochemical recurrence after surgery is a PSA of 0.2 ng/mL or more rising on two or more measurements; after radiation, where benign tissue keeps making PSA, it is a rise of 2 ng/mL or more above the nadir. Early salvage radiation cures about 20% to 25% of local recurrences after prostatectomy, best with positive margins, Gleason 7 or less and negative nodes; PSMA PET helps locate disease when it will change management.\n\nTwo months after surgery his PSA has never become undetectable: persistent disease after prostatectomy, which needs prompt evaluation for salvage treatment rather than further waiting.\n"
       },
       {
         "options": [
@@ -164810,7 +164810,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1414–1415, 1418."
+        "text": "\nTrap: the post-radiation definition (nadir plus 2 ng/mL) applied after prostatectomy.\n\nReference · Hazzard 8e, pp. 1414–1416, 1418. Harrison 22e, pp. 696, 699–702. EAU prostate cancer guideline, 2026."
       }
     ],
     "content_changed": true
@@ -164922,7 +164922,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Prostate brachytherapy delivers short-range radiation via implanted radioactive seeds, and candidacy depends on tumor risk and gland volume. **For intermediate-risk patients, brachytherapy is frequently combined with external-beam radiation therapy (40–50 Gy).**\n\n**A. High-risk monotherapy candidates.** High-risk prostate cancer patients are generally considered poor candidates for brachytherapy.\n**B. Large prostate (> 60 g) monotherapy.** Brachytherapy monotherapy is indicated for small prostate volume (< 60 g), not enlarged glands.\n**C. Intermediate-risk combined with EBRT.** Combining brachytherapy with 40–50 Gy of external-beam radiation is a frequent local strategy for intermediate-risk disease.\n**D. Low-risk small prostate unsuitable.** Low-risk disease with a small prostate volume (< 60 g) is the primary indication for brachytherapy monotherapy.\n\nReference · Hazzard 8e, pp. 1414–1415.",
+    "explanation": "Brachytherapy implants iodine-125 or palladium-103 sources into the prostate; they emit short-range radiation that largely spares the bladder and rectum, and treatment is completed in one procedure. **Brachytherapy alone suits low-risk disease in a small prostate (below 60 g); in intermediate-risk disease it is frequently combined with external-beam radiation (40–50 Gy); high-risk patients are generally poor candidates for brachytherapy alone.** Current practice also offers a brachytherapy boost with EBRT plus ADT for unfavorable intermediate- and high-risk disease. Urinary frequency and urgency can last months, retention is more likely with obstructive symptoms, and complications are higher after a previous TURP.\n\nThe question pairs risk group with gland size; only the statement that intermediate-risk patients often receive brachytherapy combined with EBRT matches the selection rules.\n\n**A. High-risk strong candidates for monotherapy.** Reversed: high-risk patients are generally poor candidates for brachytherapy alone; when brachytherapy is used in high-risk disease it is a boost added to EBRT and long-course ADT.\n**B. Large prostate (> 60 g) ideal for monotherapy.** Reversed: monotherapy requires a small gland, below 60 g, so a large gland falls outside the selection criterion and points to another modality.\n**C. Intermediate risk, combined with EBRT.** Combining brachytherapy with 40–50 Gy of external-beam radiation is the frequent approach in intermediate-risk disease, between monotherapy for low risk and the poor candidacy of high risk.\n**D. Low-risk small prostate poor candidates.** Reversed: low-risk disease in a prostate below 60 g is the main indication for brachytherapy monotherapy.\n\nReference · Hazzard 8e, pp. 1414–1415. Harrison 22e, p. 700. AUA/ASTRO clinically localized prostate cancer guideline, 2022.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -164943,34 +164943,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". High-risk monotherapy candidates.** High-risk prostate cancer patients are generally considered poor candidates for brachytherapy."
+          "body": ". High-risk strong candidates for monotherapy.** Reversed: high-risk patients are generally poor candidates for brachytherapy alone; when brachytherapy is used in high-risk disease it is a boost added to EBRT and long-course ADT."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Large prostate (> 60 g) monotherapy.** Brachytherapy monotherapy is indicated for small prostate volume (< 60 g), not enlarged glands."
+          "body": ". Large prostate (> 60 g) ideal for monotherapy.** Reversed: monotherapy requires a small gland, below 60 g, so a large gland falls outside the selection criterion and points to another modality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intermediate-risk combined with EBRT.** Combining brachytherapy with 40–50 Gy of external-beam radiation is a frequent local strategy for intermediate-risk disease."
+          "body": ". Intermediate risk, combined with EBRT.** Combining brachytherapy with 40–50 Gy of external-beam radiation is the frequent approach in intermediate-risk disease, between monotherapy for low risk and the poor candidacy of high risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low-risk small prostate unsuitable.** Low-risk disease with a small prostate volume (< 60 g) is the primary indication for brachytherapy monotherapy."
+          "body": ". Low-risk small prostate poor candidates.** Reversed: low-risk disease in a prostate below 60 g is the main indication for brachytherapy monotherapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Prostate brachytherapy delivers short-range radiation via implanted radioactive seeds, and candidacy depends on tumor risk and gland volume. **For intermediate-risk patients, brachytherapy is frequently combined with external-beam radiation therapy (40–50 Gy).**\n"
+        "text": "Brachytherapy implants iodine-125 or palladium-103 sources into the prostate; they emit short-range radiation that largely spares the bladder and rectum, and treatment is completed in one procedure. **Brachytherapy alone suits low-risk disease in a small prostate (below 60 g); in intermediate-risk disease it is frequently combined with external-beam radiation (40–50 Gy); high-risk patients are generally poor candidates for brachytherapy alone.** Current practice also offers a brachytherapy boost with EBRT plus ADT for unfavorable intermediate- and high-risk disease. Urinary frequency and urgency can last months, retention is more likely with obstructive symptoms, and complications are higher after a previous TURP.\n\nThe question pairs risk group with gland size; only the statement that intermediate-risk patients often receive brachytherapy combined with EBRT matches the selection rules.\n"
       },
       {
         "options": [
@@ -164993,7 +164993,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1414–1415."
+        "text": "\nReference · Hazzard 8e, pp. 1414–1415. Harrison 22e, p. 700. AUA/ASTRO clinically localized prostate cancer guideline, 2022."
       }
     ],
     "content_changed": true
@@ -165014,7 +165014,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Active surveillance monitors low-risk disease with the intent to intervene if progression is detected. **Finding a primary Gleason pattern of 4 or 5 on repeat biopsy indicates disease progression and warrants initiating appropriately selected definitive therapy.**\n\n**A. Continue active surveillance for another year.** Upgrading to primary Gleason pattern 4 supersedes the initial low-risk classification and signals progression requiring intervention.\n**B. Initiate finasteride chemoprevention.** 5α-Reductase inhibitors are not approved for prostate cancer prevention and are not treatment for progressing high-grade localized cancer.\n**C. Transition to appropriately selected therapy.** Primary Gleason pattern 4 or 5, PSA doubling time under 3 years, or increased biopsy core involvement triggers active treatment.\n**D. Start docetaxel chemotherapy.** Docetaxel is first-line chemotherapy for castration-resistant disease, not localized histologic upgrading during active surveillance.\n\nReference · Hazzard 8e, pp. 1410, 1414, 1418.",
+    "explanation": "Active surveillance keeps men with low-risk disease under scheduled PSA, examination, MRI and repeat biopsy so that curative treatment can be started if the cancer proves more aggressive. **A primary Gleason pattern of 4 or 5 on repeat biopsy, more or larger positive cores, or a PSA doubling time under 3 years signals progression, and appropriately selected definitive therapy should then be started.** Gleason 4+3 is grade group 3, which makes the disease unfavorable intermediate risk; for a man expected to live more than 10 years, the options are radical prostatectomy or radiation with short-course ADT.\n\nHe is a healthy 77-year-old with an estimated 12 years to live, and his surveillance biopsy now shows primary pattern 4 (Gleason 4+3): progression, so surveillance gives way to curative treatment.\n\n**A. Continue surveillance; biopsy in 12 months.** Upgrading to a primary pattern of 4 is itself the signal that the low-risk assumption no longer holds; another year of observation risks losing the curative window that surveillance was meant to keep.\n**B. Finasteride to slow grade progression.** No drug is approved to prevent or slow prostate cancer; 5α-reductase inhibitors lowered the overall diagnosis rate (mostly low-risk cancers) but carry a warning of more high-grade cancers, and they do not treat existing grade group 3 disease.\n**C. Transition to definitive therapy.** Upgrading triggers the planned switch to curative treatment, prostatectomy or radiation with short-course ADT, chosen by his fitness and preferences.\n**D. Docetaxel to prevent metastasis.** Docetaxel is chemotherapy for metastatic disease, first-line in castration-resistant disease; it has no role in localized cancer upgraded on surveillance.\n\nReference · Hazzard 8e, pp. 1410, 1412–1414, 1418. Harrison 22e, p. 696. AUA/ASTRO clinically localized prostate cancer guideline, 2022. Proscar US prescribing information, 2026.",
     "ref": "Hazzard 8e Ch90, p1414.",
     "images": [],
     "topic": 26,
@@ -165035,34 +165035,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue active surveillance for another year.** Upgrading to primary Gleason pattern 4 supersedes the initial low-risk classification and signals progression requiring intervention."
+          "body": ". Continue surveillance; biopsy in 12 months.** Upgrading to a primary pattern of 4 is itself the signal that the low-risk assumption no longer holds; another year of observation risks losing the curative window that surveillance was meant to keep."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Initiate finasteride chemoprevention.** 5α-Reductase inhibitors are not approved for prostate cancer prevention and are not treatment for progressing high-grade localized cancer."
+          "body": ". Finasteride to slow grade progression.** No drug is approved to prevent or slow prostate cancer; 5α-reductase inhibitors lowered the overall diagnosis rate (mostly low-risk cancers) but carry a warning of more high-grade cancers, and they do not treat existing grade group 3 disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transition to appropriately selected therapy.** Primary Gleason pattern 4 or 5, PSA doubling time under 3 years, or increased biopsy core involvement triggers active treatment."
+          "body": ". Transition to definitive therapy.** Upgrading triggers the planned switch to curative treatment, prostatectomy or radiation with short-course ADT, chosen by his fitness and preferences."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start docetaxel chemotherapy.** Docetaxel is first-line chemotherapy for castration-resistant disease, not localized histologic upgrading during active surveillance."
+          "body": ". Docetaxel to prevent metastasis.** Docetaxel is chemotherapy for metastatic disease, first-line in castration-resistant disease; it has no role in localized cancer upgraded on surveillance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Active surveillance monitors low-risk disease with the intent to intervene if progression is detected. **Finding a primary Gleason pattern of 4 or 5 on repeat biopsy indicates disease progression and warrants initiating appropriately selected definitive therapy.**\n"
+        "text": "Active surveillance keeps men with low-risk disease under scheduled PSA, examination, MRI and repeat biopsy so that curative treatment can be started if the cancer proves more aggressive. **A primary Gleason pattern of 4 or 5 on repeat biopsy, more or larger positive cores, or a PSA doubling time under 3 years signals progression, and appropriately selected definitive therapy should then be started.** Gleason 4+3 is grade group 3, which makes the disease unfavorable intermediate risk; for a man expected to live more than 10 years, the options are radical prostatectomy or radiation with short-course ADT.\n\nHe is a healthy 77-year-old with an estimated 12 years to live, and his surveillance biopsy now shows primary pattern 4 (Gleason 4+3): progression, so surveillance gives way to curative treatment.\n"
       },
       {
         "options": [
@@ -165085,7 +165085,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1410, 1414, 1418."
+        "text": "\nReference · Hazzard 8e, pp. 1410, 1412–1414, 1418. Harrison 22e, p. 696. AUA/ASTRO clinically localized prostate cancer guideline, 2022. Proscar US prescribing information, 2026."
       }
     ],
     "content_changed": true
@@ -165106,7 +165106,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Enzalutamide is a second-generation androgen receptor antagonist that improves survival in metastatic castration-resistant prostate cancer. **Because seizures occurred in approximately 1% of treated patients, enzalutamide should be used with caution in patients with a known seizure disorder.**\n\n**A. Tension-type headache.** Headache is a common mild adverse effect of enzalutamide along with fatigue and hot flashes, not the specific neurologic caution.\n**B. Seizure disorder.** Preexisting seizure history warrants specific caution due to the approximately 1% seizure risk seen with second-generation androgen receptor antagonists.\n**C. Essential tremor.** Essential tremor is not identified as a specific contraindication or neurologic precaution for enzalutamide.\n**D. Peripheral neuropathy.** Neuropathy is not the specific neurologic caution associated with enzalutamide therapy.\n\nReference · Hazzard 8e, p. 1417.",
+    "explanation": "Enzalutamide, like apalutamide and darolutamide, is an androgen-receptor antagonist that blocks androgen binding and nuclear translocation of the receptor; it prolongs survival in metastatic castration-resistant disease, with or without prior chemotherapy, and is given without prednisone, so it causes no mineralocorticoid excess. Common effects are fatigue, headache and hot flashes. **Seizures occurred in about 1% of treated men in the trials reported, so enzalutamide is used with caution in a known seizure disorder and stopped permanently if a seizure occurs.** In the current US label seizures occurred in 0.6% across eight randomized trials and in 2.2% of men with predisposing factors.\n\nThe question asks which preexisting neurologic condition needs specific caution before enzalutamide in an older man with castration-resistant disease: a seizure disorder, the predisposing factor that raises his seizure risk.\n\n**A. Tension-type headache.** Headache is a common, mild adverse effect of enzalutamide (with fatigue and hot flashes), but a history of tension-type headache is not a reason for specific caution.\n**B. Seizure disorder.** A known seizure disorder is a predisposing factor; seizure risk was 2.2% in such men, so the drug is used with caution and stopped permanently if a seizure occurs.\n**C. Essential tremor.** Essential tremor is not among enzalutamide's precautions, which center on seizures and the factors that predispose to them.\n**D. Peripheral neuropathy.** Peripheral neuropathy is not the specific neurologic warning for enzalutamide; a mainly sensory neuropathy is a known toxicity of taxane chemotherapy such as docetaxel.\n\nReference · Hazzard 8e, p. 1417. Harrison 22e, pp. 701–703, 726. Xtandi US prescribing information, 2026.\n\nKey note: p. 1417 gives seizures in approximately 1% of patients and applies the caution to enzalutamide, apalutamide and darolutamide; the current enzalutamide label gives 0.6% (2.2% with predisposing factors).",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -165127,34 +165127,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tension-type headache.** Headache is a common mild adverse effect of enzalutamide along with fatigue and hot flashes, not the specific neurologic caution."
+          "body": ". Tension-type headache.** Headache is a common, mild adverse effect of enzalutamide (with fatigue and hot flashes), but a history of tension-type headache is not a reason for specific caution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Seizure disorder.** Preexisting seizure history warrants specific caution due to the approximately 1% seizure risk seen with second-generation androgen receptor antagonists."
+          "body": ". Seizure disorder.** A known seizure disorder is a predisposing factor; seizure risk was 2.2% in such men, so the drug is used with caution and stopped permanently if a seizure occurs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Essential tremor.** Essential tremor is not identified as a specific contraindication or neurologic precaution for enzalutamide."
+          "body": ". Essential tremor.** Essential tremor is not among enzalutamide's precautions, which center on seizures and the factors that predispose to them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Peripheral neuropathy.** Neuropathy is not the specific neurologic caution associated with enzalutamide therapy."
+          "body": ". Peripheral neuropathy.** Peripheral neuropathy is not the specific neurologic warning for enzalutamide; a mainly sensory neuropathy is a known toxicity of taxane chemotherapy such as docetaxel."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Enzalutamide is a second-generation androgen receptor antagonist that improves survival in metastatic castration-resistant prostate cancer. **Because seizures occurred in approximately 1% of treated patients, enzalutamide should be used with caution in patients with a known seizure disorder.**\n"
+        "text": "Enzalutamide, like apalutamide and darolutamide, is an androgen-receptor antagonist that blocks androgen binding and nuclear translocation of the receptor; it prolongs survival in metastatic castration-resistant disease, with or without prior chemotherapy, and is given without prednisone, so it causes no mineralocorticoid excess. Common effects are fatigue, headache and hot flashes. **Seizures occurred in about 1% of treated men in the trials reported, so enzalutamide is used with caution in a known seizure disorder and stopped permanently if a seizure occurs.** In the current US label seizures occurred in 0.6% across eight randomized trials and in 2.2% of men with predisposing factors.\n\nThe question asks which preexisting neurologic condition needs specific caution before enzalutamide in an older man with castration-resistant disease: a seizure disorder, the predisposing factor that raises his seizure risk.\n"
       },
       {
         "options": [
@@ -165177,7 +165177,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1417."
+        "text": "\nReference · Hazzard 8e, p. 1417. Harrison 22e, pp. 701–703, 726. Xtandi US prescribing information, 2026.\n\nKey note: p. 1417 gives seizures in approximately 1% of patients and applies the caution to enzalutamide, apalutamide and darolutamide; the current enzalutamide label gives 0.6% (2.2% with predisposing factors)."
       }
     ],
     "content_changed": true
@@ -165475,7 +165475,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Patients with one or two areas of severe bone pain inadequately controlled with narcotics or requiring unacceptably high narcotic doses benefit from focal irradiation. **Referral to radiation oncology for localized palliative external-beam radiation** provides significant, durable pain relief in 80% to 90% of patients, with onset as soon as 48 hours.\n\n**A. Administer strontium-89.** Systemic β-emitters (strontium-89, samarium-153) are used for widespread refractory painful bone metastases and carry significant risks of myelosuppression and thrombocytopenia.\n**B. Initiate intravenous zoledronic acid.** Zoledronic acid prevents skeletal-related events rather than providing rapid focal analgesia, and renal insufficiency is a contraindication to its use.\n**C. Localized palliative radiation referral.** One to 10 fractions of focal palliative radiation effectively relieve refractory localized bone pain and help prevent impending pathologic fracture.\n**D. Delay until cord compression appears.** Severe focal bone pain refractory to narcotics is an independent indication for palliative radiation even without epidural cord compression.\n\nReference · Hazzard 8e, pp. 1418–1419.",
+    "explanation": "Bone metastases are the main source of pain in advanced prostate cancer. NSAIDs and opioids (started low and titrated, with laxatives for constipation) control most pain; when one or two sites stay severely painful despite opioids, need unacceptably high doses, or threaten to fracture, focal radiation is the treatment. **Palliative external-beam radiotherapy to one or two painful sites, usually in 1 to 10 fractions, gives significant, durable relief in 80% to 90% of men, sometimes within 48 hours, with maximal relief up to 2 weeks after treatment.** Widespread pain refractory to analgesia or chemotherapy is the setting for systemic radioisotopes.\n\nSevere pain in one spinal region despite morphine 30 mg every 4 hours, preventing independent transfers, with multilevel metastases but no cord compression on MRI, is the classic indication for referral to radiation oncology for local palliative radiotherapy.\n\n**A. Strontium-89 for single-site pain.** Strontium-89 and samarium-153 are beta emitters for widespread, refractory painful bone metastases; they can cause significant myelosuppression and thrombocytopenia, so a single painful region is treated with focal radiation instead.\n**B. IV zoledronic acid for rapid analgesia.** Zoledronic acid reduces future skeletal-related events in castration-resistant disease rather than giving rapid focal relief; with a creatinine of 1.8 mg/dL (159 µmol/L) at 83, his creatinine clearance is about 30 mL/min for a 70-kg man, so it would need the reduced dose for that clearance (3.0 mg at 30–39 mL/min) and would not be recommended if clearance fell below 30 mL/min.\n**C. Radiation oncology for local palliative EBRT.** Localized radiation in 1 to 10 fractions relieves refractory focal bone pain in most men and helps prevent pathologic fracture at the treated site.\n**D. Delay until MRI shows cord compression.** Severe focal pain refractory to opioids is an indication for radiation by itself; waiting for epidural compression leaves him in pain and risks neurologic injury.\n\nReference · Hazzard 8e, pp. 1418–1419. Harrison 22e, pp. 703, 3304. Zoledronic acid 4 mg US prescribing information, 2026.\n\nKey note: p. 1418 calls renal insufficiency a contraindication to zoledronic acid; its label reduces the dose for creatinine clearance of 60 mL/min or less (down to 3.0 mg at 30–39 mL/min) and does not recommend it in severe renal impairment.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -165496,34 +165496,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Administer strontium-89.** Systemic β-emitters (strontium-89, samarium-153) are used for widespread refractory painful bone metastases and carry significant risks of myelosuppression and thrombocytopenia."
+          "body": ". Strontium-89 for single-site pain.** Strontium-89 and samarium-153 are beta emitters for widespread, refractory painful bone metastases; they can cause significant myelosuppression and thrombocytopenia, so a single painful region is treated with focal radiation instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Initiate intravenous zoledronic acid.** Zoledronic acid prevents skeletal-related events rather than providing rapid focal analgesia, and renal insufficiency is a contraindication to its use."
+          "body": ". IV zoledronic acid for rapid analgesia.** Zoledronic acid reduces future skeletal-related events in castration-resistant disease rather than giving rapid focal relief; with a creatinine of 1.8 mg/dL (159 µmol/L) at 83, his creatinine clearance is about 30 mL/min for a 70-kg man, so it would need the reduced dose for that clearance (3.0 mg at 30–39 mL/min) and would not be recommended if clearance fell below 30 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Localized palliative radiation referral.** One to 10 fractions of focal palliative radiation effectively relieve refractory localized bone pain and help prevent impending pathologic fracture."
+          "body": ". Radiation oncology for local palliative EBRT.** Localized radiation in 1 to 10 fractions relieves refractory focal bone pain in most men and helps prevent pathologic fracture at the treated site."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Delay until cord compression appears.** Severe focal bone pain refractory to narcotics is an independent indication for palliative radiation even without epidural cord compression."
+          "body": ". Delay until MRI shows cord compression.** Severe focal pain refractory to opioids is an indication for radiation by itself; waiting for epidural compression leaves him in pain and risks neurologic injury."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Patients with one or two areas of severe bone pain inadequately controlled with narcotics or requiring unacceptably high narcotic doses benefit from focal irradiation. **Referral to radiation oncology for localized palliative external-beam radiation** provides significant, durable pain relief in 80% to 90% of patients, with onset as soon as 48 hours.\n"
+        "text": "Bone metastases are the main source of pain in advanced prostate cancer. NSAIDs and opioids (started low and titrated, with laxatives for constipation) control most pain; when one or two sites stay severely painful despite opioids, need unacceptably high doses, or threaten to fracture, focal radiation is the treatment. **Palliative external-beam radiotherapy to one or two painful sites, usually in 1 to 10 fractions, gives significant, durable relief in 80% to 90% of men, sometimes within 48 hours, with maximal relief up to 2 weeks after treatment.** Widespread pain refractory to analgesia or chemotherapy is the setting for systemic radioisotopes.\n\nSevere pain in one spinal region despite morphine 30 mg every 4 hours, preventing independent transfers, with multilevel metastases but no cord compression on MRI, is the classic indication for referral to radiation oncology for local palliative radiotherapy.\n"
       },
       {
         "options": [
@@ -165546,7 +165546,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1418–1419."
+        "text": "\nReference · Hazzard 8e, pp. 1418–1419. Harrison 22e, pp. 703, 3304. Zoledronic acid 4 mg US prescribing information, 2026.\n\nKey note: p. 1418 calls renal insufficiency a contraindication to zoledronic acid; its label reduces the dose for creatinine clearance of 60 mL/min or less (down to 3.0 mg at 30–39 mL/min) and does not recommend it in severe renal impairment."
       }
     ],
     "content_changed": true
@@ -165567,7 +165567,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Decreased testosterone from medical or surgical castration accelerates skeletal demineralization and raises fracture risk. **Hip and spine bone mineral density drops 2% to 3% per year initially and continues to decline, supporting daily calcium (500 mg), vitamin D (400 IU), and BMD evaluation.**\n\n**A. Stabilizes after the first year.** Bone mineral density does not stabilize during ongoing testosterone suppression; it continues to decline with long-term therapy.\n**B. Ongoing decline supporting supplements and BMD testing.** Patients on ADT should take daily calcium and vitamin D supplements and may benefit from BMD testing to identify osteopenia or osteoporosis.\n**C. Fracture risk depends solely on metastases.** Large claims-based studies show LHRH therapy is independently associated with fracture risk, making bone-health assessment important regardless of metastases.\n**D. Orchiectomy prevents bone loss.** Decreased testosterone caused by either surgical orchiectomy or medical ADT significantly increases the risk of bone loss.\n\nReference · Hazzard 8e, p. 1417.",
+    "explanation": "Lowering testosterone by orchiectomy or medical ADT significantly increases bone loss: most studies show a 2% to 3% fall per year in hip and spine bone mineral density during the first period of therapy, and density keeps falling with long-term treatment; LHRH treatment is independently associated with fractures in large claims-based studies. **Long-term ADT calls for bone-health counseling: adequate calcium and vitamin D, BMD testing, fall prevention, and a bisphosphonate or denosumab when fracture risk is high.** Current targets are a total calcium intake of 1200 mg a day for men 71 and older (1000 mg at 50 to 70) and vitamin D 800 to 1000 IU a day.\n\nAt 77, starting long-term ADT, he asks about his bones. The accurate statement is that hip and spine density will fall during therapy, which supports calcium, vitamin D and BMD testing.\n\n**A. Declines in year one, then stabilizes.** Density does not stabilize: it continues to decline throughout long-term testosterone suppression, so bone care continues as long as ADT does.\n**B. Hip and spine loss; calcium, vitamin D, BMD testing.** Hip and spine loss during ADT is the reason for calcium and vitamin D, a baseline BMD (with FRAX) and drug treatment if osteoporosis or high fracture risk is found.\n**C. Fracture risk from blastic metastases only.** Large claims-based studies show LHRH treatment is independently associated with fractures, apart from metastases, so baseline BMD testing is useful in every man starting long-term ADT.\n**D. Orchiectomy prevents ADT bone loss.** Orchiectomy lowers testosterone permanently and causes the same bone loss as medical ADT; it removes the need for injections, not for calcium, vitamin D or bone monitoring.\n\nReference · Hazzard 8e, p. 1417. Harrison 22e, p. 701. BHOF clinician's guide to osteoporosis, 2022.\n\nKey note: p. 1417 advises daily calcium 500 mg and vitamin D 400 IU supplements for men on testosterone-suppressing therapy (the regimen of its time).",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -165588,34 +165588,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stabilizes after the first year.** Bone mineral density does not stabilize during ongoing testosterone suppression; it continues to decline with long-term therapy."
+          "body": ". Declines in year one, then stabilizes.** Density does not stabilize: it continues to decline throughout long-term testosterone suppression, so bone care continues as long as ADT does."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ongoing decline supporting supplements and BMD testing.** Patients on ADT should take daily calcium and vitamin D supplements and may benefit from BMD testing to identify osteopenia or osteoporosis."
+          "body": ". Hip and spine loss; calcium, vitamin D, BMD testing.** Hip and spine loss during ADT is the reason for calcium and vitamin D, a baseline BMD (with FRAX) and drug treatment if osteoporosis or high fracture risk is found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fracture risk depends solely on metastases.** Large claims-based studies show LHRH therapy is independently associated with fracture risk, making bone-health assessment important regardless of metastases."
+          "body": ". Fracture risk from blastic metastases only.** Large claims-based studies show LHRH treatment is independently associated with fractures, apart from metastases, so baseline BMD testing is useful in every man starting long-term ADT."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Orchiectomy prevents bone loss.** Decreased testosterone caused by either surgical orchiectomy or medical ADT significantly increases the risk of bone loss."
+          "body": ". Orchiectomy prevents ADT bone loss.** Orchiectomy lowers testosterone permanently and causes the same bone loss as medical ADT; it removes the need for injections, not for calcium, vitamin D or bone monitoring."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Decreased testosterone from medical or surgical castration accelerates skeletal demineralization and raises fracture risk. **Hip and spine bone mineral density drops 2% to 3% per year initially and continues to decline, supporting daily calcium (500 mg), vitamin D (400 IU), and BMD evaluation.**\n"
+        "text": "Lowering testosterone by orchiectomy or medical ADT significantly increases bone loss: most studies show a 2% to 3% fall per year in hip and spine bone mineral density during the first period of therapy, and density keeps falling with long-term treatment; LHRH treatment is independently associated with fractures in large claims-based studies. **Long-term ADT calls for bone-health counseling: adequate calcium and vitamin D, BMD testing, fall prevention, and a bisphosphonate or denosumab when fracture risk is high.** Current targets are a total calcium intake of 1200 mg a day for men 71 and older (1000 mg at 50 to 70) and vitamin D 800 to 1000 IU a day.\n\nAt 77, starting long-term ADT, he asks about his bones. The accurate statement is that hip and spine density will fall during therapy, which supports calcium, vitamin D and BMD testing.\n"
       },
       {
         "options": [
@@ -165638,7 +165638,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1417."
+        "text": "\nReference · Hazzard 8e, p. 1417. Harrison 22e, p. 701. BHOF clinician's guide to osteoporosis, 2022.\n\nKey note: p. 1417 advises daily calcium 500 mg and vitamin D 400 IU supplements for men on testosterone-suppressing therapy (the regimen of its time)."
       }
     ],
     "content_changed": true
@@ -165751,7 +165751,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Watchful waiting is observation with a palliative treatment goal. **Treatment begins if clinically important symptoms develop**.\n\n**A. Intensive monitoring for delayed cure.** That describes active surveillance.\n**B. Prostatectomy first.** Postoperative recurrence monitoring follows definitive treatment already given.\n**C. Radiation first.** Checking the response to radiation is follow-up of active therapy.\n**D. Wait for symptoms.** Treatment focuses on symptoms and their effects on comfort or function.\n\nReference · Hazzard 8e, p. 1414.",
+    "explanation": "Watchful waiting (observation) defers treatment until the patient develops symptomatic disease, and then treats to relieve the symptoms; it has no routine cancer surveillance and no plan for cure. It was first proposed in the 1970s, when deferring treatment until symptoms did not increase prostate cancer mortality in locally advanced or metastatic disease. **The defining principle of watchful waiting is deferral of treatment until symptomatic disease develops.** It suits asymptomatic older men whose competing illnesses limit life expectancy; active surveillance, by contrast, monitors intensively to allow later curative treatment.\n\nThe question asks for the principle that defines watchful waiting: deferral of all treatment until symptoms.\n\n**A. Intensive monitoring, later curative treatment.** That is active surveillance, which differs from watchful waiting in monitoring intensity and in expecting delayed but potentially curative treatment.\n**B. Prostatectomy, then monitoring for recurrence.** This is follow-up after definitive surgery, with PSA testing for biochemical recurrence (0.2 ng/mL or more and rising); treatment has already been given, so it is not observation.\n**C. Radiation, then monitoring of response.** This is follow-up after definitive radiation, where recurrence is a rise of 2 ng/mL or more above the PSA nadir; again treatment came first.\n**D. Deferral until symptomatic disease.** Treatment is withheld until the cancer causes symptoms and is then aimed at relieving them: the essence of watchful waiting.\n\nReference · Hazzard 8e, pp. 1414–1415. AUA/ASTRO clinically localized prostate cancer guideline, 2022.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -165772,34 +165772,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intensive monitoring for delayed cure.** That describes active surveillance."
+          "body": ". Intensive monitoring, later curative treatment.** That is active surveillance, which differs from watchful waiting in monitoring intensity and in expecting delayed but potentially curative treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prostatectomy first.** Postoperative recurrence monitoring follows definitive treatment already given."
+          "body": ". Prostatectomy, then monitoring for recurrence.** This is follow-up after definitive surgery, with PSA testing for biochemical recurrence (0.2 ng/mL or more and rising); treatment has already been given, so it is not observation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Radiation first.** Checking the response to radiation is follow-up of active therapy."
+          "body": ". Radiation, then monitoring of response.** This is follow-up after definitive radiation, where recurrence is a rise of 2 ng/mL or more above the PSA nadir; again treatment came first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Wait for symptoms.** Treatment focuses on symptoms and their effects on comfort or function."
+          "body": ". Deferral until symptomatic disease.** Treatment is withheld until the cancer causes symptoms and is then aimed at relieving them: the essence of watchful waiting."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Watchful waiting is observation with a palliative treatment goal. **Treatment begins if clinically important symptoms develop**.\n"
+        "text": "Watchful waiting (observation) defers treatment until the patient develops symptomatic disease, and then treats to relieve the symptoms; it has no routine cancer surveillance and no plan for cure. It was first proposed in the 1970s, when deferring treatment until symptoms did not increase prostate cancer mortality in locally advanced or metastatic disease. **The defining principle of watchful waiting is deferral of treatment until symptomatic disease develops.** It suits asymptomatic older men whose competing illnesses limit life expectancy; active surveillance, by contrast, monitors intensively to allow later curative treatment.\n\nThe question asks for the principle that defines watchful waiting: deferral of all treatment until symptoms.\n"
       },
       {
         "options": [
@@ -165822,7 +165822,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1414."
+        "text": "\nReference · Hazzard 8e, pp. 1414–1415. AUA/ASTRO clinically localized prostate cancer guideline, 2022."
       }
     ]
   },
@@ -165842,7 +165842,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "In high-risk prostate cancer, watchful waiting is considered for asymptomatic men with limited life expectancy (5 years or less). **Watchful waiting defers cancer treatment until symptomatic disease develops**, avoiding the morbidity of immediate curative or hormonal therapy.\n\n**A. Yearly biopsies for delayed cure.** Regular PSA checks, DREs, and repeat biopsies intended to preserve a curative window define active surveillance, not watchful waiting.\n**B. Immediate primary ADT while asymptomatic.** Primary ADT offers no chance of cure and is not recommended for asymptomatic patients in the EAU guideline cited.\n**C. Early external-beam radiation.** Immediate irradiation is definitive local therapy rather than watchful waiting and exposes a frail patient with short life expectancy to treatment toxicity.\n**D. Defer treatment until symptomatic.** Watchful waiting reserves palliative intervention for symptomatic disease when competing illness limits expected survival to 5 years or less.\n\nReference · Hazzard 8e, pp. 1414–1415.",
+    "explanation": "Watchful waiting defers cancer treatment until symptomatic disease develops and then palliates; it has no scheduled biopsies and no curative plan. It is recommended for asymptomatic men with limited life expectancy judged individually; men expected to live 5 years or less do not benefit from treating localized prostate cancer. **In an asymptomatic man with high-risk localized disease and a limited life expectancy, watchful waiting defers all treatment until symptoms appear.** Primary ADT offers no cure, did not improve survival over observation in cohort studies and is not recommended for asymptomatic men; palliative ADT alone is used when high-risk disease causes local symptoms in a man with limited life expectancy.\n\nAt 84 with severe cardiopulmonary disease, an estimated 3 years to live and asymptomatic high-risk disease, watchful waiting fits; the statement that applies is deferral of treatment until symptoms.\n\n**A. Yearly biopsies to keep a curative window.** Scheduled biopsies to preserve a window for cure define active surveillance; watchful waiting has no surveillance testing.\n**B. Immediate primary ADT while asymptomatic.** ADT alone cannot cure localized disease, did not improve survival over observation, and is not recommended for asymptomatic men; it is kept for local symptoms.\n**C. Early external-beam radiation.** Immediate radiation is definitive local treatment, the opposite of deferral, and would expose a frail man with 3 years to live to bladder and bowel toxicity without a survival gain.\n**D. Deferral until symptomatic disease.** Withholding treatment until symptoms appear and then palliating is watchful waiting, and it fits his short life expectancy.\n\nReference · Hazzard 8e, pp. 1414–1415. AUA/ASTRO clinically localized prostate cancer guideline, 2022. EAU prostate cancer guideline, 2026.\n\nKey note: p. 1414 limits watchful waiting in high-risk disease to asymptomatic men with a life expectancy of 5 years or less; current AUA/ASTRO practice judges limited life expectancy patient by patient.",
     "ref": "Hazzard Ch 90 — PROSTATE CANCER",
     "images": [],
     "topic": 26,
@@ -165863,34 +165863,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Yearly biopsies for delayed cure.** Regular PSA checks, DREs, and repeat biopsies intended to preserve a curative window define active surveillance, not watchful waiting."
+          "body": ". Yearly biopsies to keep a curative window.** Scheduled biopsies to preserve a window for cure define active surveillance; watchful waiting has no surveillance testing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Immediate primary ADT while asymptomatic.** Primary ADT offers no chance of cure and is not recommended for asymptomatic patients in the EAU guideline cited."
+          "body": ". Immediate primary ADT while asymptomatic.** ADT alone cannot cure localized disease, did not improve survival over observation, and is not recommended for asymptomatic men; it is kept for local symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Early external-beam radiation.** Immediate irradiation is definitive local therapy rather than watchful waiting and exposes a frail patient with short life expectancy to treatment toxicity."
+          "body": ". Early external-beam radiation.** Immediate radiation is definitive local treatment, the opposite of deferral, and would expose a frail man with 3 years to live to bladder and bowel toxicity without a survival gain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer treatment until symptomatic.** Watchful waiting reserves palliative intervention for symptomatic disease when competing illness limits expected survival to 5 years or less."
+          "body": ". Deferral until symptomatic disease.** Withholding treatment until symptoms appear and then palliating is watchful waiting, and it fits his short life expectancy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In high-risk prostate cancer, watchful waiting is considered for asymptomatic men with limited life expectancy (5 years or less). **Watchful waiting defers cancer treatment until symptomatic disease develops**, avoiding the morbidity of immediate curative or hormonal therapy.\n"
+        "text": "Watchful waiting defers cancer treatment until symptomatic disease develops and then palliates; it has no scheduled biopsies and no curative plan. It is recommended for asymptomatic men with limited life expectancy judged individually; men expected to live 5 years or less do not benefit from treating localized prostate cancer. **In an asymptomatic man with high-risk localized disease and a limited life expectancy, watchful waiting defers all treatment until symptoms appear.** Primary ADT offers no cure, did not improve survival over observation in cohort studies and is not recommended for asymptomatic men; palliative ADT alone is used when high-risk disease causes local symptoms in a man with limited life expectancy.\n\nAt 84 with severe cardiopulmonary disease, an estimated 3 years to live and asymptomatic high-risk disease, watchful waiting fits; the statement that applies is deferral of treatment until symptoms.\n"
       },
       {
         "options": [
@@ -165913,7 +165913,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1414–1415."
+        "text": "\nReference · Hazzard 8e, pp. 1414–1415. AUA/ASTRO clinically localized prostate cancer guideline, 2022. EAU prostate cancer guideline, 2026.\n\nKey note: p. 1414 limits watchful waiting in high-risk disease to asymptomatic men with a life expectancy of 5 years or less; current AUA/ASTRO practice judges limited life expectancy patient by patient."
       }
     ],
     "content_changed": true
@@ -198413,7 +198413,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Prostate cancer that is advanced at presentation, such as with bone metastases, is treated first with androgen deprivation therapy (ADT), usually started at presentation, to lower the testosterone that drives tumor growth. The options are orchiectomy, an LHRH agonist or antagonist (a depot injection every 3–4 months), antiandrogens and CYP17 inhibitors; most men receive an LHRH agonist or antagonist, alone or with an antiandrogen. **With known metastatic disease, an antiandrogen is started 7 to 10 days before the LHRH agonist and continued for at least 30 days, to block the initial testosterone flare.** First-line ADT typically works for 18 to 24 months and costs bone loss of 2% to 3% a year, so daily calcium 500 mg and vitamin D 400 IU are advised.\n\nDiffuse bone pain, bone metastases and a PSA of 1000 define advanced disease at presentation, which calls for first-line hormonal therapy. Age 97 does not change that: he is cognitively intact and walks with a walker, and a depot injection every 3–4 months is a low-burden treatment aimed at the disease itself.\n\n**A. Open prostatectomy followed by chemotherapy.** Radical prostatectomy is local therapy for localized disease, with incontinence as its main side effect. With bone metastases a pelvic operation cannot remove the disease, and there is no standard adjuvant chemotherapy even after surgery for high-risk disease.\n**B. LHRH agonist.** This is first-line ADT. LHRH (GnRH) is a hypothalamic hormone that drives the pituitary gonadotropins, which drive testicular testosterone; an agonist first raises LH and FSH, then downregulates the pituitary receptors, a chemical castration. That first rise causes the testosterone flare, which is why a man with known metastases starts an antiandrogen beforehand.\n**C. Palliative treatment only.** Bone pain responds to NSAIDs and opioids started at low doses, and palliative radiation relieves it in 80% to 90% of men with bone metastases. These measures accompany hormonal therapy rather than replace it, since hormonal therapy for advanced disease is usually started at presentation.\n**D. Fluorouracil-based chemotherapy.** Fluorouracil is not a prostate cancer regimen. Prostate cancer chemotherapy is taxane-based: docetaxel added to androgen deprivation for metastatic disease, with the greatest benefit in high-volume disease (4 or more bone lesions or visceral disease), and in castration-resistant disease, a rising PSA despite castrate testosterone (below 50 ng/dL), docetaxel first-line, cabazitaxel second-line and mitoxantrone third.\n\nTrap: very old age pulls toward palliative care alone, but androgen deprivation is itself the low-burden first-line treatment for metastatic disease.\n\nReference · Hazzard 8e, pp. 1415–1419, 1533, Table 90-3. Harrison 22e, pp. 701–702.\n\nKey note: Table 90-3 (p. 1416) says LHRH agonists stop “the pulsatile secretion of LHRH from the pituitary”; LHRH is secreted by the hypothalamus (p. 1533), and the agonist acts on the pituitary.",
+    "explanation": "Prostate cancer that is advanced at presentation, such as with bone metastases, is treated first with androgen deprivation therapy (ADT), usually started at presentation, to lower the testosterone that drives tumor growth; most men receive an LHRH agonist or antagonist, alone or with an antiandrogen, and orchiectomy is the surgical alternative. **With known metastatic disease, an antiandrogen is started 7 to 10 days before the LHRH agonist and continued for at least 30 days, to block the initial testosterone flare.** An LHRH antagonist (degarelix injection or oral relugolix) or orchiectomy lowers testosterone without a flare and is preferred when cord compression or bladder obstruction is impending. In current practice ADT is the backbone, and a man fit for it with a life expectancy of at least a year is also offered an androgen-receptor pathway inhibitor (abiraterone with prednisone, apalutamide, enzalutamide or darolutamide). First-line ADT typically works for 18 to 24 months and costs hip and spine bone loss of 2% to 3% a year, so bone health is assessed and calcium and vitamin D ensured.\n\nDiffuse bone pain, bone metastases and a PSA of 1000 define advanced disease at presentation, which calls for first-line hormonal therapy. Age 97 does not change that: he is cognitively intact and walks with a walker, and a depot injection every few months is a low-burden treatment aimed at the disease itself.\n\n**A. Open prostatectomy followed by chemotherapy.** Radical prostatectomy is local therapy for localized disease, with incontinence as its main side effect. With bone metastases a pelvic operation cannot remove the disease, and there is no standard adjuvant chemotherapy even after surgery for high-risk disease.\n**B. LHRH agonist.** This is first-line ADT. LHRH (GnRH) is a hypothalamic hormone that drives the pituitary gonadotropins, which drive testicular testosterone; an agonist first raises LH and FSH, then downregulates the pituitary receptors, a chemical castration. That first rise causes the testosterone flare, which is why a man with known metastases starts an antiandrogen beforehand or receives an antagonist instead.\n**C. Palliative treatment only.** Bone pain responds to NSAIDs and opioids started at low doses, and palliative radiation relieves it in 80% to 90% of men with bone metastases. These measures accompany hormonal therapy rather than replace it, since hormonal therapy for advanced disease is usually started at presentation.\n**D. Fluorouracil-based chemotherapy.** Fluorouracil is not a prostate cancer regimen. Prostate cancer chemotherapy is taxane-based: in hormone-sensitive metastatic disease docetaxel is now given only with ADT plus abiraterone or darolutamide (ADT plus docetaxel alone, of greatest benefit in high-volume disease with 4 or more bone lesions or visceral disease, has been superseded), and in castration-resistant disease, a rising PSA despite castrate testosterone (below 50 ng/dL), docetaxel is first-line, cabazitaxel second-line and mitoxantrone third.\n\nTrap: very old age pulls toward palliative care alone, but androgen deprivation is itself the low-burden first-line treatment for metastatic disease.\n\nReference · Hazzard 8e, pp. 1415–1419, 1533, Table 90-3. Harrison 22e, pp. 701–703. EAU prostate cancer guideline, 2026. BHOF clinician's guide to osteoporosis, 2022.\n\nKey note: Table 90-3 (p. 1416) says LHRH agonists stop \"the pulsatile secretion of LHRH from the pituitary\"; LHRH is secreted by the hypothalamus (p. 1533), and the agonist acts on the pituitary. P. 1417 advises daily calcium 500 mg and vitamin D 400 IU supplements on ADT (current targets: total calcium 1200 mg and vitamin D 800 to 1000 IU a day).",
     "ref": "Hazzard 8e · p. 1416-1419",
     "images": [],
     "topic": 26,
@@ -198446,7 +198446,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". LHRH agonist.** This is first-line ADT. LHRH (GnRH) is a hypothalamic hormone that drives the pituitary gonadotropins, which drive testicular testosterone; an agonist first raises LH and FSH, then downregulates the pituitary receptors, a chemical castration. That first rise causes the testosterone flare, which is why a man with known metastases starts an antiandrogen beforehand."
+          "body": ". LHRH agonist.** This is first-line ADT. LHRH (GnRH) is a hypothalamic hormone that drives the pituitary gonadotropins, which drive testicular testosterone; an agonist first raises LH and FSH, then downregulates the pituitary receptors, a chemical castration. That first rise causes the testosterone flare, which is why a man with known metastases starts an antiandrogen beforehand or receives an antagonist instead."
         }
       ],
       [
@@ -198460,13 +198460,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fluorouracil-based chemotherapy.** Fluorouracil is not a prostate cancer regimen. Prostate cancer chemotherapy is taxane-based: docetaxel added to androgen deprivation for metastatic disease, with the greatest benefit in high-volume disease (4 or more bone lesions or visceral disease), and in castration-resistant disease, a rising PSA despite castrate testosterone (below 50 ng/dL), docetaxel first-line, cabazitaxel second-line and mitoxantrone third."
+          "body": ". Fluorouracil-based chemotherapy.** Fluorouracil is not a prostate cancer regimen. Prostate cancer chemotherapy is taxane-based: in hormone-sensitive metastatic disease docetaxel is now given only with ADT plus abiraterone or darolutamide (ADT plus docetaxel alone, of greatest benefit in high-volume disease with 4 or more bone lesions or visceral disease, has been superseded), and in castration-resistant disease, a rising PSA despite castrate testosterone (below 50 ng/dL), docetaxel is first-line, cabazitaxel second-line and mitoxantrone third."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Prostate cancer that is advanced at presentation, such as with bone metastases, is treated first with androgen deprivation therapy (ADT), usually started at presentation, to lower the testosterone that drives tumor growth. The options are orchiectomy, an LHRH agonist or antagonist (a depot injection every 3–4 months), antiandrogens and CYP17 inhibitors; most men receive an LHRH agonist or antagonist, alone or with an antiandrogen. **With known metastatic disease, an antiandrogen is started 7 to 10 days before the LHRH agonist and continued for at least 30 days, to block the initial testosterone flare.** First-line ADT typically works for 18 to 24 months and costs bone loss of 2% to 3% a year, so daily calcium 500 mg and vitamin D 400 IU are advised.\n\nDiffuse bone pain, bone metastases and a PSA of 1000 define advanced disease at presentation, which calls for first-line hormonal therapy. Age 97 does not change that: he is cognitively intact and walks with a walker, and a depot injection every 3–4 months is a low-burden treatment aimed at the disease itself.\n"
+        "text": "Prostate cancer that is advanced at presentation, such as with bone metastases, is treated first with androgen deprivation therapy (ADT), usually started at presentation, to lower the testosterone that drives tumor growth; most men receive an LHRH agonist or antagonist, alone or with an antiandrogen, and orchiectomy is the surgical alternative. **With known metastatic disease, an antiandrogen is started 7 to 10 days before the LHRH agonist and continued for at least 30 days, to block the initial testosterone flare.** An LHRH antagonist (degarelix injection or oral relugolix) or orchiectomy lowers testosterone without a flare and is preferred when cord compression or bladder obstruction is impending. In current practice ADT is the backbone, and a man fit for it with a life expectancy of at least a year is also offered an androgen-receptor pathway inhibitor (abiraterone with prednisone, apalutamide, enzalutamide or darolutamide). First-line ADT typically works for 18 to 24 months and costs hip and spine bone loss of 2% to 3% a year, so bone health is assessed and calcium and vitamin D ensured.\n\nDiffuse bone pain, bone metastases and a PSA of 1000 define advanced disease at presentation, which calls for first-line hormonal therapy. Age 97 does not change that: he is cognitively intact and walks with a walker, and a depot injection every few months is a low-burden treatment aimed at the disease itself.\n"
       },
       {
         "options": [
@@ -198489,7 +198489,7 @@
         ]
       },
       {
-        "text": "\nTrap: very old age pulls toward palliative care alone, but androgen deprivation is itself the low-burden first-line treatment for metastatic disease.\n\nReference · Hazzard 8e, pp. 1415–1419, 1533, Table 90-3. Harrison 22e, pp. 701–702.\n\nKey note: Table 90-3 (p. 1416) says LHRH agonists stop “the pulsatile secretion of LHRH from the pituitary”; LHRH is secreted by the hypothalamus (p. 1533), and the agonist acts on the pituitary."
+        "text": "\nTrap: very old age pulls toward palliative care alone, but androgen deprivation is itself the low-burden first-line treatment for metastatic disease.\n\nReference · Hazzard 8e, pp. 1415–1419, 1533, Table 90-3. Harrison 22e, pp. 701–703. EAU prostate cancer guideline, 2026. BHOF clinician's guide to osteoporosis, 2022.\n\nKey note: Table 90-3 (p. 1416) says LHRH agonists stop \"the pulsatile secretion of LHRH from the pituitary\"; LHRH is secreted by the hypothalamus (p. 1533), and the agonist acts on the pituitary. P. 1417 advises daily calcium 500 mg and vitamin D 400 IU supplements on ADT (current targets: total calcium 1200 mg and vitamin D 800 to 1000 IU a day)."
       }
     ]
   },
@@ -208316,7 +208316,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Bone metastases from prostate cancer cause pain, pathologic fracture, spinal cord compression and the need for radiation or surgery (skeletal-related events), and androgen deprivation adds osteoporosis. Bone-targeting agents, the bisphosphonate zoledronic acid and the RANK-ligand antibody denosumab, reduce these skeletal complications, though they act little on the tumor itself. **Of the bisphosphonates tested in advanced prostate cancer, zoledronic acid is the one with a demonstrated effect on bone metastases; denosumab was noninferior to it in preventing skeletal-related events in metastatic castration-resistant disease.** Before zoledronic acid, kidney function is checked and a dental examination done, because renal toxicity and osteonecrosis of the jaw are concerns.\n\nIn an 85-year-old with bone metastases, the statement that holds is the one that sets zoledronic acid apart from the other bisphosphonates: the others tested in this population have not shown the same effect.\n\n**A. Zoledronic acid outperforms other bisphosphonates.** Several bisphosphonates were tested in advanced prostate cancer, and zoledronic acid is the one with a demonstrated effect on bone metastases; it is commonly given intravenously as an outpatient.\n**B. Denosumab ineffective for bone metastases.** Reversed: denosumab, a monoclonal antibody against RANK ligand, was noninferior to zoledronic acid in preventing skeletal-related events in metastatic castration-resistant prostate cancer.\n**C. No difference among bisphosphonates.** The bisphosphonates differ in evidence here: of those tested in advanced prostate cancer, zoledronic acid has the demonstrated effect on bone metastases.\n**D. Pamidronate preferred in renal insufficiency.** Renal insufficiency limits intravenous bisphosphonates (zoledronic acid needs regular creatinine checks); the option named for it is denosumab, a subcutaneous injection that can be used safely in renal insufficiency.\n\nTrap: 'denosumab is an osteoporosis drug' invites the reversed statement; in prostate cancer bone metastases it matched zoledronic acid.\n\nReference · Hazzard 8e, p. 1418. Harrison 22e, pp. 701, 703.\n\nKey note: p. 1418 says denosumab can be used safely in renal insufficiency; its current US label warns that creatinine clearance below 30 mL/min or dialysis raises the risk of severe hypocalcemia, so calcium is corrected first and monitored.",
+    "explanation": "Bone metastases from prostate cancer cause pain, pathologic fracture, spinal cord compression and the need for radiation or surgery (skeletal-related events), and androgen deprivation adds osteoporosis. Bone-targeting agents, the bisphosphonate zoledronic acid and the RANK-ligand antibody denosumab, reduce these skeletal complications in castration-resistant disease, though they act little on the tumor itself; early zoledronic acid in castration-sensitive metastatic disease did not reduce them. **Of the bisphosphonates tested in advanced prostate cancer, zoledronic acid is the one with a demonstrated effect on bone metastases; denosumab was noninferior to it in preventing skeletal-related events in metastatic castration-resistant disease.** Before either drug, kidney function is checked and a dental examination done (osteonecrosis of the jaw is a rare complication of both): zoledronic acid needs a creatinine check before every dose, and denosumab can cause severe, sometimes fatal hypocalcemia in advanced kidney disease.\n\nIn an 85-year-old with bone metastases, the statement that holds is the one that sets zoledronic acid apart from the other bisphosphonates: the others tested in this population have not shown the same effect.\n\n**A. Zoledronic acid outperforms other bisphosphonates.** Several bisphosphonates were tested in advanced prostate cancer, and zoledronic acid is the one with a demonstrated effect on bone metastases (fewer skeletal-related events in castration-resistant disease); it is commonly given intravenously as an outpatient.\n**B. Denosumab ineffective for bone metastases.** Reversed: denosumab, a monoclonal antibody against RANK ligand, was noninferior to zoledronic acid in preventing skeletal-related events in metastatic castration-resistant prostate cancer, and in the same trial delayed the first event longer (median 20.7 vs 17.1 months), with similar survival.\n**C. No difference among bisphosphonates.** The bisphosphonates differ in evidence here: of those tested in advanced prostate cancer, zoledronic acid has the demonstrated effect on bone metastases.\n**D. Pamidronate preferred in renal insufficiency.** No bisphosphonate is preferred in renal insufficiency: all are limited by kidney function (at osteoporosis doses they are contraindicated below an eGFR of 30 to 35 mL/min), and pamidronate has no demonstrated effect on prostate cancer bone metastases. Zoledronic acid is dose-reduced for creatinine clearance of 60 mL/min or less and not recommended in severe impairment; denosumab, given subcutaneously, can cause severe hypocalcemia below 30 mL/min or on dialysis, so calcium is corrected first, supplemented with vitamin D and monitored.\n\nTrap: 'denosumab is an osteoporosis drug' invites the reversed statement; in prostate cancer bone metastases it matched zoledronic acid.\n\nReference · Hazzard 8e, p. 1418. Harrison 22e, pp. 701, 703, 3304, 3307. Zoledronic acid 4 mg US prescribing information, 2026. Xgeva and Prolia US prescribing information, 2026. CALGB 90202, J Clin Oncol 2014. Denosumab vs zoledronic acid in castration-resistant prostate cancer, Lancet 2011.\n\nKey note: p. 1418 says renal insufficiency is a contraindication to zoledronic acid and that denosumab can be used safely in renal insufficiency; the zoledronic acid label reduces the dose for creatinine clearance of 60 mL/min or less and does not recommend it in severe impairment, and the denosumab labels warn of severe, sometimes fatal hypocalcemia with clearance below 30 mL/min or dialysis (a boxed warning for Prolia).",
     "ref": "Hazzard 8e · p. 1418",
     "images": [],
     "topic": 26,
@@ -208334,14 +208334,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Zoledronic acid outperforms other bisphosphonates.** Several bisphosphonates were tested in advanced prostate cancer, and zoledronic acid is the one with a demonstrated effect on bone metastases; it is commonly given intravenously as an outpatient."
+          "body": ". Zoledronic acid outperforms other bisphosphonates.** Several bisphosphonates were tested in advanced prostate cancer, and zoledronic acid is the one with a demonstrated effect on bone metastases (fewer skeletal-related events in castration-resistant disease); it is commonly given intravenously as an outpatient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Denosumab ineffective for bone metastases.** Reversed: denosumab, a monoclonal antibody against RANK ligand, was noninferior to zoledronic acid in preventing skeletal-related events in metastatic castration-resistant prostate cancer."
+          "body": ". Denosumab ineffective for bone metastases.** Reversed: denosumab, a monoclonal antibody against RANK ligand, was noninferior to zoledronic acid in preventing skeletal-related events in metastatic castration-resistant prostate cancer, and in the same trial delayed the first event longer (median 20.7 vs 17.1 months), with similar survival."
         }
       ],
       [
@@ -208355,13 +208355,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pamidronate preferred in renal insufficiency.** Renal insufficiency limits intravenous bisphosphonates (zoledronic acid needs regular creatinine checks); the option named for it is denosumab, a subcutaneous injection that can be used safely in renal insufficiency."
+          "body": ". Pamidronate preferred in renal insufficiency.** No bisphosphonate is preferred in renal insufficiency: all are limited by kidney function (at osteoporosis doses they are contraindicated below an eGFR of 30 to 35 mL/min), and pamidronate has no demonstrated effect on prostate cancer bone metastases. Zoledronic acid is dose-reduced for creatinine clearance of 60 mL/min or less and not recommended in severe impairment; denosumab, given subcutaneously, can cause severe hypocalcemia below 30 mL/min or on dialysis, so calcium is corrected first, supplemented with vitamin D and monitored."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Bone metastases from prostate cancer cause pain, pathologic fracture, spinal cord compression and the need for radiation or surgery (skeletal-related events), and androgen deprivation adds osteoporosis. Bone-targeting agents, the bisphosphonate zoledronic acid and the RANK-ligand antibody denosumab, reduce these skeletal complications, though they act little on the tumor itself. **Of the bisphosphonates tested in advanced prostate cancer, zoledronic acid is the one with a demonstrated effect on bone metastases; denosumab was noninferior to it in preventing skeletal-related events in metastatic castration-resistant disease.** Before zoledronic acid, kidney function is checked and a dental examination done, because renal toxicity and osteonecrosis of the jaw are concerns.\n\nIn an 85-year-old with bone metastases, the statement that holds is the one that sets zoledronic acid apart from the other bisphosphonates: the others tested in this population have not shown the same effect.\n"
+        "text": "Bone metastases from prostate cancer cause pain, pathologic fracture, spinal cord compression and the need for radiation or surgery (skeletal-related events), and androgen deprivation adds osteoporosis. Bone-targeting agents, the bisphosphonate zoledronic acid and the RANK-ligand antibody denosumab, reduce these skeletal complications in castration-resistant disease, though they act little on the tumor itself; early zoledronic acid in castration-sensitive metastatic disease did not reduce them. **Of the bisphosphonates tested in advanced prostate cancer, zoledronic acid is the one with a demonstrated effect on bone metastases; denosumab was noninferior to it in preventing skeletal-related events in metastatic castration-resistant disease.** Before either drug, kidney function is checked and a dental examination done (osteonecrosis of the jaw is a rare complication of both): zoledronic acid needs a creatinine check before every dose, and denosumab can cause severe, sometimes fatal hypocalcemia in advanced kidney disease.\n\nIn an 85-year-old with bone metastases, the statement that holds is the one that sets zoledronic acid apart from the other bisphosphonates: the others tested in this population have not shown the same effect.\n"
       },
       {
         "options": [
@@ -208384,7 +208384,7 @@
         ]
       },
       {
-        "text": "\nTrap: 'denosumab is an osteoporosis drug' invites the reversed statement; in prostate cancer bone metastases it matched zoledronic acid.\n\nReference · Hazzard 8e, p. 1418. Harrison 22e, pp. 701, 703.\n\nKey note: p. 1418 says denosumab can be used safely in renal insufficiency; its current US label warns that creatinine clearance below 30 mL/min or dialysis raises the risk of severe hypocalcemia, so calcium is corrected first and monitored."
+        "text": "\nTrap: 'denosumab is an osteoporosis drug' invites the reversed statement; in prostate cancer bone metastases it matched zoledronic acid.\n\nReference · Hazzard 8e, p. 1418. Harrison 22e, pp. 701, 703, 3304, 3307. Zoledronic acid 4 mg US prescribing information, 2026. Xgeva and Prolia US prescribing information, 2026. CALGB 90202, J Clin Oncol 2014. Denosumab vs zoledronic acid in castration-resistant prostate cancer, Lancet 2011.\n\nKey note: p. 1418 says renal insufficiency is a contraindication to zoledronic acid and that denosumab can be used safely in renal insufficiency; the zoledronic acid label reduces the dose for creatinine clearance of 60 mL/min or less and does not recommend it in severe impairment, and the denosumab labels warn of severe, sometimes fatal hypocalcemia with clearance below 30 mL/min or dialysis (a boxed warning for Prolia)."
       }
     ]
   },
