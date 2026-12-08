@@ -154,18 +154,18 @@ Question citing Table 31-5
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch31">Ham's chapter 31: Malnutrition and Feeding Problems</h3>
-<p><strong>Prevalence</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence</strong></p>
 <ul>
 <li>Differs from Hazzard p. 437: Ham's says dysphagia affects <strong>7%–13%</strong> of people over <strong>65</strong>; Hazzard gives rates near <strong>15%</strong> in community-dwelling, more independent people and upward of <strong>40%</strong> in institutions. <span class="hams-cite">(Ham's p. 312)</span></li>
 </ul>
-<p><strong>Texture-modified diets</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Texture-modified diets</strong></p>
 <ul>
 <li>Texture-modified diets range from <strong>soft and bite-sized</strong>, <strong>minced and moist</strong>, <strong>pureed</strong> to <strong>liquidized</strong>, chosen by the degree of chewing and swallowing impairment; drinks may be thickened with commercial thickeners, and pureed food should be served in a visually appealing way. <span class="hams-cite">(Ham's p. 316)</span></li>
 </ul>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p><strong>Dysphagia</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dysphagia</strong></p>
 <ul>
 <li>Impaired swallowing affects almost <strong>90%</strong> of patients with Parkinson disease, raising aspiration risk. <span class="hams-cite">(Ham's p. 474)</span></li>
 <li>Edentulous older adults also develop dysphagia: reduced tongue propulsive force, prolonged submental muscle response, and delayed laryngeal vestibule closure and upper esophageal sphincter opening. <span class="hams-cite">(Ham's p. 473–474)</span></li>

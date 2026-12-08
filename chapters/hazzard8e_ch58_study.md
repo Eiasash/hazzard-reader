@@ -344,41 +344,41 @@ The CAM has a sensitivity of <strong>94% to 100%</strong> and a specificity of <
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
-<p><strong>Delirium frequency and prevention</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium frequency and prevention</strong></p>
 <ul>
 <li>Differs from Hazzard p. 879: Ham's puts delirium at <strong>8% to 30%</strong> of inpatients over <strong>65</strong>, with <strong>thirty to forty percent</strong> of hospital delirium preventable; Hazzard gives <strong>as many as half</strong> of hospitalized people 65 and older, preventable in <strong>up to 50%</strong>. <span class="hams-cite">(Ham's p. 75)</span></li>
 </ul>
 <h3 id="hams-ch21">Ham's chapter 21: Delirium</h3>
-<p><strong>Pathogenesis and biomarkers</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pathogenesis and biomarkers</strong></p>
 <ul>
 <li>Functional studies in delirium show a <strong>disconnect between the dorsolateral prefrontal cortex</strong> (executive function) and the <strong>posterior cingulate gyrus</strong> (limbic); FDG-PET shows <strong>hypometabolism in both cortical and subcortical regions</strong>. <span class="hams-cite">(Ham's p. 209)</span></li>
 <li>Delirium in a previously robust brain can be an early warning of neurodegeneration: after recovery, consider assessing for MCI or dementia. <span class="hams-cite">(Ham's p. 209)</span></li>
 <li>Inflammatory markers (<strong>CRP, IL-6, TNF-alpha</strong>) show some promise for predicting delirium risk, but there are no recommendations yet for clinical use. <span class="hams-cite">(Ham's p. 210)</span></li>
 </ul>
-<p><strong>Prevalence by setting</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence by setting</strong></p>
 <ul>
 <li>Delirium prevalence was <strong>3.64%</strong> among outpatients referred to a memory clinic (hyperactive the most common form), <strong>36.8%</strong> in inpatient hospice and <strong>25.2%</strong> in outpatient hospice; one-day prevalence across US hospitals was about <strong>17%</strong>. <span class="hams-cite">(Ham's p. 210)</span></li>
 <li>Differs from Hazzard p. 880: Ham's gives nursing-home estimates of <strong>4.3% to 38%</strong>, with DSM-5 citing <strong>up to 60%</strong> in nursing home and postacute settings, and emergency room prevalence of <strong>10% to 30%</strong>; Hazzard gives <strong>up to 48%</strong> in nursing homes or postacute settings and <strong>8% to 27%</strong> in the emergency department. <span class="hams-cite">(Ham's p. 210)</span></li>
 </ul>
-<p><strong>Impact on patients and families</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Impact on patients and families</strong></p>
 <ul>
 <li><strong>Delirium superimposed on dementia (DSD)</strong> carries longer hospitalization, worse cognitive and functional outcomes, and higher risk of institutionalization and death than dementia alone; postoperative delirium is linked to more complications, <strong>unplanned ICU admission</strong> and nonhome discharge. <span class="hams-cite">(Ham's p. 210)</span></li>
 <li><strong>70%</strong> of relatives in one study were distressed by a family member's delirium; caregivers of terminally ill cancer patients who noticed delirium had <strong>12 times</strong> the odds of generalized anxiety. Some patients later avoid care for fear of another episode. <span class="hams-cite">(Ham's p. 210)</span></li>
 </ul>
-<p><strong>Risk factors and prediction</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk factors and prediction</strong></p>
 <ul>
 <li>A systematic review identified <strong>33</strong> predisposing and <strong>112</strong> precipitating risk factors; finding a single responsible factor is rare. <span class="hams-cite">(Ham's p. 211)</span></li>
 <li>The <strong>AWOL</strong> score (<strong>A</strong>ge, <strong>W</strong>ORLD spelled backwards, <strong>O</strong>rientation, i<strong>L</strong>lness severity) predicts delirium risk on hospital admission; area under the ROC curve <strong>0.73</strong> (acceptable, not excellent). <span class="hams-cite">(Ham's p. 211)</span></li>
 </ul>
-<p><strong>Anticholinergic burden</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Anticholinergic burden</strong></p>
 <ul>
 <li>Anticholinergic burden scores each drug <strong>1 to 3</strong> (mild, moderate, high) and sums them; drug activity is rated by in vitro muscarinic affinity, expert opinion or <strong>serum anticholinergic activity (SAA)</strong>. <span class="hams-cite">(Ham's p. 211)</span></li>
 <li>Scores worth knowing (score <strong>3</strong> = high): <strong>paroxetine</strong>, all listed tricyclics including nortriptyline and desipramine, <strong>doxepin above 6 mg/day</strong>, <strong>olanzapine, quetiapine, clozapine</strong>, chlorpromazine, every bladder antimuscarinic listed (including <strong>trospium, solifenacin, darifenacin</strong>), benztropine, methocarbamol and orphenadrine. Moderate (<strong>2</strong>): cyclobenzaprine, loxapine, carbamazepine, oxcarbazepine, meperidine. Mild (<strong>1</strong>): <strong>haloperidol, risperidone, aripiprazole</strong>, prochlorperazine. <span class="hams-cite">(Ham's p. 211)</span></li>
 <li>Anticholinergic load matters: each definite anticholinergic drug was linked to <strong>46%</strong> more cognitive impairment over <strong>6 years</strong>, and each <strong>1-point</strong> rise in burden score to an MMSE fall of <strong>0.33 points</strong> over <strong>2 years</strong> and <strong>26%</strong> more deaths. <span class="hams-cite">(Ham's p. 212)</span></li>
 </ul>
-<p><strong>Detection and missed diagnosis</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Detection and missed diagnosis</strong></p>
 <ul>
 <li>Delirium is often missed: <strong>8.1%</strong> of psychiatric consults were rediagnosed as delirium, and <strong>61%</strong> of palliative-care consults had delirium missed by the referring team. In one survey <strong>75.6%</strong> of clinicians wrongly named the MMSE as the best way to diagnose delirium. <span class="hams-cite">(Ham's p. 210–212)</span></li>
 <li>Differs from Hazzard p. 880: Ham's gives the CAM an overall sensitivity of <strong>94%</strong> and specificity of <strong>89%</strong>; Hazzard gives sensitivity <strong>94% to 100%</strong> and specificity <strong>90% to 95%</strong>. <span class="hams-cite">(Ham's p. 212)</span></li>
@@ -386,21 +386,21 @@ The CAM has a sensitivity of <strong>94% to 100%</strong> and a specificity of <
 <li>For <strong>delirium superimposed on dementia</strong> no tool is ideal; the <strong>CAM and CAM-ICU</strong> have the most support. <span class="hams-cite">(Ham's p. 212)</span></li>
 <li>Outside the ICU, four detection tools met quality criteria: <strong>CAM, Delirium Observation Screening Scale, DRS-R-98 and Memorial Delirium Assessment Scale</strong>. High-quality severity instruments: <strong>CAM-Severity Score</strong>, Confusional State Examination, Delirium-O-Meter, Delirium Observation Scale, Delirium Rating Scale and Memorial Delirium Assessment Scale. <span class="hams-cite">(Ham's p. 212)</span></li>
 </ul>
-<p><strong>Bedside work-up</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bedside work-up</strong></p>
 <ul>
 <li>Assess emergent factors and vital signs first. Fever: consider infection or a drug reaction such as <strong>neuroleptic malignant syndrome or serotonin syndrome</strong>; bradycardia: heart block or medication effect; abnormal heart rate may reflect thyroid disease. <span class="hams-cite">(Ham's p. 213)</span></li>
 <li>Examine for <strong>urinary retention</strong> (palpate the suprapubic area) and <strong>constipation</strong> (abdominal masses or tenderness), do a complete skin exam for wounds, and check trauma imaging for overlooked stool burden or a distended bladder; review the medication record for stopped home drugs (withdrawal). <span class="hams-cite">(Ham's p. 213)</span></li>
 <li>Head CT has low yield: of <strong>1653</strong> delirious inpatients about a third had a CT and only <strong>11%</strong> (<strong>57</strong> patients) of those were positive. <span class="hams-cite">(Ham's p. 213)</span></li>
 <li>Sensory screens at the bedside: <strong>whisper test</strong> for hearing and <strong>Snellen chart</strong> for vision, with aids such as a Pocket Talker and magnifying lights; an <strong>empty oxygen tank</strong> is listed among hypoxic causes. <span class="hams-cite">(Ham's p. 214)</span></li>
 </ul>
-<p><strong>Prevention</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevention</strong></p>
 <ul>
 <li>Meta-analysis outside the ICU: multicomponent programs clearly <strong>prevent</strong> delirium on medical and surgical wards; evidence that they lessen <strong>severity</strong> is weaker and evidence on <strong>duration</strong> is inconclusive. <span class="hams-cite">(Ham's p. 213)</span></li>
 <li><strong>HELP</strong> (Hospital Elder Life Program) screens patients on admission and individualizes a daily visitor program, therapeutic activities, early mobilization, sleep enhancement and feeding assistance; it reduces delirium incidence and <strong>falls</strong>, prevents cognitive and functional decline, <strong>shortens length of stay</strong> and reduces use of professional sitters. <span class="hams-cite">(Ham's p. 213)</span></li>
 <li>The <strong>ABCDEF bundle</strong> for intubated ICU patients: <strong>A</strong>ssess, prevent and manage pain; <strong>B</strong>oth spontaneous awakening and breathing trials; <strong>C</strong>hoice of analgesia and sedation; <strong>D</strong>elirium assessment, prevention and management; <strong>E</strong>arly mobility and exercise; <strong>F</strong>amily engagement and empowerment. <span class="hams-cite">(Ham's p. 213–214)</span></li>
 <li><strong>Prophylactic antipsychotics are not recommended</strong> in hospitalized patients or outpatients: quetiapine versus placebo in older medical inpatients did not change delirium incidence or duration, prophylactic haloperidol did not change incidence or length of stay, and in critically ill patients haloperidol did not improve <strong>28-day survival</strong> or delirium. <span class="hams-cite">(Ham's p. 213–214)</span></li>
 </ul>
-<p><strong>Drug treatment of hyperactive delirium</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drug treatment of hyperactive delirium</strong></p>
 <ul>
 <li>Differs from Hazzard p. 889: Ham's lists the atypicals (<strong>olanzapine, quetiapine, risperidone, ziprasidone</strong>) as <strong>first-line</strong> for hyperactive delirium and <strong>haloperidol as second-line</strong>; Hazzard gives haloperidol as the recommended starting drug (<strong>0.25 mg</strong>) with an atypical as the alternative. <span class="hams-cite">(Ham's p. 215)</span></li>
 <li>Differs from Hazzard p. 889: Ham's doses <strong>quetiapine 12.5–25.0 mg q12h</strong> as needed; Hazzard caps quetiapine at a <strong>24-hour maximum of 25 mg</strong>. <span class="hams-cite">(Ham's p. 215)</span></li>
@@ -409,7 +409,7 @@ The CAM has a sensitivity of <strong>94% to 100%</strong> and a specificity of <
 <li><strong>Lorazepam 0.5–1 mg</strong> PO <strong>q4h</strong> as needed only for alcohol withdrawal; otherwise benzodiazepines can worsen delirium and cause <strong>paradoxical agitation</strong>. <span class="hams-cite">(Ham's p. 215–216)</span></li>
 <li>Antipsychotic risks: short term <strong>sedation, EPS and QTc prolongation</strong>; long term <strong>metabolic syndrome, tardive dyskinesia</strong> and higher all-cause mortality. Remove them as quickly as possible. <span class="hams-cite">(Ham's p. 215)</span></li>
 </ul>
-<p><strong>Hypoactive delirium and deprescribing</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hypoactive delirium and deprescribing</strong></p>
 <ul>
 <li><strong>Hypoactive delirium</strong> care focuses on frequent reorientation, correction of sensory impairment, <strong>skin protection</strong>, mobilization and minimizing sedatives. <span class="hams-cite">(Ham's p. 215)</span></li>
 <li>To taper a suspected culprit drug, weigh dose, duration, <strong>half-life</strong>, withdrawal potential and care setting; consult a pharmacist for complex regimens. <span class="hams-cite">(Ham's p. 215)</span></li>

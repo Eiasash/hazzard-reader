@@ -196,53 +196,53 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch07">Ham's chapter 7: Geriatric Assessment</h3>
-<p><strong>When and how to assess</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When and how to assess</strong></p>
 <ul>
 <li>Do the geriatric assessment when the patient is <strong>stable</strong>: an acutely ill or hospitalized patient may be delirious or temporarily unable to perform ADLs/IADLs, so the baseline is misread. A complete assessment usually takes a <strong>series of visits</strong>. <span class="hams-cite">(Ham's p. 54)</span></li>
 <li>With cognitive impairment the assessment must include a <strong>care partner</strong> for collateral history (if absent: schedule a close follow-up with them, add them by speakerphone, or call them after the visit). <span class="hams-cite">(Ham's p. 54)</span></li>
 </ul>
-<p><strong>Function, nutrition and frailty tools</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Function, nutrition and frailty tools</strong></p>
 <ul>
 <li>Of all ADLs, <strong>bathing</strong> is the one older adults most often cannot do alone, which is why home-health care supplies bath aides. <span class="hams-cite">(Ham's p. 54)</span></li>
 <li>New trouble with <strong>IADLs can come before</strong> a drop on brief cognitive screens; it is a reason to test cognition in more depth. <span class="hams-cite">(Ham's p. 54)</span></li>
 <li>Named instruments: <strong>Katz index</strong> (ADLs), <strong>Lawton scale</strong> (IADLs), plus the <strong>OARS</strong> questionnaire or the <strong>Functional Activities Questionnaire (FAQ)</strong>; nutrition by <strong>MNA</strong> or <strong>SNAQ</strong> (Simplified Nutritional Appetite Questionnaire). <span class="hams-cite">(Ham's p. 54)</span></li>
 <li>The <strong>FRAIL scale</strong> is a brief frailty tool that also predicts mortality; the Fried phenotype and the Rockwood Clinical Frailty Scale may be hard to use in primary care because of their length. <span class="hams-cite">(Ham's p. 54–55)</span></li>
 </ul>
-<p><strong>The 5Ms framework</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The 5Ms framework</strong></p>
 <ul>
 <li>The <strong>5Ms</strong> (Tinetti): <strong>Mind</strong> (memory and mood), <strong>Mobility</strong> (falls, balance, walking), <strong>Medications</strong> (high-risk drugs, polypharmacy, deprescribing), <strong>Multicomplexity</strong> (social support, comorbidities, access to care) and <strong>What Matters Most</strong>. <span class="hams-cite">(Ham's p. 55)</span></li>
 </ul>
-<p><strong>Mind and mobility</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Mind and mobility</strong></p>
 <ul>
 <li>US dementia prevalence: about <strong>3%</strong> at age 65 and older, <strong>10%</strong> at 75 and older, <strong>29%</strong> at 85 and older. <span class="hams-cite">(Ham's p. 55)</span></li>
 <li>Ask whether the patient has ever had <strong>delirium</strong> in a previous illness or hospitalization as part of the cognitive history. <span class="hams-cite">(Ham's p. 55)</span></li>
 <li>Low performance on the <strong>Timed Up and Go</strong> is associated not only with falls risk but also with <strong>long-term care use and mortality</strong>; the <strong>30-second chair stand</strong> is the other named fall-risk test. <span class="hams-cite">(Ham's p. 56)</span></li>
 </ul>
-<p><strong>Medications</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Medications</strong></p>
 <ul>
 <li><strong>Polypharmacy</strong> = regular use of <strong>five or more</strong> medications; associated with physical and cognitive impairment, falls and hospitalization. <span class="hams-cite">(Ham's p. 56)</span></li>
 <li>To uncover nonadherence, first say that skipping doses a few times a week is common, then ask how often it happens. Screen for drug-cost burden with a single direct question about whether paying for medicines is hard. Ask specifically about over-the-counter products labelled <strong>"PM"</strong>. <span class="hams-cite">(Ham's p. 56)</span></li>
 </ul>
-<p><strong>Multicomplexity: caregiver, social, alcohol</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Multicomplexity: caregiver, social, alcohol</strong></p>
 <ul>
 <li>Caregiving carries a high prevalence of <strong>depression and anxiety</strong>; burnout can be measured with the <strong>Zarit Burden Interview</strong>, and rising burden signals the need to step up care (more care partners, paid aides or a facility). <span class="hams-cite">(Ham's p. 57)</span></li>
 <li>The <strong>Structural Vulnerability Checklist</strong> is an efficient way to review social drivers that affect a patient's health. <span class="hams-cite">(Ham's p. 57)</span></li>
 <li>The <strong>volume of distribution for alcohol declines with age</strong>, so regular intake should be reduced accordingly; quantify usual substance use because of the risk of <strong>withdrawal and associated delirium</strong>. <span class="hams-cite">(Ham's p. 57)</span></li>
 </ul>
-<p><strong>Geriatric review of systems</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Geriatric review of systems</strong></p>
 <ul>
 <li>Hearing impairment most often begins <strong>after age 75</strong>, is mostly <strong>high-frequency and bilateral</strong>, and is a risk factor for dementia; a pocket talker or amplifier during visits improves communication. <span class="hams-cite">(Ham's p. 58)</span></li>
 <li>Do a nutritional assessment when weight has fallen unintentionally by <strong>more than 5% in 6 months</strong>, or when BMI is <strong>low</strong>; compare weight against last year's. <span class="hams-cite">(Ham's p. 58)</span></li>
 <li>Differs from Hazzard p. 120: Ham's trigger for nutritional assessment is unintended loss of <strong>more than 5% in 6 months</strong> (or a low BMI); Hazzard's is loss of <strong>more than 4% within the previous year</strong>. <span class="hams-cite">(Ham's p. 58)</span></li>
 <li>The <strong>International Prostate Symptom Score</strong> helps diagnose prostatic obstruction but has a <strong>high false-positive rate</strong>. <span class="hams-cite">(Ham's p. 58)</span></li>
 </ul>
-<p><strong>What matters most</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>What matters most</strong></p>
 <ul>
 <li>Use a structured method to find what matters most: <strong>Patient Priorities Care</strong> (online clinician training, with a website for patients) or the <strong>IHI "What Matters"</strong> toolkit. Without either, start by asking the patient what matters to them and what gives them joy. <span class="hams-cite">(Ham's p. 58)</span></li>
 </ul>
-<p><strong>Physical examination</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Physical examination</strong></p>
 <ul>
 <li>Orthostatic vital signs are part of routine vitals: BP sitting or supine, then at <strong>1 and 3 minutes</strong> after standing; orthostatic hypotension = systolic drop <strong>&gt;20 mmHg</strong> or diastolic drop <strong>&gt;10 mmHg</strong>, increasing with age through altered baroreceptor sensitivity. <span class="hams-cite">(Ham's p. 59)</span></li>
 <li>Visual acuity on a Snellen chart or Rosenbaum card (with corrective lenses): <strong>worse than 20/40</strong> is the cut-off for visual impairment; the whisper test detects inability to hear speech, after excluding occluding cerumen. <span class="hams-cite">(Ham's p. 59)</span></li>
@@ -250,7 +250,7 @@ A positive screen is a starting point for clinical evaluation, not a substitute 
 <li>Incontinence exam: locate the urethral meatus and ask the patient to cough (leakage = <strong>stress incontinence</strong>), look for cystocele; rectal exam for sphincter tone, impaction and perirectal hygiene; abdominal colonic fullness suggests impaction as the cause of fecal soiling. <span class="hams-cite">(Ham's p. 59)</span></li>
 <li>Cane or walker height: with the patient standing and arms hanging straight, the handle should reach the <strong>wrist crease</strong>. <span class="hams-cite">(Ham's p. 59)</span></li>
 </ul>
-<p><strong>Tests</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tests</strong></p>
 <ul>
 <li>There are <strong>no standard lab tests or imaging</strong> required in a geriatric assessment; order them by conditions, risk factors, symptoms and preferences, weighing false positives, incidental findings and cost. <span class="hams-cite">(Ham's p. 59)</span></li>
 </ul>

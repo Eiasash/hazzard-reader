@@ -377,18 +377,18 @@ Benzodiazepines are used in <strong>8.5% to 20%</strong> of patients with Alzhei
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch17">Ham's chapter 17: Alzheimer's Disease and Other Dementias</h3>
-<p><strong>Depression in dementia</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression in dementia</strong></p>
 <ul>
 <li>Major depression affects more than <strong>10%</strong> of people with AD and up to <strong>half</strong> of those with vascular dementia. Use PHQ-9 or the Geriatric Depression Scale in mild dementia; later rely on the <strong>Cornell Scale for Depression in Dementia</strong> (patient plus caregiver information), which performs better in dementia. <span class="hams-cite">(Ham's p. 178)</span></li>
 <li>Treat depression in dementia with CBT or counseling in mild dementia and with exercise; for moderate-to-severe distressing symptoms, <strong>SSRIs are first-line except paroxetine</strong> (anticholinergic). <span class="hams-cite">(Ham's p. 178)</span></li>
 </ul>
-<p><strong>Assessing agitation</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessing agitation</strong></p>
 <ul>
 <li>In nursing-home residents with moderate-to-severe dementia, <strong>systematic pain treatment improved agitation</strong>. Use an observational pain tool such as <strong>PAINAD</strong> when the patient cannot use conventional pain scales. <span class="hams-cite">(Ham's p. 178–181)</span></li>
 </ul>
-<p><strong>Antipsychotic dosing</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Antipsychotic dosing</strong></p>
 <ul>
 <li>Antipsychotic doses for BPSD (start, max/day): <strong>brexpiprazole</strong> <strong>0.5 mg</strong>, target <strong>2 mg</strong>, max <strong>3 mg</strong> (FDA-approved for AD agitation; taper if inadequate response after <strong>4 weeks</strong>); <strong>olanzapine</strong> <strong>2.5 mg</strong>, max <strong>10 mg</strong>; <strong>risperidone</strong> <strong>0.25–0.5 mg</strong>, max <strong>1 mg</strong>. Atypicals are preferred over typicals. <span class="hams-cite">(Ham's p. 178–179)</span></li>
 <li>Differs from Hazzard p. 928: Ham's doses <strong>quetiapine 12.5–25 mg</strong> to a maximum of <strong>200 mg/day</strong> and starts <strong>aripiprazole at 2 mg</strong> (max <strong>10 mg/day</strong>); Hazzard's table gives quetiapine <strong>12.5–150 mg</strong> and aripiprazole <strong>5–10 mg</strong>. <span class="hams-cite">(Ham's p. 179)</span></li>

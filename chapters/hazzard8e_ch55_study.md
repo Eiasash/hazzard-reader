@@ -418,25 +418,25 @@ The protocol uses <strong>890-nm</strong> near-infrared light pads for <strong>3
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch15">Ham's chapter 15: Rehabilitation</h3>
-<p><strong>Settings and therapy intensity</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Settings and therapy intensity</strong></p>
 <ul>
 <li>Typical therapy intensity by setting: inpatient rehabilitation facility <strong>3 h/day</strong> of multidisciplinary therapy; long-term acute care hospital <strong>up to 1 h/day</strong>; skilled nursing facility <strong>up to 1–2 h/day, 5 days/week</strong>; long-term care, assisted living, home and outpatient clinic <strong>up to 1 h/day, less than daily</strong>. The general hospital mainly evaluates and may provide minimal therapy. <span class="hams-cite">(Ham's p. 137)</span></li>
 </ul>
-<p><strong>Functional assessment</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Functional assessment</strong></p>
 <ul>
 <li>The <strong>Functional Assessment Standardized Items (FASI)</strong> has <strong>seven self-care</strong> and <strong>six mobility</strong> items, each scored from <strong>1 (dependent)</strong> to <strong>6 (independent)</strong>; total <strong>13</strong> (dependent in all) to <strong>78</strong> (independent in all). Lower score = more dependency. <span class="hams-cite">(Ham's p. 138)</span></li>
 <li>FASI levels: <strong>5</strong> setup/clean-up only; <strong>4</strong> supervision or touching (contact guard); <strong>3</strong> helper does <strong>less than half</strong> the effort; <strong>2</strong> helper does <strong>more than half</strong>; <strong>1</strong> helper does all the effort <em>or</em> <strong>two or more helpers</strong> are needed. The walking item starts at <strong>10 feet</strong>, with added measures for <strong>50 feet</strong> with two turns and <strong>150 feet</strong>. <span class="hams-cite">(Ham's p. 139)</span></li>
 </ul>
-<p><strong>Hip fracture</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hip fracture</strong></p>
 <ul>
 <li>Fracture type sets the precautions: <strong>femoral neck</strong> fractures compromise the femoral-head blood supply and usually need <strong>hemiarthroplasty</strong> (total arthroplasty if the acetabulum is degenerated), which opens the joint capsule and risks dislocation; <strong>intertrochanteric</strong> fractures keep the blood supply and are fixed with an intramedullary nail and screw, the capsule is intact, so <strong>hip dislocation precautions are not required</strong>. <span class="hams-cite">(Ham's p. 140–141)</span></li>
 <li>Posterior hip precautions last about <strong>4–6 weeks</strong>. Because hip flexion past <strong>90 degrees</strong> is barred, the patient cannot put on socks/shoes or rise from a low bed or toilet: use a <strong>triangular abduction pillow</strong> in bed, an OT "hip kit" (<strong>sock aid, reacher, dressing hook</strong>), an elevated toilet seat, and PT training to stand without bending forward. <span class="hams-cite">(Ham's p. 141)</span></li>
 <li>Schedule an analgesic about <strong>30 minutes before therapy</strong>, avoiding oversedation and delirium. <span class="hams-cite">(Ham's p. 141)</span></li>
 <li>VTE prophylaxis after hip fracture is tailored to risk: LMWH, <strong>aspirin</strong>, or apixaban/rivaroxaban; aspirin may be acceptable for some <strong>low-risk</strong> patients, with close monitoring for VTE. <span class="hams-cite">(Ham's p. 141)</span></li>
 </ul>
-<p><strong>Stroke rehabilitation</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Stroke rehabilitation</strong></p>
 <ul>
 <li>Acute BP targets remain controversial, but a systolic BP <strong>&gt;200 mmHg</strong> may prevent therapy participation, and cautious reduction is reasonable to allow rehabilitation. <span class="hams-cite">(Ham's p. 142)</span></li>
 <li>A recent meta-analysis: <strong>SSRIs</strong> after stroke may prevent and treat depression and improve anxiety, motor function, cognition and functional dependence; benefits were reproducible with <strong>citalopram but not fluoxetine</strong>. <span class="hams-cite">(Ham's p. 142)</span></li>
@@ -449,19 +449,19 @@ The protocol uses <strong>890-nm</strong> near-infrared light pads for <strong>3
 <li>Interprofessional care of poststroke incontinence: the physician excludes UTI, detrusor instability and retention; PT trains transfers and gait to the bathroom; OT toilet transfers and toileting skills; speech therapy helps the aphasic patient signal toileting needs; nurses run a <strong>timed toileting</strong> program. <span class="hams-cite">(Ham's p. 144)</span></li>
 <li>Neurologic gains mostly occur in the first <strong>2 months</strong> after stroke. Patients <strong>older than 85</strong> are more likely to become ADL-dependent if they have premorbid dependence, hemiplegia and cognitive impairment; they may suit prolonged, less intense SNF rehabilitation. <span class="hams-cite">(Ham's p. 144)</span></li>
 </ul>
-<p><strong>Spasticity and hemiplegic shoulder</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Spasticity and hemiplegic shoulder</strong></p>
 <ul>
 <li><strong>Spasticity</strong>: an upper motor neuron syndrome, a <strong>velocity-dependent</strong> increase in stretch reflexes. <strong>Modified Ashworth Scale</strong>: <strong>0</strong> no increase in tone; <strong>1</strong> catch and release at end of range; <strong>1+</strong> catch, then minimal resistance through the rest of the range; <strong>2</strong> more marked increase, limb easily flexed; <strong>3</strong> considerable increase, passive movement difficult; <strong>4</strong> rigid. <span class="hams-cite">(Ham's p. 144)</span></li>
 <li>Poststroke shoulder pain differential: <strong>subluxation</strong>, bursitis/tendinitis, <strong>adhesive capsulitis</strong>, neurogenic pain or reflex sympathetic dystrophy. Options: ROM and gentle mobilization, massage, <strong>shoulder taping</strong>, a hemi-lap tray or supportive sling (avoiding internal-rotation contracture), analgesics and <strong>corticosteroid injection</strong>. <span class="hams-cite">(Ham's p. 145)</span></li>
 <li>Oral antispasticity drugs (<strong>baclofen, tizanidine, diazepam</strong>) all cause CNS effects, sedation and falls. <strong>Botulinum toxin</strong> injection improves tone and upper-limb activity capacity after stroke, but the effect lasts only <strong>12 weeks</strong>, needs repeating and is expensive. <span class="hams-cite">(Ham's p. 145)</span></li>
 </ul>
-<p><strong>Cardiac and pulmonary rehabilitation</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cardiac and pulmonary rehabilitation</strong></p>
 <ul>
 <li>Cardiac rehabilitation indications (US coverage): <strong>MI in the preceding 12 months</strong>, CABG, valve repair/replacement, coronary angioplasty, heart or heart-lung transplant, <strong>stable angina</strong> or <strong>chronic heart failure</strong>. It decreases cardiovascular mortality and admissions and improves quality of life. <span class="hams-cite">(Ham's p. 145)</span></li>
 <li>Three phases: <strong>phase 1</strong> inpatient graded exercise for basic mobility and self-care; <strong>phase 2</strong> outpatient monitored exercise with risk-factor reduction, lifestyle education and psychosocial care (depression, anxiety, sexual function); <strong>phase 3</strong> maintenance. Phase 2 training starts with a <strong>treadmill stress test</strong> to exclude ongoing ischemia and malignant dysrhythmias and set baseline fitness and maximum heart rate. <span class="hams-cite">(Ham's p. 145)</span></li>
 <li>Pulmonary rehabilitation in COPD helps breathlessness, exercise capacity and quality of life although <strong>lung function itself may not change</strong>. <span class="hams-cite">(Ham's p. 145)</span></li>
 </ul>
-<p><strong>Lower-extremity amputation</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Lower-extremity amputation</strong></p>
 <ul>
 <li>Early after amputation prescribe a <strong>limb protector</strong>: it shields the incision in a fall and, in bed, keeps the knee extended to prevent <strong>knee flexion contractures</strong>, which make prosthetic fitting and walking difficult. <span class="hams-cite">(Ham's p. 146)</span></li>
 <li>Phantom sensation/pain: massage or tapping of the residual limb, compression, <strong>gabapentin or nortriptyline</strong>, and <strong>mirror therapy</strong>. Use opioids for incisional pain cautiously (delirium). <span class="hams-cite">(Ham's p. 146)</span></li>
@@ -469,12 +469,12 @@ The protocol uses <strong>890-nm</strong> near-infrared light pads for <strong>3
 <li>Walking with a prosthesis is likely when the patient can <strong>balance on one leg</strong>, has the heart-lung reserve to walk with an aid and is <strong>cognitively intact</strong>. Walking costs <strong>40%</strong> more energy after a <strong>BKA</strong> and <strong>up to 100%</strong> more after an <strong>AKA</strong>, so very old or debilitated patients rarely walk after an AKA or a double amputation. <span class="hams-cite">(Ham's p. 146)</span></li>
 <li>Wheelchair choices: elevating leg rests (contracture and edema), <strong>detachable armrests</strong> for slide-board transfers, pressure cushion; a power wheelchair needs adequate cognition and arm dexterity for a joystick; <strong>scooters</strong> are cheaper and lighter but have a larger turning radius, less customizable seating and harder transfers. <span class="hams-cite">(Ham's p. 146)</span></li>
 </ul>
-<p><strong>Prevention and prehabilitation</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevention and prehabilitation</strong></p>
 <ul>
 <li><strong>One in four</strong> adults over <strong>65</strong> falls each year. Screen with CDC <strong>STEADI</strong>; the PT-delivered <strong>Otago</strong> home exercise program for frail adults significantly decreases fall risk; community programs include A Matter of Balance, Stepping On and Tai Ji Quan: Moving for Better Balance. <span class="hams-cite">(Ham's p. 147)</span></li>
 <li><strong>Prehabilitation</strong> before elective hip or knee replacement: preoperative range of motion and strength predict postoperative outcome; the PT strengthens, educates on postoperative exercises and equipment, and assesses the home. <span class="hams-cite">(Ham's p. 147)</span></li>
 </ul>
-<p><strong>Vestibular disorders and Parkinson disease</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Vestibular disorders and Parkinson disease</strong></p>
 <ul>
 <li><strong>Vestibular rehabilitation</strong> is most likely to help <strong>unilateral peripheral</strong> vestibular disorders (anecdotally also bilateral and central). It provokes vertigo in a safe setting to drive central adaptation, trains use of visual-spatial cues and counters fear of falling. <span class="hams-cite">(Ham's p. 148)</span></li>
 <li>Parkinson disease: <strong>moderate- to vigorous-intensity</strong> activity (aerobic, progressive resistance, balance, stretching) from diagnosis onward is beneficial; dual-task training, Tai Chi and <strong>boxing</strong> may slow symptom progression. Re-refer to therapy repeatedly as the disease progresses. <span class="hams-cite">(Ham's p. 148)</span></li>

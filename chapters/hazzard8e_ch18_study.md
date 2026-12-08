@@ -181,21 +181,21 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
-<p><strong>Readmissions</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Readmissions</strong></p>
 <ul>
 <li>Almost <strong>one in five</strong> Medicare beneficiaries is readmitted within <strong>30 days</strong> and almost <strong>one-third within 90 days</strong>. In older adults, <strong>age &gt;80</strong>, depression and <strong>poor discharge education</strong> predict 30-day readmission; those readmitted had <strong>1-year mortality of 39% vs 12%</strong>. <span class="hams-cite">(Ham's p. 81)</span></li>
 <li>Differs from Hazzard p. 250: Ham's says <strong>up to 25%</strong> of hospital readmissions are preventable; Hazzard says <strong>nearly half</strong> of early rehospitalizations could be avoided with better transitional care. <span class="hams-cite">(Ham's p. 70)</span></li>
 </ul>
-<p><strong>Transitional care programs</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transitional care programs</strong></p>
 <ul>
 <li><strong>Project BOOST</strong> (Society of Hospital Medicine) uses the <strong>8P Screening Tool</strong> to identify patients at highest risk of postdischarge adverse events; its add-on <strong>PArTNER</strong> (community health worker navigator plus telephone peer coach) showed no clear benefit in initial data. <span class="hams-cite">(Ham's p. 81)</span></li>
 <li><strong>Naylor Transitional Care Model</strong>: master's-prepared advanced practice nurses give up to <strong>12 weeks</strong> of support (in-hospital visits, weekly home visits, phone contact) to complex high-cost patients; improves physical function and quality of life, reduces rehospitalization, with 1-year savings of about <strong>$5000</strong> per patient. <span class="hams-cite">(Ham's p. 81)</span></li>
 <li><strong>Coleman Care Transitions Intervention</strong>: a transition coach sees the patient <strong>once in hospital and once at home</strong>, working on self-managed medicines, follow-up, the warning signs of the patient's disease, and a personal health record. <span class="hams-cite">(Ham's p. 81)</span></li>
 <li>Differs from Hazzard p. 258: Ham's says the Coleman transition coach is <strong>usually a nurse, social worker or community health worker</strong>; Hazzard says both Coleman's and Naylor's programs use posthospital home visits with a <strong>nurse practitioner</strong>. <span class="hams-cite">(Ham's p. 81)</span></li>
 </ul>
-<p><strong>The ideal discharge</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The ideal discharge</strong></p>
 <ul>
 <li>Ideal discharge elements: written medication schedule (new, changed, unchanged, stopped); <strong>clinical pharmacist</strong> if cognitive impairment or <strong>&gt;3 medication changes</strong>; instructions at a <strong>6th-grade level</strong>, a 24/7 call-back number and <strong>teach-back</strong>; follow-up within <strong>2 weeks</strong> or sooner for hazardous drugs (warfarin, diuretics, corticosteroids, hypoglycemics, narcotics, cardiovascular drugs) or a fragile condition; describe mentation and code status. <span class="hams-cite">(Ham's p. 82)</span></li>
 </ul>

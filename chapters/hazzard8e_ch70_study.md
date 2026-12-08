@@ -184,14 +184,14 @@ Late referral limits the time available for symptom management, preparation and 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
-<p><strong>When to refer to specialty palliative care</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When to refer to specialty palliative care</strong></p>
 <ul>
 <li>Reasons to refer beyond refractory symptoms: difficult decision-making, patient or family distress, <strong>team moral distress or burnout</strong>, maladaptive coping, family conflict, severe psychiatric illness in patient or family, limited supports, <strong>death anxiety</strong>, <strong>spiritual distress</strong> and lack of trust in clinicians. <span class="hams-cite">(Ham's p. 125)</span></li>
 <li>Refer early, linking the referral to needs the patient has named, and address head-on the common belief that palliative care means end-of-life care or hospice. <span class="hams-cite">(Ham's p. 125)</span></li>
 </ul>
-<p><strong>Transition to hospice</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transition to hospice</strong></p>
 <ul>
 <li>If comfort cannot be assured where the patient lives, hospice provides a higher level of care, <strong>general inpatient (GIP)</strong> care, in a hospital, nursing facility or inpatient hospice, with <strong>intravenous medications and continuous nursing</strong>. The agency also supplies medications, oxygen and equipment such as hospital beds. <span class="hams-cite">(Ham's p. 134)</span></li>
 <li>To recommend hospice, sum up the needs and values the patient has voiced, introduce hospice as the service built to meet them, ask what they have heard about it, and correct the belief that it is only for the last days. <span class="hams-cite">(Ham's p. 134)</span></li>

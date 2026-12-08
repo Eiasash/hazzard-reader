@@ -402,77 +402,77 @@ In palliative wound care, the goal is comfort rather than healing: treat offensi
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch33">Ham's chapter 33: Pressure Injury and Other Skin Ulcers</h3>
-<p><strong>Epidemiology and prognosis</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Epidemiology and prognosis</strong></p>
 <ul>
 <li>Newer prevalence data: in <strong>2018–2019</strong>, <strong>8.97%</strong> of hospitalized patients had at least one pressure injury and the hospital-acquired rate was <strong>2.58%</strong>; a meta-analysis of nursing homes gave a pooled prevalence of <strong>11.6%</strong> and a nursing home-acquired incidence of <strong>8.5%</strong>. <span class="hams-cite">(Ham's p. 330)</span></li>
 <li>In advanced dementia, median survival with pressure ulcers was <strong>96 days</strong> versus <strong>863 days</strong> without them. <span class="hams-cite">(Ham's p. 330)</span></li>
 <li>Differs from Hazzard p. 680: Ham's says the death rate from pressure injury "has been stated as <strong>60,000</strong> deaths per year"; Hazzard says pressure injuries are reported as a cause of death in <strong>114,000</strong> persons per year. <span class="hams-cite">(Ham's p. 341)</span></li>
 </ul>
-<p><strong>Pathophysiology and risk</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pathophysiology and risk</strong></p>
 <ul>
 <li>Deep tissue pressure injury behaves like local <strong>rhabdomyolysis</strong> (myoglobin and CPK leak out): muscle dies under intact skin over about <strong>48 h</strong>, and by about <strong>1 week</strong> the site has become a full-thickness wound with eschar. <span class="hams-cite">(Ham's p. 331)</span></li>
 <li>Differs from Hazzard p. 682: Ham's says scar tissue has only <strong>80%</strong> of the tensile strength of the original tissue; Hazzard says scar tissue has a tensile strength of <strong>40%</strong> of native tissue. <span class="hams-cite">(Ham's p. 332)</span></li>
 <li><strong>Braden scale</strong> range: <strong>23</strong> means low to no risk; <strong>6</strong> is the lowest score and the highest risk. The scale does not capture all risk, so clinical judgment is still needed. <span class="hams-cite">(Ham's p. 332)</span></li>
 <li>Drugs that delay healing, to check in the medication list: cytotoxic antineoplastics, immunosuppressants, <strong>corticosteroids, NSAIDs and anticoagulants</strong>. <span class="hams-cite">(Ham's p. 332)</span></li>
 </ul>
-<p><strong>Staging and presentation</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Staging and presentation</strong></p>
 <ul>
 <li><strong>Oxygen delivery devices</strong> are the most common cause of medical device-related pressure injury. <span class="hams-cite">(Ham's p. 332)</span></li>
 <li>Differs from Hazzard p. 686: Ham's says a stage 1 pressure injury "should recover within hours"; Hazzard says stage 1 tissue may take <strong>1 to 3 weeks</strong> to return to normal. <span class="hams-cite">(Ham's p. 339)</span></li>
 <li>The differential diagnosis of a pressure injury includes <strong>Marjolin ulcer and squamous cell carcinoma</strong>, incontinence-associated and intertriginous dermatitis, skin tears, and rapidly necrotic lesions (<strong>pyoderma gangrenosum, necrotizing fasciitis</strong>). <span class="hams-cite">(Ham's p. 336)</span></li>
 </ul>
-<p><strong>Treatment: pressure, surfaces and nutrition</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment: pressure, surfaces and nutrition</strong></p>
 <ul>
 <li>Three pillars of treatment: off-load pressure, optimize nutrition, care for the wound. Keep the patient off the wound (sacral injury: turn side to side), but permit sitting up or lying supine for meals, <strong>1 h, 3 times a day</strong>. <span class="hams-cite">(Ham's p. 337)</span></li>
 <li>Support surface groups: <strong>group 1</strong> high-specification foam for prevention; <strong>group 2</strong> powered surfaces (reactive air, alternating air, low-air-loss) for moderate risk or for full-thickness injury or injuries on <strong>2</strong> body areas leaving only one position to lie on; <strong>group 3</strong> air-fluidized beds for the same treatment indications and after flap closure. <span class="hams-cite">(Ham's p. 339)</span></li>
 <li>Nutrition: "liberalize the diet" (let the patient eat what they will eat); oral supplements should be high-calorie, high-protein and include <strong>vitamins A, E, C and zinc</strong>. Deep tissue, stage 3–4 and unstageable injuries get nutritionist consultation. <span class="hams-cite">(Ham's p. 339–341)</span></li>
 </ul>
-<p><strong>Topical care and dressings</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Topical care and dressings</strong></p>
 <ul>
 <li>Clean wound beds: dressings that stay <strong>3–5 days</strong>. Wounds with slough need an <strong>antimicrobial</strong> dressing (slough is a by-product of inflammation) that is highly absorptive. <span class="hams-cite">(Ham's p. 338)</span></li>
 <li><strong>Calcium alginate</strong> absorbs <strong>15–20 times</strong> its weight and can stay <strong>5–7 days</strong>; do not use it on dry or bleeding wounds. <strong>Hydrocolloid</strong> stays up to a week but not on heavily draining or possibly infected wounds; <strong>transparent film</strong> is nonabsorptive (stage 1, at-risk heels, under devices). <span class="hams-cite">(Ham's p. 340)</span></li>
 </ul>
-<p><strong>Debridement</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Debridement</strong></p>
 <ul>
 <li>Debridement methods by invasiveness: <strong>autolytic</strong> (slow; contraindicated in infected wounds); <strong>osmotic</strong> (honey, gels; usable in heavily colonized slough); <strong>enzymatic</strong> (takes about <strong>3 weeks</strong> to remove slough; not on infected wounds); biological; mechanical (nonselective, painful); <strong>technical</strong> (water knife, ultrasound, negative pressure with instillation; usable in infected wounds); selective sharp; surgical. <span class="hams-cite">(Ham's p. 341)</span></li>
 <li>Maggot therapy: <strong>free-range</strong> larvae debride at least twice as fast as bagged larvae (<strong>14 days</strong> versus <strong>28 days</strong>). <span class="hams-cite">(Ham's p. 341)</span></li>
 <li>Stable heel eschar with poor arterial flow is not debrided but treated <strong>daily with topical povidone iodine</strong>; trim the edges as they lift. Healing takes months; if the eschar softens or loosens, deeper infection can follow, so monitor closely. <span class="hams-cite">(Ham's p. 338)</span></li>
 </ul>
-<p><strong>Surgical closure</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Surgical closure</strong></p>
 <ul>
 <li>Before flap surgery: delay surgery until <strong>positive nitrogen balance</strong> if malnutrition is the cause of nonhealing, control other infections (often urinary), stop smoking (nicotine causes flap loss), and the patient must accept <strong>2–4 weeks</strong> of bed rest. Flaps are finite in number (e.g., tensor fascia lata flap for a trochanteric injury). <span class="hams-cite">(Ham's p. 338–339)</span></li>
 <li>In one study of flap surgery, overall complications were <strong>58.7%</strong> (dehiscence most common, <strong>31.2%</strong>) and recurrence <strong>28.6%</strong>; recurrence was higher with <strong>high BMI, active smoking and ischial ulcers</strong>. <span class="hams-cite">(Ham's p. 339)</span></li>
 </ul>
-<p><strong>Palliative wound care</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Palliative wound care</strong></p>
 <ul>
 <li>A full-thickness sacral pressure injury generally needs about <strong>a year</strong> to heal. A common trap: an indwelling catheter to protect the dressing leads to catheter-associated UTI, antibiotics, then diarrhea that contaminates the wound. <span class="hams-cite">(Ham's p. 339)</span></li>
 <li>When healing is not the goal: debride only to remove odorous necrotic material, change dressings only every <strong>3–5 days</strong>, feed as tolerated, and prepare the family that the wound will likely become infected. <span class="hams-cite">(Ham's p. 339)</span></li>
 </ul>
-<p><strong>Diabetic foot ulcers</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diabetic foot ulcers</strong></p>
 <ul>
 <li>Diabetic foot ulcers occur in about <strong>15%</strong> of people with diabetes, and <strong>14%–24%</strong> lead to amputation. The strongest predictor of a new ulcer is a <strong>prior ulcer</strong>; recurrence reaches <strong>44%</strong>. Neuropathy confers the greatest risk of ulceration. <span class="hams-cite">(Ham's p. 343)</span></li>
 <li>In a neglected <strong>Charcot foot</strong>, ulcers form under the <strong>medial navicular</strong> and the <strong>inferior cuboid</strong>. Diabetic ulcers begin as calluses on the walking surface of the sole and do <strong>not occur at the back of the heel</strong>; a posterior heel wound is usually a pressure injury. <span class="hams-cite">(Ham's p. 343)</span></li>
 <li><strong>Wagner classification</strong>: grade 1 superficial ulcer; grade 2 deep to ligament, tendon, joint capsule, bone or deep fascia <em>without</em> abscess or osteomyelitis; grade 3 deep abscess, osteomyelitis or joint sepsis; grade 4 partial foot gangrene. <span class="hams-cite">(Ham's p. 344)</span></li>
 <li>Prevention: daily foot inspection with a mirror (by family once retinopathy limits vision, including between the toes); trace the standing foot on paper and the shoe over it, because shoes are often at least one size too small; toenails trimmed by a podiatrist. <span class="hams-cite">(Ham's p. 344)</span></li>
 </ul>
-<p><strong>Incontinence-associated dermatitis</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Incontinence-associated dermatitis</strong></p>
 <ul>
 <li>Incontinence-associated dermatitis is an irritant contact dermatitis and requires incontinence for the diagnosis. Cleanse <strong>at least daily and after every episode</strong> with a no-rinse cleanser near skin pH (<strong>4.0–6.8</strong>); soap, water and washcloths are no longer recommended. <span class="hams-cite">(Ham's p. 347)</span></li>
 <li>With incontinence managed plus cleansing and a skin protectant, expect less pain in <strong>1–2 days</strong> and resolution in <strong>1–2 weeks</strong>. Topical antibiotics or antifungals are not routine; treat <em>Candida albicans</em> with an antifungal cream and re-evaluate if it fails. <span class="hams-cite">(Ham's p. 347)</span></li>
 </ul>
-<p><strong>Intertriginous dermatitis</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Intertriginous dermatitis</strong></p>
 <ul>
 <li>Intertrigo shows inflammation on both sides of the fold (mirror image). <strong>Satellite papules and pustules</strong> are pathognomonic of <em>Candida</em>; "fiery" red lesions, exudate and foul odor suggest <strong>bacterial</strong> infection; a <strong>bluish-green tint</strong> suggests <em>Pseudomonas</em>. <span class="hams-cite">(Ham's p. 348)</span></li>
 <li>Care: daily pH-balanced cleanser, dry with a <strong>hair dryer on a cool setting</strong>, shower rather than tub; moisture-wicking silver textiles in the fold; never put bed linen in the fold. <strong>Topical miconazole</strong> is first line for <em>Candida</em> (also gram-positive bacteriostatic); reserve topical corticosteroids for marked pruritus (atrophy risk). <span class="hams-cite">(Ham's p. 348–349)</span></li>
 </ul>
-<p><strong>Skin tears</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skin tears</strong></p>
 <ul>
 <li>ISTAP skin tear types: <strong>type 1</strong> no skin loss (flap covers the bed); <strong>type 2</strong> partial flap loss; <strong>type 3</strong> total flap loss with the whole bed exposed. <span class="hams-cite">(Ham's p. 349–350)</span></li>
 <li>Management: pressure and elevation for up to <strong>10 minutes</strong>; clean clots with saline; realign the flap with a moist cotton swab; <strong>no adhesive strips</strong> (skin sealants are acceptable); cover with a nonadhesive dressing marked with an arrow for removal direction; avoid films and hydrocolloids. <span class="hams-cite">(Ham's p. 349)</span></li>
 </ul>
-<p><strong>End-of-life skin changes</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>End-of-life skin changes</strong></p>
 <ul>
 <li><strong>Kennedy terminal ulcer</strong>: a sacral skin change shaped like a pear, butterfly or horseshoe that looks like an abrasion, blister or dark area, quickly becomes full thickness, and precedes death by around <strong>48 h</strong>; on thermography it is neither ischemic nor inflammatory. <span class="hams-cite">(Ham's p. 349)</span></li>
 <li>Skin failure (Langemo and Brown, <strong>2006</strong>): skin and underlying tissue die from hypoperfusion together with severe dysfunction or failure of other organs. In one study, perfusion factors (vasopressors/inotropes, circulatory support, ECMO) predicted hospital-acquired pressure injury more strongly (NNH <strong>4–10</strong>) than immobility (ventilation <strong>&gt;72 h</strong>, operating time <strong>&gt;6 h</strong>; NNH <strong>12–17</strong>). <span class="hams-cite">(Ham's p. 349–351)</span></li>

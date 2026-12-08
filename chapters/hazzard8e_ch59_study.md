@@ -523,32 +523,32 @@ Hazzard reports ARIA in <strong>34% to 36%</strong> of high-dose participants; o
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch17">Ham's chapter 17: Alzheimer's Disease and Other Dementias</h3>
-<p><strong>Cognitive aging and MCI</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cognitive aging and MCI</strong></p>
 <ul>
 <li>Normal cognitive aging keeps vocabulary and general knowledge stable or improving but slows processing speed, selective attention and <strong>prospective memory</strong> (remembering to do intended actions such as keeping appointments), without functional deficits. <span class="hams-cite">(Ham's p. 164)</span></li>
 <li>Differs from Hazzard p. 907: Ham's gives amnestic MCI a conversion rate of about <strong>15% over 2 years</strong> (and its table says amnestic MCI progresses to dementia in <strong>50%</strong>); Hazzard gives <strong>12% to 15% per year</strong> for MCI progressing to AD or other dementia. <span class="hams-cite">(Ham's p. 164–170)</span></li>
 </ul>
-<p><strong>Prevalence and dementia subtypes</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence and dementia subtypes</strong></p>
 <ul>
 <li>Differs from Hazzard p. 894: Ham's (CDC data on diagnosed <strong>dementia</strong>) gives about <strong>4%</strong> of adults over <strong>65</strong>, rising from <strong>1.7%</strong> at 65–74 to <strong>5.7%</strong> at 75–84 and <strong>13.1%</strong> at <strong>85+</strong>, noting these likely underestimate; Hazzard (2010 Census, <strong>AD</strong>) gives <strong>3%</strong> at 65–74, <strong>17%</strong> at 75–84 and <strong>32%</strong> at 85 and older. <span class="hams-cite">(Ham's p. 165)</span></li>
 <li>Share of dementias: <strong>AD 60%</strong>, <strong>vascular 25%</strong> (including mixed), <strong>DLB and PDD 10%</strong>, rapidly progressive dementia <strong>3%</strong>. Rapidly progressive dementia (weeks to months) merits urgent neurology referral; <strong>myoclonus or startle</strong> suggests prion disease. <span class="hams-cite">(Ham's p. 170–171)</span></li>
 <li><strong>LATE</strong> (limbic-predominant age-related TDP-43 encephalopathy) presents like AD, typically at <strong>80 years and older</strong>, but AD biomarkers are negative unless AD coexists. <span class="hams-cite">(Ham's p. 170)</span></li>
 <li>Atypical AD variants: <strong>dysexecutive</strong> (fixed delusions or behavioral change), <strong>posterior cortical atrophy</strong> (visual symptoms) and <strong>primary progressive aphasia</strong>. Late-stage AD can bring pyramidal and extrapyramidal signs or myoclonus. <span class="hams-cite">(Ham's p. 170)</span></li>
 </ul>
-<p><strong>Genetic and family risk</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Genetic and family risk</strong></p>
 <ul>
 <li>A first-degree relative with AD raises risk by <strong>10% to 30%</strong>, less so if the relative developed AD after <strong>85</strong>. About half of adults with <strong>trisomy 21</strong> who live to <strong>60</strong> develop AD. <span class="hams-cite">(Ham's p. 165)</span></li>
 <li>Differs from Hazzard p. 895: Ham's (Rotterdam study) gives APOE ε4 heterozygotes <strong>double</strong> the AD risk and homozygotes an <strong>8-fold</strong> increase; Hazzard gives <strong>fourfold</strong> with at least one ε4 allele and <strong>12-fold</strong> with two. <span class="hams-cite">(Ham's p. 165)</span></li>
 <li>About <strong>15%–25%</strong> of people carry at least one ε4 allele; ε2 homozygotes are under <strong>2%</strong>. At least <strong>one-third</strong> of people who develop AD have no ε4 allele. <span class="hams-cite">(Ham's p. 165)</span></li>
 </ul>
-<p><strong>Prevention</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevention</strong></p>
 <ul>
 <li>WHO <strong>2019</strong> risk-reduction evidence: <strong>high</strong> for physical activity and treating hypertension; <strong>moderate</strong> for limiting alcohol, Mediterranean diet and treating diabetes; <strong>low</strong> for treating dyslipidemia, cognitive stimulation, healthy weight and tobacco cessation. Alcohol limit: <strong>14 units/week</strong> for men, <strong>7 units/week</strong> for women. <span class="hams-cite">(Ham's p. 167)</span></li>
 <li>No high-quality evidence shows that treating <strong>hearing loss</strong> or <strong>depression</strong> changes cognitive trajectory or dementia risk, but both are still worth treating for quality of life and function. <span class="hams-cite">(Ham's p. 167)</span></li>
 </ul>
-<p><strong>Assessment</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment</strong></p>
 <ul>
 <li>Some studies estimate that <strong>half</strong> of all people with dementia will encounter <strong>elder abuse</strong> in their lifetime; examine skin, hygiene and grooming for neglect or injury. <span class="hams-cite">(Ham's p. 168)</span></li>
 <li>Refer for <strong>neuropsychological testing</strong> when the brief screen and the clinical picture disagree, when mood may confound performance, for rare etiologies, and at <strong>very high or very low education</strong> (ceiling effect versus false impairment). <span class="hams-cite">(Ham's p. 168)</span></li>
@@ -556,11 +556,11 @@ Hazzard reports ARIA in <strong>34% to 36%</strong> of high-dose participants; o
 <li>Differs from Hazzard p. 906: Ham's images (CT or MRI) only patients with neurologic abnormalities, falls or trauma, anticoagulants, or atypical features (age under <strong>65</strong>, rapid progression), and says insidious slowly progressive memory loss without deficits or bleeding risk need not be imaged unless anti-amyloid therapy is considered; Hazzard recommends CT or MRI in <strong>all</strong> patients with documented cognitive impairment. <span class="hams-cite">(Ham's p. 169)</span></li>
 <li>On average, dementia is diagnosed <strong>2 or more years</strong> after initial presentation, and clinicians who suspect it often do not disclose it. Disclose with a trusted family member or friend present. <span class="hams-cite">(Ham's p. 170–171)</span></li>
 </ul>
-<p><strong>Staging</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Staging</strong></p>
 <ul>
 <li>Stage cut-points: <strong>mild</strong> dementia CDR <strong>&lt;1</strong> (as printed) and/or MoCA <strong>18–25</strong>; <strong>moderate</strong> CDR <strong>2</strong> and/or MoCA <strong>10–17</strong>; <strong>severe</strong> CDR <strong>3</strong> and/or MoCA <strong>&lt;10</strong>, a stage that may last <strong>1 year</strong> or longer. <span class="hams-cite">(Ham's p. 172)</span></li>
 </ul>
-<p><strong>Symptomatic drugs</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Symptomatic drugs</strong></p>
 <ul>
 <li>Donepezil meta-analysis (<strong>12 to 26 weeks</strong>): small gains in cognition, function and global ratings at all stages, but not in behavior, quality of life or health-care use. Titrating <strong>5 to 10 mg</strong> gave a small extra benefit with more side effects; <strong>23 mg</strong>/day added side effects without added benefit. <span class="hams-cite">(Ham's p. 174–175)</span></li>
 <li>Differs from Hazzard p. 911: Ham's says memantine gave small benefits (including on behavioral symptoms) in moderate-to-severe dementia regardless of cholinesterase-inhibitor use, and that adding memantine to an established inhibitor <strong>may confer some benefit</strong>; Hazzard says combination therapy has <strong>not been shown superior</strong> to either agent alone. <span class="hams-cite">(Ham's p. 175)</span></li>
@@ -569,14 +569,14 @@ Hazzard reports ARIA in <strong>34% to 36%</strong> of high-dose participants; o
 <li>Minimum therapeutic doses: donepezil <strong>5 mg</strong> daily (target <strong>10 mg</strong>); galantamine IR <strong>8 mg BID</strong> (target <strong>12 mg BID</strong>), ER <strong>16 mg</strong> daily (target <strong>24 mg</strong>; ER preferred); oral rivastigmine <strong>3 mg BID</strong> (target <strong>6 mg BID</strong>); rivastigmine patch <strong>9.5 mg</strong> daily (preferred). Doses can be raised every <strong>4–6 weeks</strong> as tolerated. <span class="hams-cite">(Ham's p. 176)</span></li>
 <li>Cholinesterase inhibitors can cause vivid, troublesome dreams (try changing dose timing) and urinary urgency; memantine can cause dizziness, possibly hallucinations, and agitation. <span class="hams-cite">(Ham's p. 176)</span></li>
 </ul>
-<p><strong>Caregivers and safety</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Caregivers and safety</strong></p>
 <ul>
 <li>Screen caregiver burden with the <strong>Zarit Burden Interview</strong> (or its short forms). Caregiver burden correlates with long-term-care use, but no specific intervention has consistently delayed nursing-home placement. <span class="hams-cite">(Ham's p. 176)</span></li>
 <li>The <strong>Medicog</strong> instrument assesses whether a patient can self-manage a pillbox. <span class="hams-cite">(Ham's p. 177)</span></li>
 <li>About <strong>45%</strong> of US older adults live with a firearm in the household, and about <strong>60%</strong> of persons with dementia; the main firearm risk is <strong>suicide</strong>. Counsel on relocation, secure storage or disabling devices. <span class="hams-cite">(Ham's p. 177)</span></li>
 <li>Cancer screening in dementia: weigh <strong>prognosis, behavioral constraints, cognitive capacity and goals of care</strong>. <span class="hams-cite">(Ham's p. 178)</span></li>
 </ul>
-<p><strong>Palliative care</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Palliative care</strong></p>
 <ul>
 <li>A <strong>2019</strong> systematic review found palliative care trended toward benefit in goals-of-care and end-of-life discussions, symptom control (especially pain and agitation), <strong>fewer emergency visits</strong> and deprescribing; earlier referral likely helps more. <span class="hams-cite">(Ham's p. 180)</span></li>
 </ul>

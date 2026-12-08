@@ -186,13 +186,13 @@ The treatment table in the next chapter also distinguishes **6.5 mg** of intrava
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
-<p><strong>Contributors</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Contributors</strong></p>
 <ul>
 <li>Women with insulin-treated diabetes were twice as likely to report lubrication and orgasm difficulty; sexual dysfunction is highest in Sjögren syndrome (<strong>74%</strong>) and systemic sclerosis (<strong>69%</strong>); breast cancer survivors on chemotherapy or aromatase inhibitors are at particular risk. <span class="hams-cite">(Ham's p. 290–291)</span></li>
 </ul>
-<p><strong>GSM and dyspareunia treatment</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>GSM and dyspareunia treatment</strong></p>
 <ul>
 <li>Stepwise GSM: vaginal gels or moisturizers first-line for mild symptoms (NAMS), lubricants first-line in hormone-sensitive cancers; then topical vaginal estrogen for moderate-severe or persistent symptoms: cream <strong>1–2 g</strong> to the lower third of the vagina daily for <strong>2 weeks</strong>, then two to three times weekly. <span class="hams-cite">(Ham's p. 292)</span></li>
 <li>Topical vaginal estrogen also reduces recurrent UTI risk, but has little direct effect on libido. <span class="hams-cite">(Ham's p. 292)</span></li>

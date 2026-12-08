@@ -384,26 +384,26 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch47">Ham's chapter 47: Heart Failure in Older Adults</h3>
-<p><strong>Burden and stages</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and stages</strong></p>
 <ul>
 <li>HF risk is about <strong>20-fold</strong> higher at age <strong>60</strong> and over than in younger adults. In ARIC participants aged <strong>67–91</strong>, <strong>52%</strong> were in ACC/AHA stage A, <strong>30%</strong> stage B, <strong>13%</strong> stage C and only <strong>5%</strong> had no risk factor or structural disease; mortality rises about <strong>ninefold</strong> once stage C is reached. <span class="hams-cite">(Ham's p. 510)</span></li>
 <li>2020 universal definition by ejection fraction: HFrEF <strong>≤40%</strong>, HFmrEF <strong>41%–49%</strong>, HFpEF <strong>≥50%</strong>; HFimpEF = baseline <strong>≤40%</strong>, a rise of <strong>≥10 points</strong> and a second measurement <strong>&gt;40%</strong>. <span class="hams-cite">(Ham's p. 510–512)</span></li>
 <li>Differs from Hazzard p. 1175: Ham's uses the 2020 universal cut-off, HFrEF = LVEF <strong>≤40%</strong>; Hazzard says HFrEF is usually defined as an ejection fraction below <strong>40% to 50%</strong>. <span class="hams-cite">(Ham's p. 510)</span></li>
 </ul>
-<p><strong>Examination and natriuretic peptides</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Examination and natriuretic peptides</strong></p>
 <ul>
 <li>Bedside volume status is best judged by JVP (specific, insensitive). In an older patient an <strong>S3</strong> almost always means HF from systolic dysfunction, while an <strong>S4</strong> is common with or without HF; edema may come from calcium-channel blockers, venous insufficiency or kidney disease. <span class="hams-cite">(Ham's p. 512)</span></li>
 <li>BNP at <strong>100 pg/mL</strong>: sensitivity <strong>90%</strong>, specificity <strong>76%</strong> for HF in ED dyspnea. NT-proBNP works best with age-stratified cut-offs: <strong>≥450</strong> under <strong>50</strong> years, <strong>≥900</strong> at <strong>50–75</strong>, <strong>≥1800 pg/mL</strong> over <strong>75</strong> (a single <strong>900</strong> cut-off performs like BNP 100). Mid-range values at <strong>≥75</strong> need supporting evidence, and renal decline raises both peptides. <span class="hams-cite">(Ham's p. 513)</span></li>
 <li>Peptides fall as BMI rises, and up to <strong>one-third</strong> of HFpEF outpatients have a BNP below the usual diagnostic thresholds. In over half of older patients with HF the ejection fraction is normal. <span class="hams-cite">(Ham's p. 513–519)</span></li>
 </ul>
-<p><strong>Comorbidities and precipitants</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Comorbidities and precipitants</strong></p>
 <ul>
 <li>Comorbidity targets in HF: resting rate about <strong>80 bpm</strong> in AF (DOAC preferred to warfarin); BP <strong>&lt;130/80</strong>, without actively pushing below <strong>120/70</strong> (lower values from GDMT may stay if tolerated); consider IV iron for iron-deficiency anemia; TZDs are contraindicated in NYHA <strong>III–IV</strong>. <span class="hams-cite">(Ham's p. 514)</span></li>
 <li>Frailty affects up to <strong>80%</strong> of people with HF and predicts death, hospitalization, disability and nonadherence; supervised, multidomain rehabilitation started early after an HF admission improved function, frailty, quality of life and depression in frail older patients. <span class="hams-cite">(Ham's p. 515–518)</span></li>
 </ul>
-<p><strong>Diuretics and GDMT in HFrEF</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Diuretics and GDMT in HFrEF</strong></p>
 <ul>
 <li>Diuretics: one morning dose; typical start <strong>furosemide 40 mg</strong> or <strong>bumetanide 1 mg</strong> daily; age or CKD is no reason to under-dose when congested. A thiazide such as metolazone (given <strong>30 min</strong> before the loop diuretic) boosts response but is best avoided in older patients (polypharmacy, hypokalemia). <span class="hams-cite">(Ham's p. 516)</span></li>
 <li>Start all four GDMT classes (ARNi, beta-blocker, MRA, SGLT2i) early once near euvolemia, titrating as often as every <strong>1–2 weeks</strong>; in frail patients titrate ACE inhibitors at <strong>2-week</strong> intervals with bloods each step. ACE-inhibitor cough affects up to <strong>20%</strong>; ARNi is first line in hospitalized acute HF. <span class="hams-cite">(Ham's p. 516)</span></li>
@@ -412,13 +412,13 @@ Five-year survival is <strong>less than 50%</strong> for older adults with estab
 <li>MRAs keep their benefit at <strong>≥75 years</strong> (meta-analysis); start at <strong>12.5–25 mg</strong> daily. SGLT2 inhibitors work as well or better in older patients, but avoid them with frequent genitourinary infections, consider lowering the diuretic, and watch for volume depletion and worse incontinence. <span class="hams-cite">(Ham's p. 517)</span></li>
 <li>Add-ons: vericiguat (class <strong>2b</strong>, 2022 guideline) for worsening HFrEF already on GDMT; digoxin for NYHA <strong>III/IV</strong> in sinus rhythm to reduce admissions (care in renal impairment); hydralazine-nitrate for African American patients in class <strong>III–IV</strong>. <span class="hams-cite">(Ham's p. 517–518)</span></li>
 </ul>
-<p><strong>Lifestyle, devices and advanced HF</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Lifestyle, devices and advanced HF</strong></p>
 <ul>
 <li>Moderately low sodium (<strong>&lt;3 g/day</strong>) and no excess fluid (no need for <strong>8–10</strong> glasses of water a day). <span class="hams-cite">(Ham's p. 518)</span></li>
 <li>ICD: LVEF <strong>≤35%</strong> with NYHA <strong>II–III</strong>; CRT: LVEF <strong>≤35%</strong>, LBBB with QRS <strong>&gt;150 ms</strong>, NYHA <strong>II–IV</strong>; both assume meaningful survival over <strong>1 year</strong>. No age cut-off exists, but ICD benefit falls with age and does nothing for symptoms, whereas older adults gain from CRT like younger ones. <span class="hams-cite">(Ham's p. 518)</span></li>
 <li>Markers of advanced HF: refractory symptoms, volume overload despite high-dose loop plus thiazide, more than <strong>three</strong> admissions in <strong>6 months</strong>, worsening renal function, cachexia, resistant hyponatremia, low albumin. LVAD as destination therapy has improved survival and quality of life in selected patients up to about age <strong>80</strong>. <span class="hams-cite">(Ham's p. 518)</span></li>
 </ul>
-<p><strong>HFpEF</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>HFpEF</strong></p>
 <ul>
 <li>HFpEF is the commonest HF from age <strong>65</strong>: <strong>&gt;80%</strong> of new HF in older women, and almost all HF in nonagenarians; most of its readmissions are for non-cardiovascular causes. <span class="hams-cite">(Ham's p. 519)</span></li>
 <li><strong>H2FPEF</strong> score (0–9): BMI <strong>&gt;30</strong> = 2; <strong>2</strong> or more antihypertensives = 1; paroxysmal or persistent AF = 3; PASP <strong>&gt;35 mm Hg</strong> = 1; age <strong>&gt;60</strong> = 1; E/e’ <strong>&gt;9</strong> = 1. Score <strong>≥6</strong> (or HFA-PEFF <strong>≥5</strong>) is diagnostic; <strong>2–5</strong> (HFA-PEFF <strong>2–4</strong>) is intermediate and calls for invasive or exercise testing. <span class="hams-cite">(Ham's p. 519)</span></li>
