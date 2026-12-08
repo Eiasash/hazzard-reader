@@ -1,14 +1,8 @@
-Study summary of Chapter 108 — Influenza, COVID-19, and Other Respiratory Viruses; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
 
-# Chapter 108 Study: Influenza, COVID-19, and Other Respiratory Viruses
+# Influenza, COVID-19, and Other Respiratory Viruses
 
-## What the exams asked
-
-- An 85-year-old nursing-home resident admitted with pneumonia two weeks after influenza: which pathogen is most likely? Pneumococcus, with Staphylococcus aureus beside it. [June 2023 Basic Q102](?chapter=bank&q=mcq-fd87e9c1bd94354816599257).
-- A 72-year-old with asthma whose daughter has confirmed influenza agrees to vaccination: what else can she receive now? Oral oseltamivir prophylaxis. [September 2024 Q90](?chapter=bank&q=mcq-64640bac662198d1ca08d8b2).
-- What characterizes SARS-CoV-2? Entry through the angiotensin-converting enzyme 2 receptor. [May 2024 Q34](?chapter=bank&q=mcq-f297a4ae2b83c4e68890a250).
-- How does respiratory syncytial virus infection differ from influenza? Fever is more typical of influenza; the hospitalization comparison also counted. [May 2024 Q40](?chapter=bank&q=mcq-b0f7ab1d00cb03ea73d29af6).
-- Which clinical feature separates respiratory syncytial virus from influenza in older adults? More prominent wheezing. [June 2026 Q47](?chapter=bank&q=mcq-79f5aabcf9100a6621351cea).
+Influenza, respiratory syncytial virus and SARS-CoV-2 cause severe illness in older adults, often with atypical presentations. Testing confirms the virus; vaccination and early antiviral treatment of people at high risk are the main tools.
 
 ## Influenza: the virus, drift and shift
 
@@ -246,117 +240,97 @@ Residents of nursing homes and other long-term care (LTC) facilities are at high
 
 ## Test yourself
 
-**1. Roughly how many older US adults die from influenza each year, and which influenza types are clinically relevant?**
+- An 85-year-old nursing-home resident admitted with pneumonia two weeks after influenza: which pathogen is most likely? Pneumococcus, with Staphylococcus aureus beside it. [June 2023 Basic Q102](?chapter=bank&q=mcq-fd87e9c1bd94354816599257).
+- A 72-year-old with asthma whose daughter has confirmed influenza agrees to vaccination: what else can she receive now? Oral oseltamivir prophylaxis. [September 2024 Q90](?chapter=bank&q=mcq-64640bac662198d1ca08d8b2).
+- What characterizes SARS-CoV-2? Entry through the angiotensin-converting enzyme 2 receptor. [May 2024 Q34](?chapter=bank&q=mcq-f297a4ae2b83c4e68890a250).
+- How does respiratory syncytial virus infection differ from influenza? Fever is more typical of influenza; the hospitalization comparison also counted. [May 2024 Q40](?chapter=bank&q=mcq-b0f7ab1d00cb03ea73d29af6).
+- Which clinical feature separates respiratory syncytial virus from influenza in older adults? More prominent wheezing. [June 2026 Q47](?chapter=bank&q=mcq-79f5aabcf9100a6621351cea).
 
-<details><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-1"><summary>Roughly how many older US adults die from influenza each year, and which influenza types are clinically relevant?</summary>
 
 Influenza is estimated to be associated with the deaths of about 36,000 older US adults per year. Only types A and B are clinically relevant; type C is not (p1733).
 
 </details>
 
-**2. What is the biological difference between antigenic "drift" and antigenic "shift," and which one carries pandemic risk?**
-
-<details><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-2"><summary>What is the biological difference between antigenic "drift" and antigenic "shift," and which one carries pandemic risk?</summary>
 
 Antigenic drift consists of annual mutations causing small changes in hemagglutinin, which requires yearly vaccine reformulation. Antigenic shift is recombination of whole RNA segments (influenza has 8 segments) with an animal-origin strain, creating a novel genotype with little or no preexisting human immunity and carrying pandemic risk (p1733).
 
 </details>
 
-**3. Which hemagglutinin and neuraminidase subtypes currently have stable human lineages, and which pandemic years resulted from antigenic shift?**
-
-<details><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-3"><summary>Which hemagglutinin and neuraminidase subtypes currently have stable human lineages, and which pandemic years resulted from antigenic shift?</summary>
 
 H1, H2, H3 and N1, N2; shift pandemics occurred in 1957–1958, 1968–1969, and 2009 (p1734).
 
 </details>
 
-**4. Compare influenza hospitalization rates in older adults with those in people aged 5 to 49 years.**
-
-<details><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-4"><summary>Compare influenza hospitalization rates in older adults with those in people aged 5 to 49 years.</summary>
 
 Influenza hospitalization rates are 136 to 508 per 100,000 in older adults compared with 10 to 25 per 100,000 in people aged 5 to 49 years (p1734).
 
 </details>
 
-**5. Why is a negative rapid antigen test insufficient to rule out influenza in an older adult, and what test should be used instead?**
-
-<details><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-5"><summary>Why is a negative rapid antigen test insufficient to rule out influenza in an older adult, and what test should be used instead?</summary>
 
 Rapid antigen and ELISA tests are insensitive in older adults (sensitivity as low as 20%, p1734–1735), so a negative result does not exclude infection. RT-PCR is more than 90% sensitive (Key Clinical Points, p1733) and over 95% sensitive and specific (p1735), making it the preferred test.
 
 </details>
 
-**6. What vaccine-effectiveness range was found for strain-match seasons compared with mismatch seasons in the 2014 systematic review?**
-
-<details><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-6"><summary>What vaccine-effectiveness range was found for strain-match seasons compared with mismatch seasons in the 2014 systematic review?</summary>
 
 Vaccine effectiveness was 38% to 70% during strain-match seasons and 15% to 59% during mismatch seasons, described as an important but modest effect (p1735).
 
 </details>
 
-**7. How does the high-dose influenza vaccine (HD-IIV4) differ from standard-dose quadrivalent inactivated vaccine (SD-IIV4), and what were the results of the nursing-home prophylaxis trial comparing zanamivir with rimantadine?**
-
-<details><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-7"><summary>How does the high-dose influenza vaccine (HD-IIV4) differ from standard-dose quadrivalent inactivated vaccine (SD-IIV4), and what were the results of the nursing-home prophylaxis trial comparing zanamivir with rimantadine?</summary>
 
 HD-IIV4 contains four times the antigen dose per component and generates higher antibody levels and greater clinical effectiveness in older adults (current US high-dose vaccine is trivalent, HD-IIV3; CDC, 2026–27). In the nursing-home randomized trial, influenza risk was 3% with zanamivir chemoprophylaxis compared with 8% with rimantadine (p = 0.038) (p1735).
 
 </details>
 
-**8. Within what time window do neuraminidase inhibitors (zanamivir and oseltamivir) reduce clinical severity when used as treatment, and what is their approximate prophylactic effectiveness?**
-
-<details><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-8"><summary>Within what time window do neuraminidase inhibitors (zanamivir and oseltamivir) reduce clinical severity when used as treatment, and what is their approximate prophylactic effectiveness?</summary>
 
 Treatment reduces clinical severity if started within 48 hours of symptom onset (the book's stated window, not an absolute cutoff, since Chapter 105, p1689, adds oseltamivir in severe community-acquired pneumonia even after 48 hours). Prophylactic effectiveness is approximately 70% to 90% (p1736).
 
 </details>
 
-**9. How do RSV viral shedding titers and duration differ between infants and adults?**
-
-<details data-recall-key="108s:recall-10"><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-10"><summary>How do RSV viral shedding titers and duration differ between infants and adults?</summary>
 
 Infants shed higher titers (10⁵⁻⁶ pfu/mL) for longer (10–14 days); adults shed lower titers (10²⁻³ pfu/mL) for a shorter period (3–6 days) (p1737).
 
 </details>
 
-**10. In the Rochester community cohort, what proportion of high-risk older adults (congestive heart failure [CHF] or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?**
-
-<details data-recall-key="108s:recall-11"><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-11"><summary>In the Rochester community cohort, what proportion of high-risk older adults (congestive heart failure [CHF] or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?</summary>
 
 10% (56 high-risk participants, a group separate from the 608 healthy participants, of whom 46 [8%] developed RSV); 16% of high-risk participants with RSV required hospitalization (p1737).
 
 </details>
 
-**11. What is the only licensed antiviral for RSV, and what limits its practical use in older adults?**
-
-<details data-recall-key="108s:recall-12"><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-12"><summary>What is the only licensed antiviral for RSV, and what limits its practical use in older adults?</summary>
 
 Ribavirin is the only licensed RSV antiviral, but it is aerosolized (hard to deliver via face mask to older adults), teratogenic (posing a hazard to caregivers and family members), and supported by only sparse adult efficacy data. Care is otherwise supportive only (p1737).
 
 </details>
 
-**12. Which receptor does SARS-CoV-2 use to enter cells, and why does its upper-respiratory-tract tropism matter for transmission?**
-
-<details data-recall-key="108s:recall-13"><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-13"><summary>Which receptor does SARS-CoV-2 use to enter cells, and why does its upper-respiratory-tract tropism matter for transmission?</summary>
 
 SARS-CoV-2 enters cells via the ACE2 receptor. Unlike SARS-CoV and MERS-CoV (which replicate mainly in the lower respiratory tract), SARS-CoV-2 achieves high viral loads in the upper respiratory tract, and pharyngeal shedding peaks at the very start of infection, enabling presymptomatic spread. The chapter attributes up to 79% of documented cases to asymptomatic or presymptomatic spread [sic: Li et al. modeled transmission from undocumented infections, which also included mild symptomatic infections; [Science 2020](https://doi.org/10.1126/science.abb3221)] (p1738).
 
 </details>
 
-**13. What proportion of COVID-19 patients in one study (mean age 81) presented with atypical symptoms, and what did those look like?**
-
-<details data-recall-key="108s:recall-14"><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-14"><summary>What proportion of COVID-19 patients in one study (mean age 81) presented with atypical symptoms, and what did those look like?</summary>
 
 Forty percent presented atypically with falls, generalized weakness, and delirium rather than the classic picture of fever, cough, fatigue, and dyspnea (p1738).
 
 </details>
 
-**14. What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?**
-
-<details data-recall-key="108s:recall-15"><summary>Answer</summary>
+<details class="study-self-check" data-check-key="108s:recall-15"><summary>What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?</summary>
 
 Frailty on the Clinical Frailty Scale was associated with 7-day mortality in adults hospitalized with SARS-CoV-2 and was a better predictor of disease outcome than age or comorbidity alone (in one study). As of November 2020, the postacute and long-term care sector accounted for more than 25% of deaths despite only about 2% of total confirmed cases (p1739).
 
 </details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">

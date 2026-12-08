@@ -1,17 +1,8 @@
-Study summary of Chapter 106; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
 
-# Chapter 106 Study: Urinary Tract Infections
+# Urinary Tract Infections
 
-**Full text: [Chapter 106](?chapter=106).**
-
-## What the exams asked
-
-- An 85-year-old at home with functional decline and weakness, no fever, no dysuria, no change in frequency or urgency, normal inflammatory markers and *E. coli* in the urine: treat, admit, repeat the culture, or call it asymptomatic bacteriuria? [June 2026 Q84](?chapter=bank&q=mcq-f7b82a0ad50cab63832650a2) (printed page 1705).
-- An 83-year-old with dysuria, vomiting, a temperature of 39 °C, pulse 105, blood pressure 100/60 mm Hg and a creatinine clearance of 23 mL/min: which antibiotic? [June 2025 Q12](?chapter=bank&q=mcq-60d358f39722f9df5a3990cc) (printed pages 1709, 1710, 1711).
-- Which of four catheter, drain and culture scenarios meets the definition of catheter-associated urinary tract infection? [May 2024 Q19](?chapter=bank&q=mcq-81abf0ac32298245ce5a44eb) (printed page 1700).
-- Who needs a urine culture despite having no urinary complaints? [June 2023 Q55](?chapter=bank&q=mcq-526291ef04bcef123eab45db) (printed pages 1702, 1703).
-- Which statement about the causes of urinary infection in older adults is true (mixed growth, *Enterococcus*, MRSA, polymicrobial catheter infection)? [June 2023 Basic Q126](?chapter=bank&q=mcq-d4b7c6cbda3fa63a7b531e1f) (printed page 1707).
-- [Earlier sittings, chapter-level mapping](?chapter=106#asked-chapter) (seventh-edition references): which sign, besides fever, suggests UTI in a nursing-home resident ([2020 Q24](?chapter=bank&q=mcq-6cd2288bce5f4bc9856bf941)); first-line treatment of simple cystitis ([2020 Q46](?chapter=bank&q=mcq-c2587af5add4e2fcc0bfd570)); who needs a urine culture ([December 2021 Q16](?chapter=bank&q=mcq-88049e9258702f86458e6b46)); which drug explains gradual dyspnea in a woman on antibiotic prophylaxis ([December 2021 Q88](?chapter=bank&q=mcq-ae154a823b266b763176fd45)); when to culture an asymptomatic woman with an abnormal dipstick ([June 2022 Q69](?chapter=bank&q=mcq-3cb8fac0718a2905aacae94c)).
+In older adults bacteriuria is common and is usually colonization, so a urinary tract infection is diagnosed from localizing urinary symptoms or systemic signs, not from the urine alone. The drug is chosen by where it has to act and by kidney function.
 
 ## Definitions
 
@@ -359,65 +350,104 @@ Study summary of Chapter 106; the book and the full chapter are the reference.
 
 ## Test yourself
 
-**1. Does pyuria convert asymptomatic bacteriuria into symptomatic UTI?**
+- An 85-year-old at home with functional decline and weakness, no fever, no dysuria, no change in frequency or urgency, normal inflammatory markers and *E. coli* in the urine: treat, admit, repeat the culture, or call it asymptomatic bacteriuria? [June 2026 Q84](?chapter=bank&q=mcq-f7b82a0ad50cab63832650a2) (printed page 1705).
+- An 83-year-old with dysuria, vomiting, a temperature of 39 °C, pulse 105, blood pressure 100/60 mm Hg and a creatinine clearance of 23 mL/min: which antibiotic? [June 2025 Q12](?chapter=bank&q=mcq-60d358f39722f9df5a3990cc) (printed pages 1709, 1710, 1711).
+- Which of four catheter, drain and culture scenarios meets the definition of catheter-associated urinary tract infection? [May 2024 Q19](?chapter=bank&q=mcq-81abf0ac32298245ce5a44eb) (printed page 1700).
+- Who needs a urine culture despite having no urinary complaints? [June 2023 Q55](?chapter=bank&q=mcq-526291ef04bcef123eab45db) (printed pages 1702, 1703).
+- Which statement about the causes of urinary infection in older adults is true (mixed growth, *Enterococcus*, MRSA, polymicrobial catheter infection)? [June 2023 Basic Q126](?chapter=bank&q=mcq-d4b7c6cbda3fa63a7b531e1f) (printed page 1707).
+- [Earlier sittings, chapter-level mapping](?chapter=106#asked-chapter) (seventh-edition references): which sign, besides fever, suggests UTI in a nursing-home resident ([2020 Q24](?chapter=bank&q=mcq-6cd2288bce5f4bc9856bf941)); first-line treatment of simple cystitis ([2020 Q46](?chapter=bank&q=mcq-c2587af5add4e2fcc0bfd570)); who needs a urine culture ([December 2021 Q16](?chapter=bank&q=mcq-88049e9258702f86458e6b46)); which drug explains gradual dyspnea in a woman on antibiotic prophylaxis ([December 2021 Q88](?chapter=bank&q=mcq-ae154a823b266b763176fd45)); when to culture an asymptomatic woman with an abnormal dipstick ([June 2022 Q69](?chapter=bank&q=mcq-3cb8fac0718a2905aacae94c)).
 
-<details><summary>Answer</summary>No. ASB can occur with or without pyuria in the absence of localizing genitourinary symptoms. (p1699)</details>
+<details class="study-self-check" data-check-key="106s:recall-1"><summary>Does pyuria convert asymptomatic bacteriuria into symptomatic UTI?</summary>
 
-**2. What distinguishes simple cystitis from complicated UTI in this chapter?**
+No. ASB can occur with or without pyuria in the absence of localizing genitourinary symptoms. (p1699)
 
-<details><summary>Answer</summary>Simple cystitis is confined to the bladder; complicated infection extends beyond it, including renal-parenchymal infection in pyelonephritis. (p1700)</details>
+</details>
 
-**3. How is recurrent UTI defined?**
+<details class="study-self-check" data-check-key="106s:recall-2"><summary>What distinguishes simple cystitis from complicated UTI in this chapter?</summary>
 
-<details><summary>Answer</summary>At least <strong>3 symptomatic UTIs in 12 months</strong> or <strong>2 in 6 months</strong>, following clinical resolution of each episode with treatment. (p1700)</details>
+Simple cystitis is confined to the bladder; complicated infection extends beyond it, including renal-parenchymal infection in pyelonephritis. (p1700)
 
-**4. Does a high postvoid residual consistently predict symptomatic UTI?**
+</details>
 
-<details><summary>Answer</summary>No. Study findings conflict; high residuals were not consistently associated with symptomatic infection in ambulatory women or long-term-care residents. (p1702)</details>
+<details class="study-self-check" data-check-key="106s:recall-3"><summary>How is recurrent UTI defined?</summary>
 
-**5. What ASB-treatment exception is specified for older adults?**
+At least <strong>3 symptomatic UTIs in 12 months</strong> or <strong>2 in 6 months</strong>, following clinical resolution of each episode with treatment. (p1700)
 
-<details><summary>Answer</summary>Screening and treatment before endoscopic urologic procedures associated with mucosal trauma. (p1703)</details>
+</details>
 
-**6. Should a urine color or odor change alone establish UTI?**
+<details class="study-self-check" data-check-key="106s:recall-4"><summary>Does a high postvoid residual consistently predict symptomatic UTI?</summary>
 
-<details><summary>Answer</summary>No. A change in urine character is insufficient and may reflect mild dehydration, diet or medications. (p1705)</details>
+No. Study findings conflict; high residuals were not consistently associated with symptomatic infection in ambulatory women or long-term-care residents. (p1702)
 
-**7. What are the different purposes of McGeer and Loeb criteria?**
+</details>
 
-<details><summary>Answer</summary>Original and revised McGeer criteria support nursing-home surveillance, whereas Loeb minimum criteria guide clinical antibiotic decisions. (p1705)</details>
+<details class="study-self-check" data-check-key="106s:recall-5"><summary>What ASB-treatment exception is specified for older adults?</summary>
 
-**8. What belongs in active monitoring for nonspecific symptoms?**
+Screening and treatment before endoscopic urologic procedures associated with mucosal trauma. (p1703)
 
-<details><summary>Answer</summary>Frequent vital-sign, hydration and symptom checks; hydration support; alternative-diagnosis assessment; and explicit criteria for notifying the physician about deterioration or persistence. (p1705)</details>
+</details>
 
-**9. What nitrofurantoin regimen and renal limit does the chapter give for simple cystitis?**
+<details class="study-self-check" data-check-key="106s:recall-6"><summary>Should a urine color or odor change alone establish UTI?</summary>
 
-<details><summary>Answer</summary>Give nitrofurantoin monohydrate/macrocrystals <strong>100 mg twice daily for 5 days</strong>; avoid it if creatinine clearance is <strong>below 30 mL/min</strong>, and avoid long-term suppression. (p1708)</details>
+No. A change in urine character is insufficient and may reflect mild dehydration, diet or medications. (p1705)
 
-**10. What TMP/SMX regimen and local-resistance cutoff are given?**
+</details>
 
-<details><summary>Answer</summary>Give trimethoprim-sulfamethoxazole <strong>160/800 mg twice daily for 3 days</strong> for simple cystitis, and avoid empiric use if local uropathogen resistance exceeds <strong>20%</strong>. (p1708)</details>
+<details class="study-self-check" data-check-key="106s:recall-7"><summary>What are the different purposes of McGeer and Loeb criteria?</summary>
 
-**11. Which important TMP/SMX interactions should be recognized?**
+Original and revised McGeer criteria support nursing-home surveillance, whereas Loeb minimum criteria guide clinical antibiotic decisions. (p1705)
 
-<details><summary>Answer</summary>Warfarin, with increased INR (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p1711), and sulfonylureas, with increased hypoglycemia risk. (p1709) Current practice (not the book): avoid the warfarin combination when possible, and expect hyperkalemia with ACE inhibitors, ARBs or ARNIs when creatinine clearance is reduced (AGS Beers Criteria, 2023).</details>
+</details>
 
-**12. What is the fosfomycin dose and its usual place in simple-cystitis treatment?**
+<details class="study-self-check" data-check-key="106s:recall-8"><summary>What belongs in active monitoring for nonspecific symptoms?</summary>
 
-<details><summary>Answer</summary><strong>3 g as a single oral dose</strong>; generally reserved for highly resistant pathogens or inability to use other first-line agents. It is not recommended for complicated UTI. (p1709)</details>
+Frequent vital-sign, hydration and symptom checks; hydration support; alternative-diagnosis assessment; and explicit criteria for notifying the physician about deterioration or persistence. (p1705)
 
-**13. Can an older man have simple cystitis?**
+</details>
 
-<details><summary>Answer</summary>Yes. Men should not automatically be classified as having complicated UTI, but require careful assessment for infection extending beyond the bladder. (p1710)</details>
+<details class="study-self-check" data-check-key="106s:recall-9"><summary>What nitrofurantoin regimen and renal limit does the chapter give for simple cystitis?</summary>
 
-**14. When may a week of antibiotics suffice for an older man with simple cystitis?**
+Give nitrofurantoin monohydrate/macrocrystals <strong>100 mg twice daily for 5 days</strong>; avoid it if creatinine clearance is <strong>below 30 mL/min</strong>, and avoid long-term suppression. (p1708)
 
-<details><summary>Answer</summary>For most, <strong>7 days</strong> is adequate if the response is prompt, within <strong>72 hours</strong>. (p1711)</details>
+</details>
 
-**15. What warning signs prevent a nonspecific presentation from being treated as routine observation alone?**
+<details class="study-self-check" data-check-key="106s:recall-10"><summary>What TMP/SMX regimen and local-resistance cutoff are given?</summary>
 
-<details><summary>Answer</summary>Fever, rigors or chills, unstable vital signs, or new clear-cut delirium warrant prompt evaluation for infectious and noninfectious causes to determine whether the presentation is consistent with UTI. (p1712)</details>
+Give trimethoprim-sulfamethoxazole <strong>160/800 mg twice daily for 3 days</strong> for simple cystitis, and avoid empiric use if local uropathogen resistance exceeds <strong>20%</strong>. (p1708)
+
+</details>
+
+<details class="study-self-check" data-check-key="106s:recall-11"><summary>Which important TMP/SMX interactions should be recognized?</summary>
+
+Warfarin, with increased INR (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p1711), and sulfonylureas, with increased hypoglycemia risk. (p1709) Current practice (not the book): avoid the warfarin combination when possible, and expect hyperkalemia with ACE inhibitors, ARBs or ARNIs when creatinine clearance is reduced (AGS Beers Criteria, 2023).
+
+</details>
+
+<details class="study-self-check" data-check-key="106s:recall-12"><summary>What is the fosfomycin dose and its usual place in simple-cystitis treatment?</summary>
+
+<strong>3 g as a single oral dose</strong>; generally reserved for highly resistant pathogens or inability to use other first-line agents. It is not recommended for complicated UTI. (p1709)
+
+</details>
+
+<details class="study-self-check" data-check-key="106s:recall-13"><summary>Can an older man have simple cystitis?</summary>
+
+Yes. Men should not automatically be classified as having complicated UTI, but require careful assessment for infection extending beyond the bladder. (p1710)
+
+</details>
+
+<details class="study-self-check" data-check-key="106s:recall-14"><summary>When may a week of antibiotics suffice for an older man with simple cystitis?</summary>
+
+For most, <strong>7 days</strong> is adequate if the response is prompt, within <strong>72 hours</strong>. (p1711)
+
+</details>
+
+<details class="study-self-check" data-check-key="106s:recall-15"><summary>What warning signs prevent a nonspecific presentation from being treated as routine observation alone?</summary>
+
+Fever, rigors or chills, unstable vital signs, or new clear-cut delirium warrant prompt evaluation for infectious and noninfectious causes to determine whether the presentation is consistent with UTI. (p1712)
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
