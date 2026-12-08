@@ -157,8 +157,8 @@ Source: <a href="?chapter=49#p736">p736</a>–<a href="?chapter=49#p738">p738</a
 - Motor units: **>1/3** of motor neurons lost; **~40%** fewer motor units at age 70 vs 25; nonagenarians retain **1/3** (<a href="?chapter=49#p730">p730</a>).
 
 **Epidemiology and consequences**
-- Community prevalence: up to **40%** (mass-only) vs **~10%–15%** with function (**~10%** Key Clinical Points); incidence **>3%/year**; no clear sex difference (<a href="?chapter=49#p729">p729</a>, <a href="?chapter=49#p732">p732</a>–<a href="?chapter=49#p733">p733</a>).
-- Care settings: hospitalized acutely ill **>20%**, nursing homes **>40%**, post-acute/rehabilitation **>50%** (<a href="?chapter=49#p733">p733</a>).
+- Community prevalence: up to **40%** (mass-only) vs **~10%–15%** with function (**~10%** Key Clinical Points); incidence **may exceed 3%/year**; no clear sex difference (<a href="?chapter=49#p729">p729</a>, <a href="?chapter=49#p732">p732</a>–<a href="?chapter=49#p733">p733</a>).
+- Care settings: hospitalized acutely ill **>20%**, nursing homes **>40%**, post-acute/rehabilitation **may exceed 50%** (<a href="?chapter=49#p733">p733</a>).
 - Mortality: **3–4× higher** than non-sarcopenic peers (possibly higher **>80 years**); falls/fractures slightly increased (<a href="?chapter=49#p733">p733</a>).
 
 **Screening, diagnosis, and cutoffs**
