@@ -11071,21 +11071,21 @@
   {
     "id": "ch57-study-recall-15",
     "chapter": "57",
-    "front": "What share of US HIV cases does the chapter place at age 50 or older, and how does it distinguish dementia from milder cognitive deficits?",
-    "back": "The chapter cites an older CDC figure that 10% of United States HIV cases occur in people aged 50 or older (expected to grow). With combination antiretroviral therapy, progression to HIV-associated dementia is rare at 2% to 3%, whereas milder cognitive deficits remain frequent at 50% to 60% (p876).",
+    "front": "In patients with HIV receiving combination antiretroviral therapy, how common is HIV-associated dementia versus milder cognitive deficits, and which domains are most affected?",
+    "back": "With combination antiretroviral therapy, progression to HIV-associated dementia is rare at 2% to 3%, whereas milder cognitive deficits remain frequent at 50% to 60%; commonly affected domains are information processing speed, attention, motor speed, executive function, learning, and prospective memory, while language and visuospatial function stay generally intact early (p866, p876).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-15"
     ],
     "fromRecall": true,
-    "anchor": "p876",
-    "page": 876
+    "anchor": "p866",
+    "page": 866
   },
   {
     "id": "ch57-study-recall-16",
     "chapter": "57",
     "front": "Which features separate corticobasal syndrome from Alzheimer disease early on?",
-    "back": "Progressive asymmetric motor signs (tremor, incoordination, rigidity, myoclonus), alien limb syndrome, and unilateral—most commonly ideomotor—apraxia; memory is typically well preserved early per chapter prose (p874), unlike Alzheimer disease (although Table 57-3 on p865 lists early recent memory in CBS as variable and potentially severe).",
+    "back": "Progressive asymmetric motor signs (tremor, incoordination, rigidity, myoclonus), alien limb syndrome, and unilateral—most commonly ideomotor—apraxia; memory is typically well preserved early per chapter prose (p874), unlike Alzheimer disease (though Table 57-3 on p865 lists early recent memory in CBS as variable and potentially severe).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-16"
@@ -12163,8 +12163,8 @@
   {
     "id": "ch108-study-recall-11",
     "chapter": "108",
-    "front": "In the Rochester community cohort, what proportion of high-risk older adults (congestive heart failure [CHF] or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?",
-    "back": "10% (56 high-risk participants, a group separate from the 608 healthy participants, of whom 46 [8%] developed RSV); 16% of high-risk participants with RSV required hospitalization (p1737).",
+    "front": "In the Rochester prospective cohorts (Falsey 2005), what proportion of high-risk adults (chronic heart or lung disease) developed RSV, and what fraction were hospitalized?",
+    "back": "10% (56 of 540 high-risk adults with chronic heart or lung disease, not restricted to age 65 or older, 4% to 10% annually — a cohort separate from the 608 healthy elderly patients aged 65 or older, of whom 46 [8%; 3% to 7% annually] developed RSV; the book calls them \"high-risk older participants\" [sic]); 16% of high-risk adults with RSV required hospitalization (p1737).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-11"
@@ -13134,8 +13134,8 @@
   {
     "id": "ch0-study-13",
     "chapter": "law",
-    "front": "מהי תוחלת החיים בלידה בישראל (2022) לנשים ולגברים?",
-    "back": "נשים 84.8 שנים, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ׳ 131). בשנתון 2025 (נתוני 2023): נשים 85.7, גברים 81.7 (עמ׳ 129) (נתוני ברוקדייל).",
+    "front": "מהי תוחלת החיים בלידה בישראל לנשים ולגברים (למ״ס 2024 לצד ברוקדייל 2024)?",
+    "back": "בנתון העדכני (למ״ס 304/2025, נתוני 2024): נשים 85.5, גברים 81.4 (81.1 כולל חללי המלחמה); בגיל 65: נשים 22.7, גברים 20.1 (שנות חיים בריאות: 11.3 ו־11.4). בנתוני 2022 (ברוקדייל, שנתון 2024 לבחינה, עמ׳ 131): נשים 84.8, גברים 80.7; בשנתון 2025 (2023): נשים 85.7, גברים 81.7 (עמ׳ 129) (נתוני ברוקדייל).",
     "questionIds": [],
     "recallKeys": [
       "laws:13"
@@ -13149,7 +13149,7 @@
     "id": "ch0-study-14",
     "chapter": "law",
     "front": "מה דירוג ישראל עולמית בתוחלת חיים (2023), ואילו שתי מדינות מדגימות באיור דירוג גבוה יותר?",
-    "back": "מקום 29 מתוך 236 ברשימה, כ־82 שנים — בין המדינות שדורגו מעליה באיור: מונקו (מקום 1, 86 שנים) ויפן (מקום 4, 85 שנים) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35) (נתוני ברוקדייל).",
+    "back": "מקום 29 מתוך 236 ברשימה העולמית, כ־82 שנים — בין המדינות שדורגו מעליה באיור: מונקו (מקום 1, 86 שנים) ויפן (מקום 4, 85 שנים) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35). ב־OECD הגיעה ישראל ב־2023 לשיא של 83.8 (מקום 4 ב־OECD), ובנתוני למ״ס 304/2025 ל־2024: נשים 85.5, גברים 81.4 (נתוני ברוקדייל).",
     "questionIds": [],
     "recallKeys": [
       "laws:14"
@@ -13162,8 +13162,8 @@
   {
     "id": "ch0-study-15",
     "chapter": "law",
-    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024)?",
-    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022; שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132) (נתוני ברוקדייל).",
+    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024), ומה שיעור המגבלה התפקודית החמורה ב־2024?",
+    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022; שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132). בסקר החברתי 2024 (למ״ס 304/2025): 37.4% מבני 65+ מדווחים על מגבלה תפקודית חמורה (נתוני ברוקדייל).",
     "questionIds": [],
     "recallKeys": [
       "laws:15"
@@ -23062,7 +23062,7 @@
     "id": "ch63-study-recall-12",
     "chapter": "63",
     "front": "How frequently do ALS and FTLD overlap clinically, and what disease-directed drugs are used in ALS?",
-    "back": "Shared TDP-43 pathology links both: 15% of FTLD patients develop ALS, and in the book 50% of ALS patients develop FTLD cognitive/behavioral symptoms (Harrison 22e p. 3523: ~15% subtle cognitive impairment in pure ALS). Book drug: FDA-approved riluzole (p991). Current practice: edaravone (IV/oral) and tofersen (FDA accelerated approval for SOD1-ALS); Relyvrio is discontinued.",
+    "back": "Shared TDP-43 pathology links both: 15% of FTLD patients develop ALS, and in the book 50% of ALS patients develop FTLD cognitive/behavioral symptoms (Harrison 22e p. 3523: ~15% subtle cognitive impairment in pure ALS). Book drug: riluzole (p991). Current practice: edaravone (IV/oral) and tofersen (SOD1-ALS); Relyvrio is discontinued.",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-12"
@@ -23114,7 +23114,7 @@
     "id": "ch57-study-recall-5",
     "chapter": "57",
     "front": "Across the dementias compared in Chapter 57, which two consistently impair recognition memory, and which one also impairs remote memory?",
-    "back": "Alzheimer disease and Wernicke–Korsakoff syndrome are the only two disorders consistently marked as having impaired recognition on memory testing (Table 57-3), and Wernicke–Korsakoff syndrome is the only disorder also consistently marked as having impaired remote memory (p863–p866).",
+    "back": "Alzheimer disease and Wernicke–Korsakoff syndrome are the only two disorders consistently marked as having impaired recognition on memory testing, and Wernicke–Korsakoff syndrome is the only disorder also consistently marked as having impaired remote memory (p863–p866).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-5"
