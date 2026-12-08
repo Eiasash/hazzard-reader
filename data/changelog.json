@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v524",
+      "version": "v525",
       "date": "2026-12-08",
       "changes": [
         "Fixes from the first full audit: safer drug doses and current-practice notes, clearer answer keys, Study page order, accessibility and layout fixes; highlights on private-pack questions stay out of backup files"
+      ]
+    },
+    {
+      "version": "v524",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Coronary Heart Disease and Dyslipidemia, Back Pain and Spinal Stenosis, Peripheral Vascular Disease, and Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis"
       ]
     },
     {
