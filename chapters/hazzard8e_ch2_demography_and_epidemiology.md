@@ -160,7 +160,7 @@ It is important to note that these prevalence estimates were based on Medicare c
 
 ![Figure 2-6](hazzard8e_ch2_figure-2-6_p30.webp)
 
-*FIGURE 2-6. Age-specific death rates for leading cause of death in the older population, United States, 2017. (Data from CDC/ NCHS, National Vital Statistics System, Mortality 2017. National Center for Health Statistics; 2018. [https://www.cdc.gov/nchs/data/dvs/lcwk/lcwk1_hr_2017-a.pdf](<https://www.cdc.gov/nchs/data/dvs/lcwk/lcwk1_hr_2017-a.pdf>).)*
+*FIGURE 2-6. Age-specific death rates for leading cause of death in the older population, United States, 2017. (Data from CDC/NCHS, National Vital Statistics System, Mortality 2017. National Center for Health Statistics; 2018. [https://www.cdc.gov/nchs/data/dvs/lcwk/lcwk1_hr_2017-a.pdf](<https://www.cdc.gov/nchs/data/dvs/lcwk/lcwk1_hr_2017-a.pdf>).)*
 
 Population-based surveys and epidemiologic cohort studies can provide more accurate estimates. These types of studies may use a combination of testing, examinations, and medical record review to more accurately diagnose chronic conditions. However, even these studies do not reach marginalized populations.
 
@@ -274,7 +274,7 @@ Finally, the dynamic process of disability can occur over different timescales. 
 
 ### Risk Factors for Disability
 
-Data from earlier discussion illustrate differences in disability by age, sex, and race/ethnicity. We next turn to risk factors for disability and poor functional health. Many chronic conditions are risk factors for disability, including cardiovascular disease, heart failure, osteoarthritis, chronic <a id="p38"></a>**[p. 38]** obstructive pulmonary disease, diabetes, cancer, depression, dementia, and sensory impairments. Moreover, the presence and burden of disability and functional limitations increases notably with the number of chronic conditions (Figure 2-15). This figure demonstrates the prevalence of up to 19 functional limitations (Figure 2-15A) and 7 ADL/ IADL (Figure 2-15B) rises sharply with the number of chronic conditions. This graph also illustrates the higher burden of functional limitation and disability among women and those aged 75 and older.
+Data from earlier discussion illustrate differences in disability by age, sex, and race/ethnicity. We next turn to risk factors for disability and poor functional health. Many chronic conditions are risk factors for disability, including cardiovascular disease, heart failure, osteoarthritis, chronic <a id="p38"></a>**[p. 38]** obstructive pulmonary disease, diabetes, cancer, depression, dementia, and sensory impairments. Moreover, the presence and burden of disability and functional limitations increases notably with the number of chronic conditions (Figure 2-15). This figure demonstrates the prevalence of up to 19 functional limitations (Figure 2-15A) and 7 ADL/IADL (Figure 2-15B) rises sharply with the number of chronic conditions. This graph also illustrates the higher burden of functional limitation and disability among women and those aged 75 and older.
 
 ![Figure 2-15](hazzard8e_ch2_figure-2-15_p38.webp)
 
@@ -348,7 +348,7 @@ Imaging has been used to assess many systems. Brain aging can be defined by the 
 
 ### Epidemiology and Population Biology
 
-Epidemiology can support the study of aging by identifying modifiable risk factors for accelerated aging and/ or longevity and their biologic pathways. Beyond individual biomarkers, multi-omics studies can link genes to proteins to metabolites and these factors to biomarkers of intermediate-aging phenotypes. Physiologic measures and imaging can summarize the state of aging at the level of individual organs. Together these can create a deeper understanding of the aging process in population studies and identify new opportunities for prevention and treatment of the adverse effects of aging.
+Epidemiology can support the study of aging by identifying modifiable risk factors for accelerated aging and/or longevity and their biologic pathways. Beyond individual biomarkers, multi-omics studies can link genes to proteins to metabolites and these factors to biomarkers of intermediate-aging phenotypes. Physiologic measures and imaging can summarize the state of aging at the level of individual organs. Together these can create a deeper understanding of the aging process in population studies and identify new opportunities for prevention and treatment of the adverse effects of aging.
 
 ## BEHAVIORAL, SOCIOECONOMIC, AND ENVIRONMENTAL RISK FACTORS
 

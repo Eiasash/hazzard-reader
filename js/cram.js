@@ -229,11 +229,13 @@ window.HazzardCram = (() => {
       const listed = new Set([...numbers.keys(), ...Object.keys(aids).filter(k => /^\d+s$/.test(k) && aids[k].length).map(k => k.slice(0, -1))]);
       const yieldOrder = (manifestRes.value.examYieldOrder || []).map(String);
       const ids = [...yieldOrder.filter(id => listed.has(id)), ...[...listed].filter(id => !yieldOrder.includes(id)).sort((a, b) => a - b), 'law'];
-      let order, note = 'weakest first: your first-try score against exam frequency, as in Statistics; chapters with fewer than 5 answers follow, exam yield breaks ties.';
+      let order, note = 'weakest first: your first-try score against exam frequency, as in Statistics; chapters with fewer than 5 answers follow, exam yield breaks ties; chapters off the 2026 syllabus come last.';
       try { order = await HazzardStats.cramOrder(ids); }
-      catch { order = ids.map(id => ({id})); note = 'in exam-yield order (your answers could not be read).'; }
+      catch { order = ids.map(id => ({id})); note = 'in exam-yield order, chapters off the 2026 syllabus last (your answers could not be read).'; }
       if (mine !== ticket) return;
-      rows = order.map(r => ({...r, title: r.id === 'law' ? 'Israeli law' : titles.get(r.id) || 'Chapter ' + r.id, row: numbers.get(r.id), aids: aids[r.id + 's'] || []}));
+      // Chapters off the 2026 syllabus come last, as in Weakest chapters.
+      const offSyllabus = r => Number(!!window.HazzardElectiveChapters?.has(r.id));
+      rows = [...order].sort((a, b) => offSyllabus(a) - offSyllabus(b)).map(r => ({...r, title: r.id === 'law' ? 'Israeli law' : titles.get(r.id) || 'Chapter ' + r.id, row: numbers.get(r.id), aids: aids[r.id + 's'] || []}));
       statusText = (rows.length - 1) + ' chapters and Israeli law, ' + note;
     }
     const missedHTML = missedRes.status === 'fulfilled'
