@@ -142,9 +142,20 @@ window.HazzardCram = (() => {
       }
     }
     host.replaceChildren(frag);
-    window.HazzardStudyPage?.linkifyCitations?.(host, chapter, {allowCram: true});
-    window.HazzardChapterContent?.wrapInlineCitations?.(host);
-    window.HazzardStudyPage?.decorateAbbreviations?.(host, chapter, {allowMetadata: true});
+    const decorate = () => {
+      if (host.dataset.cramDecorated === '1') return;
+      host.dataset.cramDecorated = '1';
+      window.HazzardStudyPage?.linkifyCitations?.(host, chapter, {allowCram: true});
+      window.HazzardChapterContent?.wrapInlineCitations?.(host);
+      window.HazzardStudyPage?.decorateAbbreviations?.(host, chapter, {allowMetadata: true});
+    };
+    const outerPanel = onStudyPage ? host.closest('details.study-cram') : null;
+    if (outerPanel && !outerPanel.open) {
+      delete host.dataset.cramDecorated;
+      outerPanel.addEventListener('toggle', () => { if (outerPanel.open) decorate(); });
+    } else {
+      decorate();
+    }
   }
   async function revisionContent(study,includeNumbers){
     const chapter=study.replace(/s$/,'');
@@ -169,7 +180,8 @@ window.HazzardCram = (() => {
     }
   }
   // Study page: one collapsed panel under the title, outside the mark units (added after they exist).
-  // When the Study page already has its own Key numbers section, avoid repeating those bullets here.
+  // Every chapter in cram-key-numbers.json already has its own Key numbers section on its Study page,
+  // so avoid fetching the 588 KB all-chapters key-numbers bundle during a single Study chapter open.
   async function studyPanel(copy, study) {
     const panel = document.createElement('details');
     panel.className = 'study-cram'; panel.id = 'chapter-cram'; panel.dataset.readerMetadata = 'cram-panel';
@@ -178,10 +190,9 @@ window.HazzardCram = (() => {
     const body = document.createElement('div'); body.className = 'study-cram-body';
     panel.append(summary, body);
     async function fill() {
-      const includeNumbers=!window.HazzardStudyPage?.hasNumbers?.(copy);
-      const {chapter,row,aids}=await revisionContent(study,includeNumbers);
-      if (!row && !aids.length) return false;
-      renderChapterBody(body, chapter, row, aids, true, includeNumbers);
+      const {chapter,aids}=await revisionContent(study,false);
+      if (!aids.length) return false;
+      renderChapterBody(body, chapter, null, aids, true, false);
       return true;
     }
     try {

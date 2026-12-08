@@ -448,10 +448,14 @@ window.HazzardStudyPage = (() => {
     }
     let abbrPromise = null, tipEl = null, activeAbbr = null, tipListenersInstalled = false, tipPinned = false;
     function loadAbbreviations() {
-      return abbrPromise ||= fetch('data/abbreviations.json').then(r => {
-        if (!r.ok) throw Error('unavailable');
-        return r.json();
-      }).catch(err => { abbrPromise = null; throw err; });
+      return abbrPromise ||= (() => {
+        const early = window.HazzardEarlyFetch?.get('data/abbreviations.json');
+        window.HazzardEarlyFetch?.delete('data/abbreviations.json');
+        return (early || fetch('data/abbreviations.json')).then(r => {
+          if (!r.ok) throw Error('unavailable');
+          return r.json();
+        });
+      })().catch(err => { abbrPromise = null; throw err; });
     }
     function hideAbbrTip() {
       tipPinned = false;
@@ -486,17 +490,20 @@ window.HazzardStudyPage = (() => {
           ev.stopPropagation();
           hideAbbrTip();
           const defEl = document.getElementById(href.slice(1));
-          if (defEl) {
+          if (!defEl) return;
+          const u = new URL(location.href);
+          if (window.HazzardRevisionFocus?.on?.() && (window.HazzardRevisionFocus.hides?.(defEl) || defEl.offsetParent === null)) {
+            u.searchParams.delete('focus');
+          }
+          u.hash = href;
+          if (window.HazzardRouter?.go) {
+            window.HazzardRouter.go(u, {pushSameUrl: true, state: {abbrJump: href.slice(1)}});
+          } else {
             if (window.HazzardRevisionFocus?.on?.() && (window.HazzardRevisionFocus.hides?.(defEl) || defEl.offsetParent === null)) {
               window.HazzardRevisionFocus.sync(false);
-              const u = new URL(location.href);
-              if (u.searchParams.get('focus') === 'revision') {
-                u.searchParams.delete('focus');
-                history.replaceState(history.state, '', u);
-              }
             }
             reveal(defEl);
-            defEl.scrollIntoView({block: 'center', behavior: 'smooth'});
+            defEl.scrollIntoView({block: 'center', behavior: 'instant'});
           }
         });
         tipEl.append(' ', jump);
@@ -826,19 +833,31 @@ window.HazzardStudyPage = (() => {
         const idx=CHAPTER_RANGES.findIndex(([lo,hi])=>a>=lo&&b<=hi);
         return idx>=0?String(idx+1):null;
       };
-      for(const node of textNodes){
-        const text=node.data;
-        const inNonHazzard=Boolean(node.parentElement?.closest('[data-non-hazzard="1"]'));
-        const block=node.parentElement?.closest('p,li,td,th,dd,dt,h3,h4,blockquote,.memory-aid');
-        if(inNonHazzard&&!HAZZARD_WORD_RE.test(block?.textContent||text))continue;
-        const blockPrefix=(()=>{
-          if(!block)return '';
-          let out='';
+      const citeBlockCache=new Map();
+      const getCiteBlockInfo=block=>{
+        if(!block)return null;
+        let info=citeBlockCache.get(block);
+        if(!info){
+          const offsets=new WeakMap(),parts=[];let len=0;
           const w=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
           let cur;
-          while((cur=w.nextNode())&&cur!==node)out+=cur.data;
-          return out;
-        })();
+          while((cur=w.nextNode())){offsets.set(cur,len);parts.push(cur.data);len+=cur.data.length;}
+          info={full:parts.join(''),offsets};
+          citeBlockCache.set(block,info);
+        }
+        return info;
+      };
+      for(const node of textNodes){
+        const text=node.data;
+        citeRe.lastIndex=0;
+        if(!citeRe.test(text))continue;
+        const inNonHazzard=Boolean(node.parentElement?.closest('[data-non-hazzard="1"]'));
+        const block=node.parentElement?.closest('p,li,td,th,dd,dt,h3,h4,blockquote,.memory-aid');
+        const bInfo=getCiteBlockInfo(block);
+        const fullBlockText=bInfo?bInfo.full:text;
+        if(inNonHazzard&&!HAZZARD_WORD_RE.test(fullBlockText))continue;
+        const nodeStart=bInfo?(bInfo.offsets.get(node)??0):0;
+        const blockPrefix=bInfo?fullBlockText.slice(0,nodeStart):'';
         citeRe.lastIndex=0;
         let last=0,frag=null,m;
         while((m=citeRe.exec(text))){

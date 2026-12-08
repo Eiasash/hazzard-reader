@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v553",
+      "date": "2026-12-08",
+      "changes": [
+        "Faster first open on phone, Android abbreviation tap/drag/Back-return fixes, and upgraded explanations for weak, Subspecialty, and 2023–2026 Basic exam questions"
+      ]
+    },
+    {
       "version": "v552",
       "date": "2026-12-08",
       "changes": [
