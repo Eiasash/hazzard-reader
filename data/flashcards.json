@@ -1190,7 +1190,7 @@
     "id": "ch1-human-diet-evidence",
     "chapter": "1",
     "front": "If dietary restriction improves blood pressure and lipids in people, has longer human lifespan been demonstrated?",
-    "back": "No. Those are measured cardiovascular outcomes. Whether dietary restriction without malnutrition extends human lifespan remains uncertain. The rodent results do not justify protein restriction in an older patient. Hazzard 8e, p. 6.",
+    "back": "No. Those are measured cardiovascular outcomes. Whether dietary restriction without malnutrition extends human lifespan is unknown, though population studies hint that it is likely. The rodent results do not justify protein restriction in an older patient. Hazzard 8e, p. 6.",
     "page": 6,
     "anchor": "hl-u135",
     "questionIds": [
@@ -3717,7 +3717,7 @@
     "id": "ch27-rcri-creatinine",
     "chapter": "27",
     "front": "An 83-year-old with creatinine 2.2 mg/dL, prediabetes and isolated RBBB is awaiting surgery. Which listed feature earns an original RCRI point?",
-    "back": "Creatinine above 2.0 mg/dL. Prediabetes and isolated RBBB do not score. Ischemic heart disease, if present, counts separately. Lee et al., Circulation 1999, p. 1043.",
+    "back": "Creatinine above 2.0 mg/dL (177 µmol/L). Prediabetes and isolated right bundle-branch block (RBBB) do not score. Ischemic heart disease, if present, counts separately. Lee et al., Circulation 1999, p. 1043.",
     "page": 1043,
     "anchor": "ch27-rcri",
     "questionIds": [
@@ -3786,7 +3786,7 @@
     "id": "ch27-doac-bridge",
     "chapter": "27",
     "front": "A patient taking rivaroxaban is scheduled for surgery. What determines the interruption, and is an enoxaparin bridge needed?",
-    "back": "No routine bridge is needed for this short-acting drug. Thrombotic risk, renal function and operative bleeding risk guide the interruption. Hazzard 8e, p. 380.",
+    "back": "No routine bridge is needed for this short-acting drug. The book stops it 1 to 4 days before surgery by thrombotic risk, renal function and operative bleeding risk. Hazzard 8e, p. 380. Current practice: hold 1 day before a low-bleeding-risk and 2 days before a high-bleeding-risk procedure, longer if renal function is impaired, without bridging (PAUSE, 2019; Harrison 22e, p. 953).",
     "page": 380,
     "anchor": "exam-p380-mcq-14024c36301bd94117cfdcb6",
     "questionIds": [
@@ -10233,7 +10233,7 @@
     "id": "ch52-study-recall-14",
     "chapter": "52",
     "front": "How many intra-articular glucocorticoid injections are recommended within a 6-month period, and roughly how long does the pain relief last?",
-    "back": "Hazzard advises against more than three injections in six months and describes pain relief lasting up to two months (p789). Current practice (not the book): EULAR cites a customary limit of 3–4 injections in the same joint per year, with limited evidence for a universal safe count.",
+    "back": "Hazzard advises against more than three injections in six months and describes pain relief lasting up to two months (p789). Current practice (not the book): EULAR (2021) describes a generally accepted rule, based on no research evidence, of avoiding more than 3–4 injections in the same joint per year.",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-14"
@@ -12050,7 +12050,7 @@
     "id": "ch77-study-recall-15",
     "chapter": "77",
     "front": "What are the primary-prevention ICD criteria for ischemic cardiomyopathy, including the required time from MI or revascularization?",
-    "back": "After myocardial infarction, the book specifies more than 40 days after infarction or more than 90 days after revascularization and, on guideline-directed medical therapy, an ejection fraction of 35% or lower with NYHA class II or III symptoms or an ejection fraction below 30% with NYHA class I symptoms. A separate post-infarction indication is nonsustained VT with an ejection fraction of 40% or lower and inducible sustained monomorphic VT on electrophysiologic study (p1206).",
+    "back": "After myocardial infarction, the book specifies more than 40 days after infarction or more than 90 days after revascularization and, on guideline-directed medical therapy, an ejection fraction of 35% or lower with NYHA class II or III symptoms or an ejection fraction below 30% with NYHA class I symptoms. A separate post-infarction indication is nonsustained VT with an ejection fraction of 40% or lower and inducible sustained monomorphic VT on electrophysiologic study. The 2017 guideline uses at least 40 and at least 90 days and an ejection fraction of 30% or less for NYHA class I (p1206).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-15"
