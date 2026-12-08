@@ -11134,270 +11134,6 @@
     "page": 1065
   },
   {
-    "id": "ch81-study-recall-1",
-    "chapter": "81",
-    "front": "What are the two fundamental age-related flaws in the GOLD spirometric criteria for COPD?",
-    "back": "(1) A fixed FEV1/FVC ratio below 0.70 does not distinguish normal age-related airflow limitation from true COPD-related obstruction, because the ratio is often below 0.70 in healthy older never-smokers. (2) Expressing FEV1 as percent predicted assumes that spirometric variability stays constant across the adult lifespan, which is incorrect (p1236, p1243).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-1"
-    ],
-    "fromRecall": true,
-    "anchor": "p1236",
-    "page": 1236
-  },
-  {
-    "id": "ch81-study-recall-2",
-    "chapter": "81",
-    "front": "At what GLI Z-score threshold is airflow obstruction (LLN) defined, and what does a Z-score of –2.55 signify?",
-    "back": "A Z-score below −1.64 defines the lower limit of normal (the 5th percentile). A Z-score of −2.55 corresponds to the 0.5th percentile and serves as a severity threshold (severe obstruction is an FEV1 Z-score below −2.55), as well as a marker of resistant-organism risk during exacerbations and of risk for uncontrolled symptoms in advanced COPD (p1236, pp1243–1244, p1262).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1236",
-    "page": 1236
-  },
-  {
-    "id": "ch81-study-recall-3",
-    "chapter": "81",
-    "front": "What proportion of people with symptoms of chronic bronchitis, and what proportion with physician-diagnosed emphysema/COPD, have normal spirometry?",
-    "back": "Two-thirds of people with chronic-bronchitis symptoms and half of those with physician-diagnosed emphysema or COPD have normal spirometry without airflow obstruction, yet they remain at risk for poor clinical outcomes (p1235).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1235",
-    "page": 1235
-  },
-  {
-    "id": "ch81-study-recall-4",
-    "chapter": "81",
-    "front": "What average number of chronic conditions and filled prescriptions per year characterizes a COPD patient?",
-    "back": "3.7 chronic conditions and 35 filled prescriptions per year (p1247).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1247",
-    "page": 1247
-  },
-  {
-    "id": "ch81-study-recall-5",
-    "chapter": "81",
-    "front": "What eosinophil threshold favors adding inhaled corticosteroid (ICS) to bronchodilator therapy, and what eosinophil level increases ICS-associated pneumonia risk?",
-    "back": "Hazzard reports benefit from ICS plus LABA when blood eosinophils are at least 300 cells/mL alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are below 100 cells/mL or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are below 300 cells/mL, particularly below 100 cells/mL (pp1253–1254). [sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.] Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. GOLD 2027 report, Figure 3.10.",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-5"
-    ],
-    "fromRecall": true,
-    "answerSource": {
-      "label": "GOLD 2027 report, Figure 3.10",
-      "href": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=82"
-    },
-    "anchor": "p1253",
-    "page": 1253
-  },
-  {
-    "id": "ch81-study-recall-7",
-    "chapter": "81",
-    "front": "What peak inspiratory flow (PIF) does a dry powder inhaler (DPI) require, and which device offers an advantage when PIF is inadequate?",
-    "back": "Dry powder inhalers (DPIs) require a peak inspiratory flow (PIF) above 45 L/min. A soft-mist inhaler (SMI) needs only a gentle breath, offering an advantage over DPIs and pressurized metered-dose inhalers (pMDIs) for patients with low PIF or poor \"press and breathe\" coordination (p1255).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1255",
-    "page": 1255
-  },
-  {
-    "id": "ch81-study-recall-8",
-    "chapter": "81",
-    "front": "What MMSE and EXIT-25 cutoffs predict impaired ability to learn inhaler technique?",
-    "back": "A Mini-Mental Status Examination (MMSE) score below 24, an Executive Interview (EXIT-25) score of 15 or higher, or inability to draw intersecting pentagons is associated with impaired ability to learn inhaler technique (p1255).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1255",
-    "page": 1255
-  },
-  {
-    "id": "ch81-study-recall-9",
-    "chapter": "81",
-    "front": "At what prednisone-equivalent dose does delirium risk rise significantly during COPD exacerbation treatment, and what shorter regimen was shown noninferior to a 7–14 day taper?",
-    "back": "Delirium risk rises above 60 mg/day. A 5-day course of oral prednisone 40 mg/day was noninferior to a conventional 7–14 day taper, with a shorter length of stay (p1236, p1261).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1236",
-    "page": 1236
-  },
-  {
-    "id": "ch81-study-recall-10",
-    "chapter": "81",
-    "front": "What are the three most common bacterial pathogens in acute COPD exacerbations?",
-    "back": "Haemophilus influenzae, Moraxella catarrhalis, and Streptococcus pneumoniae (p1259, Table 81-12).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1259",
-    "page": 1259
-  },
-  {
-    "id": "ch81-study-recall-11",
-    "chapter": "81",
-    "front": "What PaO2/SpO2 thresholds indicate daily long-term oxygen therapy (LTOT), and how many hours per day are needed for a survival benefit?",
-    "back": "Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day (at least 16 hours a day in Table 81-11) improves survival (p1256). Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. REDOX randomized trial, 2024.",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-11"
-    ],
-    "fromRecall": true,
-    "anchor": "p1256",
-    "page": 1256
-  },
-  {
-    "id": "ch81-study-recall-12",
-    "chapter": "81",
-    "front": "What FEV1/DLCO and homogeneity findings make a patient a poor candidate for lung volume reduction surgery (LVRS)?",
-    "back": "Hazzard says surgical lung volume reduction should be avoided when FEV1 or DLCO is below 20% predicted and emphysema is homogeneous because postoperative mortality is higher (p1258). Current practice (not the book): In NETT, FEV₁ at most 20% predicted plus either homogeneous emphysema or DLCO at most 20% predicted identified patients at high surgical risk. The 30-day mortality was 16% after surgery versus 0% with medical treatment. Original NETT analysis. In 15-year follow-up of this high-risk subgroup, surgical mortality remained higher through 3 years before survival curves crossed with no significant overall survival difference (p=0.95), though high early operative mortality still discourages LVRS. NETT long-term follow-up, 2014.",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1258",
-    "page": 1258
-  },
-  {
-    "id": "ch81-study-recall-13",
-    "chapter": "81",
-    "front": "What BODE Index score threshold, and what FEV1/DLCO percentage, triggers lung transplant referral consideration?",
-    "back": "Lung transplant referral thresholds include a BODE Index score above 5 and both FEV1 and DLCO below 25% predicted, alongside other criteria such as PaCO2 above 50 mm Hg, PaO2 below 60 mm Hg, pulmonary hypertension or cor pulmonale, and at least 1 hospitalization with acute hypercapnia or at least 3 severe exacerbations in the prior year (p1258).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1258",
-    "page": 1258
-  },
-  {
-    "id": "ch81-study-recall-14",
-    "chapter": "81",
-    "front": "How does average life expectancy from diagnosis compare between COPD and heart disease?",
-    "back": "Average life expectancy from diagnosis is 14 years for COPD compared with 21 years for heart disease (p1262).",
-    "questionIds": [],
-    "recallKeys": [
-      "81s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1262",
-    "page": 1262
-  },
-  {
-    "id": "ch97-study-recall-3",
-    "chapter": "97",
-    "front": "What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?",
-    "back": "Triple the usual daily hydrocortisone dose (to about 60 mg total) for 3 days when fever is 38.6 °C or higher, and give 100 mg intramuscular hydrocortisone if oral intake is not possible (p1526, p1531–p1532).",
-    "questionIds": [],
-    "recallKeys": [
-      "97s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1526",
-    "page": 1526
-  },
-  {
-    "id": "ch97-study-recall-4",
-    "chapter": "97",
-    "front": "What serum prolactin range defines \"mild\" hyperprolactinemia that generally does not need treatment, and what should still be checked?",
-    "back": "Mild hyperprolactinemia is 20 to 50 ng/mL (µg/L); check a serum TSH to exclude primary hypothyroidism as the cause (p1525, p1528).",
-    "questionIds": [],
-    "recallKeys": [
-      "97s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1525",
-    "page": 1525
-  },
-  {
-    "id": "ch97-study-recall-7",
-    "chapter": "97",
-    "front": "Which drug can interfere with the aldosterone-to-renin ratio, and what washout can be used when clinically safe?",
-    "back": "Spironolactone interferes with the ratio and should be stopped for 4 weeks if safe and feasible. Monitor potassium and blood pressure and arrange alternative therapy when needed (p1533).",
-    "questionIds": [],
-    "recallKeys": [
-      "97s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1533",
-    "page": 1533
-  },
-  {
-    "id": "ch97-study-recall-8",
-    "chapter": "97",
-    "front": "In the Testosterone Trials, what was the baseline testosterone cutoff and the treatment target range?",
-    "back": "Participants had a baseline morning total testosterone below 275 ng/dL (9.5 nmol/L), and testosterone was dosed to a target range of 500 to 800 ng/dL (17.3 to 27.8 nmol/L) (p1534).",
-    "questionIds": [],
-    "recallKeys": [
-      "97s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1534",
-    "page": 1534
-  },
-  {
-    "id": "ch97-study-recall-12",
-    "chapter": "97",
-    "front": "What laboratory and skeletal thresholds does Hazzard give for parathyroidectomy, and how do the current renal thresholds differ?",
-    "back": "The book gives serum calcium more than 1 mg/dL above the upper limit of normal, T-score below −2.5, creatinine clearance below 60 mL/min, or 24-hour urine calcium above 400 mg (p1526, p1538–p1539). For asymptomatic primary hyperparathyroidism, the Fifth International Workshop (2022) uses 24-hour urine calcium above 300 mg a day in men or above 250 mg in women and a T-score of −2.5 or lower, and adds age below 50.",
-    "questionIds": [],
-    "recallKeys": [
-      "97s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1526",
-    "page": 1526
-  },
-  {
-    "id": "ch97-study-recall-14",
-    "chapter": "97",
-    "front": "What is the safe upper limit of daily vitamin D3 intake per the Institute of Medicine, and above what level does early biochemical toxicity appear?",
-    "back": "The Institute of Medicine safe upper limit is 4,000 IU daily; early biochemical indications of toxicity have been reported when 25-hydroxyvitamin D exceeded 90 ng/mL (225 nmol/L), and the first indication of overtreatment is hypercalciuria (p1540).",
-    "questionIds": [],
-    "recallKeys": [
-      "97s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1540",
-    "page": 1540
-  },
-  {
-    "id": "ch97-study-recall-15",
-    "chapter": "97",
-    "front": "What is the treatment of choice for Paget disease, and what renal function cutoff contraindicates it?",
-    "back": "Zoledronic acid 5 mg intravenously (often a single dose) is the treatment of choice; it is contraindicated if creatinine clearance is below 35 mL/min (p1542).",
-    "questionIds": [],
-    "recallKeys": [
-      "97s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1542",
-    "page": 1542
-  },
-  {
     "id": "ch98-study-recall-1",
     "chapter": "98",
     "front": "By roughly what factor does T4 secretion exceed T3 secretion from the thyroid, and what fraction of each circulates free?",
@@ -22980,5 +22716,985 @@
     "fromRecall": true,
     "anchor": "p102",
     "page": 102
+  },
+  {
+    "id": "ch81-study-recall-1",
+    "chapter": "81",
+    "front": "What are the two fundamental age-related flaws in the GOLD spirometric criteria for COPD?",
+    "back": "(1) A fixed FEV₁/FVC ratio below 0.70 does not distinguish normal age-related airflow limitation from true COPD-related obstruction, because the ratio is often below 0.70 in healthy older never-smokers. (2) Expressing FEV₁ as percent predicted assumes that spirometric variability stays constant across the adult lifespan, whereas variability is at least 50% greater at age 80 than at age 40 (p1236, pp1242–1243).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1236",
+    "page": 1236
+  },
+  {
+    "id": "ch81-study-recall-2",
+    "chapter": "81",
+    "front": "At what GLI Z-score threshold is airflow obstruction defined, and what does a Z-score of −2.55 signify?",
+    "back": "An FEV₁/FVC Z-score below −1.64 defines the lower limit of normal (the 5th percentile). An FEV₁ Z-score of −2.55 corresponds to the 0.5th percentile and defines severe obstruction (below −2.55), while also flagging resistant-organism risk during exacerbations and risk for uncontrolled symptoms in advanced COPD (p1236, pp1243–1244, p1262).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1236",
+    "page": 1236
+  },
+  {
+    "id": "ch81-study-recall-3",
+    "chapter": "81",
+    "front": "What proportion of people with chronic-bronchitis symptoms, and what proportion with physician-diagnosed emphysema or COPD, have normal spirometry?",
+    "back": "Two-thirds of people with chronic-bronchitis symptoms and half of those with physician-diagnosed emphysema or COPD have normal spirometry without airflow obstruction, yet they remain at risk for poor clinical outcomes (p1235).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1235",
+    "page": 1235
+  },
+  {
+    "id": "ch81-study-recall-4",
+    "chapter": "81",
+    "front": "What average number of chronic conditions and filled prescriptions per year characterizes a patient with COPD?",
+    "back": "An average of 3.7 chronic conditions and 35 filled prescriptions per year (p1247).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1247",
+    "page": 1247
+  },
+  {
+    "id": "ch81-study-recall-5",
+    "chapter": "81",
+    "front": "What blood eosinophil thresholds guide adding or withdrawing an inhaled corticosteroid, and what level raises pneumonia risk?",
+    "back": "Hazzard reports benefit from ICS plus LABA when blood eosinophils are at least 300 cells/mL alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are below 100 cells/mL (as well as with older age, frailty, low BMI, or high dose), and the chapter considers ICS withdrawal when counts are below 300 cells/mL, particularly below 100 cells/mL (pp1253–1254; sic — all three units are printed per mL in the prose, whereas Table 81-7 on p1246 uses cells/µL). Current practice (not the book): GOLD expresses these counts in cells/µL (consider initial triple therapy in Group E at ≥300 cells/µL; minimal ICS benefit at <100 cells/µL) — GOLD 2027 report, Figure 3.10.",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-5"
+    ],
+    "fromRecall": true,
+    "answerSource": {
+      "label": "GOLD 2027 report, Figure 3.10",
+      "href": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=82"
+    },
+    "anchor": "p1253",
+    "page": 1253
+  },
+  {
+    "id": "ch81-study-recall-7",
+    "chapter": "81",
+    "front": "What peak inspiratory flow does a dry powder inhaler require, and which handheld device offers an advantage when flow is low?",
+    "back": "Dry powder inhalers (DPIs) require a peak inspiratory flow (PIF) above 45 L/min (giving 10%–40% lung deposition and up to 80% oropharyngeal deposition). A soft-mist inhaler (SMI) requires only a gentle breath and achieves 40% to 60% lung deposition, offering an advantage over DPIs and pMDIs when PIF is low or coordination is poor (p1255).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1255",
+    "page": 1255
+  },
+  {
+    "id": "ch81-study-recall-8",
+    "chapter": "81",
+    "front": "Which cognitive screening cutoffs predict impaired ability to learn inhaler technique?",
+    "back": "A Mini-Mental State Examination (MMSE) score below 24, an Executive Interview (EXIT-25) score of 15 or higher, or inability to draw intersecting pentagons is associated with impaired ability to learn inhaler technique; confirm with observed demonstration and teach-back (p1248, p1255).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1248",
+    "page": 1248
+  },
+  {
+    "id": "ch81-study-recall-9",
+    "chapter": "81",
+    "front": "At what prednisone-equivalent dose does delirium risk rise during a COPD exacerbation, and what shorter course matched a 7–14 day taper?",
+    "back": "Delirium risk rises above 60 mg/day of prednisone-equivalent. A 5-day course of oral prednisone 40 mg/day was noninferior to a conventional 7- to 14-day taper for event resolution and time to next exacerbation, with a shorter hospital stay (p1236, p1261).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1236",
+    "page": 1236
+  },
+  {
+    "id": "ch81-study-recall-10",
+    "chapter": "81",
+    "front": "What are the three most common bacterial pathogens in acute COPD exacerbations?",
+    "back": "Haemophilus influenzae, Moraxella catarrhalis, and Streptococcus pneumoniae (p1259).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1259",
+    "page": 1259
+  },
+  {
+    "id": "ch81-study-recall-11",
+    "chapter": "81",
+    "front": "What PaO₂ and SpO₂ thresholds indicate daily long-term oxygen therapy, and how many hours per day are required for survival benefit?",
+    "back": "Daily long-term oxygen therapy is indicated for a resting PaO₂ of 55 mm Hg (7.3 kPa) or lower or SpO₂ of 88% or lower, or a PaO₂ of 59 mm Hg (7.9 kPa) or lower or SpO₂ of 89% or lower with cor pulmonale/heart failure, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Hazzard prose states more than 16 hours per day (Table 81-11 specifies at least 16 hours per day) improves survival in severe resting hypoxemia (p1256). Current practice (not the book): GOLD 2027 opens with >15 hours/day but cites the REDOX trial (2024) showing 24 hours/day was not superior to 15 hours/day for hospitalization or death at 1 year, supporting at least 15 hours/day (GOLD 2027 report, PDF p98).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1256",
+    "page": 1256
+  },
+  {
+    "id": "ch81-study-recall-12",
+    "chapter": "81",
+    "front": "Which lung-function and emphysema-distribution findings identify patients at high mortality risk from surgical lung volume reduction?",
+    "back": "Hazzard states surgical lung volume reduction should be avoided when FEV₁ or DLCO is below 20% predicted and emphysema is homogeneous because postoperative mortality is higher (p1258). Current practice (not the book): in the National Emphysema Treatment Trial (NETT, 2001), high surgical risk was defined as FEV₁ ≤20% predicted plus either homogeneous emphysema or DLCO ≤20% predicted (30-day mortality 16% vs 0% medical; at 15-year follow-up in 2014, surgical mortality remained higher through 3 years with no overall survival difference, p=0.95, so high early operative mortality still discourages surgery).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1258",
+    "page": 1258
+  },
+  {
+    "id": "ch81-study-recall-13",
+    "chapter": "81",
+    "front": "Which BODE Index score and FEV₁/DLCO thresholds trigger lung transplantation referral consideration?",
+    "back": "Lung transplant referral criteria include a BODE Index score above 5 and both FEV₁ and DLCO below 25% predicted, alongside PaCO₂ above 50 mm Hg (6.7 kPa) or PaO₂ below 60 mm Hg (8.0 kPa), pulmonary hypertension or cor pulmonale, clinical worsening despite optimized therapy including rehabilitation, and ≥1 hospitalization with acute hypercapnia or ≥3 severe exacerbations in the prior year (p1258).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1258",
+    "page": 1258
+  },
+  {
+    "id": "ch81-study-recall-14",
+    "chapter": "81",
+    "front": "How does average life expectancy from diagnosis compare between COPD and heart disease?",
+    "back": "Average life expectancy from diagnosis is 14 years for COPD compared with 21 years for heart disease (p1262).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1262",
+    "page": 1262
+  },
+  {
+    "id": "ch81-study-recall-15",
+    "chapter": "81",
+    "front": "What PaCO₂ thresholds guide acute bilevel ventilation, post-exacerbation home ventilation, and chronic nocturnal noninvasive ventilation in COPD?",
+    "back": "Acute hypercapnic respiratory failure: bilevel positive airway pressure (BPAP) is indicated for acute hypercarbia with respiratory acidosis (PaCO₂ above 45 mm Hg [6.0 kPa] and pH ≤7.35 per Harrison 22e, p2259; Hazzard prints PaCO₂ >45–50 mm Hg without a pH) when no contraindication exists. Post-exacerbation home NIV: persistent hypercarbia (PaCO₂ above 53 mm Hg [7.1 kPa]) within 4 weeks of an acute-on-chronic hypercarbic exacerbation improves time to readmission and 12-month mortality. Chronic nocturnal NPPV: considered for daytime PaCO₂ of 50 mm Hg (6.7 kPa) or higher, sleep hypoventilation >5 continuous minutes despite O₂ ≥2 L/min, or prior hypercarbic failure needing assisted ventilation (p1257).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1257",
+    "page": 1257
+  },
+  {
+    "id": "ch81-study-recall-16",
+    "chapter": "81",
+    "front": "Which local and systemic adverse effects are linked to long-term inhaled corticosteroids, and how do falls and upper gastrointestinal bleeding fit?",
+    "back": "Locally, 60% to 90% deposits in the oropharynx, causing dysphonia, oral or esophageal candidiasis, and allergic contact dermatitis of the mouth, nostrils, and eyes (reduced by rinsing, gargling, and spitting). Systemically, ICS raise pneumonia risk 1.2- to 1.6-fold, cause capillary fragility/bruising, atypical mycobacterial infection, and tracheobronchomalacia, and reduce bone mineral density (doses above 1000 micrograms/day fluticasone-equivalent linked to accelerated bone loss and fractures; consider osteoporosis prevention) and posterior subcapsular cataracts (less clear causality than with systemic steroids). Bone loss and cataract-related visual impairment raise injurious falls indirectly, whereas upper gastrointestinal bleeding is not listed among ICS adverse effects (pp1251, 1253–1254).",
+    "questionIds": [],
+    "recallKeys": [
+      "81s:recall-16"
+    ],
+    "fromRecall": true,
+    "anchor": "p1251",
+    "page": 1251
+  },
+  {
+    "id": "ch97-study-recall-3",
+    "chapter": "97",
+    "front": "What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?",
+    "back": "In Hazzard, triple the usual daily hydrocortisone dose (to about 60 mg total) for 3 days when fever reaches 38.6 °C (101.5 °F) or higher, seek medical evaluation if not significantly better after 3 days, and give 100 mg intramuscular hydrocortisone if oral intake is impossible (p1526, p1531–p1532). Current practice (Endocrine Society, 2016) doubles the dose above 38 °C and triples it above 39 °C until recovery (usually 2 to 3 days).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1526",
+    "page": 1526
+  },
+  {
+    "id": "ch97-study-recall-4",
+    "chapter": "97",
+    "front": "What serum prolactin range defines mild hyperprolactinemia that generally does not need treatment, and what should still be checked?",
+    "back": "Mild hyperprolactinemia is 20 to 50 ng/mL (µg/L); repeat the test after 15 minutes of quiet sitting, check serum TSH to exclude primary hypothyroidism, and review medications and kidney function without needing to stop a suspected drug (p1525, p1528).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1525",
+    "page": 1525
+  },
+  {
+    "id": "ch97-study-recall-7",
+    "chapter": "97",
+    "front": "Which drug interferes with the aldosterone-to-renin ratio, and what washout is used when clinically safe?",
+    "back": "Spironolactone interferes with the aldosterone-to-renin ratio and should be stopped for 4 weeks (Harrison 22e: 4 to 6 weeks) if safe and feasible, while correcting hypokalemia, maintaining liberal sodium intake, and monitoring potassium and blood pressure (p1533).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1533",
+    "page": 1533
+  },
+  {
+    "id": "ch97-study-recall-8",
+    "chapter": "97",
+    "front": "In the Testosterone Trials, what was the baseline testosterone cutoff and the treatment target range?",
+    "back": "Participants had two morning total testosterone levels below 275 ng/dL (9.5 nmol/L) by mass spectrometry, and testosterone was dosed for 1 year to a target range of 500 to 800 ng/dL (17.3 to 27.8 nmol/L) (p1534).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1534",
+    "page": 1534
+  },
+  {
+    "id": "ch97-study-recall-12",
+    "chapter": "97",
+    "front": "What laboratory and skeletal thresholds does Hazzard give for parathyroidectomy, and how do current renal thresholds differ?",
+    "back": "Hazzard lists serum total calcium more than 1 mg/dL (0.25 mmol/L) above the upper limit of normal, DXA T-score below −2.5 at any site (or a vertebral compression fracture regardless of T-score), creatinine clearance below 60 mL/min, radiographic stones or nephrocalcinosis, or 24-hour urine calcium above 400 mg (10 mmol) (p1526, p1538–p1539). The Fifth International Workshop (2022) lowers the 24-hour urine calcium threshold to above 300 mg/day (7.5 mmol) in men or above 250 mg/day (6.25 mmol) in women, uses a T-score of −2.5 or lower, and adds age below 50 years.",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1526",
+    "page": 1526
+  },
+  {
+    "id": "ch97-study-recall-14",
+    "chapter": "97",
+    "front": "What is the safe upper limit of daily vitamin D3 intake per the Institute of Medicine, and above what serum level does early biochemical toxicity appear?",
+    "back": "The Institute of Medicine safe upper limit is 4,000 IU (100 µg) daily; the first indication of overtreatment is hypercalciuria, early biochemical toxicity has been reported above 90 ng/mL (225 nmol/L), and severe toxicity has not occurred until levels exceeded 150 ng/mL (375 nmol/L) (p1540).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1540",
+    "page": 1540
+  },
+  {
+    "id": "ch97-study-recall-15",
+    "chapter": "97",
+    "front": "What is the treatment of choice for Paget disease, and what renal cutoff contraindicates it?",
+    "back": "Zoledronic acid 5 mg intravenously over 15 to 20 minutes (FDA label: at least 15 minutes), often as a single dose sustaining remission for 5 to 6 years or longer; it is contraindicated if creatinine clearance is below 35 mL/min (or in acute renal impairment), and adequate calcium and vitamin D must be given beforehand to prevent hypocalcemia (p1542).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1542",
+    "page": 1542
+  },
+  {
+    "id": "ch97-study-recall-16",
+    "chapter": "97",
+    "front": "Which medications most commonly cause hyperprolactinemia in older adults, and which calcium-channel blocker is specifically implicated?",
+    "back": "Antipsychotics (phenothiazines, haloperidol, and risperidone—most newer atypical antipsychotics are not associated), metoclopramide and domperidone, tricyclic antidepressants (especially clomipramine), verapamil (but not other calcium-channel blockers), opioids, and estrogen products (p1528).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-16"
+    ],
+    "fromRecall": true,
+    "anchor": "p1528",
+    "page": 1528
+  },
+  {
+    "id": "ch97-study-recall-17",
+    "chapter": "97",
+    "front": "How should a 1.2-cm cystic pituitary incidentaloma be evaluated and followed?",
+    "back": "Any pituitary macroincidentaloma of 1 cm or larger—whether solid or cystic—requires full hypopituitarism testing (testosterone, LH, and FSH; free T4 and TSH; and morning cortisol) in addition to endocrinology referral and serial sellar MRI every 1 to 2 years (p1529).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-17"
+    ],
+    "fromRecall": true,
+    "anchor": "p1529",
+    "page": 1529
+  },
+  {
+    "id": "ch97-study-recall-18",
+    "chapter": "97",
+    "front": "Why are older adults simultaneously vulnerable to both hyponatremia and dehydration/hypernatremia?",
+    "back": "Relative ADH excess (normal-to-high basal levels and a greater osmotic response) plus reduced renal free-water excretion from lower GFR predispose to hyponatremia (especially with SIADH drugs such as SSRIs, SNRIs, TCAs, phenothiazines, and carbamazepine), whereas lower renin and aldosterone, a blunted renal concentrating response to ADH, and reduced thirst or water access predispose to dehydration and hypernatremia (p1529–p1530).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-18"
+    ],
+    "fromRecall": true,
+    "anchor": "p1529",
+    "page": 1529
+  },
+  {
+    "id": "ch97-study-recall-19",
+    "chapter": "97",
+    "front": "What is the most common cause of both Cushing syndrome and adrenal insufficiency in older adults, and how is the chronic prednisone >10 mg/day sick-day exemption qualified today?",
+    "back": "Iatrogenic systemic corticosteroid exposure is the commonest cause of Cushing syndrome, and abrupt withdrawal of chronic corticosteroids is the commonest cause of adrenal insufficiency (p1526, p1530–p1531). Hazzard exempts patients on more than 10 mg prednisone daily (or more than 1 mg dexamethasone) from sick-day increases (p1532); under the 2024 ESE/Endocrine Society guideline, that exemption applies only to minor illness with intact oral absorption and hemodynamic stability—moderate or major stress, vomiting, or instability still requires parenteral stress-dose hydrocortisone unless already on 50 mg or more of prednisone (or 6 to 8 mg or more of dexamethasone) daily.",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-19"
+    ],
+    "fromRecall": true,
+    "anchor": "p1526",
+    "page": 1526
+  },
+  {
+    "id": "ch97-study-recall-20",
+    "chapter": "97",
+    "front": "How do Hazzard and the 2023 ESE/ENSAT guideline interpret CT attenuation and size in an adrenal incidentaloma?",
+    "back": "Hazzard states that lipid-rich attenuation below 10 Hounsfield units (HU) excludes malignancy and pheochromocytoma, while masses above 4 cm are more likely malignant (p1532). Under ESE/ENSAT 2023, a homogeneous mass of 10 HU or less on unenhanced CT is benign and needs no further imaging regardless of size; carcinoma and pheochromocytoma almost always exceed 20 HU; surgery is usually chosen only for masses above 4 cm that are inhomogeneous or above 20 HU; and every non-frail patient gets a 1-mg overnight dexamethasone suppression test (normal suppression ≤1.8 µg/dL [50 nmol/L]).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-20"
+    ],
+    "fromRecall": true,
+    "anchor": "p1532",
+    "page": 1532
+  },
+  {
+    "id": "ch97-study-recall-21",
+    "chapter": "97",
+    "front": "What are the absolute contraindications to testosterone therapy, the two hematocrit thresholds, and the PSA monitoring age cutoff?",
+    "back": "Active prostate cancer and active breast cancer are absolute contraindications (p1534). Baseline hematocrit above 50% is a pre-treatment caution threshold, whereas hematocrit above 54% during treatment requires reducing or stopping testosterone and evaluating for hypoxia such as obstructive sleep apnea (p1534–p1536). Routine PSA and DRE monitoring is not recommended in men aged 70 years or older or with life expectancy below 10 years (p1536). In February 2025, following TRAVERSE, the FDA removed the MACE boxed warning and required class-wide warnings about increased blood pressure.",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-21"
+    ],
+    "fromRecall": true,
+    "anchor": "p1534",
+    "page": 1534
+  },
+  {
+    "id": "ch97-study-recall-22",
+    "chapter": "97",
+    "front": "How does intact PTH sort hypercalcemia, and what three printed textbook errors appear in Hazzard's calcium section?",
+    "back": "A high or inappropriately high-normal PTH identifies PTH-dependent hypercalcemia (primary hyperparathyroidism commonly; tertiary hyperparathyroidism, lithium, familial hypocalciuric hypercalcemia, or ectopic PTH uncommonly), whereas a low PTH indicates PTH-independent hypercalcemia (malignancy first in hospitalized patients—such as multiple myeloma, PTH-related peptide tumors, or lymphoma—as well as thiazides, milk-alkali syndrome, or granulomatous disease) (p1536, p1538). The three printed errors are: PTH increases (not decreases) urinary phosphate excretion (p1536), corrected calcium requires albumin in g/dL (not g/L) (p1538), and renal 1α-hydroxylase is induced by PTH and low phosphate (not high phosphate) (p1539).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-22"
+    ],
+    "fromRecall": true,
+    "anchor": "p1536",
+    "page": 1536
+  },
+  {
+    "id": "ch97-study-recall-23",
+    "chapter": "97",
+    "front": "Which bones are most commonly involved in Paget disease, what pain pattern characterizes it, and what should be checked if alkaline phosphatase is normal?",
+    "back": "The commonest sites are the pelvis (70%), lumbar spine and proximal femur (50%), skull (40%), and proximal tibia and humerus (30%) (p1541). Constant aching bone pain or periarticular joint pain worse with weight-bearing and at night develops in 40% of patients (p1541). Alkaline phosphatase is elevated in 90%, but may be normal in monostotic disease (or confounded by liver disease), in which case bone-specific alkaline phosphatase or procollagen type 1 N-terminal propeptide (P1NP) can confirm and monitor activity (p1542).",
+    "questionIds": [],
+    "recallKeys": [
+      "97s:recall-23"
+    ],
+    "fromRecall": true,
+    "anchor": "p1541",
+    "page": 1541
+  },
+  {
+    "id": "ch31-study-1",
+    "chapter": "31",
+    "front": "What is the prevalence of dysphagia in community-dwelling older adults compared with those in institutions?",
+    "back": "Rates are near 15% in community-dwelling, more independent older adults and upward of 40% among people living in institutional settings such as assisted living and nursing homes (p437).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p437",
+    "page": 437
+  },
+  {
+    "id": "ch31-study-2",
+    "chapter": "31",
+    "front": "How does the chapter define aspiration and silent aspiration?",
+    "back": "Aspiration is entry of material into the airway below the level of the true vocal folds. Silent aspiration is entry below the vocal folds without overt symptoms such as coughing or throat clearing (p438).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p438",
+    "page": 438
+  },
+  {
+    "id": "ch31-study-3",
+    "chapter": "31",
+    "front": "Which of the three levels of sphincteric airway closure is the last line of defense against aspiration?",
+    "back": "The three levels are the aryepiglottic folds, the false vocal folds, and the true vocal folds; closure of the true vocal folds, the lowest sphincter, is the last line of defense (p440).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p440",
+    "page": 440
+  },
+  {
+    "id": "ch31-study-4",
+    "chapter": "31",
+    "front": "Which four criteria must be met for the upper esophageal sphincter to open normally?",
+    "back": "Relaxation of muscle tone, compliant tissue, traction from sufficient hyolaryngeal excursion, and pulsion from the bolus; normally the upper esophageal sphincter relaxes and opens before the bolus reaches the hypopharynx (p441).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p441",
+    "page": 441
+  },
+  {
+    "id": "ch31-study-5",
+    "chapter": "31",
+    "front": "Which factors are important risks for aspiration?",
+    "back": "Altered attention during feeding (for example, delirium), altered oropharyngeal sensory discrimination, feeding problems, mechanical ventilation, and feeding-tube placement; gastroesophageal and intraesophageal reflux also predispose to micro- or macroaspiration (p444).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p444",
+    "page": 444
+  },
+  {
+    "id": "ch31-study-6",
+    "chapter": "31",
+    "front": "By which four mechanisms do medications contribute to dysphagia?",
+    "back": "Xerostomia (anticholinergic drugs; antihypertensives such as diuretics and calcium channel blockers by other mechanisms), reduced esophageal and/or laryngeal peristalsis (dihydropyridine calcium channel blockers, nitrates), delayed neuromuscular responses (delirium-promoting drugs, antipsychotics), and esophageal injury and/or inflammation (lower esophageal sphincter relaxants, large pills) (p446).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p446",
+    "page": 446
+  },
+  {
+    "id": "ch31-study-7",
+    "chapter": "31",
+    "front": "How do food consistency and timing distinguish mechanical from neuromuscular esophageal dysphagia, and which antibody test comes first when fatigable chewing and diplopia are present?",
+    "back": "Difficulty with solid food only suggests mechanical obstruction (intermittent: lower esophageal ring; progressive: peptic stricture or carcinoma), whereas difficulty with both solids and liquids points to a neuromuscular or dysmotility disorder (p446–447). Fatigable chewing (especially meat) with diplopia or ptosis points to myasthenia gravis; order serum anti-acetylcholine receptor (AChR) antibodies first (positive in about 85% of generalized and 50% of ocular disease; Harrison 22e, pp3626–3627).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p446",
+    "page": 446
+  },
+  {
+    "id": "ch31-study-8",
+    "chapter": "31",
+    "front": "Why can a bedside (noninstrumental) swallow assessment not rule out aspiration in an older patient?",
+    "back": "Because of possible silent aspiration from decreased cognition or diminished sensation, coughing and throat clearing may be absent; an instrumental assessment (videofluoroscopy or fiberoptic endoscopic evaluation of swallowing) is often needed to rule out aspiration with acceptable confidence and define the underlying movement disorder (p448).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p448",
+    "page": 448
+  },
+  {
+    "id": "ch31-study-9",
+    "chapter": "31",
+    "front": "What is the main visual limitation of fiberoptic endoscopic evaluation of swallowing (FEES), and what are its advantages?",
+    "back": "The pharyngeal swallow itself is whited out (visually obliterated) by anatomic constriction during swallowing. Advantages include portability (long-term care, bariatric, or unstable patients), repeatability, use of real food and fluid, and potential as a biofeedback tool (p449).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p449",
+    "page": 449
+  },
+  {
+    "id": "ch31-study-10",
+    "chapter": "31",
+    "front": "Which head posture helps a patient with hemiparesis, and what does a 45-degree chin tuck do?",
+    "back": "A head turn toward the hemiparetic (weaker) side closes off that side and routes the bolus through the stronger pharyngeal channel. A 45-degree chin tuck slows bolus passage so pharyngeal and airway-protection events initiate before bolus arrival when oral and pharyngeal phases are uncoupled (p449).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p449",
+    "page": 449
+  },
+  {
+    "id": "ch31-study-11",
+    "chapter": "31",
+    "front": "In patients with Parkinson disease or dementia, how did honey-thick liquids, nectar-thick liquids, and chin-down posture compare?",
+    "back": "Immediately on videofluoroscopy, thin-liquid aspiration was eliminated most often with honey-thick liquids, ahead of nectar-thick liquids and chin-down posture; however, over 3 months pneumonia incidence did not differ significantly between chin-down posture and thickened liquids (9.8% vs 11.6%; the chapter's \"equally effective\" overstates the trial, which had no untreated control), and thickened liquids brought more dehydration (6% vs 2%) (p450; Robbins et al., 2008).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p450",
+    "page": 450
+  },
+  {
+    "id": "ch31-study-12",
+    "chapter": "31",
+    "front": "How are drink and food textures named today instead of \"nectar-thick\" and \"honey-thick\"?",
+    "back": "By the International Dysphagia Diet Standardisation Initiative (IDDSI) framework: one continuum of 8 levels (0–7), with drinks at levels 0–4 and foods at levels 3–7 (liquidized, pureed, minced and moist, soft and bite-sized, regular); Israel's Ministry of Health adopted this terminology in 2021 (compare Hazzard p450; Cichero et al., 2017; Israel Ministry of Health, 09.05.2021).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p450",
+    "page": 450
+  },
+  {
+    "id": "ch31-study-13",
+    "chapter": "31",
+    "front": "Which three rehabilitative swallowing exercise protocols have efficacy data in older adults, and how long does each run?",
+    "back": "Systematic tongue strengthening (8 weeks), expiratory muscle strength training (5 weeks), and an isotonic/isometric supine neck head-lift exercise with the shoulders flat (6 weeks) (p450).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p450",
+    "page": 450
+  },
+  {
+    "id": "ch31-study-14",
+    "chapter": "31",
+    "front": "Why does oral hygiene matter in a patient with dysphagia, and what does the chapter advise?",
+    "back": "Poor oral hygiene is a risk factor for pneumonia, and aspirated saliva—with or without food or fluid—raises infection risk even with a pureed diet or feeding tube. Encourage oral hygiene several times a day, periodic dental examinations, saliva substitutes, and alcohol-free mouth-care products (p451).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p451",
+    "page": 451
+  },
+  {
+    "id": "ch31-study-15",
+    "chapter": "31",
+    "front": "What risks do nasogastric and gastrostomy tubes carry, and what does the evidence show in advanced dementia?",
+    "back": "Nasogastric tubes can cause agitation, nasal irritation, and sinus infection; gastrostomy tubes can cause cellulitis, fasciitis, and bacteremia; both increase diarrhea and pressure ulcers with slower healing and do not prevent aspiration of saliva or reflux. There is no evidence that feeding tubes prolong survival in dementia with dysphagia; the American Geriatrics Society recommends careful hand feeding instead (p444, p451; AGS 2013/2014).",
+    "questionIds": [],
+    "recallKeys": [
+      "31s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p444",
+    "page": 444
+  },
+  {
+    "id": "ch80-study-1",
+    "chapter": "80",
+    "front": "How does the extracellular matrix of the lung change with aging, and what is the consequence?",
+    "back": "It comes to contain less elastin and more collagen, a more rigid molecule, leaving lung tissue stiff and less able to return to its natural shape, so elastic recoil falls (p1230).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1230",
+    "page": 1230
+  },
+  {
+    "id": "ch80-study-2",
+    "chapter": "80",
+    "front": "What happens to airway cilia as the lungs age?",
+    "back": "The cilia have reduced movement, leading to reduced clearance of mucus, debris, and pathogens. Although the chapter mentions alveoli and bronchi, motile cilia line the conducting airways, not the alveoli (p1230; Harrison 22e, p1532).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1230",
+    "page": 1230
+  },
+  {
+    "id": "ch80-study-3",
+    "chapter": "80",
+    "front": "How do T-cell populations change with aging, and what does this mean for the response to a new infection?",
+    "back": "Memory T cells accumulate from past exposures while the pool of naive T cells declines, producing immune senescence with less capacity to respond to new antigens; the result is a stronger innate response, more inflammation and oxidative stress, and reduced antigen clearance (p1230).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1230",
+    "page": 1230
+  },
+  {
+    "id": "ch80-study-4",
+    "chapter": "80",
+    "front": "What does a persistent senescence-associated secretory phenotype (SASP) do in the aging lung?",
+    "back": "An initial SASP may be immunosuppressive and support wound healing, whereas a persistent SASP drives chronic inflammation and profibrotic processes. Senescent cells themselves show arrested proliferation and decreased apoptosis (p1229–1230).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1229",
+    "page": 1229
+  },
+  {
+    "id": "ch80-study-5",
+    "chapter": "80",
+    "front": "What happens to forced expiratory volume in 1 second (FEV1), forced vital capacity (FVC), and their ratio with aging?",
+    "back": "FEV1 declines (from bronchial thickening and hyperplasia, higher airway smooth-muscle tone, and diaphragmatic weakness); FVC also declines, but less than FEV1, so the FEV1/FVC ratio drops and aging lungs develop progressive airflow obstruction (p1231).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1231",
+    "page": 1231
+  },
+  {
+    "id": "ch80-study-6",
+    "chapter": "80",
+    "front": "Why is forced vital capacity (FVC) reduced in the aging lung, apart from diaphragm weakness?",
+    "back": "Loss of lung elasticity allows small airways to close earlier and leaves more air trapped in the lung at the end of maximum exhalation (higher residual volume), shrinking the vital capacity available for the FVC maneuver (p1231).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1231",
+    "page": 1231
+  },
+  {
+    "id": "ch80-study-7",
+    "chapter": "80",
+    "front": "What happens to total lung capacity (TLC) with aging, and why?",
+    "back": "TLC remains relatively constant: weaker inward lung recoil tends to raise it, while a smaller, stiffer chest wall (loss of vertebral height and calcified rib-joint articulations) tends to lower it, and the two offset each other (p1231; note that Chapter 81, p1237–1238 lists decreased or unchanged TLC).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1237",
+    "page": 1237,
+    "readChapter": "81"
+  },
+  {
+    "id": "ch80-study-8",
+    "chapter": "80",
+    "front": "What happens to diffusing capacity for carbon monoxide (DLCO) with aging, and what are the two mechanisms?",
+    "back": "DLCO declines because of capillary destruction (fewer small vessels for oxygen uptake) and ventilation–perfusion mismatch (reduced elasticity lets gravity stretch the apices so more air goes to the top while blood flow is greatest at the bases) (p1231).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1231",
+    "page": 1231
+  },
+  {
+    "id": "ch80-study-9",
+    "chapter": "80",
+    "front": "How does idiopathic pulmonary fibrosis (IPF) typically present, and what do pulmonary function tests and computed tomography (CT) show?",
+    "back": "Gradual, insidious progressive exertional dyspnea (often diagnosed late) with cough, fine bibasal crackles, and in advanced disease hypoxemia with possible cyanosis or clubbing; pulmonary function tests usually show reduced TLC and reduced DLCO, and chest CT shows a usual interstitial pneumonia pattern with subpleural basal reticulation, honeycombing, and traction bronchiectasis (p1231–1232).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1231",
+    "page": 1231
+  },
+  {
+    "id": "ch80-study-10",
+    "chapter": "80",
+    "front": "What is the mainstay of drug treatment for idiopathic pulmonary fibrosis (IPF), and what does it achieve?",
+    "back": "The antifibrotics nintedanib and pirfenidone, not chronic steroids or other immunosuppressants; they slow the progression of restriction on lung-function testing but do not reverse existing scarring, so symptoms and quality of life may not improve immediately (p1231).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1231",
+    "page": 1231
+  },
+  {
+    "id": "ch80-study-11",
+    "chapter": "80",
+    "front": "What are the main side effects of antifibrotic drugs for idiopathic pulmonary fibrosis?",
+    "back": "Significant gastrointestinal side effects, including nausea and diarrhea (diarrhea especially with nintedanib, nausea and rash/photosensitivity with pirfenidone); discontinuation for intolerance is not uncommon, so initiation and continuation are individualized (p1231).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1231",
+    "page": 1231
+  },
+  {
+    "id": "ch80-study-12",
+    "chapter": "80",
+    "front": "Which pneumococcal vaccines does the chapter name for older patients, and what replaced them in current practice?",
+    "back": "The chapter names the 13-valent and 23-valent pneumococcal vaccines (p1232). Current practice is a single dose of PCV20 or PCV21 (or PCV15 followed at least 1 year later by PPSV23) from age 50 (ACIP, 2025), and in Israel PCV20 replaced PCV13 from February 2025.",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1232",
+    "page": 1232
+  },
+  {
+    "id": "ch80-study-13",
+    "chapter": "80",
+    "front": "Which two lung-function trajectories can cross the threshold for symptoms in older adults?",
+    "back": "A reduced early-adult peak (from impaired childhood lung development) or an accelerated decline after accumulated insults and lung disease; either can lead to dyspnea, reduced exercise capacity, and eventually death (p1229–1230).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1229",
+    "page": 1229
+  },
+  {
+    "id": "ch80-study-14",
+    "chapter": "80",
+    "front": "Why are older adults with COVID-19 particularly vulnerable to respiratory failure, disseminated intravascular coagulation, and multiorgan failure?",
+    "back": "Weaker adaptive viral clearance (relatively fewer T and B cells and poorer antigen-specific responses) combines with an excessive proinflammatory innate immune response, driving diffuse alveolar damage, acute respiratory distress syndrome, disseminated intravascular coagulation, and multiorgan failure (p1231–1232).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1231",
+    "page": 1231
+  },
+  {
+    "id": "ch80-study-15",
+    "chapter": "80",
+    "front": "Which non-pharmacologic measures and rehabilitation steps protect the aging lung?",
+    "back": "Avoid tobacco and air pollution, maintain an ideal body weight (especially less abdominal fat to ease diaphragm work), manage cardiovascular disease and heart failure, treat osteoporosis to prevent vertebral fractures that shrink the thorax, give oxygen if hypoxic, and consider cardiac and pulmonary rehabilitation after acute illness in chronic cardiopulmonary disease (p1229, p1232–1233).",
+    "questionIds": [],
+    "recallKeys": [
+      "80s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1229",
+    "page": 1229
+  },
+  {
+    "id": "ch79-study-1",
+    "chapter": "79",
+    "front": "On what number of readings should the diagnosis of hypertension in an older person be based?",
+    "back": "On the average of a minimum of nine blood pressure readings obtained on three separate office visits, or derived from 24-hour ambulatory or home blood pressure monitoring; hypertension should never be diagnosed on a single reading (p1219, p1222).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1219",
+    "page": 1219
+  },
+  {
+    "id": "ch79-study-2",
+    "chapter": "79",
+    "front": "In the blood pressure categories, what readings define stage 1 and stage 2 hypertension?",
+    "back": "Stage 1: systolic 130 to 139 mm Hg or diastolic 80 to 89 mm Hg; stage 2: systolic 140 mm Hg or more or diastolic 90 mm Hg or more; if systolic and diastolic values fall into different categories, the higher category applies (p1221).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1221",
+    "page": 1221
+  },
+  {
+    "id": "ch79-study-3",
+    "chapter": "79",
+    "front": "How is orthostatic (postural) hypotension defined, and how does the chapter's definition differ?",
+    "back": "The consensus definition is a sustained fall of 20 mm Hg or more systolic or 10 mm Hg or more diastolic within 3 minutes of standing (Harrison 22e, p159; AHA scientific statement, 2024); Chapter 79 uses the systolic drop of 20 mm Hg or more alone within the first several minutes of standing (p1222).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1222",
+    "page": 1222
+  },
+  {
+    "id": "ch79-study-4",
+    "chapter": "79",
+    "front": "Which older hypertensive patients merit careful evaluation for a renovascular cause?",
+    "back": "More than 90% of older hypertensive patients have essential hypertension, predominantly systolic; those who present with primarily diastolic hypertension, especially of relatively abrupt onset, merit evaluation focused on a renovascular cause (p1222).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1222",
+    "page": 1222
+  },
+  {
+    "id": "ch79-study-5",
+    "chapter": "79",
+    "front": "In SPRINT participants aged 75 and older, what did intensive systolic treatment (below 120 mm Hg) achieve compared with standard treatment (below 140 mm Hg)?",
+    "back": "A 34% reduction in the primary composite cardiovascular outcome (number needed to treat 27) and a 33% reduction in all-cause mortality (number needed to treat 41) at 3.14 years; benefit persisted in the most frail subgroup and those with slow gait, with no difference in serious adverse events including injurious falls or self-rated quality of life (p1223).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1223",
+    "page": 1223
+  },
+  {
+    "id": "ch79-study-6",
+    "chapter": "79",
+    "front": "In SPRINT-MIND, did intensive blood pressure treatment significantly reduce probable dementia or mild cognitive impairment?",
+    "back": "The 17% reduction in adjudicated probable dementia did not reach statistical significance (nor in 2025 extended follow-up, HR 0.86), whereas mild cognitive impairment fell significantly by 19% (P = 0.01) and the composite of mild cognitive impairment or dementia fell by 15% (P = 0.02) (p1223). Current practice: the 2025 CRHCP trial significantly reduced all-cause dementia by 15% with a 22 mm Hg SBP reduction.",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1223",
+    "page": 1223
+  },
+  {
+    "id": "ch79-study-7",
+    "chapter": "79",
+    "front": "What should you do if a patient's seated systolic pressure cannot be lowered below 130 mm Hg without causing postural hypotension?",
+    "back": "Consider modifying the target to focus on the patient's standing blood pressure; postural hypotension is the commonest adverse effect shared by all antihypertensives and may present atypically as generalized weakness or fatigue rather than light-headedness (p1223).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1223",
+    "page": 1223
+  },
+  {
+    "id": "ch79-study-8",
+    "chapter": "79",
+    "front": "What is the recommended first step for stage 1 hypertension in a patient without diabetes, and which drug is most commonly recommended if it fails?",
+    "back": "A 6-month lifestyle modification trial (weight loss, aerobic exercise, sodium restriction); if it fails to bring systolic pressure below 130 mm Hg, a low-dose thiazide-type diuretic (typically chlorthalidone), started at half the usual dose, is the most commonly recommended initial medication (pp1224–1225). Current practice (2025 AHA/ACC): start medication immediately if clinical CVD, prior stroke, diabetes, CKD, or PREVENT 10-year risk ≥7.5%, and try lifestyle for 3–6 months only in lower-risk adults.",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1224",
+    "page": 1224
+  },
+  {
+    "id": "ch79-study-9",
+    "chapter": "79",
+    "front": "How should drug treatment be started in stage 2 hypertension?",
+    "back": "Because stage 2 hypertension will almost certainly require at least two drugs, two antihypertensives should be started at the outset—most often a thiazide-type diuretic plus a second agent chosen by compelling indication or synergy (such as an ACE inhibitor)—at reduced starting doses titrated gradually (p1225). Current practice: 2025 AHA/ACC prefers a single-pill combination; 2024 ESC allows initial monotherapy at age ≥85, with frailty, or with symptomatic orthostatic hypotension.",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1225",
+    "page": 1225
+  },
+  {
+    "id": "ch79-study-10",
+    "chapter": "79",
+    "front": "When are beta-blockers appropriate for an older patient with hypertension?",
+    "back": "Not as first-line monotherapy for uncomplicated hypertension at age 60 or older; they are reserved for a compelling indication—secondary prevention after prior myocardial infarction, coronary artery disease, or selected patients with systolic dysfunction (pp1225–1226). Current practice: reassess post-MI β-blockers after 1 year if LVEF ≥50% (REDUCE-AMI 2024 showed no benefit when LVEF ≥50%, whereas Rossello 2025 showed benefit in LVEF 40%–49%).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1225",
+    "page": 1225
+  },
+  {
+    "id": "ch79-study-11",
+    "chapter": "79",
+    "front": "Did switching from hydrochlorothiazide to chlorthalidone improve outcomes in older veterans?",
+    "back": "No: although chlorthalidone has greater potency and a longer half-life (p1225), in the Diuretic Comparison Project (13,523 veterans aged 65 or older), switching from hydrochlorothiazide to chlorthalidone gave no fewer major cardiovascular events (HR 1.04) and more hypokalemia (6.0% vs 4.4%, P < 0.001) (Ishani et al., NEJM 2022).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1225",
+    "page": 1225
+  },
+  {
+    "id": "ch79-study-12",
+    "chapter": "79",
+    "front": "What bone-related advantage do thiazide-type diuretics have, and which conditions argue against their use or need monitoring?",
+    "back": "Thiazides reduce urinary calcium excretion and improve bone mineral density (so osteoporosis is not a contraindication); hyponatremia and gout are the listed situations recommending against use or requiring monitoring, with hypokalemia and urinary frequency as key disadvantages (p1226).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1226",
+    "page": 1226
+  },
+  {
+    "id": "ch79-study-13",
+    "chapter": "79",
+    "front": "What event reductions are associated with a 10 mm Hg systolic and 5 mm Hg diastolic fall at age 65, and what share of older hypertensive adults are salt-sensitive?",
+    "back": "A 10/5 mm Hg reduction at age 65 is associated with up to 25% fewer myocardial infarctions, 40% fewer strokes, 50% less heart failure, and 10% to 20% lower overall mortality (p1219). Up to two-thirds of older hypertensive adults are salt-sensitive (mean arterial pressure rise ≥5 mm Hg on high vs low sodium) (p1221).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1219",
+    "page": 1219
+  },
+  {
+    "id": "ch79-study-14",
+    "chapter": "79",
+    "front": "In Chen et al. (2022, corrected), how long does intensive blood pressure lowering take to prevent 1 major cardiovascular event per 200 and per 100 older adults?",
+    "back": "Across 6 trials (27,414 adults aged ≥60, MACE HR 0.79), preventing 1 event per 500 took 9.1 months, 1 per 200 took 19.1 months, and 1 per 100 took 34.4 months (roughly 3 years; corrected July 5, 2022)—supporting consideration when life expectancy exceeds 3 years and caution when it is under 1 year (Chen et al., JAMA Intern Med 2022; related teaching p1223).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1223",
+    "page": 1223
+  },
+  {
+    "id": "ch79-study-15",
+    "chapter": "79",
+    "front": "Why are alpha-1 blockers avoided as routine monotherapy, and which class-level adverse effects are lumped imprecisely in the book's drug comparison?",
+    "back": "In ALLHAT, doxazosin monotherapy caused postural hypotension and doubled heart-failure hospitalization (relative risk 2.04) compared with chlorthalidone, so α1-blockers are used alone only in men with benign prostatic hypertrophy symptoms or in combination (p1226). In the chapter's drug summary, cough is an ACE-inhibitor (not ARB) effect, while peripheral edema (~10%) belongs to dihydropyridine CCBs and bradycardia, heart block, and constipation to verapamil and diltiazem (p1226; Harrison 22e, pp2143–2145).",
+    "questionIds": [],
+    "recallKeys": [
+      "79s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1226",
+    "page": 1226
   }
 ]

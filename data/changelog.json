@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v536",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages (v2 format), Key numbers, and full Cram panels updated for Chapters 81 (COPD), 97 (Non-Thyroid Endocrine), 80 (Respiratory Aging and IPF), 79 (Hypertension), and 31 (Disorders of Swallowing)"
+      ]
+    },
+    {
       "version": "v535",
       "date": "2026-12-08",
       "changes": [
