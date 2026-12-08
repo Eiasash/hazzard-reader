@@ -2,10 +2,24 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v539",
+      "version": "v541",
       "date": "2026-12-08",
       "changes": [
         "Study pages (v2), full Cram panels, and practice explanations: Age-Friendly Care, Geriatrics Around the World, The Patient Perspective, Surgical Quality and Outcomes, and Managing the Care of Patients with Multiple Chronic Conditions"
+      ]
+    },
+    {
+      "version": "v540",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Anesthesia, Oral Health, General Topics in Geriatric Psychiatry, and Assessment of Decisional Capacity and Competencies"
+      ]
+    },
+    {
+      "version": "v539",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages, Quick revision, and Key numbers updated to the v2 format: Diabetes Mellitus, Medication Prescribing and De-Prescribing, Heart Failure, Decision Making and Advance Care Planning, and Community-Based Long-Term Services and Support"
       ]
     },
     {
