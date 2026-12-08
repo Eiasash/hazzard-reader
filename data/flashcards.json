@@ -10471,19 +10471,6 @@
     "page": 689
   },
   {
-    "id": "ch55-study-recall-7",
-    "chapter": "55",
-    "front": "What is the MIRE (monochromatic infrared energy) protocol, and how did sensation after treatment compare with placebo?",
-    "back": "The protocol uses 890-nm near-infrared light pads for 30-minute sessions, 3 times a week, for 12 treatments total; although studies are conflicting, the majority show MIRE is no more effective than placebo in improving sensation (p826).",
-    "questionIds": [],
-    "recallKeys": [
-      "55s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p826",
-    "page": 826
-  },
-  {
     "id": "ch58-study-recall-3",
     "chapter": "58",
     "front": "What are the CAM (Confusion Assessment Method)'s sensitivity and specificity?",
@@ -23068,6 +23055,201 @@
     "fromRecall": true,
     "anchor": "p715",
     "page": 715
+  },
+  {
+    "id": "ch55-study-recall-1",
+    "chapter": "55",
+    "front": "How does the WHO ICF (2001) model differ from Nagi's 1960s disablement model?",
+    "back": "Nagi's model traces a linear progression (active pathology → impairment → functional limitation → disability), whereas the WHO ICF (2001) uses a dynamic biopsychosocial framework linking health conditions and contextual factors (environmental and personal) across three domains: body functions and structures, activities, and participation (p818–819).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p818",
+    "page": 818
+  },
+  {
+    "id": "ch55-study-recall-2",
+    "chapter": "55",
+    "front": "Which brief office screening maneuver evaluates lower-extremity strength for ambulation and stair climbing, and what does the Life-Space Assessment add?",
+    "back": "Timed rise to standing five times tests lower-extremity strength relevant to ambulation and stair climbing; the UAB Life-Space Assessment captures actual home and community mobility over the prior 4 weeks, uncovering emotional or socioeconomic barriers beyond physical task ability (p820–821).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p820",
+    "page": 820
+  },
+  {
+    "id": "ch55-study-recall-3",
+    "chapter": "55",
+    "front": "How do the Barthel Index and FIM differ in what they measure, and why must discharge planners inspect individual FIM items?",
+    "back": "The Barthel Index (10 items, 0–100) rates what a patient \"can do,\" whereas FIM (18 items = 13 motor + 5 cognitive, 1 to 7) measures \"burden of care\" (assistance required); reading individual items prevents misjudging a patient with high mobility (level 6) but low problem solving (2) or memory (3) who still needs safety supervision (p820; Ch 50 p743; FIM note).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p820",
+    "page": 820
+  },
+  {
+    "id": "ch55-study-recall-4",
+    "chapter": "55",
+    "front": "Which acute medical conditions may delay referral to rehabilitation, and does cognitive impairment alone exclude a patient?",
+    "back": "Rehabilitation may need to wait until delirium/altered consciousness, hemodynamic instability, occult fracture or bony metastasis, acute infections, acute skin or joint infection, acute inflammatory disease, or acute orthopedic instability resolve; cognitive impairment alone does not exclude rehabilitation, though goals may be more limited and rely on existing skills without carryover (p821).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p821",
+    "page": 821
+  },
+  {
+    "id": "ch55-study-recall-5",
+    "chapter": "55",
+    "front": "What are the optimal resistance and aerobic exercise prescriptions for older adults, and how should beginners start?",
+    "back": "Optimal strength loading is 60% to 80% of maximal lifting ability (older beginners start around 40%–50%); aerobic capacity training is at least 20 minutes at 50% to 80% of VO2max, three to five times per week (beginners start with 5 to 10 minutes; multiple 10-minute bouts match one 30-minute session) (p824).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p824",
+    "page": 824
+  },
+  {
+    "id": "ch55-study-recall-6",
+    "chapter": "55",
+    "front": "What knee and shoulder range-of-motion thresholds are required for reciprocal stairs and overhead reach, and what are key contraindications to ultrasound, cryotherapy, and TENS?",
+    "back": "Reciprocal stairs require at least 90 degrees of knee flexion and overhead reach requires 120 to 150 degrees of shoulder flexion/abduction (p825). Avoid ultrasound near brain, eyes, reproductive organs, pacemakers, or arthroplasties; avoid cryotherapy in arterial insufficiency, impaired sensation, cold hypersensitivity, or Raynaud disease; avoid TENS in impaired sensation/cognition or with pacemakers/implanted defibrillators; keep a cool pool <32.2 °C (90 °F) for heat intolerance (p826).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p825",
+    "page": 825
+  },
+  {
+    "id": "ch55-study-recall-7",
+    "chapter": "55",
+    "front": "What is the MIRE (monochromatic infrared energy) protocol, and how did sensation after treatment compare with placebo?",
+    "back": "The protocol uses 890-nm near-infrared light pads for 30-minute sessions, 3 times a week, for 12 treatments total; although studies are conflicting, the majority show MIRE is no more effective than placebo in improving sensation (p826).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p826",
+    "page": 826
+  },
+  {
+    "id": "ch55-study-recall-8",
+    "chapter": "55",
+    "front": "How is a cane fitted and held, what happens if held on the involved side, and what is the stair sequence?",
+    "back": "Fit the handle at wrist level with the arm fully extended and hold it in the hand opposite the involved leg, advancing cane and involved leg together; holding it on the same side acts as a brace, causing an abnormal gait and limiting hip/knee ROM. On stairs go \"up with the good, down with the bad\"—uninvolved leg first going up, cane plus involved leg first going down (p827).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p827",
+    "page": 827
+  },
+  {
+    "id": "ch55-study-recall-9",
+    "chapter": "55",
+    "front": "Match the clinical scenario to the best walker: unilateral amputee before prosthesis, Parkinson disease with freezing, and pulmonary fibrosis with exertional dyspnea.",
+    "back": "Use a standard 4-point \"pick-up\" walker for non-weight-bearing before prosthesis fitting; a two-wheeled rolling walker for Parkinson disease (smoother gait, more stable than four wheels); and a four-wheeled rollator for exertional dyspnea because it provides a resting seat and handles outdoor terrain (requires hand-brake coordination) (p827–828).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p827",
+    "page": 827
+  },
+  {
+    "id": "ch55-study-recall-10",
+    "chapter": "55",
+    "front": "Why are fixed wheelchair footrests discouraged, and which patients may benefit from a power wheelchair versus a scooter?",
+    "back": "Fixed footrests are not recommended because they can contribute to falls (use removable armrests and footrests for safer transfers); a power wheelchair does not require intact upper extremities (high-level spinal cord injury, MS, ALS, multiple amputations) but needs safe cognition, whereas a scooter requires upper-extremity control (significant cardiopulmonary disease) (p827–828).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p827",
+    "page": 827
+  },
+  {
+    "id": "ch55-study-recall-11",
+    "chapter": "55",
+    "front": "What stability period is required before exercise in heart failure, and what outcomes does cardiac rehabilitation achieve in heart failure trials?",
+    "back": "Patients must be clinically stable with controlled fluid status for at least 3 to 4 weeks first; trials show 15% to 30% higher peak VO2, 15% to 50% improvements in dyspnea, ADLs, anxiety, depression, and well-being (quality of life by 2 months), a 28% drop in total mortality and hospitalization, and a 29% drop in death rate (p830).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p830",
+    "page": 830
+  },
+  {
+    "id": "ch55-study-recall-12",
+    "chapter": "55",
+    "front": "How does Hazzard's PAD claudication exercise prescription compare with the 2024 ACC/AHA PAD guideline, and how common is phantom limb pain after lower-extremity amputation?",
+    "back": "Hazzard advises intermittent walking to pain onset for at least 6 months (treadmill > strength training), whereas the 2024 ACC/AHA guideline recommends supervised walking to moderate-to-maximum claudication alternating with rest for ≥30–45 minutes/session, ≥3×/week for ≥12 weeks (p830). Phantom limb pain affects 60% to 80% of lower-extremity amputees, and is disabling in ~10% of those affected (p830).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p830",
+    "page": 830
+  },
+  {
+    "id": "ch55-study-recall-13",
+    "chapter": "55",
+    "front": "When can stroke rehabilitation start, what is the denominator for silent aspiration, and how is hemiplegic shoulder pain treated (including what to avoid in 2026 guidance)?",
+    "back": "Start as early as 24 to 48 hours once medically stable; silent aspiration occurs in up to one-third of patients with dysphagia (not all stroke survivors); hemiplegic shoulder pain (34% to 84%) is treated with proper positioning to avoid subluxation and early ROM (plus electrical stimulation evidence up to 6 months), and AHA/ASA 2026 recommends against overhead pulley exercises due to harm (p831).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p831",
+    "page": 831
+  },
+  {
+    "id": "ch55-study-recall-14",
+    "chapter": "55",
+    "front": "How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?",
+    "back": "ACA stroke affects the contralateral distal leg > arm with abulia, incontinence, and gait apraxia; MCA stroke affects contralateral face/arm > leg with aphasia (left) or left neglect (right); lower-pontine stroke causes crossed signs such as ipsilateral CN VI palsy (Raymond) or CN VII palsy (Millard-Gubler) with contralateral hemiparesis. Apraxia is inability to execute a learned purposeful movement despite intact strength, sensation, coordination, and comprehension (p831; Ch 62 praxis note).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p831",
+    "page": 831
+  },
+  {
+    "id": "ch55-study-recall-15",
+    "chapter": "55",
+    "front": "What are the early posterolateral total hip replacement precautions, how does knee replacement rehab differ, and what loading is preferred after hip fracture?",
+    "back": "After traditional posterolateral hip replacement, avoid crossing the legs, flexing the hip >90 degrees (use a raised toilet seat), and rolling the legs in and out; total knee replacement uniquely demands hard work to attain and maintain ROM alongside pain/swelling control and strengthening. After hip fracture, mobilize early with weight bearing as tolerated over touchdown loading when fracture stability permits (p832).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p832",
+    "page": 832
   },
   {
     "id": "ch68-study-recall-1",

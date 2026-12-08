@@ -172,7 +172,7 @@
       "kind": "study",
       "description": "Identify the task the person wants to regain, the help it requires and the barrier to doing it safely. Those findings guide the device, team and setting.",
       "markUnits": "data/mark-units/55s.json",
-      "drillCount": 1,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/55s.json"
     },
     {
