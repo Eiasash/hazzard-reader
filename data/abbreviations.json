@@ -1421,9 +1421,26 @@
       "ARTAG": "age-related tau astrogliopathy"
     },
     "65": {
+      "APA": "American Psychiatric Association",
+      "AUDIT-C": "Alcohol Use Disorders Identification Test–Consumption",
+      "CBT": "cognitive behavioral therapy",
+      "DSM-5": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition",
+      "DSM-5-TR": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision",
       "ECT": "electroconvulsive therapy",
+      "GDS": "Geriatric Depression Scale",
+      "MADRS": "Montgomery-Asberg Depression Rating Scale",
+      "MHRA": "Medicines and Healthcare products Regulatory Agency",
+      "NICE": "National Institute for Health and Care Excellence",
+      "PCP": "primary care provider",
+      "PHQ-2": "Patient Health Questionnaire-2",
       "PHQ-9": "Patient Health Questionnaire-9",
-      "HEDIS": "Health Plan Employer Data Information Set"
+      "QIDS-SR": "Quick Inventory of Depressive Symptomatology–Self Scale",
+      "RCPsych": "Royal College of Psychiatrists",
+      "SIADH": "syndrome of inappropriate secretion of antidiuretic hormone",
+      "SNRI": "serotonin-norepinephrine reuptake inhibitor",
+      "SNRIs": "serotonin-norepinephrine reuptake inhibitors",
+      "SSRIs": "selective serotonin reuptake inhibitors",
+      "TCAs": "tricyclic antidepressants"
     },
     "66": {
       "BPSD": "behavioral or psychological symptoms of dementia",

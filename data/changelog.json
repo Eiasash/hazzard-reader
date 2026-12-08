@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v536",
+      "date": "2026-12-08",
+      "changes": [
+        "Study and Quick revision flow rewrite with 15-item recall drills: Major Depression"
+      ]
+    },
+    {
       "version": "v535",
       "date": "2026-12-08",
       "changes": [
