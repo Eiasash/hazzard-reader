@@ -16890,7 +16890,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Population aging substantially expands the number of older adults who benefit from integrated geriatric and palliative care. **By 2030, adults aged 65 years or older in the United States are predicted to approach 73 million, representing 21% (about one-fifth) of the total population.**\n\n**A. About one-tenth of the total population.** This markedly underestimates the projected 21% share of adults aged 65 and older by 2030.\n**B. About one-fifth of the total population.** Adults aged 65 and older are predicted to approach 73 million and account for 21% of the US population by 2030.\n**C. About one-third of the total population.** This overestimates the projected 2030 share of 21%.\n**D. About one-half of the total population.** Incorrect; 50% reflects the proportion of older adults with at least two chronic conditions and the share of health care spending attributable to the sickest and frailest older adults, not their share of the total population.\n\nReference · Hazzard 8e, p. 1078, Geriatrics and Palliative Care Are Better Together.",
+    "explanation": "Rapid population aging drives growing demand for integrated geriatric and palliative care across community and institutional settings. Among older adults, 80% have at least one chronic condition, 50% have at least two, and roughly 15% of community-dwelling older adults are frail while 45% are prefrail. **By 2030, US adults aged 65 years or older are projected to approach 73 million, representing 21%—about one-fifth—of the total population.**\n\nConverting the projected 21% demographic share directly to a fraction gives about one-fifth, distinguishing the older-adult population share from larger percentages describing multimorbidity or health care spending.\n\n**A. About one-tenth of the total population.** Ten percent underestimates the projected 21% share of adults aged 65 and older by 2030, reflecting much older historical demographics instead.\n**B. About one-fifth of the total population.** Twenty-one percent (approaching 73 million people aged 65 and older) corresponds directly to about one-fifth of the total US population by 2030.\n**C. About one-third of the total population.** Thirty-three percent overestimates the projected 21% share; this range is closer to the projected share of older-adult deaths occurring in nursing homes (up to 40% by 2030).\n**D. About one-half of the total population.** Fifty percent reflects the proportion of older adults with at least two chronic conditions, the share of health care spending attributable to the sickest frail older adults, and over half of women aged 85 and older living alone—not the share aged 65 and older.\n\nTrap: confusing the 21% (~one-fifth) share of the total population aged 65+ with the 50% (~one-half) figure for multimorbidity or frail older-adult spending.\n\nReference · Hazzard 8e, pp. 1078, 1082, 1085 (Geriatrics and Palliative Care Are Better Together).",
     "ref": "Hazzard 8e, p. 1078",
     "images": [],
     "topic": 1,
@@ -16911,34 +16911,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About one-tenth of the total population.** This markedly underestimates the projected 21% share of adults aged 65 and older by 2030."
+          "body": ". About one-tenth of the total population.** Ten percent underestimates the projected 21% share of adults aged 65 and older by 2030, reflecting much older historical demographics instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". About one-fifth of the total population.** Adults aged 65 and older are predicted to approach 73 million and account for 21% of the US population by 2030."
+          "body": ". About one-fifth of the total population.** Twenty-one percent (approaching 73 million people aged 65 and older) corresponds directly to about one-fifth of the total US population by 2030."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". About one-third of the total population.** This overestimates the projected 2030 share of 21%."
+          "body": ". About one-third of the total population.** Thirty-three percent overestimates the projected 21% share; this range is closer to the projected share of older-adult deaths occurring in nursing homes (up to 40% by 2030)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". About one-half of the total population.** Incorrect; 50% reflects the proportion of older adults with at least two chronic conditions and the share of health care spending attributable to the sickest and frailest older adults, not their share of the total population."
+          "body": ". About one-half of the total population.** Fifty percent reflects the proportion of older adults with at least two chronic conditions, the share of health care spending attributable to the sickest frail older adults, and over half of women aged 85 and older living alone—not the share aged 65 and older."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Population aging substantially expands the number of older adults who benefit from integrated geriatric and palliative care. **By 2030, adults aged 65 years or older in the United States are predicted to approach 73 million, representing 21% (about one-fifth) of the total population.**\n"
+        "text": "Rapid population aging drives growing demand for integrated geriatric and palliative care across community and institutional settings. Among older adults, 80% have at least one chronic condition, 50% have at least two, and roughly 15% of community-dwelling older adults are frail while 45% are prefrail. **By 2030, US adults aged 65 years or older are projected to approach 73 million, representing 21%—about one-fifth—of the total population.**\n\nConverting the projected 21% demographic share directly to a fraction gives about one-fifth, distinguishing the older-adult population share from larger percentages describing multimorbidity or health care spending.\n"
       },
       {
         "options": [
@@ -16961,7 +16961,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1078, Geriatrics and Palliative Care Are Better Together."
+        "text": "\nTrap: confusing the 21% (~one-fifth) share of the total population aged 65+ with the 50% (~one-half) figure for multimorbidity or frail older-adult spending.\n\nReference · Hazzard 8e, pp. 1078, 1082, 1085 (Geriatrics and Palliative Care Are Better Together)."
       }
     ],
     "content_changed": true
@@ -34242,7 +34242,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "In advancing frailty and serious illness, deprescribing aligns each medication with goals of care, symptom burden, and time to benefit. **Medications supporting quality of life and symptom control should be retained while avoiding side effects and drugs unlikely to contribute meaningful benefit**.\n\n**A. Continue guideline-recommended chronic disease therapies that she has tolerated without recent adverse events.** Past tolerability and single-disease guidelines do not establish ongoing net benefit when a preventive drug's time to benefit exceeds limited life expectancy.\n**B. Retain medications providing current symptom relief and deprescribe those unlikely to offer meaningful benefit.** Polypharmacy review and deprescribing in frail older adults prioritize comfort and symptom control while discontinuing medications unlikely to provide meaningful effect.\n**C. Taper symptom-relieving cardiovascular medications before reconsidering long-term primary or secondary preventive drugs.** Withdrawing symptom-relieving therapies (such as diuretics) before stopping long-term preventive agents risks worsening dyspnea and discomfort.\n**D. Defer deprescribing preventive medications until formal hospice eligibility criteria are documented.** Palliative medication review and deprescribing should be integrated earlier during advancing frailty and dementia rather than waiting for hospice enrollment.\n\nReference · Hazzard 8e, p. 1080, The Reality of Palliative Care for Older Adults.",
+    "explanation": "Medication management sits at the intersection of geriatrics and palliative care. As frailty and serious illness advance toward quality-of-life goals, structured deprescribing reduces adverse effects and pill burden. **Medications that relieve active symptoms and support quality of life should be retained, while drugs unlikely to provide meaningful benefit within remaining life expectancy should be discontinued.**\n\nSevere dementia and advanced heart failure shifting to palliative-oriented care prioritize immediate comfort over distant preventive targets. Keeping symptom-relieving agents (such as diuretics for dyspnea) while stopping low-value preventive medications aligns her regimen directly with her goals.\n\n**A. Continue guideline-recommended chronic disease therapies that she has tolerated without recent adverse events.** Past tolerability does not confer net benefit when time to benefit exceeds limited life expectancy; continuing preventive guidelines fits robust older adults with long survival horizons.\n**B. Retain medications providing current symptom relief and deprescribe those unlikely to offer meaningful benefit.** Individualized deprescribing preserves symptom control while eliminating burdensome drugs unlikely to yield meaningful clinical effect.\n**C. Taper symptom-relieving cardiovascular medications before reconsidering long-term primary or secondary preventive drugs.** Stopping comfort-directed drugs like diuretics first worsens dyspnea while leaving preventive agents intact; tapering a cardiovascular drug is right only if it causes limiting toxicity without symptom benefit.\n**D. Defer deprescribing preventive medications until formal hospice eligibility criteria are documented.** Deprescribing is an upstream intervention integrated as frailty progresses, well before a ≤6-month hospice prognosis; deferring applies only when prevention still matches a longer prognosis.\n\nTrap: assuming prior tolerability justifies preventive drugs—or confusing deprescribing with stopping symptom-relieving therapy—reverses palliative medication priorities.\n\nReference · Hazzard 8e, pp. 1078, 1080, Figure 70-1 (The Reality of Palliative Care for Older Adults).",
     "ref": "Hazzard 8e (marked) · pp. 314, 1080",
     "images": [],
     "topic": 28,
@@ -34264,34 +34264,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue guideline-recommended chronic disease therapies that she has tolerated without recent adverse events.** Past tolerability and single-disease guidelines do not establish ongoing net benefit when a preventive drug's time to benefit exceeds limited life expectancy."
+          "body": ". Continue guideline-recommended chronic disease therapies that she has tolerated without recent adverse events.** Past tolerability does not confer net benefit when time to benefit exceeds limited life expectancy; continuing preventive guidelines fits robust older adults with long survival horizons."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Retain medications providing current symptom relief and deprescribe those unlikely to offer meaningful benefit.** Polypharmacy review and deprescribing in frail older adults prioritize comfort and symptom control while discontinuing medications unlikely to provide meaningful effect."
+          "body": ". Retain medications providing current symptom relief and deprescribe those unlikely to offer meaningful benefit.** Individualized deprescribing preserves symptom control while eliminating burdensome drugs unlikely to yield meaningful clinical effect."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Taper symptom-relieving cardiovascular medications before reconsidering long-term primary or secondary preventive drugs.** Withdrawing symptom-relieving therapies (such as diuretics) before stopping long-term preventive agents risks worsening dyspnea and discomfort."
+          "body": ". Taper symptom-relieving cardiovascular medications before reconsidering long-term primary or secondary preventive drugs.** Stopping comfort-directed drugs like diuretics first worsens dyspnea while leaving preventive agents intact; tapering a cardiovascular drug is right only if it causes limiting toxicity without symptom benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer deprescribing preventive medications until formal hospice eligibility criteria are documented.** Palliative medication review and deprescribing should be integrated earlier during advancing frailty and dementia rather than waiting for hospice enrollment."
+          "body": ". Defer deprescribing preventive medications until formal hospice eligibility criteria are documented.** Deprescribing is an upstream intervention integrated as frailty progresses, well before a ≤6-month hospice prognosis; deferring applies only when prevention still matches a longer prognosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In advancing frailty and serious illness, deprescribing aligns each medication with goals of care, symptom burden, and time to benefit. **Medications supporting quality of life and symptom control should be retained while avoiding side effects and drugs unlikely to contribute meaningful benefit**.\n"
+        "text": "Medication management sits at the intersection of geriatrics and palliative care. As frailty and serious illness advance toward quality-of-life goals, structured deprescribing reduces adverse effects and pill burden. **Medications that relieve active symptoms and support quality of life should be retained, while drugs unlikely to provide meaningful benefit within remaining life expectancy should be discontinued.**\n\nSevere dementia and advanced heart failure shifting to palliative-oriented care prioritize immediate comfort over distant preventive targets. Keeping symptom-relieving agents (such as diuretics for dyspnea) while stopping low-value preventive medications aligns her regimen directly with her goals.\n"
       },
       {
         "options": [
@@ -34314,7 +34314,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1080, The Reality of Palliative Care for Older Adults."
+        "text": "\nTrap: assuming prior tolerability justifies preventive drugs—or confusing deprescribing with stopping symptom-relieving therapy—reverses palliative medication priorities.\n\nReference · Hazzard 8e, pp. 1078, 1080, Figure 70-1 (The Reality of Palliative Care for Older Adults)."
       }
     ]
   },
@@ -141400,7 +141400,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Inpatient palliative care supports symptom management and goals-of-care communication alongside active disease-directed therapy throughout serious illness. **Consultation is appropriate during this admission** because repeat admission for the same condition, difficult symptoms, and goal clarification are explicit inpatient triggers.\n\n**A. After a hospice decision and discontinuation of disease treatment.** Palliative care is distinct from hospice and does not require forgoing disease-directed treatment.\n**B. After further deterioration identifies the final days of life.** Delaying until imminent death prolongs avoidable distress and represents a late referral that misses early admission triggers.\n**C. During this admission alongside treatment of the exacerbation.** Repeat admission for the same reason in recent months and difficult-to-control symptoms meet day-1 inpatient consultation criteria while exacerbation therapy continues.\n**D. At discharge planning after the current exacerbation resolves.** Deferring consultation until discharge leaves severe inpatient symptom burden and urgent decision-making questions unaddressed.\n\nReference · Hazzard 8e, p. 1082, Figure 70-3.",
+    "explanation": "Palliative care does not equate to hospice or comfort care only; it begins alongside active disease-directed therapy across both cancer and noncancer serious illness. In hospitalized patients with life-limiting illness, repeat admission for the same cause, difficult-to-control symptoms, and unclear goals of care are explicit triggers for specialist consultation. **Palliative care consultation is indicated during this admission concurrently with exacerbation therapy.**\n\nReadmission for advanced lung disease, severe symptoms, unclear goals, and an alert patient asking about options satisfy inpatient triggers immediately. Early consultation captures his preferences while he retains capacity, relieves symptoms alongside active pulmonary treatment, and smooths post-discharge transitions.\n\n**A. After a hospice decision and discontinuation of disease treatment.** Equating palliative care with hospice denies relief to patients receiving disease-directed care; stopping disease-modifying therapy applies to traditional hospice election, not palliative consultation.\n**B. After further deterioration identifies the final days of life.** Waiting until imminent death exemplifies late referral, prolonging distress and often forfeiting decisional capacity; comfort-only dying protocols belong to the final days, not initial consultation.\n**C. During this admission alongside treatment of the exacerbation.** Concurrent consultation addresses severe symptoms, clarifies values while he is alert, reduces intensive care utilization, and improves discharge planning without halting lung therapy.\n**D. At discharge planning after the current exacerbation resolves.** Waiting until discharge leaves acute inpatient distress and urgent treatment decisions unaddressed; outpatient palliative follow-up complements rather than replaces inpatient consultation.\n\nTrap: treating active disease-directed therapy as a barrier to palliative care is the classic misconception causing late referrals.\n\nReference · Hazzard 8e, pp. 1078–1082, 1085–1086, Figure 70-3. Quinn KL et al., JAMA 2020;324:1439–1450. Harrison 22e, pp. 75–77.",
     "ref": "Hazzard 8e (marked) · pp. 1081–1082, Figure 70-3",
     "images": [],
     "topic": 28,
@@ -141423,34 +141423,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". After a hospice decision and discontinuation of disease treatment.** Palliative care is distinct from hospice and does not require forgoing disease-directed treatment."
+          "body": ". After a hospice decision and discontinuation of disease treatment.** Equating palliative care with hospice denies relief to patients receiving disease-directed care; stopping disease-modifying therapy applies to traditional hospice election, not palliative consultation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". After further deterioration identifies the final days of life.** Delaying until imminent death prolongs avoidable distress and represents a late referral that misses early admission triggers."
+          "body": ". After further deterioration identifies the final days of life.** Waiting until imminent death exemplifies late referral, prolonging distress and often forfeiting decisional capacity; comfort-only dying protocols belong to the final days, not initial consultation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". During this admission alongside treatment of the exacerbation.** Repeat admission for the same reason in recent months and difficult-to-control symptoms meet day-1 inpatient consultation criteria while exacerbation therapy continues."
+          "body": ". During this admission alongside treatment of the exacerbation.** Concurrent consultation addresses severe symptoms, clarifies values while he is alert, reduces intensive care utilization, and improves discharge planning without halting lung therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". At discharge planning after the current exacerbation resolves.** Deferring consultation until discharge leaves severe inpatient symptom burden and urgent decision-making questions unaddressed."
+          "body": ". At discharge planning after the current exacerbation resolves.** Waiting until discharge leaves acute inpatient distress and urgent treatment decisions unaddressed; outpatient palliative follow-up complements rather than replaces inpatient consultation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Inpatient palliative care supports symptom management and goals-of-care communication alongside active disease-directed therapy throughout serious illness. **Consultation is appropriate during this admission** because repeat admission for the same condition, difficult symptoms, and goal clarification are explicit inpatient triggers.\n"
+        "text": "Palliative care does not equate to hospice or comfort care only; it begins alongside active disease-directed therapy across both cancer and noncancer serious illness. In hospitalized patients with life-limiting illness, repeat admission for the same cause, difficult-to-control symptoms, and unclear goals of care are explicit triggers for specialist consultation. **Palliative care consultation is indicated during this admission concurrently with exacerbation therapy.**\n\nReadmission for advanced lung disease, severe symptoms, unclear goals, and an alert patient asking about options satisfy inpatient triggers immediately. Early consultation captures his preferences while he retains capacity, relieves symptoms alongside active pulmonary treatment, and smooths post-discharge transitions.\n"
       },
       {
         "options": [
@@ -141473,7 +141473,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1082, Figure 70-3."
+        "text": "\nTrap: treating active disease-directed therapy as a barrier to palliative care is the classic misconception causing late referrals.\n\nReference · Hazzard 8e, pp. 1078–1082, 1085–1086, Figure 70-3. Quinn KL et al., JAMA 2020;324:1439–1450. Harrison 22e, pp. 75–77."
       }
     ],
     "content_changed": true
@@ -142684,7 +142684,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Recurrent hospitalizations, progressive functional decline, and unclarified surrogate expectations call for structured goals-of-care communication. **Holding a family meeting with the patient and surrogate aligns treatment intensity with realistic prognosis, symptom control, and patient values**.\n\n**A. Increase the loop diuretic dose to prevent fluid overload.** Adjusting diuretics alone may address congestion but leaves recurrent burdensome transitions, unassessed transfer pain, and mismatched care goals unresolved.\n**B. Hold a meeting with the patient and son to clarify care goals.** Engaging the patient and surrogate together reviews overall trajectory, observed distress, and realistic outcomes so the care plan reflects her values and reduces potentially burdensome transitions.\n**C. Initiate antidepressant therapy for refusal of rehabilitation.** Crying during transfers and refusing therapy may reflect uncontrolled pain or fear rather than depression and require symptom assessment before starting an antidepressant.\n**D. Transfer her to a facility providing more intensive acute care.** Escalating to a higher-intensity care setting risks further burdensome transitions without first clarifying whether aggressive interventions align with her goals.\n\nReference · Hazzard 8e, pp. 1081–1082, 1085, Palliative Care in Long-Term Care Facilities.",
+    "explanation": "Nursing home residents with multimorbidity and noncancer illness face frequent acute hospitalizations, uncontrolled symptoms, and unclarified preferences. Upstream palliative involvement in long-term care lowers hospitalizations and cuts potentially burdensome end-of-life transitions—such as an emergency department visit within 30 days of death or hospice admission within 3 days of death—by almost 50%. **When recurrent admissions, progressive decline, probable pain, and surrogate discordance emerge, holding a goals-of-care meeting with both patient and surrogate is the priority step.**\n\nMonthly heart failure admissions, functional loss, crying on transfer, therapy refusal, and an absent son demanding every treatment signal unaligned expectations and probable unaddressed pain. Engaging her alongside her son aligns prognosis, pain relief, and transfer decisions with her values.\n\n**A. Increase the loop diuretic dose to prevent fluid overload.** Adjusting diuretics alone ignores recurrent burdensome transitions, transfer pain, and mismatched expectations; it is appropriate only as an adjunct once volume status and goals are clarified.\n**B. Hold a meeting with the patient and son to clarify care goals.** Shared decision-making reviews her declining trajectory, evaluates transfer pain, and aligns treatment intensity with realistic outcomes and her values.\n**C. Initiate antidepressant therapy for refusal of rehabilitation.** Crying during transfers with pressure ulcers points to uncontrolled pain or fear rather than primary depression; antidepressants apply only after pain is treated and depression is confirmed.\n**D. Transfer her to a facility providing more intensive acute care.** Escalating care risks another burdensome transition without confirming goal concordance; transfer fits only a reversible acute problem aligned with her goals.\n\nTrap: tweaking one organ therapy or labeling therapy refusal as depression misses the overarching need to align goals and evaluate pain.\n\nReference · Hazzard 8e, pp. 1078, 1081–1082, 1085 (Palliative Care in Long-Term Care Facilities). Miller SC et al., J Am Geriatr Soc 2016;64:2280–2287.",
     "ref": "Hazzard 8e, pp. 1081–1082, 1085",
     "images": [],
     "topic": 28,
@@ -142705,34 +142705,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increase the loop diuretic dose to prevent fluid overload.** Adjusting diuretics alone may address congestion but leaves recurrent burdensome transitions, unassessed transfer pain, and mismatched care goals unresolved."
+          "body": ". Increase the loop diuretic dose to prevent fluid overload.** Adjusting diuretics alone ignores recurrent burdensome transitions, transfer pain, and mismatched expectations; it is appropriate only as an adjunct once volume status and goals are clarified."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hold a meeting with the patient and son to clarify care goals.** Engaging the patient and surrogate together reviews overall trajectory, observed distress, and realistic outcomes so the care plan reflects her values and reduces potentially burdensome transitions."
+          "body": ". Hold a meeting with the patient and son to clarify care goals.** Shared decision-making reviews her declining trajectory, evaluates transfer pain, and aligns treatment intensity with realistic outcomes and her values."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Initiate antidepressant therapy for refusal of rehabilitation.** Crying during transfers and refusing therapy may reflect uncontrolled pain or fear rather than depression and require symptom assessment before starting an antidepressant."
+          "body": ". Initiate antidepressant therapy for refusal of rehabilitation.** Crying during transfers with pressure ulcers points to uncontrolled pain or fear rather than primary depression; antidepressants apply only after pain is treated and depression is confirmed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Transfer her to a facility providing more intensive acute care.** Escalating to a higher-intensity care setting risks further burdensome transitions without first clarifying whether aggressive interventions align with her goals."
+          "body": ". Transfer her to a facility providing more intensive acute care.** Escalating care risks another burdensome transition without confirming goal concordance; transfer fits only a reversible acute problem aligned with her goals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Recurrent hospitalizations, progressive functional decline, and unclarified surrogate expectations call for structured goals-of-care communication. **Holding a family meeting with the patient and surrogate aligns treatment intensity with realistic prognosis, symptom control, and patient values**.\n"
+        "text": "Nursing home residents with multimorbidity and noncancer illness face frequent acute hospitalizations, uncontrolled symptoms, and unclarified preferences. Upstream palliative involvement in long-term care lowers hospitalizations and cuts potentially burdensome end-of-life transitions—such as an emergency department visit within 30 days of death or hospice admission within 3 days of death—by almost 50%. **When recurrent admissions, progressive decline, probable pain, and surrogate discordance emerge, holding a goals-of-care meeting with both patient and surrogate is the priority step.**\n\nMonthly heart failure admissions, functional loss, crying on transfer, therapy refusal, and an absent son demanding every treatment signal unaligned expectations and probable unaddressed pain. Engaging her alongside her son aligns prognosis, pain relief, and transfer decisions with her values.\n"
       },
       {
         "options": [
@@ -142755,7 +142755,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1081–1082, 1085, Palliative Care in Long-Term Care Facilities."
+        "text": "\nTrap: tweaking one organ therapy or labeling therapy refusal as depression misses the overarching need to align goals and evaluate pain.\n\nReference · Hazzard 8e, pp. 1078, 1081–1082, 1085 (Palliative Care in Long-Term Care Facilities). Miller SC et al., J Am Geriatr Soc 2016;64:2280–2287."
       }
     ],
     "content_changed": true
@@ -209489,7 +209489,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "For a patient with a life-threatening or life-limiting condition, primary teams can use a checklist on the day of admission to prompt a palliative care consultation: the surprise question (\"Would you be surprised if the patient passed away in 12 months?\"); difficult-to-control physical or psychological symptoms; more than one admission for the same reason in the last several months; a complex home environment or a transition across care settings; and failure to thrive (functional decline, anorexia, weight loss). On subsequent days, an ICU stay longer than 7 days, clarification of goals of care or resuscitation preference, and help with prognostication are added. **The day-1 triggers describe needs (hard-to-control symptoms, repeated admissions, a complex home, failure to thrive, a limited prognosis), not age.**\n\nThree options here map to day-1 triggers: pain that needs opioids and delirium are a physical and a psychological symptom that may be difficult to control, and admission for the same problem a month ago is a repeated admission for the same reason within several months. Age over 90 maps to none.\n\n**A. Age over 90.** Age alone is not a trigger; it says nothing about symptom burden, function or the home situation. A very old patient qualifies through the same criteria as anyone else, such as failure to thrive or repeated admissions.\n**B. Pain requiring opioids.** Pain is a physical symptom, and when it is difficult to control it is a day-1 trigger. Needing an opioid does not by itself make pain uncontrolled, so ask whether the current plan relieves it and at what cost in adverse effects.\n**C. Delirium.** Delirium is a distressing neuropsychiatric symptom for patient and family; when it is difficult to control it is a day-1 trigger, and the consultation runs alongside the search for reversible causes.\n**D. Admission for the same problem a month ago.** More than one admission for the same reason in the last several months is a day-1 trigger: repeated admissions call for a review of symptom control, goals of care and the plan after discharge.\n\nTrap: age sounds like the obvious marker of need, but the triggers are clinical: hard symptoms, repeated admissions, a complex home, failure to thrive and an expected death within a year.\n\nReference · Hazzard 8e, pp. 1081–1082, Figure 70-3. Harrison 22e, p. 88. Weissman DE, Meier DE, J Palliat Med 2011;14:17–23.",
+    "explanation": "In a hospitalized patient with a life-threatening or life-limiting condition, day-1 palliative care screening triggers are: a \"No\" answer to the 12-month surprise question (\"Would you be surprised if the patient passed away in 12 months?\"), difficult-to-control physical or psychological symptoms, more than one admission for the same reason in the last several months, a complex home environment or care-setting transition, and failure to thrive (functional decline, anorexia, weight loss). Subsequent hospital days add intensive care unit (ICU) stay ≥7 days, goals-of-care or resuscitation clarification, and prognostication help. **Day-1 consultation triggers reflect clinical vulnerability, uncontrolled distress, and care-transition complexity—not chronological age.**\n\nAdmission for the same problem a month ago directly meets repeated same-reason admissions, while opioid-requiring pain and delirium represent physical and psychological symptoms that trigger consultation when difficult to control. Age over 90 satisfies no criterion.\n\n**A. Age over 90.** Chronological age alone never triggers consultation because it does not measure distress, function, or home complexity; an older patient qualifies only when meeting a clinical criterion such as failure to thrive or repeated admissions.\n**B. Pain requiring opioids.** Pain triggers day-1 consultation when difficult to control; needing an opioid alone does not prove pain is uncontrolled, so evaluate symptom relief and adverse effects.\n**C. Delirium.** Delirium is a distressing neuropsychiatric symptom that triggers day-1 consultation when difficult to control alongside evaluation for reversible causes, not when mild and rapidly resolving.\n**D. Admission for the same problem a month ago.** More than one same-reason admission within several months is an explicit, unconditional day-1 trigger prompting symptom, goals-of-care, and discharge review.\n\nTrap: extreme age sounds like an obvious trigger, but screening uses clinical needs rather than age.\n\nKey note: Figure 70-3 (panel A) lists difficult-to-control symptoms and >1 same-reason admission as day-1 triggers (making repeat same-reason admission the direct unconditional match, while opioid-requiring pain and delirium are also accepted); on subsequent days, Center to Advance Palliative Care criteria specify ICU stay ≥7 days whereas Hazzard Figure 70-3 (panel B) prints >7 days.\n\nReference · Hazzard 8e, pp. 1081–1082, Figure 70-3. Harrison 22e, p. 88 (surprise question). Weissman DE, Meier DE, J Palliat Med 2011;14:17–23.",
     "ref": "Hazzard 8e · p. 1082",
     "images": [],
     "topic": 28,
@@ -209519,34 +209519,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Age over 90.** Age alone is not a trigger; it says nothing about symptom burden, function or the home situation. A very old patient qualifies through the same criteria as anyone else, such as failure to thrive or repeated admissions."
+          "body": ". Age over 90.** Chronological age alone never triggers consultation because it does not measure distress, function, or home complexity; an older patient qualifies only when meeting a clinical criterion such as failure to thrive or repeated admissions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pain requiring opioids.** Pain is a physical symptom, and when it is difficult to control it is a day-1 trigger. Needing an opioid does not by itself make pain uncontrolled, so ask whether the current plan relieves it and at what cost in adverse effects."
+          "body": ". Pain requiring opioids.** Pain triggers day-1 consultation when difficult to control; needing an opioid alone does not prove pain is uncontrolled, so evaluate symptom relief and adverse effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Delirium.** Delirium is a distressing neuropsychiatric symptom for patient and family; when it is difficult to control it is a day-1 trigger, and the consultation runs alongside the search for reversible causes."
+          "body": ". Delirium.** Delirium is a distressing neuropsychiatric symptom that triggers day-1 consultation when difficult to control alongside evaluation for reversible causes, not when mild and rapidly resolving."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Admission for the same problem a month ago.** More than one admission for the same reason in the last several months is a day-1 trigger: repeated admissions call for a review of symptom control, goals of care and the plan after discharge."
+          "body": ". Admission for the same problem a month ago.** More than one same-reason admission within several months is an explicit, unconditional day-1 trigger prompting symptom, goals-of-care, and discharge review."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "For a patient with a life-threatening or life-limiting condition, primary teams can use a checklist on the day of admission to prompt a palliative care consultation: the surprise question (\"Would you be surprised if the patient passed away in 12 months?\"); difficult-to-control physical or psychological symptoms; more than one admission for the same reason in the last several months; a complex home environment or a transition across care settings; and failure to thrive (functional decline, anorexia, weight loss). On subsequent days, an ICU stay longer than 7 days, clarification of goals of care or resuscitation preference, and help with prognostication are added. **The day-1 triggers describe needs (hard-to-control symptoms, repeated admissions, a complex home, failure to thrive, a limited prognosis), not age.**\n\nThree options here map to day-1 triggers: pain that needs opioids and delirium are a physical and a psychological symptom that may be difficult to control, and admission for the same problem a month ago is a repeated admission for the same reason within several months. Age over 90 maps to none.\n"
+        "text": "In a hospitalized patient with a life-threatening or life-limiting condition, day-1 palliative care screening triggers are: a \"No\" answer to the 12-month surprise question (\"Would you be surprised if the patient passed away in 12 months?\"), difficult-to-control physical or psychological symptoms, more than one admission for the same reason in the last several months, a complex home environment or care-setting transition, and failure to thrive (functional decline, anorexia, weight loss). Subsequent hospital days add intensive care unit (ICU) stay ≥7 days, goals-of-care or resuscitation clarification, and prognostication help. **Day-1 consultation triggers reflect clinical vulnerability, uncontrolled distress, and care-transition complexity—not chronological age.**\n\nAdmission for the same problem a month ago directly meets repeated same-reason admissions, while opioid-requiring pain and delirium represent physical and psychological symptoms that trigger consultation when difficult to control. Age over 90 satisfies no criterion.\n"
       },
       {
         "options": [
@@ -209569,7 +209569,7 @@
         ]
       },
       {
-        "text": "\nTrap: age sounds like the obvious marker of need, but the triggers are clinical: hard symptoms, repeated admissions, a complex home, failure to thrive and an expected death within a year.\n\nReference · Hazzard 8e, pp. 1081–1082, Figure 70-3. Harrison 22e, p. 88. Weissman DE, Meier DE, J Palliat Med 2011;14:17–23."
+        "text": "\nTrap: extreme age sounds like an obvious trigger, but screening uses clinical needs rather than age.\n\nKey note: Figure 70-3 (panel A) lists difficult-to-control symptoms and >1 same-reason admission as day-1 triggers (making repeat same-reason admission the direct unconditional match, while opioid-requiring pain and delirium are also accepted); on subsequent days, Center to Advance Palliative Care criteria specify ICU stay ≥7 days whereas Hazzard Figure 70-3 (panel B) prints >7 days.\n\nReference · Hazzard 8e, pp. 1081–1082, Figure 70-3. Harrison 22e, p. 88 (surprise question). Weissman DE, Meier DE, J Palliat Med 2011;14:17–23."
       }
     ]
   },
