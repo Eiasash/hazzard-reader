@@ -323,9 +323,7 @@ window.HazzardStudyPage = (() => {
   // Each move [first, end, before]: the run from block first up to block end (exclusive) goes in front of block
   // before. A block is '#<heading id>', 'b:<bold label line>', or 'END' (the trailing metadata, or the end).
   const TOPIC_MOVES={
-    "16s":[["#infection-prevention-and-a-change-in-condition","#who-lives-here-and-what-outcome-is-the-team-trying-to-achieve","#detecting-a-change-monitoring-on-site-and-arranging-transfer"]],
     "18s":[["#past-exam-questions","END","#recall-drill"]],
-    "25s":[["#past-exam-questions","END","#recall-drill"]],
     "29s":[["#past-exam-questions","END","#recall-drill"]],
     "30s":[["#refeeding-after-prolonged-poor-intake","#weight-loss-bmi-and-serum-proteins","#summary"],["#obesity-muscle-and-function","#choosing-and-monitoring-nutritional-support","#weight-loss-bmi-and-serum-proteins"]],
     "34s":[["b:Prevention, drugs & exam traps","#past-exam-questions","#reading-an-audiogram-alongside-the-history"],["#prevention-and-emerging-treatments","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#hearing-aids-and-referral-for-an-implant"],["#inner-ear-brain-and-cognition","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#recognizing-speech-in-noise"]],
@@ -334,17 +332,13 @@ window.HazzardStudyPage = (() => {
     "39s":[["b:Drugs & exam traps","#reading-physiological-reserve-as-a-response-to-a-challenge","#which-compensatory-response-is-lost"]],
     "41s":[["#medication-review-as-a-series-of-decisions","#goal-setting-when-different-answers-are-reasonable","#assessing-external-evidence-for-one-patient"]],
     "50s":[["#mobility-assessment-in-older-adults-james-et-al-nejm-2021-not-from-hazzard","#working-backward-from-an-abnormal-task","#what-the-footprints-and-joint-movements-reveal"]],
-    "55s":[["#rehabilitation-after-fracture-or-surgery","#cardiac-vascular-and-stroke-rehabilitation","#key-numbers"]],
     "66s":[["#persistent-worry-in-a-resident-with-mild-dementia","#sorting-new-psychosis-by-its-time-course","#sorting-the-sleep-complaint-before-prescribing"],["#sorting-new-psychosis-by-its-time-course","#who-appears-in-the-epidemiologic-figures","#psychotic-syndromes-and-diagnostic-error"]],
     "74s":[["#from-silent-plaque-to-acute-coronary-syndrome","#revascularization-frailty-and-recovery","#stable-chest-pressure-and-the-choice-of-test"]],
-    "75s":[["#other-valve-decisions","#summary","#anticoagulation-and-endocarditis-prophylaxis"]],
     "78s":[["#bilateral-gaiter-pigmentation-and-venous-duplex","#lipid-lowering-in-later-life","#summary"],["#lipid-lowering-in-later-life","#abdominal-aortic-aneurysm","#carotid-stenosis-after-a-tia-or-an-incidental-bruit"]],
     "85s":[["#ulcer-treatment-and-bleeding-decisions","#when-reflux-is-severe-but-heartburn-is-modest","#h-pylori-establish-active-infection-and-document-clearance"],["#reflux-despite-acid-suppression","#when-reflux-is-severe-but-heartburn-is-modest","#what-each-investigation-contributes"]],
-    "86s":[["#pancreatic-reserve-and-acute-pain","#interpreting-liver-tests-and-pharmacology-in-an-older-patient","#from-loss-of-pancreatic-reserve-to-clinically-important-disease"],["#a-painful-gallbladder-in-a-frail-patient","#interpreting-liver-tests-and-pharmacology-in-an-older-patient","#stones-duct-imaging-and-source-control"]],
     "89s":[["#treatment-toxicities-that-distinguish-the-drugs","#who-is-at-risk-and-who-benefits-from-screening","#survivorship-prevention-and-access"]],
     "91s":[["#matching-treatment-to-what-the-patient-can-tolerate","#estimate-the-benefit-of-screening-before-investigating-the-finding","#local-treatment-and-consolidation-in-nsclc"],["#estimate-the-benefit-of-screening-before-investigating-the-finding","#symptoms-suggest-a-location-or-mechanism-not-a-histologic-diagnosis","#separating-screening-evidence-from-staging"]],
     "94s":[["#anemia-after-a-hip-fracture","#from-the-first-blood-count-to-a-cause","#renal-anemia-and-inflammation"],["#why-the-aging-marrow-matters","#summary","#anemia-after-a-hip-fracture"]],
-    "98s":[["#drugs-and-factors-altering-levothyroxine-absorption-and-metabolism","#israeli-context","#thyroid-nodules-and-the-decision-to-aspirate"]],
     "107s":[["#a-painful-facial-eruption-or-visual-change","#two-reasons-an-older-adult-may-first-come-to-hiv-care","#who-develops-zoster-and-why-the-site-of-pain-matters"]]
   };
   function topicBlock(copy,key){
