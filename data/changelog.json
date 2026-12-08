@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v538",
+      "version": "v539",
       "date": "2026-12-08",
       "changes": [
         "New Study layout, Key numbers, Cram panels and updated facts for Israel Law & Brookdale, Other Neurodegenerative Disorders, Cognitive Changes in Aging, and Muscle Aging and Sarcopenia"
+      ]
+    },
+    {
+      "version": "v538",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages and Quick revision rewritten into one fluid teaching flow: Biology of Aging and Longevity; Kidney Diseases; Hip Fractures; Perioperative Care: Evaluation and Management; Osteoporosis; Sleep Disorders"
       ]
     },
     {
