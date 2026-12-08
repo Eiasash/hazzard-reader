@@ -172,7 +172,7 @@ Tobacco treatment also benefits from an active offer of medication plus support.
 
 **12. Which organ function guides acamprosate dosing?**
 
-<details><summary>Answer</summary>Renal function. The medicine supports maintenance after abstinence, and three-times-daily dosing may challenge adherence (p324–325).</details>
+<details><summary>Answer</summary>Renal function: <strong>666 mg three times daily</strong>, reduced to <strong>333 mg three times daily</strong> at a creatinine clearance of 30–50 mL/min and avoided below 30 mL/min in Table 23-4 (the current label contraindicates 30 mL/min or less). The medicine supports maintenance after abstinence, and three-times-daily dosing may challenge adherence (p324–325).</details>
 
 **13. Why does the chapter generally discourage disulfiram in older adults?**
 

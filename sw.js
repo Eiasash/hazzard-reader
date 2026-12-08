@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v525';
+const CACHE_VERSION = 'v526';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
@@ -370,6 +370,8 @@ self.addEventListener('message', event => {
     }else reply(false);
     return;
   }
+  // Only pages inside this worker's scope may steer it (the eiasash.github.io origin is shared with other apps).
+  if(!event.source?.url?.startsWith(self.registration.scope))return;
   if(event.data?.type==='HAZZARD_USER_NAV_BUSY'){noteNavBusy(!!event.data.busy);return;}
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {

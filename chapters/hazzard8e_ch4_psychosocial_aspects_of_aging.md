@@ -394,7 +394,7 @@ Finally, a third theme is the strong association between social engagement and w
 
 - Cohen S, Pressman SD. Positive affect and health. Curr Dir Psychol Sci. 2006;15(3):122–125.
 
-- Epel E, Burke HM, Adler N, Wolkowitz O, Sidney S, Seeman T. Socio-economic status and the anabolic/ catabolic neuroendocrine balance. Ann Behav Med. 2006;31:50–80.
+- Epel E, Burke HM, Adler N, Wolkowitz O, Sidney S, Seeman T. Socio-economic status and the anabolic/catabolic neuroendocrine balance. Ann Behav Med. 2006;31:50–80.
 
 - Felix C, Rosano C, Zhu X, Flatt JD, Rosso AL. Greater social engagement and greater gray matter microstructural integrity in brain regions relevant to dementia. J Gerontol B Psychol Sci Soc Sci. 2021;76(6):1027–1035.
 

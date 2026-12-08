@@ -7035,7 +7035,8 @@
       "bullets": [
         "The chapter's TIMI table includes age at least 65, known coronary stenosis at least 50%, ST deviation over 0.5 mm, elevated markers, at least 2 anginal episodes in 24 hours, “prior angina” [sic] and at least 3 coronary risk factors. In the validated TIMI score, the remaining criterion is aspirin use during the previous 7 days. At least 2 anginal episodes within 24 hours is a separate criterion. (Harrison 22e, ch. 285, p. 2107, Table 285-1.)",
         "Avoid nitrates in RV infarction, hypotension, severe AS or recent PDE-5 inhibitor exposure; the table specifies sildenafil/vardenafil within 24 hours and tadalafil within 48 hours. These checks matter even when angina would otherwise favor nitrate use. (Harrison 22e, ch. 285, p. 2109, Table 285-3.)",
-        "Cardiogenic shock or unstable hemodynamics is a very-high-risk feature calling for immediate invasive assessment, within 2 hours unless contraindicated. Stable high-risk presentations generally call for angiography within 24 hours; timing is based on risk, not troponin alone. (Harrison 22e, ch. 285, p. 2111, Figure 285-4.)"
+        "Cardiogenic shock or unstable hemodynamics is a very-high-risk feature calling for immediate invasive assessment, within 2 hours unless contraindicated. Stable high-risk presentations generally call for angiography within 24 hours; timing is based on risk, not troponin alone. (Harrison 22e, ch. 285, p. 2111, Figure 285-4.)",
+        "Current practice (not the book): The 2025 ACC/AHA ACS guideline recommends an immediate invasive strategy (<2 hours from admission) in unstable NSTE-ACS (refractory angina, hemodynamic or electrical instability, acute heart failure, worsening mitral regurgitation) and an invasive approach during the hospitalization for intermediate- or high-risk patients; a GRACE score above 140 favors earlier angiography, while in intermediate- or low-risk patients a delay of 48–72 hours does not appear to raise MACE — ACC/AHA, 2025."
       ],
       "sources": [
         {
@@ -7046,6 +7047,11 @@
           "document": "Antman et al., 2000",
           "locator": "Original validated seven TIMI criteria",
           "url": "https://pubmed.ncbi.nlm.nih.gov/10938172/"
+        },
+        {
+          "document": "ACC/AHA, 2025",
+          "locator": "2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS guideline, section 6.1",
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
         }
       ],
       "questions": [
@@ -7306,7 +7312,7 @@
         "Stable treatment combines smoking cessation, appropriately selected inhaled bronchodilators and other measures based on symptoms and exacerbations. Inhaled corticosteroids are added selectively, with eosinophils and exacerbation history informing benefit; chronic oral steroids have an unfavorable benefit-risk balance. (Harrison 22e, ch. 303, pp. 2255–2257.)",
         "Pulmonary rehabilitation combines exercise, education and psychosocial/nutritional support; it improves dyspnea, exercise capacity and quality of life and reduces hospitalization over a 6–12-month period. (Harrison 22e, ch. 303, p. 2258.)",
         "Moderate or severe exacerbations are usually treated with 5–7 days of antibiotics even without an identified pathogen, guided by local susceptibility and clinical status. Other measures include bronchodilators, a short steroid course and oxygen targeting 88–92%; NIPPV benefits suitable patients with acute respiratory acidosis. (Harrison 22e, ch. 303, p. 2259.)",
-        "Current practice (not the book): Select antibiotics for an exacerbation according to sputum purulence with other infective/exacerbation features or a need for mechanical ventilation. Use local resistance and prior cultures to choose therapy. A moderate exacerbation by itself does not establish a bacterial indication — GOLD, 2026."
+        "Current practice (not the book): Select antibiotics for an exacerbation according to sputum purulence with other infective/exacerbation features or a need for mechanical ventilation. Use local resistance and prior cultures to choose therapy. A moderate exacerbation by itself does not establish a bacterial indication — GOLD, 2027."
       ],
       "sources": [
         {
@@ -7314,9 +7320,9 @@
           "locator": "Printed pages 2249, 2255, 2256, 2257, 2258, 2259; each bullet identifies its edition and any comparison chapter. PDF pages = printed + 43."
         },
         {
-          "document": "GOLD, 2026",
-          "locator": "Harrison 22e p2259; Hazzard 81 pp1255–57",
-          "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/"
+          "document": "GOLD, 2027",
+          "locator": "GOLD 2027 Report, p. 115; Harrison 22e p2259; Hazzard 81 pp1255–57",
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf"
         }
       ],
       "questions": [

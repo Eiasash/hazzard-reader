@@ -20,7 +20,7 @@ Screening tools help identify risk but differ in predictive validity and feasibi
 
 ## Frailty and frailty scales
 
-**Frailty is a clinical syndrome of low physiological reserve leading to increased vulnerability, and the oldest patients are the most likely to be frail.** Fried's physical phenotype has five features: unintentional weight loss (more than 10 lb [4.5 kg] in the prior year), weakness (grip strength), self-reported exhaustion, slow walking speed and low physical activity; three or more of the five define frailty (<a href="?chapter=27#p372">p372</a>; <a href="?chapter=42#p619">pp619</a>–<a href="?chapter=42#p620">620</a>). Preoperative frailty is associated with more postoperative complications, a longer hospital stay and a greater likelihood of discharge to a skilled nursing or assisted-living facility (<a href="?chapter=27#p372">p372</a>–<a href="?chapter=27#p373">373</a>).
+**Frailty is a clinical syndrome of low physiological reserve leading to increased vulnerability, and the oldest patients are the most likely to be frail.** Fried's physical phenotype has five features: unintentional weight loss (more than 4.5 kg [10 lb] in the prior year), weakness (grip strength), self-reported exhaustion, slow walking speed and low physical activity; three or more of the five define frailty (<a href="?chapter=27#p372">p372</a>; <a href="?chapter=42#p619">pp619</a>–<a href="?chapter=42#p620">620</a>). Preoperative frailty is associated with more postoperative complications, a longer hospital stay and a greater likelihood of discharge to a skilled nursing or assisted-living facility (<a href="?chapter=27#p372">p372</a>–<a href="?chapter=27#p373">373</a>).
 
 <a id="p373"></a>**[<a href="?chapter=27#p373">p373</a>]**
 

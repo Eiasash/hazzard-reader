@@ -144,7 +144,7 @@ Involving patients and their caregivers in decisions about care plans prior to t
 
 ### Patient/Caregiver Empowerment, Preparation, and Support
 
-Providing patients and their caregivers with the necessary empowerment, preparation, and support to manage their needs in the next setting of care successfully is critical. In successful transitional care programs, this preparation generally includes the following components: (1) education and empowerment in medication management, ideally using either in-person assessments or patient-/ caregiver-led medication reconciliation techniques, (2) ensuring adequate follow-up care is in place and that the patient/caregiver is prepared to actively participate in that follow-up, (3) education of the patient/caregiver about signs of a worsening condition (often referred to as “red flags”) and empowerment to act upon those signs, and (4) ensuring that patient/caregiver understands who to contact with follow-up questions and how to make these contacts. These core areas should be reinforced in the early discharge period through a series of contacts over time to adhere to standard principles of adult learning.
+Providing patients and their caregivers with the necessary empowerment, preparation, and support to manage their needs in the next setting of care successfully is critical. In successful transitional care programs, this preparation generally includes the following components: (1) education and empowerment in medication management, ideally using either in-person assessments or patient-/caregiver-led medication reconciliation techniques, (2) ensuring adequate follow-up care is in place and that the patient/caregiver is prepared to actively participate in that follow-up, (3) education of the patient/caregiver about signs of a worsening condition (often referred to as “red flags”) and empowerment to act upon those signs, and (4) ensuring that patient/caregiver understands who to contact with follow-up questions and how to make these contacts. These core areas should be reinforced in the early discharge period through a series of contacts over time to adhere to standard principles of adult learning.
 
 ### High-Quality Communication Between Sending and Receiving Care Teams
 
@@ -176,7 +176,7 @@ The medication reconciliation process starts by obtaining the patient’s medica
 
 ## EXAMPLES OF HIGH-QUALITY TRANSITIONAL CARE INTERVENTIONS
 
-Transitional care interventions support patients as they move between different settings of care and generally emphasize medication management, empowerment/ support with self-care management, and posthospital contact with a care provider. Many of these interventions
+Transitional care interventions support patients as they move between different settings of care and generally emphasize medication management, empowerment/support with self-care management, and posthospital contact with a care provider. Many of these interventions
 
 <a id="p258"></a>**[p. 258]**
 

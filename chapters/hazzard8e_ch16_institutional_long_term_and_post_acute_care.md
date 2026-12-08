@@ -26,7 +26,7 @@ The focus of this chapter is the clinical care and support of nursing home (NH) 
 
 1. The goals of NH care include addressing social determinants of health and are different than traditional medical care in other settings.
 
-2. NH care is provided by a team of health professionals and direct care workers such as certified nursing assistants (CNAs), all of whom provide critical input to the resident/ patient’s care plan.
+2. NH care is provided by a team of health professionals and direct care workers such as certified nursing assistants (CNAs), all of whom provide critical input to the resident/patient’s care plan.
 
 3. Screening and preventive practices are relevant for many NH residents, but may be irrelevant for those with life-limiting illness who are near the end of life.
 
@@ -270,4 +270,4 @@ Interventions to Reduce Acute Care Transfers (INTERACT). https://pathway-interac
 
 Long-Term Care Focus. http://ltcfocus.org. Accessed June 1, 2021.
 
-The Society for Post-Acute and Long-Term Care Medicine/ American Medical Directors Association. [https://paltc.org/](<https://paltc.org/>). Accessed June 1, 2021.
+The Society for Post-Acute and Long-Term Care Medicine/American Medical Directors Association. [https://paltc.org/](<https://paltc.org/>). Accessed June 1, 2021.
