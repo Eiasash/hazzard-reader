@@ -57,7 +57,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 <span data-exam-ids="mcq-0dd3353be9d7e981544cb1cf" data-exam-read-page="1532" data-reader-metadata="exam"></span>
 
-**Low-dose chronic prednisone still suppresses the HPA (hypothalamic-pituitary-adrenal) axis.** Daily prednisone as low as 5 mg or dexamethasone 0.75 mg can be supraphysiologic in older adults (<a href="?chapter=97#p1530">p1530</a>) and suppress the ability to mount a stress response during prolonged therapy (more than 1 month on page 1532; 3 months or more in Key Clinical Points on page 1526; the 2024 European Society of Endocrinology (ESE)/Endocrine Society guideline counts supraphysiologic doses for more than 3–4 weeks as long-term therapy). In Hazzard, patients taking 10 mg or less of prednisone daily (or 1 mg or less of dexamethasone) still require sick-day increases, whereas those on more than 10 mg of prednisone daily do not (<a href="?chapter=97#p1532">p1532</a>). Under current guidance (not the book), a stable outpatient taking less than 10 mg daily who develops a minor febrile illness and can absorb tablets may temporarily need 10 mg prednisone daily, generally for two to five days until well, using an individualized plan; hemodynamic instability or repeated vomiting requires urgent parenteral coverage [ESE and Endocrine Society, glucocorticoid-induced adrenal insufficiency, Table 8](https://doi.org/10.1210/clinem/dgae250). In patients on chronic glucocorticoids, also assess fracture risk separately and maintain adequate calcium intake (<a href="?chapter=51#p769">p769</a>, <a href="?chapter=97#p1530">p1530</a>–<a href="?chapter=97#p1532">p1532</a>).
+**Low-dose chronic prednisone still suppresses the HPA (hypothalamic-pituitary-adrenal) axis.** Daily prednisone as low as 5 mg or dexamethasone 0.75 mg can be supraphysiologic in older adults (<a href="?chapter=97#p1530">p1530</a>) and suppress the ability to mount a stress response during prolonged therapy (more than 1 month on page 1532; 3 months or more in Key Clinical Points on page 1526; the 2024 European Society of Endocrinology (ESE)/Endocrine Society guideline counts supraphysiologic doses for more than 3–4 weeks as long-term therapy). In Hazzard, patients taking 10 mg or less of prednisone daily (or 1 mg or less of dexamethasone) still require sick-day increases, whereas those on more than 10 mg of prednisone daily do not (<a href="?chapter=97#p1532">p1532</a>). Under current guidance (not the book), a stable outpatient taking less than 10 mg daily who develops a minor febrile illness and can absorb tablets may temporarily need 10 mg prednisone daily, generally for two to five days until well, using an individualized plan; hemodynamic instability or repeated vomiting requires urgent parenteral coverage, and moderate or major stress (hospital admission, surgery) needs parenteral stress-dose hydrocortisone whatever the daily dose unless it is already prednisone 50 mg or more [ESE and Endocrine Society, glucocorticoid-induced adrenal insufficiency, Table 8](https://doi.org/10.1210/clinem/dgae250). In patients on chronic glucocorticoids, also assess fracture risk separately and maintain adequate calcium intake (<a href="?chapter=51#p769">p769</a>, <a href="?chapter=97#p1530">p1530</a>–<a href="?chapter=97#p1532">p1532</a>).
 
 **Major physiologic stress can precipitate adrenal crisis.** In a patient on chronic glucocorticoids (or with cushingoid findings suggesting exogenous exposure) who develops shock after major trauma such as a hip fracture, suspected adrenal crisis requires immediate treatment without waiting for stimulation testing: give intravenous hydrocortisone and isotonic fluid, assess for bleeding and other causes of traumatic shock, and continue stress-dose glucocorticoid coverage (<a href="?chapter=97#p1531">p1531</a>–<a href="?chapter=97#p1532">p1532</a>; [Endocrine Society, adrenal crisis, recommendation 4.1](https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency)). Mild hyperglycemia does not explain shock. By contrast, in a stable outpatient with persistent weakness and orthostatic hypotension, there is time to test adrenal reserve (<a href="?chapter=97#p1531">p1531</a>–<a href="?chapter=97#p1532">p1532</a>).
 
@@ -264,6 +264,26 @@ The Institute of Medicine safe upper limit is 4,000 IU daily; early biochemical 
 Zoledronic acid 5 mg intravenously (often a single dose) is the treatment of choice; it is contraindicated if creatinine clearance is below 35 mL/min (<a href="?chapter=97#p1542">p1542</a>).
 
 </details>
+
+## Exam questions
+
+Past-exam questions linked to this chapter (15):
+
+- [May 2024 Q79](?chapter=bank&q=mcq-f37f1403dad31e7fe082843a)
+- [2020 Q76](?chapter=bank&q=mcq-0f379d4cc1e8545a79a292fb)
+- [2020 Q78](?chapter=bank&q=mcq-bbadbe9e5282d5e1d70af0eb)
+- [June 2022 Q9](?chapter=bank&q=mcq-d7379922f12176eafcb6759f)
+- [June 2023 Q21](?chapter=bank&q=mcq-76624b03e2c62f9093ab0142)
+- [May 2024 Q48](?chapter=bank&q=mcq-d0fbd7b7469793665d39657d)
+- [May 2024 Q55](?chapter=bank&q=mcq-f7f1da57f641c281b8dd1d40)
+- [September 2024 Q99](?chapter=bank&q=mcq-22e94436a9815853eed097a3)
+- [June 2026 Q20](?chapter=bank&q=mcq-0dd3353be9d7e981544cb1cf)
+- [June 2025 Q68](?chapter=bank&q=mcq-755606bb446afd8eb85ee844)
+- [June 2025 Q89](?chapter=bank&q=mcq-f4c9254576a742f22bfe7d34)
+- [June 2025 Basic Q122](?chapter=bank&q=mcq-474c586de9e8dcfbda4ad496)
+- [June 2023 Basic Q118](?chapter=bank&q=mcq-d12eab8258f56c4efbb24244)
+- [June 2023 Basic Q119](?chapter=bank&q=mcq-cbefe6f6ea86d7a584e4cf49)
+- [June 2023 Basic Q136](?chapter=bank&q=mcq-dda6ac411f9ab187b0ed6d34)
 
 ## Israeli context
 
