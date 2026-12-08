@@ -217,28 +217,40 @@ PAGE = '''<!doctype html>
 <link rel="icon" href="icons/hazzard-192.png">
 <style>
 :root{color-scheme:light dark;--page:#f7f6f1;--surface:#fffefa;--ink:#1b3029;--muted:#50625b;--accent:#205b45;--rule:#ced9cf}
-@media(prefers-color-scheme:dark){:root{--page:#15231e;--surface:#1c2d26;--ink:#f0f4ef;--muted:#b9cbbf;--accent:#a5d7b7;--rule:#44594a}}
+@media(prefers-color-scheme:dark){:root{--page:#121212;--surface:#1d1d1d;--ink:#f5f5f5;--muted:#d6ddd8;--accent:#a9d6ff;--rule:#777d80}main>p{font-weight:500}header a[href]{text-decoration:underline}}
 @font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2")}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:400 15px/1.65 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
 header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:6px;min-height:40px;padding:2px 4px;background:var(--surface);border-bottom:1px solid var(--rule)}
 header a{display:inline-flex;align-items:center;justify-content:center;width:38px;height:36px;color:var(--accent);font:650 18px/1 system-ui,sans-serif;text-decoration:none}
 header h1{margin:0;font:700 15px/1.2 system-ui,sans-serif}
-main{max-width:440px;margin:0 auto;padding:12px 16px 40px}
+main{max-width:440px;margin:0 auto;padding:12px 16px calc(3.75rem + env(safe-area-inset-bottom))}
 main>p{margin:0 0 16px;color:var(--muted)}
 section{margin:0 0 26px}
 h2{margin:0 0 6px;font:700 15px/1.3 system-ui,sans-serif}
 figure{position:relative;margin:0 0 8px;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--surface)}
 img{display:block;width:100%;height:auto}
-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:%(mark)s;stroke-width:3px;stroke-linecap:round}
-svg *{vector-effect:non-scaling-stroke}
+figure svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:%(mark)s;stroke-width:3px;stroke-linecap:round}
+figure svg *{vector-effect:non-scaling-stroke}
 section p{margin:0}
+.reader-links{position:fixed;inset-inline:0;bottom:0;z-index:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0 max(0px,calc((100vw - 680px)/2)) env(safe-area-inset-bottom);background:var(--surface);border-top:1px solid var(--rule)}
+.reader-links a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;height:2.75rem;color:var(--accent);font:500 max(13px,.8125rem)/1.1 system-ui,sans-serif;text-decoration:none}
+.reader-links a:is(:focus-visible,:hover){text-decoration:underline;text-underline-offset:.15em}
+.reader-links svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){.reader-links a{text-decoration:underline;text-underline-offset:.15em}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="%(mark)s" stroke="none"/></marker></defs></svg>
 <header><a href="./?home=1" aria-label="Back to Home">\u2039</a><h1>How to use this site</h1></header>
 <main>
 <p>Twelve short steps. The orange marks show where to tap.</p>
-%(steps)s</main></body></html>
+%(steps)s</main>
+<nav class="reader-links" aria-label="Main navigation">
+<a href="./?home=1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
+<a href="./?tab=chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
+<a href="./?practice=1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 2 2 5-5M8 16h8"/></svg><span>Practice</span></a>
+<a href="./?tab=settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m9 3 1-2h4l1 2 2 1 2-.3 2 3-1.1 1.8.1 2.2 1.5 1.6-1 3.5-2.2.5-1.6 1.6-.5 2.1-3.5 1-1.7-1.4-2.2-.1L6.9 21l-3-2 .3-2-1.1-2L1 14v-4l2-1 1-2-.3-2 3-2L9 4z"/></svg><span>Settings</span></a>
+</nav>
+</body></html>
 '''
 
 

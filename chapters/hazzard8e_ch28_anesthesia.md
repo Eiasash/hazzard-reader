@@ -136,7 +136,7 @@ Taken together, PNDs are common complications in older adults undergoing anesthe
 
 Table 28-4 lists recommendations for the prevention and management of postoperative nausea and commonly used classes of other perioperative drugs that require caution with use or avoidance in older patients.
 
-> Current practice (not the book): Table 28-4 specifies no route for haloperidol (0.5–1 mg q6h); haloperidol lactate injection is not FDA-approved for intravenous administration, and IV use or higher doses increase the risk of QTc prolongation and torsades de pointes, requiring continuous ECG monitoring if given intravenously — FDA haloperidol lactate injection label, 2026.
+> Current practice (not the book): Table 28-4 specifies no route for haloperidol. Intravenous administration and higher doses increase the risk of QT prolongation and torsades de pointes. If given intravenously, monitor the ECG continuously (haloperidol lactate prescribing information).
 
 ## CARDIAC PROCEDURES COMMON TO OLDER ADULTS: ANESTHETIC IMPLICATIONS
 

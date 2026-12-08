@@ -113,7 +113,7 @@ A more informative discussion would still name the specific safety concern. Ask 
 
 No past exam questions are mapped to this chapter in the 2020–2026 reference list.
 
-## Recall drill
+## Test yourself
 
 **1. Which domains belong to the chapter's social-determinants framework?**
 

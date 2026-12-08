@@ -38,7 +38,7 @@ Breast cancer mortality has fallen for several decades, but older women have sha
 
 **Counsel the 84-year-old about the outcome she cares about.** Randomized trials have not shown that population screening after age 75 reduces breast cancer deaths. Detecting a cancer is an immediate possibility, but a survival benefit takes years: across trials, about 10.7 years passed before one breast cancer death was prevented per 1,000 women screened (Lee, BMJ 2013). Some screen-detected cancers would never have produced symptoms, and this overdiagnosis rises with age; among women aged 75 and older screened every 2 years, the chance of at least one false-positive mammogram over 10 years is 14% to 27%, nearly double with yearly screening (Hazzard ch11, <a href="?chapter=11#p161">p161</a>). Assess health apart from breast cancer, the patient's preferences and whether she would pursue diagnosis and treatment. **Consider annual or biennial screening when estimated life expectancy is more than 10 years; when it is 5 to 10 years, screening is unlikely to improve breast cancer mortality, and the decision is made with her through shared decision-making and decision aids** (<a href="?chapter=89#p1397">p1397</a>–<a href="?chapter=89#p1398">p1398</a>). The chapter words the threshold "at least 10 years" (p1397 and Table 89-1); its own Chapter 11 (<a href="?chapter=11#p161">p161</a>) and the review it cites (Walter and Schonberg, JAMA 2014) say more than 10 years. With less than 10 years, advice to stop should emphasize the greater potential harms of screening (Walter and Schonberg, JAMA 2014).
 
-> Current practice (not the book): The US Preventive Services Task Force (USPSTF) recommends biennial screening mammography for women aged 40 to 74 (grade B) and finds the evidence insufficient to assess benefits and harms at 75 and older (grade I); its 2016 recommendation, the one in force at the 2020 exam, was biennial screening at 50 to 74 (grade B) and also insufficient at 75 and older — USPSTF breast cancer screening, 2016 and 2024.
+> Current practice (not the book): In Israel, the national program offers average-risk women **mammography every two years at ages 50–74**. [Israel MoH](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/)
 
 **Clinical breast examination and self-examination.** For women older than 70, the authors advise a yearly physical examination by a physician or other health professional, which detects about **15%** of cancers not found on the screening mammogram; it matters most in women who decline mammography or are unlikely to benefit from it. Monthly self-examination has uncertain value, although many cancers are still found by the patient herself (<a href="?chapter=89#p1397">p1397</a>–<a href="?chapter=89#p1398">p1398</a>, Table 89-1). Harrison notes that emphasis on self-examination has waned after two randomized trials showed no benefit (Harrison 22e, p634).
 
@@ -166,7 +166,6 @@ For hormone receptor-positive disease without a rapidly progressive or life-thre
 
 **Epidemiology and risk**
 
-
 - Breast cancer incidence rises steeply into ages **65–74** and mortality remains highest at **75 and older** (<a href="?chapter=89#p1395">p1395</a>–<a href="?chapter=89#p1397">p1397</a>).
 
 - Most risk factors carry relative risks of **1.1 to more than 4**; risk rises with **alcohol**, early menarche, late menopause, a first birth after **30**, postmenopausal obesity and prolonged combined hormone therapy, not with late menarche or underweight (<a href="?chapter=89#p1396">p1396</a>). *Asked September 2024.*
@@ -183,7 +182,7 @@ For hormone receptor-positive disease without a rapidly progressive or life-thre
 
 - Benefit lag: about **10.7 years** to prevent one breast cancer death per 1,000 women screened (Lee, BMJ 2013); only one randomized trial included a few women aged **70 to 74** and none included older women (Hazzard ch11, <a href="?chapter=11#p161">p161</a>).
 
-- Current practice (not the book): USPSTF 2024 recommends biennial mammography at **40 to 74** (grade B) and finds the evidence insufficient at **75 and older**.
+- In Israel, the national program offers average-risk women **mammography every two years at ages 50–74**. [Israel MoH](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/)
 
 - A yearly clinical breast examination detects **15%** of cancers missed by screening mammography; up to **15%** of palpable cancers are mammogram-negative, so every palpable postmenopausal mass is biopsied (<a href="?chapter=89#p1397">p1397</a>–<a href="?chapter=89#p1398">p1398</a>).
 

@@ -10825,7 +10825,7 @@
     "id": "ch44-study-recall-4",
     "chapter": "44",
     "front": "What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is 1-year adherence, and what pharmacotherapy is now approved for OSA with obesity?",
-    "back": "Positive airway pressure (CPAP, typically 5 to 20 cm H2O) is first-line therapy; mild-to-moderate dementia is not a contraindication, and observational studies show CPAP is well tolerated above age 80 (p649). An estimated 50% to 70% of adults remain adherent at 1 year, improved by early follow-up, education, humidification, interface comfort, expiratory pressure relief, and desensitization (p649). Hazzard notes no drug is approved for SDB itself (only modafinil/armodafinil for residual sleepiness; p650); current practice (not the book): once-weekly tirzepatide (with diet and physical activity) is FDA-approved for moderate-to-severe OSA in adults with obesity (SURMOUNT-OSA, 2024; Zepbound label, 2026).",
+    "back": "Positive airway pressure (CPAP, typically 5 to 20 cm H2O) is first-line therapy; mild-to-moderate dementia is not a contraindication, and observational studies show CPAP is well tolerated above age 80 (p649). An estimated 50% to 70% of adults remain adherent at 1 year, improved by early follow-up, education, humidification, interface comfort, expiratory pressure relief, and desensitization (p649). Hazzard notes no drug is approved for SDB itself (only modafinil/armodafinil for residual sleepiness; p650); current practice (not the book): once-weekly tirzepatide (with diet and physical activity) is approved for moderate-to-severe OSA in adults with obesity (SURMOUNT-OSA, 2024; Zepbound label, 2026).",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-4"
@@ -12098,8 +12098,8 @@
   {
     "id": "ch60-study-recall-12",
     "chapter": "60",
-    "front": "Why is citalopram capped at 20 mg/day above age 60, and why should paroxetine be avoided in older adults?",
-    "back": "Citalopram (start 5–10 mg, max 20 mg/day above age 60) causes dose-dependent QTc prolongation at doses above 20 mg (p929). Paroxetine has strong anticholinergic effects that increase delirium and urinary retention risk, plus a short half-life causing withdrawal symptoms (p929–p930).",
+    "front": "Why is citalopram capped at 20 mg/day in older patients, and why should paroxetine be avoided in older adults?",
+    "back": "Citalopram (start 5–10 mg, max 20 mg/day above age 60 in the book) causes dose-dependent QTc prolongation at doses above 20 mg (p929). Paroxetine has strong anticholinergic effects that increase delirium and urinary retention risk, plus a short half-life causing withdrawal symptoms (p929–p930).",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-12"
@@ -12333,7 +12333,7 @@
     "id": "ch61-study-recall-15",
     "chapter": "61",
     "front": "Who is a good versus poor candidate for deep brain stimulation (DBS), and how does focused ultrasound compare?",
-    "back": "DBS of the subthalamic nucleus or globus pallidus internus (FDA-approved 2002) is indicated for disabling motor fluctuations or dyskinesias or medication-refractory tremor (the exception to the rule that levodopa-unresponsive symptoms—such as postural instability and axial deficits—do not improve) (p949). Poor candidates include patients with significant speech, gait, or cognitive deficits, depression with suicidal ideation (which can worsen after surgery, including suicide risk), or atypical parkinsonisms (p949). Focused ultrasound avoids future pulse-generator replacements and programming but produces a permanent, nonprogrammable lesion (p949).",
+    "back": "DBS of the subthalamic nucleus or globus pallidus internus is indicated for disabling motor fluctuations or dyskinesias or medication-refractory tremor (the exception to the rule that levodopa-unresponsive symptoms—such as postural instability and axial deficits—do not improve) (p949). Poor candidates include patients with significant speech, gait, or cognitive deficits, depression with suicidal ideation (which can worsen after surgery, including suicide risk), or atypical parkinsonisms (p949). Focused ultrasound avoids future pulse-generator replacements and programming but produces a permanent, nonprogrammable lesion (p949).",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-15"
@@ -12411,7 +12411,7 @@
     "id": "ch63-study-recall-7",
     "chapter": "63",
     "front": "What distinguishes the three major autosomal-dominant FTD genes (MAPT, GRN, and C9orf72)?",
-    "back": "MAPT causes FTDP-17 with mean onset 52 years; GRN accounts for up to 11% of sporadic and 25% of familial FTD (10% asymptomatic >70 years, >10% autoimmunity, TDP-A); and C9orf72 intronic hexanucleotide repeat expansion is the major cause of familial FTD, ALS, and FTD-ALS (6th decade, TDP-B, can start as a psychiatric illness) (p990).",
+    "back": "MAPT causes FTDP-17 with mean onset ~52 years; GRN accounts for up to 11% of sporadic and 25% of familial FTD (~10% asymptomatic >70 years, >10% autoimmunity, TDP-A); and C9orf72 intronic hexanucleotide repeat expansion is the major cause of familial FTD, ALS, and FTD-ALS (6th decade, TDP-B, can start as a psychiatric illness) (p990).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-7"
@@ -12476,7 +12476,7 @@
     "id": "ch63-study-recall-12",
     "chapter": "63",
     "front": "How frequently do ALS and FTLD overlap clinically, and what disease-directed drugs are used in ALS?",
-    "back": "Shared TDP-43 pathology links both: 15% of FTLD patients develop ALS, and in the book 50% of ALS patients develop FTLD cognitive/behavioral symptoms (Harrison 22e p. 3523: ~15% subtle cognitive impairment in pure ALS). Book drug: riluzole (p991). Current practice: edaravone (IV/oral) and tofersen (SOD1-ALS); Relyvrio is discontinued.",
+    "back": "Shared TDP-43 pathology links both: ~15% of FTLD patients develop ALS, and in the book ~50% of ALS patients develop FTLD cognitive/behavioral symptoms (Harrison 22e p. 3523: ~15% subtle cognitive impairment in pure ALS). Book drug: riluzole (p991). Current practice: edaravone (IV/oral) and tofersen (SOD1-ALS); Relyvrio is discontinued.",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-12"
@@ -13242,8 +13242,8 @@
   {
     "id": "ch51-study-recall-11",
     "chapter": "51",
-    "front": "Why do missed denosumab doses trigger rapid bone loss and multiple vertebral fractures, and what does the 2024 FDA boxed warning add for advanced CKD?",
-    "back": "Unlike bisphosphonates, denosumab (60 mg SC every 6 months) is not incorporated into bone; its antifracture effect declines to pretreatment levels within 12 months of stopping, unleashing rebound bone resorption and multiple vertebral compression fractures, so it is never given a drug holiday and must be followed by another antiresorptive if stopped (pp774, 776). The January 2024 FDA boxed warning highlights severe, sometimes fatal hypocalcemia in advanced CKD (eGFR <30 mL/min/1.73 m², especially dialysis/CKD-MBD), requiring pre-treatment CKD-MBD assessment, calcium/activated vitamin D correction, and calcium monitoring weekly for month 1 then monthly (peak risk weeks 2–5).",
+    "front": "Why do missed denosumab doses trigger rapid bone loss and multiple vertebral fractures, and what does the 2024 boxed warning add for advanced CKD?",
+    "back": "Unlike bisphosphonates, denosumab (60 mg SC every 6 months) is not incorporated into bone; its antifracture effect declines to pretreatment levels within 12 months of stopping, unleashing rebound bone resorption and multiple vertebral compression fractures, so it is never given a drug holiday and must be followed by another antiresorptive if stopped (pp774, 776). The January 2024 boxed warning highlights severe, sometimes fatal hypocalcemia in advanced CKD (eGFR <30 mL/min/1.73 m², especially dialysis/CKD-MBD), requiring pre-treatment CKD-MBD assessment, calcium/activated vitamin D correction, and calcium monitoring weekly for month 1 then monthly (peak risk weeks 2–5).",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-11"
@@ -13255,8 +13255,8 @@
   {
     "id": "ch51-study-recall-12",
     "chapter": "51",
-    "front": "What are Hazzard's indications for teriparatide, why was it limited to 2 years (and what changed in 2020), and what must follow an anabolic course?",
-    "back": "Indications include a T-score worse than −3.5, prevalent fractures with a T-score worse than −2.5, ongoing fracture or BMD loss after 2 years of bisphosphonate therapy, or initial therapy for very high fracture risk/multiple fractures (pp776–777). It should not be combined with bisphosphonates (which blunt BMD gain), and its 2-year limit stemmed from rat osteosarcoma (p776); the 2020 FDA label update removed the boxed warning and allows use beyond 2 years only if high fracture risk persists or returns. Transitioning to an antiresorptive afterward is imperative to maintain BMD gains (p776).",
+    "front": "What are Hazzard's indications for teriparatide, why was it limited to 2 years, and what must follow an anabolic course?",
+    "back": "Indications include a T-score worse than −3.5, prevalent fractures with a T-score worse than −2.5, ongoing fracture or BMD loss after 2 years of bisphosphonate therapy, or initial therapy for very high fracture risk/multiple fractures (pp776–777). It should not be combined with bisphosphonates (which blunt BMD gain), and its 2-year limit stemmed from rat osteosarcoma (p776); the Israeli label allows longer use only for persistent or recurrent high fracture risk, to a total of three years. Israel MoH Transitioning to an antiresorptive afterward is imperative to maintain BMD gains (p776).",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-12"
@@ -14235,7 +14235,7 @@
     "id": "ch97-study-recall-21",
     "chapter": "97",
     "front": "What are the absolute contraindications to testosterone therapy, the two hematocrit thresholds, and the PSA monitoring age cutoff?",
-    "back": "Active prostate cancer and active breast cancer are absolute contraindications (p1534). Baseline hematocrit above 50% is a pre-treatment caution threshold, whereas hematocrit above 54% during treatment requires reducing or stopping testosterone and evaluating for hypoxia such as obstructive sleep apnea (p1534–p1536). Routine PSA and DRE monitoring is not recommended in men aged 70 years or older or with life expectancy below 10 years (p1536). In February 2025, following TRAVERSE, the FDA removed the MACE boxed warning and required class-wide warnings about increased blood pressure.",
+    "back": "Active prostate cancer and active breast cancer are absolute contraindications (p1534). Baseline hematocrit above 50% is a pre-treatment caution threshold, whereas hematocrit above 54% during treatment requires reducing or stopping testosterone and evaluating for hypoxia such as obstructive sleep apnea (p1534–p1536). Routine PSA and DRE monitoring is not recommended in men aged 70 years or older or with life expectancy below 10 years (p1536).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-21"
@@ -14261,7 +14261,7 @@
     "id": "ch97-study-recall-23",
     "chapter": "97",
     "front": "Which bones are most commonly involved in Paget disease, what pain pattern characterizes it, and what should be checked if alkaline phosphatase is normal?",
-    "back": "The commonest sites are the pelvis (70%), lumbar spine and proximal femur (50%), skull (40%), and proximal tibia and humerus (30%) (p1541). Constant aching bone pain or periarticular joint pain worse with weight-bearing and at night develops in 40% of patients (p1541). Alkaline phosphatase is elevated in 90%, but may be normal in monostotic disease (or confounded by liver disease), in which case bone-specific alkaline phosphatase or procollagen type 1 N-terminal propeptide (P1NP) can confirm and monitor activity (p1542).",
+    "back": "The commonest sites are the pelvis (~70%), lumbar spine and proximal femur (~50%), skull (~40%), and proximal tibia and humerus (~30%) (p1541). Constant aching bone pain or periarticular joint pain worse with weight-bearing and at night develops in 40% of patients (p1541). Alkaline phosphatase is elevated in 90%, but may be normal in monostotic disease (or confounded by liver disease), in which case bone-specific alkaline phosphatase or procollagen type 1 N-terminal propeptide (P1NP) can confirm and monitor activity (p1542).",
     "questionIds": [],
     "recallKeys": [
       "97s:recall-23"
@@ -14976,7 +14976,7 @@
     "id": "ch104-study-recall-15",
     "chapter": "104",
     "front": "Which three vaccine examples illustrate protective immune responses in older adults in this chapter, and which newer adult vaccines have been added to current schedules?",
-    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (Key Clinical Point 6, p1668; p1676). Current adult schedules add PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024–2025; Israel Ministry of Health PCV20 from February 2025 for age ≥65 years) and a single-dose RSV vaccine for all adults ≥75 years and those aged 50 to 74 years at increased risk (CDC 2025–2026).",
+    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (Key Clinical Point 6, p1668; p1676). Israel recommends one dose of PCV20 from age 65, and from age 18 for specified risk conditions including chronic lung disease. Israel MoH Israel recommends discussing one RSV vaccine dose from age 60, particularly with chronic heart or lung disease. Adults aged 18–59 with increased risk may also be vaccinated. Israel MoH",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-15"
@@ -15106,7 +15106,7 @@
     "id": "ch105-study-recall-11",
     "chapter": "105",
     "front": "What pneumococcal vaccine sequence does Hazzard give for adults aged 65 and older, what oral/medication measures reduce aspiration risk, and why are fluoroquinolones avoided if tuberculosis is suspected?",
-    "back": "Hazzard cites giving PCV13 first, then PPSV23 at least 8 weeks later for all adults aged 65 and older (p1690), whereas Chapter 11 prints 6 to 12 months (p165) (current practice: Israel MoH Guide 330 [May 2025] gives a single PCV20 dose to all adults ≥65 years, at least 1 year after prior PCV13 or PPV23; CDC 2026 gives PCV15, PCV20, or PCV21 to PCV-naive adults ≥50 years, with PPSV23 1 year after PCV15 only). For aspiration prevention, daily oral care (brushing/sponging mucosa, chlorhexidine for gingivitis, denture soaking) may reduce pneumonia (though not proven in nursing-home RCTs), avoid sedatives and especially antipsychotics, justify PPIs, and consider ACE inhibitors for hypertension or heart failure (pp1690–1691). Avoid fluoroquinolones when pulmonary tuberculosis is suspected because their tuberculostatic activity can delay TB diagnosis (p1689).",
+    "back": "Hazzard cites giving PCV13 first, then PPSV23 at least 8 weeks later for all adults aged 65 and older (p1690), whereas Chapter 11 prints 6 to 12 months (p165). Israel recommends one dose of PCV20 from age 65, and from age 18 for specified risk conditions including chronic lung disease. Israel MoH For aspiration prevention, daily oral care (brushing/sponging mucosa, chlorhexidine for gingivitis, denture soaking) may reduce pneumonia (though not proven in nursing-home RCTs), avoid sedatives and especially antipsychotics, justify PPIs, and consider ACE inhibitors for hypertension or heart failure (pp1690–1691). Avoid fluoroquinolones when pulmonary tuberculosis is suspected because their tuberculostatic activity can delay TB diagnosis (p1689).",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-11"
@@ -16703,8 +16703,8 @@
   {
     "id": "ch0-study-13",
     "chapter": "law",
-    "front": "מהי תוחלת החיים בלידה בישראל לנשים ולגברים (למ״ס 2025 לצד ברוקדייל 2024)?",
-    "back": "בנתון העדכני (למ״ס 344/2026, נתוני 2025, כולל חללי מלחמה מאז 7.10.2023): נשים 85.9, גברים 81.4; בגיל 65: נשים 23.0, גברים 20.2 (שנות חיים בריאות בגיל 65: גברים 11.7, נשים 11.0). בנתוני 2022 (ברוקדייל, שנתון 2024 לבחינה, עמ׳ 131): נשים 84.8, גברים 80.7; בשנתון 2025 (2023): נשים 85.7, גברים 81.7 (עמ׳ 129) (נתוני ברוקדייל).",
+    "front": "מה היה הפער בתוחלת החיים בלידה בין נשים לגברים בישראל בשנת 2022?",
+    "back": "תוחלת החיים הייתה 84.8 שנים לנשים ו־80.7 לגברים, פער של כארבע שנים. ברוקדייל, עמ׳ 131",
     "questionIds": [],
     "recallKeys": [
       "laws:13"
@@ -16717,8 +16717,8 @@
   {
     "id": "ch0-study-14",
     "chapter": "law",
-    "front": "מה דירוג ישראל עולמית בתוחלת חיים (2023), ואילו שתי מדינות מדגימות באיור דירוג גבוה יותר?",
-    "back": "מקום 29 מתוך 236 ברשימה העולמית, כ־82 שנים — בין המדינות שדורגו מעליה באיור: מונקו (מקום 1, 86 שנים) ויפן (מקום 4, 85 שנים) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35). בנתוני למ״ס 344/2026 ל־2025 (כולל חללי מלחמה): תוחלת החיים בלידה נשים 85.9, גברים 81.4, לאחר ירידה קלה ב־2024 ועלייה מחודשת ב־2025 (נתוני ברוקדייל).",
+    "front": "באיזה מקום דורגה ישראל בתוחלת חיים באיור לשנת 2023, ואיזו מדינה דורגה ראשונה?",
+    "back": "ישראל דורגה במקום 29, עם תוחלת חיים של כ־82 שנים. מונקו דורגה ראשונה. ברוקדייל, עמ׳ 35",
     "questionIds": [],
     "recallKeys": [
       "laws:14"
@@ -16731,8 +16731,8 @@
   {
     "id": "ch0-study-15",
     "chapter": "law",
-    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024), ומה נתוני מרשם המוגבלויות והרווחה העדכניים (2025)?",
-    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022; שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132). בנתוני למ״ס 344/2026 ל־2025: במרשם המוגבלויות רשומים כ־583,700 בני 65+ (42.2% מכלל הרשומים; ל־1,000 בני 80+: 654 יהודים ואחרים, 853 ערבים), ומקרב הרשומים ברווחה עם צורך מוגדר 34.9% זקוקים לעזרה בטיפול אישי וביומיום (נתוני ברוקדייל).",
+    "front": "עד כמה שכיח קושי רב בפעולות משק בית בקרב בני 75 ומעלה בקהילה לעומת בני 65–74?",
+    "back": "בממוצע בשנים 2020–2022, 36.3% מבני 75 ומעלה דיווחו על קושי רב או חוסר יכולת לבצע פעולות משק בית, לעומת 14.6% בגילי 65–74. ברוקדייל, עמ׳ 134",
     "questionIds": [],
     "recallKeys": [
       "laws:15"
@@ -17268,8 +17268,8 @@
   {
     "id": "ch49-study-recall-10",
     "chapter": "49",
-    "front": "What is the status of pharmacotherapy for sarcopenia, and what do TRAVERSE and the February 2025 FDA labeling change add for testosterone?",
-    "back": "No drug is approved for sarcopenia; hormone trials (estrogen–progesterone, DHEA, GH, GHRH, testosterone–GH, IGF-1), pioglitazone, and ACE inhibitors were negative, and Hazzard notes testosterone increases mass at <200–300 ng/dL (~6.9–10.4 nmol/L) without clear functional benefit. In TRAVERSE (2023), testosterone was noninferior to placebo for MACE (with more atrial fibrillation, acute kidney injury, and pulmonary embolism), and in February 2025 the FDA removed the cardiovascular boxed warning class-wide while retaining age-related hypogonadism Limitation of Use and requiring blood-pressure increase warnings (p737, p738).",
+    "front": "What is the status of pharmacotherapy for sarcopenia, and what did TRAVERSE find for testosterone?",
+    "back": "No drug is approved for sarcopenia; hormone trials (estrogen–progesterone, DHEA, GH, GHRH, testosterone–GH, IGF-1), pioglitazone, and ACE inhibitors were negative, and Hazzard notes testosterone increases mass at <200–300 ng/dL (~6.9–10.4 nmol/L) without clear functional benefit (pp737–738). In TRAVERSE (2023), testosterone was noninferior to placebo for MACE (with more atrial fibrillation, acute kidney injury, and pulmonary embolism). (Lincoff et al., 2023)",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-10"
@@ -19608,7 +19608,7 @@
   {
     "id": "ch74-study-recall-3",
     "chapter": "74",
-    "front": "How does the FDA boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?",
+    "front": "How does the boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?",
     "back": "Prasugrel is contraindicated in prior stroke or TIA, generally not recommended at age ≥75 (except high-risk diabetes or prior MI, 5 mg/day), and has added bleeding risk at body weight <60 kg; ticagrelor has no age restriction. In POPular AGE (≥70 y NSTE-ACS), clopidogrel caused less bleeding than ticagrelor/prasugrel (18% vs 24%) with noninferior net clinical benefit (p1140).",
     "questionIds": [],
     "recallKeys": [
@@ -21052,7 +21052,7 @@
     "id": "ch107-study-18",
     "chapter": "107",
     "front": "What is the recombinant zoster vaccine recommendation for immunocompromised adults today?",
-    "back": "Two doses for adults aged 19 or older who are or will be immunodeficient or immunosuppressed; the second dose can be given 1 to 2 months after the first when a shorter schedule helps (ACIP, 2022). The book's position, no ACIP recommendation, was the practice of its time. (p1730)",
+    "back": "Israel recommends recombinant zoster vaccine in two doses 2–6 months apart, from age 50 and from age 18 for specified high-risk conditions. The health basket covers routine vaccination from 65. Before immunosuppression the second dose may be given after 4 weeks. Israel MoH Compare the earlier book position on p1730.",
     "questionIds": [],
     "recallKeys": [
       "107s:18"
@@ -21234,7 +21234,7 @@
     "id": "ch80-study-12",
     "chapter": "80",
     "front": "Which pneumococcal vaccines does the chapter name for older patients, and what replaced them in current practice?",
-    "back": "The chapter names the 13-valent and 23-valent pneumococcal vaccines (p1232). Current practice is a single dose of PCV20 or PCV21 (or PCV15 followed at least 1 year later by PPSV23) from age 50 (ACIP, 2025), and in Israel PCV20 replaced PCV13 from February 2025.",
+    "back": "The chapter names the 13-valent and 23-valent pneumococcal vaccines (p1232). Israel recommends one dose of PCV20 from age 65, and from age 18 for specified risk conditions including chronic lung disease. Israel MoH",
     "questionIds": [],
     "recallKeys": [
       "80s:12"
@@ -22326,8 +22326,8 @@
   {
     "id": "ch11-study-4",
     "chapter": "11",
-    "front": "What are the USPSTF age windows for colorectal cancer screening and the standard average-risk test intervals?",
-    "back": "Routine screening at ages 45 to 75, selective individualized screening at 76 to 85, and not recommended after 85; intervals include annual FOBT/FIT, flexible sigmoidoscopy every 5 years, or colonoscopy every 10 years (pp162–163).",
+    "front": "How is an average-risk adult screened for colorectal cancer in Israel, and what follows a positive test?",
+    "back": "For average-risk adults, the chapter describes annual stool testing as one screening option (pp162–163). Israel’s population screening program offers average-risk adults annual fecal occult blood testing at ages 50–74. Refer a positive test for colonoscopy. Israel MoH",
     "questionIds": [],
     "recallKeys": [
       "11s:4"
@@ -22352,8 +22352,8 @@
   {
     "id": "ch11-study-6",
     "chapter": "11",
-    "front": "After how many years does low-dose chest CT show a lung-cancer mortality reduction, and what smoking criteria does Hazzard list?",
-    "back": "Mortality reduction emerges after 6 years (chest radiograph has no benefit); Hazzard cites annual low-dose CT at ages 55 to 74 (to 80 per USPSTF) with a 30-pack-year history who currently smoke or quit within 15 years (pp163–164).",
+    "front": "When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in Israel?",
+    "back": "A lung-cancer mortality reduction emerged after 6 years in the trial described (pp163–164). In Israel, low-dose CT screening is offered at 60–74 years after at least 20 pack-years to people who smoke or quit within 15 years. After a negative Lung-RADS 1 scan, repeat in two years. Israel MoH",
     "questionIds": [],
     "recallKeys": [
       "11s:6"
@@ -22365,8 +22365,8 @@
   {
     "id": "ch11-study-7",
     "chapter": "11",
-    "front": "Why do the authors advise against routine PSA screening in older men, and what is the USPSTF age cutoff?",
-    "back": "Any small mortality benefit takes more than 10 years, whereas testing can lead to earlier biopsy harms (hematuria, pain, infection) and overtreatment harms (incontinence, sexual dysfunction); USPSTF advises individualized choice at ages 55 to 69 and recommends against screening at 70 and older (book: >70) (p164).",
+    "front": "Why discuss PSA screening before ordering a test?",
+    "back": "Any small mortality benefit takes more than 10 years. Bleeding, pain or infection from biopsy and incontinence or sexual dysfunction after treatment can occur sooner (p164). Israel does not offer routine population screening with PSA. Discuss individual and family risk, potential benefit, and the risks of biopsy and overtreatment before testing. Israel MoH",
     "questionIds": [],
     "recallKeys": [
       "11s:7"
@@ -24654,8 +24654,8 @@
   {
     "id": "ch91-study-1",
     "chapter": "91",
-    "front": "What did the NLST and NELSON trials compare, and how did the 2021 USPSTF and Israeli Health Basket update LDCT screening?",
-    "back": "NLST compared 3 annual LDCT scans with chest radiographs (ages 55–74, ≥30 pack-years, quit ≤15 years), showing a 20% lung cancer mortality reduction (updated 16%), 6.7% all-cause mortality reduction, and 12.3-year NNS of 303. NELSON compared 4 LDCT rounds with no screening in men (24% mortality reduction; per-round false positives 10.4% vs 23.3% in NLST). USPSTF 2021 expanded criteria to ages 50–80 with ≥20 pack-years (quit ≤15 years); Israel's TIGAR pilot (57.9% early stage) led to Health Basket approval for ages 65–74 (Sept 2025), expanding to 60–74 in 2026 (p1422).",
+    "front": "What did NLST and NELSON show, and who qualifies for low-dose CT screening in Israel?",
+    "back": "NLST reported 20% fewer lung cancer deaths with low-dose CT than chest radiography. NELSON compared CT with no screening and reported 24% fewer lung cancer deaths in men (p1422). In Israel, low-dose CT screening is offered at 60–74 years after at least 20 pack-years to people who smoke or quit within 15 years. After a negative Lung-RADS 1 scan, repeat in two years. Israel MoH",
     "questionIds": [],
     "recallKeys": [
       "91s:1"
@@ -24941,7 +24941,7 @@
     "id": "ch66-study-8",
     "chapter": "66",
     "front": "Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?",
-    "back": "A selective serotonin reuptake inhibitor (SSRI) (such as citalopram, capped at 20 mg/day over age 60) or a serotonin-norepinephrine reuptake inhibitor (SNRI), alongside ongoing psychotherapy and after reviewing potentially aggravating medications (p1033–1034).",
+    "back": "A selective serotonin reuptake inhibitor (SSRI) (such as citalopram, capped at 20 mg/day over age 65 in Israel) or a serotonin-norepinephrine reuptake inhibitor (SNRI), alongside ongoing psychotherapy and after reviewing potentially aggravating medications (p1033–1034). Israeli Cipramil label",
     "questionIds": [],
     "recallKeys": [
       "66s:8"
@@ -24967,7 +24967,7 @@
     "id": "ch66-study-10",
     "chapter": "66",
     "front": "How does the chapter approach initial anxiolytic dosing in older adults?",
-    "back": "Start at about half the usual younger-adult starting dose, reassess early tolerability and response over weeks (monitoring serum sodium for SIADH with SSRIs, SNRIs, TCAs, and mirtazapine per Beers 2023 Table 4), and respect geriatric ceilings (citalopram ≤20 mg/day over age 60; escitalopram 10 mg/day) (p1034).",
+    "back": "Start at about half the usual younger-adult starting dose, reassess early tolerability and response over weeks (monitoring serum sodium for SIADH with SSRIs, SNRIs, TCAs, and mirtazapine per Beers 2023 Table 4), and respect geriatric ceilings (citalopram ≤20 mg/day over age 65 in Israel; escitalopram 10 mg/day) (p1034). Israeli Cipramil label",
     "questionIds": [],
     "recallKeys": [
       "66s:10"
@@ -25760,7 +25760,7 @@
     "id": "ch23-study-11",
     "chapter": "23",
     "front": "What two formulations of naltrexone are used, and why is naltrexone often first-line for AUD in older adults?",
-    "back": "Daily oral dosing (50–100 mg/day; FDA standard 50 mg/day) or 380 mg deep gluteal IM injection monthly. It is the only AUD drug tested in short-term older-adult RCTs, is generally well tolerated, is safe with HIV medications, and (orally) can be started while still drinking (p324–p325).",
+    "back": "Daily oral dosing (50–100 mg/day; standard 50 mg/day) or 380 mg deep gluteal IM injection monthly. It is the only AUD drug tested in short-term older-adult RCTs, is generally well tolerated, is safe with HIV medications, and (orally) can be started while still drinking (p324–p325).",
     "questionIds": [],
     "recallKeys": [
       "23s:11"
@@ -26137,7 +26137,7 @@
     "id": "ch36-study-25",
     "chapter": "36",
     "front": "Which nonhormonal drugs treat vasomotor symptoms?",
-    "back": "The book names paroxetine, clonidine and gabapentin, each with significant side effects in older adults, and calls paroxetine the only FDA-approved nonhormonal agent (p540). Current practice: paroxetine mesylate and fezolinetant are FDA-approved, and evidence for clonidine is inconsistent (Harrison 22e, pp3143, 3145).",
+    "back": "The book names paroxetine, clonidine and gabapentin, each with significant side effects in older adults, and calls paroxetine the only approved nonhormonal agent (p540). Current practice: paroxetine mesylate and fezolinetant are approved, and evidence for clonidine is inconsistent (Harrison 22e, pp3143, 3145).",
     "questionIds": [],
     "recallKeys": [
       "36s:25"
@@ -28738,7 +28738,7 @@
     "id": "ch18-study-2",
     "chapter": "18",
     "front": "How frequent are posthospital medication discrepancies, uncommunicated pending labs, and postdischarge adverse events?",
-    "back": "Medication errors or discrepancies affect 30%–50% of patients; 1/3 discharge with uncommunicated pending lab tests (≥10% actionable); and 1 in 5 (19%) adult medical patients experience an adverse event within 3 weeks of discharge, with >50% of avoidable events tied to poor inter-provider communication (p250, p252).",
+    "back": "Medication errors or discrepancies affect 30%–50% of patients; ~1/3 discharge with uncommunicated pending lab tests (≥10% actionable); and ~1 in 5 (19%) adult medical patients experience an adverse event within 3 weeks of discharge, with >50% of avoidable events tied to poor inter-provider communication (p250, p252).",
     "questionIds": [],
     "recallKeys": [
       "18s:2"
@@ -28763,8 +28763,8 @@
   {
     "id": "ch18-study-4",
     "chapter": "18",
-    "front": "Why are last-minute discharge order changes especially hazardous when transferring to a skilled nursing facility?",
-    "back": "Skilled nursing facilities often lack on-site pharmacies and central supply services and may already hold conflicting summary versions; unavoidable late changes must be communicated directly (e.g., by phone) before patient transport to prevent long delays (p256–257).",
+    "front": "Why are last-minute discharge order changes especially hazardous when transferring to a post-acute nursing facility?",
+    "back": "Receiving facilities may lack on-site pharmacies and central supply services and may already hold conflicting summary versions; unavoidable late changes must be communicated directly (e.g., by phone) before patient transport to prevent long delays (p256–257).",
     "questionIds": [],
     "recallKeys": [
       "18s:4"
@@ -29297,7 +29297,7 @@
     "id": "ch17-study-15",
     "chapter": "17",
     "front": "In Israel, who funds a nursing-ward resident's hearing aid or urology consult, and what are the newest Israeli nursing-benefit, institutionalization, and welfare-registration figures?",
-    "back": "The resident's health fund (קופת חולים) continues funding health-basket medications, specialist consultations, and medical equipment including hearing aids (Procedure 0.4.4). By end-2025, 392,000 (30% of pension-age; OECD 12%) received BTL nursing benefits (State Comptroller June 2026; vs. 362,119 / 28.9% end-2023 and 16.2% in 2015), 54,000 (4%) of adults 65+ lived in institutions (CBS 344/2026, end-2025; 1.7% in LTC institutions end-2023, Shnaton 2025), and 201,200 aged 65+ were registered with municipal social services in 2025 (CBS 344/2026; 16.3% / 204.7k end-2023 after the 2019 BTL transfer vs. 30.2% in 2015 exam data) (compare community preference on p237).",
+    "back": "The resident's health fund (קופת חולים) continues funding health-basket medications, specialist consultations, and medical equipment including hearing aids (Procedure 0.4.4). By end-2025, ~392,000 (~30% of pension-age; OECD ~12%) received BTL nursing benefits (State Comptroller June 2026; vs. 362,119 / 28.9% end-2023 and 16.2% in 2015), ~54,000 (~4%) of adults 65+ lived in institutions (CBS 344/2026, end-2025; 1.7% in LTC institutions end-2023, Shnaton 2025), and ~201,200 aged 65+ were registered with municipal social services in 2025 (CBS 344/2026; 16.3% / 204.7k end-2023 after the 2019 BTL transfer vs. 30.2% in 2015 exam data) (compare community preference on p237).",
     "questionIds": [],
     "recallKeys": [
       "17s:15"

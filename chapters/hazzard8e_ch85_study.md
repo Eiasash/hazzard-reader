@@ -55,7 +55,7 @@ A therapeutic PPI trial has been proposed as a diagnostic test: meta-analyses gi
 
 **Twenty-four-hour esophageal pH testing** helps before antireflux surgery and when symptoms do not respond to treatment. With persistent symptoms and a negative endoscopy, an abnormal test suggests the need for more aggressive therapy and a normal one a functional disorder; with persistent esophagitis, a normal test separates drug-induced or biliary injury from acid reflux. In older patients **esophageal manometry** is used mainly to localize the LES before pH testing and to assess peristalsis before surgery (p1317).
 
-> Current practice (not the book): In dysphagia, consider eosinophilic esophagitis (EoE) alongside peptic stricture, motility disorders and cancer. Diagnosis needs biopsies showing a peak of 15 or more eosinophils per high-power field; treatment options are a PPI (effective in 30%–50%), elimination diets, swallowed topical glucocorticoids (effective in 50%–80%) and dupilumab, the first FDA-approved EoE treatment, injected subcutaneously once a week — Harrison 22e, pp. 2510–2512.
+> Current practice (not the book): In dysphagia, consider eosinophilic esophagitis (EoE) alongside peptic stricture, motility disorders and cancer. Diagnosis needs biopsies showing a peak of 15 or more eosinophils per high-power field; treatment options are a PPI (effective in 30%–50%), elimination diets, swallowed topical glucocorticoids (effective in 50%–80%) and dupilumab, a treatment approved for EoE, injected subcutaneously once a week — Harrison 22e, pp. 2510–2512.
 
 ### Los Angeles grading
 
@@ -84,7 +84,7 @@ Antacids and alginic acid relieve symptoms in mild, nonerosive disease but do no
 
 **Prokinetic drugs**, including **metoclopramide**, clebopride, domperidone and levosulpiride, alone or with antisecretory drugs, are only moderately effective in GERD; no controlled trials have studied them in older adults, who are more likely than younger people to have tardive dyskinesia, mental confusion, drowsiness and age-related renal dysfunction on them (p1319). They have not been shown to be superior to placebo (Key Clinical Point 1, p1315): for healing esophagitis the relative risk versus placebo was 0.71 (95% confidence interval [CI] 0.46–1.10, not significant) (Figure 85-5, p1320). Antireflux therapy therefore rests on suppressing acid with H2-blockers and PPIs (p1319). *Asked May 2024 Basic.*
 
-> Current practice (not the book): Metoclopramide carries a boxed warning for tardive dyskinesia, a potentially irreversible movement disorder whose risk rises with duration and cumulative dose, and has not been shown safe and effective for reflux for longer than 12 weeks — FDA Reglan (metoclopramide) label, 2026.
+> Current practice (not the book): Tardive dyskinesia can be irreversible and the risk rises with cumulative exposure to metoclopramide. The Israeli Pramin label usually limits adult treatment to **five days**, with separate instructions for diabetic gastroparesis. [Israeli Pramin label](https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_10_518598923.pdf#page=2)
 
 **PPIs heal erosive esophagitis more effectively than histamine-2 receptor antagonists (H2RAs or H2-blockers).** In meta-analyses of 34 trials (1314 participants), PPIs relieved heartburn better than H2RAs and prokinetics, both in patients treated empirically and in endoscopy-negative reflux disease: the PPI-versus-placebo relative risk was **0.37** (95% CI 0.32–0.44) with empirical treatment and **0.71** (0.65–0.78) in endoscopy-negative disease (Figure 85-4, p1319). In 134 trials (35,978 patients) standard-dose PPIs and H2RAs, but not prokinetics, healed esophagitis better than placebo: relative risk **0.22** (0.15–0.31) for PPIs and **0.74** (0.66–0.84) for H2RAs; in 26 trials (4032 participants) PPIs beat H2RAs alone or with a prokinetic (0.51, 0.44–0.59) (Figure 85-5, p1319–1320). PPI is the most effective therapy for heartburn relief and healing, and H2-blocker therapy is also effective (p1319).
 
@@ -132,7 +132,7 @@ PPIs are prescribed widely and often for long periods, and Figure 85-10 diagrams
 
 - **Barrett esophagus, gastric cancer, polyps.** There is no evidence that long-term PPIs increase neoplastic progression in Barrett esophagus; a meta-analysis of observational studies associated them with a decreased risk of esophageal adenocarcinoma and/or high-grade dysplasia. Data on gastric cancer conflict. Fundic gland polyps are associated with acid suppression and common, but carry no neoplastic risk and lack clinical significance (p1322). *Asked December 2021.*
 - **Hypergastrinemia.** PPIs bind the parietal-cell H+/K+-ATPase irreversibly, so long-term use can raise serum gastrin and cause diffuse or micronodular enterochromaffin-like (ECL) cell hyperplasia, of uncertain clinical relevance (p1322).
-- **Iron, vitamin B12 and magnesium.** Whether chronic PPI therapy causes iron-deficiency anemia remains uncertain. Long-term use is associated with vitamin B12 deficiency, especially in older people, so assess B12 in long-term users who are older, poorly nourished or need lifelong PPIs (such as in Zollinger-Ellison syndrome). Long-term use can be associated with subclinical magnesium deficiency, seen in hospitalized adults, and the FDA has suggested monitoring serum magnesium (p1322).
+- **Iron, vitamin B12 and magnesium.** Whether chronic PPI therapy causes iron-deficiency anemia remains uncertain. Long-term use is associated with vitamin B12 deficiency, especially in older people, so assess B12 in long-term users who are older, poorly nourished or need lifelong PPIs (such as in Zollinger-Ellison syndrome). Long-term use can be associated with subclinical magnesium deficiency, seen in hospitalized adults, and consider monitoring serum magnesium (p1322).
 - **Fractures.** Acid suppression may impair calcium absorption, and long-term PPI therapy has been associated with an increased risk of hip, wrist or spine fractures, higher with multiple daily doses and with therapy for **1 year or longer**; old age and female sex add risk (p1322–1323).
 - **Enteric infections.** In a large population study, people on acid-lowering drugs had a **threefold** higher risk of bacterial diarrhea than people taking antihypertensive or antiasthmatic drugs, older patients being especially susceptible to Salmonella and Campylobacter. A meta-analysis of 56 studies (356,683 patients) associated PPI use with about **twice the risk of Clostridioides difficile infection**, with no difference between ages under 65 and 65 or older (p1323). *Asked December 2021.*
 - **Community-acquired pneumonia.** Observational studies suggested more hospitalization for pneumonia, but confounding limits them; meta-analyses showed that long-term PPI and H2-blocker use is not associated with an increased risk of hospitalization for community-acquired pneumonia (p1323).
@@ -159,7 +159,7 @@ A **peptic ulcer** is a break in the mucosa of the stomach or duodenum, a deeper
 
 Worldwide prevalence is 0.1%–4.7% and annual incidence 0.19%–0.3%; duodenal ulcers are commoner in Western populations and gastric ulcers in Asia. Overall prevalence and incidence are falling, but the incidence of ulcer disease and its complications rises with age (p1324). In Finland (2000–2008), the annual incidence of ulcers and of severe complications rose steeply at older ages in both sexes and was higher in men (Figure 85-12, p1325). Hospitalization and mortality from upper GI ulcer complications are highest in adults aged 65 and older, rising sharply above age 75 (p1326).
 
-### Causes
+### Causes of peptic ulcer disease
 
 The two main causes in older patients are **H. pylori infection** and **mucosa-damaging drugs such as NSAIDs and aspirin**, which can coexist (Figure 85-15, p1325–1326):
 
@@ -254,7 +254,7 @@ A deprescribing decision that removes gastroprotection while the patient continu
 
 Although overall UGIB incidence and mortality have fallen, UGIB remains a major cause of admission and death in older people: admissions for acute UGIB rise **30-fold** between the third and ninth decades, and **70%** of acute episodes occur in people older than 60; hospitalization is associated with age above 80, limited instrumental activities of daily living (IADL), multiple comorbidities, and polypharmacy (p1331). Variceal hemorrhage mortality has historically exceeded 30% and has fallen, but those data come from cohorts with a mean age well below 65 (p1331–1332).
 
-### Causes
+### Causes of upper gastrointestinal bleeding
 
 Table 85-7 gives the endoscopic diagnoses (p1332): peptic ulcer 31%–67%, erosive gastritis 7%–31%, variceal bleeding 4%–20%, esophagitis 3%–12%, Mallory-Weiss tear 4%–8%, neoplasm 2%–8%, other 2%–8% and none 3%–19%.
 
@@ -386,7 +386,7 @@ For a bleeding ulcer on low-dose aspirin, ask why the aspirin was prescribed. Th
 - Standard daily PPI doses: omeprazole **20 mg**, pantoprazole **40 mg**, lansoprazole **30 mg**, rabeprazole **20 mg**, esomeprazole **40 mg**; half and double doses halve or double these (Figure 85-9, p1322).
 - Healing courses: NERD standard dose **4–8 weeks**; Los Angeles A or B standard dose **8–12 weeks**; C or D double dose **8–12 weeks**; extra-digestive GERD **at least 12 weeks** (Figure 85-9, p1322).
 - Relapse after stopping an effective regimen: **70%–90% a year**; stopping maintenance PPI at 6 months in people older than 65: remission at 12 months **95%** (continued) versus **33%** (stopped) (p1319–1321).
-- Current practice (not the book): empiric once-daily PPI for **8 weeks** in classic GERD without alarm features, then attempt to stop; indefinite maintenance for Los Angeles C or D (ACG 2022); metoclopramide not shown safe beyond **12 weeks** (FDA label).
+- Current practice (not the book): empiric once-daily PPI for **8 weeks** in classic GERD without alarm features, then attempt to stop; indefinite maintenance for Los Angeles C or D (ACG 2022).
 
 **Long-term PPI safety**
 

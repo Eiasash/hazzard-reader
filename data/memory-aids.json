@@ -679,32 +679,29 @@
         "revisionGroup": "Modifiable context"
       },
       {
-        "title": "Brookdale Statistical Yearbook (65+ in Israel, 2025 ed. No. 27 & 2024 ed. No. 26) — Demographics, Living & Economic Status — not from Hazzard",
-        "mnemonic": "1.25M (12.8%); 80+ is 23.7%; Couple+kids 12% / Single+kids 5%; Work 22%, Income supp. down from 27% to 17.3%",
-        "source": "Myers-JDC-Brookdale Institute, The 65+ Population in Israel: Statistical Yearbook 2025 (No. 27) & 2024 (No. 26), Infographic & Chs. 1, 3, 4",
+        "title": "Older adults in Israel: population, housing and income",
+        "mnemonic": "In 2025, about one in four Israelis aged 65 or older lived alone.",
+        "source": "Israel CBS 2026 and Brookdale yearbooks 2024–2025",
         "groups": [
           {
-            "title": "Population Size, Internal Aging & Subgroups (2025 Yearbook pp. 34, 43, 48–49; 2024 Yearbook p. 49)",
+            "title": "Population",
             "items": [
-              "At the end of 2023 (2025 Yearbook), Israel had 1,254,200 adults aged 65 and older (an addition of 52,400 in 2023), comprising 12.8% of the population (Table 1.1 lists 12.7% end-of-year; Infographic p. 34 lists 12.8%), up from 4.8% in 1955 and projected to reach 14% by 2040—still lower than most Organization for Economic Cooperation and Development peers (2024 map: Japan 30%, Italy 24%, Spain 21%, UK 19%, US 18%, Israel 12%).",
-              "Internal aging (Table 1.4, p. 49): At end of 2023, 43.9% of 65+ were aged 75+ and 23.7% were aged 80+ (2024 Yearbook end-of-2022 data: 42.4% aged 75+ and 23.4% aged 80+); by 2030, 49.7% of 65+ are projected to be 75+.",
-              "The Arab population is younger than the Jewish and others population (6% compared with 15% aged 65 and older today, projected to reach 11% compared with 16% by 2045). Women's share rises from 55% at age 65 to 64% at age 95, and the Israeli-born share among Jewish adults aged 65 and older rose from 3% in 1960 to 37% in 2023."
+              "At the end of 2025, about 1,316,700 Israelis were aged 65 or older (13.3% of residents). [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "At the end of 2025, about 46% of Israelis aged 65 or older were at least 75. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)"
             ]
           },
           {
-            "title": "Living Arrangements, Institutions & Social Services (2025 Yearbook pp. 41–42, 54, 116)",
+            "title": "Living arrangements",
             "items": [
-              "Household composition among community-dwelling adults aged 65 and older (Table 1.34, p. 116, 2023 data): 48.8% live as a couple without children, 22.9% live alone (18.0% at ages 65 to 74; 29.3% at ages 75 and older; 31.6% of women compared with 12.4% of men), 12.3% live as a couple with children (2024 Yearbook 2022 data: 11.6%, rounded to about 12%), 4.8% are a single parent with children (2024 Yearbook 2022 data: 4.9%, rounded to about 5%), and 11.2% live in other arrangements.",
-              "Institutional residence (Infographic p. 42 and p. 54): 98.3% of adults aged 65 and older live in the community and only 1.7% reside in institutions overall—0.6% at ages 65 to 74, 2.1% at ages 75 to 84, and 5.9% at ages 85 and older.",
-              "Social services registration (2025 Yearbook p. 264): at the end of 2023, 204,700 adults aged 65 and older (16.3%) were registered in municipal social services departments (Infographic p. 41: treated in welfare services 9% at ages 65 to 74 and 26% at ages 75 and older). This is lower than in pre-2019 publications because automatic registration of long-term care benefit recipients ended in 2019 when long-term care case management transferred to the National Insurance Institute."
+              "In 2025, about 24% of Israelis aged 65 or older lived alone, and about 4% lived in institutions. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "Among Israelis aged 65 or older in 2025, about 32% of women and 14% of men lived alone. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)"
             ]
           },
           {
-            "title": "Labor Force, Income Supplement & Pensions (2025 Yearbook pp. 38–39, 220)",
+            "title": "Work and income",
             "items": [
-              "Labor force participation of 65+ fell from 20% (1970) to a trough of 9% (2000), then rose after raising the retirement age to 22% in 2020 and 2023 — well above many OECD countries (2023: South Korea 38%, Japan 26%, Israel 22%, US 19%, UK 12%, Germany 9%, France 4%).",
-              "Income supplement (hashlamat hachnasa) as a share of all old-age and survivors pension recipients has steadily declined (Table 3.18, p. 220): from 27.0% in 2005, to 24.8% in 2010, 19.7% in 2018, 18.1% in 2023, and 17.3% in 2024 (Infographic p. 39 plots 27% in 2005 to 18% in 2023).",
-              "Occupational pensions & income: about half of non-working older adults (men 67+, women 62+) receive a pension (53% men, 43% women); net monetary income per standard person (2022) is lower for 65+ living alone (6,981 NIS) than for 65+ living with a spouse (9,890 NIS; all households 8,337 NIS). Higher education among 65+ rose from 26% (2000) to 48% (2023)."
+              "In Israel, 21.8% of people aged 65 or older participated in the labor force in 2025. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "Among men aged 67 or older and women aged 62 or older, income supplement receipt fell from 27% in 2005 to 18% in 2022. [Brookdale 2024, p39](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=41)"
             ]
           }
         ],
@@ -739,33 +736,30 @@
         "revisionGroup": "Population aging and its measurement"
       },
       {
-        "title": "Brookdale Statistical Yearbook (65+ in Israel, 2025 ed. No. 27 & 2024 ed. No. 26) — Life Expectancy, Disability, LTC & Hospital Utilization — not from Hazzard",
-        "mnemonic": "LE 85.7F / 81.7M (gap ~4y, Monaco #1); at 65 rises to 87F / 84.4M; 75+ mobility 37%; 85+ LTC 75%; >1/3 hosp (39%), ED 2.5x",
-        "source": "Myers-JDC-Brookdale Institute, The 65+ Population in Israel: Statistical Yearbook 2025 (No. 27) & 2024 (No. 26), Infographic & Chs. 2, 4",
+        "title": "Older adults in Israel: life expectancy, function and hospital care",
+        "mnemonic": "In 2022, emergency department visits per person were about 2.5 times more frequent at 85+ than at 65–74.",
+        "source": "Israel CBS 2026 and Brookdale yearbooks 2024–2025",
         "groups": [
           {
-            "title": "Life Expectancy at Birth & Conditional Older Ages (2025 Yearbook pp. 35, 129–130; 2024 Yearbook pp. 35, 131–132)",
+            "title": "Life expectancy",
             "items": [
-              "At birth in 2023 (2025 Yearbook p. 129), life expectancy in Israel was 85.7 years for women and 81.7 years for men—a 4.0-year female advantage (up from 2022 data in the 2024 Yearbook: 84.8 years for women and 80.7 years for men, a 4.1-year gap). Life expectancy in Israel rose by about 12 years since 1975: from 74 years for women and 70 for men in 1975, to 80 for women and 76 for men in 1995, 84 for women and 80 for men in 2015, and 86 for women and 82 for men in 2023 (rounded on Infographic p. 35).",
-              "International life expectancy comparison (Infographic p. 35, 2023 data): Monaco ranks #1 (about 86 years), Japan #4 (about 85 years), Israel #29 (about 82 years overall), Jordan #83 (78 years), Mexico #127 (75 years), and Nigeria #236 (55 years).",
-              "Conditional remaining life expectancy (2018–2022, identical in 2024 and 2025 Yearbooks): at age 65, women have 22.0 additional years (mean expected age 87.0) and men have 19.4 additional years (expected age 84.4); at age 75, women have 13.7 additional years (expected age 88.7) and men have 12.1 additional years (expected age 87.1)."
+              "In 2025, remaining life expectancy at age 65 in Israel was 23.0 years for women and 20.2 years for men. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "In the 2018–2022 life tables, a woman reaching 65 could expect another 22 years on average, to age 87. [Brookdale 2024, p132](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=134)"
             ]
           },
           {
-            "title": "Functional Limitations, LTC Benefit & Road Casualties (2025 Yearbook pp. 36, 40–41, 132–133, 265)",
+            "title": "Function and care",
             "items": [
-              "Community functional difficulty (2022–2024 average, severe difficulty or unable, Infographic p. 36 and p. 132): walking or climbing stairs affected 20.7% (about 21%) at ages 65 to 74 and 37.4% (about 37%) at ages 75 and older (2024 Yearbook 2020–2022 average: 18.6% at ages 65 to 74 and 36.8% at ages 75 and older); household chores affected 17.7% (about 18%) at ages 65 to 74 and 36.7% (about 37%) at ages 75 and older; and dressing or bathing affected 9.0% (about 9%) at ages 65 to 74 and 20.0% (about 20%) at ages 75 and older.",
-              "National Insurance long-term care benefit (gimlat siud, p. 41 and p. 265): at the end of 2023, 362,119 were eligible (28.9% of the target population: men aged 67 and older, women aged 62 and older; surging from 176,135 in 2018 after the November 2018 long-term care reform). Receipt rises steeply with age and is higher in women than men at every age (32.2% of women compared with 26.0% of men overall), reaching 75.2% among all adults aged 85 and older (Infographic p. 41: 79% of women compared with 69% of men at ages 85 and older). Paid help is employed by 19% at ages 65 to 74 and 42% at ages 75 and older.",
-              "Road traffic casualties (Infographic p. 36 and p. 133): adults aged 65 and older are overrepresented in severe injuries compared with their about 12.8% population share—accounting for 21% of fatalities, 19% of serious injuries, and 10% of minor injuries (in 2023: 1,918 injured and 77 killed; 31.0% pedestrians, 44.9% drivers). Loneliness is reported by 27% of adults aged 65 and older (32% of women, 20% of men) compared with 21% of the general population, and 57.7% (about 58%) rate their health as good or very good."
+              "Among community-dwelling Israelis in 2020–2022, 36.8% at age 75 or older reported major difficulty or inability to walk or climb stairs, compared with 18.6% at ages 65–74. [Brookdale 2024, p134](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=136)",
+              "By the end of 2025 about 392,000 people received the Israeli National Insurance long-term care benefit. [State Comptroller 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf)"
             ]
           },
           {
-            "title": "Emergency Department, Hospitalizations & HMOs (2025 Yearbook pp. 37, 131, 133–135; 2024 Yearbook pp. 135–136)",
+            "title": "Hospital use",
             "items": [
-              "Emergency department visits (2022, Table 2.21, identical in the 2024 and 2025 Yearbooks): adults aged 65 and older represent 23.3% of all emergency department visits. The visit rate per 1,000 rises about 2.5-fold with age from 419.0 at ages 65 to 74, to 712.3 at ages 75 to 84, and 1,046.8 at ages 85 and older; 22.2% are repeat visits within 1 month.",
-              "General hospitalizations (2023, Tables 2.22–2.26): adults aged 65 and older account for 38.8% (Infographic p. 37: 39%, over one-third and 3 times their population share; adults aged 75 and older account for 22.1%). The admission rate rises sharply with age: 369 per 1,000 overall in 2023, from 283 at ages 65 to 74 to 588 at ages 85 and older (2024 Yearbook 2022 data: 377 overall, 282 at ages 65 to 74 to 660 at ages 85 and older).",
-              "Internal medicine is the #1 hospital department for 65+ (44.0% in 2023; 41.2% in 2024 Yearbook 2022 data), NOT geriatrics. Mean length of stay in 2023 was 4.7 days; longest LOS departments are bone marrow transplantation, acute geriatrics, and COVID-19 ICU (NOT general surgery).",
-              "HMOs (Nov 2024, p. 135 & Infographic p. 37): Clalit has the highest proportion of 65+ members (14.4%, Infographic 14%) and insures 55.5% of all 65+ (62.0% of 85+), ahead of Maccabi (12.9% / 13%), Leumit (12.3% / 12%), and Meuhedet (9.9% / 10%). Leading cause of death in Israel (65+ and overall) is malignant neoplasms (p. 131)."
+              "In Israel in 2022, emergency department visits per 1,000 people were about 2.5 times as frequent at age 85 or older as at ages 65–74 (1,046.8 vs 419). [Brookdale 2024, p135](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137)",
+              "In Israel in 2023, adults aged 65 or older accounted for 38.8% of general hospital admissions. [Brookdale 2025](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)",
+              "Internal medicine accounted for the largest share of general hospital admissions among people aged 65 or older in 2023 (44.0%). [Brookdale 2025](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)"
             ]
           }
         ],
@@ -1626,7 +1620,7 @@
             "items": [
               "80-year-old with transient ischemic attack (TIA) and >70% carotid Doppler stenosis: before ordering MRA, ask whether the patient would consider carotid endarterectomy — if no, further testing is not warranted",
               "Weigh comorbidities and function: advanced dementia and poor functional status make surgical benefit questionable due to competing morbidity and difficulty with perioperative care and rehabilitation",
-              "Lowest specificity for noncontrast MRA and DUS (84% each) meant MRA alone could lead to inappropriate surgery in up to 1 in 7 patients; Hazzard states patients will likely require intra-arterial angiography (small but real risk). In current practice (ESVS 2023, Recs 1, 2, and 5), evaluate with duplex ultrasound, CTA, and/or MRA (Class I, Level B), corroborate duplex with CTA, MRA, or repeat duplex by a second operator when endarterectomy is considered (Class I, Level B), and avoid intra-arterial digital subtraction angiography (DSA) unless noninvasive imaging shows significant discrepancies (Class III, Level B)"
+              "Before carotid endarterectomy, confirm a duplex result with CT angiography, MR angiography, or repeat duplex by a second operator. Reserve catheter angiography for significant disagreement between noninvasive studies. [ESVS 2023](https://doi.org/10.1016/j.ejvs.2022.04.011)"
             ]
           }
         ],
@@ -2309,8 +2303,8 @@
             "title": "Inpatient units, hip-fracture comanagement & posthospital CGA (p130–131)",
             "items": [
               "Virtually all comprehensive geriatric assessment (CGA) studies demonstrate improved detection and documentation of geriatric problems, but problem identification alone has not always translated into improved outcomes (p118, 130)",
-              "Inpatient Geriatric Evaluation and Management Units (GEMUs), also called Acute Care of the Elderly (ACE) units (unit physicians assume primary care plus a dedicated geriatric team; mobile ACE services replicate the core elements without a dedicated ward): a 29-trial meta-analysis (through 2016) found recipients were slightly more likely to be living at home (relative risk [RR] 1.06) and less likely to be in a nursing home (RR 0.80) at 3 to 12 months compared with usual care, with little or no difference in mortality or dependence (book p130 prints “There were benefits on mortality, functional dependence, cognitive function, or length of stay” [sic — omits “no”; Ellis 2017 Cochrane review]); earlier studies showed larger gains, suggesting usual hospital care may be improving (p130)",
-              "Hip-fracture comanagement (geriatrician and surgeon sharing responsibility): an 8-randomized-trial meta-analysis showed fewer discharges to an increased level of care compared with the pre-hospital living situation and a nonsignificant trend toward lower inpatient mortality; a separate 12-study meta-analysis found shorter length of stay and fewer complications, though evidence quality was low (p130) (Cochrane 2018, eight trials, seven in hip fracture: discharge to a higher level of care RR 0.71; mortality RR 0.85, 95% confidence interval 0.68–1.05)",
+              "Inpatient comprehensive geriatric assessment made older patients slightly more likely to be living at home 3–12 months later (relative risk 1.06) and less likely to live in a nursing home (0.80). Mortality and dependence changed little. [Ellis 2017](https://pubmed.ncbi.nlm.nih.gov/28898390/)",
+              "Among older surgical patients, mostly after hip fracture, geriatric assessment reduced discharge to a higher level of care (relative risk 0.71). The mortality estimate was uncertain. [Cochrane 2018](https://pubmed.ncbi.nlm.nih.gov/29385235/)",
               "Posthospital discharge CGA has inconsistent evidence: in 1 randomized trial, CGA reduced hospital readmissions with NO differences in functional decline, post-discharge acute care visits or depression at 24 weeks; a systematic review found CGA components in care-transition interventions that reduced rehospitalizations and emergency department visits, and CGA for patients discharged home from the emergency department reduced emergency visits and hospital admissions (p130–131)"
             ]
           },
@@ -2994,7 +2988,7 @@
           {
             "title": "Prevalence and underlying cortical functions (p151, p153)",
             "items": [
-              "Incapacity affects 26% of medical inpatients vs 2.8% of healthy older controls yet is recognized by clinicians in only 42% of affected patients (current practice, Sessums et al., JAMA 2011); clinicians evaluate capacity by both testing cognitive dysfunction and directly observing decision making (p153).",
+              "Incapacity affects 26% of medical inpatients vs 2.8% of healthy older controls yet is recognized by clinicians in only 42% of affected patients (current practice, Sessums et al. 2011); clinicians evaluate capacity by both testing cognitive dysfunction and directly observing decision making (p153).",
               "Three cortical functions support but never replace the four elements: immediate memory—immediate registration and repetition of newly presented items over seconds (Harrison 22e, p3380; the book prints 'rehearsed or consolidated materials' [sic], which describes long-term memory)—language (comprehension tracks understanding; expressive lesions cause word misuse or paraphasic errors), and frontal lobe executive function (p151, p153).",
               "Frontal lobe abilities (concentrating, filtering stimuli, abstract reasoning, organizing/self-applying information, initiating, problem solving, self-monitoring, judgment) can disrupt all four elements—understanding, appreciation, reasoning, and expressing a choice (p153; book omits 'appreciation' [sic])."
             ]
@@ -3003,8 +2997,8 @@
             "title": "Cognitive screens, validated capacity tools, and sliding scale (p153)",
             "items": [
               "No single cognitive screening cutoff determines capacity; Hazzard recommends cortical-plus-frontal screens such as St Louis University Mental Status (SLUMS) or Montreal Cognitive Assessment (MoCA) as triggers for item-level analysis, with neuropsychological testing for complex cases (p153).",
-              "Standard screens correlate poorly with consent capacity: on the Mini-Mental State Examination (MMSE), scores <20 raise incapacity likelihood (likelihood ratio [LR] 6.3), 20–24 have no effect (LR 0.87), and >24 lower likelihood (LR 0.14) without excluding executive deficits (current practice, Harrison 22e, p3877; Sessums et al., JAMA 2011).",
-              "Validated capacity instruments—Aid to Capacity Evaluation (ACE; best-supported bedside tool, positive LR 8.5, negative LR 0.21), MacArthur Competence Assessment Tool–Treatment (MacCAT-T; tests all four elements, though lengthy), and Capacity to Consent to Treatment Instrument (CCTI; validated in mild-to-moderate Alzheimer disease)—are applied along Drane's three-level sliding scale requiring a stricter threshold as decision risk rises (current practice, Harrison 22e, p3877; Sessums et al., JAMA 2011; Drane, JAMA 1984)."
+              "Standard screens correlate poorly with consent capacity: on the Mini-Mental State Examination (MMSE), scores <20 raise incapacity likelihood (likelihood ratio [LR] 6.3), 20–24 have no effect (LR 0.87), and >24 lower likelihood (LR 0.14) without excluding executive deficits (current practice, Harrison 22e, p3877; Sessums et al. 2011).",
+              "Validated capacity instruments—Aid to Capacity Evaluation (ACE; best-supported bedside tool, positive LR 8.5, negative LR 0.21), MacArthur Competence Assessment Tool–Treatment (MacCAT-T; tests all four elements, though lengthy), and Capacity to Consent to Treatment Instrument (CCTI; validated in mild-to-moderate Alzheimer disease)—are applied along Drane's three-level sliding scale requiring a stricter threshold as decision risk rises (current practice, Harrison 22e, p3877; Sessums et al. 2011; Drane, JAMA 1984)."
             ]
           },
           {
@@ -3544,7 +3538,7 @@
             "title": "Influenza (p60, 165)",
             "items": [
               "Influenza causes winter epidemics that disproportionately affect older adults; annual vaccination reduces influenza morbidity and mortality and is recommended for everyone aged 6 months or older (the book writes 'older than 6 months') (p165; Harrison 22e, p1005).",
-              "The book says only that there is some evidence that a high-dose vaccine may be more effective in eliciting an immunogenic response in adults older than 65 (p165); in a randomized trial of 31,989 adults aged 65 or older, high-dose vaccine (60 µg of hemagglutinin per strain, four times the standard 15 µg) had a relative efficacy of 24.2% against laboratory-confirmed influenza compared with standard dose (chapter 3, p60, calls the endpoint influenza-like illness; DiazGranados, NEJM 2014).",
+              "In adults aged 65 or older, high-dose influenza vaccine reduced laboratory-confirmed influenza illness by 24.2% relative to standard dose in a randomized trial. [DiazGranados 2014](https://pubmed.ncbi.nlm.nih.gov/25119609/)",
               "Current practice (not the book): at 65 or older a high-dose inactivated, recombinant or adjuvanted inactivated influenza vaccine is preferentially recommended, and if none is available any age-appropriate influenza vaccine should be given (ACIP since 2022; CDC, 2026–27 season; Harrison 22e, p1005). The live attenuated intranasal vaccine is approved only for ages 2 through 49 (CDC, 2026–27).",
               "Safety: local soreness is the most common adverse event; the risk of Guillain–Barré syndrome appears small, an estimated 1 to 2 excess cases per 1 million persons vaccinated, and under 1 per million with recent seasonal vaccines (p165; Harrison 22e, p3617)."
             ]
@@ -4122,8 +4116,8 @@
             "title": "Israeli training, workforce, hospital demand and policy (p184, 186)",
             "items": [
               "Hazzard's survey lists Israel as requiring certified training (2 years after IM or FM, or combined IM/geriatrics) and a standardized exam, with 20 certified programs, 50 trainees per year, non-physician certification not applicable, and >100 geriatricians per 100,000 persons aged 65+ (p184); current national reporting (Israel State Comptroller, 2026) records 1.05 geriatricians per 1,000 aged 75+ in 2024 versus 1.07 in 2020—using an aged 75+ denominator rather than Hazzard's aged 65+ denominator.",
-              "Israeli demographics, life expectancy and hospital demand: at end-2025, about 1,316,700 residents were aged 65+ (13.3% of the population; Jews and others 15.3%, Arabs 6.1%; up from 4% at state founding), with 75+ ~46% and 85+ ~13% of the 65+ group, projected to ~1.9M (~14%) around 2040, ~2.12M in 2045, and ~3.04M in 2065 (CBS 344/2026, end-2025 data); 2025 life expectancy at birth (including war deaths since Oct 2023) was 85.9 years women and 81.4 years men, and at age 65 was 23.0 years women and 20.2 years men (11.0 and 11.7 healthy life years; CBS 344/2026). In acute hospitals, aged 65+ accounted for 38.8% of general hospital admissions (aged 75+: 22.1%), with 44.0% in internal medicine wards and mean stay 4.7 days (2023, Myers-JDC-Brookdale Statistical Abstract 2025, p134).",
-              "Israeli long-term care and eligibility policy: Hazzard notes Israel's Social Security System (National Insurance Institute) can pay geriatricians to assess people aged 90+ with functional impairment for home-service eligibility (p186); by end-2025, ~392,000 people received the National Insurance long-term care benefit (~30% of pension-age adults vs OECD ~12%; 6 levels since the 2018 reform; NIS 21.1 billion in 2025), with 95% of care-dependent older adults cared for at home (vs OECD ~70%) and 97% of 2024 dependence assessments based on medical documents rather than home visits (Israel State Comptroller, June 2026)."
+              "In Israel in 2023, adults aged 65 or older accounted for 38.8% of general hospital admissions. [Brookdale 2025](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)",
+              "Hazzard describes geriatricians assessing people aged 90 or older for home services in Israel (p186). By the end of 2025 about 392,000 people received the Israeli National Insurance long-term care benefit. [State Comptroller 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf)"
             ]
           }
         ],
@@ -4618,7 +4612,7 @@
             "items": [
               "Generic ED vulnerability tools (Table 15-4: Pro-Age, APOP, interRAI, ISAR [20 studies], Rowland, Runciman, Silver Code, TRST [14 studies], Variables Indicative of Placement [4 studies]): NONE accurately separates high- or low-risk subsets for ED returns, readmission, functional decline, institutionalization, or death (Carpenter 2015 meta-analysis of ISAR/TRST/VIP: LR+ 0.98–1.40, LR− 0.53–1.11).",
               "ISAR (McCusker 1999): 6 self-report items (premorbid dependence, acute new need for help, recent hospitalization, impaired memory, impaired vision, polymedication >3 drugs). TRST (Meldon 2003): 6 nurse items reduced to 5 after dropping 'lives alone' (cutoff ≥2; polypharmacy ≥5 drugs).",
-              "Clinical Frailty Scale (CFS): originally derived by Rockwood et al. in 2005 (Table 15-4 lists '2020' from Kaeppeli et al. Swiss ED validation, N=2,393, frailty ≥5); appears feasible, accurate, and reliable for 30-day mortality (AUC 0.81; hospitalization 0.72; ICU 0.69; weighted κ 0.74), though stratification of returns/functional decline or actionable intervention benefit remains undetermined.",
+              "The Clinical Frailty Scale helped predict 30-day mortality in a Swiss emergency department cohort (area under the curve 0.81). A score of 5 or more indicated frailty. [Kaeppeli 2020](https://pubmed.ncbi.nlm.nih.gov/32336486/)",
               "Figure 15-7 research strategy: Option 1 (stop deriving tools, study hybrid-effectiveness interventions) vs Option 2a (adapt with prehospital, dynamic, severity, and machine-learning data) paired simultaneously with Option 2b (low-resource 'good for everybody' protocols such as delirium and falls prevention; reserve intensive CGA for high-resource/PDSA settings)."
             ]
           },
@@ -4651,29 +4645,26 @@
         "revisionGroup": "Falls, vulnerability and medicines"
       },
       {
-        "title": "Brookdale Statistical Yearbook (65+ in Israel): ED & Hospital Utilization — not from Hazzard",
-        "mnemonic": "ED visits 65+ = 23.3% of all visits, ~2.5x from 65–74 (419.0) to 85+ (1,046.8/1,000), 22.2% 30-day return; 2023 admissions 369/1,000 (283→588), 38.8% share, internal medicine #1 (44.0%), mean stay 4.7 d (longest: BMT, acute geriatrics, COVID ICU)",
+        "title": "Emergency and inpatient care in Israel",
+        "mnemonic": "Visits per person increase with age. Internal medicine accounts for the most admissions.",
         "groups": [
           {
-            "title": "Emergency department visits (2022 MoH data, 29 general hospitals; unchanged in 2024 and 2025 Yearbooks)",
+            "title": "Emergency visits",
             "items": [
-              "Share and volume (Table 2.21): adults aged 65 or older accounted for 23.3% of all general-hospital ED visits (672.4 thousand of 2,884.2 thousand; excludes childbirth visits; repeat visits by the same individual are counted separately).",
-              "Age gradient per 1,000 population: 559.5 overall for ages 65+ (versus 300.0 in the general population), rising approximately 2.5-fold with age from 419.0 (ages 65–74) to 712.3 (ages 75–84) to 1,046.8 (ages 85+).",
-              "30-day ED return visits (within 1 month of ED discharge to any general hospital): 22.2% of visits among ages 65+ (21.1% at 65–74, 22.9% at 75–84, 23.1% at 85+) versus 17.5% in the general population."
+              "In Israel in 2022, emergency department visits per 1,000 people were about 2.5 times as frequent at age 85 or older as at ages 65–74 (1,046.8 vs 419). [Brookdale 2024, p135](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137)",
+              "In 2022, people aged 65 or older accounted for 23.3% of Israeli emergency department visits. Among their visits, 22.2% were a return within one month of an emergency discharge. [Brookdale 2024, p135](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137)"
             ]
           },
           {
-            "title": "General hospital admissions — 2025 Yearbook (2023 data, pp. 133–134) vs cited 2024 Yearbook (2022 data, pp. 135–136)",
+            "title": "Admissions",
             "items": [
-              "Admission rate per 1,000 (discharges excluding obstetrics and intra-hospital transfers, Table 2.22): 369 overall for ages 65+ in 2023 (vs 126 general population), rising sharply with age from 283 (65–74) to 433 (75–84) to 588 (85+). Cited 2024 Yearbook (2022 data): 377 overall (282 → 449 → 660). Long-term trend since 2000 (494) is downward, with a 2020 dip (349) and partial rebound remaining below 2019.",
-              "Share of all general admissions (Table 2.23): 38.8% in 2023 for ages 65+ (12.7% of population) and 22.1% for ages 75+ (5.6% of population). Cited 2024 Yearbook (2022 data): 38.2% for 65+ (12.4% of pop) and 20.4% narrative / 21.6% updated table for 75+ (5.3% of pop). (Latest national 65+ share: 13.3%, ~1,316,700 at end-2025, CBS 344/2026.)",
-              "Most frequent department for 65+ admissions (Table 2.25): internal medicine led at 44.0% in 2023 (followed by general surgery 15.4%, orthopedics 6.3%, urology 4.3%, acute geriatrics 3.5%). Cited 2024 Yearbook (2022 data): internal medicine 41.2%, acute geriatrics 3.4%. Excluding acute geriatrics (99.3% aged 65+), the 65+ share was highest in COVID-19 (81.8%), vascular surgery (64.9%), internal medicine (64.1%), and ophthalmology (62.9%) (Table 2.24).",
-              "Average length of stay (Table 2.26): 4.7 days across general departments for ages 65+ in 2023 (vs 3.7 general pop; general surgery 3.6 days). Longest average stays: bone marrow transplant (18.1 days), acute geriatrics (9.8 days), and COVID-19 ICU (6.9 days). Cited 2024 Yearbook (2022 data): 4.9 days overall (general surgery 3.4; BMT 18.0, acute geriatrics 10.0, COVID-19 ICU 7.9)."
+              "In Israel in 2023, adults aged 65 or older accounted for 38.8% of general hospital admissions. [Brookdale 2025](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)",
+              "Internal medicine accounted for 44.0% of general hospital admissions of people aged 65 or older in 2023. [Brookdale 2025](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)"
             ]
           }
         ],
         "note": "Key distinctions: hospital admission rates rise sharply with age rather than staying flat from 65 to 85+; internal medicine (not acute geriatrics) accounts for the largest share of 65+ admissions; general surgery does not have the longest stay (BMT, acute geriatrics, and COVID-19 ICU are longest).",
-        "source": "Myers-JDC-Brookdale Institute, 65+ in Israel Statistical Yearbook 2025 (pp. 133–134, Tables 2.21–2.26) and cited 2024 edition (pp. 135–136)",
+        "source": "Brookdale yearbooks 2024–2025",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -4809,7 +4800,7 @@
             "title": "Hospitalization decisions and six INTERACT strategies (p230, p232–233)",
             "items": [
               "Transfer decisions balance clinical severity, facility and staff capabilities (e.g., trained staff or outside agency for intravenous therapy plus nurse practitioner [NP] or physician assistant [PA] follow-up enabling safe onsite treatment of a stable acute infection), resident and family preferences and advance care planning (palliative or hospice alternative), and logistic arrangements (p230, p232).",
-              "Interventions to Reduce Acute Care Transfers (INTERACT) provides care paths for 10 common transfer conditions and applies six core strategies: (1) proactive early identification before conditions become severe (dehydration, delirium); (2) safe onsite management of selected illnesses (pneumonia, congestive heart failure [CHF]) when feasible; (3) improved advance care planning for palliative or comfort care when hospital risks outweigh benefits; (4) improved documentation; (5) stronger internal NH and NH–hospital communication; and (6) embedding tools into daily workflows and electronic health records (EHRs) (p230, p232–233) — clinical-trial evidence (Kane et al., JAMA Intern Med 2017): a cluster-randomized implementation trial across 85 nursing homes found no significant overall reduction in hospitalizations or emergency department (ED) visits, underscoring that tools require sustained staffing and organizational support."
+              "Interventions to Reduce Acute Care Transfers (INTERACT) provides care paths for 10 common transfer conditions and applies six core strategies: (1) proactive early identification before conditions become severe (dehydration, delirium); (2) safe onsite management of selected illnesses (pneumonia, congestive heart failure [CHF]) when feasible; (3) improved advance care planning for palliative or comfort care when hospital risks outweigh benefits; (4) improved documentation; (5) stronger internal NH and NH–hospital communication; and (6) embedding tools into daily workflows and electronic health records (EHRs) (p230, p232–233) — clinical-trial evidence (Kane et al. 2017): a cluster-randomized implementation trial across 85 nursing homes found no significant overall reduction in hospitalizations or emergency department (ED) visits, underscoring that tools require sustained staffing and organizational support."
             ]
           },
           {
@@ -5011,9 +5002,9 @@
           {
             "title": "Israeli institutional scale and home-care context (CBS 2026 [end-2025]; State Comptroller 2026; Brookdale 2025)",
             "items": [
-              "Institutional residence (Central Bureau of Statistics [CBS] 344/2026, 01.11.2026, end-2025 data): about 54,000 Israeli residents aged 65+ (about 4% of about 1,316,700 aged 65+, who are 13.3% of the population) live in institutions, about two-thirds in nursing homes and sheltered housing; about 292,000 (about 24%) live alone (women about 32%, men about 14%), and about 37,000 live with a non-relative, mostly a live-in caregiver.",
-              "Home vs. institutional care and long-term care benefits (State Comptroller special report on population aging, June 2026): 95% of care-dependent older adults in Israel are cared for at home (Organisation for Economic Co-operation and Development [OECD] average about 70%); National Insurance long-term care benefit recipients rose from about 180,000 (Dec 2018) to about 392,000 at end-2025 (about 30% of pension-age adults vs. OECD about 12%, 6 levels, NIS 21.1 billion in 2025); health-fund group long-term care insurance covers about 5 million people (NIS 5,000/month at home or NIS 10,000/month in an institution for 60 months).",
-              "MoH-supervised geriatric beds breakdown (Myers-JDC-Brookdale Yearbook 2025, end-2022 data): 255 long-term care institutions (64.3% private, 32.2% public/voluntary, 3.5% government) with 21,492 beds—16,866 (78.5%) nursing and 4,626 (21.5%) cognitively frail (18 beds per 1,000 aged 65+; 42 per 1,000 aged 75+); non-prolonged geriatric wards totaled 1,581 rehabilitation, 1,834 supportive complex nursing, 872 prolonged ventilation, 526 acute geriatric internal medicine, and 345 subacute beds (plus 83 Ministry of Welfare old-age homes in 2023, capacity 4,959)."
+              "In 2025, about 54,000 Israelis aged 65 or older lived in institutions (about 4%). Around two-thirds lived in nursing homes or sheltered housing. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "In Israel, 95% of older people needing long-term care receive it at home. [State Comptroller 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf)",
+              "Of 21,492 beds in Ministry of Health-supervised long-term care institutions at the end of 2022, 78.5% were nursing beds and 21.5% were designated for cognitively frail residents. (Brookdale 2025, ch. 4)"
             ]
           },
           {
@@ -5174,7 +5165,7 @@
           {
             "title": "Hospital at Home, transitional care, and community paramedicine (p243–244, 247)",
             "items": [
-              "Hospital at Home (HaH): Hazzard cites RCTs and reviews linking HaH with lower costs, lower complications and mortality, and higher satisfaction—Caplan 2012 (older than 16 y: reduced mortality, readmissions, and cost; higher satisfaction) and Shepperd 2016 (older than 18 y: substitution HaH reduced 6-month mortality and cost despite nonsignificant transfer/readmission increase within 3 months) (p243–244); in an updated admission-avoidance review for older people (Cochrane 2024, Edgar et al.), HaH probably makes little or no difference to 6-month mortality (RR 0.88, 95% CI 0.68–1.13) or 3–12 month readmission, probably reduces residential-care living at 6 months, and probably reduces health-service costs",
+              "For selected older people, admission-avoidance hospital at home probably reduces residential-care placement at six months (relative risk 0.53). Mortality at six months and later readmissions probably differ little from inpatient care. [Cochrane 2024](https://pubmed.ncbi.nlm.nih.gov/38438116/)",
               "Transitional care (Le Berre 2017 systematic review; printed LaBerre 2017 in Table 17-2): care coordination, education, follow-up, and medication management reduce mortality, ED visits, and 30-day hospital readmissions (p243–244, 247)",
               "Community paramedicine / MIH (Gregg 2019 systematic review): early evidence shows decreased ED and hospital utilization and improved patient satisfaction (p243–244)"
             ]
@@ -5342,9 +5333,9 @@
           {
             "title": "BTL nursing benefit (גמלת סיעוד), kupot LTC insurance, and CBS / State Comptroller / Brookdale data",
             "items": [
-              "BTL nursing benefit (גמלת סיעוד; State Comptroller, June 2026): for retirement-age residents at home, sheltered housing, or Welfare-licensed independent/frail wards (NOT nursing/mentally frail wards); end-2025 ~392,000 recipients (~30% of pension-age vs. OECD ~12%; +118% from ~180,000 in Dec 2018), 6 levels (level 1 starts at 2.5 on 0–10.5 scale; levels 1–3 = ~59%), NIS 21.1B in 2025 (vs. ~NIS 7B pre-reform), 97% of 2024 assessments document-based (vs. in-home; ~16 pts higher approval). Compare end-2023 Shnaton 2025: 362,119 (28.9% of men 67+/women 62+; 75.2% in 85+); 2015 Brookdale 2018 (exam): 160,900 (16.2%, not 42%). Kupot group LTC insurance: ~5M covered, NIS 5,000/mo home or NIS 10,000/mo institution for 60 mo",
-              "Older population & institutions (CBS 344/2026, end-2025 data): ~1,316,700 aged 65+ (13.3% of residents; ~292,000 / ~24% living alone; ~37,000 living with a non-relative, mostly a live-in caregiver; ~583,700 [42.2% of registered] on 2025 disability register; life expectancy at 65: 20.2 y men / 23.0 y women, healthy life years 11.7 / 11.0); ~54,000 (~4%) live in institutions (~two-thirds in nursing homes and sheltered housing). Compare LTC-only definitions: end-2023 Shnaton 2025: 1.7% in LTC institutions (98.3% community; 5.9% in 85+); 2015 Brookdale 2018 (exam): ~2% (not 8%)",
-              "Municipal welfare registration: ~201,200 aged 65+ registered with social services in 2025 (of those with a defined need, 34.9% need personal care/ADL help and 14.9% loneliness/lack of support; CBS 344/2026); end-2023 Shnaton 2025: 16.3% (204.7 thousand; fell after 2019 BTL transfer ended automatic registration); 2015 Brookdale 2018 (exam baseline): 30.2% (~283,200, rounded ~30%) registered with social services—SEPARATE from nursing-benefit eligibility—plus 4.9% (48,000) cold-region heating grant (not 1%)"
+              "The National Insurance long-term care benefit supports eligible pension-age residents in the community, including eligible sheltered housing. By the end of 2025 about 392,000 people received the Israeli National Insurance long-term care benefit. [State Comptroller 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf)",
+              "In 2025, about 24% of Israelis aged 65 or older lived alone, and about 4% lived in institutions. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "In 2025 about 201,200 Israelis aged 65 or older were registered with social services. Of those with a defined need, 34.9% needed help with personal care or daily activities. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)"
             ]
           }
         ],
@@ -6198,7 +6189,7 @@
             "title": "Emergency care triggers, hospital burden, and cost avoidance (p294)",
             "items": [
               "When deciding whether to visit an emergency department (ED), older adults weigh wait times, infection exposure, out-of-pocket costs, hospital admission, and transportation home; many prefer consulting primary care first, while lack of timely outpatient appointments drives avoidable ED visits (p294).",
-              "In Israel (about 1,316,700 residents aged 65+, or 13.3% of the population at end-2025, and about 583,700 or 42.2% of the disability register in 2025, CBS 344/2026), adults aged 65+ accounted for 23.3% of all hospital ED visits in 2022 (559.5 per 1,000 versus 300.0 overall, rising from 419.0 at ages 65–74 to 712.3 at ages 75–84 and 1,046.8 at ages 85+), with 22.2% returning within 30 days (versus 17.5% overall) (Brookdale Shnaton 2025, p133, p162), and 38.8% of general hospitalizations in 2023 (mean stay 4.7 days; 44.0% internal medicine) (Brookdale Shnaton 2025, pp133–134).",
+              "In Israel in 2022, emergency department visits per 1,000 people were about 2.5 times as frequent at age 85 or older as at ages 65–74 (1,046.8 vs 419). [Brookdale 2024, p135](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137)",
               "Out-of-pocket costs can drive silent care avoidance: in Israel, 19.9% of adults aged 65+ had difficulty covering monthly expenses and 8.0% of those needing non-dental medical care forwent care due to cost (9.8% ages 65–74 versus 5.8% ages 75+); discuss costs openly and provide a concrete urgent-care plan rather than simply advising patients to avoid the ED (p294; 2022–2024 CBS Social Survey average, Brookdale Shnaton 2025, p233)."
             ]
           },
@@ -6261,7 +6252,7 @@
           {
             "title": "Dementia caregiving: overlapping reward and strain (p297–298)",
             "items": [
-              "Family dementia caregivers often provide multi-year care while employed and experience caregiving as simultaneously rewarding and stressful, frequently delaying their own health care or facing work, social, and self-care interference; in Israel, 95% of care-dependent older adults are cared for at home (versus about 70% across the Organisation for Economic Co-operation and Development [OECD]) and about 392,000 recipients (about 30% of pension-age adults) received the National Insurance long-term care benefit by end-2025 (p297–298; State Comptroller, June 2026).",
+              "Caregiving for a relative with dementia can last years and can delay the caregiver’s own health care. In Israel, 95% of older people needing long-term care receive it at home. [State Comptroller 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf)",
               "Support resources (support groups, training classes, respite care, family therapy, self-help) remain underused despite interest; ask routinely about caregiving duties rather than assuming reward means low need (p298)."
             ]
           },
@@ -6269,7 +6260,7 @@
             "title": "Loneliness and built-environment barriers (p298–300)",
             "items": [
               "Chronic loneliness harms memory, mental and physical health, and longevity; distinguish subjective lack of companionship, feeling isolated from others, and infrequent social contact (once a week or less outside the home), and recognize that healthier behaviors such as exercise and sleep track with less loneliness (p298–299).",
-              "In Israel, about 24% of adults aged 65+ (about 292,000) live alone (women about 32%, men about 14%; 2025, CBS 344/2026), 26.6% feel lonely occasionally or often (32.2% women versus 19.9% men; 23.1% ages 65–74 versus 31.6% ages 75+), 7.6% feel they have no one to rely on in a crisis (9.1% of men), and 22.3% do not feel safe walking alone after dark despite 91.6% home satisfaction, 88.6% neighborhood satisfaction, and 86.8% having friends they meet or call (2022–2024 CBS Social Survey average [friends 2020–2022], Brookdale Shnaton 2025, p187, p257); among about 201,200 welfare-registered adults aged 65+ in 2025, 14.9% of those with a defined need had loneliness or lacked support (CBS 344/2026).",
+              "In the 2022–2024 Israeli Social Survey, 26.6% of people aged 65 or older reported feeling lonely sometimes or often. [Brookdale 2025](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf)",
               "Home isolation space, outdoor neighbor spaces, views of nature, and walkable greenspace support activity and buffer loneliness but vary by socioeconomic status, dwelling type, and health; ask about stairs, safety, assistance, and the practical meaning of 'walking distance' before advising outdoor or home plans (p299–300)."
             ]
           }
@@ -8458,7 +8449,7 @@
             "title": "Antithrombotic Planning for Neuraxial and Deep Blocks (p388)",
             "items": [
               "Anticoagulants and antiplatelets heighten neuraxial bleeding and epidural hematoma risk in spinal, epidural, paravertebral, deep plexus, and deep peripheral blocks in noncompressible sites; coordinate drug cessation, warfarin bridging when indicated, catheter maintenance/removal, restart timing, half-lives, and organ clearance (p388).",
-              "The book cites the 2018 American Society of Regional Anesthesia and Pain Medicine (ASRA) 4th edition (apixaban held 72 hours, clopidogrel 5–7 days) and errs in calling antiplatelets 'renally metabolized'—clopidogrel is hepatically activated via CYP2C19 (FDA Plavix label, 2025), whereas direct oral anticoagulants (DOACs) and low-molecular-weight heparins depend on renal clearance (Harrison 22e, p1951). Current practice (ASRA 5th edition, Kopp et al., 2026, doi:10.1136/rapm-2024-105766, full text subscription-only, matching Chapter 53 Study): stratify hold intervals by indication, dose, and renal function—low-dose apixaban 2.5 mg twice daily for postoperative prophylaxis >=36 hours vs high-dose apixaban (including reduced-dose 2.5 mg twice daily for atrial fibrillation stroke prevention) >=72 hours, or consider a shorter interval if plasma apixaban <30 ng/mL or anti-factor Xa <=0.1 IU/mL (separate assays with different units) (p388)."
+              "Before a neuraxial block, ASRA suggests holding low-dose apixaban for at least 36 hours and high-dose therapy for at least 72 hours. A reduced atrial-fibrillation dose can still count as high dose. With a shorter interval, check for residual apixaban below 30 ng/mL or anti-Xa activity at or below 0.1 IU/mL. [ASRA, 5th ed.](https://doi.org/10.1136/rapm-2024-105766)"
             ]
           },
           {
@@ -10788,7 +10779,7 @@
           {
             "title": "Partnership, sexual activity, life expectancy, and problem rates (p504–508)",
             "items": [
-              "Israel (CBS 344/2026): female life expectancy 85.9 y vs men 81.4 y (2025; at age 65: 23.0 y vs 20.2 y); women = 55.4% of 65+, 57.6% of 75+, 61.6% of 85+ (end-2025); married ≥65 (end-2024): 48% women vs 76% men (widowed 31% vs 9%; ~70% of women ≥85 widowed); living alone (2025): ~32% women vs ~14% men",
+              "In 2025, about 32% of Israeli women aged 65 or older lived alone, compared with about 14% of men the same age. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
               "Partnership falls steeply with age (earlier male mortality), so only a minority of all women in their 80s are sexually active; check denominators (all women vs partnered women)",
               "Sexually inactive older heterosexual couples most commonly cite the male partner's health; healthier wives frequently assume a caregiver role that disrupts romantic dynamics",
               "Among sexually active partnered women, frequency is comparable to younger adults and masturbation persists regardless of partner status; same-sex partnership is likely underreported; lesbian/bisexual adults ≥50 less likely to be partnered",
@@ -10889,7 +10880,7 @@
           {
             "title": "Menopause, skin collagen decline, and endogenous androgens (p513–514)",
             "items": [
-              "Median natural menopause is ~51 years, so women commonly spend more than one-third of life postmenopausal (Israeli female life expectancy 85.9 y in 2025, CBS 344/2026); ~1 in 5 older women report surgical menopause, and bilateral oophorectomy at any age causes abrupt, irreversible loss of ovarian androgens",
+              "Median natural menopause is ~51 years, so women commonly spend more than one-third of life postmenopausal; ~1 in 5 older women report surgical menopause, and bilateral oophorectomy at any age causes abrupt, irreversible loss of ovarian androgens",
               "Estrogen maintains skin, subcutaneous, mucosal (vaginal/bladder/rectal), and musculoskeletal integrity, vaginal pH/microflora, NO-synthase genital blood flow, and sensation; skin collagen falls rapidly after menopause—nearly 1/3 lost in the first 5 years (~2.1%/year over 15 postmenopausal years; Kamp 2022), linked to postmenopausal duration rather than chronological age (natural menopause shifts toward relative androgen excess)",
               "Endogenous testosterone and DHEA support libido, arousal, genital sensation, and orgasm, but serum androgen levels do not predict sexual function (oral estrogen raises SHBG, reducing bioavailable testosterone)",
               "Central estrogen modulates serotonin/norepinephrine (sleep, mood, memory) and exerts neurotrophic effects; waning central VIP rhythms and loss of hypothalamic-pituitary-ovarian (HPO) axis pulsatility mark menopause (Hazzard p514 slips by writing HPA instead of HPO for sex-hormone pacing)"
@@ -12787,7 +12778,7 @@
             "title": "Health care utilization and Israeli hospital burden",
             "items": [
               "Patients with multiple chronic conditions require substantially more health care resources—higher medication spending, more frequent primary care and specialty visits, more hospital stays, and more nights spent in the hospital as concurrent conditions accumulate (p607–608).",
-              "In Israel, adults aged 65+ totaled ~1,316,700 (13.3% of residents, end-2025) and ~583,700 (42.2%) of the disability register in 2025 (CBS 344/2026), with 95% of care-dependent older adults cared for at home (~392,000 long-term care benefit recipients, end-2025; State Comptroller June 2026); adults 65+ accounted for 38.8% of general hospital admissions (2023; 369 per 1,000, 44.0% internal medicine) and 23.3% of emergency department visits (2022; 22.2% 30-day revisits), while 8.0% of those needing care forwent medical treatment and 5.7% forwent medications due to financial barriers (2022–2024; Brookdale Shnaton 2025) (p607–608)."
+              "Among Israelis aged 65 or older who needed medical treatment or medication in 2022–2024, 8.0% forwent medical care other than dentistry and 5.7% forwent medications because of cost. [Brookdale 2025, table 3.24](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf)"
             ]
           },
           {
@@ -13416,7 +13407,7 @@
             "items": [
               "Expedited first-eye cataract surgery significantly reduced the fall rate by 34%; second-eye surgery showed a similar 32% reduction that did not reach statistical significance; a prospective cohort study linked cataract surgery to fewer falls when postoperative operated-eye spectacle power updates were cautious (less than ±0.75 diopter change)",
               "Updating spectacle prescriptions: evidence is inconsistent — one vision-improvement RCT found no significant fall reduction, and a second RCT providing vision assessment and vision-related treatments significantly INCREASED the fall rate by about 50%",
-              "Single-lens distance glasses for regular multifocal wearers: because lower bifocal/multifocal segments blur floor-level contrast edges at 1.35 m and pavement/stair hazards, single-lens distance glasses plus counseling cut all falls by 40% (plus outside and injurious falls) in the subgroup regularly active outdoors — though overall trial results were non-significant and outside falls increased in low-outdoor-activity wearers (Haran et al., BMJ 2010)",
+              "Single-lens distance glasses for regular multifocal wearers: because lower bifocal/multifocal segments blur floor-level contrast edges at 1.35 m and pavement/stair hazards, single-lens distance glasses plus counseling cut all falls by 40% (plus outside and injurious falls) in the subgroup regularly active outdoors — though overall trial results were non-significant and outside falls increased in low-outdoor-activity wearers (Haran et al. 2010)",
               "Severe uncorrectable visual impairment: a targeted home-safety assessment and modification program reduced the fall rate by 41%"
             ]
           }
@@ -14461,7 +14452,7 @@
           {
             "title": "Israeli aging context, admission screening, and reporting (2019–2026)",
             "items": [
-              "Israeli long-term care context — ~1,316,700 residents aged 65+ (13.3% of population, end-2025; Central Bureau of Statistics [CBS] 344/2026); ~54,000 (~4%) live in institutions (~two-thirds in nursing homes and sheltered housing, CBS 344/2026, 2025 data), while 95% of care-dependent older adults are cared for at home (State Comptroller, June 2026) and 37.4% of adults 65+ report severe functional limitation (2024 Social Survey, CBS 304/2025).",
+              "In Israel, 95% of older people needing long-term care receive it at home. [State Comptroller 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf)",
               "Hospital and community nursing rules (MoH Nursing Circular 153/2019; Geriatrics Procedure 2.3.13, Ed. 2, 01.11.2019) — perform hospital risk assessment within 12 hours of admission and at first community visit for mobility-limited/device patients; notify community nurse on discharge if a hospital-acquired pressure injury (PI) occurred. In geriatric hospitals (Braden, Waterlow, or Norton scales), inspect at-risk skin daily, document existing PIs at least weekly on the wound sheet (diameter, stage, description, treatment), and report any PI above Stage 2 to the District Health Bureau."
             ]
           },
@@ -14834,7 +14825,7 @@
             "title": "Prevalence (p720)",
             "items": [
               "Prevalence studies across countries suggest that up to 10% (and ~1 in 6 in global meta-analysis) of community-dwelling older adults suffer abuse, neglect, or exploitation each year (p720).",
-              "Current data (not the book): a 2017 meta-analysis of 52 community studies in 28 countries put past-year prevalence of elder abuse at 15.7% (95% confidence interval 12.8% to 19.3%), about one in six older adults — psychological abuse 11.6%, financial 6.8%, neglect 4.2%, physical 2.6%, sexual 0.9% (Yon et al., Lancet Glob Health, 2017).",
+              "Current data (not the book): a 2017 meta-analysis of 52 community studies in 28 countries put past-year prevalence of elder abuse at 15.7% (95% confidence interval 12.8% to 19.3%), about one in six older adults — psychological abuse 11.6%, financial 6.8%, neglect 4.2%, physical 2.6%, sexual 0.9% (Yon et al. 2017).",
               "Multiple smaller studies suggest that nearly 50% of people with dementia are victims of mistreatment by caregivers (p720).",
               "Most commonly reported: psychological/emotional abuse (4.6%–13%), financial mistreatment (3.5%–6.6%) and neglect (5.1%–5.4%); reported less frequently: physical mistreatment (0.2%–2.1%) and sexual abuse (0.3%–0.6%) (p720)."
             ]
@@ -14909,8 +14900,8 @@
             "title": "Injury patterns and suggested markers (p722)",
             "items": [
               "Physical abuse and assault-related injuries most commonly occur on the head/face, neck and upper extremities (p722).",
-              "In one study, compared with other older adults, victims of physical abuse had bruises that were more often large (larger than 5 cm) and more often on the face, the lateral right arm or the posterior torso (p722); in that study 72% of older adults physically abused within the previous 30 days had bruises, and most knew the cause (Wiglesworth et al., J Am Geriatr Soc, 2009).",
-              "Compared with older adults presenting to the ED after a fall, physical abuse victims are much more likely to have injuries to the left cheek/zygoma, neck or ears (p722) — 22% vs 3%, 15% vs 0% and 6% vs 0% in the study of 78 legally adjudicated cases (Rosen et al., Ann Emerg Med, 2020).",
+              "In one study, compared with other older adults, victims of physical abuse had bruises that were more often large (larger than 5 cm) and more often on the face, the lateral right arm or the posterior torso (p722); in that study 72% of older adults physically abused within the previous 30 days had bruises, and most knew the cause (Wiglesworth et al. 2009).",
+              "Compared with older adults presenting to the ED after a fall, physical abuse victims are much more likely to have injuries to the left cheek/zygoma, neck or ears (p722) — 22% vs 3%, 15% vs 0% and 6% vs 0% in the study of 78 legally adjudicated cases (Rosen et al. 2020).",
               "Abuse victims are also more likely to have maxillofacial, dental or neck injuries combined with no upper and lower extremity injuries (50% vs 8% of fallers in that study); the book's sentence is garbled (\"combined with no injuries or their upper or lower extremity injuries\", p722).",
               "Medical and laboratory markers suggested by experts — malnutrition, dehydration, alterations in chronic illness, hypothermia or hyperthermia, rhabdomyolysis and toxicologic findings — have not yet been systematically evaluated (p722)."
             ]
@@ -14971,7 +14962,7 @@
           {
             "title": "Outcomes and the evidence for intervention (p723)",
             "items": [
-              "Mistreatment is associated with significant increases in emergency department (ED) use, hospitalization, dementia, depression and nursing home placement, and with a threefold risk of death compared with nonabused controls (p723) — adjusted odds ratio of death 3.1 (95% confidence interval 1.4 to 6.7) over 13 years in a community cohort of 2,812 adults older than 65 (Lachs et al., JAMA, 1998).",
+              "Mistreatment is associated with significant increases in emergency department (ED) use, hospitalization, dementia, depression and nursing home placement, and with a threefold risk of death compared with nonabused controls (p723) — adjusted odds ratio of death 3.1 (95% confidence interval 1.4 to 6.7) over 13 years in a community cohort of 2,812 adults older than 65 (Lachs et al. 1998).",
               "There are no randomized trials of reasonable quality addressing interventions; large interdisciplinary groups that meet to discuss cases are a developing trend without evidence-based evaluation (p723).",
               "A dogmatic or algorithmic strategy is likely misguided: treat mistreatment like other multifactorial geriatric syndromes, shaping the plan to the types of mistreatment, mechanisms, comorbidities, caregiver burden and available family and community resources (p723)."
             ]
@@ -15021,7 +15012,7 @@
             "items": [
               "Staff abuse of residents is probably far less common than before regulatory scrutiny; resident-on-resident mistreatment (verbal, physical and sexual) has emerged as a far more common and pervasive problem (p726).",
               "The book gives no prevalence figure but indirect evidence: more than 50% of nursing aides in long-term care report being physically hit by a resident in the previous year, typically while giving direct care, and dementia with behavioral disturbance is common in these facilities (p726).",
-              "Current data (not the book): in a 1-month study of 2,011 residents of 10 New York State nursing homes, 20.2% experienced at least one resident-to-resident mistreatment event — verbal 9.1%, physical 5.2%, sexual 0.6% (Lachs et al., Ann Intern Med, 2016).",
+              "Current data (not the book): in a 1-month study of 2,011 residents of 10 New York State nursing homes, 20.2% experienced at least one resident-to-resident mistreatment event — verbal 9.1%, physical 5.2%, sexual 0.6% (Lachs et al. 2016).",
               "Assisted-living and board-and-care facilities are under considerably less regulation while housing increasingly sick residents; higher acuity with lower staffing and supervision is believed to be a dangerous admixture, and data on prevalence and abuser types are lacking (p726).",
               "Physicians and other care providers may see institutional mistreatment in facilities or in emergency departments during customary care, so they have an important role in detecting it (p726)."
             ]
@@ -15607,7 +15598,7 @@
               "Indoor mobility dependence rises from 5% (ages 65–74) to 30% (age ≥85); women 30% vs men 23% (age ≥65); higher with depression. Community ≥65: ~5% bed/chair transfer dependence, ~7.5% indoor dependence vs institutionalized >65: ~80% in both",
               "Recent decade trend: basic mobility problems fell in >85 (less disabling arthritis and heart disease) but stayed stable in 65–84 (rising obesity and sedentary lifestyle)",
               "Prognosis: difficulty walking 2 km or climbing 1 flight is associated with double the 8-year mortality; even without self-reported problems, gait speed <1.0 m/s is associated with increased death risk; 0.1 m/s decline over 1 year is associated with double the 5-year mortality, whereas 0.1 m/s improvement is associated with 40% lower 8-year mortality; poor baseline performance predicts a twofold 4-year hospitalization risk (dementia, pressure ulcer, fracture, pneumonia, dehydration) and slow gait precedes vascular dementia",
-              "Pooled survival (Studenski et al., JAMA 2011; n=34,485): each 0.1 m/s faster gait speed is associated with a 12% mortality reduction (HR 0.88, 95% CI 0.87–0.90; observational association, not proved causation; Hazzard p746 prints 13% [sic])",
+              "Pooled survival (Studenski et al. 2011; n=34,485): each 0.1 m/s faster gait speed is associated with a 12% mortality reduction (HR 0.88, 95% CI 0.87–0.90; observational association, not proved causation; Hazzard p746 prints 13% [sic])",
               "Severe immobility / bed rest: muscle strength declines 1%–5% per day; pressure ulcers start within hours; causes decreased plasma volume, orthostatic hypotension, accelerated bone loss, reduced pulmonary ventilation, and constipation/fecal impaction"
             ]
           }
@@ -15640,7 +15631,7 @@
               "Usual gait speed: standardize distance, instructions, and rolling vs standing start. Desired >1.2 m/s, normal ≥1.0 m/s, <1.0 m/s = future disability/mortality risk, World Falls Guidelines 2022 / NEJM 2021 slow/fall risk <0.8 m/s (EWGSOP2 ≤0.8 m/s = low physical performance; severe sarcopenia requires low muscle strength + quantity/quality), book slow <0.6 m/s, very slow <0.4 m/s; meaningful change 0.05 (small) / 0.10 m/s (substantial)",
               "Timed Up and Go (TUG): rise from chair, walk 3 m, turn, return, sit (variant TUG-cog adds dual task). Book: <10 s normal, <20 s community mobility, 20–30 s intermediate (needs assessment), >30 s needs assistance. Fall risk: CDC STEADI ≥12 s; World Falls Guidelines 2022 >15 s (alternative to gait speed <0.8 m/s; mixed evidence in healthy community elders); EWGSOP2 ≥20 s = low physical performance (severe sarcopenia only when low muscle strength + low muscle quantity/quality are also present)",
               "Six-minute walk test (6MWT): uninterrupted course; community ambulators ≥300 m (vigorous screen >450–500 m); small change = 20 m, substantial = 50 m",
-              "Long-distance corridor walk (LDCW): 2-min distance followed by 400-m completion time on 20-m course; each extra minute carries a 52% higher rate of mobility disability (adjusted HR 1.52, Newman et al., JAMA 2006)"
+              "Long-distance corridor walk (LDCW): 2-min distance followed by 400-m completion time on 20-m course; each extra minute carries a 52% higher rate of mobility disability (adjusted HR 1.52, Newman et al. 2006)"
             ]
           },
           {
@@ -15818,7 +15809,7 @@
             "title": "Direct Mobility Therapy, Impairment Treatment, and Rehab Technology (p754–755)",
             "items": [
               "Deconditioning is almost always present and is treatable even in sick or frail older adults; combine task-specific mobility practice with strength, balance, endurance, and flexibility training; motor-skill training targeting neural control improves walking speed and energy efficiency",
-              "LIFE randomized trial (Pahor et al., JAMA 2014): structured moderate-intensity physical activity reduced incident major mobility disability (30.1% vs 35.5%, HR 0.82) and persistent mobility disability (14.7% vs 19.8%, HR 0.72) over 2.6 years",
+              "LIFE randomized trial (Pahor et al. 2014): structured moderate-intensity physical activity reduced incident major mobility disability (30.1% vs 35.5%, HR 0.82) and persistent mobility disability (14.7% vs 19.8%, HR 0.72) over 2.6 years",
               "Haptic perception: minimal non-weight-bearing light touch on a cane, wall, or table markedly reduces sway with eyes closed in peripheral neuropathy or vestibular loss",
               "Technology: split-belt treadmill training improves step symmetry after unilateral stroke; body-weight-supported treadmill achieves benefits similar to robust physical therapy",
               "Coordinate drugs + rehab: in Parkinson disease, dopaminergic drugs speed gait while balance stays impaired (raising fall-injury risk without rehab); in BPPV, canalith repositioning + balance rehab outperforms repositioning alone"
@@ -16161,7 +16152,7 @@
               "Hazzard: elemental calcium 1,200–1,500 mg/day (postmenopausal women and men >65) + vitamin D ≥800 IU/day (up to ≥2,000 IU/day cholecalciferol for 25(OH)D ≥75 nmol/L [30 ng/mL]) (p772). Current practice (BHOF, 2022): total calcium 1,200 mg/day (women ≥51, men ≥71) and 1,000 mg/day (men 50–70), diet first; vitamin D 800–1,000 IU/day.",
               "Calcium and vitamin D alone are NEVER recommended when drug therapy is indicated—vitamin D enhances drug BMD response and all pivotal drug trials supplied both (p772).",
               "Calcium meta-analyses show small BMD gains unlikely to cut fractures alone; cardiovascular risk is controversial (cohort meta-analysis showed lower CV mortality; Harrison 22e, p3301: <700 mg/day supplement safe) (pp772–773).",
-              "High-dose bolus vitamin D (500,000 IU/year or 60,000 IU/month) increases falls (p773) and significantly increased fractures in the annual trial (RR 1.26, Sanders 2010). Treat frank deficiency (≤30 nmol/L [12 ng/mL]) with 50,000 IU loading dose, others 1,000–4,000 IU/day cholecalciferol (p773; Harrison 22e, p3271: 50,000 IU weekly × 3–12 wk then 800 IU/day). Current practice (Endocrine Society, 2024): empiric daily lower-dose vitamin D for healthy adults ≥75; discourage routine 25(OH)D testing without indication."
+              "High intermittent doses of vitamin D can increase falls. In older women at high fracture risk, a single yearly dose of 500,000 IU increased fractures (relative risk 1.26). [Sanders 2010](https://pubmed.ncbi.nlm.nih.gov/20460620/)"
             ]
           },
           {
@@ -17230,7 +17221,7 @@
               "Possible delay until resolved: delirium or altered level of consciousness (unable to cooperate or learn), hemodynamic instability, occult fracture or bony metastasis (loading risks fracture), acute infections (bladder, pneumonia), acute skin or joint infection, acute inflammatory disease (resistive exercise impairs recovery), and acute orthopedic instability",
               "Modifiers of goals: cognitive impairment (more limited goals; rely on existing skills without carryover), long-standing disability (compensatory strategies or deconditioning), limited motivation (measurable steps), prior rehabilitation for same problem (limited unless new decline), terminal illness (reduce caregiver burden and discomfort), extreme mild or severe disability, social/cultural barriers, and malnutrition",
               "Clinical settings: intensive inpatient rehabilitation offers an interdisciplinary team, daily physician visits, and 24-hour rehabilitation nursing for patients able to tolerate intensive therapy; lower-intensity nursing-based rehabilitation offers 24-hour nursing with less frequent physician visits and a slower pace for patients with multiple comorbidities or no home caregiver; home or outpatient rehabilitation provides part-time therapy when home support is adequate (setting did not appear to affect hip-fracture outcomes, whereas stroke inpatient units improved home discharge and function)",
-              "Current practice (American Heart Association/American Stroke Association [AHA/ASA] 2026, not from Hazzard): After stroke, use coordinated multidisciplinary care (class 1, level A), preferring intensive inpatient multidisciplinary rehabilitation over lower-intensity nursing-facility care when appropriate (class 1, level B-NR); lower-intensity nursing rehabilitation helps when home is unsafe and intensive care is unsuitable/unavailable or afterward (class 2a, levels C-LD/C-EO); early supported discharge matches hospital outcomes in mild-to-moderate stroke (class 1, level B-R), whereas family-led home rehabilitation alone adds no benefit (class 3, no benefit, level B-R) (Richards et al., 2026, section 2.1, pp. e523–e525)"
+              "After stroke, match rehabilitation intensity to what the patient can tolerate. Use coordinated multidisciplinary inpatient treatment when appropriate. In mild-to-moderate stroke, early discharge with a rehabilitation team can provide outcomes comparable to hospital care. [Stroke rehabilitation 2026](https://pubmed.ncbi.nlm.nih.gov/42657476/)"
             ]
           },
           {
@@ -17402,7 +17393,7 @@
             "items": [
               "Start as early as 24–48 hours poststroke once medically stable; organized inpatient interdisciplinary rehabilitation or stroke units reduce odds of death and improve outcomes",
               "Dysphagia and aphasia: aspiration can be silent in up to one-third of patients with dysphagia (not all stroke survivors); communication disorders/aphasia occur in one-third (worse with advanced age or delayed treatment)",
-              "Bladder incontinence: 50%–70% in first month, back to general-population levels by 6 months (timed voiding, postvoid residual). Current practice (American Heart Association/American Stroke Association [AHA/ASA] 2026): ~25% at discharge, 16% at 1 year; measure postvoid residual by bladder scan or catheterization (class 1, level B-NR) and remove indwelling catheters within 24 hours in postacute rehabilitation (class 1, level B-NR)",
+              "After stroke, assess bladder emptying with a postvoid residual. For patients entering post-acute rehabilitation with an indwelling urinary catheter, the guideline recommends removal within 24 hours of placement. [Stroke rehabilitation 2026](https://pubmed.ncbi.nlm.nih.gov/42657476/)",
               "Hemiplegic shoulder pain: 34%–84% (risk: advanced age, tone changes); treat with proper positioning (prevent subluxation) and early ROM (prevent contractures/spasticity); some evidence electrical stimulation helps up to 6 months. Current practice (AHA/ASA 2026): prevalence 22%–47% (incidence 10%–22%); botulinum toxin useful for spastic shoulder (class 2a, B-R); avoid overhead pulley exercises (class 3: Harm, C-EO)",
               "Poststroke depression: 15%–70% depending on study; antidepressants associated with improvement. Current practice (AHA/ASA 2026): depression in nearly one-third, anxiety in one-fourth; screen early (3 days–3 months, class 1A); routine prophylactic antidepressants are NOT recommended (class 3: No Benefit, A)"
             ]
@@ -17921,7 +17912,7 @@
           {
             "title": "Five preventive measures to protect the aging brain (p848)",
             "items": [
-              "Physical exercise: improves cardiovascular functions, reduces brain volume loss, and stimulates neurogenesis (p848). In a randomized controlled trial of 120 older adults, aerobic training enlarged anterior hippocampal volume by 2% (reversing 1 to 2 years of age-related loss), improved spatial memory, and correlated with higher serum BDNF (Erickson et al., PNAS 2011).",
+              "Physical exercise: improves cardiovascular functions, reduces brain volume loss, and stimulates neurogenesis (p848). In a randomized controlled trial of 120 older adults, aerobic training enlarged anterior hippocampal volume by 2% (reversing 1 to 2 years of age-related loss), improved spatial memory, and correlated with higher serum BDNF (Erickson et al. 2011).",
               "Intellectual and outdoor activities: stimulate neurogenesis, stimulate synaptic plasticity, and increase brain capacity—protecting brain function directly rather than merely relieving loneliness (p848).",
               "Diet: improved brain health associates with a modest decrease in total calories and high consumption of fruits and vegetables (not a high-protein diet), with antiaging effects linked to polyunsaturated and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants (p848).",
               "Correction of existing medical conditions: treating hypercholesterolemia, dyslipidemias, diabetes, and hypertension protects cerebrovascular and cognitive health alongside cardiovascular survival (p836, p848). Current practice: SPRINT secondary analysis suggests intensive systolic blood pressure lowering might reduce MCI and dementia risk (Harrison 22e, p3880), and the 2024 Lancet Commission lists 14 modifiable lifecourse risk factors (adding high LDL cholesterol and untreated vision loss).",
@@ -18647,7 +18638,7 @@
           {
             "title": "Burden, DSM-5 criteria, and motor subtypes (p879–880, 883, 889)",
             "items": [
-              "Delirium affects as many as half of hospitalized adults aged 65 and older (in Israel, ≥65 are 13.3% of residents [~1,316,700; CBS 344/2026, end-2025] yet accounted for 38.8% of general-hospital admissions [2023 data, Brookdale 2025] and 23.3% of ED visits [2022 data]), is preventable in up to 50% of cases, and goes undetected by clinicians in up to 70% to 85% across settings (up to 70% in Key Clinical Points).",
+              "Delirium affects as many as half of hospitalized adults aged 65 or older. Up to half of cases may be preventable, and many cases go unrecognized. [p879](?chapter=58#p879)",
               "Rates by setting: admission prevalence 7% to 80%, hospital incidence 8% to 82% (highest in ventilated ICU); ICU 16% to 82%, surgical 8% to 58%, ED 8% to 27% ([ch15 p209](?chapter=15#p209): 6% to 38%), nursing home or postacute up to 48%, end of life up to 83% (more than 80% on p890), and hospitalized COVID-19 25% to 84%.",
               "DSM-5 criteria (sensitivity and specificity not yet reported): (A) disturbance in attention and awareness, (B) acute onset and fluctuating course, (C) additional cognitive deficit (memory, orientation, language, or visuoperceptual), (D) not better explained by dementia and not in severely impaired consciousness/coma, (E) evidence of underlying medical etiology(ies).",
               "Motor subtypes (hypoactive, hyperactive, mixed) plus subsyndromal: hypoactive delirium (lethargy, reduced psychomotor activity) is more common in older adults, often misattributed to low mood or fatigue, and carries an overall poorer prognosis."
@@ -19051,7 +19042,7 @@
             "title": "Epidemiology, age risk, and survival (p893–894, 897, 901, 907)",
             "items": [
               "AD is the leading cause of dementia in older adults, affecting more than 44 million people worldwide with AD or related dementias (projected 115 million worldwide by 2050, doubling every 20 years). Current estimates: about 55 million worldwide (Harrison 22e) and 35% prevalence at age ≥90, with >50% mixed pathology (Reuben 2024).",
-              "Age is the single most important risk factor: incidence and prevalence rise steeply with age. In Israel, adults ≥65 reached ~1,316,700 (13.3% of residents; ~46% aged ≥75, ~13% ≥85; CBS 344/2026, end-2025 data; exam-cited Brookdale 2024 2022 data: 1,201,800, 12.4%).",
+              "Age is the strongest risk factor for Alzheimer disease: incidence and prevalence rise steeply with age. At the end of 2025, about 1,316,700 Israelis were aged 65 or older (13.3% of residents). [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
               "Late-onset (sporadic, >65 years) AD accounts for >95% of cases. Median survival from diagnosis is 7–10 years (shorter in some familial cases); common causes of death are pneumonia, urinary sepsis, dehydration, pressure sores, fractures, and malnutrition.",
               "Standardized global dementia prevalence is 5%–9% over age 60 (environmental factors outweigh ancestry in cross-national and migrant cohorts). Hazzard calls sex-difference evidence conflicting; Harrison 22e names female sex an independent risk factor beyond longevity."
             ]
@@ -19110,7 +19101,7 @@
           {
             "title": "Life-course modifiable risk: Hazzard, Lancet 2024/2020, and Lee 2020",
             "items": [
-              "Hazzard estimates about one-third of worldwide AD may be attributable to modifiable risk factors (p896). In a 3-year AD cohort (Lee et al., JAGS 2020, n = 330, annual follow-up), faster decline occurred with >3 vascular risk factors (MMSE β −1.16 vs. none, P = 0.02; β −1 vs. ≤3, P = 0.009; exactly 3 NS, P = 0.42), especially in APOE ε4 carriers (no significant difference in noncarriers).",
+              "Hazzard estimates about one-third of worldwide AD may be attributable to modifiable risk factors (p896). In a 3-year AD cohort (Lee et al. 2020, n = 330, annual follow-up), faster decline occurred with >3 vascular risk factors (MMSE β −1.16 vs. none, P = 0.02; β −1 vs. ≤3, P = 0.009; exactly 3 NS, P = 0.42), especially in APOE ε4 carriers (no significant difference in noncarriers).",
               "Lancet Commission 2024 (updating 2020; communalities from 37,000 Norwegian HUNT adults ≥45): expands from 12 factors (39.7%, ~40%) to 14 factors totaling 45.3% (~45%) worldwide by adding midlife high LDL cholesterol (7%) and late-life uncorrected visual impairment (2%), and establishes that dementia risk remains modifiable irrespective of APOE ε4 status.",
               "Lancet 2024 life-course breakdown (rounded weighted PAFs): Early life (1) less education 5%. Midlife (10) hearing impairment 7% and high LDL 7% (tied for #1), depression 3%, TBI 3%, physical inactivity 2%, diabetes 2%, smoking 2%, hypertension 2%, obesity 1%, alcohol >21 units/wk 1% (depression, inactivity, diabetes, and smoking shifted from late life in 2020 to midlife in 2024). Late life (3) social isolation 5%, air pollution 3%, uncorrected vision 2%.",
               "2020 Lancet model (for older exam items; 12 factors, 39.7%) & Sept 2023 erratum: early less education 7.1%; midlife hearing loss 8.2% (single largest in 2020), TBI 3.4%, hypertension 1.9%, alcohol >21 units/wk 0.8%, obesity 0.7%; late life smoking 5.2%, depression 3.9%, social isolation 3.5% (erratum-corrected: prevalence 17.7%, communality 55.2%, unweighted PAF 9.6%), air pollution 2.3%, physical inactivity 1.6% (11.0%, 28.1%, 4.2%), diabetes 1.1%."
@@ -19342,7 +19333,7 @@
       },
       {
         "title": "AD pharmacotherapy, anti-amyloid antibodies, and nonpharmacologic care",
-        "mnemonic": "Galantamine CrCl 9–59 max 16 / <9 avoid; Memantine CrCl 5–29 → 5 BID (XR 14); Rivastigmine <6→4.6 / 6–12→9.5; Lecanemab −0.45 (27%), ARIA-E 12.6% (32.6% ε4/ε4)",
+        "mnemonic": "Lecanemab slowed decline by 0.45 points on the CDR-SB over 18 months. Infusion reactions, edema and bleeding limit treatment.",
         "page": "910–916",
         "groups": [
           {
@@ -19356,13 +19347,13 @@
             ]
           },
           {
-            "title": "Anti-amyloid monoclonal antibodies (p911, 914; Clarity AD, TRAILBLAZER-ALZ 2, FDA/EMA)",
+            "title": "Anti-amyloid antibodies in early Alzheimer disease",
             "items": [
-              "Hazzard aducanumab (FDA accelerated approval June 2021, monthly IV 1 → 3 → 6 → 10 mg/kg): 22% slower 18-mo CDR-SB decline in 1 of 2 trials (high-dose reanalysis after futility halt), none in the other; ARIA-E/H in 34%–36% (~80% asymptomatic). Discontinued in November 2024.",
-              "Lecanemab (Clarity AD, NEJM 2023; FDA traditional approval July 2023; n = 1,795 aged 50–90, 62% MCI / 38% mild AD, baseline CDR-SB ~3.2, MMSE ~25.5, IV 10 mg/kg q2wk): at 18 mo both groups worsened, CDR-SB +1.21 vs. +1.66 (diff −0.45, 95% CI −0.67 to −0.23, P < 0.001, 27% less decline; clinically meaningful threshold unestablished); secondary endpoints met (PET amyloid −55.48 vs. +3.64 centiloids to mean 22.99; ADAS-cog14 −1.44; ADCOMS −0.050; ADCS-MCI-ADL +2.0). Exploratory ε4/ε4 subgroup (15%) did not favor lecanemab on CDR-SB/ADCOMS. 36-mo OLE showed persisted separation with low new ARIA after 6 mo.",
-              "Lecanemab safety & APOE ε4-stratified ARIA: deaths 0.7% vs. 0.8% (none drug/ARIA-related); SAEs 14.0% vs. 11.3%; discontinuations 6.9% vs. 2.9%; infusion reactions 26.4% vs. 7.4% (96% grade 1–2, 75% first dose). ARIA-E 12.6% vs. 1.7% (78% asymptomatic, 2.8% symptomatic, 71% in first 3 mo, 81% resolved in 4 mo; by genotype: 5.4% noncarriers, 10.9% heterozygotes, 32.6% homozygotes [9.2% symptomatic]). ARIA-H 17.3% vs. 9.0% (macrohemorrhage 0.6% vs. 0.1%; by genotype: 11.9%, 14.0%, 39.0%). Any ARIA 21.5% vs. 9.5%.",
-              "Donanemab (TRAILBLAZER-ALZ 2, JAMA 2023; FDA July 2024): 35.1% slower 76-wk iADRS decline in low/medium-tau subgroup (22% overall; 3-yr LTE −1.2 CDR-SB vs. external ADNI, including limited-duration dosing after amyloid clearance). Class slows decline ~27%–40% (~5 mo).",
-              "Eligibility & monitoring: amyloid-confirmed MCI or mild AD only, APOE ε4 genotyping/counseling, baseline MRI (≥1 macrohemorrhage or >4 microhemorrhages exclude; avoid anticoagulants and thrombolysis). FDA: lecanemab IV 10 mg/kg q2wk or SC 500 mg/wk with MRIs at baseline and 1, 2, 3, 6 mo (first follow-up before IV dose 3 or SC dose 5); donanemab stepwise IV 350 → 700 → 1,050 → 1,400 mg with MRIs before doses 2, 3, 4, 7. EU/EMA (2025): restricted to APOE ε4 noncarriers and heterozygotes (homozygotes EXCLUDED), with MRIs before lecanemab doses 5, 7, 14 and donanemab doses 2, 3, 4, 7."
+              "In two early Alzheimer trials, high-dose aducanumab slowed decline by 22% in one and showed no significant benefit in the other. MRI abnormalities involving edema or bleeding affected 34%–36% of high-dose recipients. [p911](?chapter=59#p911)",
+              "In amyloid-confirmed early Alzheimer disease, both groups declined over 18 months. Lecanemab reduced worsening on the Clinical Dementia Rating–Sum of Boxes by 0.45 points versus placebo (1.21 vs 1.66). [Clarity AD](https://pubmed.ncbi.nlm.nih.gov/36449413/)",
+              "With lecanemab, infusion reactions affected 26.4% and brain edema or effusion on MRI affected 12.6%. Edema and microbleeding were more frequent in APOE ε4 homozygotes. [Clarity AD](https://pubmed.ncbi.nlm.nih.gov/36449413/)",
+              "Donanemab slowed decline on the integrated Alzheimer Disease Rating Scale by 22.3% over 76 weeks in the combined early Alzheimer population. Brain edema or effusion occurred in 24.0%, versus 2.1% with placebo. [TRAILBLAZER-ALZ 2](https://jamanetwork.com/journals/jama/fullarticle/2807533)",
+              "Select patients with amyloid-confirmed mild cognitive impairment or mild Alzheimer dementia. Discuss APOE ε4-associated risk and use baseline and follow-up MRI to check for edema and bleeding. [Clarity AD](https://pubmed.ncbi.nlm.nih.gov/36449413/)"
             ]
           },
           {
@@ -19665,7 +19656,7 @@
           {
             "title": "Unmet needs, caregiver support and targeted behavioral strategies (p924–927)",
             "items": [
-              "Most older adults with dementia live in the community (in Israel, 95% of care-dependent older adults are cared for at home and ~392,000 [~30% of pension-age] received the Long-Term Care Benefit at end-2025 [State Comptroller, June 2026; exam-cited Brookdale 2024 2022 data: 315,525, 25.0%]; ~4% [~54,000] of ≥65 live in institutions [CBS 344/2026, end-2025]); MIND at Home found 99% of patients (safety, medical care, activities, legal, advance care planning) and 97% of caregivers (referrals, education, mental/medical health) had unmet needs; in-home OT using AMPS evaluates care needs and home safety (p924–925).",
+              "Most older adults with dementia live in the community. In MIND at Home, 99% of patients and 97% of caregivers had at least one unmet need. A home assessment identifies risks and what help the family needs. (Hazzard 8e, pp924–925)",
               "Caregiver communication/competency training, respite care, support groups, and counseling improve outcomes; psychotherapy helps early-stage demoralized, depressed, or anxious patients (p925).",
               "Key behavioral strategies: for delusions/hallucinations, go along with the patient's view (do not argue) and ignore non-distressing symptoms; when overwhelmed, give ≤2 choices and 1–2 step commands; for apathy, assign a household job (eg, folding laundry) focusing on process; for wandering, use 24-hour supervision, exit locks, ID bracelets, and notify neighbors, fire, and police (p926).",
               "Nursing-home overuse gap: in one study of newly admitted residents, only 12% got nonpharmacologic care in the first 3 months while 71% got ≥1 psychotropic (>15% got ≥4; p927)."
@@ -19975,7 +19966,7 @@
             "title": "Response pattern, secondary exclusions, and imaging (p936, 939–942)",
             "items": [
               "Levodopa response and non-PD clues: limb bradykinesia (fine distal dexterity) and limb rigidity improve most, rest tremor responds variably, and axial features (hypophonia, dysphagia, postural instability) are often refractory. Three most helpful clues to an alternative cause: symmetric onset, lack of substantial response to adequate levodopa, and absence of rest tremor (less specific) (p939).",
-              "DaT SPECT and biomarkers: I-123 ioflupane SPECT is approved to distinguish essential tremor (normal uptake) from Parkinson disease in atypical tremor and helps with drug-induced parkinsonism, but cannot separate Parkinson disease from progressive supranuclear palsy, multiple system atrophy, or dementia with Lewy bodies (all reduce uptake; p940–942). Current practice: cerebrospinal fluid alpha-synuclein seed amplification assay showed ~88% sensitivity and 96% specificity vs healthy controls (~99% in sporadic disease with typical smell loss; Siderowf et al., Lancet Neurology 2023).",
+              "DaT SPECT and biomarkers: I-123 ioflupane SPECT is approved to distinguish essential tremor (normal uptake) from Parkinson disease in atypical tremor and helps with drug-induced parkinsonism, but cannot separate Parkinson disease from progressive supranuclear palsy, multiple system atrophy, or dementia with Lewy bodies (all reduce uptake; p940–942). Current practice: cerebrospinal fluid alpha-synuclein seed amplification assay showed ~88% sensitivity and 96% specificity vs healthy controls (~99% in sporadic disease with typical smell loss; Siderowf et al. 2023).",
               "Secondary exclusions and structural CT/MRI: exclude dopamine receptor blockers (antipsychotics, metoclopramide), dopamine depleters (reserpine), postencephalitic disease, toxins (manganese, carbon monoxide, MPTP, cyanide), head trauma, brain tumors, vascular/lacunar infarcts, and normal pressure hydrocephalus (capacious ventricles). Brainstem/midbrain atrophy suggests progressive supranuclear palsy or multiple system atrophy; cerebellar atrophy suggests multiple system atrophy or primary ataxic disorders (p936, 940)."
             ]
           },
@@ -21260,9 +21251,9 @@
           {
             "title": "Traumatic encephalopathy syndrome, the clinical research criteria — not from Hazzard",
             "items": [
-              "Current practice (not the book): the 2021 NINDS consensus criteria for traumatic encephalopathy syndrome (TES) require (1) substantial exposure to repetitive head impacts from contact sports, military service or other causes, (2) core clinical features of cognitive impairment (episodic memory and/or executive function) and/or neurobehavioral dysregulation, (3) a progressive course and (4) features not fully accounted for by another disorder — Katz et al., Neurology 2021.",
-              "Current practice (not the book): a single moderate–severe TBI does not meet the TES exposure criterion; functional dependence is graded on 5 levels, and a provisional level of certainty for CTE pathology (suggestive, possible or probable) is for research only — Katz et al., Neurology 2021.",
-              "Current practice (not the book): TES criteria are meant for research, should be used cautiously in clinical and medicolegal settings and are not equivalent to a diagnosis of CTE; proposed clinical criteria lack specificity, so CTE remains a postmortem diagnosis — Katz et al., Neurology 2021; Harrison 22e, p3577."
+              "Current practice (not the book): the 2021 NINDS consensus criteria for traumatic encephalopathy syndrome (TES) require (1) substantial exposure to repetitive head impacts from contact sports, military service or other causes, (2) core clinical features of cognitive impairment (episodic memory and/or executive function) and/or neurobehavioral dysregulation, (3) a progressive course and (4) features not fully accounted for by another disorder — Katz et al. 2021.",
+              "Current practice (not the book): a single moderate–severe TBI does not meet the TES exposure criterion; functional dependence is graded on 5 levels, and a provisional level of certainty for CTE pathology (suggestive, possible or probable) is for research only — Katz et al. 2021.",
+              "Current practice (not the book): TES criteria are meant for research, should be used cautiously in clinical and medicolegal settings and are not equivalent to a diagnosis of CTE; proposed clinical criteria lack specificity, so CTE remains a postmortem diagnosis — Katz et al. 2021; Harrison 22e, p3577."
             ]
           }
         ],
@@ -21797,7 +21788,7 @@
             "title": "Benzodiazepine, Opioid, Cannabis & Tobacco Misuse (p1037–1038)",
             "items": [
               "Chronic benzodiazepines cause cognitive impairment, delirium, falls, dependence, and fatal overdose/respiratory depression when combined with opioids (current practice, AGS Beers 2023 Table 5; FDA 2020 boxed warning), requiring supervised gradual tapering (ASAM 2025; p1037–1038). Prevent long-term opioid misuse (no superior long-term outcomes) via multimodal pain care (acetaminophen first-line; SNRIs, gabapentin/pregabalin [avoid combining with opioids]; avoid NSAID gastropathy/TCAs; opioid use disorder drugs understudied in elders; p1038).",
-              "Cannabis impairs cognition and lacks adequate evidence for dementia, depression, or anxiety; tobacco cessation remains beneficial at any age via behavioral support and nicotine replacement (bupropion may worsen anxiety), and after the EAGLES trial (n=8,144; Lancet 2016) found no excess neuropsychiatric events vs nicotine patch/placebo and superior abstinence (OR 3.61 vs placebo), regulators removed varenicline's neuropsychiatric boxed warning while keeping a monitoring precaution (current practice, FDA label 2026; p1038)."
+              "Cannabis can impair cognition. Evidence is inadequate for treating dementia, depression or anxiety. Behavioral support and nicotine replacement can aid smoking cessation in older adults. In EAGLES, varenicline produced more abstinence than placebo, without a significant increase in moderate or severe neuropsychiatric events attributable to the drug. [EAGLES](https://pubmed.ncbi.nlm.nih.gov/27116918/)"
             ]
           }
         ],
@@ -21852,15 +21843,15 @@
       },
       {
         "title": "הקשר ישראלי: דמוגרפיה, מגורים, מוסדות ובדידות",
-        "mnemonic": "בישראל (סוף 2025): 1,316,700 בני 65+ (13.3%) · ~24% לבד (32% נשים, 14% גברים) · ~4% במוסדות · 14.9% בדידות ברווחה · 26.6% תחושת בדידות",
+        "mnemonic": "בישראל ב־2025 גרו לבד כשליש מהנשים בנות 65 ומעלה, לעומת כשביעית מהגברים בגילים אלה.",
         "page": "",
         "groups": [
           {
             "title": "נתוני הלשכה המרכזית לסטטיסטיקה (הודעה 344/2026, 01.11.2026, נתוני סוף 2025) וברוקדייל 2025",
             "items": [
-              "בסוף 2025 חיו בישראל כ־1,316,700 בני 65+ (13.3% מכלל האוכלוסייה; 15.3% ביהודים ואחרים, 6.1% בערבים); בני 75+ מהווים כ־46% ובני 85+ כ־13%, נשים מהוות 55.4% מבני 65+ ו־61.6% מבני 85+, והתחזית היא לכ־1.9 מיליון (~14%) סביב 2040, לכ־2.12 מיליון ב־2045 ולכ־3.04 מיליון ב־2065.",
-              "כ־292,000 (~24%) מבני 65+ גרים לבד (כ־32% מהנשים לעומת כ־14% מהגברים; בערבים כ־18%; 2025). בסוף 2024 היו 76% מהגברים לעומת 48% מהנשים נשואים, ו־31% מהנשים לעומת 9% מהגברים אלמנים (ובגיל 85+ כ־70% מהנשים אלמנות); כ־54,000 (~4%) שוהים במוסדות (כשני שלישים בבתי אבות ובדיור מוגן; 2025).",
-              "בשנת 2025 רשומים בשירותי הרווחה כ־201,200 בני 65+ (מבעלי הצורך המוגדר: 34.9% סיוע בטיפול אישי ותפקוד יומיומי ו־14.9% בדידות/היעדר תמיכה); בסקר החברתי 2022–2024 (שנתון ברוקדייל 2025), 26.6% מבני 65+ חשים בדידות לעיתים קרובות או לפעמים (32.2% נשים, 19.9% גברים)."
+              "בסוף 2025 חיו בישראל כ־1,316,700 בני 65 ומעלה, שהם 13.3% מהאוכלוסייה. [למ״ס](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "ב־2025 גרו לבד כ־32% מהנשים בנות 65 ומעלה בישראל, לעומת כ־14% מהגברים בגילים אלה. [למ״ס](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "בממוצע בשנים 2022–2024 דיווחו 26.6% מבני 65 ומעלה בישראל שהם חשים בדידות לעיתים קרובות או לפעמים. [ברוקדייל 2025](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf)"
             ]
           }
         ],
@@ -21889,7 +21880,7 @@
             "items": [
               "Hospice interdisciplinary team: physicians, nurses, aides, social workers, and spiritual care coordinators addressing physical, emotional, social, and spiritual needs (pp1045–1046).",
               "Israel Ministry of Health (MoH) Circular 30/2009: palliative/hospice care is in the statutory health basket via health maintenance organizations (HMOs), requiring a dedicated 24-hour home hospice service, regional consults, hospital palliative services, and nursing-home opioid/pain readiness; see also [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).",
-              "Israeli aging & home-care data (CBS 344/2026, 2025 data; severe limitation from CBS 304/2025, 2024 Social Survey; State Comptroller, June 2026): ~1,316,700 residents ≥65 (13.3%, end-2025), 42,790 deaths (83.3% of 2025 deaths), 2025 life expectancy 81.4 yr men / 85.9 yr women at birth and 20.2 yr (11.7 healthy) / 23.0 yr (11.0 healthy) at age 65, severe functional limitation 37.4%, ~54,000 (~4%; ~two-thirds in nursing/assisted-living homes) in institutions, and 95% of care-dependent older adults cared for at home (vs Organisation for Economic Co-operation and Development [OECD] ~70%)."
+              "In Israel, 95% of older people needing long-term care receive it at home. [State Comptroller 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf)"
             ]
           }
         ],
@@ -22692,7 +22683,7 @@
             "title": "Current practice (not the book)",
             "items": [
               "Chronic obstructive pulmonary disease (COPD) guidelines grade breathlessness with the modified MRC (mMRC) scale, numbered 0 to 4: each mMRC grade is the book's MRC grade minus one (mMRC 0 = strenuous exercise only; mMRC 3 = stops after about 100 m or a few minutes on level ground; mMRC 4 = too breathless to leave the house or breathless when dressing) (Harrison 22e, p. 268, Table 39-1; p. 2256, Figure 303-5).",
-              "The Global Initiative for Chronic Obstructive Lung Disease (GOLD) treats mMRC 2 or more (or a COPD Assessment Test score of 10 or more) as the more-symptomatic group (Harrison 22e, p. 2256), and the BEAMS trial defined severe chronic breathlessness as mMRC 3 to 4 (Ekström et al., JAMA, 2022)."
+              "The Global Initiative for Chronic Obstructive Lung Disease (GOLD) treats mMRC 2 or more (or a COPD Assessment Test score of 10 or more) as the more-symptomatic group (Harrison 22e, p. 2256), and the BEAMS trial defined severe chronic breathlessness as mMRC 3 to 4 (Ekström et al. 2022)."
             ]
           }
         ],
@@ -22738,7 +22729,7 @@
               "In chronic obstructive pulmonary disease (COPD) with hypoxia, long-term oxygen therapy increases quality of life (QoL) and prolongs survival (p1074); it is indicated for a resting saturation of 88% or less (89% or less with pulmonary hypertension, right heart failure or erythrocytosis), used continuously because the mortality benefit is proportional to hours of use per day, and moderate resting or exercise-only desaturation showed no mortality or symptom benefit (Harrison 22e, p. 2256).",
               "In advanced cancer and other nonpulmonary dyspnea the value of oxygen is less clear, partly because less than half of advanced cancer patients with dyspnea are hypoxic (p1074).",
               "In a study of nasal-cannula air versus nasal-cannula oxygen (median age 65), dyspnea relief did not differ when patients were not hypoxic; in two studies of hypoxic cancer patients, oxygen gave more benefit (p1074).",
-              "A separate double-blind trial of 239 outpatients with life-limiting illness, refractory dyspnea and arterial oxygen tension (PaO2) above 7.3 kPa (55 mm Hg) (mean age 73) found oxygen at 2 L/min no better than room air over 7 days, with similar side effects, and advised less burdensome strategies after a brief individual assessment of oxygen's effect (Abernethy et al., Lancet, 2010).",
+              "A separate double-blind trial of 239 outpatients with life-limiting illness, refractory dyspnea and arterial oxygen tension (PaO2) above 7.3 kPa (55 mm Hg) (mean age 73) found oxygen at 2 L/min no better than room air over 7 days, with similar side effects, and advised less burdensome strategies after a brief individual assessment of oxygen's effect (Abernethy et al. 2010).",
               "A saturation threshold governs oxygen for hypoxemia (in cancer care oxygen should be available at a room-air saturation of 90% or less, Harrison 22e, p. 510), not the relief of breathlessness; in COPD, oxygen may offer some benefit even without hypoxemia (saturation above 92%) (Global Initiative for Chronic Obstructive Lung Disease (GOLD) 2027 Report, p. 92), so a brief trial judged by the patient's relief is reasonable."
             ]
           },
@@ -22747,7 +22738,7 @@
             "items": [
               "In a subset of patients with COPD, noninvasive ventilation (NIV) such as bilevel positive airway pressure (BiPAP; printed 'BiPaP' on p1074) can improve QoL and prolong survival (p1074) — chiefly stable COPD with chronic hypercapnia, with survival evidence less strong than for oxygen (Harrison 22e, pp. 2255–2256).",
               "Recent studies suggest NIV may improve symptoms in advanced cancer: in a multisite study of 200 predominantly older adults with advanced cancer (mean age 71), NIV reduced dyspnea and the morphine needed more than oxygen alone, but more NIV patients stopped treatment, mainly because of mask intolerance and anxiety (p1074).",
-              "That trial enrolled patients with solid tumors, acute respiratory failure and a life expectancy under 6 months; 11% stopped NIV versus none on oxygen, and the benefit was mostly in hypercapnic patients (Nava et al., Lancet Oncol, 2013)."
+              "That trial enrolled patients with solid tumors, acute respiratory failure and a life expectancy under 6 months; 11% stopped NIV versus none on oxygen, and the benefit was mostly in hypercapnic patients (Nava et al. 2013)."
             ]
           },
           {
@@ -22801,7 +22792,7 @@
             "items": [
               "In refractory dyspnea opioids may be beneficial: several studies in advanced illness show some benefit, but findings of reduced dyspnea versus control are not consistent and many studies are underpowered (p1074); low-dose opioids reduce the sensitivity of the respiratory center and relieve the sensation of dyspnea (Harrison 22e, p. 83).",
               "Many of these studies used morphine (p1074); studies have not shown one opioid (such as morphine) more effective than another (such as oxycodone), and opioids should be titrated carefully to the patient's reported dyspnea, intravenously or subcutaneously once swallowing is impaired near the end of life (ch. 81, p1264); a weak opioid can be started in an opioid-naive patient and morphine or another strong opioid used in one already taking opioids (Harrison 22e, p. 83).",
-              "Current practice (not the book): in BEAMS, regular low-dose extended-release morphine (8 or 16 mg/day) did not reduce worst breathlessness more than placebo after 1 week in COPD with severe chronic breathlessness (modified Medical Research Council grade 3–4), so opioids are considered for each patient individually (Ekström et al., JAMA, 2022; Harrison 22e, p. 271)."
+              "Current practice (not the book): in BEAMS, regular low-dose extended-release morphine (8 or 16 mg/day) did not reduce worst breathlessness more than placebo after 1 week in COPD with severe chronic breathlessness (modified Medical Research Council grade 3–4), so opioids are considered for each patient individually (Ekström et al. 2022; Harrison 22e, p. 271)."
             ]
           },
           {
@@ -23123,7 +23114,7 @@
             "items": [
               "Older adults increasingly live with multiple chronic conditions; noncancer diagnoses (heart failure, chronic obstructive pulmonary disease, dementia) now comprise most hospice referrals.",
               "Desire vs delivery gap: 61%–91% of older adults want early physician-initiated end-of-life talks, yet only 2%–29% of frail older adults have had one; in 60 recorded advance-directive visits, physicians talked 70% of the time and explored values <33% of the time.",
-              "Benefits & safety: effective end-of-life communication has been associated with lower near-death care intensity, better quality of life and quality of dying, and no increase in depression or worry—reducing ventilation (OR 0.26), CPR (OR 0.16), ICU admission (OR 0.35), and bereaved caregiver depression while increasing earlier hospice (OR 1.65) (Wright et al., JAMA 2008); early specialist palliative care alongside active treatment is recommended for advanced cancer (ASCO 2024)."
+              "Benefits & safety: effective end-of-life communication has been associated with lower near-death care intensity, better quality of life and quality of dying, and no increase in depression or worry—reducing ventilation (OR 0.26), CPR (OR 0.16), ICU admission (OR 0.35), and bereaved caregiver depression while increasing earlier hospice (OR 1.65) (Wright et al. 2008); early specialist palliative care alongside active treatment is recommended for advanced cancer (ASCO 2024)."
             ]
           },
           {
@@ -23213,7 +23204,7 @@
           {
             "title": "Surrogate Decision-Making in Advanced Dementia or Incapacity (p1092–1093)",
             "items": [
-              "Advanced dementia proxy cohort (n = 323, Givens et al., 2009): 40% (38.1% exact) recalled >=1 decision—most commonly feeding (27%) and infections (21%); in the last 3 months of life, proxy understanding of poor prognosis and complications was associated with far lower odds of burdensome interventions (observational cohort, adjusted OR 0.12, Mitchell et al., NEJM 2009).",
+              "Advanced dementia proxy cohort (n = 323, Givens et al., 2009): 40% (38.1% exact) recalled >=1 decision—most commonly feeding (27%) and infections (21%); in the last 3 months of life, proxy understanding of poor prognosis and complications was associated with far lower odds of burdensome interventions (observational cohort, adjusted OR 0.12, Mitchell et al. 2009).",
               "Step 1 (Advance directive): review written directives and prior patient-surrogate discussions; honor applicable directives in most situations.",
               "Step 2 (Substituted judgment): bring the patient's voice in ('Tell us about your mother'; 'What would she choose if she could tell us?')—reducing surrogate emotional burden.",
               "Step 3 (Best interest): only when no reasonable basis exists to infer wishes, weigh harms, suffering, benefits, and impairments in context of values, relationships, spirituality, and culture; give a values-informed recommendation and consult ethics/administration for persistent conflict."
@@ -24661,7 +24652,7 @@
             "title": "Transthyretin cardiac amyloidosis treatment (p1188)",
             "items": [
               "Tafamidis (TTR stabilizer) in ATTR-ACT lowered all-cause mortality (29.5% vs 42.9%) and cardiovascular hospitalizations (−32%), slowing 6-minute walk and KCCQ decline; NYHA III had higher cardiovascular hospitalizations on tafamidis → early diagnosis is critical. Formulations NOT mg-for-mg substitutable: meglumine 80 mg vs free acid 61 mg daily; high cost can limit access.",
-              "ESC 2026 (Class I, Level A for ATTR cardiac amyloidosis NYHA I–III): TTR stabilizer (tafamidis or acoramidis) or TTR silencer (vutrisiran); anticoagulate AF regardless of CHA2DS2-VA score; generally avoid digoxin."
+              "For transthyretin cardiac amyloidosis with NYHA class I–III symptoms, disease-modifying options include tafamidis or acoramidis (stabilizers) and vutrisiran (a silencer). In cardiac amyloidosis with atrial fibrillation, anticoagulation is recommended regardless of the CHA2DS2-VA score. [ESC 2026](https://academic.oup.com/eurheartj/article/47/38/5346/8766302)"
             ]
           }
         ],
@@ -25381,7 +25372,7 @@
             "title": "Postural hypotension and white-coat hypertension (p1222)",
             "items": [
               "Always measure supine and standing BP at baseline and throughout treatment. Consensus orthostatic (postural) hypotension is a sustained fall of 20 mm Hg or more systolic or 10 mm Hg or more diastolic within 3 minutes of standing (Harrison 22e, p159; AHA scientific statement, 2024); Chapter 79 defines it by the systolic fall of 20 mm Hg or more alone within the first several minutes of standing (p1222).",
-              "Postural hypotension is a major fall risk factor and can be worsened by nearly all antihypertensive classes; at enrollment in the Systolic Blood Pressure Intervention Trial (SPRINT), nearly 10% of potential participants were excluded for low systolic blood pressure (SBP) (p1222); the actual criterion was standing SBP below 110 mm Hg after 1 minute (Williamson et al., JAMA 2016; Harrison 22e, p3880).",
+              "Postural hypotension is a major fall risk factor and can be worsened by nearly all antihypertensive classes; at enrollment in the Systolic Blood Pressure Intervention Trial (SPRINT), nearly 10% of potential participants were excluded for low systolic blood pressure (SBP) (p1222); the actual criterion was standing SBP below 110 mm Hg after 1 minute (Williamson et al. 2016; Harrison 22e, p3880).",
               "Office readings markedly higher than self-taken home readings suggest white-coat hypertension; confirm with carefully taken home readings on a calibrated device or 24-hour ambulatory monitoring (p1222; Harrison 22e, p2135)."
             ]
           }
@@ -25444,29 +25435,29 @@
             "title": "Treatment effectiveness in older adults (p1223–1224)",
             "items": [
               "Meta-analyses of placebo-controlled trials in older hypertensive adults confirm treatment is safe and lowers death by 12% to 25%, stroke by 35%, and myocardial infarction (MI) by 25%, with significant reductions in mild cognitive impairment (MCI), chronic kidney disease (CKD), and congestive heart failure (CHF) (p1223; Harrison 22e, p2143 across 123 all-age trials: cardiovascular disease [CVD] −20%, coronary disease −17%, stroke −27%, heart failure −28%, mortality −13%).",
-              "The Systolic Hypertension in the Elderly Program (SHEP, 1991) first proved treating systolic hypertension in older adults is safe and effective; Hypertension in the Very Elderly Trial (HYVET, 2008; 3,845 adults aged ≥80 with systolic blood pressure [SBP] ≥160 mm Hg, target 150/80 mm Hg) reduced fatal stroke by 39%, heart failure by 64%, and all-cause mortality by 21% with fewer serious adverse events (pp1223–1224; Beckett et al., NEJM 2008; Harrison 22e, p3880)."
+              "The Systolic Hypertension in the Elderly Program (SHEP, 1991) first proved treating systolic hypertension in older adults is safe and effective; Hypertension in the Very Elderly Trial (HYVET, 2008; 3,845 adults aged ≥80 with systolic blood pressure [SBP] ≥160 mm Hg, target 150/80 mm Hg) reduced fatal stroke by 39%, heart failure by 64%, and all-cause mortality by 21% with fewer serious adverse events (pp1223–1224; Beckett et al. 2008; Harrison 22e, p3880)."
             ]
           },
           {
             "title": "SPRINT in adults aged 75 or older and BPROAD in diabetes (p1222–1223)",
             "items": [
-              "The Systolic Blood Pressure Intervention Trial (SPRINT) compared SBP targets below 120 versus below 140 mm Hg; among 2,636 community-living participants aged 75 or older (28% of SPRINT), intensive therapy reduced the primary CVD composite by 34% (number needed to treat [NNT] 27) and all-cause mortality by 33% (NNT 41) over 3.14 years, when stopped early (p1223; Williamson et al., JAMA 2016).",
+              "The Systolic Blood Pressure Intervention Trial (SPRINT) compared SBP targets below 120 versus below 140 mm Hg; among 2,636 community-living participants aged 75 or older (28% of SPRINT), intensive therapy reduced the primary CVD composite by 34% (number needed to treat [NNT] 27) and all-cause mortality by 33% (NNT 41) over 3.14 years, when stopped early (p1223; Williamson et al. 2016).",
               "Benefit persisted in the most frail and those with slow gait speed; some adverse events were higher with intensive therapy, but serious adverse events (including injurious falls) and self-rated health-related quality of life (HRQL) did not differ (p1223). SPRINT excluded nursing-home residents and people with dementia, diabetes, prior stroke, symptomatic heart failure (or left ventricular ejection fraction [LVEF] <35%), life expectancy <3 years, or standing SBP <110 mm Hg after 1 minute (Williamson et al., 2016; Harrison 22e, p3880).",
-              "Current practice: after SPRINT ended, outpatient SBP drifted up (reaching ~140 mm Hg at 10 years), and at median 8.8 years cardiovascular (hazard ratio [HR] 1.02) and all-cause mortality (HR 1.08) benefits no longer persisted, showing that control must be sustained (Jaeger et al., JAMA Cardiol 2022).",
-              "Current practice: in Blood Pressure Control Target in Diabetes (BPROAD, 2025; 12,821 Chinese adults ≥50 with type 2 diabetes and elevated CVD risk), targeting SBP <120 vs <140 mm Hg over 4.2 years lowered major cardiovascular events by 21% (HR 0.79, 95% confidence interval [CI] 0.69–0.90), with similar overall serious adverse events but more symptomatic hypotension and hyperkalemia (Bi et al., NEJM 2025)."
+              "Current practice: after SPRINT ended, outpatient SBP drifted up (reaching ~140 mm Hg at 10 years), and at median 8.8 years cardiovascular (hazard ratio [HR] 1.02) and all-cause mortality (HR 1.08) benefits no longer persisted, showing that control must be sustained (Jaeger et al. 2022).",
+              "In Chinese adults aged 50 or older with type 2 diabetes and elevated cardiovascular risk, targeting systolic pressure below 120 instead of 140 mm Hg reduced major cardiovascular events (hazard ratio 0.79). Symptomatic hypotension and hyperkalemia were more frequent. [BPROAD](https://pubmed.ncbi.nlm.nih.gov/39555827/)"
             ]
           },
           {
             "title": "Cognitive outcomes: SPRINT-MIND, SPRINT-MRI and CRHCP (p1223)",
             "items": [
               "In SPRINT-MIND, the 17% reduction in adjudicated probable dementia did not reach statistical significance, whereas MCI fell significantly by 19% (P = 0.01) and the composite of MCI or dementia fell by 15% (P = 0.02); SPRINT-MRI showed slower progression of white-matter hyperintensity volume without a difference in total brain volume (p1223).",
-              "Current practice: SPRINT-MIND extended follow-up (median 7 years, 2025) again showed lower MCI (HR 0.87) and MCI/dementia composite (HR 0.89), while probable dementia alone remained nonsignificant (HR 0.86, 95% CI 0.72–1.02) (Reboussin et al., Neurology 2025). In the China Rural Hypertension Control Project (CRHCP, 33,995 adults ≥40, target <130/80 mm Hg, net SBP −22.0 mm Hg over 48 months), intensive lowering significantly cut all-cause dementia by 15% (risk ratio [RR] 0.85) with fewer serious adverse events (He et al., Nature Medicine 2025)."
+              "During extended SPRINT follow-up, intensive treatment reduced mild cognitive impairment, while the difference in probable dementia remained uncertain. [SPRINT-MIND](https://pubmed.ncbi.nlm.nih.gov/39819096/) In adults with uncontrolled hypertension in rural China, intervention reduced all-cause dementia risk by 15% over four years. [He 2025](https://pubmed.ncbi.nlm.nih.gov/40258956/)"
             ]
           },
           {
             "title": "STEP and the evolution of systolic goals (p1223–1224, 1227)",
             "items": [
-              "Strategy of Blood Pressure Intervention in the Elderly Hypertensive Patients (STEP) randomized 8,511 Chinese adults aged 60 to 80 (mean 66.2, lower CVD risk than SPRINT) to SBP 110 to below 130 mm Hg versus 130 to below 150 mm Hg (Hazzard p1227 misprints '100 to < 130 mm Hg'), stopping early at 3.3 years with fewer CVD events (HR 0.74) (p1227; Zhang et al., NEJM 2021).",
+              "In Chinese adults aged 60–80, a systolic target of 110 to below 130 mm Hg reduced cardiovascular events compared with 130 to below 150 mm Hg (hazard ratio 0.74). Hypotension was more frequent with intensive treatment. [STEP](https://pubmed.ncbi.nlm.nih.gov/34491661/)",
               "Goal evolution (Figure 79-2): Joint National Committee (JNC) 7 below 140 mm Hg (2003), JNC 8 below 150 mm Hg for older adults (2014; Figure 79-2 caption misprints 2013 and 'SHEP Project'), and 2017 American College of Cardiology (ACC)/American Heart Association (AHA) below 130 mm Hg; SPRINT's benefit was measured against a standard arm achieving ~135 mm Hg, already below earlier goals (pp1223–1224)."
             ]
           }
@@ -25556,7 +25547,7 @@
           {
             "title": "Stepping down (p1224)",
             "items": [
-              "Once at target on stable therapy, reassess ongoing need periodically; many patients tolerate dose reduction or monitored withdrawal, especially after successful lifestyle changes (p1224). In Optimising Treatment for Mild Systolic Hypertension in the Elderly (OPTIMISE; 569 adults aged ≥80 with SBP <150 mm Hg on ≥2 drugs), removing one drug was noninferior for SBP <150 mm Hg at 12 weeks and sustained in 66.3% (Sheppard et al., JAMA 2020)."
+              "Once at target on stable therapy, reassess ongoing need periodically; many patients tolerate dose reduction or monitored withdrawal, especially after successful lifestyle changes (p1224). In Optimising Treatment for Mild Systolic Hypertension in the Elderly (OPTIMISE; 569 adults aged ≥80 with SBP <150 mm Hg on ≥2 drugs), removing one drug was noninferior for SBP <150 mm Hg at 12 weeks and sustained in 66.3% (Sheppard et al. 2020)."
             ]
           }
         ],
@@ -25591,7 +25582,7 @@
             "title": "How much it helps (p1224)",
             "items": [
               "In a meta-analysis of 105 trials (few solely in older adults; p1224 misprints 'trails'), weight reduction, aerobic exercise, and reduced sodium and alcohol intake each lowered SBP by about 5 mm Hg on average, comparable to a single antihypertensive drug (p1224; Harrison 22e, p2142).",
-              "In the Trial of Nonpharmacologic Intervention in the Elderly (TONE), modest reductions in dietary sodium (average 40 mmol/day) and body weight (average 4 kg) cut the need to reinitiate antihypertensive medication by 30% (hazard ratio 0.69 sodium, 0.70 weight loss; p1224; Whelton et al., JAMA 1998)."
+              "In the Trial of Nonpharmacologic Intervention in the Elderly (TONE), modest reductions in dietary sodium (average 40 mmol/day) and body weight (average 4 kg) cut the need to reinitiate antihypertensive medication by 30% (hazard ratio 0.69 sodium, 0.70 weight loss; p1224; Whelton et al. 1998)."
             ]
           }
         ],
@@ -25679,7 +25670,7 @@
             "title": "Chlorthalidone versus hydrochlorothiazide (p1225)",
             "items": [
               "Chlorthalidone has greater potency per milligram and a longer half-life than hydrochlorothiazide, underpinned most US outcome trials, and combines well with other drugs; Chapter 79 calls it 'the recommended medication' and states hypokalemia is comparable at equipotent doses (p1225; Harrison 22e, p2143).",
-              "Current practice: in the Diuretic Comparison Project (13,523 older veterans aged ≥65), switching from hydrochlorothiazide 25–50 mg to chlorthalidone 12.5–25 mg did not lower major cardiovascular events or non-cancer death (hazard ratio [HR] 1.04, 95% confidence interval [CI] 0.94–1.16) and caused more hypokalemia (6.0% vs 4.4%, P < 0.001) (Ishani et al., NEJM 2022)."
+              "Current practice: in the Diuretic Comparison Project (13,523 older veterans aged ≥65), switching from hydrochlorothiazide 25–50 mg to chlorthalidone 12.5–25 mg did not lower major cardiovascular events or non-cancer death (hazard ratio [HR] 1.04, 95% confidence interval [CI] 0.94–1.16) and caused more hypokalemia (6.0% vs 4.4%, P < 0.001) (Ishani et al. 2022)."
             ]
           },
           {
@@ -25735,7 +25726,7 @@
             "items": [
               "Not appropriate monotherapy for uncomplicated hypertension in older adults; reserved for a compelling indication: secondary prevention after myocardial infarction (MI), coronary artery disease, or selected patients with systolic dysfunction (pp1225–1226; 2025 US and 2024 European cardiology guidelines concur, Azizi and Juraschek, 2025).",
               "Table 79-4 notes they may raise peripheral vascular resistance and cause metabolic and CNS effects, listing chronic obstructive pulmonary disease (COPD), peripheral vascular disease, heart block, glucose intolerance, type 2 diabetes, hyperlipidemia, and depression among cautions (p1226). Current practice: the 2024 American College of Cardiology (ACC)/American Heart Association (AHA) peripheral artery disease (PAD) guideline found no signal of limb harm from β-blockers, while high-grade heart block remains a contraindication (Gornik et al., 2024; Harrison 22e, p2145).",
-              "Current practice: the 2023 AHA/ACC chronic coronary disease guideline advises reassessing long-term β-blockers 1 year after MI (Class 2b), continuing for left ventricular ejection fraction (LVEF) below 50%, angina, arrhythmia, or hypertension (Khorsandi et al., 2024); in REDUCE-AMI (5,020 post-MI patients with LVEF ≥50%), long-term β-blockade did not lower death or new MI (7.9% vs 8.3%, hazard ratio [HR] 0.96; Yndigegn et al., NEJM 2024), whereas a 2025 individual-participant meta-analysis in mildly reduced LVEF (40%–49%, n = 1,885) showed a 25% reduction in death, MI, or heart failure (HR 0.75, P = 0.031; Rossello et al., Lancet 2025)."
+              "After myocardial infarction with an ejection fraction of at least 50%, long-term beta-blockade did not reduce death or reinfarction in [REDUCE-AMI](https://pubmed.ncbi.nlm.nih.gov/38587241/). In trials of patients with an ejection fraction of 40%–49% and no heart failure, beta-blockers reduced death, reinfarction or heart failure (hazard ratio 0.75). [Rossello 2025](https://pubmed.ncbi.nlm.nih.gov/40897190/)"
             ]
           },
           {
@@ -26380,7 +26371,7 @@
               "ATS/ERS: obstruction is FEV1/FVC below the lower limit of normal (LLN, the 5th percentile of healthy never-smokers matched for age, height, sex and ethnicity); severity by FEV1 70% predicted or more (mild), 50% to 69% (moderate), below 50% (severe); legacy reference equations stop at age 80 and ignore age-related variability; labels 19.2% of older adults obstructed (pp1243–1244).",
               "GLI: obstruction is an FEV1/FVC Z-score below −1.64 (the 5th percentile), with reference equations to age 95 across many ethnicities; FEV1 Z-score severity in Table 81-5 is mild at −1.64 or higher, moderate below −1.64 but −2.55 or higher, severe below −2.55 (the 0.5th percentile); Z-score obstruction is associated with symptoms, impaired mobility, frailty, COPD hospitalization and mortality (p1236, 1243–1244).",
               "GOLD: obstruction is FEV1/FVC below 0.70; Table 81-5 stages FEV1 at 80% predicted or more (mild), 50% to 79% (moderate) and below 50% (severe), but GOLD's own grades are four: GOLD 3 (severe) 30% to 49% and GOLD 4 (very severe) below 30%, the band the chapter itself uses on p1262 (Harrison 22e, Table 303-1); prevalence 37.7% (p1244).",
-              "Current practice (not the book): the 2022 ATS/ERS interpretive standard grades lung-function impairment severity by Z-scores (mild −1.65 to −2.5, moderate −2.51 to −4.0, severe below −4.1) rather than percent predicted (Stanojevic et al., Eur Respir J 2022; Harrison 22e, pp2254–2255, Table 303-1)."
+              "Current practice (not the book): the 2022 ATS/ERS interpretive standard grades lung-function impairment severity by Z-scores (mild −1.65 to −2.5, moderate −2.51 to −4.0, severe below −4.1) rather than percent predicted (Stanojevic et al. 2022; Harrison 22e, pp2254–2255, Table 303-1)."
             ]
           },
           {
@@ -26759,7 +26750,7 @@
             "title": "Lung volume reduction (LVRS) (p1258)",
             "items": [
               "Ideal surgical candidates: severe, heterogeneous, upper-lobe-predominant emphysema, forced expiratory volume in 1 second (FEV1) below 50% predicted, hyperinflation (residual volume, RV, above 150–200% predicted), no chronic bronchitis, no extremes of weight, no unstable comorbidity, no regular systemic corticosteroids, symptomatic with low exercise tolerance despite optimized drugs and PR, and long-term abstinence from tobacco (p1258).",
-              "Avoid surgical LVRS in the high-risk group: Hazzard prints 'FEV1 or DLCO below 20% and homogeneous' (p1258); in the National Emphysema Treatment Trial (NETT, 2001), high surgical risk was FEV1 20% predicted or less plus either homogeneous emphysema or diffusing capacity (DLCO) 20% predicted or less (30-day surgical mortality 16% vs 0% medical; at 15-year follow-up in 2014, surgical mortality stayed higher through 3 years before curves crossed with no overall survival difference, p=0.95; Harrison 22e, p2258 prints <20% with either diffuse emphysema or DLCO <20%).",
+              "Lung volume reduction surgery carried 16% 30-day mortality versus 0% with medical treatment in the NETT high-risk subgroup: FEV1 at or below 20% predicted plus either homogeneous emphysema or diffusing capacity at or below 20% predicted. [NETT](https://pubmed.ncbi.nlm.nih.gov/11596586/)",
               "Bronchoscopic LVRS (valves, coils) can be considered even in homogeneous emphysema if the lobar fissures are complete without collateral ventilation; complications include pneumothorax (up to 30%) and infection (p1258)."
             ]
           },
@@ -26908,7 +26899,7 @@
             "items": [
               "The American Thoracic Society supports opioids for refractory dyspnea at any stage; oral sustained-release morphine 10–30 mg in opioid-naive patients and a Cochrane review suggest relief, no opioid has proven better than another, intravenous or subcutaneous routes suit patients who cannot swallow, and nebulized morphine has not beaten placebo (p1264).",
               "Risks: carbon dioxide (CO2) retention and higher respiratory-related and all-cause mortality with new opioid use in a Canadian study; titrate carefully to reported dyspnea, prescribe a prophylactic laxative with any daily opioid, and remember benzodiazepines do not consistently relieve dyspnea and raise respiratory-failure risk with opioids (p1264).",
-              "Current practice (not the book): in the BEAMS randomized trial (Ekström et al., JAMA 2022), regular low-dose extended-release morphine (8 or 16 mg/day for 1 week) did not significantly reduce worst breathlessness versus placebo in COPD with severe chronic dyspnea (GOLD 2027 report, PDF p103). The Beers Criteria (2023) strongly recommend avoiding benzodiazepines and nonbenzodiazepine hypnotics (Z-drugs) in older adults due to delirium, falls, fractures and respiratory depression with opioids."
+              "Current practice (not the book): in the BEAMS randomized trial (Ekström et al. 2022), regular low-dose extended-release morphine (8 or 16 mg/day for 1 week) did not significantly reduce worst breathlessness versus placebo in COPD with severe chronic dyspnea (GOLD 2027 report, PDF p103). The Beers Criteria (2023) strongly recommend avoiding benzodiazepines and nonbenzodiazepine hypnotics (Z-drugs) in older adults due to delirium, falls, fractures and respiratory depression with opioids."
             ]
           },
           {
@@ -29223,7 +29214,7 @@
             "title": "Pancreatic adenocarcinoma and neuroendocrine tumors (p1349–1350)",
             "items": [
               "Pancreatic adenocarcinoma is the most lethal human cancer (~500,000 diagnoses/year globally; Harrison 22e, p671): ~87% are >55 years at diagnosis (median age 72); overall 5-year survival is 5% in the book (now 13% in Harrison 22e, p671). Genetics: 85% activating K-ras (KRAS) point mutation (90%–95% in Harrison 22e) and 95% inactivated p16 tumor-suppressor gene (p1349).",
-              "More than 70% arise in the pancreatic head (jaundice, gastric outlet obstruction, pain); only ~15% lack vascular invasion or metastases at presentation and qualify for curative resection (~20% 5-year survival; stage with CT and EUS). Preventive guidance recommends against screening asymptomatic average-risk adults (Grade D; Owens et al., JAMA 2019), while International Cancer of the Pancreas Screening (CAPS, 2020) advises annual MRI/MRCP or EUS for selected high-risk familial/genetic cohorts (p1349–1350; PMID 31386141; PMC7295005).",
+              "More than 70% arise in the pancreatic head (jaundice, gastric outlet obstruction, pain); only ~15% lack vascular invasion or metastases at presentation and qualify for curative resection (~20% 5-year survival; stage with CT and EUS). Preventive guidance recommends against screening asymptomatic average-risk adults (Grade D; Owens et al. 2019), while International Cancer of the Pancreas Screening (CAPS, 2020) advises annual MRI/MRCP or EUS for selected high-risk familial/genetic cohorts (p1349–1350; PMID 31386141; PMC7295005).",
               "Pancreatic neuroendocrine tumors are typically solid; evaluate with EUS ± FNA and resect when appropriate, except in multiple endocrine neoplasia type 1 (MEN-1) where lesions are often multifocal (p1350)."
             ]
           },
@@ -29668,17 +29659,17 @@
             "title": "Clinical CGA, ECOG limits, CARG/CARG-BC, CRASH & brief screens (pp1387–1389)",
             "items": [
               "Clinical CGA is the gold standard recommended by ASCO, NCCN, and SIOG for older cancer patients receiving systemic therapy. Current practice (Dale et al., ASCO 2023 GA Update): all adults aged >=65 receiving systemic therapy should have GA across 7 priority domains (physical and cognitive function, emotional health, comorbidities, polypharmacy, nutrition, social support) plus GA-guided management (GAM), adaptable via the Practical Geriatric Assessment (PGA). ECOG performance status (0 = perfect health to 5 = death) alone is insufficient because CGA uncovers falls, cognitive impairment, and other deficits even with good ECOG PS (pp1387–1388).",
-              "Core CGA domains: functional status, comorbidities interfering with cancer therapy, nutrition, polypharmacy, psychological and cognitive status, socioeconomic issues, and geriatric syndromes. Cooperative-group CGA tool (CALGB 360401): primarily patient self-report with 3 health-professional items; median 22 minutes; 87% complete their portion without assistance (p1388; Hurria et al., JCO 2011).",
+              "Core CGA domains: functional status, comorbidities interfering with cancer therapy, nutrition, polypharmacy, psychological and cognitive status, socioeconomic issues, and geriatric syndromes. Cooperative-group CGA tool (CALGB 360401): primarily patient self-report with 3 health-professional items; median 22 minutes; 87% complete their portion without assistance (p1388; Hurria et al. 2011).",
               "CARG model (>=65 years; GA, sociodemographics, tumor/treatment factors, labs) predicts composite grade 3–5 chemotherapy toxicity: low (0–5 pts) 30%, intermediate (6–9 pts) 52%, high (10–19 pts) 83% (p < 0.001; p1388). CARG-BC (early stage I–III breast cancer, >=65 years; Ch. 89 pp1402–1403) uses 8 predictors (stage II/III, anthracycline, duration >3 mo, low Hb, abnormal LFTs, >=1 fall in 6 mo, limited walking >1.6 km, limited crisis advice) into low (0–5), intermediate (6–11), and high (>=12).",
-              "CRASH score (>=70 years) separates severe hematologic (grade 4) and nonhematologic (grade 3/4) chemotherapy toxicity: low-risk 7% hematologic and 33% nonhematologic versus high-risk 100% hematologic and 93% nonhematologic (p1388; Extermann et al., Cancer 2012).",
+              "CRASH score (>=70 years) separates severe hematologic (grade 4) and nonhematologic (grade 3/4) chemotherapy toxicity: low-risk 7% hematologic and 33% nonhematologic versus high-risk 100% hematologic and 93% nonhematologic (p1388; Extermann et al. 2012).",
               "Brief CGA screening tools (p1389 — triage who needs full CGA, do not replace it): G8 (interview, total 17; 0–14 risk, >14 no risk; 2–3 min; sensitivity 85%/specificity 65%); Groningen Frailty Indicator (GFI: screening tests, total 15; 0–3 no risk, 4–15 risk); Vulnerable Elders Survey 13 (VES-13: self-report/interview, total 10; 0–2 no vulnerability, 3–10 vulnerability; <5 min); Senior Adult Oncology Program 2 (SAOP2: no total score; 1 positive -> specialist, several -> geriatric MDT; staff administer last page); Abbreviated CGA (aCGA: 15 items — 3 ADL, 4 IADL, 4 MMSE, 4 GDS; GDS >=2 -> full 15-item GDS; any ADL/IADL impairment -> full scale; cognitive <=6 -> full MMSE)."
             ]
           },
           {
             "title": "CGA-guided intervention RCTs & implementation barriers (p1388)",
             "items": [
-              "GAP70+ community cluster RCT (40 published practice clusters [book prints 41], 718 patients >=70 with advanced cancer and >=1 geriatric deficit): giving oncologists a GA summary and tailored recommendations reduced 3-month grade 3–5 toxicity by 20 percentage points (51% vs 71%, RR 0.74), with fewer falls (12% vs 21%) and more deprescribing (Mohile et al., Lancet 2021).",
-              "GAIN single-center RCT (613 randomized, 605 eligible analysed [book prints 620], >=65 with any-stage solid tumors starting new chemo): MDT CGA review with implemented tailored interventions reduced grade >=3 toxicity by 10.1 percentage points (50.5% vs 60.6%, p = 0.02 [book rounds to 10%]) versus usual care where oncologists received CGA results without implemented actions, and increased advance directive completion (28.4% vs 13.3%; Li et al., JAMA Oncol 2021).",
+              "In adults aged 70 or older with advanced cancer and at least one geriatric impairment, sharing an assessment and recommendations with the oncologist reduced grade 3–5 toxicity over three months from 71% to 51%. [GAP70+](https://pubmed.ncbi.nlm.nih.gov/34741815/)",
+              "GAIN single-center RCT (613 randomized, 605 eligible analysed [book prints 620], >=65 with any-stage solid tumors starting new chemo): MDT CGA review with implemented tailored interventions reduced grade >=3 toxicity by 10.1 percentage points (50.5% vs 60.6%, p = 0.02 [book rounds to 10%]) versus usual care where oncologists received CGA results without implemented actions, and increased advance directive completion (28.4% vs 13.3%; Li et al. 2021).",
               "Implementation barriers: health-system organizational issues, lack of time, limited staffing, lack of training/familiarity with tools, and unclear reimbursement rules (p1388)."
             ]
           }
@@ -29698,7 +29689,7 @@
           {
             "title": "Surgery & radiation therapy (pp1388–1390)",
             "items": [
-              "Surgery: comorbidities, reduced reserve, and impairment across ALL phases of wound healing (decreased inflammatory and proliferative responses, less remodeling, qualitatively different collagen, sensory-neuron loss, diabetes/vascular disease) prolong hospitalization and rehabilitation; emergency surgery carries higher complication rates, so preventive elective surgery (e.g., hemicolectomy even in advanced CRC to prevent obstruction/perforation) may be preferable. Geriatric comanagement was associated with lower 90-day postoperative mortality (4.3% vs 8.9% adjusted in a retrospective cohort of 1,892 patients >=75, Shahrokni et al., JAMA Netw Open 2020; AGS/ACS guidelines apply; pp1388–1389).",
+              "Surgery: comorbidities, reduced reserve, and impairment across ALL phases of wound healing (decreased inflammatory and proliferative responses, less remodeling, qualitatively different collagen, sensory-neuron loss, diabetes/vascular disease) prolong hospitalization and rehabilitation; emergency surgery carries higher complication rates, so preventive elective surgery (e.g., hemicolectomy even in advanced CRC to prevent obstruction/perforation) may be preferable. Geriatric comanagement was associated with lower 90-day postoperative mortality (4.3% vs 8.9% adjusted in a retrospective cohort of 1,892 patients >=75, Shahrokni et al. 2020; AGS/ACS guidelines apply; pp1388–1389).",
               "Radiation therapy (SIOG recommends comorbidity and geriatric evaluation): normal-tissue effects may be enhanced by 10% to 15%; oral/pharyngeal RT causes taste loss, mucosal dryness, and salivary involution (potentially lethal if nutrition is precarious); poor daily tolerance risks missed fractions or dose reductions; severe radiation pneumonitis is more frequent in older lung-cancer patients regardless of field size/concurrent therapy; whole-brain RT risks depression, disabling fatigue, and cognitive decline (pp1389–1390).",
               "Tailored RT options (p1389): shorter hypofractionated whole-breast RT; conformal/involved-field RT without elective nodal irradiation in NSCLC; SBRT for early NSCLC or pancreatic cancer when comorbidities preclude surgery; PET-guided IFRT in lymphoma; 4–6 months hormonal therapy + EBRT in intermediate-risk prostate cancer; short-course EBRT or endorectal RT in rectal cancer; shorter post-debulking RT in primary brain tumors; stereotactic RT for limited brain metastases; IMRT to spare carotids in head/neck cancer and improve locoregional control in esophageal cancer."
             ]
@@ -29714,7 +29705,7 @@
           {
             "title": "Hormonal therapy & oral targeted therapies (p1390)",
             "items": [
-              "About 70% to 80% of breast tumors in older patients are ER-positive. Tamoxifen raises thromboembolism and stroke risk (caution with severe peripheral venous insufficiency, hypertension, atrial fibrillation). Aromatase inhibitors (anastrozole, letrozole) accelerate osteoporosis/fracture risk: assess fracture risk, advise exercise + calcium/vitamin D, and start bone-directed therapy for T-score < −2.0 SD alone, T-score < −1.5 SD with 1 additional risk factor, or >=2 risk factors without BMD (confirmed by Hadji et al., J Bone Oncol 2017).",
+              "About 70% to 80% of breast tumors in older patients are ER-positive. Tamoxifen raises thromboembolism and stroke risk (caution with severe peripheral venous insufficiency, hypertension, atrial fibrillation). Aromatase inhibitors (anastrozole, letrozole) accelerate osteoporosis/fracture risk: assess fracture risk, advise exercise + calcium/vitamin D, and start bone-directed therapy for T-score < −2.0 SD alone, T-score < −1.5 SD with 1 additional risk factor, or >=2 risk factors without BMD (confirmed by Hadji et al. 2017).",
               "Prostate ADT (LHRH agonists + antiandrogens) controls metastatic disease (PSA normalizes 60–70%, measurable regression >50%, first-line response ~18–24 mo; Ch. 90 p1416; Harrison 22e p. 702) but is NOT curative. Common effects: impotence, breast tenderness, hot flashes, osteoporosis (2–3%/yr initial BMD loss), metabolic/CV risk, anemia, and memory decline (p1390; Jayadevappa et al. 2019 observational cohort of 154,089 older men: Alzheimer disease 13.1% vs 9.4%, dementia 21.6% vs 15.8%).",
               "Oral targeted therapies (TKIs, mTOR inhibitors, HER2- and BRAF-targeted agents): older adults underrepresented in trials; major CYP450 inhibitor/inducer drug-interaction risks with polypharmacy (e.g., comorbidities/polypharmacy reduced imatinib cytogenetic response in older CML patients); higher dose-reduction and discontinuation rates in older versus younger adults despite better overall tolerability than parenteral chemotherapy."
             ]
@@ -29723,7 +29714,7 @@
             "title": "Immunotherapy (ICIs) & hematopoietic stem cell transplantation (pp1390–1391)",
             "items": [
               "Immune checkpoint inhibitors (pembrolizumab, nivolumab, ipilimumab, atezolizumab) reactivate antitumor T-cell killing (Harrison 22e pp. 550, 559–560 clarifies PD-1/PD-L1 acts primarily on activated cytotoxic T cells and CTLA-4 on APC–T-cell regulation; p1391 imprecisely frames it as tumor–Treg). Common side effects: fatigue, rash, itching, diarrhea, elevated LFTs; immune-related adverse events (irAEs) can hit any organ (colitis, pneumonitis, hepatitis, thyroiditis, arthritis, myocarditis, hypophysitis), with severe irAEs requiring high-dose systemic corticosteroids and often hospitalization.",
-              "In a retrospective cohort of 673 patients with advanced cancer (Johns et al., J Geriatr Oncol 2021), incidence of high-grade (>=G3) irAEs did not differ by age, yet older adults (>=70y) with high-grade irAEs had worse overall survival than younger adults (<70y had OS benefit HR 0.33; >=70y had no OS benefit HR 0.94, p = 0.79 — possibly because high-dose steroids and hospitalization are less well tolerated).",
+              "In a retrospective advanced cancer cohort, severe immune-related adverse events occurred at similar rates above and below age 70. Their association with longer survival was seen only in the younger group. [Johns 2021](https://pubmed.ncbi.nlm.nih.gov/33627226/)",
               "HSCT: historically allogeneic SCT was limited to <50 years, whereas autologous SCT (lymphoma, myeloma) has been performed in fit patients >70 years. Reduced-intensity conditioning (RIC) lowers transplant-related mortality and removes traditional age barriers; CGA and comorbidity scores guide selection (p1391's 'no guidelines' is overstated given NCCN/ASTCT/EBMT guidance). Older HLA-matched sibling donors yield slightly fewer stem cells; delirium occurs in up to 50% of allogeneic HSCT recipients."
             ]
           }
@@ -29750,7 +29741,7 @@
           {
             "title": "Early palliative care & nausea and vomiting (pp1391–1392)",
             "items": [
-              "Older adults frequently underreport symptoms -> routine early assessment is required. Proactive symptom monitoring improved median OS by upwards of 5 months without changing cancer therapy (p1391; Basch et al., JAMA 2017 / Harrison 22e p. 506: 31.2 vs 26.0 mo, p = 0.03), and early palliative care in metastatic NSCLC improved QOL, mood, and median OS (11.6 vs 8.9 mo; Temel et al., NEJM 2010). Current practice (ASCO 2024, Sanders et al.): refer advanced solid-tumor and hematologic-malignancy patients early alongside active treatment, and refer caregivers for support.",
+              "Older adults frequently underreport symptoms -> routine early assessment is required. Proactive symptom monitoring improved median OS by upwards of 5 months without changing cancer therapy (p1391; Basch et al., JAMA 2017 / Harrison 22e p. 506: 31.2 vs 26.0 mo, p = 0.03), and early palliative care in metastatic NSCLC improved QOL, mood, and median OS (11.6 vs 8.9 mo; Temel et al. 2010). Current practice (ASCO 2024, Sanders et al.): refer advanced solid-tumor and hematologic-malignancy patients early alongside active treatment, and refer caregivers for support.",
               "Dietary measures for chemo nausea: hydration, avoiding triggering odors, smaller more frequent portions, clear cooler beverages, saltier (rather than sweet), low-fat foods (p1391).",
               "Antiemetics are given preventively for chemotherapy, many oral targeted agents, site-dependent radiation, and surgery; classes include benzamides (metoclopramide), butyrophenones (haloperidol), benzodiazepines (lorazepam), 5-HT3 antagonists (ondansetron, palonosetron, dolasetron), plus corticosteroid adjuncts (modern chemo regimens add NK1 antagonists and olanzapine; Harrison 22e pp. 508–509). MASCC 2021 names metoclopramide and haloperidol first-line (methotrimeprazine and olanzapine second-line) for advanced-cancer nausea; Ch. 81 p1263 also lists haloperidol.",
               "In a post hoc pooled analysis of 171 older adults (>=65y) from two phase III RCTs of moderately emetogenic chemo, single IV palonosetron outperformed ondansetron/dolasetron; always prevent constipation/obstipation (vincristine, vinblastine, thalidomide, opioids) with stool softeners and laxatives (pp1391–1392)."
@@ -29761,7 +29752,7 @@
             "items": [
               "Cancer pain affects 50% to 90% with advanced disease and 60% to 70% during active treatment; in HELP, 1 in 3 died in severe pain. Undertreatment stems from underestimating pain sensitivity, expecting stoicism, and opioid misconceptions; early geriatric-palliative care improves pain and survival, and a 14-minute 'Managing Cancer Pain' video was effective.",
               "Fatigue prevalence in one systematic review: 40% to 90% during treatment and 19% to 80% after completion; treat reversible causes first (immobility, anemia, depression, pain, nutrition, drugs, hypothyroidism, electrolytes). Increasing physical activity and exercise is one of the most effective treatments.",
-              "Current practice (ASCO–SIO 2024 Fatigue Guideline, Bower et al., JCO 2024): recommends exercise, CBT, mindfulness, and tai chi/qigong during treatment (yoga, acupressure, moxibustion post-treatment), and recommends AGAINST L-carnitine, antidepressants (for fatigue alone), wakefulness agents (modafinil), and routine psychostimulants (updating p1392's pharmacologic list); corticosteroids and CBT may be offered at the end of life."
+              "Current practice (ASCO–SIO 2024 Fatigue Guideline, Bower et al. 2024): recommends exercise, CBT, mindfulness, and tai chi/qigong during treatment (yoga, acupressure, moxibustion post-treatment), and recommends AGAINST L-carnitine, antidepressants (for fatigue alone), wakefulness agents (modafinil), and routine psychostimulants (updating p1392's pharmacologic list); corticosteroids and CBT may be offered at the end of life."
             ]
           },
           {
@@ -29808,14 +29799,14 @@
       },
       {
         "title": "Israeli geriatric, screening & oncogeriatric context — not from Hazzard",
-        "mnemonic": "Israel: 60% cancer >65; Mammog 50–75 q2y, FOBT >=50 q1y, LDCT 65–74 (Sep 2025)->60–74 (2026); 95% home care; MoH CGA >=6 drugs/falls/decline/admissions; Oncogeriatric clinic >70",
+        "mnemonic": "In Israel, routine mammography is offered every two years at ages 50–74.",
         "groups": [
           {
             "title": "Israeli cancer demographics, national screening & home care (not from Hazzard)",
             "items": [
-              "Israel Ministry of Health (04.10.2026) reports 60% of cancer cases occur above age 65; routine national screening includes biennial mammography at ages 50–75 and annual fecal occult blood testing from age 50 (colonoscopy if positive).",
+              "In Israel, average-risk women aged 50–74 are offered mammography every two years. A positive screening fecal occult blood test requires colonoscopy. [Israel MoH](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/)",
               "Following the national TIGAR pilot (2021–2024), LDCT lung-cancer screening for high-risk smokers was approved in Israel's National List of Health Services effective September 2025 (ages 65–74), expanding to ages 60–74 in 2026 (Lung Cancer 2026).",
-              "End-2025 CBS data (press release 344/2026): ~1,316,700 residents aged 65+ (13.3%; 85+ are ~13% of 65+; life expectancy at 65 is 20.2 years men / 23.0 years women; ~24% live alone). State Comptroller (June 2026): 95% of care-dependent older adults are cared for at home (OECD ~70%)."
+              "In 2025, remaining life expectancy at age 65 in Israel was 23.0 years for women and 20.2 years for men. [CBS 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)"
             ]
           },
           {
@@ -29937,7 +29928,7 @@
             "items": [
               "After menopause estrogen falls, glandular and ductal tissue decrease, fat increases and cysts and fibroadenomas become fewer; the fattier breast gives better contrast around small cancers and fewer false-negative mammograms (p1396).",
               "Randomized trials show that screening mammography reduces breast cancer mortality, by about 20% to 25% in women 50 and older, without an effect on overall mortality (Harrison 22e, p634); only one trial included a small number of women aged 70 to 74, with no breast cancer–specific mortality reduction in them, and no trial included women older than 75 (Hazzard ch11, p161).",
-              "The chapter says trials show screening 'in women aged 50 through 75 improves survival' (pp1396–1397); its own Chapter 11 (p161) and the trial data contradict both the age range and the endpoint, so teach a reduction in breast cancer mortality, not proven survival, with almost no trial data from age 70 and none after 74; the book's own table calls the value of screening after 75 unproven (Table 89-1, p1398)."
+              "Mammography trials show reduced breast cancer mortality, with little trial evidence from age 70 and none beyond 74. A survival benefit after age 75 is unproven. [p1398](?chapter=89#p1398)"
             ]
           },
           {
@@ -31296,7 +31287,7 @@
             "items": [
               "The added benefit of oxaliplatin is uncertain in older adults: the 2013 ACCENT update (MOSAIC, National Surgical Adjuvant Breast and Bowel Project [NSABP] C-07, NO16968) showed no disease-free survival (DFS) or overall survival (OS) benefit in older adults; a MOSAIC subgroup of 315 adults aged 70 to 75 kept the fluoropyrimidine benefit but gained no survival advantage from oxaliplatin; NSABP C-07 at 70 or older showed no benefit despite added toxicity; a 2012 US analysis (Sanoff) showed only a trend toward marginal benefit at 75 or older. Oxaliplatin can be considered for fit adults with minimal comorbidities (p1441). Another adjuvant trial with a 65-or-older subgroup suggested a similar DFS benefit (p1443).",
               "Oxaliplatin-induced peripheral (sensory) neuropathy may increase the risk of falls and limit functional status in some older adults, and falls and impaired function are both associated with a poorer prognosis (p1441); the neuropathy can be permanent (Harrison 22e, p658). Ask about falls and function (instrumental activities of daily living) before and during treatment.",
-              "IDEA (International Duration Evaluation of Adjuvant therapy; 6 randomized trials, 12,835 adults with stage III colon cancer): 5-year OS 82.4% with 3 months vs 82.8% with 6 months of oxaliplatin-based therapy; age-specific data were not published, and many oncologists keep 6 months of intravenous fluorouracil with oxaliplatin for T4 or N2 disease. Shorter therapy appeals for older adults because it can reduce toxicity and help them complete the planned course (p1441–1442). The book says this established noninferiority [sic — the final IDEA report did not confirm non-inferiority overall (HR 1.02, adjusted p = 0.058) but supported 3 months of capecitabine with oxaliplatin (CAPOX) for most patients] — [André et al., Lancet Oncol 2020](https://pubmed.ncbi.nlm.nih.gov/33271092/)."
+              "In stage III colon cancer, five-year survival was 82.4% after three months and 82.8% after six months of oxaliplatin-based chemotherapy. Noninferiority across regimens was unproven. Three months of CAPOX is reasonable for most patients and limits cumulative neuropathy. [IDEA](https://pubmed.ncbi.nlm.nih.gov/33271092/)"
             ]
           },
           {
@@ -31430,7 +31421,7 @@
           {
             "title": "Maintenance olaparib: POLO (p1446)",
             "items": [
-              "POLO enrolled germline BRCA-mutated metastatic pancreatic adenocarcinoma without progression after at least 16 weeks of first-line platinum chemotherapy, randomized 3:2 to olaparib 300 mg twice daily or placebo: median PFS 7.4 vs 3.8 months (hazard ratio [HR] 0.53, p = 0.004), but interim OS at 46% maturity showed no difference (18.9 vs 18.1 months, HR 0.91, p = 0.68) (p1446). Final OS: 19.0 vs 19.2 months (HR 0.83, p = 0.35), 3-year survival 33.9% vs 17.8% — [Kindler et al., JCO 2022](https://pubmed.ncbi.nlm.nih.gov/35834777/)."
+              "In metastatic pancreatic cancer with a germline BRCA mutation and no progression after at least 16 weeks of first-line platinum, maintenance olaparib extended median progression-free survival from 3.8 to 7.4 months. Overall survival was similar. Fatigue and anemia are important harms. [POLO](https://pubmed.ncbi.nlm.nih.gov/35834777/)"
             ]
           },
           {
@@ -33108,7 +33099,7 @@
             "items": [
               "Plain radiographs (Figures 97-2 and 97-3) show mixed lytic (flame-shaped in long bones, punched-out in skull) and sclerotic areas, coarse trabeculae, cortical thickening, and bone enlargement. Serum alkaline phosphatase (ALP) is elevated in 90% and tracks extent and activity (may be normal in monostotic disease or confounded by liver disease -> check bone-specific alkaline phosphatase [Table 97-12] or procollagen type 1 N-terminal propeptide [P1NP]); obtain a radionuclide bone scan to define extent, plus serum calcium and 25-hydroxyvitamin D (p1541–p1542).",
               "Asymptomatic mild disease at minimal risk needs no treatment; indications are symptoms or complications, elective orthopedic surgery involving or adjacent to affected bone, active disease at high-risk sites (weight-bearing bone, skull, spine), and immobilization-related hypercalcemia. Zoledronic acid 5 mg intravenously (IV) over 15 to 20 minutes (FDA label: at least 15 minutes) is the treatment of choice (single dose sustains remission 5 to 6 years or longer), contraindicated if creatinine clearance (CrCl) is below 35 mL/min or in acute renal impairment; give adequate calcium and vitamin D beforehand to avoid hypocalcemia, and acetaminophen for transient flu-like symptoms (p1542).",
-              "Current practice (not the book): the 2019 international Paget guideline (Ralston et al., Journal of Bone and Mineral Research, 2019) recommends bisphosphonates (zoledronic acid preferred) for bone pain and symptom-directed treatment over a treat-to-target strategy normalizing total ALP; treating asymptomatic active disease may be considered, but clinical benefit is uncertain."
+              "Current practice (not the book): the 2019 international Paget guideline (Ralston et al. 2019) recommends bisphosphonates (zoledronic acid preferred) for bone pain and symptom-directed treatment over a treat-to-target strategy normalizing total ALP; treating asymptomatic active disease may be considered, but clinical benefit is uncertain."
             ]
           }
         ],
@@ -33464,7 +33455,7 @@
             "title": "Diabetes Prevention Program (DPP) in older adults (p1565–1566)",
             "items": [
               "Dysglycemia can be detected 8–10 years before clinical T2D diagnosis. In the multicenter DPP, intensive lifestyle intervention (caloric restriction + exercise, achieving only 5%–7% weight loss) reduced progression to T2D by >70% over 3 years in adults >60 years versus controls—outperforming its effect in younger adults—whereas metformin slowed progression in younger adults with somewhat less effect after age 60.",
-              "Durability & guidelines: over 15-year follow-up, older lifestyle participants retained lower diabetes incidence (nearly half kept >5% weight loss; ~4-year delay overall); both ADA and Endocrine Society recommend a DPP-like lifestyle program for adults ≥65 with prediabetes. DPPOS 21-year follow-up (Knowler et al., 2025): lifestyle retained protection (HR 0.76, 95% CI 0.68–0.85, median delay 3.5 years), whereas metformin had no long-term benefit in baseline age ≥60 (p-heterogeneity = 0.04)."
+              "Intensive lifestyle change delayed diabetes in adults with prediabetes. Over 21 years, the median delay was 3.5 years overall. Metformin showed little long-term preventive benefit in those aged 60 or older at enrollment. [DPP follow-up](https://pubmed.ncbi.nlm.nih.gov/40311647/)"
             ]
           }
         ],
@@ -33652,7 +33643,7 @@
             "title": "Glycemic monitoring, CGM & AID (p1574; ADA 2026 Recs 13.5–13.6)",
             "items": [
               "U-shaped A1C–mortality curve (lower risk 6%–9%); check A1C ≥2×/year when at goal and more often when goals are unmet or therapy changes. Pair with SMBG/CGM to catch lows; routinely verify hand dexterity, vision, and cognition.",
-              "ADA 2026 technology (Recs 13.5–13.6): recommend CGM for older adults with T1D (Grade A) AND T2D on insulin therapy (Grade B) to improve glycemia, reduce lows, and lower burden (expanded from 2022 T1D-only); consider AID systems (Grade B: ORACL [n=30], AIDE T1D [n=82 ≥65, 91% chose AID], T2D trial [+27% TIR over 12 wk]) and connected insulin pens (Grade E) based on ability and support."
+              "Offer continuous glucose monitoring to older adults with type 1 diabetes or insulin-treated type 2 diabetes to improve glycemia and reduce hypoglycemia and treatment burden. Consider automated insulin delivery or connected pens according to the patient’s abilities and support. [ADA 2026](https://doi.org/10.2337/dc26-S013)"
             ]
           },
           {
@@ -34244,7 +34235,7 @@
             "title": "Glucocorticoid infection risks and immunization rules (p1618–1619)",
             "items": [
               "Glucocorticoids: avoid chronic high-dose oral steroids; keep low-dose short-term (<3 mo, alternate-day if feasible; provider preference strongly drives prolonged use); intra-articular injections safer in poorly controlled diabetes, severe osteoporosis, or heart failure; nighttime time-release prednisone helps morning stiffness",
-              "Dose and duration infection data: Canadian older RA cohort (mean age 74, 5 mg/d prednisolone) → +30%, +46%, +100% serious infection at 3 mo, 6 mo, 3 y; cohort of adults ≥75 y on stable DMARDs (George et al., Ann Intern Med 2020) → crude hospitalized-infection rates 12.8, 20.0, 32.0, 46.8 per 100 person-years (adjusted HRs 1.31, 1.74, 2.23) for none, ≤5, >5–10, >10 mg/d [book misprints as '% increased risk']",
+              "Dose and duration infection data: Canadian older RA cohort (mean age 74, 5 mg/d prednisolone) → +30%, +46%, +100% serious infection at 3 mo, 6 mo, 3 y; cohort of adults ≥75 y on stable DMARDs (George et al. 2020) → crude hospitalized-infection rates 12.8, 20.0, 32.0, 46.8 per 100 person-years (adjusted HRs 1.31, 1.74, 2.23) for none, ≤5, >5–10, >10 mg/d [book misprints as '% increased risk']",
               "Influenza and methotrexate: vaccinate ideally BEFORE DMARDs/biologics (especially rituximab); holding MTX for 2 weeks AFTER influenza vaccine improves response without flaring stable RA (vaccinate today and continue if active; ACR 2022 conditionally prefers high-dose/adjuvanted flu vaccine ≥65 y)",
               "Pneumococcal, tetanus, and zoster: Israeli Ministry of Health (May 2025) replaced PCV13 with single-dose 20-valent pneumococcal conjugate vaccine (PCV20) for adults ≥65 y and immunosuppressed ≥18 y (ideally ≥2 wk pre-immunosuppression; catch-up ≥1 y after PCV13/PPSV23); passive tetanus immunoglobulin if rituximab within 24 wk; NO live vaccines on biologics; give recombinant zoster vaccine (RZV; zoster risks = high activity, biologics, prednisone, hydroxychloroquine)"
             ]
@@ -36116,7 +36107,7 @@
               "Culture before treating older adults, who more often carry multidrug-resistant organisms (MDROs); first-line: nitrofurantoin monohydrate/macrocrystals 100 mg twice daily for 5 days, or TMP-SMX 160/800 mg twice daily for 3 days (printed 800/160 mg in Table 106-6) (p1708).",
               "Avoid empirical TMP-SMX when local uropathogen resistance exceeds 20%; choose from prior cultures where possible (three-quarters of regimens chosen from susceptibilities in the preceding 6 to 24 months covered the new UTI, against one-third when the drug was inactive against the earlier pathogen) (p1708).",
               "Nitrofurantoin is on the AGS Beers Criteria (pulmonary toxicity, hepatotoxicity, peripheral neuropathy, especially with long-term use): avoid it when creatinine clearance (CrCl) is below 30 mL/min and for long-term suppression; E. coli resistance stays low (below 10%), and it remains a good option at a CrCl of 30 mL/min or more (p1708–1709); Harrison 22e (p1093) and the 2023 Beers Criteria use the same limit, while US product labeling still lists a CrCl under 60 mL/min as a contraindication.",
-              "Fosfomycin 3 g as a single oral dose is an acceptable alternative, generally reserved for highly resistant pathogens (extended-spectrum β-lactamase [ESBL] producers, vancomycin-resistant enterococci) or when other first-line drugs cannot be used; not for complicated UTI; for courses longer than 3 days, doses are repeated every 2 to 3 days (p1708–1709); in one randomized trial in women with uncomplicated cystitis, clinical resolution at 28 days was 58% with single-dose fosfomycin vs 70% with 5 days of nitrofurantoin overall, and 50% vs 78% in the E. coli subgroup (Huttner et al., JAMA 2018).",
+              "Fosfomycin 3 g as a single oral dose is an acceptable alternative, generally reserved for highly resistant pathogens (extended-spectrum β-lactamase [ESBL] producers, vancomycin-resistant enterococci) or when other first-line drugs cannot be used; not for complicated UTI; for courses longer than 3 days, doses are repeated every 2 to 3 days (p1708–1709); in one randomized trial in women with uncomplicated cystitis, clinical resolution at 28 days was 58% with single-dose fosfomycin vs 70% with 5 days of nitrofurantoin overall, and 50% vs 78% in the E. coli subgroup (Huttner et al. 2018).",
               "Current practice (not the book): for ESBL-producing Enterobacterales cystitis, IDSA (2026) prefers nitrofurantoin, TMP-SMX, pivmecillinam, gepotidacin, sulopenem or a single aminoglycoside dose, keeping oral fosfomycin as an alternative for ESBL-producing E. coli only."
             ]
           },
@@ -37311,7 +37302,7 @@
             "items": [
               "אשפוז בקוד (חוזר 20/2009, נוהל 3.4.2, חוזר 8/2018): ועדת סיווג אחת לשבועיים; מפגש משפחה 14 ימי עבודה, דיון 10 ימי עבודה; מדרג השתתפות עצמית (מינימום 37% מקצבת זקנה ליחיד): הכנסות שוטפות ← מקרקעין ← נכסים כספיים ← ילדים מגיל 21 בישראל.",
               "קשר בי״ח סיעודי עם קופ״ח (נוהל 0.4.4): המטופל נשאר מבוטח בקופה האחראית לתרופות, בדיקות, ייעוצים, אשפוז מוגדר וציוד בסל (כולל מכשור שמיעה ו־BiPAP).",
-              "גמלת סיעוד (גיל פרישה: גברים 67, נשים 62–65, בקהילה בלבד, 6 רמות מ־2.5 נקודות): סוף 2025 ~392,000 זכאים (+118% מ־2018; ~30% מבני גיל הפרישה מול 12% ב־OECD; 21.1 מיליארד ש״ח; 95% בבית; 97% לפי מסמכים; התרוקנות הקרן צפויה ב־2035 — מבקר המדינה 2026); קבוצתי קופ״ח 5,000/10,000 ש״ח ל־60 חודשים."
+              "גמלת הסיעוד של הביטוח הלאומי מיועדת מגיל פרישה למי שעומד בתנאי הזכאות. בסוף 2025 היו כ־392,000 זכאים. [מבקר המדינה](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf)"
             ]
           }
         ]
@@ -37341,23 +37332,28 @@
         ]
       },
       {
-        "title": "נתוני אוכלוסייה ובריאות — בני 65+ בישראל (למ״ס 2026 וברוקדייל 2024/2025)",
-        "mnemonic": "למ״ס 344/2026 (סוף 2025): 1,316,700 (13.3%) · תוחלת חיים 85.9 / 81.4 (ב־65: 23.0 / 20.2) · לבד ~24% · מוסדות ~4% · כוח עבודה 21.8% · פטירות 83.3% · (ברוקדייל 2024 לבחינה: 1,201,800 [12.4%], 84.8 / 80.7, אשפוזים 38.2%, מיון 23.3%)",
-        "source": "למ״ס 344/2026 (01.11.2026, נתוני 2025); שנתון ברוקדייל 2025 (מהדורה 27) וברוקדייל 2024 (מהדורה 26)",
+        "title": "אוכלוסייה, תפקוד ושימוש בשירותי בריאות בישראל",
+        "mnemonic": "בני 65 ומעלה היו יותר משליש מהאשפוזים בישראל בשנת 2022.",
+        "source": "למ״ס 2026 • ברוקדייל 2024",
         "revisionGroup": "נתוני אוכלוסייה בישראל",
         "groups": [
           {
-            "title": "דמוגרפיה ותוחלת חיים (עדכני 2025 לצד ברוקדייל 2024 לבחינה)",
+            "title": "האוכלוסייה בשנת 2025",
             "items": [
-              "אוכלוסיית 65+ (סוף 2025, למ״ס 344/2026): כ־1,316,700 (13.3%; יהודים ואחרים 15.3%, ערבים 6.1%; 75+ ~46%, 85+ ~13%; נשים 55.4% וב־85+ 61.6%). לבחינה (ברוקדייל 2024, סוף 2022): 1,201,800 (12.4%), 42.4% בני 75+, 23.4% בני 80+.",
-              "תוחלת חיים (2025, למ״ס 344/2026, כולל חללי מלחמה): בלידה נשים 85.9 וגברים 81.4; בגיל 65 נשים 23.0 וגברים 20.2 (שנות חיים בריאות: גברים 11.7, נשים 11.0). לבחינה (ברוקדייל 2024, 2022): 84.8 / 80.7 (ב־65: 22.0 / 19.4; ב־75: 13.7 / 12.1; דירוג עולמי 2023 מקום 29/236)."
+              "בסוף 2025 חיו בישראל כ־1,316,700 בני 65 ומעלה, שהם 13.3% מהאוכלוסייה. [למ״ס](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "בשנת 2025 תוחלת החיים בלידה הייתה 85.9 שנים לנשים ו־81.4 לגברים. בגיל 65 נותרו בממוצע 23.0 שנות חיים לנשים ו־20.2 לגברים. [למ״ס](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "בשנת 2025 כרבע מבני 65 ומעלה גרו לבד וכ־4% גרו במוסדות. [למ״ס](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf)",
+              "בסוף 2025 היו כ־392,000 זכאים לגמלה. [מבקר המדינה](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf)"
             ]
           },
           {
-            "title": "בריאות, קופות חולים, מגורים, תפקוד ורווחה",
+            "title": "נתונים שנשאלו בבחינות",
             "items": [
-              "תמותה, אשפוזים ומיון: 42,790 פטירות ב־2025 (83.3%, למ״ס 344/2026); 39% מהאשפוזים (ברוקדייל 2025; ברוקדייל 2024: 38.2% מהאשפוזים [פי 3], 63.4% ממחלקות פנימיות, 23.3% מביקורי מיון). קופות חולים (נובמבר 2024, ברוקדייל 2025): כללית 14.4% (מבטחת 55.5% מ־65+), מכבי 12.9%, לאומית 12.3%, מאוחדת 9.9%.",
-              "מגורים, תפקוד, עבודה ונהיגה (למ״ס 344/2026 וברוקדייל 2025): לבד ~292,000 (~24%; נשים ~32%, גברים ~14%), מוסדות ~54,000 (~4%; ברוקדייל 2025: 1.7% וב־85+ 5.9%); קושי בהליכה/מדרגות 27.5%, משק בית 25.5%, רחצה/הלבשה 13.5%; כוח עבודה 21.8% (65–69: 43.3%); עוני 14.8% משפחות ו־19.9% לבד; רישיון נהיגה 59.2% ו־45.2% מהולכי הרגל ההרוגים."
+              "בשנים 2018–2022, אישה שהגיעה לגיל 65 הייתה צפויה לחיות בממוצע עוד 22 שנים (עד גיל 87), וגבר עוד 19.4 שנים. [ברוקדייל, עמ׳ 132](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=134)",
+              "בשנים 2020–2022 דיווחו 36.8% מבני 75 ומעלה בקהילה על קושי רב או חוסר יכולת ללכת או לעלות במדרגות, לעומת 18.6% בגילי 65–74. [ברוקדייל, עמ׳ 134](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=136)",
+              "בשנת 2022 נרשמו 1,046.8 ביקורים לאלף בני 85 ומעלה, לעומת 419 לאלף בגילי 65–74 — בערך פי 2.5. [ברוקדייל, עמ׳ 135](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=137)",
+              "בשנת 2022 רוב בני 85 ומעלה היו זכאים לגמלה: 75% מהנשים ו־63% מהגברים. [ברוקדייל, עמ׳ 41](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=43)",
+              "שיעור מקבלי השלמת הכנסה בקרב גברים בני 67 ומעלה ונשים בנות 62 ומעלה ירד מ־27% בשנת 2005 ל־18% בשנת 2022. [ברוקדייל, עמ׳ 39](https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=41)"
             ]
           }
         ]

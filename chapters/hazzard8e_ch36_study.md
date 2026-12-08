@@ -138,7 +138,7 @@ The book's text gives the ring's release as 6 to 9 micrograms a day over 3 month
 
 Vaginal estrogen in breast cancer survivors is controversial and best prescribed in consultation with an oncologist. Oral estrogen is contraindicated during breast cancer treatment, but no harm has been detected from low-dose intravaginal preparations after breast cancer. Women taking aromatase inhibitors may reach undesirably high premenopausal serum estrogen levels, which warrants extra precaution or consultation before and during any estrogen treatment. The concern seems limited to hormone-sensitive cancers. Nonetheless, **women with a history of breast cancer should try nonhormonal treatments first** (p534). Harrison 22e says the vaginal preparation with the lowest systemic absorption may be preferred in women with breast cancer and severe atrophy, and lists breast cancer among the contraindications to low-dose vaginal estrogen (Harrison 22e, pp3149, 3161).
 
-Ospemifene is an oral estrogen agonist/antagonist, or selective estrogen receptor modulator (SERM), approved by the FDA for dyspareunia due to vaginal atrophy. It is effective for vulvovaginal atrophy and appears to have favorable effects on bone, neutral effects on the endometrium and cardiovascular system, and no clinically significant estrogenic effect on the breast; its risks and contraindications are like those of estrogen, including venous thromboembolism, and vasomotor symptoms are bothersome in **10%** (p534). Its label carries a boxed warning on endometrial cancer and cardiovascular disorders and excludes women with known, suspected or past breast cancer (Osphena label, 2026).
+Ospemifene is an oral estrogen agonist/antagonist, or selective estrogen receptor modulator (SERM), approved for dyspareunia due to vaginal atrophy. It is effective for vulvovaginal atrophy and appears to have favorable effects on bone, neutral effects on the endometrium and cardiovascular system, and no clinically significant estrogenic effect on the breast; its risks and contraindications are like those of estrogen, including venous thromboembolism, and vasomotor symptoms are bothersome in **10%** (p534). Its label carries a boxed warning on endometrial cancer and cardiovascular disorders and excludes women with known, suspected or past breast cancer (Osphena label, 2026).
 
 Other non-estrogen therapies are less reliable for dyspareunia and irritative voiding but often relieve mild symptoms. A vaginal moisturizer used regularly, daily to weekly, maintains epithelial moisture and vaginal pH, a lubricant addresses friction during intercourse, and frequent sexual activity helps keep the tissues supple (p534). The book calls DHEA, other SERMs and testosterone promising but not yet sufficiently studied, although its own table lists the prasterone insert (p535–536).
 
@@ -246,9 +246,9 @@ Systemic hormone therapy and low-dose vaginal estrogen have different indication
 
 Four randomized trials involving **fewer than 300 women** compared abrupt discontinuation with tapering over **2 weeks**, **4 weeks**, **4 months**, and **6 months**. Overall discontinuation rates were similar, but symptoms were generally greater after abrupt cessation; roughly half of women tolerate sudden stopping and do better with clinical support for up to **3 years**, whereas others resume therapy because of vasomotor symptoms, insomnia, irritability, short-term memory loss, or fatigue. Unless discontinuation is urgent, tapering can be done as slowly as needed (anecdotally a longer taper succeeds with fewer symptoms): reduce the dose every few months or annually, and once at the lowest commercial dose, drop one weekly dose at a time once a month or as tolerated (<a href="?chapter=36#p540">p540</a>).
 
-Nonhormonal medications with demonstrated efficacy in the book include **paroxetine** (which the book calls the only FDA-approved nonhormonal agent for this indication), **clonidine**, and **gabapentin**, though each carries substantial adverse effects in older adults; they may be tried as initial therapy or after hormone therapy is stopped (<a href="?chapter=36#p540">p540</a>).
+Nonhormonal medications with demonstrated efficacy in the book include **paroxetine** (which the book calls the only approved nonhormonal agent for this indication), **clonidine**, and **gabapentin**, though each carries substantial adverse effects in older adults; they may be tried as initial therapy or after hormone therapy is stopped (<a href="?chapter=36#p540">p540</a>).
 
-> Current practice (not the book): Paroxetine mesylate and fezolinetant, a neurokinin-3 receptor antagonist, are the FDA-approved nonhormonal drugs for vasomotor symptoms, and evidence for clonidine is inconsistent. Harrison 22e, pp3143, 3145.
+> Current practice (not the book): Paroxetine mesylate and fezolinetant, a neurokinin-3 receptor antagonist, are the approved nonhormonal drugs for vasomotor symptoms, and evidence for clonidine is inconsistent. Harrison 22e, pp3143, 3145.
 
 ### New vasomotor symptoms in an older woman
 
@@ -513,7 +513,7 @@ Estrogen alone raised stroke (relative risk 1.39); estrogen plus progestin raise
 
 <details class="study-self-check" data-check-key="36s:25"><summary>Which nonhormonal drugs treat vasomotor symptoms?</summary>
 
-The book names paroxetine, clonidine and gabapentin, each with significant side effects in older adults, and calls paroxetine the only FDA-approved nonhormonal agent (p540). Current practice: paroxetine mesylate and fezolinetant are FDA-approved, and evidence for clonidine is inconsistent (Harrison 22e, pp3143, 3145).
+The book names paroxetine, clonidine and gabapentin, each with significant side effects in older adults, and calls paroxetine the only approved nonhormonal agent (p540). Current practice: paroxetine mesylate and fezolinetant are approved, and evidence for clonidine is inconsistent (Harrison 22e, pp3143, 3145).
 
 </details>
 

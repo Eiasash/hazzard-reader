@@ -807,8 +807,14 @@ window.HazzardEvidence = (() => {
       extraReadLinks.push({href,label,kind,page});
     };
     if(parsed?.ranges.length){
+      // A checked practice locator or an anchored teaching passage identifies the deciding page.
+      const inCitation=p=>parsed.pageSet.has(p.page);
+      const preferred=(practiceFallback&&!practiceFallback.chapterStart&&inCitation(practiceFallback)?practiceFallback:null)
+        ||findIn(ref?.pages,p=>!p.citationOnly&&p.rangeText&&String(p.chapter)===String(q.chapter)&&inCitation(p))
+        ||findIn(ref?.pages,p=>!p.citationOnly&&p.passage&&inCitation(p))
+        ||findIn(ref?.supportPages,inCitation);
       const r0=parsed.ranges[0];
-      const matched=verifiedInRange(r0.start,r0.end);
+      const matched=preferred?(verifiedOn(preferred.page)||preferred):verifiedInRange(r0.start,r0.end);
       if(matched){
         readChapter=String(matched.readerChapter||matched.chapter);
         readPage=matched.page;
@@ -825,7 +831,7 @@ window.HazzardEvidence = (() => {
         isBookPage=true;
       }
       if(readPage)seenPage.add(readPage);
-      for(const r of parsed.ranges.slice(1)){
+      for(const r of parsed.ranges){
         const m=verifiedInRange(r.start,r.end);
         const target=m||{chapter:r.chapter,page:r.start,anchor:'p'+r.start};
         if(target.chapter&&target.page&&!seenPage.has(target.page)){

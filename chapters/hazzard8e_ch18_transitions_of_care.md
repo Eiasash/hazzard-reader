@@ -64,15 +64,11 @@ Policy makers in the United States have long recognized poor-quality transitions
 
 More recently, policy changes from the Improving Medicare Post-Acute Care Transformation (IMPACT) Act of 2014 have sought to improve transitions by standardizing patient assessment data in postacute settings and better matching patients’ clinical needs with the right postacute care environment (Table 18-1), which may have implications for discharge planning. Historically, provision of rehabilitation services drove Centers for Medicare and Medicaid Services reimbursement of skilled nursing facilities (SNFs) and home health agencies (HHAs), but documentation of patients’ progress varied from setting to setting and focused on amount of service provided rather than the outcomes of those services on patients’ function. Beginning in 2019, the Patient-Driven Payment Model (PDPM) for SNFs and Patient-Driven Grouping Model (PDGM) for HHAs adjust payment based on patients’ clinical needs and utilize a single, standardized system for assessment and documentation. This shift in data collection has stewarded new opportunities to create a clinically meaningful record of a patient’s longitudinal progress through the postacute setting.
 
-> **[sic]** The skilled-nursing model (PDPM) began October 1, 2019. The home-health model—officially the Patient-Driven **Groupings** Model (PDGM)—began January 1, 2020. [CMS, home-health PDGM](https://www.cms.gov/medicare/payment/prospective-payment-systems/home-health/home-health-patient-driven-groupings-model) · [CMS, skilled-nursing PDPM](https://www.cms.gov/medicare/payment/prospective-payment-systems/skilled-nursing-facility-snf/patient-driven-model).
-
 <a id="p251"></a>**[p. 251]**
 
 ![Table 18-1](hazzard8e_ch18_table-18-1_p251.webp)
 
 *TABLE 18-1 ■ POSTACUTE CARE CONTINUUM OF SERVICES*
-
-> **[sic]** Three cutoff/policy discrepancies in Table 18-1: (1) The Medicare hospice threshold is a life expectancy of **6 months or less (`≤ 6 mo`)**, not strictly `< 6 mo` ([CMS, Medicare hospice eligibility](https://www.cms.gov/medicare/payment/fee-for-service-providers/hospice)). (2) Under PDGM (effective January 1, 2020, cited on p. 250), Medicare home health shifted from 60-day payment episodes to **30-day payment periods** within a 60-day certification cycle ([CMS, home-health PDGM](https://www.cms.gov/medicare/payment/prospective-payment-systems/home-health/home-health-patient-driven-groupings-model)). (3) The Medicare Part A SNF maximum benefit period is **up to 100 days (`≤ 100 d`)**, not strictly `< 100 d`.
 
 <a id="p252"></a>**[p. 252]**
 
