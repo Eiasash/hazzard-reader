@@ -21953,161 +21953,125 @@
     ],
     "73s": [
       {
-        "title": "Normal cardiac aging anatomy vs. disease",
-        "mnemonic": "LV mass ↔, cavity ↓, long axis ↓; LA ↑ (>70 y), Aorta dilated and right-shifted, Septum thick and sigmoid; 90% trivial or mild central regurg by 80",
-        "page": "1116–1121, 1131",
+        "title": "Cellular cardiac aging: myocytes, SA dropout, SR calcium, fibrosis & amyloid",
+        "mnemonic": "Myocytes −50% (survivors ↑ & heterogeneous); SA 75%/90% fat (NOT AV); SR Ca²⁺ ↓50% + sparks; collagen ×2; amyloid >90% after 90 (ATTRwt-CM)",
+        "page": "1115–1118, 1131",
         "groups": [
           {
-            "title": "Expected normal aging anatomy (p1116–1121)",
+            "title": "Reserve, myocytes, lipofuscin & conduction dropout (p1115–1117)",
             "items": [
-              "LV (left ventricular) mass: no significant change to a slight reduction after accounting for body size (not obligatory LV hypertrophy)",
-              "Chambers and aorta: smaller LV cavity, shorter base-to-apex (long) axis, dilated and rightward-shifted aortic root, enlarged left atrium (after age 70 can occur from aging alone), and sigmoid/senile basal septum (may reflect hypertension)",
-              "Myocardium and valves: diffuse delicate interstitial collagen fibrosis (collagen content approximately doubles on magnetic resonance imaging [MRI]), calcific and fatty degeneration of valve leaflets and annuli, and dilation of all four valve circumferences (more notable in the semilunar valves than the atrioventricular valves). Trivial-to-mild central regurgitation with age-normal leaflets occurs across multiple valves in 90% of apparently healthy adults by age 80, affecting the aortic valve earliest and to the greatest extent",
-              "Atrial septum and coronaries: atrial septum thickens, stiffens, and becomes less mobile with phasic respiration (fatty infiltration/fibrosis); coronaries dilate and become tortuous; Mönckeberg medial calcification (arteriosclerosis) is probably age-related degeneration",
-              "Pericardium, patent foramen ovale (PFO), and calcification triad: the pericardium thickens and stiffens with straighter collagen bands. Patent foramen ovale prevalence falls from approximately 35% in hearts younger than 30 years to 20% at age 80, while its size increases. Lipomatous atrial septal hypertrophy shows a dumbbell shape that can mimic a tumor, and the senile calcification syndrome (calcification of aortic cusps, mitral annulus, and coronary arteries) may reduce coronary calcium-score specificity in persons older than 75 years"
+              "Aging lowers physiologic reserve and disease threshold without directly causing disease; true aging changes are absent in the young, rise with age, are universal in the very old, and are unrelated to definable disease (screen for occult coronary atherosclerosis and hypertension first) (p1115–1116)",
+              "Total cardiomyocyte count may fall by 50% across the lifespan (human renewal slows from 1%/year at age 25 to 0.45%/year at age 75); surviving myocytes enlarge and become more heterogeneous in size, with the largest cells most vulnerable to stress (p1116)",
+              "Universal histologic features: focal basophilic degeneration (abnormal glycogenolysis) and lipofuscin occupying up to 10% of myocyte volume in very old hearts (p1116)",
+              "Pacemaker-cell dropout with fatty replacement occurs in the sinoatrial (SA) node—75% in the anatomy summary (p1116) vs 90% by age 70 in the narrative (p1117)—NEVER transfer these figures to the atrioventricular (AV) node (modest loss and fibrosis; minimal distal changes); SA L-type Ca²⁺ channel density is unchanged but function declines (p1116–1117)"
             ]
           },
           {
-            "title": "Disease processes — NOT normal aging (p1117, 1119–1120, 1124, 1131)",
+            "title": "SR calcium cycling, fibrosis, cardiac amyloid, fat & β-receptors (p1117–1118, 1131)",
             "items": [
-              "Coronary atherosclerosis, progressive calcific aortic stenosis (statins lack efficacy), and isolated severe aortic regurgitation (age is the strongest risk factor)",
-              "Gross mitral annular calcification is present in up to 40% of hearts in women older than 90 years, with a 4-to-1 female predominance; it is often associated with atrioventricular (AV) block, bundle-branch block, and modest mitral regurgitation, but rarely with significant mitral stenosis",
-              "Aortic valve sclerosis (26% in CHS (Cardiovascular Health Study); independently associated with 1.5-fold cardiovascular mortality — book questions whether it is normal aging)",
-              "Systemic senile amyloidosis causing progressive heart failure, unexpected regional wall-motion abnormalities (found in 0.4% of women and 0.5% of men without history or symptoms of coronary heart disease in the Cardiovascular Health Study), and a thin hypermobile atrial septum (suspect an atrial septal aneurysm, patent foramen ovale, or atrial septal defect)"
+              "Older myocytes are intrinsically stiffer (slower force generation and relaxation, unchanged peak force); SR calcium accumulation, retention, and reuptake decline (nearly 50% lower in old rodents; lower SERCA content in old humans) while spontaneous calcium sparks increase, impeding active relaxation (p1117)",
+              "Diffuse delicate interstitial collagen fibrosis (distinct from focal post-MI scars; ischemia/hypertension accelerate but are not required) roughly doubles on MRI with thicker cross-linked weave, though human MRI extracellular volume (ECV) cohorts are mixed (32-volunteer positive vs 314-person MESA neutral) (p1117)",
+              "Senile cardiac amyloid occurs in >90% of hearts >90 years (uncommon <60 years, prominent along LA endocardium); systemic progressive heart failure (now wild-type transthyretin amyloid cardiomyopathy [ATTRwt-CM]) is classified as likely disease rather than aging—diagnosed noninvasively by 99mTc-PYP/DPD/HMDP SPECT after excluding AL amyloidosis, and treated with tafamidis, acoramidis, or vutrisiran (p1117, 1131)",
+              "Epicardial fat (RV/AV groove, mimicking pericardial effusion; total fat peaks 60–75 y) and myocardial triglycerides link to AF and HFpEF; rising circulating catecholamines uncouple β-adrenergic receptors from adenylyl cyclase (p1117–1118)"
             ]
           }
-        ],
-        "note": "Book discrepancy to retain: Table 73-1 (p1116) lists 75% loss of SA-node pacemaker cells (with fibrosis of AV node and left anterior fascicle), while the narrative (p1117) reports 90% loss by age 70 with fat replacement; AV nodal loss is more modest and distal conduction changes are minimal.",
-        "source": "Hazzard 8e, Table 73-1 and Figures 73-1 to 73-3, p1116–1121, 1131",
-        "tested": [
-          {
-            "sitting": "2023-Jun",
-            "number": 1,
-            "questionId": "mcq-d852902c476364b525be2fb0"
-          },
-          {
-            "sitting": "2024-May",
-            "number": 41,
-            "questionId": "mcq-16df878cdfb1631a3395a00d"
-          }
-        ],
-        "revisionGroup": "Annuli, pericardium, atrial septum, and coronaries",
-        "revisionRepeats": [
-          "1.1",
-          "2.2"
         ]
       },
       {
-        "title": "Cardiovascular physiology at rest vs. peak exercise",
-        "mnemonic": "HRmax = 208 − (0.7 × age); Fick: VO2 = CO × A-VO2",
-        "page": "1121–1129",
+        "title": "Cardiac aging anatomy vs. structural disease",
+        "mnemonic": "LV mass ↔/↓, cavity ↓, long axis ↓; LA ↑ (>70 y), Aorta dilated/right-shifted, Sigmoid septum; 90% trivial/mild central regurg by 80",
+        "page": "1116, 1118–1121, 1131",
         "groups": [
           {
-            "title": "Age-related cardiovascular physiology checklist (p1121)",
+            "title": "Expected normal anatomical aging (p1116, 1118–1121)",
             "items": [
-              "Peak exercise declines: peak exercise capacity (VO2max), peak cardiac output, peak heart rate, peak ejection fraction, and peripheral oxygen extraction reserve (rest-to-peak change)",
-              "Diastole and valves: left ventricular (LV) stiffness increases and diastolic relaxation decreases (lower early filling, greater late filling from atrial contraction, longer isovolumic relaxation time, and an S4 atrial gallop is found in adults older than 75 years); valvular regurgitation develops",
-              "ECG and arteries: PR, QRS, and QT intervals prolong; left-axis deviation (not right-axis deviation); arteries stiffen and aortic impedance increases"
+              "Indexed LV mass shows no significant change to a slight reduction in modern rigorously screened echo/MRI cohorts; LV end-diastolic volume decreases, base-to-apex long axis shortens, aortic root dilates and shifts rightward, and mild septal/free-wall thickening occurs (p1116, 1118–1121)",
+              "Left atrial (LA) size increases from age 30 to 70 (frank enlargement <70 y suggests disease; >70 y can reflect aging alone; additive with disease; reflects chronic filling pressure without distinguishing cause; linked to AF, stroke, mortality) (p1118)",
+              "Sigmoid (senile) septum = mild disproportionate basal septal thickening that can confound hypertrophic cardiomyopathy (≥15 mm men, ≥13 mm women) and may reflect hypertension rather than pure aging (p1119)",
+              "All four valve circumferences dilate (semilunar > AV); by age 80, 90% of healthy adults have multivalvular regurgitation (aortic earliest/greatest)—normal aging regurgitation is ALWAYS trivial or mild, central, with age-normal leaflets (p1120)",
+              "Atrial septum thickens, stiffens, and becomes less mobile with respiration; PFO prevalence falls from ~35% (<30 y) to 20% (80 y) while size increases; lipomatous hypertrophy shows a dumbbell shape; coronaries dilate/tortuous with Mönckeberg medial calcification; senile calcification triad (aortic cusps, mitral annulus, coronaries) lowers coronary calcium-score specificity >75 y (p1120)"
             ]
           },
           {
-            "title": "Rest vs. exercise exam distinctions (p1121–1127, 1129)",
+            "title": "Disease processes — NOT normal aging (p1119–1120, 1124, 1131)",
             "items": [
-              "Resting heart rate is unchanged; intrinsic heart rate (after propranolol + atropine) falls 5–6 beats/min per decade, and maximum exercise heart rate declines predictably despite vigorous training and higher plasma norepinephrine",
-              "Resting global LV EF and RV (right ventricular) EF are relatively preserved (though RV longitudinal TAPSE and RV relaxation decline); at peak exercise, a flat EF in older men or mild decline in older women can be normal, whereas new wall-motion abnormalities remain abnormal",
-              "Maximal oxygen consumption (VO2max) declines by approximately 3% to 8% per decade; 2005 longitudinal data from the Baltimore Longitudinal Study of Aging (BLSA) showed a 3% to 6% decline per decade until age 40 that accelerates to more than 20% per decade after age 70; a separate study of 104 rigorously screened healthy adults aged 20 to 76 years found a 40% decline across 6 decades. This is driven primarily by lower peak heart rate together with reduced peak exercise stroke volume (most notable at age 60 years or older, with a blunted Frank–Starling response and higher afterload)",
-              "Ectopy and Doppler norms: in rigorously screened healthy older adults, atrial premature beats reach 88% on 24-hour ambulatory monitoring and isolated ventricular ectopy during exercise occurs in more than 50% after age 80. Describe normal-for-age diastolic filling as 'delayed relaxation' or 'normal for age,' whereas pseudonormal or restrictive filling patterns indicate disease"
+              "Coronary atherosclerosis (atheroma), progressive calcific aortic stenosis (statins lack efficacy), and isolated severe aortic regurgitation (age is its strongest risk factor; idiopathic annular dilation leading surgical cause) (p1119–1120)",
+              "Aortic valve sclerosis (thickening without obstruction, jet velocity <2.5 m/s; 26% in CHS) independently carries 1.5-fold cardiovascular mortality—seriously questioning whether it is normal aging (p1119)",
+              "Gross mitral annular calcification (MAC): up to 40% of hearts in women >90 years (4:1 female predominance); associated with AV block, bundle-branch block, and modest MR, rarely significant mitral stenosis (p1119, 1131)",
+              "Thin, hypermobile atrial septum (evaluate for atrial septal aneurysm, PFO, or ASD with color Doppler + agitated saline contrast) and regional wall-motion abnormalities (0.4% F / 0.5% M in CHS) (p1120, 1124)"
             ]
           }
-        ],
-        "note": "Printed-book erratum: Figures 73-4 (p1122) and 73-8 (p1128) swap their scatter-plot artwork — verify resting vs. peak-exercise values against Table 73-3 (p1126).",
-        "source": "Hazzard 8e, Tables 73-2 and 73-3, Figure 73-6, p1121–1129",
-        "tested": [
-          {
-            "sitting": "2024-May",
-            "number": 41,
-            "questionId": "mcq-16df878cdfb1631a3395a00d"
-          },
-          {
-            "sitting": "2025-Jun",
-            "number": 2,
-            "questionId": "mcq-f6a934085589d01c76d9730c"
-          }
-        ],
-        "revisionGroup": "Integrated anatomy and cardiovascular physiology",
-        "revisionRepeats": [
-          "1.1",
-          "1.3"
         ]
       },
       {
-        "title": "Cellular aging: myocytes, SR calcium, fibrosis, and cardiac amyloid",
-        "mnemonic": "50% myocytes may be lost, up to 10% lipofuscin, 90% SA / >90% amyloid >90 y",
-        "page": "1116–1118, 1125",
+        "title": "Resting cardiovascular physiology, ECG, diastole & homeostenosis",
+        "mnemonic": "Rest HR & LVEF ↔; HRmax = 208 − 0.7×age; PR/QRS/QT ↑ + LAD; Delayed relaxation & S4 (>75 y) normal, restrictive/WMA abnormal",
+        "page": "1121–1125",
         "groups": [
           {
-            "title": "Myocytes, lipofuscin, and conduction dropout (p1116–1117)",
+            "title": "Heart rate, autonomic control & ECG changes (p1121–1122)",
             "items": [
-              "Total cardiomyocyte number may fall by 50% across the lifespan (oxidative stress and mitochondrial damage triggering necrosis, apoptosis, autophagy, senescence); remaining myocytes enlarge and become much more variable in size, and the largest cells are the most vulnerable to stress",
-              "Focal basophilic degeneration (abnormal glycogenolysis) and lipofuscin (\"wear-and-tear\" pigment darkening aged myocardium, up to 10% of myocyte volume in very old hearts) are nearly universal",
-              "SA node pacemaker cells drop markedly (75% in Table 73-1, p1116; 90% by age 70 in narrative, p1117) with fat replacement; L-type Ca2+ channel function declines (density unchanged), and older guinea-pig pacemaker sensitivity to calcium channel blockers appears increased"
+              "Resting heart rate is unchanged; maximum exercise HR falls predictably as 208 − (0.7 × age) despite higher resting/exertional norepinephrine and vigorous training (p1121–1122)",
+              "Intrinsic HR (propranolol + atropine) declines 5–6 beats/min per decade, so at age 80 resting HR is near intrinsic HR with blunted atropine and sympathomimetic (25 vs ≤10 bpm) responses and lower heart rate variability (p1121–1122)",
+              "ECG aging checklist: PR, QRS, and QT intervals prolong and frontal QRS axis shifts leftward; benign atrial premature beats occur in 88% (24-h monitoring) and isolated exercise PVCs in >50% (>80 y) (p1121–1122)"
             ]
           },
           {
-            "title": "Calcium cycling, β-receptors, fibrosis, amyloid, and fat (p1117–1118, 1125)",
+            "title": "Diastole, systole, right ventricle & homeostenosis (p1123–1125)",
             "items": [
-              "SR (sarcoplasmic reticulum) calcium handling: L-type Ca2+ entry triggers 10–20-fold SR Ca2+ release; 90% of Ca2+ cycles through SR in young hearts; aging reduces SR accumulation and retention and SERCA content (human), lowers SR reuptake by almost 50% (old rats and mice), and increases spontaneous Ca2+ leak (\"sparks\"), slowing relaxation without reducing peak papillary-muscle force",
-              "Neurohormones: circulating catecholamines rise with age, but β-adrenergic receptors uncouple from adenylyl cyclase, resulting in attenuated chronotropic, inotropic, and lusitropic responses; atropine, dobutamine, and β-adrenergic agonists may require higher doses",
-              "Diffuse delicate interstitial fibrosis (distinct from focal post–myocardial infarction scars; ischemia and hypertension accelerate it but are not required, and human MRI extracellular volume [ECV] findings are mixed) and senile cardiac amyloid deposition (present in more than 90% of hearts older than 90 years, uncommon before age 60, and prominent along the left atrial [LA] endocardium; systemic senile amyloidosis is far less common than atrium-restricted amyloidosis)",
-              "Epicardial fat (RV and AV groove, prominent in women or obesity; may mimic pericardial effusion on echo; linked to AF and HFpEF (HF with preserved ejection fraction)) and myocardial triglyceride accumulation (lipotoxicity, apoptosis, impaired relaxation)"
+              "LV stiffness increases and relaxation slows: reduced early E filling, greater late atrial A filling, longer IVRT, and S4 gallop (>75 y)—call expected pattern 'delayed relaxation' or 'normal for age'; pseudonormal and restrictive patterns signal disease/HF (p1123)",
+              "Mitral annular tissue Doppler e' is relatively load-independent (correcting Hazzard p. 1123 misprint 'load-dependent'); early lifestyle intervention modifies diastole (2-year intense training in middle-aged adults, 5-year caloric restriction, ~20% lower filling pressure with weight loss) (p1123)",
+              "Resting global LVEF is preserved, contraction/relaxation becomes asynchronous, and regional wall-motion abnormalities are never normal; RV mass, longitudinal function (TAPSE), and RV relaxation decline from higher pulmonary vascular stiffness while RV EF stays preserved (p1123–1124)",
+              "Homeostenosis & loss of ischemic preconditioning (present in young, absent in old hearts; potentially restorable by exercise/caloric restriction) heighten MI and acute-hypertension mortality, blunt atropine/dobutamine response, and predispose to HFpEF (HF >10% prevalence) (p1125)"
             ]
           }
-        ],
-        "note": "Ischemic preconditioning is an adaptation of the young heart absent in the old heart (p1125), though exercise training, caloric restriction, and certain growth factors may restore it.",
-        "source": "Hazzard 8e, p1116–1118, 1125",
-        "tested": [
-          {
-            "sitting": "2023-Jun",
-            "number": 1,
-            "questionId": "mcq-d852902c476364b525be2fb0"
-          },
-          {
-            "sitting": "2026-Jun",
-            "number": 48,
-            "questionId": "mcq-9cd512aa5d4da9861ca5104a"
-          }
-        ],
-        "revisionGroup": "Pacemaker cells, calcium handling, fibrosis, and amyloid",
-        "revisionRepeats": [
-          "1.1",
-          "2.4"
         ]
       },
       {
-        "title": "Vascular aging, pulse-wave reflection, and modifiable interventions",
-        "mnemonic": "PWV ×2, AI ×4 (age 20→80); Framingham SBP +5 then +10 mm Hg/decade",
+        "title": "Exercise hemodynamics & Fick determinants of aerobic decline",
+        "mnemonic": "VO₂max −3%–8%/decade (>20%/decade >70 y; −40% 20→76); Fick: ↓Peak CO (↓↓HRmax + ↓SV ≥60 y) + ↓A-VO₂ reserve; training +≥15%",
+        "page": "1125–1129",
+        "groups": [
+          {
+            "title": "Fick equations & central exercise reserve (p1125–1128)",
+            "items": [
+              "VO₂max declines 3%–8%/decade overall, accelerating from 3%–6%/decade (to age 40) to >20%/decade (>70 y), totaling ~40% decline across ages 20–76 regardless of sex or body size (p1125)",
+              "Fick: VO₂ = CO × A-V O₂ difference; CO = SV × HR; SV = EDV − ESV—reduced peak cardiac output is the primary driver of lower VO₂max (p1126)",
+              "Central mechanisms: reduced maximal HR (primary; 178 → 148 bpm), reduced peak stroke volume (most notable ≥60 y; 52 → 39 mL/m²), lower peak EF/inotropic reserve (78% → 71%), blunted Frank–Starling reserve (lower peak LVEDV 67 → 56 mL/m² despite similar PCWP), and higher exercise afterload (p1126–1128)",
+              "Stress-test interpretation: flat exercise LVEF in older men or mild decline in older women can be normal, whereas new regional wall-motion abnormalities remain abnormal (p1127)"
+            ]
+          },
+          {
+            "title": "Peripheral oxygen extraction & aerobic training (p1126, 1129)",
+            "items": [
+              "Peak A-V O₂ difference is unchanged (~13.5 vs 13.4 vol%), but A-V O₂ reserve (rest-to-peak rise) declines because resting extraction is higher (5.5 → 6.7 vol%) (p1126, 1129)",
+              "Aerobic exercise training raises VO₂max by ≥15% in older adults—primarily via large improvement in leg arterial blood flow—partially countering skeletal muscle sarcopenia, fat infiltration, fiber shifts, and mitochondrial decline (p1129)"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Vascular aging, pulse-wave reflection & blood pressure trajectories",
+        "mnemonic": "PWV ×2, AIx ×4 (20→80); early systolic reflection ↑afterload/SBP/PP & ↓coronary perfusion; Framingham SBP +5 then +10 mm Hg/decade",
         "page": "1129–1132",
         "groups": [
           {
-            "title": "Wall structure, endothelium, and microvasculature (p1129–1130)",
+            "title": "Conduit remodeling, endothelium & microvasculature (p1129–1130)",
             "items": [
-              "Conduit artery remodeling: elastin fragmentation and medial calcification, increased cross-linked collagen, SMC (smooth muscle cell) proliferation/hypertrophy/subintimal migration (polyploid), stiffer thicker walls, and elongated dilated aorta (tortuous, ectatic, rightward-shifted on CXR)",
-              "Endothelial dysfunction (occurs later than arterial stiffening): impaired endothelium-dependent dilation (acetylcholine, flow-mediated dilation) from NOS uncoupling, higher arginase competing for arginine, and lower NO, while direct NO donors (nitroprusside) remain effective",
-              "Vascular tone and microvessels: higher endothelin-1 with increased vasoconstricting ETA and loss of vasodilating ETB receptors; reduced capillarity (after middle-age increase in some tissues), impaired neurovascular coupling, blood-brain barrier permeability changes, and impaired endothelial angiogenesis"
+              "Aortic wall remodeling: elastin fragmentation (MMPs/NFκB), medial calcification, cross-linked collagen, SMC proliferation/polyploidy/subintimal migration, and elongated tortuous rightward-shifted aorta on CXR (p1129–1130)",
+              "Endothelial dysfunction (occurs later than arterial stiffening): impaired acetylcholine and flow-mediated dilation from NOS uncoupling and higher arginase competing for arginine (arginine supplements poorly effective), while direct NO donors (nitroprusside) remain effective (p1130)",
+              "Higher endothelin-1 with ↑ETA (vasoconstrictor) and ↓ETB (vasodilator) receptors (reversed by exercise training); reduced capillarity, cerebral hypoxic micropockets, impaired neurovascular coupling, altered blood–brain barrier permeability, fewer collaterals, and impaired endothelial angiogenesis (p1130)"
             ]
           },
           {
-            "title": "Reflected waves, blood pressure, and modifiability (p1123, 1129–1132)",
+            "title": "Wave reflection, systolic hypertension, frailty & interventions (p1130–1132)",
             "items": [
-              "Pulse-wave velocity (PWV) doubles from age 20 to 80 independent of blood pressure, and the augmentation index quadruples from age 20 to 80. Because reflected pressure waves arrive back at the heart before aortic valve closure, they cause higher left ventricular (LV) afterload, LV hypertrophy, diastolic dysfunction, relative coronary hypoperfusion, lower diastolic blood pressure, and wider pulse pressure",
-              "Framingham BP slopes: systolic BP rises 5 mm Hg/decade until age 60 in men then 10 mm Hg/decade thereafter (women start lower and shift earlier); diastolic BP rises slightly then falls; stiffer aorta buffers less stroke volume, exposing microvessels to pulsatile pressure",
-              "Modifiable strategies: exercise training can raise maximal oxygen consumption (VO2max) by 15% or more (primarily via improved leg arterial blood flow in Beere et al.) and appears to reduce arterial stiffness and basal endothelin-1. Intense, long-duration exercise training (up to 2 years) improved invasive left ventricular (LV) stiffness in middle-aged but not older adults; 5 years of caloric restriction and intentional weight loss (approximately 20% reduction in left-sided filling pressures) also improve diastolic measures, whereas classic antihypertensive drugs showed no effect on pulse-wave velocity"
+              "Pulse-wave velocity (PWV) doubles and augmentation index (ΔP/PP) quadruples from age 20 to 80 independent of BP; reflected waves return before aortic valve closure (in systole), raising LV afterload, LVH, diastolic dysfunction, SBP, and pulse pressure while lowering diastolic BP and coronary perfusion (p1130–1131)",
+              "Framingham BP slopes: SBP rises 5 mm Hg/decade to age 60 in men then 10 mm Hg/decade thereafter (women start lower and shift steeper earlier); DBP rises slightly then falls; stiffer aorta loses Windkessel buffering (storing half of young SV), exposing brain and kidney microvessels to pulsatile pressure (p1131)",
+              "PWV correlates inversely with VO₂max and cross-sectionally with frailty (Fried/Rockwood), sarcopenia, and slow gait speed; aerobic exercise lowers stiffness, classic antihypertensives showed no direct PWV reduction, and alagebrium failed in the BENEFICIAL HF trial (2011) and is not FDA-approved (p1131–1132)"
             ]
           }
-        ],
-        "note": "PWV correlates inversely with VO2max and is associated cross-sectionally with frailty (Fried and Rockwood criteria), sarcopenia, and slow gait speed (p1131).",
-        "source": "Hazzard 8e, Table 73-4, p1123, 1129–1132",
-        "revisionGroup": "Rest of the chapter: function, exercise, and vascular aging"
+        ]
       }
     ],
     "74s": [
@@ -29463,391 +29427,312 @@
     ],
     "93s": [
       {
-        "title": "Epidemiology, UV Radiation, Photoaging, and Risk Screening",
-        "mnemonic": "79-14-5 Split; UVB Burns, UVA Penetrates & Photoages; 5+ Blistering Burns Ages 15-20 in Caucasian Women = +68% KC / +80% Melanoma",
+        "title": "Epidemiology, UV radiation, photoaging, and risk screening",
+        "mnemonic": "79–14–5 Split; UVB Burns (290–320 nm), UVA Penetrates (320–400 nm); 5+ Blistering Burns Ages 15–20 = +68% KC / +80% Melanoma",
         "page": "1455–1456",
         "groups": [
           {
-            "title": "Burden and relative frequency (p1455)",
+            "title": "Burden and tumor distribution (p1455)",
             "items": [
-              "More than 5 million new skin cancer cases are diagnosed annually in the United States, making it the most common US malignancy; figures are thought to be underestimated because many registries do not track all cutaneous carcinomas.",
-              "One in five Caucasian Americans develops skin cancer by age 70; incidence rose 100% from 1992 to 2012 in Medicare fee-for-service patients, accompanied by a sharp rise in treatment costs.",
-              "Skin cancer distribution: basal cell carcinoma (BCC) 79%, squamous cell carcinoma (SCC) 14%, melanoma 5%, and other cutaneous carcinomas. Collectively, BCC and SCC are nonmelanoma skin cancers or keratinocyte carcinomas.",
-              "Despite representing only 5% of diagnoses, melanoma causes a disproportionate share of deaths: 2018 WHO global data estimated 65,155 deaths from keratinocyte carcinomas and 60,172 deaths from melanoma; in the US, an estimated one person dies from melanoma every hour."
+              "Distribution of cutaneous malignancies: basal cell carcinoma (BCC) 79%, squamous cell carcinoma (SCC) 14%, melanoma 5%, plus less common tumors such as Merkel cell carcinoma (MCC).",
+              "BCC and SCC are collectively termed nonmelanoma skin cancer (NMSC) or keratinocyte carcinomas; 1 in 5 fair-skinned Americans develops skin cancer by age 70.",
+              "Although melanoma is only 5% of diagnoses, it causes nearly half of global skin cancer deaths (2018 WHO: 60,172 melanoma deaths vs 65,155 keratinocyte carcinoma deaths); BCC and SCC primarily cause local morbidity."
             ]
           },
           {
-            "title": "UV radiation, tanning beds, and photoaging vs chronologic aging (p1455–1456)",
+            "title": "UV spectrum, blistering burns, and photoaging vs chronologic aging (p1455–1456)",
             "items": [
-              "Cumulative ultraviolet (UV) exposure from sunlight, indoor tanning devices, and sunburns is the major underlying risk factor across all skin cancers. Caucasian women with at least five blistering sunburns between ages 15 and 20 had a 68% increased risk for keratinocyte carcinoma and an 80% increased risk for melanoma; adult and lifetime sunburns also raise risk.",
-              "UV wavelengths: UVC (200-280 nm, mostly blocked by the ozone layer), UVB (290-320 nm, drives actinic damage, erythema, and sunburns), and UVA (320-400 nm, penetrates deeper with lower sunburn risk but contributes to photoaging and carcinogenesis).",
-              "UV induces skin cancer via direct DNA damage, injury to DNA repair systems, and alteration of local cutaneous immunity. Exposure is higher near the equator, at higher altitudes, in outdoor occupations and recreation, and with tanning beds (UV output up to 10 times more potent than sunlight).",
-              "Photoaging (inflammatory cytokine cascade causing collagen degradation) manifests as cutaneous atrophy, mottled pigmentation, wrinkling, dryness, telangiectasia, and decreased skin elasticity, whereas chronologic aging is characterized by fine lines and decreased skin elasticity."
+              "UV wavelengths: UVC (200–280 nm, mostly blocked by ozone), UVB (290–320 nm, sunburns and actinic damage), UVA (320–400 nm, deeper penetration, photoaging, and carcinogenesis).",
+              "At least 5 blistering sunburns between ages 15 and 20 in fair-skinned women raised keratinocyte carcinoma risk by 68% and melanoma risk by 80%; adult sunburns and tanning beds (up to 10× sunlight UV) also elevate risk.",
+              "Photoaging (UV cytokine cascade degrading collagen) causes atrophy, mottled pigmentation, wrinkling, dryness, telangiectasia, and reduced elasticity; chronologic aging causes fine lines and reduced elasticity."
             ]
           },
           {
-            "title": "Phototype disparities and screening questions (p1456)",
+            "title": "Phototype disparities and bedside risk screening (p1456)",
             "items": [
-              "Risk is highest in light-skinned individuals with blue or green eyes and red, blonde, or light brown hair (Fitzpatrick Phototyping Scale has six phototypes with successively higher epidermal melanin and UV resistance).",
-              "Annual melanoma incidence illustrates pigment protection: 28 per 100,000 in non-Hispanic Whites, 5 per 100,000 in Hispanics, and 1 per 100,000 in non-Hispanic Blacks and Asians/Pacific Islanders.",
-              "Table 93-1 screening questions for all skin cancers cover personal skin cancer history and prior treatment, outdoor occupation and recreational hobbies, current or past tanning bed use, sunburn/blistering sunburn history, and sun-protective behaviors (hat, clothing, sunscreen, avoiding noon sun, seeking shade).",
-              "Disease-specific screening questions in Table 93-1: solid-organ transplant or other immunosuppression (for SCC) and family history of melanoma (for melanoma)."
+              "Fitzpatrick Phototyping Scale spans 6 phototypes with rising epidermal melanin and UV resistance; annual melanoma incidence falls from 28/100,000 (non-Hispanic White) to 5/100,000 (Hispanic) and 1/100,000 (non-Hispanic Black and Asian/Pacific Islander).",
+              "Screen all patients for prior skin cancer, outdoor work/hobbies, tanning bed use, sunburns/blistering burns, and sun protection (sunscreen, protective clothing, wide-brimmed hat, avoiding noon sun, shade).",
+              "Add targeted questions for solid-organ transplant or other immunosuppression (for SCC) and family history (for melanoma)."
             ]
           }
-        ],
-        "revisionGroup": "Begin with exposure, immune status and the patient's other skin",
-        "revisionRepeats": [
-          "3.4"
         ]
       },
       {
-        "title": "Actinic Keratoses, Basal Cell Carcinoma, and Squamous Cell Carcinoma",
-        "mnemonic": "AK Gritty, but Biopsy if Thick or Indurated; BCC 3 Types (Nodular/Superficial/Morpheaform); SCC 65-250x in Transplant",
+        "title": "Actinic keratoses, basal cell carcinoma, and squamous cell carcinoma",
+        "mnemonic": "AK Gritty—Biopsy if Thick/Indurated; BCC 3 Subtypes (Nodular/Superficial/Morpheaform); SCC 65–250× in Transplant",
         "page": "1456–1460",
         "groups": [
           {
             "title": "Actinic keratoses: clinical diagnosis and biopsy triggers (p1456–1457)",
             "items": [
-              "Precancerous lesions from chronic UV-induced epidermal keratinocyte dysplasia on sun-exposed skin (scalp especially if bald, face, upper chest, dorsal hands and forearms).",
-              "Present as ill-defined, rough papules or coalescing plaques (skin-colored, erythematous, pink, or brown) with adherent white or yellow scale; classically gritty or sandpaper-like and often easier to palpate than to see.",
-              "Diagnosed clinically and do not require biopsy; biopsy is indicated to rule out keratinocyte carcinoma if a lesion is thick, indurated, hypertrophic, or unresponsive to appropriate treatment.",
-              "Differential includes SCC, superficial BCC, seborrheic keratosis (well-defined borders, stuck-on appearance), solar lentigo (dark brown macule with irregular outline), eczema, dry skin, and guttate psoriasis. Most remain stable or regress; a small percentage progress to cutaneous SCC over years in immunocompetent hosts."
+              "Precancerous epidermal keratinocyte dysplasias on sun-exposed skin (bald scalp, face, upper chest, dorsal hands/forearms) feeling 'gritty' or 'sandpaper-like' with adherent white/yellow scale.",
+              "Diagnosed clinically without biopsy, BUT biopsy any lesion that is thick, indurated, hypertrophic, or unresponsive to treatment to rule out invasive SCC or superficial BCC.",
+              "Differentiate from seborrheic keratoses (well-defined, 'stuck-on'), solar lentigo, eczema, xerosis, and guttate psoriasis; a small percentage progress to cSCC over years."
             ]
           },
           {
-            "title": "Basal cell carcinoma: Hedgehog signaling, subtypes, and course (p1457–1458)",
+            "title": "Basal cell carcinoma: Hedgehog pathway, subtypes, and natural history (p1457–1458)",
             "items": [
-              "Most common skin cancer; arises from tumor progenitor cells in the epidermal basal layer (or less commonly hair follicle). Over 90% of sporadic and hereditary BCCs have uncontrolled Hedgehog (Hh) signaling via inactivating PTCH or activating SMO mutations.",
-              "Nodular BCC (most common, favors head and neck): small translucent/waxy flesh-colored or pink pearly papule or nodule with surface arborizing vessels and a translucent, sometimes rolled border; may ulcerate centrally; pigmentation, seen in all BCC subtypes, is most common in nodular BCC.",
-              "Superficial BCC (second most common; BCC of the trunk tends to be superficial): ill-defined pink-to-red flat scaly lesion, sometimes with a fine thread-like translucent border and central erosion/atrophic clearing; grows peripherally with subclinical spread and can mimic eczema or well-demarcated rashes.",
-              "Morpheaform (aggressive, infiltrating, sclerosing, sclerotic, or fibrotic) BCC: flat, firm, indurated pale white-to-yellow scar-like papule or plaque with ulceration and indistinct borders; finger-like extensions may reach more than 1 cm beyond clinical borders along fascial planes, cartilage, and bone, causing higher recurrence.",
-              "Differential includes sebaceous hyperplasia (yellow papule with telangiectasias and central pore), skin-colored nevi, benign facial hair-follicle tumors, eczema, SCC, and melanoma; any suspicious lesion requires biopsy.",
-              "Course: basal cell carcinoma shows slow indolent growth but is capable of sudden exponential growth and extensive local destruction. Metastasis is rare, occurring in 0.0028% to 0.55% of cases, mainly in lesions larger than 2 cm on the head and neck invading beyond fat. Recurrence is more likely than metastasis (56% of recurrences occur 5 or more years post-treatment), and risk of a new primary skin cancer is higher still (28% of men with squamous cell carcinoma develop a basal cell carcinoma); provide annual skin checks."
+              "Over 90% of sporadic and hereditary BCCs exhibit uncontrolled Hedgehog (Hh) signaling via inactivating PTCH or activating SMO mutations.",
+              "Three subtypes: nodular (most common; pearly translucent pink papule/nodule, arborizing vessels, rolled border, head/neck), superficial (second most common; flat scaly pink plaque on trunk mimicking eczema), and morpheaform (firm, scar-like indurated plaque extending >1 cm beyond visible margins).",
+              "Metastasis is rare (0.0028%–0.55%, mainly >2 cm head/neck beyond fat), but local destruction can impair eye/nose/ear or invade bone; 56% of recurrences arise ≥5 years post-treatment, and 28% of men with SCC develop BCC."
             ]
           },
           {
-            "title": "Squamous cell carcinoma: risk factors, subtypes, and metastasis (p1458–1460)",
+            "title": "Squamous cell carcinoma: risk factors, keratoacanthoma, and metastasis (p1458–1460)",
             "items": [
-              "Second most common skin cancer; most arise from AKs and are low-risk with high cure rates, but SCC has meaningful metastatic potential.",
-              "Unique risk factors beyond UV: ionizing radiation, arsenic, burn scars, chronic inflammatory wounds and ulcers, osteomyelitis sinuses, discoid lupus, HPV (HPV-5 in epidermodysplasia verruciformis), and above all immunosuppression.",
-              "Immunosuppression is the biggest risk factor: SCC is the most common skin cancer in solid-organ transplant recipients, occurring 65 to 250 times more often than in the general population and rising proportionally with regimen intensity. Transplant patients with skin of color also develop SCC at high rates, more often on non-sun-exposed sites.",
-              "80% of squamous cell carcinomas occur on the sun-exposed head and neck as 0.5 to 1.5 cm firm, sometimes tender, hyperkeratotic pink-to-red papules, nodules, or plaques that may bleed, ulcerate, or crust. In darker-skinned patients, squamous cell carcinoma may arise in non-sun-exposed skin or chronic scars and inflammation.",
-              "Keratoacanthoma subtype grows rapidly over 4 to 6 weeks as a flesh-colored nodule with a central hyperkeratotic crater; although spontaneous involution can occur, excision is often recommended because its clinical course is unpredictable.",
-              "Metastatic risk in squamous cell carcinoma rises with diameter greater than 2 cm, deep dermal invasion, perineural involvement, recurrence, high-risk sites (ear, lips), scarred skin, or immunosuppression. Regional lymph nodes are often the first site, involved in about 85% to 90% of metastatic cases, and distant sites (lungs, liver, brain, bone, skin) in 10% to 15%. 10-year survival is under 20% for advanced regional nodal disease and under 10% for distant metastases."
+              "Immunosuppression is the biggest risk factor: cSCC occurs 65–250× more often in solid-organ transplant recipients proportional to regimen intensity; other risks include burn scars, chronic wounds/ulcers, osteomyelitis sinuses, discoid lupus, radiation, arsenic, and HPV-5.",
+              "80% arise on chronically sun-exposed head/neck as 0.5–1.5 cm firm, sometimes tender hyperkeratotic pink-red nodules/plaques; in darker skin, inspect non-sun-exposed sites and chronic scars/ulcers.",
+              "Keratoacanthoma grows rapidly in 4–6 weeks as a dome nodule with a central keratin crater—excise because behavior is unpredictable and metastatic progression is documented.",
+              "Regional lymph nodes are the first metastatic site in 85%–90% of metastatic cSCC (distant 10%–15%); 10-year survival is <20% with advanced nodal disease and <10% with distant spread."
             ]
           }
-        ],
-        "tested": [
-          {
-            "sitting": "2024-Sep",
-            "number": 8,
-            "questionId": "mcq-03212a29c6c5136df49162da"
-          }
-        ],
-        "revisionGroup": "What the photographs teach about keratinocyte lesions",
-        "revisionRepeats": [
-          "3.5"
         ]
       },
       {
-        "title": "Keratinocyte Carcinoma Risk Stratification and Local Treatments",
-        "mnemonic": "Size 5-9-19 Rule (Mask/Cheek-Neck/Trunk); Cryo AK, 5-FU up to 4w / Imiq 16w, Mohs for High-Risk",
+        "title": "Keratinocyte carcinoma risk stratification and local treatments",
+        "mnemonic": "High-Risk Sizes >5 / >9 / >19 mm; Liquid N2 (−196°C) = Ice; 5-FU = Thymidylate Synthetase; Imiquimod = TLR-7; PDT = Porphyrins + O2",
         "page": "1460–1462",
         "groups": [
           {
-            "title": "2 high-risk factors for occult invasion and recurrence (p1460)",
+            "title": "High-risk clinical and histologic factors for invasion and recurrence (p1460)",
             "items": [
-              "Biopsy is mandatory to confirm keratinocyte carcinoma before selecting therapy; low-risk tumors achieve greater than 90% control across multiple modalities, whereas control drops precipitously with high-risk factors.",
-              "Shared high-risk factors (BCC and SCC): recurrent tumor; high-risk locations (mask areas of face: eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, in front/behind ear; genitalia; hands; feet); ill-defined clinical borders; perineural invasion or vascular involvement; immunosuppression; site of prior radiation, scar, or chronic inflammation.",
-              "High-risk size thresholds by site: greater than 5 mm in high-risk areas (facial mask, genitalia, hands, feet); greater than 9 mm in medium-risk areas (cheeks, forehead, scalp, neck); greater than 19 mm in low-risk areas (trunk and extremities excluding pretibial, hands, feet, and ankles).",
-              "Tumor-specific high-risk factors: for BCC, aggressive histology (morpheaform, fibrosing, sclerosing, infiltrating, micronodular); for SCC, poor differentiation, aggressive subtypes (adenoid, adenosquamous, desmoplastic), depth of invasion at least 2 mm or Clark level IV or V, rapid growth, or neurologic symptoms."
+              "Shared high-risk factors: recurrence; high-risk sites (facial mask areas [eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear], genitalia, hands, feet); size >5 mm (high-risk), >9 mm (cheeks/forehead/scalp/neck), >19 mm (trunk/extremities excluding pretibial/hands/feet/ankles); ill-defined borders; perineural/vascular invasion; immunosuppression; prior radiation/scar/chronic wound.",
+              "BCC-specific high-risk histology: morpheaform, fibrosing, sclerosing, infiltrating, micronodular.",
+              "SCC-specific high-risk features: poor differentiation, adenoid/adenosquamous/desmoplastic subtypes, depth ≥2 mm or Clark level IV–V, rapid growth, neurologic symptoms."
             ]
           },
           {
-            "title": "Cryotherapy, topicals, photodynamic therapy, ED&C, and radiation (p1460–1461)",
+            "title": "Cryotherapy, topical field therapies, PDT, ED&C, and radiation (p1460–1461)",
             "items": [
-              "Cryotherapy with liquid nitrogen (-196 C) is the gold standard for isolated actinic keratoses: it destroys tissue via intracellular and extracellular ice formation with about a 10-second freeze, thaw, and a repeat freeze-thaw cycle. It is generally well tolerated and can be highly effective for basal cell carcinoma or squamous cell carcinoma when timed and performed under local anesthesia or done with thermocouples.",
-              "Topical chemotherapy treats fields with multiple actinic keratoses and, in 5% formulations, selected biopsy-confirmed low-risk superficial basal cell carcinomas (and off-label squamous cell carcinoma in situ). 5-fluorouracil (5-FU) inhibits thymidylate synthetase to block DNA synthesis and is applied once daily for up to 4 weeks for actinic keratoses; imiquimod is a toll-like receptor-7 agonist inducing local immunity and is applied twice weekly for 16 weeks for actinic keratoses. 5-FU is thought more effective for actinic keratoses in head-to-head comparisons; safety and efficacy did not differ between older and younger adults, though both can cause significant irritation, dryness, and burning.",
-              "Photodynamic therapy (PDT) applies a photosensitizer (5-aminolevulinic acid [ALA]; methyl aminolevulinate [MAL] is no longer available in the US) converted into porphyrins by neoplastic cells and activated by visible light (red, blue, broadband, or pulsed dye laser) in the presence of oxygen. Good option when surgery or daily topicals are impractical and may give better cosmesis than excision (though lower clearance); pain and burning (worst on the head) is the most cited cause of discontinuation in older adults.",
-              "Electrodessication and curettage (ED&C) suits thick actinic keratoses, small superficial lesions, squamous cell carcinoma in situ, and low-risk keratinocyte cancers in low-risk sites. It uses 2 to 4 curette and electrodessication cycles, yields operator-dependent 5-year cure rates of 91% to 97%, and heals by granulation with a pale, atrophic, or depressed scar.",
-              "Fractionated radiation therapy (RT) yields 90% to 96% 5-year cure rates for basal cell carcinoma and squamous cell carcinoma and is used when surgery is contraindicated or would cause a poor functional outcome. Older adults receive shorter or hypofractionated schedules (typically 3 to 4 Gy over 2 to 3 weeks, or hypofractionated 5 to 7 Gy in 5 to 6 fractions, compared with 2 to 2.5 Gy over 4 to 5 weeks in younger adults). It requires multiple visits and carries an increased secondary skin cancer risk after 15 years, so it is not ideal if life expectancy exceeds 15 years."
+              "Liquid-nitrogen cryotherapy (−196°C, ~10-s spray ×2 freeze-thaw cycles) destroys isolated AKs via intracellular/extracellular ice formation.",
+              "Topical 5-FU (inhibits thymidylate synthetase; FDA 5% cream/solution BID × 2–4 wk for AKs and 3–6 wk for sBCC; book states QD up to 4 wk) outperforms imiquimod (TLR-7 agonist; 5% 2×/wk × 16 wk for AKs, 5×/wk × 6 wk for low-risk sBCC ≤2 cm); AAD 2021/2022 adds tirbanibulin and Harrison notes nicotinamide 500 mg BID chemoprevention.",
+              "Photodynamic therapy (5-ALA → porphyrins + visible light + O2): good cosmesis for nonsurgical patients, but lower clearance than excision and scalp/head illumination pain is the #1 discontinuation cause.",
+              "ED&C (91%–97% 5-year cure in low-risk sites only) heals by granulation; fractionated RT (90%–96% 5-year cure when surgery is contraindicated) uses hypofractionation in older adults (3–4 Gy × 2–3 wk or 5–7 Gy × 5–6 fractions) and is avoided if life expectancy >15 years."
             ]
           },
           {
             "title": "Surgical excision and Mohs micrographic surgery (p1461–1462)",
             "items": [
-              "Standard surgical excision is standard of care for uncomplicated lesions outside the head and neck and outside areas with compromised vascular supply (such as lower legs with venous stasis). It provides histologic margin assessment, heals rapidly with superior cosmesis, uses 4 to 10 mm lateral margins with deep margin in mid fat, and achieves 5-year disease-free rates of 98% for low-risk basal cell carcinoma (BCC) and greater than 91% for low-risk squamous cell carcinoma (SCC).",
-              "Mohs micrographic surgery (MMS) is the gold standard for high-risk keratinocyte carcinoma: serial tangential excisions (1 to 3 mm per stage) with real-time microscopic examination of nearly 100% of true peripheral and deep margins on en face horizontal frozen sections, mapping any residual tumor for targeted re-excision. It achieves up to 96% cure for high-risk primary squamous cell carcinoma (SCC) and only 1% recurrence for primary basal cell carcinoma (BCC) while maximizing tissue preservation.",
-              "Geriatric Mohs micrographic surgery (MMS) considerations: extensive reconstruction after clearance, rather than serial excisions themselves, often drives morbidity. Consider functional status and physical or cognitive limitations because the day can be long and tedious. Large studies found no difference in postsurgical complication rates between older and younger adults (7% in both patients aged 80 and older and those under 80), and one study found higher mean postoperative pain in adults under 66."
+              "Standard excision (4–10 mm lateral margins, deep to mid fat): 98% 5-year disease-free rate for low-risk BCC and >91% for low-risk SCC.",
+              "Mohs micrographic surgery (MMS) is gold standard for high-risk BCC/SCC: staged 1–3 mm tangential excisions with real-time horizontal en face evaluation of nearly 100% of margins (1% recurrence primary BCC; up to 96% cure high-risk primary cSCC).",
+              "MMS postsurgical complications are identical at age ≥80 and <80 (7% both) and pain is higher in <66; extensive flap/graft reconstruction—not staged excisions—drives morbidity, and cognitive/functional status determines suitability."
             ]
           }
-        ],
-        "tested": [
-          {
-            "sitting": "2024-Sep",
-            "number": 8,
-            "questionId": "mcq-03212a29c6c5136df49162da"
-          }
-        ],
-        "revisionGroup": "Read the risk table before choosing a local treatment",
-        "revisionRepeats": [
-          "1.3"
         ]
       },
       {
-        "title": "Nodal Disease, Systemic Hedgehog Inhibitors, and Keratinocyte Follow-Up",
-        "mnemonic": "SMO Blockers (Vismodegib/Sonidegib) if Metastatic or Inoperable + No RT; Monitor CK on Sonidegib",
+        "title": "Nodal disease, systemic therapy, and follow-up in keratinocyte carcinoma",
+        "mnemonic": "Vismodegib (mBCC + laBCC, pH Drugs); Sonidegib (laBCC Only, Check CK, No CYP3A); Cemiplimab = First-Line Advanced cSCC, Adjuvant C-POST & Post-HHI BCC",
         "page": "1462–1463",
         "groups": [
           {
             "title": "Regional nodal disease and systemic Hedgehog inhibitors (p1462–1463)",
             "items": [
-              "Regional nodal metastasis from keratinocyte carcinoma (more common with SCC) is treated with complete lymph node dissection, with adjuvant local RT if indicated by number of involved nodes and extranodal extension.",
-              "No standard accepted systemic therapy existed for SCC in the text (though PD-1 inhibitors were gaining popularity). For BCC, two systemic Hedgehog (Hh) pathway inhibitors bind and inhibit smoothened (SMO): vismodegib (Erivedge, FDA-approved 2012) and sonidegib (Odomzo, FDA-approved 2015).",
-              "Indication for both vismodegib and sonidegib: metastatic BCC or locally advanced inoperable BCC in patients who are not candidates for radiation therapy. A difficult location (such as lower eyelid) or recurrence alone does not establish candidacy without assessing operability and radiation suitability.",
-              "Reported objective response rates: vismodegib approaches 33% in metastatic BCC and 48% in locally advanced BCC; sonidegib is 15% in metastatic BCC and 43% in locally advanced BCC."
+              "Regional nodal keratinocyte metastasis (mainly cSCC) is treated with complete lymph node dissection plus adjuvant local RT when indicated by node count or extranodal extension.",
+              "Vismodegib (150 mg daily; ORR 33% mBCC, 48% laBCC) is FDA-approved for metastatic AND locally advanced BCC unsuitable for surgery/RT; sonidegib (200 mg daily on empty stomach; ORR 15% mBCC, 43% laBCC) is FDA-approved ONLY for locally advanced BCC (book p. 1462 groups both for metastatic/laBCC).",
+              "Class toxicities: muscle spasms, alopecia, weight loss, fatigue, dysgeusia, GI upset. In BOLT (54% ≥65), sonidegib had similar efficacy but more serious/grade 3–4 AEs and discontinuations."
             ]
           },
           {
-            "title": "Geriatric toxicity, CK monitoring, and drug interactions (p1463)",
+            "title": "Monitoring, drug interactions, and PD-1 immunotherapy updates (p1462–1463)",
             "items": [
-              "Common adverse effects for both Hh inhibitors: muscle spasms, alopecia, weight loss, fatigue, dysgeusia, nausea and vomiting, constipation, and diarrhea.",
-              "Older-adult trial data for Hedgehog inhibitors: vismodegib trials lacked sufficient older adults for age comparisons. In sonidegib Study 1, 54% of participants were 65 or older; efficacy was similar across age groups, but older adults had higher rates of serious adverse events, grade 3 and grade 4 adverse events, and dose disruption or discontinuation (from muscle spasms, dysgeusia, asthenia, increased lipase, and nausea).",
-              "Because of severe musculoskeletal toxicity risk, obtain baseline creatine kinase (printed as creatinine kinase) before starting sonidegib and monitor throughout therapy, discontinuing if indicated.",
-              "Key interactions: vismodegib transporter inhibitors (clarithromycin, erythromycin, azithromycin) raise vismodegib exposure and adverse event risk; gastric pH-altering drugs (PPIs, H2 blockers, antacids) may reduce vismodegib bioavailability (dose increases may not compensate). Sonidegib is not noted to have that pH interaction, but avoid concomitant moderate and strong CYP3A inhibitors (such as ketoconazole and diltiazem)."
+              "Check baseline and periodic creatine kinase (CK; book misprints 'creatinine kinase') and creatinine on sonidegib; avoid moderate/strong CYP3A inhibitors (ketoconazole, diltiazem) and inducers with sonidegib.",
+              "Macrolide transporter inhibitors (clarithromycin, erythromycin, azithromycin) raise vismodegib exposure; gastric pH-altering drugs (PPIs, H2 blockers, antacids) may lower vismodegib bioavailability.",
+              "Current practice: cemiplimab (anti-PD-1) is systemic therapy of choice for advanced cSCC (47% ORR; pembrolizumab and cosibelimab also approved), FDA-approved for adjuvant high-risk resected cSCC after surgery+RT (C-POST 24-mo DFS 87.1% vs 64.1%, HR 0.32), and approved for post-HHI/HHI-unsuitable advanced BCC (31% ORR in laBCC). Watch for solid-organ transplant rejection!"
             ]
           },
           {
             "title": "Follow-up and active surveillance for low-risk BCC (p1463)",
             "items": [
-              "30% to 50% of patients with keratinocyte carcinoma develop another primary carcinoma within 5 years and carry elevated melanoma risk; provide regular skin exams, sun-protection counseling, and monthly self-skin exams.",
-              "SCC recurrence occurs most often within the first 2 years, warranting close follow-up of the primary site and regional lymph nodes, plus teaching patients lymph node self-examination.",
-              "For BCCs in patients with limited life expectancy, some providers consider active surveillance appropriate when lesions are in low-risk areas without other risk factors, monitoring closely for tumor growth or symptoms; although not standard of care, it is an option to discuss."
+              "30%–50% of keratinocyte carcinoma patients develop another primary within 5 years and face higher melanoma risk; teach sun protection and monthly self-skin exams.",
+              "cSCC recurs mostly in the first 2 years—examine primary site and regional lymph nodes closely and teach nodal self-exams.",
+              "Active surveillance (monitoring lesion growth and new symptoms) can be discussed for asymptomatic low-risk BCC in low-risk areas without additional risk factors in patients with limited life expectancy."
             ]
           }
-        ],
-        "tested": [
-          {
-            "sitting": "2023-Jun",
-            "number": 42,
-            "questionId": "mcq-18c32735090147ca21409515"
-          }
-        ],
-        "revisionGroup": "When a biopsy-proven BCC needs systemic assessment",
-        "revisionRepeats": [
-          "1.3",
-          "1.4"
         ]
       },
       {
-        "title": "Melanoma: Epidemiology, Genetics, ABCDE, Subtypes, Staging, and Therapy",
-        "mnemonic": "ABCDE + Ugly Duckling; Full-Thickness 2-mm Biopsy (Never Superficial Shave); BRAF V600E + MEK / CTLA-4 & PD-1",
+        "title": "Melanoma: presentation, subtypes, biopsy, staging, and systemic therapy",
+        "mnemonic": "ABCDE + Ugly Duckling; Never Superficial Shave (2-mm Full-Thickness); AJCC 8th T1b = 0.8–1.0 mm or <0.8 mm Ulcerated; MSLT-II = US Surveillance Not CLND",
         "page": "1463–1469",
         "groups": [
           {
-            "title": "Older-adult trends, risk factors, and genetics (p1463–1464)",
+            "title": "Epidemiology, genetics, ABCDE, and 4 subtypes (p1463–1467)",
             "items": [
-              "Estimated United States melanoma diagnoses rose from 68,130 in 2010 to 100,350 in 2020. From 2007 to 2016, incidence increased by 2.2% per year in adults over 50 while decreasing by 1.2% in those under 50. From 2013 to 2017, mortality fell by 7.0% in adults under 50 compared with 5.7% in older adults; older adults have higher mortality and worse prognosis, likely due to thicker depth and higher mitotic rates at presentation.",
-              "Melanoma risk factors include ultraviolet exposure, blistering sunburns, light complexion, large congenital nevi (at least 20 cm, which tend to progress before age 10 and present deeply and late), family history (5% to 15% of patients), and personal history (5% to 10% develop a second primary melanoma).",
-              "Predisposition genes include CDKN2A, CDK4, BAP1, and TERT; CDKN2A and CDK4 account for 45% of familial melanoma. Familial atypical multiple mole-melanoma syndrome (germline CDKN2A) requires melanoma in at least one first- or second-degree relative plus over 50 total nevi with multiple histologically atypical nevi, though dysplastic nevi are not strictly premelanoma since melanoma may arise de novo.",
-              "Mitogen-activated protein kinase (MAPK, or Ras-Raf-MEK-ERK) pathway: BRAF mutations occur in 50% to 70% of melanomas, and 90% of these are BRAF V600E (valine-to-glutamic acid substitution at amino acid 600), driving constitutive activation and targeted BRAF and MEK therapy."
+              "Incidence rose +2.2%/y in >50 vs −1.2%/y in <50; older adults present thicker with higher mortality. Large congenital nevi (≥20 cm), family history (5%–15%), prior melanoma (5%–10% second primary), and CDKN2A/CDK4 (45% of familial melanoma; FAMMM >50 nevi) raise risk.",
+              "2/3 arise de novo (no prophylactic nevus removal); men = trunk/upper back, women = legs, darker skin = palms/soles; 3%–4% are amelanotic. ABCDE: Asymmetry, Border irregularity, Color variegation, Diameter >6 mm / Difference ('ugly duckling') / Dark, Evolution.",
+              "Subtypes: superficial spreading (60%–70%; diameter ≤6 mm does NOT exclude dermal invasion—book 2.5 cm claim is [sic]), nodular (15%–30%; early vertical growth, uniform/regular nodule, worse prognosis), lentigo maligna (10%–15%; older sun-damaged face, wide subclinical follicular spread), acral lentiginous (2%–8% White vs 35%–60% skin of color; subungual longitudinal streak mimicking hematoma)."
             ]
           },
           {
-            "title": "Clinical presentation, ABCDE rule, and 4 subtypes (p1464–1467)",
+            "title": "Biopsy, surgical margins, lentigo maligna, and SLNB/CLND (p1467–1468)",
             "items": [
-              "About one-third of melanomas arise in preexisting pigmented lesions and two-thirds arise de novo on normal-appearing skin, so there is no indication for prophylactic nevus removal. The most frequent site is the trunk (upper back and shoulders) in men, the legs in women, and the palms and soles in dark-skinned individuals; rare sites include mucosa, genitals, nail beds, and eyes. About 3% to 4% are amelanotic (pink or nonpigmented) and often detected late.",
-              "Table 93-3 ABCDE warning signs: Asymmetry (one half not a mirror image of the other), Border irregularity (ragged, notched, jagged, scalloped, or fuzzy), Color variation (mottled tan/brown/black/red/white/blue), Diameter over 6 mm or Difference (ugly duckling sign or dark small lesion, because diameter alone is insensitive), and Evolution (change in size, shape, color, or persistent itching). Ulceration, bleeding, and tenderness are later signs.",
-              "Superficial spreading melanoma (low cumulative sun damage, 60% to 70% of melanomas): spreading pigmented plaque with irregular borders, color and contour variation, and possible pink-to-white regression areas (note that the text's 2.5 cm invasion remark conflicts with evidence showing small-diameter invasive melanomas at 6 mm or less).",
-              "Lentigo maligna (high cumulative sun damage, 10% to 15% of melanomas, common in older adults on sun-damaged head and neck): slowly enlarging irregular brown-black macule over years; called lentigo maligna when in situ and lentigo maligna melanoma once invasive; cells can extend several centimeters subclinically down hair follicles.",
-              "Nodular melanoma (15% to 30% of melanomas): minimal lateral phase and early vertical growth (worse prognosis); raised nodular or polypoid lesion with relatively uniform color and regular borders that may ulcerate and lack classic ABCD features.",
-              "Acral lentiginous melanoma (2% to 8% of melanomas in Caucasians, 35% to 60% in people of color): brown-black irregular macule or patch on palms, soles, digits, or under nails (subungual longitudinal tan-brown streak from nail matrix, often misdiagnosed as subungual hematoma)."
+              "Biopsy suspected melanoma via full-thickness excision with narrow 2-mm margins parallel to lymphatics (or complete deep saucerization) for permanent sections—NEVER superficial shave; large lesions allow deep full-thickness incisional biopsy (no metastatic increase).",
+              "Wide-excision radial margins (Harrison 22e): MIS 0.5–1.0 cm, ≤1 mm = 1 cm, >1–2 mm = 1–2 cm, >2 mm = 2 cm. Lentigo maligna needs staged margin control (<2% recurrence; Mayo frozen MMS 1.9% vs WLE 5.9%); noninvasive alternatives include imiquimod 5×/wk ≥12 wk, RT, or documented observation if limited life expectancy.",
+              "SLNB (5%–10% complications; Michigan study of 952 patients ≥75 supported SLNB in fit elders): AJCC 8th ed defines T1a <0.8 mm non-ulcerated and T1b 0.8–1.0 mm or <0.8 mm ulcerated (mitotic rate dropped from T1b); discuss SLNB for pT1b, recommend >1.0 mm.",
+              "MSLT-II showed no 3-year melanoma-specific survival gain from immediate CLND after positive SLNB (86% vs 86%) and nearly 4× lymphedema (24.1% vs 6.3%): use nodal ultrasound surveillance (q4–6 mo) + adjuvant therapy instead of routine CLND."
             ]
           },
           {
-            "title": "AJCC staging, biopsy rules, excision, and lentigo maligna options (p1467–1468)",
+            "title": "Adjuvant, neoadjuvant, targeted, immune therapy, and imaging (p1468–1469)",
             "items": [
-              "AJCC (American Joint Committee on Cancer) 5 stages (worse prognosis with greater Breslow depth): stage 0 (in situ), stage I (local), stage II (deeper local dermal invasion), stage III (regional lymph node or skin spread), and stage IV (distant metastases—commonly nodes, skin and subcutis, lungs, liver, brain, bone, intestines).",
-              "Biopsy: full-thickness excisional biopsy with narrow 2-mm margins parallel to lymphatic drainage, or complete deep saucerization shave. Never perform a superficial shave biopsy (transection prevents accurate Breslow depth). If too large for complete excision, perform a full-thickness incisional biopsy (ellipse, deep saucerization, or punch) without transecting the deep margin; incisional biopsy does not increase metastatic risk. Permanent formalin-fixed paraffin sections are required.",
-              "Definitive wide excision uses National Comprehensive Cancer Network (NCCN) lateral margins based on Breslow depth, down to deep fat or above fascia. For lentigo maligna, 5-mm margins often leave subclinical tumor, so margin-controlled excision (modified Mohs micrographic surgery with permanent sections, yielding under 2% recurrence) is used; a Mayo Clinic comparison study had a 1.9% recurrence rate with frozen Mohs micrographic surgery compared with 5.9% with wide local excision. Noninvasive lentigo maligna can also be treated with imiquimod 5 times weekly for 12 or more weeks to inflammation, radiation therapy, or documented observation in patients with limited life expectancy."
-            ]
-          },
-          {
-            "title": "SLNB, adjuvant therapy, systemic agents, and imaging (p1468–1469)",
-            "items": [
-              "Sentinel lymph node biopsy (SLNB) uses radiolabeled colloid plus blue dye injected at the primary site, ideally concurrent with wide excision. The text notes NCCN guidelines recommend considering SLNB for high-risk stage IB melanoma (Breslow depth greater than 1 mm, or 0.76 to 1.0 mm with young age, ulceration, angiolymphatic invasion, mitotic rate at least 1 per mm2, or positive deep margin) or stage II melanoma, and not recommending it for stage 0 or very thin lesions (0.75 mm or less) in stage IA or IB. The complication rate is 5% to 10% (wound dehiscence or infection, seroma or hematoma, and lymphedema, higher with age), though a University of Michigan study of 952 patients aged 75 or older supported SLNB in fit older adults. The text notes the NCCN recommendation for completion lymph node dissection for positive SLNB or stage III disease, while current practice (ESMO melanoma guideline, 2025) recommends against completion lymph node dissection after a positive SLNB.",
-              "Adjuvant therapy: consider adjuvant RT for desmoplastic or neurotropic melanoma (no panel consensus for high-risk positive nodal basins due to late toxicity). Interferon-alpha is ineffective; targeted therapy and immune checkpoint inhibitors are used instead (increasingly considered as adjuvant therapy in stage II).",
-              "Targeted therapy (confirm BRAF V600E first): BRAF inhibitors vemurafenib (Zelboraf; trials lacked older-adult numbers; causes photosensitivity) and dabrafenib (Tafinlar; similar single-agent safety and efficacy by age; causes hyperkeratosis and palmar-plantar erythrodysesthesia, and can decrease warfarin exposure, so the label advises frequent international normalized ratio [INR] monitoring on start and stop) are often combined with the MEK inhibitor trametinib. Combination efficacy was the same across ages, but older adults had higher rates than younger adults of peripheral edema (26% compared with 12%) and anorexia (21% compared with 9%); common combination effects include pyrexia, rash, chills, and headache.",
-              "Immunotherapy includes ipilimumab (CTLA-4 inhibitor), nivolumab (PD-1 inhibitor), and pembrolizumab (PD-1 inhibitor). Trials with sufficient older adults showed no significant age differences in safety or efficacy; watch for severe or fatal immune-mediated adverse events (hepatitis, pneumonitis, endocrinopathies, and renal dysfunction). For imaging, National Comprehensive Cancer Network (NCCN) guidelines recommend against routine imaging or lab tests in asymptomatic stage I melanoma, symptom-directed imaging in stage II, low-yield or discretionary imaging in asymptomatic stage III, and biopsy plus imaging and serum lactate dehydrogenase (LDH) in stage IV."
+              "BRAF mutations occur in 40%–50% (Harrison 22e; book 50%–70%; 90% V600E): confirm before combined BRAF+MEK (dabrafenib+trametinib, vemurafenib+cobimetinib, encorafenib+binimetinib—supplanted BRAF monotherapy which caused cuSCC/KA in 15%–25%). Dabrafenib lowers warfarin exposure (monitor INR closely); older adults on dabrafenib+trametinib have more edema (26% vs 12%) and anorexia (21% vs 9%).",
+              "Current practice: adjuvant anti-PD-1 (1 year) in resected stage IIB/IIC (KEYNOTE-716 HR 0.61–0.65) and stage III; neoadjuvant ICI in resectable macroscopic stage III (SWOG S1801 2-y EFS 72% vs 49%; NADINA 12-mo EFS 83.7% vs 57.2%, HR 0.32); first-line metastatic nivolumab+ipilimumab or nivolumab+relatlimab (anti-LAG-3), and initial ICI before BRAF+MEK in BRAF-mutant disease (DREAMseq).",
+              "Imaging: none routinely in asymptomatic stage I; symptom-directed in stage II; discretionary in asymptomatic stage III; tissue confirmation + full imaging + serum LDH in stage IV."
             ]
           }
-        ],
-        "tested": [
-          {
-            "sitting": "2025-Jun",
-            "number": 29,
-            "questionId": "mcq-02207f011b9ce911fa8d7efa"
-          }
-        ],
-        "revisionGroup": "Stage melanoma with a specimen that retains its depth"
+        ]
       },
       {
-        "title": "Merkel Cell Carcinoma and Geriatric Principles in Skin Cancer",
-        "mnemonic": "MCC = 81.7% >70, 8/10 MCV+, at least 15-20% Occult Nodes; Weigh Status & Goals Over Chronologic Age",
+        "title": "Merkel cell carcinoma and geriatric decision-making principles",
+        "mnemonic": "MCC: AEIOU, 81.7% >70 y, MCPyV 8/10, ≥15%–20% Occult Nodes, First-Line PD-1/PD-L1; Weigh Function & Wishes Over Age",
         "page": "1469–1471",
         "groups": [
           {
-            "title": "Merkel cell carcinoma: presentation, staging, and treatment (p1469–1470)",
+            "title": "Merkel cell carcinoma: presentation, staging, and therapy (p1469–1470)",
             "items": [
-              "Merkel cell carcinoma is a rare, highly aggressive cutaneous neuroendocrine carcinoma arising from epidermal basal Merkel cells (light-touch sensation). About 1,600 United States cases are diagnosed per year, 81.7% of diagnosed patients are older than 70, and 5-year overall survival ranges from 51% for local disease to 14% for distant metastases.",
-              "Risk factors: extensive UV exposure (older light-skinned adults), chronic immunosuppression, and Merkel cell polyomavirus (MCV), which is detected in 8 of 10 MCCs.",
-              "Presents on sun-exposed head and neck in older adults (trunk most common in younger patients) as a red-to-purple nodule growing rapidly over 3 months; may initially be misdiagnosed as an inflamed hair follicle, boil, or cyst.",
-              "American Joint Committee on Cancer (AJCC) staging has 4 stages: stage I (local tumor less than 2 cm), stage II (larger local tumor), stage III (regional nodal disease), and stage IV (distant metastases). Even the smallest clinical tumors carry at least a 15% to 20% risk of occult regional nodal metastasis.",
-              "Treatment by stage for Merkel cell carcinoma: wide local excision plus radiation to the tumor bed and involved regional nodes (narrow-margin excision plus radiation therapy or radiation alone is also documented); distant metastases can be treated with chemotherapy, PD-1 immune checkpoint inhibitors, or targeted molecular therapies. Registry data on more than 26,000 patients also showed longer delays to definitive surgery in Black patients (58.9 days) compared with non-Hispanic White patients (46.3 days) despite living closer to the hospital."
+              "Aggressive cutaneous neuroendocrine carcinoma of basal Merkel cells: 81.7% diagnosed >70 y; risk factors are chronic UV, immunosuppression, and Merkel cell polyomavirus (MCPyV in 8/10 tumors).",
+              "Presents on older head/neck (younger = trunk) as painless red-purple nodule growing over ~3 months (AEIOU mnemonic); mimics cyst, boil, or folliculitis. AJCC 8th ed Stage I = primary ≤2 cm (book prints '<2 cm'); even small tumors carry ≥15%–20% occult nodal spread (25% SLN positivity in Harrison).",
+              "5-year OS: 51% local, 35% nodal, 14% distant. Treat localized disease with WLE + SLNB + adjuvant RT (or narrow excision+RT / RT alone). Current practice: PD-1/PD-L1 inhibitors (avelumab, pembrolizumab, retifanlimab) have supplanted chemotherapy first-line in metastatic MCC; follow MCPyV antibody titers."
             ]
           },
           {
-            "title": "Nuances in treatment: low-risk back BCC vs lower-nose BCC (p1470)",
+            "title": "Site-specific treatment nuances: back vs lower-nose BCC (p1470)",
             "items": [
-              "Selecting the right modality for the specific lesion and site can cure every local lesion, whereas choosing the wrong modality diminishes the cure rate.",
-              "Low-risk example: a 5-mm well-demarcated nodular basal cell carcinoma on the back should achieve a 99% cure rate with virtually any treatment, unlike the same tumor on the nasal ala.",
-              "High-risk example (6-mm ulcerated nodular basal cell carcinoma on the lower nose): electrodessication and curettage has under 50% cure; radiation has 90% cure but requires multiple visits; one-stage standard excision (at least 4-mm margins through fat to fascia) exceeds 95% cure but requires reconstruction (likely flap and sutures); and Mohs micrographic surgery achieves 98% cure in 1 day with a smaller, thinner defect that can heal by second intention.",
-              "Educate patients and families clearly on the day of surgery, repair options (flaps or grafts vs minor procedure expectations), and recovery burdens."
+              "5-mm well-demarcated nodular BCC on the back: ~99% cure with virtually any local method.",
+              "6-mm ulcerated nodular BCC on the lower nose: ED&C <50% cure, multi-visit RT 90%, one-stage excision (≥4-mm margin to fascia, needs flap/sutures) >95%, MMS 98% in 1 day with smaller defect healing by second intention.",
+              "Explain the exact procedure, day-of-surgery expectations, and potential flap/graft reconstruction clearly to patients and families."
             ]
           },
           {
-            "title": "Geriatric principles applied to dermatology (p1470–1471)",
+            "title": "Geriatric dermatology triage and shared decision-making (p1470–1471)",
             "items": [
-              "Triage skin lesions by both mortality risk (melanoma vs superficial BCC) and morbidity risk (chronic bleeding 2-cm BCC vs new 5-mm early BCC) within a framework of life expectancy, functional status, and lag time to benefit.",
-              "Always biopsy lesions concerning for high-risk skin cancer (SCC in concerning sites or immunosuppressed hosts, melanoma, or MCC); once diagnosed, tailor treatment to comorbidities, end-of-life status, treatment morbidity vs benefit, and patient preferences.",
-              "Near the end of life, active nonintervention can be reasonably considered for asymptomatic low-risk skin cancers, whereas palliative surgery remains valuable for low-functioning adults with symptomatic lesions impairing quality of life (pain, bleeding, pungent odor).",
-              "Collaborate across dermatology and geriatrics/primary care using shared decision-making with the patient and family, weighing overall status and wishes over chronological age."
+              "Overall, definitive skin cancer treatments are well tolerated by older adults; triage by lesion mortality risk and morbidity risk within life expectancy, functional status, and lag time to benefit.",
+              "Always biopsy lesions suspicious for high-risk skin cancer (high-risk/immunosuppressed SCC, melanoma, MCC).",
+              "Near the end of life, active nonintervention is reasonable for asymptomatic low-risk lesions, whereas palliative surgery remains worthwhile for painful, bleeding, or malodorous lesions impairing quality of life—always weighing overall status and patient wishes over chronological age."
             ]
           }
-        ],
-        "revisionGroup": "Merkel cell carcinoma and the cost of delaying biopsy"
+        ]
       }
     ],
     "94s": [
       {
-        "title": "Three hallmarks of the aged hematopoietic system, CHIP & immunosenescence",
-        "mnemonic": "3 hallmarks = Decline (4 divisions → stress cytopenia) + CHIP (10× RR; 15%→20%; DNMT3A/TET2/ASXL1) + Myeloid skewing (~25% lymphopenia)",
+        "title": "Hallmarks of the aged hematopoietic system, CHIP & immunosenescence",
+        "mnemonic": "3 hallmarks = Decline (4 divisions → stress cytopenia) + CHIP (10× RR; 15%→20%; DNMT3A/TET2/ASXL1; VAF ≥2%) + Myeloid skewing (~25% lymphopenia)",
         "page": "1473–1476",
         "groups": [
           {
             "title": "HSC hierarchy & functional decline under marrow stress (p1473–1474)",
             "items": [
-              "Three key changes in the aged hematopoietic system—(1) HSC (hematopoietic stem cells) functional decline, (2) increased clonal hematopoiesis, and (3) myeloid skewing with impaired lymphopoiesis—lead respectively to deficient stress-induced hematopoiesis, increased myeloid malignancy, and compromised innate and adaptive immunity (p1473, Fig. 94-2)",
-              "Differentiation hierarchy (Fig. 94-1, p1474): rare HSCs undergo limited lifetime self-renewal; derived multipotent repopulating progenitors (MultiRP) also self-renew and supply day-to-day hematopoiesis; multipotent progenitors (MPP) lose self-renewal and differentiate into myeloid and lymphoid progenitors",
-              "Competitive transplantation assays reveal functional repopulation decline in aged HSCs (even though advanced human HSC transplant donor age does not increase delayed engraftment or prolonged cytopenia); Bernitz et al. (2016) in situ genetic labeling showed HSCs undergo only 4 self-renewal divisions in their lifetimes before entering dormancy, losing long-term regenerative and differentiation potential upon a 5th division (p1474)",
-              "Probably because quiescent HSCs are called on demand while downstream progenitors maintain baseline counts, clinically significant anemia and thrombocytopenia from aged HSC dysfunction occur only under bone marrow stress (bleeding, infection, or inflammation); an underlying cause is found in most older adults with chronic anemia, and only a minority of unexplained anemia is likely due to HSC functional decline (p1474)"
+              "Three key changes in the aged hematopoietic system—(1) hematopoietic stem cell (HSC) functional decline, (2) increased clonal hematopoiesis, and (3) myeloid skewing with impaired lymphopoiesis—lead respectively to deficient stress-induced hematopoiesis, increased myeloid malignancy, and compromised innate and adaptive immunity (p1473, p1475)",
+              "Differentiation hierarchy (p1474): rare HSCs undergo limited lifetime self-renewal; derived multipotent repopulating progenitors (MultiRPs) also self-renew and supply day-to-day hematopoiesis; multipotent progenitors (MPPs) lose self-renewal and differentiate into myeloid and lymphoid progenitors",
+              "Competitive transplantation reveals repopulation decline in aged HSCs (though advanced human donor age does not delay engraftment); Bernitz et al. (2016) showed HSCs undergo only 4 lifetime self-renewal divisions before dormancy, losing regenerative and differentiation potential upon a 5th division (p1474)",
+              "Because downstream progenitors sustain baseline counts while quiescent HSCs serve demand, clinically significant anemia or thrombocytopenia from aged HSC dysfunction appears mainly under bone marrow stress (bleeding, infection, inflammation); an underlying cause is found in most older adults with chronic anemia (p1474)"
             ]
           },
           {
-            "title": "Clonal hematopoiesis & CHIP benchmarks (p1474–1476)",
+            "title": "Clonal hematopoiesis, CHIP & WHO 2022 CCUS distinction (p1474–1476)",
             "items": [
-              "Somatic mutations accumulate in aging HSCs, though the vast majority are silent; rarely, mutations in leukemia-associated driver genes confer a selective growth advantage so a large proportion of mature blood cells carry the mutation (clonal hematopoiesis), termed CHIP once clonal outgrowth crosses a threshold (p1474–1475)",
-              "CHIP is generally regarded as a 'first hit' for malignant transformation and is associated with a 10-fold increased relative risk of myeloid malignancies; emerging evidence also links CHIP to cardiovascular disease, chronic obstructive lung disease (COPD), autoimmune disorders, and death (p1475)",
-              "Age epidemiology: median age at diagnosis is 65 years for acute myeloid leukemia (AML) and 70 years for myelodysplastic syndrome (MDS); clonal hematopoiesis of indeterminate potential (CHIP) prevalence rises sharply with age, reaching 15% in the 70s and 20% in the 90s (p1475)",
-              "Most common CHIP-mutated genes are DNMT3A, TET2, and ASXL1—all chromatin epigenetic regulators also commonly mutated in AML and MDS; however, the majority of CHIP does not evolve into MDS and AML, and not all myeloid malignancies carry CHIP-associated mutations (p1475–1476)"
+              "Somatic mutations accumulate in aging HSCs (most silent); rare leukemia-associated driver mutations confer selective growth advantage (clonal hematopoiesis), termed clonal hematopoiesis of indeterminate potential (CHIP) once clonal outgrowth crosses a threshold (p1474–1475)",
+              "CHIP acts as a 'first hit' with a 10-fold higher relative risk of myeloid malignancies (acute myeloid leukemia [AML], median diagnosis age 65 years; myelodysplastic syndrome [MDS], median age 70 years) plus emerging links to cardiovascular disease, COPD, autoimmune disorders, and death (p1475)",
+              "CHIP prevalence reaches 15% in the 70s and 20% in the 90s; top mutated genes are DNMT3A, TET2, and ASXL1 (chromatin epigenetic regulators)—yet the majority of CHIP does not evolve into MDS or AML (p1475–1476)",
+              "Current practice (WHO 2022, not in Hazzard): CHIP requires a myeloid driver mutation at variant allele fraction (VAF) ≥2% (≥4% for X-linked genes in males) without unexplained cytopenia; persistent unexplained cytopenia with VAF ≥2% not meeting MDS criteria is clonal cytopenia of undetermined significance (CCUS)"
             ]
           },
           {
             "title": "Myeloid skewing, impaired lymphopoiesis & immunosenescence (p1475–1476)",
             "items": [
-              "Single-cell sequencing shows HSC differentiation potential is heterogeneous: a subgroup of myeloid-restricted progenitors within the young HSC compartment expands dramatically with aging, driving myeloid skewing (p1475)",
-              "Higher myeloid cell numbers do not preserve innate immunity—functions of monocytes, macrophages, and neutrophils are compromised, impairing innate host defense (p1475–1476)",
-              "Adaptive immunosenescence features reduced lymphoid precursors and lymphopenia with declines in B cells and naïve T cells, alongside expansion of inhibitory regulatory T cells (Tregs) and terminally differentiated senescent T cells, causing impaired immunization responses, greater susceptibility to new infections, more autoimmune disorders, and reactivation of chronic latent infections (p1475–1476)",
-              "Clinically, about a quarter (about 25%) of older adults have lymphopenia at baseline, and lymphopenia itself is an independent risk factor for mortality (p1476)"
+              "Single-cell sequencing shows myeloid-restricted progenitors within the HSC pool expand dramatically with age; despite higher myeloid cell counts, monocyte, macrophage, and neutrophil functions are compromised, impairing innate immunity (p1475–1476)",
+              "Adaptive immunosenescence features fewer lymphoid precursors, B cells, and naïve T cells alongside expansion of inhibitory regulatory T cells (Tregs) and terminally differentiated senescent T cells—impairing vaccine responses and increasing new infections, autoimmunity, and reactivation of latent infections (p1475)",
+              "About a quarter (~25%) of older adults have baseline lymphopenia, which is itself an independent risk factor for mortality (p1476)"
             ]
           }
         ],
-        "note": "Internal book wording nuance: body text (p1473, 1475) states clonal hematopoiesis / CHIP increases myeloid malignancies (AML and MDS), whereas Figure 94-2 (p1475) labels the outcome 'Myeloproliferative disease' [sic - body text, p1473 and 1475, specifies myeloid malignancies]. Key Clinical Points (p1473) caution that although hematopoietic aging may be potentially modifiable, short-sighted attempts outside medical treatment warrant greater caution.",
-        "source": "Hazzard 8e, Chapter 94, Figures 94-1 and 94-2, p1473–1476",
+        "note": "Internal book nuance: body text (pp. 1473, 1475) specifies myeloid malignancies (AML, MDS) for CHIP, whereas the summary diagram on p1475 prints 'Myeloproliferative disease' [sic]. Experimental rejuvenation demonstrates modifiable pathways, but Hazzard (p1473) cautions against short-sighted interventions outside medical treatment.",
+        "source": "Hazzard 8e, Chapter 94, pp. 1473–1476; WHO 2022 Myeloid Classification",
         "revisionGroup": "Hematopoietic aging",
         "revisionRepeats": [
           "3.4"
         ]
       },
       {
-        "title": "Intrinsic & extrinsic mechanisms of HSC aging and young vs. aged comparison",
-        "mnemonic": "Intrinsic = DNA/Epigenetic (C→T CpG, SUV39H1↓) + mtDNA/ROS + Wnt5a–Cdc42/AF1q; Extrinsic = Arteriole→Sinusoid + Fat MSC + β-SNS + Inflammaging (IL-1/IL-6/NF-κB)",
+        "title": "Intrinsic & extrinsic mechanisms of HSC aging",
+        "mnemonic": "Intrinsic = Epigenetic (C→T CpG, SUV39H1↓) + mtDNA/ROS + Wnt5a–Cdc42/AF1q; Extrinsic = Arteriole→Sinusoid + Fat MSC + β-SNS + Inflammaging (IL-1/IL-6/NF-κB)",
         "page": "1476–1480",
         "groups": [
           {
-            "title": "DNA damage, epigenetic drift & histone changes (p1476–1477)",
+            "title": "DNA repair, epigenetic drift & histone changes (p1476–1477)",
             "items": [
-              "DNA damage response (DDR) in aged HSCs is as effective as in young HSCs, yet point mutations still accumulate over a long lifespan; because aged HSC phenotypes can be reversed to young phenotypes by iPSC generation and redifferentiation, most functional aging changes likely originate at the dynamic epigenetic level rather than the static DNA sequence (p1476–1477)",
-              "Epigenetic drift alters transcription (e.g., augmented platelet gene expression at the expense of lymphopoietic genes); DNA methyltransferases (DNMT) methylate cytosine at CpG (cytosine phosphate guanine) dinucleotides to 5-methylcytosine (5mC)—spontaneous deamination of 5mC produces thymine (unlike cytosine→uracil, which repair fixes), bypassing repair to create C-to-T (CpG to TpG) transitions, the most common single-nucleotide mutation in aging HSCs (p1477)",
-              "Unlike global hypomethylation in most somatic cells, aged HSCs show local hyper- and hypomethylation; CpG methylation clocks accurately predict chronological age, identify accelerated biological aging in Down syndrome and chronic HIV infection, and predict mortality in comorbid older adults; because DNMT3A/TET2/ASXL1 mutations cause CHIP and myeloid skewing without full aged HSC phenotypes, epigenetic drift likely proceeds 'outside-in' from environmental cues (p1477)",
-              "Histone modification changes also accumulate: histone methyltransferase SUV39H1 loses significant function during aging, reducing H3K9me3 levels in HSCs (p1477)"
+              "Aged HSCs repair DNA as effectively as young HSCs via the DNA damage response (DDR), yet point mutations still accumulate; because induced pluripotent stem cell (iPSC) reprogramming reverses aged HSC phenotypes, most functional decline originates at the reversible epigenetic level (p1476–1477)",
+              "DNA methyltransferases (DNMTs) create 5-methylcytosine (5mC) at CpG dinucleotides; spontaneous 5mC deamination yields thymine (unlike cytosine→uracil, which repair fixes), generating C-to-T (CpG→TpG) transitions—the most common single-nucleotide mutation in aging HSCs (p1477)",
+              "Unlike global hypomethylation in most somatic cells, aged HSCs show local hyper- and hypomethylation; CpG methylation clocks predict chronological age, detect accelerated aging in Down syndrome and chronic HIV, and predict mortality (p1477)",
+              "Histone methyltransferase SUV39H1 loses function with aging, reducing H3K9me3 levels in HSCs; DNMT3A/TET2/ASXL1 mutations alone do not reproduce the full aged phenotype, supporting an 'outside-in' environmental model of epigenetic drift (p1477)"
             ]
           },
           {
-            "title": "Mitochondrial ROS & intrinsic Wnt5a–Cdc42 / AF1q–SPEC1 signaling (p1477–1478)",
+            "title": "Mitochondrial ROS & intrinsic Wnt5a–Cdc42 / AF1q signaling (p1477–1478)",
             "items": [
-              "Mitochondrial homeostasis: mtDNA mutations accumulate with age (proofreading-deficient mtDNA polymerase mice display premature aging, though direct causality remains unclear); HSCs occupy hypoxic niches because they are exquisitely sensitive to reactive oxygen species (ROS)—young HSCs have significantly fewer mitochondria, whereas aging brings rising ROS and oxidative HSC dysfunction (p1477)",
-              "Wnt5a–Cdc42 axis: intrinsically elevated Wnt5a (noncanonical Wnt signaling, possibly from epigenetic drift) activates cytoskeletal regulator Cdc42, causing loss of cell polarity and aging phenotypes; Wnt5a-deficient mice have attenuated aging, and the Cdc42 inhibitor CASIN reverses aged HSC phenotypes in experimental models (p1477)",
-              "AF1q and SPEC1 bidirectional promoter (Fig. 94-4, p1478): AF1q (originally found in AML with t(1;11)(q21;q23)) has bimodal expression (upregulated in early and aged HSCs), acts as a Wnt cofactor, activates Notch and PI3k (phosphatidylinositide 3-kinases)/Akt (boosting Akt Thr308 phosphorylation via PDGFR (platelet-derived growth factor receptor) activation and enhanced PDGF-BB), and shares a bidirectional promoter with Cdc42-binding protein SPEC1 (which inhibits JNK)"
+              "Mitochondrial DNA (mtDNA) mutations accumulate with age; HSCs reside in relatively hypoxic marrow niches because they are exquisitely sensitive to reactive oxygen species (ROS)—young HSCs have fewer mitochondria, whereas aging elevates ROS and impairs HSC function (p1477)",
+              "Noncanonical Wnt5a signaling activates cytoskeletal regulator Cdc42, causing loss of cell polarity and aging phenotypes; Wnt5a-deficient mice have attenuated aging, and the Cdc42 inhibitor CASIN reverses aged phenotypes experimentally (p1477)",
+              "AF1q (discovered in AML with t(1;11)(q21;q23)) shows bimodal upregulation in early and aged HSCs, acts as a Wnt cofactor, activates Notch and PI3K/Akt (Akt Thr308 via PDGFR and PDGF-BB), and shares a bidirectional promoter with Cdc42-binding SPEC1 (which inhibits JNK) (p1478)"
             ]
           },
           {
             "title": "Bone marrow niches, MSC dysfunction & sympathetic remodeling (p1478–1479)",
             "items": [
-              "Schofield proposed the marrow 'niche' concept in 1978; bone marrow contains two perivascular niches—the periendosteal arteriolar niche (predominantly dormant HSCs, preferential lymphopoiesis) and the sinusoidal niche (heavily innervated by sympathetic nerves, less quiescent HSCs, preferential myelopoiesis) (p1478–1479, Fig. 94-5)",
-              "Location shift with aging: aged HSCs migrate further away from the bone surface, moving from the quiescent periendosteal arteriolar niche into the myelopoietic sinusoidal niche, contributing to impaired lymphopoiesis (p1479)",
-              "Mesenchymal stromal cell (MSC) dysfunction: niche MSCs normally differentiate into osteoblasts, adipocytes, and chondrocytes and secrete inhibitory signals maintaining HSC quiescence; aging MSCs accumulate DNA damage, telomere shortening, and ROS, impairing osteoblast differentiation and increasing adipogenesis (more marrow fat) (p1479)",
-              "Sympathetic remodeling: sympathetic activity is universally elevated in older adults (higher plasma noradrenaline), and increased marrow sympathetic signaling promotes HSC myeloid skewing via activation of a specific β-adrenergic receptor (p1479)"
+              "Schofield proposed the marrow 'niche' in 1978; two perivascular niches exist: the periendosteal arteriolar niche (dormant HSCs, preferential lymphopoiesis) and the sinusoidal niche (sympathetically innervated, less quiescent HSCs, preferential myelopoiesis) (p1478–1479)",
+              "With age, HSCs migrate away from the bone surface from the arteriolar niche into the sinusoidal niche, impairing lymphopoiesis (p1479)",
+              "Aging mesenchymal stromal cells (MSCs) accumulate DNA damage, telomere shortening, and ROS, shifting differentiation from osteoblasts toward adipocytes and increasing bone marrow fat (p1479)",
+              "Sympathetic activity is universally elevated in older adults (higher plasma noradrenaline), promoting HSC myeloid skewing via β-adrenergic receptor activation (p1479)"
             ]
           },
           {
-            "title": "Inflammaging, senescent T cells & properties (p1479–1480)",
+            "title": "Inflammaging, senescent T cells & young vs aged profile (p1479–1480)",
             "items": [
-              "Inflammaging is a systemic, chronic, low-grade persistent inflammatory state triggered by physical, chemical, or metabolic stimuli and may also develop in response to chronic infections (CMV, EBV, HCV, HIV); it may contribute to cardiovascular, autoimmune, and neurodegenerative diseases as well as hematopoietic dysfunction (p1479)",
-              "Immunosenescent CD4+ and CD8+ T cells show shortened telomeres (repeating hexameric sequences) with reduced telomerase, reduced proliferative capacity, mitochondrial defects, increased ROS, activation of p38 MAPK (MAP kinase) and NF-κB, and loss of surface CD27 and CD28; CD8+/CD28− cells reexpressing CD45RA (TEMRA) associate with adverse outcomes (e.g., expanded in Alzheimer disease alongside lower naïve T cells) (p1479)",
-              "Extrinsic cytokine signaling: IL-1 (interleukin-1) induces HSC myeloid skewing; IL-6 promotes thrombopoiesis leading to thrombosis; constitutive NF-κB activation (possibly driven by inflammaging) causes HSC hyperproliferation, exacerbated myelopoiesis, and increased myeloproliferative disorders (p1479)",
-              "Table 94-1 compares young with aged hematopoietic stem cells (HSCs, p1480): hematopoietic skewing shifts from balanced to myelopoiesis; clonal hematopoiesis from minimal to common; self-renewal from brisk to restricted; DNA damage from minimal to accumulated; epigenetic modification from normal to local hypo- or hypermethylation; mitochondria from normal to mitochondrial DNA (mtDNA) mutation and reactive oxygen species (ROS); signaling from canonical to non-canonical Wnt; niche from arteriole to sinusoidal; mesenchymal stem cell (MSC) function from normal to dysfunctional; sympathetic activity from suppressed to activated; and proinflammatory cytokines from reduced to elevated"
+              "Inflammaging is systemic, chronic, low-grade persistent inflammation triggered by physical/chemical/metabolic stimuli and chronic infections (CMV, EBV, HCV, HIV), contributing to cardiovascular, autoimmune, neurodegenerative, and hematopoietic dysfunction (p1479)",
+              "Senescent CD4+ and CD8+ T cells show shortened telomeres (hexameric repeats) with low telomerase, low proliferation, mitochondrial defects, high ROS, p38 MAPK and NF-κB activation, and CD27/CD28 loss; CD8+/CD28−/CD45RA+ (TEMRA) cells associate with adverse outcomes such as Alzheimer disease (p1479)",
+              "IL-1 induces HSC myeloid skewing; IL-6 promotes thrombopoiesis leading to thrombosis; constitutive NF-κB activation drives HSC hyperproliferation, exacerbated myelopoiesis, and myeloproliferative disorders (p1479)",
+              "Young vs aged HSC summary (p1480): balanced→myeloid skewing; minimal→common CHIP; preserved ('brisk' under demand)→restricted self-renewal; minimal→accumulated DNA damage; normal→local hypo-/hypermethylation; normal→mtDNA/ROS; canonical→noncanonical Wnt; arteriolar→sinusoidal niche; normal→dysfunctional MSC; suppressed→activated sympathetic tone; low→elevated proinflammatory cytokines"
             ]
           }
         ],
-        "note": "Book internal details: body text (p1478–1479) expands MSC as 'mesenchymal stromal cell', whereas Figure 94-5 caption (p1478) and Table 94-1 footnote (p1480) write 'mesenchymal stem cell(s)' [sic - inconsistent expansion across text vs. figure/table]. Table 94-1 (p1480) lists young HSC self-renewal as 'Brisk', whereas p1474 emphasizes HSCs are highly quiescent and divide infrequently (4 divisions before dormancy).",
-        "source": "Hazzard 8e, Chapter 94, Figures 94-3 to 94-5 and Table 94-1, p1476–1480",
+        "note": "Internal book nuances: body text (pp. 1478–1479) expands MSC as 'mesenchymal stromal cell', whereas diagram/table footnotes (pp. 1478, 1480) print 'mesenchymal stem cell(s)' [sic]. The p1480 summary table lists young HSC self-renewal as 'Brisk', referring to relative repopulation capacity under demand compared with aged HSCs despite baseline quiescence on p1474.",
+        "source": "Hazzard 8e, Chapter 94, pp. 1476–1480",
         "revisionGroup": "Hematopoietic aging"
       },
       {
-        "title": "Anemia in older adults: WHO thresholds, causes, UAE & two-tier evaluation",
-        "mnemonic": "WHO <13 M / <12 W; >10% (≥65) → >20% (≥85); UAE 34–44% (exclusion); 2-tier labs + mandatory marrow if malignancy suspected",
+        "title": "Anemia in older adults: WHO cutoffs, causes, UAE & two-tier evaluation",
+        "mnemonic": "WHO <13 M / <12 W; >10% (≥65) → >20% (≥85); UAE 34%–44% (exclusion); Tier 1 labs → Tier 2 → mandatory marrow if malignancy suspected",
         "page": "1479–1480",
         "groups": [
           {
             "title": "WHO definition, prevalence & age-invariance of normal Hb (p1479–1480)",
             "items": [
-              "World Health Organization (WHO) criteria define anemia as hemoglobin less than 13 g/dL in men and less than 12 g/dL in women (p1479)",
-              "Prevalence rises with age: more than 10% of community-dwelling adults aged 65 years or older and more than 20% of those aged 85 years or older have anemia (p1479)",
-              "Even though usually mild, anemia in older adults is associated with significantly increased mortality and morbidity: decreased physical performance, increased falls, impaired cognition, restricted quality of life, and more frequent hospitalization (p1479)",
-              "Large surveillance databases (NHANES-III and Scripps-Kaiser) show that after excluding iron deficiency anemia, elevated creatinine, and elevated ESR or CRP, mean hemoglobin remains unchanged across age groups regardless of gender or race—indicating most late-life anemia has an underlying cause, whereas aging itself causes defective stress-induced hematopoiesis that is unapparent under normal conditions (p1479–1480)"
+              "WHO criteria (retained in WHO 2024): hemoglobin <13 g/dL (<130 g/L) in men and <12 g/dL (<120 g/L) in nonpregnant women (p1479)",
+              "Prevalence: >10% of community-dwelling adults ≥65 years and >20% of those ≥85 years (p1479); even mild anemia significantly increases mortality, reduced physical performance, falls, cognitive impairment, lower quality of life, and hospitalization (p1479)",
+              "NHANES-III and Scripps-Kaiser cohorts showed that after excluding iron deficiency, elevated creatinine, and elevated ESR or CRP, mean hemoglobin remains unchanged across age groups regardless of sex or race—so most late-life anemia has an underlying cause (p1479–1480)"
             ]
           },
           {
-            "title": "Etiologic distribution & unexplained anemia of the elderly (UAE) (p1480)",
+            "title": "Cause distribution & unexplained anemia of the elderly (p1480)",
             "items": [
-              "Major causes vary across studies: iron deficiency anemia 12% to 20%, anemia of chronic inflammation 6% to 20%, myelodysplastic syndrome (MDS) 9% to 16%, chronic kidney disease 4% to 8%, folate or vitamin B12 deficiency 0% to 14%, and malignant hematologic disorder 0% to 2% (p1480)",
-              "Unexplained anemia of the elderly (UAE) is a diagnosis of exclusion when none of the above causes is found, accounting for 34% to 44% of anemia across different studies (p1480)",
-              "Smaller studies with more extensive work-up show a significant portion of UAE is caused by insufficient erythropoietin (EPO) production WITHOUT impaired excretory renal function or CKD (mechanism still undiscovered) (p1480)",
-              "Although clonal hematopoiesis is detected more frequently in anemic individuals than controls, the relative difference is small, indicating that clonal mutations do NOT account for the majority of UAE; UAE may also follow an unidentified marrow stress given impaired stress-induced hematopoiesis (p1480)"
+              "Major causes across studies: iron deficiency anemia 12%–20%, anemia of chronic inflammation 6%–20%, myelodysplastic syndrome (MDS) 9%–16%, chronic kidney disease (CKD) 4%–8%, folate or vitamin B12 deficiency 0%–14%, and malignant hematologic disorder 0%–2% (p1480)",
+              "Unexplained anemia of the elderly (UAE) accounts for 34%–44% and is strictly a diagnosis of exclusion once the above causes are ruled out (p1480)",
+              "Extensive evaluation finds insufficient erythropoietin (EPO) production without CKD in a significant share of UAE; clonal hematopoiesis is only slightly more frequent than in controls and does NOT account for most UAE; unidentified marrow stress also contributes (p1480)"
             ]
           },
           {
-            "title": "Two-tier diagnostic work-up & bone marrow indication (p1480)",
+            "title": "Two-tier evaluation, bone marrow & current ferritin/B12 pearls (p1480)",
             "items": [
-              "Tier 1 initial work-up (evaluates common causes including iron deficiency, nutritional deficiency, and CKD): CBC with differential, reticulocyte count, ferritin, iron studies, creatinine, vitamin B12, red blood cell folate, thyroid function test, and liver function test (p1480)",
-              "Tier 2 further work-up if initial testing is nonrevealing (evaluates rarer causes): EPO level, copper, zinc, C-reactive protein (CRP), lactate dehydrogenase (LDH), haptoglobin, and serum electrophoresis (p1480)",
-              "Bone marrow aspiration and biopsy are mandatory when a hematologic malignancy is suspected in order to exclude disorders such as MDS or leukemia (p1480)"
+              "Tier 1 initial work-up: CBC with differential, reticulocyte count, ferritin, iron studies, creatinine, vitamin B12, red blood cell folate, thyroid function tests, and liver function tests (p1480)",
+              "Tier 2 further work-up if initial tests are unrevealing: EPO level, copper, zinc, CRP, lactate dehydrogenase (LDH), haptoglobin, and serum protein electrophoresis; bone marrow aspiration and biopsy are mandatory if hematologic malignancy (MDS or leukemia) is suspected (p1480)",
+              "Current practice (AGA 2020 / Harrison 22e / KDIGO 2026): use ferritin <45 ng/mL (45–70 µg/L in older adults) for IDA, or <100 ng/mL / TSAT <20% in inflammation; evaluate new IDA in older men and postmenopausal women with bidirectional GI endoscopy; high-dose oral B12 (1000–2000 µg/day) works even in pernicious anemia"
             ]
           }
         ],
-        "note": "Do not diagnose UAE or attribute anemia solely to aging or CKD before completing the initial nutritional, renal, thyroid, and liver evaluation (p1480); a normal MCV does not exclude iron deficiency, renal anemia, inflammation, or recent blood loss (Study summary, not in the book text).",
-        "source": "Hazzard 8e, Chapter 94, p1479–1480",
+        "note": "Never diagnose UAE or attribute anemia to aging or CKD before completing the Tier 1 nutritional, renal, thyroid, and liver evaluation (p1480); MCV can remain normal in early IDA, acute bleeding, inflammation, or CKD.",
+        "source": "Hazzard 8e, Chapter 94, pp. 1479–1480; WHO 2024; AGA 2020; Harrison 22e",
         "revisionGroup": "Definition & causes",
         "revisionRepeats": [
           "1.1",
@@ -29857,37 +29742,35 @@
         ]
       },
       {
-        "title": "Anemia management: alternate-day oral iron, IV iron, ESAs & individualized transfusion",
-        "mnemonic": "Oral iron QOD (hepcidin up ≤24 h) → IV if fails or intolerant; ESAs = ESRD + MDS with mod–severe anemia (limited in UAE); AABB 7 general / 8 ischemia (individualize)",
+        "title": "Anemia management: alternate-day iron, IV iron, ESAs & individualized transfusion",
+        "mnemonic": "Oral iron QOD (hepcidin up ≤24 h) → IV if failure/intolerance; ESAs = ESRD + mod–severe MDS (limited in UAE); AABB 7 general / 8 ischemia (individualize)",
         "page": "1480",
         "groups": [
           {
-            "title": "Age-adjusted care & oral vs. intravenous iron (p1480)",
+            "title": "Age-adjusted care & oral versus intravenous iron (p1480)",
             "items": [
-              "Anemia therapy should be 'age-adjusted' with attention to side effects and quality of life; for frail patients, even a weekly clinic visit for an injection can be burdensome and significantly impair quality of life (p1480)",
-              "Oral iron replacement is sufficient in most patients with iron deficiency anemia; however, oral iron supplements raise hepcidin levels for up to 24 hours and reduce iron absorption on the following day, so every-other-day dosing is generally preferred over daily dosing (p1480)",
-              "When oral iron fails to ameliorate anemia or is not tolerated, intravenous iron is an effective alternative; generally well-tolerated IV formulations include iron sucrose, ferric gluconate, and ferric carboxymaltose (p1480)"
+              "Treatment must be age-adjusted for adverse effects and quality of life; for frail older adults, even a weekly clinic visit for an injection can be burdensome (p1480)",
+              "Oral iron suffices for most IDA, but oral doses raise hepcidin for up to 24 hours and lower next-day absorption—so every-other-day dosing is generally preferred over daily dosing (p1480; confirmed by Stoffel 2017/2023 RCTs)",
+              "IV iron (iron sucrose, ferric gluconate, ferric carboxymaltose) is an effective, generally well-tolerated alternative when oral iron fails or is not tolerated (p1480); avoid IV iron during active infection and watch for ferric carboxymaltose–associated hypophosphatemia (Harrison 22e)"
             ]
           },
           {
-            "title": "Erythropoiesis-stimulating agents (ESAs) (p1480)",
+            "title": "Erythropoiesis-stimulating agents & lower-risk MDS update (p1480)",
             "items": [
-              "ESAs are EPO analogs widely used for end-stage renal disease (ESRD)–related anemia and for patients with MDS who have moderate-to-severe anemia (p1480)",
-              "Data on ESA application in other causes of anemia—including unexplained anemia of the elderly (UAE)—are limited (p1480)",
-              "Clinical reasoning trap (Study summary and current practice, not Hazzard's text): an elevated creatinine with anemia makes a renal EPO contribution plausible (review prior kidney function and address reversible causes before starting an ESA), whereas low serum iron with low transferrin and elevated ferritin makes depleted stores less likely and fits inflammatory iron restriction (transferrin saturation still matters)"
+              "Hazzard notes ESAs (EPO analogs) are widely used in end-stage renal disease (ESRD)–related anemia and MDS with moderate-to-severe anemia, with limited data in UAE or other causes (p1480)",
+              "Current practice (COMMANDS 2023 / Harrison 22e): in ESA-naive, transfusion-dependent lower-risk MDS, luspatercept outperformed epoetin alfa for ≥12-week transfusion independence with ≥1.5 g/dL Hb rise (59% vs 31%, p < 0.0001), especially in SF3B1-mutated / ring-sideroblast MDS"
             ]
           },
           {
-            "title": "Red-cell transfusion thresholds & chronic adaptation (p1480)",
+            "title": "Red-cell transfusion thresholds & chronic baseline adaptation (p1480)",
             "items": [
-              "Blood transfusion is the most effective treatment for acute symptomatic anemia (p1480)",
-              "Hazzard cites general AABB hemoglobin cutoffs: 7 g/dL for the general population and 8 g/dL for patients with symptoms of end-organ ischemia (p1480)",
-              "Transfusion threshold and frequency must always be individualized on a case-by-case basis recognizing comorbidities and baseline status: e.g., in an asymptomatic patient with chronic hemolytic anemia at a baseline Hb of 6 g/dL, targeting 7 g/dL only increases transfusion frequency without improving quality of life (p1480)"
+              "Blood transfusion is the most effective therapy for acute symptomatic anemia; Hazzard cites AABB cutoffs of 7 g/dL generally and 8 g/dL with symptoms of end-organ ischemia, always individualized by comorbidities and baseline state (p1480)",
+              "Chronic hemolysis example (p1480): in an asymptomatic patient stable at baseline Hb 6 g/dL, targeting 7 g/dL only increases transfusion frequency without improving quality of life; conversely, new chest pain or dyspnea at Hb 7.6 g/dL warrants prompt transfusion and acute coronary syndrome evaluation"
             ]
           }
         ],
-        "note": "Distinguish acute change from adapted baseline: new ischemic symptoms (e.g., chest pain or dyspnea at Hb 7.6 g/dL) change the immediate transfusion decision under the 8 g/dL end-organ ischemia cutoff plus urgent ACS evaluation, whereas stable asymptomatic chronic hemolysis at 6 g/dL does not benefit from raising the target to 7 g/dL (p1480).",
-        "source": "Hazzard 8e, Chapter 94, p1480",
+        "note": "May 2024 Q36 trap: native aortic stenosis with normal LDH (275 U/L) is NOT prosthetic-valve hemolysis; Cr 1.9 mg/dL in a 92-year-old woman reflects eGFR <30 mL/min/1.73 m² (renal anemia), though in practice confirm chronic CKD and treat acute pneumonia before starting an ESA.",
+        "source": "Hazzard 8e, Chapter 94, p. 1480; Stoffel 2017/2023; COMMANDS 2023; Harrison 22e",
         "tested": {
           "sitting": "2024-May",
           "number": 36,
@@ -29896,37 +29779,42 @@
         "revisionGroup": "Management & drugs"
       },
       {
-        "title": "Israeli guidelines & current practice updates for iron, CKD ESAs & transfusions — not from Hazzard",
-        "mnemonic": "IMA 2025: TSAT + ferritin, avoid IV iron in active infection, CKD EPO avoid if Hb >10; KDIGO 2026: ESA 8.5–10 → 10–11.5 (not ≥11.5); AABB 2025 AMI <10",
+        "title": "Current practice & Israeli guidelines: KDIGO 2026 CKD, sepsis/post-op anemia & AABB 2023/2025",
+        "mnemonic": "KDIGO 2026: iron <100 (TSAT <40%) or 100–<300 (TSAT <25%), ESA 8.5–10 → <11.5; AABB 2023 <7/<7.5/<8 & 2025 AMI <10; IMA 2025 no IV iron in infection & no EPO if Hb >10",
+        "page": "1474, 1480",
         "groups": [
           {
-            "title": "Israeli adult iron-deficiency guideline (IMA, June 2025) & Ichilov notes (not from Hazzard)",
+            "title": "KDIGO 2026 CKD anemia & iron/ESA thresholds (not from Hazzard)",
             "items": [
-              "Interpret CBC together with ferritin and transferrin saturation (TSAT); during inflammation ferritin may rise even with scarce iron available for erythropoiesis, so even in CKD investigate bleeding, inflammation, hemolysis, and marrow disease as indicated before attributing anemia to EPO deficiency",
-              "Oral iron suits most patients: Israeli guidance distinguishes iron salts (can be taken every other day) from sucrosomial iron (taken daily)",
-              "Consider IV iron for intolerance, malabsorption, or inadequate response, but avoid IV iron during active infection",
-              "In chronic kidney disease (CKD), Israeli guidance generally recommends avoiding starting erythropoietin (EPO) when hemoglobin is greater than 10 g/dL, weighing symptoms and individual risk; Ichilov emphasizes that new anemia in older age can reflect inflammatory or malignant disease, and by clinical context haptoglobin and Coombs can help if hemolysis is suspected, or gastroscopy and colonoscopy if gastrointestinal blood loss is suspected"
+              "Nondialysis CKD iron initiation (KDIGO 2026 Rec 2.3): start oral or IV iron when ferritin <100 ng/mL with TSAT <40%, or ferritin 100 to <300 ng/mL with TSAT <25% (so ferritin 354 ng/mL does NOT warrant iron)",
+              "ESA initiation & ceiling (KDIGO 2026 PP 3.1.2, Rec 3.2.1–3.2.2, Rec 3.3.1): correct iron deficiency and reversible causes first; start at Hb ≤9.0–10.0 g/dL in dialysis CKD or individualized 8.5–10.0 g/dL in most nondialysis CKD; target strictly <11.5 g/dL (<115 g/L) because higher targets increase stroke, MACE, thrombosis, and hypertension",
+              "June 2022 Q59 pearl: asymptomatic stable nondialysis CKD with Hb 11.1 g/dL, ferritin 354 ng/mL, and normal B12/folate/WBC/platelets needs monitoring only—neither ESA nor IV iron"
             ]
           },
           {
-            "title": "KDIGO 2026 CKD ESA thresholds, sepsis iron pattern & hip-fracture anemia (not from Hazzard)",
+            "title": "Anemia of sepsis & postoperative hip-fracture anemia (not from Hazzard)",
             "items": [
-              "KDIGO 2026 nondialysis chronic kidney disease (CKD) guidance: correct iron deficiency and reversible causes before erythropoiesis-stimulating agent (ESA) initiation; for most adults the initiation threshold is hemoglobin 8.5 to 10 g/dL, typical on-treatment hemoglobin is 10 to 11.5 g/dL, and clinicians should avoid maintaining hemoglobin at 11.5 g/dL or higher with an ESA (stable, asymptomatic mild CKD anemia at hemoglobin 11.1 g/dL warrants monitoring rather than an ESA)",
-              "Anemia of inflammation and sepsis (Harrison): inflammation increases hepcidin, limiting intestinal iron absorption and release of stored iron (low serum iron); as part of the inflammatory response transferrin can fall (LOW transferrin) and ferritin can rise, with elevated C-reactive protein (CRP); treat the underlying infection and reassess rather than giving intravenous iron for low serum iron alone",
-              "Postoperative hip-fracture anemia (Halm et al.): perioperative blood loss and fluid shifts explain isolated normocytic anemia after surgical fixation (mean postoperative Hb drop 2.8 g/dL in a prospective hip-fracture cohort); follow serial counts and evaluate ongoing bleeding if hemoglobin keeps falling"
+              "Anemia of inflammation / sepsis (Harrison 22e pp. 767–769; 2020 Q41): IL-6 raises hepcidin (trapping iron in macrophages) while TNF-α/IFN-γ blunt EPO → normocytic, low retics, low iron, low transferrin, TSAT <20%, and normal/high ferritin (>100 ng/mL); control the underlying infection and wounds rather than giving IV iron",
+              "Post-hip-fracture acute blood loss (Harrison 22e p. 807; Halm et al. 2004; June 2022 Q68): blood loss + hemodilution caused a mean postoperative Hb drop of 2.8 ± 1.6 g/dL (93.0% anemic at nadir); isolated normocytic anemia with normal ferritin/iron/B12/folate/WBC/platelets fits postoperative loss + limited older marrow reserve (p1474)"
             ]
           },
           {
             "title": "Updated AABB transfusion thresholds (2023 & 2025, not from Hazzard)",
             "items": [
-              "AABB 2023 international guideline (hemodynamically stable hospitalized adults): consider red-cell transfusion at hemoglobin less than 7 g/dL generally, 7.5 g/dL in cardiac surgery, and 8 g/dL in orthopedic surgery or preexisting cardiovascular disease",
-              "AABB 2025 acute myocardial infarction (AMI) guideline: conditionally favors a liberal red-cell transfusion strategy when hemoglobin is below 10 g/dL in hospitalized patients with acute myocardial infarction (low-certainty evidence; weigh transfusion risks and clinical context)",
-              "Keep exam sources distinct: Hazzard 8e (p. 1480) itself cites 7 g/dL general and 8 g/dL with end-organ ischemia symptoms, and discusses ESAs for ESRD and MDS with moderate-to-severe anemia"
+              "AABB 2023 international guidelines (stable hospitalized adults): restrictive <7 g/dL generally (and hematologic/oncologic disorders); clinicians may choose <7.5 g/dL in cardiac surgery and <8 g/dL in orthopedic surgery or preexisting cardiovascular disease",
+              "AABB 2025 acute myocardial infarction (AMI) guideline (informed by MINT trial): conditionally suggests a liberal strategy when Hb <10 g/dL in hospitalized AMI (low-certainty evidence), incorporating clinical context and volume-overload mitigation"
+            ]
+          },
+          {
+            "title": "Israeli adult iron-deficiency guideline (IMA June 2025) & Ichilov notes",
+            "items": [
+              "IMA June 2025: interpret CBC with ferritin and TSAT; in chronic disease/inflammation, ferritin <100 ng/mL (<200 in dialysis) + TSAT <20% = absolute ID, whereas ferritin >100 ng/mL + TSAT <20% = functional ID",
+              "Oral iron (30–80 mg/day elemental): iron salts can be taken every other day, whereas sucrosomial iron is taken once daily; avoid IV iron during active infection; in CKD generally avoid starting EPO when Hb >10.0 g/dL; Ichilov highlights haptoglobin/Coombs for suspected hemolysis and bidirectional endoscopy for GI bleeding"
             ]
           }
         ],
-        "note": "This block summarizes non-Hazzard Israeli guidance and current-practice updates present on the Study page; Hazzard 8e's own criteria are in the preceding blocks.",
-        "source": "Study page Israeli context & current practice (IMA June 2025; Ichilov 2024; KDIGO 2026; AABB 2023/2025; Harrison; Halm et al. — not from Hazzard)",
+        "note": "Keep exam sources distinct: Hazzard 8e (p1480) itself cites 7 g/dL general and 8 g/dL with end-organ ischemia symptoms, and discusses ESAs for ESRD and moderate-to-severe MDS.",
+        "source": "KDIGO 2026; AABB 2023/2025; MINT 2023; Harrison 22e; Halm et al. 2004; IMA June 2025; Ichilov 2024",
         "tested": {
           "sitting": "2022-Jun",
           "number": 59,
@@ -30281,45 +30169,43 @@
     ],
     "96s": [
       {
-        "title": "PT / aPTT patterns and acquired hemophilia A",
-        "mnemonic": "PT alone = VII / early / VKA; aPTT alone = VIII, IX, XI, XII, VWD, heparin, LA",
-        "page": "1512–1513",
+        "title": "PT / aPTT patterns, cell-based clotting & acquired hemophilia A",
+        "mnemonic": "PT alone = VII / VKA / early; aPTT alone = VIII, IX, XI, XII, VWD, heparin, LA",
+        "page": "1509–1513",
         "groups": [
           {
-            "title": "Prolonged PT, normal aPTT (extrinsic pathway)",
+            "title": "Cell-based coagulation & aging hemostasis (p1509–1512)",
             "items": [
-              "Prothrombin time (PT) prolongation with normal activated partial thromboplastin time (aPTT): intended or surreptitious vitamin K antagonist (VKA) use; dietary vitamin K deficiency (common in hospitalized older adults with poor intake)",
-              "Factor VII deficiency (inherited or acquired) — PT is the most sensitive test",
-              "Early liver disease; early DIC (disseminated intravascular coagulation)",
-              "High-dose/systemic heparin exposure (printed in Table 96-2 and p1512 text [sic])"
+              "Platelets bind von Willebrand factor (VWF) via glycoprotein (GP) Ib-alpha (adhesion) and fibrinogen via GP IIb/IIIa (aggregation)",
+              "Cell-based model: Initiation (TF–FVIIa activates FIX and FX → small thrombin burst; book table misprints FV here), Amplification (thrombin activates platelets, FV, FVIII, FXI), Propagation (intrinsic tenase FIXa:FVIIIa + prothrombinase FXa:FVa → thrombin burst → FXIIIa cross-links fibrin), Termination (antithrombin, activated protein C/S, TFPI)",
+              "Aging shifts net balance toward thrombosis: fibrinogen rises ~10 mg/dL (0.10 g/L) per decade, VWF rises ~10%–20% per decade, and PAI-1 increases (reducing fibrinolysis), alongside higher D-dimer"
             ]
           },
           {
-            "title": "Normal PT, prolonged aPTT (intrinsic pathway)",
+            "title": "Prolonged PT, normal aPTT (extrinsic pathway, p1512–1513)",
             "items": [
-              "Heparin exposure — subcutaneous heparin for VTE (venous thromboembolism) prophylaxis is the most common cause in hospitalized patients",
-              "Factor VIII (hemophilia A), IX (hemophilia B), XI (hemophilia C), or XII deficiency; von Willebrand disease (up to 1% of general population, mucocutaneous bleeding)",
-              "Factor XI deficiency (hemophilia C) — variable bleeding history, often following surgical procedures",
-              "Lupus anticoagulant — most common acquired inhibitor, causes thrombosis instead of bleeding"
+              "Vitamin K antagonist (VKA) use, dietary vitamin K deficiency (common in hospitalized older adults with poor intake), factor VII deficiency (PT is most sensitive), early liver disease, early disseminated intravascular coagulation (DIC)",
+              "Book error [sic]: p. 1512–1513 list high-dose heparin under isolated prolonged PT and factor IX under PT — heparin prolongs aPTT (or both at high levels), and factor IX is intrinsic (normal PT, prolonged aPTT)"
             ]
           },
           {
-            "title": "Both PT and aPTT prolonged (common or multiple pathways)",
+            "title": "Normal PT, prolonged aPTT (intrinsic pathway, p1512–1513)",
             "items": [
-              "Supratherapeutic VKA anticoagulation or concomitant heparin and VKA bridging (most common causes in older adults)",
-              "End-stage liver disease, DIC, systemic fibrinolytic therapy (eg, tPA), accidental rodenticide (brodifacoum) poisoning",
-              "Inherited disorder of common pathway; deficiency or inhibitor of factors II, V, X, or fibrinogen"
+              "Heparin exposure — subcutaneous heparin for venous thromboembolism (VTE) prophylaxis is the most common cause in hospitalized patients",
+              "Factor VIII (hemophilia A), IX (hemophilia B), XI (hemophilia C), or XII (no bleeding) deficiency; von Willebrand disease (up to 1% of population, mucocutaneous bleeding)",
+              "Factor XI deficiency (hemophilia C): variable bleeding history, often emerging only after surgery; high prevalence in Ashkenazi and Iraqi Jewish populations (6% heterozygotes)",
+              "Lupus anticoagulant: most common acquired inhibitor; prolongs aPTT in vitro but causes thrombosis rather than bleeding"
             ]
           },
           {
-            "title": "Acquired hemophilia A (AHA) red flags (p1512)",
+            "title": "Both PT and aPTT prolonged & acquired hemophilia A (p1512–1513)",
             "items": [
-              "Acquired hemophilia A is caused by immunoglobulin G (IgG) autoantibodies against endogenous factor VIII, with an incidence of about 1.5 cases per million per year. It occurs predominantly in older adults (median age 64 to 78), and up to 50% of patients have no identifiable underlying cause",
-              "Suspect acquired hemophilia A in older adults with acute subcutaneous, gastrointestinal, or muscle bleeding without trauma or a prior bleeding history; mortality exceeds 20% if diagnosis is delayed or missed"
+              "Both prolonged: supratherapeutic VKA or concomitant heparin + VKA bridging (most common in older adults), end-stage liver disease, established DIC, systemic fibrinolysis (tPA), rodenticide (brodifacoum), or common-pathway defects (II, V, X, fibrinogen)",
+              "Acquired hemophilia A (AHA): IgG autoantibodies vs FVIII (~1.5/million/year), median age 64–78, up to 50% idiopathic; suspect with acute spontaneous subcutaneous, GI, or muscle bleeding without trauma or prior bleeding history; mortality >20% if delayed"
             ]
           }
         ],
-        "note": "Table 96-2 prints high-dose heparin in the isolated prolonged-PT row [sic], and p1512 lists factor IX among vitamin K-dependent factors detected by PT [sic — factor IX is intrinsic, giving normal PT and prolonged aPTT per Table 96-2].",
+        "note": "PT tests factors VII, X, V, II, and fibrinogen (Harrison 22e p. 474). In AHA, mixing studies fail to correct after 37 °C incubation; treat with bypassing agents (aPCC, rFVIIa, recombinant porcine FVIII) plus immunosuppression.",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -30336,38 +30222,37 @@
         ]
       },
       {
-        "title": "Drug-induced thrombocytopenia timing, ITP & HIT",
+        "title": "Drug-induced thrombocytopenia timing, primary ITP & HIT",
         "mnemonic": "<24 h = preexisting; 3–10 d = anamnestic; >2 wk = marrow or primary allo",
         "page": "1513–1515",
         "groups": [
           {
             "title": "Drug-induced thrombocytopenia onset (p1514)",
             "items": [
-              "Most common cause of thrombocytopenia in older adults; usually evident within the first week of the causative drug",
-              "Less than 24 hours: immune-mediated thrombocytopenia caused by preexisting alloantibodies or autoantibodies",
-              "3–10 days — immune-mediated: anamnestic response",
-              "More than 2 weeks: non–immune-mediated myelosuppression or immune-mediated primary alloimmunization",
-              "Notable Table 96-4 definite or probable culprits: trimethoprim-sulfamethoxazole (TMP/SMX), vancomycin, piperacillin, meropenem, gentamicin, quinine, furosemide, phenytoin, clopidogrel, glycoprotein (GP) IIb/IIIa inhibitors (abciximab, eptifibatide, tirofiban)"
+              "Most common cause of thrombocytopenia in older adults, usually evident within the first week (normal circulating platelet lifespan is 7–10 days; book prints 'half-life 8–10 days' [sic])",
+              "<24 hours: immune-mediated by preexisting alloantibodies or autoantibodies (e.g., GP IIb/IIIa inhibitors abciximab, eptifibatide, tirofiban)",
+              "3–10 days: immune-mediated anamnestic recall response (abrupt severe isolated drop from prior, often unrecorded sensitization; classic culprits include trimethoprim–sulfamethoxazole [TMP–SMX], quinine, vancomycin, piperacillin, meropenem, gentamicin, phenytoin, furosemide, clopidogrel)",
+              ">2 weeks: nonimmune myelosuppression (gradual, often multi-lineage) or immune-mediated primary alloimmunization (first exposure, median ~21 days)"
             ]
           },
           {
-            "title": "Primary ITP thresholds and initial steroids (p1514)",
+            "title": "Primary ITP thresholds & initial corticosteroids (p1514)",
             "items": [
-              "Immune thrombocytopenia (ITP) is defined by isolated thrombocytopenia with a platelet count below 100 × 10⁹/L and an incidence of 2 to 5 per 100,000 that increases with age. Petechiae, purpura, and epistaxis usually appear when platelets fall below 30 × 10⁹/L, though many patients remain asymptomatic even at 10 to 30 × 10⁹/L",
-              "For newly diagnosed primary immune thrombocytopenia (within 3 months) with a platelet count below 30 × 10⁹/L and no symptoms or only minor mucocutaneous bleeding, first-line treatment is prednisone 0.5 to 2.0 mg/kg per day or dexamethasone 40 mg per day for 4 days",
-              "Bone marrow exam is not routinely required but may be undertaken in selected patients if other unexplained cytopenias are present"
+              "Isolated thrombocytopenia <100 × 10⁹/L (incidence 2–5/100,000, rises with age); petechiae/purpura/epistaxis typically below 30 × 10⁹/L (many asymptomatic at 10–30 × 10⁹/L)",
+              "Workup: CBC, reticulocytes, CMP, peripheral smear (occasional large platelets), HIV and HCV serologies; bone marrow biopsy NOT routine unless other unexplained cytopenias exist",
+              "Newly diagnosed (<3 months) with platelets <30 × 10⁹/L and no or minor mucocutaneous bleeding: prednisone 0.5–2.0 mg/kg/day or dexamethasone 40 mg/day × 4 days; monitor for hypertension, hyperglycemia, insomnia, depression, gastritis, myopathy, osteoporosis"
             ]
           },
           {
-            "title": "HIT and nonimmune pitfalls (pp1513–1515)",
+            "title": "HIT, pseudothrombocytopenia & decreased production (p1513–1515)",
             "items": [
-              "Heparin-induced thrombocytopenia (HIT): antibodies against platelet factor 4 activate platelets and coagulation, raising risk of both arterial and venous thrombosis; evaluate with 4T Score or HIT Expert Probability Score plus serologic and functional assays",
-              "Spurious thrombocytopenia (pseudothrombocytopenia), seen in about 0.1% of adult blood samples, is caused by ethylenediaminetetraacetic acid (EDTA)-induced platelet clumping; check a peripheral smear and repeat the platelet count in citrate",
-              "Antiphospholipid syndrome (Table 96-3) causes increased platelet destruction alongside arterial or venous thrombosis; repeat an initial positive antiphospholipid antibody test after at least 12 weeks to confirm; routine screening in older adults is not recommended (p1516)"
+              "Heparin-induced thrombocytopenia (HIT): anti-PF4/heparin IgG activates platelets → venous (>arterial) thrombosis typically 5–14 days after heparin (<5 d if exposed within ~3 mo); use 4Ts score + PF4 ELISA + serotonin release assay; stop all heparins/LMWH, start non-heparin anticoagulant (e.g., argatroban in severe CKD), avoid warfarin until platelets recover",
+              "Spurious thrombocytopenia (~0.1% of adult samples): EDTA-induced platelet clumping → inspect smear and redraw in citrate",
+              "Decreased production: B12 deficiency (up to 24%) and folate deficiency (up to 10%) in older adults; myelodysplastic syndromes (median age >65, <50 rare)"
             ]
           }
         ],
-        "note": "Table 96-3 also lists nutrient deficiencies—vitamin B12 deficiency in up to 24% and folate deficiency in up to 10% of older adults—and myelodysplastic syndromes (median age at diagnosis over 65 in most studies, with onset earlier than 50 very uncommon) under decreased platelet production (p1513).",
+        "note": "Normal platelet lifespan (7–10 days) explains why day-5 severe isolated thrombocytopenia after TMP–SMX cannot be pure marrow suppression and points to anamnestic immune destruction.",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -30388,38 +30273,37 @@
         ]
       },
       {
-        "title": "VTE risk factors, thrombophilias & chronic VTE",
+        "title": "VTE risk factors, thrombophilias, APS & chronic VTE",
         "mnemonic": "Hospital #1 first VTE; FVL 5% (3–5×), G20210A ~2% (3×), HRT ~3×, Cancer 4–7× (up to 20%)",
         "page": "1515–1517",
         "groups": [
           {
-            "title": "VTE incidence & major clinical risk factors (p1515)",
+            "title": "VTE incidence & major clinical triggers (p1515)",
             "items": [
-              "Annual venous thromboembolism (VTE) incidence is approximately 2 to 3 per 1000 overall, rising to approximately 7 per 1000 in adults older than 70 years",
-              "Recent hospitalization is the most common risk factor in patients presenting with a first VTE; other risks include major orthopedic surgery (elective hip or knee arthroplasty, hip fracture repair), malignancy, acute infection, impaired mobility, heart failure exacerbation, chronic lung disease, central venous catheters, inflammatory bowel disease (IBD), obesity, hormonal therapy, nephrotic syndrome, and prior VTE",
-              "Antiplatelet agents (aspirin, nonsteroidal anti-inflammatory drugs [NSAIDs], clopidogrel, ticagrelor, dipyridamole, cilostazol) plus selective serotonin reuptake inhibitors (SSRIs), nitrates, and calcium channel blockers may impair platelet function (bleeding risk, p1515) — distinct from prothrombotic VTE risks"
+              "Annual VTE incidence ~2–3 per 1,000 overall, rising to ~7 per 1,000 at age >70",
+              "Recent hospitalization is the most common risk factor for a first VTE; other major triggers: hip/knee arthroplasty, hip fracture repair, malignancy, acute infection, immobility, heart failure exacerbation, chronic lung disease, central venous catheter, IBD, obesity, hormonal therapy, nephrotic syndrome, prior VTE",
+              "Antiplatelets (aspirin, NSAIDs, clopidogrel, ticagrelor, dipyridamole, cilostazol) plus SSRIs, nitrates, and calcium channel blockers impair platelet function (bleeding risk, NOT VTE risk); chronic liver and kidney disease also impair platelet function"
             ]
           },
           {
             "title": "Inherited & acquired thrombophilias (p1516)",
             "items": [
-              "Factor V Leiden is the most common inherited thrombophilia (5% of an unselected Caucasian population); the Arg506Gln mutation impairs inactivation by activated protein C, causing a 3- to 5-fold increased risk of venous thromboembolism (with incomplete penetrance)",
-              "Prothrombin G20210A is the second most common inherited thrombophilia (about 2% of an unselected White population), raising prothrombin levels by 30% and conferring a 3-fold increased risk of venous thromboembolism. Inherited protein C, protein S, and antithrombin deficiencies occur in 0.02% to 0.3% of the population",
-              "Antiphospholipid syndrome involves persistent immunoglobulin G (IgG) or immunoglobulin M (IgM) anticardiolipin antibodies, IgG or IgM β2-glycoprotein I antibodies, or lupus anticoagulant, causing arterial or venous thrombosis, thrombocytopenia, pregnancy complications, and valvular disease. Repeat an initial positive antiphospholipid antibody test after at least 12 weeks; routine screening in older adults is not recommended",
-              "Malignancy confers a 4- to 7-fold increased risk of venous thromboembolism and accounts for up to 20% of all venous thromboembolism cases (prothrombotic anticancer therapies include lenalidomide, cisplatin, and L-asparaginase). Postmenopausal hormone replacement therapy increases the risk nearly 3-fold, especially in the first year of use",
-              "Myeloproliferative neoplasms (polycythemia vera, essential thrombocythemia), especially JAK2 (Janus kinase-2) V617F: arterial and venous thrombosis with predilection for splanchnic veins (hepatic, portal, splenic, mesenteric); polycythemia also causes blood hyperviscosity altering venous flow"
+              "Factor V Leiden (5% White, Arg506Gln APC resistance, 3–5× VTE, incomplete penetrance); Prothrombin G20210A (~2% White, +30% prothrombin, 3× VTE); inherited protein C, protein S, and antithrombin deficiencies (0.02%–0.3%)",
+              "Antiphospholipid syndrome (APS): persistent lupus anticoagulant, IgG/IgM anticardiolipin, or IgG/IgM anti-β2GPI confirmed ≥12 weeks apart (no routine screening in older adults); causes arterial/venous thrombosis, thrombocytopenia (~30%; 20–130 × 10⁹/L = 2 pts in 2023 ACR/EULAR), pregnancy morbidity, valvular disease; treat thrombotic APS with VKA (warfarin), NOT DOACs",
+              "Malignancy raises VTE 4–7× (up to 20% of all VTEs; prothrombotic drugs: lenalidomide, cisplatin, L-asparaginase); postmenopausal HRT raises VTE ~3× (highest year 1)",
+              "Myeloproliferative neoplasms (polycythemia vera, essential thrombocythemia), especially JAK2 V617F: arterial, venous, and splanchnic vein (hepatic, portal, splenic, mesenteric) thrombosis; polycythemia also causes blood hyperviscosity altering venous flow"
             ]
           },
           {
-            "title": "Acute presentation & chronic sequelae (pp1516–1517)",
+            "title": "Acute presentation & chronic sequelae (p1516–1517)",
             "items": [
-              "Proximal deep vein thrombosis involves the popliteal, femoral, or iliac veins, whereas distal deep vein thrombosis involves only the calf veins (gastrocnemius, soleal, peroneal, or posterior tibial), accounting for up to 50% of leg deep vein thromboses and possibly causing minimal or no symptoms",
-              "Post-thrombotic syndrome is the most frequent complication of deep vein thrombosis, affecting 20% to 50% of patients at 1 to 2 years after the event, with venous ulcerations in the most severe cases (5% to 10%)",
-              "Chronic thromboembolic pulmonary hypertension occurs after 0.4% to 6.2% of pulmonary embolisms, presenting with chronic dyspnea and fatigue that can progress to right heart failure and death if untreated"
+              "Proximal DVT (popliteal, femoral, iliac) vs distal calf DVT (gastrocnemius, soleal, peroneal, posterior tibial — up to 50% of leg DVTs, often minimal symptoms)",
+              "Post-thrombotic syndrome (PTS): affects 20%–50% at 1–2 years after DVT (venous ulcers in 5%–10%)",
+              "Chronic thromboembolic pulmonary hypertension (CTEPH): occurs after 0.4%–6.2% of PEs → chronic dyspnea/fatigue → right heart failure and death if untreated"
             ]
           }
         ],
-        "note": "Aging itself seemingly shifts hemostasis toward thrombosis: plasma fibrinogen rises approximately 10 mg/dL per decade, von Willebrand factor (VWF) rises approximately 10% to 20% per decade, and plasminogen activator inhibitor-1 (PAI-1) increases (reducing fibrinolysis), alongside higher plasmin-antiplasmin complexes and D-dimer (pp1510–1511).",
+        "note": "Current practice: TRAPS and EULAR 2019 confirm DOACs increase arterial thrombosis compared with warfarin in thrombotic APS (especially triple-positive or prior arterial events).",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -30438,38 +30322,30 @@
         ]
       },
       {
-        "title": "Wells DVT vs Wells PE cutoffs and diagnostic workup",
+        "title": "Wells DVT vs Wells PE cutoffs, age-adjusted D-dimer & imaging",
         "mnemonic": "DVT ≥2 likely (exact 2 = likely); PE >4 likely (exact 4 = unlikely)",
         "page": "1517–1519",
         "groups": [
           {
-            "title": "Wells DVT model (p1517)",
+            "title": "Wells DVT model & diagnostic algorithm (p1517–1518)",
             "items": [
-              "Add 1 point each for 9 items: active cancer (ongoing, within the previous 6 months, or palliative); lower-extremity paralysis, paresis, or recent plaster immobilization; being recently bedridden for more than 3 days or having major surgery within the past 4 weeks; localized deep venous tenderness; entire leg swollen; calf swelling more than 3 cm greater than the asymptomatic leg (measured 10 cm below the tibial tuberosity); greater pitting edema in the symptomatic leg; nonvaricose collateral superficial veins; and a history of deep vein thrombosis",
-              "Subtract 2 points if an alternative diagnosis is as likely as or more likely than deep vein thrombosis",
-              "Two-level cutoff: a total score below 2 means deep vein thrombosis is unlikely, whereas a score of 2 or higher means deep vein thrombosis is likely",
-              "Workup (Figure 96-4, p1518): when deep vein thrombosis is unlikely, check a D-dimer first (a negative result excludes it, while a positive result leads to compression ultrasonography). When deep vein thrombosis is likely, perform compression ultrasonography first; if negative, check D-dimer, and if D-dimer is positive, repeat compression ultrasonography in 1 week, especially if the initial exam was not a whole-leg scan"
+              "+1 point each (9 items): active cancer; leg paralysis/paresis/cast; bedridden >3 d or major surgery within 4 wk (modified Wells: <12 wk); deep venous tenderness; entire leg swollen; calf swelling >3 cm measured 10 cm below tibial tuberosity; asymmetric pitting edema; nonvaricose superficial collaterals; prior DVT. Subtract 2 points if alternative diagnosis at least as likely",
+              "Cutoff: <2 = DVT unlikely; ≥2 = DVT likely (exact 2 = likely)",
+              "Unlikely (<2) → D-dimer (negative excludes; positive → compression ultrasonography [CUS]). Likely (≥2) → CUS first (if negative → D-dimer; if positive → repeat CUS in 1 week, especially after two-point CUS). MR venography if CUS inconclusive/infeasible",
+              "Current practice (ADJUST-DVT, JAMA 2026): age-adjusted D-dimer (age × 10 µg/L at age ≥50, 500 µg/L assay) prospectively validated for DVT with 0% 3-month failures and tripled negative D-dimers at age ≥75 (8.7% → 26.1%)"
             ]
           },
           {
-            "title": "Wells PE model (p1519)",
+            "title": "Wells PE model & imaging selection (p1518–1519)",
             "items": [
-              "Add 3.0 points each for signs or symptoms of deep vein thrombosis, and for an alternative diagnosis being less likely than pulmonary embolism",
-              "Add 1.5 points each for a heart rate above 100 beats per minute, immobilization or surgery in the previous 4 weeks, and a history of deep vein thrombosis or pulmonary embolism",
-              "Add 1.0 point each for hemoptysis and for active cancer",
-              "Two-level cutoff: a total score of 4 or less means pulmonary embolism is unlikely, whereas a score above 4 means pulmonary embolism is likely"
-            ]
-          },
-          {
-            "title": "Age-adjusted D-dimer & PE imaging (p1519)",
-            "items": [
-              "An age-adjusted D-dimer threshold is validated for pulmonary embolism in outpatients aged 50 years or older as age in years multiplied by 10 µg/L (for assays using a 500 µg/L cutoff; this may not generalize to every assay)",
-              "Computed tomographic pulmonary angiography (CTPA) is the primary imaging study unless contraindicated by severe renal insufficiency or contrast allergy, in which case consider a ventilation-perfusion (V/Q) lung scan (best interpreted alongside a normal chest radiograph)",
-              "PESI (Pulmonary Embolism Severity Index) and simplified PESI estimate 30-day PE mortality to guide outpatient vs inpatient care (distinct from Wells probability)"
+              "Wells PE points: DVT signs/symptoms (+3.0), alternative dx less likely (+3.0), HR >100/min (+1.5), immobilization/surgery prev 4 wk (+1.5), prior DVT/PE (+1.5), hemoptysis (+1.0), active cancer (+1.0). Cutoff: ≤4 unlikely, >4 likely (exact 4 = unlikely; O2 saturation NOT scored)",
+              "Age-adjusted D-dimer for PE (age ≥50): age × 10 µg/L (= ng/mL, 500 µg/L assay); unlikely + negative D-dimer excludes PE; positive D-dimer or PE likely requires imaging",
+              "CT pulmonary angiography (CTPA) is primary imaging (detects PE, RV dilation, alternative diagnoses); V/Q scan if severe renal insufficiency or contrast allergy (high+high = 96% PE; low+low = 4%; normal perfusion excludes PE); CXR mainly rules out mimics (Westermark oligemia, Hampton hump)",
+              "PESI / simplified PESI estimate 30-day PE mortality for outpatient suitability (distinct from Wells probability)"
             ]
           }
         ],
-        "note": "D-dimer specificity declines with age, infection, inflammation, malignancy, and surgery (p1517). In ventilation-perfusion scanning, high clinical probability paired with a high-probability scan gives a 96% likelihood of pulmonary embolism, low clinical probability paired with a low-probability scan gives a 4% likelihood, and a normal perfusion scan essentially excludes pulmonary embolism (p1519).",
+        "note": "D-dimer specificity declines with age, infection, inflammation, malignancy, and surgery (p. 1517). Subsegmental PE detection on multidetector CTPA rose without a mortality decline (p. 1519).",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -30481,44 +30357,37 @@
       },
       {
         "title": "VTE anticoagulants, reversal, HAS-BLED & Padua score",
-        "mnemonic": "Lead-in 5 d: Dabigatran, Edoxaban; Warfarin overlap ≥5 d; No lead-in: Apixaban (7 d), Rivaroxaban (21 d); Padua 3-3-3-3, 2, ones (≥4 high)",
+        "mnemonic": "No lead-in: Apix (7 d), Rivarox (21 d); 5–10 d lead-in: Dabig, Edox; Warfarin overlap ≥5 d, no bolus; Padua ≥4 = 32×",
         "page": "1520–1522",
         "groups": [
           {
-            "title": "Acute VTE DOAC dosing & renal limits (p1520)",
+            "title": "Parenteral, warfarin & DOAC VTE regimens (p1520)",
             "items": [
-              "Apixaban (factor Xa inhibitor, no parenteral lead-in): 10 mg twice daily for 7 days, then 5 mg twice daily, with no renal dose adjustment listed in Table 96-7",
-              "Rivaroxaban (factor Xa inhibitor, no parenteral lead-in): 15 mg twice daily for 21 days, then 20 mg daily; avoid if creatinine clearance is below 30 mL/min",
-              "Dabigatran (direct thrombin inhibitor, started after 5 days of parenteral anticoagulation): 150 mg twice daily; avoid if creatinine clearance is below 30 mL/min",
-              "Edoxaban (factor Xa inhibitor, started after 5 days of parenteral anticoagulation): 60 mg daily; reduce to 30 mg daily if creatinine clearance is 15 to 50 mL/min, and avoid if creatinine clearance is below 15 mL/min",
-              "Warfarin: overlap with parenteral unfractionated heparin or low-molecular-weight heparin (LMWH) for at least 5 days and until the international normalized ratio (INR) is above 2.0 for at least 24 hours (target INR 2.0 to 3.0). Intravenous unfractionated heparin begins with a bolus of 80 U/kg followed by 18 U/kg per hour (target anti-Xa 0.35 to 0.7 U/mL)"
+              "IV UFH (preferred in severe renal impairment or need for rapid reversibility): 80 U/kg bolus → 18 U/kg/h, check aPTT/anti-Xa q6h (anti-Xa 0.35–0.7 U/mL [Harrison 0.3–0.7]; 1.5–2.5× aPTT)",
+              "Warfarin: target INR 2.0–3.0; overlap parenteral ≥5 days AND INR >2.0 ≥24 h. Current practice (FDA 2026; CHEST 2022): AVOID routine warfarin loading/bolus doses (raises bleeding without faster protection); resume at usual maintenance dose postoperatively",
+              "Apixaban (no lead-in): 10 mg BID × 7 d → 5 mg BID (extended ≥6 mo: 2.5 mg BID); no renal adjustment on FDA VTE label. Rivaroxaban (no lead-in, with food): 15 mg BID × 21 d → 20 mg daily (extended: 10 mg daily; book avoids CrCl <30; FDA permits ≥15 with close observation <30)",
+              "Dabigatran (after 5–10 d parenteral): 150 mg BID, strictly CrCl >30 mL/min. Edoxaban (after 5–10 d parenteral): 60 mg daily, reduce to 30 mg if CrCl 15–50 mL/min, body weight ≤60 kg, or potent P-gp inhibitor (avoid <15)",
+              "DOACs ≥75 y meta-analysis vs warfarin: lower VTE recurrence (RR 0.55) and lower major bleeding (RR 0.39). Cancer VTE (ASH 2021): DOAC or LMWH over warfarin (LMWH or apixaban in luminal GI/GU cancers)"
             ]
           },
           {
-            "title": "Anticoagulant reversal & thrombolysis limits (pp1520–1522)",
+            "title": "Reversal agents, thrombolysis & duration (p1520–1522)",
             "items": [
-              "Anticoagulant reversal: protamine reverses unfractionated heparin (and partially low-molecular-weight heparin); vitamin K (taking about 24 hours) or 4-factor prothrombin complex concentrates (PCC) for immediate reversal reverses warfarin; idarucizumab reverses dabigatran; andexanet alfa is listed in the book for rivaroxaban and apixaban (U.S. commercial sales discontinued Dec 2025 due to safety concerns)",
-              "Systemic thrombolysis may be warranted for acute pulmonary embolism with hemodynamic compromise (systolic blood pressure below 90 mm Hg or a drop of 40 mm Hg or more from baseline); age older than 75 years is a relative contraindication"
+              "Reversal: protamine (UFH, partial LMWH); 4F-PCC + IV vitamin K 5–10 mg (immediate + sustained warfarin reversal; vitamin K alone ~24 h); idarucizumab (dabigatran)",
+              "Current practice (FDA Dec 22, 2025): Andexxa (andexanet alfa) U.S. commercial sales ended Dec 22, 2025 after ANNEXA-I showed excess thrombosis (14.6% vs 6.9%) and 30-day fatal thrombosis (2.5% vs 0.9%) → use 4F-PCC for life-threatening rivaroxaban/apixaban bleeding",
+              "Systemic PE thrombolysis only for hemodynamic compromise (SBP <90 mm Hg or drop ≥40 mm Hg); age >75 = relative contraindication (PEITHO, ATTRACT). Transient provoked VTE → 3 months; unprovoked recurs ~20% at 2 y / 30% at 8 y (reassess annually)"
             ]
           },
           {
-            "title": "Padua Prediction Score for hospitalized medical patients (p1522)",
+            "title": "HAS-BLED bleeding risk & Padua prophylaxis score (p1521–1522)",
             "items": [
-              "Add 3 points each for 4 items: active malignancy (ongoing treatment or within the previous 6 months), previous deep vein thrombosis or pulmonary embolism, immobilization for at least 3 days, and a known thrombophilic disorder",
-              "Add 2 points for recent surgery and/or trauma",
-              "Add 1 point each for 6 items: age 70 years or older, respiratory and/or cardiac failure, acute ischemic stroke or myocardial infarction, acute infection and/or rheumatologic disease, obesity with body mass index (BMI) greater than 30, and active hormonal treatment",
-              "A total Padua score of 4 points or more defines high venous thromboembolism (VTE) risk, carrying a 32-fold higher VTE incidence than a score below 4. Bleeding cautions that may preclude pharmacologic prophylaxis (use mechanical prophylaxis alone) include active peptic ulcer disease, platelets below 50 k/µL, and age greater than 85"
-            ]
-          },
-          {
-            "title": "HAS-BLED bleeding risk & modifiable factors (pp1521–1522)",
-            "items": [
-              "HAS-BLED score: H for hypertension with systolic blood pressure above 160 mm Hg (1 point); A for abnormal liver or kidney function (1 or 2 points); S for stroke (1 point); B for bleeding (1 point); L for labile international normalized ratio (INR) with time in therapeutic range below 60% (1 point); E for older age above 65 (1 point); and D for antiplatelet or nonsteroidal anti-inflammatory drugs or more than 8 drinks per week (1 or 2 points)",
-              "Use HAS-BLED to target modifiable bleeding risks rather than to withhold anticoagulation (Table 96-9): replace nonsteroidal anti-inflammatory drugs, stop unindicated antiplatelets, control blood pressure, address falls, consider a proton pump inhibitor (PPI) or H2 blocker if prior gastrointestinal bleeding, and consider an anticoagulation clinic or switching to direct oral anticoagulants (DOACs) if time in therapeutic range on a vitamin K antagonist is highly variable"
+              "Major bleeding 3%–5%/y in older vs 1%–2%/y in younger anticoagulated adults. HAS-BLED (H SBP >160; A liver/kidney 1–2; S stroke; B bleed [Hb drop >2 g/dL, book prints 2 g/L sic]; L labile INR TTR <60%; E age >65; D antiplatelet/NSAID or >8 drinks/wk 1–2) guides risk modification (stop unneeded antiplatelet/NSAID, control BP, fall eval, PPI/H2RA, thrombosis clinic/DOAC), NOT withholding therapy",
+              "Padua Score (hospitalized medical patients): ≥4 = high VTE risk (32-fold higher VTE). 3 pts: active cancer, prior VTE, immobility ≥3 d, thrombophilia; 2 pts: surgery/trauma ≤1 mo; 1 pt: age ≥70, HF/resp failure, acute MI/stroke, acute infection/rheum, BMI ≥30 kg/m² (book prints >30), hormones",
+              "Prophylaxis bleeding cautions: active peptic ulcer disease, platelets <50 × 10⁹/L, age >85 → use mechanical prophylaxis (IPC or graduated stockings) alone; combine with drugs in high-risk orthopedic surgery"
             ]
           }
         ],
-        "note": "Anticoagulation duration (p1521): treat for 3 months when venous thromboembolism is provoked by a transient risk factor such as surgery or trauma; unprovoked venous thromboembolism recurs in nearly 20% at 2 years and 30% at 8 years (revisit extended therapy annually). Table 96-8 footnote d prints hemoglobin drop greater than '2 g/L' [sic] (clinically 2 g/dL).",
+        "note": "In Israel, the Padua Prediction Score has been a mandatory Ministry of Health hospital quality measure for nonsurgical inpatients since 2014 (Lavon & Tamir, Sci Rep 2022). Perioperative DOAC holds (PAUSE 2019): 1 d low risk / 2 d high risk for Xa inhibitors (1–4 d dabigatran by CrCl), without routine heparin bridging.",
         "tested": [
           {
             "sitting": "2021-Dec",

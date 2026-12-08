@@ -456,8 +456,8 @@ Fever, rigors or chills, unstable vital signs, or new clear-cut delirium warrant
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bacteriuria, pyuria and fever</strong></p>
 <ul>
 <li>Differs from Hazzard p. 1700: Ham's sets significant pyuria at <strong>10</strong> or more white cells per low-power field, notes that <strong>30%</strong> of asymptomatic older adults have persistent pyuria, and that a urinalysis without pyuria is <strong>99%</strong> predictive of no UTI; Hazzard defines pyuria as 10 or more white cells per high-power field. <span class="hams-cite">(Ham's p. 539)</span></li>
-<li>Only <strong>10%</strong> of fevers in nursing-home residents have a urinary source, so look elsewhere; with a urinary catheter, though, half of febrile patients have bacteraemia with the urine organism. <span class="hams-cite">(Ham's p. 540)</span></li>
-<li>In almost <strong>12,000</strong> hospitalised patients with bacteriuria, those with altered mental status but no signs of infection had bacteraemia in <strong>0.7%</strong>, and even with haemodynamic instability or leukocytosis it stayed at or below <strong>2%</strong>: withholding antibiotics in bacteriuria without systemic or local signs is low risk. <span class="hams-cite">(Ham's p. 540)</span></li>
+<li>Only <strong>10%</strong> of fevers in nursing-home residents have a urinary source, so look elsewhere; with a urinary catheter, though, half of febrile patients have bacteremia with the urine organism. <span class="hams-cite">(Ham's p. 540)</span></li>
+<li>In almost <strong>12,000</strong> hospitalized patients with bacteriuria, those with altered mental status but no signs of infection had bacteremia in <strong>0.7%</strong>, and even with hemodynamic instability or leukocytosis it stayed at or below <strong>2%</strong>: withholding antibiotics in bacteriuria without systemic or local signs is low risk. <span class="hams-cite">(Ham's p. 540)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treating urinary infection</strong></p>
 <ul>
