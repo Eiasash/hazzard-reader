@@ -22779,13 +22779,13 @@
     "page": 102
   },
   {
-    "id": "ch99-study-recall-1",
+    "id": "ch99-study-recall-16",
     "chapter": "99",
     "front": "What share of older adults with diabetes have type 2 diabetes, and how does diabetes affect mortality and amputation risk in late life?",
     "back": "Approximately 90% of older adults with diabetes have type 2 diabetes (p1560); diabetes roughly doubles age-matched all-cause mortality (with over 70% of diabetes-attributed deaths at age ≥70) and raises lower-extremity amputation risk about 10-fold (pp1562–1563).",
     "questionIds": [],
     "recallKeys": [
-      "99s:recall-1"
+      "99s:recall-16"
     ],
     "fromRecall": true,
     "anchor": "p1560",
@@ -22974,26 +22974,26 @@
     "page": 1585
   },
   {
-    "id": "ch76-study-recall-1",
+    "id": "ch76-study-recall-16",
     "chapter": "76",
     "front": "How does heart failure prevalence change with age after 40, and how does the sex distribution of hospitalizations shift after age 65?",
     "back": "Prevalence doubles each decade after age 40 and exceeds 10% in both men and women older than 80 years; whereas most patients younger than 65 are men, women comprise more than half of heart failure hospitalizations after age 65 (p1166).",
     "questionIds": [],
     "recallKeys": [
-      "76s:recall-1"
+      "76s:recall-16"
     ],
     "fromRecall": true,
     "anchor": "p1166",
     "page": 1166
   },
   {
-    "id": "ch76-study-recall-2",
+    "id": "ch76-study-recall-17",
     "chapter": "76",
     "front": "Why are heart failure incidence and prevalence rising despite falling coronary and stroke mortality, and what Doppler filling pattern signals advanced disease rather than normal aging?",
     "back": "Improved survival after MI, stroke (a 60% decline in stroke mortality), renal disease, cancer, and infections—alongside population aging, obesity, and diabetes—expands the pool living long enough to develop HF (pp1165–1166). A restrictive Doppler pattern (tall narrow E-wave with rapid deceleration and a small A-wave below 50% of E-wave amplitude) indicates markedly elevated diastolic pressure, poor prognosis, and advanced cardiac disease rather than aging alone (pp1169–1170).",
     "questionIds": [],
     "recallKeys": [
-      "76s:recall-2"
+      "76s:recall-17"
     ],
     "fromRecall": true,
     "anchor": "p1165",
@@ -23559,13 +23559,13 @@
     "page": 113
   },
   {
-    "id": "ch17-study-1",
+    "id": "ch17-study-16",
     "chapter": "17",
     "front": "How do community-based long-term services and supports (LTSS) differ from home-based medical care (HBMC), and what proportion of care-dependent older people in Israel are cared for at home?",
     "back": "Most older adults who develop disability prefer remaining in the community—in Israel, 95% of care-dependent older people are cared for at home (OECD average ~70%; State Comptroller, June 2026). Community-based LTSS covers non-physician nursing, personal care, and social services maintaining community living, whereas HBMC involves direct care by a physician or advanced practice provider (nurse practitioner or physician assistant) (p237–p238).",
     "questionIds": [],
     "recallKeys": [
-      "17s:1"
+      "17s:16"
     ],
     "fromRecall": true,
     "anchor": "p237",
