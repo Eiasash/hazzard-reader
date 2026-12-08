@@ -19548,22 +19548,22 @@
               "2. P — Assessing the patient’s Perception: ask what the patient and family understand about the medical condition; correct misperceptions",
               "3. I — Obtaining the patient’s Invitation: ask how much and what kind of information they want or do not want",
               "4. K — Giving Knowledge and information: start with a warning statement that bad news is coming; share succinctly in lay language; allow time to absorb",
-              "5. E — Addressing the patient’s Emotions with empathic responses: acknowledge and validate the patient and family’s emotional response",
+              "5. E — Addressing the patient’s Emotions with empathic responses (written Empathy in some texts, e.g., Hazzard p. 1264 & Harrison 22e p. 77): acknowledge and validate the patient and family’s emotional response",
               "6. S — Strategy and Summary: summarize the conversation, answer questions, and develop a clear plan for what comes next"
             ]
           },
           {
             "title": "Dementia disclosure evidence & limits (p1101–1102)",
             "items": [
-              "In a systematic review of 23 articles with more than 9000 participants, 91% of cognitively intact people and 85% of cognitively impaired people wanted to know if they had dementia (p1101)",
+              "In a systematic review of 23 articles with more than 9,000 participants, 91% of cognitively intact people and 85% of cognitively impaired people wanted to know if they had dementia (p1101)",
               "A second study found no increases in rates of depression or anxiety after learning of a dementia diagnosis (p1101)",
-              "Patients have the right to decline information (eg, cultural norms such as familismo); giving diagnostic information without permission is not ethically justifiable and could cause harm (p1101)",
+              "Patients have the right to decline information (e.g., cultural norms such as familismo); giving diagnostic information without permission is not ethically justifiable and could cause harm (p1101)",
               "Mild dementia with decisional capacity: appropriate to offer the diagnosis; advanced dementia: avoid repeatedly re-disclosing if it causes repeated emotional distress without full understanding (p1101–1102)"
             ]
           }
         ],
-        "note": "When family requests nondisclosure (eg, familismo or fear of harm), explore the family’s reasons first, then use SPIKES to ask the patient directly what information they want (p1101).",
-        "source": "Hazzard 8e, Table 72-3 and text, p1101–1102",
+        "note": "When family requests nondisclosure (e.g., familismo or fear of harm), explore the family’s reasons first, then use SPIKES privately (with a professional interpreter if needed) to ask the patient directly what information they want (p1101).",
+        "source": "Hazzard 8e, Table 72-3 and text, pp. 1101–1102; Ch. 81, p. 1264; Harrison 22e, p. 77",
         "tested": [
           {
             "sitting": "2024-May",
@@ -19584,7 +19584,7 @@
         "page": "1097–1099, 1102–1103",
         "groups": [
           {
-            "title": "VA CASES five-step approach & Jonsen four-box method (p1098–1099)",
+            "title": "Veterans Administration (VA) CASES five-step approach & Jonsen four-box method (p1098–1099)",
             "items": [
               "1. C — Clarify: determine whether the concern is an ethical conflict in values between stakeholders rather than purely legal",
               "2. A — Assemble relevant information (analogous to Jonsen et al. four-box method: medical condition, preferences, quality of life, contextual features): medical facts, patient preferences and interests, other parties’ preferences and interests, ethics knowledge (codes and guidelines, literature, precedent cases, institutional policy and law, outside experts), and stakeholders to interview",
@@ -19596,16 +19596,16 @@
           {
             "title": "Capacity, surrogates & common chronic-illness decisions (p1097–1099, 1102–1103)",
             "items": [
-              "Capacitated refusal: patients with decision-specific capacity may decline recommended care (eg, sub-acute rehab) even when team or family disagrees; explore home supports to promote safety (p1097, 1099)",
+              "Capacitated refusal: patients with decision-specific capacity may decline recommended care (e.g., subacute rehabilitation, surgery, dialysis, feeding tube) even when team or family disagrees; explore home supports to promote safety, and assess during a lucid period when cognition fluctuates (p1097, 1099; Harrison 22e, p. 71)",
               "Substituted judgment (takes precedence when wishes are known): surrogate acts as if ‘standing in the patient’s shoes’ using prior conversations, values, or directives (p1102–1103)",
               "Best interest (when explicit wishes are unknown): surrogate, guided by the primary team, objectively weighs risks, potential benefits, and treatment burdens (p1102)",
-              "Feeding tubes, antibiotics, and dialysis (p1103): the American Geriatrics Society and Choosing Wisely argue against feeding tubes in advanced dementia, though appropriateness in other settings is less clear. Antibiotics carry risks of resistant organisms and C. difficile infection and were linked to increased discomfort in one prospective study of pneumonia in advanced dementia, whereas opioids and antipyretics relieve pain, fever, and dyspnea. Starting dialysis at age over 85 with poor functional status and multimorbidity may not extend life",
-              "Withholding vs withdrawing: ethically equivalent in US clinical ethics, though withdrawing life-prolonging measures may be psychologically harder for decision-makers (p1103)"
+              "Feeding tubes, antibiotics, and dialysis (p1103; Ch. 83, p. 1296): American Geriatrics Society (AGS) and Choosing Wisely argue against feeding tubes in advanced dementia, though appropriateness in other settings is less clear. Antibiotics carry risks of resistant organisms and Clostridioides difficile infection and were linked to increased discomfort in one prospective study of pneumonia in advanced dementia, whereas opioids and antipyretics relieve pain, fever, and dyspnea. Starting dialysis at age over 85 with poor function and multimorbidity may not extend life; before honoring a request to stop dialysis, screen for depression and remediable burdens",
+              "Withholding vs withdrawing: ethically equivalent in United States clinical ethics, though withdrawing life-prolonging measures may be psychologically harder; in Israel, Dying Patient Law §21 prohibits stopping continuous life-sustaining treatment when stopping could cause death (p1103)"
             ]
           }
         ],
-        "note": "Avoid using the term ‘futile’ in routine conversations with patients or families (the term is used by health care professionals but not by lay people; separately, quantitative and qualitative futility are hard to predict and risk projecting clinicians’ own quality-of-life standards); instead clarify what ‘do everything’ means and what Matters to the patient (Age-Friendly Health Systems 4Ms framework) (p1103).",
-        "source": "Hazzard 8e, Table 72-1 and text, p1097–1099, 1102–1103",
+        "note": "Avoid using the term ‘futile’ in routine conversations with patients or families (professional jargon, poorly predicted survival, risks projecting clinicians’ quality-of-life standards); instead clarify what ‘do everything’ means and what Matters to the patient (Age-Friendly Health Systems 4Ms framework) (p1103).",
+        "source": "Hazzard 8e, Table 72-1 and text, pp. 1097–1099, 1102–1103; Ch. 83, pp. 1294, 1296–1297",
         "revisionGroup": "Recognizing ethical conflict",
         "revisionRepeats": [
           "2.5"
@@ -19622,7 +19622,7 @@
               "Coined by Jameton (1984): occurs when someone or something prevents clinicians from doing what they believe is right, forcing them to act contrary to core values (providing care they believe is morally wrong)",
               "Studied most in nursing but documented across numerous health care professions and leaders; different team members may feel distress from different aspects of the same case (p1100)",
               "Moral residue & crescendo effect: one theory holds that distress does not return to baseline after an episode; repeated cases raise the baseline and can lead to burnout, resignation, or leaving the profession (p1100)",
-              "Three-level impacts (Figure 72-1, p1101): for the patient, lack of advocacy and avoiding the patient lead to increased discomfort and suffering. For the clinician, suffering leads to resignation, burnout, or leaving professional practice. For the organization, high clinician turnover leads to difficulty recruiting, while decreased quality of care and low patient satisfaction affect reputation and accreditation"
+              "Three-level impacts (p1101): for the patient, lack of advocacy and avoiding the patient lead to increased discomfort and suffering. For the clinician, suffering leads to resignation, burnout, or leaving professional practice. For the organization, high clinician turnover leads to difficulty recruiting, while decreased quality of care and low patient satisfaction affect reputation and accreditation"
             ]
           },
           {
@@ -19630,13 +19630,13 @@
             "items": [
               "Clinical situations: unnecessary or futile treatment, prolonging dying via aggressive treatment, inadequate informed consent, inadequate pain relief, false hope, lack of truth-telling, disregard for patient wishes, conflicting duties, hastening dying, inappropriate resource use",
               "Internal constraints: perceived powerlessness, self-doubt, lack of assertiveness, inability to identify ethical issues, lack of understanding full situation, lack of knowledge of alternative plans, increased moral sensitivity, socialization to follow others",
-              "External constraints: inadequate team communication, differing inter- (RN to MD) or intraprofessional perspectives, inadequate staffing and turnover, lack of administrative support, conflicting policies and priorities, hierarchies, nurses excluded from decision-making, cost and insurance pressures, fear of litigation, tolerance of disruptive or abusive behavior",
+              "External constraints: inadequate team communication, differing interprofessional (registered nurse to physician) or intraprofessional perspectives, inadequate staffing and turnover, lack of administrative support, conflicting policies and priorities, hierarchies, nurses excluded from decision-making, cost and insurance pressures, fear of litigation, tolerance of disruptive or abusive behavior",
               "Responses: team discussion of each member’s sources of distress, building moral resilience, and escalating organizational root causes to management (p1100)"
             ]
           }
         ],
         "note": "Familiarity with a structured ethics framework such as CASES may help clinicians resolve dilemmas, honor patient preferences, and reduce their own stress (p1098).",
-        "source": "Hazzard 8e, Table 72-2, Figure 72-1, and text, p1097–1101",
+        "source": "Hazzard 8e, Table 72-2, Figure 72-1, and text, pp. 1097–1101",
         "revisionGroup": "Safety, systems & key clinical caveats"
       },
       {
@@ -19645,25 +19645,26 @@
         "page": "1098, 1104–1106",
         "groups": [
           {
-            "title": "Definitions & legal status (p1104–1106)",
+            "title": "Definitions & legal status (p1104–1106; Harrison 22e, pp. 89–90)",
             "items": [
-              "Palliative sedation (legal in US): last-resort intentional lowering of consciousness for intractable, intolerable symptoms (eg, agitated delirium, dyspnea, pain, nausea and vomiting, urinary retention from clots, GI pain, uncontrolled bleeding, myoclonus) in terminally ill comfort-focused patients; proportional sedation lowers consciousness only as much as needed",
-              "VSED (legal in US): competent, capacitated person voluntarily stops eating and drinking because unacceptable suffering persists near the end of life; SED by AD in dementia (‘precedent autonomy’) is debated vs AMDA advocacy for comfort feeding as tolerated (p1104–1105)",
-              "Physician aid in dying (PAD; legal in some US states and the District of Columbia, as well as Canada, Belgium, the Netherlands, and Luxembourg): a physician provides the means or information and a terminally ill, capacitated adult state resident self-administers lethal medication. Under Oregon- and Washington-style laws, the patient must make 2 verbal requests and 1 written request, and 2 attending physicians must verify that the patient is terminally ill with intact decisional capacity; approximately one-third of patients who obtain the medication do not use it (p1104, 1106)",
-              "Euthanasia (NOT legal in US; legal in Belgium, Netherlands, Luxembourg under specific procedures): another person (eg, clinician) intentionally administers a lethal agent to end life (p1104, 1106)"
+              "Palliative sedation (legal in United States): last-resort intentional lowering of consciousness for intractable, intolerable symptoms (e.g., agitated delirium, dyspnea, pain, nausea and vomiting, urinary retention from clots, gastrointestinal pain, uncontrolled bleeding, myoclonus) in terminally ill comfort-focused patients; proportional sedation lowers consciousness only as much as needed",
+              "Voluntary stopping of eating and drinking (VSED; legal in United States): competent, capacitated person voluntarily stops eating and drinking because unacceptable suffering persists near the end of life; stopping eating and drinking by advance directive (SED by AD) in dementia (‘precedent autonomy’) is debated vs AMDA (The Society for Post-Acute and Long-Term Care Medicine) advocacy for comfort feeding as tolerated (p1104–1105)",
+              "Physician aid in dying (PAD; physician-assisted suicide [PAS]): physician provides means or information and a capacitated patient self-administers lethal medication. Under Oregon- and Washington-style United States laws, terminally ill adult state residents make 2 verbal and 1 written requests verified by 2 attending physicians; roughly one-third who obtain medication do not use it. Legal in 10 United States states plus District of Columbia (Harrison 22e, p. 90; Delaware enacted 2025) and several countries; illegal in Israel (Dying Patient Law §20)",
+              "Euthanasia (illegal in United States and Israel [Dying Patient Law §19]): another person (e.g., clinician) intentionally administers a lethal agent to end life. Legal under defined procedures in Belgium, the Netherlands, Luxembourg, Canada (expanded to nonterminal chronic illness in 2021), Colombia, Spain (2021), Western Australia, and New Zealand (Portugal enacted legislation in 2023 that has not entered into force after Constitutional Court Ruling 307/2025 invalidated core provisions) (Harrison 22e, Table 13-8, pp. 89–90; Hazzard p. 1106 text omitted Luxembourg and newer countries)"
             ]
           },
           {
-            "title": "AAHPM 2014 palliative sedation criteria & AMA safeguards (p1105–1106)",
+            "title": "AAHPM 2014 & EAPC 2024 palliative sedation criteria and AMA safeguards (p1105–1106)",
             "items": [
-              "(1) Careful interdisciplinary evaluation and treatment first; (2) non-sedating palliative treatments failed or are very likely to fail; (3) not expected to shorten time to death; (4) used only for actual or expected duration of symptoms (respite sedation may be an alternative)",
+              "American Academy of Hospice and Palliative Medicine (AAHPM) 2014 criteria: (1) careful interdisciplinary evaluation and treatment first; (2) non-sedating palliative treatments failed or are very likely to fail; (3) not expected to shorten time to death; (4) used only for actual or expected duration of symptoms (respite sedation may be an alternative)",
+              "Current practice (EAPC 2024 revised framework): formally embeds proportionality, recommends titrated sedatives (Step 1 subcutaneous or intravenous midazolam; lorazepam alternative; Step 3 propofol) rather than opioids for sedation, sets no rigid remaining life-expectancy cutoff, and separates hydration decisions",
               "Existential, psychological, or spiritual distress without physical symptoms remains controversial and requires interdisciplinary mental health and spiritual care input (p1105)",
-              "AMA (American Medical Association) medical-record distinction: repeated or titrated doses and continuous infusions suggest palliative sedation, whereas one large or rapidly accelerating dose out of proportion to suffering may reflect intent to hasten death (p1106)"
+              "American Medical Association (AMA) medical-record distinction: repeated or titrated doses and continuous infusions suggest palliative sedation, whereas one large or rapidly accelerating dose out of proportion to suffering may reflect intent to hasten death (p1106)"
             ]
           }
         ],
-        "note": "Even where physician aid in dying is illegal or clinicians cannot participate, a patient raising the topic is an opportunity to discuss sources of unbearable suffering and fears about dying (p1097, 1106). In the Netherlands from 2013 to 2019, nonterminal multiple geriatric conditions accounted for 4% of euthanasia and physician-assisted suicide cases (p1106).",
-        "source": "Hazzard 8e, Table 72-4 and text, p1098, 1104–1106",
+        "note": "Even where PAD is illegal or clinicians cannot participate, a patient raising the topic is an opportunity to discuss sources of unbearable suffering and fears about dying (p1098, 1106). In the Netherlands from 2013 to 2019, nonterminal multiple geriatric conditions accounted for 4% of euthanasia and PAS cases (p1106).",
+        "source": "Hazzard 8e, Table 72-4 and text, pp. 1098, 1104–1106; Harrison 22e, Table 13-8, pp. 84, 89–90; EAPC 2024",
         "revisionGroup": "Disclosure & end-of-life care"
       },
       {
@@ -19674,29 +19675,29 @@
           {
             "title": "Driving & firearm safety in dementia (p1106–1108)",
             "items": [
-              "Driving: weigh patient safety, public safety, and confidentiality. Mandatory physician reporting exists in 6 US states (California, Delaware, Nevada, New Jersey, Oregon, and Pennsylvania); in states without mandatory reporting, obtain a release of information to avoid a breach of confidentiality (p1106–1107)",
-              "Firearms in dementia: 60% of people with dementia have firearms at home, and only 17% of families store them unloaded and locked. A permit to buy a firearm is required in 10 states and the District of Columbia, and 17 US states have ‘red flag’ extreme risk protection order (ERPO) laws (p1107)",
-              "5 Ls (Table 72-6, p1108): Loaded? Locked (separate from ammo)? Little children present? Feeling Low (suicide risk)? Learned (knows how to use/dementia present)? Include the person with dementia when mild; as severity increases, involve family members only"
+              "Driving: weigh patient safety, public safety, and confidentiality; document functional risk, written counseling letter, and referrals. In the United States at publication, 6 states (California, Delaware, Nevada, New Jersey, Oregon, and Pennsylvania) had mandatory physician reporting to the Department of Motor Vehicles (DMV); elsewhere obtain a release of information to avoid breaching confidentiality (p1106–1107)",
+              "Firearms in dementia: in a United States regional clinic estimate cited by the chapter (not universal worldwide), 60% of people with dementia had firearms at home and 17% of families stored them unloaded and locked; at publication, 10 United States states plus District of Columbia required purchase permits and 17 states had ‘red flag’ extreme risk protection order (ERPO) laws (since expanded to 21 states plus District of Columbia) (p1107)",
+              "5 Ls (p1108): Loaded? Locked (separate from ammunition)? Little children present? Feeling Low (suicide risk, e.g., PHQ-2)? Learned (knows how to use / dementia present)? Include the person with dementia when mild; as severity increases, involve family members only and plan safe storage or firearm sunset/removal"
             ]
           },
           {
-            "title": "Sexual consent & long-term care ethics (p1108–1109)",
+            "title": "Sexual consent & long-term care ethics (p1108–1109; Ch. 37, p. 549)",
             "items": [
-              "Person with dementia (PWD): familiar with partner and relationship; can name acceptable sexual activity (standard varies by act); can say ‘no’ or physically stop unwanted activity; can articulate reaction if it ends; consistent with prior beliefs",
-              "Facility steps: enlist proposed partner (assess cognition, awareness of wishes, coercion or undue influence), address family and surrogate and staff concerns, and plan for physical and cardiovascular safety and privacy (Table 72-8, p1109)"
+              "Sexual consent capacity is partner-, act-, and time-specific, and there are NO surrogate decision-makers for sexual relations (Ch. 37, p. 549). Person with dementia (PWD) criteria: familiar with partner and relationship (no mistaken identity); can name acceptable sexual activity (standard varies by act); can say ‘no’ or physically stop unwanted activity; can articulate reaction if it ends; consistent with prior beliefs",
+              "Facility steps: enlist proposed partner (assess cognition, awareness of wishes, coercion or undue influence), address family/surrogate and staff concerns, plan for physical and cardiovascular safety and privacy, and offer nonsexual intimacy (holding hands, touching, massage) when dementia-related confusion occurs (p1109; Ch. 37, p. 549)"
             ]
           },
           {
-            "title": "Resource allocation & ageism under scarcity (p1097, 1109–1110)",
+            "title": "Resource allocation & ageism under scarcity (p1098, 1109–1110)",
             "items": [
-              "Under scarcity (‘space, staff, stuff’), justice outweighs autonomy, though autonomy and unpressured advance care planning still matter",
-              "Interdisciplinary triage committees removed from clinical care—NOT front-line clinicians—should apply state crisis standards fairly with retrospective review",
-              "Reject age cutoffs, long-term predicted life expectancy (penalizes shorter life expectancy from social determinants of health), ‘life-years saved’ (class-based), and ‘fair innings’; note MSOFA (Modified Sequential Organ Failure Assessment) is non-age-based while 4C mortality score weights age heavily; rare ties after physiological scores may use non-age tools such as the Clinical Frailty Scale (p1110)"
+              "Under scarcity (‘space, staff, stuff’), distributive justice outweighs autonomy, though autonomy and unpressured advance care planning still matter",
+              "Interdisciplinary triage committees removed from clinical care—NOT front-line clinicians—should apply transparent crisis standards fairly with retrospective review",
+              "Reject age cutoffs, long-term predicted life expectancy (penalizes shorter life expectancy from social determinants of health), ‘life-years saved’ (class-based), and ‘fair innings’; note Modified Sequential Organ Failure Assessment (MSOFA) is non-age-based while 4C mortality score weights age heavily; rare ties after physiological scores may use non-age tools such as the Clinical Frailty Scale (p1110)"
             ]
           }
         ],
-        "note": "In Israel, physician reporting of medically unsafe drivers follows §12ב of the Traffic Ordinance and MoH Circular 6/2023 rather than US state DMV rules (see Israeli context on the Study page).",
-        "source": "Hazzard 8e, Tables 72-5, 72-6, 72-7, 72-8 and text, p1098, 1106–1110",
+        "note": "In Israel, physician reporting of medically unsafe drivers follows section 12ב of the Traffic Ordinance and Ministry of Health (MoH) Circular 6/2023 (age 16 and older; overrides confidentiality) rather than United States state DMV rules.",
+        "source": "Hazzard 8e, Tables 72-5 to 72-8 and text, pp. 1098, 1106–1110; Ch. 37, p. 549",
         "revisionGroup": "Safety, systems & key clinical caveats"
       },
       {
@@ -19706,8 +19707,8 @@
           {
             "title": "Three triage criteria & soft-utilitarian priority (pp. 1372–1374)",
             "items": [
-              "Invoked ONLY in an overwhelming emergency when ICU and ventilator demand far exceeds supply; otherwise usual care pathways apply",
-              "Primary criteria: (1) Premorbid functional ability (basic ADLs in community—eating, dressing, bathing, transferring, toileting, mobility; Figure 1 flags chair-bound or bedridden, marked impairment in basic ADLs, or long-term nursing/skilled nursing admission) and (2) Comorbidities (Figure 1 flags severe comorbidity—heart failure, chronic renal failure, chronic lung disease, diabetes; advanced malignancy; advanced dementia or long-term cognitively frail unit admission)",
+              "Invoked ONLY in an overwhelming emergency when intensive care unit (ICU) and ventilator demand far exceeds supply; otherwise usual care pathways apply",
+              "Primary criteria: (1) Premorbid functional ability (basic activities of daily living [ADLs] in community—eating, dressing, bathing, transferring, toileting, mobility; Figure 1 flags chair-bound or bedridden, marked impairment in basic ADLs, or long-term nursing/skilled nursing admission) and (2) Comorbidities (Figure 1 flags severe comorbidity—heart failure, chronic renal failure, chronic lung disease, diabetes; advanced malignancy; advanced dementia or long-term cognitively frail unit admission)",
               "Age rule: chronological age alone is explicitly rejected as a sole criterion; ‘biological age’ serves only as an advisory consideration when distinguishing between candidates with equal function and comorbidity (Figure 1 notes borderline cases and the very old, age 85 years or older)",
               "Soft utilitarian priority order: (1) severely affected patients likely to die without ventilation but with good prognosis if ventilated; (2) patients with significant survival chance without treatment whose survival rises significantly with treatment; NOT offered ICU or ventilation: (3) less affected patients with good prognosis without ICU, and (4) seriously affected patients with poor prognosis even when treated (receive active palliative care)"
             ]
@@ -19748,10 +19749,10 @@
             ]
           },
           {
-            "title": "חזקת הרצון לחיות ובירור רצון בחסר כשרות (סעיפים 4–5, 9, 34, 39, 42, 57)",
+            "title": "חזקת הרצון לחיות ובירור רצון בחסר כשרות (סעיפים 4–5, 9, 34–36, 39, 42, 57)",
             "items": [
               "חזקת הרצון לחיות (סעיף 4): חזקה שאדם רוצה להוסיף לחיות אלא אם הוכח אחרת; אם לא הוכח מעבר לכל ספק סביר — נוטים לטובת המשך החיים",
-              "הוצאה מחזקה בחסר כשרות מגיל 17 (סעיף 5(ב)): (1) הנחיות רפואיות מקדימות בתוקף (תוקף 5 שנים, ניתנות להארכה לתקופות נוספות של עד 5 שנים כל אחת, סעיף 34), (2) החלטת מיופה כוח לפי החוק (תוקף עד 5 שנים, סעיף 39), (3) החלטת ועדה מוסדית או ארצית",
+              "הוצאה מחזקה בחסר כשרות מגיל 17 (סעיף 5(ב)): (1) הנחיות רפואיות מקדימות בתוקף (תוקף 5 שנים, ניתנות להארכה לתקופות נוספות של עד 5 שנים כל אחת, סעיף 34; אי־מתן הנחיות ניטרלי, סעיף 36), (2) החלטת מיופה כוח לפי החוק (תוקף עד 5 שנים, סעיף 39), (3) החלטת ועדה מוסדית או ארצית",
               "בהיעדרם (סעיף 5(ג)): החלטת הרופא האחראי בהתחשב (1) בהצהרה מפורשת של ״אדם קרוב״ (קרבה משפחתית/רגשית ומסירות + היכרות טובה על יסוד קשר רצוף ומתמשך, סעיף 3) שהחולה אינו רוצה להוסיף לחיות; ובהיעדר הצהרה — (2) בעמדת אפוטרופוס שהוא אדם קרוב; סעיף 57 קובע שאפוטרופוס ממונה או מקבל החלטות זמני לפי חוק זכויות החולה אינם מוסמכים לייצג בענייני חוק זה למעט הסייגים המנויים בחוק",
               "בסתירה בין הנחיות מקדימות לייפוי כוח ללא הוראה אחרת (סעיף 42(ג)): ההנחיה המקדימה עדיפה, ואם ייפוי הכוח ניתן תקופה משמעותית לאחריה — הוועדה המוסדית מכריעה"
             ]
@@ -19763,12 +19764,12 @@
               "חסר כשרות עם סבל משמעותי שנקבע רצונו להימנע מהארכת חיים — נוטה למות (סעיף 16): נמנעים מטיפול הקשור למחלה חשוכת המרפא (כולל החייאה, הנשמה, דיאליזה, כימותרפיה והקרנות), אך אין להימנע מ״טיפול נלווה״ (טיפולים שגרתיים למחלות רקע/בו־זמניות, טיפול מקל, מזון ונוזלים אף מלאכותית)",
               "חסר כשרות בשלב סופי עם סבל משמעותי (סעיף 17): נמנעים מכל טיפול לרבות טיפול נלווה, אך אין להימנע ממתן נוזלים (אף מלאכותית) אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק",
               "מצב חירום רפואי (סעיף 18): בחולה הנוטה למות חלים כללי הטיפול הדחוף (סעיף 15(3) לחוק זכויות החולה) אלא אם ידוע שנקבע רצונו להימנע; בשלב הסופי הכלל מתהפך — מותר להימנע מטיפול מציל חיים אלא אם ידוע שנקבע רצונו לקבלו",
-              "פעולות אסורות ומותרות (סעיפים 19–21, 23): אסורה המתה במעשה (19), אסור סיוע להתאבדות (20), ואסורה הפסקת טיפול רפואי רציף העלולה להביא למוות (כגון ניתוק מהנשמה רציפה או הפסקת קיצוב במטופל תלוי־קוצב, סעיף 21); מותר להימנע מחידוש טיפול מחזורי (כגון דיאליזה) או מטיפול רציף שנפסק שלא במכוון (סעיף 21), וניתן לנטרל מתן שוקים עתידיים של ICD לפי רצון החולה תוך השארת קיצוב פעיל; חובה לתת טיפול מקל לכאב ולסבל אף אם כרוך בסיכון סביר לחיים (סעיף 23)"
+              "פעולות אסורות ומותרות (סעיפים 19–21, 23): אסורה המתה במעשה (19), אסור סיוע להתאבדות (20), ואסורה הפסקת טיפול רפואי רציף העלולה להביא למוות (כגון ניתוק מהנשמה רציפה או הפסקת קיצוב במטופל תלוי־קוצב, סעיף 21); מותר להימנע מחידוש טיפול מחזורי (כגון דיאליזה) או מטיפול רציף שנפסק שלא במכוון (סעיף 21), וניתן לנטרל מתן שוקים עתידיים של דפיברילטור מושתל (ICD) לפי רצון החולה תוך השארת קיצוב פעיל; חובה לתת טיפול מקל לכאב ולסבל אף אם כרוך בסיכון סביר לחיים (סעיף 23)"
             ]
           }
         ],
         "note": "השווה ל־Hazzard 8e (עמ׳ 1103): באתיקה הקלינית בארה״ב הימנעות והפסקת טיפול שקולות מוסרית, בעוד שבישראל סעיף 21 לחוק החולה הנוטה למות אוסר הפסקת טיפול רפואי רציף העלולה להביא למוות.",
-        "source": "חוק החולה הנוטה למות, התשס״ו-2005 (נוסח עדכני 2024) והר״י (כיבוי דפיברילטור מושתל, 2020) — not from Hazzard",
+        "source": "חוק החולה הנוטה למות, התשס״ו-2005 (נוסח עדכני 2024) והר״י (כיבוי דפיברילטור מושתל, יולי 2020) — not from Hazzard",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -19814,17 +19815,17 @@
           {
             "title": "ייפוי כוח מתמשך, ייפוי כוח רפואי והפעלה דחופה בביה״ח (סעיפים 32א–32כא והנחיית 7.8.2023)",
             "items": [
-              "ייפוי כוח מתמשך (סעיפים 32ב, 32יד, 32יז, 32יט–32כ): בגיר כשיר ממנה מיופה כוח (אישי/רפואי/רכוש) בפני עו״ד שעבר הכשרה; הפקדה אצל האפוטרופוס הכללי היא תנאי מוקדם לכניסה לתוקף; כניסתו לתוקף כשחדל ״להבין בדבר״ אינה שוללת כשלעצמה כשרות משפטית (סעיף 32כ)",
-              "ייפוי כוח רפואי בלבד (סעיפים 32טו, 32יז(ב)): יכול להיחתם בפני עו״ד (גם ללא הכשרה מיוחדת), רופא מורשה, עו״ס, פסיכולוג או אח/ות מוסמכים; אם לא הופקד אצל האפוטרופוס הכללי — תקף לשנה אחת (ואם נכנס לתוקף במהלכה, ממשיך לעמוד בתוקפו)",
-              "הפעלה דחופה בביה״ח לפני אישור האפוטרופוס הכללי (הנחיה משותפת של משה״ב והאפוטרופוס הכללי, 7.8.2023): במקרים דחופים וחריגים כשהרופאים מתרשמים שהממנה אינו יכול לתת הסכמה מדעת והטיפול נחוץ בהקדם, ניתן להסתמך זמנית על הצגת ייפוי הכוח והתחייבות מיופה הכוח לפעול בהקדם להפעלתו (אישור מתקבל לרוב תוך 3 ימי עסקים; לאחר 5 ימים יש לצרף את האישור או לתעד הסבר לעיכוב)"
+              "ייפוי כוח מתמשך (סעיפים 32ב, 32יד, 32יז, 32יט–32כ): בגיר כשיר ממנה מיופה כוח (אישי/רפואי/רכוש) בפני עורך דין שעבר הכשרה; הפקדה אצל האפוטרופוס הכללי היא תנאי מוקדם לכניסה לתוקף; כניסתו לתוקף כשחדל ״להבין בדבר״ אינה שוללת כשלעצמה כשרות משפטית (סעיף 32כ)",
+              "ייפוי כוח רפואי בלבד (סעיפים 32טו, 32יז(ב)): יכול להיחתם בפני עורך דין (גם ללא הכשרה מיוחדת), רופא מורשה, עובד סוציאלי, פסיכולוג או אח/ות מוסמכים; אם לא הופקד אצל האפוטרופוס הכללי — תקף לשנה אחת (ואם נכנס לתוקף במהלכה, ממשיך לעמוד בתוקפו)",
+              "הפעלה דחופה בביה״ח לפני אישור האפוטרופוס הכללי (הנחיה משותפת של משרד הבריאות והאפוטרופוס הכללי, 7.8.2023): במקרים דחופים וחריגים כשהרופאים מתרשמים שהממנה אינו יכול לתת הסכמה מדעת והטיפול נחוץ בהקדם, ניתן להסתמך זמנית על הצגת ייפוי הכוח והתחייבות מיופה הכוח לפעול בהקדם להפעלתו (כשמונו כמה יחדיו — נדרשות הסכמה והתחייבות של כולם; אישור מתקבל לרוב תוך 3 ימי עסקים; לאחר 5 ימים יש לצרף את האישור או לתעד הסבר לעיכוב)"
             ]
           },
           {
             "title": "מקבל החלטות זמני (תיקון 16, 2024) ואפוטרופוס באשפוז ממושך (חוזר 10/2006)",
             "items": [
-              "מקבל החלטות זמני לעניינים רפואיים (תיקון 16 לחוק זכויות החולה, סעיפים 14א–14ג; חוזר חטיבת הרפואה 15.2.2024): חלופה למינוי אפוטרופוס לפעולה רפואית דחופה (להבדיל מחירום ב־3 רופאים) בבגיר שאינו יכול לתת הסכמה מדעת ואין לו אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד",
-              "הליך, מדרג ותוקף: רופא מומחה קובע צורך דחוף וחוסר יכולת הסכמה (לאחר התאמות הנגשה); עו״ס המוסד מוודא הסכמת בני המשפחה לפי מדרג החוק (בן זוג, אחריו ילד, אחריו הורה ואחריו אח, או הסכמה אחרת ביניהם) ומחתים על הצהרה; מנהל המוסד או מוסמך מטעמו מאשר; תקף ל־6 חודשים (גם בקהילה) בתנאי שבודקים כשירות המטופל לפני כל טיפול מחדש; אינו מוסמך בענייני חוק החולה הנוטה למות (סעיף 57)",
-              "מינוי אפוטרופוס באשפוז ממושך במקרים שאינם דחופים (חוזר מינהל רפואה 10/2006): עו״ס המוסד/לשכת הבריאות מרכז תעודת רופא מומחה ודו״ח סוציאלי ומפנה משפחה לבית המשפט לענייני משפחה (ובאין משפחה או שיתוף פעולה — לב״כ היועמ״ש במשרד הרווחה); עדיפות לקרוב משפחה מסור לפני תאגיד אפוטרופסות"
+              "מקבל החלטות זמני לעניינים רפואיים (תיקון 16 לחוק זכויות החולה, סעיפים 14א–14ג; חוזר חטיבת הרפואה 15.2.2024): חלופה למינוי אפוטרופוס לפעולה רפואית דחופה (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי) בבגיר שאינו יכול לתת הסכמה מדעת ואין לו אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד",
+              "הליך, מדרג ותוקף: רופא מומחה קובע צורך דחוף וחוסר יכולת הסכמה (לאחר התאמות הנגשה); עובד סוציאלי של המוסד מוודא הסכמת בני המשפחה לפי מדרג החוק (בן זוג, אחריו ילד, אחריו הורה ואחריו אח, או הסכמה אחרת ביניהם) ומחתים על הצהרה; מנהל המוסד (או הרופא המחוזי בקופה) או מוסמך מטעמו מאשר; תקף ל־6 חודשים (גם בקהילה) בתנאי שבודקים כשירות המטופל לפני כל טיפול מחדש; אינו מוסמך בענייני חוק החולה הנוטה למות (סעיף 57)",
+              "מינוי אפוטרופוס באשפוז ממושך במקרים שאינם דחופים (חוזר מינהל רפואה 10/2006): עובד סוציאלי של המוסד/לשכת הבריאות מרכז תעודת רופא מומחה ודו״ח סוציאלי ומפנה משפחה לבית המשפט לענייני משפחה (ובאין משפחה או שיתוף פעולה — לב״כ היועץ המשפטי לממשלה במשרד הרווחה); עדיפות לקרוב משפחה מסור לפני תאגיד אפוטרופסות"
             ]
           }
         ],
@@ -23705,234 +23706,239 @@
     "88s": [
       {
         "title": "Epidemiology, aging-cancer biology & the 7 mechanisms",
-        "mnemonic": ">60% new / 70% deaths >=65 (leading cause 60-79); telomeres -1%/y from 30; latency 10%-30% lifespan; 7 mechanisms + SASP",
+        "mnemonic": ">60% new / 70% deaths >=65 (US #1 age 60–79); latency 10%–30% lifespan; telomeres shorten from birth (book: 1%/y from 30); 7 mechanisms + SASP",
         "page": "1381–1384, 1393",
         "groups": [
           {
             "title": "Epidemiology, SEER trends & survival (p1381–1382, 1393)",
             "items": [
-              "Cancer is the second leading cause of death after heart disease overall in the United States (p1381), and the leading cause of death in men and women aged 60 to 79 years (p1393); age is the single most important risk factor for developing cancer.",
-              "According to the NCI (National Cancer Institute), over 60% of all newly diagnosed malignant tumors and 70% of all cancer deaths occur in persons aged 65 years or older, while adults older than 85 are the fastest-growing age segment (p1381).",
-              "Surveillance, Epidemiology, and End Results (SEER) data (Figure 88-1, p1382) show age-specific cancer incidence and mortality rise progressively across the lifespan; the rate of incidence increase slows in the oldest groups and falls slightly in the very oldest (ages 85 and older compared with ages 80 to 84, perhaps a survivor effect), whereas mortality continues rising.",
-              "SEER 5-year survival decreases with advancing age for most cancers; possible contributors include altered tumor natural history, competing comorbidities, reduced physiologic reserve, physician reluctance to give aggressive therapy, and access barriers; the chapter separately notes age bias, clinical trial underrepresentation, and communication that may be hampered by hearing, vision, or cognitive deficits (p1381–1382)."
+              "Cancer is the second leading cause of death overall after heart disease in the United States (p1381; Harrison 22e, p. 498) and the leading cause of death in US men and women aged 60 to 79 years (p1393); age is the single most important risk factor for developing cancer.",
+              "According to the National Cancer Institute (NCI), more than 60% of newly diagnosed malignant tumors and 70% of all cancer deaths in the United States occur in people aged 65 years or older, while adults older than 85 are the fastest-growing age segment (p1381).",
+              "Surveillance, Epidemiology, and End Results (SEER) data (Figure 88-1, p1382) show age-specific cancer incidence and mortality rise progressively across the lifespan; incidence growth slows in the oldest groups and dips slightly at ages 85 and older versus 80 to 84 (possible survivor effect), whereas mortality keeps rising.",
+              "SEER 5-year survival decreases with advancing age for most cancers; possible contributors include altered tumor natural history, competing comorbidities, reduced physiologic reserve, physician reluctance to give aggressive therapy, and access barriers, alongside age bias, clinical trial underrepresentation, and hearing, vision, or cognitive communication barriers (p1381–1382)."
             ]
           },
           {
             "title": "Shared hallmarks, multistep carcinogenesis & gene regulation (p1382–1383)",
             "items": [
-              "Aging and neoplasia share many underlying biological mechanisms (Hallmarks of Aging and Hallmarks of Cancer, e.g., genetic instability, proteostasis, stem cell function, metabolism, intercellular communication) generally acting in opposite directions: accumulated damage drives increased proliferation in neoplasia versus reduced proliferation or cellular senescence in aging ('opposite sides of the same coin', p1382).",
-              "Neoplasia is a multistage process: initiation (the first 'hit'), promotion (increased cell proliferation), and multistage progression (premalignant to malignant transformation), which may be followed by local invasion and/or distant metastasis (p1382).",
-              "Gene regulation involves oncogenes (activation/mutation transforms premalignant cells to malignant) and tumor-suppressor genes (normally prevent uncontrolled growth; inactivation promotes malignancy); multiple sequential hits plus critical changes in the surrounding tissue microenvironment drive malignant evolution (p1382–1383)."
+              "Aging and neoplasia share many underlying biological pathways (Hallmarks of Aging and Hallmarks of Cancer: genetic instability, proteostasis, stem cell function, metabolism, intercellular communication) acting in opposite directions ('opposite sides of the same coin'): accumulated damage drives increased proliferation in neoplasia versus reduced proliferation or cellular senescence in aging (p1382).",
+              "Neoplasia is multistage: initiation (first 'hit'), promotion (increased proliferation), and multistage progression (premalignant to malignant transformation), followed by local invasion and metastasis (p1382).",
+              "Gene regulation involves oncogenes (activation/mutation drives malignant transformation) and tumor-suppressor genes (inactivation removes growth control); multiple sequential hits plus critical tissue microenvironment changes drive malignancy (p1382–1383)."
             ]
           },
           {
             "title": "Seven proposed mechanisms linking aging and neoplasia (p1383–1384)",
             "items": [
-              "1) Longer duration of carcinogenic exposure: aging allows time for multistep cellular events to accumulate; latency from a mutated cell to a clinically detectable tumor is estimated at approximately 10% to 30% of a species' maximum lifespan (printed p1383 prints '1 in 10 cell divisions, with approximately 10 cell divisions occurring in a lifetime' [sic - missing superscript powers of ten]).",
-              "2) Altered carcinogen susceptibility & 3) Decreased DNA repair: carcinogen-exposure data are contradictory (mouse skin benzpyrene tumors tracked dose rather than age, whereas dimethylbenzanthracene [DMA, sic] on young vs. old mouse skin grafts showed age-accelerated carcinogenesis; aging lymphocytes show increased radiation-induced arrest/chromosomal damage); multiple studies show decreased DNA repair after carcinogens and radiation, which may be reflected in increased karyotype abnormalities (p1383).",
-              "4) Oncogene activation / tumor-suppressor loss & 5) Telomere shortening: limited evidence shows increased proto-oncogene amplification in aging fibroblasts in vitro and c-myc transcripts in aging mouse liver, while loss-of-function suppressor mutations may be important; telomeres protect internal coding sequences and show functional decline beginning at age 30 at approximately 1% per year, risking chromosome-end fusion, genetic instability, and oncogenic/suppressor mutations (p1383).",
-              "6) Cellular senescence & microenvironment: senescent cells accumulate with age (beta-galactosidase staining) in response to replicative (telomere), mitochondrial, oxidative, genotoxic (DNA/chromatin), or oncogene-induced stress, acquiring a senescence-associated secretory phenotype (SASP) in fibroblasts (proinflammatory cytokines IL-1, IL-6; epithelial growth factors such as heregulin; MMP-3) that can promote tumor progression — an antagonistically pleiotropic response (cancer-suppressive early in life, injurious later); senolytics are being studied (p1383–1384).",
-              "7) Decreased immune surveillance (immunosenescence): animal models show declining tumor-specific immunity (poor rejection of transplanted tumors, T-cell decline linked to melanoma susceptibility, immunopharmacologic reversal), but human evidence is mainly circumstantial because tumors in severe immunodeficiency differ from typical aging cancers; Figure 88-2 depicts cumulative initiating and promoting events crossing progressively declining host resistance (p1384)."
+              "1) Longer duration of carcinogenic exposure: aging allows time for multistep cellular events to accumulate; latency from a mutated cell to a detectable tumor is estimated at 10% to 30% of a species' maximum lifespan (from a few years to >100 years), though elapsed time alone is insufficient (p1383 prints '1 in 10 cell divisions, with approximately 10 cell divisions occurring in a lifetime' [sic — missing powers-of-ten superscripts]).",
+              "2) Altered carcinogen susceptibility & 3) Decreased DNA repair: carcinogen data are contradictory (mouse skin benzpyrene tracked dose > age, whereas dimethylbenzanthracene [printed DMA, standard DMBA] accelerated carcinogenesis on older mouse skin grafts; aging lymphocytes show increased radiation-induced cell-cycle arrest and chromosomal damage); multiple studies show decreased DNA repair with age, mirrored by increased karyotype abnormalities (p1383).",
+              "4) Oncogene activation / tumor-suppressor loss & 5) Telomere shortening: limited evidence shows proto-oncogene amplification in aging fibroblasts in vitro and increased c-myc transcripts in aging mouse liver, while loss-of-function suppressor mutations may be important. Telomeres cap chromosome ends against fusion and instability; Hazzard p1383 describes functional decline from age 30 at ~1%/year, whereas Harrison 22e (p. 531) and Frenck et al. (PNAS 1998) show human telomeres (15–20 kb at birth) shorten from birth, with rapid leukocyte attrition (>1 kb/year) in young children aged 5–48 months and age-dependent attrition thereafter.",
+              "6) Cellular senescence & microenvironment: senescent cells accumulate with age (beta-galactosidase staining) after replicative, mitochondrial, oxidative, genotoxic, or oncogene-induced stress, acquiring a senescence-associated secretory phenotype (SASP) in fibroblasts (IL-1, IL-6, heregulin, MMP-3) that promotes tumor progression — an antagonistically pleiotropic response (cancer-suppressive early in life, injurious later); senolytics are under study (p1383–1384; Harrison 22e, p. 531).",
+              "7) Decreased immune surveillance (immunosenescence): animal models show declining tumor-specific immunity (impaired tumor-graft rejection, T-cell decline linked to melanoma susceptibility, immunopharmacologic reversal), but human evidence is mainly circumstantial because immunodeficiency tumors differ from typical aging cancers; Figure 88-2 depicts cumulative initiating/promoting events crossing declining host resistance (p1384)."
             ]
           }
         ],
-        "note": "Do not confuse overall US mortality rank (cancer is 2nd after heart disease, p1381) with the 60-to-79 age group (cancer is the leading cause of death, p1393). Figure 88-1's caption mentions percentages, but the printed chart plots only rates per 100,000 (p1382).",
-        "source": "Hazzard 8e, Chapter 88, Figures 88-1 and 88-2, p1381–1384, 1393",
+        "note": "Distinguish overall US mortality rank (cancer is 2nd after heart disease, p1381) from ages 60–79 (cancer is 1st, p1393). Figure 88-1's caption mentions percentages, but the printed chart plots only age-specific rates per 100,000 (p1382). Telomere shortening begins at birth, not age 30 (Harrison 22e, p. 531; Frenck 1998).",
+        "source": "Hazzard 8e, Chapter 88, Figures 88-1 and 88-2, p1381–1384, 1393; Harrison 22e, pp. 498, 531; Frenck et al., PNAS 1998",
         "revisionGroup": "Epidemiology & Aging–Cancer Biology"
       },
       {
-        "title": "Cancer screening, initial presentation & tumor biology in older adults (AML, breast, melanoma, lung)",
-        "mnemonic": "Under- & overscreened (<5y LE); NM 29% asymp; Melanoma deeper vs Lung localized; AML: MDS, 5q-/7q-, down-apoptosis, up-RAS/SRC/TNF",
+        "title": "Cancer screening, initial presentation & tumor biology in older adults",
+        "mnemonic": "Under- & overscreened (<5y LE); Breast 40–74 / Lung 50–80 >=20py / CRC 45–75 / PSA against >=70; NM 29% asymp; Melanoma deeper vs Lung localized; AML: MDS, 5q-/7q-, down-apoptosis, up-RAS/SRC/TNF",
         "page": "1384–1386",
         "groups": [
           {
-            "title": "Screening in asymptomatic older adults: underscreening vs. overscreening (p1384–1385)",
+            "title": "Screening in asymptomatic older adults & current USPSTF cut-offs (p1384–1385)",
             "items": [
-              "Older adults are simultaneously underscreened and underdiagnosed and overscreened/at risk of overtreatment (p1384).",
-              "Mammography and Pap tests are well known to be underutilized in certain older racial and ethnic minority groups, those with less than a high school education, and those living below the poverty level (p1384).",
-              "Routine screening is unlikely to provide net benefit when life expectancy is limited, yet studies show screening remains common in patients with less than 5-year life expectancy and severely disabled nursing-home residents who could likely not benefit from treatment — risking net harm from follow-up diagnostic procedures and overtreatment (p1384–1385).",
-              "Apply screening and diagnostic workup selectively according to baseline function, comorbidities, and life expectancy rather than age alone (e.g., a 72-year-old woman with diabetes remains an appropriate mammography candidate without BRCA status, whereas routine PSA at 90 or CRC screening in a 77-year-old with end-stage heart failure is unlikely to help; p1384–1385)."
+              "Older adults are simultaneously underscreened (mammography and Pap tests underutilized in certain racial/ethnic minorities, <high school education, below poverty) and overscreened (common despite <5-year life expectancy or severe nursing-home disability, risking net harm from diagnostic procedures and overtreatment; p1384–1385; p1385 misprints Chapter 12 instead of Chapter 11, Prevention and Screening).",
+              "Offer screening when life expectancy exceeds time to benefit (~10 years for mammography and colorectal screening; >10 years for PSA; Ch. 11, pp158–164).",
+              "Current USPSTF recommendations (updating Hazzard Table 11-1, p162; Harrison 22e, p. 516): Breast (USPSTF 2024), biennial mammography ages 40–74 (B), >=75 insufficient evidence (I; average-risk women do not need BRCA testing; >20% lifetime risk adds annual MRI per ACS); Colorectal (USPSTF 2021), screen 45–75 (50–75 A, 45–49 B), selectively offer 76–85 (C), stop >85.",
+              "Lung (USPSTF 2021): annual low-dose CT ages 50–80 with >=20 pack-years who currently smoke or quit within 15 years (B; replaces 55–80 and >=30 pack-years). Prostate (USPSTF 2018): shared decision 55–69 (C), recommend against PSA at >=70 years (D; Table 11-1 prints >70). Pancreatic (USPSTF 2019): recommend against asymptomatic screening (D); CAPS 2020 family-history surveillance requires >=2 affected blood relatives on the same side of the family (or 2 who are FDRs to each other), with >=1 being an FDR of the patient."
             ]
           },
           {
             "title": "Initial presentation & patient vs. physician diagnostic delay (p1385)",
             "items": [
-              "Once noticing a symptom that appears cancer-related, most older adults do not delay appreciably in seeking care: in a New Mexico study of 800 patients older than 65, only 29% were asymptomatic at detection and 48% presented within 2 months of symptom onset.",
-              "However, 19% delayed seeking care for at least 12 weeks and 7.4% delayed at least 1 year; older women (at greater risk of breast cancer) are also more likely to delay presentation.",
-              "Physicians can delay diagnosis by attributing anorexia, weight loss, declining performance status, or common anemia to comorbid medical, social, or psychological conditions; diagnostic intensity must still match individual medical status (e.g., an active, previously well 80-year-old vs. a severely demented, bedbound patient with severe CHF, diabetes, and pulmonary failure)."
+              "Most older adults do not delay appreciably after noticing a cancer symptom: in a New Mexico study of 800 patients >65 years, only 29% were asymptomatic at detection and 48% presented within 2 months of symptom onset.",
+              "However, 19% delayed seeking care for at least 12 weeks and 7.4% delayed at least 1 year; older women (at higher breast cancer risk) are also more likely to delay presentation.",
+              "Physicians can delay diagnosis by attributing anorexia, weight loss, functional decline, or anemia to comorbidities or psychosocial changes; match diagnostic intensity to individual medical status."
             ]
           },
           {
             "title": "Tumor-specific biological behavior & poor-prognosis AML (p1385–1386)",
             "items": [
-              "Stage at presentation shows no consistent age pattern across most cancers, and where differences exist their directions vary by tumor: malignant melanoma consistently presents with more advanced, deeper-penetrating local disease in older adults (with poorer survival even for localized disease independent of histology or location), some breast cancer studies show more distant metastases, uterine and cervical cancers may present later, whereas lung cancer shows the opposite pattern with more localized disease at presentation (p1385).",
-              "Histologic subtype shifts can alter apparent aggressiveness: thyroid cancer appears more aggressive overall in older adults and a greater proportion is anaplastic carcinoma, which is more aggressive at any age (p1385).",
-              "Breast cancer in older women has a higher frequency of estrogen receptor-positive (ER+) tumors and longer tumor doubling times (features associated with slower growth and longer disease-free survival), yet overall cancer-related survival is still lower in older women (p1385).",
-              "Acute myelogenous leukemia (AML) has a much poorer prognosis in older adults; findings to date include: high incidence of poor-prognosis karyotypes (5q-, 7q-), high frequency of preceding myelodysplastic syndromes (MDS), increased expression of intrinsic chemo-resistance proteins, lower blast propensity to apoptosis after traditional ara-C (cytarabine) and daunorubicin induction, and increased bone marrow expression of ras, src, and tumor necrosis factor (TNF) pathways, which may in part drive the worse survival (p1385–1386).",
-              "Animal models mirror this mixed spectrum: when an aged host paradoxically slows tumor growth, one proposed explanation is decreased activity of aged immune cells that normally produce tumor-enhancing factors such as angiogenesis factor (p1386)."
+              "Stage at presentation varies by tumor: malignant melanoma consistently presents with more advanced, deeper-penetrating local disease (and worse survival even when localized, independent of histology/location); some breast cancer studies show more distant metastases; uterine and cervical cancers may present later; lung cancer shows the opposite pattern with more localized disease at presentation (p1385).",
+              "Thyroid cancer appears more aggressive in older adults partly because a greater share is anaplastic carcinoma; breast cancer in older women has more ER-positive tumors and longer doubling times, yet overall cancer-related survival remains lower (p1385).",
+              "Acute myelogenous leukemia (AML) carries a much poorer prognosis in older adults: high incidence of poor-prognosis karyotypes (5q−, 7q−; 2022 ELN adverse risk: −5/del(5q), −7), high frequency of antecedent myelodysplastic syndrome (MDS), increased chemo-resistance protein expression (e.g., MDR1), lower blast propensity to apoptosis after cytarabine (ara-C) and daunorubicin induction, and increased marrow expression of ras, src, and TNF pathways (p1385–1386, Ch. 95 p1488; Harrison 22e, pp. 827–828).",
+              "In animal models where an aged host paradoxically slows tumor growth, one proposed explanation is decreased activity of aged immune cells that normally produce tumor-enhancing factors such as angiogenesis factor (p1386)."
             ]
           }
         ],
-        "note": "Exam traps: (1) Do not assume cancers always behave more indolently or always present later in older adults — melanoma presents deeper/more advanced, lung cancer more localized, and breast cancer in older women, although more often ER+, still carries lower overall cancer-related survival (p1385). (2) In older-adult AML, 5q-/7q- karyotypes, antecedent MDS, and marrow RAS/SRC/TNF expression are INCREASED, while blast apoptosis is DECREASED (p1385–1386).",
-        "source": "Hazzard 8e, Chapter 88, p1384–1386",
-        "tested": {
-          "sitting": "2025-Jun",
-          "number": 5,
-          "questionId": "mcq-68050a5cca6b5c86ca5a1754"
-        },
+        "note": "Exam traps: (1) Melanoma presents deeper/more advanced, lung cancer more localized, and breast cancer is more often ER+ yet still has lower cancer-related survival in older women (p1385). (2) In older-adult AML, 5q−/7q−, antecedent MDS, and marrow RAS/SRC/TNF expression are INCREASED while blast apoptosis is DECREASED (p1385–1386). (3) USPSTF recommends against PSA screening at >=70 (inclusive), not >70.",
+        "source": "Hazzard 8e, Chapter 88, p1384–1386; Ch. 11, pp158–164; Harrison 22e, pp. 516, 827–828; USPSTF 2018–2024; CAPS 2020",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 5,
+            "questionId": "mcq-68050a5cca6b5c86ca5a1754"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 7,
+            "questionId": "mcq-ad6d7a87fc32ca548731a09f"
+          }
+        ],
         "revisionGroup": "Screening & Presentation"
       },
       {
-        "title": "Comprehensive Geriatric Model, biomarkers, CGA, CARG/CRASH & screening tools",
-        "mnemonic": "CGA 22 min (87% self, 3 HCP); CARG 30/52/83%; CRASH 7/33 vs 100/93%; Trials -20% (718) & -10% (613); G8 <=14 / GFI >=4 / VES-13 >=3",
+        "title": "Comprehensive Geriatric Model, CGA, CARG/CRASH & screening tools",
+        "mnemonic": "CGA 22 min (87% self, 3 HCP); CARG 30/52/83% (CARG-BC 8 items); CRASH 7/33 vs 100/93%; GAP70+ -20% (40 clusters/718) & GAIN -10.1% (613/605); G8 <=14 / GFI >=4 / VES-13 >=3",
         "page": "1386–1389",
         "groups": [
           {
-            "title": "Comprehensive Geriatric Model & aging physiology (p1386–1387)",
+            "title": "Comprehensive Geriatric Model, aging physiology & biomarkers (p1386–1387)",
             "items": [
-              "Chronological age alone cannot guide cancer therapy because aging is heterogeneous; separately, older adults with vulnerabilities are vastly underrepresented in trials, creating clinical uncertainty that leads to both under- and overtreatment (p1386).",
-              "The Comprehensive Geriatric Model (Figure 88-3, p1387) extends the Bio-Psycho-Social Model to emphasize age-compressed functional reserve and four-way interactions among biological, psychological, and social domains, the cancer itself, and specific interventions (surgery, chemotherapy, RT, hormonal, targeted, immunotherapy).",
-              "Table 88-1 (p1387) links aging physiology to cancer care: cardiopulmonary declines (decreased maximal cardiac output, maximal oxygen consumption [VO2 max], and elasticity) affect surgery and cardiopulmonary-toxic drugs; skin changes (decreased wound healing) affect surgery; central nervous system (CNS) changes (decreased brain weight and cerebral blood flow) affect patient interactions and CNS-toxic drugs; special sense declines (decreased taste, smell, and salivary flow) affect nutrition and radiation therapy (RT); and decreased hematopoietic response under stress affects chemotherapy and radiation therapy.",
-              "Table 88-1 (continued, p1387): decreased immune system response increases infection risk; body composition shifts (decreased lean mass and increased fat) alter drug distribution; decreased liver mass and blood flow affect hepatic drug metabolism; and decreased kidney glomerular filtration rate (GFR) affects renal drug excretion."
+              "Chronological age alone cannot guide cancer therapy because aging is heterogeneous, and vulnerable older adults are vastly underrepresented in trials, driving both undertreatment and overtreatment (p1386). The Comprehensive Geriatric Model (Figure 88-3, p1387) extends Engel's Bio-Psycho-Social Model to show age-compressed functional reserve and 4-way interactions among biological/psychological/social domains, cancer, and treatments.",
+              "Table 88-1 aging physiology impacts (p1387): cardiopulmonary (decreased max CO, VO2 max, elasticity -> surgery, C/P-toxic drugs); skin (decreased wound healing -> surgery); CNS (decreased brain weight, CBF -> interactions, CNS-toxic drugs); special senses (decreased taste, smell, salivary flow -> nutrition, RT); hematopoiesis (decreased stress response -> chemo, RT); immune (decreased response -> infection); body composition (decreased lean, increased fat -> drug distribution); liver (decreased mass/flow -> hepatic metabolism); kidney (decreased GFR -> renal excretion).",
+              "No single biomarker or combination is sensitive or specific enough clinically to measure physiologic age (p1386). Studied markers: inflammaging cytokines (IL-6, IL-1, TNF-alpha, CRP associate with morbidity/mortality; TNF-alpha and IL-6 associate with frailty, cachexia, fatigue, poor PS, cognition), cell-cycle senescence marker p16INK4a (printed p16INKa [sic], Harrison 22e p. 538 p16Ink4a; rises with age and breast chemo), and DNA-methylation epigenetic age exceeding chronological age (higher all-cause mortality; p1386–1387)."
             ]
           },
           {
-            "title": "Biological markers of aging: inflammaging, p16INKa & epigenetic clock (p1386–1387)",
+            "title": "Clinical CGA, ECOG limits, CARG/CARG-BC, CRASH & brief screens (p1387–1389)",
             "items": [
-              "No single biomarker or combination is currently sensitive or specific enough to accurately measure physiologic/functional age in older cancer patients (p1386).",
-              "Inflammatory markers are the most widely studied ('inflammaging' from immunosenescence plus adipose cytokine secretion): elevated IL-6, IL-1, TNF-alpha, and CRP associate with morbidity and mortality, and cohort studies link higher TNF-alpha and IL-6 with frailty and cancer-related symptom complexes (cachexia, fatigue, poor performance status, cognitive issues; p1386).",
-              "Cell-cycle senescence marker p16INKa [sic - standard name p16INK4a] increases with chronological age and chemotherapy exposure in breast cancer; DNA-methylation epigenetic age/clock exceeding chronological age is associated with higher all-cause mortality even after adjusting for other risk factors, though clinical reliability and feasibility require more study (p1386–1387)."
-            ]
-          },
-          {
-            "title": "Clinical CGA, ECOG limits, CARG/CRASH & screens (p1387–1389)",
-            "items": [
-              "Clinical CGA is the gold standard and is recommended by ASCO (American Society of Clinical Oncology), NCCN (National Comprehensive Cancer Network), and SIOG (International Society of Geriatric Oncology) for all older cancer patients receiving systemic therapy; ECOG (Eastern Cooperative Oncology Group) performance status (0 = perfect health to 5 = death) alone is insufficient because CGA uncovers falls, cognitive impairment, and other deficits even in patients with a good ECOG PS (p1387–1388).",
-              "CGA domains include functional status, comorbidities interfering with cancer therapy, nutritional status, polypharmacy, psychological and cognitive status, socioeconomic issues, and geriatric syndromes; the cooperative-group CGA tool is primarily patient self-report with 3 items completed by a health professional (median completion time 22 minutes; 87% complete their portion without assistance; p1388).",
-              "The Cancer and Aging Research Group (CARG) model (for patients aged 65 years or older, combining geriatric assessment variables, sociodemographics, tumor and treatment factors, and lab tests) predicts chemotherapy toxicity: low risk (0 to 5 points) carries 30% toxicity risk, intermediate risk (6 to 9 points) carries 52% risk, and high risk (10 to 19 points) carries 83% risk (p less than 0.001; p1388).",
-              "CRASH score estimates hematologic and nonhematologic chemotherapy toxicity separately: low-risk patients had 7% hematologic and 33% nonhematologic toxicity versus high-risk patients with 100% hematologic and 93% nonhematologic toxicity (p1388).",
-              "Comprehensive geriatric assessment (CGA) screening instruments (Table 88-2, p1389): G8 (interview, total score 17; 0 to 14 indicates a geriatric risk profile and above 14 indicates no risk profile; takes 2 to 3 minutes); Groningen Frailty Indicator (GFI; screening tests, total score 15; 0 to 3 indicates no risk profile and 4 to 15 indicates risk); Vulnerable Elders Survey 13 (VES-13; self-report and interview, total score 10; 0 to 2 indicates no vulnerability and 3 to 10 indicates vulnerability; takes less than 5 minutes); Senior Adult Oncology Program 2 (SAOP2; self-report and interview, no total score; 1 positive item prompts specialist consultation and several impaired items prompt geriatric multidisciplinary team [MDT] referral; clinic staff administer the last page); and Abbreviated CGA (aCGA; interview with 3 activities of daily living [ADL], 4 instrumental activities of daily living [IADL], 4 Mini Mental State Examination [MMSE], and 4 Geriatric Depression Scale [GDS] questions; a GDS score of 2 or more triggers the full 15-item GDS, any ADL or IADL impairment triggers the full scale, and a cognitive score of 6 or less triggers the full MMSE)."
+              "Clinical CGA is the gold standard recommended by ASCO, NCCN, and SIOG for older cancer patients receiving systemic therapy (ASCO 2023 recommends GA + GA-guided management [GAM] for all adults >=65 and introduces the Practical Geriatric Assessment [PGA]); ECOG performance status (0 = perfect health to 5 = death) alone is insufficient because CGA uncovers falls, cognitive impairment, and other deficits even with a good ECOG score (p1387–1388).",
+              "CGA domains: functional status, comorbidities interfering with cancer therapy, nutrition, polypharmacy, psychological and cognitive status, socioeconomic issues, and geriatric syndromes. Cooperative-group CGA tool (CALGB 360401): primarily patient self-report with 3 health-professional items; median 22 minutes; 87% complete their portion without assistance (p1388; Hurria et al., JCO 2011).",
+              "CARG model (>=65 years; combines GA, sociodemographics, tumor/treatment factors, labs) predicts grade 3–5 chemotherapy toxicity: low (0–5 pts) 30%, intermediate (6–9 pts) 52%, high (10–19 pts) 83% (p < 0.001; p1388). CARG-BC (early stage I–III breast cancer, >=65 years; Ch. 89 Table 89-3, pp1402–1403) uses 8 predictors (stage II/III, anthracycline, duration >3 mo, low Hb, abnormal LFTs, >=1 fall in 6 mo, limited walking >1.6 km [1 mile], limited crisis advice) into low (0–5), intermediate (6–11), and high (>=12).",
+              "CRASH score (>=70 years) separates severe hematologic (grade 4) and nonhematologic (grade 3/4) chemotherapy toxicity: low-risk 7% hematologic and 33% nonhematologic versus high-risk 100% hematologic and 93% nonhematologic (p1388; Extermann et al., Cancer 2012).",
+              "Brief CGA screening tools (Table 88-2, p1389 — triage who needs full CGA, do not replace it): G8 (interview, total 17; 0–14 risk, >14 no risk; 2–3 min; sensitivity 85%/specificity 65%); GFI (screening tests, total 15; 0–3 no risk, 4–15 risk); VES-13 (self-report/interview, total 10; 0–2 no vulnerability, 3–10 vulnerability; <5 min); SAOP2 (no total score; 1 positive -> specialist, several -> geriatric MDT; staff administer last page); aCGA (15 items: 3 ADL, 4 IADL, 4 MMSE, 4 GDS; GDS >=2 -> full 15-item GDS; any ADL/IADL impairment -> full scale; cognitive <=6 -> full MMSE)."
             ]
           },
           {
             "title": "CGA-guided intervention RCTs & implementation barriers (p1388)",
             "items": [
-              "In a community cluster randomized controlled trial (RCT) across 41 practices involving 718 patients aged 70 years or older with advanced cancer and at least 1 geriatric deficit or syndrome, providing oncologists with comprehensive geriatric assessment (CGA)-guided recommendations achieved a 20% absolute reduction in treatment-related toxicity compared with usual oncologist-directed care.",
-              "In a single-center randomized controlled trial (RCT) of 613 randomized patients (605 analysed; the book prints 620) aged 65 years or older with any-stage solid tumors starting a new line of chemotherapy, multidisciplinary team (MDT) comprehensive geriatric assessment (CGA) review with tailored interventions reduced grade 3 or higher chemotherapy toxicity by 10 percentage points (50.5% vs 60.6%) compared with usual care (where oncologists received CGA results without implemented interventions).",
-              "Barriers to widespread geriatric oncology implementation include health-system organizational issues, lack of time, limited staffing, lack of training or familiarity with available tools, and unclear reimbursement rules."
+              "GAP70+ community cluster RCT (40 published practice clusters [book prints 41], 718 patients >=70 with advanced cancer and >=1 geriatric deficit): giving oncologists a GA summary and tailored recommendations reduced 3-month grade 3–5 toxicity by 20 percentage points (51% vs 71%, RR 0.74), with fewer falls (12% vs 21%) and more deprescribing (Mohile et al., Lancet 2021).",
+              "GAIN single-center RCT (613 randomized, 605 eligible analysed [book prints 620], >=65 with any-stage solid tumors starting new chemo): MDT CGA review with implemented tailored interventions reduced grade >=3 toxicity by 10.1 percentage points (50.5% vs 60.6%, p = 0.02 [book rounds to 10%]) versus usual care where oncologists received CGA results without implemented actions, and increased advance directive completion (28.4% vs 13.3%; Li et al., JAMA Oncol 2021).",
+              "Implementation barriers: health-system organizational issues, lack of time, limited staffing, lack of training/familiarity with tools, and unclear reimbursement rules (p1388)."
             ]
           }
         ],
-        "note": "Do not merge the Cancer and Aging Research Group (CARG) model and the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH): CARG gives a single composite chemotherapy toxicity rate across low risk (30%), intermediate risk (52%), and high risk (83%), whereas CRASH separates hematologic toxicity (7% in low-risk vs 100% in high-risk patients) from nonhematologic toxicity (33% in low-risk vs 93% in high-risk patients). Also remember that merely forwarding comprehensive geriatric assessment scores without acting on deficits was the usual-care comparator in the multidisciplinary team trial (620 patients in the book, 613 randomized in the publication; p1388).",
-        "source": "Hazzard 8e, Chapter 88, Tables 88-1 and 88-2, Figure 88-3, p1386–1389",
+        "note": "Do not merge CARG (single composite risk: 30/52/83%) with CRASH (separate hematologic 7%/100% vs nonhematologic 33%/93%). Delivering raw CGA scores without tailored action was the usual-care CONTROL arm of GAIN; toxicity fell only when deficits triggered management. Published trial counts: GAP70+ = 40 clusters (not 41), GAIN = 613 randomized / 605 analysed (not 620).",
+        "source": "Hazzard 8e, Chapter 88, Tables 88-1 and 88-2, Figure 88-3, p1386–1389; Ch. 89 Table 89-3; GAP70+ (Lancet 2021); GAIN (JAMA Oncol 2021); ASCO 2023 GA Guideline",
         "revisionGroup": "CGA (Comprehensive Geriatric Assessment) & Chemotherapy-Toxicity Risk Tools",
         "revisionRepeats": [
           "3.4"
         ]
       },
       {
-        "title": "Cancer treatment modalities: surgery, RT, chemotherapy, hormonal, targeted, immunotherapy & HSCT",
-        "mnemonic": "RT may +10-15% normal tissue; Chemo by CrCl (not Cr); ER+ 70-80% & AI T<-2.0 / -1.5+1RF / >=2RF; ADT harms memory and bone; ICI high-grade irAE means worse OS; HSCT allo <50 / auto >70 / allo up to 50% delirium",
+        "title": "Cancer treatment modalities: surgery, RT, systemic therapy, immunotherapy & HSCT",
+        "mnemonic": "RT may +10–15% normal tissue; Chemo by CrCl (not Cr); ER+ 70–80% & AI T<-2.0 / -1.5+1RF / >=2RF; ADT harms memory & bone; ICI >=G3 irAE = equivalent rate, worse OS in >=70y; HSCT allo <50 / auto >70 / up to 50% delirium",
         "page": "1388–1391",
         "groups": [
           {
             "title": "Surgery & radiation therapy (p1388–1390)",
             "items": [
-              "Surgery: comorbidities, reduced reserve, and impaired healing across all phases (decreased inflammatory and proliferative responses, less remodeling, qualitatively different collagen, loss of sensory neurons, plus diabetes and vascular disease) prolong hospitalization and rehabilitation; emergency surgery carries more complications, so preventive elective surgery (e.g., hemicolectomy even in advanced CRC to prevent obstruction or perforation) may be preferable; geriatric comanagement can improve 90-day postoperative mortality (AGS Task Force and ACS guidelines apply; p1388–1389).",
-              "Radiation therapy (SIOG guidelines recommend comorbidity and geriatric evaluation): normal-tissue radiation effects may be enhanced by 10% to 15% in older patients; oral/pharyngeal RT causes loss of taste, dry mucosa, and salivary gland involution that can be lethal if nutritional intake is precarious, and poor daily tolerance risks missed treatments or dose reductions (p1389).",
-              "Site-specific RT toxicity: severe radiation pneumonitis occurs more frequently in older adults with lung cancer regardless of field size or concurrent therapies; whole-brain RT carries potential side effects of depression, disabling fatigue, and cognitive decline (p1390).",
-              "Tailored RT options (p1389): shorter hypofractionated whole-breast RT (safe and effective); conformal/involved-field RT without elective nodal irradiation in NSCLC (non-small-cell lung cancer); SBRT (stereotactic body radiotherapy) for early NSCLC or pancreatic cancer when comorbidities preclude surgery; PET-guided IFRT (involved field radiotherapy) in lymphoma; 4-6 months hormonal therapy + EBRT in intermediate-risk prostate cancer; short-course EBRT (without major comorbidities) or endorectal RT (early stage) in rectal cancer; shorter post-debulking RT in primary brain tumors; stereotactic RT for limited brain metastases; IMRT to spare carotids in H&N cancer and improve locoregional control in esophageal cancer."
+              "Surgery: comorbidities, reduced reserve, and impairment across ALL phases of wound healing (decreased inflammatory and proliferative responses, less remodeling, qualitatively different collagen, sensory-neuron loss, diabetes/vascular disease) prolong hospitalization and rehabilitation; emergency surgery carries higher complication rates, so preventive elective surgery (e.g., hemicolectomy even in advanced CRC to prevent obstruction/perforation) may be preferable. Geriatric comanagement was associated with lower 90-day postoperative mortality (4.3% vs 8.9% adjusted in a retrospective cohort of 1,892 patients >=75, Shahrokni et al., JAMA Netw Open 2020; AGS/ACS guidelines apply; p1388–1389).",
+              "Radiation therapy (SIOG recommends comorbidity and geriatric evaluation): normal-tissue effects may be enhanced by 10% to 15%; oral/pharyngeal RT causes taste loss, mucosal dryness, and salivary involution (potentially lethal if nutrition is precarious); poor daily tolerance risks missed fractions or dose reductions; severe radiation pneumonitis is more frequent in older lung-cancer patients regardless of field size/concurrent therapy; whole-brain RT risks depression, disabling fatigue, and cognitive decline (p1389–1390).",
+              "Tailored RT options (p1389): shorter hypofractionated whole-breast RT; conformal/involved-field RT without elective nodal irradiation in NSCLC; SBRT for early NSCLC or pancreatic cancer when comorbidities preclude surgery; PET-guided IFRT in lymphoma; 4–6 months hormonal therapy + EBRT in intermediate-risk prostate cancer; short-course EBRT or endorectal RT in rectal cancer; shorter post-debulking RT in primary brain tumors; stereotactic RT for limited brain metastases; IMRT to spare carotids in head/neck cancer and improve locoregional control in esophageal cancer."
             ]
           },
           {
             "title": "Cytotoxic chemotherapy & organ-reserve pharmacology (p1390)",
             "items": [
-              "Age-related organ decline, reduced senescent-cell DNA repair, fewer/more vulnerable mucosal stem cells (mucositis), and reduced hematopoietic stem cell reserve (more severe, slower-recovering cytopenias) increase chemotherapy toxicity.",
-              "Oral agent absorption remains adequate despite delayed gastric emptying, but clinicians must check concomitant H2 blockers, antacids, and PPIs; prospective data remain scarce, particularly for patients older than 80.",
-              "Dose renally cleared cytotoxic drugs (caution with methotrexate, bleomycin, cisplatin, ifosfamide; SIOG renal dosing guidelines cover alkylators, antimetabolites, anthracyclines, taxanes, camptothecins, epipodophyllotoxins) by creatinine clearance rather than serum creatinine alone because lean body mass decreases with age alongside declining nephron number and GFR; watch concomitant NSAIDs.",
-              "Although acute nausea and vomiting occur less frequently in older patients for unclear reasons, poor functional reserve can quickly lead to catastrophic dehydration and renal insufficiency; toxicities that are more common and severe in older adults include neurotoxicity (taxanes, platinum agents, vincristine, high-dose cytarabine, bortezomib), cardiotoxicity (doxorubicin), and mucositis (5-fluorouracil)."
+              "Organ decline, reduced senescent-cell DNA repair, fewer mucosal stem cells (mucositis), and reduced marrow stem cell reserve (deeper, slower-recovering cytopenias) raise chemotherapy toxicity; prospective data are scarce especially above age 80.",
+              "Oral absorption remains adequate despite delayed gastric emptying, but check concomitant H2 blockers, antacids, and PPIs. Dose renally cleared cytotoxics (caution: methotrexate, bleomycin, cisplatin, ifosfamide; SIOG renal dosing covers alkylators, antimetabolites, anthracyclines, taxanes, camptothecins, epipodophyllotoxins) by creatinine clearance rather than serum creatinine alone because lean body mass decreases alongside nephron number and GFR; watch concomitant NSAIDs.",
+              "Acute nausea and vomiting occur less often in older patients, yet low reserve risks rapid catastrophic dehydration and acute kidney injury. Toxicities that are more common and severe in older adults: neurotoxicity (taxanes, platinum agents, vincristine, high-dose cytarabine, bortezomib), cardiotoxicity (doxorubicin), and mucositis (5-fluorouracil)."
             ]
           },
           {
             "title": "Hormonal therapy & oral targeted therapies (p1390)",
             "items": [
-              "Approximately 70% to 80% of breast tumors in older patients express ER; tamoxifen increases thromboembolic events and cerebrovascular accidents (use caution with severe peripheral venous insufficiency, hypertension, and/or atrial fibrillation).",
-              "Aromatase inhibitors (anastrozole, letrozole) increase osteoporosis and fracture risk: assess fracture risk, advise exercise plus calcium and vitamin D, and give bone-directed therapy for a T-score below -2.0 standard deviations (SD) alone, or a T-score below -1.5 SD with 1 additional risk factor, or 2 or more risk factors without bone mineral density (BMD).",
-              "Androgen-deprivation therapy (LHRH (luteinizing hormone–releasing hormone) agonists and antiandrogens) for prostate cancer commonly causes impotence, breast tenderness, hot flashes, osteoporosis, and memory decline (counsel patients and monitor cognition and bone health).",
-              "Targeted therapies (oral TKIs, mTOR inhibitors, HER2- and BRAF-targeted agents): older adults were a fraction of trial participants; oral agents carry major CYP450 inhibitor or inducer drug-interaction risks with polypharmacy (e.g., in one study comorbidities and polypharmacy impacted cytogenetic response to imatinib in older CML patients), and despite better safety than parenteral chemo, older patients have higher rates of dose reduction and discontinuation."
+              "About 70% to 80% of breast tumors in older patients are ER-positive. Tamoxifen raises thromboembolism and stroke risk (caution with severe peripheral venous insufficiency, HTN, AF). Aromatase inhibitors (anastrozole, letrozole) accelerate osteoporosis/fracture risk: assess fracture risk, advise exercise + calcium/vitamin D, and start bone-directed therapy for T-score < −2.0 SD alone, T-score < −1.5 SD with 1 additional risk factor, or >=2 risk factors without BMD (confirmed verbatim by Hadji et al., J Bone Oncol 2017).",
+              "Prostate ADT (LHRH agonists + antiandrogens) controls metastatic disease (PSA normalizes 60–70%, measurable regression >50%, first-line response ~18–24 mo; Ch. 90 p1416; Harrison 22e p. 702) but is NOT curative. Common effects: impotence, breast tenderness, hot flashes, osteoporosis (2–3%/yr BMD loss), metabolic/CV risk, anemia, and memory decline (p1390; Jayadevappa et al. 2019 observational cohort: AD 13.1% vs 9.4%, dementia 21.6% vs 15.8%).",
+              "Oral targeted therapies (TKIs, mTOR inhibitors, HER2- and BRAF-targeted agents): older adults underrepresented in trials; major CYP450 inhibitor/inducer drug-interaction risks with polypharmacy (e.g., comorbidities/polypharmacy reduced imatinib cytogenetic response in older CML patients); higher dose-reduction and discontinuation rates in older versus younger adults despite better overall tolerability than parenteral chemo."
             ]
           },
           {
             "title": "Immunotherapy (ICIs) & hematopoietic stem cell transplantation (p1391)",
             "items": [
-              "Immune checkpoint inhibitors (ICIs, e.g., pembrolizumab, nivolumab, ipilimumab, atezolizumab) block tumor-Treg checkpoints to upregulate T-cell killing (melanoma, lung, bladder, colorectal, renal cell, etc.) and produce durable long-term survival for some advanced-cancer patients; clinical trials predominantly enrolled younger, healthier adults.",
-              "Common ICI side effects are fatigue, rash, itching, diarrhea, and elevated LFTs; immune-related adverse events (irAEs) can affect almost any organ (colitis, pneumonitis, hepatitis, rash, thyroiditis, arthritis, myocarditis, hypophysitis), with severe cases requiring high-dose steroids and hospitalization.",
-              "Despite concern about 'inflammaging,' recent data show equivalent incidence of high-grade irAEs in older versus younger adults, BUT worse overall survival among older adults regardless of cancer type who develop high-grade irAEs (possibly because steroids and hospitalization are less well tolerated).",
-              "Hematopoietic stem cell transplantation (HSCT): historically, allogeneic stem cell transplantation (SCT) was limited to patients younger than age 50, whereas autologous SCT (for lymphoma and myeloma) has been performed in fit patients older than 70 years. No formal older-adult guidelines exist (comprehensive geriatric assessment [CGA] and comorbidity scores help). Reduced-intensity conditioning (RIC) lowers transplant-related mortality and removes traditional age barriers for allogeneic transplantation; older human leukocyte antigen (HLA)-matched sibling donors yield slightly fewer stem cells, and delirium occurs in up to 50% of allogeneic HSCT recipients and likely more often in older adults."
+              "Immune checkpoint inhibitors (pembrolizumab, nivolumab, ipilimumab, atezolizumab) reactivate antitumor T-cell killing (Harrison 22e pp. 550, 559–560 clarifies PD-1/PD-L1 acts primarily on activated cytotoxic T cells and CTLA-4 on APC–T-cell regulation; p1391 imprecisely frames it as tumor–Treg). Common side effects: fatigue, rash, itching, diarrhea, elevated LFTs; irAEs can hit any organ (colitis, pneumonitis, hepatitis, thyroiditis, arthritis, myocarditis, hypophysitis), with severe irAEs requiring high-dose systemic corticosteroids and often hospitalization.",
+              "In a retrospective cohort of 673 patients with advanced cancer (Johns et al., J Geriatr Oncol 2021), incidence of high-grade (>=G3) irAEs did not differ by age, yet older adults (>=70y) with high-grade irAEs had worse overall survival than younger adults (<70y had OS benefit HR 0.33; >=70y had no OS benefit HR 0.94, p = 0.79 — possibly because high-dose steroids and hospitalization are less well tolerated).",
+              "HSCT: historically allogeneic SCT was limited to <50 years, whereas autologous SCT (lymphoma, myeloma) has been performed in fit patients >70 years. Reduced-intensity conditioning (RIC) lowers transplant-related mortality and removes traditional age barriers; CGA and comorbidity scores guide selection (p1391's 'no guidelines' is overstated given NCCN/ASTCT/EBMT guidance). Older HLA-matched sibling donors yield slightly fewer stem cells; delirium occurs in up to 50% of allogeneic HSCT recipients."
             ]
           }
         ],
-        "note": "In metastatic prostate cancer on ADT, counseling should cover memory decline/cognitive concerns and osteoporosis (not cure in 50%, hypotension, or polycythemia). For ICIs, distinguish equivalent high-grade irAE incidence from worse survival once high-grade irAEs occur in older adults (p1391).",
-        "source": "Hazzard 8e, Chapter 88, p1388–1391",
-        "tested": {
-          "sitting": "2022-Jun",
-          "number": 75,
-          "questionId": "mcq-6ae30a391bf09c01f274cc21"
-        },
+        "note": "In metastatic prostate cancer on ADT, counsel on memory decline/dementia association and bone loss (not cure in 50%, hypotension, or polycythemia). For ICIs, distinguish equivalent high-grade irAE incidence from worse survival once high-grade irAEs occur in older adults (p1391; Johns 2021).",
+        "source": "Hazzard 8e, Chapter 88, p1388–1391; Ch. 90 pp1416–1417; Harrison 22e, pp. 550, 559–560, 578, 702; Shahrokni 2020; Hadji 2017; Jayadevappa 2019; Johns 2021",
+        "tested": [
+          {
+            "sitting": "2022-Jun",
+            "number": 75,
+            "questionId": "mcq-6ae30a391bf09c01f274cc21"
+          }
+        ],
         "revisionGroup": "Treatment Modalities",
         "revisionRepeats": [
           "3.1"
         ]
       },
       {
-        "title": "Palliative & supportive care (nausea, pain, fatigue, depression, cachexia/EOL), survivorship & caregivers",
-        "mnemonic": "Early symptom care +>=5 mo OS; Haloperidol/5-HT3/steroids for N/V; Pain 50-90% (HELP 1/3); Fatigue 40-90% (exercise!); Depression 17-25% (SSRI 1st, Mirtazapine mood/appetite/sleep); Xerostomia only EOL dehydration symptom",
+        "title": "Palliative & supportive care, survivorship & caregivers",
+        "mnemonic": "Early symptom care +>=5 mo OS (31.2 vs 26.0); Haloperidol/metoclopramide 1st-line adv-cancer N/V; Pain 50–90% (HELP 1/3); Fatigue 40–90% (exercise; ASCO-SIO against stimulants); Depression 17–25% (SSRI 1st — avoid paroxetine; Mirtazapine if depressed + poor appetite, NOT anorexia alone)",
         "page": "1391–1393",
         "groups": [
           {
-            "title": "Early palliative care & nausea and vomiting management (p1391–1392)",
+            "title": "Early palliative care & nausea and vomiting (p1391–1392)",
             "items": [
-              "Older adults frequently underreport symptoms, requiring routine early assessment; routine symptom assessment and intervention can improve overall survival by upwards of 5 months without changing cancer therapy (p1391).",
-              "Nausea and vomiting can compromise chemotherapy delivery and cause dehydration and renal insufficiency; supportive measures include hydration, avoiding triggering food and environmental odors, smaller more frequent meals, clear cooler beverages, and saltier (rather than sweet), low-fat foods (p1391).",
-              "Antiemetics are routinely given preventively for all types of chemotherapy, many oral targeted agents, site-dependent radiation, and surgery; corticosteroids are a useful adjunct to most antiemetic regimens that include benzamides (metoclopramide), butyrophenones (haloperidol), benzodiazepines (lorazepam), and 5-HT3 antagonists (ondansetron, palonosetron, dolasetron; p1391).",
-              "In a retrospective post hoc pooled analysis of 171 older adults (aged 65 years or older) from two phase III randomized controlled trials (RCTs) of moderately emetogenic chemotherapy, single intravenous (IV) palonosetron was more effective than ondansetron or dolasetron; preventing constipation and obstipation (from vincristine, vinblastine, thalidomide, and opioids) with stool softeners and laxatives is also essential (p1391–1392)."
+              "Older adults frequently underreport symptoms → routine early assessment is required. Routine symptom monitoring improved median OS by upwards of 5 months without changing cancer therapy (p1391; Basch et al., JAMA 2017 / Harrison 22e p. 506: 31.2 vs 26.0 mo, p = 0.03), and early palliative care in metastatic NSCLC improved QOL, mood, and median OS (11.6 vs 8.9 mo; Temel et al., NEJM 2010).",
+              "Dietary measures for chemo nausea: hydration, avoiding triggering odors, smaller more frequent portions, clear cooler beverages, saltier (rather than sweet), low-fat foods (p1391).",
+              "Antiemetics are given preventively for chemotherapy, many oral targeted agents, site-dependent radiation, and surgery; classes include benzamides (metoclopramide), butyrophenones (haloperidol), benzodiazepines (lorazepam), 5-HT3 antagonists (ondansetron, palonosetron, dolasetron), plus corticosteroid adjuncts (modern regimens add NK1 antagonists and olanzapine; Harrison 22e pp. 508–509). MASCC 2021 names metoclopramide and haloperidol first-line (and methotrimeprazine/olanzapine second-line) for advanced-cancer nausea; Hazzard Table 81-14 (p1263) lists haloperidol.",
+              "In a post hoc pooled analysis of 171 older adults (>=65y) from two phase III RCTs of moderately emetogenic chemo, single IV palonosetron outperformed ondansetron/dolasetron; always prevent constipation/obstipation (vincristine, vinblastine, thalidomide, opioids) with stool softeners and laxatives (p1391–1392)."
             ]
           },
           {
             "title": "Cancer-related pain & fatigue (p1392)",
             "items": [
-              "Cancer-related pain occurs in 50% to 90% of patients with advanced disease and about 60% to 70% receiving active treatment; in the HELP study, 1 in 3 patients died in severe pain.",
-              "Older adults face pain undertreatment due to underestimating pain sensitivity, expecting them to tolerate pain, and misconceptions about opioid benefit; early comprehensive geriatric plus palliative care improves pain, symptom control, and survival, and a 14-minute 'Managing Cancer Pain' educational video was effective in older adults.",
-              "Fatigue prevalence in one systematic review was 40% to 90% during treatment and 19% to 80% after treatment completion; causes are multifactorial (immobility and deconditioning, anemia, depression, pain, poor nutrition, drugs, metabolic) — treat reversible causes first (e.g., anemia with hematinics, iron, B12, folate, transfusions).",
-              "Pharmacologic fatigue options listed by Hazzard include antidepressants and stimulants such as modafinil, corticosteroids, or methylphenidate, while nonpharmacologic interventions (psychosocial care, exercise, sleep therapy, acupuncture) are used more often; though counterintuitive, increasing physical activity and exercise is one of the most effective treatments."
+              "Cancer pain affects 50% to 90% with advanced disease and 60% to 70% during active treatment; in HELP, 1 in 3 died in severe pain. Undertreatment stems from underestimating pain sensitivity, expecting stoicism, and opioid misconceptions; early geriatric-palliative care improves pain and survival, and a 14-minute 'Managing Cancer Pain' video was effective.",
+              "Fatigue prevalence in one systematic review: 40% to 90% during treatment and 19% to 80% after completion; treat reversible causes first (anemia, depression, pain, nutrition, drugs, hypothyroidism, electrolytes). Increasing physical activity and exercise is one of the most effective treatments.",
+              "Current practice (ASCO–SIO 2024 Fatigue Guideline, Bower et al., JCO 2024): recommends exercise, CBT, mindfulness, and tai chi/qigong during treatment, and recommends AGAINST L-carnitine, antidepressants (for fatigue alone), wakefulness agents (modafinil), and routine psychostimulants (updating Hazzard p1392's pharmacologic list); corticosteroids and CBT may be offered at the end of life."
             ]
           },
           {
-            "title": "Depression, anorexia and cachexia & end-of-life nutrition and hydration (p1392)",
+            "title": "Depression, anorexia/cachexia & end-of-life nutrition/hydration (p1392)",
             "items": [
-              "Depression prevalence in cancer is 17% to 25% (highest risk: lung cancer, older age, unmarried men, women with severe illness, poor performance/functional status, advanced cancer; strong link with pain); exclude medical mimics first by checking TSH, vitamin B12, calcium, and liver function tests.",
-              "Antidepressant hierarchy in Hazzard 8e: first-line = SSRIs (citalopram, fluoxetine, paroxetine, sertraline), especially with ischemic heart disease, conduction defects, prostatic hypertrophy, or uncontrolled glaucoma; second-line = venlafaxine, mirtazapine, bupropion — in cancer patients, mirtazapine is useful for mood, appetite, and sleep with minimal side effects; third-line / severe melancholic depression = nortriptyline or desipramine (harder to tolerate; MAOIs limited by dietary and drug restrictions).",
-              "Cancer cachexia (protein-calorie malnutrition, involuntary weight loss, muscle wasting) is frequent in lung, pancreas, and upper GI tumors and less common in breast or lower GI cancers; treat reversible intake barriers (gastritis, constipation, oral candidiasis, pain, nausea); appetite stimulants tried in clinical trials (not specifically in older adults) include oral corticosteroids, megestrol acetate, dronabinol, mirtazapine, olanzapine, and omega-3 fatty acids.",
-              "Near death, educate families in advance that neither food nor hydration is needed for comfort: IV fluids, TPN (total parenteral nutrition), and tube feedings do NOT prolong life and may increase discomfort and hasten death (pulmonary congestion, pneumonia, edema, inflammatory pain), whereas dehydration and ketosis correlate with analgesia and absence of discomfort; xerostomia is the ONLY reported discomfort due to dehydration near death and is prevented or relieved with oral swabs or ice chips."
+              "Depression affects 17% to 25% of cancer patients (highest risk: lung cancer, older age, unmarried men, severely ill women, poor PS, advanced cancer; strong link with pain); exclude mimics first with TSH, vitamin B12, calcium, and LFTs.",
+              "Antidepressants: first-line = SSRIs (sertraline, citalopram), especially with IHD/conduction defects, BPH, or uncontrolled glaucoma — AVOID paroxetine (p1392 includes it, contradicting Hazzard p930 and AGS 2023 Beers Criteria Table 2: strongly anticholinergic, sedating, orthostasis). Second-line = venlafaxine, mirtazapine (useful in DEPRESSED cancer patients for mood, appetite, and sleep), bupropion. Third-line / severe melancholic = nortriptyline or desipramine (hard to tolerate; MAOIs restricted by diet/drugs).",
+              "Cachexia (protein-calorie malnutrition, weight loss, muscle wasting) is common in lung, pancreas, and upper GI tumors and less common in breast/lower GI; treat reversible intake barriers (gastritis, constipation, oral candidiasis, pain, nausea). Current practice: in non-depressed cancer anorexia/cachexia, mirtazapine 15 mg nightly was no better than placebo (Hunter et al. 2021 RCT; Harrison 22e p. 509 advises against it), whereas low-dose olanzapine (2.5 mg nightly) is first-line (weight gain >=5% in 60% vs 9%, p < 0.001).",
+              "Near death, artificial nutrition and hydration (IV fluids, TPN, tube feeds) do NOT prolong life and may worsen pulmonary congestion, pneumonia, edema, and discomfort (p1392; Harrison 22e p. 91). Page 1392 calls xerostomia the only discomfort of EOL dehydration (oral swabs/ice chips), while Harrison 22e (pp. 85, 91) also notes cracked lips, oral candidiasis, and exacerbation of opioid-induced delirium."
             ]
           },
           {
             "title": "Cancer survivorship & informal caregivers (p1392–1393)",
             "items": [
-              "By 2030, 70% of cancer patients will be aged 65 years or older (with cancer incidence in this group rising nearly 70% from 2010 to 2030). United States cancer survivors total 16 million (approximately 60% aged 65 or older) and are projected to reach 26 million by 2040, with 73% aged 65 or older and almost 50% aged 75 or older.",
-              "Cancer and its treatments can produce an accelerated or accentuated aging phenotype (frailty, MI, congestive heart [sic - missing 'failure'], ADL and mobility limitations, increased comorbidities, second malignancies, late organ effects; mostly pediatric data with growing geriatric evidence; p1393 also prints 'more likely to report physical and mental health-related quality of life' [sic - omitting 'poor/worse']).",
-              "In the United States, 63% of home care for older cancer patients is provided by informal caregivers (often older family members); nearly 40% have comorbidities and are likely to rate their own health fair or poor.",
-              "Compared with age-matched noncaregivers, cancer caregivers have greater physical health deterioration, anxiety and depression, and poor health behaviors (less exercise, sleep, poor diet); caregiver burden is associated with increased all-cause mortality in patients plus higher hospitalizations and inappropriate end-of-life care."
+              "By 2030, 70% of cancer patients will be >=65 (incidence rising nearly 70% from 2010 to 2030). United States cancer survivors total 16 million (~60% >=65) and are projected to reach 26 million by 2040 (73% >=65, almost 50% >=75).",
+              "Cancer and its treatments can produce an accelerated/accentuated aging phenotype (frailty, MI, congestive heart failure [p1393 omits 'failure'], ADL/mobility limits, comorbidities, second malignancies, late effects, poorer physical/mental QOL [p1393 omits 'poor/worse']).",
+              "In the United States, 63% of home care for older cancer patients is provided by informal caregivers; nearly 40% have comorbidities and rate their health fair/poor; caregiver burden associates with patient all-cause mortality, hospitalizations, and inappropriate EOL care."
             ]
           }
         ],
-        "note": "Tested in three questions across two recent official exams (September 2024 and June 2025): haloperidol (butyrophenone) for refractory cancer nausea after ondansetron/metoclopramide (p1391); SSRIs as first-line for depression with IHD/BPH/glaucoma and preserved sleep and appetite (p1392); and mirtazapine for depressed cancer patients needing appetite and sleep help, alongside early palliative survival benefit, fatigue pharmacotherapy options, and preventive antiemetics (p1391–1392).",
-        "source": "Hazzard 8e, Chapter 88, p1391–1393",
-        "tested": {
-          "sitting": "2025-Jun",
-          "number": 28,
-          "questionId": "mcq-1d48795cfd7c82a0d2603459"
-        },
+        "note": "Tested three times in 2024–2025: haloperidol for refractory advanced-cancer nausea (p1391, Table 81-14 p1263); SSRIs first-line with IHD/BPH/glaucoma — avoid paroxetine (p930, p1392, Beers 2023); and mirtazapine when DEPRESSION coexists with poor appetite/sleep (vs ineffective for anorexia alone per Hunter 2021 / Harrison 22e p. 509).",
+        "source": "Hazzard 8e, Chapter 88, p1391–1393; Ch. 60 p930; Ch. 81 Table 81-14 p1263; Harrison 22e, pp. 84–85, 91, 506, 508–509; Basch 2017; Temel 2010; MASCC 2021; ASCO-SIO 2024; AGS Beers 2023; Hunter 2021",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 28,
+            "questionId": "mcq-1d48795cfd7c82a0d2603459"
+          },
+          {
+            "sitting": "2024-Sep",
+            "number": 11,
+            "questionId": "mcq-765f7737231c2578f2a85a38"
+          },
+          {
+            "sitting": "2024-Sep",
+            "number": 82,
+            "questionId": "mcq-3f018bbcbb31f1f29b15dfb4"
+          }
+        ],
         "revisionGroup": "Supportive & Palliative Care",
         "revisionRepeats": [
           "2.1",
@@ -25474,39 +25480,42 @@
     ],
     "95s": [
       {
-        "title": "MDS risk scoring (IPSS-R), frailty & treatment triggers",
-        "mnemonic": "Blasts, Cytogenetics, Hb, Platelets, ANC — score the clone, then check ADLs & frailty",
-        "page": "1484–1486",
+        "title": "MDS diagnosis, IPSS-R scoring, frailty & risk-adapted therapy",
+        "mnemonic": "IPSS-R = Cyto + Blasts (≤2/<5/5–10/>10) + Hb (≥10/8–<10/<8) + PLT (≥100/50–<100/<50) + ANC (<0.8 = 0.5 pt); then check ADLs & frailty",
+        "page": "1483–1486",
         "groups": [
           {
-            "title": "IPSS-R five scoring variables (p1485)",
+            "title": "Pathophysiology, suspicion & confirmation (p1483–1484)",
             "items": [
-              "Cytogenetics (0 to 4 points): Very good (0 points: –Y, del[11q]); Good (1 point: normal, del[5q], del[12p], double including del[5q]); Intermediate (2 points: del[7q], +8, +19, i[17q], other single or double); Poor (3 points: –7, inv[3]/del[3q], double including –7/del[7q], complex with 3 abnormalities); Very poor (4 points: complex with more than 3 abnormalities)",
-              "Bone marrow blasts (%): less than 2% scores 0 points; more than 2% to less than 5% scores 1 point; 5% to 10% scores 2 points; and more than 10% scores 3 points",
-              "Hemoglobin (g/dL): greater than 10 scores 0 points; 8 to less than 10 scores 1 point; and less than 8 scores 1.5 points",
-              "Platelets (×10⁹/L): 100 or higher scores 0 points; 50 to 100 scores 0.5 points; and below 50 scores 1 point [book table labels cells/µL without thousands multiplier]",
-              "Absolute neutrophil count (×10⁹/L): 0.8 or higher scores 0 points; below 0.8 (equivalent to 800 cells/µL) scores 0.5 points"
+              "Clonal hematopoietic stem-cell disorder causing ineffective hematopoiesis (progenitors fail to mature and differentiate) and peripheral cytopenias despite a typically hypercellular marrow (~20% hypocellular in Harrison 22e); ~80% occur in adults older than 70 years, estimated 3-year survival 45%",
+              "Frequent presentation: progressive macrocytic anemia followed by developing pancytopenia (most present with Hb <11 g/dL, platelets <100,000/µL, ANC <1,000/µL); exclude AML, aplastic anemia, B12/folate deficiency, copper deficiency, HIV, LGL leukemia, and heavy metal poisoning",
+              "Initial serologic workup: CBC with differential, reticulocytes, RBC folate, serum B12, iron studies, and peripheral smear (macrocytosis and hypogranular, hypolobated dysplastic neutrophils); bone marrow biopsy and aspirate with cytogenetic analysis (common lesions: chromosomes 5, 7, 8, 17, or 20) are required to confirm diagnosis"
             ]
           },
           {
-            "title": "Patient-level predictors beyond marrow score (p1484–1485)",
+            "title": "IPSS-R five scoring variables & corrected cutoffs (p1484–1485)",
             "items": [
-              "Clinical Frailty Scale (the clinician chooses one of nine grades, Figure 8-2, p124; Table 95-3 prints “9-item”) and MDS-specific frailty indices (42-item DAFI and 15-item DAFI weighted toward labs, fatigue, food preparation assistance, and 4-m walk time) predict overall survival (Table 95-3)",
-              "ADL dependence and high fatigue rating independently associated with shorter survival in nonintensively treated MDS/AML (p1484); IADL dependence, impaired cognition, or mobility limitation associated with higher likelihood of early therapy discontinuation (p1485)"
+              "Cytogenetics (0–4 points): Very good (0: –Y, del[11q]); Good (1: normal, del[5q], del[12p], double incl. del[5q]); Intermediate (2: del[7q], +8, +19, i[17q], other single/double); Poor (3: –7, inv[3]/del[3q], double incl. –7/del[7q], complex 3 abnormalities); Very poor (4: complex >3 abnormalities)",
+              "Bone marrow blasts (%): ≤2% = 0; >2% to <5% = 1; 5%–10% = 2; >10% = 3 (Table 95-1 misprints '< 2')",
+              "Hemoglobin (g/dL): ≥10 = 0; 8 to <10 = 1; <8 = 1.5 (Table 95-1 misprints '> 10')",
+              "Platelets (×10⁹/L): ≥100 = 0; 50 to <100 = 0.5; <50 = 1 (Table 95-1 misprints 'cells/µL' and '50–100')",
+              "Absolute neutrophil count (×10⁹/L): ≥0.8 = 0; <0.8 (below 800/µL) = 0.5 (Table 95-1 misprints 'cells/µL')",
+              "IPSS-R risk bands & median OS (Table 95-2 corrected): Very low ≤1.5 (8.8 y, 25% AML >14.5 y); Low >1.5–3.0 (5.3 y, AML 10.8 y; table misprints '< 1.5–3.0'); Intermediate >3–4.5 (3.0 y); High >4.5–6 (1.6 y); Very high >6 (0.8 y). Molecular IPSS-M (2022) is emerging as standard (Harrison 22e)."
             ]
           },
           {
-            "title": "Risk-adapted treatment thresholds (p1485–1486)",
+            "title": "Geriatric predictors & risk-adapted treatment (p1484–1486)",
             "items": [
-              "Erythropoietin (EPO) benefit is likeliest with lower-risk Revised International Prognostic Scoring System (IPSS-R), serum EPO below 500 mU/mL, low transfusion requirement, and shorter diagnosis-to-treatment interval; luspatercept-aamt decreased transfusions in low- or intermediate-risk myelodysplastic syndromes (MDS) with ringed sideroblasts failing erythropoiesis-stimulating agents (ESAs) (p1485)",
-              "Isolated del(5q) with transfusion dependence — lenalidomide is standard of care; primary toxicity is myelosuppression and dose adjustments are needed even for mild renal impairment (p1486)",
-              "Iron chelation: initiate for lower-risk myelodysplastic syndromes (MDS), ongoing transfusion dependence, and expected survival longer than 1 year (p1485)",
-              "Higher-risk myelodysplastic syndromes (MDS): hypomethylating agents (azacitidine improves survival even in patients older than 75 years; decitabine reduces transfusions and symptoms without definitive randomized survival benefit); myelosuppression often worsens for several months before response is detectable (p1485)"
+              "Non-IPSS-R predictors: comorbidity burden, ADL dependence and high fatigue (shorter OS in nonintensively treated MDS/AML), IADL/cognition/mobility impairment (early discontinuation), Clinical Frailty Scale (9-grade scale, Fig. 8-2 p124; Table 95-3 prints '9-item'), and 42-item/15-item MDS DAFI. Splenomegaly, B symptoms, age >75, and LDH >600 are NOT IPSS-R scoring variables.",
+              "Erythropoietin (ESA): benefit likeliest with lower-risk IPSS-R, serum EPO <500 mU/mL, low transfusion burden, and shorter diagnosis-to-treatment interval. Current practice: luspatercept outperformed epoetin alfa first-line in ESA-naive transfusion-dependent lower-risk MDS (COMMANDS, Lancet 2023).",
+              "Iron chelation: initiate for lower-risk MDS with ongoing transfusion dependence and expected survival >1 year.",
+              "Isolated del(5q) (5q– syndrome) with transfusion dependence: oral lenalidomide is standard of care (reduces transfusions, can reverse cytogenetics; watch myelosuppression and thrombosis; adjust dose even for mild renal impairment).",
+              "Higher-risk MDS: azacitidine improves OS (even >75 y), QOL, and time to AML; decitabine reduces transfusions/symptoms without definitive randomized OS gain (oral decitabine–cedazuridine now FDA-approved). Myelosuppression often worsens for several months before response (treat >6 mo / ≥4 cycles before assessing). RIC allo-HSCT is sole curative option for selected fit candidates."
             ]
           }
         ],
-        "note": "Original IPSS uses cytogenetics, marrow blasts, and number of cytopenic lineages (p1484). Age predicts survival (more impact in lower-risk disease) but is not a core IPSS-R table variable, nor are splenomegaly, B symptoms, or LDH. Table 95-2 prints \"< 1.5–3.0\" for Low risk (actual IPSS-R range above 1.5 to 3.0; median overall survival is 8.8 years for Very low, 5.3 years for Low, 3.0 years for Intermediate, 1.6 years for High, and 0.8 years for Very high).",
-        "source": "Hazzard 8e, Tables 95-1 to 95-4, p1484–1486",
+        "note": "Original IPSS (N = 816) used cytogenetics, marrow blasts, and number of cytopenic lineages (median OS >5 y low vs <1 y high). Age predicts OS in MDS (especially lower-risk) without entering the IPSS-R score table.",
+        "source": "Hazzard 8e, Tables 95-1 to 95-4, p1483–1486; Harrison 22e, Table 107-7, p816–818; Greenberg et al., Blood 2012",
         "tested": [
           {
             "sitting": "2024-May",
@@ -25519,91 +25528,117 @@
             "questionId": "mcq-c0958b48b6b8fb43106b759b"
           }
         ],
-        "revisionGroup": "Definition & diagnosis"
+        "revisionGroup": "Myelodysplastic syndromes"
       },
       {
-        "title": "Plasma cell disorders — diagnostic cutoffs, workup & myeloma therapy cautions",
-        "mnemonic": "MGUS <30 and <10, no CRAB; Smoldering ≥30 or 10–60%, no CRAB; Myeloma CRAB or ≥60% (book >60%)",
-        "page": "1501–1506",
+        "title": "AML and APL biology, geriatric assessment & therapy",
+        "mnemonic": "AML: age alone ≠ no benefit; GA (3MS <77, SPPB <9) predicts OS; Fit = 7+3 / CPX-351, Unfit = Ven + Aza; APL t(15;17) = ATRA STAT",
+        "page": "1486–1489",
         "groups": [
           {
-            "title": "Diagnostic criteria & progression rates (p1502–1503)",
+            "title": "Epidemiology, diagnosis & cytogenetic risk (p1486–1488)",
             "items": [
-              "Non-IgM monoclonal gammopathy of undetermined significance (MGUS): serum monoclonal protein (M-protein) below 30 g/L, bone marrow plasma cells below 10%, and no attributable CRAB end-organ damage (hypercalcemia, renal insufficiency, anemia, bone lesions) or amyloidosis; it progresses at about 1% per year to multiple myeloma, solitary plasmacytoma, or amyloidosis",
-              "IgM monoclonal gammopathy of undetermined significance (MGUS): serum M-protein below 30 g/L, bone marrow lymphoplasmacytic cells below 10%, and no Waldenström symptoms (anemia absent; hypercalcemia, renal insufficiency, and bone lesions not applicable); it progresses at 1.5% per year to Waldenström macroglobulinemia or amyloidosis",
-              "Light chain monoclonal gammopathy of undetermined significance (MGUS): no serum heavy chain by immunofixation, abnormal free light chain ratio, urinary M-protein below 500 mg per 24 hours (table omits '<'), bone marrow plasma cells below 10%, and no CRAB damage; it progresses at 0.3% per year to light chain multiple myeloma or amyloidosis",
-              "Smoldering myeloma: IgG or IgA M-protein of 30 g/L or higher or urine M-protein of 500 mg per 24 hours or higher and/or clonal marrow plasma cells of 10% to 60%, with no CRAB damage; 50% progress in 5 years (10% per year in the first 5 years; 70% at 10 years)",
-              "Multiple myeloma: attributable CRAB end-organ damage (hypercalcemia, renal insufficiency, anemia, bone lesions), or 60% or more clonal bone marrow plasma cells if CRAB criteria are absent (Table 95-14 prints “> 60%” and the p1503 text “more than 60%”) (about 90% progress within 2 years)"
+              "Median age at diagnosis 68–72 years (~1/3 aged ≥75 y); presents with marrow failure (anemia, thrombocytopenia, granulocytopenia), infection, bleeding, extramedullary infiltration (liver, spleen, skin, nodes, CNS), or leukostasis from high circulating blasts",
+              "Diagnosis: traditionally ≥20% myeloid blasts in bone marrow with immunophenotyping, cytogenetics, and molecular profiling. Current practice (WHO 5th ed 2022): blast threshold eliminated for AML with specific defining genetic lesions (PML::RARA, RUNX1::RUNX1T1, CBFB::MYH11, KMT2A, NPM1; Harrison 22e Table 109-2).",
+              "Cytogenetics is the single most important prognostic factor: core-binding factor [inv(16), t(8;21), t(16;16)] and APL [t(15;17)] = favorable; FLT3 mutation in normal karyotype = worse OS. Older adults have more unfavorable cytogenetics, MDR1 drug resistance, and secondary AML from MDS."
             ]
           },
           {
-            "title": "Laboratory & imaging traps (p1501, 1503–1504)",
+            "title": "Survival benefit, geriatric assessment & non-APL regimens (p1487–1489)",
             "items": [
-              "Routine SPEP (serum protein electrophoresis) can miss light-chain myeloma — obtain serum immunofixation (more sensitive, qualitative) and serum-free light chain assay (normal κ/λ ratio 0.26–1.65; renal impairment may elevate both chains while ratio stays close to normal) (p1501)",
-              "Concomitant explained anemia (eg, iron deficiency) or stable diabetic nephropathy does NOT satisfy myeloma end-organ damage (p1503)",
-              "Nuclear medicine bone scans are generally negative because myeloma lesions are purely lytic; use low-dose whole-body CT, PET-CT, or whole-body MRI rather than skeletal survey alone (p1504)"
+              "Untreated/unresponsive AML median survival is <2 months (infection, hemorrhage). Older adults (≥60 y) have higher treatment morbidity and mortality (especially >75 y), yet age alone inadequately predicts toxicity or benefit: both randomized trials and population data show survival advantage for antileukemic therapy over best supportive care (BSC) for many older adults.",
+              "Pretreatment geriatric assessment (prospective AML cohort ≥60 y, Klepin 2013): 92.6% impaired in ≥1 domain; impaired cognition (3MS <77) and impaired physical performance (SPPB <9) independently predicted worse OS; in less intensive therapy, ADL dependence and comorbidity predict OS.",
+              "Fit older adults (favorable/intermediate risk): intensive anthracycline + cytarabine (+ midostaurin for FLT3-mutated); CPX-351 (liposomal cytarabine/daunorubicin) improves OS in secondary AML aged 60–75 y; oral azacitidine maintenance improves OS in non-transplant CR; RIC allo-HSCT for selected CR candidates.",
+              "Unfit or ≥75 y: venetoclax + azacitidine (or decitabine/LDAC) is standard of care (VIALE-A median OS 14.7 vs 9.6 mo, rounded 15 vs 10 mo in Hazzard; watch cytopenias/infections). Reserve BSC alone for the frail, limited non-AML life expectancy, or hospice-preferring minority. Current practice adds IDH1/2 inhibitors (ivosidenib, olutasidenib, enasidenib), FLT3 inhibitors (gilteritinib, quizartinib), and menin inhibitors (revumenib)."
             ]
           },
           {
-            "title": "Myeloma drug & complication-prevention rules (p1504–1505)",
+            "title": "Acute promyelocytic leukemia (APL) emergency (p1489)",
             "items": [
-              "Low-dose dexamethasone (40 mg weekly) with lenalidomide had better overall survival than high-dose dexamethasone due to less VTE and infection toxicity (p1504)",
-              "Renal dosing — lenalidomide requires dose adjustment for renal insufficiency; bortezomib does not (once-weekly subcutaneous bortezomib is better tolerated; monitor peripheral neuropathy, cytopenias, and herpes zoster; patients receiving certain treatments should receive acyclovir or valacyclovir prophylaxis) (p1505)",
-              "Skeletal-related event prevention — IV bisphosphonates (zoledronic acid or pamidronate); use denosumab when renal impairment contraindicates bisphosphonates; give pneumococcal and annual influenza vaccines (p1505)"
+              "t(15;17) PML::RARA fusion; unique emergency presentation with bleeding from disseminated intravascular coagulation (DIC) causing early fatal hemorrhage",
+              "Start all-trans retinoic acid (ATRA) IMMEDIATELY upon suspicion; induction = ATRA + arsenic trioxide (ATO) for WBC ≤10,000/µL, or ATRA + anthracycline for WBC >10,000/µL; ~90% remission and DFS (~85% long-term survival in Harrison 22e)",
+              "Treat aggressively even in very old or frail adults given curative non-chemotherapy efficacy; monitor closely for APL differentiation syndrome in the first 3 weeks (treat with glucocorticoids; Harrison 22e p834)"
             ]
           }
         ],
-        "note": "Solitary plasmacytoma (with no clonal marrow plasma cells, 10% progress in 3 years; with minimal marrow involvement below 10%, 60% of bone or 20% of soft tissue cases progress in 3 years, Table 95-14) is treated with curative-intent radiation (p1506). AL amyloidosis coexists with myeloma in 10%; 24-hour urine protein electrophoresis shows largely albuminuria, deposit typing is required because an M-protein may coexist with another amyloid, and NT-proBNP, troponin-T, and serum-free light chains guide staging (p1506).",
-        "source": "Hazzard 8e, Table 95-14, p1501–1506",
+        "note": "SEER Figures 95-1 and 95-2 illustrate the steep age disparity in US AML survival (65+ markedly lower than <50 and 50–64), reflecting both harder-to-treat biology and historical under-treatment.",
+        "source": "Hazzard 8e, Figures 95-1 and 95-2, p1486–1489; Harrison 22e, p825–834; DiNardo et al., NEJM 2020; Klepin et al., Blood 2013",
         "tested": [
           {
-            "sitting": "2023-Jun",
-            "number": 18,
-            "questionId": "mcq-bd9893fe8c4027b4668a863e"
-          },
-          {
-            "sitting": "2025-Jun-Basic",
-            "number": 133,
-            "questionId": "mcq-39946414e0773be4fb99f910"
+            "sitting": "2025-Jun",
+            "number": 5,
+            "questionId": "mcq-68050a5cca6b5c86ca5a1754"
           }
         ],
-        "revisionGroup": "Definition & diagnosis",
-        "revisionRepeats": [
-          "3.1"
-        ]
+        "revisionGroup": "Acute myeloid leukemia"
       },
       {
-        "title": "CLL diagnosis, Rai staging, autoimmune hemolysis & BTK inhibitor cautions",
-        "mnemonic": "0 Lymphs · 1 Nodes · 2 Spleen/Liver · 3 Hb <11 · 4 Plt <100k",
-        "page": "1490–1492",
+        "title": "CML phases, TKI selection & monitoring",
+        "mnemonic": "t(9;22) BCR::ABL1 · 2nd-gen TKIs = faster/deeper, NO OS gain → pick TKI by comorbidity; daily adherence + PCR",
+        "page": "1489–1490",
         "groups": [
           {
-            "title": "Diagnosis & immunophenotype (p1490–1491)",
+            "title": "Biology, diagnosis & phases (p1489–1490)",
             "items": [
-              "Monoclonal B lymphocytes of 5 × 10⁹/L or higher with CD5+, CD20/23+, weak surface immunoglobulin (+/–), CD43+, CD10–, and CD103– by peripheral-blood flow cytometry; the smear shows mature-appearing lymphocytes and smudge cells, and bone marrow studies are usually unnecessary",
-              "Rule out mantle cell lymphoma (CD5+, CD23–, CD43+) with cyclin D1 or FISH for t(11;14); hairy-cell leukemia is CD103++ (Table 95-6, p1491)"
+              "Myeloproliferative disorder with excess mature granulocytes (segmented neutrophils, myelocytes), basophilia, eosinophilia, and hypercellular marrow (>10% of leukemias; average age ~65 y)",
+              "Defined by Philadelphia chromosome t(9;22) / BCR::ABL1 fusion (p1489 misprints 'ALB1'); confirm by peripheral-blood PCR or FISH, with bone marrow biopsy still required for complete cytogenetic evaluation",
+              "Chronic phase (~85% at diagnosis): <10% blasts (asymptomatic or fatigue, weight loss, splenomegaly). Accelerated phase: 10%–19% blasts, basophils ≥20% (Table 95-5 prints '>20%'), platelets <100,000/µL (unrelated to therapy) or >1,000,000/µL unresponsive, clonal evolution, or progressive leukocytosis/splenomegaly (WHO 5th ed 2022 proposed removing accelerated phase). Blast phase: ≥20% blasts or extramedullary/marrow blast clusters (85% myeloid, 15% lymphoid)."
             ]
           },
           {
-            "title": "Rai staging & treatment triggers (p1491)",
+            "title": "TKI selection, toxicities & monitoring (p1490)",
             "items": [
-              "Low risk (Stage 0: lymphocytosis only) — observe; leukocytosis alone does not require therapy, and leukostasis generally does not occur because lymphocytes are small and mature",
-              "Intermediate risk (Stage 1: nodes; Stage 2: spleen/liver ± nodes) — treat only for symptoms (symptomatic improvement does not appear to prolong survival)",
-              "High risk (Stage 3: hemoglobin below 11 g/dL; Stage 4: platelets below 100,000/mcL): treatment improves survival",
-              "Cytogenetics — del(13q) confers better prognosis; del(11q) and del(17p) confer worse prognosis (del 17p, TP53 mutation, and IGVH status guide initial systemic therapy)"
-            ]
-          },
-          {
-            "title": "Targeted therapy, autoimmune anemia & infection (p1491–1492, 1497)",
-            "items": [
-              "First-line targeted options — BTK (Bruton tyrosine kinase) inhibitors (ibrutinib, acalabrutinib) ± anti-CD20, or venetoclax ± obinutuzumab; BTK inhibitors increase bleeding risk (caution with antiplatelets or anticoagulants; concurrent warfarin generally contraindicated with ibrutinib on p1497) and cardiovascular risk (atrial fibrillation, heart failure, hypertension)",
-              "New anemia in CLL (Chronic lymphocytic leukemia) — obtain reticulocyte count and direct Coombs testing (IgG and C3) to distinguish hemolysis from decreased marrow production; treat autoimmune complications with steroids (IVIG for refractory red-cell aplasia)",
-              "Recurrent infections are the leading cause of death — give pneumococcal vaccine and boosters early while immune response is intact; IVIG may benefit those with recurrent bacterial infections"
+              "Imatinib replaced interferon-α + low-dose cytarabine due to superior responses and tolerability; durable control >10 years (10-year OS ~82%–85% in Harrison 22e)",
+              "Second-generation TKIs (dasatinib, nilotinib, bosutinib) yield faster and deeper responses than imatinib, with NO demonstrated overall-survival advantage to date",
+              "Choose first-line TKI in older adults by comorbidities and anticipated toxicities: heart failure, cardiotoxicity, QT prolongation, thrombosis/arterio-occlusive disease (nilotinib/ponatinib), pleural effusion/pulmonary hypertension (dasatinib), GI/hepatic/renal toxicity (bosutinib); imatinib has the longest-term safety data. Current practice: asciminib (STAMP inhibitor) approved, and treatment-free remission (TFR) possible after durable deep molecular response.",
+              "Daily adherence and serial PCR monitoring are critical. Allogeneic HSCT has minimal role in older chronic-phase CML; TKIs are initial therapy for accelerated/blast phase if not previously used."
             ]
           }
         ],
-        "note": "The rate of increase of leukocytosis is a better indicator of disease activity than the absolute count (p1491). Check the absolute neutrophil count rather than the neutrophil percentage when lymphocytosis is marked.",
-        "source": "Hazzard 8e, Tables 95-6 and 95-7, p1490–1492, 1497",
+        "note": "Myeloid blast crisis responds poorly to standard AML chemotherapy; lymphoid blast crisis can be controlled for 6–12 months with ALL-type regimens plus TKIs.",
+        "source": "Hazzard 8e, Table 95-5, p1489–1490; Harrison 22e, p834, 838, 840–841",
+        "tested": [
+          {
+            "sitting": "2023-Jun-Basic",
+            "number": 124,
+            "questionId": "mcq-356253b1a4c51ce96b4853a6"
+          }
+        ],
+        "revisionGroup": "Chronic myelogenous leukemia"
+      },
+      {
+        "title": "CLL diagnosis, Rai staging, targeted therapy & autoimmune complications",
+        "mnemonic": "0 Lymphs (observe, no leukostasis) · 1 Nodes · 2 Spleen/Liver · 3 Hb <11 · 4 PLT <100k; New anemia = Retics + Direct Coombs",
+        "page": "1490–1492, 1497",
+        "groups": [
+          {
+            "title": "Diagnosis, immunophenotype & smudge cells (p1490–1491)",
+            "items": [
+              "Most common leukemia in the Western Hemisphere; >95% B-cell CLL; median age ~70 y; ~25% diagnosed incidentally with asymptomatic lymphocytosis",
+              "Diagnosis: ≥5 × 10⁹/L monoclonal B lymphocytes on peripheral-blood flow cytometry coexpressing CD5+, CD20 (dim)/23+, CD43+, weak surface Ig (+/–), CD10–, CD103– (Table 95-6); smear shows mature lymphocytes and smudge cells; bone marrow biopsy is usually NOT needed",
+              "Rule out mantle cell lymphoma (CD5+, CD23–) with cyclin D1 or FISH for t(11;14); hairy-cell leukemia is CD103++. Always calculate absolute neutrophil count (ANC) when lymphocytosis lowers the neutrophil percentage."
+            ]
+          },
+          {
+            "title": "Rai staging, observation & cytogenetics (p1491)",
+            "items": [
+              "Stage 0 (Low risk: lymphocytosis only): observe without treatment; leukostasis generally does NOT occur because lymphocytes are small and mature; rate of rise reflects activity better than absolute count",
+              "Stage 1 (nodes) & Stage 2 (spleen/liver ± nodes) (Intermediate risk): treat only for symptoms (does not appear to prolong survival)",
+              "Stage 3 (Hb <11 g/dL) & Stage 4 (platelets <100,000/µL) (High risk): treatment improves survival. Cytogenetics: del(13q) = better prognosis; del(11q) and del(17p) = worse prognosis (del[17p], TP53, and IGHV guide systemic therapy)."
+            ]
+          },
+          {
+            "title": "Targeted therapy, bleeding, autoimmune anemia & infections (p1491–1492, 1497)",
+            "items": [
+              "First-line targeted therapy (not curative for most patients): covalent BTK inhibitors (ibrutinib, acalabrutinib, zanubrutinib) ± anti-CD20, or fixed-duration (1 y) venetoclax + obinutuzumab; in frail/comorbid older adults (CIRS >6), obinutuzumab + chlorambucil improved PFS (26.7 vs 11.1 mo) and OS over chlorambucil alone. Current practice: 2nd-gen BTKi (acalabrutinib [ELEVATE-RR], zanubrutinib [ALPINE]) are preferred over ibrutinib for lower AFib/hypertension/bleeding; pirtobrutinib approved after BTKi + BCL2i (Harrison 22e).",
+              "BTK-inhibitor cautions: increases bleeding risk even with normal platelets—review risk vs benefit of concurrent antiplatelets (aspirin) and anticoagulants (major hemorrhage 3.1% alone -> 4.4% antiplatelet -> 6.1% anticoagulant per Imbruvica label; Hazzard p1497 inaccurately cites CYP3A as sole warfarin reason); watch atrial fibrillation, heart failure, and hypertension.",
+              "New anemia in CLL: check reticulocyte count and direct Coombs testing (IgG and C3) to distinguish Coombs-positive autoimmune hemolytic anemia (most common autoimmune cytopenia) from decreased marrow production (infiltration or PRCA); treat autoimmune cytopenias with glucocorticoids (IVIG for refractory PRCA/ITP).",
+              "Recurrent infections are the leading cause of death (~30%–50% in Harrison 22e): administer pneumococcal vaccine and boosters early while immune response is intact (avoid live vaccines); IVIG may benefit patients with recurrent bacterial infections and hypogammaglobulinemia."
+            ]
+          }
+        ],
+        "note": "Check ANC rather than neutrophil percentage in marked lymphocytosis: e.g., 11% of WBC 31.2 × 10³/µL is ANC 3,432/µL—not neutropenia.",
+        "source": "Hazzard 8e, Tables 95-6 and 95-7, p1490–1492, 1497; Harrison 22e, Tables 112-2 to 112-5, p852–856; Imbruvica FDA label 5.1",
         "tested": [
           {
             "sitting": "2020",
@@ -25616,55 +25651,175 @@
             "questionId": "mcq-d7ef5d7a467c8ade6436f4f5"
           }
         ],
-        "revisionGroup": "Definition & diagnosis"
+        "revisionGroup": "Chronic lymphocytic leukemia"
       },
       {
-        "title": "Signature hematologic translocations, lymphoma biopsy & myeloid leukemia emergencies",
-        "mnemonic": "8;14 Burkitt MYC · 14;18 Follicular BCL-2 · 11;14 Mantle BCL-1 · 15;17 APL PML-RARα · 9;22 CML BCR-ABL1",
-        "page": "1487–1500",
+        "title": "Lymphoma biopsy, signature translocations, staging & prognostic scores",
+        "mnemonic": "8;14 Burkitt MYC · 14;18 FL BCL-2 · 11;14 MCL BCL-1 · 11;18 MALT API2/MALT1 · 2;5 ALCL ALK; FNA ≠ subtype",
+        "page": "1492–1497, 1501",
         "groups": [
           {
-            "title": "High-yield translocations & genetics (p1487–1489, 1494–1495)",
+            "title": "Presentation, biopsy & infectious/immune etiology (p1492–1494)",
             "items": [
-              "Burkitt lymphoma — t(8;14)(q24;32) or t(8;22), C-MYC and IGH (Table 95-9, p1494)",
-              "Follicular lymphoma — t(14;18)(q32;q21), BCL-2 and IgH; Mantle cell lymphoma — t(11;14)(q13;q32), BCL-1 and IgH (Table 95-9)",
-              "MALT lymphoma — t(11;18)(q21;q21), AP12/MALT and BCL-10; Anaplastic large-cell — t(2;5)(p23;q35), ALK; diffuse large B-cell lymphoma (DLBCL) 'double hit' (about 10%) — concurrent BCL2 t(14;18) and cMYC t(8;14) (or less frequently BCL6) (p1494–1495)",
-              "AML — core-binding factor [inv(16), t(8;21), t(16;16)] and APL [t(15;17), PML-RARα] carry better prognosis; FLT-3 mutation in normal-karyotype AML worsens overall survival; older adults more often have unfavorable cytogenetics, MDR1 drug resistance, and secondary AML from antecedent MDS (p1487–1488)",
-              "Chronic myelogenous leukemia (CML) — Philadelphia chromosome t(9;22) / BCR-ABL1 (p1489; book misprints 'ALB1'); Blast phase is 20% or more blasts or extramedullary blasts or large marrow foci (Table 95-5)"
+              "NHL (US: 80%–85% B-cell, 15%–20% T-cell, <1% NK-cell; 8th leading US cancer death). B symptoms: fever >38°C, weight loss >10% in 6 mo, drenching night sweats (up to 40% of NHL; ~50% aggressive vs <25% indolent).",
+              "Infectious/immune associations: HIV, HTLV-1 (p1493 misprints 'atrophic'), EBV (EBV+ DLBCL; worsens HL outcomes in older adults), HCV, HBV, H. pylori, HHV-8; autoimmune diseases (RA, SLE, Sjögren, Hashimoto, celiac) and immunosuppression.",
+              "Biopsy rule: excisional or incisional core lymph node biopsy is preferred. Fine-needle aspiration (FNA) may help initially distinguish reactive vs carcinoma vs lymphoma but is NOT adequate to identify lymphoma subtype (intact architecture and tissue needed for IHC, flow cytometry, FISH, cytogenetics, PCR clonality, GEP)."
             ]
           },
           {
-            "title": "Lymphoma biopsy & age-adapted therapy pearls (p1494, 1497–1500)",
+            "title": "Signature translocations (Table 95-9, p1494–1495)",
             "items": [
-              "Excisional or incisional core lymph node biopsy is preferred; FNA may help initially discriminate reactive vs carcinoma vs lymphoma but is NOT adequate for identifying lymphoma subtype (p1494)",
-              "Diffuse large B-cell lymphoma (DLBCL): anthracycline-based R-CHOP 21 (6 to 8 cycles) is potentially curable (doxorubicin cardiomyopathy risk increases significantly above 400 mg/m² lifetime dose); attenuated R-mini-CHOP (about 50% relative dose intensity [RDI]) is used in selected adults aged 80 years or older (p1497–1498, Table 95-12)",
-              "Hodgkin lymphoma — in early-stage disease (stage I-IIA), older patients receive AVD without bleomycin after 2 cycles of ABVD to protect against pulmonary toxicity (p1500)"
+              "Burkitt lymphoma: t(8;14)(q24;q32) (80%) or t(8;22)/t(2;8) — C-MYC + IGH/IgL/IgK",
+              "Follicular lymphoma: t(14;18)(q32;q21) — BCL-2 + IgH; Mantle cell lymphoma: t(11;14)(q13;q32) — BCL-1 (CCND1) + IgH",
+              "MALT lymphoma: t(11;18)(q21;q21) — API2/MALT1 (Table 95-9 misprints 'AP12/MALT, BCL-10'; BCL10/IgH is t(1;14) per Harrison Table 113-4)",
+              "Anaplastic large-cell lymphoma: t(2;5)(p23;q35) — NPM1/ALK; Lymphoplasmacytic lymphoma/WM: t(9;14) PAX5/IgH (and MYD88 L265P in >90% per Harrison 22e)",
+              "Double-hit DLBCL (~10%): concurrent BCL2 t(14;18) + MYC t(8;14) (or BCL6) rearrangements — aggressive, older age, higher CNS risk; ~1/3 are double expressers (BCL2 + MYC protein)"
             ]
           },
           {
-            "title": "AML, APL & CML management rules (p1487–1490)",
+            "title": "Lugano staging, prognostic scores & geriatric assessment (p1495–1497, 1501)",
             "items": [
-              "Acute myeloid leukemia (AML, 20% or more myeloid blasts): antileukemic therapy improves survival over best supportive care (BSC) for many older adults. Venetoclax plus azacitidine, decitabine, or low-dose cytarabine has become a standard-of-care option for older adults not fit for intensive chemotherapy (median overall survival 15 months compared with 10 months in the registration trial); CPX-351 improves survival in secondary AML (ages 60 to 75); pretreatment geriatric assessment (cognition, short physical performance battery [SPPB], activities of daily living [ADLs], comorbidity) predicts survival (p1487–1489)",
-              "Acute promyelocytic leukemia (APL) emergency: presents with bleeding secondary to disseminated intravascular coagulation (DIC); start all-trans retinoic acid (ATRA) immediately on suspicion (ATRA plus arsenic trioxide [ATO] for white blood cell count [WBC] of 10,000/µL or less; add an anthracycline for WBC above 10,000/µL; about 90% remission and disease-free survival) (p1489)",
-              "CML — oral TKIs (tyrosine kinase inhibitor) durably control chronic phase; choose first-line TKI by cardiac/QT/thrombotic comorbidity (second-generation TKIs give faster and better responses with no demonstrated OS difference vs imatinib); daily adherence and PCR (polymerase chain reaction) monitoring are critical (p1490)"
+              "Lugano 2014 (Table 95-10): integrates ¹⁸F-FDG PET-CT (Deauville 5-point scale) for FDG-avid lymphomas; drops A/B suffixes except in HL; drops routine bone marrow biopsy in HL and most DLBCL if PET-CT negative for bone disease. End-of-treatment complete metabolic response = CR even with residual mass; routine surveillance scans discouraged (p1501).",
+              "Prognostic indices (Table 95-11 corrected): IPI (age >60, stage III/IV, PS >1, LDH >ULN, >1 extranodal site [table misprints '> 2']); FLIPI (age >60, stage III/IV, Hb <12 g/dL [table misprints 'g/L'], LDH >ULN, >4 nodal sites); IPS in HL (age >45, stage IV, Hb <10.5 g/dL [misprints 'g/L'], albumin <4 g/dL, WBC ≥15,000/µL, ALC <600/µL or <8%, male).",
+              "CGA in NHL: 60%–70% of older NHL patients have comorbidity (higher TRM and failure); NCCN/ASCO/SIOG recommend CGA. Tucci DLBCL study (>69 y): CGA fit (46%) vs nonfit OS 84% vs 47% (p < 0.0001), no curative-intent benefit in frail; FIL simplified CGA uses age ≥80, CIRS-G, ADLs, IADLs."
             ]
           }
         ],
-        "note": "Lugano staging integrates PET/CT for FDG-avid lymphomas and drops A/B qualifiers except in HL (p1495, Table 95-10). In follicular lymphoma, asymptomatic low-burden disease may be expectantly monitored without hurting OS; rapid nodal growth, new B symptoms, hypercalcemia, or rising LDH suggests transformation (p1499–1500, Table 95-13).",
-        "source": "Hazzard 8e, Tables 95-5, 95-9, 95-10, 95-12, 95-13, p1487–1500",
+        "note": "CNS relapse risk in DLBCL (CNS-IPI): 6 factors — age, performance status, LDH, stage, extranodal sites, and kidney/adrenal involvement; CSF evaluation includes cell count, glucose, protein, cytology, and flow cytometry (p1495).",
+        "source": "Hazzard 8e, Tables 95-8 to 95-11, p1492–1497, 1501; Harrison 22e, Tables 113-4 and 113-7, p854, 860–861, 869",
         "tested": [
           {
             "sitting": "2023-Jun-Basic",
             "number": 124,
             "questionId": "mcq-356253b1a4c51ce96b4853a6"
-          },
-          {
-            "sitting": "2025-Jun",
-            "number": 5,
-            "questionId": "mcq-68050a5cca6b5c86ca5a1754"
           }
         ],
-        "revisionGroup": "Definition & diagnosis"
+        "revisionGroup": "Lymphomas"
+      },
+      {
+        "title": "DLBCL, follicular lymphoma & Hodgkin lymphoma management",
+        "mnemonic": "DLBCL = R-CHOP (Dox >400 mg/m² heart) / R-mini-CHOP ≥80 y; FL = observe low-burden (GELF to treat); HL = drop Bleo after 2 ABVD",
+        "page": "1497–1501",
+        "groups": [
+          {
+            "title": "Diffuse large B-cell lymphoma (DLBCL) (p1497–1499)",
+            "items": [
+              "Most common NHL (~30% globally; median age ≥65 y); rapidly fatal untreated, potentially curable (60%–70% OS) with R-CHOP 21 × 6–8 cycles",
+              "Key drug toxicities in older adults: doxorubicin cardiomyopathy risk rises significantly above 400 mg/m² lifetime (hypertension is a risk factor); neuropathic agents (vincristine, brentuximab, bortezomib) cause grade 2 neuropathy impairing ADLs/IADLs and increasing falls",
+              "Prephase (1 wk corticosteroid + single vincristine in RICOVER-60) suggested 50% reduction in cycle 1–2 TRM; R-mini-CHOP (~50% RDI) for age ≥80 y gives 2-y PFS 47%, 2-y OS 59%, TRM 8% (Table 95-12); non-anthracycline curative options include R-miniCEOP, R-GCVP, R-bendamustine",
+              "CAR-T toxicities: cytokine release syndrome (CRS, mimics sepsis within hours to days) and neurotoxicity (ICANS; ZUMA-1 ≥65 y had similar/better efficacy but higher grade ≥3 neurotoxicity: 44% vs 28%). Current practice: Pola-R-CHP 1L (IPI ≥2), 2L CAR-T (axi-cel, liso-cel) for refractory/early (<12 mo) relapse, and CD20×CD3 bispecifics (epcoritamab, glofitamab) (Harrison 22e p863)."
+            ]
+          },
+          {
+            "title": "Follicular lymphoma (FL) & transformation (p1499–1500)",
+            "items": [
+              "2nd most common US NHL (~30%; average survival >15 y; marrow involvement up to 70%). Localized stage I–II (5%–10%): radiation alone cures ~50%. Asymptomatic low-burden advanced FL: expectant monitoring (no OS loss; median time to treatment ~3 y; 10%–15% spontaneous regression).",
+              "GELF high-tumor-burden criteria (Table 95-13 corrected): ≥3 nodal sites ≥3 cm, single site ≥7 cm, symptomatic splenomegaly, cytopenias (ANC <1.0 × 10⁹/L [table prints 'WBC < 1'] or PLT <100 × 10⁹/L), leukemic >5 × 10⁹/L, pleural effusion/ascites, B symptoms, elevated LDH or B2M ≥3 mg/L (table misprints 'g/dL'), PS ≥1.",
+              "Transformation to DLBCL (up to 50% in Hazzard; ~3%/y in Harrison): rapid nodal growth, new B symptoms, hypercalcemia, high LDH/Ki-67/PET SUV -> treat per DLBCL (median survival <2 y in Hazzard). Current practice: BR is standard 1L; R² (rituximab-lenalidomide) chemo-free option; PI3K inhibitors (idelalisib, duvelisib, copanlisib) withdrawn for FL; mosunetuzumab, tazemetostat, and CAR-T approved in R/R FL (Harrison 22e p864)."
+            ]
+          },
+          {
+            "title": "Hodgkin lymphoma (HL) in older adults (p1500–1501)",
+            "items": [
+              "Bimodal age peaks (20s–30s and 60s–70s; median 39 y); Reed-Sternberg cells (CD15+, CD30+); potentially curable though outcomes lag in age ≥60 y",
+              "Early-stage (I–IIA): ABVD ± radiation; bleomycin pulmonary toxicity outweighs benefit after 2 cycles, so older patients receive AVD without bleomycin after 2 cycles of ABVD",
+              "Advanced-stage (III/IV): ABVD or brentuximab vedotin + AVD (A-AVD; ECHELON-1 improved PFS and OS over ABVD). Note p1500 misprints 'six cycles of ABVD' when describing Evens et al. (JCO 2018) sequential BV + AVD (without bleomycin). Current practice: nivolumab + AVD (SWOG S1826) showed superior PFS and better tolerability vs BV-AVD (Harrison 22e p870)."
+            ]
+          }
+        ],
+        "note": "In follicular lymphoma, bendamustine–rituximab, R-CHOP, and R-CVP achieve 80%–95% overall response rates; single-agent rituximab or low-dose radiation can palliate frail older adults.",
+        "source": "Hazzard 8e, Tables 95-12 and 95-13, p1497–1501; Harrison 22e, p863–864, 870; Evens et al., JCO 2018",
+        "tested": [],
+        "revisionGroup": "Lymphomas"
+      },
+      {
+        "title": "Monoclonal protein testing, MGUS, smoldering & multiple myeloma criteria",
+        "mnemonic": "MGUS <30 g/L & <10%, no CRAB; SMM ≥30 g/L (or urine ≥500 mg) or 10%–<60%, no CRAB; MM = attributable CRAB or SLiM (≥60% / FLC ≥100 / >1 MRI)",
+        "page": "1501–1504",
+        "groups": [
+          {
+            "title": "Monoclonal protein laboratory workup (p1501)",
+            "items": [
+              "~20% of myelomas secrete light chains only (filtered/cleared by kidneys): routine SPEP can show NO M-spike (low total protein with normal albumin = low globulin clue)",
+              "Serum immunofixation (SIFE) is more sensitive than SPEP (qualitative; confirms clonality and heavy/light chain type); 24-hour UPEP + UIFE quantitate and type urinary light chains (dipsticks are unreliable for light chains)",
+              "Serum free light chain (FLC) assay quantifies κ and λ: normal κ/λ ratio 0.26–1.65 (higher in κ clone, lower in λ clone; renal impairment elevates both absolute levels while the ratio remains close to normal)"
+            ]
+          },
+          {
+            "title": "IMWG 2014 diagnostic criteria & progression rates (Table 95-14 corrected, p1502–1503)",
+            "items": [
+              "Non-IgM MGUS: serum M-protein <30 g/L, clonal marrow plasma cells <10%, no attributable CRAB or amyloidosis -> progresses ~1%/year to MM, plasmacytoma, or AL amyloidosis; monitor q6–12 mo, no therapy",
+              "IgM MGUS: serum M-protein <30 g/L, marrow lymphoplasmacytic cells <10%, no Waldenström symptoms -> progresses 1.5%/year to Waldenström macroglobulinemia or amyloidosis (generally NOT to MM)",
+              "Light chain MGUS: no serum heavy chain on SIFE, abnormal FLC ratio, urinary M-protein <500 mg/24 h (Table 95-14 omits '<'), marrow plasma cells <10%, no CRAB -> progresses 0.3%/year",
+              "Smoldering multiple myeloma (SMM): serum IgG/IgA ≥30 g/L OR urine ≥500 mg/24 h AND/OR clonal marrow plasma cells 10% to <60% (Table 95-14 prints '10%–60%'), no CRAB/SLiM -> 50% progress in 5 y (10%/y first 5 y; 70% at 10 y); monitor q3–6 mo. Current practice: FDA approved SC daratumumab for high-risk SMM in 2025.",
+              "Multiple myeloma (MM): attributable CRAB (Ca >11 mg/dL or >1 above ULN; Cr >2 mg/dL or CrCl <40 mL/min; Hb <10 g/dL or >2 below LLN; ≥1 lytic bone lesion) OR SLiM biomarker without CRAB: ≥60% clonal marrow plasma cells (~90% progress within 2 y; book prints '> 60%' / 'more than 60%'), involved/uninvolved FLC ratio ≥100 (involved ≥100 mg/L), or >1 MRI focal lesion ≥5 mm (Harrison 22e Table 116-1)."
+            ]
+          },
+          {
+            "title": "Geriatric attribution & bone imaging traps (p1503–1504)",
+            "items": [
+              "Multimorbidity attribution rule: anemia explained by iron deficiency or stable CKD explained by established diabetic nephropathy does NOT satisfy myeloma CRAB end-organ damage",
+              "Bone imaging: low-dose whole-body CT, ¹⁸F-FDG PET-CT (p1503 misprints '15-fluorodeoxyglucose'), or whole-body MRI replace skeletal survey alone; nuclear medicine bone scans are generally NEGATIVE because myeloma lesions are purely lytic"
+            ]
+          }
+        ],
+        "note": "MGUS prevalence is ~3% in the US (1%–5% globally), increasing with age, male sex, African-American race, and first-degree family history; virtually all multiple myeloma is preceded by MGUS.",
+        "source": "Hazzard 8e, Table 95-14, p1501–1504; Harrison 22e, Table 116-1, p888–889",
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 18,
+            "questionId": "mcq-bd9893fe8c4027b4668a863e"
+          },
+          {
+            "sitting": "2025-Jun-Basic",
+            "number": 133,
+            "questionId": "mcq-39946414e0773be4fb99f910"
+          }
+        ],
+        "revisionGroup": "Plasma cell disorders"
+      },
+      {
+        "title": "Active myeloma therapy, renal dosing, skeletal protection, plasmacytoma & AL amyloidosis",
+        "mnemonic": "Dex 40 mg qwk > high-dose; Len = renal adjust, Bortez = NO renal adjust (+ zoster ppx); SRE = Pamidronate/Zoledronate or Xgeva 120 mg SC q4wk",
+        "page": "1504–1506",
+        "groups": [
+          {
+            "title": "Staging, frailty & systemic myeloma drugs (p1504–1506)",
+            "items": [
+              "Presentation: bone pain (3/5; back pain <1 y), fatigue (1/3), elevated protein gap; spinal cord compression = emergency (surgical decompression + radiation). R-ISS combines albumin, β2-microglobulin, LDH, and high-risk FISH [t(4;14), t(14;16), del(17p)]. IMWG frailty score uses age >80, ADLs/IADLs, comorbidities.",
+              "Low-dose dexamethasone (40 mg weekly) + lenalidomide had BETTER OS than high-dose dexamethasone despite lower response rate due to fewer VTE and infections; stopping steroids after 9 months in intermediate-fit older adults improved EFS.",
+              "Lenalidomide (continuous Rd > MPT and fixed 18-mo Rd): toxicities = VTE (needs thromboprophylaxis) and cytopenias; REQUIRES renal dose adjustment. Bortezomib: once-weekly SC far better tolerated than twice-weekly IV; toxicities = peripheral neuropathy, cytopenias, herpes zoster; does NOT require renal dose adjustment.",
+              "Carfilzomib = cardiotoxicity/dyspnea caution; daratumumab (anti-CD38 IV/SC) = infusion reactions and infection; fit adults (<75 y, select older) may undergo HDT/ASCT. Current practice: 4-drug induction (daratumumab/isatuximab + VRd/KRd), BCMA CAR-T (ide-cel, cilta-cel), and bispecifics (teclistamab, elranatamab, talquetamab) (Harrison 22e p890–892)."
+            ]
+          },
+          {
+            "title": "Skeletal-related event (SRE) & infection prophylaxis (p1505)",
+            "items": [
+              "IV bisphosphonates (zoledronic acid 4 mg or pamidronate 90 mg monthly × 12–24 mo, then q2–3 mo; monitor creatinine and jaw osteonecrosis) prevent fractures and painful lytic lesions even with normal serum calcium",
+              "Denosumab (RANK-L inhibitor) is used when renal impairment contraindicates bisphosphonates — MUST use oncology dose Xgeva 120 mg SC every 4 weeks, NOT osteoporosis Prolia 60 mg SC q6mo (give calcium/vitamin D alongside to prevent hypocalcemia)",
+              "Infection prophylaxis: pneumococcal (conjugate preferred) and annual influenza vaccines (plus COVID-19); herpes zoster prophylaxis (acyclovir/valacyclovir) with bortezomib or anti-CD38 therapy"
+            ]
+          },
+          {
+            "title": "Solitary plasmacytoma & Primary (AL) amyloidosis (p1506)",
+            "items": [
+              "Solitary plasmacytoma (bone = axial skeleton/vertebrae/pelvis; extramedullary = upper aerodigestive tract): no CRAB, 0% marrow plasma cells (10% -> MM in 3 y) or <10% minimal marrow involvement (60% bone / 20% soft tissue -> MM in 3 y); curative-intent radiation (~40 Gy) is standard",
+              "AL amyloidosis (~10/million/y; coexists with MM in 10%): nephrotic proteinuria (largely albuminuria on 24-h UPEP), restrictive cardiomyopathy, neuropathy, macroglossia, periorbital purpura; confirm by fat pad aspirate/biopsy (Congo red) and ALWAYS type the deposit (laser microdissection + tandem mass spectrometry is now the diagnostic standard; Harrison 22e p895, 898)",
+              "AL staging uses NT-proBNP, troponin-T, and serum FLCs (cardiac involvement median OS <6 mo vs ~8 y without high-risk factors). Current practice: daratumumab + CyBorD is FDA-approved frontline for transplant-ineligible AL amyloidosis (Harrison 22e p898)."
+            ]
+          }
+        ],
+        "note": "Calcium plus vitamin D alone are not proven to prevent myeloma skeletal events, and calcitonin loses efficacy within 24–48 hours (tachyphylaxis).",
+        "source": "Hazzard 8e, p1504–1506; Harrison 22e, p890–893, 895, 898; Velcade, Revlimid, Xgeva, Prolia FDA labels",
+        "tested": [
+          {
+            "sitting": "2021-Dec",
+            "number": 23,
+            "questionId": "mcq-7f65ec8a88d55d3dce770791"
+          }
+        ],
+        "revisionGroup": "Plasma cell disorders"
       }
     ],
     "96s": [

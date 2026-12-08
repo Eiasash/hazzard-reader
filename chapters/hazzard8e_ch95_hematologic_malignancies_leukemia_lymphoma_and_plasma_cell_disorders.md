@@ -72,7 +72,7 @@ Selection of treatment for patients with MDS depends not only on disease risk st
 
 ![Table 95-1](hazzard8e_ch95_table-95-1_p1485.webp)
 
-> **[sic]** In IPSS-R the neutrophil cutoff is 0.8 × 10⁹/L (800 cells/µL) and the platelet cutoffs are 100 and 50 × 10⁹/L (100,000 and 50,000 cells/µL). Table 95-1 labels both rows cells/µL but displays the scaled numerical cutoffs (≥ 100, 50–100, < 50 and ≥ 0.8, < 0.8). [Greenberg et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22740453/).
+> **[sic]** In IPSS-R the neutrophil cutoff is 0.8 × 10⁹/L (800 cells/µL) and the platelet cutoffs are 100 and 50 × 10⁹/L (100,000 and 50,000 cells/µL). Table 95-1 labels both rows cells/µL but displays the scaled numerical cutoffs (≥ 100, 50–100, < 50 and ≥ 0.8, < 0.8; the middle platelet band is 50 to < 100 × 10⁹/L without overlapping ≥ 100, blasts ≤ 2%, and hemoglobin ≥ 10 g/dL). [Greenberg et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22740453/).
 
 > *[sic — Table 95-1 prints the lowest marrow-blast band as “< 2” and the hemoglobin band scoring 0 as “> 10”, so a value of exactly 2% or 10 g/dL falls in no band; the IPSS-R bands are ≤ 2% blasts and ≥ 10 g/dL hemoglobin (Harrison 22e, Table 107-7, p. 817).]*
 
@@ -172,6 +172,8 @@ The disease characteristically proceeds through three phases: chronic (present i
 
 *Table 95-5, printed p. 1489.*
 
+> **[sic]** Table 95-5 prints "Peripheral basophilia > 20%" and omits "unrelated to therapy" for thrombocytopenia < 100,000/µL; standard accelerated-phase criteria use ≥ 20% basophils and persistent thrombocytopenia < 100 × 10⁹/L unrelated to therapy (Harrison 22e, p. 838). Note also that the 2022 WHO 5th edition proposed removing accelerated phase in favor of high-risk chronic phase and blast phase.
+
 <a id="p1490"></a>**[p. 1490]**
 
 of the chronic phase is highly variable. In the chronic phase, the disease is easily controlled without aggressive therapy. Many patients are asymptomatic (diagnosis prompted by leukocytosis), common symptoms include fatigue, weight loss, and abdominal fullness or pain related to splenomegaly. The accelerated phase begins with gradual increases in white cells, platelets, and spleen size. Initially good maturation persists, but eventually more blasts are seen in the peripheral blood. The terminal phase of the disease is indistinguishable from acute leukemia. The blasts have myeloid surface markers in 85% of the patients and lymphoid markers in the remaining 15%.
@@ -268,6 +270,8 @@ Evaluation and staging Evaluation of a patient with suspected lymphoma includes 
 
 *Table 95-9, printed p. 1494.*
 
+> **[sic]** In the MALT lymphoma row, Table 95-9 prints "AP12/MALT, BCL-10" for t(11;18)(q21;q21); the fusion is API2/MALT1 (with the letter I, not numeral 1), whereas BCL10/IgH results from a separate t(1;14) translocation (Harrison 22e, Table 113-4, p. 860). Also note typographical slips "t(8;14)(q24;32)" (missing q before 32) and "t(14;18))(q32;q21)" (extra parenthesis).
+
 A biopsy is required for diagnosis and classification of NHL and HL. Generally, an excisional or incisional core lymph node biopsy is preferred given the requirements for increasingly complex pathologic diagnostic evaluations. Fine-needle aspiration is often helpful as an initial discriminator between reactive adenopathy, carcinoma, and lymphoma but is not adequate for identifying lymphoma subtype. Studies needed include morphologic assessment, immunohistochemical (IHC) staining, flow cytometry, FISH testing, cytogenetics, polymerase chain reaction (PCR) studies for clonality (immunoglobulin gene rearrangement studies for B-cell clonality, T-cell receptor gene rearrangements for T-cell lymphomas), and increasingly gene expression profiling (GEP). Functional imaging (eg, positron emission tomography [PET] scan) may direct the site of biopsy when discordant fluorodeoxyglucose (FDG) avidity is present, with the most metabolically active lesions generally representing the most aggressive biology.
 
 Ann Arbor Staging System Originally developed in 1974 for HL, the Ann Arbor staging system was the equivalent of the TNM (tumor-lymph node-metastasis) staging system for lymphoid malignancies. This staging system defines disease location and extent and prognostic information, permitting cross-study comparisons, and establishes baseline disease extent to allow for response comparison. Modified in 1988, the Cotswold classification formally included CT scans and designations for bulky disease (X), dividing HL patients in four stages, with A and B subclassifications based on the absence or presence of B symptoms. Universally accepted response criteria in NHL and HL were published in 1999 by the NCI Working Group and revised in 2007 by the International Working Group (IWG) to incorporate PET and bone marrow immunohistochemistry (IHC)/flow in response assessment. This has formed the foundation for staging and response evaluations for NHL and HL over the last decades, acknowledging certain histologies have warranted their own staging and response assessment given varied clinical course (eg, CLL/SLL, Waldenström macroglobulinemia, cutaneous T-cell lymphoma).
@@ -302,7 +306,7 @@ Recently, a predictive model for DLBCL risk of CNS relapse was reported. This va
 
 ![Table 95-11](hazzard8e_ch95_table-95-11_p1496.webp)
 
-> **[sic]** Table 95-11 prints hemoglobin thresholds in g/L (< 12 g/L for FLIPI/FLIPI2 and < 10.5 g/L for IPS); the standard clinical units are g/dL (< 12 g/dL and < 10.5 g/dL).
+> **[sic]** Table 95-11 prints hemoglobin thresholds in g/L (< 12 g/L for FLIPI/FLIPI2 and < 10.5 g/L for IPS); the standard clinical units are g/dL (< 12 g/dL and < 10.5 g/dL). Table 95-11 also prints IPI extranodal sites as "ENS > 2" (classic IPI is > 1 extranodal site, i.e., ≥ 2 sites; Harrison 22e, Table 113-7, p. 861) and IPS white blood cell count as "WBC > 15" without units (standard IPS is ≥ 15,000/µL; Harrison 22e, p. 869).
 
 *Table 95-11, printed p. 1496.*
 
@@ -327,6 +331,8 @@ Neuropathic agents: Vinca alkaloids (vincristine, vinblastine), cisplatin, oxali
 Anthracycline. Doxorubicin is one of the most active and essential agents in the treatment of aggressive histologies such as DLBCL and HL. The anthracyclines are associated with a defined risk of anthracycline-induced cardiomyopathy that is related to cumulative dose (although rarely idiopathic), with risk increasing significantly with doxorubicin equivalents in excess of 400 mg/m<sup>2</sup> lifetime. Hypertension is an established risk factor. Infusional doxorubicin and liposomal doxorubicin may have an increased safety margin, and a variety of non-anthracycline regimens exist when there is an absolute contraindication that may still preserve a curative intent.
 
 Small Molecule Inhibitors Ibrutinib is a small molecule inhibitor of Bruton tyrosine kinase (BTK), FDA approved for the treatment of CLL and MCL. With longer follow-up, propensity toward bleeding has been identified with consideration for risk-versus-benefit in patients requiring antiplatelet or anticoagulation therapies. Concurrent warfarin is generally contraindicated given interactions with CYP3A inhibitors and inducers. New-onset atrial fibrillation has also been occasionally reported (< 5%).
+
+> Current practice (not the book): Concurrent warfarin is avoided with ibrutinib primarily because of elevated risk of major/intracranial hemorrhage rather than solely CYP3A interactions (the US prescribing information lists no contraindication and reports major hemorrhage in 3.1% alone, 4.4% with antiplatelets, and 6.1% with anticoagulants — Imbruvica FDA label, section 5.1). Second-generation covalent BTK inhibitors (acalabrutinib, zanubrutinib) are now preferred over ibrutinib for lower atrial fibrillation, hypertension, and bruising rates, and noncovalent pirtobrutinib is approved after covalent BTKi and venetoclax — Harrison 22e, pp. 855–856.
 
 Idelalisib is a small molecule inhibitor of PI3 kinase-δ that is FDA approved for patients with CLL/SLL and refractory FL. This drug has been associated with fatal and/or serious hepatotoxicity, severe diarrhea or colitis, pneumonitis, and intestinal perforation. Hepatic abnormalities typically resolve with interruption of drug dosing; patients can frequently resume therapy.
 
@@ -378,7 +384,7 @@ Chemoimmunotherapy Therapy for advanced-stage FL is generally indicated when the
 
 ![Table 95-13](hazzard8e_ch95_table-95-13_p1499.webp)
 
-> **[sic]** Table 95-13 prints β2-microglobulin as "B2M ≥ 3 g/dL"; the GELF criterion threshold is ≥ 3 mg/L (and WBC < 1 refers to < 1 × 10⁹/L).
+> **[sic]** Table 95-13 prints β2-microglobulin as "B2M ≥ 3 g/dL"; the GELF criterion threshold is ≥ 3 mg/L (and the GELF cytopenia threshold is absolute neutrophil count [ANC] < 1.0 × 10⁹/L rather than total WBC < 1 × 10⁹/L).
 
 *Table 95-13, printed p. 1499.*
 
@@ -444,7 +450,7 @@ Definition MGUS is an asymptomatic premalignant condition characterized by the p
 
 ![Table 95-14](hazzard8e_ch95_table-95-14_p1502.webp)
 
-> **[sic]** In the Light chain MGUS row, Table 95-14 prints "Urinary monoclonal protein 500 mg/24 h" without the "<" symbol; IMWG criteria specify < 500 mg/24 h (whereas Smoldering myeloma is ≥ 500 mg/24 h).
+> **[sic]** In the Light chain MGUS row, Table 95-14 prints "Urinary monoclonal protein 500 mg/24 h" without the "<" symbol; IMWG criteria specify < 500 mg/24 h (whereas Smoldering myeloma is ≥ 500 mg/24 h). Table 95-14 and p. 1503 also print smoldering myeloma marrow plasma cells as "10%–60%" and myeloma as "> 60%" ("more than 60%"); 2014 IMWG criteria use non-overlapping ranges of 10% to < 60% for smoldering myeloma and ≥ 60% for multiple myeloma, plus additional SLiM myeloma-defining biomarkers (involved/uninvolved serum FLC ratio ≥ 100 with involved FLC ≥ 100 mg/L, or > 1 MRI focal lesion ≥ 5 mm; Harrison 22e, Table 116-1, p. 888).
 
 *Table 95-14, printed p. 1502.*
 
@@ -469,6 +475,8 @@ Management MGUS does not require treatment. Patients identified as having MGUS a
 Definition Smoldering myeloma is intermediate between MGUS and symptomatic multiple myeloma, defined as the presence of an IgG or IgA monoclonal protein greater than or equal to 30 g/L or urinary monoclonal protein greater than or equal to 500 mg per 24 hours and/or clonal bone marrow plasma cells 10% to 60%. End-organ damage related to the paraprotein (hypercalcemia, renal insufficiency, anemia, bone lesions, or amyloidosis) must be absent.
 
 Pathophysiology (classification) Only 50% of patients with smoldering myeloma progress to require therapy in 5 years (10% risk per year), and 30% are free of progression to myeloma at 10 years. Because of this heterogeneity, subgroups of patients at highest risk for progression from smoldering to overt myeloma were identified, in order to not subject the patient to end-organ damage before initiation of treatment. About 90% of patients with more than 60% plasma cells in their bone marrow progress to multiple myeloma requiring treatment within 2 years, leading to the recent change in myeloma diagnostic criteria: These patients previously diagnosed with smoldering myeloma are now categorized as having multiple myeloma requiring treatment.
+
+> Current practice (not the book): In November 2025, the US FDA approved subcutaneous daratumumab and hyaluronidase-fihj as single-agent therapy for adults with high-risk smoldering multiple myeloma to delay progression to active myeloma — Darzalex Faspro US prescribing information (openFDA).
 
 Evaluation Evaluation should be as for MGUS earlier, but also requires a bone marrow biopsy to determine the percentage of plasma cells in the bone marrow. As with MGUS, bone imaging such as whole-body CT, PET-CT, or whole body MRI to detect lytic lesions is required
 
