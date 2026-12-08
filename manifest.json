@@ -1407,7 +1407,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/66s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/66s.json"
     },
     {
       "number": "48",
@@ -1434,7 +1435,8 @@
       "file": "hazzard8e_ch10_assessment_of_decisional_capacity_and_competencies.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/10.json"
+      "markUnits": "data/mark-units/10.json",
+      "textLayout": "data/chapter-layout/10.json"
     },
     {
       "number": "10s",
@@ -1534,7 +1536,8 @@
       "file": "hazzard8e_ch28_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/28s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/28s.json"
     },
     {
       "number": "29",
@@ -1564,7 +1567,8 @@
       "file": "hazzard8e_ch32_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/32s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/32s.json"
     },
     {
       "number": "33",
