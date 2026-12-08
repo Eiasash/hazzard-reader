@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v519",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Constipation; Cognitive Changes in Normal and Pathologic Aging"
+      ]
+    },
+    {
       "version": "v518",
       "date": "2026-12-08",
       "changes": [
