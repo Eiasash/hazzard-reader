@@ -169,7 +169,7 @@ In summary, exercise can be a joint-specific range of motion and/or strengthenin
 
 ![Figure 52-4](hazzard8e_ch52_figure52-4.webp)
 
-> *FIGURE 52-4. Nonpharmacologic and pharmacologic treatment options that are recommended for the management of OA. Recommended therapies for the management of osteoarthritis (OA). Strongly and conditionally recommended approaches to management of hand, knee, and/or hip OA are shown. No hierarchy within categories is implied in the figure, with the recognition that the various options may be used (and reused) at various times during the course of a particular patient’s disease. * = Exercise for knee and hip OA could include walking, strengthening, neuromuscular training, and aquatic exercise, with no hierarchy of one over another. Exercise is associated with better outcomes when supervised. ** = Knee brace recommendations: tibiofemoral (TF) brace for TF OA (strongly recommended), patellofemoral (PF) brace for PF OA (conditionally recommended). *** = Hand orthosis recommendations: first carpometacarpal (CMC) joint neoprene or rigid orthoses for first CMC joint OA (strongly recommended), orthoses for joints of the hand other than the first CMC joint (conditionally recommended). IA = intraarticular; NSAIDs = nonsteroidal anti-inflammatory drugs; RFA = radiofrequency ablation. (Reproduced with permission from Kolasinski SL, Neogi T, Hochberg MC, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee. _Arthritis Care Res (Hoboken)_ . 2020;72[2]:149–162.)*
+> *FIGURE 52-4. Nonpharmacologic and pharmacologic treatment options that are recommended for the management of OA. Recommended therapies for the management of osteoarthritis (OA). Strongly and conditionally recommended approaches to management of hand, knee, and/or hip OA are shown. No hierarchy within categories is implied in the figure, with the recognition that the various options may be used (and reused) at various times during the course of a particular patient’s disease. * = Exercise for knee and hip OA could include walking, strengthening, neuromuscular training, and aquatic exercise, with no hierarchy of one over another. Exercise is associated with better outcomes when supervised. ** = Knee brace recommendations: tibiofemoral (TF) brace for TF OA (strongly recommended), patellofemoral (PF) brace for PF OA (conditionally recommended). *** = Hand orthosis recommendations: first carpometacarpal (CMC) joint neoprene or rigid orthoses for first CMC joint OA (strongly recommended), orthoses for joints of the hand other than the first CMC joint (conditionally recommended). IA = intraarticular; NSAIDs = nonsteroidal anti-inflammatory drugs; RFA = radiofrequency ablation. (Reproduced with permission from Kolasinski SL, Neogi T, Hochberg MC, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee. _Arthritis Care Res (Hoboken)_. 2020;72[2]:149–162.)*
 
 <a id="p786"></a>**[p. 786]**
 
@@ -313,35 +313,35 @@ OA is a highly prevalent disease among older adults worldwide. Older age, obesit
 
 ## Further Reading
 
-- Bannuru RR, Osani MC, Vaysbrot EE, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. _Osteoarthritis Cartilage_ . 2019; 27(11):1578–1589.
+- Bannuru RR, Osani MC, Vaysbrot EE, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. _Osteoarthritis Cartilage_. 2019; 27(11):1578–1589.
 
-- Ferguson RJ, Palmer AJ, Taylor A, Porter ML, Malchau H, Glyn-Jones S. Hip replacement. _Lancet_ . 2018;392(10158): 1662–1671.
+- Ferguson RJ, Palmer AJ, Taylor A, Porter ML, Malchau H, Glyn-Jones S. Hip replacement. _Lancet_. 2018;392(10158): 1662–1671.
 
-- Fernandes L, Hagen KB, Bijlsma JW, et al.; European League Against Rheumatism (EULAR). EULAR recommendations for the non-pharmacological core management of hip and knee osteoarthritis. _Ann Rheum Dis_ . 2013;72(7):1125–1135.
+- Fernandes L, Hagen KB, Bijlsma JW, et al.; European League Against Rheumatism (EULAR). EULAR recommendations for the non-pharmacological core management of hip and knee osteoarthritis. _Ann Rheum Dis_. 2013;72(7):1125–1135.
 
 - Hunter DJ, Bierma-Zeinstra S. Osteoarthritis. _Lancet._ 2019;393:1745–1759. [doi:10.1016/S0140-6736(19)30417-9](<https://doi.org/10.1016/S0140-6736(19)30417-9>).
 
 - Katz JN, Arant KR, Loeser RF. Diagnosis and treatment of hip and knee osteoarthritis. _JAMA._ 2021;325(6):568. doi:10.1001/jama.2020.22171.
 
-- Kloppenburg M, Kroon FPB, Blanco FJ, et al. 2018 update of the EULAR recommendations for the management of hand osteoarthritis. _Ann Rheum Dis_ . 2019;78:16–24. doi:10.1136/annrheumdis-2018-213826.
+- Kloppenburg M, Kroon FPB, Blanco FJ, et al. 2018 update of the EULAR recommendations for the management of hand osteoarthritis. _Ann Rheum Dis_. 2019;78:16–24. doi:10.1136/annrheumdis-2018-213826.
 
-- Kolasinski SL, Neogi T, Hochberg M, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee. _Arthritis Rheumatol_ . 2020;72(2): 220–233.
+- Kolasinski SL, Neogi T, Hochberg M, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee. _Arthritis Rheumatol_. 2020;72(2): 220–233.
 
-- Liu X, Machado GC, Eyles JP, Ravi V, Hunter DJ. Dietary supplements for treating osteoarthritis: a systematic review and meta-analysis. _Br J Sports Med_ . 2018;52(3):167–175.
+- Liu X, Machado GC, Eyles JP, Ravi V, Hunter DJ. Dietary supplements for treating osteoarthritis: a systematic review and meta-analysis. _Br J Sports Med_. 2018;52(3):167–175.
 
 <a id="p791"></a>**[p. 791]**
 
 - Loeser RF, Collins JA, Diekman BO. Ageing and the pathogenesis of osteoarthritis. _Nat Rev Rheumatol._ 2016;12(7): 412–420.
 
-- Paterson KL, Gates L. Clinical assessment and management of foot and ankle osteoarthritis: a review of current evidence and focus on pharmacological treatment. _Drugs Aging_ . 2019;36(3):203–211.
+- Paterson KL, Gates L. Clinical assessment and management of foot and ankle osteoarthritis: a review of current evidence and focus on pharmacological treatment. _Drugs Aging_. 2019;36(3):203–211.
 
-- Price AJ, Alvand A, Troelsen A, et al. Knee replacement. _Lancet_ . 2018;392(10158):1672–1682.
+- Price AJ, Alvand A, Troelsen A, et al. Knee replacement. _Lancet_. 2018;392(10158):1672–1682.
 
-- Roddy E, Menz HB. Foot osteoarthritis: latest evidence and developments. _Ther Adv Musculoskelet Dis_ . 2018; 10(4):91–103.
+- Roddy E, Menz HB. Foot osteoarthritis: latest evidence and developments. _Ther Adv Musculoskelet Dis_. 2018; 10(4):91–103.
 
-- van der Oest M, Duraku L, Andinopoulou E, et al. The prevalence of radiographic thumb base osteoarthritis: a meta-analysis. _Osteoarthritis Cartilage_ . 2021;29(6): 785–792. https://doi.org/10.1016/j.joca.2021.03.004.
+- van der Oest M, Duraku L, Andinopoulou E, et al. The prevalence of radiographic thumb base osteoarthritis: a meta-analysis. _Osteoarthritis Cartilage_. 2021;29(6): 785–792. https://doi.org/10.1016/j.joca.2021.03.004.
 
-- Vina ER, Kwoh CK. Epidemiology of osteoarthritis: literature update. _Curr Opin Rheumatol_ . 2018;30(2):160–167.
+- Vina ER, Kwoh CK. Epidemiology of osteoarthritis: literature update. _Curr Opin Rheumatol_. 2018;30(2):160–167.
 
-- Reynard LN, Barter MJ. Osteoarthritis year in review 2019: genetics, genomics and epigenetics. _Osteoarthritis Cartilage_ . 2020;28(3):275–284.
+- Reynard LN, Barter MJ. Osteoarthritis year in review 2019: genetics, genomics and epigenetics. _Osteoarthritis Cartilage_. 2020;28(3):275–284.
 

@@ -200,7 +200,7 @@ Residents of nursing homes and other long-term care (LTC) facilities are at high
 
 - **3 to 5 days** — RSV incubation; infants shed **10⁵ to 10⁶** plaque-forming units/mL for **10 to 14 days**, adults **10² to 10³** for **3 to 6 days** (p1737).
 
-- **8% (46 of 608) and 10% (56)** — RSV in healthy and high-risk adults 65 or older in the Rochester cohort; **16%** of high-risk patients hospitalized (p1737).
+- **8% (46 of 608) and 10% (56)** — RSV in healthy adults 65 or older and in a separate high-risk group (congestive heart failure or chronic pulmonary disease) in the Rochester cohort; **16%** of high-risk patients hospitalized (p1737).
 
 - **17% and 23%** (RSV) against **42% and 60%** (influenza) — office visits among healthy and high-risk participants with each infection; later studies show similar if not higher RSV hospitalization (p1737). *Asked May 2024.*
 
@@ -338,8 +338,8 @@ Frailty on the Clinical Frailty Scale was associated with 7-day mortality in adu
 <h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>COVID-19 and RSV</strong></p>
 <ul>
-<li>Differs from Hazzard p. 1737: Ham's describes three RSV vaccines approved as a single dose for everyone aged <strong>75</strong> or more and for those aged <strong>60–74</strong> with risk factors for severe RSV, nursing-home residents included; Hazzard states there are no licensed RSV vaccines. <span class="hams-cite">(Ham's p. 546)</span></li>
-<li>COVID-19 in older adults: two rapid antigen or molecular tests <strong>48 hours</strong> apart confirm most symptomatic infections. Nirmatrelvir/ritonavir prevents hospitalisation and death (molnupiravir may only shorten recovery); both must start within <strong>5 days</strong>, and ritonavir interactions are the main barrier. Remdesivir over <strong>3 days</strong>, within <strong>7 days</strong> of diagnosis, may suit nursing homes. Once COVID-19 is confirmed, stop empiric antibacterials. <span class="hams-cite">(Ham's p. 545)</span></li>
+<li>Differs from Hazzard p. 1737: Ham's describes three RSV vaccines approved as a single dose for everyone aged <strong>75</strong> or more and for those aged <strong>60–74</strong> with risk factors for severe RSV, nursing-home residents included; Hazzard states there are no licensed RSV vaccines. Current CDC advice has since lowered the risk-based age band (Current practice line on RSV vaccines, above). <span class="hams-cite">(Ham's p. 546)</span></li>
+<li>COVID-19 in older adults: two rapid antigen or molecular tests <strong>48 hours</strong> apart confirm most symptomatic infections. Nirmatrelvir/ritonavir prevents hospitalization and death (molnupiravir may only shorten recovery); both must start within <strong>5 days</strong>, and ritonavir interactions are the main barrier. Remdesivir over <strong>3 days</strong>, within <strong>7 days</strong> of diagnosis, may suit nursing homes. Once COVID-19 is confirmed, stop empiric antibacterials. <span class="hams-cite">(Ham's p. 545)</span></li>
 <li>For moderate to severe immunocompromise, consider pre-exposure prophylaxis with a monoclonal antibody (pemivibart) as a single IV dose every <strong>3 months</strong>. <span class="hams-cite">(Ham's p. 545)</span></li>
 </ul>
 </div>

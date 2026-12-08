@@ -48,7 +48,7 @@ Living condition/setting also plays a major role for many seniors. Long-term car
 
 ![Figure 104-1](hazzard8e_ch104_figure104-1.webp)
 
-> *FIGURE 104-1. Cytokines, phagocytosis, metabolic pathways, SASP, anatomical barriers, and medullary microenvironment are associated with the immunosenescence process in immune cells and tissues. DAMPs, damage-associated molecular patterns; PAMPs, pathogen-associated molecular patterns. (Reproduced with permission from Rodrigues LP, Teixeira VR, Alencar-Silva T, et al. Hallmarks of aging and immunosenescence: connecting the dots. _Cytokine Growth Factor Rev_ . 2021;59:9–21.)*
+> *FIGURE 104-1. Cytokines, phagocytosis, metabolic pathways, SASP, anatomical barriers, and medullary microenvironment are associated with the immunosenescence process in immune cells and tissues. DAMPs, damage-associated molecular patterns; PAMPs, pathogen-associated molecular patterns. (Reproduced with permission from Rodrigues LP, Teixeira VR, Alencar-Silva T, et al. Hallmarks of aging and immunosenescence: connecting the dots. _Cytokine Growth Factor Rev_. 2021;59:9–21.)*
 
 > *[sic — the reproduced figure graphic prints IMUNOSENESCENCE and DAMPs e PAMPs (Portuguese e).]*
 
@@ -80,7 +80,7 @@ Older adults, particularly long-term care residents, have some of the highest ra
 
 ![Figure 104-2](hazzard8e_ch104_figure104-2.webp)
 
-> *FIGURE 104-2. Percent of long-term care residents experiencing antibiotic-related adverse events with potential for indirect harm ( _C difficile_ , diarrhea/gastroenteritis, multidrug-resistant organism infection) or any antibiotic-related adverse event (including antibiotic allergic reaction and general adverse medication event). All differences were statistically significant. (Data from Daneman N, Bronskill SE, Gruneir A, et al. Variability in antibiotic use across nursing homes and the risk of antibiotic-related adverse outcomes for individual residents. _JAMA Intern Med_ . 2015;175[8]:1331–1339.)*
+> *FIGURE 104-2. Percent of long-term care residents experiencing antibiotic-related adverse events with potential for indirect harm (_C difficile_, diarrhea/gastroenteritis, multidrug-resistant organism infection) or any antibiotic-related adverse event (including antibiotic allergic reaction and general adverse medication event). All differences were statistically significant. (Data from Daneman N, Bronskill SE, Gruneir A, et al. Variability in antibiotic use across nursing homes and the risk of antibiotic-related adverse outcomes for individual residents. _JAMA Intern Med_. 2015;175[8]:1331–1339.)*
 
 <a id="p1671"></a>**[p. 1671]**
 
@@ -208,55 +208,55 @@ Other major issues in traveling seniors include malaria chemoprophylaxis. Side e
 
 ## Further Reading
 
-- Baghban A, Juthani-Mehta M. Antimicrobial use at the end of life. _Infect Dis Clin North Am_ . 2017;31(4):639–647.
+- Baghban A, Juthani-Mehta M. Antimicrobial use at the end of life. _Infect Dis Clin North Am_. 2017;31(4):639–647.
 
-- Benson JM. Antimicrobial pharmacokinetics and pharmacodynamics in older adults. _Infect Dis Clin North Am_ . 2017;31(4):609–617.
+- Benson JM. Antimicrobial pharmacokinetics and pharmacodynamics in older adults. _Infect Dis Clin North Am_. 2017;31(4):609–617.
 
-- Cassone M, Mody L. Colonization with multi-drug resistant organisms in nursing homes: scope, importance, and management. _Curr Geriatr Rep_ . 2015;4(1):87–95.
+- Cassone M, Mody L. Colonization with multi-drug resistant organisms in nursing homes: scope, importance, and management. _Curr Geriatr Rep_. 2015;4(1):87–95.
 
-- Chakhtoura NEG, Bonomo RA, Jump RLP. Influence of aging and environment on presentation of infection in older adults. _Infect Dis Clin N Am_ . 2017:31(4): 593–608.
+- Chakhtoura NEG, Bonomo RA, Jump RLP. Influence of aging and environment on presentation of infection in older adults. _Infect Dis Clin N Am_. 2017:31(4): 593–608.
 
-- Connors J, Bell MR, Marcy J, Kutzler M, Haddad EK. The impact of immuno-aging on SARS-CoV-2 vaccine development. _Geroscience_ . 2021;43(1):31–51.
+- Connors J, Bell MR, Marcy J, Kutzler M, Haddad EK. The impact of immuno-aging on SARS-CoV-2 vaccine development. _Geroscience_. 2021;43(1):31–51.
 
-- Cunningham AL, Lal H, Kovac M, et al. Efficacy of the herpes zoster subunit vaccine in adults 70 years of age or older. _N Engl J Med_ . 2016;375(11):1019–1032.
+- Cunningham AL, Lal H, Kovac M, et al. Efficacy of the herpes zoster subunit vaccine in adults 70 years of age or older. _N Engl J Med_. 2016;375(11):1019–1032.
 
-- Cunningham AL, McIntyre P, Subbarao K, Booy R, Levin MJ. Vaccines for older adults. _BMJ_ . 2021;372:n188.
+- Cunningham AL, McIntyre P, Subbarao K, Booy R, Levin MJ. Vaccines for older adults. _BMJ_. 2021;372:n188.
 
 <a id="p1677"></a>**[p. 1677]**
 
-- Daneman N, Bronskill SE, Gruneir A, et al. Variability in antibiotic use across nursing homes and the risk of antibiotic-related adverse outcomes for individual residents. _JAMA Intern Med_ . 2015;175(8):1331–1339.
+- Daneman N, Bronskill SE, Gruneir A, et al. Variability in antibiotic use across nursing homes and the risk of antibiotic-related adverse outcomes for individual residents. _JAMA Intern Med_. 2015;175(8):1331–1339.
 
-- DiazGranados CA, Dunning AJ, Kimmel M, et al. Efficacy of high-dose versus standard-dose influenza vaccine in older adults. _N Engl J Med_ . 2014;371(7):635–645.
+- DiazGranados CA, Dunning AJ, Kimmel M, et al. Efficacy of high-dose versus standard-dose influenza vaccine in older adults. _N Engl J Med_. 2014;371(7):635–645.
 
-- Donskey CJ. _Clostridium difficile_ in older adults. _Infect Dis Clin North Am_ . 2017;31(4):743–756.
+- Donskey CJ. _Clostridium difficile_ in older adults. _Infect Dis Clin North Am_. 2017;31(4):743–756.
 
-- Dumyati G, Stone ND, Nace DA, Crnich CJ, Jump RL. Challenges and strategies for prevention of multidrug-resistant organism transmission in nursing homes. _Curr Infect Dis Rep_ . 2017;19(4):18.
+- Dumyati G, Stone ND, Nace DA, Crnich CJ, Jump RL. Challenges and strategies for prevention of multidrug-resistant organism transmission in nursing homes. _Curr Infect Dis Rep_. 2017;19(4):18.
 
-- Jump RLP, Crnich CJ, Mody L, Bradley SF, Nicolle LE, Yoshikawa TT. Infectious diseases in older adults of long-term care facilities: update on approach to diagnosis and management. _J Am Geriatr Soc_ . 2018;66:789–803.
+- Jump RLP, Crnich CJ, Mody L, Bradley SF, Nicolle LE, Yoshikawa TT. Infectious diseases in older adults of long-term care facilities: update on approach to diagnosis and management. _J Am Geriatr Soc_. 2018;66:789–803.
 
-- Marion C, High KP. Tuberculosis in older adults in infectious disease in the aging. In: Yoshikawa TT, Norman DC, eds. _Infections in aging: a clinical handbook_ . Totoway, NJ: Humana Press; 2010:97–110.
+- Marion C, High KP. Tuberculosis in older adults in infectious disease in the aging. In: Yoshikawa TT, Norman DC, eds. _Infections in aging: a clinical handbook_. Totoway, NJ: Humana Press; 2010:97–110.
 
 - McDonald LC, Gerding DN, Johnson S, et al. Clinical practice guidelines for _Clostridium difficile_ infection in adults and children: 2017 update by the Infectious Diseases Society of America (IDSA) and Society for Healthcare Epidemiology of America (SHEA). _Clin Infect Dis._ 2018;66(7):e1–e48.
 
-- McElligott M, Welham G, Pop-Vicas A, Taylor L, Crnich CJ. Antibiotic stewardship in nursing facilities. _Infect Dis Clin North Am_ . 2017;31(4):619–638.
+- McElligott M, Welham G, Pop-Vicas A, Taylor L, Crnich CJ. Antibiotic stewardship in nursing facilities. _Infect Dis Clin North Am_. 2017;31(4):619–638.
 
-- Nair R, Schweizer ML, Singh N. Septic arthritis and prosthetic joint infections in older adults. _Infect Dis Clin North Am_ . 2017;31(4):715–729.
+- Nair R, Schweizer ML, Singh N. Septic arthritis and prosthetic joint infections in older adults. _Infect Dis Clin North Am_. 2017;31(4):715–729.
 
-- Nikolich-Žugich J. The twilight of immunity: emerging concepts in aging of the immune system. _Nat Immunol_ . 2018;19(1):10–19.
+- Nikolich-Žugich J. The twilight of immunity: emerging concepts in aging of the immune system. _Nat Immunol_. 2018;19(1):10–19.
 
-- Olsho LE, Bertrand RM, Edwards AS, et al. Does adherence to the Loeb minimum criteria reduce antibiotic prescribing rates in nursing homes? _J Am Med Dir Assoc_ . 2013;14(4):309.e1–7.
+- Olsho LE, Bertrand RM, Edwards AS, et al. Does adherence to the Loeb minimum criteria reduce antibiotic prescribing rates in nursing homes? _J Am Med Dir Assoc_. 2013;14(4):309.e1–7.
 
-- Rodrigues LP, Teixeira VR, Alencar-Silva T, et al. Hallmarks of aging and immunosenescence: connecting the dots. _Cytokine Growth Factor Rev_ . 2021;59:9–21.
+- Rodrigues LP, Teixeira VR, Alencar-Silva T, et al. Hallmarks of aging and immunosenescence: connecting the dots. _Cytokine Growth Factor Rev_. 2021;59:9–21.
 
-- Schrank G, Branch-Elliman W. Breaking the chain of infection in older adults: a review of risk factors and strategies for preventing device-related infections. _Infect Dis Clin North Am_ . 2017;31(4):649–671.
+- Schrank G, Branch-Elliman W. Breaking the chain of infection in older adults: a review of risk factors and strategies for preventing device-related infections. _Infect Dis Clin North Am_. 2017;31(4):649–671.
 
-- Tal S, Guller V, Gurevich A, et al. Fever of unknown origin in the older adults. _Clin Geriatr Med_ . 2007;23: 649–668.
+- Tal S, Guller V, Gurevich A, et al. Fever of unknown origin in the older adults. _Clin Geriatr Med_. 2007;23: 649–668.
 
 - Talbird SE, La EM, Carrico J, et al. Impact of population aging on the burden of vaccine-preventable diseases among older adults in the United States. _Hum Vaccines Immunother._ 2021;17(2):332–343.
 
-- Tinelli M, Tiseo G, Falcone M for the ESCMID Study Group for Infections in the Elderly. Prevention of the spread of multidrug-resistant organisms in nursing homes. _Aging Clin Exp Res_ . 2021;33(3):679–687.
+- Tinelli M, Tiseo G, Falcone M for the ESCMID Study Group for Infections in the Elderly. Prevention of the spread of multidrug-resistant organisms in nursing homes. _Aging Clin Exp Res_. 2021;33(3):679–687.
 
-- Wilcox MH, Gerding DN, Poxton IR, et al. Bezlotoxumab for prevention of recurrent _Clostridium difficile_ infection. _N Engl J Med_ . 2017;376:305–317.
+- Wilcox MH, Gerding DN, Poxton IR, et al. Bezlotoxumab for prevention of recurrent _Clostridium difficile_ infection. _N Engl J Med_. 2017;376:305–317.
 
 - Youngster I, Russell GH, Pindar C, et al. Oral, capsulized, frozen fecal microbiota transplantation for relapsing _Clostridium difficile_ infection. _JAMA._ 2014;312: 1772–1778.
 

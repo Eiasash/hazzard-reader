@@ -185,7 +185,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 <h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Readmissions</strong></p>
 <ul>
-<li>Almost <strong>one in five</strong> Medicare beneficiaries is readmitted within <strong>30 days</strong> and almost <strong>one-third within 90 days</strong>. In older adults, <strong>age &gt;80</strong>, depression and <strong>poor discharge education</strong> predict 30-day readmission; those readmitted had <strong>1-year mortality of 39% vs 12%</strong>. <span class="hams-cite">(Ham's p. 81)</span></li>
+<li>Almost <strong>one in five</strong> US Medicare beneficiaries is readmitted within <strong>30 days</strong> and almost <strong>one-third within 90 days</strong>. In older adults, <strong>age &gt;80</strong>, depression and <strong>poor discharge education</strong> predict 30-day readmission; those readmitted had <strong>1-year mortality of 39% vs 12%</strong>. <span class="hams-cite">(Ham's p. 81)</span></li>
 <li>Differs from Hazzard p. 250: Ham's says <strong>up to 25%</strong> of hospital readmissions are preventable; Hazzard says <strong>nearly half</strong> of early rehospitalizations could be avoided with better transitional care. <span class="hams-cite">(Ham's p. 70)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Transitional care programs</strong></p>

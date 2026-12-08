@@ -11,8 +11,6 @@ Study summary of Chapter 10; the book and the full chapter are the reference.
 - A choice that seems unreasonable to others does not itself negate self-determination; assess the reasoning process (p152).
 - Making and communicating a choice is the **lowest bar** for decision-making capacity; damage to language or frontal lobe function, or severe global cognitive impairment, may impair it (p152).
 
-> Israeli context: A decision-making supporter helps the person obtain information, understand it and communicate a choice, while decision-making authority stays with the person (Legal Capacity and Guardianship Law 1962, s. 67ב; Supported Decision-Making Regulations 2024). See [Chapter 7](?chapter=7s) and [the Ministry of Justice supported decision-making service](https://www.gov.il/he/service/supported_decision_making).
-
 **How to assess**
 - Explain the decision clearly and address hearing, literacy, language and communication barriers (p152).
 - Ask patients to describe the situation, options, consequences and their reasons in their own terms (p152).
@@ -252,6 +250,8 @@ Research adds uncertainty beyond a familiar therapeutic choice. The participant 
 ## תמיכה בקבלת החלטות (סעיף 67ב ותקנות תשפ״ד־2024) — not from Hazzard
 
 *מקור מחוץ להזארד (not from Hazzard) — חוק הכשרות המשפטית והאפוטרופסות, תשכ״ב־1962, סעיף **67ב**; תקנות הכשרות המשפטית והאפוטרופסות (קבלת החלטות נתמכת), תשפ״ד־2024 (ק״ת **11262**, פורסמו **18.04.2024**, תחילה חודשיים מפרסומן).*
+
+> Israeli context: A decision-making supporter helps the person obtain information, understand it and communicate a choice, while decision-making authority stays with the person (Legal Capacity and Guardianship Law 1962, s. 67ב; Supported Decision-Making Regulations 2024). See [Chapter 7](?chapter=7s) and [the Ministry of Justice supported decision-making service](https://www.gov.il/he/service/supported_decision_making).
 
 ### תפקיד התומך, סמכויותיו והאיסור המוחלט להחליט במקום האדם (סעיף 67ב; תקנות 9–12, 16)
 
