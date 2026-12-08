@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v526",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Aging of the Kidney; Urinary Tract Infections; Influenza, COVID-19, and Other Respiratory Viruses; Legal Issues"
+      ]
+    },
+    {
       "version": "v525",
       "date": "2026-12-08",
       "changes": [
