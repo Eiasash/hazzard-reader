@@ -6308,6 +6308,21 @@ function validDeviceFileValue(key,raw){
   }catch{}
   return false;
 }
+// Private-pack (pq-) question text stays on this phone: backup files drop highlights made on
+// pack explanations and the flashcards taken from them; the phone's own copy is untouched.
+function withoutPackText(storage){
+  const pack=id=>typeof id==='string'&&id.startsWith('pq-');
+  for(const key of Object.keys(storage)){
+    const base=/^(.+)-unreadable-[0-9-]+$/.exec(key)?.[1]??key,answers=base===HazzardAnswerHighlights.KEY;
+    if(!answers&&base!==HazzardFlashcards.KEY)continue;
+    let value;try{value=JSON.parse(storage[key])}catch{if(String(storage[key]).includes('pq-'))delete storage[key];continue}
+    const list=answers?value?.items:value?.cards;
+    if(!isRecord(list))continue;
+    let dropped=false;
+    for(const [id,item] of Object.entries(list))if(pack(answers?item?.questionId:item?.passage?.questionId)){delete list[id];dropped=true}
+    if(dropped)storage[key]=JSON.stringify(value);
+  }
+}
 function downloadableNotebook(){
   const file=captureNotebook(true);
   for(const key of Object.keys(localStorage))if(isNotebookKey(key)||deviceFileKeys.has(key)||recoveryFileKey(key))file.storage[key]=localStorage.getItem(key);
@@ -6322,6 +6337,7 @@ function downloadableNotebook(){
     }catch{pendingNotes.push({storageKey:job.storageKey,kind:job.kind,id:job.id,note:job.note,at:job.at,prior:job.prior});}
   }
   if(pendingNotes.length)file.pendingNotes=pendingNotes;
+  withoutPackText(file.storage);
   const unsaved=mcq?.hasUnsaved?mcq.unsavedData?.():null;
   const errorNotes=HazzardMCQ.failedErrorDrafts;
   if(Object.keys(errorNotes).length)file.unsaved={...unsaved,errorNotes};
