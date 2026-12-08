@@ -3592,7 +3592,7 @@
             ]
           },
           {
-            "title": "Staffing, continuing education and GEDA exclusions (p208, Table 15-2)",
+            "title": "Staffing, continuing education and GEDA exclusions (p208)",
             "items": [
               "Physical remodeling alone (Table 15-1) is inadequate; geriatric-focused continuing medical education (CME), matched interdisciplinary staffing, and syndrome-specific protocols aligned with local resources matter more than physical space (p208).",
               "Table 15-2 geriatric ED syndromes and sample protocols: delirium (risk, prevalent/incident), dementia (cognition, caregiver capacity, resources), elder abuse (pattern recognition), falls (link high-risk fallers to prevention), frailty (document physiological reserve visit-to-visit), polypharmacy/medication safety (risk/benefit and interactions), and vulnerability (short-term returns, functional decline) (p209).",
@@ -3601,7 +3601,7 @@
             ]
           },
           {
-            "title": "Table 15-1 ED infrastructure modifications matched to objectives (p209)",
+            "title": "ED infrastructure modifications matched to objectives (p209)",
             "items": [
               "Reduce risk of falls: non-skid floors, hallway handrails, aisle lighting, and bedside commode (also Table 47-3 p702: avoid loose mats).",
               "Reduce delirium risk via noise/orientation/sleep: soundproof curtains (minimize ambient noise); large-faced clocks, clear signage, and staff-name boards (optimize orientation, reduce anxiety and delirium); skylights or diurnal lighting changes (facilitate sleep cycles and reduce delirium).",
@@ -3634,7 +3634,7 @@
             ]
           },
           {
-            "title": "Table 15-3 predisposing vulnerabilities and acute precipitants (p210)",
+            "title": "Predisposing vulnerabilities and acute precipitants of delirium (p210)",
             "items": [
               "Patient vulnerabilities: Demographic (advanced age, educational attainment, male sex); Comorbid illness (dementia, depression, renal insufficiency, cirrhosis, terminal illness); Functional (restricted ADLs, immobility); Pharmacological (alcohol or substance abuse, polypharmacy, psychoactive drugs); Sensory (hearing or visual impairment); Dietary (dehydration, malnutrition).",
               "Physiological stressors (precipitants): Systemic [printed 'Systematic' sic] (infection, oligoanalgesia, hypo- or hyperthermia); CNS (stroke, intracranial hemorrhage, meningitis/encephalitis, seizure, mass); Medication changes, drug use, or withdrawal; Metabolic (sodium or calcium disorders, thyroid dysfunction, acute hepatic or renal failure); Cardiopulmonary (acute coronary syndrome, heart failure, hypoxia, hypercarbia, hypertensive encephalopathy, shock); Other (serotonergic syndrome, paraneoplastic, anti-NMDA encephalitis)."
@@ -3666,7 +3666,7 @@
         "page": "210–211",
         "groups": [
           {
-            "title": "4AT items and scoring (1–2 min; Figure 15-2, p211; 4AT v1.2)",
+            "title": "4AT items and scoring (1–2 min; p211; 4AT v1.2)",
             "items": [
               "[1] Alertness: normal or mild sleepiness for less than 10 seconds after waking then normal = 0; clearly abnormal (markedly drowsy or agitated/hyperactive) = 4. Ask patient's name and address to assist rating—neither is scored in AMT4.",
               "[2] AMT4 (age, date of birth, place [name of hospital/building], current year): 0 mistakes = 0; 1 mistake = 1; 2 or more mistakes or untestable = 2.",
@@ -3676,22 +3676,22 @@
             ]
           },
           {
-            "title": "bCAM, DTS and CAM / UB-CAM algorithms (p210; Ch 58 Table 58-3 p884)",
+            "title": "bCAM, DTS and CAM / UB-CAM algorithms (p210; Ch 58 p884)",
             "items": [
               "CAM diagnostic algorithm (not a point score): requires Feature 1 (acute onset and fluctuating course—needs collateral baseline history) AND Feature 2 (inattention) PLUS Feature 3 (disorganized thinking) OR Feature 4 (altered level of consciousness).",
               "UB-CAM (2-step protocol, Table 58-3 p884): Step 1 is UB-2 (day of week + months backward from December; ≥1 error = positive screen), which triggers Step 2 (3D-CAM interview + CAM diagnostic algorithm); UB-2 alone cannot diagnose delirium.",
-              "DTS + bCAM (Han et al. 2013): DTS (altered LOC or >1 error spelling 'LUNCH' backward) is highly sensitive for rule-out (98.0%, LR− 0.04); bCAM (~2 min) is highly specific for rule-in (95.8%–96.9%, LR+ 19.9–25.2): Step I acute/fluctuating AMS → Step II inattention (>1 error) → Step III RASS (if RASS ≠ 0 → Delirium Present; if RASS = 0 → proceed to Step IV) → Step IV disorganized thinking (4 yes/no logic questions + 2-finger command; ≥1 error → Delirium Present)."
+              "DTS + bCAM (Han et al. 2013): DTS (RASS ≠ 0 or >1 error spelling 'LUNCH' backward) is a sensitive rule-out screen (98.0%, LR− 0.04); bCAM (~2 min) is a specific rule-in test (95.8%–96.9%, LR+ 19.9–25.2): Step I acute/fluctuating AMS → Step II inattention tested independently of arousal via months backward December to July (>1 error or unable to perform; if 0–1 errors, bCAM is negative regardless of RASS) → Step III RASS (if RASS ≠ 0 → Delirium Present; if RASS = 0 → proceed to Step IV) → Step IV disorganized thinking (4 yes/no logic questions + 2-finger command; ≥1 error → Delirium Present)."
             ]
           },
           {
-            "title": "RASS scale cutoffs and Figure 15-2 book misprints (pp210–211; Sessler 2002; Han 2015)",
+            "title": "RASS scale cutoffs and delirium diagram book misprints (pp210–211; Sessler 2002; Han 2015)",
             "items": [
               "Full 10-level RASS (30–60 s): +4 combative (omitted in Fig 15-2), +3 very agitated (pulls tubes/catheters, aggressive), +2 agitated (frequent nonpurposeful movement, fights ventilator), +1 restless (anxious, not aggressive), 0 alert and calm, −1 drowsy (sustained eye opening/contact to voice ≥10 seconds), −2 light sedation (briefly awakens with eye contact to voice <10 seconds), −3 moderate sedation (movement/eye opening to voice, no eye contact), −4 deep sedation (physical stimulation only), −5 unarousable.",
               "RASS accuracy in older ED patients (Han 2015): RASS ≠ 0 had 82%–84% sensitivity and 85%–88% specificity for delirium; RASS >+1 or <−1 had ~99% specificity (LR+ 19.6–57.0) with low sensitivity (16%–22%)."
             ]
           }
         ],
-        "note": "Figure 15-2 book misprints: (1) bCAM Step III (p210) prints 'If 0 → No Delirium' [sic] instead of proceeding to Step IV when RASS = 0 (and RASS ≠ 0 → Delirium Present), and Box IV repeats the months-backward line from Step II; (2) RASS panel (p211) omits +4 Combative, leaves an exact-10 s gap ('>10 s' vs '<10 s' instead of '≥10 s' vs '<10 s'), and prints 'Score other than 0 = Delirium' [sic] as screening shorthand.",
+        "note": "Figure 15-2 book misprints: (1) bCAM Step II (p210) conflates DTS with bCAM by adding 'spell lunch backward' and 'or If Patient Agitated/Sedated' (inattention must be tested independently of arousal—if 0–1 errors, bCAM is negative regardless of RASS), Step III prints 'If 0 → No Delirium' [sic] instead of proceeding to Step IV when RASS = 0 (and RASS ≠ 0 → Delirium Present), and Box IV repeats the months-backward line from Step II; (2) RASS panel (p211) omits +4 Combative, leaves an exact-10 s gap ('>10 s' vs '<10 s' instead of '≥10 s' vs '<10 s'), and prints 'Score other than 0 = Delirium' [sic] as screening shorthand.",
         "source": "Hazzard 8e, Figure 15-2, pp. 210–211; Ch. 58 Table 58-3, p. 884; 4AT v1.2; Sessler et al., AJRCCM 2002; Han et al., Ann Emerg Med 2013 & Acad Emerg Med 2015",
         "tested": [
           {
@@ -3721,7 +3721,7 @@
             ]
           },
           {
-            "title": "ED dementia screening instruments and education bias (pp212–213, Fig 15-3)",
+            "title": "ED dementia screening instruments and education bias (pp212–213)",
             "items": [
               "Prevalence: after excluding delirium, ~31% of ED adults older than 65 years have non-delirium cognitive concern (Carpenter 2019 weighted average 31%, range 12%–43%), linked to longer LOS, falls, admissions, return visits/readmissions, and dissatisfaction.",
               "Caregiver AD8 (cAD8): 8 yes/no informant questions on change over the last several years caused by thinking/memory problems (judgment, hobbies, repeating stories/questions, learning tools/appliances, month/year, complicated finances/bills, appointments, consistent thinking/memory); ≥2 affirmative = high risk for dementia. Advantages: requires no cooperative patient and avoids education-related false negatives because it measures baseline change.",
@@ -3770,7 +3770,7 @@
             ]
           },
           {
-            "title": "Senior Aid Tool workflow and physical findings (p214, Fig 15-4; Platts-Mills 2018 & 2020)",
+            "title": "Senior Aid Tool workflow and physical findings (p214; Platts-Mills 2018 & 2020)",
             "items": [
               "Step 1: AMT4 cognitive assessment → Step 2: 6 elder-abuse questions covering the last 6 months (help with bathing, dressing, shopping, banking, or meals + reliable availability; name-calling/put-downs; told too much trouble; threatened/made feel bad; forced to sign papers/misuse money; tried to hurt/harm).",
               "Step 3: Judge patient's ability to report abuse. If Confident → decide Suspicion vs No suspicion integrating answers, chief complaint, and any observations [Fig 15-4 misprints 'day observations'] (if Uncertain → Physical assessment). If Not confident → go directly to Physical assessment.",
@@ -3804,7 +3804,7 @@
         "page": "213–216",
         "groups": [
           {
-            "title": "Epidemiology and multifactorial biomechanics (pp213, 215–216, Fig 15-5)",
+            "title": "Epidemiology and multifactorial biomechanics (pp213, 215–216)",
             "items": [
               "Adults older than 65 years account for one-fourth (25%) of trauma admissions (increasingly ground-level falls); yearly falls affect one-third of community-dwelling adults >65 and 50% of those >80.",
               "Within 1 year after an ED visit for an initial fall, 36% to 50% suffer a composite adverse outcome of recurrent fall, ED revisit, or death; no widely accepted post-ED fall-risk screening instrument exists.",
@@ -3814,7 +3814,7 @@
             ]
           },
           {
-            "title": "Randomized trial contrast and implementation (pp213–214, 216, Fig 15-6)",
+            "title": "Randomized trial contrast and implementation (pp213–214, 216)",
             "items": [
               "STRIDE (Bhasin 2020, pragmatic primary-care cluster RCT, N=5,451, ≥70 y): nurse-led individualized multifactorial strategy did NOT significantly prevent first adjudicated serious fall injury (HR 0.92, 95% CI 0.80–1.06).",
               "IMPROveFALL (Boyé 2017, multicenter ED RCT, N=612): stand-alone withdrawal of fall-risk-increasing drugs (FRIDs) did NOT reduce falls at 12 months (HR 1.17; 35% of attempted withdrawals failed due to recurring indication, new diagnoses, or non-compliance).",
@@ -3834,7 +3834,7 @@
         "page": "214, 217–219",
         "groups": [
           {
-            "title": "Vulnerability tools and Clinical Frailty Scale (pp214, 217–218, Table 15-4, Fig 15-7)",
+            "title": "Vulnerability tools and Clinical Frailty Scale (pp214, 217–218)",
             "items": [
               "Generic ED vulnerability tools (Table 15-4: Pro-Age, APOP, interRAI, ISAR [20 studies], Rowland, Runciman, Silver Code, TRST [14 studies], Variables Indicative of Placement [4 studies]): NONE accurately separates high- or low-risk subsets for ED returns, readmission, functional decline, institutionalization, or death (Carpenter 2015 meta-analysis of ISAR/TRST/VIP: LR+ 0.98–1.40, LR− 0.53–1.11).",
               "ISAR (McCusker 1999): 6 self-report items (premorbid dependence, acute new need for help, recent hospitalization, impaired memory, impaired vision, polymedication >3 drugs). TRST (Meldon 2003): 6 nurse items reduced to 5 after dropping 'lives alone' (cutoff ≥2; polypharmacy ≥5 drugs).",
@@ -28043,7 +28043,7 @@
               "Synovial T-cell activation drives pannus [printed: 'panus'] formation, periarticular osteoporosis, and erosions via IL-1, IL-6, IL-13, IL-15, TNF, MMPs, TGF-β, G-CSF, and complement; inflammatory synovial WBC threshold is >2,000 cells/mm³ (/µL) (Hazzard p783; Harrison 22e: 5,000–50,000/µL) [Ch. 101 misprints 2,000–20,000/mL, 1000× too low] (p1608–1609)",
               "Genetics: HLA-DRB1 'shared epitope' (QRRAA or QKRAA); DRB1*04 (DR4) marks susceptibility and severe erosive disease; >50 GWAS loci (>100 non-MHC loci in Harrison 22e) (p1609)",
               "Triggers & dysbiosis: transient RA-like illness after parvovirus B19, EBV, or HTLV-1; oral/gut dysbiosis ('inflammaging') — Porphyromonas gingivalis expresses peptidyl-arginine deiminase linking periodontitis to citrullination (p1609)",
-              "Immune pathways: Th1 and Th17 (IL-23/IL-17 targeting had only modest success in RA), costimulatory molecules CD28–CD80/86 and CD40 [book misprints 'CD28 and CD60'], JAK signaling, B cells, and thymic involution/proinflammatory aging cytokines (IL-6, TNF-α, IL-1) (p1609–1610)"
+              "Immune pathways: Th1 and Th17 (IL-23/IL-17 targeting had only modest success in RA), costimulatory molecules (CD28 and CD60; Harrison 22e also details CD28–CD80/86 and CD40/CD40L), JAK signaling, B cells, and thymic involution/proinflammatory aging cytokines (IL-6, TNF-α, IL-1) (p1609–1610)"
             ]
           }
         ],
@@ -28113,16 +28113,16 @@
         "page": "1613–1617",
         "groups": [
           {
-            "title": "Treat-to-target, nonpharmacologic care & 2021 ACR / 2022 EULAR algorithms (p1613–1616)",
+            "title": "Treat-to-target, nonpharmacologic care & 2021 ACR / 2025 EULAR algorithms (p1613–1616)",
             "items": [
               "Universal nonpharmacologic care for EVERY RA patient: tailored PT/OT, heat/cold, adaptive devices, joint-protection strengthening, gait/fall training, structured exercise, and depression/psychosocial support (improves QoL and lowers analgesic need) (p1613–1614, 1619)",
-              "2021 ACR DMARD-naive moderate-to-high activity: methotrexate monotherapy STRONGLY recommended (start oral, switch SQ if not at target) WITHOUT short- or long-term glucocorticoids; EULAR 2022 update still allows short-term bridging glucocorticoids tapered rapidly (p1615–1616)",
+              "2021 ACR DMARD-naive moderate-to-high activity: methotrexate monotherapy STRONGLY recommended (start oral, switch SQ if not at target) WITHOUT short- or long-term glucocorticoids; 2025 EULAR RA update (5 overarching principles, 9 recommendations, Ann Rheum Dis 2026) recommends initial MTX ideally with short-term bridging GCs, adding a bDMARD after 3–6 mo insufficient response (or JAKi after weighing MACE/malignancy/VTE risk), switching to any other bDMARD or risk-screened JAKi if the first fails, and tapering cautiously in remission (stopping often flares) (p1615–1616)",
               "Low activity DMARD-naive: HCQ > other csDMARDs, SSZ > MTX, MTX > leflunomide. Not at target on maximally tolerated MTX: add bDMARD or tsDMARD over triple csDMARD; failing a b/tsDMARD: switch to a different class (p1615–1616)",
               "Tapering at target ≥6 months: continue current DMARDs > dose reduction > gradual discontinuation > abrupt discontinuation (p1616)"
             ]
           },
           {
-            "title": "2021 ACR special populations (Table 101-5, p1616)",
+            "title": "2021 ACR special populations (p1616)",
             "items": [
               "Subcutaneous nodules, mild stable pulmonary disease, OR NAFLD without LFT elevation or fibrosis: MTX recommended over alternative [printed: 'alterative'] DMARDs (p1616)",
               "NYHA class III or IV heart failure (failing csDMARDs) OR heart failure developing on TNFi: use/switch to a non-TNF bDMARD or tsDMARD (p1616)",
@@ -28150,7 +28150,7 @@
           }
         ],
         "note": "Official exam focus: before starting anti-TNF therapy, screen for latent TB (Mantoux TST or IGRA + CXR) and HBV (p1617). Distinguish methotrexate (dihydrofolic acid reductase) from leflunomide (pyrimidine synthesis) (p1614).",
-        "source": "Hazzard 8e, Chapter 101, Tables 101-4 and 101-5, p1613–1617, 1619; Harrison 22e, pp. 2849–2853; ORAL Surveillance 2022; EULAR 2022",
+        "source": "Hazzard 8e, Chapter 101, Tables 101-4 and 101-5, p1613–1617, 1619; Harrison 22e, pp. 2849–2853; ORAL Surveillance 2022; EULAR RA 2025 (2026)",
         "tested": {
           "sitting": "2024-May",
           "number": 47,
@@ -28233,11 +28233,11 @@
             ]
           },
           {
-            "title": "SLE management & 2023 EULAR updates (p1621–1622)",
+            "title": "SLE management, 2025 ACR & 2023 EULAR updates (p1621–1622)",
             "items": [
-              "Antimalarials strongly supported long-term (EULAR 2023: HCQ ≤5 mg/kg/d real body weight for all unless contraindicated); quinacrine avoids retinal toxicity; avoid NSAIDs in renal lupus (p1621; Harrison 22e p2833)",
-              "Glucocorticoids & cytotoxics: taper maintenance GC to ≤5 mg/day prednisone equivalent (withdraw if possible); IV pulse methylprednisolone 1 g/d × up to 3 d in fulminant disease; do NOT withhold cytotoxics (monthly IV pulse CYC, MMF, AZA, RTX) from older adults with major organ disease (p1621; Harrison 22e p2834–2835)",
-              "Targeted SLE biologics & nephritis: belimumab (anti-BAFF; FDA 2011, active lupus nephritis Dec 2020 [book prints 2021]); voclosporin [printed: 'Vovlosporin'] (oral CNI, FDA 2021 for active LN with MMF); anifrolumab (anti–type I IFN receptor, FDA-approved July 2021 for moderate-to-severe extrarenal SLE); add ACEi/ARB (and consider SGLT2i if ↓eGFR) in LN (p1621–1622; EULAR 2023)"
+              "Antimalarials strongly supported long-term (2025 ACR non-renal SLE & EULAR 2023: uniform HCQ ≤5 mg/kg/d real body weight unless contraindicated); quinacrine avoids retinal toxicity; avoid NSAIDs in renal lupus (p1621; Harrison 22e p2833)",
+              "Glucocorticoids & cytotoxics: limit GC duration (EULAR 2023 maintenance ≤5 mg/day prednisone equivalent, withdraw if possible); IV pulse methylprednisolone 1 g/d × up to 3 d in fulminant disease; do NOT withhold cytotoxics (monthly IV pulse CYC, MMF, AZA, RTX) from older adults with major organ disease (p1621; Harrison 22e p2834–2835)",
+              "Early targeted SLE biologics & nephritis (2025 ACR non-renal SLE & EULAR 2023): early conventional/biologic immunosuppression to achieve/maintain remission or low disease activity — belimumab (anti-BAFF; FDA 2011, active lupus nephritis Dec 2020 [book prints 2021]); voclosporin [printed: 'Vovlosporin'] (oral CNI, FDA 2021 for active LN with MMF); anifrolumab (anti–type I IFN receptor, FDA-approved July 2021 for moderate-to-severe extrarenal SLE); add ACEi/ARB (and consider SGLT2i if ↓eGFR) in LN (p1621–1622)"
             ]
           },
           {
@@ -28251,7 +28251,7 @@
           }
         ],
         "note": "Official exam trap: Compared with younger-onset SLE, late-onset SLE tends to be MILDER, remains female-predominant (~4:1, not equal), has LESS specific ANA (up to 1/3 of older adults have low-titer ANA), and may have MORE hematologic involvement (cytopenias 45%), interstitial pneumonitis (41%), and serositis (32%) (p1620–1621).",
-        "source": "Hazzard 8e, Chapter 101, Tables 101-7, 101-8, and 101-10 and Figure 101-4, p1619–1622, 1624–1625; Harrison 22e, pp. 2827–2836; EULAR 2023 SLE",
+        "source": "Hazzard 8e, Chapter 101, Tables 101-7, 101-8, and 101-10 and Figure 101-4, p1619–1622, 1624–1625; Harrison 22e, pp. 2827–2836; ACR SLE 2025 (2026); EULAR 2023 SLE",
         "tested": {
           "sitting": "2023-Jun",
           "number": 57,
@@ -28872,7 +28872,7 @@
             "items": [
               "Outpatient CAP: azithromycin or clarithromycin plus a 2nd-generation oral cephalosporin (such as cefuroxime [note Table 104-1 p1672 misprints '2nd gen cephalexin' — cephalexin is 1st-gen and unsuitable for CAP; Harrison 22e uses cefuroxime or 3rd-gen cefpodoxime]) or amoxicillin-clavulanate, or a respiratory fluoroquinolone (5 days in Hazzard; ATS 2025 suggests <5 days [minimum 3 days] when clinically stable). Acute sinusitis: antibiotics rarely needed; if >10 days give amoxicillin-clavulanate (oral cephalosporin if non-anaphylactic penicillin allergy; levofloxacin if refractory). Infectious acute exacerbations of chronic bronchitis: mild-moderate → amoxicillin, doxycycline, or trimethoprim-sulfamethoxazole (TMP-SMX); severe → amoxicillin-clavulanate or respiratory fluoroquinolone (+ 5 days oral corticosteroids) (p1672)",
               "Outpatient skin, UTI & diarrhea (p1672): cellulitis → amoxicillin-clavulanate or cephalexin (add TMP-SMX or minocycline if pustules/abscess; ~50% of S. aureus are community-acquired MRSA). Deep neuropathic ulcer → amoxicillin-clavulanate + TMP-SMX, or fluoroquinolone + linezolid (superficial: TMP-SMX, doxycycline, or clindamycin; no inflammation → NO antibiotics). Symptomatic cystitis → nitrofurantoin or TMP-SMX (avoid treating ASB; Beers 2023: avoid nitrofurantoin if creatinine clearance [CrCl] <30 mL/min or long-term; reduce TMP-SMX if CrCl 15–29 mL/min, avoid <15 mL/min, hyperkalemia risk with ACEi/ARB/ARNI; fosfomycin and pivmecillinam are additional first-line options). Outpatient bacterial diarrhea → oral rehydration is key; DO NOT use antibiotics if Shiga toxin is positive (HUS/TTP risk)",
-              "Inpatient CAP (p1672): moderate → ceftriaxone or ceftaroline + azithromycin/clarithromycin, or respiratory fluoroquinolone alone; severe → ceftriaxone or ceftaroline + either a macrolide or respiratory fluoroquinolone (consider Pseudomonas if severe COPD [FEV₁ <30% predicted] or structural lung disease; Legionella, MRSA, SARS-CoV-2, influenza, RSV). Current practice (ATS 2025): <5 days (min 3 days) for clinically stable nonsevere CAP, ≥5 days for severe CAP, and conditional systemic corticosteroids for severe non-influenza CAP",
+              "Inpatient CAP (p1672): moderate → ceftriaxone or ceftaroline + azithromycin/clarithromycin, or respiratory fluoroquinolone alone; severe → ceftriaxone or ceftaroline + either a macrolide or respiratory fluoroquinolone (consider Pseudomonas if severe COPD [FEV₁ <30% predicted; note Hazzard Chapter 105 Table 105-2 uses <35%, whereas Table 104-1 and Figure 105-1 use <30%] or structural lung disease; Legionella, MRSA, SARS-CoV-2, influenza, RSV). Current practice (ATS 2025): <5 days (min 3 days) for clinically stable nonsevere CAP, ≥5 days for severe CAP, and conditional systemic corticosteroids for severe non-influenza CAP",
               "Inpatient urinary, CNS, intraabdominal, skin & septic shock regimens (p1672–1673): pyelonephritis (no catheter) → 3rd-gen cephalosporin or fluoroquinolone (carbapenem if MDRO risk). Catheter-associated urologic sepsis → 3rd-gen cephalosporin + ampicillin or vancomycin (covers gram-negative bacilli + enterococci; early catheter exchange improves outcome). Acute bacterial meningitis → ampicillin + ceftriaxone + vancomycin (+ dexamethasone with/prior; severe penicillin allergy: vancomycin + aztreonam + TMP-SMX). Intraabdominal → ampicillin-sulbactam + gentamicin, ampicillin + gentamicin + metronidazole, piperacillin-tazobactam, or carbapenem. Diabetic foot → ampicillin-sulbactam or ertapenem + vancomycin (septic: vancomycin + piperacillin-tazobactam or carbapenem). Inpatient cellulitis → ampicillin-sulbactam (+ clindamycin for group A streptococci or vancomycin for MRSA; single-dose dalbavancin/oritavancin for mild-moderate). Septic shock (no focus) → vancomycin + carbapenem or piperacillin-tazobactam (+ IVIG/clindamycin if streptococcal toxic shock)"
             ]
           },

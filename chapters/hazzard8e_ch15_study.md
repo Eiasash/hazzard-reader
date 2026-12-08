@@ -27,7 +27,7 @@ A patient who was managing independently yesterday and is now quiet, distractibl
 Delirium signals an acute physiological insult. Clinician judgment alone is inadequate; over 20 ED delirium instruments have been evaluated, and the chapter favors the balance of brevity, accuracy, and ED acceptability of the **bCAM, RASS, and 4AT**. Identifying and treating the precipitating illness remains essential (<a href="?chapter=15#p209">p209</a>).
 
 **ED infrastructure modifications (<a href="?chapter=15#book-table-15-1">Table 15-1</a>, <a href="?chapter=15#p209">p209</a>):** match each bundle to its specific target—
-- **Reduce fall risk:** non-skid floors, hallway handrails, **aisle lighting**, and a bedside commode (avoid loose mats, Table 47-3, p. 702).
+- **Reduce fall risk:** non-skid floors, hallway handrails, **aisle lighting**, and a bedside commode (avoid loose mats, Table 47-3, <a href="?chapter=47#p702">p. 702</a>).
 - **Reduce delirium risk:** soundproof curtains (minimize ambient noise); large-faced clocks, clear signage, and staff-name boards (optimize orientation and reduce anxiety); skylights or **diurnal lighting** changes (support sleep cycles).
 - **Communication and comfort:** portable hearing-assist devices (hearing-impaired patients); reclining chairs or padded stretchers (comfort, reduced pressure ulcers and incident delirium).
 
@@ -42,7 +42,7 @@ Separate baseline vulnerability from the acute physiological insult. Dementia, s
 
 <a id="p210"></a>**[<a href="?chapter=15#p210">p210</a>]**
 
-**Brief Confusion Assessment Method (bCAM, ~2 minutes; <a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p210">p210</a>):** Often paired as a specific rule-in step (95.8%–96.9% specificity; positive likelihood ratio 19.9–25.2) after the highly sensitive two-item Delirium Triage Screen (98.0% sensitivity; negative likelihood ratio 0.04). The validated bCAM algorithm requires Step I (acute or fluctuating mental status) and Step II (inattention: spelling "LUNCH" backward [or months backward December to July] with more than 1 error, or agitated/sedated), then checks Step III (altered level of consciousness on RASS): **if RASS is not 0, delirium is present**; **if RASS equals 0, proceed to Step IV** (disorganized thinking: four yes/no logic questions plus a two-finger hand command; 1 or more errors = delirium present). *Book diagram errors on p. 210:* the printed bCAM diagram misprints Step III's right arrow as `"If 0 → No Delirium"`, duplicates the months-backward line inside Box IV, and reverses two logic items ("sink in water", "2 pounds > 1 pound") relative to the original CAM-ICU/bCAM wording ("float on water", "one pound > two pounds").
+**Brief Confusion Assessment Method (bCAM, ~2 minutes; <a href="?chapter=15#book-figure-15-2">Figure 15-2</a>, <a href="?chapter=15#p210">p210</a>):** In the validated two-step ED protocol (Han et al., *Ann Emerg Med* 2013), the **Delirium Triage Screen (DTS)** serves as a rapid rule-out screen (98.0% sensitivity; negative likelihood ratio 0.04; positive if RASS ≠ 0 **or** more than 1 error spelling `"LUNCH"` backward), and positive screens proceed to the **bCAM** as a specific rule-in assessment (95.8%–96.9% specificity; positive likelihood ratio 19.9–25.2). The validated bCAM algorithm requires **Step I** (acute onset or fluctuating mental status) **and** **Step II** (inattention tested independently of arousal by reciting the months backward from December to July: positive if **more than 1 error** or unable to perform—if 0–1 errors, Step II is negative and bCAM is negative regardless of RASS), then evaluates **Step III** (altered level of consciousness on RASS: **if RASS ≠ 0, delirium is present**; **if RASS = 0, proceed to Step IV**) and **Step IV** (disorganized thinking: four yes/no logic questions plus a two-finger hand command; 1 or more errors = delirium present). *Book diagram errors on p. 210:* the printed bCAM diagram conflates DTS with bCAM Step II (adding `"spell 'lunch' backward"` and an `"or If Patient Agitated/Sedated"` shortcut that would wrongly make Step II positive in an agitated patient who passes the attention task), misprints Step III's right arrow as `"If 0 → No Delirium"`, duplicates the months-backward line inside Box IV, and reverses two logic items ("sink in water", "2 pounds > 1 pound") relative to the original CAM-ICU/bCAM wording ("float on water", "one pound > two pounds").
 
 <a href="?chapter=15#book-figure-15-2">Figure 15-2</a> — bCAM panel
 
@@ -193,11 +193,6 @@ Improving older-adult emergency care does not require building a dedicated physi
 - Generic ED vulnerability tools lack accuracy (LR+ **0.98–1.40**); **CFS** (derived 2005, ED-validated 2020) predicts **30-day mortality** (AUC 0.81), not yet established for returns or functional decline (<a href="?chapter=15#p214">p214</a>, <a href="?chapter=15#p217">p217</a>).
 - **EQUiPPED** = clinician education + individual provider feedback + electronic clinical decision support → sustained **1-year** PIM reduction across **4** VA hospitals (<a href="?chapter=15#p218">p218</a>).
 - **ED observation units** = short-stay pre-admission alternative (>30% of admissions are adults ≥65); **TCNs** cut admissions/readmissions while increasing **72-hour** returns (<a href="?chapter=15#p218">pp218</a>–<a href="?chapter=15#p219">219</a>).
-
-**Israeli context**
-
-- Israel, 2022 ED visits per 1,000: **419.0** (65–74), **712.3** (75–84), and **1,046.8** (85+)—about **2.5 times** higher in the oldest group; 2023 general admissions **369/1,000** (283 → 588), internal medicine #1 (**44.0%**; 41.2% in 2022) (Brookdale Yearbooks 2024 & 2025). *Asked June 2026.*
-- Israel, suspected mistreatment requiring admission: admit for **at least 24 hours** (or immediate alternative protective measures) plus prompt report to statutory social worker or police (MoH Circular 22/03, pp. 2, 6). *Asked June 2026.*
 
 ## Israeli context
 
