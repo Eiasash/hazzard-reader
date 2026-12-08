@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v523",
+      "version": "v524",
       "date": "2026-12-08",
       "changes": [
         "Fixes from the first full audit: safer drug doses and current-practice notes, clearer answer keys, Study page order, accessibility and layout fixes; highlights on private-pack questions stay out of backup files"
+      ]
+    },
+    {
+      "version": "v523",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Kidney Diseases; Chronic Obstructive Pulmonary Disease; Hip Fractures; Aging of the Endocrine System and Non-Thyroid Endocrine Disorders"
       ]
     },
     {
