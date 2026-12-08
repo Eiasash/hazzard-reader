@@ -10409,7 +10409,7 @@
     "id": "ch47-study-recall-12",
     "chapter": "47",
     "front": "What proportion of nursing home residents respond to daytime prompted voiding, and how are responders identified?",
-    "back": "Between 25% and 40% of nursing home residents respond well to daytime prompted voiding, and responders are identified with a 3-day trial (p710, Table 47-10; p711).",
+    "back": "Between 25% and 40% of nursing home residents respond well to daytime prompted voiding, and responders are identified with a 3-day trial (p710–p711).",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-12"
@@ -10422,7 +10422,7 @@
     "id": "ch47-study-recall-13",
     "chapter": "47",
     "front": "What reduction in incontinence episode frequency is typical with bladder-relaxant drug therapy, and how long should a trial run before judging it a failure?",
-    "back": "Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-week trial should be undertaken when a new drug is prescribed (p711).",
+    "back": "Most studies suggest a 60% to 70% reduction in selected older adults; a 2- to 4-week trial should be undertaken when a new drug is prescribed (p711).",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-13"
@@ -10864,7 +10864,7 @@
     "id": "ch68-study-recall-4",
     "chapter": "68",
     "front": "Distinguish peripheral sensitization from central sensitization in chronic pain pathophysiology.",
-    "back": "Peripheral sensitization occurs when inflammatory mediators such as histamine and bradykinin lower nociceptor thresholds, causing hyperalgesia and spread of pain. Central sensitization reflects maladaptive central nervous system plasticity that strengthens pain transmission and can produce allodynia, in which normally nonpainful stimuli trigger pain (p1056).",
+    "back": "Peripheral sensitization occurs when inflammatory mediators such as histamine and bradykinin lower local nociceptor thresholds and expand receptive fields, causing hyperalgesia and spread of pain. Central sensitization reflects maladaptive central nervous system plasticity that strengthens pain transmission and weakens inhibition, producing allodynia in which normally nonpainful stimuli trigger pain (p1056).",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-4"
@@ -10877,7 +10877,7 @@
     "id": "ch68-study-recall-9",
     "chapter": "68",
     "front": "Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?",
-    "back": "HLA-B15:02 is linked to carbamazepine- and oxcarbazepine-associated SJS/TEN. HLA-A31:01 is associated with several carbamazepine hypersensitivity reactions and occurs across multiple ancestries. Hazzard groups the two alleles together geographically [sic], whereas CPIC describes different population distributions (p1065, CPIC).",
+    "back": "HLA-B15:02 is linked to carbamazepine- and oxcarbazepine-associated Stevens–Johnson syndrome and toxic epidermal necrolysis (higher frequency in East, Southeast, and South Asian populations), while HLA-A31:01 is linked to broader carbamazepine hypersensitivity reactions across multiple ancestries; Hazzard groups both under South Asian ancestry, whereas CPIC distinguishes their distributions (p1065).",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-9"
@@ -11571,7 +11571,7 @@
     "id": "ch65-study-recall-5",
     "chapter": "65",
     "front": "What three screening-tool thresholds trigger the suicide/safety risk factor checklist?",
-    "back": "A PHQ (Patient Health Questionnaire) Question 9 score of 1 or higher, a MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 score of 3 or higher, or a QIDS-SR (Quick Inventory of Depressive Symptomatology–Self Scale) Question 12 score of 1 or higher triggers the checklist (p1013).",
+    "back": "A Patient Health Questionnaire (PHQ) Question 9 score of 1 or higher, a Montgomery-Asberg Depression Rating Scale (MADRS) Question 10 score of 3 or higher, or a Quick Inventory of Depressive Symptomatology–Self Scale (QIDS-SR) Question 12 score of 1 or higher triggers the checklist (p1013).",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-5"
@@ -11584,20 +11584,12 @@
     "id": "ch65-study-recall-9",
     "chapter": "65",
     "front": "What is the typical initial ECT (electroconvulsive therapy) course (frequency and duration), and what happens to short-term memory loss?",
-    "back": "The average initial course in Hazzard is 3–6 treatments per week for 2–4 weeks. Short-term memory loss almost always resolves within a few weeks after the course ends (p1014). Current practice: ECT frequency and duration. ECT is commonly given 2–3 times weekly, often for 6–12 treatments. Some patients experience longer-lasting gaps in autobiographical memory. American Psychiatric Association, What Is Electroconvulsive Therapy?.",
+    "back": "Hazzard gives an average initial course of 3–6 treatments per week for 2–4 weeks, with response rates >80%, remission rates >60%, and short-term memory loss almost always resolving within a few weeks (p1014). Current practice (not the book): acute ECT is typically given 2–3 times weekly for 6–12 treatments (APA, 2026) or twice weekly for 3–7 weeks (RCPsych, 2026), and some patients experience longer-lasting autobiographical memory gaps.",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-9"
     ],
     "fromRecall": true,
-    "answerSource": {
-      "label": "American Psychiatric Association, What Is Electroconvulsive Therapy?",
-      "href": "https://www.psychiatry.org/patients-families/ect/"
-    },
-    "studyReference": {
-      "anchor": "current-practice-1",
-      "label": "Current practice note"
-    },
     "anchor": "p1014",
     "page": 1014
   },
@@ -11605,20 +11597,12 @@
     "id": "ch65-study-recall-13",
     "chapter": "65",
     "front": "How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?",
-    "back": "Hazzard gives 2–4 weeks for most SSRIs, SNRIs and mirtazapine and several months for tricyclics. It states that fluoxetine does not require tapering. For withdrawal symptoms despite a long taper, the chapter suggests considering one dose of fluoxetine 20 mg (p1016). Current practice: Individualized antidepressant taper. Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. National Institute for Health and Care Excellence (NICE) NG222, recommendations 1.4.16–1.4.18, 2022.",
+    "back": "Hazzard gives rough tapers of 2–4 weeks for most SSRIs, SNRIs, and mirtazapine and several months for tricyclics, states that fluoxetine does not require tapering, and suggests considering a single 20 mg dose of fluoxetine if withdrawal occurs despite a long taper (p1016). Current practice (not the book): NICE NG222 (2022) tapers in proportional stages (e.g., 50%, then 25%) over weeks or months, using alternate-day dosing from fluoxetine 20 mg/day and gradual withdrawal from 40–60 mg/day.",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-13"
     ],
     "fromRecall": true,
-    "answerSource": {
-      "label": "National Institute for Health and Care Excellence (NICE) NG222, recommendations 1.4.16–1.4.18, 2022",
-      "href": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication"
-    },
-    "studyReference": {
-      "anchor": "current-practice-2",
-      "label": "Current practice note"
-    },
     "anchor": "p1016",
     "page": 1016
   },
@@ -13303,6 +13287,176 @@
     "fromRecall": true,
     "anchor": "p148",
     "page": 148
+  },
+  {
+    "id": "ch16-study-1",
+    "chapter": "16",
+    "front": "What distinguishes short-stay from long-stay goals?",
+    "back": "After an acute illness, short-stay care focuses on skilled nursing, rehabilitation, nutrition, and medical stabilization to recover enough function to return home or to a less intensive setting. Long-stay care emphasizes maintaining existing abilities, active primary care, autonomy, comfort, and quality of life in a homelike environment (p222, p224, p227).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p222",
+    "page": 222
+  },
+  {
+    "id": "ch16-study-2",
+    "chapter": "16",
+    "front": "Who may detect an important change before the clinician sees the resident?",
+    "back": "Direct-care staff—especially certified nursing assistants (CNAs)—who know the resident's usual mobility, intake, and behavior from daily care; their observations are crucial to developing and updating the individualized care plan (p221, p223).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p221",
+    "page": 221
+  },
+  {
+    "id": "ch16-study-3",
+    "chapter": "16",
+    "front": "What makes an interdisciplinary care plan actionable?",
+    "back": "It specifies the physical, psychosocial, or behavioral problem, the goal agreed with the resident, the concrete interventions, the responsible team disciplines, and target review dates, and is reviewed by the primary clinician (p225, p227).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p225",
+    "page": 225
+  },
+  {
+    "id": "ch16-study-4",
+    "chapter": "16",
+    "front": "Why document baseline function on admission as well as medical diagnoses?",
+    "back": "Mental and functional status are at least as important as medical diagnoses in the nursing home; a clear baseline lets the team distinguish established impairments from early relocation effects or a new, potentially reversible decline (p223, p226).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p223",
+    "page": 223
+  },
+  {
+    "id": "ch16-study-6",
+    "chapter": "16",
+    "front": "What should a pharmacist check in the transferred medication list?",
+    "back": "Reconcile the medication list and review high-risk medications, appropriate indications, drug–drug and drug–disease interactions, stop dates, and monitoring parameters (p227).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p227",
+    "page": 227
+  },
+  {
+    "id": "ch16-study-7",
+    "chapter": "16",
+    "front": "Which nutrition intervention may be missed when weight falls?",
+    "back": "Evaluating food preferences and whether a restrictive diet is medically unnecessary and unappetizing, while investigating treatable medical, psychiatric, and functional causes of poor intake and reporting weight loss to nursing and medical staff (p227, p231).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p227",
+    "page": 227
+  },
+  {
+    "id": "ch16-study-8",
+    "chapter": "16",
+    "front": "What is a reasonable rehabilitation goal when further functional gains are unlikely?",
+    "back": "Maintaining existing abilities; small functional gains and environmental modifications can meaningfully support daily function, quality of life, or discharge even when full recovery is unrealistic (p227).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p227",
+    "page": 227
+  },
+  {
+    "id": "ch16-study-10",
+    "chapter": "16",
+    "front": "Why can a hospital transfer permanently alter baseline function?",
+    "back": "Hospitalization—especially hazardous in dementia—exposes residents to delirium and immobility-related iatrogenic harms including deconditioning (difficulty regaining ambulation or transfers), hospital-acquired infections, incontinence and catheter use, polypharmacy and adverse drug effects, and pressure ulcers (p230).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p230",
+    "page": 230
+  },
+  {
+    "id": "ch16-study-11",
+    "chapter": "16",
+    "front": "What does the Interventions to Reduce Acute Care Transfers (INTERACT) program add when an acute illness develops?",
+    "back": "Early recognition before conditions become severe, structured onsite assessment across 10 common transfer conditions (with explicit notification criteria—such as temperature above 38.1 °C [100.5 °F], oxygen saturation below 90%, respiratory rate above 28/min or below 10/min, systolic blood pressure below 90 mm Hg or above 200 mm Hg, or inability to eat or drink in lower respiratory infection), timely onsite treatment with vital-sign monitoring every 4 to 8 hours when safe, and prompt transfer when hospital resources are needed (p230, p232–233).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p230",
+    "page": 230
+  },
+  {
+    "id": "ch16-study-12",
+    "chapter": "16",
+    "front": "Which bladder-drainage method reduces catheter-associated urinary tract infection risk in neurogenic bladder after paraplegia?",
+    "back": "Intermittent straight catheterization (two to four or more times daily, keeping residual urine generally below 300 to 400 mL) when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also p232).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p715",
+    "page": 715,
+    "readChapter": "47"
+  },
+  {
+    "id": "ch16-study-13",
+    "chapter": "16",
+    "front": "Should chronic catheter use itself trigger continuous antibiotic prophylaxis?",
+    "back": "No. The preventive practices table explicitly advises that chronically catheterized residents should not be treated with continuous antimicrobial prophylaxis; routine monthly surveillance cultures and arbitrary monthly catheter changes are also not recommended (p232; Chapter 47, p715–716; Patel et al., 2022).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p232",
+    "page": 232
+  },
+  {
+    "id": "ch16-study-14",
+    "chapter": "16",
+    "front": "Why discuss goals of care before an acute illness develops?",
+    "back": "Proactive advance care planning—extending beyond Do Not Resuscitate (DNR) to include Do Not Hospitalize (DNH) orders when appropriate—allows the resident or surrogate to weigh whether onsite treatment, hospitalization, or comfort-focused care aligns with personal preferences and likely benefit before a crisis occurs (p232–235).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p232",
+    "page": 232
+  },
+  {
+    "id": "ch16-study-15",
+    "chapter": "16",
+    "front": "Where does autonomy enter routine long-term care?",
+    "back": "Autonomy matters daily for residents with decision-making capacity (everyday choices such as mealtimes, sleeping hours, and preferred activities, which institutional routines and paternalism can erode) as well as for those with impaired capacity, who should still participate in decisions they can manage alongside an appropriate surrogate (p227, p234).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p227",
+    "page": 227
   },
   {
     "id": "ch39-study-1",
@@ -15942,6 +16096,202 @@
     "fromRecall": true,
     "anchor": "p1601",
     "page": 1601
+  },
+  {
+    "id": "ch86-study-1",
+    "chapter": "86",
+    "front": "Which liver test abnormalities should prompt investigation instead of attribution to age?",
+    "back": "Traditional liver chemistries—aminotransferases, bilirubin, alkaline phosphatase, and gamma-glutamyl transpeptidase (GGT)—and coagulation factors do not change solely because of aging. Serum albumin declines slightly but typically stays within the normal range, so markedly low albumin or abnormal liver tests always warrant evaluation (p1338).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1338",
+    "page": 1338
+  },
+  {
+    "id": "ch86-study-2",
+    "chapter": "86",
+    "front": "Which component of hepatic drug metabolism is relatively preserved with aging, and how should phase I drugs be dosed?",
+    "back": "Phase II cytosolic conjugation remains unaffected by aging, whereas phase I microsomal cytochrome P450 metabolism decreases by as much as 50% for several drugs. Start medications heavily metabolized by the liver at doses 30% to 40% lower than average middle-aged adult doses and titrate slowly (p1338, p1342).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p450",
+    "page": 450,
+    "readChapter": "31"
+  },
+  {
+    "id": "ch86-study-3",
+    "chapter": "86",
+    "front": "Which antibody supports primary biliary cholangitis in cholestatic liver disease, and what are the treatment priorities?",
+    "back": "Antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific, making biopsy rarely needed. Treat pruritus, correct fat-soluble vitamin malabsorption (preventing osteoporosis), and give ursodeoxycholic acid (UDCA) to slow progression (p1342). In current practice, obeticholic acid's PBC indication was withdrawn in November 2025; elafibranor and seladelpar are approved second-line options outside decompensated cirrhosis (2025–2026 prescribing guidance; Harrison 22e, p2711).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1342",
+    "page": 1342
+  },
+  {
+    "id": "ch86-study-4",
+    "chapter": "86",
+    "front": "How is suspected primary sclerosing cholangitis usually assessed, and what are the four keys to management?",
+    "back": "Diagnose by cholangiography—initially magnetic resonance cholangiopancreatography (MRCP); endoscopic retrograde cholangiopancreatography (ERCP) is both diagnostic and therapeutic, whereas biopsy is rarely required. With no approved medical therapy, management focuses on (1) pruritus control, (2) treating ascending cholangitis, (3) endoscopic dilation and stenting of dominant strictures, and (4) cholangiocarcinoma surveillance (annual MRI/MRCP where available) (p1342–1343).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1342",
+    "page": 1342
+  },
+  {
+    "id": "ch86-study-5",
+    "chapter": "86",
+    "front": "What should trigger a renewed search for bleeding, infection, or medication effects in cirrhosis?",
+    "back": "Every new episode of hepatic encephalopathy. Always search for precipitating triggers: variceal hemorrhage, electrolyte disturbance, sedatives or sensorium-altering drugs, occult intracranial hemorrhage, and infection (such as spontaneous bacterial peritonitis) rather than attributing confusion to dementia (p1343).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1343",
+    "page": 1343
+  },
+  {
+    "id": "ch86-study-6",
+    "chapter": "86",
+    "front": "Why might an older patient with hepatic encephalopathy stop taking lactulose?",
+    "back": "Unpalatable taste, flatulence, loose stools, and fecal incontinence often make lactulose difficult to sustain; ask what the patient actually takes and coordinate caregiver, mobility, and continence support (p1343).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1343",
+    "page": 1343
+  },
+  {
+    "id": "ch86-study-7",
+    "chapter": "86",
+    "front": "What distinguishes acute cholecystitis from ascending cholangitis anatomically?",
+    "back": "Acute cholecystitis is gallbladder inflammation—typically from prolonged cystic-duct obstruction (or acalculous ischemia/inflammation in 5%–10%)—whereas ascending cholangitis is infection within the biliary tree, usually proximal to common bile duct obstruction (p1344–1345).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1344",
+    "page": 1344
+  },
+  {
+    "id": "ch86-study-8",
+    "chapter": "86",
+    "front": "Which three clinical findings suggest ascending cholangitis?",
+    "back": "Abdominal pain, jaundice, and fever—collectively known as Charcot triad (p1345).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1345",
+    "page": 1345
+  },
+  {
+    "id": "ch86-study-9",
+    "chapter": "86",
+    "front": "What does a negative transabdominal ultrasound mean when common bile duct stones are suspected?",
+    "back": "It does not exclude choledocholithiasis: ultrasound sensitivity for common-duct stones is only 20% to 38% (specificity 80%–100%). Proceed to MRCP (noninvasive) or endoscopic ultrasound (94% sensitivity, 95% specificity) when clinical suspicion persists (p1345).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1345",
+    "page": 1345
+  },
+  {
+    "id": "ch86-study-10",
+    "chapter": "86",
+    "front": "How does ERCP differ from MRCP in biliary obstruction, and is ERCP safe in very old adults?",
+    "back": "MRCP provides noninvasive diagnostic imaging of biliary anatomy and stones, whereas ERCP is therapeutic—allowing biliary sphincterotomy, stone extraction, and stent drainage in cholangitis (at the risk of post-ERCP pancreatitis). ERCP is safe even in very advanced age (complications 6.3% in patients older than 90 years vs 8.4% in those aged 70–89), though symptomatic common-duct stone recurrence is higher over age 80 (20% vs 4% at age ≤50) (p1345–1346).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1345",
+    "page": 1345
+  },
+  {
+    "id": "ch86-study-11",
+    "chapter": "86",
+    "front": "When is percutaneous gallbladder drainage a reasonable alternative to immediate surgery in acute cholecystitis?",
+    "back": "In very ill older patients or those with severe comorbidities or cardiopulmonary instability (such as acute atrial fibrillation and pulmonary congestion) where general anesthesia and immediate laparoscopic cholecystectomy are unsafe; percutaneous cholecystostomy provides effective source control as a bridge to surgery or as definitive treatment, including in select cases of acalculous cholecystitis (p1346).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1346",
+    "page": 1346
+  },
+  {
+    "id": "ch86-study-12",
+    "chapter": "86",
+    "front": "How do pancreatic weight, composition, duct caliber, and bicarbonate secretion change with normal aging?",
+    "back": "Fat and fibrosis increase while pancreatic weight decreases after the seventh decade; maximal secretin/cholecystokinin-stimulated juice volume rises until the fifth decade then declines; bicarbonate output declines steadily after the fourth decade; and the main duct widens slightly in the head and body (not the tail). Clinically apparent exocrine deficiency remains rare without underlying pathology (p1348).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1348",
+    "page": 1348
+  },
+  {
+    "id": "ch86-study-13",
+    "chapter": "86",
+    "front": "Why is serum lipase especially valuable when acute pancreatitis presents late?",
+    "back": "Lipase is more sensitive than amylase and remains elevated longer; both are typically at least three times the upper limit of normal in acute pancreatitis (p1348).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1348",
+    "page": 1348
+  },
+  {
+    "id": "ch86-study-14",
+    "chapter": "86",
+    "front": "What diagnosis warrants particular suspicion in otherwise unexplained acute pancreatitis in an older adult?",
+    "back": "An underlying pancreatic malignancy—especially when gallstones and chronic excessive alcohol exposure are absent (also measure serum triglycerides on admission before bowel rest and fluids lower them) (p1338, p1348).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1338",
+    "page": 1338
+  },
+  {
+    "id": "ch86-study-15",
+    "chapter": "86",
+    "front": "What treatment targets malabsorption in chronic pancreatitis, and do normal pancreatic enzymes exclude the diagnosis?",
+    "back": "Pancreatic enzyme replacement treats malabsorption. Normal or mildly elevated amylase and lipase do not exclude chronic pancreatitis because progressive parenchymal loss blunts enzyme elevation (p1349).",
+    "questionIds": [],
+    "recallKeys": [
+      "86s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1349",
+    "page": 1349
   },
   {
     "id": "ch91-study-1",
@@ -18714,6 +19064,188 @@
     "page": 1092
   },
   {
+    "id": "ch56-study-1",
+    "chapter": "56",
+    "front": "What bedside distinction separates mild cognitive impairment from dementia?",
+    "back": "People with mild cognitive impairment (MCI) generally retain independence and function normally in society despite measurable cognitive deficits and structural brain changes, whereas dementia interferes with daily function and increases mortality (p835–836).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p835",
+    "page": 835
+  },
+  {
+    "id": "ch56-study-2",
+    "chapter": "56",
+    "front": "What annual transition rate from mild cognitive impairment to dementia does the chapter describe?",
+    "back": "An annual conversion rate of 10% to 15% (most typically to Alzheimer disease) in the evidence discussed; treat this as a group estimate rather than an individual timetable (p836).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p836",
+    "page": 836
+  },
+  {
+    "id": "ch56-study-3",
+    "chapter": "56",
+    "front": "Why can similar autopsy findings accompany very different cognitive trajectories?",
+    "back": "Because resistance and resilience vary among older adults: amyloid plaques, neurofibrillary tangles, Lewy bodies, vascular changes, cortical atrophy, and hippocampal sclerosis can be equally present at autopsy in people with cognitive decline or dementia and in those who maintained intact cognition (p837).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p837",
+    "page": 837
+  },
+  {
+    "id": "ch56-study-4",
+    "chapter": "56",
+    "front": "What structural and cellular changes can impair memory even when memory-processing regions retain most of their neurons?",
+    "back": "Unbiased counts show normal aging does not cause substantial total neuron loss in memory-forming areas, but synaptic loss and remodeling (fewer presynaptic and postsynaptic terminals and dendritic spines), reduced neurogenesis, altered dendrites, glial activation, and impaired functional circuitry can still impair cognition (p838–839).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p838",
+    "page": 838
+  },
+  {
+    "id": "ch56-study-5",
+    "chapter": "56",
+    "front": "What is synaptic plasticity, and what are its two main components?",
+    "back": "The brain's ability to reorganize, develop, and prune neural pathways. Its two cellular correlates of learning and memory are long-term potentiation (LTP) (rapid calcium influx enhancing excitability and membrane receptor insertion) and long-term depression (LTD) (receptor internalization decreasing excitability); aged rodents show impaired hippocampal CA1/dentate gyrus LTP and a lower LTD induction threshold (p836–837).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p836",
+    "page": 836
+  },
+  {
+    "id": "ch56-study-6",
+    "chapter": "56",
+    "front": "How do age-related changes in neuronal calcium handling impair plasticity in aged rodents?",
+    "back": "Aged rodent hippocampal CA1 pyramidal cells show increased L-type Ca²⁺ channel density and currents, prolonged calcium-mediated action potentials, and an amplified calcium-mediated potassium after-hyperpolarization, reducing action-potential firing frequency during prolonged depolarization and impairing synaptic plasticity (p841–842).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p841",
+    "page": 841
+  },
+  {
+    "id": "ch56-study-7",
+    "chapter": "56",
+    "front": "Which protein forms neurofibrillary tangles, and how do tangles compare with plaques in predicting memory loss?",
+    "back": "Hyperphosphorylated tau dissociates from axonal microtubules and aggregates into neurofibrillary tangles (NFTs). Synaptic loss and NFT number and distribution correlate with memory deficits better than amyloid plaque count, and neuronal/synaptic loss in the hippocampal formation and entorhinal cortex appears to be the only feature distinguishing normal aging from MCI and early Alzheimer disease (p839–840).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p839",
+    "page": 839
+  },
+  {
+    "id": "ch56-study-8",
+    "chapter": "56",
+    "front": "Why do soluble amyloid oligomers and intracellular amyloid matter despite weak plaque-cognition correlation?",
+    "back": "Small soluble Aβ oligomers are neurotoxic and sensitize neurons to metabolic, excitotoxic, and oxidative insults, and intracellular Aβ aggregates appear more pathogenic than extracellular plaques and strongly associate with neuronal and synaptic loss (p840).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p840",
+    "page": 840
+  },
+  {
+    "id": "ch56-study-9",
+    "chapter": "56",
+    "front": "What cellular energy and mitochondrial problems increase neuronal vulnerability with age and neurodegeneration?",
+    "back": "Reduced glucose transport, declining synaptic mitochondrial numbers (with increased size), progressive mitochondrial DNA damage in postmitotic neurons, and oxidative stress predispose to ATP depletion and excitotoxicity. Alzheimer disease shows severe declines in pyruvate dehydrogenase complex, α-ketoglutarate dehydrogenase complex, and cytochrome c oxidase; Parkinson disease shows marked reductions in complex I and α-ketoglutarate dehydrogenase (p840–841).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p840",
+    "page": 840
+  },
+  {
+    "id": "ch56-study-10",
+    "chapter": "56",
+    "front": "Which neurotransmitter changes explain cholinergic deficits in Alzheimer disease and susceptibility to extrapyramidal drug effects in older adults?",
+    "back": "Basal forebrain cholinergic deficits are much more severe and qualitatively different in Alzheimer disease (impaired muscarinic–G-protein coupling), whereas prominent pre- and postsynaptic striatal dopaminergic declines (dopamine, transporter, D2 binding sites, G-protein coupling) during normal aging explain older adults' susceptibility to extrapyramidal effects of dopamine receptor antagonists (p842).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p842",
+    "page": 842
+  },
+  {
+    "id": "ch56-study-11",
+    "chapter": "56",
+    "front": "What does the chapter conclude about estrogen treatment for preventing Alzheimer disease or enhancing cognition?",
+    "back": "Despite favorable epidemiologic associations and animal/cell-culture protection by 17β-estradiol, clinical findings have not provided convincing evidence that estrogen treatment reduces risk for Alzheimer disease or related illnesses or enhances cognition (p843).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p843",
+    "page": 843
+  },
+  {
+    "id": "ch56-study-12",
+    "chapter": "56",
+    "front": "How does selective autophagy dispose of damaged organelles or protein aggregates, and what is the translational caveat?",
+    "back": "Unwanted cargo is sequestered inside a double-membrane autophagosome that fuses with a lysosome for enzymatic digestion, guided by more than 40 autophagy-machinery proteins and organelle-specific receptors (ER-phagy, mitophagy, nucleophagy). Because autophagy is highly compartment-specific, a one-approach strategy will not fit all neurodegenerative diseases (p844–845).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p844",
+    "page": 844
+  },
+  {
+    "id": "ch56-study-13",
+    "chapter": "56",
+    "front": "Which brain-protective effects does the chapter attribute to physical exercise?",
+    "back": "Improved cardiovascular functions, reduced brain volume loss, and stimulation of neurogenesis (p848). In a randomized trial of 120 older adults, aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of age-related loss) and improved spatial memory (Erickson et al., PNAS 2011).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p848",
+    "page": 848
+  },
+  {
+    "id": "ch56-study-14",
+    "chapter": "56",
+    "front": "What brain-protective role does the chapter give intellectual and outdoor activities?",
+    "back": "They stimulate neurogenesis, stimulate synaptic plasticity, and increase brain capacity—supporting brain function directly rather than merely relieving loneliness (p848–849).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p848",
+    "page": 848
+  },
+  {
     "id": "ch40-study-1",
     "chapter": "40",
     "front": "What is the central geroscience hypothesis?",
@@ -19104,6 +19636,188 @@
     "page": 253
   },
   {
+    "id": "ch25-study-1",
+    "chapter": "25",
+    "front": "Where does most work of chronic disease management take place?",
+    "back": "At home in the patient's daily life, carried out by the patient alone or with a family member or care partner, even when the patient sees multiple clinicians many times a month (p345).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p345",
+    "page": 345
+  },
+  {
+    "id": "ch25-study-2",
+    "chapter": "25",
+    "front": "What are the three broad types of self-management task?",
+    "back": "Medical management, emotional management, and role management (managing changes in family or social roles and relationships) (p346).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p346",
+    "page": 346
+  },
+  {
+    "id": "ch25-study-3",
+    "chapter": "25",
+    "front": "Which six skills help a patient adapt the plan when a problem arises?",
+    "back": "Lorig and Holman's six key competencies: problem solving, decision making, resource utilization, development of a patient–clinician relationship, self-tailoring, and taking action (p346).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p346",
+    "page": 346
+  },
+  {
+    "id": "ch25-study-4",
+    "chapter": "25",
+    "front": "What is self-efficacy in chronic disease self-management?",
+    "back": "A patient's confidence in managing a chronic disease and accomplishing and maintaining a behavior change despite challenges or barriers; it is task-specific rather than a general personality trait (p346–347).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p346",
+    "page": 346
+  },
+  {
+    "id": "ch25-study-5",
+    "chapter": "25",
+    "front": "Why might education alone fail to change health behavior?",
+    "back": "Information and education are necessary but not sufficient: knowledge alone does not provide self-efficacy, practical skills, goal alignment, clinician feedback, or the financial, social, and environmental resources needed to execute the plan (p347, p354–355).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p347",
+    "page": 347
+  },
+  {
+    "id": "ch25-study-6",
+    "chapter": "25",
+    "front": "Which outcomes improved in the Arthritis Self-Management Program?",
+    "back": "Self-efficacy and self-management behaviors improved; general health status may possibly improve, and the program has been reported to be associated with cost savings (p351).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p351",
+    "page": 351
+  },
+  {
+    "id": "ch25-study-7",
+    "chapter": "25",
+    "front": "When are single-disease clinical practice guidelines most readily applicable?",
+    "back": "In younger or fit, functional older adults with few chronic conditions who resemble participants in single-disease randomized controlled trials and face few trade-offs, provided recommendations align with their care preferences (p349–350).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p349",
+    "page": 349
+  },
+  {
+    "id": "ch25-study-8",
+    "chapter": "25",
+    "front": "What becomes the central aim in a patient with serious, life-limiting disease?",
+    "back": "Relief of urgent symptoms and short-term quality of life rather than quantity of life, with treatment de-escalation, advance care planning, palliative care or hospice, and individualized patient or caregiver support (p349–350).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p349",
+    "page": 349
+  },
+  {
+    "id": "ch25-study-9",
+    "chapter": "25",
+    "front": "How does cognitive impairment affect heart failure self-management?",
+    "back": "In a systematic review of 14 studies of heart failure with reduced ejection fraction, cognitive impairment predicted poor self-care ability, self-care maintenance, disease management, and self-confidence, contributing to poor engagement, worse health outcomes, and increased mortality (p354).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p354",
+    "page": 354
+  },
+  {
+    "id": "ch25-study-10",
+    "chapter": "25",
+    "front": "What social and structural factors deserve assessment before labeling a self-management plan unsuccessful?",
+    "back": "Inadequate housing, food insecurity, financial barriers, poor health care access (especially in low-income and rural areas), mistrust of the health care system, dysfunctional clinician–patient relationships, and cultural fit (p354–355).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p354",
+    "page": 354
+  },
+  {
+    "id": "ch25-study-12",
+    "chapter": "25",
+    "front": "What makes a health outcome goal actionable in Patient Priorities Care?",
+    "back": "It is aligned with the person's values (\"what matters most\") and is specific, realistic, and timely—such as regaining the energy and mobility to attend church rather than an abstract value like \"independence\" (p356–358).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p356",
+    "page": 356
+  },
+  {
+    "id": "ch25-study-13",
+    "chapter": "25",
+    "front": "What is a health care preference?",
+    "back": "The specific health care activities—medications, self-management tasks, visits, diagnostic tests, or procedures—that a person is willing and able (or unwilling/unable) to undertake or receive to achieve an outcome goal, including acceptable trade-offs (p356, p358).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p356",
+    "page": 356
+  },
+  {
+    "id": "ch25-study-14",
+    "chapter": "25",
+    "front": "How can a clinical team resolve uncertainty about whether a treatment serves a patient's goal?",
+    "back": "Use the patient's priorities to guide serial trials—starting, stopping, or continuing an intervention with an agreed outcome, observation plan, and shared communication across clinicians so another specialist does not reverse the change—then monitor and revise together (p356–358).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p356",
+    "page": 356
+  },
+  {
+    "id": "ch25-study-15",
+    "chapter": "25",
+    "front": "What are the four elements of the Whole Health approach?",
+    "back": "Four circles—Me (mission, aspirations, purpose, and shared goals), Self-care (everyday circumstances and choices), Professional care (conventional medical care plus complementary therapies such as acupuncture and mind-body approaches), and Community (connected people and groups)—centered on \"what matters to you, not what is the matter with you\" (p356, p358–359).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p356",
+    "page": 356
+  },
+  {
     "id": "ch14-study-1",
     "chapter": "14",
     "front": "What should a hospital measure before introducing a geriatrics model?",
@@ -19479,6 +20193,552 @@
     "fromRecall": true,
     "anchor": "p177",
     "page": 177
+  },
+  {
+    "id": "ch24-study-1",
+    "chapter": "24",
+    "front": "What belongs in an integrative health and supplement history in addition to prescription drug names?",
+    "back": "Ask explicitly about herbal medicines and dietary supplements alongside prescription drugs—because patients frequently do not disclose use unless asked—and weigh anticipated benefit against polypharmacy and drug–supplement interactions. Broaden the history with illness representation, sources of stress and support, the full team of conventional and complementary providers, health behaviors (nutrition, physical activity, sleep, substance avoidance), motivational stage, spiritual or cultural beliefs, and current or past complementary therapies (p331–332).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p331",
+    "page": 331
+  },
+  {
+    "id": "ch24-study-2",
+    "chapter": "24",
+    "front": "Which details can explain disagreement between two fish-oil trials?",
+    "back": "Differences in the enrolled population, concurrent statin use, formulation (EPA alone versus EPA plus DHA), dose and duration, placebo arm (olive oil versus mineral oil), and the clinical endpoint measured all influence trial outcomes (p332, p334).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p332",
+    "page": 332
+  },
+  {
+    "id": "ch24-study-3",
+    "chapter": "24",
+    "front": "What did the VITAL trial find for major cardiovascular events and cancer?",
+    "back": "Older participants receiving 840 mg/day of omega-3 fatty acids did not have a lower incidence of major cardiovascular events or cancer than placebo recipients over 5 years (p334). In current practice, high-dose omega-3-acid ethyl esters (greatest risk at 4 g/day) carry an increased risk of atrial fibrillation in patients with cardiovascular disease or risk factors (EMA PRAC, 2023; Harrison 22e, p3926).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p334",
+    "page": 334
+  },
+  {
+    "id": "ch24-study-4",
+    "chapter": "24",
+    "front": "In which patients was coenzyme Q10 studied as an adjunct in heart failure?",
+    "back": "The 2014 Q-SYMBIO trial studied adjunctive CoQ10 at 100 mg three times daily alongside standard therapy in patients with moderate-to-severe heart failure with reduced ejection fraction (HFrEF), showing fewer major adverse cardiac events at 2 years; do not extrapolate this to HFpEF or primary prevention (p334).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p334",
+    "page": 334
+  },
+  {
+    "id": "ch24-study-5",
+    "chapter": "24",
+    "front": "Why review anticoagulants and antiplatelets when discussing ginkgo?",
+    "back": "Although clinical trials have not reported bleeding complications, in vitro antiplatelet-activating-factor activity and case reports raise bleeding concerns; use ginkgo cautiously in patients with bleeding disorders or those taking aspirin, NSAIDs, warfarin, other anticoagulants, or other bleeding-risk botanicals (p335).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p335",
+    "page": 335
+  },
+  {
+    "id": "ch24-study-6",
+    "chapter": "24",
+    "front": "Does the book describe vitamin E as preventing progression from mild cognitive impairment?",
+    "back": "No. α-Tocopherol does not prevent progression from mild cognitive impairment to dementia or improve cognition in mild cognitive impairment or Alzheimer disease, and some meta-analyses suggest increased all-cause mortality with high doses (a 2017 Cochrane review noted only some evidence of slower functional decline in Alzheimer disease, and 800 IU/day is a liver-specific guideline recommendation for biopsy-proven, nondiabetic NASH) (p335).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p335",
+    "page": 335
+  },
+  {
+    "id": "ch24-study-7",
+    "chapter": "24",
+    "front": "Where does the book describe an exception to generally negative advice on glucosamine or chondroitin?",
+    "back": "In the book's cited 2019 ACR/Arthritis Foundation guideline, chondroitin sulfate was conditionally supported for hand osteoarthritis based on a single trial using 800 mg/day (p335). In current practice, the September 2026 ACR osteoarthritis guideline reversed that exception and now strongly recommends against glucosamine, chondroitin, and their combination for knee, hip, and hand osteoarthritis (ACR, 2026).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p335",
+    "page": 335
+  },
+  {
+    "id": "ch24-study-8",
+    "chapter": "24",
+    "front": "Which psychiatric history matters when considering S-adenosylmethionine (SAM-e)?",
+    "back": "Screen carefully for mania or unrecognized bipolar disorder, because SAM-e can uncommonly precipitate mania. The chapter describes 200 to 1,600 mg/day in divided doses taken on an empty stomach (30 to 60 minutes before or 2 hours after meals) (p335–336).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p335",
+    "page": 335
+  },
+  {
+    "id": "ch24-study-9",
+    "chapter": "24",
+    "front": "Which melatonin formulation and timing does the book describe for older adults?",
+    "back": "An initial starting dose of 0.3 to 2 mg of immediate-release melatonin taken 1 hour before bedtime (maximum 9 to 10 mg), noting limited evidence on long-term adverse effects (p336). In current practice, chronic insomnia guidelines favor CBT-I first-line and suggest against melatonin (AASM, 2017; AASM, 2026); avoid combining melatonin with fluvoxamine (CYP1A2 inhibition) or using it in hepatic impairment (EMA product information).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p336",
+    "page": 336
+  },
+  {
+    "id": "ch24-study-10",
+    "chapter": "24",
+    "front": "What cautions accompany valerian in the chapter?",
+    "back": "Clinical trials disagree on efficacy (extract quality varies), any benefit requires several weeks of use, and severe liver disease warrants caution (p336–337). In current practice, chronic insomnia guidelines suggest against valerian (AASM, 2017).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p336",
+    "page": 336
+  },
+  {
+    "id": "ch24-study-11",
+    "chapter": "24",
+    "front": "Why ask which black cohosh preparation a patient intends to buy?",
+    "back": "Formulations vary widely—the most studied commercial preparation is Remifemin (20 mg containing 1 mg 27-deoxyactein, once or twice daily). Overall evidence conflicts, safety beyond 6 months is unknown, and caution is advised when estrogen is contraindicated (such as a history of breast cancer) (p337).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p337",
+    "page": 337
+  },
+  {
+    "id": "ch24-study-12",
+    "chapter": "24",
+    "front": "What makes a claim about saw palmetto difficult to generalize?",
+    "back": "Preparations differ and trial results conflict: an escalating RCT (320 to 960 mg/day) and a 32-trial Cochrane review showed no benefit over placebo, whereas a 2018 meta-analysis of the European hexanic extract Permixon (320 mg/day) reported improved nocturia and flow rate. Usual dosing is 160 mg twice daily for 8 weeks to assess response, with likely no effect on prostate size or PSA (p337).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p337",
+    "page": 337
+  },
+  {
+    "id": "ch24-study-13",
+    "chapter": "24",
+    "front": "What distinguishes tai chi from taking a supplement for fall prevention?",
+    "back": "Tai chi is a multimodal practice training lower-extremity strength, flexibility, proprioception, neuromuscular coordination, executive function, and fear of falling simultaneously, reducing falls by 20% to 45% in meta-analyses (and 58% versus stretching over 24 weeks in high-risk older adults) without adding pill burden (p339).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p339",
+    "page": 339
+  },
+  {
+    "id": "ch24-study-14",
+    "chapter": "24",
+    "front": "Which indication has the strongest evidence for acupuncture in this chapter?",
+    "back": "Chronic pain—specifically chronic musculoskeletal, headache, and osteoarthritis pain, supported by a 2018 individual participant data meta-analysis of 39 trials (20,827 patients) showing durable effects exceeding placebo. Always verify the condition studied before extending results to another indication (p341).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p341",
+    "page": 341
+  },
+  {
+    "id": "ch24-study-15",
+    "chapter": "24",
+    "front": "What should be reviewed alongside mind-body therapies in the chapter's fall case?",
+    "back": "Pair tai chi with conventional pillars aligned to the patient's independence goal: physical therapy, home-safety evaluation, vitamin D3, orthostasis screening and management, nutritional support (higher protein and Mediterranean or MIND diet), psychotherapy, social support referrals, and deprescribing sedating (gabapentin) and nonessential (vitamin E) agents while avoiding unnecessary new supplements in polypharmacy (p342–343).",
+    "questionIds": [],
+    "recallKeys": [
+      "24s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p342",
+    "page": 342
+  },
+  {
+    "id": "ch19-study-1",
+    "chapter": "19",
+    "front": "What two elements determine value in the chapter's framework?",
+    "back": "Patient health outcomes (the numerator in the Porter model) and the cost of achieving those outcomes (the denominator), centered on what matters to the patient (p263).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p263",
+    "page": 263
+  },
+  {
+    "id": "ch19-study-2",
+    "chapter": "19",
+    "front": "Why does providing fewer services fail as a measure of value by itself?",
+    "back": "Providing fewer services can either eliminate low-value care or withhold effective, beneficial care; cost containment without attention to value can harm patient health outcomes, so outcomes and cost must be evaluated together (p263–265).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p263",
+    "page": 263
+  },
+  {
+    "id": "ch19-study-3",
+    "chapter": "19",
+    "front": "What distinguishes one-sided from two-sided financial risk?",
+    "back": "One-sided (upside) risk rewards providers financially for meeting quality and spending benchmarks without liability to repay losses. Two-sided risk combines upside rewards with downside risk, meaning the organization may owe refunds or face payment penalties if it misses its targets (p265).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p265",
+    "page": 265
+  },
+  {
+    "id": "ch19-study-4",
+    "chapter": "19",
+    "front": "What is the unit of payment in a bundled episode versus full capitation?",
+    "back": "A bundled (episode-based) payment pays a single lump sum for all related care during a defined clinical episode (typically including up to 90 days postdischarge). Full capitation pays a fixed risk-adjusted amount per enrolled person (\"per capita\") to cover all defined care needs over a specified period (p265, p272).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p265",
+    "page": 265
+  },
+  {
+    "id": "ch19-study-5",
+    "chapter": "19",
+    "front": "Why must savings and capitation contracts include quality thresholds?",
+    "back": "Without baseline quality thresholds, risk-bearing providers face a financial incentive to \"stint\" on care—cutting back or denying beneficial services to retain payments. Quality thresholds verify that patients achieve beneficial outcomes while guarding against under-provision (p265, p271).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p265",
+    "page": 265
+  },
+  {
+    "id": "ch19-study-6",
+    "chapter": "19",
+    "front": "How does risk adjustment affect a spending or quality benchmark?",
+    "back": "It statistically accounts for enrollees' underlying illness burden and expected spending when setting benchmarks, raising payments or adjusting expected outcomes for sicker patients so organizations have less incentive to \"cherry-pick\" healthier patients and avoid complex ones (p274–275).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p274",
+    "page": 274
+  },
+  {
+    "id": "ch19-study-10",
+    "chapter": "19",
+    "front": "What is the organizational difference between a patient-centered medical home and an accountable care organization?",
+    "back": "A patient-centered medical home (PCMH) organizes comprehensive, accessible, coordinated primary care, typically within a single outpatient clinic. An accountable care organization (ACO) brings together a broader network of physicians, hospitals, and other providers with shared responsibility for quality and spending across an attributed population (p271).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p271",
+    "page": 271
+  },
+  {
+    "id": "ch19-study-11",
+    "chapter": "19",
+    "front": "How does prospective attribution differ from retrospective attribution in an accountable care organization?",
+    "back": "Prospective attribution uses prior-year care utilization to assign patients before the performance year begins, allowing advance care planning (though patients may still seek care elsewhere). Retrospective attribution assigns patients at the end of the year based on which organization provided the majority of their care (p271).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p271",
+    "page": 271
+  },
+  {
+    "id": "ch19-study-12",
+    "chapter": "19",
+    "front": "Can an accountable care organization that bills individual visits still share savings?",
+    "back": "Yes. Most ACOs continue to operate on an underlying fee-for-service billing schedule while taking on one-sided or two-sided risk to share savings if they meet spending and quality benchmarks for their attributed population (p271).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p271",
+    "page": 271
+  },
+  {
+    "id": "ch19-study-13",
+    "chapter": "19",
+    "front": "What three technical domains does Donabedian's quality framework evaluate, and how do they differ in measurement utility?",
+    "back": "Structure (stable provider, tool, and organizational traits such as accreditation or electronic health records—easy to measure but suited to periodic rather than continuous assessment), process (what clinicians do, such as post-infarction β-blockers or diabetic foot exams—usable in real time to close care gaps), and outcomes (the patient's health state—considered the gold standard, but requiring risk adjustment) (p272–273).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p272",
+    "page": 272
+  },
+  {
+    "id": "ch19-study-14",
+    "chapter": "19",
+    "front": "Why is urinary incontinence a different kind of endpoint from blood pressure?",
+    "back": "Urinary incontinence—like pain or physical function—is a patient-reported outcome (PRO) that patients directly feel or observe. Blood pressure is an indirect (intermediate or proxy) clinical outcome that most patients cannot feel but that predicts later direct events such as stroke, myocardial infarction, and kidney failure (p273).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p273",
+    "page": 273
+  },
+  {
+    "id": "ch19-study-15",
+    "chapter": "19",
+    "front": "Why might uniformly applied hospital penalties fall disproportionately on safety-net facilities?",
+    "back": "Patient health status, multimorbidity, frailty, and social context strongly influence outcomes such as readmissions. Because real-world risk adjustment is imperfect and often omits social risk factors (such as socioeconomic status), organizations caring for sicker or socially disadvantaged populations can be disproportionately penalized—and risk adjustment must also guard against upcoding (p269, p274–275).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p269",
+    "page": 269
+  },
+  {
+    "id": "ch20-study-1",
+    "chapter": "20",
+    "front": "What can a social worker add when clinicians and relatives disagree about discharge?",
+    "back": "Explore the patient's goals and actual supports, identify the underlying concerns driving the disagreement (safety, finances, values, or caregiver limits), facilitate family communication, and mediate conflict while advocating for the patient's needs and realistic options (p277–279, p280–281).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p277",
+    "page": 277
+  },
+  {
+    "id": "ch20-study-2",
+    "chapter": "20",
+    "front": "How does direct counseling differ from brokerage?",
+    "back": "Direct counseling helps the older adult or family cope emotionally or behaviorally with a problem through face-to-face interaction, whereas brokerage is a linkage role that connects the person to the most relevant service or resource that can meet an identified need (p277–278).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p277",
+    "page": 277
+  },
+  {
+    "id": "ch20-study-3",
+    "chapter": "20",
+    "front": "What does a group add for someone caring for a relative with dementia?",
+    "back": "Disease education to understand dementia-related behaviors, practical coping strategies learned from peers facing similar circumstances, and relief from social isolation—which can help improve disease outcomes, while still assessing whether hands-on services such as respite are also needed (p278, p284).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p278",
+    "page": 278
+  },
+  {
+    "id": "ch20-study-4",
+    "chapter": "20",
+    "front": "A patient needs rehabilitation, psychotherapy and transportation. Which role coordinates the whole plan?",
+    "back": "Case management: screening, assessing needs, eligibility, finances, and collateral family support, care planning anchored in the patient's perceived needs, implementing and coordinating interdependent services, monitoring actual delivery, reassessing as circumstances change, and evaluating outcomes (p278–279).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p278",
+    "page": 278
+  },
+  {
+    "id": "ch20-study-5",
+    "chapter": "20",
+    "front": "Why follow up after making a referral?",
+    "back": "Cost, lack of information, language mismatches, transportation gaps, stigma, or fear of losing independence may prevent the patient from actually using the service. Follow-up confirms delivery from the patient's perspective and allows the plan to be revised if it failed (p278–279, p282).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p278",
+    "page": 278
+  },
+  {
+    "id": "ch20-study-6",
+    "chapter": "20",
+    "front": "Which concerns become more apparent during a home visit?",
+    "back": "Home environmental hazards and unsafe living quarters, practical safety, food or financial strain, caregiver exhaustion or discord, prescription drug misuse, abuse or neglect, social support gaps, and how the patient actually adapts to chronic illness and adheres to treatment in daily life (p279–280).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p279",
+    "page": 279
+  },
+  {
+    "id": "ch20-study-7",
+    "chapter": "20",
+    "front": "How can a community social worker reach people beyond those receiving individual counseling?",
+    "back": "Through community outreach and education, consultations to long-term care facilities, group programs, program oversight and service development, advocacy, and contributing to policy and practice standards (p279–280).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p279",
+    "page": 279
+  },
+  {
+    "id": "ch20-study-8",
+    "chapter": "20",
+    "front": "What should be established before relying on a family discharge plan?",
+    "back": "Concrete caregiving needs after functional change, whether identified family or informal caregivers are genuinely willing and able to provide that care, financial barriers, the home and community environment, and which equipment or external services can actually be secured and delivered (p280–281).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p280",
+    "page": 280
+  },
+  {
+    "id": "ch20-study-9",
+    "chapter": "20",
+    "front": "What can social work contribute after a person enters long-term care?",
+    "back": "Support both resident and family through adjustment at move-in, perform comprehensive cognitive, mood, behavioral, and psychosocial assessments for interdisciplinary care planning, detect mental health issues, link to internal and external services, mediate with staff and family, assist with discharge planning, and advocate for the resident's preferences (p279–280).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p279",
+    "page": 279
+  },
+  {
+    "id": "ch20-study-10",
+    "chapter": "20",
+    "front": "Which hospice tasks extend beyond locating services?",
+    "back": "Assessing readiness for palliative care, addressing psychological, spiritual, social, and cultural needs, mediating family conflict, recognizing the dying person as a social person, helping fulfill last wishes and complete advance directives or funeral plans, facilitating care-level transitions, and providing post-death bereavement support (individual counseling, groups, children's grief camps, and memorial services) (p281).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p281",
+    "page": 281
+  },
+  {
+    "id": "ch20-study-11",
+    "chapter": "20",
+    "front": "Why ask an immigrant about language and personal history instead of inferring needs from nationality?",
+    "back": "Cultural groups are not homogeneous: older immigrants vary widely in language proficiency, age at migration (migrating after age 60 brings distinct work-history and institutional barriers), length of residence, reasons for migration, household structure, and knowledge of service eligibility—all of which determine what help is accessible and acceptable (p282).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p282",
+    "page": 282
+  },
+  {
+    "id": "ch20-study-12",
+    "chapter": "20",
+    "front": "Why might someone entering residential care conceal a long-standing relationship?",
+    "back": "Lifetime discrimination and fear of biased or unequal treatment prompt many previously open LGBT older adults to return to the \"closet\" on entering long-term care or withhold identity from clinicians. Ask privately whom the patient wants involved, protect confidentiality, and connect them to inclusive services (p282–283).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p282",
+    "page": 282
+  },
+  {
+    "id": "ch20-study-13",
+    "chapter": "20",
+    "front": "Which warning signs might prompt assessment of neglect?",
+    "back": "Pressure wounds, poor access to medical care, inadequate nutrition, poor personal hygiene, and unsanitary living conditions. Because disability, poverty, self-neglect, caregiver strain, and institutional negligence overlap, document findings, interview the patient privately across repeated contacts if needed, and assess safety and support—remembering that an adult with capacity accepts help voluntarily (p283–284).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p283",
+    "page": 283
+  },
+  {
+    "id": "ch20-study-14",
+    "chapter": "20",
+    "front": "What does a dementia assessment need beyond a cognitive test?",
+    "back": "Social and medical history (physical and mental status exam), living environment, daily function in both ADLs and IADLs, social service needs, family dynamics and caregiver stress, available resources, and legal and advance-planning needs (power of attorney, health care proxy, advance care planning, and end-of-life planning), paired with stage-tailored support (p284–285).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p284",
+    "page": 284
+  },
+  {
+    "id": "ch20-study-15",
+    "chapter": "20",
+    "front": "Why explore alcohol or other substance use in a newly isolated older adult?",
+    "back": "Social isolation, living alone, chronic pain, and losses such as widowhood, retirement, or impaired mobility are key risk factors for alcohol and medication misuse (including alcohol mixed with psychoactive drugs or combined opioids and benzodiazepines causing falls and crashes), and symptoms are frequently misattributed to normal aging, depression, or dementia (p284–285).",
+    "questionIds": [],
+    "recallKeys": [
+      "20s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p284",
+    "page": 284
   },
   {
     "id": "ch21-study-1",
@@ -25501,56 +26761,862 @@
     "page": 532
   },
   {
-    "id": "ch16-study-1",
-    "chapter": "16",
-    "front": "What distinguishes short-stay from long-stay goals?",
-    "back": "After an acute illness, short-stay care focuses on skilled nursing, rehabilitation, nutrition, and medical stabilization to recover enough function to return home or to a less intensive setting. Long-stay care emphasizes maintaining existing abilities, active primary care, autonomy, comfort, and quality of life in a homelike environment (p222, p224, p227).",
+    "id": "ch46-study-recall-1",
+    "chapter": "46",
+    "front": "What are the overall mortality rates for pressure-injury bacteremia and for nursing home residents whose pressure injury fails to heal within 6 months?",
+    "back": "Overall mortality is 48% when a pressure injury is the source of bacteremia (septicemia occurs in 40% of pressure-injury–associated deaths), and nursing home residents whose injury did not heal within 6 months had 64% mortality compared with 11% when it healed (p680).",
     "questionIds": [],
     "recallKeys": [
-      "16s:1"
+      "46s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p222",
-    "page": 222
+    "anchor": "p680",
+    "page": 680
   },
   {
-    "id": "ch16-study-2",
-    "chapter": "16",
-    "front": "Who may detect an important change before the clinician sees the resident?",
-    "back": "Direct-care staff—especially certified nursing assistants (CNAs)—who know the resident's usual mobility, intake, and behavior from daily care; their observations are crucial to developing and updating the individualized care plan (p221, p223).",
+    "id": "ch46-study-recall-2",
+    "chapter": "46",
+    "front": "Why can irreversible deep muscle damage occur before the overlying skin breaks down, and how long before breakdown can preclinical edema begin?",
+    "back": "Single muscle cell membranes rupture at >80% deformation and 2 hours of sustained strain >50% irreversibly damages whole muscle; ischemic muscle is metabolically active and more sensitive to deformation than skin, while preclinical inflammatory edema can precede visible skin breakdown by 2 to 7 days (p681).",
     "questionIds": [],
     "recallKeys": [
-      "16s:2"
+      "46s:recall-2"
     ],
     "fromRecall": true,
-    "anchor": "p221",
-    "page": 221
+    "anchor": "p681",
+    "page": 681
   },
   {
-    "id": "ch16-study-3",
-    "chapter": "16",
-    "front": "What makes an interdisciplinary care plan actionable?",
-    "back": "It specifies the physical, psychosocial, or behavioral problem, the goal agreed with the resident, the concrete interventions, the responsible team disciplines, and target review dates, and is reviewed by the primary clinician (p225, p227).",
+    "id": "ch46-study-recall-3",
+    "chapter": "46",
+    "front": "How much tensile strength does healed full-thickness scar tissue retain compared with native tissue?",
+    "back": "Healed full-thickness scar tissue retains only 40% of native tensile strength, leaving previously healed sites (such as a prior stage 4 sacral injury) at persistently increased risk for future pressure injuries (p682).",
     "questionIds": [],
     "recallKeys": [
-      "16s:3"
+      "46s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p225",
-    "page": 225
+    "anchor": "p682",
+    "page": 682
   },
   {
-    "id": "ch16-study-4",
-    "chapter": "16",
-    "front": "Why document baseline function on admission as well as medical diagnoses?",
-    "back": "Mental and functional status are at least as important as medical diagnoses in the nursing home; a clear baseline lets the team distinguish established impairments from early relocation effects or a new, potentially reversible decline (p223, p226).",
+    "id": "ch46-study-recall-4",
+    "chapter": "46",
+    "front": "What is the single most important risk factor for pressure injury, and what nocturnal movement thresholds separated risk in the monitored geriatric study?",
+    "back": "Severely restricted mobility is the most important risk factor and a necessary condition; none (0%) of patients with >50 spontaneous nocturnal movements developed a pressure injury, compared with 90% of those with ≤20 movements per night (p682).",
     "questionIds": [],
     "recallKeys": [
-      "16s:4"
+      "46s:recall-4"
     ],
     "fromRecall": true,
-    "anchor": "p223",
-    "page": 223
+    "anchor": "p682",
+    "page": 682
+  },
+  {
+    "id": "ch46-study-recall-5",
+    "chapter": "46",
+    "front": "What were the turning-schedule results in the 942-resident nursing home randomized trial, and what side-lying angle and chair intervals does Hazzard teach?",
+    "back": "On high-density foam mattresses, pressure-injury incidence did not differ significantly across turning every 2 hours (2.5%), 3 hours (0.6%), or 4 hours (3.1%); Hazzard teaches a 30-degree side-lying angle in bed and repositioning every hour (with weight shifts every 15 minutes and 90-degree hip flexion) in chairs (p683–p684).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p683",
+    "page": 683
+  },
+  {
+    "id": "ch46-study-recall-6",
+    "chapter": "46",
+    "front": "How do reactive and active support surfaces differ, and how should heels be protected for prevention versus an established heel wound?",
+    "back": "Reactive surfaces (e.g., foam, low-air-loss) redistribute pressure via immersion and envelopment only in response to applied load, whereas active surfaces (e.g., alternating air mattresses) periodically inflate and deflate air cells for high-risk patients who cannot be turned frequently (p684). Heel protectors reduce friction only and do nothing for pressure (p685); float heels off the mattress with suspension devices or calf pillows for prevention (p684), and use a heel off-loading device (HOLD) rather than pillows for an established heel pressure injury (p690).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p684",
+    "page": 684
+  },
+  {
+    "id": "ch46-study-recall-7",
+    "chapter": "46",
+    "front": "How do you distinguish Deep Tissue Pressure Injury (DTPI) from Stage 1 and Unstageable pressure injuries, and what precedes DTPI?",
+    "back": "DTPI shows persistent nonblanchable deep red, maroon, or purple discoloration, a dark wound bed, or a blood-filled blister—almost always preceded by intense pressure 48 to 72 hours earlier (p685, p688). Stage 1 excludes purple or maroon color (p687), whereas unstageable injury is an open full-thickness wound whose depth is obscured by slough or eschar (p688).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p685",
+    "page": 685
+  },
+  {
+    "id": "ch46-study-recall-8",
+    "chapter": "46",
+    "front": "When should you reconsider a pressure-injury treatment plan, and what are the daily calorie and protein targets for healing in Hazzard?",
+    "back": "Reconsider treatment if there are no signs of healing in 2 weeks (or immediately if deteriorating; p689). Hazzard's healing targets are 30 to 35 kcal/kg of energy and 1.3 to 1.5 g/kg of protein daily, preferably orally, with high-energy, high-protein supplements containing arginine, zinc, antioxidants, and micronutrients beneficial when given for >4 weeks (p692).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p689",
+    "page": 689
+  },
+  {
+    "id": "ch46-study-recall-9",
+    "chapter": "46",
+    "front": "What are the major complications of enteral tube feeding in patients with pressure injuries, and what is the role of isolated vitamin or mineral supplements?",
+    "back": "Tube feeding (PEG or NG) lacks consistent healing benefit and carries significantly more weight loss, aspiration pneumonia, recurrent tube displacement, and death, plus formula-related diarrhea that contaminates wounds (constipation is also a recognized enteral-nutrition complication); there is no evidence for isolated vitamins or minerals (A, E, C, iron) without a specific deficiency (p692).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p692",
+    "page": 692
+  },
+  {
+    "id": "ch46-study-recall-10",
+    "chapter": "46",
+    "front": "How should you match moisture-retentive dressings to exudate level and macerated margins, and how fast do moist wounds re-epithelialize?",
+    "back": "Moist dressings re-epithelialize up to 40% faster than open air (p693). Use transparent films only for minimal exudate (nonabsorbent), hydrocolloids or hydrogels for low-to-moderate exudate (hydrogels cool and relieve pain), and switch to highly absorptive alginates, hydrofibers, foams, or wound fillers for moderate-to-heavy exudate, cavities, or white macerated margins—never use alginates on low-exudate wounds (p693–p694).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p693",
+    "page": 693
+  },
+  {
+    "id": "ch46-study-recall-11",
+    "chapter": "46",
+    "front": "How is infection diagnosed in Stage 3, Stage 4, and unstageable pressure injuries, and how common is osteomyelitis in Stage 4 wounds?",
+    "back": "Use tissue biopsy (gold standard) or a quantitative swab (Levine's technique)—never surface or drainage swabs (p695). Osteomyelitis occurs in 32% of stage 4 pressure injuries; palpable soft/rough or visible bone is the strongest clinical sign, and definitive diagnosis is best made by MRI and bone biopsy with cultures (p695).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p695",
+    "page": 695
+  },
+  {
+    "id": "ch46-study-recall-13",
+    "chapter": "46",
+    "front": "When is surgical or sharp debridement indicated, when is autolytic debridement contraindicated, and what is the rule for stable ischemic heel eschar?",
+    "back": "Surgical/sharp debridement is indicated for extensive necrosis, undetermined undermining or sinus tracts, advancing cellulitis, infected bone or hardware, or sepsis (relative contraindications: anticoagulants, bleeding disorders); autolytic debridement is contraindicated in untreated infection, extensive necrosis, large undermining/sinus tracts, immunocompromised hosts, or severe malnutrition (p696). Stable dry eschar on an ischemic limb or heel must not be debrided (nor softened) without arterial inflow (p688, p696).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p696",
+    "page": 696
+  },
+  {
+    "id": "ch46-study-recall-14",
+    "chapter": "46",
+    "front": "Which topical agents inhibit collagenase during enzymatic debridement, and which topical antiseptics are preferred for full-thickness wounds versus avoided on clean healing wounds?",
+    "back": "Iodine (p696) and heavy metals such as silver inhibit collagenase (rinse thoroughly with normal saline after silver dressings). Preferred topical antiseptics for full-thickness wounds are cadexomer iodine, silver, medical-grade honey, and PHMB dressings (plus mupirocin for MRSA); avoid povidone-iodine, iodophor, sodium hypochlorite, hydrogen peroxide, and acetic acid on clean, healing wounds due to fibroblast toxicity (p697).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p696",
+    "page": 696
+  },
+  {
+    "id": "ch46-study-recall-15",
+    "chapter": "46",
+    "front": "How are pain and offensive odor managed in procedural and palliative pressure-injury care?",
+    "back": "Keep the bed moist with nonadherent pain-reducing dressings (hydrogels [cooling], hydrocolloids, alginates, hydrofibers, polymeric membrane foams, soft silicone); give systemic opioids/NSAIDs 30 minutes before procedures or use topical EMLA cream or diamorphine gel (p697–p698). In palliative care, treat offensive odor with topical metronidazole in the wound bed plus room deodorizers, use highly absorptive dressings for fewer changes, and give analgesia 30 to 40 minutes before repositioning (p698).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p697",
+    "page": 697
+  },
+  {
+    "id": "ch47-study-recall-1",
+    "chapter": "47",
+    "front": "What is the prevalence of urinary incontinence in community-dwelling older adults and nursing home residents?",
+    "back": "Among community-dwelling older adults, any urinary incontinence affects approximately 35% of women and 22% of men (daily incontinence affects about 12% of women and 5% of men), while prevalence among nursing home residents approaches 60% (p699).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p699",
+    "page": 699
+  },
+  {
+    "id": "ch47-study-recall-2",
+    "chapter": "47",
+    "front": "Which neural pathways govern bladder storage versus emptying?",
+    "back": "During storage, sympathetic (T11–L2) fibers relax the bladder dome via beta-adrenergic tone and parasympathetic inhibition while closing the bladder neck and urethra via alpha-adrenergic tone, and somatic (S2–S4) nerves maintain striated pelvic-floor and external sphincter tone; for emptying, sympathetic and somatic tone diminish while parasympathetic cholinergic (S2–S4) fibers contract the detrusor (p700).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p700",
+    "page": 700
+  },
+  {
+    "id": "ch47-study-recall-3",
+    "chapter": "47",
+    "front": "What are the normal bladder filling pressure, first urge volume, capacity, waking voiding interval, and flow duration?",
+    "back": "Normal filling pressure stays ≤15 cm H₂O, first urge generally occurs at 150 to 350 mL, normal bladder capacity is 300 to 600 mL, waking voiding typically occurs every 3 to 4 hours, and urine flow lasts <2 minutes (p701).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p701",
+    "page": 701
+  },
+  {
+    "id": "ch47-study-recall-4",
+    "chapter": "47",
+    "front": "How common are involuntary bladder contractions with aging, and what defines detrusor hyperactivity with impaired contractility (DHIC)?",
+    "back": "Involuntary contractions occur in 40% to 75% of older incontinent patients (and 5% to 10% of continent older women and up to one-third of older men with minimal or no symptoms); patients with DHIC have widespread detrusor muscle degeneration on biopsy and empty <1/3 of bladder volume during involuntary contractions on urodynamics (p701, p703).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p701",
+    "page": 701
+  },
+  {
+    "id": "ch47-study-recall-5",
+    "chapter": "47",
+    "front": "Which calcium and vascular disorders cause acute reversible urinary incontinence, and should asymptomatic bacteriuria be treated in nursing home residents with chronic incontinence?",
+    "back": "Hypercalcemia (not hypocalcemia) causes metabolic polyuria and venous insufficiency with edema (not peripheral arterial disease) drives nocturnal polyuria; asymptomatic bacteriuria (with or without pyuria) in clinically stable nursing home residents with chronic incontinence gains no benefit from antibiotics and should not be treated (p702, p705).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p702",
+    "page": 702
+  },
+  {
+    "id": "ch47-study-recall-6",
+    "chapter": "47",
+    "front": "How do ACE inhibitors, cholinesterase inhibitors, and antimuscarinics each worsen urinary continence?",
+    "back": "ACE inhibitors provoke a cough precipitating stress leakage (switch rather than adding an antimuscarinic); cholinesterase inhibitors (such as donepezil) increase cholinergic detrusor activity causing frequency and urgency; and antimuscarinics (such as oxybutynin) can cause urinary retention, overflow incontinence, and stool impaction, especially in men with BPH (p702–p703).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p702",
+    "page": 702
+  },
+  {
+    "id": "ch47-study-recall-7",
+    "chapter": "47",
+    "front": "How is the cough stress test performed, and what does delayed leakage indicate?",
+    "back": "It is most sensitive standing with a comfortably full bladder at roughly half-capacity (approximately 200 mL), coughing vigorously once (plus 3 additional coughs if negative); simultaneous leakage documents stress incontinence, whereas delayed leakage (for example, after 3 seconds) indicates a cough-induced detrusor contraction (p705).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p705",
+    "page": 705
+  },
+  {
+    "id": "ch47-study-recall-8",
+    "chapter": "47",
+    "front": "What are the postvoid residual (PVR) interpretation cutoffs and key specialist referral criteria?",
+    "back": "A PVR <100 mL without straining reflects adequate emptying, 100 to 200 mL is interpreted with symptoms, and >200 mL is abnormal (p707); refer for PVR ≥200 mL, difficulty passing a 14-French straight catheter, hematuria (≥3 RBC/HPF without infection), ≥2 symptomatic UTIs in 12 months, pelvic/urinary surgery or irradiation within 6 to 12 months, marked prolapse, suspected prostate cancer, or failed conservative/drug therapy (p708).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p707",
+    "page": 707
+  },
+  {
+    "id": "ch47-study-recall-9",
+    "chapter": "47",
+    "front": "What pelvic floor (Kegel) exercise regimen does Hazzard describe, and how are contractions timed for stress versus urgency leakage?",
+    "back": "One regimen is 3 sets daily of 15 contractions building holds from 3 to 10 seconds without a Valsalva maneuver (p709); use a single squeeze immediately before a cough, laugh, or sneeze for stress leakage and rapid serial contractions to abort detrusor contractions in urgency incontinence (p710).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p709",
+    "page": 709
+  },
+  {
+    "id": "ch47-study-recall-10",
+    "chapter": "47",
+    "front": "In postcatheter bladder retraining, is clamping required before removal, and what PVR thresholds guide monitoring and re-catheterization?",
+    "back": "Clamping is unnecessary; if retention or very low output (≤240 mL in 8 hours with adequate fluids) occurs, measure PVR every 6 to 8 hours until ≤200 mL, and insert a Foley catheter with another voiding trial in a few days if PVR exceeds 300 to 400 mL (p711).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p711",
+    "page": 711
+  },
+  {
+    "id": "ch47-study-recall-11",
+    "chapter": "47",
+    "front": "How do scheduled toileting, habit training, and prompted voiding differ?",
+    "back": "Scheduled toileting assists the patient at fixed intervals (usually every 2 to 3 hours daytime) regardless of urge; habit training adjusts a variable schedule to the patient's recorded voiding pattern; and prompted voiding checks wetness and prompts up to 3 times every 2 hours daytime, toileting on request with social praise and routine fluids (p710–p711).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p710",
+    "page": 710
+  },
+  {
+    "id": "ch47-study-recall-14",
+    "chapter": "47",
+    "front": "How do mirabegron and vibegron differ in blood pressure, renal/hepatic dosing, and drug interactions, and how is trospium timed with meals?",
+    "back": "Mirabegron (25 to 50 mg daily) can raise blood pressure (current label: avoid if ≥180/110 mm Hg, cap at 25 mg for eGFR 15–29 or Child-Pugh B, avoid <15 or Child-Pugh C, moderate CYP2D6 inhibitor), whereas vibegron (75 mg daily) carries no hypertension warning and does not inhibit CYP2D6 but increases digoxin levels and may be crushed in applesauce; trospium (20 mg twice daily; 20 mg at bedtime if CrCl <30 mL/min) is taken on an empty stomach (>1 hour before a meal in Hazzard; at least 1 hour before meals per label) (p712, p714).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p712",
+    "page": 712
+  },
+  {
+    "id": "ch47-study-recall-15",
+    "chapter": "47",
+    "front": "What are the targets for intermittent catheterization, the removal interval for an external penile clamp, and the key behavioral rule for fecal incontinence in dependent patients?",
+    "back": "Intermittent straight catheterization is performed 2 to 4 or more times daily to keep residual volume generally <300 to 400 mL (p715); an external penile clamp must be removed every 2 hours (p716); and for fecal incontinence (coexisting in 30% to 50% of institutionalized patients with frequent UI), toilet functionally dependent patients regularly after meals to leverage the gastrocolic reflex (p716–p717).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p715",
+    "page": 715
+  },
+  {
+    "id": "ch55-study-recall-1",
+    "chapter": "55",
+    "front": "How does the WHO ICF (2001) model differ from Nagi's 1960s disablement model?",
+    "back": "Nagi's model traces a linear progression (active pathology → impairment → functional limitation → disability), whereas the WHO ICF (2001) uses a dynamic biopsychosocial framework linking health conditions and contextual factors (environmental and personal) across three domains: body functions and structures, activities, and participation (p818–819).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p818",
+    "page": 818
+  },
+  {
+    "id": "ch55-study-recall-2",
+    "chapter": "55",
+    "front": "Which brief office screening maneuver evaluates lower-extremity strength for ambulation and stair climbing, and what does the Life-Space Assessment add?",
+    "back": "Timed rise to standing five times tests lower-extremity strength relevant to ambulation and stair climbing; the UAB Life-Space Assessment captures actual home and community mobility over the prior 4 weeks, uncovering emotional or socioeconomic barriers beyond physical task ability (p820–821).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p820",
+    "page": 820
+  },
+  {
+    "id": "ch55-study-recall-3",
+    "chapter": "55",
+    "front": "How do the Barthel Index and FIM differ in what they measure, and why must discharge planners inspect individual FIM items?",
+    "back": "The Barthel Index (10 items, 0–100) rates what a patient \"can do,\" whereas FIM (18 items = 13 motor + 5 cognitive, 1 to 7) measures \"burden of care\" (assistance required); reading individual items prevents misjudging a patient with high mobility (level 6) but low problem solving (2) or memory (3) who still needs safety supervision (p820; Ch 50 p743; FIM note).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p820",
+    "page": 820
+  },
+  {
+    "id": "ch55-study-recall-4",
+    "chapter": "55",
+    "front": "Which acute medical conditions may delay referral to rehabilitation, and does cognitive impairment alone exclude a patient?",
+    "back": "Rehabilitation may need to wait until delirium/altered consciousness, hemodynamic instability, occult fracture or bony metastasis, acute infections, acute skin or joint infection, acute inflammatory disease, or acute orthopedic instability resolve; cognitive impairment alone does not exclude rehabilitation, though goals may be more limited and rely on existing skills without carryover (p821).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p821",
+    "page": 821
+  },
+  {
+    "id": "ch55-study-recall-5",
+    "chapter": "55",
+    "front": "What are the optimal resistance and aerobic exercise prescriptions for older adults, and how should beginners start?",
+    "back": "Optimal strength loading is 60% to 80% of maximal lifting ability (older beginners start around 40%–50%); aerobic capacity training is at least 20 minutes at 50% to 80% of VO2max, three to five times per week (beginners start with 5 to 10 minutes; multiple 10-minute bouts match one 30-minute session) (p824).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p824",
+    "page": 824
+  },
+  {
+    "id": "ch55-study-recall-6",
+    "chapter": "55",
+    "front": "What knee and shoulder range-of-motion thresholds are required for reciprocal stairs and overhead reach, and what are key contraindications to ultrasound, cryotherapy, and TENS?",
+    "back": "Reciprocal stairs require at least 90 degrees of knee flexion and overhead reach requires 120 to 150 degrees of shoulder flexion/abduction (p825). Avoid ultrasound near brain, eyes, reproductive organs, pacemakers, or arthroplasties; avoid cryotherapy in arterial insufficiency, impaired sensation, cold hypersensitivity, or Raynaud disease; avoid TENS in impaired sensation/cognition or with pacemakers/implanted defibrillators; keep a cool pool <32.2 °C (90 °F) for heat intolerance (p826).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p825",
+    "page": 825
+  },
+  {
+    "id": "ch55-study-recall-8",
+    "chapter": "55",
+    "front": "How is a cane fitted and held, what happens if held on the involved side, and what is the stair sequence?",
+    "back": "Fit the handle at wrist level with the arm fully extended and hold it in the hand opposite the involved leg, advancing cane and involved leg together; holding it on the same side acts as a brace, causing an abnormal gait and limiting hip/knee ROM. On stairs go \"up with the good, down with the bad\"—uninvolved leg first going up, cane plus involved leg first going down (p827).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p827",
+    "page": 827
+  },
+  {
+    "id": "ch55-study-recall-9",
+    "chapter": "55",
+    "front": "Match the clinical scenario to the best walker: unilateral amputee before prosthesis, Parkinson disease with freezing, and pulmonary fibrosis with exertional dyspnea.",
+    "back": "Use a standard 4-point \"pick-up\" walker for non-weight-bearing before prosthesis fitting; a two-wheeled rolling walker for Parkinson disease (smoother gait, more stable than four wheels); and a four-wheeled rollator for exertional dyspnea because it provides a resting seat and handles outdoor terrain (requires hand-brake coordination) (p827–828).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p827",
+    "page": 827
+  },
+  {
+    "id": "ch55-study-recall-10",
+    "chapter": "55",
+    "front": "Why are fixed wheelchair footrests discouraged, and which patients may benefit from a power wheelchair versus a scooter?",
+    "back": "Fixed footrests are not recommended because they can contribute to falls (use removable armrests and footrests for safer transfers); a power wheelchair does not require intact upper extremities (high-level spinal cord injury, MS, ALS, multiple amputations) but needs safe cognition, whereas a scooter requires upper-extremity control (significant cardiopulmonary disease) (p827–828).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p827",
+    "page": 827
+  },
+  {
+    "id": "ch55-study-recall-11",
+    "chapter": "55",
+    "front": "What stability period is required before exercise in heart failure, and what outcomes does cardiac rehabilitation achieve in heart failure trials?",
+    "back": "Patients must be clinically stable with controlled fluid status for at least 3 to 4 weeks first; trials show 15% to 30% higher peak VO2, 15% to 50% improvements in dyspnea, ADLs, anxiety, depression, and well-being (quality of life by 2 months), a 28% drop in total mortality and hospitalization, and a 29% drop in death rate (p830).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p830",
+    "page": 830
+  },
+  {
+    "id": "ch55-study-recall-12",
+    "chapter": "55",
+    "front": "How does Hazzard's PAD claudication exercise prescription compare with the 2024 ACC/AHA PAD guideline, and how common is phantom limb pain after lower-extremity amputation?",
+    "back": "Hazzard advises intermittent walking to pain onset for at least 6 months (treadmill > strength training), whereas the 2024 ACC/AHA guideline recommends supervised walking to moderate-to-maximum claudication alternating with rest for ≥30–45 minutes/session, ≥3×/week for ≥12 weeks (p830). Phantom limb pain affects 60% to 80% of lower-extremity amputees, and is disabling in ~10% of those affected (p830).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p830",
+    "page": 830
+  },
+  {
+    "id": "ch55-study-recall-13",
+    "chapter": "55",
+    "front": "When can stroke rehabilitation start, what is the denominator for silent aspiration, and how is hemiplegic shoulder pain treated (including what to avoid in 2026 guidance)?",
+    "back": "Start as early as 24 to 48 hours once medically stable; silent aspiration occurs in up to one-third of patients with dysphagia (not all stroke survivors); hemiplegic shoulder pain (34% to 84%) is treated with proper positioning to avoid subluxation and early ROM (plus electrical stimulation evidence up to 6 months), and AHA/ASA 2026 recommends against overhead pulley exercises due to harm (p831).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p831",
+    "page": 831
+  },
+  {
+    "id": "ch55-study-recall-14",
+    "chapter": "55",
+    "front": "How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?",
+    "back": "ACA stroke affects the contralateral distal leg > arm with abulia, incontinence, and gait apraxia; MCA stroke affects contralateral face/arm > leg with aphasia (left) or left neglect (right); lower-pontine stroke causes crossed signs such as ipsilateral CN VI palsy (Raymond) or CN VII palsy (Millard-Gubler) with contralateral hemiparesis. Apraxia is inability to execute a learned purposeful movement despite intact strength, sensation, coordination, and comprehension (p831; Ch 62 praxis note).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p831",
+    "page": 831
+  },
+  {
+    "id": "ch55-study-recall-15",
+    "chapter": "55",
+    "front": "What are the early posterolateral total hip replacement precautions, how does knee replacement rehab differ, and what loading is preferred after hip fracture?",
+    "back": "After traditional posterolateral hip replacement, avoid crossing the legs, flexing the hip >90 degrees (use a raised toilet seat), and rolling the legs in and out; total knee replacement uniquely demands hard work to attain and maintain ROM alongside pain/swelling control and strengthening. After hip fracture, mobilize early with weight bearing as tolerated over touchdown loading when fracture stability permits (p832).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p832",
+    "page": 832
+  },
+  {
+    "id": "ch68-study-recall-1",
+    "chapter": "68",
+    "front": "How does ICD-11 classify chronic pain, and how is high-impact chronic pain defined?",
+    "back": "Chronic pain persists or recurs for >3 months; ICD-11 separates chronic primary pain (e.g., fibromyalgia, nonspecific low back pain, complex regional pain syndrome) from six secondary categories (musculoskeletal, neuropathic, headache/orofacial, visceral, cancer-related, postsurgical/posttraumatic). High-impact chronic pain limits life or work activities on most days or every day during the past 6 months (p1055–1056).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1055",
+    "page": 1055
+  },
+  {
+    "id": "ch68-study-recall-2",
+    "chapter": "68",
+    "front": "Distinguish nociceptive pain from neuropathic pain with clinical examples.",
+    "back": "Nociceptive pain results from stimulation of pain receptors by tissue injury, inflammation, or mechanical stress (e.g., trauma, arthritis, ischemia such as angina) and usually responds well to analgesics. Neuropathic pain arises from a lesion or disease of the somatosensory system (affecting 7%–10% of the population; e.g., diabetic neuropathy, postherpetic neuralgia, phantom limb pain) and is often persistent and harder to treat in older adults (p1056–1057).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1056",
+    "page": 1056
+  },
+  {
+    "id": "ch68-study-recall-3",
+    "chapter": "68",
+    "front": "How does normal aging affect pain thresholds and pain tolerance?",
+    "back": "Experimental studies suggest aging may reduce sensitivity to low-intensity pain—especially heat pain—without a strong effect on pain tolerance, and most researchers consider these shifts subtle with minimal clinical relevance; sensory or cognitive impairments more commonly hinder pain recognition or communication (p1057).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1057",
+    "page": 1057
+  },
+  {
+    "id": "ch68-study-recall-5",
+    "chapter": "68",
+    "front": "Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?",
+    "back": "Avoid the Visual Analog Scale (VAS) because of high failure rates and low reliability in older adults. Both the Iowa Pain Thermometer (IPT) and the Colored Analog Scale (CAS) can be used in older adults with cognitive impairment (both require visual acuity); when self-report fails in severe dementia, use a nonverbal observational tool such as PAINAD (p1058–1059; Ch 67 p1048).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1058",
+    "page": 1058
+  },
+  {
+    "id": "ch68-study-recall-6",
+    "chapter": "68",
+    "front": "How do physical exam findings differentiate periarticular bursitis from intra-articular arthritis?",
+    "back": "In standard musculoskeletal examination (Harrison 22e, p. 2938), periarticular disorders such as elbow bursitis cause focal tenderness with pain mainly on active movement and preserved passive movement, whereas intra-articular arthritis produces deep or diffuse pain, swelling or effusion, and restriction on both active and passive movement (p1058).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1058",
+    "page": 1058
+  },
+  {
+    "id": "ch68-study-recall-7",
+    "chapter": "68",
+    "front": "What starting dose, formulation, and follow-up schedule apply when initiating opioids in older adults?",
+    "back": "Prefer immediate-release opioids at the lowest effective dose—starting at about 25% to 50% of a younger adult's dose—avoid extended-release opioids and transdermal fentanyl in opioid-naive patients, prescribe a standing bowel regimen, and reassess within 1 to 4 weeks and at least every 3 months; under CDC 2022, pause and reassess before reaching ≥50 MME/day and offer naloxone (p1060–1061).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1060",
+    "page": 1060
+  },
+  {
+    "id": "ch68-study-recall-8",
+    "chapter": "68",
+    "front": "How is opioid-induced hyperalgesia distinguished from opioid tolerance, and how is it managed?",
+    "back": "In opioid-induced hyperalgesia, pain often worsens when the opioid dose is increased and may spread as diffuse allodynia beyond the original painful area (unlike tolerance, where raising the dose does not worsen pain). Manage by gradually reducing or eliminating the opioid while combining nonopioid analgesics, buprenorphine, or NMDA antagonists (p1061).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1061",
+    "page": 1061
+  },
+  {
+    "id": "ch68-study-recall-10",
+    "chapter": "68",
+    "front": "Which perioperative patients need continuous end-tidal CO2 monitoring on opioids, and why is pulse oximetry insufficient?",
+    "back": "Risk factors for inpatient opioid-related respiratory depression are sleep apnea, obesity, concurrent respiratory depressants (e.g., benzodiazepines), opioid-naive or opioid-tolerant status, and COPD. Supplemental oxygen can keep pulse oximetry readings acceptable despite substantial hypoventilation, so consider continuous end-tidal CO2 monitoring especially during the first 24 hours postoperatively (p1062).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1062",
+    "page": 1062
+  },
+  {
+    "id": "ch68-study-recall-11",
+    "chapter": "68",
+    "front": "What are the daily acetaminophen ceilings in older adults, and which NSAIDs are outright avoided?",
+    "back": "Dose acetaminophen at 500 to 1,000 mg every 6 hours up to 4,000 mg/day counting all oral, IV, over-the-counter, and combination sources, lowered to 2,000 to 3,000 mg/day in hepatic impairment or alcohol use history (p1062). Avoid indomethacin and ketorolac outright (Beers 2019 and 2023), and avoid all oral/parenteral NSAIDs including COX-2 inhibitors when CrCl <30 mL/min (p1063).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1062",
+    "page": 1062
+  },
+  {
+    "id": "ch68-study-recall-12",
+    "chapter": "68",
+    "front": "What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?",
+    "back": "Avoid duloxetine when CrCl <30 mL/min and monitor blood pressure before and during therapy (Beers 2023; prescribing information). Reduce gabapentin and pregabalin doses when CrCl <60 mL/min (Hazzard's table calls renal impairment a contraindication, while prescribing labels provide renal/dialysis dosing) and avoid concurrent opioids (p1063–1064). Avoid baclofen when eGFR <60 mL/min due to encephalopathy (Beers 2023) (p1064).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1063",
+    "page": 1063
+  },
+  {
+    "id": "ch68-study-recall-13",
+    "chapter": "68",
+    "front": "What baseline and follow-up laboratory tests are recommended when starting carbamazepine or oxcarbazepine?",
+    "back": "Because of hyponatremia and bone marrow effects, monitor serum sodium, complete blood count with differential, serum drug levels, and liver and renal function tests on initiation, arrange caregiver observation for early sedation, and review interacting drugs such as warfarin (CYP450 induction) and lithium (additive neurotoxicity) (p1063, 1065).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1063",
+    "page": 1063
+  },
+  {
+    "id": "ch68-study-recall-14",
+    "chapter": "68",
+    "front": "What response threshold supports radiofrequency denervation for facet or sacroiliac pain, and when is vertebral augmentation contraindicated?",
+    "back": "Achieving 80% pain relief from diagnostic lumbar medial-branch or sacroiliac L5/S1–S3 lateral-branch blocks supports proceeding to radiofrequency denervation. Vertebroplasty and kyphoplasty are contraindicated with coagulopathy or anticoagulants, burst fractures with retropulsed bone, or vertebral height loss >66%—and under ASBMR 2019 guidance, routine vertebral augmentation is not supported over nonsurgical care (p1066).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1066",
+    "page": 1066
+  },
+  {
+    "id": "ch68-study-recall-15",
+    "chapter": "68",
+    "front": "How do Hazzard and current osteoarthritis guidelines compare on knee and hip intra-articular injections?",
+    "back": "Hazzard notes depot corticosteroid (40 to 80 mg) plus local anesthetic beats placebo short-term (<3 months) with uncertain long-term benefit, and reviews hyaluronic acid (1–5 injections) and platelet-rich plasma (up to 12 months in some knee studies) (p1067). Current practice (ACR 2026) strongly recommends glucocorticoid injections (ultrasound-guided for hip), conditionally recommends against hyaluronic acid, and strongly recommends against PRP and stem-cell injections (p1067).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1067",
+    "page": 1067
+  },
+  {
+    "id": "ch65-study-recall-1",
+    "chapter": "65",
+    "front": "How do major depression prevalence and persistence change with advancing age?",
+    "back": "About 5% of older adults meet criteria for major depression—lower than in younger age groups—and new-onset depression peaks in middle age; advancing age brings a similar chance of becoming depressed but a higher likelihood of remaining depressed (p1007).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1007",
+    "page": 1007
+  },
+  {
+    "id": "ch65-study-recall-2",
+    "chapter": "65",
+    "front": "Which two core features distinguish geriatric depression when unmet basic needs dominate the presentation?",
+    "back": "Anhedonia (lack of interest or pleasure) and hopelessness erode motivation to meet basic needs and serve as key clues; note that deficits in safety or basic physiological needs (food, shelter, critical medicines) are usually more urgent than treating depression alone (p1008–p1009).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1008",
+    "page": 1008
+  },
+  {
+    "id": "ch65-study-recall-3",
+    "chapter": "65",
+    "front": "How do social isolation and loneliness differ, and what are the three components of Act-Belong-Commit?",
+    "back": "Social isolation is an objective structural measure (network size, contact frequency, living alone—which may reflect capability and preference), whereas loneliness is the subjective perception that relationship quality is lacking (unlikely adaptive). Act-Belong-Commit targets social disconnection via Act (physical activity, reading, hobbies), Belong (social groups such as game nights or book clubs), and Commit (meaningful value-driven volunteering) (p1009).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1009",
+    "page": 1009
+  },
+  {
+    "id": "ch65-study-recall-4",
+    "chapter": "65",
+    "front": "How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?",
+    "back": "Severity totals are 0–4 (none/insignificant), 5–9 (mild/subsyndromal), and ≥10 (typically major depression). For provisional diagnosis, count items 1–8 only at \"more than half the days\" (2) or \"nearly every day\" (3) and item 9 at any frequency (≥1), plus item 10 functional impairment; probable dysthymia specifically requires 3–4 qualifying symptoms including item 2 (depressed mood) for 2 years, not just any 3–4 symptoms (p1010–p1012).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1010",
+    "page": 1010
+  },
+  {
+    "id": "ch65-study-recall-6",
+    "chapter": "65",
+    "front": "What proportion of depressed older adults in primary care receive \"adequate\" care, and what are real-world collaborative care outcomes at 6 months?",
+    "back": "Of the ~5% of older primary care patients with clinically significant depression, roughly half are diagnosed and 1 in 5 of those receives guideline-concordant care—about 10% overall. In real-world collaborative care, <50% achieved response (≥50% symptom reduction) at 6 months and <1/3 remitted, leaving 2/3 effectively depressed (clinic response ranged from <10% to >80%) (p1012).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1012",
+    "page": 1012
+  },
+  {
+    "id": "ch65-study-recall-7",
+    "chapter": "65",
+    "front": "What six steps guide depression treatment selection, and which three major geriatric antidepressant risks must clinicians recognize?",
+    "back": "The six steps are: (1) elicit patient preferences, (2) weigh antidepressant risks—particularly falls, SIADH (syndrome of inappropriate secretion of antidiuretic hormone), and mortality, (3) address misconceptions, (4) give a full trial within safety bounds, (5) keep checking symptoms, and (6) try another option if the first fails (p1012).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1012",
+    "page": 1012
+  },
+  {
+    "id": "ch65-study-recall-8",
+    "chapter": "65",
+    "front": "What did the largest geriatric depression trial show about patient preference for psychotherapy versus medication, and when should a therapy modality be reconsidered?",
+    "back": "In the largest geriatric depression trial to date, 51% preferred counseling or psychotherapy versus 38% who preferred antidepressants. Research psychotherapy protocols are structured and short-term (roughly 3 months at most); reconsider the modality if no improvement occurs after about 1 to 2 months (p1014).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1014",
+    "page": 1014
+  },
+  {
+    "id": "ch65-study-recall-10",
+    "chapter": "65",
+    "front": "Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?",
+    "back": "Antidepressants show no evidence of benefit for minor or subsyndromal depression (despite real quality-of-life impact) and do not generally work in dementia across numerous negative studies; favor explained nonpharmacologic approaches, watchful waiting, and caregiver/behavioral support, and stop antidepressants in dementia unless a measurable benefit is shown (p1012, p1015).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1012",
+    "page": 1012
+  },
+  {
+    "id": "ch65-study-recall-11",
+    "chapter": "65",
+    "front": "How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?",
+    "back": "Most antidepressants take 6 to 8 weeks for measurable effect (and placebo responses are large, especially in milder depression). Starting low and titrating over multiple visits yields much better adherence—likely from more personalized attention and fewer side effects—and clinicians must ask routinely about side effects, especially sexual dysfunction, because patients often stop medications rather than volunteer them (p1014–p1015).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1014",
+    "page": 1014
+  },
+  {
+    "id": "ch65-study-recall-12",
+    "chapter": "65",
+    "front": "What are the typical SSRI/SNRI discontinuation symptoms, and why is distinguishing them from relapse critical?",
+    "back": "Typical withdrawal symptoms include sweating, chills, dizziness, flu-like symptoms, gastrointestinal upset, insomnia, vivid and excessive dreaming, depressed mood, vertigo, numbness, and shock-like sensations; mistaking withdrawal for relapse or lack of efficacy leads to unnecessary testing, ineffective treatments, and higher costs (p1015–p1016).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1015",
+    "page": 1015
+  },
+  {
+    "id": "ch65-study-recall-14",
+    "chapter": "65",
+    "front": "What four elements are the minimum suicide risk assessment in depressed older adults, and which findings signal especially high immediate risk?",
+    "back": "Every depressed older adult must be assessed directly for suicidal thoughts, intent to act, suicidal plans, and access to lethal means (p1008, p1018). A formulated or rehearsed plan, ready access to lethal means (always ask about firearm ownership even if not in the plan), uncontrolled pain (especially in older men), and psychosis with command auditory hallucinations signal high risk and may require means removal and hospitalization (p1018).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1008",
+    "page": 1008
+  },
+  {
+    "id": "ch65-study-recall-15",
+    "chapter": "65",
+    "front": "When should older adults be referred to general versus geriatric psychiatry, and what nonpharmacologic care helps in long-term care?",
+    "back": "Refer to general psychiatry for non-improvement, worsening depression, ECT, or complex augmentation; reserve geriatric psychiatry subspecialty referral for medically complex, cognitively impaired, bipolar, or psychotic presentations (p1018–p1019). In long-term care, offer choices, reduce noise, support social interaction, address caregiver stress, and use reminiscence therapy before escalating antidepressants (p1018).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1018",
+    "page": 1018
   },
   {
     "id": "ch16-study-16",
@@ -25566,45 +27632,6 @@
     "page": 226
   },
   {
-    "id": "ch16-study-6",
-    "chapter": "16",
-    "front": "What should a pharmacist check in the transferred medication list?",
-    "back": "Reconcile the medication list and review high-risk medications, appropriate indications, drug–drug and drug–disease interactions, stop dates, and monitoring parameters (p227).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p227",
-    "page": 227
-  },
-  {
-    "id": "ch16-study-7",
-    "chapter": "16",
-    "front": "Which nutrition intervention may be missed when weight falls?",
-    "back": "Evaluating food preferences and whether a restrictive diet is medically unnecessary and unappetizing, while investigating treatable medical, psychiatric, and functional causes of poor intake and reporting weight loss to nursing and medical staff (p227, p231).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p227",
-    "page": 227
-  },
-  {
-    "id": "ch16-study-8",
-    "chapter": "16",
-    "front": "What is a reasonable rehabilitation goal when further functional gains are unlikely?",
-    "back": "Maintaining existing abilities; small functional gains and environmental modifications can meaningfully support daily function, quality of life, or discharge even when full recovery is unrealistic (p227).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p227",
-    "page": 227
-  },
-  {
     "id": "ch16-study-17",
     "chapter": "16",
     "front": "What clinical factors determine whether an acute change in a nursing home resident can be managed on site rather than transferring to a hospital?",
@@ -25616,463 +27643,6 @@
     "fromRecall": true,
     "anchor": "p230",
     "page": 230
-  },
-  {
-    "id": "ch16-study-10",
-    "chapter": "16",
-    "front": "Why can a hospital transfer permanently alter baseline function?",
-    "back": "Hospitalization—especially hazardous in dementia—exposes residents to delirium and immobility-related iatrogenic harms including deconditioning (difficulty regaining ambulation or transfers), hospital-acquired infections, incontinence and catheter use, polypharmacy and adverse drug effects, and pressure ulcers (p230).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p230",
-    "page": 230
-  },
-  {
-    "id": "ch16-study-11",
-    "chapter": "16",
-    "front": "What does the Interventions to Reduce Acute Care Transfers (INTERACT) program add when an acute illness develops?",
-    "back": "Early recognition before conditions become severe, structured onsite assessment across 10 common transfer conditions (with explicit notification criteria—such as temperature above 38.1 °C [100.5 °F], oxygen saturation below 90%, respiratory rate above 28/min or below 10/min, systolic blood pressure below 90 mm Hg or above 200 mm Hg, or inability to eat or drink in lower respiratory infection), timely onsite treatment with vital-sign monitoring every 4 to 8 hours when safe, and prompt transfer when hospital resources are needed (p230, p232–233).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p230",
-    "page": 230
-  },
-  {
-    "id": "ch16-study-12",
-    "chapter": "16",
-    "front": "Which bladder-drainage method reduces catheter-associated urinary tract infection risk in neurogenic bladder after paraplegia?",
-    "back": "Intermittent straight catheterization (two to four or more times daily, keeping residual urine generally below 300 to 400 mL) when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also p232).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p715",
-    "page": 715,
-    "readChapter": "47"
-  },
-  {
-    "id": "ch16-study-13",
-    "chapter": "16",
-    "front": "Should chronic catheter use itself trigger continuous antibiotic prophylaxis?",
-    "back": "No. The preventive practices table explicitly advises that chronically catheterized residents should not be treated with continuous antimicrobial prophylaxis; routine monthly surveillance cultures and arbitrary monthly catheter changes are also not recommended (p232; Chapter 47, p715–716; Patel et al., 2022).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p232",
-    "page": 232
-  },
-  {
-    "id": "ch16-study-14",
-    "chapter": "16",
-    "front": "Why discuss goals of care before an acute illness develops?",
-    "back": "Proactive advance care planning—extending beyond Do Not Resuscitate (DNR) to include Do Not Hospitalize (DNH) orders when appropriate—allows the resident or surrogate to weigh whether onsite treatment, hospitalization, or comfort-focused care aligns with personal preferences and likely benefit before a crisis occurs (p232–235).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:14"
-    ],
-    "fromRecall": true,
-    "anchor": "p232",
-    "page": 232
-  },
-  {
-    "id": "ch16-study-15",
-    "chapter": "16",
-    "front": "Where does autonomy enter routine long-term care?",
-    "back": "Autonomy matters daily for residents with decision-making capacity (everyday choices such as mealtimes, sleeping hours, and preferred activities, which institutional routines and paternalism can erode) as well as for those with impaired capacity, who should still participate in decisions they can manage alongside an appropriate surrogate (p227, p234).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p227",
-    "page": 227
-  },
-  {
-    "id": "ch86-study-1",
-    "chapter": "86",
-    "front": "Which liver test abnormalities should prompt investigation instead of attribution to age?",
-    "back": "Traditional liver chemistries—aminotransferases, bilirubin, alkaline phosphatase, and gamma-glutamyl transpeptidase (GGT)—and coagulation factors do not change solely because of aging. Serum albumin declines slightly but typically stays within the normal range, so markedly low albumin or abnormal liver tests always warrant evaluation (p1338).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:1"
-    ],
-    "fromRecall": true,
-    "anchor": "p1338",
-    "page": 1338
-  },
-  {
-    "id": "ch86-study-2",
-    "chapter": "86",
-    "front": "Which component of hepatic drug metabolism is relatively preserved with aging, and how should phase I drugs be dosed?",
-    "back": "Phase II cytosolic conjugation remains unaffected by aging, whereas phase I microsomal cytochrome P450 metabolism decreases by as much as 50% for several drugs. Start medications heavily metabolized by the liver at doses 30% to 40% lower than average middle-aged adult doses and titrate slowly (p1338, p1342).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:2"
-    ],
-    "fromRecall": true,
-    "anchor": "p450",
-    "page": 450,
-    "readChapter": "31"
-  },
-  {
-    "id": "ch86-study-3",
-    "chapter": "86",
-    "front": "Which antibody supports primary biliary cholangitis in cholestatic liver disease, and what are the treatment priorities?",
-    "back": "Antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific, making biopsy rarely needed. Treat pruritus, correct fat-soluble vitamin malabsorption (preventing osteoporosis), and give ursodeoxycholic acid (UDCA) to slow progression (p1342). In current practice, obeticholic acid's PBC indication was withdrawn in November 2025; elafibranor and seladelpar are approved second-line options outside decompensated cirrhosis (2025–2026 prescribing guidance; Harrison 22e, p2711).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1342",
-    "page": 1342
-  },
-  {
-    "id": "ch86-study-4",
-    "chapter": "86",
-    "front": "How is suspected primary sclerosing cholangitis usually assessed, and what are the four keys to management?",
-    "back": "Diagnose by cholangiography—initially magnetic resonance cholangiopancreatography (MRCP); endoscopic retrograde cholangiopancreatography (ERCP) is both diagnostic and therapeutic, whereas biopsy is rarely required. With no approved medical therapy, management focuses on (1) pruritus control, (2) treating ascending cholangitis, (3) endoscopic dilation and stenting of dominant strictures, and (4) cholangiocarcinoma surveillance (annual MRI/MRCP where available) (p1342–1343).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1342",
-    "page": 1342
-  },
-  {
-    "id": "ch86-study-5",
-    "chapter": "86",
-    "front": "What should trigger a renewed search for bleeding, infection, or medication effects in cirrhosis?",
-    "back": "Every new episode of hepatic encephalopathy. Always search for precipitating triggers: variceal hemorrhage, electrolyte disturbance, sedatives or sensorium-altering drugs, occult intracranial hemorrhage, and infection (such as spontaneous bacterial peritonitis) rather than attributing confusion to dementia (p1343).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1343",
-    "page": 1343
-  },
-  {
-    "id": "ch86-study-6",
-    "chapter": "86",
-    "front": "Why might an older patient with hepatic encephalopathy stop taking lactulose?",
-    "back": "Unpalatable taste, flatulence, loose stools, and fecal incontinence often make lactulose difficult to sustain; ask what the patient actually takes and coordinate caregiver, mobility, and continence support (p1343).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1343",
-    "page": 1343
-  },
-  {
-    "id": "ch86-study-7",
-    "chapter": "86",
-    "front": "What distinguishes acute cholecystitis from ascending cholangitis anatomically?",
-    "back": "Acute cholecystitis is gallbladder inflammation—typically from prolonged cystic-duct obstruction (or acalculous ischemia/inflammation in 5%–10%)—whereas ascending cholangitis is infection within the biliary tree, usually proximal to common bile duct obstruction (p1344–1345).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1344",
-    "page": 1344
-  },
-  {
-    "id": "ch86-study-8",
-    "chapter": "86",
-    "front": "Which three clinical findings suggest ascending cholangitis?",
-    "back": "Abdominal pain, jaundice, and fever—collectively known as Charcot triad (p1345).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1345",
-    "page": 1345
-  },
-  {
-    "id": "ch86-study-9",
-    "chapter": "86",
-    "front": "What does a negative transabdominal ultrasound mean when common bile duct stones are suspected?",
-    "back": "It does not exclude choledocholithiasis: ultrasound sensitivity for common-duct stones is only 20% to 38% (specificity 80%–100%). Proceed to MRCP (noninvasive) or endoscopic ultrasound (94% sensitivity, 95% specificity) when clinical suspicion persists (p1345).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1345",
-    "page": 1345
-  },
-  {
-    "id": "ch86-study-10",
-    "chapter": "86",
-    "front": "How does ERCP differ from MRCP in biliary obstruction, and is ERCP safe in very old adults?",
-    "back": "MRCP provides noninvasive diagnostic imaging of biliary anatomy and stones, whereas ERCP is therapeutic—allowing biliary sphincterotomy, stone extraction, and stent drainage in cholangitis (at the risk of post-ERCP pancreatitis). ERCP is safe even in very advanced age (complications 6.3% in patients older than 90 years vs 8.4% in those aged 70–89), though symptomatic common-duct stone recurrence is higher over age 80 (20% vs 4% at age ≤50) (p1345–1346).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1345",
-    "page": 1345
-  },
-  {
-    "id": "ch86-study-11",
-    "chapter": "86",
-    "front": "When is percutaneous gallbladder drainage a reasonable alternative to immediate surgery in acute cholecystitis?",
-    "back": "In very ill older patients or those with severe comorbidities or cardiopulmonary instability (such as acute atrial fibrillation and pulmonary congestion) where general anesthesia and immediate laparoscopic cholecystectomy are unsafe; percutaneous cholecystostomy provides effective source control as a bridge to surgery or as definitive treatment, including in select cases of acalculous cholecystitis (p1346).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p1346",
-    "page": 1346
-  },
-  {
-    "id": "ch86-study-12",
-    "chapter": "86",
-    "front": "How do pancreatic weight, composition, duct caliber, and bicarbonate secretion change with normal aging?",
-    "back": "Fat and fibrosis increase while pancreatic weight decreases after the seventh decade; maximal secretin/cholecystokinin-stimulated juice volume rises until the fifth decade then declines; bicarbonate output declines steadily after the fourth decade; and the main duct widens slightly in the head and body (not the tail). Clinically apparent exocrine deficiency remains rare without underlying pathology (p1348).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1348",
-    "page": 1348
-  },
-  {
-    "id": "ch86-study-13",
-    "chapter": "86",
-    "front": "Why is serum lipase especially valuable when acute pancreatitis presents late?",
-    "back": "Lipase is more sensitive than amylase and remains elevated longer; both are typically at least three times the upper limit of normal in acute pancreatitis (p1348).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1348",
-    "page": 1348
-  },
-  {
-    "id": "ch86-study-14",
-    "chapter": "86",
-    "front": "What diagnosis warrants particular suspicion in otherwise unexplained acute pancreatitis in an older adult?",
-    "back": "An underlying pancreatic malignancy—especially when gallstones and chronic excessive alcohol exposure are absent (also measure serum triglycerides on admission before bowel rest and fluids lower them) (p1338, p1348).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1338",
-    "page": 1338
-  },
-  {
-    "id": "ch86-study-15",
-    "chapter": "86",
-    "front": "What treatment targets malabsorption in chronic pancreatitis, and do normal pancreatic enzymes exclude the diagnosis?",
-    "back": "Pancreatic enzyme replacement treats malabsorption. Normal or mildly elevated amylase and lipase do not exclude chronic pancreatitis because progressive parenchymal loss blunts enzyme elevation (p1349).",
-    "questionIds": [],
-    "recallKeys": [
-      "86s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1349",
-    "page": 1349
-  },
-  {
-    "id": "ch56-study-1",
-    "chapter": "56",
-    "front": "What bedside distinction separates mild cognitive impairment from dementia?",
-    "back": "People with mild cognitive impairment (MCI) generally retain independence and function normally in society despite measurable cognitive deficits and structural brain changes, whereas dementia interferes with daily function and increases mortality (p835–836).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:1"
-    ],
-    "fromRecall": true,
-    "anchor": "p835",
-    "page": 835
-  },
-  {
-    "id": "ch56-study-2",
-    "chapter": "56",
-    "front": "What annual transition rate from mild cognitive impairment to dementia does the chapter describe?",
-    "back": "An annual conversion rate of 10% to 15% (most typically to Alzheimer disease) in the evidence discussed; treat this as a group estimate rather than an individual timetable (p836).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:2"
-    ],
-    "fromRecall": true,
-    "anchor": "p836",
-    "page": 836
-  },
-  {
-    "id": "ch56-study-3",
-    "chapter": "56",
-    "front": "Why can similar autopsy findings accompany very different cognitive trajectories?",
-    "back": "Because resistance and resilience vary among older adults: amyloid plaques, neurofibrillary tangles, Lewy bodies, vascular changes, cortical atrophy, and hippocampal sclerosis can be equally present at autopsy in people with cognitive decline or dementia and in those who maintained intact cognition (p837).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:3"
-    ],
-    "fromRecall": true,
-    "anchor": "p837",
-    "page": 837
-  },
-  {
-    "id": "ch56-study-4",
-    "chapter": "56",
-    "front": "What structural and cellular changes can impair memory even when memory-processing regions retain most of their neurons?",
-    "back": "Unbiased counts show normal aging does not cause substantial total neuron loss in memory-forming areas, but synaptic loss and remodeling (fewer presynaptic and postsynaptic terminals and dendritic spines), reduced neurogenesis, altered dendrites, glial activation, and impaired functional circuitry can still impair cognition (p838–839).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p838",
-    "page": 838
-  },
-  {
-    "id": "ch56-study-5",
-    "chapter": "56",
-    "front": "What is synaptic plasticity, and what are its two main components?",
-    "back": "The brain's ability to reorganize, develop, and prune neural pathways. Its two cellular correlates of learning and memory are long-term potentiation (LTP) (rapid calcium influx enhancing excitability and membrane receptor insertion) and long-term depression (LTD) (receptor internalization decreasing excitability); aged rodents show impaired hippocampal CA1/dentate gyrus LTP and a lower LTD induction threshold (p836–837).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p836",
-    "page": 836
-  },
-  {
-    "id": "ch56-study-6",
-    "chapter": "56",
-    "front": "How do age-related changes in neuronal calcium handling impair plasticity in aged rodents?",
-    "back": "Aged rodent hippocampal CA1 pyramidal cells show increased L-type Ca²⁺ channel density and currents, prolonged calcium-mediated action potentials, and an amplified calcium-mediated potassium after-hyperpolarization, reducing action-potential firing frequency during prolonged depolarization and impairing synaptic plasticity (p841–842).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p841",
-    "page": 841
-  },
-  {
-    "id": "ch56-study-7",
-    "chapter": "56",
-    "front": "Which protein forms neurofibrillary tangles, and how do tangles compare with plaques in predicting memory loss?",
-    "back": "Hyperphosphorylated tau dissociates from axonal microtubules and aggregates into neurofibrillary tangles (NFTs). Synaptic loss and NFT number and distribution correlate with memory deficits better than amyloid plaque count, and neuronal/synaptic loss in the hippocampal formation and entorhinal cortex appears to be the only feature distinguishing normal aging from MCI and early Alzheimer disease (p839–840).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p839",
-    "page": 839
-  },
-  {
-    "id": "ch56-study-8",
-    "chapter": "56",
-    "front": "Why do soluble amyloid oligomers and intracellular amyloid matter despite weak plaque-cognition correlation?",
-    "back": "Small soluble Aβ oligomers are neurotoxic and sensitize neurons to metabolic, excitotoxic, and oxidative insults, and intracellular Aβ aggregates appear more pathogenic than extracellular plaques and strongly associate with neuronal and synaptic loss (p840).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p840",
-    "page": 840
-  },
-  {
-    "id": "ch56-study-9",
-    "chapter": "56",
-    "front": "What cellular energy and mitochondrial problems increase neuronal vulnerability with age and neurodegeneration?",
-    "back": "Reduced glucose transport, declining synaptic mitochondrial numbers (with increased size), progressive mitochondrial DNA damage in postmitotic neurons, and oxidative stress predispose to ATP depletion and excitotoxicity. Alzheimer disease shows severe declines in pyruvate dehydrogenase complex, α-ketoglutarate dehydrogenase complex, and cytochrome c oxidase; Parkinson disease shows marked reductions in complex I and α-ketoglutarate dehydrogenase (p840–841).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:9"
-    ],
-    "fromRecall": true,
-    "anchor": "p840",
-    "page": 840
-  },
-  {
-    "id": "ch56-study-10",
-    "chapter": "56",
-    "front": "Which neurotransmitter changes explain cholinergic deficits in Alzheimer disease and susceptibility to extrapyramidal drug effects in older adults?",
-    "back": "Basal forebrain cholinergic deficits are much more severe and qualitatively different in Alzheimer disease (impaired muscarinic–G-protein coupling), whereas prominent pre- and postsynaptic striatal dopaminergic declines (dopamine, transporter, D2 binding sites, G-protein coupling) during normal aging explain older adults' susceptibility to extrapyramidal effects of dopamine receptor antagonists (p842).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p842",
-    "page": 842
-  },
-  {
-    "id": "ch56-study-11",
-    "chapter": "56",
-    "front": "What does the chapter conclude about estrogen treatment for preventing Alzheimer disease or enhancing cognition?",
-    "back": "Despite favorable epidemiologic associations and animal/cell-culture protection by 17β-estradiol, clinical findings have not provided convincing evidence that estrogen treatment reduces risk for Alzheimer disease or related illnesses or enhances cognition (p843).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p843",
-    "page": 843
-  },
-  {
-    "id": "ch56-study-12",
-    "chapter": "56",
-    "front": "How does selective autophagy dispose of damaged organelles or protein aggregates, and what is the translational caveat?",
-    "back": "Unwanted cargo is sequestered inside a double-membrane autophagosome that fuses with a lysosome for enzymatic digestion, guided by more than 40 autophagy-machinery proteins and organelle-specific receptors (ER-phagy, mitophagy, nucleophagy). Because autophagy is highly compartment-specific, a one-approach strategy will not fit all neurodegenerative diseases (p844–845).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p844",
-    "page": 844
-  },
-  {
-    "id": "ch56-study-13",
-    "chapter": "56",
-    "front": "Which brain-protective effects does the chapter attribute to physical exercise?",
-    "back": "Improved cardiovascular functions, reduced brain volume loss, and stimulation of neurogenesis (p848). In a randomized trial of 120 older adults, aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of age-related loss) and improved spatial memory (Erickson et al., PNAS 2011).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p848",
-    "page": 848
-  },
-  {
-    "id": "ch56-study-14",
-    "chapter": "56",
-    "front": "What brain-protective role does the chapter give intellectual and outdoor activities?",
-    "back": "They stimulate neurogenesis, stimulate synaptic plasticity, and increase brain capacity—supporting brain function directly rather than merely relieving loneliness (p848–849).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:14"
-    ],
-    "fromRecall": true,
-    "anchor": "p848",
-    "page": 848
   },
   {
     "id": "ch56-study-16",
@@ -26088,136 +27658,6 @@
     "page": 849
   },
   {
-    "id": "ch25-study-1",
-    "chapter": "25",
-    "front": "Where does most work of chronic disease management take place?",
-    "back": "At home in the patient's daily life, carried out by the patient alone or with a family member or care partner, even when the patient sees multiple clinicians many times a month (p345).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:1"
-    ],
-    "fromRecall": true,
-    "anchor": "p345",
-    "page": 345
-  },
-  {
-    "id": "ch25-study-2",
-    "chapter": "25",
-    "front": "What are the three broad types of self-management task?",
-    "back": "Medical management, emotional management, and role management (managing changes in family or social roles and relationships) (p346).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:2"
-    ],
-    "fromRecall": true,
-    "anchor": "p346",
-    "page": 346
-  },
-  {
-    "id": "ch25-study-3",
-    "chapter": "25",
-    "front": "Which six skills help a patient adapt the plan when a problem arises?",
-    "back": "Lorig and Holman's six key competencies: problem solving, decision making, resource utilization, development of a patient–clinician relationship, self-tailoring, and taking action (p346).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:3"
-    ],
-    "fromRecall": true,
-    "anchor": "p346",
-    "page": 346
-  },
-  {
-    "id": "ch25-study-4",
-    "chapter": "25",
-    "front": "What is self-efficacy in chronic disease self-management?",
-    "back": "A patient's confidence in managing a chronic disease and accomplishing and maintaining a behavior change despite challenges or barriers; it is task-specific rather than a general personality trait (p346–347).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p346",
-    "page": 346
-  },
-  {
-    "id": "ch25-study-5",
-    "chapter": "25",
-    "front": "Why might education alone fail to change health behavior?",
-    "back": "Information and education are necessary but not sufficient: knowledge alone does not provide self-efficacy, practical skills, goal alignment, clinician feedback, or the financial, social, and environmental resources needed to execute the plan (p347, p354–355).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p347",
-    "page": 347
-  },
-  {
-    "id": "ch25-study-6",
-    "chapter": "25",
-    "front": "Which outcomes improved in the Arthritis Self-Management Program?",
-    "back": "Self-efficacy and self-management behaviors improved; general health status may possibly improve, and the program has been reported to be associated with cost savings (p351).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p351",
-    "page": 351
-  },
-  {
-    "id": "ch25-study-7",
-    "chapter": "25",
-    "front": "When are single-disease clinical practice guidelines most readily applicable?",
-    "back": "In younger or fit, functional older adults with few chronic conditions who resemble participants in single-disease randomized controlled trials and face few trade-offs, provided recommendations align with their care preferences (p349–350).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p349",
-    "page": 349
-  },
-  {
-    "id": "ch25-study-8",
-    "chapter": "25",
-    "front": "What becomes the central aim in a patient with serious, life-limiting disease?",
-    "back": "Relief of urgent symptoms and short-term quality of life rather than quantity of life, with treatment de-escalation, advance care planning, palliative care or hospice, and individualized patient or caregiver support (p349–350).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p349",
-    "page": 349
-  },
-  {
-    "id": "ch25-study-9",
-    "chapter": "25",
-    "front": "How does cognitive impairment affect heart failure self-management?",
-    "back": "In a systematic review of 14 studies of heart failure with reduced ejection fraction, cognitive impairment predicted poor self-care ability, self-care maintenance, disease management, and self-confidence, contributing to poor engagement, worse health outcomes, and increased mortality (p354).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:9"
-    ],
-    "fromRecall": true,
-    "anchor": "p354",
-    "page": 354
-  },
-  {
-    "id": "ch25-study-10",
-    "chapter": "25",
-    "front": "What social and structural factors deserve assessment before labeling a self-management plan unsuccessful?",
-    "back": "Inadequate housing, food insecurity, financial barriers, poor health care access (especially in low-income and rural areas), mistrust of the health care system, dysfunctional clinician–patient relationships, and cultural fit (p354–355).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p354",
-    "page": 354
-  },
-  {
     "id": "ch25-study-16",
     "chapter": "25",
     "front": "What are the four domains of everyday treatment burden in multimorbidity, and why is burden itself a clinical harm?",
@@ -26229,331 +27669,6 @@
     "fromRecall": true,
     "anchor": "p355",
     "page": 355
-  },
-  {
-    "id": "ch25-study-12",
-    "chapter": "25",
-    "front": "What makes a health outcome goal actionable in Patient Priorities Care?",
-    "back": "It is aligned with the person's values (\"what matters most\") and is specific, realistic, and timely—such as regaining the energy and mobility to attend church rather than an abstract value like \"independence\" (p356–358).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p356",
-    "page": 356
-  },
-  {
-    "id": "ch25-study-13",
-    "chapter": "25",
-    "front": "What is a health care preference?",
-    "back": "The specific health care activities—medications, self-management tasks, visits, diagnostic tests, or procedures—that a person is willing and able (or unwilling/unable) to undertake or receive to achieve an outcome goal, including acceptable trade-offs (p356, p358).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p356",
-    "page": 356
-  },
-  {
-    "id": "ch25-study-14",
-    "chapter": "25",
-    "front": "How can a clinical team resolve uncertainty about whether a treatment serves a patient's goal?",
-    "back": "Use the patient's priorities to guide serial trials—starting, stopping, or continuing an intervention with an agreed outcome, observation plan, and shared communication across clinicians so another specialist does not reverse the change—then monitor and revise together (p356–358).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:14"
-    ],
-    "fromRecall": true,
-    "anchor": "p356",
-    "page": 356
-  },
-  {
-    "id": "ch25-study-15",
-    "chapter": "25",
-    "front": "What are the four elements of the Whole Health approach?",
-    "back": "Four circles—Me (mission, aspirations, purpose, and shared goals), Self-care (everyday circumstances and choices), Professional care (conventional medical care plus complementary therapies such as acupuncture and mind-body approaches), and Community (connected people and groups)—centered on \"what matters to you, not what is the matter with you\" (p356, p358–359).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p356",
-    "page": 356
-  },
-  {
-    "id": "ch24-study-1",
-    "chapter": "24",
-    "front": "What belongs in an integrative health and supplement history in addition to prescription drug names?",
-    "back": "Ask explicitly about herbal medicines and dietary supplements alongside prescription drugs—because patients frequently do not disclose use unless asked—and weigh anticipated benefit against polypharmacy and drug–supplement interactions. Broaden the history with illness representation, sources of stress and support, the full team of conventional and complementary providers, health behaviors (nutrition, physical activity, sleep, substance avoidance), motivational stage, spiritual or cultural beliefs, and current or past complementary therapies (p331–332).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:1"
-    ],
-    "fromRecall": true,
-    "anchor": "p331",
-    "page": 331
-  },
-  {
-    "id": "ch24-study-2",
-    "chapter": "24",
-    "front": "Which details can explain disagreement between two fish-oil trials?",
-    "back": "Differences in the enrolled population, concurrent statin use, formulation (EPA alone versus EPA plus DHA), dose and duration, placebo arm (olive oil versus mineral oil), and the clinical endpoint measured all influence trial outcomes (p332, p334).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:2"
-    ],
-    "fromRecall": true,
-    "anchor": "p332",
-    "page": 332
-  },
-  {
-    "id": "ch24-study-3",
-    "chapter": "24",
-    "front": "What did the VITAL trial find for major cardiovascular events and cancer?",
-    "back": "Older participants receiving 840 mg/day of omega-3 fatty acids did not have a lower incidence of major cardiovascular events or cancer than placebo recipients over 5 years (p334). In current practice, high-dose omega-3-acid ethyl esters (greatest risk at 4 g/day) carry an increased risk of atrial fibrillation in patients with cardiovascular disease or risk factors (EMA PRAC, 2023; Harrison 22e, p3926).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:3"
-    ],
-    "fromRecall": true,
-    "anchor": "p334",
-    "page": 334
-  },
-  {
-    "id": "ch24-study-4",
-    "chapter": "24",
-    "front": "In which patients was coenzyme Q10 studied as an adjunct in heart failure?",
-    "back": "The 2014 Q-SYMBIO trial studied adjunctive CoQ10 at 100 mg three times daily alongside standard therapy in patients with moderate-to-severe heart failure with reduced ejection fraction (HFrEF), showing fewer major adverse cardiac events at 2 years; do not extrapolate this to HFpEF or primary prevention (p334).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p334",
-    "page": 334
-  },
-  {
-    "id": "ch24-study-5",
-    "chapter": "24",
-    "front": "Why review anticoagulants and antiplatelets when discussing ginkgo?",
-    "back": "Although clinical trials have not reported bleeding complications, in vitro antiplatelet-activating-factor activity and case reports raise bleeding concerns; use ginkgo cautiously in patients with bleeding disorders or those taking aspirin, NSAIDs, warfarin, other anticoagulants, or other bleeding-risk botanicals (p335).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p335",
-    "page": 335
-  },
-  {
-    "id": "ch24-study-6",
-    "chapter": "24",
-    "front": "Does the book describe vitamin E as preventing progression from mild cognitive impairment?",
-    "back": "No. α-Tocopherol does not prevent progression from mild cognitive impairment to dementia or improve cognition in mild cognitive impairment or Alzheimer disease, and some meta-analyses suggest increased all-cause mortality with high doses (a 2017 Cochrane review noted only some evidence of slower functional decline in Alzheimer disease, and 800 IU/day is a liver-specific guideline recommendation for biopsy-proven, nondiabetic NASH) (p335).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p335",
-    "page": 335
-  },
-  {
-    "id": "ch24-study-7",
-    "chapter": "24",
-    "front": "Where does the book describe an exception to generally negative advice on glucosamine or chondroitin?",
-    "back": "In the book's cited 2019 ACR/Arthritis Foundation guideline, chondroitin sulfate was conditionally supported for hand osteoarthritis based on a single trial using 800 mg/day (p335). In current practice, the September 2026 ACR osteoarthritis guideline reversed that exception and now strongly recommends against glucosamine, chondroitin, and their combination for knee, hip, and hand osteoarthritis (ACR, 2026).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p335",
-    "page": 335
-  },
-  {
-    "id": "ch24-study-8",
-    "chapter": "24",
-    "front": "Which psychiatric history matters when considering S-adenosylmethionine (SAM-e)?",
-    "back": "Screen carefully for mania or unrecognized bipolar disorder, because SAM-e can uncommonly precipitate mania. The chapter describes 200 to 1,600 mg/day in divided doses taken on an empty stomach (30 to 60 minutes before or 2 hours after meals) (p335–336).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p335",
-    "page": 335
-  },
-  {
-    "id": "ch24-study-9",
-    "chapter": "24",
-    "front": "Which melatonin formulation and timing does the book describe for older adults?",
-    "back": "An initial starting dose of 0.3 to 2 mg of immediate-release melatonin taken 1 hour before bedtime (maximum 9 to 10 mg), noting limited evidence on long-term adverse effects (p336). In current practice, chronic insomnia guidelines favor CBT-I first-line and suggest against melatonin (AASM, 2017; AASM, 2026); avoid combining melatonin with fluvoxamine (CYP1A2 inhibition) or using it in hepatic impairment (EMA product information).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:9"
-    ],
-    "fromRecall": true,
-    "anchor": "p336",
-    "page": 336
-  },
-  {
-    "id": "ch24-study-10",
-    "chapter": "24",
-    "front": "What cautions accompany valerian in the chapter?",
-    "back": "Clinical trials disagree on efficacy (extract quality varies), any benefit requires several weeks of use, and severe liver disease warrants caution (p336–337). In current practice, chronic insomnia guidelines suggest against valerian (AASM, 2017).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p336",
-    "page": 336
-  },
-  {
-    "id": "ch24-study-11",
-    "chapter": "24",
-    "front": "Why ask which black cohosh preparation a patient intends to buy?",
-    "back": "Formulations vary widely—the most studied commercial preparation is Remifemin (20 mg containing 1 mg 27-deoxyactein, once or twice daily). Overall evidence conflicts, safety beyond 6 months is unknown, and caution is advised when estrogen is contraindicated (such as a history of breast cancer) (p337).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p337",
-    "page": 337
-  },
-  {
-    "id": "ch24-study-12",
-    "chapter": "24",
-    "front": "What makes a claim about saw palmetto difficult to generalize?",
-    "back": "Preparations differ and trial results conflict: an escalating RCT (320 to 960 mg/day) and a 32-trial Cochrane review showed no benefit over placebo, whereas a 2018 meta-analysis of the European hexanic extract Permixon (320 mg/day) reported improved nocturia and flow rate. Usual dosing is 160 mg twice daily for 8 weeks to assess response, with likely no effect on prostate size or PSA (p337).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p337",
-    "page": 337
-  },
-  {
-    "id": "ch24-study-13",
-    "chapter": "24",
-    "front": "What distinguishes tai chi from taking a supplement for fall prevention?",
-    "back": "Tai chi is a multimodal practice training lower-extremity strength, flexibility, proprioception, neuromuscular coordination, executive function, and fear of falling simultaneously, reducing falls by 20% to 45% in meta-analyses (and 58% versus stretching over 24 weeks in high-risk older adults) without adding pill burden (p339).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p339",
-    "page": 339
-  },
-  {
-    "id": "ch24-study-14",
-    "chapter": "24",
-    "front": "Which indication has the strongest evidence for acupuncture in this chapter?",
-    "back": "Chronic pain—specifically chronic musculoskeletal, headache, and osteoarthritis pain, supported by a 2018 individual participant data meta-analysis of 39 trials (20,827 patients) showing durable effects exceeding placebo. Always verify the condition studied before extending results to another indication (p341).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:14"
-    ],
-    "fromRecall": true,
-    "anchor": "p341",
-    "page": 341
-  },
-  {
-    "id": "ch24-study-15",
-    "chapter": "24",
-    "front": "What should be reviewed alongside mind-body therapies in the chapter's fall case?",
-    "back": "Pair tai chi with conventional pillars aligned to the patient's independence goal: physical therapy, home-safety evaluation, vitamin D3, orthostasis screening and management, nutritional support (higher protein and Mediterranean or MIND diet), psychotherapy, social support referrals, and deprescribing sedating (gabapentin) and nonessential (vitamin E) agents while avoiding unnecessary new supplements in polypharmacy (p342–343).",
-    "questionIds": [],
-    "recallKeys": [
-      "24s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p342",
-    "page": 342
-  },
-  {
-    "id": "ch19-study-1",
-    "chapter": "19",
-    "front": "What two elements determine value in the chapter's framework?",
-    "back": "Patient health outcomes (the numerator in the Porter model) and the cost of achieving those outcomes (the denominator), centered on what matters to the patient (p263).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:1"
-    ],
-    "fromRecall": true,
-    "anchor": "p263",
-    "page": 263
-  },
-  {
-    "id": "ch19-study-2",
-    "chapter": "19",
-    "front": "Why does providing fewer services fail as a measure of value by itself?",
-    "back": "Providing fewer services can either eliminate low-value care or withhold effective, beneficial care; cost containment without attention to value can harm patient health outcomes, so outcomes and cost must be evaluated together (p263–265).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:2"
-    ],
-    "fromRecall": true,
-    "anchor": "p263",
-    "page": 263
-  },
-  {
-    "id": "ch19-study-3",
-    "chapter": "19",
-    "front": "What distinguishes one-sided from two-sided financial risk?",
-    "back": "One-sided (upside) risk rewards providers financially for meeting quality and spending benchmarks without liability to repay losses. Two-sided risk combines upside rewards with downside risk, meaning the organization may owe refunds or face payment penalties if it misses its targets (p265).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:3"
-    ],
-    "fromRecall": true,
-    "anchor": "p265",
-    "page": 265
-  },
-  {
-    "id": "ch19-study-4",
-    "chapter": "19",
-    "front": "What is the unit of payment in a bundled episode versus full capitation?",
-    "back": "A bundled (episode-based) payment pays a single lump sum for all related care during a defined clinical episode (typically including up to 90 days postdischarge). Full capitation pays a fixed risk-adjusted amount per enrolled person (\"per capita\") to cover all defined care needs over a specified period (p265, p272).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p265",
-    "page": 265
-  },
-  {
-    "id": "ch19-study-5",
-    "chapter": "19",
-    "front": "Why must savings and capitation contracts include quality thresholds?",
-    "back": "Without baseline quality thresholds, risk-bearing providers face a financial incentive to \"stint\" on care—cutting back or denying beneficial services to retain payments. Quality thresholds verify that patients achieve beneficial outcomes while guarding against under-provision (p265, p271).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p265",
-    "page": 265
-  },
-  {
-    "id": "ch19-study-6",
-    "chapter": "19",
-    "front": "How does risk adjustment affect a spending or quality benchmark?",
-    "back": "It statistically accounts for enrollees' underlying illness burden and expected spending when setting benchmarks, raising payments or adjusting expected outcomes for sicker patients so organizations have less incentive to \"cherry-pick\" healthier patients and avoid complex ones (p274–275).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p274",
-    "page": 274
   },
   {
     "id": "ch19-study-16",
@@ -26593,278 +27708,5 @@
     "fromRecall": true,
     "anchor": "p273",
     "page": 273
-  },
-  {
-    "id": "ch19-study-10",
-    "chapter": "19",
-    "front": "What is the organizational difference between a patient-centered medical home and an accountable care organization?",
-    "back": "A patient-centered medical home (PCMH) organizes comprehensive, accessible, coordinated primary care, typically within a single outpatient clinic. An accountable care organization (ACO) brings together a broader network of physicians, hospitals, and other providers with shared responsibility for quality and spending across an attributed population (p271).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p271",
-    "page": 271
-  },
-  {
-    "id": "ch19-study-11",
-    "chapter": "19",
-    "front": "How does prospective attribution differ from retrospective attribution in an accountable care organization?",
-    "back": "Prospective attribution uses prior-year care utilization to assign patients before the performance year begins, allowing advance care planning (though patients may still seek care elsewhere). Retrospective attribution assigns patients at the end of the year based on which organization provided the majority of their care (p271).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p271",
-    "page": 271
-  },
-  {
-    "id": "ch19-study-12",
-    "chapter": "19",
-    "front": "Can an accountable care organization that bills individual visits still share savings?",
-    "back": "Yes. Most ACOs continue to operate on an underlying fee-for-service billing schedule while taking on one-sided or two-sided risk to share savings if they meet spending and quality benchmarks for their attributed population (p271).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p271",
-    "page": 271
-  },
-  {
-    "id": "ch19-study-13",
-    "chapter": "19",
-    "front": "What three technical domains does Donabedian's quality framework evaluate, and how do they differ in measurement utility?",
-    "back": "Structure (stable provider, tool, and organizational traits such as accreditation or electronic health records—easy to measure but suited to periodic rather than continuous assessment), process (what clinicians do, such as post-infarction β-blockers or diabetic foot exams—usable in real time to close care gaps), and outcomes (the patient's health state—considered the gold standard, but requiring risk adjustment) (p272–273).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p272",
-    "page": 272
-  },
-  {
-    "id": "ch19-study-14",
-    "chapter": "19",
-    "front": "Why is urinary incontinence a different kind of endpoint from blood pressure?",
-    "back": "Urinary incontinence—like pain or physical function—is a patient-reported outcome (PRO) that patients directly feel or observe. Blood pressure is an indirect (intermediate or proxy) clinical outcome that most patients cannot feel but that predicts later direct events such as stroke, myocardial infarction, and kidney failure (p273).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:14"
-    ],
-    "fromRecall": true,
-    "anchor": "p273",
-    "page": 273
-  },
-  {
-    "id": "ch19-study-15",
-    "chapter": "19",
-    "front": "Why might uniformly applied hospital penalties fall disproportionately on safety-net facilities?",
-    "back": "Patient health status, multimorbidity, frailty, and social context strongly influence outcomes such as readmissions. Because real-world risk adjustment is imperfect and often omits social risk factors (such as socioeconomic status), organizations caring for sicker or socially disadvantaged populations can be disproportionately penalized—and risk adjustment must also guard against upcoding (p269, p274–275).",
-    "questionIds": [],
-    "recallKeys": [
-      "19s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p269",
-    "page": 269
-  },
-  {
-    "id": "ch20-study-1",
-    "chapter": "20",
-    "front": "What can a social worker add when clinicians and relatives disagree about discharge?",
-    "back": "Explore the patient's goals and actual supports, identify the underlying concerns driving the disagreement (safety, finances, values, or caregiver limits), facilitate family communication, and mediate conflict while advocating for the patient's needs and realistic options (p277–279, p280–281).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:1"
-    ],
-    "fromRecall": true,
-    "anchor": "p277",
-    "page": 277
-  },
-  {
-    "id": "ch20-study-2",
-    "chapter": "20",
-    "front": "How does direct counseling differ from brokerage?",
-    "back": "Direct counseling helps the older adult or family cope emotionally or behaviorally with a problem through face-to-face interaction, whereas brokerage is a linkage role that connects the person to the most relevant service or resource that can meet an identified need (p277–278).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:2"
-    ],
-    "fromRecall": true,
-    "anchor": "p277",
-    "page": 277
-  },
-  {
-    "id": "ch20-study-3",
-    "chapter": "20",
-    "front": "What does a group add for someone caring for a relative with dementia?",
-    "back": "Disease education to understand dementia-related behaviors, practical coping strategies learned from peers facing similar circumstances, and relief from social isolation—which can help improve disease outcomes, while still assessing whether hands-on services such as respite are also needed (p278, p284).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:3"
-    ],
-    "fromRecall": true,
-    "anchor": "p278",
-    "page": 278
-  },
-  {
-    "id": "ch20-study-4",
-    "chapter": "20",
-    "front": "A patient needs rehabilitation, psychotherapy and transportation. Which role coordinates the whole plan?",
-    "back": "Case management: screening, assessing needs, eligibility, finances, and collateral family support, care planning anchored in the patient's perceived needs, implementing and coordinating interdependent services, monitoring actual delivery, reassessing as circumstances change, and evaluating outcomes (p278–279).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p278",
-    "page": 278
-  },
-  {
-    "id": "ch20-study-5",
-    "chapter": "20",
-    "front": "Why follow up after making a referral?",
-    "back": "Cost, lack of information, language mismatches, transportation gaps, stigma, or fear of losing independence may prevent the patient from actually using the service. Follow-up confirms delivery from the patient's perspective and allows the plan to be revised if it failed (p278–279, p282).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p278",
-    "page": 278
-  },
-  {
-    "id": "ch20-study-6",
-    "chapter": "20",
-    "front": "Which concerns become more apparent during a home visit?",
-    "back": "Home environmental hazards and unsafe living quarters, practical safety, food or financial strain, caregiver exhaustion or discord, prescription drug misuse, abuse or neglect, social support gaps, and how the patient actually adapts to chronic illness and adheres to treatment in daily life (p279–280).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p279",
-    "page": 279
-  },
-  {
-    "id": "ch20-study-7",
-    "chapter": "20",
-    "front": "How can a community social worker reach people beyond those receiving individual counseling?",
-    "back": "Through community outreach and education, consultations to long-term care facilities, group programs, program oversight and service development, advocacy, and contributing to policy and practice standards (p279–280).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p279",
-    "page": 279
-  },
-  {
-    "id": "ch20-study-8",
-    "chapter": "20",
-    "front": "What should be established before relying on a family discharge plan?",
-    "back": "Concrete caregiving needs after functional change, whether identified family or informal caregivers are genuinely willing and able to provide that care, financial barriers, the home and community environment, and which equipment or external services can actually be secured and delivered (p280–281).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p280",
-    "page": 280
-  },
-  {
-    "id": "ch20-study-9",
-    "chapter": "20",
-    "front": "What can social work contribute after a person enters long-term care?",
-    "back": "Support both resident and family through adjustment at move-in, perform comprehensive cognitive, mood, behavioral, and psychosocial assessments for interdisciplinary care planning, detect mental health issues, link to internal and external services, mediate with staff and family, assist with discharge planning, and advocate for the resident's preferences (p279–280).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:9"
-    ],
-    "fromRecall": true,
-    "anchor": "p279",
-    "page": 279
-  },
-  {
-    "id": "ch20-study-10",
-    "chapter": "20",
-    "front": "Which hospice tasks extend beyond locating services?",
-    "back": "Assessing readiness for palliative care, addressing psychological, spiritual, social, and cultural needs, mediating family conflict, recognizing the dying person as a social person, helping fulfill last wishes and complete advance directives or funeral plans, facilitating care-level transitions, and providing post-death bereavement support (individual counseling, groups, children's grief camps, and memorial services) (p281).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p281",
-    "page": 281
-  },
-  {
-    "id": "ch20-study-11",
-    "chapter": "20",
-    "front": "Why ask an immigrant about language and personal history instead of inferring needs from nationality?",
-    "back": "Cultural groups are not homogeneous: older immigrants vary widely in language proficiency, age at migration (migrating after age 60 brings distinct work-history and institutional barriers), length of residence, reasons for migration, household structure, and knowledge of service eligibility—all of which determine what help is accessible and acceptable (p282).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p282",
-    "page": 282
-  },
-  {
-    "id": "ch20-study-12",
-    "chapter": "20",
-    "front": "Why might someone entering residential care conceal a long-standing relationship?",
-    "back": "Lifetime discrimination and fear of biased or unequal treatment prompt many previously open LGBT older adults to return to the \"closet\" on entering long-term care or withhold identity from clinicians. Ask privately whom the patient wants involved, protect confidentiality, and connect them to inclusive services (p282–283).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p282",
-    "page": 282
-  },
-  {
-    "id": "ch20-study-13",
-    "chapter": "20",
-    "front": "Which warning signs might prompt assessment of neglect?",
-    "back": "Pressure wounds, poor access to medical care, inadequate nutrition, poor personal hygiene, and unsanitary living conditions. Because disability, poverty, self-neglect, caregiver strain, and institutional negligence overlap, document findings, interview the patient privately across repeated contacts if needed, and assess safety and support—remembering that an adult with capacity accepts help voluntarily (p283–284).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p283",
-    "page": 283
-  },
-  {
-    "id": "ch20-study-14",
-    "chapter": "20",
-    "front": "What does a dementia assessment need beyond a cognitive test?",
-    "back": "Social and medical history (physical and mental status exam), living environment, daily function in both ADLs and IADLs, social service needs, family dynamics and caregiver stress, available resources, and legal and advance-planning needs (power of attorney, health care proxy, advance care planning, and end-of-life planning), paired with stage-tailored support (p284–285).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:14"
-    ],
-    "fromRecall": true,
-    "anchor": "p284",
-    "page": 284
-  },
-  {
-    "id": "ch20-study-15",
-    "chapter": "20",
-    "front": "Why explore alcohol or other substance use in a newly isolated older adult?",
-    "back": "Social isolation, living alone, chronic pain, and losses such as widowhood, retirement, or impaired mobility are key risk factors for alcohol and medication misuse (including alcohol mixed with psychoactive drugs or combined opioids and benzodiazepines causing falls and crashes), and symptoms are frequently misattributed to normal aging, depression, or dementia (p284–285).",
-    "questionIds": [],
-    "recallKeys": [
-      "20s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p284",
-    "page": 284
   }
 ]
