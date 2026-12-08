@@ -16,7 +16,7 @@ Operations in older adults carry substantial risks of prolonged hospitalization,
 
 ### Age, morbidity, mortality, and length of stay
 
-Older surgical patients generally present with more comorbidities, less physiologic reserve, and often a less robust social support network to withstand the physical insult of surgery and the nutritional, psychological, and emotional stress of recovery (p399). In studies using the American College of Surgeons National Surgical Quality Improvement Program (ACS NSQIP) database across academic and community hospitals, older patients as a group had **1.2 to 2 times higher morbidity** and **2.9 to 6.7 times higher 30-day mortality** than younger patients (pp399–400). Patients older than **75 years** were also much more likely to experience prolonged hospitalization: **approximately 60%** remained hospitalized **longer than 7 days** after a major gastrointestinal tract operation (p400).
+Older surgical patients generally present with more comorbidities, less physiologic reserve, and often a less robust social support network to withstand the physical insult of surgery and the nutritional, psychological, and emotional stress of recovery (p399). Older patients as a group have **higher morbidity** and **higher 30-day mortality** after surgery than younger patients (pp399–400). Patients older than **75 years** were also much more likely to experience prolonged hospitalization: **approximately 60%** remained hospitalized **longer than 7 days** after a major gastrointestinal tract operation (p400).
 
 While infectious or cardiopulmonary complications and extended stays carry genuine clinical harm, these early metrics stop well short of long-term recovery. A brief hospitalization can still end in facility placement or heavy family caregiving, and prolonged hospitalization after major gastrointestinal surgery measures length of stay rather than subsequent loss of independence; always compare like procedures, settings, and starting populations when interpreting surgical risk data (p400).
 
@@ -128,7 +128,7 @@ Older adults grow increasingly diverse in health status and personal priorities 
 
 **Traditional outcomes and frailty**
 
-- ACS NSQIP older vs younger patients: **1.2–2×** higher morbidity; **2.9–6.7×** higher 30-day mortality; **~60%** of patients **>75 years** remain hospitalized **>7 days** after major gastrointestinal surgery (p400).
+- Older vs younger surgical patients: higher morbidity and 30-day mortality; **~60%** of patients **>75 years** remain hospitalized **>7 days** after major gastrointestinal surgery (p400).
 - Gastric cancer surgery (2014 study, **180** patients): postoperative mortality **23%** in frail vs **5%** in fit patients (p400).
 - Frailty systematic review (**23** studies, mean age **75–87**, **21** instruments): frail vs nonfrail mortality OR **1.4–8.33** at 30 days, **1.1–4.97** at 1 year, **4.01** at 2 years, and **3.6** at 5 years (p400).
 - Large frailty cohort (**>14,000** operations): increasing frailty predicted inpatient major morbidity, readmission, mortality, and facility discharge, and outpatient unplanned admission (p400).
