@@ -16,7 +16,7 @@ Operations in older adults carry substantial risks of prolonged hospitalization,
 
 ### Age, morbidity, mortality, and length of stay
 
-Older surgical patients generally present with more comorbidities, less physiologic reserve, and often a less robust social support network to withstand the physical insult of surgery and the nutritional, psychological, and emotional stress of recovery (p399). Older patients as a group have **higher morbidity** and **higher 30-day mortality** after surgery than younger patients (pp399–400). Patients older than **75 years** were also much more likely to experience prolonged hospitalization: **approximately 60%** remained hospitalized **longer than 7 days** after a major gastrointestinal tract operation (p400).
+Older surgical patients generally present with more comorbidities, less physiologic reserve, and often a less robust social support network to withstand the physical insult of surgery and the nutritional, psychological, and emotional stress of recovery (p399). Older patients as a group have **higher morbidity** and **higher 30-day mortality** after surgery than younger patients (pp399–400). Patients older than **75 years** were also much more likely to experience prolonged hospitalization after a major gastrointestinal tract operation (p400).
 
 While infectious or cardiopulmonary complications and extended stays carry genuine clinical harm, these early metrics stop well short of long-term recovery. A brief hospitalization can still end in facility placement or heavy family caregiving, and prolonged hospitalization after major gastrointestinal surgery measures length of stay rather than subsequent loss of independence; always compare like procedures, settings, and starting populations when interpreting surgical risk data (p400).
 
@@ -73,11 +73,11 @@ Hospital readmissions compound this risk. In the **Successful Aging after Electi
 
 **Loss of independence (LOI)** measures functional decline or increased care needs after surgery (pp401–402). In hospitals participating in the **ACS NSQIP Geriatric Surgery Pilot Project**, LOI at discharge was defined by any of three overlapping changes (p402):
 
-- **Decline in ADLs:** **26%** of patients.
-- **Decline in mobility requiring a new mobility aid:** **30%** of patients.
-- **Increase in care needs:** **46%** overall—comprising **27.8%** needing new supportive services at home and **18.2%** discharged to a nonhome destination.
+- **Decline in ADLs**.
+- **Decline in mobility requiring a new mobility aid**.
+- **Increase in care needs:** new supportive services at home or discharge to a nonhome destination.
 
-Overall, **60%** of patients experienced at least some degree of LOI at discharge, rising steeply with age: **50%** at ages **65 to 74**, **67%** at ages **75 to 84**, and **84%** at ages **85 years and older** (p402). Because one patient can meet multiple criteria simultaneously (such as needing both a walker and home support), the **60%** composite rate cannot be obtained by summing the component percentages and does **not** equate to permanent nursing-home placement. How severely the same discharge change affects a patient depends on baseline function, who relies on them, and what temporary caregiving help is available (p402).
+Loss of independence at discharge is common and **rises steeply with age** (p402). Because one patient can meet multiple criteria simultaneously (such as needing both a walker and home support), the composite rate cannot be obtained by summing its components and does **not** equate to permanent nursing-home placement. How severely the same discharge change affects a patient depends on baseline function, who relies on them, and what temporary caregiving help is available (p402).
 
 ### Postoperative delirium and cognitive decline
 
@@ -128,7 +128,6 @@ Older adults grow increasingly diverse in health status and personal priorities 
 
 **Traditional outcomes and frailty**
 
-- Older vs younger surgical patients: higher morbidity and 30-day mortality; **~60%** of patients **>75 years** remain hospitalized **>7 days** after major gastrointestinal surgery (p400).
 - Gastric cancer surgery (2014 study, **180** patients): postoperative mortality **23%** in frail vs **5%** in fit patients (p400).
 - Frailty systematic review (**23** studies, mean age **75–87**, **21** instruments): frail vs nonfrail mortality OR **1.4–8.33** at 30 days, **1.1–4.97** at 1 year, **4.01** at 2 years, and **3.6** at 5 years (p400).
 - Large frailty cohort (**>14,000** operations): increasing frailty predicted inpatient major morbidity, readmission, mortality, and facility discharge, and outpatient unplanned admission (p400).
@@ -144,7 +143,6 @@ Older adults grow increasingly diverse in health status and personal priorities 
 
 - Precipitating Events Project (**754** adults ≥70 years; **350** major surgery admissions; **216** participants / **266** surgeries with initial worsened disability): at **6 months**, **65.4%** (174) recovered, **28.6%** (76) alive below baseline, **6%** (16) died; recovery predictors **elective surgery (HR 1.72)** and **nonfrail (HR 1.60)**; **25%** unrecovered at **1 year** (p401).
 - SAGES (**566** adults ≥70 years, **18 months**): **45%** had **503** readmissions (maximum **12**; **143** had 1, **112** had ≥2; printed as 253, source paper 255); **36%** (203) had **345** readmissions unrelated to index surgery (p401).
-- LOI at discharge (ACS NSQIP Geriatric Surgery Pilot Project): **60%** overall—**26%** ADL decline, **30%** mobility decline requiring new aid, **46%** increased care needs (**27.8%** new home support, **18.2%** nonhome discharge); by age: **50%** (65–74), **67%** (75–84), **84%** (≥85 years) (p402).
 
 **Delirium, cognitive decline, QOL, and geriatric risk calculator**
 
@@ -206,13 +204,13 @@ Shorter length of stay and lower rates of complications and mortality in the cha
 
 <details class="study-self-check" data-check-key="29s:7"><summary>What changes define loss of independence (LOI) at hospital discharge?</summary>
 
-Any of three overlapping changes: a decline in <strong>activities of daily living (ADLs)</strong> (26%), a decline in <strong>mobility</strong> requiring a new mobility aid (30%), or an <strong>increase in care needs</strong> (46%: 27.8% needing new supportive services at home and 18.2% discharged to a nonhome destination) (pp401–402).
+Any of three overlapping changes: a decline in <strong>activities of daily living (ADLs)</strong>, a decline in <strong>mobility</strong> requiring a new mobility aid, or an <strong>increase in care needs</strong> (new supportive services at home or a nonhome discharge) (pp401–402).
 
 </details>
 
 <details class="study-self-check" data-check-key="29s:8"><summary>What proportion of older surgical patients experienced loss of independence at discharge in the geriatric surgery pilot cohort, and how did it vary with age?</summary>
 
-<strong>60%</strong> overall at discharge (categories overlap, so this is not the sum of components and not permanent nursing-home placement). It rose significantly with age: <strong>50%</strong> at ages 65–74, <strong>67%</strong> at ages 75–84, and <strong>84%</strong> at 85 years and older (p402).
+Common at discharge (categories overlap, so the composite is not the sum of components and not permanent nursing-home placement). It <strong>rises steeply with age</strong> (p402).
 
 </details>
 
