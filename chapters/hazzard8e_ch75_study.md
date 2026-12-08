@@ -39,6 +39,14 @@ The American Heart Association recommends echocardiography for early systolic, m
 
 **What changes management?** No medical therapy delays or reverses aortic stenosis—statins failed to regress stenosis in randomized trials, although they remain indicated for concomitant coronary artery disease or high atherosclerotic risk. Treat hypertension by standard guidelines, noting that beta-blockers help with concomitant coronary artery disease, angiotensin-converting enzyme (ACE) inhibitors may benefit left ventricular fibrosis, and diuretics are discouraged when the left ventricle is small because they can reduce cardiac output (<a href="?chapter=75#p1151">p1151</a>–<a href="?chapter=75#p1152">p1152</a>). Severe symptomatic stenosis, severe stenosis with ejection fraction below 50%, or severe stenosis when another cardiac operation is planned are indications in Table 75-2. Thus a woman with severe stenosis who already needs coronary artery bypass grafting (CABG) can have the valve replaced even with an ejection fraction of 55% and no symptoms. For an asymptomatic patient with preserved ejection fraction and no other trigger, examine the trajectory. When surgical risk is low, very high jet velocity (at least **5 m/s**), abnormal exercise response, markedly elevated B-type natriuretic peptide (**more than 3 times normal**) or rapid progression can favor earlier intervention (<a href="?chapter=75#p1151">p1151</a>–<a href="?chapter=75#p1152">p1152</a>, Table 75-2).
 
+> **Indications for valve replacement in aortic stenosis (excerpt)**
+>
+> - Symptomatic patients with severe aortic stenosis
+> - Asymptomatic patients with severe aortic stenosis and left ventricular dysfunction (ejection fraction < 50%)
+> - Asymptomatic patients with severe aortic stenosis undergoing other cardiac surgery
+> - Symptomatic patients with low-flow/low-gradient severe aortic stenosis with left ventricular dysfunction
+> - Symptomatic patients with low-flow/low-gradient severe aortic stenosis and LVEF > 50%, if clinical, hemodynamic, and anatomic data support valve obstruction as the most likely cause of symptoms
+
 > Current practice (not the book): under 2025 European guidance, early replacement should also be considered alongside close surveillance when severe high-gradient stenosis is genuinely asymptomatic (normal exercise test if feasible), EF is at least 50%, and procedural risk is low. [ESC/EACTS 2025, recommendations for aortic stenosis](https://doi.org/10.1093/eurheartj/ehaf194)
 
 <span data-exam-ids="mcq-a48ff09dba8d7490a501c290" data-reader-metadata="exam"></span>
@@ -293,7 +301,7 @@ Overall perioperative mortality is <strong>2%</strong> for mitral valve repair c
 <details data-recall-key="75s:recall-13"><summary>Answer</summary>
 
 Table 75-15 gives <strong>INR 2 to 3 for the first 3 months plus aspirin 75 to 100 mg daily</strong> after bioprosthetic aortic valve replacement without additional risk factors. For a mechanical aortic valve, it gives <strong>INR 2 to 3</strong>, increasing to <strong>2.5 to 3.5</strong> with thromboembolic risk factors, plus <strong>aspirin 75 to 325 mg daily</strong> (<a href="?chapter=75#p1161">p1161</a>).
-> Current practice (not the book): ACC/AHA considers VKA to a target INR of <strong>2.5 for 3–6 months</strong> reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. [ACC/AHA 2020](https://doi.org/10.1161/CIR.0000000000000923).
+> Current practice (not the book): ACC/AHA considers VKA to a target INR of <strong>2.5 for 3–6 months</strong> reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. With a mechanical valve on VKA, low-dose aspirin (75–100 mg/day) is added only for a separate indication such as symptomatic atherosclerotic disease, and only at low bleeding risk. [ACC/AHA 2020](https://doi.org/10.1161/CIR.0000000000000923) · [ESC/EACTS 2025](https://doi.org/10.1093/eurheartj/ehaf194).
 
 </details>
 
@@ -314,21 +322,6 @@ The printed table lists <strong>clindamycin 600 mg orally</strong> or <strong>ce
 > Current practice (not the book): AHA dental guidance removes clindamycin. For eligible adults with penicillin allergy, give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg PO <strong>30–60 minutes before</strong> the procedure. Avoid cephalosporins after anaphylaxis, angioedema or urticaria with penicillin or ampicillin. [AHA prevention card, dental regimens based on the 2021 scientific statement](https://www.heart.org/-/media/Files/Health-Topics/Infective-Endocarditis/Infective-Endocarditis-Wallet-Card.pdf).
 
 </details>
-
-## Indications for valve replacement in aortic stenosis
-<a id="p1152"></a>
-
-Hazzard 8e, Table 75-2, p.1152 · [Read source](?chapter=75#p1152)
-
-> **Indications for valve replacement in aortic stenosis (excerpt)**
->
-> - Symptomatic patients with severe aortic stenosis
-> - Asymptomatic patients with severe aortic stenosis and left ventricular dysfunction (ejection fraction < 50%)
-> - Asymptomatic patients with severe aortic stenosis undergoing other cardiac surgery
-> - Symptomatic patients with low-flow/low-gradient severe aortic stenosis with left ventricular dysfunction
-> - Symptomatic patients with low-flow/low-gradient severe aortic stenosis and LVEF > 50%, if clinical, hemodynamic, and anatomic data support valve obstruction as the most likely cause of symptoms
-
-[June 2023 Q97](?chapter=bank&q=mcq-76fb4ce0edbbab9f1ac529f2)
 
 ## Israeli context
 

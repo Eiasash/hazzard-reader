@@ -23,7 +23,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 WIDTH, HEIGHT, SCALE = 360, 640, 2
-LIMIT = 40_000          # bytes per picture
+LIMIT = 80_000          # bytes per picture
 MARK = '#d9480f'
 
 
@@ -106,21 +106,22 @@ def steps(page, url):
     page.locator('[data-search-in=notes]').click()
     page.locator('#chapterSearch').fill(word[:5]); page.wait_for_timeout(1500)
     yield ('Find your highlights again',
-           'Tap Chapters at the bottom, then My notes, and type a word. Everything you highlighted with that word is listed. Tap a line to jump to it.',
-           360, [box(page, '[data-search-in=notes]'), box(page, '#myNoteResults .rows li')], [])
+           'Tap Chapters at the bottom, then My notes, and type a word. Everything you highlighted with that word is listed. Tap a line to jump to it. '
+           'The notebook button at the top right lists all your highlights, notes and saved places.',
+           250, [box(page, '[data-search-in=notes]'), box(page, '#myNoteResults .rows li')], [])
 
     go('?chapter=bank&startPractice=1&source=past', 1500)
     page.locator('.mcq-options [data-option]:not([disabled])').first.click()
     page.locator('.mcq-explanation').wait_for(); page.wait_for_timeout(900)
     yield ('Practise exam questions',
-           'Tap Practice at the bottom, then Daily review or Question bank. Tap an answer: the right one turns green, '
+           'Tap Practice at the bottom, then Question bank under More tools, and Start. Tap an answer: the right one turns green, '
            'and the explanation under it tells you why. Tap the green Next button for another question.',
            HEIGHT, [box(page, '.mcq-options'), box(page, '.mcq-docked-actions [data-mcq="next"]')], [])
 
     go('?practice=1')
     page.evaluate("document.querySelector('#practiceExamGroup').scrollIntoView({block: 'center'})"); page.wait_for_timeout(500)
     yield ('Sit a whole past exam',
-           'Tap Practice at the bottom, then Official sittings. Pick a year and answer the full paper against the clock, as on exam day. Your score is shown at the end.',
+           'Tap Practice at the bottom, then Official sittings: the Exam simulation page opens. Pick a sitting and tap Start simulation to answer the full paper against the clock, as on exam day. Your score is shown at the end.',
            560, [box(page, '#practiceExamGroup a.sim-entry')], [])
 
     go('?tab=chapters&chapterSort=weak', 1500)
@@ -147,7 +148,8 @@ def steps(page, url):
     go('?tab=settings&panel=backup', 1200)
     page.evaluate("document.querySelector('#sendNotebook').scrollIntoView({block: 'center'})"); page.wait_for_timeout(500)
     yield ('Keep a copy of your work',
-           'Your highlights and answers are kept only on this phone. Now and then tap Settings, then Save file under Backup, and keep the file somewhere safe. '
+           'Your highlights and answers are kept only on this phone. Now and then tap Settings, then Save file under Backup, and keep the file somewhere safe; '
+           'Send opens the phone\u2019s share menu, to e-mail the file to yourself or put it in Drive. '
            'On a new phone, tap Restore and choose that file.',
            HEIGHT, [box(page, '#backupNotebook'), box(page, '#restoreNotebook')], [])
 
@@ -182,6 +184,7 @@ def overlay(height, boxes, arrows):
 
 PAGE = '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How to use this site \u2014 Hazzard Reader</title>
 <link rel="icon" href="icons/hazzard-192.png">
@@ -237,8 +240,9 @@ def main():
             data, (w, h) = webp(page.screenshot(), height)
             (ROOT / name).write_bytes(data)
             total += len(data)
-            sections.append('<section><h2>%d. %s</h2><figure><img src="%s" alt="" width="%d" height="%d" loading="lazy" decoding="async">%s</figure><p>%s</p></section>\n'
-                            % (number, html.escape(title), name, w, h, overlay(height, boxes, arrows), html.escape(text)))
+            alt = 'Screenshot for step %d, %s; the orange marks show where to tap.' % (number, title)
+            sections.append('<section><h2>%d. %s</h2><figure><img src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">%s</figure><p>%s</p></section>\n'
+                            % (number, html.escape(title), name, html.escape(alt), w, h, overlay(height, boxes, arrows), html.escape(text)))
             print('%s %6d bytes  %s' % (name, len(data), title))
         browser.close()
     server.shutdown()

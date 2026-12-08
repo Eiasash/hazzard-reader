@@ -418,7 +418,7 @@ async function resume(pack) {
 }
 async function renderQuestion() {
   view = 'quiz';
-  const session = current, data = await packData(session.pack);
+  const session = current, data = await packData(session.pack), packTitle = (await getOne('packs', session.pack).catch(() => null))?.title;
   if (session.index >= session.order.length) { await finish(); return; }
   const q = data.questions.get(session.order[session.index]);
   if (!q) { session.index++; await saveSession(session); await renderQuestion(); return; }
@@ -480,7 +480,7 @@ async function renderQuestion() {
   show([
     el('article', {class: 'pp-question'}, el('p', {class: 'pp-tag', text: tag}), progress, stem, list, after),
     el('div', {class: 'pp-dock'}, end, next),
-  ], 'Harrison RQ (private)');
+  ], packTitle);
   if (picked != null) reveal(picked);
   addImages(main, session.pack);
 }
@@ -491,7 +491,7 @@ async function finish() {
   const data = await packData(session.pack);
   const wrongIds = [...session.picks].filter(([id, pick]) => data.questions.get(id)?.answer !== pick).map(([id]) => id);
   const answered = session.right + session.wrong;
-  lastResult = {pack: session.pack, right: session.right, answered, wrongIds};
+  lastResult = {pack: session.pack, right: session.right, answered, wrongIds, title: (await getOne('packs', session.pack).catch(() => null))?.title};
   await tx(['sessions'], 'readwrite', t => t.objectStore('sessions').delete(session.pack));
   current = null;
   history.replaceState({pp: 'result'}, '');
@@ -506,7 +506,7 @@ function renderResult() {
     el('p', {class: 'pp-score', text: r.answered ? r.right + ' of ' + r.answered + ' right (' + Math.round(100 * r.right / r.answered) + '%)' : 'No questions answered.'}),
     el('div', {class: 'pp-row'},
       r.wrongIds.length ? el('button', {type: 'button', class: 'pp-primary', onclick: () => start(r.pack, 'missed', '', r.wrongIds, true)}, 'Redo the ' + r.wrongIds.length + ' missed') : null,
-      el('button', {type: 'button', class: r.wrongIds.length ? '' : 'pp-primary', onclick: () => history.back()}, 'Back to packs')))], 'Harrison RQ (private)');
+      el('button', {type: 'button', class: r.wrongIds.length ? '' : 'pp-primary', onclick: () => history.back()}, 'Back to packs')))], r.title);
 }
 
 // ---- Navigation: phone Back leaves a session for the pack list, then the page ---------------------------

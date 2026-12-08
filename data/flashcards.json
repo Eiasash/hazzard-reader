@@ -3872,7 +3872,7 @@
     "id": "ch17-service-use",
     "chapter": "17",
     "front": "איזה שירות קיבל ערך של כ־30% בפרסום ״בני 65+ בישראל 2018״?",
-    "back": "רישום במחלקות לשירותים חברתיים, 30.2%. זכאות לגמלת סיעוד הופיעה בשורה אחרת, 16.2% בקבוצת הגיל הזכאית. אלה נתוני 2015, היסטוריים. ברוקדייל, בני 65+ בישראל 2018, עמ׳ 13.",
+    "back": "רישום במחלקות לשירותים חברתיים, 30.2%. זכאות לגמלת סיעוד הופיעה בשורה אחרת, 16.2% בקבוצת הגיל הזכאית. אלה נתוני 2015, היסטוריים. ברוקדייל, בני 65+ בישראל 2018, עמ׳ 13. בסוף 2023: 16.3% רשומים ו־28.9% מאוכלוסיית היעד זכאים לגמלת סיעוד (שנתון ברוקדייל 2025, עמ׳ 264–265).",
     "page": 13,
     "anchor": "ch17-il-community",
     "questionIds": [
@@ -5535,7 +5535,7 @@
     "page": 1505,
     "anchor": "ch95-bone-protection",
     "front": "Which intravenous bisphosphonate can prevent additional skeletal events after a myeloma-related vertebral fracture?",
-    "back": "Pamidronate inhibits bone resorption even when calcium is normal. Assess renal function. Denosumab (oncology regimen 120 mg SC every 4 weeks, not the osteoporosis dose) is an alternative when renal impairment contraindicates bisphosphonates. Hazzard 8e, p. 1505.",
+    "back": "Pamidronate inhibits bone resorption even when calcium is normal. Assess renal function. Denosumab (oncology regimen 120 mg SC every 4 weeks, not the osteoporosis dose) is an alternative when renal impairment contraindicates bisphosphonates. Hazzard 8e, p. 1505. Current practice (not the book): creatinine clearance below 30 mL/min or dialysis raises the risk of severe hypocalcemia with denosumab; correct calcium first and monitor it. Xgeva label, 2026.",
     "questionIds": [
       "mcq-7f65ec8a88d55d3dce770791"
     ],
@@ -7155,7 +7155,7 @@
     "page": 929,
     "anchor": "exam-p929-mcq-63bf3798074f1dec36283b45",
     "front": "Which alternatives to sertraline and venlafaxine received credit for lower hyponatremia risk?",
-    "back": "Mirtazapine and bupropion. SSRIs and SNRIs can lower serum sodium, and a lower-risk alternative still warrants clinical monitoring. Hazzard pp. 929–930.",
+    "back": "Mirtazapine and bupropion: Table 60-9 lists hyponatremia or SIADH for SSRIs and SNRIs but for neither of these. A lower-risk alternative still warrants clinical monitoring. Hazzard pp. 929–930. Current practice (not the book): the 2023 AGS Beers Criteria list mirtazapine, with SSRIs, SNRIs and tricyclics, among drugs that may cause or worsen SIADH or hyponatremia; bupropion is not on that list. AGS Beers Criteria, 2023.",
     "questionIds": [
       "mcq-63bf3798074f1dec36283b45"
     ]
@@ -11155,7 +11155,7 @@
     "id": "ch104-study-recall-15",
     "chapter": "104",
     "front": "Which three vaccine examples illustrate protective immune responses in older adults in this chapter, and which newer adult vaccines have been added to current schedules?",
-    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (p1668, p1676). Current adult schedules additionally include PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024/2025; PCV20 in Israel from February 2025) and a single-dose RSV vaccine for all adults ≥75 years and those aged 60–74 years at increased risk (ACIP 2024).",
+    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (p1668, p1676). Current adult schedules additionally include PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024/2025; PCV20 in Israel from February 2025) and a single-dose RSV vaccine for all adults ≥75 years and those aged 50–74 years at increased risk (CDC 2025–2026).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-15"
@@ -11696,7 +11696,7 @@
     "id": "ch75-study-recall-13",
     "chapter": "75",
     "front": "What INR range and duration of anticoagulation apply to a bioprosthetic aortic valve without additional risk factors?",
-    "back": "Table 75-15 gives INR 2 to 3 for the first 3 months plus aspirin 75 to 100 mg daily after bioprosthetic aortic valve replacement without additional risk factors. For a mechanical aortic valve, it gives INR 2 to 3, increasing to 2.5 to 3.5 with thromboembolic risk factors, plus aspirin 75 to 325 mg daily (p1161). Current practice (not the book): ACC/AHA considers VKA to a target INR of 2.5 for 3–6 months reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. ACC/AHA 2020.",
+    "back": "Table 75-15 gives INR 2 to 3 for the first 3 months plus aspirin 75 to 100 mg daily after bioprosthetic aortic valve replacement without additional risk factors. For a mechanical aortic valve, it gives INR 2 to 3, increasing to 2.5 to 3.5 with thromboembolic risk factors, plus aspirin 75 to 325 mg daily (p1161). Current practice (not the book): ACC/AHA considers VKA to a target INR of 2.5 for 3–6 months reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. With a mechanical valve on VKA, low-dose aspirin (75–100 mg/day) is added only for a separate indication such as symptomatic atherosclerotic disease, and only at low bleeding risk. ACC/AHA 2020 · ESC/EACTS 2025.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-13"
@@ -12427,7 +12427,7 @@
   {
     "id": "ch0-study-15",
     "chapter": "law",
-    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה?",
+    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024)?",
     "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ' 134).",
     "questionIds": [],
     "recallKeys": [
@@ -17296,7 +17296,7 @@
     "id": "ch23-study-12",
     "chapter": "23",
     "front": "Which organ function guides acamprosate dosing?",
-    "back": "Renal function. The medicine supports maintenance after abstinence, and three-times-daily dosing may challenge adherence (p324–325).",
+    "back": "Renal function: 666 mg three times daily, reduced to 333 mg three times daily at a creatinine clearance of 30–50 mL/min and avoided below 30 mL/min in Table 23-4 (the current label contraindicates 30 mL/min or less). The medicine supports maintenance after abstinence, and three-times-daily dosing may challenge adherence (p324–325).",
     "questionIds": [],
     "recallKeys": [
       "23s:12"
