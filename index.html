@@ -746,7 +746,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v520</small>
+  <small id="settingsVersion">Version v521</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -811,6 +811,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 
 <script defer src="js/marked.min.js"></script>
 <script defer src="js/chapter-content.js"></script>
+<script defer src="js/private-bank.js"></script>
 <script defer src="js/question-data.js"></script>
 <script defer src="js/exam-evidence.js"></script>
 <script defer src="js/reader-sections.js"></script>
@@ -1523,8 +1524,10 @@ offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span
 settingsPage.insertBefore(offlineGroup,settingsParts.get('whatsNew'));
 // Private question packs live on a page of their own (private-pack.html) and in their own database; nothing here reads them.
 const privatePackGroup=document.createElement('section');privatePackGroup.className='settings-appearance';privatePackGroup.setAttribute('aria-labelledby','privatePackHeading');
-privatePackGroup.innerHTML='<h2 id="privatePackHeading">'+HazzardIcon('lock')+'<span>Private question packs</span>'+HazzardTip('tipPrivatePacks','About private question packs','Import a question pack file you hold for personal study. Its questions stay in this browser on this phone: never uploaded, synced, saved in notebook backups or counted in the question bank.')+'</h2><div class="card-actions"><a class="card-link" href="private-pack.html" aria-label="Import, practise or remove private question packs">'+HazzardIcon('upload')+'<span>Open</span></a></div>';
+privatePackGroup.innerHTML='<h2 id="privatePackHeading">'+HazzardIcon('lock')+'<span>Private question packs</span>'+HazzardTip('tipPrivatePacks','About private question packs','Import a pack file you hold for personal study. It stays in this browser on this phone: never uploaded, synced or saved in notebook backups. Its questions join the question bank as practice items and its notes appear at the end of their chapter\u2019s Summary, on this phone only.')+'</h2><p class="meta" id="privatePackSummary" hidden></p><div class="card-actions"><a class="card-link" href="private-pack.html" aria-label="Import, practise or remove private question packs">'+HazzardIcon('upload')+'<span>Open</span></a></div>';
 settingsPage.insertBefore(privatePackGroup,settingsParts.get('whatsNew'));
+// This device's imported packs, if any: questions in the bank and chapters with Study notes.
+window.HazzardPrivateBank?.summary().then(s=>{const line=$('#privatePackSummary');if(!line||!(s.questions||s.noteChapters))return;line.textContent=[s.questions?s.questions.toLocaleString('en-GB')+' questions in the bank':'',s.noteChapters?'Ham\u2019s notes in '+s.noteChapters+' chapters':''].filter(Boolean).join(' \u00b7 ');line.hidden=false;}).catch(()=>{});
 settingsParts.set('diagnostics',$('#readerDebug'));
 settingsPage.append($('#readerDebug'));
 for(const name of ['diagnostics','whatsNew']){
@@ -2988,10 +2991,11 @@ function notebookQuestionBlock(record,group,onCountChange=()=>{}){
   const block=notebookElement('li','nb-question'),row=notebookElement('div','nb-question-row'),link=notebookElement('a','nb-question-open');
   block.dataset.notebookQuestion=id;block.dataset.notebookSaved=String(record.saved);link.href=HazzardEvidence.questionURL(id);
   const label=q?.kind==='past'&&q.t?HazzardEvidence.sittingLabel(q.t)+(q.examNumber?' · Q'+q.examNumber:''):'Practice';
-  const stemSnippet=String(q?.q||'').replace(/\s+/g,' ').trim().slice(0,36);
+  const stemText=String((q?.q&&window.HazzardPrivateBank?HazzardPrivateBank.plain(q.q):q?.q)||'');
+  const stemSnippet=stemText.replace(/\s+/g,' ').trim().slice(0,36);
   const questionContext=label==='Practice'&&stemSnippet?'Practice — '+stemSnippet:label;
   link.append(notebookElement('small','nb-source',label));
-  const stem=notebookElement('span','nb-stem',q?.q||'Open question');stem.dir='auto';link.append(stem);
+  const stem=notebookElement('span','nb-stem',stemText||'Open question');stem.dir='auto';link.append(stem);
   link.onclick=()=>rememberNotebookRow(block,group,id,'question');
   row.append(link);
   if(record.saved||notebookRemovedSavedQuestions.has(id)){
@@ -3520,9 +3524,10 @@ function bankSearchIndex(){
     const rows=[];let slice=performance.now();
     for(const item of catalog){
       if(item.retired)continue;
-      const choices=options[item.id];
+      // An imported (private pack) question has no row in search-options.json: its own options, decoded, stand in.
+      const choices=item.privatePack&&window.HazzardPrivateBank?item.o.map(HazzardPrivateBank.plain):options[item.id];
       if(!Array.isArray(choices)||choices.length!==item.o.length)throw Error('Question search options unavailable');
-      rows.push({item,text:HazzardQuestionSearch.normalize([item.id,item.q,...choices].join(' '))});
+      rows.push({item,text:HazzardQuestionSearch.normalize([item.id,window.HazzardPrivateBank?HazzardPrivateBank.plain(item.q):item.q,...choices].join(' '))});
       if(performance.now()-slice>12){await yieldToReader();slice=performance.now();}
     }
     return rows;
@@ -3674,7 +3679,7 @@ async function searchChapters(){
       for(const {item} of batch){
       const li=document.createElement('li'),link=document.createElement('button'),label=document.createElement('strong'),snippet=document.createElement('small');
       link.type='button';link.onclick=()=>router.go(HazzardEvidence.questionURL(item.id));
-      label.textContent=item.kind==='past'?HazzardEvidence.label({sitting:item.t,number:item.examNumber}):'Practice';snippet.dir='auto';snippet.textContent=item.q;link.append(label,snippet);
+      label.textContent=item.kind==='past'?HazzardEvidence.label({sitting:item.t,number:item.examNumber}):'Practice';snippet.dir='auto';snippet.textContent=window.HazzardPrivateBank?HazzardPrivateBank.plain(item.q):item.q;link.append(label,snippet);
       if(HazzardMCQ.excluded(item.id)){const note=document.createElement('small');note.textContent=HazzardMCQ.EXCLUDED_NOTE;link.append(note);}
       li.append(link);$('#bankSearchResults').append(li);
       }
@@ -6470,7 +6475,7 @@ function confirmFailedNotes(send,ids){
     for(const q of rows){
       const link=links.get(q.id);if(!link)continue;
       if(q.examNumber)link.textContent='Q'+q.examNumber+' · '+HazzardEvidence.sittingLabel(q.t);
-      else if(q.q){const stem=q.q.replace(/\s+/g,' ').trim();link.textContent=stem.length>60?stem.slice(0,60)+'…':stem;}
+      else if(q.q){const stem=String(window.HazzardPrivateBank?HazzardPrivateBank.plain(q.q):q.q).replace(/\s+/g,' ').trim();link.textContent=stem.length>60?stem.slice(0,60)+'…':stem;}
     }
   }).catch(()=>{});
 }
@@ -7986,7 +7991,8 @@ async function loadArticle(id,force=false,isCurrent=null){
           }
         }
         const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(cid));
-        if(chEntry)HazzardChapterContent.presentChapter(copy,cid,chEntry.title);
+        if(chEntry)HazzardChapterContent.presentChapter(copy,cid,chEntry.title,{hamsNotes:chEntry.hamsNotes===true});
+        if(/^\d+s$/.test(cid))window.HazzardPrivateBank?.decorateStudy(copy,cid);
         disableTextDrag(copy);
       }else if(id==='drugs'){await HazzardDrugs.mount(copy);if(stale())return;}
     }

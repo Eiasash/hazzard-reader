@@ -190,3 +190,28 @@ The follow-up question can be concrete. Ask whether the person can now finish ge
 **15. What can change an end-of-life decision after treatment begins?**
 
 <details><summary>Answer</summary>A patient may revise priorities once the benefits or burdens are experienced. Revisit the plan and ask which outcomes matter now. (p1075)</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>First- and second-line drugs by symptom</strong></p>
+<ul>
+<li>First-line → second-line agents in serious illness: <strong>Nausea/vomiting</strong>: promethazine, prochlorperazine, ondansetron → benzodiazepines, typical antipsychotics; <strong>Dyspnea</strong> and <strong>cough</strong>: moderate-potency opioids → high-potency opioids; <strong>Delirium</strong>: trazodone → typical and atypical antipsychotics; <strong>Fear/anxiety</strong>: lorazepam, SSRIs → atypical antipsychotics. <span class="hams-cite">(Ham's p. 129)</span></li>
+<li>Continued: <strong>Itching</strong>: antihistamines → steroids; <strong>Anorexia</strong>: mirtazapine → steroids; <strong>Fatigue</strong>: methylphenidate → steroids; <strong>Hiccups</strong>: chlorpromazine, metoclopramide → typical antipsychotics. Always add nonpharmacologic measures and treat the underlying cause. <span class="hams-cite">(Ham's p. 129)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nausea</strong></p>
+<ul>
+<li>Target the mechanism: the three areas are the <strong>chemoreceptor trigger zone</strong>, the <strong>vomiting center</strong> and the <strong>GI tract</strong>. Anticholinergics such as <strong>scopolamine</strong> act on the vestibular system and vomiting center but need caution in older adults; serotonin antagonists (ondansetron, granisetron) suit chemotherapy-induced nausea and are <strong>not typically sedating</strong>. <span class="hams-cite">(Ham's p. 130)</span></li>
+<li>Other antiemetic mechanisms: <strong>steroids</strong> reduce edema in the bowel wall and brain; <strong>octreotide</strong> reduces GI secretions; benzodiazepines and antipsychotics reduce stimulation of the vomiting center. <span class="hams-cite">(Ham's p. 130)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression in serious illness</strong></p>
+<ul>
+<li>In serious illness, insomnia, weight loss, anorexia and fatigue do not reliably indicate depression; simply asking about the patient's mood or spirits is often the best screen. SSRIs need <strong>4 to 6 weeks</strong>; when life expectancy is short, <strong>methylphenidate</strong> can help <strong>within days</strong>, with more adverse effects. <span class="hams-cite">(Ham's p. 130)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dyspnea</strong></p>
+<ul>
+<li>For dyspnea in an opioid-naive patient, low-dose oral <strong>morphine 2–4 mg</strong> often works well; benzodiazepines ease the anxiety that comes with breathlessness. Watch both for oversedation and apnea. Simple measures: cooler room, repositioning, humidified air, a bedside fan. <span class="hams-cite">(Ham's p. 131)</span></li>
+<li>Differs from Hazzard p. 1074: Ham's lists <strong>supplemental oxygen</strong> among low-risk, often helpful measures for dyspnea regardless of cause; Hazzard reports <strong>no difference</strong> in dyspnea relief between nasal oxygen and nasal air when patients were <strong>not hypoxic</strong>. <span class="hams-cite">(Ham's p. 131)</span></li>
+</ul>
+</div>

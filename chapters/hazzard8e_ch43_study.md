@@ -252,3 +252,36 @@ Tested: [December 2021 Q61](?chapter=bank&q=mcq-7a1406b4b7eebfa0139f33f4)
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ff953c4f5cde2966a8ac98cc"><span>September 2024 Q1</span> Removing home hazards</a> <a class="study-source-link" href="?chapter=43#p639" aria-label="exam reference, p639">p639</a></p>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch27">Ham's chapter 27: Gait, Balance, and Falls</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Burden and screening</strong></p>
+<ul>
+<li>About <strong>25%</strong> of older adults fall each year and a third report mobility problems; injurious falls such as hip fracture carry mortality up to <strong>20%–25%</strong>. Pain, mainly arthritic, is the commonest cause of reduced mobility and abnormal gait. <span class="hams-cite">(Ham's p. 269)</span></li>
+<li>Screen yearly (and after any fall) with three questions: a fall in the last year, worry about falling, feeling unsteady standing or walking; a yes to any one means at risk (CDC STEADI algorithm). Reassess at-risk patients in <strong>30–90 days</strong>. <span class="hams-cite">(Ham's p. 269–275)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>History and examination</strong></p>
+<ul>
+<li>Clues from the history: a fall just after standing points to orthostatic hypotension; night falls to urinary urgency, neuropathy or poor lighting; syncope or presyncope to arrhythmia, autonomic failure or seizure; new unsteadiness or cognitive change to subdural hematoma or normal-pressure hydrocephalus. Metformin can cause neuropathy through B-12 deficiency. <span class="hams-cite">(Ham's p. 270)</span></li>
+<li>Take orthostatic blood pressure in every patient who falls, even without symptoms, and do a brief cognitive test even when no change is reported. <span class="hams-cite">(Ham's p. 270)</span></li>
+<li>High fall risk: Timed Up and Go (stand, walk <strong>10 feet</strong>, turn, return) taking more than <strong>12 s</strong>, or usual gait speed below <strong>0.6 m/s</strong> over <strong>4 m</strong>. <span class="hams-cite">(Ham's p. 272)</span></li>
+<li>Balance tests: sway only with eyes closed on Romberg = proprioceptive or vestibular deficit; abnormal tandem gait occurs in cerebellar disease but also parkinsonism, vestibular disorders and neuropathy; several backward steps or a fall on the pull test (shoulders pulled back, catcher behind) = parkinsonian postural instability. Leg spasticity with bladder, bowel or arm signs suggests cervical myelopathy. <span class="hams-cite">(Ham's p. 272)</span></li>
+<li>Gait patterns: wide-based, cautious, "magnetic" gait with toes out = frontal disorder, NPH, cerebrovascular disease or B-12 deficiency; steppage = foot drop; Trendelenburg = weak contralateral hip abductor; circumduction = spastic knee extensors from a CNS lesion; antalgic = painful limb. NPH often lacks the full triad, gait change being the commonest feature. <span class="hams-cite">(Ham's p. 271–273)</span></li>
+<li>Open-heeled footwear (flip-flops, backless slippers) and worn soles raise fall risk; recommend well-fitting laced or Velcro shoes with good grip. <span class="hams-cite">(Ham's p. 272)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interventions</strong></p>
+<ul>
+<li>Orthostatic hypotension: compression stockings, stop or switch causative drugs, small frequent meals for postprandial drops; fludrocortisone (hypokalemia, edema, heart failure), midodrine (urinary retention in men) and droxidopa (few effects besides supine hypertension). None of these has been shown to reduce falls. <span class="hams-cite">(Ham's p. 273)</span></li>
+<li>Walking aids: handles at wrist-crease height; a front-wheeled walker is the usual choice; four-wheeled walkers (seat, oxygen carriage) suit weakness or fatigue but roll easily and their brakes defeat many people with dementia or marked instability. <span class="hams-cite">(Ham's p. 273)</span></li>
+<li>Drugs: deprescribe first (benzodiazepines most strongly linked; also antidepressants, anticonvulsants, sleep aids, anticholinergics, old OTC antihistamines). For arthritic pain, opioids and tramadol add little over non-opioids or placebo. <span class="hams-cite">(Ham's p. 274)</span></li>
+<li>Refer to ophthalmology for corrected acuity worse than <strong>20/40</strong>; cataract surgery lowers fall risk, while bifocals can raise it. In facilities, prompted toileting every <strong>2–3 hours</strong> by day is recommended. <span class="hams-cite">(Ham's p. 274)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Guidelines and settings</strong></p>
+<ul>
+<li>USPSTF: exercise for community-dwelling older adults at raised fall risk and multifactorial intervention in selected patients. Do not give vitamin D to prevent falls in community-dwelling older adults (negative RCTs); it does reduce falls in nursing-home residents and in deficiency. A recent outpatient multifactorial trial did not reduce fall injuries. <span class="hams-cite">(Ham's p. 275–276)</span></li>
+<li>In hospital, a Cochrane review found no proven benefit from bed alarms, medication review or physiotherapy; the most promising approach is multifactorial targeted intervention, and delirium-prevention programs and geriatric units also lower falls. Bed rest or mobility restriction causes lasting loss of mobility and needs clear justification. <span class="hams-cite">(Ham's p. 276)</span></li>
+<li>Post-fall protocol (one example): check glucose, sitting and standing BP; neurologic checks hourly <strong>×4</strong>, then every <strong>4 h</strong> for <strong>24 h</strong>; CT head if on anticoagulant, antiplatelet or NSAID or with new confusion, lethargy, vomiting or headache. <span class="hams-cite">(Ham's p. 276)</span></li>
+</ul>
+</div>

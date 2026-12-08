@@ -6,7 +6,8 @@
       "file": "hazzard8e_ch46_pressure_injuries.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/46.json",
-      "textLayout": "data/chapter-layout/46.json"
+      "textLayout": "data/chapter-layout/46.json",
+      "hamsNotes": true
     },
     {
       "number": "47",
@@ -14,7 +15,8 @@
       "file": "hazzard8e_ch47_incontinence.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/47.json",
-      "textLayout": "data/chapter-layout/47.json"
+      "textLayout": "data/chapter-layout/47.json",
+      "hamsNotes": true
     },
     {
       "number": "58",
@@ -22,7 +24,8 @@
       "file": "hazzard8e_ch58_delirium.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/58.json",
-      "textLayout": "data/chapter-layout/58.json"
+      "textLayout": "data/chapter-layout/58.json",
+      "hamsNotes": true
     },
     {
       "number": "60",
@@ -30,7 +33,8 @@
       "file": "hazzard8e_ch60_bpsd_psychoactive.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/60.json",
-      "textLayout": "data/chapter-layout/60.json"
+      "textLayout": "data/chapter-layout/60.json",
+      "hamsNotes": true
     },
     {
       "number": "61",
@@ -38,7 +42,8 @@
       "file": "hazzard8e_ch61_parkinson.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/61.json",
-      "textLayout": "data/chapter-layout/61.json"
+      "textLayout": "data/chapter-layout/61.json",
+      "hamsNotes": true
     },
     {
       "number": "99",
@@ -46,7 +51,8 @@
       "file": "hazzard8e_ch99_diabetes.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/99.json",
-      "textLayout": "data/chapter-layout/99.json"
+      "textLayout": "data/chapter-layout/99.json",
+      "hamsNotes": true
     },
     {
       "number": "42",
@@ -54,7 +60,8 @@
       "file": "hazzard8e_ch42_frailty.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Concept, phenotype and deficit-accumulation models, biology and management",
-      "markUnits": "data/mark-units/42.json"
+      "markUnits": "data/mark-units/42.json",
+      "hamsNotes": true
     },
     {
       "number": "43",
@@ -62,7 +69,8 @@
       "file": "hazzard8e_ch43_falls.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Risk factors, assessment and prevention strategies",
-      "markUnits": "data/mark-units/43.json"
+      "markUnits": "data/mark-units/43.json",
+      "hamsNotes": true
     },
     {
       "number": "44",
@@ -70,7 +78,8 @@
       "file": "hazzard8e_ch44_sleep_disorders.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Sleep-disordered breathing, RLS/PLMD, RBD, insomnia and circadian disorders",
-      "markUnits": "data/mark-units/44.json"
+      "markUnits": "data/mark-units/44.json",
+      "hamsNotes": true
     },
     {
       "number": "55",
@@ -78,7 +87,8 @@
       "file": "hazzard8e_ch55_rehabilitation.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Function, exercise and condition-specific rehabilitation",
-      "markUnits": "data/mark-units/55.json"
+      "markUnits": "data/mark-units/55.json",
+      "hamsNotes": true
     },
     {
       "number": "59",
@@ -86,7 +96,8 @@
       "file": "hazzard8e_ch59_dementia_including_alzheimer_disease.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Diagnostic criteria, evaluation, biomarkers and management",
-      "markUnits": "data/mark-units/59.json"
+      "markUnits": "data/mark-units/59.json",
+      "hamsNotes": true
     },
     {
       "number": "63",
@@ -102,7 +113,8 @@
       "file": "hazzard8e_ch87_constipation.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Pathophysiology, evaluation and laxative/nonpharmacologic management",
-      "markUnits": "data/mark-units/87.json"
+      "markUnits": "data/mark-units/87.json",
+      "hamsNotes": true
     },
     {
       "number": "42s",
@@ -239,7 +251,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Evaluation and management of syncope and dizziness in older adults",
       "markUnits": "data/mark-units/45.json",
-      "textLayout": "data/chapter-layout/45.json"
+      "textLayout": "data/chapter-layout/45.json",
+      "hamsNotes": true
     },
     {
       "number": "51",
@@ -247,7 +260,8 @@
       "file": "hazzard8e_ch51_osteoporosis.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Screening, diagnosis and pharmacologic management",
-      "markUnits": "data/mark-units/51.json"
+      "markUnits": "data/mark-units/51.json",
+      "hamsNotes": true
     },
     {
       "number": "52",
@@ -255,7 +269,8 @@
       "file": "hazzard8e_ch52_osteoarthritis.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Pathophysiology, diagnosis and management",
-      "markUnits": "data/mark-units/52.json"
+      "markUnits": "data/mark-units/52.json",
+      "hamsNotes": true
     },
     {
       "number": "57",
@@ -270,7 +285,8 @@
       "file": "hazzard8e_ch68_pain_management.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Assessment and pharmacologic/nonpharmacologic management",
-      "markUnits": "data/mark-units/68.json"
+      "markUnits": "data/mark-units/68.json",
+      "hamsNotes": true
     },
     {
       "number": "81",
@@ -279,7 +295,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Diagnosis, staging and management in older adults",
       "markUnits": "data/mark-units/81.json",
-      "textLayout": "data/chapter-layout/81.json"
+      "textLayout": "data/chapter-layout/81.json",
+      "hamsNotes": true
     },
     {
       "number": "97",
@@ -295,14 +312,16 @@
       "file": "hazzard8e_ch98_thyroid_diseases.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Hypothyroidism, hyperthyroidism and subclinical disease in older adults",
-      "markUnits": "data/mark-units/98.json"
+      "markUnits": "data/mark-units/98.json",
+      "hamsNotes": true
     },
     {
       "number": "101",
       "title": "Rheumatoid Arthritis and Other Autoimmune Diseases",
       "file": "hazzard8e_ch101_ra_autoimmune.md",
       "kind": "chapter",
-      "description": "Lane-reviewed 25 Sep. RA and other autoimmune disease in older adults"
+      "description": "Lane-reviewed 25 Sep. RA and other autoimmune disease in older adults",
+      "hamsNotes": true
     },
     {
       "number": "102",
@@ -319,7 +338,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Infection presentation and antimicrobial selection in older adults",
       "markUnits": "data/mark-units/104.json",
-      "textLayout": "data/chapter-layout/104.json"
+      "textLayout": "data/chapter-layout/104.json",
+      "hamsNotes": true
     },
     {
       "number": "105",
@@ -327,7 +347,8 @@
       "file": "hazzard8e_ch105_pneumonia_tb.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Presentation, diagnosis and management",
-      "markUnits": "data/mark-units/105.json"
+      "markUnits": "data/mark-units/105.json",
+      "hamsNotes": true
     },
     {
       "number": "108",
@@ -335,7 +356,8 @@
       "file": "hazzard8e_ch108_influenza_covid_respiratory_viruses.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Presentation, prevention and management in older adults",
-      "markUnits": "data/mark-units/108.json"
+      "markUnits": "data/mark-units/108.json",
+      "hamsNotes": true
     },
     {
       "number": "45s",
@@ -462,7 +484,8 @@
       "file": "hazzard8e_ch65_major_depression.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Diagnosis and management of major depression in older adults",
-      "markUnits": "data/mark-units/65.json"
+      "markUnits": "data/mark-units/65.json",
+      "hamsNotes": true
     },
     {
       "number": "75",
@@ -477,7 +500,8 @@
       "file": "hazzard8e_ch76_heart_failure.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. HFrEF/HFpEF diagnosis and management in older adults",
-      "markUnits": "data/mark-units/76.json"
+      "markUnits": "data/mark-units/76.json",
+      "hamsNotes": true
     },
     {
       "number": "77",
@@ -485,7 +509,8 @@
       "file": "hazzard8e_ch77_cardiac_arrhythmias.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Arrhythmia diagnosis and management in older adults",
-      "markUnits": "data/mark-units/77.json"
+      "markUnits": "data/mark-units/77.json",
+      "hamsNotes": true
     },
     {
       "number": "83",
@@ -493,14 +518,16 @@
       "file": "hazzard8e_ch83_kidney_diseases.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. CKD and kidney disease in older adults",
-      "markUnits": "data/mark-units/83.json"
+      "markUnits": "data/mark-units/83.json",
+      "hamsNotes": true
     },
     {
       "number": "88",
       "title": "Cancer and Aging: General Principles",
       "file": "hazzard8e_ch88_cancer_and_aging_general_principles.md",
       "kind": "chapter",
-      "description": "Lane-reviewed 25 Sep. General principles of cancer and aging"
+      "description": "Lane-reviewed 25 Sep. General principles of cancer and aging",
+      "hamsNotes": true
     },
     {
       "number": "65s",
@@ -813,7 +840,8 @@
       "file": "hazzard8e_ch82_aging_of_the_kidney.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Structural and functional renal aging, GFR estimation, CKD staging, potassium disorders and management",
-      "markUnits": "data/mark-units/82.json"
+      "markUnits": "data/mark-units/82.json",
+      "hamsNotes": true
     },
     {
       "number": "27",
@@ -821,7 +849,8 @@
       "file": "hazzard8e_ch27_perioperative_care_evaluation_and_management.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Preoperative risk assessment, organ-system vulnerabilities, interdisciplinary planning and postoperative management",
-      "markUnits": "data/mark-units/27.json"
+      "markUnits": "data/mark-units/27.json",
+      "hamsNotes": true
     },
     {
       "number": "53",
@@ -838,7 +867,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Age-friendly emergency care, screening for delirium, dementia, abuse, falls and vulnerability, medication safety and care models",
       "markUnits": "data/mark-units/15.json",
-      "textLayout": "data/chapter-layout/15.json"
+      "textLayout": "data/chapter-layout/15.json",
+      "hamsNotes": true
     },
     {
       "number": "73",
@@ -871,7 +901,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Palliative care principles, hospice, dementia/frailty/multimorbidity, inclusive care, prognostication, ACP, and spiritual care (pp. 1045–1054).",
       "markUnits": "data/mark-units/67.json",
-      "textLayout": "data/chapter-layout/67.json"
+      "textLayout": "data/chapter-layout/67.json",
+      "hamsNotes": true
     },
     {
       "number": "106",
@@ -879,7 +910,8 @@
       "file": "hazzard8e_ch106_urinary_tract_infections.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Asymptomatic bacteriuria, cystitis, complicated UTI, CAUTI, PALTC criteria and stewardship",
-      "markUnits": "data/mark-units/106.json"
+      "markUnits": "data/mark-units/106.json",
+      "hamsNotes": true
     },
     {
       "number": "80",
@@ -887,7 +919,8 @@
       "file": "hazzard8e_ch80_respiratory_system_and_selected_pulmonary_disorders.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Cellular and mechanical lung aging, pulmonary function testing, IPF, COVID-19 and preventive pulmonary care",
-      "markUnits": "data/mark-units/80.json"
+      "markUnits": "data/mark-units/80.json",
+      "hamsNotes": true
     },
     {
       "number": "80s",
@@ -904,7 +937,8 @@
       "file": "hazzard8e_ch96_coagulation_disorders.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Cleaned 7 OCR hyphen/spacing artifacts across pp. 1510–1519, visually verified all 16 Read/Study crops, resolved all 8 image-only Study table checks, reworded 6 practice questions for form/rationale defects, and added 4 Memory aids.",
-      "markUnits": "data/mark-units/96.json"
+      "markUnits": "data/mark-units/96.json",
+      "hamsNotes": true
     },
     {
       "number": "50",
@@ -920,7 +954,8 @@
       "file": "hazzard8e_ch22_medication_prescribing_and_de_prescribing.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Pharmacokinetics, Beers/STOPP/START, prescribing cascades, underuse, reconciliation and deprescribing (DRUGS)",
-      "markUnits": "data/mark-units/22.json"
+      "markUnits": "data/mark-units/22.json",
+      "hamsNotes": true
     },
     {
       "number": "9",
@@ -944,7 +979,8 @@
       "file": "hazzard8e_ch93_skin_cancer.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/93.json"
+      "markUnits": "data/mark-units/93.json",
+      "hamsNotes": true
     },
     {
       "number": "93s",
@@ -961,7 +997,8 @@
       "file": "hazzard8e_ch107_other_viruses_human_immunodeficiency_virus_infection_and_herpes_zoster.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. HIV in older adults and herpes zoster diagnosis, antivirals and recombinant vaccine",
-      "markUnits": "data/mark-units/107.json"
+      "markUnits": "data/mark-units/107.json",
+      "hamsNotes": true
     },
     {
       "number": "74",
@@ -969,7 +1006,8 @@
       "file": "hazzard8e_ch74_coronary_heart_disease_and_dyslipidemia.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. CHD epidemiology and presentation, MI definitions, stress-test selection, antiplatelet and lipid therapy, revascularization and special considerations in older adults",
-      "markUnits": "data/mark-units/74.json"
+      "markUnits": "data/mark-units/74.json",
+      "hamsNotes": true
     },
     {
       "number": "89",
@@ -985,7 +1023,8 @@
       "file": "hazzard8e_ch8_principles_of_geriatric_assessment.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Office geriatric screens, falls and gait tests, cognition and mood screens, frailty instruments and comprehensive geriatric assessment evidence",
-      "markUnits": "data/mark-units/8.json"
+      "markUnits": "data/mark-units/8.json",
+      "hamsNotes": true
     },
     {
       "number": "103",
@@ -1001,7 +1040,8 @@
       "file": "hazzard8e_ch78_peripheral_vascular_disease.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. PAD, carotid stenosis, AAA surveillance and repair, and chronic venous insufficiency",
-      "markUnits": "data/mark-units/78.json"
+      "markUnits": "data/mark-units/78.json",
+      "hamsNotes": true
     },
     {
       "number": "78s",
@@ -1018,7 +1058,8 @@
       "file": "hazzard8e_ch84_aging_of_the_gastrointestinal_system_and_selected_lower_gi_disorders.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/84.json"
+      "markUnits": "data/mark-units/84.json",
+      "hamsNotes": true
     },
     {
       "number": "84s",
@@ -1035,7 +1076,8 @@
       "file": "hazzard8e_ch30_nutrition_disorders_obesity_and_enteral_parenteral_alimentation.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Body composition, obesity, micronutrient/B12 care, PEM assessment, oral support, and enteral/parenteral nutrition (pp. 405–436; 24 crops verified).",
-      "markUnits": "data/mark-units/30.json"
+      "markUnits": "data/mark-units/30.json",
+      "hamsNotes": true
     },
     {
       "number": "30s",
@@ -1069,7 +1111,8 @@
       "file": "hazzard8e_ch11_prevention_and_screening.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Life expectancy and time-to-benefit, cancer screening, chronic-condition treatment and immunizations",
-      "markUnits": "data/mark-units/11.json"
+      "markUnits": "data/mark-units/11.json",
+      "hamsNotes": true
     },
     {
       "number": "11s",
@@ -1086,7 +1129,8 @@
       "file": "hazzard8e_ch69_management_of_common_nonpain_symptoms.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Symptom burden, symptom assessment tools, fatigue and dyspnea evaluation and management, and symptom management in multimorbidity",
-      "markUnits": "data/mark-units/69.json"
+      "markUnits": "data/mark-units/69.json",
+      "hamsNotes": true
     },
     {
       "number": "69s",
@@ -1103,7 +1147,8 @@
       "file": "hazzard8e_ch31_disorders_of_swallowing.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/31.json"
+      "markUnits": "data/mark-units/31.json",
+      "hamsNotes": true
     },
     {
       "number": "16",
@@ -1111,7 +1156,8 @@
       "file": "hazzard8e_ch16_institutional_long_term_and_post_acute_care.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/16.json"
+      "markUnits": "data/mark-units/16.json",
+      "hamsNotes": true
     },
     {
       "number": "85",
@@ -1119,7 +1165,8 @@
       "file": "hazzard8e_ch85_upper_gastrointestinal_disorders.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. GERD, PPI safety and deprescribing, peptic ulcer and H pylori, upper GI bleeding and autoimmune atrophic gastritis",
-      "markUnits": "data/mark-units/85.json"
+      "markUnits": "data/mark-units/85.json",
+      "hamsNotes": true
     },
     {
       "number": "34",
@@ -1145,7 +1192,8 @@
       "file": "hazzard8e_ch38_benign_prostate_disorders.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/38.json"
+      "markUnits": "data/mark-units/38.json",
+      "hamsNotes": true
     },
     {
       "number": "38s",
@@ -1162,7 +1210,8 @@
       "file": "hazzard8e_ch62_cerebrovascular_disease.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/62.json"
+      "markUnits": "data/mark-units/62.json",
+      "hamsNotes": true
     },
     {
       "number": "62s",
@@ -1197,7 +1246,8 @@
       "file": "hazzard8e_ch70_palliative_care_across_care_settings.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/70.json"
+      "markUnits": "data/mark-units/70.json",
+      "hamsNotes": true
     },
     {
       "number": "70s",
@@ -1215,7 +1265,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. CASES, moral distress, SPIKES disclosure, surrogate decisions, palliative sedation/VSED/PAD, driving/firearms, LTC sexual consent, and triage.",
       "markUnits": "data/mark-units/72.json",
-      "textLayout": "data/chapter-layout/72.json"
+      "textLayout": "data/chapter-layout/72.json",
+      "hamsNotes": true
     },
     {
       "number": "72s",
@@ -1234,7 +1285,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. BP categories, measurement, targets, lifestyle and antihypertensive classes in older adults",
       "markUnits": "data/mark-units/79.json",
-      "textLayout": "data/chapter-layout/79.json"
+      "textLayout": "data/chapter-layout/79.json",
+      "hamsNotes": true
     },
     {
       "number": "79s",
@@ -1251,7 +1303,8 @@
       "file": "hazzard8e_ch94_aging_of_the_hematopoietic_system_and_anemia.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Hematopoietic stem cell aging, clonal hematopoiesis, marrow niches, inflammaging, and anemia causes, work-up, iron and transfusion",
-      "markUnits": "data/mark-units/94.json"
+      "markUnits": "data/mark-units/94.json",
+      "hamsNotes": true
     },
     {
       "number": "94s",
@@ -1268,7 +1321,8 @@
       "file": "hazzard8e_ch100_myopathies_polymyalgia_rheumatica_and_giant_cell_arteritis.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Myopathies, polymyalgia rheumatica, and giant cell arteritis: all 18 printed pages (pp. 1589–1606) and all 6 crops verified; 9 dropped OCR line-break hyphens fixed in Read, 5 accuracy/citation refinements on Study, 5 practice items audited (1 reworded), and 4 Memory aids added.",
-      "markUnits": "data/mark-units/100.json"
+      "markUnits": "data/mark-units/100.json",
+      "hamsNotes": true
     },
     {
       "number": "100s",
@@ -1285,7 +1339,8 @@
       "file": "hazzard8e_ch86_hepatic_pancreatic_and_biliary_diseases.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/86.json"
+      "markUnits": "data/mark-units/86.json",
+      "hamsNotes": true
     },
     {
       "number": "86s",
@@ -1319,7 +1374,8 @@
       "file": "hazzard8e_ch66_general_topics_in_geriatric_psychiatry.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/66.json"
+      "markUnits": "data/mark-units/66.json",
+      "hamsNotes": true
     },
     {
       "number": "66s",
@@ -1337,7 +1393,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Definitions, prevalence, risk factors, theories, injury patterns and EASI screening, safety planning, capacity and institutional mistreatment",
       "markUnits": "data/mark-units/48.json",
-      "textLayout": "data/chapter-layout/48.json"
+      "textLayout": "data/chapter-layout/48.json",
+      "hamsNotes": true
     },
     {
       "number": "48s",
@@ -1390,7 +1447,8 @@
       "file": "hazzard8e_ch23_substance_use_and_disorders.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/23.json"
+      "markUnits": "data/mark-units/23.json",
+      "hamsNotes": true
     },
     {
       "number": "23s",
@@ -1425,7 +1483,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Regulation, malpractice elements, informed consent, capacity, advance directives and confidentiality",
       "markUnits": "data/mark-units/26.json",
-      "textLayout": "data/chapter-layout/26.json"
+      "textLayout": "data/chapter-layout/26.json",
+      "hamsNotes": true
     },
     {
       "number": "26s",
@@ -1486,7 +1545,8 @@
       "title": "Low Vision: Assessment and Rehabilitation",
       "file": "hazzard8e_ch33_low_vision_assessment_and_rehabilitation.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/33.json"
+      "markUnits": "data/mark-units/33.json",
+      "hamsNotes": true
     },
     {
       "number": "33s",
@@ -1501,7 +1561,8 @@
       "title": "Sexuality, Sexual Function, and the Aging Woman",
       "file": "hazzard8e_ch35_sexuality_sexual_function_and_the_aging_woman.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/35.json"
+      "markUnits": "data/mark-units/35.json",
+      "hamsNotes": true
     },
     {
       "number": "35s",
@@ -1516,7 +1577,8 @@
       "title": "Sexuality, Sexual Function, and the Aging Man",
       "file": "hazzard8e_ch37_sexuality_sexual_function_and_the_aging_man.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/37.json"
+      "markUnits": "data/mark-units/37.json",
+      "hamsNotes": true
     },
     {
       "number": "37s",
@@ -1624,7 +1686,8 @@
       "title": "Transitions of Care",
       "file": "hazzard8e_ch18_transitions_of_care.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/18.json"
+      "markUnits": "data/mark-units/18.json",
+      "hamsNotes": true
     },
     {
       "number": "18s",
@@ -1655,7 +1718,8 @@
       "file": "hazzard8e_ch17_community_based_long_term_services_and_support_and_home_based_medical_care.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/17.json",
-      "textLayout": "data/chapter-layout/17.json"
+      "textLayout": "data/chapter-layout/17.json",
+      "hamsNotes": true
     },
     {
       "number": "17s",
@@ -1670,7 +1734,8 @@
       "title": "Models of Hospital and Outpatient Care",
       "file": "hazzard8e_ch14_models_of_hospital_and_outpatient_care.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/14.json"
+      "markUnits": "data/mark-units/14.json",
+      "hamsNotes": true
     },
     {
       "number": "14s",

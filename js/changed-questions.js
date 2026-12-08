@@ -187,7 +187,7 @@ window.HazzardChanged = (() => {
             const topic=topics[q.topic]||q.chapterTitle||'General medicine';
             const source=q.kind==='past'?HazzardEvidence.sittingLabel(q.t)+' · Q'+q.examNumber:'Practice'+(q.chapter&&!Number.isNaN(Number(q.chapter))?' · Ch. '+q.chapter:'')+' · Q'+practiceNumber.get(q.id);
             link.textContent=source+' · '+topic;
-            link.title=q.q;
+            link.title=window.HazzardPrivateBank?HazzardPrivateBank.plain(q.q):q.q;
             const script=HazzardMCQ.questionScript({q:link.textContent});link.dir=script.dir;link.lang=script.lang;
             row.append(link);list.append(row);
           }

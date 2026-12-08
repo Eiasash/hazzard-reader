@@ -161,3 +161,33 @@ Eight past-exam questions are linked to this chapter.
 <details class="study-self-check"><summary>What is the mainstay of drug treatment for idiopathic pulmonary fibrosis (IPF), and what does it achieve?</summary>The <strong>antifibrotics nintedanib and pirfenidone</strong>, not chronic steroids or other immunosuppressants; they <strong>slow the progression</strong> of restriction but <strong>do not reverse</strong> existing scarring (<a href="?chapter=80#p1231">p1231</a>).</details>
 
 <details class="study-self-check"><summary>What are the main side effects of antifibrotic drugs for idiopathic pulmonary fibrosis?</summary>Significant <strong>gastrointestinal side effects, including nausea and diarrhea</strong>; discontinuation because of intolerance is <strong>not uncommon</strong> (<a href="?chapter=80#p1231">p1231</a>).</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch55">Ham's chapter 55: Pulmonary Disease</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Symptoms and lung function testing</strong></p>
+<ul>
+<li>About one in four older adults report rhinitis and breathlessness, and more than <strong>30%</strong> cough. A valid spirometry needs at least a <strong>6-second</strong> exhalation; lung function tests take <strong>15 to 30 minutes</strong> and should be repeated at least yearly in chronic lung disease. On a plain film, normal older lungs often look more lucent with flatter diaphragms. <span class="hams-cite">(Ham's p. 601)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Rhinosinusitis</strong></p>
+<ul>
+<li>Rhinosinusitis is acute under <strong>4 weeks</strong>, subacute at <strong>4–12 weeks</strong> and chronic beyond <strong>12 weeks</strong>, with two or more of discharge, blockage, facial pain or pressure, and loss of smell; chronic rhinosinusitis affects <strong>10%</strong> of people. Older patients report more smell loss and less discharge or blockage; <strong>60%</strong> of those with polyps also have asthma. <span class="hams-cite">(Ham's p. 603)</span></li>
+<li>Treatment: analgesia and saline irrigation for viral episodes; decongestant sprays only briefly with hypertension or an enlarged prostate; antibiotics only after more than <strong>7 days</strong> or with worsening. Allergic rhinitis: intranasal steroid with a second-generation antihistamine first line (antihistamines carefully, for anticholinergic effects); leukotriene antagonists not as primary treatment. <span class="hams-cite">(Ham's p. 604)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interstitial lung disease</strong></p>
+<ul>
+<li>Interstitial lung disease is most often diagnosed at <strong>80–84</strong>. In patients aged <strong>70</strong> or more: idiopathic pulmonary fibrosis more than <strong>30%</strong>, connective-tissue disease <strong>25%</strong>, hypersensitivity pneumonitis <strong>15%</strong>. Clubbing appears in <strong>45%–75%</strong> with pulmonary fibrosis but rarely with emphysema, and coexisting COPD can make lung volumes look normal, so image the chest. <span class="hams-cite">(Ham's p. 609)</span></li>
+<li>An acute exacerbation of pulmonary fibrosis (deterioration within <strong>30 days</strong> with new ground-glass change on CT) has no proven treatment and a very poor outlook; involve palliative care. Antifibrotics (nintedanib, pirfenidone) slow decline; refer early to a pulmonologist and, if eligible, a transplant centre. <span class="hams-cite">(Ham's p. 610)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pulmonary embolism</strong></p>
+<ul>
+<li>D-dimer rises with age, so it gives more false positives in older patients; an age-adjusted cut-off helps, though less in inpatients or with cancer or past thrombosis. Wells score: clinical DVT and an alternative diagnosis less likely score <strong>3</strong> each; heart rate over <strong>100</strong>, immobilisation of <strong>3 days</strong> or surgery in <strong>4 weeks</strong>, and past DVT or PE <strong>1.5</strong> each; haemoptysis and cancer <strong>1.0</strong> each; above <strong>6</strong> is high, <strong>2 to 6</strong> moderate, below <strong>2</strong> low. <span class="hams-cite">(Ham's p. 610)</span></li>
+<li>Low-risk pulmonary embolism (PESI class I–II or simplified PESI of zero: normal pressure, no oxygen or analgesia needs, no serious comorbidity or bleeding risk, normal mental status) can be treated at home; a DOAC is preferred to warfarin, with care in kidney disease and at extremes of weight. <span class="hams-cite">(Ham's p. 610)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Lung cancer</strong></p>
+<ul>
+<li>Two-thirds of new lung cancers are diagnosed after <strong>65</strong>, and <strong>80%</strong> of deaths occur at <strong>61</strong> or older; older patients are less often referred, enrolled in trials or treated, and a comprehensive geriatric assessment is advised before deciding. <span class="hams-cite">(Ham's p. 611)</span></li>
+<li>Screening: NLST cut lung cancer mortality by <strong>20%</strong> despite <strong>96%</strong> false-positive nodules. The USPSTF now screens adults aged <strong>50–80</strong> with <strong>20 pack-years</strong> who smoke or quit within <strong>15 years</strong>, without a life-limiting illness. <span class="hams-cite">(Ham's p. 613)</span></li>
+</ul>
+</div>
