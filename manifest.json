@@ -242,7 +242,7 @@
       "kind": "study",
       "description": "Summary + 15-question drill for Chapter 99",
       "markUnits": "data/mark-units/99s.json",
-      "drillCount": 4,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/99s.json"
     },
     {
@@ -563,7 +563,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/76s.json",
-      "textLayout": "data/chapter-layout/76s.json"
+      "textLayout": "data/chapter-layout/76s.json",
+      "drillCount": 15
     },
     {
       "number": "77s",
@@ -802,7 +803,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/22s.json",
-      "textLayout": "data/chapter-layout/22s.json"
+      "textLayout": "data/chapter-layout/22s.json",
+      "drillCount": 15
     },
     {
       "number": "31s",
@@ -1461,7 +1463,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/7s.json",
-      "textLayout": "data/chapter-layout/7s.json"
+      "textLayout": "data/chapter-layout/7s.json",
+      "drillCount": 15
     },
     {
       "number": "23",
@@ -1752,7 +1755,8 @@
       "file": "hazzard8e_ch17_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/17s.json",
-      "textLayout": "data/chapter-layout/17s.json"
+      "textLayout": "data/chapter-layout/17s.json",
+      "drillCount": 15
     },
     {
       "number": "14",
