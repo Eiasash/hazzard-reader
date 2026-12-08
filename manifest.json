@@ -367,7 +367,7 @@
       "kind": "study",
       "description": "Decide whether the episode was loss of consciousness, vertigo or imbalance. Posture, meals, associated symptoms and recovery narrow the cause.",
       "markUnits": "data/mark-units/45s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/45s.json"
     },
     {
@@ -416,7 +416,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/81s.json",
-      "textLayout": "data/chapter-layout/81s.json"
+      "textLayout": "data/chapter-layout/81s.json",
+      "drillCount": 15
     },
     {
       "number": "97s",
@@ -425,7 +426,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/97s.json",
-      "drillCount": 7,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/97s.json"
     },
     {
@@ -455,7 +456,7 @@
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/102s.json",
       "textLayout": "data/chapter-layout/102s.json",
-      "drillCount": 8
+      "drillCount": 15
     },
     {
       "number": "104s",
@@ -482,7 +483,7 @@
       "file": "hazzard8e_ch108_study.md",
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
-      "drillCount": 14,
+      "drillCount": 15,
       "markUnits": "data/mark-units/108s.json",
       "textLayout": "data/chapter-layout/108s.json"
     },
@@ -594,7 +595,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/88s.json",
-      "drillCount": 10,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/88s.json"
     },
     {
@@ -671,7 +672,7 @@
       "kind": "study",
       "description": "A reassuring serum creatinine can conceal low filtration in an older adult. Interpret it alongside muscle mass, reserve and the response to potassium loads.",
       "markUnits": "data/mark-units/82s.json",
-      "drillCount": 3
+      "drillCount": 15
     },
     {
       "number": "53s",
@@ -766,7 +767,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/16s.json",
-      "drillCount": 4,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/16s.json"
     },
     {
@@ -815,7 +816,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/31s.json",
-      "textLayout": "data/chapter-layout/31s.json"
+      "textLayout": "data/chapter-layout/31s.json",
+      "drillCount": 15
     },
     {
       "number": "85s",
@@ -948,7 +950,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/80s.json",
-      "textLayout": "data/chapter-layout/80s.json"
+      "textLayout": "data/chapter-layout/80s.json",
+      "drillCount": 15
     },
     {
       "number": "96",
@@ -1318,7 +1321,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/79s.json",
-      "textLayout": "data/chapter-layout/79s.json"
+      "textLayout": "data/chapter-layout/79s.json",
+      "drillCount": 15
     },
     {
       "number": "94",
@@ -1830,7 +1834,7 @@
       "file": "hazzard8e_ch19_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/19s.json",
-      "drillCount": 6
+      "drillCount": 15
     },
     {
       "number": "20",
