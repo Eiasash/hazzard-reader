@@ -451,7 +451,7 @@ window.HazzardMCQ = (() => {
     return q.o.some(o=>/(?:\b(?:all|none) of (?:the )?(?:above|these)|\bboth\s+[A-D]\s+(?:and|&)\s+[A-D]\b|כל (?:התשובות|האפשרויות|האמור לעיל|הנ["״']ל)|אף (?:אחת|אחד) (?:מהתשובות|מהאפשרויות|מהנ["״']ל)|(?:תשובות|אפשרויות)\s+[א-דA-D]['׳״"]?\s*(?:ו[- ]?|and|&)\s*[א-דA-D](?![\p{L}\p{N}]))/iu.test(o));
   }
   function questionScript(q){
-    const text=String(q.q||'').replace(/<[^>]+>/g,'');
+    const text=plainText(q.q).replace(/<[^>]+>/g,'');
     const hebrew=(text.match(/[א-ת]/g)||[]).length;
     const latin=(text.match(/[A-Za-z]/g)||[]).length;
     const isHebrew=hebrew>0&&(hebrew>=latin/3||/^\s*[^A-Za-zא-ת]*[א-ת]/u.test(text));
@@ -713,6 +713,10 @@ window.HazzardMCQ = (() => {
     const bracketed = `\\([ \\t]*[${quotes}]?${body}[ \\t]*\\)`;
     const atom = `(?:${bracketed}|${quoted}|${minus}|${tail}|${token}%?)`;
     return new RegExp(`${atom}(?:(?:[.,;:]?[ \\t]+(?:[<>=≤≥±×→←]+[ \\t]*)?|${connector}|${plus}|(?<=[\\p{Script=Latin}0-9+-])(?=\\()|(?<=\\))[;:]?(?=[\\p{Script=Latin}0-9]))${atom})*${terminal?'[.,;:!?]?':''}`, 'gu');
+  }
+  // Plain-text view of a stem or option: a private pack's envelope (marker, pack id, HTML) becomes its text only.
+  function plainText(value) {
+    return String((window.HazzardPrivateBank ? HazzardPrivateBank.plain(value) : value) ?? '');
   }
   function rich(value) {
     // A private pack's HTML (this device only) is rebuilt from an allow-list, never parsed as Markdown.
@@ -1651,7 +1655,7 @@ window.HazzardMCQ = (() => {
         const textMap=activePool.some(q=>!HazzardQuestionData.ready(q))?await HazzardQuestionData.loadSearchText():null;
         return activePool.map(q=>{
           const entry=textMap?.get(q.id);
-          const stem=q.q||entry?.stem||'';
+          const stem=(q.q&&plainText(q.q))||entry?.stem||'';
           const opts=HazzardQuestionData.ready(q)?q.o:(entry?.options||[]);
           const expl=HazzardQuestionData.ready(q)?(q.explanation||''):(entry?.extra||'');
           return {id:q.id,label:sourceLabel(q),stem,note:excluded(q.id)?EXCLUDED_NOTE:standoutHidden(q.id)?'Hidden by Practice settings':'',text:[q.id,sourceLabel(q),q.t,q.chapter?'Chapter '+q.chapter:'',stem,...opts,expl].join(' ')};
@@ -1705,7 +1709,7 @@ window.HazzardMCQ = (() => {
         const date=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
         if(!entries.length)return '';
         return '<h2>Answer looks wrong ('+entries.length+')</h2>'+(entries.length?entries.map(f=>{
-          const q=byId.get(f.id),stem=Array.from(q?q.q:'Question no longer in the current bank');
+          const q=byId.get(f.id),stem=Array.from(q?plainText(q.q):'Question no longer in the current bank');
           const chapter=q?membership(q).map(t=>topics[t]||'').join(' · ')+(q.chapter?' · Chapter '+q.chapter:''):'';
           return '<section class="mcq-flag-row mcq-answer-flag-row"><a href="?chapter=bank&q='+encodeURIComponent(f.id)+'"><span class="mcq-mixed" dir="auto">'+escape(stem.slice(0,90).join(''))+(stem.length>90?'…':'')+'</span><span class="meta" dir="auto">'+escape(chapter)+'</span><time class="meta">'+escape(date.format(f.at).replaceAll('/','.'))+'</time></a><button class="quiet" data-unflag-answer="'+escape(f.id)+'" data-flag-at="'+f.at+'">Unflag</button></section>';
         }).join(''):'');
@@ -1727,7 +1731,7 @@ window.HazzardMCQ = (() => {
         html+='<div class="mcq-saved-actions"><button type="button" class="primary" data-mcq="practice-saved">Practice saved questions ('+savedQs.length+')</button></div>';
         html+=savedQs.map(q=>{
           const script=questionScript(q);
-          const stem=Array.from(String(q.q||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim());
+          const stem=Array.from(plainText(q.q).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim());
           const topicNames=membership(q).map(t=>topics[t]||'').filter(Boolean).join(' · ');
           const chapterNote=/^\d+$/.test(String(q.chapter||''))?' · Ch '+q.chapter:'';
           return '<section class="mcq-saved-row"><div class="mcq-mixed" dir="'+script.dir+'" lang="'+script.lang+'">'+escape(stem.slice(0,180).join(''))+(stem.length>180?'…':'')+'</div><p class="meta">'+escape(sourceLabel(q))+(topicNames?' · '+escape(topicNames):'')+escape(chapterNote)+'</p><div class="mcq-saved-row-actions"><a href="?chapter=bank&amp;q='+encodeURIComponent(q.id)+'">Open</a><button type="button" class="quiet" data-revision="questions" data-revision-ids="'+escape(currentId(q.id))+'" data-revision-remove="">Remove</button></div></section>';
