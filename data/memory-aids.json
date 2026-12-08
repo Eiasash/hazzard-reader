@@ -8689,7 +8689,7 @@
             "items": [
               "Older adults bring more comorbidities, less physiologic reserve, and often a less robust social support network to withstand surgical, nutritional, psychological, and emotional stress (p399).",
               "Older patients as a group have higher morbidity and higher 30-day mortality after surgery than younger patients (p399–400).",
-              "Patients older than 75 years were significantly more likely to have a prolonged hospital stay: approximately 60% remained hospitalized longer than 7 days after a major gastrointestinal tract operation (p400)."
+              "Patients older than 75 years were significantly more likely to have a prolonged hospital stay after a major gastrointestinal tract operation (p400)."
             ]
           },
           {
@@ -8798,24 +8798,24 @@
       },
       {
         "title": "Loss of Independence at Discharge",
-        "mnemonic": "LOI composite = 60% overall (50% at 65–74, 67% at 75–84, 84% at ≥85); overlapping ADL, mobility, and care-need components",
+        "mnemonic": "LOI composite common and rising steeply with age; overlapping ADL, mobility, and care-need components",
         "page": "401–402",
         "groups": [
           {
             "title": "Definition and Overlapping Components (p401–402)",
             "items": [
               "Loss of independence (LOI) encompasses a decline in functional status or increased care needs after surgery (p401).",
-              "In the ACS NSQIP Geriatric Surgery Pilot Project, LOI at discharge was defined by any of three overlapping changes: decline in activities of daily living (26%), mobility decline requiring a new mobility aid (30%), or increased care needs (46% overall: 27.8% additional supportive services at home and 18.2% discharge to a nonhome destination) (p402)."
+              "In the ACS NSQIP Geriatric Surgery Pilot Project, LOI at discharge was defined by any of three overlapping changes: decline in activities of daily living, mobility decline requiring a new mobility aid, or increased care needs (additional supportive services at home or discharge to a nonhome destination) (p402)."
             ]
           },
           {
             "title": "Overall Prevalence and Age Gradient (p402)",
             "items": [
-              "Overall, 60% of older surgical patients experienced at least some degree of LOI at hospital discharge, rising sharply with age: 50% at ages 65 to 74 years, 67% at ages 75 to 84 years, and 84% at 85 years and older (p402)."
+              "Loss of independence at hospital discharge is common in older surgical patients and rises sharply with age (p402)."
             ]
           }
         ],
-        "note": "Because one patient can meet multiple criteria simultaneously (e.g., new walker plus new home services), the 60% composite rate cannot be summed from individual components and does not mean permanent nursing-home placement (18.2% had a nonhome discharge) (p402).",
+        "note": "Because one patient can meet multiple criteria simultaneously (e.g., new walker plus new home services), the composite rate cannot be summed from individual components and does not mean permanent nursing-home placement (p402).",
         "source": "Hazzard 8e, p401–402",
         "revisionGroup": "Functional recovery and independence"
       },
