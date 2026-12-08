@@ -280,38 +280,38 @@ A CD4 count <strong>below 350 cells/mm³</strong> (a marker of advanced HIV dise
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch26">Ham's chapter 26: Frailty</h3>
-<p><strong>Prevalence and definition</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence and definition</strong></p>
 <ul>
 <li>Differs from Hazzard p. 626: Ham's gives frailty in about <strong>10%</strong> of adults over 65 and <strong>25%–50%</strong> of those over 85; Hazzard gives <strong>26%</strong> at age 85 or older (and 16% at 80–84). <span class="hams-cite">(Ham's p. 260)</span></li>
 <li>Frailty is a geriatric syndrome, not normal aging: <strong>reduced ability to keep homeostasis under acute stress</strong>, so a small insult can tip the patient into decline. It is regarded as partly <strong>reversible</strong>. <span class="hams-cite">(Ham's p. 261)</span></li>
 <li>Lower education and income and poorer health raise frailty risk; <strong>childhood disadvantage</strong> increases the odds of prefrailty and frailty, but this is mitigated if adult conditions (education, occupation, income) improve. <span class="hams-cite">(Ham's p. 261)</span></li>
 </ul>
-<p><strong>Measuring frailty</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Measuring frailty</strong></p>
 <ul>
 <li>There are <strong>over 70</strong> frailty scales. The two dominant models pick out <strong>different people</strong>: in <strong>730</strong> older adults the phenotype called <strong>7%</strong> frail and the Frailty Index <strong>8.3%</strong>, but they agreed on who was frail only <strong>12%</strong> of the time; the two are not interchangeable. <span class="hams-cite">(Ham's p. 261–262)</span></li>
 <li>Of the phenotype components, <strong>gait speed</strong> is the element most strongly associated with disability and survival. <span class="hams-cite">(Ham's p. 262)</span></li>
 <li>Rockwood's Frailty Index uses <strong>70 items</strong> across <strong>six domains</strong> (ADLs, physical performance/sarcopenia, cognition, neurological signs, cardiopulmonary function, comorbidity severity); the Clinical Frailty Scale is its abridged <strong>7-point</strong> tool. <span class="hams-cite">(Ham's p. 262)</span></li>
 <li><strong>Grip strength alone</strong> is a poor stand-alone frailty test: it did not predict mortality at <strong>2 years</strong> and correlated with frailty only in women. The <strong>trauma-specific frailty index (TSFI)</strong> independently predicted mortality, complications, readmission and falls in geriatric trauma. <span class="hams-cite">(Ham's p. 262)</span></li>
 </ul>
-<p><strong>Outcomes of frailty and prefrailty</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Outcomes of frailty and prefrailty</strong></p>
 <ul>
 <li>Frail patients have <strong>seven times</strong> the disability of robust peers a month after hospitalization, about <strong>twice</strong> the overall mortality (plus ADL loss, falls and fractures) and an <strong>eightfold</strong> risk of hospitalization; both frailty and <strong>prefrailty</strong> raise nursing-home placement. <span class="hams-cite">(Ham's p. 262)</span></li>
 <li><strong>Prefrailty</strong> is more reversible than frailty and independently predicts cardiovascular disease and mortality; with coexisting cognitive impairment it doubles functional disability. In one study <strong>78.4%</strong> of prefrail participants stayed prefrail or became robust over <strong>36 months</strong>, while mortality was higher in those remaining prefrail over <strong>54 months</strong>. <span class="hams-cite">(Ham's p. 263)</span></li>
 </ul>
-<p><strong>Cognition and mental health</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cognition and mental health</strong></p>
 <ul>
 <li>Frailty nearly <strong>triples</strong> (<strong>3 times</strong>) the risk of delirium in hospital. Cognitive frailty brings <strong>13 times</strong> the rate of functional disability, <strong>27 times</strong> the rate of poor quality of life and <strong>5 times</strong> the mortality. <span class="hams-cite">(Ham's p. 263)</span></li>
 <li>Frailty predicts Alzheimer disease, vascular dementia and all dementias in community-dwelling older people; <strong>slow gait speed or low grip strength</strong> predicted <strong>10-year</strong> cognitive decline. MMSE scores decline linearly as frailty progresses. <span class="hams-cite">(Ham's p. 263)</span></li>
 <li>Frailty and <strong>depression</strong> are bidirectional (each raises the odds of the other), anxiety rises along the frailty spectrum, and coexisting depression or anxiety accelerates cognitive decline, especially in <strong>speech and executive function</strong>. <span class="hams-cite">(Ham's p. 263)</span></li>
 </ul>
-<p><strong>Surgery and screening</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Surgery and screening</strong></p>
 <ul>
 <li>The <strong>ASA</strong> classification does not capture frail vulnerability; by the <strong>Surgical Stress Score</strong>, frail and severely frail patients have higher mortality even after <strong>low- or moderate-stress</strong> procedures. Before <strong>TAVI</strong>, frailty assessment identified the highest-risk patients better than standard tools. <span class="hams-cite">(Ham's p. 263)</span></li>
 <li>Ham's notes there is <strong>no current research</strong> showing that routine frailty screening in <strong>primary care</strong> benefits older people; its demonstrated value is in surgical risk assessment. <span class="hams-cite">(Ham's p. 263)</span></li>
 </ul>
-<p><strong>Frailty across organ systems</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frailty across organ systems</strong></p>
 <ul>
 <li>Respiratory: respiratory impairment carries a <strong>58%</strong> higher risk of prefrailty/frailty in COPD; about <strong>50%</strong> of people with interstitial lung disease are frail by the CFS, and their dyspnea tracks frailty more than PFT severity. <span class="hams-cite">(Ham's p. 264)</span></li>
 <li>Critical illness: frailty at ICU admission predicts <strong>delirium</strong> and more decisions to limit life support; frail survivors have more severe disability and higher mortality at discharge and at <strong>1 year</strong>. <span class="hams-cite">(Ham's p. 264)</span></li>
@@ -319,13 +319,13 @@ A CD4 count <strong>below 350 cells/mm³</strong> (a marker of advanced HIV dise
 <li>Endocrine/metabolic: <strong>testosterone plus high-calorie supplementation</strong> did not improve frailty rates in undernourished older adults; frailty is linked to <strong>lower IGF-1</strong>; <strong>metabolic syndrome</strong> has not been linked to frailty, whereas <strong>both obesity and underweight</strong> raise frailty risk. <span class="hams-cite">(Ham's p. 265)</span></li>
 <li>Differs from Hazzard p. 625: Ham's links frailty with <strong>elevated diurnal cortisol</strong> (failure of homeostatic control); Hazzard describes aging hormonal dysregulation with <strong>relative preservation</strong> of catabolic hormones, including cortisol. <span class="hams-cite">(Ham's p. 265)</span></li>
 </ul>
-<p><strong>Resilience and transitions</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Resilience and transitions</strong></p>
 <ul>
 <li><strong>Intrinsic capacity</strong> = all of a person's physical and mental capacities (an indicator of healthy aging); <strong>resilience</strong> = the ability to resist functional decline and recover after an acute stressor. Proposed resilience tests: pre/post scores around elective surgery, stimulus-response (heart rate around exercise testing), and day-to-day variance in self-rated health. <span class="hams-cite">(Ham's p. 265)</span></li>
 <li>Up to a third of older adults make at least one frailty transition over <strong>4.4 years</strong>. Faster progression with older age, female sex, obesity, cardiovascular disease, osteoarthritis, smoking, <strong>vision impairment</strong>, ADL dependence, poor physical performance, <strong>polypharmacy</strong> and <strong>hyperuricemia</strong>; slower with moderate alcohol, living alone, higher education and being overweight. <span class="hams-cite">(Ham's p. 265)</span></li>
 <li>In another cohort <strong>57.6%</strong> made at least one transition over <strong>54 months</strong>: <strong>43.3%</strong> toward greater frailty vs <strong>23%</strong> toward less; frail-to-robust transitions were negligible, and longer time frail meant higher mortality. <span class="hams-cite">(Ham's p. 265)</span></li>
 </ul>
-<p><strong>Interventions</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interventions</strong></p>
 <ul>
 <li>In the <strong>LIFE-P</strong> study (<strong>12 months</strong>, older adults at risk of disability), <strong>150 min/week</strong> of physical activity plus balance training produced faster walking speed; durability of benefit is unproven. <span class="hams-cite">(Ham's p. 266)</span></li>
 <li>Most successful interventions: <strong>physical activity</strong> with or without nutrition and memory training, and <strong>prehabilitation</strong> (physical therapy + exercise + home modification). Several reduced frailty without improving ADLs or fall rates; a <strong>comprehensive geriatric assessment</strong> may reduce hospitalization in frailty. <span class="hams-cite">(Ham's p. 266)</span></li>

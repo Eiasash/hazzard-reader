@@ -289,34 +289,34 @@ The COVID-19 pandemic section shows how an institutional outbreak reaches beyond
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch13">Ham's chapter 13: Long-Term Care</h3>
-<p><strong>Who needs long-term care</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Who needs long-term care</strong></p>
 <ul>
 <li>By age <strong>80</strong>, <strong>75%</strong> of people with Alzheimer disease live in a nursing home, against <strong>4%</strong> of the general population; <strong>two-thirds</strong> of older adults dying of dementia die in a nursing home. Behavioral symptoms are a major reason caregivers choose placement. <span class="hams-cite">(Ham's p. 109)</span></li>
 <li>Nursing home residence rises with age: <strong>1%</strong> at 65–74, <strong>3%</strong> at 75–84, <strong>8%</strong> at 85 and over. Common resident diagnoses: hypertension <strong>74%</strong>, depression <strong>50%</strong>, dementia <strong>46%</strong>, heart disease <strong>46%</strong>, diabetes <strong>35%</strong>; <strong>88% to 97%</strong> need help with bathing, dressing, walking, toileting or transferring. <span class="hams-cite">(Ham's p. 111)</span></li>
 <li>Younger residents are increasing: <strong>17.9%</strong> of the nursing home population was under 65 in 2020 (from <strong>10.6%</strong> in 2000), driven mainly by <strong>serious mental illness</strong>. <span class="hams-cite">(Ham's p. 109)</span></li>
 <li>Assisted living populations overlap with nursing homes: <strong>62%</strong> need help with three or more ADLs and <strong>44%</strong> have dementia, yet these facilities are generally <strong>not required to have nurses, nursing assistants or medical directors</strong>; in small homes (≤<strong>10</strong> beds) a nurse may be on site as little as <strong>8 hours a week</strong>, medication aides usually give drugs, and often only a <strong>yearly</strong> physician visit is required. <span class="hams-cite">(Ham's p. 111–115)</span></li>
 </ul>
-<p><strong>PACE and nursing-home clinicians</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>PACE and nursing-home clinicians</strong></p>
 <ul>
 <li><strong>PACE</strong> lets <strong>94%</strong> of participants receive care at home rather than in a nursing home. Because PACE is <strong>both provider and insurer</strong> (it pays for hospital and nursing home care), it has a strong incentive to prevent hospitalization; participants have fewer and shorter admissions, and caregiver burden falls. <span class="hams-cite">(Ham's p. 111–112)</span></li>
 <li>Clinicians who practice mainly in nursing homes (<strong>SNFists</strong>) are associated with fewer hospital transfers in the <strong>last 3 days of life</strong>, fewer rehospitalizations, and less antipsychotic and indwelling catheter use. <span class="hams-cite">(Ham's p. 113)</span></li>
 <li>The problems most often phoned in from long-term care are <strong>falls, pain, agitation, abnormal blood glucose and fever</strong>; a fixed framework such as SBAR keeps these calls efficient. <span class="hams-cite">(Ham's p. 114)</span></li>
 </ul>
-<p><strong>Delirium, depression and cognition</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium, depression and cognition</strong></p>
 <ul>
 <li>Among long-stay residents, <strong>21.3%</strong> developed delirium over <strong>6 months</strong>, but nursing staff recognized only <strong>half</strong>. Delirium that starts in hospital can persist for weeks or months, predisposing to dehydration, pressure injury, urinary retention, malnutrition, aspiration and falls. <span class="hams-cite">(Ham's p. 115)</span></li>
 <li>In a systematic review, antipsychotics (haloperidol or second-generation) did <strong>not change length of stay, delirium duration or mortality</strong> versus placebo; reserve them for severe agitation posing a safety risk. Nursing-home-feasible prevention: orientation, hydration and snacks, and evening relaxation (hand or foot massage, quiet music, a warm drink), which reduce delirium, falls and costs. <span class="hams-cite">(Ham's p. 115)</span></li>
 <li>The Minimum Data Set version <strong>3.0</strong> screens every resident with the <strong>PHQ-9</strong> (depression), the <strong>BIMS</strong> (Brief Interview for Mental Status, cognition) and the <strong>CAM</strong> (delirium). <span class="hams-cite">(Ham's p. 115)</span></li>
 </ul>
-<p><strong>Behavioral symptoms and pain</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Behavioral symptoms and pain</strong></p>
 <ul>
 <li>Under the CMS National Partnership, antipsychotic use among long-stay residents fell from <strong>23.9%</strong> (2012) to <strong>14.5%</strong> (2022), a <strong>39.1%</strong> decrease; if psychotropics are prescribed, document the target behavior and attempt <strong>gradual dose reductions</strong>. <span class="hams-cite">(Ham's p. 116)</span></li>
 <li>For aggression and agitation, a systematic review found <strong>nonpharmacologic interventions more efficacious than drugs</strong>; effective ones include multidisciplinary assessment of unmet needs, massage and touch, and music combined with massage; <strong>individualized music through headphones</strong> avoids adding background noise for others. <span class="hams-cite">(Ham's p. 116)</span></li>
 <li>People with dementia do not have less pain but report it less; <strong>empirically treating pain</strong> in moderate to severe dementia reduces neuropsychiatric symptoms. <span class="hams-cite">(Ham's p. 117)</span></li>
 </ul>
-<p><strong>Infections</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Infections</strong></p>
 <ul>
 <li>Fever is <strong>absent in more than half</strong> of long-term care residents with a serious infection; suspect infection with functional decline, new or worse confusion, new incontinence, falls or worse mobility, reduced intake, or failure to cooperate with staff. <span class="hams-cite">(Ham's p. 116)</span></li>
 <li><strong>Hypodermoclysis</strong> (subcutaneous infusion into leg, abdomen or chest) should be considered instead of IV fluids for <strong>mild to moderate dehydration</strong>: no more complications, cheaper, more comfortable, works with poor veins and needs less nursing time. <span class="hams-cite">(Ham's p. 116)</span></li>
@@ -325,12 +325,12 @@ The COVID-19 pandemic section shows how an institutional outbreak reaches beyond
 <li><em>C. difficile</em> in long-term care: test only a resident with diarrhea (<strong>three or more unformed stools within &lt;24 hours</strong>) and no clear other cause such as laxatives or a norovirus outbreak; up to <strong>51%</strong> of residents are colonized, so testing others gives false positives. Isolate promptly, use gloves and gowns, and clean with bleach or another sporicidal agent; recurrence after treatment is <strong>at least 25%</strong>. <span class="hams-cite">(Ham's p. 117)</span></li>
 <li>Pneumonia is the infection that most often sends long-term care residents to hospital and kills them. The <strong>Pneumonia Severity Index</strong> guides transfer when that fits the goals of care; in flu season use a <strong>rapid influenza molecular assay</strong>. <strong>Up to half</strong> of nursing-home pneumonia is attributed to poor oral care; controlling plaque and gingivitis lowers it. <span class="hams-cite">(Ham's p. 117)</span></li>
 </ul>
-<p><strong>Falls</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Falls</strong></p>
 <ul>
 <li>Fall-risk drugs named for residents: <strong>benzodiazepines, SSRIs and antipsychotics</strong>. Most nursing home fall-prevention studies are low quality, but <strong>vitamin D reduces the fall rate in residents with low vitamin D</strong>. <span class="hams-cite">(Ham's p. 117–118)</span></li>
 <li>After a fall: vital signs including <strong>orthostatic BP</strong>, examination for musculoskeletal or neurologic injury, notify the clinician, and observe for <strong>at least 72 hours</strong> for delayed injury such as subdural hematoma. Example neuro-check schedule: every <strong>15 minutes</strong> for the first hour, hourly for <strong>3 hours</strong>, then every <strong>4 hours for 48 hours</strong>. <span class="hams-cite">(Ham's p. 118–122)</span></li>
 </ul>
-<p><strong>Abuse and care models</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Abuse and care models</strong></p>
 <ul>
 <li>In long-term care, abuse types in descending prevalence: <strong>psychological, resident-to-resident, physical, financial, neglect, sexual</strong>. About <strong>one in six</strong> Americans over <strong>60</strong> has experienced some form of abuse, more in institutions. <span class="hams-cite">(Ham's p. 118–119)</span></li>
 <li><strong>Green House</strong> homes: <strong>10 to 12</strong> residents ("elders") with private rooms and baths, a communal hearth, 24-hour access to food, care by consistently assigned universal workers (<strong>Shahbazim</strong>) and a nurse available 24 hours; limited evidence shows better privacy, dignity, autonomy, food enjoyment and satisfaction. The <strong>Eden Alternative</strong> brings plants and animals into the nursing home. <span class="hams-cite">(Ham's p. 121)</span></li>

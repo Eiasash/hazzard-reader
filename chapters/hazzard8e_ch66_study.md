@@ -206,26 +206,26 @@ The chapter closes with a distinction relevant to every preceding section. The o
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch19">Ham's chapter 19: Anxiety and Stress-Related Disorders</h3>
-<p><strong>Prevalence, comorbidity and biology</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence, comorbidity and biology</strong></p>
 <ul>
 <li>Anxiety disorders affect about <strong>15%</strong> of older adults in the community and <strong>28%</strong> of inpatients; prevalence probably falls in late life but is likely underestimated. <span class="hams-cite">(Ham's p. 189)</span></li>
 <li>In depressed older adults, coexisting <strong>GAD symptoms</strong> carry a greater risk of <strong>suicide</strong> and cognitive impairment, slower antidepressant response and more treatment discontinuation. <span class="hams-cite">(Ham's p. 189)</span></li>
 <li>Late-life anxiety biology: abnormalities in <strong>limbic-cortical circuits</strong> and <strong>HPA-axis dysregulation</strong> with elevated cortisol tracking diagnosis and severity. <span class="hams-cite">(Ham's p. 189)</span></li>
 </ul>
-<p><strong>Anxiety and cognitive impairment</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Anxiety and cognitive impairment</strong></p>
 <ul>
 <li>Anxiety precedes later cognitive impairment and probably dementia. In MCI, <strong>anxiety, agitation and irritability</strong> tracked abnormal AD CSF biomarkers (<strong>Aβ42</strong>, t-tau), while depression did not. <span class="hams-cite">(Ham's p. 189)</span></li>
 <li>About <strong>one in four</strong> patients with MCI have anxiety. In more than <strong>10,000</strong> long-term-care residents with dementia, anxiety was the <strong>fourth</strong> most prevalent NPI symptom (<strong>24.1%</strong>), after aberrant motor behavior, agitation/aggression and irritability. <span class="hams-cite">(Ham's p. 189)</span></li>
 </ul>
-<p><strong>Generalized anxiety disorder</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Generalized anxiety disorder</strong></p>
 <ul>
 <li>DSM-5-TR GAD: excessive, hard-to-control worry on more days than not for <strong>at least 6 months</strong>, with <strong>three or more of six</strong> symptoms (restlessness, fatigability, poor concentration, irritability, muscle tension, sleep disturbance). <span class="hams-cite">(Ham's p. 190)</span></li>
 <li>GAD 12-month prevalence falls with age: <strong>3.73%</strong> at 55–64, <strong>2.28%</strong> at 65–74 and <strong>1.88%</strong> at 75 and older (NESARC); <strong>2.7%</strong> of primary-care patients aged <strong>70+</strong> met criteria over 6 months. <span class="hams-cite">(Ham's p. 190)</span></li>
 <li>GAD risk factors in late life: female sex, being widowed, separated or divorced, and lower income. Older adults worry about their own and others' health, being a burden, losing autonomy or memory, and dying, and have <strong>more sleep disturbance</strong> than younger patients. <span class="hams-cite">(Ham's p. 190)</span></li>
 </ul>
-<p><strong>Panic disorder and agoraphobia</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Panic disorder and agoraphobia</strong></p>
 <ul>
 <li>Panic disorder needs recurrent unexpected attacks followed by <strong>at least 1 month</strong> of worry about further attacks or maladaptive avoidance. Since DSM-5, panic attacks are also a <strong>specifier</strong> for other anxiety and mood disorders, generally indicating a poorer prognosis. <span class="hams-cite">(Ham's p. 190)</span></li>
 <li><strong>Nocturnal panic attacks</strong> occur during sleep and must be distinguished from obstructive sleep apnea or heart-failure dyspnea. <span class="hams-cite">(Ham's p. 190)</span></li>
@@ -233,39 +233,39 @@ The chapter closes with a distinction relevant to every preceding section. The o
 <li>Agoraphobia no longer requires panic attacks. In older adults its 12-month prevalence is <strong>4.9%</strong> (women <strong>6.6%</strong>, men <strong>2.9%</strong>), lower at <strong>75+</strong> (<strong>3.2%</strong>). Late-onset cases (after <strong>65</strong>) involve panic less often and show no sex difference; actively assess for agoraphobia in a <strong>homebound</strong> older adult. <span class="hams-cite">(Ham's p. 191)</span></li>
 <li>DSM-5-TR agoraphobia needs fear of <strong>two or more of five</strong> situations for <strong>6 months</strong> or more; the criterion names <strong>fear of falling in the elderly</strong> as an example of the feared incapacitating symptom. <span class="hams-cite">(Ham's p. 192)</span></li>
 </ul>
-<p><strong>Specific phobia and fear of falling</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Specific phobia and fear of falling</strong></p>
 <ul>
 <li>Differs from Hazzard p. 1031: Ham's (NCS-R) gives <strong>specific phobia (4.7%)</strong> and <strong>social anxiety disorder (2.3%)</strong> as the highest-prevalence anxiety disorders in adults over <strong>65</strong>; Hazzard says <strong>GAD</strong> makes up about <strong>50%</strong> of late-life anxiety disorders and specific phobia about <strong>40%</strong>. <span class="hams-cite">(Ham's p. 192)</span></li>
 <li>The functional-impairment criterion causes underdiagnosis: about <strong>85%</strong> of older adults with subthreshold fear did not meet phobia criteria only because they reported no impact on functioning. <strong>Situational</strong> phobias (bridges, trains, elevators) were the most prevalent type in one study. <span class="hams-cite">(Ham's p. 192)</span></li>
 <li><strong>Fear of falling</strong> is a subtype of specific phobia; pooled global prevalence <strong>49.6%</strong> (range <strong>6.9% to 90.3%</strong>). It leads to activity restriction, <strong>sarcopenia, frailty</strong> and functional decline, and often develops <strong>without a prior fall</strong>. <span class="hams-cite">(Ham's p. 192–193)</span></li>
 <li>Risk factors for fear of falling: female sex, older age, falls (including in the past <strong>1 year</strong>), walking aid, IADL limitation, poor perceived health, <strong>abnormal Timed Up and Go</strong>, balance problems, chronic disease, musculoskeletal disease, pain, anxiety and depression. <span class="hams-cite">(Ham's p. 193)</span></li>
 </ul>
-<p><strong>Obsessive-compulsive and hoarding disorders</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Obsessive-compulsive and hoarding disorders</strong></p>
 <ul>
 <li>OCD requires obsessions or compulsions that cause distress, impair function or take <strong>over 1 h daily</strong>. About <strong>1.8%</strong> of older adults are affected, and unlike other anxiety disorders prevalence was higher at <strong>80 and older</strong> than in younger older groups. <span class="hams-cite">(Ham's p. 193)</span></li>
 <li>Late-onset OCD (defined as <strong>≥40 years</strong>) shows female predominance, less family history and stronger precipitation by environmental stressors. Older adults have fewer sexual and aggressive obsessions but <strong>more compulsive collecting</strong>. <span class="hams-cite">(Ham's p. 193)</span></li>
 <li><strong>Hoarding disorder</strong> is a separate DSM-5 diagnosis: persistent difficulty discarding possessions with clutter compromising living space. Onset is usually before <strong>40</strong> and severity increases with age; prevalence <strong>2.12%</strong>, rising <strong>20%</strong> every <strong>5 years</strong> of age to more than <strong>6%</strong> after <strong>70</strong>. <span class="hams-cite">(Ham's p. 193–194)</span></li>
 </ul>
-<p><strong>Trauma- and stressor-related disorders</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Trauma- and stressor-related disorders</strong></p>
 <ul>
 <li>PTSD needs symptoms for <strong>at least 1 month</strong>. DSM-5-TR specifies a <strong>dissociative</strong> subtype and a <strong>delayed-expression</strong> subtype (full criteria met more than <strong>6 months</strong> after the event). <span class="hams-cite">(Ham's p. 194)</span></li>
 <li>Differs from Hazzard p. 1033: Ham's uses <strong>delayed expression</strong> for PTSD whose full onset comes more than <strong>6 months</strong> after the trauma; Hazzard uses <strong>"delayed PTSD"</strong> for late-life reemergence of quiescent symptoms triggered by aging-related events. <span class="hams-cite">(Ham's p. 194)</span></li>
 <li>PTSD 12-month prevalence is <strong>2.6%</strong> at <strong>65+</strong> (highest, <strong>5.2%</strong>, in middle age); <strong>9.9%</strong> in a military cohort about <strong>3 decades</strong> after their worst trauma. PTSD is linked to cardiovascular disease, metabolic syndrome, chronic pain and later-life disability. <span class="hams-cite">(Ham's p. 194)</span></li>
 <li><strong>Adjustment disorder</strong>: excessive reaction beginning within <strong>3 months</strong> of a stressor, not persisting more than <strong>6 months</strong> after the stressor or its consequences end; in older adults loss of physical or cognitive ability can be the stressor. <span class="hams-cite">(Ham's p. 194–196)</span></li>
 </ul>
-<p><strong>Assessment</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessment</strong></p>
 <ul>
 <li>Older adults may describe anxiety as bodily sensations in the stomach (knots, butterflies). A tremulous, sweaty patient with a quiet voice who avoids eye contact suggests social anxiety; a flat, low voice with sad, restricted affect points to depression or <strong>Parkinson disease</strong>. <span class="hams-cite">(Ham's p. 196)</span></li>
 <li>Screening scales for late-life anxiety: <strong>Geriatric Anxiety Inventory (GAI-20 and GAI-Short Form)</strong>, <strong>GAD-7</strong> and <strong>HADS-A</strong>; any positive screen needs a full assessment. <span class="hams-cite">(Ham's p. 196)</span></li>
 <li>Consider <strong>TSH or adrenal biomarkers</strong> for medical contributors, and brain imaging if cerebrovascular or neurodegenerative disease is suspected. New acute chest pain needs acute coronary syndrome excluded before panic disorder is considered. <span class="hams-cite">(Ham's p. 196)</span></li>
 </ul>
-<p><strong>Psychotherapy and severity-based approach</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Psychotherapy and severity-based approach</strong></p>
 <ul>
 <li>Severity-based approach (Royal Australian and New Zealand College of Psychiatrists): <strong>mild</strong>, CBT; <strong>moderate</strong>, CBT or medication alone or combined; <strong>severe</strong>, both medication and CBT. <span class="hams-cite">(Ham's p. 196)</span></li>
 <li>CBT evidence in older adults is mixed: in primary care, limited CBT (<strong>6–8 sessions</strong>) and/or medication improved anxiety at <strong>12 months</strong> but not at <strong>18 months</strong>, without remission; one study found benefit sustained at <strong>10-year</strong> follow-up. Once started, older adults' dropout rates are similar to or lower than younger adults'. <span class="hams-cite">(Ham's p. 196–197)</span></li>
 <li>Yoga, music, mindfulness and <strong>aerobic exercise</strong> also benefit late-life anxiety. <span class="hams-cite">(Ham's p. 197)</span></li>
 </ul>
-<p><strong>SSRIs and SNRIs</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>SSRIs and SNRIs</strong></p>
 <ul>
 <li>SSRIs are usually the preferred initial choice over SNRIs. An <strong>adequate trial</strong> is a sufficient dose for <strong>at least 4–6 weeks</strong> before switching; anxiety may transiently increase early in treatment; maximum doses are generally the same as in younger adults. <span class="hams-cite">(Ham's p. 197)</span></li>
 <li>A proposed algorithm prefers <strong>sertraline and escitalopram</strong> in older adults. <strong>Citalopram</strong>: FDA (<strong>2011</strong>) lowered the maximum from <strong>40</strong> to <strong>20 mg</strong> at <strong>60</strong> and older for QT prolongation, though later studies did not find more QT prolongation above <strong>20 mg</strong>. <span class="hams-cite">(Ham's p. 197)</span></li>
@@ -273,7 +273,7 @@ The chapter closes with a distinction relevant to every preceding section. The o
 <li><strong>Hyponatremia</strong> (SIADH): SNRIs carry more risk than SSRIs, and TCAs, <strong>mirtazapine</strong> and trazodone the least; in older adults mirtazapine had the lowest risk. Highest risk is in the first <strong>4 weeks</strong> after starting or a significant dose increase. <span class="hams-cite">(Ham's p. 197)</span></li>
 <li>Counsel about <strong>sexual side effects</strong> of serotonergic drugs: they are common and may increase with age, and <strong>76%</strong> of adults aged <strong>65–80</strong> said sex is important in their relationships. <span class="hams-cite">(Ham's p. 197)</span></li>
 </ul>
-<p><strong>Benzodiazepines and other agents</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Benzodiazepines and other agents</strong></p>
 <ul>
 <li>Benzodiazepine use reaches <strong>8.75%</strong> at ages <strong>65–80</strong> (more in women); about <strong>one-third</strong> of users take them regularly, mostly prescribed by primary care. Harms include falls, dependence, cognitive decline, <strong>dementia</strong> and higher all-cause mortality. <span class="hams-cite">(Ham's p. 197)</span></li>
 <li>AGS <strong>2023</strong>: avoid benzodiazepines in older adults generally, with a possible exception for <strong>severe GAD</strong>. <strong>Hydroxyzine</strong> should also be avoided because of its anticholinergic properties. <span class="hams-cite">(Ham's p. 197–198)</span></li>

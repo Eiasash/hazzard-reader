@@ -262,9 +262,9 @@ Calcium stabilizes the myocardial membrane without lowering potassium. Insulin, 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch50">Ham's chapter 50: Chronic Kidney Disease in the Geriatric Population</h3>
-<p><strong>Normal aging versus CKD</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Normal aging versus CKD</strong></p>
 <ul>
 <li>Kidney volume and nephron number fall from age <strong>30</strong>, accelerating after <strong>45–50</strong>; GFR loss may speed up after <strong>65–70</strong>, and by age <strong>70</strong> more than <strong>40 mL/min/1.73 m²</strong> has been lost. Total GFR falls while single-nephron GFR stays stable. <span class="hams-cite">(Ham's p. 555–556)</span></li>
 <li>In an older adult with eGFR <strong>45–59</strong>, a urinary creatinine clearance or measured GFR may be needed to confirm CKD. Sarcopenia lowers urinary creatinine and can falsely raise the spot ACR. <span class="hams-cite">(Ham's p. 556)</span></li>

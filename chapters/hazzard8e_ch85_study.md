@@ -222,16 +222,16 @@ Book images cited by past exams. Tap an image to zoom.
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p><strong>Gastroparesis</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Gastroparesis</strong></p>
 <ul>
 <li><strong>Gastroparesis</strong> (delayed gastric emptying without mechanical obstruction) affects <strong>0.16%–0.24%</strong> of the general population, more in older adults, women and people with diabetes. In older adults it commonly presents with early satiety and bloating as well as postprandial nausea, vomiting and pain. <span class="hams-cite">(Ham's p. 474)</span></li>
 <li>Gastroparesis work-up: review calcium-channel blockers, anticholinergics and opioids; consider Parkinson disease, diabetes, hypothyroidism and connective-tissue disease; check metabolic panel with calcium, TSH and HbA1c; confirm with a <strong>gastric emptying study</strong> after upper endoscopy excludes obstruction. <span class="hams-cite">(Ham's p. 474)</span></li>
 <li>Gastroparesis treatment ladder: small, frequent <strong>low-fat, low-fiber</strong> meals first (liquid diet as last resort); then <strong>prucalopride</strong> (5-HT<sub>4</sub> agonist), short courses of erythromycin; metoclopramide is <em>not</em> first-line in older adults (tardive dyskinesia); gastric POEM for severe refractory cases. <span class="hams-cite">(Ham's p. 474)</span></li>
 <li>A gastrostomy does not bypass the stomach: severe gastroparesis needing enteral nutrition requires <strong>jejunal</strong> feeding (direct or through a gastrostomy). <span class="hams-cite">(Ham's p. 474)</span></li>
 </ul>
-<p><strong>Celiac disease</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Celiac disease</strong></p>
 <ul>
 <li>Celiac disease has a global prevalence of about <strong>1.4%</strong>; in the US about <strong>20%</strong> of new diagnoses are in people aged <strong>65</strong> or older. Other autoimmune disease (thyroiditis, type 1 diabetes) raises the risk. <span class="hams-cite">(Ham's p. 475)</span></li>
 <li>Consider celiac disease in iron-deficiency anemia; constipation-predominant presentations occur rarely. Check folate, B12 and vitamin D. <span class="hams-cite">(Ham's p. 476)</span></li>

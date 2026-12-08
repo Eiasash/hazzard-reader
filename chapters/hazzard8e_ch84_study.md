@@ -211,21 +211,21 @@ Table 84-15 broadens the bleeding differential to postpolypectomy bleeding, infl
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
-<p><strong>Colorectal cancer screening and colonoscopy</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Colorectal cancer screening and colonoscopy</strong></p>
 <ul>
 <li>Colorectal screening: routine at <strong>45–75</strong>, individualized at <strong>75–85</strong>, and USPSTF and ACS advise against screening over <strong>85</strong>. <span class="hams-cite">(Ham's p. 475)</span></li>
 <li>The <strong>UCSF ePrognosis</strong> colorectal screening tool estimates <strong>10-year</strong> all-cause mortality (community-dwelling adults <strong>≥ 50</strong>) from age, BMI, chronic disease and function, but omits prior screening history, which should also inform stopping. <span class="hams-cite">(Ham's p. 475)</span></li>
 <li>Barium enema is not an acceptable screening test; CT colonography still needs bowel prep and cannot remove polyps; stool DNA testing is reasonable for screening but its role in post-polyp surveillance is unclear. <span class="hams-cite">(Ham's p. 475)</span></li>
 <li>Bowel-preparation harms in older adults: dehydration and electrolyte derangement that can precipitate arrhythmias, plus <strong>falls from bowel urgency</strong> and weakness. <span class="hams-cite">(Ham's p. 475)</span></li>
 </ul>
-<p><strong>Chronic diarrhea and microscopic colitis</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Chronic diarrhea and microscopic colitis</strong></p>
 <ul>
 <li>Diarrhea affects <strong>5%–15%</strong> of community-dwelling and <strong>30%–50%</strong> of institutionalized older adults. Ask specifically about fecal incontinence, avoid sugary drinks for rehydration, and do not give empiric antibiotics first-line; stool calprotectin or lactoferrin help assess inflammation. <span class="hams-cite">(Ham's p. 477–478)</span></li>
 <li>New, sudden, explosive diarrhea in an older adult suggests <strong>microscopic colitis</strong>: refer for endoscopic biopsy rather than simply stopping a gastroprotective PPI; treat with an enteral corticosteroid and deprescribe implicated NSAIDs and PPIs where possible. <span class="hams-cite">(Ham's p. 478)</span></li>
 </ul>
-<p><strong>Inflammatory bowel disease</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Inflammatory bowel disease</strong></p>
 <ul>
 <li>Differs from Hazzard p. 1306: Ham's says about <strong>25%–30%</strong> of new IBD cases are diagnosed over age <strong>60</strong>; Hazzard says late-onset IBD accounts for about <strong>12%</strong> of UC and <strong>16%</strong> of Crohn disease. <span class="hams-cite">(Ham's p. 478)</span></li>
 <li>Antibiotic exposure is a notable environmental trigger of late-onset IBD. <span class="hams-cite">(Ham's p. 478)</span></li>

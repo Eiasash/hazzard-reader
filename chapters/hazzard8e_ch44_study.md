@@ -367,14 +367,14 @@ Augmentation is worsening of restless legs syndrome with earlier symptom onset, 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch34">Ham's chapter 34: Sleep Disorders in Older Individuals</h3>
-<p><strong>Insomnia: CBT-I in older adults</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Insomnia: CBT-I in older adults</strong></p>
 <ul>
 <li>CBT-I adaptations for older adults: gentler sleep restriction (cut time in bed by <strong>15–30 min</strong> or extend total sleep time by <strong>30 min</strong>, with attention to driving safety); <em>counter-control</em> (music, meditation in bed) when mobility limits leaving the bed; stop caffeine and alcohol earlier in the day; flashcards of helpful thoughts for cognitive impairment. <span class="hams-cite">(Ham's p. 356)</span></li>
 <li>Simplify sleep diaries for older patients (large print; only bedtime, rise time and estimated hours slept) or have a caregiver complete them; wrist actigraphy is the alternative when a diary cannot be obtained. <span class="hams-cite">(Ham's p. 355)</span></li>
 </ul>
-<p><strong>Insomnia: drugs</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Insomnia: drugs</strong></p>
 <ul>
 <li>Differs from Hazzard p. 661: Ham's cites a survey in which nearly <strong>22%</strong> of older Americans used OTC sleep aids (<strong>12.5%</strong> herbal supplements); Hazzard says <strong>almost half</strong> of older adults report OTC sleeping agents. <span class="hams-cite">(Ham's p. 356)</span></li>
 <li>About <strong>20%</strong> of older adults with insomnia are prescribed Beers-listed hypnotics (atypical antipsychotics, benzodiazepines, Z-drugs), rising to <strong>35%</strong> with dementia, where atypical antipsychotics are the most common. <span class="hams-cite">(Ham's p. 356)</span></li>
@@ -384,7 +384,7 @@ Augmentation is worsening of restless legs syndrome with earlier symptom onset, 
 <li>Melatonin (off-label) <strong>0.5–2 mg</strong>; ramelteon <strong>8 mg</strong> showed no difference from placebo in balance and cognition; OTC melatonin quality and purity vary. <span class="hams-cite">(Ham's p. 357–358)</span></li>
 <li>Mirtazapine is mainly antihistaminic (sedating) at doses <strong>≤ 15 mg</strong>; useful only for insomnia with comorbid depression; renally and hepatically cleared, so avoid or adjust in kidney or liver impairment. <span class="hams-cite">(Ham's p. 358)</span></li>
 </ul>
-<p><strong>OSA: epidemiology and diagnosis</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>OSA: epidemiology and diagnosis</strong></p>
 <ul>
 <li>Differs from Hazzard p. 646: Ham's says OSA prevalence rises with age, <strong>peaking before age 65</strong> and then plateauing; Hazzard says risk increases until <strong>age 70</strong>, then plateaus. <span class="hams-cite">(Ham's p. 358)</span></li>
 <li>In older adults OSA prevalence ranges from <strong>17% to 72%</strong>, and postmenopausal women have rates similar to men. <span class="hams-cite">(Ham's p. 358)</span></li>
@@ -394,7 +394,7 @@ Augmentation is worsening of restless legs syndrome with earlier symptom onset, 
 <li>Home sleep apnea testing suits suspected moderate–severe OSA: excessive daytime sleepiness plus <strong>two of three</strong> (habitual loud snoring; witnessed apnea, gasping or choking; diagnosed hypertension). Prefer in-lab PSG with major cardiovascular disease, suspected central apnea or neuromuscular hypoventilation, stroke, opioid use, severe insomnia or parasomnias, or when cognitive or physical limits prevent applying home equipment. <span class="hams-cite">(Ham's p. 360–361)</span></li>
 <li>Drugs and sleep-disordered breathing: benzodiazepines worsen it (hypoventilation, impaired oxygenation); Z-drugs have <em>not</em> been shown to worsen apnea or oxygen saturation; opioids raise risk of both obstructive and central apnea; alcohol lowers the pharyngeal collapse threshold. <span class="hams-cite">(Ham's p. 360)</span></li>
 </ul>
-<p><strong>OSA: CPAP adherence and outcomes</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>OSA: CPAP adherence and outcomes</strong></p>
 <ul>
 <li>Differs from Hazzard p. 649: Ham's gives PAP adherence of about <strong>30%–60%</strong>; Hazzard says <strong>50% to 70%</strong> of adults are adherent at the end of a year. <span class="hams-cite">(Ham's p. 361)</span></li>
 <li>Standard adherence definition: use <strong>≥ 4 h</strong>/night on <strong>70%</strong> of nights over <strong>30</strong> consecutive days within the first <strong>90</strong> days. <span class="hams-cite">(Ham's p. 361)</span></li>
@@ -403,13 +403,13 @@ Augmentation is worsening of restless legs syndrome with earlier symptom onset, 
 <li>In people aged <strong>≥ 80</strong> with AHI <strong>≥ 20</strong>/h, CPAP use <strong>≥ 4 h</strong> was associated with lower all-cause mortality over <strong>53 months</strong>, but not fewer cardiovascular deaths. <span class="hams-cite">(Ham's p. 359)</span></li>
 <li>Severe OSA (AHI <strong>&gt;30</strong>/h) carries a two- to threefold increase in MI and cardiac death, and OSA is an independent risk factor for atrial fibrillation; symptomatic patients benefit more, and CPAP gave no overall BP benefit in minimally symptomatic patients. <span class="hams-cite">(Ham's p. 359)</span></li>
 </ul>
-<p><strong>OSA: alternatives to PAP</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>OSA: alternatives to PAP</strong></p>
 <ul>
 <li>Differs from Hazzard p. 650: Ham's says hypoglossal nerve stimulation candidates need at least moderate OSA and <strong>BMI &lt;35</strong> in most cases; Hazzard reports trials in highly selected CPAP-intolerant patients with <strong>BMI &lt;32</strong>. <span class="hams-cite">(Ham's p. 361)</span></li>
 <li>Hypoglossal nerve stimulation: complete concentric collapse of the soft palate on drug-induced sleep endoscopy is a contraindication; median AHI fell <strong>68%</strong> (<strong>29.3</strong> to <strong>9</strong>/h). <span class="hams-cite">(Ham's p. 361)</span></li>
 <li><strong>Positional OSA</strong>: supine-to-nonsupine AHI ratio <strong>2:1</strong>; present in <strong>&gt;50%</strong> of mild–moderate OSA (<strong>20%</strong> exclusively supine), less with greater severity. Positional devices lower AHI, but benefit on sleepiness and sleep quality is mixed. <span class="hams-cite">(Ham's p. 362)</span></li>
 </ul>
-<p><strong>Restless legs syndrome</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Restless legs syndrome</strong></p>
 <ul>
 <li>Differs from Hazzard p. 651: Ham's cites RLS prevalence of <strong>9.76%</strong> in people aged <strong>65</strong> and older (MEMO study); Hazzard says up to <strong>8%</strong> of older adults. <span class="hams-cite">(Ham's p. 363)</span></li>
 <li>RLS prevalence rises up to age <strong>79</strong>, then declines; <strong>36%</strong> of cases are under <strong>50</strong>. Early onset is familial; onset after about <strong>45</strong> is linked to low ferritin and faster progression. <span class="hams-cite">(Ham's p. 363)</span></li>
@@ -423,7 +423,7 @@ Augmentation is worsening of restless legs syndrome with earlier symptom onset, 
 <li><strong>Tonic motor activation</strong> (TOMAC): <strong>two</strong> bands below the knee stimulate the peroneal nerve, for medication-unresponsive RLS. Contraindicated with seizure disorder, pacemaker or spinal cord stimulator, metal implant in the leg (knee replacement excepted), or open wounds at the site. <span class="hams-cite">(Ham's p. 364)</span></li>
 <li>Benzodiazepines for PLMS or RLS: current guidelines recommend against them. <span class="hams-cite">(Ham's p. 365)</span></li>
 </ul>
-<p><strong>Narcolepsy</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Narcolepsy</strong></p>
 <ul>
 <li>Narcolepsy <strong>type 1</strong> (with cataplexy) has low CSF hypocretin; <strong>type 2</strong> (without) has normal levels. Diagnosis lags <strong>5–15 years</strong>, up to <strong>50%</strong> go undiagnosed, and cataplexy usually follows sleepiness within <strong>4–5 years</strong>. <span class="hams-cite">(Ham's p. 366)</span></li>
 <li>In older adults, consider secondary narcolepsy from neurodegenerative disease, brain tumors, head trauma or autoimmune disease. <span class="hams-cite">(Ham's p. 366)</span></li>
@@ -432,7 +432,7 @@ Augmentation is worsening of restless legs syndrome with earlier symptom onset, 
 <li>Starting methylphenidate or amphetamines in older adults: <strong>40%</strong> higher risk of cardiovascular events (highest for ventricular arrhythmia and stroke/TIA) in the first <strong>30 days</strong>, with no association at <strong>180</strong> or <strong>365 days</strong>. <span class="hams-cite">(Ham's p. 366)</span></li>
 <li>Sodium oxybate may unmask obstructive or central apnea: keep patients with sleep-disordered breathing on PAP and re-evaluate those without it every couple of years. <span class="hams-cite">(Ham's p. 366)</span></li>
 </ul>
-<p><strong>Sleep in neurodegenerative disease</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Sleep in neurodegenerative disease</strong></p>
 <ul>
 <li>Sleep disturbance affects up to <strong>44%</strong> of people with Alzheimer disease and up to <strong>90%</strong> with Parkinson disease or DLB. <span class="hams-cite">(Ham's p. 367)</span></li>
 <li>Irregular sleep-wake rhythm disorder: at least <strong>three</strong> sleep episodes per <strong>24 h</strong>, each <strong>&lt; 4 h</strong>, with total 24-h sleep normal for age. <span class="hams-cite">(Ham's p. 367)</span></li>

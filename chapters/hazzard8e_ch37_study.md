@@ -139,25 +139,25 @@ In dementia, desire may persist while recognition, memory or the relationship wi
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
-<p><strong>Epidemiology and IIEF-5</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Epidemiology and IIEF-5</strong></p>
 <ul>
 <li>Erectile problems increase <strong>10-fold</strong> as men enter their sixties; ED affects <strong>40%–60%</strong> of men by age <strong>70</strong> (primary care sample), most never having discussed it. <span class="hams-cite">(Ham's p. 287)</span></li>
 <li>IIEF-5 severity: <strong>one to seven</strong> severe, <strong>8–11</strong> moderate, <strong>12–16</strong> mild-moderate, <strong>17–21</strong> mild, <strong>22–25</strong> no ED. <span class="hams-cite">(Ham's p. 287)</span></li>
 </ul>
-<p><strong>Causes</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Causes</strong></p>
 <ul>
 <li>Medications cause up to <strong>25%</strong> of ED. Among antihypertensives, <strong>clonidine and spironolactone</strong> have the highest rates and ACE inhibitors/ARBs the lowest; fibrates (possibly statins), cimetidine, omeprazole and antipsychotics also cause ED; opioids lower libido via low testosterone. <span class="hams-cite">(Ham's p. 287)</span></li>
 <li>Endocrine disease causes <strong>&lt; 5%</strong> of ED. Hypogonadism: morning fasting total testosterone <strong>&lt; 264 ng/dL</strong> that stays below 264 on one to two repeats warrants a testosterone trial. <span class="hams-cite">(Ham's p. 287)</span></li>
 </ul>
-<p><strong>Evaluation</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Evaluation</strong></p>
 <ul>
 <li>Onset pattern: sudden onset with preserved sleep or masturbation erections = psychogenic; sudden with loss of both = look for a new drug; gradual with low libido = hypogonadism; gradual with intact libido (commonest) = vascular, neurogenic or other organic cause. <span class="hams-cite">(Ham's p. 288)</span></li>
 <li>Examination clues: femoral bruit or weak pedal pulses = arterial; penile plaques (Peyronie) = venous; orthostatic hypotension or loss of the bulbocavernosus reflex = neurologic; small testes and gynecomastia = hypogonadism or hyperprolactinemia. <span class="hams-cite">(Ham's p. 288)</span></li>
 <li>A home PDE5i trial is first-line evaluation and treatment: start low (<strong>sildenafil 25–50 mg</strong> or <strong>vardenafil 5–10 mg</strong>) if neurogenic ED is suspected; a poor response suggests vasculogenic ED; then try <strong>sildenafil 100 mg</strong> or <strong>vardenafil 20 mg</strong>. <span class="hams-cite">(Ham's p. 288)</span></li>
 </ul>
-<p><strong>Treatment</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treatment</strong></p>
 <ul>
 <li>PDE5i give adequate rigidity in about <strong>67%–89%</strong>; avanafil was less effective than sildenafil and tadalafil (2021 meta-analysis). Men with diabetes or after prostatectomy respond less. As-needed dosing is preferable to daily for most. <span class="hams-cite">(Ham's p. 288)</span></li>
 <li>PDE5i profiles: sildenafil onset <strong>60 min</strong>, <strong>4 h</strong>, <strong>25–100 mg</strong> (photophobia, blurred vision); vardenafil <strong>45 min</strong>, 4 h, <strong>5–20 mg</strong>, avoid with QT prolongation and class IA/III antiarrhythmics; tadalafil <strong>45–60 min</strong>, <strong>24–36 h</strong>, 5–20 mg (myalgia, limb pain); avanafil <strong>30 min</strong>, <strong>5 h</strong>, <strong>100 mg</strong>, avoid in severe renal or hepatic impairment. <span class="hams-cite">(Ham's p. 289)</span></li>

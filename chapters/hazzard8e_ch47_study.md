@@ -325,22 +325,22 @@ Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-w
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch20">Ham's chapter 20: Constipation and Fecal Incontinence</h3>
-<p><strong>Definition, prevalence and types</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definition, prevalence and types</strong></p>
 <ul>
 <li>Fecal incontinence (International Continence Society): stool, liquid or solid, passed without control and causing a social or hygiene burden. It affects up to <strong>15%</strong> of older women and men; ask about it as "accidental bowel leakage". <span class="hams-cite">(Ham's p. 200–202)</span></li>
 <li>Three FI types: <strong>urgency FI</strong> (strong urge, often liquid stool), <strong>passive FI</strong> (leakage without the urge, cannot tell gas from stool, seepage after defecation) and <strong>overflow FI</strong> (around an impaction, with constipation; treat the constipation). <span class="hams-cite">(Ham's p. 201)</span></li>
 <li>Drugs causing loose stool: time-limited diarrhea with metformin, high-dose PPIs, acetylcholinesterase inhibitors, SSRIs, colchicine and chemotherapy; antibiotics alter flora; toxic digoxin levels; tube feeds. <span class="hams-cite">(Ham's p. 202)</span></li>
 <li>Endoanal ultrasound (two- or three-dimensional) evaluates structural defects of the internal and external anal sphincters in FI. <span class="hams-cite">(Ham's p. 203)</span></li>
 </ul>
-<p><strong>Conservative and drug treatment</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Conservative and drug treatment</strong></p>
 <ul>
 <li>Combined conservative measures (diet, bowel habit training, pelvic floor training with or without biofeedback) improve mild FI by <strong>50% to 95%</strong>. Avoid triggers such as lactose; psyllium or gum arabic improved diarrhea-predominant FI in a small trial. <span class="hams-cite">(Ham's p. 206)</span></li>
 <li>Biofeedback needs awareness of defecation and active participation; cognitively impaired older adults and spinal cord injury are poor candidates. In two RCTs, loperamide and biofeedback were no better than educational advice alone; home electrical stimulation was no better than sham. <span class="hams-cite">(Ham's p. 206)</span></li>
 <li>For diarrhea-associated FI, avoid <strong>diphenoxylate plus atropine</strong> (anticholinergic) and use <strong>loperamide</strong> (similar efficacy); if antidiarrheals fail, try <strong>cholestyramine</strong> for bile-acid diarrhea. <span class="hams-cite">(Ham's p. 206)</span></li>
 </ul>
-<p><strong>Procedures and skin care</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Procedures and skin care</strong></p>
 <ul>
 <li>After failed conservative care: office perianal injection of <strong>dextranomer microspheres with hyaluronic acid</strong> reduced FI episodes (long-term data lacking); other injectables have not helped. <span class="hams-cite">(Ham's p. 207)</span></li>
 <li><strong>Percutaneous tibial nerve stimulation</strong> usually needs about <strong>12 weeks</strong>; RCTs showed benefit except in urge-predominant FI. Next is an implanted sacral nerve (S3) stimulator. <span class="hams-cite">(Ham's p. 207)</span></li>
@@ -348,18 +348,18 @@ Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-w
 <li>Incontinence-associated dermatitis: skin barrier creams (often zinc oxide and dimethicone) to prevent and treat erythema and maceration. <span class="hams-cite">(Ham's p. 207)</span></li>
 </ul>
 <h3 id="hams-ch37">Ham's chapter 37: Urinary Incontinence</h3>
-<p><strong>Prevalence and age-related changes</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence and age-related changes</strong></p>
 <ul>
 <li>Differs from Hazzard p. 699: Ham's gives UI prevalence of <strong>15% to 30%</strong> in community-dwelling adults over <strong>65</strong> and up to <strong>70%</strong> in nursing homes; Hazzard gives about <strong>35%</strong> of older community women and <strong>22%</strong> of older men, and nursing home prevalence approaching <strong>60%</strong>. <span class="hams-cite">(Ham's p. 390)</span></li>
 <li>Maximum detrusor voiding contraction is on average <strong>30%</strong> weaker in older women and <strong>12%</strong> weaker in aged men. Recent data link detrusor overactivity to <strong>frailty, not age</strong>. <span class="hams-cite">(Ham's p. 392)</span></li>
 </ul>
-<p><strong>Types and contributors</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Types and contributors</strong></p>
 <ul>
 <li>Overflow incontinence: leakage with <strong>&gt; 300 mL</strong> left in the bladder after voiding; retention is <em>chronic</em> when &gt; 300 mL is found twice or more over <strong>6 months</strong>. Leakage is worse standing and minimal lying down. <span class="hams-cite">(Ham's p. 392)</span></li>
 <li>Ham's treats "functional incontinence" as an outdated category; current guidelines regard functional impairment as a contributor to the other types. <span class="hams-cite">(Ham's p. 392)</span></li>
 <li>Further contributors: <strong>vitamin B-12 deficiency</strong> (impaired sensation, detrusor underactivity), sleep apnea (nocturia), COPD/asthma cough (SUI), and <strong>SGLT2 inhibitors</strong> (diuresis, polyuria). Daytime compression stockings reduce nocturia from venous insufficiency. <span class="hams-cite">(Ham's p. 392–393)</span></li>
 </ul>
-<p><strong>Evaluation</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Evaluation</strong></p>
 <ul>
 <li>Red flags for prompt urology referral: sudden onset or sudden worsening of UI, hematuria, or pain. <span class="hams-cite">(Ham's p. 393)</span></li>
 <li><strong>ICIQ-UI Short Form</strong>: score = sum of items 3 (frequency, 0–5), 4 (amount, 0–6) and 5 (interference, 0–10). The UDI-6 is the other validated questionnaire. <span class="hams-cite">(Ham's p. 393–394)</span></li>
@@ -367,7 +367,7 @@ Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-w
 <li>Differs from Hazzard p. 707: Ham's says that, without consensus, a PVR <strong>greater than 300 mL</strong> is often used as elevated; Hazzard calls a PVR <strong>greater than 200 mL</strong> abnormal (100–200 mL interpreted with symptoms). <span class="hams-cite">(Ham's p. 395)</span></li>
 <li>Urodynamics are not for initial evaluation; their results do not correlate consistently with the success of SUI surgery. <span class="hams-cite">(Ham's p. 395)</span></li>
 </ul>
-<p><strong>Behavioral treatment</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Behavioral treatment</strong></p>
 <ul>
 <li>Bladder training (LOE B; urge, stress, mixed and post-prostatectomy UI): start voiding every <strong>2 h</strong> or at the shortest diary interval; after <strong>2 days</strong> without UI, lengthen the interval by <strong>30–60 minutes</strong> up to <strong>4 h</strong>. Benefit is sustained only with routine practice. <span class="hams-cite">(Ham's p. 396)</span></li>
 <li>Ham's PFMT protocol: isolated contraction held <strong>6 to 8 seconds</strong>, <strong>8 to 12</strong> repetitions per set, three sets three to four times a week, for at least <strong>15 to 20 weeks</strong>, progressing positions and alternating fast and slow contractions. <span class="hams-cite">(Ham's p. 396)</span></li>
@@ -376,19 +376,19 @@ Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-w
 <li>Lifestyle: fluids <strong>32 to 64 ounces/day</strong> spread through the day and greatly limited after supper; weight loss reduces episodes of all UI types and is the only behavioral treatment with LOE A; heavy smoking (<strong>&gt; 20</strong> cigarettes/day) is linked to all UI types. <span class="hams-cite">(Ham's p. 396–397)</span></li>
 <li>For SUI, the pessary-like device <strong>Uresta</strong> reduced exercise-related leakage for up to <strong>12 months</strong> with high satisfaction (Impressa also has some evidence); conventional pessaries have limited evidence. <span class="hams-cite">(Ham's p. 397)</span></li>
 </ul>
-<p><strong>Drugs</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Drugs</strong></p>
 <ul>
 <li>OAB drug steps: prefer long-acting antimuscarinics; if one fails, escalate the dose, switch antimuscarinic, use a beta-3 agonist, or combine antimuscarinic plus beta-3 agonist; assess total anticholinergic burden first and monitor PVR. <span class="hams-cite">(Ham's p. 397)</span></li>
 <li>Renal and other cautions: <strong>solifenacin</strong> max <strong>5 mg</strong> and <strong>fesoterodine</strong> max <strong>4 mg</strong> if CrCl <strong>&lt; 30</strong>; darifenacin causes gastric retention and is not for severe liver impairment; tolterodine has P450 interactions; vibegron has no blood-pressure effect. Monitor PVR with antimuscarinic plus beta-3 combinations. <span class="hams-cite">(Ham's p. 397)</span></li>
 <li>Vaginal estrogen for LUTS with GSM: trials should last at least <strong>3 months</strong>. <span class="hams-cite">(Ham's p. 397)</span></li>
 </ul>
-<p><strong>Procedures</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Procedures</strong></p>
 <ul>
 <li>Intradetrusor botulinum toxin (strong recommendation) lasts <strong>6 to 12 months</strong>, with repeat injections often needed; UTI is the commonest complication, and retention may require clean intermittent catheterization. Sacral neuromodulation needs lifelong surveillance (lead displacement, malfunction, battery). <span class="hams-cite">(Ham's p. 397–398)</span></li>
 <li>Women's SUI surgery: colposuspension, midurethral sling or autologous sling; <strong>83%</strong> satisfied at <strong>5 years</strong> after sling. Age independently raises mesh erosion and groin pain, with less improvement and more retreatment; obesity and mixed UI lower success. <span class="hams-cite">(Ham's p. 398)</span></li>
 <li>Urethral bulking agents: a lower-efficacy, low-risk option for women (repeat injections likely); <strong>not recommended for men</strong> with post-prostatectomy UI. For moderate or severe post-prostatectomy SUI, an artificial sphincter can cure but carries high complication, failure and explantation risks. <span class="hams-cite">(Ham's p. 398)</span></li>
 </ul>
-<p><strong>Frail and long-term care patients</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Frail and long-term care patients</strong></p>
 <ul>
 <li>Frail and long-term care patients: use antimuscarinics cautiously, as beta-3 agonists are better tolerated; mobility exercise lowers incontinence. <span class="hams-cite">(Ham's p. 398)</span></li>
 </ul>

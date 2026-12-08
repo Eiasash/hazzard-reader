@@ -304,21 +304,21 @@ After myocardial infarction, the book specifies <strong>more than 40 days after 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
 <h3 id="hams-ch18">Ham's chapter 18: Anticoagulation</h3>
-<p><strong>AF burden and the evidence for anticoagulation</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>AF burden and the evidence for anticoagulation</strong></p>
 <ul>
 <li>Nearly <strong>10%</strong> of people aged <strong>65</strong> and older have AF, and about <strong>15%–20%</strong> of strokes occur in patients with underlying AF. <span class="hams-cite">(Ham's p. 185)</span></li>
 <li>Anticoagulants are far more effective than antiplatelet agents. In <strong>BAFTA</strong> (AF patients <strong>≥ 75</strong> in primary care, <strong>973</strong> randomized), warfarin versus aspirin <strong>75 mg</strong> reduced thromboembolism by <strong>&gt; 50%</strong>. <span class="hams-cite">(Ham's p. 185)</span></li>
 <li>Versus placebo or control, warfarin reduces stroke and systemic embolism by <strong>67%</strong>, ischemic stroke by <strong>65%</strong> and all-cause mortality by <strong>26%</strong>. <span class="hams-cite">(Ham's p. 185)</span></li>
 </ul>
-<p><strong>Risk stratification</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk stratification</strong></p>
 <ul>
 <li>The 2019 AHA/ACC/HRS recommendation for anticoagulation at CHA<sub>2</sub>DS<sub>2</sub>-VASc ≥ 2 (men) or ≥ 3 (women) is class I, LOE A; anticoagulation <em>should be considered</em> at a score of <strong>1</strong> in men and <strong>2</strong> in women. <span class="hams-cite">(Ham's p. 185)</span></li>
 <li>HAS-BLED has only limited predictive power; in the chapter's case a score of <strong>2</strong> carries a <strong>4.1%</strong> risk. <span class="hams-cite">(Ham's p. 185–187)</span></li>
 <li>In a 2018 cohort of people <strong>≥ 90</strong> with AF, anticoagulation averted <strong>fifteen strokes per 1000</strong> (NNT = <strong>67</strong>); warfarin gave a positive net clinical benefit and oral anticoagulants were also linked to less intracranial hemorrhage, so anticoagulation should still be considered at this age. <span class="hams-cite">(Ham's p. 185–186)</span></li>
 </ul>
-<p><strong>Falls, frailty and deprescribing</strong></p>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Falls, frailty and deprescribing</strong></p>
 <ul>
 <li>In older adults with frequent falls, those on anticoagulants bled at a similar rate to those not on them, but those who did bleed had higher mortality (NNH = <strong>7</strong>). <span class="hams-cite">(Ham's p. 187)</span></li>
 <li>Stopping anticoagulation is worth considering in severe frailty, short life expectancy or rising bleeding risk. <span class="hams-cite">(Ham's p. 187)</span></li>
