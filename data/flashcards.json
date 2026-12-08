@@ -16155,7 +16155,7 @@
     "id": "ch66-study-1",
     "chapter": "66",
     "front": "What should be established before labeling new psychosis as primary?",
-    "back": "The baseline, time course, medical and drug exposures, mood state and cognitive trajectory, using collateral history when available (p1025–1027).",
+    "back": "Establish baseline function, time course, medical and drug exposures, substance use or withdrawal, mood state, and cognitive trajectory using collateral history when available—ruling out delirium first (p1025–1027).",
     "questionIds": [],
     "recallKeys": [
       "66s:1"
@@ -16168,7 +16168,7 @@
     "id": "ch66-study-2",
     "chapter": "66",
     "front": "How does delusional disorder differ from schizophrenia?",
-    "back": "Persistent delusions predominate without the broader pattern of disorganization and other characteristic symptoms of schizophrenia (p1026).",
+    "back": "Persistent delusions (at least 1 month) predominate without the broader pattern of disorganized speech or behavior, prominent hallucinations, or negative symptoms characteristic of schizophrenia (p1026).",
     "questionIds": [],
     "recallKeys": [
       "66s:2"
@@ -16181,7 +16181,7 @@
     "id": "ch66-study-3",
     "chapter": "66",
     "front": "Why is an antipsychotic decision particularly consequential in dementia?",
-    "back": "Older adults are vulnerable to adverse effects, and treatment of dementia-related psychosis carries excess mortality risk. Weigh indication and alternatives (p1027–1028).",
+    "back": "Older adults have heightened pharmacokinetic and dopaminergic vulnerability to adverse effects, and both typical and atypical antipsychotics carry a boxed warning for increased mortality and cerebrovascular events in dementia-related psychosis (and severe sensitivity in Lewy body disease, even to quetiapine). Prioritize nonpharmacological strategies, document informed consent, start at 25%–50% of the younger-adult dose, and taper periodically (p1027–1028).",
     "questionIds": [],
     "recallKeys": [
       "66s:3"
@@ -16194,7 +16194,7 @@
     "id": "ch66-study-4",
     "chapter": "66",
     "front": "What should an interview cover when suicide risk is suspected?",
-    "back": "Ask directly about thoughts, intent, plans, access to means, prior behavior and available protective supports (p1029–1031).",
+    "back": "Ask directly (which does not increase suicidal ideation) about present thoughts, intent, specific plans, lethality, preparatory steps, access to lethal means, prior attempts, and protective supports (p1029–1031).",
     "questionIds": [],
     "recallKeys": [
       "66s:4"
@@ -16207,7 +16207,7 @@
     "id": "ch66-study-5",
     "chapter": "66",
     "front": "What response is appropriate to high acute suicide risk?",
-    "back": "Arrange emergent mental-health evaluation, protect the patient and engage appropriate supports (p1030–1031).",
+    "back": "Arrange emergent mental health evaluation, ensure immediate safety and supervision, remove lethal means (such as firearms), engage family/supports, and use collaborative safety planning rather than a no-suicide contract (p1030–1031).",
     "questionIds": [],
     "recallKeys": [
       "66s:5"
@@ -16220,7 +16220,7 @@
     "id": "ch66-study-6",
     "chapter": "66",
     "front": "What symptom distinguishes generalized anxiety from ordinary transient concern?",
-    "back": "Persistent excessive worry that is hard to control and interferes with everyday life (p1032–1033).",
+    "back": "Persistent, excessive, difficult-to-control worry (for at least 6 months with at least 3 of 6 somatic/cognitive symptoms under DSM-5-TR) that interferes with daily functioning (p1032–1033).",
     "questionIds": [],
     "recallKeys": [
       "66s:6"
@@ -16233,7 +16233,7 @@
     "id": "ch66-study-7",
     "chapter": "66",
     "front": "Why investigate physical causes of newly appearing panic symptoms in late life?",
-    "back": "Cardiopulmonary or neurologic disease and medication or substance effects can mimic a panic episode (p1032–1033).",
+    "back": "Panic disorder rarely begins after age 65, so new late-life panic attacks carry a substantial probability of underlying cardiopulmonary or neurologic disease (such as Parkinson disease, COPD/asthma exacerbation, or angina) or medication/substance effects (p1032–1033).",
     "questionIds": [],
     "recallKeys": [
       "66s:7"
@@ -16246,7 +16246,7 @@
     "id": "ch66-study-8",
     "chapter": "66",
     "front": "Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?",
-    "back": "An SSRI or SNRI, alongside appropriate psychotherapy, after reviewing potentially aggravating medications (p1033–1034).",
+    "back": "A selective serotonin reuptake inhibitor (SSRI) (such as citalopram, capped at 20 mg/day over age 60) or a serotonin-norepinephrine reuptake inhibitor (SNRI), alongside ongoing psychotherapy and after reviewing potentially aggravating medications (p1033–1034).",
     "questionIds": [],
     "recallKeys": [
       "66s:8"
@@ -16259,7 +16259,7 @@
     "id": "ch66-study-9",
     "chapter": "66",
     "front": "What medication review should precede a new anxiolytic?",
-    "back": "Look for unnecessary drugs or adverse effects that can provoke anxiety or confusion. The chapter gives anticholinergic bladder treatment as an example (p1034).",
+    "back": "Identify and reduce unnecessary polypharmacy or aggravating drugs that provoke subclinical delirium or anxiety—such as reducing oxybutynin in overactive bladder (p1034).",
     "questionIds": [],
     "recallKeys": [
       "66s:9"
@@ -16272,7 +16272,7 @@
     "id": "ch66-study-10",
     "chapter": "66",
     "front": "How does the chapter approach initial anxiolytic dosing in older adults?",
-    "back": "Generally start at about half the usual younger adult starting dose. Assess benefit, tolerance and the individual agent's limits (p1034).",
+    "back": "Start at about half the usual younger-adult starting dose, reassess early tolerability and response over weeks (monitoring serum sodium for SIADH with SSRIs, SNRIs, TCAs, and mirtazapine per Beers 2023 Table 4), and respect geriatric ceilings (citalopram ≤20 mg/day over age 60; escitalopram 10 mg/day) (p1034).",
     "questionIds": [],
     "recallKeys": [
       "66s:10"
@@ -16285,7 +16285,7 @@
     "id": "ch66-study-11",
     "chapter": "66",
     "front": "Is buspirone an immediate rescue medicine in this discussion?",
-    "back": "No. The book describes 2–4 weeks to maximal efficacy in generalized anxiety (p1034).",
+    "back": "No. Buspirone generally requires 2 to 4 weeks to reach maximal efficacy in generalized anxiety disorder (p1034).",
     "questionIds": [],
     "recallKeys": [
       "66s:11"
@@ -16298,7 +16298,7 @@
     "id": "ch66-study-12",
     "chapter": "66",
     "front": "Why be cautious with benzodiazepines in late-life anxiety?",
-    "back": "They can impair cognition and driving, increase falls and cause physical dependence (p1034).",
+    "back": "All benzodiazepines impair cognition and driving, increase delirium, falls, and fractures, cause physiological dependence with withdrawal risk, and increase overdose and respiratory-depression risk when combined with opioids (AGS Beers 2023 Tables 2 and 5) (p1034, p1038).",
     "questionIds": [],
     "recallKeys": [
       "66s:12"
@@ -16311,7 +16311,7 @@
     "id": "ch66-study-13",
     "chapter": "66",
     "front": "Which approaches have a durable role in insomnia management?",
-    "back": "Investigate perpetuating conditions and use cognitive behavioral therapy for insomnia. Consider sleep-disordered breathing and other primary sleep disorders (p1034–1036).",
+    "back": "Investigate perpetuating medical, psychiatric, and medication causes, rule out primary sleep disorders (sleep-disordered breathing, RLS/PLMS, RBD, circadian advance), and use cognitive behavioral therapy for insomnia (CBT-I) as first-line treatment while avoiding Z-drugs (AGS Beers 2023 Table 2) (p1034–1036).",
     "questionIds": [],
     "recallKeys": [
       "66s:13"
@@ -16324,7 +16324,7 @@
     "id": "ch66-study-14",
     "chapter": "66",
     "front": "How can a longstanding personality pattern be distinguished from a newly active illness?",
-    "back": "Establish lifelong interpersonal patterns and assess recent changes, comorbid mood or anxiety illness, delirium and cognitive change (p1039–1040).",
+    "back": "Establish lifelong interpersonal and coping patterns across settings from multiple informants (onset in adolescence/early adulthood) and first identify and treat newly active mood, anxiety, cognitive, or medical illness (p1039–1040).",
     "questionIds": [],
     "recallKeys": [
       "66s:14"
@@ -16337,7 +16337,7 @@
     "id": "ch66-study-15",
     "chapter": "66",
     "front": "What can successful aging mean in someone with chronic psychiatric illness?",
-    "back": "Adaptation, resilience, meaningful social participation and functional gains may coexist with an ongoing diagnosis (p1040–1041).",
+    "back": "Adaptation, resilience, optimism, meaningful social participation, and functional or symptomatic gains (including better adherence and occasional sustained remission in older schizophrenia) can coexist with an ongoing diagnosis (p1040–1041).",
     "questionIds": [],
     "recallKeys": [
       "66s:15"
@@ -16350,7 +16350,7 @@
     "id": "ch10-study-1",
     "chapter": "10",
     "front": "Which four abilities are required to make a capable decision?",
-    "back": "Understanding, appreciation, reasoning and expressing a choice (p151–152).",
+    "back": "Understanding, appreciation, reasoning, and expressing a choice (p151–152, Table 10-1).",
     "questionIds": [],
     "recallKeys": [
       "10s:1"
@@ -16363,7 +16363,7 @@
     "id": "ch10-study-2",
     "chapter": "10",
     "front": "Which question tests understanding?",
-    "back": "Ask the patient to explain the condition, available options and likely consequences in their own words (p152).",
+    "back": "Ask the patient to explain the condition, available options, and likely consequences in their own words (p152).",
     "questionIds": [],
     "recallKeys": [
       "10s:2"
@@ -16376,7 +16376,7 @@
     "id": "ch10-study-3",
     "chapter": "10",
     "front": "How do you move from understanding to appreciation?",
-    "back": "Ask how the described risks, benefits and outcomes would affect this individual personally (p152).",
+    "back": "Ask how the described risks, benefits, and outcomes would affect this individual personally (p152).",
     "questionIds": [],
     "recallKeys": [
       "10s:3"
@@ -16402,7 +16402,7 @@
     "id": "ch10-study-5",
     "chapter": "10",
     "front": "What must the assessment establish about the patient's choice?",
-    "back": "That the patient can communicate a decision. A person with capacity may also choose to delegate decision making (p152).",
+    "back": "That the patient can communicate a decision (the lowest bar). A person with capacity may also voluntarily choose to delegate decision making (p152).",
     "questionIds": [],
     "recallKeys": [
       "10s:5"
@@ -16415,7 +16415,7 @@
     "id": "ch10-study-6",
     "chapter": "10",
     "front": "Why clarify hearing and language before reaching a conclusion?",
-    "back": "A failure of communication can look like poor understanding. Present the information so the patient can access it and then reassess (p152).",
+    "back": "A communication barrier can look like poor understanding. Present the information in an accessible form and then reassess (p152).",
     "questionIds": [],
     "recallKeys": [
       "10s:6"
@@ -16427,8 +16427,8 @@
   {
     "id": "ch10-study-7",
     "chapter": "10",
-    "front": "Where do memory, language and frontal executive functions fit?",
-    "back": "They enable comprehension, retention, comparison and communication. They are underlying abilities rather than substitutes for the four criteria (p151–153).",
+    "front": "Where do memory, language, and frontal executive functions fit?",
+    "back": "They enable comprehension, retention, comparison, and communication. They are underlying cortical abilities rather than substitutes for the four required criteria (p151–153).",
     "questionIds": [],
     "recallKeys": [
       "10s:7"
@@ -16441,7 +16441,7 @@
     "id": "ch10-study-8",
     "chapter": "10",
     "front": "Can a screening score establish capacity for a particular decision?",
-    "back": "No cutoff settles the question. Evaluate the abilities needed for the actual decision under consideration (p153–154).",
+    "back": "No single cutoff settles the question. Evaluate the four abilities needed for the actual decision under consideration (p153–154).",
     "questionIds": [],
     "recallKeys": [
       "10s:8"
@@ -16454,7 +16454,7 @@
     "id": "ch10-study-9",
     "chapter": "10",
     "front": "Why ask a patient why they are making a choice in private when appropriate?",
-    "back": "The answer may clarify their values or reveal coercion or undue influence. Interpretation depends on the circumstances (p153–154).",
+    "back": "The answer may clarify their values or reveal coercion or undue influence. Interpretation depends on the clinical circumstances (p153–154).",
     "questionIds": [],
     "recallKeys": [
       "10s:9"
@@ -16467,7 +16467,7 @@
     "id": "ch10-study-10",
     "chapter": "10",
     "front": "Does inability to manage bills establish incapacity to consent to medical treatment?",
-    "back": "No. These require different abilities. Look for observed financial errors and examine capacity for the treatment separately (p154).",
+    "back": "No. Capacity is task-specific and these tasks require different abilities. Look for observed financial errors and examine treatment capacity separately (p154).",
     "questionIds": [],
     "recallKeys": [
       "10s:10"
@@ -16480,7 +16480,7 @@
     "id": "ch10-study-11",
     "chapter": "10",
     "front": "What belongs in documentation of a treatment decision?",
-    "back": "The options including no treatment, the patient's account of potential outcomes, how they apply personally, the reasons and the expressed choice (p154).",
+    "back": "The options including no treatment, the patient's account of potential outcomes, how they apply personally, the reasons and values behind the choice, and the expressed choice (p154).",
     "questionIds": [],
     "recallKeys": [
       "10s:11"
@@ -16493,7 +16493,7 @@
     "id": "ch10-study-12",
     "chapter": "10",
     "front": "What arrangement can suffice when financial capacity is impaired?",
-    "back": "A previously authorized power of attorney or appropriate assistance may make formal guardianship unnecessary, depending on circumstances (p153–154).",
+    "back": "A previously authorized power of attorney (POA) or appropriate assistance may make formal guardianship unnecessary, depending on insight and circumstances (p153–154).",
     "questionIds": [],
     "recallKeys": [
       "10s:12"
@@ -16506,7 +16506,7 @@
     "id": "ch10-study-13",
     "chapter": "10",
     "front": "How should an uncertain period of incapacity be approached?",
-    "back": "Use interim decision support and an appropriate surrogate—following known prior wishes, or protecting life and continued function if wishes are unknown—while treating reversible problems and reassessing potential recovery (p155).",
+    "back": "Postpone non-urgent choices if feasible, or use an interim surrogate—following known prior wishes, or erring toward aggressive protection of life or continued function if wishes are unknown—while treating reversible causes and reassessing recovery (p155).",
     "questionIds": [],
     "recallKeys": [
       "10s:13"
@@ -16519,7 +16519,7 @@
     "id": "ch10-study-14",
     "chapter": "10",
     "front": "How do substituted judgment and best interests differ?",
-    "back": "Substituted judgment follows what the person would have chosen. Best interests guides decisions when those preferences cannot be established (p153, p155; Chapter 72, pp1102–1103).",
+    "back": "Substituted judgment follows what the person would have chosen based on prior wishes and beliefs. Best interests guides decisions when those preferences cannot be established (p153, p155; Ch 72 pp1102–1103).",
     "questionIds": [],
     "recallKeys": [
       "10s:14"
@@ -16532,7 +16532,7 @@
     "id": "ch10-study-15",
     "chapter": "10",
     "front": "How can an individual participate even if unable to give full consent?",
-    "back": "Seek assent and attend to preferences or distress, alongside the surrogate's informed decision; cooperation may be essential to the intervention (p155).",
+    "back": "Seek assent and attend to present preferences or distress alongside the surrogate's informed consent; cooperation may be essential to carry out the intervention (p155).",
     "questionIds": [],
     "recallKeys": [
       "10s:15"
@@ -17091,8 +17091,8 @@
   {
     "id": "ch28-study-1",
     "chapter": "28",
-    "front": "Which factors determine the choice between general, regional and monitored anesthesia?",
-    "back": "The procedure, comorbidities, risks and patient or surrogate preferences, discussed with the anesthesia team (p384, p388).",
+    "front": "Which factors determine the choice between general, regional, and monitored anesthesia?",
+    "back": "The planned procedure, medical comorbidities, surgical and anesthetic risks, and patient or surrogate preferences, discussed with the anesthesia team (p384, p388).",
     "questionIds": [],
     "recallKeys": [
       "28s:1"
@@ -17105,7 +17105,7 @@
     "id": "ch28-study-2",
     "chapter": "28",
     "front": "Why should induction drugs be given slowly in smaller increments?",
-    "back": "Changes in distribution and clearance increase sensitivity; the hemodynamic response may be accentuated or delayed (p385–386).",
+    "back": "Impaired initial distribution and reduced hepatic clearance increase sensitivity in older adults; hemodynamic responses may be accentuated and delayed (p385–386).",
     "questionIds": [],
     "recallKeys": [
       "28s:2"
@@ -17118,7 +17118,7 @@
     "id": "ch28-study-3",
     "chapter": "28",
     "front": "What is a major concern with propofol induction in an older patient?",
-    "back": "Hypotension. Titrate to effect while monitoring circulation (p386).",
+    "back": "Hypotension (alongside pain on injection); reduce the dose, titrate slowly to effect, and monitor circulation closely (p386).",
     "questionIds": [],
     "recallKeys": [
       "28s:3"
@@ -17131,7 +17131,7 @@
     "id": "ch28-study-4",
     "chapter": "28",
     "front": "Why does kidney function affect the choice or dosing of morphine?",
-    "back": "Its active metabolite morphine-6-glucuronide can accumulate when renal clearance is impaired, increasing risk of prolonged opioid effects (p386).",
+    "back": "Elimination of its pharmacologically active metabolite morphine-6-glucuronide is impaired in renal failure, increasing the risk of delayed somnolence and prolonged respiratory depression (p386).",
     "questionIds": [],
     "recallKeys": [
       "28s:4"
@@ -17144,7 +17144,7 @@
     "id": "ch28-study-5",
     "chapter": "28",
     "front": "Why verify recovery from a neuromuscular block before extubation?",
-    "back": "Residual blockade can impair pharyngeal function and predispose to aspiration (p385).",
+    "back": "Even small residual blockade profoundly impairs pharyngeal muscle function and predisposes to silent aspiration and aspiration pneumonia; monitor objectively (current ASA 2023 standard: quantitative train-of-four ratio ≥0.9 at the adductor pollicis) (p385, p387).",
     "questionIds": [],
     "recallKeys": [
       "28s:5"
@@ -17157,7 +17157,7 @@
     "id": "ch28-study-6",
     "chapter": "28",
     "front": "What can processed EEG add to routine anesthetic monitoring?",
-    "back": "An additional estimate of depth when usual signals are difficult to interpret, supporting titration while avoiding both excessive anesthesia and awareness (p385).",
+    "back": "An additional estimate of anesthetic depth when standard clinical cues are unreliable, helping avoid excessive depth/burst suppression and hypotension while preventing awareness; ENGAGES showed no routine delirium reduction, so it is a practical option in preexisting cognitive impairment or when rapid emergence is desired (p385, p390).",
     "questionIds": [],
     "recallKeys": [
       "28s:6"
@@ -17170,7 +17170,7 @@
     "id": "ch28-study-7",
     "chapter": "28",
     "front": "What general blood pressure targets does the book describe?",
-    "back": "Within 20% of baseline, with mean arterial pressure (MAP) at least 65 mm Hg and systolic blood pressure at least 100 mm Hg. Chronic hypertension may call for higher targets (p388).",
+    "back": "Within 20% of baseline, with mean arterial pressure (MAP) at least 65 mm Hg and systolic blood pressure at least 100 mm Hg; chronic hypertension often requires targets well above 65 mm Hg (p388).",
     "questionIds": [],
     "recallKeys": [
       "28s:7"
@@ -17183,7 +17183,7 @@
     "id": "ch28-study-8",
     "chapter": "28",
     "front": "How do spinal and epidural blocks differ anatomically?",
-    "back": "A spinal block delivers local anesthetic into the subarachnoid space; an epidural acts in the epidural space (p388).",
+    "back": "A spinal block injects local anesthetic into the subarachnoid space; an epidural block acts in the epidural space (often via a catheter for continuous analgesia) (p388).",
     "questionIds": [],
     "recallKeys": [
       "28s:8"
@@ -17196,7 +17196,7 @@
     "id": "ch28-study-9",
     "chapter": "28",
     "front": "Which decisions require coordination for an anticoagulated patient receiving a neuraxial catheter?",
-    "back": "When to stop medication, place the block, maintain or remove the catheter, and restart therapy in light of agent and clearance (p388).",
+    "back": "Timing of drug cessation (following current ASRA 5th-edition indication- and dose-stratified intervals), warfarin bridging when needed, block placement, catheter maintenance and removal, and restart timing in light of drug elimination and kidney function (p388).",
     "questionIds": [],
     "recallKeys": [
       "28s:9"
@@ -17209,7 +17209,7 @@
     "id": "ch28-study-10",
     "chapter": "28",
     "front": "What must be followed in a spontaneously breathing patient receiving monitored anesthesia care?",
-    "back": "Respiratory rate, oxygen saturation, end-tidal carbon dioxide and other standard vital signs; light sedation can deepen rapidly (p388).",
+    "back": "Respiratory rate, oxygen saturation (SpO2), and end-tidal carbon dioxide (capnography values and waveforms) plus all standard ASA monitors, because light sedation can deepen rapidly and supplemental oxygen can mask hypoventilation (p388–389).",
     "questionIds": [],
     "recallKeys": [
       "28s:10"
@@ -17222,7 +17222,7 @@
     "id": "ch28-study-11",
     "chapter": "28",
     "front": "What advantage of a regional technique is well supported in the chapter?",
-    "back": "Analgesia with reduced opioid requirements. Studies cited do not establish broad superiority over general anesthesia for mortality or delirium (p388).",
+    "back": "Improved postoperative analgesia with reduced opioid requirements and fewer opioid side effects; neither the chapter's evidence nor the subsequent REGAIN and RAGA trials show superiority over general anesthesia for mortality, walking recovery, or delirium (p388).",
     "questionIds": [],
     "recallKeys": [
       "28s:11"
@@ -17235,7 +17235,7 @@
     "id": "ch28-study-12",
     "chapter": "28",
     "front": "Which postoperative syndromes use the 30-day and 12-month windows?",
-    "back": "Delayed neurocognitive recovery covers decline up to 30 days; postoperative neurocognitive disorder covers a persisting or identified decline up to 12 months (p389).",
+    "back": "Delayed neurocognitive recovery covers new cognitive decline up to 30 days after surgery; postoperative neurocognitive disorder covers decline persisting or newly diagnosed beyond 30 days and up to 12 months (p389).",
     "questionIds": [],
     "recallKeys": [
       "28s:12"
@@ -17248,7 +17248,7 @@
     "id": "ch28-study-13",
     "chapter": "28",
     "front": "Which preventive measures matter for postoperative delirium?",
-    "back": "Multicomponent care including orientation, sleep protection, sensory aids, mobilization and adequate pain treatment (p384, p390, p396).",
+    "back": "Multicomponent nonpharmacologic care—frequent orientation, early return of hearing/vision aids and dentures, sleep-wake cycle protection, early mobilization, adequate pain control, early catheter removal, hydration, nutrition, and avoiding high-risk deliriogenic drugs such as benzodiazepines and anticholinergics (p384, p390–392, p396).",
     "questionIds": [],
     "recallKeys": [
       "28s:13"
@@ -17261,7 +17261,7 @@
     "id": "ch28-study-14",
     "chapter": "28",
     "front": "What may necessitate general anesthesia or conversion during TAVR?",
-    "back": "Inability to cooperate or lie flat, specific imaging needs or a procedural complication can make sedation insufficient (p393–394).",
+    "back": "Inability to remain motionless or breathe comfortably lying flat, need for transesophageal echocardiography (TEE) imaging, a procedural complication, or need for surgical arterial cutdown (p393–394).",
     "questionIds": [],
     "recallKeys": [
       "28s:14"
@@ -17274,14 +17274,14 @@
     "id": "ch28-study-15",
     "chapter": "28",
     "front": "How should an existing Allow Natural Death order be addressed?",
-    "back": "Discuss permissible measures and goals with patient or surrogate and team, and document any modification and when it ends (p395–396).",
+    "back": "Never automatically suspend it; discuss permissible interventions and goals with the patient or surrogate, surgeon, and anesthesiologist under the three ASA categories, and document any modification along with the exact time period it remains in place (p384, p395–396).",
     "questionIds": [],
     "recallKeys": [
       "28s:15"
     ],
     "fromRecall": true,
-    "anchor": "p395",
-    "page": 395
+    "anchor": "p384",
+    "page": 384
   },
   {
     "id": "ch29-study-1",
@@ -17482,7 +17482,7 @@
     "id": "ch32-study-1",
     "chapter": "32",
     "front": "Which oral functions can influence health beyond the appearance of the teeth?",
-    "back": "Chewing and swallowing, speech, sensation and the ability to eat and interact socially (p453–454).",
+    "back": "Chewing and swallowing, speech, sensation, host defense, and the ability to eat and interact socially (p453–454).",
     "questionIds": [],
     "recallKeys": [
       "32s:1"
@@ -17495,7 +17495,7 @@
     "id": "ch32-study-2",
     "chapter": "32",
     "front": "Which structures should be inspected when screening a patient who wears dentures?",
-    "back": "Remove the denture and inspect the gums, hard and soft palate, uvula, tongue, cheeks, floor of mouth and lips as well as any remaining teeth (p459, p465).",
+    "back": "Remove all dentures first, then inspect the gums, hard and soft palate, uvula, tongue, cheeks, floor of mouth (retracting the tongue), and lips as well as any remaining teeth (p459, p465).",
     "questionIds": [],
     "recallKeys": [
       "32s:2"
@@ -17508,7 +17508,7 @@
     "id": "ch32-study-3",
     "chapter": "32",
     "front": "How do gingivitis and periodontitis differ on examination?",
-    "back": "Gingivitis affects the gums. In periodontitis, inflammation is accompanied by loss of the tissues supporting the tooth (p456).",
+    "back": "Gingivitis inflames the gingival unit (gums) alone. In periodontitis, inflammation and infection are accompanied by appreciable loss of the supporting attachment apparatus (cementum, periodontal ligament, and alveolar bone), causing bone loss and tooth mobility (p456).",
     "questionIds": [],
     "recallKeys": [
       "32s:3"
@@ -17521,7 +17521,7 @@
     "id": "ch32-study-4",
     "chapter": "32",
     "front": "Which medicines can produce gingival enlargement?",
-    "back": "Examples include nifedipine, phenytoin and cyclosporine (p456).",
+    "back": "Examples include calcium channel blockers such as nifedipine, phenytoin, and cyclosporine (p456).",
     "questionIds": [],
     "recallKeys": [
       "32s:4"
@@ -17534,7 +17534,7 @@
     "id": "ch32-study-5",
     "chapter": "32",
     "front": "Which findings belong in a dental referral?",
-    "back": "Describe abnormal tissue and the location of painful, loose, fractured, carious or missing teeth. Suspected abscess or infection warrants prompt attention (p465).",
+    "back": "Describe abnormal tissue (size, color, texture, looseness) and the location of painful, mobile, fractured, decayed, or missing teeth. Report any suspected abscess or infection immediately, and note any physician-started antibiotic to avoid duplication (p465).",
     "questionIds": [],
     "recallKeys": [
       "32s:5"
@@ -17547,7 +17547,7 @@
     "id": "ch32-study-6",
     "chapter": "32",
     "front": "What should a new complaint of dry mouth prompt you to review?",
-    "back": "Medicines, systemic disease and previous head or neck treatment. Healthy aging alone usually has little effect on salivary output (p457–458).",
+    "back": "Medications (especially anticholinergics), systemic disease (such as Sjögren disease, diabetes, dehydration), local gland obstruction, and previous head and neck radiotherapy or chemotherapy. Healthy aging alone does not appreciably diminish salivary output (p457–458).",
     "questionIds": [],
     "recallKeys": [
       "32s:6"
@@ -17560,7 +17560,7 @@
     "id": "ch32-study-7",
     "chapter": "32",
     "front": "When might sugar-free gum or a salivary stimulant help?",
-    "back": "When residual secretory tissue can respond. Chewing or gustatory stimulation can supplement medication review (p458).",
+    "back": "Only when residual functional salivary gland tissue remains to respond. Sugar-free chewing or gustatory stimulation supplements medication review (p458).",
     "questionIds": [],
     "recallKeys": [
       "32s:7"
@@ -17573,7 +17573,7 @@
     "id": "ch32-study-8",
     "chapter": "32",
     "front": "What drug doses does the chapter describe for salivary stimulation?",
-    "back": "Pilocarpine 5 mg three times daily and at bedtime, or cevimeline 30 mg three times daily, when secretory capacity remains (p458).",
+    "back": "Hazzard lists pilocarpine 5 mg three times daily and at bedtime or cevimeline 30 mg three times daily when residual secretory capacity remains (p458). Per prescribing labels, pilocarpine starts at 5 mg three times daily for head-and-neck radiotherapy xerostomia (5 mg four times daily for Sjögren disease), cevimeline is approved only for Sjögren disease, and both are contraindicated in uncontrolled asthma, narrow-angle glaucoma, and acute iritis.",
     "questionIds": [],
     "recallKeys": [
       "32s:8"
@@ -17586,7 +17586,7 @@
     "id": "ch32-study-9",
     "chapter": "32",
     "front": "What can help when little or no salivary function remains?",
-    "back": "A substitute, rinse or moisturizing gel; sugar-free fluids and lip lubrication can also improve comfort (p458).",
+    "back": "Saliva substitutes, oral rinses, and moisturizing gels, alongside frequent noncarbonated sugar- and caffeine-free fluids, topical fluoride, twice-daily oral hygiene, overnight denture removal, and lip lubrication (p458).",
     "questionIds": [],
     "recallKeys": [
       "32s:9"
@@ -17599,7 +17599,7 @@
     "id": "ch32-study-10",
     "chapter": "32",
     "front": "Why examine beneath a poorly fitting denture?",
-    "back": "Mechanical trauma can cause hyperplasia, and candidiasis may be visible on the covered mucosa (p459).",
+    "back": "Mechanical trauma can cause pressure ulcers and mucosal hyperplasia, and oral candidiasis (often with angular cheilitis) frequently involves the denture-bearing mucosa (p459).",
     "questionIds": [],
     "recallKeys": [
       "32s:10"
@@ -17612,7 +17612,7 @@
     "id": "ch32-study-11",
     "chapter": "32",
     "front": "When should a persistent oral lesion be biopsied?",
-    "back": "When it has not healed within 2 to 3 weeks after suspected causes have been removed (p460–461).",
+    "back": "When it has not healed completely within 2 to 3 weeks after suspected causes (such as an ill-fitting denture or offending drug) have been removed (Harrison 22e: >2 weeks); include direct immunofluorescence if autoimmune blistering disease is suspected (p460–461).",
     "questionIds": [],
     "recallKeys": [
       "32s:11"
@@ -17625,7 +17625,7 @@
     "id": "ch32-study-12",
     "chapter": "32",
     "front": "Which assessment should precede cancer therapy?",
-    "back": "Comprehensive dental assessment with treatment of oral infection and discussion of anticipated oral complications (p461).",
+    "back": "A comprehensive oral and dental assessment with treatment of focal sources of infection (caries, periodontal or dentoalveolar infection) and counseling on surgery, radiotherapy (mucositis, salivary hypofunction, osteoradionecrosis), and chemotherapy oral complications (p461).",
     "questionIds": [],
     "recallKeys": [
       "32s:12"
@@ -17638,7 +17638,7 @@
     "id": "ch32-study-13",
     "chapter": "32",
     "front": "What can make food seem tasteless despite modest age-related taste changes?",
-    "back": "Impaired smell and medications can contribute; ask about both when reviewing intake (p458–459).",
+    "back": "Impaired olfaction (the main driver of age-related flavor loss), prescription medications (associated with a threefold rise in taste complaints), salivary hypofunction, oral candidiasis, and poorly fitting dentures (p458–459).",
     "questionIds": [],
     "recallKeys": [
       "32s:13"
@@ -17651,7 +17651,7 @@
     "id": "ch32-study-14",
     "chapter": "32",
     "front": "What adaptations can preserve oral hygiene when grip is poor?",
-    "back": "A modified handle or electric brush and reliable caregiver assistance when needed (p466).",
+    "back": "Enlarge the toothbrush handle (sponge with medical tape, tennis or racquet ball with two slits, bicycle handle) or use an electric toothbrush, paired with reliable caregiver assistance at least twice daily when needed (p466).",
     "questionIds": [],
     "recallKeys": [
       "32s:14"
@@ -17664,7 +17664,7 @@
     "id": "ch32-study-15",
     "chapter": "32",
     "front": "How might the aims of dental care change near the end of life?",
-    "back": "Focus on freedom from pain, comfort, dignity, safety and remaining oral function (p465).",
+    "back": "Shift from aggressive restoration toward freedom from pain, comfort, safety, dignity, and preservation of remaining oral function—while still inspecting for painful teeth, hazardous loose appliances, or treatable infection (p465).",
     "questionIds": [],
     "recallKeys": [
       "32s:15"
