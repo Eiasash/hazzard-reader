@@ -105,7 +105,7 @@ window.HazzardStudyHome = (() => {
       const coverage=HazzardStats.officialCoverage(model);
       answered=coverage.answered;total=coverage.total;
       const tried=model.questions.filter(q=>model.answered(q)).length;
-      const firstActivity=Object.values(stores.log.value||{}).flat().reduce((first,event)=>Number.isFinite(event[0])?Math.min(first,event[0]):first,Infinity);
+      const firstActivity=Object.values(stores.log.value||{}).flat().reduce((first,event)=>Number.isFinite(event[0])?Math.min(first,event[0]*60000):first,Infinity);
       const earliest=Object.values(stores.answers.value||{}).reduce((first,a)=>a?.at>0?Math.min(first,a.at):first,firstActivity);
       element('desk').dataset.firstActivity=String(Number.isFinite(earliest)?earliest:0);
       element('desk').dataset.answered=String(tried);

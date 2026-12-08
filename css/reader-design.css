@@ -201,3 +201,5 @@ body #panel[open] [data-pane=tools]:not([hidden]){display:flex;flex-direction:co
 #readerViewport .reading-sources,#cramBody .reading-sources {font-family:var(--reading)}
 #reader #copy th,#cramBody th{color:var(--muted);font-weight:600}
 #panel #settingsMore>summary,#panel #settingsBackup>summary{padding:0;min-height:36px;align-content:center;font-weight:600}
+
+.daily-task-content [data-today-extras]:empty{display:none}
