@@ -26813,7 +26813,7 @@
       },
       {
         "title": "Consequences of impaired kidney function, kidney protection, and transplantation",
-        "mnemonic": "Dialysis: 4–5× mortality, 10× CV risk; protect residual function with SBP <120 mm Hg (individualize in frailty), ACEi/ARB, SGLT2i (≥20 eGFR), finerenone, lipid/glucose/weight control, nephrotoxin avoidance; older-donor kidneys still beat staying on dialysis",
+        "mnemonic": "Dialysis: 4–5× mortality, 10× CV risk; protect residual function with SBP <120 mm Hg (individualize in frailty), ACEi/ARB, SGLT2i (≥20 eGFR), finerenone (T2D, eGFR >25, normal K+, persistent ACR >30 despite max RAASi), lipid/glucose/weight control, nephrotoxin avoidance; older-donor kidneys still beat staying on dialysis",
         "page": "1275–1276",
         "groups": [
           {
@@ -29567,9 +29567,8 @@
           {
             "title": "Cancer survivorship & informal caregivers (pp1392–1393)",
             "items": [
-              "By 2030, 70% of cancer patients are projected to be >=65 (incidence rising nearly 70% from 2010 to 2030), and the older-adult survivor share grows from roughly 60% aged >=65 to 73% aged >=65 and almost 50% aged >=75 by 2040 (pp1392–1393).",
-              "Cancer and its treatments can produce an accelerated/accentuated aging phenotype (frailty, MI, congestive heart failure [p1393 omits 'failure'], ADL/mobility limits, comorbidities, second malignancies, late effects, poorer physical/mental QOL [p1393 omits 'poor/worse']).",
-              "Informal family caregivers provide 63% of home care for older cancer patients in the chapter's cited data (in Israel, 95% of care-dependent older adults are cared for at home vs ~70% OECD average — State Comptroller June 2026); nearly 40% of older cancer caregivers have comorbidities and rate their health fair/poor, and caregiver burden associates with patient all-cause mortality, hospitalizations, and inappropriate EOL care."
+              "Older adults represent a rapidly expanding share of people diagnosed with and surviving cancer; cancer and its treatments can produce an accelerated/accentuated aging phenotype (frailty, MI, congestive heart failure [p1393 omits 'failure'], ADL/mobility limits, comorbidities, second malignancies, late effects, poorer physical/mental QOL [p1393 omits 'poor/worse']; exercise, diet, nutrition, immune-senescence–targeted therapies, and supportive care are under study; pp1392–1393).",
+              "Older cancer patients rely heavily on informal family caregivers at home (in Israel, 95% of care-dependent older adults are cared for at home vs ~70% OECD average — State Comptroller June 2026); nearly 40% of older cancer caregivers have comorbidities and rate their health fair/poor, face worse physical health, anxiety, depression, and poorer health behaviors, and caregiver burden associates with patient all-cause mortality, hospitalizations, and inappropriate EOL care (p1393)."
             ]
           }
         ],
