@@ -13987,7 +13987,7 @@
     "id": "ch50-study-1",
     "chapter": "50",
     "front": "What question can reveal preclinical mobility limitation in an independent patient?",
-    "back": "Ask whether the patient has changed how they walk longer distances or climb stairs, even if they still complete those activities. (p743)",
+    "back": "Ask whether the patient has changed the way they walk longer distances (800 m) or climb stairs, even if they still complete those tasks independently (p743).",
     "questionIds": [],
     "recallKeys": [
       "50s:1"
@@ -13999,8 +13999,8 @@
   {
     "id": "ch50-study-2",
     "chapter": "50",
-    "front": "Which tasks make up the SPPB?",
-    "back": "Timed four-meter walk, five chair rises and three standing balance challenges. (p743)",
+    "front": "Which tasks make up the Short Physical Performance Battery (SPPB)?",
+    "back": "A timed 4-m walk (0–4), 5 chair rises (0–4), and 3 standing balance stances (side-by-side 0–1, semi-tandem 0–1, tandem 0–2 → total 0–4), summing to 0–12 (p743).",
     "questionIds": [],
     "recallKeys": [
       "50s:2"
@@ -14012,8 +14012,8 @@
   {
     "id": "ch50-study-3",
     "chapter": "50",
-    "front": "How do you interpret an SPPB score below ten?",
-    "back": "It identifies risk of disability. A one-point change is considered substantial in the table. (p743)",
+    "front": "How do you interpret an SPPB score below 10, and what change is meaningful?",
+    "back": "A score <10 identifies risk of disability (and under EWGSOP2, ≤8 defines low physical performance, grading sarcopenia as severe when low muscle strength and low muscle quantity/quality are also present). A 0.5-point change is small meaningful and 1.0 point is substantial meaningful (p743).",
     "questionIds": [],
     "recallKeys": [
       "50s:3"
@@ -14025,8 +14025,8 @@
   {
     "id": "ch50-study-4",
     "chapter": "50",
-    "front": "What does the Timed Up and Go include besides walking?",
-    "back": "Rising from the chair, turning after walking 3 m, returning to the chair and sitting down. (p744)",
+    "front": "What tasks does the Timed Up and Go (TUG) include besides straight walking?",
+    "back": "Rising from a chair, walking 3 m, turning, walking back, and sitting down, timed from the cue \"Go\" (p744).",
     "questionIds": [],
     "recallKeys": [
       "50s:4"
@@ -14038,8 +14038,8 @@
   {
     "id": "ch50-study-5",
     "chapter": "50",
-    "front": "What does a TUG between twenty and thirty seconds suggest?",
-    "back": "The time is slower than the book's community-mobility benchmark but does not reach its greater-than-thirty-second assistance benchmark. Assess the tasks that were difficult. (p744)",
+    "front": "What does a TUG time between 20 and 30 seconds signify?",
+    "back": "It exceeds the <20 s community-mobility benchmark (as well as fall-risk screens of ≥12 s [CDC STEADI] / >15 s [World Falls Guidelines] and severe-sarcopenia ≥20 s) without reaching the >30 s dependence threshold; perform a targeted assessment of which sub-tasks caused delay (p744).",
     "questionIds": [],
     "recallKeys": [
       "50s:5"
@@ -14051,8 +14051,8 @@
   {
     "id": "ch50-study-6",
     "chapter": "50",
-    "front": "Which distance changes are meaningful on the six-minute walk?",
-    "back": "The table describes 20 m as a small meaningful change and 50 m as substantial. (p744)",
+    "front": "Which distance changes are meaningful on the 6-minute walk test?",
+    "back": "20 m is a small meaningful change and 50 m is a substantial meaningful change; community ambulators should walk ≥300 m (p744).",
     "questionIds": [],
     "recallKeys": [
       "50s:6"
@@ -14064,8 +14064,8 @@
   {
     "id": "ch50-study-7",
     "chapter": "50",
-    "front": "How is the long-distance corridor walk scored?",
-    "back": "Record distance in the first two minutes and then the time to complete 400 m. Slower completion is associated with later disability. (p744)",
+    "front": "How is the long-distance corridor walk (LDCW) scored and interpreted?",
+    "back": "Record the distance covered in 2 minutes followed by the time to complete 400 m on a 20-m course; each additional minute to finish is associated with a 52% higher rate of mobility disability (HR 1.52) (p744).",
     "questionIds": [],
     "recallKeys": [
       "50s:7"
@@ -14077,8 +14077,8 @@
   {
     "id": "ch50-study-8",
     "chapter": "50",
-    "front": "Why record walking instructions and starting method?",
-    "back": "Standing and rolling starts and different instructions can affect measured speed. Repeat the same protocol when following change. (p744–745)",
+    "front": "Why must walking instructions and starting protocol be recorded for gait speed?",
+    "back": "Rolling versus standing starts, walk distance, and cueing alter measured speed; repeat the identical protocol on follow-up to distinguish real change (0.05 m/s small, 0.10 m/s substantial) from testing noise (p744–745).",
     "questionIds": [],
     "recallKeys": [
       "50s:8"
@@ -14091,7 +14091,7 @@
     "id": "ch50-study-9",
     "chapter": "50",
     "front": "How does a stride differ from a step?",
-    "back": "A step runs between consecutive opposite-foot contacts. A stride spans successive contacts of the same foot. (p747–748)",
+    "back": "A step is the forward distance between consecutive contacts of opposite feet (~0.5 m), whereas a stride spans successive contacts of the same foot (2 × step length when symmetric) (p747–748).",
     "questionIds": [],
     "recallKeys": [
       "50s:9"
@@ -14103,8 +14103,8 @@
   {
     "id": "ch50-study-10",
     "chapter": "50",
-    "front": "How does double support change with age?",
-    "back": "A greater proportion of the gait cycle is spent with both feet on the ground. Gait speed and step length tend to decrease. (p747)",
+    "front": "How do double support, foot rotation, and joint propulsion change with normal aging?",
+    "back": "Double-support time lengthens (trading energy efficiency for stability) as speed slows and steps shorten; older adults show greater external foot rotation, reduced hip extension, and weaker ankle push-off power compensated by greater hip flexion—not knee motion (p747).",
     "questionIds": [],
     "recallKeys": [
       "50s:10"
@@ -14116,8 +14116,8 @@
   {
     "id": "ch50-study-11",
     "chapter": "50",
-    "front": "Why can an adequate clinic walk coexist with restricted activity at home?",
-    "back": "The test measures performance under defined conditions. The home environment, available support and daily behavior influence actual mobility. (p745, p749–750)",
+    "front": "Why can an adequate clinic gait test coexist with restricted mobility at home?",
+    "back": "Performance tests measure capability under standardized, flat, well-lit conditions, whereas actual daily home mobility depends on environmental barriers, fear of falling, social support, and day-to-day fluctuations (p745, p749–750).",
     "questionIds": [],
     "recallKeys": [
       "50s:11"
@@ -14129,8 +14129,8 @@
   {
     "id": "ch50-study-12",
     "chapter": "50",
-    "front": "What should be observed first when the patient arrives in a wheelchair?",
-    "back": "Assess bed and chair movement and whether standing or walking is possible with assistance. Select subsequent tasks accordingly. (p751–752)",
+    "front": "What should be assessed first when a patient arrives in a wheelchair?",
+    "back": "Screen bed mobility, chair transfers, and whether standing or walking is possible with assistance (using tools such as the HABAM), then assess barriers to improvement to decide between restoration and compensation (p751–752).",
     "questionIds": [],
     "recallKeys": [
       "50s:12"
@@ -14142,21 +14142,21 @@
   {
     "id": "ch50-study-13",
     "chapter": "50",
-    "front": "What can reveal difficulty when usual walking appears normal?",
-    "back": "Single-leg stance, tandem walking, longer distances or complex tasks such as obstacles, turns and walking while doing another task. (p751–752)",
+    "front": "Which tasks can uncover subclinical loss of mobility reserve when usual walking appears normal?",
+    "back": "Higher-level screens—30-second single-foot stand, tandem walk, >450–500 m in 6 minutes—and complex challenges such as dual-task walking (talking or mental calculation), obstacles, curved paths, and gait-variability assessment (p749, p751–752).",
     "questionIds": [],
     "recallKeys": [
       "50s:13"
     ],
     "fromRecall": true,
-    "anchor": "p751",
-    "page": 751
+    "anchor": "p749",
+    "page": 749
   },
   {
     "id": "ch50-study-14",
     "chapter": "50",
-    "front": "Why can too much help worsen mobility?",
-    "back": "Assistance that replaces a task the patient can perform reduces practice. Repeated disuse can contribute to weakness and loss of function. (p750)",
+    "front": "Why can excessive assistance or environmental oversimplification worsen mobility?",
+    "back": "Replacing tasks a patient can still perform (e.g., an unnecessary power lift chair or over-helping with transfers) reduces muscle use and task practice, precipitating disuse muscle loss and progressive dependence (p750).",
     "questionIds": [],
     "recallKeys": [
       "50s:14"
@@ -14168,8 +14168,8 @@
   {
     "id": "ch50-study-15",
     "chapter": "50",
-    "front": "What should accompany treatment of an identified gait impairment?",
-    "back": "Practice the relevant task and address strength, balance, endurance and flexibility. Adapt the environment or walking aid to the patient's goals and limitations. (p755)",
+    "front": "What must accompany medical treatment of an identified gait impairment, especially in Parkinson disease?",
+    "back": "Pair medical therapy with task-specific practice and targeted rehabilitation (strength, balance, endurance, flexibility, assistive devices, home modifications). In Parkinson disease, medication can quicken gait while balance stays impaired, raising fall-injury risk unless balance rehabilitation runs concurrently (p755).",
     "questionIds": [],
     "recallKeys": [
       "50s:15"
@@ -16679,7 +16679,7 @@
     "id": "ch70-study-1",
     "chapter": "70",
     "front": "When in a serious illness can palliative care begin?",
-    "back": "At diagnosis or when frailty and cumulative chronic illness create needs. It can accompany disease-directed treatment (p1079, p1086).",
+    "back": "Palliative care can begin at diagnosis of serious or advanced illness or when advancing frailty and cumulative multimorbidity create escalating needs, alongside disease-directed and rehabilitative treatment (p1079, p1086).",
     "questionIds": [],
     "recallKeys": [
       "70s:1"
@@ -16692,7 +16692,7 @@
     "id": "ch70-study-2",
     "chapter": "70",
     "front": "What domains belong in the initial assessment beyond bodily symptoms?",
-    "back": "Psychological and spiritual distress, function, cognition, family or caregiver needs and the patient's priorities (p1077–1079).",
+    "back": "Assess psychological and spiritual distress, functional and cognitive status, caregiver strain and support needs, home environment, and the patient's goals, values, and priorities (p1077–p1079).",
     "questionIds": [],
     "recallKeys": [
       "70s:2"
@@ -16705,7 +16705,7 @@
     "id": "ch70-study-3",
     "chapter": "70",
     "front": "Which admission-history finding is a day-one consultation trigger?",
-    "back": "More than one admission for the same reason in the last several months in a patient with life-threatening or life-limiting illness (p1082).",
+    "back": "In a patient with a life-threatening or life-limiting condition, more than one admission for the same reason in the last several months is an unconditional admission day-1 consultation trigger (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:3"
@@ -16718,7 +16718,7 @@
     "id": "ch70-study-4",
     "chapter": "70",
     "front": "When do physical or psychological symptoms (such as pain or delirium) trigger inpatient palliative care consultation?",
-    "back": "When physical or psychological symptoms are difficult to control; a diagnosis or opioid prescription alone does not establish uncontrolled distress, so assess symptom severity and response to treatment (p1082).",
+    "back": "They trigger consultation when physical or psychological symptoms are difficult to control; an opioid prescription or delirium diagnosis alone does not prove uncontrolled distress, so assess symptom severity and response to primary management (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:4"
@@ -16730,8 +16730,8 @@
   {
     "id": "ch70-study-5",
     "chapter": "70",
-    "front": "Which changes illustrate failure to thrive in the admission figure?",
-    "back": "Functional decline, anorexia and weight loss (p1082).",
+    "front": "Which changes illustrate failure to thrive on admission screening?",
+    "back": "Functional decline, anorexia, and weight loss define the failure-to-thrive admission day-1 consultation trigger (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:5"
@@ -16744,7 +16744,7 @@
     "id": "ch70-study-6",
     "chapter": "70",
     "front": "What social circumstances can justify consultation at admission?",
-    "back": "A complex home environment or a difficult transition across settings can compromise the care plan (p1082).",
+    "back": "A complex home environment or a difficult transition across care settings that threatens safety or continuity of the care plan (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:6"
@@ -16757,7 +16757,7 @@
     "id": "ch70-study-7",
     "chapter": "70",
     "front": "What time horizon does the surprise question use?",
-    "back": "The clinician considers whether death within 12 months would be surprising. It prompts assessment on admission and later (p1082).",
+    "back": "The clinician asks whether death within 12 months would be surprising (\"No\" prompts palliative assessment); it applies on both admission day 1 and subsequent hospital days (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:7"
@@ -16770,7 +16770,7 @@
     "id": "ch70-study-8",
     "chapter": "70",
     "front": "Which ICU duration appears in the later-days pathway?",
-    "back": "A stay longer than 7 days (p1082).",
+    "back": "An intensive care unit length of stay of ≥7 days per the Center to Advance Palliative Care consensus criteria (Weissman & Meier 2011; Hazzard prints >7 days) (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:8"
@@ -16783,7 +16783,7 @@
     "id": "ch70-study-9",
     "chapter": "70",
     "front": "Which communication needs prompt later inpatient consultation?",
-    "back": "Clarifying treatment goals or resuscitation preferences and helping the team and family interpret prognosis (p1082).",
+    "back": "Clarification of goals of care or resuscitation preferences and assistance with prognostication on subsequent hospital days (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:9"
@@ -16796,7 +16796,7 @@
     "id": "ch70-study-10",
     "chapter": "70",
     "front": "What advantage does an outpatient clinic offer after discharge?",
-    "back": "Continuity for symptom management, advance planning and caregiver support while disease-directed treatment can continue (p1083).",
+    "back": "Outpatient palliative clinics preserve longitudinal continuity for symptom relief, advance care planning, performance-status maintenance, and caregiver support while disease-directed therapy continues, reducing hospital and post-acute facility days (p1083).",
     "questionIds": [],
     "recallKeys": [
       "70s:10"
@@ -16809,7 +16809,7 @@
     "id": "ch70-study-11",
     "chapter": "70",
     "front": "What happens when mobility worsens after a clinic referral?",
-    "back": "The patient may lose access despite increasing needs. A bridge to home or facility-based services can preserve continuity (p1083).",
+    "back": "Functionally declining patients often lose access to clinic visits despite rising needs; linking clinics to hospital or hospice bridge programs that extend care into homes and facilities prevents a continuity gap (p1083).",
     "questionIds": [],
     "recallKeys": [
       "70s:11"
@@ -16822,7 +16822,7 @@
     "id": "ch70-study-12",
     "chapter": "70",
     "front": "Why might someone who is homebound need specialist support before hospice?",
-    "back": "Symptoms, medication decisions, caregiver strain and advance planning may be substantial despite uncertain eligibility for hospice (p1084).",
+    "back": "Completely homebound older adults have an approximately 40% 2-year mortality and carry high symptom, medication-management, caregiver-strain, and advance care planning burdens even when their prognosis is uncertain or they do not qualify for hospice (p1084).",
     "questionIds": [],
     "recallKeys": [
       "70s:12"
@@ -16835,7 +16835,7 @@
     "id": "ch70-study-13",
     "chapter": "70",
     "front": "What should the ideal home model offer during crises?",
-    "back": "Coordination with primary care, round-the-clock clinician access, symptom management and caregiver guidance and respite (p1084).",
+    "back": "Integration with home-based primary/geriatric care, a six-discipline interdisciplinary team, 24/7 clinician access for acute crises, timely medication access, symptom control, caregiver coaching, and respite care (p1084).",
     "questionIds": [],
     "recallKeys": [
       "70s:13"
@@ -16848,7 +16848,7 @@
     "id": "ch70-study-14",
     "chapter": "70",
     "front": "Which barriers complicate palliative care in long-term care facilities?",
-    "back": "Unpredictable trajectories, transitions, staffing constraints and payment arrangements can limit consistent access (p1085).",
+    "back": "Unpredictable noncancer trajectories delaying hospice referral, frequent acute-care transfers with unclarified goals, high staff turnover undermining education, and institutional incentives favoring restorative interventions (intravenous hydration, feeding tubes) over comfort care (p1085).",
     "questionIds": [],
     "recallKeys": [
       "70s:14"
@@ -16861,7 +16861,7 @@
     "id": "ch70-study-15",
     "chapter": "70",
     "front": "What should be handed over when the place of care changes?",
-    "back": "The patient's preferences and goals, symptom issues, available caregiver and community support, and a plan for ongoing reassessment (p1078–1079, p1082–1084).",
+    "back": "Documented goals, values, and resuscitation preferences, the active symptom-control and deprescribing plan, available caregiver and community supports, who will respond to deterioration, and a plan for ongoing reassessment (p1078–p1079, p1082–p1084).",
     "questionIds": [],
     "recallKeys": [
       "70s:15"
@@ -17315,8 +17315,8 @@
   {
     "id": "ch91-study-1",
     "chapter": "91",
-    "front": "What was compared in the US NLST?",
-    "back": "Annual low-dose CT and chest radiographs in a higher-risk smoking population. The original report found a 20% relative reduction in lung cancer mortality (p1422).",
+    "front": "What did the NLST and NELSON trials compare, and how did the 2021 USPSTF and Israeli Health Basket update LDCT screening?",
+    "back": "NLST compared 3 annual LDCT scans with chest radiographs (ages 55–74, ≥30 pack-years, quit ≤15 years), showing a 20% lung cancer mortality reduction (updated 16%), 6.7% all-cause mortality reduction, and 12.3-year NNS of 303. NELSON compared 4 LDCT rounds with no screening in men (24% mortality reduction; per-round false positives 10.4% vs 23.3% in NLST). USPSTF 2021 expanded criteria to ages 50–80 with ≥20 pack-years (quit ≤15 years); Israel's TIGAR pilot (57.9% early stage) led to Health Basket approval for ages 65–74 (Sept 2025), expanding to 60–74 in 2026 (p1422).",
     "questionIds": [],
     "recallKeys": [
       "91s:1"
@@ -17328,8 +17328,8 @@
   {
     "id": "ch91-study-2",
     "chapter": "91",
-    "front": "Why can screening have less benefit in a frail older patient?",
-    "back": "Competing illness can limit the time available to benefit, while false positives still expose the patient to workup and procedural harms (p1422).",
+    "front": "Why can LDCT screening offer less net benefit in a frail older adult, and what are the NLST false-positive denominators?",
+    "back": "Competing comorbidities limit time to benefit while exposing the patient to overdiagnosis, lead-time bias, and biopsy/surgical harms; only 25% of NLST enrollees were aged 65–74 and <1% were aged ≥75. Separate the denominators: average false positives were 23.3% per screening round, whereas >96% of positive screens proved benign on work-up (1.8% of cancer-free participants had an invasive procedure; 0.06% of false positives caused a major complication) (p1422).",
     "questionIds": [],
     "recallKeys": [
       "91s:2"
@@ -17341,8 +17341,8 @@
   {
     "id": "ch91-study-3",
     "chapter": "91",
-    "front": "What information should guide assessment of an incidental nodule?",
-    "back": "Its size, morphology and interval change, the person's risk profile, and whether observation, biopsy or resection could change management (p1424).",
+    "front": "What factors guide evaluation of an incidental solitary pulmonary nodule (SPN), and when is VATS both diagnostic and therapeutic?",
+    "back": "Pretest malignancy probability depends on nodule size, appearance/margins, interval growth on serial CT, and smoking exposure. Low or intermediate suspicion warrants serial CT monitoring, whereas high clinical suspicion with an early-stage CT appearance in an operable patient may proceed directly to video-assisted thoracoscopic surgery (VATS) wedge resection or lobectomy for simultaneous diagnosis and curative treatment (p1424).",
     "questionIds": [],
     "recallKeys": [
       "91s:3"
@@ -17354,8 +17354,8 @@
   {
     "id": "ch91-study-4",
     "chapter": "91",
-    "front": "How is a tissue sampling route selected?",
-    "back": "Use the least invasive route likely to establish a diagnosis, guided by lesion and node location. Options include bronchoscopy, endobronchial ultrasound and transthoracic biopsy (p1424).",
+    "front": "How is a diagnostic tissue sampling route selected, and what is the rule for a negative pleural cytology?",
+    "back": "Select the least invasive biopsy with the highest yield first (preserving enough tissue for histology, PD-L1, and NGS): bronchoscopy for central masses; navigational bronchoscopy, radial EBUS, or transthoracic needle aspiration for peripheral nodules (outer third); EBUS, EUS, or mediastinoscopy for nodes; and percutaneous biopsy for accessible distant metastases. A single negative thoracentesis cytology does NOT exclude malignant pleural involvement—repeat thoracentesis or perform thoracoscopy (p1424–1425).",
     "questionIds": [],
     "recallKeys": [
       "91s:4"
@@ -17367,21 +17367,21 @@
   {
     "id": "ch91-study-5",
     "chapter": "91",
-    "front": "Why establish mediastinal and distant extent before definitive surgery?",
-    "back": "Nodal or distant disease may change the aim and sequence of treatment and the value of resection (p1424–1426).",
+    "front": "Why is mediastinal and distant staging essential before surgery, and how is chest wall invasion (T3 N0) staged?",
+    "back": "Mediastinal (N2) involvement usually precludes upfront surgical resection and shifts care toward multimodality therapy, so potentially resectable stages I–II and select IIIA need PET/CT plus pathologic nodal staging (EBUS/mediastinoscopy, especially for left upper lobe tumors). Direct chest wall invasion without nodal spread (T3 N0 M0) is stage IIB (per Table 91-1 and 8th-edition TNM, despite p. 1426 prose calling it stage III) and warrants surgical resection assessment for local control—never upfront durvalumab (p1423, p1425–1426).",
     "questionIds": [],
     "recallKeys": [
       "91s:5"
     ],
     "fromRecall": true,
-    "anchor": "p1424",
-    "page": 1424
+    "anchor": "p1423",
+    "page": 1423
   },
   {
     "id": "ch91-study-6",
     "chapter": "91",
-    "front": "Which option offers local treatment for medically inoperable early NSCLC?",
-    "back": "Stereotactic body radiotherapy delivers focused ablative radiation over a small number of fractions (p1425).",
+    "front": "What curative local option suits medically inoperable early NSCLC, and how did CALGB 140503 update surgery for small peripheral tumors?",
+    "back": "Stereotactic body radiotherapy (SBRT) delivers focused, ablative high-dose radiation over a few fractions, achieving >92% local control and 56%–60% 3-year overall survival (vs 20%–35% with conventional RT) with no supporting data for adjuvant chemotherapy after SBRT. For medically operable peripheral, pathologically node-negative stage IA NSCLC ≤2 cm, CALGB 140503 showed sublobar resection is noninferior to lobectomy for disease-free survival (HR 1.01) with similar overall survival (p1425–1426).",
     "questionIds": [],
     "recallKeys": [
       "91s:6"
@@ -17393,8 +17393,8 @@
   {
     "id": "ch91-study-7",
     "chapter": "91",
-    "front": "Which resected group has a clearer rationale for postoperative chemotherapy in the chapter?",
-    "back": "Stage II disease carries a higher recurrence risk than stage I and may benefit from a cisplatin-based doublet (p1426).",
+    "front": "Which resected NSCLC group most benefits from adjuvant chemotherapy, how do delayed recovery and renal impairment affect it, and what did Lung ART show about PORT?",
+    "back": "Stage II NSCLC (>4 cm and/or ipsilateral hilar N1) derives the clearest survival benefit from cisplatin-based doublets. Renal dysfunction limits cisplatin tolerance while prospective carboplatin adjuvant trials remain sparse; however, delayed adjuvant chemotherapy after slow postoperative recovery remains efficacious (NCDB). Lung ART proved routine postoperative radiotherapy (PORT) in resected pN2 disease increases cardiopulmonary toxicity (11% vs 5%) with no 3-year DFS or OS benefit; reserve PORT for positive surgical margins (p1426).",
     "questionIds": [],
     "recallKeys": [
       "91s:7"
@@ -17406,8 +17406,8 @@
   {
     "id": "ch91-study-8",
     "chapter": "91",
-    "front": "What makes concurrent chemoradiation challenging in unresectable stage III disease?",
-    "back": "Combined treatment imposes greater toxicity and requires adequate physiological and functional reserve (p1426).",
+    "front": "What is the geriatric trade-off of concurrent chemoradiation in unresectable stage III NSCLC, and how do PACIFIC and LAURA guide consolidation?",
+    "back": "Definitive concurrent chemoradiation retains a modest survival edge over sequential therapy in selected fit older adults (aged ≥70) at the cost of greater acute esophagitis and neutropenia. After disease control on concurrent chemoradiation, PACIFIC established 12 months of consolidation durvalumab (mPFS 16.8 vs 5.6 months [reversed on p. 1426]; 5-year OS 42.9% vs 33.4%, mOS 47.5 vs 29.1 months). For EGFR-mutant unresectable stage III NSCLC, LAURA showed consolidation osimertinib markedly prolonged PFS (39.1 vs 5.6 months, HR 0.16; OS immature) (p1426).",
     "questionIds": [],
     "recallKeys": [
       "91s:8"
@@ -17419,8 +17419,8 @@
   {
     "id": "ch91-study-9",
     "chapter": "91",
-    "front": "Why obtain molecular results in advanced NSCLC?",
-    "back": "Targetable alterations such as EGFR mutations or ALK rearrangements can direct treatment and change expected benefit (p1425, p1427).",
+    "front": "Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?",
+    "back": "Actionable drivers (EGFR, ALK, ROS1, RET, MET, NTRK, BRAF, plus KRAS G12C, HER2/ERBB2, EGFR exon 20) respond far better to matched oral targeted agents than to chemotherapy or immunotherapy, even at high PD-L1. In metastatic EGFR+ NSCLC, FLAURA showed first-line osimertinib prolonged PFS (18.9 vs 10.2 mo) and OS (38.6 vs 31.8 mo) with CNS activity; monitor for pneumonitis, cardiomyopathy, and QTc prolongation (and in resected 7th-edition stage IB–IIIA EGFR+ disease, ADAURA confirmed 5-year OS 85% vs 73% in II–IIIA) (p1425, p1427–1429).",
     "questionIds": [],
     "recallKeys": [
       "91s:9"
@@ -17432,8 +17432,8 @@
   {
     "id": "ch91-study-10",
     "chapter": "91",
-    "front": "What additional tumor marker influences immunotherapy selection?",
-    "back": "PD-L1 expression, together with driver status and histology; immune-mediated adverse effects can involve multiple organs (p1427–1429).",
+    "front": "How do PD-L1 TPS, histology, and age ≥70 shape first- and second-line therapy in driver-negative metastatic NSCLC?",
+    "back": "For PD-L1 TPS ≥50% (no EGFR/ALK), KEYNOTE-024 established single-agent pembrolizumab (PD-1 inhibitor) (mOS 30.0 vs 14.2 mo; severe AEs 27% vs 53%). Otherwise combine ICI + histology-specific chemo: KEYNOTE-189 (nonsquamous: platinum + pemetrexed + pembrolizumab) or KEYNOTE-407 (squamous: carboplatin + taxane + pembrolizumab). Avoid ICIs in active autoimmune disease or ILD. At age ≥70, weekly nab-paclitaxel + carboplatin outperformed q3w paclitaxel (mOS 19.9 vs 10.4 mo), whereas adding ramucirumab to docetaxel gave no OS benefit (HR 0.96) (p1427, p1429–1431).",
     "questionIds": [],
     "recallKeys": [
       "91s:10"
@@ -17445,8 +17445,8 @@
   {
     "id": "ch91-study-11",
     "chapter": "91",
-    "front": "Which paraneoplastic syndromes suggest SCLC?",
-    "back": "SIADH, Cushing syndrome, and Eaton–Lambert (Lambert–Eaton) myasthenic syndrome (p1424).",
+    "front": "Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?",
+    "back": "SCLC causes SIADH, ectopic ACTH/Cushing syndrome, and Lambert–Eaton myasthenic syndrome (LEMS): presynaptic P/Q-type calcium channel antibodies causing proximal weakness, hyporeflexia, dry mouth/orthostasis, and incremental CMAP at 20–50 Hz (vs postsynaptic anti-AChR antibodies, ocular/bulbar weakness, and preserved reflexes in myasthenia gravis). Squamous cell carcinoma causes PTHrP-mediated hypercalcemia, whereas hypertrophic pulmonary osteoarthropathy (mostly adenocarcinoma) is a separate syndrome (conflated on p. 1424) (p1424).",
     "questionIds": [],
     "recallKeys": [
       "91s:11"
@@ -17458,8 +17458,8 @@
   {
     "id": "ch91-study-12",
     "chapter": "91",
-    "front": "What treatment backbone is described for limited-stage SCLC?",
-    "back": "A platinum agent plus etoposide with thoracic radiotherapy; concurrent therapy adds toxicity, including esophagitis (p1431).",
+    "front": "What is the standard treatment backbone for limited-stage versus extensive-stage SCLC, including ADRIATIC?",
+    "back": "All SCLC patients need initial brain MRI and a platinum + etoposide backbone. Limited-stage SCLC (single radiation port) receives early concurrent chemoradiation (better control/OS than sequential, more esophagitis), now followed by consolidation durvalumab per ADRIATIC (median OS 55.9 vs 33.4 mo, HR 0.73; PFS 16.6 vs 9.2 mo). Extensive-stage SCLC receives platinum–etoposide plus atezolizumab (IMpower133, mOS 12.3 vs 10.3 mo) or durvalumab (CASPIAN) regardless of PD-L1 (p1431–1432).",
     "questionIds": [],
     "recallKeys": [
       "91s:12"
@@ -17471,8 +17471,8 @@
   {
     "id": "ch91-study-13",
     "chapter": "91",
-    "front": "What option is discussed in SCLC when cisplatin toxicity is a concern?",
-    "back": "Carboplatin can substitute in selected patients. Treatment still requires assessment of fitness and expected toxicity (p1431).",
+    "front": "When can carboplatin replace cisplatin in SCLC, what guides PCI in older adults, and how is relapsed SCLC treated?",
+    "back": "Carboplatin can substitute for cisplatin when cisplatin is poorly tolerated in either LS- or ES-SCLC. In LS-SCLC, PCI improves 3-year OS by 5.4% (benefit can persist at ages 70–80), but carries late neurocognitive toxicity especially with baseline MCI; in ES-SCLC under MRI surveillance, PCI harmed survival. Sensitive relapse (>3 mo) can reuse platinum–etoposide; resistant relapse (≤3 mo) uses topotecan, lurbinectedin, or—now superior in phase III DeLLphi-304—tarlatamab (DLL3×CD3 BiTE, median OS 13.6 vs 8.3 mo, HR 0.60) (p1431–1432).",
     "questionIds": [],
     "recallKeys": [
       "91s:13"
@@ -17484,8 +17484,8 @@
   {
     "id": "ch91-study-14",
     "chapter": "91",
-    "front": "What did early specialist palliative care achieve in the metastatic NSCLC trial?",
-    "back": "In addition to usual oncology care it improved quality of life, with a median overall survival of 11.6 months in the early palliative care group compared with 8.9 months with standard care alone (p1432).",
+    "front": "What outcomes did early specialist palliative care improve in metastatic NSCLC, and what supportive regimens are highlighted?",
+    "back": "In the randomized metastatic NSCLC trial (Temel, n = 151), early palliative care plus standard oncology care improved quality of life (FACT-L 98.0 vs 91.5), halved depressive symptoms (16% vs 38%), reduced aggressive end-of-life care (33% vs 54%; book double-negative sic), improved accurate prognosis perception (83% vs 60%), and prolonged median OS (11.6 vs 8.9 months). Supportive essentials: cisplatin antiemetics (dexamethasone + 5-HT3 + NK1 antagonist), steroids for fatigue, gabapentin for taxane neuropathy, and bisphosphonates for bone metastases (p1432–1433).",
     "questionIds": [],
     "recallKeys": [
       "91s:14"
@@ -17497,8 +17497,8 @@
   {
     "id": "ch91-study-15",
     "chapter": "91",
-    "front": "Which factors can a performance score alone miss?",
-    "back": "Cognitive impairment, medication burden, nutrition, comorbidities, functional limitations and the availability of help (p1433).",
+    "front": "What does ECOG performance status miss in older adults with lung cancer, and what did ESOGIA, CALGB, and ASCO 2023 establish?",
+    "back": "Age, ECOG PS, and physician gestalt miss cognition, polypharmacy, nutrition, comorbidities, functional dependency, and social support. In ESOGIA (age ≥70, stage IV NSCLC), CGA-directed treatment allocation preserved overall survival while reducing toxicity and adverse events. In the CALGB prospective study (>500 patients >65 y), brief self-administered CGA predicted chemotherapy toxicity better than physician-rated PS. ASCO 2023 recommends GA plus GA-guided management (GAM) for all adults aged ≥65 years receiving systemic cancer therapy (p1433).",
     "questionIds": [],
     "recallKeys": [
       "91s:15"
@@ -19033,7 +19033,7 @@
     "id": "ch33-study-1",
     "chapter": "33",
     "front": "Which everyday visual changes commonly accompany healthy aging?",
-    "back": "Reduced accommodation, poorer dark adaptation, greater glare sensitivity and difficulty discriminating some colors (p471–472).",
+    "back": "Reduced accommodation (presbyopia from around age 45), loss of low-contrast acuity, increased glare sensitivity, slower light and dark adaptation, poorer color discrimination (darks, pastels, green–blue–violet), narrowed attentional visual field, and slower reading speed (up to one-third slower with preserved accuracy) (p471–472).",
     "questionIds": [],
     "recallKeys": [
       "33s:1"
@@ -19046,7 +19046,7 @@
     "id": "ch33-study-2",
     "chapter": "33",
     "front": "How does visual acuity change in healthy aging compared with ocular disease?",
-    "back": "High-contrast visual acuity declines only modestly in healthy aging, so a substantial high-contrast loss merits evaluation for ocular disease; however, reduced illumination, low contrast or surrounding glare produces drastic age-related acuity losses even without eye disease (p471).",
+    "back": "Standard high-contrast visual acuity declines only modestly in healthy aging, so a clear drop in corrected high-contrast acuity is pathologic and merits evaluation for ocular disease; however, reduced illumination, low contrast, or surrounding glare produces drastic age-related acuity losses even without eye disease (p471).",
     "questionIds": [],
     "recallKeys": [
       "33s:2"
@@ -19058,8 +19058,8 @@
   {
     "id": "ch33-study-3",
     "chapter": "33",
-    "front": "How did lighting change measured acuity in the age-82 sample?",
-    "back": "Median high-contrast acuity was 20/30, compared with 20/120 under low contrast and low luminance and 20/160 under low contrast with glare (p471).",
+    "front": "How did lighting and contrast change measured acuity in the age-82 sample?",
+    "back": "In a sample of 900 older observers at age 82, median high-contrast acuity was 6/9 (20/30), compared with ~6/16.5 (20/55) under low contrast/high luminance, 6/36 (20/120) under low contrast and low luminance, and 6/48 (20/160) under low contrast with glare (p471).",
     "questionIds": [],
     "recallKeys": [
       "33s:3"
@@ -19072,7 +19072,7 @@
     "id": "ch33-study-4",
     "chapter": "33",
     "front": "What explains slow reading and poor face recognition with macular disease?",
-    "back": "A central scotoma removes detailed foveal vision and impairs contrast. A preferred retinal locus may develop outside it (p473).",
+    "back": "A central scotoma removes detailed foveal vision and impairs contrast sensitivity and color perception; patients with bilateral central scotomas typically develop an eccentric preferred retinal locus (PRL) outside the damaged fovea (p473).",
     "questionIds": [],
     "recallKeys": [
       "33s:4"
@@ -19084,8 +19084,8 @@
   {
     "id": "ch33-study-5",
     "chapter": "33",
-    "front": "Which pattern can diabetic retinopathy produce?",
-    "back": "Blurring with macular edema, scattered field loss and fluctuating vision with swelling or hemorrhage (p473).",
+    "front": "Which pattern of visual loss can diabetic retinopathy produce?",
+    "back": "Blurred foveal vision from macular edema, scattered central, midperipheral, and peripheral scotomas from retinal hemorrhages or laser treatment, large field loss from retinal detachment, fluctuating vision, and sudden smoky vision, a dropped veil, or black/red strings after hemorrhage (p473).",
     "questionIds": [],
     "recallKeys": [
       "33s:5"
@@ -19098,7 +19098,7 @@
     "id": "ch33-study-6",
     "chapter": "33",
     "front": "Why may someone with preserved central acuity still miss a doorway or obstacle?",
-    "back": "Peripheral field loss can impair detection away from fixation (p473–475).",
+    "back": "Peripheral visual field loss (as in glaucoma or postchiasmatic brain injury) impairs detection of objects and people outside the central point of fixation, causing collisions and a \"jack-in-the-box\" startle effect even when central acuity is intact (p473–475).",
     "questionIds": [],
     "recallKeys": [
       "33s:6"
@@ -19110,21 +19110,21 @@
   {
     "id": "ch33-study-7",
     "chapter": "33",
-    "front": "Which chart does the chapter suggest for contrast sensitivity?",
-    "back": "The Pelli-Robson chart, which the chapter describes as practical and reliable (p475).",
+    "front": "Which chart does the chapter recommend for contrast sensitivity testing?",
+    "back": "The Pelli-Robson chart, recommended for its ease of use and reliability alongside a logarithmic visual acuity chart (p474–475).",
     "questionIds": [],
     "recallKeys": [
       "33s:7"
     ],
     "fromRecall": true,
-    "anchor": "p475",
-    "page": 475
+    "anchor": "p474",
+    "page": 474
   },
   {
     "id": "ch33-study-8",
     "chapter": "33",
-    "front": "Which findings can justify low-vision referral?",
-    "back": "Better-eye acuity below 20/50, field loss despite intact acuity, reduced contrast sensitivity, glare or light-adaptation difficulty (p475).",
+    "front": "Which findings justify referral for low-vision rehabilitation?",
+    "back": "Hazzard cites better-eye acuity below 6/15 (20/50) (the 2022 AAO Vision Rehabilitation PPP lowers this to worse than 6/12 [20/40]), central or peripheral field loss despite intact acuity, reduced contrast sensitivity, glare or light/dark adaptation difficulty, traumatic brain injury, or cataract surgery candidates with coexisting macular disease (p475).",
     "questionIds": [],
     "recallKeys": [
       "33s:8"
@@ -19136,8 +19136,8 @@
   {
     "id": "ch33-study-9",
     "chapter": "33",
-    "front": "What should the first functional interview establish?",
-    "back": "Which activities the person wants to recover and in which settings they break down, such as reading medication labels or walking outdoors (p475–478).",
+    "front": "What should the initial functional interview and assessment establish?",
+    "back": "The specific everyday tasks the older adult wants to recover (such as reading medication labels, preparing meals, or walking safely) and the target size, viewing distance, lighting, and visual or nonvisual skills needed in their actual daily environment (p475–478).",
     "questionIds": [],
     "recallKeys": [
       "33s:9"
@@ -19150,7 +19150,7 @@
     "id": "ch33-study-10",
     "chapter": "33",
     "front": "What does eccentric viewing train?",
-    "back": "Use of a retinal area outside the damaged fovea, including coordination with an appropriate low-vision device (p482).",
+    "back": "Deliberate fixation using an undamaged eccentric retinal area—a preferred retinal locus (PRL)—outside a central macular scotoma, coordinated with an appropriate magnification device to maximize field and acuity (p482).",
     "questionIds": [],
     "recallKeys": [
       "33s:10"
@@ -19162,8 +19162,8 @@
   {
     "id": "ch33-study-11",
     "chapter": "33",
-    "front": "Why can fluent comprehension coexist with very slow reading?",
-    "back": "Central loss reduces visual span and slows word acquisition; identification accuracy and comprehension can remain near normal (p482).",
+    "front": "Why can near-normal comprehension coexist with very slow reading in macular loss?",
+    "back": "Central macular loss reduces visual span (characters visible at once) and slows word acquisition—limited predominantly by the size of macular atrophy—while word-identification accuracy and comprehension can remain near normal (p482).",
     "questionIds": [],
     "recallKeys": [
       "33s:11"
@@ -19175,21 +19175,21 @@
   {
     "id": "ch33-study-12",
     "chapter": "33",
-    "front": "How can kitchen controls be easier to locate?",
-    "back": "Place high-contrast, tactile marks on frequently used dials and keep items in predictable locations (p484).",
+    "front": "How can kitchen controls and pantry items be made easier and safer to use?",
+    "back": "Apply brightly colored, nubby tactile dots to frequently used appliance dials, mark cans with wide colored rubber bands, keep items in predictable locations, maximize surface contrast, and use nonvisual safeguards such as a flame-tamer plate on gas stove burners (p483–484).",
     "questionIds": [],
     "recallKeys": [
       "33s:12"
     ],
     "fromRecall": true,
-    "anchor": "p484",
-    "page": 484
+    "anchor": "p483",
+    "page": 483
   },
   {
     "id": "ch33-study-13",
     "chapter": "33",
-    "front": "What lighting change can make mobility harder?",
-    "back": "Light reflecting from a glossy surface or an abrupt change between bright and dim areas can cause glare or a period of poor adaptation (p472, p482–483).",
+    "front": "What lighting conditions make mobility harder for older adults with low vision?",
+    "back": "Glare reflecting off glossy floors or windows, shadows that obscure curbs, dim corridors, and abrupt transitions between bright and dim spaces that overwhelm slowed light/dark adaptation—especially in advanced peripheral field loss (p472, p482–483).",
     "questionIds": [],
     "recallKeys": [
       "33s:13"
@@ -19201,21 +19201,21 @@
   {
     "id": "ch33-study-14",
     "chapter": "33",
-    "front": "What can family members learn from a low-vision evaluation?",
-    "back": "How light, glare, adaptation and field loss affect performance and which environmental changes or aids actually help (p484–485).",
+    "front": "What can family members learn from a low-vision evaluation, and why does their involvement matter?",
+    "back": "Family support is the strongest predictor of continued device use 1 to 2 years post-prescription; education helps relatives understand how lighting, glare, adaptation, and field loss explain seemingly contradictory behaviors and how to support safe device use without relocating familiar items (p479, p484–485).",
     "questionIds": [],
     "recallKeys": [
       "33s:14"
     ],
     "fromRecall": true,
-    "anchor": "p484",
-    "page": 484
+    "anchor": "p479",
+    "page": 479
   },
   {
     "id": "ch33-study-15",
     "chapter": "33",
-    "front": "How can staff preserve autonomy when entering a room?",
-    "back": "Identify themselves, speak to the person directly, explain before touching or moving objects, and keep glasses and aids within reach in known locations (p486–487).",
+    "front": "How can staff preserve autonomy when caring for visually impaired older adults in palliative or long-term care?",
+    "back": "Knock and ask to enter, identify themselves, speak directly to the person (even when family are present), explain procedures before touching, announce departure, keep glasses, magnifiers, and the call bell within reach in fixed known locations, use clock coordinates for food trays, and use the Human Guide technique (p486–487).",
     "questionIds": [],
     "recallKeys": [
       "33s:15"

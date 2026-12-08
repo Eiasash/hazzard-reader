@@ -188,7 +188,7 @@ Colonoscopy, or more often flexible sigmoidoscopy, may be helpful in making the 
 
 > Current practice (not the book): bezlotoxumab was adjunctive therapy, given during antibiotic treatment of CDI to patients at high risk of recurrence (Harrison 22e, p. 1085, Table 139-2), not a treatment for refractory disease; it is on the FDA CDER discontinued biologic product list (November 2026). [FDA CDER therapeutic biologic products list](https://www.fda.gov/media/186099/download?attachment=).
 
-> Current practice (not the book): for an initial episode fidaxomicin is preferred over vancomycin where available (lower recurrence), oral vancomycin is an acceptable alternative, and oral metronidazole is used only when neither is available — IDSA/SHEA focused update, 2021; Harrison 22e, p1084; AGA clinical practice update, 2026.
+> Current practice (not the book): for an initial episode fidaxomicin is preferred over vancomycin where available (lower recurrence), oral vancomycin is an acceptable alternative — IDSA/SHEA focused update, 2021. Oral metronidazole is recommended for mild-to-moderate disease only if vancomycin or fidaxomicin is not readily accessible — Harrison 22e, p1085, Table 139-2. The AGA update advises against metronidazole outside fulminant disease, where it is given intravenously alongside oral or nasogastric vancomycin — AGA clinical practice update on C. difficile infection, 2026.
 
 ![Figure 84-3](hazzard8e_ch84_figure-84-3_p1305.webp)
 
