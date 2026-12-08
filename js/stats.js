@@ -158,14 +158,39 @@ window.HazzardStats=(()=>{
   }
   const rankedWeak=(data,m)=>topicRows(data,m).filter(r=>r.answered>=MIN_WEAK&&r.rate<.8);
   const untriedTopics=(data,m)=>topicRows(data,m).filter(r=>r.answered<MIN_WEAK);
+  // One rule across Weakest chapters and Cram: off-syllabus chapters last; chapters with 5+ answers
+  // first by expected exam share lost (65% Bayesian prior); untried and under-5 chapters follow strictly
+  // by their share of past exam questions (2023-26 cited pages, 2020-22 chapter label), highest first.
+  function rankChapters(rows,examShares,examShareOrder){
+    const shares=examShares&&typeof examShares==='object'?examShares:{};
+    const orderMap=new Map(Array.isArray(examShareOrder)?examShareOrder.map((id,i)=>[String(id),i]):[]);
+    const offSyllabus=id=>Number(!!window.HazzardElectiveChapters?.has(String(id)));
+    return rows.map((r,idx)=>{
+      const key=String(r.id);
+      const share=Number.isFinite(shares[key])?shares[key]:0;
+      const shareIdx=orderMap.has(key)?orderMap.get(key):9999+idx;
+      const answered=Number(r.answered)||0,clean=Number(r.clean)||0;
+      const scored=answered>=5;
+      const missRate=answered?(answered-clean)/answered:0;
+      const risk=scored?share*(1-(clean+1.95)/(answered+3)):share;
+      return {...r,share,shareIdx,scored,missRate,risk};
+    }).sort((a,b)=>
+      offSyllabus(a.id)-offSyllabus(b.id)
+      ||Number(b.scored)-Number(a.scored)
+      ||(a.scored?(b.risk-a.risk||b.missRate-a.missRate):0)
+      ||b.share-a.share
+      ||a.shareIdx-b.shareIdx
+      ||String(a.id).localeCompare(String(b.id),'en',{numeric:true})
+    );
+  }
   // Last-week cram: the same rank per chapter and for the Israeli law block (its Weak spots collection).
-  // Scored rows (5+ answers) first, then the rest; the given exam-yield order breaks ties. Read fresh each call.
+  // Read fresh each call.
   async function cramOrder(ids){
-    const [{stats,evidence,law,articles}]=await Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases()]),m=model(stats);
+    const [{stats,evidence,law,articles,examShares,examShareOrder}]=await Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases()]),m=model(stats);
     if(!m.ready)throw Error('The answer record is unavailable.');
     const official=officialPool(m),live=new Set(m.questions.map(q=>q.id));
-    return ids.map((id,order)=>{const members=new Set((id==='law'?law||[]:id==='articles'?articles||[]:HazzardEvidence.studyIds(evidence,id)).map(M().currentId));return weakMeasure(m,live,official.filter(q=>members.has(q.id)),{id,order});})
-      .sort((a,b)=>(b.answered>=5)-(a.answered>=5)||b.risk-a.risk||a.order-b.order);
+    const rows=ids.map((id,order)=>{const members=new Set((id==='law'?law||[]:id==='articles'?articles||[]:HazzardEvidence.studyIds(evidence,id)).map(M().currentId));return weakMeasure(m,live,official.filter(q=>members.has(q.id)),{id,order});});
+    return rankChapters(rows,examShares,examShareOrder?.length?examShareOrder:ids);
   }
   function weakTopics(data,m){if(!m.ready)return '<p>Weak spots unavailable.</p>';
     const ranked=rankedWeak(data,m),untried=untriedTopics(data,m);if(!ranked.length&&!untried.length)return '';
@@ -244,5 +269,5 @@ window.HazzardStats=(()=>{
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,cramOrder,headline};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,chapterMeasure,flaggedInChapter,files,snapshot,model,officialCoverage,officialMissedIds,week,weakDrillURL,rankChapters,cramOrder,headline};
 })();
