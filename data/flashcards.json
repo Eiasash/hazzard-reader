@@ -12226,61 +12226,6 @@
     "page": 1739
   },
   {
-    "id": "ch65-study-recall-5",
-    "chapter": "65",
-    "front": "What three screening-tool thresholds trigger the suicide/safety risk factor checklist?",
-    "back": "A PHQ (Patient Health Questionnaire) Question 9 score of 1 or higher, a MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 score of 3 or higher, or a QIDS-SR (Quick Inventory of Depressive Symptomatology–Self Scale) Question 12 score of 1 or higher triggers the checklist (p1013).",
-    "questionIds": [],
-    "recallKeys": [
-      "65s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1013",
-    "page": 1013
-  },
-  {
-    "id": "ch65-study-recall-9",
-    "chapter": "65",
-    "front": "What is the typical initial ECT (electroconvulsive therapy) course (frequency and duration), and what happens to short-term memory loss?",
-    "back": "The average initial course in Hazzard is 3–6 treatments per week for 2–4 weeks. Short-term memory loss almost always resolves within a few weeks after the course ends (p1014). Current practice: ECT frequency and duration. ECT is commonly given 2–3 times weekly, often for 6–12 treatments. Some patients experience longer-lasting gaps in autobiographical memory. American Psychiatric Association, What Is Electroconvulsive Therapy?.",
-    "questionIds": [],
-    "recallKeys": [
-      "65s:recall-9"
-    ],
-    "fromRecall": true,
-    "answerSource": {
-      "label": "American Psychiatric Association, What Is Electroconvulsive Therapy?",
-      "href": "https://www.psychiatry.org/patients-families/ect/"
-    },
-    "studyReference": {
-      "anchor": "current-practice-1",
-      "label": "Current practice note"
-    },
-    "anchor": "p1014",
-    "page": 1014
-  },
-  {
-    "id": "ch65-study-recall-13",
-    "chapter": "65",
-    "front": "How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?",
-    "back": "Hazzard gives 2–4 weeks for most SSRIs, SNRIs and mirtazapine and several months for tricyclics. It states that fluoxetine does not require tapering. For withdrawal symptoms despite a long taper, the chapter suggests considering one dose of fluoxetine 20 mg (p1016). Current practice: Individualized antidepressant taper. Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. National Institute for Health and Care Excellence (NICE) NG222, recommendations 1.4.16–1.4.18, 2022.",
-    "questionIds": [],
-    "recallKeys": [
-      "65s:recall-13"
-    ],
-    "fromRecall": true,
-    "answerSource": {
-      "label": "National Institute for Health and Care Excellence (NICE) NG222, recommendations 1.4.16–1.4.18, 2022",
-      "href": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication"
-    },
-    "studyReference": {
-      "anchor": "current-practice-2",
-      "label": "Current practice note"
-    },
-    "anchor": "p1016",
-    "page": 1016
-  },
-  {
     "id": "ch75-study-recall-1",
     "chapter": "75",
     "front": "In patients older than 65, what fraction of aortic stenosis is caused by calcific degeneration of a trileaflet valve, and at what age does a bicuspid valve's stenosis typically present?",
@@ -22980,5 +22925,200 @@
     "fromRecall": true,
     "anchor": "p102",
     "page": 102
+  },
+  {
+    "id": "ch65-study-recall-1",
+    "chapter": "65",
+    "front": "How do major depression prevalence and persistence change with advancing age?",
+    "back": "About 5% of older adults meet criteria for major depression—lower than in younger age groups—and new-onset depression peaks in middle age; advancing age brings a similar chance of becoming depressed but a higher likelihood of remaining depressed (p1007).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1007",
+    "page": 1007
+  },
+  {
+    "id": "ch65-study-recall-2",
+    "chapter": "65",
+    "front": "Which two core features distinguish geriatric depression when unmet basic needs dominate the presentation?",
+    "back": "Anhedonia (lack of interest or pleasure) and hopelessness erode motivation to meet basic needs and serve as key clues; note that deficits in safety or basic physiological needs (food, shelter, critical medicines) are usually more urgent than treating depression alone (p1008–p1009).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1008",
+    "page": 1008
+  },
+  {
+    "id": "ch65-study-recall-3",
+    "chapter": "65",
+    "front": "How do social isolation and loneliness differ, and what are the three components of Act-Belong-Commit?",
+    "back": "Social isolation is an objective structural measure (network size, contact frequency, living alone—which may reflect capability and preference), whereas loneliness is the subjective perception that relationship quality is lacking (unlikely adaptive). Act-Belong-Commit targets social disconnection via Act (physical activity, reading, hobbies), Belong (social groups such as game nights or book clubs), and Commit (meaningful value-driven volunteering) (p1009).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1009",
+    "page": 1009
+  },
+  {
+    "id": "ch65-study-recall-4",
+    "chapter": "65",
+    "front": "How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?",
+    "back": "Severity totals are 0–4 (none/insignificant), 5–9 (mild/subsyndromal), and ≥10 (typically major depression). For provisional diagnosis, count items 1–8 only at \"more than half the days\" (2) or \"nearly every day\" (3) and item 9 at any frequency (≥1), plus item 10 functional impairment; probable dysthymia specifically requires 3–4 qualifying symptoms including item 2 (depressed mood) for 2 years, not just any 3–4 symptoms (p1010–p1012).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1010",
+    "page": 1010
+  },
+  {
+    "id": "ch65-study-recall-5",
+    "chapter": "65",
+    "front": "What three screening-tool thresholds trigger the suicide/safety risk factor checklist?",
+    "back": "A Patient Health Questionnaire (PHQ) Question 9 score of 1 or higher, a Montgomery-Asberg Depression Rating Scale (MADRS) Question 10 score of 3 or higher, or a Quick Inventory of Depressive Symptomatology–Self Scale (QIDS-SR) Question 12 score of 1 or higher triggers the checklist (p1013).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1013",
+    "page": 1013
+  },
+  {
+    "id": "ch65-study-recall-6",
+    "chapter": "65",
+    "front": "What proportion of depressed older adults in primary care receive \"adequate\" care, and what are real-world collaborative care outcomes at 6 months?",
+    "back": "Of the ~5% of older primary care patients with clinically significant depression, roughly half are diagnosed and 1 in 5 of those receives guideline-concordant care—about 10% overall. In real-world collaborative care, <50% achieved response (≥50% symptom reduction) at 6 months and <1/3 remitted, leaving 2/3 effectively depressed (clinic response ranged from <10% to >80%) (p1012).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1012",
+    "page": 1012
+  },
+  {
+    "id": "ch65-study-recall-7",
+    "chapter": "65",
+    "front": "What six steps guide depression treatment selection, and which three major geriatric antidepressant risks must clinicians recognize?",
+    "back": "The six steps are: (1) elicit patient preferences, (2) weigh antidepressant risks—particularly falls, SIADH (syndrome of inappropriate secretion of antidiuretic hormone), and mortality, (3) address misconceptions, (4) give a full trial within safety bounds, (5) keep checking symptoms, and (6) try another option if the first fails (p1012).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1012",
+    "page": 1012
+  },
+  {
+    "id": "ch65-study-recall-8",
+    "chapter": "65",
+    "front": "What did the largest geriatric depression trial show about patient preference for psychotherapy versus medication, and when should a therapy modality be reconsidered?",
+    "back": "In the largest geriatric depression trial to date, 51% preferred counseling or psychotherapy versus 38% who preferred antidepressants. Research psychotherapy protocols are structured and short-term (roughly 3 months at most); reconsider the modality if no improvement occurs after about 1 to 2 months (p1014).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1014",
+    "page": 1014
+  },
+  {
+    "id": "ch65-study-recall-9",
+    "chapter": "65",
+    "front": "What is the typical initial ECT (electroconvulsive therapy) course (frequency and duration), and what happens to short-term memory loss?",
+    "back": "Hazzard gives an average initial course of 3–6 treatments per week for 2–4 weeks, with response rates >80%, remission rates >60%, and short-term memory loss almost always resolving within a few weeks (p1014). Current practice (not the book): acute ECT is typically given 2–3 times weekly for 6–12 treatments (APA, 2026) or twice weekly for 3–7 weeks (RCPsych, 2026), and some patients experience longer-lasting autobiographical memory gaps.",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1014",
+    "page": 1014
+  },
+  {
+    "id": "ch65-study-recall-10",
+    "chapter": "65",
+    "front": "Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?",
+    "back": "Antidepressants show no evidence of benefit for minor or subsyndromal depression (despite real quality-of-life impact) and do not generally work in dementia across numerous negative studies; favor explained nonpharmacologic approaches, watchful waiting, and caregiver/behavioral support, and stop antidepressants in dementia unless a measurable benefit is shown (p1012, p1015).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1012",
+    "page": 1012
+  },
+  {
+    "id": "ch65-study-recall-11",
+    "chapter": "65",
+    "front": "How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?",
+    "back": "Most antidepressants take 6 to 8 weeks for measurable effect (and placebo responses are large, especially in milder depression). Starting low and titrating over multiple visits yields much better adherence—likely from more personalized attention and fewer side effects—and clinicians must ask routinely about side effects, especially sexual dysfunction, because patients often stop medications rather than volunteer them (p1014–p1015).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1014",
+    "page": 1014
+  },
+  {
+    "id": "ch65-study-recall-12",
+    "chapter": "65",
+    "front": "What are the typical SSRI/SNRI discontinuation symptoms, and why is distinguishing them from relapse critical?",
+    "back": "Typical withdrawal symptoms include sweating, chills, dizziness, flu-like symptoms, gastrointestinal upset, insomnia, vivid and excessive dreaming, depressed mood, vertigo, numbness, and shock-like sensations; mistaking withdrawal for relapse or lack of efficacy leads to unnecessary testing, ineffective treatments, and higher costs (p1015–p1016).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1015",
+    "page": 1015
+  },
+  {
+    "id": "ch65-study-recall-13",
+    "chapter": "65",
+    "front": "How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?",
+    "back": "Hazzard gives rough tapers of 2–4 weeks for most SSRIs, SNRIs, and mirtazapine and several months for tricyclics, states that fluoxetine does not require tapering, and suggests considering a single 20 mg dose of fluoxetine if withdrawal occurs despite a long taper (p1016). Current practice (not the book): NICE NG222 (2022) tapers in proportional stages (e.g., 50%, then 25%) over weeks or months, using alternate-day dosing from fluoxetine 20 mg/day and gradual withdrawal from 40–60 mg/day.",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1016",
+    "page": 1016
+  },
+  {
+    "id": "ch65-study-recall-14",
+    "chapter": "65",
+    "front": "What four elements are the minimum suicide risk assessment in depressed older adults, and which findings signal especially high immediate risk?",
+    "back": "Every depressed older adult must be assessed directly for suicidal thoughts, intent to act, suicidal plans, and access to lethal means (p1008, p1018). A formulated or rehearsed plan, ready access to lethal means (always ask about firearm ownership even if not in the plan), uncontrolled pain (especially in older men), and psychosis with command auditory hallucinations signal high risk and may require means removal and hospitalization (p1018).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1008",
+    "page": 1008
+  },
+  {
+    "id": "ch65-study-recall-15",
+    "chapter": "65",
+    "front": "When should older adults be referred to general versus geriatric psychiatry, and what nonpharmacologic care helps in long-term care?",
+    "back": "Refer to general psychiatry for non-improvement, worsening depression, ECT, or complex augmentation; reserve geriatric psychiatry subspecialty referral for medically complex, cognitively impaired, bipolar, or psychotic presentations (p1018–p1019). In long-term care, offer choices, reduce noise, support social interaction, address caregiver stress, and use reminiscence therapy before escalating antidepressants (p1018).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1018",
+    "page": 1018
   }
 ]

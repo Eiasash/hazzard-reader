@@ -539,7 +539,7 @@
       "kind": "study",
       "description": "Interpret symptoms and impairment together. A screening score prompts assessment of severity, safety and the treatment the person can realistically sustain.",
       "markUnits": "data/mark-units/65s.json",
-      "drillCount": 3,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/65s.json"
     },
     {
