@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v540",
+      "version": "v541",
       "date": "2026-12-08",
       "changes": [
         "New Study layout, Key numbers, Cram panels and updated facts for Israel Law & Brookdale, Other Neurodegenerative Disorders, Cognitive Changes in Aging, and Muscle Aging and Sarcopenia"
+      ]
+    },
+    {
+      "version": "v540",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Anesthesia, Oral Health, General Topics in Geriatric Psychiatry, and Assessment of Decisional Capacity and Competencies"
       ]
     },
     {
