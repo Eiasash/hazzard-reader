@@ -2257,7 +2257,11 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           setTimeout(()=>mark.classList.remove('notebook-arrival-fallback'),1400);
         });}
       }
-      if(shown)Promise.resolve(HazzardLawCards.questionLinks(content,q.id,q,mockMode)).then(()=>{if(!lifetime.signal.aborted&&content.dataset.bankId===q.id)enhanceCardReadingLinks(content,q);});
+      if(shown){
+        const runLawLinks=()=>{if(!lifetime.signal.aborted&&content.dataset.bankId===q.id&&window.HazzardLawCards?.questionLinks)Promise.resolve(HazzardLawCards.questionLinks(content,q.id,q,mockMode)).then(()=>{if(!lifetime.signal.aborted&&content.dataset.bankId===q.id)enhanceCardReadingLinks(content,q);});};
+        if(window.HazzardLawCards?.questionLinks)runLawLinks();
+        else window.HazzardLoadScript?.('js/law-cards.js').then(runLawLinks).catch(()=>{});
+      }
       dockActions(host);
       saveView();
     }
@@ -3112,11 +3116,17 @@ window.HazzardAnswerHighlights = (() => {
       }
       repaint();
       bridge()?.disableTextDrag(root);
+      if(!window.HazzardAnswerPassageAliases&&window.HazzardLoadScript&&items().some(m=>m.questionId===q.id)){
+        window.HazzardLoadScript('js/answer-passage-aliases.js').then(()=>{
+          if(current?.root===root&&current?.q?.id===q.id){repaint();dispatchEvent(new Event('hazzard-answer-highlights-ready'));}
+        }).catch(()=>{});
+      }
     }
     dispatchEvent(new Event('hazzard-answer-highlights-ready'));
   }
   async function notebookItems(){
     const marks=items();if(!marks.length)return [];
+    if(!window.HazzardAnswerPassageAliases&&window.HazzardLoadScript)await window.HazzardLoadScript('js/answer-passage-aliases.js');
     const [catalog,evidence]=await Promise.all([HazzardQuestionData.catalog(),HazzardEvidence.load()]),map=new Map(catalog.map(q=>[q.id,q]));
     await HazzardQuestionData.hydrate([...new Set(marks.map(m=>map.get(m.questionId)).filter(Boolean))]);
     const indexed=new Map();
