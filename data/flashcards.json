@@ -16172,7 +16172,7 @@
     "id": "ch64-study-8",
     "chapter": "64",
     "front": "Must amyloid plaques be present for CTE?",
-    "back": "No. They may appear with aging or coexisting pathology, and early CTE can lack them (p1004).",
+    "back": "No. Amyloid is not a feature of early CTE, which shows p-tau without any amyloid-beta pathology; diffuse amyloid plaques commonly develop with aging and may occur alongside the tau pathology (p1004).",
     "questionIds": [],
     "recallKeys": [
       "64s:8"
@@ -16237,7 +16237,7 @@
     "id": "ch64-study-13",
     "chapter": "64",
     "front": "Can cognitive or behavioral symptoms diagnose CTE in a living former athlete?",
-    "back": "No definitive clinical, imaging or laboratory test is presented. The chapter requires postmortem neuropathological assessment (p997, p1005).",
+    "back": "No. Currently no neuroimaging, laboratory or cognitive test can definitively diagnose CTE during life; diagnosis requires postmortem neuropathological examination (p997, p1000, p1005).",
     "questionIds": [],
     "recallKeys": [
       "64s:13"

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v531",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Traumatic Brain Injury and Chronic Traumatic Encephalopathy; Aging of the Gastrointestinal System and Selected Lower GI Disorders; Upper Gastrointestinal Disorders; Gynecologic Disorders"
+      ]
+    },
+    {
       "version": "v530",
       "date": "2026-12-08",
       "changes": [
