@@ -18187,7 +18187,7 @@
     "id": "ch36-study-8",
     "chapter": "36",
     "front": "What determines whether cervical screening can stop?",
-    "back": "Prior adequate negative screening and individual risk history, including previous abnormalities; chronological age alone is insufficient (p536–537).",
+    "back": "All three criteria: age older than 65 (or 25 years after a hysterectomy for CIN 2 or worse), low risk (no CIN 2 or 3 in 25 years, no HIV or other immunosuppression, no previous cervical, vaginal or vulvar cancer, no in utero DES exposure), and adequate negative screening (3 negative cytologies or 2 negative cotests in 10 years, the last within 5). Age alone is never enough (p537).",
     "questionIds": [],
     "recallKeys": [
       "36s:8"
@@ -18200,7 +18200,7 @@
     "id": "ch36-study-9",
     "chapter": "36",
     "front": "Why is an endometrial thickness result insufficient in recurrent bleeding?",
-    "back": "A low thickness reduces risk but does not exclude important disease when symptoms persist or return. Obtain tissue assessment (p539).",
+    "back": "A low thickness reduces risk but does not exclude important disease when symptoms persist or return. Obtain tissue assessment (p539). Current practice (ACOG, 2026): ultrasound plus endometrial sampling initially for most women; ultrasound alone only for a single episode with a fully seen lining of 4 mm or less, no strong risk factors and prompt access to reassessment.",
     "questionIds": [],
     "recallKeys": [
       "36s:9"
@@ -18239,7 +18239,7 @@
     "id": "ch36-study-12",
     "chapter": "36",
     "front": "What distinction does the book make about systemic hormone use after 65?",
-    "back": "It describes a new start as contraindicated and discusses individualized continuation of therapy begun earlier. Hazzard p540. Current practice (NAMS, 2022): Starting after age 60 or more than 10 years after menopause has a less favorable benefit–risk balance. Selected informed patients may still choose a later start; continuing after 65 calls for periodic reassessment.",
+    "back": "It describes a new start as contraindicated and discusses individualized continuation of therapy begun earlier. Hazzard p540. Current practice (NAMS, 2022): Starting after age 60 or more than 10 years after menopause has a less favorable benefit–risk balance. Selected informed patients may still choose a later start; continuing after 65 calls for periodic reassessment. In November 2025 the FDA began removing the class boxed warnings on cardiovascular disease, breast cancer and probable dementia from menopausal hormone therapy labeling; the endometrial-cancer warning stays for systemic estrogen alone.",
     "questionIds": [],
     "recallKeys": [
       "36s:12"
@@ -18252,7 +18252,7 @@
     "id": "ch36-study-13",
     "chapter": "36",
     "front": "When may prolapse be observed?",
-    "back": "When symptoms are minimal and complications such as ulceration or urinary obstruction are absent, in accordance with the patient's goals (p544).",
+    "back": "When none of the referral conditions is present (nonhealing ulceration, bleeding, an elevated postvoid residual causing recurrent urinary tract infections, hydronephrosis) and the woman is not particularly bothered; reassurance and observation are then appropriate (p544).",
     "questionIds": [],
     "recallKeys": [
       "36s:13"
