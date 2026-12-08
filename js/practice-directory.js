@@ -2,7 +2,7 @@
 window.HazzardPracticeDirectory = (() => {
   const PAGE = 16;
   const kinds = [['past','Official'],['practice','Practice'],['all','All']];
-  const clean = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
+  const clean = value => String((window.HazzardPrivateBank ? HazzardPrivateBank.plain(value) : value) || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   const heading = (q) => q.kind === 'past' ? HazzardMCQ.sourceLabel(q) : q.sourceChecked ? 'Book-verified practice' : 'Practice';
   let optionsRequest,optionText,prepSerial=0;
