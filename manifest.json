@@ -123,7 +123,7 @@
       "kind": "study",
       "description": "Frailty describes vulnerability to a stressor. Begin by distinguishing a physical phenotype from accumulated deficits and from dependence in everyday activities.",
       "markUnits": "data/mark-units/42s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/42s.json"
     },
     {
@@ -133,7 +133,8 @@
       "kind": "study",
       "description": "Reconstruct the fall, then assess mobility, medicines, vision and the environment. The intervention depends on the risk factor and the setting.",
       "markUnits": "data/mark-units/43s.json",
-      "textLayout": "data/chapter-layout/43s.json"
+      "textLayout": "data/chapter-layout/43s.json",
+      "drillCount": 15
     },
     {
       "number": "44s",
@@ -182,7 +183,7 @@
       "kind": "study",
       "description": "An acute change in attention or arousal warrants a search for a precipitant. Establish the baseline, follow the time course and address distress while treating the cause.",
       "markUnits": "data/mark-units/58s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/58s.json"
     },
     {
@@ -192,7 +193,7 @@
       "kind": "study",
       "description": "Establish cognitive decline from the person's usual function, then interpret the pattern, time course and biomarkers together. Treatment and goals change as dependence increases.",
       "markUnits": "data/mark-units/59s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/59s.json"
     },
     {
@@ -202,7 +203,7 @@
       "kind": "study",
       "description": "Identify what the behavior means to the patient before trying to suppress it. Pain, delirium, medicines and an unmet need can look similar.",
       "markUnits": "data/mark-units/60s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/60s.json"
     },
     {
@@ -212,7 +213,7 @@
       "kind": "study",
       "description": "First establish whether the motor syndrome is parkinsonism. Its pattern, timing and response to levodopa guide the diagnosis and subsequent treatment.",
       "markUnits": "data/mark-units/61s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/61s.json"
     },
     {
