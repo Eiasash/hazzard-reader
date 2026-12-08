@@ -377,7 +377,7 @@ Two doses for adults aged <strong>19 or older</strong> who are or will be immuno
 
 </details>
 
-<details class="study-self-check" data-check-key="107s:19"><summary>What efficacy did RZV show by age, and what does Figure 107-4 misprint?</summary>
+<details class="study-self-check" data-check-key="107s:19"><summary>What efficacy did RZV show by age, and what does the book's efficacy chart misprint?</summary>
 
 96.6% at 50 to 59, 97.4% at 60 to 69, 91.3% at 70 to 79 and 91.4% at 80 or older. The figure prints 97.2% (the overall ZOE-50 value) over 50 to 59 and 96.6% over 60 to 69. (p1728–1729; Shingrix label, 2026)
 
