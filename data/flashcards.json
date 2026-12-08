@@ -21298,15 +21298,15 @@
   {
     "id": "ch93-study-recall-9",
     "chapter": "93",
-    "front": "How do UVB and UVA wavelengths differ in skin damage, and what is the impact of ≥5 blistering sunburns in youth?",
-    "back": "UVB (290–320 nm) drives sunburns and DNA damage while UVA (320–400 nm) penetrates deeper causing photoaging; ≥5 blistering sunburns at ages 15–20 raise KC risk by +68% and melanoma risk by +80% (p1456).",
+    "front": "How do UVB and UVA wavelengths differ in skin damage, and what risk increase was reported for ≥5 blistering sunburns in youth in fair-skinned (Caucasian) women?",
+    "back": "UVB (290–320 nm) drives sunburns and DNA damage while UVA (320–400 nm) penetrates deeper causing photoaging; in Caucasian (fair-skinned) women, ≥5 blistering sunburns at ages 15–20 were associated with a 68% increased risk of keratinocyte carcinoma and an 80% increased risk of melanoma (pp1455–1456).",
     "questionIds": [],
     "recallKeys": [
       "93s:recall-9"
     ],
     "fromRecall": true,
-    "anchor": "p1456",
-    "page": 1456
+    "anchor": "p1455",
+    "page": 1455
   },
   {
     "id": "ch93-study-recall-10",
@@ -23210,8 +23210,8 @@
   {
     "id": "ch62-study-recall-14",
     "chapter": "62",
-    "front": "Why does the chapter recommend against empiric platelet transfusion in intracerebral hemorrhage and against routine fluoxetine for post-stroke motor recovery?",
-    "back": "Empiric platelet transfusion is avoided in ICH without severe thrombocytopenia (p977); routine fluoxetine fails to improve motor recovery and increases fracture risk (p975).",
+    "front": "Why does the chapter recommend against routine empiric platelet transfusion in spontaneous intracerebral hemorrhage and against routine fluoxetine for post-stroke motor recovery?",
+    "back": "Empiric platelet transfusion was associated with higher death or dependence at 3 months in spontaneous ICH and is not recommended routinely unless a neurosurgical procedure is planned (or severe thrombocytopenia is present) (p977); routine fluoxetine fails to improve motor recovery and increases fracture risk (p975).",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-14"
