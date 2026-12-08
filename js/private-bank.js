@@ -126,15 +126,18 @@ window.HazzardPrivateBank = (() => {
   // Topic of an item: the bank topic the pack maps it to (or "Harrison: <pack topic>"). A name the bank does not have
   // gets an id from the name itself (300-999, clear of the bank's own 0-56), so importing or removing another pack
   // never moves it and a saved topic keeps pointing at the same subject on any device. Two names hashing to one
-  // slot take the next free slot in name order.
+  // slot take the next free slot in name order; past 700 extra names, later names share a slot rather than loop.
   let bankTopics = null, extraTopics = new Map();
   function extraTopicIds(names) {
     const ids = new Map(), taken = new Set();
     for (const name of [...names].sort()) {
       let h = 0x811c9dc5;
       for (let i = 0; i < name.length; i++) h = Math.imul(h ^ name.charCodeAt(i), 0x01000193);
-      let id = 300 + (h >>> 0) % 700;
-      while (taken.has(id)) id = id === 999 ? 300 : id + 1;
+      const home = 300 + (h >>> 0) % 700;
+      let id = home;
+      // At most one pass over the range: with all 700 slots taken, the name shares its home slot instead.
+      for (let tries = 0; taken.has(id) && tries < 700; tries++) id = id === 999 ? 300 : id + 1;
+      if (taken.has(id)) id = home;
       taken.add(id); ids.set(name, id);
     }
     return ids;

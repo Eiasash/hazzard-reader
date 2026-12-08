@@ -953,7 +953,8 @@
       "file": "hazzard8e_ch22_medication_prescribing_and_de_prescribing.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Pharmacokinetics, Beers/STOPP/START, prescribing cascades, underuse, reconciliation and deprescribing (DRUGS)",
-      "markUnits": "data/mark-units/22.json"
+      "markUnits": "data/mark-units/22.json",
+      "hamsNotes": true
     },
     {
       "number": "9",
@@ -1108,7 +1109,8 @@
       "file": "hazzard8e_ch11_prevention_and_screening.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Life expectancy and time-to-benefit, cancer screening, chronic-condition treatment and immunizations",
-      "markUnits": "data/mark-units/11.json"
+      "markUnits": "data/mark-units/11.json",
+      "hamsNotes": true
     },
     {
       "number": "11s",
@@ -1261,7 +1263,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. CASES, moral distress, SPIKES disclosure, surrogate decisions, palliative sedation/VSED/PAD, driving/firearms, LTC sexual consent, and triage.",
       "markUnits": "data/mark-units/72.json",
-      "textLayout": "data/chapter-layout/72.json"
+      "textLayout": "data/chapter-layout/72.json",
+      "hamsNotes": true
     },
     {
       "number": "72s",
@@ -1279,7 +1282,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. BP categories, measurement, targets, lifestyle and antihypertensive classes in older adults",
       "markUnits": "data/mark-units/79.json",
-      "textLayout": "data/chapter-layout/79.json"
+      "textLayout": "data/chapter-layout/79.json",
+      "hamsNotes": true
     },
     {
       "number": "79s",
@@ -1473,7 +1477,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Regulation, malpractice elements, informed consent, capacity, advance directives and confidentiality",
       "markUnits": "data/mark-units/26.json",
-      "textLayout": "data/chapter-layout/26.json"
+      "textLayout": "data/chapter-layout/26.json",
+      "hamsNotes": true
     },
     {
       "number": "26s",
