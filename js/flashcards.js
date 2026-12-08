@@ -414,6 +414,12 @@ window.HazzardFlashcards = (() => {
       const undoRecord = navigator.locks?.request ? await navigator.locks.request(KEY, write) : write();
       if (active !== session || !isShowing()) return;
       lastUndo = undoRecord;
+      HazzardTransient.arm('#flashcardUndo', () => {
+        if (lastUndo !== undoRecord) return;
+        lastUndo = null;
+        const bar = element('flashcardUndo');
+        if (bar) bar.hidden = true;
+      });
       active.position++;
       active.revealed = false;
       saveSession();

@@ -75,10 +75,8 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
     padding: 18px 20px; overflow: auto; scrollbar-width: thin; border-inline-start: 1px solid var(--rule);
     color: var(--ink); background: var(--surface);
   }
-  body:is(.reading-bars-hidden,.bottom-bar-hidden) #chapterCompanion:not([hidden]) {
-    inset-block-end: var(--vv-bottom-gap,0px);
-  }
-  body:is(.reading-bars-hidden,.top-bar-hidden) #chapterCompanion:not([hidden]) {
+
+  body.top-bar-hidden #chapterCompanion:not([hidden]) {
     inset-block-start: 0;
   }
   #chapterCompanion .companion-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }

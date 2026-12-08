@@ -12,8 +12,6 @@ Liang Dong, Mark C. Markowski, Kenneth J. Pienta
 
 Prostate cancer remains the most common noncutaneous malignancy diagnosed in American men and is the second leading cause of cancer-related deaths. Currently about 248,000 US men per year are diagnosed with prostate cancer and about 34,000 US men per year die of the disease.
 
-> Current practice (not the book): the US estimates for 2024 are 299,010 new prostate cancer cases and 35,250 deaths — Harrison 22e, p695.
-
 #### Learning Objectives
 
 - List the risk factors for the development of prostate cancer.
@@ -80,7 +78,7 @@ A summary of the various screening recommendations is provided in Table 90-1. Th
 
 *Table 90-1. PSA screening recommendations in older adults. Printed p. 1411.*
 
-> Current practice (not the book): USPSTF 2018 recommends against PSA screening at 70 years and older (the table prints "> Age 70"); the AUA/SUO early detection guideline (2023, amended 2026) offers screening every 2 to 4 years at 50 to 69, a baseline PSA at 45 to 50, and from 40 to 45 in men at increased risk, with stopping individualized — USPSTF, 2018; AUA/SUO, 2023 (amended 2026).
+> Current practice (not the book): Israel’s Ministry of Health advises against routine population PSA screening. A man and his physician can decide about testing in light of his personal and family history. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/reports/prostate-cancer-2024/he/files_publications_units_ICDC_prostate-cancer-2024.pdf#page=3">MoH</a>)</span>
 
 <a id="p1412"></a>**[p. 1412]**
 
@@ -236,7 +234,7 @@ Sipuleucel-T was the first active cellular immunostimulant approved as a first-l
 
 Poly (ADP Ribose) Polymerase Inhibitors Poly (ADP ribose) polymerase (PARP) inhibitors have shown high rates of response in men with somatic and/or germline homologous recombination repair (HRR) deficiency. There are two PARP inhibitors that have been approved by the US FDA. Olaparib is approved for patients with deleterious or suspected deleterious germline or somatic HRR gene-mutated mCRPC, who have progressed following prior treatment with enzalutamide or abiraterone. The most common adverse events of olaparib are anemia, nausea, decreased appetite, and fatigue. Rucaparib is approved for patients with a germline and/or somatic deleterious BRCA mutation-associated mCRPC who have been treated with AR-directed therapy and a taxane-based chemotherapy.
 
-> Current practice (not the book): PARP-inhibitor combinations (olaparib with abiraterone, talazoparib with enzalutamide) are also approved; lutetium Lu 177 vipivotide tetraxetan prolongs survival in PSMA-positive mCRPC, and its US label now covers PSMA-positive metastatic disease after an androgen-receptor pathway inhibitor and, combined with one, androgen-pathway-naive or -sensitive disease — Harrison 22e, p703; Pluvicto US prescribing information, 2026.
+> Current practice (not the book): In selected patients with metastatic castration-resistant prostate cancer, PARP inhibitor combinations include olaparib with abiraterone or talazoparib with enzalutamide. Lutetium-177 vipivotide tetraxetan prolonged survival in PSMA-positive metastatic castration-resistant disease (Harrison 22e, p. 703).
 
 ## SUPPORTIVE CARE
 
@@ -252,7 +250,7 @@ Denosumab is a monoclonal antibody directed against the RANK ligand to prevent p
 
 *[sic — Harrison 22e, p3307, gives severe hypocalcemia with denosumab in chronic kidney disease with an eGFR below 30 mL/min, particularly on hemodialysis]*
 
-> Current practice (not the book): denosumab is not safe in advanced kidney disease: with a creatinine clearance (eGFR) below 30 mL/min or on dialysis it can cause severe, sometimes fatal hypocalcemia (boxed warning for Prolia since 2024); correct hypocalcemia first, give calcium and vitamin D, and monitor calcium, especially in the first weeks. In the comparison with zoledronic acid it also delayed the first skeletal-related event longer (median 20.7 vs 17.1 months), with similar survival — Xgeva and Prolia US prescribing information, 2026; Fizazi 2011.
+> Current practice (not the book): denosumab is not safe in advanced kidney disease: with an eGFR below 30 mL/min or on dialysis it can cause severe, sometimes fatal hypocalcemia (boxed warning for Prolia since 2024); correct hypocalcemia first, give calcium and vitamin D, and monitor calcium, especially in the first weeks. In the comparison with zoledronic acid it also delayed the first skeletal-related event longer (median 20.7 vs 17.1 months), with similar survival — Xgeva and Prolia US prescribing information, 2026; Fizazi 2011.
 
 Pain Control The majority of men with advanced prostate cancer have bone metastases, which are frequently very painful. Pain control is thus a critical issue in these patients and needs to be frequently monitored. Bone pain generally responds well to treatment with both nonsteroidal anti-inflammatory drugs and opioids, used alone or in combination. Although some older patients are very tolerant of narcotic analgesics, as a rule they should be started on low doses with careful
 

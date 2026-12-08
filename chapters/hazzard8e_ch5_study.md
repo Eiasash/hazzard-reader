@@ -110,7 +110,7 @@ Greater burden of bone and joint disease, chronic pain and autoimmune or inflamm
 
 No past exam questions are mapped to this chapter in the 2020–2026 reference list.
 
-## Recall drill
+## Test yourself
 
 **1. Why was Swedish life expectancy of 18 years in 1773 a misleading guide to the usual age of adult death?**
 

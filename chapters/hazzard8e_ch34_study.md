@@ -167,7 +167,13 @@ Improved hearing has immediate value for participation, confidence and communica
 - [June 2025 Q26](?chapter=bank&q=mcq-ca570710752bad38efb708ba) — Printed page 495.
 - [September 2024 Q30](?chapter=bank&q=mcq-db9b505b636e803c1bb580ce) — Chapter citation without a printed page.
 
-## Recall drill
+## Israeli context
+
+**בירור ושיקום.** קושי לעקוב אחר כמה דוברים, בקשות חוזרות לחזור על מילים או הגברת הטלוויזיה מצדיקים פנייה לרופא המשפחה. רופא אף־אוזן־גרון יכול לזהות ולטפל בשעווה חוסמת ולהפנות למכון שמיעה. קלינאי תקשורת בודק בכל אוזן את סוג הירידה וחומרתה ומתאים אמצעי שיקום לפי התוצאות. [משרד הבריאות, ירידה בשמיעה: אבחון ושיקום, ״שלבים באבחון ירידה בשמיעה״, שלבים 1–4](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/hearing-loss/).
+
+**מימון והתנסות.** לפי דף משרד הבריאות מ־24.11.2026, הקופה משתתפת במימון מכשירים מגיל 18. לאחר בדיקת אף־אוזן־גרון ובדיקת שמיעה במכון שבהסדר, תהליך ההתאמה מתחיל בתוך 60 יום מבדיקת הרופא. אפשר להתנסות במכשיר לפחות חודש. הזכאות הרגילה מתחדשת אחת לשלוש וחצי שנים. שינוי משמעותי בשמיעה שמצריך החלפה מאפשר השתתפות גם קודם לכן. ברכישה פרטית יש לברר מראש אם הקופה מציעה החזר. [משרד הבריאות, מימון מכשירי שמיעה, ״שלבי התאמת מכשירי שמיעה״, ״התנסות במכשיר לפני הקנייה״ ו״החלפת מכשיר שמיעה״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/hearing-aids/).
+
+## Test yourself
 
 **1. Which frequencies are usually affected early in presbycusis?**
 
@@ -228,9 +234,3 @@ Improved hearing has immediate value for participation, confidence and communica
 **15. Can the chapter's association between hearing loss and cognitive decline establish that aids prevent dementia?**
 
 <details><summary>Answer</summary>No. The observational association cannot establish that treating hearing loss prevents dementia (p500).</details>
-
-## Israeli context
-
-**בירור ושיקום.** קושי לעקוב אחר כמה דוברים, בקשות חוזרות לחזור על מילים או הגברת הטלוויזיה מצדיקים פנייה לרופא המשפחה. רופא אף־אוזן־גרון יכול לזהות ולטפל בשעווה חוסמת ולהפנות למכון שמיעה. קלינאי תקשורת בודק בכל אוזן את סוג הירידה וחומרתה ומתאים אמצעי שיקום לפי התוצאות. [משרד הבריאות, ירידה בשמיעה: אבחון ושיקום, ״שלבים באבחון ירידה בשמיעה״, שלבים 1–4](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/hearing-loss/).
-
-**מימון והתנסות.** לפי דף משרד הבריאות מ־24.11.2026, הקופה משתתפת במימון מכשירים מגיל 18. לאחר בדיקת אף־אוזן־גרון ובדיקת שמיעה במכון שבהסדר, תהליך ההתאמה מתחיל בתוך 60 יום מבדיקת הרופא. אפשר להתנסות במכשיר לפחות חודש. הזכאות הרגילה מתחדשת אחת לשלוש וחצי שנים. שינוי משמעותי בשמיעה שמצריך החלפה מאפשר השתתפות גם קודם לכן. ברכישה פרטית יש לברר מראש אם הקופה מציעה החזר. [משרד הבריאות, מימון מכשירי שמיעה, ״שלבי התאמת מכשירי שמיעה״, ״התנסות במכשיר לפני הקנייה״ ו״החלפת מכשיר שמיעה״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/hearing-aids/).

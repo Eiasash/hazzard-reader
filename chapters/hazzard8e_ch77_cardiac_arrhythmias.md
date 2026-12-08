@@ -306,7 +306,7 @@ Older patients without a history of AF frequently have implanted cardiac devices
 
 > *Table 77-9 (printed p. 1204). Note: column header prints "RTC" [sic - RCT]; dabigatran 150 mg prints "1.115%" [sic - 1.11% in RE-LY].*
 
-> Current practice (not the book): dabigatran 110 mg twice daily is the non-US (European) regimen; the US label gives 75 mg twice daily at a CrCl of 15–30 mL/min — ACC/AHA/ACCP/HRS AF guideline, 2023 (Table 19).
+> Current practice (not the book): For stroke prevention in nonvalvular atrial fibrillation, the Israeli dabigatran label specifies 110 mg twice daily from age 80 and contraindicates treatment below a creatinine clearance of 30 mL/min. <span class="inline-cite-group">(<a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3">MoH label</a>)</span>
 
 <a id="p1205"></a>**[p. 1205]**
 
@@ -315,8 +315,6 @@ Older patients without a history of AF frequently have implanted cardiac devices
 ![Table 77-9](hazzard8e_ch77_table77-9_p1205.webp)
 
 > *Table 77-9 (continued, printed p. 1205). Note: table prints "Endoxaban" [sic - Edoxaban] and, under Apixaban major bleeding, "2.13% vs 2.09% per year" [sic - 3.09% per year in ARISTOTLE, consistent with HR 0.69 / 31% reduction].*
-
-> Current practice (not the book): US commercial sales of andexanet alfa (Andexxa) ended on 22 December 2025 — FDA safety communication, 2025.
 
 <a id="p1206"></a>**[p. 1206]**
 ### Atrial Flutter

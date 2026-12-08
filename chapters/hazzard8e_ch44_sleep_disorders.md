@@ -141,7 +141,7 @@ Other therapies have been utilized in OSA. One of these therapies is expiratory 
 
 One therapeutic modality that has recently been developed is hypoglossal nerve stimulation. This therapy involves an implanted lead that goes to the respiratory muscles to sense the onset of inspiration and a lead that goes to the hypoglossal nerve that causes tongue contraction to open the airway with inspiration through direct action as well as muscular coupling with the soft palate. Randomized trials found promising results in a highly selected group of patients with a BMI less than 32 kg/m<sup>2</sup> who could not tolerate CPAP therapy. Initial trials had limited numbers of older patients. A recent cohort study of 62 patients aged 65 to 80 found significant reductions in AHI and sleepiness scores in this population with hypoglossal nerve stimulator therapy.
 
-> Current practice (not the book): FDA labeling expanded in 2023 to OSA with an AHI up to 100 and a BMI warning limit of 40 kg/m² (Harrison 22e, p2282, gives AHI 15–65 and BMI below 35) — FDA PMA P130008/S090, 2023.
+> Current practice (not the book): For the Inspire upper airway stimulation system, the adult indication extends to an apnoea–hypopnoea index of 100. Patient selection also depends on failure or intolerance of positive airway pressure and airway anatomy. <span class="inline-cite-group">(<a href="https://professionals.inspiresleep.com/en-us/indications-and-contraindications/">Device indications</a>)</span>
 
 Surgery is also an alternative therapy for SDB. There are multiple surgical techniques that are available to otolaryngologists for the treatment of SDB. The most common technique is the uvulo-palato-pharyngoplasty (UPPP). This procedure has variable success rates depending on anatomic factors and the degree of obesity. Furthermore, even after successful therapy SDB may reoccur due to growth of scar tissue.
 
@@ -153,7 +153,7 @@ It is becoming increasingly recognized that while positive airway pressure thera
 
 There are limited pharmacologic agents available for SDB and none that are approved for this indication. However, occasionally patients who are successfully treated for SDB with CPAP will have residual excessive daytime sleepiness. Modafinil and armodafinil, central nervous system stimulants, have Food and Drug Administration (FDA) approval for the treatment of residual excessive daytime sleepiness in treated OSA. Acetazolamide has an unclear role in some CSA syndromes. Ventilatory stimulants such as progesterone have been tried unsuccessfully in obesity hypoventilation syndrome.
 
-> Current practice (not the book): tirzepatide is FDA-approved, with a reduced-calorie diet and increased physical activity, to treat moderate to severe OSA in adults with obesity (SURMOUNT-OSA: AHI −25.3 and −29.3 vs −5.3 and −5.5 events/h at 52 weeks) — Zepbound prescribing information; Malhotra et al., N Engl J Med 2024.
+> Current practice (not the book): In SURMOUNT-OSA, tirzepatide alongside diet and physical activity reduced apnoea–hypopnoea frequency over 52 weeks in adults with obesity and moderate to severe obstructive sleep apnoea (Malhotra et al., NEJM 2024).
 
 ### Prevention
 

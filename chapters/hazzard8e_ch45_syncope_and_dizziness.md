@@ -252,7 +252,7 @@ The treatment of OH and postprandial hypotension (PPH) starts with nonpharmacolo
 
 Pharmacologic treatment for severe forms of OH and PPH includes caffeine consumption, 250 mg (2 cups [480 mL] brewed) in the morning, fludrocortisone 0.1 to 0.5 mg po daily, midodrine 2.5 to 10 mg po TID, and octreotide <del>50 mg</del> subQ, 30 minutes pre-meal.
 
-> Current practice (not the book): Only midodrine (avoid evening doses) and droxidopa are FDA-approved for neurogenic orthostatic hypotension; fludrocortisone is dosed at 0.05 to 0.2 mg/day (no added benefit above 0.2 mg/day; contraindicated in heart failure; monitor potassium, edema, and supine hypertension), and pyridostigmine offers modest benefit without worsening supine hypertension — AHA Scientific Statement, 2024; Wieling et al., Lancet Neurol 2022.
+> Current practice (not the book): Midodrine and droxidopa are pharmacological options for symptomatic neurogenic orthostatic hypotension. Avoid evening midodrine doses. Fludrocortisone can worsen supine hypertension, hypokalaemia and oedema and is contraindicated in heart failure (Wieling et al., Lancet Neurol 2022; AHA Scientific Statement 2024).
 
 <span id="ch45-reflex-pacing" data-reader-metadata="exam"></span>For patients with symptomatic cardioinhibitory CSS, atrioventricular sequential (dual chamber) cardiac pacing is the treatment of choice. With appropriate pacing, syncope is abolished in 85% to 90% of patients. For vasodepressor CSS, a recent small randomized controlled trial showed benefit from the alpha-agonist midodrine. Surgical denervation of the carotid sinus may be a treatment option in refractory situations.
 

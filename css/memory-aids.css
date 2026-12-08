@@ -24,7 +24,7 @@
   min-inline-size: 0 !important;
   min-block-size: 0 !important;
   vertical-align: baseline;
-  font-size: 0.65em;
+  font-size: var(--citation-size,.65em);
   margin: 0;
   padding-inline: 0;
   padding-block: 2px;
@@ -74,9 +74,9 @@
 }
 :is(#reader #copy, #panel #cramBody) .memory-aid-source a.pg-cite .cite-token { white-space: nowrap; }
 /* "Hazzard 8e · printed pNNN" and "Tested: ..." lines: citation size, like a.cite-line. */
-:is(.reading-copy,.cram-section,#cramBody) p.memory-aid-source { font-size: 0.65em; }
+:is(.reading-copy,.cram-section,#cramBody) p.memory-aid-source { font-size: var(--citation-size,.65em); }
 /* Past-exam list rows ("June 2025: Q30, Q54"): the same citation size as the Tested lines. */
-#reader #copy .chapter-exam-membership li { font-size: 0.65em; }
+#reader #copy .chapter-exam-membership li { font-size: var(--citation-size,.65em); }
 #reader #copy .study-question-row .study-source-link {
   font-size:calc(var(--type-body) * .65);
   display: inline-flex !important;

@@ -107,7 +107,7 @@ window.HazzardCram = (() => {
     host.replaceChildren(frag);
   }
   function parseNumbersMarkdown(md) {
-    const prepared = String(md || '').replace(/(?<![\\*])\*\*(?![\s*])([^*\n]*?\S)(?<![\\*])\*\*(?!\*)/g, (_, t) => '<strong>' + t.replace(/~/g, '&#126;') + '</strong>');
+    const prepared = String(md || '').replace(/(?<![\\*])\*\*(?![\s*])([^*\n]*?\S)(?<![\\*])\*\*(?!\*)/g, '<strong>$1</strong>');
     return window.marked.parse(prepared);
   }
   // One chapter body for Cram and the Study page panel: Key numbers, then memory aids collapsed.
@@ -150,7 +150,7 @@ window.HazzardCram = (() => {
       host.dataset.cramDecorated = '1';
       for (const el of roots) {
         window.HazzardStudyPage?.linkifyCitations?.(el, chapter, {allowCram: true});
-        window.HazzardChapterContent?.wrapInlineCitations?.(el);
+        window.HazzardChapterContent?.wrapInlineCitations?.(el,{studySources:true});
         window.HazzardStudyPage?.decorateAbbreviations?.(el, chapter, {allowMetadata: true});
       }
     };
@@ -276,7 +276,7 @@ window.HazzardCram = (() => {
         }
         slot.append(numbers);
         window.HazzardStudyPage?.linkifyCitations?.(numbers, 'law', {allowCram: true});
-        window.HazzardChapterContent?.wrapInlineCitations?.(numbers);
+        window.HazzardChapterContent?.wrapInlineCitations?.(numbers,{studySources:true});
         renderedAny = true;
       }
       if (lawRes.status === 'fulfilled') {
