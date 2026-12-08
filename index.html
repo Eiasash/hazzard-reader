@@ -747,7 +747,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v534</small>
+  <small id="settingsVersion">Version v535</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -6981,7 +6981,10 @@ async function landAtRoute(url,state,back,snap=null){
     if(t){
       if(chapterInfo().contains(t))showChapterInfo();
       const exam=t.closest('.exam-links,.exam-count,.chapter-exam-membership');if(exam)exam.dataset.examDestination='';
-      if(examBack?.anchor===h&&examBack.expanded)exam?.querySelector('.exam-count-toggle[aria-expanded="false"]')?.click();
+      if(examBack?.anchor===h&&examBack.expanded){
+        for(let d=t.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;
+        exam?.querySelector('.exam-count-toggle[aria-expanded="false"]')?.click();
+      }
       setTimeout(()=>{
         if(examBack?.anchor===h && Number.isFinite(examBack.offset)){
           const offset=t.getBoundingClientRect().top-readerScroll.getBoundingClientRect().top;
