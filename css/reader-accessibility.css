@@ -66,6 +66,8 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
     inline-size: calc(var(--vv-width, 100vw) - var(--reader-outline-width, 0px) - var(--companion-width, 0px));
   }
   #fastScroll { right: calc(max(4px, env(safe-area-inset-right, 0px)) + var(--companion-width, 0px)); }
+  /* Room for the 44 px Top/Bottom pills beside the companion, so they stay outside the line ends. */
+  body:is(:has(#chapterCompanion:not([hidden])),.with-chapter-companion) #readerScroll { padding-right: 24px; }
   #chapterCompanion:not([hidden]) {
     position: fixed; display: flex; flex-direction: column; gap: 10px; inset-inline-end: 0;
     inset-block: var(--active-header-height,48px) calc(var(--vv-bottom-gap,0px) + var(--tabs-height,52px));

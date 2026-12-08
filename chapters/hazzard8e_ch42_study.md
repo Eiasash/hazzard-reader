@@ -20,9 +20,9 @@ The **Physical Frailty Phenotype** (Fried and the Cardiovascular Health Study) u
 
 Meeting **3 or more of 5** criteria defines frailty, **1 or 2** the intermediate (prefrail) state and **0** robust (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>; Fried et al., 2001). The narrative on <a href="?chapter=42#p619">p619</a> instead calls two criteria prefrail and one criterion alone a risk factor *[sic]*.
 
-**A fall is an event. Slowness is a measurement.** For the original Cardiovascular Health Study (CHS) phenotype, time the 15-ft (4.6-m) walk and interpret it by sex and height. A cane, fear of falling, two falls or an unsteady gait may explain reduced activity, but none supplies the timed result. Likewise, body mass index (BMI) helps interpret handgrip strength. It cannot replace a grip measurement or a history of weight change (<a href="?chapter=42#p620">p620</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>).
+**A fall is an event. Slowness is a measurement.** For the original Cardiovascular Health Study (CHS) phenotype, time the 4.6-m (15-ft) walk and interpret it by sex and height. A cane, fear of falling, two falls or an unsteady gait may explain reduced activity, but none supplies the timed result. Likewise, body mass index (BMI) helps interpret handgrip strength. It cannot replace a grip measurement or a history of weight change (<a href="?chapter=42#p620">p620</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>).
 
-Unintentional weight loss is defined as losing **more than 10 lb** (about 4.5 kg) unintentionally in the prior year (<a href="?chapter=42#p620">p620</a>).
+Unintentional weight loss is defined as losing more than about 4.5 kg (**10 lb**) unintentionally in the prior year (<a href="?chapter=42#p620">p620</a>).
 
 Weakness is defined as handgrip strength in the **lowest 20%**, stratified by sex and body mass index (<a href="?chapter=42#p620">p620</a>).
 
@@ -32,7 +32,7 @@ Low activity is defined as weekly energy expenditure in the **lowest 20%**, corr
 
 The Fried phenotype omits cognition. Its weight-loss criterion can miss frailty in sarcopenic obesity, and its thresholds came from the Cardiovascular Health Study (<a href="?chapter=42#p620">p620</a>).
 
-**When clinical history omits formal measurements**, verify which Cardiovascular Health Study (CHS) measurements are still missing, because history alone may leave more than one plausible classification. For example, a 2-kg weight loss is below the original absolute threshold of more than 10 lb (about 4.5 kg), and difficulty with housework does not substitute for measured handgrip strength; similarly, reported walking difficulty, trouble lifting groceries and exhaustion after transfers suggest three potential domains that still require direct measurement (timed walk and grip strength) for formal CHS classification (<a href="?chapter=42#p619">p619</a>–<a href="?chapter=42#p620">620</a>).
+**When clinical history omits formal measurements**, verify which Cardiovascular Health Study (CHS) measurements are still missing, because history alone may leave more than one plausible classification. For example, a 2-kg weight loss is below the original absolute threshold of more than about 4.5 kg (10 lb), and difficulty with housework does not substitute for measured handgrip strength; similarly, reported walking difficulty, trouble lifting groceries and exhaustion after transfers suggest three potential domains that still require direct measurement (timed walk and grip strength) for formal CHS classification (<a href="?chapter=42#p619">p619</a>–<a href="?chapter=42#p620">620</a>).
 
 <div hidden data-study-aid="Fried physical phenotype" data-reader-metadata="study-aid"></div>
 
@@ -60,7 +60,7 @@ The **Edmonton Frail Scale (EFS)** spans **9 domains**: cognition, general healt
 
 <a href="?chapter=42#book-table-42-3">Table 42-3</a> also catalogs additional instruments beyond the Physical Frailty Phenotype, Frailty Index, Clinical Frailty Scale, and Edmonton Frail Scale—namely the Gill Frailty Measure, the Brief Frailty Instrument, the Vulnerable Elders Survey (VES-13), and the FRAIL Scale (<a href="?chapter=42#p621">p621</a>–<a href="?chapter=42#p622">622</a>).
 
-The **Edmonton Frail Scale** is scored **0 to 17** (higher = more frail) and was developed for clinicians with limited time who may lack specialized geriatric training, while the **Frailty Index** is among the strongest predictors of dementia development and predicts COVID-19 infection and mortality in nursing homes and intensive care units (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>, <a href="?chapter=42#p623">p623</a>). In <a href="?chapter=42#book-table-42-3">Table 42-3</a>, the **Gill Frailty Measure** tests a rapid back-and-forth **10-ft** (3-m) walk taking **more than 10 seconds** and inability to stand from a chair (**1** = moderately frail, **both** = severely frail), while the **Brief Frailty Instrument** classifies **4** levels (**0 to 3**, higher = more frail) from **0** (unaided walking, basic ADL independence, bowel and bladder continence, no cognitive impairment) and **1** (bladder incontinence only) to **2**–**3** (increasing mobility/ADL assistance or dependence, incontinence, and cognitive impairment without dementia or dementia) (<a href="?chapter=42#p621">p621</a>, <a href="?chapter=42#p622">p622</a>).
+The **Edmonton Frail Scale** is scored **0 to 17** (higher = more frail) and was developed for clinicians with limited time who may lack specialized geriatric training, while the **Frailty Index** is among the strongest predictors of dementia development and predicts COVID-19 infection and mortality in nursing homes and intensive care units (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p621">p621</a>, <a href="?chapter=42#p623">p623</a>). In <a href="?chapter=42#book-table-42-3">Table 42-3</a>, the **Gill Frailty Measure** tests a rapid back-and-forth 3-m (**10-ft**) walk taking **more than 10 seconds** and inability to stand from a chair (**1** = moderately frail, **both** = severely frail), while the **Brief Frailty Instrument** classifies **4** levels (**0 to 3**, higher = more frail) from **0** (unaided walking, basic ADL independence, bowel and bladder continence, no cognitive impairment) and **1** (bladder incontinence only) to **2**–**3** (increasing mobility/ADL assistance or dependence, incontinence, and cognitive impairment without dementia or dementia) (<a href="?chapter=42#p621">p621</a>, <a href="?chapter=42#p622">p622</a>).
 
 On the **VES-13** (range **0 to 10**), a score of **3 or higher** indicates frailty. The **FRAIL Scale** scores **5** items—fatigue, resistance, ambulation, **more than 5 illnesses**, and **more than 5% weight loss**—with **0** indicating no frailty, **1 to 2** intermediate frailty, and **3 or higher** frailty (<a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#p622">p622</a>).
 
@@ -164,15 +164,15 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 
 - Fried's physical frailty phenotype counts **five** features: weakness, slowness, exhaustion, low physical activity and unintentional weight loss (<a href="?chapter=42#p619">p619</a>). *Asked May 2024, June 2023, 2020.*
 
-- The Fried weight-loss criterion is **more than 10 lb** (about 4.5 kg) lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+- The Fried weight-loss criterion is more than about 4.5 kg (**10 lb**) lost unintentionally in the prior year (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
-- A **2-kg** loss is below the weight-loss threshold of more than 10 lb (about 4.5 kg), and difficulty with housework does not stand in for measured handgrip strength (<a href="?chapter=42#p620">p620</a>). *Asked September 2024.*
+- A **2-kg** loss is below the weight-loss threshold of more than about 4.5 kg (10 lb), and difficulty with housework does not stand in for measured handgrip strength (<a href="?chapter=42#p620">p620</a>). *Asked September 2024.*
 
-- Weakness is grip strength in the lowest **20%** by sex and body mass index, and slowness is walking time over **15 ft** (4.6 m) in the slowest **20%** by sex and height (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
+- Weakness is grip strength in the lowest **20%** by sex and body mass index, and slowness is walking time over 4.6 m (**15 ft**) in the slowest **20%** by sex and height (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 
 - To complete the Fried phenotype in clinic, **measure handgrip strength**: body mass index helps interpret the result but cannot replace the grip measurement (<a href="?chapter=42#p620">p620</a>). *Asked June 2025.*
 
-- A **fall** is an event, not a Fried criterion: two falls, a cane, fear of falling or an unsteady gait may explain reduced activity, but none supplies the timed 15-ft (4.6-m) walk result (<a href="?chapter=42#p620">p620</a>). *Asked June 2023.*
+- A **fall** is an event, not a Fried criterion: two falls, a cane, fear of falling or an unsteady gait may explain reduced activity, but none supplies the timed 4.6-m (15-ft) walk result (<a href="?chapter=42#p620">p620</a>). *Asked June 2023.*
 
 - Low activity is weekly energy expenditure in the lowest **20%**, below **383 kcal per week** in men and **270 kcal per week** in women (<a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#p620">p620</a>).
 

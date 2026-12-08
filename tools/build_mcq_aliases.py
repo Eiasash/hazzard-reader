@@ -18,6 +18,9 @@ CONFLICTS = {
     'mcq-9869aad627de52b1da833654': 'Thyroid/lithium vs REM sleep treatment (index 3079)',
     'mcq-70e6874d0b3709cf951bd3b5': 'Dialysis indications vs anticholinergic drugs (index 3137)',
 }
+# 52708f89 briefly gave a new 2022-Jun-Basic question this retired ID (7ebe6e41 moved it to a new ID),
+# so history holds two identities for it; the v53-r1 alias (2022-Jun Subspecialty Q91) stands.
+PINNED = {'mcq-51ce1f8609f2b48148879c21': 'mcq-c659381a9b8442881efcb5a1'}
 
 
 def git(*args):
@@ -63,6 +66,10 @@ def build():
 
     aliases, evidence, unmatched = {}, {}, {}
     for old_id, versions in sorted(history.items()):
+        if old_id in PINNED:
+            aliases[old_id] = PINNED[old_id]
+            evidence[old_id] = [{'method': 'pinned: ID briefly reused in 52708f89'}]
+            continue
         if old_id in CONFLICTS:
             unmatched[old_id] = {'reason': 'Conflicting catalog duplicate link: ' + CONFLICTS[old_id]}
             continue

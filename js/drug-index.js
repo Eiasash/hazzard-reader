@@ -41,7 +41,8 @@ window.HazzardDrugs = (() => {
   }
   function locationLabel(p) {
     const section = p.section === 'Table 59-x' ? 'Table 59-7' : p.section;
-    return 'Ch '+String(p.chapter).replace(/s$/,'')+(p.kind==='study'?' Summary':'')+' · p'+p.page+(section?' · '+section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
+    const own=String(p.chapter).replace(/s$/,'');
+    return 'Ch '+own+(p.kind==='study'?' Summary':'')+' · '+(p.readChapter&&String(p.readChapter)!==own?'Ch '+p.readChapter+' ':'')+'p'+p.page+(section?' · '+section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
   }
 
   function artInfo(asset){

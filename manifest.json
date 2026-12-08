@@ -477,7 +477,7 @@
       "file": "hazzard8e_ch108_study.md",
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
-      "drillCount": 8,
+      "drillCount": 14,
       "markUnits": "data/mark-units/108s.json",
       "textLayout": "data/chapter-layout/108s.json"
     },
@@ -1499,7 +1499,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/26s.json",
-      "textLayout": "data/chapter-layout/26s.json"
+      "textLayout": "data/chapter-layout/26s.json",
+      "drillCount": 12
     },
     {
       "number": "28",
