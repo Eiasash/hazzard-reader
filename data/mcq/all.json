@@ -30286,7 +30286,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Venous thromboembolism (VTE) usually has one or more identifiable clinical risk factors at diagnosis in older adults.\n\n**Recent hospitalization is the most common risk factor in patients presenting with a first episode of VTE.**\n\n**A. Obesity.** It is listed among the additional known risk factors, not as the most common one.\n**B. Smoking.** Smoking is not named in the risk factors listed for VTE; ask about recent hospitalization.\n**C. Recent hospital admission.** This is the most common risk factor in a first episode of VTE.\n**D. Familial thrombophilia.** Inherited thrombophilias are listed among the less commonly occurring risk factors.\n\nReference · Hazzard 8e, p. 1515.",
+    "explanation": "Venous thromboembolism (VTE) incidence rises sharply with age, from roughly 2 to 3 per 1,000 per year overall to about 7 per 1,000 in adults older than 70, and at least one clinical precipitant is usually identifiable at diagnosis. **Recent hospitalization is the single most common risk factor in patients presenting with a first episode of VTE.** Acute hospital stays combine multiple arms of Virchow's triad—immobilization and venous stasis, acute illness or surgery-related endothelial injury, and inflammatory hypercoagulability—while aging itself adds cumulative risk.\n\nAn 82-year-old woman with nonspecific dyspnea, fatigue, a normal electrocardiogram, and negative troponin represents a classic atypical geriatric presentation of suspected pulmonary embolism. Because clinical symptoms are subtle, eliciting recent hospital admission is the highest-yield historical clue to a first VTE event.\n\n**A. History of obesity.** Obesity is an established additional VTE risk factor (and earns 1 point on the Padua score at BMI ≥30 kg/m²), but it is not the most common precipitant of a first VTE.\n**B. History of cigarette smoking.** Although smoking appears among general acquired thrombosis factors in internal medicine references, it is not named among geriatric VTE risk factors here and does not surpass recent hospitalization as the leading trigger of a first VTE.\n**C. Recent hospital admission.** Recent hospitalization is the most common identifiable risk factor at the time of a first VTE episode, far outranking individual baseline traits.\n**D. Familial thrombophilia history.** Inherited thrombophilias (factor V Leiden, prothrombin G20210A, and protein C, protein S, or antithrombin deficiencies) are less common precipitants overall and contribute far less than acute acquired triggers in an 82-year-old with a first clot.\n\nTrap: inherited thrombophilia sounds like the most classic textbook answer for clotting, yet in older adults presenting with a first VTE, acquired triggers—above all recent hospitalization—overwhelmingly predominate.\n\nReference · Hazzard 8e, pp. 1515–1516. Harrison 22e, p. 473 (Table 69-2) and p. 2156.",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 39,
@@ -30307,34 +30307,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Obesity.** It is listed among the additional known risk factors, not as the most common one."
+          "body": ". History of obesity.** Obesity is an established additional VTE risk factor (and earns 1 point on the Padua score at BMI ≥30 kg/m²), but it is not the most common precipitant of a first VTE."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Smoking.** Smoking is not named in the risk factors listed for VTE; ask about recent hospitalization."
+          "body": ". History of cigarette smoking.** Although smoking appears among general acquired thrombosis factors in internal medicine references, it is not named among geriatric VTE risk factors here and does not surpass recent hospitalization as the leading trigger of a first VTE."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recent hospital admission.** This is the most common risk factor in a first episode of VTE."
+          "body": ". Recent hospital admission.** Recent hospitalization is the most common identifiable risk factor at the time of a first VTE episode, far outranking individual baseline traits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Familial thrombophilia.** Inherited thrombophilias are listed among the less commonly occurring risk factors."
+          "body": ". Familial thrombophilia history.** Inherited thrombophilias (factor V Leiden, prothrombin G20210A, and protein C, protein S, or antithrombin deficiencies) are less common precipitants overall and contribute far less than acute acquired triggers in an 82-year-old with a first clot."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Venous thromboembolism (VTE) usually has one or more identifiable clinical risk factors at diagnosis in older adults.\n\n**Recent hospitalization is the most common risk factor in patients presenting with a first episode of VTE.**\n"
+        "text": "Venous thromboembolism (VTE) incidence rises sharply with age, from roughly 2 to 3 per 1,000 per year overall to about 7 per 1,000 in adults older than 70, and at least one clinical precipitant is usually identifiable at diagnosis. **Recent hospitalization is the single most common risk factor in patients presenting with a first episode of VTE.** Acute hospital stays combine multiple arms of Virchow's triad—immobilization and venous stasis, acute illness or surgery-related endothelial injury, and inflammatory hypercoagulability—while aging itself adds cumulative risk.\n\nAn 82-year-old woman with nonspecific dyspnea, fatigue, a normal electrocardiogram, and negative troponin represents a classic atypical geriatric presentation of suspected pulmonary embolism. Because clinical symptoms are subtle, eliciting recent hospital admission is the highest-yield historical clue to a first VTE event.\n"
       },
       {
         "options": [
@@ -30357,7 +30357,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1515."
+        "text": "\nTrap: inherited thrombophilia sounds like the most classic textbook answer for clotting, yet in older adults presenting with a first VTE, acquired triggers—above all recent hospitalization—overwhelmingly predominate.\n\nReference · Hazzard 8e, pp. 1515–1516. Harrison 22e, p. 473 (Table 69-2) and p. 2156."
       }
     ]
   },
@@ -45758,7 +45758,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Intermittent pneumatic compression** minimizes venous stasis without systemic anticoagulation when high bleeding risk precludes pharmacologic VTE prophylaxis. Mechanical prophylaxis can be used as a stand-alone method until anticoagulants become safe.\n\n**A. Intermittent pneumatic compression** — Cyclic compression or graduated compression stockings minimize venous stasis and serve as stand-alone prophylaxis when pharmacologic agents are contraindicated.\n**B. Low-dose unfractionated heparin** — Low-dose UFH is a pharmacologic prophylaxis regimen and remains inappropriate while pharmacologic prophylaxis is contraindicated by high bleeding risk.\n**C. Observe without compression** — High bleeding risk precludes anticoagulant drugs rather than mechanical devices, which carry no systemic bleeding risk.\n**D. Defer until therapeutic anticoagulation** — Prophylaxis can start immediately with mechanical methods, and primary prevention uses prophylactic rather than therapeutic anticoagulation.\n\nReference · Hazzard 8e, p. 1522.",
+    "explanation": "Primary venous thromboembolism (VTE) prophylaxis in hospitalized patients must balance thrombotic risk against bleeding risk. While pharmacologic agents (low-dose unfractionated heparin, low-molecular-weight heparin, fondaparinux, or selected oral agents) are generally more effective than mechanical measures, high bleeding risk—such as active peptic ulcer disease, severe thrombocytopenia (platelets <50 × 10⁹/L), or postoperative hemorrhage hazard—can preclude anticoagulant drugs. **When pharmacologic VTE prophylaxis is contraindicated by high bleeding risk, mechanical prophylaxis with intermittent pneumatic compression or graduated compression stockings should be used as a stand-alone method to reduce venous stasis.**\n\nThis postoperative older adult carries significant surgical VTE risk, yet bleeding risk currently forbids anticoagulant administration. Starting intermittent pneumatic compression immediately counters venous stasis without any systemic bleeding penalty until pharmacologic prophylaxis becomes safe.\n\n**A. Intermittent pneumatic compression.** Mechanical compression devices (or graduated compression stockings) minimize lower-extremity venous stasis with zero systemic bleeding risk and serve as first-line stand-alone prophylaxis whenever anticoagulant drugs are contraindicated; they can also be paired with drugs after high-risk orthopedic surgery.\n**B. Low-dose unfractionated heparin.** Even at prophylactic doses, unfractionated heparin is a systemic anticoagulant that increases postoperative bleeding and remains contraindicated while pharmacologic prophylaxis is unsafe.\n**C. Observe without compression.** Withholding all prophylaxis leaves a high-risk postoperative patient unprotected against deep vein thrombosis and pulmonary embolism even though safe nonpharmacologic prophylaxis is available.\n**D. Defer until therapeutic anticoagulation is possible.** Primary VTE prevention should begin immediately with mechanical devices rather than waiting, and once bleeding subsides it uses prophylactic—not therapeutic—anticoagulant dosing.\n\nTrap: equating a contraindication to anticoagulants with a contraindication to all VTE prophylaxis misses safe, immediate mechanical protection against venous stasis.\n\nReference · Hazzard 8e, p. 1522. Anderson DR et al., ASH 2019 Surgical VTE Prophylaxis Guidelines, Blood Adv 2019;3:3898–3944.",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 38,
@@ -45779,34 +45779,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intermittent pneumatic compression** — Cyclic compression or graduated compression stockings minimize venous stasis and serve as stand-alone prophylaxis when pharmacologic agents are contraindicated."
+          "body": ". Intermittent pneumatic compression.** Mechanical compression devices (or graduated compression stockings) minimize lower-extremity venous stasis with zero systemic bleeding risk and serve as first-line stand-alone prophylaxis whenever anticoagulant drugs are contraindicated; they can also be paired with drugs after high-risk orthopedic surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Low-dose unfractionated heparin** — Low-dose UFH is a pharmacologic prophylaxis regimen and remains inappropriate while pharmacologic prophylaxis is contraindicated by high bleeding risk."
+          "body": ". Low-dose unfractionated heparin.** Even at prophylactic doses, unfractionated heparin is a systemic anticoagulant that increases postoperative bleeding and remains contraindicated while pharmacologic prophylaxis is unsafe."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Observe without compression** — High bleeding risk precludes anticoagulant drugs rather than mechanical devices, which carry no systemic bleeding risk."
+          "body": ". Observe without compression.** Withholding all prophylaxis leaves a high-risk postoperative patient unprotected against deep vein thrombosis and pulmonary embolism even though safe nonpharmacologic prophylaxis is available."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer until therapeutic anticoagulation** — Prophylaxis can start immediately with mechanical methods, and primary prevention uses prophylactic rather than therapeutic anticoagulation."
+          "body": ". Defer until therapeutic anticoagulation is possible.** Primary VTE prevention should begin immediately with mechanical devices rather than waiting, and once bleeding subsides it uses prophylactic—not therapeutic—anticoagulant dosing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Intermittent pneumatic compression** minimizes venous stasis without systemic anticoagulation when high bleeding risk precludes pharmacologic VTE prophylaxis. Mechanical prophylaxis can be used as a stand-alone method until anticoagulants become safe.\n"
+        "text": "Primary venous thromboembolism (VTE) prophylaxis in hospitalized patients must balance thrombotic risk against bleeding risk. While pharmacologic agents (low-dose unfractionated heparin, low-molecular-weight heparin, fondaparinux, or selected oral agents) are generally more effective than mechanical measures, high bleeding risk—such as active peptic ulcer disease, severe thrombocytopenia (platelets <50 × 10⁹/L), or postoperative hemorrhage hazard—can preclude anticoagulant drugs. **When pharmacologic VTE prophylaxis is contraindicated by high bleeding risk, mechanical prophylaxis with intermittent pneumatic compression or graduated compression stockings should be used as a stand-alone method to reduce venous stasis.**\n\nThis postoperative older adult carries significant surgical VTE risk, yet bleeding risk currently forbids anticoagulant administration. Starting intermittent pneumatic compression immediately counters venous stasis without any systemic bleeding penalty until pharmacologic prophylaxis becomes safe.\n"
       },
       {
         "options": [
@@ -45829,7 +45829,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1522."
+        "text": "\nTrap: equating a contraindication to anticoagulants with a contraindication to all VTE prophylaxis misses safe, immediate mechanical protection against venous stasis.\n\nReference · Hazzard 8e, p. 1522. Anderson DR et al., ASH 2019 Surgical VTE Prophylaxis Guidelines, Blood Adv 2019;3:3898–3944."
       }
     ],
     "content_changed": true
@@ -72700,7 +72700,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Apixaban** is among the approved pharmacologic options for primary VTE prophylaxis after high-risk orthopedic surgery, alongside low-dose UFH, LMWH, fondaparinux, dose-adjusted warfarin, rivaroxaban, and aspirin. Mechanical prophylaxis may be combined with pharmacologic agents after total hip or knee arthroplasty.\n\n**A. Initial treatment-dose loading** — High-dose loading schedules (such as apixaban 10 mg twice daily for 7 days) apply to acute VTE treatment rather than primary surgical prophylaxis.\n**B. Approved apixaban prophylaxis** — Apixaban is listed among currently approved pharmacologic regimens for primary VTE prophylaxis, using prophylactic rather than acute-treatment dosing.\n**C. Mechanical prophylaxis contraindicated** — Intermittent pneumatic compression and graduated compression stockings are specifically used as stand-alone prophylaxis when bleeding risk is high.\n**D. Mechanical more effective than drugs** — Pharmacologic prophylaxis is generally more effective than mechanical devices alone, with mechanical methods added in high-risk arthroplasty or used alone when bleeding risk precludes drugs.\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7.",
+    "explanation": "Major orthopedic procedures—including elective total hip or knee arthroplasty and hip fracture repair—are among the highest-risk precipitants of postoperative venous thromboembolism (VTE) in older adults. **Approved pharmacologic regimens for primary VTE prophylaxis include low-dose unfractionated heparin, low-molecular-weight heparin, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban, and aspirin, and pharmacologic prophylaxis is generally more effective than mechanical devices alone.** After elective total knee arthroplasty, prophylactic apixaban is dosed at 2.5 mg twice daily (typically for 10 to 14 days, versus 30 to 35 days after hip arthroplasty), which is much lower than acute VTE treatment dosing, and mechanical compression may be added in high-risk orthopedic settings.\n\nThis patient has undergone elective total knee replacement with adequate postoperative hemostasis, making pharmacologic thromboprophylaxis appropriate. Apixaban is a validated, approved oral prophylactic agent in this setting when given at its prophylactic dose.\n\n**A. Initial treatment-dose loading is required.** High-dose oral loading (such as apixaban 10 mg twice daily for 7 days or rivaroxaban 15 mg twice daily for 21 days) is used to treat established acute VTE, not for primary surgical prophylaxis (which uses apixaban 2.5 mg twice daily or rivaroxaban 10 mg once daily).\n**B. Apixaban is an approved pharmacologic prophylaxis regimen.** Apixaban is an approved primary VTE prophylaxis option after elective knee or hip arthroplasty, delivering predictable oral anticoagulation without routine laboratory monitoring.\n**C. Mechanical prophylaxis is contraindicated when bleeding risk is elevated.** The opposite is true: intermittent pneumatic compression and graduated compression stockings carry no systemic bleeding risk and are specifically preferred as stand-alone prophylaxis when bleeding risk precludes drugs.\n**D. Mechanical devices are more effective than pharmacologic prophylaxis.** Pharmacologic regimens are generally more effective than mechanical devices alone; mechanical devices are reserved as stand-alone therapy when drugs are contraindicated or as an adjunct in high-risk orthopedic surgery.\n\nTrap: confusing acute VTE loading schedules (apixaban 10 mg twice daily) with arthroplasty prophylaxis dosing (2.5 mg twice daily) leads to dangerous postoperative overdosing.\n\nReference · Hazzard 8e, pp. 1515, 1520, 1522, Table 96-7. Harrison 22e, p. 953. FDA Eliquis (apixaban) Prescribing Information.",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 20,
@@ -72722,34 +72722,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Initial treatment-dose loading** — High-dose loading schedules (such as apixaban 10 mg twice daily for 7 days) apply to acute VTE treatment rather than primary surgical prophylaxis."
+          "body": ". Initial treatment-dose loading is required.** High-dose oral loading (such as apixaban 10 mg twice daily for 7 days or rivaroxaban 15 mg twice daily for 21 days) is used to treat established acute VTE, not for primary surgical prophylaxis (which uses apixaban 2.5 mg twice daily or rivaroxaban 10 mg once daily)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Approved apixaban prophylaxis** — Apixaban is listed among currently approved pharmacologic regimens for primary VTE prophylaxis, using prophylactic rather than acute-treatment dosing."
+          "body": ". Apixaban is an approved pharmacologic prophylaxis regimen.** Apixaban is an approved primary VTE prophylaxis option after elective knee or hip arthroplasty, delivering predictable oral anticoagulation without routine laboratory monitoring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mechanical prophylaxis contraindicated** — Intermittent pneumatic compression and graduated compression stockings are specifically used as stand-alone prophylaxis when bleeding risk is high."
+          "body": ". Mechanical prophylaxis is contraindicated when bleeding risk is elevated.** The opposite is true: intermittent pneumatic compression and graduated compression stockings carry no systemic bleeding risk and are specifically preferred as stand-alone prophylaxis when bleeding risk precludes drugs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mechanical more effective than drugs** — Pharmacologic prophylaxis is generally more effective than mechanical devices alone, with mechanical methods added in high-risk arthroplasty or used alone when bleeding risk precludes drugs."
+          "body": ". Mechanical devices are more effective than pharmacologic prophylaxis.** Pharmacologic regimens are generally more effective than mechanical devices alone; mechanical devices are reserved as stand-alone therapy when drugs are contraindicated or as an adjunct in high-risk orthopedic surgery."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Apixaban** is among the approved pharmacologic options for primary VTE prophylaxis after high-risk orthopedic surgery, alongside low-dose UFH, LMWH, fondaparinux, dose-adjusted warfarin, rivaroxaban, and aspirin. Mechanical prophylaxis may be combined with pharmacologic agents after total hip or knee arthroplasty.\n"
+        "text": "Major orthopedic procedures—including elective total hip or knee arthroplasty and hip fracture repair—are among the highest-risk precipitants of postoperative venous thromboembolism (VTE) in older adults. **Approved pharmacologic regimens for primary VTE prophylaxis include low-dose unfractionated heparin, low-molecular-weight heparin, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban, and aspirin, and pharmacologic prophylaxis is generally more effective than mechanical devices alone.** After elective total knee arthroplasty, prophylactic apixaban is dosed at 2.5 mg twice daily (typically for 10 to 14 days, versus 30 to 35 days after hip arthroplasty), which is much lower than acute VTE treatment dosing, and mechanical compression may be added in high-risk orthopedic settings.\n\nThis patient has undergone elective total knee replacement with adequate postoperative hemostasis, making pharmacologic thromboprophylaxis appropriate. Apixaban is a validated, approved oral prophylactic agent in this setting when given at its prophylactic dose.\n"
       },
       {
         "options": [
@@ -72772,7 +72772,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7."
+        "text": "\nTrap: confusing acute VTE loading schedules (apixaban 10 mg twice daily) with arthroplasty prophylaxis dosing (2.5 mg twice daily) leads to dangerous postoperative overdosing.\n\nReference · Hazzard 8e, pp. 1515, 1520, 1522, Table 96-7. Harrison 22e, p. 953. FDA Eliquis (apixaban) Prescribing Information."
       }
     ]
   },
@@ -115186,7 +115186,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Four-factor prothrombin complex concentrate (PCC)** provides immediate reversal of warfarin in life-threatening bleeding by rapidly supplying clotting factors, whereas vitamin K alone takes approximately 24 hours.\n\n**A. Four-factor PCC** — Immediately reverses warfarin-induced anticoagulation when urgent hemostasis is required, alongside vitamin K for sustained reversal.\n**B. Idarucizumab** — Humanized monoclonal antibody fragment that specifically binds and neutralizes dabigatran, not warfarin.\n**C. Andexanet alfa** — Modified factor Xa decoy protein described in the chapter for reversing factor Xa inhibitors (rivaroxaban or apixaban), not warfarin; U.S. commercial sales ended in December 2025 due to safety concerns.\n**D. Protamine** — Reverses unfractionated heparin and partially reverses low-molecular-weight heparin, with no effect on warfarin.\n\nReference · Hazzard 8e, p. 1522.",
+    "explanation": "Urgent anticoagulant reversal depends on matching the antidote to the drug's mechanism and kinetics. Warfarin inhibits vitamin K epoxide reductase and depletes functional vitamin K–dependent clotting factors (II, VII, IX, and X); although vitamin K restores hepatic synthesis over roughly 24 hours (with partial recovery by 8 to 10 hours intravenously), it acts far too slowly on its own during active hemorrhage. **For immediate reversal of warfarin in life-threatening bleeding, four-factor prothrombin complex concentrate (4F-PCC) rapidly replenishes factors II, VII, IX, and X and normalizes the international normalized ratio (INR) much faster and with less volume than fresh-frozen plasma, and is paired with slow intravenous vitamin K (5 to 10 mg) for sustained reversal.**\n\nThis warfarin-treated patient has life-threatening bleeding requiring immediate hemostatic restoration rather than next-day INR correction. Four-factor PCC provides immediate factor replacement (and when anticoagulation is later safe to resume, warfarin is restarted at the usual maintenance dose without a routine loading bolus).\n\n**A. Four-factor PCC.** Supplies concentrated vitamin K–dependent clotting factors immediately to reverse warfarin in life-threatening bleeding or emergency surgery; co-administer intravenous vitamin K to prevent rebound INR elevation once infused factors clear.\n**B. Idarucizumab.** A humanized monoclonal antibody fragment that specifically binds and reverses dabigatran (a direct thrombin inhibitor) and has no effect on warfarin.\n**C. Andexanet alfa.** A modified recombinant factor Xa decoy protein previously given accelerated approval for rivaroxaban and apixaban—not warfarin; following excess thrombotic events and thrombosis-related deaths in ANNEXA-I, AstraZeneca ended U.S. commercial sales on December 22, 2025, making 4F-PCC the mainstay for urgent factor Xa inhibitor bleeding as well.\n**D. Protamine.** Neutralizes unfractionated heparin (and partially reverses low-molecular-weight heparin) by electrostatic binding, with zero activity against vitamin K antagonists.\n\nTrap: relying on vitamin K alone in life-threatening warfarin bleeding leaves the patient actively anticoagulated for hours—always give immediate 4F-PCC together with intravenous vitamin K.\n\nReference · Hazzard 8e, p. 1522. Harrison 22e, pp. 935, 952. FDA Safety Communication on Andexxa (December 22, 2025); FDA Warfarin Prescribing Information.",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 8,
@@ -115207,34 +115207,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Four-factor PCC** — Immediately reverses warfarin-induced anticoagulation when urgent hemostasis is required, alongside vitamin K for sustained reversal."
+          "body": ". Four-factor PCC.** Supplies concentrated vitamin K–dependent clotting factors immediately to reverse warfarin in life-threatening bleeding or emergency surgery; co-administer intravenous vitamin K to prevent rebound INR elevation once infused factors clear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Idarucizumab** — Humanized monoclonal antibody fragment that specifically binds and neutralizes dabigatran, not warfarin."
+          "body": ". Idarucizumab.** A humanized monoclonal antibody fragment that specifically binds and reverses dabigatran (a direct thrombin inhibitor) and has no effect on warfarin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Andexanet alfa** — Modified factor Xa decoy protein described in the chapter for reversing factor Xa inhibitors (rivaroxaban or apixaban), not warfarin; U.S. commercial sales ended in December 2025 due to safety concerns."
+          "body": ". Andexanet alfa.** A modified recombinant factor Xa decoy protein previously given accelerated approval for rivaroxaban and apixaban—not warfarin; following excess thrombotic events and thrombosis-related deaths in ANNEXA-I, AstraZeneca ended U.S. commercial sales on December 22, 2025, making 4F-PCC the mainstay for urgent factor Xa inhibitor bleeding as well."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Protamine** — Reverses unfractionated heparin and partially reverses low-molecular-weight heparin, with no effect on warfarin."
+          "body": ". Protamine.** Neutralizes unfractionated heparin (and partially reverses low-molecular-weight heparin) by electrostatic binding, with zero activity against vitamin K antagonists."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Four-factor prothrombin complex concentrate (PCC)** provides immediate reversal of warfarin in life-threatening bleeding by rapidly supplying clotting factors, whereas vitamin K alone takes approximately 24 hours.\n"
+        "text": "Urgent anticoagulant reversal depends on matching the antidote to the drug's mechanism and kinetics. Warfarin inhibits vitamin K epoxide reductase and depletes functional vitamin K–dependent clotting factors (II, VII, IX, and X); although vitamin K restores hepatic synthesis over roughly 24 hours (with partial recovery by 8 to 10 hours intravenously), it acts far too slowly on its own during active hemorrhage. **For immediate reversal of warfarin in life-threatening bleeding, four-factor prothrombin complex concentrate (4F-PCC) rapidly replenishes factors II, VII, IX, and X and normalizes the international normalized ratio (INR) much faster and with less volume than fresh-frozen plasma, and is paired with slow intravenous vitamin K (5 to 10 mg) for sustained reversal.**\n\nThis warfarin-treated patient has life-threatening bleeding requiring immediate hemostatic restoration rather than next-day INR correction. Four-factor PCC provides immediate factor replacement (and when anticoagulation is later safe to resume, warfarin is restarted at the usual maintenance dose without a routine loading bolus).\n"
       },
       {
         "options": [
@@ -115257,7 +115257,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1522."
+        "text": "\nTrap: relying on vitamin K alone in life-threatening warfarin bleeding leaves the patient actively anticoagulated for hours—always give immediate 4F-PCC together with intravenous vitamin K.\n\nReference · Hazzard 8e, p. 1522. Harrison 22e, pp. 935, 952. FDA Safety Communication on Andexxa (December 22, 2025); FDA Warfarin Prescribing Information."
       }
     ],
     "content_changed": true
@@ -140941,7 +140941,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "With a low clinical probability but a D-dimer above the applicable diagnostic threshold, **obtain CT pulmonary angiography** when renal function and contrast tolerance permit.\n\n**A. CT pulmonary angiography.** This assesses the pulmonary arteries for a filling defect.\n**B. Normal chest radiograph.** A normal film cannot exclude PE. It may help identify competing diagnoses.\n**C. Positive D-dimer confirms PE.** D-dimer is nonspecific and can be elevated with aging, inflammation, malignancy or recent surgery.\n**D. End because probability is low.** A low probability plus a negative appropriate D-dimer can exclude PE. The stated result is positive.\n\nReference · Hazzard 8e, pp. 1517, 1519.",
+    "explanation": "Suspected pulmonary embolism (PE) is evaluated by combining pretest clinical probability (such as the two-level Wells PE model: ≤4 PE unlikely, >4 PE likely), D-dimer testing, and definitive pulmonary vascular imaging. A negative high-sensitivity D-dimer (using the standard 500 µg/L cutoff, or an age-adjusted cutoff of age × 10 µg/L in outpatients aged 50 years or older) safely excludes PE when clinical probability is low, because sensitivity exceeds 95%; however, specificity is poor since aging, inflammation, infection, cancer, and recent surgery all elevate D-dimer. **When clinical probability of PE is low but the D-dimer is positive, definitive imaging—specifically computed tomographic pulmonary angiography (CTPA) when renal function and contrast tolerance permit—is required to confirm or exclude PE.**\n\nAlthough this stable woman has low clinical probability, her positive D-dimer fails to rule out PE, and she has normal renal function and no contrast allergy. CTPA is therefore the appropriate next diagnostic step, simultaneously evaluating for pulmonary arterial filling defects, right ventricular dilation, and alternative thoracic diagnoses.\n\n**A. Obtain computed tomographic pulmonary angiography.** CTPA is the primary imaging modality for suspected PE whenever a low-probability patient has a positive D-dimer (or any patient has high clinical probability), with ventilation–perfusion scanning reserved for severe renal insufficiency or contrast allergy.\n**B. End evaluation if chest radiography shows no infiltrate.** Most chest radiographs are normal in acute PE; radiography helps identify mimics such as pneumonia or pneumothorax, and classic signs (Westermark oligemia, Hampton hump) are insensitive, so a normal film never excludes PE.\n**C. Accept the positive D-dimer as confirmation of PE.** D-dimer has low specificity and low positive predictive value, especially in older adults, and can never establish a diagnosis of PE without confirmatory imaging.\n**D. End evaluation based on low clinical probability.** Low clinical probability excludes PE only when paired with a negative D-dimer (or negative imaging), not when the D-dimer is elevated.\n\nTrap: treating a low Wells score as a stand-alone rule-out—or treating a positive D-dimer as diagnostic of PE—breaks the sequential algorithm; an elevated D-dimer in a low-probability patient always mandates imaging.\n\nReference · Hazzard 8e, pp. 1517–1519, Table 96-6. Harrison 22e, pp. 2159–2161, Table 290-2 and Figure 290-10.",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 26,
@@ -140962,34 +140962,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". CT pulmonary angiography.** This assesses the pulmonary arteries for a filling defect."
+          "body": ". Obtain computed tomographic pulmonary angiography.** CTPA is the primary imaging modality for suspected PE whenever a low-probability patient has a positive D-dimer (or any patient has high clinical probability), with ventilation–perfusion scanning reserved for severe renal insufficiency or contrast allergy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Normal chest radiograph.** A normal film cannot exclude PE. It may help identify competing diagnoses."
+          "body": ". End evaluation if chest radiography shows no infiltrate.** Most chest radiographs are normal in acute PE; radiography helps identify mimics such as pneumonia or pneumothorax, and classic signs (Westermark oligemia, Hampton hump) are insensitive, so a normal film never excludes PE."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Positive D-dimer confirms PE.** D-dimer is nonspecific and can be elevated with aging, inflammation, malignancy or recent surgery."
+          "body": ". Accept the positive D-dimer as confirmation of PE.** D-dimer has low specificity and low positive predictive value, especially in older adults, and can never establish a diagnosis of PE without confirmatory imaging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". End because probability is low.** A low probability plus a negative appropriate D-dimer can exclude PE. The stated result is positive."
+          "body": ". End evaluation based on low clinical probability.** Low clinical probability excludes PE only when paired with a negative D-dimer (or negative imaging), not when the D-dimer is elevated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "With a low clinical probability but a D-dimer above the applicable diagnostic threshold, **obtain CT pulmonary angiography** when renal function and contrast tolerance permit.\n"
+        "text": "Suspected pulmonary embolism (PE) is evaluated by combining pretest clinical probability (such as the two-level Wells PE model: ≤4 PE unlikely, >4 PE likely), D-dimer testing, and definitive pulmonary vascular imaging. A negative high-sensitivity D-dimer (using the standard 500 µg/L cutoff, or an age-adjusted cutoff of age × 10 µg/L in outpatients aged 50 years or older) safely excludes PE when clinical probability is low, because sensitivity exceeds 95%; however, specificity is poor since aging, inflammation, infection, cancer, and recent surgery all elevate D-dimer. **When clinical probability of PE is low but the D-dimer is positive, definitive imaging—specifically computed tomographic pulmonary angiography (CTPA) when renal function and contrast tolerance permit—is required to confirm or exclude PE.**\n\nAlthough this stable woman has low clinical probability, her positive D-dimer fails to rule out PE, and she has normal renal function and no contrast allergy. CTPA is therefore the appropriate next diagnostic step, simultaneously evaluating for pulmonary arterial filling defects, right ventricular dilation, and alternative thoracic diagnoses.\n"
       },
       {
         "options": [
@@ -141012,7 +141012,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1517, 1519."
+        "text": "\nTrap: treating a low Wells score as a stand-alone rule-out—or treating a positive D-dimer as diagnostic of PE—breaks the sequential algorithm; an elevated D-dimer in a low-probability patient always mandates imaging.\n\nReference · Hazzard 8e, pp. 1517–1519, Table 96-6. Harrison 22e, pp. 2159–2161, Table 290-2 and Figure 290-10."
       }
     ],
     "sourceOptionOrder": true
@@ -146365,7 +146365,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Specific reversal agents differ by anticoagulant. Andexanet alfa is a modified human factor Xa decoy protein that binds and sequesters factor Xa inhibitors such as rivaroxaban and apixaban.\n\n**Andexanet alfa is the decoy protein described for reversing factor Xa inhibitors.** The book notes that it is not widely available in hospital formularies because of concerns about efficacy and cost.\n\n**A. Idarucizumab.** This humanized monoclonal antibody fragment binds dabigatran, not factor Xa inhibitors.\n**B. Andexanet alfa.** This modified factor Xa decoy protein binds and sequesters factor Xa inhibitors.\n**C. Vitamin K.** It reverses warfarin and takes about 24 hours.\n**D. Protamine sulfate.** It reverses heparin and, to some extent, low-molecular-weight heparin.\n\nReference · Hazzard 8e, p. 1522. FDA Andexxa safety communication, 2025.\n\nKey note: US commercial sales of andexanet alfa ended on 22 December 2025 after the FDA judged its thromboembolic risks to outweigh its benefits.",
+    "explanation": "Direct oral anticoagulant reversal strategies are class-specific: dabigatran is reversed by the monoclonal antibody fragment idarucizumab, whereas rivaroxaban and apixaban directly inhibit factor Xa. **Andexanet alfa is the recombinant, catalytically inactive human factor Xa decoy protein designed to bind and sequester factor Xa inhibitors (rivaroxaban and apixaban), though its U.S. commercial sales ended on December 22, 2025 due to excess thrombotic risk, leaving four-factor prothrombin complex concentrate (4F-PCC) as the practical reversal therapy for life-threatening factor Xa inhibitor bleeding.** After accelerated approval in 2018, the mandated postmarketing ANNEXA-I randomized trial showed better 12-hour hematoma control than usual care (mostly 4F-PCC) but doubled thrombotic events without improving mortality or functional outcomes.\n\nThis 82-year-old man has severe bleeding on rivaroxaban, and the prompt specifically identifies the factor Xa decoy mechanism. Andexanet alfa is the only listed agent that acts as a modified factor Xa decoy protein to sequester rivaroxaban, even though current clinical practice now relies on 4F-PCC after andexanet's withdrawal.\n\n**A. Intravenous idarucizumab.** A humanized monoclonal antibody fragment that binds dabigatran (a direct thrombin inhibitor) with high affinity; it does not bind or reverse factor Xa inhibitors such as rivaroxaban.\n**B. Intravenous andexanet alfa.** Acts as a modified human factor Xa decoy protein that sequesters rivaroxaban and apixaban; however, in current clinical practice it is no longer commercially marketed in the United States as of December 22, 2025, and 4F-PCC is used for urgent life-threatening factor Xa inhibitor hemorrhage.\n**C. Intravenous vitamin K.** Restores hepatic synthesis of vitamin K–dependent clotting factors over roughly 24 hours to reverse warfarin, providing no benefit in direct factor Xa inhibitor bleeding.\n**D. Intravenous protamine sulfate.** Neutralizes unfractionated heparin and partially reverses low-molecular-weight heparin, with no reversal activity against rivaroxaban or apixaban.\n\nTrap: memorizing andexanet alfa solely from its 2018 accelerated approval without updating for the December 22, 2025 withdrawal can mislead bedside care—know the decoy mechanism for textbook items, and use 4F-PCC clinically for life-threatening factor Xa inhibitor bleeding.\n\nKey note: Following ANNEXA-I (NCT03661528), the FDA safety review found higher thrombosis (14.6% vs 6.9%) and 30-day thrombosis-related mortality (2.5% vs 0.9%) with andexanet alfa versus usual care (primarily 4F-PCC); AstraZeneca discontinued U.S. commercial sales on December 22, 2025.\n\nReference · Hazzard 8e, p. 1522. Harrison 22e, pp. 953, 2163. Connolly SJ et al., ANNEXA-I, N Engl J Med 2024;390:1745–1755; FDA Safety Communication on Andexxa (December 22, 2025).",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 8,
@@ -146386,34 +146386,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Idarucizumab.** This humanized monoclonal antibody fragment binds dabigatran, not factor Xa inhibitors."
+          "body": ". Intravenous idarucizumab.** A humanized monoclonal antibody fragment that binds dabigatran (a direct thrombin inhibitor) with high affinity; it does not bind or reverse factor Xa inhibitors such as rivaroxaban."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Andexanet alfa.** This modified factor Xa decoy protein binds and sequesters factor Xa inhibitors."
+          "body": ". Intravenous andexanet alfa.** Acts as a modified human factor Xa decoy protein that sequesters rivaroxaban and apixaban; however, in current clinical practice it is no longer commercially marketed in the United States as of December 22, 2025, and 4F-PCC is used for urgent life-threatening factor Xa inhibitor hemorrhage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vitamin K.** It reverses warfarin and takes about 24 hours."
+          "body": ". Intravenous vitamin K.** Restores hepatic synthesis of vitamin K–dependent clotting factors over roughly 24 hours to reverse warfarin, providing no benefit in direct factor Xa inhibitor bleeding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Protamine sulfate.** It reverses heparin and, to some extent, low-molecular-weight heparin."
+          "body": ". Intravenous protamine sulfate.** Neutralizes unfractionated heparin and partially reverses low-molecular-weight heparin, with no reversal activity against rivaroxaban or apixaban."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Specific reversal agents differ by anticoagulant. Andexanet alfa is a modified human factor Xa decoy protein that binds and sequesters factor Xa inhibitors such as rivaroxaban and apixaban.\n\n**Andexanet alfa is the decoy protein described for reversing factor Xa inhibitors.** The book notes that it is not widely available in hospital formularies because of concerns about efficacy and cost.\n"
+        "text": "Direct oral anticoagulant reversal strategies are class-specific: dabigatran is reversed by the monoclonal antibody fragment idarucizumab, whereas rivaroxaban and apixaban directly inhibit factor Xa. **Andexanet alfa is the recombinant, catalytically inactive human factor Xa decoy protein designed to bind and sequester factor Xa inhibitors (rivaroxaban and apixaban), though its U.S. commercial sales ended on December 22, 2025 due to excess thrombotic risk, leaving four-factor prothrombin complex concentrate (4F-PCC) as the practical reversal therapy for life-threatening factor Xa inhibitor bleeding.** After accelerated approval in 2018, the mandated postmarketing ANNEXA-I randomized trial showed better 12-hour hematoma control than usual care (mostly 4F-PCC) but doubled thrombotic events without improving mortality or functional outcomes.\n\nThis 82-year-old man has severe bleeding on rivaroxaban, and the prompt specifically identifies the factor Xa decoy mechanism. Andexanet alfa is the only listed agent that acts as a modified factor Xa decoy protein to sequester rivaroxaban, even though current clinical practice now relies on 4F-PCC after andexanet's withdrawal.\n"
       },
       {
         "options": [
@@ -146436,7 +146436,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1522. FDA Andexxa safety communication, 2025.\n\nKey note: US commercial sales of andexanet alfa ended on 22 December 2025 after the FDA judged its thromboembolic risks to outweigh its benefits."
+        "text": "\nTrap: memorizing andexanet alfa solely from its 2018 accelerated approval without updating for the December 22, 2025 withdrawal can mislead bedside care—know the decoy mechanism for textbook items, and use 4F-PCC clinically for life-threatening factor Xa inhibitor bleeding.\n\nKey note: Following ANNEXA-I (NCT03661528), the FDA safety review found higher thrombosis (14.6% vs 6.9%) and 30-day thrombosis-related mortality (2.5% vs 0.9%) with andexanet alfa versus usual care (primarily 4F-PCC); AstraZeneca discontinued U.S. commercial sales on December 22, 2025.\n\nReference · Hazzard 8e, p. 1522. Harrison 22e, pp. 953, 2163. Connolly SJ et al., ANNEXA-I, N Engl J Med 2024;390:1745–1755; FDA Safety Communication on Andexxa (December 22, 2025)."
       }
     ]
   },
@@ -151682,7 +151682,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Clopidogrel inhibits normal platelet function** (such as activation and aggregation), impairing primary hemostasis and increasing bleeding risk in older adults. Preoperative medication review is essential because antiplatelet agents affect bleeding even when the platelet count is normal.\n\n**A. Vitamin K-dependent factor antagonism** — Depleting vitamin K-dependent factors (II, VII, IX, and X) with PT prolongation describes warfarin and other vitamin K antagonists, not clopidogrel.\n**B. Converting plasminogen to plasmin** — Direct activation of plasminogen to drive fibrinolysis is the mechanism of tissue plasminogen activator (tPA), not an antiplatelet agent.\n**C. Inhibition of platelet function** — Traditional antiplatelet agents, including clopidogrel, aspirin, ticagrelor, dipyridamole, and cilostazol, impair platelet function and increase bleeding risk.\n**D. Antithrombin-mediated thrombin/Xa inactivation** — Binding antithrombin to inactivate thrombin and factor Xa reflects heparin-related anticoagulation rather than clopidogrel.\n\nReference · Hazzard 8e, pp. 1510, 1512, 1515.",
+    "explanation": "Bleeding in older adults frequently arises from acquired qualitative defects of platelet function—impairing platelet activation, adhesion, or aggregation—even when the platelet count, prothrombin time (PT), and activated partial thromboplastin time (aPTT) are completely normal. **Clopidogrel irreversibly blocks the platelet P2Y12 adenosine diphosphate (ADP) receptor, inhibiting normal platelet activation and aggregation and thereby increasing perioperative and spontaneous bleeding risk.** A thorough preoperative medication history must capture traditional antiplatelets (aspirin, NSAIDs, clopidogrel, ticagrelor, dipyridamole, cilostazol) as well as other drugs that impair platelet function (selective serotonin reuptake inhibitors, nitrates, calcium channel blockers) and comorbidities such as chronic kidney or liver disease.\n\nThis 75-year-old man is undergoing preoperative bleeding-risk evaluation while taking clopidogrel. Because clopidogrel disables platelet aggregation for the 7-to-10-day lifespan of exposed platelets without altering standard coagulation times, documenting it before surgery is essential to prevent unexpected operative hemorrhage.\n\n**A. Antagonizes vitamin K–dependent clotting factors and prolongs PT.** Blocking vitamin K epoxide reductase to deplete factors II, VII, IX, and X describes warfarin and other vitamin K antagonists, not antiplatelet agents.\n**B. Accelerates endogenous fibrinolysis by converting plasminogen to plasmin.** Direct activation of plasminogen to plasmin is the mechanism of thrombolytic agents such as tissue plasminogen activator (tPA), not clopidogrel.\n**C. Inhibits normal platelet function and increases bleeding risk.** Clopidogrel impairs ADP-mediated platelet activation and aggregation, weakening primary hemostatic plug formation and raising surgical bleeding risk despite a normal platelet count.\n**D. Binds antithrombin to inactivate thrombin and factor Xa.** Potentiating antithrombin to neutralize thrombin and factor Xa describes unfractionated heparin (and, preferentially toward factor Xa, low-molecular-weight heparin), not clopidogrel.\n\nTrap: a normal preoperative platelet count, PT, and aPTT can create false reassurance in a patient on clopidogrel—antiplatelet drugs impair platelet function, which routine screening laboratories do not detect.\n\nReference · Hazzard 8e, pp. 1510, 1512, 1515. Harrison 22e, pp. 938, 944.",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 38,
@@ -151703,34 +151703,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Vitamin K-dependent factor antagonism** — Depleting vitamin K-dependent factors (II, VII, IX, and X) with PT prolongation describes warfarin and other vitamin K antagonists, not clopidogrel."
+          "body": ". Antagonizes vitamin K–dependent clotting factors and prolongs PT.** Blocking vitamin K epoxide reductase to deplete factors II, VII, IX, and X describes warfarin and other vitamin K antagonists, not antiplatelet agents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Converting plasminogen to plasmin** — Direct activation of plasminogen to drive fibrinolysis is the mechanism of tissue plasminogen activator (tPA), not an antiplatelet agent."
+          "body": ". Accelerates endogenous fibrinolysis by converting plasminogen to plasmin.** Direct activation of plasminogen to plasmin is the mechanism of thrombolytic agents such as tissue plasminogen activator (tPA), not clopidogrel."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inhibition of platelet function** — Traditional antiplatelet agents, including clopidogrel, aspirin, ticagrelor, dipyridamole, and cilostazol, impair platelet function and increase bleeding risk."
+          "body": ". Inhibits normal platelet function and increases bleeding risk.** Clopidogrel impairs ADP-mediated platelet activation and aggregation, weakening primary hemostatic plug formation and raising surgical bleeding risk despite a normal platelet count."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Antithrombin-mediated thrombin/Xa inactivation** — Binding antithrombin to inactivate thrombin and factor Xa reflects heparin-related anticoagulation rather than clopidogrel."
+          "body": ". Binds antithrombin to inactivate thrombin and factor Xa.** Potentiating antithrombin to neutralize thrombin and factor Xa describes unfractionated heparin (and, preferentially toward factor Xa, low-molecular-weight heparin), not clopidogrel."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clopidogrel inhibits normal platelet function** (such as activation and aggregation), impairing primary hemostasis and increasing bleeding risk in older adults. Preoperative medication review is essential because antiplatelet agents affect bleeding even when the platelet count is normal.\n"
+        "text": "Bleeding in older adults frequently arises from acquired qualitative defects of platelet function—impairing platelet activation, adhesion, or aggregation—even when the platelet count, prothrombin time (PT), and activated partial thromboplastin time (aPTT) are completely normal. **Clopidogrel irreversibly blocks the platelet P2Y12 adenosine diphosphate (ADP) receptor, inhibiting normal platelet activation and aggregation and thereby increasing perioperative and spontaneous bleeding risk.** A thorough preoperative medication history must capture traditional antiplatelets (aspirin, NSAIDs, clopidogrel, ticagrelor, dipyridamole, cilostazol) as well as other drugs that impair platelet function (selective serotonin reuptake inhibitors, nitrates, calcium channel blockers) and comorbidities such as chronic kidney or liver disease.\n\nThis 75-year-old man is undergoing preoperative bleeding-risk evaluation while taking clopidogrel. Because clopidogrel disables platelet aggregation for the 7-to-10-day lifespan of exposed platelets without altering standard coagulation times, documenting it before surgery is essential to prevent unexpected operative hemorrhage.\n"
       },
       {
         "options": [
@@ -151753,7 +151753,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1510, 1512, 1515."
+        "text": "\nTrap: a normal preoperative platelet count, PT, and aPTT can create false reassurance in a patient on clopidogrel—antiplatelet drugs impair platelet function, which routine screening laboratories do not detect.\n\nReference · Hazzard 8e, pp. 1510, 1512, 1515. Harrison 22e, pp. 938, 944."
       }
     ],
     "content_changed": true
@@ -171267,7 +171267,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Blood hyperviscosity** from polycythemia (due to a myeloproliferative neoplasm, dehydration, or chronic hypoxemia) alters venous blood flow and increases thrombotic risk. Impaired venous flow and stasis prolong contact between coagulation factors and sites of vascular injury.\n\n**A. Natural anticoagulant depletion** — Deficiencies of antithrombin, protein C, or protein S are uncommon inherited or acquired thrombophilias rather than the viscosity mechanism of polycythemia.\n**B. Antiphospholipid antibody activation** — Monocyte, platelet, complement, and endothelial activation by persistent antibodies defines antiphospholipid syndrome, not polycythemia.\n**C. Blood hyperviscosity altering flow** — Increased cellular mass raises blood viscosity, disturbing flow and promoting thrombosis alongside the hypercoagulable myeloproliferative state.\n**D. Activated protein C resistance** — Resistance of factor Va to inactivation by activated protein C is the mechanism of the inherited factor V Leiden mutation.\n\nReference · Hazzard 8e, p. 1516.",
+    "explanation": "Venous thrombosis follows Virchow's triad of vascular endothelial injury, impaired blood flow (stasis), and hypercoagulability. In older adults, impaired venous blood flow arises not only from immobility, varicosities, and extrinsic tumor compression, but also from conditions that elevate blood viscosity—including polycythemia (from myeloproliferative neoplasms, chronic hypoxemia, or dehydration) and hypergammaglobulinemia (from chronic inflammation or multiple myeloma). **In polycythemia, increased red-cell mass causes blood hyperviscosity that alters venous flow and promotes stasis, prolonging contact between activated clotting factors and sites of vascular injury and increasing thrombotic risk.**\n\nThis older adult has a myeloproliferative neoplasm with polycythemia undergoing thrombosis risk assessment. Elevated blood viscosity directly explains the rheological flow-disturbance link between polycythemia and thrombosis, compounding the underlying acquired myeloproliferative thrombophilia.\n\n**A. Depletion of antithrombin and proteins C and S.** Inherited deficiencies of these natural anticoagulants are rare (0.02% to 0.3% of the population) and cause hypercoagulability by impaired thrombin inhibition rather than explaining polycythemia-related thrombosis.\n**B. Antiphospholipid antibodies activating platelets and endothelium.** Autoantibody-mediated activation of endothelial cells, monocytes, platelets, and complement is the mechanism of antiphospholipid syndrome, a distinct acquired thrombophilia.\n**C. Blood hyperviscosity altering venous blood flow.** Excess red cell mass raises blood viscosity, slows and disturbs venous flow, and increases thrombotic risk alongside the prothrombotic myeloproliferative state.\n**D. Factor Va resistance to activated protein C.** A point mutation in factor V (Arg506Gln) preventing inactivation by activated protein C defines inherited factor V Leiden, not polycythemia.\n\nTrap: classifying myeloproliferative neoplasms solely under hypercoagulability overlooks how polycythemia also drives the stasis arm of Virchow's triad via blood hyperviscosity.\n\nReference · Hazzard 8e, pp. 1515–1516. Harrison 22e, pp. 473, 940.",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 26,
@@ -171288,34 +171288,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Natural anticoagulant depletion** — Deficiencies of antithrombin, protein C, or protein S are uncommon inherited or acquired thrombophilias rather than the viscosity mechanism of polycythemia."
+          "body": ". Depletion of antithrombin and proteins C and S.** Inherited deficiencies of these natural anticoagulants are rare (0.02% to 0.3% of the population) and cause hypercoagulability by impaired thrombin inhibition rather than explaining polycythemia-related thrombosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Antiphospholipid antibody activation** — Monocyte, platelet, complement, and endothelial activation by persistent antibodies defines antiphospholipid syndrome, not polycythemia."
+          "body": ". Antiphospholipid antibodies activating platelets and endothelium.** Autoantibody-mediated activation of endothelial cells, monocytes, platelets, and complement is the mechanism of antiphospholipid syndrome, a distinct acquired thrombophilia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Blood hyperviscosity altering flow** — Increased cellular mass raises blood viscosity, disturbing flow and promoting thrombosis alongside the hypercoagulable myeloproliferative state."
+          "body": ". Blood hyperviscosity altering venous blood flow.** Excess red cell mass raises blood viscosity, slows and disturbs venous flow, and increases thrombotic risk alongside the prothrombotic myeloproliferative state."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Activated protein C resistance** — Resistance of factor Va to inactivation by activated protein C is the mechanism of the inherited factor V Leiden mutation."
+          "body": ". Factor Va resistance to activated protein C.** A point mutation in factor V (Arg506Gln) preventing inactivation by activated protein C defines inherited factor V Leiden, not polycythemia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Blood hyperviscosity** from polycythemia (due to a myeloproliferative neoplasm, dehydration, or chronic hypoxemia) alters venous blood flow and increases thrombotic risk. Impaired venous flow and stasis prolong contact between coagulation factors and sites of vascular injury.\n"
+        "text": "Venous thrombosis follows Virchow's triad of vascular endothelial injury, impaired blood flow (stasis), and hypercoagulability. In older adults, impaired venous blood flow arises not only from immobility, varicosities, and extrinsic tumor compression, but also from conditions that elevate blood viscosity—including polycythemia (from myeloproliferative neoplasms, chronic hypoxemia, or dehydration) and hypergammaglobulinemia (from chronic inflammation or multiple myeloma). **In polycythemia, increased red-cell mass causes blood hyperviscosity that alters venous flow and promotes stasis, prolonging contact between activated clotting factors and sites of vascular injury and increasing thrombotic risk.**\n\nThis older adult has a myeloproliferative neoplasm with polycythemia undergoing thrombosis risk assessment. Elevated blood viscosity directly explains the rheological flow-disturbance link between polycythemia and thrombosis, compounding the underlying acquired myeloproliferative thrombophilia.\n"
       },
       {
         "options": [
@@ -171338,7 +171338,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1516."
+        "text": "\nTrap: classifying myeloproliferative neoplasms solely under hypercoagulability overlooks how polycythemia also drives the stasis arm of Virchow's triad via blood hyperviscosity.\n\nReference · Hazzard 8e, pp. 1515–1516. Harrison 22e, pp. 473, 940."
       }
     ],
     "content_changed": true
@@ -172837,7 +172837,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Both arterial and venous thrombosis** frequently complicate myeloproliferative neoplasms such as polycythemia vera and essential thrombocythemia. Patients—especially those carrying the JAK2 V617F gain-of-function mutation—are particularly prone to splanchnic vein thrombosis (hepatic, portal, splenic, and mesenteric veins).\n\n**A. Arterial beds sparing veins** — Polycythemia vera elevates risk in both the arterial and venous systems rather than sparing venous beds.\n**B. Confined to leg deep veins** — Beyond extremity DVT, myeloproliferative neoplasms have a notable predilection for visceral splanchnic vein thrombosis.\n**C. Arterial, venous, and splanchnic beds** — Polycythemia vera is an acquired thrombophilia associated with arterial events, venous thromboembolism, and splanchnic vein thrombosis.\n**D. Venous varicosities rather than thrombophilia** — Varicosities and valvular incompetence stem from reduced mobility and venous pooling, whereas polycythemia vera acts as an acquired thrombophilia with blood hyperviscosity.\n\nReference · Hazzard 8e, p. 1516.",
+    "explanation": "Myeloproliferative neoplasms—specifically polycythemia vera and essential thrombocythemia—are major acquired thrombophilias in older adults. **Polycythemia vera elevates thrombotic risk in both the arterial and venous circulations, and patients carrying the gain-of-function JAK2 V617F mutation have a striking predilection for splanchnic vein thrombosis (hepatic, portal, splenic, and mesenteric veins).** Unlike isolated venous thrombophilias such as factor V Leiden, myeloproliferative neoplasms drive strokes, myocardial infarctions, extremity deep vein thromboses, pulmonary emboli, and unusual-site abdominal visceral clots alike.\n\nWhen counseling or evaluating a patient with polycythemia vera, clinicians must remain alert for both arterial ischemic events and venous thromboembolism, including unexplained abdominal pain or liver congestion from splanchnic vein thrombosis (such as Budd–Chiari syndrome or portal vein thrombosis).\n\n**A. Arterial circulation while sparing venous beds.** Polycythemia vera promotes both arterial and venous thrombosis rather than sparing the venous system.\n**B. Confined to lower-extremity deep veins, sparing visceral veins.** Myeloproliferative neoplasms—especially JAK2 V617F–positive disease—notably predispose to visceral splanchnic vein thrombosis (hepatic, portal, splenic, and mesenteric) in addition to leg DVT and PE.\n**C. Both arterial and venous beds, including splanchnic veins.** Accurately captures the dual arterial–venous thrombotic spectrum and classic visceral splanchnic predilection of polycythemia vera.\n**D. Venous varicosities rather than thrombophilia.** Venous varicosities and valvular incompetence reflect reduced mobility and pooling in the legs, whereas polycythemia vera acts as an acquired thrombophilia reinforced by blood hyperviscosity.\n\nTrap: assuming thrombophilias only cause leg DVT and PE misses the high-yield board link between JAK2 V617F myeloproliferative neoplasms and splanchnic vein thrombosis (hepatic, portal, splenic, mesenteric).\n\nReference · Hazzard 8e, p. 1516. Harrison 22e, p. 473 (Table 69-2) and p. 940.",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 26,
@@ -172858,34 +172858,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arterial beds sparing veins** — Polycythemia vera elevates risk in both the arterial and venous systems rather than sparing venous beds."
+          "body": ". Arterial circulation while sparing venous beds.** Polycythemia vera promotes both arterial and venous thrombosis rather than sparing the venous system."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Confined to leg deep veins** — Beyond extremity DVT, myeloproliferative neoplasms have a notable predilection for visceral splanchnic vein thrombosis."
+          "body": ". Confined to lower-extremity deep veins, sparing visceral veins.** Myeloproliferative neoplasms—especially JAK2 V617F–positive disease—notably predispose to visceral splanchnic vein thrombosis (hepatic, portal, splenic, and mesenteric) in addition to leg DVT and PE."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Arterial, venous, and splanchnic beds** — Polycythemia vera is an acquired thrombophilia associated with arterial events, venous thromboembolism, and splanchnic vein thrombosis."
+          "body": ". Both arterial and venous beds, including splanchnic veins.** Accurately captures the dual arterial–venous thrombotic spectrum and classic visceral splanchnic predilection of polycythemia vera."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Venous varicosities rather than thrombophilia** — Varicosities and valvular incompetence stem from reduced mobility and venous pooling, whereas polycythemia vera acts as an acquired thrombophilia with blood hyperviscosity."
+          "body": ". Venous varicosities rather than thrombophilia.** Venous varicosities and valvular incompetence reflect reduced mobility and pooling in the legs, whereas polycythemia vera acts as an acquired thrombophilia reinforced by blood hyperviscosity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Both arterial and venous thrombosis** frequently complicate myeloproliferative neoplasms such as polycythemia vera and essential thrombocythemia. Patients—especially those carrying the JAK2 V617F gain-of-function mutation—are particularly prone to splanchnic vein thrombosis (hepatic, portal, splenic, and mesenteric veins).\n"
+        "text": "Myeloproliferative neoplasms—specifically polycythemia vera and essential thrombocythemia—are major acquired thrombophilias in older adults. **Polycythemia vera elevates thrombotic risk in both the arterial and venous circulations, and patients carrying the gain-of-function JAK2 V617F mutation have a striking predilection for splanchnic vein thrombosis (hepatic, portal, splenic, and mesenteric veins).** Unlike isolated venous thrombophilias such as factor V Leiden, myeloproliferative neoplasms drive strokes, myocardial infarctions, extremity deep vein thromboses, pulmonary emboli, and unusual-site abdominal visceral clots alike.\n\nWhen counseling or evaluating a patient with polycythemia vera, clinicians must remain alert for both arterial ischemic events and venous thromboembolism, including unexplained abdominal pain or liver congestion from splanchnic vein thrombosis (such as Budd–Chiari syndrome or portal vein thrombosis).\n"
       },
       {
         "options": [
@@ -172908,7 +172908,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1516."
+        "text": "\nTrap: assuming thrombophilias only cause leg DVT and PE misses the high-yield board link between JAK2 V617F myeloproliferative neoplasms and splanchnic vein thrombosis (hepatic, portal, splenic, mesenteric).\n\nReference · Hazzard 8e, p. 1516. Harrison 22e, p. 473 (Table 69-2) and p. 940."
       }
     ],
     "content_changed": true
@@ -175778,7 +175778,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "In acute VTE with severe renal insufficiency (CrCl 22 mL/min) and a need for rapid reversibility, **starting an intravenous UFH infusion** monitored with aPTT or anti-Xa assays fits the chapter's guidance. Although UFH use is declining overall, it remains useful in renal insufficiency or high bleeding risk when rapid reversal may be needed.\n\n**A. Warfarin monotherapy.** Warfarin has a delayed anticoagulant onset and must be overlapped with a rapid-acting parenteral anticoagulant for at least 5 days in acute VTE.\n**B. Immediate oral dabigatran.** Table 96-7 states dabigatran should be avoided when CrCl is below 30 mL/min and requires 5 days of prior parenteral anticoagulation.\n**C. Intravenous UFH infusion.** UFH remains useful in renal insufficiency or when rapid reversal may be needed, titrated every 6 hours by aPTT or anti-Xa levels.\n**D. Full-dose oral rivaroxaban.** Table 96-7 advises avoiding rivaroxaban when CrCl is below 30 mL/min, and oral dosing lacks the rapid shutoff of an IV UFH infusion.\n\nReference · Hazzard 8e, p. 1520, Table 96-7.",
+    "explanation": "Initial therapy for acute venous thromboembolism (VTE) requires rapid-onset anticoagulation to halt thrombus propagation and embolization. **In acute VTE complicated by severe renal insufficiency (CrCl <30 mL/min) and a need for rapid stop-and-reverse capability, continuous intravenous unfractionated heparin (UFH) is preferred because clearance is largely extrarenal, half-life is short (30–60 minutes), and anticoagulation can be rapidly reversed with protamine sulfate.** Typical VTE dosing starts with an 80 U/kg IV bolus followed by 18 U/kg/h, monitored every 6 hours with aPTT (1.5–2.5× control) or anti-Xa activity (0.35–0.7 U/mL; 0.3–0.7 U/mL in internal medicine references) until stable.\n\nThis 79-year-old woman has acute pulmonary embolism, severe renal impairment (CrCl 22 mL/min), and an explicit inpatient need for rapid reversibility. An IV UFH infusion avoids renal drug accumulation and allows immediate discontinuation plus protamine neutralization if bleeding arises.\n\n**A. Oral warfarin monotherapy.** Warfarin has a delayed antithrombotic onset (requiring clearance of factors X and II) and must be overlapped with a rapid-acting parenteral anticoagulant for at least 5 days and until the INR is >2.0 for ≥24 hours; routine warfarin loading doses are also avoided because they raise bleeding risk without faster clot protection.\n**B. Immediate oral dabigatran.** Dabigatran is 80% renally excreted, requires 5 to 10 days of parenteral anticoagulation before starting for acute VTE, and must be avoided at CrCl ≤30 mL/min (hers is 22 mL/min).\n**C. Intravenous UFH infusion.** Provides immediate anticoagulation independent of renal clearance, with titration every 6 hours and rapid reversibility via stopping the infusion and administering protamine if needed.\n**D. Full-dose oral rivaroxaban.** Rivaroxaban is advised to be avoided below CrCl 30 mL/min in acute VTE trials, lacks hour-to-hour IV titratability, and cannot be rapidly reversed with a specific antidote following the December 22, 2025 withdrawal of andexanet alfa.\n\nTrap: although DOACs have replaced UFH for most older adults with VTE, severe renal impairment (CrCl <30 mL/min) combined with a need for rapid shutoff and reversibility remains the classic indication for intravenous UFH.\n\nKey note: While Hazzard Table 96-7 advises avoiding rivaroxaban at CrCl <30 mL/min (matching EINSTEIN exclusions), current FDA rivaroxaban labeling permits VTE dosing with food down to CrCl 15 mL/min with close bleeding observation because of increased drug exposure; however, IV UFH remains superior when rapid reversibility is required. For dabigatran in adult VTE, FDA labeling requires CrCl >30 mL/min (avoiding ≤30 mL/min).\n\nReference · Hazzard 8e, p. 1520, Table 96-7. Harrison 22e, pp. 947–953, 2162. FDA Warfarin, Dabigatran, and Rivaroxaban Prescribing Information (2025–2026); FDA Safety Communication on Andexxa (December 22, 2025).",
     "ref": "Hazzard Ch 96 — COAGULATION DISORDERS",
     "images": [],
     "topic": 4,
@@ -175799,34 +175799,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Warfarin monotherapy.** Warfarin has a delayed anticoagulant onset and must be overlapped with a rapid-acting parenteral anticoagulant for at least 5 days in acute VTE."
+          "body": ". Oral warfarin monotherapy.** Warfarin has a delayed antithrombotic onset (requiring clearance of factors X and II) and must be overlapped with a rapid-acting parenteral anticoagulant for at least 5 days and until the INR is >2.0 for ≥24 hours; routine warfarin loading doses are also avoided because they raise bleeding risk without faster clot protection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Immediate oral dabigatran.** Table 96-7 states dabigatran should be avoided when CrCl is below 30 mL/min and requires 5 days of prior parenteral anticoagulation."
+          "body": ". Immediate oral dabigatran.** Dabigatran is 80% renally excreted, requires 5 to 10 days of parenteral anticoagulation before starting for acute VTE, and must be avoided at CrCl ≤30 mL/min (hers is 22 mL/min)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous UFH infusion.** UFH remains useful in renal insufficiency or when rapid reversal may be needed, titrated every 6 hours by aPTT or anti-Xa levels."
+          "body": ". Intravenous UFH infusion.** Provides immediate anticoagulation independent of renal clearance, with titration every 6 hours and rapid reversibility via stopping the infusion and administering protamine if needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Full-dose oral rivaroxaban.** Table 96-7 advises avoiding rivaroxaban when CrCl is below 30 mL/min, and oral dosing lacks the rapid shutoff of an IV UFH infusion."
+          "body": ". Full-dose oral rivaroxaban.** Rivaroxaban is advised to be avoided below CrCl 30 mL/min in acute VTE trials, lacks hour-to-hour IV titratability, and cannot be rapidly reversed with a specific antidote following the December 22, 2025 withdrawal of andexanet alfa."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In acute VTE with severe renal insufficiency (CrCl 22 mL/min) and a need for rapid reversibility, **starting an intravenous UFH infusion** monitored with aPTT or anti-Xa assays fits the chapter's guidance. Although UFH use is declining overall, it remains useful in renal insufficiency or high bleeding risk when rapid reversal may be needed.\n"
+        "text": "Initial therapy for acute venous thromboembolism (VTE) requires rapid-onset anticoagulation to halt thrombus propagation and embolization. **In acute VTE complicated by severe renal insufficiency (CrCl <30 mL/min) and a need for rapid stop-and-reverse capability, continuous intravenous unfractionated heparin (UFH) is preferred because clearance is largely extrarenal, half-life is short (30–60 minutes), and anticoagulation can be rapidly reversed with protamine sulfate.** Typical VTE dosing starts with an 80 U/kg IV bolus followed by 18 U/kg/h, monitored every 6 hours with aPTT (1.5–2.5× control) or anti-Xa activity (0.35–0.7 U/mL; 0.3–0.7 U/mL in internal medicine references) until stable.\n\nThis 79-year-old woman has acute pulmonary embolism, severe renal impairment (CrCl 22 mL/min), and an explicit inpatient need for rapid reversibility. An IV UFH infusion avoids renal drug accumulation and allows immediate discontinuation plus protamine neutralization if bleeding arises.\n"
       },
       {
         "options": [
@@ -175849,7 +175849,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1520, Table 96-7."
+        "text": "\nTrap: although DOACs have replaced UFH for most older adults with VTE, severe renal impairment (CrCl <30 mL/min) combined with a need for rapid shutoff and reversibility remains the classic indication for intravenous UFH.\n\nKey note: While Hazzard Table 96-7 advises avoiding rivaroxaban at CrCl <30 mL/min (matching EINSTEIN exclusions), current FDA rivaroxaban labeling permits VTE dosing with food down to CrCl 15 mL/min with close bleeding observation because of increased drug exposure; however, IV UFH remains superior when rapid reversibility is required. For dabigatran in adult VTE, FDA labeling requires CrCl >30 mL/min (avoiding ≤30 mL/min).\n\nReference · Hazzard 8e, p. 1520, Table 96-7. Harrison 22e, pp. 947–953, 2162. FDA Warfarin, Dabigatran, and Rivaroxaban Prescribing Information (2025–2026); FDA Safety Communication on Andexxa (December 22, 2025)."
       }
     ],
     "content_changed": true
@@ -227352,7 +227352,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults, and trimethoprim–sulfamethoxazole is among the drugs that definitely or probably cause it. Classic drug-dependent antibodies react with specific platelet surface antigens and lower the count only when the drug is present, through accelerated, antibody-mediated platelet clearance. **The time from starting the drug to the platelet fall points to the mechanism: under 24 hours, preexisting alloantibodies or autoantibodies; 3–10 days, an immune-mediated anamnestic response; more than 2 weeks, non-immune myelosuppression or immune-mediated primary alloimmunization.**\n\nDay 5 of trimethoprim–sulfamethoxazole sits in the 3–10-day window. An anamnestic response is the recall response of a previously sensitized patient; after a first exposure, drug-dependent antibody thrombocytopenia typically appears after a median of 21 days. A fall from 201K to 18K by day 5 therefore points to earlier sensitization, even though no previous course is recorded.\n\n**A. Non-immune myelosuppression.** Marrow suppression is the predictable way many chemotherapeutic drugs lower platelets and an effect of prolonged therapy with drugs such as linezolid; in the timing scheme it appears after more than 2 weeks, not on day 5.\n**B. Bone marrow infiltration.** Solid tumor, tuberculosis or sarcoidosis in the marrow lowers production, and the stem describes no such disease. Apart from uncommon inherited disorders, decreased production usually comes from marrow disorders that also affect red or white cells, so infiltration is pursued, with marrow examination, when another cytopenia accompanies the low platelets.\n**C. Dilutional thrombocytopenia.** Dilution lowers the count in trauma patients after massive fluid resuscitation with large numbers of packed red cell transfusions; the stem describes neither.\n**D. Anamnestic immune-mediated destruction.** Prior sensitization lets drug-dependent antibodies return quickly on reexposure; acting while the drug is present, they clear platelets rapidly, explaining an abrupt, severe fall with petechiae.\n\nTrap: day 5 is too late for preexisting antibodies (the under-24-hour pattern of glycoprotein IIb/IIIa inhibitors such as abciximab) and too early for the two mechanisms of more than 2 weeks.\n\nReference · Hazzard 8e, pp. 1513–1515, Figure 96-3, Tables 96-3 and 96-4. Harrison 22e, pp. 905, 921–923, 1178, 1219.",
+    "explanation": "Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults, and trimethoprim–sulfamethoxazole is a classic sulfonamide culprit that induces drug-dependent platelet antibodies causing accelerated peripheral platelet clearance only while the drug is present. **The time from starting the offending drug to the platelet drop identifies the mechanism: less than 24 hours reflects preexisting alloantibodies or autoantibodies; 3 to 10 days reflects an immune-mediated anamnestic recall response; and more than 2 weeks reflects nonimmune myelosuppression or immune-mediated primary alloimmunization.** Because normal circulating platelets survive 7 to 10 days, pure marrow production failure produces a gradual decline over more than 2 weeks (often with anemia or leukopenia), whereas an abrupt, severe, isolated platelet plunge within the first week requires rapid immune-mediated peripheral destruction.\n\nFive days after starting trimethoprim–sulfamethoxazole, his platelets collapsed precipitously from 201 to 18 × 10⁹/L with petechiae. Day 5 lands squarely inside the 3-to-10-day window for an anamnestic immune response, reflecting prior sensitization (commonly unrecorded in a 79-year-old) rather than first-time primary alloimmunization (which typically takes more than 2 weeks, median 21 days) or gradual marrow suppression.\n\n**A. Nonimmune myelosuppression.** Trimethoprim–sulfamethoxazole can impair folate metabolism, which makes marrow suppression tempting, but nonimmune myelosuppression (as seen with chemotherapy or prolonged linezolid) lowers platelets gradually after more than 2 weeks and often affects other cell lines rather than plunging an isolated count to 18 × 10⁹/L by day 5.\n**B. Bone marrow infiltration.** Replacement of marrow by solid malignancy, tuberculosis, or sarcoidosis impairs hematopoiesis over weeks and typically produces additional cytopenias; none of these features appear here, and infiltration would prompt bone marrow examination.\n**C. Dilutional thrombocytopenia.** Dilution occurs in trauma or surgical patients after massive fluid resuscitation and large-volume packed red blood cell transfusions, neither of which applies to an outpatient started on an oral antibiotic.\n**D. Anamnestic immune-mediated destruction.** Prior sensitization allows drug-dependent antiplatelet antibodies to surge rapidly upon re-exposure, driving brisk peripheral platelet destruction between days 3 and 10 and explaining an abrupt, severe drop with petechiae.\n\nTrap: trimethoprim–sulfamethoxazole's reputation for folate-related marrow toxicity and the absence of a documented prior antibiotic course make nonimmune myelosuppression look safer, but platelet survival kinetics (7–10 days) mean day-5 severe isolated thrombocytopenia is immune-mediated anamnestic destruction—too late for preexisting antibodies (<24 hours, as with glycoprotein IIb/IIIa inhibitors) and too early for myelosuppression or primary alloimmunization (>2 weeks).\n\nReference · Hazzard 8e, pp. 1513–1515, Figure 96-3, Tables 96-3 and 96-4. Harrison 22e, pp. 921–923, Table 120-1. Kenney B, Stack G, Arch Pathol Lab Med 2009;133:309–314.",
     "ref": "Hazzard 8e · p. 1514 · Figure 96-3",
     "images": [],
     "topic": 8,
@@ -227370,34 +227370,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Non-immune myelosuppression.** Marrow suppression is the predictable way many chemotherapeutic drugs lower platelets and an effect of prolonged therapy with drugs such as linezolid; in the timing scheme it appears after more than 2 weeks, not on day 5."
+          "body": ". Nonimmune myelosuppression.** Trimethoprim–sulfamethoxazole can impair folate metabolism, which makes marrow suppression tempting, but nonimmune myelosuppression (as seen with chemotherapy or prolonged linezolid) lowers platelets gradually after more than 2 weeks and often affects other cell lines rather than plunging an isolated count to 18 × 10⁹/L by day 5."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bone marrow infiltration.** Solid tumor, tuberculosis or sarcoidosis in the marrow lowers production, and the stem describes no such disease. Apart from uncommon inherited disorders, decreased production usually comes from marrow disorders that also affect red or white cells, so infiltration is pursued, with marrow examination, when another cytopenia accompanies the low platelets."
+          "body": ". Bone marrow infiltration.** Replacement of marrow by solid malignancy, tuberculosis, or sarcoidosis impairs hematopoiesis over weeks and typically produces additional cytopenias; none of these features appear here, and infiltration would prompt bone marrow examination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dilutional thrombocytopenia.** Dilution lowers the count in trauma patients after massive fluid resuscitation with large numbers of packed red cell transfusions; the stem describes neither."
+          "body": ". Dilutional thrombocytopenia.** Dilution occurs in trauma or surgical patients after massive fluid resuscitation and large-volume packed red blood cell transfusions, neither of which applies to an outpatient started on an oral antibiotic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anamnestic immune-mediated destruction.** Prior sensitization lets drug-dependent antibodies return quickly on reexposure; acting while the drug is present, they clear platelets rapidly, explaining an abrupt, severe fall with petechiae."
+          "body": ". Anamnestic immune-mediated destruction.** Prior sensitization allows drug-dependent antiplatelet antibodies to surge rapidly upon re-exposure, driving brisk peripheral platelet destruction between days 3 and 10 and explaining an abrupt, severe drop with petechiae."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults, and trimethoprim–sulfamethoxazole is among the drugs that definitely or probably cause it. Classic drug-dependent antibodies react with specific platelet surface antigens and lower the count only when the drug is present, through accelerated, antibody-mediated platelet clearance. **The time from starting the drug to the platelet fall points to the mechanism: under 24 hours, preexisting alloantibodies or autoantibodies; 3–10 days, an immune-mediated anamnestic response; more than 2 weeks, non-immune myelosuppression or immune-mediated primary alloimmunization.**\n\nDay 5 of trimethoprim–sulfamethoxazole sits in the 3–10-day window. An anamnestic response is the recall response of a previously sensitized patient; after a first exposure, drug-dependent antibody thrombocytopenia typically appears after a median of 21 days. A fall from 201K to 18K by day 5 therefore points to earlier sensitization, even though no previous course is recorded.\n"
+        "text": "Drug-induced thrombocytopenia is the most common cause of thrombocytopenia in older adults, and trimethoprim–sulfamethoxazole is a classic sulfonamide culprit that induces drug-dependent platelet antibodies causing accelerated peripheral platelet clearance only while the drug is present. **The time from starting the offending drug to the platelet drop identifies the mechanism: less than 24 hours reflects preexisting alloantibodies or autoantibodies; 3 to 10 days reflects an immune-mediated anamnestic recall response; and more than 2 weeks reflects nonimmune myelosuppression or immune-mediated primary alloimmunization.** Because normal circulating platelets survive 7 to 10 days, pure marrow production failure produces a gradual decline over more than 2 weeks (often with anemia or leukopenia), whereas an abrupt, severe, isolated platelet plunge within the first week requires rapid immune-mediated peripheral destruction.\n\nFive days after starting trimethoprim–sulfamethoxazole, his platelets collapsed precipitously from 201 to 18 × 10⁹/L with petechiae. Day 5 lands squarely inside the 3-to-10-day window for an anamnestic immune response, reflecting prior sensitization (commonly unrecorded in a 79-year-old) rather than first-time primary alloimmunization (which typically takes more than 2 weeks, median 21 days) or gradual marrow suppression.\n"
       },
       {
         "options": [
@@ -227420,7 +227420,7 @@
         ]
       },
       {
-        "text": "\nTrap: day 5 is too late for preexisting antibodies (the under-24-hour pattern of glycoprotein IIb/IIIa inhibitors such as abciximab) and too early for the two mechanisms of more than 2 weeks.\n\nReference · Hazzard 8e, pp. 1513–1515, Figure 96-3, Tables 96-3 and 96-4. Harrison 22e, pp. 905, 921–923, 1178, 1219."
+        "text": "\nTrap: trimethoprim–sulfamethoxazole's reputation for folate-related marrow toxicity and the absence of a documented prior antibiotic course make nonimmune myelosuppression look safer, but platelet survival kinetics (7–10 days) mean day-5 severe isolated thrombocytopenia is immune-mediated anamnestic destruction—too late for preexisting antibodies (<24 hours, as with glycoprotein IIb/IIIa inhibitors) and too early for myelosuppression or primary alloimmunization (>2 weeks).\n\nReference · Hazzard 8e, pp. 1513–1515, Figure 96-3, Tables 96-3 and 96-4. Harrison 22e, pp. 921–923, Table 120-1. Kenney B, Stack G, Arch Pathol Lab Med 2009;133:309–314."
       }
     ]
   },
@@ -267889,40 +267889,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "Antiphospholipid syndrome can produce arterial thrombosis despite a reduced platelet count.\n\n**With recurrent ischemic strokes and no obvious conventional cause, persistent unexplained thrombocytopenia around 100 × 10⁹/L should prompt consideration of antiphospholipid antibody testing.**\n\n**A. Intermittent palpitations.** These suggest an intermittent arrhythmia such as atrial fibrillation. Rhythm monitoring investigates a different embolic mechanism.\n**B. Persistent thrombocytopenia.** A low count can accompany this prothrombotic autoimmune disorder. Confirm the count, assess other causes and interpret antibody results in the clinical context.\n**C. Intermittent fever.** This calls for evaluation for infection or inflammation, including endocarditis when clinically indicated. It is less specific for antiphospholipid syndrome.\n**D. Paternal myocardial infarction at 80.** A late-life coronary event in one parent supplies little evidence of an acquired autoimmune thrombophilia.\n\nReference · Harrison 22e, p. 3444 (Table 438-2) and p. 3447. Hazzard 8e, pp. 964, 1513 (Table 96-3) and 1515–1516. ACR/EULAR 2023 APS classification criteria, Table 1.",
+    "explanation": "Antiphospholipid syndrome (APS) is an acquired autoantibody-mediated thrombophilia driven by persistent lupus anticoagulant, IgG or IgM anticardiolipin, or IgG or IgM anti-β2-glycoprotein I antibodies that activate endothelial cells, monocytes, platelets, and complement. **Unexplained chronic thrombocytopenia alongside recurrent arterial or venous thrombosis is a classic clinical clue to APS, because antiphospholipid antibodies accelerate immune-mediated platelet destruction (occurring in roughly 30% of APS patients) while simultaneously provoking thrombosis.** Diagnosis requires persistent antibody positivity confirmed on repeat testing at least 12 weeks apart, and the 2023 classification criteria award 2 clinical points specifically for otherwise unexplained thrombocytopenia (lowest count 20 to 130 × 10⁹/L) alongside arterial thrombosis; once confirmed, thrombotic APS is treated with a vitamin K antagonist (warfarin) rather than a direct oral anticoagulant because direct oral anticoagulants raise arterial thrombosis risk.\n\nThis healthy, active 65-year-old man has suffered two ischemic strokes within 6 months without conventional vascular risk factors—a cryptogenic recurrent arterial thrombosis presentation in which acquired hypercoagulable states, especially antiphospholipid antibodies, warrant investigation. A persistent platelet count around 100 × 10⁶/mL (equivalent to 100 × 10⁹/L or 100,000/µL) over the past year directly pairs unexplained thrombocytopenia with recurrent cerebral ischemia, triggering APS testing.\n\n**A. Intermittent palpitations.** Episodic palpitations point toward paroxysmal atrial fibrillation and a cardioembolic stroke mechanism, prompting prolonged cardiac rhythm monitoring rather than an autoimmune thrombophilia workup.\n**B. Thrombocytopenia around 100 × 10⁶/mL over the past year.** Persistent mild-to-moderate thrombocytopenia (100 × 10⁹/L) falls squarely within the APS hematologic manifestation range (20 to 130 × 10⁹/L) and, paired with recurrent cryptogenic ischemic strokes, strongly supports testing for lupus anticoagulant, anticardiolipin, and anti-β2-glycoprotein I antibodies.\n**C. Intermittent fever for 6 months.** Prolonged fever with recurrent embolic strokes raises suspicion for infective endocarditis, occult malignancy, or systemic vasculitis rather than pointing specifically to APS.\n**D. Paternal myocardial infarction at age 80.** A late-life coronary event in one parent reflects common age-related atherosclerosis and provides no evidence of an acquired autoimmune thrombophilia or premature hereditary clotting disorder.\n\nTrap: clinicians instinctively link a low platelet count to hemorrhage rather than clotting, yet APS—like heparin-induced thrombocytopenia—paradoxically combines thrombocytopenia with arterial and venous thrombosis.\n\nReference · Harrison 22e, pp. 2837–2839 (Tables 369-1 and 369-2), p. 3444 (Table 438-2), and p. 3447. Hazzard 8e, p. 964, p. 1513 (Table 96-3), and pp. 1515–1516. Barbhaiya M et al., 2023 ACR/EULAR APS Classification Criteria, Arthritis Rheumatol 2023;75:1687.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intermittent palpitations.** These suggest an intermittent arrhythmia such as atrial fibrillation. Rhythm monitoring investigates a different embolic mechanism."
+          "body": ". Intermittent palpitations.** Episodic palpitations point toward paroxysmal atrial fibrillation and a cardioembolic stroke mechanism, prompting prolonged cardiac rhythm monitoring rather than an autoimmune thrombophilia workup."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Persistent thrombocytopenia.** A low count can accompany this prothrombotic autoimmune disorder. Confirm the count, assess other causes and interpret antibody results in the clinical context."
+          "body": ". Thrombocytopenia around 100 × 10⁶/mL over the past year.** Persistent mild-to-moderate thrombocytopenia (100 × 10⁹/L) falls squarely within the APS hematologic manifestation range (20 to 130 × 10⁹/L) and, paired with recurrent cryptogenic ischemic strokes, strongly supports testing for lupus anticoagulant, anticardiolipin, and anti-β2-glycoprotein I antibodies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intermittent fever.** This calls for evaluation for infection or inflammation, including endocarditis when clinically indicated. It is less specific for antiphospholipid syndrome."
+          "body": ". Intermittent fever for 6 months.** Prolonged fever with recurrent embolic strokes raises suspicion for infective endocarditis, occult malignancy, or systemic vasculitis rather than pointing specifically to APS."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Paternal myocardial infarction at 80.** A late-life coronary event in one parent supplies little evidence of an acquired autoimmune thrombophilia."
+          "body": ". Paternal myocardial infarction at age 80.** A late-life coronary event in one parent reflects common age-related atherosclerosis and provides no evidence of an acquired autoimmune thrombophilia or premature hereditary clotting disorder."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Antiphospholipid syndrome can produce arterial thrombosis despite a reduced platelet count.\n\n**With recurrent ischemic strokes and no obvious conventional cause, persistent unexplained thrombocytopenia around 100 × 10⁹/L should prompt consideration of antiphospholipid antibody testing.**\n"
+        "text": "Antiphospholipid syndrome (APS) is an acquired autoantibody-mediated thrombophilia driven by persistent lupus anticoagulant, IgG or IgM anticardiolipin, or IgG or IgM anti-β2-glycoprotein I antibodies that activate endothelial cells, monocytes, platelets, and complement. **Unexplained chronic thrombocytopenia alongside recurrent arterial or venous thrombosis is a classic clinical clue to APS, because antiphospholipid antibodies accelerate immune-mediated platelet destruction (occurring in roughly 30% of APS patients) while simultaneously provoking thrombosis.** Diagnosis requires persistent antibody positivity confirmed on repeat testing at least 12 weeks apart, and the 2023 classification criteria award 2 clinical points specifically for otherwise unexplained thrombocytopenia (lowest count 20 to 130 × 10⁹/L) alongside arterial thrombosis; once confirmed, thrombotic APS is treated with a vitamin K antagonist (warfarin) rather than a direct oral anticoagulant because direct oral anticoagulants raise arterial thrombosis risk.\n\nThis healthy, active 65-year-old man has suffered two ischemic strokes within 6 months without conventional vascular risk factors—a cryptogenic recurrent arterial thrombosis presentation in which acquired hypercoagulable states, especially antiphospholipid antibodies, warrant investigation. A persistent platelet count around 100 × 10⁶/mL (equivalent to 100 × 10⁹/L or 100,000/µL) over the past year directly pairs unexplained thrombocytopenia with recurrent cerebral ischemia, triggering APS testing.\n"
       },
       {
         "options": [
@@ -267945,7 +267945,7 @@
         ]
       },
       {
-        "text": "\nReference · Harrison 22e, p. 3444 (Table 438-2) and p. 3447. Hazzard 8e, pp. 964, 1513 (Table 96-3) and 1515–1516. ACR/EULAR 2023 APS classification criteria, Table 1."
+        "text": "\nTrap: clinicians instinctively link a low platelet count to hemorrhage rather than clotting, yet APS—like heparin-induced thrombocytopenia—paradoxically combines thrombocytopenia with arterial and venous thrombosis.\n\nReference · Harrison 22e, pp. 2837–2839 (Tables 369-1 and 369-2), p. 3444 (Table 438-2), and p. 3447. Hazzard 8e, p. 964, p. 1513 (Table 96-3), and pp. 1515–1516. Barbhaiya M et al., 2023 ACR/EULAR APS Classification Criteria, Arthritis Rheumatol 2023;75:1687."
       }
     ]
   },

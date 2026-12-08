@@ -9658,6 +9658,83 @@
     ]
   },
   {
+    "id": "ch96-study-3",
+    "chapter": "96",
+    "front": "What coagulation test abnormality commonly arises in hospitalized older adults with poor dietary intake?",
+    "back": "Dietary vitamin K deficiency causes an isolated prolonged PT with a normal aPTT (early deficiency depletes short-half-life factor VII first; severe/late deficiency can prolong both PT and aPTT). Hazzard 8e, pp. 1512–1513; Harrison 22e, p. 935.",
+    "questionIds": [
+      "mcq-b80e76fc9d76538fb9789ac7"
+    ],
+    "recallKeys": [],
+    "fromRecall": false,
+    "anchor": "p1512",
+    "page": 1512
+  },
+  {
+    "id": "ch96-study-8",
+    "chapter": "96",
+    "front": "When are first-line corticosteroids indicated in newly diagnosed primary ITP, and what initial regimens are used?",
+    "back": "For newly diagnosed (<3 months) primary ITP (isolated platelets <100 × 10⁹/L) with platelets <30 × 10⁹/L who are asymptomatic or have minor mucocutaneous bleeding: prednisone 0.5–2.0 mg/kg/day or dexamethasone 40 mg/day for 4 days. Monitor closely for hypertension, hyperglycemia, insomnia, depression, gastritis, myopathy, and osteoporosis; check HIV/HCV serologies, and reserve bone marrow biopsy for other unexplained cytopenias. Hazzard 8e, p. 1514.",
+    "questionIds": [],
+    "recallKeys": [],
+    "fromRecall": false,
+    "anchor": "p1514",
+    "page": 1514
+  },
+  {
+    "id": "ch96-study-10",
+    "chapter": "96",
+    "front": "What is the most common risk factor for a first VTE in older adults, and how do SSRIs differ from VTE risk factors?",
+    "back": "Recent hospitalization is the most common risk factor in a first VTE (other major acquired triggers: surgery/orthopedics, malignancy [4–7×, up to 20% of VTEs], nephrotic syndrome, APS, HIT, HRT [~3×], MPNs [JAK2 V617F → arterial, venous & splanchnic veins + hyperviscosity]). SSRIs (like escitalopram) impair platelet activation/aggregation (a bleeding risk), NOT a VTE risk factor. Hazzard 8e, pp. 1515–1516.",
+    "questionIds": [
+      "mcq-7990457bdd5558b7430bddd2",
+      "mcq-531c47b20663cad65778d880",
+      "mcq-c2f23765cb1304aaa9ce338c",
+      "mcq-22add5c67f16d2a1ee22a932"
+    ],
+    "recallKeys": [],
+    "fromRecall": false,
+    "anchor": "p1515",
+    "page": 1515
+  },
+  {
+    "id": "ch96-study-13",
+    "chapter": "96",
+    "front": "When is V/Q lung scanning useful for suspected PE, and how are its probability results interpreted?",
+    "back": "Use V/Q scanning when CTPA is contraindicated by severe renal insufficiency or contrast allergy (best paired with a normal chest radiograph and pretest probability): high clinical + high-probability V/Q = 96% PE; low + low = 4% PE; a normal perfusion scan essentially excludes PE (nondiagnostic scans are common in older adults). Hazzard 8e, p. 1519.",
+    "questionIds": [
+      "mcq-3a5fe1d3bc9cdf3e492d1d3b"
+    ],
+    "recallKeys": [],
+    "fromRecall": false,
+    "anchor": "p1519",
+    "page": 1519
+  },
+  {
+    "id": "ch96-study-15",
+    "chapter": "96",
+    "front": "How should HAS-BLED be used in older adults prescribed anticoagulants, and what modifiable bleeding risks should be addressed?",
+    "back": "Use HAS-BLED to target modifiable bleeding risks—NOT to withhold needed anticoagulation: stop unindicated antiplatelet agents, replace NSAIDs (acetaminophen or selective COX-2 inhibitor), control blood pressure (SBP ≤160 mm Hg), evaluate falls, consider PPI/H2RA for prior GI bleeding, and refer to a thrombosis clinic or switch to a DOAC for labile INR (TTR <60%). Note [sic]: HAS-BLED major bleed hemoglobin drop is >2 g/dL (book footnote prints >2 g/L). Hazzard 8e, pp. 1521–1522.",
+    "questionIds": [
+      "mcq-7919554f728bb3d43c7118a9"
+    ],
+    "recallKeys": [],
+    "fromRecall": false,
+    "anchor": "p1521",
+    "page": 1521
+  },
+  {
+    "id": "ch96-thrombolysis-duration",
+    "chapter": "96",
+    "front": "When is systemic thrombolysis warranted in acute PE, why is it limited at age >75, and how long is VTE anticoagulated?",
+    "back": "Systemic thrombolysis is reserved for acute PE with hemodynamic compromise (SBP <90 mm Hg or drop ≥40 mm Hg). Age >75 is a relative contraindication (PEITHO showed excess major bleeding and hemorrhagic stroke without mortality benefit in submassive PE; ATTRACT showed no overall PTS reduction and more bleeding with DVT CDT). Duration: 3 months for transient provoked VTE (surgery/trauma); consider extended therapy (>3 months, reassessed annually) for unprovoked VTE (~20% recurrence at 2 y, 30% at 8 y) or persistent risk factors. Hazzard 8e, pp. 1520–1521.",
+    "questionIds": [],
+    "recallKeys": [],
+    "fromRecall": false,
+    "anchor": "p1520",
+    "page": 1520
+  },
+  {
     "id": "ch42-study-recall-4",
     "chapter": "42",
     "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
@@ -12357,8 +12434,8 @@
   {
     "id": "ch0-study-10",
     "chapter": "law",
-    "front": "מיופה כוח מתמשך רוצה לתת תרומה של 150,000 ש\"ח בשם הממנה. מותר?",
-    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש\"ח (סעיף 32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (סעיף 32ו(ד)(6), סעיף 74א). לפי סעיף 74א הבקשה מוגשת לאפוטרופוס הכללי, הרשאי לאשרה; במקרים שהסעיף קובע היא מועברת להכרעת בית המשפט.",
+    "front": "מיופה כוח מתמשך רוצה לתת תרומה של 150,000 ש״ח בשם הממנה. מותר?",
+    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש״ח (סעיף 32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (סעיף 32ו(ד)(6), סעיף 74א). לפי סעיף 74א הבקשה מוגשת לאפוטרופוס הכללי, הרשאי לאשרה; במקרים שהסעיף קובע היא מועברת להכרעת בית המשפט.",
     "questionIds": [],
     "recallKeys": [
       "laws:10"
@@ -12400,7 +12477,7 @@
     "id": "ch0-study-13",
     "chapter": "law",
     "front": "מהי תוחלת החיים בלידה בישראל (2022) לנשים ולגברים?",
-    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ' 131).",
+    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ׳ 131).",
     "questionIds": [],
     "recallKeys": [
       "laws:13"
@@ -12414,7 +12491,7 @@
     "id": "ch0-study-14",
     "chapter": "law",
     "front": "מה דירוג ישראל עולמית בתוחלת חיים (2023), ואילו שתי מדינות מדגימות באיור דירוג גבוה יותר?",
-    "back": "מקום 29 מתוך 236 ברשימה, כ-82 שנים — בין המדינות שדורגו מעליה, לדוגמה, מונקו (מקום 1, 86) ויפן (מקום 4, 85) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ' 35).",
+    "back": "מקום 29 מתוך 236 ברשימה, כ-82 שנים — בין המדינות שדורגו מעליה, לדוגמה, מונקו (מקום 1, 86) ויפן (מקום 4, 85) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35).",
     "questionIds": [],
     "recallKeys": [
       "laws:14"
@@ -12428,7 +12505,7 @@
     "id": "ch0-study-15",
     "chapter": "law",
     "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024)?",
-    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ' 134).",
+    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ׳ 134).",
     "questionIds": [],
     "recallKeys": [
       "laws:15"
@@ -13561,195 +13638,91 @@
     "page": 146
   },
   {
-    "id": "ch96-study-1",
+    "id": "ch96-study-recall-1",
     "chapter": "96",
-    "front": "Which laboratory pattern suggests an intrinsic-pathway problem?",
-    "back": "A prolonged aPTT with normal PT. Consider heparin exposure, factor deficiency or a circulating inhibitor, then use the bleeding history to narrow the possibilities. (p1512–1513)",
+    "front": "How do isolated prolonged aPTT causes differ clinically, and what two coagulation-panel errors appear in the book?",
+    "back": "Isolated prolonged aPTT points to heparin (subcutaneous VTE prophylaxis is the #1 hospital cause), factor VIII, IX, XI, or XII deficiency, von Willebrand disease, lupus anticoagulant (causes thrombosis, not bleeding), or acquired hemophilia A (older adults, acute skin/muscle/GI bleeds, >20% mortality if delayed). Factor XI deficiency bleeds variably, often only after surgery. Book errors: PT tests factors VII, X, V, II, and fibrinogen (not factor IX, which is intrinsic/aPTT), and heparin prolongs the aPTT (or both at high levels), not isolated PT (p1512–1513).",
     "questionIds": [],
     "recallKeys": [
-      "96s:1"
+      "96s:recall-1"
     ],
     "fromRecall": true,
     "anchor": "p1512",
     "page": 1512
   },
   {
-    "id": "ch96-study-2",
+    "id": "ch96-study-recall-2",
     "chapter": "96",
-    "front": "Which factor deficiency has a variable bleeding history that often follows surgical procedures?",
-    "back": "Factor XI deficiency (hemophilia C) causes an isolated prolonged aPTT and a variable bleeding history, often following surgical procedures. (p1512–1513)",
+    "front": "How does time from drug initiation distinguish drug-induced thrombocytopenia mechanisms, and why is day-5 TMP–SMX thrombocytopenia not myelosuppression?",
+    "back": "<24 hours reflects preexisting allo/autoantibodies (e.g., GP IIb/IIIa inhibitors); 3–10 days reflects an immune-mediated anamnestic recall response (rapid clearance of platelets upon re-exposure, even if unrecorded); and >2 weeks reflects nonimmune myelosuppression or primary alloimmunization. Because platelets live 7–10 days, marrow suppression causes a gradual drop after >2 weeks rather than a precipitous isolated plunge by day 5 (p1513–1514).",
     "questionIds": [],
     "recallKeys": [
-      "96s:2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1512",
-    "page": 1512
-  },
-  {
-    "id": "ch96-study-3",
-    "chapter": "96",
-    "front": "What coagulation test abnormality can arise in hospitalized older adults with inadequate dietary intake?",
-    "back": "Dietary vitamin K deficiency can cause an isolated prolonged PT with a normal aPTT. (p1512–1513)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1512",
-    "page": 1512
-  },
-  {
-    "id": "ch96-study-4",
-    "chapter": "96",
-    "front": "Why can a lupus anticoagulant confound the interpretation of a prolonged aPTT?",
-    "back": "It prolongs a laboratory clotting time while clinically being associated with thrombosis. (p1512–1513)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1512",
-    "page": 1512
-  },
-  {
-    "id": "ch96-study-5",
-    "chapter": "96",
-    "front": "What warrants evaluating for acquired factor VIII inhibition?",
-    "back": "New spontaneous skin, muscle or GI bleeding in an older adult without a prior bleeding history, particularly with a prolonged aPTT. (p1512)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1512",
-    "page": 1512
-  },
-  {
-    "id": "ch96-study-6",
-    "chapter": "96",
-    "front": "How does drug-induced thrombocytopenia within hours differ from a fall several days later?",
-    "back": "Preexisting antibodies can produce a fall within 24 hours. An anamnestic immune response typically occurs at 3–10 days in Figure 96-3. (p1514)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1514",
-    "page": 1514
-  },
-  {
-    "id": "ch96-study-7",
-    "chapter": "96",
-    "front": "Which complication should be sought when platelets fall during heparin therapy?",
-    "back": "Arterial or venous thrombosis. Use the clinical 4T score and appropriate laboratory testing to assess HIT. (p1514–1515)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1514",
-    "page": 1514
-  },
-  {
-    "id": "ch96-study-8",
-    "chapter": "96",
-    "front": "When does the book discuss initial corticosteroids for primary ITP?",
-    "back": "For newly diagnosed primary ITP, platelets below 30 × 10⁹/L and no or minor mucocutaneous bleeding. Monitor glucose, blood pressure and other steroid toxicity. (p1514)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1514",
-    "page": 1514
-  },
-  {
-    "id": "ch96-study-9",
-    "chapter": "96",
-    "front": "What do recurrent strokes with thrombocytopenia suggest?",
-    "back": "Consider antiphospholipid syndrome. An initial positive antibody test should be repeated at least 12 weeks later to establish persistence. (p1513, p1516)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:9"
+      "96s:recall-2"
     ],
     "fromRecall": true,
     "anchor": "p1513",
     "page": 1513
   },
   {
-    "id": "ch96-study-10",
+    "id": "ch96-study-recall-3",
     "chapter": "96",
-    "front": "Which conditions in a thrombosis history imply an acquired hypercoagulable state?",
-    "back": "Examples include malignancy, nephrotic syndrome, antiphospholipid syndrome, HIT and myeloproliferative neoplasms. (p1515–1516)",
+    "front": "Why does thrombocytopenia accompany arterial or venous clotting in APS and HIT, and how is each confirmed and treated?",
+    "back": "In HIT, anti-PF4/heparin IgG activates platelets and drives venous (>arterial) clots typically 5–14 days after heparin; score with 4Ts, confirm with PF4 ELISA + serotonin release assay, stop all heparins/LMWH, and give a non-heparin anticoagulant. In APS, aPL antibodies activate endothelium/platelets while causing immune thrombocytopenia (~30%; 20–130 × 10⁹/L = 2 pts in 2023 ACR/EULAR); confirm persistent antibodies ≥12 weeks apart and treat thrombotic APS with warfarin (VKA) rather than DOACs (p1514–1516).",
     "questionIds": [],
     "recallKeys": [
-      "96s:10"
+      "96s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p1515",
-    "page": 1515
+    "anchor": "p1514",
+    "page": 1514
   },
   {
-    "id": "ch96-study-11",
+    "id": "ch96-study-recall-4",
     "chapter": "96",
-    "front": "How can age complicate D-dimer interpretation?",
-    "back": "Aging, acute inflammation, surgery and malignancy can elevate D-dimer without an acute VTE, reducing specificity. (p1517)",
+    "front": "What exact cutoff equality distinguishes the two-level Wells DVT and Wells PE scores, and how does age-adjusted D-dimer work now?",
+    "back": "Wells DVT is unlikely at <2 and likely at ≥2 (exact 2 = likely); Wells PE is unlikely at ≤4 and likely at >4 (exact 4 = unlikely; oxygen saturation is not scored). In outpatients aged ≥50 years, the age-adjusted D-dimer threshold is age × 10 µg/L (for 500 µg/L assays)—validated for PE and now prospectively validated for DVT in ADJUST-DVT (2026) with 0% 3-month failures (p1517–1519).",
     "questionIds": [],
     "recallKeys": [
-      "96s:11"
+      "96s:recall-4"
     ],
     "fromRecall": true,
     "anchor": "p1517",
     "page": 1517
   },
   {
-    "id": "ch96-study-12",
+    "id": "ch96-study-recall-5",
     "chapter": "96",
-    "front": "What age-adjusted D-dimer threshold does the book describe for suspected PE?",
-    "back": "Age in years × 10 µg/L in outpatients aged 50 or over when the assay uses a conventional cutoff of 500 µg/L, interpreted with clinical probability. (p1519)",
+    "front": "Which DOACs need a parenteral lead-in for acute VTE, what are the key renal/weight limits, and why should warfarin loading doses be avoided?",
+    "back": "Apixaban (10 mg BID × 7 d → 5 mg BID) and rivaroxaban (15 mg BID × 21 d → 20 mg daily with food; FDA ≥15 mL/min, watch <30) need no lead-in. Dabigatran (150 mg BID; requires CrCl >30 mL/min) and edoxaban (60 mg daily; 30 mg if CrCl 15–50, weight ≤60 kg, or potent P-gp inhibitor) follow 5–10 days of parenteral anticoagulation. For warfarin, overlap parenteral therapy ≥5 days and INR >2.0 ≥24 h, and avoid routine loading/bolus doses (FDA 2026; CHEST 2022)—resume at usual maintenance dose once hemostasis is secured (p1520).",
     "questionIds": [],
     "recallKeys": [
-      "96s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1519",
-    "page": 1519
-  },
-  {
-    "id": "ch96-study-13",
-    "chapter": "96",
-    "front": "When might V/Q scanning help evaluate suspected PE?",
-    "back": "When contrast allergy or severe renal insufficiency makes CTPA unsuitable. A normal chest radiograph makes the scan easier to interpret. (p1519)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1519",
-    "page": 1519
-  },
-  {
-    "id": "ch96-study-14",
-    "chapter": "96",
-    "front": "What overlap is required when warfarin starts for acute VTE?",
-    "back": "Continue parenteral anticoagulation for at least 5 days and until the INR has been above 2.0 for at least 24 hours. (p1520)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:14"
+      "96s:recall-5"
     ],
     "fromRecall": true,
     "anchor": "p1520",
     "page": 1520
   },
   {
-    "id": "ch96-study-15",
+    "id": "ch96-study-recall-6",
     "chapter": "96",
-    "front": "What medication changes may reduce bleeding during anticoagulation?",
-    "back": "Review the need for antiplatelet therapy and NSAIDs. Remove unnecessary antiplatelet treatment and consider an alternative analgesic where appropriate. (p1522)",
+    "front": "How is life-threatening bleeding reversed for each anticoagulant class after the December 22, 2025 Andexxa withdrawal?",
+    "back": "UFH (and partially LMWH) → protamine; warfarin → 4F-PCC for immediate reversal plus IV vitamin K (5–10 mg) for sustained effect; dabigatran → idarucizumab; rivaroxaban or apixaban → 4F-PCC in current clinical practice, because AstraZeneca ended U.S. commercial sales of Andexxa (andexanet alfa) on December 22, 2025 after ANNEXA-I showed excess thrombosis (14.6% vs 6.9%) and 30-day fatal thrombosis (2.5% vs 0.9%) (p1522).",
     "questionIds": [],
     "recallKeys": [
-      "96s:15"
+      "96s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1522",
+    "page": 1522
+  },
+  {
+    "id": "ch96-study-recall-7",
+    "chapter": "96",
+    "front": "What Padua Prediction Score threshold defines high VTE risk in medical inpatients, and which bleeding factors favor mechanical prophylaxis alone?",
+    "back": "A Padua total of ≥4 points marks high VTE risk (32-fold higher VTE incidence; 3 pts each for active cancer, prior VTE, immobility ≥3 d, thrombophilia; 2 pts for surgery/trauma ≤1 mo; 1 pt each for age ≥70, HF/resp failure, acute MI/stroke, acute infection/rheum, BMI ≥30 kg/m², hormones). Active peptic ulcer disease, platelets <50 × 10⁹/L, or age >85 may preclude drugs, favoring stand-alone intermittent pneumatic compression or graduated stockings (p1522).",
+    "questionIds": [],
+    "recallKeys": [
+      "96s:recall-7"
     ],
     "fromRecall": true,
     "anchor": "p1522",
