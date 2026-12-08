@@ -1,183 +1,274 @@
-Study summary of Chapter 13; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
 
-# Chapter 13 Study: Geriatrics Around the World
+# Geriatrics Around the World
 
-## Summary
+Rapid global aging is testing health systems everywhere, yet geriatric medicine remains a small and unevenly organized specialty. Two realities anchor this chapter: because geriatricians' backgrounds and training vary widely around the world, their skillsets and professional roles vary just as widely; and in most countries, there are still not enough geriatricians to serve vulnerable older adults. Understanding how demographic pressure, training pathways, clinical settings, standardized assessments, and national policies fit together lets a clinician compare systems without misreading denominators or mistaking a policy title for bedside access.
 
-**Why geriatrics looks different across countries**
-- Population aging is worldwide; in many less-developed countries it is occurring faster and within larger populations, demanding substantial social and health-system adjustment (p179).
-- Worldwide, the number of older persons has **tripled** over the past 50 years and is expected to more than triple again over the next 50 (p179).
-- Longer survival brings multimorbidity, functional deficits, cognitive problems and geriatric syndromes. A disease-by-disease, acute-hospital model does not adequately capture this complexity (p179-180).
-- Geriatric medicine grew from recognizing potentially reversible diagnoses and disability, using careful assessment and rehabilitation; its approach extends beyond institutions (p180).
-- Funding, professional leadership, resources and perceived need shape whether geriatrics is recognized and where it is available (p180).
+## Global population aging and the decline of the disease model
 
-**Read the international survey carefully**
-- The chapter surveys **63 countries** through national leaders; estimates may be inexact because definitions and health systems differ (p181).
-- Survey respondents were **42** high-income, **17** upper-middle-income and **4** lower-middle-income countries; no low-income country responded (p181).
-- Nearly **90%** reported formal training programs, but prerequisites, training length and certification differ substantially (p181).
-- Many countries give **1 to 4 years** of advanced geriatrics training after an internal medicine or family medicine residency, or combined internal medicine and geriatrics training lasting **4 to 5 years** after medical school (p181).
-- The survey table lists Israel with **2 years** of training after internal or family medicine (or a combined route), a standardized exam, 20 programs, 50 trainees per year and **over 100 geriatricians per 100,000** aged 65 or older (p184).
-- Specialist definitions and population denominators vary; a proposed workforce target based on consultative care cannot be directly applied to every service model (p181, p186).
-- The Royal College of Physicians figure cited is **2 geriatricians per 100,000 people aged 75 or older**, for a consultative model; Table 13-1 instead counts geriatricians per 100,000 aged 65 or older (p181).
-- Some countries also certify geriatric specialization for nurses, therapists and social workers; training the wider team matters (p181).
+### Increasing life expectancy, falling fertility and population projections
 
-**Care settings and system support**
-- Acute geriatric units, postacute wards, long-term care, outpatient services and home services occur in different combinations; access across the full continuum is uncommon (p180-181).
-- Hospital practice is most common, often concentrated in larger hospitals, cities and academic centers. General practitioners often provide medical care in long-term care (p186).
-- Standardized assessment, including interRAI, can compare populations, service use, outcomes and quality across settings and countries (p181).
-- Payment, eligibility assessments, policy mandates and national initiatives influence service development; the chapter gives country-specific examples rather than one transferable formula (p186-189).
-- In Israel, geriatricians can be paid by the Social Security System to assess people aged **90 or older** with functional impairment for eligibility for home services (p186).
-- The United Kingdom requires specialist geriatricians to take part in the care of all hip fracture patients; in Germany geriatricians are obligatory providers for hip fracture patients aged **70 or older** (p189).
-- Workforce shortages remain widespread despite efforts to expand training, service availability and interdisciplinary geriatric care (p181, p189).
+Global aging is driven by rising survival into very old age paired with falling birth rates. Worldwide, the number of older persons **tripled** over the past **50 years** and is projected to **more than triple again** over the next **50 years**. In industrialized countries, life-expectancy gains accumulated across the past century and in recent decades outpaced forecasts by international organizations such as the **United Nations (UN)**, expanding the share of people reaching the **eighth and ninth decades** of life. Global epidemiological data mirror this shift (Harrison 22e, p3844, p3876): global life expectancy rose from **58.8 years** in 1970 to **73.5 years** in 2019, when noncommunicable diseases accounted for **74%** of global deaths and **63%** of **disability-adjusted life years (DALYs)**, and roughly **1 in 6** people worldwide is projected to be **65 years or older** by 2050.
 
-### Comparing systems without losing the denominator
+Older adults are consistently the **fastest-growing** population segment, growing faster in developing than in developed countries. Most less-developed countries face a far more compressed adaptation timetable than developed nations experienced: aging is unfolding over a **much shorter time period** and across a **larger population**, demanding far-reaching economic and social adjustments while health systems simultaneously contend with **infectious diseases** and **maternal-child health**. <a href="?chapter=13#book-figure-13-1">Figure 13-1</a> displays global population historical estimates and projections in **millions of people aged 65 or older**—absolute counts, not population percentages or estimates of persons needing specialist care—split into ages **65–79** and **80 or older**:
 
-The Royal College of Physicians (RCP) estimate cited in the chapter was **2 geriatricians per 100,000 people aged 75 or older** for a consultative service. Table 13-1 reports a different denominator for national workforce estimates: people aged **65 or older**. Before comparing two figures, check both the age group and the work expected of the specialist. A consultant supporting many primary care physicians and a physician providing continuing care to nursing-home residents have different caseloads (p181, p183–186).
+- **Developed countries:** total aged 65+ rises from **171 million** in 2000 (**134 million** aged 65–79; **37 million** aged 80+) to **238 million** in 2020 (**173 million** + **65 million**) and a projected **327 million** in 2050 (**206 million** + **121 million**).
+- **Developing countries:** total aged 65+ rises from **249 million** in 2000 (**215 million** aged 65–79; **34 million** aged 80+) to **476 million** in 2020 (**396 million** + **80 million**) and a projected **1,175 million** in 2050 (**870 million** + **305 million**).
 
-> Current practice (not the book): Historically, the 2013 Royal College of Physicians report cited a British Geriatrics Society (BGS) minimum of one whole-time-equivalent consultant geriatrician per 50,000 total population (about one per 4,000 people older than 75), whereas Hazzard prints a different denominator on p181 ([RCP, Consultant physicians working with patients, fifth edition, 2013](https://web.archive.org/web/20230614210302id_/http://www.rcplondon.ac.uk/file/1578/download#page=131)). BGS subsequently changed the denominator and recommends **one full-time-equivalent consultant geriatrician per 500 people aged over 85** (2023 target, reaffirmed August 2026). Preserve the denominator distinction when comparing staffing figures. [BGS, Optimising the impact of geriatricians, August 2026, p. 5](https://www.bgs.org.uk/sites/default/files/content/attachment/2026-08-05/BGS%20Optimising%20the%20impact%20of%20geriatricians.pdf#page=5).
+Planning depends on both scale and internal age structure. Between 2000 and 2050, the **80-or-older** segment triples in developed countries and grows nearly ninefold in developing countries, and a projected **1,175 million** older adults creates vastly different training and service demands from the same percentage rise in a small nation—without implying that every older person is dependent or needs a geriatrician.
 
-A common assessment instrument can serve two purposes. At the bedside, compatible assessments can communicate the person's needs across home and residential care. At the system level, they can compare service use and quality across jurisdictions. The chapter describes New Zealand's use of interRAI in home and long-term care, and national leaders' reports of different entry routes into training, including specialist training after internal or family medicine and combined programs (p181–186, p189).
+Widespread declines in fertility compound longer survival by leaving **fewer working-age adults for each older person**. The chapter refers to this change as a "decreasing dependency ratio"; in standard demographic usage, putting working-age adults in the numerator gives the *potential support ratio* (which falls), whereas putting older adults in the numerator gives the *old-age dependency ratio* (which rises). State which group sits in the numerator before comparing ratios, and remember that neither ratio directly measures actual employment, family support quality, older adults' ability to work, or public substitution for unpaid care.
 
-### Read the population graph as counts, ages and projections
+### Why the acute disease model falls short for complex older adults
 
-Figure 13-1 divides the population aged 65 and older into ages 65–79 and 80 or older. The vertical quantity is millions of people, not percentage of a country's population or the number needing a particular service. In the countries classified as developed in the figure, the total increases from **171 million in 2000** to a projected **327 million in 2050**. The segment aged 65 to 79 increases from **134 million in 2000 to 206 million in 2050**, and the segment aged 80 or older increases from **37 million in 2000 to 121 million in 2050**. The total therefore gives only part of the planning problem: the mix of ages within the older population is changing as well (p179–180).
+Aging brings a progressive, exponential rise in chronic, degenerative, and progressive conditions—including **cardiovascular disease, cancer, chronic obstructive pulmonary disease (COPD), and dementia**—and their co-occurrence as **multimorbidity**. Traditional health systems built around **acute care hospitals** and **organ-based specialists** rely on a single-disease assumption: identify a causative pathology, treat or ameliorate it, and function and quality of life will return.
 
-In the developing-country group, the corresponding totals rise from **249 million** to a projected **1,175 million**. The 65–79 segment reaches 870 million and the 80-or-older segment 305 million in the 2050 bar. The figure's intermediate 2020 bars show **238 million** people aged 65 or older in developed countries compared with **476 million** in developing countries. These are the source's historical estimates and projections. A projected older population of this size implies very different training and service-capacity needs from the same percentage change in a small population. It does not imply that every older person is dependent or will need a geriatrician (p179–180).
+In complex older adults, concomitant illnesses interact to produce **functional deficits, cognitive deterioration, nutritional problems, and geriatric syndromes (delirium, falls, and incontinence)**, often compounded by **inadequate social support and financial resources**. A patient whose fracture is fixed surgically may still be unable to return home because of delirium, loss of mobility, and lack of meal assistance; tracking only the orthopedic diagnosis misses both the persisting disability and the practical work required to restore daily function. Both **universal-coverage** and **private-mechanism** health systems struggle with this complexity, and clinical and organizational responses across nurses, physicians, therapists, nursing homes, home care, and health systems remain **heterogeneous and non-standardized**.
 
-Falling fertility compounds the organizational challenge. The chapter describes fewer working-age adults for each older person, while a larger share of the population survives into very old age. State precisely which group is in the numerator before describing a dependency or support ratio. A ratio of potential workers to older adults falls under these circumstances, whereas a ratio of older adults to potential workers rises. Neither ratio measures the number actually employed, the quality of family support, the ability of older adults to work, or the extent to which publicly funded services substitute for unpaid help. These differences matter when comparing two systems facing similar demographic trends (p179).
+<a href="?chapter=13#p179">p179–180</a> · <a href="?chapter=13#book-figure-13-1">Figure 13-1</a>
 
-### Why a successful acute-care model does not by itself address disability
+## Emergence of geriatric medicine and standardized assessment
 
-In a disease-oriented system the usual sequence is to identify a pathology, deliver a treatment and infer that function will improve as the disease improves. That sequence can work for a single acute illness. It becomes incomplete when several conditions, cognitive impairment, poor nutrition and social constraints act together. A patient treated successfully for a fracture may still be unable to return home because of delirium, loss of mobility and the absence of someone to assist with meals. Recording the fracture outcome alone would miss both the remaining problem and the practical work required to solve it (p179–181).
+### Origins, care continuum models and uneven global adoption
 
-The emergence of geriatric medicine is linked to the observation that people considered chronically disabled could have unrecognized treatable disease and the potential to recover function through rehabilitation. The important distinction is between a place where older people are housed and a clinical service that actively reassesses reversible problems. A team can improve mobility, nutrition or continence while several chronic diagnoses persist. The outcome then needs to include what the patient can do, where they can live and what care is required. The approach can be applied on an acute ward, in postacute rehabilitation, long-term care or at home (p180–181).
+Geriatric medicine emerged in the **mid-twentieth century**—later than most organ- and procedure-oriented specialties—from the clinical observation that older adults living in **institutions** had a substantial prevalence of unrecognized diagnoses and functional impairments **resolvable through careful diagnostic review and rehabilitation**. That origin marks the boundary between housing older adults and actively reassessing reversible disability: a team can improve mobility, nutrition, or continence while multiple chronic conditions remain, so outcomes must track what the person can do, where they can live, and what care they need.
 
-Countries did not adopt this approach through a uniform pathway. Funding, physician leadership, other professional groups, available institutions and cultural expectations shape which older people are seen and at what point in their illness. Some systems concentrate geriatric care in an acute specialty service; others direct it toward rehabilitation after acute triage. In one country a geriatrician may act as an attending physician for residential-care patients, while in another they mainly advise a primary care doctor who continues to provide ongoing care. The same specialty title can therefore describe different workloads, clinical relationships and moments at which expertise is available (p180–181).
+This approach proved relevant to **all older people regardless of care setting**, because disease presentations and treatment responses may differ in very old versus middle-aged adults, and **social and physical context** shapes functional status and outcomes. Adoption has nonetheless remained **uneven across and within nations**, potentially influenced by specialty configuration, funding and financial incentives, lack of leadership, or perceived lack of need; in some developing nations, the discipline **may not exist at all**.
 
-### Ask what the international survey was designed to measure
+Where geriatrics is established, countries deploy specialists in very different service configurations across the care continuum:
 
-National leaders responded through an online survey on training, clinical practice and institutional support. The chapter includes **63 countries** and explicitly leaves research activity outside its scope. Coverage differed markedly by income category. Under the classification used for the survey, **42 of 59** high-income countries, **17 of 55** upper-middle-income countries and **4 of 44** lower-middle-income countries were represented. There were no respondents among **28** low-income countries. A finding reported as a percentage of respondents therefore describes these reporting countries, not the same percentage of the global older population. Nor does a missing response establish that geriatrics is absent (p181).
+- **Acute geriatric units:** supervised by geriatricians and admitting acutely ill older adults directly from the emergency department or community.
+- **Post-acute units:** receiving patients transferred after acute triage, either on a separate subacute ward inside an acute hospital or co-located within a long-term care facility.
+- **Outside hospitals:** serving as the **primary physician workforce in long-term care**, or acting mainly as **consulting specialists** for patients referred by primary care practitioners (who may or may not hold special geriatrics training).
 
-A national leader can report the existence of a program without providing a comprehensive count of every training site or clinician in practice. Definitions, data sources and service organization differ; some cells are estimates, ranges or unavailable. A national “yes” about home care could mean a broadly distributed service or a program concentrated in one region. Conversely, absence of formal specialty recognition does not exclude local efforts to teach geriatric skills. Read the survey as a comparative description of how care is organized at the time reported. To judge access, coverage or quality would require additional information on the people served and the resources where they live (p181–186).
+Because one specialty title covers very different clinical relationships, workloads, and moments of involvement, a **shortage of geriatricians** is perceived in most jurisdictions, and availability of a geriatrician to consult across the **entire care spectrum** is probably **relatively rare**.
 
-### Training, examination and workforce are different dimensions
+### Cross-setting and cross-national comparison with standardized assessment
 
-Figure 13-2A asks whether qualification requires a defined period in a certified program; nearly nine in ten respondents said yes. Panel B divides the routes into training after internal or family medicine, combined programs beginning after medical school, no current training and other arrangements. The “other” category includes programs of differing duration and systems in transition. Panel C asks a separate question about a standardized qualifying examination; only about three-fifths reported one. A requirement for supervised training does not imply an additional standardized exam, and an exam does not tell the reader how many people enter the training pathway or where they later practice (p181–182).
+Consistent standardized assessments enable meaningful comparisons across like services in different countries and across care settings within a country. In the **interRAI** suite, **two influential multination European research projects** in home care and long-term care identified differences in **service use, clinical outcomes, medication use, and quality issues** that informed national policies. Large databases—in some cases holding **millions of assessments**—allow benchmarking across organizations, jurisdictions, and nations, provided analysts compare baseline case mix before attributing outcome differences to care quality (a facility serving more complex residents may otherwise appear less effective).
 
-Table 13-1 has separate columns for whether certified training is required, the entry route, a standard examination, number of programs, disciplines with other certification, training output and number of geriatricians per 100,000 people aged 65 or older. Do not substitute one column for another. A large national training program can operate across multiple sites. A country with many positions can report one centrally organized program. An entry referring to people at all levels of training cannot be assumed to count graduates in a single year. The table itself sometimes records this qualification in a cell that might otherwise look like an annual number (p183–186).
+Implementation ranges from a single nursing home to provincial and national systems: **New Zealand** adopted interRAI Home Care and Long-Term Care nationally (p181, p189), while **Belgium** and **Ontario, Canada** adopted multiple compatible instruments from the suite. Using compatible instruments across settings delivers two distinct advantages: a **clinical benefit** (cross-setting continuity of care so the receiving team sees what changed in function, cognition, and support) and a **policy benefit** (comparing caseloads across settings), keeping in mind that a family's immediate care plan and a health ministry's system comparison require different outputs from the shared vocabulary.
 
-Several comparisons make the distinctions concrete. Australia reported one program with **250 positions at multiple sites**, three years of advanced training after internal medicine and no standard qualifying examination in the relevant column. Cuba also reported a single multisite program, but with a combined medicine and geriatrics route and an examination. Finland reported **5 years after medical school**, while Germany reported **18 months** after several possible prior specialties. Japan reported two to three years after internal medicine and other specialties and **273 programs**. These are examples of how respondents defined training; the program count cannot be interpreted as a direct measure of national expertise or of the intensity of a trainee's clinical experience (p183–184).
+<a href="?chapter=13#p180">p180–181</a>
 
-The historical Israel row is particularly instructive because the book also describes a role in assessing functional eligibility. The table lists **2 years** after internal or family medicine or a combined internal medicine and geriatrics route, a standardized exam, **20** programs, **50** trainees per year in the reported output column, and **over 100 per 100,000 aged 65 or older**. The U.S. row instead reports **1 year** following internal or family medicine, an exam, **158** programs, **262** trained annually and **14 per 100,000 aged 65 or older**. The United Kingdom row gives a combined route and a single program in its program-count column, with **750** in the training-output column. These are the chapter's survey values rather than present-day credentialing requirements. Distinct training structures, reporting conventions and workforce roles limit direct comparison (p184, p186).
+## International survey: training, certification and workforce
 
-> Current practice (not the book): Israel’s State Comptroller reports 1.05 geriatricians per 1,000 people aged at least 75 in 2024, compared with 1.07 in 2020. The printed international comparison uses people aged at least 65 as its denominator. [Israel State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10588-3.aspx).
+### Survey design, income coverage and limitations
 
-The table captures interdisciplinary differences too. The Netherlands row lists a combined route including internal medicine, psychiatry and neurology and names nursing, physical therapy, occupational therapy and social work among disciplines with certification. The U.S. response also lists pharmacy, psychology and psychiatry. Another country may not report formal certification for those professions but still have a multidisciplinary clinical team. Professional qualification, availability of trained staff and how those staff cooperate in care are three different questions. A workforce planning answer limited to counting specialist physicians leaves much of the rehabilitation and care-coordination work unmeasured (p181, p185–186).
+To map postgraduate training and practice worldwide, the chapter reports an online survey of national leaders across **63 countries** covering **training and certification, clinical practice, and institutional support**, while explicitly **excluding aging research programs**. Coverage was heavily skewed across the 2019 **World Bank income groups**:
 
-### Interpret the workforce ratio in relation to the specialist's work
+- **High income:** **42 of 59** countries
+- **Upper-middle income:** **17 of 55** countries
+- **Lower-middle income:** **4 of 44** countries
+- **Low income:** **0 of 28** countries (no respondents)
 
-The U.K. Royal College of Physicians estimate in the chapter concerns a *consultative model* and uses the denominator aged **75 or older**. The table reports population aged **65 or older**. Even if both used exactly the same definition of a certified physician, the rates would differ because the populations are different sizes. An annual count of people entering the field is yet another quantity; it cannot simply replace a count of currently practicing specialists. Before inferring shortage or adequacy, ask which clinicians are counted, the age band, the year and whether the service expects consultation, primary medical responsibility, certification of eligibility or some combination (p181, p183–186).
+A few mainly very small countries were unclassified. Because **zero low-income countries** participated, every reported percentage describes **responding countries**, not the same proportion of the global older population. Responses are national leaders' best estimates and are likely inexact given wide differences in health-system structure and specialty definitions; missing countries reflect inability to identify a national leader rather than proven absence of geriatrics, and a national "yes" does not measure regional access or quality.
 
-The distribution of clinicians matters after the national ratio is known. In the surveyed countries geriatricians were often based in larger hospitals, university centers and cities. A person in a remote community or a small residential facility might not encounter one even in a country reporting a relatively large specialty workforce. If specialists support other clinicians through consultation or training, some patients benefit without a direct specialist visit. If specialists retain primary responsibility, the number of people each can follow may be smaller. These differences explain why the authors describe a widespread perception of shortage while declining to apply a single international staffing target (p180–181, p186).
+### Training routes, examinations and interdisciplinary certification
 
-### Compare sites of practice without turning them into coverage percentages
+<a href="?chapter=13#book-figure-13-2">Figure 13-2</a> separates three distinct dimensions of physician qualification across the **63** respondents (pp181–182):
 
-Figure 13-3A permits multiple answers. Hospital practice has the longest bar, followed by outpatient practice; residential care, home services, rehabilitation and hospice or palliative care appear in many responses. The home-service and rehabilitation bars each exceed one-half of respondents. A country's selection of “home” could include a home visit or coordination of home services. It is not the percentage of older adults receiving a visit, the fraction of a geriatrician's time spent outside hospital or the proportion of homes in the country with access. The bars cannot be added to construct a distribution of specialist working hours (p186–187).
+- **Certified training required (<a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, panel A):** **nearly 90%** (**about 87%**, or **55 of 63** in <a href="?chapter=13#book-table-13-1">Table 13-1</a>) require a defined period in a certified training program, whereas **about 13%** (**8 of 63**) do not.
+- **Training pathways (<a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, panel B; multiple selections allowed):** **other** arrangements account for **about 52%** (programs starting or transitioning, tracks longer than 2 years, or **18 months** after internal medicine), **combined after medical school with internal medicine (IM) or family medicine (FM)** for **about 30%**, **2 years after IM or FM** for **about 25%**, **1 year after IM or FM** for **about 8% to 9%**, and **no training currently** for **about 5%**. Typical routes span **1 to 4 years** of advanced training after IM or FM residency, or **4 to 5 years** of combined IM and geriatrics after medical school, while some emerging countries largely **import trained geriatric professionals**.
+- **Standardized certification examination (<a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, panel C):** only **about three-fifths** (**about 62%**) require passing a standardized qualifying exam, whereas **about 38%** do not. Supervised training therefore does not guarantee a national examination, and neither indicates trainee volume or where graduates practice.
 
-Panel B asks about designated hospital beds, whereas panel C asks about formally established collaborative teams. A ward with dedicated beds gives a geriatric team direct responsibility for a defined group. An orthogeriatric collaboration can reach people admitted under orthopedics at the moment they need surgery and rehabilitation. The chapter also describes collaborative involvement in cancer, trauma and emergency services; “other” includes surgery, neurology, stroke care and palliative care among several possibilities. A positive answer in one panel does not establish that the other arrangement exists. A patient can receive specialty input without transfer to a geriatric ward (p186–187).
+<a href="?chapter=13#book-table-13-1">Table 13-1</a> records separate columns for certified training, entry route, standardized exam, program count, other certified disciplines, training output, and geriatricians per **100,000 persons aged 65 or older** (pp183–186). Never equate these columns across countries: a **single national multisite program** can hold hundreds of trainees, and several cells report **trainees across all years or levels** rather than annual graduates. Key national examples illustrate the spread:
 
-Figure 13-4A describes ambulatory services. General geriatrics is most frequently reported, followed by dementia and falls, balance or mobility clinics; incontinence clinics are less commonly reported. The category “other” includes services organized around frailty, multiple medicines, cancer, osteoporosis, perioperative assessment or movement disorders. Each clinic can concentrate expertise on a problem while primary care continues to manage other conditions. A condition-specific clinic is not by itself a substitute for following frailty, cognition, function, medicines and home support together. The relevant question is how findings return to the patient's ongoing clinicians and how recommendations can be implemented (p186, p188).
+- **Single multisite national programs:** **Australia** (**3 years** after IM, no exam, **1 program** with **250 positions** across multiple sites, output **250 all years**, **24** per 100,000 aged 65+); **Cuba** (combined IM/geriatrics, exam, **1 multisite program**, output **more than 270**, **24** per 100,000); **France** (combined geriatrics with IM and other specialties, no exam, **1 national multisite program**, output **200 geriatric residents and about 500 geriatric specialists**, **32** per 100,000); **United Kingdom** (combined IM/geriatrics—with many clinicians outside formal certified programs—exam, **1** program in the program-count column, **750** in the output column, **11** per 100,000).
+- **Decentralized or multi-program tracks:** **Canada** (**2 years** after IM or a **1- to 2-year "care of the elderly" [COE]** certificate for FM, exam, **11** programs, output **28–29** geriatrics plus **16–24** COE, **5** per 100,000); **Finland** (**5 years** after medical school, exam, **5** programs, **50** per year, **2.5** per 100,000); **Germany** (**18 months** after IM, FM, neurology, or psychiatry, exam, **more than 200** programs—any hospital with a qualified geriatrics department—**100–150** per year, **8** per 100,000); **Italy** (**4 years** including residency, exam, **36** programs, **160** per year, **60** per 100,000); **Japan** (**2 to 3 years** after IM and other specialties, exam, **273** programs, **60** per year, **5** per 100,000); **Netherlands** (**3 years** combined IM, geriatrics, psychiatry, and neurology, exam, **50–100** programs, **38** per year, **10** per 100,000). Israel's training and workforce row is covered in the Israeli context section below.
 
-### Assessment, payment and eligibility influence which services reach patients
+Capacity also depends on interdisciplinary clinicians. Some countries offer formal non-physician geriatric certification—most commonly for **nurses**, followed by **physical therapists (PT)**, **occupational therapists (OT)**, and **social workers (SW)**—with individual entries in <a href="?chapter=13#book-table-13-1">Table 13-1</a> also listing **paramedics** (United Kingdom), **psychiatry** (Canada, South Africa), and gerontology certificates or master's degrees (Brazil, Costa Rica, El Salvador). Absence of formal certification does not mean multidisciplinary teams are absent: formal credentialing, staff availability, and clinical teamwork are three separate dimensions.
 
-Comparable assessment instruments can serve different levels of decision-making. At the bedside or on transfer, compatible descriptions of function, cognition and support can help the next team understand what has changed. At a regional or national level, aggregating assessments can identify differences in case mix, service use, medication or quality. The chapter describes multinational European home- and long-term-care projects and use of large interRAI databases. Before attributing a difference in outcomes to the service itself, check whether the groups being compared have similar baseline needs. A facility taking more complex residents may otherwise appear less effective simply because of who it serves (p181).
+### Workforce density, denominators and geographic distribution
 
-The chapter reports implementation at different levels, from a single organization to province-wide or national use. New Zealand used home-care and long-term-care interRAI instruments; Belgium and Ontario also adopted multiple compatible instruments. Using a common vocabulary across settings can support individual continuity and comparison of caseloads, but the two uses require different outputs. A family needs a feasible plan for tonight, whereas a health ministry needs comparable information across many households. Taiwan's reported ICOPE (Integrated Care for Older People) screening approach is another example of structured assessment; a screening result and a detailed plan to deliver support are distinct steps (p181, p189).
+Across <a href="?chapter=13#book-table-13-1">Table 13-1</a>, reported density per **100,000 persons aged 65 or older** spans more than two orders of magnitude: **fewer than 1** in **14 countries** (including Armenia, Belarus, Brazil, Chile, Croatia, Estonia, Greece, Guatemala, India, Indonesia, Korea, Serbia, South Africa, and Thailand), **5** in Canada and Japan, **8** in Germany, **10** in the Netherlands and New Zealand, **11** in the United Kingdom, **24** in Australia and Cuba, **32** in France, **60** in Italy, and **more than 100** in **4 countries** (**Argentina, Belgium, Israel, and Portugal**) (pp183–186).
 
-> Current practice (not the book): World Health Organization (WHO) second-edition ICOPE pathway begins with basic assessment, proceeds to in-depth assessment and a personalized plan, then implementation and monitoring. Screen cognition, locomotion, vitality, vision, hearing and psychological capacity, as well as continence, social support and caregiver needs. For locomotion, inability to complete five chair rises within 14 seconds prompts further assessment. [WHO ICOPE handbook, 2024 second edition, posted 2025](https://www.who.int/publications/i/item/9789240103726).
+The chapter cites a **Royal College of Physicians (RCP)** proposed staffing criterion of **2 geriatricians per 100,000 persons aged 75 or older** for a **consultative** (not primary-care) model (p181, p186). That target cannot be compared directly with <a href="?chapter=13#book-table-13-1">Table 13-1</a> because both the **age denominator** (**75 or older** versus **65 or older**) and the **clinical role** differ (a consultant advising many primary clinicians carries a very different caseload from a physician managing nursing-home residents directly), and annual trainee output cannot replace a count of practicing specialists. Source and current-practice clarification: the underlying 2013 RCP report actually cited a **British Geriatrics Society (BGS)** minimum of **1 whole-time-equivalent (WTE) consultant geriatrician per 50,000 total population** (about **1 per 4,000 people older than 75**, or **25 per 100,000 aged >75**), rather than the denominator printed on p181 ([RCP, Consultant physicians working with patients, fifth edition, 2013](https://web.archive.org/web/20230614210302id_/http://www.rcplondon.ac.uk/file/1578/download#page=131)); BGS has since shifted its benchmark to **1 full-time-equivalent (FTE) consultant geriatrician per 500 people aged over 85** (2023 target, reaffirmed August 2026; [BGS, Optimising the impact of geriatricians, August 2026, p. 5](https://www.bgs.org.uk/sites/default/files/content/attachment/2026-08-05/BGS%20Optimising%20the%20impact%20of%20geriatricians.pdf#page=5)).
 
-Figure 13-4B asks how physicians are paid. Almost every respondent reported *some* salaried geriatricians, and approximately half also reported fees for individual services. The categories coexist. Salaries may come from government, hospitals or other institutions; fees can come from insurance or private patients. Panel C asks whether specialist assessment is ever required for access to a service or benefit, and somewhat fewer than half reported yes. A specialist performing an eligibility assessment is carrying out a different task from providing continuing treatment or rehabilitation. Payment for assessment can support that role without guaranteeing access to the eventual service (p186, p188).
+Even when denominator and service model are aligned, national ratios conceal **geographic maldistribution**: across surveyed countries, geriatricians concentrate in **larger hospitals, academic centers, and cities**, with wide within-country variation that leaves rural communities and smaller care facilities underserved even in nations with relatively high overall ratios (p180, p186).
 
-### Read country examples as different solutions to a common problem
+<a href="?chapter=13#p181">p181–186</a> · <a href="?chapter=13#book-figure-13-2">Figure 13-2</a> · <a href="?chapter=13#book-table-13-1">Table 13-1</a>
 
-The book's health-policy examples reflect the period of the survey. Israel described geriatric assessment for a social-security home-service benefit in people aged **90 or older** with functional impairment. The United Kingdom described specialist participation in hip-fracture care, and Germany required geriatric involvement for hip-fracture patients aged **70 or older**. Japan offered incentives for comprehensive geriatric assessment on hospital admission and for review and reduction of polypharmacy. These are mechanisms for directing expertise toward an identified decision or patient group. They are not interchangeable age thresholds for referral in other systems (p186, p189).
+## Geriatrics practice settings and clinical collaboration
 
-Other examples concern where the specialist works. Malta emphasized postacute rehabilitation and assessment for transfer from the acute service. Norway expected geriatricians in larger acute hospitals. France reported nursing-home medical care delivered by general physicians with specific geriatric training. Turkey used an obligatory service requirement aimed at geographic areas with unmet need. Australia reported efforts to reach Indigenous older people and those in correctional settings. In each case, ask what barrier the policy addresses: expertise in acute illness, access after a hospital stay, competence of the long-term-care workforce, or distribution of clinicians beyond usual referral centers (p189).
+### Sites of practice and long-term care staffing
 
-National organization also differs outside hospitals. The chapter describes a coordinated home-care system across health and social-security sectors in Panama, community-oriented reform in Ireland, a regional population-health approach in Singapore and a national institute developing an aging plan in Mexico. Some respondents described laws, others an assessment program or changes still in development. A law, a funding mechanism, an allocated team and demonstrated patient access represent successive but distinct achievements. Read the examples against the chapter's central clinical concern: whether an older person with several illnesses and a functional problem can obtain coordinated assessment and care when and where it is needed (p186–189).
+<a href="?chapter=13#book-figure-13-3">Figure 13-3</a> (panel A) reports where geriatricians practice across the **63** countries, allowing multiple selections per respondent:
 
-## Exam traps
+- **Hospital:** **about 97%** (most common)
+- **Outpatient clinics:** **about 87%**
+- **Long-term care:** **about 81%**
+- **Home services** (home visits or home care coordination): **about 68%** ("over half" in text)
+- **Post-acute and rehabilitation:** **about 62%** ("over half" in text; more often in acute hospitals than in long-term care)
+- **Hospice and palliative care:** **about 59%**
+- **Other settings:** **about 21%** (public health, regional variability in practice sites, emergency room, mobile teams, and life care communities)
 
-- The 1,175 in the 2050 developing-country bar is millions of people aged 65 or older. It is a projection, not a percentage or an estimate of persons needing specialist care (p180).
-- Nearly 90% of survey respondents reported defined training. The separate standardized-exam bar is closer to three-fifths (p181–182).
-- A multisite national training program, an individual training position and an annual graduate are not equivalent units in Table 13-1 (p183–186).
-- Settings and payment methods could have multiple responses. A country's hospital, home-care and salary entries do not describe three mutually exclusive groups of patients (p186–188).
-- A country's reported training program does not establish how many trained specialists are available outside academic centers (p181, p186).
-- A workforce figure for people aged 75 or older cannot be compared directly with a table using people aged 65 or older (p181, p183).
-- The international survey describes respondents at the time of the chapter. Low-income countries were not represented (p181).
+Because multiple selections were permitted, these bars show the **percentage of responding countries** reporting each setting—not the proportion of older adults with access, not national coverage, and not a mutually exclusive breakdown of specialist working hours. In many countries, the medical aspects of **long-term care** are managed primarily by **general practitioners (GPs)** rather than geriatricians.
 
-## Past exam questions
+### Hospital wards, collaborative specialty teams and outpatient clinics
 
-No past exam questions are mapped to this chapter in the 2020–2026 reference list.
+Inside hospitals, geriatricians **usually work on dedicated geriatrics wards** (<a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, panel B), which give the geriatric team direct responsibility for a defined inpatient cohort. Alongside or instead of dedicated wards, formally established collaborative teams reach older adults admitted under other services (<a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, panel C; multiple selections allowed):
 
-## Recall drill
+- **Orthopedics:** **about 63%** (most common named specialty collaboration)
+- **Other services:** **about 62%** (general and specialty surgery, neurology, stroke, dermatology, psychiatry, rehabilitation, palliative care, COVID-19, and **comprehensive geriatric assessment [CGA]** screening for patients aged **75 or older**)
+- **Emergency:** **about 38%**
+- **Cancer (oncology):** **about 35%**
+- **Trauma:** **about 31%**
+- **None:** **about 3% to 4%**
 
-**1. Why do some less-developed countries face a compressed timetable for adapting to population aging?**
+Reporting dedicated beds does not establish that collaborative teams exist, and vice versa; older patients can receive geriatric specialty input without ward transfer.
 
-<details><summary>Answer</summary>Their older populations are growing rapidly and in large absolute numbers, while health and social systems also face other priorities. (p179)</details>
+In outpatient care (<a href="?chapter=13#book-figure-13-4">Figure 13-4</a>, panel A; multiple selections allowed), **general geriatrics** clinics lead (**about 87%**), followed by **dementia** (**about 69%**), **falls, balance, and mobility** (**about 55%**), and **incontinence** (**about 29%**), with **other** specialized clinics (**about 28%**) addressing frailty, polypharmacy, oncogeriatrics, geropsychiatry, osteoporosis, preoperation, movement disorders, and day hospitals, and **none** in **about 5%**. Syndrome-specific clinics concentrate expertise while primary care continues broader management, so their real-world impact depends on returning actionable plans to ongoing primary clinicians rather than fragmenting care of frailty, cognition, medications, and home support.
 
-**2. How does falling fertility interact with longer survival?**
+<a href="?chapter=13#p186">p186–188</a> · <a href="?chapter=13#book-figure-13-3">Figure 13-3</a> · <a href="?chapter=13#book-figure-13-4">Figure 13-4</a>
 
-<details><summary>Answer</summary>There are fewer working-age adults relative to older people who may need support. Wealth and service arrangements affect what that means in practice. (p179)</details>
+## Payment, eligibility and national policy initiatives
 
-**3. Why can treatment of each named disease leave disability unaddressed?**
+### Remuneration and eligibility assessments
 
-<details><summary>Answer</summary>Multimorbidity, cognitive problems, environment and functional limitations interact. Treating one pathology may not restore daily function. (p179–180)</details>
+Physician payment models frequently coexist within the same country (<a href="?chapter=13#book-figure-13-4">Figure 13-4</a>, panel B; multiple selections allowed): **almost all** responding nations (**about 98%**) report **salaried** geriatricians paid by governments, hospitals, or institutions, and **about half** (**about 53%**) also report **fee-for-service** remuneration from health insurance or private payers.
 
-**4. Which historical observation helped establish geriatric medicine?**
+In **somewhat less than half** of countries (**about 45%** yes versus **about 55%** no; <a href="?chapter=13#book-figure-13-4">Figure 13-4</a>, panel C), a geriatrician assessment is sometimes required to establish **eligibility for paid services** (such as long-term care or home care) or other benefits. Eligibility gatekeeping is distinct from delivering continuing treatment or rehabilitation, and paying for the assessment does not by itself guarantee timely access to the downstream service.
 
-<details><summary>Answer</summary>Some people regarded as chronically disabled had treatable illnesses or function that improved with assessment and rehabilitation. (p180)</details>
+### Country-specific policies and coordinated-care initiatives
 
-**5. How were the international data collected?**
+Rather than offering a single transferable template, the chapter illustrates how nations deploy mandates, financial incentives, workforce rules, structured assessment tools, and aging laws to tackle local bottlenecks:
 
-<details><summary>Answer</summary>National leaders reported on training, practice and support in <strong>63 countries</strong>. Definitions and availability of information varied. (p181)</details>
+- **Clinical mandates and payment incentives:** the **United Kingdom** has a **National Health Service (NHS)** framework for aging services and **requires specialist geriatricians to participate in the care of all hip fracture patients**; **Germany** makes geriatricians **obligatory providers** for **hip fracture patients aged 70 or older**; and **Japan** provides financial incentives for **CGA on hospital admission** and for **evaluating and deprescribing polypharmacy** (Israel's age-90+ home-service eligibility assessment is detailed under Israeli context below). These age thresholds and incentives target specific system gaps and are not interchangeable universal referral cutoffs.
+- **Workforce deployment and care-setting models:** **Australia's Royal Commission** requested an **increased role for geriatricians in long-term care**, alongside efforts to expand access for **indigenous older people** and those in **correctional settings**; **Norway** expects **all large acute care hospitals** to have geriatricians; **Malta** concentrates geriatricians mostly outside acute care in specialized **post-acute and rehabilitation settings**, assessing acute-care patients for transfer eligibility; **Turkey** is expanding specialist numbers with an **obligatory service requirement** in areas of **unmet need**; **France** provides nursing-home medical care via **general physicians with specific training in geriatrics**; and **North Macedonia** is organizing a geriatrics specialty.
+- **Structured assessment rollouts and coordinated-care reforms:** alongside New Zealand's national interRAI program, **Belgium** is preparing to implement **bel-RAI** and offers comprehensive assessment through **day clinics**, and **Taiwan** uses **Integrated Care for Older People (ICOPE)** screening for older adults—in current practice, the **World Health Organization (WHO)** second-edition ICOPE pathway begins with basic screening of cognition, locomotion (where inability to complete **5 chair rises within 14 seconds** prompts further assessment), vitality, vision, hearing, psychological capacity, continence, social support, and caregiver needs, followed by in-depth assessment, a personalized plan, implementation, and monitoring ([WHO ICOPE handbook, 2024 second edition, posted 2025](https://www.who.int/publications/i/item/9789240103726)). Broader national initiatives include **Thailand's** national aging agenda and **Association of Southeast Asian Nations (ASEAN) Center on Active Aging and Innovation**; **Singapore's four Regional Healthcare Systems** with a **population health focus**; **China's** expansion of hospital geriatrics toward **geriatric wards more widely**; **Ireland's Sláintecare** shift toward community care; **Panama's** home care coordinated between **Health and Social Security Systems**; **Nicaragua's *Todos con Vos*** program for persons **aged 60 or older** and Social Security/Public Health partnership for retired people offering health care, rehabilitation, and other services; **Peru's dementia** laws and **Costa Rica's integrated-care** laws; **Mexico's National Institute of Geriatrics** action plan with the Ministry of Health promoting nationwide **Departments of Geriatrics**; **Serbia's** national older-adult health program; and **Luxembourg's** national plan under development.
 
-**6. Which income group was missing from the survey?**
+Across these examples, passing a law, creating a funding mechanism, allocating a team, and achieving demonstrated patient access are successive but distinct milestones. Overall, geriatrics remains a **small field almost everywhere**—more developed in high-income than developing nations—yet training and availability are expanding in several countries, geriatricians are increasingly built into eligibility standards or clinical oversight, and a dedicated international community continues working to improve older-adult care.
 
-<details><summary>Answer</summary>No low-income countries responded (0 of 28). Generalizing findings to low-income health systems therefore requires care. (p181)</details>
+<a href="?chapter=13#p186">p186, p188–189</a> · <a href="?chapter=13#book-figure-13-4">Figure 13-4</a>
 
-**7. What does the nearly 90% figure describe?**
+## Key numbers
 
-<details><summary>Answer</summary>The fraction of responding countries reporting formal geriatric training programs. It is not the fraction of older adults with access to a geriatrician. (p181)</details>
+**Global demographics and projections**
 
-**8. What varies even when two countries both certify geriatricians?**
+- Older persons worldwide **tripled** over the past **50 years** and are projected to **more than triple again** over the next **50 years** (p179).
+- Developed countries aged 65+ (<a href="?chapter=13#book-figure-13-1">Figure 13-1</a>): **171 million** in 2000 (**134 million** aged 65–79; **37 million** aged 80+) to **238 million** in 2020 (**173 + 65**) and projected **327 million** in 2050 (**206 + 121**) (p180).
+- Developing countries aged 65+ (<a href="?chapter=13#book-figure-13-1">Figure 13-1</a>): **249 million** in 2000 (**215 million** aged 65–79; **34 million** aged 80+) to **476 million** in 2020 (**396 + 80**) and projected **1,175 million** in 2050 (**870 + 305**) (p180).
+- Global context: life expectancy rose from **58.8 years** (1970) to **73.5 years** (2019); noncommunicable diseases accounted for **74%** of global deaths and **63%** of DALYs in 2019; **1 in 6** people worldwide projected aged **65+** by 2050 (Harrison 22e, p3844, p3876).
 
-<details><summary>Answer</summary>Entry after medical school or another specialty, training duration and the use of a standardized examination may differ. (p181–186)</details>
+**International survey coverage, training and workforce**
 
-**9. What denominator and model underlie the Royal College workforce estimate?**
+- Survey sample: **63 countries** — **42 of 59** high-income (World Bank classification), **17 of 55** upper-middle-income, **4 of 44** lower-middle-income, and **0 of 28** low-income countries (p181).
+- Certified training required: **nearly 90%** (**about 87%**, **55 of 63**); standardized certification exam required: **about three-fifths** (**about 62%**) (pp181–182).
+- Common physician training lengths: **1 to 4 years** after IM or FM residency, or **4 to 5 years** combined IM and geriatrics after medical school (p181).
+- Workforce density per **100,000 aged 65+** (<a href="?chapter=13#book-table-13-1">Table 13-1</a>): **fewer than 1** in **14 countries**; **11** (United Kingdom); **24** (Australia, Cuba); **32** (France); **60** (Italy); **more than 100** in **4 countries** (Argentina, Belgium, Israel, Portugal) (pp183–186).
+- Workforce benchmarks: Hazzard cites RCP **2 geriatricians per 100,000 aged 75+** (consultative model, p181); RCP 2013 cited BGS minimum **1 WTE per 50,000 total population** (**1 per 4,000 aged >75**); updated BGS target is **1 FTE consultant geriatrician per 500 aged over 85** (BGS, August 2026).
 
-<details><summary>Answer</summary><strong>Two per 100,000 people aged 75 or older</strong>, assuming a consultative model. The workforce table uses a different age cutoff. (p181, p183–186)</details>
+**Practice settings, clinics, payment and policies**
 
-**10. Why can the same number of specialists imply different access to care?**
+- Practice sites (multi-select, <a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, panel A): hospital **about 97%**, outpatient **about 87%**, long-term care **about 81%**, home **about 68%**, post-acute/rehabilitation **about 62%**, hospice/palliative **about 59%**, other **about 21%** (pp186–187).
+- Hospital specialty collaborations (<a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, panel C): orthopedics **about 63%**, other **about 62%**, emergency **about 38%**, cancer **about 35%**, trauma **about 31%**, none **about 3% to 4%** (pp186–187).
+- Outpatient clinics (<a href="?chapter=13#book-figure-13-4">Figure 13-4</a>, panel A): general geriatrics **about 87%**, dementia **about 69%**, falls/balance/mobility **about 55%**, incontinence **about 29%**, other **about 28%**, none **about 5%** (p186, p188).
+- Payment and eligibility (<a href="?chapter=13#book-figure-13-4">Figure 13-4</a>, panels B and C): salaried **about 98%**, fee for service **about 53%**, eligibility assessment sometimes required **about 45%** (p186, p188).
+- Selected policy thresholds: Germany hip fracture obligatory geriatrician age **70 or older** (p189); Nicaragua *Todos con Vos* age **60 or older** (p189); Israel Social Security home-service eligibility assessment age **90 or older** (p186); Israel State Comptroller **1.05 per 1,000 aged 75+** in 2024 vs **1.07** in 2020 (2026); Israel **65+** population **13.1%** (~1,286,400, end-2024, Central Bureau of Statistics [CBS] 320/2025) and long-term care benefit **~392,000** recipients (**~30%** of pension-age adults, end-2025, State Comptroller June 2026); WHO ICOPE locomotion screen **5 chair rises within 14 seconds** (WHO ICOPE handbook, 2024).
 
-<details><summary>Answer</summary>Specialists may provide direct continuing care or consult for primary clinicians, and their distribution across cities and rural areas varies. (p181, p186)</details>
+## Israeli context
 
-**11. What is the most common setting for specialist geriatric practice in the survey?**
+In the chapter's 63-country survey (<a href="?chapter=13#book-table-13-1">Table 13-1</a>), **Israel** requires certified postgraduate geriatrics training—either **2 years** after IM or FM residency or a **combined IM and geriatrics** track—plus a **standardized certification examination**, reporting **20 certified programs**, **50** geriatricians trained per year, non-physician geriatric certification listed as not applicable, and **more than 100 geriatricians per 100,000 persons aged 65 or older** (placing Israel among four nations in the top band alongside Argentina, Belgium, and Portugal). In current national reporting, Israel's State Comptroller records **1.05 geriatricians per 1,000 people aged at least 75 in 2024**, down slightly from **1.07 in 2020** ([Israel State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10588-3.aspx))—a metric that cannot be equated directly with Hazzard's table because the denominator shifts from aged **65 or older** to aged **75 or older**.
 
-<details><summary>Answer</summary>Hospital practice, often concentrated in larger urban or academic hospitals. (p186–187)</details>
+Current national demographic and hospital-demand data show why geriatric capacity remains stretched despite this relatively high specialist ratio. At end-2024, about **1,286,400** Israeli residents were aged **65 or older**—**13.1%** of the population (**15.1%** among Jews and others; **5.9%** among Arabs; up from **4%** at state founding)—with ages **75+** comprising about **45%** and ages **85+** about **13%** of the 65+ group, and projections rising to roughly **1.9 million** (**~14%**) in 2040, **2.12 million** in 2045, and **3.04 million** in 2065 (CBS press release 320/2025, end-2024 data). In 2024, Israeli life expectancy at birth was **85.5 years** for women and **81.4 years** for men excluding war deaths (**81.1 years** for men including the 399 war deaths in 2024), while remaining life expectancy at age **65** reached **22.7 years** for women and **20.1 years** for men, including **11.3** (women) and **11.4** (men) healthy life years (CBS press releases 304/2025 and 320/2025, 2024 data). In acute hospitals, adults aged **65 or older** accounted for **38.8%** of all general hospital admissions (and aged **75 or older** for **22.1%**), with **44.0%** of older adults' admissions in internal medicine wards and a mean stay of **4.7 days** (2023, Myers-JDC-Brookdale Statistical Abstract, 2025, p134).
 
-**12. Who commonly provides medical care to residents of long-term care facilities?**
+In the chapter's health-policy examples, geriatricians in **Israel** can be paid by the **Social Security System** (National Insurance Institute) to evaluate people aged **90 or older** with **functional impairment** to determine eligibility for **home services**—an eligibility-gatekeeping role distinct from continuing clinical care or rehabilitation. Current national long-term care data underscore the scale of home-based support: by end-2025, approximately **392,000** people received the National Insurance long-term care benefit (**about 30%** of pension-age adults versus an **Organisation for Economic Co-operation and Development [OECD]** average of **about 12%**), structured across **6 levels** since the 2018 reform and costing **21.1 billion new Israeli shekels (NIS)** in 2025, with **95%** of care-dependent older adults cared for at home (versus **about 70%** across the OECD) and **97%** of 2024 dependence assessments completed from medical documents rather than home visits (State Comptroller special report on population aging, June 2026).
 
-<details><summary>Answer</summary>General practitioners in many settings. Some jurisdictions use geriatricians as primary physicians or consultants. (p181, p186)</details>
+<a href="?chapter=13#p184">p184, p186</a> · <a href="?chapter=13#book-table-13-1">Table 13-1</a>
 
-**13. What does interRAI contribute to comparisons of care?**
+## Test yourself
 
-<details><summary>Answer</summary>Common assessments support comparisons of service use, clinical outcomes, medication use, quality issues, and caseloads across sites, settings, and nations. (p181)</details>
+No past-exam questions are currently linked to this chapter.
 
-**14. Which country example illustrates compatible home and long-term care assessments?**
+<details class="study-self-check" data-check-key="13s:1"><summary>Why do some less-developed countries face a compressed timetable for adapting to population aging?</summary>
 
-<details><summary>Answer</summary>New Zealand used interRAI in both settings. Compatible instruments can also support communication across services. (p181, p189)</details>
+Their older populations are growing over a <strong>much shorter time period</strong> and in <strong>larger absolute numbers</strong> than occurred in developed countries, while health and social systems must simultaneously manage competing priorities such as infectious diseases and maternal-child health (p179–180).
 
-**15. How can a country expand geriatric capacity beyond training more physicians?**
+</details>
 
-<details><summary>Answer</summary>Train other disciplines and improve referral, assessment and service organization across settings. Several countries described geriatric certification in other professions. (p181, p189)</details>
+<details class="study-self-check" data-check-key="13s:2"><summary>How does falling fertility interact with longer survival?</summary>
+
+Widespread declines in fertility alongside longer survival leave <strong>fewer working-age adults for each older person</strong> who may need support. State which group is in the numerator when using dependency or support ratios, and note that wealth, employment, family capacity, and public services shape the practical impact (p179).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:3"><summary>Why can treating each named disease leave disability unaddressed in complex older adults?</summary>
+
+Multimorbidity, cognitive deterioration, nutritional problems, geriatric syndromes (delirium, falls, incontinence), and limited social or financial support interact, so eliminating or treating a single acute pathology may not restore daily function or quality of life (p179–180).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:4"><summary>Which historical observation helped establish geriatric medicine?</summary>
+
+Geriatric medicine emerged in the mid-twentieth century from recognizing that older adults living in institutions had a substantial prevalence of unrecognized diagnoses and functional impairments that were <strong>resolvable through careful diagnostic review and rehabilitation</strong> (p180).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:5"><summary>How were the international survey data collected, and what are their main limitations?</summary>
+
+An online survey of national leaders across <strong>63 countries</strong> collected estimates on training and certification, clinical practice, and institutional support (excluding aging research programs). Because health-system structures and specialty definitions vary widely, values are likely inexact, and missing countries reflect inability to identify a leader rather than proven absence of geriatrics (p181).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:6"><summary>Which World Bank income group was missing from the international survey?</summary>
+
+No <strong>low-income countries</strong> responded (<strong>0 of 28</strong>), compared with 42 of 59 high-income, 17 of 55 upper-middle-income, and 4 of 44 lower-middle-income countries; survey percentages therefore describe participating nations rather than the global older population (p181).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:7"><summary>What does the nearly 90% figure in the training survey describe, and how does it compare with standardized exams?</summary>
+
+Nearly <strong>90%</strong> (about 87%, 55 of 63 responding countries) require a defined period in a certified training program, whereas only about <strong>three-fifths</strong> (about 62%) require passing a standardized certification examination; neither figure measures the proportion of older adults with access to a geriatrician (p181–182).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:8"><summary>What training dimensions still vary even when two countries both certify geriatricians?</summary>
+
+Entry route (after internal medicine, family medicine, or other specialties versus combined programs after medical school), duration (commonly 1 to 4 years post-residency or 4 to 5 years combined), use of a standardized qualifying examination, and program structure (single national multisite program versus independent local programs) all differ (p181–186).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:9"><summary>What denominator and service model underlie the Royal College workforce benchmark cited in the chapter?</summary>
+
+The chapter cites <strong>2 geriatricians per 100,000 persons aged 75 or older</strong> based on a <strong>consultative</strong> (not primary-care) model, which cannot be directly equated with <a href="?chapter=13#book-table-13-1">Table 13-1</a>'s denominator of <strong>aged 65 or older</strong> and mixed roles (p181, p183–186). Current practice clarification: the 2013 RCP report actually cited a BGS minimum of 1 whole-time-equivalent per 50,000 total population (about 1 per 4,000 aged over 75), and BGS now recommends <strong>1 full-time-equivalent consultant geriatrician per 500 aged over 85</strong> (BGS, August 2026).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:10"><summary>Why can the same national ratio of geriatricians imply very different access to care?</summary>
+
+Specialists may act as consultants advising primary clinicians or as direct continuing-care physicians with smaller caseloads, and geriatricians are heavily concentrated in larger hospitals, academic centers, and cities rather than rural communities or small residential facilities (p180–181, p186).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:11"><summary>What is the most common setting for specialist geriatric practice in the survey, and what caution applies to the practice-site bars?</summary>
+
+<strong>Hospital practice</strong> (about 97% of responding countries), typically concentrated in larger urban or academic hospitals and dedicated geriatrics wards. Because respondents could choose multiple settings, the bars represent the percentage of countries reporting each site rather than mutually exclusive shares of patients or specialist working hours (p186–187).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:12"><summary>Who commonly manages medical care in long-term care facilities worldwide?</summary>
+
+<strong>General practitioners</strong> in many countries, although some jurisdictions deploy geriatricians as the primary physician workforce in long-term care or as consulting specialists, and France uses general physicians with specific geriatrics training in nursing homes (p181, p186, p189).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:13"><summary>What dual contribution does the interRAI assessment suite make across settings and countries?</summary>
+
+Using compatible standardized instruments provides a <strong>clinical benefit</strong> (cross-setting continuity of care) and a <strong>policy benefit</strong> (comparing service use, clinical outcomes, medication use, quality issues, and caseloads across organizations, settings, and nations, as in two multination European projects) (p181).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:14"><summary>Which country examples illustrate compatible cross-setting interRAI adoption?</summary>
+
+<strong>New Zealand</strong> adopted interRAI Home Care and Long-Term Care systems nationally, while <strong>Belgium</strong> (preparing bel-RAI) and <strong>Ontario, Canada</strong> implemented multiple compatible instruments from the suite (p181, p189).
+
+</details>
+
+<details class="study-self-check" data-check-key="13s:15"><summary>How can health systems expand geriatric capacity beyond simply training more physicians?</summary>
+
+By certifying and training non-physician disciplines (most commonly nurses, followed by physical therapists, occupational therapists, and social workers), equipping general physicians with geriatrics training, adopting standardized cross-setting assessments, and reorganizing referral, collaborative hospital teams, and community services (p181, p186–189).
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
