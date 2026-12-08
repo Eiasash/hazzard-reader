@@ -355,44 +355,44 @@ The genesis of arrhythmia is the result of complex interactions amongst aging-re
 
 ## Further Reading
 
-- Al-Khatib SM, Stevenson WG, Ackerman MJ, et al. 2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_ . 2018;72:e91–e220.
+- Al-Khatib SM, Stevenson WG, Ackerman MJ, et al. 2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_. 2018;72:e91–e220.
 
-- Asad ZUA, Yousif A, Khan MS, Al-Khatib SM, Stavrakis S. Catheter ablation versus medical therapy for atrial fibrillation: a systematic review and meta-analysis of randomized controlled trials. _Circ Arrhythm Electrophysiol_ . 2019;12:e007414.
+- Asad ZUA, Yousif A, Khan MS, Al-Khatib SM, Stavrakis S. Catheter ablation versus medical therapy for atrial fibrillation: a systematic review and meta-analysis of randomized controlled trials. _Circ Arrhythm Electrophysiol_. 2019;12:e007414.
 
-- Calkins H, Hindricks G, Cappato R, et al. 2017 HRS/EHRA/ECAS/APHRS/SOLAECE expert consensus statement on catheter and surgical ablation of atrial fibrillation. _Heart Rhythm_ . 2017;14:e275–e444.
+- Calkins H, Hindricks G, Cappato R, et al. 2017 HRS/EHRA/ECAS/APHRS/SOLAECE expert consensus statement on catheter and surgical ablation of atrial fibrillation. _Heart Rhythm_. 2017;14:e275–e444.
 
-- Connolly SJ, Ezekowitz MD, Yusuf S, et al. Dabigatran versus warfarin in patients with atrial fibrillation. _N Engl J Med_ . 2009;361:1139–1151.
+- Connolly SJ, Ezekowitz MD, Yusuf S, et al. Dabigatran versus warfarin in patients with atrial fibrillation. _N Engl J Med_. 2009;361:1139–1151.
 
-- Friedman DJ, Piccini JP, Wang T, et al. Association between left atrial appendage occlusion and readmission for thromboembolism among patients with atrial fibrillation undergoing concomitant cardiac surgery. _JAMA_ . 2018;319:365–374.
+- Friedman DJ, Piccini JP, Wang T, et al. Association between left atrial appendage occlusion and readmission for thromboembolism among patients with atrial fibrillation undergoing concomitant cardiac surgery. _JAMA_. 2018;319:365–374.
 
-- Giugliano RP, Ruff CT, Braunwald E, et al. Edoxaban versus warfarin in patients with atrial fibrillation. _N Engl J Med_ . 2013;369:2093–2104.
+- Giugliano RP, Ruff CT, Braunwald E, et al. Edoxaban versus warfarin in patients with atrial fibrillation. _N Engl J Med_. 2013;369:2093–2104.
 
-- Goyal P, Maurer MS. Syncope in older adults. _J Geriatr Cardiol_ . 2016;13:380–386.
+- Goyal P, Maurer MS. Syncope in older adults. _J Geriatr Cardiol_. 2016;13:380–386.
 
-- Goyal P, Rich MW. Electrophysiology and heart rhythm disorders in older adults. _J Geriatr Cardiol_ . 2016;13:645–651.
+- Goyal P, Rich MW. Electrophysiology and heart rhythm disorders in older adults. _J Geriatr Cardiol_. 2016;13:645–651.
 
-- Granger CB, Alexander JH, McMurray JJ, et al. Apixaban versus warfarin in patients with atrial fibrillation. _N Engl J Med_ . 2011;365:981–992.
+- Granger CB, Alexander JH, McMurray JJ, et al. Apixaban versus warfarin in patients with atrial fibrillation. _N Engl J Med_. 2011;365:981–992.
 
-- Hindricks G, Potpara T, Dagres N, et al. 2020 ESC Guidelines for the diagnosis and management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS): the Task Force for the diagnosis and management of atrial fibrillation of the European Society of Cardiology (ESC) developed with the special contribution of the European Heart Rhythm Association (EHRA) of the ESC. _Eur Heart J_ . 2020;42:373–498.
+- Hindricks G, Potpara T, Dagres N, et al. 2020 ESC Guidelines for the diagnosis and management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS): the Task Force for the diagnosis and management of atrial fibrillation of the European Society of Cardiology (ESC) developed with the special contribution of the European Heart Rhythm Association (EHRA) of the ESC. _Eur Heart J_. 2020;42:373–498.
 
-- January CT, Wann LS, Calkins H, et al. 2019 AHA/ACC/HRS Focused Update of the 2014 AHA/ACC/HRS Guideline for the Management of Patients With Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society in Collaboration With the Society of Thoracic Surgeons. _Circulation_ . 2019;140:e125–e151.
+- January CT, Wann LS, Calkins H, et al. 2019 AHA/ACC/HRS Focused Update of the 2014 AHA/ACC/HRS Guideline for the Management of Patients With Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society in Collaboration With the Society of Thoracic Surgeons. _Circulation_. 2019;140:e125–e151.
 
-- Kusumoto FM, Schoenfeld MH, Barrett C, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_ . 2019;74:e51–e156.
+- Kusumoto FM, Schoenfeld MH, Barrett C, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_. 2019;74:e51–e156.
 
 <a id="p1208"></a>**[p. 1208]**
 
-- Ntaios G. Embolic stroke of undetermined source: JACC review topic of the week. _J Am Coll Cardiol_ . 2020;75:333–340.
+- Ntaios G. Embolic stroke of undetermined source: JACC review topic of the week. _J Am Coll Cardiol_. 2020;75:333–340.
 
-- Packer DL, Mark DB, Robb RA, et al. Effect of catheter ablation vs antiarrhythmic drug therapy on mortality, stroke, bleeding, and cardiac arrest among patients with atrial fibrillation: the CABANA Randomized Clinical Trial. _JAMA_ . 2019;321:1261–1274.
+- Packer DL, Mark DB, Robb RA, et al. Effect of catheter ablation vs antiarrhythmic drug therapy on mortality, stroke, bleeding, and cardiac arrest among patients with atrial fibrillation: the CABANA Randomized Clinical Trial. _JAMA_. 2019;321:1261–1274.
 
-- Page RL, Joglar JA, Caldwell MA, et al. 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia: Executive Summary: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _Circulation_ . 2016;133:e471–505.
+- Page RL, Joglar JA, Caldwell MA, et al. 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia: Executive Summary: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _Circulation_. 2016;133:e471–505.
 
-- Patel MR, Mahaffey KW, Garg J, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation. _N Engl J Med_ . 2011;365:883–891.
+- Patel MR, Mahaffey KW, Garg J, et al. Rivaroxaban versus warfarin in nonvalvular atrial fibrillation. _N Engl J Med_. 2011;365:883–891.
 
-- Schäfer A, Flierl U, Berliner D, Bauersachs J. Anticoagulants for stroke prevention in atrial fibrillation in elderly patients. _Cardiovasc Drugs Ther_ . 2020;34:555–568.
+- Schäfer A, Flierl U, Berliner D, Bauersachs J. Anticoagulants for stroke prevention in atrial fibrillation in elderly patients. _Cardiovasc Drugs Ther_. 2020;34:555–568.
 
-- Shen W-K, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope. A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_ . 2017;70:e39–e110.
+- Shen W-K, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope. A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. _J Am Coll Cardiol_. 2017;70:e39–e110.
 
-- Sutton R, de Jong JSY, Stewart JM, Fedorowski A, de Lange FJ. Pacing in vasovagal syncope: physiology, pacemaker sensors, and recent clinical trials—precise patient selection and measurable benefit. _Heart Rhythm_ . 2020;17:821–828.
+- Sutton R, de Jong JSY, Stewart JM, Fedorowski A, de Lange FJ. Pacing in vasovagal syncope: physiology, pacemaker sensors, and recent clinical trials—precise patient selection and measurable benefit. _Heart Rhythm_. 2020;17:821–828.
 
-- Undas A, Drabik L, Potpara T. Bleeding in anticoagulated patients with atrial fibrillation: practical considerations. _Pol Arc Intern Med_ . 2020;130:47–58.
+- Undas A, Drabik L, Potpara T. Bleeding in anticoagulated patients with atrial fibrillation: practical considerations. _Pol Arc Intern Med_. 2020;130:47–58.

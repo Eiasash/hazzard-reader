@@ -200,42 +200,42 @@ Many RCTs have shown interventions for preventing falls in older people. These h
 <a id="p642"></a>**[p. 642]**
 ## Further Reading
 
-- Bhasin S, Gill TM, Reuben DB, et al. A randomized trial of a multifactorial strategy to prevent serious fall injuries. _N Engl J Med_ . 2020;383:129.
+- Bhasin S, Gill TM, Reuben DB, et al. A randomized trial of a multifactorial strategy to prevent serious fall injuries. _N Engl J Med_. 2020;383:129.
 
-- Cameron ID, Dyer SM, Panagoda CE, et al. Interventions for preventing falls in older people in care facilities and hospitals. _Cochrane Database Syst Rev_ . 2018;9:CD005465.
+- Cameron ID, Dyer SM, Panagoda CE, et al. Interventions for preventing falls in older people in care facilities and hospitals. _Cochrane Database Syst Rev_. 2018;9:CD005465.
 
-- de Vries M, Seppala LJ, Daams JG, et al. EUGMS Task and Finish Group on Fall-Risk-Increasing Drugs. Fall-risk-increasing drugs: a systematic review and meta-analysis: I. Cardiovascular drugs. _J Am Med Dir Assoc_ . 2018;19:371.e1.
+- de Vries M, Seppala LJ, Daams JG, et al. EUGMS Task and Finish Group on Fall-Risk-Increasing Drugs. Fall-risk-increasing drugs: a systematic review and meta-analysis: I. Cardiovascular drugs. _J Am Med Dir Assoc_. 2018;19:371.e1.
 
-- E JY, Li T, McInally L, et al. Environmental and behavioural interventions for reducing physical activity limitation and preventing falls in older people with visual impairment. _Cochrane Database Syst Rev_ . 2020;9:CD009233.
+- E JY, Li T, McInally L, et al. Environmental and behavioural interventions for reducing physical activity limitation and preventing falls in older people with visual impairment. _Cochrane Database Syst Rev_. 2020;9:CD009233.
 
-- Gillespie LD, Robertson MC, Gillespie WJ, et al. Interventions for preventing falls in older people living in the community. _Cochrane Database Syst Rev_ . 2012;9: CD007146.
+- Gillespie LD, Robertson MC, Gillespie WJ, et al. Interventions for preventing falls in older people living in the community. _Cochrane Database Syst Rev_. 2012;9: CD007146.
 
-- Hewitt J, Goodall S, Clemson L, et al. Progressive resistance and balance training for falls prevention in long-term residential aged care: a cluster randomized trial of the Sunbeam program. _J Am Med Dir Assoc_ . 2018; 19:361.
+- Hewitt J, Goodall S, Clemson L, et al. Progressive resistance and balance training for falls prevention in long-term residential aged care: a cluster randomized trial of the Sunbeam program. _J Am Med Dir Assoc_. 2018; 19:361.
 
-- Hopewell S, Copsey B, Nicolson P, et al. Multifactorial interventions for preventing falls in older people living in the community: a systematic review and meta-analysis of 41 trials and almost 20,000 participants. _Br J Sports Med_ . 2020;54:1340.
+- Hopewell S, Copsey B, Nicolson P, et al. Multifactorial interventions for preventing falls in older people living in the community: a systematic review and meta-analysis of 41 trials and almost 20,000 participants. _Br J Sports Med_. 2020;54:1340.
 
-- Lamb SE, Bruce J, Hossain A, et al. Prevention of fall injury trial study group. Screening and intervention to prevent falls and fractures in older people. _N Engl J Med_ . 2020;383:1848.
+- Lamb SE, Bruce J, Hossain A, et al. Prevention of fall injury trial study group. Screening and intervention to prevent falls and fractures in older people. _N Engl J Med_. 2020;383:1848.
 
-- Lamb SE, Jorstad-Stein EC, Hauer K, et al. Development of a common outcome data set for fall injury prevention trials: the Prevention of Falls Network Europe consensus. _J Am Geriatr Soc_ . 2005;53:1618.
+- Lamb SE, Jorstad-Stein EC, Hauer K, et al. Development of a common outcome data set for fall injury prevention trials: the Prevention of Falls Network Europe consensus. _J Am Geriatr Soc_. 2005;53:1618.
 
-- Lee J, Negm A, Wong E, et al. Does deprescribing fall-associated drugs reduce falls and its complications? A systematic review. _Innov Aging_ . 2017;1:268.
+- Lee J, Negm A, Wong E, et al. Does deprescribing fall-associated drugs reduce falls and its complications? A systematic review. _Innov Aging_. 2017;1:268.
 
-- Mackenzie L, Beavis AM, Tan ACW, et al. Systematic review and meta-analysis of intervention studies with general practitioner involvement focused on falls prevention for community-dwelling older people. _J Aging Health_ . 2020;32:1562.
+- Mackenzie L, Beavis AM, Tan ACW, et al. Systematic review and meta-analysis of intervention studies with general practitioner involvement focused on falls prevention for community-dwelling older people. _J Aging Health_. 2020;32:1562.
 
-- Okubo Y, Schoene D, Lord SR. Step training improves reaction time, gait and balance and reduces falls in older people: a systematic review and meta-analysis. _Br J Sports Med_ . 2017;51:586.
+- Okubo Y, Schoene D, Lord SR. Step training improves reaction time, gait and balance and reduces falls in older people: a systematic review and meta-analysis. _Br J Sports Med_. 2017;51:586.
 
-- Oliver D, Papaioannou A, Giangregorio L, et al. A systematic review and meta-analysis of studies using the STRATIFY tool for prediction of falls in hospital patients: how well does it work? _Age Ageing_ . 2008;37:621.
+- Oliver D, Papaioannou A, Giangregorio L, et al. A systematic review and meta-analysis of studies using the STRATIFY tool for prediction of falls in hospital patients: how well does it work? _Age Ageing_. 2008;37:621.
 
-- Schoene D, Wu SM, Mikolaizak AS, et al. Discriminative ability and predictive validity of the timed up and go test in identifying older people who fall: systematic review and meta-analysis. _J Am Geriatr Soc_ . 2013;61:202.
+- Schoene D, Wu SM, Mikolaizak AS, et al. Discriminative ability and predictive validity of the timed up and go test in identifying older people who fall: systematic review and meta-analysis. _J Am Geriatr Soc_. 2013;61:202.
 
-- Seppala LJ, Wermelink AMAT, de Vries M, et al. EUGMS task and Finish group on fall-risk-increasing drugs. Fall-risk-increasing drugs: a systematic review and meta-analysis: II. Psychotropics. _J Am Med Dir Assoc_ . 2018;19:371.e11.
+- Seppala LJ, Wermelink AMAT, de Vries M, et al. EUGMS task and Finish group on fall-risk-increasing drugs. Fall-risk-increasing drugs: a systematic review and meta-analysis: II. Psychotropics. _J Am Med Dir Assoc_. 2018;19:371.e11.
 
-- Sherrington C, Fairhall NJ, Wallbank GK, et al. Exercise for preventing falls in older people living in the community. _Cochrane Database Syst Rev_ . 2019;1:CD012424.
+- Sherrington C, Fairhall NJ, Wallbank GK, et al. Exercise for preventing falls in older people living in the community. _Cochrane Database Syst Rev_. 2019;1:CD012424.
 
-- Tiedemann A, Shimada H, Sherrington C, et al. The comparative ability of eight functional mobility tests for predicting falls in community-dwelling older people. _Age Ageing_ . 2008;37:430.
+- Tiedemann A, Shimada H, Sherrington C, et al. The comparative ability of eight functional mobility tests for predicting falls in community-dwelling older people. _Age Ageing_. 2008;37:430.
 
-- Weber M, Belala N, Clemson L, et al. Feasibility and effectiveness of intervention programmes integrating functional exercise into daily life of older adults: a systematic review. _Gerontology_ . 2018;64:172.
+- Weber M, Belala N, Clemson L, et al. Feasibility and effectiveness of intervention programmes integrating functional exercise into daily life of older adults: a systematic review. _Gerontology_. 2018;64:172.
 
-- Whitney J, Close JCT, Lord SR, et al. Identification of high-risk fallers among older people living in residential care facilities: a simple screen based on easily collectable measures. _Arch Gerontol Geriatr_ . 2012;55:690.
+- Whitney J, Close JCT, Lord SR, et al. Identification of high-risk fallers among older people living in residential care facilities: a simple screen based on easily collectable measures. _Arch Gerontol Geriatr_. 2012;55:690.
 
-- Wylie G, Torrens C, Campbell P, et al. Podiatry interventions to prevent falls in older people: a systematic review and meta-analysis. _Age Ageing_ . 2019;48:327.
+- Wylie G, Torrens C, Campbell P, et al. Podiatry interventions to prevent falls in older people: a systematic review and meta-analysis. _Age Ageing_. 2019;48:327.

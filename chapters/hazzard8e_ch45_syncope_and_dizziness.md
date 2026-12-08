@@ -220,7 +220,7 @@ In addition to the history and physical examination, clinicians should also perf
 
 ![Figure 45-1](hazzard8e_ch45_figure45-1.webp)
 
-> *FIGURE 45-1. The Dix-Hallpike maneuver. (Reproduced with permission from Furman JM, Cass SP. Benign paroxysmal positional vertigo. _N Engl J Med_ . 1999;341(21):1590–1596.)*
+> *FIGURE 45-1. The Dix-Hallpike maneuver. (Reproduced with permission from Furman JM, Cass SP. Benign paroxysmal positional vertigo. _N Engl J Med_. 1999;341(21):1590–1596.)*
 
 Baseline laboratory tests, including hematocrit, hemoglobin A1c, metabolic panel, thyroid function tests, and vitamin B12 levels, should be done to rule out common modifiable contributors to dizziness such as anemia, diabetes, azotemia, hypothyroidism, and vitamin B12 deficiency.
 
@@ -290,28 +290,28 @@ Surgery is reserved for a small group of patients who fail pharmacologic or vest
 
 - Albassam OT, Redelmeier RJ, Shadowitz S, Husain AM, Simel D, Etchells EE. Did this patient have cardiac syncope? The rational clinical examination systematic review. _JAMA._ 2019;321(24):2448–2457.
 
-- Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. _Eur Heart J_ . 2018;39(21):1883–1948.
+- Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. _Eur Heart J_. 2018;39(21):1883–1948.
 
-- Grossman SA, Bar J, Fischer C, et al. Reducing admissions utilizing Boston Syncope Criteria. _J Emerg Med_ . 2012;42(3):345–352.
+- Grossman SA, Bar J, Fischer C, et al. Reducing admissions utilizing Boston Syncope Criteria. _J Emerg Med_. 2012;42(3):345–352.
 
-- Jansen S, Bhangu J, de Rooij S, Daams J, Kenny RA, van der Velde N. The association of cardiovascular disorders and falls: a systematic review. _J Am Med Dir Assoc_ . 2016;17(3):193–199.
+- Jansen S, Bhangu J, de Rooij S, Daams J, Kenny RA, van der Velde N. The association of cardiovascular disorders and falls: a systematic review. _J Am Med Dir Assoc_. 2016;17(3):193–199.
 
 - Kharsa A, Wadhwa R. Carotid Sinus Hypersensitivity. [Updated 2020 Nov 7]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2020 Jan. Available from: https://www.ncbi.nlm.nih.gov/books/NBK559059/.
 
 - Leafloor CW, Hong PJ, Mukarram M, Sikora L, Elliott J, Thiruganasambandamoorthy V. Long-term outcomes in syncope patients presenting to the emergency department: a systematic review. _Can J Emerg Med._ 2020;22(1): 45–55.
 
-- Lipsitz LA. Syncope in the elderly. _Ann Intern Med_ . 1983;99(1):92–105.
+- Lipsitz LA. Syncope in the elderly. _Ann Intern Med_. 1983;99(1):92–105.
 
-- Lipsitz LA, Nyquist RP Jr, Wei JY, Rowe JW. Postprandial reduction in blood pressure in the elderly. _N Engl J Med_ . 1983;309(2):81–83.
+- Lipsitz LA, Nyquist RP Jr, Wei JY, Rowe JW. Postprandial reduction in blood pressure in the elderly. _N Engl J Med_. 1983;309(2):81–83.
 
-- Mendu ML, McAvay G, Lampert R, Stoehr J, Tinetti ME. Yield of diagnostic tests in evaluating syncopal episodes in older patients. _Arch Intern Med_ . 2009; 169(14):1299–1305.
+- Mendu ML, McAvay G, Lampert R, Stoehr J, Tinetti ME. Yield of diagnostic tests in evaluating syncopal episodes in older patients. _Arch Intern Med_. 2009; 169(14):1299–1305.
 
-- Pournazari P, Oqab Z, Sheldon R. Diagnostic value of neurological studies in diagnosing syncope: a systematic review. _Can J Cardiol_ . 2017;33(12):1604–1610.
+- Pournazari P, Oqab Z, Sheldon R. Diagnostic value of neurological studies in diagnosing syncope: a systematic review. _Can J Cardiol_. 2017;33(12):1604–1610.
 
-- Sloane PD. Evaluation and management of dizziness in the older patient. _Clin Geriatr Med_ . 1996;12(4):785–801.
+- Sloane PD. Evaluation and management of dizziness in the older patient. _Clin Geriatr Med_. 1996;12(4):785–801.
 
 - Solbiati M, Casazza G, Dipaola F, Sheldon RS, Costantino G. Cochrane corner: implantable loop recorder versus conventional workup for unexplained recurrent syncope. _Heart (British Cardiac Society)._ 2016;102(23):1862–1863.
 
 - Thiruganasambandamoorthy V, Ramaekers R, Rahman MO, et al. Prognostic value of cardiac biomarkers in the risk stratification of syncope: a systematic review. _Intern Emerg Med._ 2015;10:1003–1014.
 
-- Viau JA, Chaudry H, Hannigan A, Boutet M, Mukarram M, Thiruganasambandamoorthy V. The yield of computed tomography of the head among patients presenting with syncope: a systematic review. _Acad Emerg Med_ . 2019;26(5):479–490.
+- Viau JA, Chaudry H, Hannigan A, Boutet M, Mukarram M, Thiruganasambandamoorthy V. The yield of computed tomography of the head among patients presenting with syncope: a systematic review. _Acad Emerg Med_. 2019;26(5):479–490.

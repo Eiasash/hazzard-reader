@@ -79,7 +79,8 @@ def steps(page, url):
     go('?chapter=58s', 1500)
     yield ('Open a chapter',
            'Tap Chapters at the bottom and pick a chapter. Each chapter has three pages: Summary (the short version), '
-           'Book text (the whole book chapter) and Questions. Tap the names at the top to move between them.',
+           'Book text (the whole book chapter) and Questions. Tap the names at the top to move between them. '
+           'Where a chapter has notes from Ham’s Primary Care Geriatrics 8e, the Ham’s 8e notes link under the Book text title opens them at the end of the Summary.',
            400, [box(page, '#chapterHeader .chapter-switch')], [])
 
     go('?chapter=58', 1500)

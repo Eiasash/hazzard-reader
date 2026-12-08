@@ -170,7 +170,7 @@ predicting hospital mortality and/or the need for mechanical ventilation or inot
 
 ![Figure 105-2](hazzard8e_ch105_figure105-2.webp)
 
-> *FIGURE 105-2. Pneumonia severity should be assessed according to the clinical situation, biomarkers, and risk stratification scales. In severe cases, the possibility of infection by resistant microorganisms is increased; therefore, expanded antimicrobial therapy should be considered, especially when a risk factor is present. Infection by resistant pathogens should be considered, and likelihood of infection by _Pseudomonas aeruginosa_ , methicillin-resistant _Staphylococcus aureus_ , or extended-spectrum β-lactamase–producing _Enterobacteriaceae_ specifically assessed to choose antibiotic coverage. Colonization of the oropharynx by _Enterobacteriaceae_ is more likely in those with severe functional dependence.*
+> *FIGURE 105-2. Pneumonia severity should be assessed according to the clinical situation, biomarkers, and risk stratification scales. In severe cases, the possibility of infection by resistant microorganisms is increased; therefore, expanded antimicrobial therapy should be considered, especially when a risk factor is present. Infection by resistant pathogens should be considered, and likelihood of infection by _Pseudomonas aeruginosa_, methicillin-resistant _Staphylococcus aureus_, or extended-spectrum β-lactamase–producing _Enterobacteriaceae_ specifically assessed to choose antibiotic coverage. Colonization of the oropharynx by _Enterobacteriaceae_ is more likely in those with severe functional dependence.*
 
 > *[sic — The artwork shows the Pneumonia Severity Index described on p1685. The resistant-pathogen diagram appears in Figure 105-1 on p1684. The printed PSI table also lists “Number of years + 10” for nursing home resident rather than “+ 10”.]*
 
@@ -477,52 +477,52 @@ Alternative regimens for the treatment of TB disease due to susceptible strains 
 
 ## Further Reading
 
-- Aliberti S, Di Pasquale M, Zanaboni AM, et al. Stratifying risk factors for multidrug-resistant pathogens in hospitalized patients coming from the community with pneumonia. _Clin Infect Dis_ . 2012;54:470–478.
+- Aliberti S, Di Pasquale M, Zanaboni AM, et al. Stratifying risk factors for multidrug-resistant pathogens in hospitalized patients coming from the community with pneumonia. _Clin Infect Dis_. 2012;54:470–478.
 
-- Arias Guillén M. Advances in the diagnosis of tuberculosis infection. _Arch Bronconeumol_ . 2011;47(10):521–530.
+- Arias Guillén M. Advances in the diagnosis of tuberculosis infection. _Arch Bronconeumol_. 2011;47(10):521–530.
 
-- Brito V, Niederman MS. Healthcare-associated pneumonia is a heterogeneous disease, and all patients do not need the same broad-spectrum antibiotic therapy as complex nosocomial pneumonia. _Curr Opin Infect Dis_ . 2009;22:316–325.
+- Brito V, Niederman MS. Healthcare-associated pneumonia is a heterogeneous disease, and all patients do not need the same broad-spectrum antibiotic therapy as complex nosocomial pneumonia. _Curr Opin Infect Dis_. 2009;22:316–325.
 
-- Cabré P, Serra-Prat M, Palomera E, Almirall J, Pallares R, Clavé P. Prevalence and prognostic implications of dysphagia in elderly patients with pneumonia. _Age Aging_ . 2010;39:39–45.
+- Cabré P, Serra-Prat M, Palomera E, Almirall J, Pallares R, Clavé P. Prevalence and prognostic implications of dysphagia in elderly patients with pneumonia. _Age Aging_. 2010;39:39–45.
 
-- Chalmers J, Taylor JK, Singanayagam A, et al. Epidemiología, antibiotic therapy and clinical outcomes in health care-associated pneumonia: a UK cohort study. _Clin Infect Dis_ . 2011;53:107–113.
+- Chalmers J, Taylor JK, Singanayagam A, et al. Epidemiología, antibiotic therapy and clinical outcomes in health care-associated pneumonia: a UK cohort study. _Clin Infect Dis_. 2011;53:107–113.
 
-- El-Solh A, Pietrantoni C, Bhat A, et al. Microbiology of severe aspiration pneumonia in institutionalized elderly. _Am J Respir Crit Care Med_ . 2003;167:1650–1654.
+- El-Solh A, Pietrantoni C, Bhat A, et al. Microbiology of severe aspiration pneumonia in institutionalized elderly. _Am J Respir Crit Care Med_. 2003;167:1650–1654.
 
-- Ewig S, Welte T, Chastre J, Torres A. Rethinking the concepts of community-acquired and health-care-associated pneumonia. _Lancet Infect Dis_ . 2010;10:279–287.
+- Ewig S, Welte T, Chastre J, Torres A. Rethinking the concepts of community-acquired and health-care-associated pneumonia. _Lancet Infect Dis_. 2010;10:279–287.
 
-- González-Castillo J, Martín-Sánchez FJ, Llinares P, et al. Guidelines for the management of community-acquired pneumonia in the elderly patient. _Rev Esp Quimioter_ . 2014;27:69–86.
+- González-Castillo J, Martín-Sánchez FJ, Llinares P, et al. Guidelines for the management of community-acquired pneumonia in the elderly patient. _Rev Esp Quimioter_. 2014;27:69–86.
 
-- Jung YEG, Schluger NW. Advances in the diagnosis and treatment of latent tuberculosis infection. _Curr Opin Infect Dis_ . 2020;33(2):166–172.
+- Jung YEG, Schluger NW. Advances in the diagnosis and treatment of latent tuberculosis infection. _Curr Opin Infect Dis_. 2020;33(2):166–172.
 
-- Kikuchi R, Watabe N, Konno T, Mishina N, Sekizawa K, Sasaki H. High incidence of silent aspiration in elderly patients with community-acquired pneumonia. _Am J Respir Crit Care Med_ . 1994;150:251–253.
+- Kikuchi R, Watabe N, Konno T, Mishina N, Sekizawa K, Sasaki H. High incidence of silent aspiration in elderly patients with community-acquired pneumonia. _Am J Respir Crit Care Med_. 1994;150:251–253.
 
 <a id="p1697"></a>**[p. 1697]**
 
-- Kollef MH, Shorr A, Tabak YP, Gupta V, Liu LZ, Johannes RS. Epidemiology and outcomes of health-care-associated pneumonia: results from a large US database of culture-positive pneumonia. _Chest_ . 2005;128:3854–3862.
+- Kollef MH, Shorr A, Tabak YP, Gupta V, Liu LZ, Johannes RS. Epidemiology and outcomes of health-care-associated pneumonia: results from a large US database of culture-positive pneumonia. _Chest_. 2005;128:3854–3862.
 
-- Lim WS, Baudouin SV, George RC, et al; Pneumonia Guidelines Committee of the BTS Standards of Care Committee. BTS guidelines for the management of community acquired pneumonia in adults: update 2009. _Thorax_ . 2009;64:S1–S55.
+- Lim WS, Baudouin SV, George RC, et al; Pneumonia Guidelines Committee of the BTS Standards of Care Committee. BTS guidelines for the management of community acquired pneumonia in adults: update 2009. _Thorax_. 2009;64:S1–S55.
 
 - Metlay JP, Waterer GW, Long AC, et al. Diagnosis and treatment of adults with community-acquired pneumonia. An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America. _Am J Respir Crit Care Med._ 2019;200(7): e45–e67.
 
-- Musher DM, Thorner AR. Community-acquired pneumonia. _N Engl J Med_ . 2014;371:1619–1628.
+- Musher DM, Thorner AR. Community-acquired pneumonia. _N Engl J Med_. 2014;371:1619–1628.
 
-- Sader HS, Farrell DJ, Flamm RK, Jones RN. Antimicrobial susceptibility of Gram-negative organisms isolated from patients hospitalised with pneumonia in US and European hospitals: results from the SENTRY Antimicrobial Surveillance Program, 2009-2012. _Int J Antimicrob Agents_ . 2014;43:328–334.
+- Sader HS, Farrell DJ, Flamm RK, Jones RN. Antimicrobial susceptibility of Gram-negative organisms isolated from patients hospitalised with pneumonia in US and European hospitals: results from the SENTRY Antimicrobial Surveillance Program, 2009-2012. _Int J Antimicrob Agents_. 2014;43:328–334.
 
 - Salgueiro Rodríguez M. Tuberculosis en pacientes ancianos [Tuberculosis in elderly patients]. _An Med Interna._ 2002; 19(3):107–110.
 
-- Self WH, Courtney DM, McNaughton CD, Wunderink RG, Kline JA. High discordance of chest x-ray and computed tomography for detection of pulmonary opacities in ED patients: implications for diagnosing pneumonia. _Am J Emerg Med_ . 2013;31:401–405.
+- Self WH, Courtney DM, McNaughton CD, Wunderink RG, Kline JA. High discordance of chest x-ray and computed tomography for detection of pulmonary opacities in ED patients: implications for diagnosing pneumonia. _Am J Emerg Med_. 2013;31:401–405.
 
-- Shorr AF, Myers DE, Huang DB, Nathanson BH, Emons MF, Kollef MH. A risk score for identifying methicillin-resistant _S. aureus_ in patients presenting to the hospital with pneumonia. _BMC Infect Dis_ . 2013;13:268.
+- Shorr AF, Myers DE, Huang DB, Nathanson BH, Emons MF, Kollef MH. A risk score for identifying methicillin-resistant _S. aureus_ in patients presenting to the hospital with pneumonia. _BMC Infect Dis_. 2013;13:268.
 
-- Shorr AF, Zilberberg MD, Reichley R et al. Validation of a clinical score for assessing the risk of resistant pathogens in patients with pneumonia presenting to emergency department. _Clin Infect Dis_ . 2012;54:193–198.
+- Shorr AF, Zilberberg MD, Reichley R et al. Validation of a clinical score for assessing the risk of resistant pathogens in patients with pneumonia presenting to emergency department. _Clin Infect Dis_. 2012;54:193–198.
 
-- Stucker F, Herrmann F, Graf JD, Michel JP, Krause KH, Gavazzi G. Procalcitonin and infection in elderly patients. _J Am Geriatr Soc_ . 2005;53:1392–1395.
+- Stucker F, Herrmann F, Graf JD, Michel JP, Krause KH, Gavazzi G. Procalcitonin and infection in elderly patients. _J Am Geriatr Soc_. 2005;53:1392–1395.
 
-- Taylor JK, Flemming GB, Singanayagam A, Hill AT, Chalmers J. Risk factors for aspiration in community-acquired pneumonia: analysis of hospitalized UK cohort. _Am J Med_ . 2013;126:995–1001.
+- Taylor JK, Flemming GB, Singanayagam A, Hill AT, Chalmers J. Risk factors for aspiration in community-acquired pneumonia: analysis of hospitalized UK cohort. _Am J Med_. 2013;126:995–1001.
 
-- van der Maarel-Wierink CD, Vanobbergen JN, Bronkhorst EM, Schols JM, de Baat C. Risk factors for aspiration pneumonia in frail patient. _J Am Med Dir Assoc_ . 2011;12:244–254.
+- van der Maarel-Wierink CD, Vanobbergen JN, Bronkhorst EM, Schols JM, de Baat C. Risk factors for aspiration pneumonia in frail patient. _J Am Med Dir Assoc_. 2011;12:244–254.
 
-- von Baum H, Welte T, Marre R, Suttorp N, Ewig S. Community-acquired pneumonia through _Enterobacteriaceae_ and _Pseudomonas aeruginosa_ : diagnosis, incidence and predictors. _Eur Respir J_ . 2010;35:598–605.
+- von Baum H, Welte T, Marre R, Suttorp N, Ewig S. Community-acquired pneumonia through _Enterobacteriaceae_ and _Pseudomonas aeruginosa_: diagnosis, incidence and predictors. _Eur Respir J_. 2010;35:598–605.
 
 - UpToDate. https&#58;//www-uptodate-com.m-husc.a17.csinet.es/contents/treatment-of-drug-resistant-pulmonary-tuberculosis-in-adults?search=tuberculosis&source=search_result&selectedTitle=8~150&usage_type=default&display_rank=8.

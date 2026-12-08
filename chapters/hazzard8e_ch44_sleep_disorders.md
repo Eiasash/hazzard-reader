@@ -39,7 +39,7 @@ Many experts believe that the age-related changes in sleep are due to a decrease
 
 ![Figure 44-1](hazzard8e_ch44_figure44-1.webp)
 
-> *FIGURE 44-1. Change in sleep stages with age. Time spent in wake after sleep onset (WASO) increases significantly while time spent in slow wave sleep (SWS) decreases with age. REM, rapid eye movement. (Reproduced with permission from Krieger MH, Roth T, Dement WC. _Principles and Practices of Sleep Medicine_ . 5th ed. St. Louis, MO: Elsevier Saunders; 2011.)*
+> *FIGURE 44-1. Change in sleep stages with age. Time spent in wake after sleep onset (WASO) increases significantly while time spent in slow wave sleep (SWS) decreases with age. REM, rapid eye movement. (Reproduced with permission from Krieger MH, Roth T, Dement WC. _Principles and Practices of Sleep Medicine_. 5th ed. St. Louis, MO: Elsevier Saunders; 2011.)*
 
 Many of the illnesses associated with aging can disrupt sleep, which may inhibit the normal progression through sleep stages. Thus, chronological age itself may not be the greatest predictor of sleep quality. Numerous epidemiologic studies have found a U- or J-shaped relationship between sleep time and subsequent mortality with both long and short sleep durations being associated with an increased risk of death. The cause of this relationship is still unknown given all of the potential confounders, despite controlling for known comorbidities. Changes in sleep architecture in aging may contribute to metabolic changes that occur in older adults. For instance, N3 sleep is associated with growth hormone secretion and the reduction in N3 sleep with aging may be partly responsible for the decrease in growth hormone in older men. Decreased sleep has also been linked to the metabolic conditions that impact healthy aging such as obesity and diabetes mellitus. Given the link between insufficient and fragmented sleep, quality of life, and health outcomes, there is a need for awareness, evaluation, and treatment of sleep disorders that commonly affect older adults.
 
@@ -51,7 +51,7 @@ Sleep-disordered breathing (SDB) is characterized by disturbed respiration durin
 
 ![Figure 44-2](hazzard8e_ch44_figure44-2.webp)
 
-> *FIGURE 44-2. Obstructive versus central sleep apnea. (Reproduced with permission from Krieger MH, Roth T, Dement WC. _Principles and Practices of Sleep Medicine_ . 5th ed. St. Louis, MO: Elsevier Saunders; 2011.)*
+> *FIGURE 44-2. Obstructive versus central sleep apnea. (Reproduced with permission from Krieger MH, Roth T, Dement WC. _Principles and Practices of Sleep Medicine_. 5th ed. St. Louis, MO: Elsevier Saunders; 2011.)*
 
 OSA is by far the most common sleep-related breathing disorder; however, there is often overlap between the two clinical syndromes. CSA can be associated with several different clinical conditions. Heart failure is the most commonly recognized cause of CSA and is often characterized by Cheyne-Stokes respiration, which is periodic cycling between hypoventilation and hyperventilation ( **Figure 44-3** ). Other common causes of CSA include stroke, opioid use, and hypoventilation syndromes. The severity of SDB is generally determined by the apnea hypopnea index (AHI), which is the number of apneas and hypopneas per hour of sleep. SDB can be diagnosed when the AHI is greater than 15, or when it is greater than 5 with significant symptoms or related comorbidities. An AHI greater than 30 is generally considered to indicate severe SDB.
 
@@ -61,7 +61,7 @@ The consequences of respiratory events during sleep include arousals from sleep,
 
 ![Figure 44-3](hazzard8e_ch44_figure44-3.webp)
 
-> *FIGURE 44-3. This figure represents central sleep apnea with a Cheyne-Stokes breathing pattern. During the periods of apnea there is no chest or abdominal effort. (Reproduced with permission from Javaheri S, Randernath WJ. Opioid-induced central sleep apnea: mechanisms and therapies. _Sleep Med Clin_ . 2014;9[1]:49–56.)*
+> *FIGURE 44-3. This figure represents central sleep apnea with a Cheyne-Stokes breathing pattern. During the periods of apnea there is no chest or abdominal effort. (Reproduced with permission from Javaheri S, Randernath WJ. Opioid-induced central sleep apnea: mechanisms and therapies. _Sleep Med Clin_. 2014;9[1]:49–56.)*
 
 ### Epidemiology
 
@@ -83,7 +83,7 @@ The most significant immediate consequence of OSA is excessive daytime sleepines
 
 ![Figure 44-4](hazzard8e_ch44_figure44-4.webp)
 
-> *FIGURE 44-4. Association of obstructive sleep apnea (OSA) with age. Mild obstructive sleep apnea is shown in red while moderate to severe obstructive sleep apnea is shown in green. AHI, apnea hypopnea index. (Reproduced with permission from Norman D, Loredo JS. Obstructive sleep apnea in older adults. _Clin Geriatr Med_ . 2008;24[1]:151–165.)*
+> *FIGURE 44-4. Association of obstructive sleep apnea (OSA) with age. Mild obstructive sleep apnea is shown in red while moderate to severe obstructive sleep apnea is shown in green. AHI, apnea hypopnea index. (Reproduced with permission from Norman D, Loredo JS. Obstructive sleep apnea in older adults. _Clin Geriatr Med_. 2008;24[1]:151–165.)*
 
 The association between SDB and these comorbidities is likely multifactorial. SDB results in sleep fragmentation, which has been shown to increase sympathetic nervous system activation, increase nocturnal cortisol levels, and interfere with insulin sensitivity. The potential downstream effects of these neurohumoral changes include the development of hypertension and diabetes. Increased intrathoracic pressure can occur and increase atrial natriuretic peptide levels potentially contributing to nocturia. Furthermore, the cyclic deoxygenation and reoxygenation that occurs with OSA leads to endothelial cell injury and inflammatory changes, which predispose to coronary and cerebral vascular disease ( **Figure 44-5** ). The intrathoracic pressure changes associated with increasing respiratory effort against a closed airway can lead to esophageal reflux as well as potentially deleterious hemodynamic effects in heart failure.
 
@@ -105,7 +105,7 @@ Patients suspected of having SDB should be referred for sleep testing. An attend
 
 ![Figure 44-6](hazzard8e_ch44_figure44-6.webp)
 
-> *FIGURE 44-6. Friedman palate position. Positions 3 and 4 are associated with increased risk of obstructive sleep apnea (OSA). (Reproduced with permission from Friedman M, Ibrahim H, Bass L. Clinical staging for sleep-disordered breathing. _Otolaryngol Head Neck Surg_ . 2002;127[1]:13–21.)*
+> *FIGURE 44-6. Friedman palate position. Positions 3 and 4 are associated with increased risk of obstructive sleep apnea (OSA). (Reproduced with permission from Friedman M, Ibrahim H, Bass L. Clinical staging for sleep-disordered breathing. _Otolaryngol Head Neck Surg_. 2002;127[1]:13–21.)*
 
 Such devices may be easier for some patients to self-administer, particularly those with cognitive or dexterity issues. However, these devices are not validated for the measurement of central apneas and should not be used in those taking alpha-adrenergic blocking medications or in those with atrial fibrillation. HSAT is only recommended for patients with a high pretest probability of having OSA who do not have significant cardiopulmonary comorbidities.
 
@@ -171,7 +171,7 @@ SDB is associated with significant mental and physical comorbidities. Given the 
 
 ![Figure 44-7](hazzard8e_ch44_figure44-7.webp)
 
-> *FIGURE 44-7. Periodic leg movements in sleep (PLMS) seen on polysomnography (PSG). (Reproduced with permission from Avidan AY. Sleep disorders in the older patient. _Prim Care_ . 2005;32[2]:563–586.)*
+> *FIGURE 44-7. Periodic leg movements in sleep (PLMS) seen on polysomnography (PSG). (Reproduced with permission from Avidan AY. Sleep disorders in the older patient. _Prim Care_. 2005;32[2]:563–586.)*
 
 Insomnia is an important comorbidity of SDB. In fact, SDB itself may contribute to insomnia by disrupting sleep architecture and even preventing stable sleep onset due to OSA respiratory events. Sometimes insomnia improves with the treatment of SDB. However, insomnia may be exacerbated by the invasiveness of positive airway pressure or mandibular advancement. For a successful treatment outcome both disorders must be addressed. SDB and other mental illnesses such as anxiety, depression, and posttraumatic stress are frequently present in the same patient. Once again, the SDB may exacerbate some of the symptoms of these mental illnesses, and these illnesses may present barriers to acceptance of therapy.
 
@@ -273,7 +273,7 @@ There is an association between neurodegenerative disorders and RBD, particularl
 
 ![Figure 44-8](hazzard8e_ch44_figure44-8.webp)
 
-> *FIGURE 44-8. Relationship between the diagnosis of idiopathic REM behavior disorder (IRBD) and the development of a neurodegenerative disorder. (Reproduced with permission from Iranzo A, Tolosa E, Gelpi E, et al. Neurodegenerative disease status and post-mortem pathology in idiopathic rapid-eye-movement sleep behaviour disorder: an observational cohort study. _Lancet Neurol_ . 2013;12[5]:443–453.)*
+> *FIGURE 44-8. Relationship between the diagnosis of idiopathic REM behavior disorder (IRBD) and the development of a neurodegenerative disorder. (Reproduced with permission from Iranzo A, Tolosa E, Gelpi E, et al. Neurodegenerative disease status and post-mortem pathology in idiopathic rapid-eye-movement sleep behaviour disorder: an observational cohort study. _Lancet Neurol_. 2013;12[5]:443–453.)*
 
 RBD is also strongly linked with narcolepsy, which may be a different form of REM sleep motor-behavior dysregulation. The RBD may be worsened by the use of SSRIs to treat cataplexy. Other neurologic disorders have been associated with RBD including cerebrovascular disease, multiple sclerosis, Guillain-Barre syndrome, normal pressure hydrocephalus, Tourette syndrome, and autism.
 
@@ -531,60 +531,60 @@ The presence of dementia and other neurodegenerative disorders may impact therap
 - Check medications for sedating/alerting effects.
 
 ## Further Reading
-- Allen RP, Chen C, Garcia-Borreguero D, et al. Comparison of pregabalin with pramipexole for restless legs syndrome. _N Engl J Med_ . 2014;370(7):621–631.
+- Allen RP, Chen C, Garcia-Borreguero D, et al. Comparison of pregabalin with pramipexole for restless legs syndrome. _N Engl J Med_. 2014;370(7):621–631.
 
-- American Academy of Sleep Medicine. _International Classification of Sleep Disorders_ . 3rd ed. Darien, IL: American Academy of Sleep Medicine; 2014.
+- American Academy of Sleep Medicine. _International Classification of Sleep Disorders_. 3rd ed. Darien, IL: American Academy of Sleep Medicine; 2014.
 
-- American Geriatrics Society 2019 Updated AGS Beers Criteria<sup>®</sup> for Potentially Inappropriate Medication Use in Older Adults. _J Am Geriatr Soc_ . 2019;67(4):674–694.
+- American Geriatrics Society 2019 Updated AGS Beers Criteria<sup>®</sup> for Potentially Inappropriate Medication Use in Older Adults. _J Am Geriatr Soc_. 2019;67(4):674–694.
 
-- Auger RR, Burgess HJ, Emens JS, Deriy LV, Thomas SM, Sharkey KM. Clinical Practice Guideline for the Treatment of Intrinsic Circadian Rhythm Sleep-Wake Disorders: Advanced Sleep-Wake Phase Disorder (ASWPD), Delayed Sleep-Wake Phase Disorder (DSWPD), Non-24-Hour Sleep-Wake Rhythm Disorder (N24SWD), and Irregular Sleep-Wake Rhythm Disorder (ISWRD). An Update for 2015: An American Academy of Sleep Medicine Clinical Practice Guideline. _J Clin Sleep Med_ . 2015; 11(10):1199–1236.
+- Auger RR, Burgess HJ, Emens JS, Deriy LV, Thomas SM, Sharkey KM. Clinical Practice Guideline for the Treatment of Intrinsic Circadian Rhythm Sleep-Wake Disorders: Advanced Sleep-Wake Phase Disorder (ASWPD), Delayed Sleep-Wake Phase Disorder (DSWPD), Non-24-Hour Sleep-Wake Rhythm Disorder (N24SWD), and Irregular Sleep-Wake Rhythm Disorder (ISWRD). An Update for 2015: An American Academy of Sleep Medicine Clinical Practice Guideline. _J Clin Sleep Med_. 2015; 11(10):1199–1236.
 
-- Aurora RN, Kristo DA, Bista SR, et al. The treatment of restless legs syndrome and periodic limb movement disorder in adults—an update for 2012: practice parameters with an evidence-based systematic review and meta-analyses. _Sleep_ . 2012;35(8):1039–1062.
+- Aurora RN, Kristo DA, Bista SR, et al. The treatment of restless legs syndrome and periodic limb movement disorder in adults—an update for 2012: practice parameters with an evidence-based systematic review and meta-analyses. _Sleep_. 2012;35(8):1039–1062.
 
-- Aurora RN, Zak RS, Maganti RK, et al. Best practice guide for the treatment of REM sleep behavior disorder (RBD). _J Clin Sleep Med_ . 2010;6(1):85–95.
+- Aurora RN, Zak RS, Maganti RK, et al. Best practice guide for the treatment of REM sleep behavior disorder (RBD). _J Clin Sleep Med_. 2010;6(1):85–95.
 
-- Bloom HG, Ahmed I, Alessi CA, et al. Evidence-based recommendations for the assessment and management of sleep disorders in older persons. _J Am Geriatr Soc_ . 2009;57(5):761–789.
+- Bloom HG, Ahmed I, Alessi CA, et al. Evidence-based recommendations for the assessment and management of sleep disorders in older persons. _J Am Geriatr Soc_. 2009;57(5):761–789.
 
-- Cowie MR, Woehrle H, Wegscheider K, et al. Adaptive servo-ventilation for central sleep apnea in systolic heart failure. _N Engl J Med_ . 2015;373(12):1095–1105.
+- Cowie MR, Woehrle H, Wegscheider K, et al. Adaptive servo-ventilation for central sleep apnea in systolic heart failure. _N Engl J Med_. 2015;373(12):1095–1105.
 
-- Donovan LM, Kapur VK. Prevalence and characteristics of central compared to obstructive sleep apnea: analyses from the sleep heart health study cohort. _Sleep_ . 2016;39(7):1353–1359.
+- Donovan LM, Kapur VK. Prevalence and characteristics of central compared to obstructive sleep apnea: analyses from the sleep heart health study cohort. _Sleep_. 2016;39(7):1353–1359.
 
-- Epstein LJ, Kristo D, Strollo PJ Jr, et al. Clinical guideline for the evaluation, management and long-term care of obstructive sleep apnea in adults. _J Clin Sleep Med_ . 2009;5(3):263–276.
+- Epstein LJ, Kristo D, Strollo PJ Jr, et al. Clinical guideline for the evaluation, management and long-term care of obstructive sleep apnea in adults. _J Clin Sleep Med_. 2009;5(3):263–276.
 
-- Espie CA, MacMahon KM, Kelly HL, et al. Randomized clinical effectiveness trial of nurse-administered small-group cognitive behavior therapy for persistent insomnia in general practice. _Sleep_ . 2007;30(5):574–584.
+- Espie CA, MacMahon KM, Kelly HL, et al. Randomized clinical effectiveness trial of nurse-administered small-group cognitive behavior therapy for persistent insomnia in general practice. _Sleep_. 2007;30(5):574–584.
 
-- Kapur VK, Auckley DH, Chowdhuri S, et al. Clinical practice guideline for diagnostic testing for adult obstructive sleep apnea: an American Academy of Sleep Medicine Clinical Practice Guideline. _J Clin Sleep Med_ . 2017;13(3): 479–504.
+- Kapur VK, Auckley DH, Chowdhuri S, et al. Clinical practice guideline for diagnostic testing for adult obstructive sleep apnea: an American Academy of Sleep Medicine Clinical Practice Guideline. _J Clin Sleep Med_. 2017;13(3): 479–504.
 
 - Kripke DF, Langer RD, Elliott JA, Klauber MR, Rex KM. Mortality related to actigraphic long and short sleep. _Sleep Med._ 2011;12(1):28–33.
 
-- Mander BA, Winer JR, Walker MP. Sleep and human aging. _Neuron_ . 2017;94(1):19–36.
+- Mander BA, Winer JR, Walker MP. Sleep and human aging. _Neuron_. 2017;94(1):19–36.
 
-- Martínez-García M, Chiner E, Hernández L, et al. Obstructive sleep apnoea in the elderly: role of continuous positive airway pressure treatment. _Eur Respir J_ . 2015;46(1):142–151.
+- Martínez-García M, Chiner E, Hernández L, et al. Obstructive sleep apnoea in the elderly: role of continuous positive airway pressure treatment. _Eur Respir J_. 2015;46(1):142–151.
 
 <a id="p664"></a>**[p. 664]**
 
-- McCurry SM, Pike KC, Vitiello MV, et al. Increasing walking and bright light exposure to improve sleep in community-dwelling persons with Alzheimer’s disease: results of a randomized, controlled trial. _J Am Geriatr Soc_ . 2011;59(8):1393–1402.
+- McCurry SM, Pike KC, Vitiello MV, et al. Increasing walking and bright light exposure to improve sleep in community-dwelling persons with Alzheimer’s disease: results of a randomized, controlled trial. _J Am Geriatr Soc_. 2011;59(8):1393–1402.
 
-- McMillan A, Bratton DJ, Faria R, et al. Continuous positive airway pressure in older people with obstructive sleep apnoea syndrome (PREDICT): a 12-month, multicentre, randomised trial. _Lancet Respir Med_ . 2014;2(10): 804–812.
+- McMillan A, Bratton DJ, Faria R, et al. Continuous positive airway pressure in older people with obstructive sleep apnoea syndrome (PREDICT): a 12-month, multicentre, randomised trial. _Lancet Respir Med_. 2014;2(10): 804–812.
 
-- Posadas T, Oscullo G, Zaldívar E, et al. Treatment with CPAP in elderly patients with obstructive sleep apnoea. _J Clin Med_ . 2020;9(2):546.
+- Posadas T, Oscullo G, Zaldívar E, et al. Treatment with CPAP in elderly patients with obstructive sleep apnoea. _J Clin Med_. 2020;9(2):546.
 
-- Qaseem A, Kansagara D, Forciea MA, Cooke M, Denberg TD. Clinical Guidelines Committee of the American College of Physicians. Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians. _Ann Intern Med_ . 2016;165(2):125-133.
+- Qaseem A, Kansagara D, Forciea MA, Cooke M, Denberg TD. Clinical Guidelines Committee of the American College of Physicians. Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians. _Ann Intern Med_. 2016;165(2):125-133.
 
-- Raggi A, Ferri R. Sleep disorders in neurodegenerative diseases. _Eur J Neurol_ . 2010;17:1326–1338.
+- Raggi A, Ferri R. Sleep disorders in neurodegenerative diseases. _Eur J Neurol_. 2010;17:1326–1338.
 
-- Ramar K, Dort LC, Katz SG, et al. Clinical practice guideline for the treatment of obstructive sleep apnea and snoring with oral appliance therapy: an update for 2015. _J Clin Sleep Med_ . 2015;11(7):773–827.
+- Ramar K, Dort LC, Katz SG, et al. Clinical practice guideline for the treatment of obstructive sleep apnea and snoring with oral appliance therapy: an update for 2015. _J Clin Sleep Med_. 2015;11(7):773–827.
 
-- Richards KC, Lambert C, Beck CK, et al. Strength training, walking, and social activity improve sleep in nursing home and assisted living residents: randomized controlled trial. _J Am Geriatr Soc_ . 2011;59(2):214–223.
+- Richards KC, Lambert C, Beck CK, et al. Strength training, walking, and social activity improve sleep in nursing home and assisted living residents: randomized controlled trial. _J Am Geriatr Soc_. 2011;59(2):214–223.
 
-- Sateia MJ, Buysse DJ, Krystal AD, Neubauer DN, Heald JL. Clinical Practice Guideline for the Pharmacologic Treatment of Chronic Insomnia in Adults: An American Academy of Sleep Medicine Clinical Practice Guideline. _J Clin Sleep Med_ . 2017;13(2):307–349.
+- Sateia MJ, Buysse DJ, Krystal AD, Neubauer DN, Heald JL. Clinical Practice Guideline for the Pharmacologic Treatment of Chronic Insomnia in Adults: An American Academy of Sleep Medicine Clinical Practice Guideline. _J Clin Sleep Med_. 2017;13(2):307–349.
 
-- Spira AP, Covinsky K, Rebok GW, et al. Objectively measured sleep quality and nursing home placement in older women. _J Am Geriatr Soc_ . 2012;60(7):1237–1243.
+- Spira AP, Covinsky K, Rebok GW, et al. Objectively measured sleep quality and nursing home placement in older women. _J Am Geriatr Soc_. 2012;60(7):1237–1243.
 
-- Stone KL, Blackwell TL, Ancoli-Israel S, et al. Sleep disturbances and risk of falls in older community-dwelling men: the outcomes of Sleep Disorders in Older Men (MrOS Sleep) study. _J Am Geriatr Soc_ . 2014;62(2):299–305.
+- Stone KL, Blackwell TL, Ancoli-Israel S, et al. Sleep disturbances and risk of falls in older community-dwelling men: the outcomes of Sleep Disorders in Older Men (MrOS Sleep) study. _J Am Geriatr Soc_. 2014;62(2):299–305.
 
-- Webster L, Costafreda Gonzalez S, Stringer A, et al. Measuring the prevalence of sleep disturbances in people with dementia living in care homes: a systematic review and meta-analysis. _Sleep_ . 2020;43(4):zsz251.
+- Webster L, Costafreda Gonzalez S, Stringer A, et al. Measuring the prevalence of sleep disturbances in people with dementia living in care homes: a systematic review and meta-analysis. _Sleep_. 2020;43(4):zsz251.
 
-- Xie L, Kang H, Xu Q, et al. Sleep drives metabolite clearance from the adult brain. _Science_ . 2013;342(6156):373–377.
+- Xie L, Kang H, Xu Q, et al. Sleep drives metabolite clearance from the adult brain. _Science_. 2013;342(6156):373–377.
 
-- Yu J, Zhou Z, McEvoy RD, et al. Association of positive airway pressure with cardiovascular events and death in adults with sleep apnea: a systematic review and meta-analysis. _JAMA_ . 2017;318(2):156–166.
+- Yu J, Zhou Z, McEvoy RD, et al. Association of positive airway pressure with cardiovascular events and death in adults with sleep apnea: a systematic review and meta-analysis. _JAMA_. 2017;318(2):156–166.
