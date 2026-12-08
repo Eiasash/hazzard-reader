@@ -13292,20 +13292,20 @@
     "id": "ch16-study-1",
     "chapter": "16",
     "front": "What distinguishes short-stay from long-stay goals?",
-    "back": "After an acute illness, stabilization and recovery of sufficient function to return home may be realistic. Long-stay care often emphasizes maintaining abilities, comfort and quality of life (p224, p227).",
+    "back": "After an acute illness, short-stay care focuses on skilled nursing, rehabilitation, nutrition, and medical stabilization to recover enough function to return home or to a less intensive setting. Long-stay care emphasizes maintaining existing abilities, active primary care, autonomy, comfort, and quality of life in a homelike environment (p222, p224, p227).",
     "questionIds": [],
     "recallKeys": [
       "16s:1"
     ],
     "fromRecall": true,
-    "anchor": "p224",
-    "page": 224
+    "anchor": "p222",
+    "page": 222
   },
   {
     "id": "ch16-study-2",
     "chapter": "16",
     "front": "Who may detect an important change before the clinician sees the resident?",
-    "back": "Direct-care staff who know the resident's usual mobility, intake and behavior. Include their observations in the assessment (p221, p223).",
+    "back": "Direct-care staff—especially certified nursing assistants (CNAs)—who know the resident's usual mobility, intake, and behavior from daily care; their observations are crucial to developing and updating the individualized care plan (p221, p223).",
     "questionIds": [],
     "recallKeys": [
       "16s:2"
@@ -13317,8 +13317,8 @@
   {
     "id": "ch16-study-3",
     "chapter": "16",
-    "front": "What makes an interdisciplinary plan actionable?",
-    "back": "Specify the problem, the goal agreed with the resident, the intervention, the responsible team members and a review date (p225).",
+    "front": "What makes an interdisciplinary care plan actionable?",
+    "back": "It specifies the physical, psychosocial, or behavioral problem, the goal agreed with the resident, the concrete interventions, the responsible team disciplines, and target review dates, and is reviewed by the primary clinician (p225, p227).",
     "questionIds": [],
     "recallKeys": [
       "16s:3"
@@ -13330,21 +13330,21 @@
   {
     "id": "ch16-study-4",
     "chapter": "16",
-    "front": "Why document function on entry as well as diagnoses?",
-    "back": "A baseline allows the team to distinguish established impairments from relocation effects or a new and potentially reversible decline (p226).",
+    "front": "Why document baseline function on admission as well as medical diagnoses?",
+    "back": "Mental and functional status are at least as important as medical diagnoses in the nursing home; a clear baseline lets the team distinguish established impairments from early relocation effects or a new, potentially reversible decline (p223, p226).",
     "questionIds": [],
     "recallKeys": [
       "16s:4"
     ],
     "fromRecall": true,
-    "anchor": "p226",
-    "page": 226
+    "anchor": "p223",
+    "page": 223
   },
   {
     "id": "ch16-study-6",
     "chapter": "16",
     "front": "What should a pharmacist check in the transferred medication list?",
-    "back": "Reconcile the list and check indications, interactions with other drugs or diseases, stop dates and the planned monitoring (p227).",
+    "back": "Reconcile the medication list and review high-risk medications, appropriate indications, drug–drug and drug–disease interactions, stop dates, and monitoring parameters (p227).",
     "questionIds": [],
     "recallKeys": [
       "16s:6"
@@ -13357,7 +13357,7 @@
     "id": "ch16-study-7",
     "chapter": "16",
     "front": "Which nutrition intervention may be missed when weight falls?",
-    "back": "Review intake, food preferences and whether a restrictive diet is both unnecessary and unappetizing (p227).",
+    "back": "Evaluating food preferences and whether a restrictive diet is medically unnecessary and unappetizing, while investigating treatable medical, psychiatric, and functional causes of poor intake and reporting weight loss to nursing and medical staff (p227, p231).",
     "questionIds": [],
     "recallKeys": [
       "16s:7"
@@ -13369,8 +13369,8 @@
   {
     "id": "ch16-study-8",
     "chapter": "16",
-    "front": "What is a reasonable therapy goal when further gains are unlikely?",
-    "back": "Preserve current abilities. Environmental changes may support function or allow discharge even when recovery is limited (p227).",
+    "front": "What is a reasonable rehabilitation goal when further functional gains are unlikely?",
+    "back": "Maintaining existing abilities; small functional gains and environmental modifications can meaningfully support daily function, quality of life, or discharge even when full recovery is unrealistic (p227).",
     "questionIds": [],
     "recallKeys": [
       "16s:8"
@@ -13380,23 +13380,10 @@
     "page": 227
   },
   {
-    "id": "ch16-study-9",
-    "chapter": "16",
-    "front": "What proportion of people admitted from hospital are readmitted within a month in the chapter's figures?",
-    "back": "About one in five within 30 days (p230).",
-    "questionIds": [],
-    "recallKeys": [
-      "16s:9"
-    ],
-    "fromRecall": true,
-    "anchor": "p230",
-    "page": 230
-  },
-  {
     "id": "ch16-study-10",
     "chapter": "16",
     "front": "Why can a hospital transfer permanently alter baseline function?",
-    "back": "Bed rest can cause deconditioning and loss of transfer or walking ability. Delirium, devices, infection and pressure injuries can compound the decline (p230).",
+    "back": "Hospitalization—especially hazardous in dementia—exposes residents to delirium and immobility-related iatrogenic harms including deconditioning (difficulty regaining ambulation or transfers), hospital-acquired infections, incontinence and catheter use, polypharmacy and adverse drug effects, and pressure ulcers (p230).",
     "questionIds": [],
     "recallKeys": [
       "16s:10"
@@ -13408,8 +13395,8 @@
   {
     "id": "ch16-study-11",
     "chapter": "16",
-    "front": "What does INTERACT add when an acute illness develops?",
-    "back": "Early recognition and a structured on-site assessment, timely treatment when feasible, and prompt transfer when the resident needs hospital resources (p230, p233).",
+    "front": "What does the Interventions to Reduce Acute Care Transfers (INTERACT) program add when an acute illness develops?",
+    "back": "Early recognition before conditions become severe, structured onsite assessment across 10 common transfer conditions (with explicit notification criteria—such as temperature above 38.1 °C [100.5 °F], oxygen saturation below 90%, respiratory rate above 28/min or below 10/min, systolic blood pressure below 90 mm Hg or above 200 mm Hg, or inability to eat or drink in lower respiratory infection), timely onsite treatment with vital-sign monitoring every 4 to 8 hours when safe, and prompt transfer when hospital resources are needed (p230, p232–233).",
     "questionIds": [],
     "recallKeys": [
       "16s:11"
@@ -13421,8 +13408,8 @@
   {
     "id": "ch16-study-12",
     "chapter": "16",
-    "front": "Which bladder-drainage method reduces catheter-associated urinary tract infection (UTI) risk in neurogenic bladder after paraplegia?",
-    "back": "Intermittent catheterization when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also Table 16-6, p232).",
+    "front": "Which bladder-drainage method reduces catheter-associated urinary tract infection risk in neurogenic bladder after paraplegia?",
+    "back": "Intermittent straight catheterization (two to four or more times daily, keeping residual urine generally below 300 to 400 mL) when practical, because it avoids continuous exposure to an indwelling catheter (Chapter 47, p715–716; see also p232).",
     "questionIds": [],
     "recallKeys": [
       "16s:12"
@@ -13436,7 +13423,7 @@
     "id": "ch16-study-13",
     "chapter": "16",
     "front": "Should chronic catheter use itself trigger continuous antibiotic prophylaxis?",
-    "back": "No. The prophylaxis row specifically advises against continuous antibiotics in chronically catheterized residents (p232).",
+    "back": "No. The preventive practices table explicitly advises that chronically catheterized residents should not be treated with continuous antimicrobial prophylaxis; routine monthly surveillance cultures and arbitrary monthly catheter changes are also not recommended (p232; Chapter 47, p715–716; Patel et al., 2022).",
     "questionIds": [],
     "recallKeys": [
       "16s:13"
@@ -13448,8 +13435,8 @@
   {
     "id": "ch16-study-14",
     "chapter": "16",
-    "front": "Why discuss goals before an acute illness?",
-    "back": "Advance planning allows the resident or proxy to consider whether treatment on site, hospitalization or comfort care fits the resident's preferences and likely benefit (p232–234).",
+    "front": "Why discuss goals of care before an acute illness develops?",
+    "back": "Proactive advance care planning—extending beyond Do Not Resuscitate (DNR) to include Do Not Hospitalize (DNH) orders when appropriate—allows the resident or surrogate to weigh whether onsite treatment, hospitalization, or comfort-focused care aligns with personal preferences and likely benefit before a crisis occurs (p232–235).",
     "questionIds": [],
     "recallKeys": [
       "16s:14"
@@ -13462,14 +13449,14 @@
     "id": "ch16-study-15",
     "chapter": "16",
     "front": "Where does autonomy enter routine long-term care?",
-    "back": "Residents with capacity may choose daily routines and voice preferences about care. When capacity is impaired, involve the appropriate surrogate and continue to attend to the resident's wishes (p234).",
+    "back": "Autonomy matters daily for residents with decision-making capacity (everyday choices such as mealtimes, sleeping hours, and preferred activities, which institutional routines and paternalism can erode) as well as for those with impaired capacity, who should still participate in decisions they can manage alongside an appropriate surrogate (p227, p234).",
     "questionIds": [],
     "recallKeys": [
       "16s:15"
     ],
     "fromRecall": true,
-    "anchor": "p234",
-    "page": 234
+    "anchor": "p227",
+    "page": 227
   },
   {
     "id": "ch39-study-1",
@@ -16114,7 +16101,7 @@
     "id": "ch86-study-1",
     "chapter": "86",
     "front": "Which liver test abnormalities should prompt investigation instead of attribution to age?",
-    "back": "Aminotransferases, bilirubin and alkaline phosphatase do not normally rise solely because of aging. Coagulation factors also remain largely stable (p1338).",
+    "back": "Traditional liver chemistries—aminotransferases, bilirubin, alkaline phosphatase, and gamma-glutamyl transpeptidase (GGT)—and coagulation factors do not change solely because of aging. Serum albumin declines slightly but typically stays within the normal range, so markedly low albumin or abnormal liver tests always warrant evaluation (p1338).",
     "questionIds": [],
     "recallKeys": [
       "86s:1"
@@ -16126,21 +16113,22 @@
   {
     "id": "ch86-study-2",
     "chapter": "86",
-    "front": "Which component of drug metabolism is relatively preserved?",
-    "back": "Phase II conjugation. Phase I metabolism of some drugs falls by as much as half (p1338).",
+    "front": "Which component of hepatic drug metabolism is relatively preserved with aging, and how should phase I drugs be dosed?",
+    "back": "Phase II cytosolic conjugation remains unaffected by aging, whereas phase I microsomal cytochrome P450 metabolism decreases by as much as 50% for several drugs. Start medications heavily metabolized by the liver at doses 30% to 40% lower than average middle-aged adult doses and titrate slowly (p1338, p1342).",
     "questionIds": [],
     "recallKeys": [
       "86s:2"
     ],
     "fromRecall": true,
-    "anchor": "p1338",
-    "page": 1338
+    "anchor": "p450",
+    "page": 450,
+    "readChapter": "31"
   },
   {
     "id": "ch86-study-3",
     "chapter": "86",
-    "front": "Which antibody supports primary biliary cholangitis in cholestatic liver disease?",
-    "back": "Antimitochondrial M2 antibody. Ursodeoxycholic acid slows progression, and fat-soluble vitamin malabsorption also needs attention (p1342).",
+    "front": "Which antibody supports primary biliary cholangitis in cholestatic liver disease, and what are the treatment priorities?",
+    "back": "Antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific, making biopsy rarely needed. Treat pruritus, correct fat-soluble vitamin malabsorption (preventing osteoporosis), and give ursodeoxycholic acid (UDCA) to slow progression (p1342). In current practice, obeticholic acid's PBC indication was withdrawn in November 2025; elafibranor and seladelpar are approved second-line options outside decompensated cirrhosis (2025–2026 prescribing guidance; Harrison 22e, p2711).",
     "questionIds": [],
     "recallKeys": [
       "86s:3"
@@ -16152,8 +16140,8 @@
   {
     "id": "ch86-study-4",
     "chapter": "86",
-    "front": "How is suspected primary sclerosing cholangitis usually assessed?",
-    "back": "Cholangiography, generally MRCP initially. ERCP can also treat a dominant stricture (p1342–1343).",
+    "front": "How is suspected primary sclerosing cholangitis usually assessed, and what are the four keys to management?",
+    "back": "Diagnose by cholangiography—initially magnetic resonance cholangiopancreatography (MRCP); endoscopic retrograde cholangiopancreatography (ERCP) is both diagnostic and therapeutic, whereas biopsy is rarely required. With no approved medical therapy, management focuses on (1) pruritus control, (2) treating ascending cholangitis, (3) endoscopic dilation and stenting of dominant strictures, and (4) cholangiocarcinoma surveillance (annual MRI/MRCP where available) (p1342–1343).",
     "questionIds": [],
     "recallKeys": [
       "86s:4"
@@ -16165,8 +16153,8 @@
   {
     "id": "ch86-study-5",
     "chapter": "86",
-    "front": "What should trigger a renewed search for bleeding, infection or medication effects in cirrhosis?",
-    "back": "A new episode of encephalopathy. Assess electrolytes and consider an intracranial bleed as well (p1343).",
+    "front": "What should trigger a renewed search for bleeding, infection, or medication effects in cirrhosis?",
+    "back": "Every new episode of hepatic encephalopathy. Always search for precipitating triggers: variceal hemorrhage, electrolyte disturbance, sedatives or sensorium-altering drugs, occult intracranial hemorrhage, and infection (such as spontaneous bacterial peritonitis) rather than attributing confusion to dementia (p1343).",
     "questionIds": [],
     "recallKeys": [
       "86s:5"
@@ -16178,8 +16166,8 @@
   {
     "id": "ch86-study-6",
     "chapter": "86",
-    "front": "Why might a patient stop taking lactulose?",
-    "back": "Taste, gas, loose stools and fecal incontinence may make treatment difficult to sustain (p1343).",
+    "front": "Why might an older patient with hepatic encephalopathy stop taking lactulose?",
+    "back": "Unpalatable taste, flatulence, loose stools, and fecal incontinence often make lactulose difficult to sustain; ask what the patient actually takes and coordinate caregiver, mobility, and continence support (p1343).",
     "questionIds": [],
     "recallKeys": [
       "86s:6"
@@ -16192,7 +16180,7 @@
     "id": "ch86-study-7",
     "chapter": "86",
     "front": "What distinguishes acute cholecystitis from ascending cholangitis anatomically?",
-    "back": "Cholecystitis is gallbladder inflammation, often following cystic-duct obstruction. Cholangitis involves infection in the biliary tree, often with common-duct obstruction (p1344–1345).",
+    "back": "Acute cholecystitis is gallbladder inflammation—typically from prolonged cystic-duct obstruction (or acalculous ischemia/inflammation in 5%–10%)—whereas ascending cholangitis is infection within the biliary tree, usually proximal to common bile duct obstruction (p1344–1345).",
     "questionIds": [],
     "recallKeys": [
       "86s:7"
@@ -16204,8 +16192,8 @@
   {
     "id": "ch86-study-8",
     "chapter": "86",
-    "front": "Which three findings suggest ascending cholangitis?",
-    "back": "Abdominal pain, fever and jaundice comprise Charcot's triad (p1345).",
+    "front": "Which three clinical findings suggest ascending cholangitis?",
+    "back": "Abdominal pain, jaundice, and fever—collectively known as Charcot triad (p1345).",
     "questionIds": [],
     "recallKeys": [
       "86s:8"
@@ -16217,8 +16205,8 @@
   {
     "id": "ch86-study-9",
     "chapter": "86",
-    "front": "What does a negative ultrasound mean for possible common-duct stones?",
-    "back": "It does not reliably exclude them. The reported sensitivity is only 20% to 38%, and further imaging depends on the clinical suspicion (p1345).",
+    "front": "What does a negative transabdominal ultrasound mean when common bile duct stones are suspected?",
+    "back": "It does not exclude choledocholithiasis: ultrasound sensitivity for common-duct stones is only 20% to 38% (specificity 80%–100%). Proceed to MRCP (noninvasive) or endoscopic ultrasound (94% sensitivity, 95% specificity) when clinical suspicion persists (p1345).",
     "questionIds": [],
     "recallKeys": [
       "86s:9"
@@ -16230,8 +16218,8 @@
   {
     "id": "ch86-study-10",
     "chapter": "86",
-    "front": "How does ERCP differ from MRCP in the setting of obstruction?",
-    "back": "ERCP permits sphincterotomy, stone extraction or drainage; MRCP provides noninvasive imaging (p1345).",
+    "front": "How does ERCP differ from MRCP in biliary obstruction, and is ERCP safe in very old adults?",
+    "back": "MRCP provides noninvasive diagnostic imaging of biliary anatomy and stones, whereas ERCP is therapeutic—allowing biliary sphincterotomy, stone extraction, and stent drainage in cholangitis (at the risk of post-ERCP pancreatitis). ERCP is safe even in very advanced age (complications 6.3% in patients older than 90 years vs 8.4% in those aged 70–89), though symptomatic common-duct stone recurrence is higher over age 80 (20% vs 4% at age ≤50) (p1345–1346).",
     "questionIds": [],
     "recallKeys": [
       "86s:10"
@@ -16243,8 +16231,8 @@
   {
     "id": "ch86-study-11",
     "chapter": "86",
-    "front": "When is gallbladder drainage a reasonable alternative to immediate surgery?",
-    "back": "In acute cholecystitis when severe illness makes operation unsafe and gallbladder decompression is needed (p1346).",
+    "front": "When is percutaneous gallbladder drainage a reasonable alternative to immediate surgery in acute cholecystitis?",
+    "back": "In very ill older patients or those with severe comorbidities or cardiopulmonary instability (such as acute atrial fibrillation and pulmonary congestion) where general anesthesia and immediate laparoscopic cholecystectomy are unsafe; percutaneous cholecystostomy provides effective source control as a bridge to surgery or as definitive treatment, including in select cases of acalculous cholecystitis (p1346).",
     "questionIds": [],
     "recallKeys": [
       "86s:11"
@@ -16256,8 +16244,8 @@
   {
     "id": "ch86-study-12",
     "chapter": "86",
-    "front": "How do pancreatic weight, composition and bicarbonate secretion change with age?",
-    "back": "Fat and fibrosis increase, weight falls after the seventh decade, and bicarbonate output declines after the fourth decade (p1348).",
+    "front": "How do pancreatic weight, composition, duct caliber, and bicarbonate secretion change with normal aging?",
+    "back": "Fat and fibrosis increase while pancreatic weight decreases after the seventh decade; maximal secretin/cholecystokinin-stimulated juice volume rises until the fifth decade then declines; bicarbonate output declines steadily after the fourth decade; and the main duct widens slightly in the head and body (not the tail). Clinically apparent exocrine deficiency remains rare without underlying pathology (p1348).",
     "questionIds": [],
     "recallKeys": [
       "86s:12"
@@ -16269,8 +16257,8 @@
   {
     "id": "ch86-study-13",
     "chapter": "86",
-    "front": "Why is lipase valuable when acute pancreatitis presents late?",
-    "back": "It remains elevated for longer than amylase. Both are typically at least three times the upper limit of normal during acute pancreatitis (p1348).",
+    "front": "Why is serum lipase especially valuable when acute pancreatitis presents late?",
+    "back": "Lipase is more sensitive than amylase and remains elevated longer; both are typically at least three times the upper limit of normal in acute pancreatitis (p1348).",
     "questionIds": [],
     "recallKeys": [
       "86s:13"
@@ -16282,21 +16270,21 @@
   {
     "id": "ch86-study-14",
     "chapter": "86",
-    "front": "What diagnosis deserves particular attention in otherwise unexplained acute pancreatitis in an older person?",
-    "back": "An underlying pancreatic malignancy, particularly in the absence of gallstones or a history of substantial alcohol exposure (p1348).",
+    "front": "What diagnosis warrants particular suspicion in otherwise unexplained acute pancreatitis in an older adult?",
+    "back": "An underlying pancreatic malignancy—especially when gallstones and chronic excessive alcohol exposure are absent (also measure serum triglycerides on admission before bowel rest and fluids lower them) (p1338, p1348).",
     "questionIds": [],
     "recallKeys": [
       "86s:14"
     ],
     "fromRecall": true,
-    "anchor": "p1348",
-    "page": 1348
+    "anchor": "p1338",
+    "page": 1338
   },
   {
     "id": "ch86-study-15",
     "chapter": "86",
-    "front": "What treatment targets malabsorption in chronic pancreatitis?",
-    "back": "Pancreatic enzyme replacement. Normal serum enzyme concentrations do not exclude chronic disease (p1349).",
+    "front": "What treatment targets malabsorption in chronic pancreatitis, and do normal pancreatic enzymes exclude the diagnosis?",
+    "back": "Pancreatic enzyme replacement treats malabsorption. Normal or mildly elevated amylase and lipase do not exclude chronic pancreatitis because progressive parenchymal loss blunts enzyme elevation (p1349).",
     "questionIds": [],
     "recallKeys": [
       "86s:15"
@@ -19079,7 +19067,7 @@
     "id": "ch56-study-1",
     "chapter": "56",
     "front": "What bedside distinction separates mild cognitive impairment from dementia?",
-    "back": "People with mild cognitive impairment generally maintain independence despite measurable deficits; assess the effect on everyday functioning (p835–836).",
+    "back": "People with mild cognitive impairment (MCI) generally retain independence and function normally in society despite measurable cognitive deficits and structural brain changes, whereas dementia interferes with daily function and increases mortality (p835–836).",
     "questionIds": [],
     "recallKeys": [
       "56s:1"
@@ -19091,8 +19079,8 @@
   {
     "id": "ch56-study-2",
     "chapter": "56",
-    "front": "What annual transition rate from mild cognitive impairment does the chapter describe?",
-    "back": "About 10% to 15% progress to dementia annually in the evidence discussed; the figure is a group estimate (p836).",
+    "front": "What annual transition rate from mild cognitive impairment to dementia does the chapter describe?",
+    "back": "An annual conversion rate of 10% to 15% (most typically to Alzheimer disease) in the evidence discussed; treat this as a group estimate rather than an individual timetable (p836).",
     "questionIds": [],
     "recallKeys": [
       "56s:2"
@@ -19104,8 +19092,8 @@
   {
     "id": "ch56-study-3",
     "chapter": "56",
-    "front": "Why can similar autopsy findings accompany different cognitive trajectories?",
-    "back": "Resilience varies. Plaques, tangles, Lewy bodies and vascular abnormalities can be present even with preserved cognition (p837).",
+    "front": "Why can similar autopsy findings accompany very different cognitive trajectories?",
+    "back": "Because resistance and resilience vary among older adults: amyloid plaques, neurofibrillary tangles, Lewy bodies, vascular changes, cortical atrophy, and hippocampal sclerosis can be equally present at autopsy in people with cognitive decline or dementia and in those who maintained intact cognition (p837).",
     "questionIds": [],
     "recallKeys": [
       "56s:3"
@@ -19117,8 +19105,8 @@
   {
     "id": "ch56-study-4",
     "chapter": "56",
-    "front": "What changes can occur even when memory-processing regions retain most of their neurons?",
-    "back": "Synaptic loss, altered dendrites, glial changes and impaired circuitry can affect function (p838–839).",
+    "front": "What structural and cellular changes can impair memory even when memory-processing regions retain most of their neurons?",
+    "back": "Unbiased counts show normal aging does not cause substantial total neuron loss in memory-forming areas, but synaptic loss and remodeling (fewer presynaptic and postsynaptic terminals and dendritic spines), reduced neurogenesis, altered dendrites, glial activation, and impaired functional circuitry can still impair cognition (p838–839).",
     "questionIds": [],
     "recallKeys": [
       "56s:4"
@@ -19130,8 +19118,8 @@
   {
     "id": "ch56-study-5",
     "chapter": "56",
-    "front": "What is synaptic plasticity?",
-    "back": "The nervous system can reorganize pathways and alter synaptic strength, including long-term potentiation and depression (p836–837).",
+    "front": "What is synaptic plasticity, and what are its two main components?",
+    "back": "The brain's ability to reorganize, develop, and prune neural pathways. Its two cellular correlates of learning and memory are long-term potentiation (LTP) (rapid calcium influx enhancing excitability and membrane receptor insertion) and long-term depression (LTD) (receptor internalization decreasing excitability); aged rodents show impaired hippocampal CA1/dentate gyrus LTP and a lower LTD induction threshold (p836–837).",
     "questionIds": [],
     "recallKeys": [
       "56s:5"
@@ -19143,8 +19131,8 @@
   {
     "id": "ch56-study-6",
     "chapter": "56",
-    "front": "What links calcium handling to plasticity in aged rodents?",
-    "back": "Age-related changes in calcium channels and cellular buffering can alter the signals that change synaptic strength (p841–842).",
+    "front": "How do age-related changes in neuronal calcium handling impair plasticity in aged rodents?",
+    "back": "Aged rodent hippocampal CA1 pyramidal cells show increased L-type Ca²⁺ channel density and currents, prolonged calcium-mediated action potentials, and an amplified calcium-mediated potassium after-hyperpolarization, reducing action-potential firing frequency during prolonged depolarization and impairing synaptic plasticity (p841–842).",
     "questionIds": [],
     "recallKeys": [
       "56s:6"
@@ -19156,8 +19144,8 @@
   {
     "id": "ch56-study-7",
     "chapter": "56",
-    "front": "Which protein forms neurofibrillary tangles?",
-    "back": "Abnormally phosphorylated tau. Tangles and synaptic loss correlate with memory impairment more closely than plaque burden (p839–840).",
+    "front": "Which protein forms neurofibrillary tangles, and how do tangles compare with plaques in predicting memory loss?",
+    "back": "Hyperphosphorylated tau dissociates from axonal microtubules and aggregates into neurofibrillary tangles (NFTs). Synaptic loss and NFT number and distribution correlate with memory deficits better than amyloid plaque count, and neuronal/synaptic loss in the hippocampal formation and entorhinal cortex appears to be the only feature distinguishing normal aging from MCI and early Alzheimer disease (p839–840).",
     "questionIds": [],
     "recallKeys": [
       "56s:7"
@@ -19169,8 +19157,8 @@
   {
     "id": "ch56-study-8",
     "chapter": "56",
-    "front": "Why do soluble amyloid species matter?",
-    "back": "Oligomers may adversely affect neurons even when the quantity of deposited plaques poorly explains cognitive symptoms (p840).",
+    "front": "Why do soluble amyloid oligomers and intracellular amyloid matter despite weak plaque-cognition correlation?",
+    "back": "Small soluble Aβ oligomers are neurotoxic and sensitize neurons to metabolic, excitotoxic, and oxidative insults, and intracellular Aβ aggregates appear more pathogenic than extracellular plaques and strongly associate with neuronal and synaptic loss (p840).",
     "questionIds": [],
     "recallKeys": [
       "56s:8"
@@ -19182,8 +19170,8 @@
   {
     "id": "ch56-study-9",
     "chapter": "56",
-    "front": "What cellular energy problem can increase vulnerability with age?",
-    "back": "Mitochondrial dysfunction can reduce energy availability and increase oxidative stress (p840–841).",
+    "front": "What cellular energy and mitochondrial problems increase neuronal vulnerability with age and neurodegeneration?",
+    "back": "Reduced glucose transport, declining synaptic mitochondrial numbers (with increased size), progressive mitochondrial DNA damage in postmitotic neurons, and oxidative stress predispose to ATP depletion and excitotoxicity. Alzheimer disease shows severe declines in pyruvate dehydrogenase complex, α-ketoglutarate dehydrogenase complex, and cytochrome c oxidase; Parkinson disease shows marked reductions in complex I and α-ketoglutarate dehydrogenase (p840–841).",
     "questionIds": [],
     "recallKeys": [
       "56s:9"
@@ -19195,8 +19183,8 @@
   {
     "id": "ch56-study-10",
     "chapter": "56",
-    "front": "Which transmitter changes have implications for cholinergic and extrapyramidal symptoms?",
-    "back": "Cholinergic deficits are particularly prominent in Alzheimer disease, while dopamine changes may increase susceptibility to extrapyramidal effects of drugs (p842).",
+    "front": "Which neurotransmitter changes explain cholinergic deficits in Alzheimer disease and susceptibility to extrapyramidal drug effects in older adults?",
+    "back": "Basal forebrain cholinergic deficits are much more severe and qualitatively different in Alzheimer disease (impaired muscarinic–G-protein coupling), whereas prominent pre- and postsynaptic striatal dopaminergic declines (dopamine, transporter, D2 binding sites, G-protein coupling) during normal aging explain older adults' susceptibility to extrapyramidal effects of dopamine receptor antagonists (p842).",
     "questionIds": [],
     "recallKeys": [
       "56s:10"
@@ -19208,8 +19196,8 @@
   {
     "id": "ch56-study-11",
     "chapter": "56",
-    "front": "What does the chapter conclude about estrogen for cognitive prevention?",
-    "back": "The clinical evidence does not convincingly show that treatment prevents Alzheimer disease or improves cognition (p843).",
+    "front": "What does the chapter conclude about estrogen treatment for preventing Alzheimer disease or enhancing cognition?",
+    "back": "Despite favorable epidemiologic associations and animal/cell-culture protection by 17β-estradiol, clinical findings have not provided convincing evidence that estrogen treatment reduces risk for Alzheimer disease or related illnesses or enhances cognition (p843).",
     "questionIds": [],
     "recallKeys": [
       "56s:11"
@@ -19221,8 +19209,8 @@
   {
     "id": "ch56-study-12",
     "chapter": "56",
-    "front": "How does autophagy dispose of damaged organelles or aggregates?",
-    "back": "The material is sequestered within an autophagosome, which fuses with a lysosome for degradation (p844).",
+    "front": "How does selective autophagy dispose of damaged organelles or protein aggregates, and what is the translational caveat?",
+    "back": "Unwanted cargo is sequestered inside a double-membrane autophagosome that fuses with a lysosome for enzymatic digestion, guided by more than 40 autophagy-machinery proteins and organelle-specific receptors (ER-phagy, mitophagy, nucleophagy). Because autophagy is highly compartment-specific, a one-approach strategy will not fit all neurodegenerative diseases (p844–845).",
     "questionIds": [],
     "recallKeys": [
       "56s:12"
@@ -19234,8 +19222,8 @@
   {
     "id": "ch56-study-13",
     "chapter": "56",
-    "front": "Which brain-protective effects does Table 56-4 attribute to physical exercise?",
-    "back": "The chapter associates exercise with improved cardiovascular functions, reduced brain-volume loss and stimulation of neurogenesis (p848).",
+    "front": "Which brain-protective effects does the chapter attribute to physical exercise?",
+    "back": "Improved cardiovascular functions, reduced brain volume loss, and stimulation of neurogenesis (p848). In a randomized trial of 120 older adults, aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of age-related loss) and improved spatial memory (Erickson et al., PNAS 2011).",
     "questionIds": [],
     "recallKeys": [
       "56s:13"
@@ -19247,8 +19235,8 @@
   {
     "id": "ch56-study-14",
     "chapter": "56",
-    "front": "What role does the chapter give intellectual and outdoor activity?",
-    "back": "Stimulation of neurogenesis, stimulation of synaptic plasticity and increased brain capacity (p848–849).",
+    "front": "What brain-protective role does the chapter give intellectual and outdoor activities?",
+    "back": "They stimulate neurogenesis, stimulate synaptic plasticity, and increase brain capacity—supporting brain function directly rather than merely relieving loneliness (p848–849).",
     "questionIds": [],
     "recallKeys": [
       "56s:14"
@@ -19256,19 +19244,6 @@
     "fromRecall": true,
     "anchor": "p848",
     "page": 848
-  },
-  {
-    "id": "ch56-study-15",
-    "chapter": "56",
-    "front": "How should Alzheimer biomarkers be interpreted in an older adult?",
-    "back": "Amyloid and tau combinations may improve prediction, but interpret them with cognitive performance, function and clinical context (p849–850).",
-    "questionIds": [],
-    "recallKeys": [
-      "56s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p849",
-    "page": 849
   },
   {
     "id": "ch40-study-1",
@@ -19664,7 +19639,7 @@
     "id": "ch25-study-1",
     "chapter": "25",
     "front": "Where does most work of chronic disease management take place?",
-    "back": "At home in the patient's daily life, done by the patient alone or with a family member or care partner (p345).",
+    "back": "At home in the patient's daily life, carried out by the patient alone or with a family member or care partner, even when the patient sees multiple clinicians many times a month (p345).",
     "questionIds": [],
     "recallKeys": [
       "25s:1"
@@ -19677,7 +19652,7 @@
     "id": "ch25-study-2",
     "chapter": "25",
     "front": "What are the three broad types of self-management task?",
-    "back": "Medical management, emotional management and managing changes in roles or relationships (p346).",
+    "back": "Medical management, emotional management, and role management (managing changes in family or social roles and relationships) (p346).",
     "questionIds": [],
     "recallKeys": [
       "25s:2"
@@ -19689,8 +19664,8 @@
   {
     "id": "ch25-study-3",
     "chapter": "25",
-    "front": "Which skills help a patient adapt the plan when a problem arises?",
-    "back": "Problem solving, decision making, use of resources, partnership with clinicians, tailoring and taking action (p346).",
+    "front": "Which six skills help a patient adapt the plan when a problem arises?",
+    "back": "Lorig and Holman's six key competencies: problem solving, decision making, resource utilization, development of a patient–clinician relationship, self-tailoring, and taking action (p346).",
     "questionIds": [],
     "recallKeys": [
       "25s:3"
@@ -19702,8 +19677,8 @@
   {
     "id": "ch25-study-4",
     "chapter": "25",
-    "front": "What is self-efficacy in this context?",
-    "back": "Confidence in the ability to manage a chronic disease and accomplish and maintain a behavior change despite challenges or barriers (p346–347).",
+    "front": "What is self-efficacy in chronic disease self-management?",
+    "back": "A patient's confidence in managing a chronic disease and accomplishing and maintaining a behavior change despite challenges or barriers; it is task-specific rather than a general personality trait (p346–347).",
     "questionIds": [],
     "recallKeys": [
       "25s:4"
@@ -19716,7 +19691,7 @@
     "id": "ch25-study-5",
     "chapter": "25",
     "front": "Why might education alone fail to change health behavior?",
-    "back": "Knowledge does not guarantee confidence, practical skills, access or help to carry out the plan (p347, p354–355).",
+    "back": "Information and education are necessary but not sufficient: knowledge alone does not provide self-efficacy, practical skills, goal alignment, clinician feedback, or the financial, social, and environmental resources needed to execute the plan (p347, p354–355).",
     "questionIds": [],
     "recallKeys": [
       "25s:5"
@@ -19728,8 +19703,8 @@
   {
     "id": "ch25-study-6",
     "chapter": "25",
-    "front": "Which outcomes improved in the arthritis self-management program described?",
-    "back": "Self-efficacy and self-management behaviors improved; general health status may also improve, and it has been reported to be associated with cost savings (p351).",
+    "front": "Which outcomes improved in the Arthritis Self-Management Program?",
+    "back": "Self-efficacy and self-management behaviors improved; general health status may possibly improve, and the program has been reported to be associated with cost savings (p351).",
     "questionIds": [],
     "recallKeys": [
       "25s:6"
@@ -19741,8 +19716,8 @@
   {
     "id": "ch25-study-7",
     "chapter": "25",
-    "front": "When are single-disease guidelines more readily applicable?",
-    "back": "In healthier, functional adults who resemble the populations studied and have fewer competing conditions and goals (p349–350).",
+    "front": "When are single-disease clinical practice guidelines most readily applicable?",
+    "back": "In younger or fit, functional older adults with few chronic conditions who resemble participants in single-disease randomized controlled trials and face few trade-offs, provided recommendations align with their care preferences (p349–350).",
     "questionIds": [],
     "recallKeys": [
       "25s:7"
@@ -19754,8 +19729,8 @@
   {
     "id": "ch25-study-8",
     "chapter": "25",
-    "front": "What becomes a central aim in a patient with serious, life-limiting disease?",
-    "back": "Relief of urgent symptoms and care fitted to the person's goals, with advance care planning and caregiver support (p349–350).",
+    "front": "What becomes the central aim in a patient with serious, life-limiting disease?",
+    "back": "Relief of urgent symptoms and short-term quality of life rather than quantity of life, with treatment de-escalation, advance care planning, palliative care or hospice, and individualized patient or caregiver support (p349–350).",
     "questionIds": [],
     "recallKeys": [
       "25s:8"
@@ -19767,8 +19742,8 @@
   {
     "id": "ch25-study-9",
     "chapter": "25",
-    "front": "How may cognition affect heart-failure self-management?",
-    "back": "Cognitive impairment predicted poor self-care ability, self-care maintenance, disease management and self-confidence, contributing to poor engagement, worse health outcomes and increased mortality (p354).",
+    "front": "How does cognitive impairment affect heart failure self-management?",
+    "back": "In a systematic review of 14 studies of heart failure with reduced ejection fraction, cognitive impairment predicted poor self-care ability, self-care maintenance, disease management, and self-confidence, contributing to poor engagement, worse health outcomes, and increased mortality (p354).",
     "questionIds": [],
     "recallKeys": [
       "25s:9"
@@ -19780,8 +19755,8 @@
   {
     "id": "ch25-study-10",
     "chapter": "25",
-    "front": "What social factors deserve assessment before labeling a plan unsuccessful?",
-    "back": "Food and housing security, finances, access, trust and cultural fit may constrain the patient's choices (p354–355).",
+    "front": "What social and structural factors deserve assessment before labeling a self-management plan unsuccessful?",
+    "back": "Inadequate housing, food insecurity, financial barriers, poor health care access (especially in low-income and rural areas), mistrust of the health care system, dysfunctional clinician–patient relationships, and cultural fit (p354–355).",
     "questionIds": [],
     "recallKeys": [
       "25s:10"
@@ -19791,23 +19766,10 @@
     "page": 354
   },
   {
-    "id": "ch25-study-11",
-    "chapter": "25",
-    "front": "How much time can health care consume in the example for multimorbidity?",
-    "back": "2 hours per day for self-care plus an additional 2 hours per health care facility visit, including travel, waiting and care, for patients and family caregivers (p355).",
-    "questionIds": [],
-    "recallKeys": [
-      "25s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p355",
-    "page": 355
-  },
-  {
     "id": "ch25-study-12",
     "chapter": "25",
-    "front": "What makes an outcome goal actionable?",
-    "back": "It is meaningful to the patient, specific, realistic and linked to a time frame, such as resuming a valued activity (p356–358).",
+    "front": "What makes a health outcome goal actionable in Patient Priorities Care?",
+    "back": "It is aligned with the person's values (\"what matters most\") and is specific, realistic, and timely—such as regaining the energy and mobility to attend church rather than an abstract value like \"independence\" (p356–358).",
     "questionIds": [],
     "recallKeys": [
       "25s:12"
@@ -19819,8 +19781,8 @@
   {
     "id": "ch25-study-13",
     "chapter": "25",
-    "front": "What is a care preference?",
-    "back": "The treatments, tests, visits or self-management tasks the person is willing and able to undertake for that goal (p356–358).",
+    "front": "What is a health care preference?",
+    "back": "The specific health care activities—medications, self-management tasks, visits, diagnostic tests, or procedures—that a person is willing and able (or unwilling/unable) to undertake or receive to achieve an outcome goal, including acceptable trade-offs (p356, p358).",
     "questionIds": [],
     "recallKeys": [
       "25s:13"
@@ -19832,8 +19794,8 @@
   {
     "id": "ch25-study-14",
     "chapter": "25",
-    "front": "How can a team resolve uncertainty about whether a treatment serves a patient's goal?",
-    "back": "Agree on a trial of a change, define the outcome that matters, reassess benefits and burden, and revise the plan together (p356, p358).",
+    "front": "How can a clinical team resolve uncertainty about whether a treatment serves a patient's goal?",
+    "back": "Use the patient's priorities to guide serial trials—starting, stopping, or continuing an intervention with an agreed outcome, observation plan, and shared communication across clinicians so another specialist does not reverse the change—then monitor and revise together (p356–358).",
     "questionIds": [],
     "recallKeys": [
       "25s:14"
@@ -19845,8 +19807,8 @@
   {
     "id": "ch25-study-15",
     "chapter": "25",
-    "front": "What are the elements of the VA Whole Health approach described here?",
-    "back": "Me (the person), self-care, professional care and the surrounding community are considered together (p356, p358–359).",
+    "front": "What are the four elements of the Whole Health approach?",
+    "back": "Four circles—Me (mission, aspirations, purpose, and shared goals), Self-care (everyday circumstances and choices), Professional care (conventional medical care plus complementary therapies such as acupuncture and mind-body approaches), and Community (connected people and groups)—centered on \"what matters to you, not what is the matter with you\" (p356, p358–359).",
     "questionIds": [],
     "recallKeys": [
       "25s:15"
@@ -20236,7 +20198,7 @@
     "id": "ch24-study-1",
     "chapter": "24",
     "front": "What belongs in an integrative health and supplement history in addition to prescription drug names?",
-    "back": "Ask specifically about herbal medicines and dietary supplements alongside prescription drugs to weigh anticipated benefit against polypharmacy and drug–supplement interactions; broaden the history with illness representation, sources of stress and support, health behaviors, motivational stage, spiritual or cultural beliefs, and current or past complementary therapies and providers (Table 24-1). (p331–332)",
+    "back": "Ask explicitly about herbal medicines and dietary supplements alongside prescription drugs—because patients frequently do not disclose use unless asked—and weigh anticipated benefit against polypharmacy and drug–supplement interactions. Broaden the history with illness representation, sources of stress and support, the full team of conventional and complementary providers, health behaviors (nutrition, physical activity, sleep, substance avoidance), motivational stage, spiritual or cultural beliefs, and current or past complementary therapies (p331–332).",
     "questionIds": [],
     "recallKeys": [
       "24s:1"
@@ -20249,7 +20211,7 @@
     "id": "ch24-study-2",
     "chapter": "24",
     "front": "Which details can explain disagreement between two fish-oil trials?",
-    "back": "The population, baseline treatment, EPA alone versus combined EPA and DHA, dose, duration, placebo, and outcome measured all affect interpretation. (p332, p334)",
+    "back": "Differences in the enrolled population, concurrent statin use, formulation (EPA alone versus EPA plus DHA), dose and duration, placebo arm (olive oil versus mineral oil), and the clinical endpoint measured all influence trial outcomes (p332, p334).",
     "questionIds": [],
     "recallKeys": [
       "24s:2"
@@ -20261,8 +20223,8 @@
   {
     "id": "ch24-study-3",
     "chapter": "24",
-    "front": "What did VITAL find for major cardiovascular events and cancer?",
-    "back": "Older participants receiving 840 mg of omega-3 fatty acids did not have a lower incidence than placebo recipients over 5 years. (p334)",
+    "front": "What did the VITAL trial find for major cardiovascular events and cancer?",
+    "back": "Older participants receiving 840 mg/day of omega-3 fatty acids did not have a lower incidence of major cardiovascular events or cancer than placebo recipients over 5 years (p334). In current practice, high-dose omega-3-acid ethyl esters (greatest risk at 4 g/day) carry an increased risk of atrial fibrillation in patients with cardiovascular disease or risk factors (EMA PRAC, 2023; Harrison 22e, p3926).",
     "questionIds": [],
     "recallKeys": [
       "24s:3"
@@ -20274,8 +20236,8 @@
   {
     "id": "ch24-study-4",
     "chapter": "24",
-    "front": "In which patients was coenzyme Q10 studied as an adjunct?",
-    "back": "A trial in moderate to severe heart failure with reduced ejection fraction used 100 mg three times daily alongside standard therapy. (p334)",
+    "front": "In which patients was coenzyme Q10 studied as an adjunct in heart failure?",
+    "back": "The 2014 Q-SYMBIO trial studied adjunctive CoQ10 at 100 mg three times daily alongside standard therapy in patients with moderate-to-severe heart failure with reduced ejection fraction (HFrEF), showing fewer major adverse cardiac events at 2 years; do not extrapolate this to HFpEF or primary prevention (p334).",
     "questionIds": [],
     "recallKeys": [
       "24s:4"
@@ -20287,8 +20249,8 @@
   {
     "id": "ch24-study-5",
     "chapter": "24",
-    "front": "Why review anticoagulants when discussing ginkgo?",
-    "back": "Although clinical trials have not reported bleeding complications, in vitro antiplatelet-activating-factor activity and case reports raise bleeding concerns; use cautiously with bleeding disorders, aspirin, NSAIDs, warfarin, or other anticoagulants. (p335)",
+    "front": "Why review anticoagulants and antiplatelets when discussing ginkgo?",
+    "back": "Although clinical trials have not reported bleeding complications, in vitro antiplatelet-activating-factor activity and case reports raise bleeding concerns; use ginkgo cautiously in patients with bleeding disorders or those taking aspirin, NSAIDs, warfarin, other anticoagulants, or other bleeding-risk botanicals (p335).",
     "questionIds": [],
     "recallKeys": [
       "24s:5"
@@ -20301,7 +20263,7 @@
     "id": "ch24-study-6",
     "chapter": "24",
     "front": "Does the book describe vitamin E as preventing progression from mild cognitive impairment?",
-    "back": "No. This endpoint was not improved, and some meta-analyses raised a mortality concern with high doses. (p335)",
+    "back": "No. α-Tocopherol does not prevent progression from mild cognitive impairment to dementia or improve cognition in mild cognitive impairment or Alzheimer disease, and some meta-analyses suggest increased all-cause mortality with high doses (a 2017 Cochrane review noted only some evidence of slower functional decline in Alzheimer disease, and 800 IU/day is a liver-specific guideline recommendation for biopsy-proven, nondiabetic NASH) (p335).",
     "questionIds": [],
     "recallKeys": [
       "24s:6"
@@ -20314,7 +20276,7 @@
     "id": "ch24-study-7",
     "chapter": "24",
     "front": "Where does the book describe an exception to generally negative advice on glucosamine or chondroitin?",
-    "back": "Chondroitin was conditionally supported for hand osteoarthritis. A trial used 800 mg/day. (p335)",
+    "back": "In the book's cited 2019 ACR/Arthritis Foundation guideline, chondroitin sulfate was conditionally supported for hand osteoarthritis based on a single trial using 800 mg/day (p335). In current practice, the September 2026 ACR osteoarthritis guideline reversed that exception and now strongly recommends against glucosamine, chondroitin, and their combination for knee, hip, and hand osteoarthritis (ACR, 2026).",
     "questionIds": [],
     "recallKeys": [
       "24s:7"
@@ -20326,8 +20288,8 @@
   {
     "id": "ch24-study-8",
     "chapter": "24",
-    "front": "Which psychiatric history matters when considering SAM-e?",
-    "back": "Ask about mania or bipolar illness because SAM-e may precipitate mania. The chapter describes divided dosing and taking it on an empty stomach. (p335–336)",
+    "front": "Which psychiatric history matters when considering S-adenosylmethionine (SAM-e)?",
+    "back": "Screen carefully for mania or unrecognized bipolar disorder, because SAM-e can uncommonly precipitate mania. The chapter describes 200 to 1,600 mg/day in divided doses taken on an empty stomach (30 to 60 minutes before or 2 hours after meals) (p335–336).",
     "questionIds": [],
     "recallKeys": [
       "24s:8"
@@ -20340,7 +20302,7 @@
     "id": "ch24-study-9",
     "chapter": "24",
     "front": "Which melatonin formulation and timing does the book describe for older adults?",
-    "back": "Immediate-release 0.3–2 mg about 1 hour before bedtime, with limited evidence on long-term adverse effects. (p336)",
+    "back": "An initial starting dose of 0.3 to 2 mg of immediate-release melatonin taken 1 hour before bedtime (maximum 9 to 10 mg), noting limited evidence on long-term adverse effects (p336). In current practice, chronic insomnia guidelines favor CBT-I first-line and suggest against melatonin (AASM, 2017; AASM, 2026); avoid combining melatonin with fluvoxamine (CYP1A2 inhibition) or using it in hepatic impairment (EMA product information).",
     "questionIds": [],
     "recallKeys": [
       "24s:9"
@@ -20353,7 +20315,7 @@
     "id": "ch24-study-10",
     "chapter": "24",
     "front": "What cautions accompany valerian in the chapter?",
-    "back": "Studies disagree about efficacy, any effect may take weeks, and severe liver disease warrants caution. (p336–337)",
+    "back": "Clinical trials disagree on efficacy (extract quality varies), any benefit requires several weeks of use, and severe liver disease warrants caution (p336–337). In current practice, chronic insomnia guidelines suggest against valerian (AASM, 2017).",
     "questionIds": [],
     "recallKeys": [
       "24s:10"
@@ -20366,7 +20328,7 @@
     "id": "ch24-study-11",
     "chapter": "24",
     "front": "Why ask which black cohosh preparation a patient intends to buy?",
-    "back": "The studied extract and dose matter. Evidence and long-term safety are uncertain, particularly when estrogen is contraindicated. (p337)",
+    "back": "Formulations vary widely—the most studied commercial preparation is Remifemin (20 mg containing 1 mg 27-deoxyactein, once or twice daily). Overall evidence conflicts, safety beyond 6 months is unknown, and caution is advised when estrogen is contraindicated (such as a history of breast cancer) (p337).",
     "questionIds": [],
     "recallKeys": [
       "24s:11"
@@ -20379,7 +20341,7 @@
     "id": "ch24-study-12",
     "chapter": "24",
     "front": "What makes a claim about saw palmetto difficult to generalize?",
-    "back": "Preparations differ and studies give conflicting results. The book describes 160 mg twice daily for urinary symptoms. (p337)",
+    "back": "Preparations differ and trial results conflict: an escalating RCT (320 to 960 mg/day) and a 32-trial Cochrane review showed no benefit over placebo, whereas a 2018 meta-analysis of the European hexanic extract Permixon (320 mg/day) reported improved nocturia and flow rate. Usual dosing is 160 mg twice daily for 8 weeks to assess response, with likely no effect on prostate size or PSA (p337).",
     "questionIds": [],
     "recallKeys": [
       "24s:12"
@@ -20392,7 +20354,7 @@
     "id": "ch24-study-13",
     "chapter": "24",
     "front": "What distinguishes tai chi from taking a supplement for fall prevention?",
-    "back": "It practices coordinated movement and balance, with attention to the movement itself. The chapter discusses trial evidence for reducing falls. (p339)",
+    "back": "Tai chi is a multimodal practice training lower-extremity strength, flexibility, proprioception, neuromuscular coordination, executive function, and fear of falling simultaneously, reducing falls by 20% to 45% in meta-analyses (and 58% versus stretching over 24 weeks in high-risk older adults) without adding pill burden (p339).",
     "questionIds": [],
     "recallKeys": [
       "24s:13"
@@ -20405,7 +20367,7 @@
     "id": "ch24-study-14",
     "chapter": "24",
     "front": "Which indication has the strongest evidence for acupuncture in this chapter?",
-    "back": "Chronic pain. Check the condition studied before extending a result to a different indication. (p341)",
+    "back": "Chronic pain—specifically chronic musculoskeletal, headache, and osteoarthritis pain, supported by a 2018 individual participant data meta-analysis of 39 trials (20,827 patients) showing durable effects exceeding placebo. Always verify the condition studied before extending results to another indication (p341).",
     "questionIds": [],
     "recallKeys": [
       "24s:14"
@@ -20418,20 +20380,20 @@
     "id": "ch24-study-15",
     "chapter": "24",
     "front": "What should be reviewed alongside mind-body therapies in the chapter's fall case?",
-    "back": "Review gait and home safety, orthostasis and sedating or nonessential medicines, and consider physical therapy aligned with the patient's goals. (p343)",
+    "back": "Pair tai chi with conventional pillars aligned to the patient's independence goal: physical therapy, home-safety evaluation, vitamin D3, orthostasis screening and management, nutritional support (higher protein and Mediterranean or MIND diet), psychotherapy, social support referrals, and deprescribing sedating (gabapentin) and nonessential (vitamin E) agents while avoiding unnecessary new supplements in polypharmacy (p342–343).",
     "questionIds": [],
     "recallKeys": [
       "24s:15"
     ],
     "fromRecall": true,
-    "anchor": "p343",
-    "page": 343
+    "anchor": "p342",
+    "page": 342
   },
   {
     "id": "ch19-study-1",
     "chapter": "19",
     "front": "What two elements determine value in the chapter's framework?",
-    "back": "Health outcomes that matter to patients and the cost of achieving those outcomes. (p263)",
+    "back": "Patient health outcomes (the numerator in the Porter model) and the cost of achieving those outcomes (the denominator), centered on what matters to the patient (p263).",
     "questionIds": [],
     "recallKeys": [
       "19s:1"
@@ -20444,7 +20406,7 @@
     "id": "ch19-study-2",
     "chapter": "19",
     "front": "Why does providing fewer services fail as a measure of value by itself?",
-    "back": "It can avoid low-benefit care or withhold an effective service. Examine patient outcomes and cost together. (p263–265)",
+    "back": "Providing fewer services can either eliminate low-value care or withhold effective, beneficial care; cost containment without attention to value can harm patient health outcomes, so outcomes and cost must be evaluated together (p263–265).",
     "questionIds": [],
     "recallKeys": [
       "19s:2"
@@ -20456,8 +20418,8 @@
   {
     "id": "ch19-study-3",
     "chapter": "19",
-    "front": "What distinguishes one-sided from two-sided risk?",
-    "back": "One-sided risk offers a reward for good performance. With two-sided risk the organization may also lose money if it misses its targets. (p265)",
+    "front": "What distinguishes one-sided from two-sided financial risk?",
+    "back": "One-sided (upside) risk rewards providers financially for meeting quality and spending benchmarks without liability to repay losses. Two-sided risk combines upside rewards with downside risk, meaning the organization may owe refunds or face payment penalties if it misses its targets (p265).",
     "questionIds": [],
     "recallKeys": [
       "19s:3"
@@ -20469,8 +20431,8 @@
   {
     "id": "ch19-study-4",
     "chapter": "19",
-    "front": "What is the unit of payment in a bundle and in capitation?",
-    "back": "A bundle covers a defined episode of care. Capitation pays a set amount per enrolled person for covered care over time. (p265)",
+    "front": "What is the unit of payment in a bundled episode versus full capitation?",
+    "back": "A bundled (episode-based) payment pays a single lump sum for all related care during a defined clinical episode (typically including up to 90 days postdischarge). Full capitation pays a fixed risk-adjusted amount per enrolled person (\"per capita\") to cover all defined care needs over a specified period (p265, p272).",
     "questionIds": [],
     "recallKeys": [
       "19s:4"
@@ -20482,8 +20444,8 @@
   {
     "id": "ch19-study-5",
     "chapter": "19",
-    "front": "Why include quality thresholds in a savings contract?",
-    "back": "Spending less could be achieved by withholding valuable services. Requiring adequate quality helps counter that incentive. (p265, p271)",
+    "front": "Why must savings and capitation contracts include quality thresholds?",
+    "back": "Without baseline quality thresholds, risk-bearing providers face a financial incentive to \"stint\" on care—cutting back or denying beneficial services to retain payments. Quality thresholds verify that patients achieve beneficial outcomes while guarding against under-provision (p265, p271).",
     "questionIds": [],
     "recallKeys": [
       "19s:5"
@@ -20495,8 +20457,8 @@
   {
     "id": "ch19-study-6",
     "chapter": "19",
-    "front": "How does risk adjustment affect a benchmark?",
-    "back": "It takes underlying illness and expected spending into account, reducing the disincentive to care for patients with complex needs. (p274–275)",
+    "front": "How does risk adjustment affect a spending or quality benchmark?",
+    "back": "It statistically accounts for enrollees' underlying illness burden and expected spending when setting benchmarks, raising payments or adjusting expected outcomes for sicker patients so organizations have less incentive to \"cherry-pick\" healthier patients and avoid complex ones (p274–275).",
     "questionIds": [],
     "recallKeys": [
       "19s:6"
@@ -20508,8 +20470,8 @@
   {
     "id": "ch19-study-10",
     "chapter": "19",
-    "front": "What is the organizational difference between a medical home and an ACO?",
-    "back": "The medical home organizes primary care. An ACO brings providers together with responsibility for the quality and cost of care for an attributed population. (p271)",
+    "front": "What is the organizational difference between a patient-centered medical home and an accountable care organization?",
+    "back": "A patient-centered medical home (PCMH) organizes comprehensive, accessible, coordinated primary care, typically within a single outpatient clinic. An accountable care organization (ACO) brings together a broader network of physicians, hospitals, and other providers with shared responsibility for quality and spending across an attributed population (p271).",
     "questionIds": [],
     "recallKeys": [
       "19s:10"
@@ -20521,8 +20483,8 @@
   {
     "id": "ch19-study-11",
     "chapter": "19",
-    "front": "How can an ACO know which patients it will be accountable for before the year begins?",
-    "back": "Prospective attribution uses past care to assign patients in advance. Retrospective attribution identifies them after the performance year. (p271)",
+    "front": "How does prospective attribution differ from retrospective attribution in an accountable care organization?",
+    "back": "Prospective attribution uses prior-year care utilization to assign patients before the performance year begins, allowing advance care planning (though patients may still seek care elsewhere). Retrospective attribution assigns patients at the end of the year based on which organization provided the majority of their care (p271).",
     "questionIds": [],
     "recallKeys": [
       "19s:11"
@@ -20534,8 +20496,8 @@
   {
     "id": "ch19-study-12",
     "chapter": "19",
-    "front": "Can an ACO that bills individual visits still share savings?",
-    "back": "Yes. The chapter describes fee-for-service billing with additional accountability for quality and spending on the attributed population. (p271)",
+    "front": "Can an accountable care organization that bills individual visits still share savings?",
+    "back": "Yes. Most ACOs continue to operate on an underlying fee-for-service billing schedule while taking on one-sided or two-sided risk to share savings if they meet spending and quality benchmarks for their attributed population (p271).",
     "questionIds": [],
     "recallKeys": [
       "19s:12"
@@ -20547,8 +20509,8 @@
   {
     "id": "ch19-study-13",
     "chapter": "19",
-    "front": "What does Donabedian's framework ask about a service?",
-    "back": "How care is organized and resourced, what clinicians actually do and what outcomes follow: structure, process and outcomes. (p272–273)",
+    "front": "What three technical domains does Donabedian's quality framework evaluate, and how do they differ in measurement utility?",
+    "back": "Structure (stable provider, tool, and organizational traits such as accreditation or electronic health records—easy to measure but suited to periodic rather than continuous assessment), process (what clinicians do, such as post-infarction β-blockers or diabetic foot exams—usable in real time to close care gaps), and outcomes (the patient's health state—considered the gold standard, but requiring risk adjustment) (p272–273).",
     "questionIds": [],
     "recallKeys": [
       "19s:13"
@@ -20560,8 +20522,8 @@
   {
     "id": "ch19-study-14",
     "chapter": "19",
-    "front": "Why is continence a different kind of endpoint from blood pressure?",
-    "back": "The patient can experience continence directly. Blood pressure is an intermediate clinical measure related to the risk of future health outcomes. (p273)",
+    "front": "Why is urinary incontinence a different kind of endpoint from blood pressure?",
+    "back": "Urinary incontinence—like pain or physical function—is a patient-reported outcome (PRO) that patients directly feel or observe. Blood pressure is an indirect (intermediate or proxy) clinical outcome that most patients cannot feel but that predicts later direct events such as stroke, myocardial infarction, and kidney failure (p273).",
     "questionIds": [],
     "recallKeys": [
       "19s:14"
@@ -20573,8 +20535,8 @@
   {
     "id": "ch19-study-15",
     "chapter": "19",
-    "front": "Why might a uniformly applied hospital penalty fall disproportionately on safety-net facilities?",
-    "back": "Patients' health, complexity and social context influence measured outcomes. Incomplete adjustment can make comparisons and financial penalties inequitable. (p269, p274–275)",
+    "front": "Why might uniformly applied hospital penalties fall disproportionately on safety-net facilities?",
+    "back": "Patient health status, multimorbidity, frailty, and social context strongly influence outcomes such as readmissions. Because real-world risk adjustment is imperfect and often omits social risk factors (such as socioeconomic status), organizations caring for sicker or socially disadvantaged populations can be disproportionately penalized—and risk adjustment must also guard against upcoding (p269, p274–275).",
     "questionIds": [],
     "recallKeys": [
       "19s:15"
@@ -20587,7 +20549,7 @@
     "id": "ch20-study-1",
     "chapter": "20",
     "front": "What can a social worker add when clinicians and relatives disagree about discharge?",
-    "back": "Explore the patient's goals and actual supports, facilitate communication and mediate disagreement while advocating for the patient's needs. (p277–279, p280–281)",
+    "back": "Explore the patient's goals and actual supports, identify the underlying concerns driving the disagreement (safety, finances, values, or caregiver limits), facilitate family communication, and mediate conflict while advocating for the patient's needs and realistic options (p277–279, p280–281).",
     "questionIds": [],
     "recallKeys": [
       "20s:1"
@@ -20600,7 +20562,7 @@
     "id": "ch20-study-2",
     "chapter": "20",
     "front": "How does direct counseling differ from brokerage?",
-    "back": "Counseling helps the person or family cope with a problem. Brokerage connects the person to the service or resource that can meet a need. (p277–278)",
+    "back": "Direct counseling helps the older adult or family cope emotionally or behaviorally with a problem through face-to-face interaction, whereas brokerage is a linkage role that connects the person to the most relevant service or resource that can meet an identified need (p277–278).",
     "questionIds": [],
     "recallKeys": [
       "20s:2"
@@ -20613,7 +20575,7 @@
     "id": "ch20-study-3",
     "chapter": "20",
     "front": "What does a group add for someone caring for a relative with dementia?",
-    "back": "Education about the illness, contact with peers facing similar issues and support in coping with its effects. (p278)",
+    "back": "Disease education to understand dementia-related behaviors, practical coping strategies learned from peers facing similar circumstances, and relief from social isolation—which can help improve disease outcomes, while still assessing whether hands-on services such as respite are also needed (p278, p284).",
     "questionIds": [],
     "recallKeys": [
       "20s:3"
@@ -20626,7 +20588,7 @@
     "id": "ch20-study-4",
     "chapter": "20",
     "front": "A patient needs rehabilitation, psychotherapy and transportation. Which role coordinates the whole plan?",
-    "back": "Case management: assess needs and eligibility, arrange and coordinate services, monitor delivery and reassess as conditions change. (p278–279)",
+    "back": "Case management: screening, assessing needs, eligibility, finances, and collateral family support, care planning anchored in the patient's perceived needs, implementing and coordinating interdependent services, monitoring actual delivery, reassessing as circumstances change, and evaluating outcomes (p278–279).",
     "questionIds": [],
     "recallKeys": [
       "20s:4"
@@ -20639,7 +20601,7 @@
     "id": "ch20-study-5",
     "chapter": "20",
     "front": "Why follow up after making a referral?",
-    "back": "Cost, lack of information, stigma or access barriers may prevent use. Confirm what happened and adjust the arrangement if it failed. (p278–279, p282)",
+    "back": "Cost, lack of information, language mismatches, transportation gaps, stigma, or fear of losing independence may prevent the patient from actually using the service. Follow-up confirms delivery from the patient's perspective and allows the plan to be revised if it failed (p278–279, p282).",
     "questionIds": [],
     "recallKeys": [
       "20s:5"
@@ -20652,7 +20614,7 @@
     "id": "ch20-study-6",
     "chapter": "20",
     "front": "Which concerns become more apparent during a home visit?",
-    "back": "Home conditions, practical safety, caregiver demands, finances, medication use and how the patient adapts to illness in daily life. (p279–280)",
+    "back": "Home environmental hazards and unsafe living quarters, practical safety, food or financial strain, caregiver exhaustion or discord, prescription drug misuse, abuse or neglect, social support gaps, and how the patient actually adapts to chronic illness and adheres to treatment in daily life (p279–280).",
     "questionIds": [],
     "recallKeys": [
       "20s:6"
@@ -20665,7 +20627,7 @@
     "id": "ch20-study-7",
     "chapter": "20",
     "front": "How can a community social worker reach people beyond those receiving individual counseling?",
-    "back": "Through community education, consultation, group programs, service development and work on policy and practice standards. (p279–280)",
+    "back": "Through community outreach and education, consultations to long-term care facilities, group programs, program oversight and service development, advocacy, and contributing to policy and practice standards (p279–280).",
     "questionIds": [],
     "recallKeys": [
       "20s:7"
@@ -20678,7 +20640,7 @@
     "id": "ch20-study-8",
     "chapter": "20",
     "front": "What should be established before relying on a family discharge plan?",
-    "back": "What care is needed, who is available and able to provide it, and what additional services can actually be arranged. (p280–281)",
+    "back": "Concrete caregiving needs after functional change, whether identified family or informal caregivers are genuinely willing and able to provide that care, financial barriers, the home and community environment, and which equipment or external services can actually be secured and delivered (p280–281).",
     "questionIds": [],
     "recallKeys": [
       "20s:8"
@@ -20691,20 +20653,20 @@
     "id": "ch20-study-9",
     "chapter": "20",
     "front": "What can social work contribute after a person enters long-term care?",
-    "back": "Assess adjustment and psychosocial needs, advocate for the resident and work with staff and family as care needs or relationships change. (p280)",
+    "back": "Support both resident and family through adjustment at move-in, perform comprehensive cognitive, mood, behavioral, and psychosocial assessments for interdisciplinary care planning, detect mental health issues, link to internal and external services, mediate with staff and family, assist with discharge planning, and advocate for the resident's preferences (p279–280).",
     "questionIds": [],
     "recallKeys": [
       "20s:9"
     ],
     "fromRecall": true,
-    "anchor": "p280",
-    "page": 280
+    "anchor": "p279",
+    "page": 279
   },
   {
     "id": "ch20-study-10",
     "chapter": "20",
     "front": "Which hospice tasks extend beyond locating services?",
-    "back": "Facilitating family communication, addressing emotional and spiritual concerns, supporting transitions and helping relatives through loss and bereavement. (p281)",
+    "back": "Assessing readiness for palliative care, addressing psychological, spiritual, social, and cultural needs, mediating family conflict, recognizing the dying person as a social person, helping fulfill last wishes and complete advance directives or funeral plans, facilitating care-level transitions, and providing post-death bereavement support (individual counseling, groups, children's grief camps, and memorial services) (p281).",
     "questionIds": [],
     "recallKeys": [
       "20s:10"
@@ -20717,7 +20679,7 @@
     "id": "ch20-study-11",
     "chapter": "20",
     "front": "Why ask an immigrant about language and personal history instead of inferring needs from nationality?",
-    "back": "Experiences vary with language proficiency, reasons for migration, resources and time spent in the country. Those details change what help is accessible. (p282)",
+    "back": "Cultural groups are not homogeneous: older immigrants vary widely in language proficiency, age at migration (migrating after age 60 brings distinct work-history and institutional barriers), length of residence, reasons for migration, household structure, and knowledge of service eligibility—all of which determine what help is accessible and acceptable (p282).",
     "questionIds": [],
     "recallKeys": [
       "20s:11"
@@ -20730,7 +20692,7 @@
     "id": "ch20-study-12",
     "chapter": "20",
     "front": "Why might someone entering residential care conceal a long-standing relationship?",
-    "back": "Prior discrimination or fear of unequal treatment can make disclosure feel unsafe. Ask whom the person wants involved and protect their privacy. (p282–283)",
+    "back": "Lifetime discrimination and fear of biased or unequal treatment prompt many previously open LGBT older adults to return to the \"closet\" on entering long-term care or withhold identity from clinicians. Ask privately whom the patient wants involved, protect confidentiality, and connect them to inclusive services (p282–283).",
     "questionIds": [],
     "recallKeys": [
       "20s:12"
@@ -20743,7 +20705,7 @@
     "id": "ch20-study-13",
     "chapter": "20",
     "front": "Which warning signs might prompt assessment of neglect?",
-    "back": "Poor nutrition or hygiene, pressure wounds, inadequate access to medical care or unsanitary living conditions. Explore circumstances, safety and available support. (p283–284)",
+    "back": "Pressure wounds, poor access to medical care, inadequate nutrition, poor personal hygiene, and unsanitary living conditions. Because disability, poverty, self-neglect, caregiver strain, and institutional negligence overlap, document findings, interview the patient privately across repeated contacts if needed, and assess safety and support—remembering that an adult with capacity accepts help voluntarily (p283–284).",
     "questionIds": [],
     "recallKeys": [
       "20s:13"
@@ -20756,7 +20718,7 @@
     "id": "ch20-study-14",
     "chapter": "20",
     "front": "What does a dementia assessment need beyond a cognitive test?",
-    "back": "Information about function at home, the physical and social environment, family relationships, available resources and legal or advance-planning needs. (p284)",
+    "back": "Social and medical history (physical and mental status exam), living environment, daily function in both ADLs and IADLs, social service needs, family dynamics and caregiver stress, available resources, and legal and advance-planning needs (power of attorney, health care proxy, advance care planning, and end-of-life planning), paired with stage-tailored support (p284–285).",
     "questionIds": [],
     "recallKeys": [
       "20s:14"
@@ -20769,14 +20731,14 @@
     "id": "ch20-study-15",
     "chapter": "20",
     "front": "Why explore alcohol or other substance use in a newly isolated older adult?",
-    "back": "Loss, pain or isolation may contribute to misuse. Changes in mood or function can otherwise be misattributed to aging or cognitive illness. (p285)",
+    "back": "Social isolation, living alone, chronic pain, and losses such as widowhood, retirement, or impaired mobility are key risk factors for alcohol and medication misuse (including alcohol mixed with psychoactive drugs or combined opioids and benzodiazepines causing falls and crashes), and symptoms are frequently misattributed to normal aging, depression, or dementia (p284–285).",
     "questionIds": [],
     "recallKeys": [
       "20s:15"
     ],
     "fromRecall": true,
-    "anchor": "p285",
-    "page": 285
+    "anchor": "p284",
+    "page": 284
   },
   {
     "id": "ch21-study-1",
@@ -27655,5 +27617,96 @@
     "fromRecall": true,
     "anchor": "p1018",
     "page": 1018
+  },
+  {
+    "id": "ch16-study-16",
+    "chapter": "16",
+    "front": "What tops the differential diagnosis of an acute change in status, and why is onsite evaluation preferred over telephone management?",
+    "back": "Infection, dehydration, and adverse drug effects top the differential diagnosis. Onsite clinical assessment by a physician, nurse practitioner, or physician assistant yields more accurate diagnoses, more appropriate treatment, and fewer unnecessary emergency room visits and hospitalizations than telephone consultation alone (p226).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p226",
+    "page": 226
+  },
+  {
+    "id": "ch16-study-17",
+    "chapter": "16",
+    "front": "What clinical factors determine whether an acute change in a nursing home resident can be managed on site rather than transferring to a hospital?",
+    "back": "Management decisions balance clinical severity, facility and staff capabilities (such as trained staff or an outside agency for intravenous therapy plus nurse practitioner or physician assistant follow-up), resident and family preferences and advance directives (including palliative or comfort-focused care), and logistic arrangements (p230, p232).",
+    "questionIds": [],
+    "recallKeys": [
+      "16s:17"
+    ],
+    "fromRecall": true,
+    "anchor": "p230",
+    "page": 230
+  },
+  {
+    "id": "ch56-study-16",
+    "chapter": "56",
+    "front": "How do CSF Aβ42, the Aβ42/Aβ40 ratio, total tau, and phospho-tau differ in Alzheimer disease evaluation?",
+    "back": "Decreased CSF Aβ42 correlates with plaque load but also occurs in frontotemporal and Lewy body dementia; the CSF Aβ42/Aβ40 ratio resolves this nonspecificity with 85% to 90% sensitivity and specificity and higher amyloid PET concordance. CSF total tau reflects general neurodegeneration severity across diseases, whereas CSF phospho-tau is quite specific for Alzheimer disease. Interpret all biomarkers alongside clinical cognition and daily function (p849–850). Current practice: ultrasensitive plasma p-Tau217/181/231 and Aβ42/Aβ40 assays now approach CSF accuracy and aid amyloid assessment in symptomatic older adults evaluated in specialized care settings—not asymptomatic screening or stand-alone diagnosis (Harrison 22e, p3477).",
+    "questionIds": [],
+    "recallKeys": [
+      "56s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p849",
+    "page": 849
+  },
+  {
+    "id": "ch25-study-16",
+    "chapter": "25",
+    "front": "What are the four domains of everyday treatment burden in multimorbidity, and why is burden itself a clinical harm?",
+    "back": "Self-management tasks (diet, exercise, monitoring blood pressure, hemoglobin A1c, weight, and edema), medication management (supply, dosing complexity, adverse effects, perceived effectiveness), health care appointments (clinician, emergency, and hospital visits; laboratory and imaging tests), and procedures (time, discomfort, anxiety, complications, recovery). High burden is linked to poor medication adherence and morbidity; when complexity exceeds cognitive or functional capacity, it drives stress, fatigue, inability to complete care tasks, and worse health outcomes (p355).",
+    "questionIds": [],
+    "recallKeys": [
+      "25s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p355",
+    "page": 355
+  },
+  {
+    "id": "ch19-study-16",
+    "chapter": "19",
+    "front": "Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?",
+    "back": "Avoiding percutaneous feeding tubes in advanced dementia (offer oral assisted feeding); avoiding drugs other than metformin to push HbA1c below 7.5% (58 mmol/mol) in most older adults; avoiding benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium; not treating asymptomatic bacteriuria; periodically reassessing cholinesterase inhibitors for cognitive benefit and gastrointestinal effects; weighing life expectancy, overdiagnosis, and overtreatment before cancer screening; avoiding prescription appetite stimulants or high-calorie supplements in anorexia or cachexia (instead optimizing social support, stopping interfering drugs, providing appealing food/assistance, and clarifying goals); reviewing the drug regimen before prescribing; and avoiding physical restraints for delirium (p264). In current practice (Harrison 22e, p3878), the genuine second AGS item—omitted by a printing duplication in the book—advises against antipsychotics as first choice for behavioral and psychological symptoms of dementia.",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p264",
+    "page": 264
+  },
+  {
+    "id": "ch19-study-17",
+    "chapter": "19",
+    "front": "How do care coordination and population health risk stratification work together in value-based care?",
+    "back": "Care coordination reduces cost by preventing duplicative testing (and false-positive follow-up cascades) through shared electronic health records and aiding postdischarge follow-up via navigators or community health workers, while improving outcomes through medication reconciliation and linkage to meals or transportation (p265–266). Because a relatively small proportion of older adults can account for the majority of costs, population health risk stratification uses predictive models (for hospitalizations, readmissions, and injurious falls) to target those high-need patients with proactive, tailored interventions (p266).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:17"
+    ],
+    "fromRecall": true,
+    "anchor": "p265",
+    "page": 265
+  },
+  {
+    "id": "ch19-study-18",
+    "chapter": "19",
+    "front": "Why can rigid single-disease targets harm multimorbid older adults, and what five domains govern quality-improvement implementation?",
+    "back": "Tight targets for diabetes or hypertension require years to yield benefit—making sense at age 50 with 25 or more years' life expectancy, but less at age 75, where potential benefit in 5 to 10 years may be offset by immediate hypoglycemia, hypotension, near-syncope, and falls, compounded by drug–drug and drug–disease interactions (p273–274). Because improvement is context-sensitive with no universal cookbook, the Consolidated Framework for Implementation Research (CFIR) evaluates five domains: intervention characteristics, outer setting, inner setting, characteristics of individuals, and process (p274).",
+    "questionIds": [],
+    "recallKeys": [
+      "19s:18"
+    ],
+    "fromRecall": true,
+    "anchor": "p273",
+    "page": 273
   }
 ]
