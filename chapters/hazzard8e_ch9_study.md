@@ -450,3 +450,15 @@ The chapter says up to 20% of hospitalized patients, but Hazzard's delirium chap
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<details class="study-self-check" data-check-key="9s:1"><summary>Which neurologic exam findings can be explained by normal aging alone?</summary><strong>Distal vibration loss</strong>, a <strong>reduced Achilles reflex</strong>, <strong>limited upward gaze</strong>, and mild muscle wasting without weakness or focal signs (<a href="?chapter=9#p133">pp133–134</a>).</details>
+
+<details class="study-self-check" data-check-key="9s:2"><summary>What are the normal and abnormal thresholds for forward/backward digit span, 10-word delayed recall, and 1-minute animal fluency?</summary>Forward digit span <strong>7 normal / &lt;5 abnormal</strong>; backward <strong>5 normal / &lt;3 abnormal</strong>; 10-word delayed recall <strong>&lt;5 abnormal</strong>; animal fluency ~<strong>18/min normal / &lt;14 abnormal</strong> (<a href="?chapter=9#p139">p139</a>, <a href="?chapter=9#p141">p141</a>).</details>
+
+<details class="study-self-check" data-check-key="9s:3"><summary>What score on the AD8 informant interview warrants formal cognitive evaluation?</summary><strong>Two or more</strong> endorsed items out of eight questions about cognitive change suggest cognitive dysfunction and prompt formal evaluation (<a href="?chapter=9#p141">p141</a>).</details>
+
+<details class="study-self-check" data-check-key="9s:4"><summary>How does akinetic mutism present at the bedside?</summary><strong>Absent speech with alert-appearing immobility</strong>: the eyes are open, sleep–wake cycles are regular, yet the patient may be completely inert (<a href="?chapter=9#p137">p137</a>).</details>
+
+<details class="study-self-check" data-check-key="9s:5b"><summary>What is the clinical significance of an isolated sixth cranial nerve (abducens) palsy and of tongue deviation on protrusion?</summary>An isolated <strong>sixth nerve palsy</strong> may signal <strong>raised intracranial pressure</strong> (<a href="?chapter=9#p143">p143</a>); tongue deviation points to a <strong>hypoglossal (CN XII) lesion on the side toward which the tongue deviates</strong> (<a href="?chapter=9#p146">p146</a>).</details>
+
+<details class="study-self-check" data-check-key="9s:6"><summary>What do grasp, sucking, palmomental, and glabellar (Myerson) reflexes signify in older adults?</summary><strong>Grasp reflex</strong> occurs in advanced brain disease or medial frontal lesions; <strong>sucking</strong> occurs in frontal/diffuse brain dysfunction; <strong>palmomental</strong> can occur in normal aging and <strong>may be regarded as pathologic</strong> if unilateral or nonfatiguing; <strong>glabellar (Myerson)</strong> (continued blinking) occurs in Parkinson disease and basal ganglia disorders (<a href="?chapter=9#p147">p147</a>).</details>

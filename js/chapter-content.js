@@ -74,7 +74,7 @@ function applyLayout(article,layout){
 }
 // Isolate the Hebrew label with its number, including when a link supplies the number.
 function formatHebrewReferences(block){
-  const number=String.raw`\d+(?:[./–—־-]\d+)*`;
+  const number=String.raw`(?:(?<![A-Za-z\u05d0-\u05ea\d])[+−])?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[–—־-]\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?`;
   const label=String.raw`(?:סעיפ(?:ים|י)?|סעיף|נוהל|חוזר|עמוד(?:ים)?|עמ[׳']|מיום|פרק)`;
   const subclause=String.raw`\((?:\d+|[א-ת]{1,3})\)`;
   const locator=label+'[ \\t]+(?:'+number+'(?:[א-ת]{0,2}(?:'+subclause+')*)?|[א-ת](?=[ ,.;]|$))';
@@ -465,7 +465,7 @@ function wrapInlineCitations(root,opts={}){
   const blockSel='p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,.mcq-explanation-text,.provenance-ref,#flashcardBack,h2,h3,h4';
   const glueWords=/\b(?:pp?|pages?|printed|tables?|figs?\.?|figures?|box(?:es)?|ch(?:ap(?:ter)?)?\.?|sec(?:tion)?s?\.?|see|also|and|or|to|from|in|of|on|the|for|hazzard|8e|book|note|image|source|excerpt|vs\.?|companion|pdf|rec|recs|items?|review|correspondence|compare|correction)\b/giu;
   const heGlue=/(?:עמודים|עמוד|עמ|סעיפים|סעיף|חוזרים|חוזר|נוהל|נהלים|חוק|לוחות|לוח|פרק|פרקים|נספח|מיום|שנתון|אינפוגרפיקה|וראה|ראה)/gu;
-  const isInlineLink=a=>a.matches('a[href]:not([data-standalone-link],[role=button]):not(:has(img))')&&!a.closest(skipBlock+',.inline-cite-group');
+  const isInlineLink=a=>a.matches('a[href]:not([data-standalone-link],[role=button],.study-abbr):not(:has(img))')&&!a.closest(skipBlock+',.inline-cite-group');
   const nestedBlockSel='p,li,td,th,dd,dt,blockquote,figcaption,details,ul,ol,table,.note';
   const hasDirectContent=el=>[...el.childNodes].some(n=>n.nodeType===3?n.data.trim():n.nodeType===1&&!n.matches(nestedBlockSel+',script,style,cite,'+skipBlock));
   const blocks=[];
@@ -512,7 +512,7 @@ function wrapInlineCitations(root,opts={}){
       try{range.setStart(st[0],st[1]);range.setEnd(en[0],en[1]+1);}catch{continue;}
       // Must contain at least one inline citation link, and share safe non-heading ancestors.
       const frag=range.cloneContents();
-      const innerLinks=[...frag.querySelectorAll('a[href]')].filter(a=>!a.hasAttribute('data-standalone-link')&&a.getAttribute('role')!=='button'&&!a.querySelector('img'));
+      const innerLinks=[...frag.querySelectorAll('a[href]')].filter(a=>!a.classList.contains('study-abbr')&&!a.hasAttribute('data-standalone-link')&&a.getAttribute('role')!=='button'&&!a.querySelector('img'));
       if(!innerLinks.length&&!(plain&&PLAIN_LOCATOR.test(frag.textContent)))continue;
       if(frag.querySelector('.inline-cite-group,button,input,details,summary,cite'))continue;
       for(const a of innerLinks)a.remove();

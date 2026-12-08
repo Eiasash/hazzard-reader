@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v552",
+      "date": "2026-12-08",
+      "changes": [
+        "Site-wide Israeli data update, US-only data removed (including Ham’s 8e notes), first-use abbreviation links, Hebrew/RTL fixes, Study/Cram and question-bank cleanup"
+      ]
+    },
+    {
       "version": "v551",
       "date": "2026-12-08",
       "changes": [

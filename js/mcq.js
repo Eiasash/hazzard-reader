@@ -361,11 +361,8 @@ window.HazzardMCQ = (() => {
   // Items whose tested decision has no separate P005 source. Lin (2024), pp. 1505–1509,
   // covers presbycusis, hearing aids and conductive loss from complete cerumen impaction.
   const P005_IDS=new Set([
-    'mcq-445940e74ca4e81988f72948',
-    'mcq-ef4fba8f2902602352e0d03a',
     'mcq-1bb58ede597bcaa0792a5057',
     'mcq-fb203b324e8a2bd294d852d4',
-    'mcq-ef4e683f2133096fc7260d0c',
     'mcq-128e49cd60a18dd603a134ce',
     'mcq-25aee1b1318022a61b08a2b1',
     'mcq-93e64635664c322c2373bc71',
@@ -373,7 +370,6 @@ window.HazzardMCQ = (() => {
     'mcq-2104f7bc0e98089cbf014728',
     'mcq-1c41bd6a784295d55f4c2596',
     'mcq-f30028539307c40ad42d8153',
-    'mcq-27c9522f7399889d7b6d97f2',
     'mcq-22f162fd1a7df7479fe1bdb8',
     'mcq-b4f4cd298cb9dc69bfec895a',
     'mcq-4326a9fd491a4053b9910ae4',
@@ -384,9 +380,7 @@ window.HazzardMCQ = (() => {
     'mcq-bd3cafe99c31f9fec3a91125',
     'mcq-a2cc06f4ec7abef33d3db8ff',
     'mcq-5e86bb4c24a220acc42d4408',
-    'mcq-592065279118ed6571a88b01',
     'mcq-7678d0f0cb11329add5661f2',
-    'mcq-c2c8a32c3fc69de1efe77d40',
     'mcq-c6f67c258931f981b38f21d0',
     'mcq-8a7ecc48d7fc64d23fb99543',
     'mcq-6aec9f00166e07cc8581a9b1',
@@ -399,9 +393,12 @@ window.HazzardMCQ = (() => {
   for(const id of ["mcq-3afbf0f9b72106238069c283", "mcq-eb930fa58023870834e4de2a", "mcq-87ded8958c78f614611129e7", "mcq-d83b57579731130f5223d128", "mcq-5590fc958a0c9be33349042f", "mcq-a7166eeee0950320121fee29", "mcq-019bf231802c4f0babcf3e65", "mcq-10e277586d2f7f61487d08fa", "mcq-5507c165c4e52230feb53668", "mcq-dbca0ec187cc977ffcb45a5e", "mcq-a9ee28406aba3bbef8715ceb", "mcq-06686a5c7dc4ec3d4dc6d195", "mcq-c34569120a71dde31a3d8c16"])RETIRED_IDS.add(id);
   for(const id of ["mcq-4eb7d8c6ec78250e52740308", "mcq-297fb7e6f60e37619a03938c", "mcq-8d25fea5556f4c89b2cf5562", "mcq-0ffda5fbb58a859d45f59ae2", "mcq-14e2e5ff163e497053d7130d", "mcq-3aa4068599e84cb1fc02b213", "mcq-6f8b4823d7eda84189604783", "mcq-db0c9a824f90f89b3788d4ac"])RETIRED_IDS.add(id);
   for(const id of ["mcq-33ddccb3cf8b212727819548"])RETIRED_IDS.add(id);
-  const retired=id=>RETIRED_IDS.has(currentId(id));
+  for(const id of ["mcq-445940e74ca4e81988f72948", "mcq-cfcb08dc21c429cd1042b522", "mcq-9ed22b7ade1cc183850a9d59", "mcq-9f3576cbe0819766129ac2e3", "mcq-d6e4989704d2ecdd8b9bcf09", "mcq-27c9522f7399889d7b6d97f2", "mcq-0f5a41d1ea056cf046c126a8", "mcq-2b057944259328001d2b7de2", "mcq-ab85e9f80243ed93ba23123b", "mcq-035772140143b94b98a3cfcc", "mcq-62185f4e4e3506551c73d2aa", "mcq-e74765c6da8535f2c44c9733"])RETIRED_IDS.add(id);
+  for(const id of ["mcq-cd6be951aac49e6e00a15063", "mcq-2c327c2b9f89ad81edc2adb4"])RETIRED_IDS.add(id);
+  for(const id of ["mcq-2a0e19fa9b6faf6858428b34", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-b76c93838a260bf35155ca1f", "mcq-c896abd73d775364b49421ad"])RETIRED_IDS.add(id);
+const retired=id=>RETIRED_IDS.has(currentId(id));
   const STANDOUT_IDS=new Set(["mcq-06a15a9053f355094b929a71","mcq-200f8271168f1ad2caf96ecd","mcq-7b70f07311595f68ed7aa9ea","mcq-8e03aa83677e26959c3ac715","mcq-d3b0cdb450de242399ac74be"]);
-  const STANDOUT_CHAPTER_COUNTS={"27":1,"31":1,"67":1,"7":1,"88":1};
+  const STANDOUT_CHAPTER_COUNTS={"27":1,"31":1,"67":1,"88":1,"law":1};
   for(const id of RETIRED_IDS)STANDOUT_IDS.delete(id);
   const SETTINGS_KEY='hazzard-practice-settings-v1',PLACE_KEY='hazzard-practice-place-v1';
   const settingNames=['includeStandout','shufflePastOptions','generatedSelected','drillSelected'];
@@ -993,7 +990,7 @@ window.HazzardMCQ = (() => {
     const d=window.HazzardQuestionImages?.[String(url||'').split('/').pop()];
     const w=d?.[0],h=d?.[1],maxW=w&&h?Math.round(320*w/h*100)/100:0;
     const btnStyle=w&&h?' style="width:min(100%,'+w+'px,'+maxW+'px)"':'';
-    const imgAttrs=w&&h?' width="'+w+'" height="'+h+'" decoding="async" style="width:100%;height:auto;aspect-ratio:'+w+'/'+h+'"':' decoding="async"';
+    const imgAttrs=w&&h?' width="'+w+'" height="'+h+'" loading="lazy" decoding="async" style="width:100%;height:auto;aspect-ratio:'+w+'/'+h+'"':' loading="lazy" decoding="async"';
     return '<button class="mcq-image" data-image="'+i+'" aria-label="Enlarge question image '+(i+1)+'"'+btnStyle+'><img src="'+escape(url)+'" alt="Question image '+(i+1)+'"'+imgAttrs+'></button>';
   }
   const FAILED_NOTES_KEY='hazzard-failed-error-notes-v1';
@@ -1322,7 +1319,7 @@ window.HazzardMCQ = (() => {
     function sourceHTML(source){
       if(source.startsWith('Source: '))return '<bdi dir="ltr" lang="en">Source:</bdi> '+sourceHTML(source.slice(8));
       const rtl=/^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(source);
-      const locators=/((?:pp?\.?\s*|\u00a7{1,2}\s*)\d+[\u05d0-\u05ea]*(?:\([^()\s]{1,4}\))*(?:\s*[.,\u2013-]\s*(?=[\d(\u00a7])\u00a7{0,2}\d*[\u05d0-\u05ea]*(?:\([^()\s]{1,4}\))*)*|\b\d+(?:[\u2013-]\d+)+)/g;
+      const locators=/((?:pp?\.?\s*|\u00a7{1,2}\s*)\d+[\u05d0-\u05ea]*(?:\([^()\s]{1,4}\))*(?:\s*[.,\u2013-]\s*(?=[\d(\u00a7])\u00a7{0,2}\d*[\u05d0-\u05ea]*(?:\([^()\s]{1,4}\))*)*|\b\d+(?:\.\d+)*(?:[\u2013-]\d+(?:\.\d+)*)+)/g;
       const render=(text,rtl=false)=>{
         const parts=String(text).split(locators);
         return parts.map((part,i)=>i%2?'<bdi dir="ltr" class="mcq-source-locator">'+escape(part).replace(/([\u05d0-\u05ea]+)/g,'<bdi>$1</bdi>')+'</bdi>':rtl?part.split(/(\d+(?:[.,:\/\u2013-]\d+)*(?:\+)?)/g).map((text,n)=>n%2?'<bdi dir="ltr">'+escape(text)+'</bdi>':escape(text)).join(''):'<bdi dir="auto">'+escape(part)+'</bdi>').join('');
@@ -1345,7 +1342,7 @@ window.HazzardMCQ = (() => {
       if(note)html+='<p class="meta" dir="auto">'+escape(note)+'</p>';
       const assigned=ref?.chapters.length?ref.chapters:[String(q.chapter)];
       if(q.requiredReadingNote&&!String(note||'').toLowerCase().includes(q.requiredReadingNote.toLowerCase()))html+='<p class="mcq-source-note" role="note">'+escape(q.requiredReadingNote)+'</p>';
-      if(!q.requiredCard&&!/not on the 2026 required list/i.test(q.requiredReadingNote||'')&&(assigned.some(c=>['2','3','4','5','6','34','62'].includes(c))))html+='<p class="mcq-source-note" role="note">chapter not on the 2026 required list</p>';
+      if(!q.privatePack&&!q.requiredCard&&!/not on the 2026 required list/i.test(q.requiredReadingNote||'')&&(assigned.some(c=>['2','3','4','5','6','34','62'].includes(c))))html+='<p class="mcq-source-note" role="note">chapter not on the 2026 required list</p>';
       if(ref){
         const chapterLinked=['title-8e','topic-8e','chapter-only'].includes(ref.status);
         if(q.sourceType==='Hazzard'&&ref.status!=='resolved'&&!chapterLinked)html+='<p class="meta">'+(ref.edition===7?'7e source: not mapped into this 8e reader':'8e page not mapped')+'</p>';
@@ -2202,7 +2199,7 @@ window.HazzardMCQ = (() => {
         return;
       }
       if(redoMode&&!q){syncCompanionMetadata(null);content.innerHTML='<div class="practice-empty"><h2>No updated questions left to practice</h2><a href="?practice=1">Return to Practice</a></div>';return;}
-      if(!q){syncCompanionMetadata(null);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':missedOnly&&!flagsView&&!savedView&&filter==='all'&&topic==='all'&&!year.length&&!level.length?'Nothing missed yet. Questions you answer wrong collect here.':savedOnly&&!savedCount()?'Nothing saved yet. Questions you save collect here.':'No questions match these filters.')+'</p>'+(savedOnly&&!savedCount()?'<a href="?chapter=bank&amp;browse=1">Browse the question bank</a>':'')+(!bankMode&&!mockMode?'<button data-mcq="notes">Open chapter summary</button>':'');return;}
+      if(!q){syncCompanionMetadata(null);const canClear=bankMode&&(filter!=='all'||topic!=='all'||year.length||level.length||quick!=='all'||missedOnly||savedOnly||sessionTopics||skipAnswered);content.innerHTML='<p>'+(answeredHidden()?'All matching questions are answered. Choose Sort by Source or Topic to see them.':missedOnly&&!flagsView&&!savedView&&filter==='all'&&topic==='all'&&!year.length&&!level.length?'Nothing missed yet. Questions you answer wrong collect here.':savedOnly&&!savedCount()?'Nothing saved yet. Questions you save collect here.':'No questions match these filters.')+'</p>'+(canClear?'<button type="button" data-mcq="clear-filters">Clear filters</button>':'')+(savedOnly&&!savedCount()?'<a href="?chapter=bank&amp;browse=1">Browse the question bank</a>':'')+(!bankMode&&!mockMode?'<button data-mcq="notes">Open chapter summary</button>':'');return;}
       if(mockMode&&paper.finished&&!reviewingPaper){syncCompanionMetadata(null);content.innerHTML=score(list);return;}
       pinnedQuestionId=q.id;
       if(!HazzardQuestionData.ready(q)){
@@ -2525,7 +2522,7 @@ window.HazzardMCQ = (() => {
       position=0;render();saveView();host.scrollTop=0;
     });
     listen(host,'click',event=>{
-      const link=event.target.closest('.mcq-citations a[href], .mcq-explanation a[href]');
+      const link=event.target.closest('.mcq-citations a[href]:not(.study-abbr), .mcq-explanation a[href]:not(.study-abbr)');
       if(link&&host.contains(link)&&!event.defaultPrevented&&event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){
         const url=new URL(link.href,location.href),ch=url.searchParams.get('chapter');
         if(url.origin===location.origin&&ch&&/^(?:\d+s?|laws?|articles)$/.test(ch)){event.preventDefault();flushErrorRule();saveView();save();openPreview(url.href,host,link);return;}
@@ -2580,6 +2577,7 @@ window.HazzardMCQ = (() => {
       if(['flags','questions','saved','practice-saved','missed','reshuffle','next','prev','next-unanswered','notes'].includes(action)||button.dataset.savedTopic!==undefined){pinnedQuestionId=null;flushErrorRule();hiddenTarget=null;clearFlagToast();}
       if(!button.hasAttribute('data-revision')&&button.dataset.option===undefined&&button.dataset.cross===undefined&&button.dataset.image===undefined&&!['undo','unsure','save'].includes(action))lastAnswer=null;
       if(action==='missed-filters'){bankFiltersOpen=!bankFiltersOpen;render();host.querySelector('[data-mcq="missed-filters"]')?.focus({preventScroll:true});return;}
+      if(action==='clear-filters'){pinnedQuestionId=null;flushErrorRule();filter='all';topic='all';year=[];level=[];quick='all';quickIds=null;missedOnly=false;missedIds=null;savedOnly=false;sessionTopics=null;skipAnswered=false;position=0;params.delete('statsFilter');rebuildAnswered();const url=new URL(location.href);url.hash='';for(const k of ['source','focus','quick','saved','q','statsFilter'])url.searchParams.delete(k);history.replaceState(history.state,'',url);render();saveView();host.scrollTop=0;return;}
       if(action==='notes'){controller.notes();return;}if(action==='retry-body'){render();return;}
       if(action==='retry-finish'){finishTimed();return;}if(action==='load'){load();return;}if(action==='save'){save();render();return;}
       if(['flags','questions','saved'].includes(action)){flagsView=action==='flags';savedView=action==='saved';missedOnly=false;if(action==='questions'){savedOnly=false;rebuildAnswered();}const url=new URL(location.href);url.hash=savedView?'saved':flagsView?'flags':'';url.searchParams.delete('q');url.searchParams.delete('saved');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}

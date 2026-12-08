@@ -345,8 +345,7 @@ window.HazzardEvidence = (() => {
       return;
     }
     details.dataset.examListStandalone='1';
-    const hams=copy.querySelector(':scope > h2#hams-8e');
-    const anchor=hams||[...copy.children].find(el=>el.matches(EXAM_LIST_TRAILING))||null;
+    const anchor=copy.querySelector(':scope > details.study-test')||copy.querySelector(':scope > h2#hams-8e')||[...copy.children].find(el=>el.matches(EXAM_LIST_TRAILING))||null;
     if(anchor)anchor.before(details);else copy.append(details);
   }
   async function decorate(copy, chapter) {

@@ -2,7 +2,7 @@ function browserSelectsReaderText(){return document.documentElement.classList.co
 /* Finger strokes use Android's touch stream. A swipe before the hold belongs
    to the browser. Once the hold wins, preview and save share the same Range. */
 function isReaderControl(target){
-  return !!target?.closest?.('input,textarea,select,option,button,a[href],label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key]),[role="link"],dialog,[role="dialog"],#panel');
+  return !!target?.closest?.('input,textarea,select,option,button,a[href]:not(.study-abbr),label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key]),[role="link"],dialog,[role="dialog"],#panel');
 }
 function isStandaloneControl(target){
   return !!target?.closest?.('input,textarea,select,option,button,a.pg,a[data-standalone-link],label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key]),dialog,[role="dialog"],#panel');
@@ -21,7 +21,7 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
       preventDefault:()=>event.preventDefault()});
     if(!stroke)return;
     stroke.type=type;stroke.startedAt=event.timeStamp;state.stroke=stroke;
-    const onLink=!!event.target.closest?.('a[href],[role="link"]');
+    const onLink=!!event.target.closest?.('a[href]:not(.study-abbr),[role="link"]');
     if(type!=='touch'&&!onLink){event.preventDefault();event.target.setPointerCapture(event.pointerId);}
     if(stroke.word)timer=setTimeout(()=>{
       if(state.stroke!==stroke||stroke.moved)return;
@@ -76,7 +76,7 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
       // the saved stroke and must not open the editor or follow a link.
       strokeClick=s.type!=='touch';commit(s);
     }
-    else if(!s.moved&&s.hit&&!event.target.closest?.('a[href],[role="link"]')){
+    else if(!s.moved&&s.hit&&!event.target.closest?.('a[href]:not(.study-abbr),[role="link"]')){
       if(event.cancelable)event.preventDefault();
       openedMarkAt=event.timeStamp;openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2],{x:point.clientX,y:point.clientY});
     }

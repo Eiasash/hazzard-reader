@@ -305,7 +305,8 @@
       "file": "hazzard8e_ch97_endocrine_non_thyroid.md",
       "kind": "chapter",
       "description": "Lane-reviewed 25 Sep. Adrenal, gonadal, pituitary and glucose-related endocrine changes",
-      "markUnits": "data/mark-units/97.json"
+      "markUnits": "data/mark-units/97.json",
+      "textLayout": "data/chapter-layout/97.json"
     },
     {
       "number": "98",
@@ -446,7 +447,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/101s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/101s.json"
     },
     {
       "number": "102s",
@@ -475,7 +477,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/105s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/105s.json"
     },
     {
       "number": "108s",
@@ -632,7 +635,7 @@
       "kind": "study",
       "description": "A quiet emergency patient may have delirium, abuse or functional decline despite a reassuring triage impression. Establish baseline function before deciding on discharge.",
       "markUnits": "data/mark-units/15s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/15s.json"
     },
     {
@@ -663,7 +666,7 @@
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/73s.json",
       "textLayout": "data/chapter-layout/73s.json",
-      "drillCount": 7
+      "drillCount": 15
     },
     {
       "number": "82s",
@@ -710,7 +713,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/95s.json",
-      "drillCount": 7,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/95s.json"
     },
     {
@@ -739,7 +742,8 @@
       "kind": "study",
       "description": "Begin with what the person can do at home. Function, cognition, sensory loss and support determine which findings change the care plan.",
       "markUnits": "data/mark-units/8s.json",
-      "textLayout": "data/chapter-layout/8s.json"
+      "textLayout": "data/chapter-layout/8s.json",
+      "drillCount": 15
     },
     {
       "number": "9s",
@@ -748,7 +752,7 @@
       "kind": "study",
       "description": "Localize the abnormal finding before assigning a diagnosis. History, language, cranial nerves and motor testing provide different clues.",
       "markUnits": "data/mark-units/9s.json",
-      "drillCount": 9
+      "drillCount": 15
     },
     {
       "number": "96s",
@@ -757,7 +761,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/96s.json",
-      "drillCount": 7,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/96s.json"
     },
     {
@@ -787,7 +791,7 @@
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/74s.json",
       "textLayout": "data/chapter-layout/74s.json",
-      "drillCount": 6
+      "drillCount": 15
     },
     {
       "number": "89s",
@@ -1011,7 +1015,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/93s.json",
-      "drillCount": 7,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/93s.json"
     },
     {
@@ -1074,7 +1078,7 @@
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/78s.json",
       "textLayout": "data/chapter-layout/78s.json",
-      "drillCount": 5
+      "drillCount": 15
     },
     {
       "number": "84",
@@ -1110,7 +1114,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/30s.json",
-      "textLayout": "data/chapter-layout/30s.json"
+      "textLayout": "data/chapter-layout/30s.json",
+      "drillCount": 15
     },
     {
       "number": "90",
@@ -1146,7 +1151,8 @@
       "kind": "study",
       "description": "Start with baseline risk and the time until a preventive intervention can help. Compare that interval with life expectancy, competing illness and the person's goals.",
       "markUnits": "data/mark-units/11s.json",
-      "textLayout": "data/chapter-layout/11s.json"
+      "textLayout": "data/chapter-layout/11s.json",
+      "drillCount": 15
     },
     {
       "number": "69",
@@ -1227,7 +1233,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/38s.json",
-      "textLayout": "data/chapter-layout/38s.json"
+      "textLayout": "data/chapter-layout/38s.json",
+      "drillCount": 15
     },
     {
       "number": "62",
@@ -1245,7 +1252,7 @@
       "kind": "study",
       "description": "Start with the distribution and timing of the deficit. Localize the lesion, distinguish ischemia from hemorrhage, and use the mechanism to select treatment.",
       "markUnits": "data/mark-units/62s.json",
-      "drillCount": 1,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/62s.json"
     },
     {
@@ -1302,7 +1309,7 @@
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/72s.json",
       "textLayout": "data/chapter-layout/72s.json",
-      "drillCount": 8
+      "drillCount": 15
     },
     {
       "number": "79",
@@ -1341,7 +1348,7 @@
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/94s.json",
       "textLayout": "data/chapter-layout/94s.json",
-      "drillCount": 7
+      "drillCount": 15
     },
     {
       "number": "100",
@@ -1350,7 +1357,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Myopathies, polymyalgia rheumatica, and giant cell arteritis: all 18 printed pages (pp. 1589–1606) and all 6 crops verified; 9 dropped OCR line-break hyphens fixed in Read, 5 accuracy/citation refinements on Study, 5 practice items audited (1 reworded), and 4 Memory aids added.",
       "markUnits": "data/mark-units/100.json",
-      "hamsNotes": true
+      "hamsNotes": true,
+      "textLayout": "data/chapter-layout/100.json"
     },
     {
       "number": "100s",
@@ -1360,7 +1368,7 @@
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/100s.json",
       "textLayout": "data/chapter-layout/100s.json",
-      "drillCount": 4
+      "drillCount": 15
     },
     {
       "number": "86",
@@ -1434,7 +1442,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/48s.json",
-      "textLayout": "data/chapter-layout/48s.json"
+      "textLayout": "data/chapter-layout/48s.json",
+      "drillCount": 15
     },
     {
       "number": "10",
@@ -1529,7 +1538,7 @@
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/26s.json",
       "textLayout": "data/chapter-layout/26s.json",
-      "drillCount": 12
+      "drillCount": 15
     },
     {
       "number": "28",
@@ -1628,7 +1637,7 @@
       "kind": "study",
       "markUnits": "data/mark-units/37s.json",
       "textLayout": "data/chapter-layout/37s.json",
-      "drillCount": 6
+      "drillCount": 15
     },
     {
       "number": "54",
@@ -1788,7 +1797,7 @@
       "file": "hazzard8e_ch14_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/14s.json",
-      "drillCount": 14
+      "drillCount": 15
     },
     {
       "number": "12",

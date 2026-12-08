@@ -76,7 +76,7 @@ Central sensitization explains why pain can become widespread and persistent; it
 
 <span data-exam-ids="mcq-70ad7b8acd5368cde6d6a062" data-reader-metadata="exam"></span>
 
-**Fibromyalgia sleep is nonrestorative: delayed onset, frequent awakenings, shorter total sleep, alpha waves intruding into deep sleep, and deficient REM sleep.** In one large epidemiologic study, improvement in restorative sleep correlated with resolution of chronic widespread pain (<a href="?chapter=103#p1646">p1646</a>). <a href="?chapter=103#book-table-103-4">Table 103-4</a> lists the abnormalities (<a href="?chapter=103#p1649">p1649</a>):
+**Fibromyalgia sleep is nonrestorative: delayed onset, frequent awakenings, shorter total sleep, alpha waves intruding into deep sleep, and deficient Rapid eye movement (REM) sleep.** In one large epidemiologic study, improvement in restorative sleep correlated with resolution of chronic widespread pain (<a href="?chapter=103#p1646">p1646</a>). <a href="?chapter=103#book-table-103-4">Table 103-4</a> lists the abnormalities (<a href="?chapter=103#p1649">p1649</a>):
 
 - **Insomnia:** sleep onset is delayed compared with controls; sleep hygiene education may help (a regular schedule, no daytime naps, a restful environment, no caffeine).
 - **Frequent awakenings:** overall sleep time is reduced.
@@ -114,7 +114,7 @@ Key features in <a href="?chapter=103#book-table-103-5">Table 103-5</a> (<a href
 
 <span data-exam-ids="mcq-a84c59a354c18de39d822ccd" data-reader-metadata="exam"></span>
 
-**Practitioners may favor a serotonin-norepinephrine reuptake inhibitor (SNRI) over a tricyclic antidepressant (TCA) because SNRIs have fewer adverse effects; the three fibromyalgia drugs approved by the US Food and Drug Administration (FDA) are duloxetine, milnacipran and pregabalin.** Antidepressants are the most widely studied fibromyalgia drugs: raising central serotonin and norepinephrine may block pain signals from the periphery and improve sleep and well-being (<a href="?chapter=103#p1647">p1647</a>, <a href="?chapter=103#p1649">p1649</a>). The book's doses and the current older-adult limits are listed together below.
+**Practitioners may favor a serotonin-norepinephrine reuptake inhibitor (SNRI) over a tricyclic antidepressant (TCA) because SNRIs have fewer adverse effects; duloxetine, milnacipran and pregabalin are approved pharmacologic options for fibromyalgia.** Antidepressants are the most widely studied fibromyalgia drugs: raising central serotonin and norepinephrine may block pain signals from the periphery and improve sleep and well-being (<a href="?chapter=103#p1647">p1647</a>, <a href="?chapter=103#p1649">p1649</a>). The book's doses and the current older-adult limits are listed together below.
 
 ### Tricyclic antidepressants and cyclobenzaprine
 
@@ -223,7 +223,7 @@ Chronic MPS and fibromyalgia share central sensitization, but not every patient 
 
 ## Myofascial pain treatment
 
-**Treat in three prongs — perpetuating and precipitating factors, deactivation of MTrPs, and a home exercise program — through a pain-control phase and then a deep-conditioning phase.** (<a href="?chapter=103#p1662">p1662</a>)
+**Treat in three prongs — perpetuating and precipitating factors, deactivation of MTrPs, and a home exercise program — organized into two sequential phases:** first **pain control** (deactivating trigger points, restoring circulation, and cutting nociceptive input and abnormal force patterns), followed by **deep conditioning** (muscle stretches, neurodynamic and joint mobilizations, orthotics, and strengthening) (<a href="?chapter=103#p1662">p1662</a>).
 
 - **Perpetuating factors** are usually multiple and long-standing, and correcting them is "arguably one of the most important" steps: spondylosis, scoliosis and hip or knee osteoarthritis; repetitive movements (wheelchair users, computer operators); prolonged static sitting or reclining (break it with light movement or stretching, the Cinderella hypothesis); psychological stress (CBT, treatment of mood and sleep); hormonal imbalance; vitamin deficiencies (B1, B6, B12, C, D, folic acid — treat vitamin D deficiency even though MPS trials are lacking). An occupational or physical therapist teaches body mechanics (<a href="?chapter=103#p1662">p1662</a>–<a href="?chapter=103#p1664">1664</a>).
 - **Leg length and posture:** a shoe lift may help a sudden leg-length discrepancy after total hip replacement, but in a long-standing discrepancy it may disrupt established compensation and cause mobility problems and falls — treat pelvic and lower-limb muscle dysfunction first. With severe kyphosis from vertebral compression fractures, a walker can unload the spine (<a href="?chapter=103#p1664">p1664</a>).

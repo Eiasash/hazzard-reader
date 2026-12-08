@@ -7,14 +7,29 @@ Reports, per printed page:
   EXTRA    = .md sentences (>=6 words) with <60% of their shingles found anywhere in the book chapter
 Table/figure text in the PDF will show as MISSING noise when the table is a crop image — judge each hit.
 """
-import sys, re, glob, unicodedata
+import argparse, sys, re, glob, unicodedata
+from pathlib import Path
 import pymupdf
 
-ch = sys.argv[1]
-pdf = glob.glob(f"/mnt/user-data/uploads/hazzard_review/ch{ch}_p*.pdf")[0]
-first = int(re.search(r"_p(\d+)-", pdf).group(1))
-md_path = glob.glob(f"/home/claude/hazzard-reader/chapters/hazzard8e_ch{ch}_*.md")
-md_path = [p for p in md_path if not p.endswith("_study.md")][0]
+ROOT = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description="Two-way text diff between Hazzard PDF extract and chapter .md")
+parser.add_argument("chapter", help="Chapter number (e.g. 42)")
+parser.add_argument("--pdf", type=Path, help="Optional path to chapter PDF extract")
+args = parser.parse_args()
+ch = str(args.chapter)
+if args.pdf:
+    pdf = str(args.pdf)
+else:
+    review_dir = Path.home() / "Downloads" / "hazzard_review"
+    matches = sorted(review_dir.glob(f"ch{ch}_p*.pdf"))
+    if not matches:
+        raise SystemExit(f"No chapter PDF found matching {review_dir / f'ch{ch}_p*.pdf'}; pass --pdf PATH")
+    pdf = str(matches[0])
+first = int(re.search(r"_p(\d+)-", Path(pdf).name).group(1))
+md_matches = [p for p in sorted((ROOT / "chapters").glob(f"hazzard8e_ch{ch}_*.md")) if not p.name.endswith("_study.md")]
+if not md_matches:
+    raise SystemExit(f"No chapter markdown found for ch{ch} in {ROOT / 'chapters'}")
+md_path = str(md_matches[0])
 
 def norm(s):
     s = unicodedata.normalize("NFKC", s)
@@ -49,7 +64,7 @@ def cov(s, pool):
     sh = shingles(words(s))
     return (len(sh & pool) / len(sh)) if sh else 1.0
 
-print(f"=== ch{ch}  {pdf.split('/')[-1]}  vs  {md_path.split('/')[-1]}")
+print(f"=== ch{ch}  {Path(pdf).name}  vs  {Path(md_path).name}")
 print("\n##### MISSING FROM .md (book sentence not found) #####")
 for p, t in pages:
     hits = [s for s in sentences(t) if len(words(s)) >= 6 and cov(s, md_sh) < 0.6]

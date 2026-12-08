@@ -216,7 +216,7 @@ Patients with disseminated metastases should be considered for palliative system
 
 Once breast cancer is deemed refractory to endocrine therapy or in the setting of triple negative disease (breast cancers without estrogen, progesterone expression, and HER2 overexpression), chemotherapy is usually the treatment of choice. Chemotherapy may also be a first-line therapy if life-threatening or rapidly progressive (visceral) disease is present. Chemotherapy should not be withheld solely on the basis of older age and decisions on the administration of chemotherapy in older women should be individualized based on the extent of their tumor, symptoms, and the potential benefits and risks of treatment. Sequential single-agent therapy as opposed to combination chemotherapy as in most patients, regardless of age, is equally <a id="p1404"></a>**[p. 1404]** effective and less toxic. <span id="ch89-bone-resorption" data-reader-metadata="exam"></span>Osteoclast inhibition with bisphosphonates or denosumab significantly reduces the risk of skeletal-related events in women with bone metastases.
 
-> Current practice (not the book): With the oncology dose of denosumab, correct hypocalcemia before starting, monitor calcium during therapy, especially in the first weeks, and supplement calcium and vitamin D — Xgeva prescribing information, 2026.
+> Current practice (not the book): With the oncology dose of denosumab, correct hypocalcemia before starting, monitor calcium during therapy (especially in the first weeks), and supplement calcium and vitamin D; severe, sometimes fatal hypocalcemia occurs particularly when CrCl/eGFR is below 30 mL/min or on dialysis — Xgeva prescribing information, 2026.
 
 ![Table 89-4](hazzard8e_ch89_table-89-4_p1404.webp)
 
@@ -226,9 +226,9 @@ Once breast cancer is deemed refractory to endocrine therapy or in the setting o
 
 *[sic — the paclitaxel row lists mucositis twice, once as "MS (rare)"; Harrison 22e, p563, lists mucositis]*
 
-> **Alkylating agents, Table 89-4.** Cyclophosphamide can cause cystitis as well as marrow suppression, nausea and vomiting.
+> **Current clinical distinction — Alkylating agents, Table 89-4.** Cyclophosphamide can cause cystitis as well as marrow suppression, nausea and vomiting.
 
-> **HER2-targeted therapy, Table 89-4.** Trastuzumab can cause cardiomyopathy and infusion reactions.
+> **Current clinical distinction — HER2-targeted therapy, Table 89-4.** Trastuzumab can cause cardiomyopathy and infusion reactions.
 
 > Current practice (not the book): Assess the left ventricular ejection fraction before trastuzumab and at regular intervals during treatment (the label schedules every 3 months during and at completion), and withhold the drug for a significant fall — Herceptin prescribing information, 2026; Harrison 22e, p638.
 

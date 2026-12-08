@@ -3,7 +3,7 @@ window.compileChapterLayout=function(root,chapter){
   const hebrew=/[\u0590-\u05ff]/u,letters=/\p{L}/u;
   const blocks='p,li,td,th,summary,h1,h2,h3,h4,h5,h6,figcaption,blockquote,div,section';
   const skip='bdi,script,style,textarea,input,option,svg,[data-reader-metadata],[data-bidi-edge]';
-  const numeric=/\d+(?:,\d{3})*(?:[./]\d+)*(?:[ \t]*[–—−-][ \t]*\d+(?:,\d{3})*(?:[./]\d+)*)*[%‰]?/u;
+  const numeric=/(?<![\p{L}\d])[+−]?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[ \t]*[–—−-][ \t]*\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?/u;
   const latin=/\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*(?:(?:[-–—−’'/_.:]|[ \t]+|,[ \t]+)[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*)*/u;
   const subclause=/\((?:\d+|[\u05d0-\u05ea]{1,3})\)/.source;
   const secUnit=/\d+(?:\.\d+)*[\u05d0-\u05ea]{0,3}/.source+'(?:'+subclause+')*';
@@ -17,7 +17,9 @@ window.compileChapterLayout=function(root,chapter){
   const path=node=>{const indices=[];while(node!==root){const parent=node.parentNode;indices.unshift(Array.prototype.indexOf.call(parent.childNodes,node));node=parent;}return indices;};
   for(const block of root.querySelectorAll(blocks)){
     if(block.closest(skip))continue;
-    const source=block.textContent,first=source.match(letters)?.[0],rtl=!!(first&&hebrew.test(first));
+    const source=block.textContent,first=source.match(letters)?.[0];
+    const heCount=(source.match(/[\u05d0-\u05ea]/gu)||[]).length,enCount=(source.match(/[A-Za-z]/g)||[]).length;
+    const rtl=!!(first&&hebrew.test(first))||(heCount>enCount&&heCount>=2);
     if(rtl&&block.matches('p,li,td,th,summary,h1,h2,h3,h4,h5,h6,figcaption,blockquote'))dir.push([path(block),block.tagName]);
     if(!hebrew.test(source)&&!block.closest('[dir=rtl]')&&!/^laws?$/.test(chapter))continue;
     const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);

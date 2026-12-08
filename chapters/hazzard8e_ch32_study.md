@@ -130,11 +130,10 @@ Source: Hazzard 8e, <a href="?chapter=32#p465">pp465–466</a>; Harrison 22e, pp
 - Neuropathy oral swallow time: **4- to 6-fold longer** than healthy controls (<a href="?chapter=32#p461">p461</a>).
 - TMD: jaw opening **`<40 mm`** between central incisor edges; jaw/face pain in **3%–6%** of adults aged ≥65 (<a href="?chapter=32#p462">p462</a>).
 
-**Mucosal lesions, MRONJ, prophylaxis, and Israeli coverage**
+**Mucosal lesions, MRONJ, and prophylaxis**
 - Biopsy threshold for nonhealing oral lesions: **2 to 3 weeks** after removing suspected causes (Harrison 22e: **>2 weeks**) (<a href="?chapter=32#p460">p460</a>–<a href="?chapter=32#p461">461</a>); MRONJ exposed/probeable jawbone **>8 weeks** (MASCC/ISOO/ASCO 2019).
 - Bullous pemphigoid mucosal involvement (Israeli cohort, *n* = 328, Kridin & Bergman 2019): **17.1%** overall (**13.7%** oral, **4.9%** laryngeal, **3.0%** genital).
 - AHA endocarditis dental prophylaxis (highest-risk cardiac conditions ONLY, **30–60 min** prior): **amoxicillin 2 g** PO (penicillin-allergic: cephalexin **2 g**, azithromycin/clarithromycin **500 mg**, or doxycycline **100 mg**; **NO clindamycin**) (AHA 2021/2026).
-- Israeli Health Basket dental care: insured residents aged **≥72 years** (complete dentures every **7 years** incl. up to **4** mandibular implants; partial dentures every **4 years**; mobile clinics for institutions with **≥150** older residents).
 
 ## Israeli context
 

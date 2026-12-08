@@ -363,6 +363,9 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
   #fastScrollThumb{inline-size:32px}
   #fastScrollThumb::after{right:3px;inline-size:7px}
 }
+@media (max-width:480px){
+  #reader.page{padding-right:max(34px,var(--gutter),env(safe-area-inset-right,0px))}
+}
 /* My notes results: the whole row is the tap; no underlines, the matched word stays marked. */
 #myNoteResults a{gap:2px;padding:7px 0;text-decoration:none}
 #myNoteResults a small{font:400 var(--chrome)/1.35 var(--ui)}
