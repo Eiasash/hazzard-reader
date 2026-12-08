@@ -107,8 +107,8 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 #chapterHeader:has(.library-header:not([hidden])), body.nav-page-open #chapterHeader { display:flex; align-items:center; }
 
 /* Printed passages stay quiet until the reader requests their exam links. */
-body:not(.reading-exam-links) #readPane :is(.exam-links,.chapter-exam-membership,.section-practice,.exam-missed,.exam-page-badge):not([data-exam-destination]),
-#studyPane :is(.exam-links,.chapter-exam-membership,.section-practice,.exam-missed):not([data-exam-destination]) { display:none !important; }
+body:not(.reading-exam-links) #readPane :is(.exam-links,.section-practice,.exam-missed,.exam-page-badge):not([data-exam-destination]),
+#studyPane :is(.exam-links,.section-practice,.exam-missed):not([data-exam-destination]) { display:none !important; }
 .exam-link-preference, .printed-mark-setting { display:flex; align-items:center; column-gap:10px; min-block-size:44px; cursor:pointer; }
 .exam-link-preference input, #panel input#showPrintedMarks { inline-size:20px; block-size:20px; min-height:0; min-width:0; flex:0 0 20px; margin:0; accent-color:var(--accent); }
 
@@ -148,7 +148,7 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 }
 
 #copy a[href]:not(.pg) { max-inline-size:100%; overflow-wrap:anywhere; }
-#copy.study-page>:is(.study-test,.study-group):not(:has(~ :not([hidden],.point-rail,template))){border-block-end:0}
+#copy.study-page>:is(.study-test,.study-group,.chapter-exam-membership):not(:has(~ :not([hidden],.point-rail,template))){border-block-end:0}
 #copy .study-test .study-question-row:not(:has(~ :not([hidden]))){border-block-end:0}
 #copy .practice-sentence-initial {text-transform:uppercase}
 #copy .read-editorial-notes{margin-block:4px 10px;color:var(--muted);font-family:var(--ui)}

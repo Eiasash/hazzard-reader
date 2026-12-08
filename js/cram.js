@@ -227,11 +227,12 @@ window.HazzardCram = (() => {
       const numbers = numRes.value, aids = aidRes.value.chapters || {};
       const titles = new Map(manifestRes.value.chapters.filter(c => c.kind === 'chapter').map(c => [String(c.number), c.title]));
       const listed = new Set([...numbers.keys(), ...Object.keys(aids).filter(k => /^\d+s$/.test(k) && aids[k].length).map(k => k.slice(0, -1))]);
-      const yieldOrder = (manifestRes.value.examYieldOrder || []).map(String);
-      const ids = [...yieldOrder.filter(id => listed.has(id)), ...[...listed].filter(id => !yieldOrder.includes(id)).sort((a, b) => a - b), 'law'];
-      let order, note = 'weakest first: your first-try score against exam frequency, as in Statistics; chapters with fewer than 5 answers follow, exam yield breaks ties; chapters off the 2026 syllabus come last.';
+      const shareOrder = (manifestRes.value.examShareOrder || manifestRes.value.examYieldOrder || []).map(String);
+      const allowed = new Set([...listed, 'law']);
+      const ids = [...shareOrder.filter(id => allowed.has(id)), ...[...listed].filter(id => !shareOrder.includes(id)).sort((a, b) => a - b), ...(shareOrder.includes('law') ? [] : ['law'])];
+      let order, note = 'weakest first (5+ answers) by first-try score and exam share; untried and under-5 chapters follow by share of past exam questions (2023–26 cited pages, 2020–22 chapter label), highest first; chapters off the 2026 syllabus come last.';
       try { order = await HazzardStats.cramOrder(ids); }
-      catch { order = ids.map(id => ({id})); note = 'in exam-yield order, chapters off the 2026 syllabus last (your answers could not be read).'; }
+      catch { order = ids.map(id => ({id})); note = 'by share of past exam questions (2023–26 cited pages, 2020–22 chapter label), chapters off the 2026 syllabus last (your answers could not be read).'; }
       if (mine !== ticket) return;
       // Chapters off the 2026 syllabus come last, as in Weakest chapters.
       const offSyllabus = r => Number(!!window.HazzardElectiveChapters?.has(r.id));
