@@ -162,7 +162,7 @@
       "kind": "study",
       "description": "Separate a storage symptom from impaired emptying. Use the history, examination and postvoid residual to identify a reversible cause before choosing treatment.",
       "markUnits": "data/mark-units/47s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/47s.json"
     },
     {
