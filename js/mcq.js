@@ -1080,6 +1080,47 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   }
   let initialReloadURL=performance.getEntriesByType('navigation')[0]?.type==='reload'?location.href:null;
   let mockStatus='all',mockTiming='untimed';
+  function todayQuestions(items,batch){
+    const byId=new Map(items.map(q=>[currentId(q.id),q]));
+    const answers=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers);
+    const flagged=readBad().items;
+    const available=q=>q&&!q.retired&&!retired(q.id)&&!flagged[currentId(q.id)]?.bad&&!excluded(q.id)&&!standoutHidden(q.id);
+    const alreadyDue=new Set([...batch.ids,...HazzardReview.catalogDue(items)].map(currentId));
+    const attempted=new Set(),newToday=new Set();
+    const log=rawValue(LOG_KEY,validLog,emptyLog);
+    for(const [rawId,entries] of Object.entries(log.items)){
+      const id=currentId(rawId);
+      for(const entry of entries){
+        if(entry[5]||entry[4]!=='answer')continue;
+        attempted.add(id);
+        if(entry[2]===1&&byId.get(id)?.kind==='past'&&HazzardReview.day(entry[0]*60000)===batch.day)newToday.add(id);
+      }
+    }
+    const candidates=items.filter(q=>{
+      const id=currentId(q.id);
+      return q.kind==='past'&&available(q)&&!alreadyDue.has(id)&&!attempted.has(id)&&!HazzardChanged.priorAnswer(q,answers[id])?.checked;
+    });
+    return {byId,answers,available,candidates,quota:Math.max(0,10-newToday.size)};
+  }
+  function todayLeft(items,session){
+    const batch=HazzardReview.todayBatch(items);
+    const {byId,answers,available,candidates,quota}=todayQuestions(items,batch);
+    const dueIds=new Set(batch.ids.map(currentId));
+    let left=0;
+    for(const id of dueIds){
+      const q=byId.get(id);
+      if(available(q)&&!HazzardChanged.priorAnswer(q,batch.answers[id])?.checked)left++;
+    }
+    if(session?.day!==batch.day||!Array.isArray(session.newIds))return left+Math.min(quota,candidates.length);
+    for(const rawId of new Set(session.newIds)){
+      const id=currentId(rawId),q=byId.get(id);
+      if(dueIds.has(id)||!available(q))continue;
+      const local=session.answers?.[id],shared=answers[id];
+      const latest=shared&&(!local||shared.at>=local.at)?shared:local;
+      if(!HazzardChanged.priorAnswer(q,latest)?.checked)left++;
+    }
+    return left;
+  }
   function mount({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,readOnlyChapter=false}){
     // The outgoing reader already saved its position. Layout and focus during a reload
     // may move the scroller before the restored question is ready.
@@ -1945,19 +1986,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       }
       if(reviewMode){
         const done=list.filter(q=>stateFor(q).checked).length;
-        const dueLen=todayMode?list.filter(q=>inReviewBatch(q)).length:list.length;
-        const newLen=todayMode?list.length-dueLen:0;
-        const totalDue=Math.max(list.length,reviewBatch?.totalDue||list.length);
-        const scope=todayMode
-          ?(dueLen+' due review'+(dueLen===1?'':'s')+' · '+newLen+' new past-paper question'+(newLen===1?'':'s'))
-          :((officialReview?'Official exam questions':'All due questions')+(totalDue>list.length?' · '+list.length+' today of '+totalDue+' due':''));
-        const intervals=HazzardReview.STEPS.join(' → ');
-        const mistakesPool=officialReview?items.filter(item=>item.kind==='past'):items;
-        const todaysMistakesCount=list.length&&position<list.length?HazzardReview.todaysMistakes(mistakesPool).length:0;
-        const mistakesControl=todaysMistakesCount?'<button type="button" class="review-mistakes-btn" data-mcq="review-todays-mistakes">Review today\u2019s mistakes ('+todaysMistakesCount+')</button>':'';
-        return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+(todayMode?'Start today':'Review')+'</h1><p class="meta">'+scope+'</p>'+
-          (list.length?'<p class="review-progress"><strong>Question '+Math.min(position+1,list.length)+' of '+list.length+'</strong><span>'+done+' answered · '+Math.max(0,list.length-done)+' remaining</span></p><progress max="'+list.length+'" value="'+done+'" aria-label="'+(todayMode?'Today\u2019s study progress':'Review session progress')+'"></progress>':'')+
-          '<div class="review-session-tools"><details class="review-intervals"><summary>Review intervals</summary><p>'+intervals+' days. A wrong or Unsure answer returns tomorrow and moves back one interval. A correct answer without Unsure moves to the next interval.</p></details>'+mistakesControl+'</div></div>'+
+        return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+(todayMode?'Start today':'Review')+'</h1>'+
+          (list.length?'<div class="review-progress"><progress max="'+list.length+'" value="'+done+'" aria-label="Questions answered"></progress><span>'+done+' / '+list.length+'</span></div>':'')+'</div>'+
           statusBanners(false);
       }
       if((directoryPick||bankMode&&params.has('q'))&&!flagsView&&!savedView&&!missedOnly&&!specialScope()){
@@ -2451,22 +2481,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
               reconcileTodayAnswers(id=>shared[id]);
               persistTodaySession();
             }else{
-              const dueIdSet=new Set([...reviewBatch.ids,...HazzardReview.catalogDue(items)].map(currentId));
-              const savedAnswers=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers);
-              const logStore=rawValue(LOG_KEY,validLog,emptyLog);
-              const byId=new Map(items.map(q=>[currentId(q.id),q]));
-              const doneNewTodaySet=new Set(),answeredInLog=new Set();
-              for(const [rawId,entries] of Object.entries(logStore.items)){
-                const id=currentId(rawId);
-                if(!Array.isArray(entries))continue;
-                if(entries.some(e=>!e[5]&&e[4]==='answer')){
-                  answeredInLog.add(id);
-                  if(byId.get(id)?.kind==='past'&&entries.some(e=>!e[5]&&e[4]==='answer'&&e[2]===1&&HazzardReview.day(e[0]*60000)===today)){
-                    doneNewTodaySet.add(id);
-                  }
-                }
-              }
-              const quota=Math.max(0,10-doneNewTodaySet.size);
+              const {byId,candidates:pool,quota}=todayQuestions(items,reviewBatch);
               const yieldCount=Object.create(null);
               for(const [qid,entry] of Object.entries(fullRefs?.questions||{})){
                 if(Number(String(entry.sitting||'').slice(0,4))>=2023){
@@ -2477,11 +2492,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
               }
               const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
               const chNum=ch=>/^\d+$/.test(ch)?Number(ch):9999;
-              const candidates=items.filter(q=>{
-                const qid=currentId(q.id);
-                return q.kind==='past'&&!q.retired&&!retired(q.id)&&!bad(q.id)&&!excluded(q.id)&&!standoutHidden(q.id)&&!dueIdSet.has(qid)&&
-                  !HazzardChanged.priorAnswer(q,savedAnswers[qid])?.checked&&!answeredInLog.has(qid);
-              }).map(q=>{
+              const candidates=pool.map(q=>{
                 const entry=fullRefs?.questions?.[q.id]||fullRefs?.questions?.[currentId(q.id)];
                 const chs=entry?.chapters?.length?entry.chapters.map(String):entry.bankChapter?[String(entry.bankChapter)]:(q.chapter!=null?[String(q.chapter)]:['']);
                 let bestCh=chs[0]??'',bestYield=yieldCount[bestCh]||0;
@@ -2835,7 +2846,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         try{if(pending.get(q.id)?.at!==lastAnswer.at&&readStore().answers[q.id]?.at!==lastAnswer.at){lastAnswer=null;sync();return;}}catch{storageError='The answer could not be read safely.';render();return;}
         const undo=lastAnswer,at=Math.max(Date.now(),state.at+1);
         const restored={...(undo.previousAnswer||empty()),at};
-        try{HazzardReview.set(q.id,undo.previousReview);if(reviewMode){if(inReviewBatch(q)){if(undo.previousBatchAnswer)reviewBatch.answers[q.id]=undo.previousBatchAnswer;else delete reviewBatch.answers[q.id];HazzardReview.rememberToday(reviewBatch);}else if(todayMode){todayNewAnswers.set(q.id,restored);}}}catch{storageError='Review Undo could not be saved.';render();return;}
+        try{HazzardReview.set(q.id,undo.previousReview);if(reviewMode){if(inReviewBatch(q)){reviewBatch.answers[q.id]={...(undo.previousBatchAnswer||empty()),at};HazzardReview.rememberToday(reviewBatch);}else if(todayMode){todayNewAnswers.set(q.id,restored);}}}catch{storageError='Review Undo could not be saved.';render();return;}
         if(todayMode){todayMisses.delete(q.id);persistTodaySession();}
         pendingLogs.delete(q.id);if(undo.log)pendingUndos.set(q.id,undo.log);answers.set(q.id,restored);pending.set(q.id,restored);
         if(missedOnly||retrySession){if(undo.previousRetry)retryAnswers.set(q.id,undo.previousRetry);else retryAnswers.delete(q.id);}
@@ -3011,7 +3022,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     sync();listen(window,'storage',event=>{if(event.key===KEY||event.key===PAPER_KEY||event.key===FLAGS_KEY||event.key===GENERATED_FLAGS_KEY||event.key===SAVED_KEY||event.key===SYSTEM_KEY||event.key===HazzardReview.KEY||event.key===null)sync()});listen(window,'pageshow',event=>{if(event.persisted)sync()});
     return controller;
   }
-  return {get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,crossed,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,dockActions,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {todayLeft,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,track,sessionURL,openPreview,crossed,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,revisionButtons,revisionStatus,dockActions,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,excluded,standoutHidden,standoutCount,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

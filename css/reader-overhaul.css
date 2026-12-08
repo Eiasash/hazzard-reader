@@ -38,7 +38,7 @@
 #copy .reader-plate>p {margin:0}
 #copy .reader-plate figcaption {margin-block-start:9px;color:var(--muted);font:500 var(--type-control)/1.47 var(--ui)}
 #copy .reader-plate figcaption :is(p,blockquote) {border:0;padding:0;background:transparent;font:inherit;color:inherit}
-#copy .open-table {min-block-size:44px;min-height:44px;padding:3px 4px;margin:0 0 2px auto;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);text-decoration:underline;text-underline-offset:3px}
+#copy .open-table {min-block-size:44px;min-height:44px;padding:3px 4px;margin:0 0 2px auto;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);text-decoration:none}
 #copy figure:has(.continuous-caption) {padding:0;margin:1em 0;border:0;background:transparent}
 #copy .continuous-caption {margin:.35em 0 0;color:var(--muted);font:400 var(--type-control)/1.45 var(--ui)}
 #copy .continuous-caption details {margin:0;border:0;padding:0}
@@ -131,7 +131,7 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #library #chapterSearch {box-sizing:border-box;width:100%;min-inline-size:0;max-inline-size:100%;height:auto;min-height:48px;padding:10px 13px;margin:0;border:1px solid var(--control);border-radius:8px;background:var(--surface);font:510 var(--type-body)/1.35 var(--ui)}
 #library .chapter-sort-field {display:flex;align-items:center;gap:8px;margin:0;min-height:36px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;color:var(--muted);font:560 var(--type-label)/1.2 var(--ui)}
 #chapterSortSelect {flex:1 1 0;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;overflow:hidden;text-overflow:ellipsis;min-height:44px;height:44px;border:1px solid var(--control);border-radius:8px;padding:3px 8px;background:var(--surface);color:var(--ink);font:610 var(--type-control)/1.2 var(--ui)}
-#library #libraryDrugs {display:inline-flex;min-height:44px;align-items:center;font:600 var(--type-control)/1.3 var(--ui);color:var(--accent);text-decoration:underline}
+#library #libraryDrugs {display:inline-flex;min-height:44px;align-items:center;font:600 var(--type-control)/1.3 var(--ui);color:var(--accent);text-decoration:none}
 #library #libraryDrugMatches {margin-block:9px}
 #library #libraryDrugMatches h2,#library #bankSearchGroup h2 {font:690 var(--type-heading)/1.22 var(--ui);margin:.55em 0}
 #library #libraryDrugMatches a,#panel .notebook-saved-questions .rows a {
@@ -151,14 +151,14 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #chapterRows .chapter-row-context {display:inline;margin-inline-end:.4em;color:var(--ink);font:600 var(--type-body)/1.3 var(--ui)}
 #chapterRows .chapter-row-context:empty {display:none}
 #chapterRows .chapter-row-title {display:inline;white-space:normal;overflow-wrap:break-word;word-break:normal;color:var(--ink);font:600 var(--type-body)/1.3 var(--ui)}
-#chapterRows .chapter-name:hover .chapter-row-title,#chapterRows .chapter-name:focus-visible .chapter-row-title {text-decoration:underline}
+#chapterRows .chapter-name:hover .chapter-row-title,#chapterRows .chapter-name:focus-visible .chapter-row-title {text-decoration:none}
 #library #chapterRows .chapter-actions {display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;min-height:28px;margin:1px 0 0}
 #chapterRows .library-exams:not([hidden]),#chapterRows .exam-count {display:contents}
 #chapterRows .library-exams[hidden] {display:none}
 #library #chapterRows .chapter-actions>a,#library #chapterRows .exam-count>button.exam-count-toggle {
   display:inline-flex;vertical-align:baseline;align-items:center;justify-content:center;min-width:44px;min-inline-size:44px;width:auto;min-height:44px;
   min-block-size:44px;height:auto;margin:0;padding:2px 0;border:0;border-radius:0;background:transparent;box-shadow:none;
-  color:var(--accent);font:610 var(--type-label)/1.2 var(--ui);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;
+  color:var(--accent);font:610 var(--type-label)/1.2 var(--ui);text-decoration:none;white-space:nowrap;
 }
 #chapterRows .library-row>.library-status {display:block;margin:1px 0 0;color:var(--muted);font:520 var(--type-small)/1.3 var(--ui);white-space:normal;overflow-wrap:break-word}
 #chapterRows .library-status:empty {display:none}
@@ -167,7 +167,7 @@ body.finding.keyboard-open #reader {padding-top:104px}
 .exam-count-list .asked-sitting {display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);align-items:center;gap:8px;padding:3px 0;border-block-start:1px solid var(--rule)}
 .exam-count-list .asked-sitting>strong {font:640 var(--type-label)/1.3 var(--ui);color:var(--ink)}
 .exam-count-list .asked-question-links {display:flex;flex-wrap:wrap;gap:0 5px}
-#chapterRows .asked-question-links a,.exam-count-list .asked-question-links a,.asked-question-links a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-block-size:44px;min-width:44px;min-inline-size:44px;margin:0;padding:2px 4px;border:0;border-radius:0;background:transparent;color:var(--accent);font:570 var(--type-label)/1.2 var(--ui);text-decoration:underline;text-underline-offset:2px}
+#chapterRows .asked-question-links a,.exam-count-list .asked-question-links a,.asked-question-links a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-block-size:44px;min-width:44px;min-inline-size:44px;margin:0;padding:2px 4px;border:0;border-radius:0;background:transparent;color:var(--accent);font:570 var(--type-label)/1.2 var(--ui);text-decoration:none}
 #copy.drug-index .drug-entry {border:0;border-bottom:1px solid var(--rule);background:transparent;padding:.45em 0}
 #copy.drug-index .drug-entry>summary {display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-size:var(--type-body);min-height:44px}
 #copy.drug-index .drug-links {margin:.45em 0;background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:6px 10px}
@@ -184,7 +184,7 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #panel [data-pane=tools] .settings-appearance h2 {font:700 var(--type-subhead)/1.3 var(--ui);margin:0}
 #panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) {gap:2px;background:var(--soft);padding:3px;border-radius:8px}
 #panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) button {border:0;background:transparent;color:var(--muted)}
-#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) button[aria-pressed=true] {background:var(--accent);color:var(--surface);font-weight:700;box-shadow:none}
+#panel[open][data-primary=true] :is(#sizeChoices,#themeChoices) button[aria-pressed=true] {background:var(--accent);color:var(--on-accent);font-weight:700;box-shadow:none}
 .notebook-empty {padding:16px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 .notebook-empty h2:focus {outline:none}
 .notebook-empty h2 {font:680 var(--type-heading)/1.25 var(--ui);margin:0 0 8px}
@@ -249,12 +249,12 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
 
 html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline:none;box-shadow:none}
 #notebookBackupWarning:not([hidden]) {margin-block:.4em .8em;padding:.5em .65em;border-inline-start:2px solid var(--exam);font:500 var(--type-label)/1.4 var(--ui)}
-#notebookBackupWarning button {display:inline;padding:.2em;border:0;background:transparent;color:var(--accent);text-decoration:underline}
+#notebookBackupWarning button {display:inline;padding:.2em;border:0;background:transparent;color:var(--accent);text-decoration:none}
 #backupOverview {font:600 var(--type-control)/1.4 var(--ui)}
 
 #copy figure.printed-table-source {padding:0;border:0;margin:.6em 0;background:transparent}
 #copy figure.printed-table-source>img,#copy figure.printed-table-source>figcaption {display:none}
-.printed-table-link {padding:.25em 0;border:0;color:var(--accent);background:none;font:600 var(--type-label)/1.4 var(--ui);text-decoration:underline}
+.printed-table-link {padding:.25em 0;border:0;color:var(--accent);background:none;font:600 var(--type-label)/1.4 var(--ui);text-decoration:none}
 #copy .rehab-table {overflow:auto;max-width:100%;margin:.45em 0 1em}
 #copy .rehab-table table {table-layout:auto;font-family:var(--ui);font-size:var(--type-body);line-height:1.45}
 #copy .rehab-table th,#copy .rehab-table td {min-width:8em;padding:.5em;vertical-align:top;word-break:normal;overflow-wrap:normal}
@@ -339,7 +339,7 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #appTabs {display:none}
 #panel #notebookChapterList .nb-chapter-summary,#panel #notebookChapterList .nb-question-open {scroll-margin-block-start:64px}
 #panel #notebookChapterList .nb-chapter-summary::before{display:none;content:none}
 
-#appTabs .review-due-count:not([hidden]) {position:absolute;inset-block-start:0;inset-inline-start:calc(50% + 4px);border-radius:1em;background:var(--accent);color:var(--surface);padding:.1em .35em;font:700 var(--type-small)/1.1 var(--ui)}
+#appTabs .review-due-count:not([hidden]) {position:absolute;inset-block-start:0;inset-inline-start:calc(50% + 4px);border-radius:1em;background:var(--accent);color:var(--on-accent);padding:.1em .35em;font:700 var(--type-small)/1.1 var(--ui)}
 body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader :is(#headerNotebook,#navBack,#navForward){display:none!important}
 .mcq-option-explanation .mcq-option-label,.mcq-option-explanation .mcq-option-lead,.mcq-option-explanation .mcq-option-rationale {display:block;text-align:start;unicode-bidi:plaintext;white-space:normal}
 .collection-head>.mcq-collection-filters {margin-block-start:.4em}

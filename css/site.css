@@ -1,8 +1,8 @@
 /* Shared editorial palette and the same proportional type scale at every size. */
 :root {
-  --page:#f7f6f1; --surface:#fffefa; --soft:#eff1e9; --ink:#1b3029; --muted:#50625b;
-  --accent:#205b45; --accent-soft:#e6eee7; --rule:#ced9cf; --control:#768779;
-  --focus:#935713; --deep:#194b39; --on-deep:#fff; --on-deep-muted:#d6e6d9;
+  --page:#f7f6f1; --surface:#fffefa; --soft:#eff1e9; --ink:#101419; --muted:#465761;
+  --accent:#08699c; --on-accent:#fff; --accent-soft:#e3edf5; --rule:#ced9cf; --control:#768779;
+  --focus:#935713; --deep:#174764; --on-deep:#fff; --on-deep-muted:#d6e6d9;
   --note-bg:#fcf1db; --note-edge:#9f6922; --radius:12px;
   --ui:system-ui,-apple-system,"Segoe UI","Arial Hebrew",sans-serif; --reading:var(--ui);
   --type-body:calc(.9375rem * var(--fs,1)); --type-title:calc(var(--type-body)*1.45);
@@ -13,10 +13,10 @@
   --row-min:42px; --row-gap:.12em; --disclosure-size:.62em;
 }
 :root[data-theme=dark] {
-  --page:#121212; --surface:#1d1d1d; --soft:#292929; --ink:#f5f5f5; --muted:#d6ddd8;
-  --accent:#a9d6ff; --accent-soft:#25303a; --rule:#777d80; --control:#a4a9ac;
+  --page:#121212; --surface:#1d1d1d; --soft:#292929; --ink:#fafafa; --muted:#d6ddd8;
+  --accent:#5594d7; --on-accent:#101419; --accent-soft:#1d252c; --rule:#777d80; --control:#a4a9ac;
   --focus:#efb969; --deep:#292d31; --on-deep:#fff; --on-deep-muted:#d6ddd8;
-  --note-bg:#382f21; --note-edge:#e3b675;
+  --note-bg:#28231c; --note-edge:#e3b675;
   --type-small:max(13px,calc(var(--type-body)*.75));
   --type-label:max(13px,calc(var(--type-body)*.8125));
   --secondary-weight:500;
@@ -26,7 +26,7 @@ body {font-family:var(--ui);letter-spacing:normal}
 :focus-visible {outline:2px solid var(--accent);outline-offset:2px}
 #chapterHeader {background:var(--surface);border-color:var(--rule);box-shadow:none;min-block-size:46px;padding-inline:4px;gap:2px}
 body #chapterHeader :is(#navBack,#navForward):not([hidden]) {display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-width:44px;min-height:44px;height:44px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--accent);font:650 var(--type-heading)/1 var(--ui)}
-body #chapterHeader :is(#navBack,#navForward):disabled {color:var(--muted);opacity:.34;cursor:default}
+body #chapterHeader :is(#navBack,#navForward):disabled {color:var(--muted);cursor:default}
 body #chapterHeader #headerNotebook[aria-current="page"] {background:var(--accent-soft);color:var(--accent)}
 body #chapterHeader .library-header strong,body #chapterHeader .nav-page-title>strong,body #chapterHeader .flash-header strong,
 body #chapterHeader .chapter-heading #chapterHeaderTitle {
@@ -51,7 +51,7 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 :is(#copy,#tableViewer) :is(th,td) .exam-count>button.exam-count-toggle {
   display:inline;min-width:0;min-height:24px;block-size:auto;width:auto;margin:0 .2em;padding:1px 2px;
   border:0;border-radius:0;background:transparent;color:var(--accent);box-shadow:none;
-  font:600 var(--type-label)/1.35 var(--ui);text-decoration:underline;text-underline-offset:.14em;vertical-align:baseline;
+  font:600 var(--type-label)/1.35 var(--ui);text-decoration:none;vertical-align:baseline;
 }
 @media(min-width:800px) {
   
@@ -161,8 +161,7 @@ body .mcq-explanation .mcq-option-rationale{color:var(--ink)}
 }
 /* Quick revision | Full summary: both halves the same height and alignment; selected half clearly selected. */
 html body #copy#copy p.revision-switch>a.chapter-revision-link,html body.revision-focus #copy#copy>.revision-focus-bar.revision-switch>a{display:flex!important;align-items:center;justify-content:center;padding:0 10px!important;margin:0!important;line-height:1.2!important}
-#copy .revision-switch>[aria-current],body.revision-focus #copy>.revision-focus-bar.revision-switch>[aria-current]{background:var(--accent)!important;color:var(--surface)!important;box-shadow:none!important}
-:root[data-theme=dark] #copy .revision-switch>[aria-current],:root[data-theme=dark] body.revision-focus #copy>.revision-focus-bar.revision-switch>[aria-current]{color:var(--page)!important}
+#copy .revision-switch>[aria-current],body.revision-focus #copy>.revision-focus-bar.revision-switch>[aria-current]{background:var(--accent)!important;color:var(--on-accent)!important;box-shadow:none!important}
 /* Chapters list: Read, Asked N and Mark read sit together on one line. */
 #library #chapterRows .chapter-actions{justify-content:flex-start;gap:6px 10px}
 #library #chapterRows .chapter-actions .reading-toggle{margin-inline-start:0!important}
