@@ -153,7 +153,7 @@
       "kind": "study",
       "description": "Identify the tissue injury and relieve the load first. Stage, perfusion, exudate and infection then determine the next wound-care decision.",
       "markUnits": "data/mark-units/46s.json",
-      "drillCount": 1,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/46s.json"
     },
     {
@@ -163,7 +163,7 @@
       "kind": "study",
       "description": "Separate a storage symptom from impaired emptying. Use the history, examination and postvoid residual to identify a reversible cause before choosing treatment.",
       "markUnits": "data/mark-units/47s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/47s.json"
     },
     {
@@ -173,7 +173,7 @@
       "kind": "study",
       "description": "Identify the task the person wants to regain, the help it requires and the barrier to doing it safely. Those findings guide the device, team and setting.",
       "markUnits": "data/mark-units/55s.json",
-      "drillCount": 1,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/55s.json"
     },
     {
@@ -406,7 +406,7 @@
       "kind": "study",
       "description": "Ask what the pain prevents the person from doing. Classify the mechanism, choose a scale the person can use and weigh relief against medication toxicity.",
       "markUnits": "data/mark-units/68s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/68s.json"
     },
     {
@@ -544,7 +544,7 @@
       "kind": "study",
       "description": "Interpret symptoms and impairment together. A screening score prompts assessment of severity, safety and the treatment the person can realistically sustain.",
       "markUnits": "data/mark-units/65s.json",
-      "drillCount": 3,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/65s.json"
     },
     {
