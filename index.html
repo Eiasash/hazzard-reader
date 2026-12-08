@@ -105,7 +105,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   if(window.HazzardEarlyFetch)return;
   const urls=['manifest.json','data/mcq/id-aliases.json'];
   if(isHome||query.has('home')||query.has('tab')||query.has('stats')||query.get('review')==='1'||id==='bank'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
-  if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
+  if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
   if(query.get('focus')==='revision'||query.get('panel')==='revision'||query.get('panel')==='cram'){
     urls.push('data/cram-key-numbers.json');
   }
@@ -510,7 +510,7 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 .launch-tiles strong{font-size:var(--type-control)}
 .launch-tiles small{font-size:var(--type-small)}
 .launch-tiles .tile-arrow{display:none}
-:is(#homeReviewCount,#officialCount){color:var(--accent);text-align:end}
+:is(#homeStartTodayCount,#homeReviewCount,#officialCount){color:var(--accent);text-align:end}
 .home-actions{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px}
 .home-actions a,#resume{display:inline-flex;align-items:center;min-block-size:44px;font:600 var(--type-label)/1.3 var(--ui)}
 #panel,#panel[data-current-pane]{max-block-size:calc(var(--vv-height) * .5);padding:8px 12px}
@@ -712,6 +712,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <div id="readerViewport"><p id="readerNotice" role="status" aria-live="polite" hidden></p><div id="readerRecovery" hidden></div><div id="readerScroll">
 <div id="reader" class="page">
   <div class="opening-actions"><button class="quiet" data-view="desk">Study desk</button><button class="quiet" data-panel="tools" aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Reading tools</button></div>
+  <p id="unplacedInlineNotice" class="unplaced-inline-notice" data-reader-metadata="unplaced-notice" hidden></p>
   <section id="readPane" aria-label="Read"><article id="copy" class="reading-copy" data-chapter-id="home"><h1 hidden>Home</h1></article></section>
 <section id="studyPane" aria-label="Study" hidden></section>
 
@@ -724,12 +725,11 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <div class="home-priorities">
     <section class="resume-card" aria-label="Chapter summary">
       <p class="eyebrow" hidden>Continue studying</p><h2 id="resumeTitle" hidden></h2>
-      <div class="resume-actions"><a class="primary" id="resume" href="?tab=chapters">Choose a chapter</a></div>
+      <div class="resume-actions"><a id="resume" href="?tab=chapters">Choose a chapter</a></div>
     </section>
     <section class="home-daily" aria-labelledby="homeDailyHeading">
       <h2 id="homeDailyHeading">Daily review</h2>
-      <a id="homeReview" href="?chapter=bank&amp;review=1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Review questions</span><span id="homeReviewCount">Loading…</span></a>
-      <a id="officialDue" href="?chapter=bank&amp;review=1&amp;queue=official" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span>Official only</span><span id="officialCount"></span></a>
+      <a class="primary home-start-today" id="homeStartToday" href="?chapter=bank&amp;review=1&amp;today=1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5l11 7-11 7z"/></svg><span>Start today</span><span id="homeStartTodayCount">Loading…</span></a>
       <button type="button" id="homeFlashDue"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="13" height="10" rx="2"/><path d="M7.5 4h11a2 2 0 0 1 2 2v8"/></svg><span>Flashcards</span><span data-flash-due>Browse</span></button>
     </section>
 
@@ -773,7 +773,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v553</small>
+  <small id="settingsVersion">Version v554</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -807,12 +807,13 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     <li><button id="openStatistics"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M7 16v-5M12 16V8M17 16v-2"/></svg>Statistics</strong></button></li>
     <li id="resumePracticeRow" hidden><a class="sim-entry" id="resumePracticeLink" href="?chapter=bank"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5l11 7-11 7z"/></svg>Continue practice</strong></a></li>
     <li><a class="sim-entry" href="?chapter=bank&amp;browse=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg>Question bank</strong></a></li>
+    <li><a class="sim-entry" href="?chapter=bank&amp;concepts=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>Weak concepts</strong></a></li>
     <li><a class="sim-entry" href="?chapter=bank#flags"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 21V4M6 5h11l-2 3.5 2 3.5H6"/></svg>Flags</strong></a></li>
     <li id="privatePackRow" hidden><a class="sim-entry" id="privatePackLink" href="private-pack.html"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Harrison RQ (private)</strong></a></li>
     <li id="changedQuestions"></li>
   </ul>
 </details>
-</section><section data-pane="revision" data-title="Quick revision" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search notebook" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel" href="?home=1"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10v16l-5-4-5 4z"/></svg>Nothing saved yet</h2><a href="?tab=chapters" aria-label="Browse chapters"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg>Chapters</a><a href="?chapter=bank" aria-label="Questions: find a question"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg>Questions</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
+</section><section data-pane="revision" data-title="Quick revision" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Last-week cram" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Mock builder" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><details id="notebookFiles" class="settings-group"><summary>Backup</summary></details><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search notebook highlights, notes, bookmarks and saved questions" placeholder="Search notebook" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><section id="notebookCurrentPlace" class="nb-current-place" hidden><small>Reading place</small><a id="notebookCurrentPlaceLabel" href="?home=1"></a><button id="bookmark" aria-pressed="false">Bookmark this spot</button></section><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10v16l-5-4-5 4z"/></svg>Nothing saved yet</h2><a href="?tab=chapters" aria-label="Browse chapters"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg>Chapters</a><a href="?chapter=bank" aria-label="Questions: find a question"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg>Questions</a></section><div id="notebookDrill" class="nb-drill" hidden><a class="primary" id="notebookSavedDrill" href="?chapter=bank&amp;saved=1">Review saved questions</a></div><h2 id="notebookByChapterHeading" class="nb-by-chapter-heading" hidden>By chapter</h2><div id="notebookChapterList"></div></section><section data-pane="backup" data-title="Backup" hidden>
 <div class="notebook-backup"><p id="backupOverview" role="status" hidden>Saved on this phone</p><p class="card-status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="backupSentStatus">No backup yet</span><button type="button" class="tip" popovertarget="tipBackup" aria-label="About backups"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button></p><div class="card-actions"><button id="backupNotebook" aria-label="Save file: back up notebook"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span>Save file</span></button><button id="sendNotebook" aria-label="Send backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></svg><span>Send</span></button><button id="restoreNotebook" aria-label="Restore from backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V5M8 8.5l4-4 4 4M5 19h14"/></svg><span>Restore</span></button></div><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p id="tipBackup" popover class="tip-text">Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
 <div id="backupRecovery"></div>
 <details id="appearanceStatus">
@@ -845,6 +846,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <script defer src="js/search-terms.js"></script>
 <script defer src="js/practice-directory.js"></script>
 <script defer src="js/mcq.js"></script>
+<script defer src="js/mistake-cards.js"></script>
 <script defer src="js/stats.js"></script>
 <script defer src="js/study-home.js"></script>
 <script defer src="js/mcq-review.js"></script>
@@ -1728,7 +1730,7 @@ function renderScreen(state,snap=null){
   }
   const paneReady=state?.hazzardPane?displayPane(state.hazzardPane,snap):null;
   const chViewTitle=currentMode==='questions'&&!['bank','mock'].includes(cid)?chapterTitle.replace(/ \(Study\)$/,'')+' (Questions)':chapterTitle;
-  const viewTitle=state?.hazzardPane==='flashcards'?'Flashcards':state?.hazzardPane?sectionTitle.textContent:id==='desk'?'Home':id==='library'?'Chapters':cid==='bank'?(launchParams.get('review')==='1'?'Review':'Question bank'):cid==='mock'?(launchParams.get('simulation')==='1'?'Exam simulation':'Mock builder'):chViewTitle;
+  const viewTitle=state?.hazzardPane==='flashcards'?'Flashcards':state?.hazzardPane?sectionTitle.textContent:id==='desk'?'Home':id==='library'?'Chapters':cid==='bank'?(launchParams.get('review')==='1'?(launchParams.get('today')==='1'?'Start today':'Review'):(launchParams.get('concepts')==='1'||launchParams.has('concept'))?'Weak concepts':'Question bank'):cid==='mock'?(launchParams.get('simulation')==='1'?'Exam simulation':'Mock builder'):chViewTitle;
   document.title=viewTitle+' — Hazzard Reader';
   if(!state?.hazzardPane&&id==='desk')refreshResume();
   if(!state?.hazzardPane&&id==='library'){
@@ -2503,12 +2505,18 @@ function unplacedItemsSummary(){
 function syncUnplacedNoticeState(){
   const {count,sig}=unplacedItemsSummary();
   if(!count){activeUnplacedNotice=null;return;}
+  const relKey=cid+'@'+(window.HazzardRelease?.version||'v554');
+  if(readUnplacedSeen()[relKey]){activeUnplacedNotice=null;return;}
   if(activeUnplacedNotice&&activeUnplacedNotice.ch===cid&&activeUnplacedNotice.sig===sig)return;
-  const seen=readUnplacedSeen();
-  if(seen[cid]===sig){activeUnplacedNotice=null;return;}
   activeUnplacedNotice={ch:cid,sig,count,dismissed:false};
-  seen[cid]=sig;
+}
+function dismissUnplacedNotice(targetCh=cid,sig=activeUnplacedNotice?.sig||'1'){
+  if(activeUnplacedNotice)activeUnplacedNotice.dismissed=true;
+  const relKey=targetCh+'@'+(window.HazzardRelease?.version||'v554');
+  const seen=readUnplacedSeen();
+  seen[relKey]=sig||'1';
   writeUnplacedSeen(seen);
+  updateStorageNotice();
 }
 function openNotebookUnplaced(targetCh){
   const base=notebookBaseChapter(targetCh);
@@ -2543,27 +2551,30 @@ function updateStorageNotice(){
   const readerParts=[];
   if(transientNotice)readerParts.push(transientNotice);
   if(storageText)readerParts.push(storageText);
-  if(showUnplaced){
-    const n=activeUnplacedNotice.count;
-    readerParts.push(n+' saved highlight'+(n===1?' could':'s could')+' not be restored; kept in Your notebook.');
-  }
   const hasReaderNotice=readerParts.length>0&&!panel.open&&!$('#reader').hidden;
   notice.replaceChildren();
   if(hasReaderNotice){
     const span=document.createElement('span');span.className='notice-text';span.textContent=readerParts.join(' ');
     notice.append(span);
     if(noteFailures.size){const actions=document.createElement('span');actions.className='notice-actions';actions.append(discardButton());notice.append(actions);}
-    if(showUnplaced){
-      const actions=document.createElement('span');actions.className='notice-actions';
-      const btn=document.createElement('button');btn.type='button';btn.className='notice-link';btn.textContent='View in Notebook';
-      const targetCh=cid;
-      btn.onclick=()=>{if(activeUnplacedNotice)activeUnplacedNotice.dismissed=true;updateStorageNotice();openNotebookUnplaced(targetCh);};
-      const close=document.createElement('button');close.type='button';close.className='notice-dismiss';close.setAttribute('aria-label','Dismiss notice');close.textContent='×';
-      close.onclick=()=>{if(activeUnplacedNotice)activeUnplacedNotice.dismissed=true;updateStorageNotice();};
-      actions.append(btn,close);notice.append(actions);
-    }
   }
   notice.hidden=!hasReaderNotice;
+  const inlineNotice=$('#unplacedInlineNotice');
+  if(inlineNotice){
+    inlineNotice.replaceChildren();
+    const showInline=showUnplaced&&!panel.open&&!$('#reader').hidden;
+    if(showInline){
+      const n=activeUnplacedNotice.count,targetCh=cid,sig=activeUnplacedNotice.sig;
+      const text=document.createElement('span');text.className='unplaced-inline-text';
+      text.textContent=n+' saved highlight'+(n===1?' could':'s could')+' not be restored; kept in Your notebook.';
+      const btn=document.createElement('button');btn.type='button';btn.className='unplaced-inline-action';btn.textContent='View in Notebook';
+      btn.onclick=()=>{dismissUnplacedNotice(targetCh,sig);openNotebookUnplaced(targetCh);};
+      const close=document.createElement('button');close.type='button';close.className='unplaced-inline-dismiss';close.setAttribute('aria-label','Dismiss notice');close.textContent='×';
+      close.onclick=()=>dismissUnplacedNotice(targetCh,sig);
+      inlineNotice.append(text,' ',btn,' ',close);
+    }
+    inlineNotice.hidden=!showInline;
+  }
   if(transientNotice&&panel.open&&panel.dataset.currentPane==='notebook'){const n=$('#notebookLoadNotice');n.textContent=transientNotice;n.hidden=false;}
   if(panel.open)viewport();
 }
@@ -3301,7 +3312,7 @@ async function renderNotebook(snap=null){
   }catch{problems.push('Saved questions, topics or answer highlights could not be loaded.');}
   const drillableSaved=savedQuestions.filter(id=>!HazzardMCQ.excluded(id)&&!HazzardMCQ.bad(id)&&!HazzardMCQ.standoutHidden(id));
   $('#notebookDrill').hidden=!drillableSaved.length;
-  $('#notebookSavedDrill').innerHTML=HazzardIcon('bookmark')+'Saved questions · '+drillableSaved.length;
+  $('#notebookSavedDrill').innerHTML=HazzardIcon('bookmark')+'Review saved questions · '+drillableSaved.length;
   $('#notebookSavedDrill').setAttribute('aria-label','Review saved questions ('+drillableSaved.length+')');
 
   function rank(id){return /^\d+$/.test(id)?Number(id):id==='law'?1000:id==='articles'?1001:id==='unassigned'?3000:2000;}
@@ -3476,6 +3487,7 @@ async function renderNotebook(snap=null){
   const topicsBox=buildSavedTopicsBox();
   if(topicsBox)initialFrag.append(topicsBox);
   host.replaceChildren(initialFrag);
+  $('#notebookByChapterHeading').hidden=!groups.size;
   $('#notebookEmpty').hidden=!!groups.size||!!topicItems.length||!!specialIds.length||!!problems.length;
 
   if(specialIds.length){
@@ -3496,6 +3508,7 @@ async function renderNotebook(snap=null){
     if(ticket!==notebookRenderTicket)return;
   }
   const hasAnyItems=!!groups.size||!!topicItems.length;
+  $('#notebookByChapterHeading').hidden=!groups.size;
   $('#notebookEmpty').hidden=hasAnyItems||!!problems.length;
   $('#notebookSearchWrap').hidden=!hasAnyItems;
   const allQuestionIds=[...groups.values()].flatMap(g=>[...g.questions.keys()]);
@@ -6069,7 +6082,7 @@ addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
 async function refreshReview(){
-  let text,pillText,n,cap=30,remaining=0,doneToday=0;
+  let text,pillText,n,cap=15,remaining=0,doneToday=0;
   try{
     if(localStorage.getItem(HazzardReview.KEY)===null&&localStorage.getItem(HazzardMCQ.KEY)===null&&!HazzardStorage.blockedKeys().includes(HazzardReview.KEY)&&!HazzardStorage.blockedKeys().includes(HazzardMCQ.KEY)){
       n=0;pillText='Nothing due today';text='Review due questions · '+pillText;
