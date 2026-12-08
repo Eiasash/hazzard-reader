@@ -232,7 +232,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/87s.json",
-      "drillCount": 7,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/87s.json"
     },
     {
@@ -387,7 +387,7 @@
       "kind": "study",
       "description": "Study summary with Recall items; converted questions are in Practice.",
       "markUnits": "data/mark-units/52s.json",
-      "drillCount": 9,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/52s.json"
     },
     {
@@ -435,7 +435,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/98s.json",
-      "drillCount": 12,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/98s.json"
     },
     {
@@ -554,7 +554,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/75s.json",
-      "textLayout": "data/chapter-layout/75s.json"
+      "textLayout": "data/chapter-layout/75s.json",
+      "drillCount": 15
     },
     {
       "number": "76s",
@@ -573,7 +574,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/77s.json",
-      "textLayout": "data/chapter-layout/77s.json"
+      "textLayout": "data/chapter-layout/77s.json",
+      "drillCount": 15
     },
     {
       "number": "83s",
