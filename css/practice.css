@@ -241,6 +241,20 @@ body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#notebookChap
 body #copy p > a.cite-line[href] {
   font-size:0.65em;padding-block:2px;
 }
+/* Inline table and figure links in Study, Cram and Book text render at surrounding text size; page-number cites stay at 0.65em. */
+:is(#reader #copy,#panel #cramBody,#panel #revisionCards,body .cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,h2,h3,h4) :is(a[href*="#book-table-"],a[href*="#book-figure-"]):not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source,cite) a):not([data-standalone-link],[role=button]):not(:has(img)),
+:is(#reader #copy,#panel #cramBody,#panel #revisionCards) p > a.cite-line:is([href*="#book-table-"],[href*="#book-figure-"]) {
+  font-size:1em;
+}
+:is(#reader #copy,#panel #cramBody,#panel #revisionCards,body .cram-numbers) .inline-cite-group:has(a[href*="#book-table-"],a[href*="#book-figure-"]) {
+  white-space:normal!important;
+}
+:is(#reader #copy,#panel #cramBody,#panel #revisionCards,body .cram-numbers) .inline-cite-group:has(a[href*="#book-table-"],a[href*="#book-figure-"]):not(:has(a[href*="#p"])) {
+  font-size:1em;
+}
+:is(#reader #copy,#panel #cramBody,#panel #revisionCards,body .cram-numbers) .inline-cite-group:has(a[href*="#p"]) :is(a[href*="#book-table-"],a[href*="#book-figure-"]) {
+  font-size:calc(1em / 0.65)!important;white-space:normal!important;
+}
 /* Study "Tested: ..." / "Source: ... Tested: ..." lines: the whole line at citation size. */
 body #copy :is(p,li).study-tested-line {font-size:0.65em}
 body #copy :is(p,li).study-tested-line :is(a[href],.inline-cite-group) {font-size:1em!important}

@@ -12163,8 +12163,8 @@
   {
     "id": "ch108-study-recall-11",
     "chapter": "108",
-    "front": "In the Rochester community cohort, what proportion of high-risk older adults (congestive heart failure [CHF] or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?",
-    "back": "10% (56 high-risk participants, a group separate from the 608 healthy participants, of whom 46 [8%] developed RSV); 16% of high-risk participants with RSV required hospitalization (p1737).",
+    "front": "In the Rochester prospective cohorts (Falsey 2005), what proportion of high-risk adults (chronic heart or lung disease) developed RSV, and what fraction were hospitalized?",
+    "back": "10% (56 of 540 high-risk adults with chronic heart or lung disease, not restricted to age 65 or older, 4% to 10% annually — a cohort separate from the 608 healthy elderly patients aged 65 or older, of whom 46 [8%; 3% to 7% annually] developed RSV; the book calls them \"high-risk older participants\" [sic]); 16% of high-risk adults with RSV required hospitalization (p1737).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-11"
@@ -17901,7 +17901,7 @@
     "id": "ch23-study-1",
     "chapter": "23",
     "front": "How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?",
-    "back": "14 g (~18 mL) of pure ethanol (355 mL beer, 148 mL wine, or 44 mL distilled spirits). Hazzard notes the prior NIAAA older-adult limit (≤3/day, ≤7/week) was replaced by the 2020–2025 Dietary Guidelines (≤2/day men, ≤1/day women); the 2025–2030 Dietary Guidelines now advise consuming less alcohol without sex-specific daily targets and complete avoidance with interacting medicines, medical conditions, or AUD recovery (p317).",
+    "back": "14 g (~18 mL) of pure ethanol (355 mL beer, 148 mL wine, or 44 mL distilled spirits). Prior older-adult limits (≤3/day, ≤7/week) shifted to ≤2/day men and ≤1/day women, and current guidance advises consuming less alcohol without fixed daily targets while abstaining with interacting drugs, medical contraindications, or AUD recovery (p317).",
     "questionIds": [],
     "recallKeys": [
       "23s:1"
