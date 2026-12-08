@@ -367,7 +367,7 @@ Severely immunocompromised hosts (transplant recipients; cancer, particularly ly
 
 <details class="study-self-check" data-check-key="107s:17"><summary>Why is oral valacyclovir wrong for disseminated zoster in an immunocompromised host?</summary>
 
-It is labeled for zoster in immunocompetent adults; its efficacy and safety in disseminated zoster and in immunocompromised patients are not established. Oral therapy is for mild disease with transient immune suppression, or to finish a course after response to IV acyclovir. (IDSA 2014; valacyclovir label)
+It is labeled for zoster in immunocompetent adults; its efficacy and safety in disseminated zoster and in immunocompromised patients are not established. Oral therapy is for mild disease with transient immune suppression, or to finish a course after response to IV acyclovir. (Table 107-1, p1727; IDSA 2014; valacyclovir label)
 
 </details>
 
@@ -385,7 +385,7 @@ Two doses for adults aged <strong>19 or older</strong> who are or will be immuno
 
 <details class="study-self-check" data-check-key="107s:20"><summary>In Israel, from what age is Shingrix in the health basket?</summary>
 
-From <strong>65</strong>, and from 18 for immunocompromised people at risk, with a co-payment; it is recommended above 50 and needs a prescription and referral (Health Ministry).
+From <strong>65</strong>, and from 18 for immunocompromised people at risk, with a co-payment; it is recommended above 50 and needs a prescription and referral (Health Ministry; compare the book's US recommendation from age 50, p1729).
 
 </details>
 
