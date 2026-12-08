@@ -301,7 +301,7 @@ Overall perioperative mortality is <strong>2%</strong> for mitral valve repair c
 <details data-recall-key="75s:recall-13"><summary>Answer</summary>
 
 Table 75-15 gives <strong>INR 2 to 3 for the first 3 months plus aspirin 75 to 100 mg daily</strong> after bioprosthetic aortic valve replacement without additional risk factors. For a mechanical aortic valve, it gives <strong>INR 2 to 3</strong>, increasing to <strong>2.5 to 3.5</strong> with thromboembolic risk factors, plus <strong>aspirin 75 to 325 mg daily</strong> (<a href="?chapter=75#p1161">p1161</a>).
-> Current practice (not the book): ACC/AHA considers VKA to a target INR of <strong>2.5 for 3–6 months</strong> reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. [ACC/AHA 2020](https://doi.org/10.1161/CIR.0000000000000923).
+> Current practice (not the book): ACC/AHA considers VKA to a target INR of <strong>2.5 for 3–6 months</strong> reasonable after surgical bioprosthetic aortic or mitral replacement in patients at low risk of bleeding. With a mechanical valve on VKA, low-dose aspirin (75–100 mg/day) is added only for a separate indication such as symptomatic atherosclerotic disease, and only at low bleeding risk. [ACC/AHA 2020](https://doi.org/10.1161/CIR.0000000000000923) · [ESC/EACTS 2025](https://doi.org/10.1093/eurheartj/ehaf194).
 
 </details>
 
