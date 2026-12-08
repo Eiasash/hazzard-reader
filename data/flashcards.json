@@ -3872,7 +3872,7 @@
     "id": "ch17-service-use",
     "chapter": "17",
     "front": "איזה שירות קיבל ערך של כ־30% בפרסום ״בני 65+ בישראל 2018״?",
-    "back": "רישום במחלקות לשירותים חברתיים, 30.2%. זכאות לגמלת סיעוד הופיעה בשורה אחרת, 16.2% בקבוצת הגיל הזכאית. אלה נתוני 2015, היסטוריים. ברוקדייל, בני 65+ בישראל 2018, עמ׳ 13.",
+    "back": "רישום במחלקות לשירותים חברתיים, 30.2%. זכאות לגמלת סיעוד הופיעה בשורה אחרת, 16.2% בקבוצת הגיל הזכאית. אלה נתוני 2015, היסטוריים. ברוקדייל, בני 65+ בישראל 2018, עמ׳ 13. בסוף 2023: 16.3% רשומים ו־28.9% מאוכלוסיית היעד זכאים לגמלת סיעוד (שנתון ברוקדייל 2025, עמ׳ 264–265).",
     "page": 13,
     "anchor": "ch17-il-community",
     "questionIds": [
@@ -11155,7 +11155,7 @@
     "id": "ch104-study-recall-15",
     "chapter": "104",
     "front": "Which three vaccine examples illustrate protective immune responses in older adults in this chapter, and which newer adult vaccines have been added to current schedules?",
-    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (p1668, p1676). Current adult schedules additionally include PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024/2025; PCV20 in Israel from February 2025) and a single-dose RSV vaccine for all adults ≥75 years and those aged 60–74 years at increased risk (ACIP 2024).",
+    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (p1668, p1676). Current adult schedules additionally include PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024/2025; PCV20 in Israel from February 2025) and a single-dose RSV vaccine for all adults ≥75 years and those aged 50–74 years at increased risk (CDC 2025–2026).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-15"
@@ -12427,7 +12427,7 @@
   {
     "id": "ch0-study-15",
     "chapter": "law",
-    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה?",
+    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024)?",
     "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ' 134).",
     "questionIds": [],
     "recallKeys": [

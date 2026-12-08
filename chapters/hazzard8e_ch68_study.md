@@ -189,6 +189,7 @@ Nonpharmacologic options—including physical therapy (with low-impact aquatic e
 - Acetaminophen is dosed at **500 to 1,000 mg** every **6 hours**, with a maximum total daily dose of **4,000 mg** (reduced to **2,000 to 3,000 mg** in hepatic impairment or a history of alcohol use) (<a href="?chapter=68#p1062">p1062</a>). *Asked June 2025.*
 
 - Table 68-7 (Beers 2019) marks **indomethacin and ketorolac** as outright "avoid" drugs for high risk of gastrointestinal toxicity and acute kidney injury; ibuprofen, naproxen, meloxicam, diclofenac and nabumetone carry the milder "avoid long-term use" warning (<a href="?chapter=68#p1063">p1063</a>).
+  > Current practice (not the book): the 2023 AGS Beers Criteria still list indomethacin and ketorolac (oral and parenteral) to avoid — AGS Beers Criteria 2023, Table 2.
 
 **Opioids**
 
@@ -217,6 +218,7 @@ Nonpharmacologic options—including physical therapy (with low-impact aquatic e
 - When persistent low-back pain still limits activity after physical therapy and simple analgesia, **duloxetine** is a reasonable choice: it can address musculoskeletal or neuropathic pain and coexisting depression (<a href="?chapter=68#p1063">p1063</a>). *Asked September 2024.*
 
 - The 2019 AGS Beers Criteria cited in Table 68-8 say to avoid both **SNRIs** and **tricyclic antidepressants** after falls or fractures, and flag tricyclics additionally for strong anticholinergic burden (<a href="?chapter=68#p1063">p1063</a>). *Asked September 2024.*
+  > Current practice (not the book): the 2023 AGS Beers Criteria keep both: avoid SNRIs, SSRIs and tricyclics after falls or fractures unless safer alternatives are unavailable, and avoid strongly anticholinergic tricyclics such as amitriptyline and nortriptyline — AGS Beers Criteria 2023, Tables 2 and 3.
 
 - An anticholinergic cluster (constipation, dry mouth, blurred vision, tachycardia, urinary retention, worsening cognition) points to **amitriptyline**, even at analgesic doses; gabapentin more often causes somnolence, dizziness or disorientation (<a href="?chapter=68#p1064">p1064</a>). *Asked June 2025.*
 
