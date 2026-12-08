@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v551';
+const CACHE_VERSION = 'v552';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
@@ -76,7 +76,7 @@ const packMark = pack => './.offline-packs/' + pack.sha256;
 const mediaTypes = {
   html:'text/html; charset=utf-8', js:'text/javascript; charset=utf-8', css:'text/css; charset=utf-8',
   json:'application/json', webmanifest:'application/manifest+json', md:'text/markdown; charset=utf-8',
-  png:'image/png', webp:'image/webp', jpg:'image/jpeg', jpeg:'image/jpeg', svg:'image/svg+xml', gif:'image/gif'
+  png:'image/png', webp:'image/webp', jpg:'image/jpeg', jpeg:'image/jpeg', svg:'image/svg+xml', gif:'image/gif', woff2:'font/woff2'
 };
 
 async function downloadBytes(url, hash, priority, cacheMode, headers={'x-hazzard-offline':'1'}) {

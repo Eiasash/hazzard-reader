@@ -269,7 +269,7 @@ body>#markUndoToast[data-place="top"]:not([hidden]){bottom:auto;top:calc(var(--v
 
 @media(max-width:450px){
   #bottomSlot #appTabs button,#bottomSlot #appTabs [data-tab="tools"]{font-size:var(--type-label);min-inline-size:0;padding-inline:0}
-  #bottomSlot #appTabs button>span:not(.review-due-count){max-inline-size:100%;overflow:hidden;text-overflow:ellipsis}
+  #bottomSlot #appTabs button>span:not(.review-due-count){max-inline-size:100%;overflow-x:clip;overflow-y:visible;text-overflow:ellipsis;line-height:1.2}
 }
 @media(max-width:280px){
   #bottomSlot #appTabs button,#bottomSlot #appTabs button>span:not(.review-due-count){font-size:calc(11px * var(--fs,1));white-space:normal;line-height:1.05}
@@ -290,7 +290,7 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 
 .study-source-intro:not(:has([data-marked])){display:none}
 
-.reading-copy :is(p,li)[dir=rtl][lang=he]{direction:rtl;text-align:right}
+.reading-copy :is(p,li,h1,h2,h3,h4,h5,h6)[dir=rtl][lang=he]{direction:rtl;text-align:right}
 
 #copy.study-v2>h1{line-height:1.12;margin:0 0 .3em}
 #copy.study-v2>h1+p{margin:.2em 0 .65em}
@@ -341,6 +341,7 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 }
 body:is(.reading-bars-hidden,.top-bar-hidden) #fastScroll { top: calc(var(--vv-top, 0px) + 8px); }
 body:is(.reading-bars-hidden,.bottom-bar-hidden) #fastScroll { bottom: calc(var(--vv-bottom-gap, 0px) + var(--update-gap, 0px) + 8px); }
+body.mark-bar-open #fastScroll, body:has(#highlightEditor:not([hidden])) #fastScroll { display: none; }
 body:has(#bottomSlot #resumeNotice) #fastScroll { z-index: 10; }
 body:has(#mcqViewport .mcq-docked-actions:not([hidden])) #fastScroll { bottom: calc(var(--vv-bottom-gap, 0px) + var(--tabs-height, 52px) + var(--update-gap, 0px) + 58px); }
 @media(min-width:900px){
@@ -514,9 +515,16 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 .private-table-scroll table {border-collapse:collapse}
 .private-table-scroll :is(td,th) {border:1px solid var(--rule);padding:2px 6px;vertical-align:top}
 img[data-pack-img] {max-inline-size:100%;block-size:auto}
-abbr.study-abbr {text-decoration:underline dotted var(--control);text-decoration-thickness:1px;text-underline-offset:.18em;cursor:pointer}
-body.marking abbr.study-abbr {cursor:inherit}
+:is(abbr,a).study-abbr {color:inherit;text-decoration:underline dotted var(--control);text-decoration-thickness:1px;text-underline-offset:.18em;cursor:pointer}
+body.marking :is(abbr,a).study-abbr {cursor:inherit}
 #abbrTip:not([hidden]) {position:fixed;z-index:95;max-inline-size:min(320px,calc(100vw - 16px));padding:6px 10px;border:1px solid var(--accent);border-radius:8px;background:var(--surface);color:var(--ink);font:500 var(--type-label)/1.35 var(--ui);box-shadow:0 3px 12px rgb(0 0 0 / .22);overflow-wrap:break-word}
+#abbrTip .abbr-tip-jump {color:var(--accent);font-weight:600;text-decoration:underline;white-space:nowrap;margin-inline-start:4px}
+@media (min-width:900px) and (hover:hover) and (pointer:fine) {
+  #copy .hams-notes-link a, #copy .exam-count-toggle {display:inline-flex;align-items:center;min-block-size:32px}
+  :is(#copy,#cramBody,#revisionCards,.mcq-explanation) .inline-cite-group,
+  :is(#copy,#cramBody,#revisionCards,.mcq-explanation) .inline-cite-group a[href],
+  #panel .cram-rank {font-size:max(11px, 0.65em)}
+}
 
 /* Storage notice (with Discard note) above a full-page Settings or Notebook pane: clear the fixed header; the pane below then needs no second gap. */
 body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]){padding-block-start:calc(var(--vv-top,0px) + 50px);padding-inline:clamp(14px,4vw,28px)}

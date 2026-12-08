@@ -211,9 +211,9 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
 
 /* Keep the visual treatment compact, while allocating a complete touch cell. */
 @media(max-width:999px),(pointer:coarse){
-  html body :is(button,select,summary,textarea,a[href],input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:36px!important;min-block-size:36px!important;box-sizing:border-box}
+  html body :is(button,select,summary,textarea,a[href]:not(.study-abbr),input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:36px!important;min-block-size:36px!important;box-sizing:border-box}
   html body :is(label:has(input[type=checkbox]),label:has(input[type=radio])) {min-block-size:44px;min-inline-size:44px;align-content:center;box-sizing:border-box}
-  #copy:not(.drug-index) a[href],#panel a[href]:not([hidden]):not(.practice-due):not(.sim-entry):not(.sections-recent-link):not(.sections-view-pill),#flashcardView a[href],.mcq-page a[href] {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
+  #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due):not(.sim-entry):not(.sections-recent-link):not(.sections-view-pill):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #panel [data-pane="practice"] a.practice-due,#panel [data-pane="practice"] .practice-routes>li>a {display:grid}
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]),#library .chapter-actions a[href] {align-content:center}
@@ -222,7 +222,7 @@ body.statistics-open #mcqViewport,body.flashcards-open :is(#desk,#library,#reade
   #drugLetters button {display:inline-block;vertical-align:top}
 }
 
-body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source,cite) a):not([data-standalone-link],[role=button]):not(:has(img)),
+body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source,cite) a):not([data-standalone-link],[role=button],.study-abbr):not(:has(img)),
 body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
   display:inline!important;vertical-align:baseline;line-height:inherit;font-size:0.65em;
   padding-block:2px;padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;

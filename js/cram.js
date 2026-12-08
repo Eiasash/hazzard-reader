@@ -259,6 +259,7 @@ window.HazzardCram = (() => {
       if (r.id === 'law') {
         if (lawRes.status === 'fulfilled') {
           renderLawCards(slot, lawRes.value.cards, lawRes.value.layout);
+          window.HazzardStudyPage?.decorateAbbreviations?.(slot, 'law', {allowMetadata: true});
           slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open chapter summary</a></p>');
         } else slot.innerHTML = '<p class="meta">Law cards could not load. Reconnect and open again.</p>';
         return;
@@ -286,6 +287,7 @@ window.HazzardCram = (() => {
             if (id === 'law') {
               if (lawRes.status === 'fulfilled') {
                 renderLawCards(slot, lawRes.value.cards, lawRes.value.layout);
+                window.HazzardStudyPage?.decorateAbbreviations?.(slot, 'law', {allowMetadata: true});
                 slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open chapter summary</a></p>');
               }
             } else {

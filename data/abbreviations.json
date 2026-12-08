@@ -193,7 +193,11 @@
       "LTR": "local twitch response",
       "TFL": "tensor fasciae latae",
       "VZV": "varicella-zoster virus",
-      "TENS": "transcutaneous electrical nerve stimulation"
+      "TENS": "transcutaneous electrical nerve stimulation",
+      "WPI": "Widespread Pain Index",
+      "SS": "Symptom Severity score",
+      "SSS": "Symptom Severity Scale",
+      "MTrP": "myofascial trigger point"
     },
     "104": {
       "PJ": "prosthetic joint",
@@ -307,7 +311,10 @@
       "PPSV23": "23-valent pneumococcal polysaccharide vaccine",
       "SMART-COP": "systolic blood pressure, multilobar infiltrates, albumin, respiratory rate, tachycardia, confusion, oxygenation, and pH",
       "TMP-SMX": "trimethoprim-sulfamethoxazole",
-      "VAP": "ventilator-associated pneumonia"
+      "VAP": "ventilator-associated pneumonia",
+      "ACE": "angiotensin-converting enzyme",
+      "INH": "isoniazid",
+      "TB": "tuberculosis"
     },
     "106": {
       "PALTC": "postacute/long-term care",
@@ -327,7 +334,11 @@
       "MRSA": "methicillin-resistant Staphylococcus aureus",
       "NHSN": "National Healthcare Safety Network",
       "MDRO": "multidrug-resistant organisms",
-      "CAM": "Confusion Assessment Method"
+      "CAM": "Confusion Assessment Method",
+      "TMP-SMX": "trimethoprim–sulfamethoxazole",
+      "ESBL": "extended-spectrum beta-lactamase",
+      "RR": "relative risk",
+      "McGeer": "McGeer surveillance criteria"
     },
     "107": {
       "ART": "Antiretroviral therapy",
@@ -346,7 +357,10 @@
       "ZOE-50": "Zoster Efficacy 50",
       "ZOE-70": "Zoster Efficacy 70",
       "FI": "frailty index",
-      "HSCT": "hematopoietic stem cell transplant"
+      "HSCT": "hematopoietic stem cell transplant",
+      "HIV-1": "human immunodeficiency virus type 1",
+      "RZV": "recombinant zoster vaccine",
+      "ZVL": "zoster vaccine live"
     },
     "108": {
       "ACE2": "angiotensin-converting enzyme 2",
@@ -562,7 +576,16 @@
       "GEM": "geriatric emergency medicine",
       "GEAR": "Geriatric Emergency Care Applied Research",
       "CAM": "Confusion Assessment Method",
-      "STRIDE": "Strategies to Reduce Injuries and Develop Confidence in Elders"
+      "STRIDE": "Strategies to Reduce Injuries and Develop Confidence in Elders",
+      "RASS": "Richmond Agitation–Sedation Scale",
+      "DTS": "Delirium Triage Screen",
+      "UB-2": "Ultra-Brief 2-Item Screen",
+      "AMT4": "4-Item Abbreviated Mental Test",
+      "ED": "emergency department",
+      "GED": "geriatric emergency department",
+      "ISAR": "Identification of Seniors at Risk",
+      "CME": "continuing medical education",
+      "LR": "likelihood ratio"
     },
     "16": {
       "NH": "nursing home",
@@ -764,7 +787,15 @@
       "TNF-α": "tumor necrosis factor-α",
       "TOR": "target of rapamycin",
       "TRP": "transient receptor potential",
-      "mTOR": "mammalian target of rapamycin"
+      "mTOR": "mammalian target of rapamycin",
+      "SIRT1": "sirtuin 1",
+      "SIRT3": "sirtuin 3",
+      "SIRT6": "sirtuin 6",
+      "NAD": "nicotinamide adenine dinucleotide",
+      "INK4a": "cyclin-dependent kinase inhibitor p16INK4a",
+      "FOXO3": "forkhead box O3",
+      "FOXO3A": "forkhead box O3A",
+      "WRN": "Werner syndrome RecQ-like helicase"
     },
     "20": {
       "ADL": "activities of daily living",
@@ -833,7 +864,10 @@
       "TMP-SMX": "trimethoprim-sulfamethoxazole",
       "TTR": "time in therapeutic range",
       "VTE": "venous thromboembolism",
-      "eGFR": "estimated glomerular filtration rate"
+      "eGFR": "estimated glomerular filtration rate",
+      "AF": "atrial fibrillation",
+      "OA": "osteoarthritis",
+      "ED": "erectile dysfunction / emergency department"
     },
     "23": {
       "AA": "Alcoholics Anonymous",
@@ -1113,7 +1147,8 @@
       "TIVA": "total intravenous anesthesia",
       "TOF": "train-of-four",
       "TTE": "transthoracic echocardiography",
-      "pEEG": "processed electroencephalography"
+      "pEEG": "processed electroencephalography",
+      "REGAIN": "Regional versus General Anesthesia for Promoting Independence after Hip Fracture"
     },
     "29": {
       "SAGES": "Successful Aging after Elective Surgery",
@@ -1137,7 +1172,8 @@
       "POCD": "postoperative cognitive dysfunction",
       "QOL": "quality of life",
       "RR": "relative risk",
-      "SD": "standard deviation"
+      "SD": "standard deviation",
+      "NSQIP": "National Surgical Quality Improvement Program"
     },
     "2": {
       "APOE": "Apolipoprotein E",
@@ -1183,7 +1219,9 @@
       "SARM": "Selective androgen receptor modulators",
       "TF": "tube feeds",
       "GRV": "gastric residual volume",
-      "PICC": "peripherally inserted central catheter"
+      "PICC": "peripherally inserted central catheter",
+      "ASPEN": "American Society for Parenteral and Enteral Nutrition",
+      "ESPEN": "European Society for Clinical Nutrition and Metabolism"
     },
     "31": {
       "FEES": "fiberoptic endoscopic evaluation of swallowing",
@@ -1337,7 +1375,8 @@
       "HHIE-S": "Hearing Handicap Inventory for the Elderly-Short",
       "HI-MoCA": "Hearing-Impaired Montreal Cognitive Assessment",
       "RNS": "reactive nitrogen species",
-      "JHU": "Johns Hopkins University"
+      "JHU": "Johns Hopkins University",
+      "PTA4": "four-frequency pure-tone average"
     },
     "35": {
       "5-HT": "5-hydroxytryptamine (serotonin)",
@@ -1434,7 +1473,12 @@
       "HT": "hormone therapy",
       "NAMS": "North American Menopause Society",
       "PBS": "painful bladder syndrome",
-      "OAB": "overactive bladder"
+      "OAB": "overactive bladder",
+      "DES": "diethylstilbestrol",
+      "CA-125": "cancer antigen 125",
+      "GSM": "genitourinary syndrome of menopause",
+      "WHI": "Women's Health Initiative",
+      "POP-Q": "Pelvic Organ Prolapse Quantification"
     },
     "37": {
       "ABPM": "ambulatory blood pressure monitoring",
@@ -1517,7 +1561,9 @@
       "PUL": "prostatic urethral lift",
       "TUIP": "Transurethral incision of the prostate",
       "BACH": "Boston Area Community Health",
-      "SMART": "Symptom Management After Reducing Therapy"
+      "SMART": "Symptom Management After Reducing Therapy",
+      "EAU": "European Association of Urology",
+      "PDE5": "phosphodiesterase type 5"
     },
     "39": {
       "SNS": "sympathetic nervous system",
@@ -1647,12 +1693,15 @@
       "RMR": "Resting metabolic rate",
       "MCI": "mild cognitive impairment",
       "CVD": "cardiovascular disease",
-      "PCI": "Percutaneous coronary intervention"
+      "PCI": "Percutaneous coronary intervention",
+      "ICFSR": "International Conference of Frailty and Sarcopenia Research"
     },
     "43": {
       "RACF": "residential aged care facilities",
       "TUG": "Timed Up and Go",
-      "STRIDE": "Strategies to Reduce Injuries and Develop Confidence in Elders"
+      "STRIDE": "Strategies to Reduce Injuries and Develop Confidence in Elders",
+      "OH": "orthostatic hypotension",
+      "CaHFRiS": "Calcium and Heart Failure Risk Score / falls risk (check ch43)"
     },
     "44": {
       "OSA": "obstructive sleep apnea",
@@ -2012,7 +2061,9 @@
       "SOF": "Study of Osteoporotic Fractures",
       "T4": "thyroxine",
       "WHI": "Women's Health Initiative",
-      "WHO": "World Health Organization"
+      "WHO": "World Health Organization",
+      "FRAXplus": "Fracture Risk Assessment Tool Plus",
+      "OH": "orthostatic hypotension"
     },
     "52": {
       "ACE": "angiotensin-converting enzyme",
@@ -2194,7 +2245,9 @@
       "UAB": "University of Alabama at Birmingham",
       "VO2": "oxygen consumption",
       "VO2max": "maximal oxygen consumption",
-      "WHO": "World Health Organization"
+      "WHO": "World Health Organization",
+      "B-NR": "best non-randomized evidence",
+      "B-R": "best randomized evidence"
     },
     "56": {
       "AD": "Alzheimer disease",
@@ -2316,7 +2369,8 @@
       "VCI": "vascular cognitive impairment",
       "VCID": "vascular cognitive impairment and dementia",
       "WCST": "Wisconsin Card Sorting Test",
-      "WMS-R": "Wechsler Memory Scale-Revised"
+      "WMS-R": "Wechsler Memory Scale-Revised",
+      "AA": "Alzheimer's Association"
     },
     "58": {
       "CAM": "Confusion Assessment Method",
@@ -2324,7 +2378,11 @@
       "CAM-ICU": "Confusion Assessment Method—ICU version",
       "DTS": "Delirium Triage Screen",
       "Nu-DESC": "Nursing Delirium Screening Scale",
-      "RADAR": "Recognizing Acute Delirium as part of Routine"
+      "RADAR": "Recognizing Acute Delirium as part of Routine",
+      "AMT4": "4-Item Abbreviated Mental Test",
+      "LP": "lumbar puncture",
+      "SCCM": "Society of Critical Care Medicine",
+      "UB-2": "Ultra-Brief 2-Item Screen"
     },
     "59": {
       "MCI": "mild cognitive impairment",
@@ -2360,7 +2418,19 @@
       "NMDA": "N-methyl-D-aspartate",
       "ARIA-E": "amyloid-related imaging abnormalities-effusion",
       "TDP": "TAR DNA-binding protein",
-      "AD": "Alzheimer disease"
+      "AD": "Alzheimer disease",
+      "PET": "positron emission tomography",
+      "ARIA": "amyloid-related imaging abnormalities",
+      "YKL-40": "chitinase-3-like protein 1 (neuroinflammatory CSF biomarker)",
+      "VCID": "vascular contributions to cognitive impairment and dementia",
+      "VaD": "vascular dementia",
+      "PSEN1": "presenilin 1 gene",
+      "PSEN2": "presenilin 2 gene",
+      "NIA-AA": "National Institute on Aging–Alzheimer's Association",
+      "IWG": "International Working Group",
+      "CDR-SB": "Clinical Dementia Rating–Sum of Boxes",
+      "AA": "Alzheimer's Association",
+      "AD8": "Ascertain Dementia 8-Item Informant Questionnaire"
     },
     "5": {
       "YLD": "years living with disability"
@@ -2383,7 +2453,10 @@
       "HTA-SADD": "Health Technology Assessment Study of the Use of Antidepressants for Depression in Dementia",
       "MAOI": "monoamine oxidase inhibitor",
       "AD": "Alzheimer disease",
-      "CAM": "Confusion Assessment Method"
+      "CAM": "Confusion Assessment Method",
+      "IPA": "International Psychogeriatric Association / Investigate–Plan–Act algorithm",
+      "CitAD": "Citalopram for Agitation in Alzheimer Disease trial",
+      "DTS": "Delirium Triage Screen"
     },
     "61": {
       "SNpc": "substantia nigra pars compacta",
@@ -2415,7 +2488,9 @@
       "RLS": "restless legs syndrome",
       "IPG": "impulse pulse generator",
       "FUS": "Focused ultrasound",
-      "PIGD": "postural instability and gait difficulties"
+      "PIGD": "postural instability and gait difficulties",
+      "AAN": "American Academy of Neurology",
+      "MPTP": "1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine"
     },
     "62": {
       "DWI": "diffusion-weighted imaging",
@@ -2484,7 +2559,12 @@
       "ISAT": "International Subarachnoid Aneurysm Trial",
       "ANH": "artificial nutrition and hydration",
       "AD": "Alzheimer disease",
-      "ASA": "American Stroke Association"
+      "ASA": "American Stroke Association",
+      "VCID": "vascular contributions to cognitive impairment and dementia",
+      "VaD": "vascular dementia",
+      "GCS": "Glasgow Coma Scale",
+      "CREST-2": "Carotid Revascularization and Medical Management for Asymptomatic Carotid Stenosis Trial 2",
+      "CN": "cranial nerve"
     },
     "63": {
       "AD": "Alzheimer disease",
@@ -2556,7 +2636,8 @@
       "TDP-43": "TAR DNA binding protein 43",
       "TNF": "tumor necrosis factor",
       "UMN": "upper motor neuron",
-      "VCP": "valosin-containing protein"
+      "VCP": "valosin-containing protein",
+      "McKeith": "McKeith consensus criteria for dementia with Lewy bodies"
     },
     "64": {
       "TBI": "traumatic brain injury",
@@ -2581,7 +2662,12 @@
       "VA-BU-CLF": "Veterans Affairs—Boston University—Concussion Legacy Foundation",
       "BUSM": "Boston University School of Medicine",
       "HS": "hippocampal sclerosis",
-      "ARTAG": "age-related tau astrogliopathy"
+      "ARTAG": "age-related tau astrogliopathy",
+      "GCS": "Glasgow Coma Scale",
+      "CA4": "hippocampal cornu ammonis region 4",
+      "CA2": "hippocampal cornu ammonis region 2",
+      "TES": "traumatic encephalopathy syndrome",
+      "Dex-CSDH": "Dexamethasone for Adult Patients with a Symptomatic Chronic Subdural Hematoma trial"
     },
     "65": {
       "APA": "American Psychiatric Association",
@@ -2788,20 +2874,25 @@
       "VAS": "Visual Analog Scale",
       "VCF": "vertebral compression fracture",
       "VP": "vertebroplasty",
-      "WOMAC": "Western Ontario and McMaster Universities Arthritis Index"
+      "WOMAC": "Western Ontario and McMaster Universities Arthritis Index",
+      "OA": "osteoarthritis",
+      "RA": "rheumatoid arthritis"
     },
     "69": {
       "CGA": "comprehensive geriatric assessment",
       "MSAS": "Memorial Symptom Assessment Scale",
       "MRC": "Medical Research Council",
-      "BiPaP": "bilevel positive airway pressure"
+      "BiPaP": "bilevel positive airway pressure",
+      "NIV": "noninvasive ventilation",
+      "GOLD": "Global Initiative for Chronic Obstructive Lung Disease"
     },
     "6": {
       "CBSS": "community-based supports and services",
       "NIA": "National Institute on Aging",
       "AoA": "Administration on Aging",
       "AAA": "Area Agencies on Aging",
-      "CAPABLE": "Community Aging in Place—Advancing Better Living for Elders"
+      "CAPABLE": "Community Aging in Place—Advancing Better Living for Elders",
+      "SDOH": "social determinants of health"
     },
     "70": {
       "ACP": "advance care planning",
@@ -2987,7 +3078,9 @@
       "TLR": "target lesion revascularization",
       "TVR": "target vessel revascularization",
       "URL": "upper reference limit",
-      "VLDL": "very low-density lipoprotein"
+      "VLDL": "very low-density lipoprotein",
+      "NSTE-ACS": "non-ST-elevation acute coronary syndrome",
+      "STAREE": "Statin Therapy for Reducing Events in the Elderly"
     },
     "75": {
       "ACC": "American College of Cardiology",
@@ -3133,7 +3226,9 @@
       "TTR": "transthyretin",
       "UACR": "urine albumin-to-creatinine ratio",
       "US": "United States",
-      "eGFR": "estimated glomerular filtration rate"
+      "eGFR": "estimated glomerular filtration rate",
+      "MS": "mitral stenosis",
+      "RV": "right ventricular"
     },
     "77": {
       "4F-PCC": "4-factor prothrombin complex concentrate",
@@ -3551,7 +3646,10 @@
       "SMA": "superior mesenteric artery",
       "AMI": "acute mesenteric ischemia",
       "IDSA": "Infectious Diseases Society of America",
-      "SHEA": "Society for Healthcare Epidemiology of America"
+      "SHEA": "Society for Healthcare Epidemiology of America",
+      "IBS": "irritable bowel syndrome",
+      "ACG": "American College of Gastroenterology",
+      "AGA": "American Gastroenterological Association"
     },
     "85": {
       "UGID": "Upper gastrointestinal disorders",
@@ -3575,7 +3673,10 @@
       "RS": "Rockall score",
       "MPI": "Multidimensional Prognostic Index",
       "AAG": "Autoimmune atrophic gastritis",
-      "ASA": "aspirin (acetylsalicylic acid)"
+      "ASA": "aspirin (acetylsalicylic acid)",
+      "ACG": "American College of Gastroenterology",
+      "AGA": "American Gastroenterological Association",
+      "CAG": "Canadian Association of Gastroenterology"
     },
     "86": {
       "SER": "smooth endoplasmic reticulum",
@@ -3820,7 +3921,10 @@
       "GA": "geriatric assessment",
       "CARG-BC": "Cancer and Aging Research Group–Breast Cancer",
       "CDK": "cyclin-dependent kinase",
-      "SERM": "selective estrogen receptor modulators"
+      "SERM": "selective estrogen receptor modulators",
+      "CDK4": "cyclin-dependent kinase 4",
+      "HER2": "human epidermal growth factor receptor 2",
+      "PALB2": "partner and localizer of BRCA2"
     },
     "8": {
       "USPSTF": "US Preventive Services Task Force",
@@ -3862,7 +3966,11 @@
       "PFS": "progression-free survival",
       "HRR": "homologous recombination repair",
       "ISUP": "International Society of Urological Pathology",
-      "CAP": "Cluster Randomized Trial of PSA Testing for Prostate Cancer"
+      "CAP": "Cluster Randomized Trial of PSA Testing for Prostate Cancer",
+      "ASTRO": "American Society for Radiation Oncology",
+      "EAU": "European Association of Urology",
+      "AUA": "American Urological Association",
+      "SUO": "Society of Urologic Oncology"
     },
     "91": {
       "ACh": "acetylcholine",
@@ -3980,7 +4088,11 @@
       "VTE": "venous thromboembolism",
       "WBRT": "whole-brain radiation therapy",
       "WHO": "World Health Organization",
-      "5-HT3": "5-hydroxytryptamine type 3 (serotonin receptor)"
+      "5-HT3": "5-hydroxytryptamine type 3 (serotonin receptor)",
+      "PACIFIC": "PACIFIC consolidation durvalumab trial",
+      "LAURA": "LAURA osimertinib consolidation trial",
+      "G12C": "KRAS G12C mutation",
+      "ART": "antiretroviral therapy / radiation (check context)"
     },
     "92": {
       "CRC": "colorectal cancer",
@@ -4009,7 +4121,14 @@
       "HPV": "human papillomavirus",
       "NGS": "next-generation sequencing",
       "GEJ": "gastroesophageal junction",
-      "PPE": "palmar-plantar erythrodysesthesia"
+      "PPE": "palmar-plantar erythrodysesthesia",
+      "FOLFIRINOX": "folinic acid, fluorouracil, irinotecan, oxaliplatin",
+      "FOLFOX": "folinic acid, fluorouracil, oxaliplatin",
+      "FLOT": "fluorouracil, leucovorin, oxaliplatin, docetaxel",
+      "HCC": "hepatocellular carcinoma",
+      "TACE": "transarterial chemoembolization",
+      "MSI-H": "microsatellite instability-high",
+      "MSI": "microsatellite instability"
     },
     "93": {
       "5-FU": "5-fluorouracil",
@@ -4156,7 +4275,10 @@
       "eGFR": "estimated glomerular filtration rate",
       "iPSC": "induced pluripotent stem cell",
       "mtDNA": "mitochondrial DNA",
-      "sTfR": "soluble transferrin receptor"
+      "sTfR": "soluble transferrin receptor",
+      "ASXL1": "ASXL transcriptional regulator 1",
+      "TET2": "tet methylcytosine dioxygenase 2",
+      "DNMT3A": "DNA methyltransferase 3 alpha"
     },
     "95": {
       "CLL": "Chronic lymphocytic leukemia",
@@ -4199,7 +4321,22 @@
       "SPEP": "serum protein electrophoresis",
       "UPEP": "Urine protein electrophoresis",
       "IMWG": "International Myeloma Working Group",
-      "TNM": "tumor-lymph node-metastasis"
+      "TNM": "tumor-lymph node-metastasis",
+      "OS": "overall survival",
+      "HL": "Hodgkin lymphoma",
+      "MM": "multiple myeloma",
+      "CML": "chronic myeloid leukemia",
+      "ABVD": "doxorubicin (Adriamycin), bleomycin, vinblastine, dacarbazine",
+      "IPSS-R": "Revised International Prognostic Scoring System",
+      "CRAB": "hypercalcemia, renal failure, anemia, bone lesions",
+      "AL": "amyloid light-chain",
+      "AVD": "doxorubicin, vinblastine, dacarbazine",
+      "APL": "acute promyelocytic leukemia",
+      "ATRA": "all-trans retinoic acid",
+      "R-CHOP": "rituximab, cyclophosphamide, doxorubicin, vincristine, prednisone",
+      "CAR-T": "chimeric antigen receptor T-cell therapy",
+      "FLC": "free light chain",
+      "MYC": "MYC proto-oncogene"
     },
     "96": {
       "4F-PCC": "four-factor prothrombin complex concentrate",
@@ -4303,7 +4440,8 @@
       "anti-β2GPI": "anti-β2-glycoprotein I",
       "rFVIIa": "recombinant activated factor VII",
       "tPA": "tissue plasminogen activator",
-      "α2AP": "α2-antiplasmin"
+      "α2AP": "α2-antiplasmin",
+      "FXa": "factor Xa"
     },
     "97": {
       "TRH": "Thyrotropin-releasing hormone",
@@ -4518,7 +4656,9 @@
       "PT": "physical therapy",
       "SF-36": "Short Form-36",
       "THA": "total hip arthroplasty",
-      "VTE": "venous thromboembolism"
+      "VTE": "venous thromboembolism",
+      "REGAIN": "Regional versus General Anesthesia for Promoting Independence after Hip Fracture",
+      "ATTACK": "ATTACK trial"
     },
     "71": {
       "ACP": "advance care planning",
@@ -4557,7 +4697,10 @@
       "QoL": "quality of life",
       "RCT": "randomized controlled trial",
       "SPIKES": "Setup, Perception, Invitation, Knowledge, Empathize, Summarize and Strategize",
-      "WHO": "World Health Organization"
+      "WHO": "World Health Organization",
+      "P-SPIKES": "Preparation + SPIKES six-step protocol for delivering serious news",
+      "VitalTalk": "VitalTalk serious-illness communication curriculum",
+      "POA": "power of attorney (medical proxy / durable power of attorney for healthcare)"
     },
     "law": {
       "ADL": "activities of daily living",
@@ -5164,6 +5307,140 @@
     "SSRI": "selective serotonin reuptake inhibitor",
     "TIA": "transient ischemic attack",
     "USPSTF": "US Preventive Services Task Force",
-    "UTI": "urinary tract infection"
+    "UTI": "urinary tract infection",
+    "QT": "QT interval (electrocardiogram ventricular depolarization–repolarization interval)",
+    "QRS": "QRS complex (electrocardiogram ventricular depolarization)",
+    "QTc": "corrected QT interval",
+    "CI": "confidence interval",
+    "DNA": "deoxyribonucleic acid",
+    "RNA": "ribonucleic acid",
+    "B12": "vitamin B12 (cobalamin)",
+    "COVID-19": "coronavirus disease 2019",
+    "SARS-CoV-2": "severe acute respiratory syndrome coronavirus 2",
+    "MoH": "Ministry of Health (Israel)",
+    "P450": "cytochrome P450",
+    "CrCl": "creatinine clearance",
+    "NICE": "National Institute for Health and Care Excellence",
+    "CNS": "central nervous system",
+    "HTN": "hypertension",
+    "BMI": "body mass index",
+    "CRP": "C-reactive protein",
+    "PET": "positron emission tomography",
+    "LDL": "low-density lipoprotein",
+    "HDL": "high-density lipoprotein",
+    "CBC": "complete blood count",
+    "CHF": "congestive heart failure",
+    "LV": "left ventricular",
+    "RV": "right ventricular",
+    "HbA1c": "glycated hemoglobin",
+    "A1c": "glycated hemoglobin (HbA1c)",
+    "WBC": "white blood cell count",
+    "BUN": "blood urea nitrogen",
+    "QoL": "quality of life",
+    "QOL": "quality of life",
+    "EEG": "electroencephalogram",
+    "EMG": "electromyography",
+    "CD8": "cluster of differentiation 8",
+    "CAD": "coronary artery disease",
+    "AIDS": "acquired immunodeficiency syndrome",
+    "PRN": "as needed (pro re nata)",
+    "BID": "twice daily (bis in die)",
+    "TID": "three times daily (ter in die)",
+    "PO": "by mouth (per os)",
+    "IM": "intramuscular",
+    "SC": "subcutaneous",
+    "IgG": "immunoglobulin G",
+    "IgA": "immunoglobulin A",
+    "IgM": "immunoglobulin M",
+    "ATP": "adenosine triphosphate",
+    "SNRI": "serotonin–norepinephrine reuptake inhibitor",
+    "SNRIs": "serotonin–norepinephrine reuptake inhibitors",
+    "DSM-5": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition",
+    "BRCA1": "breast cancer gene 1",
+    "BRCA2": "breast cancer gene 2",
+    "TP53": "tumor protein p53",
+    "APOE4": "apolipoprotein E epsilon 4 allele",
+    "PSA": "prostate-specific antigen",
+    "ESR": "erythrocyte sedimentation rate",
+    "CBT": "cognitive behavioral therapy",
+    "LDH": "lactate dehydrogenase",
+    "ULN": "upper limit of normal",
+    "DVT": "deep vein thrombosis",
+    "CXR": "chest radiograph (chest X-ray)",
+    "LFTs": "liver function tests",
+    "AST": "aspartate aminotransferase",
+    "ALT": "alanine aminotransferase",
+    "VES-13": "Vulnerable Elders Survey-13",
+    "AD8": "Ascertain Dementia 8-Item Informant Questionnaire",
+    "NIS": "new Israeli shekel",
+    "O2": "oxygen",
+    "D3": "cholecalciferol (vitamin D3)",
+    "D2": "ergocalciferol (vitamin D2)",
+    "T4": "thyroxine",
+    "T3": "triiodothyronine",
+    "TNF-α": "tumor necrosis factor alpha",
+    "IL-1": "interleukin-1",
+    "IL-4": "interleukin-4",
+    "IL-8": "interleukin-8",
+    "IL-12": "interleukin-12",
+    "IL-17": "interleukin-17",
+    "IL-18": "interleukin-18",
+    "ARB": "angiotensin II receptor blocker",
+    "ARBs": "angiotensin II receptor blockers",
+    "ACEi": "angiotensin-converting enzyme inhibitor",
+    "PCV13": "13-valent pneumococcal conjugate vaccine",
+    "PCV15": "15-valent pneumococcal conjugate vaccine",
+    "PCV20": "20-valent pneumococcal conjugate vaccine",
+    "PCV21": "21-valent pneumococcal conjugate vaccine",
+    "PPSV23": "23-valent pneumococcal polysaccharide vaccine",
+    "PPV23": "23-valent pneumococcal polysaccharide vaccine",
+    "ADA": "American Diabetes Association",
+    "ESC": "European Society of Cardiology",
+    "ACIP": "Advisory Committee on Immunization Practices",
+    "AGA": "American Gastroenterological Association",
+    "APA": "American Psychiatric Association",
+    "EMA": "European Medicines Agency",
+    "MRSA": "methicillin-resistant Staphylococcus aureus",
+    "CAM": "Confusion Assessment Method",
+    "ALS": "amyotrophic lateral sclerosis",
+    "BPH": "benign prostatic hyperplasia",
+    "DHEA": "dehydroepiandrosterone",
+    "PCC": "prothrombin complex concentrate",
+    "SBP": "systolic blood pressure",
+    "VTE": "venous thromboembolism",
+    "SpO2": "peripheral capillary oxygen saturation",
+    "PaO2": "arterial partial pressure of oxygen",
+    "CO2": "carbon dioxide",
+    "IVIG": "intravenous immunoglobulin",
+    "LP": "lumbar puncture",
+    "ANC": "absolute neutrophil count",
+    "LVH": "left ventricular hypertrophy",
+    "CMV": "cytomegalovirus",
+    "EBV": "Epstein–Barr virus",
+    "TB": "tuberculosis",
+    "ICD-11": "International Classification of Diseases, 11th Revision",
+    "CYP2C19": "cytochrome P450 2C19",
+    "CYP3A": "cytochrome P450 3A",
+    "IgG4": "immunoglobulin G4",
+    "FDG": "fluorodeoxyglucose",
+    "ROM": "range of motion",
+    "ENT": "ear, nose, and throat (otolaryngology)",
+    "LOS": "length of stay",
+    "EAU": "European Association of Urology",
+    "AUA": "American Urological Association",
+    "ACG": "American College of Gastroenterology",
+    "RZV": "recombinant zoster vaccine",
+    "P2Y12": "purinergic P2Y12 platelet receptor",
+    "McGeer": "McGeer long-term care infection surveillance criteria",
+    "FIT": "fecal immunochemical test",
+    "HER2": "human epidermal growth factor receptor 2",
+    "BRAF": "B-Raf proto-oncogene",
+    "KRAS": "KRAS proto-oncogene",
+    "PARP": "poly(ADP-ribose) polymerase",
+    "PD-1": "programmed cell death protein 1",
+    "FNA": "fine-needle aspiration",
+    "CEA": "carcinoembryonic antigen",
+    "TAVI": "transcatheter aortic valve implantation",
+    "ARNIs": "angiotensin receptor–neprilysin inhibitors"
   }
 }
