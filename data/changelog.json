@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v539",
+      "version": "v540",
       "date": "2026-12-08",
       "changes": [
         "Study pages and Cram updated to v2: Institutional Long-Term and Post-Acute Care (ch 16), Value-Based Care (ch 19), Social Workers (ch 20), Integrative Medicine (ch 24), Chronic Disease Self-Management (ch 25), The Aging Brain (ch 56), and Hepatic, Pancreatic, and Biliary Diseases (ch 86)"
+      ]
+    },
+    {
+      "version": "v539",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages, Quick revision, and Key numbers updated to the v2 format: Diabetes Mellitus, Medication Prescribing and De-Prescribing, Heart Failure, Decision Making and Advance Care Planning, and Community-Based Long-Term Services and Support"
       ]
     },
     {
