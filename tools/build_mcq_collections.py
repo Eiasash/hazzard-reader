@@ -30,9 +30,9 @@ def build(root=ROOT):
         catalog['topicFallbacks'][chapter]={'topic':topic,'name':topics[topic], 'past':counts['past'],'practice':counts['practice']}
     report={'rule':'Rendered IMA reference lists: law, MoH procedure/circular, statistical yearbook/Brookdale. X rows resolved from rendered question paper. No keyword classifier.',
             'count':len(ids),'matches':matches,'topicFallbacks':catalog['topicFallbacks']}
-    (data/'collections.json').write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    (data/'israeli-system-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    (data/'index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (data/'collections.json').write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+    (data/'israeli-system-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+    (data/'index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     return report
 
 

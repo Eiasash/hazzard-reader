@@ -200,7 +200,7 @@ Residents of nursing homes and other long-term care (LTC) facilities are at high
 
 - **3 to 5 days** — RSV incubation; infants shed **10⁵ to 10⁶** plaque-forming units/mL for **10 to 14 days**, adults **10² to 10³** for **3 to 6 days** (p1737).
 
-- **8% (46 of 608) and 10% (56)** — RSV in healthy and high-risk adults 65 or older in the Rochester cohort; **16%** of high-risk patients hospitalized (p1737).
+- **8% (46 of 608) and 10% (56)** — RSV in healthy adults 65 or older and in a separate high-risk group (congestive heart failure or chronic pulmonary disease) in the Rochester cohort; **16%** of high-risk patients hospitalized (p1737).
 
 - **17% and 23%** (RSV) against **42% and 60%** (influenza) — office visits among healthy and high-risk participants with each infection; later studies show similar if not higher RSV hospitalization (p1737). *Asked May 2024.*
 
