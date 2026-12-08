@@ -23474,7 +23474,7 @@
             "title": "ECG signatures: SND versus AV block (p1195–1196, 1198–1199)",
             "items": [
               "SND (Figure 77-1A–D): sinus bradycardia <60 bpm (example 42 bpm), sinus arrest (example 4.2 s after AF/flutter), SA exit block type I (shortening P-P before drop) vs type II (fixed P-P, pause = 2× P-P) (p1195–1196; Harrison 22e p. 1922).",
-              "AV block (Figure 77-4A–F): 1st degree (PR >200 ms; example 460 ms), Mobitz I (lengthening PR), Mobitz II (constant PR), 2:1, high-grade (≥2 consecutive dropped P waves), 3rd degree (regular P & QRS, dissociated) (p1198–1199; Harrison 22e p. 1925)."
+              "AV block (Figure 77-4A–F): 1st degree (PR >200 ms; example 460 ms), Mobitz I (lengthening PR), Mobitz II (constant PR), 2:1, high-grade (≥2 consecutive nonconducted P waves), 3rd degree (regular P & QRS, dissociated) (p1198–1199; Harrison 22e p. 1925)."
             ]
           },
           {
