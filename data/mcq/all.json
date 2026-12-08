@@ -121640,7 +121640,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Basic activities of daily living (BADLs) are self-care tasks. Instrumental activities of daily living (IADLs) are those needed to maintain an independent household.\n\n**Managing medications, paying bills and preparing meals are IADLs.**\n\n**A. Medications, bills and meals.** Taking medications, handling finances and meal preparation are all listed as IADLs.\n**B. Bathing, dressing and feeding.** Self-care tasks on the basic list (BADLs); they show she can look after herself, not that she can run a household.\n**C. Transferring, toileting and grooming.** Also basic self-care activities (BADLs), measured within the person's own care rather than in running a household.\n**D. Continence, bathing and transferring.** All three are on the basic list (BADLs); household tasks such as shopping, using the telephone, housework and laundry are the IADLs.\n\nReference · Hazzard 8e, p. 123.",
+    "explanation": "Basic activities of daily living (BADLs) are self-care tasks. Instrumental activities of daily living (IADLs) are those needed to maintain an independent household.\n\n**Managing medications, paying bills and preparing meals are IADLs.**\n\n**A. Medications, bills and meals.** Taking medications, handling finances and meal preparation are all listed as IADLs.\n**B. Bathing, dressing and feeding.** These are BADLs.\n**C. Transferring, toileting and grooming.** These are BADLs.\n**D. Continence, bathing and transferring.** These are BADLs.\n\nReference · Hazzard 8e, p. 123.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -121668,21 +121668,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bathing, dressing and feeding.** Self-care tasks on the basic list (BADLs); they show she can look after herself, not that she can run a household."
+          "body": ". Bathing, dressing and feeding.** These are BADLs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transferring, toileting and grooming.** Also basic self-care activities (BADLs), measured within the person's own care rather than in running a household."
+          "body": ". Transferring, toileting and grooming.** These are BADLs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continence, bathing and transferring.** All three are on the basic list (BADLs); household tasks such as shopping, using the telephone, housework and laundry are the IADLs."
+          "body": ". Continence, bathing and transferring.** These are BADLs."
         }
       ]
     ],
