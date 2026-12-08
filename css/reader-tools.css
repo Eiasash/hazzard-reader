@@ -507,6 +507,11 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 #copy .hams-cite {color:var(--muted);font-size:.8em;white-space:nowrap}
 #copy .hams-notes-link {margin:.2em 0 .8em;font:600 var(--type-small)/1.3 var(--ui)}
 #copy .hams-notes-link a {color:var(--accent)}
+/* Private packs on this device: their tables scroll in their own box and their pictures fit the column */
+.private-table-scroll {max-inline-size:100%;overflow-x:auto}
+.private-table-scroll table {border-collapse:collapse}
+.private-table-scroll :is(td,th) {border:1px solid var(--rule);padding:2px 6px;vertical-align:top}
+img[data-pack-img] {max-inline-size:100%;block-size:auto}
 abbr.study-abbr {text-decoration:underline dotted var(--control);text-decoration-thickness:1px;text-underline-offset:.18em;cursor:pointer}
 body.marking abbr.study-abbr {cursor:inherit}
 #abbrTip:not([hidden]) {position:fixed;z-index:95;max-inline-size:min(320px,calc(100vw - 16px));padding:6px 10px;border:1px solid var(--accent);border-radius:8px;background:var(--surface);color:var(--ink);font:500 var(--type-label)/1.35 var(--ui);box-shadow:0 3px 12px rgb(0 0 0 / .22);overflow-wrap:break-word}
