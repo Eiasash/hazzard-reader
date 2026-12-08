@@ -6314,12 +6314,18 @@
       "provenance": "Original summaries from visually read rendered pages of the supplied local edition; coverage is limited to the cited questions.",
       "bullets": [
         "Viral encephalitis usually produces lymphocytic CSF pleocytosis, mildly elevated protein and normal glucose, but early or immunocompromised cases can lack pleocytosis. HSV PCR obtained within the first 72 hours may be negative and turn positive when repeated 1–3 days later; interpret an early negative result with clinical probability. (Harrison 22e, ch. 142, p. 1112.)",
-        "HSV encephalitis can cause frontotemporal MRI abnormalities and focal temporal EEG discharges on a slow or low-amplitude background. Early imaging can be normal. High-amplitude slow activity also occurs, so this EEG finding cannot exclude viral encephalitis. (Harrison 22e, ch. 142, p. 1113; Na et al., Encephalitis 2024, Fig. 2, doi:10.47936/encephalitis.2023.00220.)"
+        "HSV encephalitis can cause frontotemporal MRI abnormalities and focal temporal EEG discharges on a slow or low-amplitude background. Early imaging can be normal. High-amplitude slow activity also occurs, so this EEG finding cannot exclude viral encephalitis. (Harrison 22e, ch. 142, p. 1113; Na et al., Encephalitis 2024, Fig. 2, doi:10.47936/encephalitis.2023.00220.)",
+        "Current practice (not the book): start intravenous aciclovir as soon as possible after encephalitis is suspected, ideally within 6 hours of presentation to hospital, and do not replace pathogen-specific CSF PCR with a multiplex CSF PCR panel — EAN/ESCMID infectious encephalitis guideline, 2026."
       ],
       "sources": [
         {
           "document": "Harrison's Principles of Internal Medicine, 22nd edition",
           "locator": "Printed pages 1112, 1113; each bullet identifies its edition and any comparison chapter. PDF pages = printed + 43."
+        },
+        {
+          "document": "EAN/ESCMID guideline on infectious encephalitis in adults, 2026",
+          "locator": "Eur J Neurol 2026;33(10):e70647, recommendations 5b and 9",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650609/"
         }
       ],
       "questions": [

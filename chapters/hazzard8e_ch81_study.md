@@ -248,7 +248,7 @@ Two-thirds of people with chronic-bronchitis symptoms and half of those with phy
 <details data-recall-key="81s:recall-5"><summary>Answer</summary>
 
 Hazzard reports benefit from ICS plus LABA when blood eosinophils are <strong>at least 300 cells/mL</strong> alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are <strong>below 100 cells/mL</strong> or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are <strong>below 300 cells/mL</strong>, particularly <strong>below 100 cells/mL</strong> (pp1253–1254). *[sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.]*
-> Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. <a data-flashcard-source href="https://goldcopd.org/wp-content/uploads/2025/11/GOLD-Pocket-Guide-2026-v1.1-20Nov2025_WMV.pdf#page=32">GOLD Figure 3.10</a>.
+> Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. <a data-flashcard-source href="https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=82">GOLD 2027 report, Figure 3.10</a>.
 
 </details>
 
@@ -288,7 +288,7 @@ Haemophilus influenzae, Moraxella catarrhalis, and Streptococcus pneumoniae (p12
 
 <details data-recall-key="81s:recall-11"><summary>Answer</summary>
 
-Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day improves survival (p1256).
+Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day (at least 16 hours a day in Table 81-11) improves survival (p1256).
 
 > Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. [REDOX randomized trial, 2024](https://pubmed.ncbi.nlm.nih.gov/39254466/).
 

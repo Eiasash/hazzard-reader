@@ -88,6 +88,8 @@ acute ischemic episode. The more complete definition establishes that if an acut
 4. Duration—< 10 min – 0 points; 10–59 min – 1 point; ≥ 60 min – 2 points
 5. History of Diabetes—1 point
 
+> Current practice (not the book): the validated ABCD² score gives 1 point for age 60 years or older and 1 point for blood pressure 140/90 mm Hg or higher — Johnston et al., Lancet, 2007.
+
 The sum of the points yields the final score and a score ≥ 4 represents an elevated risk for recurrence. This score was used in many acute prevention trials as criteria for enrolling patients (see below). The early time frame for highest recurrence risk underscores the need for urgent evaluation and implementation of therapeutic and preventive strategies after a TIA or minor stroke.
 
 ## STROKE SUBTYPES

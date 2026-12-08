@@ -245,7 +245,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 
 - Shorr MDRO score: recent hospitalization **4 points**, long-term care admission **3 points**, hemodialysis **2 points**, critical illness **1 point**; a score of **0** has an **84%** negative predictive value for MDRO (<a href="?chapter=105#p1682">p1682</a>).
 
-- Pseudomonas is uncommon in older adults (**1% to 2%**); suspect it with severe COPD (FEV1 **below 35%** predicted), multiple prior antibiotic courses, ICU admission, bronchiectasis or prior colonization (<a href="?chapter=105#p1683">p1683</a>).
+- Pseudomonas is uncommon in older adults (**1% to 2%**); suspect it with severe COPD (FEV1 **below 35%** predicted in Table 105-2 and the p1683 text; Figure 105-1 prints below 30%), multiple prior antibiotic courses, ICU admission, bronchiectasis or prior colonization (<a href="?chapter=105#p1683">p1683</a>).
 
 **Presentation and diagnosis**
 
