@@ -38,12 +38,7 @@ In high-income countries, **socioeconomic status (SES)** strongly affects the ag
 
 ### Health care utilization and hospitalization risk
 
-Patients with MCC consume a disproportionately large share of health care resources, with steep relative increases in medication spending, clinic visits, and hospital stays as condition count rises:
-
-- **Medication spending:** Patients with **3 or more** chronic conditions spend **6.6 times** as much on medications as peers with no chronic conditions and **2.1 times** more than peers with 1 or 2 conditions (p607).
-- **Outpatient visits:** Patients with MCC see both **primary care and specialty physicians 2 to 5 times more often** than peers without chronic conditions (p607).
-- **Hospital stays and length of stay:** Older adults with **3 or more** chronic conditions have **14.6 times** more hospital stays and spend **25 times** more nights in a hospital than peers without any chronic conditions (p607).
-- **Hospital admission likelihood:** Older adults with **4 or more** chronic conditions are **90 times** as likely to incur hospital admissions as someone without any chronic conditions (p607–608).
+Patients with MCC require substantially more health care resources across the continuum of care: as the number of concurrent chronic conditions rises, medication spending, primary care and specialty outpatient visits, hospital admission risk, and total nights spent in the hospital all escalate markedly (p607–608; see Israeli context below for national Israeli hospital, emergency department, and cost-barrier figures).
 
 ### Quality of care, functional disability, and quality of life
 
@@ -173,10 +168,8 @@ Across studies reporting each endpoint, interventions produced **modest improvem
 - Depression by physical condition count (adults aged **50 to 74**): **14%** (1 condition), **21%** (2), **30%** (3), and **37%** (4) (p607).
 - Scottish socioeconomic gradient (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>): **10- to 15-year earlier onset** in the poorest vs most affluent areas, beginning in the **2nd decade**, steep rise across all groups from **age 50**, disappearing in the **8th decade** (p607–608).
 
-**Utilization, quality of life, and disability**
+**Quality of life and disability**
 
-- Medication spending with **3 or more** chronic conditions: **6.6 times** that of 0 conditions and **2.1 times** that of 1 to 2 conditions; physician visits **2 to 5 times** more often (primary care and specialty) (p607).
-- Hospitalizations: **3 or more** conditions = **14.6 times** more stays and **25 times** more hospital nights; **4 or more** conditions = **90 times** as likely to incur hospital admissions vs 0 conditions (p607–608).
 - 2014 Spanish study (adults >50, 2 chronic conditions): average disability score **9.9** in women vs **7.3** in men; greatest impact from depression, anxiety, and stroke, least from hypertension (p608).
 
 **Guidelines, polypharmacy, evidence, caregivers, and care approach**

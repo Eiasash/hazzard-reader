@@ -32,7 +32,7 @@ Across multiple surgical cohorts, regardless of which frailty instrument is used
 
 ### Perioperative geriatric events and high-risk hospital volume
 
-Beyond postsurgical complications, hospitalized older adults face five **geriatric events** that worsen outcomes: **delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers** (pressure injuries) (pp399–400). In a large elective surgical admissions cohort of **over 800,000 patients** aged 65 years or older undergoing one of the five most common elective procedures (total knee arthroplasty, right hemicolectomy, carotid endarterectomy, aortic valve replacement, and radical prostatectomy), **2.4%** experienced a recorded geriatric event (p400). Event rates rose with age and varied more than tenfold by procedure, from **1.0%** in radical prostatectomy to **10.3%** in aortic valve replacement. **The most common recorded geriatric event was dehydration (1.1%) in adults aged 65 or older, and delirium (1.7%) in patients aged 75 or older.** Because administrative admission codes undercapture bedside syndromes, do not equate these coded frequencies directly with prospective delirium screening cohorts (p400).
+Beyond postsurgical complications, hospitalized older adults face five **geriatric events** that worsen outcomes: **delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers** (pressure injuries) (pp399–400). Rates of perioperative geriatric events rise with advancing age and vary sharply by surgical intensity—being lowest in lower-intensity elective procedures and markedly higher in major cardiovascular or complex operations—with **dehydration** and **delirium** emerging as leading events in older and oldest-old surgical admissions. Because administrative discharge coding undercaptures bedside syndromes, do not equate coded hospital rates with prospective bedside delirium screening cohorts (p400).
 
 In **high-risk geriatric surgery**—defined as operations carrying **greater than 1% inpatient mortality** in patients aged 65 or older—a study of **over 500,000 geriatric patients** found an overall inpatient mortality of **4.6%**, a median postoperative length of stay of **5.4 days**, and a nursing-facility discharge rate of **28.8%** (p400). Outcomes were influenced by both hospital volume of high-risk geriatric operations and the **proportion** of high-risk operations performed on geriatric patients: a **higher geriatric proportion** was associated with **decreased mortality and shorter length of stay**, suggesting that centers with greater geriatric surgical experience are better equipped to meet older adults' perioperative needs (p400).
 
@@ -135,7 +135,7 @@ Older adults grow increasingly diverse in health status and personal priorities 
 
 **Geriatric events, high-risk surgery, and co-management**
 
-- Large elective surgical admissions cohort (**>800,000** patients across **5** common procedures, ≥65 years): **2.4%** overall geriatric event rate, ranging from **1.0%** (radical prostatectomy) to **10.3%** (aortic valve replacement); most common event **dehydration (1.1%)** at ≥65 years and **delirium (1.7%)** at ≥75 years (p400).
+- Five perioperative geriatric events: **delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers** (pp399–400).
 - High-risk geriatric surgery (**>1%** inpatient mortality in ≥65 years; **>500,000** patients): overall inpatient mortality **4.6%**, median postoperative length of stay **5.4 days**, nursing-facility discharge **28.8%** (p400).
 - Age-Friendly Health System: begun in **2017**, built on the **4Ms** (p400); ACS Geriatric Surgery Verification Program: **32** surgical standards (p400); **3** orthogeriatric hip-fracture co-management models (pp400–401).
 - Elective cancer surgery co-management (**>1800** patients ≥75 years): 90-day mortality probability **4.3%** with geriatric co-management vs **8.9%** with surgical service alone (p401).
@@ -194,7 +194,7 @@ Chronological age alone is insufficient to predict risk or deny surgery. Evaluat
 
 <details class="study-self-check" data-check-key="29s:5"><summary>Which five perioperative geriatric events should a surgical team anticipate in hospitalized older adults?</summary>
 
-<strong>Delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers</strong> (pressure injuries). In a large elective surgical admissions cohort of over 800,000 patients, the most common recorded event was dehydration (1.1%) in adults aged 65 or older and delirium (1.7%) in patients aged 75 or older (pp399–400).
+<strong>Delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers</strong> (pressure injuries). Their frequency rises with advancing age and surgical intensity, and administrative coding undercaptures bedside delirium compared with prospective screening (pp399–400).
 
 </details>
 
