@@ -241,6 +241,12 @@ window.HazzardStorage = (() => {
       if(Number.isFinite(at))next.sheetAt=at;
       chapters[id]=next;
     }
+    for(const [id,b] of Object.entries(incoming.chapters||{})){
+      const a=local.chapters?.[id];
+      const chosen=(b.summaryModeAt||0)>(a?.summaryModeAt||0)?b:a;
+      if(chosen?.summaryModeAt&&['quick','full'].includes(chosen.summaryMode))
+        chapters[id]={...chapters[id],summaryMode:chosen.summaryMode,summaryModeAt:chosen.summaryModeAt};
+    }
     return {...incoming,...local,chapters,last:newer(local.last,incoming.last)};
   }
   function repairPlace(raw){

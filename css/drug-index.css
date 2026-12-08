@@ -13,7 +13,7 @@
 .drug-entry>summary::-webkit-details-marker{display:none}
 .drug-entry>summary::after{content:'+';position:absolute;right:0;top:12px}
 .drug-entry[open]>summary::after{content:'−'}
-.drug-entry>summary strong{font-size:var(--type-control);grid-column:1/-1;font-weight:650}
+.drug-entry>summary strong{font-size:var(--type-control);grid-column:1/-1;font-weight:600}
 .drug-entry>summary .drug-class{font-size:var(--type-label);grid-column:1/-1;color:var(--muted)}
 .drug-entry>summary small{font-size:var(--type-small);grid-column:1/-1;color:var(--muted)}
 .drug-body{padding:0 0 12px 10px;border-left:2px solid var(--rule);margin:0 0 10px}
@@ -36,8 +36,8 @@
 }
 #drugKind button {min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;box-sizing:border-box}
 #drugLetters[hidden] {display:none}
-#drugLetters button {display:inline-block;vertical-align:top;padding:0;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;border:0;background:transparent;color:var(--accent);font-weight:650}
-.drug-index .drug-letter-heading {font:650 var(--type-control)/1.35 var(--ui);color:var(--muted);margin:1em 0 .15em;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
+#drugLetters button {display:inline-block;vertical-align:top;padding:0;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;border:0;background:transparent;color:var(--accent);font-weight:600}
+.drug-index .drug-letter-heading {font:600 var(--type-control)/1.35 var(--ui);color:var(--muted);margin:1em 0 .15em;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
 #copy.drug-index details.drug-entry {padding:0;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
 #copy.drug-index details.drug-entry>summary {display:grid;grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:.3em 1.35em .3em 0;min-height:44px}
 .drug-entry>summary::after {top:50%;transform:translateY(-50%)}

@@ -20,9 +20,10 @@ function readDisplay() {
 function applyDisplay() {
   const dark = display.theme === 'dark' || (display.theme !== 'light' && darkQuery.matches);
   root.dataset.theme = dark ? 'dark' : 'light';
+  root.dataset.textSize = display.size || 'small';
   root.style.setProperty('--fs', String({small: 1, medium: 1.125, large: 1.25}[display.size] || 1));
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.content = dark ? '#15231e' : '#205b4b';
+  if (meta) meta.content = getComputedStyle(document.documentElement).getPropertyValue('--page').trim();
 }
 readDisplay(); applyDisplay();
 darkQuery.addEventListener?.('change', applyDisplay);
@@ -339,7 +340,7 @@ async function renderHome(message = '') {
     importButton.disabled = true;
     try {
       const meta = await importFile(file, text => { status.textContent = text; });
-      const noteText = meta.noteChapters?.length ? 'Study notes for ' + number(meta.noteChapters.length) + ' chapters' : '';
+      const noteText = meta.noteChapters?.length ? 'Notes for ' + number(meta.noteChapters.length) + ' chapters' : '';
       await renderHome('Imported “' + meta.title + '”: ' + [meta.count ? number(meta.count) + ' questions' : '', noteText].filter(Boolean).join(' and ') +
         (meta.skipped ? ' (' + number(meta.skipped) + ' incomplete question' + (meta.skipped === 1 ? '' : 's') + ' left out)' : '') + '.');
     } catch (error) {
@@ -353,10 +354,10 @@ async function renderHome(message = '') {
   const cards = [];
   for (const pack of packs) cards.push(await packCard(pack));
   show([
-    el('p', {class: 'pp-intro', text: 'Packs you import stay in this browser on this device only. They are never uploaded, synced or saved in notebook backups, and they work offline. Imported questions also join the question bank as practice items, and notes appear at the end of their chapter’s Summary.'}),
+    el('p', {class: 'pp-intro', text: 'Import a pack to add its questions to Questions and its notes to chapter summaries. The pack stays on this device and works offline.'}),
     ...cards,
     el('section', {class: 'pp-import', 'aria-label': 'Import'}, importButton, input, status,
-      el('p', {class: 'pp-meta', text: 'Choose the pack file (.json) saved on this device, for example in Downloads.'})),
+      el('p', {class: 'pp-meta', text: 'Choose a .json pack file from this device. Keep the file to restore the pack on another device.'})),
   ]);
   return true;
 }
@@ -372,15 +373,15 @@ async function packCard(pack) {
     'Resume ' + (session.index + 1 > session.order.length ? session.order.length : session.index + 1) + ' of ' + number(session.order.length)));
   actions.append(
     el('button', {type: 'button', class: session ? '' : 'pp-primary', onclick: () => start(pack.id, select.value ? 'topic' : 'all', select.value)}, 'Start'),
-    el('button', {type: 'button', disabled: !missed, onclick: () => start(pack.id, 'missed', '')}, 'Redo missed (' + number(missed) + ')'));
+    el('button', {type: 'button', disabled: !missed, onclick: () => start(pack.id, 'missed', '')}, 'Retry missed (' + number(missed) + ')'));
   const remove = el('button', {type: 'button', class: 'pp-quiet pp-danger', onclick: async () => {
     if (!(await confirmRemove(pack.title))) return;
     try { await removePack(pack.id); await renderHome('Removed “' + pack.title + '” from this device.'); }
     catch (error) { await renderHome('The pack could not be removed: ' + (error?.message || error)); }
   }}, 'Remove pack');
   const chapters = pack.noteChapters?.length || 0;
-  const notesLine = chapters ? el('p', {class: 'pp-meta', text: 'Study notes for ' + number(chapters) + ' chapter' + (chapters === 1 ? '' : 's') +
-    ' (shown at the end of each chapter’s Summary)' + (pack.count ? '' : ' · imported ' + day(pack.importedAt))}) : null;
+  const notesLine = chapters ? el('p', {class: 'pp-meta', text: 'Notes for ' + number(chapters) + ' chapter' + (chapters === 1 ? '' : 's') +
+    ' (in the chapter summary)' + (pack.count ? '' : ' · imported ' + day(pack.importedAt))}) : null;
   if (!pack.count) return el('section', {class: 'pp-card', 'aria-label': pack.title}, el('h2', {text: pack.title}), notesLine, remove);
   return el('section', {class: 'pp-card', 'aria-label': pack.title},
     el('h2', {text: pack.title}),

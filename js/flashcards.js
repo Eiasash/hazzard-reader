@@ -32,8 +32,71 @@ window.HazzardFlashcards = (() => {
       return {chapters:new Set(data.chapters),cards:data.ids.map(id=>({id,recallKeys:data.legacy[id]}))};
     }).catch(e=>{dueIndex=null;throw e;});
   }
+  const dailyVisitKey='hazzard-today-cards:'+location.pathname;
+  let dailyVisit=null;
+  function dailyState(){
+    const day=HazzardReview.day();
+    if(dailyVisit?.day===day)return dailyVisit;
+    try{dailyVisit=JSON.parse(sessionStorage.getItem(dailyVisitKey));}catch{dailyVisit=null;}
+    if(dailyVisit?.day!==day)dailyVisit={day};
+    return dailyVisit;
+  }
+  function saveDaily(){
+    try{sessionStorage.setItem(dailyVisitKey,JSON.stringify(dailyVisit));}catch{}
+  }
+  const dailyRoute=()=>new URL(location.href).searchParams.get('daily')==='1';
+  async function dailyCards(){
+    const plan=dailyState(),{cards}=await index(),records=gradesFor(cards),now=HazzardReview.day();
+    const due=[...cards,...personalCards(records)].filter(card=>records[card.id]&&!records[card.id].removed&&dueDay(records[card.id])<=now);
+    const ids=new Set(due.map(card=>card.id));
+    const gradedToday=Object.values(records).filter(r=>!r.removed&&r.grade!=='new'&&r.at>0&&HazzardReview.day(r.at)===now).length;
+    const selection=plan.ids||due.slice().sort((a,b)=>dueDay(records[a.id]).localeCompare(dueDay(records[b.id]))).slice(0,Math.max(0,10-gradedToday)).map(c=>c.id);
+    return selection.filter(id=>ids.has(id));
+  }
+  function extrasLabel(count){
+    return count+' '+(count===1?'flashcard':'flashcards')+' · '+(dailyState().done?'0 hooks':'1 memory hook');
+  }
+  async function dailyHook(){
+    const plan=dailyState();
+    await HazzardLoadScript('js/memory-aids.js');
+    const [library,items]=await Promise.all([HazzardMemoryAids.load(),HazzardStudyHome.catalog()]);
+    const aids=library.chapters,chapters=Object.keys(aids).filter(ch=>aids[ch]?.length);
+    let key=plan.hook;
+    if(!key||!aids[key]?.length){
+      const byId=new Map(items.map(q=>[HazzardMCQ.currentId(q.id),q]));
+      const log=HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog),rates=new Map();
+      for(const [id,entries] of Object.entries(log.items)){
+        const q=byId.get(HazzardMCQ.currentId(id)),ch=String(q?.chapter||'').replace(/s$/,'')+'s';
+        if(!aids[ch]?.length)continue;
+        const scores=entries.filter(e=>!e[5]&&e[4]==='answer'&&HazzardReview.day(e[0]*60000)===plan.day);
+        if(!scores.length)continue;
+        const row=rates.get(ch)||{ch,wrong:0,total:0};row.total+=scores.length;row.wrong+=scores.filter(e=>e[1]==='w').length;rates.set(ch,row);
+      }
+      key=[...rates.values()].filter(r=>r.wrong).sort((a,b)=>b.wrong/b.total-a.wrong/a.total||b.wrong-a.wrong||a.ch.localeCompare(b.ch))[0]?.ch;
+      if(!key){
+        const ranked=await HazzardStats.cramOrder(chapters.map(ch=>ch.replace(/s$/,'')));
+        key=ranked.map(row=>String(row.id).replace(/s$/,'')+'s').find(ch=>aids[ch]?.length)||chapters[0];
+      }
+      if(!key)return null;
+      plan.hook=key;saveDaily();
+    }
+    return {chapter:key,aid:aids[key][0]};
+  }
+  async function showDailyHook(host){
+    host.hidden=false;host.replaceChildren();const plan=dailyState();
+    if(plan.done){host.replaceChildren();host.hidden=true;return;}
+    const hook=await dailyHook();
+    if(!host.isConnected||host.hidden||!dailyRoute())return;
+    if(hook)host.append(HazzardMemoryAids.render(hook.chapter,[hook.aid],false));
+    const finish=document.createElement('button');finish.type='button';finish.className='primary';finish.textContent='Finish today';
+    finish.onclick=()=>{plan.done=true;saveDaily();element('flashcardDone').textContent='Today complete';host.replaceChildren();host.hidden=true;refreshDue();};
+    host.append(finish);
+  }
   async function refreshDue(){
-    const buttons=['homeFlashDue','practiceFlashDue'].map(id=>document.getElementById(id)).filter(Boolean);if(!buttons.length)return;
+    const buttons=['homeFlashDue','practiceFlashDue'].map(id=>document.getElementById(id)).filter(Boolean);
+    const extras=document.querySelectorAll('[data-today-extras]');
+    if(extras.length)dailyCards().then(ids=>{for(const el of extras)el.textContent=extrasLabel(ids.length);}).catch(()=>{for(const el of extras)el.textContent='Flashcards unavailable';});
+    if(!buttons.length)return;
     const today=HazzardReview.day();
     let count=0;
     try{
@@ -42,7 +105,7 @@ window.HazzardFlashcards = (() => {
         count=[...cards,...personalCards(records)].filter(card=>records[card.id]&&dueDay(records[card.id])<=today).length;
       }
     }catch{buttons.forEach(button=>{button.querySelector('[data-flash-due]').textContent='Unavailable';button.disabled=true;});return;}
-    buttons.forEach(button=>{button.querySelector('[data-flash-due]').textContent=count?count+' due':'Browse';button.dataset.order=count?'due':'all';button.disabled=false;});
+    buttons.forEach(button=>{button.querySelector('[data-flash-due]').textContent=count?Math.min(count,10)+' due':'None due';button.dataset.order='due';button.disabled=false;});
   }
   function merge(local, incoming) {
     const cards = {...local?.cards};
@@ -243,6 +306,9 @@ window.HazzardFlashcards = (() => {
     const card = lookup.get(session.ids[session.position]), records = gradesFor(catalog);
     const question = element('flashcardFront');
     const article = element('flashcardArticle'), completion = element('flashcardCompletion');
+    const daily=dailyRoute(),hookHost=element('dailyMemoryHook');
+    element('flashcardOrder').hidden=daily;hookHost.hidden=!daily||!!card;
+    if(daily&&!card)showDailyHook(hookHost).catch(error=>showError(error.message||'Memory hook unavailable.'));
     article.hidden = !card;
     completion.hidden = !!card;
     for(const button of element('flashcardOrder').children)button.setAttribute('aria-pressed',String(button.dataset.order===session.order));
@@ -261,7 +327,7 @@ window.HazzardFlashcards = (() => {
       const rank = session.missed?.[card.id];
       const priority = session.order === 'missed' && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || '' : '';
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
-      element('flashcardCount').textContent = 'Chapter ' + card.chapter + elective + ' · ' + (session.position + 1) + ' of ' + session.ids.length + priority + grade;
+      element('flashcardCount').textContent = (card.chapter==='law'?'Israeli law':'Chapter '+card.chapter) + elective + ' · ' + (session.position + 1) + ' of ' + session.ids.length + priority + grade;
       question.textContent = card.front;
       const [printed,...practice]=isPersonal(card.id)?[card.back]:card.back.split(/(?:^|\s+)(?:>\s*)?Current practice(?:\s*\(not the book\))?:\s*/i);
       const back=element('flashcardBack');back.replaceChildren();
@@ -270,11 +336,12 @@ window.HazzardFlashcards = (() => {
         const note = document.createElement('details'), label = document.createElement('summary');
         label.textContent = 'Current practice';
         note.className = 'study-current-practice';
-        note.open = true;
+        note.open = false;
         note.append(label);
         appendAnswerText(note, text, card.answerSource);
         back.append(note);
       }
+      for(const face of [question,back])if(/[א-ת]/.test(face.textContent))HazzardChapterContent.formatHebrewReferences(face);
       window.HazzardChapterContent?.wrapInlineCitations?.(back);
       const source = element('flashcardSource'), sourceChapter = card.readChapter || card.chapter;
       const sourceURL = new URL(location.href);
@@ -308,6 +375,12 @@ window.HazzardFlashcards = (() => {
       element('flashcardReviewAgain').hidden = again === 0;
       element('flashcardDone').textContent=session.ids.length?'Deck complete':session.order==='due'?'No flashcards due today':'No flashcards in this selection';
       element('flashcardRestart').hidden=!session.ids.length;
+      if(daily){
+        element('flashcardDone').textContent=dailyState().done?'Today complete':'Memory hook';
+        element('flashcardTotals').hidden=true;
+        element('flashcardReviewAgain').hidden=true;
+      }
+      element('flashcardRestart').hidden=daily||!session.ids.length;
       if (focus) element('flashcardDone').focus();
     }
     const undoBar = element('flashcardUndo');
@@ -325,7 +398,7 @@ window.HazzardFlashcards = (() => {
     const params = new URL(location.href).searchParams;
     const urlDefault = {
       scope: params.get('scope') || 'all',
-      order: ['all', 'due', 'missed'].includes(params.get('order')) ? params.get('order') : 'all',
+      order: ['all', 'due', 'missed'].includes(params.get('order')) ? params.get('order') : 'due',
       cardId: params.get('card') || null
     };
     const next = requested || history.state?.hazzardFlashcards || urlDefault;
@@ -364,8 +437,15 @@ window.HazzardFlashcards = (() => {
       const inDeck = new Set(deck.map(card => card.id));
       const ranks = questions ? missedRanks(deck, questions) : new Map();
       const gradeRank = id => grades[id]?.grade === 'again' ? 0 : grades[id]?.grade === 'know' ? 2 : 1;
-      const ids = next.ids ? next.ids.filter(id => inDeck.has(id)) : deck
+      let ids = next.ids ? next.ids.filter(id => inDeck.has(id)) : deck
         .sort((a, b) => elective(a.chapter) - elective(b.chapter) || (ranks.get(a.id) || 0) - (ranks.get(b.id) || 0) || gradeRank(a.id) - gradeRank(b.id) || yieldRank(a.chapter) - yieldRank(b.chapter) || (cardOrder.get(a.id) ?? 0) - (cardOrder.get(b.id) ?? 0)).map(card => card.id);
+      if(next.order==='due'&&!dailyRoute())ids=ids.slice(0,10);
+      if(dailyRoute()){
+        const plan=dailyState(),remaining=await dailyCards();
+        if(request!==currentRequest||!isShowing())return;
+        if(!plan.ids){plan.ids=remaining;saveDaily();}
+        ids=next.ids?ids.filter(id=>plan.ids.includes(id)):remaining.filter(id=>lookup.has(id));
+      }
       let position = Math.min(next.position || 0, ids.length);
       if (next.cardId && ids[position] !== next.cardId) {
         const found = ids.indexOf(next.cardId);
@@ -514,7 +594,7 @@ window.HazzardFlashcards = (() => {
   let openView;
   function buttonFor(scope){
     const button=document.createElement('button');button.type='button';button.textContent='Flashcards';
-    button.setAttribute('aria-controls','flashcardView');button.onclick=()=>{requested={scope,order:'all'};openView(button);};
+    button.setAttribute('aria-controls','flashcardView');button.onclick=()=>{requested={scope,order:'due'};openView(button);};
     return button;
   }
   function install(copy,chapter,open,resize,expand){
@@ -541,20 +621,20 @@ window.HazzardFlashcards = (() => {
     pane.dataset.title = 'Flashcards';
     pane.dataset.readerMetadata = 'flashcards';
     pane.id='flashcardView';pane.setAttribute('aria-label','Flashcards');
-    pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div>' +
+    pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">Browse</button><button type="button" data-order="due">Due</button><button type="button" data-order="missed">Missed first</button></div>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
-      '<article id="flashcardArticle" hidden><h2 id="flashcardFront" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
-      '<div id="flashcardBack"></div><div class="flashcard-sources"><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a></div></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
+      '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
+      '<div id="flashcardBack" dir="auto"></div><div class="flashcard-sources"><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a></div></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
       '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div></article>' +
       '<div id="flashcardCompletion" hidden><h2 id="flashcardDone" tabindex="-1">Deck complete</h2><p id="flashcardTotals"></p>' +
       '<div class="flashcard-actions"><button type="button" id="flashcardReviewAgain">Repeat cards marked Again</button><button type="button" id="flashcardRestart">Repeat this deck</button></div></div>' +
-      '<p role="alert" id="flashcardError" hidden></p>';
+      '<section id="dailyMemoryHook" hidden></section><p role="alert" id="flashcardError" hidden></p>';
     document.querySelector('main').append(pane);
     const dueButton=document.getElementById('homeFlashDue');
-    dueButton.onclick=()=>{requested={scope:'all',order:dueButton.dataset.order||'all'};openView(dueButton);};
+    if(dueButton)dueButton.onclick=()=>{requested={scope:'all',order:dueButton.dataset.order||'due'};openView(dueButton);};
     const practiceButton=document.getElementById('practiceFlashDue');
-    if(practiceButton){practiceButton.onclick=()=>{requested={scope:'all',order:practiceButton.dataset.order||'all'};openView(practiceButton);};
+    if(practiceButton){practiceButton.onclick=()=>{requested={scope:'all',order:practiceButton.dataset.order||'due'};openView(practiceButton);};
       const pane=practiceButton.closest('[data-pane]');if(pane)new MutationObserver(()=>{if(!pane.hidden)refreshDue();}).observe(pane,{attributes:true,attributeFilter:['hidden']});}
     if(!document.querySelector('#desk')?.hidden)refreshDue();
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshDue();});
@@ -595,5 +675,5 @@ window.HazzardFlashcards = (() => {
     addEventListener('hazzard-plan-change', () => {refreshDue(); if (isShowing()) render();});
   }
 
-  return {KEY, highlightId, hasHighlight, addHighlight, askKeep, progress, recallBlocks, foldRecall, empty, valid, merge, install, show, refreshDue, getState, restoreState, card: id => isPersonal(id)?Promise.resolve(progress().cards[id]?.passage):loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
+  return {KEY,dailyCards,extrasLabel,buttonFor,highlightId, hasHighlight, addHighlight, askKeep, progress, recallBlocks, foldRecall, empty, valid, merge, install, show, refreshDue, getState, restoreState, card: id => isPersonal(id)?Promise.resolve(progress().cards[id]?.passage):loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
 })();
