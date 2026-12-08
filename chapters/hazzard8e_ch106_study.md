@@ -293,3 +293,23 @@ Near the end of life, ask whether evaluation or treatment can relieve a symptom 
 **15. What warning signs prevent a nonspecific presentation from being treated as routine observation alone?**
 
 <details><summary>Answer</summary>Fever, rigors or chills, unstable vital signs, or new clear-cut delirium warrant prompt evaluation for infectious and noninfectious causes to determine whether the presentation is consistent with UTI. (p1712)</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Bacteriuria, pyuria and fever</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1700: Ham's sets significant pyuria at <strong>10</strong> or more white cells per low-power field, notes that <strong>30%</strong> of asymptomatic older adults have persistent pyuria, and that a urinalysis without pyuria is <strong>99%</strong> predictive of no UTI; Hazzard defines pyuria as 10 or more white cells per high-power field. <span class="hams-cite">(Ham's p. 539)</span></li>
+<li>Only <strong>10%</strong> of fevers in nursing-home residents have a urinary source, so look elsewhere; with a urinary catheter, though, half of febrile patients have bacteraemia with the urine organism. <span class="hams-cite">(Ham's p. 540)</span></li>
+<li>In almost <strong>12,000</strong> hospitalised patients with bacteriuria, those with altered mental status but no signs of infection had bacteraemia in <strong>0.7%</strong>, and even with haemodynamic instability or leukocytosis it stayed at or below <strong>2%</strong>: withholding antibiotics in bacteriuria without systemic or local signs is low risk. <span class="hams-cite">(Ham's p. 540)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Treating urinary infection</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1709: Ham's avoids nitrofurantoin below a creatinine clearance of <strong>40 mL/min</strong> and doses its whole UTI table for clearance of at least <strong>40</strong>; Hazzard keeps nitrofurantoin a good option for simple cystitis down to <strong>30 mL/min</strong>. <span class="hams-cite">(Ham's p. 540)</span></li>
+<li>Ham's UTI table: trimethoprim-sulfamethoxazole DS twice daily for <strong>3 days</strong> in women, unless there was a UTI in the past <strong>3 months</strong> or local sulfa resistance reaches <strong>20%</strong>; fosfomycin <strong>3 g</strong> once and pivmecillinam <strong>400 mg</strong> twice daily for <strong>5 days</strong> are less effective. Pyelonephritis or febrile cystitis in men: ciprofloxacin <strong>500 mg</strong> twice daily or levofloxacin <strong>750 mg</strong> daily for <strong>7 days</strong>, or trimethoprim-sulfamethoxazole DS for <strong>14 days</strong>. <span class="hams-cite">(Ham's p. 541)</span></li>
+<li>Durations in complicated UTI: <strong>3 days</strong> may do after a short-term catheter is removed with no upper-tract symptoms; <strong>5–7 days</strong> with a prompt response; <strong>10 to 14 days</strong> when slow. Acute bacterial prostatitis needs <strong>2–4 weeks</strong> by mouth once IV treatment ends, about <strong>4 weeks</strong> for relapse, with quinolones, trimethoprim-sulfamethoxazole or fosfomycin, which reach the prostate. <span class="hams-cite">(Ham's p. 541)</span></li>
+<li>Nursing-home resident with bacteriuria and only brief mental-status changes short of delirium: try IV fluids, or start empiric antibiotics and stop them at <strong>72 hours</strong> if the culture is negative, there is no improvement or another diagnosis appears; with a chronic catheter, treat empirically only for fever or instability without another focus. A trial of this approach cut antibiotic use without worse outcomes. <span class="hams-cite">(Ham's p. 541)</span></li>
+<li>For empiric choices, lean on the facility antibiogram or any urine culture taken in the last <strong>6–14 months</strong>, since a relapse usually (two-thirds) brings back the same organism and resistance. Recurrence with one organism calls for ultrasound or CT for obstruction or abscess; routine catheter changes or antimicrobial irrigation do not prevent infection. <span class="hams-cite">(Ham's p. 541)</span></li>
+</ul>
+</div>

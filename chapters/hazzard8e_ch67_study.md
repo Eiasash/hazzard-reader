@@ -210,3 +210,49 @@ These three official questions cite Hazzard 7e pages whose content is now in the
 - [December 2021 Q47 · palliative treatment of breathlessness](?chapter=bank&q=mcq-07d5f0df11465a7265260599)
 - [December 2021 Q46 · palliative care in advanced heart failure](?chapter=bank&q=mcq-436c68e83cfd3b4ab7732abc)
 - [June 2022 Q76 · oxygen and ventilation for end-of-life dyspnea](?chapter=bank&q=mcq-d0c122ff80001a3a8a9c3490)
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Serious illness conversations</strong></p>
+<ul>
+<li>The <strong>Serious Illness Conversation Guide</strong> (Ariadne Labs) runs in five steps: <strong>Set up, Assess, Share, Explore, Close</strong>. Prognosis is shared in one of three frames: <em>uncertainty</em> (things could worsen suddenly), <em>time</em> (a range such as weeks to months) or <em>function</em> (the patient may now be as strong as they will get). <span class="hams-cite">(Ham's p. 126–127)</span></li>
+<li>Recommended times to explore a seriously ill patient's values and goals: <strong>at diagnosis</strong>, after major hospitalizations or significant complications, at the <strong>onset of long-term residential care</strong>, and <strong>every 5 years</strong>. <span class="hams-cite">(Ham's p. 126)</span></li>
+<li>After eliciting values, do not skip the <strong>recommendation</strong>: summarize the patient's priorities and explicitly align them with the proposed plan. A nurse or social worker can elicit understanding and information preferences, then team up with the clinician who delivers the prognosis. <span class="hams-cite">(Ham's p. 126)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Advance directives and the healthcare agent</strong></p>
+<ul>
+<li>A good healthcare agent (DPOA-HC) knows what gives the patient's life meaning and what conditions the patient would find <strong>intolerable (worse than death)</strong>, can <strong>separate their own preferences from the patient's</strong>, can be contacted quickly and can attend visits. <span class="hams-cite">(Ham's p. 126)</span></li>
+<li>Rules for the DPOA-HC: while the patient still has capacity, the agent has <strong>no more authority than anyone else</strong>; if two agents are named, <strong>both must agree</strong> unless specified otherwise; a clinician formally <strong>"activates"</strong> the agent when capacity is lost (and can "deactivate" after a transient impairment); when family disagree or time is short, the agent has the <strong>final say</strong>. <span class="hams-cite">(Ham's p. 128)</span></li>
+<li>Values change with age (a person in their <strong>60s</strong> may accept in their <strong>80s</strong> the loss of driving or living alone), so value statements should be revisited about every <strong>4 to 5 years</strong>, or at a major change in condition or function. <span class="hams-cite">(Ham's p. 128)</span></li>
+<li>POLST/MOLST forms state the overall goal of treatment as <strong>aggressive, limited or comfort-focused</strong>, then give specific orders on <strong>CPR, hospitalization, antibiotics, hydration and nutrition</strong>. <span class="hams-cite">(Ham's p. 128)</span></li>
+<li>Differs from Hazzard p. 1052: Ham's applies the surprise question over <strong>2 years</strong> (would the clinician be surprised by death within that time?) to choose patients for a POLST; Hazzard applies it over <strong>the next year</strong> to prompt goals-of-care talks. <span class="hams-cite">(Ham's p. 128)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Capacity, competency and guardianship</strong></p>
+<ul>
+<li><strong>Competency</strong> is a legal determination made by a court; a <strong>guardian</strong> is appointed by formal petition and hearing and can hold authority over finances, residence, property and healthcare. <strong>Capacity</strong> is a clinical judgment by healthcare providers, specific to one decision at one time. <span class="hams-cite">(Ham's p. 128)</span></li>
+<li>Capacity is decision- and time-specific: a patient with early dementia may consent to an x-ray but not to major surgery or CPR; a delirious patient can <strong>regain</strong> capacity. Refer to psychiatry when the determination is controversial or unclear. <span class="hams-cite">(Ham's p. 128)</span></li>
+<li>Capacity for a specific decision requires <strong>all</strong> of: explaining the condition and its risks; the risks and benefits of <strong>accepting</strong> the intervention; the risks and benefits of <strong>declining</strong> it; and making the <strong>same decision consistently over time</strong>. <span class="hams-cite">(Ham's p. 128)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Breaking bad news</strong></p>
+<ul>
+<li>Buckman-based sequence: <strong>plan the meeting</strong> (who attends, privacy, no interruptions, tissues, everyone seated) → <strong>explore what the patient already knows</strong> → <strong>establish what they want to know</strong> (and who should receive information) → <strong>give the news</strong> → <strong>pause and respond to emotion</strong> → <strong>make a plan</strong>. <span class="hams-cite">(Ham's p. 131–132)</span></li>
+<li>Prepare the patient with a short warning that the news is bad, give the main message plainly first (for example, that the cancer can no longer be cured), and state results definitely: say the biopsy <em>shows</em> cancer, not that it suggests it. Never tell the patient nothing more can be done. <span class="hams-cite">(Ham's p. 131)</span></li>
+<li>After the news, <strong>pause</strong>; moving straight to an action plan is strongly discouraged. The <strong>NURSE</strong> skills for responding to emotion: <strong>N</strong>aming, <strong>U</strong>nderstanding, <strong>R</strong>especting, <strong>S</strong>upporting, <strong>E</strong>xploring. <span class="hams-cite">(Ham's p. 131–132)</span></li>
+<li>When making the plan, recommend <strong>one or two key next steps</strong> rather than a vague or complex multistage plan, and book a <strong>follow-up visit</strong> soon; open it by briefly repeating the news. <span class="hams-cite">(Ham's p. 132)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prognosis</strong></p>
+<ul>
+<li>How fast function has been falling so far is the best guide to how fast it will fall next. Formal tools: Palliative Performance Index, <strong>Karnofsky Performance Scale</strong>, Palliative Prognostic Index, ePrognosis and <strong>GO-FAR</strong> (likely outcome of attempted resuscitation). <span class="hams-cite">(Ham's p. 132)</span></li>
+<li>Fit the prognostic frame to the illness: <strong>best case / worst case / most likely</strong> for acute illness such as stroke; the risk of a sudden severe turn for exacerbating disease (COPD, heart failure); "this may be the strongest you will be" for slow decline (frailty, dementia). Frame outcomes with hope, worry and wish statements. <span class="hams-cite">(Ham's p. 132)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Requests for hastened death</strong></p>
+<ul>
+<li>First response to a request for hastened death: <strong>Empathize</strong>; <strong>Explore</strong> (for how long they have thought about it, whether there is a concrete plan); <strong>Align</strong> (promise support whatever happens). An empathic reply is often all the patient wanted. <span class="hams-cite">(Ham's p. 132–133)</span></li>
+<li>Features suggesting the request comes from <strong>mental illness/suicidality</strong>: marked active psychiatric illness, inconsistency with previously known values, an <strong>impulsive or violent plan</strong>, no consideration of the impact on family, lack of family support, cognitive impairment, and a reasonable chance of clinical improvement. These call for an immediate psychiatric response (safety plan, possible hospitalization). <span class="hams-cite">(Ham's p. 133)</span></li>
+<li>Then: treat <strong>reversible causes</strong> (an uncontrolled symptom, the belief of being a burden, misunderstanding of prognosis or costs); <strong>slow it down</strong> and confirm the wish persists over time, at a later meeting with family; support family; refer to hospice/palliative care; and repeat that the patient can <strong>change plans at any time</strong>. <span class="hams-cite">(Ham's p. 133–134)</span></li>
+<li>Definitions: <strong>euthanasia</strong> = intentional killing at the person's voluntary, competent request, typically by giving drugs; <strong>physician-assisted death</strong> = the physician provides medication that the terminally ill patient <strong>self-administers</strong> (US laws usually require a prognosis under <strong>6 months</strong>); <strong>VSED</strong> = voluntary stopping of eating and drinking by a capacitated person to hasten death. <span class="hams-cite">(Ham's p. 133)</span></li>
+<li><strong>Palliative sedation</strong>: sedating drugs lower a dying patient's consciousness, if needed until death, to relieve otherwise intractable suffering; the <strong>aim is relief, not shortening life</strong>. <span class="hams-cite">(Ham's p. 133)</span></li>
+</ul>
+</div>
