@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v538",
+      "version": "v539",
       "date": "2026-12-08",
       "changes": [
         "Study pages (v2), full Cram panels, and practice explanations: Age-Friendly Care, Geriatrics Around the World, The Patient Perspective, Surgical Quality and Outcomes, and Managing the Care of Patients with Multiple Chronic Conditions"
+      ]
+    },
+    {
+      "version": "v538",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages and Quick revision rewritten into one fluid teaching flow: Biology of Aging and Longevity; Kidney Diseases; Hip Fractures; Perioperative Care: Evaluation and Management; Osteoporosis; Sleep Disorders"
       ]
     },
     {
