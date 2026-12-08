@@ -22,7 +22,8 @@ window.HazzardCram = (() => {
   function lawCards() {
     return lawPromise ||= Promise.all([
       json('data/law-cards.json'),
-      json('data/law-card-layout.json').catch(() => ({}))
+      json('data/law-card-layout.json').catch(() => ({})),
+      window.HazzardLoadScript?.('js/law-cards.js').catch(() => {})
     ]).then(([data, layout]) => ({
       cards: data.cards.filter(c => !c.companionOf && c.id !== 'ima-harrison-22e' && !/^not read/i.test(c.coverage || '') && !c.id.startsWith('ima-harrison-') && !c.articleItem && c.bullets?.some(t => String(t).trim())),
       layout: layout || {}
@@ -142,14 +143,19 @@ window.HazzardCram = (() => {
       }
     }
     host.replaceChildren(frag);
+    const targets = [...host.querySelectorAll(':scope > .cram-numbers, section.memory-aid')];
+    const roots = targets.length ? targets : [host];
     const decorate = () => {
       if (host.dataset.cramDecorated === '1') return;
       host.dataset.cramDecorated = '1';
-      window.HazzardStudyPage?.linkifyCitations?.(host, chapter, {allowCram: true});
-      window.HazzardChapterContent?.wrapInlineCitations?.(host);
-      window.HazzardStudyPage?.decorateAbbreviations?.(host, chapter, {allowMetadata: true});
+      for (const el of roots) {
+        window.HazzardStudyPage?.linkifyCitations?.(el, chapter, {allowCram: true});
+        window.HazzardChapterContent?.wrapInlineCitations?.(el);
+        window.HazzardStudyPage?.decorateAbbreviations?.(el, chapter, {allowMetadata: true});
+      }
     };
     const outerPanel = onStudyPage ? host.closest('details.study-cram') : null;
+    if (outerPanel) outerPanel._ensureCramDecorated = decorate;
     if (outerPanel && !outerPanel.open) {
       delete host.dataset.cramDecorated;
       outerPanel.addEventListener('toggle', () => { if (outerPanel.open) decorate(); });
