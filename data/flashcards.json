@@ -12124,7 +12124,7 @@
     "id": "ch108-study-recall-7",
     "chapter": "108",
     "front": "How does the high-dose influenza vaccine (HD-IIV4) differ from standard-dose quadrivalent inactivated vaccine (SD-IIV4), and what were the results of the nursing-home prophylaxis trial comparing zanamivir with rimantadine?",
-    "back": "HD-IIV4 contains four times the antigen dose per component and generates higher antibody levels and greater clinical effectiveness in older adults. In the nursing-home randomized trial, influenza risk was 3% with zanamivir chemoprophylaxis compared with 8% with rimantadine (p = 0.038) (p1735).",
+    "back": "HD-IIV4 contains four times the antigen dose per component and generates higher antibody levels and greater clinical effectiveness in older adults (current US high-dose vaccine is trivalent, HD-IIV3; CDC, 2026–27). In the nursing-home randomized trial, influenza risk was 3% with zanamivir chemoprophylaxis compared with 8% with rimantadine (p = 0.038) (p1735).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-7"
@@ -12216,7 +12216,7 @@
     "id": "ch108-study-recall-15",
     "chapter": "108",
     "front": "What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?",
-    "back": "The Clinical Frailty Scale was a better predictor of 7-day mortality in hospitalized SARS-CoV-2 patients than age or comorbidity alone. As of November 2020, the postacute and long-term care sector accounted for more than 25% of deaths despite only about 2% of total confirmed cases (p1739).",
+    "back": "Frailty on the Clinical Frailty Scale was associated with 7-day mortality in adults hospitalized with SARS-CoV-2 and was a better predictor of disease outcome than age or comorbidity alone (in one study). As of November 2020, the postacute and long-term care sector accounted for more than 25% of deaths despite only about 2% of total confirmed cases (p1739).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-15"
@@ -13454,7 +13454,7 @@
     "id": "ch82-study-recall-12",
     "chapter": "82",
     "front": "What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?",
-    "back": "Calcium stabilizes the myocardial membrane without lowering potassium. Insulin, beta-agonists, and bicarbonate in metabolic acidosis shift potassium into cells; loop-diuretic-driven excretion, exchange resins, and dialysis remove it (p1271).",
+    "back": "Calcium stabilizes the myocardial membrane without lowering potassium. Insulin, beta-agonists, and bicarbonate in metabolic acidosis shift potassium into cells; loop-diuretic-driven excretion, exchange resins, and dialysis remove it (p1271). Current practice: IV bicarbonate has no role in acute treatment, and patiromer or sodium zirconium cyclosilicate is preferred over sodium polystyrene sulfonate (Harrison 22e, p. 361).",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-12"
@@ -13922,14 +13922,14 @@
     "id": "ch106-study-recall-11",
     "chapter": "106",
     "front": "Which important TMP/SMX interactions should be recognized?",
-    "back": "Warfarin, with increased INR, and sulfonylureas, with increased hypoglycemia risk. (p1709)",
+    "back": "Warfarin, with increased INR (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p1711), and sulfonylureas, with increased hypoglycemia risk. (p1709) Current practice (not the book): avoid the warfarin combination when possible, and expect hyperkalemia with ACE inhibitors, ARBs or ARNIs when creatinine clearance is reduced (AGS Beers Criteria, 2023).",
     "questionIds": [],
     "recallKeys": [
       "106s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1709",
-    "page": 1709
+    "anchor": "p1711",
+    "page": 1711
   },
   {
     "id": "ch106-study-recall-12",
@@ -17883,6 +17883,163 @@
     "fromRecall": true,
     "anchor": "p545",
     "page": 545
+  },
+  {
+    "id": "ch26-study-recall-1",
+    "chapter": "26",
+    "front": "Which four elements must a plaintiff prove in a professional negligence (malpractice) claim, and to what standard of proof?",
+    "back": "Duty, breach of that duty, damage or injury, and a causal link between the breach and the injury, each proved by a preponderance of the evidence (more likely than not) (p362).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p362",
+    "page": 362
+  },
+  {
+    "id": "ch26-study-recall-2",
+    "chapter": "26",
+    "front": "To what degree of certainty must causation be shown in a malpractice claim, and what can break the chain of causation?",
+    "back": "The plaintiff must persuade the jury to a reasonable (not absolute) degree of medical certainty. Besides showing \"but for\" causation, there must be no intervening, superseding (not reasonably foreseeable) force, such as the patient's own suicide in the chapter's example (p363).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p363",
+    "page": 363
+  },
+  {
+    "id": "ch26-study-recall-3",
+    "chapter": "26",
+    "front": "May a clinician deviate from a relevant clinical practice guideline (CPG) for a particular patient?",
+    "back": "Deviations from relevant CPGs may be permissible for particular patients, but the clinician should document the justification for the deviation; courts increasingly admit validated guidelines as evidence for either side (p364).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p364",
+    "page": 364
+  },
+  {
+    "id": "ch26-study-recall-4",
+    "chapter": "26",
+    "front": "Which three elements must be present for a patient's medical decision to be legally valid?",
+    "back": "The decision must be voluntary, informed, and made by a competent, capable decision maker (p364).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p364",
+    "page": 364
+  },
+  {
+    "id": "ch26-study-recall-5",
+    "chapter": "26",
+    "front": "What are the two competing standards for how much information must be disclosed for informed consent?",
+    "back": "The reasonable professional (medical custom) standard requires what a reasonable, prudent professional would disclose; the materiality (patient orientation) standard requires information that might make a difference to the decision of a reasonable patient; in the US the states are approximately evenly split (p364–365).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p364",
+    "page": 364
+  },
+  {
+    "id": "ch26-study-recall-6",
+    "chapter": "26",
+    "front": "Is spoken express consent legally adequate, and when should a separate signed form be considered?",
+    "back": "In the US, with a small number of statutory exceptions, spoken express consent is legally adequate if given voluntarily, competently and with sufficient information. For particularly intrusive or risky interventions, consider a separate signed form in addition to a progress note (p365). Israeli law requires written consent for the treatments listed in the First Schedule of the Patient's Rights Law (see the Israeli consent section).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p365",
+    "page": 365
+  },
+  {
+    "id": "ch26-study-recall-7",
+    "chapter": "26",
+    "front": "What five questions make up the functional assessment of decisional capacity?",
+    "back": "Can the person communicate a decision; give reasons for it; are the reasons logical and factually accurate; do they appreciate that the risks and benefits apply to them; and do they comprehend the practical implications. Capacity is judged on a decision-specific basis and may fluctuate (p365).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p365",
+    "page": 365
+  },
+  {
+    "id": "ch26-study-recall-8",
+    "chapter": "26",
+    "front": "What is the modern standard for surrogate decision-making, and what did it replace?",
+    "back": "The modern approach is substituted judgment whenever realistically feasible: the surrogate makes the decision the patient would make from the patient's own preferences and values, replacing the older best interests standard (p366).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p366",
+    "page": 366
+  },
+  {
+    "id": "ch26-study-recall-9",
+    "chapter": "26",
+    "front": "When family members irreconcilably disagree about an incapacitated patient's care, what should be tried before starting court guardianship?",
+    "back": "Guardianship should not be started unless and until less formal approaches, such as mediation or consultation with an institutional ethics committee or ethics consultation service, have been exhausted (p366).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p366",
+    "page": 366
+  },
+  {
+    "id": "ch26-study-recall-10",
+    "chapter": "26",
+    "front": "In which driving or firearm situation may the duty of confidentiality be outweighed by danger to others?",
+    "back": "Confidentiality may be outweighed when a patient with serious sensory or cognitive impairments insists on continuing to drive, or keeps loaded firearms at home (p367).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p367",
+    "page": 367
+  },
+  {
+    "id": "ch26-study-recall-11",
+    "chapter": "26",
+    "front": "In the US, how does an immediate durable power of attorney for health care differ from a springing one?",
+    "back": "An immediate power takes effect as soon as the agent is named; in a springing power, authority transfers to the agent only on a specified future event, such as a declaration of incapacity by a designated number of examining physicians, and the patient should be told so he can protest (p366).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p366",
+    "page": 366
+  },
+  {
+    "id": "ch26-study-recall-12",
+    "chapter": "26",
+    "front": "Is capacity the same as competence, and does a low cognitive screening score settle capacity?",
+    "back": "No. Capacity is a clinical, decision-specific judgment; competence is a legal finding made by a court (p152). Standard cognitive tests correlate poorly with the capacity to consent to a specific intervention (Harrison 22e, p3877).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p152",
+    "page": 152,
+    "readChapter": "10"
   },
   {
     "id": "ch28-study-1",
