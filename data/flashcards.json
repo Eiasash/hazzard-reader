@@ -9687,7 +9687,7 @@
     "id": "ch44-study-recall-1",
     "chapter": "44",
     "front": "What AHI value alone is diagnostic of SDB, and what value defines severe disease?",
-    "back": "AHI greater than 15/hour, or greater than 5/hour with significant symptoms or related comorbidities. An AHI greater than 30/hour generally indicates severe SDB (p645).",
+    "back": "AHI greater than 15/hour, or greater than 5/hour with significant symptoms or related comorbidities. An AHI greater than 30/hour generally indicates severe SDB (p645). Current practice (not the book): OSA is diagnosed at 15 or more/hour, or 5 or more/hour with symptoms or comorbidities; severe OSA is 30 or more/hour (Harrison 22e, pp2277, 2280).",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-1"
@@ -12641,7 +12641,7 @@
     "id": "ch49-study-recall-14",
     "chapter": "49",
     "front": "What limits the conclusions about HMB, leucine, and vitamin D?",
-    "back": "HMB and leucine usually appeared within complete supplements, so their isolated effects and optimal candidates remain uncertain. Vitamin D has not improved function in sarcopenic patients overall, though severe deficiency may be a responsive setting (p737).",
+    "back": "HMB and leucine usually appeared within complete supplements, so their isolated effects and optimal candidates remain uncertain. Vitamin D has not been shown to improve muscle function in sarcopenic patients, though severe deficiency may be a responsive setting (p737).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-14"
@@ -12654,7 +12654,7 @@
     "id": "ch49-study-recall-15",
     "chapter": "49",
     "front": "Which functional changes are clinically relevant when assessing treatment?",
-    "back": "A gait-speed improvement of more than 0.1 m/s or an SPPB improvement of more than 1 point. Mass gain alone is insufficient; mobility, daily activities, falls, fatigue, and quality of life matter to patients (p738).",
+    "back": "A gait-speed improvement of 0.1 m/s or more or an SPPB improvement of 1 point or more (substantial change; p738, Table 50-2). Mass gain alone is insufficient; mobility, daily activities, falls, fatigue, and quality of life matter to patients (p738).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-15"
