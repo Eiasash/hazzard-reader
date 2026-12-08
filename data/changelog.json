@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v543",
+      "version": "v544",
       "date": "2026-12-08",
       "changes": [
         "Study and Quick revision flow rewrite with 15-item recall drills: Pressure Injuries, Rehabilitation, Major Depression, Incontinence, Pain Management"
+      ]
+    },
+    {
+      "version": "v543",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages (v2 format), Key numbers, and Cram panels: Thyroid Diseases, Valvular Heart Disease, Constipation, Cardiac Arrhythmias, and Osteoarthritis"
       ]
     },
     {

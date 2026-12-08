@@ -337,7 +337,6 @@ window.HazzardStudyPage = (() => {
     "50s":[["#mobility-assessment-in-older-adults-james-et-al-nejm-2021-not-from-hazzard","#working-backward-from-an-abnormal-task","#what-the-footprints-and-joint-movements-reveal"]],
     "66s":[["#persistent-worry-in-a-resident-with-mild-dementia","#sorting-new-psychosis-by-its-time-course","#sorting-the-sleep-complaint-before-prescribing"],["#sorting-new-psychosis-by-its-time-course","#who-appears-in-the-epidemiologic-figures","#psychotic-syndromes-and-diagnostic-error"]],
     "74s":[["#from-silent-plaque-to-acute-coronary-syndrome","#revascularization-frailty-and-recovery","#stable-chest-pressure-and-the-choice-of-test"]],
-    "75s":[["#other-valve-decisions","#summary","#anticoagulation-and-endocarditis-prophylaxis"]],
     "78s":[["#bilateral-gaiter-pigmentation-and-venous-duplex","#lipid-lowering-in-later-life","#summary"],["#lipid-lowering-in-later-life","#abdominal-aortic-aneurysm","#carotid-stenosis-after-a-tia-or-an-incidental-bruit"]],
     "79s":[["#choosing-initial-treatment-at-135-85-or-165-90","#when-a-high-diastolic-pressure-changes-the-workup","#choosing-a-drug-when-another-condition-matters"],["#measurement-physiology-and-follow-up","#summary","#when-a-high-diastolic-pressure-changes-the-workup"]],
     "80s":[["#elastin-airway-clearance-and-immune-defense","#recognizing-and-treating-idiopathic-pulmonary-fibrosis","#airflow-trapped-air-and-gas-transfer"]],
@@ -347,7 +346,6 @@ window.HazzardStudyPage = (() => {
     "89s":[["#treatment-toxicities-that-distinguish-the-drugs","#who-is-at-risk-and-who-benefits-from-screening","#survivorship-prevention-and-access"]],
     "91s":[["#matching-treatment-to-what-the-patient-can-tolerate","#estimate-the-benefit-of-screening-before-investigating-the-finding","#local-treatment-and-consolidation-in-nsclc"],["#estimate-the-benefit-of-screening-before-investigating-the-finding","#symptoms-suggest-a-location-or-mechanism-not-a-histologic-diagnosis","#separating-screening-evidence-from-staging"]],
     "94s":[["#anemia-after-a-hip-fracture","#from-the-first-blood-count-to-a-cause","#renal-anemia-and-inflammation"],["#why-the-aging-marrow-matters","#summary","#anemia-after-a-hip-fracture"]],
-    "98s":[["#drugs-and-factors-altering-levothyroxine-absorption-and-metabolism","#israeli-context","#thyroid-nodules-and-the-decision-to-aspirate"]],
     "107s":[["#a-painful-facial-eruption-or-visual-change","#two-reasons-an-older-adult-may-first-come-to-hiv-care","#who-develops-zoster-and-why-the-site-of-pain-matters"]]
   };
   function topicBlock(copy,key){
