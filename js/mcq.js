@@ -1835,12 +1835,17 @@ window.HazzardMCQ = (() => {
     }
     function selection(name,value,choices,label){return '<label>'+label+'<select data-select="'+name+'">'+choices.map(([v,text])=>'<option value="'+escape(v)+'" '+(String(v)===value?'selected':'')+'>'+escape(text)+'</option>').join('')+'</select></label>';}
     let sessionTopics=null;
+    // Imported pack topics sit outside the built-in categories: one group of their own, only on a device with a pack.
+    function privateTopicGroup(option){
+      const extra=window.HazzardPrivateBank?.extraTopicChoices?.()||[];
+      return extra.length?'<details data-topic-category="private-packs"><summary>Private packs</summary>'+extra.map(([id,name])=>option(id,name)).join('')+'</details>':'';
+    }
     function topicFilter(value,choices){
       const selected=sessionTopics||topicChoicesOf(value),byId=new Map(choices);
       byId.set('law','Israeli law & ethics');byId.set('articles','Required articles');
       const option=(v,text,category=false)=>'<label><input type="checkbox" data-select="'+(category?'topic-category':'topic')+'" value="'+escape(v)+'" '+((category?HazzardTopicCategories.find(c=>c.id===v).topics.every(t=>selected.includes(t)):v==='all'?!selected.length:selected.includes(v))?'checked':'')+'><span>'+escape(text)+'</span></label>';
       const labels=selected.map(t=>byId.get(t)||t),summary=labels.length>2?labels.length+' topics':labels.join(', ')||'All topics';
-      return '<div class="mcq-multi"><span>Topic</span><details data-multi="topic"><summary aria-label="Topic: '+escape(summary)+'">'+escape(summary)+'</summary><div class="mcq-multi-options" role="group" aria-label="Topic">'+option('all','All topics')+HazzardTopicCategories.map(c=>'<details data-topic-category="'+c.id+'"><summary>'+escape(c.name)+'</summary>'+option(c.id,'All in '+c.name,true)+c.topics.map(t=>option(t,byId.get(t)||topics[t])).join('')+'</details>').join('')+'</div></details></div>';
+      return '<div class="mcq-multi"><span>Topic</span><details data-multi="topic"><summary aria-label="Topic: '+escape(summary)+'">'+escape(summary)+'</summary><div class="mcq-multi-options" role="group" aria-label="Topic">'+option('all','All topics')+HazzardTopicCategories.map(c=>'<details data-topic-category="'+c.id+'"><summary>'+escape(c.name)+'</summary>'+option(c.id,'All in '+c.name,true)+c.topics.map(t=>option(t,byId.get(t)||topics[t])).join('')+'</details>').join('')+privateTopicGroup(option)+'</div></details></div>';
     }
     function topicMatches(q){const chosen=sessionTopics||topicChoicesOf(topic);return !chosen.length||chosen.some(t=>t==='law'?lawIds.has(q.id):t==='articles'?articleIds.has(q.id):membership(q).includes(Number(t))&&!flagged(q,'topic:'+t));}
     function multiSelection(name,value,choices,label){

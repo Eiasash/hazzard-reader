@@ -123,9 +123,22 @@ window.HazzardPrivateBank = (() => {
   }
 
   // ---- Questions for the bank ---------------------------------------------------------------------------
-  // Topic of an item: the bank topic the pack maps it to (or "Harrison: <pack topic>"); names the bank does not
-  // have are appended after the bank's own list, on this device only.
-  let bankTopics = null, extraTopics = [];
+  // Topic of an item: the bank topic the pack maps it to (or "Harrison: <pack topic>"). A name the bank does not have
+  // gets an id from the name itself (300-999, clear of the bank's own 0-56), so importing or removing another pack
+  // never moves it and a saved topic keeps pointing at the same subject on any device. Two names hashing to one
+  // slot take the next free slot in name order.
+  let bankTopics = null, extraTopics = new Map();
+  function extraTopicIds(names) {
+    const ids = new Map(), taken = new Set();
+    for (const name of [...names].sort()) {
+      let h = 0x811c9dc5;
+      for (let i = 0; i < name.length; i++) h = Math.imul(h ^ name.charCodeAt(i), 0x01000193);
+      let id = 300 + (h >>> 0) % 700;
+      while (taken.has(id)) id = id === 999 ? 300 : id + 1;
+      taken.add(id); ids.set(name, id);
+    }
+    return ids;
+  }
   const bankTopicList = () => bankTopics ||= fetch('data/mcq/topics.json').then(r => r.json()).catch(() => []);
   const topicName = rec => rec.bankTopic || 'Harrison: ' + (rec.topic || 'Other');
   // Bank id of an imported question: its pack and its own id together (two packs' "q1" stay apart), in the one
@@ -140,8 +153,8 @@ window.HazzardPrivateBank = (() => {
     const data = await load();
     if (!data.questions.length) return [];
     const list = await bankTopicList();
-    extraTopics = [...new Set(data.questions.map(topicName).filter(name => !list.includes(name)))].sort();
-    const indexOf = name => list.includes(name) ? list.indexOf(name) : list.length + extraTopics.indexOf(name);
+    extraTopics = extraTopicIds(new Set(data.questions.map(topicName).filter(name => !list.includes(name))));
+    const indexOf = name => list.includes(name) ? list.indexOf(name) : extraTopics.get(name);
     const strip = value => String(value ?? '').replace(/\s*\n\s*/g, ' ');
     const items = data.questions.map(rec => {
       const topic = indexOf(topicName(rec)), wrap = value => MARK + rec.pack + MARK + strip(value);
@@ -154,13 +167,17 @@ window.HazzardPrivateBank = (() => {
     watchImages();
     return items;
   }
-  // mcq.js topic list: the bank's own topics, then this device's extra pack topics (none without a pack).
+  // mcq.js topic list: the bank's own topics, with this device's extra pack topics at their own ids (none without a pack).
   async function topics(list) {
     const data = await load();
     if (!data.questions.length) return list;
     await questions();
-    return [...list, ...extraTopics];
+    const out = list.slice();
+    for (const [name, id] of extraTopics) out[id] = name;
+    return out;
   }
+  // Ids of the extra pack topics, for the bank's Topic filter (built-in topics are listed by category).
+  const extraTopicChoices = () => [...extraTopics].map(([name, id]) => [String(id), name]);
 
   // ---- Notes in the Summary -----------------------------------------------------------------------------
   async function decorateStudy(copy, chapter) {
@@ -217,5 +234,5 @@ window.HazzardPrivateBank = (() => {
     const data = await load();
     return {questions: data.questions.length, noteChapters: new Set(data.notes.map(n => n.hazzardChapter)).size, packs: data.packs.length};
   }
-  return {MARK, html, plain, questions, topics, decorateStudy, summary};
+  return {MARK, html, plain, questions, topics, extraTopicChoices, decorateStudy, summary};
 })();
