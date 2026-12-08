@@ -1224,7 +1224,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/72s.json",
-      "textLayout": "data/chapter-layout/72s.json"
+      "textLayout": "data/chapter-layout/72s.json",
+      "drillCount": 8
     },
     {
       "number": "79",

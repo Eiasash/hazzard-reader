@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v516",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Israeli law, Hematologic Malignancies, Cancer and Aging, and Ethical Issues"
+      ]
+    },
+    {
       "version": "v515",
       "date": "2026-12-08",
       "changes": [
