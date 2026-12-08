@@ -23808,14 +23808,14 @@
     "87s": [
       {
         "title": "Definitions: Rome IV and Rome V criteria, clinical constipation, IBS-C overlap and the Bristol scale",
-        "mnemonic": "Rome IV/V: 2 or more of 6 features (each in more than 25% of defecations, or fewer than 3 spontaneous bowel movements a week), last 3 months, onset at least 6 months before; Table 87-1 prints 2 or fewer a week and 12 weeks in 12 months (the Rome II window); clinical constipation = rectal stool on examination or colonic loading on film",
+        "mnemonic": "Rome IV/V: 2 or more of 6 features (5 symptoms each in more than 25% of defecations, plus fewer than 3 spontaneous bowel movements a week as the sixth; low frequency alone is not enough), last 3 months, onset at least 6 months before; Table 87-1 prints 2 or fewer a week and 12 weeks in 12 months (the Rome II window); clinical constipation = rectal stool on examination or colonic loading on film",
         "page": "1353–1354, 1363",
         "groups": [
           {
             "title": "Symptom-based definition (p1354)",
             "items": [
               "Constipation is a syndrome of difficult or infrequent passage of stool, hard stool, or a feeling of incomplete evacuation; many constipated people have a normal stool frequency but strain or pass hard stools, so frequency alone does not define it (p1354; Harrison 22e, p312).",
-              "Rome IV functional constipation (2016): two or more of straining, lumpy or hard stools (Bristol types 1 to 2), a sensation of incomplete evacuation, a sensation of anorectal obstruction or blockage, and manual maneuvers to facilitate defecation, each in more than one-fourth (25%) of defecations, or fewer than three spontaneous bowel movements per week; loose stools are rarely present without laxatives, and the criteria for irritable bowel syndrome (IBS) are not met (mild pain or bloating may be present but is not predominant); the criteria are fulfilled for the last 3 months with symptom onset at least 6 months before diagnosis (current criteria: Simren 2017; Rome Foundation, Rome V).",
+              "Rome IV functional constipation (2016): two or more of straining, lumpy or hard stools (Bristol types 1 to 2), a sensation of incomplete evacuation, a sensation of anorectal obstruction or blockage, and manual maneuvers to facilitate defecation, each in more than one-fourth (25%) of defecations, and fewer than three spontaneous bowel movements per week (any two of these six; low frequency alone is not enough); loose stools are rarely present without laxatives, and the criteria for irritable bowel syndrome (IBS) are not met (mild pain or bloating may be present but is not predominant); the criteria are fulfilled for the last 3 months with symptom onset at least 6 months before diagnosis (current criteria: Simren 2017; Rome Foundation, Rome V).",
               "Table 87-1, headed 'Rome IV Criteria', prints the six features 'on more than 25% of occasions for at least 12 wk in the last 12 mo' with 'two or less bowel movements per week' as the frequency item; the 12-weeks-in-12-months window is the Rome II window, and Rome IV counts spontaneous bowel movements, fewer than three a week (p1354).",
               "Current practice: Rome V (2026) keeps the Rome IV items and time window and renames the adult disorder 'chronic constipation' (Rome Foundation, Rome V, category C2)."
             ]
@@ -23830,7 +23830,7 @@
             ]
           }
         ],
-        "note": "Teach the current Rome IV/V wording (fewer than three spontaneous bowel movements a week; more than 25% of defecations; last 3 months with onset at least 6 months earlier); Table 87-1's 'two or less' and '12 wk in the last 12 mo' are the book's version (p1354).",
+        "note": "Teach the current Rome IV/V wording (two or more of six features: five symptoms each in more than 25% of defecations, and fewer than three spontaneous bowel movements a week; last 3 months with onset at least 6 months earlier); Table 87-1's 'two or less' and '12 wk in the last 12 mo' are the book's version (p1354).",
         "source": "Hazzard 8e, Table 87-1 and Figure 87-1, p1353–1354, 1363; Rome Foundation, Rome V; Simren 2017 (Rome IV)",
         "revisionGroup": "Definitions and Epidemiology"
       },
