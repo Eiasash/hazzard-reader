@@ -83200,7 +83200,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Initial nonsevere C. difficile infection calls for an agent active in the colonic lumen. **Oral fidaxomicin or oral vancomycin** treats her stable first episode.\n\n**A. IV vancomycin.** The intravenous route does not deliver effective treatment to the colonic lumen in this infection.\n**B. Prefer metronidazole.** Higher failure or recurrence concerns make it a less attractive first choice in older patients.\n**C. Oral fidaxomicin or vancomycin.** Both reach the site of colitis and are appropriate oral options.\n**D. Continue the precipitating antibiotic.** Discontinue it when feasible because continued exposure can perpetuate disruption of protective gut flora.\n\nCurrent practice (not the book): For an initial nonfulminant CDI episode, IDSA/SHEA conditionally prefers fidaxomicin when resources permit. Oral vancomycin remains an acceptable alternative (2021 focused update).\nReference · Hazzard 8e, p. 1305.",
+    "explanation": "Treatment of C. difficile infection starts with withdrawing the precipitating antibiotic if possible, and the drug chosen must act in the colonic lumen. For an initial mild-to-moderate episode the regimen is a 10-day course of oral vancomycin 125 mg four times daily or oral fidaxomicin 200 mg twice daily; current practice prefers fidaxomicin where it is available, because it lowers recurrence, with oral vancomycin an acceptable alternative. Older patients treated with metronidazole appear to have high rates of treatment failure and recurrence, so oral metronidazole is now kept for mild-to-moderate infection only when neither vancomycin nor fidaxomicin is available. A very ill (fulminant) patient, with shock, ileus or megacolon, receives oral vancomycin 500 mg four times daily plus IV metronidazole 500 mg every 8 hours, with a vancomycin retention enema (500 mg in 100 mL saline every 6 hours) when oral therapy cannot be used. **For a first, non-severe episode in a patient who can swallow, the treatment is oral vancomycin or oral fidaxomicin for 10 days.**\n\nThe stem gives a first episode after antibiotics, mild to moderate illness, a stable patient and an intact oral route: that is the initial-episode regimen, oral vancomycin or fidaxomicin. Nothing suggests fulminant disease (shock, ileus, megacolon) that would call for high-dose vancomycin with IV metronidazole, and age alone does not change the regimen; it only makes metronidazole failure more likely.\n\n**A. Intravenous vancomycin.** Intravenous vancomycin does not penetrate the colonic lumen and is not effective against C. difficile colitis at any severity. In this infection vancomycin is given by mouth, by nasogastric tube or as a retention enema; the intravenous drug in the regimen for very ill patients is metronidazole, given alongside oral vancomycin.\n**B. Prefer metronidazole.** The reverse is true: older patients treated with metronidazole appear to have a high risk of treatment failure and recurrence, which is why oral vancomycin or fidaxomicin replaced it. Oral metronidazole would be used for a mild-to-moderate episode only where neither vancomycin nor fidaxomicin is available, and IV metronidazole has a place only as an add-on in fulminant disease.\n**C. Oral vancomycin or fidaxomicin.** Both act in the colonic lumen: oral vancomycin 125 mg four times daily or oral fidaxomicin 200 mg twice daily, each for 10 days, treats most patients with an initial mild-to-moderate episode; fidaxomicin is now preferred where available because recurrence is lower.\n**D. Continue the precipitating antibiotic.** Therapy begins with withdrawing the precipitating antibiotic if possible, because continued exposure keeps the normal colonic flora disrupted. If the antibiotic is still needed for another infection, its indication and spectrum are reassessed; continuing it is never a treatment for C. difficile.\n\nTrap: intravenous vancomycin borrows the right drug name with the wrong route, and metronidazole is the first-line drug of older teaching; for a stable first episode only the oral luminal agents are right.\n\nReference · Hazzard 8e, pp. 1304–1305. Harrison 22e, pp. 1084–1085, Table 139-2. IDSA/SHEA C. difficile focused update, 2021. AGA clinical practice update on C. difficile infection, 2026.\n\nKey note: The book prints the retention enema as \"500 mg in 100 mg normal saline every 6 hours\" (p. 1305); the diluent is about 100 mL of saline.",
     "ref": "Hazzard Ch 84 — AGING OF THE GASTROINTESTINAL SYSTEM AND SELECTED LOWER GI DISORDERS",
     "images": [],
     "topic": 27,
@@ -83222,34 +83222,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". IV vancomycin.** The intravenous route does not deliver effective treatment to the colonic lumen in this infection."
+          "body": ". Intravenous vancomycin.** Intravenous vancomycin does not penetrate the colonic lumen and is not effective against C. difficile colitis at any severity. In this infection vancomycin is given by mouth, by nasogastric tube or as a retention enema; the intravenous drug in the regimen for very ill patients is metronidazole, given alongside oral vancomycin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prefer metronidazole.** Higher failure or recurrence concerns make it a less attractive first choice in older patients."
+          "body": ". Prefer metronidazole.** The reverse is true: older patients treated with metronidazole appear to have a high risk of treatment failure and recurrence, which is why oral vancomycin or fidaxomicin replaced it. Oral metronidazole would be used for a mild-to-moderate episode only where neither vancomycin nor fidaxomicin is available, and IV metronidazole has a place only as an add-on in fulminant disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oral fidaxomicin or vancomycin.** Both reach the site of colitis and are appropriate oral options."
+          "body": ". Oral vancomycin or fidaxomicin.** Both act in the colonic lumen: oral vancomycin 125 mg four times daily or oral fidaxomicin 200 mg twice daily, each for 10 days, treats most patients with an initial mild-to-moderate episode; fidaxomicin is now preferred where available because recurrence is lower."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue the precipitating antibiotic.** Discontinue it when feasible because continued exposure can perpetuate disruption of protective gut flora."
+          "body": ". Continue the precipitating antibiotic.** Therapy begins with withdrawing the precipitating antibiotic if possible, because continued exposure keeps the normal colonic flora disrupted. If the antibiotic is still needed for another infection, its indication and spectrum are reassessed; continuing it is never a treatment for C. difficile."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Initial nonsevere C. difficile infection calls for an agent active in the colonic lumen. **Oral fidaxomicin or oral vancomycin** treats her stable first episode.\n"
+        "text": "Treatment of C. difficile infection starts with withdrawing the precipitating antibiotic if possible, and the drug chosen must act in the colonic lumen. For an initial mild-to-moderate episode the regimen is a 10-day course of oral vancomycin 125 mg four times daily or oral fidaxomicin 200 mg twice daily; current practice prefers fidaxomicin where it is available, because it lowers recurrence, with oral vancomycin an acceptable alternative. Older patients treated with metronidazole appear to have high rates of treatment failure and recurrence, so oral metronidazole is now kept for mild-to-moderate infection only when neither vancomycin nor fidaxomicin is available. A very ill (fulminant) patient, with shock, ileus or megacolon, receives oral vancomycin 500 mg four times daily plus IV metronidazole 500 mg every 8 hours, with a vancomycin retention enema (500 mg in 100 mL saline every 6 hours) when oral therapy cannot be used. **For a first, non-severe episode in a patient who can swallow, the treatment is oral vancomycin or oral fidaxomicin for 10 days.**\n\nThe stem gives a first episode after antibiotics, mild to moderate illness, a stable patient and an intact oral route: that is the initial-episode regimen, oral vancomycin or fidaxomicin. Nothing suggests fulminant disease (shock, ileus, megacolon) that would call for high-dose vancomycin with IV metronidazole, and age alone does not change the regimen; it only makes metronidazole failure more likely.\n"
       },
       {
         "options": [
@@ -83272,7 +83272,7 @@
         ]
       },
       {
-        "text": "\nCurrent practice (not the book): For an initial nonfulminant CDI episode, IDSA/SHEA conditionally prefers fidaxomicin when resources permit. Oral vancomycin remains an acceptable alternative (2021 focused update).\nReference · Hazzard 8e, p. 1305."
+        "text": "\nTrap: intravenous vancomycin borrows the right drug name with the wrong route, and metronidazole is the first-line drug of older teaching; for a stable first episode only the oral luminal agents are right.\n\nReference · Hazzard 8e, pp. 1304–1305. Harrison 22e, pp. 1084–1085, Table 139-2. IDSA/SHEA C. difficile focused update, 2021. AGA clinical practice update on C. difficile infection, 2026.\n\nKey note: The book prints the retention enema as \"500 mg in 100 mg normal saline every 6 hours\" (p. 1305); the diluent is about 100 mL of saline."
       }
     ],
     "sourceOptionOrder": true,
@@ -97504,7 +97504,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Healing erosive reflux esophagitis requires sustained acid suppression. **A proton pump inhibitor heals erosions more effectively than an H₂ blocker**.\n\n**A. A proton pump inhibitor** — Inhibiting the final step of gastric acid secretion provides stronger suppression and improves mucosal healing.\n**B. An H2-receptor blocker** — These agents reduce acid but achieve lower healing rates than PPIs.\n**C. A prokinetic agent** — Improving motility does not provide equivalent acid suppression or healing.\n**D. An H2-receptor blocker with a prokinetic agent** — Adding a motility agent does not give this combination a healing advantage over a PPI.\n\nReference · Hazzard 8e, p. 1319.",
+    "explanation": "Healing erosive esophagitis depends on how strongly gastric acid is suppressed. Proton pump inhibitors (PPIs) block the final step of acid secretion, the parietal-cell H+/K+-ATPase; in pooled healing trials the relative risk versus placebo was 0.22 for a PPI and 0.74 for a histamine-2 receptor antagonist (H2RA). Prokinetics (metoclopramide, domperidone, clebopride, levosulpiride) are only moderately effective in gastroesophageal reflux disease (GERD) and have not been shown to be superior to placebo for healing (relative risk 0.71, 95% confidence interval 0.46–1.10). **A PPI is the most effective drug for healing erosive esophagitis; an H2RA heals fewer erosions, and adding a prokinetic does not close the gap.** Newer potassium-competitive acid blockers such as vonoprazan heal esophagitis better still, most clearly in severe disease.\n\nThe stem names endoscopically confirmed erosive esophagitis, so the goal is mucosal healing, which follows the strength of acid suppression. At 88, the prokinetic options also carry the age-related risks of tardive dyskinesia, confusion and drowsiness.\n\n**A. A proton pump inhibitor.** This is the most effective choice: it gives the strongest acid suppression and the highest healing rates, ahead of H2RAs and prokinetics in both healing and heartburn relief. Treat with a standard dose (for example omeprazole 20 mg or pantoprazole 40 mg daily) for 8–12 weeks, doubled for Los Angeles grade C or D.\n**B. An H2-receptor blocker.** An H2RA does heal esophagitis better than placebo, but it heals fewer erosions than a PPI, and the gap is widest in severe esophagitis. It fits the step-up approach, which starts with weak acid inhibition such as an H2RA or a half-dose PPI and escalates until symptoms are controlled.\n**C. A prokinetic agent.** Improving motility does not suppress acid, and prokinetics have not been shown to heal esophagitis better than placebo. In older patients they cause tardive dyskinesia, confusion and drowsiness more often; metoclopramide carries a boxed warning for tardive dyskinesia and has not been shown safe and effective for reflux beyond 12 weeks.\n**D. An H2-receptor blocker with a prokinetic agent.** The combination was tested directly: in 26 trials with 4032 participants a PPI healed esophagitis better than an H2RA alone or an H2RA plus a prokinetic. Adding a prokinetic adds side effects without adding meaningful healing.\n\nTrap: a two-drug combination looks stronger than a single drug, but neither added drug matches the acid suppression of a PPI.\n\nReference · Hazzard 8e, pp. 1315, 1319–1320, 1322, Figures 85-4, 85-5, 85-9. Harrison 22e, pp. 301, 2511. FDA Reglan (metoclopramide) label, 2026.",
     "ref": "Hazzard Ch 85 — UPPER GASTROINTESTINAL DISORDERS",
     "images": [],
     "topic": 42,
@@ -97525,34 +97525,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A proton pump inhibitor** — Inhibiting the final step of gastric acid secretion provides stronger suppression and improves mucosal healing."
+          "body": ". A proton pump inhibitor.** This is the most effective choice: it gives the strongest acid suppression and the highest healing rates, ahead of H2RAs and prokinetics in both healing and heartburn relief. Treat with a standard dose (for example omeprazole 20 mg or pantoprazole 40 mg daily) for 8–12 weeks, doubled for Los Angeles grade C or D."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". An H2-receptor blocker** — These agents reduce acid but achieve lower healing rates than PPIs."
+          "body": ". An H2-receptor blocker.** An H2RA does heal esophagitis better than placebo, but it heals fewer erosions than a PPI, and the gap is widest in severe esophagitis. It fits the step-up approach, which starts with weak acid inhibition such as an H2RA or a half-dose PPI and escalates until symptoms are controlled."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A prokinetic agent** — Improving motility does not provide equivalent acid suppression or healing."
+          "body": ". A prokinetic agent.** Improving motility does not suppress acid, and prokinetics have not been shown to heal esophagitis better than placebo. In older patients they cause tardive dyskinesia, confusion and drowsiness more often; metoclopramide carries a boxed warning for tardive dyskinesia and has not been shown safe and effective for reflux beyond 12 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An H2-receptor blocker with a prokinetic agent** — Adding a motility agent does not give this combination a healing advantage over a PPI."
+          "body": ". An H2-receptor blocker with a prokinetic agent.** The combination was tested directly: in 26 trials with 4032 participants a PPI healed esophagitis better than an H2RA alone or an H2RA plus a prokinetic. Adding a prokinetic adds side effects without adding meaningful healing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Healing erosive reflux esophagitis requires sustained acid suppression. **A proton pump inhibitor heals erosions more effectively than an H₂ blocker**.\n"
+        "text": "Healing erosive esophagitis depends on how strongly gastric acid is suppressed. Proton pump inhibitors (PPIs) block the final step of acid secretion, the parietal-cell H+/K+-ATPase; in pooled healing trials the relative risk versus placebo was 0.22 for a PPI and 0.74 for a histamine-2 receptor antagonist (H2RA). Prokinetics (metoclopramide, domperidone, clebopride, levosulpiride) are only moderately effective in gastroesophageal reflux disease (GERD) and have not been shown to be superior to placebo for healing (relative risk 0.71, 95% confidence interval 0.46–1.10). **A PPI is the most effective drug for healing erosive esophagitis; an H2RA heals fewer erosions, and adding a prokinetic does not close the gap.** Newer potassium-competitive acid blockers such as vonoprazan heal esophagitis better still, most clearly in severe disease.\n\nThe stem names endoscopically confirmed erosive esophagitis, so the goal is mucosal healing, which follows the strength of acid suppression. At 88, the prokinetic options also carry the age-related risks of tardive dyskinesia, confusion and drowsiness.\n"
       },
       {
         "options": [
@@ -97575,7 +97575,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1319."
+        "text": "\nTrap: a two-drug combination looks stronger than a single drug, but neither added drug matches the acid suppression of a PPI.\n\nReference · Hazzard 8e, pp. 1315, 1319–1320, 1322, Figures 85-4, 85-5, 85-9. Harrison 22e, pp. 301, 2511. FDA Reglan (metoclopramide) label, 2026."
       }
     ]
   },
@@ -97595,7 +97595,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Alendronate can directly injure the esophageal mucosa, and delayed esophageal transit in older adults increases this hazard, especially when acid reflux coexists. **Taking alendronate with a full glass of water while remaining upright promotes prompt transit and limits mucosal contact.**\n\n**A. Full glass of water before lying down.** Recumbency promotes reflux and slows esophageal clearance even when adequate fluid is swallowed.\n**B. Small sip of water while upright.** Remaining upright helps, but an insufficient volume of water fails to flush the tablet promptly down the esophagus.\n**C. Full glass of water while upright.** Both adequate fluid volume and an upright posture are required to clear mucosa-damaging drugs such as alendronate promptly.\n**D. Small sip of water before lying down.** Minimal fluid combined with recumbency maximizes delayed esophageal transit and direct mucosal injury.\n\nReference · Hazzard 8e, pp. 1316, 1318 (Table 85-2).",
+    "explanation": "Pill esophagitis occurs when a swallowed tablet fails to pass the whole esophagus and lodges against the mucosa, usually in the mid-esophagus near the aortic arch or carina; the usual causes are too little liquid with the pill or lying down right after taking it. Alendronate is one of the drugs with a direct damaging effect on the esophageal mucosa, with aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), potassium salts, ferrous sulfate and corticosteroids, and delayed esophageal transit of pills in older people is potentially dangerous when it coexists with acid reflux. **Mucosa-damaging drugs such as alendronate must be taken while upright and with a full glass of water.** The alendronate label adds the details: swallow the tablet with a full glass (180–240 mL) of plain water at least 30 minutes before the first food, drink or other medicine of the day, and do not lie down for at least 30 minutes and until after the first food of the day.\n\nAn older woman starting oral alendronate has two risks the stem points to: age slows esophageal clearance of pills, and alendronate injures the mucosa wherever the tablet stops. Only the instruction that combines enough water to carry the tablet down with an upright posture that lets gravity and peristalsis clear it reduces esophageal exposure.\n\n**A. Full glass of water before lying down.** The volume is right but the posture is wrong: lying down right after a pill is one of the two classic causes of pill esophagitis, which is why the label forbids lying down for at least 30 minutes and until after the first food.\n**B. Small sip of water while upright.** The posture is right but a sip is not enough liquid to carry the tablet into the stomach; inadequate liquid with a pill is one of the two classic causes of pill esophagitis.\n**C. Full glass of water while upright.** Both protective conditions are met: a full glass of plain water flushes the tablet down and staying upright keeps it moving and keeps gastric contents out of the esophagus. This is the instruction for every mucosa-damaging tablet in older people, not only alendronate.\n**D. Small sip of water before lying down.** This combines both habits that cause pill esophagitis, too little liquid and recumbency, and is the most likely of the four to leave the tablet lodged against the mucosa.\n\nReference · Hazzard 8e, pp. 1316, 1318, Table 85-2. Harrison 22e, p. 2513. FDA Fosamax Plus D (alendronate) label, 2026.",
     "ref": "Hazzard Ch 85 — UPPER GASTROINTESTINAL DISORDERS",
     "images": [],
     "topic": 42,
@@ -97616,34 +97616,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Full glass of water before lying down.** Recumbency promotes reflux and slows esophageal clearance even when adequate fluid is swallowed."
+          "body": ". Full glass of water before lying down.** The volume is right but the posture is wrong: lying down right after a pill is one of the two classic causes of pill esophagitis, which is why the label forbids lying down for at least 30 minutes and until after the first food."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Small sip of water while upright.** Remaining upright helps, but an insufficient volume of water fails to flush the tablet promptly down the esophagus."
+          "body": ". Small sip of water while upright.** The posture is right but a sip is not enough liquid to carry the tablet into the stomach; inadequate liquid with a pill is one of the two classic causes of pill esophagitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Full glass of water while upright.** Both adequate fluid volume and an upright posture are required to clear mucosa-damaging drugs such as alendronate promptly."
+          "body": ". Full glass of water while upright.** Both protective conditions are met: a full glass of plain water flushes the tablet down and staying upright keeps it moving and keeps gastric contents out of the esophagus. This is the instruction for every mucosa-damaging tablet in older people, not only alendronate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Small sip of water before lying down.** Minimal fluid combined with recumbency maximizes delayed esophageal transit and direct mucosal injury."
+          "body": ". Small sip of water before lying down.** This combines both habits that cause pill esophagitis, too little liquid and recumbency, and is the most likely of the four to leave the tablet lodged against the mucosa."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Alendronate can directly injure the esophageal mucosa, and delayed esophageal transit in older adults increases this hazard, especially when acid reflux coexists. **Taking alendronate with a full glass of water while remaining upright promotes prompt transit and limits mucosal contact.**\n"
+        "text": "Pill esophagitis occurs when a swallowed tablet fails to pass the whole esophagus and lodges against the mucosa, usually in the mid-esophagus near the aortic arch or carina; the usual causes are too little liquid with the pill or lying down right after taking it. Alendronate is one of the drugs with a direct damaging effect on the esophageal mucosa, with aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), potassium salts, ferrous sulfate and corticosteroids, and delayed esophageal transit of pills in older people is potentially dangerous when it coexists with acid reflux. **Mucosa-damaging drugs such as alendronate must be taken while upright and with a full glass of water.** The alendronate label adds the details: swallow the tablet with a full glass (180–240 mL) of plain water at least 30 minutes before the first food, drink or other medicine of the day, and do not lie down for at least 30 minutes and until after the first food of the day.\n\nAn older woman starting oral alendronate has two risks the stem points to: age slows esophageal clearance of pills, and alendronate injures the mucosa wherever the tablet stops. Only the instruction that combines enough water to carry the tablet down with an upright posture that lets gravity and peristalsis clear it reduces esophageal exposure.\n"
       },
       {
         "options": [
@@ -97666,7 +97666,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1316, 1318 (Table 85-2)."
+        "text": "\nReference · Hazzard 8e, pp. 1316, 1318, Table 85-2. Harrison 22e, p. 2513. FDA Fosamax Plus D (alendronate) label, 2026."
       }
     ],
     "content_changed": true
@@ -176976,7 +176976,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Normal intestinal microbiota help protect against C. difficile overgrowth and colitis. **Alteration of normal colonic flora** by antibiotic exposure enables symptomatic C. difficile infection, particularly in older patients who cannot mount an adequate antitoxin antibody response.\n\n**A. Allergic hypersensitivity directly damaging the colonic mucosa.** A hypersensitivity reaction does not explain infectious C. difficile colitis.\n**B. Osmotic retention of excess fluid within the intestinal lumen.** Osmotic drug effects can cause diarrhea, but they do not account for C. difficile colitis.\n**C. Enteric neural injury impairing normal intestinal propulsion.** Impaired gut motility is a separate mechanism of bowel dysfunction rather than the pathogenesis of C. difficile colitis.\n**D. Alteration of normal colonic flora permitting symptomatic infection.** Exposure to an agent such as an antibiotic disrupts normal colonic flora and permits C. difficile to cause diarrhea and colitis.\n\nReference · Hazzard 8e, p. 1304, Clostridium Difficile Colitis.",
+    "explanation": "C. difficile infection follows a sequence: an agent, usually an antibiotic, alters the normal colonic flora; the patient acquires a toxigenic strain, whose spores spread with frequent health-care contact (colonization in US long-term care facilities is estimated at 50% or more); then the host response decides the outcome. People with intact immunity who mount an early antibody response to the toxin usually become asymptomatic carriers, whereas those who cannot mount an adequate response develop diarrhea and colitis, on a spectrum from mild diarrhea to pseudomembranous colitis and toxic megacolon. Ampicillin, amoxicillin, cephalosporins and clindamycin are the most common culprits, but virtually every antibiotic, including those used to treat C. difficile, has been implicated, and about two of three infections occur at age 65 or older. **Antibiotics lead to C. difficile disease by altering the normal colonic flora, which lets the organism establish itself and cause symptomatic infection.**\n\nThe stem combines three of the listed risk factors for C. difficile infection, antimicrobial therapy, older age and hospitalization, and asks how the antibiotic exposure links to the disease: the link is the disrupted flora. Her age adds the second step, a weaker antitoxin response that turns colonization into diarrhea and colitis.\n\n**A. Allergic hypersensitivity directly damaging the colonic mucosa.** The mucosal injury in C. difficile colitis comes from the organism's toxins after the flora has been altered, not from an allergic reaction to the antibiotic; an immune mechanism matters here only in the other direction, as an antitoxin antibody response that protects carriers from disease.\n**B. Osmotic retention of excess fluid within the intestinal lumen.** Osmotic retention of fluid describes diarrhea from poorly absorbed substances such as osmotic laxatives; it explains no infection and no colitis, whereas C. difficile disease is an infectious, toxin-mediated colitis that follows disruption of the flora.\n**C. Enteric neural injury impairing normal intestinal propulsion.** Impaired enteric neural function slows transit and produces constipation or ileus, as with reduced acetylcholine release in aging myenteric neurons or with hypokalemia; it is a motility mechanism, not the way antibiotics cause C. difficile colitis.\n**D. Alteration of normal colonic flora permitting symptomatic infection.** Exposure to an agent that alters the normal colonic flora, most often an antibiotic, allows C. difficile to establish itself; in a patient who cannot mount an adequate antitoxin response, the result is diarrhea and colitis rather than silent carriage.\n\nReference · Hazzard 8e, pp. 1301, 1304, 1361, Tables 84-2, 84-5, Figure 84-2. Harrison 22e, pp. 1082–1083.",
     "ref": "Hazzard Ch 84 — AGING OF THE GASTROINTESTINAL SYSTEM AND SELECTED LOWER GI DISORDERS",
     "images": [],
     "topic": 27,
@@ -176998,34 +176998,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Allergic hypersensitivity directly damaging the colonic mucosa.** A hypersensitivity reaction does not explain infectious C. difficile colitis."
+          "body": ". Allergic hypersensitivity directly damaging the colonic mucosa.** The mucosal injury in C. difficile colitis comes from the organism's toxins after the flora has been altered, not from an allergic reaction to the antibiotic; an immune mechanism matters here only in the other direction, as an antitoxin antibody response that protects carriers from disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Osmotic retention of excess fluid within the intestinal lumen.** Osmotic drug effects can cause diarrhea, but they do not account for C. difficile colitis."
+          "body": ". Osmotic retention of excess fluid within the intestinal lumen.** Osmotic retention of fluid describes diarrhea from poorly absorbed substances such as osmotic laxatives; it explains no infection and no colitis, whereas C. difficile disease is an infectious, toxin-mediated colitis that follows disruption of the flora."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Enteric neural injury impairing normal intestinal propulsion.** Impaired gut motility is a separate mechanism of bowel dysfunction rather than the pathogenesis of C. difficile colitis."
+          "body": ". Enteric neural injury impairing normal intestinal propulsion.** Impaired enteric neural function slows transit and produces constipation or ileus, as with reduced acetylcholine release in aging myenteric neurons or with hypokalemia; it is a motility mechanism, not the way antibiotics cause C. difficile colitis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Alteration of normal colonic flora permitting symptomatic infection.** Exposure to an agent such as an antibiotic disrupts normal colonic flora and permits C. difficile to cause diarrhea and colitis."
+          "body": ". Alteration of normal colonic flora permitting symptomatic infection.** Exposure to an agent that alters the normal colonic flora, most often an antibiotic, allows C. difficile to establish itself; in a patient who cannot mount an adequate antitoxin response, the result is diarrhea and colitis rather than silent carriage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Normal intestinal microbiota help protect against C. difficile overgrowth and colitis. **Alteration of normal colonic flora** by antibiotic exposure enables symptomatic C. difficile infection, particularly in older patients who cannot mount an adequate antitoxin antibody response.\n"
+        "text": "C. difficile infection follows a sequence: an agent, usually an antibiotic, alters the normal colonic flora; the patient acquires a toxigenic strain, whose spores spread with frequent health-care contact (colonization in US long-term care facilities is estimated at 50% or more); then the host response decides the outcome. People with intact immunity who mount an early antibody response to the toxin usually become asymptomatic carriers, whereas those who cannot mount an adequate response develop diarrhea and colitis, on a spectrum from mild diarrhea to pseudomembranous colitis and toxic megacolon. Ampicillin, amoxicillin, cephalosporins and clindamycin are the most common culprits, but virtually every antibiotic, including those used to treat C. difficile, has been implicated, and about two of three infections occur at age 65 or older. **Antibiotics lead to C. difficile disease by altering the normal colonic flora, which lets the organism establish itself and cause symptomatic infection.**\n\nThe stem combines three of the listed risk factors for C. difficile infection, antimicrobial therapy, older age and hospitalization, and asks how the antibiotic exposure links to the disease: the link is the disrupted flora. Her age adds the second step, a weaker antitoxin response that turns colonization into diarrhea and colitis.\n"
       },
       {
         "options": [
@@ -177048,7 +177048,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1304, Clostridium Difficile Colitis."
+        "text": "\nReference · Hazzard 8e, pp. 1301, 1304, 1361, Tables 84-2, 84-5, Figure 84-2. Harrison 22e, pp. 1082–1083."
       }
     ],
     "sourceOptionOrder": true,
@@ -195794,7 +195794,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "Acute colonic pseudo-obstruction (Ogilvie syndrome) is intestinal ileus with massive colonic dilation, arising postoperatively or in severe intercurrent illness from a relative increase in sympathetic inhibitory input to the colon. It is most common in older people after abdominal surgery or orthopedic procedures of the pelvis, hips or knees, and in frail patients with chronic constipation. The hallmark is colonic dilation on a plain abdominal radiograph, with a cecal diameter of 10 cm or more; air in the rectum argues against mechanical obstruction. Initial treatment corrects reversible causes: electrolyte imbalances (particularly potassium and magnesium), hypoxemia, hypovolemia and offending drugs, with nothing by mouth, a flatus tube and intravenous fluids; then neostigmine, 2 mg IV over 3–5 minutes with cardiac monitoring and atropine at hand, if there is no mechanical obstruction or other contraindication, and endoscopic decompression if dilation persists. **Hypokalemia, which blunts acetylcholine stimulation of gut smooth muscle and prolongs transit, must be excluded and corrected in colonic pseudo-obstruction.**\n\nThe clues: age 88, recent hip replacement for a femoral neck fracture, constipation, a distended tender abdomen with reduced bowel sounds, and a radiograph showing a gas-dilated colon beside the hip prosthesis. That is postoperative pseudo-obstruction, and the electrolyte to check is potassium; hypokalemia occurs in up to 5% of older adults (diuretics, low-potassium diet), has been reported in 21% of hospitalized patients, and lists intestinal ileus among its manifestations.\n\n**A. Hypocalcemia.** The calcium disorder that slows the gut is hypercalcemia, which delays conduction in the extrinsic and intrinsic innervation of the bowel and reverses with surgery for hyperparathyroidism; low calcium is not the disturbance tied to colonic dysmotility.\n**B. Hypokalemia.** Low potassium causes neuronal dysfunction that minimizes acetylcholine stimulation of gut smooth muscle and so prolongs transit; it should be excluded in colonic pseudo-obstruction and in sigmoid volvulus, and corrected along with magnesium.\n**C. Hyponatremia.** Low sodium is listed among the electrolyte causes of ileus, but after \"especially hypokalemia and hypomagnesemia\", and it often travels with hypokalemia, which is frequently accompanied by hyper- or hyponatremia, acid-base disturbance and hypomagnesemia. A low sodium found here would be corrected too, but it is potassium, with magnesium, that is checked for and corrected in colonic pseudo-obstruction.\n**D. Hypoglycemia.** It is acute hyperglycemia that inhibits the gastrocolic reflex and colonic peristalsis, and colonic transit in immobile older people with diabetes is extremely prolonged (200 ± 144 hours); hypoglycemia is not among the metabolic causes of slow transit.\n\nTrap: calcium and glucose do slow the colon, but in the high direction (hypercalcemia, hyperglycemia); the low versions are the distractors.\n\nReference · Hazzard 8e, pp. 1270, 1310–1311, 1361–1362, Table 84-14. Harrison 22e, pp. 2590, 2593. ASGE guideline on acute colonic pseudo-obstruction, 2020, pp. 230–233.\n\nKey note: The book gives neostigmine 1–2 mg IV or SC (p. 1311) and names only \"cardiac contraindications\" (p. 1362); current practice gives 2 mg IV over 3–5 minutes with cardiac monitoring, with mechanical intestinal or urinary obstruction the absolute contraindication.",
+    "explanation": "Acute colonic pseudo-obstruction (Ogilvie syndrome) is colonic ileus with massive dilation, caused by a relative increase in sympathetic inhibitory input to the colon after surgery or in severe illness; it is most common in older people after abdominal surgery or orthopedic operations on the pelvis, hips or knees, and in frail hospitalized patients with chronic constipation. The hallmark is colonic dilation on a plain radiograph, with a cecal diameter of 10 cm or more (megacolon from 12 cm, where perforation risk is highest); air in the rectum argues against mechanical obstruction. Treatment first corrects reversible causes, electrolyte imbalances (particularly potassium and magnesium), hypoxemia, hypovolemia and offending drugs, with nothing by mouth, a flatus tube and intravenous fluids; then neostigmine 2 mg IV over 3–5 minutes with cardiac monitoring and atropine at hand, once mechanical obstruction is excluded, and endoscopic decompression if dilation persists. **Hypokalemia, which blunts acetylcholine stimulation of gut smooth muscle and prolongs transit, is the electrolyte disorder to exclude and correct in colonic pseudo-obstruction.**\n\nThe clues: age 88, a hip replacement for a femoral neck fracture, constipation, a distended tender abdomen with reduced bowel sounds, and a radiograph showing a gas-dilated colon beside the hip prosthesis. That is postoperative pseudo-obstruction, so the question asks for the electrolyte disorder that belongs to this dilated colon, not the commonest one in hospital: potassium depletion, which occurs in up to 5% of older adults (diuretics, low-potassium diet), in 21% of hospitalized patients, and lists intestinal ileus among its manifestations.\n\n**A. Hypocalcemia.** The calcium disorder that slows the gut is hypercalcemia, which delays conduction in the gut's extrinsic and intrinsic innervation and reverses after surgery for hyperparathyroidism; it would be right for constipation or ileus with hyperparathyroidism. Low calcium is not tied to colonic dysmotility.\n**B. Hypokalemia.** Low potassium causes neuronal dysfunction that minimizes acetylcholine stimulation of gut smooth muscle and so prolongs transit; it heads the electrolyte causes of ileus, is to be excluded in colonic pseudo-obstruction and in sigmoid volvulus, and is corrected together with magnesium before neostigmine is considered.\n**C. Hyponatremia.** This is the pull of the question: hyponatremia is the most common electrolyte disorder, present in 25% to 50% of hospitalized or institutionalized patients, and postoperative hyponatremia from hypotonic fluids and anesthesia is a recognized cause after an operation like this one. It would be right if the question asked for the commonest electrolyte disorder after surgery, or for the cause of new confusion, falls or seizures in an older patient. Here the stem is about a dilated colon, where low sodium is only a secondary cause of ileus, listed after \"especially hypokalemia and hypomagnesemia\", and it is potassium, with magnesium, that is checked for and corrected in pseudo-obstruction.\n**D. Hypoglycemia.** It is acute hyperglycemia that inhibits the gastrocolic reflex and colonic peristalsis, and colonic transit in immobile older people with diabetes is extremely prolonged (200 ± 144 hours); hyperglycemia would be right for slow transit with poor glycemic control, while low glucose is not among the metabolic causes of slow transit.\n\nTrap: the stem asks for the electrolyte disorder of this picture, not the most frequent one: hyponatremia wins on frequency in hospital, hypokalemia on mechanism in a dilated colon. Calcium and glucose slow the colon only in the high direction; the low versions are distractors.\n\nReference · Hazzard 8e, pp. 586–587, 1270, 1310–1311, 1361–1362, Tables 39-7, 84-14. Harrison 22e, pp. 2590, 2593. ASGE guideline on acute colonic pseudo-obstruction, 2020, pp. 230–233.\n\nKey note: The book gives neostigmine 1–2 mg IV or SC (p. 1311), and the constipation chapter names only \"cardiac contraindications\" (p. 1362); current practice gives 2 mg IV over 3–5 minutes with cardiac monitoring and atropine at hand, with mechanical intestinal or urinary obstruction the absolute contraindication (as in Table 84-14).",
     "ref": "Hazzard 8e · p. 1310-1311,1361",
     "images": [
       "data/mcq/images/2023-jun-q30-ima.png"
@@ -195824,34 +195824,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypocalcemia.** The calcium disorder that slows the gut is hypercalcemia, which delays conduction in the extrinsic and intrinsic innervation of the bowel and reverses with surgery for hyperparathyroidism; low calcium is not the disturbance tied to colonic dysmotility."
+          "body": ". Hypocalcemia.** The calcium disorder that slows the gut is hypercalcemia, which delays conduction in the gut's extrinsic and intrinsic innervation and reverses after surgery for hyperparathyroidism; it would be right for constipation or ileus with hyperparathyroidism. Low calcium is not tied to colonic dysmotility."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypokalemia.** Low potassium causes neuronal dysfunction that minimizes acetylcholine stimulation of gut smooth muscle and so prolongs transit; it should be excluded in colonic pseudo-obstruction and in sigmoid volvulus, and corrected along with magnesium."
+          "body": ". Hypokalemia.** Low potassium causes neuronal dysfunction that minimizes acetylcholine stimulation of gut smooth muscle and so prolongs transit; it heads the electrolyte causes of ileus, is to be excluded in colonic pseudo-obstruction and in sigmoid volvulus, and is corrected together with magnesium before neostigmine is considered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hyponatremia.** Low sodium is listed among the electrolyte causes of ileus, but after \"especially hypokalemia and hypomagnesemia\", and it often travels with hypokalemia, which is frequently accompanied by hyper- or hyponatremia, acid-base disturbance and hypomagnesemia. A low sodium found here would be corrected too, but it is potassium, with magnesium, that is checked for and corrected in colonic pseudo-obstruction."
+          "body": ". Hyponatremia.** This is the pull of the question: hyponatremia is the most common electrolyte disorder, present in 25% to 50% of hospitalized or institutionalized patients, and postoperative hyponatremia from hypotonic fluids and anesthesia is a recognized cause after an operation like this one. It would be right if the question asked for the commonest electrolyte disorder after surgery, or for the cause of new confusion, falls or seizures in an older patient. Here the stem is about a dilated colon, where low sodium is only a secondary cause of ileus, listed after \"especially hypokalemia and hypomagnesemia\", and it is potassium, with magnesium, that is checked for and corrected in pseudo-obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hypoglycemia.** It is acute hyperglycemia that inhibits the gastrocolic reflex and colonic peristalsis, and colonic transit in immobile older people with diabetes is extremely prolonged (200 ± 144 hours); hypoglycemia is not among the metabolic causes of slow transit."
+          "body": ". Hypoglycemia.** It is acute hyperglycemia that inhibits the gastrocolic reflex and colonic peristalsis, and colonic transit in immobile older people with diabetes is extremely prolonged (200 ± 144 hours); hyperglycemia would be right for slow transit with poor glycemic control, while low glucose is not among the metabolic causes of slow transit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Acute colonic pseudo-obstruction (Ogilvie syndrome) is intestinal ileus with massive colonic dilation, arising postoperatively or in severe intercurrent illness from a relative increase in sympathetic inhibitory input to the colon. It is most common in older people after abdominal surgery or orthopedic procedures of the pelvis, hips or knees, and in frail patients with chronic constipation. The hallmark is colonic dilation on a plain abdominal radiograph, with a cecal diameter of 10 cm or more; air in the rectum argues against mechanical obstruction. Initial treatment corrects reversible causes: electrolyte imbalances (particularly potassium and magnesium), hypoxemia, hypovolemia and offending drugs, with nothing by mouth, a flatus tube and intravenous fluids; then neostigmine, 2 mg IV over 3–5 minutes with cardiac monitoring and atropine at hand, if there is no mechanical obstruction or other contraindication, and endoscopic decompression if dilation persists. **Hypokalemia, which blunts acetylcholine stimulation of gut smooth muscle and prolongs transit, must be excluded and corrected in colonic pseudo-obstruction.**\n\nThe clues: age 88, recent hip replacement for a femoral neck fracture, constipation, a distended tender abdomen with reduced bowel sounds, and a radiograph showing a gas-dilated colon beside the hip prosthesis. That is postoperative pseudo-obstruction, and the electrolyte to check is potassium; hypokalemia occurs in up to 5% of older adults (diuretics, low-potassium diet), has been reported in 21% of hospitalized patients, and lists intestinal ileus among its manifestations.\n"
+        "text": "Acute colonic pseudo-obstruction (Ogilvie syndrome) is colonic ileus with massive dilation, caused by a relative increase in sympathetic inhibitory input to the colon after surgery or in severe illness; it is most common in older people after abdominal surgery or orthopedic operations on the pelvis, hips or knees, and in frail hospitalized patients with chronic constipation. The hallmark is colonic dilation on a plain radiograph, with a cecal diameter of 10 cm or more (megacolon from 12 cm, where perforation risk is highest); air in the rectum argues against mechanical obstruction. Treatment first corrects reversible causes, electrolyte imbalances (particularly potassium and magnesium), hypoxemia, hypovolemia and offending drugs, with nothing by mouth, a flatus tube and intravenous fluids; then neostigmine 2 mg IV over 3–5 minutes with cardiac monitoring and atropine at hand, once mechanical obstruction is excluded, and endoscopic decompression if dilation persists. **Hypokalemia, which blunts acetylcholine stimulation of gut smooth muscle and prolongs transit, is the electrolyte disorder to exclude and correct in colonic pseudo-obstruction.**\n\nThe clues: age 88, a hip replacement for a femoral neck fracture, constipation, a distended tender abdomen with reduced bowel sounds, and a radiograph showing a gas-dilated colon beside the hip prosthesis. That is postoperative pseudo-obstruction, so the question asks for the electrolyte disorder that belongs to this dilated colon, not the commonest one in hospital: potassium depletion, which occurs in up to 5% of older adults (diuretics, low-potassium diet), in 21% of hospitalized patients, and lists intestinal ileus among its manifestations.\n"
       },
       {
         "options": [
@@ -195874,7 +195874,7 @@
         ]
       },
       {
-        "text": "\nTrap: calcium and glucose do slow the colon, but in the high direction (hypercalcemia, hyperglycemia); the low versions are the distractors.\n\nReference · Hazzard 8e, pp. 1270, 1310–1311, 1361–1362, Table 84-14. Harrison 22e, pp. 2590, 2593. ASGE guideline on acute colonic pseudo-obstruction, 2020, pp. 230–233.\n\nKey note: The book gives neostigmine 1–2 mg IV or SC (p. 1311) and names only \"cardiac contraindications\" (p. 1362); current practice gives 2 mg IV over 3–5 minutes with cardiac monitoring, with mechanical intestinal or urinary obstruction the absolute contraindication."
+        "text": "\nTrap: the stem asks for the electrolyte disorder of this picture, not the most frequent one: hyponatremia wins on frequency in hospital, hypokalemia on mechanism in a dilated colon. Calcium and glucose slow the colon only in the high direction; the low versions are distractors.\n\nReference · Hazzard 8e, pp. 586–587, 1270, 1310–1311, 1361–1362, Tables 39-7, 84-14. Harrison 22e, pp. 2590, 2593. ASGE guideline on acute colonic pseudo-obstruction, 2020, pp. 230–233.\n\nKey note: The book gives neostigmine 1–2 mg IV or SC (p. 1311), and the constipation chapter names only \"cardiac contraindications\" (p. 1362); current practice gives 2 mg IV over 3–5 minutes with cardiac monitoring and atropine at hand, with mechanical intestinal or urinary obstruction the absolute contraindication (as in Table 84-14)."
       }
     ]
   },
@@ -208580,7 +208580,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Aging reduces lower esophageal sphincter (LES) pressure and length and impairs esophageal motility, and older adults often take drugs that add to reflux disease in one of two ways. Some injure the esophageal mucosa directly: aspirin, NSAIDs, potassium salts, ferrous sulfate, corticosteroids and alendronate. Others reduce LES pressure: theophylline, nitrates, calcium channel blockers, benzodiazepines, dopaminergic drugs, tricyclic antidepressants and anticholinergics. **Calcium channel blockers such as amlodipine reduce lower esophageal sphincter pressure and promote reflux, whereas aspirin, NSAIDs and corticosteroids injure the esophageal mucosa directly.**\n\nMonths of heartburn despite high-dose proton pump inhibitor (PPI) treatment in an 86-year-old on five drugs calls for a medication review. Amlodipine is her drug from the sphincter-pressure group, and worsening gastroesophageal reflux is a recognized side effect of it; valsartan is in neither group. Delayed esophageal transit of pills in older people adds danger when it coexists with acid reflux, as reported for alendronate and NSAIDs.\n\n**A. Ibuprofen.** An NSAID: it damages the esophageal mucosa directly, and NSAIDs are among the commonest causes of pill esophagitis, in which a pill lodges in the esophagus and causes sudden chest pain and odynophagia. It aggravates reflux injury but does not lower sphincter pressure.\n**B. Prednisone.** Corticosteroids are listed with the drugs that act directly on the esophageal mucosa, not with those that reduce LES pressure; prednisone would fit a question about mucosal injury.\n**C. Aspirin.** Aspirin heads the list of drugs with a direct effect on the esophageal mucosa; it adds mucosal injury to acid exposure without weakening the sphincter.\n**D. Amlodipine.** Calcium channel blockers are listed among the drugs that reduce LES pressure; nitrates, calcium channel blockers, theophylline and progesterone promote gastroesophageal reflux, which continues while the sphincter stays weak.\n\nTrap: three of her other drugs also worsen reflux disease, so every option looks plausible; the question asks for the sphincter mechanism, and of the four drugs amlodipine is the one with it.\n\nReference · Hazzard 8e, p. 1316, Tables 85-1, 85-2. Harrison 22e, pp. 300, 2513, 2874.",
+    "explanation": "Aging reduces lower esophageal sphincter (LES) pressure and length and impairs esophageal motility, and older adults often take drugs that add to reflux disease in one of two ways. Some injure the esophageal mucosa directly: aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), potassium salts, ferrous sulfate, corticosteroids and alendronate. Others reduce LES pressure: theophylline, nitrates, calcium channel blockers, benzodiazepines, dopaminergic drugs, tricyclic antidepressants and anticholinergics. **Calcium channel blockers such as amlodipine reduce lower esophageal sphincter pressure and promote reflux, whereas aspirin, NSAIDs and corticosteroids injure the esophageal mucosa directly.**\n\nMonths of heartburn despite high-dose proton pump inhibitor (PPI) treatment in an 86-year-old on five drugs calls for a medication review. Amlodipine is her drug from the sphincter-pressure group, and worsening gastroesophageal reflux is a recognized side effect of it; valsartan is in neither group. Delayed esophageal transit of pills in older people adds danger when it coexists with acid reflux, as reported for alendronate and NSAIDs.\n\n**A. Ibuprofen.** An NSAID: it damages the esophageal mucosa directly, and NSAIDs are among the commonest causes of pill esophagitis, in which a pill lodges in the esophagus and causes sudden chest pain and odynophagia. It aggravates reflux injury but does not lower sphincter pressure.\n**B. Prednisone.** Corticosteroids are listed with the drugs that act directly on the esophageal mucosa, not with those that reduce LES pressure; prednisone would fit a question about mucosal injury.\n**C. Aspirin.** Aspirin heads the list of drugs with a direct effect on the esophageal mucosa; it adds mucosal injury to acid exposure without weakening the sphincter.\n**D. Amlodipine.** Calcium channel blockers are listed among the drugs that reduce LES pressure; nitrates, calcium channel blockers, theophylline and progesterone promote gastroesophageal reflux, which continues while the sphincter stays weak.\n\nTrap: three of her other drugs also worsen reflux disease, so every option looks plausible; the question asks for the sphincter mechanism, and of the four drugs amlodipine is the one with it.\n\nReference · Hazzard 8e, p. 1316, Tables 85-1, 85-2. Harrison 22e, pp. 300, 2513, 2874.",
     "ref": "Hazzard 8e · p. 1316 · Table 85-2",
     "images": [],
     "topic": 8,
@@ -208625,7 +208625,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Aging reduces lower esophageal sphincter (LES) pressure and length and impairs esophageal motility, and older adults often take drugs that add to reflux disease in one of two ways. Some injure the esophageal mucosa directly: aspirin, NSAIDs, potassium salts, ferrous sulfate, corticosteroids and alendronate. Others reduce LES pressure: theophylline, nitrates, calcium channel blockers, benzodiazepines, dopaminergic drugs, tricyclic antidepressants and anticholinergics. **Calcium channel blockers such as amlodipine reduce lower esophageal sphincter pressure and promote reflux, whereas aspirin, NSAIDs and corticosteroids injure the esophageal mucosa directly.**\n\nMonths of heartburn despite high-dose proton pump inhibitor (PPI) treatment in an 86-year-old on five drugs calls for a medication review. Amlodipine is her drug from the sphincter-pressure group, and worsening gastroesophageal reflux is a recognized side effect of it; valsartan is in neither group. Delayed esophageal transit of pills in older people adds danger when it coexists with acid reflux, as reported for alendronate and NSAIDs.\n"
+        "text": "Aging reduces lower esophageal sphincter (LES) pressure and length and impairs esophageal motility, and older adults often take drugs that add to reflux disease in one of two ways. Some injure the esophageal mucosa directly: aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), potassium salts, ferrous sulfate, corticosteroids and alendronate. Others reduce LES pressure: theophylline, nitrates, calcium channel blockers, benzodiazepines, dopaminergic drugs, tricyclic antidepressants and anticholinergics. **Calcium channel blockers such as amlodipine reduce lower esophageal sphincter pressure and promote reflux, whereas aspirin, NSAIDs and corticosteroids injure the esophageal mucosa directly.**\n\nMonths of heartburn despite high-dose proton pump inhibitor (PPI) treatment in an 86-year-old on five drugs calls for a medication review. Amlodipine is her drug from the sphincter-pressure group, and worsening gastroesophageal reflux is a recognized side effect of it; valsartan is in neither group. Delayed esophageal transit of pills in older people adds danger when it coexists with acid reflux, as reported for alendronate and NSAIDs.\n"
       },
       {
         "options": [
@@ -221010,7 +221010,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Microscopic colitis causes inflammatory watery diarrhea. **Loperamide slows stool passage and can reduce leakage** without treating the underlying mucosal inflammation.\n\n**A. Budesonide.** This locally acting corticosteroid treats inflammation and is used to induce remission.\n**B. Loperamide.** It improves stool frequency or urgency while the subepithelial inflammatory process may persist.\n**C. Prednisone.** It suppresses inflammation systemically and carries greater adverse-effect concerns.\n**D. Mesalamine.** It is an anti-inflammatory drug, distinct from a motility-slowing antidiarrheal.\n\nReference · Hazzard 8e, p. 1306.",
+    "explanation": "Microscopic colitis, lymphocytic or collagenous colitis, causes chronic watery diarrhea, mostly in the sixth to eighth decades, with a colon that looks normal: stool tests exclude infection and the diagnosis rests on colonic biopsies, where collagenous colitis shows a thickened subepithelial collagen band. Treatment is stepped: review and stop associated drugs (NSAIDs, lansoprazole, acarbose, ranitidine, sertraline, ticlopidine) and stop smoking; antidiarrheals such as loperamide, or bulking agents such as psyllium and methylcellulose, help about one-third of patients; oral budesonide 9 mg daily induces remission and is also first line to maintain it; mesalamine, sulfasalazine, immunomodulators or anti-TNF agents are second line; prednisone is effective but less suitable because of its adverse effects in older people. **Loperamide and bulking agents improve symptoms but do not improve the subepithelial inflammation or reduce the thickness of the collagen band.**\n\nThe stem asks for symptomatic treatment of loose stools and leakage, and for the drug that leaves the subepithelial inflammation untouched: that is the antidiarrheal, loperamide. The other three options are anti-inflammatory drugs that act on the colitis itself.\n\n**A. Oral budesonide treatment.** Budesonide is the anti-inflammatory first line: 9 mg daily induces remission, it is also first line to maintain remission, and its low systemic absorption suits older adults. It is right when the question asks how to induce remission, not which drug treats only symptoms.\n**B. Oral loperamide treatment.** An antidiarrheal that slows stool passage and can reduce urgency and leakage; about one-third of patients respond to it or to a bulking agent, but the subepithelial inflammation and collagen band are unchanged. Diphenoxylate-atropine (Lomotil) is avoided because it contains atropine.\n**C. Oral prednisone treatment.** Prednisone does suppress the inflammation and is effective in symptomatic microscopic colitis, but its systemic adverse effects in older people make it less suitable than budesonide; it is a fallback anti-inflammatory, not a symptom-only drug.\n**D. Oral mesalamine treatment.** Mesalamine is an anti-inflammatory aminosalicylate and a second-line option when budesonide is contraindicated or unaffordable; budesonide was better than mesalamine in trials. Because it targets the inflammation, it is not the drug the stem describes.\n\nTrap: loperamide is right for \"which drug treats symptoms without treating the inflammation\" and wrong for \"which drug induces remission\", where budesonide is right.\n\nReference · Hazzard 8e, pp. 1305–1306, Table 84-8. Harrison 22e, p. 2561.",
     "ref": "Hazzard Ch 84 — AGING OF THE GASTROINTESTINAL SYSTEM AND SELECTED LOWER GI DISORDERS",
     "images": [],
     "topic": 11,
@@ -221031,34 +221031,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Budesonide.** This locally acting corticosteroid treats inflammation and is used to induce remission."
+          "body": ". Oral budesonide treatment.** Budesonide is the anti-inflammatory first line: 9 mg daily induces remission, it is also first line to maintain remission, and its low systemic absorption suits older adults. It is right when the question asks how to induce remission, not which drug treats only symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Loperamide.** It improves stool frequency or urgency while the subepithelial inflammatory process may persist."
+          "body": ". Oral loperamide treatment.** An antidiarrheal that slows stool passage and can reduce urgency and leakage; about one-third of patients respond to it or to a bulking agent, but the subepithelial inflammation and collagen band are unchanged. Diphenoxylate-atropine (Lomotil) is avoided because it contains atropine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prednisone.** It suppresses inflammation systemically and carries greater adverse-effect concerns."
+          "body": ". Oral prednisone treatment.** Prednisone does suppress the inflammation and is effective in symptomatic microscopic colitis, but its systemic adverse effects in older people make it less suitable than budesonide; it is a fallback anti-inflammatory, not a symptom-only drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mesalamine.** It is an anti-inflammatory drug, distinct from a motility-slowing antidiarrheal."
+          "body": ". Oral mesalamine treatment.** Mesalamine is an anti-inflammatory aminosalicylate and a second-line option when budesonide is contraindicated or unaffordable; budesonide was better than mesalamine in trials. Because it targets the inflammation, it is not the drug the stem describes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Microscopic colitis causes inflammatory watery diarrhea. **Loperamide slows stool passage and can reduce leakage** without treating the underlying mucosal inflammation.\n"
+        "text": "Microscopic colitis, lymphocytic or collagenous colitis, causes chronic watery diarrhea, mostly in the sixth to eighth decades, with a colon that looks normal: stool tests exclude infection and the diagnosis rests on colonic biopsies, where collagenous colitis shows a thickened subepithelial collagen band. Treatment is stepped: review and stop associated drugs (NSAIDs, lansoprazole, acarbose, ranitidine, sertraline, ticlopidine) and stop smoking; antidiarrheals such as loperamide, or bulking agents such as psyllium and methylcellulose, help about one-third of patients; oral budesonide 9 mg daily induces remission and is also first line to maintain it; mesalamine, sulfasalazine, immunomodulators or anti-TNF agents are second line; prednisone is effective but less suitable because of its adverse effects in older people. **Loperamide and bulking agents improve symptoms but do not improve the subepithelial inflammation or reduce the thickness of the collagen band.**\n\nThe stem asks for symptomatic treatment of loose stools and leakage, and for the drug that leaves the subepithelial inflammation untouched: that is the antidiarrheal, loperamide. The other three options are anti-inflammatory drugs that act on the colitis itself.\n"
       },
       {
         "options": [
@@ -221081,7 +221081,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1306."
+        "text": "\nTrap: loperamide is right for \"which drug treats symptoms without treating the inflammation\" and wrong for \"which drug induces remission\", where budesonide is right.\n\nReference · Hazzard 8e, pp. 1305–1306, Table 84-8. Harrison 22e, p. 2561."
       }
     ]
   },

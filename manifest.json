@@ -814,7 +814,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/85s.json",
-      "drillCount": 15
+      "drillCount": 21
     },
     {
       "number": "103s",
@@ -1079,7 +1079,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/84s.json",
-      "drillCount": 15
+      "drillCount": 20
     },
     {
       "number": "30",
