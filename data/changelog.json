@@ -2,10 +2,24 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v539",
+      "version": "v541",
       "date": "2026-12-08",
       "changes": [
         "Study pages (v2 format), Key numbers, and full Cram panels updated for Chapters 81 (COPD), 97 (Non-Thyroid Endocrine), 80 (Respiratory Aging and IPF), 79 (Hypertension), and 31 (Disorders of Swallowing)"
+      ]
+    },
+    {
+      "version": "v540",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Anesthesia, Oral Health, General Topics in Geriatric Psychiatry, and Assessment of Decisional Capacity and Competencies"
+      ]
+    },
+    {
+      "version": "v539",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages, Quick revision, and Key numbers updated to the v2 format: Diabetes Mellitus, Medication Prescribing and De-Prescribing, Heart Failure, Decision Making and Advance Care Planning, and Community-Based Long-Term Services and Support"
       ]
     },
     {
