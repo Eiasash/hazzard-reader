@@ -8116,7 +8116,7 @@
             ]
           }
         ],
-        "note": "Book overstatement: p450 says chin-down posture and thickened liquids 'were equally effective in pneumonia prevention over 3 months'; the trial found no significant difference (9.8% vs 11.6%, P = 0.53) without an untreated control, so it showed neither prevents pneumonia. A better immediate swallow did not mean fewer pneumonias.",
+        "note": "Book overstatement: p450 says chin-down posture and thickened liquids 'were equally effective in pneumonia prevention over 3 months'; the trial found no significant difference (9.8% with chin-down posture vs 11.6% with thickened liquids, P = 0.53) without an untreated control, so it showed neither prevents pneumonia. A better immediate swallow did not mean fewer pneumonias.",
         "source": "Hazzard 8e, p450; Harrison 22e, p296; Logemann 2008; Robbins 2008; Cichero 2017 (IDDSI); Gillman 2017; Israel Ministry of Health 2021",
         "revisionGroup": "Management"
       },
@@ -22893,7 +22893,7 @@
             "title": "Chlorthalidone or hydrochlorothiazide (p1225)",
             "items": [
               "Chlorthalidone has greater potency and a longer half-life than hydrochlorothiazide, was the diuretic of most landmark trials and combines well with most other drugs (p1225; Harrison 22e, p2143: preferred for its long half-life); the book calls it 'the recommended medication' and says hypokalemia is comparable at equipotent doses (p1225).",
-              "Current practice: in the Diuretic Comparison Project (13,523 US veterans aged 65 or older, 2022), switching from hydrochlorothiazide 25–50 mg to chlorthalidone 12.5–25 mg did not reduce major cardiovascular events or non-cancer death (HR 1.04, 95% CI 0.94–1.16) and caused more hypokalemia (6.0% vs 4.4%) (Diuretic Comparison Project, N Engl J Med 2022)."
+              "Current practice: in the Diuretic Comparison Project (13,523 US veterans aged 65 or older, 2022), switching from hydrochlorothiazide 25–50 mg to chlorthalidone 12.5–25 mg did not reduce major cardiovascular events or non-cancer death (HR 1.04, 95% CI 0.94–1.16) and caused more hypokalemia (6.0% with chlorthalidone vs 4.4% with hydrochlorothiazide) (Diuretic Comparison Project, N Engl J Med 2022)."
             ]
           },
           {
@@ -22949,7 +22949,7 @@
             "items": [
               "β-blockers are not appropriate monotherapy for uncomplicated hypertension in older people; they are reserved for a compelling indication: secondary prevention after MI, coronary artery disease, or some patients with systolic dysfunction (p1226); current guidelines likewise keep them for compelling indications (Azizi and Juraschek 2025).",
               "Table 79-4: they may raise peripheral resistance and cause metabolic abnormalities and CNS effects, and COPD, peripheral vascular disease, heart block, glucose intolerance, type 2 diabetes, hyperlipidemia and depression are situations against use or needing monitoring (p1226); current practice: the 2024 ACC/AHA peripheral artery disease guideline found no signal of limb harm from β-blockers, and high-grade heart block remains a contraindication (PAD guideline 2024; Harrison 22e, p2145).",
-              "Current practice: the 2023 AHA/ACC chronic coronary disease guideline advises re-evaluating long-term β-blocker therapy 1 year after MI (class 2b), continuing it for LVEF below 50%, angina, arrhythmia or hypertension (Khorsandi, Clin Cardiol 2024); in REDUCE-AMI (5,020 patients with MI and LVEF 50% or more), long-term β-blockade did not lower death or new MI (7.9% vs 8.3%, HR 0.96) (N Engl J Med 2024)."
+              "Current practice: the 2023 AHA/ACC chronic coronary disease guideline advises re-evaluating long-term β-blocker therapy 1 year after MI (class 2b), continuing it for LVEF below 50%, angina, arrhythmia or hypertension (Khorsandi, Clin Cardiol 2024); in REDUCE-AMI (5,020 patients with MI and LVEF 50% or more), long-term β-blockade did not lower death or new MI (7.9% with a β-blocker vs 8.3% without, HR 0.96) (N Engl J Med 2024)."
             ]
           },
           {
