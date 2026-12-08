@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" data-theme="light" data-text-size="small" style="--fs:1"><head>
 <meta charset="utf-8">
-<meta name="theme-color" content="#205b4b">
+<meta name="theme-color" content="#08699c">
 <script>
 window.HazzardTheme = (() => {
   const system = matchMedia('(prefers-color-scheme: dark)');
@@ -10,7 +10,7 @@ window.HazzardTheme = (() => {
   function apply() {
     const dark = choice === 'dark' || (choice === 'system' && system.matches);
     root.dataset.theme = dark ? 'dark' : 'light';
-    document.querySelector('meta[name="theme-color"]').content = dark ? '#15231e' : '#205b4b';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#15231e' : '#08699c';
   }
   function select(value) {
     choice = value === 'light' || value === 'dark' ? value : 'system';
@@ -203,7 +203,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   color-scheme: light;
   --page:#f8f5ed; --surface:#fffdf8; --soft:#eeece3;
   --ink:#263029; --muted:#5e685e; --rule:#d8dacf; --control:#7a867a;
-  --accent:#205b4b; --accent-soft:#e2eee5; --focus:#8a511c;
+  --accent:#08699c; --accent-soft:#e3edf5; --focus:#8a511c;
   --hl-ink:#263029; --underline-red:#b81d2b; --printed-mark:#996c16;
   --hl-yellow:#f0df9f; --hl-green:#c7deb5; --hl-blue:#c7deee;
   --hl-purple:#ded2ed; --hl-pink:#ebc5ce; --hl-orange:#f2d0aa;
@@ -224,7 +224,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   color-scheme:dark;
   --page:#111315; --surface:#252a30; --soft:#303740;
   --ink:#f4f6f8; --muted:#c6cdd4; --rule:#68737f; --control:#8894a1;
-  --accent:#b8dccb; --accent-soft:#263e35; --focus:#ffd27b;
+  --accent:#5594d7; --accent-soft:#1d252c; --focus:#ffd27b;
   --hl-ink:#fff9ed; --underline-red:#ff8a94; --printed-mark:#e0b456;
   --hl-yellow:#554724; --hl-green:#314b35; --hl-blue:#2d4658;
   --hl-purple:#463b58; --hl-pink:#59383f; --hl-orange:#5b412b;
@@ -241,8 +241,8 @@ button{min-block-size:var(--tap);border:var(--line) solid var(--control);border-
 button:hover{background:var(--soft)}
 button.primary{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
 button.quiet{border-color:transparent;background:transparent;color:var(--accent)}
-button:disabled{opacity:.55;cursor:default}
-a{color:var(--accent);text-underline-offset:var(--s1)}
+button:disabled{color:var(--muted);cursor:default}
+a{color:var(--accent);text-decoration:none;text-underline-offset:.15em}
 :focus-visible{outline:calc(3px * var(--fs,1)) solid var(--focus);outline-offset:var(--s1)}
 .page{inline-size:100%;max-inline-size:calc(640px * var(--fs,1));margin-inline:auto;padding:var(--s4) var(--gutter) var(--s8)}
 .opening-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s2);margin-block-end:var(--s8)}
@@ -309,7 +309,7 @@ dialog button{min-block-size:var(--tap)}
 #readerNotice{flex:none;max-inline-size:calc(640px * var(--fs,1));inline-size:100%;margin:0 auto;padding:var(--s1) var(--gutter);font:400 var(--small)/1.4 var(--ui);color:var(--ink);background:var(--surface);border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 #readerNotice .notice-text{flex:1 1 12em;min-inline-size:0}
 #readerNotice .notice-actions{display:inline-flex;align-items:center;gap:4px;flex:none}
-#readerNotice .notice-link{min-height:44px;min-width:44px;padding:4px 8px;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);text-decoration:underline;text-underline-offset:.15em}
+#readerNotice .notice-link{min-height:44px;min-width:44px;padding:4px 8px;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);text-decoration:none}
 #readerNotice .notice-dismiss{min-height:44px;min-width:44px;padding:0;border:0;background:transparent;color:var(--muted);font:600 var(--type-heading)/1 var(--ui)}
 .notebook-history li{padding-block:var(--s3)}
 .notebook-history p{margin:var(--s1) 0 0;font-family:var(--reading);font-size:var(--body)}
@@ -338,7 +338,7 @@ dialog button{min-block-size:var(--tap)}
 #panel[data-current-pane="tools"] #panelTitle{position:absolute;inline-size:calc(1px * var(--fs,1));block-size:calc(1px * var(--fs,1));overflow:hidden;clip-path:inset(50%)}
 .panel-back{align-self:flex-start;flex:none;margin-block:var(--s1)}
 .settings-links{display:flex;gap:var(--s3);white-space:nowrap}
-.settings-links button{padding:0;min-block-size:calc(36px * var(--fs,1));text-decoration:underline;text-underline-offset:var(--s1)}
+.settings-links button{padding:0;min-block-size:calc(36px * var(--fs,1));text-decoration:none}
 .control-group{border:0;padding:0;margin:0 0 var(--s2);min-inline-size:0}
 .control-group legend{font:500 var(--small)/1.4 var(--ui);color:var(--muted);margin-block-end:var(--s1)}
 .choices{display:flex;gap:var(--s1)}
@@ -521,14 +521,14 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #findCount{flex:1;padding:0 8px;font-variant-numeric:tabular-nums}
 .finding #reader{padding-top:160px}
 ::highlight(page-find){background:var(--hl-yellow);color:var(--hl-ink)}
-::highlight(page-find-current){background:var(--accent);color:var(--page)}
+::highlight(page-find-current){background:var(--accent);color:var(--on-accent)}
 #markBar{position:fixed;z-index:8;left:0;right:0;bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height));display:flex;gap:4px;padding:2px 6px;background:var(--surface);border-top:1px solid var(--rule);font:var(--type-label) var(--ui)}
 #markBar button{min-height:44px;min-width:44px;padding:4px 8px;border:0;border-radius:7px;font-size:var(--type-label)}
 #bookmark{flex:1;text-align:left}
 #bookmark[aria-pressed="true"]{color:var(--accent);background:var(--accent-soft)}
 
 /* Floating #markBar never shrinks #readerViewport. */
-#savedTick{position:fixed;z-index:25;left:50%;transform:translateX(-50%);bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + 58px);padding:7px 14px;border-radius:18px;background:var(--accent);color:var(--surface);font:600 var(--type-label) var(--ui);box-shadow:0 2px 6px #0002}
+#savedTick{position:fixed;z-index:25;left:50%;transform:translateX(-50%);bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + 58px);padding:7px 14px;border-radius:18px;background:var(--accent);color:var(--on-accent);font:600 var(--type-label) var(--ui);box-shadow:0 2px 6px #0002}
 #reader{padding-right:max(44px,var(--gutter))}
 [data-pane="contents"] .rows button{padding:10px 0;min-height:44px}
 .dialog-head{position:relative}
@@ -575,7 +575,7 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #examBar span{flex:1}
 #examBar button{min-width:44px;padding:4px;border:0}
 .examining #reader{padding-top:112px}
-.pg.exam-current::before{background:var(--accent);color:var(--surface)}
+.pg.exam-current::before{background:var(--accent);color:var(--on-accent)}
 .keyboard-open #readerViewport,.keyboard-open.mark-bar-open #readerViewport{inset-block-end:var(--vv-bottom-gap,0px)}
 .reading-copy .book-context{font-size:var(--body)}
 
@@ -684,7 +684,7 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #myNoteResults small{color:var(--muted)}
 #library[data-weakest] #chapterRows .chapter-actions,#library[data-weakest] #libraryDrugs{display:none}
 
-#librarySearchScope [aria-pressed=true]{background:var(--accent);color:var(--surface)}
+#librarySearchScope [aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
 #chapterSortStatus{font:var(--type-label)/1.3 var(--ui);margin:4px 0}
 
 /* Reclaim chapter-only spacing without reducing any header tap target. */
@@ -817,7 +817,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v555</small>
+  <small id="settingsVersion">Version v556</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="themeLabel">Theme</span>
@@ -836,7 +836,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section data-pane="contents" data-title="In this chapter" hidden=""><ul class="rows"><li><button data-jump="copy">What is a pressure injury?</button></li><li><button data-jump="depth">Staging, as a depth</button></li><li><button data-jump="staging-npiap">Staging — NPIAP</button></li><li><button data-jump="how-common-and-what-they-cost">How common, and what they cost</button></li><li><button data-jump="where-they-form-and-what-the-definition-actually-says">Where they form, and what the definition actually says</button></li><li><button data-jump="risk-assessment">Risk assessment</button></li><li><button data-jump="prevention">Prevention</button></li><li><button data-jump="dressings-chosen-by-the-wound">Dressings, chosen by the wound</button></li><li><button data-jump="debridement-and-infection">Debridement and infection</button></li><li><button data-jump="when-healing-is-not-the-goal">When healing is not the goal</button></li><li><button data-jump="nutrition-and-what-the-evidence-actually-supports">Nutrition, and what the evidence actually supports</button></li><li><button data-jump="the-ones-that-are-not-pressure-injuries">The ones that are not pressure injuries</button></li><li><button data-jump="key-clinical-points-ch-46">Key Clinical Points — ch 46</button></li><li><button data-view="library">All chapters</button></li></ul></section><section data-pane="practice" data-title="Practice" hidden>
 <h1 class="sr-only route-heading" tabindex="-1">Practice</h1>
-<a class="practice-due" data-review-link href="?chapter=bank&amp;review=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg>Daily review</strong><span data-practice-due>…</span><span aria-hidden="true">›</span></a>
+<a class="practice-due" data-review-link href="?chapter=bank&amp;review=1&amp;today=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg>Daily review</strong><span data-practice-due>…</span><span aria-hidden="true">›</span></a>
 <button type="button" class="practice-due" id="practiceFlashDue"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="13" height="10" rx="2"/><path d="M7.5 4h11a2 2 0 0 1 2 2v8"/></svg>Flashcards</strong><span data-flash-due>Browse</span><span aria-hidden="true">›</span></button>
 <a class="practice-due" href="?tab=chapters&amp;chapterSort=weak"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M7 16v-5M12 16V8M17 16v-2"/></svg>Weakest chapters</strong><span aria-hidden="true">›</span></a>
 <details class="practice-group" id="practiceExamGroup"><summary>Exam practice</summary>
@@ -1993,10 +1993,12 @@ document.addEventListener('click',e=>{
   const plainClick=!e.defaultPrevented&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey;
   const simulationLink=e.target.closest('a[href*="simulation=1"]');
   if(plainClick&&simulationLink&&cid==='mock'&&new URL(location.href).searchParams.get('simulation')==='1'){e.preventDefault();returnReading(()=>mcq?.show());return;}
-  const reviewLink=e.target.closest('[data-review-link]');
-  if(plainClick&&reviewLink&&cid==='bank'){
-    const here=new URL(location.href).searchParams,target=new URL(reviewLink.href).searchParams;
-    if(here.get('review')==='1'&&here.get('queue')===target.get('queue')){e.preventDefault();returnReading(()=>mcq?.show());return;}
+  const reviewLink=e.target.closest('#homeStartToday,[data-review-link]');
+  if(plainClick&&reviewLink){
+    const here=new URL(location.href).searchParams;
+    if(cid==='bank'&&here.get('review')==='1'&&here.get('today')==='1'){e.preventDefault();returnReading(()=>mcq?.show());return;}
+    const visit=savedTodayVisit();
+    if(visit){e.preventDefault();openTabVisit(visit);return;}
   }
   const b=e.target.closest('button');if(!b)return;
   const buttonHref=btn=>{
@@ -2555,14 +2557,14 @@ function unplacedItemsSummary(){
 function syncUnplacedNoticeState(){
   const {count,sig}=unplacedItemsSummary();
   if(!count){activeUnplacedNotice=null;return;}
-  const relKey=cid+'@'+(window.HazzardRelease?.version||'v555');
+  const relKey=cid+'@'+(window.HazzardRelease?.version||'v556');
   if(readUnplacedSeen()[relKey]){activeUnplacedNotice=null;return;}
   if(activeUnplacedNotice&&activeUnplacedNotice.ch===cid&&activeUnplacedNotice.sig===sig)return;
   activeUnplacedNotice={ch:cid,sig,count,dismissed:false};
 }
 function dismissUnplacedNotice(targetCh=cid,sig=activeUnplacedNotice?.sig||'1'){
   if(activeUnplacedNotice)activeUnplacedNotice.dismissed=true;
-  const relKey=targetCh+'@'+(window.HazzardRelease?.version||'v555');
+  const relKey=targetCh+'@'+(window.HazzardRelease?.version||'v556');
   const seen=readUnplacedSeen();
   seen[relKey]=sig||'1';
   writeUnplacedSeen(seen);
@@ -6106,64 +6108,32 @@ addEventListener('storage',e=>{if(e.key===BOOKMARK_KEY||e.key===null)refreshSave
 addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
+let reviewRefresh=0;
+function savedTodayVisit(){
+  const visit=tabVisits.lastSession;
+  if(visit?.state?.todaySession?.day!==HazzardReview.day()||!visit.href)return null;
+  return new URL(visit.href,location.href).searchParams.get('today')==='1'?visit:null;
+}
 async function refreshReview(){
-  let text,pillText,n,cap=15,remaining=0,doneToday=0;
+  const generation=++reviewRefresh;
+  let left=null;
   try{
-    if(localStorage.getItem(HazzardReview.KEY)===null&&localStorage.getItem(HazzardMCQ.KEY)===null&&!HazzardStorage.blockedKeys().includes(HazzardReview.KEY)&&!HazzardStorage.blockedKeys().includes(HazzardMCQ.KEY)){
-      n=0;pillText='Nothing due today';text='Review due questions · '+pillText;
-    }else{
-    const catalog=await HazzardStudyHome.catalog();
-    cap=HazzardReview.dailySize();
-    const dueIds=HazzardReview.catalogDue(catalog);
-    n=dueIds.length;
-    remaining=Math.min(cap,n);
-    if(typeof HazzardReview.batchStatus==='function'){
-      const status=HazzardReview.batchStatus(catalog);
-      remaining=Math.min(n,Math.max(0,status.remainingToday));
-      doneToday=Math.max(0,status.doneToday);
-    }else if(typeof HazzardReview.remainingToday==='function'){
-      const res=HazzardReview.remainingToday(catalog);
-      if(typeof res==='number'&&Number.isFinite(res)){
-        remaining=Math.min(n,Math.max(0,res));
-        doneToday=Math.max(0,cap-res);
-      }else if(res&&typeof res==='object'){
-        if(Number.isFinite(res.remaining))remaining=Math.min(n,Math.max(0,res.remaining));
-        if(Number.isFinite(res.done))doneToday=Math.max(0,res.done);
-        else doneToday=Math.max(0,cap-remaining);
-      }
-    }else{
-      const stored=HazzardReview.read?.()?.batch,today=HazzardReview.day();
-      if(stored&&stored.day===today&&Array.isArray(stored.ids)&&stored.ids.length){
-        const dueSet=new Set(dueIds);
-        doneToday=stored.ids.filter(id=>stored.answers?.[id]?.checked||!dueSet.has(id)).length;
-        remaining=Math.min(n,Math.max(0,Math.min(cap,stored.ids.length)-doneToday));
-      }
-    }
-    if(n===0){
-      pillText=doneToday>0?doneToday+' done today · 0 due':'Nothing due today';
-      text='Review due questions · '+pillText;
-    }else if(remaining===0){
-      pillText=(doneToday||cap)+' done today · '+n+' due';
-      text='Review due questions · '+pillText;
-    }else if(doneToday>0){
-      pillText=n>remaining?remaining+' left today ('+n+' due)':remaining+' left today';
-      text='Review due questions · '+pillText;
-    }else{
-      pillText=n>cap?cap+' today ('+n+' due)':n+' due';
-      text='Review due questions · '+pillText;
-    }
-    }
-  }
-  catch{text='Review due questions · unavailable';pillText='unavailable';}
+    const [items]=await Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]);
+    if(generation!==reviewRefresh)return;
+    const session=new URL(location.href).searchParams.get('today')==='1'?history.state?.todaySession:savedTodayVisit()?.state.todaySession;
+    left=HazzardMCQ.todayLeft(items,session);
+  }catch{if(generation!==reviewRefresh)return;}
+  const label=left===null?'Queue unavailable':left+' left today';
+  $('#homeStartTodayCount').textContent=label;
+  const link=$('[data-review-link]');link.querySelector('[data-practice-due]').textContent=label;
+  link.classList.toggle('nothing-due',left===0);
   const tab=$('#appTabs [data-tab="practice"]'),badge=tab.querySelector('.review-due-count')||document.createElement('small');
   if(!badge.isConnected){badge.className='review-due-count';badge.setAttribute('aria-hidden','true');tab.append(badge);}
-  const shown=n?remaining:0;
-  badge.hidden=!shown;badge.textContent=shown?String(shown):'';
-  tab.setAttribute('aria-label',n==null?'Practice — review queue unavailable':shown===0&&doneToday>0?'Practice — '+doneToday+' done today ('+n+' due)':n>shown&&shown>0?'Practice — '+shown+' questions in today’s review ('+n+' total due)':'Practice — '+shown+(shown===1?' question due for review':' questions due for review'));
-  for(const el of $$('[data-review-link]')){const count=el.querySelector('[data-practice-due]');if(count){count.textContent=pillText;el.classList.toggle('nothing-due',shown===0&&n!==null);}else el.textContent=text;}
+  badge.hidden=left===null;badge.textContent=left===null?'':String(left);
+  tab.setAttribute('aria-label','Practice — '+label);
 }
-addEventListener('hazzard-reader-ready',refreshReview);addEventListener('focus',refreshReview);addEventListener('hazzard-practice-settings-change',refreshReview);addEventListener('hazzard-review-change',refreshReview);addEventListener('hazzard-bad-change',refreshReview);
-addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(event.key))refreshReview();});
+for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-practice-settings-change','hazzard-review-change','hazzard-bad-change','hazzard-plan-change'])addEventListener(eventName,refreshReview);
+addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(event.key))refreshReview();});
 
 function refreshResume(){
   if($('#desk').hidden)return;
@@ -6189,7 +6159,7 @@ function refreshResume(){
 const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
 addEventListener('storage',event=>{if(event.key===null||homeStores.has(event.key))refreshResume()});
 for(const name of ['hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
-$('#homeRetry').onclick=refreshResume;
+$('#homeRetry').onclick=()=>{refreshReview();refreshResume();};
 // Home shows two words; the full status line is the link's name and opens in Settings.
 function refreshHomeStatus(){
   const offline=$('#offlineReady'),full=(offline.hidden?'Preparing offline reading':offline.textContent)+' · '+$('#storageProtection').textContent.replace(/^Storage:\s*/,'');
@@ -8481,11 +8451,11 @@ const onBootError=error=>{
   // A visible panel of its own (inline styles: a stylesheet may be the file that failed), never an empty page.
   if(!document.getElementById('bootFailure')){
     const box=document.createElement('div');box.id='bootFailure';box.setAttribute('role','alert');
-    box.style.cssText='position:fixed;inset:auto 12px 50% 12px;transform:translateY(50%);z-index:2147483000;max-width:520px;margin:0 auto;padding:16px;border:1px solid #768779;border-radius:12px;background:#fffefa;color:#1b3029;font:16px/1.45 system-ui,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.18)';
+    box.style.cssText='position:fixed;inset:auto 12px 50% 12px;transform:translateY(50%);z-index:2147483000;max-width:520px;margin:0 auto;padding:16px;border:1px solid #768779;border-radius:12px;background:#fffefa;color:#101419;font:16px/1.45 system-ui,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.18)';
     const message=document.createElement('p');message.style.margin='0 0 12px';
     message.textContent=navigator.onLine?'Part of the reader could not load (a connection or server hiccup). Tap Retry. Your notebook is safe.':'The reader could not open offline. Reconnect, then tap Retry. Your notebook is safe.';
     const retry=document.createElement('button');retry.type='button';retry.textContent='Retry';
-    retry.style.cssText='min-height:44px;padding:0 20px;border:0;border-radius:8px;background:#205b45;color:#fff;font:600 16px system-ui,sans-serif';
+    retry.style.cssText='min-height:44px;padding:0 20px;border:0;border-radius:8px;background:#08699c;color:#fff;font:600 16px system-ui,sans-serif';
     retry.onclick=()=>location.reload();
     box.append(message,retry);document.body.append(box);
   }

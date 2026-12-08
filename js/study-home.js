@@ -45,7 +45,7 @@ window.HazzardStudyHome = (() => {
     // Jerusalem changes day on a UTC hour boundary, including across DST.
     dayTimer = setTimeout(() => {
       if (element('desk').hidden || document.hidden) return;
-      if (HazzardReview.day() !== today) refresh(chapters, keys);
+      if (HazzardReview.day() !== today) { refreshReview(); refresh(chapters, keys); }
       else watchDay(today, chapters, keys);
     }, 3600000 - Date.now() % 3600000 + 100);
   }
@@ -103,68 +103,7 @@ window.HazzardStudyHome = (() => {
     if (ticket !== generation || element('desk').hidden) return;
     const stores = HazzardStats.snapshot(), now = Date.now(), today = HazzardReview.day(now);
     const hasCatalog = catalog.status === 'fulfilled' && aliases.status === 'fulfilled';
-    let official,due,status=null,officialLeft=null, cap=15, answered = null, total = 0, dueToday = null, newToday = null;
-    if (hasCatalog && stores.review.ok && stores.bad.ok && stores.settings.ok) {
-      try {
-        cap = HazzardReview.dailySize();
-        status = HazzardReview.batchStatus(catalog.value, false, now);
-        due = status.totalDue;
-        dueToday = status.completedToday ? 0 : Math.max(0, status.remainingToday);
-        official = HazzardReview.officialDue(catalog.value, now).length;
-        officialLeft = HazzardReview.remainingToday(catalog.value, true, now);
-      } catch { /* Legacy answers may be unreadable. */ }
-    }
-    if (hasCatalog && stores.answers.ok && stores.log.ok && stores.bad.ok && stores.review.ok && stores.settings.ok) {
-      try {
-        const byId = new Map(catalog.value.map(q => [HazzardMCQ.currentId(q.id), q]));
-        const dueIdSet = new Set(HazzardReview.catalogDue(catalog.value, now));
-        const doneNewPast = new Set();
-        for (const [rawId, entries] of Object.entries(stores.log.value || {})) {
-          const id = HazzardMCQ.currentId(rawId);
-          if (byId.get(id)?.kind !== 'past' || !Array.isArray(entries)) continue;
-          if (entries.some(e => !e[5] && e[4] === 'answer' && e[2] === 1 && HazzardReview.day(e[0] * 60000) === today)) {
-            doneNewPast.add(id);
-          }
-        }
-        let untriedPast = 0;
-        for (const q of catalog.value) {
-          const qid = HazzardMCQ.currentId(q.id);
-          if (q.kind !== 'past' || q.retired || HazzardMCQ.retired(q.id) || stores.bad.value[qid]?.bad || HazzardMCQ.excluded(q.id) || HazzardMCQ.standoutHidden(q.id) || dueIdSet.has(qid)) continue;
-          if (HazzardChanged.priorAnswer(q, stores.answers.value[qid])?.checked) continue;
-          if ((stores.log.value[qid] || stores.log.value[q.id] || []).some(e => !e[5] && e[4] === 'answer')) continue;
-          untriedPast++;
-        }
-        newToday = Math.min(Math.max(0, 10 - doneNewPast.size), untriedPast);
-      } catch { newToday = null; }
-    }
-    const startTodayCount = element('homeStartTodayCount');
-    if (startTodayCount) {
-      if (dueToday == null || newToday == null) {
-        startTodayCount.textContent = dueToday != null ? (dueToday > 0 ? dueToday + ' due today' : 'Done for today') : 'Queue unavailable';
-      } else if (dueToday > 0 && newToday > 0) {
-        startTodayCount.textContent = (dueToday + newToday) + ' today (' + dueToday + ' due · ' + newToday + ' new)';
-      } else if (dueToday > 0) {
-        startTodayCount.textContent = dueToday + ' due today';
-      } else if (newToday > 0) {
-        startTodayCount.textContent = newToday + ' new today';
-      } else {
-        startTodayCount.textContent = 'Done for today';
-      }
-    }
-    const shortcut=element('officialDue');
-    if (shortcut) {
-      shortcut.hidden=!(official>0);
-      element('officialCount').textContent=official==null?'Queue unavailable':officialLeft===0&&official>0?' Done for today ('+official+' due)':official>officialLeft?' '+officialLeft+' today ('+official+' due)':official?' '+official+' due':'None due today';
-      shortcut.href='?chapter=bank&review=1&queue=official';
-    }
-    if (element('homeReview')) {
-      element('homeReview').hidden=false;
-      element('homeReviewCount').textContent = due == null ? 'Queue unavailable' :
-        status?.completedToday ? (due > 0 ? 'Done for today · ' + due + ' due later' : 'Done for today') :
-        status?.doneToday > 0 ? status.remainingToday + ' left today (' + due + ' due)' :
-        due > cap ? cap + ' today (' + due + ' due)' :
-        due + (due === 1 ? ' question due' : ' questions due');
-    }
+    let answered = null, total = 0;
     const pace=element('homeExamPace'),left=window.HazzardPlan?.daysLeft(now);
     pace.hidden=true;
     if (hasCatalog && changes.status === 'fulfilled' && stores.answers.ok && stores.bad.ok) {
@@ -182,7 +121,7 @@ window.HazzardStudyHome = (() => {
     }
     meter('homeAnswered', answered, total);
     headline(ticket);
-    element('homeRetry').hidden = due != null && answered != null && !!reading;
+    element('homeRetry').hidden = stores.review.ok && stores.log.ok && answered != null && !!reading;
     watchDay(today, chapters, keys);
   }
 

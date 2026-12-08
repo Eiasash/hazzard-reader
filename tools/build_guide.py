@@ -216,8 +216,8 @@ PAGE = '''<!doctype html>
 <title>How to use this site \u2014 Hazzard Reader</title>
 <link rel="icon" href="icons/hazzard-192.png">
 <style>
-:root{color-scheme:light dark;--page:#f7f6f1;--surface:#fffefa;--ink:#1b3029;--muted:#50625b;--accent:#205b45;--rule:#ced9cf}
-@media(prefers-color-scheme:dark){:root{--page:#121212;--surface:#1d1d1d;--ink:#f5f5f5;--muted:#d6ddd8;--accent:#a9d6ff;--rule:#777d80}main>p{font-weight:500}header a[href]{text-decoration:underline}}
+:root{color-scheme:light dark;--page:#f7f6f1;--surface:#fffefa;--ink:#101419;--muted:#50625b;--accent:#08699c;--rule:#ced9cf}
+@media(prefers-color-scheme:dark){:root{--page:#121212;--surface:#1d1d1d;--ink:#fafafa;--muted:#d6ddd8;--accent:#5594d7;--rule:#777d80}main>p{font-weight:500}}
 @font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2")}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:400 15px/1.65 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -235,9 +235,7 @@ figure svg *{vector-effect:non-scaling-stroke}
 section p{margin:0}
 .reader-links{position:fixed;inset-inline:0;bottom:0;z-index:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0 max(0px,calc((100vw - 680px)/2)) env(safe-area-inset-bottom);background:var(--surface);border-top:1px solid var(--rule)}
 .reader-links a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;height:2.75rem;color:var(--accent);font:500 max(13px,.8125rem)/1.1 system-ui,sans-serif;text-decoration:none}
-.reader-links a:is(:focus-visible,:hover){text-decoration:underline;text-underline-offset:.15em}
 .reader-links svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-@media(prefers-color-scheme:dark){.reader-links a{text-decoration:underline;text-underline-offset:.15em}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="%(mark)s" stroke="none"/></marker></defs></svg>
 <header><a href="./?home=1" aria-label="Back to Home">\u2039</a><h1>How to use this site</h1></header>
