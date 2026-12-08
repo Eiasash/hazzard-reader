@@ -310,10 +310,10 @@ window.HazzardStudyPage = (() => {
     for(const el of sections.flat().flatMap(withSpace))anchor?anchor.before(el):copy.append(el);
   }
   function moveIsraelLast(copy){
+    // Ham's Primary Care Geriatrics notes (English) go before the Israel block; Test yourself closes the page.
+    moveSectionsLast(copy,el=>el.matches('h2#hams-8e'));
     moveSectionsLast(copy,israelHeading);
     moveSectionsLast(copy,selfTestHeading);
-    // The Ham's Primary Care Geriatrics notes close the page; they are also last in the chapter file.
-    moveSectionsLast(copy,el=>el.matches('h2#hams-8e'));
   }
   // A moved block takes the line break that follows it, so the page text keeps a space between blocks.
   function withSpace(el){const n=el.nextSibling;return n&&n.nodeType===3&&!n.data.trim()?[el,n]:[el];}

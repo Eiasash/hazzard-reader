@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v551",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages: Test yourself is now always the last section (Ham’s notes show before the Israel block)",
+        "Surgical Quality and Outcomes: US registry loss-of-independence and length-of-stay figures removed"
+      ]
+    },
+    {
       "version": "v550",
       "date": "2026-12-08",
       "changes": [
