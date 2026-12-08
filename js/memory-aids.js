@@ -48,7 +48,8 @@ window.HazzardMemoryAids = (() => {
     const en = (text.match(/[A-Za-z]/g) || []).length;
     const isRtl = he > en || /^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(text);
     if (isRtl) { el.dir = 'rtl'; el.lang = 'he'; }
-    window.HazzardLawCards?.isolateLocators?.(el);
+    if (window.HazzardLawCards?.isolateLocators) window.HazzardLawCards.isolateLocators(el);
+    else window.HazzardLoadScript?.('js/law-cards.js').then(() => { if (el.isConnected) window.HazzardLawCards?.isolateLocators?.(el); }).catch(() => {});
     window.HazzardChapterContent?.formatHebrewReferences?.(el);
     if (!isRtl) return;
     const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);

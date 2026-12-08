@@ -521,7 +521,12 @@ window.HazzardFlashcards = (() => {
       if(slot){const group=slot.closest('details');if(group){group.before(entry);slot.remove();}else if(studyTest&&!(slot.compareDocumentPosition(studyTest)&Node.DOCUMENT_POSITION_FOLLOWING)){studyTest.before(entry);slot.remove();}else slot.replaceWith(entry);}
       else if(chapter==='laws'){const end=studyTest||copy.querySelector('.chapter-nav');if(end)end.before(entry);else copy.append(entry);}
       else copy.querySelector('h1')?.after(entry);
-      index().then(data=>{entry.hidden=!data.chapters.has(chapter.slice(0,-1))&&!personalCards().some(c=>c.chapter===chapter.slice(0,-1));}).catch(()=>{entry.hidden=false;});
+      const baseCh=chapter.slice(0,-1);
+      if(window.HazzardDeckChapters){
+        entry.hidden=!window.HazzardDeckChapters.has(baseCh)&&!personalCards().some(c=>c.chapter===baseCh);
+      }else{
+        index().then(data=>{entry.hidden=!data.chapters.has(baseCh)&&!personalCards().some(c=>c.chapter===baseCh);}).catch(()=>{entry.hidden=false;});
+      }
     }
     if(pane)return;
     pane = document.createElement('section');

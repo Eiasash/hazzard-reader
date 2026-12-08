@@ -136,16 +136,16 @@ window.HazzardRouter=(()=>{
       return u.searchParams.get('panel')==='contents';
     }catch{return false;}
   }
-  function go(href,{replace=false,state={},force=false}={}){
+  function go(href,{replace=false,state={},force=false,pushSameUrl=false}={}){
     const url=new URL(href,location.href);
     if(!owns(url)){location.assign(url.href);return;}
     canonical(url);
     if(!activate||askToLeaveExam(url))return tail;
     if(!replace&&isTransientSheetUrl(location.href)&&!isTransientSheetUrl(url.href))replace=true;
     if(url.href===failedURL)force=true;
-    if(!force&&url.href===location.href)return tail;
+    if(!force&&!pushSameUrl&&url.href===location.href)return tail;
     let activeState=history.state;
-    if(url.href!==location.href){
+    if(url.href!==location.href||pushSameUrl){
       leave?.();
       activeState=recordTransition(url,state,replace);
     }else if(state&&Object.keys(state).length){
