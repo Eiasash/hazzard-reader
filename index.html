@@ -87,10 +87,12 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
     const loaded=new Map();
     window.HazzardLoadScript=src=>{
       if(loaded.has(src))return loaded.get(src);
-      if(document.querySelector('script[src="'+src+'"]')){const p=Promise.resolve();loaded.set(src,p);return p;}
+      const existing=document.querySelector('script[src="'+src+'"]');
+      if(existing&&(!existing.dataset.dynamic||existing.dataset.loaded==='1')){const p=Promise.resolve();loaded.set(src,p);return p;}
       const p=new Promise((resolve,reject)=>{
-        const s=document.createElement('script');s.src=src;s.async=false;
-        s.onload=()=>resolve();s.onerror=()=>{loaded.delete(src);reject(Error('Script unavailable: '+src));};
+        const s=document.createElement('script');s.src=src;s.async=false;s.dataset.dynamic='1';
+        s.onload=()=>{s.dataset.loaded='1';resolve();};
+        s.onerror=()=>{loaded.delete(src);s.remove();reject(Error('Script unavailable: '+src));};
         document.head.append(s);
       });
       loaded.set(src,p);return p;
@@ -8327,7 +8329,7 @@ async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
       $('#findToggle').setAttribute('aria-label','Find on this page');
       if(restored.hazzardExam&&examPages.length)stepExam(examIndex<0?1:0);
       else if(!state?.hazzardTabReturn){
-        if(revisionFocus&&!back){scrollReadingTo(0);landedScrollTop=readerScroll.scrollTop;}
+        if(revisionFocus&&!back&&!url.hash){scrollReadingTo(0);landedScrollTop=readerScroll.scrollTop;}
         else await landAtRoute(url,state,back,activeSnap);
       }
       else if(placeCapablePage()){
