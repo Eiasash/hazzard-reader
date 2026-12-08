@@ -39,47 +39,71 @@ window.HazzardReading = (() => {
     a.setAttribute('aria-label',he?'תרגול '+map.size+' שאלות מבחינה':('Practise '+map.size+' past-exam question'+(map.size===1?'':'s')));
     return a;
   }
+  let nextSourcePopup=0;
   function sourceFooter(sources,exam,he){
-    const f=meta('div','reading-section-footer');f.dir=he?'rtl':'ltr';
+    const footer=meta('div','reading-section-footer');footer.dir=he?'rtl':'ltr';
     if(sources.size){
       const line=meta('div','reading-sources');line.dir=he?'rtl':'ltr';
       line.append(meta('span','reading-sources-label',he?'מקורות: ':'Sources: '));
-      const pages=new Map(),others=[];
-      for(const v of sources.values()){
-        if(v.page){if(!pages.has(v.chapter))pages.set(v.chapter,[]);pages.get(v.chapter).push(v);}
-        else others.push(v);
-      }
-      const items=[];
-      for(const values of pages.values()){
-        values.sort((a,b)=>a.page-b.page);
+      const pages=[],others=[];
+      for(const v of sources.values())(v.page?pages:others).push(v);
+      const groups=[];
+      if(pages.length){
+        pages.sort((a,b)=>a.page-b.page);
         const runs=[];
-        for(const v of values){const last=runs.at(-1);if(last&&last.at(-1).page===v.page-1)last.push(v);else runs.push([v]);}
-        for(const run of runs){
-          const start=run[0],end=run.at(-1),label=(he?'הזארד עמ׳ ':'Hazzard p. ')+start.page+(end!==start?'–'+end.page:'');
-          items.push({title:label,href:start.href,parts:run.slice(1)});
+        for(const page of pages){
+          const run=runs.at(-1),prev=run?.at(-1);
+          if(prev&&prev.chapter===page.chapter&&prev.page+1===page.page)run.push(page);
+          else if(prev?.href!==page.href)runs.push([page]);
+        }
+        const book=meta('span','reading-book-pages');
+        book.append(he?'הזארד עמ׳ ':'Hazzard p. ');
+        runs.forEach((run,i)=>{
+          if(i)book.append(', ');
+          const first=run[0],last=run.at(-1);
+          if(run.length<=2){
+            book.append(makeLink(String(first.page),first.href,'source-item'));
+            if(run.length===2)book.append('–',makeLink(String(last.page),last.href,'source-item'));
+          }else{
+            const button=meta('button','source-item reading-page-trigger',first.page+'–'+last.page);
+            const popup=meta('div','reading-page-choice');popup.popover='auto';popup.id='reading-page-choice-'+(++nextSourcePopup);
+            button.type='button';button.setAttribute('popovertarget',popup.id);button.setAttribute('aria-haspopup','dialog');
+            const title=(he?'בחירת עמוד':'Choose a printed page');
+            popup.setAttribute('role','dialog');popup.setAttribute('aria-label',title);
+            popup.append(meta('p','reading-page-choice-title',title));
+            for(const page of run)popup.append(makeLink(String(page.page),page.href,'source-page-choice'));
+            const close=meta('button','reading-page-close',he?'סגירה':'Close');close.type='button';
+            close.setAttribute('popovertarget',popup.id);close.setAttribute('popovertargetaction','hide');popup.append(close);
+            button.setAttribute('aria-label',title+' '+first.page+'–'+last.page);book.append(button);footer.append(popup);
+          }
+        });
+        groups.push(book);
+      }
+      let hasBook=pages.length>0;
+      for(const v of others){
+        let label=clean(v.text).replace(/^[\s,;·]+|[\s,;·]+$/g,'');
+        if(!/[\p{L}\p{N}]/u.test(label))continue;
+        label=label.replace(/^not in Hazzard\s+(?:chapter|ch\.?)\s*\d+\s*:\s*/i,'');
+        if(hasBook){
+          label=label.replace(/;\s*Hazzard(?:['’]s)?\s+8e\s*$/i,'').replace(/^Hazzard\s+(?=ch(?:apter)?\.?\s*\d)/i,'');
+          if(/^(?:not from Hazzard|Hazzard|pp?\.?|table|figure)$/i.test(label)||pages.some(v=>String(v.page)===label))continue;
+        }
+        const edition=label.match(/^Hazzard(?:['’]s)?\s+8(?:e\b|th\s+ed(?:ition)?\.)\s*[,.:;–—-]?\s*/i);
+        if(edition){
+          if(hasBook){label=label.slice(edition[0].length).trim();if(!label)continue;}
+          hasBook=true;
+        }
+        if(v.href)groups.push(makeLink(label,v.href,'source-item'));
+        else{
+          const detail=disclosure(label,'reading-source-detail');
+          detail.append(meta('p','reading-source-excerpt',v.context||v.text));groups.push(detail);
         }
       }
-      for(const v of others)items.push({title:v.text,href:v.href,context:v.context,parts:[]});
-      function item(v){
-        if(v.href)return makeLink(v.title,v.href,'source-item');
-        const d=disclosure(v.title,'reading-source-detail');
-        d.append(meta('p','reading-source-excerpt',v.context||v.title));return d;
-      }
-      const extra=[];
-      for(const [i,v] of items.entries()){
-        if(i<2){if(i)line.append(' · ');line.append(item(v));}else extra.push(v);
-        for(const pg of v.parts)extra.push({title:(he?'הזארד עמ׳ ':'Hazzard p. ')+pg.page,href:pg.href});
-      }
-      if(extra.length){
-        const d=disclosure('+'+extra.length,'reading-source-pages');
-        d.firstChild.setAttribute('aria-label',he?'מקורות נוספים':'More sources');
-        const links=meta('div','reading-source-list');
-        extra.forEach((v,i)=>{if(i)links.append(' · ');links.append(item(v));});d.append(links);line.append(' ',d);
-      }
-      f.append(line);
+      groups.forEach((g,i)=>{if(i)line.append(' · ');line.append(g);});
+      footer.append(line);
     }
-    if(exam.size)f.append(asked(exam,he));
-    return f;
+    if(exam.size)footer.append(asked(exam,he));
+    return footer;
   }
   const sourcesSelect='.inline-cite-group,.study-source-cite,.hams-cite,cite.study-locator,a.cite-line,a.pg-cite,a[href^="http"]';
   function collectSources(node,sources){
@@ -121,28 +145,129 @@ window.HazzardReading = (() => {
       cite.style.setProperty('display','none','important');
     }
   }
-  function cleanSourceGaps(block){
-    const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),nodes=[];
-    while(walker.nextNode())nodes.push(walker.currentNode);
-    const removed=n=>n.parentElement.closest('.reading-source-former');
-    function hidePart(text,begin,end){
-      if(begin>=end)return;
-      if(end<text.length)text.splitText(end);
-      const node=begin?text.splitText(begin):text,span=document.createElement('span');
-      span.className='reading-source-former';node.before(span);span.append(node);
+  // Remove only the typography belonging to relocated citations. A snapshot of the
+  // inline text lets a space, preposition and citation live in different mark spans.
+  function cleanSourceGaps(root){
+    const selector='p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,.study-current-practice,.reader-guidance,.study-inline-body';
+    const blocks=new Set();
+    for(const source of root.querySelectorAll('.reading-source-former')){
+      const block=source.closest(selector);
+      if(block&&(block===root||root.contains(block)))blocks.add(block);
     }
-    for(let i=0;i<nodes.length;i++){
-      if(!removed(nodes[i])||i&&removed(nodes[i-1]))continue;
-      let end=i+1;while(end<nodes.length&&removed(nodes[end]))end++;
-      const prev=nodes[i-1],next=nodes[end];if(!prev||!next)continue;
-      const left=prev.data,right=next.data;
-      if(/\(\s*$/.test(left)&&/^\s*;/.test(right)){
-        const prefix=right.match(/^\s*;\s*/)[0];hidePart(next,0,prefix.length);
-      }else if(/\(\s*$/.test(left)&&/^\s*\)/.test(right)){
-        hidePart(prev,left.lastIndexOf('('),left.length);
-        hidePart(next,0,right.indexOf(')')+1);
-      }else if(/\bon\s*$/i.test(left)&&/^\s*\)/.test(right)){
-        const suffix=left.match(/\s+on\s*$/i);if(suffix)hidePart(prev,suffix.index,left.length);
+    for(const block of blocks)cleanBlock(block,selector);
+  }
+  function cleanBlock(block,selector){
+    const bare='\ue000',aside='\ue001',boundary='\ue002';
+    const chars=[],locations=[],sourceNodes=new Map(),hidden=new Set(),walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+    let lastSource=null;
+    for(let node;node=walker.nextNode();){
+      const el=node.parentElement;
+      if(el.closest(selector)!==block){if(chars.at(-1)!==boundary){chars.push(boundary);locations.push(null);}lastSource=null;continue;}
+      const source=el.closest('.reading-source-former');
+      if(source){
+        if(source!==lastSource){
+          const literal=clean(source.textContent);
+          if(literal){sourceNodes.set(chars.length,source);chars.push(/^[([]/.test(literal)?aside:bare);locations.push(null);}
+        }
+        lastSource=source;continue;
+      }
+      if(el.closest('.reading-cite-gap,[hidden],.sr-only,.reading-section-footer,.reading-tested-former,button,script,style'))continue;
+      lastSource=null;
+      for(let i=0;i<node.length;i++){
+        if(/[\u200c-\u200f\u2060\ufeff]/u.test(node.data[i]))continue;
+        chars.push(node.data[i]);locations.push([node,i]);
+      }
+    }
+    function view(withSources){
+      const positions=[];let text='';
+      for(let i=0;i<chars.length;i++){
+        if(hidden.has(i)||!withSources&&(chars[i]===bare||chars[i]===aside))continue;
+        text+=chars[i];positions.push(i);
+      }
+      return {text,positions};
+    }
+    function erase(v,from,to){
+      for(let j=from;j<to;j++){const i=v.positions[j];if(locations[i])hidden.add(i);}
+    }
+    function eraseMatches(v,pattern,filter=()=>true){
+      for(const m of v.text.matchAll(pattern))if(filter(m,v.text))erase(v,m.index,m.index+m[0].length);
+    }
+    // A bare printed page is the object of "on p. 890"; in "pass on (p. 890)"
+    // the preposition belongs to the sentence and the bracketed citation stands alone.
+    let v=view(true);
+    let addedSubject=false;
+    for(const [offset,source] of sourceNodes){
+      const edition=clean(source.textContent).match(/^(Harrison|Hazzard|Ham[’']s)\b/i);
+      const at=v.positions.indexOf(offset);
+      if(!edition||chars[offset]!==bare||at<0||source.dataset.readingSubject||source.parentElement.closest('.reading-source-former'))continue;
+      const before=v.text.slice(Math.max(0,at-90),at),after=v.text.slice(at+1,at+100);
+      // In edition comparisons the *name* is teaching: "fourfold in Hazzard;
+      // Harrison: threefold". Strip the edition locator, retain the attribution.
+      if(!(/\b(?:in|by|from|according to|per)\s*$/i.test(before)||/^\s*(?::\s*[\p{L}\p{N}]|(?:gives?|prints?|describes?|reports?)\b)/iu.test(after)))continue;
+      if(source.nextElementSibling?.matches('.reading-attribution')||source.previousSibling?.classList?.contains('reading-attribution'))continue;
+      const name=edition[1],estimate=/\b(?:thousand|million|billion)\s+in\s*$/i.test(before);
+      source.before(meta('span','reading-attribution',name+(estimate?'’s estimate':'')));
+      source.dataset.readingSubject='1';addedSubject=true;
+    }
+    if(addedSubject){cleanBlock(block,selector);return;}
+    v=view(true);
+    eraseMatches(v,/\b(?:(?:as\s+)?(?:shown|illustrated|outlined|detailed|listed|described|noted|reported)\s+(?:on|in)|(?:according|refer)\s+to|see(?:\s+also)?|cf\.?|(?:on|in|at|from|per))\s*(?=\ue000)/gi);
+    v=view(true);
+    // A reference can be the subject of a clinical assertion. Keep its role when its locator moves.
+    for(const m of v.text.matchAll(/\ue000(?=\s*(?:gives?|says?|prints?|lists?|states?|recommends?|reports?|shows?|describes?|uses?|sets?|defines?|compares?)\b)/gi)){
+      const source=sourceNodes.get(v.positions[m.index]);
+      const left=v.text.slice(0,m.index).replace(/[\ue000\ue001]/g,'').trimEnd();
+      if(!source||source.nextElementSibling?.classList.contains('reading-attribution')||!/(?:^|[.!?;:(\[—–]|\bwhile|\bwhereas|\bbut)\s*$/i.test(left))continue;
+      const label=clean(source.textContent),noun=/^table/i.test(label)?'table':/^fig/i.test(label)?'figure':
+        /^(?:Harrison|Hazzard|Ham[’'])/i.test(label)?'textbook':'source';
+      const subject=(!left||/[.!?]$/.test(left)?'The ':'the ')+noun;
+      if(!source.dataset.readingSubject){
+        source.after(meta('span','reading-attribution',' '+subject+' '));
+        source.dataset.readingSubject='1';addedSubject=true;
+      }
+    }
+    if(addedSubject){cleanBlock(block,selector);return;}
+    const stack=[];
+    for(let i=0;i<v.text.length;i++){
+      const c=v.text[i];
+      if(c==='('||c==='['){stack.push(i);continue;}
+      if(c===boundary){stack.length=0;continue;}
+      if(c!==')'&&c!==']'||!stack.length)continue;
+      const j=stack.pop(),body=v.text.slice(j+1,i);
+      if(!/[\ue000\ue001]/.test(body))continue;
+      const residue=body.replace(/[\ue000\ue001]/g,'').replace(/\b(?:see|also|and|or|cf|fig(?:ure)?s?|tables?|pp?|pages?|chapter|section)\b/gi,'');
+      if(/^[\s,;:.·–—()[\]-]*$/.test(residue))erase(v,j,i+1);
+    }
+    v=view(true);
+    // Punctuation before the first fact or after the last fact in a mixed citation bracket.
+    for(const m of v.text.matchAll(/([([])\s*(?:[\ue000\ue001]\s*[,;·:]\s*)+/g))erase(v,m.index+1,m.index+m[0].length);
+    for(const m of v.text.matchAll(/[,;·]\s*(?:(?:and|or)\s+)?(?:[\ue000\ue001][\s,;·]*)+(?=[)\]])/gi))erase(v,m.index,m.index+m[0].length);
+    eraseMatches(v,/\s+[—–·]\s*(?=[\ue000\ue001](?:\s*[\ue000\ue001])*\s*(?:[.,;:)\]]|$))/g);
+    // Two neighbouring references may have comma, dash or conjunction separators in separate nodes.
+    for(const m of v.text.matchAll(/(?<=[\ue000\ue001])\s*(?:[,;·–—-]\s*)?(?:and\s+|or\s+)?(?=[\ue000\ue001])/gi))erase(v,m.index,m.index+m[0].length);
+    v=view(false);
+    // A removed reference may already have been hidden inside a nested emphasis or abbreviation span.
+    eraseMatches(v,/(?<=[(\[])[ \t\u00a0,;:·]+(?=[^\s])/g);
+    eraseMatches(v,/[;,·][ \t\u00a0]*(?=[)\]])/g);
+    v=view(false);
+    eraseMatches(v,/[ \t\u00a0]+(?=[.,;:!?)\]])/g,(m,t)=>{
+      const next=t.slice(m.index+m[0].length);
+      return !/^\.\d/.test(next); // Don't turn "dose .5 mg" into "dose.5 mg".
+    });
+    eraseMatches(v,/(?<=[(\[])[ \t\u00a0]+/g);
+    eraseMatches(v,/(?<=[ \t\u00a0])[ \t\u00a0]+/g);
+    // Original characters stay in their original units for saved quotations.
+    const byNode=new Map();
+    for(const i of hidden){const [node,offset]=locations[i];if(!byNode.has(node))byNode.set(node,[]);byNode.get(node).push(offset);}
+    for(const [node,offsets] of byNode){
+      const spans=[];
+      for(const offset of offsets.sort((a,b)=>a-b)){
+        const last=spans.at(-1);if(last&&last[1]===offset)last[1]++;else spans.push([offset,offset+1]);
+      }
+      for(const [start,end] of spans.reverse()){
+        if(end<node.length)node.splitText(end);
+        const removed=start?node.splitText(start):node,wrap=document.createElement('span');
+        wrap.className='reading-cite-gap';wrap.hidden=true;removed.before(wrap);wrap.append(removed);
       }
     }
   }
@@ -389,6 +514,7 @@ window.HazzardReading = (() => {
     }
     if(numbers&&!digests.has(copy))for(const list of [...numbers.querySelectorAll('ul,ol')])tableFor(list,he);
     if(he)comparePopulation(copy);
+    cleanSourceGaps(copy);
   }
   const digests=new WeakMap();
   function buildDigest(copy,numbers,he){
@@ -522,5 +648,5 @@ window.HazzardReading = (() => {
     const quirks=[...copy.children].find(e=>e.matches('h2')&&/^book quirks\b/i.test(clean(e.textContent)));
     if(quirks){const fold=foldRun(quirks,'reading-extra');fold.dataset.readingExtra='quirks';copy.append(fold);}
   }
-  return {arrange,mode,finish,prepareBook,expandFirst,sourceSections,sourceFooter,questionIds,asked,limitBold,tableFor,disclosure};
+  return {arrange,mode,finish,prepareBook,expandFirst,cleanSourceGaps,sourceSections,sourceFooter,questionIds,asked,limitBold,tableFor,disclosure};
 })();

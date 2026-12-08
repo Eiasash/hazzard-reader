@@ -232,8 +232,7 @@ window.HazzardFlashcards = (() => {
     if (url.searchParams.get('tab') === 'flashcards') {
       if (session.scope && session.scope !== 'all') url.searchParams.set('scope', session.scope);
       else url.searchParams.delete('scope');
-      if (session.order && session.order !== 'all') url.searchParams.set('order', session.order);
-      else url.searchParams.delete('order');
+      url.searchParams.set('order', session.order);
       if (cardId) url.searchParams.set('card', cardId);
       else url.searchParams.delete('card');
       history.replaceState({...history.state, hazzardFlashcards: snapshot}, '', url);
@@ -396,10 +395,13 @@ window.HazzardFlashcards = (() => {
     const request = ++currentRequest;
     const isRequested = !!requested;
     const params = new URL(location.href).searchParams;
+    const cardId=params.get('card')||null,order=params.get('order');
+    // Older share links omitted the Browse order. A bare Flashcards entry still opens Due.
+    const legacyCardLink=cardId&&!order&&!dailyRoute();
     const urlDefault = {
       scope: params.get('scope') || 'all',
-      order: ['all', 'due', 'missed'].includes(params.get('order')) ? params.get('order') : 'due',
-      cardId: params.get('card') || null
+      order: ['all','due','missed'].includes(order)?order:legacyCardLink?'all':'due',
+      cardId
     };
     const next = requested || history.state?.hazzardFlashcards || urlDefault;
     requested = null;

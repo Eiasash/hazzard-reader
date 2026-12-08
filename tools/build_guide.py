@@ -84,7 +84,7 @@ def steps(page, url):
            (top, min(int(guide[3] + 70), HEIGHT - top)), [guide], [])
 
     go('?home=1')
-    yield ('Study today',
+    yield ('Today',
            'Tap Today on Home to see your daily review and new questions, then continue with the flashcards and memory hook for the day.',
            440, [box(page, '#homeStartToday')], [])
 
@@ -151,9 +151,16 @@ def steps(page, url):
            500, [box(page, first_numbers)], [])
 
     go('?practice=1', 1200)
+    exam_group = page.locator('#practiceExamGroup')
+    if not exam_group.evaluate('el => el.open'):
+        exam_group.locator(':scope > summary').click()
+    create_test = box(page, '#practiceExamGroup [data-mock=builder]')
+    past_exam = box(page, '#practiceExamGroup [href*="simulation=1"]')
+    top = max(0, int(min(create_test[1], past_exam[1])) - 200)
+    bottom = min(HEIGHT, int(max(create_test[1]+create_test[3], past_exam[1]+past_exam[3])) + 30)
     yield ('Create a test or sit a past exam',
-           'Choose Create a test to select your topics, length and timed or tutor mode. Choose Past exams to sit a complete official paper.',
-           600, [box(page, '[data-pane=practice] [href*="n=builder"]'), box(page, '[data-pane=practice] [href*="simulation=1"]')], [])
+           'In Practice, open Exam practice. Choose Create a test to select topics, length and mode. Choose Past exams for a complete official paper.',
+           (top, bottom - top), [create_test, past_exam], [])
 
     go('?chapter=drugs', 1500)
     page.locator('#drugSearch').fill('Donepezil'); page.wait_for_timeout(1300)

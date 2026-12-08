@@ -6,15 +6,27 @@
 .reading-source-former:not(.reading-revealed-target),
 #copy .study-flashcards.reading-flash-proxy {display:none!important}
 .reading-copy .reading-revealed-target {display:revert!important}
-#copy .reading-switch {display:inline-flex;gap:0;align-items:center;margin:0 0 1em;padding:3px;background:var(--soft);border:1px solid var(--rule);border-radius:8px}
-#copy .reading-switch a {display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui);border:0;border-radius:5px;text-decoration:none}
-#copy .reading-switch [aria-current] {background:var(--surface);color:var(--ink);box-shadow:0 1px 3px #0002}
+/* Both chapter navigation levels use text tabs; the active label alone is underlined. */
+body #chapterHeader.study-header .chapter-switch,#reader #copy .reading-switch {
+  display:flex;align-items:center;justify-content:flex-start;gap:8px;margin:0;padding:0;
+  background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important
+}
+#reader #copy .reading-switch {margin:0 0 .65em}
+:root[data-text-size] body #chapterHeader.study-header .chapter-switch button,#reader #copy .reading-switch .reading-mode-link {
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto!important;width:auto;
+  min-inline-size:44px!important;min-block-size:44px!important;min-height:44px!important;height:auto!important;width:auto!important;padding:0 5px;margin:0;
+  color:var(--muted)!important;background:transparent!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;font:400 var(--type-control)/1.35 var(--ui);text-decoration:none!important
+}
+:root[data-text-size] body #chapterHeader.study-header .chapter-switch button[aria-current],#reader #copy .reading-switch .reading-mode-link[aria-current] {
+  color:var(--ink)!important;font-weight:600;text-decoration-line:underline!important;
+  text-decoration-color:var(--accent)!important;text-decoration-thickness:1.5px!important;text-underline-offset:.38em
+}
 :is(#copy,#cramBody,#revisionCards) .reading-plain {font-weight:400}
 :is(#copy,#cramBody,#revisionCards) .reading-section-footer {display:flex;flex-wrap:wrap;align-items:center;gap:.3em 1em;margin:.5em 0 1em;max-width:72ch}
 :is(#copy,#cramBody,#revisionCards) .reading-sources {display:inline;margin:0;color:var(--muted);font:400 var(--type-small)/1.6 var(--ui);overflow-wrap:anywhere}
 :is(#copy,#cramBody,#revisionCards) .reading-sources :is(a,span) {display:inline;font:inherit;vertical-align:baseline}
 :is(#copy,#cramBody,#revisionCards) .reading-sources a.source-item {color:var(--muted);text-decoration:none;min-height:0!important;min-width:0!important;padding:2px 0}
-.reading-source-pages {display:inline-block;margin:0 .25em}
 :is(#copy,#cramBody,#revisionCards) a.reading-asked {display:inline-flex;align-items:center;border-radius:10px;padding:2px 8px;color:var(--exam);background:var(--exam-soft);font:600 var(--type-small)/1.5 var(--ui);text-decoration:none}
 #copy details:is(.reading-extra,.study-numbers,.study-cram,.study-current-practice),#cramBody details.memory-aids {border:0;border-top:1px solid var(--rule);background:transparent;border-radius:0;margin:1em 0;padding:.3em 0}
 #copy details.study-cram#chapter-cram:not([open]) {display:block!important}
@@ -63,9 +75,6 @@ html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,bl
 #panel .sections-recent {clear:both;margin:1em 0 0;padding:.75em 0 0;border-block-start:1px solid var(--rule);font:400 var(--type-small)/1.4 var(--ui)}
 #panel .sections-recent-list {display:flex;flex-wrap:wrap;gap:0 .7em}
 #panel .sections-recent-link {padding:.2em 0;min-height:32px}
-.reading-source-pages>summary {display:inline-block;cursor:pointer;color:var(--muted);font:600 var(--type-small)/1.6 var(--ui)}
-.reading-source-pages>summary::-webkit-details-marker {display:none}
-.reading-source-list {margin:.3em 0;white-space:normal}
 :is(#copy,#cramBody,#revisionCards) .memory-aid>.memory-hook>summary {display:list-item;cursor:pointer;margin:0;padding:8px 12px;font:600 var(--type-body)/1.45 var(--ui)}
 
 .reading-source-detail {display:inline-block;vertical-align:baseline}
@@ -104,3 +113,12 @@ body #reader #copy h1.chapter-canonical-title,body #reader #copy h1.chapter-cano
 #reader #copy .reading-number-table th {color:var(--muted);font-weight:600}
 
 @media(max-width:480px){:root[data-text-size=large] #copy :is(p,li,td){letter-spacing:-.012em}}
+
+body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-sources .reading-page-trigger {
+  display:inline!important;vertical-align:baseline;min-width:0!important;min-height:0!important;min-block-size:0!important;
+  min-inline-size:0!important;padding:0;margin:0;background:none;border:0;color:inherit;box-shadow:none;cursor:pointer
+}
+.reading-page-choice[popover] {max-width:min(310px,88vw);margin:auto;padding:12px 16px;border:1px solid var(--rule);border-radius:8px;color:var(--ink);background:var(--surface);font:400 var(--type-control)/1.5 var(--reading)}
+.reading-page-choice[popover]::backdrop {background:rgb(0 0 0 / .32)}
+.reading-page-choice .reading-page-choice-title {margin:0 0 .4em;font-weight:600}
+.reading-page-choice :is(.source-page-choice,.reading-page-close) {display:inline-flex!important;min-height:44px!important;min-width:44px!important;align-items:center;justify-content:center;padding:3px 6px;color:var(--accent);background:none;border:0;text-decoration:none}
