@@ -1354,7 +1354,7 @@ window.HazzardMCQ = (() => {
       const resolved=HazzardEvidence.resolveReferenceTarget(q,ref,bookChapters,practice);
       let {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks}=resolved;
       const assigned=ref?.chapters?.length?ref.chapters.map(String):(q.chapter!=null?[String(q.chapter)]:[]);
-      const isArticleItem=q.chapter==='articles'||/^ima-harrison-/.test(String(q.chapter||''))||(articleIds.has(q.id)&&!(ref?.chapters?.length));
+      const isArticleItem=q.chapter==='articles'||/^ima-harrison-/.test(String(q.chapter||''))||(articleIds.has(q.id)&&!(ref?.chapters?.length)&&!(q.kind==='practice'&&/^\d+$/.test(String(q.chapter??''))));
       const parsedChapters=(parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean);
       const rawCandidates=(q.requiredCard||isArticleItem)?[]:[readChapter,...assigned,...parsedChapters].filter(c=>/^\d+$/.test(String(c))&&evidence.study[c]);
       const studyCandidates=[...new Set(rawCandidates)];
@@ -1385,7 +1385,7 @@ window.HazzardMCQ = (() => {
       }
       if(!readHref&&(q.chapter==='law'||lawIds.has(q.id))){
         readHref='?chapter=law&examBack=1';refLinkHref=readHref;readLabel='Open law text';
-        if(!studyHref&&evidence.study.law){studyHref='?chapter=laws&examBack=1';studyLabel='Chapter summary';}
+        if(!studyHref){studyHref='?chapter=laws&examBack=1';studyLabel='Chapter summary';}
       }
       if(!studyHref&&isArticleItem){studyHref='?chapter=articles&examBack=1';studyLabel='Chapter summary';}
       return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,extraReadLinks,studyHref,studyLabel};
@@ -1476,7 +1476,7 @@ window.HazzardMCQ = (() => {
       if(!cardLink&&!harrisonLink)return;
       const currentTargets=resolveReadingTargets(q)||{};
       const cardReadHref=cardLink?withExamBack(cardLink.getAttribute('href')):'';
-      const cardStudyHref=harrisonLink?withExamBack(harrisonLink.getAttribute('href')):'';
+      const cardStudyHref=harrisonLink?withExamBack(harrisonLink.getAttribute('href')):/[?&]chapter=(?:laws|articles)\b[^#]*#law-card-/.test(cardLink?.getAttribute('href')||'')?withExamBack(cardLink.getAttribute('href')):'';
       const upgraded={...currentTargets};
       if(cardReadHref&&(!currentTargets.readHref||currentTargets.readHref==='?chapter=law&examBack=1'||currentTargets.isChapterOnly)){
         upgraded.readHref=cardReadHref;

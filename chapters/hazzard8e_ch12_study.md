@@ -18,7 +18,7 @@ Study summary of Chapter 12; the book and the full chapter are the reference.
 - In **2015**, an estimated **29%** of Medicare beneficiaries filled a prescription for at least one drug on the 2015 AGS Beers Criteria list of drugs to avoid in older adults (p174).
 - Primary care physicians report limited time, poor awareness of medication harms, and concern about withdrawal or patient criticism as barriers to deprescribing. Review medicines with the team and involve the patient and caregiver (p174).
 - Approximately **20%** of older adults take **10 or more** drugs; eliminating medication overload can improve the outcomes of care (p175).
-- Computerized support and STOPP (Screening Tool of Older Person’s potentially inappropriate Prescriptions)/START (Screening Tool of Alert doctors to the Right Treatment) can identify prescribing problems, but assessment and communication remain team responsibilities (p174-175).
+- Computerized support and STOPP (Screening Tool of Older Person’s potentially inappropriate Prescriptions)/START (Screening Tool to Alert doctors to the Right Treatment) can identify prescribing problems, but assessment and communication remain team responsibilities (p174-175).
 
 > Current practice (not the book): Version 3 contains 133 STOPP criteria for potentially inappropriate treatment and 57 START criteria for possible omissions, including new START sections for coagulation and renal disease. Apply them to indication, prognosis, function and patient preference. [STOPP/START version 3, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584/).
 - Mentation: prevent, identify and manage delirium, dementia and depression. Dementia is not normal aging (p175).

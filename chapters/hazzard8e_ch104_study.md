@@ -141,7 +141,7 @@ Key empiric regimens in Table 104-1 (<a href="?chapter=104#p1672">pp1672</a>–<
 **Tuberculosis**
 - Older adults with tuberculosis present atypically (dizziness, generalized pain, mental dullness; widespread lung infiltrates rather than isolated upper-lobe cavities; reduced serum albumin; p1675).
 - Approximate sensitivities are **~70% for TST** and **~75% for IGRA** (p1675). IGRA requires one blood draw and is unaffected by prior BCG. Neither test distinguishes latent infection from active TB disease. [CDC, latent TB infection](https://www.cdc.gov/tb/hcp/clinical-overview/latent-tuberculosis-infection.html).
-- Previous **BCG can make the TST positive**; IGRA is more specific after BCG (pp1675, 1693–1694). *Asked June 2025.*
+- Previous **BCG can make the TST positive**; IGRA is more specific after BCG (pp1675, [1693–1694](?chapter=105#p1693)). *Asked June 2025.*
 
 **Fever of unknown origin (FUO)**
 - Classic FUO in Hazzard is defined as temperature **above 38.3 °C** for **at least 3 weeks**, undiagnosed after **1 week** of evaluation (p1675); Harrison 22e defines FUO as **38.3 °C or higher** on ≥2 occasions, ≥3 weeks, immunocompetent, undiagnosed after thorough H&P and obligatory workup.

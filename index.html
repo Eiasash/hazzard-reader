@@ -6977,6 +6977,7 @@ async function landAtRoute(url,state,back,snap=null){
   else if(h){
     let t=document.getElementById(h),fallbackLanding=false;
     if(!t&&/^book-(?:table|figure)-\d+-\d+[a-z]$/i.test(h))t=document.getElementById(h.slice(0,-1));
+    if(!t&&/^book-(?:table|figure)-\d+-\d+$/i.test(h))t=document.getElementById(h+'a');
     if(!t&&h.startsWith('exam-')){
       const pm=h.match(/(?:^|-)p(\d+)(?:-|$)/);
       if(pm){t=document.getElementById('p'+pm[1]);if(t)fallbackLanding=true;}
