@@ -63776,7 +63776,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Herpes zoster is caused by reactivation of latent varicella-zoster virus (VZV) from sensory ganglia and is characterized by unilateral, dermatomal pain and rash. Pain in the involved dermatome often precedes the rash by several days.\n**In this transplant recipient taking immunosuppressants, reactivation of latent VZV with impaired cellular immunity explains the presentation.** Increasing age and impaired cellular immunity are the strongest risk factors for herpes zoster, and solid organ transplantation is a listed risk condition.\n\n**A. Primary infection after new exposure.** Nearly all older adults are already latently infected, and exposure of a latently infected person to zoster does not cause zoster or varicella.\n**B. Reactivation with impaired cellular immunity.** All cases of herpes zoster come from reactivation of endogenous VZV, and drugs that impair cellular immunity increase its incidence.\n**C. Bacterial infection of a dermatitis.** Bacterial superinfection can complicate a zoster rash but does not explain dermatomal pain followed by vesicles.\n**D. Drug photosensitivity.** A drug eruption does not explain prodromal pain followed by vesicles confined to adjacent dermatomes.\n\nReference · Hazzard 8e, pp. 1724–1726.",
+    "explanation": "Herpes zoster is reactivation of varicella-zoster virus (VZV) that has stayed latent in a dorsal sensory or cranial nerve ganglion since primary infection earlier in life; it is not caught from another person. The reactivated virus travels down the sensory nerve, so dermatomal burning, tingling or pain usually precedes the unilateral, dermatomal vesicular rash by several days. **Increasing age and impaired cellular immunity are the strongest risk factors for zoster, and solid organ transplant recipients and people taking immunosuppressive drugs are among the listed high-risk groups.**\n\nHe is 68 and five years after kidney transplantation on tacrolimus, mycophenolate and prednisone, which together depress T-cell immunity. Three days of burning pain on one side of the chest followed by vesicles in the adjacent T4–T6 dermatomes is the prodrome-then-rash sequence of his own latent VZV reactivating.\n\n**A. Primary infection after a new exposure.** Primary VZV infection is varicella, a generalized rash, and only a virus-naive person acquires it after exposure. Nearly all older adults are already seropositive and latently infected, and exposure of a latently infected person to zoster causes neither zoster nor varicella; this would fit a seronegative contact who develops chickenpox.\n**B. Reactivation with impaired cellular immunity.** All zoster comes from reactivation of the patient's own latent VZV, and immunosuppressive drugs that impair cellular immunity raise its incidence. A painful prodrome followed by vesicles in contiguous dermatomes on one side is the typical picture.\n**C. Bacterial infection of a dermatitis.** Bacterial superinfection is a complication of an existing zoster rash, which is why lesions are kept clean and dry, not a cause of dermatomal pain followed by vesicles. It would fit spreading redness or pus on a rash that was already there.\n**D. Drug photosensitivity.** An eruption on exposed skin does not explain days of pain in one band of the chest followed by vesicles confined to that band on one side. The dermatomal distribution points to the sensory nerve, not to a drug.\n\nReference · Hazzard 8e, pp. 1724–1727. Harrison 22e, pp. 1505–1506.",
     "ref": "Hazzard Ch 107 — OTHER VIRUSES: HUMAN IMMUNODEFICIENCY VIRUS INFECTION AND HERPES ZOSTER",
     "images": [],
     "topic": 27,
@@ -63798,34 +63798,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Primary infection after new exposure.** Nearly all older adults are already latently infected, and exposure of a latently infected person to zoster does not cause zoster or varicella."
+          "body": ". Primary infection after a new exposure.** Primary VZV infection is varicella, a generalized rash, and only a virus-naive person acquires it after exposure. Nearly all older adults are already seropositive and latently infected, and exposure of a latently infected person to zoster causes neither zoster nor varicella; this would fit a seronegative contact who develops chickenpox."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reactivation with impaired cellular immunity.** All cases of herpes zoster come from reactivation of endogenous VZV, and drugs that impair cellular immunity increase its incidence."
+          "body": ". Reactivation with impaired cellular immunity.** All zoster comes from reactivation of the patient's own latent VZV, and immunosuppressive drugs that impair cellular immunity raise its incidence. A painful prodrome followed by vesicles in contiguous dermatomes on one side is the typical picture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bacterial infection of a dermatitis.** Bacterial superinfection can complicate a zoster rash but does not explain dermatomal pain followed by vesicles."
+          "body": ". Bacterial infection of a dermatitis.** Bacterial superinfection is a complication of an existing zoster rash, which is why lesions are kept clean and dry, not a cause of dermatomal pain followed by vesicles. It would fit spreading redness or pus on a rash that was already there."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Drug photosensitivity.** A drug eruption does not explain prodromal pain followed by vesicles confined to adjacent dermatomes."
+          "body": ". Drug photosensitivity.** An eruption on exposed skin does not explain days of pain in one band of the chest followed by vesicles confined to that band on one side. The dermatomal distribution points to the sensory nerve, not to a drug."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Herpes zoster is caused by reactivation of latent varicella-zoster virus (VZV) from sensory ganglia and is characterized by unilateral, dermatomal pain and rash. Pain in the involved dermatome often precedes the rash by several days.\n**In this transplant recipient taking immunosuppressants, reactivation of latent VZV with impaired cellular immunity explains the presentation.** Increasing age and impaired cellular immunity are the strongest risk factors for herpes zoster, and solid organ transplantation is a listed risk condition.\n"
+        "text": "Herpes zoster is reactivation of varicella-zoster virus (VZV) that has stayed latent in a dorsal sensory or cranial nerve ganglion since primary infection earlier in life; it is not caught from another person. The reactivated virus travels down the sensory nerve, so dermatomal burning, tingling or pain usually precedes the unilateral, dermatomal vesicular rash by several days. **Increasing age and impaired cellular immunity are the strongest risk factors for zoster, and solid organ transplant recipients and people taking immunosuppressive drugs are among the listed high-risk groups.**\n\nHe is 68 and five years after kidney transplantation on tacrolimus, mycophenolate and prednisone, which together depress T-cell immunity. Three days of burning pain on one side of the chest followed by vesicles in the adjacent T4–T6 dermatomes is the prodrome-then-rash sequence of his own latent VZV reactivating.\n"
       },
       {
         "options": [
@@ -63848,7 +63848,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1724–1726."
+        "text": "\nReference · Hazzard 8e, pp. 1724–1727. Harrison 22e, pp. 1505–1506."
       }
     ]
   },
@@ -64146,7 +64146,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Control of latent varicella-zoster virus depends primarily on cellular immune surveillance, and leukemia with a low CD4+ count highlights vulnerability to reactivation. **Impaired cellular immunity and T-cell function is the principal immune defect driving herpes zoster susceptibility.**\n\n**A. Humoral immunity.** Antibody deficiency can occur in chronic lymphocytic leukemia, but impaired cellular immunity rather than humoral immunity is the strongest risk factor for herpes zoster.\n**B. Neutrophil chemotaxis.** Neutrophils defend primarily against pyogenic bacterial and fungal pathogens rather than maintaining control of latent VZV in sensory ganglia.\n**C. Cellular immunity and T-cell function.** Increasing age and diseases or drugs that impair cellular immunity are the cardinal risk factors for VZV reactivation.\n**D. Complement activation.** Complement defects do not account for reactivation of latent VZV or the low CD4+ T-cell count.\n\nReference · Hazzard 8e, pp. 1724–1725.",
+    "explanation": "Latent varicella-zoster virus (VZV) in the sensory ganglia is held in check mainly by cell-mediated (T-cell) immunity. Zoster incidence rises with age and with diseases and drugs that impair cellular immunity: HIV infection, Hodgkin disease, non-Hodgkin lymphomas, leukemia, stem cell or solid organ transplant, systemic lupus erythematosus and immunosuppressive medicines. **Increasing age and impaired cellular immunity are the strongest risk factors for herpes zoster.**\n\nHe is 78, has chronic lymphocytic leukemia, a lymphoid malignancy that causes T-cell dysfunction even off treatment, and a CD4+ count of 180 cells/µL: all three point to impaired T-cell immunity. Lesions over several dermatomes fit the more extensive zoster seen in compromised hosts.\n\n**A. Humoral immunity and antibody production.** CLL does cause hypogammaglobulinemia (in about 85% of patients at some time), and low IgG and IgA are linked to infection risk. But the conditions that raise zoster risk are those that impair cellular immunity, and nearly all older adults are seropositive for VZV yet can still reactivate.\n**B. Neutrophil function and chemotaxis.** In neutropenic patients skin infections are mainly bacterial, then yeasts and molds, and VZV is a rare cause. Nothing in the stem points to a neutrophil defect, and it would not explain a CD4+ count of 180 cells/µL.\n**C. Cellular immunity and T-cell function.** Aging, lymphoid malignancy and a low CD4+ count all impair the T-cell surveillance that keeps VZV latent, the cardinal risk for reactivation.\n**D. Complement activation and function.** Complement defects are not among the conditions listed as raising zoster risk, and a complement defect would not lower the CD4+ count. Nothing in the stem suggests one.\n\nReference · Hazzard 8e, pp. 1724–1725. Harrison 22e, pp. 852, 1506. IDSA skin and soft-tissue infection guideline, 2014.",
     "ref": "Hazzard Ch 107 — OTHER VIRUSES: HUMAN IMMUNODEFICIENCY VIRUS INFECTION AND HERPES ZOSTER",
     "images": [],
     "topic": 27,
@@ -64168,34 +64168,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Humoral immunity.** Antibody deficiency can occur in chronic lymphocytic leukemia, but impaired cellular immunity rather than humoral immunity is the strongest risk factor for herpes zoster."
+          "body": ". Humoral immunity and antibody production.** CLL does cause hypogammaglobulinemia (in about 85% of patients at some time), and low IgG and IgA are linked to infection risk. But the conditions that raise zoster risk are those that impair cellular immunity, and nearly all older adults are seropositive for VZV yet can still reactivate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Neutrophil chemotaxis.** Neutrophils defend primarily against pyogenic bacterial and fungal pathogens rather than maintaining control of latent VZV in sensory ganglia."
+          "body": ". Neutrophil function and chemotaxis.** In neutropenic patients skin infections are mainly bacterial, then yeasts and molds, and VZV is a rare cause. Nothing in the stem points to a neutrophil defect, and it would not explain a CD4+ count of 180 cells/µL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cellular immunity and T-cell function.** Increasing age and diseases or drugs that impair cellular immunity are the cardinal risk factors for VZV reactivation."
+          "body": ". Cellular immunity and T-cell function.** Aging, lymphoid malignancy and a low CD4+ count all impair the T-cell surveillance that keeps VZV latent, the cardinal risk for reactivation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Complement activation.** Complement defects do not account for reactivation of latent VZV or the low CD4+ T-cell count."
+          "body": ". Complement activation and function.** Complement defects are not among the conditions listed as raising zoster risk, and a complement defect would not lower the CD4+ count. Nothing in the stem suggests one."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Control of latent varicella-zoster virus depends primarily on cellular immune surveillance, and leukemia with a low CD4+ count highlights vulnerability to reactivation. **Impaired cellular immunity and T-cell function is the principal immune defect driving herpes zoster susceptibility.**\n"
+        "text": "Latent varicella-zoster virus (VZV) in the sensory ganglia is held in check mainly by cell-mediated (T-cell) immunity. Zoster incidence rises with age and with diseases and drugs that impair cellular immunity: HIV infection, Hodgkin disease, non-Hodgkin lymphomas, leukemia, stem cell or solid organ transplant, systemic lupus erythematosus and immunosuppressive medicines. **Increasing age and impaired cellular immunity are the strongest risk factors for herpes zoster.**\n\nHe is 78, has chronic lymphocytic leukemia, a lymphoid malignancy that causes T-cell dysfunction even off treatment, and a CD4+ count of 180 cells/µL: all three point to impaired T-cell immunity. Lesions over several dermatomes fit the more extensive zoster seen in compromised hosts.\n"
       },
       {
         "options": [
@@ -64218,7 +64218,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1724–1725."
+        "text": "\nReference · Hazzard 8e, pp. 1724–1725. Harrison 22e, pp. 852, 1506. IDSA skin and soft-tissue infection guideline, 2014."
       }
     ],
     "content_changed": true
@@ -64331,7 +64331,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Exposure of a virus-naive person to vesicular herpes zoster lesions transmits exogenous VZV via direct contact, airborne spread, or droplet nuclei. **Because this represents a first VZV infection rather than reactivation, the exposed susceptible individual develops generalized varicella.**\n\n**A. Unilateral dermatomal eruption.** Herpes zoster arises solely from reactivation of endogenous latent VZV in sensory ganglia, not from exogenous exposure to another person's rash.\n**B. Generalized varicella.** Primary VZV infection in a susceptible host exposed to shingles lesions manifests as varicella (chickenpox).\n**C. Recurrent mucocutaneous vesicles.** Multiple recurrences of localized vesicles at oral or genital sites are characteristic of herpes simplex rather than primary VZV infection.\n**D. Dermatomal neuralgia without rash.** Acute dermatomal pain without a skin eruption describes zoster sine herpete, a manifestation of endogenous VZV reactivation.\n\nReference · Hazzard 8e, pp. 1724–1727.",
+    "explanation": "Varicella-zoster virus (VZV) passes from person to person by direct contact or by airborne or droplet nuclei when a virus-naive person is exposed to the vesicles of varicella or of herpes zoster; that person may then develop varicella (chickenpox), the primary infection. Nearly all older adults are already seropositive and latently infected, and their exposure to zoster causes neither zoster nor varicella. **Zoster always comes from reactivation of the patient's own latent VZV, so a susceptible contact of a shingles patient gets chickenpox, not shingles.**\n\nThe contact has never had VZV infection or vaccine, so virus caught from the shingles lesions produces a first, primary infection: generalized varicella.\n\n**A. A painful unilateral eruption in one dermatome.** That is zoster, which needs virus already latent in a ganglion from an earlier primary infection and cannot be acquired from another person. It could appear in this contact years later, after the varicella.\n**B. Generalized varicella with successive crops of vesicles.** Primary infection in a susceptible host is varicella: a generalized vesicular rash, starting on the trunk and face, whose lesions appear in successive crops over 2 to 4 days.\n**C. Recurrent vesicles at a mucocutaneous border.** Repeated vesicles at the same oral or genital site point to herpes simplex, which is favored by younger age, multiple recurrences and no chronic pain. Primary VZV infection is neither recurrent nor localized.\n**D. Dermatomal neuralgia without a rash.** Acute dermatomal pain without ever developing a rash is zoster sine herpete, a form of reactivation in someone already latently infected, not a primary infection.\n\nReference · Hazzard 8e, pp. 1725–1727. Harrison 22e, pp. 1505–1506.",
     "ref": "Hazzard Ch 107 — OTHER VIRUSES: HUMAN IMMUNODEFICIENCY VIRUS INFECTION AND HERPES ZOSTER",
     "images": [],
     "topic": 27,
@@ -64353,34 +64353,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Unilateral dermatomal eruption.** Herpes zoster arises solely from reactivation of endogenous latent VZV in sensory ganglia, not from exogenous exposure to another person's rash."
+          "body": ". A painful unilateral eruption in one dermatome.** That is zoster, which needs virus already latent in a ganglion from an earlier primary infection and cannot be acquired from another person. It could appear in this contact years later, after the varicella."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Generalized varicella.** Primary VZV infection in a susceptible host exposed to shingles lesions manifests as varicella (chickenpox)."
+          "body": ". Generalized varicella with successive crops of vesicles.** Primary infection in a susceptible host is varicella: a generalized vesicular rash, starting on the trunk and face, whose lesions appear in successive crops over 2 to 4 days."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recurrent mucocutaneous vesicles.** Multiple recurrences of localized vesicles at oral or genital sites are characteristic of herpes simplex rather than primary VZV infection."
+          "body": ". Recurrent vesicles at a mucocutaneous border.** Repeated vesicles at the same oral or genital site point to herpes simplex, which is favored by younger age, multiple recurrences and no chronic pain. Primary VZV infection is neither recurrent nor localized."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dermatomal neuralgia without rash.** Acute dermatomal pain without a skin eruption describes zoster sine herpete, a manifestation of endogenous VZV reactivation."
+          "body": ". Dermatomal neuralgia without a rash.** Acute dermatomal pain without ever developing a rash is zoster sine herpete, a form of reactivation in someone already latently infected, not a primary infection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Exposure of a virus-naive person to vesicular herpes zoster lesions transmits exogenous VZV via direct contact, airborne spread, or droplet nuclei. **Because this represents a first VZV infection rather than reactivation, the exposed susceptible individual develops generalized varicella.**\n"
+        "text": "Varicella-zoster virus (VZV) passes from person to person by direct contact or by airborne or droplet nuclei when a virus-naive person is exposed to the vesicles of varicella or of herpes zoster; that person may then develop varicella (chickenpox), the primary infection. Nearly all older adults are already seropositive and latently infected, and their exposure to zoster causes neither zoster nor varicella. **Zoster always comes from reactivation of the patient's own latent VZV, so a susceptible contact of a shingles patient gets chickenpox, not shingles.**\n\nThe contact has never had VZV infection or vaccine, so virus caught from the shingles lesions produces a first, primary infection: generalized varicella.\n"
       },
       {
         "options": [
@@ -64403,7 +64403,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1724–1727."
+        "text": "\nReference · Hazzard 8e, pp. 1725–1727. Harrison 22e, pp. 1505–1506."
       }
     ],
     "content_changed": true
@@ -64424,7 +64424,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Herpes zoster can injure sensory nerves, leaving burning dermatomal pain that disrupts sleep and daily activities after the cutaneous eruption heals. **Pain persisting 90 or more days after rash onset defines postherpetic neuralgia.**\n\n**A. Prodromal pain.** Prodromal dermatomal symptoms precede the visible eruption by days rather than persisting months after the rash heals.\n**B. Postherpetic neuralgia.** Burning dermatomal pain that continues 90 or more days after rash onset and impairs sleep matches the definition and clinical course of PHN.\n**C. Zoster sine herpete.** This term describes acute dermatomal neuralgia occurring without ever developing a skin eruption, whereas this patient had a documented rash.\n**D. Acute neuritis.** Acute herpes zoster–associated neuritis occurs during the initial eruption and does not describe pain persisting beyond 90 days.\n\nReference · Hazzard 8e, pp. 1725–1726.",
+    "explanation": "Postherpetic neuralgia (PHN) is pain 90 or more days after rash onset, and it is the most feared complication of zoster in older adults. The pain may be spontaneous (constant burning or aching, or brief shock-like pains) or evoked: allodynia, pain from an innocuous stimulus such as clothes or bed sheets, and hyperpathia, exaggerated pain after a mildly painful stimulus; it disturbs sleep, daily activities and mood. **The clock for PHN starts at rash onset, not at healing: pain 90 or more days after the rash appeared is PHN.**\n\nShe had a documented zoster rash treated with acyclovir, the rash healed, and burning pain in the same area still disturbs her sleep more than 90 days after rash onset. Methotrexate and prednisone raise her zoster risk but do not change the definition.\n\n**A. Prodromal pain before the eruption.** Prodromal dermatomal pain precedes the rash, usually by a few days and occasionally by more than a week. It would fit pain before any vesicles appeared, not months after the rash healed.\n**B. Postherpetic neuralgia after the eruption.** Burning dermatomal pain 90 or more days after rash onset that interferes with sleep is PHN; early antivirals shorten chronic pain but do not abolish the risk.\n**C. Zoster sine herpete.** This is acute dermatomal neuralgia in a patient who never develops a skin eruption. She had a visible rash, so the term does not apply.\n**D. Acute neuritis of the initial eruption.** Zoster-associated acute neuritis is the dermatomal pain of the acute attack, sometimes starting days or weeks after the rash. Pain that persists 90 or more days after rash onset has crossed into PHN.\n\nReference · Hazzard 8e, pp. 1725–1727.",
     "ref": "Hazzard Ch 107 — OTHER VIRUSES: HUMAN IMMUNODEFICIENCY VIRUS INFECTION AND HERPES ZOSTER",
     "images": [],
     "topic": 27,
@@ -64446,34 +64446,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prodromal pain.** Prodromal dermatomal symptoms precede the visible eruption by days rather than persisting months after the rash heals."
+          "body": ". Prodromal pain before the eruption.** Prodromal dermatomal pain precedes the rash, usually by a few days and occasionally by more than a week. It would fit pain before any vesicles appeared, not months after the rash healed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Postherpetic neuralgia.** Burning dermatomal pain that continues 90 or more days after rash onset and impairs sleep matches the definition and clinical course of PHN."
+          "body": ". Postherpetic neuralgia after the eruption.** Burning dermatomal pain 90 or more days after rash onset that interferes with sleep is PHN; early antivirals shorten chronic pain but do not abolish the risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Zoster sine herpete.** This term describes acute dermatomal neuralgia occurring without ever developing a skin eruption, whereas this patient had a documented rash."
+          "body": ". Zoster sine herpete.** This is acute dermatomal neuralgia in a patient who never develops a skin eruption. She had a visible rash, so the term does not apply."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Acute neuritis.** Acute herpes zoster–associated neuritis occurs during the initial eruption and does not describe pain persisting beyond 90 days."
+          "body": ". Acute neuritis of the initial eruption.** Zoster-associated acute neuritis is the dermatomal pain of the acute attack, sometimes starting days or weeks after the rash. Pain that persists 90 or more days after rash onset has crossed into PHN."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Herpes zoster can injure sensory nerves, leaving burning dermatomal pain that disrupts sleep and daily activities after the cutaneous eruption heals. **Pain persisting 90 or more days after rash onset defines postherpetic neuralgia.**\n"
+        "text": "Postherpetic neuralgia (PHN) is pain 90 or more days after rash onset, and it is the most feared complication of zoster in older adults. The pain may be spontaneous (constant burning or aching, or brief shock-like pains) or evoked: allodynia, pain from an innocuous stimulus such as clothes or bed sheets, and hyperpathia, exaggerated pain after a mildly painful stimulus; it disturbs sleep, daily activities and mood. **The clock for PHN starts at rash onset, not at healing: pain 90 or more days after the rash appeared is PHN.**\n\nShe had a documented zoster rash treated with acyclovir, the rash healed, and burning pain in the same area still disturbs her sleep more than 90 days after rash onset. Methotrexate and prednisone raise her zoster risk but do not change the definition.\n"
       },
       {
         "options": [
@@ -64496,7 +64496,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1725–1726."
+        "text": "\nReference · Hazzard 8e, pp. 1725–1727."
       }
     ]
   },
@@ -64516,7 +64516,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Recombinant zoster vaccine contains a varicella-zoster virus surface protein and an adjuvant called AS01B. The protein gives the immune system a specific target.\n**The adjuvant stimulates the innate response, strengthening the response to the vaccine antigen.**\n\n**A. Inhibit viral replication.** This describes an antiviral drug effect. The adjuvant does not treat virus in a sensory ganglion.\n**B. Attenuate a live virus.** This recombinant vaccine presents a protein and contains no replicating vaccine virus.\n**C. Enhance innate activation.** AS01B amplifies the response to the glycoprotein E antigen.\n**D. Provide ready-made antibodies.** Passive immunization supplies antibodies. This vaccine induces the recipient's own response.\n\nReference · Hazzard 8e, p. 1728, Recombinant Zoster Vaccine.",
+    "explanation": "The adjuvanted recombinant zoster vaccine (RZV, Shingrix) has two components: recombinant varicella-zoster virus surface glycoprotein E (gE), the antigen, and the AS01B adjuvant system, monophosphoryl lipid A and the saponin QS-21 in a liposomal formulation. **The gE antigen elicits the immune response against VZV, while the adjuvant strongly potentiates it by enhancing the innate immune response to the antigen.** It contains no live virus; two intramuscular doses 2 to 6 months apart are recommended for immunocompetent adults aged 50 or older.\n\nThe question asks only what the adjuvant does: AS01B stimulates innate immunity so that the specific response to gE is much stronger.\n\n**A. Inhibiting viral replication in the ganglia.** That is what antivirals do: acyclovir, famciclovir and valacyclovir become triphosphates that block VZV DNA polymerase. A vaccine adjuvant has no antiviral action.\n**B. Attenuating a live virus.** An attenuated live virus belonged to zoster vaccine live (Zostavax), no longer available in the United States since November 2020. RZV is a subunit vaccine with no replicating virus, which is why it can be given to immunocompromised adults.\n**C. Enhancing the innate response to the antigen.** AS01B amplifies the innate response, so that the gE antigen produces a strong VZV-specific response.\n**D. Replacing the antigen with ready-made antibodies.** Ready-made antibodies are passive immunization, such as varicella-zoster immune globulin given to susceptible high-risk contacts after exposure. RZV makes the recipient produce his own response.\n\nReference · Hazzard 8e, pp. 1727–1729. Harrison 22e, p. 1507. ACIP recombinant zoster vaccine recommendations, 2018 and 2022.",
     "ref": "Hazzard 8e Ch107, p1728, recombinant zoster vaccine.",
     "images": [],
     "topic": 44,
@@ -64537,34 +64537,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inhibit viral replication.** This describes an antiviral drug effect. The adjuvant does not treat virus in a sensory ganglion."
+          "body": ". Inhibiting viral replication in the ganglia.** That is what antivirals do: acyclovir, famciclovir and valacyclovir become triphosphates that block VZV DNA polymerase. A vaccine adjuvant has no antiviral action."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Attenuate a live virus.** This recombinant vaccine presents a protein and contains no replicating vaccine virus."
+          "body": ". Attenuating a live virus.** An attenuated live virus belonged to zoster vaccine live (Zostavax), no longer available in the United States since November 2020. RZV is a subunit vaccine with no replicating virus, which is why it can be given to immunocompromised adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Enhance innate activation.** AS01B amplifies the response to the glycoprotein E antigen."
+          "body": ". Enhancing the innate response to the antigen.** AS01B amplifies the innate response, so that the gE antigen produces a strong VZV-specific response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Provide ready-made antibodies.** Passive immunization supplies antibodies. This vaccine induces the recipient's own response."
+          "body": ". Replacing the antigen with ready-made antibodies.** Ready-made antibodies are passive immunization, such as varicella-zoster immune globulin given to susceptible high-risk contacts after exposure. RZV makes the recipient produce his own response."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Recombinant zoster vaccine contains a varicella-zoster virus surface protein and an adjuvant called AS01B. The protein gives the immune system a specific target.\n**The adjuvant stimulates the innate response, strengthening the response to the vaccine antigen.**\n"
+        "text": "The adjuvanted recombinant zoster vaccine (RZV, Shingrix) has two components: recombinant varicella-zoster virus surface glycoprotein E (gE), the antigen, and the AS01B adjuvant system, monophosphoryl lipid A and the saponin QS-21 in a liposomal formulation. **The gE antigen elicits the immune response against VZV, while the adjuvant strongly potentiates it by enhancing the innate immune response to the antigen.** It contains no live virus; two intramuscular doses 2 to 6 months apart are recommended for immunocompetent adults aged 50 or older.\n\nThe question asks only what the adjuvant does: AS01B stimulates innate immunity so that the specific response to gE is much stronger.\n"
       },
       {
         "options": [
@@ -64587,7 +64587,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1728, Recombinant Zoster Vaccine."
+        "text": "\nReference · Hazzard 8e, pp. 1727–1729. Harrison 22e, p. 1507. ACIP recombinant zoster vaccine recommendations, 2018 and 2022."
       }
     ],
     "sourceOptionOrder": true,
@@ -172283,7 +172283,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Acyclovir is cleared primarily by the kidneys, so reduced kidney clearance can lead to drug accumulation in older adults. **Assess baseline renal function to adjust acyclovir dosing appropriately.**\n\n**A. Hepatic transaminase levels.** Transaminases reflect hepatocellular injury and are not used to adjust oral acyclovir dosing.\n**B. Peripheral leukocyte count.** White blood cell counts help evaluate immune status or infection but do not guide acyclovir dose adjustment.\n**C. Serum albumin concentration.** Albumin levels affect highly protein-bound medications rather than acyclovir dose selection.\n**D. Baseline renal function.** Table 107-1 explicitly footnotes all acyclovir regimens for herpes zoster with the instruction to adjust acyclovir dosing for renal function.\n\nReference · Hazzard 8e, p. 1727, Table 107-1.",
+    "explanation": "Acyclovir is cleared by the kidneys, and every acyclovir regimen for zoster carries the instruction to adjust acyclovir dosing for renal function. For oral acyclovir 800 mg five times a day the label keeps the 4-hourly schedule above a creatinine clearance of 25 mL/min/1.73 m², lengthens it to every 8 hours at 10–25 and to every 12 hours below 10; valacyclovir and intravenous acyclovir have their own renal tables. **Estimate creatinine clearance before the first dose of acyclovir in an older adult, because older adults are more likely to have reduced renal function and to suffer renal and central nervous system adverse effects (agitation, confusion, hallucinations) when the dose is too high for it.**\n\nA 78-year-old with hypertension is starting the full oral regimen; the only parameter that changes the acyclovir dose is renal function, so it is measured at baseline.\n\n**A. Hepatic transaminase levels.** The acyclovir label adjusts the dose for creatinine clearance only, with no hepatic adjustment. Transaminases would matter for a drug cleared by the liver, not for this renally cleared antiviral.\n**B. Peripheral leukocyte count.** The white cell count says something about infection or the marrow, not about acyclovir exposure. Immune status changes the drug and route (intravenous acyclovir 10 mg/kg for severe compromise), not the oral dose.\n**C. Serum albumin concentration.** Acyclovir is only 9% to 33% bound to plasma proteins, so albumin does not change its free level or its dose.\n**D. Baseline renal function.** Creatinine clearance sets the acyclovir dosing interval, and dose reduction for renal impairment prevents accumulation in older adults.\n\nReference · Hazzard 8e, p. 1727, Table 107-1. Acyclovir and valacyclovir prescribing information (FDA).",
     "ref": "Hazzard Ch 107 — OTHER VIRUSES: HUMAN IMMUNODEFICIENCY VIRUS INFECTION AND HERPES ZOSTER",
     "images": [],
     "topic": 5,
@@ -172304,34 +172304,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hepatic transaminase levels.** Transaminases reflect hepatocellular injury and are not used to adjust oral acyclovir dosing."
+          "body": ". Hepatic transaminase levels.** The acyclovir label adjusts the dose for creatinine clearance only, with no hepatic adjustment. Transaminases would matter for a drug cleared by the liver, not for this renally cleared antiviral."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Peripheral leukocyte count.** White blood cell counts help evaluate immune status or infection but do not guide acyclovir dose adjustment."
+          "body": ". Peripheral leukocyte count.** The white cell count says something about infection or the marrow, not about acyclovir exposure. Immune status changes the drug and route (intravenous acyclovir 10 mg/kg for severe compromise), not the oral dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum albumin concentration.** Albumin levels affect highly protein-bound medications rather than acyclovir dose selection."
+          "body": ". Serum albumin concentration.** Acyclovir is only 9% to 33% bound to plasma proteins, so albumin does not change its free level or its dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Baseline renal function.** Table 107-1 explicitly footnotes all acyclovir regimens for herpes zoster with the instruction to adjust acyclovir dosing for renal function."
+          "body": ". Baseline renal function.** Creatinine clearance sets the acyclovir dosing interval, and dose reduction for renal impairment prevents accumulation in older adults."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Acyclovir is cleared primarily by the kidneys, so reduced kidney clearance can lead to drug accumulation in older adults. **Assess baseline renal function to adjust acyclovir dosing appropriately.**\n"
+        "text": "Acyclovir is cleared by the kidneys, and every acyclovir regimen for zoster carries the instruction to adjust acyclovir dosing for renal function. For oral acyclovir 800 mg five times a day the label keeps the 4-hourly schedule above a creatinine clearance of 25 mL/min/1.73 m², lengthens it to every 8 hours at 10–25 and to every 12 hours below 10; valacyclovir and intravenous acyclovir have their own renal tables. **Estimate creatinine clearance before the first dose of acyclovir in an older adult, because older adults are more likely to have reduced renal function and to suffer renal and central nervous system adverse effects (agitation, confusion, hallucinations) when the dose is too high for it.**\n\nA 78-year-old with hypertension is starting the full oral regimen; the only parameter that changes the acyclovir dose is renal function, so it is measured at baseline.\n"
       },
       {
         "options": [
@@ -172354,7 +172354,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1727, Table 107-1."
+        "text": "\nReference · Hazzard 8e, p. 1727, Table 107-1. Acyclovir and valacyclovir prescribing information (FDA)."
       }
     ],
     "content_changed": true
@@ -176791,7 +176791,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Randomized controlled trials show that early systemic antiviral therapy started within 72 hours of rash onset reduces acute pain and shortens the duration of chronic pain in older adults with herpes zoster. **Oral valacyclovir 1 g three times daily (every 8 hours) for 7 days is an appropriate first-line regimen for this immunocompetent patient presenting at 48 hours.**\n\n**A. Oral gabapentin.** Gabapentin is an adjuvant option considered when moderate-to-severe pain remains inadequately relieved by antivirals and analgesics, not a substitute for initial antiviral therapy.\n**B. Oral valacyclovir.** Started within the 72-hour window in an immunocompetent older adult, a 7-day course reduces acute pain and the duration of chronic pain with less frequent dosing than acyclovir.\n**C. Topical acyclovir.** Topical antiviral therapy is not effective for herpes zoster regardless of when it is initiated.\n**D. Oral prednisone.** Corticosteroids do not prevent postherpetic neuralgia, are avoided for routine use, and when prescribed for selected acute indications must always accompany antiviral therapy rather than be given alone.\n\nReference · Hazzard 8e, pp. 1727–1728, Table 107-1.",
+    "explanation": "Early oral antiviral therapy is the core of zoster treatment in older adults: in randomized trials acyclovir 800 mg five times a day, famciclovir 500 mg every 8 hours or valacyclovir 1 g three times a day, each for 7 days, reduced acute pain and the duration of chronic pain when started within 72 hours of rash onset. Valacyclovir and famciclovir are prodrugs with higher blood levels and less frequent dosing; analgesia is scheduled alongside. **An immunocompetent older adult seen within 72 hours of rash onset gets a 7-day course of an oral antiviral; topical antivirals do not work and steroids are never given alone.**\n\nShe is immunocompetent, has truncal zoster without eye involvement and is seen at 48 hours, inside the window; with normal renal function valacyclovir 1 g three times a day for 7 days needs no adjustment (it is reduced when creatinine clearance falls below 50 mL/min).\n\n**A. Oral gabapentin titrated to tolerance.** Gabapentin or pregabalin is considered when moderate-to-severe acute pain is inadequately relieved by antivirals with oral analgesics and/or corticosteroids, balanced against sedation, dizziness, ataxia and edema. It adds to antiviral therapy and does not replace it.\n**B. Oral valacyclovir for seven days.** Valacyclovir 1 g every 8 hours for 7 days, started within 72 hours, reduces acute pain and the duration of chronic pain with three doses a day instead of acyclovir's five; it is labeled for zoster in immunocompetent adults, her situation.\n**C. Topical acyclovir on the skin.** Topical antiviral therapy is not an effective treatment of zoster, whenever it is started.\n**D. Oral prednisone with a taper.** Corticosteroids do not prevent postherpetic neuralgia, carry the risk of VZV dissemination and adverse effects in older adults, and are not for routine use. If prescribed for moderate-to-severe acute pain unrelieved by antivirals and analgesics, or for facial paralysis, they are always given with an antiviral, never instead of one.\n\nReference · Hazzard 8e, pp. 1727–1728, Table 107-1. Valacyclovir prescribing information (FDA).",
     "ref": "Hazzard Ch 107 — OTHER VIRUSES: HUMAN IMMUNODEFICIENCY VIRUS INFECTION AND HERPES ZOSTER",
     "images": [],
     "topic": 27,
@@ -176813,34 +176813,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral gabapentin.** Gabapentin is an adjuvant option considered when moderate-to-severe pain remains inadequately relieved by antivirals and analgesics, not a substitute for initial antiviral therapy."
+          "body": ". Oral gabapentin titrated to tolerance.** Gabapentin or pregabalin is considered when moderate-to-severe acute pain is inadequately relieved by antivirals with oral analgesics and/or corticosteroids, balanced against sedation, dizziness, ataxia and edema. It adds to antiviral therapy and does not replace it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral valacyclovir.** Started within the 72-hour window in an immunocompetent older adult, a 7-day course reduces acute pain and the duration of chronic pain with less frequent dosing than acyclovir."
+          "body": ". Oral valacyclovir for seven days.** Valacyclovir 1 g every 8 hours for 7 days, started within 72 hours, reduces acute pain and the duration of chronic pain with three doses a day instead of acyclovir's five; it is labeled for zoster in immunocompetent adults, her situation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Topical acyclovir.** Topical antiviral therapy is not effective for herpes zoster regardless of when it is initiated."
+          "body": ". Topical acyclovir on the skin.** Topical antiviral therapy is not an effective treatment of zoster, whenever it is started."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oral prednisone.** Corticosteroids do not prevent postherpetic neuralgia, are avoided for routine use, and when prescribed for selected acute indications must always accompany antiviral therapy rather than be given alone."
+          "body": ". Oral prednisone with a taper.** Corticosteroids do not prevent postherpetic neuralgia, carry the risk of VZV dissemination and adverse effects in older adults, and are not for routine use. If prescribed for moderate-to-severe acute pain unrelieved by antivirals and analgesics, or for facial paralysis, they are always given with an antiviral, never instead of one."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Randomized controlled trials show that early systemic antiviral therapy started within 72 hours of rash onset reduces acute pain and shortens the duration of chronic pain in older adults with herpes zoster. **Oral valacyclovir 1 g three times daily (every 8 hours) for 7 days is an appropriate first-line regimen for this immunocompetent patient presenting at 48 hours.**\n"
+        "text": "Early oral antiviral therapy is the core of zoster treatment in older adults: in randomized trials acyclovir 800 mg five times a day, famciclovir 500 mg every 8 hours or valacyclovir 1 g three times a day, each for 7 days, reduced acute pain and the duration of chronic pain when started within 72 hours of rash onset. Valacyclovir and famciclovir are prodrugs with higher blood levels and less frequent dosing; analgesia is scheduled alongside. **An immunocompetent older adult seen within 72 hours of rash onset gets a 7-day course of an oral antiviral; topical antivirals do not work and steroids are never given alone.**\n\nShe is immunocompetent, has truncal zoster without eye involvement and is seen at 48 hours, inside the window; with normal renal function valacyclovir 1 g three times a day for 7 days needs no adjustment (it is reduced when creatinine clearance falls below 50 mL/min).\n"
       },
       {
         "options": [
@@ -176863,7 +176863,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1727–1728, Table 107-1."
+        "text": "\nReference · Hazzard 8e, pp. 1727–1728, Table 107-1. Valacyclovir prescribing information (FDA)."
       }
     ],
     "content_changed": true
@@ -192227,7 +192227,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Herpes zoster treatment depends on immune status. Immunocompetent older adults, and those with mild immune compromise, take an oral agent: valacyclovir 1 g every 8 hours, famciclovir 500 mg every 8 hours or acyclovir 800 mg five times a day, for 7 days (7–10 days with mild compromise). **In severe immune compromise, such as cancer and particularly a lymphoproliferative malignancy, and in disseminated zoster, treatment starts with intravenous acyclovir 10 mg/kg every 8 hours, adjusted for renal function.** Intravenous acyclovir reduces visceral complications; the oral drugs are for low-risk hosts.\n\nShe has chronic lymphocytic leukemia, a lymphoproliferative malignancy, is frail and was admitted to hospital, and the photograph shows a dense band of lesions on one side of the back with many lesions scattered far beyond it, that is, disseminated zoster. The stem gives the two numbers the dose needs: at 70 kg, 10 mg/kg is 700 mg, and with no renal failure no reduction is needed, so 700 mg intravenously every 8 hours.\n\n**A. Oral acyclovir 800 mg five times daily.** This is the oral acyclovir regimen for an immunocompetent or mildly immunocompromised older adult, for 7 days or 7–10 days with mild compromise. It is too little for a severely immunocompromised patient with disseminated lesions, who needs intravenous treatment at least at the outset.\n**B. Oral valacyclovir 1 g three times daily.** Valacyclovir is the preferred oral drug for localized zoster, with better pharmacokinetics than oral acyclovir, and it also suits low-risk immunocompromised hosts. A patient with a lymphoproliferative malignancy and disseminated zoster is severely immunocompromised, so intravenous acyclovir comes first; valacyclovir would be right if she were immunocompetent or at low risk with zoster in one dermatome.\n**C. Intravenous acyclovir 700 mg three times daily.** This is 10 mg/kg every 8 hours at her 70 kg, the regimen for severe immune compromise and disseminated zoster. With normal renal function the dose needs no reduction; it is adjusted if kidney function falls.\n**D. Add prednisone 60 mg daily.** Corticosteroids do not prevent postherpetic neuralgia, and the risk of dissemination and their adverse effects in older adults argue against routine use. The prednisone course (60 mg, then 30 mg, then 15 mg a day, a week each, always with an antiviral) was for relatively healthy older people with moderate or severe pain, not for a frail immunocompromised patient whose zoster has already spread.\n\nTrap: valacyclovir is the best oral drug for ordinary zoster, but a lymphoproliferative malignancy with disseminated lesions calls for intravenous acyclovir dosed by weight.\n\nReference · Hazzard 8e, pp. 1727–1728, Table 107-1. Harrison 22e, pp. 1486, 1507.",
+    "explanation": "Zoster treatment follows the host's immune status and the extent of the rash. An immunocompetent older adult with zoster in one dermatome takes oral valacyclovir 1 g three times a day, famciclovir 500 mg every 8 hours or acyclovir 800 mg five times a day for 7 days (7–10 days with mild compromise), started within 72 hours of rash onset. **Severe immune compromise, such as a lymphoproliferative malignancy like chronic lymphocytic leukemia, and disseminated zoster are treated, at least at the outset, with intravenous acyclovir 10 mg/kg every 8 hours, adjusted for renal function.** Oral drugs are kept for mild disease with transient immune suppression, or to finish the course after a response to intravenous acyclovir.\n\nTwo clues decide it. Chronic lymphocytic leukemia impairs T-cell and antibody immunity by itself, and treatment only adds to that baseline risk, so 'untreated' does not mean immunocompetent. The photograph shows a dense band on one side of the back with lesions scattered over the whole back, far beyond that dermatome: cutaneous dissemination. The dose: 10 mg/kg × 70 kg = 700 mg every 8 hours (three times a day), infused over 1 hour; with no renal failure the 8-hour interval stands.\n\n**A. Oral acyclovir 800 mg five times daily.** This is the oral acyclovir regimen for localized zoster in an immunocompetent or mildly compromised older adult, for 7 days (7–10 with mild compromise). With an oral bioavailability of only 10–20% it is not the drug for disseminated zoster in a severely compromised host.\n**B. Oral valacyclovir 1 g three times daily.** The dose is right for the best oral drug, and that is the trap: valacyclovir is labeled for zoster in immunocompetent adults, and its efficacy and safety in disseminated zoster and in immunocompromised patients are not established. It would be right for an immunocompetent or mildly compromised older adult with zoster in one dermatome seen within 72 hours (1 g every 12 hours at a creatinine clearance of 30–49 mL/min), and here it can finish the course once the lesions respond to intravenous acyclovir.\n**C. Intravenous acyclovir 700 mg three times daily.** This is 10 mg/kg every 8 hours at her 70 kg, for 7 days (7–10 days in the antiviral table), given with adequate hydration. The interval lengthens as kidney function falls: every 12 hours at a creatinine clearance of 25–50 mL/min/1.73 m², every 24 hours at 10–25 and half the dose every 24 hours below 10; an obese patient is dosed on ideal body weight.\n**D. Add prednisone 60 mg daily.** Corticosteroids do not prevent postherpetic neuralgia, and the risk of VZV dissemination and their adverse effects in older adults argue against routine use; here the virus has already disseminated. The 60, 30 and 15 mg weekly course, always with an antiviral, suits a relatively healthy older adult with moderate or severe acute pain unrelieved by antivirals and analgesics.\n\nTrap: the correct dose of the preferred oral drug and 'CLL without treatment' both pull toward valacyclovir; untreated CLL is still an immunosuppressive lymphoid malignancy, and lesions beyond the dermatome are dissemination.\n\nReference · Hazzard 8e, pp. 1725, 1727–1728, Table 107-1. Harrison 22e, pp. 852, 1486, 1506–1507, Table 196-1. IDSA skin and soft-tissue infection guideline, 2014. Acyclovir sodium injection and valacyclovir prescribing information (FDA).\n\nKey note: Table 107-1 (p1727) prints the severe-compromise regimen as 'Acyclovir 10mg/kg every 8 hours for 7–10 days' without a route; the weight-based dose is the intravenous one (Harrison 22e, pp. 1486, 1507; acyclovir injection label).",
     "ref": "Harrison · pp. 1356-1357",
     "images": [
       "data/mcq/images/5f266767583508577fd9.png"
@@ -192251,34 +192251,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral acyclovir 800 mg five times daily.** This is the oral acyclovir regimen for an immunocompetent or mildly immunocompromised older adult, for 7 days or 7–10 days with mild compromise. It is too little for a severely immunocompromised patient with disseminated lesions, who needs intravenous treatment at least at the outset."
+          "body": ". Oral acyclovir 800 mg five times daily.** This is the oral acyclovir regimen for localized zoster in an immunocompetent or mildly compromised older adult, for 7 days (7–10 with mild compromise). With an oral bioavailability of only 10–20% it is not the drug for disseminated zoster in a severely compromised host."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oral valacyclovir 1 g three times daily.** Valacyclovir is the preferred oral drug for localized zoster, with better pharmacokinetics than oral acyclovir, and it also suits low-risk immunocompromised hosts. A patient with a lymphoproliferative malignancy and disseminated zoster is severely immunocompromised, so intravenous acyclovir comes first; valacyclovir would be right if she were immunocompetent or at low risk with zoster in one dermatome."
+          "body": ". Oral valacyclovir 1 g three times daily.** The dose is right for the best oral drug, and that is the trap: valacyclovir is labeled for zoster in immunocompetent adults, and its efficacy and safety in disseminated zoster and in immunocompromised patients are not established. It would be right for an immunocompetent or mildly compromised older adult with zoster in one dermatome seen within 72 hours (1 g every 12 hours at a creatinine clearance of 30–49 mL/min), and here it can finish the course once the lesions respond to intravenous acyclovir."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous acyclovir 700 mg three times daily.** This is 10 mg/kg every 8 hours at her 70 kg, the regimen for severe immune compromise and disseminated zoster. With normal renal function the dose needs no reduction; it is adjusted if kidney function falls."
+          "body": ". Intravenous acyclovir 700 mg three times daily.** This is 10 mg/kg every 8 hours at her 70 kg, for 7 days (7–10 days in the antiviral table), given with adequate hydration. The interval lengthens as kidney function falls: every 12 hours at a creatinine clearance of 25–50 mL/min/1.73 m², every 24 hours at 10–25 and half the dose every 24 hours below 10; an obese patient is dosed on ideal body weight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add prednisone 60 mg daily.** Corticosteroids do not prevent postherpetic neuralgia, and the risk of dissemination and their adverse effects in older adults argue against routine use. The prednisone course (60 mg, then 30 mg, then 15 mg a day, a week each, always with an antiviral) was for relatively healthy older people with moderate or severe pain, not for a frail immunocompromised patient whose zoster has already spread."
+          "body": ". Add prednisone 60 mg daily.** Corticosteroids do not prevent postherpetic neuralgia, and the risk of VZV dissemination and their adverse effects in older adults argue against routine use; here the virus has already disseminated. The 60, 30 and 15 mg weekly course, always with an antiviral, suits a relatively healthy older adult with moderate or severe acute pain unrelieved by antivirals and analgesics."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Herpes zoster treatment depends on immune status. Immunocompetent older adults, and those with mild immune compromise, take an oral agent: valacyclovir 1 g every 8 hours, famciclovir 500 mg every 8 hours or acyclovir 800 mg five times a day, for 7 days (7–10 days with mild compromise). **In severe immune compromise, such as cancer and particularly a lymphoproliferative malignancy, and in disseminated zoster, treatment starts with intravenous acyclovir 10 mg/kg every 8 hours, adjusted for renal function.** Intravenous acyclovir reduces visceral complications; the oral drugs are for low-risk hosts.\n\nShe has chronic lymphocytic leukemia, a lymphoproliferative malignancy, is frail and was admitted to hospital, and the photograph shows a dense band of lesions on one side of the back with many lesions scattered far beyond it, that is, disseminated zoster. The stem gives the two numbers the dose needs: at 70 kg, 10 mg/kg is 700 mg, and with no renal failure no reduction is needed, so 700 mg intravenously every 8 hours.\n"
+        "text": "Zoster treatment follows the host's immune status and the extent of the rash. An immunocompetent older adult with zoster in one dermatome takes oral valacyclovir 1 g three times a day, famciclovir 500 mg every 8 hours or acyclovir 800 mg five times a day for 7 days (7–10 days with mild compromise), started within 72 hours of rash onset. **Severe immune compromise, such as a lymphoproliferative malignancy like chronic lymphocytic leukemia, and disseminated zoster are treated, at least at the outset, with intravenous acyclovir 10 mg/kg every 8 hours, adjusted for renal function.** Oral drugs are kept for mild disease with transient immune suppression, or to finish the course after a response to intravenous acyclovir.\n\nTwo clues decide it. Chronic lymphocytic leukemia impairs T-cell and antibody immunity by itself, and treatment only adds to that baseline risk, so 'untreated' does not mean immunocompetent. The photograph shows a dense band on one side of the back with lesions scattered over the whole back, far beyond that dermatome: cutaneous dissemination. The dose: 10 mg/kg × 70 kg = 700 mg every 8 hours (three times a day), infused over 1 hour; with no renal failure the 8-hour interval stands.\n"
       },
       {
         "options": [
@@ -192301,7 +192301,7 @@
         ]
       },
       {
-        "text": "\nTrap: valacyclovir is the best oral drug for ordinary zoster, but a lymphoproliferative malignancy with disseminated lesions calls for intravenous acyclovir dosed by weight.\n\nReference · Hazzard 8e, pp. 1727–1728, Table 107-1. Harrison 22e, pp. 1486, 1507."
+        "text": "\nTrap: the correct dose of the preferred oral drug and 'CLL without treatment' both pull toward valacyclovir; untreated CLL is still an immunosuppressive lymphoid malignancy, and lesions beyond the dermatome are dissemination.\n\nReference · Hazzard 8e, pp. 1725, 1727–1728, Table 107-1. Harrison 22e, pp. 852, 1486, 1506–1507, Table 196-1. IDSA skin and soft-tissue infection guideline, 2014. Acyclovir sodium injection and valacyclovir prescribing information (FDA).\n\nKey note: Table 107-1 (p1727) prints the severe-compromise regimen as 'Acyclovir 10mg/kg every 8 hours for 7–10 days' without a route; the weight-based dose is the intravenous one (Harrison 22e, pp. 1486, 1507; acyclovir injection label)."
       }
     ]
   },
@@ -194128,7 +194128,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "The guanosine analogs acyclovir, famciclovir and valacyclovir inhibit VZV DNA polymerase; given within 72 hours of rash onset they reduce acute pain and the duration of chronic pain in older patients, and their effect after 72 hours has not been evaluated. **The 72-hour limit has two exceptions, ophthalmic zoster and continuing new vesicle formation, so ophthalmic zoster gets oral antivirals whenever it presents.** For immunocompetent patients aged 50 or more, or with cranial nerve involvement, the regimens are famciclovir 500 mg every 8 hours, valacyclovir 1 g every 8 hours, or acyclovir 800 mg five times a day, each for 7 days, with acyclovir adjusted for renal function. Ocular involvement also needs an ophthalmologist.\n\nThe image shows a crusted eruption over the forehead and nose with a swollen eye; with eye pain and blurred vision this is ophthalmic zoster (V1). On day 4 with no new vesicles since yesterday he is past 72 hours and outside the new-vesicle exception, so the ophthalmic exception alone calls for antivirals; normal kidney function means no acyclovir dose adjustment.\n\n**A. Acyclovir 800 mg five times a day.** This is the standard oral acyclovir regimen, given for 7 days, and oral antiviral with analgesia is the mainstay for ophthalmic zoster just as elsewhere on the body. Treating matters here because corneal ulceration, glaucoma, optic neuritis, visual impairment and blindness occur in patients who did not receive antivirals.\n**B. Acyclovir ointment on the skin lesions.** Topical antiviral therapy is not an effective treatment for zoster regardless of when it is started. The ointment that does belong in ocular zoster is an antibiotic one, to prevent bacterial infection of the ocular surface.\n**C. Observation and supportive care only.** Withholding antivirals is only a consideration for uncomplicated zoster seen after 72 hours with no new vesicles, where benefit has not been evaluated. Ophthalmic zoster is excluded from that rule because of the threat to sight.\n**D. Famciclovir 500 mg five times a day.** Famciclovir is a valid alternative, but its dose is 500 mg every 8 hours for 7 days. Famciclovir and valacyclovir are prodrugs with greater bioavailability, which is why they are dosed less often than acyclovir.\n\nTrap: day 4 tempts you to withhold antivirals, but ophthalmic zoster is exempt from the 72-hour rule; and the five-times-daily schedule belongs to acyclovir only.\n\nReference · Hazzard 8e, pp. 1726–1728, Table 107-1.",
+    "explanation": "The guanosine analogs acyclovir, famciclovir and valacyclovir inhibit VZV DNA polymerase; given within 72 hours of rash onset they reduce acute pain and the duration of chronic pain in older patients, and their effect after 72 hours has not been evaluated. **The 72-hour limit has two exceptions, ophthalmic zoster and continuing new vesicle formation, so ophthalmic zoster is treated with oral antivirals even after 72 hours.** For immunocompetent patients aged 50 or more, or with cranial nerve involvement, the regimens are famciclovir 500 mg every 8 hours, valacyclovir 1 g every 8 hours, or acyclovir 800 mg five times a day, each for 7 days, with acyclovir adjusted for renal function. Ocular involvement also needs an ophthalmologist.\n\nThe image shows a crusted eruption over the forehead, eyelids and nose, reaching the tip of the nose (Hutchinson sign), with swollen eyelids; with eye pain and blurred vision this is ophthalmic zoster (V1). On day 4 with no new vesicles since yesterday he is past 72 hours and outside the new-vesicle exception, so the ophthalmic exception alone calls for antivirals; normal kidney function means no acyclovir dose adjustment.\n\n**A. Acyclovir 800 mg five times a day.** This is the standard oral acyclovir regimen, given for 7 days, and oral antiviral with analgesia is the mainstay for ophthalmic zoster just as elsewhere on the body. Treating matters here because corneal ulceration, glaucoma, optic neuritis, visual impairment and blindness occur in patients who did not receive antivirals.\n**B. Acyclovir ointment on the skin lesions.** Topical antiviral therapy is not an effective treatment for zoster regardless of when it is started. The ointment that does belong in ocular zoster is an antibiotic one, to prevent bacterial infection of the ocular surface.\n**C. Observation and supportive care only.** Withholding antivirals is only a consideration for uncomplicated zoster seen after 72 hours with no new vesicles, where benefit has not been evaluated. Ophthalmic zoster is excluded from that rule because of the threat to sight.\n**D. Famciclovir 500 mg five times a day.** Famciclovir is a valid alternative, but its dose is 500 mg every 8 hours for 7 days. Famciclovir and valacyclovir are prodrugs with greater bioavailability, which is why they are dosed less often than acyclovir.\n\nTrap: day 4 tempts you to withhold antivirals, but ophthalmic zoster is exempt from the 72-hour rule; and the five-times-daily schedule belongs to acyclovir only.\n\nReference · Hazzard 8e, pp. 1726–1728, Table 107-1. Harrison 22e, p. 1506.",
     "ref": "Hazzard 8e · p. 1727-1728 · Table 107-1",
     "images": [
       "data/mcq/images/2023-jun-q12-ima.png"
@@ -194175,7 +194175,7 @@
     ],
     "explanationParts": [
       {
-        "text": "The guanosine analogs acyclovir, famciclovir and valacyclovir inhibit VZV DNA polymerase; given within 72 hours of rash onset they reduce acute pain and the duration of chronic pain in older patients, and their effect after 72 hours has not been evaluated. **The 72-hour limit has two exceptions, ophthalmic zoster and continuing new vesicle formation, so ophthalmic zoster gets oral antivirals whenever it presents.** For immunocompetent patients aged 50 or more, or with cranial nerve involvement, the regimens are famciclovir 500 mg every 8 hours, valacyclovir 1 g every 8 hours, or acyclovir 800 mg five times a day, each for 7 days, with acyclovir adjusted for renal function. Ocular involvement also needs an ophthalmologist.\n\nThe image shows a crusted eruption over the forehead and nose with a swollen eye; with eye pain and blurred vision this is ophthalmic zoster (V1). On day 4 with no new vesicles since yesterday he is past 72 hours and outside the new-vesicle exception, so the ophthalmic exception alone calls for antivirals; normal kidney function means no acyclovir dose adjustment.\n"
+        "text": "The guanosine analogs acyclovir, famciclovir and valacyclovir inhibit VZV DNA polymerase; given within 72 hours of rash onset they reduce acute pain and the duration of chronic pain in older patients, and their effect after 72 hours has not been evaluated. **The 72-hour limit has two exceptions, ophthalmic zoster and continuing new vesicle formation, so ophthalmic zoster is treated with oral antivirals even after 72 hours.** For immunocompetent patients aged 50 or more, or with cranial nerve involvement, the regimens are famciclovir 500 mg every 8 hours, valacyclovir 1 g every 8 hours, or acyclovir 800 mg five times a day, each for 7 days, with acyclovir adjusted for renal function. Ocular involvement also needs an ophthalmologist.\n\nThe image shows a crusted eruption over the forehead, eyelids and nose, reaching the tip of the nose (Hutchinson sign), with swollen eyelids; with eye pain and blurred vision this is ophthalmic zoster (V1). On day 4 with no new vesicles since yesterday he is past 72 hours and outside the new-vesicle exception, so the ophthalmic exception alone calls for antivirals; normal kidney function means no acyclovir dose adjustment.\n"
       },
       {
         "options": [
@@ -194198,7 +194198,7 @@
         ]
       },
       {
-        "text": "\nTrap: day 4 tempts you to withhold antivirals, but ophthalmic zoster is exempt from the 72-hour rule; and the five-times-daily schedule belongs to acyclovir only.\n\nReference · Hazzard 8e, pp. 1726–1728, Table 107-1."
+        "text": "\nTrap: day 4 tempts you to withhold antivirals, but ophthalmic zoster is exempt from the 72-hour rule; and the five-times-daily schedule belongs to acyclovir only.\n\nReference · Hazzard 8e, pp. 1726–1728, Table 107-1. Harrison 22e, p. 1506."
       }
     ]
   },

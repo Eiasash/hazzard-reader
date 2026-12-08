@@ -1,220 +1,395 @@
-Study summary of Chapter 107; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
 
-# Chapter 107 Study: Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster
+# Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster
 
-## Summary
+Two viral infections shape late-life care in different ways: human immunodeficiency virus (HIV) has become a chronic disease that people age with, and herpes zoster is the reactivation of a virus nearly every older adult already carries. In both, the deciding variable is cellular immunity, so the same questions recur: who is immunocompromised, how early to treat, and which prevention still matters.
 
-**HIV in older adults**
-- More than **50%** of people living with human immunodeficiency virus (HIV) in the United States are at least **50**; treatment has transformed HIV into a chronic disease of aging (p1719).
-- Consider HIV with unexplained anemia, fatigue, weight loss or pneumonia; nonspecific symptoms and assumptions about age can delay diagnosis (p1719–1720).
-- Link newly diagnosed patients rapidly to HIV care. ART (antiretroviral therapy) is recommended regardless of CD4 count, with greatest long-term benefit when counts remain above **500 cells/μL** (p1720).
-- Viral suppression reduces transmission, but does not generally eradicate HIV. Multimorbidity, polypharmacy and functional decline remain concerns even with controlled infection (p1719).
-- Protease inhibitors can raise concentrations of concomitant drugs, such as atorvastatin, by **more than 800%**; polypharmacy becomes the norm in people with HIV, often at least a decade earlier (p1722).
-- People with HIV carry almost a **fivefold** risk of cognitive impairment independent of age; for HIV-associated neurocognitive disorder the **Montreal Cognitive Assessment (MoCA)** screens more sensitively than the MMSE, though formal neuropsychiatric testing is generally recommended (p1722).
+## HIV in older adults: who is affected and why
 
-**Zoster: diagnosis**
-- Reactivation of latent varicella-zoster virus causes unilateral dermatomal pain and rash; postherpetic neuralgia is pain at least **90 days** after rash onset (p1725). Zoster risk increases with age and immunocompromise, including HIV, hematologic malignancy, transplant, **systemic lupus erythematosus** and immunosuppressive drugs; the chapter also lists female sex, White race, psychological stress and physical trauma (pp1725–1726). *Asked June 2026.*
-- Pain, burning or hyperesthesia can precede rash by days and mimic visceral or neurologic disease. Zoster sine herpete can cause dermatomal neuralgia without rash (p1726).
-- Typical dermatomal vesicles with pain support the clinical diagnosis; recurrent localized lesions also raise herpes simplex in the differential (p1727).
-- When laboratory confirmation is needed (to separate zoster from herpes simplex, for suspected organ involvement or an atypical presentation), **polymerase chain reaction (PCR) is the preferred test** and vesicle fluid is the best specimen (p1727).
+**What HIV does.** HIV is the virus that causes acquired immunodeficiency syndrome (AIDS). It destroys CD4+ T cells, which are vital to defense against infection, and when untreated leads to a progressively immunocompromised state with opportunistic infections, cancers and other complications (<a href="?chapter=107#p1719">p1719</a>).
 
-**Antiviral treatment**
-- Acyclovir **800 mg five times daily for 7 days**, famciclovir **500 mg every 8 hours for 7 days**, or valacyclovir **1 g three times daily for 7 days** reduced pain in trials treating within **72 hours** (p1727).
-- Common adverse effects include nausea, vomiting, diarrhea and headache. Famciclovir and valacyclovir allow less frequent dosing than acyclovir (p1727).
-- The chapter makes exceptions to the **72-hour** treatment threshold for ophthalmic zoster or continuing new vesicle formation; topical antivirals are ineffective (p1727).
+**A chronic disease of aging.** Antiretroviral therapy (ART) has turned HIV into a chronic condition that one ages with over many decades. In the United States and Europe, as of 2018, more than **50%** of people living with HIV were aged **50 or older** and approximately **20%** were aged **65 or older**; in addition, more than **15%** of new HIV diagnoses in the United States are in adults aged 50 or older (<a href="?chapter=107#p1719">p1719</a>). The two routes into older age with HIV matter clinically: a person infected decades ago and treated with older, more toxic drugs differs from one who acquired HIV recently, and a new diagnosis gives the date of recognition, not a reliable date of infection (<a href="?chapter=107#p1719">p1719</a>, <a href="?chapter=107#p1721">p1721</a>).
 
-**Pain, prevention & exam traps**
-- Keep lesions clean and dry; treatment aims to shorten the acute attack and relieve pain (p1727).
-- Acute zoster pain: mild pain may respond to **acetaminophen or an NSAID**; moderate to severe pain usually requires an opioid such as oxycodone; gabapentin or pregabalin may be considered if acute pain stays inadequately controlled (p1728).
-- Corticosteroids do not prevent postherpetic neuralgia and are not for routine use; selected patients may obtain acute pain benefit, but steroids must accompany antivirals (p1728).
-- Recombinant zoster vaccine combines viral glycoprotein antigen with an adjuvant and helps prevent zoster and postherpetic neuralgia (p1728).
-- In ZOE-50 and ZOE-70, RZV efficacy against herpes zoster was **97%** at ages 50–59 and 60–69, and **91%** in participants aged 70 or older (pooled data) (p1728).
-- The **only contraindication** to RZV is a history of severe allergic reaction to a vaccine component or after an earlier RZV dose (p1728).
-- Do not equate absence of rash with absence of zoster, or viral suppression with cure of HIV (p1719, p1726).
+**Undetectable = Untransmittable.** With early effective ART, HIV-1 ribonucleic acid (RNA) can be quickly reduced to undetectable levels; this lowers the risk of immune suppression and its comorbidities and essentially eliminates transmission between people, which is the basis of Undetectable = Untransmittable (U = U) (<a href="?chapter=107#p1719">p1719</a>; Harrison 22e, p1563). ART does not eradicate HIV, apart from rare cases after bone marrow transplantation, so treatment continues for life: stopping it because the viral load is undetectable removes what keeps it so (<a href="?chapter=107#p1719">p1719</a>, <a href="?chapter=107#p1721">p1721</a>).
 
-### Earlier recognition of HIV and ongoing geriatric care
+**Why older adults acquire HIV and present late.** People aging with HIV are more likely to use psychoactive substances (alcohol, marijuana, opioids), which can impair adherence and increase higher-risk sexual encounters; medicines for erectile dysfunction may also increase sexual risk behavior. Older men are less likely to use condoms, postmenopausal women may be less likely to ask for barrier protection when pregnancy is no longer a concern, age-related erectile changes may make condom use difficult, and age-related declines in immunity and mucosal barriers may raise the risk of transmission with each exposure. Older adults often present later in HIV disease, which lengthens the period of highest infectivity from unsuppressed HIV-1 RNA (<a href="?chapter=107#p1719">p1719</a>–<a href="?chapter=107#p1720">1720</a>). Take a sexual and exposure history without assuming that age or a long partnership excludes HIV; a person may have a new relationship after the loss of a partner.
 
-- Take a sexual and exposure history without assuming age or partnership excludes HIV. Recurrent pneumonia, oral candidiasis, zoster, peripheral neuropathy or unexplained cytopenias can justify diagnostic testing. Ask explicitly about previous testing, since patients may assume routine blood work included it (p1720).
-- Usual diagnostic test: a **fourth-generation HIV-1 and HIV-2 antibody plus p24 antigen** immunoassay; if acute infection is suspected, add an HIV-1 RNA PCR, since p24 turns positive about **5 to 7 days** after viral RNA is detectable (p1720).
-- Link a newly diagnosed patient promptly to treatment. Older adults can achieve effective viral suppression but may recover CD4 cells more slowly. Consider kidney and other organ function, drug interactions, cost and patient preference when choosing therapy. Continued suppression reduces incident non-acquired immunodeficiency syndrome (non-AIDS) conditions as well as opportunistic disease (p1720–1721).
-- Distinguish a complication that occurs earlier from one that is simply more prevalent. Falls, frailty, bone health and cardiovascular risk warrant attention during ordinary follow-up even when the viral load remains suppressed (p1721–1722).
+**Pre-exposure prophylaxis.** Pre-exposure prophylaxis (PrEP) is an extremely effective way to prevent HIV in people at risk. Uptake is lower in older than in younger adults; efficacy is presumed to be similar, but few studies have included older adults and the risk of adverse events and toxicity may be higher, so kidney function, other medicines and treatment burden deserve attention when counseling an older person. Barrier protection, viral suppression in people with diagnosed HIV and PrEP for people at risk together have decreased, and can continue to decrease, new HIV infections (<a href="?chapter=107#p1720">p1720</a>).
 
-> Current practice (not the book): In REPRIEVE, pitavastatin reduced major cardiovascular events in people aged 40–75 years with HIV receiving antiretroviral therapy who had low-to-moderate cardiovascular risk. Check interactions between statins and the specific antiretroviral regimen. [REPRIEVE trial, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10564556/).
+## Screening and testing for HIV
 
-### A painful facial eruption or visual change
+**Why screening misses older adults.** No one is immune to HIV. Nearly **15%** of people with HIV (PWH) in the United States and approximately **45%** worldwide are unaware of their diagnosis, and they carry the greatest transmission risk. HIV is often unrecognized in older adults because the presentation is subtle or nonspecific (anemia, fatigue, weight loss, pneumonia) and because clinicians and patients both underestimate the risk; the diagnosis can be missed for months or years (<a href="?chapter=107#p1719">p1719</a>–<a href="?chapter=107#p1720">1720</a>).
 
-- Age and impaired cellular immunity increase zoster incidence. In North American and European population studies the estimated incidence after age **65** was about **10–14 per 1,000 per year**. SLE (systemic lupus erythematosus), leukemia, lymphoma, transplant and immunosuppressive treatment are among the conditions named. The pain can precede the rash and misdirect the initial evaluation (p1725–1726).
-- Eye pain or visual blurring with a facial zoster rash needs systemic antiviral treatment, such as oral **acyclovir 800 mg five times daily for 7 days** (famciclovir is **500 mg every 8 hours**, not five times daily; adjust acyclovir for renal function), and ophthalmology assessment. The **72-hour** trial window does not preclude treatment for ophthalmic disease or continuing new vesicles. Corneal and uveal injury can threaten sight. Topical ocular anti-inflammatory treatment belongs under ophthalmologic supervision (p1726–1728, Table 107-1). *Asked June 2023.*
-- Table 107-1 gives its oral regimens for immunocompetent older adults and cranial nerve involvement. Adjust acyclovir for renal function. For mild immune compromise its treatment duration is **7–10 days**. Severe compromise changes the regimen and requires assessment for parenteral therapy (p1727).
-- For severe immune compromise the antiviral table switches to weight-based acyclovir **10 mg/kg every 8 hours for 7–10 days**, with renal adjustment, instead of the fixed oral doses (p1727). The table does not print the route: the dose is intravenous, given at least at the outset to severely immunocompromised hosts such as patients with cancer, particularly lymphoproliferative malignancies, and in disseminated zoster (Harrison 22e, pp1486, 1507).
-- In the United States the book describes recombinant zoster vaccine for immunocompetent adults **50 or older** and reports that at the time ACIP (Advisory Committee on Immunization Practices) had no recommendation for immunocompromised people (p1729–1730).
-- RZV is given as two **0.5 mL intramuscular** doses, ordinarily **2–6 months** apart; a late second dose is simply given to complete the series, without restarting (p1729).
-- The FDA label does not list immune compromise as a contraindication or precaution for RZV; the book's best practice at the time was to allow RZV in immunocompromised persons case by case, if potential benefit is judged to outweigh the risk, using shared decision (p1730).
+**Who to screen.** The Centers for Disease Control and Prevention (CDC) and the US Preventive Services Task Force (USPSTF) recommend HIV screening at least once at ages **13 to 64** (CDC) or **15 to 65** (USPSTF), and for all pregnant women; other panels, including the American College of Physicians (ACP), recommend screening up to age **75** (<a href="?chapter=107#p1720">p1720</a>; Harrison 22e, p39). Annual testing is recommended for higher-risk adults: people who inject drugs; people whose sex partner has HIV, has unknown HIV status or injects drugs; and men who have sex with men. A person in a monogamous relationship can present with a sexually transmitted infection because the partner has other partners, and anyone with a sexually transmitted infection (gonorrhea, syphilis, chlamydia or trichomonas) should be screened or rescreened. Older patients may not volunteer sexual or drug-use history, doctors seldom ask, and some patients wrongly assume that routine blood tests include HIV; ask what previous tests actually included, and use routine visits and hospital admissions to bring testing up to date (<a href="?chapter=107#p1720">p1720</a>).
 
-> Current practice (not the book): ACIP recommends two doses for adults aged 19 or older who are or will be immunocompromised. The usual interval is 2–6 months. It can be shortened to 1–2 months when completing the series earlier would be beneficial. [CDC clinical considerations, 2024](https://www.cdc.gov/shingles/hcp/vaccine-considerations/immunocompromised-adults.html).
+**Diagnostic testing at any age.** Screening an asymptomatic person is a different decision from investigating an unexplained illness. Test for HIV as part of the work-up of unexplained anemia, leukopenia, pancytopenia, transaminitis or hyperproteinemia; of new peripheral neuropathy, oral candidiasis, herpes zoster, recurrent bacterial pneumonia or anal cancer; of any AIDS-associated condition (*Pneumocystis jirovecii* pneumonia, Kaposi sarcoma, atypical mycobacterial infection, tuberculosis, non-Hodgkin lymphoma); and of debilitating fatigue, weight loss or cognitive change (<a href="?chapter=107#p1720">p1720</a>). Zoster is seen in 10–20% of people with HIV and indicates a modest decline in immune function (Harrison 22e, p1605).
 
-### Two reasons an older adult may first come to HIV care
+**Which test.** In most settings the old two-step enzyme-linked immunosorbent assay (ELISA) and Western blot has been replaced by a **fourth-generation combination HIV-1/2 immunoassay** that detects antibodies to HIV-1 and HIV-2 and the HIV p24 antigen; if it is positive, a confirmatory immunoassay distinguishes HIV-1 from HIV-2 (found mainly in Africa). False-negative and false-positive results are now extremely rare with the combined test (<a href="?chapter=107#p1720">p1720</a>; Harrison 22e, p1589). If recently acquired infection is suspected (recent exposure, fever, malaise, lymphadenopathy), add a polymerase chain reaction (PCR) test for HIV-1 viral load, because p24 antigen turns positive only about **5 to 7 days** after HIV-1 RNA becomes detectable. Rapid tests, including home kits, detect antibody only and give more false-negative results (<a href="?chapter=107#p1720">p1720</a>).
 
-Distinguish an individual newly acquiring HIV in later life from a person infected years earlier whose diagnosis has been delayed. The distinction matters when interpreting an apparently recent decline in strength, weight or cognition. In the US data cited, more than **15%** of new diagnoses were in people aged 50 or older. A new diagnosis is a date of recognition, not a reliable date of acquisition. At the same time, effective antiretroviral therapy (ART) has allowed many people treated earlier in life to reach older age. By 2018, about **20%** of people living with HIV in the United States and Europe were aged 65 or older (p1719).
+## Starting and monitoring antiretroviral therapy
 
-Discuss partners, barrier protection and prior testing in the same matter-of-fact way as at younger ages. Patients and clinicians may both underestimate risk. A person may have a new relationship after loss of a partner, or may see no reason to use condoms when pregnancy is no longer a concern. Ask what previous blood tests actually included. For an HIV-negative person at risk, the chapter considers barrier protection and pre-exposure prophylaxis (PrEP). Few older adults participated in the PrEP studies it discusses, so kidney disease, other medicines and treatment burden deserve attention when counseling an older individual (p1719–1720).
+**Start at any CD4 count.** Connect a newly diagnosed patient to HIV care as quickly as possible. ART is recommended for every patient regardless of CD4+ T-cell count, with the greatest long-term benefit when the CD4+ count stays above **500 cells/µL**; rapid treatment prevents CD4+ decline and transmission, and some programs start ART on the day of testing (<a href="?chapter=107#p1720">p1720</a>; Harrison 22e, p1616). Rapid initiation with lower peak viral loads may shrink the hard-to-eradicate HIV reservoir and may reduce long-term inflammation (<a href="?chapter=107#p1721">p1721</a>).
 
-Screening an asymptomatic person is a different decision from investigating an unexplained illness. Hazzard reports the US screening ranges used by the Centers for Disease Control and Prevention (CDC) and USPSTF (US Preventive Services Task Force) as **13 to 64** and **15 to 65 years**, respectively (with panels such as the American College of Physicians recommending screening up to age **75**), with testing at any age when risk warrants it. In most clinical settings the diagnostic test is now a **fourth-generation combination HIV-1 and HIV-2 antibody plus p24 antigen immunoassay**; add an **HIV-1 ribonucleic acid (RNA) polymerase chain reaction (PCR)** when acute infection is suspected, because p24 turns positive about **5 to 7 days** after viral RNA becomes detectable. An older person with unexplained weight loss, recurrent pneumonia, candidiasis, cytopenias or neuropathy raises a diagnostic question regardless of exemption from an age-based screening offer. The value of making the diagnosis includes linkage to treatment and preventing both HIV-related illness and onward sexual transmission through sustained suppression (p1719–1720).
+**Older adults respond differently in one respect.** Older adults adhere well and are quite successful at suppressing HIV-1 RNA, but their CD4+ counts recover more slowly, which puts even more emphasis on starting early. HIV RNA measures circulating viral burden; the CD4+ count measures immune status, and the two can follow different time courses. Untreated HIV usually progresses to symptomatic AIDS approximately **8 to 12 years** after infection; this natural-history interval does not apply to someone on effective therapy. Prognosis is poorer with late presentation, poor adherence or widely resistant virus (<a href="?chapter=107#p1721">p1721</a>).
 
-### Diagnosing HIV is the beginning of a care pathway
+**Choosing the regimen.** Standard ART uses drugs from at least two classes, most commonly an integrase strand transfer inhibitor (INSTI) with one or two nucleoside reverse transcriptase inhibitors (NRTIs) (Harrison 22e, p1621; the book prints "integrase strand transferase inhibitor", <a href="?chapter=107#p1721">p1721</a>). Compared with older antiretrovirals, current regimens have fewer adverse effects and drug interactions, suppress the virus rapidly and tolerate minor lapses in adherence, and many come as one coformulated tablet a day. Long-acting injectable drugs have promising adherence data but very limited data in older people, and very few adults older than 60 were included in ART trials. Choose with an experienced HIV clinician, considering likely resistance (genotype if available), cost, patient preference, comorbidities, existing organ injury, expected toxicity and concomitant medicines (<a href="?chapter=107#p1721">p1721</a>).
 
-Connect a positive result to an actual appointment and a plan for starting therapy and staying in care. In untreated disease, progressive loss of CD4 cells increases vulnerability to opportunistic infection and certain cancers. The chapter gives **approximately 8–12 years** from infection to symptomatic AIDS in the usual untreated course. This historical interval does not apply to an individual on effective therapy. Once treatment suppresses HIV RNA, the patient can remain clinically well for many years; stopping therapy because a laboratory report is undetectable removes the treatment maintaining that state (p1719–1721).
+**Monitoring.** Patients are followed closely for the first several months for tolerability, safety and viral suppression. After the first **6 to 12 months**, if HIV-1 RNA is suppressed and the CD4+ count is above **350 to 500 cells/µL**, viral load can be checked about every **6 months** and the CD4+ count annually or less; a primary care doctor or geriatrician can then manage care, consulting HIV specialists as needed (<a href="?chapter=107#p1721">p1721</a>).
 
-Separate the two laboratory responses after treatment starts. HIV RNA measures circulating viral burden. The CD4 count indicates immune status; recovery may lag in older patients despite effective viral suppression. Early treatment protects the opportunity for immune recovery. The chapter stresses retaining people in care after a good early response, checking tolerability and safety and continuing to assess for organ disease. In the SMART (Strategies for Management of Antiretroviral Therapy) study, consistently suppressive treatment also reduced incident non-AIDS conditions, including cardiovascular, pulmonary, renal and liver disease (p1720–1721).
+> **[sic]** CD4 counts are expressed per microliter (equivalent to per cubic millimeter); p1721 prints "cells/mL", while p1720 gives "cells/μL".
 
-The regimens described usually combine an integrase inhibitor with one or two nucleoside reverse transcriptase inhibitors. Choosing among regimens calls for HIV expertise, previous treatment and resistance information, organ function, likely interactions, affordability and the patient's preferences. The chapter gives classes and selection principles rather than a universal dose for ART or PrEP. A simplified regimen may improve acceptability while still requiring medication reconciliation. New weight gain may be welcome in someone who was underweight, but excess gain has been associated with hypertension, dyslipidemia, diabetes and fatty liver. Review nutrition and opportunities for activity at treatment initiation (p1720–1721).
+**Weight gain.** Weight gain is common with any regimen and appears more common and significant with newer regimens. It helps a person who was underweight, but in many it is associated with incident hypertension, hyperlipidemia, diabetes and hepatic steatosis, so everyone starting ART should receive nutrition and physical-activity advice, including HIV-specific activity prescriptions (<a href="?chapter=107#p1721">p1721</a>).
 
-### Applying the geriatric assessment to treated HIV
+## Aging with HIV: accelerated and accentuated comorbidity
 
-Figure 107-1 connects four influences on late-life health: aging biology, HIV and treatment history, health behaviors and structural inequalities. Persistent immune changes or past treatment toxicity can coexist with smoking, inactivity or limited access to housing and care. Several pathways can lead to the same outcome, such as a fall or a myocardial infarct. A suppressed viral load makes a new problem worth evaluating on its own merits. It neither establishes HIV as the cause nor removes the influence of previous disease, cumulative drug exposures or the patient's environment (p1721–1724).
+**Keep the virus suppressed.** After ART starts the incidence of AIDS conditions drops dramatically, but ongoing therapy is essential: the Strategies for Management of Antiretroviral Therapy (SMART) trial showed that continued viral suppression decreases incident non-AIDS liver, kidney, lung and cardiovascular disease (<a href="?chapter=107#p1721">p1721</a>).
 
-Work through the six domains in the figure. For **Mind**, ask about memory, executive difficulties, mood, loneliness, stigma and substance use. People living with HIV have nearly a **fivefold** higher risk of cognitive impairment independent of age (affecting up to **50%** on neuropsychiatric testing); the **Montreal Cognitive Assessment (MoCA)** is a more sensitive screen than the Mini-Mental State Examination for HIV-associated neurocognitive disorder, though formal neuropsychiatric testing is generally recommended and cognitive changes can reflect coexisting neurodegenerative disease. For **Multimorbidity**, consider which conditions are occurring earlier or more often than in people without HIV and how their treatments interact. Record the onset and functional effect of the problem rather than inferring “accelerated aging” simply because a diagnosis is present (p1721–1724).
+**Earlier or more common.** Even with early ART, people with HIV develop some comorbidities many years before their uninfected peers (**accelerated**) and others with much higher prevalence (**accentuated**). Accelerated conditions may call for earlier screening (low bone density, falls, frailty, some cancers); accentuated ones call for vigilant monitoring and aggressive management (cardiovascular disease, certain cancers). Because many diseases appear earlier, **50 years** has been used as the threshold for "aging" with HIV. Record the onset and functional effect of a problem rather than inferring "accelerated aging" simply because a diagnosis is present (<a href="?chapter=107#p1721">p1721</a>).
 
-For **Medications**, put every prescription, nonprescription product and recent dose change on the same list as ART. Ask about missed doses and affordability. Polypharmacy becomes the norm, often at least a decade earlier, in people living with HIV, and protease inhibitors can raise concentrations of concomitant drugs such as atorvastatin by **more than 800%**; a new interaction, increasing pill burden, and existing kidney or liver injury may threaten an otherwise successful regimen. A pharmacist and an HIV interaction resource can assist with both a new ART regimen and a new non-HIV medicine. For **Mobility**, observe chair rises, balance and walking, and ask about falls directly. The chapter reports fall rates in people with HIV aged **45–65** similar to those in comparison populations aged **65 or older** without HIV (p1722–1724).
+**Mechanisms and life course.** Proposed mechanisms are immune dysfunction, dysregulation and suppression; chronic inflammation from HIV reservoirs and microbial translocation; hypercoagulability; direct effects of viral proteins; lifestyle factors; and social or structural determinants of health. Many immune changes of aging mirror those of HIV, and DNA methylation and telomere length suggest that people with HIV are approximately **5 years** older biologically than uninfected peers. Years of structural inequality (homelessness; biases against racial, ethnic and gender minorities; employment) add stress-related immune effects (<a href="?chapter=107#p1721">p1721</a>). Someone who has lived with HIV for over 30 years may carry a "legacy" of immune suppression, opportunistic infections and older toxic ART, while long-term survivors may show a "survivor" effect; people diagnosed early who stay suppressed, avoid excess weight gain and avoid ongoing substance use are likely to age differently (<a href="?chapter=107#p1721">p1721</a>–<a href="?chapter=107#p1722">1722</a>).
 
-**What matters most** determines the expected value of another screening procedure or long-term treatment. A robust older adult and a younger person with substantial frailty can have quite different time horizons for benefit. **Modifiable** draws attention to remaining opportunities, including exercise, strength training, nutrition, smoking and access to support. Include the patient's own goals and social situation in that conversation. Completing a disease-specific checklist may leave untreated the main obstacle to daily life, such as poor balance or inability to obtain prescriptions between appointments (p1722–1724).
+**Figure 107-1.** The figure links four groups of contributors (the pillars of aging, biobehavioral factors, HIV- or ART-associated factors and structural inequalities) to comorbidities and geriatric syndromes that occur earlier or more often in people with HIV, and organizes care through the 6 M's. Several pathways can lead to the same fall or myocardial infarction; a suppressed viral load makes a new problem worth evaluating on its own merits, without assuming HIV is or is not the cause (<a href="?chapter=107#p1724">p1724</a>).
 
-> Current practice (not the book): Treat biopsy-proven anal high-grade squamous intraepithelial lesions in people with HIV when appropriate. ANCHOR found fewer anal cancers with treatment than with active monitoring. Screening and referral for high-resolution anoscopy depend on age, HIV risk group and local expertise. [ANCHOR trial, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9717677/).
+**Models of care.** People aging with HIV are substantially more likely to be hospitalized than uninfected peers, while HIV and geriatric clinicians are both in short supply. Telehealth or telephone consultation, geriatric training for HIV clinicians and HIV training for geriatric clinicians, and preparation of short- and long-term nursing facilities are proposed (<a href="?chapter=107#p1722">p1722</a>).
 
-### Who develops zoster and why the site of pain matters
+## The 6 M's for older people with HIV
 
-Zoster is reactivation of VZV (varicella-zoster virus) remaining in sensory ganglia after earlier varicella. A susceptible contact exposed to a patient with infectious lesions can develop chickenpox. The contact does not acquire the index patient's dermatomal shingles syndrome. Figure 107-2 plots incidence against age across several countries. The curves differ in absolute height but show increasing incidence, particularly from approximately **50–60 years** onward. In the population studies summarized, lifetime risk was estimated at about **30%**, potentially reaching **50%** among people surviving to 85 or older. These are population estimates, not annual probabilities (p1725).
+The 5 M's of geriatric care (Mind, Multimorbidity, Medications, Mobility and what Matters most) apply to people with HIV, and a sixth, **Modifiable**, has been proposed (<a href="?chapter=107#p1722">p1722</a>).
 
-June 2026 Q22 links the appearance of the rash to susceptibility to reactivation. The chapter names systemic lupus erythematosus, HIV, hematologic malignancies, transplantation and immunosuppressive treatment. Age and impaired cellular immunity help explain the clustering. It also lists associations with female sex and White race in the populations studied. The answer in that item is lupus. A demographic association in a study cannot exclude zoster in an individual outside that demographic group; the distribution, evolution and associated pain guide recognition in the patient in front of you (p1725–1726).
+**Mind.** People with HIV have almost a **fivefold** risk of cognitive impairment independent of age, and may have both HIV-related impairment and age-associated disorders such as Alzheimer disease, mild cognitive impairment and vascular dementia. Up to **50%** of people with HIV of any age show HIV-associated neurocognitive impairment on neuropsychological testing, and approximately one quarter have an impact on daily function. The Mini-Mental State Examination (MMSE) may miss the executive impairment most common in HIV-associated neurocognitive disorder (HAND); the Montreal Cognitive Assessment (MoCA) is a more sensitive screen, though formal neuropsychological testing is generally recommended (<a href="?chapter=107#p1722">p1722</a>; Harrison 22e, p1585). Impairment has changed little despite early ART; comorbidity, drug toxicity, psychiatric disease and substance use contribute. Depression, anxiety, psychosis and posttraumatic stress disorder are more common, with depression in over **50%** of people with HIV in some cohorts, and mood disorders can confound the cognitive diagnosis. People with HIV aged 50 or older are more likely to drink hazardously, use illicit drugs and smoke, and loneliness and HIV-related stigma are highly prevalent (<a href="?chapter=107#p1722">p1722</a>).
 
-Before the eruption, localized dysesthesia may be the only clue. Chest pain can be mistaken for cardiac or pleural disease, and unilateral abdominal or flank pain for biliary or renal disease. Inspect and compare sensation over the symptomatic dermatome while still evaluating other time-sensitive causes of pain. In Figure 107-3, lesions at different stages illustrate why a patient may describe a changing eruption. Macules or papules generally become vesicles within **24 hours**, then pustules and crusts over **7–10 days**. Healing usually takes **2–4 weeks**. Some older adults have a small patch or never develop typical vesicles (p1726).
+**Multimorbidity.** People with HIV carry more multimorbidity at a given age, especially cardiovascular and metabolic clusters (diabetes, hypertension, hyperlipidemia, nonalcoholic fatty liver disease), linked to older ART toxicity, weight gain on newer therapy and chronic inflammation. Kidney disease and bone loss are particularly common with some ART regimens and with hepatitis B or C coinfection. Some cancers are more common because of oncogenic viruses (human papillomavirus and anal cancer), carcinogens (smoking and lung cancer) or immunosuppression (some lymphomas). Stigma may make patients reluctant to see a new specialist (<a href="?chapter=107#p1722">p1722</a>).
 
-Ask the patient to distinguish pain at rest from pain provoked by touch. A breeze or clothing causing pain is allodynia. A mildly painful bump causing an exaggerated or prolonged response is hyperpathia. These distinctions explain why sleep, bathing, dressing or travel can become difficult even after the visible eruption improves. A person whose pain becomes severe earlier still needs treatment; the definition is an outcome boundary, not a waiting period for analgesia (p1725–1726).
+> Current practice (not the book): in REPRIEVE, people with HIV aged 40 to 75 on stable ART with low-to-moderate cardiovascular risk who took pitavastatin 4 mg daily had fewer major adverse cardiovascular events than with placebo (4.81 vs 7.32 per 1000 person-years, pitavastatin vs placebo; hazard ratio 0.65) over a median 5.1 years; Harrison 22e recommends moderate-intensity statin therapy for people with HIV aged 40 to 75 unless their 10-year cardiovascular risk is below 5%. Check interactions between the statin and the antiretroviral regimen. REPRIEVE trial (Grinspoon et al., N Engl J Med), 2023; Harrison 22e, p1602.
 
-### Recognizing disease outside the skin
+**Medications.** Polypharmacy becomes the norm for people with HIV, often at least a decade before it does for people without HIV, adding pill burden and pill fatigue. Many antiretrovirals interact; protease inhibitors are particularly problematic and can raise levels of some co-medications, such as atorvastatin, by over **800%**, and guidelines have moved older patients away from such classes. Interactions with food, vitamins and prescription and nonprescription drugs can still occur with almost any HIV medicine, so check every new prescription or dose change, with a pharmacist and an interaction program such as HIV-druginteractions.org. Pre-existing organ injury makes people with HIV particularly susceptible to the harms of polypharmacy: poorer adherence, serious adverse drug events, hospitalization, falls, fractures, cognitive decline and death (<a href="?chapter=107#p1722">p1722</a>–<a href="?chapter=107#p1723">1723</a>). Put every prescription, nonprescription product and recent dose change on the same list as ART, and ask about missed doses and affordability.
 
-Eye pain or blurring with forehead or facial zoster is a threat to vision. Keratitis and intraocular inflammation can require treatment beyond systemic antiviral therapy. Facial paresis with ipsilateral lesions of the ear canal, external ear or palate, sometimes with tinnitus, vertigo or hearing loss, suggests Ramsay Hunt syndrome. Pharyngeal or laryngeal involvement can reflect other cranial neuropathies. Weakness in muscles anatomically related to the affected dermatome can accompany motor involvement. These findings change the urgency and scope of assessment even if the surface area of the rash is small (p1726–1728).
+**Mobility.** Mobility declines faster in people with HIV than in uninfected controls, with differences apparent as early as age **50**: grip strength, repeated chair stands and balance are commonly impaired even with early ART, through ART effects on mitochondria, inflammation, neuropathy, obesity, sarcopenia, comorbidity, socioeconomic factors and inactivity. Mobility impairment predicts morbidity, mortality and falls; people aged **45 to 65** with HIV have fall rates similar to people aged **65 and older** without HIV. Cardiovascular and strength training can attenuate many impairments, so activity counseling and fall-risk reduction belong in HIV care at every age (<a href="?chapter=107#p1723">p1723</a>). Observe chair rises, balance and walking, and ask about falls directly.
 
-A characteristic unilateral painful vesicular eruption usually gives the diagnosis clinically. Repeated crops in the same area also raise the possibility of herpes simplex. PCR (polymerase chain reaction) testing of a lesion can settle uncertainty when the eruption is atypical, the patient is immunocompromised, or the consequences of a wrong diagnosis are substantial. Suspected visceral or neurologic disease requires evaluation directed at the organ involved. Pain without a rash remains diagnostically more difficult because the most readily recognized physical sign and usual lesion specimen are absent (p1725–1727).
+**What matters most.** Recommendations should follow prognosis and the added risk and benefit. A patient needs to live at least **5 to 7 years** after colon cancer screening for its mortality benefit to outweigh perforation risk and discomfort, whereas more aggressive anal cancer screening may be indicated in people with HIV in good health because the incidence is higher. A robust older adult and a younger person with substantial frailty can have quite different horizons for benefit. Fewer than half of patients in most HIV clinics have any advance care planning; many have estranged families and would choose a partner or close friend as decision maker, so goals of care and the chosen decision maker should be documented carefully (<a href="?chapter=107#p1723">p1723</a>).
 
-### Antiviral treatment and the facial-zoster exam vignette
+> Current practice (not the book): in ANCHOR, people with HIV aged 35 or older with biopsy-proven anal high-grade squamous intraepithelial lesions who were treated had 57% less progression to anal cancer than those on active monitoring (9 vs 21 cancers; 173 vs 402 per 100,000 person-years, treatment vs monitoring). Screening and referral for high-resolution anoscopy depend on age, risk group and local expertise. ANCHOR trial (Palefsky et al., N Engl J Med), 2022.
 
-June 2023 Q12 describes an older adult who arrives on day four with eye pain and visual blurring; no new vesicles appeared since yesterday. Most antiviral trials enrolled patients within **72 hours**. The authors explicitly make an exception for ophthalmic zoster. The answer is systemic oral acyclovir in addition to eye care. Normal renal function in that vignette matters for dosing. The fact that no new vesicles appeared overnight does not cancel the independent ocular indication. Cutaneous acyclovir ointment and watchful waiting fail to address it; the famciclovir distractor uses the wrong frequency (p1727–1728).
+**Modifiable.** The proposed sixth M covers what can still change: safer sex and the long-term consequences of sexually transmitted infections (syphilis, hepatitis B, hepatitis C), food insecurity (up to **six times** more common in older adults with HIV), loneliness (nearly **60%** of older adults with HIV), consistent ART adherence and physical activity (<a href="?chapter=107#p1723">p1723</a>). Completing a disease checklist can leave untreated the main obstacle to daily life, such as poor balance or inability to obtain prescriptions.
 
-Read across the immune-status row before choosing a dose from Table 107-1. For immunocompetent patients aged 50 or older, or at any age with cranial nerve involvement, the courses are acyclovir **800 mg orally five times daily**, valacyclovir **1 g orally every 8 hours** or famciclovir **500 mg orally every 8 hours**, each for **7 days**. For mild immune compromise, the table gives the same oral doses for **7–10 days**. Table 107-1 specifically footnotes adjusting acyclovir dosing for renal function. Check the ability to take frequent oral doses as well as kidney function and adverse effects when selecting a regimen (p1727).
+## Herpes zoster: what it is and who gets it
 
-For severe immune compromise the table lists acyclovir **10 mg/kg every 8 hours for 7–10 days**, with renal adjustment. The weight-based parenteral regimen is distinct from the fixed oral doses. For acyclovir-resistant infection it lists IV foscarnet **40 mg/kg every 8 hours** until healed. In an older adult with rapidly progressive, extensive or visceral illness, assess severity and involve an experienced clinician. The oral dose from an uncomplicated shingles vignette is not interchangeable with a parenteral treatment plan (p1727).
+**Definition.** Herpes zoster is a neurocutaneous disease caused by reactivation of varicella-zoster virus (VZV) from latent infection of dorsal sensory or cranial nerve ganglia, after primary VZV infection earlier in life. It is characterized by unilateral, dermatomal pain and rash. **Postherpetic neuralgia (PHN) is pain 90 or more days after rash onset**: the clock starts at the rash, not at healing (<a href="?chapter=107#p1725">p1725</a>; Shingrix prescribing information, 2026). Severe pain still needs treatment before that point: the definition marks an outcome, not a waiting period for analgesia.
 
-> Current practice (not the book): In people with HIV who have extensive skin lesions or visceral disease, National Institutes of Health (NIH) guidance starts intravenous (IV) acyclovir and allows an oral switch after clinical improvement to complete 10–14 days in total. For resistant VZV, IV foscarnet is nephrotoxic and warrants specialist involvement. [NIH adult and adolescent opportunistic infection guidelines, 2026](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/varicella-zoster).
+**How VZV spreads.** VZV is a double-stranded DNA herpesvirus transmitted by direct contact or by airborne or droplet nuclei when a virus-naive person is exposed to the vesicles of varicella or of zoster; that person may then develop **varicella** (chickenpox), not shingles. Health care and nursing-home staff and unvaccinated children may not have had VZV and are at risk of varicella. Nearly all older adults are seropositive and latently infected; their exposure to zoster causes neither zoster nor varicella, and **all zoster is reactivation of endogenous VZV** (<a href="?chapter=107#p1724">p1724</a>–<a href="?chapter=107#p1725">1725</a>; Harrison 22e, p1506).
 
-### Acute pain, persistent pain and what treatment can change
+**How common.** In North American and European population studies, the estimated incidence of zoster above age **65** is approximately **10 to 14 cases per 1000 per year**. Lifetime incidence is estimated at about **30%** and may reach **50%** in people surviving to **85** or older; these are population estimates, not annual probabilities. About 1 million new cases a year are estimated in the United States (<a href="?chapter=107#p1725">p1725</a>). Harrison 22e gives 5 to 10 cases per 1000 from the sixth decade on and at least 1.2 million US cases a year (Harrison 22e, p1505). Figure 107-2 plots age-specific incidence in North America, Europe and Asia-Pacific: the curves differ in height but all rise from about **50 to 60** years and keep rising beyond 80 (<a href="?chapter=107#p1725">p1725</a>).
 
-Keep lesions clean and dry, and ask which activities pain is preventing. Mild pain may respond to acetaminophen or a nonsteroidal anti-inflammatory drug (NSAID). For more severe pain the book discusses an opioid such as oxycodone, with regular reassessment of benefit and tolerability. Gabapentin or pregabalin may be considered when acute pain remains inadequately controlled, with particular attention to sedation, dizziness, ataxia and edema. The chapter does not give a single analgesic dose applicable to all older adults. Relief of acute pain, prevention of chronic neuralgia and preservation of alertness are separate outcomes when choosing a treatment (p1727–1728).
+**Who is at risk.** Increasing age and impaired cellular immunity are the strongest risk factors; the cardinal epidemiologic feature of zoster is its increase with aging and with diseases and drugs that impair cellular immunity (<a href="?chapter=107#p1724">p1724</a>–<a href="?chapter=107#p1725">1725</a>). Immunocompromised patients at risk include people with HIV infection, Hodgkin disease, non-Hodgkin lymphomas, leukemia, hematopoietic stem cell or solid organ transplant, **systemic lupus erythematosus (SLE)** and those taking immunosuppressive medicines (<a href="?chapter=107#p1725">p1725</a>); in a meta-analysis SLE about doubled the risk (pooled relative risk 2.10) (Kawai and Yawn, Mayo Clin Proc 2017). Other risk factors are White race, female sex, psychological stress and physical trauma (<a href="?chapter=107#p1726">p1726</a>); women have a pooled adjusted relative risk of 1.31 compared with men, and Black people about half the risk of White people (Kawai and Yawn, 2017). June 2026 Q22 asked which option is a risk factor for the rash in its picture: of male sex, Asian race, SLE and interferon-gamma therapy, only SLE is listed (male sex is reversed, and interferon-gamma stimulates immunity). A demographic association never excludes zoster in an individual outside that group; the distribution, evolution and pain of the rash make the diagnosis. *Asked June 2026.*
 
-The prednisone schedule was a trial regimen in selected patients without relative contraindications: **60 mg daily for the first week**, **30 mg daily for the second**, then **15 mg daily for the third**. Some short-term outcomes, including sleep and return to activity, improved. Trials did not show prevention of postherpetic neuralgia. The authors discuss steroids for selected patients with otherwise unrelieved acute pain or certain cranial neuropathies, together with an antiviral. A trial of an epidural block using bupivacaine and methylprednisolone similarly distinguished short-term pain relief from prevention of persistent neuralgia (p1728).
+## Presentation: prodrome, rash and pain
 
-### Explaining vaccine benefits and reactions
+**The prodrome.** VZV reactivates in the sensory ganglion and spreads along the peripheral sensory nerve, causing prodromal symptoms that frequently precede the rash by several days: in the involved dermatome, from superficial itching, tingling or burning to severe, deep, boring or lancinating pain, paresthesia or hyperesthesia, constant or intermittent. The prodrome may be mistaken for pleurisy, myocardial infarction, cholecystitis, appendicitis, renal colic, a collapsed intervertebral disk, glaucoma, trigeminal neuralgia or unappreciated trauma. It usually lasts a few days but has been reported to last more than a week (<a href="?chapter=107#p1726">p1726</a>; Harrison 22e, p1505). Inspect and compare sensation over the painful dermatome while still evaluating other time-sensitive causes of pain. **Zoster sine herpete** is acute dermatomal neuralgia without ever developing a skin eruption (<a href="?chapter=107#p1726">p1726</a>).
 
-Adjuvanted recombinant zoster vaccine combines recombinant varicella-zoster virus glycoprotein E antigen with the **AS01B** adjuvant system (monophosphoryl lipid A and QS-21 saponin in liposomes) to prevent both herpes zoster and postherpetic neuralgia. The trials compared new episodes in vaccinated and placebo groups, not the speed of resolution of an active eruption. Figure 107-4 gives pooled efficacy of **97.2%** at ages 50–59, **96.6%** at 60–69, **91.3%** at 70–79 and **91.4%** at 80 or older. These are relative estimates within the study groups. The slightly smaller percentage in older groups still represents substantial protection in people whose baseline incidence is higher. In a secondary analysis by frailty, protection remained substantial across categories, although estimates in smaller groups were less precise (p1728–1729).
+**The rash.** When VZV reaches the skin, the eruption begins as a unilateral, dermatomal, red maculopapular rash. Vesicles generally form within **24 hours** and become pustules, which dry and crust in **7 to 10 days**; the rash usually heals in **2 to 4 weeks**. In normal hosts new lesions may keep appearing for **1 to 4 days** and occasionally for as long as 7 days; in immunocompromised hosts lesions keep forming for more than 1 week and scabbing may not be complete until 3 weeks (<a href="?chapter=107#p1726">p1726</a>; Harrison 22e, p1506). The **T1 to L2** or **V1** dermatomes are most commonly involved (Harrison 22e gives T3 to L3, p1505). Older adults may have atypical rashes: a small patch within a dermatome, or a maculopapular rash that never forms vesicles. Figure 107-3 shows lesions at different stages (vesicles, papules and crusts), which is why a patient may describe a changing eruption (<a href="?chapter=107#p1726">p1726</a>).
 
-> Current practice (not the book): Figure 107-4 prints 97.2% above ages 50–59 and 96.6% above ages 60–69 [sic]. In the Food and Drug Administration (FDA) label’s ZOE-50 (Zoster Efficacy Study in Adults 50 Years of Age or Older) table, efficacy was 97.2% overall, 96.6% at ages 50–59 and 97.4% at ages 60–69. The pooled estimates for ages 70–79 and ≥80 were 91.3% and 91.4% over the initial 3–4 year trials. [FDA Shingrix prescribing information, 2026](https://www.fda.gov/media/108597/download). In the ZOE-LTFU 11-year final analysis, efficacy against herpes zoster during years ~5–11 was 79.8% in adults ≥50 and 73.2% in adults ≥70 (87.5% against postherpetic neuralgia [PHN] in ≥50), with 87.7% cumulative efficacy through 11 years and 82.0% in year 11 in adults ≥50. [ZOE-LTFU final analysis, May 2025](https://pubmed.ncbi.nlm.nih.gov/40630610/).
+**Acute neuritis.** Zoster-associated acute neuritis causes dermatomal pain in many older adults: burning, deep aching, tingling, itching or stabbing. Some older patients never have pain, others have pain starting days or weeks after the rash, and a subset develop severe pain, especially with trigeminal involvement. Acute pain can interfere with all activities of daily living (ADLs), most with instrumental ADLs, sleep, physical activity and leisure (<a href="?chapter=107#p1726">p1726</a>).
 
-Table 107-2 separates occurrence of a reaction from interference with daily life and shows that reactogenicity and Grade 3 reactions **decrease with advancing age** (a separate frailty analysis also found fewer reactions with increasing frailty). Among participants aged **70 or older**, **69%** reported injection-site pain and **4.0%** reported grade 3 pain that prevented normal activity (compared with **89%** and **10%** at ages **50 to 59**). In this group **35%** reported myalgia and **37%** fatigue. Explain that local pain and temporary fatigue are common and usually resolve over **1–3 days**. A strong reaction to the first dose does not reliably predict a similarly strong reaction to the second. For a person living alone, planning meals or errands around the expected brief symptomatic period makes the information practical (p1729–1730).
+**Postherpetic neuralgia.** PHN is the most feared complication of zoster in older adults. The pain may be spontaneous (constant aching or burning, or brief shock-like pains) or stimulus-evoked. **Allodynia** is pain from an innocuous stimulus (a cold wind, clothes or bed sheets on the skin); **hyperpathia** is exaggerated pain after a mildly painful stimulus, such as a minor bump that hurts for hours. Postherpetic itch can be maddening. PHN brings fatigue, anorexia, weight loss and insomnia, is associated with depression and social isolation, and compromises basic and instrumental ADLs (bathing, dressing, traveling, shopping, cooking, housework) and health-related quality of life, more as pain severity rises (<a href="?chapter=107#p1726">p1726</a>). Ask the patient to distinguish pain at rest from pain provoked by touch; this explains why sleep, bathing or dressing can stay difficult after the rash improves.
 
-The book describes a **0.5 mL intramuscular** dose, with two doses ordinarily **2–6 months apart**. A delayed return calls for completion rather than restarting. A prior episode of zoster or earlier live zoster vaccine does not remove the indication in an otherwise eligible older adult. Read the book-era position on immune compromise alongside the labeled current-practice note above. The population eligible for vaccination has changed since the evidence summarized in the text (p1729–1730).
+## Complications outside the skin
 
-Screening for a prior history of varicella or herpes zoster is not necessary before the first RZV dose (p1729).
+**Ophthalmic zoster.** Zoster of V1 can cause ocular inflammation; VZV damage to the cornea, uvea and other eye structures can cause corneal anesthesia and ulceration, glaucoma, optic neuritis, eyelid scarring and retraction, visual impairment and **blindness in patients who did not receive antiviral therapy**. Ophthalmic zoster is also associated with **stroke** weeks to months after the rash (<a href="?chapter=107#p1726">p1726</a>). Lesions on the tip of the nose (Hutchinson sign) point to involvement of the trigeminal branches (Harrison 22e, p1506). Eye pain or blurred vision with a forehead or facial rash is a threat to sight.
 
-## Exam traps
+**Other cranial nerves and motor nerves.** Involvement of the third division of the trigeminal nerve (V3) causes lesions and pain in the mandibular area and mouth. Involvement of cranial nerves VII and VIII, **Ramsay Hunt syndrome**, is facial palsy with zoster lesions of the ipsilateral external ear, ear canal, tympanic membrane or hard palate, with tinnitus, vertigo, deafness and imbalance (Harrison 22e, p1506; the book prints "Ramsey", <a href="?chapter=107#p1727">p1727</a>). Cranial nerves IX and X can produce pharyngeal or laryngeal lesions. Motor paralysis, from destruction of anterior horn cells or motor radiculitis, affects muscles innervated contiguously with the affected dermatome. **Painful Bell palsy in an older adult strongly suggests herpes zoster** (<a href="?chapter=107#p1726">p1726</a>–<a href="?chapter=107#p1727">1727</a>). Other complications include myelitis and visceral involvement; these change the urgency and scope of assessment even when the rash is small (<a href="?chapter=107#p1726">p1726</a>).
 
-- HIV RNA suppression and CD4 recovery can follow different time courses in older adults (p1720–1721).
-- Earlier onset of a comorbidity and higher prevalence at the same age support different conclusions about aging with HIV (p1721).
-- A susceptible contact may develop varicella; the patient's own latent infection is the source of a zoster episode (p1725).
-- Pain from light clothing is allodynia. Hyperpathia is an exaggerated response to an already painful stimulus (p1726).
-- Vaccine efficacy, frequency of any injection-site pain and frequency of pain preventing normal activity have different denominators and meanings (p1729).
-- Pain can precede the zoster eruption or occur without the expected rash. The history and distribution still matter (p1726).
-- The trial enrollment window is not a reason to withhold treatment from a patient with ophthalmic zoster or continuing new vesicles (p1726–1728).
-- Acute pain relief with a corticosteroid does not establish prevention of postherpetic neuralgia (p1728).
+## Diagnosis
 
-## Exam-cited book images
+**Clinical first.** Zoster is easily diagnosed when an older adult has the typical dermatomal vesicular rash and pain. In the prodrome, without a rash, it is often confused with other causes of unilateral localized pain; localized sensory abnormalities in the dermatome (hyperesthesia, dysesthesia) are a clue. During the rash phase, herpes simplex is the closest mimic: younger age, multiple recurrences in the same place and no chronic pain favor herpes simplex, and the lesions are hard to tell apart in oral, genital or buttock sites. Contact dermatitis, burns and fungal vesicles are usually distinguished by history and examination (<a href="?chapter=107#p1727">p1727</a>).
 
-Book images cited by past exams. Tap an image to zoom.
+**When to test, and how.** Laboratory testing is needed to distinguish zoster from herpes simplex virus (HSV) infection, when organ involvement is suspected, and for atypical presentations, particularly in immunocompromised hosts. **PCR is the preferred test**: highly sensitive and specific, with results within hours. Vesicle fluid, rich in VZV, is the best specimen; lesion scrapings, crusts, tissue biopsy or cerebrospinal fluid (CSF) are acceptable alternatives (<a href="?chapter=107#p1725">p1725</a>, <a href="?chapter=107#p1727">p1727</a>; Harrison 22e, p1507). Pain without a rash remains harder because the usual sign and specimen are missing.
 
-## Antiviral therapy for herpes zoster — book image
+## Antiviral treatment
+
 <a id="p1727"></a>
+
+**Goals and local care.** Treatment aims to shorten the acute attack and to reduce or eliminate pain, by early antiviral therapy, scheduled analgesia and, if pain is not controlled, adjunctive agents. Keep the rash clean and dry to decrease bacterial superinfection; cool compresses, calamine lotion, cornstarch or baking soda may ease local symptoms and speed drying (<a href="?chapter=107#p1725">p1725</a>, <a href="?chapter=107#p1727">p1727</a>).
+
+**How the drugs work.** Acyclovir, famciclovir and valacyclovir are guanosine analogs phosphorylated by viral thymidine kinase to a triphosphate that inhibits VZV DNA polymerase and replication. Valacyclovir (prodrug of acyclovir) and famciclovir (prodrug of penciclovir) have greater bioavailability, giving higher blood levels and less frequent dosing (<a href="?chapter=107#p1727">p1727</a>; Harrison 22e, p1507).
+
+**The oral regimens and the 72-hour rule.** In randomized trials oral **acyclovir 800 mg five times a day**, **famciclovir 500 mg every 8 hours** and **valacyclovir 1 g three times a day**, each for **7 days**, reduced acute pain and the duration of chronic pain in older patients treated within **72 hours** of rash onset. The commonest adverse effects are nausea, vomiting, diarrhea and headache (<a href="?chapter=107#p1727">p1727</a>; Harrison 22e, p1486). Effectiveness after 72 hours has not been evaluated, but an exception to the 72-hour threshold is made for **ophthalmic zoster** and for **continuing new vesicle formation**. **Topical antiviral therapy is not an effective treatment**, whenever it is started (<a href="?chapter=107#p1727">p1727</a>).
+
+**Dosing by immune status.** Read the immune-status row before choosing a dose (Table 107-1). For immunocompetent patients aged **50 or older**, and for patients of any age with cranial nerve involvement (for example ophthalmic zoster): famciclovir 500 mg orally every 8 hours, valacyclovir 1 g orally every 8 hours or acyclovir 800 mg orally five times a day, for **7 days**. For **mild immune compromise**: the same oral regimens for **7 to 10 days**. For **severe immune compromise**: acyclovir **10 mg/kg every 8 hours for 7 to 10 days**, given **intravenously**. For **acyclovir-resistant** infection: foscarnet **40 mg/kg** intravenously (IV) every 8 hours until healed. The table footnotes every acyclovir regimen: **adjust acyclovir dosing for renal function** (<a href="?chapter=107#p1727">p1727</a>).
+
+> **[sic]** Table 107-1 omits the route ("IV") for acyclovir 10 mg/kg every 8 hours and prints "Foscarnt" for foscarnet (<a href="?chapter=107#p1727">p1727</a>); the weight-based dose is the intravenous one (Harrison 22e, pp1486, 1507).
 
 ![Table 107-1, p1727](hazzard8e_ch107_table-107-1_p1727.webp)
 
-[June 2023 Q12](?chapter=bank&q=mcq-ac1abd6998b64fa59be16762)
+[June 2023 Q12](?chapter=bank&q=mcq-ac1abd6998b64fa59be16762) · [June 2022 Q93](?chapter=bank&q=mcq-c6b00b5d138b700320dd560b)
 
-## Past exam questions
+### Severe immune compromise and disseminated zoster
 
-- [June 2026 Q22](?chapter=bank&q=mcq-20ec42c28a8afefb8a0ba9b1) — Printed page 1725.
-- [June 2023 Q12](?chapter=bank&q=mcq-ac1abd6998b64fa59be16762) — Printed pages 1727, 1728.
+**Who goes intravenous.** Severely immunocompromised hosts (transplant recipients, and patients with cancer, particularly lymphoproliferative malignancies) and patients with disseminated zoster are treated, at least at the outset, with **IV acyclovir 10 mg/kg every 8 hours**, which reduces visceral complications though it does little for healing or pain; for low-risk immunocompromised hosts oral valacyclovir or famciclovir appears beneficial (Harrison 22e, pp1486, 1507). High-dose IV acyclovir is the treatment of choice for VZV infection in compromised hosts; oral therapy is reserved for mild disease with transient immune suppression, or to complete therapy once the patient has responded to IV acyclovir (IDSA skin and soft-tissue infection guideline, 2014). Valacyclovir is labeled for zoster in immunocompetent adults, and its efficacy and safety in disseminated zoster and in immunocompromised patients have not been established (valacyclovir prescribing information).
 
-[Earlier sittings, chapter-level mapping](?chapter=107#asked-chapter) — 2022-Jun Q93, 2021-Dec Q69, 2020 Q2.
+**Recognizing the host and the rash.** Chronic lymphocytic leukemia (CLL) suppresses immunity even without treatment: the disease causes T-cell dysfunction and hypogammaglobulinemia (in about 85% at some time), and infections cause about 30% to 50% of CLL deaths; treatment adds to this baseline risk (Harrison 22e, p852). Patients with Hodgkin and non-Hodgkin lymphoma are at greatest risk of progressive zoster: without therapy about **40%** develop cutaneous dissemination, which raises the risk of pneumonitis, meningoencephalitis and hepatitis (Harrison 22e, p1506). In compromised hosts VZV may appear as discrete or multiple lesions in random distribution beyond the dermatome (IDSA, 2014). June 2022 Q93 showed an 88-year-old frail woman with untreated CLL and a dense band on one side of the back with lesions scattered over the whole back: the answer was IV acyclovir 700 mg three times a day, not oral valacyclovir. *Asked June 2022.*
 
-## Recall drill
+**The dose.** IV acyclovir for zoster in an immunocompromised adult is 10 mg/kg infused over 1 hour every 8 hours, so **700 mg every 8 hours at 70 kg**; it must be given with adequate hydration, never as a bolus, and an obese patient is dosed on ideal body weight. The interval follows creatinine clearance: every 8 hours above **50 mL/min/1.73 m²**, every 12 hours at 25 to 50, every 24 hours at 10 to 25, and half the dose every 24 hours below 10 (acyclovir injection prescribing information). In an older adult with rapidly progressive, extensive or visceral disease, involve an experienced clinician; the oral dose for uncomplicated shingles is not interchangeable with the IV plan.
 
-**1. Why might HIV diagnosis be delayed in an older person?**
+> Current practice (not the book): the intravenous regimen for disseminated zoster or severe immune compromise is 10 mg/kg every 8 hours for 7 days, switching to an oral drug to complete the course once the patient responds; foscarnet for acyclovir-resistant VZV causes nephrotoxicity in up to one-third of patients and needs hydration and specialist involvement. Harrison 22e, pp1486, 1507; IDSA skin and soft-tissue infection guideline, 2014; acyclovir injection prescribing information.
 
-<details><summary>Answer</summary>Symptoms such as fatigue, weight loss or anemia can be attributed to other illnesses, and clinicians or patients may underestimate exposure risk. (p1719–1720)</details>
+### Oral dosing and the kidneys
 
-**2. What findings can prompt diagnostic HIV testing independent of routine screening age?**
+**Renal adjustment.** Acyclovir and valacyclovir are cleared by the kidneys, and older adults are more likely to have reduced renal function and to suffer renal and central nervous system adverse effects (agitation, confusion, hallucinations) when the dose is too high for it. For oral acyclovir 800 mg for zoster, keep the 4-hourly schedule above a creatinine clearance of 25 mL/min/1.73 m², give it every 8 hours at 10 to 25 and every 12 hours below 10. Valacyclovir for zoster is 1 g every 8 hours at a creatinine clearance of 50 mL/min or more, every 12 hours at 30 to 49, every 24 hours at 10 to 29, and 500 mg every 24 hours below 10 (acyclovir and valacyclovir prescribing information). Check the ability to take frequent oral doses as well as kidney function when choosing between them.
 
-<details><summary>Answer</summary>Examples include unexplained cytopenias, oral candidiasis, neuropathy, recurrent pneumonia or another HIV-associated illness. (p1720)</details>
+### Ophthalmic zoster
 
-**3. Should treatment wait for CD4 decline in newly diagnosed HIV?**
+**Eye care plus systemic antivirals.** Ophthalmic zoster with ocular involvement requires ophthalmological consultation. Oral antiviral and analgesic therapy is the mainstay of treatment, as for zoster elsewhere, and the ophthalmologist manages the other ocular treatments: antibiotic ophthalmic ointment to prevent bacterial infection of the ocular surface, topical steroids for ocular inflammation, mydriatics for iritis and pressure-lowering drugs for glaucoma (<a href="?chapter=107#p1728">p1728</a>; Harrison 22e, p1507).
 
-<details><summary>Answer</summary>The book recommends ART regardless of count and prompt linkage to care. Older adults may have slower CD4 recovery despite virologic suppression. (p1720–1721)</details>
+**The exam vignette.** June 2023 Q12 described an 80-year-old on day 4 of a painful facial rash with right eye pain and blurred vision, no new vesicles since the day before and normal kidney and liver tests. The answer was oral acyclovir 800 mg five times a day in addition to topical eye treatment: the ophthalmic exception overrides the 72-hour window even without new vesicles. Acyclovir ointment on the skin and observation fail, and the famciclovir option used the wrong frequency (it is 500 mg every 8 hours) (<a href="?chapter=107#p1727">p1727</a>–<a href="?chapter=107#p1728">1728</a>). *Asked June 2023.*
 
-**4. What factors influence ART selection in an older adult?**
+## Pain: analgesics, corticosteroids and adjuvants
 
-<details><summary>Answer</summary>Consider comorbidities, existing organ injury, concomitant medications, likely resistance, patient preference and cost. (p1721)</details>
+**Analgesics.** Acute zoster pain needs standardized pain measures, scheduled analgesia and close monitoring to adjust doses and detect adverse effects. Opioid and nonopioid analgesia are a standard of care, chosen by pain intensity, comorbidities and preferences: mild pain may be managed with acetaminophen or nonsteroidal anti-inflammatory drugs (NSAIDs); moderate to severe pain usually requires an opioid such as oxycodone (<a href="?chapter=107#p1727">p1727</a>–<a href="?chapter=107#p1728">1728</a>). Relief of acute pain, prevention of chronic pain and preserved alertness are separate goals.
 
-**5. How do accelerated and accentuated comorbidity differ?**
+**Corticosteroids.** Randomized trials showed that corticosteroids **do not prevent PHN** compared with placebo or acyclovir; with the risk of VZV dissemination and their adverse effects in older adults, they are not for routine use. Trials did show less acute pain, and one randomized trial in patients without relative contraindications showed faster uninterrupted sleep, return to routine activities and stopping analgesics with prednisone **60 mg a day on days 1 to 7, 30 mg on days 8 to 14 and 15 mg on days 15 to 21**. Corticosteroids may therefore help moderate to severe acute pain unrelieved by antivirals and analgesics, and they are used for VZV facial paralysis and cranial polyneuritis to improve motor outcome and pain; if prescribed, **always with an antiviral** (<a href="?chapter=107#p1728">p1728</a>). Harrison 22e reserves the regimen for relatively healthy older people with moderate or severe pain (Harrison 22e, p1507). Acute relief with a corticosteroid does not establish prevention of PHN.
 
-<details><summary>Answer</summary>Accelerated describes earlier onset. Accentuated describes higher prevalence compared with peers. Both influence screening and follow-up. (p1721)</details>
+**Adjuvants and nerve blocks.** If moderate to severe pain is inadequately relieved by antivirals with oral analgesics and/or corticosteroids, consider **gabapentin or pregabalin**, balanced against sedation, dizziness, ataxia and peripheral edema, or neural blockade. In a randomized trial, a single epidural block with bupivacaine and methylprednisolone added to antivirals and oral analgesics reduced acute pain but **did not prevent PHN** (<a href="?chapter=107#p1728">p1728</a>).
 
-**6. What causes shingles decades after chickenpox?**
+> Current practice (not the book): for acute neuritis and PHN, Harrison 22e lists gabapentin, pregabalin, amitriptyline and lidocaine patches among drugs reported to help; the AGS Beers Criteria advise avoiding amitriptyline and other strongly anticholinergic antidepressants in older adults (strong recommendation). Harrison 22e, p1507; AGS Beers Criteria, 2023.
 
-<details><summary>Answer</summary>Reactivation of a person's latent varicella-zoster virus. Aging and impaired cellular immunity increase risk. (p1725)</details>
+## Recombinant zoster vaccine
 
-**7. Which autoimmune disease is explicitly listed among zoster risk conditions?**
+### What it is
 
-<details><summary>Answer</summary>Systemic lupus erythematosus. Transplant, hematologic malignancy, HIV and immunosuppressive medicines are additional settings. (p1725)</details>
+**Composition.** The adjuvanted recombinant zoster vaccine (RZV, Shingrix) is a powerful tool to prevent zoster and PHN in older adults. It has two components: recombinant VZV surface **glycoprotein E (gE)** antigen and the **AS01B** adjuvant system, which contains monophosphoryl lipid A (MPL) and QS-21, a saponin, in a liposomal formulation. gE elicits the immune response against VZV, while the adjuvant strongly potentiates it by enhancing the innate immune response to the antigen. It contains no live virus (<a href="?chapter=107#p1728">p1728</a>; Harrison 22e, p1507).
 
-**8. How can zoster mimic a noncutaneous disease?**
+### How well it works
 
-<details><summary>Answer</summary>Dermatomal pain or hypersensitivity can precede visible lesions and mimic visceral, cardiac or neurologic pain. Zoster sine herpete can occur without rash. (p1726)</details>
+**The trials.** Efficacy was shown in over 30,000 immunocompetent community-dwelling older adults in the randomized, blinded, placebo-controlled Zoster Efficacy Study in Adults 50 Years of Age or Older (ZOE-50) and in Adults 70 Years of Age or Older (ZOE-70): two doses 2 months apart, median follow-up 3.2 and 3.7 years. Vaccine efficacy (VE) against zoster was **97%** (95% confidence interval [CI] 89.6–99.3) at ages 50 to 59, **97%** (95% CI 90.1–99.7) at 60 to 69, and **91%** (95% CI 86.8–94.5) at 70 or older in pooled ZOE-50 and ZOE-70 data. At 70 or older, VE was 98% in the first year and 85% or higher for the remaining 3 years (<a href="?chapter=107#p1728">p1728</a>). The trials compared new episodes in vaccine and placebo groups; they say nothing about speeding the healing of an active rash.
 
-**9. When might the clinical appearance alone be insufficient?**
+**By age (Figure 107-4).** By age group, VE was **96.6%** at 50 to 59 and **97.4%** at 60 to 69 (ZOE-50), and **91.3%** at 70 to 79 and **91.4%** at 80 or older (pooled ZOE-50 and ZOE-70) (Shingrix prescribing information, 2026). These are relative estimates; the slightly lower percentage at older ages still prevents more cases because baseline incidence is higher (<a href="?chapter=107#p1729">p1729</a>).
 
-<details><summary>Answer</summary>An atypical eruption, suspected organ involvement or a need to distinguish recurrent HSV (herpes simplex virus) from zoster can justify confirmatory testing. (p1727)</details>
+> **[sic]** Figure 107-4 (<a href="?chapter=107#p1729">p1729</a>) prints 97.2% over ages 50 to 59 and 96.6% over ages 60 to 69. In the label's ZOE-50 table, 97.2% is the overall value for ages 50 and older, 96.6% is ages 50 to 59 and 97.4% is ages 60 to 69, matching the slightly higher confidence interval the text gives for 60 to 69 (90.1–99.7) than for 50 to 59 (89.6–99.3). The text on p1728 also says "see Figure 107-3" for this chart, which is Figure 107-4. Shingrix prescribing information, 2026.
 
-**10. What defines postherpetic neuralgia in this chapter?**
+**Frailty.** In secondary analyses of ZOE-50 and ZOE-70 using a frailty index, VE stayed about 90% or more in every category: nonfrail 96% (95% CI 91.6–98.2), prefrail 90% (84.4–94.4), frail 90% (75.4–97.0); antibody responses after dose 2 were robust in every category, and reactions decreased with increasing frailty. Estimates in the smaller frail group are less precise (<a href="?chapter=107#p1729">p1729</a>).
 
-<details><summary>Answer</summary>Pain persisting at least 90 days after onset of the rash. (p1725)</details>
+> Current practice (not the book): in the ZOE-LTFU follow-up of ZOE-50 and ZOE-70 participants, from about 5.6 to 11.4 years after vaccination and against a historical placebo control, VE against zoster was 79.8% in people vaccinated at 50 or older and 73.2% at 70 or older, and 87.5% against PHN at 50 or older; cumulative VE from 1 month after dose 2 to year 11 was 87.7%, and 82.0% in year 11. ZOE-LTFU final analysis (Strezova et al., EClinicalMedicine), 2025; Shingrix prescribing information, 2026.
 
-**11. What should prompt ophthalmology involvement?**
+### Safety and reactions
 
-<details><summary>Answer</summary>Ophthalmic zoster with ocular symptoms or findings, including painful visual change, because corneal and intraocular inflammation can threaten sight. (p1726–1728)</details>
+**Contraindication.** The only contraindication to RZV is a history of a severe allergic reaction (for example anaphylaxis) to any vaccine component or after a previous dose. Serious adverse events, potential immune-mediated diseases and deaths occurred at similar rates with vaccine and placebo in the trials (<a href="?chapter=107#p1728">p1728</a>; Harrison 22e, p1507).
 
-**12. Can ocular involvement still warrant antiviral treatment after three days?**
+> Current practice (not the book): the label lists a warning (not a contraindication) for Guillain-Barré syndrome, after postmarketing observational studies found an increased risk in the 42 days after vaccination. Shingrix prescribing information, 2026.
 
-<details><summary>Answer</summary>Yes. Ophthalmic zoster and continuing new vesicles are exceptions to the trial-based 72-hour window. (p1727)</details>
+**How often reactions occur.** In pooled ZOE-50 and ZOE-70 data the commonest solicited reactions were injection-site pain (78%), myalgia (45%), fatigue (45%), headache (38%), shivering (27%), fever (21%) and gastrointestinal symptoms (17%). A grade 3 reaction is one that prevents normal activity; about **16%** of participants aged 50 or older had one, about **one in six** (<a href="?chapter=107#p1728">p1728</a>, <a href="?chapter=107#p1730">p1730</a>). Table 107-2 shows that reactions and grade 3 reactions **decrease with age**: at 70 or older, compared with 50 to 59, injection-site pain occurred in **69%** (grade 3: **4.0%**) against **89%** (grade 3: **10%**), myalgia in 35% against 57%, fatigue in 37% against 57%, headache in 29% against 51%, shivering in 20% against 36% and fever in 14% against 28% (<a href="?chapter=107#p1729">p1729</a>). Vaccine efficacy, any injection-site pain and pain that prevents normal activity have different denominators and meanings.
 
-**13. What acyclovir regimen is listed for immunocompetent adults with cranial nerve involvement?**
+**What patients should expect.** In a study of 401 adults aged 50 or older, physical function and quality of life were not affected overall over the 7 days after either dose, but people with a grade 3 reaction had a transient, clinically important fall in function (walking, carrying groceries, climbing stairs, lifting) on days 1 to 2, resolved by day 3. Counsel before both doses: pain, redness and swelling at the injection site, muscle pain, tiredness, headache, chills, fever or nausea; most symptoms resolve in **1 to 3 days**; avoid strenuous activity for a few days; a reaction to the first dose does not strongly predict a reaction to the second (<a href="?chapter=107#p1728">p1728</a>–<a href="?chapter=107#p1730">1730</a>). For a person living alone, planning meals and errands around the expected brief symptomatic period makes the advice practical.
 
-<details><summary>Answer</summary>Oral acyclovir 800 mg five times a day for seven days, with renal adjustment. Oral valacyclovir or famciclovir are less frequent alternatives. (p1727)</details>
+### Who should receive it, and how
 
-**14. Why avoid routine corticosteroids for zoster?**
+**The recommendation.** The Advisory Committee on Immunization Practices (ACIP) of the CDC recommends RZV to prevent zoster and its complications in immunocompetent adults aged **50 or older**, including people who previously received zoster vaccine live (ZVL, Zostavax); RZV is in the routine adult schedule (<a href="?chapter=107#p1729">p1729</a>; ACIP, 2018). A previous episode of zoster or earlier live vaccine does not remove the indication.
 
-<details><summary>Answer</summary>They have not prevented postherpetic neuralgia in trials and may cause harm. If used for selected acute indications, they accompany antiviral therapy. (p1728)</details>
+**Giving it.** The lyophilized gE antigen is reconstituted with the liquid adjuvant and given as a **0.5 mL intramuscular (IM)** injection in a **2-dose series**; the second dose is given **2 to 6 months** after the first, and if the patient misses that window it is given at the next opportunity, without restarting the series. Screening for a previous history of varicella or zoster before the first dose is not necessary. RZV may be given at the same visit as influenza, pneumococcal and tetanus-diphtheria-acellular pertussis (Tdap) vaccines (<a href="?chapter=107#p1729">p1729</a>; ACIP, 2018).
 
-**15. What should patients expect after recombinant vaccination?**
+> Current practice (not the book): zoster vaccine live is no longer available in the United States since 18 November 2020. ACIP recommendations for RZV in immunocompromised adults, 2022.
 
-<details><summary>Answer</summary>Local pain and systemic symptoms may occur. Serious adverse events were similar between vaccine and placebo groups in clinical trials. (p1728–1729)</details>
+### Immunocompromised adults
+
+**The book's position, the practice of its time.** ACIP then gave no recommendation for or against RZV in immunocompromised populations. The Food and Drug Administration (FDA) label did not list immune compromise as a contraindication or precaution, so giving RZV to immunocompromised people aged 50 or older was not off-label, while use under 50 was; best practice was case-by-case use, if benefit was judged to outweigh risk, by shared decision (<a href="?chapter=107#p1730">p1730</a>). Randomized trials in small numbers (100 to 1000) of hematopoietic stem cell transplant (HSCT), kidney transplant, hematologic malignancy, solid cancer on chemotherapy, HIV and immune-mediated disease found RZV immunogenic without safety concerns; VE was shown prospectively in HSCT (**68%**) and in post-hoc analyses in hematologic malignancies (**87%**) and immune-mediated diseases (**91%**) (<a href="?chapter=107#p1730">p1730</a>; the HSCT trial in the label enrolled autologous recipients, Shingrix prescribing information, 2026).
+
+> Current practice (not the book): ACIP recommends 2 doses of RZV for adults aged 19 or older who are or will be immunodeficient or immunosuppressed because of disease or therapy; the second dose is typically given 2 to 6 months after the first, or 1 to 2 months after it when a shorter schedule would help; the FDA label covers adults 18 or older at increased risk from immunodeficiency or immunosuppression. ACIP recommendations for RZV in immunocompromised adults, 2022; Shingrix prescribing information, 2026.
+
+## Key numbers
+
+**HIV: epidemiology, testing and treatment**
+
+- In the US and Europe as of 2018, more than **50%** of people with HIV were **50 or older** and approximately **20%** were **65 or older**; more than **15%** of new US diagnoses are at **50 or older** (<a href="?chapter=107#p1719">p1719</a>).
+
+- Nearly **15%** of people with HIV in the US and approximately **45%** worldwide do not know they have it (<a href="?chapter=107#p1720">p1720</a>).
+
+- Screen at least once at **13 to 64** (CDC) or **15 to 65** (USPSTF), and up to **75** (ACP and other panels); test at any age for unexplained cytopenias, neuropathy, oral candidiasis, zoster, recurrent pneumonia, anal cancer, AIDS conditions, fatigue, weight loss or cognitive change (<a href="?chapter=107#p1720">p1720</a>).
+
+- p24 antigen turns positive about **5 to 7 days** after HIV-1 RNA is detectable, so add an HIV-1 RNA test when acute infection is suspected (<a href="?chapter=107#p1720">p1720</a>).
+
+- ART at **any CD4 count**, best prognosis if CD4 stays above **500 cells/µL**; untreated HIV reaches symptomatic AIDS in approximately **8 to 12 years** (<a href="?chapter=107#p1720">p1720</a>–<a href="?chapter=107#p1721">1721</a>).
+
+- Once suppressed after **6 to 12 months** with CD4 above **350 to 500 cells/µL**: viral load about every **6 months**, CD4 **annually or less** (<a href="?chapter=107#p1721">p1721</a>).
+
+- Aging with HIV is counted from **50**; people with HIV are approximately **5 years** older biologically (<a href="?chapter=107#p1721">p1721</a>).
+
+- Cognitive impairment risk almost **fivefold**; up to **50%** impaired on testing; protease inhibitors raise atorvastatin levels **over 800%** (<a href="?chapter=107#p1722">p1722</a>).
+
+- Fall rates at **45 to 65** with HIV match **65 and older** without HIV; colon screening needs at least **5 to 7 years** of life; food insecurity up to **six times** more common and loneliness in nearly **60%** (<a href="?chapter=107#p1723">p1723</a>).
+
+- Current practice (not the book): statin for people with HIV aged **40 to 75** unless 10-year cardiovascular risk is below **5%** (Harrison 22e, p1602; REPRIEVE, 2023).
+
+**Zoster: epidemiology, presentation and diagnosis**
+
+- **PHN** = pain **90 or more days after rash onset** (<a href="?chapter=107#p1725">p1725</a>).
+
+- Incidence above **65**: approximately **10 to 14 per 1000 a year**; lifetime about **30%**, up to **50%** by **85**; the rise starts at about **50 to 60** (<a href="?chapter=107#p1725">p1725</a>).
+
+- Risk: age and impaired cellular immunity (HIV, Hodgkin and non-Hodgkin lymphoma, leukemia, transplant, **SLE**, immunosuppressants), White race, female sex, stress, trauma (<a href="?chapter=107#p1725">p1725</a>–<a href="?chapter=107#p1726">1726</a>). *Asked June 2026.*
+
+- Vesicles within **24 hours**, crusts by **7 to 10 days**, healing in **2 to 4 weeks**; new lesions for **1 to 4 days** (up to 7) in normal hosts; **T1 to L2** and **V1** most often (<a href="?chapter=107#p1726">p1726</a>).
+
+- **PCR of vesicle fluid** is the preferred test (<a href="?chapter=107#p1727">p1727</a>).
+
+**Zoster: treatment**
+
+- Within **72 hours** of rash onset (exceptions: **ophthalmic zoster** and **new vesicles still forming**): **valacyclovir 1 g** or **famciclovir 500 mg every 8 hours**, or **acyclovir 800 mg five times a day**, for **7 days**; **7 to 10 days** with mild immune compromise (<a href="?chapter=107#p1727">p1727</a>). *Asked June 2023.*
+
+- Severe immune compromise or disseminated zoster: **IV acyclovir 10 mg/kg every 8 hours** (**700 mg at 70 kg**), for 7 days (7 to 10 in the table); acyclovir-resistant: **foscarnet 40 mg/kg IV every 8 hours** (<a href="?chapter=107#p1727">p1727</a>; Harrison 22e, pp1486, 1507). *Asked June 2022.*
+
+- IV acyclovir interval by creatinine clearance: every 8 hours above **50**, every 12 hours at **25 to 50**, every 24 hours at **10 to 25**, half dose every 24 hours below **10** mL/min/1.73 m² (acyclovir injection prescribing information).
+
+- Valacyclovir for zoster: 1 g every 8 hours at a creatinine clearance of **50 mL/min or more**, every 12 hours at **30 to 49** (valacyclovir prescribing information).
+
+- Prednisone trial course: **60 mg** days 1 to 7, **30 mg** days 8 to 14, **15 mg** days 15 to 21, always with an antiviral; it does not prevent PHN (<a href="?chapter=107#p1728">p1728</a>).
+
+**Zoster vaccine**
+
+- RZV: **gE** antigen plus **AS01B** adjuvant; **0.5 mL IM**, **2 doses** **2 to 6 months** apart, no restart if late; ACIP: immunocompetent adults **50 or older** (<a href="?chapter=107#p1728">p1728</a>–<a href="?chapter=107#p1729">1729</a>). *Asked 2020.*
+
+- VE about **97%** at 50 to 69 and **91%** at 70 or older over 3 to 4 years; by age **96.6%** (50 to 59), **97.4%** (60 to 69), **91.3%** (70 to 79), **91.4%** (80 or older) (<a href="?chapter=107#p1728">p1728</a>–<a href="?chapter=107#p1729">1729</a>; Shingrix prescribing information, 2026).
+
+- VE about **90% or more** in every frailty category; **79.8%** against zoster in years about 5 to 11 after vaccination at 50 or older (current data, ZOE-LTFU 2025) (<a href="?chapter=107#p1729">p1729</a>).
+
+- Grade 3 reactions in about **16%** (one in six), lasting **1 to 3 days**, fewer with age: injection-site pain **69%** at 70 or older against **89%** at 50 to 59 (<a href="?chapter=107#p1728">p1728</a>–<a href="?chapter=107#p1730">1730</a>).
+
+- Immunocompromised: VE **68%** in HSCT, **87%** in hematologic malignancy (<a href="?chapter=107#p1730">p1730</a>); current practice: ACIP recommends 2 doses from age **19** (second dose at **1 to 2 months** if needed) (ACIP, 2022).
+
+## Israeli context
+
+<p dir="rtl"><strong>חיסון שינגריקס בישראל.</strong> החל מ־1 ביולי 2023 נכנס לשימוש בישראל חיסון חדש נגד שלבקת חוגרת, שינגריקס, שניתן בשתי מנות; הוא מקנה חיסוניות טובה יותר מהחיסון הקודם ומתאים גם למי שסובלים מדיכוי חיסוני.</p>
+
+<p dir="rtl"><strong>למי ובאיזה תנאי.</strong> החיסון מומלץ מעל גיל 50 ונמצא בסל הבריאות לבני 65 ומעלה ומגיל 18 למי שנמצאים בקבוצת סיכון (מדוכאי חיסון), בתשלום השתתפות עצמית. לקבלתו נדרשים מרשם והפניה מרופא או מרופאת המשפחה, והוא זמין בכל קופות החולים.</p>
+
+<p dir="rtl"><strong>אחרי מחלה.</strong> החיסון מומלץ גם למי שחלו בעבר בשלבקת חוגרת. מי שחולה כעת ממתין להחלמה, עד שכל הפצעים הגלידו, ורק אחר כך מתחסן. (משרד הבריאות, הגיל השלישי: חיסון נגד שלבקת חוגרת)</p>
+
+## Test yourself
+
+- An 88-year-old frail woman with untreated chronic lymphocytic leukemia, 70 kg, no renal failure, admitted with the zoster in her picture: oral acyclovir, oral valacyclovir, IV acyclovir 700 mg three times a day, or added prednisone? [June 2022 Q93](?chapter=bank&q=mcq-c6b00b5d138b700320dd560b) (printed page 1727).
+- An 80-year-old on day 4 of a painful facial rash with eye pain and blurred vision, no new vesicles since yesterday: which treatment besides eye care? [June 2023 Q12](?chapter=bank&q=mcq-ac1abd6998b64fa59be16762) (printed pages 1727, 1728).
+- Which is a risk factor for the disease in the picture: male sex, Asian race, systemic lupus erythematosus or interferon-gamma therapy? [June 2026 Q22](?chapter=bank&q=mcq-20ec42c28a8afefb8a0ba9b1) (printed page 1725).
+- [Earlier sittings, chapter-level mapping](?chapter=107#asked-chapter) (seventh-edition references): zoster vaccine advice for a 67-year-old wife of a man admitted with zoster complications ([2020 Q2](?chapter=bank&q=mcq-d99b606239fb4820b0b484db)); which factor does not raise the risk of postherpetic neuralgia ([December 2021 Q69](?chapter=bank&q=mcq-e2f476b23df1d76c68961d12)); which vaccine is recommended only for older adults with risk factors ([June 2022 Q74](?chapter=bank&q=mcq-b12477251a8488577c30c601)).
+
+<details class="study-self-check" data-check-key="107s:1"><summary>Why might HIV diagnosis be delayed in an older person?</summary>
+
+The presentation is often subtle or nonspecific (anemia, fatigue, weight loss, pneumonia), and doctors and patients both underestimate the risk in older adults; some patients assume routine blood tests include HIV. (p1719–1720)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:2"><summary>What findings can prompt diagnostic HIV testing independent of routine screening age?</summary>
+
+Unexplained anemia, leukopenia, pancytopenia, transaminitis or hyperproteinemia; new peripheral neuropathy, oral candidiasis, herpes zoster, recurrent bacterial pneumonia or anal cancer; any AIDS-associated condition; debilitating fatigue, weight loss or cognitive change. (p1720)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:3"><summary>Should treatment wait for CD4 decline in newly diagnosed HIV?</summary>
+
+No. ART is recommended <strong>regardless of CD4+ count</strong>, as soon as possible, with the best long-term prognosis if the count stays above 500 cells/µL. Older adults suppress the virus well but may recover CD4 cells more slowly. (p1720–1721)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:4"><summary>What factors influence ART selection in an older adult?</summary>
+
+Likely resistance (genotype if available), cost, patient preference, comorbidities, existing organ injury and expected toxicity, and concomitant medicines, chosen with an experienced HIV clinician. (p1721)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:5"><summary>How do accelerated and accentuated comorbidity differ?</summary>
+
+Accelerated means onset many years earlier than in uninfected peers (may change screening: bone density, falls, frailty, some cancers). Accentuated means much higher prevalence (calls for vigilant monitoring: cardiovascular disease, certain cancers). (p1721)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:6"><summary>What causes shingles decades after chickenpox?</summary>
+
+Reactivation of the person's own latent varicella-zoster virus from a dorsal sensory or cranial nerve ganglion. Increasing age and impaired cellular immunity are the strongest risk factors. (p1724–1725)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:7"><summary>Which autoimmune disease is explicitly listed among zoster risk conditions?</summary>
+
+<strong>Systemic lupus erythematosus.</strong> HIV, Hodgkin and non-Hodgkin lymphoma, leukemia, stem cell or solid organ transplant and immunosuppressive medicines are the other listed settings. (p1725)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:8"><summary>How can zoster mimic a noncutaneous disease?</summary>
+
+Dermatomal pain, burning or hyperesthesia can precede the rash by several days and mimic pleurisy, myocardial infarction, cholecystitis, appendicitis, renal colic, disk disease, glaucoma or trigeminal neuralgia. Zoster sine herpete never develops a rash. (p1726)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:9"><summary>When might the clinical appearance alone be insufficient?</summary>
+
+To distinguish zoster from herpes simplex virus (HSV), when organ involvement is suspected, and for atypical presentations, particularly in immunocompromised hosts. PCR of vesicle fluid is the preferred test. (p1727)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:10"><summary>What defines postherpetic neuralgia in this chapter?</summary>
+
+Pain <strong>90 or more days after rash onset</strong>. (p1725)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:11"><summary>What should prompt ophthalmology involvement?</summary>
+
+Ophthalmic zoster with ocular involvement, such as eye pain or blurred vision with a forehead or facial rash: corneal and intraocular inflammation can threaten sight, and blindness occurs in patients who did not receive antivirals. (p1726–1728)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:12"><summary>Can ocular involvement still warrant antiviral treatment after three days?</summary>
+
+Yes. Ophthalmic zoster and continuing new vesicle formation are exceptions to the 72-hour threshold drawn from the trials. (p1727)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:13"><summary>What acyclovir regimen is listed for immunocompetent adults with cranial nerve involvement?</summary>
+
+Oral acyclovir <strong>800 mg five times a day for 7 days</strong>, adjusted for renal function. Valacyclovir 1 g or famciclovir 500 mg every 8 hours for 7 days are less frequent alternatives. (p1727)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:14"><summary>Why avoid routine corticosteroids for zoster?</summary>
+
+Trials showed they do not prevent postherpetic neuralgia, and the risk of VZV dissemination and their adverse effects in older adults argue against routine use. If used for unrelieved acute pain or VZV facial paralysis, they always accompany an antiviral. (p1728)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:15"><summary>What should patients expect after recombinant vaccination?</summary>
+
+Injection-site pain, redness and swelling, and systemic symptoms such as myalgia, fatigue, headache, shivering or fever; about one in six have a reaction that prevents normal activity, usually for 1 to 3 days. Serious adverse events were similar with vaccine and placebo. (p1728–1730)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:16"><summary>Which patients with zoster need intravenous acyclovir, and at what dose?</summary>
+
+Severely immunocompromised hosts (transplant recipients; cancer, particularly lymphoproliferative malignancy such as CLL, even untreated) and anyone with disseminated zoster: <strong>10 mg/kg every 8 hours</strong> (700 mg at 70 kg), infused over 1 hour with hydration, the interval lengthened when creatinine clearance is 50 mL/min/1.73 m² or less. (p1727; Harrison 22e, pp852, 1486, 1507)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:17"><summary>Why is oral valacyclovir wrong for disseminated zoster in an immunocompromised host?</summary>
+
+It is labeled for zoster in immunocompetent adults; its efficacy and safety in disseminated zoster and in immunocompromised patients are not established. Oral therapy is for mild disease with transient immune suppression, or to finish a course after response to IV acyclovir. (IDSA 2014; valacyclovir label)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:18"><summary>What is the recombinant zoster vaccine recommendation for immunocompromised adults today?</summary>
+
+Two doses for adults aged <strong>19 or older</strong> who are or will be immunodeficient or immunosuppressed; the second dose can be given 1 to 2 months after the first when a shorter schedule helps (ACIP, 2022). The book's position, no ACIP recommendation, was the practice of its time. (p1730)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:19"><summary>What efficacy did RZV show by age, and what does Figure 107-4 misprint?</summary>
+
+96.6% at 50 to 59, 97.4% at 60 to 69, 91.3% at 70 to 79 and 91.4% at 80 or older. The figure prints 97.2% (the overall ZOE-50 value) over 50 to 59 and 96.6% over 60 to 69. (p1728–1729; Shingrix label, 2026)
+
+</details>
+
+<details class="study-self-check" data-check-key="107s:20"><summary>In Israel, from what age is Shingrix in the health basket?</summary>
+
+From <strong>65</strong>, and from 18 for immunocompromised people at risk, with a co-payment; it is recommended above 50 and needs a prescription and referral (Health Ministry).
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
