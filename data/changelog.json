@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v537",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages and Quick revision rewritten into one teaching flow: Dementia Including Alzheimer Disease, Delirium, Parkinson Disease and Related Disorders, Frailty, Falls, Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+      ]
+    },
+    {
       "version": "v536",
       "date": "2026-12-08",
       "changes": [
