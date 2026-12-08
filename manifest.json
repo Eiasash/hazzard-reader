@@ -404,7 +404,7 @@
       "kind": "study",
       "description": "Ask what the pain prevents the person from doing. Classify the mechanism, choose a scale the person can use and weigh relief against medication toxicity.",
       "markUnits": "data/mark-units/68s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/68s.json"
     },
     {
