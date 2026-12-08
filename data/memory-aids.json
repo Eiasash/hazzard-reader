@@ -14290,188 +14290,159 @@
     "49s": [
       {
         "title": "Muscle composition, age-related loss and the motor unit",
-        "mnemonic": "Mass falls about 8% per decade after 40 (mean 24% lost by 70) and the rate almost doubles after 70; strength falls 3% to 4% per year after 50; motor units about 40% fewer at 70 than at 25",
+        "mnemonic": "Mass falls about 8% per decade after 40 (mean 24% lost by 70) and almost doubles after 70; strength falls 3% to 4% per year after 50; motor units about 40% fewer at 70 than at 25",
         "page": "729–731",
         "groups": [
           {
             "title": "Muscle composition and rates of loss",
             "items": [
-              "The human body has more than 600 skeletal muscles, accounting for around 40% of total body mass. Excluding water, muscle is about 80% protein, which is about 50% of total body protein, and its main functions are mobility and the regulation of proteins (p729).",
-              "Adults lose muscle mass at about 8% per decade after age 40, so that at age 70 a mean of 24% of the muscle mass present at age 30 has been lost; the rate of loss accelerates and almost doubles after age 70 (p729).",
-              "Strength is lost much faster than mass, about 3% to 4% per year after age 50, and this strength loss makes older persons vulnerable to physical disability (p729)."
+              "The human body has more than 600 skeletal muscles (~40% of total body mass); excluding water, muscle is ~80% protein (~50% of total body protein), serving mobility and protein regulation (p729).",
+              "Adult muscle mass declines ~8% per decade after age 40 (mean 24% of age-30 mass lost by age 70), and the rate accelerates to almost double after age 70 (p729).",
+              "Muscle strength falls much faster—~3% to 4% per year after age 50—creating vulnerability to physical disability (p729)."
             ]
           },
           {
             "title": "Motor units and fiber types",
             "items": [
-              "A motor unit is one motor neuron, its axon and all the muscle fibers it innervates, joined at the neuromuscular junction; a neuron may innervate from a few to thousands of fibers, and neurons that produce higher force innervate more fibers (p729).",
-              "Type I (slow-twitch) fibers contract slowly, have a small diameter, high fatigue resistance, low contractile force and low adenosine triphosphate (ATP) activity, and use aerobic energy; they are adapted to aerobic exercise (p729–730, Table 49-1).",
-              "Type IIa (fast-twitch) fibers contract fast, have an intermediate diameter and intermediate fatigue resistance, high force and high ATP activity, and use combined energy sources (Table 49-1, p730).",
-              "Type IIx (fast-twitch, formerly IIb) fibers contract very fast, are large, produce very high force with high ATP activity, use anaerobic (glycolytic) energy and fatigue rapidly; they suit brief intense contractions such as weight lifting (Table 49-1 prints 'Slow' for their fatigue resistance and the text gives them 'low glycolytic capacity', both [sic], p730)."
+              "A motor unit is one motor neuron, its axon, and all muscle fibers it innervates across the neuromuscular junction (a few to thousands of fibers; higher-force neurons innervate more fibers) (p729).",
+              "Type I (slow-twitch): slow contraction, small diameter, high fatigue resistance, low force and adenosine triphosphate (ATP) activity, aerobic energy (p729–730, Table 49-1).",
+              "Type IIa (fast-twitch): fast contraction, intermediate diameter and fatigue resistance, high force and ATP activity, combined energy (Table 49-1, p730).",
+              "Type IIx (fast-twitch, formerly IIb): very fast contraction, large diameter, very high force and ATP activity, anaerobic (glycolytic) energy, rapid fatigue (Table 49-1 prints 'Slow' for fatigue resistance and text prints 'low glycolytic capacity', both [sic], p730)."
             ]
           },
           {
             "title": "Aging of the motor unit",
             "items": [
-              "With age the number of muscle fibers falls, reflected in a loss of almost one-third of muscle mass in late life, and the loss seems faster in type II than in type I fibers; compared with younger adults, more than one-third of motor neurons are typically lost (p730).",
-              "By age 70 the number of motor units is about 40% lower than at age 25, and continued loss can leave nonagenarians with only one-third of the motor units of young persons, even in apparently healthy aging (p730).",
-              "Motor-neuron apoptosis denervates muscle fibers and causes weakness; in the denervation–reinnervation cycle the surviving nerve fibers sprout and reinnervate larger bundles of fibers (larger motor units). This preferentially involves fast fibers, which may gradually become slower, reducing muscle force and power (p730, Figure 49-1).",
-              "The firing capacity of motor units also falls, so older persons must activate more fibers and come closer to maximal effort for usual tasks such as climbing stairs or rising from a chair (p730).",
-              "Long-term lifestyle shapes these changes: long-term exercise is associated with less loss of motor neurons and fibers (animal models, studies in runners), and higher long-term protein intake with less muscle loss (p730 says low protein intake is associated with 'reduced muscle mass loss' [sic]; p733 gives the lowest protein quartile the greater loss)."
+              "Muscle fiber loss reflects almost one-third of muscle mass lost in late life (faster in type II than type I), and more than one-third of motor neurons are typically lost; motor units fall ~40% by age 70 vs age 25, leaving nonagenarians with only one-third even in healthy aging (p730).",
+              "Motor-neuron apoptosis denervates fibers and causes weakness; surviving nerves sprout in a denervation–reinnervation cycle to form larger motor units, shifting fast fibers slower and lowering force, power, and firing capacity so ordinary tasks approach maximal effort (p730, Figure 49-1).",
+              "Long-term exercise slows motor-neuron and fiber loss in animals and delays motor-unit loss in runners; higher long-term protein intake protects mass (p730 prints low protein intake is associated with 'reduced muscle mass loss' [sic], contradicting p733)."
             ]
           }
         ],
-        "note": "Two p730 misprints carry [sic]: the text gives type IIx fibers 'low glycolytic capacity' although Table 49-1 lists them as anaerobic (and the table prints 'Slow' for their fatigue resistance while the text says they fatigue rapidly), and the text says long-term low protein intake is associated with reduced muscle mass loss, reversing the association that p733 reports.",
+        "note": "Two p730 misprints carry [sic]: Type IIx fatigue resistance ('Slow' in table) and 'low glycolytic capacity' (prose), plus reversed long-term protein direction vs p733.",
         "source": "Hazzard 8e, Table 49-1 and Figure 49-1, p729–731",
         "revisionGroup": "Muscle aging and motor units"
       },
       {
         "title": "Definition of sarcopenia and the consensus definitions",
-        "mnemonic": "Mass alone (1990–2010) → mass plus function (six definitions, 2010–2014; ICD-10-CM code 2016) → EWGSOP2 2019: low strength = probable, plus low mass = confirmed, plus low performance = severe",
+        "mnemonic": "Mass alone (1990–2010) → mass + function (six definitions, 2010–2014; ICD-10-CM 2016) → EWGSOP2: low strength = probable, + low mass = confirmed, + low performance = severe",
         "page": "730–734",
         "groups": [
           {
             "title": "What sarcopenia is",
             "items": [
-              "Sarcopenia is the most frequent age-associated disease of skeletal muscle: a progressive and generalized disease with accelerated loss of muscle mass and function, associated with a higher likelihood of falls, frailty, physical disability and mortality. The book likens it to 'skeletal muscle insufficiency', as with cardiac or renal insufficiency (p730).",
-              "The term means 'poverty of flesh' and was first used in the 1980s for age-related loss of lean body mass. Muscle mass, measured or estimated by any method, proved a poor predictor of clinical outcomes, whereas muscle strength and some performance measures, especially gait speed, predict disability well; low mass alone is therefore not sarcopenia under the modern definitions (p730)."
+              "Progressive, generalized skeletal-muscle disease with accelerated loss of mass and function ('skeletal muscle insufficiency'), linked to falls, frailty, disability, and mortality (p730).",
+              "Greek 'poverty of flesh' (1980s): mass alone predicts outcomes poorly, whereas strength and physical performance (especially gait speed) strongly predict disability (p730)."
             ]
           },
           {
             "title": "Consensus definitions from 2010 to 2014",
             "items": [
-              "Six consensus definitions published from 2010 to 2014 all added functional measures to muscle mass: European Society for Clinical Nutrition and Metabolism (ESPEN, 2010), International Working Group on Sarcopenia (IWGS, 2011) and Society on Sarcopenia, Cachexia and Wasting Disorders (SSCWD, 2011) combined mass with physical performance; European Working Group on Sarcopenia in Older People (EWGSOP, 2010) and Asian Working Group for Sarcopenia (AWGS, 2014) used mass, strength and performance; Foundation of the National Institutes of Health (FNIH, 2014) used mass and strength (Table 49-2, p732).",
-              "Defining sarcopenia as low muscle mass plus low muscle function predicted outcomes and was potentially treatable, which led to its recognition as a disease with an International Classification of Diseases, 10th Revision, Clinical Modification (ICD-10-CM) code in 2016, M62.84 (p732; EWGSOP2).",
-              "Muscle mass measurement then lost credibility (unreliable methods, no agreed cut-offs, poor correlation with outcomes), and the updated definitions reduced its role to make the diagnosis friendlier to practitioners (p732)."
+              "All six 2010–2014 definitions added function to mass: ESPEN (2010), IWGS (2011), and SSCWD (2011) used mass + performance; EWGSOP (2010) and AWGS (2014) used mass, strength, and performance; FNIH (2014) used mass + strength (Table 49-2, p732).",
+              "Outcome validity and treatability led to an International Classification of Diseases, 10th Revision, Clinical Modification (ICD-10-CM) disease code in 2016 (M62.84); muscle-mass measurement later lost credibility due to unreliable methods, unstandardized cutoffs, and weak outcome correlation (p732)."
             ]
           },
           {
-            "title": "Updated definitions from 2019 to 2020",
+            "title": "Function-first frameworks and global consensus",
             "items": [
-              "EWGSOP2 (2019) measures muscle strength first: low strength alone is probable sarcopenia, low muscle quantity or quality confirms sarcopenia, and low physical performance in addition marks severe sarcopenia; it also adds case finding by symptoms or questionnaires (the book calls the first stage 'suspected sarcopenia', p732; EWGSOP2 itself says 'probable').",
-              "AWGS 2019 (published 2020) begins with case finding (calf circumference, a SARC-F score of 4 or more, or SARC-CalF), with separate algorithms for community and hospital settings; sarcopenia is low muscle mass plus low muscle strength and/or low physical performance, severe sarcopenia is all three, and 'possible sarcopenia' (low strength or low performance only) is for primary care (p732; AWGS 2019).",
-              "The Sarcopenia Definition and Outcomes Consortium (SDOC, 2020, formerly FNIH) found that low grip strength and low usual gait speed each independently predict falls, self-reported mobility limitation, hip fractures and mortality in community-dwelling older adults, whereas lean mass by dual-energy X-ray absorptiometry (DXA) did not, with or without adjustment for body size. SDOC therefore includes weakness and slowness and leaves DXA low lean mass out, and it has given no recommendations for clinical practice (p732, 734)."
-            ]
-          },
-          {
-            "title": "Current practice (not the book)",
-            "items": [
-              "The Global Leadership Initiative in Sarcopenia (GLIS) conceptual definition makes muscle mass, muscle strength and muscle-specific strength the components of sarcopenia and treats impaired physical performance as an outcome rather than a component; an operational definition with cut-offs is still to follow (GLIS Delphi consensus, Age Ageing 2024).",
-              "The AWGS 2025 update requires concurrent low muscle mass and low muscle strength, treats physical performance as an outcome measure, and extends the diagnosis to adults aged 50 to 64 years (AWGS 2025 consensus, Nat Aging 2025)."
+              "EWGSOP2 (2019): low muscle strength first = probable sarcopenia (Hazzard prints 'suspected' [sic], p732), low muscle quantity or quality confirms sarcopenia (reduced handgrip + low lean mass), and low physical performance marks severe disease; adds case finding (p732; current practice, EWGSOP2).",
+              "AWGS 2019 (published 2020): community vs hospital algorithms starting with case finding (calf circumference, SARC-F, or SARC-CalF); sarcopenia = low mass + low strength and/or low performance, severe = all three, 'possible sarcopenia' (low strength or performance alone) for primary care (p732). AWGS 2025 aligns with GLIS by requiring concurrent low mass and low strength, treating performance as an outcome, and extending diagnosis to ages 50–64 (current practice, AWGS 2025).",
+              "SDOC (2020, formerly FNIH): low grip and slow gait independently predict falls, mobility limitation, hip fractures, and mortality, while DXA lean mass did not; excludes DXA mass and gives no clinical practice recommendations (p732, 734).",
+              "Global Leadership Initiative in Sarcopenia (GLIS) conceptual consensus defines muscle mass, muscle strength, and muscle-specific strength as components and impaired physical performance as an outcome; operational cutoffs to follow (current practice, GLIS 2024)."
             ]
           }
         ],
-        "note": "Name the framework before applying its criteria: the chapter follows EWGSOP2 (p734), while AWGS, SDOC and the newer GLIS and AWGS 2025 statements place muscle mass and physical performance differently.",
+        "note": "Name the framework before applying criteria: Hazzard follows EWGSOP2 (p734), whereas SDOC excludes DXA mass and GLIS/AWGS 2025 treat physical performance as an outcome.",
         "source": "Hazzard 8e, Table 49-2 and Figure 49-2, p730–734; [GLIS consensus, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10960072/); [AWGS 2025 consensus](https://pubmed.ncbi.nlm.nih.gov/41188603/)",
         "tested": [
           {
             "sitting": "2021-Dec",
             "number": 66,
             "questionId": "mcq-f6ef6ea91e391566fe18e81f"
-          },
-          {
-            "sitting": "2023-Jun",
-            "number": 20,
-            "questionId": "mcq-a476927383fb7c173d729ef2"
           }
         ],
-        "revisionGroup": "Epidemiology and consequences"
+        "revisionGroup": "Screening, diagnosis, and cutoffs"
       },
       {
         "title": "Epidemiology, risk factors, sarcopenic obesity and consequences",
-        "mnemonic": "Community 10% to 15% with function included (mass-only up to 40%); hospital more than 20%, nursing home more than 40%, rehabilitation may exceed 50%; incidence may exceed 3% per year; mortality 3 to 4 times higher",
+        "mnemonic": "Community 10%–15% with function (mass-only up to 40%); hospital >20%, nursing home >40%, rehab >50%; incidence >3%/year; mortality 3–4× higher",
         "page": "729, 732–733",
         "groups": [
           {
             "title": "Prevalence and incidence",
             "items": [
-              "With definitions that use low muscle mass only, prevalence can be as high as 40% of community-dwelling older persons; when muscle function is also included, it is around 10% to 15% (Key Clinical Point 3 on p729 says around 10%) (p732).",
-              "The incidence of new sarcopenia in older adults may be higher than 3% per year, although this has been less studied, and there is no clear difference in prevalence between men and women (p732–733).",
-              "Prevalence is higher in acutely ill hospitalized older patients (more than 20%, especially with severe chronic disease), may exceed 50% in post-acute and rehabilitation settings, and exceeds 40% of nursing-home residents (p733)."
+              "Community prevalence reaches up to 40% with mass-only definitions, dropping to ~10%–15% when function is included (~10% in Key Clinical Point 3, p729) (p732).",
+              "Incidence may exceed 3%/year (less studied), with no clear sex difference (p732–733).",
+              "Higher in clinical settings: >20% of acutely ill hospitalized older patients, >40% of nursing-home residents, and potentially >50% in post-acute and rehabilitation units (p733)."
             ]
           },
           {
-            "title": "Risk factors",
+            "title": "Risk factors and sarcopenic obesity",
             "items": [
-              "People in the lowest quartile of protein intake lose more muscle mass with age than those in the upper quartile, and a slight protein deficit sustained for many years may strongly affect muscle mass and function in old age (p733).",
-              "Low levels of vitamin D, omega-3 fatty acids, magnesium and selenium may be associated with impaired muscle function, but the evidence is still weak; good adherence to a Mediterranean diet or other healthy diets is related to better muscle function and less disability (p733).",
-              "Low physical activity and sedentariness are usually considered risk factors, but the evidence is weak because no robust long-term study links lifetime physical activity to muscle health; chronic diseases are risk factors especially when they limit mobility or nutrition, and low-grade inflammation is associated with sarcopenia (when inflammation is severe, sarcopenia blends into cachexia) (p733).",
-              "Diabetes mellitus is an established risk factor (sarcopenia is more common in people with diabetes), and sarcopenia may in turn contribute to diabetes through altered glucose disposal from low muscle mass and intramuscular fat accumulation (p733)."
-            ]
-          },
-          {
-            "title": "Sarcopenic obesity",
-            "items": [
-              "Sarcopenic obesity combines high adiposity with low lean mass. The book calls it still ill defined, because some patients have adequate muscle mass for the population yet too little strength to move a heavier body, and it awaited an ESPEN definition expected in 2022 (p733).",
-              "Current practice (not the book): ESPEN and the European Association for the Study of Obesity (EASO) defined sarcopenic obesity in 2022 as the co-existence of excess adiposity and sarcopenia: reduced skeletal muscle function together with low skeletal muscle mass. Consider it when a high body mass index (BMI) or waist circumference coexists with markers of low muscle mass or function; assess muscle function first, then body composition, and stage it I (no complications) or II (complications) (ESPEN/EASO consensus, Clin Nutr 2022)."
+              "Lowest quartile of protein intake shows greater age-related mass loss; a sustained slight protein deficit strongly impairs old-age muscle. Mediterranean/healthy diets correlate with better function, whereas evidence for low vitamin D, omega-3, magnesium, selenium, and lifetime physical inactivity remains weak (p733).",
+              "Chronic diseases limiting mobility or nutrition and low-grade inflammation increase risk (severe inflammation blends into cachexia); diabetes mellitus is an established bidirectional risk factor via altered glucose disposal and intramuscular fat (p733).",
+              "Sarcopenic obesity combines excess adiposity with low lean mass/strength (book calls it still ill defined, p733). ESPEN and EASO define it as coexisting excess adiposity and low skeletal muscle mass/function—screen elevated body mass index (BMI) or waist circumference + low-muscle markers, test function first, confirm on body composition, and stage I (no complications) or II (complications) (current practice, ESPEN/EASO 2022)."
             ]
           },
           {
             "title": "Consequences",
             "items": [
-              "Mortality is 3 to 4 times higher in sarcopenic than in non-sarcopenic persons with otherwise similar health, and the effect may be even greater after age 80; sarcopenia also carries a much higher risk of physical and cognitive frailty, functional decline and disability (p733).",
-              "The risk of falls and fractures is slightly increased, although the evidence is not yet unequivocal; sarcopenia also seems to increase hospitalization, readmission and impaired health-related quality of life, while its effect on nursing-home admission and total health-care costs remains to be elucidated (p733)."
+              "Mortality is 3 to 4 times higher than in non-sarcopenic peers of similar health (possibly even higher >80 years), with much higher risk of physical and cognitive frailty, functional decline, and disability (p733).",
+              "Falls and fractures are slightly increased (evidence not yet unequivocal); hospitalization, readmission, and poorer health-related quality of life appear increased, while nursing-home admission and global health-care costs remain to be elucidated (p733)."
             ]
           }
         ],
-        "note": "Keep the qualifiers: prevalence 'around' 10% to 15%, incidence 'may be' above 3% per year, falls and fractures only 'slightly' increased (p732–733).",
+        "note": "Keep qualifiers: prevalence 'around' 10%–15%, incidence 'may be' >3%/year, falls and fractures 'slightly' increased (p732–733).",
         "source": "Hazzard 8e, p729, 732–733; [ESPEN/EASO consensus, 2022](https://pubmed.ncbi.nlm.nih.gov/35227529/)",
         "revisionGroup": "Epidemiology and consequences"
       },
       {
         "title": "Pathophysiology: muscle, nerve and bone",
-        "mnemonic": "Fewer and smaller type II fibers, fewer satellite cells, fat infiltration (myosteatosis), mitochondria, IGF-1/mTOR/FoxO; nerve contributes; exercise acts on both; osteosarcopenia",
+        "mnemonic": "Type II fiber & satellite-cell loss, myosteatosis, mitochondria, IGF-1/mTOR/FoxO; nerve changes explain why exercise beats nutrition alone; osteosarcopenia",
         "page": "733–734",
         "groups": [
           {
-            "title": "Changes in muscle",
+            "title": "Muscular and cellular changes",
             "items": [
-              "Sarcopenia arises from interacting changes in aging muscle, the nervous system and hormonal regulation, and the same phenotype may come from different mechanisms in different people, which may matter when tailoring treatment (p733).",
-              "Aging shifts the balance between muscle protein anabolic and catabolic pathways, with reduced protein uptake and probably increased catabolism, leading to an overall loss of muscle mass (p734).",
-              "Myofibers become smaller and fewer, particularly type II fibers, with a partial transition from type II to type I; satellite cells (muscle progenitor cells) decrease, especially those associated with type II fibers (p734).",
-              "Extracellular, intramuscular and intermuscular fat increase and infiltrate muscle, a process named myosteatosis; adipose–muscle metabolic and hormonal interactions may explain the still confusing relation between sarcopenia and obesity (p734).",
-              "Mitochondrial integrity and intracellular energy processes are impaired; insulin-like growth factor 1 (IGF-1), mammalian target of rapamycin (mTOR) and Forkhead box O (FoxO) transcription-factor signaling are altered, and muscle gene expression changes, probably through epigenetic mechanisms (p734)."
+              "Interacting muscular, neural, and hormonal changes may produce the same phenotype via distinct mechanisms across individuals (p733).",
+              "Aging impairs protein homeostasis (reduced uptake, probably increased catabolism), reduces myofiber size and number (predominantly type II, with partial II→I shift), and depletes satellite cells (especially type II-associated) (p734).",
+              "Extracellular, intra-, and intermuscular fat infiltrate muscle (myosteatosis), alongside impaired mitochondrial integrity, altered insulin-like growth factor 1 (IGF-1), mammalian target of rapamycin (mTOR), and Forkhead box O (FoxO) signaling, and probable epigenetic gene-expression changes (p734)."
             ]
           },
           {
-            "title": "Nerve and bone",
+            "title": "Nerve and bone interactions",
             "items": [
-              "Age-related changes in neurologic signaling and central nervous system control contribute to an unknown degree; nutritional interventions may give mixed results because they do not improve neural mechanisms, whereas physical exercise, the best-established treatment, acts through both muscular and neural pathways (p734).",
-              "Osteoporosis and sarcopenia frequently coexist and together exponentially increase the risk of some adverse outcomes ('osteosarcopenia'); muscle–bone cross-talk through endocrine factors such as myostatin, irisin and osteocalcin has been found, but its relevance to the pathogenesis of sarcopenia has not been established (p734)."
+              "Age-related central and peripheral neurologic changes contribute to an uncertain degree: nutrition alone yields mixed results because it does not fix neural mechanisms, whereas physical exercise acts through both muscular and neural pathways (p734).",
+              "Osteoporosis and sarcopenia frequently coexist and exponentially increase some adverse outcomes (osteosarcopenia); muscle–bone endocrine cross-talk (myostatin, irisin, osteocalcin) has unproven relevance to pathogenesis (p734)."
             ]
           }
         ],
-        "note": "Exercise is the treatment that reaches both the muscular and the neural mechanisms; nutrition alone does not reach the neural ones (p734).",
+        "note": "Exercise is the only established modality reaching both muscular and neural pathways (p734).",
         "source": "Hazzard 8e, p733–734",
         "revisionGroup": "Muscle aging and motor units"
       },
       {
         "title": "Screening and case finding: SARC-F",
-        "mnemonic": "SARC-F = Strength, Assistance in walking, Rise from a chair, Climb stairs, Falls; each item 0 to 2, total 0 to 10; positive at 4 or more",
+        "mnemonic": "SARC-F = Strength, Assistance walking, Rise from chair, Climb stairs, Falls; 0–2 each, total 0–10; positive at 4 or more",
         "page": "734",
         "groups": [
           {
-            "title": "The five items and their scoring",
+            "title": "The five items and scoring",
             "items": [
-              "Strength: how much difficulty the person has lifting and carrying about 4.5 kg (10 lb in the questionnaire) (Table 49-3, p734; Ch 51, p771).",
-              "Assistance in walking: how much difficulty walking across a room (Ch 51, p771).",
-              "Rise from a chair: how much difficulty transferring from a chair or bed, that is, getting up from either surface; turning or repositioning within the bed is a different task (Ch 51, p771).",
-              "Climb stairs: how much difficulty climbing a flight of 10 steps; the item asks about going up, not coming down (Ch 51, p771).",
-              "The first four items score none = 0, some = 1 and a lot (or unable) = 2; falls in the past year score none = 0, 1 to 3 falls = 1 and 4 or more falls = 2, for a total of 0 to 10 (published SARC-F; Ch 51, p771 prints '≥ 3 falls = 2', so three falls would fit both bands)."
+              "Strength (lift/carry ~4.5 kg [10 lb]), Assistance walking (across a room), Rise from a chair (transfer from chair or bed—not rolling/repositioning in bed), Climb stairs (going UP 10 steps—not down), and Falls in the past year (Table 49-3, p734; Ch 51, p771).",
+              "First four items score none = 0, some = 1, a lot/unable = 2; falls score none = 0, 1–3 falls = 1, ≥4 falls = 2, total 0–10 (Ch 51 p771 prints '≥ 3 falls = 2' [sic]; Malmstrom 2016)."
             ]
           },
           {
-            "title": "Cut-off, accuracy and where to use it",
+            "title": "Cutoff, accuracy and clinical triggers",
             "items": [
-              "A SARC-F score of 4 or more out of 10 is a positive screen and predicts clinically important sarcopenia and adverse outcomes (Ch 51, p771; Harrison 22e, p2619). Low cut-offs give high sensitivity and high cut-offs good specificity (the book prints '> 1 point' and '> 4', p734).",
-              "SARC-F can be self-administered, has the strongest evidence among screening instruments and a high specificity (about 95%, Ch 51, p771) but only low-to-moderate sensitivity; modified versions add calf circumference (SARC-CalF) (p734).",
-              "Screening for sarcopenia has not been proved cost-effective, universally or in defined care settings or populations; SARC-F is used where expected prevalence is high: geriatric outpatient clinics, hospitalized older patients, rehabilitation settings and nursing homes (p734). The International Conference on Frailty and Sarcopenia Research (ICFSR) 2018 guideline conditionally recommends screening adults aged 65 years or older annually or after major health events (low certainty).",
-              "Clinical triggers lead to assessment without any questionnaire: complaints of weakness, slowness, muscle wasting, falls, difficulty with activities of daily living (ADLs), or problems rising from a chair or bed (p734).",
-              "A positive SARC-F or clinical suspicion leads directly to standardized measurement of muscle strength (p734)."
+              "Validated positive screen is ≥4/10 (specificity ~95%, low-to-moderate sensitivity; Ch 51 p771; Harrison 22e p2619); p734 prints high sensitivity '> 1 point' and good specificity '> 4' [sic]. Modified versions add calf circumference (SARC-CalF) (p734).",
+              "Screening is not proved cost-effective; use SARC-F in high-prevalence settings (geriatric clinics, hospitals, rehab, nursing homes). ICFSR 2018 conditionally recommends screening adults ≥65 annually or after major health events (current practice, ICFSR 2018).",
+              "Direct clinical triggers bypass questionnaires: weakness, slowness, muscle wasting, falls, activities of daily living (ADLs) difficulty, or trouble rising from a chair or bed (p734)."
             ]
           }
         ],
-        "note": "Table 49-3 lists the five areas (strength, assistance in walking, rising from a chair, climbing stairs, falls); the item wording and scoring are on p771 (Chapter 51).",
+        "note": "Exam trap: SARC-F asks about climbing stairs UP (not down) and rising from a chair or bed (not turning in bed) (p734; Ch 51 p771).",
         "source": "Hazzard 8e, Table 49-3, p734; Ch 51, p771; Harrison 22e, p2619",
         "tested": [
           {
@@ -14484,35 +14455,26 @@
       },
       {
         "title": "Muscle strength: handgrip first",
-        "mnemonic": "Low grip: EWGSOP2 below 27 kg (men) and 16 kg (women); AWGS below 28 and 18 kg; SDOC below 35.5 and 20 kg; no dynamometer: five chair rises, low strength if more than 15 s (EWGSOP2)",
+        "mnemonic": "Low grip: EWGSOP2 <27 kg (M) / <16 kg (F); AWGS <28 / <18 kg; SDOC <35.5 / <20 kg; no dynamometer → 5 chair stands >15 s (EWGSOP2)",
         "page": "734–736",
         "groups": [
           {
-            "title": "Measuring strength",
+            "title": "Measuring strength and grip cutoffs",
             "items": [
-              "The chapter follows EWGSOP2, the most widely used definition worldwide: after clinical suspicion or a positive SARC-F, the first parameter measured is muscle strength, usually handgrip strength (p734).",
-              "Leg strength would seem more intuitive but needs expensive equipment and has no population cut-offs, and grip correlates consistently enough with leg strength to serve as its proxy (p734).",
-              "Most grip evidence comes from the hydraulic Jamar dynamometer; grip must be measured with a validated standardized protocol, as blood pressure is (p734–735).",
-              "When no dynamometer is available, the chair-stand (sit-to-stand) test is a strength proxy (EWGSOP2 and AWGS, p736): EWGSOP2 sets low strength at more than 15 s for five rises, while AWGS 2019 counts five chair stands taking 12 s or more as low physical performance (EWGSOP2 Table 3; AWGS 2019)."
-            ]
-          },
-          {
-            "title": "Cut-offs for low grip strength",
-            "items": [
-              "Under the revised European Working Group on Sarcopenia in Older People (EWGSOP2) criteria, low grip strength is less than 27 kg in men and less than 16 kg in women (Table 49-4, p735; EWGSOP2 Table 3).",
-              "Under the Asian Working Group for Sarcopenia (AWGS) criteria, low grip strength is less than 28 kg in men and less than 18 kg in women (Table 49-4, p735; AWGS 2019).",
-              "Under the Sarcopenia Definition and Outcomes Consortium (SDOC) criteria, low grip strength is less than 35.5 kg in men and less than 20 kg in women (Table 49-4, p735)."
+              "Under EWGSOP2, strength is measured first—usually handgrip with a hydraulic Jamar dynamometer using a standardized protocol (practical proxy for leg strength, which needs expensive equipment and lacks population cutoffs) (p734–735).",
+              "When no dynamometer is available, the 5-time sit-to-stand (chair-stand) test is a strength proxy: EWGSOP2 low strength >15 s for five rises (p736; EWGSOP2 Table 3).",
+              "Low grip cutoffs (Table 49-4, p735): EWGSOP2 <27 kg (men) / <16 kg (women); AWGS <28 kg (men) / <18 kg (women); SDOC <35.5 kg (men) / <20 kg (women)."
             ]
           },
           {
             "title": "Interpreting low grip",
             "items": [
-              "Grip below the reference values for sex and population should raise suspicion of sarcopenia, the most frequent reason for muscle weakness, but the differential is wide: hand osteoarthritis, low motivation and neurologic disorders (EWGSOP2 adds depression, stroke, balance disorders and peripheral vascular disease) (p735).",
-              "Low grip strength is highly predictive of a range of adverse outcomes whatever its cause, and it merits starting treatment even when no further diagnostic tests are available (p735)."
+              "Differential of low grip includes hand osteoarthritis, low motivation, and neurologic disorders (EWGSOP2 adds depression, stroke, balance disorders, peripheral vascular disease) (p735).",
+              "Low grip strongly predicts adverse outcomes regardless of cause and justifies starting treatment even without further diagnostic testing (p735)."
             ]
           }
         ],
-        "note": "A dynamometer measures strength, not muscle mass: do not swap the domains (DXA and BIA estimate mass; SPPB, gait speed and TUG test performance) (p734–736).",
+        "note": "A dynamometer measures strength (force), not muscle mass (p734–735).",
         "source": "Hazzard 8e, Table 49-4, p734–736; EWGSOP2 2019; AWGS 2019",
         "tested": [
           {
@@ -14530,35 +14492,28 @@
       },
       {
         "title": "Muscle mass and muscle quality",
-        "mnemonic": "DXA = widest evidence, appendicular lean mass adjusted for height, bone density in the same scan; BIA = bedside, device- and population-specific; EWGSOP2 low appendicular mass below 20 kg (men) and 15 kg (women)",
+        "mnemonic": "DXA = widest evidence + simultaneous BMD; BIA = bedside, device/population-specific; EWGSOP2 ASM <20 kg (M) / <15 kg (F) or <7.0 / <5.5 kg/m²",
         "page": "735",
         "groups": [
           {
-            "title": "Role of the mass measurement",
+            "title": "Role and limitations of mass estimates",
             "items": [
-              "Measuring muscle mass may be the second step, but not all experts require it: every method estimates mass from assumptions that depend on the technique, inter- and intra-rater variability is high, cut-offs are inconsistent, and low mass has not consistently been linked to adverse outcomes (p735).",
-              "Low muscle mass may come from malnutrition or cachexia rather than sarcopenia; still, a mass estimate helps link low strength to a muscle problem (p735).",
-              "The creatine (D3-creatine) dilution test, an oral tracer dose of deuterium-labelled creatine followed by a urine measurement, is in development to measure active muscle mass (p735; EWGSOP2)."
+              "Optional second step linking weakness to muscle; limited by assumptions, high inter- and intrarater variability, inconsistent cutoffs, weak outcome link, and confounding by malnutrition or cachexia (p735).",
+              "Oral D3-creatine dilution (measured in urine) is in development to measure active muscle mass directly (p735)."
             ]
           },
           {
-            "title": "Methods and cut-offs",
+            "title": "Methods, operational cutoffs, and muscle quality",
             "items": [
-              "Dual-energy X-ray absorptiometry (DXA) has the widest evidence and most definitions use it for their cut-offs; it usually measures appendicular lean mass (skeletal muscle of the limbs), mostly adjusted for height, and measures bone mineral density in the same scan (p735).",
-              "Bioelectrical impedance analysis (BIA; printed 'bioimpedance absorptiometry' on p735) is a bedside test that estimates mass from electrical conductivity using equations calibrated against DXA in a specific population; its equations and cut-offs are population- and device-specific, which limits standardization and accuracy (p735; EWGSOP2).",
-              "Computed tomography (CT) and magnetic resonance imaging (MRI) estimate mass from a cross-section of the psoas or thigh and can be used opportunistically in surgery and oncology, though their link to outcomes needs larger studies; ultrasound is a simple alternative (the Sarcopenia through Ultrasound [SARCUS] standardization was proposed by a European Geriatric Medicine Society group) but lacks validated cut-offs for major muscles (p735).",
-              "A very low muscle mass by any method together with low grip makes sarcopenia very likely, while values near the cut-offs (which depend on sex, population and method) are more equivocal (p735).",
-              "EWGSOP2 cut-offs for low muscle quantity: appendicular skeletal muscle mass (ASM) less than 20 kg in men and less than 15 kg in women, or ASM divided by height squared less than 7.0 kg/m² in men and less than 5.5 kg/m² in women; AWGS 2019: height-adjusted mass less than 7.0 kg/m² in men and less than 5.4 kg/m² in women by DXA, and less than 7.0 and less than 5.7 kg/m² by BIA (EWGSOP2 Table 3; AWGS 2019)."
-            ]
-          },
-          {
-            "title": "Muscle quality",
-            "items": [
-              "Muscle quality may mean the strength delivered per unit of muscle mass, or observable muscle characteristics such as inter- or intramuscular fat and the ratios of fiber types; it is not yet defined well enough for clinical practice, though imaging of fat infiltration or muscle heterogeneity could become useful if linked to outcomes (p735)."
+              "Dual-energy X-ray absorptiometry (DXA): widest evidence, usually height-adjusted appendicular lean mass, measures bone mineral density simultaneously (p735).",
+              "Bioelectrical impedance analysis (BIA; printed 'bioimpedance absorptiometry' [sic] on p735): bedside estimate from electrical conductivity via DXA-calibrated device- and population-specific equations, limiting accuracy (p735).",
+              "Computed tomography (CT) and magnetic resonance imaging (MRI) estimate psoas or thigh cross-section opportunistically (surgery, oncology); ultrasound (SARCUS standardization) lacks validated cutoffs for major muscles (p735).",
+              "Operational low-mass cutoffs (current practice): EWGSOP2 appendicular skeletal muscle mass (ASM) <20 kg (M) / <15 kg (F) or ASM/height² <7.0 / <5.5 kg/m²; AWGS 2019 DXA <7.0 / <5.4 kg/m², BIA <7.0 / <5.7 kg/m² (EWGSOP2 Table 3; AWGS 2019).",
+              "Muscle quality (force per unit mass, or fat infiltration / fiber-type ratios) is not yet defined well enough for routine clinical practice (p735)."
             ]
           }
         ],
-        "note": "Neither DXA nor BIA measures strength; the book's 'bioimpedance absorptiometry' is bioelectrical impedance analysis (p735).",
+        "note": "Neither DXA nor BIA measures muscle strength; very low mass + low grip makes sarcopenia very likely, whereas borderline values are equivocal (p735).",
         "source": "Hazzard 8e, p735; EWGSOP2 2019; AWGS 2019",
         "tested": [
           {
@@ -14571,36 +14526,27 @@
       },
       {
         "title": "Physical performance: gait speed, SPPB and TUG",
-        "mnemonic": "Gait speed over 4 to 6 m: EWGSOP2 0.8 m/s or less, AWGS below 1.0 m/s; EWGSOP2 severe: SPPB 8 or less, TUG 20 s or more, 400 m not completed or 6 min or more",
+        "mnemonic": "Gait (4–6 m): EWGSOP2 ≤0.8 m/s, AWGS <1.0 m/s; EWGSOP2 severe = SPPB ≤8, TUG ≥20 s, 400 m ≥6 min or incomplete; SPPB ≠ Barthel/FIM/TUG",
         "page": "735–736",
         "groups": [
           {
             "title": "Gait speed",
             "items": [
-              "Physical performance is the whole-body ability to carry out physical tasks needed to function independently in daily life; it depends on muscle integrated with the central and peripheral nervous systems and on other systems (cardiovascular, vision, balance), and is usually tested standing or walking (p735).",
-              "Gait speed over a 4- to 6-m track with a standardized protocol is the most commonly used test in geriatric practice; it relates to functional outcomes and mortality across its whole range, even a 0.1 m/s loss predicts impaired outcomes, and the book calls it probably a basic vital sign in geriatric practice (p735).",
-              "Its place differs between definitions: an outcome (FNIH), part of the core definition (EWGSOP, AWGS), or a marker of severity (EWGSOP2, AWGS) (p735).",
-              "Reduced gait speed is 0.8 m/s or less under EWGSOP2 and less than 1.0 m/s under AWGS (6-m walk); Table 49-4 lists 0.8 m/s or less for SDOC, but its footnote says SDOC proposes no precise cut-off and that the value comes from the 2014 FNIH consensus (Table 49-4, p735; EWGSOP2 Table 3; AWGS 2019)."
+              "Whole-body physical performance integrates muscle, CNS/peripheral nerves, cardiovascular reserve, vision, and balance; gait speed over a 4–6 m track predicts outcomes and mortality across its range (even a 0.1 m/s drop predicts impairment) and serves as a basic geriatric vital sign (p735).",
+              "Cutoffs (Table 49-4, p735): EWGSOP2 ≤0.8 m/s (severity marker); AWGS <1.0 m/s (6-m walk); Table 49-4 lists ≤0.8 m/s* for SDOC with footnote that SDOC proposes no precise cutoff (based on FNIH 2014)."
             ]
           },
           {
-            "title": "Other performance tests",
+            "title": "SPPB, TUG, functional scale distinctions, and biomarkers",
             "items": [
-              "The Short Physical Performance Battery (SPPB) adds standing balance (three positions) and five chair rises (strength, power and endurance) to a timed 4-m walk; it scores 0 to 12, and less than 10 points indicates risk of disability. It is validated in many settings and associated with frailty, and it is a composite performance test, not a measure of muscle mass (p735–736; Table 50-2, p743).",
-              "The Timed Up and Go (TUG) test times rising from a chair, walking 3 m, turning, walking back and sitting down; it is a widely used performance test, and 6-minute and 400-m walks are used in some clinical and research settings (p736; Table 50-2, p744).",
-              "EWGSOP2 cut-offs for low physical performance (severe sarcopenia): gait speed 0.8 m/s or less, SPPB 8 points or less, TUG 20 s or more, and a 400-m walk not completed or completed in 6 min or more. AWGS 2019 cut-offs: 6-m walk less than 1.0 m/s, SPPB 9 or less, or five chair stands in 12 s or more (EWGSOP2 Table 3; AWGS 2019).",
-              "As a falls screen, the usual TUG cut-off for increased fall risk is more than 15 s, but the evidence is mixed and no single cut-point predicts falls well (Ch 8, p121; World Falls Guidelines 2022); the book also gives 12 s or more (p331) and 14 s (p771).",
-              "The Barthel Index and the Functional Independence Measure (FIM) score dependence in daily activities and mobility (FIM in inpatient rehabilitation), not physical performance (Table 50-2, p743–744)."
-            ]
-          },
-          {
-            "title": "Biomarkers",
-            "items": [
-              "Blood and tissue biomarkers (neuromuscular junction, inflammation, micro-RNAs, hormones, metabolic by-products) are being studied as diagnostic markers; results so far are inconclusive, and composite panels may be needed rather than single markers (p736)."
+              "Short Physical Performance Battery (SPPB): 4-m walk + 5 chair rises + 3 standing balance stances (0–12; <10 = disability risk, Ch 50 p743); assesses sarcopenia/severity as a composite performance test, not muscle mass (p735–736).",
+              "Timed Up and Go (TUG: rise, walk 3 m, turn, return, sit) measures functional mobility/performance; 6-minute and 400-m walks are alternatives (p736). Contrast: Barthel Index rates basic ADLs (not IADLs) and Functional Independence Measure (FIM) rates inpatient rehab disability (not fall risk) (Ch 50, Table 50-2, p743–744).",
+              "Low-performance cutoffs (current practice): EWGSOP2 severe sarcopenia = gait ≤0.8 m/s, SPPB ≤8, TUG ≥20 s, or 400-m ≥6 min / incomplete; AWGS 2019 = 6-m <1.0 m/s, SPPB ≤9, or 5 chair stands ≥12 s (EWGSOP2 Table 3; AWGS 2019). For fall screening, TUG >15 s is usual (mixed evidence; Ch 8 p121; World Falls Guidelines 2022; other chapters cite ≥12 s p331, 14 s p771).",
+              "Blood and tissue biomarkers (neuromuscular junction, inflammation, micro-RNAs, hormones, metabolic by-products) remain inconclusive; composite panels are likely needed (p736)."
             ]
           }
         ],
-        "note": "Gait speed is a performance measure: a severity marker in EWGSOP2, not a test of muscle mass or strength (p735).",
+        "note": "Do not confuse SPPB (composite performance / sarcopenia severity) with Barthel (basic ADLs), FIM (rehab disability), or TUG (mobility) (p735–736; Ch 50 p743–744).",
         "source": "Hazzard 8e, Table 49-4, p735–736; Table 50-2, p743–744; EWGSOP2 2019; AWGS 2019; World Falls Guidelines 2022",
         "tested": [
           {
@@ -14618,27 +14564,27 @@
       },
       {
         "title": "Underlying causes: primary and secondary sarcopenia",
-        "mnemonic": "Four cause groups: Disease, Activity, Nutrition, Iatrogenic; no evident cause of gradual chronic sarcopenia = primary (age-associated)",
+        "mnemonic": "Four cause groups: Disease, Activity, Nutrition, Iatrogenic; gradual chronic with no evident cause = primary (age-associated)",
         "page": "736",
         "groups": [
           {
             "title": "Frequent underlying causes",
             "items": [
-              "Diseases that may cause sarcopenia: bone and joint diseases (arthritis, osteoporosis), cancer (with or without cachexia), cardiorespiratory disease (heart failure, chronic obstructive pulmonary disease [COPD]), endocrine and metabolic disorders (diabetes mellitus, hypoandrogenism), chronic liver and kidney disorders, and neurologic diseases (Table 49-5, p736).",
-              "Activity: a low level of physical activity or a sedentary life, and prolonged bed rest or immobility (Table 49-5, p736).",
-              "Nutritional: anorexia (aging, oral problems), low food intake (especially low protein intake), micronutrient deficiencies, and malabsorption and other gastrointestinal conditions (Table 49-5, p736).",
-              "Iatrogenic: drugs (for example, corticosteroids), hospital admission, and medical advice to limit mobility or activities (Table 49-5, p736)."
+              "Diseases: arthritis, osteoporosis, cancer (±cachexia), heart failure, chronic obstructive pulmonary disease (COPD), diabetes, hypoandrogenism, chronic liver/kidney disease, neurologic disorders (Table 49-5, p736).",
+              "Activity: low physical activity/sedentary life, prolonged bed rest or immobility (Table 49-5, p736).",
+              "Nutritional: anorexia (aging, oral problems), low food/especially protein intake, micronutrient deficiencies, malabsorption/gastrointestinal conditions (Table 49-5, p736).",
+              "Iatrogenic: corticosteroids and other drugs, hospital admission, medical advice to restrict mobility (Table 49-5, p736)."
             ]
           },
           {
             "title": "Clinical approach",
             "items": [
-              "Once sarcopenia is confirmed, a systematic approach including a comprehensive geriatric assessment (CGA) searches for underlying causes; most older patients have more than one, not all are treatable, and the full picture guides the treatment plan (p736).",
-              "When no evident cause of a gradual-onset chronic sarcopenia is found, age-associated (primary) sarcopenia is diagnosed and long-term habits that may have led to it are explored; when a cause is found, the sarcopenia is secondary (p736; EWGSOP2)."
+              "Perform a comprehensive geriatric assessment (CGA) after confirmation; multiple causes coexist and not all are treatable (p736).",
+              "Gradual chronic sarcopenia with no evident cause = primary (age-associated) sarcopenia (explore long-term habits); identified cause = secondary sarcopenia (p736)."
             ]
           }
         ],
-        "note": "Most patients have more than one cause, so CGA guides individualized management (p736).",
+        "note": "Most older patients have more than one underlying cause, so CGA guides individualized management (p736).",
         "source": "Hazzard 8e, Table 49-5, p736",
         "tested": [
           {
@@ -14651,32 +14597,25 @@
       },
       {
         "title": "Differential diagnosis: malnutrition, cachexia and frailty",
-        "mnemonic": "Low mass with normal function = malnutrition (GLIM: at least one phenotypic plus one etiologic criterion); low mass and low function in malnutrition = malnutrition-caused sarcopenia; cachexia = disease-driven catabolism; frailty shares weight loss, weakness and slowness",
+        "mnemonic": "Low mass + normal function = malnutrition (GLIM ≥1 phenotypic + ≥1 etiologic); cachexia = catabolic wasting unresponsive to sarcopenia therapy; Fried frailty shares weight loss, weakness, slowness",
         "page": "736",
         "groups": [
           {
             "title": "Malnutrition",
             "items": [
-              "The Global Leadership Initiative on Malnutrition (GLIM) uses three phenotypic criteria (nonvolitional weight loss, low body mass index [BMI], reduced muscle mass) and two etiologic criteria (reduced food intake or assimilation; inflammation or disease burden); malnutrition needs at least one of each (p736; Harrison 22e, p2616). Finding low muscle mass should prompt a check of the other four criteria (p736).",
-              "Low muscle mass WITHOUT low muscle function: malnutrition is probably present and is the main diagnosis; low muscle mass AND low muscle function in a malnourished patient: most usually malnutrition has caused (secondary) sarcopenia, and the two coexist (p736)."
+              "Global Leadership Initiative on Malnutrition (GLIM): ≥1 of 3 phenotypic criteria (nonvolitional weight loss, low BMI, reduced muscle mass) + ≥1 of 2 etiologic criteria (reduced intake/assimilation, inflammation/disease burden) (p736; Harrison 22e p2616).",
+              "Low muscle mass WITHOUT low function → malnutrition is probably the main diagnosis; low mass AND low function in a malnourished patient → malnutrition usually caused secondary sarcopenia (both coexist) (p736)."
             ]
           },
           {
-            "title": "Cachexia",
+            "title": "Cachexia and physical frailty",
             "items": [
-              "Cachexia is severe weight loss and muscle wasting with cancer, human immunodeficiency virus (HIV) infection or end-stage organ failure; most definitions include low muscle mass, and it may coexist with sarcopenia or be the end result of disease-related sarcopenia (p736).",
-              "Its pathophysiology (excess catabolism and inflammation, with endocrine and neurologic changes different from those of sarcopenia) means cachexia would not respond to sarcopenia treatment, so international consensus definitions help decide which process predominates and guide treatment (p736)."
-            ]
-          },
-          {
-            "title": "Physical frailty",
-            "items": [
-              "Three elements of sarcopenia are embedded in the Fried physical frailty phenotype: unintentional weight loss (usually including muscle loss), weakness (low grip strength) and slow walking speed; sarcopenia is a major determinant of physical frailty, but frailty can stem from nonmuscular disease and mild sarcopenia may not cause frailty, so the two are distinct but overlapping constructs (p736).",
-              "The Fried phenotype has five criteria (unintentional weight loss, weakness by grip strength, exhaustion, slowness, low physical activity): 3 or more = frail, 1 or 2 = prefrail (intermediate), none = robust (Ch 42, Table 42-3, p621; Fried 2001; p619 says prefrail is 'two criteria out of five')."
+              "Cachexia: severe weight loss and wasting in cancer, human immunodeficiency virus (HIV) infection, or end-stage organ failure driven by excess catabolism, inflammation, and distinct endocrine/neurologic pathways; cachexia would not respond to sarcopenia treatment (p736).",
+              "Physical frailty (Fried phenotype: unintentional weight loss, low grip strength, exhaustion, slow walk, low activity; ≥3 frail, 1–2 prefrail, 0 robust; Ch 42 Table 42-3 p621, p619 slip): shares three overlapping elements with sarcopenia, but frailty can arise from nonmuscular disease and mild sarcopenia need not cause frailty (p736)."
             ]
           }
         ],
-        "note": "Check function before naming the syndrome: low mass with preserved grip and gait points to malnutrition, not sarcopenia (p736).",
+        "note": "Always check grip and gait before naming the syndrome: low mass with preserved function favors malnutrition over sarcopenia (p736).",
         "source": "Hazzard 8e, p619, 621, 736; Harrison 22e, p2616",
         "tested": [
           {
@@ -14689,29 +14628,21 @@
       },
       {
         "title": "Treatment 1: resistance exercise",
-        "mnemonic": "Resistance work, upper and lower limbs, at least twice a week, about 3 months to an objective gain; aerobic exercise alone does not treat sarcopenia",
-        "page": "734, 737",
+        "mnemonic": "Only strong recommendation: weights or bands, upper + lower limbs ≥2×/week, ~3 months to objective gain; aerobic alone has no impact",
+        "page": "737",
         "groups": [
           {
-            "title": "Evidence and guideline strength",
+            "title": "Evidence and prescription",
             "items": [
-              "Addressing the causes and risk factors found by CGA may help treat sarcopenia and prevent relapse, but no trial has yet tested a multimodal approach (p737).",
-              "The first evidence-based guideline (ICFSR 2018) places a strong recommendation only on physical activity, as resistance-based training (moderate certainty); protein supplementation or a protein-rich diet is a conditional recommendation (low certainty), vitamin D and anabolic hormones receive no recommendation for lack of evidence, and drugs are not recommended as first-line therapy (p737; ICFSR 2018).",
-              "Compelling evidence shows that resistance exercise improves skeletal muscle function and mass in younger and older persons, including patients with sarcopenia; the optimal mode, duration and intensity are still ill-defined (p737). Harrison 22e calls exercise the only intervention that can prevent or even reverse sarcopenia (p3875)."
-            ]
-          },
-          {
-            "title": "The exercise prescription",
-            "items": [
-              "Resistance exercise uses weights or elastic bands in repetitive movements to improve the strength and power of muscle groups; to treat sarcopenia, both upper and lower limbs are exercised at least twice a week (p737).",
-              "The minimum time to an objective improvement seems close to 3 months; exercise should ideally start under the advice and supervision of an expert exercise or physical therapist, to teach correct technique and avoid injury, and then progress to unsupervised exercise; compliance is key and improves with supervision or peer support in a group (p737).",
-              "Resistance work can sit within a multicomponent program with aerobic and balance training, and possibly stretching and range-of-motion exercises, but the usual cardiovascular exercise (walking, swimming, dancing, cycling) without resistance work will not have an impact on sarcopenia (p737).",
-              "Advice simply to be more active and less sedentary is common sense but has not been tested as a sarcopenia treatment and should not replace a formal exercise program (p737); exercise acts through both muscular and neural pathways (p734)."
+              "No trial has tested a full CGA-driven multimodal approach yet; ICFSR 2018 gives a strong recommendation ONLY to resistance-based physical activity (moderate certainty; nutrition is conditional, drugs not first-line) (p737; ICFSR 2018). Harrison 22e calls exercise the only intervention that can prevent or even reverse sarcopenia (p3875).",
+              "Use weights or elastic bands in repetitive movements targeting BOTH upper and lower limbs at least twice weekly; minimum time to objective improvement seems close to 3 months (optimal mode, duration, intensity still ill-defined) (p737).",
+              "Begin supervised by an exercise or physical therapist to teach technique and prevent injury, then progress to unsupervised exercise; adherence improves with supervision or group peer support (p737).",
+              "Ordinary cardiovascular exercise (walking, swimming, dancing, bicycling) WITHOUT resistance work will not impact sarcopenia, and generic advice to be more active/less sedentary cannot replace a formal program (p737)."
             ]
           }
         ],
-        "note": "Resistance exercise is the cornerstone; nutrition supports it but does not replace the training stimulus (p737).",
-        "source": "Hazzard 8e, p734, 737; ICFSR 2018; Harrison 22e, p3875",
+        "note": "Resistance exercise is the cornerstone—even for previously ambulatory older patients acutely deconditioned after hospitalization (p737).",
+        "source": "Hazzard 8e, p737; ICFSR 2018; Harrison 22e, p3875",
         "tested": [
           {
             "sitting": "2020",
@@ -14728,36 +14659,27 @@
       },
       {
         "title": "Treatment 2: protein and other nutrients",
-        "mnemonic": "Protein: former 0.8 g/kg/day → 1.0 to 1.2 g/kg/day when healthy → up to 1.5 g/kg/day in disease; a healthy 70-kg older adult needs 70 to 84 g a day",
+        "mnemonic": "Protein: former 0.8 → 1.0–1.2 g/kg/day healthy (70–84 g for 70 kg) → up to 1.5 g/kg/day in disease; timed post-exercise boost; vitamin D only if severely deficient",
         "page": "737",
         "groups": [
           {
-            "title": "Protein targets",
+            "title": "Protein targets and delivery",
             "items": [
-              "Nutrition carries only conditional or weak guideline recommendations. Recommended protein intake for older people has been raised from the former 0.8 g/kg body weight per day to 1.0 to 1.2 g/kg/day in healthy older adults and up to 1.5 g/kg/day in disease (p737); PROT-AGE gives 1.2 to 1.5 g/kg/day with acute or chronic disease and 1.2 g/kg/day or more for those who exercise (PROT-AGE 2013).",
-              "For an otherwise healthy 70-kg older adult, 1.0 to 1.2 g/kg/day means 70 to 84 g of protein a day (p737).",
-              "Other chapters give higher targets in illness: 1.5 g/kg/day or more for hospitalized acutely ill older patients (Ch 30, p415), and in Table 30-9 1.0 g/kg/day when minimally stressed, 1.2 to 1.4 with injury or illness and 1.4 to 1.8 with severe stress or sepsis (Ch 30, p425).",
-              "Most older persons do not reach these targets; a careful review of food intake by an expert nutritionist was feasible and effective in a large multicenter randomized controlled trial (RCT), and when usual food cannot meet the target, high-protein supplements may be considered, usually complete oral nutritional supplements rather than protein-only products (p737).",
-              "Current practice (not the book): in chronic kidney disease (CKD) G3–G5, KDIGO 2024 suggests 0.8 g/kg/day protein and avoiding more than 1.3 g/kg/day in those at risk of progression, but considering higher protein and calorie targets in older adults with frailty or sarcopenia and avoiding low-protein diets in metabolically unstable patients; PROT-AGE limits protein only when estimated glomerular filtration rate (eGFR) is below 30 mL/min/1.73 m² without dialysis (KDIGO 2024; PROT-AGE 2013)."
+              "Conditional/weak guideline evidence. Daily protein target raised from 0.8 g/kg/day to 1.0–1.2 g/kg/day in healthy older adults (70–84 g/day for 70 kg) and up to 1.5 g/kg/day in disease (p737); PROT-AGE advises 1.2–1.5 in disease, ≥1.2 when exercising, limiting only if eGFR <30 mL/min/1.73 m² off dialysis (Ch 30 p415 ≥1.5 acutely ill hospitalized; Table 30-9 p425: 1.0 minimally stressed, 1.2–1.4 illness, 1.4–1.8 severe stress/sepsis).",
+              "In CKD G3–G5, KDIGO 2024 suggests 0.8 g/kg/day (avoid >1.3 if progression risk), but advises considering higher protein/energy targets in older adults with frailty or sarcopenia and avoiding low-protein diets if metabolically unstable (current practice, KDIGO 2024).",
+              "Expert nutritionist review is effective (multicenter RCT); if meals fall short, use complete high-protein oral nutritional supplements rather than protein-only products (p737)."
             ]
           },
           {
-            "title": "Timing and combination with exercise",
+            "title": "Timing and individual nutrients",
             "items": [
-              "Trials combining nutrition with exercise gave mixed results, with synergy in only a few; exercise raises energy needs, so carbohydrate and fat intake should rise to match, and supplements may occasionally be needed (p737).",
-              "Protein incorporation into older muscle is limited in time and has a higher threshold than in younger adults, so a timed protein boost seems better than spreading extra protein over the day, and basic research shows that aged muscle takes up protein most avidly right after exercise (p737); PROT-AGE judged the evidence on timing not yet sufficient for specific recommendations."
-            ]
-          },
-          {
-            "title": "Individual nutrients",
-            "items": [
-              "Leucine (an essential amino acid) and its metabolite beta-hydroxy beta-methylbutyric acid (HMB) have shown some effects on muscle mass and function in RCTs, mild sarcopenia seems to respond better, and it is not yet clear who benefits most; trials gave them inside full oral supplements, so their isolated effect in older people is unknown (p737).",
-              "There is some evidence for fish-oil-derived omega-3 (n-3) polyunsaturated fatty acids (PUFA) and for creatine (p737).",
-              "Vitamin D has not been shown to improve muscle function in sarcopenic patients, but it may improve muscle function in people with severe vitamin D deficiency (p737); ICFSR 2018 gives no recommendation and leaves supplementation to the clinician's judgement when 25-hydroxyvitamin D is below 20 ng/mL (50 nmol/L)."
+              "Combined nutrition + exercise trials gave mixed results; increase carbohydrate/fat calories to match exercise expenditure. Aged muscle has a higher threshold and restricted uptake window, favoring a timed protein boost immediately after exercise (PROT-AGE deems timing evidence insufficient) (p737).",
+              "Leucine and beta-hydroxy beta-methylbutyric acid (HMB) show some RCT gains (better in mild sarcopenia), always inside complete supplements so isolated effects are unknown; some evidence supports fish-oil omega-3 polyunsaturated fatty acids (PUFA) and creatine (p737).",
+              "Vitamin D has not been shown to improve muscle function in sarcopenic patients, though it may help in severe deficiency (ICFSR 2018 leaves supplementation to clinical judgement if 25-hydroxyvitamin D <20 ng/mL [50 nmol/L]) (p737)."
             ]
           }
         ],
-        "note": "The protein figures are per kilogram of body weight per day; the 1.4 to 1.8 g/kg/day band of Table 30-9 is for severe stress or sepsis, not for a healthy older person (p425, 737).",
+        "note": "Sarcopenia alone does not move a healthy older adult into the 1.4–1.8 g/kg/day severe-stress/sepsis band (p425, 737).",
         "source": "Hazzard 8e, p415, 425, 737; PROT-AGE 2013; ICFSR 2018; KDIGO 2024",
         "tested": [
           {
@@ -14775,30 +14697,27 @@
       },
       {
         "title": "Treatment 3: drugs, and judging the response",
-        "mnemonic": "No drug approved; hormone trials negative; testosterone raises mass in men with low testosterone, function gains at most modest; response = gait speed up 0.1 m/s or more, or SPPB up 1 point or more",
+        "mnemonic": "No drug approved; testosterone TRAVERSE noninferior for MACE + FDA Feb 2025 removed CV boxed warning & added BP warnings; response = gait +0.1 m/s or SPPB +1 pt",
         "page": "737–738",
         "groups": [
           {
             "title": "Pharmacologic treatments",
             "items": [
-              "No drug is approved for sarcopenia, and the book expected none in the short term; reasons include no agreed trial outcomes for approval, uncertainty about which patients would benefit, trial design and timing, weak basic science for most drugs, and the multifaceted pathophysiology (p737).",
-              "Hormone trials were negative: combined estrogen–progesterone, dehydroepiandrosterone (DHEA), growth hormone (GH), growth hormone–releasing hormone (GHRH), combined testosterone–GH and insulin-like growth factor 1 (IGF-1); many did not enroll well-defined sarcopenic patients (p737).",
-              "Testosterone may increase muscle mass in men with low serum testosterone (below 200 to 300 ng/dL, about 6.9 to 10.4 nmol/L); the book says physical function does not seem to improve and the drug is not free of side effects (p737–738). Current practice (not the book): in trials of healthy older men with low or low-normal testosterone it gave greater gains than placebo in lean mass, grip strength and self-reported physical function (Harrison 22e, p3117), and in the TRAVERSE trial (5,246 men aged 45 to 80 years with hypogonadism and cardiovascular disease or high cardiovascular risk) it was noninferior to placebo for major adverse cardiac events, with more atrial fibrillation, acute kidney injury and pulmonary embolism (NEJM 2023); in February 2025 the FDA removed the boxed-warning language on adverse cardiovascular outcomes from all testosterone products, retained Limitation of Use for age-related hypogonadism, and required warnings about increased blood pressure (FDA, 2025).",
-              "Selective androgen receptor modulators (SARMs, usable in women as well as men) looked promising in small phase I and II trials but were not convincing in larger studies; pioglitazone and angiotensin-converting enzyme (ACE) inhibitors were negative (p738).",
-              "Myostatin, a myokine that brakes muscle growth: a myostatin antibody increased muscle mass and some performance measures in a phase II trial of older weak fallers (not diagnosed sarcopenia), and bimagrumab increased muscle mass and reduced adiposity in diabetes, with seemingly limited effects on function; this research is moving toward body composition (p738)."
+              "No drug is approved for sarcopenia (nor expected short term); hormone trials (estrogen–progesterone, dehydroepiandrosterone [DHEA], growth hormone [GH], GH-releasing hormone [GHRH], testosterone–GH, IGF-1), pioglitazone, and angiotensin-converting enzyme (ACE) inhibitors were negative, and selective androgen receptor modulators (SARMs) were unconvincing in larger studies (p737–738).",
+              "Testosterone may raise mass in men with low serum testosterone (<200–300 ng/dL, ~6.9–10.4 nmol/L), though Hazzard notes function does not seem to improve and side effects occur (p737–738); systematic reviews show gains in lean mass, grip, and self-reported function in low/low-normal older men (Harrison 22e p3117), TRAVERSE (n=5,246) showed noninferiority for major adverse cardiac events (MACE; HR 0.96) with more atrial fibrillation, acute kidney injury, and pulmonary embolism (NEJM 2023), and in February 2025 the FDA removed cardiovascular boxed-warning language class-wide, retained age-related hypogonadism Limitation of Use, and required blood-pressure increase warnings (current practice, FDA 2025).",
+              "Myostatin inhibition raises mass with limited functional gain (phase II antibody enrolled weak fallers, not diagnosed sarcopenia; bimagrumab raised mass and lowered adiposity in diabetes with limited functional effect) (p738)."
             ]
           },
           {
-            "title": "Judging the response",
+            "title": "Judging treatment response",
             "items": [
-              "There is no agreement on which intermediate and final outcomes should improve; in practice follow the diagnostic parameters, and physical performance makes the best case (p738).",
-              "Mass gains are hard to measure and do not seem relevant for most older patients; strength gains are easier to measure but harder to obtain, and the minimum clinically significant difference for strength is not yet defined in sarcopenia (p738).",
-              "A gait-speed gain of 0.1 m/s or more, or an SPPB gain of 1 point or more, is a substantial, clinically relevant change; a small meaningful change in gait speed is 0.05 m/s (p738 prints 'over 0.1 m/s or over 1 point'; Table 50-2, p743–744, and Perera 2006 give 0.10 m/s and 1.0 point).",
-              "Final outcomes (activities of daily living, number of falls, quality of life) matter more but are harder to measure; patients rate improved mobility as the most desired outcome, followed by managing domestic activities, a lower risk of falls, less fatigue and better quality of life (p738)."
+              "Follow diagnostic parameters, with physical performance making the strongest clinical case; mass gains are hard to detect and clinically irrelevant to most patients, and strength lacks a defined minimum clinically important difference (p738).",
+              "Clinically relevant substantial change: gait speed up 0.1 m/s or more (0.05 m/s small change) or SPPB up 1 point or more (p738 prints 'over 0.1 m/s or over 1 point'; Ch 50 Table 50-2 p743–744).",
+              "Patient-prioritized outcomes: improved mobility first, then managing domestic activities, lower fall risk, reduced fatigue, better quality of life, and ADLs (p738)."
             ]
           }
         ],
-        "note": "'No drug approved' is a statement about approval at the time of the book, not proof that no drug can work (p737).",
+        "note": "Mass gain without functional gain does not satisfy patients or clinicians (p738).",
         "source": "Hazzard 8e, p737–738; Table 50-2, p743–744; Harrison 22e, p3117; [TRAVERSE, NEJM 2023](https://pubmed.ncbi.nlm.nih.gov/37326322/); [FDA testosterone labeling changes, 2025](https://www.fda.gov/drugs/drug-safety-and-availability/fda-issues-class-wide-labeling-changes-testosterone-products)",
         "tested": [
           {
@@ -17503,13 +17422,13 @@
       },
       {
         "title": "Medical conditions that impair cognition: heart, blood pressure, diabetes, kidney, lung and sleep",
-        "mnemonic": "US adults 65+: hypertension 70%, CKD 38%, diabetes 27%, thyroid 25%, CAD 17%, sleep apnea 14%, depression 10–15%, COPD 10%. After cardiac surgery: POCD 30–70% at discharge, 15–25% at 12 months",
+        "mnemonic": "14 modifiable risk factors account for ~45% of worldwide dementia (Lancet 2024); after cardiac surgery: POCD 30–70% at discharge, 15–25% at 12 months; CKD cognitive impairment 10–40%",
         "page": "856–860",
         "groups": [
           {
-            "title": "Prevalence of medical conditions in US older adults",
+            "title": "Modifiable medical contributors to cognitive decline",
             "items": [
-              "Among US adults aged 65 and older, Figure 57-1 shows hypertension 70%, chronic kidney disease (CKD) 38%, diabetes 27%, thyroid disease 25%, coronary artery disease (CAD) 17%, sleep apnea 14%, depression 10% to 15% (the text, p861, gives 11% to 30%) and chronic obstructive pulmonary disease (COPD) 10%, with data for most diseases from cdc.gov (p856)."
+              "Many cognitive changes once attributed to aging stem from treatable age-related medical illnesses—including hypertension, chronic kidney disease (CKD), type 2 diabetes mellitus (T2DM), thyroid disease, coronary artery disease (CAD), obstructive sleep apnea (OSA), chronic obstructive pulmonary disease (COPD) and depression (p856). Across the life course, 14 potentially modifiable risk factors—including midlife hypertension, diabetes, depression, hearing loss and high LDL cholesterol—account for roughly 45% of worldwide dementia (current practice, Lancet Commission 2024)."
             ]
           },
           {
@@ -17530,15 +17449,15 @@
           {
             "title": "Diabetes, kidney disease, COPD, and sleep apnea",
             "items": [
-              "Type 2 diabetes mellitus (T2DM) affects an estimated 20% to 30% of US adults older than 65; complex attention and the encoding of new verbal information are most affected, and decline accelerates over time. Successful treatment has been shown to improve cognition, and because insulin resistance itself may harm memory and attention, strategies that improve insulin sensitivity may be preferable to those that raise insulin levels; T2DM raises the risk of AD, VaD and PD (p857, 859–860).",
+              "Type 2 diabetes mellitus (T2DM) predominantly impairs complex attention and the encoding of new verbal information, accelerating cognitive decline over time. Successful treatment has been shown to improve cognition, and because insulin resistance itself may harm memory and attention, strategies that improve insulin sensitivity may be preferable to those that raise insulin levels; T2DM raises the risk of AD, VaD and PD (p857, 859–860).",
               "Cognitive impairment affects 10% to 40% of patients with CKD depending on disease length and severity: attention and processing speed fall early, memory and executive function in moderate disease, visuospatial function in end-stage disease, and language may decline throughout. Cognition often improves or stabilizes after dialysis or kidney transplantation, so vascular disease is unlikely to be the only cause (dialysis-related factors, uremic metabolites, anemia and depression are suspected) (p858, 860).",
               "COPD causes broad, diffuse deficits (verbal and visual memory, attention, abstraction, psychomotor and processing speed) that appear to be due to hypoxemia; most studies show modest improvement with oxygen therapy, and a COPD diagnosis, especially at midlife, raises the risk of later mild cognitive impairment (MCI) and dementia (p858, 860).",
               "In obstructive sleep apnea (OSA) the association with cognitive impairment is stronger in younger and middle-aged adults; in older adults the link with specific deficits may be weak or absent, yet the risk of MCI, AD and VaD rises over time and OSA may be associated with AD biomarkers. Continuous positive airway pressure (CPAP) may improve aspects of cognition in some patients (p858, 860)."
             ]
           }
         ],
-        "note": "Table 57-2 dementia-risk column: CAD, T2DM and CKD list AD, VaD and PD; hypertension, cardiac surgery, COPD and sleep apnea list AD and VaD; nutritional deficiency lists AD and Wernicke–Korsakoff syndrome; thyroid disease lists AD alone (p857–858).",
-        "source": "Hazzard 8e, Figure 57-1, Table 57-2, p856–860",
+        "note": "Dementia-risk profile across these conditions (Table 57-2): CAD, T2DM and CKD increase risk of AD, VaD and PD; hypertension, cardiac surgery, COPD and sleep apnea increase risk of AD and VaD (p857–858).",
+        "source": "Hazzard 8e, Table 57-2, p856–860; Lancet Commission 2024",
         "revisionGroup": "Medical contributors"
       },
       {
@@ -17563,7 +17482,7 @@
           {
             "title": "Depression",
             "items": [
-              "Depression prevalence estimates in older adults range from 11% to 30% in the text (Figure 57-1 shows 10% to 15%); depressive symptoms (lack of initiation, executive dysfunction, slowing, poor attention and concentration, mild memory impairment) can mimic early dementia, and because depression is potentially reversible the distinction is vital. Useful discriminators are the clinical course, a link to a crisis or stressor, past psychiatric history, quality of effort and the level of impaired processing on testing (p861).",
+              "Depression prevalence estimates in older adults range from 11% to 30% in the text; depressive symptoms (lack of initiation, executive dysfunction, slowing, poor attention and concentration, mild memory impairment) can mimic early dementia, and because depression is potentially reversible the distinction is vital. Useful discriminators are the clinical course, a link to a crisis or stressor, past psychiatric history, quality of effort and the level of impaired processing on testing (p861).",
               "Late-onset depression is also an independent risk factor for AD, VaD and Lewy body disease (LBD) and may be a preclinical phase of dementia in some patients. Major depressive disorder brings affective, cognitive and vegetative symptoms, whereas depressive symptoms in early dementia are more often cognitive and motivational (poor concentration, lack of initiation) with relative absence of central affective disturbance, so cognition is monitored in depressed older patients (p861)."
             ]
           },
@@ -17575,8 +17494,8 @@
             ]
           }
         ],
-        "note": "Delirium must be excluded before dementia is diagnosed: the NIA/AA dementia criteria require deficits not better explained by delirium or a psychiatric disorder (p862).",
-        "source": "Hazzard 8e, Table 57-2, Figure 57-1, p858, 860–862",
+        "note": "Table 57-2 reversibility caveats: nutritional deficiency raises AD and Wernicke–Korsakoff risk, effects of low vitamin B12 and vitamin D may persist despite repletion, some thyroid patients do not return to baseline, and delirium must be treated and resolved before diagnosing dementia (p858, 860–862).",
+        "source": "Hazzard 8e, Table 57-2, p858, 860–862",
         "revisionGroup": "Medical contributors"
       },
       {
@@ -17621,7 +17540,7 @@
             "items": [
               "Formal neuropsychological assessment samples many cognitive domains, compares results with age-based (and often education-based) norms and with estimated premorbid ability, and uses pattern analysis with the history and medical evaluation to generate diagnostic possibilities; it confirms impairment, helps staging and clarifies dementia type, and successive examinations show the rate of progression and remaining strengths for safety advice (p867).",
               "Screeners such as the Mini-Mental State Examination (MMSE) and Montreal Cognitive Assessment (MoCA) assess general mental status and orientation but are not adequate for a full picture of memory; memory testing needs demanding tasks beyond primary span (story recall, list learning with at least 10 items) that include a recognition component (p867).",
-              "Current practice on screening: the US Preventive Services Task Force (USPSTF, 2020) found the evidence insufficient to assess the balance of benefits and harms of screening community-dwelling adults aged 65 or older without signs or symptoms of cognitive impairment (I statement); on the MoCA, 26 or above is the normal range and 1 point is added for 12 years of education or fewer (MoCA test site)."
+              "Current practice on screening: routine population screening of asymptomatic older adults without cognitive concerns lacks sufficient evidence of net benefit; on the MoCA, 26 or above is the normal range and 1 point is added for 12 years of education or fewer (MoCA official site)."
             ]
           },
           {
@@ -17673,15 +17592,15 @@
           {
             "title": "Progression and reversion",
             "items": [
-              "Longitudinal research cited in the chapter suggests that 80% of people diagnosed with MCI develop AD within 5 to 8 years, converting at about 10% to 15% per year compared with 1% to 2% in the general population; amnestic and multidomain MCI progress more often, nonamnestic MCI can also progress to AD, and MCI may also progress to vascular or Lewy body dementia (p869). Harrison 22e (p. 3475): about 50% progress to dementia over 4 years (roughly 12% per year); the American Academy of Neurology (AAN) 2018 guideline: cumulative dementia incidence 14.9% over 2 years in people with MCI older than 65.",
+              "Longitudinal research cited in the chapter suggests that 80% of people diagnosed with MCI develop AD within 5 to 8 years, converting at about 10% to 15% per year compared with 1% to 2% in the general population; amnestic and multidomain MCI progress more often, nonamnestic MCI can also progress to AD, and MCI may also progress to vascular or Lewy body dementia (p869). Harrison 22e (p. 3475): about 50% progress to dementia over 4 years (roughly 12% per year).",
               "As many as 15% to 40% of people diagnosed with MCI later perform in the normal range (\"revert\"); reversion is more likely in community or population samples than in clinic samples, without positive biomarkers, in younger people, with fewer medical conditions and with more education (p869)."
             ]
           },
           {
             "title": "Biomarkers and pharmacotherapy in MCI",
             "items": [
-              "Book (2011 criteria): \"MCI due to AD–high likelihood\" when biomarkers are positive for both β-amyloid and neuronal injury on imaging or lumbar puncture, and negative biomarkers make AD unlikely; amyloid, tau and neurodegeneration research criteria were not yet recommended for clinical diagnosis (p869). Current practice: one abnormal Core 1 biomarker establishes AD without a separate neuronal-injury marker (Alzheimer's Association, 2024).",
-              "Neither cholinesterase inhibitors nor memantine have proven efficacy in MCI; anti-amyloid antibodies are restricted to MCI or mild dementia with biomarker confirmation of amyloid by PET or CSF (Harrison 22e, p. 3480)."
+              "Book (2011 criteria): \"MCI due to AD–high likelihood\" requires positive biomarkers for both β-amyloid and neuronal injury on imaging or lumbar puncture, whereas negative biomarkers make AD unlikely (p869). Current practice (2024 AA criteria): a single abnormal Core 1 biomarker establishes biological AD without a separate neuronal-injury marker, and clinical Stage 3 maps onto MCI.",
+              "Neither cholinesterase inhibitors nor memantine have proven efficacy in MCI (Harrison 22e, p. 3480); anti-amyloid antibody eligibility for amyloid-confirmed MCI is detailed under AD pharmacotherapy."
             ]
           }
         ],
@@ -17698,20 +17617,20 @@
       },
       {
         "title": "Alzheimer disease care and drug treatment",
-        "mnemonic": "Book: donepezil, galantamine, rivastigmine early-to-moderate, memantine moderate-to-severe. Labels: donepezil and rivastigmine patch mild to severe, galantamine mild to moderate, memantine moderate to severe. Lecanemab (2023) and donanemab (2024): MCI or mild dementia with amyloid proven, ARIA, APOE ε4 test first",
+        "mnemonic": "Book: donepezil, galantamine, rivastigmine early-to-moderate, memantine moderate-to-severe. Current indications: donepezil and rivastigmine patch mild to severe, galantamine mild to moderate, memantine moderate to severe. Lecanemab and donanemab: amyloid-confirmed MCI or mild AD, ARIA warning, APOE ε4 test first",
         "page": "869–870",
         "groups": [
           {
             "title": "Planning and caregiver support",
             "items": [
-              "Early education about the expected course and safety lets patients and families prepare advance directives and durable powers of attorney and plan living arrangements; driving will eventually have to stop in every dementia, and exercise, healthy eating and cognitive and social engagement help maintain physical health and quality of life; caregiver support and education are essential at all stages (p869–870)."
+              "Early education about the expected course and safety supports advance care planning, designation of healthcare and financial proxies, and housing planning; driving will eventually have to stop in every dementia, and exercise, healthy eating and cognitive and social engagement help maintain physical health and quality of life; caregiver support and education are essential at all stages (p869–870)."
             ]
           },
           {
-            "title": "Medications: book staging, FDA labels, and anti-amyloid antibodies",
+            "title": "Medications: book staging, current indications, and anti-amyloid antibodies",
             "items": [
-              "The chapter lists donepezil, galantamine and rivastigmine for the early-to-moderate stage and memantine for the moderate-to-severe stage (p870); the US labels of donepezil and the rivastigmine patch also cover severe AD, galantamine is labeled for mild to moderate disease and memantine for moderate to severe disease (FDA labels).",
-              "Current practice: lecanemab (FDA traditional approval 2023) and donanemab (2024) are given in MCI or mild dementia due to AD with amyloid confirmed by PET or CSF; patients with features suggesting non-AD causes were excluded from the trials and should not be treated (Harrison 22e, p. 3480). Both carry a boxed warning for amyloid-related imaging abnormalities (ARIA), more frequent in APOE ε4 homozygotes, so APOE ε4 status is tested before treatment (FDA, 2023–2024); in the European Union both are authorized only for people with one or no copy of APOE ε4 (EMA EPARs)."
+              "The chapter lists donepezil, galantamine and rivastigmine for the early-to-moderate stage and memantine for the moderate-to-severe stage (p870); in current practice, donepezil and the rivastigmine transdermal patch are indicated across mild, moderate and severe AD, galantamine for mild to moderate disease and memantine for moderate to severe disease.",
+              "Current practice: lecanemab and donanemab are anti-amyloid antibodies for MCI or mild dementia due to AD with amyloid confirmed by PET or CSF; patients with features suggesting non-AD causes were excluded from pivotal trials and should not be treated (Harrison 22e, p. 3480). Both carry a major safety warning for amyloid-related imaging abnormalities (ARIA)—highest in APOE ε4 homozygotes—requiring prior APOE ε4 testing (Harrison 22e, p. 3481), and European authorization restricts both to patients with one or no copy of APOE ε4 (EMA EPARs)."
             ]
           },
           {
@@ -17722,8 +17641,8 @@
             ]
           }
         ],
-        "note": "The chapter's drug staging is incomplete: donepezil and the rivastigmine patch are labeled for severe AD as well (p870; FDA labels).",
-        "source": "Hazzard 8e, p869–870; FDA labels; Harrison 22e, p. 3480",
+        "note": "The chapter's drug staging is incomplete: donepezil and the rivastigmine patch are indicated for severe AD as well (p870).",
+        "source": "Hazzard 8e, p869–870; Harrison 22e, p. 3480–3481; EMA EPARs",
         "revisionGroup": "MCI and Alzheimer disease"
       },
       {
@@ -17757,7 +17676,7 @@
           {
             "title": "Treatment and palliative care",
             "items": [
-              "Cholinesterase inhibitors (donepezil, rivastigmine) are useful for cognitive symptoms at all stages of PD, limited by central nervous system (CNS) bioavailability (Chapter 61, p948); Harrison 22e (p. 3506) finds gains on test measures of cognition and attention but not in cognition or quality of life in any meaningful way; the rivastigmine patch is labeled for mild-to-moderate PD dementia (FDA label).",
+              "Cholinesterase inhibitors (donepezil, rivastigmine) are useful for cognitive symptoms at all stages of PD, limited by central nervous system (CNS) bioavailability (Chapter 61, p948); Harrison 22e (p. 3506) finds gains on test measures of cognition and attention but not in cognition or quality of life in any meaningful way; the rivastigmine patch is indicated for mild-to-moderate PD dementia.",
               "Palliative care in PD and DLB is vital but underused: early attention to nonmotor symptoms, adjustment to cognitive change and advance care planning, occupational therapy, integrated care and psychoeducation, medication reconciliation and home safety; DLB patients face extra barriers from low recognition of the diagnosis and behavioral problems, and tools such as the Palliative Care Outcome Scale or the Edmonton Symptom Assessment System help identify needs (p872)."
             ]
           }
@@ -17926,7 +17845,7 @@
       },
       {
         "title": "Alcohol-related dementias: persistent alcohol dementia and Wernicke–Korsakoff syndrome",
-        "mnemonic": "Thiamine is the link. Persistent alcohol dementia: multidomain, executive and visuospatial, recognition often intact. Wernicke: confusion + nystagmus + ataxia, give thiamine now. Korsakoff: anterograde AND retrograde amnesia, confabulation; Table 57-3 recognition N and remote N",
+        "mnemonic": "Thiamine is the link. Persistent alcohol dementia: multidomain, executive and visuospatial, recognition often intact. Wernicke: confusion + nystagmus + ataxia, give thiamine now. Korsakoff: anterograde AND retrograde amnesia, confabulation — the only syndrome with both recognition and remote memory impaired",
         "page": "865, 875–876",
         "groups": [
           {
@@ -17955,7 +17874,7 @@
             ]
           }
         ],
-        "note": "Wernicke–Korsakoff syndrome is the only row in Table 57-3 marked N for both recognition and remote memory (p865).",
+        "note": "Immediate thiamine is critical in acute Wernicke encephalopathy; in chronic Korsakoff syndrome, episodic amnesia (both anterograde and retrograde, with impaired recognition and remote memory) contrasts with relatively spared semantic memory (p865, 875).",
         "source": "Hazzard 8e, Table 57-3, p865, 875–876",
         "revisionGroup": "Alcohol-related dementias"
       },
@@ -17981,7 +17900,7 @@
             "title": "Diagnosis: book and current practice",
             "items": [
               "Book: diagnosis typically uses electroencephalography (EEG) changes, hyperintensities on MRI and abnormal CSF 14-3-3 protein (p876).",
-              "Current practice: second-generation CSF real-time quaking-induced conversion (RT-QuIC) has a sensitivity of about 90% to 95% and specificity of 98% to 99% for sporadic CJD, diffusion-weighted MRI cortical ribboning and basal ganglia hyperintensity are diagnostic features, and 14-3-3 is less accurate (Harrison 22e, pp. 3483, 3531); in the CDC criteria, a neuropsychiatric disorder with a positive RT-QuIC in CSF or other tissue meets probable sporadic CJD."
+              "Current practice: second-generation CSF real-time quaking-induced conversion (RT-QuIC) has a sensitivity of about 90% to 95% and specificity of 98% to 99% for sporadic CJD, positive RT-QuIC in CSF or other tissue in a progressive neuropsychiatric disorder meets probable sporadic CJD criteria, diffusion-weighted MRI cortical ribboning and basal ganglia hyperintensity are diagnostic features, and 14-3-3 is less accurate (Harrison 22e, pp. 3483, 3531)."
             ]
           },
           {
@@ -18024,16 +17943,16 @@
           {
             "title": "HIV-associated neurocognitive disorder",
             "items": [
-              "The chapter cites a Centers for Disease Control and Prevention (CDC) report that 10% of HIV cases in the United States are in people aged 50 or older, a share expected to grow; with combination antiretroviral therapy (ART), progression to HIV-associated dementia is rare (2% to 3%), whereas milder cognitive deficits are estimated at 50% to 60% (p876).",
+              "Older adults remain at risk for HIV infection; with combination antiretroviral therapy (ART), progression to HIV-associated dementia is rare (2% to 3%), whereas milder cognitive deficits remain frequent at 50% to 60% (p876).",
               "HIV-associated neurocognitive disorder (HAND) commonly slows information processing, attention and motor speed, with broader executive, learning and prospective-memory deficits; depression is common, language generally preserved and visuospatial function generally intact (Table 57-3), and separating HAND from early AD may need AD- and HIV-related CSF and imaging biomarkers (p866, 876)."
             ]
           },
           {
             "title": "Neurosyphilis",
             "items": [
-              "Syphilis cases have continually increased since 2000; neurosyphilis can occur at any stage, whereas syphilitic dementia appears as the disease advances, generally 5 to 25 years after infection (Table 57-3: severe dementia only with advanced disease) (p866, 876); Harrison 22e (p. 1432) gives about 20 years for general paresis and the CDC 2021 guideline 10 to more than 30 years for late neurologic syphilis.",
-              "Syphilitic dementia may present with hallucinations, delusions, mood disturbance, personality change, strokes, ataxia or cognitive decline, with deficits in short-term memory and mental status and progressive decline in all areas of function; it is often called reversible, but there is only limited evidence of cognitive benefit from penicillin, and occupational therapy or cognitive rehabilitation may follow (p876–877). Regimen: aqueous crystalline penicillin G 18 to 24 million units a day IV (3 to 4 million units every 4 hours or by continuous infusion) for 10 to 14 days (Harrison 22e, p. 1434; CDC 2021).",
-              "Neurosyphilis is more likely with HIV, so both are considered together, and it belongs in the differential diagnosis of dementia of unclear cause in older adults (p877); syphilis serology is an optional, focused test for atypical presentations or risk factors rather than a test every dementia needs (Chapter 59, p906; Harrison 22e, p. 195)."
+              "Neurosyphilis can occur at any stage of syphilis, whereas syphilitic dementia appears as the disease advances, generally 5 to 25 years after infection (Table 57-3: severe dementia only with advanced disease) (p866, 876); Harrison 22e (p. 1432) gives about 20 years for general paresis.",
+              "Syphilitic dementia may present with hallucinations, delusions, mood disturbance, personality change, strokes, ataxia or cognitive decline, with deficits in short-term memory and mental status and progressive decline in all areas of function; it is often called reversible, but there is only limited evidence of cognitive benefit from penicillin, and occupational therapy or cognitive rehabilitation may follow (p876–877). Regimen: aqueous crystalline penicillin G 18 to 24 million units a day IV (3 to 4 million units every 4 hours or by continuous infusion) for 10 to 14 days (Harrison 22e, p. 1434).",
+              "Neurosyphilis is more likely with comorbid HIV, so both should be considered together, and neurosyphilis belongs in the differential diagnosis of dementia of unclear cause in older adults (p877)."
             ]
           }
         ],
@@ -20208,63 +20127,51 @@
     "63s": [
       {
         "title": "Clinical approach to non-Alzheimer neurodegenerative disorders",
-        "mnemonic": "Localize earliest symptom first: Early falls = PSP, vascular dementia, or PD; Early behavior without memory loss = bvFTD; Vertical gaze palsy + preserved doll's eyes = PSP; Horizontal gaze = CBD",
+        "mnemonic": "Earliest symptom localizes anatomy: 6 domains + sleep (RBD/apnea) -> ocular exam (Vertical = PSP, Horizontal = CBD, 4-direction saccades & pursuit) -> exclude treatable labs",
         "page": "981–982",
         "groups": [
           {
-            "title": "Mixed pathology and earliest-symptom triage",
+            "title": "Mixed pathology and six-domain history",
             "items": [
-              "Advancing age frequently brings mixed pathology in a single brain—combining Alzheimer disease (AD), vascular changes, frontotemporal lobar degeneration (FTLD), and Lewy body disease (p981).",
-              "Focus on the earliest cognitive, behavioral, or motor abnormality because clinical syndromes converge as diseases advance: early repeated falls warrant concern for progressive supranuclear palsy (PSP), vascular dementia, or Parkinson disease (PD) (p981), whereas prominent early disinhibition or personality change without episodic memory or perceptual complaints favors frontotemporal dementia (FTD) (pp981–982).",
-              "Falls and dysphagia paired with vertical gaze impairment and a preserved oculocephalic reflex strongly suggest PSP (p982); profound cognitive fluctuation, spontaneous parkinsonism, rapid eye movement (REM) sleep behavior disorder (RBD), and visual hallucinations characterize dementia with Lewy bodies (DLB) (p981)."
+              "Advancing age commonly brings mixed pathology in one brain (Alzheimer disease [AD], vascular, frontotemporal lobar degeneration [FTLD], Lewy body disease); isolate the earliest presenting symptom because late-stage syndromes merge (pp981–982).",
+              "Six history domains (Table 63-1, p982): memory, language, visuospatial, executive, motor, and autonomic, plus sleep history for rapid eye movement (REM) sleep behavior disorder (RBD) and sleep apneas."
             ]
           },
           {
-            "title": "Cognitive domains, ocular exam, and laboratory exclusions",
+            "title": "Ocular motility screen and laboratory exclusions",
             "items": [
-              "Comprehensive cognitive history probes six major domains (Table 63-1, p982): memory, language, visuospatial function, executive function, motor function, and autonomic function, plus sleep history for RBD and sleep apneas.",
-              "Cranial nerve and ocular motility examination separates vertical gaze abnormalities with a preserved oculocephalic reflex (PSP) from horizontal gaze abnormalities (more typical of corticobasal degeneration [CBD]); test saccades in all four directions for latency, gaze palsy, and jerky movements, alongside horizontal and vertical pursuit (p982).",
-              "Standard laboratory exclusions (Table 63-2, p982): chemistries including liver and renal function tests, complete blood count (CBC), vitamin B12, homocysteine, methylmalonic acid, syphilis serology, human immunodeficiency virus (HIV), and thyroid function."
+              "Ocular exam: vertical gaze palsy with preserved oculocephalic reflex favors progressive supranuclear palsy (PSP); horizontal gaze abnormalities favor corticobasal degeneration (CBD); test saccades in all four directions (latency, incomplete, jerky) and pursuit horizontally and vertically (p982).",
+              "Standard reversible-cause labs (Table 63-2, p982): liver/renal chemistries, complete blood count (CBC), vitamin B12, homocysteine, methylmalonic acid, syphilis serology, human immunodeficiency virus (HIV), and thyroid function."
             ]
           }
         ],
-        "note": "Always anchor the differential diagnosis to what changed first—late-stage falls or disinhibition occur across nearly all dementias once basal ganglia or frontal networks degenerate (pp981–982).",
+        "note": "Start every differential with what changed first—late falls or disinhibition lose localizing specificity across dementias (pp981–982).",
         "source": "Hazzard 8e, Tables 63-1 and 63-2, pp981–982",
         "tested": [],
         "revisionGroup": "Lewy body dementia: diagnosis"
       },
       {
-        "title": "Dementia with Lewy bodies: clinical features, criteria, and biomarkers",
+        "title": "Dementia with Lewy bodies: features, criteria, and biomarkers",
         "mnemonic": "DLB 4 hallmarks: Fluctuate (up to 50% MMSE swing), Hallucinate (well-formed visual, 2/3), Parkinsonism (bilateral, less tremor), RBD (85% DLB vs 15% PD vs 60% MSA)",
         "page": "983–984",
         "groups": [
           {
-            "title": "Epidemiology, core features, and cognitive profile",
+            "title": "Epidemiology, core features, and course",
             "items": [
-              "Mean age at onset is 75 years (range 50 to 80 years) with a slight male predominance; AD co-pathology is very common (>50% of classic apolipoprotein E [APOE] ε4 AD brains harbor Lewy bodies) and DLB is often underdiagnosed during life (p983).",
-              "Fluctuating cognition with prominent variations in attention and alertness can swing Mini-Mental State Examination (MMSE) scores by up to 50% day-to-day (ask about staring spells, daytime sleepiness, incoherent speech; One Day Fluctuation Assessment Scale, Clinical Assessment of Fluctuation) (p983).",
-              "Recurrent well-formed, vivid visual hallucinations occur early; about two-thirds have visual hallucinations, misperceptions, or less often delusional misidentification (first-symptom delusional misidentification makes DLB highly likely) (p983).",
-              "REM sleep behavior disorder (RBD) occurs in 85% of DLB cases versus 15% of PD and 60% of multiple system atrophy (MSA), and is uncommon without α-synuclein pathology (when RBD occurs with severe autonomic failure, also consider MSA) (p983).",
-              "Spontaneous parkinsonism eventually occurs in up to 70% in the book (more bilateral and less tremulous than PD; rarely isolated initially; over 85% in McKeith 2017); early attention, executive, and visuospatial deficits contrast with better early episodic/recognition memory than AD; depression occurs in up to 40%, and autonomic failure can cause repeat syncope (p983)."
+              "Mean onset 75 years (range 50–80, slight male predominance); >50% of apolipoprotein E (APOE) ε4 AD brains harbor Lewy bodies; often underdiagnosed during life (p983).",
+              "Core tetrad: fluctuating cognition/attention (Mini-Mental State Examination [MMSE] swings up to 50% day-to-day; staring spells, daytime sleepiness, incoherent speech), recurrent well-formed early visual hallucinations (~2/3 have hallucinations/misperceptions; first-symptom delusional misidentification strongly favors DLB), RBD (85% DLB vs 15% PD vs 60% MSA; rare without α-synuclein), and spontaneous parkinsonism (up to 70% in book, >85% in McKeith 2017; more bilateral, less tremor) (p983).",
+              "Profile & outcome: early attention/executive/visuospatial deficits with better early episodic/recognition memory; depression up to 40%; autonomic syncope; MMSE drops 4–5 pts/year (vs 3/year in AD); postmortem mean survival 10 years (~10%/year disability; rapid 1–2 year courses occur); mortality tracks older age, hallucinations, fluctuation, and neuroleptic sensitivity (pp983–984)."
             ]
           },
           {
-            "title": "McKeith criteria, book contradictions, and neuroimaging",
+            "title": "Diagnostic criteria and biomarkers",
             "items": [
-              "Table 63-3 (reproducing 2005 criteria, p984) lists 3 core features (fluctuation, recurrent visual hallucinations, spontaneous parkinsonism), 3 suggestive features (RBD, neuroleptic sensitivity, low basal ganglia dopamine transporter [DAT] uptake on SPECT/PET), and 10 supportive features (repeated falls, transient unexplained loss of consciousness, severe autonomic dysfunction, systematized delusions, depression, nonvisual hallucinations, relative medial temporal preservation on CT/MRI, generalized low SPECT/PET uptake with reduced occipital activity, abnormal MIBG scintigraphy, prominent EEG slow waves with temporal transient sharp waves).",
-              "Probable DLB requires 2 core features or 1 core plus ≥1 suggestive feature in Table 63-3's footnote (p984 prose misprints 'one supportive feature' [sic] while counting RBD among core features) (p984).",
-              "Pathology shows neuronal spherical intracytoplasmic α-synuclein Lewy bodies extending into neocortex and limbic cortex (cortical Lewy bodies lack the dense core/pale halo of PD; Figure 63-1, p985); perfusion SPECT shows parieto-occipital hypoperfusion with posterior cingulate sparing (cingulate island sign), though the chapter considers imaging modest in clinical utility (p984)."
-            ]
-          },
-          {
-            "title": "Course, mortality, and current diagnostic criteria",
-            "items": [
-              "Clinical decline is often faster than AD: an MMSE drop of 4 to 5 points/year is common versus 3 points/year typical for AD (p984); postmortem-confirmed mean survival is 10 years (~10%/year disability; rapid 1- to 2-year courses occur); mortality risk factors are older age, hallucinations, greater fluctuation, and neuroleptic sensitivity (p983).",
-              "Current practice (not the book): McKeith 2017 4th consensus criteria define probable DLB as ≥2 core clinical features (fluctuation, visual hallucinations, RBD, or ≥1 spontaneous cardinal feature of parkinsonism) OR 1 core feature plus ≥1 indicative biomarker (reduced basal ganglia DAT SPECT/PET [sensitivity 78%, specificity 90% vs AD], abnormal low-uptake 123I-MIBG scintigraphy, or polysomnography-confirmed REM sleep without atonia); severe antipsychotic sensitivity is a supportive feature. Harrison 22e (p. 3493) also lists CSF α-synuclein seed amplification assays (SAAs) and skin α-synuclein deposition."
+              "Book criteria (Table 63-3, 2005): probable DLB = 2 core features or 1 core + ≥1 suggestive (RBD, neuroleptic sensitivity, low dopamine transporter [DAT] SPECT/PET; p984 prose misprints '1 supportive' [sic]); supportive features include repeated falls, syncope/transient LOC, severe dysautonomia, systematized delusions, depression, nonvisual hallucinations, relative medial temporal preservation, occipital hypoperfusion (cingulate island sign), abnormal MIBG, and EEG slow waves (p984).",
+              "Current practice (McKeith 2017): probable DLB = ≥2 core clinical features (fluctuation, visual hallucinations, RBD, ≥1 cardinal parkinsonian feature) OR 1 core + ≥1 indicative biomarker (reduced basal ganglia DAT SPECT/PET [78% sensitivity, 90% specificity vs AD], low-uptake iodine-123–MIBG scintigraphy, or polysomnography-confirmed REM sleep without atonia); severe antipsychotic sensitivity is supportive. Harrison 22e (p. 3493) adds CSF α-synuclein seed amplification assays and skin α-synuclein deposition."
             ]
           }
         ],
-        "note": "Board trap: systematized delusions, repeated falls, depression, and orthostatic hypotension are supportive (not core) DLB features in both Table 63-3 and McKeith 2017 (p984).",
+        "note": "Board trap: systematized delusions, repeated falls, depression, and orthostatic hypotension are supportive (not core) DLB features in both 2005 and 2017 criteria (p984).",
         "source": "Hazzard 8e, Table 63-3 and Figure 63-1, pp983–985; McKeith et al., Neurology 2017; Harrison 22e, pp. 3491–3493",
         "tested": [
           {
@@ -20306,30 +20213,28 @@
         "revisionGroup": "Lewy body dementia: diagnosis"
       },
       {
-        "title": "Dementia with Lewy bodies treatment and Parkinson disease dementia",
-        "mnemonic": "DLB first drug = ChEI (calms hallucinations too), levodopa only after stabilizing, fear neuroleptics; PDD predictors = Older, Bradykinetic, Bilateral, Nontremor, Waning levodopa",
+        "title": "DLB treatment and Parkinson disease dementia",
+        "mnemonic": "DLB drugs = ChEI first (calms hallucinations), levodopa after stabilizing, fear neuroleptics; PDD predictors = Older, Bradykinetic, Bilateral, Nontremor, Waning levodopa",
         "page": "981, 983–985",
         "groups": [
           {
-            "title": "DLB pharmacotherapy and safety cautions",
+            "title": "DLB management and medication hazards",
             "items": [
-              "Try a cholinesterase inhibitor first in DLB: responses often exceed those in AD, frequently reducing or eliminating visual hallucinations (which track larger acetylcholine deficits) (pp983–984).",
-              "Add levodopa for parkinsonism only if indicated and after fluctuations and visual hallucinations are stabilized on a cholinesterase inhibitor (response is less frequent than in PD, with risk of orthostasis or worsening hallucinations) (pp983–984).",
-              "Avoid anticholinergic medications (including over-the-counter cold remedies); encourage social stimulation and physical exercise; treat severe RBD with melatonin or clonazepam; consider atypical neuroleptics only cautiously if intolerable behavioral disturbances emerge because of neuroleptic sensitivity (p984)."
+              "Try a cholinesterase inhibitor first—responses often exceed AD and frequently reduce or eliminate visual hallucinations; pair with social stimulation and exercise, and avoid anticholinergics (including over-the-counter cold remedies) (pp983–984).",
+              "Add levodopa for parkinsonism only after fluctuations and hallucinations stabilize (less frequent response than PD); treat severe RBD with melatonin or clonazepam; consider atypical neuroleptics only cautiously for intolerable behavior (current practice, Harrison 22e p. 3493: pimavanserin 34 mg daily, selective 5-HT2A inverse agonist, does not block dopamine receptors, approved for PD psychosis and used off-label in DLB, carries dementia-mortality boxed warning) (p984)."
             ]
           },
           {
-            "title": "Parkinson disease dementia, the 1-year rule, and predictors",
+            "title": "Parkinson disease dementia and the 1-year rule",
             "items": [
-              "PDD develops in well-established PD, typically years to decades after motor onset (p984). Ch 63 p984 prints DLB research criteria as requiring cognitive symptoms that 'predate parkinsonism by 12 months' [sic — Ch 57 p870 and Harrison 22e p. 3506: DLB when dementia precedes or begins within 1 year of motor onset; PDD after >1 year of established motor PD; McKeith 2017 diagnoses DLB clinically when dementia precedes or coincides with parkinsonism and retains the 1-year rule for research] (pp984–985).",
-              "Ch 63 reports ~30% (about one-third) of older PD patients develop functionally impairing cognitive symptoms (Ch 61 p942: ~50% within 10 years; Ch 57 p870: upwards of 80% after 20 years; Harrison 22e p. 3491: ~10%/year) (pp981, 985).",
-              "Pure PDD manifests with motor and psychomotor slowing, decreased response times, and altered concentration and attention (often multifactorial from PD drugs and concurrent AD); DLB typically declines faster than PDD (p985).",
-              "Possible predictors of PDD: older age at onset of motor symptoms, bradykinesia, nontremor-prominent PD, bilateral onset of motor signs, declining response to levodopa, depression, and visual hallucinations (p985)."
+              "Timing: PDD arises years to decades after established PD; Ch 63 p984 prints DLB cognitive symptoms 'predate parkinsonism by 12 months' [sic — Ch 57 p870 & Harrison 22e p. 3506: DLB before or within 1 year of motor onset, PDD >1 year after established PD; McKeith 2017 keeps the 1-year rule for research] (pp984–985).",
+              "Frequency & profile: ~30% (~1/3) of older PD patients in Ch 63 (Ch 61 p942 ~50% in 10 y; Ch 57 p870 >80% after 20 y; Harrison p. 3491 ~10%/year); pure PDD causes motor/psychomotor slowing, slower response times, and attention deficits (decreased putamenal DAT signal); DLB declines faster than PDD (pp981, 985, 993).",
+              "Possible PDD predictors: older age at motor onset, bradykinesia, nontremor-prominent PD, bilateral motor onset, declining levodopa response, depression, and visual hallucinations (p985)."
             ]
           }
         ],
-        "note": "Exam favorite: PDD predictors are the exact opposite of classic tremor-dominant, young-onset, unilateral PD (p985).",
-        "source": "Hazzard 8e, pp981, 983–985; McKeith et al., Neurology 2017; Harrison 22e, pp. 3491, 3506",
+        "note": "Exam mirror trick: PDD predictors are the exact opposite of young-onset, unilateral, tremor-dominant Parkinson disease (p985).",
+        "source": "Hazzard 8e, Table 63-5, pp981, 983–985, 993; McKeith et al., Neurology 2017; Harrison 22e, pp. 3491, 3493, 3506",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -20340,11 +20245,6 @@
             "sitting": "2023-Jun",
             "number": 15,
             "questionId": "mcq-9643bbe4c185d5b5e3955d8b"
-          },
-          {
-            "sitting": "2023-Jun",
-            "number": 59,
-            "questionId": "mcq-4de2f99d12c0f96618a8056a"
           },
           {
             "sitting": "2024-Sep",
@@ -20361,34 +20261,27 @@
       },
       {
         "title": "Multiple system atrophy",
-        "mnemonic": "MSA = Sporadic α-synuclein glial inclusions; Autonomic first + MSA-P (80%) or MSA-C (20%) + Nocturnal stridor (sudden death) + Hot-cross-bun sign",
+        "mnemonic": "MSA = Sporadic α-synuclein glial inclusions; Autonomic first + MSA-P (80%) or MSA-C (20%) + Nocturnal stridor (sudden death) + Pontine hot-cross-bun sign",
         "page": "983, 985–986",
         "groups": [
           {
-            "title": "Epidemiology, subtypes, and prognosis",
+            "title": "Epidemiology, phenotypes, and prognosis",
             "items": [
-              "Sporadic α-synucleinopathy with mean onset 54 years and ~3:1 male predominance in book (Harrison 22e p. 3548: men slightly more affected); incidence 0.6/100,000 person-years (6/100,000 over age 50; p985 prints 1.86–4.9/100,000 population under incidence [sic — Harrison 22e p. 3548 gives prevalence 2–5/100,000]). Suspect an alternative diagnosis if onset <30 years or family history is present (pp985–986).",
-              "Death typically occurs within 6 to 10 years (estimated 10-year survival 40%; orthostatic-predominant subtype carries decreased survival) (p985).",
-              "Subtypes: MSA-P (~80%; akinesia, rigidity, postural rather than resting tremor; mimics PD early before additional signs evolve within 5 years) versus MSA-C (~20%; gait ataxia, limb kinetic ataxia, jerky/intermittently explosive/slurred dysarthria; maintains function longer than MSA-P). Pyramidal signs also occur; early falls are less frequent than in PSP (pp985–986)."
+              "Sporadic α-synucleinopathy (mean onset 54 years; ~3:1 male-to-female in book, slightly more men in Harrison 22e p. 3548); incidence 0.6/100,000 person-years (6/100,000 >age 50; p985 prints 1.86–4.9/100,000 population under incidence [sic — Harrison prevalence 2–5/100,000]); suspect alternative if onset <30 years or family history; death typically in 6–10 years (40% 10-year survival; orthostatic-predominant subtype lowers survival) (pp985–986).",
+              "MSA-P (~80%): akinesia, rigidity, postural (not resting) tremor, mimics PD early before evolving within 5 years. MSA-C (~20%): gait/limb ataxia, jerky explosive slurred dysarthria, maintains function longer. Pyramidal signs occur; early falls less frequent than PSP (pp985–986)."
             ]
           },
           {
-            "title": "Autonomic failure, sleep, and cognitive exclusions",
+            "title": "Autonomic failure, sleep, imaging, and therapy",
             "items": [
-              "Autonomic symptoms (orthostasis, erectile dysfunction, constipation, urinary incontinence) precede motor symptoms in most cases, though syncope is infrequent. Book criteria require a 30 mm Hg systolic BP drop (clinical practice: 20 mm Hg systolic or 10 mm Hg diastolic without HR rise) (p986).",
-              "Sleep complaints: fragmentation (53%), early waking (33%), insomnia (20%), RBD (up to 60%), and nocturnal stridor or obstructive sleep apnea—stridor is linked to decreased survival and risk of sudden death (p986). RBD plus severe autonomic failure favors MSA over DLB (p983).",
-              "Older consensus criteria call dementia a nonsupporting feature despite late frontal-executive deficits. Current practice (MDS 2022 MSA criteria, Wenning et al.): neurogenic OH = ≥20 mm Hg SBP drop (usually with ≥10 mm Hg DBP drop) and ΔHR/ΔSBP <0.5 bpm/mm Hg within 3 min (clinically established) or 10 min (clinically probable); DSM-5 dementia within 3 years, non-drug visual hallucinations within 3 years, and DLB-type fluctuations exclude MSA."
-            ]
-          },
-          {
-            "title": "Neuroimaging, pathology, and symptomatic management",
-            "items": [
-              "MRI (lacks sensitivity/specificity): putaminal atrophy and T2 hypointensity with lateral slit-like rim, brainstem/cerebellar atrophy, and T2 pontine/middle cerebellar peduncle 'hot cross bun' sign (Table 63-5 prints pontomedullary [sic]); autopsy shows shrunken green-gray putamen and argyrophilic glial cytoplasmic α-synuclein inclusions (p986, p993).",
-              "Symptomatic treatment: about one-third respond early to levodopa; lateral decubitus sleep and positive airway pressure (cautious ethical and quality-of-life consideration of tracheotomy for stridor); melatonin or low-dose clonazepam for RBD; orthostasis treated by avoiding alcohol/heavy meals/straining, elastic stockings, head-of-bed elevation, midodrine, or fludrocortisone (p986)."
+              "Autonomic failure (orthostasis, erectile dysfunction, constipation, urinary incontinence) precedes motor signs in most cases (syncope infrequent); RBD plus severe dysautonomia favors MSA over DLB (p983, p986). Sleep: fragmentation 53%, early waking 33%, insomnia 20%, nocturnal stridor/OSA (stridor = decreased survival and sudden death) (p986).",
+              "OH criteria: book requires 30 mm Hg SBP drop (practice 20/10 without HR rise); current practice (MDS 2022, Wenning et al.): neurogenic OH ≥20 mm Hg SBP (usually ≥10 mm Hg DBP) with ΔHR/ΔSBP <0.5 bpm/mm Hg within 3 min (established) or 10 min (probable); DSM-5 dementia ≤3 years, non-drug visual hallucinations ≤3 years, and DLB fluctuations exclude MSA (p986).",
+              "MRI (nonspecific): putaminal atrophy/slit-like T2 rim and T2 'hot cross bun' sign in pons and middle cerebellar peduncles (p986 prose misprints 'middle cerebral peduncles' [sic]; Table 63-5 prints 'pontomedullary' [sic]); pathology: shrunken green-gray putamen and argyrophilic glial cytoplasmic α-synuclein inclusions (p986, p993).",
+              "Therapy: ~1/3 early levodopa response; lateral decubitus sleep, positive airway pressure (cautious tracheotomy for stridor); melatonin or low-dose clonazepam for RBD; midodrine, fludrocortisone, stockings, head-of-bed elevation, avoid alcohol/heavy meals/straining (p986)."
             ]
           }
         ],
-        "note": "MSA-C with orthostatic hypotension, brisk reflexes (pyramidal signs), preserved cognition, and nocturnal stridor is a recurring exam vignette (pp985–986).",
+        "note": "Classic exam vignette: cerebellar ataxia + severe orthostasis + brisk pyramidal reflexes + preserved cognition + stridor = MSA-C (pp985–986).",
         "source": "Hazzard 8e, Table 63-5, pp983, 985–986, 993; Wenning et al., Mov Disord 2022; Harrison 22e, p. 3548",
         "tested": [
           {
@@ -20411,27 +20304,25 @@
       },
       {
         "title": "Behavioral variant frontotemporal dementia",
-        "mnemonic": "bvFTD 3 of 6: Disinhibition, Apathy, Empathy loss, Repetitive/stereotyped, Hyperorality (sweets!), Executive — high MMSE, impaired MoCA abstraction, bilateral frontal FDG-PET hypometabolism",
+        "mnemonic": "bvFTD 3 of 6: Disinhibition, Apathy, Empathy loss, Repetitive, Hyperorality (sweets!), Executive — high MMSE, impaired MoCA abstraction, bilateral frontal FDG-PET hypometabolism",
         "page": "982, 986–987, 989",
         "groups": [
           {
-            "title": "Epidemiology, anatomy, and diagnostic criteria",
+            "title": "Epidemiology, anatomy, and criteria",
             "items": [
-              "Mean onset is in the mid-50s; Ch 63 calls bvFTD the most common dementia under age 60 (Ch 57 p873: second most common under 65) and >50% of FTD cases in most centers (p982, p987, p989).",
-              "Focal asymmetric frontal and anterior temporal 'knife-edge' atrophy spares posterior cortex (autopsy brain weight as low as 750 g; Figure 63-3, pp986–987); von Economo neurons in the anterior insula and cingulate cortex are often afflicted first, and right > left frontal atrophy produces worse behavioral symptoms (p989).",
-              "Possible bvFTD requires 3 of 6 early symptoms: disinhibition, apathy, loss of sympathy/empathy, repetitive motor behaviors, hyperorality, and frontal executive deficits with relative visuospatial sparing (memory loss does not exclude bvFTD) (p982). Current practice (Rascovsky 2011): probable bvFTD adds significant functional decline plus frontal/anterior temporal atrophy, hypoperfusion, or hypometabolism; a pathogenic mutation or biopsy/autopsy defines definite FTLD pathology (p982 prose simplifies this)."
+              "Mean onset mid-50s (>50% of FTD; called most common dementia <60 in Ch 63 vs second most common <65 in Ch 57 p873); focal asymmetric frontal/anterior temporal 'knife-edge' atrophy (brain weight down to 750 g), earliest hit in anterior insula/cingulate von Economo neurons, worse behavior with right > left frontal atrophy (pp982, 986–987, 989).",
+              "Possible bvFTD = 3 of 6 early features: disinhibition, apathy, empathy loss, repetitive motor behaviors, hyperorality, and executive deficits with visuospatial sparing (memory loss does not exclude bvFTD) (p982). Current practice (Rascovsky 2011): probable bvFTD adds significant functional decline + frontal/anterior temporal atrophy, hypoperfusion, or hypometabolism; pathogenic mutation/biopsy = definite FTLD pathology (p982 prose conflates atrophy/mutation)."
             ]
           },
           {
-            "title": "Behavioral phenotype, neuropsychology, and imaging",
+            "title": "Behavior, neuropsychology, and imaging",
             "items": [
-              "Hallmark behaviors (Table 63-4, p989): sweet cravings with reduced satiety and large unhealthy weight gain, hyperorality/oral exploration (Klüver-Bucy-like), stereotyped/compulsive behaviors (counting, pacing, catch phrases), socially inappropriate/criminal acts (shoplifting, assault, public urination, offensive speech, public masturbation), cold blunted affect, apathy, poor insight, and bizarre/grandiose delusions; depression is uncommon (unlike AD), and patients are often misdiagnosed psychiatrically (p989).",
-              "Neuropsychology shows impaired executive function, working memory, social cognition, set-shifting, concept formation, and abstract reasoning with spared visuospatial skills and verbal memory—so MMSE scores often remain quite high despite marked functional disability (p989).",
-              "SPECT and FDG-PET demonstrate bilateral frontal hypometabolism or hypoperfusion (FDG-PET is FDA-approved to separate FTD from AD); amyloid imaging helps distinguish AD from bvFTD, especially under age 70 (p989)."
+              "Hallmark behaviors (Table 63-4, p989): sweet cravings/unhealthy weight gain, Klüver-Bucy-like hyperorality, stereotyped counting/pacing/catch phrases, criminal/socially inappropriate acts (shoplifting, public urination, offensive speech), cold blunted affect, poor insight, delusions; depression is uncommon (unlike AD) (p989).",
+              "High MMSE despite marked disability because visuospatial skills and verbal memory stay spared while executive function, set-shifting, concept formation, and abstract reasoning fail; SPECT/FDG-PET show bilateral frontal hypometabolism (differentiating FTD from AD); amyloid PET helps especially under age 70 (p989)."
             ]
           }
         ],
-        "note": "A near-normal MMSE (28–29/30) with florid sweet cravings, disinhibition, and impaired MoCA abstraction is classic bvFTD (p989).",
+        "note": "A near-perfect MMSE (28–29/30) with sweet cravings, disinhibition, and impaired MoCA abstraction points straight to bvFTD (p989).",
         "source": "Hazzard 8e, Table 63-4 and Figure 63-3, pp982, 986–987, 989; Rascovsky et al., Brain 2011",
         "tested": [
           {
@@ -20443,11 +20334,6 @@
             "sitting": "2022-Jun",
             "number": 94,
             "questionId": "mcq-39daaaaa01ff78a8a4d73bcf"
-          },
-          {
-            "sitting": "2024-May",
-            "number": 31,
-            "questionId": "mcq-bdc90ebe3c1c31ceaf06284d"
           }
         ],
         "revisionGroup": "Frontotemporal dementia and ALS"
@@ -20460,21 +20346,19 @@
           {
             "title": "Diagnostic frame and nonfluent variant PPA",
             "items": [
-              "Book criterion: isolated language symptoms for at least 2 years initially with left-greater-than-right perisylvian, anterior temporal, and basal ganglia atrophy (p987). Current practice (Gorno-Tempini 2011, Table 1): waiting 2 years is not required.",
-              "nfvPPA: apraxic, labored, agrammatic speech (left opercular/anterior insula; stuttering-like initiation, worse on multisyllabic words, dropped articles, more nouns than verbs, impaired complex syntax) with preserved single-word comprehension and exquisitely preserved insight (depression common; other behavioral problems uncommon early) (p988).",
-              "nfvPPA anatomy and pathology: left inferior frontal, insular, and caudate atrophy (left frontal FDG-PET hypometabolism); most show tau pathology (CBD > PSP > Pick), ~20% show TDP-43 (usually type A); may evolve into PSP, CBD, or ALS (pp987–988)."
+              "Book requires ≥2 years of isolated language symptoms with left-dominant perisylvian/anterior temporal/basal ganglia atrophy (p987); current practice (Gorno-Tempini 2011, Table 1) does not require waiting 2 years.",
+              "nfvPPA: apraxic, labored, agrammatic speech (left opercular/anterior insula; stuttering-like initiation, worse on multisyllabic words, dropped articles, more nouns than verbs) with preserved single-word comprehension and insight (depression common); left inferior frontal/insular/caudate atrophy; mostly tau (CBD > PSP > Pick), ~20% TDP-43 (usually type A); may evolve into PSP, CBD, or ALS (pp987–988)."
             ]
           },
           {
-            "title": "Semantic variant and logopenic variant PPA",
+            "title": "Semantic and logopenic variants",
             "items": [
-              "svPPA: fluent, grammatically accurate speech (preserved repetition, prosody, syntax, verb recognition) with loss of semantic knowledge, multimodality agnosia, generic words ('stuff'/'things'), surface dyslexia (irregular words: 'gnat', 'heir', 'pint'), and greater remote than recent memory loss (p988).",
-              "svPPA behavior, anatomy, and pathology: greatest behavioral propensity among PPAs (hyperorality, disinhibition, rigidity, parsimony, compulsions, visual hypervigilance, poor negative-emotion recognition); begins in amygdala/anterior temporal lobes (right-sided variant impairs famous-face recognition and empathy); usually TDP-43 type C–positive, tau-negative, rarely familial; subset has autoimmunity and elevated serum TNF (pp988–989).",
-              "lvPPA: slow/decreased speech output, impaired word retrieval, syntactic comprehension, naming, and repetition (profound echoic/short-term phonologic memory deficits); left posterior superior/middle temporal and inferior parietal atrophy (Table 63-5, p993); usually AD pathology (amyloid-β + tau) and may respond to cholinesterase inhibitors if AD biomarkers are confirmed (pp987–988)."
+              "svPPA: fluent grammatical speech with lost semantic knowledge, multimodal agnosia, surface dyslexia ('gnat', 'heir', 'pint'), greater remote than recent memory loss, and highest behavioral propensity among PPAs (rigidity, parsimony, compulsions, visual hypervigilance); amygdala/anterior temporal onset (right variant: famous faces & empathy loss); TDP-43 type C–positive, tau-negative, rarely familial; subset has autoimmunity and elevated serum TNF (pp988–989).",
+              "lvPPA: slow output, impaired word retrieval, syntactic comprehension, and repetition (short-term phonologic/echoic memory deficits); left posterior superior/middle temporal and inferior parietal atrophy; usually AD pathology (amyloid-β + tau) — potentially amenable to cholinesterase inhibitors if biomarkers confirm AD (pp987–988, 993)."
             ]
           }
         ],
-        "note": "Only lvPPA is usually Alzheimer pathology and potentially eligible for cholinesterase inhibitors when biomarkers confirm AD (pp987–988).",
+        "note": "Only lvPPA is usually Alzheimer pathology and potentially eligible for cholinesterase inhibitors when AD biomarkers are confirmed (pp987–988).",
         "source": "Hazzard 8e, Table 63-5, pp987–989, 993; Gorno-Tempini et al., Neurology 2011",
         "tested": [],
         "revisionGroup": "Frontotemporal dementia and ALS"
@@ -20485,22 +20369,22 @@
         "page": "987, 989–991",
         "groups": [
           {
-            "title": "Pick disease and FTLD molecular subtypes",
+            "title": "Pick disease, tau isoforms, and TDP-43 subtypes",
             "items": [
-              "Overall FTLD pathology is nearly half tau, a similar proportion TDP-43, and <10% FUS (p987; Table 63-5 p993 omits 'FUS' in the bvFTD row [sic]).",
-              "Pick disease accounts for ~20% of clinical bvFTD (less often nfvPPA): argyrophilic Pick bodies and swollen achromatic tau-positive Pick cells (usually 3R-tau), spongiform change, sparing precentral/postcentral gyri, concentrated in hippocampus/amygdala, and heavily involving the dentate gyrus (which AD can spare) (pp989–990).",
-              "Tau has 3R (Pick) and 4R (PSP, CBD) isoforms; TDP-43 has four subtypes—TDP-A (GRN or sporadic), TDP-B (MND and C9orf72), TDP-C (svPPA), and TDP-D (rare VCP mutation) (p990)."
+              "FTLD overall pathology: nearly half tau, similar share TDP-43, <10% FUS (Table 63-5 p993 omits 'FUS' in the bvFTD row [sic]) (p987, p993).",
+              "Pick disease (~20% of clinical bvFTD): argyrophilic Pick bodies and swollen achromatic tau-positive Pick cells (usually 3R-tau; vs 4R-tau in PSP/CBD), sparing precentral/postcentral gyri and heavily involving the dentate gyrus (pp989–990).",
+              "TDP-43 subtypes: TDP-A (GRN or sporadic), TDP-B (MND and C9orf72), TDP-C (svPPA), TDP-D (rare VCP mutation) (p990)."
             ]
           },
           {
-            "title": "Major FTD genes and symptomatic therapy",
+            "title": "FTD genetics and symptomatic pharmacotherapy",
             "items": [
-              "MAPT (1998, chromosome 17): FTDP-17, mean onset ~52 years (Southern Europe/France > Northern Europe); GRN (2006, 1.7 Mb from MAPT): up to 11% of sporadic and 25% of familial FTD, ~10% asymptomatic past age 70, marked asymmetry, >10% autoimmunity; C9orf72 (2011): intronic hexanucleotide repeat expansion, major cause of familial FTD, ALS, and FTD-ALS (typically 6th decade, can start as a psychiatric illness); rare VCP (inclusion body myopathy, Paget disease of bone, FTD) and CHMP2B (p990).",
-              "Treatment is symptomatic only (tau-lowering monoclonal antibodies and TDP-43 therapies remain investigational): SSRIs may help behavioral symptoms including carbohydrate craving and compulsions; atypical neuroleptics can be considered if delusions are problematic; NO theoretical basis for cholinesterase inhibitors, which can aggravate agitation; provide FTLD-specific caregiver support (pp990–991)."
+              "MAPT (FTDP-17, mean onset ~52 years, Southern Europe/France > Northern); GRN (up to 11% sporadic / 25% familial, ~10% asymptomatic >70 years, marked asymmetry, >10% autoimmunity); C9orf72 (intronic hexanucleotide repeat, major familial FTD/ALS/FTD-ALS cause, 6th decade, can start as psychiatric illness); rare VCP (inclusion body myopathy, early Paget disease of bone, FTD) and CHMP2B (p990).",
+              "Symptomatic treatment only: SSRIs may ease behavior (carbohydrate craving, compulsions); atypical neuroleptics for problematic delusions; NO theoretical basis for cholinesterase inhibitors (can aggravate agitation); provide FTLD-specific caregiver support (pp990–991)."
             ]
           }
         ],
-        "note": "Contrast cholinesterase inhibitors across dementias: try first in DLB (p984) and consider in biomarker-confirmed AD-etiology lvPPA (p988), but avoid in bvFTD (p991) and CBD (p992).",
+        "note": "Cholinesterase inhibitors across dementias: try first in DLB (p984) and AD/biomarker-confirmed lvPPA (p988), but avoid in bvFTD (p991) and CBD (p992).",
         "source": "Hazzard 8e, Figure 63-2 and Table 63-5, pp987, 989–991, 993",
         "tested": [
           {
@@ -20529,22 +20413,20 @@
           {
             "title": "Epidemiology, presentation, and diagnosis",
             "items": [
-              "Incidence is 1 to 2 per 100,000/year (~5,000 cases/year in the United States) with a nearly 2:1 male predominance; peak incidence is in midlife but onset occurs into advancing age (p991).",
-              "Presents with asymmetric limb weakness (tripping, dropping items, clumsy fine finger tasks) and cramping; bulbar onset occurs in ~25% (more common in older adults: dysarthria, dysphagia, hoarseness) and pseudobulbar affect in up to 45% (p991).",
-              "Exam shows mixed LMN (hand/thenar-hypothenar atrophy, fasciculations, weakness) and UMN (spasticity, hyperreflexia, abnormal plantar responses) signs; book states EMG is diagnostic (p991). Current practice (Gold Coast criteria, Shefner 2020): progressive motor impairment preceded by normal function, UMN + LMN dysfunction in ≥1 body region (same region if 1) or LMN in ≥2 regions, excluding mimics; EMG is critically important but not obligatory."
+              "Incidence 1–2/100,000/year, ~2:1 male predominance; asymmetric limb weakness/cramping, ~25% bulbar onset (more common in older adults), up to 45% pseudobulbar affect (p991).",
+              "Exam shows mixed LMN (thenar/hypothenar atrophy, fasciculations, weakness) and UMN (spasticity, hyperreflexia, abnormal plantars) signs; book calls EMG diagnostic (p991). Current practice (Gold Coast criteria, Shefner 2020): progressive motor impairment preceded by normal function, UMN + LMN in ≥1 region (same region if 1) or LMN in ≥2 regions, excluding mimics; EMG critically important but not obligatory."
             ]
           },
           {
-            "title": "Prognosis, FTLD overlap, and pharmacotherapy",
+            "title": "Prognosis, FTLD overlap, and therapy",
             "items": [
-              "Only 50% survive at 3 years; aspiration or respiratory failure is the leading cause of death (p991).",
-              "Ubiquitinated TDP-43 inclusions link ALS and FTLD (C9orf72 superseded SOD1 as the main genetic cause): ~15% of FTLD patients develop ALS, and in the book ~50% of ALS patients develop FTLD cognitive/behavioral symptoms (Harrison 22e p. 3523: ~15% subtle cognitive impairment on testing in clinically pure ALS) (p991).",
-              "FDA-approved riluzole extends survival and delays ventilatory support, paired with multidisciplinary care (p991). Current practice (not the book): edaravone (IV and oral; Harrison 22e p. 3524) and intrathecal tofersen (FDA accelerated approval for SOD1-ALS based on plasma NfL reduction; FDA label 2026); sodium phenylbutyrate-taurursodiol (Relyvrio) is discontinued (openFDA 2026)."
+              "Only 50% survive at 3 years; aspiration or respiratory failure is the leading cause of death. TDP-43 inclusions and C9orf72 (superseding SOD1) link ALS to FTLD: ~15% of FTLD develop ALS, and in book ~50% of ALS develop FTLD cognitive/behavioral symptoms (Harrison 22e p. 3523: ~15% subtle cognitive impairment in pure ALS) (p991).",
+              "Riluzole extends survival and delays ventilation alongside multidisciplinary care (p991). Current practice: edaravone (IV/oral; Harrison p. 3524) and intrathecal tofersen (for SOD1-ALS, accelerated approval via plasma NfL; Qalsody prescribing information 2026); Relyvrio is discontinued (2026)."
             ]
           }
         ],
-        "note": "Always ask about subtle apathy, empathy loss, and family history of FTD or psychiatric illness in ALS (C9orf72 overlap, pp990–991).",
-        "source": "Hazzard 8e, p991; Shefner et al., Clin Neurophysiol 2020; Harrison 22e, pp. 3521–3524; FDA Qalsody label 2026",
+        "note": "Screen every ALS patient for subtle apathy, empathy loss, and family history of FTD or psychiatric illness (C9orf72 overlap, pp990–991).",
+        "source": "Hazzard 8e, p991; Shefner et al., Clin Neurophysiol 2020; Harrison 22e, pp. 3521–3524; Qalsody prescribing information 2026",
         "tested": [],
         "revisionGroup": "Frontotemporal dementia and ALS"
       },
@@ -20556,27 +20438,27 @@
           {
             "title": "Corticobasal degeneration",
             "items": [
-              "4R-tauopathy with mean onset mid-60s (possibly more common in women; mostly sporadic); presentations span bvFTD/nfvPPA to asymmetric parkinsonism with rigid akinetic arm, severe upper-limb dystonia/contracture, alien limb phenomenon, focal reflex myoclonus, cortical sensory loss (agraphesthesia, agnosia, two-point discrimination), bilateral limb + eye-opening/closing apraxia, and horizontal gaze saccadic latency with normal velocity (pp991–992).",
-              "Pathology: extensive ballooned neurons in primary sensory and motor cortex + astrocytic tau plaques (Pick bodies absent); asymmetric perirolandic atrophy (p992, Table 63-5 p993). Therapy: symptomatic only (levodopa helps a minority; botulinum toxin for dystonia; clonazepam for myoclonus; NO theoretical basis for cholinesterase inhibitors) (p992)."
+              "4R-tauopathy (mean onset mid-60s, mostly sporadic); spectrum from bvFTD/nfvPPA to asymmetric parkinsonism, rigid akinetic arm, upper-limb dystonia/contracture, alien limb, focal reflex myoclonus, cortical sensory loss (agraphesthesia, agnosia, two-point discrimination), bilateral limb + eye-opening/closing apraxia, and horizontal saccadic latency with normal velocity (pp991–992).",
+              "Extensive ballooned neurons in primary sensory/motor cortex + astrocytic tau plaques (Pick bodies absent); asymmetric perirolandic atrophy. Symptomatic therapy only: levodopa helps minority; botulinum toxin (dystonia); clonazepam (myoclonus); NO theoretical basis for cholinesterase inhibitors (pp992–993)."
             ]
           },
           {
             "title": "Progressive supranuclear palsy",
             "items": [
-              "4R-tauopathy (Steele-Richardson-Olszewski syndrome); prevalence 1/100,000 overall → 7/100,000 over age 55; 6th–7th decade onset; survival 6–10 years (p992). In initial descriptions, 60% presented with early falls (pivoting, falling backward), axial > appendicular rigidity, dysphagia in 46% within 5 years, and bradykinesia in only ~25% of autopsy-proven cases (p992).",
-              "Ocular hallmark: vertical supranuclear gaze palsy (downward more specific than upward because mild vertical limitation is normal with aging; vertical oculocephalic reflex preserved early), square wave jerks, saccadic latency/hypometria (command > pursuit), decreased blink rate, and furrowed brow (p992).",
-              "Cognition & imaging: early impaired verbal fluency/executive function with retained memory, apathy/compulsions/utilization behavior, and—unlike FTD—frequent insomnia, depression, and anxiety; MRI shows dorsal midbrain atrophy with dilated third ventricle ('hummingbird sign', Table 63-5 p993); levodopa helps some initially then loses efficacy (p992)."
+              "4R-tauopathy (Steele-Richardson-Olszewski syndrome); prevalence 1/100,000 overall → 7/100,000 >age 55; 6th–7th decade; survival 6–10 years. Initial descriptions: 60% early backward falls (pivoting), axial > appendicular rigidity, 46% dysphagia within 5 years, ~25% bradykinesia (p992).",
+              "Hallmark ocular signs: vertical supranuclear gaze palsy (downward more specific than upward; vertical oculocephalic reflex preserved early), square wave jerks, command > pursuit saccadic latency/hypometria, ↓blink rate, furrowed brow (p992).",
+              "Early impaired verbal fluency/executive function with retained memory, apathy/utilization behavior, and—unlike FTD—frequent insomnia, depression, and anxiety; MRI dorsal midbrain atrophy + dilated third ventricle ('hummingbird sign'); levodopa helps some initially then loses efficacy (pp992–993)."
             ]
           },
           {
-            "title": "Spinocerebellar ataxias and pathology-imaging summary",
+            "title": "Spinocerebellar ataxias",
             "items": [
-              "SCAs: heterogeneous progressive cerebellar disorders (prevalence 1–4/100,000; founder effects: SCA 2 Cuba, SCA 3 Azores, SCA 10 Mexico); many are autosomal-dominant trinucleotide-repeat expansions where polyglutamine repeat length inversely determines onset age; genetic testing identifies only 40%–60% of familial and <25% of sporadic cases (yield drops >age 40); consider paraneoplastic causes in subacute ataxia (pp992–993).",
-              "Cross-syndrome pathology map (Table 63-5, p993): α-synuclein = DLB, PDD, MSA; Tau = PSP, CBD (4R-tau), nfvPPA (mostly tau); TDP-43 = svPPA; Tau or TDP-43 (less commonly FUS) = bvFTD; Amyloid-β + tau = AD, lvPPA."
+              "Prevalence 1–4/100,000 with founder effects (SCA 2 Cuba, SCA 3 Azores, SCA 10 Mexico); many are autosomal-dominant trinucleotide-repeat expansions where polyglutamine repeat length inversely determines onset age (pp992–993).",
+              "Genetic testing identifies only 40%–60% of familial and <25% of sporadic cases (likelihood falls >age 40); noncerebellar signs include oculomotor (SCA 7), seizures (SCA 10, 17), neuropathy (SCA 1–3), retinopathy (SCA 1–4, 8, 18, 25), and cognition (SCA 17); evaluate for paraneoplastic causes in subacute ataxia (p993)."
             ]
           }
         ],
-        "note": "Exam hallmark: dorsal midbrain atrophy (hummingbird sign) and vertical supranuclear gaze palsy/saccadic deficits localize directly to PSP (pp992–993).",
+        "note": "Exam hallmark: dorsal midbrain atrophy (hummingbird sign) and abnormal vertical saccades/gaze palsy localize directly to PSP (pp992–993).",
         "source": "Hazzard 8e, Table 63-5, pp982, 990–993",
         "tested": [
           {
@@ -20598,24 +20480,23 @@
         "page": "993–995",
         "groups": [
           {
-            "title": "Late-life epilepsy causes, AD seizures, and AED selection",
+            "title": "Late-life epilepsy causes and AED selection",
             "items": [
-              "Acute new post-stroke seizure is generally hemorrhagic, whereas chronic seizures follow both hemorrhagic and ischemic strokes (pp993–994). Cortical (lobar) hemorrhages suggest cerebral amyloid angiopathy (CAA; same amyloid protein as AD), whereas hypertension causes deep hemorrhages; metastases (lung, breast, kidney, colon, rectum, melanoma) are the most common tumor cause (p994).",
-              "Autoimmune or paraneoplastic encephalitis causes subacute cognitive/behavioral changes plus seizures (antibody testing, AEDs, immunosuppression, malignancy search); endocarditis can cause septic emboli or CNS abscesses (p994).",
-              "Epilepsy affects 10%–22% of AD patients across studies (higher than other dementias), typically complex partial (medial temporal: déjà vu, olfactory aura, speech arrest while awake/unresponsive) even in mild/asymptomatic AD, linked to earlier onset and faster decline (p994).",
-              "Suitable older-adult AEDs ('include but are not limited to'): lamotrigine, levetiracetam, lacosamide, and oxcarbazepine (p994). Current practice (AGS Beers Criteria 2023, Table 4): oxcarbazepine may cause SIADH/hyponatremia—check sodium when starting or changing doses in older adults."
+              "Acute new post-stroke seizure is generally hemorrhagic, whereas chronic seizures follow both hemorrhagic and ischemic strokes; cortical (lobar) bleeds point to cerebral amyloid angiopathy (CAA) vs deep bleeds in hypertension; metastases (lung, breast, kidney, colon, rectum, melanoma) are the top tumor cause (pp993–994).",
+              "Autoimmune/paraneoplastic encephalitis causes subacute cognitive/behavioral decline + seizures (antibodies, AEDs, immunosuppression, malignancy search); endocarditis causes septic emboli/CNS abscesses (p994).",
+              "AD epilepsy prevalence is 10%–22% (higher than other dementias), usually complex partial (medial temporal: déjà vu, olfactory aura, awake unresponsive speech arrest) even in mild/asymptomatic AD; suitable AEDs ('include but are not limited to'): lamotrigine, levetiracetam, lacosamide, and oxcarbazepine—current practice (AGS Beers Criteria 2023, Table 4): monitor sodium on oxcarbazepine for SIADH/hyponatremia (p994)."
             ]
           },
           {
             "title": "Acute traumatic brain injury and postconcussive syndrome",
             "items": [
-              "Penetrating (open) TBI disrupts the dura mater, has the highest morbidity and mortality, and carries a >50% post-traumatic epilepsy risk in the book (Harrison 22e p. 3414: 30%–50%); closed TBI is more typical in older adults (falls are the leading cause; subdural hematoma causes subacute cognitive decline even after minimal impact; both raise dementia and epilepsy risk) (p994).",
-              "GCS severity: mild 13–15, moderate 9–12, severe <9; mild TBI (concussion) = initial GCS 13–15, loss of consciousness <30 minutes, and posttraumatic amnesia <24 hours (pp994–995).",
-              "Postconcussive syndrome (30%–80% prevalence): ongoing headaches, dizziness (especially vertigo), insomnia/sleep disturbance, behavioral symptoms (irritability, anxiety, depression, subtle personality changes), impaired memory/cognition, fatigue, and decreased cognitive stamina; injury severity does NOT directly correlate with developing PCS; supportive treatment (resolves over months or may persist indefinitely; Harrison 22e p. 3575 calls it persistent postconcussion symptoms [PPCS], resolving within weeks in most mild TBI) (p995)."
+              "Penetrating TBI disrupts the dura mater (highest morbidity/mortality, >50% post-traumatic epilepsy in book vs 30%–50% in Harrison 22e p. 3414); closed TBI predominates in older adults (falls; subdural hematoma explains subacute cognitive decline even after minimal impact; both raise dementia and epilepsy risk) (p994).",
+              "GCS: mild 13–15, moderate 9–12, severe <9; mild TBI (concussion) = initial GCS 13–15, LOC <30 min, and PTA <24 h (pp994–995).",
+              "Postconcussive syndrome (30%–80%): headaches, dizziness/vertigo, insomnia, behavioral symptoms (irritability, anxiety, depression, subtle personality change), cognitive fatigue/↓stamina; injury severity does NOT directly correlate; supportive care (months or indefinite; Harrison 22e p. 3575: persistent postconcussion symptoms [PPCS] resolve within weeks in most mild TBI) (p995)."
             ]
           }
         ],
-        "note": "In older adults who fall, subtle post-fall cognitive decline may reflect subdural hematoma even after minimal head impact (p994); postconcussive behavioral symptoms (depression, anxiety, personality change) occur regardless of initial injury severity (p995).",
+        "note": "In older adults who fall, suspect subdural hematoma even after minimal head impact (p994); postconcussive depression, anxiety, and personality change do not track initial injury severity (p995).",
         "source": "Hazzard 8e, pp993–995; AGS Beers Criteria, Table 4, 2023; Harrison 22e, pp. 3414, 3575",
         "tested": [
           {
@@ -35661,7 +35542,7 @@
           {
             "title": "Duration, complicating factors and men (p1709–1711, Table 106-7)",
             "items": [
-              "A course shorter than 7 days works as well as 7 days or more for acute simple cystitis in older adults, with fewer side effects: 3 versus 7 days of ciprofloxacin in older women gave similar cure, reinfection and relapse rates, with significantly fewer adverse events on 3 days (p1709–1710).",
+              "A course shorter than 7 days works as well as 7 days or more for acute simple cystitis in older adults, with fewer side effects: 3 versus 7 days of ciprofloxacin in older women (aged 65 or older) gave similar bacterial eradication 2 days after treatment (98% [91/93] vs 93% [83/89], p = 0.16; the book prints 83% [sic — the 7-day count]) and similar 6-week reinfection and relapse rates, with significantly fewer adverse events on 3 days (p1709–1710; Vogel, CMAJ 2004).",
               "Table 106-7 factors that predispose to failure or complications: ongoing obstruction, instrumentation (catheter, stent, nephrostomy), impaired voiding (neurogenic bladder, cystocele, reflux), metabolic disease (renal failure with CrCl below 30 mL/min, diabetes) and immunocompromise (renal transplant) (p1710).",
               "With such factors, 7 days is adequate for most who respond promptly (within 72 hours), and 10 to 14 days is reasonable for a delayed response or a more complicated infection such as bacteremia (p1710).",
               "Men can have acute simple cystitis, with the same first-line drugs; look carefully for extension beyond the bladder; for most older men, 7 days is adequate if they respond within 72 hours (p1710–1711); Harrison: 7 days for true uncomplicated cystitis in afebrile men, shorter courses not adequately studied in men, and a urine culture in every male UTI (Harrison 22e, pp1089, 1093).",
@@ -35670,7 +35551,7 @@
           }
         ],
         "note": "Nitrofurantoin and fosfomycin do not reach renal tissue, so neither treats complicated UTI or pyelonephritis (p1711).",
-        "source": "Hazzard 8e, Tables 106-6 and 106-7, p1707–1711; Harrison 22e, pp1089, 1093–1094; AGS Beers Criteria, 2023; IDSA guidance on antimicrobial-resistant gram-negative infections, 2026",
+        "source": "Hazzard 8e, Tables 106-6 and 106-7, p1707–1711; Harrison 22e, pp1089, 1093–1094; Vogel, CMAJ 2004; AGS Beers Criteria, 2023; IDSA guidance on antimicrobial-resistant gram-negative infections, 2026",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -36585,7 +36466,7 @@
           {
             "title": "Community cohort (p1737)",
             "items": [
-              "In Rochester, New York (1999–2003), 46 of 608 healthy people aged 65 or older (8%) and 56 high-risk older participants (10%; heart failure or chronic pulmonary disease) developed RSV; 17% (healthy) and 23% (high-risk) of those with RSV made office visits, and 16% of the high-risk group were hospitalized (p1737).",
+              "In Rochester, New York (1999–2003; Falsey, N Engl J Med 2005), prospective surveillance enrolled two separate cohorts over four winters: 608 healthy elderly patients aged 65 or older (46 [8%] developed RSV; 3% to 7% annually) and 540 high-risk adults with chronic heart or lung disease, not restricted to age 65 or older (56 [10%] developed RSV; 4% to 10% annually; the book calls them \"high-risk older participants\" [sic]); 17% (healthy) and 23% (high-risk) of those with RSV made office visits, and 16% of high-risk adults with RSV were hospitalized (p1737).",
               "In the same cohort, office visits for influenza were 42% (healthy) and 60% (high-risk), statistically significantly higher than for RSV; later studies show RSV causes similar if not higher hospitalization rates than influenza in older adults (p1737)."
             ]
           },
@@ -36598,7 +36479,7 @@
           }
         ],
         "note": "The fever and hospitalization comparisons with influenza are the exam's favorite RSV questions.",
-        "source": "Hazzard 8e, Chapter 108, p1736–1737; Harrison 22e, p1533; Ellis, J Am Geriatr Soc 2003",
+        "source": "Hazzard 8e, Chapter 108, p1736–1737; Harrison 22e, p1533; Falsey, N Engl J Med 2005; Ellis, J Am Geriatr Soc 2003",
         "tested": [
           {
             "sitting": "2024-May",
