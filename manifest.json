@@ -153,7 +153,7 @@
       "kind": "study",
       "description": "Identify the tissue injury and relieve the load first. Stage, perfusion, exudate and infection then determine the next wound-care decision.",
       "markUnits": "data/mark-units/46s.json",
-      "drillCount": 1,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/46s.json"
     },
     {
@@ -163,7 +163,7 @@
       "kind": "study",
       "description": "Separate a storage symptom from impaired emptying. Use the history, examination and postvoid residual to identify a reversible cause before choosing treatment.",
       "markUnits": "data/mark-units/47s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/47s.json"
     },
     {
@@ -173,7 +173,7 @@
       "kind": "study",
       "description": "Identify the task the person wants to regain, the help it requires and the barrier to doing it safely. Those findings guide the device, team and setting.",
       "markUnits": "data/mark-units/55s.json",
-      "drillCount": 1,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/55s.json"
     },
     {
@@ -221,9 +221,9 @@
       "title": "Other Neurodegenerative Disorders — Study",
       "file": "hazzard8e_ch63_study.md",
       "kind": "study",
-      "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
+      "description": "Separate Lewy body dementia, multiple system atrophy, frontotemporal dementia, tauopathies, ataxia, seizures, and traumatic brain injury by clinical hallmarks and course.",
       "markUnits": "data/mark-units/63s.json",
-      "drillCount": 3
+      "drillCount": 15
     },
     {
       "number": "87s",
@@ -232,7 +232,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/87s.json",
-      "drillCount": 7,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/87s.json"
     },
     {
@@ -387,7 +387,7 @@
       "kind": "study",
       "description": "Study summary with Recall items; converted questions are in Practice.",
       "markUnits": "data/mark-units/52s.json",
-      "drillCount": 9,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/52s.json"
     },
     {
@@ -395,8 +395,9 @@
       "title": "Cognitive Changes in Aging — Study",
       "file": "hazzard8e_ch57_study.md",
       "kind": "study",
-      "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
-      "markUnits": "data/mark-units/57s.json"
+      "description": "Distinguish normal cognitive aging from mild cognitive impairment and the major dementias by domain pattern, progression, biomarkers, and reversible mimics.",
+      "markUnits": "data/mark-units/57s.json",
+      "drillCount": 15
     },
     {
       "number": "68s",
@@ -405,7 +406,7 @@
       "kind": "study",
       "description": "Ask what the pain prevents the person from doing. Classify the mechanism, choose a scale the person can use and weigh relief against medication toxicity.",
       "markUnits": "data/mark-units/68s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/68s.json"
     },
     {
@@ -415,7 +416,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/81s.json",
-      "textLayout": "data/chapter-layout/81s.json"
+      "textLayout": "data/chapter-layout/81s.json",
+      "drillCount": 15
     },
     {
       "number": "97s",
@@ -424,7 +426,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/97s.json",
-      "drillCount": 7,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/97s.json"
     },
     {
@@ -434,7 +436,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/98s.json",
-      "drillCount": 12,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/98s.json"
     },
     {
@@ -543,7 +545,7 @@
       "kind": "study",
       "description": "Interpret symptoms and impairment together. A screening score prompts assessment of severity, safety and the treatment the person can realistically sustain.",
       "markUnits": "data/mark-units/65s.json",
-      "drillCount": 3,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/65s.json"
     },
     {
@@ -553,7 +555,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/75s.json",
-      "textLayout": "data/chapter-layout/75s.json"
+      "textLayout": "data/chapter-layout/75s.json",
+      "drillCount": 15
     },
     {
       "number": "76s",
@@ -572,7 +575,8 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/77s.json",
-      "textLayout": "data/chapter-layout/77s.json"
+      "textLayout": "data/chapter-layout/77s.json",
+      "drillCount": 15
     },
     {
       "number": "83s",
@@ -608,7 +612,7 @@
       "title": "Israel Law & Brookdale — Study",
       "file": "israel_law_study.md",
       "kind": "study",
-      "description": "Summary + 18-question Hebrew drill, Israel law and Brookdale data",
+      "description": "Israeli geriatric law, Ministry of Health procedures, National Insurance long-term care benefits, and Brookdale Statistical Abstract data.",
       "drillCount": 18,
       "markUnits": "data/mark-units/laws.json",
       "textLayout": "data/chapter-layout/laws.json"
@@ -646,9 +650,9 @@
       "title": "Muscle Aging and Sarcopenia — Study",
       "file": "hazzard8e_ch49_study.md",
       "kind": "study",
-      "description": "Study summary with Recall items; converted questions are in Practice.",
+      "description": "Screen with SARC-F, confirm low grip strength and muscle mass, grade severity by gait and performance, and prioritize progressive resistance training with adequate protein.",
       "markUnits": "data/mark-units/49s.json",
-      "drillCount": 12,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/49s.json"
     },
     {
@@ -763,7 +767,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/16s.json",
-      "drillCount": 4,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/16s.json"
     },
     {
@@ -812,7 +816,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/31s.json",
-      "textLayout": "data/chapter-layout/31s.json"
+      "textLayout": "data/chapter-layout/31s.json",
+      "drillCount": 15
     },
     {
       "number": "85s",
@@ -945,7 +950,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/80s.json",
-      "textLayout": "data/chapter-layout/80s.json"
+      "textLayout": "data/chapter-layout/80s.json",
+      "drillCount": 15
     },
     {
       "number": "96",
@@ -1315,7 +1321,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/79s.json",
-      "textLayout": "data/chapter-layout/79s.json"
+      "textLayout": "data/chapter-layout/79s.json",
+      "drillCount": 15
     },
     {
       "number": "94",
@@ -1483,7 +1490,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/23s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/23s.json"
     },
     {
       "number": "36",
@@ -1601,7 +1609,8 @@
       "file": "hazzard8e_ch35_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/35s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/35s.json"
     },
     {
       "number": "37",
@@ -1663,7 +1672,8 @@
       "file": "hazzard8e_ch71_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/71s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/71s.json"
     },
     {
       "number": "56",
@@ -1726,7 +1736,8 @@
       "file": "hazzard8e_ch18_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/18s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/18s.json"
     },
     {
       "number": "25",
@@ -1820,7 +1831,7 @@
       "file": "hazzard8e_ch19_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/19s.json",
-      "drillCount": 6
+      "drillCount": 15
     },
     {
       "number": "20",
