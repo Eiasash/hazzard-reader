@@ -247,6 +247,35 @@ window.HazzardCram = (() => {
       section('Your error log', errorList, 'errors') +
       section('Key numbers by chapter', '<p class="meta" id="cramNumbersStatus">' + esc(statusText) + '</p><div id="cramNumbers">' + cards + '</div>', 'numbers');
     if (!rows) return;
+    function renderLawCramSlot(slot, r) {
+      slot.replaceChildren();
+      let renderedAny = false;
+      if (r.row) {
+        const numbers = document.createElement('div');
+        numbers.className = 'cram-numbers';
+        numbers.innerHTML = parseNumbersMarkdown(r.row.md);
+        for (const link of numbers.querySelectorAll('a[href*="#p"]')) {
+          link.classList.add('pg-cite', 'cram-cite');
+        }
+        slot.append(numbers);
+        window.HazzardStudyPage?.linkifyCitations?.(numbers, 'law', {allowCram: true});
+        window.HazzardChapterContent?.wrapInlineCitations?.(numbers);
+        renderedAny = true;
+      }
+      if (lawRes.status === 'fulfilled') {
+        const cardsHost = document.createElement('div');
+        cardsHost.className = 'cram-law-cards';
+        renderLawCards(cardsHost, lawRes.value.cards, lawRes.value.layout);
+        slot.append(cardsHost);
+        renderedAny = true;
+      }
+      if (renderedAny) {
+        window.HazzardStudyPage?.decorateAbbreviations?.(slot, 'law', {allowMetadata: true});
+        slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open chapter summary</a></p>');
+      } else {
+        slot.innerHTML = '<p class="meta">Law cards could not load. Reconnect and open again.</p>';
+      }
+    }
     const byId = new Map(rows.map(r => [r.id, r]));
     body.querySelector('#cramNumbers').addEventListener('toggle', event => {
       const d = event.target;
@@ -257,10 +286,7 @@ window.HazzardCram = (() => {
       if (!r) return;
       slot.dataset.rendered = '1';
       if (r.id === 'law') {
-        if (lawRes.status === 'fulfilled') {
-          renderLawCards(slot, lawRes.value.cards, lawRes.value.layout);
-          slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open chapter summary</a></p>');
-        } else slot.innerHTML = '<p class="meta">Law cards could not load. Reconnect and open again.</p>';
+        renderLawCramSlot(slot, r);
         return;
       }
       renderChapterBody(slot, r.id, r.row, r.aids, false);
@@ -284,10 +310,7 @@ window.HazzardCram = (() => {
           if (slot && !slot.dataset.rendered && r) {
             slot.dataset.rendered = '1';
             if (id === 'law') {
-              if (lawRes.status === 'fulfilled') {
-                renderLawCards(slot, lawRes.value.cards, lawRes.value.layout);
-                slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open chapter summary</a></p>');
-              }
+              renderLawCramSlot(slot, r);
             } else {
               renderChapterBody(slot, r.id, r.row, r.aids, false);
               slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open chapter summary</a></p>');

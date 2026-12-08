@@ -28,8 +28,11 @@ def _extract_cram_key_numbers(src, manifest, evidence, yield_order):
     titles = {str(c["number"]): c["title"] for c in manifest["chapters"] if c.get("kind") == "chapter"}
     studies = {str(c["number"]): c["file"] for c in manifest["chapters"] if c.get("kind") == "study"}
     cram_rows = []
-    for ch_num in yield_order:
-        study_file = studies.get(ch_num + "s")
+    order = list(yield_order)
+    if "law" not in order and "laws" in studies:
+        order.append("law")
+    for ch_num in order:
+        study_file = studies.get("laws" if ch_num == "law" else ch_num + "s")
         if not study_file:
             continue
         md = (src / "chapters" / study_file).read_text(encoding="utf-8").replace("\r\n", "\n")
@@ -51,12 +54,13 @@ def _extract_cram_key_numbers(src, manifest, evidence, yield_order):
             flags=re.I,
         ).strip()
         if body_md:
-            cram_rows.append({"id": ch_num, "title": titles.get(ch_num, f"Chapter {ch_num}"), "md": body_md})
+            title = "Israeli law" if ch_num == "law" else titles.get(ch_num, f"Chapter {ch_num}")
+            cram_rows.append({"id": ch_num, "title": title, "md": body_md})
     return cram_rows
 
 
 _EXT_SOURCE_RE = re.compile(
-    r"\b(?:Harrison|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|BMJ|Blood|Haematologica|Beers\s+Criteria|Brookdale|VasCog|Circular|Procedure|Law|Act|FIM|ACHIEVE|REGAIN|SPORT|ASCO[–-]SIO|(?:20th|21st|22nd)\s+ed(?:ition|\.)?)\b",
+    r"\b(?:Harrison|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|BMJ|Blood|Haematologica|Beers\s+Criteria|Brookdale|VasCog|Circular|Procedure|Law|Act|FIM|ACHIEVE|REGAIN|SPORT|ASCO[–-]SIO|Choosing\s+Wisely|Handbook|Yearbook|Infographic|AHA/ASA|ADA|ESC|EACTS|Studenski|Swanson|Robinson|(?:20th|21st|22nd)\s+ed(?:ition|\.)?)\b|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc|\u05d7\u05d5\u05e7",
     re.I,
 )
 

@@ -40,6 +40,42 @@ window.HazzardMemoryAids = (() => {
     }
     if (last < str.length) parent.append(str.slice(last));
   }
+  const HE_NUM_RE = /(?<![A-Za-z\u05d0-\u05ea\d])[+−]?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[ \t]*[–—−-][ \t]*\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?/gu;
+  function formatHebrewAidNode(el) {
+    const text = el.textContent || '';
+    const he = (text.match(/[\u05d0-\u05ea]/g) || []).length;
+    if (!he) return;
+    const en = (text.match(/[A-Za-z]/g) || []).length;
+    const isRtl = he > en || /^[^A-Za-z\u05d0-\u05ea]*[\u05d0-\u05ea]/.test(text);
+    if (isRtl) { el.dir = 'rtl'; el.lang = 'he'; }
+    window.HazzardLawCards?.isolateLocators?.(el);
+    window.HazzardChapterContent?.formatHebrewReferences?.(el);
+    if (!isRtl) return;
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) {
+      const n = walker.currentNode;
+      if (!n.parentElement?.closest('bdi,a,script,style') && /\d/.test(n.data)) nodes.push(n);
+    }
+    for (const node of nodes) {
+      const frag = document.createDocumentFragment();
+      let last = 0;
+      HE_NUM_RE.lastIndex = 0;
+      let m;
+      while ((m = HE_NUM_RE.exec(node.data))) {
+        if (m.index > last) frag.append(node.data.slice(last, m.index));
+        const bdi = document.createElement('bdi');
+        bdi.dir = 'ltr';
+        bdi.textContent = m[0];
+        frag.append(bdi);
+        last = m.index + m[0].length;
+      }
+      if (last) {
+        if (last < node.data.length) frag.append(node.data.slice(last));
+        node.replaceWith(frag);
+      }
+    }
+  }
   // One renderer for the Study page and Last-week cram.
   function render(chapter, aids, onStudyPage) {
     const fragment = document.createDocumentFragment();
@@ -50,27 +86,33 @@ window.HazzardMemoryAids = (() => {
       const repeats = onStudyPage && Array.isArray(aid.revisionRepeats) ? new Set(aid.revisionRepeats) : null;
       let groupNumber = 0;
       const heading = document.createElement('h3'); heading.textContent = aid.title;
+      formatHebrewAidNode(heading);
       section.append(heading);
       if (aid.mnemonic) {
         const cue = document.createElement('p'); cue.className = 'memory-aid-cue';
         const label = document.createElement('strong'); label.textContent = 'Memory aid (not from the book)';
-        cue.append(label, document.createElement('br'), document.createTextNode(aid.mnemonic));
+        const bodySpan = document.createElement('span'); bodySpan.textContent = aid.mnemonic;
+        formatHebrewAidNode(bodySpan);
+        cue.append(label, document.createElement('br'), bodySpan);
         section.append(cue);
       }
       for (const group of aid.groups) {
         if (group.title) {
           const name = document.createElement('p'); name.className = 'memory-aid-group';
-          name.textContent = group.title; section.append(name);
+          name.textContent = group.title; formatHebrewAidNode(name); section.append(name);
         }
         const list = document.createElement('ul');
         groupNumber++;
-        let itemNumber = 0;
+        let itemNumber = 0, rtlItems = 0;
         for (const text of group.items) {
-          const item = document.createElement('li'); appendRichText(item, text); list.append(item);
+          const item = document.createElement('li'); appendRichText(item, text); formatHebrewAidNode(item);
+          if (item.dir === 'rtl') rtlItems++;
+          list.append(item);
           itemNumber++;
           // An item that only repeats a line of the Quick revision list is left out there (and kept on the Summary).
           if (repeats?.has(groupNumber + '.' + itemNumber)) item.dataset.revisionRepeat = '1';
         }
+        if (list.childElementCount > 0 && rtlItems === list.childElementCount) list.dir = 'rtl';
         section.append(list);
       }
       const pageMatch = aid.page ? String(aid.page).match(/\d+/) : null;
@@ -92,6 +134,7 @@ window.HazzardMemoryAids = (() => {
         section.dataset.nonHazzard = '1';
         const citation = document.createElement('p'); citation.className = 'memory-aid-source';
         citation.textContent = aid.source;
+        formatHebrewAidNode(citation);
         section.append(citation);
       }
       const testedItems = Array.isArray(aid.tested) ? aid.tested.filter(t => t?.questionId) : (aid.tested?.questionId ? [aid.tested] : []);
@@ -123,7 +166,7 @@ window.HazzardMemoryAids = (() => {
       }
       if (aid.note) {
         const note = document.createElement('p'); note.className = 'memory-aid-note';
-        appendRichText(note, aid.note); section.append(note);
+        appendRichText(note, aid.note); formatHebrewAidNode(note); section.append(note);
       }
       window.HazzardChapterContent?.wrapInlineCitations?.(section);
       fragment.append(section);
@@ -131,7 +174,7 @@ window.HazzardMemoryAids = (() => {
     return fragment;
   }
   async function decorate(copy, chapter) {
-    if (!/^\d+s$/.test(chapter) || copy.querySelector('.study-cram')) return;
+    if (!/^(?:\d+s|laws)$/.test(chapter) || copy.querySelector('.study-cram')) return;
     if(window.HazzardStudyPage.structured(copy)){
       const slots=[...copy.querySelectorAll('[data-study-aid]')];
       const aids=slots.length?(await forChapter(chapter)):[];
@@ -140,10 +183,19 @@ window.HazzardMemoryAids = (() => {
         const line=document.createElement('p');line.className='study-memory';line.dataset.readerMetadata='memory-aid';
         const cue=document.createElement('strong');cue.textContent=aid.mnemonic;
         const label=aid.title.replace(/\s*\(Table [^)]+\)/i,'');
-        line.append(label+' · ',cue,' (');
-        const pages=String(aid.page).match(/\d+/g)||[];
-        pages.forEach((page,i)=>{if(i)line.append('–');const link=document.createElement('a');link.className='pg-cite cram-cite';link.href='?chapter='+chapter.slice(0,-1)+'#p'+page;link.textContent=(i?'':'p')+page;line.append(link);});
-        line.append(')');window.HazzardChapterContent?.wrapInlineCitations?.(line);slot.replaceWith(line);
+        line.append(label+' · ',cue);
+        const pages=aid.page?String(aid.page).match(/\d+/g)||[]:[];
+        if(pages.length){
+          line.append(' (');
+          pages.forEach((page,i)=>{if(i)line.append('–');const link=document.createElement('a');link.className='pg-cite cram-cite';link.href='?chapter='+chapter.slice(0,-1)+'#p'+page;link.textContent=(i?'':'p')+page;line.append(link);});
+          line.append(')');
+        }else if(aid.source){
+          line.append(' ('+aid.source+')');
+        }
+        formatHebrewAidNode(line);
+        window.HazzardChapterContent?.wrapInlineCitations?.(line);
+        slot.replaceWith(line);
+        window.HazzardStudyPage?.decorateAbbreviations?.(line,chapter,{allowMetadata:true});
       }
     }
     const panel = await HazzardCram.studyPanel(copy, chapter);

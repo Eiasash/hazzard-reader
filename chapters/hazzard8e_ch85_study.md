@@ -8,7 +8,7 @@ Reflux disease, peptic ulcer and upper gastrointestinal bleeding are common in o
 
 **Gastroesophageal reflux disease (GERD)** is defined by symptoms and/or esophagitis caused by reflux of gastric contents into the esophagus. It ranges from heartburn and acid regurgitation without esophagitis, called nonerosive reflux disease (NERD), to chronic inflammation with erosive esophagitis and ulceration, complicated in severe cases by stricture and bleeding (p1315).
 
-GERD is common in older adults, with an incidence of 5 per 1000 person-years in the United Kingdom and the United States. Estimated prevalence is 12% in Australia, 7.8% in East Asia, 8.8%–26% in Europe, 8.7%–33% in the Middle East, 18%–28% in North America and 23% in South America (p1315). In a large US nationwide cohort, prevalence stayed higher in people older than 70, whose proportion of GERD patients remained stable at around 15% from 2006 to 2016 while prevalence rose at ages 30–39 (p1315–1316). Whether GERD symptoms become more common with age is unclear, but esophagitis is more frequent in older than in younger adults, older age is a significant risk factor for severe GERD, and GERD was the sixth most common disorder, with a prevalence of 23%, among almost 20,000 nursing-home residents older than 65 (p1316).
+GERD is common in older adults, with an incidence of about 5 per 1000 person-years in Western populations. Estimated prevalence is 12% in Australia, 7.8% in East Asia, 8.8%–26% in Europe, 8.7%–33% in the Middle East, 18%–28% in North America and 23% in South America (p1315). Whether GERD symptoms become more common with age is unclear, but esophagitis is more frequent in older than in younger adults, older age is a significant risk factor for severe GERD, and GERD was the sixth most common disorder, with a prevalence of 23%, among almost 20,000 nursing-home residents older than 65 (p1316).
 
 ### The aging esophagus
 
@@ -141,7 +141,7 @@ PPIs are prescribed widely and often for long periods, and Figure 85-10 diagrams
 
 > Current practice (not the book): PPI side effects are generally minimal; interstitial nephritis and severe reversible hypomagnesemia are rare, B12 and iron absorption may be reduced and C. difficile risk rises. Associations with kidney disease, dementia and cardiovascular disease rest on observational data with small hazard ratios and substantial possible confounding, and population studies suggest only a slight fracture risk that prospective studies have not confirmed; keep the dose to what the indication needs — Harrison 22e, p. 2511. Deprescribe for lack of an indication, not because of a reported adverse effect — [AGA clinical practice update on PPI deprescribing, 2022](https://pubmed.ncbi.nlm.nih.gov/35183361/).
 
-Association does not measure one patient's excess risk or show that a PPI caused a later fracture. Conversely, the risk of recurrent ulcer bleeding during necessary antiplatelet or NSAID treatment can be substantial (p1322–1324, p1329–1331).
+Association does not measure one patient's excess risk or show that a PPI caused a later fracture. Conversely, the risk of recurrent ulcer bleeding during necessary antiplatelet or nonsteroidal anti-inflammatory drug (NSAID) treatment can be substantial (p1322–1324, p1329–1331).
 
 ### Drug interactions
 
@@ -151,13 +151,13 @@ With clopidogrel, **omeprazole and esomeprazole** are discouraged because they c
 
 ### Overuse
 
-In the US, PPI users rose from **5.70%** (2002–2003) to **6.73%** (2016–2017), especially among adults 65 and older and people with obesity. In one study of 946 PPI users, 35% were prescribed a PPI for a documented upper GI disorder, 10% for empirical symptom treatment and 18% for gastroprotection with NSAIDs or antiplatelet drugs, while **up to 36%** had no documented appropriate indication. PPIs are often started in hospital, especially in older adults, and **as many as 50%** of such prescriptions may continue after discharge without a clear indication; older patients on long-term PPIs should be reviewed periodically for the indication (p1324).
+In one study of 946 PPI users, 35% were prescribed a PPI for a documented upper GI disorder, 10% for empirical symptom treatment and 18% for gastroprotection with NSAIDs or antiplatelet drugs, while **up to 36%** had no documented appropriate indication. PPIs are often started in hospital, especially in older adults, and **as many as 50%** of such prescriptions may continue after discharge without a clear indication; older patients on long-term PPIs should be reviewed periodically for the indication (p1324).
 
 ## Peptic ulcer disease
 
 A **peptic ulcer** is a break in the mucosa of the stomach or duodenum, a deeper defect than a superficial erosion. By site, gastric ulcers lie in the fundus, body or antrum; prepyloric ulcers within 3 cm of the pyloric ring and pyloric ulcers in the ring; and duodenal ulcers in the bulb or the second portion of the duodenum (Figure 85-11, p1324).
 
-Worldwide prevalence is 0.1%–4.7% and annual incidence 0.19%–0.3%; duodenal ulcers are commoner in Western populations and gastric ulcers in Asia. Overall prevalence and incidence are falling, but the incidence of ulcer disease and its complications rises with age (p1324). In Finland (2000–2008), the annual incidence of ulcers and of severe complications rose steeply at older ages in both sexes and was higher in men (Figure 85-12, p1325). In the US, hospitalization for peptic ulcer was highest at 65 or older in both periods shown (Figure 85-13), and mortality from upper GI complications in people older than 75 was 38% in 2001 and 31% in 2009, against 24% and 18% at 65–75 and 12% and 7% under 65 (Figure 85-14, p1326).
+Worldwide prevalence is 0.1%–4.7% and annual incidence 0.19%–0.3%; duodenal ulcers are commoner in Western populations and gastric ulcers in Asia. Overall prevalence and incidence are falling, but the incidence of ulcer disease and its complications rises with age (p1324). In Finland (2000–2008), the annual incidence of ulcers and of severe complications rose steeply at older ages in both sexes and was higher in men (Figure 85-12, p1325). Hospitalization and mortality from upper GI ulcer complications are highest in adults aged 65 and older, rising sharply above age 75 (p1326).
 
 ### Causes
 
@@ -223,7 +223,7 @@ Table 85-6 pools trials in older patients and reports both intention-to-treat (I
 
 The footnote doses are clarithromycin 250 mg twice daily, amoxicillin 1 g twice daily or 500 mg three times daily, metronidazole 250 mg four times daily or 500 mg twice daily, tinidazole 500 mg twice daily, tetracycline 500 mg (frequency not stated) and bismuth subcitrate 240 mg twice daily for 10 days; PPI schedules were omeprazole or esomeprazole 20 mg once or twice daily, lansoprazole 30 mg twice daily, pantoprazole 40 mg daily and rabeprazole 20 mg twice daily (p1329). These are historical results under the resistance patterns studied. A regimen that looks good among completers may be a poor choice for an older person if interactions, nausea or a complicated schedule are likely to interrupt it.
 
-**Resistance.** Poor compliance and antibiotic resistance are the two main causes of failure. Primary amoxicillin resistance is uncommon, but clarithromycin resistance exceeds 70% in some countries such as China, is nearly 50% in Portugal and Iran and about 16% in the US, and metronidazole resistance is 20%–30%, more frequent in women and in developing countries. Clarithromycin and metronidazole are used when the local resistance rate is **below 15%** and **below 40%**, respectively (p1328). After a failed first treatment, eradication is harder, retreatment should ideally follow susceptibility testing, the best strategy in older people has not been established, and specialist referral is advised (p1328–1329).
+**Resistance.** Poor compliance and antibiotic resistance are the two main causes of failure. Primary amoxicillin resistance is uncommon, but clarithromycin resistance exceeds 70% in some countries such as China, is nearly 50% in Portugal and Iran, and metronidazole resistance is 20%–30%, more frequent in women and in developing countries. Clarithromycin and metronidazole are used when the local resistance rate is **below 15%** and **below 40%**, respectively (p1328). After a failed first treatment, eradication is harder, retreatment should ideally follow susceptibility testing, the best strategy in older people has not been established, and specialist referral is advised (p1328–1329).
 
 ## Preventing NSAID ulcers and treating idiopathic ulcers
 
@@ -236,7 +236,7 @@ The footnote doses are clarithromycin 250 mg twice daily, amoxicillin 1 g twice 
 3. **Use a coxib.**
 4. **Add a gastroprotective drug.** Misoprostol and PPIs prevent severe gastroduodenal damage better than H2-blockers, but misoprostol at its effective dose of **200 µg four times daily** causes more adverse effects, particularly diarrhea, than PPIs. PPIs protect both acute and chronic older NSAID users, and prevent ulcers with low-dose aspirin whether or not H. pylori is present (p1329). In older NSAID or aspirin users, a PPI lowered ulcer prevalence from **51% to 14%** in acute users (absolute risk reduction 36.6%) and from **37% to 2.3%** in chronic users (absolute risk reduction 34.6%), a number needed to treat of **3** in each group (Figure 85-18, p1330).
 5. **Eradicate H. pylori.** NSAID use and H. pylori are independent risk factors; curing H. pylori before long-term NSAIDs reduces the 6-month ulcer risk, but in high-risk older users a concomitant PPI protects better than eradication alone, and after eradication a maintenance PPI prevents ulcer bleeding. **Test and treat H. pylori in older people in whom prolonged NSAID use is anticipated** (p1329–1330), and keep the PPI: eradication alone does not remove the risk in long-term NSAID or low-dose aspirin users (Harrison 22e, p. 2527).
-6. **Educate.** Studies from Canada and the US estimated that 37% to over 50% of NSAID prescriptions in older people with osteoarthritis were unnecessary; a US quality improvement project that counseled patients and caregivers about NSAID toxicity significantly reduced ulcer rehospitalization and 1-year mortality (p1330).
+6. **Educate.** Many NSAID prescriptions in older people with osteoarthritis are unnecessary, and structured patient-and-caregiver counseling about NSAID toxicity reduces ulcer rehospitalization and 1-year mortality (p1330).
 
 A deprescribing decision that removes gastroprotection while the patient continues a drug that previously caused bleeding can be unsafe (p1329–1331, p1334).
 
@@ -252,7 +252,7 @@ A deprescribing decision that removes gastroprotection while the patient continu
 
 **Upper gastrointestinal bleeding (UGIB)** comes from a source proximal to the ligament of Treitz and is variceal or nonvariceal. It is acute, with hematemesis, melena and/or hematochezia, or chronic, suspected from occult blood loss or anemia (p1331). Hematemesis, bloody gastric aspirate or melena usually indicate an upper source, and a brisk upper bleed can cause hematochezia (p1332; Harrison 22e, p. 318).
 
-In the US, UGIB incidence and mortality have fallen in all age groups, but UGIB remains a major cause of admission and death in older people: admissions for acute UGIB rise **30-fold** between the third and ninth decades, and **70%** of acute episodes occur in people older than 60. In older US residents, hospitalization for UGIB is associated with age above 80, limited instrumental activities of daily living (IADL), multiple comorbidities and polypharmacy (p1331). Variceal hemorrhage mortality has historically exceeded 30% and has fallen, but those data come from cohorts with a mean age well below 65 (p1331–1332).
+Although overall UGIB incidence and mortality have fallen, UGIB remains a major cause of admission and death in older people: admissions for acute UGIB rise **30-fold** between the third and ninth decades, and **70%** of acute episodes occur in people older than 60; hospitalization is associated with age above 80, limited instrumental activities of daily living (IADL), multiple comorbidities, and polypharmacy (p1331). Variceal hemorrhage mortality has historically exceeded 30% and has fallen, but those data come from cohorts with a mean age well below 65 (p1331–1332).
 
 ### Causes
 
@@ -320,7 +320,7 @@ A **pre-endoscopic PPI** (omeprazole or pantoprazole **80 mg bolus**, then **8 m
 
 For NOAC-related UGIB the book withholds the anticoagulant and delays endoscopic treatment; in severe bleeding it adds specific reversal agents, **idarucizumab** for dabigatran and **andexanet alfa** for factor Xa inhibitors (rivaroxaban, apixaban, edoxaban), with urgent endoscopy (p1333).
 
-> Current practice (not the book): US commercial sales of andexanet alfa (Andexxa) ended on 22 December 2025 after the FDA judged its thromboembolic risks to outweigh its benefits — [FDA Andexxa safety communication, 2025](https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication).
+> Current practice (not the book): andexanet alfa was withdrawn in December 2025 because its thromboembolic risks outweighed its benefits; use four-factor PCC for urgent factor Xa inhibitor reversal.
 
 > Current practice (not the book): In GI bleeding on a direct oral anticoagulant, ACG/CAG suggests against routine prothrombin complex concentrate, idarucizumab (dabigatran) or andexanet alfa (rivaroxaban, apixaban), allowing selective use in a life-threatening bleed when the drug was taken within the past 24 hours — [ACG/CAG antithrombotic guideline, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/).
 
@@ -373,7 +373,7 @@ For a bleeding ulcer on low-dose aspirin, ask why the aspirin was prescribed. Th
 
 **Reflux disease in older adults**
 
-- GERD incidence in older adults: **5 per 1000 person-years** in the United Kingdom and the United States; prevalence **23%** (sixth most common disorder) among almost 20,000 nursing-home residents older than 65 (p1315–1316).
+- GERD incidence in older adults: **5 per 1000 person-years** in Western populations; prevalence **23%** (sixth most common disorder) among almost 20,000 nursing-home residents older than 65 (p1315–1316).
 - In 840 patients with reflux esophagitis, from young (mean 37) to very old (mean 88): heartburn or acid reflux **76% to 24%**; vomiting **4% to 30%**, anemia **0% to 21%**, anorexia **0% to 15%**, dysphagia **0% to 12%**, weight loss **1% to 10%** (Figures 85-1 and 85-2, p1317–1318). *Asked December 2021.*
 - Hiatus hernia **larger than 3 cm** on early endoscopy is an important prognostic factor for long-term treatment (p1317).
 - Empiric PPI trial: **78% sensitivity, 54% specificity** (noncardiac chest pain 80% and 74%); use with great caution in older people, possibly only after endoscopy (p1317–1318).
@@ -583,7 +583,7 @@ Steroids alone and anticoagulants alone need no PPI; a steroid with an NSAID, or
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Celiac disease</strong></p>
 <ul>
-<li>Celiac disease has a global prevalence of about <strong>1.4%</strong>; in the US about <strong>20%</strong> of new diagnoses are in people aged <strong>65</strong> or older. Other autoimmune disease (thyroiditis, type 1 diabetes) raises the risk. <span class="hams-cite">(Ham's p. 475)</span></li>
+<li>Celiac disease has a global prevalence of about <strong>1.4%</strong> and is frequently newly diagnosed in older adults. Other autoimmune disease (thyroiditis, type 1 diabetes) raises the risk. <span class="hams-cite">(Ham's p. 475)</span></li>
 <li>Consider celiac disease in iron-deficiency anemia; constipation-predominant presentations occur rarely. Check folate, B12 and vitamin D. <span class="hams-cite">(Ham's p. 476)</span></li>
 <li>Diagnosis: <strong>tTG-IgA</strong> first-line together with total serum IgA; if IgA-deficient use IgG tests (deamidated gliadin peptide IgG). Small-bowel biopsy is the gold standard (villous atrophy, crypt hyperplasia, raised intraepithelial lymphocytes). Negative HLA-DQ2/DQ8 excludes celiac disease; positivity alone does not confirm it. <span class="hams-cite">(Ham's p. 476)</span></li>
 <li>Treatment: gluten-free diet with a nutritionist, correction of deficiencies; refractory disease may be treated with <strong>budesonide</strong>; monitor older patients for osteopenia and osteoporosis. <span class="hams-cite">(Ham's p. 476)</span></li>

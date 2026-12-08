@@ -22,7 +22,7 @@ window.HazzardLawCards = (() => {
     while(walker.nextNode()){
       const n=walker.currentNode,p=n.parentElement;
       if(!p||p.closest('script,style,textarea'))continue;
-      const inLtr=p.closest('bdi[dir="ltr"]');
+      const inLtr=p.closest('bdi[dir="ltr"],[data-bidi-edge="both"]');
       if(inLtr){
         if(!p.closest('bdi[dir="rtl"]')&&/[\u05d0-\u05ea]/u.test(n.data)&&inLtr.textContent.includes('\u00a7'))subNodes.push(n);
         continue;
@@ -64,9 +64,18 @@ window.HazzardLawCards = (() => {
       HazzardChapterContent.formatHebrewReferences(node);return;
     }
     if(rtl){node.dir='rtl';node.lang='he';}
+    const appendPlain=(target,str)=>{
+      let at=0;
+      for(const bm of String(str).matchAll(/\[\d+(?:[–,-]\d+)*\]/gu)){
+        if(bm.index>at)target.append(document.createTextNode(str.slice(at,bm.index)));
+        const span=document.createElement('span');span.style.whiteSpace='nowrap';span.dir='ltr';span.textContent=bm[0];
+        target.append(span);at=bm.index+bm[0].length;
+      }
+      if(at<str.length)target.append(document.createTextNode(str.slice(at)));
+    };
     parts.forEach((part,i)=>{
       if(!part)return;
-      if(!(i%2)){node.append(document.createTextNode(part));return;}
+      if(!(i%2)){appendPlain(node,part);return;}
       const run=document.createElement('bdi');run.dir='ltr';if(/[A-Za-z]/.test(part))run.lang='en';
       if(/^\(?\u00a7/.test(part)&&part.length<=24)run.style.whiteSpace='nowrap';
       appendLtrRun(run,part);
