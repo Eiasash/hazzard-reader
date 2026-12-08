@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v535",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages and Quick revision rewritten into one teaching flow: Falls, Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+      ]
+    },
+    {
       "version": "v534",
       "date": "2026-12-08",
       "changes": [
