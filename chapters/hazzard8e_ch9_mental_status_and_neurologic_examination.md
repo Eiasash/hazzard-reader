@@ -60,6 +60,8 @@ Changes in cranial nerve function Visual and hearing changes are common in older
 
 including loss of hair cells, atrophy of stria vascularis, and thickening of the basilar membrane.
 
+> *[sic — macular degeneration is a retinal (ophthalmologic) disease, not a neurologic one; Harrison 22e, p. 231, describes it among disorders of the eye.]*
+
 Changes in motor function There is a progressive decline in muscle bulk and strength associated with aging. Most of the muscle loss is found in the intrinsic muscles of the hands and feet, and around the shoulder. There is a weakening of the abdominal muscles which may accentuate spinal lordosis and contribute to low back pain. Muscle loss is associated with denervation on electrophysiologic studies and with type II atrophy on muscle biopsy. In addition to loss of strength and muscle bulk, changes in the speed and coordination of movement increases with advancing age. These changes may interfere with activities of daily living (dressing, putting away the dishes, getting out of a chair) and recreation activities (golfing, shuffleboard). On examination, these changes may manifest as mild bradykinesia and dysmetria on finger-nose-finger and heel-shin tests.
 
 Changes in sensory function By far the most common change will be the loss of vibration perception in the lower extremities and to a lesser extent position sense may be affected as well. As vibration sensation becomes impaired in lower extremities, there is an ascending pattern, from toe to ankle and knee. Pain and temperature sensation is also diminished in the older adult, but in the absence of a pathologic cause, usually does not elicit much symptomatology. The mild impairment in position sense often manifests as a mild swaying during the Romberg test.
@@ -128,6 +130,8 @@ Movement Observation of patient’s movements may provide evidence of parkinsoni
 
 *Table 9-3. Common movement disorders and signs. Printed p. 137.*
 
+> *[sic — the book's own p147 calls cerebellar tremor coarse, not high frequency. Harrison 22e (pp. 3508–3509) gives essential tremor as 6–10 Hz and physiologic tremor as 10–12 Hz, and describes athetosis as slow, distal writhing of the arms and hands (Table 447-1); the 2018 International Parkinson and Movement Disorder Society tremor consensus gives parkinsonian rest tremor as 4–7 Hz and intention tremor as below 5 Hz.]*
+
 processing and movement) may be indicative of vascular dementia, subcortical neurologic disorders, parkinsonism, medial frontal syndromes, or depression. Psychomotor agitation may be indicative of a metabolic disorder, choreoathetosis, seizure disorder, mania, or anxiety.
 
 Speech and communication Observation of spontaneous speech is the first step in formal language testing and can be assessed during history taking as well as in the course of the mental status examination. The examiner first observes spontaneity of speech as well as the timber, pitch, and modulation of voice. Mutism may be encountered in several neurologic conditions such as akinetic mutism, vegetative state, locked-in syndrome, catatonic unresponsiveness, or large left hemispheric lesions. Akinetic mutism is characterized by absent speech in the setting of alert-appearing immobility. The patient’s eyes are open, and the individual may follow environmental events. The patient exhibits regular sleep-wake cycles but may be completely inert or display brief movements or postural adjustments spontaneously or in response to vigorous stimulation. Akinetic mutism may be seen with large frontal lobe injuries, bilateral cingulate gyrus damage, or midbrain pathology. Akinetic mutism should be distinguished from a vegetative state where the patient exhibits sleep-wake cycles with open eyes. A vegetative state can occur after severe brain injury. Locked-in syndrome occurs with bilateral pontine lesions, rendering
@@ -174,6 +178,8 @@ killed by a tiger, which animal is dead?” are asked. Impaired comprehension us
 
 Repetition is assessed by asking the patient to repeat increasingly long phrases or sentences. Generally, it is best to begin with simple phrases such as salutations (“Hello”) and progress to more complex phrases (“Around the rugged rock, the ragged rascal ran”). Omissions and paraphasic substitutions may disrupt accurate repetition. Repetition is impaired in Wernicke, Broca, conductive, and global aphasia but is generally preserved in transcortical aphasias.
 
+> *[sic — conduction aphasia, as the book's own Table 9-4 (p138) and p139 name it.]*
+
 Naming tests involve asking the patient to name objects, parts of objects, and colors. Errors include paraphasias, circumlocutory responses, and simply making no response. Aphasic patients may use descriptive terms rather than giving the proper name. For example, a “watch” becomes “the thing you tell time with.” Anomia occurs in aphasia, dementia, delirium, and can sometimes be seen as a consequence of head trauma. Adequate vision and object recognition must be ensured before errors are ascribed to naming deficits.
 
 When assessing reading, the patient’s ability to read aloud and to comprehend what is read must both be tested. Adequate vision must be ensured before failures are ascribed to an alexia. Most aphasias have concomitant alexias, however the converse may not be true. In alexia with agraphia and alexia without agraphia, reading abnormalities may occur in the absence of other signs of aphasia.
@@ -208,6 +214,8 @@ Digit span backward is a test of mental control and complex attention, as well a
 
 Informant assessment In many instances, asking questions of the informant will provide a wealth of information regarding the baseline abilities of the patient. There are several structured interviews that are short, easy to administer, and do not require specific training. Functional abilities and activities of daily living can be assessed with the Functional Activities Questionnaire, the Physical Self-Maintenance Scale, Instrumental Activities of Daily Living Scale, or the Barthel index. Baseline cognitive abilities can be assessed with brief informant interviews such as the Quick Dementia Rating System (QDRS), AD8, or the IQCODE. The AD8 was developed in a research sample and validated in a clinic population and asks eight questions regarding change in the patients’ memory, orientation, judgment and problem-solving abilities, executive function, and interest level. Endorsement of two or more items suggests cognitive dysfunction and should trigger a more formal evaluation.
 
+> Current practice (not the book): brief performance screens complement the informant interviews: the Montreal Cognitive Assessment (MoCA; 26 or more of 30 is normal, with 1 point added for 12 years of education or less) and the Mini-Cog (three-word recall plus clock drawing); the US Preventive Services Task Force found the evidence insufficient to assess screening asymptomatic adults 65 and older for cognitive impairment (I statement). — MoCA instrument site; Nasreddine, J Am Geriatr Soc, 2005; USPSTF, 2020.
+
 ### Neuropsychiatric Assessment
 
 The neuropsychiatric interview of the patient includes the evaluation of thought form, thought content, and insight. The new onset of disturbances in any of these domains in older patients is unusual in the absence of a brain disease. Their emergence should trigger the search for a neurologic or psychiatric condition.
@@ -219,6 +227,8 @@ Perseveration and incoherence are disorders of the form of thought that are comm
 Thought content Several types of disorders of thought content occur in neurologic diseases. Delusions are the most common manifestation of psychosis in neurologic disorders and are characterized by false beliefs based on incorrect inference about external reality. Common types of delusions encountered involve being followed or spied on, theft of personal property, spousal infidelity, or the presence of unwelcome strangers in one’s home. Theme-specific delusions such as the Capgras syndrome (the belief that someone has been replaced by an identical-appearing impostor) may also be observed in neurologic illnesses. Delusions are common in a number of dementia etiologies including Alzheimer disease and dementia with Lewy bodies, and may occur in vascular dementia, frontotemporal dementia, and Huntington disease.
 
 Hallucinations occur in many neurologic disorders. Hallucinations are sensory perceptions that occur without stimulation of the relevant sensory organ. Hallucinations and delusions occur together in psychosis; hallucinations are nondelusional when the patient recognizes the sensory experience to be unreal. Hallucinations may involve any sensory modality (visual, auditory, tactile, gustatory, olfactory) and may be formed (eg, people or things) or unformed (flashing lights or colors). Hallucinations occur with ocular and structural brain disorders as well as Charles Bonnet syndrome, epilepsy, narcolepsy, and migraine. Well-formed visual hallucinations (children, furry animals) are a prominent early sign in dementia with Lewy bodies. Less well-formed visual hallucinations occur in the moderate to severe stages of Alzheimer disease. Gustatory or olfactory hallucinations are most common in seizure disorders, bipolar disorder, and schizophrenia, and with tumors located in the medial temporal lobe. Tactile hallucinations are most commonly associated with schizophrenia, affective disorders, or drug intoxication or withdrawal.
+
+> Current practice (not the book): Charles Bonnet syndrome is complex, purely visual hallucinations with partial or complete visual loss, not explained by a mental or behavioural disorder (ICD-11 working definition); a 2025 meta-analysis found it in 10.2% of ophthalmic patients, and delirium, neurodegenerative disease, medications and focal causes are considered before reassurance. — Dinarvand et al., Diseases, 2026; Christoph et al., Brain Res Bull, 2025.
 
 Insight Patients with neuropsychiatric disease may display limited insight and be unaware of their medical conditions or limitations in function; thus assessment of a patient’s
 
@@ -240,6 +250,8 @@ Cranial nerve II: optic Examination of the optic nerve includes visual inspectio
 
 by using a pinhole. Visual fields are tested at the bedside by confrontation. The examiner should face the patient, sitting or standing at a similar height and each eye should be tested independently. The patient is asked to look at the examiner’s nose and the examiner’s arms are extended laterally. The patient is asked to differentiate between one or two fingers. Each quadrant should be tested separately. After testing each eye individually, both eyes should be tested simultaneously for visual neglect. Monocular visual field deficits can be associated with glaucoma. Abrupt changes in visual fields or acuity should alert the clinician to potential vascular etiologies. Homonymous field deficits reflect disruption of the optic pathway posterior to the optic chiasm.
 
+> *[sic — the near-vision card is the Rosenbaum card, held at 36 cm (14 in); Harrison 22e, p. 221.]*
+
 Pupillary examination should include evaluation of size and shape. Up to a 1-mm difference in size is generally considered normal. Pupillary responses are tested with a bright flashlight (not the ophthalmoscope). A normal pupil reacts to light by constricting; the contralateral pupil should also constrict. The pupils also constrict when shifting focus from a distant object to a near object (accommodation) and during convergence such as when patients are asked to look at their nose. Abnormalities of pupillary responses are associated with a number of neurologic disorders (Table 9-5). A review of medications is also important as a number of drugs can affect pupillary size. Mydriasis (pupillary dilation) can be caused by atropine-like drugs, while miosis (pupillary constriction) can be caused by parasympathomimetic drugs.
 
 A careful examination of the optic nerve should be performed in all patients. It is not always necessary to do a dilated examination, but the room should be darkened to increase pupillary size. The sharpness of optic disc margins, the ratio of optic cup to disc, venous pulsations, the caliber of blood vessels, and the presence of exudates, hemorrhages, emboli, and retinal pallor should be noted. Papilledema is characterized by blurring or elevation of the disc margins with the loss of normal venous pulsations and reflects raised intracranial pressure. As pressure increases, hemorrhages may be found adjacent to the disc. Glaucoma increases the size of the optic cup relative to the disc.
@@ -257,6 +269,8 @@ The clinician should be concerned when an older patient exhibits new-onset diplo
 Cranial nerve V: trigeminal The trigeminal nerve is divided into three divisions: ophthalmic, maxillary, and mandibular. The first two divisions are pure sensory nerves mediating facial and corneal sensation. The third division carries both sensory fibers and innervates the muscles of mastication. The corneal reflex is mediated by the ophthalmic division and can be tested by lightly stimulating the cornea with a wisp of cotton. When the cornea on one side is stimulated, both eyes should close. Facial sensation is tested with a safety pin or cold handle of a tuning fork. Motor function is tested by asking the patient to bite down or open the jaw against resistance. Tumors of the middle fossa and in the cerebellopontine angle may compress the fifth cranial nerve and produce a cranial nerve syndrome with decreased corneal reflex and sensory loss on the ipsilateral face. Tic douloureux (trigeminal neuralgia) is a paroxysmal pain disorder triggered by
 
 touching sensitive zones usually within the mandibular division. The cause may be idiopathic, due to compressive lesions or demyelination at the root entry zone.
+
+> *[sic — Harrison 22e (p. 3551) places the pain in the lips, gums, cheek or chin, that is the maxillary or mandibular division, and only very rarely in the ophthalmic division.]*
 
 Cranial nerve VII: facial The facial nerve supplies the facial musculature, lacrimal and salivary glands, and taste fibers of the anterior tongue. The motor function is tested by asking the patient to wrinkle their forehead, close their eyes, and smile. Unilateral weakness may cause a flattening of the nasolabial fold. If very weak, the patient may experience drooling. The eyelid is usually not severely affected with central lesions and the upper forehead is spared. In peripheral lesions such as Bell palsy (Table 9-8), patients are unable to close their eye or wrinkle their forehead. The facial nerve also innervates the stapedius muscle of the middle ear which helps to modulate tympanic membrane vibration. This motor branch can be damaged during closed head trauma leading to hyperacusis, an increased perception of sound. The sense of taste is not often tested, but can be done at the bedside using sugar, salt, or lemon juice. The patient is asked to stick their tongue out and a small amount of solution is placed on one side of the tongue. The patient is asked to describe the taste, and then allowed to drink some water before the next solution is applied.
 
@@ -277,6 +291,8 @@ In nerve deafness, air conduction is better than bone conduction, but both will 
 ![Table 9-8](hazzard8e_ch9_table-9-8_p144.webp)
 
 *Table 9-8. Causes of Bell palsy. Printed p. 144.*
+
+> *[sic — Bell palsy is by definition idiopathic (Harrison 22e, p. 3554); the table lists causes of peripheral facial palsy, of which Bell palsy is the idiopathic one.]*
 
 <a id="p145"></a>**[p. 145]**
 
@@ -327,6 +343,8 @@ Primary modalities, including light touch and temperature are tested to assess s
 Light touch Evaluation of light touch is not particularly helpful in discriminating pathology but is useful in defining the presence or loss of sensation. Lightly stroking the fingers or a wisp of cotton across the skin may help elicit dermatomal patterns of sensory loss for further evaluation.
 
 **Pain and temperature** Pain and temperature sensation is carried by small unmyelinated fibers. Pain can be assessed with the use of a disposable safety pin while temperature can be assessed with the handle of the reflex hammer or tuning fork. The loss of pain sensation due to a metabolic or toxic peripheral neuropathy typically follows a stocking glove pattern, while lesions due to a radiculopathy follow a defined dermatome.
+
+> *[sic — Harrison 22e (p. 172) assigns pain and temperature to the small fibres, both unmyelinated and small myelinated.]*
 
 <a id="p147"></a>**[p. 147]**
 
@@ -394,7 +412,11 @@ Delirium on the other hand causes alteration in sensorium and level of conscious
 
 *Table 9-14. Examples of medications causing delirium in the older adult. Printed p. 149.*
 
+> *[sic — propranolol.]*
+
 age, dementia, impaired physical or mental health, sensory deprivation (poor vision or hearing), and placement in intensive care units.
+
+> *[sic — the book's own Chapter 58 (p880) gives a prevalence of delirium at hospital admission of 7% to 80% and an incidence during hospitalization of 8% to 82%; Harrison 22e (p. 3885) gives up to 40% of hospitalized older patients.]*
 
 A functional decline in some aspects of cranial nerve function (eg, vision, hearing, vestibular function, taste, and smell) can be anticipated in normal aging and should be distinguished from pathologic conditions afflicting the nervous system. Similarly, older individuals experience decreased mobility as they age. Subtle changes in gait, posture, coordination, and strength are expected concomitants of aging. However, more profound changes that significantly alter mobility and/or present as focal weakness or impaired coordination should alert the clinician to the possibility of a neuropathologic disorder.
 

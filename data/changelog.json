@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v530",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Mobility Assessment and Management, Low Vision: Assessment and Rehabilitation, Lung Cancer, and Palliative Care Across Care Settings"
+      ]
+    },
+    {
       "version": "v529",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Palliative Care Across Care Settings"
+        "Explanations rewritten to teach: Prostate Cancer; Breast Disease; Mental Status and Neurologic Examination; Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster"
       ]
     },
     {
