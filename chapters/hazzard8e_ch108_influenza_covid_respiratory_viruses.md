@@ -87,7 +87,7 @@ Due to decreased immune responses and poorer clinical responses when SD-IIV4 is 
 
 ## Influenza And Long-Term Care
 
-Residents of nursing homes and other long-term care facilities are at high risk for complications of influenza, including pneumonia, hospitalization, and death. This is likely because there is close contact between residents and staff in these facilities, increasing the exposure to and transmission of influenza, and because the majority of residents have comorbidities, including cognitive impairment, chronic lung disease, and stroke. Outbreaks of influenza are well characterized in nursing homes, often described as “explosive” in that the onset is relatively abrupt. Such outbreaks are usually first detected by nursing home staff who notice a higher incidence of respiratory symptoms than usual on specific units, although at least one surveillance study has shown that such outbreaks are commonly missed even when active surveillance by trained nurses is performed. Such outbreaks are best managed using a multifaceted approach that includes the following: cohorting residents, increasing adherence to hand hygiene, chemoprophylaxis with antiviral agents, and immunization of those not previously vaccinated. It should be noted that because of space and staffing limitations, it is usually not feasible to cohort ill residents together as a means of separating them from noninfected residents in long-term care facilities. Administering neuraminidase inhibitors as chemoprophylaxis to noninfected residents helps to reduce further spread. In one randomized controlled trial where long-term units were randomized to zanamivir or to rimantadine, the risk of influenza was 3% in the zanamivir arm versus 8% in the rimantadine arm ( _p_ = 0.038). More recent data suggest that immunizing nursing home staff against influenza benefits residents. There have been four cluster-randomized controlled trials showing that immunizing health care workers against influenza reduces mortality in residents of long-term care facilities. Vaccinating nursing home staff against influenza may prevent influenza-like illness, use of health services, and deaths in nursing home residents, even more so than immunizing residents.
+Residents of nursing homes and other long-term care facilities are at high risk for complications of influenza, including pneumonia, hospitalization, and death. This is likely because there is close contact between residents and staff in these facilities, increasing the exposure to and transmission of influenza, and because the majority of residents have comorbidities, including cognitive impairment, chronic lung disease, and stroke. Outbreaks of influenza are well characterized in nursing homes, often described as “explosive” in that the onset is relatively abrupt. Such outbreaks are usually first detected by nursing home staff who notice a higher incidence of respiratory symptoms than usual on specific units, although at least one surveillance study has shown that such outbreaks are commonly missed even when active surveillance by trained nurses is performed. Such outbreaks are best managed using a multifaceted approach that includes the following: cohorting residents, increasing adherence to hand hygiene, chemoprophylaxis with antiviral agents, and immunization of those not previously vaccinated. It should be noted that because of space and staffing limitations, it is usually not feasible to cohort ill residents together as a means of separating them from noninfected residents in long-term care facilities. Administering neuraminidase inhibitors as chemoprophylaxis to noninfected residents helps to reduce further spread. In one randomized controlled trial where long-term units were randomized to zanamivir or to rimantadine, the risk of influenza was 3% in the zanamivir arm versus 8% in the rimantadine arm (_p_ = 0.038). More recent data suggest that immunizing nursing home staff against influenza benefits residents. There have been four cluster-randomized controlled trials showing that immunizing health care workers against influenza reduces mortality in residents of long-term care facilities. Vaccinating nursing home staff against influenza may prevent influenza-like illness, use of health services, and deaths in nursing home residents, even more so than immunizing residents.
 
 <a id="p1736"></a>**[p. 1736]**
 
@@ -219,42 +219,42 @@ Concerns about emerging coronaviruses have been growing even prior to the COVID-
 
 ## Further Reading
 
-- Darvishian M, Bijlsma MF, Hak E, van den Heuvel ER. Effectiveness of seasonal influenza vaccine in community-dwelling elderly people: a meta-analysis of test-negative design case-control studies. _Lancet Infect Dis_ . 2014;14: 1228–1239.
+- Darvishian M, Bijlsma MF, Hak E, van den Heuvel ER. Effectiveness of seasonal influenza vaccine in community-dwelling elderly people: a meta-analysis of test-negative design case-control studies. _Lancet Infect Dis_. 2014;14: 1228–1239.
 
-- Elis SE, Coffey CS, Mitchel EF Jr, et al. Influenza and respiratory syncytial virus-associated morbidity and mortality in the nursing home population. _J Am Geriatr Soc_ . 2003;51:761–767.
+- Elis SE, Coffey CS, Mitchel EF Jr, et al. Influenza and respiratory syncytial virus-associated morbidity and mortality in the nursing home population. _J Am Geriatr Soc_. 2003;51:761–767.
 
-- Falsey AR, Hennessey PA, Formica MA, Cox C, Walsh E. Respiratory syncytial virus infection in elderly and high-risk adults. _N Engl J Med_ . 2005;352:1749–1759.
+- Falsey AR, Hennessey PA, Formica MA, Cox C, Walsh E. Respiratory syncytial virus infection in elderly and high-risk adults. _N Engl J Med_. 2005;352:1749–1759.
 
-- Falsey AR, Walsh EW. Respiratory syncytial virus infection in adults. _Clin Microbiol Rev_ . 2000;13:371–384.
+- Falsey AR, Walsh EW. Respiratory syncytial virus infection in adults. _Clin Microbiol Rev_. 2000;13:371–384.
 
-- Fox JP, Hall CE, Cooney MK, Foy HM. Influenza virus infections in Seattle families, 1975–1979. Study design, methods and the occurrence of infections by time and age. _Am J Epidemiol_ . 1982;116:212–227.
+- Fox JP, Hall CE, Cooney MK, Foy HM. Influenza virus infections in Seattle families, 1975–1979. Study design, methods and the occurrence of infections by time and age. _Am J Epidemiol_. 1982;116:212–227.
 
-- Glezen WP, Keitel WA, Taber LH, Piedra PA, Clover RD, Couch RB. Age distribution of patients with medically-attended illnesses caused by sequential variants of influenza A/H1N1: comparison to age-specific infection rates, 1978–1989. _Am J Epidemiol_ . 1991;133:296–304.
+- Glezen WP, Keitel WA, Taber LH, Piedra PA, Clover RD, Couch RB. Age distribution of patients with medically-attended illnesses caused by sequential variants of influenza A/H1N1: comparison to age-specific infection rates, 1978–1989. _Am J Epidemiol_. 1991;133:296–304.
 
-- Hall CB. Respiratory syncytial virus and parainfluenza virus. _N Engl J Med_ . 2001;344:1917–1928.
+- Hall CB. Respiratory syncytial virus and parainfluenza virus. _N Engl J Med_. 2001;344:1917–1928.
 
-- Hayward AC, Harling R, Wetten S, et al. Effectiveness of an influenza vaccine programme for care home staff to prevent death, morbidity, and health service use among residents: cluster randomised controlled trial. _BMJ_ . 2006;333:1241.
+- Hayward AC, Harling R, Wetten S, et al. Effectiveness of an influenza vaccine programme for care home staff to prevent death, morbidity, and health service use among residents: cluster randomised controlled trial. _BMJ_. 2006;333:1241.
 
 - Hewitt J, Carter B, Vilches-Moraga A, et al. The effect of frailty on survival in patients with COVID-19 (COPE): a multicentre, European, observational cohort study. _Lancet Public Health._ 2020;5(8):e444–e451.
 
 - Hu B, Guo H, Zhou P, Shi ZL. Characteristics of SARS-CoV-2 and COVID-19. _Nat Rev Microbiol._ 2020;6:1–14.
 
-- Jackson LA, Jackson ML, Nelson JC, Neuzil KM, Weiss NS. Evidence of bias in estimates of influenza vaccine effectiveness in seniors. _Int J Epidemiol_ . 2006;35;337–344.
+- Jackson LA, Jackson ML, Nelson JC, Neuzil KM, Weiss NS. Evidence of bias in estimates of influenza vaccine effectiveness in seniors. _Int J Epidemiol_. 2006;35;337–344.
 
-- Long CE, Hall CB, Cunningham CK, et al. Influenza surveillance in community-dwelling elderly compared with children. _Arch Fam Med_ . 1997;6:459–465.
+- Long CE, Hall CB, Cunningham CK, et al. Influenza surveillance in community-dwelling elderly compared with children. _Arch Fam Med_. 1997;6:459–465.
 
-- Martines RB, Ritter JM, Matkovic E, et al. Pathology and pathogenesis of SARS-CoV-2 associated with fatal coronavirus disease, United States. _Emerg Infect Dis_ . 2020;26(9):2005–2015.
+- Martines RB, Ritter JM, Matkovic E, et al. Pathology and pathogenesis of SARS-CoV-2 associated with fatal coronavirus disease, United States. _Emerg Infect Dis_. 2020;26(9):2005–2015.
 
-- Monto A, Davenport FM, Napier JA, Francis T. Modification of an outbreak of influenza in Tecumseh, Michigan by vaccination of schoolchildren. _J Infect Dis_ . 1970; 122:16–25.
+- Monto A, Davenport FM, Napier JA, Francis T. Modification of an outbreak of influenza in Tecumseh, Michigan by vaccination of schoolchildren. _J Infect Dis_. 1970; 122:16–25.
 
-- Monto AS, Koopman JS, Longini IM Jr. Tecumseh study of illness. XIII. Influenza infection and disease, 1976–1981. _Am J Epidemiol_ . 1985;121:811–822.
+- Monto AS, Koopman JS, Longini IM Jr. Tecumseh study of illness. XIII. Influenza infection and disease, 1976–1981. _Am J Epidemiol_. 1985;121:811–822.
 
-- Palese P. Influenza: old and new threats [review]. _Nat Med_ . 2004;10(12 suppl):S82–S87.
+- Palese P. Influenza: old and new threats [review]. _Nat Med_. 2004;10(12 suppl):S82–S87.
 
-- Petersen E, Koopmans M, Go U, et al. Comparing SARS-CoV-2 with SARS-CoV and influenza pandemics. _Lancet Infect Dis_ . 2020;20(9):e238–e244.
+- Petersen E, Koopmans M, Go U, et al. Comparing SARS-CoV-2 with SARS-CoV and influenza pandemics. _Lancet Infect Dis_. 2020;20(9):e238–e244.
 
-- Petric M, Comanor L, Petti CA. Role of the laboratory in diagnosis of influenza during seasonal epidemics and potential pandemics [review]. _J Infect Dis_ . 2006;194(suppl 2):S98–S110.
+- Petric M, Comanor L, Petti CA. Role of the laboratory in diagnosis of influenza during seasonal epidemics and potential pandemics [review]. _J Infect Dis_. 2006;194(suppl 2):S98–S110.
 
-- Reichert TA, Sugaya N, Fedson DS, et al. The Japanese experience with vaccinating school children against influenza. _N Engl J Med_ . 2001;344:889–896.
+- Reichert TA, Sugaya N, Fedson DS, et al. The Japanese experience with vaccinating school children against influenza. _N Engl J Med_. 2001;344:889–896.
 
-- Talbot HK, Falsey AR. The diagnosis of viral respiratory disease in older adults. _Clin Infect Dis_ . 2010;50:747–751.
+- Talbot HK, Falsey AR. The diagnosis of viral respiratory disease in older adults. _Clin Infect Dis_. 2010;50:747–751.

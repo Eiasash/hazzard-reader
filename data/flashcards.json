@@ -9554,7 +9554,7 @@
     "id": "ch106-cauti-definition",
     "chapter": "106",
     "front": "What defines CAUTI (Catheter-associated UTI) in the chapter?",
-    "back": "A catheter carrier with compatible signs or symptoms (fever, rigors, clear-cut delirium without another cause, suprapubic or flank pain, pelvic pain), or urinary symptoms within 48 hours of removal, together with at least 10^5 cfu/mL in a single catheter specimen. Hazzard 8e, p. 1700.",
+    "back": "A patient with an indwelling urethral or suprapubic catheter or on intermittent catheterization who has compatible signs or symptoms with no other cause (fever, rigors, clear-cut delirium, suprapubic tenderness, flank or costovertebral angle pain, pelvic or perineal pain), or urinary symptoms within 48 hours of catheter removal, together with a qualifying catheter culture: at least 10^3 cfu/mL for the clinical diagnosis (IDSA criteria, p. 1707; Harrison 22e, p. 1090); the book's general definition (p. 1700) and the AMDA and SHEA criteria use at least 10^5 cfu/mL. Hazzard 8e, pp. 1700, 1707–1708.",
     "page": 1700,
     "anchor": "p1700",
     "questionIds": [
@@ -9615,7 +9615,7 @@
     "id": "ch106-complicated-uti-drugs",
     "chapter": "106",
     "front": "Why are nitrofurantoin and fosfomycin wrong for complicated UTI?",
-    "back": "Nitrofurantoin and oral fosfomycin lack adequate renal-tissue concentrations for pyelonephritis. The chapter recommends an initial long-acting parenteral agent when local fluoroquinolone resistance exceeds 10% or when oral trimethoprim-sulfamethoxazole is started empirically. Serious illness, possible sepsis and frailty can require admission. Hazzard 8e, p1711.\nCurrent practice (not the book): Choose initial therapy by severity, prior cultures, resistance risk and local susceptibility. Transition to an effective oral agent after improvement when the patient can take it and source control is adequate. IDSA (Infectious Diseases Society of America) complicated UTI guideline, 2025.",
+    "back": "Nitrofurantoin and oral fosfomycin lack adequate renal-tissue concentrations for pyelonephritis. The chapter recommends an initial long-acting parenteral agent when local fluoroquinolone resistance exceeds 10% or when oral trimethoprim-sulfamethoxazole is started empirically. Serious illness, possible sepsis and frailty can require admission. Hazzard 8e, p1711.\nCurrent practice (not the book): Choose initial therapy by severity, prior cultures, fluoroquinolone exposure in the past 12 months, resistance risk and local susceptibility; other oral agents (TMP-SMX, amoxicillin–clavulanate, first- or second-generation cephalosporins) are less well studied but may be appropriate in select settings. Transition to an effective oral agent after improvement when the patient can take it and source control is adequate. IDSA (Infectious Diseases Society of America) complicated UTI guideline, 2025.",
     "page": 1711,
     "anchor": "p1711",
     "questionIds": [
@@ -12810,7 +12810,7 @@
     "id": "ch82-study-recall-12",
     "chapter": "82",
     "front": "What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?",
-    "back": "Calcium stabilizes the myocardial membrane without lowering potassium. Insulin, beta-agonists, and bicarbonate in metabolic acidosis shift potassium into cells; loop-diuretic-driven excretion, exchange resins, and dialysis remove it (p1271).",
+    "back": "Calcium stabilizes the myocardial membrane without lowering potassium. Insulin, beta-agonists, and bicarbonate in metabolic acidosis shift potassium into cells; loop-diuretic-driven excretion, exchange resins, and dialysis remove it (p1271). Current practice: IV bicarbonate has no role in acute treatment, and patiromer or sodium zirconium cyclosilicate is preferred over sodium polystyrene sulfonate (Harrison 22e, p. 361).",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-12"
@@ -13278,7 +13278,7 @@
     "id": "ch106-study-recall-11",
     "chapter": "106",
     "front": "Which important TMP/SMX interactions should be recognized?",
-    "back": "Warfarin, with increased INR, and sulfonylureas, with increased hypoglycemia risk. (p1709)",
+    "back": "Warfarin, with increased INR (close INR monitoring; in most cases the warfarin dose is cut by at least 50% for the whole course, p1711), and sulfonylureas, with increased hypoglycemia risk. (p1709) Current practice (not the book): avoid the warfarin combination when possible, and expect hyperkalemia with ACE inhibitors, ARBs or ARNIs when creatinine clearance is reduced (AGS Beers Criteria, 2023).",
     "questionIds": [],
     "recallKeys": [
       "106s:recall-11"
