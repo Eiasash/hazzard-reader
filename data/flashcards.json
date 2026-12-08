@@ -16921,8 +16921,8 @@
   {
     "id": "ch23-study-1",
     "chapter": "23",
-    "front": "How much ethanol is in the US standard drink used in this chapter?",
-    "back": "14 g of pure alcohol. A large glass or mixed drink may represent more than one standard drink (p317).",
+    "front": "How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?",
+    "back": "14 g (~18 mL) of pure ethanol (355 mL beer, 148 mL wine, or 44 mL distilled spirits). Prior older-adult limits (≤3/day, ≤7/week) shifted to ≤2/day men and ≤1/day women, and current guidance advises consuming less alcohol without fixed daily targets while abstaining with interacting drugs, medical contraindications, or AUD recovery (p317).",
     "questionIds": [],
     "recallKeys": [
       "23s:1"
@@ -16934,8 +16934,8 @@
   {
     "id": "ch23-study-2",
     "chapter": "23",
-    "front": "Why can diagnostic criteria underestimate substance problems in later life?",
-    "back": "Retirement and reduced social roles can obscure consequences, and sensitivity may increase instead of typical escalating tolerance (p318, p322).",
+    "front": "Why do DSM-5 SUD criteria often underestimate substance problems in older adults?",
+    "back": "Age-related sensitivity produces lowered rather than increased tolerance, retirement and reduced social roles mask functional consequences, cognitive impairment or aging misattribution obscures links to use, withdrawal can be subtle/protracted, and many older adults are diagnostic orphans meeting only 1 criterion (p318, p322).",
     "questionIds": [],
     "recallKeys": [
       "23s:2"
@@ -16947,8 +16947,8 @@
   {
     "id": "ch23-study-3",
     "chapter": "23",
-    "front": "What forms of unintentional prescription misuse should be sought?",
-    "back": "Accidentally taking more than intended, mixing up medications (not knowing what a drug is prescribed for or combining prescriptions, OTC (over-the-counter) drugs and dietary supplements), borrowing or stockpiling medications, and harms from overprescription or potentially inappropriate prescribing (p319, p321).",
+    "front": "What forms of unintentional prescription misuse occur in older adults?",
+    "back": "Accidentally taking more than intended, mixing up medications (not knowing indications or combining prescriptions, OTC drugs, and dietary supplements), borrowing or stockpiling medications, and harm from overprescription, misdiagnosis, or potentially inappropriate prescribing (p319, p321).",
     "questionIds": [],
     "recallKeys": [
       "23s:3"
@@ -16960,8 +16960,8 @@
   {
     "id": "ch23-study-4",
     "chapter": "23",
-    "front": "In an alert older adult taking venlafaxine, mirtazapine, quetiapine and scheduled clonazepam, which medication is the top priority to taper or stop?",
-    "back": "Scheduled clonazepam (a long-acting benzodiazepine; the exam's answer, the book does not rank the drugs). Reassess its indication, cumulative sedative and fall risks, and potential physical dependence when planning gradual dose reduction (p318–321, p324; see also Ch. 11, p169).",
+    "front": "In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?",
+    "back": "Scheduled clonazepam (a long-acting benzodiazepine on the Beers avoid list for all older adults regardless of cognition, and part of a ≥3 CNS-active drug combination). Taper gradually (e.g., 5%–10% every 2–4 weeks, ≤25% every 2 weeks per ASAM 2025) rather than stopping abruptly, recognizing that physical dependence does not equal SUD (p318–321, p324; Ch 11 p169).",
     "questionIds": [],
     "recallKeys": [
       "23s:4"
@@ -16973,8 +16973,8 @@
   {
     "id": "ch23-study-5",
     "chapter": "23",
-    "front": "How can alcohol and a benzodiazepine together affect an older patient?",
-    "back": "The combination further increases injury and cognitive impairment risks compared with considering either exposure alone (p321).",
+    "front": "How do age-related body composition changes and concurrent alcohol plus benzodiazepines raise harm?",
+    "back": "Decreased total body water produces higher blood alcohol levels while increased body fat prolongs fat-soluble benzodiazepines; combining alcohol and benzodiazepines further magnifies injury and cognitive impairment risks (p320–321).",
     "questionIds": [],
     "recallKeys": [
       "23s:5"
@@ -16986,8 +16986,8 @@
   {
     "id": "ch23-study-6",
     "chapter": "23",
-    "front": "Which alcohol screens can be used in older adults?",
-    "back": "AUDIT or AUDIT-C, MAST-G and CARET. Consider comorbid illness and drug interactions as well as quantity consumed (p322–323).",
+    "front": "Which alcohol screens are suited to older adults, and what are their key cutoffs?",
+    "back": "AUDIT (≥8 conventional AUD; ≥5 older-adult unhealthy drinking) or AUDIT-C (≥3 in Hazzard; ≥4 men / ≥3 women clinically), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET (adds comorbidities, interacting medications, and risky behaviors) (p322–323).",
     "questionIds": [],
     "recallKeys": [
       "23s:6"
@@ -16999,8 +16999,8 @@
   {
     "id": "ch23-study-7",
     "chapter": "23",
-    "front": "What follows a positive substance screen?",
-    "back": "Clarify use pattern, consequences, co-occurring conditions, supports, severity and need for further treatment (p323).",
+    "front": "What clinical steps follow a positive substance use screen?",
+    "back": "Evaluate DSM-5 SUD criteria, use circumstances (when, with whom, why), medical/psychiatric comorbidities, full medication reconciliation, self-treated symptoms (pain, insomnia, anxiety, depression, loneliness), social supports, functional status, and a physical exam with cognitive and fall-risk assessments (p323).",
     "questionIds": [],
     "recallKeys": [
       "23s:7"
@@ -17012,8 +17012,8 @@
   {
     "id": "ch23-study-8",
     "chapter": "23",
-    "front": "How does a brief intervention engage a person who is ambivalent about change?",
-    "back": "Discuss personally relevant harms, elicit the person's goals and use motivational techniques to agree on a feasible next step (p323–324).",
+    "front": "How do brief interventions and CBT adapt to older adults?",
+    "back": "Brief interventions (15 min advice to four 1-h sessions) use nonjudgmental motivational interviewing to link harms to health/independence and address barriers like 'one last pleasure' or low self-efficacy; CBT is adapted via note-taking, slower pace, and summarizing/repeating (p323–324).",
     "questionIds": [],
     "recallKeys": [
       "23s:8"
@@ -17025,8 +17025,8 @@
   {
     "id": "ch23-study-9",
     "chapter": "23",
-    "front": "Which withdrawal syndromes warrant particular attention to the care setting?",
-    "back": "Alcohol and benzodiazepine withdrawal require inpatient or closely monitored specialty care because of higher complication risks (p324).",
+    "front": "Which acute withdrawal syndromes require inpatient or closely monitored specialty care in older adults?",
+    "back": "Alcohol withdrawal and benzodiazepine withdrawal, because older adults carry heightened risks of severe complications (including seizures and delirium tremens) (p324).",
     "questionIds": [],
     "recallKeys": [
       "23s:9"
@@ -17038,8 +17038,8 @@
   {
     "id": "ch23-study-10",
     "chapter": "23",
-    "front": "Which AUD medicine can precipitate opioid withdrawal?",
-    "back": "Naltrexone, an opioid antagonist. Check both prescribed analgesics and other opioid exposure first (p324–325).",
+    "front": "Which AUD medication precipitates opioid withdrawal, and what opioid-free interval is required?",
+    "back": "Naltrexone (an opioid receptor antagonist). Check all prescribed and illicit opioids first; patients must be opioid-free for at least 7–10 days (up to 14 days from methadone or buprenorphine), and it is avoided in acute hepatitis, liver failure, or decompensated cirrhosis (p324–325).",
     "questionIds": [],
     "recallKeys": [
       "23s:10"
@@ -17051,8 +17051,8 @@
   {
     "id": "ch23-study-11",
     "chapter": "23",
-    "front": "What two routes for naltrexone are described?",
-    "back": "Daily oral dosing or a gluteal intramuscular injection each month (p324–325).",
+    "front": "What two formulations of naltrexone are used, and why is naltrexone often first-line for AUD in older adults?",
+    "back": "Daily oral dosing (50–100 mg/day; FDA standard 50 mg/day) or 380 mg deep gluteal IM injection monthly. It is the only AUD drug tested in short-term older-adult RCTs, is generally well tolerated, is safe with HIV medications, and (orally) can be started while still drinking (p324–325).",
     "questionIds": [],
     "recallKeys": [
       "23s:11"
@@ -17064,8 +17064,8 @@
   {
     "id": "ch23-study-12",
     "chapter": "23",
-    "front": "Which organ function guides acamprosate dosing?",
-    "back": "Renal function: 666 mg three times daily, reduced to 333 mg three times daily at a creatinine clearance of 30–50 mL/min and avoided below 30 mL/min in Table 23-4 (the current label contraindicates 30 mL/min or less). The medicine supports maintenance after abstinence, and three-times-daily dosing may challenge adherence (p324–325).",
+    "front": "Which organ function guides acamprosate dosing, and what are the exact renal cutoffs?",
+    "back": "Renal function (CrCl): 666 mg TID if CrCl >50 mL/min; reduce to 333 mg TID if CrCl >30–50 mL/min; contraindicated if CrCl ≤30 mL/min per FDA label (Hazzard Table prints 30–50 and avoid <30 mL/min). Safe in liver disease and with opioids; TID dosing challenges adherence (p324–325).",
     "questionIds": [],
     "recallKeys": [
       "23s:12"
@@ -17077,8 +17077,8 @@
   {
     "id": "ch23-study-13",
     "chapter": "23",
-    "front": "Why does the chapter generally discourage disulfiram in older adults?",
-    "back": "An alcohol–disulfiram reaction can be dangerous, particularly given older adults' comorbid illness (p324–325).",
+    "front": "Why is disulfiram generally discouraged in older adults?",
+    "back": "The acetaldehyde-mediated disulfiram–alcohol reaction (flushing, tachycardia, chest pain, hypotension/hypertension, nausea) can be dangerous in older adults with cardiovascular or hepatic comorbidities; it requires ≥12 h abstinence and must never be given covertly or during intoxication (p324–325).",
     "questionIds": [],
     "recallKeys": [
       "23s:13"
@@ -17090,8 +17090,8 @@
   {
     "id": "ch23-study-14",
     "chapter": "23",
-    "front": "How do methadone, buprenorphine and naltrexone differ mechanistically?",
-    "back": "Methadone is a full opioid agonist, buprenorphine a partial agonist and naltrexone an antagonist (p325–326).",
+    "front": "How do methadone, buprenorphine–naloxone, and naltrexone differ for OUD, and why may buprenorphine be safer in older adults?",
+    "back": "Methadone is a full agonist (QTc prolongation, CYP450 interactions, overdose risk), buprenorphine is a partial agonist (co-formulated 4:1 with naloxone to deter injection), and naltrexone is a full antagonist. Buprenorphine is often safer in older adults due to its partial-agonist ceiling on respiratory depression, lower arrhythmia risk, and no renal/dialysis dose adjustment (avoid combination in severe hepatic impairment) (p325–326).",
     "questionIds": [],
     "recallKeys": [
       "23s:14"
@@ -17103,8 +17103,8 @@
   {
     "id": "ch23-study-15",
     "chapter": "23",
-    "front": "Why arrange follow-up after an apparently successful brief intervention?",
-    "back": "Use and related harms can recur. Reassess goals, progress, medications and need for additional psychosocial or specialty support (p321, p324, p326).",
+    "front": "Who should receive take-home intranasal naloxone, and why is ongoing follow-up essential after any SUD intervention?",
+    "back": "Provide intranasal naloxone (also available OTC since 2023) and caregiver education for opioid doses ≥50 MME/day, concurrent benzodiazepines, COPD, OSA, or other SUD/mental health disorders. Ongoing nonjudgmental follow-up is essential because return to use is common in chronic SUDs and prompts re-engagement rather than discharge (p326).",
     "questionIds": [],
     "recallKeys": [
       "23s:15"
@@ -18249,7 +18249,7 @@
     "id": "ch35-study-1",
     "chapter": "35",
     "front": "Who should be offered an opportunity to raise a sexual concern?",
-    "back": "Older women regardless of age, partner status, orientation or illness. Invite discussion privately and allow the person to set priorities (p503–504, p516–517).",
+    "back": "All older women regardless of age, partner status, sexual orientation, cognitive status, or illness. Invite discussion privately, normalize the topic, and allow the patient to set priorities (p503–504, p516–517).",
     "questionIds": [],
     "recallKeys": [
       "35s:1"
@@ -18261,8 +18261,8 @@
   {
     "id": "ch35-study-2",
     "chapter": "35",
-    "front": "What distinguishes a sexual difficulty from a diagnosable female sexual interest and arousal disorder?",
-    "back": "The chapter's criteria require at least 3 of 6 symptoms persisting for a minimum of approximately 6 months with clinically significant personal distress and assessment of competing causes (p519).",
+    "front": "What distinguishes a sexual difficulty from a diagnosable female sexual interest/arousal disorder?",
+    "back": "DSM-5 criteria require at least 3 of 6 specified manifestations persisting for a minimum of approximately 6 months, causing clinically significant personal distress (not partner dissatisfaction alone), and not better explained by another mental disorder, severe relationship distress, medication/substance, or medical condition (p519).",
     "questionIds": [],
     "recallKeys": [
       "35s:2"
@@ -18274,8 +18274,8 @@
   {
     "id": "ch35-study-3",
     "chapter": "35",
-    "front": "How do acquired and lifelong symptoms differ?",
-    "back": "Acquired symptoms follow a period of relatively normal function; lifelong symptoms have been present since sexual activity began (p519).",
+    "front": "How do acquired and lifelong sexual symptoms differ?",
+    "back": "Acquired symptoms begin after a period of relatively normal sexual function, whereas lifelong symptoms have been present since the individual first became sexually active (p519).",
     "questionIds": [],
     "recallKeys": [
       "35s:3"
@@ -18287,8 +18287,8 @@
   {
     "id": "ch35-study-4",
     "chapter": "35",
-    "front": "What distinguishes generalized from situational symptoms?",
-    "back": "Generalized symptoms occur across circumstances; situational symptoms are limited to particular stimulation, partners or settings (p519).",
+    "front": "What distinguishes generalized from situational symptoms, and which DSM-5 disorder omits this specifier?",
+    "back": "Generalized symptoms occur across all types of stimulation, situations, and partners, whereas situational symptoms occur only in specific contexts. Genito-pelvic pain/penetration disorder uses only lifelong/acquired and severity specifiers—not generalized/situational (p519–520).",
     "questionIds": [],
     "recallKeys": [
       "35s:4"
@@ -18300,8 +18300,8 @@
   {
     "id": "ch35-study-5",
     "chapter": "35",
-    "front": "Which genital and urinary symptoms can accompany menopausal tissue change?",
-    "back": "Dryness, burning, painful penetration or bleeding with intercourse can coexist with dysuria, urgency and recurrent urinary infections (p513).",
+    "front": "Which genital and urinary symptoms can accompany genitourinary syndrome of menopause (GSM)?",
+    "back": "Genital: vulvovaginal dryness, irritation, burning, tenderness, itching, dyspareunia, postcoital bleeding, decreased arousal/libido, and orgasm difficulty. Urinary: dysuria, frequency, urgency, recurrent urinary tract infections (UTIs), and exacerbated incontinence (p513).",
     "questionIds": [],
     "recallKeys": [
       "35s:5"
@@ -18313,8 +18313,8 @@
   {
     "id": "ch35-study-6",
     "chapter": "35",
-    "front": "Which tissue changes help explain these symptoms?",
-    "back": "Lubrication and vaginal blood flow decline, the pH rises and epithelial glycogen and lactobacilli decrease (p513).",
+    "front": "Which physiologic and tissue changes explain GSM symptoms after menopause?",
+    "back": "Estrogen depletion reduces vaginal lubrication and blood flow, lowers epithelial glycogen and lactobacilli, and raises vaginal pH (promoting bacterial vaginitis), alongside mucosal thinning, loss of vaginal folds, narrowing/shortening of the vaginal barrel, fragility/fissures, and labial thinning (p513).",
     "questionIds": [],
     "recallKeys": [
       "35s:6"
@@ -18326,8 +18326,8 @@
   {
     "id": "ch35-study-7",
     "chapter": "35",
-    "front": "What other explanations should be considered for persistent genital symptoms?",
-    "back": "Irritant dermatitis, infection, other vulvar skin disease and dysplasia or cancer are among the alternatives (p513).",
+    "front": "What alternative diagnoses must be ruled out before attributing persistent genital symptoms or postcoital bleeding to GSM?",
+    "back": "Examine to exclude contact irritant dermatitis, vulvar dermatoses (e.g., lichen sclerosus, lichen planus), infections, and urogenital dysplasia or malignancy (p513, p521).",
     "questionIds": [],
     "recallKeys": [
       "35s:7"
@@ -18339,8 +18339,8 @@
   {
     "id": "ch35-study-8",
     "chapter": "35",
-    "front": "What are the four steps of PLISSIT?",
-    "back": "Permission, limited information, specific suggestions and intensive therapy or referral as needed (p518).",
+    "front": "What are the four steps of PLISSIT, and what does Ex-PLISSIT add?",
+    "back": "Permission (legitimize concerns), Limited Information (normative/condition-specific education), Specific Suggestions (tailored practical steps), and Intensive Therapy (specialist referral). Ex-PLISSIT embeds permission-giving at every stage of interaction (p518).",
     "questionIds": [],
     "recallKeys": [
       "35s:8"
@@ -18352,8 +18352,8 @@
   {
     "id": "ch35-study-9",
     "chapter": "35",
-    "front": "What can a cotton-swab examination contribute to the assessment of pain?",
-    "back": "It helps map the location and intensity of vulvar tenderness, although its diagnostic specificity is uncertain (p521).",
+    "front": "What can a vulvar cotton-swab examination and hand mirror contribute to evaluating sexual pain?",
+    "back": "A cotton-swab test maps and quantifies localized vulvar tenderness (although its diagnostic specificity is questioned), while a hand mirror or diagram educates the patient on genital anatomy, physical findings, and penetration depth (p521–522).",
     "questionIds": [],
     "recallKeys": [
       "35s:9"
@@ -18365,8 +18365,8 @@
   {
     "id": "ch35-study-10",
     "chapter": "35",
-    "front": "Which measures can help selected patients with painful penetration?",
-    "back": "Lubrication, moisturizers, treatment of the cause, pelvic therapy and graded dilation suited to the patient's goals (p522–523).",
+    "front": "Which nonhormonal and prescription options treat GSM-related painful penetration, and what are the breast-cancer cautions?",
+    "back": "Nonhormonal first-line: lubricants at intercourse, routine moisturizers (2–3x/week), pelvic physical therapy, and graded vaginal dilators. Prescription: low-dose vaginal estrogen, intravaginal prasterone (6.5 mg daily), or oral ospemifene (60 mg daily). After breast cancer, start nonhormonal; ospemifene is contraindicated in estrogen-dependent neoplasia and not used after breast cancer (boxed warning: endometrial cancer, stroke, DVT), and prasterone is unstudied after breast cancer (p522–523).",
     "questionIds": [],
     "recallKeys": [
       "35s:10"
@@ -18378,8 +18378,8 @@
   {
     "id": "ch35-study-11",
     "chapter": "35",
-    "front": "What should be discussed when choosing a lubricant to use with a condom?",
-    "back": "Water or silicone products reduce friction; oil-based products can reduce condom effectiveness (p509).",
+    "front": "What should be discussed when choosing a lubricant or condom for a postmenopausal woman?",
+    "back": "Use water- or silicone-based lubricants with latex condoms (oil-based lubricants degrade latex; water-based dries quickly and may raise friction unless reapplied; silicone is incompatible with silicone toys). Avoid spermicide-coated condoms (unnecessary postmenopause, shorter shelf-life, UTI risk); female condoms do not require a full erection (p509, p522).",
     "questionIds": [],
     "recallKeys": [
       "35s:11"
@@ -18391,8 +18391,8 @@
   {
     "id": "ch35-study-12",
     "chapter": "35",
-    "front": "How might treating vulvovaginal symptoms improve desire?",
-    "back": "Reducing pain may improve interest or arousal by making activity comfortable again (p523).",
+    "front": "How can treating vulvovaginal atrophy improve sexual desire, and how does local prasterone differ from systemic DHEA?",
+    "back": "Although hormone products are not approved for interest/arousal disorder, relieving VVA-related dyspareunia can secondarily restore desire and arousal by making sex comfortable. Intravaginal prasterone treats VVA dyspareunia locally, whereas systematic reviews show no efficacy for systemic DHEA in interest/arousal disorder (p523).",
     "questionIds": [],
     "recallKeys": [
       "35s:12"
@@ -18404,8 +18404,8 @@
   {
     "id": "ch35-study-13",
     "chapter": "35",
-    "front": "What cautions does the chapter attach to testosterone?",
-    "back": "Use in women is off-label, some androgenic effects can be irreversible, and safety in older women is uncertain (p513, p523).",
+    "front": "What cautions apply to testosterone therapy for low sexual desire in older women?",
+    "back": "Testosterone is off-label in women (only evidence-based indication is postmenopausal HSDD at physiologic premenopausal-range doses; serum testosterone does not diagnose HSDD), carries rare risk of irreversible virilization (deepened voice, facial hair), and lacks established long-term safety in older women (p513, p523).",
     "questionIds": [],
     "recallKeys": [
       "35s:13"
@@ -18417,8 +18417,8 @@
   {
     "id": "ch35-study-14",
     "chapter": "35",
-    "front": "How can management of orgasm difficulty vary with its pattern?",
-    "back": "Clarify lifelong versus acquired and generalized versus situational difficulty; sexual-skills training and attention to relationship strain may help (p519, p523).",
+    "front": "How should orgasmic difficulty be evaluated and managed in older women?",
+    "back": "Classify lifelong vs acquired and generalized vs situational (acquired situational is most common, often with low desire or relationship strain). Offer sensitive masturbation/sexual-skills training (noting women >=75 often have less prior experience), clitoral/vulvar anatomy education, psychotherapy, and screening for concurrent arousal and sleep disorders (p519, p523).",
     "questionIds": [],
     "recallKeys": [
       "35s:14"
@@ -18430,8 +18430,8 @@
   {
     "id": "ch35-study-15",
     "chapter": "35",
-    "front": "Why ask about trauma or coercion even in a long-standing relationship?",
-    "back": "Exposure and violence can affect both present safety and sexual function; ask sensitively and privately (p509–510).",
+    "front": "Why and how should clinicians screen older women for intimate partner violence, trauma, or elder sexual abuse?",
+    "back": "Lifetime IPV affects 20%–26% of older women and sexual trauma increases dyspareunia, vaginismus, and anorgasmia; lack of a partner, cognitive impairment, and institutionalization raise later-life abuse risk. Screen privately, normalize the topic, state local mandatory-reporting limits, and ask concrete questions on threats, injury, forced sex, and interference with assistive devices or basic care (p509–510).",
     "questionIds": [],
     "recallKeys": [
       "35s:15"
@@ -18911,8 +18911,8 @@
   {
     "id": "ch71-study-1",
     "chapter": "71",
-    "front": "When should serious-illness conversations begin?",
-    "back": "Start while the patient can express preferences and revisit them as health and priorities evolve (p1089–1090).",
+    "front": "When should serious-illness conversations begin, and how big is the desire-versus-delivery gap?",
+    "back": "Begin early while the patient can still participate and revisit iteratively as health evolves—not only during a crisis. Across studies, 61%–91% of older adults want to discuss end-of-life care, yet only 2%–29% of frail older adults have done so (p1089–1090).",
     "questionIds": [],
     "recallKeys": [
       "71s:1"
@@ -18924,8 +18924,8 @@
   {
     "id": "ch71-study-2",
     "chapter": "71",
-    "front": "What belongs in preparation for the meeting?",
-    "back": "Review the medical issues, arrange a quiet and private setting, allow time and invite the supporters the patient wants (p1090).",
+    "front": "What belongs in Step 1 (Prepare) for outpatient versus inpatient goals-of-care meetings?",
+    "back": "Outpatient: reserve protected (ideally longer) clinic time, invite patient-chosen family/caregivers, and clarify options and prognosis beforehand. Inpatient: arrange a private room, invite chosen supporters and interdisciplinary staff (consulting physicians, nurses, chaplains), and hold a brief provider premeeting to align agenda and prognosis (p1090).",
     "questionIds": [],
     "recallKeys": [
       "71s:2"
@@ -18937,8 +18937,8 @@
   {
     "id": "ch71-study-3",
     "chapter": "71",
-    "front": "What should precede a detailed explanation of prognosis?",
-    "back": "Ask what the patient already understands and how much more they wish to know (p1090–1091, p1093–1094).",
+    "front": "Which two separate preference questions must be clarified in Step 2 before giving detailed medical or prognostic information?",
+    "back": "After eliciting baseline illness understanding, clarify separately: (1) how much information the patient wants (and whether directly or via someone else), and (2) how involved they want to be in medical decision-making (independent, shared, or clinician-guided) (p1090–1091).",
     "questionIds": [],
     "recallKeys": [
       "71s:3"
@@ -18950,8 +18950,8 @@
   {
     "id": "ch71-study-4",
     "chapter": "71",
-    "front": "What does Ask-Tell-Ask accomplish?",
-    "back": "Establish current understanding, give a small amount of clear information, then ask what the patient understood or wants clarified (p1090–1091).",
+    "front": "What are the three steps of ASK-TELL-ASK, and what misprint appears in Hazzard's text?",
+    "back": "First ASK = elicit baseline understanding; TELL = give straightforward, jargon-free information in short chunks; second ASK = check comprehension (e.g., teach-back) and repeat as needed. Hazzard p. 1091 misprints this check as the 'second TELL' (p1090–1091).",
     "questionIds": [],
     "recallKeys": [
       "71s:4"
@@ -18963,8 +18963,8 @@
   {
     "id": "ch71-study-5",
     "chapter": "71",
-    "front": "Which questions reveal a person's priorities before a treatment decision?",
-    "back": "Ask what they hope for, what they fear and what degree of function or quality of life matters (p1091).",
+    "front": "Which three domains should clinicians explore to uncover a patient's hopes and values before recommending treatment?",
+    "back": "(1) Psychosocial burden (hardest part of illness for patient and family), (2) what gives life meaning (priorities, enjoyment, quantity vs quality of life, and what quality of life means to them), and (3) hopes and concerns about the future and getting very sick (p1091).",
     "questionIds": [],
     "recallKeys": [
       "71s:5"
@@ -18976,8 +18976,8 @@
   {
     "id": "ch71-study-6",
     "chapter": "71",
-    "front": "How can the clinician respond to strong emotion?",
-    "back": "Use NURSE: name the emotion, show understanding and respect, offer support and explore its source (p1091).",
+    "front": "What does the NURSE mnemonic stand for, and what nonverbal behaviors accompany it?",
+    "back": "Name the emotion, Understand (legitimize), Respect (praise strengths/caregiving), Support (nonabandonment), and Explore (invite elaboration)—paired with eye contact, open body posture, leaning in, and appropriate light touch (p1091).",
     "questionIds": [],
     "recallKeys": [
       "71s:6"
@@ -18989,8 +18989,8 @@
   {
     "id": "ch71-study-7",
     "chapter": "71",
-    "front": "What makes a recommendation patient-centered?",
-    "back": "With permission, explain how the option serves the patient's expressed goals and check their response (p1091–1092).",
+    "front": "How should a clinician deliver a goal-concordant recommendation in Step 5?",
+    "back": "Offer only options consistent with the patient's expressed goals (no need to list goal-discordant options), restate and confirm primary goals, ask permission to offer a recommendation, explain clearly without jargon, check understanding, and allow multiple visits for major transitions like hospice or nursing home placement (p1091–1092).",
     "questionIds": [],
     "recallKeys": [
       "71s:7"
@@ -19002,8 +19002,8 @@
   {
     "id": "ch71-study-8",
     "chapter": "71",
-    "front": "How can hearing impairment be accommodated?",
-    "back": "Face the patient, reduce background noise, speak slowly and clearly and use available hearing aids or amplification (p1092).",
+    "front": "How should you adapt communication for hearing loss in older adults, and why must you avoid shouting?",
+    "back": "Speak slightly louder, slightly slower, and clearly; sit directly facing with lips at face level for lip-reading; minimize computer use; keep the room quiet (doors closed, TV/music off); use pocket-talkers and hearing aids. Avoid shouting because it raises voice pitch and makes speech harder to understand (p1092).",
     "questionIds": [],
     "recallKeys": [
       "71s:8"
@@ -19015,8 +19015,8 @@
   {
     "id": "ch71-study-9",
     "chapter": "71",
-    "front": "What helps someone with memory impairment follow a discussion?",
-    "back": "Present one idea at a time, use short sentences, repeat important points and check understanding (p1092).",
+    "front": "How does age-related working-memory decline affect medical discussions, and how should you adapt?",
+    "back": "Working memory is needed to process complex sentences with multiple embedded clauses. Break information into short, standalone sentences (one idea per sentence) and confirm comprehension repeatedly with ASK-TELL-ASK (p1092).",
     "questionIds": [],
     "recallKeys": [
       "71s:9"
@@ -19028,8 +19028,8 @@
   {
     "id": "ch71-study-10",
     "chapter": "71",
-    "front": "What is substituted judgment?",
-    "back": "The surrogate uses the patient's own prior preferences and values to infer what that person would choose (p1093).",
+    "front": "What is the three-step hierarchy for surrogate decision-making when a patient lacks capacity?",
+    "back": "(1) Review background and any advance directive (honoring applicable directives in most situations); (2) apply substituted judgment (inferring what the patient would choose if able to speak, bringing their voice in to ease surrogate burden); (3) apply the best-interest standard when no reasonable basis exists to infer wishes (p1093).",
     "questionIds": [],
     "recallKeys": [
       "71s:10"
@@ -19041,8 +19041,8 @@
   {
     "id": "ch71-study-11",
     "chapter": "71",
-    "front": "When is a best-interests decision appropriate?",
-    "back": "When prior wishes and values provide no reasonable basis for inferring the patient's choice (p1093).",
+    "front": "When is the best-interest standard used, and how should you handle a caregiver who talks over a capable patient?",
+    "back": "Use best interests only when prior wishes/values give no reasonable basis for substituted judgment, weighing harms, suffering, benefits, and impairments within the patient's values/culture (consult ethics/administration if conflict persists). When a caregiver talks over a capable patient, keep eye contact with the patient, allow extra time, avoid third-person talk, and continually redirect back to the patient (p1093).",
     "questionIds": [],
     "recallKeys": [
       "71s:11"
@@ -19054,8 +19054,8 @@
   {
     "id": "ch71-study-12",
     "chapter": "71",
-    "front": "How should an uncertain prognosis be expressed?",
-    "back": "State the uncertainty, give a range when useful and explain that group averages cannot predict one person's exact course (p1093–1094).",
+    "front": "How should clinicians communicate an uncertain prognosis in a multimorbid older adult?",
+    "back": "Acknowledge upfront that 100% accuracy is impossible (weather analogy), use NURSE for frustration, give time ranges (days–weeks, weeks–months, months–years) framed around similar patient populations and best/worst/most likely scenarios, ask open-ended quality-of-life questions, and refocus on present actions (p1090, p1093–1094).",
     "questionIds": [],
     "recallKeys": [
       "71s:12"
@@ -19067,8 +19067,8 @@
   {
     "id": "ch71-study-13",
     "chapter": "71",
-    "front": "What outcomes should be discussed when a family asks about a feeding tube in advanced dementia?",
-    "back": "Careful hand feeding yields similar or sometimes better survival, aspiration pneumonia, function, and comfort outcomes, while tube feeding appears to carry higher risks of hospitalization, emergency department visits, agitation, restraints, and pressure ulcers (p1094).",
+    "front": "What evidence should guide discussions about feeding tubes versus careful hand feeding in advanced dementia?",
+    "back": "Careful hand feeding yields similar or better survival, aspiration pneumonia, function, and comfort, while tube feeding carries higher risks of hospitalization, emergency department visits, agitation, restraints, and pressure ulcers (Cochrane 2021). AGS Choosing Wisely recommends oral assisted feeding; start early, explore hopes/worries, and note Israel's Dying Patient Law + 2016 MoH panel distinction (p1094–1095).",
     "questionIds": [],
     "recallKeys": [
       "71s:13"
@@ -19080,8 +19080,8 @@
   {
     "id": "ch71-study-14",
     "chapter": "71",
-    "front": "What does SPIKES provide during disclosure of bad news?",
-    "back": "A sequence for setup, perception, invitation, knowledge, empathize and summarize and strategize (p1094–1095).",
+    "front": "What are the six steps of SPIKES for delivering difficult news, and how long should you pause after giving the news?",
+    "back": "Setup (private seated space, collateral info, emotional self-check), Perception (ASK-TELL-ASK), Invitation (information preference), Knowledge (plain language followed by a 10–15 second silent pause), Empathize (NURSE + 'I wish' statements, resist fixing), and Summarize and Strategize (plan, nonabandonment, teach-back) (p1094–1095).",
     "questionIds": [],
     "recallKeys": [
       "71s:14"
@@ -19093,8 +19093,8 @@
   {
     "id": "ch71-study-15",
     "chapter": "71",
-    "front": "What should the patient leave the meeting knowing?",
-    "back": "The agreed goals, next steps, who will follow up, and that care and support will continue (p1092, p1095).",
+    "front": "What belongs in closing a serious-illness conversation (Step 6) and in end-of-life discussions beyond resuscitation?",
+    "back": "Close by summarizing agreed decisions, inviting questions, setting follow-up, reaffirming nonabandonment, thanking the patient, and framing planning as ongoing. Beyond CPR and ICU status, explore desire for hospitalization, what matters most near death, and preferred place of death—revisiting over time with surrogates present so nuances are understood (p1092, p1095).",
     "questionIds": [],
     "recallKeys": [
       "71s:15"
@@ -19496,8 +19496,8 @@
   {
     "id": "ch18-study-1",
     "chapter": "18",
-    "front": "What changes hands in a transition of care?",
-    "back": "Responsibility and information move between clinicians, teams or settings; loss of continuity can expose the patient to avoidable risk (p249–252).",
+    "front": "What defines transitional care, and what changes hands during a care transition?",
+    "back": "Transitional care is a set of actions ensuring coordination and continuity as patients move between locations or levels of care within the same location; clinical responsibility and care-plan information transfer across interdisciplinary teams, creating high safety risk if continuity breaks (p249).",
     "questionIds": [],
     "recallKeys": [
       "18s:1"
@@ -19509,8 +19509,8 @@
   {
     "id": "ch18-study-2",
     "chapter": "18",
-    "front": "How frequent were medication errors or discrepancies after hospitalization in the chapter's estimate?",
-    "back": "They affected 30% to 50% of patients in the posthospital period (p250).",
+    "front": "How frequent are posthospital medication discrepancies, uncommunicated pending labs, and postdischarge adverse events?",
+    "back": "Medication errors or discrepancies affect 30%–50% of patients; ~1/3 discharge with uncommunicated pending lab tests (≥10% actionable); and ~1 in 5 (19%) adult medical patients experience an adverse event within 3 weeks of discharge (>50% of avoidable events stem from poor provider communication) (p250).",
     "questionIds": [],
     "recallKeys": [
       "18s:2"
@@ -19522,8 +19522,8 @@
   {
     "id": "ch18-study-3",
     "chapter": "18",
-    "front": "What determines whether a postacute setting can meet the patient's needs?",
-    "back": "The clinical tasks, functional and social needs, equipment, staffing and services actually available there (p251–253).",
+    "front": "How can poorly matched post-acute placement raise rehospitalization risk in both directions?",
+    "back": "An under-resourced setting (insufficient staffing, nursing skill, or equipment) risks clinical deterioration or family loss of confidence and return to hospital; an overly intensive setting occupies scarce beds and triggers rapid step-down transfer with the added hazards of another handoff (p251).",
     "questionIds": [],
     "recallKeys": [
       "18s:3"
@@ -19535,8 +19535,8 @@
   {
     "id": "ch18-study-4",
     "chapter": "18",
-    "front": "Why might a late medication change cause a problem even after a summary was sent?",
-    "back": "The receiving facility may have an earlier order or lack the pharmacy resources to obtain the new drug promptly (p256).",
+    "front": "Why are last-minute discharge order changes especially hazardous when transferring to a skilled nursing facility?",
+    "back": "Skilled nursing facilities often lack on-site pharmacies and central supply services and may already hold conflicting versions of the summary; unavoidable late changes must be phoned to the receiving facility before transport to prevent long delays in drugs or equipment (p256).",
     "questionIds": [],
     "recallKeys": [
       "18s:4"
@@ -19548,8 +19548,8 @@
   {
     "id": "ch18-study-5",
     "chapter": "18",
-    "front": "Which subjects should the patient or caregiver be prepared to handle after discharge?",
-    "back": "Medicines, follow-up, signs that the condition is worsening and how to reach the responsible clinician (p256).",
+    "front": "Which four domains must patient and caregiver empowerment cover before and after discharge?",
+    "back": "(1) Medication management, (2) scheduled follow-up care and active participation, (3) signs of a worsening condition (red flags) and how to act, and (4) whom to contact with questions and how to reach them—reinforced across repeated contacts (p256).",
     "questionIds": [],
     "recallKeys": [
       "18s:5"
@@ -19561,8 +19561,8 @@
   {
     "id": "ch18-study-6",
     "chapter": "18",
-    "front": "How can understanding of a new care task be checked?",
-    "back": "Ask the patient or caregiver to demonstrate it and check again during early follow-up (p256).",
+    "front": "What distinguishes high-quality discharge education from less-optimal typical care?",
+    "back": "High-quality care delivers tailored, simple, consistent, goal-directed teaching over time (in-hospital and posthospital) with full caregiver engagement and observed task performance, rather than handing out an overwhelming paper binder on discharge day or making brief generic satisfaction calls (p256).",
     "questionIds": [],
     "recallKeys": [
       "18s:6"
@@ -19574,8 +19574,8 @@
   {
     "id": "ch18-study-7",
     "chapter": "18",
-    "front": "What information may be lost when a pending test is listed without a follow-up plan?",
-    "back": "Who will review the result and what action or communication is required after discharge (p250, p256–257).",
+    "front": "What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?",
+    "back": "Specify the exact pending test or rationale for holding/changing each drug, start/stop dates and last dose given, who is responsible for reviewing results or reassessing held therapy, and a reliable contact mechanism for clarification (p250).",
     "questionIds": [],
     "recallKeys": [
       "18s:7"
@@ -19587,8 +19587,8 @@
   {
     "id": "ch18-study-8",
     "chapter": "18",
-    "front": "Which sources can help establish actual medication use?",
-    "back": "Ask the patient or caregiver and compare prior records, prescribers' instructions and dispensing information, including nonprescription products (p257).",
+    "front": "Which three sources and commonly missed product types belong in a preadmission medication history?",
+    "back": "Sources: (1) patient/caregiver interview, (2) past medical records, and (3) other treating providers plus community pharmacy dispensing records. Commonly missed products: nonoral medications (eye drops, suppositories, patches, inhalers, creams) and over-the-counter drugs, herbals, vitamins, and supplements (p257).",
     "questionIds": [],
     "recallKeys": [
       "18s:8"
@@ -19600,8 +19600,8 @@
   {
     "id": "ch18-study-9",
     "chapter": "18",
-    "front": "What follows comparison of the old and new regimens?",
-    "back": "Resolve unintended differences, explain intended changes and communicate the final plan to the patient and receiving professionals (p257).",
+    "front": "What are the five steps of formal medication reconciliation?",
+    "back": "(1) Develop a list of current medications (medication history), (2) develop a list of medications to be prescribed, (3) compare the two lists, (4) make clinical decisions based on the comparison, and (5) communicate the new list to the patient, caregivers, and next provider/team while documenting changes (p257).",
     "questionIds": [],
     "recallKeys": [
       "18s:9"
@@ -19613,8 +19613,8 @@
   {
     "id": "ch18-study-10",
     "chapter": "18",
-    "front": "What do the CTI and TCM models have in common?",
-    "back": "Home follow-up and coaching in self-management, including medications, worsening symptoms and follow-up contacts (p258).",
+    "front": "What do Coleman's CTI and Naylor's TCM share, and how do their delivery clinicians differ?",
+    "back": "Both combine hospital preparation with postdischarge home visits and self-management coaching (medications, follow-up, red flags, contacts), cutting rehospitalizations by ~1/3. Hazzard p. 258 describes both as using nurse practitioners; in primary trials, TCM uses advanced practice nurses for clinical care while CTI uses a transition coach (nurse, social worker, or community health worker) (p258).",
     "questionIds": [],
     "recallKeys": [
       "18s:10"
@@ -19626,8 +19626,8 @@
   {
     "id": "ch18-study-11",
     "chapter": "18",
-    "front": "How long did effects on rehospitalization last in the home-visit studies?",
-    "back": "Up to 180 days, despite active contacts lasting only weeks; the chapter describes about one-third fewer rehospitalizations (p258).",
+    "front": "How long did rehospitalization reductions persist in CTI and TCM, and what limits their reach?",
+    "back": "Reductions of about one-third lasted up to 180 days (and 52 weeks in TCM) despite only a few weeks of active contact—likely from durable self-management skills—but both models are limited to patients who accept in-home visits and live within geographic reach (p258).",
     "questionIds": [],
     "recallKeys": [
       "18s:11"
@@ -19639,8 +19639,8 @@
   {
     "id": "ch18-study-12",
     "chapter": "18",
-    "front": "What distinguishes C-TraC from a home-visit intervention?",
-    "back": "A nurse case manager coordinates in-hospital contact, postdischarge calls and communication across care teams (p258).",
+    "front": "How does C-TraC differ from home-visit transitional care models, and whom does it reach?",
+    "back": "Coordinated-Transitional Care (C-TraC) is a low-cost telephone-based model in which a nurse case manager conducts protocol-driven in-hospital visits, intensive posthospital phone calls, and cross-team integration—reaching remote, home-visit-refusing, and cognitively impaired patients (using spaced retrieval), with preliminary ~1/3 fewer 30-day rehospitalizations (p258).",
     "questionIds": [],
     "recallKeys": [
       "18s:12"
@@ -19652,8 +19652,8 @@
   {
     "id": "ch18-study-13",
     "chapter": "18",
-    "front": "What result and population limit extrapolation from Project RED?",
-    "back": "Emergency visits fell, rehospitalization did not fall significantly, and the average participant was 50 years old (p258–259).",
+    "front": "What outcomes and study population limit extrapolating Project RED to frail older adults?",
+    "back": "Project RED's randomized trial reduced 30-day emergency room visits (and combined hospital utilization) without a significant standalone reduction in rehospitalizations, had limited posthospital support, and enrolled a much younger cohort (mean age 50 years) (p258).",
     "questionIds": [],
     "recallKeys": [
       "18s:13"
@@ -19665,8 +19665,8 @@
   {
     "id": "ch18-study-14",
     "chapter": "18",
-    "front": "What is the purpose of INTERACT in a nursing home?",
-    "back": "To recognize, assess and communicate changes in condition and support appropriate management or transfer (p259).",
+    "front": "What are the four tools of INTERACT, and what does randomized trial evidence show about implementation?",
+    "back": "INTERACT includes (1) an SBAR nurse–physician communication tool, (2) an early warning tool for condition change, (3) a hospital transfer review tool, and (4) a standardized patient transfer form. While engaged sites with embedded on-site nurse practitioners achieved a 30% drop in all-cause hospitalizations, a randomized trial (Kane et al., JAMA Intern Med 2017) showed toolkit training alone did not reduce hospitalizations (p259).",
     "questionIds": [],
     "recallKeys": [
       "18s:14"
@@ -19678,8 +19678,8 @@
   {
     "id": "ch18-study-15",
     "chapter": "18",
-    "front": "What additional information belongs in a transfer involving dementia?",
-    "back": "Baseline cognition, behavior and function, caregiver and support needs, goals of care and the possible harms of a change in setting (p253, p257, p259–260).",
+    "front": "What must be addressed during transitions for patients with dementia or nearing the end of life?",
+    "back": "Communicate baseline cognition, behavioral triggers, and effective calming strategies; preserve consistent caregivers and familiar cues; include persons with mild-to-moderate dementia in placement decisions; support caregivers facing guilt/bereavement; use spaced retrieval; and pursue early advance care planning, which may reduce the likelihood of burdensome late-life transitions (>80% transition in the last 6 months of life) (p253).",
     "questionIds": [],
     "recallKeys": [
       "18s:15"
