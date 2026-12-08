@@ -39,7 +39,7 @@ Tested: [December 2021 Q91](?chapter=bank&q=mcq-ad9a121e09ed2474df94ccb9)
 
 <span data-exam-ids="mcq-e53fe32921107e7f9d4490f5" data-reader-metadata="exam"></span>Ask about chronic symptoms and exposure, then check spirometry (post-bronchodilator per standard guidelines, though pre-bronchodilator values with serial spirometry over time are a reasonable approach in older adults where necessary). Aging reduces elastic recoil and the diameter of small airways. FEV₁ (forced expiratory volume in 1 second) can therefore fall more than FVC (forced vital capacity), lowering the ratio even in healthy older adults. A fixed threshold of 0.70 can label a result abnormal when it is above the age-adjusted lower limit of normal. The chapter uses the fifth percentile, a z-score near −1.64, to illustrate the distinction. Review the clinical context and quality of the maneuver before attaching a COPD diagnosis (p1236–1237, 1242–1244).
 
-**The diagnostic threshold decides how many older people are labelled obstructed.** GOLD uses a fixed post-bronchodilator FEV₁/FVC below **0.70**; the American Thoracic Society and European Respiratory Society (ATS/ERS) use the lower limit of normal (LLN, the **5th** percentile of healthy never-smokers); the Global Lung Initiative (GLI) uses an FEV₁/FVC Z-score below **−1.64**, with reference equations up to age **95**. In older adults GOLD labels **37.7%** obstructed, ATS/ERS **19.2%** and GLI **15.4%**, and the extra, age-normal cases found by the fixed ratio are not associated with respiratory symptoms, exercise intolerance, impaired mobility, COPD hospitalization or mortality. Conversely, a lower FVC from kyphosis or scoliosis, obesity or respiratory muscle weakness raises the ratio and can mask COPD (<a href="?chapter=81#p1236">p1236</a>, <a href="?chapter=81#p1243">pp1243</a>–<a href="?chapter=81#p1244">1244</a>). GOLD grades severity in four steps: GOLD 1 **80%** predicted or more, GOLD 2 **50% to 79%**, GOLD 3 **30% to 49%** and GOLD 4 **below 30%**; the book’s Table 81-5 prints only three bands (severe below 50%), although the chapter itself uses very severe obstruction, FEV₁ below 30% predicted, on <a href="?chapter=81#p1262">p1262</a> (Harrison 22e, Table 303-1).
+**The diagnostic threshold decides how many older people are labeled obstructed.** GOLD uses a fixed post-bronchodilator FEV₁/FVC below **0.70**; the American Thoracic Society and European Respiratory Society (ATS/ERS) use the lower limit of normal (LLN, the **5th** percentile of healthy never-smokers); the Global Lung Initiative (GLI) uses an FEV₁/FVC Z-score below **−1.64**, with reference equations up to age **95**. In older adults GOLD labels **37.7%** obstructed, ATS/ERS **19.2%** and GLI **15.4%**, and the extra, age-normal cases found by the fixed ratio are not associated with respiratory symptoms, exercise intolerance, impaired mobility, COPD hospitalization or mortality. Conversely, a lower FVC from kyphosis or scoliosis, obesity or respiratory muscle weakness raises the ratio and can mask COPD (<a href="?chapter=81#p1236">p1236</a>, <a href="?chapter=81#p1243">pp1243</a>–<a href="?chapter=81#p1244">1244</a>). GOLD grades severity in four steps: GOLD 1 **80%** predicted or more, GOLD 2 **50% to 79%**, GOLD 3 **30% to 49%** and GOLD 4 **below 30%**; the book’s Table 81-5 prints only three bands (severe below 50%), although the chapter itself uses very severe obstruction, FEV₁ below 30% predicted, on <a href="?chapter=81#p1262">p1262</a> (Harrison 22e, Table 303-1).
 
 **Spirometry alone does not describe the disease.** The comprehensive assessment adds symptom tools (Medical Research Council [MRC] dyspnea score, COPD Assessment Test, Clinical COPD Questionnaire), exercise tolerance (6-minute walk), oxygenation, exacerbation history, comorbidities, blood eosinophils and alpha-1-antitrypsin level and phenotype, lung volumes and diffusing capacity, and computed tomography when needed (Table 81-4, <a href="?chapter=81#p1243">p1243</a>). Static lung volumes show hyperinflation and air trapping, an echocardiogram estimates pulmonary artery systolic pressure, pulse oximetry detects hypoxemia at rest, asleep or with exercise, and arterial blood gases detect hypercapnia (Table 81-6, <a href="?chapter=81#p1245">p1245</a>). The BODE index (body mass index, airflow obstruction as FEV₁ percent predicted, MRC dyspnea and 6-minute walk distance as exercise capacity) informs impact and prognosis better than FEV₁ alone (<a href="?chapter=81#p1245">pp1245</a>–<a href="?chapter=81#p1247">1247</a>).
 > Current practice (not the book): GOLD 2027 assigns initial treatment with the ABE tool. Group E has had one or more moderate or severe exacerbations in the previous year; otherwise group A has a modified MRC dyspnea score of 0–1 and a COPD Assessment Test score below 10, and group B a modified MRC score of 2 or more or a COPD Assessment Test score of 10 or more. The book’s group D belongs to the earlier ABCD scheme — GOLD 2027 report, Figure 2.14, 2026.
@@ -248,7 +248,7 @@ Two-thirds of people with chronic-bronchitis symptoms and half of those with phy
 <details data-recall-key="81s:recall-5"><summary>Answer</summary>
 
 Hazzard reports benefit from ICS plus LABA when blood eosinophils are <strong>at least 300 cells/mL</strong> alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are <strong>below 100 cells/mL</strong> or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are <strong>below 300 cells/mL</strong>, particularly <strong>below 100 cells/mL</strong> (pp1253–1254). *[sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.]*
-> Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. <a data-flashcard-source href="https://goldcopd.org/wp-content/uploads/2025/11/GOLD-Pocket-Guide-2026-v1.1-20Nov2025_WMV.pdf#page=32">GOLD Figure 3.10</a>.
+> Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. <a data-flashcard-source href="https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=82">GOLD 2027 report, Figure 3.10</a>.
 
 </details>
 
@@ -288,7 +288,7 @@ Haemophilus influenzae, Moraxella catarrhalis, and Streptococcus pneumoniae (p12
 
 <details data-recall-key="81s:recall-11"><summary>Answer</summary>
 
-Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day improves survival (p1256).
+Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day (at least 16 hours a day in Table 81-11) improves survival (p1256).
 
 > Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. [REDOX randomized trial, 2024](https://pubmed.ncbi.nlm.nih.gov/39254466/).
 
@@ -320,9 +320,7 @@ Average life expectancy from diagnosis is 14 years for COPD compared with 21 yea
 </details>
 
 ## Antibiotics in COPD exacerbations
-<a id="p1260"></a>
-
-Hazzard 8e, Table 81-13, p.1260 · [Read source](?chapter=81#p1260)
+<a href="?chapter=81#p1260">p1260</a>
 
 > | Exacerbation severity | Antibiotics |
 > |---|---|
@@ -337,9 +335,7 @@ Hazzard 8e, Table 81-13, p.1260 · [Read source](?chapter=81#p1260)
 [September 2024 Q68](?chapter=bank&q=mcq-5db8763148c6144657ed06fc)
 
 ## Palliative management of nausea and vomiting
-<a id="p1263"></a>
-
-Hazzard 8e, Table 81-14, p.1263 · [Read source](?chapter=81#p1263)
+<a href="?chapter=81#p1263">p1263</a>
 
 > | SYMPTOM | PREVALENCE | THERAPIES | NOTES |
 > |---|---|---|---|
@@ -388,7 +384,7 @@ Past-exam questions linked to this chapter (14):
 <li>In a COPD exacerbation, aim oxygen at <strong>88%–92%</strong>; a respiratory rate of <strong>25</strong> or more, more work of breathing or fatigue despite outpatient treatment means emergency care or admission. Cardiovascular events stay raised for up to <strong>1 year</strong> after an admission for an exacerbation. <span class="hams-cite">(Ham's p. 607)</span></li>
 <li>Home oxygen helps only COPD patients who desaturate at rest and only with at least <strong>15 hours</strong> a day. Oxygen for isolated night-time desaturation does not change <strong>3-year</strong> survival, progression or admissions; for desaturation only on exertion it may improve activity and quality of life but not survival. Oxygen started in hospital is reassessed within <strong>90 days</strong>, and every home oxygen or ventilation plan every <strong>6–12 months</strong>, as a life-sustaining treatment. <span class="hams-cite">(Ham's p. 611)</span></li>
 <li>Portable oxygen: cylinders give up to <strong>6 L/min</strong> but are heavy and run out fast above <strong>3 L/min</strong>; liquid systems are light but costly; portable concentrators are light but battery-limited, and a dial setting of 1 need not mean 1 L/min. <span class="hams-cite">(Ham's p. 612)</span></li>
-<li>Home high-flow oxygen reduces admissions and improves quality of life in bronchiectasis and in hypoxic COPD. Nocturnal non-invasive ventilation for chronic hypercapnic failure (PaCO2 of <strong>55 mm Hg</strong> or more) lowers mortality and improves quality of life in obesity hypoventilation, neuromuscular disease and COPD. <span class="hams-cite">(Ham's p. 612)</span></li>
-<li>Smoking cessation: stopping abruptly works better than cutting down, yet <strong>6-month</strong> abstinence is only <strong>22%</strong>, and even multimodal programmes succeed in about one in four. Offer nicotine replacement, varenicline or bupropion to all who try, with behavioural support; vaping is not recommended because of acute lung injury reports. <span class="hams-cite">(Ham's p. 612)</span></li>
+<li>Differs from Hazzard p. 1257: Ham's says nocturnal non-invasive ventilation for chronic hypercapnic failure (PaCO2 of <strong>55 mm Hg</strong> or more) lowers mortality and improves quality of life in obesity hypoventilation, neuromuscular disease and COPD; Hazzard considers chronic nocturnal NIV from a daytime PaCO2 of <strong>50 mm Hg</strong> or more. Home high-flow oxygen reduces admissions and improves quality of life in bronchiectasis and in hypoxic COPD. <span class="hams-cite">(Ham's p. 612)</span></li>
+<li>Smoking cessation: stopping abruptly works better than cutting down, yet <strong>6-month</strong> abstinence is only <strong>22%</strong>, and even multimodal programs succeed in about one in four. Offer nicotine replacement, varenicline or bupropion to all who try, with behavioral support; vaping is not recommended because of acute lung injury reports. <span class="hams-cite">(Ham's p. 612)</span></li>
 </ul>
 </div>

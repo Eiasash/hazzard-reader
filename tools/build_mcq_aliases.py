@@ -95,7 +95,7 @@ def build():
             q = next(iter(versions.values()))[0]
             unmatched[old_id] = {'sourceIndex': q['sourceIndex'], 'source': q['t'],
                                  'reason': 'Ambiguous identity' if targets else 'No exact content or recorded sitting/question match in current catalog'}
-    (data / 'id-aliases.json').write_text(json.dumps(aliases, indent=2) + '\n', encoding='utf-8')
+    (data / 'id-aliases.json').write_text(json.dumps(aliases, indent=2) + '\n', encoding='utf-8', newline='\n')
     return aliases, evidence, unmatched
 
 

@@ -248,6 +248,8 @@ As both increasing age and ADT place men at higher risk of osteoporosis, bisphos
 
 Denosumab is a monoclonal antibody directed against the RANK ligand to prevent pathologic fracture and osteopenia/osteoporosis. Denosumab was shown to be noninferior to zoledronic acid with respect to preventing skeletal-related events in men with mCRPC. Denosumab can be administered as a subcutaneous injection and used safely in patients with renal insufficiency.
 
+> Current practice (not the book): denosumab can cause severe, sometimes fatal hypocalcemia, most often with creatinine clearance below 30 mL/min or dialysis; correct hypocalcemia before starting, supplement calcium and vitamin D, and monitor calcium, especially in the first weeks — Xgeva prescribing information, 2026.
+
 *[sic — Harrison 22e, p3307, gives severe hypocalcemia with denosumab in chronic kidney disease with an eGFR below 30 mL/min, particularly on hemodialysis]*
 
 > Current practice (not the book): denosumab is not safe in advanced kidney disease: with a creatinine clearance (eGFR) below 30 mL/min or on dialysis it can cause severe, sometimes fatal hypocalcemia (boxed warning for Prolia since 2024); correct hypocalcemia first, give calcium and vitamin D, and monitor calcium, especially in the first weeks. In the comparison with zoledronic acid it also delayed the first skeletal-related event longer (median 20.7 vs 17.1 months), with similar survival — Xgeva and Prolia US prescribing information, 2026; Fizazi 2011.

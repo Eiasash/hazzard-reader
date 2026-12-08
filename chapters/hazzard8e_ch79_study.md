@@ -256,7 +256,7 @@ Past-exam questions linked to this chapter (6):
 <ul>
 <li>Of people aged <strong>60</strong> or more with hypertension, <strong>75%</strong> are aware, <strong>71%</strong> treated and only <strong>36%</strong> controlled. Hypertension explains the roughly <strong>50%</strong> higher stroke risk of Black Americans. <span class="hams-cite">(Ham's p. 523)</span></li>
 <li>Trials of the 1990s cut stroke and cardiovascular disease by <strong>30%–40%</strong> at <strong>60–80</strong>. In HYVET (age <strong>80</strong> or more), treatment cut stroke death by <strong>39%</strong>, cardiovascular death by <strong>23%</strong>, heart failure by <strong>64%</strong> and death from any cause by <strong>21%</strong>, though its participants were fit for their age. <span class="hams-cite">(Ham's p. 523)</span></li>
-<li>With age, renin falls (so ACE inhibitors and ARBs work less well) and aldosterone falls (so hyperkalaemia is commoner, especially with lower kidney function); stiff arteries widen the pulse pressure, which predicts heart disease better than either systolic or diastolic pressure. <span class="hams-cite">(Ham's p. 525)</span></li>
+<li>With age, renin falls (so ACE inhibitors and ARBs work less well) and aldosterone falls (so hyperkalemia is commoner, especially with lower kidney function); stiff arteries widen the pulse pressure, which predicts heart disease better than either systolic or diastolic pressure. <span class="hams-cite">(Ham's p. 525)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Measurement and special situations</strong></p>
 <ul>

@@ -551,50 +551,50 @@ Many thanks to Christine Swanson, Kenneth Lyles, and Eric Orwoll for their contr
 
 - American Geriatrics Society Workgroup on Vitamin D Supplementation for Older Adults. Recommendations abstracted from the American Geriatrics Society consensus statement on vitamin D for the prevention of falls and their consequences. _J Am Geriatr Soc._ 2014;62:147–152.
 
-- Berends AMA, Buitenwerf E, de Krijger RR, et al. Incidence of pheochromocytoma and sympathetic paraganglioma in the Netherlands: a nationwide study and systematic review. _Eur J Intern Med_ . 2018;51:68–73.
+- Berends AMA, Buitenwerf E, de Krijger RR, et al. Incidence of pheochromocytoma and sympathetic paraganglioma in the Netherlands: a nationwide study and systematic review. _Eur J Intern Med_. 2018;51:68–73.
 
 - Bhasin S, Brito JP, Cunningham GR, et al. Testosterone therapy in men with hypogonadism: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab._ 2018;103:1715–1744.
 
-- Bilezikian JP. Primary hyperparathyroidism. _J Clin Endocrinol Metab_ . 2018;103:3993–4004.
+- Bilezikian JP. Primary hyperparathyroidism. _J Clin Endocrinol Metab_. 2018;103:3993–4004.
 
-- Bilezikian JP, Brandi ML, Eastell R, et al. Guidelines for the management of asymptomatic primary hyperparathyroidism: summary statement from the Fourth International Workshop. _J Clin Endocrinol Metab_ . 2014;99:3561–3569.
+- Bilezikian JP, Brandi ML, Eastell R, et al. Guidelines for the management of asymptomatic primary hyperparathyroidism: summary statement from the Fourth International Workshop. _J Clin Endocrinol Metab_. 2014;99:3561–3569.
 
-- Bornstein SR, Allolio B, Arlt W, et al. Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_ . 2016;101:364–389.
+- Bornstein SR, Allolio B, Arlt W, et al. Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_. 2016;101:364–389.
 
-- Bovio S, Cataldi A, Reimondo G, et al. Prevalence of adrenal incidentaloma in a contemporary computerized tomography series. _J Endocrinol Invest_ . 2006;29:298–302.
+- Bovio S, Cataldi A, Reimondo G, et al. Prevalence of adrenal incidentaloma in a contemporary computerized tomography series. _J Endocrinol Invest_. 2006;29:298–302.
 
-- Cowan LE, Hodak SP, Verbalis JG. Age-associated abnormalities of water homeostasis. _Endocrinol Metab Clin North Am_ . 2013;42:349–370.
+- Cowan LE, Hodak SP, Verbalis JG. Age-associated abnormalities of water homeostasis. _Endocrinol Metab Clin North Am_. 2013;42:349–370.
 
-- Fassnacht M, Arlt W, Bancos I, et al. Management of adrenal incidentalomas: European Society of Endocrinology Clinical Practice Guideline in collaboration with the European Network for the Study of Adrenal Tumors. _Eur J Endocrinol_ . 2016;175:G1–G34.
+- Fassnacht M, Arlt W, Bancos I, et al. Management of adrenal incidentalomas: European Society of Endocrinology Clinical Practice Guideline in collaboration with the European Network for the Study of Adrenal Tumors. _Eur J Endocrinol_. 2016;175:G1–G34.
 
-- Freda PU, Beckers AM, Katznelson L, et al. Pituitary incidentaloma: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_ . 2011;96:894–904.
+- Freda PU, Beckers AM, Katznelson L, et al. Pituitary incidentaloma: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_. 2011;96:894–904.
 
-- Funder JW, Carey RM, Mantero F, et al. The management of primary aldosteronism: case detection, diagnosis, and treatment: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_ . 2016;101(5):1889–1916.
+- Funder JW, Carey RM, Mantero F, et al. The management of primary aldosteronism: case detection, diagnosis, and treatment: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_. 2016;101(5):1889–1916.
 
-- Gallagher JC. Vitamin D and aging. _Endocrinol Metab Clin North Am_ . 2013;42:319–332.
+- Gallagher JC. Vitamin D and aging. _Endocrinol Metab Clin North Am_. 2013;42:319–332.
 
-- Grossmann M, Matsumoto AM. A perspective on middle-aged and older men with functional hypogonadism: focus on holistic management. _J Clin Endocrinol Metab_ . 2017;102:1067–1075.
+- Grossmann M, Matsumoto AM. A perspective on middle-aged and older men with functional hypogonadism: focus on holistic management. _J Clin Endocrinol Metab_. 2017;102:1067–1075.
 
-- Imran SA, Yip CE, Papneja N, et al. Analysis and natural history of pituitary incidentalomas. _Eur J Endocrinol_ . 2016;175:1–9.
+- Imran SA, Yip CE, Papneja N, et al. Analysis and natural history of pituitary incidentalomas. _Eur J Endocrinol_. 2016;175:1–9.
 
-- Isidori AM, Arnaldi G, Boscaro M, et al. Towards the tailoring of glucocorticoid replacement in adrenal insufficiency: the Italian Society of Endocrinology Expert Opinion. _J Endocrinol Invest_ . 2020;43: 683–696.
+- Isidori AM, Arnaldi G, Boscaro M, et al. Towards the tailoring of glucocorticoid replacement in adrenal insufficiency: the Italian Society of Endocrinology Expert Opinion. _J Endocrinol Invest_. 2020;43: 683–696.
 
 - Leese GP. The epidemiology of hyperprolactinaemia over 20 years in the Tayside region of Scotland: the Prolactin Epidemiology, Audit and Research Study (PROLEARS). _Clin Endocrinol_ (Oxf). 2017;86:60–67.
 
-- Lenders JW, Duh QY, Eisenhofer G, et al. Pheochromocytoma and paraganglioma: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_ . 2014;99:1915–1942.
+- Lenders JW, Duh QY, Eisenhofer G, et al. Pheochromocytoma and paraganglioma: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_. 2014;99:1915–1942.
 
-- Maas M, Nassiri N, Bhanvadia S, Carmichael JD, Duddalwar V, Daneshmand S. Discrepancies in the recommended management of adrenal incidentalomas by various guidelines. _J Urol_ . 2021;205:52–59.
+- Maas M, Nassiri N, Bhanvadia S, Carmichael JD, Duddalwar V, Daneshmand S. Discrepancies in the recommended management of adrenal incidentalomas by various guidelines. _J Urol_. 2021;205:52–59.
 
 - Matsumoto AM. Testosterone replacement in men with age-related low testosterone: what did we learn from The Testosterone Trials. _Curr Opin Endocr Metab Res._ 2019;6:34–41.
 
-- Melmed S, Casanueva FF, Hoffman AR, et al. Diagnosis and treatment of hyperprolactinemia: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_ . 2011;96:273–288.
+- Melmed S, Casanueva FF, Hoffman AR, et al. Diagnosis and treatment of hyperprolactinemia: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_. 2011;96:273–288.
 
-- Mulatero P, Burrello J, Williams TA, Monticone S. Primary aldosteronism in the elderly. _J Clin Endocrinol Metab_ . 2020;105(7):dgaa206.
+- Mulatero P, Burrello J, Williams TA, Monticone S. Primary aldosteronism in the elderly. _J Clin Endocrinol Metab_. 2020;105(7):dgaa206.
 
-- Samson SL, Hamrahian AH, Ezzat S; AACE Neuroendocrine and Pituitary Scientific Committee; American College of Endocrinology (ACE). American Association of Clinical Endocrinologists, American College of Endocrinology Disease State Clinical Review: Clinical relevance of macroprolactin in the absence or presence of true hyperprolactinemia. _Endocr Pract_ . 2015;21:1427–1435.
+- Samson SL, Hamrahian AH, Ezzat S; AACE Neuroendocrine and Pituitary Scientific Committee; American College of Endocrinology (ACE). American Association of Clinical Endocrinologists, American College of Endocrinology Disease State Clinical Review: Clinical relevance of macroprolactin in the absence or presence of true hyperprolactinemia. _Endocr Pract_. 2015;21:1427–1435.
 
-- Singer FR. The evaluation and treatment of Paget’s disease of bone. _Best Prac Res Clin Rheumatol_ . 2020;101506.
+- Singer FR. The evaluation and treatment of Paget’s disease of bone. _Best Prac Res Clin Rheumatol_. 2020;101506.
 
-- Singer FR, Bone HG 3rd, Hosking DJ, et al. Paget’s disease of bone: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_ . 2014;99:4408–4422.
+- Singer FR, Bone HG 3rd, Hosking DJ, et al. Paget’s disease of bone: an Endocrine Society clinical practice guideline. _J Clin Endocrinol Metab_. 2014;99:4408–4422.
 
-- West CD, Brown H, Simons EL, Carter DB, Kumagai LF, Englert E Jr. Adrenocortical function and cortisol metabolism in old age. _J Clin Endocrinol Metab_ . 1961;21:1197–1207.
+- West CD, Brown H, Simons EL, Carter DB, Kumagai LF, Englert E Jr. Adrenocortical function and cortisol metabolism in old age. _J Clin Endocrinol Metab_. 1961;21:1197–1207.

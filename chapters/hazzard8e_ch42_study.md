@@ -26,7 +26,7 @@ Unintentional weight loss is defined as losing more than about 4.5 kg (**10 lb**
 
 Weakness is defined as handgrip strength in the **lowest 20%**, stratified by sex and body mass index (<a href="?chapter=42#p620">p620</a>).
 
-Slowness is defined as a **15-ft** (4.6-m) walk time in the **slowest 20%**, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
+Slowness is defined as a **4.6-m** (15-ft) walk time in the **slowest 20%**, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
 
 Low activity is defined as weekly energy expenditure in the **lowest 20%**, corresponding to **less than 383 kcal per week in men** and **less than 270 kcal per week in women** (<a href="?chapter=42#p620">p620</a>).
 
@@ -121,7 +121,7 @@ Declining mobility and cognition together identify a group at particularly high 
 
 Functional assessment adds information that a diagnosis list misses. A patient who has recovered from pneumonia on paper may still need help transferring because reserve across systems was limited before admission. Reduced reserve increases susceptibility to disability, hospital care and death even without a new acute illness. The consensus described in the chapter supported screening from age 70. The authors emphasize the limited intervention evidence available at the time and distinguish observational associations with activity or diet from proof that an established syndrome can be reversed (<a href="?chapter=42#p616">p616</a>–<a href="?chapter=42#p619">619</a>, <a href="?chapter=42#p626">626</a>).
 
-> **Current practice: Exercise prescription for frailty.** Offer a multicomponent physical activity programme that includes progressive resistance exercise to older adults with physical frailty. Adapt balance, gait and strength work to functional ability and fall risk. [International Conference of Frailty and Sarcopenia Research (ICFSR) clinical practice guideline, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6800406/).
+> **Current practice: Exercise prescription for frailty.** Offer a multicomponent physical activity program that includes progressive resistance exercise to older adults with physical frailty. Adapt balance, gait and strength work to functional ability and fall risk. [International Conference of Frailty and Sarcopenia Research (ICFSR) clinical practice guideline, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6800406/).
 
 Functional status predicts health care resource utilization, disability progression, and mortality **independent of disease status**; even minor declines in physical function are associated with substantial quality-of-life deterioration, track disease severity progression, and are **more accurate and predictive than traditional organ-specific measures**, supporting frailty as a state of susceptibility related to diseases that evolves independently (<a href="?chapter=42#p616">p616</a>). Because frailty incidence rises with age independent of chronic diseases yet also associates with inflammatory and chronic conditions—including cardiovascular, kidney, and rheumatologic diseases—there may be both **primary, aging-related frailty** and a phenotype **secondary to chronic disease** or jointly related to a shared etiology (<a href="?chapter=42#p619">p619</a>, <a href="?chapter=42#p620">p620</a>).
 
@@ -207,7 +207,7 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 
 - The book reports no strong evidence that frailty can be prevented and **no randomized controlled trial** showing it can be reversed; observational studies link a Mediterranean-style diet and physical activity to a lower risk of developing frailty (<a href="?chapter=42#p617">p617</a>).
 
-- Current practice (not the book): offer older adults with physical frailty a multicomponent physical activity programme that includes **progressive resistance exercise**; adapt balance, gait and strength work to functional ability and fall risk (ICFSR clinical practice guideline, 2019).
+- Current practice (not the book): offer older adults with physical frailty a multicomponent physical activity program that includes **progressive resistance exercise**; adapt balance, gait and strength work to functional ability and fall risk (ICFSR clinical practice guideline, 2019).
 - Current practice (not the book): the same ICFSR guideline also advises addressing polypharmacy and treatable causes of weight loss and fatigue, and considering protein and calorie supplementation when weight loss or undernutrition is diagnosed (conditional). It does **not** recommend presently available pharmacological treatment for frailty, nor vitamin D unless vitamin D deficiency is present (ICFSR clinical practice guideline, 2019).
 
 **Prognosis and special situations**
@@ -248,7 +248,7 @@ In liver transplantation, the Model for End-Stage Liver Disease (MELD) predicts 
 
 <details class="study-self-check" data-check-key="42s:recall-4"><summary>What distance is walked to test the &quot;slowness&quot; criterion, and what defines an abnormal result?</summary>
 
-Slowness is tested by timing a <strong>15-ft</strong> (4.6-m) walk, and an abnormal result is in the <strong>slowest 20%</strong>, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
+Slowness is tested by timing a <strong>4.6-m</strong> (15-ft) walk, and an abnormal result is in the <strong>slowest 20%</strong>, stratified by sex and height (<a href="?chapter=42#p620">p620</a>).
 
 </details>
 
@@ -322,7 +322,7 @@ A CD4 count <strong>below 350 cells/mm³</strong> (a marker of advanced HIV dise
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Resilience and transitions</strong></p>
 <ul>
 <li><strong>Intrinsic capacity</strong> = all of a person's physical and mental capacities (an indicator of healthy aging); <strong>resilience</strong> = the ability to resist functional decline and recover after an acute stressor. Proposed resilience tests: pre/post scores around elective surgery, stimulus-response (heart rate around exercise testing), and day-to-day variance in self-rated health. <span class="hams-cite">(Ham's p. 265)</span></li>
-<li>Up to a third of older adults make at least one frailty transition over <strong>4.4 years</strong>. Faster progression with older age, female sex, obesity, cardiovascular disease, osteoarthritis, smoking, <strong>vision impairment</strong>, ADL dependence, poor physical performance, <strong>polypharmacy</strong> and <strong>hyperuricemia</strong>; slower with moderate alcohol, living alone, higher education and being overweight. <span class="hams-cite">(Ham's p. 265)</span></li>
+<li>Differs from Hazzard p. 626: Ham's says up to a third of older adults make at least one frailty transition over <strong>4.4 years</strong>; Hazzard says nearly <strong>60%</strong> of people older than <strong>70</strong> have at least one transition between frailty states over <strong>4.5 years</strong>. Faster progression with older age, female sex, obesity, cardiovascular disease, osteoarthritis, smoking, <strong>vision impairment</strong>, ADL dependence, poor physical performance, <strong>polypharmacy</strong> and <strong>hyperuricemia</strong>; slower with moderate alcohol, living alone, higher education and being overweight. <span class="hams-cite">(Ham's p. 265)</span></li>
 <li>In another cohort <strong>57.6%</strong> made at least one transition over <strong>54 months</strong>: <strong>43.3%</strong> toward greater frailty vs <strong>23%</strong> toward less; frail-to-robust transitions were negligible, and longer time frail meant higher mortality. <span class="hams-cite">(Ham's p. 265)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interventions</strong></p>

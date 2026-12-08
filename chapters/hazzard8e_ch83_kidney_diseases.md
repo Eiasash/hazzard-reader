@@ -456,7 +456,7 @@ Since liberalizing access to dialysis and kidney transplantation, there has been
 
 ![Figure 83-2](hazzard8e_ch83_figure83-2.webp)
 
-> *FIGURE 83-2. Distribution of treatment modality among prevalent ESRD patients by age. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_ . National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases. Bethesda, MD, 2020.)*
+> *FIGURE 83-2. Distribution of treatment modality among prevalent ESRD patients by age. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases. Bethesda, MD, 2020.)*
 
 <a id="p1291"></a>**[p. 1291]**
 
@@ -490,7 +490,7 @@ Hemodialysis removes excess fluids and solutes from the blood in order to mainta
 
 ![Figure 83-3](hazzard8e_ch83_figure83-3.webp)
 
-> *FIGURE 83-3. Kidney disease quality of life (KDQOL) physical component summary (PCS) and mental component summary (MCS) scores by age categories across Dialysis Outcomes and Practice Patterns Study (DOPPS) regions versus US population norm. Cross-section of participants in DOPPS III (2005–2007; _n_ = 8161). Europe includes United Kingdom, France, Germany, Italy, Spain, Belgium, and Sweden; North America includes United States and Canada; ANZ represents Australia and New Zealand. (Adapted from Canaud B, Tong L, Tentori F, et al. Clinical practices and outcomes in elderly hemodialysis patients: results from the Dialysis Outcomes and Practice Patterns Study (DOPPS). _Clin J Am Soc Nephrol_ . 2011;6[7]:1651–1662.)*
+> *FIGURE 83-3. Kidney disease quality of life (KDQOL) physical component summary (PCS) and mental component summary (MCS) scores by age categories across Dialysis Outcomes and Practice Patterns Study (DOPPS) regions versus US population norm. Cross-section of participants in DOPPS III (2005–2007; _n_ = 8161). Europe includes United Kingdom, France, Germany, Italy, Spain, Belgium, and Sweden; North America includes United States and Canada; ANZ represents Australia and New Zealand. (Adapted from Canaud B, Tong L, Tentori F, et al. Clinical practices and outcomes in elderly hemodialysis patients: results from the Dialysis Outcomes and Practice Patterns Study (DOPPS). _Clin J Am Soc Nephrol_. 2011;6[7]:1651–1662.)*
 
 access requires minor surgery in the arm or leg. The AV fistula, which creates a connection between the native artery and the AV fistula vein, matures and thickens to handle the higher blood flow rates and permit the use of a needle for access after approximately 3 months. The use of an AV fistula has been associated with better access survival, fewer infections, fewer hospitalizations, and longer patient survival. The AV graft uses a synthetic bridge between the artery and the vein. The graft has been used in a broader population than the AV fistula but has the major limitations of shorter access survival as well as more infections and hospitalizations. For patients who have been referred late or who have acute kidney failure, hemodialysis is performed using a dialysis catheter. This is typically a large-bore catheter placed in a major vessel such as the superior vena cava. In the outpatient setting, these catheters are usually tunneled under the skin and treated with sterile precautions by the dialysis unit when accessing the catheters for blood. They have been associated with high rates of bacteremia, catheter malfunction, venous stenosis, and increased costs. Despite the increased rate of complications with grafts and catheters, the older adult should participate in shared decision-making to select an access as the delayed maturation of a fistula may prove unsatisfactory to someone with a limited life expectancy. By far, in-center hemodialysis remains the predominant form of dialysis in the United States. While most patients maintain a certain quality of life on hemodialysis, the drawbacks include pain, fatigue, depression, loss of freedom, dietary and fluid restrictions, and concern about burden to caregivers.
 
@@ -520,7 +520,7 @@ One of the options for older patients with ESKD would be to have a trial of hemo
 
 ![Figure 83-4](hazzard8e_ch83_figure83-4.webp)
 
-> *FIGURE 83-4. Yearly distribution of living donor transplantation, deceased donor transplantation, death, and removal from the waitlist after initial waitlisting for those greater than 75 years of age, 2009 to 2013. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_ . National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases, Bethesda, MD, 2020.)*
+> *FIGURE 83-4. Yearly distribution of living donor transplantation, deceased donor transplantation, death, and removal from the waitlist after initial waitlisting for those greater than 75 years of age, 2009 to 2013. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases, Bethesda, MD, 2020.)*
 
 > *[sic — Note: the text on p. 1293 states “fewer than 40%” receive a living or deceased kidney transplant in the subsequent 5 years, whereas Figure 83-4 plots living plus deceased donor transplants reaching approximately 47%–48% at 5 years.]*
 
@@ -588,7 +588,7 @@ There have been increasingly successful attempts to develop and test predictive 
 
 ![Figure 83-5](hazzard8e_ch83_figure83-5.webp)
 
-> *FIGURE 83-5. Change in functional status after initiation of dialysis. (Reproduced with permission from Kurella Tamura M, Covinsky KE, et al. Functional status of elderly adults before and after initiation of dialysis. _N Engl J Med_ . 2009;361[16]:1539–1547.)*
+> *FIGURE 83-5. Change in functional status after initiation of dialysis. (Reproduced with permission from Kurella Tamura M, Covinsky KE, et al. Functional status of elderly adults before and after initiation of dialysis. _N Engl J Med_. 2009;361[16]:1539–1547.)*
 
 ### Withdrawal From Dialysis
 
@@ -608,23 +608,23 @@ Providers of older adults face many challenging chronic conditions and CKD can b
 
 ## Further Reading
 
-- Burns RB, Waikar SS, Wachterman MW, Kanjee Z. Management options for an older adult with advanced chronic kidney disease and dementia: grand rounds discussion from Beth Israel Deaconess Medical Center. _Ann Intern Med_ . 2020;173(3):217–225.
+- Burns RB, Waikar SS, Wachterman MW, Kanjee Z. Management options for an older adult with advanced chronic kidney disease and dementia: grand rounds discussion from Beth Israel Deaconess Medical Center. _Ann Intern Med_. 2020;173(3):217–225.
 
-- Chertow GM, Pergola PE, Farag YMK, et al. Vadadustat in patients with anemia and non-dialysis-dependent CKD. _N Engl J Med_ . 2021;384(17):1589–1600.
+- Chertow GM, Pergola PE, Farag YMK, et al. Vadadustat in patients with anemia and non-dialysis-dependent CKD. _N Engl J Med_. 2021;384(17):1589–1600.
 
-- Cooper BA, Branley P, Bulfone L, et al. A randomized, controlled trial of early versus late initiation of dialysis. _N Engl J Med_ . 2010;363(7):609–619.
+- Cooper BA, Branley P, Bulfone L, et al. A randomized, controlled trial of early versus late initiation of dialysis. _N Engl J Med_. 2010;363(7):609–619.
 
-- Cooper CJ, Murphy TP, Cutlip DE, et al. Stenting and medical therapy for atherosclerotic renal-artery stenosis. _N Engl J Med_ . 2014;370(1):13–22.
+- Cooper CJ, Murphy TP, Cutlip DE, et al. Stenting and medical therapy for atherosclerotic renal-artery stenosis. _N Engl J Med_. 2014;370(1):13–22.
 
-- Hill NR, Fatoba ST, Oke JL, et al. Global prevalence of chronic kidney disease—a systematic review and meta-analysis. _PLoS One_ . 2016;11(7):e0158765.
+- Hill NR, Fatoba ST, Oke JL, et al. Global prevalence of chronic kidney disease—a systematic review and meta-analysis. _PLoS One_. 2016;11(7):e0158765.
 
-- Kurella Tamura M, Covinsky KE, Chertow GM, Yaffe K, Landefeld CS, McCulloch CE. Functional status of elderly adults before and after initiation of dialysis. _N Engl J Med_ . 2009;361(16):1539–1547.
+- Kurella Tamura M, Covinsky KE, Chertow GM, Yaffe K, Landefeld CS, McCulloch CE. Functional status of elderly adults before and after initiation of dialysis. _N Engl J Med_. 2009;361(16):1539–1547.
 
-- Navaneethan SD, Zoungas S, Caramori ML, et al. Diabetes management in chronic kidney disease: synopsis of the 2020 KDIGO Clinical Practice Guideline. _Ann Intern Med_ . 2021;174(3):385–394.
+- Navaneethan SD, Zoungas S, Caramori ML, et al. Diabetes management in chronic kidney disease: synopsis of the 2020 KDIGO Clinical Practice Guideline. _Ann Intern Med_. 2021;174(3):385–394.
 
-- Vilaca T, Salam S, Schini M, et al. Risks of hip and nonvertebral fractures in patients with CKD G3a-G5D: a systematic review and meta-analysis. _Am J Kidney Dis_ . 2020;76(4):521–532.
+- Vilaca T, Salam S, Schini M, et al. Risks of hip and nonvertebral fractures in patients with CKD G3a-G5D: a systematic review and meta-analysis. _Am J Kidney Dis_. 2020;76(4):521–532.
 
-- Wheeler DC, Stefánsson BV, Jongs N, et al. Effects of dapagliflozin on major adverse kidney and cardiovascular events in patients with diabetic and nondiabetic chronic kidney disease: a prespecified analysis from the DAPA-CKD trial. _Lancet Diabetes Endocrinol_ . 2021;9(1):22–31.
+- Wheeler DC, Stefánsson BV, Jongs N, et al. Effects of dapagliflozin on major adverse kidney and cardiovascular events in patients with diabetic and nondiabetic chronic kidney disease: a prespecified analysis from the DAPA-CKD trial. _Lancet Diabetes Endocrinol_. 2021;9(1):22–31.
 
 <a id="p1298"></a>**[p. 1298]**
 

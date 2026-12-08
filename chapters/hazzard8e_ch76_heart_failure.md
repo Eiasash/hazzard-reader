@@ -89,11 +89,11 @@ mitral valve and corresponding to active ventricular relaxation ( **Figure 76-5A
 
 ![Figure 76-4](hazzard8e_ch76_figure76-4.webp)
 
-> *FIGURE 76-4. Age-related changes in central conduit arteries lead to numerous physiologic changes. (Reproduced with permission from Lakatta EG. Cardiovascular regulatory mechanisms in advanced age. _Physiol Rev_ . 1993;73[2]:413–467.)*
+> *FIGURE 76-4. Age-related changes in central conduit arteries lead to numerous physiologic changes. (Reproduced with permission from Lakatta EG. Cardiovascular regulatory mechanisms in advanced age. _Physiol Rev_. 1993;73[2]:413–467.)*
 
 ![Figure 76-5](hazzard8e_ch76_figure76-5.webp)
 
-> *FIGURE 76-5. Schematic diagram of Doppler echocardiographic mitral valve inflow patterns. **A.** Normal pattern. **B.** Impaired filling pattern. **C.** Restrictive pattern. AT, acceleration time; DT, deceleration time; IR, isovolumic relaxation; S2, aortic valve closure. (Adapted with permission from Feigenbaum H. _Echocardiography_ , 5th ed. Philadelphia, PA: Lea & Febiger; 1994.)*
+> *FIGURE 76-5. Schematic diagram of Doppler echocardiographic mitral valve inflow patterns. **A.** Normal pattern. **B.** Impaired filling pattern. **C.** Restrictive pattern. AT, acceleration time; DT, deceleration time; IR, isovolumic relaxation; S2, aortic valve closure. (Adapted with permission from Feigenbaum H. _Echocardiography_, 5th ed. Philadelphia, PA: Lea & Febiger; 1994.)*
 
 In older persons, alterations in left ventricular relaxation and compliance result in characteristic changes in the pattern of diastolic filling ( **Figure 76-5B** ). Early filling is impaired, and the upstroke of the E-wave is delayed. Similarly, the downslope of the E-wave (deceleration time) is less steep. To compensate for increased resistance to emptying, the left atrium enlarges. This results in a more forceful left atrial contraction and an augmented A-wave and thus, a greater proportion of filling occurs in the latter period of diastole in older individuals. As much as 30% to 40% of left ventricular end-diastolic volume is attributable to atrial contraction. Thus, older individuals become increasingly reliant on the atrial “kick” to maximize left ventricular filling.
 
@@ -202,7 +202,7 @@ levels increase modestly with age especially in women ( **Figure 76-6** ), decli
 
 ![Figure 76-6](hazzard8e_ch76_figure76-6.webp)
 
-> *FIGURE 76-6. B-type natriuretic peptide levels by age and gender (mean values in healthy volunteers). (Data from Redfield MM, Rodeheffer RJ, Jacobsen SJ, et al. Plasma brain natriuretic peptide concentration: impact of age and gender. _J Am Coll Cardiol_ . 2002;40[5]:976–982.)*
+> *FIGURE 76-6. B-type natriuretic peptide levels by age and gender (mean values in healthy volunteers). (Data from Redfield MM, Rodeheffer RJ, Jacobsen SJ, et al. Plasma brain natriuretic peptide concentration: impact of age and gender. _J Am Coll Cardiol_. 2002;40[5]:976–982.)*
 
 Once heart failure has been diagnosed, the physician must address two crucial questions, the answers to which will serve as the basis for selecting appropriate therapy:
 
@@ -546,58 +546,58 @@ This chapter was based on the many previous versions authored by our colleague, 
 
 ## Further Reading
 
-- Afilalo J, Alexander KP, Mack MJ, et al. Frailty assessment in the cardiovascular care of older adults. _J Am Coll Cardiol_ . 2014;63(8):747–762.
+- Afilalo J, Alexander KP, Mack MJ, et al. Frailty assessment in the cardiovascular care of older adults. _J Am Coll Cardiol_. 2014;63(8):747–762.
 
-- Anker SD, Butler J, Filippatos G, et al.; EMPEROR-Preserved Trial Investigators. Empagliflozin in heart failure with a preserved ejection fraction. _N Engl J Med_ . 2021;385(16):1451–1461.
+- Anker SD, Butler J, Filippatos G, et al.; EMPEROR-Preserved Trial Investigators. Empagliflozin in heart failure with a preserved ejection fraction. _N Engl J Med_. 2021;385(16):1451–1461.
 
-- Beckett NS, Peters R, Fletcher AE, et al. Treatment of hypertension in patients 80 years of age or older. _N Engl J Med_ . 2008;358:1887–1898.
+- Beckett NS, Peters R, Fletcher AE, et al. Treatment of hypertension in patients 80 years of age or older. _N Engl J Med_. 2008;358:1887–1898.
 
-- Chaudhry SI, Wang Y, Gill TM, Krumholz HM. Geriatric conditions and subsequent mortality in older patients with heart failure. _J Am Coll Cardiol_ . 2010;55:309–316.
+- Chaudhry SI, Wang Y, Gill TM, Krumholz HM. Geriatric conditions and subsequent mortality in older patients with heart failure. _J Am Coll Cardiol_. 2010;55:309–316.
 
-- Cleland JGF, Tendera M, Adamus J, Freemantle N, Polonski L, Taylor J. The perindopril in elderly people with chronic heart failure (PEP-CHF) study. _Eur Heart J_ . 2006;27:2238–2245.
+- Cleland JGF, Tendera M, Adamus J, Freemantle N, Polonski L, Taylor J. The perindopril in elderly people with chronic heart failure (PEP-CHF) study. _Eur Heart J_. 2006;27:2238–2245.
 
-- DeFilippis EM, Nakagawa S, Maurer MS, Topkara VK. Left ventricular assist device therapy in older adults: addressing common clinical questions. _J Am Geriatr Soc_ . 2019;67(11):2410–2419.
+- DeFilippis EM, Nakagawa S, Maurer MS, Topkara VK. Left ventricular assist device therapy in older adults: addressing common clinical questions. _J Am Geriatr Soc_. 2019;67(11):2410–2419.
 
-- Feltner C, Jones CD, Cene CW, et al. Transitional care interventions to prevent readmissions for persons with heart failure. A systematic review and meta-analysis. _Ann Intern Med_ . 2014;160:774–784.
+- Feltner C, Jones CD, Cene CW, et al. Transitional care interventions to prevent readmissions for persons with heart failure. A systematic review and meta-analysis. _Ann Intern Med_. 2014;160:774–784.
 
-- Flather MD, Shibata MC, Coats AJ, et al. Randomized trial to determine the effect of nebivolol on mortality and cardiovascular hospital admission in elderly patients with heart failure (SENIORS). _Eur Heart J_ . 2005;26: 215–225.
+- Flather MD, Shibata MC, Coats AJ, et al. Randomized trial to determine the effect of nebivolol on mortality and cardiovascular hospital admission in elderly patients with heart failure (SENIORS). _Eur Heart J_. 2005;26: 215–225.
 
-- Forman DE, Arena R, Boxer R, et al. American Heart Association Council on Clinical Cardiology; Council on Cardiovascular and Stroke Nursing; Council on Quality of Care and Outcomes Research; and Stroke Council. Prioritizing functional capacity as a principal end point for therapies oriented to older adults with cardiovascular disease: a scientific statement for healthcare professionals from the American Heart Association. _Circulation_ . 2017;135(16):e894–e918.
+- Forman DE, Arena R, Boxer R, et al. American Heart Association Council on Clinical Cardiology; Council on Cardiovascular and Stroke Nursing; Council on Quality of Care and Outcomes Research; and Stroke Council. Prioritizing functional capacity as a principal end point for therapies oriented to older adults with cardiovascular disease: a scientific statement for healthcare professionals from the American Heart Association. _Circulation_. 2017;135(16):e894–e918.
 
-- Gorodeski EZ, Goyal P, Hummel SL, et al. Domain management approach to heart failure in the geriatric patient: present and future. _J Am Coll Cardiol_ . 2018;71(17): 1921–1936.
+- Gorodeski EZ, Goyal P, Hummel SL, et al. Domain management approach to heart failure in the geriatric patient: present and future. _J Am Coll Cardiol_. 2018;71(17): 1921–1936.
 
-- Gurwitz JH, Magid DJ, Smith DH, et al. Contemporary prevalence and correlates of incident heart failure with preserved ejection fraction. _Am J Med_ . 2013;126:393–400.
+- Gurwitz JH, Magid DJ, Smith DH, et al. Contemporary prevalence and correlates of incident heart failure with preserved ejection fraction. _Am J Med_. 2013;126:393–400.
 
 <a id="p1192"></a>**[p. 1192]**
 
-- Heidenreich PA, Albert NM, Allen LA, et al. Forecasting the impact of heart failure in the United States: a policy statement from the American Heart Association. _Circ Heart Fail_ . 2013;6:606–619.
+- Heidenreich PA, Albert NM, Allen LA, et al. Forecasting the impact of heart failure in the United States: a policy statement from the American Heart Association. _Circ Heart Fail_. 2013;6:606–619.
 
-- Homma S, Thompson JLP, Pullicino PM, et al. Warfarin and aspirin in patients with heart failure and sinus rhythm. _N Engl J Med_ . 2012;366:1859–1869.
+- Homma S, Thompson JLP, Pullicino PM, et al. Warfarin and aspirin in patients with heart failure and sinus rhythm. _N Engl J Med_. 2012;366:1859–1869.
 
-- Jurgens CY, Goodlin S, Dolansky M, et al. Heart failure management in skilled nursing facilities: a scientific statement from the American Heart Association and the Heart Failure Society of America. _Circ Heart Fail_ . 2015;8:655–687.
+- Jurgens CY, Goodlin S, Dolansky M, et al. Heart failure management in skilled nursing facilities: a scientific statement from the American Heart Association and the Heart Failure Society of America. _Circ Heart Fail_. 2015;8:655–687.
 
-- Lakatta EG, Levy D. Arterial and cardiac aging: major shareholders in cardiovascular disease enterprises: Part I: aging arteries: a “set up” for vascular disease. _Circulation_ . 2003;107(1):139–146.
+- Lakatta EG, Levy D. Arterial and cardiac aging: major shareholders in cardiovascular disease enterprises: Part I: aging arteries: a “set up” for vascular disease. _Circulation_. 2003;107(1):139–146.
 
-- Lakatta EG, Levy D. Arterial and cardiac aging: major shareholders in cardiovascular disease enterprises: Part II: the aging heart in health: links to heart disease. _Circulation_ . 2003;107(2):346–354.
+- Lakatta EG, Levy D. Arterial and cardiac aging: major shareholders in cardiovascular disease enterprises: Part II: the aging heart in health: links to heart disease. _Circulation_. 2003;107(2):346–354.
 
-- Mentz RJ, Kelly JP, von Lueder TG, et al. Noncardiac comorbidities in heart failure with reduced versus preserved ejection fraction. _J Am Coll Cardiol_ . 2014;64:2281–2293.
+- Mentz RJ, Kelly JP, von Lueder TG, et al. Noncardiac comorbidities in heart failure with reduced versus preserved ejection fraction. _J Am Coll Cardiol_. 2014;64:2281–2293.
 
 - Nassif ME, Windsor SL, Borlaug BA, et. al. The SGLT2 inhibitor dapagliflozin in heart failure with preserved ejection fraction: a multicenter randomized trial. _Nat Med._ 2021;27(11):1954–1960.
 
-- Pitt B, Pfeffer MA, Assmann SF, et al. Spironolactone for heart failure with preserved ejection fraction. _N Engl J Med_ . 2014;370:1383–1392.
+- Pitt B, Pfeffer MA, Assmann SF, et al. Spironolactone for heart failure with preserved ejection fraction. _N Engl J Med_. 2014;370:1383–1392.
 
-- Rich MW, Chyun DA, Skolnick AH, et al. Knowledge gaps in cardiovascular care of the older adult population: a scientific statement from the American Heart Association, American College of Cardiology, and American Geriatrics Society. _Circulation_ . 2016;133(21):2103–2122.
+- Rich MW, Chyun DA, Skolnick AH, et al. Knowledge gaps in cardiovascular care of the older adult population: a scientific statement from the American Heart Association, American College of Cardiology, and American Geriatrics Society. _Circulation_. 2016;133(21):2103–2122.
 
-- Saczynski JS, Go AS, Magid DJ, et al. Patterns of comorbidity in older adults with heart failure: the Cardiovascular Research Network PRESERVE study. _J Am Geriatr Soc_ . 2013;61:26–33.
+- Saczynski JS, Go AS, Magid DJ, et al. Patterns of comorbidity in older adults with heart failure: the Cardiovascular Research Network PRESERVE study. _J Am Geriatr Soc_. 2013;61:26–33.
 
-- Santangeli P, Di Blase L, Dello Russo A, et al. Meta-analysis: age and effectiveness of prophylactic implantable cardioverter-defibrillators. _Ann Intern Med_ . 2010;153: 592–599.
+- Santangeli P, Di Blase L, Dello Russo A, et al. Meta-analysis: age and effectiveness of prophylactic implantable cardioverter-defibrillators. _Ann Intern Med_. 2010;153: 592–599.
 
-- Solomon SD, McMurray JJV, Anand IS, et al. PARAGON-HF Investigators and Committees. Angiotensin-neprilysin inhibition in heart failure with preserved ejection fraction. _N Engl J Med_ . 2019;381(17):1609–1620.
+- Solomon SD, McMurray JJV, Anand IS, et al. PARAGON-HF Investigators and Committees. Angiotensin-neprilysin inhibition in heart failure with preserved ejection fraction. _N Engl J Med_. 2019;381(17):1609–1620.
 
-- Upadhya B, Stacey RB, Kitzman DW. Preventing heart failure by treating systolic hypertension: what does the SPRINT add? _Curr Hypertens Rep_ . 2019;21(1):9.
+- Upadhya B, Stacey RB, Kitzman DW. Preventing heart failure by treating systolic hypertension: what does the SPRINT add? _Curr Hypertens Rep_. 2019;21(1):9.
 
-- Virani SS, Alonso A, Benjamin EJ, et al. American Heart Association Council on Epidemiology and Prevention Statistics Committee and Stroke Statistics Subcommittee. Heart Disease and Stroke Statistics-2020 Update: a report from the American Heart Association. _Circulation_ . 2020;141(9):e139–e596.
+- Virani SS, Alonso A, Benjamin EJ, et al. American Heart Association Council on Epidemiology and Prevention Statistics Committee and Stroke Statistics Subcommittee. Heart Disease and Stroke Statistics-2020 Update: a report from the American Heart Association. _Circulation_. 2020;141(9):e139–e596.
 
-- Whelan DJ, Goodlin SJ, Dickinson MG, et al. End-of-life care in patients with heart failure. _J Cardiac Fail_ . 2014; 20:121–134.
+- Whelan DJ, Goodlin SJ, Dickinson MG, et al. End-of-life care in patients with heart failure. _J Cardiac Fail_. 2014; 20:121–134.
 
-- Yancy CW, Jessup M, Bozkurt B, et al. 2017 ACC/AHA/HFSA Focused Update of the 2013 ACCF/AHA Guideline for the Management of Heart Failure: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Failure Society of America. _J Card Fail_ . 2017;23(8):628–651.
+- Yancy CW, Jessup M, Bozkurt B, et al. 2017 ACC/AHA/HFSA Focused Update of the 2013 ACCF/AHA Guideline for the Management of Heart Failure: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Failure Society of America. _J Card Fail_. 2017;23(8):628–651.
