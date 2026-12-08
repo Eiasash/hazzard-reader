@@ -5303,7 +5303,7 @@
     "id": "ch72-dialysis-close-person",
     "chapter": "72",
     "front": "האם די בבקשת הבת כדי להימנע מדיאליזה באביה שאינו יכול להחליט?",
-    "back": "יש לקבוע שהחולה עומד בתנאי החוק. בהעדר הנחיות תקפות, החלטת מיופה כוח או ועדה לפי §5(ב), הרופא האחראי קובע את רצונו על פי הצהרה מפורשת של אדם קרוב המכיר אותו היטב. בהעדר הצהרה כזו נשקלת עמדת אפוטרופוס שהוא אדם קרוב, אם מונה (§5(ג)). עצם בקשתה של הבת אינה מספיקה. חוק החולה הנוטה למות, §§3, 5, 8, 9, 16.",
+    "back": "יש לקבוע שהחולה עומד בתנאי החוק. בהעדר הנחיות תקפות, החלטת מיופה כוח או ועדה לפי סעיף 5(ב), הרופא האחראי קובע את רצונו על פי הצהרה מפורשת של אדם קרוב המכיר אותו היטב. בהעדר הצהרה כזו נשקלת עמדת אפוטרופוס שהוא אדם קרוב, אם מונה (סעיף 5(ג)). עצם בקשתה של הבת אינה מספיקה. חוק החולה הנוטה למות, סעיפים 3, 5, 8, 9, 16.",
     "page": 60,
     "anchor": "ch72-il-close-person",
     "questionIds": [
@@ -5352,7 +5352,7 @@
   {
     "id": "ch72-defibrillation-pacing",
     "chapter": "72",
-    "front": "איזו פעולה ב־ICD ניתן לנטרל בסוף החיים בלי להפסיק קיצוב בסיסי?",
+    "front": "איזו פעולה בדפיברילטור מושתל (ICD) ניתן לנטרל בסוף החיים בלי להפסיק קיצוב בסיסי?",
     "back": "אפשר לנטרל שוקים עתידיים לפי רצון החולה ותנאי החוק. הקיצוב יכול להימשך. כך ניתן למנוע שוקים כואבים בלי להפסיק קיצוב רציף במטופל התלוי בו. הר״י, כיבוי דפיברילטור מושתל, עמ׳ 3–4.",
     "page": 3,
     "anchor": "ch72-il-icd",
@@ -5420,7 +5420,7 @@
     "id": "ch72-palliative-sedation",
     "chapter": "72",
     "front": "What makes sedation for refractory suffering proportionate?",
-    "back": "The goal is relief. After interdisciplinary assessment, reduce consciousness only as much and for as long as needed, checking whether distress has improved. Hazzard 8e, pp. 1105–1106.",
+    "back": "The goal is symptom relief, not hastening death. After interdisciplinary assessment, reduce consciousness proportionally with titrated sedatives (such as midazolam in 2024 EAPC guidance) only as deeply and as long as needed, reassessing distress. Hazzard 8e, pp. 1105–1106.",
     "page": 1105,
     "anchor": "ch72-sedation",
     "questionIds": [
@@ -16069,6 +16069,110 @@
     "fromRecall": true,
     "anchor": "p1078",
     "page": 1078
+  },
+  {
+    "id": "ch72-study-recall-1",
+    "chapter": "72",
+    "front": "What are the five steps of the CASES approach to an ethical dilemma, and what does the first step establish?",
+    "back": "Clarify, Assemble the relevant information, Synthesize, Explain the synthesis, Support the consultation process; the first step clarifies whether the dilemma is really about ethics (a conflict in values between stakeholders) or something else, such as a legal issue (pp1098–1099).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1098",
+    "page": 1098
+  },
+  {
+    "id": "ch72-study-recall-2",
+    "chapter": "72",
+    "front": "In the systematic review cited by the chapter, what proportion of cognitively intact and cognitively impaired people wanted to be told if they had dementia, and did disclosure increase depression or anxiety?",
+    "back": "91% of cognitively intact and 85% of cognitively impaired people wanted to know; a second study found no increase in depression or anxiety after learning of a dementia diagnosis (p1101).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1101",
+    "page": 1101
+  },
+  {
+    "id": "ch72-study-recall-3",
+    "chapter": "72",
+    "front": "What are the six steps of SPIKES for breaking bad news?",
+    "back": "Setting (private, quiet room, seating, minimal distractions), Perception (ask what they understand, correct misperceptions), Invitation (ask how much and what information they want), Knowledge (warning statement, plain language, pause), Emotions (acknowledge and validate empathetically), and Strategy and Summary (summarize, answer questions, agree on next steps) (p1102).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1102",
+    "page": 1102
+  },
+  {
+    "id": "ch72-study-recall-4",
+    "chapter": "72",
+    "front": "How do substituted judgment and best interest differ, and which takes precedence?",
+    "back": "In substituted judgment the surrogate relays the patient's known wishes (\"standing in her shoes\"); in best interest, used when wishes for the scenario are unknown, the surrogate objectively weighs risks, benefits, and burdens; when evidence of wishes exists, substituted judgment takes precedence (pp1102–1103).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1102",
+    "page": 1102
+  },
+  {
+    "id": "ch72-study-recall-5",
+    "chapter": "72",
+    "front": "How do United States clinical ethics and Israeli law compare withholding and withdrawing life-prolonging treatment?",
+    "back": "In United States clinical ethics, withholding and withdrawing are ethically equivalent (though withdrawing may be psychologically harder) (p1103). In Israel, Dying Patient Law section 21 prohibits stopping continuous life-sustaining treatment when stopping could cause death, while permitting withholding initiation and not renewing cyclic treatment (such as dialysis or future ICD shocks).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1103",
+    "page": 1103
+  },
+  {
+    "id": "ch72-study-recall-6",
+    "chapter": "72",
+    "front": "What is moral distress, and what does the crescendo of moral residue lead to?",
+    "back": "Moral distress occurs when someone or something prevents clinicians from doing what they believe is right, forcing action contrary to core values; with repeated episodes moral residue rises to a higher baseline, and this crescendo can lead to burnout and to clinicians leaving their positions or professions (p1100).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1100",
+    "page": 1100
+  },
+  {
+    "id": "ch72-study-recall-7",
+    "chapter": "72",
+    "front": "Under what four 2014 AAHPM conditions should palliative sedation be used, and on what three axes does it differ from euthanasia?",
+    "back": "(1) After careful interdisciplinary evaluation and treatment; (2) when non-sedating palliative treatments have failed or are very likely to fail; (3) where it is not expected to shorten time to death; and (4) only for the actual or expected duration of symptoms (p1105). It differs from euthanasia in intention, monitoring, and methods (p1106).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1105",
+    "page": 1105
+  },
+  {
+    "id": "ch72-study-recall-8",
+    "chapter": "72",
+    "front": "Who should make scarce-resource allocation decisions, and which ethical principle gains greater weight under scarcity?",
+    "back": "An interdisciplinary triage committee removed from front-line clinical care, with decisions subject to retrospective review; under scarcity justice outweighs autonomy, although unpressured advance care planning still respects autonomy (pp1109–1110).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1109",
+    "page": 1109
   },
   {
     "id": "ch86-study-1",

@@ -32219,7 +32219,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Withholding and withdrawing life-prolonging treatment are ethically equivalent** in the US clinical ethics framework described in Hazzard, because both decisions turn on the patient’s goals, values, and treatment burdens. Although discontinuing an ongoing intervention can feel psychologically harder for clinicians and families, it does not carry a different ethical standard.\n\n**A. Stricter threshold for stopping** — Stopping an ongoing treatment is psychologically harder for decision-makers, not ethically different from forgoing it before initiation.\n**B. Same ethical principles** — Both withholding and withdrawing care are judged by whether the intervention serves the patient’s values, preferences, and goals of care; note that Israeli law separately restricts stopping continuous life-sustaining treatment.\n**C. Forgoing harder to justify** — Neither withholding nor withdrawing has a higher ethical burden; when psychological difficulty arises, it usually involves stopping rather than forgoing treatment.\n**D. Treated as euthanasia** — Withdrawing unwanted life-prolonging treatment allows the underlying illness to take its course, whereas euthanasia is the intentional administration of a lethal agent to end life.\n\nReference · Hazzard 8e, ch. 72, pp. 1103–1104 and 1106; Israeli Dying Patient Law §§16–17, 21.",
+    "explanation": "Decisions to limit life-sustaining interventions—such as mechanical ventilation, vasopressors, artificial nutrition, or dialysis—rely on the patient's goals, values, and the balance of expected benefits and burdens. **Under the United States clinical ethics framework, withholding and withdrawing life-prolonging treatment are ethically equivalent, even though stopping an ongoing intervention can feel psychologically harder for clinicians and families.** Framing both choices by the same ethical standard avoids a perverse disincentive against time-limited trials of treatment that might otherwise be feared as irreversible. Jurisdictional law can diverge from this ethical framework: in Israel, the Dying Patient Law permits withholding initiation and not renewing cyclic treatments such as dialysis, while prohibiting discontinuation of continuous life-sustaining treatment (such as a ventilator) when stopping could cause death.\n\nThe stem explicitly specifies the United States clinical ethics framework and compares forgoing (withholding) with discontinuing (withdrawing) the same life-sustaining treatment. Because both choices turn on whether the intervention serves the patient's goals and values, both are evaluated under identical ethical principles.\n\n**A. Stricter threshold for discontinuing.** Stopping an established therapy often carries greater emotional weight for clinicians and surrogates, yet United States clinical ethics assigns no higher moral barrier to withdrawal than to withholding. This would be right if the stem asked about Israeli statutory law governing continuous life-sustaining treatment such as mechanical ventilation.\n**B. Same ethical principles.** Right: in United States clinical ethics, withholding and withdrawing unwanted life-prolonging treatment have identical ethical standing and are judged by the patient's values, preferences, and goals of care.\n**C. Forgoing harder to justify.** Neither decision carries a stricter ethical standard; when psychological discomfort arises, it generally accompanies withdrawing ongoing support rather than declining to initiate it. This would be right if an ethical framework treated non-initiation as inherently worse than withdrawal, which clinical ethics does not.\n**D. Treated ethically as euthanasia.** Discontinuing unwanted life-sustaining therapy allows the underlying illness to follow its natural course without intending to cause death by a lethal agent, whereas active euthanasia is the intentional administration of a lethal substance to end life. This would be right if the stem described a clinician administering a lethal drug to end the patient's life.\n\nTrap: mistaking the greater psychological difficulty of stopping an active intervention—or Israel's statutory bar against stopping continuous treatment—for a stricter ethical standard under the United States clinical ethics framework.\n\nReference · Hazzard 8e, pp. 1103–1104, 1106; Harrison 22e, pp. 88–89; Israeli Dying Patient Law, 5766-2005, §§16–17, 21.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -32241,34 +32241,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stricter threshold for stopping** — Stopping an ongoing treatment is psychologically harder for decision-makers, not ethically different from forgoing it before initiation."
+          "body": ". Stricter threshold for discontinuing.** Stopping an established therapy often carries greater emotional weight for clinicians and surrogates, yet United States clinical ethics assigns no higher moral barrier to withdrawal than to withholding. This would be right if the stem asked about Israeli statutory law governing continuous life-sustaining treatment such as mechanical ventilation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Same ethical principles** — Both withholding and withdrawing care are judged by whether the intervention serves the patient’s values, preferences, and goals of care; note that Israeli law separately restricts stopping continuous life-sustaining treatment."
+          "body": ". Same ethical principles.** Right: in United States clinical ethics, withholding and withdrawing unwanted life-prolonging treatment have identical ethical standing and are judged by the patient's values, preferences, and goals of care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Forgoing harder to justify** — Neither withholding nor withdrawing has a higher ethical burden; when psychological difficulty arises, it usually involves stopping rather than forgoing treatment."
+          "body": ". Forgoing harder to justify.** Neither decision carries a stricter ethical standard; when psychological discomfort arises, it generally accompanies withdrawing ongoing support rather than declining to initiate it. This would be right if an ethical framework treated non-initiation as inherently worse than withdrawal, which clinical ethics does not."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treated as euthanasia** — Withdrawing unwanted life-prolonging treatment allows the underlying illness to take its course, whereas euthanasia is the intentional administration of a lethal agent to end life."
+          "body": ". Treated ethically as euthanasia.** Discontinuing unwanted life-sustaining therapy allows the underlying illness to follow its natural course without intending to cause death by a lethal agent, whereas active euthanasia is the intentional administration of a lethal substance to end life. This would be right if the stem described a clinician administering a lethal drug to end the patient's life."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Withholding and withdrawing life-prolonging treatment are ethically equivalent** in the US clinical ethics framework described in Hazzard, because both decisions turn on the patient’s goals, values, and treatment burdens. Although discontinuing an ongoing intervention can feel psychologically harder for clinicians and families, it does not carry a different ethical standard.\n"
+        "text": "Decisions to limit life-sustaining interventions—such as mechanical ventilation, vasopressors, artificial nutrition, or dialysis—rely on the patient's goals, values, and the balance of expected benefits and burdens. **Under the United States clinical ethics framework, withholding and withdrawing life-prolonging treatment are ethically equivalent, even though stopping an ongoing intervention can feel psychologically harder for clinicians and families.** Framing both choices by the same ethical standard avoids a perverse disincentive against time-limited trials of treatment that might otherwise be feared as irreversible. Jurisdictional law can diverge from this ethical framework: in Israel, the Dying Patient Law permits withholding initiation and not renewing cyclic treatments such as dialysis, while prohibiting discontinuation of continuous life-sustaining treatment (such as a ventilator) when stopping could cause death.\n\nThe stem explicitly specifies the United States clinical ethics framework and compares forgoing (withholding) with discontinuing (withdrawing) the same life-sustaining treatment. Because both choices turn on whether the intervention serves the patient's goals and values, both are evaluated under identical ethical principles.\n"
       },
       {
         "options": [
@@ -32291,7 +32291,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 72, pp. 1103–1104 and 1106; Israeli Dying Patient Law §§16–17, 21."
+        "text": "\nTrap: mistaking the greater psychological difficulty of stopping an active intervention—or Israel's statutory bar against stopping continuous treatment—for a stricter ethical standard under the United States clinical ethics framework.\n\nReference · Hazzard 8e, pp. 1103–1104, 1106; Harrison 22e, pp. 88–89; Israeli Dying Patient Law, 5766-2005, §§16–17, 21."
       }
     ]
   },
@@ -39126,7 +39126,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative sedation is the intentional lowering of consciousness using sedating medications** to relieve intractable, intolerable end-of-life suffering when standard symptom measures have failed or are very likely to fail. It is used as a last-resort comfort-focused intervention, titrated to the minimum depth and duration needed for relief.\n\n**A. Intentional reduction of consciousness** — Lowering awareness proportionally with sedating medications is the defining mechanism for relieving refractory distress without intending to hasten death.\n**B. Lethal agent to cause death** — Intentionally administering a lethal medication to end life defines euthanasia, which is illegal in the United States and ethically distinct from palliative sedation.\n**C. Withdrawal of life-prolonging care** — Stopping unwanted life-prolonging interventions is a separate end-of-life decision and does not require intentionally lowering consciousness.\n**D. Routine analgesia preserving awareness** — Standard analgesics aim to control pain while maintaining alertness; incidental drowsiness is not palliative sedation.\n\nReference · Hazzard 8e, ch. 72, pp. 1104–1106, Table 72-4.",
+    "explanation": "Palliative sedation is a legal, last-resort intervention for terminally ill patients whose primary goal is comfort and whose severe symptoms—such as agitated delirium, refractory dyspnea, pain, uncontrolled bleeding, or myoclonus—persist despite skilled interdisciplinary care. **Palliative sedation is the intentional lowering of consciousness with titrated sedating medications to relieve intractable, intolerable suffering, without intending to hasten death.** Proportional palliative sedation lowers awareness to the minimum depth and duration needed for relief (from light sedation to deep continuous sedation as a last step, or time-limited respite sedation), after non-sedating measures have failed or are very likely to fail and when sedation is not expected to shorten life. Current European guidance (2024) formalizes proportionality and favors titrated sedatives such as subcutaneous or intravenous midazolam rather than opioids for sedation, while keeping hydration decisions separate.\n\nThe question asks directly for the defining feature of palliative sedation. Intentional, proportionate reduction of consciousness targeted at refractory distress separates palliative sedation from lethal administration, from stopping life-prolonging devices, and from routine symptom analgesia where alertness is preserved.\n\n**A. Intentional reduction of consciousness.** Right: lowering awareness proportionally with sedating medications specifically to limit awareness of intractable end-of-life suffering is the defining mechanism, distinguished ethically from euthanasia by intention (relief, not death), monitoring, and careful titration.\n**B. Lethal agent to cause death.** Intentionally administering a lethal medication to end a patient's life defines euthanasia, which is illegal in the United States and Israel (though legal under defined procedures in countries such as the Netherlands, Belgium, Luxembourg, Canada, and Spain). This would be right if the stem asked for the definition of voluntary active euthanasia.\n**C. Withdrawal of life-prolonging treatment.** Forgoing or stopping unwanted life-sustaining therapy is a separate end-of-life decision aimed at respecting patient goals rather than intentionally reducing consciousness. This would be right if the stem described discontinuing mechanical ventilation or dialysis at a patient's request (in jurisdictions permitting withdrawal).\n**D. Routine analgesia preserving consciousness.** Standard opioids and co-analgesics target pain or dyspnea while aiming to maintain alertness; incidental drowsiness is an adverse effect, not palliative sedation. This would be right if the stem described first-line symptom control before distress becomes refractory.\n\nTrap: confusing proportional sedation (repeated or titrated doses to relieve refractory distress without aiming to end life) with euthanasia (one large or rapidly accelerating dose out of proportion to suffering intended to cause death) or with routine analgesia that incidentally causes somnolence.\n\nReference · Hazzard 8e, pp. 1104–1106, Table 72-4; Harrison 22e, pp. 84, 89; EAPC Palliative Sedation Framework, Palliat Med 2024.",
     "ref": "Hazzard 8e (marked) · p. 1105",
     "images": [],
     "topic": 28,
@@ -39148,34 +39148,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intentional reduction of consciousness** — Lowering awareness proportionally with sedating medications is the defining mechanism for relieving refractory distress without intending to hasten death."
+          "body": ". Intentional reduction of consciousness.** Right: lowering awareness proportionally with sedating medications specifically to limit awareness of intractable end-of-life suffering is the defining mechanism, distinguished ethically from euthanasia by intention (relief, not death), monitoring, and careful titration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lethal agent to cause death** — Intentionally administering a lethal medication to end life defines euthanasia, which is illegal in the United States and ethically distinct from palliative sedation."
+          "body": ". Lethal agent to cause death.** Intentionally administering a lethal medication to end a patient's life defines euthanasia, which is illegal in the United States and Israel (though legal under defined procedures in countries such as the Netherlands, Belgium, Luxembourg, Canada, and Spain). This would be right if the stem asked for the definition of voluntary active euthanasia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withdrawal of life-prolonging care** — Stopping unwanted life-prolonging interventions is a separate end-of-life decision and does not require intentionally lowering consciousness."
+          "body": ". Withdrawal of life-prolonging treatment.** Forgoing or stopping unwanted life-sustaining therapy is a separate end-of-life decision aimed at respecting patient goals rather than intentionally reducing consciousness. This would be right if the stem described discontinuing mechanical ventilation or dialysis at a patient's request (in jurisdictions permitting withdrawal)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Routine analgesia preserving awareness** — Standard analgesics aim to control pain while maintaining alertness; incidental drowsiness is not palliative sedation."
+          "body": ". Routine analgesia preserving consciousness.** Standard opioids and co-analgesics target pain or dyspnea while aiming to maintain alertness; incidental drowsiness is an adverse effect, not palliative sedation. This would be right if the stem described first-line symptom control before distress becomes refractory."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palliative sedation is the intentional lowering of consciousness using sedating medications** to relieve intractable, intolerable end-of-life suffering when standard symptom measures have failed or are very likely to fail. It is used as a last-resort comfort-focused intervention, titrated to the minimum depth and duration needed for relief.\n"
+        "text": "Palliative sedation is a legal, last-resort intervention for terminally ill patients whose primary goal is comfort and whose severe symptoms—such as agitated delirium, refractory dyspnea, pain, uncontrolled bleeding, or myoclonus—persist despite skilled interdisciplinary care. **Palliative sedation is the intentional lowering of consciousness with titrated sedating medications to relieve intractable, intolerable suffering, without intending to hasten death.** Proportional palliative sedation lowers awareness to the minimum depth and duration needed for relief (from light sedation to deep continuous sedation as a last step, or time-limited respite sedation), after non-sedating measures have failed or are very likely to fail and when sedation is not expected to shorten life. Current European guidance (2024) formalizes proportionality and favors titrated sedatives such as subcutaneous or intravenous midazolam rather than opioids for sedation, while keeping hydration decisions separate.\n\nThe question asks directly for the defining feature of palliative sedation. Intentional, proportionate reduction of consciousness targeted at refractory distress separates palliative sedation from lethal administration, from stopping life-prolonging devices, and from routine symptom analgesia where alertness is preserved.\n"
       },
       {
         "options": [
@@ -39198,7 +39198,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 72, pp. 1104–1106, Table 72-4."
+        "text": "\nTrap: confusing proportional sedation (repeated or titrated doses to relieve refractory distress without aiming to end life) with euthanasia (one large or rapidly accelerating dose out of proportion to suffering intended to cause death) or with routine analgesia that incidentally causes somnolence.\n\nReference · Hazzard 8e, pp. 1104–1106, Table 72-4; Harrison 22e, pp. 84, 89; EAPC Palliative Sedation Framework, Palliat Med 2024."
       }
     ],
     "content_changed": true
@@ -47055,7 +47055,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Shared decision-making must connect likely clinical outcomes with the patient’s values and preferences**, rather than presenting survival statistics and procedures in isolation. Exploring what the patient meant by avoiding dependence on machines helps guide his family toward care aligned with his goals.\n\n**A. Use family request as primary criterion** — Relatives help interpret a patient’s values and fears, but substituted judgment relies on what the patient would want rather than the family’s request alone.\n**B. Connect outcomes with patient values** — Describing likely function, dependence, and treatment burdens in light of his previously stated wish to avoid machines allows tailored recommendations.\n**C. Replace prognosis with procedural details** — Explaining technical mechanics of intubation or ICU procedures without prognostic meaning does not help families judge whether outcomes match his goals.\n**D. Set aside prior patient statements** — Prior statements about avoiding machines are central evidence for substituted judgment and should be clarified rather than discarded when circumstances evolve.\n\nReference · Hazzard 8e, ch. 72, pp. 1098 and 1102–1103.",
+    "explanation": "Shared decision-making in serious chronic illness integrates clinical reality with what matters most to the patient, rather than listing procedures or survival percentages in a vacuum. **Clinicians should connect likely clinical and functional outcomes to the patient's known values and preferences, then offer individualized recommendations tailored to those goals.** When a patient cannot participate, surrogates apply substituted judgment first—relaying what the patient would want based on prior statements and values—and turn to best interests when explicit wishes are unavailable. Presenting an unexplained technical menu shifts emotional distress onto overwhelmed families without helping them recognize whether an intervention achieves an outcome the patient would find acceptable.\n\nTwo clues drive the communication shift here: the patient previously stated he did not want to be kept alive by machines, and the team is currently presenting options mainly as survival statistics and technical procedures while the family asks to 'do everything.' Translating prognosis into expected function, dependence, and treatment burden—and exploring what avoiding machines meant to him—bridges the gap between the family's request and his values.\n\n**A. Use family request as primary criterion.** Listening empathetically to relatives is essential to uncover fears and interpret values, but substituted judgment centers on the patient's wishes rather than relatives' preferences alone. This would be right if no evidence of the patient's values existed and the family were helping weigh best interests alongside the team.\n**B. Connect outcomes with patient values.** Right: linking expected functional recovery, machine dependence, and burdens to his prior wish not to be kept alive by machines allows the team to guide the family with goal-concordant recommendations.\n**C. Replace prognosis with procedural details.** Describing mechanics of intubation or critical care without prognostic meaning leaves surrogates unable to judge whether the likely outcome matches the patient's goals. This would be right if the family had already chosen a specific procedure and needed informed-consent details of how it is performed.\n**D. Set aside prior patient statements.** Earlier statements about avoiding machines are core evidence for substituted judgment and must be clarified in context rather than discarded when illness evolves. This would be right if a capacitated patient explicitly revised his earlier preferences during the current admission.\n\nTrap: treating raw survival percentages or a family's request to 'do everything' as a substitute for translating likely functional outcomes into the patient's own values.\n\nReference · Hazzard 8e, pp. 1098, 1102–1103; Harrison 22e, pp. 70–71.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -47076,34 +47076,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use family request as primary criterion** — Relatives help interpret a patient’s values and fears, but substituted judgment relies on what the patient would want rather than the family’s request alone."
+          "body": ". Use family request as primary criterion.** Listening empathetically to relatives is essential to uncover fears and interpret values, but substituted judgment centers on the patient's wishes rather than relatives' preferences alone. This would be right if no evidence of the patient's values existed and the family were helping weigh best interests alongside the team."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Connect outcomes with patient values** — Describing likely function, dependence, and treatment burdens in light of his previously stated wish to avoid machines allows tailored recommendations."
+          "body": ". Connect outcomes with patient values.** Right: linking expected functional recovery, machine dependence, and burdens to his prior wish not to be kept alive by machines allows the team to guide the family with goal-concordant recommendations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replace prognosis with procedural details** — Explaining technical mechanics of intubation or ICU procedures without prognostic meaning does not help families judge whether outcomes match his goals."
+          "body": ". Replace prognosis with procedural details.** Describing mechanics of intubation or critical care without prognostic meaning leaves surrogates unable to judge whether the likely outcome matches the patient's goals. This would be right if the family had already chosen a specific procedure and needed informed-consent details of how it is performed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Set aside prior patient statements** — Prior statements about avoiding machines are central evidence for substituted judgment and should be clarified rather than discarded when circumstances evolve."
+          "body": ". Set aside prior patient statements.** Earlier statements about avoiding machines are core evidence for substituted judgment and must be clarified in context rather than discarded when illness evolves. This would be right if a capacitated patient explicitly revised his earlier preferences during the current admission."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Shared decision-making must connect likely clinical outcomes with the patient’s values and preferences**, rather than presenting survival statistics and procedures in isolation. Exploring what the patient meant by avoiding dependence on machines helps guide his family toward care aligned with his goals.\n"
+        "text": "Shared decision-making in serious chronic illness integrates clinical reality with what matters most to the patient, rather than listing procedures or survival percentages in a vacuum. **Clinicians should connect likely clinical and functional outcomes to the patient's known values and preferences, then offer individualized recommendations tailored to those goals.** When a patient cannot participate, surrogates apply substituted judgment first—relaying what the patient would want based on prior statements and values—and turn to best interests when explicit wishes are unavailable. Presenting an unexplained technical menu shifts emotional distress onto overwhelmed families without helping them recognize whether an intervention achieves an outcome the patient would find acceptable.\n\nTwo clues drive the communication shift here: the patient previously stated he did not want to be kept alive by machines, and the team is currently presenting options mainly as survival statistics and technical procedures while the family asks to 'do everything.' Translating prognosis into expected function, dependence, and treatment burden—and exploring what avoiding machines meant to him—bridges the gap between the family's request and his values.\n"
       },
       {
         "options": [
@@ -47126,7 +47126,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 72, pp. 1098 and 1102–1103."
+        "text": "\nTrap: treating raw survival percentages or a family's request to 'do everything' as a substitute for translating likely functional outcomes into the patient's own values.\n\nReference · Hazzard 8e, pp. 1098, 1102–1103; Harrison 22e, pp. 70–71."
       }
     ],
     "content_changed": true
@@ -53532,7 +53532,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The most appropriate initial step is to assess both residents' capacity to consent to the specific intimate activity.** Capacity for sexual consent is partner-, act-, and time-specific and balances respect for privacy and autonomy against protection from coercion or harm.\n\n**A. Separate immediately and enforce supervision.** Without signs of distress or immediate danger, a blanket prohibition can violate privacy and disrupt a mutually desired relationship.\n**B. Assess capacity of both residents.** Evaluate whether each resident recognizes the partner and nature of the contact, understands what intimacy they want, can refuse or stop unwanted contact, and acts consistently with prior values.\n**C. Restrict contact per the daughter's request.** Listen to the daughter's concerns and explore prior values, but a health care proxy cannot serve as a surrogate decision maker for sexual consent.\n**D. Allow to continue without assessment.** Intimate expression may be healthy and desired, but cognitive impairment in both residents requires verifying mutual understanding, voluntariness, and safety.\n\nReference · Hazzard 8e, Ch. 72, pp. 1108–1109, Table 72-8, and Ch. 37, p. 549.",
+    "explanation": "Intimate relationships among long-term care residents require balancing respect for autonomy, privacy, and dignity against protection from coercion, exploitation, and physical harm. **Sexual consent capacity in cognitive impairment is partner-, act-, and time-specific, and clinicians must assess each participant individually because no surrogate decision-maker can grant or withhold sexual consent on another adult's behalf.** Assessment evaluates whether each resident recognizes the partner and relationship without mistaken identity, can name or describe the desired intimate activity (with a different threshold for kissing than intercourse), can say 'no' or physically stop unwanted contact, can articulate how they would react if the relationship ends, and acts consistently with prior beliefs, while the facility also evaluates coercion, safety, privacy, and staff or family concerns.\n\nBoth residents have cognitive impairment—mild cognitive impairment in the woman and moderate dementia in the man—and the daughter demands immediate separation. Neither the diagnoses nor the daughter's distress settles voluntariness or safety; assessing both residents' capacity for this specific relationship is the required initial step before deciding whether to support privacy or intervene.\n\n**A. Separate immediately and enforce supervision.** Imposing a blanket ban and constant surveillance when there is no acute distress, coercion, or immediate physical danger infringes resident autonomy and privacy. This would be right if either resident appeared frightened, unable to decline, coerced, or at immediate risk of physical injury.\n**B. Assess both residents' capacity.** Right: individualized evaluation of both participants for partner recognition, understanding of the specific intimacy, voluntariness, ability to refuse, and absence of undue influence guides a safe, dignified facility plan while engaging family concerns openly.\n**C. Restrict contact per the daughter's request.** A health care proxy cannot serve as a surrogate decision-maker for sexual relations, even though listening to the daughter's perspective helps understand the resident's prior values and family concerns. This would be right if the decision concerned a medical intervention for a resident proven to lack medical decisional capacity.\n**D. Allow to continue without assessment.** Sexual expression can be healthy in long-term care, yet cognitive impairment in both residents—especially moderate dementia in one partner—requires verifying mutual recognition, voluntariness, and physical safety first. This would be right if both residents had intact cognition and mutually consented with no safety concerns.\n\nTrap: assuming a health care proxy can veto intimate contact or imposing a blanket ban before checking whether both residents have capacity for this specific relationship.\n\nReference · Hazzard 8e, pp. 549, 1108–1109, Tables 72-7, 72-8.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -53545,34 +53545,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Separate immediately and enforce supervision.** Without signs of distress or immediate danger, a blanket prohibition can violate privacy and disrupt a mutually desired relationship."
+          "body": ". Separate immediately and enforce supervision.** Imposing a blanket ban and constant surveillance when there is no acute distress, coercion, or immediate physical danger infringes resident autonomy and privacy. This would be right if either resident appeared frightened, unable to decline, coerced, or at immediate risk of physical injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assess capacity of both residents.** Evaluate whether each resident recognizes the partner and nature of the contact, understands what intimacy they want, can refuse or stop unwanted contact, and acts consistently with prior values."
+          "body": ". Assess both residents' capacity.** Right: individualized evaluation of both participants for partner recognition, understanding of the specific intimacy, voluntariness, ability to refuse, and absence of undue influence guides a safe, dignified facility plan while engaging family concerns openly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Restrict contact per the daughter's request.** Listen to the daughter's concerns and explore prior values, but a health care proxy cannot serve as a surrogate decision maker for sexual consent."
+          "body": ". Restrict contact per the daughter's request.** A health care proxy cannot serve as a surrogate decision-maker for sexual relations, even though listening to the daughter's perspective helps understand the resident's prior values and family concerns. This would be right if the decision concerned a medical intervention for a resident proven to lack medical decisional capacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Allow to continue without assessment.** Intimate expression may be healthy and desired, but cognitive impairment in both residents requires verifying mutual understanding, voluntariness, and safety."
+          "body": ". Allow to continue without assessment.** Sexual expression can be healthy in long-term care, yet cognitive impairment in both residents—especially moderate dementia in one partner—requires verifying mutual recognition, voluntariness, and physical safety first. This would be right if both residents had intact cognition and mutually consented with no safety concerns."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The most appropriate initial step is to assess both residents' capacity to consent to the specific intimate activity.** Capacity for sexual consent is partner-, act-, and time-specific and balances respect for privacy and autonomy against protection from coercion or harm.\n"
+        "text": "Intimate relationships among long-term care residents require balancing respect for autonomy, privacy, and dignity against protection from coercion, exploitation, and physical harm. **Sexual consent capacity in cognitive impairment is partner-, act-, and time-specific, and clinicians must assess each participant individually because no surrogate decision-maker can grant or withhold sexual consent on another adult's behalf.** Assessment evaluates whether each resident recognizes the partner and relationship without mistaken identity, can name or describe the desired intimate activity (with a different threshold for kissing than intercourse), can say 'no' or physically stop unwanted contact, can articulate how they would react if the relationship ends, and acts consistently with prior beliefs, while the facility also evaluates coercion, safety, privacy, and staff or family concerns.\n\nBoth residents have cognitive impairment—mild cognitive impairment in the woman and moderate dementia in the man—and the daughter demands immediate separation. Neither the diagnoses nor the daughter's distress settles voluntariness or safety; assessing both residents' capacity for this specific relationship is the required initial step before deciding whether to support privacy or intervene.\n"
       },
       {
         "options": [
@@ -53595,7 +53595,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch. 72, pp. 1108–1109, Table 72-8, and Ch. 37, p. 549."
+        "text": "\nTrap: assuming a health care proxy can veto intimate contact or imposing a blanket ban before checking whether both residents have capacity for this specific relationship.\n\nReference · Hazzard 8e, pp. 549, 1108–1109, Tables 72-7, 72-8."
       }
     ],
     "content_changed": true,
@@ -54174,7 +54174,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Assess the patient’s current capacity to consent to the specific sexual activity**, because sexual consent capacity in dementia depends on partner recognition, understanding of the specific act, voluntariness, and the ability to decline. Because her recognition of her husband fluctuates, clinicians should also support his concerns and discuss mutually welcome nonsexual forms of intimacy when confusion occurs.\n\n**A. Conclude incapacity from diagnosis** — Early Alzheimer disease does not automatically abolish capacity to consent to all intimacy; assessment must be individualized and activity-specific.\n**B. Rely on intermittent recognition alone** — Recognizing a spouse is one important component of Table 72-8, but does not by itself establish understanding of the act or ability to refuse.\n**C. Assess current activity-specific capacity** — Determine whether she recognizes her husband at the time, understands the intimacy involved, wants the contact, and can say no or stop the activity.\n**D. Accept spousal surrogate consent** — There are no surrogate decision-makers for sexual relations; a spouse cannot grant substitute consent on the other partner’s behalf.\n\nReference · Hazzard 8e, ch. 37, p. 549, and ch. 72, pp. 1108–1109, Table 72-8.",
+    "explanation": "Cognitive impairment does not automatically abolish sexuality or the ability to consent to intimacy, yet fluctuating recognition of a spouse raises genuine ethical concern about voluntariness and mistaken identity. **Capacity to consent to sexual activity in dementia must be assessed individually for the specific act and moment, verifying partner recognition, understanding of the contact, voluntariness, and the ability to decline or stop.** Because there are no surrogate decision-makers for sexual relations, clinicians should also support an uneasy spouse, explore the context of dementia-related confusion, and discuss mutually welcome nonsexual expressions of intimacy—such as holding hands, touching, or massage—when recognition falters.\n\nThe patient has early Alzheimer disease, initiates sexual contact, and intermittently fails to recognize her husband, leaving him uneasy. Diagnosis alone does not rule out consent, nor does intermittent recognition guarantee capacity at every moment; assessing her current act-specific capacity directly addresses both her autonomy and his concern.\n\n**A. Conclude incapacity from diagnosis.** Early Alzheimer disease does not globally negate capacity to consent to intimacy; many partnered older adults with mild dementia retain act-specific capacity. This would be right if an individualized evaluation showed she consistently failed to recognize her partner, understand the act, or refuse unwanted contact.\n**B. Rely on intermittent recognition alone.** Knowing the partner and relationship is one essential component of sexual consent, yet intermittent recognition neither confirms recognition during a given encounter nor establishes understanding of the act and ability to say 'no.' This would be right if she consistently recognized her husband and met all other components of sexual consent capacity for that act.\n**C. Assess current act-specific capacity.** Right: evaluating whether she currently recognizes her husband, understands the specific intimate activity, desires it voluntarily, and can decline or stop unwanted contact respects her dignity while guiding counseling on nonsexual intimacy when she is confused.\n**D. Accept spousal surrogate consent.** Surrogate decision-making does not extend to sexual relations; a spouse cannot grant substitute consent on the other partner's behalf. This would be right if the decision involved medical care for an incapacitated spouse under a valid health care proxy.\n\nTrap: treating either the dementia diagnosis or partial partner recognition as an all-or-nothing verdict instead of assessing current, act-specific sexual consent capacity and supporting nonsexual intimacy during episodes of confusion.\n\nReference · Hazzard 8e, pp. 549, 1108–1109, Table 72-8.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -54195,34 +54195,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Conclude incapacity from diagnosis** — Early Alzheimer disease does not automatically abolish capacity to consent to all intimacy; assessment must be individualized and activity-specific."
+          "body": ". Conclude incapacity from diagnosis.** Early Alzheimer disease does not globally negate capacity to consent to intimacy; many partnered older adults with mild dementia retain act-specific capacity. This would be right if an individualized evaluation showed she consistently failed to recognize her partner, understand the act, or refuse unwanted contact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Rely on intermittent recognition alone** — Recognizing a spouse is one important component of Table 72-8, but does not by itself establish understanding of the act or ability to refuse."
+          "body": ". Rely on intermittent recognition alone.** Knowing the partner and relationship is one essential component of sexual consent, yet intermittent recognition neither confirms recognition during a given encounter nor establishes understanding of the act and ability to say 'no.' This would be right if she consistently recognized her husband and met all other components of sexual consent capacity for that act."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess current activity-specific capacity** — Determine whether she recognizes her husband at the time, understands the intimacy involved, wants the contact, and can say no or stop the activity."
+          "body": ". Assess current act-specific capacity.** Right: evaluating whether she currently recognizes her husband, understands the specific intimate activity, desires it voluntarily, and can decline or stop unwanted contact respects her dignity while guiding counseling on nonsexual intimacy when she is confused."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Accept spousal surrogate consent** — There are no surrogate decision-makers for sexual relations; a spouse cannot grant substitute consent on the other partner’s behalf."
+          "body": ". Accept spousal surrogate consent.** Surrogate decision-making does not extend to sexual relations; a spouse cannot grant substitute consent on the other partner's behalf. This would be right if the decision involved medical care for an incapacitated spouse under a valid health care proxy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Assess the patient’s current capacity to consent to the specific sexual activity**, because sexual consent capacity in dementia depends on partner recognition, understanding of the specific act, voluntariness, and the ability to decline. Because her recognition of her husband fluctuates, clinicians should also support his concerns and discuss mutually welcome nonsexual forms of intimacy when confusion occurs.\n"
+        "text": "Cognitive impairment does not automatically abolish sexuality or the ability to consent to intimacy, yet fluctuating recognition of a spouse raises genuine ethical concern about voluntariness and mistaken identity. **Capacity to consent to sexual activity in dementia must be assessed individually for the specific act and moment, verifying partner recognition, understanding of the contact, voluntariness, and the ability to decline or stop.** Because there are no surrogate decision-makers for sexual relations, clinicians should also support an uneasy spouse, explore the context of dementia-related confusion, and discuss mutually welcome nonsexual expressions of intimacy—such as holding hands, touching, or massage—when recognition falters.\n\nThe patient has early Alzheimer disease, initiates sexual contact, and intermittently fails to recognize her husband, leaving him uneasy. Diagnosis alone does not rule out consent, nor does intermittent recognition guarantee capacity at every moment; assessing her current act-specific capacity directly addresses both her autonomy and his concern.\n"
       },
       {
         "options": [
@@ -54245,7 +54245,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 37, p. 549, and ch. 72, pp. 1108–1109, Table 72-8."
+        "text": "\nTrap: treating either the dementia diagnosis or partial partner recognition as an all-or-nothing verdict instead of assessing current, act-specific sexual consent capacity and supporting nonsexual intimacy during episodes of confusion.\n\nReference · Hazzard 8e, pp. 549, 1108–1109, Table 72-8."
       }
     ],
     "content_changed": true
@@ -76182,7 +76182,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Begin by exploring what the request for maximal care means to the patient and his family**, so recommendations can be grounded in his values and acceptable outcomes. Severe illness and frailty inform prognosis, but clinicians should not assume a patient’s preferences without asking.\n\n**A. Recommend DNR from disease severity** — Advanced COPD, frailty, and poor response to antibiotics inform likely outcomes of resuscitation, but treatment recommendations must follow exploration of his goals.\n**B. Recommend comfort care immediately** — Comfort-focused care may prove appropriate, yet proposing a transition before learning what outcomes he values bypasses shared decision-making.\n**C. Explore meaning of maximal care** — Clarify with the patient (if capacitated) and his daughter what outcomes he hopes for, what burdens he would avoid, and which interventions are clinically meaningful.\n**D. Defer until pneumonia resolves** — Ongoing antibiotics and oxygen do not preclude a timely goals-of-care conversation, especially when clinical trajectory is not improving.\n\nReference · Hazzard 8e, ch. 72, pp. 1098 and 1102–1103.",
+    "explanation": "Older adults hold diverse values about life prolongation, independence, and acceptable burdens, so severe illness or frailty informs prognosis without telling clinicians what a patient values. **A goals-of-care discussion should begin by exploring what 'doing everything' means to the patient and family—what outcomes matter most and what burdens are acceptable—before recommending specific treatment limits.** Under the Age-Friendly Health Systems 4Ms framework, eliciting what Matters to the patient anchors shared decision-making; clinicians should avoid calling care 'futile' and instead evaluate which interventions are clinically meaningful for those goals.\n\nThis 83-year-old man has advanced chronic obstructive pulmonary disease (FEV1 30% predicted), coronary disease, moderate frailty (Clinical Frailty Scale 6), no advance directive, and poor response after 48 hours of pneumonia treatment while his daughter asks to 'do everything.' Jumping straight to a do-not-resuscitate order or comfort-only transition skips discovering his own preferences (assuming he has capacity) and clarifying what his daughter hopes maximal care will achieve.\n\n**A. Recommend DNR from disease severity.** Severe lung disease, frailty, and limited early response inform resuscitation prognosis, yet recommending code-status limits before exploring the patient's goals bypasses shared decision-making. This would be right if the patient and family had already expressed that avoiding prolonged ventilator dependence or prioritizing comfort mattered most.\n**B. Recommend comfort care immediately.** Transitioning to comfort-focused care may ultimately fit his wishes, but proposing it before asking what outcomes he values imposes clinicians' assumptions about acceptable quality of life. This would be right after goals exploration confirmed he prioritized comfort over further hospital escalation.\n**C. Explore meaning of maximal care.** Right: asking the patient (if capacitated) and his daughter what 'doing everything' means—hoped-for function, feared outcomes, and acceptable burdens—creates the foundation for clinically meaningful, goal-concordant recommendations.\n**D. Defer until pneumonia resolves.** Lack of clinical improvement at 48 hours makes a timely goals-of-care conversation more urgent, because waiting risks acute respiratory decompensation before preferences are known. This would be right if a patient were transiently delirious and medically stable enough to delay a non-urgent preference discussion until lucidity returned.\n\nTrap: responding to frailty and poor early response by jumping straight to a DNR or comfort-care recommendation before clarifying what 'doing everything' actually means to the patient and family.\n\nReference · Hazzard 8e, pp. 1098, 1102–1103; Harrison 22e, pp. 70, 77.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -76203,34 +76203,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recommend DNR from disease severity** — Advanced COPD, frailty, and poor response to antibiotics inform likely outcomes of resuscitation, but treatment recommendations must follow exploration of his goals."
+          "body": ". Recommend DNR from disease severity.** Severe lung disease, frailty, and limited early response inform resuscitation prognosis, yet recommending code-status limits before exploring the patient's goals bypasses shared decision-making. This would be right if the patient and family had already expressed that avoiding prolonged ventilator dependence or prioritizing comfort mattered most."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recommend comfort care immediately** — Comfort-focused care may prove appropriate, yet proposing a transition before learning what outcomes he values bypasses shared decision-making."
+          "body": ". Recommend comfort care immediately.** Transitioning to comfort-focused care may ultimately fit his wishes, but proposing it before asking what outcomes he values imposes clinicians' assumptions about acceptable quality of life. This would be right after goals exploration confirmed he prioritized comfort over further hospital escalation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Explore meaning of maximal care** — Clarify with the patient (if capacitated) and his daughter what outcomes he hopes for, what burdens he would avoid, and which interventions are clinically meaningful."
+          "body": ". Explore meaning of maximal care.** Right: asking the patient (if capacitated) and his daughter what 'doing everything' means—hoped-for function, feared outcomes, and acceptable burdens—creates the foundation for clinically meaningful, goal-concordant recommendations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer until pneumonia resolves** — Ongoing antibiotics and oxygen do not preclude a timely goals-of-care conversation, especially when clinical trajectory is not improving."
+          "body": ". Defer until pneumonia resolves.** Lack of clinical improvement at 48 hours makes a timely goals-of-care conversation more urgent, because waiting risks acute respiratory decompensation before preferences are known. This would be right if a patient were transiently delirious and medically stable enough to delay a non-urgent preference discussion until lucidity returned."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Begin by exploring what the request for maximal care means to the patient and his family**, so recommendations can be grounded in his values and acceptable outcomes. Severe illness and frailty inform prognosis, but clinicians should not assume a patient’s preferences without asking.\n"
+        "text": "Older adults hold diverse values about life prolongation, independence, and acceptable burdens, so severe illness or frailty informs prognosis without telling clinicians what a patient values. **A goals-of-care discussion should begin by exploring what 'doing everything' means to the patient and family—what outcomes matter most and what burdens are acceptable—before recommending specific treatment limits.** Under the Age-Friendly Health Systems 4Ms framework, eliciting what Matters to the patient anchors shared decision-making; clinicians should avoid calling care 'futile' and instead evaluate which interventions are clinically meaningful for those goals.\n\nThis 83-year-old man has advanced chronic obstructive pulmonary disease (FEV1 30% predicted), coronary disease, moderate frailty (Clinical Frailty Scale 6), no advance directive, and poor response after 48 hours of pneumonia treatment while his daughter asks to 'do everything.' Jumping straight to a do-not-resuscitate order or comfort-only transition skips discovering his own preferences (assuming he has capacity) and clarifying what his daughter hopes maximal care will achieve.\n"
       },
       {
         "options": [
@@ -76253,7 +76253,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 72, pp. 1098 and 1102–1103."
+        "text": "\nTrap: responding to frailty and poor early response by jumping straight to a DNR or comfort-care recommendation before clarifying what 'doing everything' actually means to the patient and family.\n\nReference · Hazzard 8e, pp. 1098, 1102–1103; Harrison 22e, pp. 70, 77."
       }
     ],
     "content_changed": true
@@ -137908,7 +137908,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Ask the patient privately through a professional interpreter what information she wants to receive** about her condition and whom she wants involved. While clinicians should listen to the family’s reasons and respect cultural preferences if the patient herself prefers nondisclosure, values vary within every cultural group and must never be assumed.\n\n**A. Withhold to honor daughter’s request** — The daughter’s concerns deserve a respectful hearing, but a family request alone cannot override an inquiring patient’s right to decide how much to know.\n**B. Disclose diagnosis and prognosis immediately** — Because the patient has asked what is happening, answer honestly while first gauging her perception and desired level of detail (SPIKES invitation step).\n**C. Ask the patient privately what she wants** — Obtaining the patient’s invitation via a professional interpreter respects both her autonomy to know and her right to decline details or delegate to family.\n**D. Follow family norm and call it infection** — Older adults within any cultural background hold heterogeneous views; assuming nondisclosure or misrepresenting cancer as infection violates patient-centered care.\n\nReference · Hazzard 8e, ch. 72, pp. 1098 and 1101–1102, Table 72-3.",
+    "explanation": "In patient-centered care, patients should be offered the opportunity to learn about their medical condition while also retaining the right to decline details or delegate disclosure to family members. **When a family requests nondisclosure on cultural grounds, clinicians should listen respectfully to the family's reasons and then ask the patient privately—using a professional interpreter if needed—what information she wants to receive and whom she wants involved.** Older adults within every cultural or ethnic group hold heterogeneous views, so clinicians must not assume a preference for nondisclosure, nor force unwanted diagnostic details without permission (the Invitation step of SPIKES).\n\nHere the daughter asks to conceal pancreatic cancer and call it an infection as a cultural practice, while the patient herself directly asks what is happening to her through an interpreter. Asking her privately via the professional interpreter how much she wants to know honors both her autonomy to receive truthful information and her right to decline details or defer to her family.\n\n**A. Withhold to honor daughter's request.** Exploring why the daughter fears disclosure (such as distress or prior family statements) is important, but a relative's request alone cannot override an inquiring, capacitated patient's right to decide what she wants to know. This would be right if the patient herself had previously directed clinicians to share serious medical information with her daughter instead of her.\n**B. Disclose diagnosis and prognosis immediately.** Because the patient asked what is happening, honesty is owed, yet abruptly delivering full diagnostic and prognostic details skips gauging her perception and desired level of detail (SPIKES Perception and Invitation steps). This would be right immediately after she confirms she wants full diagnostic and prognostic details.\n**C. Ask the patient privately what she wants.** Right: privately exploring her understanding and information preferences through a professional interpreter respects individual autonomy without stereotyping cultural norms or imposing unwanted information.\n**D. Follow family norm and call it infection.** Active deception violates trust and informed consent, and cultural background never guarantees uniform attitudes toward serious illness disclosure. This would be right in no standard patient-centered setting; even when a patient waives detailed disclosure, clinicians do not fabricate a false diagnosis.\n\nTrap: either stereotyping cultural norms by complying automatically with family-requested deception, or blurting out full prognosis without first checking the patient's Invitation.\n\nReference · Hazzard 8e, pp. 1098, 1101–1102, Table 72-3; Harrison 22e, pp. 70, 77.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -137929,34 +137929,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold to honor daughter’s request** — The daughter’s concerns deserve a respectful hearing, but a family request alone cannot override an inquiring patient’s right to decide how much to know."
+          "body": ". Withhold to honor daughter's request.** Exploring why the daughter fears disclosure (such as distress or prior family statements) is important, but a relative's request alone cannot override an inquiring, capacitated patient's right to decide what she wants to know. This would be right if the patient herself had previously directed clinicians to share serious medical information with her daughter instead of her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Disclose diagnosis and prognosis immediately** — Because the patient has asked what is happening, answer honestly while first gauging her perception and desired level of detail (SPIKES invitation step)."
+          "body": ". Disclose diagnosis and prognosis immediately.** Because the patient asked what is happening, honesty is owed, yet abruptly delivering full diagnostic and prognostic details skips gauging her perception and desired level of detail (SPIKES Perception and Invitation steps). This would be right immediately after she confirms she wants full diagnostic and prognostic details."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ask the patient privately what she wants** — Obtaining the patient’s invitation via a professional interpreter respects both her autonomy to know and her right to decline details or delegate to family."
+          "body": ". Ask the patient privately what she wants.** Right: privately exploring her understanding and information preferences through a professional interpreter respects individual autonomy without stereotyping cultural norms or imposing unwanted information."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Follow family norm and call it infection** — Older adults within any cultural background hold heterogeneous views; assuming nondisclosure or misrepresenting cancer as infection violates patient-centered care."
+          "body": ". Follow family norm and call it infection.** Active deception violates trust and informed consent, and cultural background never guarantees uniform attitudes toward serious illness disclosure. This would be right in no standard patient-centered setting; even when a patient waives detailed disclosure, clinicians do not fabricate a false diagnosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Ask the patient privately through a professional interpreter what information she wants to receive** about her condition and whom she wants involved. While clinicians should listen to the family’s reasons and respect cultural preferences if the patient herself prefers nondisclosure, values vary within every cultural group and must never be assumed.\n"
+        "text": "In patient-centered care, patients should be offered the opportunity to learn about their medical condition while also retaining the right to decline details or delegate disclosure to family members. **When a family requests nondisclosure on cultural grounds, clinicians should listen respectfully to the family's reasons and then ask the patient privately—using a professional interpreter if needed—what information she wants to receive and whom she wants involved.** Older adults within every cultural or ethnic group hold heterogeneous views, so clinicians must not assume a preference for nondisclosure, nor force unwanted diagnostic details without permission (the Invitation step of SPIKES).\n\nHere the daughter asks to conceal pancreatic cancer and call it an infection as a cultural practice, while the patient herself directly asks what is happening to her through an interpreter. Asking her privately via the professional interpreter how much she wants to know honors both her autonomy to receive truthful information and her right to decline details or defer to her family.\n"
       },
       {
         "options": [
@@ -137979,7 +137979,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 72, pp. 1098 and 1101–1102, Table 72-3."
+        "text": "\nTrap: either stereotyping cultural norms by complying automatically with family-requested deception, or blurting out full prognosis without first checking the patient's Invitation.\n\nReference · Hazzard 8e, pp. 1098, 1101–1102, Table 72-3; Harrison 22e, pp. 70, 77."
       }
     ],
     "content_changed": true
@@ -144799,7 +144799,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Capacity to decide about a feeding tube is decision-specific and may fluctuate with alertness; even without written advance directives, clinicians must first clarify the patient's own wishes. **Assess the patient's capacity during a lucid period, verify her understanding of risks and alternatives, and document her preferences.**\n\n**A. Place a feeding tube at the daughter's request.** Surrogate decision-making applies only when the patient lacks capacity; the patient's own capacity must first be assessed during a lucid interval.\n**B. Assess capacity during a lucid period.** Evaluate whether she understands the risks, benefits, and alternatives and can reason about her choice; a capable patient may refuse treatment even when family or clinicians disagree.\n**C. Maintain NPO status indefinitely.** Temporary aspiration precautions require reassessment and an agreed care plan rather than leaving nutrition and patient wishes unresolved indefinitely.\n**D. Consult the ethics committee for a binding order.** Ethics consultation helps clarify ethically justifiable options in unresolved conflict; it does not issue binding orders or replace bedside capacity assessment.\n\nReference · Hazzard 8e, Ch. 10, p. 151, and Ch. 72, pp. 1097–1099 and 1102–1103, Table 72-1.",
+    "explanation": "Decisional capacity is task-specific and time-specific: it evaluates four abilities—understanding, appreciation, reasoning, and expressing a choice—for a particular decision at a particular moment, and it may fluctuate during acute illness or neurodegenerative disease. **When cognition fluctuates, clinicians must assess decision-making capacity during a lucid period rather than defaulting to a surrogate, and document the patient's informed preferences.** A patient with capacity for the specific decision may refuse a recommended intervention such as a feeding tube even without a written advance directive and even when family or clinicians disagree; ethics consultation helps clarify justifiable options in unresolved conflict but does not issue binding treatment orders.\n\nThe patient has advanced Parkinson disease and aspiration pneumonia with fluctuating cognition, yet during lucid intervals consistently states she would rather die than have a feeding tube, while her daughter dismisses her as confused. Because a feeding tube is non-emergent and the patient has lucid periods, assessing her capacity during lucidity and documenting her choice directly settles whether she can decide for herself (and preserves clear evidence of her values if she later loses capacity).\n\n**A. Place a feeding tube at daughter's request.** Surrogate decision-making applies when a patient lacks capacity for the specific decision; assuming incapacity without a lucid-period assessment overrides patient autonomy. This would be right if a formal capacity evaluation showed persistent incapacity and substituted judgment or best interest favored tube feeding.\n**B. Assess capacity during a lucid period.** Right: testing whether she understands risks, benefits, and alternatives, appreciates personal consequences, reasons within her values, and states a consistent choice during lucidity honors autonomy and documents her wishes.\n**C. Maintain NPO status indefinitely.** Temporary aspiration precautions are reasonable during acute evaluation, but leaving nutrition and goals unresolved indefinitely while awaiting family consensus causes avoidable harm and ignores the patient's own voice. This would be right briefly over hours while stabilizing acute delirium before a capacity evaluation.\n**D. Consult ethics committee for binding order.** Clinical ethics consultants use structured frameworks (such as CASES) to clarify value conflicts and ethically justifiable options; they advise teams and families rather than replacing bedside capacity assessment or issuing binding orders. This would be right as an advisory consult if an unresolved value conflict persisted after capacity assessment and family meetings.\n\nTrap: treating fluctuating cognition or the absence of a written advance directive as grounds to hand authority immediately to a disagreeing relative instead of assessing capacity when the patient is lucid.\n\nReference · Hazzard 8e, pp. 151–152, 1097–1099, 1102–1103, Tables 10-1, 72-1; Harrison 22e, pp. 70–71.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -144812,34 +144812,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Place a feeding tube at the daughter's request.** Surrogate decision-making applies only when the patient lacks capacity; the patient's own capacity must first be assessed during a lucid interval."
+          "body": ". Place a feeding tube at daughter's request.** Surrogate decision-making applies when a patient lacks capacity for the specific decision; assuming incapacity without a lucid-period assessment overrides patient autonomy. This would be right if a formal capacity evaluation showed persistent incapacity and substituted judgment or best interest favored tube feeding."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assess capacity during a lucid period.** Evaluate whether she understands the risks, benefits, and alternatives and can reason about her choice; a capable patient may refuse treatment even when family or clinicians disagree."
+          "body": ". Assess capacity during a lucid period.** Right: testing whether she understands risks, benefits, and alternatives, appreciates personal consequences, reasons within her values, and states a consistent choice during lucidity honors autonomy and documents her wishes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Maintain NPO status indefinitely.** Temporary aspiration precautions require reassessment and an agreed care plan rather than leaving nutrition and patient wishes unresolved indefinitely."
+          "body": ". Maintain NPO status indefinitely.** Temporary aspiration precautions are reasonable during acute evaluation, but leaving nutrition and goals unresolved indefinitely while awaiting family consensus causes avoidable harm and ignores the patient's own voice. This would be right briefly over hours while stabilizing acute delirium before a capacity evaluation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Consult the ethics committee for a binding order.** Ethics consultation helps clarify ethically justifiable options in unresolved conflict; it does not issue binding orders or replace bedside capacity assessment."
+          "body": ". Consult ethics committee for binding order.** Clinical ethics consultants use structured frameworks (such as CASES) to clarify value conflicts and ethically justifiable options; they advise teams and families rather than replacing bedside capacity assessment or issuing binding orders. This would be right as an advisory consult if an unresolved value conflict persisted after capacity assessment and family meetings."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Capacity to decide about a feeding tube is decision-specific and may fluctuate with alertness; even without written advance directives, clinicians must first clarify the patient's own wishes. **Assess the patient's capacity during a lucid period, verify her understanding of risks and alternatives, and document her preferences.**\n"
+        "text": "Decisional capacity is task-specific and time-specific: it evaluates four abilities—understanding, appreciation, reasoning, and expressing a choice—for a particular decision at a particular moment, and it may fluctuate during acute illness or neurodegenerative disease. **When cognition fluctuates, clinicians must assess decision-making capacity during a lucid period rather than defaulting to a surrogate, and document the patient's informed preferences.** A patient with capacity for the specific decision may refuse a recommended intervention such as a feeding tube even without a written advance directive and even when family or clinicians disagree; ethics consultation helps clarify justifiable options in unresolved conflict but does not issue binding treatment orders.\n\nThe patient has advanced Parkinson disease and aspiration pneumonia with fluctuating cognition, yet during lucid intervals consistently states she would rather die than have a feeding tube, while her daughter dismisses her as confused. Because a feeding tube is non-emergent and the patient has lucid periods, assessing her capacity during lucidity and documenting her choice directly settles whether she can decide for herself (and preserves clear evidence of her values if she later loses capacity).\n"
       },
       {
         "options": [
@@ -144862,7 +144862,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch. 10, p. 151, and Ch. 72, pp. 1097–1099 and 1102–1103, Table 72-1."
+        "text": "\nTrap: treating fluctuating cognition or the absence of a written advance directive as grounds to hand authority immediately to a disagreeing relative instead of assessing capacity when the patient is lucid.\n\nReference · Hazzard 8e, pp. 151–152, 1097–1099, 1102–1103, Tables 10-1, 72-1; Harrison 22e, pp. 70–71."
       }
     ],
     "sourceChecked": {
@@ -144982,7 +144982,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Discuss quality of life, potential benefits, and treatment burdens with her daughter as surrogate** so the antimicrobial decision reflects what the patient would value. In serious chronic illness, antibiotics can carry risks such as resistant organisms, Clostridioides difficile infection, and treatment burden that must be weighed against recurrent infection and delirium.\n\n**A. Start prophylaxis from recurrence history** — Recurrent UTI-associated delirium makes prevention worth considering, but initiating antibiotics without weighing burdens against her goals skips shared decision-making.\n**B. Decline prophylaxis for resistance risks** — Selection of antimicrobial resistance and adverse effects are important burdens to weigh, not unilateral reasons to exclude a goals-based discussion.\n**C. Discuss quality of life and tradeoffs** — Guiding the surrogate through substituted judgment or best interest—weighing preserved daily enjoyment against antibiotic risks—embodies shared decision-making.\n**D. Request ethics consultation to select plan** — The clinical team and surrogate should hold a direct shared decision-making discussion first; ethics consultation is reserved for unresolved value conflicts.\n\nReference · Hazzard 8e, ch. 72, pp. 1098 and 1102–1103.",
+    "explanation": "In chronic progressive illness when a patient cannot express preferences, shared decision-making brings the clinical team and surrogate together to align medical choices with the patient's values (substituted judgment) or objectively weighed benefits and burdens (best interests). **Deciding whether to use preventive antibiotics in moderate dementia requires discussing quality of life, expected benefits, and treatment burdens with the surrogate rather than prescribing or declining unilaterally.** Antimicrobials in serious chronic illness carry individual and societal risks—including multidrug-resistant organisms, *Clostridioides difficile* infection, drug adverse effects, and medication burden—that must be weighed against recurrent infection-triggered delirium and preserved daily enjoyment.\n\nThis 76-year-old woman has moderate Alzheimer disease, enjoys daily life with family between episodes of UTI-associated delirium, cannot voice preferences herself, and her daughter asks about prophylaxis. Neither automatic prescribing nor unilateral refusal reflects shared decision-making; engaging her daughter as surrogate to weigh quality of life, infection recurrence, and antibiotic harms is the proper process.\n\n**A. Start prophylaxis from recurrence history.** Recurrent UTI-triggered delirium makes prevention worth discussing, yet initiating chronic antibiotics unilaterally skips weighing resistance, *Clostridioides difficile* risk, and non-antibiotic options with the surrogate. This would be right after a shared decision confirmed prophylaxis matched her goals and non-antibiotic strategies had been reviewed.\n**B. Decline prophylaxis for resistance risks.** Antimicrobial stewardship and adverse effects are weighty burdens to explain transparently, but refusing to discuss the option unilaterally excludes the surrogate from weighing what matters most to the patient. This would be right if a clinical intervention had no physiologic rationale or had already failed.\n**C. Discuss quality of life and tradeoffs.** Right: partnering with her daughter to weigh preserved daily enjoyment and delirium prevention against antimicrobial resistance, *Clostridioides difficile* infection, and treatment burden embodies shared surrogate decision-making.\n**D. Request ethics consultation to select plan.** Ethics committees assist when direct communication leaves an intractable conflict in values between stakeholders; they do not substitute for routine shared decision-making. This would be right if a deep, unresolved value disagreement persisted between family and team after thorough goals discussions.\n\nTrap: picking a unilateral 'yes' (for delirium) or unilateral 'no' (for stewardship) when the stem asks which process follows shared decision-making.\n\nReference · Hazzard 8e, pp. 1098, 1102–1103; Harrison 22e, pp. 70–71.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -145003,34 +145003,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start prophylaxis from recurrence history** — Recurrent UTI-associated delirium makes prevention worth considering, but initiating antibiotics without weighing burdens against her goals skips shared decision-making."
+          "body": ". Start prophylaxis from recurrence history.** Recurrent UTI-triggered delirium makes prevention worth discussing, yet initiating chronic antibiotics unilaterally skips weighing resistance, *Clostridioides difficile* risk, and non-antibiotic options with the surrogate. This would be right after a shared decision confirmed prophylaxis matched her goals and non-antibiotic strategies had been reviewed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Decline prophylaxis for resistance risks** — Selection of antimicrobial resistance and adverse effects are important burdens to weigh, not unilateral reasons to exclude a goals-based discussion."
+          "body": ". Decline prophylaxis for resistance risks.** Antimicrobial stewardship and adverse effects are weighty burdens to explain transparently, but refusing to discuss the option unilaterally excludes the surrogate from weighing what matters most to the patient. This would be right if a clinical intervention had no physiologic rationale or had already failed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Discuss quality of life and tradeoffs** — Guiding the surrogate through substituted judgment or best interest—weighing preserved daily enjoyment against antibiotic risks—embodies shared decision-making."
+          "body": ". Discuss quality of life and tradeoffs.** Right: partnering with her daughter to weigh preserved daily enjoyment and delirium prevention against antimicrobial resistance, *Clostridioides difficile* infection, and treatment burden embodies shared surrogate decision-making."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Request ethics consultation to select plan** — The clinical team and surrogate should hold a direct shared decision-making discussion first; ethics consultation is reserved for unresolved value conflicts."
+          "body": ". Request ethics consultation to select plan.** Ethics committees assist when direct communication leaves an intractable conflict in values between stakeholders; they do not substitute for routine shared decision-making. This would be right if a deep, unresolved value disagreement persisted between family and team after thorough goals discussions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Discuss quality of life, potential benefits, and treatment burdens with her daughter as surrogate** so the antimicrobial decision reflects what the patient would value. In serious chronic illness, antibiotics can carry risks such as resistant organisms, Clostridioides difficile infection, and treatment burden that must be weighed against recurrent infection and delirium.\n"
+        "text": "In chronic progressive illness when a patient cannot express preferences, shared decision-making brings the clinical team and surrogate together to align medical choices with the patient's values (substituted judgment) or objectively weighed benefits and burdens (best interests). **Deciding whether to use preventive antibiotics in moderate dementia requires discussing quality of life, expected benefits, and treatment burdens with the surrogate rather than prescribing or declining unilaterally.** Antimicrobials in serious chronic illness carry individual and societal risks—including multidrug-resistant organisms, *Clostridioides difficile* infection, drug adverse effects, and medication burden—that must be weighed against recurrent infection-triggered delirium and preserved daily enjoyment.\n\nThis 76-year-old woman has moderate Alzheimer disease, enjoys daily life with family between episodes of UTI-associated delirium, cannot voice preferences herself, and her daughter asks about prophylaxis. Neither automatic prescribing nor unilateral refusal reflects shared decision-making; engaging her daughter as surrogate to weigh quality of life, infection recurrence, and antibiotic harms is the proper process.\n"
       },
       {
         "options": [
@@ -145053,7 +145053,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 72, pp. 1098 and 1102–1103."
+        "text": "\nTrap: picking a unilateral 'yes' (for delirium) or unilateral 'no' (for stewardship) when the stem asks which process follows shared decision-making.\n\nReference · Hazzard 8e, pp. 1098, 1102–1103; Harrison 22e, pp. 70–71."
       }
     ],
     "content_changed": true
@@ -145167,7 +145167,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Honor the patient’s informed refusal of dialysis and align ongoing care with her goals**, because a patient with decision-specific capacity has the ethical and legal right to decline treatment even when clinicians or family members disagree. Offer supportive management and revisit her concerns without overriding her decision.\n\n**A. Proceed under daughter’s surrogate authorization** — A surrogate decision-maker only steps in when a patient lacks decisional capacity; here the patient has confirmed capacity to refuse dialysis.\n**B. Honor informed refusal and align care** — She understands the risks, benefits, and alternatives and has articulated a consistent value-based refusal; care should focus on medical and comfort measures matching her goals.\n**C. Initiate a time-limited dialysis trial** — A time-limited trial is an option only if the capacitated patient consents to it, not an intervention imposed over her refusal.\n**D. Initiate dialysis based on POLST silence** — A POLST guides care when a patient cannot speak for herself; silence regarding dialysis never overrides a capacitated patient’s contemporaneous refusal.\n\nReference · Hazzard 8e, ch. 72, pp. 1097–1099 and 1102–1103.",
+    "explanation": "Respect for autonomy entails honoring an informed, voluntary refusal of life-sustaining treatment by a patient who possesses decision-specific capacity, even when family members or clinicians disagree with the choice. **When a patient with confirmed decisional capacity refuses dialysis after understanding the risks, benefits, and alternatives, clinicians must honor that refusal and align supportive care with her goals.** Advance directives and Physician Orders for Life-Sustaining Treatment (POLST) forms guide care when a patient cannot speak for herself; they never override a capacitated patient's contemporaneous decision, nor can a surrogate step in while the patient retains capacity.\n\nThe stem establishes that the team has confirmed her capacity for this dialysis decision—she understands the risks, benefits, and alternatives and expresses a clear, value-based refusal shaped by her husband's experience—while her daughter urges dialysis out of concern that she is frightened. Exploring her fears and offering supportive medical and comfort management is appropriate, but proceeding over her informed refusal is not.\n\n**A. Proceed under daughter's authorization.** Surrogate authority activates when the patient lacks capacity for the specific decision; here capacity has been formally confirmed, so her daughter cannot override her refusal. This would be right if the patient were delirious or incapacitated and substituted judgment supported dialysis.\n**B. Honor informed refusal and align care.** Right: honoring a capacitated patient's informed refusal of dialysis while continuing medical and comfort-focused care consistent with her goals upholds self-determination and beneficent support.\n**C. Initiate a time-limited dialysis trial.** A time-limited trial can clarify prognosis and reversibility, yet it remains an invasive intervention that requires the capacitated patient's informed consent and cannot be imposed over refusal. This would be right if the patient agreed to a defined trial with clear reassessment criteria.\n**D. Initiate dialysis from POLST silence.** A POLST form is designed to guide care when the patient cannot communicate preferences; leaving dialysis unspecified does not authorize overriding a capacitated patient's present refusal. This would be right if an incapacitated patient's POLST explicitly selected full interventions and no contrary evidence existed.\n\nTrap: letting a POLST form's silence or a relative's concern about fear override a capacitated patient's documented, informed contemporaneous refusal.\n\nReference · Hazzard 8e, pp. 1097–1099, 1102–1103; Harrison 22e, pp. 70–71, 88.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -145188,34 +145188,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Proceed under daughter’s surrogate authorization** — A surrogate decision-maker only steps in when a patient lacks decisional capacity; here the patient has confirmed capacity to refuse dialysis."
+          "body": ". Proceed under daughter's authorization.** Surrogate authority activates when the patient lacks capacity for the specific decision; here capacity has been formally confirmed, so her daughter cannot override her refusal. This would be right if the patient were delirious or incapacitated and substituted judgment supported dialysis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Honor informed refusal and align care** — She understands the risks, benefits, and alternatives and has articulated a consistent value-based refusal; care should focus on medical and comfort measures matching her goals."
+          "body": ". Honor informed refusal and align care.** Right: honoring a capacitated patient's informed refusal of dialysis while continuing medical and comfort-focused care consistent with her goals upholds self-determination and beneficent support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Initiate a time-limited dialysis trial** — A time-limited trial is an option only if the capacitated patient consents to it, not an intervention imposed over her refusal."
+          "body": ". Initiate a time-limited dialysis trial.** A time-limited trial can clarify prognosis and reversibility, yet it remains an invasive intervention that requires the capacitated patient's informed consent and cannot be imposed over refusal. This would be right if the patient agreed to a defined trial with clear reassessment criteria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Initiate dialysis based on POLST silence** — A POLST guides care when a patient cannot speak for herself; silence regarding dialysis never overrides a capacitated patient’s contemporaneous refusal."
+          "body": ". Initiate dialysis from POLST silence.** A POLST form is designed to guide care when the patient cannot communicate preferences; leaving dialysis unspecified does not authorize overriding a capacitated patient's present refusal. This would be right if an incapacitated patient's POLST explicitly selected full interventions and no contrary evidence existed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Honor the patient’s informed refusal of dialysis and align ongoing care with her goals**, because a patient with decision-specific capacity has the ethical and legal right to decline treatment even when clinicians or family members disagree. Offer supportive management and revisit her concerns without overriding her decision.\n"
+        "text": "Respect for autonomy entails honoring an informed, voluntary refusal of life-sustaining treatment by a patient who possesses decision-specific capacity, even when family members or clinicians disagree with the choice. **When a patient with confirmed decisional capacity refuses dialysis after understanding the risks, benefits, and alternatives, clinicians must honor that refusal and align supportive care with her goals.** Advance directives and Physician Orders for Life-Sustaining Treatment (POLST) forms guide care when a patient cannot speak for herself; they never override a capacitated patient's contemporaneous decision, nor can a surrogate step in while the patient retains capacity.\n\nThe stem establishes that the team has confirmed her capacity for this dialysis decision—she understands the risks, benefits, and alternatives and expresses a clear, value-based refusal shaped by her husband's experience—while her daughter urges dialysis out of concern that she is frightened. Exploring her fears and offering supportive medical and comfort management is appropriate, but proceeding over her informed refusal is not.\n"
       },
       {
         "options": [
@@ -145238,7 +145238,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 72, pp. 1097–1099 and 1102–1103."
+        "text": "\nTrap: letting a POLST form's silence or a relative's concern about fear override a capacitated patient's documented, informed contemporaneous refusal.\n\nReference · Hazzard 8e, pp. 1097–1099, 1102–1103; Harrison 22e, pp. 70–71, 88."
       }
     ],
     "content_changed": true
@@ -151408,7 +151408,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Discontinue routine aneurysm surveillance and continue comfort-focused care**, because clinicians should evaluate whether an intervention is clinically meaningful and helps achieve the patient’s goals of care rather than offering every technically feasible test. When repair will not be pursued regardless of size, surveillance adds burden without benefit.\n\n**A. Continue annual ultrasound surveillance** — Routine monitoring provides no clinical benefit when detecting aneurysm growth would not alter management under his agreed goals.\n**B. Discontinue routine surveillance** — Stopping non-actionable imaging avoids unnecessary transport and testing burdens while preserving comfort-focused symptom care.\n**C. Increase ultrasound frequency** — Cognitive impairment (BIMS 8/15) does not create an indication to intensify surveillance for a condition that will not be repaired.\n**D. Refer for elective endovascular repair** — Pursuing aneurysm repair directly contradicts his confirmed preference for comfort-focused care and the individualized goals discussion.\n\nReference · Hazzard 8e, ch. 72, p. 1103.",
+    "explanation": "Goals-based care evaluates every test and treatment by whether it will meaningfully advance what the patient values, not merely whether it is technically feasible or standard in healthier populations. **Clinicians are not obligated to offer or continue surveillance tests whose results will not change management under the patient's agreed goals of care.** For frail older adults with comfort-focused goals, continuing non-actionable imaging adds transport, physical discomfort, and family anxiety without clinical benefit.\n\nThis 86-year-old nursing-home resident has moderate vascular dementia (BIMS 8/15), total dependence in activities of daily living, a stable 4.2-cm abdominal aortic aneurysm, and confirmed comfort-focused goals after an individualized discussion establishing that repair would not be pursued and ultrasound results would not alter care. Because surveillance cannot lead to a goal-concordant intervention, discontinuing routine ultrasound and focusing on comfort applies the goals-based principle directly.\n\n**A. Continue annual ultrasound surveillance.** Periodic imaging detects aneurysm expansion to time elective repair; once repair is ruled out under comfort-focused goals, continued scanning produces burden without actionable benefit. This would be right if the patient were a candidate for elective repair and valued life-prolonging surgical prevention.\n**B. Discontinue surveillance and continue comfort care.** Right: stopping imaging that will not change management eliminates avoidable transport and testing distress while maintaining attentive symptom relief.\n**C. Increase ultrasound frequency.** Cognitive impairment (BIMS 8/15) neither accelerates aneurysm expansion nor creates a reason to intensify monitoring for a lesion that will not be repaired. This would be right if a larger aneurysm were approaching repair threshold in a surgical candidate requiring shorter-interval reassessment.\n**D. Refer for elective endovascular repair.** Pursuing preventive aortic repair directly contradicts the confirmed comfort-focused goals and individualized decision against repair, and a 4.2-cm stable aneurysm is also below standard repair thresholds. This would be right if a medically fit patient with life-prolonging goals had an aneurysm meeting size or growth indications for repair.\n\nTrap: continuing 'routine' guideline surveillance out of habit when an individualized goals discussion has already determined that neither growth nor surveillance findings would change care.\n\nReference · Hazzard 8e, p. 1103; Harrison 22e, p. 71.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 28,
@@ -151429,34 +151429,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue annual ultrasound surveillance** — Routine monitoring provides no clinical benefit when detecting aneurysm growth would not alter management under his agreed goals."
+          "body": ". Continue annual ultrasound surveillance.** Periodic imaging detects aneurysm expansion to time elective repair; once repair is ruled out under comfort-focused goals, continued scanning produces burden without actionable benefit. This would be right if the patient were a candidate for elective repair and valued life-prolonging surgical prevention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discontinue routine surveillance** — Stopping non-actionable imaging avoids unnecessary transport and testing burdens while preserving comfort-focused symptom care."
+          "body": ". Discontinue surveillance and continue comfort care.** Right: stopping imaging that will not change management eliminates avoidable transport and testing distress while maintaining attentive symptom relief."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase ultrasound frequency** — Cognitive impairment (BIMS 8/15) does not create an indication to intensify surveillance for a condition that will not be repaired."
+          "body": ". Increase ultrasound frequency.** Cognitive impairment (BIMS 8/15) neither accelerates aneurysm expansion nor creates a reason to intensify monitoring for a lesion that will not be repaired. This would be right if a larger aneurysm were approaching repair threshold in a surgical candidate requiring shorter-interval reassessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Refer for elective endovascular repair** — Pursuing aneurysm repair directly contradicts his confirmed preference for comfort-focused care and the individualized goals discussion."
+          "body": ". Refer for elective endovascular repair.** Pursuing preventive aortic repair directly contradicts the confirmed comfort-focused goals and individualized decision against repair, and a 4.2-cm stable aneurysm is also below standard repair thresholds. This would be right if a medically fit patient with life-prolonging goals had an aneurysm meeting size or growth indications for repair."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Discontinue routine aneurysm surveillance and continue comfort-focused care**, because clinicians should evaluate whether an intervention is clinically meaningful and helps achieve the patient’s goals of care rather than offering every technically feasible test. When repair will not be pursued regardless of size, surveillance adds burden without benefit.\n"
+        "text": "Goals-based care evaluates every test and treatment by whether it will meaningfully advance what the patient values, not merely whether it is technically feasible or standard in healthier populations. **Clinicians are not obligated to offer or continue surveillance tests whose results will not change management under the patient's agreed goals of care.** For frail older adults with comfort-focused goals, continuing non-actionable imaging adds transport, physical discomfort, and family anxiety without clinical benefit.\n\nThis 86-year-old nursing-home resident has moderate vascular dementia (BIMS 8/15), total dependence in activities of daily living, a stable 4.2-cm abdominal aortic aneurysm, and confirmed comfort-focused goals after an individualized discussion establishing that repair would not be pursued and ultrasound results would not alter care. Because surveillance cannot lead to a goal-concordant intervention, discontinuing routine ultrasound and focusing on comfort applies the goals-based principle directly.\n"
       },
       {
         "options": [
@@ -151479,7 +151479,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 72, p. 1103."
+        "text": "\nTrap: continuing 'routine' guideline surveillance out of habit when an individualized goals discussion has already determined that neither growth nor surveillance findings would change care.\n\nReference · Hazzard 8e, p. 1103; Harrison 22e, p. 71."
       }
     ],
     "content_changed": true
@@ -164007,7 +164007,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Refusal of recommended surgery warrants exploring the patient's understanding of the options and personal priorities. Disagreeing with medical advice is not evidence of depression or incapacity, and a perfect cognitive screen alone does not replace decision-specific capacity assessment.\n**After confirming that her decision is free and informed, respect her choice and discuss alternative treatments and follow-up.**\n\n**A. Respect her decision and discuss alternatives.** Clarify her understanding of the diagnosis, risks, and acceptable burdens, and offer alternative therapies or monitoring aligned with her wishes.\n**B. Require psychiatric consultation.** The treating clinician can perform a decision-specific capacity assessment; psychiatric referral is reserved for diagnostic uncertainty or suspected psychiatric impairment affecting reasoning.\n**C. Start empiric escitalopram.** Her reflection on her life does not establish clinical depression, and automatically deferring care for 4 weeks is inappropriate.\n**D. Refer directly to an ethics committee.** Ethics consultation is useful for unresolved conflict, whereas direct dialogue with the patient and addressing her daughter's concerns come first.\n\nReference · Hazzard 8e, Ch. 10, p. 151, and Ch. 72, pp. 1097–1099.",
+    "explanation": "Patients with decisional capacity have the ethical and legal right to decline recommended treatments—including curative surgery—even when family members or clinicians disagree. **Disagreeing with medical advice is not evidence of depression or incapacity, and after confirming free, informed capacity across the four decision-making abilities, clinicians should respect the patient's refusal while discussing acceptable alternatives and follow-up.** No single cognitive screening score (such as an MMSE of 30/30) substitutes for decision-specific capacity assessment (understanding, appreciation, reasoning, and expressing a choice), which the treating clinician can perform directly; psychiatric referral is reserved for diagnostic uncertainty or suspected psychiatric illness impairing reasoning.\n\nThis 73-year-old woman is functionally independent, active in her community, shows no clinical signs of depression, and articulates a clear personal value ('I have lived a good life') for declining breast surgery, while her daughter equates refusal with depression. After probing her understanding of the diagnosis, prognosis, and options to verify she is not deciding from misunderstanding or covert depression, respecting her choice and offering less invasive alternatives (such as endocrine therapy if appropriate) and follow-up is the right course.\n\n**A. Respect decision and discuss alternatives.** Right: once informed, voluntary capacity is confirmed, honoring her refusal while addressing her daughter's concerns and discussing alternative treatments or monitoring aligns care with her priorities.\n**B. Require psychiatric consultation.** Routine capacity determination belongs within the treating clinician's scope rather than requiring mandatory psychiatry referral whenever a patient declines recommended care. This would be right if clinical screening revealed suspected major depression, psychosis, or diagnostic uncertainty impairing her reasoning.\n**C. Start empiric escitalopram.** A reflective statement about having lived a good life does not diagnose major depressive disorder; prescribing an unnecessary antidepressant and delaying cancer care planning for 4 weeks is clinically unjustified. This would be right if structured evaluation established clinical major depression impairing her ability to appreciate or reason about treatment.\n**D. Refer directly to ethics committee.** Ethics consultation helps navigate persistent, unresolved value conflicts after bedside communication and capacity evaluation have occurred; it does not replace direct dialogue with a capacitated patient. This would be right if an intractable ethical impasse remained after thorough communication with patient and family.\n\nTrap: assuming that a refusal of curative surgery implies depression requiring mandatory psychiatric clearance, or mistaking a perfect MMSE (30/30) alone for a complete decision-specific capacity evaluation.\n\nReference · Hazzard 8e, pp. 151–153, 1097–1099, Table 10-1; Harrison 22e, pp. 70–71.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -164020,34 +164020,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Respect her decision and discuss alternatives.** Clarify her understanding of the diagnosis, risks, and acceptable burdens, and offer alternative therapies or monitoring aligned with her wishes."
+          "body": ". Respect decision and discuss alternatives.** Right: once informed, voluntary capacity is confirmed, honoring her refusal while addressing her daughter's concerns and discussing alternative treatments or monitoring aligns care with her priorities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Require psychiatric consultation.** The treating clinician can perform a decision-specific capacity assessment; psychiatric referral is reserved for diagnostic uncertainty or suspected psychiatric impairment affecting reasoning."
+          "body": ". Require psychiatric consultation.** Routine capacity determination belongs within the treating clinician's scope rather than requiring mandatory psychiatry referral whenever a patient declines recommended care. This would be right if clinical screening revealed suspected major depression, psychosis, or diagnostic uncertainty impairing her reasoning."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start empiric escitalopram.** Her reflection on her life does not establish clinical depression, and automatically deferring care for 4 weeks is inappropriate."
+          "body": ". Start empiric escitalopram.** A reflective statement about having lived a good life does not diagnose major depressive disorder; prescribing an unnecessary antidepressant and delaying cancer care planning for 4 weeks is clinically unjustified. This would be right if structured evaluation established clinical major depression impairing her ability to appreciate or reason about treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Refer directly to an ethics committee.** Ethics consultation is useful for unresolved conflict, whereas direct dialogue with the patient and addressing her daughter's concerns come first."
+          "body": ". Refer directly to ethics committee.** Ethics consultation helps navigate persistent, unresolved value conflicts after bedside communication and capacity evaluation have occurred; it does not replace direct dialogue with a capacitated patient. This would be right if an intractable ethical impasse remained after thorough communication with patient and family."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Refusal of recommended surgery warrants exploring the patient's understanding of the options and personal priorities. Disagreeing with medical advice is not evidence of depression or incapacity, and a perfect cognitive screen alone does not replace decision-specific capacity assessment.\n**After confirming that her decision is free and informed, respect her choice and discuss alternative treatments and follow-up.**\n"
+        "text": "Patients with decisional capacity have the ethical and legal right to decline recommended treatments—including curative surgery—even when family members or clinicians disagree. **Disagreeing with medical advice is not evidence of depression or incapacity, and after confirming free, informed capacity across the four decision-making abilities, clinicians should respect the patient's refusal while discussing acceptable alternatives and follow-up.** No single cognitive screening score (such as an MMSE of 30/30) substitutes for decision-specific capacity assessment (understanding, appreciation, reasoning, and expressing a choice), which the treating clinician can perform directly; psychiatric referral is reserved for diagnostic uncertainty or suspected psychiatric illness impairing reasoning.\n\nThis 73-year-old woman is functionally independent, active in her community, shows no clinical signs of depression, and articulates a clear personal value ('I have lived a good life') for declining breast surgery, while her daughter equates refusal with depression. After probing her understanding of the diagnosis, prognosis, and options to verify she is not deciding from misunderstanding or covert depression, respecting her choice and offering less invasive alternatives (such as endocrine therapy if appropriate) and follow-up is the right course.\n"
       },
       {
         "options": [
@@ -164070,7 +164070,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch. 10, p. 151, and Ch. 72, pp. 1097–1099."
+        "text": "\nTrap: assuming that a refusal of curative surgery implies depression requiring mandatory psychiatric clearance, or mistaking a perfect MMSE (30/30) alone for a complete decision-specific capacity evaluation.\n\nReference · Hazzard 8e, pp. 151–153, 1097–1099, Table 10-1; Harrison 22e, pp. 70–71."
       }
     ],
     "content_changed": true,
@@ -167124,7 +167124,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Goals-of-care discussions begin by clarifying what outcome the patient hopes to achieve and what burdens she is willing to accept. Functional decline and disease progression inform prognosis but do not determine what matters most to her.\n**Explore what \"doing everything\" means to the patient, and with her permission also hear her daughter's concerns.**\n\n**A. Recommend docetaxel immediately.** Before recommending a chemotherapy regimen, clinicians should review realistic benefits, toxicities, functional impact, and alternatives in light of her priorities.\n**B. Offer supportive care alone.** Supportive care is appropriate at any stage, but presenting it as the sole option before exploring her goals prematurely narrows the decision.\n**C. Recommend combination therapy.** A higher response rate is only one consideration; the clinician must first determine whether expected benefits justify the added treatment burden for her.\n**D. Explore the meaning of \"doing everything.\"** The daughter may be hoping for longer survival while the patient fears losing independence; clarifying both perspectives enables a goal-concordant recommendation.\n\nReference · Hazzard 8e, Ch. 72, p. 1103.",
+    "explanation": "When advanced cancer progresses and functional reserve declines, treatment choices hinge on trade-offs between modest survival or response gains and toxicity, fatigue, and loss of independence. **Goals-of-care conversations should begin by exploring what 'doing everything' means to the patient—and, with her permission, her family—before recommending a specific chemotherapy regimen or supportive care alone.** Clarifying what outcomes make further treatment worthwhile and which burdens are unacceptable allows clinicians to present realistic benefits, toxicities, and palliative options tailored to what matters most to the patient.\n\nThis 79-year-old woman has progressive stage IV non-small-cell lung cancer and worsening functional status (ECOG 2 with neuropathy requiring a walker); she asks about second-line options yet appears hesitant while her daughter pushes for 'everything done.' That tension between a hesitant patient and a relative urging maximal care is the exact trigger to clarify both perspectives before choosing between systemic therapy and supportive care alone.\n\n**A. Recommend single-agent docetaxel immediately.** Selecting second-line chemotherapy before checking whether modest benefit outweighs neuropathy, cytopenias, and functional decline skips shared decision-making. This would be right if, after exploring goals and toxicities, she chose life-prolonging systemic therapy and accepted its side-effect profile.\n**B. Offer supportive care alone.** Early integrated palliative and supportive care is valuable at any stage, yet offering it as the sole choice before asking her priorities prematurely narrows options she explicitly asked about. This would be right once she confirmed that avoiding further chemotherapy toxicity and maximizing comfort at home was her primary goal.\n**C. Recommend docetaxel plus ramucirumab.** A slightly higher response rate carries greater toxicity and burden, which can be weighed meaningfully after learning what outcomes the patient prioritizes—particularly at ECOG performance status 2. This would be right if a fit patient prioritized maximal tumor response after reviewing added vascular and hematologic toxicities.\n**D. Explore meaning of doing everything.** Right: uncovering whether the daughter hopes for more time while the patient fears losing independence enables honest prognostic framing and a goal-concordant recommendation.\n\nTrap: jumping to an oncologic regimen or unilaterally restricting care to best supportive care alone when the patient is visibly hesitant and the family is asking for 'everything.'\n\nReference · Hazzard 8e, pp. 1098, 1102–1103; Harrison 22e, pp. 70, 77.",
     "ref": "Hazzard Ch 72 — ETHICAL ISSUES",
     "images": [],
     "topic": 29,
@@ -167145,34 +167145,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recommend docetaxel immediately.** Before recommending a chemotherapy regimen, clinicians should review realistic benefits, toxicities, functional impact, and alternatives in light of her priorities."
+          "body": ". Recommend single-agent docetaxel immediately.** Selecting second-line chemotherapy before checking whether modest benefit outweighs neuropathy, cytopenias, and functional decline skips shared decision-making. This would be right if, after exploring goals and toxicities, she chose life-prolonging systemic therapy and accepted its side-effect profile."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Offer supportive care alone.** Supportive care is appropriate at any stage, but presenting it as the sole option before exploring her goals prematurely narrows the decision."
+          "body": ". Offer supportive care alone.** Early integrated palliative and supportive care is valuable at any stage, yet offering it as the sole choice before asking her priorities prematurely narrows options she explicitly asked about. This would be right once she confirmed that avoiding further chemotherapy toxicity and maximizing comfort at home was her primary goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Recommend combination therapy.** A higher response rate is only one consideration; the clinician must first determine whether expected benefits justify the added treatment burden for her."
+          "body": ". Recommend docetaxel plus ramucirumab.** A slightly higher response rate carries greater toxicity and burden, which can be weighed meaningfully after learning what outcomes the patient prioritizes—particularly at ECOG performance status 2. This would be right if a fit patient prioritized maximal tumor response after reviewing added vascular and hematologic toxicities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Explore the meaning of \"doing everything.\"** The daughter may be hoping for longer survival while the patient fears losing independence; clarifying both perspectives enables a goal-concordant recommendation."
+          "body": ". Explore meaning of doing everything.** Right: uncovering whether the daughter hopes for more time while the patient fears losing independence enables honest prognostic framing and a goal-concordant recommendation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Goals-of-care discussions begin by clarifying what outcome the patient hopes to achieve and what burdens she is willing to accept. Functional decline and disease progression inform prognosis but do not determine what matters most to her.\n**Explore what \"doing everything\" means to the patient, and with her permission also hear her daughter's concerns.**\n"
+        "text": "When advanced cancer progresses and functional reserve declines, treatment choices hinge on trade-offs between modest survival or response gains and toxicity, fatigue, and loss of independence. **Goals-of-care conversations should begin by exploring what 'doing everything' means to the patient—and, with her permission, her family—before recommending a specific chemotherapy regimen or supportive care alone.** Clarifying what outcomes make further treatment worthwhile and which burdens are unacceptable allows clinicians to present realistic benefits, toxicities, and palliative options tailored to what matters most to the patient.\n\nThis 79-year-old woman has progressive stage IV non-small-cell lung cancer and worsening functional status (ECOG 2 with neuropathy requiring a walker); she asks about second-line options yet appears hesitant while her daughter pushes for 'everything done.' That tension between a hesitant patient and a relative urging maximal care is the exact trigger to clarify both perspectives before choosing between systemic therapy and supportive care alone.\n"
       },
       {
         "options": [
@@ -167195,7 +167195,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, Ch. 72, p. 1103."
+        "text": "\nTrap: jumping to an oncologic regimen or unilaterally restricting care to best supportive care alone when the patient is visibly hesitant and the family is asking for 'everything.'\n\nReference · Hazzard 8e, pp. 1098, 1102–1103; Harrison 22e, pp. 70, 77."
       }
     ],
     "content_changed": true
