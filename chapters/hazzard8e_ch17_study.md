@@ -212,16 +212,16 @@ Sixteen past-exam questions are linked by topic to the Israeli services discusse
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>House calls and home-based primary care</strong></p>
 <ul>
 <li>Comparing office evaluations with in-home assessment, a <strong>substantial minority</strong> of patients had important problems found <strong>only on the home visit</strong>, and almost all had problems at home that raised the risk of morbidity or functional decline. <span class="hams-cite">(Ham's p. 65)</span></li>
-<li><strong>Independence at Home</strong> demonstration (HBPC, 2012–2023): by year six <strong>no significant reduction in total Medicare expenditures</strong>, but lower costs in the <strong>last 3 months of life</strong>; patients with the most frequent primary care visits had the lowest spending in the last 3 and 6 months of life, through fewer ED visits and admissions. <span class="hams-cite">(Ham's p. 65)</span></li>
+<li>The US <strong>Independence at Home</strong> demonstration (HBPC, 2012–2023): by year six <strong>no significant reduction in total Medicare expenditures</strong>, but lower costs in the <strong>last 3 months of life</strong>; patients with the most frequent primary care visits had the lowest spending in the last 3 and 6 months of life, through fewer ED visits and admissions. <span class="hams-cite">(Ham's p. 65)</span></li>
 <li>A systematic review of HBPC (2010–2020) found fewer hospital admissions, ED visits, shorter hospital stays and fewer long-term care admissions, plus <strong>decreased caregiver burden</strong> and better quality of life. <span class="hams-cite">(Ham's p. 65)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dementia care at home: GUIDE</strong></p>
 <ul>
-<li><strong>GUIDE</strong> (Guiding an Improved Dementia Experience), launched by CMS in <strong>July 2024</strong>: comprehensive, coordinated dementia care at home including <strong>caregiver education, support and respite</strong>; an <strong>8-year</strong> model. <span class="hams-cite">(Ham's p. 65–66)</span></li>
+<li>Comprehensive, coordinated dementia care at home includes <strong>caregiver education, support and respite</strong>; in the US this is the <strong>GUIDE</strong> model (Guiding an Improved Dementia Experience), an <strong>8-year</strong> model launched by CMS in <strong>July 2024</strong>. <span class="hams-cite">(Ham's p. 65–66)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hospital at Home</strong></p>
 <ul>
 <li>Conditions shown suitable for Hospital at Home in early programs: <strong>community-acquired pneumonia</strong>, exacerbations of <strong>COPD or heart failure</strong>, <strong>cellulitis</strong>, <strong>DVT and PE</strong>, volume depletion/dehydration, <strong>UTI and urosepsis</strong>. <span class="hams-cite">(Ham's p. 66)</span></li>
-<li>A <strong>2009</strong> meta-analysis: Hospital at Home patients were more satisfied, care was less expensive, and the risk of death at <strong>6 months</strong> was reduced by <strong>38%</strong> compared with controls. <span class="hams-cite">(Ham's p. 66)</span></li>
+<li>A <strong>2009</strong> meta-analysis: Hospital at Home patients were more satisfied, care was less expensive, and the risk of death at <strong>6 months</strong> was reduced by <strong>38%</strong> compared with controls. A later Cochrane update found that admission-avoidance Hospital at Home probably makes little or no difference to mortality at that time point (Current practice line above). <span class="hams-cite">(Ham's p. 66)</span></li>
 </ul>
 </div>
