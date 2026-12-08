@@ -30,7 +30,7 @@ Alcohol-related and non-alcohol-related chronic fatty liver diseases are the two
 
 **Nonalcoholic fatty liver disease (NAFLD)** is defined as **more than 5% hepatic steatosis** on imaging or histology without steatohepatitis or fibrosis once secondary causes are excluded, whereas **nonalcoholic steatohepatitis (NASH)** adds lobular inflammation and hepatocyte injury (p1339). In current nomenclature ([Multisociety Delphi consensus, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10653297/); Harrison 22e, pp2701–2702), **metabolic dysfunction-associated steatotic liver disease (MASLD)** denotes hepatic steatosis with at least one cardiometabolic risk factor and low alcohol intake (≤20 g/day in women or ≤30 g/day in men), **metabolic dysfunction-associated steatohepatitis (MASH)** replaces NASH, and **MetALD** designates MASLD with higher alcohol consumption.
 
-Rising obesity and metabolic syndrome (hypertension, insulin resistance, central adiposity, elevated body mass index [BMI], and dyslipidemia) are the primary risk factors (p1337, p1339). In a multicenter cross-sectional cohort study, older NAFLD patients had higher rates than younger patients of **NASH (72% vs 56%)** and **advanced fibrosis (44% vs 25%)**, a cohort pattern rather than an individual prediction (p1339).
+Rising obesity and metabolic syndrome (hypertension, insulin resistance, central adiposity, elevated body mass index [BMI], and dyslipidemia) are the primary risk factors, and older NAFLD patients have a higher prevalence of NASH and advanced fibrosis than younger patients (p1337, p1339).
 
 Presentation mirrors younger adults: incidental steatosis on imaging or mild aminotransferase elevation in the setting of metabolic syndrome (p1339). Diagnosis requires first **excluding secondary causes** (heavy alcohol intake, medications, viral hepatitis, metabolic disorders) and then staging fibrosis—since visible steatosis does not reflect fibrosis—starting with noninvasive blood tests such as the **Fibrosis-4 (FIB-4)** score followed by **elastography** (p1339).
 
@@ -56,7 +56,7 @@ Unvaccinated older adults remain vulnerable to severe hepatotropic viral infecti
 
 ### Hepatitis B
 
-**Hepatitis B virus (HBV)** is a parenterally transmitted DNA virus causing both acute and chronic liver disease, infecting **more than 350 million** people worldwide (p1341). Although acute HBV is uncommon in older adults and **fewer than 5%** of de novo adult infections become chronic, **chronicity risk increases with older age at acquisition** (possibly from declining cellular immunity), and chronic HBV raises **HCC** risk progressively with age (p1341).
+**Hepatitis B virus (HBV)** is a parenterally transmitted DNA virus causing both acute and chronic liver disease, infecting **more than 350 million** people worldwide (p1341). Although acute HBV is uncommon in older adults and most de novo adult infections resolve, **chronicity risk increases with older age at acquisition** (possibly from declining cellular immunity), and chronic HBV raises **HCC** risk progressively with age (p1341).
 
 Serologically (<a href="?chapter=86#book-table-86-4">Table 86-4</a>), **hepatitis B surface antigen (HBsAg)** indicates infection, isolated **anti-hepatitis B surface antibody (anti-HBs)** indicates vaccine immunity, isolated **anti-hepatitis B core antibody (anti-HBc)** indicates prior exposure, and **anti-HBc plus anti-HBs** indicates resolved past exposure with immunity, with quantitative **HBV DNA** guiding specialist care (p1341). Current screening guidance ([Conners et al., 2023](https://doi.org/10.15585/mmwr.rr7201a1)) recommends one-time universal triple-panel screening (**HBsAg, anti-HBs, and total anti-HBc**) for all adults aged 18 years and older. Before immunosuppressive or anticancer therapy (American Gastroenterological Association [[AGA, 2025](https://doi.org/10.1053/j.gastro.2024.11.008)]; [HBV reactivation review, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12651630/)), antiviral prophylaxis is strongly recommended at **high risk** of reactivation and conditionally recommended at **moderate risk**, whereas **low-risk** patients may be monitored with **HBV DNA and alanine aminotransferase (ALT) every 1 to 3 months** without prophylaxis.
 
@@ -141,7 +141,7 @@ In carefully selected older patients, **surgical resection, liver transplantatio
 
 **Cholangiocarcinoma** arises de novo, in PSC, or rarely with secondary biliary inflammation, presenting on surveillance or with ascending cholangitis or biliary obstruction (p1344). Diagnosis is difficult because the tumor is **hypocellular**, encased in a **desmoid scar**, and poorly accessible, and only a minority respond to curative surgery (**Whipple procedure** or liver transplantation after directed chemoradiation) (p1344).
 
-**Gallbladder cancer** is uncommon and typically detected late, with **5-year survival dropping from 42% in local disease to 0.7% with distant spread** (p1344). Roughly **75%** of cases occur **after age 65**, and **80%** have cholelithiasis, as chronic stone-induced inflammation promotes metaplasia (p1344). Because benign gallstones are ubiquitous, stones alone are not a cancer marker, though controversial **prophylactic cholecystectomy** may be considered for **porcelain gallbladder**, **gallbladder polyps 1 cm or larger**, or a **congenital defect in the pancreatobiliary duct junction** (p1344).
+**Gallbladder cancer** is uncommon, occurs primarily in older adults, is typically detected late, and carries a poor prognosis—markedly worse with distant spread than with localized disease (p1344). Roughly **80%** of patients have a history of cholelithiasis, as chronic stone-induced inflammation promotes metaplasia (p1344). Because benign gallstones are ubiquitous, stones alone are not a cancer marker, though controversial **prophylactic cholecystectomy** may be considered for **porcelain gallbladder**, **gallbladder polyps 1 cm or larger**, or a **congenital defect in the pancreatobiliary duct junction** (p1344).
 
 *Hazzard 8e: p1344.*
 
@@ -256,9 +256,9 @@ Only **~15%** lack vascular invasion or distant metastases at presentation and q
 
 **Fatty liver, alcohol and viral hepatitis**
 
-- NAFLD/NASH steatosis threshold: **>5%**; older vs younger NAFLD cohort: NASH **72% vs 56%**, advanced fibrosis **44% vs 25%**; target weight loss: **>10%** (p1339–1340).
+- NAFLD/NASH steatosis threshold: **>5%**; target weight loss: **>10%** (p1339–1340).
 - Older-adult drinking: almost **50%** (>65 yr), almost **25%** (>85 yr); AUD prevalence: **1%–3%** overall, up to **30%** medical inpatients, up to **50%** psychiatric inpatients (p1340).
-- Chronic HBV burden: **>350 million** worldwide; adult acute-to-chronic rate: **<5%** (p1341); AGA low-risk reactivation monitoring: HBV DNA + ALT every **1–3 months** (AGA, 2025).
+- Chronic HBV burden: **>350 million** worldwide (p1341); AGA low-risk reactivation monitoring: HBV DNA + ALT every **1–3 months** (AGA, 2025).
 - Chronic HCV burden: **71 million** worldwide; chronicity **50%–80%**; blood-product screening cutoff: **before 1992**; oral DAA cure rate: **>90%** (often **8 weeks**) (p1341).
 
 **Immune liver disease, cirrhosis and hepatobiliary cancer**
@@ -266,7 +266,7 @@ Only **~15%** lack vascular invasion or distant metastases at presentation and q
 - PSC: IBD in up to **70%**; PSC in **10%** of colonic IBD; dominant strictures in **~50%**; surveillance: **annual MRI/MRCP** (p1342–1343).
 - Transplant and TIPS age caveat: comorbidities limit transplant and raise TIPS hazard **>70 yr** (p1337, p1343).
 - HCC surveillance: ultrasound + AFP **every 6 months** (p1344; AASLD, 2023).
-- Gallbladder cancer: 5-yr survival **42%** local vs **0.7%** distant; **~75%** >65 yr; **80%** cholelithiasis; prophylactic polyp threshold **≥1 cm** (p1344).
+- Gallbladder cancer: **80%** cholelithiasis; prophylactic polyp threshold **≥1 cm** (p1344).
 
 **Biliary disease**
 

@@ -29345,7 +29345,7 @@
             "items": [
               "Alcohol-related and non-alcohol-related chronic fatty liver diseases are the two leading causes of end-stage liver disease in older adults in the developed world (p1337–1338).",
               "Nonalcoholic fatty liver disease (NAFLD) is >5% hepatic steatosis without steatohepatitis or fibrosis after excluding other causes (relatively benign), whereas nonalcoholic steatohepatitis (NASH) adds inflammation and hepatocyte injury; current 2023 multisociety nomenclature uses metabolic dysfunction-associated steatotic liver disease (MASLD; steatosis + cardiometabolic risk factor + alcohol <=20 g/day women or <=30 g/day men), MASH, and MetALD for higher alcohol intake (p1339; Multisociety Delphi consensus, 2023; Harrison 22e, pp2701–2702).",
-              "Metabolic syndrome (hypertension, insulin resistance, central adiposity, elevated body mass index [BMI], dyslipidemia) drives risk; in a multicenter cross-sectional cohort study, older NAFLD patients had higher rates than younger patients of NASH (72% vs 56%) and advanced fibrosis (44% vs 25%) (p1339).",
+              "Metabolic syndrome (hypertension, insulin resistance, central adiposity, elevated body mass index [BMI], dyslipidemia) drives risk; older NAFLD patients show higher rates of NASH and advanced fibrosis than younger patients (p1339).",
               "Evaluate by excluding secondary causes (heavy alcohol, drugs, viral hepatitis, metabolic disease), then staging fibrosis via noninvasive blood tests such as Fibrosis-4 (FIB-4) followed by elastography (p1339).",
               "Weight loss >10% improves insulin sensitivity and liver tests and may reverse NASH fibrosis (bariatric surgery suits selected patients; weigh against frailty), and in current practice statins are safe across MASLD including compensated cirrhosis; NASH can progress to cirrhosis and hepatocellular carcinoma (HCC, including noncirrhotic NASH-HCC) and is a major liver transplant indication, particularly in women (p1339–1340; Harrison 22e, p2707)."
             ]
@@ -29378,7 +29378,7 @@
           {
             "title": "Hepatitis B: serology, screening, reactivation and therapy (p1341)",
             "items": [
-              "Hepatitis B virus (HBV; DNA, parenteral, acute and chronic) chronically infects >350 million people worldwide; <5% of de novo adult infections become chronic, but chronicity risk and HBV-related HCC risk rise with age (p1341).",
+              "Hepatitis B virus (HBV; DNA, parenteral, acute and chronic) chronically infects >350 million people worldwide; most de novo adult infections resolve, but chronicity risk and HBV-related HCC risk rise with age (p1341).",
               "Serology: hepatitis B surface antigen (HBsAg) indicates infection; isolated anti-hepatitis B surface antibody (anti-HBs) indicates immunity; isolated anti-hepatitis B core antibody (anti-HBc) indicates prior exposure; anti-HBc + anti-HBs indicates prior exposure and immunity. Current screening guidance (Conners et al., 2023) recommends universal one-time adult triple-panel screening (HBsAg, anti-HBs, total anti-HBc) (p1341).",
               "Before immunosuppressive or anticancer therapy, American Gastroenterological Association (AGA, 2025) strongly recommends antiviral prophylaxis for high reactivation risk, conditionally recommends prophylaxis for moderate risk, and conditionally recommends monitoring alone (HBV DNA and alanine aminotransferase [ALT] every 1 to 3 months) for low risk (AGA, 2025; PMC12651630).",
               "Book lists entecavir and adefovir as safe at any age (table also lists tenofovir and telbivudine), whereas current practice designates high-barrier entecavir, tenofovir disoproxil fumarate (TDF), or tenofovir alafenamide (TAF; preferred over TDF in renal or bone disease) as first-line and no longer recommends adefovir or telbivudine; older adults may need an additional HBV vaccine dose because antibody response declines with age (p1341; Harrison 22e, pp2678–2681)."
@@ -29491,7 +29491,7 @@
       },
       {
         "title": "Hepatobiliary cancers: hepatocellular carcinoma, cholangiocarcinoma and gallbladder cancer",
-        "mnemonic": "HCC = semiannual ultrasound + AFP in cirrhosis/high-risk HBV (age alone does not preclude therapy); CCA = hypocellular in desmoid scar; Gallbladder cancer = 75% >65 yr, 80% gallstones, 42% local vs 0.7% distant 5y survival, prophylactic cholecystectomy controversial (may be considered for porcelain GB, polyp >=1 cm, or anomalous junction)",
+        "mnemonic": "HCC = semiannual ultrasound + AFP in cirrhosis/high-risk HBV (age alone does not preclude therapy); CCA = hypocellular in desmoid scar; Gallbladder cancer = mainly older adults, 80% gallstones, late diagnosis/poor prognosis, prophylactic cholecystectomy controversial (may be considered for porcelain GB, polyp >=1 cm, or anomalous junction)",
         "page": "1344",
         "groups": [
           {
@@ -29506,7 +29506,7 @@
             "title": "Cholangiocarcinoma and gallbladder cancer (p1344)",
             "items": [
               "Cholangiocarcinoma arises de novo, in PSC, or rarely with secondary biliary inflammation; tissue diagnosis is difficult because tumors are hypocellular within a desmoid scar and poorly accessible, and only a minority respond to Whipple resection or liver transplantation after directed chemoradiation (p1344).",
-              "Gallbladder cancer carries poor prognosis (5-year survival 42% local vs 0.7% distant); ~75% occur >65 years and 80% have cholelithiasis. Controversial prophylactic cholecystectomy may be considered for porcelain gallbladder, polyps >=1 cm, or congenital anomaly of the pancreatobiliary duct junction (p1344)."
+              "Gallbladder cancer occurs primarily in older adults, is typically detected late, and carries a poor prognosis (markedly worse with distant spread than with localized disease); 80% of patients have cholelithiasis. Controversial prophylactic cholecystectomy may be considered for porcelain gallbladder, polyps >=1 cm, or congenital anomaly of the pancreatobiliary duct junction (p1344)."
             ]
           }
         ],
