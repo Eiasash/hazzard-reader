@@ -2,7 +2,7 @@
 window.HazzardReview = (() => {
   const KEY='hazzard-mcq-review-v1',STEPS=[1,3,7,16,35,60];
   const record=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
-  const idOK=id=>/^(?:mcq-[a-f0-9]{24}|hrq-\d{1,12})$/.test(id),stamp=n=>Number.isFinite(n)&&n>=0;
+  const idOK=id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id),stamp=n=>Number.isFinite(n)&&n>=0;
   const jerusalemDate=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'});
   const day=(at=Date.now())=>jerusalemDate.format(at);
   const dateOK=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
@@ -117,7 +117,7 @@ window.HazzardReview = (() => {
     for(const [rawId,a] of Object.entries(rawAnswers||{})){
       const id=HazzardMCQ.currentId(rawId);
       if(!idSet.has(id)||!record(a)||!Number.isFinite(a.at)||a.at<0)continue;
-      const selected=a.selected===null?null:(Number.isInteger(a.selected)&&a.selected>=0&&a.selected<=4?a.selected:undefined);
+      const selected=a.selected===null?null:(Number.isInteger(a.selected)&&a.selected>=0&&a.selected<=(id.startsWith('pq-')?9:4)?a.selected:undefined);
       if(selected===undefined||typeof a.checked!=='boolean'||(a.checked&&selected===null))continue;
       if(!out[id]||a.at>=out[id].at)out[id]={selected,checked:a.checked,at:a.at};
     }
