@@ -172,7 +172,7 @@ Source: <a href="?chapter=63#p994">p994</a>–<a href="?chapter=63#p995">p995</a
 **Corticobasal degeneration, progressive supranuclear palsy, and spinocerebellar ataxia**
 
 - CBD: **4R-tau**, mean onset **mid-60s**, no Pick bodies, **no** cholinesterase inhibitors (<a href="?chapter=63#p991">pp991–992</a>).
-- PSP: **4R-tau**, prevalence **1/100,000** overall → **7/100,000** >age **55**; survival **6–10 years**; **60%** early backward falls (initial descriptions); **46%** dysphagia in first **5 years**; **~25%** bradykinesia; dorsal midbrain **hummingbird sign** (<a href="?chapter=63#p992">pp992–993</a>). *Asked June 2026, June 2025.*
+- PSP: **4R-tau**, prevalence **1/100,000** overall → **7/100,000** >age **55**; survival **6–10 years**; **60%** early backward falls (initial descriptions); **46%** dysphagia in first **5 years**; **~25%** bradykinesia in autopsy-proven cases; dorsal midbrain **hummingbird sign** (<a href="?chapter=63#p992">pp992–993</a>). *Asked June 2026, June 2025.*
 - SCA: prevalence **1–4/100,000**; genetic yield **40%–60%** familial, **<25%** sporadic (drops **>age 40**) (<a href="?chapter=63#p993">p993</a>).
 
 **Seizures and head injury**
