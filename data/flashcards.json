@@ -6452,7 +6452,7 @@
     "id": "ch38-measure-night-output",
     "chapter": "38",
     "front": "A man wakes several times to urinate. How can you tell whether he produces excess urine overnight?",
-    "back": "Record each void’s time and volume across day and night, including the first morning void in nighttime output. For older adults, at least one-third of the 24-hour output during sleeping hours fits nocturnal polyuria. Hazzard 8e, p. 562.",
+    "back": "Record each void’s time and volume across day and night, including the first morning void in nighttime output. In people over 65, more than one-third (33%) of the 24-hour output during the main sleep period is nocturnal polyuria (the chapter prints “one-third or greater”, p. 561). Hazzard 8e, pp. 561–562.",
     "page": 562,
     "anchor": "ch38-bladder-diary",
     "questionIds": [
@@ -7409,7 +7409,7 @@
     "page": 424,
     "anchor": "exam-p424-mcq-7b26cdc007e22b5187d35b3b",
     "front": "A 78-year-old outpatient weighs 54 kg with a BMI of 19.2. Which history best distinguishes nutritional deterioration from lifelong leanness?",
-    "back": "Ask about unintentional weight loss and compare current with usual weight. Loss of at least 5% over 6–12 months warrants investigation. Albumin can inform prognosis but is an insensitive, nonspecific screen. The September 2024 sitting accepted both answers. Hazzard 8e, pp. 423–425.",
+    "back": "Ask about unintentional weight loss and compare current with usual weight. Loss of more than 5% over 6–12 months warrants investigation (the book writes 5% or more). Albumin can inform prognosis but is an insensitive, nonspecific screen. The September 2024 sitting accepted both answers. Hazzard 8e, pp. 423–425.",
     "questionIds": [
       "mcq-7b26cdc007e22b5187d35b3b",
       "mcq-07fe2e1a5ab3a4dfc9a75e19",
@@ -13954,7 +13954,7 @@
   {
     "id": "ch39-study-2",
     "chapter": "39",
-    "front": "Which cold responses can be impaired after prolonged immobilization?",
+    "front": "Which responses to cold decline with aging?",
     "back": "Cold perception, shivering intensity, thermogenesis and peripheral vasoconstriction can all decline with aging. (p581–582)",
     "questionIds": [],
     "recallKeys": [
@@ -14007,7 +14007,7 @@
     "id": "ch39-study-6",
     "chapter": "39",
     "front": "Which electrocardiogram (ECG) feature can support hypothermia?",
-    "back": "J or Osborne waves after the QRS are relatively specific and can disappear as temperature returns toward normal. (p583)",
+    "back": "J or Osborn waves after the QRS are relatively specific and can disappear as temperature returns toward normal. (p583)",
     "questionIds": [],
     "recallKeys": [
       "39s:6"

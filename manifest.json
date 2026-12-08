@@ -828,7 +828,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/107s.json",
-      "drillCount": 15
+      "drillCount": 20,
+      "textLayout": "data/chapter-layout/107s.json"
     },
     {
       "number": "49",

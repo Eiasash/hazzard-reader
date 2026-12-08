@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v527",
+      "version": "v528",
       "date": "2026-12-08",
       "changes": [
         "Explanations rewritten to teach: Prostate Cancer; Breast Disease; Mental Status and Neurologic Examination; Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster"
+      ]
+    },
+    {
+      "version": "v527",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation; Gastrointestinal Malignancies; Systems Physiology of Aging and Selected Disorders of Homeostasis; Benign Prostate Disorders"
       ]
     },
     {
