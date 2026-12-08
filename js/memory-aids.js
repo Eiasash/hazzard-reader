@@ -169,7 +169,7 @@ window.HazzardMemoryAids = (() => {
         const note = document.createElement('p'); note.className = 'memory-aid-note';
         appendRichText(note, aid.note); formatHebrewAidNode(note); section.append(note);
       }
-      window.HazzardChapterContent?.wrapInlineCitations?.(section);
+      window.HazzardChapterContent?.wrapInlineCitations?.(section,{studySources:true});
       fragment.append(section);
     }
     return fragment;
@@ -194,7 +194,7 @@ window.HazzardMemoryAids = (() => {
           line.append(' ('+aid.source+')');
         }
         formatHebrewAidNode(line);
-        window.HazzardChapterContent?.wrapInlineCitations?.(line);
+        window.HazzardChapterContent?.wrapInlineCitations?.(line,{studySources:true});
         slot.replaceWith(line);
         window.HazzardStudyPage?.decorateAbbreviations?.(line,chapter,{allowMetadata:true});
       }

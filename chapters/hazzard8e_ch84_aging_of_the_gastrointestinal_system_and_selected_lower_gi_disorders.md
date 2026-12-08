@@ -186,7 +186,7 @@ Colonoscopy, or more often flexible sigmoidoscopy, may be helpful in making the 
 
 > *[sic — The diluent volume is approximately 100 mL normal saline. IDSA/SHEA describes rectal vancomycin 500 mg in that volume every six hours as a retention enema when ileus complicates fulminant CDI.]* [IDSA/SHEA CDI guideline, 2017](https://www.idsociety.org/practice-guideline/clostridium-difficile/).
 
-> Current practice (not the book): bezlotoxumab was adjunctive therapy, given during antibiotic treatment of CDI to patients at high risk of recurrence (Harrison 22e, p. 1085, Table 139-2), not a treatment for refractory disease; it is on the FDA CDER discontinued biologic product list (November 2026). [FDA CDER therapeutic biologic products list](https://www.fda.gov/media/186099/download?attachment=).
+> Current practice (not the book): Bezlotoxumab was studied as an adjunct during antibiotic treatment of C. difficile infection in patients at high risk of recurrence. Its purpose was to reduce recurrence, not to treat refractory infection (Harrison 22e, p. 1085).
 
 > Current practice (not the book): for an initial episode fidaxomicin is preferred over vancomycin where available (lower recurrence), oral vancomycin is an acceptable alternative — IDSA/SHEA focused update, 2021. Oral metronidazole is recommended for mild-to-moderate disease only if vancomycin or fidaxomicin is not readily accessible — Harrison 22e, p1085, Table 139-2. The AGA update advises against metronidazole outside fulminant disease, where it is given intravenously alongside oral or nasogastric vancomycin — AGA clinical practice update on C. difficile infection, 2026.
 

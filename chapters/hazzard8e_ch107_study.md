@@ -160,7 +160,7 @@ The 5 M's of geriatric care (Mind, Multimorbidity, Medications, Mobility and wha
 
 ### How well it works
 
-**The trials.** Efficacy was shown in over 30,000 immunocompetent community-dwelling older adults in the randomized, blinded, placebo-controlled Zoster Efficacy Study in Adults 50 Years of Age or Older (ZOE-50) and in Adults 70 Years of Age or Older (ZOE-70): two doses 2 months apart, median follow-up 3.2 and 3.7 years. Vaccine efficacy (VE) against zoster was **97%** (95% confidence interval [CI] 89.6–99.3) at ages 50 to 59, **97%** (95% CI 90.1–99.7) at 60 to 69, and **91%** (95% CI 86.8–94.5) at 70 or older in pooled ZOE-50 and ZOE-70 data. At 70 or older, VE was 98% in the first year and 85% or higher for the remaining 3 years (<a href="?chapter=107#p1728">p1728</a>). The trials compared new episodes in vaccine and placebo groups; they say nothing about speeding the healing of an active rash.
+**Preventing shingles.** In placebo-controlled trials of two doses in community-dwelling, immunocompetent adults, vaccine efficacy against zoster was about **97%** at ages 50–69 and **91%** at 70 or older over roughly three to four years. These studies assessed prevention of new episodes. ([p1728](?chapter=107#p1728))
 
 **By age (Figure 107-4).** By age group, VE was **96.6%** at 50 to 59 and **97.4%** at 60 to 69 (ZOE-50), and **91.3%** at 70 to 79 and **91.4%** at 80 or older (pooled ZOE-50 and ZOE-70) (Shingrix prescribing information, 2026). These are relative estimates; the slightly lower percentage at older ages still prevents more cases because baseline incidence is higher (<a href="?chapter=107#p1729">p1729</a>).
 
@@ -168,7 +168,7 @@ The 5 M's of geriatric care (Mind, Multimorbidity, Medications, Mobility and wha
 
 **Frailty.** In secondary analyses of ZOE-50 and ZOE-70 using a frailty index, VE stayed about 90% or more in every category: nonfrail 96% (95% CI 91.6–98.2), prefrail 90% (84.4–94.4), frail 90% (75.4–97.0); antibody responses after dose 2 were robust in every category, and reactions decreased with increasing frailty. Estimates in the smaller frail group are less precise (<a href="?chapter=107#p1729">p1729</a>).
 
-> Current practice (not the book): in the ZOE-LTFU follow-up of ZOE-50 and ZOE-70 participants, from about 5.6 to 11.4 years after vaccination and against a historical placebo control, VE against zoster was 79.8% in people vaccinated at 50 or older and 73.2% at 70 or older, and 87.5% against PHN at 50 or older; cumulative VE from 1 month after dose 2 to year 11 was 87.7%, and 82.0% in year 11. ZOE-LTFU final analysis (Strezova et al., EClinicalMedicine), 2025; Shingrix prescribing information, 2026.
+> Current practice (not the book): Protection persisted in long-term follow-up. Compared with a historical placebo group about 6–11 years after vaccination, estimated efficacy against zoster was **79.8%** in those vaccinated from age 50 and **73.2%** in those vaccinated from age 70. (Strezova et al., 2025)
 
 ### Safety and reactions
 
@@ -182,7 +182,7 @@ The 5 M's of geriatric care (Mind, Multimorbidity, Medications, Mobility and wha
 
 ### Who should receive it, and how
 
-**The recommendation.** The Advisory Committee on Immunization Practices (ACIP) of the CDC recommends RZV to prevent zoster and its complications in immunocompetent adults aged **50 or older**, including people who previously received zoster vaccine live (ZVL, Zostavax); RZV is in the routine adult schedule (<a href="?chapter=107#p1729">p1729</a>; ACIP, 2018). A previous episode of zoster or earlier live vaccine does not remove the indication.
+Israel recommends recombinant zoster vaccine in **two doses 2–6 months apart**, from **age 50** and from **age 18** for specified high-risk conditions. The health basket covers routine vaccination from 65. Before immunosuppression the second dose may be given after **4 weeks**. [Israel MoH](https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3)
 
 **Giving it.** The lyophilized gE antigen is reconstituted with the liquid adjuvant and given as a **0.5 mL intramuscular (IM)** injection in a **2-dose series**; the second dose is given **2 to 6 months** after the first, and if the patient misses that window it is given at the next opportunity, without restarting the series. Screening for a previous history of varicella or zoster before the first dose is not necessary. RZV may be given at the same visit as influenza, pneumococcal and tetanus-diphtheria-acellular pertussis (Tdap) vaccines (<a href="?chapter=107#p1729">p1729</a>; ACIP, 2018).
 
@@ -192,7 +192,7 @@ The 5 M's of geriatric care (Mind, Multimorbidity, Medications, Mobility and wha
 
 **The book's position, the practice of its time.** ACIP then gave no recommendation for or against RZV in immunocompromised populations. The Food and Drug Administration (FDA) label did not list immune compromise as a contraindication or precaution, so giving RZV to immunocompromised people aged 50 or older was not off-label, while use under 50 was; best practice was case-by-case use, if benefit was judged to outweigh risk, by shared decision (<a href="?chapter=107#p1730">p1730</a>). Randomized trials in small numbers (100 to 1000) of hematopoietic stem cell transplant (HSCT), kidney transplant, hematologic malignancy, solid cancer on chemotherapy, HIV and immune-mediated disease found RZV immunogenic without safety concerns; VE was shown prospectively in HSCT (**68%**) and in post-hoc analyses in hematologic malignancies (**87%**) and immune-mediated diseases (**91%**) (<a href="?chapter=107#p1730">p1730</a>; the HSCT trial in the label enrolled autologous recipients, Shingrix prescribing information, 2026).
 
-> Current practice (not the book): ACIP recommends 2 doses of RZV for adults aged 19 or older who are or will be immunodeficient or immunosuppressed because of disease or therapy; the second dose is typically given 2 to 6 months after the first, or 1 to 2 months after it when a shorter schedule would help; the FDA label covers adults 18 or older at increased risk from immunodeficiency or immunosuppression. ACIP recommendations for RZV in immunocompromised adults, 2022; Shingrix prescribing information, 2026.
+> Current practice (not the book): Israel recommends recombinant zoster vaccine in **two doses 2–6 months apart**, from **age 50** and from **age 18** for specified high-risk conditions. The health basket covers routine vaccination from 65. Before immunosuppression the second dose may be given after **4 weeks**. [Israel MoH](https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3)
 
 ## Key numbers
 
@@ -252,7 +252,7 @@ The 5 M's of geriatric care (Mind, Multimorbidity, Medications, Mobility and wha
 
 - Grade 3 reactions in about **16%** (one in six), lasting **1 to 3 days**, fewer with age: injection-site pain **69%** at 70 or older against **89%** at 50 to 59 (<a href="?chapter=107#p1728">p1728</a>–<a href="?chapter=107#p1730">1730</a>).
 
-- Immunocompromised: VE **68%** in HSCT, **87%** in hematologic malignancy (<a href="?chapter=107#p1730">p1730</a>); current practice: ACIP recommends 2 doses from age **19** (second dose at **1 to 2 months** if needed) (ACIP, 2022).
+- Israel recommends recombinant zoster vaccine in **two doses 2–6 months apart**, from **age 50** and from **age 18** for specified high-risk conditions. The health basket covers routine vaccination from 65. Before immunosuppression the second dose may be given after **4 weeks**. [Israel MoH](https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3)
 
 ## Israeli context
 
@@ -371,9 +371,7 @@ It is labeled for zoster in immunocompetent adults; its efficacy and safety in d
 
 </details>
 
-<details class="study-self-check" data-check-key="107s:18"><summary>What is the recombinant zoster vaccine recommendation for immunocompromised adults today?</summary>
-
-Two doses for adults aged <strong>19 or older</strong> who are or will be immunodeficient or immunosuppressed; the second dose can be given 1 to 2 months after the first when a shorter schedule helps (ACIP, 2022). The book's position, no ACIP recommendation, was the practice of its time. (p1730)
+<details class="study-self-check" data-check-key="107s:18"><summary>What is the recombinant zoster vaccine recommendation for immunocompromised adults today?</summary>Israel recommends recombinant zoster vaccine in <strong>two doses 2–6 months apart</strong>, from <strong>age 50</strong> and from <strong>age 18</strong> for specified high-risk conditions. The health basket covers routine vaccination from 65. Before immunosuppression the second dose may be given after <strong>4 weeks</strong>. <a href="https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3">Israel MoH</a> Compare the earlier book position on <a href="?chapter=107#p1730">p1730</a>.
 
 </details>
 
@@ -410,7 +408,6 @@ From <strong>65</strong>, and from 18 for immunocompromised people at risk, with
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Vaccination</strong></p>
 <ul>
-<li>Differs from Hazzard p. 1730: Ham's says the recombinant vaccine is FDA-approved for adults over <strong>50</strong> and for those aged <strong>18</strong> and older at increased risk from immunodeficiency or immunosuppression; Hazzard says ACIP gives no recommendation for immunocompromised people and use under age <strong>50</strong> is off-label. <span class="hams-cite">(Ham's p. 503)</span></li>
 <li>After a prior Zostavax dose (live-attenuated vaccine, lower and waning efficacy), wait at least <strong>8 weeks</strong> before giving Shingrix. <span class="hams-cite">(Ham's p. 503–504)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Postherpetic neuralgia</strong></p>

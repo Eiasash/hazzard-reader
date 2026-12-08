@@ -115,7 +115,7 @@ During comprehensive geriatric assessment, connect psychosocial history to the o
 
 No past exam questions are mapped to this chapter in the 2020–2026 reference list.
 
-## Recall drill
+## Test yourself
 
 **1. Why does the life-course view avoid a fixed psychosocial threshold for old age?**
 

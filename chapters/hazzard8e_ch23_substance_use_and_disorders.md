@@ -210,7 +210,7 @@ While studies focused on older adults with opioid use disorder are limited, a la
 
 > **[sic]** Three errors in Table 23-4: (1) **Acamprosate:** the FDA label contraindicates acamprosate at creatinine clearance `≤30 mL/min` (reduced dose 333 mg three times daily applies to `>30–50 mL/min`), whereas the table prints `30–50 mL/min` and a strict `<30 mL/min` sign ([DailyMed Acamprosate label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91769a96-3182-4e38-90c3-b22c1beae398)); (2) **Buprenorphine–Naloxone:** the Notes column states "FDA approved for pain," whereas buprenorphine–naloxone combination products are FDA-approved only for opioid dependence (OUD)—only single-ingredient buprenorphine formulations carry pain indications—and the combination is not recommended in severe hepatic impairment (FDA Suboxone prescribing information); (3) **Naltrexone (OUD row):** the Mechanism cell erroneously repeats "reduces reward in response to alcohol use" (copy-pasted from the AUD row) rather than blocking opioid receptors and opioid euphoria.
 
-> Current practice (not the book): The US federal DEA "X-waiver" cited in Table 23-4 for prescribing buprenorphine for OUD was eliminated in January 2023 under the Consolidated Appropriations Act, 2023 (MAT Act).
+> Current practice (not the book): In Israel, Ministry-supervised addiction centres combine long-term medication for opioid use disorder with medical follow-up and psychosocial care. <span class="inline-cite-group">(<a href="https://me.health.gov.il/mental-health/therapy-rehabilitation/public-care/addiction-treatment/substitution-centers/">MoH</a>)</span>
 
 <a id="p326"></a>**[p. 326]**
 
@@ -226,7 +226,7 @@ Naltrexone is a full opioid antagonist and will block any euphoric effect of opi
 
 **Reversal of opioid overdose** Naloxone does not treat OUD, but it can reverse potentially fatal opioid overdoses, and low-dose naloxone is safe and effective in older adults. Intranasal naloxone kits and overdose prevention education should be prescribed to patients at increased risk for overdose, such as those taking daily doses of 50 morphine milligram equivalents per day or more, or concurrently with a benzodiazepine. Those with chronic obstructive pulmonary disease, obstructive sleep apnea, other SUDs, and mental health disorders are at increased risk for opioid-related death. Friends, family members, and caregivers may also receive prescriptions and training in naloxone use.
 
-> Current practice (not the book): In March 2023, the FDA approved 4 mg intranasal naloxone (Narcan) for over-the-counter nonprescription use, expanding direct patient and caregiver access alongside clinician prescribing. [FDA, 2023](https://www.fda.gov/news-events/press-announcements/fda-approves-first-over-counter-naloxone-nasal-spray).
+> Current practice (not the book): In Israel, Nyxoid is a prescription naloxone nasal spray for suspected opioid overdose. Giving naloxone does not replace calling for emergency medical help. <span class="inline-cite-group">(<a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_19_702105524.pdf">MoH label</a>)</span>
 
 ### Tobacco
 

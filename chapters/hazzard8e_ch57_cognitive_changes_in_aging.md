@@ -304,7 +304,7 @@ stage and help maintain physical health and quality of life. There are several p
 
 *[sic — the US labels of donepezil and the rivastigmine patch include severe Alzheimer disease; galantamine is labeled for mild to moderate and memantine for moderate to severe disease (FDA labels).]*
 
-> Current practice (not the book): lecanemab (2023) and donanemab (2024) are FDA-approved for MCI or mild dementia due to AD with amyloid confirmed by PET or CSF; neither cholinesterase inhibitors nor memantine have proven efficacy in MCI — Harrison 22e, p. 3480.
+> Current practice (not the book): Amyloid-directed antibody treatment is for early symptomatic Alzheimer disease with confirmed amyloid pathology. Israel’s donanemab label limits treatment to APOE ε4 noncarriers or heterozygotes. Cholinesterase inhibitors and memantine have no proven benefit for mild cognitive impairment alone. <span class="inline-cite-group">(<a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_28_53152626.pdf">MoH donanemab label</a>)</span>
 
 ### Lewy Body Disorders
 

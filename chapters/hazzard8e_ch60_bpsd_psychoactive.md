@@ -158,7 +158,7 @@ Once the underlying cause is corrected, a patients’ mental status and behavior
 
 • Risperidone (0.25–0.5 mg oral <del>or intravenous</del> every 6 hours as needed for agitation)
 
-> Current practice (not the book): haloperidol injection is not FDA-approved for intravenous use; if it is given intravenously, monitor the ECG for QTc prolongation and arrhythmias — haloperidol prescribing information, 2026.
+> Current practice (not the book): Intravenous haloperidol can prolong QT and precipitate arrhythmias. Monitor the ECG if using this route (haloperidol injection prescribing information).
 
 ### Depressive Symptoms
 
@@ -395,7 +395,7 @@ Case reports, retrospective chart reviews, and one open-label trial (which allow
 
 **Cholinesterase inhibitors and memantine** Cholinesterase inhibitors (AChI), such as donepezil, galantamine, and rivastigmine, and memantine, a noncompetitive N-methyl-aspartate (NMDA) antagonist, are symptomatic therapies for cognitive symptoms in Alzheimer dementia. They are approved for treatment of mild to moderate AD, while memantine is approved for treatment of moderate to severe AD. Evidence for their efficacy in treating NPS is limited. Meta-analyses of randomized controlled trials have found that donepezil, galantamine, and memantine are superior to placebo in reducing emergence of NPS, though the effects are modest compared to that of neuroleptics. Combination therapy of AChI and memantine, which is sometimes used in moderate to severe AD, has been shown in meta-analysis to have superior outcomes in reducing NPS compared to monotherapy and placebo. In general, AChI and memantine should not be considered first-line pharmacologic agents in the management of acute NPS of moderate or greater severity. Given their potential benefit in delaying cognitive symptom progression and modest improvement of NPS, however, they remain reasonable options for treating chronic NPS in dementia.
 
-> Current practice (not the book): donepezil and the rivastigmine patch are FDA-approved for mild, moderate and severe Alzheimer disease, galantamine for mild to moderate disease and memantine for moderate to severe disease — Aricept (2021), Exelon patch (2024), galantamine extended-release (2025) and memantine (2026) prescribing information.
+> Current practice (not the book): The product labels distinguish the disease stages studied: donepezil and the rivastigmine patch include mild through severe Alzheimer disease, galantamine mild to moderate disease, and memantine moderate to severe disease (Aricept, Exelon patch, galantamine and memantine prescribing information).
 
 Both AChI and memantine are generally well tolerated. Common side effects of AChIs include vomiting, diarrhea, dyspepsia, anorexia, eight loss, dyspepsia, headache, dizziness, insomnia, and vagotonic effects leading to bradycardia and heart block. Common side effects of memantine include dizziness, headache, confusion, constipation, and fatigue.
 

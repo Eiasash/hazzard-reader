@@ -15,7 +15,7 @@ def build(manifest):
         browser = playwright.chromium.launch(channel="chrome")
         try:
             renderer = browser.new_page()
-            for file in ("js/marked.min.js", "js/chapter-content.js", "tools/chapter-layout-compiler.js"):
+            for file in ("js/marked.min.js", "js/reader-markdown.js", "js/chapter-content.js", "tools/chapter-layout-compiler.js"):
                 renderer.add_script_tag(path=str(ROOT / file))
             # Keep each call bounded even on the longest chapters.
             compiled = {}
