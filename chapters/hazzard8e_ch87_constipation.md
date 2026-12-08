@@ -73,6 +73,8 @@ Definitions of constipation in older people in medical and nursing literature ha
 - Loose stools are rarely present without the use of laxatives
 - Insufficient criteria for irritable bowel syndrome
 
+  > Current practice (not the book): Rome IV (2016) and Rome V (2026) require two or more of straining, lumpy or hard stools, incomplete evacuation, anorectal blockage and manual maneuvers in more than 25% of defecations, or fewer than three spontaneous bowel movements a week, met for the last 3 months with onset at least 6 months before diagnosis; the table's "12 wk in the last 12 mo" is the Rome II window. Rome V renames the disorder chronic constipation. — Rome Foundation, Rome V, 2026; Simren et al., 2017.
+
 *Clinical Constipation*
 
 - Large amount of feces (hard or soft) in rectum on digital examination and/or
@@ -300,7 +302,7 @@ surveys and to slow colonic transit. In patients with Parkinson disease, low wat
 
 - Voluntary fluid restriction in an attempt to control urinary incontinence
 
-**Alcohol and coffee** A large Japanese survey of constipation symptoms found that alcohol consumption was a preventive factor in men. A population survey of middle-aged women in the United States showed that daily alcohol consumption (exceeding 12 g/d) and low-moderate caffeine intake were independently inversely related to infrequent bowel movements. Black coffee has been shown to increase colonic motility specifically in the rectosigmoid within 4 minutes of ingestion in young healthy volunteers (a reaction not observed with ingestion of hot water), implying that caffeine triggers the gastrocolic reflex.
+**Alcohol and coffee** A large Japanese survey of constipation symptoms found that alcohol consumption was a preventive factor in men. A population survey of middle-aged women in the United States showed that daily alcohol consumption (exceeding 12 g/d) and low-moderate caffeine intake were independently inversely related to infrequent bowel movements. Black coffee has been shown to increase colonic motility specifically in the rectosigmoid within 4 minutes of ingestion in young healthy volunteers (a reaction not observed with ingestion of hot water), implying that caffeine triggers the gastrocolic reflex. *[sic — in the cited volunteer study (Brown 1990, Gut), decaffeinated coffee also raised rectosigmoid motility, and a later manometry study (Rao 1998) found caffeinated coffee about 23% stronger than decaffeinated, so caffeine is not the whole explanation]*
 
 ### Parkinson Disease
 
@@ -336,6 +338,8 @@ A Turkish study of outpatients with type 2 diabetes showed that 56% complained o
 
 <a id="p1361"></a>**[p. 1361]**
 with neuropathy symptoms. Acute hyperglycemia inhibits the gastrocolic reflex and colonic peristalsis, so glycemic control may be an important factor in the genesis of constipation. Colonic transit time in immobile older people with diabetes is extremely prolonged at 200 ± 144 hours. An Israeli study showed that this very long transit time in long-term care residents with diabetes can be significantly reduced by administering acarbose, an alpha-glucosidase inhibitor with a potential adverse effect of causing diarrhea. Overall, gut dysmotility can lead to bacterial overgrowth and the clinical problem of explosive diarrhea; treatment with erythromycin and long-term motility agents such as metoclopramide should be considered in these individuals. The risk of developing tardive dyskinesia, a known adverse reaction from metoclopramide, is increased in the older individual. In order to decrease the risk, older adults should be advised to avoid continuous treatment for longer than 12 weeks. A drug holidays of 2 weeks or a decrease of metoclopramide dose as tolerated, with tight blood glucose control, is encouraged whenever clinically possible.
+
+> Current practice (not the book): avoid a total duration of metoclopramide treatment longer than 12 weeks (boxed warning; a drug holiday does not reset the limit). — Reglan prescribing information, 2026.
 
 ### Metabolic Disorders
 
@@ -394,11 +398,15 @@ Chronic constipation in frail older people is the leading cause of sigmoid volvu
 
 - Managed surgically, usually by partial colectomy, when sigmoidoscopic deflation fails
 
+  > Current practice (not the book): after successful endoscopic detorsion, elective sigmoid colectomy is generally recommended during the index admission or shortly after, because recurrence reaches 86% and recurrent volvulus carries high mortality. — ASGE guideline, 2020.
+
 ### Colonic Pseudo-Obstruction
 
 <span id="ch87-ogilvie" data-reader-metadata="exam"></span>Acute colonic pseudo-obstruction (Ogilvie syndrome) is most likely to occur in hospitalized frail older people with a history of chronic constipation who are acutely medically ill, or in postoperative phase. It presents with abdominal distension and colonic dilatation on x-ray, with a cecal diameter of 10 cm or more. Nothing by mouth, flatus tube, and correction of electrolyte imbalances (particularly potassium and magnesium) are initial treatments, progressing to neostigmine (if no cardiac contraindications), and then endoscopic decompression if dilatation persists. Administration of polyethylene glycol after initial resolution of colonic dilatation has been shown to reduce the likelihood of recurrence requiring escalation of therapy.
 
-> **Drug names.** Hazzard specifies neostigmine for persistent acute colonic pseudo-obstruction. The June 2025 question pairs it with the brand name Mestinon. The Israeli Mestinon tablet contains pyridostigmine. [Israeli registry leaflet, October 2024, section 1](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum01_19_681206424.pdf).
+> Current practice (not the book): conservative care for up to 48–72 hours in uncomplicated cases; then neostigmine 2 mg intravenously over 3–5 minutes with continuous cardiac monitoring and atropine at hand (a second dose if needed; subcutaneous or continuous intravenous infusion only when bolus doses fail), or colonic decompression with a decompression tube when neostigmine is contraindicated or fails; the risk of ischemia and perforation rises above a cecal diameter of 10–12 cm, and a cecum over 12 cm, peritonitis, ischemia or perforation calls for surgical referral. — ASGE guideline, 2020; Harrison 22e, p. 2590.
+
+> **Drug names.** Hazzard specifies neostigmine for persistent acute colonic pseudo-obstruction. The June 2025 question pairs it with the brand name Mestinon. Mestinon tablets contain pyridostigmine bromide 60 mg, a cholinesterase inhibitor indicated for myasthenia gravis. [Mestinon US prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a851795e-b7a8-40c3-9922-5e79d3eb4d92).
 
 ### Rectal Prolapse
 
@@ -583,6 +591,8 @@ Practicing your exercises
 
 should be recorded, with normal range between 1 to 5 minutes. Alternatively, if spontaneous evacuation is not possible, the other outcome is to measure the additional weight added to assist in expelling the balloon. Anorectal tests (including endoanal ultrasound) can measure the integrity of the anal sphincters and thus guide management of incontinence toward conservative treatment (sphincter strengthening exercises and biofeedback therapy) or surgical intervention (sphincter reconstruction).
 
+> Current practice (not the book): unaided balloon expulsion normally occurs within 1 minute; an expulsion time over 60 s, with the rectoanal pressure difference, is one of the most useful indicators of an evacuation disorder. — Harrison 22e, p. 313.
+
 ### Defecography
 
 There are several modalities to assess the defecatory movements and anatomy. Traditionally, barium and scintigraphy defecographies have been used and more recently, magnetic resonance defecography were developed to identify anatomic abnormalities with higher resolution, visualization, and without radiation. Defecography should be used when the anorectal manometry and balloon expulsion are inconclusive or when there is a high suspicion for an anatomic disorder. The most relevant findings in defecography are inadequate or excessive perineal descent during defecation, excessive straining, internal intussusception, solitary rectal ulcers, rectoceles, and rectal prolapse. Unfortunately, these tests are not widely available.
@@ -732,6 +742,8 @@ The following conclusions are drawn from meta-analytical reviews (1997, 2001, 20
 
 - A stepped approach to laxative treatment in older people is justified, starting with cheaper laxatives before proceeding to more expensive alternatives.
 
+  > Current practice (not the book): for adults with chronic idiopathic constipation, PEG is a strong recommendation with moderate certainty; bisacodyl or sodium picosulfate strong, moderate, for short-term or rescue use; fiber (psyllium) and senna conditional, low; magnesium oxide (avoid in renal insufficiency) and lactulose conditional, very low; linaclotide, plecanatide and prucalopride strong, moderate, and lubiprostone conditional, low, after over-the-counter agents fail; no recommendation on docusate. — AGA-ACG guideline, 2023.
+
 **Tables 87-9** and **87-10** summarize the onset of action, mechanisms of action, potential side effects, and benefits of selected laxatives in current usage, and the following discussion describes efficacy and safety.
 
 ### Stimulant Laxatives
@@ -746,11 +758,15 @@ _Senna_ is a cheap and safe agent for use in older patients. A trial of cascara 
 
 > *Table 87-9 reproduced as a page image (printed p. 1373) — the grid did not extract reliably as text for this fast build.*
 
+*[sic — Table 87-9 prints "hyperkalemia" among bisacodyl's side effects; chronic laxative abuse causes hypokalemia (Harrison 22e, p. 354). It files glycerin under "Stimulant", whereas the text (p1377) calls glycerin a hyperosmolar laxative, and it calls sorbitol a disaccharide (sorbitol is a sugar alcohol; lactulose is broken down mainly to lactic acid, lactulose labeling). Its onset of 0.25–1 h for bisacodyl fits the suppository (oral tablets act in 6–12 h, Dulcolax labeling), and its 0.5–1 h for PEG fits a lavage solution (the OTC laxative dose acts in 1–3 days, MiraLAX labeling).]*
+
 <a id="p1374"></a>**[p. 1374]**
 
 ![Table 87-9](hazzard8e_ch87_table87-9_p1374.webp)
 
 > *Table 87-9 reproduced as a page image (printed p. 1374) — the grid did not extract reliably as text for this fast build.*
+
+> Current practice (not the book): avoid oral mineral oil in older adults (potential for aspiration; safer alternatives available). — AGS Beers Criteria, 2023.
 
 <a id="p1375"></a>**[p. 1375]**
 
@@ -820,6 +836,8 @@ A well-designed trial in ambulatory older veterans with severe constipation also
 
 Polyethylene glycol (PEG) is a more potent hyperosmolar laxative than lactulose as demonstrated by its impact on transit time in normal subjects. In a randomized controlled trial in hospitalized patients with a mean age of 55, PEG produced a greater increase in bowel movement frequency and a greater reduction in straining than lactulose, but at the expense of a higher mean number of liquid stools. A similar efficacy and side-effect profile plus a reduction in laxative expenditures were shown with use in long-stay residents of a mental health institution. PEG treatment of fecal impaction (in combination with daily enemas) showed greater efficacy than lactulose, without the dehydration or hemodynamic side effects in older nursing home residents. Another trial in adults aged 17 to 88 with fecal loading on x-ray or rectal examination, and bowels not open for 3 to 5 days showed that 1 L (or 8 sachets) a day of PEG plus electrolytes for 3 days resolved impaction in 89% of patients, with few adverse effects. The current evidence base suggests that the role of PEG in older people is for acute disimpaction (ensuring that easy toilet access is guaranteed) and for regular use as a laxative only in high-risk people whose constipation has proved resistant to milder and cheaper alternatives.
 
+> Current practice (not the book): PEG is recommended for chronic idiopathic constipation in adults (strong recommendation, moderate certainty) and can be used early, after or together with a fiber trial. — AGA-ACG guideline, 2023.
+
 ### Stool Softeners
 
 Docusate sodium has been shown experimentally to have no effect on colonic motility, and little or no laxative action, even at doses of 300 mg/day. Current evidence suggests that docusate is not effective in the treatment of constipation or rectal outlet delay in older people. In a randomized controlled trial in adults with severe constipation docusate proved significantly inferior to psyllium for both softening stools and increasing bowel movement frequency. A systematic review of prospective controlled trials evaluating oral docusate in chronically ill people (though hampered by poor data) showed only a small trend toward increased stool frequency, and concluded that there was insufficient evidence to support its use in this population.
@@ -859,6 +877,8 @@ bowel tone and contractility and an increase in colonic fluid absorption and ana
 > Current practice (not the book): for laxative-refractory opioid-induced constipation, naldemedine and naloxegol are recommended and methylnaltrexone only suggested; alvimopan's proven use is shortening postoperative ileus. — AGA opioid-induced constipation guideline, 2019; Harrison 22e, p. 98.
 
 Four RCTs demonstrated that naldemedine increased the rate of patients having greater than 3 CSBM when compared to placebo (52% vs 35%; relative risk, 1.51; 95% CI, 1.32–1.72), with also statistically significant changes in straining, stool consistency, and quality of life. Naloxegol was associated with a higher rate of response to therapy measured by greater than or equal to 3 CSBM per week (42% vs 29%; relative risk, 1.43; 95% CI, 1.19–1.71). Regarding methylnaltrexone, the evidence of five RCTs demonstrated an improvement in bowel movement frequency compared with placebo but was considered low quality.
+
+> Current practice (not the book): the pivotal naldemedine and naloxegol trials counted spontaneous bowel movements (no sense of complete evacuation required); a responder had at least 3 a week and at least 1 more than baseline for 9 of 12 weeks, including 3 of the last 4. — Symproic prescribing information, 2025.
 
 ### Treatment Option For Refractory Constipation
 
@@ -933,6 +953,10 @@ must be able to drink adequate amounts of fluid to avoid further constipation an
 ![Figure 87-6](hazzard8e_ch87_figure87-6.webp)
 
 > *FIGURE 87-6. Treatment algorithm for the management of chronic constipation in the older adults. (Reproduced with permission from Rao SS, Go JT. Update on the management of constipation in the elderly: new treatment options. _Clin Interv Aging_ . 2010;5:163–171.)*
+
+*[sic — the figure lists milk of magnesia among the laxatives and 20–30 g/d of fiber; the book's own text gives 20–35 g/d (p1370) and "no clear role for using magnesium salts" in older people (p1376)]*
+
+> Current practice (not the book): PEG is recommended early for chronic idiopathic constipation; for laxative-refractory opioid-induced constipation, naldemedine and naloxegol are recommended and methylnaltrexone suggested, and alvimopan's proven use is postoperative ileus. — AGA-ACG guideline, 2023; AGA opioid-induced constipation guideline, 2019; Harrison 22e, p. 98.
 
 - For rectal outlet delay or a predominant complaint of straining, the first-line approach should be regular
 <a id="p1380"></a>**[p. 1380]**
