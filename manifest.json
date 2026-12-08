@@ -1050,7 +1050,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/78s.json",
-      "textLayout": "data/chapter-layout/78s.json"
+      "textLayout": "data/chapter-layout/78s.json",
+      "drillCount": 5
     },
     {
       "number": "84",

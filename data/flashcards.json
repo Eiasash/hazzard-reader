@@ -8328,8 +8328,8 @@
     "chapter": "78",
     "page": 1211,
     "anchor": "exam-p1211-mcq-2cae81434ec4479d828221ef",
-    "front": "A smoker stops after the same two blocks each day. Which treatment improves walking distance, and how should he walk?",
-    "back": "Support smoking cessation and structured, preferably supervised walking. Walk into tolerable claudication, recover, then repeat. Adjust the pace for balance and other disabilities. The chapter describes about 30 minutes three times a week. Hazzard 8e, p. 1211.",
+    "front": "A smoker stops after the same 200 m (two blocks) each day. Which treatment best improves walking distance, and how should he walk?",
+    "back": "Smoking cessation plus structured, preferably supervised walking. Walk beyond pain onset as safely tolerated, rest until relief, and repeat in 30-minute sessions three times weekly (guidelines progress to 30–45 minutes for 12 weeks), lengthening walking distance by 50%–200%. Hazzard 8e, p. 1211; 2024 ACC/AHA PAD Guideline.",
     "questionIds": [
       "mcq-2cae81434ec4479d828221ef",
       "mcq-dc273bbcbd9d3932d110ec30"
@@ -8340,8 +8340,8 @@
     "chapter": "78",
     "page": 1212,
     "anchor": "ch78-short-lesion",
-    "front": "When does a short focal arterial stenosis in a claudicant justify angioplasty?",
-    "back": "Consider it when important activities remain limited despite exercise and medical therapy and the expected functional benefit justifies procedural risk. New rest pain or tissue loss changes the urgency. Related Hazzard 8e, pp. 1210–1212.",
+    "front": "When does a short focal arterial stenosis in a claudicant justify percutaneous angioplasty?",
+    "back": "Only when lifestyle-limiting claudication persists despite a trial of exercise and medical therapy; short focal stenoses respond very well to angioplasty/stenting with lower morbidity than open surgery. New rest pain or tissue loss indicates chronic limb-threatening ischemia requiring urgent assessment. Hazzard 8e, pp. 1209–1212.",
     "questionIds": [
       "mcq-f2e44734c8fb8cb63c290f7f"
     ]
@@ -8351,8 +8351,8 @@
     "chapter": "78",
     "page": 1213,
     "anchor": "exam-p1213-mcq-0248cf414c0e282383f0c986",
-    "front": "A frail woman with nephropathy had a TIA and has 50% right internal carotid stenosis. What must be clarified before offering surgery?",
-    "back": "Confirm a recent matching retinal or hemispheric event. Start medical prevention in every case. Consider endarterectomy selectively at 50%–69% if anticipated benefit exceeds the perioperative and competing risks. Hazzard 8e, pp. 1212–1214.",
+    "front": "A frail woman with diabetic nephropathy had a TIA and has 50% right internal carotid stenosis. What guides therapy?",
+    "back": "Confirm a recent ipsilateral retinal or hemispheric event and start maximal medical therapy (antiplatelet, statin, BP/diabetes control). Symptomatic 50%–69% stenosis requires careful risk-benefit analysis weighing frailty, renal failure, 4–5+ year expected survival, and center 30-day risk (<6%); prefer CEA over CAS if surgery is chosen (ideally within 14 days). Hazzard 8e, pp. 1212–1214; ESVS 2023.",
     "questionIds": [
       "mcq-0248cf414c0e282383f0c986"
     ]
@@ -8362,8 +8362,8 @@
     "chapter": "78",
     "page": 1214,
     "anchor": "ch78-incidental-stenosis",
-    "front": "How does an incidental 80% carotid stenosis differ from a symptomatic stenosis when deciding on repair?",
-    "back": "Intensive medical prevention is foundational. The historical operative option is selected endarterectomy in a low-risk patient with adequate longevity. CREST-2 found a four-year benefit for added stenting and no significant benefit for added endarterectomy in separate trials. Related Hazzard 8e, pp. 1213–1214. CREST-2, Table 2.",
+    "front": "How does an incidental 80% asymptomatic carotid stenosis differ from a symptomatic stenosis when deciding on repair?",
+    "back": "Intensive medical therapy is mandatory, and 30-day procedural risk must stay <3% (≤3%) with >5-year life expectancy (Hazzard prints >80% on p. 1213 vs >70%–80% on p. 1214). In CREST-2 (NEJM 2026, ≥70% asymptomatic), adding stenting lowered 4-year stroke/death (2.8% vs 6.0%, P = 0.02) while added CEA was inconclusive (3.7% vs 5.3%, P = 0.24). Hazzard 8e, pp. 1213–1214; CREST-2 (2026).",
     "questionIds": [
       "mcq-8c2e249d7c54762ff2a08ac6"
     ]
@@ -8373,8 +8373,8 @@
     "chapter": "78",
     "page": 1214,
     "anchor": "ch78-carotid-complications",
-    "front": "What trade-off matters when choosing between carotid endarterectomy and transfemoral stenting in an octogenarian?",
-    "back": "Endarterectomy carries more myocardial infarction and local cranial nerve injury. Transfemoral stenting carries more perioperative stroke, especially with a calcified or tortuous arch. Hazzard 8e, p. 1214.",
+    "front": "What complication trade-off favors carotid endarterectomy over transfemoral stenting in an octogenarian?",
+    "back": "Endarterectomy carries more myocardial infarction and local cranial nerve injury (typically transient), whereas transfemoral stenting carries more perioperative stroke—especially across calcified, remodeled arches in older adults (ESVS 2023 prefers CEA over CAS starting at age ≥70; age ≥80 30-day death/stroke 5.5% vs 12.4%). Hazzard 8e, p. 1214; ESVS 2023.",
     "questionIds": [
       "mcq-1022c846920c65105d58e1d0",
       "mcq-d606d4971ee0e51892e25d64"
@@ -8385,8 +8385,8 @@
     "chapter": "78",
     "page": 1217,
     "anchor": "exam-p1217-mcq-ee6477061bffbce186548a21",
-    "front": "An older patient has bilateral brown pigmentation around the lower shins and ankles. Which test identifies the underlying venous problem?",
-    "back": "Venous duplex demonstrates venous anatomy and the direction and duration of flow. The chapter considers superficial reflux of at least 0.5 second significant. Chronic venous hypertension causes edema, hemosiderin deposition and sometimes ulceration. Hazzard 8e, pp. 1216–1217.",
+    "front": "An older patient has bilateral brown gaiter pigmentation around the lower shins and ankles. Which test is first-line, and what cutoff is significant?",
+    "back": "Venous duplex ultrasonography is the gold standard, evaluating vein caliber, obstruction, valve incompetence, and reflux; superficial venous reflux ≥0.5 seconds is significant. Brown pigmentation reflects hemosiderin from extravasated red blood cells in chronic venous hypertension. Hazzard 8e, pp. 1216–1217.",
     "questionIds": [
       "mcq-ee6477061bffbce186548a21"
     ]
@@ -8396,8 +8396,8 @@
     "chapter": "78",
     "page": 1211,
     "anchor": "ch78-pad-medical",
-    "front": "How does statin initiation differ between an 86-year-old smoker without known vascular disease and a 79-year-old with atherosclerotic PAD (Peripheral arterial disease)?",
-    "back": "PAD is clinical atherosclerotic disease and merits secondary prevention. At 86 without known disease, weigh potential primary-prevention benefit against life expectancy, treatment burden and preferences. The examination cites GRS Cardiovascular Disease. Related Hazzard 8e, p. 1211, and 2026 ACC/AHA Dyslipidemia Guideline, section 4.2.8.3.",
+    "front": "How does statin initiation differ between an 86-year-old smoker without known vascular disease and a 79-year-old with atherosclerotic peripheral arterial disease (PAD)?",
+    "back": "PAD is established atherosclerotic cardiovascular disease requiring secondary-prevention statin therapy regardless of age. Past age 75 without established ASCVD, primary-prevention evidence is insufficient (USPSTF 2022 Grade I at ≥76), so initiation is an individualized shared decision weighing longevity, preferences, and pill burden. Hazzard 8e, p. 1211; USPSTF 2022; 2026 ACC/AHA Dyslipidemia Guideline.",
     "questionIds": [
       "mcq-8c6249eede6e862a64792745"
     ]
@@ -8407,8 +8407,8 @@
     "chapter": "78",
     "page": 1211,
     "anchor": "ch78-pad-medical",
-    "front": "Which medication can improve persistent walking-limited claudication, and which cardiac condition excludes it?",
-    "back": "Cilostazol inhibits phosphodiesterase III and can improve walking distance. Avoid it in heart failure of any severity. Continue exercise and vascular prevention. Hazzard 8e, p. 1211, with correction from the 2024 ACC/AHA PAD (Peripheral arterial disease) guideline, section 5.7.",
+    "front": "Which drug lengthens persistent claudication distance despite exercise, what enzyme does it inhibit, and what excludes it?",
+    "back": "Cilostazol inhibits phosphodiesterase III (misprinted as phosphodiesterase II on p. 1211) and improves walking distance by up to 50% (40%–60%). It is contraindicated in heart failure of any severity (Hazzard understates this as 'caution'). Continue exercise, antiplatelet, and statin therapy. Hazzard 8e, p. 1211; 2024 ACC/AHA PAD Guideline.",
     "questionIds": [
       "mcq-d27afce187bf131c421e9848"
     ]
@@ -8418,8 +8418,8 @@
     "chapter": "78",
     "page": 1210,
     "anchor": "ch78-rest-pain",
-    "front": "What does new foot pain at rest after arterial bypass require you to assess before adjusting analgesia?",
-    "back": "Check for inadequate perfusion or graft occlusion. Examine temperature, pulses or Doppler signals, sensation and movement. Acute pain with a cold, numb or weak limb requires emergency assessment. Hazzard 8e, pp. 1210–1212.",
+    "front": "What does new foot pain at rest after arterial bypass require you to assess before prescribing neuropathic analgesics?",
+    "back": "Evaluate immediately for decreased arterial inflow or bypass graft occlusion, documenting Doppler signals and foot motor and sensory function—because foot viability is determined by retained muscular and neurologic function rather than pulses alone. Hazzard 8e, pp. 1210–1212.",
     "questionIds": [
       "mcq-e4bc651942adef02174dabf5"
     ]
@@ -8429,8 +8429,8 @@
     "chapter": "78",
     "page": 1215,
     "anchor": "ch78-aneurysm-size",
-    "front": "Which anatomical measurement drives elective AAA (abdominal aortic aneurysms) repair decisions, and what else can shorten the timetable?",
-    "back": "Maximal aneurysm diameter predicts rupture. Usual repair thresholds are 5.5 cm for men and 5.0 cm for women. Symptoms attributable to the aneurysm or rapid growth can justify earlier intervention. Hazzard 8e, pp. 1215–1216. 2022 ACC/AHA Aortic Disease Guideline, section 6.5.5.3.",
+    "front": "Which anatomical measurement drives elective abdominal aortic aneurysm (AAA) repair, and what thresholds apply?",
+    "back": "Maximum vessel diameter is the main determinant of rupture risk and repair timing: ≥5.5 cm in men or ≥5.0 cm in women (Hazzard prints >5.5 / >5.0), rapid expansion ≥0.5 cm in 6 months (Hazzard prints >0.50 cm), or aneurysm-related symptoms. Hazzard 8e, pp. 1215–1216; 2022 ACC/AHA Aortic Disease Guideline.",
     "questionIds": [
       "mcq-18e6cc1491ac1b1ca673da7c",
       "mcq-82a8b9629027ac2af839ee0d"
@@ -8441,8 +8441,8 @@
     "chapter": "78",
     "page": 1215,
     "anchor": "ch78-aneurysm-symptoms",
-    "front": "A man with a 4.8-cm asymptomatic AAA (abdominal aortic aneurysms) has annual ultrasounds. What changes the timing?",
-    "back": "New abdominal or back pain potentially attributable to the aneurysm prompts immediate clinical reassessment and appropriate imaging. Ultrasound is preferred for routine follow-up. A stable small aneurysm does not call for stopping aerobic activity or starting doxycycline. Hazzard 8e, pp. 1215–1216, Table 78-2.",
+    "front": "A man with a 4.8-cm asymptomatic abdominal aortic aneurysm (AAA) has annual ultrasounds. What overrides that interval, and what medical advice applies?",
+    "back": "Any new abdominal or back pain potentially attributable to the aneurysm mandates prompt repeat imaging to exclude rapid expansion or rupture. Ultrasound is preferred for routine surveillance; encourage aerobic exercise (does not cause rupture) and do not prescribe doxycycline (no proven benefit). Hazzard 8e, pp. 1215–1216, Table 78-2.",
     "questionIds": [
       "mcq-7b7a470a6281026e784dd2dd"
     ]
@@ -14912,6 +14912,71 @@
     "fromRecall": true,
     "anchor": "p1471",
     "page": 1471
+  },
+  {
+    "id": "ch78-study-recall-1",
+    "chapter": "78",
+    "front": "How does neurogenic claudication from spinal stenosis differ from vascular claudication?",
+    "back": "Vascular claudication begins after a relatively fixed distance (often 150–300 m), resolves within 10 minutes of standing still, and recurs at the same distance; neurogenic claudication has a variable distance, often takes 15 minutes to hours to resolve, and improves significantly when leaning forward over a walker or sitting (p1210).",
+    "questionIds": [],
+    "recallKeys": [
+      "78s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1210",
+    "page": 1210
+  },
+  {
+    "id": "ch78-study-recall-2",
+    "chapter": "78",
+    "front": "What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what is the major contraindication to cilostazol?",
+    "back": "Resting ABI is ≤0.90 abnormal, 0.91–0.99 borderline, 1.00–1.40 normal, and >1.40 noncompressible (requiring toe-brachial index, abnormal ≤0.70). Cilostazol is a phosphodiesterase III inhibitor (misprinted II in Hazzard) that improves walking by up to 50% and is contraindicated in heart failure of any severity (p1210–1211).",
+    "questionIds": [],
+    "recallKeys": [
+      "78s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1210",
+    "page": 1210
+  },
+  {
+    "id": "ch78-study-recall-3",
+    "chapter": "78",
+    "front": "What are the accepted 30-day stroke-and-death limits for carotid revascularization, and how do CEA and transfemoral CAS complications differ in octogenarians?",
+    "back": "Accepted 30-day stroke-and-death risk is <3% (ESVS ≤3%) for asymptomatic and <6% for symptomatic disease. CEA carries more myocardial infarction and cranial nerve injury, whereas transfemoral CAS carries more perioperative stroke—making CEA preferred above age 80 (ESVS: ≥70) (p1214).",
+    "questionIds": [],
+    "recallKeys": [
+      "78s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1214",
+    "page": 1214
+  },
+  {
+    "id": "ch78-study-recall-4",
+    "chapter": "78",
+    "front": "What are the surveillance intervals and elective repair thresholds for an asymptomatic AAA, and what overrides routine surveillance?",
+    "back": "Ultrasound surveillance: 3.0–3.9 cm every 3 years, 4.0–4.9 cm in men (4.0–4.4 cm in women, ACC/AHA) every 12 months, and 5.0–5.4 cm in men (≥4.5 cm in women, ACC/AHA) every 6 months. Elective repair is indicated at ≥5.5 cm in men, ≥5.0 cm in women, or rapid expansion ≥0.5 cm in 6 months; any aneurysm-related symptoms require prompt repeat imaging (p1215–1216).",
+    "questionIds": [],
+    "recallKeys": [
+      "78s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1215",
+    "page": 1215
+  },
+  {
+    "id": "ch78-study-recall-5",
+    "chapter": "78",
+    "front": "What reflux duration is significant on venous duplex, and how should a venous stasis ulcer with superficial reflux be treated?",
+    "back": "Superficial venous reflux of ≥0.5 seconds is significant. Confirm adequate arterial perfusion, apply graduated compression (30–40 mm Hg) plus leg elevation, and perform early endovenous ablation of superficial incompetence to speed ulcer healing and prolong ulcer-free time (p1217).",
+    "questionIds": [],
+    "recallKeys": [
+      "78s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1217",
+    "page": 1217
   },
   {
     "id": "ch84-study-1",
