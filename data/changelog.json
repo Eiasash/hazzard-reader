@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v544",
+      "version": "v545",
       "date": "2026-12-08",
       "changes": [
         "Study pages (v2), full Cram panels, and practice explanations: Age-Friendly Care, Geriatrics Around the World, The Patient Perspective, Surgical Quality and Outcomes, and Managing the Care of Patients with Multiple Chronic Conditions"
+      ]
+    },
+    {
+      "version": "v544",
+      "date": "2026-12-08",
+      "changes": [
+        "Study and Quick revision flow rewrite with 15-item recall drills: Pressure Injuries, Rehabilitation, Major Depression, Incontinence, Pain Management"
       ]
     },
     {

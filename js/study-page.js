@@ -333,7 +333,6 @@ window.HazzardStudyPage = (() => {
     "38s":[["#before-prostate-surgery-in-a-man-with-neurologic-disease","#summary","#watchful-waiting-and-indications-for-referral"]],
     "39s":[["b:Drugs & exam traps","#reading-physiological-reserve-as-a-response-to-a-challenge","#which-compensatory-response-is-lost"]],
     "50s":[["#mobility-assessment-in-older-adults-james-et-al-nejm-2021-not-from-hazzard","#working-backward-from-an-abnormal-task","#what-the-footprints-and-joint-movements-reveal"]],
-    "55s":[["#rehabilitation-after-fracture-or-surgery","#cardiac-vascular-and-stroke-rehabilitation","#key-numbers"]],
     "66s":[["#persistent-worry-in-a-resident-with-mild-dementia","#sorting-new-psychosis-by-its-time-course","#sorting-the-sleep-complaint-before-prescribing"],["#sorting-new-psychosis-by-its-time-course","#who-appears-in-the-epidemiologic-figures","#psychotic-syndromes-and-diagnostic-error"]],
     "74s":[["#from-silent-plaque-to-acute-coronary-syndrome","#revascularization-frailty-and-recovery","#stable-chest-pressure-and-the-choice-of-test"]],
     "78s":[["#bilateral-gaiter-pigmentation-and-venous-duplex","#lipid-lowering-in-later-life","#summary"],["#lipid-lowering-in-later-life","#abdominal-aortic-aneurysm","#carotid-stenosis-after-a-tia-or-an-incidental-bruit"]],

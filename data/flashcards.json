@@ -10409,7 +10409,7 @@
     "id": "ch47-study-recall-12",
     "chapter": "47",
     "front": "What proportion of nursing home residents respond to daytime prompted voiding, and how are responders identified?",
-    "back": "Between 25% and 40% of nursing home residents respond well to daytime prompted voiding, and responders are identified with a 3-day trial (p710, Table 47-10; p711).",
+    "back": "Between 25% and 40% of nursing home residents respond well to daytime prompted voiding, and responders are identified with a 3-day trial (p710–p711).",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-12"
@@ -10422,7 +10422,7 @@
     "id": "ch47-study-recall-13",
     "chapter": "47",
     "front": "What reduction in incontinence episode frequency is typical with bladder-relaxant drug therapy, and how long should a trial run before judging it a failure?",
-    "back": "Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-week trial should be undertaken when a new drug is prescribed (p711).",
+    "back": "Most studies suggest a 60% to 70% reduction in selected older adults; a 2- to 4-week trial should be undertaken when a new drug is prescribed (p711).",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-13"
@@ -10864,7 +10864,7 @@
     "id": "ch68-study-recall-4",
     "chapter": "68",
     "front": "Distinguish peripheral sensitization from central sensitization in chronic pain pathophysiology.",
-    "back": "Peripheral sensitization occurs when inflammatory mediators such as histamine and bradykinin lower nociceptor thresholds, causing hyperalgesia and spread of pain. Central sensitization reflects maladaptive central nervous system plasticity that strengthens pain transmission and can produce allodynia, in which normally nonpainful stimuli trigger pain (p1056).",
+    "back": "Peripheral sensitization occurs when inflammatory mediators such as histamine and bradykinin lower local nociceptor thresholds and expand receptive fields, causing hyperalgesia and spread of pain. Central sensitization reflects maladaptive central nervous system plasticity that strengthens pain transmission and weakens inhibition, producing allodynia in which normally nonpainful stimuli trigger pain (p1056).",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-4"
@@ -10877,7 +10877,7 @@
     "id": "ch68-study-recall-9",
     "chapter": "68",
     "front": "Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?",
-    "back": "HLA-B15:02 is linked to carbamazepine- and oxcarbazepine-associated SJS/TEN. HLA-A31:01 is associated with several carbamazepine hypersensitivity reactions and occurs across multiple ancestries. Hazzard groups the two alleles together geographically [sic], whereas CPIC describes different population distributions (p1065, CPIC).",
+    "back": "HLA-B15:02 is linked to carbamazepine- and oxcarbazepine-associated Stevens–Johnson syndrome and toxic epidermal necrolysis (higher frequency in East, Southeast, and South Asian populations), while HLA-A31:01 is linked to broader carbamazepine hypersensitivity reactions across multiple ancestries; Hazzard groups both under South Asian ancestry, whereas CPIC distinguishes their distributions (p1065).",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-9"
@@ -11571,7 +11571,7 @@
     "id": "ch65-study-recall-5",
     "chapter": "65",
     "front": "What three screening-tool thresholds trigger the suicide/safety risk factor checklist?",
-    "back": "A PHQ (Patient Health Questionnaire) Question 9 score of 1 or higher, a MADRS (Montgomery-Asberg Depression Rating Scale) Question 10 score of 3 or higher, or a QIDS-SR (Quick Inventory of Depressive Symptomatology–Self Scale) Question 12 score of 1 or higher triggers the checklist (p1013).",
+    "back": "A Patient Health Questionnaire (PHQ) Question 9 score of 1 or higher, a Montgomery-Asberg Depression Rating Scale (MADRS) Question 10 score of 3 or higher, or a Quick Inventory of Depressive Symptomatology–Self Scale (QIDS-SR) Question 12 score of 1 or higher triggers the checklist (p1013).",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-5"
@@ -11584,20 +11584,12 @@
     "id": "ch65-study-recall-9",
     "chapter": "65",
     "front": "What is the typical initial ECT (electroconvulsive therapy) course (frequency and duration), and what happens to short-term memory loss?",
-    "back": "The average initial course in Hazzard is 3–6 treatments per week for 2–4 weeks. Short-term memory loss almost always resolves within a few weeks after the course ends (p1014). Current practice: ECT frequency and duration. ECT is commonly given 2–3 times weekly, often for 6–12 treatments. Some patients experience longer-lasting gaps in autobiographical memory. American Psychiatric Association, What Is Electroconvulsive Therapy?.",
+    "back": "Hazzard gives an average initial course of 3–6 treatments per week for 2–4 weeks, with response rates >80%, remission rates >60%, and short-term memory loss almost always resolving within a few weeks (p1014). Current practice (not the book): acute ECT is typically given 2–3 times weekly for 6–12 treatments (APA, 2026) or twice weekly for 3–7 weeks (RCPsych, 2026), and some patients experience longer-lasting autobiographical memory gaps.",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-9"
     ],
     "fromRecall": true,
-    "answerSource": {
-      "label": "American Psychiatric Association, What Is Electroconvulsive Therapy?",
-      "href": "https://www.psychiatry.org/patients-families/ect/"
-    },
-    "studyReference": {
-      "anchor": "current-practice-1",
-      "label": "Current practice note"
-    },
     "anchor": "p1014",
     "page": 1014
   },
@@ -11605,20 +11597,12 @@
     "id": "ch65-study-recall-13",
     "chapter": "65",
     "front": "How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?",
-    "back": "Hazzard gives 2–4 weeks for most SSRIs, SNRIs and mirtazapine and several months for tricyclics. It states that fluoxetine does not require tapering. For withdrawal symptoms despite a long taper, the chapter suggests considering one dose of fluoxetine 20 mg (p1016). Current practice: Individualized antidepressant taper. Reduce doses in stages, tailoring the pace to the medicine and symptoms. For fluoxetine 20 mg/day, alternate-day dosing can be a step down. At 40–60 mg/day, withdraw gradually. National Institute for Health and Care Excellence (NICE) NG222, recommendations 1.4.16–1.4.18, 2022.",
+    "back": "Hazzard gives rough tapers of 2–4 weeks for most SSRIs, SNRIs, and mirtazapine and several months for tricyclics, states that fluoxetine does not require tapering, and suggests considering a single 20 mg dose of fluoxetine if withdrawal occurs despite a long taper (p1016). Current practice (not the book): NICE NG222 (2022) tapers in proportional stages (e.g., 50%, then 25%) over weeks or months, using alternate-day dosing from fluoxetine 20 mg/day and gradual withdrawal from 40–60 mg/day.",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-13"
     ],
     "fromRecall": true,
-    "answerSource": {
-      "label": "National Institute for Health and Care Excellence (NICE) NG222, recommendations 1.4.16–1.4.18, 2022",
-      "href": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication"
-    },
-    "studyReference": {
-      "anchor": "current-practice-2",
-      "label": "Current practice note"
-    },
     "anchor": "p1016",
     "page": 1016
   },
@@ -26826,5 +26810,863 @@
     "fromRecall": true,
     "anchor": "p532",
     "page": 532
+  },
+  {
+    "id": "ch46-study-recall-1",
+    "chapter": "46",
+    "front": "What are the overall mortality rates for pressure-injury bacteremia and for nursing home residents whose pressure injury fails to heal within 6 months?",
+    "back": "Overall mortality is 48% when a pressure injury is the source of bacteremia (septicemia occurs in 40% of pressure-injury–associated deaths), and nursing home residents whose injury did not heal within 6 months had 64% mortality compared with 11% when it healed (p680).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p680",
+    "page": 680
+  },
+  {
+    "id": "ch46-study-recall-2",
+    "chapter": "46",
+    "front": "Why can irreversible deep muscle damage occur before the overlying skin breaks down, and how long before breakdown can preclinical edema begin?",
+    "back": "Single muscle cell membranes rupture at >80% deformation and 2 hours of sustained strain >50% irreversibly damages whole muscle; ischemic muscle is metabolically active and more sensitive to deformation than skin, while preclinical inflammatory edema can precede visible skin breakdown by 2 to 7 days (p681).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p681",
+    "page": 681
+  },
+  {
+    "id": "ch46-study-recall-3",
+    "chapter": "46",
+    "front": "How much tensile strength does healed full-thickness scar tissue retain compared with native tissue?",
+    "back": "Healed full-thickness scar tissue retains only 40% of native tensile strength, leaving previously healed sites (such as a prior stage 4 sacral injury) at persistently increased risk for future pressure injuries (p682).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p682",
+    "page": 682
+  },
+  {
+    "id": "ch46-study-recall-4",
+    "chapter": "46",
+    "front": "What is the single most important risk factor for pressure injury, and what nocturnal movement thresholds separated risk in the monitored geriatric study?",
+    "back": "Severely restricted mobility is the most important risk factor and a necessary condition; none (0%) of patients with >50 spontaneous nocturnal movements developed a pressure injury, compared with 90% of those with ≤20 movements per night (p682).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p682",
+    "page": 682
+  },
+  {
+    "id": "ch46-study-recall-5",
+    "chapter": "46",
+    "front": "What were the turning-schedule results in the 942-resident nursing home randomized trial, and what side-lying angle and chair intervals does Hazzard teach?",
+    "back": "On high-density foam mattresses, pressure-injury incidence did not differ significantly across turning every 2 hours (2.5%), 3 hours (0.6%), or 4 hours (3.1%); Hazzard teaches a 30-degree side-lying angle in bed and repositioning every hour (with weight shifts every 15 minutes and 90-degree hip flexion) in chairs (p683–p684).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p683",
+    "page": 683
+  },
+  {
+    "id": "ch46-study-recall-6",
+    "chapter": "46",
+    "front": "How do reactive and active support surfaces differ, and how should heels be protected for prevention versus an established heel wound?",
+    "back": "Reactive surfaces (e.g., foam, low-air-loss) redistribute pressure via immersion and envelopment only in response to applied load, whereas active surfaces (e.g., alternating air mattresses) periodically inflate and deflate air cells for high-risk patients who cannot be turned frequently (p684). Heel protectors reduce friction only and do nothing for pressure (p685); float heels off the mattress with suspension devices or calf pillows for prevention (p684), and use a heel off-loading device (HOLD) rather than pillows for an established heel pressure injury (p690).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p684",
+    "page": 684
+  },
+  {
+    "id": "ch46-study-recall-7",
+    "chapter": "46",
+    "front": "How do you distinguish Deep Tissue Pressure Injury (DTPI) from Stage 1 and Unstageable pressure injuries, and what precedes DTPI?",
+    "back": "DTPI shows persistent nonblanchable deep red, maroon, or purple discoloration, a dark wound bed, or a blood-filled blister—almost always preceded by intense pressure 48 to 72 hours earlier (p685, p688). Stage 1 excludes purple or maroon color (p687), whereas unstageable injury is an open full-thickness wound whose depth is obscured by slough or eschar (p688).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p685",
+    "page": 685
+  },
+  {
+    "id": "ch46-study-recall-8",
+    "chapter": "46",
+    "front": "When should you reconsider a pressure-injury treatment plan, and what are the daily calorie and protein targets for healing in Hazzard?",
+    "back": "Reconsider treatment if there are no signs of healing in 2 weeks (or immediately if deteriorating; p689). Hazzard's healing targets are 30 to 35 kcal/kg of energy and 1.3 to 1.5 g/kg of protein daily, preferably orally, with high-energy, high-protein supplements containing arginine, zinc, antioxidants, and micronutrients beneficial when given for >4 weeks (p692).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p689",
+    "page": 689
+  },
+  {
+    "id": "ch46-study-recall-9",
+    "chapter": "46",
+    "front": "What are the major complications of enteral tube feeding in patients with pressure injuries, and what is the role of isolated vitamin or mineral supplements?",
+    "back": "Tube feeding (PEG or NG) lacks consistent healing benefit and carries significantly more weight loss, aspiration pneumonia, recurrent tube displacement, and death, plus formula-related diarrhea that contaminates wounds (constipation is also a recognized enteral-nutrition complication); there is no evidence for isolated vitamins or minerals (A, E, C, iron) without a specific deficiency (p692).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p692",
+    "page": 692
+  },
+  {
+    "id": "ch46-study-recall-10",
+    "chapter": "46",
+    "front": "How should you match moisture-retentive dressings to exudate level and macerated margins, and how fast do moist wounds re-epithelialize?",
+    "back": "Moist dressings re-epithelialize up to 40% faster than open air (p693). Use transparent films only for minimal exudate (nonabsorbent), hydrocolloids or hydrogels for low-to-moderate exudate (hydrogels cool and relieve pain), and switch to highly absorptive alginates, hydrofibers, foams, or wound fillers for moderate-to-heavy exudate, cavities, or white macerated margins—never use alginates on low-exudate wounds (p693–p694).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p693",
+    "page": 693
+  },
+  {
+    "id": "ch46-study-recall-11",
+    "chapter": "46",
+    "front": "How is infection diagnosed in Stage 3, Stage 4, and unstageable pressure injuries, and how common is osteomyelitis in Stage 4 wounds?",
+    "back": "Use tissue biopsy (gold standard) or a quantitative swab (Levine's technique)—never surface or drainage swabs (p695). Osteomyelitis occurs in 32% of stage 4 pressure injuries; palpable soft/rough or visible bone is the strongest clinical sign, and definitive diagnosis is best made by MRI and bone biopsy with cultures (p695).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p695",
+    "page": 695
+  },
+  {
+    "id": "ch46-study-recall-13",
+    "chapter": "46",
+    "front": "When is surgical or sharp debridement indicated, when is autolytic debridement contraindicated, and what is the rule for stable ischemic heel eschar?",
+    "back": "Surgical/sharp debridement is indicated for extensive necrosis, undetermined undermining or sinus tracts, advancing cellulitis, infected bone or hardware, or sepsis (relative contraindications: anticoagulants, bleeding disorders); autolytic debridement is contraindicated in untreated infection, extensive necrosis, large undermining/sinus tracts, immunocompromised hosts, or severe malnutrition (p696). Stable dry eschar on an ischemic limb or heel must not be debrided (nor softened) without arterial inflow (p688, p696).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p696",
+    "page": 696
+  },
+  {
+    "id": "ch46-study-recall-14",
+    "chapter": "46",
+    "front": "Which topical agents inhibit collagenase during enzymatic debridement, and which topical antiseptics are preferred for full-thickness wounds versus avoided on clean healing wounds?",
+    "back": "Iodine (p696) and heavy metals such as silver inhibit collagenase (rinse thoroughly with normal saline after silver dressings). Preferred topical antiseptics for full-thickness wounds are cadexomer iodine, silver, medical-grade honey, and PHMB dressings (plus mupirocin for MRSA); avoid povidone-iodine, iodophor, sodium hypochlorite, hydrogen peroxide, and acetic acid on clean, healing wounds due to fibroblast toxicity (p697).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p696",
+    "page": 696
+  },
+  {
+    "id": "ch46-study-recall-15",
+    "chapter": "46",
+    "front": "How are pain and offensive odor managed in procedural and palliative pressure-injury care?",
+    "back": "Keep the bed moist with nonadherent pain-reducing dressings (hydrogels [cooling], hydrocolloids, alginates, hydrofibers, polymeric membrane foams, soft silicone); give systemic opioids/NSAIDs 30 minutes before procedures or use topical EMLA cream or diamorphine gel (p697–p698). In palliative care, treat offensive odor with topical metronidazole in the wound bed plus room deodorizers, use highly absorptive dressings for fewer changes, and give analgesia 30 to 40 minutes before repositioning (p698).",
+    "questionIds": [],
+    "recallKeys": [
+      "46s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p697",
+    "page": 697
+  },
+  {
+    "id": "ch47-study-recall-1",
+    "chapter": "47",
+    "front": "What is the prevalence of urinary incontinence in community-dwelling older adults and nursing home residents?",
+    "back": "Among community-dwelling older adults, any urinary incontinence affects approximately 35% of women and 22% of men (daily incontinence affects about 12% of women and 5% of men), while prevalence among nursing home residents approaches 60% (p699).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p699",
+    "page": 699
+  },
+  {
+    "id": "ch47-study-recall-2",
+    "chapter": "47",
+    "front": "Which neural pathways govern bladder storage versus emptying?",
+    "back": "During storage, sympathetic (T11–L2) fibers relax the bladder dome via beta-adrenergic tone and parasympathetic inhibition while closing the bladder neck and urethra via alpha-adrenergic tone, and somatic (S2–S4) nerves maintain striated pelvic-floor and external sphincter tone; for emptying, sympathetic and somatic tone diminish while parasympathetic cholinergic (S2–S4) fibers contract the detrusor (p700).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p700",
+    "page": 700
+  },
+  {
+    "id": "ch47-study-recall-3",
+    "chapter": "47",
+    "front": "What are the normal bladder filling pressure, first urge volume, capacity, waking voiding interval, and flow duration?",
+    "back": "Normal filling pressure stays ≤15 cm H₂O, first urge generally occurs at 150 to 350 mL, normal bladder capacity is 300 to 600 mL, waking voiding typically occurs every 3 to 4 hours, and urine flow lasts <2 minutes (p701).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p701",
+    "page": 701
+  },
+  {
+    "id": "ch47-study-recall-4",
+    "chapter": "47",
+    "front": "How common are involuntary bladder contractions with aging, and what defines detrusor hyperactivity with impaired contractility (DHIC)?",
+    "back": "Involuntary contractions occur in 40% to 75% of older incontinent patients (and 5% to 10% of continent older women and up to one-third of older men with minimal or no symptoms); patients with DHIC have widespread detrusor muscle degeneration on biopsy and empty <1/3 of bladder volume during involuntary contractions on urodynamics (p701, p703).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p701",
+    "page": 701
+  },
+  {
+    "id": "ch47-study-recall-5",
+    "chapter": "47",
+    "front": "Which calcium and vascular disorders cause acute reversible urinary incontinence, and should asymptomatic bacteriuria be treated in nursing home residents with chronic incontinence?",
+    "back": "Hypercalcemia (not hypocalcemia) causes metabolic polyuria and venous insufficiency with edema (not peripheral arterial disease) drives nocturnal polyuria; asymptomatic bacteriuria (with or without pyuria) in clinically stable nursing home residents with chronic incontinence gains no benefit from antibiotics and should not be treated (p702, p705).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p702",
+    "page": 702
+  },
+  {
+    "id": "ch47-study-recall-6",
+    "chapter": "47",
+    "front": "How do ACE inhibitors, cholinesterase inhibitors, and antimuscarinics each worsen urinary continence?",
+    "back": "ACE inhibitors provoke a cough precipitating stress leakage (switch rather than adding an antimuscarinic); cholinesterase inhibitors (such as donepezil) increase cholinergic detrusor activity causing frequency and urgency; and antimuscarinics (such as oxybutynin) can cause urinary retention, overflow incontinence, and stool impaction, especially in men with BPH (p702–p703).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p702",
+    "page": 702
+  },
+  {
+    "id": "ch47-study-recall-7",
+    "chapter": "47",
+    "front": "How is the cough stress test performed, and what does delayed leakage indicate?",
+    "back": "It is most sensitive standing with a comfortably full bladder at roughly half-capacity (approximately 200 mL), coughing vigorously once (plus 3 additional coughs if negative); simultaneous leakage documents stress incontinence, whereas delayed leakage (for example, after 3 seconds) indicates a cough-induced detrusor contraction (p705).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p705",
+    "page": 705
+  },
+  {
+    "id": "ch47-study-recall-8",
+    "chapter": "47",
+    "front": "What are the postvoid residual (PVR) interpretation cutoffs and key specialist referral criteria?",
+    "back": "A PVR <100 mL without straining reflects adequate emptying, 100 to 200 mL is interpreted with symptoms, and >200 mL is abnormal (p707); refer for PVR ≥200 mL, difficulty passing a 14-French straight catheter, hematuria (≥3 RBC/HPF without infection), ≥2 symptomatic UTIs in 12 months, pelvic/urinary surgery or irradiation within 6 to 12 months, marked prolapse, suspected prostate cancer, or failed conservative/drug therapy (p708).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p707",
+    "page": 707
+  },
+  {
+    "id": "ch47-study-recall-9",
+    "chapter": "47",
+    "front": "What pelvic floor (Kegel) exercise regimen does Hazzard describe, and how are contractions timed for stress versus urgency leakage?",
+    "back": "One regimen is 3 sets daily of 15 contractions building holds from 3 to 10 seconds without a Valsalva maneuver (p709); use a single squeeze immediately before a cough, laugh, or sneeze for stress leakage and rapid serial contractions to abort detrusor contractions in urgency incontinence (p710).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p709",
+    "page": 709
+  },
+  {
+    "id": "ch47-study-recall-10",
+    "chapter": "47",
+    "front": "In postcatheter bladder retraining, is clamping required before removal, and what PVR thresholds guide monitoring and re-catheterization?",
+    "back": "Clamping is unnecessary; if retention or very low output (≤240 mL in 8 hours with adequate fluids) occurs, measure PVR every 6 to 8 hours until ≤200 mL, and insert a Foley catheter with another voiding trial in a few days if PVR exceeds 300 to 400 mL (p711).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p711",
+    "page": 711
+  },
+  {
+    "id": "ch47-study-recall-11",
+    "chapter": "47",
+    "front": "How do scheduled toileting, habit training, and prompted voiding differ?",
+    "back": "Scheduled toileting assists the patient at fixed intervals (usually every 2 to 3 hours daytime) regardless of urge; habit training adjusts a variable schedule to the patient's recorded voiding pattern; and prompted voiding checks wetness and prompts up to 3 times every 2 hours daytime, toileting on request with social praise and routine fluids (p710–p711).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p710",
+    "page": 710
+  },
+  {
+    "id": "ch47-study-recall-14",
+    "chapter": "47",
+    "front": "How do mirabegron and vibegron differ in blood pressure, renal/hepatic dosing, and drug interactions, and how is trospium timed with meals?",
+    "back": "Mirabegron (25 to 50 mg daily) can raise blood pressure (current label: avoid if ≥180/110 mm Hg, cap at 25 mg for eGFR 15–29 or Child-Pugh B, avoid <15 or Child-Pugh C, moderate CYP2D6 inhibitor), whereas vibegron (75 mg daily) carries no hypertension warning and does not inhibit CYP2D6 but increases digoxin levels and may be crushed in applesauce; trospium (20 mg twice daily; 20 mg at bedtime if CrCl <30 mL/min) is taken on an empty stomach (>1 hour before a meal in Hazzard; at least 1 hour before meals per label) (p712, p714).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p712",
+    "page": 712
+  },
+  {
+    "id": "ch47-study-recall-15",
+    "chapter": "47",
+    "front": "What are the targets for intermittent catheterization, the removal interval for an external penile clamp, and the key behavioral rule for fecal incontinence in dependent patients?",
+    "back": "Intermittent straight catheterization is performed 2 to 4 or more times daily to keep residual volume generally <300 to 400 mL (p715); an external penile clamp must be removed every 2 hours (p716); and for fecal incontinence (coexisting in 30% to 50% of institutionalized patients with frequent UI), toilet functionally dependent patients regularly after meals to leverage the gastrocolic reflex (p716–p717).",
+    "questionIds": [],
+    "recallKeys": [
+      "47s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p715",
+    "page": 715
+  },
+  {
+    "id": "ch55-study-recall-1",
+    "chapter": "55",
+    "front": "How does the WHO ICF (2001) model differ from Nagi's 1960s disablement model?",
+    "back": "Nagi's model traces a linear progression (active pathology → impairment → functional limitation → disability), whereas the WHO ICF (2001) uses a dynamic biopsychosocial framework linking health conditions and contextual factors (environmental and personal) across three domains: body functions and structures, activities, and participation (p818–819).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p818",
+    "page": 818
+  },
+  {
+    "id": "ch55-study-recall-2",
+    "chapter": "55",
+    "front": "Which brief office screening maneuver evaluates lower-extremity strength for ambulation and stair climbing, and what does the Life-Space Assessment add?",
+    "back": "Timed rise to standing five times tests lower-extremity strength relevant to ambulation and stair climbing; the UAB Life-Space Assessment captures actual home and community mobility over the prior 4 weeks, uncovering emotional or socioeconomic barriers beyond physical task ability (p820–821).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p820",
+    "page": 820
+  },
+  {
+    "id": "ch55-study-recall-3",
+    "chapter": "55",
+    "front": "How do the Barthel Index and FIM differ in what they measure, and why must discharge planners inspect individual FIM items?",
+    "back": "The Barthel Index (10 items, 0–100) rates what a patient \"can do,\" whereas FIM (18 items = 13 motor + 5 cognitive, 1 to 7) measures \"burden of care\" (assistance required); reading individual items prevents misjudging a patient with high mobility (level 6) but low problem solving (2) or memory (3) who still needs safety supervision (p820; Ch 50 p743; FIM note).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p820",
+    "page": 820
+  },
+  {
+    "id": "ch55-study-recall-4",
+    "chapter": "55",
+    "front": "Which acute medical conditions may delay referral to rehabilitation, and does cognitive impairment alone exclude a patient?",
+    "back": "Rehabilitation may need to wait until delirium/altered consciousness, hemodynamic instability, occult fracture or bony metastasis, acute infections, acute skin or joint infection, acute inflammatory disease, or acute orthopedic instability resolve; cognitive impairment alone does not exclude rehabilitation, though goals may be more limited and rely on existing skills without carryover (p821).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p821",
+    "page": 821
+  },
+  {
+    "id": "ch55-study-recall-5",
+    "chapter": "55",
+    "front": "What are the optimal resistance and aerobic exercise prescriptions for older adults, and how should beginners start?",
+    "back": "Optimal strength loading is 60% to 80% of maximal lifting ability (older beginners start around 40%–50%); aerobic capacity training is at least 20 minutes at 50% to 80% of VO2max, three to five times per week (beginners start with 5 to 10 minutes; multiple 10-minute bouts match one 30-minute session) (p824).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p824",
+    "page": 824
+  },
+  {
+    "id": "ch55-study-recall-6",
+    "chapter": "55",
+    "front": "What knee and shoulder range-of-motion thresholds are required for reciprocal stairs and overhead reach, and what are key contraindications to ultrasound, cryotherapy, and TENS?",
+    "back": "Reciprocal stairs require at least 90 degrees of knee flexion and overhead reach requires 120 to 150 degrees of shoulder flexion/abduction (p825). Avoid ultrasound near brain, eyes, reproductive organs, pacemakers, or arthroplasties; avoid cryotherapy in arterial insufficiency, impaired sensation, cold hypersensitivity, or Raynaud disease; avoid TENS in impaired sensation/cognition or with pacemakers/implanted defibrillators; keep a cool pool <32.2 °C (90 °F) for heat intolerance (p826).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p825",
+    "page": 825
+  },
+  {
+    "id": "ch55-study-recall-8",
+    "chapter": "55",
+    "front": "How is a cane fitted and held, what happens if held on the involved side, and what is the stair sequence?",
+    "back": "Fit the handle at wrist level with the arm fully extended and hold it in the hand opposite the involved leg, advancing cane and involved leg together; holding it on the same side acts as a brace, causing an abnormal gait and limiting hip/knee ROM. On stairs go \"up with the good, down with the bad\"—uninvolved leg first going up, cane plus involved leg first going down (p827).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p827",
+    "page": 827
+  },
+  {
+    "id": "ch55-study-recall-9",
+    "chapter": "55",
+    "front": "Match the clinical scenario to the best walker: unilateral amputee before prosthesis, Parkinson disease with freezing, and pulmonary fibrosis with exertional dyspnea.",
+    "back": "Use a standard 4-point \"pick-up\" walker for non-weight-bearing before prosthesis fitting; a two-wheeled rolling walker for Parkinson disease (smoother gait, more stable than four wheels); and a four-wheeled rollator for exertional dyspnea because it provides a resting seat and handles outdoor terrain (requires hand-brake coordination) (p827–828).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p827",
+    "page": 827
+  },
+  {
+    "id": "ch55-study-recall-10",
+    "chapter": "55",
+    "front": "Why are fixed wheelchair footrests discouraged, and which patients may benefit from a power wheelchair versus a scooter?",
+    "back": "Fixed footrests are not recommended because they can contribute to falls (use removable armrests and footrests for safer transfers); a power wheelchair does not require intact upper extremities (high-level spinal cord injury, MS, ALS, multiple amputations) but needs safe cognition, whereas a scooter requires upper-extremity control (significant cardiopulmonary disease) (p827–828).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p827",
+    "page": 827
+  },
+  {
+    "id": "ch55-study-recall-11",
+    "chapter": "55",
+    "front": "What stability period is required before exercise in heart failure, and what outcomes does cardiac rehabilitation achieve in heart failure trials?",
+    "back": "Patients must be clinically stable with controlled fluid status for at least 3 to 4 weeks first; trials show 15% to 30% higher peak VO2, 15% to 50% improvements in dyspnea, ADLs, anxiety, depression, and well-being (quality of life by 2 months), a 28% drop in total mortality and hospitalization, and a 29% drop in death rate (p830).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p830",
+    "page": 830
+  },
+  {
+    "id": "ch55-study-recall-12",
+    "chapter": "55",
+    "front": "How does Hazzard's PAD claudication exercise prescription compare with the 2024 ACC/AHA PAD guideline, and how common is phantom limb pain after lower-extremity amputation?",
+    "back": "Hazzard advises intermittent walking to pain onset for at least 6 months (treadmill > strength training), whereas the 2024 ACC/AHA guideline recommends supervised walking to moderate-to-maximum claudication alternating with rest for ≥30–45 minutes/session, ≥3×/week for ≥12 weeks (p830). Phantom limb pain affects 60% to 80% of lower-extremity amputees, and is disabling in ~10% of those affected (p830).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p830",
+    "page": 830
+  },
+  {
+    "id": "ch55-study-recall-13",
+    "chapter": "55",
+    "front": "When can stroke rehabilitation start, what is the denominator for silent aspiration, and how is hemiplegic shoulder pain treated (including what to avoid in 2026 guidance)?",
+    "back": "Start as early as 24 to 48 hours once medically stable; silent aspiration occurs in up to one-third of patients with dysphagia (not all stroke survivors); hemiplegic shoulder pain (34% to 84%) is treated with proper positioning to avoid subluxation and early ROM (plus electrical stimulation evidence up to 6 months), and AHA/ASA 2026 recommends against overhead pulley exercises due to harm (p831).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p831",
+    "page": 831
+  },
+  {
+    "id": "ch55-study-recall-14",
+    "chapter": "55",
+    "front": "How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?",
+    "back": "ACA stroke affects the contralateral distal leg > arm with abulia, incontinence, and gait apraxia; MCA stroke affects contralateral face/arm > leg with aphasia (left) or left neglect (right); lower-pontine stroke causes crossed signs such as ipsilateral CN VI palsy (Raymond) or CN VII palsy (Millard-Gubler) with contralateral hemiparesis. Apraxia is inability to execute a learned purposeful movement despite intact strength, sensation, coordination, and comprehension (p831; Ch 62 praxis note).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p831",
+    "page": 831
+  },
+  {
+    "id": "ch55-study-recall-15",
+    "chapter": "55",
+    "front": "What are the early posterolateral total hip replacement precautions, how does knee replacement rehab differ, and what loading is preferred after hip fracture?",
+    "back": "After traditional posterolateral hip replacement, avoid crossing the legs, flexing the hip >90 degrees (use a raised toilet seat), and rolling the legs in and out; total knee replacement uniquely demands hard work to attain and maintain ROM alongside pain/swelling control and strengthening. After hip fracture, mobilize early with weight bearing as tolerated over touchdown loading when fracture stability permits (p832).",
+    "questionIds": [],
+    "recallKeys": [
+      "55s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p832",
+    "page": 832
+  },
+  {
+    "id": "ch68-study-recall-1",
+    "chapter": "68",
+    "front": "How does ICD-11 classify chronic pain, and how is high-impact chronic pain defined?",
+    "back": "Chronic pain persists or recurs for >3 months; ICD-11 separates chronic primary pain (e.g., fibromyalgia, nonspecific low back pain, complex regional pain syndrome) from six secondary categories (musculoskeletal, neuropathic, headache/orofacial, visceral, cancer-related, postsurgical/posttraumatic). High-impact chronic pain limits life or work activities on most days or every day during the past 6 months (p1055–1056).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1055",
+    "page": 1055
+  },
+  {
+    "id": "ch68-study-recall-2",
+    "chapter": "68",
+    "front": "Distinguish nociceptive pain from neuropathic pain with clinical examples.",
+    "back": "Nociceptive pain results from stimulation of pain receptors by tissue injury, inflammation, or mechanical stress (e.g., trauma, arthritis, ischemia such as angina) and usually responds well to analgesics. Neuropathic pain arises from a lesion or disease of the somatosensory system (affecting 7%–10% of the population; e.g., diabetic neuropathy, postherpetic neuralgia, phantom limb pain) and is often persistent and harder to treat in older adults (p1056–1057).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1056",
+    "page": 1056
+  },
+  {
+    "id": "ch68-study-recall-3",
+    "chapter": "68",
+    "front": "How does normal aging affect pain thresholds and pain tolerance?",
+    "back": "Experimental studies suggest aging may reduce sensitivity to low-intensity pain—especially heat pain—without a strong effect on pain tolerance, and most researchers consider these shifts subtle with minimal clinical relevance; sensory or cognitive impairments more commonly hinder pain recognition or communication (p1057).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1057",
+    "page": 1057
+  },
+  {
+    "id": "ch68-study-recall-5",
+    "chapter": "68",
+    "front": "Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?",
+    "back": "Avoid the Visual Analog Scale (VAS) because of high failure rates and low reliability in older adults. Both the Iowa Pain Thermometer (IPT) and the Colored Analog Scale (CAS) can be used in older adults with cognitive impairment (both require visual acuity); when self-report fails in severe dementia, use a nonverbal observational tool such as PAINAD (p1058–1059; Ch 67 p1048).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1058",
+    "page": 1058
+  },
+  {
+    "id": "ch68-study-recall-6",
+    "chapter": "68",
+    "front": "How do physical exam findings differentiate periarticular bursitis from intra-articular arthritis?",
+    "back": "In standard musculoskeletal examination (Harrison 22e, p. 2938), periarticular disorders such as elbow bursitis cause focal tenderness with pain mainly on active movement and preserved passive movement, whereas intra-articular arthritis produces deep or diffuse pain, swelling or effusion, and restriction on both active and passive movement (p1058).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1058",
+    "page": 1058
+  },
+  {
+    "id": "ch68-study-recall-7",
+    "chapter": "68",
+    "front": "What starting dose, formulation, and follow-up schedule apply when initiating opioids in older adults?",
+    "back": "Prefer immediate-release opioids at the lowest effective dose—starting at about 25% to 50% of a younger adult's dose—avoid extended-release opioids and transdermal fentanyl in opioid-naive patients, prescribe a standing bowel regimen, and reassess within 1 to 4 weeks and at least every 3 months; under CDC 2022, pause and reassess before reaching ≥50 MME/day and offer naloxone (p1060–1061).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1060",
+    "page": 1060
+  },
+  {
+    "id": "ch68-study-recall-8",
+    "chapter": "68",
+    "front": "How is opioid-induced hyperalgesia distinguished from opioid tolerance, and how is it managed?",
+    "back": "In opioid-induced hyperalgesia, pain often worsens when the opioid dose is increased and may spread as diffuse allodynia beyond the original painful area (unlike tolerance, where raising the dose does not worsen pain). Manage by gradually reducing or eliminating the opioid while combining nonopioid analgesics, buprenorphine, or NMDA antagonists (p1061).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1061",
+    "page": 1061
+  },
+  {
+    "id": "ch68-study-recall-10",
+    "chapter": "68",
+    "front": "Which perioperative patients need continuous end-tidal CO2 monitoring on opioids, and why is pulse oximetry insufficient?",
+    "back": "Risk factors for inpatient opioid-related respiratory depression are sleep apnea, obesity, concurrent respiratory depressants (e.g., benzodiazepines), opioid-naive or opioid-tolerant status, and COPD. Supplemental oxygen can keep pulse oximetry readings acceptable despite substantial hypoventilation, so consider continuous end-tidal CO2 monitoring especially during the first 24 hours postoperatively (p1062).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1062",
+    "page": 1062
+  },
+  {
+    "id": "ch68-study-recall-11",
+    "chapter": "68",
+    "front": "What are the daily acetaminophen ceilings in older adults, and which NSAIDs are outright avoided?",
+    "back": "Dose acetaminophen at 500 to 1,000 mg every 6 hours up to 4,000 mg/day counting all oral, IV, over-the-counter, and combination sources, lowered to 2,000 to 3,000 mg/day in hepatic impairment or alcohol use history (p1062). Avoid indomethacin and ketorolac outright (Beers 2019 and 2023), and avoid all oral/parenteral NSAIDs including COX-2 inhibitors when CrCl <30 mL/min (p1063).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1062",
+    "page": 1062
+  },
+  {
+    "id": "ch68-study-recall-12",
+    "chapter": "68",
+    "front": "What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?",
+    "back": "Avoid duloxetine when CrCl <30 mL/min and monitor blood pressure before and during therapy (Beers 2023; prescribing information). Reduce gabapentin and pregabalin doses when CrCl <60 mL/min (Hazzard's table calls renal impairment a contraindication, while prescribing labels provide renal/dialysis dosing) and avoid concurrent opioids (p1063–1064). Avoid baclofen when eGFR <60 mL/min due to encephalopathy (Beers 2023) (p1064).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1063",
+    "page": 1063
+  },
+  {
+    "id": "ch68-study-recall-13",
+    "chapter": "68",
+    "front": "What baseline and follow-up laboratory tests are recommended when starting carbamazepine or oxcarbazepine?",
+    "back": "Because of hyponatremia and bone marrow effects, monitor serum sodium, complete blood count with differential, serum drug levels, and liver and renal function tests on initiation, arrange caregiver observation for early sedation, and review interacting drugs such as warfarin (CYP450 induction) and lithium (additive neurotoxicity) (p1063, 1065).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1063",
+    "page": 1063
+  },
+  {
+    "id": "ch68-study-recall-14",
+    "chapter": "68",
+    "front": "What response threshold supports radiofrequency denervation for facet or sacroiliac pain, and when is vertebral augmentation contraindicated?",
+    "back": "Achieving 80% pain relief from diagnostic lumbar medial-branch or sacroiliac L5/S1–S3 lateral-branch blocks supports proceeding to radiofrequency denervation. Vertebroplasty and kyphoplasty are contraindicated with coagulopathy or anticoagulants, burst fractures with retropulsed bone, or vertebral height loss >66%—and under ASBMR 2019 guidance, routine vertebral augmentation is not supported over nonsurgical care (p1066).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1066",
+    "page": 1066
+  },
+  {
+    "id": "ch68-study-recall-15",
+    "chapter": "68",
+    "front": "How do Hazzard and current osteoarthritis guidelines compare on knee and hip intra-articular injections?",
+    "back": "Hazzard notes depot corticosteroid (40 to 80 mg) plus local anesthetic beats placebo short-term (<3 months) with uncertain long-term benefit, and reviews hyaluronic acid (1–5 injections) and platelet-rich plasma (up to 12 months in some knee studies) (p1067). Current practice (ACR 2026) strongly recommends glucocorticoid injections (ultrasound-guided for hip), conditionally recommends against hyaluronic acid, and strongly recommends against PRP and stem-cell injections (p1067).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1067",
+    "page": 1067
+  },
+  {
+    "id": "ch65-study-recall-1",
+    "chapter": "65",
+    "front": "How do major depression prevalence and persistence change with advancing age?",
+    "back": "About 5% of older adults meet criteria for major depression—lower than in younger age groups—and new-onset depression peaks in middle age; advancing age brings a similar chance of becoming depressed but a higher likelihood of remaining depressed (p1007).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1007",
+    "page": 1007
+  },
+  {
+    "id": "ch65-study-recall-2",
+    "chapter": "65",
+    "front": "Which two core features distinguish geriatric depression when unmet basic needs dominate the presentation?",
+    "back": "Anhedonia (lack of interest or pleasure) and hopelessness erode motivation to meet basic needs and serve as key clues; note that deficits in safety or basic physiological needs (food, shelter, critical medicines) are usually more urgent than treating depression alone (p1008–p1009).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1008",
+    "page": 1008
+  },
+  {
+    "id": "ch65-study-recall-3",
+    "chapter": "65",
+    "front": "How do social isolation and loneliness differ, and what are the three components of Act-Belong-Commit?",
+    "back": "Social isolation is an objective structural measure (network size, contact frequency, living alone—which may reflect capability and preference), whereas loneliness is the subjective perception that relationship quality is lacking (unlikely adaptive). Act-Belong-Commit targets social disconnection via Act (physical activity, reading, hobbies), Belong (social groups such as game nights or book clubs), and Commit (meaningful value-driven volunteering) (p1009).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1009",
+    "page": 1009
+  },
+  {
+    "id": "ch65-study-recall-4",
+    "chapter": "65",
+    "front": "How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?",
+    "back": "Severity totals are 0–4 (none/insignificant), 5–9 (mild/subsyndromal), and ≥10 (typically major depression). For provisional diagnosis, count items 1–8 only at \"more than half the days\" (2) or \"nearly every day\" (3) and item 9 at any frequency (≥1), plus item 10 functional impairment; probable dysthymia specifically requires 3–4 qualifying symptoms including item 2 (depressed mood) for 2 years, not just any 3–4 symptoms (p1010–p1012).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1010",
+    "page": 1010
+  },
+  {
+    "id": "ch65-study-recall-6",
+    "chapter": "65",
+    "front": "What proportion of depressed older adults in primary care receive \"adequate\" care, and what are real-world collaborative care outcomes at 6 months?",
+    "back": "Of the ~5% of older primary care patients with clinically significant depression, roughly half are diagnosed and 1 in 5 of those receives guideline-concordant care—about 10% overall. In real-world collaborative care, <50% achieved response (≥50% symptom reduction) at 6 months and <1/3 remitted, leaving 2/3 effectively depressed (clinic response ranged from <10% to >80%) (p1012).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1012",
+    "page": 1012
+  },
+  {
+    "id": "ch65-study-recall-7",
+    "chapter": "65",
+    "front": "What six steps guide depression treatment selection, and which three major geriatric antidepressant risks must clinicians recognize?",
+    "back": "The six steps are: (1) elicit patient preferences, (2) weigh antidepressant risks—particularly falls, SIADH (syndrome of inappropriate secretion of antidiuretic hormone), and mortality, (3) address misconceptions, (4) give a full trial within safety bounds, (5) keep checking symptoms, and (6) try another option if the first fails (p1012).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1012",
+    "page": 1012
+  },
+  {
+    "id": "ch65-study-recall-8",
+    "chapter": "65",
+    "front": "What did the largest geriatric depression trial show about patient preference for psychotherapy versus medication, and when should a therapy modality be reconsidered?",
+    "back": "In the largest geriatric depression trial to date, 51% preferred counseling or psychotherapy versus 38% who preferred antidepressants. Research psychotherapy protocols are structured and short-term (roughly 3 months at most); reconsider the modality if no improvement occurs after about 1 to 2 months (p1014).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1014",
+    "page": 1014
+  },
+  {
+    "id": "ch65-study-recall-10",
+    "chapter": "65",
+    "front": "Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?",
+    "back": "Antidepressants show no evidence of benefit for minor or subsyndromal depression (despite real quality-of-life impact) and do not generally work in dementia across numerous negative studies; favor explained nonpharmacologic approaches, watchful waiting, and caregiver/behavioral support, and stop antidepressants in dementia unless a measurable benefit is shown (p1012, p1015).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1012",
+    "page": 1012
+  },
+  {
+    "id": "ch65-study-recall-11",
+    "chapter": "65",
+    "front": "How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?",
+    "back": "Most antidepressants take 6 to 8 weeks for measurable effect (and placebo responses are large, especially in milder depression). Starting low and titrating over multiple visits yields much better adherence—likely from more personalized attention and fewer side effects—and clinicians must ask routinely about side effects, especially sexual dysfunction, because patients often stop medications rather than volunteer them (p1014–p1015).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1014",
+    "page": 1014
+  },
+  {
+    "id": "ch65-study-recall-12",
+    "chapter": "65",
+    "front": "What are the typical SSRI/SNRI discontinuation symptoms, and why is distinguishing them from relapse critical?",
+    "back": "Typical withdrawal symptoms include sweating, chills, dizziness, flu-like symptoms, gastrointestinal upset, insomnia, vivid and excessive dreaming, depressed mood, vertigo, numbness, and shock-like sensations; mistaking withdrawal for relapse or lack of efficacy leads to unnecessary testing, ineffective treatments, and higher costs (p1015–p1016).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1015",
+    "page": 1015
+  },
+  {
+    "id": "ch65-study-recall-14",
+    "chapter": "65",
+    "front": "What four elements are the minimum suicide risk assessment in depressed older adults, and which findings signal especially high immediate risk?",
+    "back": "Every depressed older adult must be assessed directly for suicidal thoughts, intent to act, suicidal plans, and access to lethal means (p1008, p1018). A formulated or rehearsed plan, ready access to lethal means (always ask about firearm ownership even if not in the plan), uncontrolled pain (especially in older men), and psychosis with command auditory hallucinations signal high risk and may require means removal and hospitalization (p1018).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1008",
+    "page": 1008
+  },
+  {
+    "id": "ch65-study-recall-15",
+    "chapter": "65",
+    "front": "When should older adults be referred to general versus geriatric psychiatry, and what nonpharmacologic care helps in long-term care?",
+    "back": "Refer to general psychiatry for non-improvement, worsening depression, ECT, or complex augmentation; reserve geriatric psychiatry subspecialty referral for medically complex, cognitively impaired, bipolar, or psychotic presentations (p1018–p1019). In long-term care, offer choices, reduce noise, support social interaction, address caregiver stress, and use reminiscence therapy before escalating antidepressants (p1018).",
+    "questionIds": [],
+    "recallKeys": [
+      "65s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1018",
+    "page": 1018
   }
 ]
