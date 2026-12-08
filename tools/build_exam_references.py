@@ -132,5 +132,84 @@ def build(write=True):
     return result
 
 
+def compute_exam_shares(manifest, references, collections):
+    """Rank chapters, law, and articles by their share of Subspecialty past exam questions.
+    2023-26 questions count by valid cited Hazzard pages (falling back to supportPages/bankChapter
+    only when every cited page is a citationOnly misprint); 2020-22 questions count by their
+    Hazzard 7e chapter label; Israeli law and required articles count by collection membership.
+    Multi-target questions split credit 1/k so shares sum cleanly across targets."""
+    numeric = [str(item['number']) for item in manifest['chapters']
+               if item.get('kind') == 'chapter' and str(item.get('number', '')).isdigit()]
+    numeric_set = set(numeric)
+    all_keys = [*numeric, 'law', 'articles']
+    law_ids = set(collections.get('israeliLawEthics', {}).get('ids', []))
+    article_ids = set(collections.get('suppliedArticles', {}).get('ids', []))
+    questions = references.get('questions', {})
+    years = sorted({q['sitting'][:4] for q in questions.values() if not q['sitting'].endswith('-Basic')}, reverse=True)
+    credits = {k: 0.0 for k in all_keys}
+    per_year = {k: Counter() for k in all_keys}
+    total = 0
+    for qid, entry in questions.items():
+        sitting = entry.get('sitting', '')
+        if sitting.endswith('-Basic'):
+            continue
+        total += 1
+        year_str = sitting[:4]
+        year = int(year_str)
+        targets = set()
+        if qid in law_ids:
+            targets.add('law')
+        if qid in article_ids:
+            targets.add('articles')
+        if year >= 2023:
+            pages = entry.get('pages') or []
+            valid_pages = [p for p in pages if not p.get('citationOnly')]
+            if valid_pages:
+                for p in valid_pages:
+                    ch = str(p.get('chapter', ''))
+                    if ch in numeric_set:
+                        targets.add(ch)
+            elif pages:
+                support = [str(p.get('chapter', '')) for p in (entry.get('supportPages') or [])
+                           if str(p.get('chapter', '')) in numeric_set]
+                if support:
+                    targets.update(support)
+                else:
+                    bc = str(entry.get('bankChapter', ''))
+                    if bc in numeric_set:
+                        targets.add(bc)
+                    else:
+                        for ch in entry.get('chapters') or []:
+                            if str(ch) in numeric_set:
+                                targets.add(str(ch))
+            elif entry.get('status') == 'chapter-only':
+                for ch in entry.get('chapters') or []:
+                    if str(ch) in numeric_set:
+                        targets.add(str(ch))
+        else:
+            for ch in entry.get('chapters') or []:
+                if str(ch) in numeric_set:
+                    targets.add(str(ch))
+        if not targets:
+            continue
+        weight = 1.0 / len(targets)
+        for key in targets:
+            credits[key] += weight
+            per_year[key][year_str] += weight
+    denom = total or 1
+    shares = {k: round(credits[k] / denom, 6) for k in all_keys}
+    share_order = sorted(
+        all_keys,
+        key=lambda k: (
+            -round(credits[k], 9),
+            *(-round(per_year[k][y], 9) for y in years),
+            0 if k.isdigit() else 1,
+            int(k) if k.isdigit() else k,
+        ),
+    )
+    yield_order = [k for k in share_order if k.isdigit()]
+    return shares, share_order, yield_order
+
+
 if __name__ == '__main__':
     build()
