@@ -76,7 +76,7 @@ ED nurse or physician judgment alone is inadequate to identify delirium accurate
 
 ![Figure 15-2](hazzard8e_ch15_figure-15-2_p210.webp)
 
-*Figure 15-2, printed p. 210.* *[sic — Figure 15-2's bCAM diagram contains printing errors: Step III's side arrow reads 'If 0 → No Delirium', whereas in the validated bCAM (Han et al., Ann Emerg Med 2013) RASS ≠ 0 after acute/fluctuating AMS and inattention establishes Delirium Present, and RASS = 0 proceeds to Step IV (Disorganized Thinking, where ≥1 error = Delirium Present and 0 errors = No Delirium); Box IV also duplicates the 'months backward' line from Step II and reverses two yes/no logic items ('sink in water', '2 pounds > 1 pound') relative to original CAM-ICU/bCAM wording ('float on water', 'one pound > two pounds')]*
+*Figure 15-2, printed p. 210.* *[sic — Figure 15-2's bCAM diagram contains printing errors: Step II adds 'spell "lunch" backward' (the Delirium Triage Screen item) and an 'or If Patient Agitated/Sedated' shortcut, whereas the validated bCAM (Han et al., Ann Emerg Med 2013; bCAM Training Manual v1.0) evaluates inattention independently of arousal via months backward December to July (>1 error or unable to perform; 0–1 errors makes bCAM negative regardless of RASS); Step III's side arrow reads 'If 0 → No Delirium', whereas RASS ≠ 0 after acute/fluctuating AMS and inattention establishes Delirium Present and RASS = 0 proceeds to Step IV (Disorganized Thinking, where ≥1 error = Delirium Present and 0 errors = No Delirium); Box IV also duplicates the 'months backward' line from Step II and reverses two yes/no logic items ('sink in water', '2 pounds > 1 pound') relative to original CAM-ICU/bCAM wording ('float on water', 'one pound > two pounds')]*
 
 <a id="p211"></a>**[p. 211]**
 
