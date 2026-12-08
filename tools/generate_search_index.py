@@ -69,6 +69,7 @@ def generate():
         try:
             page = browser.new_page()
             page.add_script_tag(path=str(ROOT / "js/marked.min.js"))
+            page.add_script_tag(path=str(ROOT / "js/reader-markdown.js"))
             page.add_script_tag(path=str(ROOT / "js/chapter-content.js"))
             page.add_script_tag(path=str(ROOT / "js/exam-evidence.js"))
             page.add_script_tag(path=str(ROOT / "js/law-cards.js"))

@@ -211,7 +211,7 @@ def rendered_chapters():
     entries = [e for e in json.loads((ROOT/'manifest.json').read_bytes())['chapters']
                if re.fullmatch(r'\d+s?', e['number'])]
     texts = [(ROOT/'chapters'/e['file']).read_text(encoding='utf-8') for e in entries]
-    script = "const fs=require('fs'),m=require('./js/marked.min.js');process.stdout.write(JSON.stringify(JSON.parse(fs.readFileSync(0,'utf8')).map(x=>m.parse(x))));"
+    script = "const fs=require('fs'),m=require('./js/reader-markdown.js');process.stdout.write(JSON.stringify(JSON.parse(fs.readFileSync(0,'utf8')).map(x=>m.parse(x))));"
     rendered = json.loads(subprocess.run(['node','-e',script],cwd=ROOT,input=json.dumps(texts),capture_output=True,text=True,encoding='utf-8',check=True).stdout)
     shell = (ROOT/'index.html').read_text(encoding='utf-8')
     embedded = dict(re.findall(r'<template\b[^>]*id="chapter(\d+)Template"[^>]*>([\s\S]*?)</template>',shell))

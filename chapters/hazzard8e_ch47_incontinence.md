@@ -463,7 +463,7 @@ Table 47-12 lists the drugs used to treat incontinence. In general, carefully se
 
 > **Printed wording.** "Solifenancin (Vesicare)" (sic): the book spells the drug solifenacin elsewhere. Use the standard spelling when identifying the term.
 
-> Current practice (not the book): In the United States, vibegron is approved for overactive bladder in adults, including men receiving drug treatment for benign prostatic hyperplasia. Give 75 mg once daily. The tablet may be crushed in applesauce. Watch for urinary retention, especially with outlet obstruction or an antimuscarinic, and angioedema. Monitor digoxin levels. Use is not recommended with end-stage renal disease or severe hepatic impairment. [FDA prescribing information, revised 2025, §§1–2, 5, 7–8](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25f21d25-14f8-4fda-91f6-7aa8b68aa1c8).
+> Current practice (not the book): Vibegron is a β3 agonist for overactive bladder. Watch for urinary retention, especially with outlet obstruction or an antimuscarinic. Monitor digoxin levels when the drugs are combined. <span class="inline-cite-group">(<a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25f21d25-14f8-4fda-91f6-7aa8b68aa1c8">Vibegron label</a>)</span>
 
 > Current practice (not the book): trospium 20 mg twice daily at least 1 hour before meals or on an empty stomach; creatinine clearance below 30 mL/min: 20 mg once daily at bedtime; at age 75 or older the dose may be titrated down to 20 mg once daily based on tolerability. [Trospium prescribing information (DailyMed, 2025)](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5c837a4-d1c6-4615-b7ad-27f3162a03aa).
 

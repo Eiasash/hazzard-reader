@@ -92,7 +92,7 @@ body.reader-section-mode #chapterHeaderTitle::before,#readerSectionStrip::before
 #chapterHeader.study-header .chapter-switch button {width:100%!important;min-width:0;border:0;border-radius:8px;min-block-size:44px!important;min-height:44px;height:44px;padding:2px 6px;font:630 var(--type-label)/1.1 var(--ui)}
 #chapterHeader.study-header .chapter-switch button[aria-current] {background:var(--accent-soft);box-shadow:inset 0 -2px var(--accent);color:var(--accent)}
 #readerSectionStrip {display:none}
-body:has(#chapterHeader.study-header):not(.reading-bars-hidden):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,92px)}
+body:has(#chapterHeader.study-header):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,92px)}
 @media(min-width:600px){
   body:not(.nav-page-open):not(.flashcards-open) {
     --header-fallback-height:48px;
@@ -108,7 +108,7 @@ body:has(#chapterHeader.study-header):not(.reading-bars-hidden):not(.top-bar-hid
   #chapterHeader.study-header .chapter-switch button {padding:4px 10px}
   #chapterHeader.study-header #findToggle {grid-row:1;grid-column:5}
   #chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:6}
-  body:has(#chapterHeader.study-header):not(.reading-bars-hidden):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,48px)}
+  body:has(#chapterHeader.study-header):not(.top-bar-hidden) #readerViewport #mcqViewport {inset-block-start:var(--active-header-height,48px)}
 }
 @media(max-height:460px){
   #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px 6px!important;gap:2px!important}

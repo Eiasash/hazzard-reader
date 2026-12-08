@@ -11,7 +11,7 @@ window.HazzardDrugs = (() => {
   };
   const drugQuery = value => normalize(value.trim()) === 'aredia' ? 'pamidronate' : value;
   function counts(passages,questions){
-    return passages+(passages===1?' passage':' passages')+' · '+questions+(questions===1?' question':' questions');
+    return passages+(passages===1?' indexed passage':' indexed passages')+' · '+questions+(questions===1?' linked question':' linked questions');
   }
   function load() {
     if(pending)return pending;
@@ -20,7 +20,7 @@ window.HazzardDrugs = (() => {
     return pending=(early||fetch(path)).then(response => {
       if (!response.ok) throw Object.assign(Error('Drug index unavailable. Reconnect and retry.'),{network:true});
       return response.json().catch(error => { throw Error('The drug index could not be read. Reload the reader and try again.', {cause:error}); });
-    }).then(data => ({entries:data})).catch(error => { pending = null; throw error; });
+    }).then(data => ({entries:data.filter(entry=>entry.passages>0||entry.questions>0)})).catch(error => { pending = null; throw error; });
   }
   async function loadEntry(entry){
     const file=entry.detailFile;
@@ -146,6 +146,7 @@ window.HazzardDrugs = (() => {
       else if(!suppressRemember&&new URL(location.href).searchParams.get('drug')===id)remember('');
     },true);
     function detailsFor(entry, body, saved = null) {
+      body.append(el('p','This index links selected book and summary passages and questions that mention the drug, an alias or its class, including in explanations.','meta'));
       const chapterPassages = entry.passages.filter(p => p.kind === 'chapter');
       const studyPassages = entry.passages.filter(p => p.kind === 'study');
       function renderPassageItem(p) {
@@ -214,7 +215,11 @@ window.HazzardDrugs = (() => {
         const list = el('ul');
         for (const q of entry.questions) {
           const row = el('li'), link = el('a', q.sitting&&q.number?HazzardEvidence.label(q):(q.label||'Practice question'));
-          link.href = HazzardEvidence.questionURL(q.id); row.append(link); if(q.match==='class'||q.match==='member')row.append(el('small',q.match==='class'?'Drug class':'Drug in this class')); list.append(row);
+          link.href = HazzardEvidence.questionURL(q.id); row.append(link);
+          const fields=(q.matchFields||[]).map(f=>({stem:'stem','correct option':'option',explanation:'explanation'}[f])).filter(Boolean);
+          const match=[q.match==='class'?'Drug class':q.match==='member'?'Drug in this class':'',...fields].filter(Boolean).join(' · ');
+          if(match)row.append(el('small',match));
+          list.append(row);
         }
         questions.append(list);
       }
@@ -309,8 +314,7 @@ window.HazzardDrugs = (() => {
       const summary = el('summary'), name = el('strong', entry.name), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
       const passages=entry.passages,questions=entry.questions;
       const caption=el('span','','drug-row-caption');
-      const amount=el('small');amount.innerHTML=HazzardIcon('book')+passages+' '+HazzardIcon('question')+questions;
-      amount.setAttribute('aria-label',counts(passages,questions));
+      const amount=el('small',counts(passages,questions));
       caption.append(meta,amount);summary.append(name,caption);
       const body = el('div', '', 'drug-body'); row.append(summary, body);
       if (entry.id === selected || (entry.previousId && entry.previousId === selected)) { row.open = true; populateRow(row); }

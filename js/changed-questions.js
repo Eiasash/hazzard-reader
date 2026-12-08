@@ -157,21 +157,32 @@ window.HazzardChanged = (() => {
         return q?.content_changed && !q.retired && !HazzardMCQ.bad(q.id) && !HazzardMCQ.excluded(q.id) && !HazzardMCQ.standoutHidden(q.id);
       };
       const questions = pendingEntries.filter(eligible), optional = optionalEntries.filter(eligible);
-      const label = 'Updated questions: ' + questions.length + ' to redo';
+      const counts=[];
+      if(questions.length)counts.push(questions.length+' to redo');
+      if(optional.length)counts.push(optional.length+' wording updates');
+      const label='Updated questions · '+(counts.join(' · ')||'None to redo');
       const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent=label;
       const details = document.createElement('details'), summary = document.createElement('summary');
-      summary.textContent = 'Show list';summary.setAttribute('aria-label','Show list of updated questions');
-      details.className = 'changed-questions'; details.open = host.querySelector('details')?.open || false;
+      details.className='changed-questions';
+      details.open=host.querySelector('details')?.open||false;
+      const title=document.createElement('strong'),count=document.createElement('small');
+      title.innerHTML=HazzardIcon('redo')+'Updated questions';
+      count.textContent=counts.join(' · ');
+      summary.append(title,count);
       details.append(summary);
-      function labelList(){summary.textContent=details.open?'Hide list':'Show list';summary.setAttribute('aria-label',details.open?'Hide list of updated questions':'Show list of updated questions');}
-      labelList();details.addEventListener('toggle',labelList);
+      function runLink(href,text){
+        const link=document.createElement('a');
+        link.href=href;link.textContent=text;link.className='sim-entry';details.append(link);
+      }
+      if(questions.length)runLink('?chapter=bank&redo=1&q='+encodeURIComponent(questions[0].id),'Redo questions');
+      if(optional.length)runLink('?chapter=bank&redo=optional','Review wording updates');
       const note = document.createElement('p');
       note.textContent = 'You answered these before they were updated. Answer again to clear them.';
-      details.append(note);
+      if(questions.length)details.append(note);
       const list = document.createElement('ul'); list.className = 'rows';
       let loadingStems=false;
       async function populateList(){
-        if(!details.open||loadingStems||list.children.length)return;
+        if(!questions.length||!details.open||loadingStems||list.children.length)return;
         loadingStems=true;
         try{
           const [all,topics]=await Promise.all([HazzardQuestionData.catalog(),fetch('data/mcq/topics.json').then(r=>{if(!r.ok)throw Error();return r.json();})]),byId=new Map(all.map(q=>[q.id,q]));
@@ -196,27 +207,11 @@ window.HazzardChanged = (() => {
       }
       details.addEventListener('toggle',populateList);
       if(details.open)populateList();
-      details.append(list);
-      if(!questions.length && !optional.length){
-        const empty=document.createElement('p');empty.className='meta';empty.textContent='Changed questions: none to redo';host.replaceChildren(empty);return;
-      }
+      if(questions.length)details.append(list);
       host.hidden=false;
-      const row = document.createElement('a');
-      row.className = 'sim-entry changed-run';
-      const title = document.createElement('strong'), count = document.createElement('small');
-      title.innerHTML = HazzardIcon('redo') + 'Changed questions';
-      if (questions.length) {
-        row.href = '?chapter=bank&redo=1&q=' + encodeURIComponent(questions[0].id);
-        count.textContent = questions.length + ' to redo';
-      }
-      host.replaceChildren();
-      if (questions.length) { row.append(title, count); host.append(row, details); }
-      if (optional.length) {
-        const link = document.createElement('a');
-        link.className = 'sim-entry';
-        link.href = '?chapter=bank&redo=optional';
-        link.textContent = 'Changed questions: ' + optional.length + ' wording updates';
-        host.append(link);
+      if(counts.length)host.replaceChildren(details);
+      else {
+        const empty=document.createElement('p');empty.className='meta';empty.textContent=label;host.replaceChildren(empty);
       }
     } catch {
       const status=document.getElementById('changedQuestionsStatus');if(status)status.textContent='Updated questions could not be read.';

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v555",
+      "date": "2026-12-08",
+      "changes": [
+        "Keep your tabs while practising, read clearer dark text, and review shorter notes with Israeli guidance."
+      ]
+    },
+    {
       "version": "v554",
       "date": "2026-12-08",
       "changes": [
