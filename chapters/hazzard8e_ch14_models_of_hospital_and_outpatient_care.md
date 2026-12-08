@@ -131,6 +131,8 @@ The Mobile Acute Care of the Elderly (MACE) model consists of a mobile interdisc
 
 *TABLE 14-4 ■ GERIATRIC MODELS OF CARE*
 
+> *[sic — In Table 14-4 (p. 195), the Acute Care for Elders (ACE) row lists "Reduced mortality"; however, neither the chapter text (p. 194) nor the 13-trial ACE meta-analysis (Fox et al., J Am Geriatr Soc 2012;60:2237–2245; N = 6,839) demonstrated a statistically significant mortality reduction. In addition, the Findings column for ACS Geriatric Surgery Verification and Duke POSH lists program standards/components rather than clinical outcome data (reported in the text on p. 200).]*
+
 
 <a id="p196"></a>**[p. 196]**
 
@@ -185,6 +187,8 @@ The effectiveness of HELP was demonstrated in a prospective, individual-matching
 
 compared to the control group receiving usual care. The days spent delirious and the total episodes of delirium were significantly lower in the intervention group, although the severity of delirium and delirium recurrence rates were not lower. The individual attention given to each patient by the volunteers and HELP team results in improved quality of care and reduced risks of hospital-associated conditions. The HELP program has been widely disseminated and integrated with other models, such as ACE units and Nurses Improving Care for Health System Elders (NICHE). The HELP model allows some flexibility in fidelity to the original model design. The national HELP program assists individuals to launch HELP by gaining support of hospital administration and staff. Hospitals that register for HELP assistance gain access to HELP manuals, training videos, handouts for families and caregivers, and information about national and local conferences.
 
+> *[sic — The preceding paragraph states a 40% reduction in delirium incidence; in Inouye et al., N Engl J Med 1999;340:669–676, delirium incidence fell from 15.0% to 9.9% (matched odds ratio 0.60, representing 40% lower odds and a 34% relative risk reduction).]*
+
 HELP can be replicated and successfully implemented in medical units, surgical units, telemetry units, intensive care units, emergency departments, nursing home settings, and home care. HELP has been demonstrated to be both effective and cost-effective for patients at moderate risk of delirium. HELP has also shown to improve quality of care of hospitalized older patients and patient and family satisfaction with care.
 
 In multiple studies, HELP has been consistently associated with lower rates of delirium, functional decline, and cognitive decline, and decreased hospital length of stay and decreased rate of hospital falls. The effectiveness of HELP is directly related to adherence to the interventions and protocols. Limitations of the original HELP program include the need for trained volunteers. Recent adaptations of HELP give hospitals the option of using non-volunteers.
@@ -213,6 +217,8 @@ Initial studies have demonstrated that this supervised walking program for hospi
 
 and safe, and program participants were less likely to be discharged to a skilled nursing facility than a demographically and clinically similar comparison group. A key aspect of this model is the emphasis on early mobility of hospitalized older adults. The premise that a nurse or physical therapist is not required makes this model compelling. Some sites have used physical therapy aides to implement this program.
 
+> Current practice (not the book): In an 8-hospital VA stepped-wedge cluster randomized implementation trial (12,863 hospitalizations of community-dwelling adults aged ≥60 admitted ≥2 days), documented walk reach was low and variable (0.6%–22.7% per hospital), yet post-STRIDE hospitalizations had lower odds of skilled nursing facility discharge (estimated 8% vs. 13%; adjusted OR 0.6, 95% CI 0.5–0.8) with no difference in length of stay (rate ratio 1.0, 95% CI 0.9–1.1) or inpatient falls (OR 0.8, 95% CI 0.5–1.1) — Hastings et al., Ann Intern Med, 2023.
+
 ### American Geriatrics Society CoCare: Ortho
 
 Older adults with hip fractures generally have other comorbidities and geriatric syndromes that make them more vulnerable to experience complications when hospitalized.
@@ -236,6 +242,8 @@ The Perioperative Optimization of Senior Health (POSH) program was developed at 
 Patients are referred by the surgical team to an interdisciplinary team for preoperative assessment. The POSH preoperative team includes a geriatrician, geriatric resource nurse, social worker, program administrator, and nurse practitioner. This team focuses on targeted interventions such as management of multimorbidity, reduction of polypharmacy, improvement of mobility and nutrition, and delirium prevention. POSH team physicians are also available as consultants to ensure the implementation of recommendations made preoperatively. The POSH team collaborates with the surgical team, assisting with the optimizing medications, pain control, treatment and management of chronic medical conditions, and postoperative complications.
 
 The main objective of the POSH program is to improve postoperative outcomes for high-risk population. Studies have demonstrated that patients who participate in this interdisciplinary perioperative care intervention had shorter hospitals stays, lower readmission rates, and a greater likelihood of discharge home without a nursing home stay or need for home health care. Patients in the POSH program also had overall fewer complications during their hospitalization.
+
+> *[sic — The preceding paragraph prints "hospitals stays" for "hospital stays".]*
 
 ## COMMUNITY-BASED MODELS
 
@@ -263,6 +271,8 @@ As of 2021, 131 PACE programs were operational in 31 states. Although PACE progr
 
 Affordable Care Act created an optional long-term care insurance plan that could be used to pay for community services such as PACE, creating the potential for an increasing enrollment in programs. More than 54,000 Medicare beneficiaries are enrolled in the PACE program. Current barriers to enrollment in PACE programs include delays in enrollment of participants, limited number of sites in rural communities, lack of awareness of the program, and the requirement that enrollees transfer primary care to the PACE program.
 
+> *[sic — This paragraph refers to the ACA's CLASS Act optional long-term care insurance program, which was suspended in October 2011 and repealed by Congress in January 2013.]*
+
 Cross-sectional and cohort studies generally demonstrate that PACE programs enable enrollees to remain living in the community. Especially in mature programs, health care costs, hospitalization and readmission rates, and survival are better among enrollees in PACE compared to usual medical care settings that include case management and local community services. With its focus on chronic disease management, interdisciplinary care, and system-based practice, PACE is an attractive model of care for geriatricians.
 
 ### Fall Prevention Programs: STEADI and STRIDE
@@ -286,6 +296,8 @@ Home-Based Primary Care (HBPC) focuses on the frailest subset of older adults, t
 ### Independence at Home
 
 A Center for Medicare and Medicaid Innovation program, with similarities to HBPC, Independence at Home (IAH) is currently being implemented at multiple sites. IAH involves a mobility interdisciplinary team that rests on three pillars: targeting the highest-risk high-cost beneficiaries with limited mobility, longitudinal HBPC with accountability for care received across all settings, and aligned quality metrics and payment incentives.
+
+> *[sic — The preceding sentence prints "mobility interdisciplinary team" for "mobile interdisciplinary team".]*
 
 The IAH model has potential value for frail older patients who may be unable to make follow-up visits with a primary care physician in office due to disease complexity or frailty. To be eligible, beneficiaries must be enrolled in Fee for Service Medicare, have two or more chronic medical conditions, need assistance with two or more basic ADLs, and have had a nonelective hospitalization and received acute or subacute rehabilitation services within the preceding 12 months. The patient is seen for a first home visit within 24 to 72 hours of hospital discharge. A comprehensive evaluation of their physical, medical, and functional needs, and of their caregiver’s needs, is included in this first visit. Follow-up visits involve close contact between the nurse practitioner and home health agency. Analysis of administrative data demonstrates that the model is associated with a decrease in the use of hospital resources and cost reduction. In a case-controlled study of Medicare patients enrolled in a home care intervention, total costs were 17% lower over a mean of 2 years of follow-up. With the aging of the very old population and financial incentives favoring
 

@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v534",
+      "version": "v535",
       "date": "2026-12-08",
       "changes": [
         "Explanations rewritten to teach: Substance Use and Disorders, Transitions of Care, Effective Communication Strategies For Patients with Serious Illness, and Sexuality, Sexual Function, and the Aging Woman"
+      ]
+    },
+    {
+      "version": "v534",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Sexuality, Sexual Function, and the Aging Man; Applied Clinical Geroscience; Therapeutic Exercise; Models of Hospital and Outpatient Care"
       ]
     },
     {
