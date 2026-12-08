@@ -815,7 +815,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/85s.json",
-      "drillCount": 15
+      "drillCount": 21
     },
     {
       "number": "103s",
@@ -1080,7 +1080,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/84s.json",
-      "drillCount": 15
+      "drillCount": 20
     },
     {
       "number": "30",
@@ -1251,7 +1251,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/64s.json",
-      "drillCount": 15
+      "drillCount": 19
     },
     {
       "number": "70",
@@ -1491,7 +1491,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/36s.json",
-      "drillCount": 15
+      "drillCount": 28,
+      "textLayout": "data/chapter-layout/36s.json"
     },
     {
       "number": "26",
@@ -1762,7 +1763,7 @@
       "file": "hazzard8e_ch14_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/14s.json",
-      "drillCount": 10
+      "drillCount": 14
     },
     {
       "number": "12",
