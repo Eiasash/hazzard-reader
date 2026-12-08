@@ -11108,32 +11108,6 @@
     "page": 874
   },
   {
-    "id": "ch68-study-recall-4",
-    "chapter": "68",
-    "front": "Distinguish peripheral sensitization from central sensitization in chronic pain pathophysiology.",
-    "back": "Peripheral sensitization occurs when inflammatory mediators such as histamine and bradykinin lower nociceptor thresholds, causing hyperalgesia and spread of pain. Central sensitization reflects maladaptive central nervous system plasticity that strengthens pain transmission and can produce allodynia, in which normally nonpainful stimuli trigger pain (p1056).",
-    "questionIds": [],
-    "recallKeys": [
-      "68s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1056",
-    "page": 1056
-  },
-  {
-    "id": "ch68-study-recall-9",
-    "chapter": "68",
-    "front": "Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?",
-    "back": "HLA-B15:02 is linked to carbamazepine- and oxcarbazepine-associated SJS/TEN. HLA-A31:01 is associated with several carbamazepine hypersensitivity reactions and occurs across multiple ancestries. Hazzard groups the two alleles together geographically [sic], whereas CPIC describes different population distributions (p1065, CPIC).",
-    "questionIds": [],
-    "recallKeys": [
-      "68s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1065",
-    "page": 1065
-  },
-  {
     "id": "ch81-study-recall-1",
     "chapter": "81",
     "front": "What are the two fundamental age-related flaws in the GOLD spirometric criteria for COPD?",
@@ -22925,6 +22899,201 @@
     "fromRecall": true,
     "anchor": "p102",
     "page": 102
+  },
+  {
+    "id": "ch68-study-recall-1",
+    "chapter": "68",
+    "front": "How does ICD-11 classify chronic pain, and how is high-impact chronic pain defined?",
+    "back": "Chronic pain persists or recurs for >3 months; ICD-11 separates chronic primary pain (e.g., fibromyalgia, nonspecific low back pain, complex regional pain syndrome) from six secondary categories (musculoskeletal, neuropathic, headache/orofacial, visceral, cancer-related, postsurgical/posttraumatic). High-impact chronic pain limits life or work activities on most days or every day during the past 6 months (p1055–1056).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1055",
+    "page": 1055
+  },
+  {
+    "id": "ch68-study-recall-2",
+    "chapter": "68",
+    "front": "Distinguish nociceptive pain from neuropathic pain with clinical examples.",
+    "back": "Nociceptive pain results from stimulation of pain receptors by tissue injury, inflammation, or mechanical stress (e.g., trauma, arthritis, ischemia such as angina) and usually responds well to analgesics. Neuropathic pain arises from a lesion or disease of the somatosensory system (affecting 7%–10% of the population; e.g., diabetic neuropathy, postherpetic neuralgia, phantom limb pain) and is often persistent and harder to treat in older adults (p1056–1057).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1056",
+    "page": 1056
+  },
+  {
+    "id": "ch68-study-recall-3",
+    "chapter": "68",
+    "front": "How does normal aging affect pain thresholds and pain tolerance?",
+    "back": "Experimental studies suggest aging may reduce sensitivity to low-intensity pain—especially heat pain—without a strong effect on pain tolerance, and most researchers consider these shifts subtle with minimal clinical relevance; sensory or cognitive impairments more commonly hinder pain recognition or communication (p1057).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1057",
+    "page": 1057
+  },
+  {
+    "id": "ch68-study-recall-4",
+    "chapter": "68",
+    "front": "Distinguish peripheral sensitization from central sensitization in chronic pain pathophysiology.",
+    "back": "Peripheral sensitization occurs when inflammatory mediators such as histamine and bradykinin lower local nociceptor thresholds and expand receptive fields, causing hyperalgesia and spread of pain. Central sensitization reflects maladaptive central nervous system plasticity that strengthens pain transmission and weakens inhibition, producing allodynia in which normally nonpainful stimuli trigger pain (p1056).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1056",
+    "page": 1056
+  },
+  {
+    "id": "ch68-study-recall-5",
+    "chapter": "68",
+    "front": "Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?",
+    "back": "Avoid the Visual Analog Scale (VAS) because of high failure rates and low reliability in older adults. Both the Iowa Pain Thermometer (IPT) and the Colored Analog Scale (CAS) can be used in older adults with cognitive impairment (both require visual acuity); when self-report fails in severe dementia, use a nonverbal observational tool such as PAINAD (p1058–1059; Ch 67 p1048).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1058",
+    "page": 1058
+  },
+  {
+    "id": "ch68-study-recall-6",
+    "chapter": "68",
+    "front": "How do physical exam findings differentiate periarticular bursitis from intra-articular arthritis?",
+    "back": "In standard musculoskeletal examination (Harrison 22e, p. 2938), periarticular disorders such as elbow bursitis cause focal tenderness with pain mainly on active movement and preserved passive movement, whereas intra-articular arthritis produces deep or diffuse pain, swelling or effusion, and restriction on both active and passive movement (p1058).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1058",
+    "page": 1058
+  },
+  {
+    "id": "ch68-study-recall-7",
+    "chapter": "68",
+    "front": "What starting dose, formulation, and follow-up schedule apply when initiating opioids in older adults?",
+    "back": "Prefer immediate-release opioids at the lowest effective dose—starting at about 25% to 50% of a younger adult's dose—avoid extended-release opioids and transdermal fentanyl in opioid-naive patients, prescribe a standing bowel regimen, and reassess within 1 to 4 weeks and at least every 3 months; under CDC 2022, pause and reassess before reaching ≥50 MME/day and offer naloxone (p1060–1061).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1060",
+    "page": 1060
+  },
+  {
+    "id": "ch68-study-recall-8",
+    "chapter": "68",
+    "front": "How is opioid-induced hyperalgesia distinguished from opioid tolerance, and how is it managed?",
+    "back": "In opioid-induced hyperalgesia, pain often worsens when the opioid dose is increased and may spread as diffuse allodynia beyond the original painful area (unlike tolerance, where raising the dose does not worsen pain). Manage by gradually reducing or eliminating the opioid while combining nonopioid analgesics, buprenorphine, or NMDA antagonists (p1061).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1061",
+    "page": 1061
+  },
+  {
+    "id": "ch68-study-recall-9",
+    "chapter": "68",
+    "front": "Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?",
+    "back": "HLA-B15:02 is linked to carbamazepine- and oxcarbazepine-associated Stevens–Johnson syndrome and toxic epidermal necrolysis (higher frequency in East, Southeast, and South Asian populations), while HLA-A31:01 is linked to broader carbamazepine hypersensitivity reactions across multiple ancestries; Hazzard groups both under South Asian ancestry, whereas CPIC distinguishes their distributions (p1065).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1065",
+    "page": 1065
+  },
+  {
+    "id": "ch68-study-recall-10",
+    "chapter": "68",
+    "front": "Which perioperative patients need continuous end-tidal CO2 monitoring on opioids, and why is pulse oximetry insufficient?",
+    "back": "Risk factors for inpatient opioid-related respiratory depression are sleep apnea, obesity, concurrent respiratory depressants (e.g., benzodiazepines), opioid-naive or opioid-tolerant status, and COPD. Supplemental oxygen can keep pulse oximetry readings acceptable despite substantial hypoventilation, so consider continuous end-tidal CO2 monitoring especially during the first 24 hours postoperatively (p1062).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1062",
+    "page": 1062
+  },
+  {
+    "id": "ch68-study-recall-11",
+    "chapter": "68",
+    "front": "What are the daily acetaminophen ceilings in older adults, and which NSAIDs are outright avoided?",
+    "back": "Dose acetaminophen at 500 to 1,000 mg every 6 hours up to 4,000 mg/day counting all oral, IV, over-the-counter, and combination sources, lowered to 2,000 to 3,000 mg/day in hepatic impairment or alcohol use history (p1062). Avoid indomethacin and ketorolac outright (Beers 2019 and 2023), and avoid all oral/parenteral NSAIDs including COX-2 inhibitors when CrCl <30 mL/min (p1063).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1062",
+    "page": 1062
+  },
+  {
+    "id": "ch68-study-recall-12",
+    "chapter": "68",
+    "front": "What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?",
+    "back": "Avoid duloxetine when CrCl <30 mL/min and monitor blood pressure before and during therapy (Beers 2023; prescribing information). Reduce gabapentin and pregabalin doses when CrCl <60 mL/min (Hazzard's table calls renal impairment a contraindication, while prescribing labels provide renal/dialysis dosing) and avoid concurrent opioids (p1063–1064). Avoid baclofen when eGFR <60 mL/min due to encephalopathy (Beers 2023) (p1064).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1063",
+    "page": 1063
+  },
+  {
+    "id": "ch68-study-recall-13",
+    "chapter": "68",
+    "front": "What baseline and follow-up laboratory tests are recommended when starting carbamazepine or oxcarbazepine?",
+    "back": "Because of hyponatremia and bone marrow effects, monitor serum sodium, complete blood count with differential, serum drug levels, and liver and renal function tests on initiation, arrange caregiver observation for early sedation, and review interacting drugs such as warfarin (CYP450 induction) and lithium (additive neurotoxicity) (p1063, 1065).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1063",
+    "page": 1063
+  },
+  {
+    "id": "ch68-study-recall-14",
+    "chapter": "68",
+    "front": "What response threshold supports radiofrequency denervation for facet or sacroiliac pain, and when is vertebral augmentation contraindicated?",
+    "back": "Achieving 80% pain relief from diagnostic lumbar medial-branch or sacroiliac L5/S1–S3 lateral-branch blocks supports proceeding to radiofrequency denervation. Vertebroplasty and kyphoplasty are contraindicated with coagulopathy or anticoagulants, burst fractures with retropulsed bone, or vertebral height loss >66%—and under ASBMR 2019 guidance, routine vertebral augmentation is not supported over nonsurgical care (p1066).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1066",
+    "page": 1066
+  },
+  {
+    "id": "ch68-study-recall-15",
+    "chapter": "68",
+    "front": "How do Hazzard and current osteoarthritis guidelines compare on knee and hip intra-articular injections?",
+    "back": "Hazzard notes depot corticosteroid (40 to 80 mg) plus local anesthetic beats placebo short-term (<3 months) with uncertain long-term benefit, and reviews hyaluronic acid (1–5 injections) and platelet-rich plasma (up to 12 months in some knee studies) (p1067). Current practice (ACR 2026) strongly recommends glucocorticoid injections (ultrasound-guided for hip), conditionally recommends against hyaluronic acid, and strongly recommends against PRP and stem-cell injections (p1067).",
+    "questionIds": [],
+    "recallKeys": [
+      "68s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1067",
+    "page": 1067
   },
   {
     "id": "ch65-study-recall-1",
