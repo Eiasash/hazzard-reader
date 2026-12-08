@@ -1428,7 +1428,8 @@
       "file": "hazzard8e_ch10_assessment_of_decisional_capacity_and_competencies.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/10.json"
+      "markUnits": "data/mark-units/10.json",
+      "textLayout": "data/chapter-layout/10.json"
     },
     {
       "number": "10s",

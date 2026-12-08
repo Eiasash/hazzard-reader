@@ -2978,48 +2978,48 @@
     ],
     "10s": [
       {
-        "title": "Autonomy, Paternalism, Competence vs Capacity & the Four Elements",
+        "title": "Autonomy, Paternalism, Legal Competence vs Clinical Capacity, and the Four Elements",
         "mnemonic": "UARE: Understand, Appreciate, Reason, Express (competence = court ruling; capacity = clinical task-specific assessment)",
         "page": "151–152",
         "groups": [
           {
-            "title": "Autonomy and justified paternalism (p151)",
+            "title": "Autonomy, justified paternalism, and ethical imperatives (p151)",
             "items": [
-              "Autonomy is defined as self-determination, bounded by resources, opportunity, societal and legal prohibitions, and the rights of others; real-world decision making also involves emotion and relationships.",
-              "Paternalism is limiting an individual's autonomy either to prevent harm to self (or others) or to prevent missing a substantial benefit.",
-              "Paternalism is NOT justified by the action chosen or its probable untoward consequences (for example, drinking alcohol in excess or hang gliding); intervention is justified only when the individual lacks capacity to make decisions and understand consequences.",
-              "In cognitively impaired patients (fixed brain lesions, dementia, or delirium), clinicians must balance three imperatives: respecting patient rights, protecting the person, and considering public safety."
+              "Autonomy is defined as self-determination, bounded by resources, opportunity, societal and legal prohibitions, and the rights of others; real-world decision making also involves emotion and individual and community relationships (p151).",
+              "Paternalism is limiting an individual's autonomy either to prevent harm to self (or others) or to prevent missing a substantial benefit (p151).",
+              "Paternalism is not justified by the risky action chosen or its probable untoward consequences (for example, drinking alcohol in excess or hang gliding); overriding autonomy is justified only when the person lacks capacity to make that decision and understand its consequences (p151).",
+              "When caring for patients with cognitive impairment or a clouded sensorium (fixed brain lesions, dementia, or delirium), clinicians must balance three imperatives: respecting patient rights, protecting the person, and considering public safety (p151)."
             ]
           },
           {
             "title": "Legal competence vs clinical decisional capacity (p151–152)",
             "items": [
-              "Competence is often viewed as a legal term: a judge's ruling on whether an individual is competent to make decisions; an adjudicated incompetent person must have a guardian appointed for the relevant area(s).",
-              "Although guidelines vary by state, it is generally accepted that a ruling of incompetence cannot be made solely on the basis of a medical diagnosis, age, level of education, or personal eccentricity.",
-              "Adjudication rests on assessment of decisional capacity plus demonstrated ability or inability to carry out a plan, accounting for cognitive and noncognitive influences.",
-              "Decisional incapacity is task-specific and may be time-limited, falling along a spectrum that requires flexible thinking."
+              "Competence is a legal term—a judge's ruling on whether an individual is competent to make decisions; an adjudicated incompetent person must have a guardian appointed for the relevant area(s) (p152).",
+              "Clinical decisional capacity is task-specific, may be time-limited, falls along a spectrum requiring flexible thinking, and is routinely evaluated at the bedside by the treating clinician without court involvement (p151–152, p154; Harrison 22e, p71).",
+              "Neither legal incompetence nor clinical incapacity can be determined solely on the basis of a medical diagnosis, age, level of education, or personal eccentricity; adjudication rests on decisional capacity plus demonstrated ability or inability to carry out a plan, accounting for cognitive and noncognitive influences (p152)."
             ]
           },
           {
-            "title": "Four necessary elements of a capable decision — (p151–152)",
+            "title": "Four necessary elements of a capable decision (p151–152)",
             "items": [
-              "Understanding: comprehension of appropriately communicated relevant information, retention long enough to recall it in discussion, and perception of the relationship between interventions and outcomes. Address barriers first (hearing impairment, illiteracy, language difference) and recognize interference from aphasia, delirium, or depression.",
-              "Appreciation: conceptual recognition of how the information relates to the patient's own circumstances, and insight into the advantages, disadvantages, risks, benefits, and personal life consequences of options.",
-              "Reasoning: manipulation of information to compare alternatives and consequences within the patient's own frame of reference (values and beliefs), and justification of a rationale as context for those comparisons.",
-              "Expressing a choice: articulation of a clear choice regarding a specific decision — the lowest bar for capacity, though still vulnerable to language lesions, frontal lobe damage, or severe global cognitive impairment.",
-              "Practical bedside technique: begin and end the discussion by asking the patient what they understand about the situation and what consequences follow from their choice."
+              "Understanding: comprehension of appropriately communicated relevant information, retention long enough to recall it in discussion, and perception of the relationship between interventions and outcomes. Address sensory, literacy, and language barriers first (hearing impairment, vision loss, illiteracy, language differences) and recognize interference from aphasia, delirium, or depression (p152).",
+              "Appreciation: conceptual recognition of how the information relates to the patient's own circumstances, and insight into the advantages, disadvantages, risks, benefits, and personal life consequences of options (p152).",
+              "Reasoning: manipulation of information to compare alternatives and consequences within the patient's own frame of reference (values and beliefs), and justification of a rationale as context for those comparisons (p152).",
+              "Expressing a choice: articulation of a clear choice regarding a specific decision—the lowest bar for capacity, yet still vulnerable to language lesions, frontal lobe damage, or severe global cognitive impairment (p152).",
+              "Practical bedside teach-back: begin and end the discussion by asking the patient what they understand about the situation and what consequences follow from their choice (p152)."
             ]
           },
           {
-            "title": "Irrational choices, inconsistency & delegation (p152)",
+            "title": "Apparently irrational choices, inconsistency, and delegation (p152)",
             "items": [
-              "Reasoning does NOT mean making a choice the clinician or society considers reasonable or rational; an apparently irrational decision does not negate self-determination.",
-              "A plausible rationale grounded in religious belief or personal values serves as secondary evidence that the choice rests on intact reasoning rather than delusions or incoherent beliefs.",
-              "Inconsistency with past choices is a red flag warranting exploration for cognitive or psychiatric problems, but does not by itself negate the right to decide; inconsistency over time may reflect difficulty remembering or understanding information.",
-              "Waiver of informed consent: a capable individual may voluntarily forego hearing medical information or making a choice and delegate decision making to another person based on personal, family, societal, or cultural preferences."
+              "Reasoning does not mean making a choice the clinician or society considers reasonable or rational; an apparently irrational refusal does not negate self-determination, although a plausible rationale grounded in personal or religious values serves as secondary evidence against delusional or incoherent beliefs (p152).",
+              "Inconsistency with past choices is a red flag warranting exploration for cognitive or psychiatric problems, but does not by itself negate the right to decide; inconsistency over time may reflect difficulty remembering or understanding disclosed information (p152).",
+              "Waiver of informed consent: a capable individual may voluntarily forego hearing medical information or making a choice and delegate decision making to another person based on personal, family, societal, or cultural preferences (p152)."
             ]
           }
         ],
+        "note": "Trap: refusal of life-saving care or disagreement with clinicians or relatives never proves incapacity by itself, and family consent activates only when the patient lacks capacity for that specific decision.",
+        "source": "Hazzard 8e, pp151–152; Harrison 22e, pp70–71, 3877; Grisso et al., Psychiatr Serv 1997",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -3027,165 +3027,150 @@
             "questionId": "mcq-3cb7ddba4d5a84d56620fbae"
           }
         ],
-        "revisionGroup": "What capacity means",
-        "revisionRepeats": [
-          "4.1"
-        ]
+        "revisionGroup": "What capacity means"
       },
       {
-        "title": "Neurocognitive Processes, Mental Status Screening & Voluntarism",
-        "mnemonic": "Memory (immediate), Language, Frontal lobe support UARE; SLUMS or MoCA trigger workup but NO cutoff decides capacity; probe Voluntarism and Context",
-        "page": "153–154",
+        "title": "Neurocognitive Processes, Screening vs Validated Capacity Tools, and Voluntarism",
+        "mnemonic": "Immediate memory, Language, Frontal lobe support UARE | No screen cutoff decides (MMSE <20 LR 6.3, 20–24 LR 0.87, >24 LR 0.14) | ACE, MacCAT-T, CCTI + Sliding Scale + Voluntarism",
+        "page": "151, 153–154",
         "groups": [
           {
-            "title": "Cortical and frontal lobe functions in decision making (p151, 153)",
+            "title": "Cortical and frontal lobe functions supporting decision making (p151, p153)",
             "items": [
-              "Clinicians assess decision making in two ways: testing cognitive dysfunction and directly observing the patient's decision-making process.",
-              "Critical cortical functions include immediate memory (recalling rehearsed or consolidated material), language, and executive and frontal lobe function — these underlie capacity but do not replace the four UARE elements.",
-              "Language comprehension correlates strongly with comprehending decision information; expressive cortical lesions can cause word misuse, substitutions, or paraphasic errors that misrepresent the patient's true thoughts.",
-              "Frontal lobe functions include concentrating (filtering internal and external stimuli), expressing oneself, abstract reasoning, organizing and self-applying information, initiating action, problem solving, self-monitoring, and judgment; frontal dysfunction can disrupt all four steps of decision making."
+              "Clinicians assess decision making in two complementary ways: testing cognitive dysfunction and directly observing the patient's decision-making process (p153).",
+              "Three critical cortical functions—immediate memory, language, and executive (frontal lobe) function—underlie decision making without replacing any of the four required elements (p151, p153). Immediate memory is immediate registration and recall of newly presented items over seconds (Harrison 22e, p3380; the book prints 'rehearsed or consolidated materials' [sic], which describes long-term memory).",
+              "Language comprehension strongly correlates with comprehending decision information, while expressive cortical lesions can cause word misuse, word substitutions, or paraphasic errors that misrepresent the patient's intent (p153).",
+              "Frontal lobe functions include concentrating (filtering internal and external stimuli), expressing oneself, abstract reasoning, organizing and self-applying information, initiating action, problem solving, self-monitoring, and judgment; frontal dysfunction can disrupt all four elements—understanding, appreciation, reasoning, and expressing a choice (p153; the book omits 'appreciation' in its summary clause [sic])."
             ]
           },
           {
-            "title": "Traditional mental status tools and clinical documentation (p153–154)",
+            "title": "Cognitive screens, validated capacity tools, and sliding-scale standard (p153–154)",
             "items": [
-              "Cognitive screens serve as important triggers for deeper capacity evaluation, but NO single cutoff score determines capacity.",
-              "Examine performance on individual test items and extrapolate how specific deficits affect the decision at hand; the book recommends tools assessing both cortical and frontal lobe function, such as SLUMS (St Louis University Mental Status) or MoCA (Montreal Cognitive Assessment).",
-              "Complex neuropsychological testing may be performed by neuropsychologists or in research for detailed assessment of the same domains.",
-              "In most medical decisions, documenting a formal cognitive score is unnecessary; a thoughtful interview and written description of specific functional abilities and deficits (understanding condition/alternatives/no treatment/outcomes, appreciation, reasoning and values, and choice) is usually sufficient."
+              "Brief cognitive screens trigger deeper capacity evaluation, and item-level performance helps predict how deficits affect a choice, but no single cutoff score determines capacity; the chapter recommends tools assessing both cortical and frontal function such as the St Louis University Mental Status (SLUMS) examination or the Montreal Cognitive Assessment (MoCA), with formal neuropsychological testing reserved for complex or research cases (p153).",
+              "Current practice (not the book): standard cognitive screens correlate poorly with specific consent capacity—among medical inpatients (incapacity prevalence 26% vs 2.8% in healthy elderly controls; clinicians recognized only 42%), Mini-Mental State Examination (MMSE) scores <20 increase incapacity likelihood (likelihood ratio [LR] 6.3), 20–24 have no effect (LR 0.87), and >24 lower likelihood (LR 0.14) — Sessums et al., JAMA 2011.",
+              "Current practice (not the book): validated structured tools include the Aid to Capacity Evaluation (ACE; best-supported bedside tool, positive LR 8.5, negative LR 0.21), the MacArthur Competence Assessment Tool–Treatment (MacCAT-T; tests all four elements with high interrater reliability, though lengthy), and the Capacity to Consent to Treatment Instrument (CCTI; validated in mild-to-moderate Alzheimer disease), applied along Drane's three-level sliding scale (higher-risk decisions require a more stringent capacity threshold) — Harrison 22e, p3877; Sessums et al., JAMA 2011; Drane, JAMA 1984."
             ]
           },
           {
-            "title": "Voluntarism, coercion and the context of decision making (p153–154)",
+            "title": "Voluntarism, coercion, psychological factors, and interaction context (p153–154)",
             "items": [
-              "The Nuremberg Code requires power of choice without force, fraud, deceit, duress, overreaching, or other constraint or coercion; legally, voluntarism means absence of undue influence by shared values, inducements, persuasion, or force.",
-              "Asking why the individual is making the decision helps uncover inducements, though judging undue influence remains a clinical judgment.",
-              "Psychological influences that may alter a decision in the moment include emotional distress, life history, pain and suffering, genuineness, coherence with prior life decisions, and experiences of power relationships — directly addressing these may change the choice.",
-              "Interaction context strongly shapes understanding and appreciation: trust, cultural competence, information quality, provider competence, and communication quality; medical personnel themselves can exert subtle or blatant coercion. Narrative ethics guides clinicians to explore the how and why of a patient's position so choices resonate with their values."
+              "The Nuremberg Code requires power of choice without force, fraud, deceit, duress, overreaching, or other constraint or coercion; legally, voluntarism means no undue influence by shared values, inducements, persuasion, or force (p153–154).",
+              "Asking why the person is making the choice (in private when relatives may have financial or other secondary gain) helps uncover inducements, though judging undue influence remains a clinical judgment (p154; Harrison 22e, p3877).",
+              "Psychological influences that can alter a choice in the moment include emotional distress, life history, pain and suffering, genuineness, coherence with prior life decisions, and experiences of power relationships—addressing these directly may change the decision (p154).",
+              "Interaction context strongly shapes understanding and appreciation: trust, cultural competence, information quality, provider competence, and communication quality (p154; Harrison 22e, p3880). Medical staff can exert subtle or blatant coercion; narrative ethics helps align choices with the patient's context and values (p154)."
             ]
           }
         ],
-        "revisionGroup": "How to assess",
-        "revisionRepeats": [
-          "2.1"
-        ]
+        "note": "Watch the two p153 book errors: immediate memory is immediate registration over seconds (not 'consolidated materials'), and frontal dysfunction disrupts all four elements including appreciation. Never use a single MMSE, MoCA, or SLUMS cutoff alone to declare capacity or incapacity.",
+        "source": "Hazzard 8e, pp151, 153–154; Harrison 22e, pp3380, 3877, 3880; Sessums et al., JAMA 2011; Drane, JAMA 1984",
+        "tested": [],
+        "revisionGroup": "How to assess"
       },
       {
-        "title": "Task-Specific Capacities: Guardianship, Self-Care, Finances & Legal Documents",
-        "mnemonic": "Guardianship = person or finance (75-85% family); Self-care = frontal testing + IADL failure + rejecting safe help; Wills and DPOA retained longer than finances or living wills",
+        "title": "Guardianship Scope and Task-Specific Capacities: Medical, Self-Care, Finances, and Legal Documents",
+        "mnemonic": "Guardianship = person or finance (limited preferred; 75%–85% family in US courts) | Self-care = frontal testing + IADL failure + refusing safe help | Wills and health proxy retained longer than ongoing finances or hypothetical directives",
         "page": "152–155",
         "groups": [
           {
-            "title": "Legal guardianship vs informal management and POA (p152–153)",
+            "title": "Guardianship scope, informal management, and powers of attorney (p152–153)",
             "items": [
-              "Most US probate statutes follow the Uniform Probate Code; a court-appointed surrogate is called a guardian, conservator, or legal surrogate.",
-              "Two broad categories exist: guardianship of finance and guardianship of person (safety, medical care, living arrangements, support services), alongside movements toward limited guardianship restricted to specific impaired areas.",
-              "Not all incapacitated adults need guardianship or conservatorship: the authors' personal experience suggests most are managed informally by relatives (no statistics exist); probate action may be unnecessary when a financial POA or durable POA for health affairs was granted beforehand and concerned parties agree.",
-              "When probate courts act, 75% to 85% of the time they appoint a family member as conservator; court appointment offers oversight, though appointed surrogates vary widely in suitability."
+              "Judicial guardianship (or conservatorship) falls into two broad categories—guardianship of finance and guardianship of person (safety, medical care, living arrangements, support services)—with modern practice favoring limited guardianship restricted to specific areas of demonstrated incapacity (p152–153).",
+              "Not all incapacitated adults need court guardianship: many are managed informally by relatives (no statistics exist), and formal adjudication may be unnecessary when a power of attorney (POA) for finances or a durable POA for health affairs was granted beforehand and concerned parties agree (p153).",
+              "In US probate-court practice cited in the chapter, courts appoint a family member as conservator in 75% to 85% of cases when asked to act, offering judicial oversight, although appointed surrogates vary widely in suitability (p153)."
             ]
           },
           {
-            "title": "Medical decisions and self-care capacity (p154)",
+            "title": "Medical decisions and structured self-care assessment (p154)",
             "items": [
-              "Medical decisions frequently trigger the first capacity assessment because patients have the right to be informed and to decline treatment.",
-              "Self-care assessments must distinguish eccentricity or denial from dangerous cognitive impairment; gross short-term memory loss impairs daily function, while subtle frontal dysfunction (inability to plan, initiate, monitor, and self-correct) carries high impact.",
-              "Frontal testing findings plus demonstrated inability to care for oneself and inability to accept safe support often justify intervention; conversely, patients unable to perform IADLs (medication organization, meal preparation) who recognize and accept needed help (home care, Meals-on-Wheels) may retain intact capacity to resolve those problems.",
-              "Structured self-care assessment requires demonstrating ability to: (1) understand and appreciate the known functional problem, (2) understand and appreciate practicality, risks, and benefits of options, (3) choose an option, and (4) explain why it is preferable to alternatives."
+              "Medical decisions often prompt the first capacity evaluation because patients have the right to be informed and to decline interventions; in most cases, documenting a formal cognitive test score is unnecessary—a thoughtful interview and written description of specific functional abilities and deficits (understanding condition/alternatives/no treatment/outcomes, appreciation, reasoning and values, and expressed choice) is usually sufficient (p154).",
+              "Self-care evaluations must distinguish eccentricity or denial from dangerous cognitive impairment: gross short-term memory loss disrupts daily function, while subtle frontal lobe dysfunction (inability to plan, initiate action, monitor behavior, and self-correct) carries high impact (p154).",
+              "Combining frontal lobe testing findings, demonstrated inability to care for oneself, and inability to accept safe support often justifies intervention; conversely, patients unable to perform instrumental activities of daily living (IADLs) such as organizing medications or preparing meals who recognize and accept needed support (home care or meal-delivery services) may retain intact capacity to resolve those issues (p154).",
+              "Structured self-care assessment tests four abilities: (1) understand and appreciate the known functional problem, (2) understand and appreciate the practicality, risks, and benefits of options, (3) choose an option, and (4) explain why it is preferable to alternatives (p154)."
             ]
           },
           {
             "title": "Financial capacity and executing legal documents (p154–155)",
             "items": [
-              "Financial capacity can fail while medical and self-care capacities remain intact; unpaid bills or gross money errors usually warrant supervision, and an occupational therapist or neuropsychologist can assist with assessment.",
-              "If the patient has sufficient insight and a reliable helper is available, granting a financial POA suffices; if the patient refuses to relinquish control or court oversight is advisable, seek a guardian of finance.",
-              "Testamentary capacity (making a last will and testament) is generally felt to be retained even after financial and other decision-making capacities are lost: remembering what one is doing with the estate and expressing some logic behind choices is usually sufficient.",
-              "Granting a durable POA for health is similarly lower-threshold (identifying who would be best and why); by contrast, a living will involves abstract hypothetical future scenarios that can be hard even for cognitively intact adults to conceptualize."
+              "Financial capacity can fail while medical and self-care capacities remain intact; unpaid bills or gross money mistakes warrant supervision, and an occupational therapist or neuropsychologist can assist with assessment (p154).",
+              "If the patient has enough insight and a reliable helper is available, granting a POA for finances suffices; if the patient refuses to relinquish control or court oversight is advisable, pursue guardianship of finance (p154).",
+              "Testamentary capacity (executing a last will and testament) is generally felt to be retained even after ongoing financial management and other complex capacities are lost: remembering what one is doing with the estate and expressing some logic behind distribution choices is usually sufficient, alongside checking voluntarism privately (p154–155).",
+              "Granting a durable POA for health care (naming a health care proxy) carries a similarly lower threshold—identifying who would be best suited and why—whereas instructional advance directives specifying future treatments require conceptualizing abstract hypothetical scenarios that can be difficult even for cognitively intact adults (p155)."
             ]
           }
         ],
-        "revisionGroup": "Support & surrogate decisions",
-        "revisionRepeats": [
-          "3.2"
-        ]
+        "note": "Capacity is strictly task-specific: inability to manage bills or cook meals does not negate capacity to consent to surgery, execute a will, or appoint a trusted health care proxy.",
+        "source": "Hazzard 8e, pp152–155, p366; Harrison 22e, pp71, 3877",
+        "tested": [],
+        "revisionGroup": "Support & surrogate decisions"
       },
       {
-        "title": "Temporary Incapacity, Substituted Judgment, Assent & Research Consent",
-        "mnemonic": "Transient loss (delirium or stroke) = interim surrogate + prior wishes (else protect life and function); Surrogate = Substituted judgment then Best interests + Assent; Research = higher bar + dual consent + voluntarism",
-        "page": "153, 155",
+        "title": "Temporary Incapacity, Substituted Judgment, Assent, and Research Consent",
+        "mnemonic": "Transient loss (delirium/stroke) = postpone or interim surrogate + prior wishes (else protect life/function) | Surrogate = Substituted judgment then Best interests + Assent | Research = higher bar + dual consent + voluntarism",
+        "page": "151, 153, 155",
         "groups": [
           {
-            "title": "Temporary loss of decisional capacity (p155)",
+            "title": "Temporary or uncertain loss of decisional capacity (p155)",
             "items": [
-              "In transient or uncertain incapacity (such as delirium or recent stroke), seek an interim solution — an informal surrogate, durable POA for health affairs, or temporary guardian — while clarifying cognitive prognosis.",
-              "Interim decisions should follow the patient's known prior wishes.",
-              "If prior wishes are unknown during a period of uncertainty, treatment should err on the side of aggressive protection of life or continued function until the patient can express wishes or the permanence and extent of impairment become clear."
+              "When incapacity may be transient or recovery is uncertain (such as delirium or recent stroke), postpone non-urgent decisions if feasible and reassess once capacity recovers (p155; Harrison 22e, p71).",
+              "When a decision cannot wait, use an interim surrogate arrangement—an informal surrogate, durable power of attorney (POA) for health affairs, or temporary guardian—limited to urgent needs while clarifying cognitive prognosis (p155; Harrison 22e, p3877).",
+              "Interim decisions should follow known prior wishes; if prior wishes are unknown during a period of uncertainty, err on the side of aggressive protection of life or continued function until the patient can express wishes or the permanence and extent of impairment become clear (p155)."
             ]
           },
           {
-            "title": "Substituted judgment, best interests & consent versus assent (p151, 153, 155)",
+            "title": "Substituted judgment, best interests, and consent versus assent (p151, p153, p155)",
             "items": [
-              "Substituted judgment directs surrogates (formal or informal) to decide based on the patient's prior wishes and long-held beliefs — deciding as they would have decided; best interests applies when prior preferences cannot be established.",
-              "Even when unable to give full informed consent to a procedure or living-arrangement change, impaired patients should still participate in decision making along the continuum of capacity.",
-              "Assent is the impaired individual's willingness to cooperate with a care plan and reflects present desires; even severely impaired patients can indicate what brings pleasure or pain.",
-              "An assent-consent model (combining surrogate informed consent with patient assent) is key to shared decision making and may be essential when patient cooperation is needed to perform a treatment or procedure."
+              "Substituted judgment directs surrogates (formal or informal) to decide as the patient would have decided based on prior wishes and long-held beliefs ('standing in their shoes'); best interests (objectively weighing risks, benefits, and burdens) applies when prior preferences cannot be established (p153, p155; Chapter 72, p1102–1103).",
+              "Even when unable to give full informed consent to a procedure or living-arrangement change, cognitively impaired patients sit along a continuum of capacity and should continue participating in decisions (p151, p155).",
+              "Assent is the impaired individual's willingness to cooperate with a care plan and reflects present desires; even severely impaired patients can indicate what brings pleasure or pain (p155).",
+              "An assent-consent model (combining surrogate informed consent with patient assent) is key to shared decision making and may be essential when patient cooperation is needed to perform a treatment or procedure (p151, p155)."
             ]
           },
           {
             "title": "Informed consent in clinical research (p155)",
             "items": [
-              "Because risks and benefits in a research study are more abstract than in established medical care, decisional capacity for research consent must be even greater than for standard treatment.",
-              "Dual decision making (surrogate consent combined with patient assent) is especially important in research involving cognitively impaired adults.",
-              "Establishing voluntarism is vital: explicitly ask why the individual is volunteering — or why a surrogate is volunteering the individual — for the research protocol."
+              "Because the risks and benefits of participating in a research study are more abstract than those of established medical care, decisional capacity for research consent must be even greater than for accepting or declining standard treatment (p155).",
+              "Dual decision making (surrogate consent combined with patient assent) is especially important in clinical research involving cognitively impaired adults (p155).",
+              "Establishing voluntarism is vital: explicitly ask why the individual is volunteering—or why a surrogate is volunteering the individual—for the research protocol (p155)."
             ]
           }
         ],
-        "revisionGroup": "Support & surrogate decisions",
-        "revisionRepeats": [
-          "1.2",
-          "1.3",
-          "3.1"
-        ]
+        "note": "Distinguish substituted judgment ('what would the patient choose based on prior wishes?') from best interests (used only when prior wishes cannot be established) and from assent (present cooperation/preference).",
+        "source": "Hazzard 8e, pp151, 153, 155, 1102–1103; Harrison 22e, pp71, 3877",
+        "tested": [],
+        "revisionGroup": "Support & surrogate decisions"
       },
       {
-        "title": "Israeli Enduring Power of Attorney & Urgent Hospital Activation — not from Hazzard",
-        "mnemonic": "Full POA = specially trained lawyer; Medical-only POA = lawyer, MD, RN, SW or psychologist; Urgent hospital activation = show POA + proxy commitment + confirm with AG (standard AG route usually 3 business days; attach by day 5 or document delay)",
-        "source": "Legal Capacity and Guardianship Law, 1962 (updated Jan 2026), ss. 32א–32כט, 74א; Joint Ministry of Health & Administrator General Directive on Urgent Hospital Activation of Enduring POA (07.08.2023)",
+        "title": "ייפוי כוח מתמשך, ייפוי כוח רפואי והפעלה דחופה בבית חולים — מקור מחוץ להזארד",
+        "mnemonic": "מתמשך מלא = עו״ד בעל הכשרה; רפואי בלבד = עו״ד, רופא, אח/ות, עו״ס או פסיכולוג | הפעלה דחופה בביה״ח = הצגת ייפוי כוח + התחייבות + אישור אפוט׳ כללי תוך 5 ימים (בשגרה ~3 ימי עסקים) | תיקון 24 (2026) = ס׳ 47א ו־32ו(ה1) חשבון תשלום",
         "groups": [
           {
-            "title": "Full enduring POA vs medical-only enduring POA (Kashrut Law, ss. 32א–32טו)",
+            "title": "חזקת כשרות, ייפוי כוח מתמשך מלא לעומת רפואי בלבד (חוק הכשרות, סעיפים 2, 32א–32יז)",
             "items": [
-              "An enduring power of attorney (ייפוי כוח מתמשך) lets any capable adult (aged 18 or older) appoint one or more agents for personal (including health), property, or medical matters when they are no longer able to understand the matter (מסוגל להבין בדבר).",
-              "A comprehensive enduring power of attorney (POA) covering personal and/or property matters MUST be signed before an attorney who completed dedicated training and has no personal interest (s. 32יד); explanations to the principal must be given without the agent present.",
-              "A medical-only enduring power of attorney (POA; ייפוי כוח רפואי, Form D, s. 32טו) may be signed before an attorney (even without special training) OR before a licensed physician, social worker, registered psychologist, or registered nurse.",
-              "An agent must be aged 18 or older, not under guardianship or an active enduring power of attorney (POA), not providing paid medical, social, nursing, or rehabilitation care to the principal, not providing paid housing (unless a relative), and not the drafting professional; an agent may serve for at most 3 principals unless related (s. 32ג). The document must be deposited with the Administrator General (האפוטרופוס הכללי, s. 32יז)."
+              "חזקת כשרות (סעיף 2): כל אדם כשר לפעולות משפטיות אלא אם נשללה או הוגבלה כשרותו בחוק או בפסק דין. ייפוי כוח מתמשך מאפשר לכל בגיר (בן 18 ומעלה) כשיר למנות מיופה כוח לענייניו האישיים (כולל בריאות), הרכושיים או הרפואיים כאשר לא יהיה עוד מסוגל להבין בדבר (סעיפים 32א–32ב).",
+              "ייפוי כוח מתמשך מלא (אישי ו/או רכושי) חייב להיחתם בפני עורך דין שעבר הכשרה ייעודית ואין לו עניין אישי (סעיף 32יד); ההסבר לממנה יינתן בלשון פשוטה בלא נוכחות מיופה הכוח (סעיף 32יג(ד)).",
+              "ייפוי כוח רפואי בלבד (טופס ד׳, סעיף 32טו) יכול להיחתם בפני עורך דין (גם ללא הכשרה מיוחדת) או בפני רופא מורשה, עובד סוציאלי, פסיכולוג רשום או אח/אחות מוסמכים.",
+              "כשירות מיופה כוח והפקדה (סעיפים 32ג, 32יז): בן 18 ומעלה, ללא אפוטרופוס או ייפוי כוח מתמשך פעיל בעניינו, אינו נותן טיפול רפואי/סוציאלי/סיעודי/שיקומי או מגורים בתשלום (אלא אם הוא קרוב), ואינו עורך המסמך; משמש לכל היותר ל־3 ממנים שאינם קרוביו. הפקדה אצל האפוטרופוס הכללי היא תנאי מוקדם לכניסה לתוקף; ייפוי כוח רפואי שלא הופקד תקף לשנה אחת בלבד (סעיף 32יז(א)–(ב))."
             ]
           },
           {
-            "title": "Activation conditions, legal status & reminders (Kashrut Law, ss. 32יט–32כא)",
+            "title": "תנאי כניסה לתוקף, שמירת כשרות ותיקוני 2024–2026 (סעיפים 32ו(ה1), 32יט–32כא, 47א, 74א)",
             "items": [
-              "An enduring power of attorney (POA) takes effect only when the principal ceases to be able to understand the specific matter AND the agent submits an activation declaration to the Administrator General after notifying the principal and designated informed persons (אדם מיודע); if the document did not specify another test (never solely the agent's own discretion), an expert medical opinion is required (s. 32יט).",
-              "Activation requires genuine inability to understand the specific decision after accessible communication: acute delirium (for example in sepsis or renal failure) preventing consent to an urgent procedure warrants activation, whereas hearing loss without hearing aids, mere advanced age, family accompaniment, or a malignant diagnosis alone does NOT trigger activation if the patient understands.",
-              "Entry into force of an enduring power of attorney (POA) does NOT by itself revoke a person's legal capacity (s. 32כ); if capacity returns, the patient decides. While it is inactive, the Administrator General sends a reminder every 3 years confirming the principal wishes to keep it in force (s. 32כא).",
-              "2024 Amendment 21 update (s. 74א): requests for approval of restricted property actions (ss. 32ו(ד), 47) and guardian fees are now submitted first to the Administrator General (with a 60-day response window), transferring to Family Court if rejected, opposed by the principal or ward, contrary to advance directives, or involving a residence or business solely owned by a minor."
+              "כניסה לתוקף (סעיף 32יט): כשהממנה חדל להיות מסוגל להבין בעניין הספציפי ולאחר שמיופה הכוח מיידע את הממנה והמיודעים ומגיש הצהרה לאפוטרופוס הכללי; בהעדר מנגנון אחר שנקבע מראש (לעולם לא לפי שיקול דעתו הבלעדי של מיופה הכוח), נדרשת חוות דעת מומחה.",
+              "הפעלה מחייבת אי־יכולת ממשית להבין לאחר הנגשה (כגון דליריום חריף באלח־דם); ליקוי שמיעה ללא מכשיר, גיל מבוגר, ליווי משפחתי או אבחנת סרטן כשלעצמם אינם מצדיקים הפעלה. כניסה לתוקף אינה שוללת כשלעצמה את כשרותו המשפטית של האדם (סעיף 32כ), ואם שבה הכשירות המטופל מחליט; כל עוד לא הופעל נשלחת תזכורת אחת ל־3 שנים (סעיף 32כא(ב)).",
+              "תיקון 21 (2024, סעיף 74א): בקשות לאישור פעולות רכושיות מוגבלות (סעיפים 32ו(ד), 47) ושכר אפוטרופוס מוגשות תחילה לאפוטרופוס הכללי (מענה עד 60 ימים) ומועברות לבית המשפט במקרה של דחייה, התנגדות, סתירה להנחיות מקדימות או נכס/עסק של קטין.",
+              "תיקון 24 (תשפ״ו–2026, ס״ח 3486, עמ׳ 230, התקבל 14.01.2026 ופורסם 18.01.2026 — תחילה עם הפרסום): הוסיף את סעיף 47א (סמכות אפוטרופוס לפתוח ולנהל חשבון תשלום ולהשתמש באמצעי תשלום, שיקים והרשאות חיוב כולל מקוונות, תוך איסור על נותן שירותי תשלום לסרב או להתנות בתנאים בלתי סבירים רק בשל האפוטרופסות) ואת סעיף 32ו(ה1), המחיל את הוראות סעיף 47א גם על מיופה כוח מתמשך."
             ]
           },
           {
-            "title": "Urgent hospital activation without waiting for AG confirmation (Joint Directive, 07.08.2023)",
+            "title": "הפעלה דחופה בבית חולים ואבחנה מחוק החולה הנוטה למות (הנחיה 07.08.2023; סעיף 32ו(ב)(5))",
             "items": [
-              "Standard route: submit activation notice and medical documentation to the Administrator General, receive confirmation (usually within a few days, typically 3 business days), and present it to the medical team.",
-              "Urgent exceptional hospital route: when urgent medical treatment cannot wait for Administrator General confirmation and treating physicians determine the principal cannot give informed consent, the hospital may obtain the agent's consent before official confirmation if activation aligns with the patient's wishes in the POA.",
-              "Required safeguards: the agent presents the enduring POA, commits to act promptly to obtain Administrator General confirmation (if multiple joint agents are specified, all must consent and commit), the hospital provides needed medical certificates, and both the POA copy and commitment are documented in the medical record.",
-              "Follow-up deadline: reliance on the commitment is strictly short-term; after 5 days, attach the Administrator General's activation confirmation to the chart or document the reason for any delay."
-            ]
-          },
-          {
-            "title": "Enduring POA vs Dying Patient Law 2005 documents",
-            "items": [
-              "In acute non-terminal illness (such as intensive care unit (ICU) sepsis with failed ventilator weaning needing tracheostomy, or an ischemic foot ulcer needing amputation in moderate dementia), activate the medical enduring power of attorney (POA) — NOT Dying Patient Law advance directives or end-of-life POA, which apply only after formal determination that the patient meets Dying Patient Law criteria (incurable illness with life expectancy of 6 months or less).",
-              "A capable healthy adult CAN sign Dying Patient Law advance directives or POA in advance; the dying-patient status applies at activation, not at signing."
+              "בדרך המלך מקבלים אישור כניסה לתוקף מהאפוטרופוס הכללי (בדרך כלל בתוך 3 ימי עסקים). במקרים דחופים וחריגים בביה״ח שבהם הטיפול אינו סובל דיחוי, הרופאים מתרשמים שהמטופל אינו מסוגל לתת הסכמה מדעת וההפעלה תואמת את רצונו בייפוי הכוח, ניתן לקבל את הסכמת מיופה הכוח לפני האישור הרשמי בתנאי שהציג את ייפוי הכוח והתחייב לפעול בהקדם (וכל מיופי הכוח במשותף הסכימו והתחייבו), העותק וההתחייבות תועדו ברשומה, וביה״ח מסייע באישורים רפואיים; לאחר 5 ימים חובה לצרף את אישור האפוטרופוס הכללי או לתעד סיבת עיכוב (הנחיה משותפת 07.08.2023).",
+              "מיופה כוח מתמשך אינו מוסמך לפעול לפי חוק החולה הנוטה למות, תשס״ו–2005 (סעיף 32ו(ב)(5)). במצב חריף שאינו מוגדר כחולה נוטה למות (כגון טרכאוסטומיה באלח־דם או קטיעת רגל איסכמית בדמנציה בינונית) מפעילים ייפוי כוח מתמשך/רפואי — לא הנחיות או ייפוי כוח של חוק החולה הנוטה למות, החלים רק לאחר קביעת מחלה חשוכת מרפא ותוחלת חיים של עד 6 חודשים (אדם בריא וכשיר יכול לחתום עליהם מראש)."
             ]
           }
         ],
+        "note": "שימו לב לדיוק הסעיפים בתיקון 24 (ינואר 2026): סעיף 47א לאפוטרופוס וסעיף 32ו(ה1) (לא 32ו(ד)) למיופה כוח מתמשך, ללא סעיף תחילה נדחה.",
+        "source": "חוק הכשרות המשפטית והאפוטרופסות, תשכ״ב–1962 (כולל תיקון 21 תשפ״ד ותיקון 24, ס״ח 3486, 18.01.2026, עמ׳ 230); הנחיה משותפת של משרד הבריאות והאפוטרופוס הכללי (07.08.2023); חוק החולה הנוטה למות, תשס״ו–2005",
         "tested": [
           {
             "sitting": "2020",
@@ -3218,42 +3203,39 @@
             "questionId": "mcq-ecd64ab60c729ac9474151bc"
           }
         ],
-        "revisionGroup": "Support & surrogate decisions"
+        "revisionGroup": "הקשר ישראלי"
       },
       {
-        "title": "Israeli Temporary Medical Decision-Maker, Emergency Consent & Guardianship — not from Hazzard",
-        "mnemonic": "Emergency = 3 MDs (First Schedule); Urgent non-emergency = Temporary Medical Decision-Maker (6 mo, Spouse > Child > Parent > Sibling, SW + Director); Non-urgent = Court Guardianship (least-restrictive)",
-        "source": "Patient Rights Law, 1996 (updated Apr 2025), ss. 13–16 & Amendment 16 (ss. 14א–14ג, 15.01.2024); MoH Medical Directorate Circular on Temporary Medical Decision-Maker (15.02.2024); MoH Circular 10/2006 on Guardian Appointment in Long-Term Hospitalization; Legal Capacity and Guardianship Law, 1962, ss. 33–35א",
+        "title": "מקבל החלטות זמני לעניינים רפואיים, טיפול חירום ללא הסכמה ואפוטרופסות — מקור מחוץ להזארד",
+        "mnemonic": "חירום = 3 רופאים (תוספת ראשונה) | דחוף לא־חירום = מקבל החלטות זמני (6 חודשים, בן זוג > ילד > הורה > אח, מומחה + עו״ס + מנהל מוסד) | לא דחוף = אפוטרופסות בבית משפט (עקרון המידתיות)",
         "groups": [
           {
-            "title": "Informed consent, First Schedule, Ethics Committee & 3-physician emergency consent (Patient Rights Law, ss. 13–15)",
+            "title": "הסכמה מדעת, התוספת הראשונה וטיפול ללא הסכמה (חוק זכויות החולה, סעיפים 13–15)",
             "items": [
-              "Informed consent (s. 13) requires disclosing the diagnosis and prognosis, the nature, purpose, and expected benefit of treatment, risks, side effects, and pain, alternatives including no treatment, and whether the treatment is innovative.",
-              "Written informed consent is mandatory for the 6 First Schedule treatments (s. 14(ב)): surgeries (except minor surgery), vascular catheterizations, dialysis, ionizing radiation (radiotherapy), in vitro fertilization (IVF), and chemotherapy for malignancy; if unable to sign, consent before 2 witnesses is documented promptly (s. 14(ג)).",
-              "Treatment without consent (s. 15): (1) non-First-Schedule care if patient cannot consent, no known objection, and surrogate unreachable; (2) Ethics Committee override for serious danger despite refusal if informed, expected significant improvement, and reasonable grounds patient will consent retroactively; (3) Medical emergency (immediate danger to life or severe irreversible disability): urgent care allowed without consent, requiring 3 physicians' approval for First Schedule procedures unless emergency precludes it — NOT applicable to scheduled next-day or elective procedures."
+              "הסכמה מדעת (סעיף 13(ב)) מחייבת מסירת מידע על אבחנה ופרוגנוזה, מהות הטיפול ותועלתו, סיכונים וכאב, חלופות כולל העדר טיפול, והיות הטיפול חדשני.",
+              "ששת הטיפולים בתוספת הראשונה המחייבים הסכמה בכתב (סעיף 14(ב)–(ג)): ניתוחים (למעט כירורגיה זעירה), צנתורי כלי דם, דיאליזה, קרינה מייננת (רדיותרפיה), הפריה חוץ־גופית וכימותרפיה למחלות ממאירות; כשנמנע מהמטופל לחתום — הסכמה בפני 2 עדים המתועדת בכתב סמוך ככל האפשר.",
+              "שלושה מצבי טיפול ללא הסכמה (סעיף 15): (15(1)) טיפול שאינו בתוספת הראשונה כשאין אפשרות להסכמה, אין התנגדות ידועה ולא ניתן להשיג נציג; (15(2)) אישור ועדת אתיקה בסכנה חמורה בניגוד לרצון מטופל שקיבל מידע, צפוי שיפור ניכר ויש יסוד להסכמה למפרע; (15(3)) מצב חירום רפואי (סכנה מיידית לחיים או לנכות קשה בלתי הפיכה) — טיפול דחוף ללא הסכמה, ובטיפולי התוספת הראשונה בהסכמת 3 רופאים אלא אם נסיבות החירום אינן מאפשרות (אינו חל על פעולה אלקטיבית או מתוכננת למחרת)."
             ]
           },
           {
-            "title": "Temporary Medical Decision-Maker — Amendment 16 (Jan 2024) & MoH Circular (15.02.2024) (ss. 14א–14ג)",
+            "title": "מקבל החלטות זמני לעניינים רפואיים — תיקון 16 (15.01.2024) וחוזר 15.02.2024 (סעיפים 14א–14ג)",
             "items": [
-              "Created Jan 15, 2024 as an in-hospital alternative to urgent court guardianship for urgent (non-emergency) medical treatment (excluding psychiatric hospitalization) when an adult cannot give informed consent even with accessibility accommodations.",
-              "Eligibility gate: only when no active medical guardian or valid active medical or enduring power of attorney (POA) is known. However, if an enduring POA was deposited but not yet activated by the Administrator General, or advance directives for guardianship (s. 35א) exist, temporary approval is granted first to the person named in that document while they pursue activation (s. 14ב(ה)).",
-              "Statutory family priority order (s. 14ב(א)): (1) Spouse, (2) Adult child, (3) Parent, (4) Adult sibling. Multiple relatives at the same tier must agree who acts (and whether jointly or severally); family may unanimously agree to depart from priority order. Approval cannot be granted if the patient objects or family disagrees (refer to court).",
-              "Workflow and validity: a specialist physician documents urgent need and incapacity (consulting psychiatry or geriatrics if uncertain); the institutional social worker then verifies documents and family agreement and has a declaration signed; and the Medical Director (or delegate, or HMO District Physician in the community) signs written approval. Approval is valid for 6 months (including follow-up community care), but the clinician must re-verify incapacity before every treatment and reassess capacity before discharge.",
-              "24-hour freeze and termination (ss. 14א(ז), 14ב(ו)): notice by the patient, an eligible relative, or the Attorney General of intent to petition the court freezes approval and consent for 24 hours; filing a court guardianship petition, court guardian appointment, or activation of an enduring power of attorney (POA) automatically terminates temporary approval."
+              "חלופה מוסדית מהירה לבית משפט לטיפול רפואי דחוף (שאינו חירום ואינו אשפוז פסיכיאטרי) במטופל בגיר שאינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות, כשאין אפוטרופוס או ייפוי כוח רפואי/מתמשך מופעל; אם הופקד ייפוי כוח שטרם הופעל או הנחיות מקדימות לפי סעיף 35א — האישור ניתן תחילה לאדם הנקוב בהם (סעיפים 14א–14ב(ה)).",
+              "סדר קדימויות משפחתי (סעיף 14ב(א)): (1) בן/בת זוג, (2) ילד בגיר, (3) הורה, (4) אח/אחות בגירים. נדרשת הסכמה מלאה באותו מדרג ולסטייה מהסדר; אם המטופל מתנגד או קיימת מחלוקת משפחתית לא יינתן אישור ופונים לבית המשפט.",
+              "מהלך ותוקף: רופא מומחה מתעד דחיפות ואי־מסוגלות (והתייעצות פסיכיאטר/גריאטר בספק) → עובד סוציאלי בודק מסמכים והסכמה ומחתים על הצהרה (נספח א׳) → מנהל המוסד הרפואי (או הרופא המחוזי בקופת חולים) חותם על אישור (נספח ב׳) לתוקף של 6 חודשים כולל בקהילה, עם חובה לבחון מחדש אי־מסוגלות לפני כל טיפול וכשירות לפני שחרור.",
+              "השהיה ופקיעה (סעיפים 14א(ז), 14ב(ו)): הודעה על כוונה לפנות לבית המשפט (מהמטופל, בן משפחה מנוי או היועץ המשפטי לממשלה) משהה את האישור וההסכמה ל־24 שעות; הגשת בקשת אפוטרופסות, מינוי אפוטרופוס או כניסת ייפוי כוח מתמשך לתוקף מפקיעים מיד את האישור."
             ]
           },
           {
-            "title": "Guardianship appointment & Long-Term Hospitalization Circular 10/2006 (Kashrut Law ss. 33–35א)",
+            "title": "עקרון המידתיות באפוטרופסות ונוהל אשפוז ממושך (סעיפים 33–35א; חוזר 10/2006)",
             "items": [
-              "Least-restrictive principle (s. 33א): a court will NOT appoint a guardian unless (1) rights, interests, or needs would be harmed without it, (2) no enduring power of attorney (POA) was deposited for those matters, and (3) less-restrictive alternatives (including supported decision-making under s. 67ב) cannot achieve the goal; courts must narrow scope (specific matter, medical, personal, or property) and duration as much as possible.",
-              "Do not pursue urgent guardianship simply to sign refusal of life-sustaining treatment (for example dialysis in advanced dementia with stage 4 pressure ulcers) when statutory pathways under the Dying Patient Law (such as close-person declaration after formal dying-patient determination) apply.",
-              "Ministry of Health (MoH) Circular 10/2006 (non-urgent guardianship in long-term, geriatric, or nursing facilities): the facility or health-bureau social worker coordinates the packet (expert medical certificate, social report, nominee written consent, family written consents, and affidavit). If no family exists or family will not cooperate, refer to the Attorney General's representative at the Ministry of Welfare.",
-              "Expert medical certificate (Circular 10/2006, s. 9.3.1–9.3.2): must be written in plain lay-accessible Hebrew (diagnosis in English and Hebrew) by a specialist in geriatrics, psychiatry, neurology, family medicine, or internal medicine, detailing history, cognitive and behavioral examination (concentration, orientation to time and place), urgency and risk of delay, patient insight, and recommended appointment duration.",
-              "Note on Circular 10/2006 update: the Ministry of Health's Feb 2024 circular explicitly notes that Amendment 16 (Temporary Medical Decision-Maker) will be incorporated into an updated version of Circular 10/2006; in addition, advance directives for guardianship deposited under s. 35א must be respected by the court in appointing a guardian."
+              "עקרון החלופה הפחות מגבילה (סעיף 33א): בית המשפט לא ימנה אפוטרופוס אלא אם בלעדיו ייפגעו זכויות/צרכים, לא הופקד ייפוי כוח מתמשך באותם עניינים, ולא ניתן להשיג את המטרה בדרך מגבילה פחות (כולל תמיכה בקבלת החלטות, סעיף 67ב); יש לצמצם היקף ומשך ולכבד הנחיות מקדימות למינוי אפוטרופוס (סעיף 35א). אין לבקש אפוטרופסות דחופה רק לסירוב לטיפול מאריך חיים כשחלים מנגנוני חוק החולה הנוטה למות.",
+              "חוזר מינהל הרפואה 10/2006 (אשפוז ממושך): העובד הסוציאלי מרכז את התיק (תעודת מומחה, דוח סוציאלי, הסכמות ותצהיר; בהעדר משפחה פונים לבא־כוח היועץ המשפטי לממשלה במשרד הרווחה). תעודת הרופא המומחה נערכת בידי מומחה בגריאטריה, פסיכיאטריה, נוירולוגיה, רפואת משפחה או פנימית, בעברית פשוטה וברורה (אבחנה באנגלית ובעברית), תוך פירוט בדיקה קוגניטיבית והתנהגותית, דחיפות, תובנה ומשך מומלץ."
             ]
           }
         ],
+        "note": "אל תערבבו בין מנגנון 3 הרופאים (חירום מיידי בלבד, סעיף 15(3)) לבין מקבל החלטות זמני (טיפול דחוף שאינו חירום, תקף 6 חודשים, מחייב הסכמת משפחה והעדר התנגדות מטופל).",
+        "source": "חוק זכויות החולה, תשנ״ו–1996 (מעודכן אפריל 2025), סעיפים 13–16 ותיקון 16 (15.01.2024); חוזר חטיבת הרפואה מיום 15.02.2024; חוזר מינהל הרפואה 10/2006; חוק הכשרות המשפטית והאפוטרופסות, סעיפים 33–35א",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -3266,34 +3248,32 @@
             "questionId": "mcq-ecd64ab60c729ac9474151bc"
           }
         ],
-        "revisionGroup": "Support & surrogate decisions"
+        "revisionGroup": "הקשר ישראלי"
       },
       {
-        "title": "Israeli Supported Decision-Making (2024 Regulations) — not from Hazzard",
-        "mnemonic": "Supporter = Get info + Explain options + Help express choice; NEVER decides, NEVER signs surgery, advance directives, or generally manages bank accounts",
-        "source": "Legal Capacity and Guardianship Law, 1962 (updated Jan 2026), s. 67ב; Legal Capacity and Guardianship (Supported Decision-Making) Regulations, 2024 (K.T. 11262, published 18.04.2024)",
+        "title": "תמיכה בקבלת החלטות (סעיף 67ב ותקנות תשפ״ד–2024) — מקור מחוץ להזארד",
+        "mnemonic": "תומך = משיג מידע + מנגיש חלופות + מסייע לבטא רצון | לעולם אינו מחליט במקום האדם ואינו חותם על ניתוח, הנחיות מקדימות או ניהול בנק כללי",
         "groups": [
           {
-            "title": "Statutory role, powers and strict boundaries (s. 67ב; 2024 Regulations, regs. 9–12, 16)",
+            "title": "תפקיד התומך, סמכויותיו והקו האדום המוחלט (סעיף 67ב; תקנות 9–12, 16)",
             "items": [
-              "Family Court may appoint a decision-making supporter (תומך בקבלת החלטות) for an adult who CAN make their own decisions with support — preserving full legal autonomy as a less-restrictive alternative to guardianship (s. 67ב(ד)).",
-              "Permitted functions (s. 67ב(א)–(ב); reg. 10): obtain relevant information from any body (including medical providers) on the person's behalf, explain information, alternatives, and risks in simple accessible language, suggest consulting professionals, accompany the person to meetings and medical visits (subject to Patient Rights Law s. 6א), and help express the person's own wishes to third parties.",
-              "Strict prohibition (s. 67ב(ג)): a supporter NEVER makes decisions on behalf of the supported person. Therefore a supporter CANNOT sign surgical consent, complete advance directives, or generally manage bank accounts.",
-              "Implementing a decision (reg. 10(ב)(7), regs. 11–12): a supporter may carry out a specific legal act to implement a decision the person themselves already made ONLY if the person explicitly requests it and grants a documented power of attorney under the Agency Law for that specific matter, consistent with the court order.",
-              "If the person's dementia progresses so they can no longer make decisions even with support, the supporter must report material changes in circumstances to the court (reg. 10(ט)) so the appointment can be reviewed and an appropriate alternative considered.",
-              "Refusal duty (reg. 10(ז)): a supporter must not assist in an illegal decision or act and may decline to assist in an act likely to cause serious harm (notifying the person and optionally requesting court instructions). Third parties presented with the order must allow accompaniment but may not condition transactions on the supporter's presence or approval (reg. 16)."
+              "בית המשפט לענייני משפחה רשאי למנות תומך בקבלת החלטות לבגיר המסוגל לקבל החלטות בעצמו עם תמיכה — חלופה המשמרת כשרות משפטית ועצמאות מלאה (סעיף 67ב(ד)).",
+              "תפקידים מותרים (סעיף 67ב(א)–(ב); תקנה 10): קבלת מידע מכל גוף (כולל מוסדות רפואיים) בשם האדם, הסבר מידע וחלופות בשפה פשוטה ומונגשת, הצעת פנייה לבעל מקצוע, ליווי לפגישות וטיפולים (בכפוף לסעיף 6א לחוק זכויות החולה), וסיוע בביטוי רצון האדם בפני צדדים שלישיים.",
+              "איסור מוחלט (סעיף 67ב(ג)): תומך לעולם אינו מקבל החלטות במקום מקבל ההחלטות — אינו רשאי לחתום על הסכמה לניתוח, לערוך הנחיות רפואיות מקדימות או לנהל חשבון בנק באופן כללי. מימוש פעולה משפטית קונקרטית להחלטה שהאדם כבר קיבל מותר רק בבקשה מפורשת ובייפוי כוח מתועד לפי חוק השליחות לאותו עניין ובכפוף לצו (תקנות 10(ב)(7), 11–12).",
+              "הגנות נוספות: בהחמרה קוגניטיבית המונעת החלטה גם עם תמיכה יש לדווח לבית המשפט (תקנה 10(ט)); התומך לא יסייע בפעולה בלתי חוקית ורשאי לסרב לסייע בפעולה המסכנת בפגיעה חמורה (תקנה 10(ז)); צד שלישי יאפשר ליווי אך לא יתנה פעולה בנוכחות התומך או באישורו (תקנה 16)."
             ]
           },
           {
-            "title": "Types of supporters, training, appointment & safeguards (2024 Regulations, regs. 1–7, 14–25)",
+            "title": "סוגי תומכים, הכשרה, מינוי ומניעת ניגוד עניינים (תקנות 1–7, 10, 15, 18, 23–24)",
             "items": [
-              "Three categories of supporters: close supporter (תומך קרוב — relative or long-term close acquaintance); volunteer supporter (תומך מתנדב — at least 5 hours of Administrator General training, supporting up to 5 persons concurrently, or up to 20 with full 40-hour training); and professional supporter (תומך מקצועי — at least 40 hours of Administrator General training plus at least 3 years of experience with persons with disabilities or older adults, supporting up to 20 persons concurrently).",
-              "Appointment requires consent of BOTH the decision-maker and the supporter (reg. 4) and generally a preliminary information meeting with the Administrator General within 45 days of the request, before filing (reg. 18).",
-              "A close supporter's initial appointment is temporary for 3 months to complete an Administrator General guidance meeting (held within 60 days), after which the court issues a permanent or fixed-term order (regs. 23–24).",
-              "Ongoing duties and conflict-of-interest guardrails: meet at least once monthly (unless the court orders otherwise) and document key meetings and decisions (reg. 10(ח),(י)); transactions between the decision-maker and the supporter or relatives (such as joint bank accounts, agreements, fees, or naming the supporter as enduring power of attorney (POA) agent) require prior court approval (reg. 15, with narrow spouse and close-relative exceptions)."
+              "שלושה סוגי תומכים: תומך קרוב (קרוב משפחה או קרבה אישית מתמשכת); תומך מתנדב (לפחות 5 שעות הכשרה + 6 מפגשים מעשיים תוך 18 חודשים, עד 5 נתמכים במקביל או עד 20 עם הכשרת 40 שעות); ותומך מקצועי (לפחות 40 שעות הכשרה + 8 מפגשים מעשיים תוך 18 חודשים + לפחות 3 שנות ניסיון עם אנשים עם מוגבלות או אזרחים ותיקים, עד 20 נתמכים במקביל).",
+              "הליך המינוי: מחייב הסכמה מפורשת של מקבל ההחלטות ושל התומך (תקנה 4) ופגישת מידע מקדימה באפוטרופוס הכללי בתוך 45 ימים לפני הגשת הבקשה (תקנה 18); מינוי ראשון לתומך קרוב הוא זמני ל־3 חודשים להשלמת פגישת הנחיה בתוך 60 ימים לפני צו קבוע או קצוב (תקנות 23–24).",
+              "חובות וניגוד עניינים: פגישות לפחות פעם בחודש ותיעוד (תקנה 10(ח),(י)); פעולות בין הנתמך לתומך או קרוביו — כולל חשבון בנק משותף, הסכמים, שכר או מינוי התומך כמיופה כוח מתמשך — טעונות אישור מראש של בית המשפט (תקנה 15, למעט חריגים צרים לבן זוג ותומך קרוב)."
             ]
           }
         ],
+        "note": "בחינתית: תומך בקבלת החלטות לעולם אינו חלופה לחתימה על הסכמה לניתוח — אם המטופל אינו מסוגל להחליט בעצמו גם עם תמיכה, יש לפנות למנגנון חלופי (ייפוי כוח מתמשך, מקבל החלטות זמני או אפוטרופסות).",
+        "source": "חוק הכשרות המשפטית והאפוטרופסות, תשכ״ב–1962, סעיף 67ב; תקנות הכשרות המשפטית והאפוטרופסות (קבלת החלטות נתמכת), תשפ״ד–2024 (ק״ת 11262, פורסמו 18.04.2024)",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -3301,7 +3281,7 @@
             "questionId": "mcq-9976242ecf825d241593f4bd"
           }
         ],
-        "revisionGroup": "Support & surrogate decisions"
+        "revisionGroup": "הקשר ישראלי"
       }
     ],
     "11s": [

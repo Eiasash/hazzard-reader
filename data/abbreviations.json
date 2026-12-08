@@ -220,9 +220,24 @@
       "CAP": "community-acquired pneumonia"
     },
     "10": {
-      "POA": "Power of Attorney",
-      "SLUMS": "St Louis University Mental Status",
-      "MoCA": "Montreal Cognitive Assessment"
+      "ACE": "Aid to Capacity Evaluation",
+      "AD": "Alzheimer disease",
+      "CCTI": "Capacity to Consent to Treatment Instrument",
+      "CI": "confidence interval",
+      "DNR": "do-not-resuscitate",
+      "DPAHC": "durable power of attorney for health care",
+      "ESRD": "end-stage renal disease",
+      "HMO": "health maintenance organization",
+      "IADL": "instrumental activity of daily living",
+      "ICU": "intensive care unit",
+      "IVF": "in vitro fertilization",
+      "LR": "likelihood ratio",
+      "MCI": "mild cognitive impairment",
+      "MMSE": "Mini-Mental State Examination",
+      "MacCAT-T": "MacArthur Competence Assessment Tool–Treatment",
+      "MoCA": "Montreal Cognitive Assessment",
+      "POA": "power of attorney",
+      "SLUMS": "St Louis University Mental Status"
     },
     "11": {
       "DCIS": "ductal carcinoma in situ",
