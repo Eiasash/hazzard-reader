@@ -94,7 +94,7 @@ disease, DIC, or administration of systemic fibrinolytic agents (eg, tPA). Addit
 
 ![Table 96-2](hazzard8e_ch96_table-96-2_p1513.webp)
 
-*TABLE 96-2 ■ PATTERNS AND EVALUATION OF A PROLONGED PROTHROMBIN TIME (PT) AND/OR ACTIVATED PARTIAL THROMBOPLASTIN TIME (aPTT)<sup>\*</sup>*
+*TABLE 96-2 ■ PATTERNS AND EVALUATION OF A PROLONGED PROTHROMBIN TIME (PT) AND/OR ACTIVATED PARTIAL THROMBOPLASTIN TIME (aPTT)<sup>*</sup>*
 
 Abnormal Platelet Number in Older Adults The normal half-life of circulating platelets in healthy humans is 8 to 10 days. Any process that disrupts this, leading to reductions in platelet number, may increase the risk of, or cause, bleeding in older adults. Quantitative disorders of platelet number in older adults are numerous and some of the more common of these are outlined in Table 96-3. Broadly, the causes of thrombocytopenia in older adults can be due to decreased platelet production, increased platelet destruction or consumption, increased platelet sequestration, dilutional effects, and spurious thrombocytopenia.
 
