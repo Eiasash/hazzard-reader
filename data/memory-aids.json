@@ -4124,7 +4124,6 @@
       {
         "title": "Brookdale Statistical Yearbook (65+ in Israel): ED & Hospital Utilization — not from Hazzard",
         "mnemonic": "ED visits 65+ = 23.3% of all visits, ~2.5x from 65–74 (419.0) to 85+ (1,046.8/1,000), 22.2% 30-day return; 2023 admissions 369/1,000 (283→588), 38.8% share, internal medicine #1 (44.0%), mean stay 4.7 d (longest: BMT, acute geriatrics, COVID ICU)",
-        "page": "Brookdale 133–136",
         "groups": [
           {
             "title": "Emergency department visits (2022 MoH data, 29 general hospitals; unchanged in 2024 and 2025 Yearbooks)",
@@ -23896,7 +23895,7 @@
       {
         "title": "Aging lung vs. COPD: mechanics and gas exchange",
         "mnemonic": "Aging single arrows, COPD double arrows: ↓FEV1/FVC, ↑RV, ↑FRC, TLC unchanged or ↓, ↓DLCO; PaO2 100 → 89 mm Hg, PaCO2 normal",
-        "page": "1231, 1237–1238, 1240–1241",
+        "page": "1237–1238, 1240–1241, 1231",
         "groups": [
           {
             "title": "Structural changes of healthy aging (p1237)",
@@ -24303,7 +24302,7 @@
       {
         "title": "Vaccination & smoking cessation",
         "mnemonic": "Book: PPV23 for all with COPD + PCV13 >65; now one PCV20/PCV21 from age 50; RSV ≥75 all, 50–74 with lung disease; flu yearly; 5 A's + NRT/varenicline/bupropion",
-        "page": "165, 1255–1256, 1690",
+        "page": "1255–1256, 165, 1690",
         "groups": [
           {
             "title": "Influenza (p1255–1256)",
@@ -26628,7 +26627,7 @@
       {
         "title": "Anorectal function: normal defecation, changes with aging, rectal dysmotility and pelvic floor dyssynergia",
         "mnemonic": "Aging: internal sphincter tone tends to fall (eighth decade), external sphincter and pelvic strength fall (more in women), rectal sensation unchanged; 37% of non-constipated older people cannot expel a small sphere; dysmotility = less motility + more compliance + blunted sensation (contractions in only 14%); dyssynergia = paradoxical contraction, under 20% relaxation",
-        "page": "1304, 1357–1358",
+        "page": "1357–1358, 1304",
         "groups": [
           {
             "title": "Normal defecation (p1357, Figure 87-2)",
@@ -26839,7 +26838,7 @@
       {
         "title": "Acute colonic emergencies: pseudo-obstruction (Ogilvie syndrome), sigmoid volvulus and stercoral perforation",
         "mnemonic": "Pseudo-obstruction presents with cecum 10 cm or more; perforation risk rises above 10–12 cm and a cecum over 12 cm needs surgical review; nothing by mouth, tube, potassium and magnesium for up to 72 hours, then neostigmine 2 mg IV over 3–5 minutes (monitor, atropine ready), then colonoscopic decompression; PEG after resolution; volvulus: detorsion, then elective sigmoid colectomy",
-        "page": "1310–1311, 1361–1362, 1365",
+        "page": "1361–1362, 1365, 1310–1311",
         "groups": [
           {
             "title": "Who gets pseudo-obstruction and how it is recognized (p1310, 1362, 1365)",

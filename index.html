@@ -441,7 +441,7 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 #chapterHeaderTitle{min-width:44px}
 .chapter-switch{flex:0 0 100px}
 #chapterHeader #markToggle{flex:0 0 44px;inline-size:44px}
-#findBar{position:absolute;z-index:7;top:48px;left:0;right:0;padding:6px 8px;background:var(--surface);border-bottom:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px;font:var(--type-label) var(--ui)}
+#findBar{position:absolute;z-index:7;top:var(--active-header-height,48px);left:0;right:0;padding:6px 8px;background:var(--surface);border-bottom:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px;font:var(--type-label) var(--ui)}
 #findBar input{min-width:0;height:44px;padding:8px;font-size:var(--type-body)}
 #findBar button{min-width:44px;min-height:44px;padding:6px;border:0;border-radius:7px}
 .find-actions{grid-column:1/-1;display:flex;gap:4px;align-items:center}
