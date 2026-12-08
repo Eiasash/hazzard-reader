@@ -44,7 +44,7 @@ Hearing loss is associated with faster cognitive decline. The precise nature or 
 
 ## Prevention and emerging treatments
 
-Permanent hair-cell loss limits recovery. In mice, apparently transient noise damage can leave lasting synaptic injury, and different strains lose hearing at different ages. Oxidative stress, mitochondrial injury and vascular changes are candidate mechanisms. Their importance differs between animal models and human ageing. Reducing avoidable noise and ototoxic exposures is practical; vitamin supplementation and hair-cell regeneration have no established role in routine treatment of presbycusis. Experimental nerve or brainstem stimulation and regeneration are discussed separately from everyday rehabilitation (pp491, 497–501).
+Permanent hair-cell loss limits recovery. In mice, apparently transient noise damage can leave lasting synaptic injury, and different strains lose hearing at different ages. Oxidative stress, mitochondrial injury and vascular changes are candidate mechanisms. Their importance differs between animal models and human aging. Reducing avoidable noise and ototoxic exposures is practical; vitamin supplementation and hair-cell regeneration have no established role in routine treatment of presbycusis. Experimental nerve or brainstem stimulation and regeneration are discussed separately from everyday rehabilitation (pp491, 497–501).
 
 ## Age-Related Hearing Loss (Lin, NEJM 2024) — not from Hazzard
 

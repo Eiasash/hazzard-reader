@@ -60,7 +60,7 @@ Even falls that do not cause physical injury carry serious consequences, because
 
 ## Screening and mobility assessment
 
-Watch the person rise, walk three metres at their usual pace with their usual aid, turn, return and sit. Record the quality of the transfers and gait as well as the time. Distinguish this fall-risk screen from scales for activities of daily living (ADL) assistance, rehabilitation function and frailty. Poor balance or gait performance (such as a slow rise) plus one or more falls in the past year warrant further assessment. A systematic review of 25 studies found limited prediction in community-dwelling older adults and could not recommend a time cutoff for the TUG (Timed Up and Go) (<a href="?chapter=43#p637">p637</a>, <a href="?chapter=43#book-table-43-2">Table 43-2</a>).
+Watch the person rise, walk three meters at their usual pace with their usual aid, turn, return and sit. Record the quality of the transfers and gait as well as the time. Distinguish this fall-risk screen from scales for activities of daily living (ADL) assistance, rehabilitation function and frailty. Poor balance or gait performance (such as a slow rise) plus one or more falls in the past year warrant further assessment. A systematic review of 25 studies found limited prediction in community-dwelling older adults and could not recommend a time cutoff for the TUG (Timed Up and Go) (<a href="?chapter=43#p637">p637</a>, <a href="?chapter=43#book-table-43-2">Table 43-2</a>).
 
 A simple initial community screen asks about any falls in the past **12 months** and assesses balance and mobility, because previous falls are one of the strongest predictors of falling again in the following year (<a href="?chapter=43#p637">p637</a>).
 
@@ -162,7 +162,7 @@ Tested: [December 2021 Q61](?chapter=bank&q=mcq-7a1406b4b7eebfa0139f33f4)
 
 **Gait, sensation and vision**
 
-- Ageing gait that predicts falls: slower speed, shorter steps, more step-time variability, wider step width and a **greater proportion of time in double support** (<a href="?chapter=43#p636">p636</a>). *Asked June 2023.*
+- Aging gait that predicts falls: slower speed, shorter steps, more step-time variability, wider step width and a **greater proportion of time in double support** (<a href="?chapter=43#p636">p636</a>). *Asked June 2023.*
 
 - In advanced neuropathy the patient **watches the feet** to replace lost position sense and loses balance on looking away; vitamin B12 deficiency can also disturb position sense (<a href="?chapter=43#p635">p635</a>; Ch 45 <a href="?chapter=45#p670">p670</a>; Harrison 22e, p179). *Asked December 2021, 2020.*
 

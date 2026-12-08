@@ -39,7 +39,7 @@ Tested: [December 2021 Q91](?chapter=bank&q=mcq-ad9a121e09ed2474df94ccb9)
 
 <span data-exam-ids="mcq-e53fe32921107e7f9d4490f5" data-reader-metadata="exam"></span>Ask about chronic symptoms and exposure, then check spirometry (post-bronchodilator per standard guidelines, though pre-bronchodilator values with serial spirometry over time are a reasonable approach in older adults where necessary). Aging reduces elastic recoil and the diameter of small airways. FEV₁ (forced expiratory volume in 1 second) can therefore fall more than FVC (forced vital capacity), lowering the ratio even in healthy older adults. A fixed threshold of 0.70 can label a result abnormal when it is above the age-adjusted lower limit of normal. The chapter uses the fifth percentile, a z-score near −1.64, to illustrate the distinction. Review the clinical context and quality of the maneuver before attaching a COPD diagnosis (p1236–1237, 1242–1244).
 
-**The diagnostic threshold decides how many older people are labelled obstructed.** GOLD uses a fixed post-bronchodilator FEV₁/FVC below **0.70**; the American Thoracic Society and European Respiratory Society (ATS/ERS) use the lower limit of normal (LLN, the **5th** percentile of healthy never-smokers); the Global Lung Initiative (GLI) uses an FEV₁/FVC Z-score below **−1.64**, with reference equations up to age **95**. In older adults GOLD labels **37.7%** obstructed, ATS/ERS **19.2%** and GLI **15.4%**, and the extra, age-normal cases found by the fixed ratio are not associated with respiratory symptoms, exercise intolerance, impaired mobility, COPD hospitalization or mortality. Conversely, a lower FVC from kyphosis or scoliosis, obesity or respiratory muscle weakness raises the ratio and can mask COPD (<a href="?chapter=81#p1236">p1236</a>, <a href="?chapter=81#p1243">pp1243</a>–<a href="?chapter=81#p1244">1244</a>). GOLD grades severity in four steps: GOLD 1 **80%** predicted or more, GOLD 2 **50% to 79%**, GOLD 3 **30% to 49%** and GOLD 4 **below 30%**; the book’s Table 81-5 prints only three bands (severe below 50%), although the chapter itself uses very severe obstruction, FEV₁ below 30% predicted, on <a href="?chapter=81#p1262">p1262</a> (Harrison 22e, Table 303-1).
+**The diagnostic threshold decides how many older people are labeled obstructed.** GOLD uses a fixed post-bronchodilator FEV₁/FVC below **0.70**; the American Thoracic Society and European Respiratory Society (ATS/ERS) use the lower limit of normal (LLN, the **5th** percentile of healthy never-smokers); the Global Lung Initiative (GLI) uses an FEV₁/FVC Z-score below **−1.64**, with reference equations up to age **95**. In older adults GOLD labels **37.7%** obstructed, ATS/ERS **19.2%** and GLI **15.4%**, and the extra, age-normal cases found by the fixed ratio are not associated with respiratory symptoms, exercise intolerance, impaired mobility, COPD hospitalization or mortality. Conversely, a lower FVC from kyphosis or scoliosis, obesity or respiratory muscle weakness raises the ratio and can mask COPD (<a href="?chapter=81#p1236">p1236</a>, <a href="?chapter=81#p1243">pp1243</a>–<a href="?chapter=81#p1244">1244</a>). GOLD grades severity in four steps: GOLD 1 **80%** predicted or more, GOLD 2 **50% to 79%**, GOLD 3 **30% to 49%** and GOLD 4 **below 30%**; the book’s Table 81-5 prints only three bands (severe below 50%), although the chapter itself uses very severe obstruction, FEV₁ below 30% predicted, on <a href="?chapter=81#p1262">p1262</a> (Harrison 22e, Table 303-1).
 
 **Spirometry alone does not describe the disease.** The comprehensive assessment adds symptom tools (Medical Research Council [MRC] dyspnea score, COPD Assessment Test, Clinical COPD Questionnaire), exercise tolerance (6-minute walk), oxygenation, exacerbation history, comorbidities, blood eosinophils and alpha-1-antitrypsin level and phenotype, lung volumes and diffusing capacity, and computed tomography when needed (Table 81-4, <a href="?chapter=81#p1243">p1243</a>). Static lung volumes show hyperinflation and air trapping, an echocardiogram estimates pulmonary artery systolic pressure, pulse oximetry detects hypoxemia at rest, asleep or with exercise, and arterial blood gases detect hypercapnia (Table 81-6, <a href="?chapter=81#p1245">p1245</a>). The BODE index (body mass index, airflow obstruction as FEV₁ percent predicted, MRC dyspnea and 6-minute walk distance as exercise capacity) informs impact and prognosis better than FEV₁ alone (<a href="?chapter=81#p1245">pp1245</a>–<a href="?chapter=81#p1247">1247</a>).
 > Current practice (not the book): GOLD 2027 assigns initial treatment with the ABE tool. Group E has had one or more moderate or severe exacerbations in the previous year; otherwise group A has a modified MRC dyspnea score of 0–1 and a COPD Assessment Test score below 10, and group B a modified MRC score of 2 or more or a COPD Assessment Test score of 10 or more. The book’s group D belongs to the earlier ABCD scheme — GOLD 2027 report, Figure 2.14, 2026.
@@ -320,9 +320,7 @@ Average life expectancy from diagnosis is 14 years for COPD compared with 21 yea
 </details>
 
 ## Antibiotics in COPD exacerbations
-<a id="p1260"></a>
-
-Hazzard 8e, Table 81-13, p.1260 · [Read source](?chapter=81#p1260)
+<a href="?chapter=81#p1260">p1260</a>
 
 > | Exacerbation severity | Antibiotics |
 > |---|---|
@@ -337,9 +335,7 @@ Hazzard 8e, Table 81-13, p.1260 · [Read source](?chapter=81#p1260)
 [September 2024 Q68](?chapter=bank&q=mcq-5db8763148c6144657ed06fc)
 
 ## Palliative management of nausea and vomiting
-<a id="p1263"></a>
-
-Hazzard 8e, Table 81-14, p.1263 · [Read source](?chapter=81#p1263)
+<a href="?chapter=81#p1263">p1263</a>
 
 > | SYMPTOM | PREVALENCE | THERAPIES | NOTES |
 > |---|---|---|---|

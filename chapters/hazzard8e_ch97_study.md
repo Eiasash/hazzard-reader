@@ -85,7 +85,7 @@ Study summary of Chapter 97; the book and the full chapter are the reference.
 
 > Current practice (not the book): In TRAVERSE, transdermal testosterone was noninferior to placebo for major cardiovascular events in men with hypogonadism and high cardiovascular risk. Atrial fibrillation, acute kidney injury and pulmonary embolism occurred more often with testosterone. Clinical fractures also increased (HR 1.43, 95% CI 1.04–1.97). In 2025 the FDA removed boxed-warning language concerning cardiovascular events and required warnings about increased blood pressure. [TRAVERSE, 2023](https://pubmed.ncbi.nlm.nih.gov/37326322/) · [Fracture substudy, 2024](https://pubmed.ncbi.nlm.nih.gov/38231621/). [FDA testosterone labeling changes, 2025](https://www.fda.gov/drugs/drug-safety-and-availability/fda-issues-class-wide-labeling-changes-testosterone-products).
 
-**After menopause.** Ovarian estrogen production falls. Bone density declines most rapidly in the first three to five years, then more slowly. Ask about low-trauma fractures, height loss and family history, and assess fracture risk. Ask women 65 or older about height loss of 4 inches (10 cm) or more (<a href="?chapter=97#p1536">p1536</a>).
+**After menopause.** Ovarian estrogen production falls. Bone density declines most rapidly in the first three to five years, then more slowly. Ask about low-trauma fractures, height loss and family history, and assess fracture risk. Ask women 65 or older about height loss of 10 cm (4 inches) or more (<a href="?chapter=97#p1536">p1536</a>).
 
 ## Hypercalcemia, PTH and the decision for surgery
 

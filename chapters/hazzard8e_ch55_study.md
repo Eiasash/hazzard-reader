@@ -88,7 +88,7 @@ The interdisciplinary rehabilitation team also includes easily overlooked member
 
 Monochromatic infrared energy (MIRE) delivers **890-nm** near-infrared light in a typical protocol of **30-minute** treatments **3 times a week** for **12 treatments**, although most studies showed no greater improvement in sensation than placebo (<a href="?chapter=55#p826">p826</a>).
 
-Patients with heat intolerance, such as those with multiple sclerosis, may require a "cool" therapeutic pool kept **below 90 °F (32.2 °C)** (<a href="?chapter=55#p826">p826</a>).
+Patients with heat intolerance, such as those with multiple sclerosis, may require a "cool" therapeutic pool kept **below 32.2 °C (90 °F)** (<a href="?chapter=55#p826">p826</a>).
 
 Hold a cane in the hand opposite the involved leg, and follow the rule "up with the good, down with the bad" when negotiating stairs (<a href="?chapter=55#p827">p827</a>).
 

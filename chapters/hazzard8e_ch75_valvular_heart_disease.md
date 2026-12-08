@@ -63,7 +63,7 @@ Two-thirds of patients present with angina, which may be caused by concomitant c
 
 ![Figure 75-1](hazzard8e_ch75_figure75-1.webp)
 
-> *FIGURE 75-1. Valvular aortic stenosis in adults. Average course (postmortem data). (Reproduced with permission from Ross J Jr, Braunwald E. Aortic stenosis. _Circulation_ . 1968;38[1 Suppl]:61–67.)*
+> *FIGURE 75-1. Valvular aortic stenosis in adults. Average course (postmortem data). (Reproduced with permission from Ross J Jr, Braunwald E. Aortic stenosis. _Circulation_. 1968;38[1 Suppl]:61–67.)*
 
 <a id="p1151"></a>**[p. 1151]**
 although 40% do not have significant coronary artery disease. The most likely etiology for angina in the absence of coronary artery disease is subendocardial ischemia and the increased oxygen demands of the hypertrophied ventricle together with decreased coronary flow reserve. Untreated patients with aortic stenosis and angina <mark>have a 50% 5-year</mark> survival.
@@ -547,27 +547,27 @@ A variation of this operation is also available for mitral replacement, but it i
 
 ## Further Reading
 
-- Afilalo J, Lauck S, Kim DH, et al. Frailty in older adults undergoing aortic valve replacement: the FRAILTY-AVR Study. _J Am Coll Cardiol_ . 2017;70(6): 689–700.
+- Afilalo J, Lauck S, Kim DH, et al. Frailty in older adults undergoing aortic valve replacement: the FRAILTY-AVR Study. _J Am Coll Cardiol_. 2017;70(6): 689–700.
 
-- Bonow RO. Chronic mitral regurgitation and aortic regurgitation. _J Am Coll Cardiol_ . 2013;61(7):693–701.
+- Bonow RO. Chronic mitral regurgitation and aortic regurgitation. _J Am Coll Cardiol_. 2013;61(7):693–701.
 
-- Carabello BA. Clinical practice. Aortic stenosis. _N Engl J Med_ . 2002;346(9):677–682.
+- Carabello BA. Clinical practice. Aortic stenosis. _N Engl J Med_. 2002;346(9):677–682.
 
-- Carabello BA. Modern management of mitral stenosis. _Circulation_ . 2005;112(3):432–437.
+- Carabello BA. Modern management of mitral stenosis. _Circulation_. 2005;112(3):432–437.
 
-- Carabello BA. The current therapy for mitral regurgitation. _J Am Coll Cardiol_ . 2008;52(5):319–326.
+- Carabello BA. The current therapy for mitral regurgitation. _J Am Coll Cardiol_. 2008;52(5):319–326.
 
-- Enriquez-Sarano M, Tajik AJ. Clinical practice. Aortic regurgitation. _N Engl J Med_ . 2004;351(15): 1539–1546.
+- Enriquez-Sarano M, Tajik AJ. Clinical practice. Aortic regurgitation. _N Engl J Med_. 2004;351(15): 1539–1546.
 
-- Kim DH, Afilalo J, Shi SM, et al. Evaluation of changes in functional status in the year after aortic valve replacement. _JAMA Intern Med_ . 2019;179(3):383–391.
+- Kim DH, Afilalo J, Shi SM, et al. Evaluation of changes in functional status in the year after aortic valve replacement. _JAMA Intern Med_. 2019;179(3):383–391.
 
-- Leon MB, Smith CR, Mack M, et al. Transcatheter aortic-valve implantation for aortic stenosis in patients who cannot undergo surgery. _N Engl J Med_ . 2010;363(17):1597–1607.
+- Leon MB, Smith CR, Mack M, et al. Transcatheter aortic-valve implantation for aortic stenosis in patients who cannot undergo surgery. _N Engl J Med_. 2010;363(17):1597–1607.
 
-- Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. _J Am Coll Cardiol_ . 2021;77(4):e25–e197.
+- Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. _J Am Coll Cardiol_. 2021;77(4):e25–e197.
 
-- Rodes-Cabau J, Mok M. Working toward a frailty index in transcatheter aortic valve replacement. _JACC Cardiovasc Interv_ . 2012;5(9):982–983.
+- Rodes-Cabau J, Mok M. Working toward a frailty index in transcatheter aortic valve replacement. _JACC Cardiovasc Interv_. 2012;5(9):982–983.
 
 - Ross J Jr, Braunwald E. Aortic stenosis. _Circulation._ 1968;38(1s5):V61–V67.
 
-- Smith CR, Leon MB, Mack MJ, et al. Transcatheter versus surgical aortic-valve replacement in high-risk patients. _N Engl J Med_ . 2011;364(23):2187–2198.
+- Smith CR, Leon MB, Mack MJ, et al. Transcatheter versus surgical aortic-valve replacement in high-risk patients. _N Engl J Med_. 2011;364(23):2187–2198.
 

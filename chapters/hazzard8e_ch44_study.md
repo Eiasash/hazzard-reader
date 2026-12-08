@@ -217,7 +217,7 @@ Nocturnal wandering and confusion are a leading cause of institutionalization. C
 
 - Sleep stages cycle about every **90 minutes**; REM sleep brings vivid dreaming and paralysis of all skeletal muscles except those of the eyes and the diaphragm (<a href="?chapter=44#p643">p643</a>, <a href="?chapter=61#p947">p947</a>).
 
-- Normal ageing: **longer time to fall asleep** and **more fragmented sleep**, with lower sleep efficiency; N3 (deep) sleep declines, more in men; whether REM sleep changes is less clear (<a href="?chapter=44#p643">p643</a>). *Asked June 2026, June 2023.*
+- Normal aging: **longer time to fall asleep** and **more fragmented sleep**, with lower sleep efficiency; N3 (deep) sleep declines, more in men; whether REM sleep changes is less clear (<a href="?chapter=44#p643">p643</a>). *Asked June 2026, June 2023.*
 
 **Sleep-disordered breathing**
 

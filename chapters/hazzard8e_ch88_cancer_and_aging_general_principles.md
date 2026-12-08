@@ -130,7 +130,7 @@ Epigenetic age or clock, an estimation of biological age using DNA-methylation b
 
 ![Figure 88-3](hazzard8e_ch88_figure88-3.webp)
 
-> *FIGURE 88-3. The Comprehensive Geriatric Model. (Modified with permission from Lazlo J. _Physician’s Guide to Cancer Care Complications_ . New York, NY: Dekker; 1986.)*
+> *FIGURE 88-3. The Comprehensive Geriatric Model. (Modified with permission from Lazlo J. _Physician’s Guide to Cancer Care Complications_. New York, NY: Dekker; 1986.)*
 
 be an important assessment of biological aging in cancer. Individuals with epigenetic age that surpasses their chronological age have an increased risk of all-cause mortality, even after adjusting for other risk factors. However, more research is needed, to enhance our understanding of biological measures of aging that are clinically meaningful, reliable, and feasible to obtain in older patients with cancer.
 
@@ -256,25 +256,25 @@ Cancer is the leading cause of death in men and women aged 60 to 79 years. The b
 
 ## Further Reading
 
-- Aunan J, Cho W, Soreide K. The biology of aging and cancer: A brief overview of shared and divergent molecular hallmarks. _Aging Dis_ . 2017;5(8):628–642.
+- Aunan J, Cho W, Soreide K. The biology of aging and cancer: A brief overview of shared and divergent molecular hallmarks. _Aging Dis_. 2017;5(8):628–642.
 
-- Champiat S, Lambotte O, Barreau E, et al. Management of immune checkpoint blockade dysimmune toxicities: a collaborative position paper. _Ann Oncol_ . 2016;27(4): 559–574.
+- Champiat S, Lambotte O, Barreau E, et al. Management of immune checkpoint blockade dysimmune toxicities: a collaborative position paper. _Ann Oncol_. 2016;27(4): 559–574.
 
-- Colloca G, Di Capua B, Bellieni A, et al. Biological and functional biomarkers of aging: definition, characteristics, and how they can impact everyday cancer treatment. _Curr Oncol Rep_ . 2020;22(11):115.
+- Colloca G, Di Capua B, Bellieni A, et al. Biological and functional biomarkers of aging: definition, characteristics, and how they can impact everyday cancer treatment. _Curr Oncol Rep_. 2020;22(11):115.
 
-- Extermann M, Boler I, Reich RR, et al. Predicting the risk of chemotherapy toxicity in older patients: the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) score. _Cancer_ . 2012;118(13):3377–3386.
+- Extermann M, Boler I, Reich RR, et al. Predicting the risk of chemotherapy toxicity in older patients: the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) score. _Cancer_. 2012;118(13):3377–3386.
 
 - Fane M, Weeraratna A. How the ageing microenvironment influences tumor progression. _Nat Rev Cancer._ 2020;20(2):89–106.
 
-- Hurria A, Cirrincione CT, Muss HB, et al. Implementing a geriatric assessment in cooperative group clinical cancer trials: CALGB 360401. _J Clin Oncol_ . 2011;29(10):1290–1296.
+- Hurria A, Cirrincione CT, Muss HB, et al. Implementing a geriatric assessment in cooperative group clinical cancer trials: CALGB 360401. _J Clin Oncol_. 2011;29(10):1290–1296.
 
-- Hurria A, Togawa K, Mohile SG, et al. Predicting chemotherapy toxicity in older adults with cancer: a prospective multicenter study. _J Clin Oncol_ . 2011;29:3457–3465.
+- Hurria A, Togawa K, Mohile SG, et al. Predicting chemotherapy toxicity in older adults with cancer: a prospective multicenter study. _J Clin Oncol_. 2011;29:3457–3465.
 
 - Institute of Medicine. Delivering high quality cancer care. Charting a new course for a system in crisis. Institute of Medicine (IOM) 2013 Report. [https://www.nap.edu/](<https://doi.org/10.17226/18359>)read/18359/chapter/1. Accessed January 14, 2022.
 
 - Kadambi S, Loh KP, Dunne R, et al. Older adults with cancer and their caregivers – current landscape and future directions for clinical care. _Nat Rev._ 2020;17(12):742–755.
 
-- Klepin HD, Geiger AM, Tooze JA, et al. Geriatric assessment predicts survival for older adults receiving induction chemotherapy for acute myelogenous leukemia. _Blood_ . 2013;121(21):4287–4294.
+- Klepin HD, Geiger AM, Tooze JA, et al. Geriatric assessment predicts survival for older adults receiving induction chemotherapy for acute myelogenous leukemia. _Blood_. 2013;121(21):4287–4294.
 
 - Mohile SG, Dale W, Somerfield MR, et al. Practical assessment and management of vulnerabilities in older patients
 
@@ -282,21 +282,21 @@ Cancer is the leading cause of death in men and women aged 60 to 79 years. The b
 
 receiving chemotherapy: ASCO Guideline for Geriatric Oncology. _J Clin Oncol._ 2018;36(22):2326–2347.
 
-- Muhandiramge J, Orchard S, Haydon A, et al. The acceleration of ageing in older patients with cancer. _J Geriatr Oncol_ . 2021;12(3):343–351.
+- Muhandiramge J, Orchard S, Haydon A, et al. The acceleration of ageing in older patients with cancer. _J Geriatr Oncol_. 2021;12(3):343–351.
 
 - National Comprehensive Cancer Network (NCCN) guidelines for Senior Adult Oncology version 1.2020. [http://www.nccn.org/professionals/physician_gls/f_guidelines.asp#age](<https://www.nccn.org/professionals/physician_gls/pdf/senior.pdf> "NCCN Older Adult Oncology guidelines. Previous editions may require sign-in.").
 
-- Peterson LL, Hurria A, Feng T, et al. Association between renal function and chemotherapy-related toxicity in older adults with cancer. _J Geriatr Oncol_ . 2017;8(2):96–101.
+- Peterson LL, Hurria A, Feng T, et al. Association between renal function and chemotherapy-related toxicity in older adults with cancer. _J Geriatr Oncol_. 2017;8(2):96–101.
 
 - Postow MA, Sidlow R, Hellmann MD. Immune-related adverse events associated with immune checkpoint blockade. _N Engl J Med._ 2018;378(2):158–168.
 
-- Presley CJ, Krok-Schoen JL, Wall SA, et al. Implementing a multidisciplinary approach for older adults with cancer: geriatric oncology in practice. _BMC Geriatrics_ . 2020;s12877-020-01625-5.
+- Presley CJ, Krok-Schoen JL, Wall SA, et al. Implementing a multidisciplinary approach for older adults with cancer: geriatric oncology in practice. _BMC Geriatrics_. 2020;s12877-020-01625-5.
 
-- Rowland JH, Bellizzi KM. Cancer survivorship issues: life after treatment and implications for an aging population. _J Clin Oncol_ . 2014;32(24):2662–2668.
+- Rowland JH, Bellizzi KM. Cancer survivorship issues: life after treatment and implications for an aging population. _J Clin Oncol_. 2014;32(24):2662–2668.
 
-- Shahrokni A, Tin A, Saman S, et al. Association of geriatric comanagement and 90-day postoperative mortality among patients aged 75 years and older with cancer. _JAMA Netw Open_ . 2020;e209265-e209265.
+- Shahrokni A, Tin A, Saman S, et al. Association of geriatric comanagement and 90-day postoperative mortality among patients aged 75 years and older with cancer. _JAMA Netw Open_. 2020;e209265-e209265.
 
-- Smith GL, Smith BD. Radiation treatment in older patients: a framework for clinical decision making. _J Clin Oncol_ . 2014;32(24):2669–2678.
+- Smith GL, Smith BD. Radiation treatment in older patients: a framework for clinical decision making. _J Clin Oncol_. 2014;32(24):2669–2678.
 
 - Wyld L, Bellanton I, Tchkonia T, et al. Senescence and cancer: a review of clinical implications of senescence and senotherapies. _Cancers (Basel)._ 2020;12(8):2134.
 
