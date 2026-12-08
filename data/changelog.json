@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v534",
+      "date": "2026-12-08",
+      "changes": [
+        "Study pages (v2 format), Key numbers, and Cram panels: Thyroid Diseases, Valvular Heart Disease, Constipation, Cardiac Arrhythmias, and Osteoarthritis"
+      ]
+    },
+    {
       "version": "v533",
       "date": "2026-12-08",
       "changes": [
