@@ -5698,8 +5698,8 @@
   {
     "id": "ch37-exertional-symptoms",
     "chapter": "37",
-    "front": "A 68-year-old with new erectile difficulty has chest discomfort on exertion. What takes priority before sildenafil?",
-    "back": "Assess the chest symptoms for coronary ischemia. Erectile difficulty can precede recognition of vascular disease. Assess exercise tolerance and symptom stability to choose appropriate cardiac testing. Hazzard 8e, p. 550.",
+    "front": "A 68-year-old man with new erectile dysfunction reports exertional chest discomfort. What takes priority before starting sildenafil?",
+    "back": "Evaluate for occult cardiovascular disease and myocardial ischemia first. Erectile dysfunction is a sentinel symptom of cardiovascular disease—especially in men under age 70—and exertional chest symptoms require cardiac risk stratification and testing before ED therapy. Hazzard 8e, p. 550 (Figure 37-2).",
     "page": 550,
     "anchor": "ch37-vascular",
     "questionIds": [
@@ -5710,8 +5710,8 @@
   {
     "id": "ch37-diabetic-erectile-risk",
     "chapter": "37",
-    "front": "Does a very high HbA1c alone best predict which men with diabetes have erectile dysfunction?",
-    "back": "Age, duration of diabetes and complications such as autonomic neuropathy are better predictors. An erection requires both intact neural signaling and adequate blood flow. Hazzard 8e, p. 550.",
+    "front": "Does a markedly elevated hemoglobin A1c (HbA1c) alone best predict erectile dysfunction in men with diabetes mellitus?",
+    "back": "No—age, duration of diabetes, autonomic neuropathy, and other diabetic complications appear to be better predictors than hyperglycemia severity alone. Diabetes causes erectile dysfunction via both vascular and neurologic effects, and all men with newly diagnosed ED should be evaluated for diabetes. Hazzard 8e, p. 550 (Table 37-2).",
     "page": 550,
     "anchor": "ch37-diabetes",
     "questionIds": [
@@ -5722,8 +5722,8 @@
   {
     "id": "ch37-ejaculation-and-recovery",
     "chapter": "37",
-    "front": "With usual male aging, how do ejaculate volume and the interval before rearousal change?",
-    "back": "Ejaculate volume falls and the refractory interval lengthens. This combination can occur even when erections and desire are preserved. Hazzard 8e, p. 549.",
+    "front": "With usual male aging, how do ejaculatory volume and the refractory period change?",
+    "back": "Ejaculatory volume decreases and the refractory period before rearousal lengthens. Both are hormone-independent age-related changes in the male sexual response cycle (Table 37-1) and occur even when erections and desire are preserved. Hazzard 8e, pp. 547, 549.",
     "page": 549,
     "anchor": "p549",
     "questionIds": [
@@ -5734,8 +5734,8 @@
   {
     "id": "ch37-renal-failure",
     "chapter": "37",
-    "front": "In end-stage renal disease, is starting dialysis or giving testosterone an established treatment for erectile dysfunction caused by kidney failure?",
-    "back": "Neither is an established treatment for this purpose. Vascular and autonomic injury may persist. Improved erection scores in a small uncontrolled series of hypogonadal dialysis patients cannot establish efficacy for the broader population. Hazzard 8e, p. 551. Skiba et al., 2022, PMID 36014950.",
+    "front": "In end-stage renal disease, has hemodialysis or testosterone replacement been shown to improve erectile dysfunction?",
+    "back": "Neither hemodialysis nor testosterone replacement has been shown to improve erectile dysfunction in men with renal failure, where vascular disease and autonomic neuropathy persist. A small uncontrolled dialysis series (Skiba et al., 2022, PMID 36014950) reported improved IIEF-5 scores with testosterone, but causation remains unproven. Hazzard 8e, p. 551.",
     "page": 551,
     "anchor": "ch37-systemic",
     "questionIds": [
@@ -5746,8 +5746,8 @@
   {
     "id": "ch37-copd-hypoxemia",
     "chapter": "37",
-    "front": "How can hypoxemia contribute to erectile difficulty in COPD, and what improvement is possible?",
-    "back": "Less nitric oxide is available in cavernosal tissue, which impairs smooth-muscle relaxation. Oxygen therapy for hypoxemia may improve erections in some men. Hazzard 8e, p. 551.",
+    "front": "By what mechanism does hypoxemia contribute to erectile dysfunction in chronic obstructive pulmonary disease (COPD), and what may help?",
+    "back": "Low arterial oxygen tension (PaO2) reduces cavernosal nitric oxide availability, impairing smooth-muscle relaxation. Oxygen therapy may improve erectile function in some hypoxemic men with COPD. Hazzard 8e, p. 551.",
     "page": 551,
     "anchor": "ch37-systemic",
     "questionIds": [
@@ -5758,8 +5758,8 @@
   {
     "id": "ch37-erections-after-bereavement",
     "chapter": "37",
-    "front": "What term describes loss of previously normal erections after the death of a spouse?",
-    "back": "Widower’s syndrome. Ask about grief and performance anxiety when the man considers a new relationship, and assess other causes as the history suggests. Hazzard 8e, p. 550.",
+    "front": "What term describes failure to achieve an erection following the death of a spouse?",
+    "back": "Widower's syndrome—a psychogenic presentation frequently compounded by self-reinforcing performance anxiety when considering a new relationship. Explore grief, mood, and performance concerns before assuming vascular disease or hypogonadism. Hazzard 8e, p. 550.",
     "page": 550,
     "anchor": "ch37-bereavement",
     "questionIds": [
@@ -5770,8 +5770,8 @@
   {
     "id": "ch37-sildenafil-and-nitrates",
     "chapter": "37",
-    "front": "Why is sildenafil contraindicated in a man who uses nitrates?",
-    "back": "Nitrates increase cyclic GMP and sildenafil slows its breakdown. Their combined vasodilation can cause severe hypotension. Sexual stimulation is still needed for sildenafil to facilitate an erection. Hazzard 8e, p. 552.",
+    "front": "Why are oral phosphodiesterase-5 (PDE-5) inhibitors contraindicated with nitrates, and what other drug class shares this contraindication?",
+    "back": "Nitrates increase cyclic guanosine monophosphate (cGMP) production while PDE-5 inhibitors block its breakdown, risking severe hypotension. All PDE-5 inhibitors also require sexual stimulation and (per current FDA labels) are contraindicated with soluble guanylate cyclase stimulators such as riociguat. Hazzard 8e, p. 552; FDA Viagra label.",
     "page": 552,
     "anchor": "ch37-nitrates",
     "questionIds": [
@@ -5782,8 +5782,8 @@
   {
     "id": "ch37-multiple-sclerosis",
     "chapter": "37",
-    "front": "Erectile dysfunction returns during multiple sclerosis relapses and improves in remission. Which pathway explains this course?",
-    "back": "Fluctuating neurologic impairment can disrupt the neural signals for erection. Its timing points to multiple sclerosis as a contributor. Hazzard 8e, p. 551.",
+    "front": "How can erectile dysfunction present and evolve in men who develop multiple sclerosis?",
+    "back": "About half of men who develop multiple sclerosis present initially with erectile dysfunction, which may be present during an exacerbation, resolve during remission, and recur at the next relapse due to fluctuating neurologic pathway disruption. Hazzard 8e, pp. 550–551.",
     "page": 551,
     "anchor": "ch37-neurologic",
     "questionIds": [
@@ -5794,8 +5794,8 @@
   {
     "id": "ch37-sertraline-chronology",
     "chapter": "37",
-    "front": "A widower develops erectile difficulty after starting sertraline. What belongs in the medication assessment?",
-    "back": "Review when sertraline and other drugs were started or changed. SSRIs, beta blockers and diuretics can all contribute, alongside depression, grief and diabetes. Hazzard 8e, p. 551.",
+    "front": "A widower with hypertension and diabetes develops erectile dysfunction after starting sertraline. What principle guides medication review?",
+    "back": "Drug-induced sexual dysfunction is largely a medication class effect that often unmasks mild preexisting erectile dysfunction. Review antidepressants—particularly selective serotonin reuptake inhibitors (SSRIs), venlafaxine, and tricyclics—alongside beta blockers, diuretics, antiandrogens, and chronic opioids before starting direct ED therapy. Hazzard 8e, p. 551.",
     "page": 551,
     "anchor": "ch37-drugs",
     "questionIds": [
@@ -5806,8 +5806,8 @@
   {
     "id": "ch37-androgen-deprivation",
     "chapter": "37",
-    "front": "Why can androgen deprivation for advanced prostate cancer diminish libido?",
-    "back": "Therapeutic suppression of testosterone deprives the tumor of androgen stimulation. A fall into the castration range also reduces sexual desire and can impair erections. Hazzard 8e, p. 552.",
+    "front": "Why does androgen deprivation therapy (ADT) for prostate cancer cause loss of libido?",
+    "back": "ADT suppresses serum testosterone into the severely low castration range (and lowers its active metabolite estradiol), directly reducing libido, sexual activity, and erectile function. Hazzard 8e, pp. 550, 552.",
     "page": 552,
     "anchor": "ch37-androgen",
     "questionIds": [
@@ -5818,8 +5818,8 @@
   {
     "id": "ch37-local-alprostadil",
     "chapter": "37",
-    "front": "Cardiac assessment permits sexual activity, but nitrates are still necessary. Which local drug can help with erections?",
-    "back": "Alprostadil, a prostaglandin E1 analogue given by intracavernosal injection or intraurethral administration. Oral PDE5 inhibitors all share the nitrate interaction. Hazzard 8e, p. 552.",
+    "front": "A cardiac-cleared man with erectile dysfunction still requires nitrates. Which locally administered drug avoids the PDE-5 inhibitor–nitrate interaction?",
+    "back": "Alprostadil (prostaglandin E1), which acts via cyclic adenosine monophosphate rather than PDE-5 inhibition. Intracavernous alprostadil injection (65%–90% efficacy) remains available (MUSE urethral suppositories were discontinued in June 2024); vacuum erection devices are another non-nitrate-interacting option. Hazzard 8e, p. 552 (Table 37-3); ASHP 2024.",
     "page": 552,
     "anchor": "ch37-local",
     "questionIds": [
@@ -5830,8 +5830,8 @@
   {
     "id": "ch37-confirm-hypogonadism",
     "chapter": "37",
-    "front": "A man has low libido and one low testosterone measurement. What would support the diagnosis of hypogonadism?",
-    "back": "Compatible symptoms or signs and repeatedly low morning serum testosterone on two separate occasions. Prefer fasting samples and investigate the reason for a persistent deficiency. Hazzard 8e, p. 552.",
+    "front": "What is required to diagnose male hypogonadism in an older man with low libido and one low testosterone level?",
+    "back": "Compatible clinical manifestations (symptoms and signs of testosterone deficiency) PLUS consistently low morning (preferably fasting) serum testosterone concentrations on at least two separate occasions. Testosterone does not improve sexual function in eugonadal men. Hazzard 8e, pp. 552–553.",
     "page": 552,
     "anchor": "ch37-diagnosis",
     "questionIds": [
@@ -5842,8 +5842,8 @@
   {
     "id": "ch37-sleep-and-low-testosterone",
     "chapter": "37",
-    "front": "A man with obesity, poor sleep, snoring and a single low testosterone value requests replacement. What should happen first?",
-    "back": "Confirm deficiency with another morning measurement, arrange assessment for sleep apnea and support weight reduction. Defer testosterone in untreated severe obstructive sleep apnea. Hazzard 8e, pp. 552, 647, 1534.",
+    "front": "An obese man with poor sleep, loud snoring, and a single low total testosterone level (8.5 nmol/L) requests testosterone therapy. What should happen first?",
+    "back": "Confirm persistent deficiency with repeat morning fasting total and free testosterone (obesity lowers sex hormone–binding globulin), evaluate for obstructive sleep apnea, and promote weight loss for reversible functional suppression. Defer testosterone in untreated severe obstructive sleep apnea. Hazzard 8e, pp. 552, 647, 1534; Endocrine Society 2018.",
     "page": 552,
     "anchor": "ch37-diagnosis",
     "questionIds": [
@@ -19423,7 +19423,7 @@
     "id": "ch37-study-1",
     "chapter": "37",
     "front": "Which changes in the male sexual response cycle with age may be somewhat affected by testosterone levels?",
-    "back": "Four changes in Table 37-1: decreased penile rigidity, less well-defined sense of impending orgasm, shortening of the ejaculatory event and orgasmic phase, and increased occurrence of resolution without ejaculation (p549, Table 37-1).",
+    "back": "Four changes listed in Table 37-1: decreased penile rigidity, less well-defined sense of impending orgasm, shortening of the ejaculatory event and orgasmic phase, and increased occurrence of resolution without ejaculation (p549).",
     "questionIds": [],
     "recallKeys": [
       "37s:1"
@@ -19449,7 +19449,7 @@
     "id": "ch37-study-3",
     "chapter": "37",
     "front": "What systemic evaluations are recommended in a man under age 70 presenting with newly diagnosed erectile dysfunction?",
-    "back": "Screen and treat for occult cardiovascular disease (erectile dysfunction is a sentinel symptom, especially below age 70) and evaluate for possible diabetes mellitus, the most common single disease causing erectile dysfunction (p550, Figure 37-2).",
+    "back": "Screen and treat for occult cardiovascular disease (erectile dysfunction is a sentinel symptom, especially below age 70) and evaluate for possible diabetes mellitus, the most common single disease causing erectile dysfunction (p550).",
     "questionIds": [],
     "recallKeys": [
       "37s:3"
@@ -19461,7 +19461,7 @@
   {
     "id": "ch37-study-4",
     "chapter": "37",
-    "front": "How do end-stage renal disease and hypoxemic COPD differ in response to systemic therapy for erectile dysfunction?",
+    "front": "How do end-stage renal disease and hypoxemic chronic obstructive pulmonary disease (COPD) differ in response to systemic therapy for erectile dysfunction?",
     "back": "In renal failure, neither hemodialysis nor testosterone replacement has been shown to improve erectile dysfunction. In hypoxemic COPD, low arterial oxygen tension (PaO2) reduces cavernosal nitric oxide, and oxygen therapy may improve erectile function in some men (p551).",
     "questionIds": [],
     "recallKeys": [
@@ -19474,8 +19474,8 @@
   {
     "id": "ch37-study-5",
     "chapter": "37",
-    "front": "Which oral PDE-5 inhibitors must be taken on an empty stomach, which cause a “blue haze,” and what is the maximum constriction-ring time for a vacuum erection device?",
-    "back": "Sildenafil and vardenafil must be taken on an empty stomach (high-fat meals or alcohol delay absorption) and can cross-react with phosphodiesterase-6 (PDE-6) to cause a “blue haze”; all PDE-5 inhibitors are contraindicated with nitrates. A vacuum device constriction ring should not be left on for more than 30 minutes (p552).",
+    "front": "Which oral phosphodiesterase-5 (PDE-5) inhibitors does Hazzard direct on an empty stomach, which cause a \"blue haze,\" and what is the maximum constriction-ring time for a vacuum erection device?",
+    "back": "Sildenafil and vardenafil (high-fat meals or alcohol delay absorption, though current FDA labels allow dosing with or without food) cross-react with phosphodiesterase-6 (PDE-6) to cause a \"blue haze\"; all PDE-5 inhibitors are strictly contraindicated with nitrates and guanylate cyclase stimulators. A vacuum erection device constriction ring must not stay on for more than 30 minutes (p552).",
     "questionIds": [],
     "recallKeys": [
       "37s:5"
@@ -19488,7 +19488,7 @@
     "id": "ch37-study-6",
     "chapter": "37",
     "front": "What is required to diagnose male hypogonadism before prescribing testosterone, and how does testosterone affect sexual function in eugonadal versus hypogonadal men?",
-    "back": "Diagnosis requires symptoms and signs of testosterone deficiency plus consistently low morning (preferably fasting) serum testosterone on at least two occasions. Testosterone improves libido, sexual activity, and erectile function in hypogonadal men (though less than PDE-5 inhibitors for erectile dysfunction), but does not improve sexual function in eugonadal men (p552–553).",
+    "back": "Diagnosis requires symptoms and signs of testosterone deficiency plus consistently low morning (preferably fasting) serum testosterone concentrations on at least two occasions. Testosterone improves libido, sexual activity, and erectile function in hypogonadal men in Hazzard's Testosterone Trials (though less than PDE-5 inhibitors, and TRAVERSE showed gains in sexual activity and desire without erectile improvement), and does not improve sexual function in eugonadal men (p552–553).",
     "questionIds": [],
     "recallKeys": [
       "37s:6"
@@ -20320,7 +20320,7 @@
     "id": "ch40-study-1",
     "chapter": "40",
     "front": "What is the central geroscience hypothesis?",
-    "back": "Shared mechanisms of biological aging contribute to susceptibility to multiple diseases; modifying them might extend healthy life (p593–595).",
+    "back": "Fundamental biological mechanisms of aging drive susceptibility to multiple chronic diseases and geriatric syndromes; modifying these shared pathways could delay or prevent multiple conditions simultaneously and extend healthy life (p593–p595).",
     "questionIds": [],
     "recallKeys": [
       "40s:1"
@@ -20333,7 +20333,7 @@
     "id": "ch40-study-2",
     "chapter": "40",
     "front": "How do healthspan and lifespan differ as endpoints?",
-    "back": "Healthspan concerns the duration of health and function. Lifespan measures survival and can include years lived with disability (p594, p599–600).",
+    "back": "Healthspan is the duration of healthy, active life before functional limitation and dependence, whereas lifespan measures total survival duration (typically median lifespan) and can include years lived with disability (p594, p599–p600).",
     "questionIds": [],
     "recallKeys": [
       "40s:2"
@@ -20346,7 +20346,7 @@
     "id": "ch40-study-3",
     "chapter": "40",
     "front": "Why might one intervention influence several geriatric syndromes?",
-    "back": "The syndromes share upstream biological and functional risk factors, although each also has other causes (p595–597).",
+    "back": "Geriatric syndromes (such as falls, incontinence, delirium, and functional decline) share upstream biological hallmarks and shared functional predisposing risk factors (slow chair stands, weak arms, sensory loss, and anxiety/depression), even though each syndrome also has distinct precipitants (p595–p597).",
     "questionIds": [],
     "recallKeys": [
       "40s:3"
@@ -20359,7 +20359,7 @@
     "id": "ch40-study-4",
     "chapter": "40",
     "front": "Which processes are included among the interacting hallmarks?",
-    "back": "All eight hallmarks or pillars interact: macromolecular damage, altered metabolism, proteostasis, inflammation, stress adaptation, epigenetics, cellular senescence, and stem cells and regeneration (p593–594).",
+    "back": "Hazzard lists eight interacting hallmarks or pillars: macromolecular damage, altered metabolism, proteostasis, inflammation, stress adaptation, epigenetics, cellular senescence, and stem cells and regeneration—later expanded to 12 canonical hallmarks in 2023 by adding disabled macroautophagy, chronic inflammation, and dysbiosis (p593–p594).",
     "questionIds": [],
     "recallKeys": [
       "40s:4"
@@ -20372,7 +20372,7 @@
     "id": "ch40-study-5",
     "chapter": "40",
     "front": "What did the mouse rapamycin studies establish in their model?",
-    "back": "Rapamycin inhibition of mTOR (mammalian target of rapamycin) could extend both survival and healthspan in the experiments discussed (p597–598).",
+    "back": "Low-dose rapamycin inhibition of mechanistic target of rapamycin (mTOR) extended both lifespan and healthspan in mouse models, including in genetically heterogeneous NIA Interventions Testing Program mice (p597–p598).",
     "questionIds": [],
     "recallKeys": [
       "40s:5"
@@ -20385,7 +20385,7 @@
     "id": "ch40-study-6",
     "chapter": "40",
     "front": "What did early human studies of a rapamycin analogue measure?",
-    "back": "Immune responses, including vaccine response, and reported infections in community-dwelling older adults (p599).",
+    "back": "Early phase 2a trials in community-dwelling older adults measured influenza vaccine antibody responses, general antiviral immune responses, and reported infection rates—not human lifespan (and a subsequent phase 3 RTB101 trial did not meet its primary symptomatic respiratory illness endpoint) (p599).",
     "questionIds": [],
     "recallKeys": [
       "40s:6"
@@ -20398,7 +20398,7 @@
     "id": "ch40-study-7",
     "chapter": "40",
     "front": "In which population was the early dasatinib–quercetin pilot conducted?",
-    "back": "People with idiopathic pulmonary fibrosis in an open-label pilot. Its results do not establish a general anti-aging treatment (p599).",
+    "back": "An open-label pilot study of intermittent dasatinib plus quercetin was conducted in patients with idiopathic pulmonary fibrosis (a fatal senescence-driven lung disease) to assess safety and feasibility; it does not establish routine anti-aging therapy (p599).",
     "questionIds": [],
     "recallKeys": [
       "40s:7"
@@ -20411,7 +20411,7 @@
     "id": "ch40-study-8",
     "chapter": "40",
     "front": "What was the dietary intervention studied in CALERIE?",
-    "back": "It targeted 25% calorie restriction in nonobese adults and evaluated risk measures and aging biomarkers (p599).",
+    "back": "CALERIE was a 2-year randomized trial targeting 25% calorie restriction (achieving approximately 12% in practice) in nonobese adults aged 21–51 years, evaluating cardiometabolic risk measures and composite aging biomarkers rather than older adults' survival (p599, p602).",
     "questionIds": [],
     "recallKeys": [
       "40s:8"
@@ -20424,7 +20424,7 @@
     "id": "ch40-study-9",
     "chapter": "40",
     "front": "Which trial design suits recovery after myocardial infarction or surgery?",
-    "back": "A resilience trial, which examines recovery from a defined acute stressor (p599–600).",
+    "back": "A resilience trial, which evaluates rebound toward baseline function and short-term high-impact outcomes (such as 30-day survival or postoperative length of stay) after a defined acute physiological stressor (p599–p600).",
     "questionIds": [],
     "recallKeys": [
       "40s:9"
@@ -20437,7 +20437,7 @@
     "id": "ch40-study-10",
     "chapter": "40",
     "front": "Which design suits a goal of postponing several chronic conditions?",
-    "back": "A healthspan trial tracking gradual accumulation of disease or disability and meaningful functional outcomes (p599–600).",
+    "back": "A healthspan trial, which tracks gradual accumulation of diverse chronic disease families, disability-free survival, and meaningful functional outcomes such as gait speed, cognition, and activities of daily living (p599–p600).",
     "questionIds": [],
     "recallKeys": [
       "40s:10"
@@ -20450,7 +20450,7 @@
     "id": "ch40-study-11",
     "chapter": "40",
     "front": "Why pay attention to life expectancy and baseline impairment at enrollment?",
-    "back": "They affect the opportunity to experience benefit within follow-up and the relevance of endpoints to that participant (p600–601).",
+    "back": "Enrolling people with profound impairment and very limited life expectancy risks futility or harm, whereas enrolling only ultra-healthy adults without age-related conditions minimizes incident disease or disability events needed to detect treatment benefit (p600–p601).",
     "questionIds": [],
     "recallKeys": [
       "40s:11"
@@ -20463,7 +20463,7 @@
     "id": "ch40-study-12",
     "chapter": "40",
     "front": "What is a useful role for biomarkers in a geroscience trial?",
-    "back": "They can test biological responses alongside clinical outcomes; their relation to meaningful benefit requires validation (p600–602).",
+    "back": "Biomarkers change over shorter intervals to screen candidate interventions and demonstrate biological target engagement as secondary or tertiary outcomes alongside clinical endpoints, though proving surrogacy requires mediation evidence within a proven effective clinical trial (p600–p602).",
     "questionIds": [],
     "recallKeys": [
       "40s:12"
@@ -20476,7 +20476,7 @@
     "id": "ch40-study-13",
     "chapter": "40",
     "front": "Why is leukocyte telomere length limited as a clinical measure of aging?",
-    "back": "It shows substantial variability despite associations with age and some age-related conditions (p602).",
+    "back": "Although telomere erosion limits in vitro division (the Hayflick limit) and shows modest population-level disease associations, peripheral white blood cell telomere length displays substantial inter-individual and longitudinal variability that limits individual clinical interpretation (p602).",
     "questionIds": [],
     "recallKeys": [
       "40s:13"
@@ -20489,7 +20489,7 @@
     "id": "ch40-study-14",
     "chapter": "40",
     "front": "What does a methylation clock estimate?",
-    "back": "An aging-related pattern from changes in DNA methylation. Its movement with an intervention requires interpretation against outcomes (p602).",
+    "back": "A DNA methylation (epigenetic) clock uses chronologic patterns of DNA methylation calibrated to chronologic age, aging phenotypes, or biomarkers to estimate biological age and aging-related risk; intervention-induced shifts still require validation against clinical outcomes (p602).",
     "questionIds": [],
     "recallKeys": [
       "40s:14"
@@ -20502,7 +20502,7 @@
     "id": "ch40-study-15",
     "chapter": "40",
     "front": "Why might modifying an age-associated pathway have unexpected effects?",
-    "back": "An observed change may be adaptive or downstream of another process, and aging mechanisms interact (p602–603).",
+    "back": "Because hallmarks interact across systems and some age-related bodily changes may be adaptive or represent consequences rather than causes of aging, attempting to reverse them without controlled human trial evidence can cause net harm in vulnerable older adults (p602–p603).",
     "questionIds": [],
     "recallKeys": [
       "40s:15"
