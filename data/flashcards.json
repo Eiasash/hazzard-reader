@@ -8111,8 +8111,8 @@
     "chapter": "45",
     "page": 668,
     "anchor": "exam-p668-mcq-4c5e3d0b0dc72c3a12baa7a7",
-    "front": "An older nursing-home resident’s systolic pressure falls from 142 to 118 mm Hg 90 minutes after lunch. What normally compensates for the shift of blood to the gut?",
-    "back": "An increase in sympathetic tone, heart rate and vascular resistance helps maintain pressure as splanchnic pooling reduces venous return. The 24 mm Hg fall within two hours meets the definition of postprandial hypotension. Hazzard 8e, p. 668.",
+    "front": "An older nursing-home resident’s systolic blood pressure falls from 142 to 118 mm Hg 90 minutes after lunch. What physiologic failure explains this drop?",
+    "back": "Blood pools in the splanchnic circulation after a meal, reducing venous return to the heart, and older adults fail to sufficiently increase sympathetic tone, heart rate, and peripheral vascular resistance (vasodilatory insulin and gut peptides such as neurotensin and vasoactive intestinal peptide may add to the fall). The 24 mm Hg drop within 2 hours satisfies postprandial hypotension (≥20 mm Hg). Hazzard 8e, p. 668; Harrison 22e, pp. 159, 3547.",
     "questionIds": [
       "mcq-66fec28ab46cb543ad7d9cf3",
       "mcq-4c5e3d0b0dc72c3a12baa7a7",
@@ -8124,8 +8124,8 @@
     "chapter": "45",
     "page": 666,
     "anchor": "exam-p666-mcq-6391efa1061274125cfe4d1b",
-    "front": "What happens to the pressure response on standing when baroreflex sensitivity declines with age?",
-    "back": "The heart rate and peripheral resistance may rise too little to maintain pressure. Even a volume-depleted older adult may show little compensatory tachycardia. Hazzard 8e, pp. 666, 668.",
+    "front": "How does normal aging alter the baroreflex and the sympathetic response to standing?",
+    "back": "Baroreflex sensitivity declines and beta-adrenergic receptor signal transduction is impaired. Although resting (basal) sympathetic outflow and norepinephrine rise with age, the functional heart-rate and vasoconstrictor responses to standing are diminished — so even a hypovolemic older adult may show little compensatory tachycardia. Hazzard 8e, pp. 666, 668, 1221; Harrison 22e, p. 156.",
     "questionIds": [
       "mcq-6391efa1061274125cfe4d1b",
       "mcq-f404b0f4a45051b113317c28"
@@ -8136,8 +8136,8 @@
     "chapter": "45",
     "page": 675,
     "anchor": "exam-p675-mcq-10be7c951b2f4755be8289f0",
-    "front": "An older woman with AF becomes dizzy on rising and falls. Pressure changes from 135/90 seated to 110/80 standing. What comes first to prevent recurrence?",
-    "back": "Review the regular medicines and adjust plausible contributors to orthostatic hypotension. Reassess standing pressure and symptoms. AF alone does not demonstrate a rhythm cause for this postural event. Hazzard 8e, p. 675.",
+    "front": "An older woman with atrial fibrillation becomes dizzy on rising and falls; blood pressure drops from 135/90 mm Hg seated to 110/80 mm Hg standing. What is the first priority to prevent recurrence?",
+    "back": "Review regular medications and withdraw, substitute, or reduce culprit drugs causing orthostatic hypotension (especially alpha-1 blockers, vasodilators, diuretics, beta-blockers, and tricyclic antidepressants), then reassess standing blood pressure. Atrial fibrillation with a controlled pulse does not prove a rhythm cause for a documented postural drop. Hazzard 8e, pp. 668, 675; AGS Beers 2023; STOPP v2 (K3).",
     "questionIds": [
       "mcq-10be7c951b2f4755be8289f0",
       "mcq-ca8e6cb037726478fcb4f3f8",
@@ -8152,8 +8152,8 @@
     "chapter": "45",
     "page": 675,
     "anchor": "exam-p675-mcq-b83da14732e3306ed9970cce",
-    "front": "Only the diastolic pressure falls substantially, from 80 to 65 mm Hg. Does that satisfy the orthostatic pressure criterion, and which bedtime measure did the exam list?",
-    "back": "Yes. A diastolic fall of at least 10 mm Hg suffices. The exam gives 30–45° head-up sleeping. Steep whole-bed tilt can be unsafe or impractical for frail patients. Hazzard 8e, pp. 667, 675. AHA 2024, Figure 4.",
+    "front": "On standing, only diastolic blood pressure falls substantially (130/80 to 125/65 mm Hg). Does that satisfy orthostatic hypotension, and what is the caution with head-up sleeping?",
+    "back": "Yes — a diastolic fall of ≥10 mm Hg (or systolic ≥20 mm Hg within 3 minutes) defines classical orthostatic hypotension. Hazzard p. 675 lists sleeping 30–45° head-up (Harrison 22e p. 3547: up to 30°), but the 2024 AHA statement warns steep whole-bed tilt (≥12°) can be impractical and unsafe for frail older adults transferring at night. Hazzard 8e, pp. 667, 675; Harrison 22e, p. 3547; AHA 2024.",
     "questionIds": [
       "mcq-b83da14732e3306ed9970cce",
       "mcq-e90ba9f3a5ff4e26159342cb"
@@ -8164,8 +8164,8 @@
     "chapter": "45",
     "page": 669,
     "anchor": "ch45-convulsive-faint",
-    "front": "Which favors a generalized tonic-clonic seizure over syncope: aching muscles after the event, visual dimming beforehand, or several seconds of jerking?",
-    "back": "Postevent muscle soreness favors seizure, especially with prolonged confusion. Dimming vision, brief movements and rapid orientation favor a faint. Harrison 21e, pp. 3315–3316, Table 425-7. Related Hazzard 8e, p. 669.",
+    "front": "Which favors a generalized tonic-clonic seizure over syncope: postevent muscle soreness, premonitory visual dimming, or brief jerking under 10 seconds?",
+    "back": "Postevent muscle soreness (often in seizure vs sometimes in syncope), alongside motor movements lasting 30–60 seconds (vs ≤15 seconds, typically 1–10 seconds, in syncope) and disorientation lasting many minutes to hours (vs <5 minutes in syncope). Visual dimming and rapid recovery favor syncope. Harrison 22e, pp. 3418–3419, Table 436-7; Hazzard 8e, pp. 669–670.",
     "questionIds": [
       "mcq-7e29198920ca95a14795d359"
     ],
@@ -8176,8 +8176,8 @@
     "chapter": "45",
     "page": 673,
     "anchor": "ch45-bleeding-risk",
-    "front": "After fainting in a shower, a patient has low pressure, tachycardia, anemia and BUN 42 with creatinine 0.9. Which bedside examination addresses a dangerous cause?",
-    "back": "Examine for melena or visible rectal blood while stabilizing circulation. NSAID use and urea elevated out of proportion to creatinine support possible upper GI bleeding. A negative examination cannot rule it out. Related Hazzard 8e, pp. 667–668, 673.",
+    "front": "After fainting in a shower while taking ibuprofen, a patient has hypotension, tachycardia, hemoglobin 10.2 g/dL, BUN 42 mg/dL, and creatinine 0.9 mg/dL. Which bedside exam addresses a dangerous cause?",
+    "back": "Digital rectal examination for melena (blood in the GI tract ≥14 hours) or visible rectal blood while stabilizing circulation. NSAID use plus BUN elevated disproportionately to creatinine strongly points to upper GI bleeding; early hemoglobin lags behind whole-blood loss, and a normal rectal exam does not exclude bleeding. Hazzard 8e, pp. 667–668, 673; Harrison 22e, pp. 316–319.",
     "questionIds": [
       "mcq-34ff8f5428c6552af1c3341b"
     ],
@@ -8188,8 +8188,8 @@
     "chapter": "45",
     "page": 673,
     "anchor": "ch45-risk-ecg",
-    "front": "An unconscious patient taking amiodarone, escitalopram, levofloxacin and rivaroxaban has a twisting polymorphic VT (ventricular tachycardia). Which drug is the exception?",
-    "back": "Rivaroxaban, a factor Xa inhibitor. The other three drugs can prolong QT. The strip shows torsades morphology and the chapter identifies ventricular arrhythmia and prolonged QT as high-risk findings. Related Hazzard 8e, p. 673.",
+    "front": "An unconscious patient taking amiodarone, escitalopram, levofloxacin, and rivaroxaban has twisting polymorphic ventricular tachycardia (torsades de pointes). Which drug is the exception?",
+    "back": "Rivaroxaban (a factor Xa inhibitor) does not prolong the QT interval. Amiodarone, escitalopram, and levofloxacin can all prolong QT; prolonged QT and ventricular arrhythmias are high-risk ECG findings warranting hospital admission. Hazzard 8e, pp. 667, 673; Harrison 22e, p. 160.",
     "questionIds": [
       "mcq-1dfbf73e2dc873a06712d01b"
     ],
@@ -8200,8 +8200,8 @@
     "chapter": "45",
     "page": 670,
     "anchor": "ch45-vertigo-pattern",
-    "front": "A patient reports dizziness for a year. Which feature of each spell favors BPPV (benign paroxysmal positional vertigo) over Ménière disease or vestibular schwannoma?",
-    "back": "A brief attack triggered by rolling over or looking up favors BPPV. Fluctuating auditory symptoms with spontaneous attacks suggest Ménière disease. Progressive asymmetric hearing loss suggests schwannoma. Related Hazzard 8e, pp. 670, 673–674.",
+    "front": "How do BPPV, Ménière disease, acoustic neuroma, and recurrent vestibulopathy differ in timing and hearing loss?",
+    "back": "BPPV: abrupt brief spells (<1 min) triggered by head-position changes, no hearing loss. Ménière disease: discrete attacks (20 min–12 h definite, Bárány 2015; book >120 min–2 d) WITH fluctuating low-frequency hearing loss and ear fullness. Acoustic neuroma: gradual unilateral high-frequency hearing loss and imbalance, usually NO true vertigo. Recurrent vestibulopathy: Ménière-like vertigo duration WITHOUT hearing loss or neurologic signs. Hazzard 8e, pp. 670, 673–674; Harrison 22e, pp. 162–164; Bárány 2015.",
     "questionIds": [
       "mcq-96ca17572f1dc65de0f78ebe"
     ],
@@ -8212,8 +8212,8 @@
     "chapter": "45",
     "page": 669,
     "anchor": "ch45-sinus-massage",
-    "front": "What distinguishes carotid sinus syndrome from a hypersensitive response in an older person without spontaneous symptoms?",
-    "back": "The abnormal response to monitored carotid sinus stimulation reproduces the usual symptoms. A pause or pressure fall alone can occur without a clinical syndrome. Screen for contraindications before testing. Hazzard 8e, pp. 669, 672.",
+    "front": "What distinguishes carotid sinus syndrome (CSS) from carotid sinus hypersensitivity (CSH), and when is massage contraindicated?",
+    "back": "CSH is asystole ≥3 seconds (cardioinhibitory) and/or systolic BP fall ≥50 mm Hg (vasodepressor; p. 669 prints >50, p. 1195 and 2024/2026 consortium ≥50) during monitored massage; CSS requires reproduction of spontaneous syncope or presyncope. CAD, hypertension, and β-blockers raise susceptibility. Avoid massage with carotid bruits/occlusion, heart block, or TIA/stroke/MI within the prior 3 months. Hazzard 8e, pp. 669, 672, 1195; European CSM Consortium 2024/2026.",
     "questionIds": [
       "mcq-7df5e60ef29f2d2f8e77c991",
       "mcq-5effd18cca3db6887a6503c9"
@@ -8224,8 +8224,8 @@
     "chapter": "45",
     "page": 675,
     "anchor": "ch45-reflex-pacing",
-    "front": "Which component of carotid sinus syndrome can a dual-chamber pacemaker treat?",
-    "back": "A documented cardioinhibitory pause in a selected patient with severe recurrent unpredictable syncope. Pacing maintains rate and AV coordination but cannot directly reverse peripheral vasodilation. Hazzard 8e, p. 675.",
+    "front": "Which component of carotid sinus syndrome does dual-chamber (AV sequential) pacing treat, and what is its efficacy?",
+    "back": "Symptomatic cardioinhibitory pauses (≥3 s) in selected patients (>40 years with severe recurrent unpredictable syncope per ESC 2021), abolishing syncope in 85% to 90%. Pacing preserves heart rate and AV synchrony but does not directly reverse a coexisting vasodepressor drop. Hazzard 8e, p. 675; ESC 2021 Pacing Guideline §5.4.",
     "questionIds": [
       "mcq-eb9c7b03d9cd3c915d84c4fa"
     ]
@@ -8235,8 +8235,8 @@
     "chapter": "45",
     "page": 676,
     "anchor": "ch45-epley",
-    "front": "What do the Dix–Hallpike test and the Epley maneuver each accomplish for posterior-canal BPPV (benign paroxysmal positional vertigo)?",
-    "back": "Dix–Hallpike provokes brief torsional upbeating nystagmus and vertigo. Epley moves canaliths from the posterior canal into the utricle to resolve that abnormal stimulus. Hazzard 8e, pp. 673–674, 676, Figures 45-1 and 45-2.",
+    "front": "What do the Dix–Hallpike test and the Epley maneuver accomplish in posterior-canal BPPV, and are post-Epley head restrictions needed?",
+    "back": "Dix–Hallpike provokes brief torsional-upbeating nystagmus (latency 1–5 s, duration 10–20 s, fatigable). Epley uses gravity to move free-floating otoconia from the posterior semicircular canal back into the utricle. Current AAO-HNSF 2017 guidance strongly recommends AGAINST postprocedural postural restrictions or cervical collars (contradicting Hazzard p. 676) and against routine vestibular suppressants. Hazzard 8e, pp. 673–674, 676; Harrison 22e, pp. 163–164; AAO-HNSF 2017.",
     "questionIds": [
       "mcq-0843216d1d80b289ce4c2fe0"
     ]
@@ -8246,8 +8246,8 @@
     "chapter": "45",
     "page": 675,
     "anchor": "ch45-prolonged-suppression",
-    "front": "Why can a regular vestibular suppressant prolong symptoms and increase falls in an older adult with chronic dizziness?",
-    "back": "Suppression can interfere with adaptation, while sedation or anticholinergic effects impair balance. Review the drug and consider supervised vestibular rehabilitation for an appropriate patient. Hazzard 8e, pp. 675–676.",
+    "front": "Why should scheduled vestibular suppressants (e.g., meclizine, benzodiazepines) be stopped in older adults with chronic dizziness?",
+    "back": "Prolonged use impedes central and peripheral vestibular adaptation (paradoxically prolonging dizziness) while anticholinergic and sedative effects cause falls and delirium (AGS Beers 2023 avoid). Stop culprit drugs and start supervised vestibular rehabilitation, which typically improves symptoms in 6 to 8 weeks. Hazzard 8e, pp. 675–676; Harrison 22e, p. 165; AGS Beers 2023.",
     "questionIds": [
       "mcq-0711696008f91800aabf06e8",
       "mcq-ef164ba9f42c11b66a3b814f"
@@ -10090,7 +10090,7 @@
     "id": "ch45-study-recall-7",
     "chapter": "45",
     "front": "How long should carotid sinus massage be performed, and when does the maximal heart-rate fall occur?",
-    "back": "5 to 10 seconds (massage is done sequentially on each side); the maximal fall in heart rate usually occurs within 5 seconds of the onset of massage (p669).",
+    "back": "5 to 10 seconds (massage is done sequentially on each side under continuous heart-rate and blood-pressure monitoring); the maximal fall in heart rate usually occurs within 5 seconds of the onset of massage (p669).",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-7"
@@ -10103,7 +10103,7 @@
     "id": "ch45-study-recall-12",
     "chapter": "45",
     "front": "What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?",
-    "back": "Only 1% to 2% diagnostic yield in unselected populations; a Holter is useful when symptoms are frequent. An implantable loop recorder can capture an infrequent recurrent episode when arrhythmia remains a concern after the initial assessment (p671–672).",
+    "back": "Only 1% to 2% diagnostic yield in unselected populations; a 24-hour Holter is useful when symptoms occur daily or almost daily. An implantable loop recorder is recommended early to capture infrequent recurrent unexplained syncope when arrhythmia remains a concern (p671–672).",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-12"
