@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v550",
+      "date": "2026-12-08",
+      "changes": [
+        "Constipation: US study symptom rates removed; Thyroid: USPSTF Grade I shown as insufficient evidence"
+      ]
+    },
+    {
       "version": "v549",
       "date": "2026-12-08",
       "changes": [
