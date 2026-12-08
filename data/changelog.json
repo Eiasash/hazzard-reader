@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v529",
+      "date": "2026-12-08",
+      "changes": [
+        "Fixes from the second full audit: safer doses and warnings in the Ham’s notes, Study, Quick revision and explanations, corrected facts and links, accessibility and layout fixes"
+      ]
+    },
+    {
       "version": "v527",
       "date": "2026-12-08",
       "changes": [
