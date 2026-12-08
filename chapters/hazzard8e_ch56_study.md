@@ -353,7 +353,7 @@ They <strong>stimulate neurogenesis, stimulate synaptic plasticity, and increase
 
 </details>
 
-<details class="study-self-check" data-check-key="56s:15"><summary>How do CSF Aβ42, the Aβ42/Aβ40 ratio, total tau, and phospho-tau differ in Alzheimer disease evaluation?</summary>
+<details class="study-self-check" data-check-key="56s:16"><summary>How do CSF Aβ42, the Aβ42/Aβ40 ratio, total tau, and phospho-tau differ in Alzheimer disease evaluation?</summary>
 
 Decreased CSF <strong>Aβ42</strong> correlates with plaque load but also occurs in frontotemporal and Lewy body dementia; the <strong>CSF Aβ42/Aβ40 ratio</strong> resolves this nonspecificity with <strong>85% to 90%</strong> sensitivity and specificity and higher amyloid PET concordance. CSF <strong>total tau</strong> reflects general neurodegeneration severity across diseases, whereas <strong>CSF phospho-tau</strong> is quite specific for Alzheimer disease. Interpret all biomarkers alongside clinical cognition and daily function (p849–850). Current practice: ultrasensitive plasma p-Tau217/181/231 and Aβ42/Aβ40 assays now approach CSF accuracy and aid amyloid assessment in symptomatic older adults evaluated in specialized care settings—not asymptomatic screening or stand-alone diagnosis (Harrison 22e, p3477).
 

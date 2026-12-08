@@ -254,7 +254,7 @@ In a systematic review of 14 studies of heart failure with reduced ejection frac
 
 </details>
 
-<details class="study-self-check" data-check-key="25s:11"><summary>What are the four domains of everyday treatment burden in multimorbidity, and why is burden itself a clinical harm?</summary>
+<details class="study-self-check" data-check-key="25s:16"><summary>What are the four domains of everyday treatment burden in multimorbidity, and why is burden itself a clinical harm?</summary>
 
 <strong>Self-management tasks</strong> (diet, exercise, monitoring blood pressure, hemoglobin A1c, weight, and edema), <strong>medication management</strong> (supply, dosing complexity, adverse effects, perceived effectiveness), <strong>health care appointments</strong> (clinician, emergency, and hospital visits; laboratory and imaging tests), and <strong>procedures</strong> (time, discomfort, anxiety, complications, recovery). High burden is linked to poor medication adherence and morbidity; when complexity exceeds cognitive or functional capacity, it drives stress, fatigue, inability to complete care tasks, and worse health outcomes (p355).
 
