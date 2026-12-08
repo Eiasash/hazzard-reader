@@ -13518,10 +13518,7 @@
             "questionId": "mcq-db33e5272b5446975d8f55e1"
           }
         ],
-        "revisionGroup": "Staging and debridement",
-        "revisionRepeats": [
-          "1.1"
-        ]
+        "revisionGroup": "Staging and debridement"
       },
       {
         "title": "Cleansing, dressings, infection, osteomyelitis, and palliative care",
@@ -16726,10 +16723,7 @@
             "questionId": "mcq-93ed9b58f5e9451decd9ae85"
           }
         ],
-        "revisionGroup": "Functional evaluation and candidacy",
-        "revisionRepeats": [
-          "1.1"
-        ]
+        "revisionGroup": "Functional evaluation and candidacy"
       },
       {
         "title": "Barthel Index and Functional Independence Measure (FIM) — not from Hazzard",
@@ -17040,11 +17034,7 @@
           "number": 52,
           "questionId": "mcq-7c8fa25ec27c548ea01bc678"
         },
-        "revisionGroup": "Hip fracture and replacement",
-        "revisionRepeats": [
-          "1.1",
-          "1.3"
-        ]
+        "revisionGroup": "Hip fracture and replacement"
       },
       {
         "title": "Israeli Ministry of Health (MoH) Geriatric Rehabilitation Criteria (Circular 4/2009) — not from Hazzard",
@@ -20734,7 +20724,6 @@
         ],
         "revisionGroup": "Choosing treatment",
         "revisionRepeats": [
-          "1.3",
           "2.3"
         ]
       },
@@ -20768,12 +20757,7 @@
           "number": 74,
           "questionId": "mcq-50ec9e1a09b76ec99af22266"
         },
-        "revisionGroup": "Drug cautions and stopping",
-        "revisionRepeats": [
-          "1.1",
-          "1.2",
-          "1.3"
-        ]
+        "revisionGroup": "Drug cautions and stopping"
       },
       {
         "title": "ECT, psychotherapy, collaborative care, and suicide safety",
