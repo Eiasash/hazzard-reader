@@ -152,7 +152,7 @@
       "kind": "study",
       "description": "Identify the tissue injury and relieve the load first. Stage, perfusion, exudate and infection then determine the next wound-care decision.",
       "markUnits": "data/mark-units/46s.json",
-      "drillCount": 1,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/46s.json"
     },
     {
