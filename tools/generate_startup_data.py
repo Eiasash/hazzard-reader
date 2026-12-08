@@ -165,7 +165,7 @@ def generate(out, paths):
         search_text = _normalize_search(" ".join([drug["name"], drug.get("class", ""), *dedup_aliases, *expanded_class]))
         lookup.append({**({"previousId": drug["previousId"]} if "previousId" in drug else {}), "detailFile": part, "bankOnly": drug.get("bankOnly", False), "id": drug["id"], "name": drug["name"], "class": drug.get("class", ""),
                        "kind": drug["kind"], "aliases": dedup_aliases, "search": search_text,
-                       "passages": len(drug["passages"]), "questions": len(drug["questions"])})
+                       "bookPages": len({(p["chapter"], p["page"]) for p in drug["passages"] if p["kind"] == "chapter" and p.get("page")}), "passages": len(drug["passages"]), "questions": len(drug["questions"])})
     for name, entries in buckets.items():
         path = out / name
         path.parent.mkdir(parents=True, exist_ok=True)

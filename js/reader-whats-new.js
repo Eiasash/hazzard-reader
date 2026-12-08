@@ -47,7 +47,9 @@
         section.className = 'release-entry';
         heading.textContent = release.version + (release.date ? ' · ' + release.date.split('-').reverse().join('.') : '');
         section.append(heading, ul);
-        for (const change of release.changes) { const li = document.createElement('li'); li.textContent = change; ul.append(li); }
+        for (const change of release.changes) { const li = document.createElement('li'); li.textContent = change.replace(/\b(?:Official sittings|Mock builder|Study today|Start today|Daily review|Question bank|Updated questions|Last-week cram|Weak spots|Statistics|Memory aids|Full chapter|Book text)\b/gi, old => ({
+            'official sittings':'Past exams','mock builder':'Create a test','study today':'Today','start today':'Today','daily review':'Today','question bank':'Questions','updated questions':'Changed questions','last-week cram':'Key numbers','weak spots':'Weakest topics','statistics':'Progress','memory aids':'Memory hooks','full chapter':'Book','book text':'Book'
+          })[old.toLowerCase()]); ul.append(li); }
         fragment.append(section);
       }
       list.replaceChildren(fragment); releases = data.releases; renderedVersion = releases[0].version; markVisible();

@@ -83,69 +83,23 @@ window.HazzardMistakeCards = (() => {
     return data.byQuestionId.get(normId(qid)) || data.byQuestionId.get(qid) || null;
   }
 
-  function renderListInto(host, data) {
-    const cards = data.cards || [];
-    if (!cards.length) {
-      host.innerHTML = '<div class="weak-concepts-page"><h1 class="practice-sr-title">Weak concepts</h1><p class="meta">No weak-concept cards available yet.</p></div>';
-      return;
-    }
-    const groups = new Map();
-    for (const card of cards) {
-      const key = String(card.chapterTitle || card.chapter || '');
-      let group = groups.get(key);
-      if (!group) {
-        group = {
-          chapter: String(card.chapter || ''),
-          chapterTitle: String(card.chapterTitle || card.chapter || ''),
-          cards: [],
-          totalQuestions: 0
-        };
-        groups.set(key, group);
-      }
-      group.cards.push(card);
-      group.totalQuestions += (card.questions || []).length;
-    }
-    const orderedGroups = [...groups.values()].sort((a, b) =>
-      (b.totalQuestions - a.totalQuestions) ||
-      (b.cards.length - a.cards.length) ||
-      a.chapterTitle.localeCompare(b.chapterTitle)
-    );
-
-    const html = orderedGroups.map(group => {
-      const sortedCards = [...group.cards].sort((a, b) =>
-        (b.questions?.length || 0) - (a.questions?.length || 0)
-      );
-      const rows = sortedCards.map(card => {
-        const count = (card.questions || []).length;
-        const redoHref = redoHrefFor(card);
-        const dirAttr = card.lang === 'he' ? ' dir="rtl" lang="he"' : ' dir="auto"';
-        return '<li class="weak-card-row">' +
-          '<a class="weak-card-open" href="?chapter=bank&amp;concept=' + encodeURIComponent(card.id) + '">' +
-            '<span class="weak-card-title"' + dirAttr + '>' + escape(card.title) + '</span>' +
-            '<span class="weak-card-count" dir="ltr">' + escape(questionCountLabel(count)) + '</span>' +
-          '</a>' +
-          (redoHref ? '<a class="weak-card-redo" href="' + escape(redoHref) + '">Redo these questions</a>' : '') +
-        '</li>';
-      }).join('');
-      return '<section class="weak-chapter-group">' +
-        '<h2 class="weak-chapter-title" dir="auto">' + escape(chapterGroupLabel(group.chapter, group.chapterTitle)) + '</h2>' +
-        '<ul class="weak-card-list">' + rows + '</ul>' +
-      '</section>';
-    }).join('');
-
-    host.innerHTML = '<div class="weak-concepts-page"><h1 class="practice-sr-title">Weak concepts</h1>' + html + '</div>';
-  }
-
-  function renderList(host) {
-    if (!host) return Promise.resolve();
-    if (loaded) {
-      renderListInto(host, loaded);
-      return Promise.resolve();
-    }
-    host.innerHTML = '<p role="status">Loading weak concepts…</p>';
-    return load().then(data => {
-      if (host.isConnected) renderListInto(host, data);
-    });
+  async function renderList(host){
+    if(!host)return;
+    host.innerHTML='<p role="status">Loading weak concepts…</p>';
+    try{
+      const [data,catalog]=await Promise.all([load(),HazzardStudyHome.catalog()]);
+      if(!host.isConnected)return;
+      const byId=new Map(catalog.map(q=>[normId(q.id),q])),answers=HazzardMCQ.readStore().answers,review=HazzardReview.read().items;
+      const rows=data.cards.map(card=>{
+        const questions=card.questions.filter(item=>{
+          const id=normId(item.id),q=byId.get(id),answer=q&&HazzardChanged.priorAnswer(q,answers[id]);
+          return q&&!q.retired&&!HazzardMCQ.bad(id)&&!HazzardMCQ.excluded(id)&&(review[id]?.unsure||answer?.checked&&!q.accepted.includes(answer.selected));
+        });
+        return {card,count:questions.length};
+      }).filter(row=>row.count).sort((a,b)=>b.count-a.count||a.card.title.localeCompare(b.card.title));
+      const content=rows.map(({card,count})=>'<li><a class="weak-card-open" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><span dir="auto">'+escape(card.title)+'</span><small>'+count+' to revisit</small></a></li>').join('');
+      host.innerHTML='<div class="weak-concepts-page"><h1 class="practice-sr-title">Weak concepts</h1>'+(content?'<ul class="weak-card-list">'+content+'</ul>':'<p>No weak concepts yet: answer a few questions first.</p>')+'</div>';
+    }catch{if(host.isConnected)host.innerHTML='<p role="alert">Weak concepts unavailable.</p>';}
   }
 
   function renderCardInto(host, data, cardId) {

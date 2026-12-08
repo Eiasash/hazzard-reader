@@ -125,16 +125,16 @@ window.HazzardCram = (() => {
     if (aids.length) {
       if (onStudyPage && !showNumbers) {
         const body = document.createElement('div'); body.className = 'memory-aids-body';
-        const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = 'Memory aids';
+        const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = chapter==='law'?'עזרי זיכרון':'Memory hooks';
         body.append(sr, HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
         frag.append(body);
       } else {
         const box = document.createElement('details'); box.className = 'memory-aids';
         if (onStudyPage) box.id = 'memory-aids';
-        const summary = document.createElement('summary'); summary.textContent = 'Memory aids · ' + aids.length;
+        const summary = document.createElement('summary'); summary.textContent = (chapter==='law'?'עזרי זיכרון':'Memory hooks')+' · '+aids.length;
         const body = document.createElement('div'); body.className = 'memory-aids-body';
         if (onStudyPage) {
-          const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = 'Memory aids';
+          const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = chapter==='law'?'עזרי זיכרון':'Memory hooks';
           body.append(sr);
         }
         body.append(HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
@@ -151,6 +151,7 @@ window.HazzardCram = (() => {
       for (const el of roots) {
         window.HazzardStudyPage?.linkifyCitations?.(el, chapter, {allowCram: true});
         window.HazzardChapterContent?.wrapInlineCitations?.(el,{studySources:true});
+        if(el.matches('.cram-numbers')){HazzardReading.limitBold(el);HazzardReading.sourceSections(el);for(const list of [...el.querySelectorAll('ul,ol')])HazzardReading.tableFor(list,chapter==='law');}
         window.HazzardStudyPage?.decorateAbbreviations?.(el, chapter, {allowMetadata: true});
       }
     };
@@ -178,7 +179,7 @@ window.HazzardCram = (() => {
         const heading=document.createElement('h2');heading.textContent='Key numbers';
         body.prepend(heading);
       }
-      const group=body.querySelector('details.memory-aids');if(group)group.open=true;
+      const group=body.querySelector('details.memory-aids');if(group)group.open=false;
     }catch{
       body.textContent='Revision cards could not load. ';
       const retry=document.createElement('button');retry.type='button';retry.textContent='Retry';
@@ -211,13 +212,8 @@ window.HazzardCram = (() => {
       body.replaceChildren(message, retry);
     }
     const title = copy.querySelector(':scope > h1') || copy.querySelector('h1');
-    const launch=document.createElement('a');launch.className='chapter-revision-link';launch.dataset.readerMetadata='revision-link';
-    launch.href='?chapter='+encodeURIComponent(study)+'&focus=revision';launch.textContent='Quick revision';
-    // Quick revision | Full summary as one two-part switch, the same on both views (Eias, 06.12).
-    const sw=document.createElement('p');sw.className='revision-switch';sw.dataset.readerMetadata='revision-switch';
-    const here=document.createElement('span');here.setAttribute('aria-current','page');here.textContent='Full summary';
-    sw.append(launch,here);
-    if (title) title.after(sw,panel); else copy.prepend(sw,panel);
+    summary.textContent=study==='laws'?'עזרי זיכרון':'Memory hooks';
+    if(title)title.after(panel);else copy.prepend(panel);
     if (location.hash === '#chapter-cram') panel.open = true;
     return panel;
   }
@@ -234,10 +230,8 @@ window.HazzardCram = (() => {
     const left = HazzardPlan.daysLeft();
     countdown.hidden = left === null;
     if (left !== null) countdown.textContent = left === 0 ? 'Exam is today.' : 'Exam in ' + left + (left === 1 ? ' day' : ' days') + '.';
-    const tags = new Map(HazzardPlan.TAGS), errors = HazzardPlan.errors();
-    const errorList = errors.length ? '<ul class="rows cram-errors">' + errors.map(e => '<li><a href="?chapter=bank&amp;q=' + encodeURIComponent(e.id) + '">' + (e.rule ? '<span dir="auto">' + esc(e.rule) + '</span>' : '') + (tags.get(e.tag) ? '<small>' + esc(tags.get(e.tag)) + '</small>' : '') + '</a></li>').join('') + '</ul>' : '<p class="meta">Empty. After a wrong or unsure answer, tap why you missed it and write the rule.</p>';
-    body.innerHTML = '<p class="meta" role="status">Loading cram sheet…</p>';
-    const [missedRes, lawRes, numRes, aidRes, manifestRes] = await Promise.allSettled([HazzardStats.officialMissedIds(), lawCards(), keyNumbers(), HazzardMemoryAids.load(), manifest()]);
+    body.innerHTML='<p class="meta" role="status">Loading Key numbers…</p>';
+    const [lawRes,numRes,aidRes,manifestRes]=await Promise.allSettled([lawCards(),keyNumbers(),HazzardMemoryAids.load(),manifest()]);
     if (mine !== ticket) return;
     let rows = null, statusText = 'Chapter summaries could not load. Reconnect and open again.';
     if (numRes.status === 'fulfilled' && aidRes.status === 'fulfilled' && manifestRes.status === 'fulfilled') {
@@ -256,14 +250,19 @@ window.HazzardCram = (() => {
       rows = [...order].sort((a, b) => offSyllabus(a) - offSyllabus(b)).map(r => ({...r, title: r.id === 'law' ? 'Israeli law' : titles.get(r.id) || 'Chapter ' + r.id, row: numbers.get(r.id), aids: aids[r.id + 's'] || []}));
       statusText = (rows.length - 1) + ' chapters and Israeli law, ' + note;
     }
-    const missedHTML = missedRes.status === 'fulfilled'
-      ? (missedRes.value.length ? '<p><a class="primary" data-standalone-link href="?chapter=bank&amp;statsFilter=official-misses#missed">Practice ' + missedRes.value.length + ' missed official questions</a></p>' : '<p class="meta">None missed so far.</p>')
-      : '<p class="meta">The question record could not be read.</p>';
-    const cards = rows ? rows.map(r => '<details class="cram-card" data-cram-chapter="' + esc(r.id) + '"><summary><span class="cram-head"><span>' + esc(r.id === 'law' ? r.title : r.id + ' · ' + r.title) + '</span><small class="cram-rank">' + esc(rankText(r)) + '</small></span></summary><div class="cram-chapter"></div></details>').join('') : '';
-    body.innerHTML = section('Official questions you missed', missedHTML, 'missed') +
-      section('Your error log', errorList, 'errors') +
-      section('Key numbers by chapter', '<p class="meta" id="cramNumbersStatus">' + esc(statusText) + '</p><div id="cramNumbers">' + cards + '</div>', 'numbers');
-    if (!rows) return;
+    if(!rows){body.textContent=statusText;return;}
+    const weak=rows.filter(r=>HazzardStats.firstTry(r).enough).sort((a,b)=>HazzardStats.firstTry(a).percent-HazzardStats.firstTry(b).percent).slice(0,5);
+    const selected=weak.length?weak:rows.slice(0,5),topIds=new Set(selected.map(r=>r.id));
+    function card(r,featured){
+      const title=r.id==='law'?r.title:r.id+' · '+r.title,score=HazzardStats.firstTry(r);
+      const progress=score.enough?score.percent+'% right first time':(r.answered?r.answered+' answered':'');
+      return '<details class="cram-card" data-cram-chapter="'+esc(r.id)+'"><summary><span class="cram-head"><span dir="auto">'+esc(title)+'</span>'+
+        (progress?'<small class="cram-rank">'+esc(progress)+'</small>':'')+'</span><span class="cram-open-label">'+(featured?'Start':'Key numbers')+'</span></summary><div class="cram-chapter"></div></details>';
+    }
+    body.innerHTML='<p>Open a chapter to review the numbers and thresholds used in exam questions.</p>'+
+      '<div id="cramNumbers"><section class="cram-primary-list"><h2>'+(weak.length?'Your weakest topics':'High-yield chapters')+'</h2>'+selected.map(r=>card(r,true)).join('')+'</section>'+
+      '<details class="cram-all"><summary>All chapters</summary>'+rows.filter(r=>!topIds.has(r.id)).map(r=>card(r,false)).join('')+'</details></div>';
+
     function renderLawCramSlot(slot, r) {
       slot.replaceChildren();
       let renderedAny = false;
@@ -321,6 +320,7 @@ window.HazzardCram = (() => {
       for (const id of openIds) {
         const d = body.querySelector('details[data-cram-chapter="' + CSS.escape(id) + '"]');
         if (d) {
+          const all=d.closest('.cram-all');if(all)all.open=true;
           d.open = true;
           const slot = d.querySelector(':scope > .cram-chapter');
           const r = byId.get(id);

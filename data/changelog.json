@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v557",
+      "date": "2026-12-09",
+      "changes": [
+        "Read shorter summaries, create a test, and review your performance by topic. Highlights stay with their saved text when chapters change."
+      ]
+    },
+    {
       "version": "v556",
       "date": "2026-12-09",
       "changes": [

@@ -4,12 +4,6 @@ window.HazzardStudyHome = (() => {
   const element = id => document.getElementById(id);
   let generation = 0, dayTimer;
 
-  function meter(id, count, total) {
-    const bar = element(id), known = Number.isInteger(count) && total > 0;
-    element(id + 'Count').textContent = known ? count + ' / ' + total : '–';
-    bar.max = known ? total : 1; bar.value = known ? count : 0;
-  }
-
   function notebook(key, fallback) {
     const raw = localStorage.getItem(key);
     if (raw === null) return fallback;
@@ -94,7 +88,7 @@ window.HazzardStudyHome = (() => {
   async function refresh(chapters, keys) {
     const ticket = ++generation;
     const reading = readingCounts();
-    if (reading) { meter('homeRead', reading[0].read, reading[0].total); meter('homeStudied', reading[1].read, reading[1].total); }
+
     HazzardFlashcards.refreshDue();
     const [catalog, changes, aliases] = await Promise.allSettled([
       window.HazzardStudyHome.catalog(), window.HazzardHomeSummary?summary().then(x=>x.changes):HazzardChanged.load(),
@@ -110,6 +104,20 @@ window.HazzardStudyHome = (() => {
       const model = HazzardStats.model({all:catalog.value, changes:changes.value}, stores);
       const coverage=HazzardStats.officialCoverage(model);
       answered=coverage.answered;total=coverage.total;
+      const tried=model.questions.filter(q=>model.answered(q)).length;
+      const firstActivity=Object.values(stores.log.value||{}).flat().reduce((first,event)=>Number.isFinite(event[0])?Math.min(first,event[0]):first,Infinity);
+      const earliest=Object.values(stores.answers.value||{}).reduce((first,a)=>a?.at>0?Math.min(first,a.at):first,firstActivity);
+      element('desk').dataset.firstActivity=String(Number.isFinite(earliest)?earliest:0);
+      element('desk').dataset.answered=String(tried);
+      window.dispatchEvent(new Event('hazzard-home-counted'));
+      const card=element('homeCoverage');
+      card.hidden=tried<10||!answered;
+      if(!card.hidden){
+        const measure=model.measure(coverage.current);
+        const pct=measure.answered?Math.round(measure.clean*100/measure.answered):0;
+        element('homeCoverageLine').textContent=answered+' of '+total.toLocaleString('en-GB')+' exam questions · '+pct+'% right first time';
+        element('homeAnswered').max=total;element('homeAnswered').value=answered;
+      }
       // Shown only when Eias has entered an exam date.
       if(left!==null&&left!==undefined){
         const untouched=coverage.subspecialty.total-coverage.subspecialty.answered;
@@ -119,20 +127,9 @@ window.HazzardStudyHome = (() => {
         pace.hidden=false;
       }
     }
-    meter('homeAnswered', answered, total);
-    headline(ticket);
+    if(answered===null)element('homeCoverage').hidden=true;
     element('homeRetry').hidden = stores.review.ok && stores.log.ok && answered != null && !!reading;
     watchDay(today, chapters, keys);
-  }
-
-  // The ring beside the three bars: subspecialty first-try accuracy, by the Statistics page's own rule (10 answers).
-  async function headline(ticket){
-    const host=element('homeFirstTry');
-    let h=null;try{h=await HazzardStats.headline();}catch{h=null;}
-    if(ticket!==generation||!host)return;
-    const enough=!!h?.accuracy.enough;
-    host.textContent=enough?h.accuracy.percent+'%':'\u2013';
-    element('homeArc').setAttribute('stroke-dasharray',(enough?h.accuracy.percent:0)+' 100');
   }
 
   return {refresh, catalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};

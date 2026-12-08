@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v556', RELEASED = '09.12.2026';
+  const VERSION = 'v557', RELEASED = '09.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -129,7 +129,7 @@
         setButtonUnavailable(download,retry ? '' : why);
         download.hidden=download.disabled;
         const status=document.getElementById('settingsOfflineStatus');
-        if(status){status.hidden=!download.disabled&&!prepareError&&!fallbackNotice;status.textContent=prepareError?(complete?'Existing copy available offline. ':'')+prepareError:(!rebuilding&&complete?'Available offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':fallbackNotice?FALLBACK_NOTICE+(downloading?' ('+progress+'%)':''):downloading?progressText:slowNet&&!starting?'Paused on slow/data-saver connection':'Preparing offline copy');}
+        if(status){status.hidden=!download.disabled&&!prepareError&&!fallbackNotice;status.textContent=prepareError?(complete?'Existing copy available offline. ':'')+prepareError:(!rebuilding&&complete?'Works offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':fallbackNotice?FALLBACK_NOTICE+(downloading?' ('+progress+'%)':''):downloading?progressText:slowNet&&!starting?'Paused on slow/data-saver connection':'Preparing offline copy');}
       }
       const again=document.getElementById('redownloadOffline');
       if(again){
@@ -137,10 +137,8 @@
           waiting()||registration?.installing?'Finish the reader update first.':starting||preparing?'The offline download is in progress.':'';
         setButtonUnavailable(again,reason);
       }
-      const storage = window.HazzardStorage?.status;
-      const protection = storage?.error ? 'check backup' : storage?.persisted === true ? 'saved on device' : storage?.persisted === false ? 'browser may clear' : '';
       const summary = document.getElementById('appearanceSummary');
-      summary.textContent = (downloading ? progressText : VERSION + ' · ' + (complete ? 'Offline ready' : 'Offline incomplete')) + (protection ? ' · ' + protection : '');
+      summary.textContent='Storage details';
       summary.title = summary.textContent + ' — tap for details';
       // Home already observes this element; keep one status source for both views.
       if (legacy.textContent !== text) legacy.textContent = text;

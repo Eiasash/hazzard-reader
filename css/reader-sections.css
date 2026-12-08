@@ -19,7 +19,7 @@
   flex: none;
   color: var(--accent);
   font-variant-numeric: tabular-nums;
-  font-weight: 700;
+  font-weight: 600;
 }
 .section-count-legend {
   margin-block: 2px 5px;
@@ -35,7 +35,7 @@
   background: transparent;
   border: 0;
   padding: 5px 0;
-  font:500 var(--type-control)/1.3 var(--ui);
+  font:400 var(--type-control)/1.3 var(--ui);
 }
 .section-picker-list .reader-section-link:focus-visible { outline-offset: -2px; }
 [data-pane="contents"] .section-nested { padding-inline-start: 14px; }
@@ -121,7 +121,7 @@
   padding: 6px 0;
   border-bottom: 1px solid var(--rule);
   color: var(--ink);
-  font: 500 var(--type-label)/1.3 var(--ui);
+  font: 400 var(--type-label)/1.3 var(--ui);
   text-decoration: none;
 }
 .sections-recent-link bdi { min-width: 0; overflow-wrap: anywhere; }
@@ -141,7 +141,7 @@
   border: 0;
   background: transparent;
   color: var(--accent);
-  font: 650 var(--type-control)/1.3 var(--ui);
+  font: 600 var(--type-control)/1.3 var(--ui);
   padding: 8px 0;
 }
 #copy .front-practice-note {
@@ -194,7 +194,7 @@
   }
   #readerSectionOutline h2 {
     margin: 0;
-    font:650 var(--type-subhead)/1.35 var(--reading);
+    font:600 var(--type-subhead)/1.35 var(--reading);
   }
   #readerSectionOutline ul {
     min-height: 0;
@@ -212,7 +212,7 @@
     background: transparent;
     border: 0;
     color: var(--ink);
-    font:550 var(--type-label)/1.4 var(--ui);
+    font:600 var(--type-label)/1.4 var(--ui);
   }
   #readerSectionOutline .section-nested button { padding-inline-start: 12px; font-weight: 400; }
   #readerSectionOutline .reader-section-link { flex-wrap:wrap; column-gap:8px; row-gap:2px; }

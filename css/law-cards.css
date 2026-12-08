@@ -1,19 +1,19 @@
 .law-cards{text-align:start;margin:0 0 20px;border:1px solid var(--rule);border-radius:8px;font:400 var(--type-label)/1.5 var(--ui);overflow-wrap:anywhere}
-.law-cards>summary{min-height:48px;box-sizing:border-box;padding:12px;font-weight:700;cursor:pointer}
+.law-cards>summary{min-height:48px;box-sizing:border-box;padding:12px;font-weight:600;cursor:pointer}
 .law-cards-body{padding:0 12px 12px}
 .law-card{padding:14px 0;border-top:1px solid var(--rule)}
-.reading-copy .law-card h2,.reading-copy .law-card h3,.reading-copy .law-cards-body>h2{font:700 var(--type-control)/1.4 var(--ui);margin:0 0 8px}
+.reading-copy .law-card h2,.reading-copy .law-card h3,.reading-copy .law-cards-body>h2{font:600 var(--type-control)/1.4 var(--ui);margin:0 0 8px}
 .reading-copy .law-card ul{margin:0 0 10px;padding-inline-start:20px}
 .reading-copy .law-card li{margin:0 0 6px}
 .reading-copy .law-card-source{font:400 var(--type-small)/1.5 var(--ui);margin:8px 0;unicode-bidi:plaintext}
 .law-card .exam-evidence{margin:0;gap:6px;display:flex}
 .law-card .exam-evidence a{min-height:44px}
 .law-cards button{min-height:44px}
-.law-card>summary{min-height:48px;padding:10px 0;box-sizing:border-box;cursor:pointer;font-weight:700;font-size:var(--type-control);line-height:1.5}
+.law-card>summary{min-height:48px;padding:10px 0;box-sizing:border-box;cursor:pointer;font-weight:600;font-size:var(--type-control);line-height:1.5}
 .law-card[dir=rtl]{text-align:right}
 .law-card li{unicode-bidi:plaintext}
 .law-card .exam-evidence{flex-wrap:wrap}
-.law-card-gap{border-inline-start:3px solid currentColor;padding-inline-start:10px;font-weight:700}
+.law-card-gap{border-inline-start:3px solid currentColor;padding-inline-start:10px;font-weight:600}
 .law-question-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .law-question-links a{min-height:44px;box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
 
@@ -24,6 +24,6 @@
 .law-sources p[dir="rtl"],.law-card-source[dir="rtl"] { direction:rtl; text-align:right; }
 /* Block link (not inline-flex) so the list bullet sits on the first line of a wrapped title. */
 #copy .law-source-index li a[href] { display:block;width:fit-content;max-width:100%;box-sizing:border-box;min-height:44px;padding-block:.45em;padding-block:max(0px,calc((44px - 1lh) / 2)); }
-.law-source-index > .law-source-edition { margin:.8em 0 .1em; font:640 var(--type-control)/1.3 var(--ui); }
+.law-source-index > .law-source-edition { margin:.8em 0 .1em; font:600 var(--type-control)/1.3 var(--ui); }
 .law-source-index > .law-source-list { margin-block:0 .4em; }
 .law-sources > .law-source-questions-line { margin-top:-.1em; color:var(--muted); font:400 var(--type-small)/1.5 var(--ui); }

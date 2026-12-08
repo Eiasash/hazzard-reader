@@ -63,8 +63,9 @@ manifest['examYieldOrder'] = exam_yield_order
 paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/reader-markdown.js', 'js/mcq.js', 'js/mistake-cards.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/index.json', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
 from generate_law_layout import generate as generate_law_layout
 paths.add(generate_law_layout())
-paths.add('css/reader-accessibility.css')
-paths.update({'fonts/source-sans-3-latin-400-normal.woff2','fonts/source-sans-3-latin-400-italic.woff2','fonts/source-sans-3-latin-700-normal.woff2','fonts/source-sans-3-latin-700-italic.woff2'})
+paths.update({'css/reader-accessibility.css', 'css/reader-theme.css', 'css/reader-design.css', 'css/reading-layout.css', 'js/reading-layout.js'})
+paths.add('css/reader-fonts.css')
+paths.update(p.relative_to(ROOT).as_posix() for p in (ROOT/'fonts').iterdir() if p.is_file() and (p.suffix=='.woff2' or p.name.endswith('-OFL.txt')))
 paths.update({'app.webmanifest','icons/hazzard-192.png','icons/hazzard-512.png','data/highlight-aliases.json'})
 # The picture guide (tools/build_guide.py): a static page and its screenshots.
 paths.add('guide.html')
