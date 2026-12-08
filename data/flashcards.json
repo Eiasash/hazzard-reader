@@ -4064,7 +4064,7 @@
     "id": "ch74-exercise-ecg",
     "chapter": "74",
     "front": "An independent 82-year-old has predictable pressure on climbing stairs and a normal resting ECG. What can the first functional test tell you?",
-    "back": "Exercise ECG can reproduce symptoms, measure workload and blood-pressure response, and identify inducible ST changes when exercise is adequate. Hazzard 8e, p. 1137.\nCurrent practice (not the book): For suspected chronic coronary syndrome, ESC recommends selecting coronary CT angiography or functional imaging according to the clinical likelihood and patient factors. Exercise ECG can assess exercise tolerance, symptoms and blood-pressure response, including when imaging is unavailable. ESC, 2024.",
+    "back": "Exercise ECG reproduces symptoms, measures workload and blood-pressure response, and detects inducible ST depression when exercise is adequate. Hazzard 8e, p. 1137.\nCurrent practice (not the book): ESC (2024) and AHA/ACC (2021, 2023) guidelines favor functional stress imaging or coronary CT angiography over exercise ECG alone when available, noting dense coronary calcification often limits CT angiography in older adults; 10-year PROMISE follow-up (2025) showed similar all-cause mortality (14.3% vs 14.5%) between initial CTA and stress testing.",
     "page": 1137,
     "anchor": "exam-p1137-mcq-fa33b286f3d03d33e2242529",
     "questionIds": [
@@ -4075,7 +4075,7 @@
     "id": "ch74-unable-to-exercise",
     "chapter": "74",
     "front": "Severe knee disease prevents a diagnostic workload. How can one still assess inducible coronary ischemia?",
-    "back": "Use pharmacologic stress with an appropriate imaging modality, such as dipyridamole perfusion imaging. A resting anatomic image answers a different question. Hazzard 8e, p. 1138.",
+    "back": "Use pharmacologic stress (dobutamine, adenosine, or dipyridamole) with cardiac imaging (nuclear perfusion or stress echocardiography). A resting anatomic image answers a different question. Hazzard 8e, p. 1138.",
     "page": 1138,
     "anchor": "exam-p1138-mcq-fa33b286f3d03d33e2242529",
     "questionIds": [
@@ -4086,8 +4086,8 @@
   {
     "id": "ch74-prior-revascularization",
     "chapter": "74",
-    "front": "A patient with a previous coronary stent now has exertional symptoms and can exercise. Which branch of Figure 74-5 applies?",
-    "back": "Use exercise stress imaging, with echocardiography or myocardial perfusion imaging. Revascularization history changes the test selection, while new symptoms establish the reason to test. Hazzard 8e, p. 1139.",
+    "front": "A patient with a previous coronary stent now has exertional symptoms and can exercise. Which noninvasive test applies?",
+    "back": "Exercise stress imaging—stress echocardiography or nuclear myocardial perfusion imaging—to localize inducible ischemia. Avoid routine repeat stress testing without symptom change within 2 years of PCI or 5 years of CABG. Hazzard 8e, pp. 1138–1139.",
     "page": 1139,
     "anchor": "exam-p1139-mcq-a4e3d6ba430e0534aff9d3e6",
     "questionIds": [
@@ -4097,8 +4097,8 @@
   {
     "id": "ch74-clopidogrel-nstemi",
     "chapter": "74",
-    "front": "Which addition to aspirin after NSTEMI (non-ST–segment elevation MI) reduced cardiovascular death, MI or stroke, and why does it help?",
-    "back": "Clopidogrel blocks platelet P2Y12 signaling, complementing aspirin. In CURE the relative reduction in the composite outcome was about 20%. Hazzard 8e, p. 1140.",
+    "front": "Which addition to aspirin after non-ST-segment elevation myocardial infarction (NSTEMI) reduced cardiovascular death, MI, or stroke, and by how much?",
+    "back": "Clopidogrel inhibits platelet ADP P2Y12 signaling, complementing aspirin. In CURE, adding clopidogrel gave a 20% relative risk reduction in CV death, MI, or stroke with similar benefit in older patients (~1% absolute rise in major bleeding). Hazzard 8e, p. 1140.",
     "page": 1140,
     "anchor": "exam-p1140-mcq-50a8d3094541c315ba9859cf",
     "questionIds": [
@@ -4108,8 +4108,8 @@
   {
     "id": "ch74-age-and-bleeding",
     "chapter": "74",
-    "front": "Which P2Y12 inhibitor carries the warning about serious bleeding at age 75 or older?",
-    "back": "Prasugrel. Generally avoid it from age 75. Selected patients with diabetes or prior MI may warrant consideration. Prior stroke or TIA is a contraindication at any age. Ticagrelor does not carry this particular age-related warning. Hazzard 8e, p. 1140.\nCurrent practice (not the book): In POPular AGE, among patients aged ≥70 with NSTE-ACS, clopidogrel caused less bleeding than ticagrelor or prasugrel and met the trial’s noninferiority criterion for net clinical benefit. The comparison was predominantly with ticagrelor. Gimbel et al., 2020.",
+    "front": "Which P2Y12 inhibitor carries the FDA boxed warning for serious bleeding at age 75 or older, and what are its exact thresholds?",
+    "back": "Prasugrel: contraindicated in prior stroke or TIA; generally not recommended at age ≥75 (fatal bleeding 1.0% vs 0.1% with clopidogrel; consider 5 mg/day only in high-risk diabetes or prior MI); added bleeding risk at body weight <60 kg (Hazzard p. 1140 misprints 'low BMI'). Ticagrelor has no age cutoff. Hazzard 8e, p. 1140; Harrison 22e, p. 2110.\nCurrent practice (not the book): In POPular AGE (Lancet 2020; ≥70 y NSTE-ACS), clopidogrel caused less bleeding than ticagrelor or prasugrel (18% vs 24%, HR 0.71) with noninferior net clinical benefit. In 2025 ACC/AHA ACS guidelines, ticagrelor monotherapy after ≥1 month post-PCI or high-bleeding-risk DAPT de-escalation lowers bleeding.",
     "page": 1140,
     "anchor": "ch74-prasugrel",
     "questionIds": [
@@ -4120,8 +4120,8 @@
   {
     "id": "ch74-pci-drugs",
     "chapter": "74",
-    "front": "For an 85-year-old undergoing PCI (percutaneous coronary intervention) during acute MI, what roles must the antithrombotic regimen cover?",
-    "back": "Aspirin and a P2Y12 inhibitor limit platelet aggregation, and a parenteral anticoagulant limits clot propagation. Examples include heparin with ticagrelor or enoxaparin with clopidogrel, each with aspirin. Hazzard 8e, p. 1140.",
+    "front": "For an 85-year-old undergoing percutaneous coronary intervention (PCI) during acute MI, what roles must the antithrombotic regimen cover?",
+    "back": "Aspirin plus a P2Y12 inhibitor (ticagrelor or clopidogrel) inhibit platelet aggregation, and ONE parenteral anticoagulant (unfractionated heparin, renally dosed enoxaparin [1 mg/kg SC once daily if CrCl <30 mL/min], or bivalirudin) limits fibrin clot propagation. Never pair two anticoagulants without a P2Y12 inhibitor or use fondaparinux alone at PCI. Hazzard 8e, pp. 1140, 1147; Harrison 22e, p. 2110.\nCurrent practice (not the book): 2025 ACC/AHA ACS assigns Class 1 to transradial access, complete revascularization in multivessel ACS, and intracoronary imaging (IVUS/OCT) in left main or complex PCI.",
     "page": 1140,
     "anchor": "exam-p1140-mcq-92fb4b43790e0815a2591e91",
     "questionIds": [
@@ -4131,8 +4131,8 @@
   {
     "id": "ch74-discharge-ramipril",
     "chapter": "74",
-    "front": "After NSTEMI (non-ST–segment elevation MI) and stenting, EF (ejection fraction) is 45%, pulse 58 and BP 116/80. With DAPT (dual antiplatelet therapy) and a statin already prescribed, which addition addresses ventricular dysfunction without further rate slowing?",
-    "back": "Ramipril, with blood pressure, potassium and creatinine follow-up. The low resting rate argues against adding a beta blocker immediately. Related Hazzard 8e, p. 1143.",
+    "front": "After NSTEMI and stenting, LVEF is 45%, pulse 58 beats/min, and BP 116/80 mm Hg. With DAPT and a statin prescribed, which drug addresses ventricular dysfunction without slowing heart rate?",
+    "back": "Ramipril (an ACE inhibitor), with orthostatic blood pressure, potassium, and creatinine monitoring. A resting pulse below 60 beats/min and age-related conduction calcification argue against starting a beta-blocker immediately. Related Hazzard 8e, pp. 1140–1141, 1143, 1147.\nCurrent practice (not the book): A 2025 individual-patient meta-analysis (Rossello et al., Lancet 2025; LVEF 40%–49% without HF) showed beta-blockers reduced death, reinfarction, or HF (HR 0.75) — weigh a beta-blocker when HR and BP permit (whereas REDUCE-AMI 2024 showed no benefit at LVEF ≥50%).",
     "page": 1143,
     "anchor": "ch74-postmi-ace",
     "questionIds": [
@@ -7974,8 +7974,8 @@
     "chapter": "100",
     "page": 1605,
     "anchor": "exam-p1605-mcq-6a914458cacf7c8f2fe7390b",
-    "front": "Sudden visual decline and jaw claudication suggest GCA (giant cell arteritis), but the first temporal artery biopsy is negative. What now?",
-    "back": "Treat threatened vision immediately with high-dose glucocorticoids and consider IV pulse therapy. A biopsy can miss skip lesions. Review the specimen, consider the opposite artery if cranial suspicion remains high, and use vascular imaging when further evidence is needed. Hazzard 8e, pp. 1604–1605.",
+    "front": "Sudden visual decline and jaw claudication suggest giant cell arteritis (GCA), but the first temporal artery biopsy is negative. What now?",
+    "back": "Start high-dose glucocorticoids immediately (consider IV pulse methylprednisolone 15 mg/kg, e.g., 1,000 mg/day for 3 days, for threatened vision) and refer to a specialist within 24 hours (2025 EULAR). Skip lesions make up to one-third of initial biopsies negative; review the specimen, consider contralateral biopsy if cranial suspicion remains high, or use vascular imaging (temporal/axillary ultrasound per 2023 EULAR; large-vessel angiography/FDG-PET per ACR/VF 2021). Hazzard 8e, pp. 1604–1605.",
     "questionIds": [
       "mcq-6a914458cacf7c8f2fe7390b"
     ]
@@ -7985,8 +7985,8 @@
     "chapter": "100",
     "page": 1605,
     "anchor": "exam-p1605-mcq-0aa5f686e3b59340f14db1f7",
-    "front": "When should tocilizumab be introduced in a patient with newly diagnosed GCA (giant cell arteritis)?",
-    "back": "Consider early use alongside glucocorticoids when steroid toxicity, relapse or prolonged treatment is a substantial concern. IL-6 receptor blockade helps maintain remission during tapering. Urgent glucocorticoids remain necessary when vision is threatened. Hazzard 8e, p. 1605.",
+    "front": "When should tocilizumab or upadacitinib be introduced in giant cell arteritis (GCA), and what lab monitoring caveat applies to IL-6 blockade?",
+    "back": "Start adjunctive tocilizumab (162 mg SC weekly or every 2 weeks) early alongside glucocorticoids in new-onset GCA at increased risk of steroid toxicity, relapse, or prolonged therapy, and in relapse (ACR/VF 2021 conditionally prefers GCs + tocilizumab in general; 2025 EULAR endorses IL-6 receptor inhibitors or upadacitinib 15 mg/day for selected GCA, with methotrexate as an alternative). IL-6 blockade suppresses hepatic CRP and ESR production, so neither marker can track flares or infection. Hazzard 8e, p. 1605; Harrison 22e, p. 2902; 2025 EULAR.",
     "questionIds": [
       "mcq-0aa5f686e3b59340f14db1f7"
     ]
@@ -7996,8 +7996,8 @@
     "chapter": "100",
     "page": 1605,
     "anchor": "ch100-classification",
-    "front": "Which temporal artery findings belong to the 1990 classification criteria for GCA (giant cell arteritis)?",
-    "back": "Tenderness on palpation of the artery or diminished pulse, and characteristic biopsy with mononuclear or granulomatous arteritis. Giant cells may be present. The laboratory item was ESR of at least 50 mm/hour. Clinical classification required three of five items. Hazzard 8e, p. 1605, Table 100-5.\nCurrent practice (not the book): The 2022 ACR (American College of Rheumatology)/EULAR (European League Against Rheumatism) classification criteria require age ≥50 at diagnosis. A positive temporal-artery biopsy or ultrasound halo carries five points. Classify at a total of ≥6 after vasculitis is diagnosed and mimics excluded. These are research classification criteria. ACR/EULAR, 2022.",
+    "front": "Which findings belong to the 1990 ACR classification criteria for giant cell arteritis (GCA), and what is NOT included?",
+    "back": "At least 3 of 5: age ≥50 years at onset, new localized headache, temporal artery tenderness or diminished pulsation, Westergren ESR ≥50 mm/h, and abnormal artery biopsy (predominantly mononuclear or granulomatous arteritis; giant cells in only 50%). CRP, leukopenia, and polymorphonuclear infiltrates are NOT 1990 criteria. Hazzard 8e, p. 1605.\nCurrent practice (not the book): The 2022 ACR/EULAR criteria require age ≥50 years at diagnosis and classify at ≥6 points (biopsy or ultrasound halo +5; ESR ≥50 mm/h or CRP ≥10 mg/L +3; sudden visual loss +3; seven clinical/imaging items +2 each). ACR/EULAR, 2022.",
     "questionIds": [
       "mcq-186034b9ada01a15d0310a5d"
     ],
@@ -8008,8 +8008,8 @@
     "chapter": "100",
     "page": 1601,
     "anchor": "exam-p1601-mcq-1fcd40e8291a57c865060963",
-    "front": "A patient has prolonged morning stiffness and struggles to get dressed. Which pattern favors PMR (polymyalgia rheumatica)?",
-    "back": "Bilateral shoulder-girdle aching is more common than hip-girdle pain. Movement hurts, but strength is usually preserved. Low-grade fever can accompany the syndrome. Hazzard 8e, p. 1601.",
+    "front": "A patient has prolonged morning stiffness and struggles to dress. Which pattern favors polymyalgia rheumatica (PMR), and how do 2025 EULAR recommendations guide starting treatment?",
+    "back": "Symmetric bilateral shoulder-girdle pain (75%–90%) is more common than hip-girdle pain (50%–70%); motion is pain-limited while true strength is preserved, and low-grade fever occurs in one-third. Hazzard 8e, p. 1601.\nCurrent practice (not the book): 2025 EULAR advises specialist referral for all suspected PMR, delaying glucocorticoids until confirmed in most suspected PMR (unlike GCA), induction with 15–25 mg/day prednisone-equivalent, and adjunctive IL-6 receptor inhibitors (sarilumab/tocilizumab) for selected patients (methotrexate alternative). Avoid NSAIDs as primary therapy. 2025 EULAR.",
     "questionIds": [
       "mcq-1fcd40e8291a57c865060963"
     ]
@@ -8019,8 +8019,8 @@
     "chapter": "100",
     "page": 1600,
     "anchor": "ch100-pmr-age",
-    "front": "Who typically develops PMR (polymyalgia rheumatica), and what peripheral joint involvement is compatible with it?",
-    "back": "Women are affected about twice as often as men, and roughly 90% of cases occur after 60. Mild symmetric nonerosive synovitis can involve hands, wrists and knees. Related Hazzard 8e teaching, pp. 1600–1601.",
+    "front": "Who typically develops polymyalgia rheumatica (PMR), what peripheral joint involvement fits, and how often does it overlap with giant cell arteritis (GCA)?",
+    "back": "Adults aged ≥50 years (90% >60), women twice as often as men (2:1). About one-third have mild symmetric nonerosive polyarthritis (hands, wrists, knees) and up to 8% have RS3PE-like dorsal hand pitting edema. GCA occurs in 15%–20% of PMR patients, whereas PMR occurs in 40%–60% of GCA patients (presenting in 25%). Hazzard 8e, pp. 1600–1601.",
     "questionIds": [
       "mcq-12c69c59f425d3c5e2eb601a"
     ],
@@ -8031,8 +8031,8 @@
     "chapter": "100",
     "page": 1601,
     "anchor": "ch100-pmr-labs",
-    "front": "Which finding fits PMR (polymyalgia rheumatica) in a patient with shoulder stiffness, elevated CRP, positive RF and an abnormal EMG (Electromyography Electromyogram)?",
-    "back": "A negative ANA fits, but is nonspecific. RF positivity suggests checking for elderly-onset rheumatoid arthritis. In PMR, CK (creatine kinase) is usually normal and inflammatory EMG changes are rare. Microcytosis needs a separate explanation. Related Hazzard 8e teaching, p. 1601.",
+    "front": "Which finding fits polymyalgia rheumatica (PMR) in a patient with shoulder stiffness, elevated CRP, positive RF, and an abnormal electromyogram (EMG)?",
+    "back": "A negative antinuclear antibody (ANA) fits PMR, though it is nonspecific. Positive rheumatoid factor (RF) or anti-CCP points toward late-onset rheumatoid arthritis, normal creatine kinase (CK) is expected (inflammatory EMG changes are rare), and microcytic anemia requires a separate workup (PMR causes normocytic anemia in two-thirds). Hazzard 8e, p. 1601.",
     "questionIds": [
       "mcq-d9237aba5608ead24fbab02e"
     ],
@@ -8043,8 +8043,8 @@
     "chapter": "100",
     "page": 1592,
     "anchor": "exam-p1592-mcq-b278a02fd7eb7f2e75f74912",
-    "front": "Dorsal knuckle erythema, loss of function and CK (creatine kinase) of 1,235 occur in an older patient. What should EMG (Electromyography Electromyogram) and biopsy show?",
-    "back": "Dermatomyositis commonly yields a proximal myopathic EMG. Biopsy may show perifascicular atrophy and mononuclear cells around vessels. A history of cancer strengthens the need for a directed malignancy evaluation. Hazzard 8e, pp. 1590–1593.",
+    "front": "Dorsal knuckle erythema (Gottron papules), functional decline, and creatine kinase (CK) of 1,235 U/L occur in an older patient. What should electromyography (EMG) and muscle biopsy show?",
+    "back": "Proximal myopathic EMG (short-duration, small-amplitude, polyphasic MUAPs plus fibrillations and positive sharp waves; never biopsy a muscle just tested by EMG). Biopsy shows capillary membrane attack complex deposition, perifascicular atrophy, and perivascular/perimysial mononuclear cells—macrophages, B cells, and CD4+ plasmacytoid dendritic cells (printed as CD4+ T cells in Hazzard), not neutrophils—with MxA staining highly specific. Screen for malignancy (~15% in adult DM >40 years). Hazzard 8e, pp. 1590–1593; Harrison 22e, pp. 2910–2912.",
     "questionIds": [
       "mcq-b278a02fd7eb7f2e75f74912"
     ]
@@ -8054,8 +8054,8 @@
     "chapter": "100",
     "page": 1598,
     "anchor": "ch100-statin-risk",
-    "front": "Which concurrent drug matters when a stroke rehabilitation patient starts high-dose atorvastatin?",
-    "back": "Amiodarone can increase exposure to a statin metabolized by CYP3A4. Ask about interacting drugs and distinguish new muscle weakness or CK (creatine kinase) elevation from aches with normal CK. Symptoms can begin months after starting treatment. Related Hazzard 8e teaching, p. 1598.",
+    "front": "Which concurrent drug matters when a stroke rehabilitation patient starts high-dose atorvastatin, and how does SLCO1B1 genotype affect statin myopathy risk?",
+    "back": "Amiodarone inhibits CYP3A4 and raises atorvastatin exposure (other CYP3A4 inhibitors: cyclosporine, HIV protease inhibitors, erythromycin, clarithromycin; note Hazzard p. 1598 erroneously lists rifampin, a CYP3A4 inducer). The SLCO1B1 c.521T>C variant causes decreased hepatic statin uptake (p. 1598 misprints 'increased'), raising systemic exposure (OR 4.4–4.5 hetero, 16.9–17.4 homo). Median onset is 6 months (up to 4 years). Hazzard 8e, p. 1598; CPIC 2022.",
     "questionIds": [
       "mcq-775eea0fe2be25460871ab1d"
     ],
@@ -8066,8 +8066,8 @@
     "chapter": "100",
     "page": 1598,
     "anchor": "ch100-statin-ck",
-    "front": "A patient taking a statin has myalgia and CK (creatine kinase) 12 times the upper limit of normal. What action is indicated?",
-    "back": "Stop the statin. The chapter specifies withdrawal above ten times the upper limit. Assess the severity and follow CK and strength. Persistent abnormalities raise the possibility of anti-HMGCR-associated necrotizing myopathy. Hazzard 8e, p. 1598.",
+    "front": "A patient taking a statin has myalgia and creatine kinase (CK) 12 times the upper limit of normal. What action is indicated, and what if CK stays elevated?",
+    "back": "Discontinue the statin immediately—guidelines agree on stopping when CK exceeds 10 times the upper limit of normal—and monitor symptom and CK resolution (median 2–3 months; routine coenzyme Q10 has no proven benefit). Persistent weakness or hyperCKemia despite withdrawal signals another myopathy or anti-HMGCR immune-mediated necrotizing myopathy, which requires immunosuppression. Hazzard 8e, p. 1598; Harrison 22e, p. 3648.",
     "questionIds": [
       "mcq-13a6c8cd041ebb025c0829f4",
       "mcq-2a0e19fa9b6faf6858428b34"
@@ -8079,7 +8079,7 @@
     "page": 1598,
     "anchor": "ch100-colchicine",
     "front": "Why review the colchicine dose in an older patient with gout and reduced kidney function?",
-    "back": "Renal impairment increases neuromuscular toxicity even with daily prophylactic dosing. Tailor the dose or interval to renal function. Look for new proximal weakness and increased CK (creatine kinase). Hazzard 8e, p. 1598.",
+    "back": "Renal insufficiency is a major risk factor for colchicine neuromyotoxicity even at low daily prophylactic gout doses. Colchicine binds tubulin dimers and impairs microtubule assembly (p. 1598 misprints 'myotubules'), causing proximal weakness, elevated creatine kinase (CK), and vacuolar myopathy. Always adjust the dose for renal function. Hazzard 8e, pp. 1597–1598; Harrison 22e, p. 3648.",
     "questionIds": [
       "mcq-d545b51c475b1d54ee9006f6"
     ]
@@ -8089,8 +8089,8 @@
     "chapter": "100",
     "page": 1597,
     "anchor": "ch100-steroid",
-    "front": "A patient receiving prolonged prednisone has weak hip flexors and a normal CK (creatine kinase). What addresses the myopathy?",
-    "back": "Coordinate a steroid taper and begin reconditioning exercise. Steroid-related type II fiber atrophy commonly occurs without CK elevation or inflammatory EMG (Electromyography Electromyogram) findings. Hazzard 8e, p. 1597.",
+    "front": "A patient receiving prolonged prednisone has weak hip flexors and a normal creatine kinase (CK). What findings confirm steroid myopathy and how is it treated?",
+    "back": "Coordinate a glucocorticoid taper with the treating team and start reconditioning exercise (which reduces muscle glucocorticoid receptors). Typical findings are normal CK, noninflammatory myopathic or normal electromyography (EMG), type II (IIb) fiber atrophy, and 24-hour urine creatinuria >6% (normal <6%). Hazzard 8e, p. 1597; Harrison 22e, pp. 2916, 3648.",
     "questionIds": [
       "mcq-7a9040756ef9905402192678"
     ]
@@ -8100,8 +8100,8 @@
     "chapter": "100",
     "page": 1590,
     "anchor": "ch100-muscle-enzymes",
-    "front": "In a patient with weakness after cardiac rehabilitation, which initial blood test measures a muscle enzyme?",
-    "back": "Serum creatine kinase measures muscle enzyme release. Thyroid and electrolyte tests look for possible causes of weakness, and postural blood-pressure measurement investigates a separate contributor to falls. Hazzard 8e, pp. 1590–1591.",
+    "front": "In a patient with proximal weakness after cardiac rehabilitation on a high-dose statin, which initial blood test measures a muscle enzyme?",
+    "back": "Serum creatine kinase (CK) (primarily CK and aldolase; secondarily AST, ALT, and LDH). Despite an age-related fall in muscle CK activity, an elevated CK retains equal diagnostic accuracy in adults older than 65 years. Electrolytes, thyroid-stimulating hormone, and postural blood pressure evaluate other causes of weakness or falls but are not muscle enzymes. Hazzard 8e, pp. 1590, 1596, 1598.",
     "questionIds": [
       "mcq-ba5ea5f9914ded295291e8be"
     ]
@@ -8352,7 +8352,7 @@
     "page": 1213,
     "anchor": "exam-p1213-mcq-0248cf414c0e282383f0c986",
     "front": "A frail woman with diabetic nephropathy had a TIA and has 50% right internal carotid stenosis. What guides therapy?",
-    "back": "Confirm a recent ipsilateral retinal or hemispheric event and start maximal medical therapy (antiplatelet, statin, BP/diabetes control). Symptomatic 50%–69% stenosis requires careful risk-benefit analysis weighing frailty, renal failure, 4–5+ year expected survival, and center 30-day risk (<6%); prefer CEA over CAS if surgery is chosen (ideally within 14 days). Hazzard 8e, pp. 1212–1214; ESVS 2023.",
+    "back": "Confirm a recent carotid-territory event (ipsilateral amaurosis fugax or contralateral hemispheric TIA/stroke) and start maximal medical therapy (antiplatelet, statin, BP/diabetes control). Symptomatic 50%–69% stenosis requires careful risk-benefit analysis weighing frailty, renal failure, 4–5+ year expected survival, and center 30-day risk (<6%); prefer CEA over CAS if surgery is chosen (ideally within 14 days). Hazzard 8e, pp. 1212–1214; ESVS 2023.",
     "questionIds": [
       "mcq-0248cf414c0e282383f0c986"
     ]
@@ -9391,8 +9391,8 @@
   {
     "id": "ch102-stenosis-posture",
     "chapter": "102",
-    "front": "What posture relieves lumbar spinal stenosis pain?",
-    "back": "Flexion: sitting or bending forward, as when leaning on a shopping cart. Standing, walking and extension worsen it (Table 102-3). Hazzard 8e, p. 1632.",
+    "front": "What posture relieves lumbar spinal stenosis pain, and what posture worsens it?",
+    "back": "Lumbar flexion relieves symptoms (sitting, bending forward, leaning on a walker or shopping cart, squatting, lying supine/flexed) by enlarging canal volume; lumbar extension worsens symptoms (prolonged standing, walking, walking downhill/downstairs, prone lying). Hazzard 8e, p. 1632.",
     "page": 1632,
     "anchor": "p1632",
     "questionIds": [
@@ -9406,8 +9406,8 @@
   {
     "id": "ch102-stenosis-levels",
     "chapter": "102",
-    "front": "Which level is most often involved in lumbar spinal stenosis?",
-    "back": "L4-L5, then L3-L4 and L5-S1; acquired stenosis typically presents at 50 or older. Hazzard 8e, p. 1632.",
+    "front": "Which spinal level and nerve root are most often involved in acquired lumbar spinal stenosis?",
+    "back": "L4–L5 is most common (followed by L3–L4 and L5–S1), compressing the L5 nerve root via lateral recess stenosis. Acquired stenosis typically presents at age 50 years or older (central canal < 10 mm anteroposterior; lateral recess/foramina < 3 mm). Hazzard 8e, p. 1632; Harrison 22e, p. 120.",
     "page": 1632,
     "anchor": "p1632",
     "questionIds": [
@@ -9417,8 +9417,8 @@
   {
     "id": "ch102-neurogenic-claudication",
     "chapter": "102",
-    "front": "How does neurogenic claudication behave on a treadmill versus a bicycle?",
-    "back": "It is worse on the treadmill and relieved on the bicycle, because flexion widens the canal; vascular claudication is bad on both. Hazzard 8e, p. 1636.",
+    "front": "How does neurogenic claudication behave on a treadmill versus a stationary bicycle?",
+    "back": "Neurogenic claudication worsens on the treadmill (lumbar extension narrows the canal) and improves on the bicycle (lumbar flexion widens the canal); vascular claudication persists on both tests and eases when standing still. Hazzard 8e, p. 1636.",
     "page": 1636,
     "anchor": "p1636",
     "questionIds": [
@@ -9428,8 +9428,8 @@
   {
     "id": "ch102-insidious-back-pain",
     "chapter": "102",
-    "front": "Which causes does Table 102-5 link to insidious, progressive, nonpositional back pain?",
-    "back": "Tumor, infection, nonspinal visceral pain, degenerative disc disease and osteoarthritis. Abrupt onset points to disc herniation, muscle strain, vertebral compression fracture or mechanical low back pain. Hazzard 8e, p. 1634.",
+    "front": "Which causes of back pain present with an insidious, progressive, nonpositional course versus abrupt onset?",
+    "back": "Insidious, progressive, nonpositional: tumor, infection, nonspinal visceral pain, degenerative disc disease, and osteoarthritis (plus slowly accumulating silent vertebral compression fractures). Abrupt onset: disc herniation, muscle strain, acute vertebral compression fracture, and mechanical low back pain. Hazzard 8e, pp. 1631, 1634.",
     "page": 1634,
     "anchor": "p1634",
     "questionIds": [
@@ -9439,8 +9439,8 @@
   {
     "id": "ch102-imaging-red-flags",
     "chapter": "102",
-    "front": "Which features are imaging red flags in Table 102-7?",
-    "back": "Age over 70, recent significant trauma (or milder trauma after 50), unexplained weight loss or fever, immunosuppression, cancer history, osteoporosis or prolonged glucocorticoids, progressive or disabling focal neurologic deficits, symptoms lasting more than 6 weeks, and IV drug use. Pain of two weeks alone is not on the list. Hazzard 8e, p. 1636.",
+    "front": "What are the 9 American College of Radiology imaging red flags for systemic back pain?",
+    "back": "Age > 70 years, recent significant trauma (or milder trauma at age > 50 years), unexplained weight loss or fever, immunosuppression (such as diabetes mellitus), history of cancer, osteoporosis or prolonged glucocorticoids, progressive or disabling focal neurologic deficits, symptom duration > 6 weeks (not 2 weeks), and intravenous drug use. Hazzard 8e, p. 1636.",
     "page": 1636,
     "anchor": "p1636",
     "questionIds": [
@@ -9453,8 +9453,8 @@
   {
     "id": "ch102-vcf-pain",
     "chapter": "102",
-    "front": "What is the usual course of a vertebral compression fracture?",
-    "back": "Only 30% to 40% are symptomatic; pain typically resolves in 4 to 6 weeks, and more than 20% of patients sustain another fracture within 5 years. Hazzard 8e, p. 1631.",
+    "front": "What is the usual course and subsequent fracture risk of an osteoporotic vertebral compression fracture?",
+    "back": "Only ~30% to 40% are symptomatic (~70% silent, often mid/upper thoracic); uncomplicated pain typically resolves in 4 to 6 weeks (Harrison 22e: 6–8 weeks, up to 40% chronic pain; counseling may note months), persistent severe pain warrants re-evaluation for a new fracture or alternative cause, and > 20% sustain another fracture within 5 years. Hazzard 8e, pp. 1631, 1638.",
     "page": 1631,
     "anchor": "p1631",
     "questionIds": []
@@ -10938,8 +10938,8 @@
   {
     "id": "ch102-study-recall-3",
     "chapter": "102",
-    "front": "What historical clue helps differentiate an osteoporotic sacral (insufficiency) fracture, and how often is there a preceding fall?",
-    "back": "Persistent low back, groin, or buttock pain with marked tenderness on direct sacral pressure suggests an osteoporotic sacral insufficiency fracture; about 50% of patients had a preceding fall (p1631).",
+    "front": "What historical clue helps differentiate an osteoporotic sacral insufficiency fracture, and how often is there a preceding fall?",
+    "back": "Persistent low back, groin, or buttock pain with marked tenderness on direct sacral pressure suggests an osteoporotic sacral insufficiency fracture; approximately 50% of patients had a preceding fall, and pain usually resolves spontaneously in 4 to 6 weeks (p1631).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-3"
@@ -10952,7 +10952,7 @@
     "id": "ch102-study-recall-5",
     "chapter": "102",
     "front": "What is the most common spinal level for lumbar spinal stenosis, and which nerve root is most often affected?",
-    "back": "L4–L5 is the most common level (followed by L3–L4 and L5–S1), and lateral recess stenosis at L4–L5 most often causes an L5 radiculopathy (p1632).",
+    "back": "L4–L5 is the most common level (followed by L3–L4 and L5–S1), and lateral recess stenosis at L4–L5 most often compresses the L5 nerve root, producing an L5 radiculopathy (p1632).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-5"
@@ -10978,7 +10978,7 @@
     "id": "ch102-study-recall-9",
     "chapter": "102",
     "front": "What defines diffuse idiopathic skeletal hyperostosis (DISH) radiographically?",
-    "back": "DISH is defined by flowing calcification and ossification along the anterolateral aspect of at least 4 contiguous vertebral bodies, with relative preservation of intervertebral disc height and no apophyseal joint ankylosis (p1633).",
+    "back": "Flowing calcification and ossification along the anterolateral aspect of at least 4 contiguous vertebral bodies, relative preservation of intervertebral disc height, and absence of apophyseal joint bony ankylosis or other ankylosing spondylitis features (p1633).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-9"
@@ -10991,7 +10991,7 @@
     "id": "ch102-study-recall-10",
     "chapter": "102",
     "front": "List the passive hip range-of-motion benchmarks used to help distinguish hip from back pathology.",
-    "back": "Normal passive hip range-of-motion benchmarks are 40 degrees of abduction before the pelvis tilts, more than 100 degrees of flexion, 50 to 60 degrees of external rotation, and 20 degrees of internal rotation (p1634).",
+    "back": "Normal supine passive hip range of motion is 40° abduction (before the pelvis tilts), more than 100° flexion, 50° to 60° external rotation (heel toward midline; a later paragraph states 60°), and 20° internal rotation (heel away from midline) (p1634).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-10"
@@ -11004,7 +11004,7 @@
     "id": "ch102-study-recall-15",
     "chapter": "102",
     "front": "What is the reported complication rate range for lumbar decompressive surgery, and name 3 complication types?",
-    "back": "Reported complication rates of lumbar decompressive surgery range from 1.8% to 18% and include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).",
+    "back": "Reported complication rates range from 1.8% to 18% and include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-15"
@@ -14134,6 +14134,84 @@
     "page": 589
   },
   {
+    "id": "ch74-study-recall-1",
+    "chapter": "74",
+    "front": "What troponin pattern separates chronic myocardial injury, acute myocardial injury, and acute myocardial infarction?",
+    "back": "An elevated troponin above (>) the 99th percentile URL that is stable indicates chronic myocardial injury (LVH, structural heart disease, CKD); a rise and/or fall without acute ischemia indicates acute myocardial injury (acute HF, myocarditis); and a rise and/or fall with acute ischemia indicates acute MI (Type 1 plaque thrombosis vs Type 2 oxygen supply–demand mismatch) (p1136).",
+    "questionIds": [],
+    "recallKeys": [
+      "74s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1136",
+    "page": 1136
+  },
+  {
+    "id": "ch74-study-recall-2",
+    "chapter": "74",
+    "front": "Which baseline ECG findings or history require stress imaging instead of exercise ECG alone, and when should repeat testing be avoided?",
+    "back": "Resting ST depression, LBBB, LVH with strain, paced rhythm, or prior coronary revascularization (PCI/CABG) require stress imaging (nuclear perfusion or stress echocardiography); avoid routine repeat stress testing without symptom change within 2 years of PCI or 5 years of CABG (p1138–1139).",
+    "questionIds": [],
+    "recallKeys": [
+      "74s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1138",
+    "page": 1138
+  },
+  {
+    "id": "ch74-study-recall-3",
+    "chapter": "74",
+    "front": "How does the FDA boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?",
+    "back": "Prasugrel is contraindicated in prior stroke or TIA, generally not recommended at age ≥75 (except high-risk diabetes or prior MI, 5 mg/day), and has added bleeding risk at body weight <60 kg; ticagrelor has no age restriction. In POPular AGE (≥70 y NSTE-ACS), clopidogrel caused less bleeding than ticagrelor/prasugrel (18% vs 24%) with noninferior net clinical benefit (p1140).",
+    "questionIds": [],
+    "recallKeys": [
+      "74s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1140",
+    "page": 1140
+  },
+  {
+    "id": "ch74-study-recall-4",
+    "chapter": "74",
+    "front": "What are the 2026 ACC/AHA Dyslipidemia LDL-C goals and key older-adult updates from 2025–2026 guidelines and STAREE?",
+    "back": "2026 ACC/AHA replaces PCE with PREVENT-ASCVD, sets LDL-C goals of <55 mg/dL (<1.4 mmol/L) in very high-risk ASCVD, <70 mg/dL (<1.8 mmol/L) in other ASCVD/HeFH, and <100 mg/dL (<2.6 mmol/L) in severe primary hypercholesterolemia, recommends universal lifetime Lp(a), and weighs moderate-intensity statins at age >75 if life expectancy is ≥2.5 years (optional CAC = 0). 2025 ESC/EAS adds SCORE2-OP (up to age 89) and Class I bempedoic acid. STAREE (2026) showed atorvastatin 40 mg cut MACE (HR 0.70) without prolonging disability-free survival (p1141–1143).",
+    "questionIds": [],
+    "recallKeys": [
+      "74s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1141",
+    "page": 1141
+  },
+  {
+    "id": "ch74-study-recall-5",
+    "chapter": "74",
+    "front": "What are the major Class 1 and Class 2a updates in the 2025 ACC/AHA ACS Guideline relevant to older adults?",
+    "back": "Class 1: transradial access, complete revascularization in multivessel ACS, intracoronary imaging (IVUS/OCT) in left main or complex PCI, and early non-statin add-on if LDL-C ≥70 mg/dL; ticagrelor monotherapy after ≥1 month post-PCI cuts bleeding; Class 2a Impella CP in selected STEMI cardiogenic shock (p1145–1147).",
+    "questionIds": [],
+    "recallKeys": [
+      "74s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1145",
+    "page": 1145
+  },
+  {
+    "id": "ch74-study-recall-6",
+    "chapter": "74",
+    "front": "Why must creatinine clearance be calculated in every ACS patient aged ≥75 years, and what did GRACE show about renal decline?",
+    "back": "Low lean muscle mass makes serum creatinine misleading; calculating CrCl guides renally cleared drugs such as enoxaparin (reduce to 1 mg/kg SC once daily if CrCl <30 mL/min). In GRACE, every 10 mL/min drop in CrCl had the same in-hospital mortality impact as a 10-year increase in age (p1140, p1147).",
+    "questionIds": [],
+    "recallKeys": [
+      "74s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1140",
+    "page": 1140
+  },
+  {
     "id": "ch85-study-1",
     "chapter": "85",
     "front": "Which antihypertensive drug class in Table 85-2 promotes GERD by reducing LES pressure?",
@@ -16238,6 +16316,58 @@
     "fromRecall": true,
     "anchor": "p1109",
     "page": 1109
+  },
+  {
+    "id": "ch100-study-recall-1",
+    "chapter": "100",
+    "front": "What is the most common inflammatory myopathy after age 50, what weakness pattern characterizes it, and what is its mainstay treatment?",
+    "back": "Sporadic inclusion body myositis (s-IBM) (median diagnosis age 65, men 2–3× women): insidious, often asymmetric finger/wrist flexor, quadriceps, and tibialis anterior weakness with normal-to-mildly elevated CK (≤12× normal); refractory to standard immunosuppression—treat with prescribed strength training, bracing/splinting, and dysphagia care (p1595–1596).",
+    "questionIds": [],
+    "recallKeys": [
+      "100s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1595",
+    "page": 1595
+  },
+  {
+    "id": "ch100-study-recall-2",
+    "chapter": "100",
+    "front": "At what CK threshold must a statin be discontinued, how does the SLCO1B1 C-allele increase myopathy risk, and what if CK stays elevated after stopping?",
+    "back": "Stop the statin when CK exceeds 10 times the upper limit of normal; the SLCO1B1 c.521T>C variant causes decreased hepatic statin uptake (p. 1598 misprints \"increased\"), raising systemic exposure; persistent weakness or hyperCKemia after stopping warrants evaluation for another myopathy or anti-HMGCR immune-mediated necrotizing myopathy (p1598).",
+    "questionIds": [],
+    "recallKeys": [
+      "100s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1598",
+    "page": 1598
+  },
+  {
+    "id": "ch100-study-recall-3",
+    "chapter": "100",
+    "front": "How do you distinguish corticosteroid myopathy from active inflammatory myositis relapse, and how is colchicine myopathy prevented?",
+    "back": "Steroid myopathy shows normal CK, noninflammatory EMG, type II (IIb) fiber atrophy, and 24-hour urine creatinuria >6%—treat with a steroid taper and reconditioning exercise (p1597). Colchicine disrupts microtubules (p. 1598 misprints \"myotubules\") and causes vacuolar myopathy in renal insufficiency even at low prophylactic gout doses—always adjust dose for renal function (p1598).",
+    "questionIds": [],
+    "recallKeys": [
+      "100s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1597",
+    "page": 1597
+  },
+  {
+    "id": "ch100-study-recall-4",
+    "chapter": "100",
+    "front": "How do the 2025 EULAR recommendations differentiate starting glucocorticoids and adjunctive therapy in suspected PMR versus GCA?",
+    "back": "Refer all suspected PMR/GCA to a specialist—and suspected GCA within 24 hours. Start glucocorticoids immediately for strong suspicion of GCA (40–60 mg/day; IV pulse for threatened vision) without waiting for confirmation, whereas in most suspected PMR glucocorticoids can be delayed until confirmed (induction 15–25 mg/day). Add IL-6 receptor inhibitors (tocilizumab/sarilumab) for selected PMR or GCA, or upadacitinib for GCA (methotrexate alternative) (p1601–1605).",
+    "questionIds": [],
+    "recallKeys": [
+      "100s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1601",
+    "page": 1601
   },
   {
     "id": "ch86-study-1",
