@@ -151,11 +151,7 @@ Rigid single-disease metrics can also actively harm multimorbid older adults and
 
 **Risk adjustment** is the statistical process that accounts for enrollees' underlying health status and expected spending when setting quality and spending benchmarks (p274). **Quality thresholds and risk adjustment solve distinct problems:** quality thresholds guard against withholding beneficial services (stinting), whereas **risk adjustment counters the incentive to "cherry-pick" healthier patients and avoid sicker, higher-cost patients** (p265, p274–275).
 
-**Hierarchical Condition Categories (HCC)** illustrate how risk adjustment weights documented chronic conditions so higher weights generate higher risk-adjusted benchmarks or payments (<a href="?chapter=19#book-table-19-5">Table 19-5</a>, p275). Documented clinical specificity substantially alters weights:
-
-- **Diabetes without complication** carries **0.12**, rising to **0.37** for **diabetes with acute complications** or **diabetes with chronic complications** (p275).
-- **Vascular disease** carries **0.30**, rising to **0.41** for **vascular disease with complications** and **1.0** for **atherosclerosis of the extremities with ulceration or gangrene** (the highest weight listed) (p275).
-- Other illustrative weights include **0.67** for aspiration and specified bacterial pneumonias, **0.48** for dialysis, **0.37** for congestive heart failure or morbid obesity, **0.35** for chronic obstructive pulmonary disease, **0.33** for cardiorespiratory failure and shock or major depressive, bipolar, and paranoid disorders, **0.22** for chronic kidney disease stage 4 or 5, and **0.2** for pneumococcal pneumonia, empyema, or lung abscess (p275).
+Risk-adjustment algorithms typically account for age, sex, and documented chronic conditions and complications, assigning greater weight to more complex or complicated illness so organizations caring for sicker populations receive higher expected-spending or risk-adjusted benchmarks (p274–275). Documented clinical specificity therefore shapes payment and quality comparisons—making accurate coding consequential while also exposing systems to administrative distortions (p274–275).
 
 In practice, however, **risk adjustment is imperfect** and brings three major equity and integrity challenges (p275). First, even with risk adjustment, organizations caring for complex patients are still disproportionately penalized because diagnostic codes miss frailty, functional impairment, and postdischarge access barriers (p269, p275). Second, while traditional algorithms adjust for age, sex, and chronic conditions, growing evidence supports incorporating **social risk factors** such as **socioeconomic status**—while taking care not to adjust away remediable disparities without investigating them (p275). Third, linking payments and scores to coded severity creates a risk of **upcoding**, or administratively making patients appear sicker than they are to boost payments or quality scores (p275).
 
@@ -179,7 +175,6 @@ In practice, however, **risk adjustment is imperfect** and brings three major eq
 - Donabedian technical domains: **3** (structure, process, outcomes); common utilization proxy: **30-day** readmission (p272–273).
 - Tight glucose time horizon: **age 50** (**25 or more years** life expectancy) versus **age 75** (**5 to 10 years** to benefit vs immediate hypoglycemia; **2×** emergency-visit hypoglycemia risk at age 75 or older) (p273; Harrison 22e, p3882).
 - CFIR implementation domains: **5** (p274).
-- Illustrative HCC weights: diabetes uncomplicated **0.12** vs acute/chronic complications **0.37**; vascular disease **0.30** vs complicated **0.41**; extremity atherosclerosis with ulceration/gangrene **1.0**; aspiration/specified bacterial pneumonias **0.67**; dialysis **0.48**; congestive heart failure **0.37** (p275).
 
 ## Test yourself
 
