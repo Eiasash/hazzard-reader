@@ -133,7 +133,8 @@
       "kind": "study",
       "description": "Reconstruct the fall, then assess mobility, medicines, vision and the environment. The intervention depends on the risk factor and the setting.",
       "markUnits": "data/mark-units/43s.json",
-      "textLayout": "data/chapter-layout/43s.json"
+      "textLayout": "data/chapter-layout/43s.json",
+      "drillCount": 15
     },
     {
       "number": "44s",
@@ -202,7 +203,7 @@
       "kind": "study",
       "description": "Identify what the behavior means to the patient before trying to suppress it. Pain, delirium, medicines and an unmet need can look similar.",
       "markUnits": "data/mark-units/60s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/60s.json"
     },
     {
