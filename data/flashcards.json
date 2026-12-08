@@ -5556,7 +5556,7 @@
     "id": "ch31-feeding-advanced-dementia",
     "chapter": "31",
     "front": "A family asks whether a feeding tube will reduce pneumonia and the need for restraint in advanced dementia. What should they know?",
-    "back": "A tube cannot prevent aspiration of secretions and may provoke agitation, leading to restraint. Offer careful hand feeding and consider what gives the patient comfort. AGS Choosing Wisely, recommendation 1. Hazzard 8e, p. 451.",
+    "back": "A tube cannot prevent aspiration of secretions and may provoke agitation, leading to restraint. Offer careful hand feeding and consider what gives the patient comfort. AGS Choosing Wisely, recommendation 1. Hazzard 8e, pp. 444, 451. Harrison 22e, p. 296.",
     "page": 451,
     "anchor": "ch31-feeding",
     "questionIds": [
@@ -5594,7 +5594,7 @@
     "id": "ch31-thickening-and-pneumonia",
     "chapter": "31",
     "front": "In Parkinson disease or dementia, did less immediate aspiration with honey-thick liquids translate into fewer pneumonias at three months?",
-    "back": "Honey-thick liquid reduced immediate aspiration more often than nectar-thick liquid or chin-down posture. Follow-up found no significant pneumonia advantage for thickened liquids over chin-down posture. Review actual intake and acceptability. Hazzard 8e, p. 450.",
+    "back": "Honey-thick liquid reduced immediate aspiration more often than nectar-thick liquid or chin-down posture. Follow-up found no significant pneumonia advantage for thickened liquids over chin-down posture (9.8% vs 11.6% at three months). Review actual intake and acceptability. Hazzard 8e, p. 450. Robbins et al., Ann Intern Med 2008.",
     "page": 450,
     "anchor": "ch31-thickening",
     "questionIds": [
@@ -6698,7 +6698,7 @@
     "page": 1225,
     "anchor": "ch79-ace-inhibitor",
     "front": "What makes an ACE inhibitor an appropriate pressure-lowering choice after myocardial infarction?",
-    "back": "It lowers pressure and reduces cardiovascular events in chronic coronary disease with hypertension. Check creatinine and potassium. AHA/ACC Chronic Coronary Disease Guideline, section 4.3.3, recommendation 1. Related Hazzard 8e drug-class teaching, pp. 1225–1226.",
+    "back": "After myocardial infarction an ACE inhibitor reduces later heart failure and may reduce reinfarction; it is continued indefinitely with heart failure, reduced left ventricular function or hypertension. Check creatinine and potassium. Harrison 22e, p. 2122; Hazzard 8e, p. 1143.",
     "questionIds": [
       "mcq-58097bd742d304c155cd4494",
       "mcq-4f598f91d8b03b18446ff9d5",
@@ -6724,7 +6724,7 @@
     "page": 1222,
     "anchor": "ch79-upright-reading",
     "front": "Why check supine and standing pressure in someone who falls or feels weak after treatment intensification?",
-    "back": "A sustained drop of at least 20 mm Hg systolic or 10 mm Hg diastolic within three minutes of standing supports orthostatic hypotension. Weakness or fatigue may be the only clue. Reconsider medication and use standing pressure to guide the goal if needed. Hazzard 8e, pp. 1222–1223.",
+    "back": "A sustained drop of at least 20 mm Hg systolic or 10 mm Hg diastolic within three minutes of standing supports orthostatic hypotension. Weakness or fatigue may be the only clue. Reconsider medication and use standing pressure to guide the goal if needed. Harrison 22e, p. 159; AHA scientific statement on orthostatic hypotension, 2024. Related Hazzard 8e teaching, pp. 1222–1223 (systolic 20 mm Hg or more within the first several minutes).",
     "questionIds": [
       "mcq-97a974f43e5ad78c18eb2cba",
       "mcq-e7b19e4e91bcb638b7e68eac",
@@ -6737,7 +6737,7 @@
     "page": 1223,
     "anchor": "ch79-sprint-cohort",
     "front": "Does a slow gait rule out benefit from intensive pressure lowering, and can SPRINT (Systolic Blood Pressure Intervention Trial) be applied directly to advanced dementia?",
-    "back": "Benefit persisted across gait speed and frailty in the enrolled ambulatory older group. Nursing-home residents, people with dementia and those with standing systolic pressure below 110 were excluded. Discuss priorities and treatment burden individually. Hazzard 8e, pp. 1222–1223.",
+    "back": "Benefit persisted across gait speed and frailty in the enrolled ambulatory older group. Nursing-home residents, people with dementia and those with standing systolic pressure below 110 were excluded. Discuss priorities and treatment burden individually. Williamson JD et al., JAMA 2016 (SPRINT, 75 or older), Methods. Related Hazzard 8e teaching, pp. 1222–1223.",
     "questionIds": [
       "mcq-8c9797591f63ff3d23bc45b1",
       "mcq-56614f391c04935bca4dd3b1"
@@ -6749,7 +6749,7 @@
     "page": 1225,
     "anchor": "ch79-thiazide-comparison",
     "front": "Compared with hydrochlorothiazide, what changes when switching to chlorthalidone?",
-    "back": "Chlorthalidone is more potent per milligram and has a longer half-life. Compare equipotent doses and monitor electrolytes and standing pressure. Hazzard 8e, p. 1225.",
+    "back": "Chlorthalidone is more potent per milligram and has a longer half-life. Compare equipotent doses and monitor electrolytes and standing pressure. Hazzard 8e, p. 1225. Current practice: switching from hydrochlorothiazide to chlorthalidone did not reduce cardiovascular events and caused more hypokalemia (Diuretic Comparison Project, 2022).",
     "questionIds": [
       "mcq-df48fe04a1ef99cf9c29ad6c",
       "mcq-2a07ceac01397e535007d327"
