@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v535",
+      "date": "2026-12-08",
+      "changes": [
+        "New Study layout, Key numbers, Cram panels and updated facts for Israel Law & Brookdale, Other Neurodegenerative Disorders, Cognitive Changes in Aging, and Muscle Aging and Sarcopenia"
+      ]
+    },
+    {
       "version": "v534",
       "date": "2026-12-08",
       "changes": [
