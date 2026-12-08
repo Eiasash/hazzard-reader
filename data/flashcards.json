@@ -10601,58 +10601,6 @@
     "page": 1370
   },
   {
-    "id": "ch99-study-recall-1",
-    "chapter": "99",
-    "front": "What are the approximate prevalences of diabetes and of prediabetes among US adults 65 and older?",
-    "back": "About 27% diabetes and nearly 50% (47% in Figure 99-1) prediabetes (p1562).",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-1"
-    ],
-    "fromRecall": true,
-    "anchor": "p1562",
-    "page": 1562
-  },
-  {
-    "id": "ch99-study-recall-2",
-    "chapter": "99",
-    "front": "What eGFR and albuminuria values usually define diabetic kidney disease?",
-    "back": "Diabetic kidney disease is usually defined by an eGFR below 60 mL/min/1.73 m², albuminuria 30 mg/g creatinine or more, or both (p1562).",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1562",
-    "page": 1562
-  },
-  {
-    "id": "ch99-study-recall-3",
-    "chapter": "99",
-    "front": "Which guideline provides the \"Good/Intermediate/Poor health\" framework for individualizing glycemic targets in older adults, and which US standards mirror it?",
-    "back": "The 2019 Endocrine Society guideline (Table 99-6); a similar framework appears in the ADA 2021 Standards of Care (p1570).",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1570",
-    "page": 1570
-  },
-  {
-    "id": "ch99-study-recall-4",
-    "chapter": "99",
-    "front": "Which long-acting sulfonylurea does Hazzard single out as not recommended in older adults because of prolonged hypoglycemia?",
-    "back": "Glyburide, because of its long half-life (p1579). Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding sulfonylureas as first- or second-line unless substantial barriers limit safer agents; if one is needed, prefer a short-acting agent such as glipizide over glyburide or glimepiride.",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1579",
-    "page": 1579
-  },
-  {
     "id": "ch45-study-recall-7",
     "chapter": "45",
     "front": "How long should carotid sinus massage be performed, and when does the maximal heart-rate fall occur?",
@@ -11867,157 +11815,6 @@
     "fromRecall": true,
     "anchor": "p1161",
     "page": 1161
-  },
-  {
-    "id": "ch76-study-recall-1",
-    "chapter": "76",
-    "front": "What US heart failure prevalence did Hazzard report, and how many affected adults did the projection anticipate by 2030?",
-    "back": "Hazzard reported about 6.5 million US patients and projected over 8 million by 2030 (p1166). Both figures refer to the chapter's reporting period and forecast.",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-1"
-    ],
-    "fromRecall": true,
-    "anchor": "p1166",
-    "page": 1166
-  },
-  {
-    "id": "ch76-study-recall-2",
-    "chapter": "76",
-    "front": "Of 2014 US primary-HF hospital admissions, what fraction occurred in patients 75 years or older, and what fraction in the (much smaller) US population aged 85 and up?",
-    "back": "Among 2014 US primary heart failure admissions, 53% occurred in patients aged 75 years or older, and 25% occurred in the 2% of the US population aged 85 years or older (p1166).",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1166",
-    "page": 1166
-  },
-  {
-    "id": "ch76-study-recall-3",
-    "chapter": "76",
-    "front": "Name the four principal age-related changes in the cardiovascular system that predispose to heart failure.",
-    "back": "The four principal age-related changes are (1) reduced beta-adrenergic responsiveness from receptor desensitization, (2) increased arterial stiffness and afterload, (3) altered left ventricular diastolic filling with greater reliance on atrial contraction, and (4) altered mitochondrial energy metabolism under stress (p1166–1170).",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1166",
-    "page": 1166
-  },
-  {
-    "id": "ch76-study-recall-7",
-    "chapter": "76",
-    "front": "What BNP cutoffs make heart failure highly likely versus much less likely in a nonobese older adult, and why does BNP become a less reliable rule-in test with age?",
-    "back": "A BNP above 500 pg/mL strongly supports active heart failure in the appropriate clinical context. A BNP below 100 pg/mL makes heart failure much less likely in a nonobese older adult. Natriuretic peptide levels rise modestly with normal aging (especially in women) and with declining renal function, so specificity for HF declines with age (p1174).",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1174",
-    "page": 1174
-  },
-  {
-    "id": "ch76-study-recall-8",
-    "chapter": "76",
-    "front": "The chapter gives a general EF range for heart failure with reduced ejection fraction (HFREF), then a narrower working cutoff. What are the two numbers?",
-    "back": "The general range is \"less than 40% to 50%,\" and the working cutoff adopted for the rest of the chapter is an ejection fraction below 45% for HFrEF and 45% or higher for HFpEF (p1175).",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1175",
-    "page": 1175
-  },
-  {
-    "id": "ch76-study-recall-9",
-    "chapter": "76",
-    "front": "Which three β-blockers are proven, evidence-based agents for HFREF, and what are their target maintenance doses?",
-    "back": "The three proven agents and their target doses are carvedilol 25 to 50 mg twice daily, metoprolol succinate 100 to 200 mg once daily, and bisoprolol 10 mg once daily (p1179).",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1179",
-    "page": 1179
-  },
-  {
-    "id": "ch76-study-recall-11",
-    "chapter": "76",
-    "front": "Which renal and potassium findings does Hazzard list as contraindications to an MRA in HFrEF, and what spironolactone dose range does it give?",
-    "back": "Hazzard lists serum creatinine of 2.5 mg/dL or higher or preexisting hyperkalemia as contraindications and calls for close monitoring of renal function and serum potassium in older patients. The spironolactone dose is 12.5 to 50 mg once daily (p1181). Current practice: For HFrEF with NYHA class II–IV symptoms, AHA/ACC/HFSA recommends starting an MRA if eGFR is >30 mL/min/1.73 m² and serum potassium is <5.0 mEq/L, with close monitoring at initiation and afterward. 2022 heart failure guideline, section 7.3.3. US labels start spironolactone 25 mg daily only at potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m² (25 mg every other day at eGFR 30–50) and contraindicate eplerenone with creatinine clearance ≤30 mL/min or potassium >5.5 mEq/L at initiation. Spironolactone US label · Inspra US label.",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-11"
-    ],
-    "fromRecall": true,
-    "answerSource": {
-      "label": "2022 heart failure guideline, section 7.3.3",
-      "href": "https://doi.org/10.1161/CIR.0000000000001063"
-    },
-    "studyReference": {
-      "anchor": "current-practice-1",
-      "label": "Current practice note"
-    },
-    "anchor": "p1181",
-    "page": 1181
-  },
-  {
-    "id": "ch76-study-recall-12",
-    "chapter": "76",
-    "front": "What target serum digoxin concentration may be associated with improved survival in HFREF, and does digoxin reduce mortality?",
-    "back": "The low target range is 0.5 to 0.9 ng/mL, which subsequent DIG analyses suggest may be associated with improved survival. Overall, digoxin reduced heart failure hospitalizations in the DIG trial without reducing all-cause mortality (34.8% with digoxin compared with 35.1% with placebo) (p1182).",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1182",
-    "page": 1182
-  },
-  {
-    "id": "ch76-study-recall-13",
-    "chapter": "76",
-    "front": "At what ejection fraction and QRS duration is cardiac resynchronization therapy (CRT) indicated, and how does its benefit differ from an ICD's?",
-    "back": "CRT is indicated in NYHA class II to IV HFrEF with an ejection fraction of 35% or less and a QRS duration of 150 ms or longer (with LBBB, 120–149 ms gives a moderate likelihood of response); response is most likely with sinus rhythm, left bundle branch block and NYHA II, III or ambulatory IV. CRT (biventricular pacing) improves symptoms, exercise tolerance, quality of life and survival, including in selected octogenarians; an ICD reduces sudden death but does not improve quality of life (p1184; Ch 77 Table 77-5, p1199).",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1184",
-    "page": 1184
-  },
-  {
-    "id": "ch76-study-recall-14",
-    "chapter": "76",
-    "front": "Which drug class was tested in EMPEROR-Preserved, and which outcome drove the trial's composite benefit?",
-    "back": "Empagliflozin, an SGLT2 inhibitor, reduced cardiovascular death or heart failure hospitalization in EMPEROR-Preserved (5,988 patients with ejection fraction above 40%, hazard ratio 0.79, 95% confidence interval 0.69 to 0.90). Fewer heart failure hospitalizations drove the benefit, regardless of diabetes status (pp1185, 1188).",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1185",
-    "page": 1185
-  },
-  {
-    "id": "ch76-study-recall-15",
-    "chapter": "76",
-    "front": "What is the 5-year survival for older adults with established heart failure, and for patients 80 years or older specifically hospitalized with heart failure?",
-    "back": "Five-year survival is less than 50% for older adults with established heart failure generally, and fewer than 25% of patients aged 80 years or older hospitalized with heart failure survive more than 5 years (p1190).",
-    "questionIds": [],
-    "recallKeys": [
-      "76s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1190",
-    "page": 1190
   },
   {
     "id": "ch77-study-recall-1",
@@ -19883,7 +19680,7 @@
     "id": "ch18-study-15",
     "chapter": "18",
     "front": "What must be addressed during transitions for patients with dementia or nearing the end of life?",
-    "back": "Communicate baseline cognition, behavioral triggers, and effective calming strategies; preserve consistent caregivers and familiar cues; include persons with mild-to-moderate dementia in placement decisions; support caregivers facing guilt/bereavement; use spaced retrieval; and complete early advance care planning to avoid burdensome late-life transitions (>80% transition in the last 6 months of life) (p253).",
+    "back": "Communicate baseline cognition, behavioral triggers, and effective calming strategies; preserve consistent caregivers and familiar cues; include persons with mild-to-moderate dementia in placement decisions; support caregivers facing guilt/bereavement; use spaced retrieval; and pursue early advance care planning, which may reduce the likelihood of burdensome late-life transitions (>80% transition in the last 6 months of life) (p253).",
     "questionIds": [],
     "recallKeys": [
       "18s:15"
@@ -25208,5 +25005,980 @@
     "fromRecall": true,
     "anchor": "p20",
     "page": 20
+  },
+  {
+    "id": "ch99-study-recall-16",
+    "chapter": "99",
+    "front": "What share of older adults with diabetes have type 2 diabetes, and how does diabetes affect mortality and amputation risk in late life?",
+    "back": "Approximately 90% of older adults with diabetes have type 2 diabetes (p1560); diabetes roughly doubles age-matched all-cause mortality and raises lower-extremity amputation risk about 10-fold compared with older adults without diabetes (pp1562–1563).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-16"
+    ],
+    "fromRecall": true,
+    "anchor": "p1560",
+    "page": 1560
+  },
+  {
+    "id": "ch99-study-recall-2",
+    "chapter": "99",
+    "front": "What eGFR and albuminuria values usually define diabetic kidney disease, and how is persistent albuminuria confirmed?",
+    "back": "Diabetic kidney disease is usually defined by an eGFR below 60 mL/min/1.73 m², albuminuria 30 mg/g creatinine or more (p1562 prints above 30 mg/g; p1567 sets normal below 30 mg/g), or both; confirm persistent elevation on 2 of 3 samples over 3 to 6 months (p1562, p1567).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1562",
+    "page": 1562
+  },
+  {
+    "id": "ch99-study-recall-3",
+    "chapter": "99",
+    "front": "Which guideline provides Hazzard's Good, Intermediate, and Poor health glycemic framework, and what are the A1C ceilings and floors?",
+    "back": "The 2019 Endocrine Society guideline (mirrored by ADA 2021): without hypoglycemia-risk drugs, A1C ceilings are below 7.5% (Good), below 8.0% (Intermediate), and below 8.5% (Poor); with insulin, a sulfonylurea, or a glinide, add a 0.5% floor (7.0% to below 7.5%, 7.5% to below 8.0%, 8.0% to below 8.5%) (pp1570–1571).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1570",
+    "page": 1570
+  },
+  {
+    "id": "ch99-study-recall-4",
+    "chapter": "99",
+    "front": "Which sulfonylurea does Hazzard single out as not recommended in older adults, and what do the 2023 AGS Beers Criteria advise?",
+    "back": "Glyburide is not recommended because of its long half-life and prolonged hypoglycemia risk (p1579); the 2023 AGS Beers Criteria advise avoiding all sulfonylureas as first- or second-line therapy unless substantial barriers preclude safer agents, preferring a short-acting agent such as glipizide over glyburide or glimepiride if one is needed.",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1579",
+    "page": 1579
+  },
+  {
+    "id": "ch99-study-recall-5",
+    "chapter": "99",
+    "front": "How should discordant diabetes diagnostic tests (for example, A1C 6.6% with FPG 114 mg/dL) be resolved in an asymptomatic older adult?",
+    "back": "Unless clear hyperglycemic symptoms are present, verify with two diagnostic tests and repeat the test whose result exceeded the diagnostic threshold—here, repeat the A1C, confirming diabetes if again 6.5% or higher (p1561).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1561",
+    "page": 1561
+  },
+  {
+    "id": "ch99-study-recall-6",
+    "chapter": "99",
+    "front": "How does normal aging alter fasting versus postchallenge plasma glucose, and what primarily drives age-related insulin resistance?",
+    "back": "Fasting plasma glucose rises only slightly with normal aging, whereas the return of glucose to normal after an oral glucose challenge slows much more dramatically (p1563); age-related insulin resistance is largely accounted for by increased central body adiposity and reduced physical activity (p1564).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1563",
+    "page": 1563
+  },
+  {
+    "id": "ch99-study-recall-7",
+    "chapter": "99",
+    "front": "In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?",
+    "back": "Intensive lifestyle intervention (with only 5%–7% weight loss) reduced progression to type 2 diabetes by more than 70% over 3 years—more effective than in younger adults—and delayed onset by about 4 years over 15 years, whereas metformin had somewhat less effect after age 60 (pp1565–1566).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1565",
+    "page": 1565
+  },
+  {
+    "id": "ch99-study-recall-8",
+    "chapter": "99",
+    "front": "Which cognitive domain is prominently impaired in diabetes, and how do the Endocrine Society and ADA cognitive screening schedules differ?",
+    "back": "Diabetes roughly doubles dementia risk (Alzheimer and vascular) and frequently impairs frontal-lobe executive function (planning, organization, reasoning, problem solving); Hazzard cites screening at diagnosis, then annually if borderline or every 2–3 years if normal (2019 Endocrine Society interval), whereas ADA 2026 screens adults ≥65 at the initial visit, annually, and as appropriate (p1568).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1568",
+    "page": 1568
+  },
+  {
+    "id": "ch99-study-recall-9",
+    "chapter": "99",
+    "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?",
+    "back": "Statin cardiovascular benefit appears within 1 to 2 years (estimated time to benefit 2.5 years in ADA 2026), justifying use except in end-stage disease with very limited life expectancy (p1571); Hazzard cites below 140/90 mm Hg for most older adults (p1572), whereas ADA 2026 sets below 130/80 mm Hg when safely achievable (relaxed, e.g., below 140/90 mm Hg, in poor health).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1571",
+    "page": 1571
+  },
+  {
+    "id": "ch99-study-recall-10",
+    "chapter": "99",
+    "front": "Which diabetic neuropathic pain drug classes are recommended as initial therapy in Hazzard versus ADA 2026?",
+    "back": "Hazzard (2021 ADA) lists pregabalin, gabapentin, and duloxetine as initial therapy (p1573); ADA 2026 (Rec 12.22) recommends gabapentinoids, SNRIs, tricyclic antidepressants, and sodium channel blockers as initial options, allows combinations for added relief, and advises against opioids including tramadol and tapentadol except in rare circumstances.",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1573",
+    "page": 1573
+  },
+  {
+    "id": "ch99-study-recall-11",
+    "chapter": "99",
+    "front": "What is the ADA weekly physical activity prescription for older adults with diabetes?",
+    "back": "At least 150 minutes per week of moderate-intensity aerobic activity spread over at least 3 days per week with no more than 2 consecutive days without exercise, plus resistance training at least twice weekly and flexibility and balance exercises (p1574).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1574",
+    "page": 1574
+  },
+  {
+    "id": "ch99-study-recall-12",
+    "chapter": "99",
+    "front": "What is the eGFR contraindication for metformin, and how does current practice update SGLT-2 inhibitor eGFR cutoffs in CKD?",
+    "back": "Metformin is contraindicated when eGFR is below 30 mL/min/1.73 m² (p1576); Hazzard avoids SGLT-2 inhibitors below eGFR 25–30 (p1578, p1580), whereas ADA 2026 and KDIGO 2024 recommend initiating an SGLT2 inhibitor in T2D with CKD at eGFR ≥20 mL/min/1.73 m² and continuing it below 20 until intolerance or dialysis.",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1576",
+    "page": 1576
+  },
+  {
+    "id": "ch99-study-recall-13",
+    "chapter": "99",
+    "front": "How does the ADA 2026 insulin simplification algorithm handle morning basal insulin, premixed insulin, and prandial doses ≤10 units versus above 10 units?",
+    "back": "Move basal insulin to the morning (fasting target 90–150 mg/dL), convert premixed insulin to 70% of total daily dose as morning basal, discontinue prandial doses ≤10 units while adding a noninsulin agent (metformin if eGFR ≥45, else comorbidity-guided), or halve prandial doses above 10 units and taper off—and never use rapid- or short-acting insulin at bedtime (compare Hazzard basal initiation on p1581).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1581",
+    "page": 1581
+  },
+  {
+    "id": "ch99-study-recall-14",
+    "chapter": "99",
+    "front": "Which physiologic aging changes and organ impairments increase hypoglycemia risk in older adults with diabetes?",
+    "back": "Decreased β-adrenergic receptor function and autonomic impairment, reduced glucagon and growth-hormone responses (worsened in T2D), renal insufficiency reducing renal clearance of insulin and sulfonylureas, severe hepatic failure impairing glucose production, plus cognitive, sensory (vision, hearing), and functional impairments (p1584).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1584",
+    "page": 1584
+  },
+  {
+    "id": "ch99-study-recall-15",
+    "chapter": "99",
+    "front": "What distinguishes HHS from DKA in older adults, and what is the management approach for end-of-life Stage B (months prognosis)?",
+    "back": "HHS occurs primarily in older adults with severe volume depletion, hyperosmolality, and renal insufficiency without ketoacidosis (prioritize volume and sodium replacement and the precipitant alongside insulin; p1585); in end-of-life Stage B (months prognosis), simplify antiglycemic regimens and relax dietary restrictions, targeting 108–270 mg/dL (p1586).",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1585",
+    "page": 1585
+  },
+  {
+    "id": "ch76-study-recall-16",
+    "chapter": "76",
+    "front": "How does heart failure prevalence change with age after 40, and how does the sex distribution of hospitalizations shift after age 65?",
+    "back": "Prevalence doubles each decade after age 40 and exceeds 10% in both men and women older than 80 years; whereas most patients younger than 65 are men, women comprise more than half of heart failure hospitalizations after age 65 (p1166).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-16"
+    ],
+    "fromRecall": true,
+    "anchor": "p1166",
+    "page": 1166
+  },
+  {
+    "id": "ch76-study-recall-17",
+    "chapter": "76",
+    "front": "Why are heart failure incidence and prevalence rising despite falling coronary and stroke mortality, and what Doppler filling pattern signals advanced disease rather than normal aging?",
+    "back": "Improved survival after MI, stroke (a 60% decline in stroke mortality), renal disease, cancer, and infections—alongside population aging, obesity, and diabetes—expands the pool living long enough to develop HF (pp1165–1166). A restrictive Doppler pattern (tall narrow E-wave with rapid deceleration and a small A-wave below 50% of E-wave amplitude) indicates markedly elevated diastolic pressure, poor prognosis, and advanced cardiac disease rather than aging alone (pp1169–1170).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-17"
+    ],
+    "fromRecall": true,
+    "anchor": "p1165",
+    "page": 1165
+  },
+  {
+    "id": "ch76-study-recall-3",
+    "chapter": "76",
+    "front": "What are the four principal age-related cardiovascular changes that predispose older adults to heart failure?",
+    "back": "The four principal changes are (1) reduced beta-adrenergic responsiveness from receptor desensitization (not lower receptor density), (2) increased arterial stiffness raising afterload, (3) altered LV diastolic filling with impaired early relaxation and reliance on atrial contraction (up to 30%–40% of end-diastolic volume), and (4) altered mitochondrial energy metabolism unable to meet elevated ATP demand under stress (pp1167–1170).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1167",
+    "page": 1167
+  },
+  {
+    "id": "ch76-study-recall-4",
+    "chapter": "76",
+    "front": "What are the five often-overlooked causes of high-output heart failure, and what is the single most common precipitant of exacerbations in established heart failure?",
+    "back": "High-output heart failure causes are chronic anemia, hyperthyroidism, thiamine (vitamin B1) deficiency, arteriovenous shunting, and morbid obesity; the single most common precipitant in preexisting heart failure is nonadherence to medications and/or diet, contributing to up to two-thirds of exacerbations (pp1171–1172).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1171",
+    "page": 1171
+  },
+  {
+    "id": "ch76-study-recall-5",
+    "chapter": "76",
+    "front": "How common is wild-type transthyretin cardiac amyloidosis in hospitalized older adults with thickened-wall HFpEF, what classic extracardiac clue points to it, and what did tafamidis achieve in ATTR-ACT?",
+    "back": "Wild-type transthyretin amyloidosis was found in 13% of older adults hospitalized for HFpEF with LV wall thickness above 12 mm (carpal tunnel syndrome, especially bilateral, is a classic extracardiac clue); in ATTR-ACT, tafamidis lowered all-cause mortality (29.5% vs 42.9%) and cardiovascular hospitalizations by 32%, dosed as 80 mg meglumine or 61 mg free acid (not mg-for-mg substitutable) (p1171, p1188).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1171",
+    "page": 1171
+  },
+  {
+    "id": "ch76-study-recall-6",
+    "chapter": "76",
+    "front": "Which physical examination findings are highly specific for heart failure in older adults, and which bedside findings favor HFpEF over HFrEF?",
+    "back": "Highly specific signs in older adults are pulsus alternans, an S3 gallop, and jugular venous distension at rest or with abdominojugular reflux (p1173). Bedside features favoring HFpEF are age over 70, female sex, hypertension, a preserved point of maximal impulse, an S4 gallop, absent JVD/edema, and LV hypertrophy on ECG, whereas HFrEF favors a displaced impulse, S3 gallop, and Q waves (p1175).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1173",
+    "page": 1173
+  },
+  {
+    "id": "ch76-study-recall-7",
+    "chapter": "76",
+    "front": "What BNP cutoffs make heart failure highly likely versus much less likely in a nonobese older adult, and why does specificity decline with age?",
+    "back": "In the right clinical context, a BNP above 500 pg/mL strongly supports active heart failure, whereas a value below 100 pg/mL in a nonobese older adult makes heart failure much less likely; specificity declines with age because natriuretic peptides rise modestly with normal aging (especially in women), declining renal function, and worsening anemia, while falling with higher BMI (p1174).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1174",
+    "page": 1174
+  },
+  {
+    "id": "ch76-study-recall-8",
+    "chapter": "76",
+    "front": "What general ejection fraction range and narrower working cutoff does Hazzard use to separate HFrEF from HFpEF, and how do current guidelines classify LVEF?",
+    "back": "Hazzard gives a general HFrEF range of below 40% to 50% and adopts a chapter working cutoff of below 45% for HFrEF and 45% or higher for HFpEF (p1175). By contrast, AHA/ACC/HFSA 2022 uses ≤40% (HFrEF), 41%–49% (HFmrEF), and ≥50% (HFpEF), whereas ESC 2026 drops HFmrEF (HFrEF below 50%, HFpEF ≥50%).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1175",
+    "page": 1175
+  },
+  {
+    "id": "ch76-study-recall-9",
+    "chapter": "76",
+    "front": "Which three beta blockers are the guideline-recommended evidence-based agents for HFrEF, what are their target maintenance doses, and what did SENIORS show?",
+    "back": "The three core evidence-based agents and targets are carvedilol 25 to 50 mg twice daily, metoprolol succinate 100 to 200 mg once daily, and bisoprolol 10 mg once daily; in SENIORS (2,128 patients aged 70 or older), nebivolol also significantly reduced death or cardiovascular hospitalization (p1179).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1179",
+    "page": 1179
+  },
+  {
+    "id": "ch76-study-recall-10",
+    "chapter": "76",
+    "front": "How did sacubitril/valsartan compare with enalapril in PARADIGM-HF, what washout is required after an ACE inhibitor, and what alternative is used for ACE-inhibitor or ARB intolerance?",
+    "back": "In PARADIGM-HF, sacubitril/valsartan reduced cardiovascular death or HF hospitalization by 20% vs enalapril with more hypotension and nonserious angioedema but less renal impairment and hyperkalemia; allow at least a 36-hour washout after an ACE inhibitor. When an ACE inhibitor or ARB cannot be tolerated, hydralazine plus oral or topical nitrates is an acceptable alternative (pp1180–1182).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1180",
+    "page": 1180
+  },
+  {
+    "id": "ch76-study-recall-11",
+    "chapter": "76",
+    "front": "What renal and potassium contraindications does Hazzard list for MRAs in HFrEF, what is the spironolactone dose range, and what cutoffs do current guidelines use?",
+    "back": "Hazzard lists serum creatinine ≥2.5 mg/dL or preexisting hyperkalemia as contraindications and doses spironolactone at 12.5 to 50 mg once daily with close monitoring within 3–14 days (p1181). In AHA/ACC/HFSA 2022, MRA initiation requires eGFR above 30 mL/min/1.73 m² and potassium below 5.0 mEq/L, with laboratory checks at roughly 1 week, 4 weeks, and every 6 months.",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1181",
+    "page": 1181
+  },
+  {
+    "id": "ch76-study-recall-12",
+    "chapter": "76",
+    "front": "What serum digoxin target range may be associated with better survival in HFrEF, and what did the overall DIG trial show for mortality and hospitalizations?",
+    "back": "Post hoc DIG analyses suggest low serum digoxin levels of 0.5 to 0.9 ng/mL may be associated with improved survival and fewer all-cause hospitalizations; overall, digoxin reduced HF hospitalizations by 28% without lowering all-cause mortality (34.8% vs 35.1%), and older adults can develop toxicity even at \"therapeutic\" levels (pp1182–1183).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1182",
+    "page": 1182
+  },
+  {
+    "id": "ch76-study-recall-13",
+    "chapter": "76",
+    "front": "What are the core criteria for cardiac resynchronization therapy (CRT), and how does its benefit differ from an implantable cardioverter-defibrillator (ICD)?",
+    "back": "CRT is indicated in NYHA class II to IV HFrEF with LVEF ≤35% and QRS ≥150 ms, with greatest benefit in left bundle branch block (moderate response likelihood with LBBB and QRS 120–149 ms). Unlike an ICD, which prevents sudden death without improving quality of life, CRT improves symptoms, exercise tolerance, quality of life, and survival, including in selected octogenarians (p1184).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1184",
+    "page": 1184
+  },
+  {
+    "id": "ch76-study-recall-14",
+    "chapter": "76",
+    "front": "What did EMPEROR-Preserved show for empagliflozin in HFpEF, and which two foundational drug classes now carry Class I recommendations across all symptomatic HF in the 2026 ESC guideline?",
+    "back": "In EMPEROR-Preserved (5,988 patients, EF above 40%), empagliflozin lowered cardiovascular death or HF hospitalization (HR 0.79, 95% CI 0.69–0.90), driven chiefly by fewer HF hospitalizations regardless of diabetes (p1185, p1188). In ESC 2026, both an SGLT2 inhibitor (dapagliflozin or empagliflozin) and an MRA (spironolactone or finerenone in HFpEF) carry Class I recommendations across all symptomatic HF regardless of LVEF.",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1185",
+    "page": 1185
+  },
+  {
+    "id": "ch76-study-recall-15",
+    "chapter": "76",
+    "front": "What is 5-year survival in older adults with established heart failure and in hospitalized patients aged 80 or older, and how do sex and etiology affect prognosis?",
+    "back": "Five-year survival is less than 50% among older adults with established heart failure and fewer than 25% among patients aged 80 years or older hospitalized with heart failure; prognosis is worse in men than in women and worse in ischemic than nonischemic etiology (p1190).",
+    "questionIds": [],
+    "recallKeys": [
+      "76s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1190",
+    "page": 1190
+  },
+  {
+    "id": "ch22-study-1",
+    "chapter": "22",
+    "front": "Which pharmacokinetic step is largely unchanged with aging, and why do highly lipid-soluble benzodiazepines have a larger volume of distribution in older people?",
+    "back": "Drug absorption is largely unchanged with aging. Older people have less lean body mass and greater fat stores (which may affect women more than men), so highly lipid-soluble drugs such as benzodiazepines have an increased volume of distribution (p302).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p302",
+    "page": 302
+  },
+  {
+    "id": "ch22-study-2",
+    "chapter": "22",
+    "front": "Which three drugs does the chapter give as examples of increased pharmacodynamic sensitivity in older people?",
+    "back": "Older people may be more sensitive to benzodiazepines, opioids, and warfarin, exclusive of any pharmacokinetic changes; older women may be even more sensitive than men to some drugs (p303).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p303",
+    "page": 303
+  },
+  {
+    "id": "ch22-study-3",
+    "chapter": "22",
+    "front": "How does the risk of fall-related injury with short half-life benzodiazepines and Z-drugs compare with long half-life benzodiazepines?",
+    "back": "The risk with short half-life benzodiazepines and Z-drugs such as zolpidem may actually be similar to that of long half-life benzodiazepines, at odds with what pure pharmacokinetic principles would predict (p303).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p303",
+    "page": 303
+  },
+  {
+    "id": "ch22-study-4",
+    "chapter": "22",
+    "front": "What is a prescribing cascade, and what cascade follows a calcium channel blocker (CCB)?",
+    "back": "A prescribing cascade begins when a drug side effect is misinterpreted as a new medical condition and another drug (or OTC product or medical device) is prescribed. A CCB can cause edema, which is then treated with a diuretic; in an Ontario cohort of more than 41,000 hypertensive adults aged 66 or older, new CCB users had an increased risk of being dispensed a loop diuretic (p304–p305).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p304",
+    "page": 304
+  },
+  {
+    "id": "ch22-study-5",
+    "chapter": "22",
+    "front": "How much more likely were older adults who had received a typical antipsychotic or clozapine in the previous 90 days to start anti-Parkinson therapy, and what is the better approach?",
+    "back": "They were more than five times more likely to begin anti-Parkinson therapy, with a dose–response relationship. A better approach may be to discontinue or reduce the dose of the antipsychotic, or select one with less potent antidopaminergic blockade at the lowest possible dose (p305).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p305",
+    "page": 305
+  },
+  {
+    "id": "ch22-study-6",
+    "chapter": "22",
+    "front": "A patient with dementia on rivastigmine develops new urge incontinence; which prescribing cascade should you suspect?",
+    "back": "Cholinesterase inhibitors can precipitate urge urinary incontinence through autonomic effects, which may be misread as dementia progression and treated with an anticholinergic bladder drug; anticholinergics risk urinary retention and postural hypotension and may counter the cognitive benefit of the cholinesterase inhibitor (p306).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p306",
+    "page": 306
+  },
+  {
+    "id": "ch22-study-7",
+    "chapter": "22",
+    "front": "In some studies, in what proportion of older adults are overprescribing of inappropriate drugs and underprescribing of beneficial drugs present together?",
+    "back": "Overprescribing (\"errors of commission\") and underprescribing (\"errors of omission\") are correlated, with both simultaneously present in more than 40% of older adults in some studies (p307).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p307",
+    "page": 307
+  },
+  {
+    "id": "ch22-study-8",
+    "chapter": "22",
+    "front": "In which older patients should prescribers be cautious about harm from a systolic blood pressure target below 140 mm Hg?",
+    "back": "Those older than 80 years, with moderate to severe frailty, cognitive impairment or functional limitations, a history of orthostatic hypotension or labile blood pressure, or syncope and falls; intensifying antihypertensives in hospitalized older adults is also particularly problematic (p307).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p307",
+    "page": 307
+  },
+  {
+    "id": "ch22-study-9",
+    "chapter": "22",
+    "front": "In the small study of 23 nursing home residents with normal sinus rhythm, normal ejection fraction, and no heart failure, what happened when digoxin was stopped?",
+    "back": "Digoxin was stopped in 14 residents; 1 restarted after ejection fraction fell from 60% to 50% while clinically asymptomatic, and at 2 months all who stayed off digoxin remained clinically stable. Stopping digoxin in patients with impaired systolic function can be detrimental (p313).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p313",
+    "page": 313
+  },
+  {
+    "id": "ch22-study-10",
+    "chapter": "22",
+    "front": "What is the difference between therapeutic inertia and therapeutic momentum?",
+    "back": "Therapeutic inertia is continuing drugs without periodic review of net benefit; therapeutic momentum is adding more drugs for new, questionable indications—including unrecognized side effects—which may create a prescribing cascade. Counter inertia by repeating comprehensive medication review at important health transitions (p313).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p313",
+    "page": 313
+  },
+  {
+    "id": "ch22-study-11",
+    "chapter": "22",
+    "front": "What are the five categories of the Beers Criteria, and how did STOPP/START criteria counts change from version 2 (book) to version 3 (2023)?",
+    "back": "The five Beers Criteria lists cover (1) potentially inappropriate drugs in most older adults, (2) drug–disease/syndrome interactions, (3) drugs to use with caution, (4) drug–drug interactions, and (5) renal dose adjustments (p303). STOPP/START expanded from 114 criteria in version 2 (80 STOPP + 34 START; p304, p307) to 190 criteria in version 3 (133 STOPP + 57 START, a 66.7% increase).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p303",
+    "page": 303
+  },
+  {
+    "id": "ch22-study-12",
+    "chapter": "22",
+    "front": "Which major anticoagulant and diabetes updates appeared in the 2023 AGS Beers Criteria compared with the 2019 edition cited in Hazzard?",
+    "back": "The 2023 Beers Criteria advise avoiding initiating warfarin for NVAF or VTE (unless DOACs are contraindicated or have substantial barriers; stable users with more than 70% TTR may continue), avoiding long-term rivaroxaban in favor of safer DOACs such as apixaban, removing the apixaban CrCl below 25 mL/min restriction, avoiding all sulfonylureas (short- and long-acting) as first- or second-line therapy, and using SGLT2 inhibitors with caution (updating the 2019 criteria summarized on p303).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p303",
+    "page": 303
+  },
+  {
+    "id": "ch22-study-13",
+    "chapter": "22",
+    "front": "Which three drug classes carry the highest risk of serious ADEs in older adults, and which classes and error stages dominate preventable ADEs in long-term care?",
+    "back": "The three highest-risk classes are anticoagulants (bleeding), opioids (delirium and mental status changes), and insulin (hypoglycemia) (p304). In long-term care, cardiovascular drugs (31%), anticoagulants (20%), and psychoactive drugs dominate preventable ADEs, with errors occurring mainly at ordering and monitoring (p308–p309).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p304",
+    "page": 304
+  },
+  {
+    "id": "ch22-study-14",
+    "chapter": "22",
+    "front": "What are the five steps of medication reconciliation, and what ADE rates occur after hospital transitions?",
+    "back": "The five steps are: (1) list current medications, (2) list medications to be prescribed, (3) compare the two lists, (4) make a clinical decision, and (5) communicate the new list to the patient and caregivers (p312). Medication-change ADEs occurred in 20% of hospital-to-nursing-home transfers, and 25% of 325 older adults in a Canadian multisite study had an ADE after discharge home (half preventable; p312).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p312",
+    "page": 312
+  },
+  {
+    "id": "ch22-study-15",
+    "chapter": "22",
+    "front": "What does the DRUGS acronym stand for, and what HbA1c targets does AGS Choosing Wisely cite for older adults?",
+    "back": "DRUGS stands for Discuss goals of care, Review medications, Use tools and frameworks, Geriatric medicine approach, and Stop medications where appropriate, integrating sex and gender at each step (p301–p302, p313–p315). AGS Choosing Wisely advises avoiding medications for HbA1c below 7.5% in most older adults, targeting 7%–7.5% (healthy, long life expectancy), 7.5%–8% (moderate comorbidity, under 10 years), and 8%–9% (multiple comorbidities, shorter life expectancy; p315).",
+    "questionIds": [],
+    "recallKeys": [
+      "22s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p301",
+    "page": 301
+  },
+  {
+    "id": "ch7-study-1",
+    "chapter": "7",
+    "front": "How many chronic diseases does the average 75-year-old have?",
+    "back": "The average 75-year-old suffers from 3.5 chronic diseases, so one disease may obscure the presentation of another and treating one may worsen another (p110).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:1"
+    ],
+    "fromRecall": true,
+    "anchor": "p110",
+    "page": 110
+  },
+  {
+    "id": "ch7-study-2",
+    "chapter": "7",
+    "front": "In the prospect theory framing experiment with a disease expected to kill 600 people, how did choices change between gain and loss framing?",
+    "back": "When framed as gains, 72% chose to save 200 people for certain; when framed as losses, 78% chose the riskier option. People tend to be risk averse with gains and risk seeking with losses. The 72% and 78% figures came from university students (Stanford and University of British Columbia); the same reversal was also observed among physicians and university faculty (p110; Tversky and Kahneman 1981).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p110",
+    "page": 110
+  },
+  {
+    "id": "ch7-study-3",
+    "chapter": "7",
+    "front": "Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?",
+    "back": "About 70% (in Silveira et al., 2010, among decedents aged 60 or older, 42.5% needed treatment decisions and 70.3% of that subgroup lacked capacity); Hazzard words it as up to 70% of older adults losing capacity before death (p111).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p111",
+    "page": 111
+  },
+  {
+    "id": "ch7-study-4",
+    "chapter": "7",
+    "front": "Which four criteria best determine the value of a diagnostic test?",
+    "back": "Whether the test is accurate, the target disorder is dangerous if left undiagnosed, the test has acceptable risks, and effective treatment exists (p112).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p112",
+    "page": 112
+  },
+  {
+    "id": "ch7-study-5",
+    "chapter": "7",
+    "front": "An 80-year-old with a transient ischemic attack has more than 70% carotid stenosis on Doppler; what question should come before ordering magnetic resonance angiography?",
+    "back": "Ask whether the patient would consider carotid endarterectomy. If the answer is no, further diagnostic testing is not warranted; also weigh comorbidities such as advanced dementia and poor functional status (p112).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p112",
+    "page": 112
+  },
+  {
+    "id": "ch7-study-6",
+    "chapter": "7",
+    "front": "For 70% to 99% symptomatic carotid stenosis, what were the sensitivity and specificity of Doppler ultrasonography, and what is the consequence of low specificity with noncontrast magnetic resonance angiography?",
+    "back": "Doppler ultrasonography had 89% sensitivity and 84% specificity; specificity was lowest for noncontrast MRA (84%) and Doppler, so MRA may result in inappropriate surgery in up to 1 in 7 patients (current ESVS 2023 guidelines corroborate duplex with CTA, MRA, or repeat duplex by a second operator and reserve catheter DSA for significant discrepancies) (p112–p113).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p112",
+    "page": 112
+  },
+  {
+    "id": "ch7-study-7",
+    "chapter": "7",
+    "front": "Which four competing health outcome domains should patients be asked to prioritize?",
+    "back": "Longevity, comfort or symptom relief, cognitive functioning, and physical functioning; prioritizing among these should ideally drive evaluation and management rather than asking patients to choose among every isolated intervention (p111, p113).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p111",
+    "page": 111
+  },
+  {
+    "id": "ch7-study-8",
+    "chapter": "7",
+    "front": "What does the chapter call putting a smorgasbord of options in front of a patient and telling them to choose?",
+    "back": "That approach has been called patient abandonment. Decisions should instead be shared as a conversation between two experts: clinicians bring medical expertise and patients bring expertise in themselves (p113).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p113",
+    "page": 113
+  },
+  {
+    "id": "ch7-study-9",
+    "chapter": "7",
+    "front": "How long can each advance care planning concept often take to discuss?",
+    "back": "Each concept (readiness, trusted decision maker, values and acceptable quality of life, documentation) can be discussed individually and often in 5 minutes or less, unfolding over time based on time constraints and patient needs (p114).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p114",
+    "page": 114
+  },
+  {
+    "id": "ch7-study-10",
+    "chapter": "7",
+    "front": "Around which clinical events does advance care planning often occur in older adults?",
+    "back": "Advance care planning should unfold over time in longitudinal outpatient care, but often occurs around changes in medical conditions, new diagnoses, changes in functional or cognitive status, or care transitions such as hospitalization or admission to residential care (p114).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p114",
+    "page": 114
+  },
+  {
+    "id": "ch7-study-11",
+    "chapter": "7",
+    "front": "What communication adaptations and six multiethnic barriers affect shared decision making and advance care planning in older adults?",
+    "back": "Sensory and cognitive impairments require a quiet, well-lit, unhurried setting and often multiple encounters (p113). Multiethnic patients reported six barriers to high-quality end-of-life care: financial/coverage barriers, doctor behaviors, communication chasm between doctors and patients, family beliefs/behaviors, health system barriers, and cultural/religious barriers—never assume group identity predicts individual wishes (p114–p115).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p113",
+    "page": 113
+  },
+  {
+    "id": "ch7-study-12",
+    "chapter": "7",
+    "front": "Under Israel's Dying Patient Act (2005), what two thresholds activate advance directives or a dying-patient proxy, and who removes the presumption of competence?",
+    "back": "Both conditions must be met: (1) formal determination by the responsible physician that the patient is a dying patient (incurable problem, life expectancy ≤6 months even with treatment, §8(a)), AND (2) loss of decision-making capacity (§§30–31). Competence is presumed from age 17; only a reasoned, documented medical decision of the responsible physician after consultation removes a dying patient from that presumption (§§6–7) (compare general surrogate planning on p111 and p113).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p111",
+    "page": 111
+  },
+  {
+    "id": "ch7-study-13",
+    "chapter": "7",
+    "front": "Under Israel's Dying Patient Act (2005), how do rules on food and fluids differ between an incapacitated dying patient and an incapacitated final-stage patient?",
+    "back": "In an incapacitated dying patient (≤6 months, §16), ancillary care—including food and fluids even artificially—must not be withheld even if previously refused. In an incapacitated final-stage patient (failure of several vital systems, life expectancy ≤2 weeks, §17) with significant suffering who does not want life prolonged, ancillary care including artificial nutrition is withheld per wish, but fluids still continue unless the responsible physician determines they cause suffering or harm (compare general ACP orders on p113).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p113",
+    "page": 113
+  },
+  {
+    "id": "ch7-study-14",
+    "chapter": "7",
+    "front": "Under Israel's Dying Patient Act (2005), how does the law distinguish continuous versus cyclic treatment, and what two criteria define a close person?",
+    "back": "Stopping a continuous life-sustaining treatment that may cause death is prohibited even at a capable patient's request, whereas not renewing cyclic treatment (such as intermittent dialysis) is permitted (§§3, 21). A close person (אדם קרוב, §3) must meet two cumulative criteria in the responsible physician's view: (1) family or emotional closeness and devotion, AND (2) good familiarity from continuous, ongoing contact—whereas a court-appointed guardian has no representation authority under the Act (§57) (compare family-of-choice involvement on p111).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p111",
+    "page": 111
+  },
+  {
+    "id": "ch7-study-15",
+    "chapter": "7",
+    "front": "In Israel, when does a medical enduring power of attorney apply instead of the Dying Patient Act, who may witness a medical-only form, and what is the urgent hospital activation pathway?",
+    "back": "An enduring power of attorney applies to non-terminal incapacity (when the person cannot understand the specific matter, such as delirium or ICU sepsis needing tracheostomy—it grants no authority under the Dying Patient Act, §§32ו(ב)(5), 32לג). A medical-only form can be signed before any lawyer, a licensed physician, a registered nurse, a social worker, or a registered psychologist (§32טו). In an urgent hospital case before Administrator General approval, accept proxy consent if treating physicians confirm incapacity, urgency, and alignment with the document; the proxy presents the EPOA and commits to act promptly (all joint proxies must consent), and formal approval or a delay explanation is filed after 5 days (MoH/Administrator General Circular, 07.08.2023; compare surrogate ACP on p113).",
+    "questionIds": [],
+    "recallKeys": [
+      "7s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p113",
+    "page": 113
+  },
+  {
+    "id": "ch17-study-16",
+    "chapter": "17",
+    "front": "How do community-based long-term services and supports (LTSS) differ from home-based medical care (HBMC), and what proportion of care-dependent older people in Israel are cared for at home?",
+    "back": "Most older adults who develop disability prefer remaining in the community—in Israel, 95% of care-dependent older people are cared for at home (OECD average ~70%; State Comptroller, June 2026). Community-based LTSS covers non-physician nursing, personal care, and social services maintaining community living, whereas HBMC involves direct care by a physician or advanced practice provider (nurse practitioner or physician assistant) (p237–p238).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p237",
+    "page": 237
+  },
+  {
+    "id": "ch17-study-2",
+    "chapter": "17",
+    "front": "Who provides most care for older people at home, and what indirect costs does this carry?",
+    "back": "Unpaid informal caregivers (friends and family, most commonly female family members) provide the vast majority. Indirect costs include lost wages, lost productivity, health care costs from caregiver burden, and future social insurance losses (p238, p241).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:2"
+    ],
+    "fromRecall": true,
+    "anchor": "p238",
+    "page": 238
+  },
+  {
+    "id": "ch17-study-3",
+    "chapter": "17",
+    "front": "What is the difference between substitution and transfer Hospital at Home (HaH)?",
+    "back": "Substitution HaH admits patients to their home directly from the emergency department; transfer HaH moves patients who still need hospital-level care from the traditional hospital to their home (p243).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:3"
+    ],
+    "fromRecall": true,
+    "anchor": "p243",
+    "page": 243
+  },
+  {
+    "id": "ch17-study-4",
+    "chapter": "17",
+    "front": "Which outcomes have randomized trials and meta-analyses associated with Hospital at Home (HaH)?",
+    "back": "HaH has been associated in Hazzard with lower costs, lower complications and mortality, and improved patient and caregiver satisfaction (p243–p244); in the Cochrane 2024 update for older people, admission-avoidance HaH probably makes little or no difference to 6-month mortality while probably reducing residential-care living at 6 months and health-service costs.",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:4"
+    ],
+    "fromRecall": true,
+    "anchor": "p243",
+    "page": 243
+  },
+  {
+    "id": "ch17-study-5",
+    "chapter": "17",
+    "front": "What does transitional care focus on, and over what period were readmissions reduced?",
+    "back": "Transitional care focuses on care coordination, education, follow-up, and medication management; systematic reviews (Le Berre 2017) show reductions in mortality, emergency department visits, and hospital readmissions in the 30 days after discharge (p243–p244).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:5"
+    ],
+    "fromRecall": true,
+    "anchor": "p243",
+    "page": 243
+  },
+  {
+    "id": "ch17-study-6",
+    "chapter": "17",
+    "front": "In the Huss 2008 meta-analysis of preventive home visits, which trials reduced functional decline and in which age groups was mortality reduced?",
+    "back": "Functional decline was reduced in trials with multidimensional assessment including a clinical examination; mortality was reduced in younger (under 77 years) but not older (over 80 years) populations, with favorable but nonsignificant heterogeneous effects on nursing home placement (p244).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:6"
+    ],
+    "fromRecall": true,
+    "anchor": "p244",
+    "page": 244
+  },
+  {
+    "id": "ch17-study-7",
+    "chapter": "17",
+    "front": "What did the Gomes 2013 meta-analysis find for home-based palliative care?",
+    "back": "Home-based palliative care increased the chance of dying at home and reduced symptom burden, with no impact on caregiver grief (p244).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:7"
+    ],
+    "fromRecall": true,
+    "anchor": "p244",
+    "page": 244
+  },
+  {
+    "id": "ch17-study-8",
+    "chapter": "17",
+    "front": "Which feature of home-based primary care teams had a positive influence in the Stall 2014 review?",
+    "back": "Home-based primary care decreased emergency department visits, hospital admissions and days of care, and long-term care admissions and days of care, with a positive influence from an interprofessional team with regular team meetings and after-hours support (p244).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:8"
+    ],
+    "fromRecall": true,
+    "anchor": "p244",
+    "page": 244
+  },
+  {
+    "id": "ch17-study-9",
+    "chapter": "17",
+    "front": "What is the woodwork (moral hazard) effect in long-term services and supports (LTSS)?",
+    "back": "In theory, if LTSS are made widely available, functionally impaired patients—most of whom would never enter an institution anyway—come out of the woodwork to use them, so paid care substitutes for informal care and costs overwhelm institutionalization savings; targeting high-risk patients is accepted to optimize cost-effectiveness, though no practical, precise, and accurate targeting tool exists (p245).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:9"
+    ],
+    "fromRecall": true,
+    "anchor": "p245",
+    "page": 245
+  },
+  {
+    "id": "ch17-study-10",
+    "chapter": "17",
+    "front": "Which activities of daily living (ADLs) are called late-loss ADLs?",
+    "back": "The late-loss ADLs are bed mobility, toileting, transferring, and eating; greater public LTSS support reduces institutional placement most effectively among older adults without significant impairment in these four tasks (p245).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:10"
+    ],
+    "fromRecall": true,
+    "anchor": "p245",
+    "page": 245
+  },
+  {
+    "id": "ch17-study-11",
+    "chapter": "17",
+    "front": "How do CAPABLE and MIND at Home differ in team composition and trial outcomes?",
+    "back": "CAPABLE unites an occupational therapist, nurse, and handyperson (5-month intervention) to improve ADLs and reduce hospital use, long-term care use, and overall health care costs (Szanton 2018); MIND at Home uses community health workers linked to a dementia-expert team to delay transition from home, reduce unmet needs, improve quality of life, and lower inpatient and LTSS costs (Samus 2014) (p239–p240, p243–p244).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:11"
+    ],
+    "fromRecall": true,
+    "anchor": "p239",
+    "page": 239
+  },
+  {
+    "id": "ch17-study-12",
+    "chapter": "17",
+    "front": "Which populations are targeted by preventive home visits versus home-based primary care (HBPC), and what defines the two axes of the home-care continuum?",
+    "back": "Preventive home visits target relatively robust, functionally independent older adults, whereas HBPC serves frailer, complex patients with chronic illness and functional disability. The care continuum spans nonmedical to medical intensity and chronic/longitudinal (months to years) to acute/episodic (days to weeks, with a discharge plan) care (p241).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:12"
+    ],
+    "fromRecall": true,
+    "anchor": "p241",
+    "page": 241
+  },
+  {
+    "id": "ch17-study-13",
+    "chapter": "17",
+    "front": "Under Israeli MoH rules, what separates Frail (תשוש), Mentally Frail (תשוש נפש), and Complex Nursing (סיעודי מורכב)?",
+    "back": "Frail (תשוש) needs partial ADL help and routes to Welfare—even with chronic dialysis or venous leg ulcers if mobile and continent; Mentally Frail (תשוש נפש) requires an ambulatory patient with dementia needing full ADL help and 24-hour safety supervision; Complex Nursing requires a two-layer rule (permanent Nursing or Mentally Frail PLUS a qualifying burden such as stage 3–4 pressure injury, tracheostomy even without suctioning, prolonged IV therapy, or chronic dialysis; stage ≤2 pressure injury or Foley catheter alone stays in standard Nursing) — Israeli MoH Procedure 0.2.1 & Circular 4/2010 (compare continuum matching on p240).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:13"
+    ],
+    "fromRecall": true,
+    "anchor": "p240",
+    "page": 240
+  },
+  {
+    "id": "ch17-study-14",
+    "chapter": "17",
+    "front": "In an Israeli general hospital, who is authorized to classify a MoH Code (קוד), rehabilitation status, and chronic mechanical ventilation?",
+    "back": "A hospital geriatrician classifies Nursing, Mentally Frail (no Code), and Complex Nursing; only the MoH District Geriatrician approves medical eligibility for a MoH Code (קוד); geriatricians or PM&R specialists classify Rehabilitation; and Chronic Mechanical Ventilation exceeds a geriatrician's authority and requires a respiratory ICU and/or pulmonology specialist — Israeli MoH Circular 26/2010 (compare team roles on p242).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:14"
+    ],
+    "fromRecall": true,
+    "anchor": "p242",
+    "page": 242
+  },
+  {
+    "id": "ch17-study-15",
+    "chapter": "17",
+    "front": "In Israel, who funds a nursing-ward resident's hearing aid or urology consult, and what are the newest Israeli nursing-benefit, institutionalization, and welfare-registration figures?",
+    "back": "The resident's health fund (קופת חולים) continues funding health-basket medications, specialist consultations, and medical equipment including hearing aids (Procedure 0.4.4). By end-2025, 392,000 (30% of pension-age; OECD 12%) received BTL nursing benefits (State Comptroller June 2026; vs. 362,119 / 28.9% end-2023 and 16.2% in 2015), 54,000 (4%) of adults 65+ lived in institutions (CBS 344/2026, end-2025; 1.7% in LTC institutions end-2023, Shnaton 2025), and 201,200 aged 65+ were registered with municipal social services in 2025 (CBS 344/2026; 16.3% / 204.7k end-2023 after the 2019 BTL transfer vs. 30.2% in 2015 exam data) (compare community preference on p237).",
+    "questionIds": [],
+    "recallKeys": [
+      "17s:15"
+    ],
+    "fromRecall": true,
+    "anchor": "p237",
+    "page": 237
   }
 ]
