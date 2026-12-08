@@ -538,6 +538,8 @@ Prevention of complications
 
 Skeletal-Related Events Intravenous bisphosphonates are effective for primary or secondary prevention of skeletal-related events (including pathologic fractures or painful lytic lesions requiring radiation). <span id="ch95-bone-protection"></span>Zoledronic acid and pamidronate are utilized in the United States. Denosumab, the RANK ligand inhibitor, is approved for patients with multiple myeloma and utilized in patients with renal impairment in whom bisphosphonates are contraindicated.
 
+> Current practice (not the book): in renal impairment denosumab carries a greater risk of severe, sometimes fatal hypocalcemia, most often with creatinine clearance below 30 mL/min or dialysis; correct hypocalcemia before starting, supplement calcium and vitamin D, and monitor calcium, especially in the first weeks — Xgeva prescribing information, 2026.
+
 Infection Prophylaxis Patients with multiple myeloma should receive the pneumococcal vaccine and annual influenza vaccinations. Patients receiving certain treatments should receive herpes zoster prophylaxis with acyclovir or valacyclovir. One randomized trial demonstrated a reduction in fever or early death in patients treated with levofloxacin for the first 3 months after diagnosis.
 
 Special issues

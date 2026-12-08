@@ -235,7 +235,7 @@ Book images cited by past exams. Tap an image to zoom.
 <ul>
 <li>LMWH has a lower incidence of heparin-induced thrombocytopenia than UFH, but is not suitable in significant kidney disease because it is renally cleared. <span class="hams-cite">(Ham's p. 184)</span></li>
 <li>In suspected or proven HIT, Ham's calls <strong>fondaparinux</strong> (high anti-Xa specificity) effective and lists the IIa inhibitors (dabigatran, hirudin, bivalirudin, argatroban) as approved; in the US labels argatroban is indicated for thrombosis in HIT, whereas dabigatran and fondaparinux carry no HIT indication (off-label there). Hirudin commonly induces antibodies with anaphylaxis risk on re-exposure; <strong>argatroban is safe in severe renal impairment</strong>. <span class="hams-cite">(Ham's p. 184)</span></li>
-<li>Bleeding on a factor Xa inhibitor without andexanet alfa available: give PCC or recombinant factor VIIa. <span class="hams-cite">(Ham's p. 184)</span></li>
+<li>Bleeding on a factor Xa inhibitor without andexanet alfa available: give PCC or recombinant factor VIIa. US sales of andexanet have since ended after the FDA judged its thrombotic risks to outweigh its benefits (Current practice line on reversal, above). <span class="hams-cite">(Ham's p. 184)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE epidemiology and diagnosis</strong></p>
 <ul>

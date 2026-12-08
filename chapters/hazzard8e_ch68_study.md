@@ -214,6 +214,7 @@ Nonpharmacologic options—including physical therapy (with low-impact aquatic e
 **Adjuvant drugs**
 
 - Printed coanalgesic doses in <a href="?chapter=68#book-table-68-8">Table 68-8</a> are duloxetine **20 to 60 mg** once daily, amitriptyline **10 to 50 mg** at bedtime, gabapentin **100 mg** at bedtime up to **900 mg** three times daily as needed, and pregabalin **25 mg** at bedtime up to **75 mg** three times daily as needed (<a href="?chapter=68#p1063">p1063</a>).
+  > Current practice (not the book): avoid duloxetine below a creatinine clearance of 30 mL/min, and reduce gabapentin and pregabalin below 60 mL/min — AGS Beers Criteria 2023, Table 6.
 
 - When persistent low-back pain still limits activity after physical therapy and simple analgesia, **duloxetine** is a reasonable choice: it can address musculoskeletal or neuropathic pain and coexisting depression (<a href="?chapter=68#p1063">p1063</a>). *Asked September 2024.*
 

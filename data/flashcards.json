@@ -2379,7 +2379,7 @@
     "id": "ch46-daily-nutritional-target",
     "chapter": "46",
     "front": "A 60-kg nursing-home resident losing weight has a stage 3 wound. What daily energy and protein intake do the healing targets imply?",
-    "back": "At 30–35 kcal/kg and 1.3–1.5 g protein/kg, about 1,800–2,100 kcal and 78–90 g protein/day. The WHS protein range starts at 1.25 g/kg. Individualize targets and check what the patient actually consumes. (p. 692)",
+    "back": "At 30–35 kcal/kg and 1.3–1.5 g protein/kg, about 1,800–2,100 kcal and 78–90 g protein/day. The WHS protein range starts at 1.25 g/kg. Individualize targets and check what the patient actually consumes. (p. 692) Current practice (not the book): the International Pressure Injury Guideline (4th edition, 2026) uses general dietary protein targets of 1.2–1.5 g/kg/day for older adults and, when energy needs cannot be measured, about 25–30 kcal/kg/day.",
     "page": 692,
     "anchor": "exam-mcq-06bc1c4a093014e7bcb4f943",
     "questionIds": [
@@ -9345,7 +9345,7 @@
     "id": "ch101-tb-before-anti-tnf",
     "chapter": "101",
     "front": "What infection screening precedes anticytokine (anti-TNF) therapy in rheumatoid arthritis?",
-    "back": "Screen all patients for latent tuberculosis with a Mantoux tuberculin skin test or interferon-gamma release assay (IGRA) plus a chest radiograph (treat LTBI ≥1 month before starting anti-TNF if positive), and screen for viral hepatitis (especially hepatitis B: HBsAg, anti-HBc, anti-HBs) to guide prophylaxis or monitoring. Hazzard 8e, p. 1617; Harrison 22e, pp. 2850–2851; EULAR 2022.",
+    "back": "Screen all patients for latent tuberculosis with a Mantoux tuberculin skin test or interferon-gamma release assay (IGRA) plus a chest radiograph (treat LTBI ≥1 month before starting anti-TNF if positive), and screen for viral hepatitis (especially hepatitis B: HBsAg, anti-HBc, anti-HBs) to guide prophylaxis or monitoring. Hazzard 8e, p. 1617; Harrison 22e, pp. 2850–2851; EULAR 2025.",
     "page": 1617,
     "anchor": "p1617",
     "questionIds": [
@@ -9474,7 +9474,7 @@
     "id": "ch105-pseudomonas-risk",
     "chapter": "105",
     "front": "When should Pseudomonas be suspected in an older adult with pneumonia?",
-    "back": "Severe COPD (FEV1 below 35%), multiple prior antibiotic courses, ICU admission and/or bronchiectasis, or prior colonization; overall it causes only 1% to 2%. Hazzard 8e, p. 1683.",
+    "back": "Severe COPD (FEV1 below 35% in Table 105-2 and the text; Figure 105-1 prints below 30%), multiple prior antibiotic courses, ICU admission and/or bronchiectasis, or prior colonization; overall it causes only 1% to 2%. Hazzard 8e, p. 1683.",
     "page": 1683,
     "anchor": "p1683",
     "questionIds": [

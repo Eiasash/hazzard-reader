@@ -212,6 +212,8 @@ As both increasing age and ADT place men at higher risk of osteoporosis, bisphos
 
 Denosumab is a monoclonal antibody directed against the RANK ligand to prevent pathologic fracture and osteopenia/osteoporosis. Denosumab was shown to be noninferior to zoledronic acid with respect to preventing skeletal-related events in men with mCRPC. Denosumab can be administered as a subcutaneous injection and used safely in patients with renal insufficiency.
 
+> Current practice (not the book): denosumab can cause severe, sometimes fatal hypocalcemia, most often with creatinine clearance below 30 mL/min or dialysis; correct hypocalcemia before starting, supplement calcium and vitamin D, and monitor calcium, especially in the first weeks — Xgeva prescribing information, 2026.
+
 Pain Control The majority of men with advanced prostate cancer have bone metastases, which are frequently very painful. Pain control is thus a critical issue in these patients and needs to be frequently monitored. Bone pain generally responds well to treatment with both nonsteroidal anti-inflammatory drugs and opioids, used alone or in combination. Although some older patients are very tolerant of narcotic analgesics, as a rule they should be started on low doses with careful
 
 <a id="p1419"></a>**[p. 1419]**
