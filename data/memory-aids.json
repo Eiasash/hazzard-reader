@@ -6320,159 +6320,340 @@
     ],
     "26s": [
       {
-        "title": "Core Medico-Legal Principles",
-        "mnemonic": "Duty, Dereliction, Damages, Direct cause",
-        "page": "362–368",
+        "title": "Regulation and malpractice liability",
+        "mnemonic": "Duty, breach, damage, causation: each proved by a preponderance (more likely than not); causation to a reasonable, not absolute, degree of medical certainty; punitive damages only in very rare reckless or malicious cases",
+        "page": "361–363",
         "groups": [
           {
-            "title": "Malpractice, Consent, Capacity & Confidentiality (p362–368)",
+            "title": "How professionals and facilities are regulated (p361–362)",
             "items": [
-              "Malpractice requires proving all four civil elements (duty of care, breach or dereliction of the applicable standard, compensable injury/damages, and direct causal connection); an adverse outcome alone such as a fall with injury does not establish negligence (Table 26-1, p362–363).",
-              "Civil malpractice claims use the preponderance-of-the-evidence standard (\"more likely than not\"); punitive damages are reserved for reckless or malicious conduct and are ordinarily excluded from liability insurance (p362–363).",
-              "A valid medical decision requires three elements: voluntariness (freedom from coercion), adequate information disclosure (problem, benefits, risks, alternatives, refusal consequences, uncertainty), and a capable decision maker (Table 26-3, p364–365).",
-              "Decisional capacity is functional and decision-specific rather than global, can fluctuate with acute illness or medications, and should be assessed at the patient's most lucid time using clear communication (Table 26-4, p365–366).",
-              "Confidentiality exceptions include patient permission or waiver, danger to others, reporting statutes, and judicial compulsion: a judge's court order can compel disclosure, whereas a clerk-issued subpoena is issued merely as an administrative, nondiscretionary matter (Table 26-5, p367–368)."
+              "Health professionals are regulated through licensure (initial and continuing standards required to practise), conditions attached to public payment, civil liability for malpractice and, for egregious intentional misconduct such as patient abuse or billing fraud, criminal law; in the US licensure is mainly a state matter (p361–362).",
+              "Facilities and agencies are regulated in the same ways: licensure, payment conditions, criminal prohibitions such as filing false claims, and civil liability for malpractice (p362)."
+            ]
+          },
+          {
+            "title": "Proving professional negligence (p362–363, Table 26-1)",
+            "items": [
+              "A plaintiff must prove four elements by a preponderance of the evidence, that is, more likely than not: a duty owed by the professional (a professional relationship existed), breach of the applicable standard of care, compensable damage or injury, and a causal link, both general and proximate, between the breach and the injury (p362, Table 26-1).",
+              "The professional does not guarantee particular results, let alone perfection, but doing one's best is not enough if care falls below the applicable standard, even when the error was unintentional (p362).",
+              "An adverse outcome such as a fall with injury does not by itself prove negligence, and a breach does not by itself prove that it caused the particular loss; each element must be proved (p362–363)."
+            ]
+          },
+          {
+            "title": "Damages and causation (p362–363)",
+            "items": [
+              "Compensatory damages are economic (lost income, past and future health care costs) and noneconomic (pain and suffering, mental anguish, grief); some juries have become more willing to award substantial noneconomic damages to older patients for lost ability to walk, drive or toilet independently (p362–363).",
+              "Punitive damages may be awarded only in very rare circumstances, for conduct that is reckless or malicious rather than merely negligent (for example serious pressure ulcers from a facility's demonstrated ongoing pattern of neglect), and liability insurance ordinarily does not cover them (p363).",
+              "Causation must be shown to a reasonable, not absolute, degree of medical certainty: the negligence was a substantial factor, or but for it the injury would not have happened, and no intervening, superseding (not reasonably foreseeable) force broke the chain, such as a patient's suicide after a negligently delayed cancer diagnosis (p363)."
             ]
           }
         ],
-        "note": "Israeli statutory rules (guardianship, enduring power of attorney, supported decision-making, temporary decision-maker, and mandatory driving reporting) are covered in dedicated Israeli law cards below.",
-        "source": "Hazzard 8e, p362–368",
+        "note": "US tort law. The exam's Israeli questions in this chapter concern consent, surrogates and reporting duties; they are in the Hebrew cards below.",
+        "source": "Hazzard 8e, p361–363, Table 26-1",
         "revisionGroup": "Malpractice & standard of care"
       },
       {
-        "title": "Clinical malpractice elements",
-        "mnemonic": "Four elements by preponderance; standard drifts from custom to reasonableness; guidelines cut both ways",
-        "page": "361–364",
+        "title": "Standard of care and clinical practice guidelines",
+        "mnemonic": "Custom of competent peers, then objective reasonableness (\"even their universal disregard will not excuse their omission\"); eight kinds of proof (Table 26-2); deviate from a guideline only with the reason documented",
+        "page": "363–364",
         "groups": [
           {
-            "title": "Proving malpractice (p362–363)",
+            "title": "From custom to reasonableness (p363)",
             "items": [
-              "Plaintiff proves by a preponderance of the evidence: (1) duty — a professional relationship existed; (2) breach — \"doing their best\" is not enough if care falls below the standard, but results are not guaranteed; (3) damage; (4) causal link (general and proximate)",
-              "Damages: economic (lost income, health costs) and noneconomic (pain, anguish); some juries have become more willing to award substantial noneconomic damages to older patients for lost ability to walk, drive or toilet; punitive damages only in very rare reckless or malicious cases (eg, a pattern of neglect causing pressure ulcers) and ordinarily not covered by liability insurance",
-              "Causation to a reasonable (not absolute) degree of medical certainty: \"substantial factor\" or \"but for\" and no intervening, superseding, not reasonably foreseeable force (eg, suicide after delayed cancer diagnosis)"
+              "Legal standards of care were built mainly by courts, case by case; traditionally a professional is held to the knowledge and skill ordinarily possessed by competent peers in similar circumstances, judged in most US states on a national rather than a local basis (p363).",
+              "There is a significant trend in many states toward an objective standard of reasonableness that may exceed customary practice; courts adopting it often quote Judge Learned Hand: there are precautions so imperative that even their universal disregard will not excuse their omission (p363)."
             ]
           },
           {
-            "title": "Standard of care (p363–364)",
+            "title": "Proof of reasonable care and the role of guidelines (p363–364, Table 26-2)",
             "items": [
-              "Traditionally the custom of competent peers (mostly a national standard); a significant trend in many states toward objective reasonableness, which may exceed customary practice (Judge Learned Hand)",
-              "Evidence of reasonable care: expert testimony, codes of ethics, journal literature, textbooks, PDR and package inserts, statutes or regulations, voluntary accreditation standards, clinical practice guidelines",
-              "Courts increasingly admit validated guidelines for either side; deviation may be permissible for a particular patient but document the justification; at least a dozen states enacted COVID-19 liability immunity"
+              "Besides expert testimony, the parties may introduce professional codes of ethics, medical journal literature, textbooks (learned treatises), the Physician's Desk Reference and package inserts, relevant statutes or regulations, voluntary accreditation standards and clinical practice guidelines (p363, Table 26-2).",
+              "The Institute of Medicine defines clinical practice guidelines (CPGs) as systematically developed statements to assist practitioner and patient decisions about appropriate health care for specific clinical circumstances; deviation may be permissible for a particular patient, but the justification should be documented (p364).",
+              "Courts show a growing tendency to admit properly validated guidelines as evidence for either side, and plaintiffs' attorneys weigh compliance or deviation when deciding whether to sue and how to settle (p364).",
+              "Choosing Wisely, from the American Board of Internal Medicine Foundation and Consumer Reports, encourages shared decisions about care that is evidence-based, not duplicative and necessary for the particular patient (p364).",
+              "In the US at least a dozen states enacted COVID-19 liability immunity for providers; Congress considered but did not pass national legislation (p364)."
             ]
           }
         ],
         "note": "",
-        "source": "Hazzard 8e, Tables 26-1 and 26-2, p361–364",
+        "source": "Hazzard 8e, p363–364, Table 26-2",
         "revisionGroup": "Malpractice & standard of care"
       },
       {
-        "title": "Informed consent and decisional capacity",
-        "mnemonic": "Voluntary + informed + capable; capacity = communicate, reasons, logic, appreciate, comprehend",
-        "page": "364–366",
+        "title": "Informed consent",
+        "mnemonic": "Voluntary + informed + capable (Table 26-3); disclose diagnosis, benefits, risks, alternatives and refusal, and consider complementary options, cost, own record and uncertainty; implied for routine acts, express for intrusive ones",
+        "page": "364–365",
         "groups": [
           {
-            "title": "Informed consent (p364–365)",
+            "title": "Three elements of a valid decision (p364, Table 26-3)",
             "items": [
-              "Rooted in autonomy; liability usually in negligence, rarely battery; disclose diagnosis, expected benefits, risks (likelihood and severity), alternatives including complementary ones, risks and benefits of refusal, cost implications, level of uncertainty",
-              "Two disclosure standards: reasonable professional (custom) vs materiality (what a reasonable patient would want); states are approximately evenly split",
-              "Implied consent (behavior) suits routine, noninvasive, non-risky acts such as taking BP; it is not an exception to informed consent; express consent for intrusive or riskier interventions — spoken consent is legally adequate in most cases, but consider a separate signed form plus a progress note for particularly risky ones"
+              "Informed consent is the legal component of shared decision-making and rests on the ethical principle of autonomy; intervening without effective consent creates civil liability, usually in negligence and in rare cases in battery (p364).",
+              "A decision to accept or refuse an intervention is legally valid only if it is voluntary (not dictated by force, fraud, duress or coercion), informed, and made by a competent, capable decision maker (p364, Table 26-3)."
             ]
           },
           {
-            "title": "Capacity (p365–366)",
+            "title": "What to disclose (p364–365)",
             "items": [
-              "Incapacity does not relieve the professional of the duty to obtain consent — work with a surrogate",
-              "Functional questions: can the person communicate a decision, give reasons, base them on logical and factually accurate premises, appreciate the ramifications for themselves, and comprehend practical implications",
-              "Decision-specific, not all-or-nothing; partial capacity with support is possible; may fluctuate with time of day, location, acute illness, others present and medications — discuss under the most lucid circumstances"
+              "The basic disclosure covers the diagnosis or nature of the problem, the nature and expected benefits of the intervention, reasonably foreseeable risks with their likelihood and severity, reasonable alternatives with their risks and benefits, and the risks and benefits of refusing (p365).",
+              "The professional should seriously consider also disclosing complementary-medicine alternatives, cost implications, professional-specific information such as his own track record or financial incentives, and the level of medical uncertainty (p365; Table 26-3, p364).",
+              "In the US two disclosure standards compete, the reasonable professional (medical custom) standard and the materiality (reasonable patient) standard, and the states are approximately evenly split between them (p364–365)."
+            ]
+          },
+          {
+            "title": "Implied and express consent (p365)",
+            "items": [
+              "Implied consent is given by behavior, when the patient voluntarily submits to an intervention in a way the professional can reasonably rely on; it suits most routine, noninvasive, non-risky interventions such as taking blood pressure, and it is a form of consent, not an exception to it (p365).",
+              "Express consent, spoken or written, is more appropriate when the intervention is intrusive or significantly riskier than everyday life; in the US spoken consent is legally adequate apart from a few statutory exceptions such as HIV testing, but for particularly intrusive or risky interventions a separate signed form plus a progress note should be considered (p365)."
+            ]
+          }
+        ],
+        "note": "Israeli consent law (Patient's Rights Law, sections 13 to 16 and the First Schedule) is in the Hebrew card below.",
+        "source": "Hazzard 8e, p364–365, Table 26-3",
+        "revisionGroup": "Valid decisions & capacity"
+      },
+      {
+        "title": "Decisional capacity",
+        "mnemonic": "Communicate, give reasons, reason logically from true facts, appreciate that it applies to me, comprehend the practical implications: for this decision, at the most lucid time",
+        "page": "365–366",
+        "groups": [
+          {
+            "title": "The functional assessment (p365, Table 26-4)",
+            "items": [
+              "When a patient lacks adequate decisional capacity, the professional is not relieved of the duty to obtain informed consent but must work with someone willing to act as a surrogate (p365).",
+              "Capacity is a functional inquiry: can the person make and communicate a decision, give reasons for it, base those reasons on logical reasoning from factually accurate premises, appreciate the likely risks and benefits and that they apply to him, and comprehend the practical implications of the choices (p365, Table 26-4).",
+              "Hazzard's chapter 10 groups the same abilities as four elements: understanding, appreciation, reasoning and expressing a choice (p152, Table 10-1)."
+            ]
+          },
+          {
+            "title": "Decision-specific and fluctuating (p365–366)",
+            "items": [
+              "Capacity is judged decision by decision, not globally or all-or-nothing; a person may be capable of some decisions but not others, and partial capacity with adequate support from family or friends is possible (p365).",
+              "Capacity may fluctuate with the time of day, day of the week, location, acute and transient physical problems, the people present and medication reactions; adjust what can be adjusted, such as the timing of drugs, so the discussion happens under the most lucid circumstances possible (p365–366).",
+              "Capacity is a clinical judgment that physicians usually make; competence is a legal finding made by a court, after which a guardian is appointed for the areas found incompetent (p152; Harrison 22e, p3877).",
+              "Standard tests of cognitive function correlate poorly with the capacity to consent to a specific intervention, so a screening score alone does not settle capacity (Harrison 22e, p3877)."
             ]
           }
         ],
         "note": "",
-        "source": "Hazzard 8e, Tables 26-3 and 26-4, p364–366",
-        "revisionGroup": "Valid decisions & capacity",
-        "revisionRepeats": [
-          "1.2",
-          "2.1",
-          "2.2"
-        ]
+        "source": "Hazzard 8e, p365–366, Table 26-4; p152; Harrison 22e, p3877",
+        "revisionGroup": "Valid decisions & capacity"
       },
       {
-        "title": "Advance planning, surrogates, and confidentiality",
-        "mnemonic": "Best interests (older view) was replaced by Substituted judgment (modern, whenever feasible); Confidentiality & statutory exceptions",
-        "page": "366–368",
+        "title": "Advance planning, surrogates and guardianship",
+        "mnemonic": "Proxy (agent) and instruction (living will) together; substituted judgment before best interests; court guardianship only after mediation or an ethics committee has failed",
+        "page": "366–367",
         "groups": [
           {
-            "title": "Surrogate decision-making & Israeli legal framework",
+            "title": "Advance directives (p366)",
             "items": [
-              "Modern proxy standard whenever realistically feasible: substituted judgment (the decision the patient would make, by the patient’s own preferences and values), replacing the older best-interests view (p366).",
-              "For the Israeli rules, see [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate — §§14א–14ב](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).",
-              "For the Israeli rules, see [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).",
-              "For the Israeli rules, see [physical restraints — MoH circular 15/2009](?chapter=laws&lawCard=moh-physical-restraint-15-2009#law-card-moh-physical-restraint-15-2009). For the Israeli rules, see [elder-mistreatment procedure — MoH circular 22/2003](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12). For the Israeli rules, see [driver health-reporting obligation — MoH circular 6/2023](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13)."
+              "While still capable, a person may execute instruments that delegate or direct future medical decisions; oral advance directives are theoretically legally valid, but written versions should be encouraged so that family and professionals respect them (p366).",
+              "A proxy directive names an agent and an instruction directive (living will) records treatment wishes; the two are not mutually exclusive and may be executed together, because the living will helps the agent apply the patient's substituted judgment (p366).",
+              "In the US a durable power of attorney for health care may be immediate (effective as soon as the agent is named) or springing (effective only on a specified event, such as a declaration of incapacity by a designated number of examining physicians); the patient should be told when clinicians treat the authority as having sprung so he can protest (p366)."
+            ]
+          },
+          {
+            "title": "Surrogates and guardianship (p366)",
+            "items": [
+              "Where no directive exists, most US states have family consent statutes listing relatives in a stated preference order; the procedure usually documents unanimous agreement among the attending physician, the specified relatives and sometimes consultant physicians (p366).",
+              "Court guardianship or conservatorship, which gives decision-making power to a single surrogate, may be advisable when no lawful surrogate route exists or the family strongly and irreconcilably disagrees, but it should not be started until less formal approaches, such as mediation or an institutional ethics committee or consultation service, have been exhausted (p366).",
+              "In the past a surrogate decided by the patient's best interests; the modern approach, whenever realistically feasible, is substituted judgment, the decision the patient would make by his own preferences and values, although many proxies, even close relatives, cannot accurately predict those wishes (p366; Harrison 22e, p88)."
+            ]
+          },
+          {
+            "title": "Portable medical orders in the US (p366–367)",
+            "items": [
+              "In the US, Physician Orders for Life-Sustaining Treatment (POLST) turn a patient's treatment wishes into a written physician's order, which is substantially more likely to be honored; unlike an advance directive, a POLST is appropriate only for a patient so seriously ill that a physician would not be surprised if the patient died within the next year or two (p366–367)."
             ]
           }
         ],
-        "note": "",
-        "source": "Hazzard 8e, Table 26-5, p366–368",
-        "revisionGroup": "Plan before incapacity",
-        "revisionRepeats": [
-          "1.1"
-        ]
+        "note": "The Israeli instruments (enduring and medical power of attorney, temporary medical decision maker, guardianship, supported decision-making and the Dying Patient Law directives) are in the Hebrew cards below.",
+        "source": "Hazzard 8e, p366–367; p155; Harrison 22e, p88",
+        "revisionGroup": "Plan before incapacity"
       },
       {
-        "title": "Israeli Guardianship, Supported Decision-Making, Temporary Decision-Maker & Urgent Enduring POA (MoH / Justice Ministry) — not from Hazzard",
-        "mnemonic": "Least-restrictive ladder: Capable patient, then Supporter (assists, NEVER decides), then Enduring POA (trained lawyer; medical-only by MD/SW/psych/RN/any lawyer), then Temporary Decision-Maker (up to 6 mo, urgent care, SW + director), then Court Guardian (5 specialist fields certify)",
+        "title": "Confidentiality and its exceptions",
+        "mnemonic": "Waiver, danger to others, reporting statutes, court order and, in the US, HIPAA treatment-payment-operations: five exceptions (Table 26-5)",
+        "page": "367–368",
         "groups": [
           {
-            "title": "Medical guardianship & specialist certificate (MoH Circular 10/2006; Legal Capacity Law §§33–33A)",
+            "title": "The duty and its exceptions (p367–368, Table 26-5)",
             "items": [
-              "Before requesting guardianship, rule out reversible acute confusion (e.g., delirium or uremia) and verify no deposited enduring POA or less-restrictive alternative exists; under §33A the court will not appoint a guardian if a deposited enduring POA covers the matter or a less-restrictive tool (such as supported decision-making) suffices.",
-              "Circular 10/2006 governs non-urgent guardianship in long-term or institutional care (urgent tracks are handled separately); a caring relative is preferred over a guardianship corporation.",
-              "Five specialist fields may issue the medical certificate (Annex 1, §9.3.1): geriatrics, psychiatry, neurology, family medicine, or internal medicine (preferably in the specialty relevant to the underlying illness and familiar with the patient).",
-              "Certificate contents (§9.3.2): plain Hebrew understandable to non-physicians, English and Hebrew diagnosis, history and exam, cognitive and behavioral status (concentration, orientation to time and place), urgency and risk of delay, patient insight, recommended duration, and summary."
+              "Professionals owe patients a fiduciary duty to keep in confidence the sensitive information entrusted to them in the professional relationship (p367).",
+              "The exceptions are patient permission (waiver), danger to others, mandatory or permissive reporting statutes, legal process (a court order) and, in the US, HIPAA's treatment, payment and health care operations (p367–368, Table 26-5).",
+              "Patients waive confidentiality daily so that payers, quality auditors and authorized surrogates receive information, and each patient implicitly permits sharing within the treating team; failures of communication among providers can themselves ground negligence claims (p367)."
             ]
           },
           {
-            "title": "Temporary medical decision-maker (Patient's Rights Law §§14A–14C, 2024; MoH Directive 15.02.2024)",
+            "title": "Danger to others, reporting duties and legal process (p367–368)",
             "items": [
-              "2024 statutory alternative to urgent court guardianship for an adult needing urgent medical treatment (excluding psychiatric hospitalization/ward, and distinct from §15(3) life-threatening emergency care by 3 physicians) who cannot give informed consent even with accessibility accommodations.",
-              "Workflow: a specialist physician at the treating institution certifies urgency and incapacity; the institution's social worker verifies no active medical guardian or active POA, obtains the candidate's written declaration (Annex A), and secures written approval (Annex B) from the institution director or designee (in an HMO, the district physician or designee).",
-              "Who receives temporary approval (§14B): if a deposited enduring POA (not yet confirmed active) or advance guardianship directive (§35A) exists, approval goes to the named person. Otherwise, statutory family priority applies: spouse, then adult child, then parent, then adult sibling (family may agree on one or more acting jointly or jointly-and-severally, or depart from priority; family disagreement requires court referral).",
-              "Validity and safeguards: valid for up to 6 months across hospital and community treatments, provided clinicians re-verify incapacity before every treatment and reassess capacity before discharge; expires automatically upon court filing, guardian appointment, or enduring POA activation."
-            ]
-          },
-          {
-            "title": "Enduring Power of Attorney (EPOA) & medical-only POA (Legal Capacity Law §§32A–32LG; Justice Ministry Guide)",
-            "items": [
-              "General, financial, or personal EPOA (§32יד): adult principal (age 18+) with capacity must sign before a lawyer who completed mandatory Guardian General training and has no personal interest; neither the drafting lawyer nor paid medical, social, nursing, rehabilitation or housing providers (unless a relative for housing) may serve as agent. Deposit with the Guardian General is mandatory for validity (§32יז(א)), free of charge, with 3-year reminders until activation.",
-              "Medical-only enduring POA (Form D, §32טו): may be executed before any lawyer (special training not required) OR a licensed physician, social worker, registered psychologist, or registered nurse (one qualified professional suffices, plus agent's signed consent). If NOT deposited with the Guardian General, it remains valid for 1 year (and continues if activated within that year, §32יז(ב)).",
-              "Exclusions and limits: does NOT cover Dying Patient Act 2005 directives (requires a separate form, §32ו(ב)(5)); psychiatric hospitalization or treatment against contemporaneous objection requires explicit authorization signed also before a psychiatrist (valid up to 48 hours of admission, §32ו(ג)(2)); for substantial medical or personal matters an agent cannot override the principal's current objection (§32ט(ה)); multiple agents act jointly by default unless jointly-and-severally is specified.",
-              "Standard activation (§32יט): takes effect when the principal ceases to understand the matter; default trigger is an expert medical opinion unless the principal specified another method, and NEVER the agent's sole discretion. Agent must notify the principal and designated informed persons and submit a declaration to the Guardian General for confirmation."
-            ]
-          },
-          {
-            "title": "Urgent hospital activation of enduring POA (Joint MoH & Guardian General Directive, 07.08.2023)",
-            "items": [
-              "Always assess the patient first: if the patient can understand and consent to the procedure, the patient decides even when an enduring POA exists.",
-              "Standard activation via Guardian General confirmation usually takes up to 3 business days; in exceptional urgent hospital cases where treatment cannot wait, clinicians may rely on the named agent's consent immediately if treating physicians determine the patient lacks capacity, the procedure is urgently needed, and activation matches the patient's wishes in the EPOA.",
-              "Required documentation: agent presents the EPOA and signs a written commitment to promptly obtain formal activation from the Guardian General (if multiple agents act jointly, all must consent and sign); file a copy of the EPOA and commitment in the chart, supply needed medical certificates, and after 5 days attach Guardian General confirmation or document the reason for delay."
-            ]
-          },
-          {
-            "title": "Supported decision-making (Legal Capacity Law §67ב; Justice Ministry Supporter Guide)",
-            "items": [
-              "Court-appointed supporter for an adult who has difficulty deciding alone but CAN make decisions with tailored support (plain language, accessibility accommodations, mediation).",
-              "Permitted roles (§67ב(א)–(ב)): obtain information from institutions on the person's behalf, explain information, alternatives, and consequences in plain language, help communicate the person's choices to third parties, and carry out authorized actions at the person's request to implement decisions the person has already made.",
-              "Absolute statutory boundary (§67ב(ג)): a supporter NEVER makes decisions for the person and cannot sign informed consent for surgery or make new medical or financial decisions as a surrogate.",
-              "If progressive dementia renders the person unable to decide even with support, the supporter cannot informally expand authority; the court must be notified of the material change and a lawful surrogate pathway (EPOA, temporary medical decision-maker, or guardianship) must be used."
+              "Confidentiality may be outweighed when a patient with serious sensory or cognitive impairments insists on continuing to drive or keeps loaded firearms at home; in the US the reporting route varies by state law (p367).",
+              "In the US state statutes may mandate reporting a reasonable suspicion of elder mistreatment or neglect (in many states including self-neglect), domestic violence, infectious diseases, and births and deaths; a few states instead encourage voluntary reporting with immunity for good-faith reports (p367).",
+              "A judge's court order can compel disclosure and may override a testimonial privilege, whereas a subpoena is issued by the court clerk simply as an administrative, nondiscretionary matter (p368)."
             ]
           }
         ],
+        "note": "The Israeli duties (Patient's Rights Law section 20, Penal Law section 368D, Traffic Ordinance section 12B) are in the Hebrew cards below.",
+        "source": "Hazzard 8e, p367–368, Table 26-5",
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 91,
+            "questionId": "mcq-892e75ca458f60b67b249129"
+          }
+        ],
+        "revisionGroup": "Confidentiality and its exceptions"
+      },
+      {
+        "title": "הסכמה מדעת וטיפול ללא הסכמה (חוק זכויות החולה, סעיפים 13–16) — not from Hazzard",
+        "mnemonic": "בכתב, בעל פה או בהתנהגות, אבל טיפול שבתוספת הראשונה (ניתוח, צנתור כלי דם, דיאליזה, הקרנות, הפריה, כימותרפיה) בכתב; חירום בטיפול שבתוספת: שלושה רופאים",
+        "groups": [
+          {
+            "title": "הסכמה מדעת (סעיפים 13–14)",
+            "items": [
+              "לא יינתן טיפול רפואי אלא בהסכמה מדעת; המטפל מוסר את האבחנה והסָכוּת, את מהות הטיפול, מטרתו, התועלת הצפויה והסיכויים, את הסיכונים ובהם תופעות לוואי, כאב ואי נוחות, את הסיכויים והסיכונים של חלופות או של היעדר טיפול, ואת היות הטיפול חדשני (סעיף 13(א)–(ב)).",
+              "המידע נמסר מוקדם ככל האפשר ובאופן שיאפשר למטופל להחליט בדרך של בחירה מרצון ואי תלות (סעיף 13(ג)).",
+              "הסכמה מדעת יכולה להיות בכתב, בעל פה או בדרך של התנהגות; לטיפול המנוי בתוספת הראשונה היא ניתנת במסמך בכתב הכולל את תמצית ההסבר, ובמצב חירום רפואי אפשר בעל פה ובלבד שתתועד בכתב סמוך ככל האפשר (סעיף 14(א), (ב), (ד)).",
+              "התוספת הראשונה מונה ניתוחים (למעט כירורגיה זעירה), צינתורים של כלי דם, דיאליזה, טיפול בקרינה מייננת, הפריה חוץ־גופית וכימותרפיה לטיפול בתהליכים ממאירים."
+            ]
+          },
+          {
+            "title": "טיפול ללא הסכמה ומינוי בא כוח (סעיפים 15–16)",
+            "items": [
+              "טיפול שאינו בתוספת הראשונה מותר בלי הסכמה כשמצב המטופל אינו מאפשר הסכמה, לא ידוע על התנגדות שלו, של אפוטרופסו, של מיופה כוחו או של מקבל ההחלטות הזמני, ואין אפשרות לקבל את הסכמתם (סעיף 15(1)).",
+              "כשנשקפת למטופל סכנה חמורה והוא מתנגד, ועדת האתיקה, לאחר ששמעה אותו, רשאית לאשר טיפול אם נמסר לו המידע, צפוי שיפור ניכר במצבו ויש יסוד סביר להניח שיסכים למפרע (סעיף 15(2)).",
+              "במצב חירום רפואי מותר טיפול דחוף בלי הסכמה אם נסיבות החירום אינן מאפשרות לקבלה; טיפול המנוי בתוספת הראשונה ניתן אז בהסכמת שלושה רופאים, אלא אם גם זאת נסיבות החירום אינן מאפשרות (סעיף 15(3)).",
+              "מטופל רשאי למנות בא כוח שיסכים במקומו לטיפול, באמצעות ייפוי כוח מתמשך לעניינים אישיים הכולל ענייני בריאות או ייפוי כוח רפואי (סעיף 16(א))."
+            ]
+          }
+        ],
+        "note": "קרבה משפחתית לבדה אינה מסמיכה להסכים בשם בגיר; הסכמה טלפונית או בעל פה של קרוב אינה תחליף לנציג מוסמך ולמסמך בכתב בטיפול שבתוספת הראשונה.",
+        "source": "חוק זכויות החולה, התשנ״ו–1996 (נוסח משולב, נבו, 06.04.2025), סעיפים 13–16 והתוספת הראשונה",
         "tested": [
           {
             "sitting": "2021-Dec",
             "number": 3,
             "questionId": "mcq-2a733ae05cc2358d92d04f65"
+          }
+        ],
+        "revisionGroup": "Valid decisions & capacity"
+      },
+      {
+        "title": "אפוטרופסות ותעודת רופא מומחה (חוק הכשרות, סעיפים 33–35א; חוזר 10/2006) — not from Hazzard",
+        "mnemonic": "אפוטרופוס הוא מוצא אחרון (סעיף 33א): לא כשהופקד ייפוי כוח באותם עניינים ולא כשיש דרך מגבילה פחות; חמישה תחומים חותמים על התעודה: גריאטריה, פסיכיאטריה, נוירולוגיה, רפואת משפחה, רפואה פנימית",
+        "groups": [
+          {
+            "title": "מתי ממנים אפוטרופוס לבגיר (סעיפים 33–33א, 35א)",
+            "items": [
+              "בית המשפט רשאי למנות אפוטרופוס לבגיר שאינו יכול, דרך קבע או דרך ארעי, לדאוג לענייניו, ואין מי שמוסמך ומוכן לדאוג להם במקומו; הבקשה מוגשת בידי בן זוג, קרוב או היועץ המשפטי לממשלה (סעיף 33).",
+              "בית המשפט לא ימנה אפוטרופוס לבגיר אלא אם בלי מינוי עלולים להיפגע זכויותיו, לא הופקד ייפוי כוח מתמשך באותם עניינים, ולא ניתן להשיג את המטרה בדרך המגבילה פחות, לרבות מינוי תומך בקבלת החלטות (סעיף 33א(א)).",
+              "המינוי מפרט עניין מסוים, עניינים רפואיים, אישיים או ענייני רכוש, ובית המשפט מצמצם ככל האפשר את העניינים שנמסרים לאפוטרופוס ושוקל לצמצם את תקופת המינוי (סעיף 33א(ד)–(ו)).",
+              "בגיר בעל כשירות רשאי לתת הנחיות מקדימות לצורך מינוי אפוטרופוס, שבהן יפרט מי ימונה לו ומה רצונו לגבי החלטות עתידיות; הן נחתמות בפני עורך דין ומופקדות אצל האפוטרופוס הכללי (סעיף 35א)."
+            ]
           },
+          {
+            "title": "תעודת רופא מומחה (חוזר מינהל רפואה 10/2006)",
+            "items": [
+              "החוזר מסדיר מינוי אפוטרופוס במוסדות לאשפוז ממושך אך ורק במקרים שאינם דחופים; מקרים דחופים הופנו לבית המשפט לאישור פעולה רפואית דחופה (חוזר 31/99), ומאז 2024 קיים גם מסלול מקבל ההחלטות הזמני (סעיפים 1–2).",
+              "את תעודת הרופא המומחה עורך רופא מומחה באחד מחמישה תחומים: גריאטריה, פסיכיאטריה, נוירולוגיה, רפואת משפחה או רפואה פנימית; מומלץ מומחה בתחום הרלוונטי למחלה שגורמת למצב, שמכיר את המטופל ומטפל בו לאורך זמן (סעיף 9.3.1).",
+              "התעודה כתובה בנוסח ברור ופשוט שגם מי שאינו רופא יבין, וכוללת אבחנה בעברית ובאנגלית, תולדות המחלה ומהלך הבדיקה, מצב קוגניטיבי והתנהגותי (ריכוז, התמצאות בזמן ובמקום), מידת הדחיפות והסיכון בעיכוב, מידת התובנה של הנבדק למצבו, תקופת מינוי מומלצת וסיכום (סעיף 9.3.2).",
+              "לבקשה מצורפים דו״ח סוציאלי או תסקיר פקיד סעד, הסכמות בכתב של המועמד ושל בני המשפחה, ותצהיר; עדיפות לבן משפחה או לאדם אחר הדואג למטופל, ובהיעדרו לתאגיד שהוסמך בידי משרד הרווחה (סעיפים 9.3.3–9.3.5)."
+            ]
+          }
+        ],
+        "note": "כשהפגיעה בכשירות משתנה או הפיכה, למשל בבלבול על רקע אורמיה, בודקים שוב את היכולת להחליט בעניין המסוים ודוחים החלטות ככל האפשר (Harrison 22e, עמ׳ 71).",
+        "source": "חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962 (נוסח משולב, נבו, 19.01.2026), סעיפים 33, 33א, 35א; משרד הבריאות, חוזר מינהל רפואה 10/2006",
+        "tested": [
+          {
+            "sitting": "2021-Dec",
+            "number": 3,
+            "questionId": "mcq-2a733ae05cc2358d92d04f65"
+          }
+        ],
+        "revisionGroup": "Plan before incapacity"
+      },
+      {
+        "title": "מקבל החלטות זמני לעניינים רפואיים (חוק זכויות החולה, סעיפים 14א–14ג; חוזר 15.02.2024) — not from Hazzard",
+        "mnemonic": "רופא מומחה קובע דחיפות וחוסר יכולת, העובד הסוציאלי מאשר בכתב באישור מנהל המוסד; בן זוג, ילד, הורה, אח; תקף שישה חודשים",
+        "groups": [
+          {
+            "title": "תנאים ואישור (סעיף 14א)",
+            "items": [
+              "המסלול נועד לטיפול רפואי דחוף בבגיר שאינו מסוגל להבין בענייניו הרפואיים ולתת הסכמה מדעת גם עם התאמות נגישות, כחלופה לפנייה לבית המשפט; הוא אינו חל על אשפוז בבית חולים או במחלקה פסיכיאטריים, והוא נפרד ממצב חירום שבו נדרשת הסכמת שלושה רופאים (סעיף 14א(א); חוזר 15.02.2024, סעיף 1).",
+              "רופא מומחה במוסד שבו יינתן הטיפול קובע את הדחיפות ואת חוסר היכולת; אם אין מיופה כוח או אפוטרופוס לעניינים רפואיים, העובד הסוציאלי במוסד נותן אישור בכתב באישור מנהל המוסד או מי שהסמיך, ובקופת חולים באישור הרופא המחוזי או מי שהסמיך (סעיף 14א(א)–(ב)).",
+              "האישור ניתן רק אם המטופל לא התנגד, והמועמד הסכים בכתב והצהיר שהתנאים מתקיימים (נספח א׳ לחוזר); מנהל המוסד חותם על האישור (נספח ב׳) (סעיף 14א(ב); חוזר, סעיפים 4ו–4ז)."
+            ]
+          },
+          {
+            "title": "מי מקבל את האישור (סעיף 14ב)",
+            "items": [
+              "סדר הקדימויות הוא בן זוג, אחריו ילד, אחריו הורה ואחריו אח; אם אין מתאים ומעוניין במדרג עוברים לבא אחריו, ובני המשפחה רשאים להסכים על מי שאינו לפי הסדר, או על כמה שיפעלו ביחד או לחוד (סעיף 14ב(א)–(ד)).",
+              "אם הופקד ייפוי כוח מתמשך שטרם אושרה כניסתו לתוקף, או שהמטופל ציין בהנחיות מקדימות לפי סעיף 35א מי ימונה לו לאפוטרופוס, האישור ניתן לאדם ששמו פורט במסמך (סעיף 14ב(ה)); כשאין הסכמה במשפחה פונים לערכאה (חוזר, סעיף 7)."
+            ]
+          },
+          {
+            "title": "תוקף, השהיה ופקיעה (סעיפים 14א(ג), 14ב(ו))",
+            "items": [
+              "האישור עומד בתוקפו שישה חודשים מיום שניתן ומכסה כל טיפול נדרש, גם בקהילה, ובלבד שלפני כל טיפול מוודאים שהמטופל עדיין אינו מסוגל להסכים בעצמו, ולפני השחרור בוחנים שוב את הכשירות (סעיף 14א(ג), (ו); חוזר, סעיפים 4ט–4י).",
+              "הודעה על כוונה להגיש בקשה למינוי אפוטרופוס אחר לעניינים רפואיים משהה את האישור 24 שעות; הגשת בקשה כזו, מינוי אפוטרופוס לעניינים רפואיים או כניסת ייפוי כוח הכולל ענייני בריאות לתוקף מפקיעים אותו (סעיף 14ב(ו)).",
+              "מקבל החלטות זמני, כמו אפוטרופוס ממונה, אינו מוסמך לייצג את המטופל בעניינים שחוק החולה הנוטה למות חל עליהם (חוק החולה הנוטה למות, סעיף 57)."
+            ]
+          }
+        ],
+        "note": "המסלול קיים מאז תיקון 16 לחוק זכויות החולה, שאושר ב־15.01.2024; בשאלות משנים קודמות הוא עוד לא היה קיים.",
+        "source": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 14א–14ג (תיקון 16, 2024); משרד הבריאות, חטיבת הרפואה, מקבל החלטות זמני לעניינים רפואיים, 15.02.2024; חוק החולה הנוטה למות, סעיף 57",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 46,
+            "questionId": "mcq-ecd64ab60c729ac9474151bc"
+          }
+        ],
+        "revisionGroup": "Plan before incapacity"
+      },
+      {
+        "title": "ייפוי כוח מתמשך וייפוי כוח רפואי (חוק הכשרות, סעיפים 32א–32לה; הנחיה 07.08.2023) — not from Hazzard",
+        "mnemonic": "כללי או רכוש: עורך דין שהוכשר; רפואי בלבד: רופא, עובד סוציאלי, פסיכולוג, אח או אחות, או עורך דין; רפואי שלא הופקד: שנה; נכנס לתוקף כשהממנה חדל להבין, ולעולם לא לפי החלטת מיופה הכוח לבדו",
+        "groups": [
+          {
+            "title": "עריכה וחתימה (סעיפים 32ב–32ג, 32יד–32טו)",
+            "items": [
+              "בגיר בעל כשירות, כלומר מי שמלאו לו 18 ומבין את משמעות המסמך, רשאי למנות מיופה כוח אחד או יותר לעניינים אישיים ובהם בריאות, לענייני רכוש או לשניהם; ייפוי כוח לכלל העניינים האישיים חל גם על ענייני בריאות אלא אם סויגו במפורש (סעיפים 3, 32ב, 32יג(ג)).",
+              "מיופה הכוח הוא יחיד שמלאו לו 18, שאינו נותן לממנה טיפול רפואי, סוציאלי, סיעודי או שיקומי בתשלום, אינו מספק לו מגורים בתשלום (אלא אם הוא קרוב) ואינו עורך הדין או בעל המקצוע שלפניו נערך המסמך; אדם לא יהיה מיופה כוח של יותר משלושה אנשים אלא אם הוא קרובם (סעיף 32ג).",
+              "ייפוי כוח מתמשך נחתם בפני עורך דין שעבר הכשרה לעריכת ייפוי כוח מתמשך ואין לו עניין אישי בו, ומצורפת הסכמת מיופה הכוח שנחתמה בפני עורך דין (סעיף 32יד).",
+              "ייפוי כוח רפואי, לענייני בריאות בלבד, יכול להיחתם בפני רופא מורשה, עובד סוציאלי, פסיכולוג רשום, אח או אחות מוסמכים, או בפני עורך דין גם בלי ההכשרה המיוחדת; די בבעל מקצוע אחד, שמאשר שהממנה הבין את המשמעות ונתן אותו בהסכמה חופשית (סעיף 32טו(א), (ג))."
+            ]
+          },
+          {
+            "title": "הפקדה וכניסה לתוקף (סעיפים 32יז–32כא)",
+            "items": [
+              "ההפקדה אצל האפוטרופוס הכללי היא תנאי מוקדם לכניסה לתוקף, והיא כיום ללא אגרה; ייפוי כוח רפואי שלא הופקד תקף לשנה, ואם נכנס לתוקף באותה שנה הוא ממשיך לעמוד בתוקפו (סעיף 32יז(א)–(ב); מדריך משרד המשפטים לממנה).",
+              "אחת לשלוש שנים מיום ההפקדה, כל עוד ייפוי הכוח לא נכנס לתוקף, שולח האפוטרופוס הכללי לממנה הודעה כדי לוודא שהוא מעוניין שימשיך לעמוד בתוקפו (סעיף 32כא(ב)).",
+              "ייפוי הכוח נכנס לתוקף כשהממנה חדל להיות מסוגל להבין בעניין שלגביו ניתן, ובלבד שמיופה הכוח מסר לאפוטרופוס הכללי הצהרה וקיבל אישור; הממנה רשאי לקבוע את דרך הקביעה, אך לא לפי החלטת מיופה הכוח בלבד, ובהיעדר קביעה נדרשת חוות דעת מומחה (סעיף 32יט(א), (ג)).",
+              "בענייני רכוש רשאי הממנה לקבוע כניסה לתוקף מיד או במועד מאוחר יותר, גם כשהוא עדיין מבין; כניסה לתוקף אינה שוללת כשלעצמה את כשרותו המשפטית של הממנה (סעיפים 32יט(ב), 32כ)."
+            ]
+          },
+          {
+            "title": "גבולות סמכות (סעיפים 32ד, 32ו, 32ט)",
+            "items": [
+              "מיופה כוח אינו מוסמך לפעול או להביע רצון לפי חוק החולה הנוטה למות, שלו מסמכים נפרדים (סעיף 32ו(ב)(5)).",
+              "הסכמה לבדיקה, לטיפול או לאשפוז פסיכיאטריים בבית חולים נגד התנגדות הממנה תקפה רק אם ייפוי הכוח נחתם גם בפני פסיכיאטר והממנה הסמיך לכך במפורש, ואינה תקפה לאשפוז העולה על 48 שעות או כשהממנה מסוגל אז להסכים בעצמו (סעיף 32ו(ג)(2)).",
+              "בעניין אישי מהותי או רפואי מהותי מיופה הכוח לא יפעל נגד רצון הממנה אם הוא מתנגד בשעת המעשה או בסמוך לכך; מיופה הכוח מחליט לפי הנחיות מקדימות, אחר כך לפי רצונו הנוכחי של הממנה, אחר כך לפי רצונו הקודם והשקפת עולמו, ורק בהיעדר כל אלה לפי טובתו (סעיף 32ט(ב), (ה)).",
+              "כשמונו כמה מיופי כוח, הם פועלים במשותף, אלא אם הממנה קבע אחרת (סעיף 32ד)."
+            ]
+          },
+          {
+            "title": "הפעלה דחופה בבית החולים (הנחיה משותפת, 07.08.2023)",
+            "items": [
+              "תחילה בודקים אם המטופל עצמו מסוגל להבין ולהסכים לטיפול; אם כן, הוא מחליט גם כשיש ייפוי כוח מתמשך.",
+              "בדרך הרגילה מגישים לאפוטרופוס הכללי בקשה לכניסה לתוקף ומציגים את האישור לצוות; האישור ניתן בדרך כלל בתוך 3 ימי עסקים מקבלת כל המסמכים.",
+              "במקרים דחופים וחריגים, אם הרופאים התרשמו שהממנה אינו יכול לתת הסכמה מדעת, הטיפול נחוץ לו בהקדם וההפעלה תואמת את רצונו כפי שהובע בייפוי הכוח, אפשר לקבל את הסכמת מיופה הכוח עוד לפני האישור.",
+              "מיופה הכוח מציג את המסמך ומתחייב בכתב לפעול בהקדם מול האפוטרופוס הכללי, וכשכמה מיופי כוח מחליטים יחד נדרשות הסכמה והתחייבות מכולם; העתק והתחייבות נשמרים ברשומה, ואחרי 5 ימים מצרפים את האישור או מתעדים הסבר לעיכוב."
+            ]
+          }
+        ],
+        "note": "",
+        "source": "חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962 (נוסח משולב, נבו, 19.01.2026), סעיפים 3, 32ב–32כא; משרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בבי״ח במקרים דחופים, 07.08.2023; משרד המשפטים, מדריך לממנה",
+        "tested": [
           {
             "sitting": "2025-Jun",
             "number": 91,
@@ -6482,50 +6663,143 @@
             "sitting": "2026-Jun",
             "number": 46,
             "questionId": "mcq-ecd64ab60c729ac9474151bc"
+          }
+        ],
+        "revisionGroup": "Plan before incapacity"
+      },
+      {
+        "title": "קבלת החלטות נתמכת (חוק הכשרות, סעיף 67ב; תקנות התשפ״ד–2024) — not from Hazzard",
+        "mnemonic": "התומך מסייע במידע, בהבנה ובמימוש, ואינו מחליט; ממונה למי שיכול להחליט בעזרה; שינוי מהותי מודיעים לבית המשפט",
+        "groups": [
+          {
+            "title": "מינוי, תפקידים וגבול (סעיף 67ב)",
+            "items": [
+              "בית המשפט ממנה תומך בקבלת החלטות לבגיר שיכול, עם קבלת תמיכה, לקבל בעצמו החלטות בענייניו, ומפרט בצו את העניינים, את תקופת המינוי ואת התפקידים והסמכויות (סעיף 67ב(ד)–(ה)).",
+              "תפקידי התומך הם לסייע לאדם לקבל מידע מכל גוף, להבין את המידע, החלופות והשלכותיהן בשפה פשוטה, ולממש את החלטותיו, לרבות ביטוין כלפי צדדים שלישיים; לשם כך הוא רשאי לפנות לכל גורם ולקבל מידע בשמו (סעיף 67ב(א)–(ב)).",
+              "תומך בקבלת החלטות לא יקבל החלטות בשמו של האדם שהוא מסייע לו, ולכן אינו מסכים במקומו לניתוח ואינו נותן בשמו הנחיות מקדימות (סעיף 67ב(ג))."
+            ]
           },
+          {
+            "title": "התקנות (ק״ת 11262, 18.04.2024, תקנות 9–12)",
+            "items": [
+              "שם התקנות הוא תקנות הכשרות המשפטית והאפוטרופסות (קבלת החלטות נתמכת), התשפ״ד–2024, והן פורסמו בקובץ התקנות 11262 ביום 18.04.2024.",
+              "בכל החלטה שבצו שבה ביקש האדם סיוע, התומך מסייע לו לקבל מידע, להבין אותו ואת החלופות, הסיכויים והסיכונים, מציע לו להתייעץ עם בעל מקצוע ומסייע לו לבטא את רצונו כלפי צדדים שלישיים (תקנה 10(ב)).",
+              "פעולה בשם האדם מותרת רק למימוש החלטה שהוא עצמו קיבל, אם ביקש זאת במפורש בעניין מסוים, ייפה את כוחו של התומך לכך והעניין אינו סותר את הצו; חוק השליחות חל על פעולה כזו (תקנות 10(ב)(7), 11–12).",
+              "התומך יודיע לבית המשפט על כל שינוי מהותי בנסיבות שנוגעות למינויו, למשל החמרה שמונעת מהאדם להחליט גם בעזרה; אז מבררים מי מוסמך לפעול: מיופה כוח, מקבל החלטות זמני או אפוטרופוס (תקנה 10(ט))."
+            ]
+          }
+        ],
+        "note": "",
+        "source": "חוק הכשרות המשפטית והאפוטרופסות, סעיף 67ב; תקנות הכשרות המשפטית והאפוטרופסות (קבלת החלטות נתמכת), התשפ״ד–2024 (ק״ת 11262)",
+        "tested": [
           {
             "sitting": "2026-Jun",
             "number": 89,
             "questionId": "mcq-9976242ecf825d241593f4bd"
           }
         ],
-        "note": "Telephone consent by a family member is not a legal substitute for these mechanisms; true life-threatening emergencies follow Patient's Rights Law §15(3) (three physicians for First-Schedule treatments if circumstances permit).",
-        "source": "Legal Capacity & Guardianship Law 1962 (§§32A–32LG, 33–33A, 67B); Patient's Rights Law 1996 (§§14A–14C, 15(3)); MoH Circular 10/2006; Joint MoH/Guardian General Directive (07.08.2023); MoH Directive (15.02.2024); Justice Ministry EPOA & SDM Guides",
         "revisionGroup": "Plan before incapacity"
       },
       {
-        "title": "Israeli Mandatory Medical Reporting of Fitness to Drive (Traffic Ordinance §12B & MoH Circular 6/2023) — not from Hazzard",
-        "mnemonic": "16+ and Chronic or Sudden risk means Report MARVAD (overrides secrecy); Acute or temporary means Warn & wait (NO report); O2 while driving, dementia with judgment loss, last-seizure details mean Report",
+        "title": "הנחיות רפואיות מקדימות וייפוי כוח לפי חוק החולה הנוטה למות, 2005 — not from Hazzard",
+        "mnemonic": "נוטה למות: תוחלת חיים עד שישה חודשים; שלב סופי: עד שבועיים; בעל כשרות: מגיל 17; הנחיות וייפוי כוח: שני עדים, תוקף חמש שנים",
         "groups": [
           {
-            "title": "Statutory mandate, confidentiality & physician duties (Traffic Ordinance §12B; Circular 6/2023 §§1–7)",
+            "title": "הגדרות (סעיפים 3, 8)",
             "items": [
-              "MoH Director General Circular 6/2023 (17.07.2023) replaced Circulars 35/2009, 61/1998, and 37/1994 to curb over-reporting, clarify chronic reportable conditions, emphasize clinical judgment, and establish electronic reporting.",
-              "Traffic Ordinance §12B: any treating physician who diagnoses a condition in a patient aged 16 years or older and believes driving may endanger the patient or others MUST report to MARVAD (Medical Institute for Road Safety, the authorized medical body under §55A).",
-              "Mandatory reporting overrides medical confidentiality without patient consent (Patient's Rights Law 1996 §20(a)(2), statutory disclosure duty).",
-              "Required clinical steps (§7): warn the driver of the danger and advise stopping driving until MARVAD evaluation, counsel on sedating medication side effects and temporary instability, inform the driver of their personal duty under Traffic Regulation 13(b) to notify the Licensing Authority by registered mail of cardiac, neurologic, orthopedic, visual, or hearing limitations, and document the warning and concern in the medical record.",
-              "Reporting does NOT automatically revoke the license (§5, §7.4–7.5): MARVAD conducts medical, psychological, psychiatric and substance assessment and recommends to the Ministry of Transport Licensing Authority revocation (full or class-specific), restrictions, vehicle adaptations, or immediate suspension when risk is imminent."
+              "רופא אחראי קובע שמטופל הוא חולה הנוטה למות כשהוא סובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף אם יינתן לו טיפול, אינה עולה על שישה חודשים (סעיף 8(א)).",
+              "חולה בשלב סופי הוא חולה הנוטה למות שכשלו אצלו כמה מערכות חיוניות ותוחלת חייו, אף אם יינתן לו טיפול, אינה עולה על שבועיים (סעיף 8(ב)).",
+              "בעל כשרות לעניין החוק הוא מי שמלאו לו 17 שנים, מסוגל להביע את רצונו ולא הוכרז פסול דין (סעיף 3)."
             ]
           },
           {
-            "title": "Reportable chronic/sudden-incapacitation states vs non-reportable acute states (Circular 6/2023 §§8–12 & Annex A)",
+            "title": "הבעת רצון מראש (סעיפים 30–39)",
             "items": [
-              "Report ONLY chronic or permanent conditions causing actual functional or cognitive impairment OR substantial risk of sudden incapacitation (syncope, hypoglycemia, vertigo, seizure, severe arrhythmia), applying individualized judgment by severity, prognosis, compensation, occupation, and license class (A motorcycle, B private, C/E commercial/truck, D public/bus; C and D are professional).",
-              "Early diagnosis without functional limitation or driving risk is NOT an indication to report (§11) — e.g., early multiple sclerosis or neuromuscular disease with intact function.",
-              "Do NOT report acute or temporary conditions (§9) — instead advise temporary driving abstinence until clinically stable and note it in the discharge summary. Non-reportable examples: transient drowsiness when initiating a medication (e.g., pregabalin) until adaptation, non-severe short-term arrhythmia awaiting definitive treatment or recovery, acute cardiac event with good prognosis and rapid return to baseline, and typical vasovagal syncope in private Class B drivers only.",
-              "Key reportable neurologic and cognitive & orthopedic conditions (Annex A): significant cognitive impairment affecting orientation or judgment (e.g., dementia with frontal/judgment deficits, especially in commercial or truck drivers) or persistent confusional state with deterioration risk; epilepsy/seizures (MUST report date of last seizure, suspected etiology, and current therapy, §13); syncope, vertigo and imbalance; stroke/brain injury/tumor/hydrocephalus with permanent deficit (hemiparesis, ataxia, slow reaction, neglect, visual-field loss, proprioception); Huntington/chorea, advanced MS, ALS, severe Parkinson or Parkinson with cognitive decline, SMA, severe neuropathy (CIDP, severe GBS); permanent motor or orthopedic impairments preventing safe control of steering wheel or pedals (amputation, contracture, right foot drop, severe neck or limb ROM or hand grip limitation).",
-              "Key reportable respiratory, cardiac, metabolic, visual & psychiatric conditions (Annex A): respiratory failure requiring supplemental oxygen DURING driving; uncontrolled excessive daytime sleepiness; uncontrolled moderate-to-severe OSA (e.g., without CPAP); severe uncontrolled arrhythmia; advanced heart failure (NYHA III–IV; include LVEF/NYHA); symptomatic hypoglycemia unawareness; cancer impairing judgment or general function; uncorrectable visual acuity or visual-field loss; active psychiatric illness impairing judgment/psychosis, major depression or suicide attempt, psychoactive drug or medication abuse, hazardous alcohol use, or illicit drug abuse (excluding medical cannabis in a private driver)."
-            ]
-          },
-          {
-            "title": "Submission channels & age-based license renewal (Circular 6/2023 §§13–15)",
-            "items": [
-              "Submit complete details (full clinician and patient identifiers, workup, exam findings, and specific markers such as last seizure date) — incomplete forms are returned unreviewed.",
-              "Report via the electronic MARVAD portal (go.gov.il/marvad12b; portal form replaced printed Annex A per 24.08.2023 update) or encrypted email to reports_marvad@moh.gov.il.",
-              "Older-driver renewal (§15): apply the same §12B medical criteria and clinical judgment when filling out Ministry of Transport age-based renewal forms."
+              "אדם רשאי להביע מראש את רצונו לגבי הטיפול בו אם יהיה חולה הנוטה למות שאינו בעל כשרות, בהנחיות רפואיות מקדימות, בייפוי כוח או בשילוב ביניהם, מתוך רצון חופשי ועצמאי ושלא מתוך לחץ משפחתי, חברתי או אחר (סעיף 30).",
+              "ההנחיות ניתנות לאחר קבלת מידע מרופא או מאחות מוסמכת, בכתב על הטופס שבחוק, בחתימת ידו של נותן ההנחיות בפני שני עדים שאין להם אינטרס בו ושאינם מיופה הכוח (סעיפים 32–33).",
+              "ההנחיות תקפות חמש שנים מיום החתימה וניתן להאריך אותן לתקופות של עד חמש שנים כל אחת; גם ייפוי כוח לפי החוק תקף עד חמש שנים (סעיפים 34, 39).",
+              "זהו מסלול נפרד: מיופה כוח לפי ייפוי כוח מתמשך, אפוטרופוס ממונה ומקבל החלטות זמני אינם מוסמכים לפעול בעניינים שחוק זה חל עליהם (חוק הכשרות, סעיף 32ו(ב)(5); חוק החולה הנוטה למות, סעיף 57)."
             ]
           }
         ],
+        "note": "כשאי אפשר לקבוע בבירור את רצון החולה מההנחיות, או שאין מיופה כוח או עדות ברורה של אדם קרוב, מכריעה הוועדה המוסדית (סעיף 35).",
+        "source": "חוק החולה הנוטה למות, התשס״ו–2005 (נוסח משולב, נבו), סעיפים 3, 8, 30–39, 57",
+        "revisionGroup": "Plan before incapacity"
+      },
+      {
+        "title": "סודיות רפואית וחובת דיווח על פגיעה בחסר ישע (חוק זכויות החולה, סעיפים 19–20; חוק העונשין, סעיף 368ד) — not from Hazzard",
+        "mnemonic": "מוסרים מידע בהסכמה, בחובה על פי דין, למטפל אחר לצורך טיפול או באישור ועדת האתיקה, ורק במידה הנדרשת; חשד לעבירה בחסר ישע בידי האחראי עליו: לעובד סוציאלי לפי חוק או למשטרה, בהקדם",
+        "groups": [
+          {
+            "title": "סודיות ומסירת מידע (סעיפים 19–20)",
+            "items": [
+              "מטפל ועובד מוסד רפואי ישמרו בסוד כל מידע על המטופל שהגיע אליהם במילוי תפקידם או בעבודתם (סעיף 19(א)).",
+              "מותר למסור מידע רפואי לאחר כשהמטופל הסכים, כשחלה על המטפל חובה על פי דין למסור אותו, כשהמסירה היא למטפל אחר לצורך טיפול, או כשוועדת האתיקה קבעה שהמסירה חיונית להגנה על בריאות הזולת או הציבור (סעיף 20(א)).",
+              "המסירה נעשית רק במידה הנדרשת לעניין ותוך הימנעות מרבית מחשיפת זהות המטופל (סעיף 20(ב))."
+            ]
+          },
+          {
+            "title": "חובת דיווח על עבירה בחסר ישע (חוק העונשין, סעיפים 368א, 368ד)",
+            "items": [
+              "חסר ישע הוא מי שמחמת גילו, מחלתו, מוגבלותו הגופנית או הנפשית, ליקויו השכלי או כל סיבה אחרת אינו יכול לדאוג לצרכי מחייתו, לבריאותו או לשלומו (סעיף 368א).",
+              "רופא, אחות, עובד סוציאלי, פסיכולוג, עוסק במקצוע פרה־רפואי ובעלי מקצוע נוספים, שעקב עבודתם היה להם יסוד סביר לחשוב שנעברה עבירה בחסר ישע בידי האחראי עליו, חייבים לדווח על כך בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה; העובר על כך דינו מאסר שישה חודשים (סעיף 368ד(ב)).",
+              "האחראי על חסר ישע הוא מי שאחראי לצרכיו מכוח דין, החלטה שיפוטית או חוזה, בן משפחה בגיר, או מי שמתגורר עמו דרך קבע ביחסי תלות או מרות (סעיף 368א); הדיווח הוא חובה על פי דין ולכן גובר על הסודיות (חוק זכויות החולה, סעיף 20(א)(2))."
+            ]
+          }
+        ],
+        "note": "",
+        "source": "חוק זכויות החולה, התשנ״ו–1996, סעיפים 19–20; חוק העונשין, התשל״ז–1977 (נוסח משולב, נבו, 02.07.2026), סעיפים 368א, 368ד",
+        "tested": [
+          {
+            "sitting": "2023-Jun",
+            "number": 91,
+            "questionId": "mcq-892e75ca458f60b67b249129"
+          }
+        ],
+        "revisionGroup": "Confidentiality and its exceptions"
+      },
+      {
+        "title": "דיווח למרב״ד על כשירות לנהיגה (פקודת התעבורה, סעיף 12ב; חוזר מנכ״ל 6/2023) — not from Hazzard",
+        "mnemonic": "מגיל 16, מחלה שמסכנת בנהיגה: מדווחים למרב״ד גם בלי הסכמה; מצב קבוע שפוגע בפועל: מדווחים; מצב זמני: מזהירים ומתעדים; חמצן בזמן נהיגה, דמנציה עם פגיעה בשיפוט, צניחת כף רגל ימין",
+        "groups": [
+          {
+            "title": "החובה והמרב״ד (פקודת התעבורה, סעיף 12ב; חוזר 6/2023, סעיפים 1–7)",
+            "items": [
+              "רופא המטפל באדם שמלאו לו 16 שנים, המאבחן אצלו מחלה וסבור שבנהיגתו הוא עלול לסכן את עצמו או את זולתו מחמת אותה מחלה, ידווח לרשות שקבע שר הבריאות, המכון הרפואי לבטיחות בדרכים (מרב״ד); החובה קבועה בפקודה מאז תיקוני 1979 ו־1985.",
+              "חוזר המנהל הכללי 6/2023 מיום 17.07.2023 החליף את חוזרים 35/2009, 61/1998 ו־37/1994, כי התקבלו לאורך השנים דיווחי־יתר רבים; ב־24.08.2023 בוטל הטופס שצורף כנספח א׳, ובמקומו טופס הדיווח המעודכן בפורטל המרב״ד.",
+              "החובה החוקית לדווח גוברת על חובת הסודיות הרפואית ואינה תלויה בהסכמת המטופל (חוזר, סעיף 4; חוק זכויות החולה, סעיף 20(א)(2)).",
+              "המרב״ד הוא הרופא המוסמך לפי סעיף 55א לפקודה: הוא מעריך את הנהג וממליץ לרשות הרישוי במשרד התחבורה על מתן רישיון, הגבלות, אביזרים, שלילה מלאה או חלקית לדרגות מסוימות, ובחשש לסיכון מיידי על התליה (חוזר, סעיפים 5–7.5).",
+              "הרופא המדווח מזהיר את הנהג וממליץ להפסיק לנהוג עד בדיקתו במרב״ד, מזהיר מתופעות לוואי של תרופות וממצבים זמניים, מתעד ברשומה, ומבהיר לנהג את חובתו האישית לפי תקנה 13(ב) לתקנות התעבורה להודיע במכתב רשום לרשות הרישוי; הדיווח אינו פסילת רישיון מיידית (חוזר, סעיף 7)."
+            ]
+          },
+          {
+            "title": "מה מדווחים ומה לא (חוזר 6/2023, סעיפים 8–13)",
+            "items": [
+              "מדווחים על מצבים כרוניים או קבועים שבהם קיימת בפועל פגיעה תפקודית או קוגניטיבית, או סיכון ממשי לאובדן שליטה פתאומי (התעלפות, היפוגליקמיה, סחרחורות, פרכוס, הפרעת קצב חמורה), או כשנדרשת הערכה במרב״ד להתאמה אישית של הנהיגה או לאביזרים (סעיפים 8, 11).",
+              "אבחנה בשלב התחלתי בלי הגבלה תפקודית, למשל טרשת נפוצה או מחלת ניוון שרירים בתחילתן, אינה בהכרח התוויה לדיווח (סעיף 11).",
+              "על מצבים אקוטיים או זמניים ככלל אין מדווחים: מזהירים להימנע מנהיגה עד להתייצבות ומציינים זאת במכתב הסיכום; הדוגמאות הן תחילת תרופה עם השפעה זמנית על הערנות, הפרעת קצב שאינה חמורה עד טיפול דפיניטיבי והחלמה, אירוע לבבי עם פרוגנוזה טובה וחזרה מהירה לתפקוד, והתעלפות וזו־וגאלית אופיינית בבעלי רישיון לרכב פרטי (דרגה B) בלבד (סעיף 9).",
+              "אירוע חד שהותיר מגבלה תפקודית קבועה, למשל אי־ספיקת לב בדרגה NYHA III–IV, מצדיק לשקול דיווח; שיקול הדעת כולל חומרה, פרוגנוזה, תפקוד בפועל עם מנגנוני פיצוי, עיסוק ודרגת רישיון (סעיפים 9–10).",
+              "דיווח חסר מוחזר בלי בחינה, ובדיווח על אפילפסיה מציינים את תאריך הפרכוס האחרון ואת הטיפול הנוכחי (סעיף 13; טופס הדיווח)."
+            ]
+          },
+          {
+            "title": "רשימת המצבים בטופס הדיווח המעודכן",
+            "items": [
+              "נשימה: אי־ספיקה נשימתית המצריכה שימוש בחמצן בזמן נהיגה; ישנוניות יתר יומית שאינה מאוזנת בטיפול; ישנוניות יומית על רקע דום נשימה בשינה בינוני או קשה; דום נשימה חמור (AHI מעל 30) כשהוא אינו מאוזן בטיפול כגון CPAP, מלווה בישנוניות יומית או שמומחה שינה העריך סיכון בנהיגה; נרקולפסיה.",
+              "עצבים ושריר־שלד: אפילפסיה או פרכוס; סחרחורות, חוסר שיווי משקל או אובדן הכרה; דמנציה; פגיעה מוחית, ספינלית או פריפרית הגורמת להפרעה תפקודית משמעותית, ובכלל זה ליקוי קוגניטיבי עם פגיעה משמעותית בשיפוט, בהתנהגות או בהתמצאות וצניחת כף רגל ימין; גידול מוחי, חבלת ראש קשה, טרשת נפוצה מתקדמת, פרקינסון מתקדם או עם ירידה קוגניטיבית, נוירופתיה קשה וליקויים אורתופדיים כמו קטיעה או הגבלה משמעותית בתנועה.",
+              "לבבי־מטבולי, ראייה ונפש: היפוגליקמיה סימפטומטית שהחולה אינו מזהה את סימניה; הפרעת קצב קשה שאינה מאוזנת; אי־ספיקת לב NYHA III–IV או מחלת לב חמורה; מחלה סרטנית הפוגעת בשיפוט או בתפקוד; פגיעה בחדות או בשדה הראייה שאינה ניתנת לתיקון; הפרעה נפשית פעילה הפוגעת בשיפוט, דיכאון מז׳ורי או ניסיון אובדני, שימוש לרעה בתרופות או בסמים, ושתיית אלכוהול מופרזת המסכנת נהיגה."
+            ]
+          },
+          {
+            "title": "הגשה ודרגות רישיון (חוזר 6/2023, סעיפים 14–15; נספח 12ב)",
+            "items": [
+              "מגישים את הדיווח בטופס האלקטרוני בפורטל המרב״ד או בדוא״ל מאובטח, ובחידוש רישיון בגיל המבוגר מפעילים אותם עקרונות של סעיף 12ב (סעיפים 14–15).",
+              "דרגות הרישיון: A לרכב דו־גלגלי, B לרכב פרטי, C ו־E לרכב מסחרי להסעת משא, D לרכב ציבורי להסעת נוסעים; C ו־D הם רישיונות לרכב מקצועי (נספח 12ב)."
+            ]
+          }
+        ],
+        "note": "חמצן בלילה בלבד אינו עונה כשלעצמו על הקריטריון, ומבררים אם החמצן נדרש בזמן הנהיגה; צניחת כף רגל שמאל מדווחת רק כשהיא פוגעת בפועל בהפעלת הרכב או מחייבת הערכה להתאמת הרכב.",
+        "source": "פקודת התעבורה, סעיפים 12ב, 55א; חוזר המנהל הכללי 6/2023 (17.07.2023) ועדכון 24.08.2023; טופס הדיווח המעודכן; נספח מידע 12ב; חוק זכויות החולה, סעיף 20(א)(2)",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -6538,8 +6812,6 @@
             "questionId": "mcq-b057a2ce63d661c48b469edf"
           }
         ],
-        "note": "Chronic oxygen use only at night does not automatically meet the criterion — clarify whether oxygen is required while driving; permanent right foot drop or uncompensated pedal limitation warrants MARVAD evaluation for vehicle adaptations.",
-        "source": "Traffic Ordinance §12B & §55A; Traffic Regulation 13(b); Patient's Rights Law 1996 §20(a)(2); MoH Director General Circular 6/2023 (17.07.2023) & Portal Form Update (24.08.2023); MoH Appendix 12B",
         "revisionGroup": "Confidentiality and its exceptions"
       }
     ],
@@ -32522,200 +32794,453 @@
     ],
     "108s": [
       {
-        "title": "Influenza virology (drift vs. shift), epidemiology, complications & diagnosis",
-        "mnemonic": "8 RNA segments → Shift (57/68/09) vs. Drift (annual HA); H1–H3 / N1–N2; Post-flu CAP = S. pneumoniae & S. aureus; PCR +++ (>95%)",
+        "title": "Influenza virology: hemagglutinin, neuraminidase, drift and shift",
+        "mnemonic": "8 RNA segments; drift = yearly small hemagglutinin changes, so a new vaccine every year; shift = whole segments from an animal virus, no immunity, pandemics 1957–1958, 1968–1969, 2009; stable human lineages only H1–H3 and N1–N2",
+        "page": "1733–1734",
+        "groups": [
+          {
+            "title": "Structure and the two surface proteins (p1733)",
+            "items": [
+              "Influenza is an enveloped virus with a core of single-stranded RNA in eight segments, each coding for a structural or enzymatic component; of the three human types, A, B and C, only A and B are clinically relevant (p1733); Harrison 22e adds a type D that infects cattle and is not known to infect humans (p1533).",
+              "Hemagglutinin (HA) binds the surface of respiratory epithelial cells so that the virus enters through an endosome and replicates with the cell's protein-making machinery (p1733).",
+              "Neuraminidase (NA) cleaves terminal sialic acid residues from infected-cell surfaces so new virions are released to infect other cells; this is the target of the neuraminidase inhibitors (p1733)."
+            ]
+          },
+          {
+            "title": "Antigenic drift and shift (p1733–1734)",
+            "items": [
+              "Antigenic drift: mutations each year cause small changes in hemagglutinin (Key Clinical Point 1 also names neuraminidase), which is why the influenza vaccine is reformulated and given every year (p1733).",
+              "Antigenic shift: whole RNA segments recombine with an influenza virus of animal origin, producing a novel genotype and hemagglutinin to which there is little or no preexisting immunity; shift caused the pandemics of 1957–1958, 1968–1969 and 2009 (p1733–1734).",
+              "The highest mortality in the 1918–1919 and 2009 pandemics was in younger adults, perhaps because a lifetime of exposure gave older adults cross-protection, whereas between pandemics mortality is highest at the extremes of age (p1734).",
+              "Only three hemagglutinins (H1, H2, H3) and two neuraminidases (N1, N2) have developed a stable lineage in humans (p1734); Harrison 22e: H1N1, H3N2 and the B/Victoria lineage cause the current yearly epidemics (p1533)."
+            ]
+          }
+        ],
+        "note": "Drift explains the yearly vaccine; shift explains pandemics.",
+        "source": "Hazzard 8e, Chapter 108, p1733–1734; Harrison 22e, p1533",
+        "revisionGroup": "Influenza — Virology & Epidemiology"
+      },
+      {
+        "title": "Influenza in older adults: burden, risk factors, complications and presentation",
+        "mnemonic": "36,000 US deaths a year; hospitalization 136–508 versus 10–25 per 100,000; age 65 or older independently raises complications; secondary bacterial pneumonia = pneumococcus or Staphylococcus aureus; older adults: cough and a change from baseline temperature",
+        "page": "1733–1734",
+        "groups": [
+          {
+            "title": "Burden and host risk (p1733–1734)",
+            "items": [
+              "Each year influenza alone is estimated to be associated with the deaths of 36,000 older adults in the United States, and outbreaks occur regularly in nursing homes despite immunization (p1733).",
+              "Epidemics occur yearly between November and April in the Northern Hemisphere, and several strains may circulate in one season, so the vaccine contains several strains (p1734).",
+              "Between pandemics, older adults and long-term care residents are as likely as young healthy adults to contract influenza but are at the highest risk of complications: hospitalization rates are 136 to 508 per 100,000 older persons against 10 to 25 per 100,000 at ages 5 to 49 (p1734).",
+              "Chronic lung disease, congestive heart failure, conditions predisposing to aspiration and metabolic disease raise the risk of complications, and age 65 or older is independently associated with complications (the book: older than 65; Harrison 22e, p1547: 65 or older) (p1734).",
+              "Deficits in innate immunity (phagocytes, natural killer cells) and acquired immunity (T-cell function, cytokine activity, antibody response) are thought to contribute (p1734).",
+              "Key Clinical Point 10: older adults, particularly nursing-home residents, are at high risk of complications, hospitalization and death from influenza, RSV and SARS-CoV-2 (p1734)."
+            ]
+          },
+          {
+            "title": "Causes of death and secondary bacterial pneumonia (p1734)",
+            "items": [
+              "Influenza deaths in older adults between pandemics come from viral pneumonia, secondary bacterial infection, myocardial infarction, stroke and exacerbation of comorbid conditions (p1734).",
+              "Influenza predisposes to Streptococcus pneumoniae or Staphylococcus aureus infection, which most often results in bacterial pneumonia (p1734); the pneumonia chapter also lists Haemophilus influenzae among superinfecting organisms in influenza outbreaks (p1683, Table 105-3) and names previous influenza as a risk factor for S. aureus (Table 105-1, p1681).",
+              "Pneumococcus is the most common agent of pneumonia in older adults overall (20% to 65%) (p1681)."
+            ]
+          },
+          {
+            "title": "Clinical presentation (p1734)",
+            "items": [
+              "Young healthy adults present suddenly with fever, cough, myalgia, sore throat and headache, and in a systematic review fever and cough were the best predictors of influenza in the general population (p1734).",
+              "In older adults the presentation may be more subtle, with cough and a change in baseline temperature predominating, often as an exacerbation of chronic obstructive pulmonary disease (COPD) or congestive heart failure (p1734); Harrison 22e adds a decline in baseline activity and loss of appetite (p1547).",
+              "Local influenza activity is one of the most important diagnostic factors: during a community outbreak, fever and cough in an older person raise the likelihood of influenza (p1734).",
+              "In nursing homes, prompt diagnostic testing is essential because the presentation is nonspecific and RSV or other viruses can circulate even at the influenza peak; a nursing-home outbreak warrants chemoprophylaxis and immunization of nonimmunized residents in whom it is safe (p1734)."
+            ]
+          }
+        ],
+        "note": "The exams ask which organism causes pneumonia after influenza: pneumococcus first, S. aureus beside it.",
+        "source": "Hazzard 8e, Chapter 108, p1733–1734; Chapter 105, p1681–1683; Harrison 22e, p1547",
+        "tested": [
+          {
+            "sitting": "2023-Jun-Basic",
+            "number": 102,
+            "questionId": "mcq-fd87e9c1bd94354816599257"
+          }
+        ],
+        "revisionGroup": "Influenza — Virology & Epidemiology"
+      },
+      {
+        "title": "Influenza diagnosis and infection control",
+        "mnemonic": "Rapid ELISA as low as 20% sensitive: a negative test does not exclude influenza; RT-PCR over 95% (text) or more than 90% (Key Clinical Points); incubation 2 days (1–4), contagious 1 day before symptoms, shedding 5–6 days; masks against large droplets",
         "page": "1733–1735",
         "groups": [
           {
-            "title": "Virology, surface proteins & antigenic drift vs. shift (p1733–1734)",
+            "title": "Tests and Table 108-1 (p1733–1735)",
             "items": [
-              "Enveloped virus with a central core of single-stranded RNA organized into 8 segments, each encoding a structural or enzymatic component; three types exist (A, B, C), of which only A and B are clinically relevant (p1733)",
-              "Hemagglutinin (HA) binds glycoprotein on respiratory epithelial cells so the virus enters via an endosome and uses host cell machinery to replicate; neuraminidase (NA) cleaves terminal sialic acid residues from infected cell surfaces to release virions and infect new cells (the target of neuraminidase inhibitors) (p1733)",
-              "Antigenic drift: annual RNA mutations cause small changes in hemagglutinin (Key Clinical Point 1 also mentions neuraminidase), requiring yearly vaccine reformulation and readministration (p1733)",
-              "Antigenic shift: recombination of whole RNA segments with animal-origin influenza viruses creates a novel genotype and hemagglutinin with little or no preexisting human immunity, driving pandemics in 1957–1958, 1968–1969, and 2009 (p1733–1734)",
-              "Only three hemagglutinins (H1, H2, H3) and two neuraminidases (N1, N2) have developed stable human lineages; notably, highest mortality in the 1918–1919 and 2009 pandemics occurred in younger adults (possibly due to lifetime cross-protection in older adults), whereas interpandemic mortality is highest at the extremes of age (p1734)"
+              "Viral culture, the traditional method, is limited by moderate accuracy and delayed results; direct fluorescent antigen (DFA) or direct immunofluorescence can report within hours (p1734).",
+              "Rapid enzyme-linked immunosorbent assay (ELISA) tests are very insensitive in older adults, with sensitivities as low as 20%, so a negative rapid antigen test does not rule out influenza (p1734–1735; Key Clinical Point 3, p1733).",
+              "Nucleic acid amplification such as reverse transcriptase polymerase chain reaction (RT-PCR) is the most promising test, over 95% sensitive and specific with potentially rapid turnaround (p1735); Key Clinical Point 3 gives more than 90% sensitivity (p1733); not every laboratory can run PCR daily (p1735).",
+              "Table 108-1 grades for influenza A and B: culture good (++), rapid enzyme immunoassay fair (+), DFA or immunofluorescence fair (+), PCR optimal (+++), serology good (++) but complicated by vaccination; for RSV: culture fair (+), rapid enzyme immunoassay and DFA available but poor (+/–), PCR and serology optimal (+++), although serology is not for real-time diagnosis (p1735, p1737)."
             ]
           },
           {
-            "title": "Epidemiology, older-adult host risk, mortality & clinical presentation (p1733–1734)",
+            "title": "Incubation, shedding and spread (p1735)",
             "items": [
-              "Each year in the United States, influenza alone is estimated to be associated with the death of 36,000 older adults; Northern Hemisphere epidemics run annually from November to April, and several strains may circulate in a season (p1733–1734)",
-              "During interpandemic periods, older adults and long-term care (LTC) residents are equally likely to contract influenza as young, healthy adults, but face far higher hospitalization rates: 136 to 508 per 100,000 older persons compared with 10 to 25 per 100,000 for ages 5 to 49 years. Age older than 65 years is an independent risk factor for complications alongside chronic lung disease, congestive heart failure (CHF), aspiration-predisposing conditions, and metabolic disease (p1734)",
-              "Interpandemic causes of influenza death in older adults include viral pneumonia, secondary bacterial infection, myocardial infarction, stroke, and exacerbation of underlying comorbidities; influenza predisposes to Streptococcus pneumoniae or Staphylococcus aureus infection, most often causing bacterial pneumonia (p1734)",
-              "Deficits in both innate immunity (phagocytes, NK cells) and acquired immunity (T-cell function, cytokine activity, antibody response) contribute to vulnerability in older adults (p1734)",
-              "Young healthy adults typically present abruptly with fever, cough, myalgia, sore throat, and headache (fever and cough are the best predictors in the general population), whereas in older adults the presentation may be more subtle, with cough and change from baseline temperature predominating, and often with COPD/CHF exacerbation; local community influenza activity is a key diagnostic factor, and nursing homes require prompt diagnostic testing because clinical presentation is nonspecific and RSV or other viruses may cocirculate (p1734)"
-            ]
-          },
-          {
-            "title": "Diagnostic testing & infection control (p1733–1735)",
-            "items": [
-              "In Table 108-1, test sensitivity ratings in older adults for influenza A and B are good for viral culture (++), fair for rapid enzyme immunoassay (+), fair for direct fluorescent antigen or immunofluorescence assay (+), optimal for polymerase chain reaction (+++), and good for serology (++, with interpretation complicated by vaccination). For respiratory syncytial virus (RSV), sensitivity is fair for viral culture (+), available but poor for rapid enzyme immunoassay and for direct fluorescent antigen or immunofluorescence assay, and optimal for both polymerase chain reaction (+++) and serology (+++), although serology is not appropriate for real-time diagnosis (p1735, 1737)",
-              "Direct antigen testing is insensitive in older adults, and rapid enzyme-linked immunosorbent assay (ELISA) tests are very insensitive in older adults, with sensitivities as low as 20%, so a negative rapid antigen test does NOT rule out influenza. Direct fluorescent antigen (immunofluorescence) returns results within hours, whereas viral culture has moderate accuracy and delayed turnaround (p1733–1735)",
-              "RT-PCR (Reverse transcriptase polymerase chain reaction) is the most promising diagnostic test — reported as more than 90% sensitive in Key Clinical Points (p1733) and over 95% sensitive and specific in body text (p1735) with potentially rapid turnaround, though not all labs can run PCR daily",
-              "Incubation period is typically 2 days (range 1–4 days); patients become contagious 1 day before symptom onset and adults shed transmissible levels for 5–6 days; spread is mainly via large droplets from coughing and sneezing, so healthcare workers should wear a mask (respiratory etiquette may help, though epidemiologic evidence is limited) (p1735)"
+              "Incubation is typically 2 days (range 1 to 4 days); an infected person is contagious from 1 day before symptoms, and adults shed transmissible levels of virus for 5 or 6 days (p1735); Harrison 22e: symptoms typically begin within 48 to 72 hours of exposure (p1547).",
+              "Most spread is by large droplets from coughing and sneezing, so medical workers should wear a mask; respiratory etiquette may help protect susceptible older adults, although supporting epidemiologic evidence is limited (p1735)."
             ]
           }
         ],
-        "note": "Sensitivity discrepancy within the chapter: Key Clinical Point 3 (p1733) cites more than 90% sensitivity for reverse transcriptase polymerase chain reaction (RT-PCR), whereas p1735 text cites over 95% sensitivity and specificity. Post-influenza bacterial pneumonia in older adults is classically caused by Streptococcus pneumoniae or Staphylococcus aureus (p1734).",
-        "source": "Hazzard 8e, Chapter 108, Table 108-1, p1733–1735",
-        "tested": {
-          "sitting": "2023-Jun-Basic",
-          "number": 102,
-          "questionId": "mcq-fd87e9c1bd94354816599257"
-        },
-        "revisionGroup": "Influenza — Virology & Epidemiology",
-        "revisionRepeats": [
-          "3.1"
-        ]
+        "note": "The chapter itself gives two RT-PCR figures: more than 90% sensitive (Key Clinical Point 3, p1733) and over 95% sensitive and specific (p1735).",
+        "source": "Hazzard 8e, Chapter 108, Table 108-1, p1733–1735; Harrison 22e, p1547",
+        "revisionGroup": "Influenza — Virology & Epidemiology"
       },
       {
-        "title": "Influenza prevention (vaccines, staff & child herd immunity), LTC outbreaks & antivirals",
-        "mnemonic": "Match 38–70% / Mismatch 15–59%; HD-IIV4 4×; NIs 70–90% ppx & ≤48 h tx (Oseltamivir renal; Zanamivir may worsen obstructive disease); Staff 4 cRCTs",
-        "page": "1735–1736",
+        "title": "Influenza vaccines for older adults",
+        "mnemonic": "Effectiveness 38–70% in matched and 15–59% in mismatched seasons; enhanced vaccines because seniors respond less: high-dose (4 times the antigen), MF59-adjuvanted, recombinant; at 65 or older one of these three is preferred; all current US vaccines trivalent",
+        "page": "1734–1735",
         "groups": [
           {
-            "title": "Seasonal & enhanced influenza vaccines for older adults (p1735)",
+            "title": "Standard vaccine and its effectiveness (p1734–1735)",
             "items": [
-              "Standard-dose quadrivalent inactivated vaccine (SD-IIV4) contains an H1N1, an H3N2, and two B strains, but older adults mount weaker immune and clinical responses than young adults (p1735)",
-              "A 2014 systematic review (35 test-negative case-control studies in 15 countries) found vaccine effectiveness against medically attended acute respiratory illness of 38%–70% in strain-match seasons and 15%–59% in mismatch seasons — an important but modest effect (p1735)",
-              "High-dose quadrivalent vaccine (HD-IIV4) contains 4 times the antigen dose per component compared with standard-dose quadrivalent inactivated vaccine (SD-IIV4), produces higher antibody levels, and is more effective in preventing influenza illness and hospitalization in older adults (p1735)",
-              "MF59-adjuvanted vaccine (aIIV4) also increases immunogenicity and effectiveness compared with standard-dose quadrivalent inactivated vaccine (SD-IIV4) and is associated in observational studies with reduced hospitalizations for influenza, pneumonia, and cardiovascular diagnoses; recombinant quadrivalent vaccine (RIV4) also shows promise in preventing intensive lifestyle intervention [sic — copyedit misprint for influenza-like illness (ILI)]; the Advisory Committee on Immunization Practices (ACIP) recommends any of these vaccines in older adults (p1735)"
+              "Influenza immunization is recommended for all older adults, and enhanced vaccines are more effective than standard-dose vaccine in seniors (Key Clinical Point 6, p1734); Harrison 22e: annual vaccination for everyone aged 6 months or older (p1549).",
+              "The book's standard-dose quadrivalent inactivated vaccine (SD-IIV4) contained an H1N1, an H3N2 and two B strains (p1735); current practice: US seasonal vaccines have been trivalent since the 2024–25 season, A(H1N1)pdm09, A(H3N2) and B/Victoria (Harrison 22e, p1546; CDC, 2026–27).",
+              "A 2014 systematic review of 35 test-negative studies in 15 countries found effectiveness against medically attended acute respiratory illness of 38% to 70% in seasons when vaccine and circulating strains matched and 15% to 59% in mismatched seasons, an important but modest role (p1735)."
             ]
           },
           {
-            "title": "Long-term care outbreaks, staff vaccination & child herd immunity (p1735–1736)",
+            "title": "Enhanced vaccines (p1735)",
             "items": [
-              "Nursing-home influenza outbreaks have an abrupt, explosive onset and, in at least one surveillance study, were commonly missed even under active surveillance by trained nurses; multifaceted outbreak control includes cohorting residents (often infeasible due to space and staffing limits), hand hygiene, antiviral chemoprophylaxis for noninfected residents, and vaccinating previously unimmunized residents (p1734–1735)",
-              "In one long-term care (LTC) randomized controlled trial comparing chemoprophylaxis regimens, influenza risk was 3% in the zanamivir arm compared with 8% in the rimantadine arm (p = 0.038) (p1735)",
-              "Four cluster-randomized controlled trials demonstrate that immunizing healthcare workers reduces mortality in LTC residents; vaccinating nursing-home staff may prevent influenza-like illness, health-service use, and resident deaths even more than vaccinating residents themselves (p1735)",
-              "Observational data suggest children play an important role in community spread. New York State surveillance showed children were about 2 times as likely as adults to acquire and shed influenza. In Seattle from 1968 to 1974, epidemic rates reached 54% in elementary and junior high school students. In Tecumseh from 1976 to 1981, influenza virus was isolated in more than one-third of children aged 5 to 14 years; serologic data from 1977 to 1978 showed an approximately 30% H3N2 infection rate in ages 5 to 19 years (more than 2 times the adult rate) and influenza B rates in ages 5 to 14 years that were 14-fold higher than in adults older than 20 years (p1736)",
-              "Indirect protection from vaccinating children: immunizing 86% of children in Tecumseh (7,500 residents) cut adult influenza by one-third compared with an unimmunized adjacent community. Japan's school-child immunization program (1962–1994) sharply lowered excess mortality to US-like levels with a rapid rebound after 1994 (social factors may have amplified effects); however, randomized clinical trial evidence for immunizing children to prevent influenza in older adults remains limited (p1736)"
-            ]
-          },
-          {
-            "title": "Six FDA-approved influenza antivirals: activity, dosing & cautions (p1736)",
-            "items": [
-              "Six approved antivirals: amantadine (oral), rimantadine (oral), zanamivir (inhaled), oseltamivir (oral), peramivir (IV), and baloxavir marboxil (oral) (p1736)",
-              "Amantadine and rimantadine act against influenza A only, and currently circulating influenza A strains are predominantly resistant to both; their use is no longer recommended (p1736)",
-              "Neuraminidase inhibitors zanamivir (inhaled) and oseltamivir (oral) are active against both influenza A and B: they are 70% to 90% effective for prophylaxis and reduce clinical severity when started within 48 hours of symptom onset, though community treatment feasibility is limited because most patients present more than 48 hours after onset (p1736)",
-              "Critical clinical cautions for neuraminidase inhibitors: treatment and prophylaxis doses differ (use treatment doses if the patient is symptomatic); oseltamivir requires renal dose adjustment; zanamivir may worsen or provoke respiratory distress in patients with underlying obstructive lung disease (e.g., asthma or COPD) (p1736)",
-              "Peramivir (IV neuraminidase inhibitor, dated by Hazzard to early 2015 approval) treats influenza IV; baloxavir marboxil (oral polymerase inhibitor, approved 2018 for uncomplicated influenza A and B) must also be started within 48 hours, but rapid emergence of viral resistance limits its use (p1736)"
+              "Because older adults have decreased immune and poorer clinical responses to standard-dose vaccine than young adults, enhanced vaccines were developed and approved (p1735).",
+              "The high-dose vaccine has four times the dose of each component (Harrison 22e Table 206-3, p1548: 60 µg against 15 µg of hemagglutinin per strain), generates higher antibody levels in older adults and is more effective at preventing influenza illness and hospitalization (p1735).",
+              "The MF59-adjuvanted vaccine also has increased immunogenicity and effectiveness compared with standard dose in older adults, and observational studies associate it with reduced hospitalization for influenza, pneumonia and cardiovascular diagnoses (p1735).",
+              "The recombinant vaccine shows promise in preventing influenza-like illness (ILI) in older adults (the book prints \"intensive lifestyle intervention\", p1735); in the trial, confirmed influenza-like illness was 30% less likely than with standard-dose vaccine in adults 50 or older (Dunkle, NEJM 2017).",
+              "The book says the Advisory Committee on Immunization Practices (ACIP) recommends any of these vaccines in older adults (p1735); current practice: at 65 or older, high-dose (HD-IIV3), recombinant (RIV3) or adjuvanted (aIIV3) vaccine is preferentially recommended, and any other age-appropriate vaccine is given if none is available (CDC, 2026–27; Harrison 22e, p1005)."
             ]
           }
         ],
-        "note": "Post-exposure prophylaxis (e.g., oral oseltamivir) bridges the gap when an unimmunized high-risk older adult (such as one with asthma) has immediate household exposure and is vaccinated at the same visit — avoid amantadine and rimantadine (resistant, influenza A only) and avoid inhaled zanamivir in obstructive airway disease (p1736). Book misprint p1735: RIV4 prevents 'intensive lifestyle intervention' [sic — ILI / influenza-like illness].",
-        "source": "Hazzard 8e, Chapter 108, p1735–1736",
-        "tested": {
-          "sitting": "2024-Sep",
-          "number": 90,
-          "questionId": "mcq-64640bac662198d1ca08d8b2"
-        },
-        "revisionGroup": "Influenza Immunization",
-        "revisionRepeats": [
-          "2.2",
-          "3.2",
-          "3.3"
-        ]
+        "note": "The enhanced vaccines do not add strains; they strengthen the response to the same strains.",
+        "source": "Hazzard 8e, Chapter 108, p1734–1735; Harrison 22e, p1005, 1546, 1548–1549; CDC seasonal influenza vaccines 2026–27",
+        "revisionGroup": "Influenza Immunization"
       },
       {
-        "title": "Respiratory syncytial virus (RSV) vs. influenza: epidemiology, clinical clues, testing & care",
-        "mnemonic": "RSV vs. Flu: less fever, MORE wheezing; Infants 10⁵–⁶ (10–14 d) vs. Adults 10²–³ (3–6 d); Culture 50% / PCR +++; Supportive + gown & glove",
-        "page": "1735–1737",
+        "title": "Influenza outbreaks in long-term care",
+        "mnemonic": "Explosive onset, often missed; cohort (rarely feasible), hand hygiene, chemoprophylaxis of noninfected residents, vaccinate the unvaccinated; zanamivir 3% versus rimantadine 8%; 4 cluster trials: vaccinating staff reduces resident deaths; current practice: prophylaxis 14 days and at least 7 days after the last case",
+        "page": "1734–1735",
         "groups": [
           {
-            "title": "Virology, seasonality, shedding & community and LTC burden (p1736–1737)",
+            "title": "Recognizing and controlling an outbreak (p1734–1735)",
             "items": [
-              "Enveloped RNA virus classified into two major groups (A and B); frequent reinfections occur throughout life; natural infection does not confer robust immunity (making vaccine development a major challenge, with no licensed RSV vaccines in Hazzard 8e); RSV is very labile, reducing culture and antigen sensitivity outside the hospital if transport is imperfect (p1736–1737)",
-              "Circulates during winter months in temperate climates roughly from October to early spring, often preceding influenza epidemics; incubation period is 3–5 days and most infected persons develop respiratory symptoms (p1736–1737)",
-              "Infants shed higher viral titers (10⁵–⁶ plaque-forming units per mL of secretion) for longer (10 to 14 days), whereas adults shed lower titers (10²–³ plaque-forming units per mL) for shorter periods (3 to 6 days) (p1737)",
-              "In a Rochester community cohort from 1999 to 2003, respiratory syncytial virus (RSV) occurred in 8% (46 of 608) of healthy adults aged 65 years and older compared with 10% (56 participants) of high-risk older adults with congestive heart failure (CHF) or chronic pulmonary disease. Physician office visits occurred in 17% of the healthy RSV group and 23% of the high-risk RSV group, and 16% of the high-risk RSV group required hospitalization. In the same cohort, influenza caused significantly more office visits (42% of healthy older participants and 60% of high-risk participants), although subsequent studies show RSV causes similar if not higher hospitalization rates than influenza in older adults (p1737)",
-              "In long-term care (LTC) facilities, reported nursing-home outbreak attack rates vary widely from 2% to 90%; one prospective Rochester study using sensitive enzyme immunoassay (EIA) found a 7% overall attack rate, with respiratory syncytial virus (RSV) causing 27% of illness. A Tennessee nursing-home retrospective cohort over 88,581 person-years [sic — Ellis et al. 2003 reported 81,885 person-years] estimated that RSV accounted for 15 hospitalizations and 17 deaths per 1,000 residents (p1737)"
+              "Nursing-home residents are at high risk of pneumonia, hospitalization and death from influenza because of close contact with staff and residents and frequent comorbidity (cognitive impairment, chronic lung disease, stroke) (p1735).",
+              "Outbreaks are described as explosive, with a relatively abrupt onset; staff usually first notice more respiratory symptoms on a unit, yet in at least one surveillance study outbreaks were commonly missed even with active surveillance by trained nurses (p1735).",
+              "Outbreak control is multifaceted: cohorting residents (usually not feasible because of space and staffing), better hand hygiene, antiviral chemoprophylaxis and immunizing those not previously vaccinated; neuraminidase-inhibitor chemoprophylaxis of noninfected residents helps reduce further spread (p1735; Key Clinical Point 5, p1734).",
+              "In one randomized trial in which long-term care units received zanamivir or rimantadine, influenza risk was 3% with zanamivir against 8% with rimantadine (p = 0.038) (p1735).",
+              "Current practice: give chemoprophylaxis as soon as possible to all exposed residents without suspected influenza, regardless of vaccination, at least on the outbreak-affected units with daily surveillance facility-wide, for 14 days and for at least 7 days after symptom onset in the last case, and treat residents with suspected influenza empirically without waiting for test results (IDSA, 2019); Harrison 22e: at institutions, at least 2 weeks and up to 1 week after the outbreak resolves (p1488)."
             ]
           },
           {
-            "title": "Clinical differentiation from influenza & diagnostic testing (p1734–1735, 1737)",
+            "title": "Vaccinating staff (p1735)",
             "items": [
-              "RSV cannot definitively be distinguished clinically from influenza or other respiratory viruses (Key Clinical Point 4, p1733, calls it clinically indistinguishable) — RSV causes rhinorrhea, nasal congestion, sore throat, cough, and dyspnea, and, like influenza, may present with exacerbation of underlying chronic conditions (p1733, 1737)",
-              "Useful relative clinical clues vs. influenza: fever is typically LESS pronounced with RSV, whereas wheezing is MORE pronounced with RSV; nonspecific overlap still warrants diagnostic testing (p1737)",
-              "Real-time diagnostic options are viral culture, antigen detection, and nucleic acid amplification (serology is NOT appropriate for real-time diagnosis, though rated optimal +++ in Table 108-1 without influenza's vaccination caveat) (p1735, 1737)",
-              "Viral culture is only 50% sensitive for respiratory syncytial virus (RSV) (rated fair in Table 108-1), and antigen or immunofluorescence detection is very insensitive in older adults (rated available but poor for rapid enzyme immunoassay and for direct fluorescent antigen or immunofluorescence assay in Table 108-1). Reverse transcriptase polymerase chain reaction (RT-PCR) is relatively sensitive and specific (rated optimal in Table 108-1), and increasing multiplex PCR use will likely increase clinical recognition (p1735, 1737)"
-            ]
-          },
-          {
-            "title": "Supportive management, ribavirin limitations & prevention (p1734, 1737)",
-            "items": [
-              "Management of RSV in older adults is mainly supportive (Key Clinical Point 5, p1734, states supportive care is currently the only treatment); influenza antivirals such as oseltamivir have no role against RSV (p1734, 1736–1737)",
-              "Ribavirin is the only licensed antiviral with activity against RSV, but adult efficacy data are sparse, aerosolized face-mask administration may be difficult in older adults, and ribavirin is teratogenic (posing a hazard to healthcare workers and visiting family) (p1737)",
-              "RSV spreads primarily by large droplets and fomites; hand hygiene (especially in nursing homes) may help reduce spread, and isolation practices include gowning and gloving when caring for infected patients, with no licensed RSV vaccines available in Hazzard 8e (p1737)"
+              "Four cluster-randomized controlled trials showed that immunizing health care workers against influenza reduces mortality in long-term care residents (p1735; Key Clinical Point 7, p1734).",
+              "Vaccinating nursing-home staff may prevent influenza-like illness, health-service use and deaths in residents, even more so than immunizing the residents (p1735)."
             ]
           }
         ],
-        "note": "Internal nuance: Key Clinical Point 4 (p1734) states RSV is clinically indistinguishable from influenza, whereas p1737 notes fever is typically less pronounced and wheezing more pronounced in RSV; Key Clinical Point 5 (p1734) says supportive care is the only treatment, whereas p1737 discusses mainly supportive care plus licensed ribavirin's major practical limitations. Book misprint p1737: 88,581 person-years [sic — Ellis et al. reported 81,885].",
-        "source": "Hazzard 8e, Chapter 108, Table 108-1, p1734–1737",
-        "tested": {
-          "sitting": "2026-Jun",
-          "number": 47,
-          "questionId": "mcq-79f5aabcf9100a6621351cea"
-        },
-        "revisionGroup": "RSV",
-        "revisionRepeats": [
-          "1.3"
-        ]
+        "note": "Chemoprophylaxis goes to the residents who are not yet ill; ill residents get treatment doses.",
+        "source": "Hazzard 8e, Chapter 108, p1734–1735; Harrison 22e, p1488; IDSA seasonal influenza guideline 2019",
+        "revisionGroup": "Influenza Immunization"
       },
       {
-        "title": "SARS-CoV-2 / COVID-19: biology, ACE2 & transmission, older-adult presentation, risk, testing & care",
-        "mnemonic": "Enveloped +ssRNA → ACE2 + upper-tract early peak (≤79%); Incub 5 d (older 7 d); 40% atypical; ≤80% deaths ≥65; CFS → 7-d mortality; Dex if O2/vent",
-        "page": "1737–1740",
+        "title": "Influenza antivirals",
+        "mnemonic": "Six drugs; adamantanes A only and resistant; oseltamivir and zanamivir A and B, 70–90% as prophylaxis, within 48 hours as treatment; treatment dose if symptomatic; oseltamivir by kidney function; zanamivir not in airway disease; peramivir IV (December 2014); baloxavir single dose, resistance",
+        "page": "1736",
         "groups": [
           {
-            "title": "Coronavirus biology, zoonosis, ACE2 entry & transmission (p1737–1738)",
+            "title": "Adamantanes and neuraminidase inhibitors (p1736)",
             "items": [
-              "Coronaviruses are enveloped, positive-strand RNA viruses (NOT DNA viruses) named for crown-like spike projections; endemic in animals and typical causes of mild common colds in humans, with three severe zoonotic transitions in two decades: SARS-CoV (2002, intermediate host palm civets), MERS-CoV (2012, dromedary camels), and SARS-CoV-2 (2019, COVID-19; bats and pangolins linked as possible reservoirs, intermediate host unknown) (p1737–1738)",
-              "Zoonotic spillover requires random mutations in the animal reservoir enabling human cell replication, plus human-to-human transmission to sustain an outbreak (p1738)",
-              "Like SARS-CoV, SARS-CoV-2 binds the angiotensin-converting enzyme 2 (ACE2) receptor to enter human respiratory epithelial cells; unlike SARS-CoV and MERS (primarily lower respiratory tract), SARS-CoV-2 achieves high viral loads in the upper respiratory tract (p1738)",
-              "Unlike SARS-CoV and influenza (transmission occurs largely after symptoms begin and peaks with severity), pharyngeal shedding of SARS-CoV-2 peaks at the beginning of infection, enabling presymptomatic and asymptomatic spread estimated in one study at up to 79% of documented cases (p1733, 1738)",
-              "Main transmission is inhaled respiratory droplets and airborne particles in close contact (with hypothesized super spreaders at large gatherings); there is also evidence for conjunctival droplet contact (eye protection recommended for all caregivers); surface stability exceeds influenza (viable virus for days; fomites possible but not major); prolonged viral shedding is detected in fecal samples, but at the time of writing there was no evidence for fecal-oral transmission (p1738)"
+              "Six antivirals are approved for influenza: amantadine (oral), rimantadine (oral), zanamivir (inhaled), oseltamivir (oral), peramivir (intravenous, IV) and baloxavir marboxil (oral) (p1736).",
+              "Amantadine and rimantadine act only against influenza A, circulating influenza A strains are predominantly resistant to both, and their use is no longer recommended (p1736); Harrison 22e: use only if the virus is known to be sensitive (Table 196-2, p1488).",
+              "The neuraminidase inhibitors zanamivir and oseltamivir act against influenza A and B; they are 70% to 90% effective for prophylaxis and, as treatment, reduce clinical severity if given within 48 hours of symptom onset, but most community patients present after 48 hours (p1736).",
+              "Treatment and prophylaxis doses differ, so a symptomatic patient gets the treatment dose: oseltamivir 75 mg twice daily for 5 days, against 75 mg once daily as prophylaxis (p1736; Harrison 22e Table 196-2, p1488).",
+              "Both drugs have few adverse effects, but inhaled zanamivir may worsen or provoke respiratory distress in obstructive airway disease and is not recommended in asthma or COPD (p1736; Harrison 22e, p1488).",
+              "Oseltamivir is dosed by kidney function (p1736): for treatment, 30 mg twice daily at creatinine clearance above 30 to 60 mL/min and 30 mg once daily above 10 to 30 mL/min, each for 5 days; for prophylaxis, 30 mg once daily and 30 mg every other day in the same bands (Tamiflu label, 2025).",
+              "Current practice: treat as soon as possible anyone hospitalized with influenza and any outpatient with severe or progressive illness, regardless of illness duration, and high-risk outpatients including adults 65 or older (IDSA, 2019); Harrison 22e: for hospitalized patients with pneumonia, oseltamivir or zanamivir even later (p1488); Hazzard's pneumonia chapter adds oseltamivir in severe pneumonia even after 48 hours (p1689)."
             ]
           },
           {
-            "title": "Incubation, typical vs. atypical older-adult presentation & pathophysiology (p1738)",
+            "title": "Peramivir and baloxavir (p1736)",
             "items": [
-              "Longer incubation period than influenza: symptom onset is estimated at about 5 days after infection, with most people developing symptoms within 12 days, and evidence suggests older adults have a longer incubation period of about 7 days (p1738)",
-              "Most infections are asymptomatic or mild, with severe respiratory failure and multiorgan dysfunction in a small proportion; classic symptoms are fever, cough, fatigue, and dyspnea, alongside myalgias, headache, diarrhea, nausea, vomiting, sore throat, and loss of smell and/or taste (p1738)",
-              "Atypical presentations are common in older adults: one study (mean age 81) found 40% presented atypically with falls, generalized weakness, and delirium (p1738)",
-              "Notable clinical findings include lymphopenia and other cytopenias, elevated inflammatory markers, and chest ground-glass opacities in patients with respiratory symptoms; rapid respiratory-tract replication may trigger an excessive proinflammatory cytokine storm underlying severe disease (p1738)"
+              "Peramivir is a third neuraminidase inhibitor available only intravenously, as a single 600 mg dose adjusted for renal insufficiency; it was approved by the Food and Drug Administration (FDA) in December 2014 (the book prints early 2015, p1736; Harrison 22e, p1537; FDA approval letter 19.12.2014).",
+              "Baloxavir marboxil, which the book calls a polymerase inhibitor, blocks the cap-dependent endonuclease of the viral polymerase acidic (PA) protein; it was approved in 2018 for uncomplicated influenza A and B and, like the neuraminidase inhibitors, must be started within 48 hours of symptom onset (p1736; Harrison 22e, p1488).",
+              "Resistance to baloxavir develops quickly, limiting its use (p1736): reduced susceptibility can follow a single dose, and 2% to 10% of trial participants showed viral escape (Harrison 22e, p1488, p1550).",
+              "Current practice: one oral dose of baloxavir (40 mg from 20 to under 80 kg, 80 mg at 80 kg or more) treats acute uncomplicated influenza within 48 hours in patients aged 5 or older who are otherwise healthy or at high risk, and serves as post-exposure prophylaxis from age 5; it is not taken with dairy products, calcium-fortified drinks or polyvalent-cation laxatives, antacids or supplements (Xofluza label, 2025), and CDC does not recommend it for hospitalized patients for lack of data (Harrison 22e, p1550)."
             ]
           },
           {
-            "title": "Age, frailty (CFS), comorbidities, LTC outbreaks & social isolation (p1738–1739)",
+            "title": "An exposed high-risk person (p1734, p1736)",
             "items": [
-              "All ages are susceptible (median age fell as testing expanded to younger mild or asymptomatic cases), but disease severity rises with age: severe illness is highest in people older than 70 years and rare in children, fatal illness occurs primarily in those older than 50 years, and up to 80% of deaths have occurred in adults aged 65 years and older (p1738)",
-              "In one observational cohort study of adults hospitalized with SARS-CoV-2, frailty measured by the Clinical Frailty Scale was associated with 7-day mortality and predicted outcome better than age or comorbidity alone; high-risk comorbidities include type 2 diabetes, chronic obstructive pulmonary disease (COPD), heart failure, chronic kidney disease (CKD), obesity, cancer, and solid organ transplant (p1738–1739)",
-              "Congregate outbreaks hit cruise chips [sic — misprint for cruise ships], meat-packing plants, college dormitories, and most critically nursing homes (close quarters, frail residents with high care needs, chronic understaffing and limited resources): postacute and long-term care (LTC) facilities accounted for more than 25% of deaths despite having only 2% of confirmed cases as of November 2020 (p1739)",
-              "In one pre-pandemic study, social isolation, loneliness, and living alone corresponded to an average 29%, 26%, and 32% increased likelihood of mortality in older adults, respectively (comparable to unhealthy diet, physical inactivity, alcohol misuse, and smoking), with possibly particular harm for persons with dementia (p1739)"
-            ]
-          },
-          {
-            "title": "Diagnosis, therapeutics, nursing-home infection control & vaccines in Hazzard 8e (p1739–1740)",
-            "items": [
-              "Nasopharyngeal reverse transcriptase polymerase chain reaction (RT-PCR) is the diagnostic cornerstone for active SARS-CoV-2 (highest sensitivity early, high specificity, vital sample collection, turnaround from 15 minutes to several days, time-, labor-, and laboratory-intensive). Point-of-care (POC) nasal antigen tests return results in less than 1 hour with high specificity but lower sensitivity (especially early) and are authorized for symptomatic persons only (asymptomatic performance unknown); serology has NO role in diagnosing active infection (p1739)",
-              "Dexamethasone reduces mortality in hospitalized patients requiring oxygen or mechanical ventilation, with no benefit in those not requiring respiratory support; in Hazzard 8e, emergency-use antivirals, monoclonal antibodies, and convalescent plasma had not yet been evaluated in phase 3 trials (limited availability, high cost) and no drug showed general prophylactic or therapeutic benefit (p1739)",
-              "Infection control relies on hand hygiene, masks, social distancing, rapid testing, contact tracing, and case isolation; nursing-home best practices include regular staff and resident testing (staff testing frequency tied to community positivity rates), PPE (protective equipment), and hand hygiene — Contract tracing [sic — book text p1739 gives contact tracing], isolation, and staff cohorting are ideal but often unattainable due to staffing and resource limits (p1739–1740)",
-              "Hazzard 8e reports promising COVID-19 vaccine candidates demonstrating more than 90% effectiveness in preventing infection, with potential roles in reducing transmission and attenuating illness, while noting global production and deployment challenges (p1740)"
+              "A person at high risk of complications who has been exposed and is not recently vaccinated can receive oseltamivir or zanamivir prophylaxis, started within 2 days of exposure and continued for 1 week, while being vaccinated (Harrison 22e, p1488); IDSA (2019): start ideally no later than 48 hours after exposure, continue 7 days after the last exposure, and switch to treatment dosing if symptoms develop.",
+              "With asthma or COPD, oral oseltamivir rather than inhaled zanamivir is the prophylactic drug, and the adamantanes are not used because circulating strains are resistant (p1736)."
             ]
           }
         ],
-        "note": "Internal tension in Hazzard 8e: p1738 states a higher proportion of SARS-CoV-2 cases require respiratory support than 2009 pandemic influenza, whereas p1739 states a smaller proportion of SARS-CoV-2-infected people require hospitalization than SARS-CoV and 2009 pandemic influenza (though total infected volume overwhelms hospital and ICU capacity). Book typos preserved with [sic]: 'cruise chips' (p1739) and 'Contract tracing' (p1740).",
-        "source": "Hazzard 8e, Chapter 108, p1737–1740",
-        "tested": {
-          "sitting": "2024-May",
-          "number": 34,
-          "questionId": "mcq-f297a4ae2b83c4e68890a250"
-        },
-        "revisionGroup": "SARS-CoV-2 / COVID-19",
-        "revisionRepeats": [
-          "2.3"
-        ]
+        "note": "Peramivir approval: the book prints early 2015; the FDA letter is dated 19.12.2014.",
+        "source": "Hazzard 8e, Chapter 108, p1734, 1736; Harrison 22e, p1487–1488, 1537, 1550; Tamiflu and Xofluza US labels 2025; IDSA 2019",
+        "tested": [
+          {
+            "sitting": "2024-Sep",
+            "number": 90,
+            "questionId": "mcq-64640bac662198d1ca08d8b2"
+          }
+        ],
+        "revisionGroup": "Influenza Immunization"
+      },
+      {
+        "title": "Immunizing children to protect older adults",
+        "mnemonic": "Children twice as likely to acquire and shed; Seattle 54%; Tecumseh: 86% of children immunized, adult influenza down by a third; Japan 1962–1994, excess deaths rose after 1994; randomized evidence limited",
+        "page": "1736",
+        "groups": [
+          {
+            "title": "Children spread influenza (p1736)",
+            "items": [
+              "In a 3-year New York State surveillance study, children were about twice as likely as adults to acquire and shed influenza (p1736).",
+              "In Seattle (1968–1974), elementary and junior high school students had the highest influenza rates during epidemics, reaching 54% (p1736).",
+              "In Tecumseh, Michigan (1976–1981), influenza virus was isolated from over one-third of children aged 5 to 14; in 1977–1978, children aged 5 to 19 had about a 30% H3N2 infection rate, over twice the adult rate, and influenza B rates at ages 5 to 14 were 14-fold higher than in adults older than 20 (p1736)."
+            ]
+          },
+          {
+            "title": "Indirect protection (p1736)",
+            "items": [
+              "Because school-aged children introduce and transmit influenza into households and the community, immunizing them may interrupt spread to older adults at high risk of complications (p1736).",
+              "In Tecumseh, immunizing 86% of the children of a 7,500-person community with inactivated vaccine reduced influenza in adults by a third compared with an adjacent community where children were not immunized (p1736).",
+              "Japan immunized school children from 1962 to 1994; excess mortality fell dramatically to values similar to the United States and rose rapidly after mass immunization formally ended in 1994, supporting vaccine-induced herd immunity, although social factors may have amplified the effect (p1736).",
+              "Several more recent observational studies showed lower attack rates in adults when children were immunized, but randomized clinical trial evidence that immunizing children prevents influenza in older adults is limited (p1736)."
+            ]
+          }
+        ],
+        "note": "The evidence is observational.",
+        "source": "Hazzard 8e, Chapter 108, p1736",
+        "revisionGroup": "Influenza Immunization"
+      },
+      {
+        "title": "Respiratory syncytial virus: virus, season, shedding and burden",
+        "mnemonic": "Groups A and B, reinfection lifelong; October to early spring, before influenza; incubation 3–5 days; infants 10^5–10^6 for 10–14 days, adults 10^2–10^3 for 3–6 days; Rochester 8% healthy, 10% high-risk; nursing homes 2–90%; Tennessee 81,885 person-years (the book prints 88,581)",
+        "page": "1736–1737",
+        "groups": [
+          {
+            "title": "Virus and epidemiology (p1736–1737)",
+            "items": [
+              "Respiratory syncytial virus (RSV), long known as a major cause of bronchiolitis in children, is an important contributor to morbidity in community-dwelling older adults and long-term care residents (p1736); Harrison 22e: one of the most common viral causes of severe lower respiratory tract illness in older adults, especially frail institutionalized people (p1533).",
+              "RSV is an enveloped RNA virus with two major groups, A and B; reinfection occurs throughout life because infection does not produce robust immunity, which made vaccine development a major challenge, and the virus is labile, so culture and antigen tests are less sensitive outside the hospital (p1736).",
+              "Like influenza, RSV circulates in winter in temperate climates, from about October to early spring, and cases often precede influenza epidemics (p1736–1737).",
+              "The incubation period is 3 to 5 days and most infected people have respiratory symptoms; infants shed higher titers (10^5 to 10^6 plaque-forming units per mL) for longer (10 to 14 days) than adults (10^2 to 10^3 plaque-forming units per mL for 3 to 6 days); spread is mainly by large droplets and fomites (p1737)."
+            ]
+          },
+          {
+            "title": "Community cohort (p1737)",
+            "items": [
+              "In Rochester, New York (1999–2003), 46 of 608 healthy people aged 65 or older (8%) and 56 high-risk older participants (10%; heart failure or chronic pulmonary disease) developed RSV; 17% (healthy) and 23% (high-risk) of those with RSV made office visits, and 16% of the high-risk group were hospitalized (p1737).",
+              "In the same cohort, office visits for influenza were 42% (healthy) and 60% (high-risk), statistically significantly higher than for RSV; later studies show RSV causes similar if not higher hospitalization rates than influenza in older adults (p1737)."
+            ]
+          },
+          {
+            "title": "Long-term care (p1737)",
+            "items": [
+              "Reported nursing-home outbreak attack rates range from 2% to 90%, mostly in small studies with assays of varying sensitivity; one prospective Rochester study with a sensitive enzyme immunoassay found a 7% overall attack rate, with RSV causing 27% of illness (p1737).",
+              "A retrospective Tennessee cohort with 81,885 person-years of follow-up (the book prints 88,581, p1737) estimated that, among the 63% of residents with comorbid conditions, RSV accounted each year for 15 hospitalizations and 17 deaths per 1,000 persons (p1737; Ellis, JAGS 2003)."
+            ]
+          }
+        ],
+        "note": "The fever and hospitalization comparisons with influenza are the exam's favorite RSV questions.",
+        "source": "Hazzard 8e, Chapter 108, p1736–1737; Harrison 22e, p1533; Ellis, J Am Geriatr Soc 2003",
+        "tested": [
+          {
+            "sitting": "2024-May",
+            "number": 40,
+            "questionId": "mcq-b0f7ab1d00cb03ea73d29af6"
+          }
+        ],
+        "revisionGroup": "RSV"
+      },
+      {
+        "title": "RSV: clinical clues, diagnosis, treatment and vaccines",
+        "mnemonic": "Less fever, more wheezing than influenza (wheeze on examination 82% versus 68%); test by RT-PCR (culture only 50%); supportive care, ribavirin the only licensed antiviral; gown and glove; current practice: one vaccine dose at 75 or older and at 50–74 with increased risk",
+        "page": "1733–1737",
+        "groups": [
+          {
+            "title": "Clinical features (p1734, p1737)",
+            "items": [
+              "RSV cannot definitively be distinguished from other respiratory viruses (Key Clinical Point 4, p1734: \"clinically indistinguishable from influenza\"), but fever is typically less pronounced than with influenza and wheezing more pronounced (p1737).",
+              "In hospitalized older and high-risk adults, RSV was associated with more nasal congestion (68% against 55%), more wheezing by history (73% against 53%) and on examination (82% against 68%) and a lower temperature than influenza A, yet it was not readily recognized on clinical grounds (Walsh, J Infect Dis 2007).",
+              "Signs and symptoms include rhinorrhea, nasal congestion, sore throat, cough and dyspnea, and, as with influenza, the presentation may be an exacerbation of an underlying condition; the nonspecific picture is why testing is needed (p1737); Harrison 22e: RSV causes asthma exacerbations and is associated with COPD exacerbations (p1533)."
+            ]
+          },
+          {
+            "title": "Diagnosis (p1733, p1737)",
+            "items": [
+              "RSV can be diagnosed by culture, antigen detection, nucleic acid amplification or serology, but only the first three serve real-time diagnosis (p1737).",
+              "Viral culture is only 50% sensitive and immunofluorescence antigen detection is very insensitive in older adults, whereas RT-PCR is relatively sensitive and specific (RSV is best detected by RT-PCR, Key Clinical Point 3, p1733); multiplex PCR will make RSV recognized more often (p1737)."
+            ]
+          },
+          {
+            "title": "Treatment and prevention (p1734, p1737)",
+            "items": [
+              "Care is mainly supportive (Key Clinical Point 5, p1734: supportive care is currently the only treatment); influenza antivirals such as oseltamivir have no activity against RSV (Harrison 22e Table 196-2 lists only ribavirin for RSV, p1488) (p1737).",
+              "Ribavirin is the only licensed antiviral with activity against RSV, but adult data are sparse, the aerosol is hard to give older adults by face mask, and it is teratogenic, which matters for the health worker and visiting family (p1737); Harrison 22e: aerosolized ribavirin is approved for hospitalized infants and young children, and its efficacy remains uncertain (p1489, p1537).",
+              "RSV spreads by large droplets and fomites; hand hygiene, particularly in nursing homes, may help reduce spread, and isolation includes gowning and gloving (p1737).",
+              "The book states there are no licensed RSV vaccines (p1737); current practice: three FDA-licensed adult vaccines (Arexvy, Abrysvo, mResvia), with no preference, given as one dose to all adults aged 75 or older and to adults aged 50 to 74 at increased risk of severe RSV disease (for example chronic heart or lung disease, end-stage renal disease, moderate or severe immune compromise, nursing-home residence or frailty); it is not an annual vaccine and is best given in late summer or early fall (CDC RSV adult guidance, 24.02.2026; CDC adult schedule, 02.07.2025)."
+            ]
+          }
+        ],
+        "note": "Every RSV vaccine statement: one dose, at 75 or older or at 50–74 with increased risk. The June 2024 recommendation (60–74 at increased risk) is the practice of its time.",
+        "source": "Hazzard 8e, Chapter 108, Table 108-1, p1733–1737; Harrison 22e, p1488–1489, 1533, 1537; Walsh, J Infect Dis 2007; CDC RSV adult vaccine guidance 2026",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 47,
+            "questionId": "mcq-79f5aabcf9100a6621351cea"
+          },
+          {
+            "sitting": "2024-May",
+            "number": 40,
+            "questionId": "mcq-b0f7ab1d00cb03ea73d29af6"
+          }
+        ],
+        "revisionGroup": "RSV"
+      },
+      {
+        "title": "Other respiratory viruses in older adults (not in this chapter)",
+        "mnemonic": "Influenza, RSV and human metapneumovirus cause 8–14% of pneumonias in older adults; metapneumovirus behaves like RSV; parainfluenza types 1–4; rhinovirus = the common cold, wheeze, PCR stays positive; adenovirus = DNA, severe in the immunocompromised",
+        "page": "1681–1683",
+        "groups": [
+          {
+            "title": "Viruses in pneumonia of older adults (Hazzard p1681–1683)",
+            "items": [
+              "Viruses are involved in 12% to 18% of pneumonias in older adults, the strongest associations being influenza, RSV and human metapneumovirus, which may account for 8% to 14% of pneumonias, particularly during seasonal outbreaks (p1681).",
+              "Parainfluenza, metapneumovirus, adenovirus, rhinovirus and coronaviruses other than SARS-CoV-2 usually cause less severe respiratory infection in immunocompetent adults (p1683)."
+            ]
+          },
+          {
+            "title": "The individual viruses (Harrison 22e p1533–1537)",
+            "items": [
+              "Human metapneumovirus (hMPV), discovered in 2001 and related to RSV, causes upper and lower respiratory disease, about half as much severe lower respiratory disease as RSV, and like RSV drives asthma and COPD exacerbations and causes pneumonia or wheezing in frail and institutionalized older people (Harrison 22e, p1533–1534).",
+              "Human parainfluenza viruses are four serotypes (1 to 4) of single-stranded negative-sense RNA viruses; type 3 most often causes severe disease, reinfection is common, and they are detected by RT-PCR; ribavirin has not been shown to help (Harrison 22e, p1534, p1489).",
+              "Rhinoviruses cause at least half of all common colds, circulate year-round in more than 100 serotypes and are strongly associated with wheezing and asthma exacerbations, rhinovirus C also with pneumonia and COPD exacerbation; PCR can stay positive for long periods, even without symptoms, and there is no licensed vaccine (Harrison 22e, p1534–1535, p1538).",
+              "Adenoviruses are nonenveloped double-stranded DNA viruses that infect year-round, causing colds, croup, bronchiolitis, pneumonia, conjunctivitis and pharyngoconjunctival fever; immunocompromised patients are highly susceptible to severe disease, in which intravenous cidofovir has been effective but may cause serious nephrotoxicity (Harrison 22e, p1535, p1537)."
+            ]
+          }
+        ],
+        "note": "Not from chapter 108: Hazzard's pneumonia chapter (105) and Harrison 22e chapter 204.",
+        "source": "Hazzard 8e, Chapter 105, p1681–1683; Harrison 22e, p1489, 1533–1538",
+        "revisionGroup": "RSV"
+      },
+      {
+        "title": "SARS-CoV-2: the virus, ACE2 and transmission",
+        "mnemonic": "Enveloped positive-strand RNA; SARS-CoV 2002 (civets), MERS-CoV 2012 (camels), SARS-CoV-2 2019 (bats, possibly pangolins); ACE2 entry, high upper-airway viral load, shedding highest at the start; droplets and airborne particles; eye protection; fecal shedding without fecal-oral spread",
+        "page": "1734–1738",
+        "groups": [
+          {
+            "title": "Coronaviruses and zoonotic origin (p1737–1738)",
+            "items": [
+              "Coronaviruses are a large family of enveloped, positive-strand RNA viruses (not DNA viruses), endemic in animals and usually causing the common cold in humans; three novel coronaviruses crossed to humans in two decades: SARS-CoV in 2002, MERS-CoV (Middle East respiratory syndrome coronavirus) in 2012 and SARS-CoV-2 in 2019 (p1737); Harrison 22e: a single linear RNA genome of nearly 30,000 nucleotides (p1539).",
+              "Bats are an important ecological host and likely reservoir; zoonotic transmission requires mutations, arising randomly in the reservoir, that let the virus replicate in human cells; intermediate hosts were palm civets for SARS-CoV and dromedary camels for MERS-CoV (p1738).",
+              "For SARS-CoV-2 there is no conclusive evidence of when and where it crossed to humans; bats and pangolins are possible reservoirs and it is not known whether an intermediate host was involved; adaptation to humans is necessary but not sufficient, as human-to-human transmission must also occur (p1738)."
+            ]
+          },
+          {
+            "title": "Entry and shedding (p1734, p1738)",
+            "items": [
+              "Like SARS-CoV, SARS-CoV-2 binds the angiotensin-converting enzyme 2 (ACE2) receptor to enter respiratory epithelial cells and replicates rapidly throughout the respiratory tract; SARS-CoV and MERS replicate largely in the lower tract, whereas SARS-CoV-2 reaches high viral loads in the upper tract (p1738); Harrison 22e: the spike protein is primed by the host protease TMPRSS2 (p1539).",
+              "SARS-CoV and influenza transmission occurs largely after symptoms begin and peaks with severity, whereas pharyngeal shedding of SARS-CoV-2 is highest at the beginning of infection, so transmission may precede symptoms (p1738; Key Clinical Point 8, p1734).",
+              "The book attributes up to 79% of documented cases to asymptomatic or presymptomatic spread in one study (p1738); the cited model estimated that undocumented infections, a wider group, were the source of 79% of documented cases (Li, Science 2020); Harrison 22e: possibly a third of infected people are asymptomatic but can transmit (p1540)."
+            ]
+          },
+          {
+            "title": "Routes (p1738)",
+            "items": [
+              "Transmission is mainly by respiratory droplets and airborne particles inhaled in close contact; hypothesized \"super spreaders\" shed more infectious particles; evidence of droplet transmission through the conjunctiva led to eye protection for everyone caring for infected patients (p1738).",
+              "Coronaviruses are more stable than influenza, including on surfaces, where viable virus persists for several days; fomite transmission is possible though not a major source (p1738; Harrison 22e, p1540: fomite transmission occurs, so hand washing is advised).",
+              "Prolonged viral shedding in fecal samples has been demonstrated, but at the time there was no evidence of fecal-oral spread (p1738)."
+            ]
+          }
+        ],
+        "note": "Anthroponotic means human to human; SARS-CoV-2 is zoonotic in origin but spread human to human.",
+        "source": "Hazzard 8e, Chapter 108, p1734–1738; Harrison 22e, p1539–1540; Li, Science 2020",
+        "tested": [
+          {
+            "sitting": "2024-May",
+            "number": 34,
+            "questionId": "mcq-f297a4ae2b83c4e68890a250"
+          }
+        ],
+        "revisionGroup": "SARS-CoV-2 / COVID-19"
+      },
+      {
+        "title": "COVID-19 in older adults: presentation, age, frailty and nursing homes",
+        "mnemonic": "Incubation about 5 days, most within 12, about 7 in older adults; 40% atypical at mean age 81 (falls, weakness, delirium); severe illness highest above 70; up to 80% of deaths at 65 or older; frailty predicts outcome better than age; long-term care over a quarter of deaths with 2% of cases",
+        "page": "1738–1739",
+        "groups": [
+          {
+            "title": "Incubation and clinical picture (p1738)",
+            "items": [
+              "Coronaviruses have a longer incubation than influenza: symptoms begin around 5 days after infection, most people are symptomatic within 12 days, and older adults have a longer incubation of about 7 days (p1738); Harrison 22e: typically 4 to 5 days and nearly always within 14 days (p1541).",
+              "Most infections are asymptomatic or mild, with severe respiratory failure and multiorgan dysfunction in a small proportion; fever, cough, fatigue and dyspnea are most common (p1738; Key Clinical Point 9, p1734).",
+              "Atypical presentations are common in older adults: in one study, 40% of patients with a mean age of 81 presented atypically, with falls, generalized weakness or delirium (p1738).",
+              "Myalgia, headache, diarrhea, nausea, vomiting, sore throat and loss of smell or taste also occur; lymphopenia and other cytopenias, raised inflammatory markers and ground-glass opacities on chest imaging are notable (p1738).",
+              "The proportion of cases needing respiratory support is higher than in 2009 pandemic influenza, and an excessive proinflammatory response (\"cytokine storm\") is thought to underlie severe cases (p1738); a smaller proportion of all infected people need hospitalization than with SARS-CoV or 2009 pandemic influenza, but the far larger number infected strained hospital and intensive care capacity (p1739)."
+            ]
+          },
+          {
+            "title": "Age, frailty and comorbidity (p1738–1739)",
+            "items": [
+              "All ages are susceptible, but severity rises with age: severe illness is highest above 70 and rare in children, fatal illness occurs mainly above 50, and up to 80% of deaths have been in adults 65 or older (p1738); Harrison 22e: more than 95% of deaths occur above 45 and more than 80% above 65 (p1540).",
+              "In one study of adults hospitalized with SARS-CoV-2, frailty on the Clinical Frailty Scale was associated with 7-day mortality and was a better predictor of disease outcome than age or comorbidity alone (p1738–1739).",
+              "Type 2 diabetes, COPD, heart failure, chronic kidney disease, obesity, cancer and solid organ transplant raise the risk of severe illness, acute respiratory distress syndrome and death (p1739)."
+            ]
+          },
+          {
+            "title": "Congregate settings and isolation (p1739)",
+            "items": [
+              "SARS-CoV-2 causes outbreaks in congregate settings, early on cruise ships (the book prints \"cruise chips\"), then meat-packing plants and college dormitories; nursing homes were most critically affected by close quarters, frail residents with high care needs, chronic understaffing and lack of resources (p1739).",
+              "As of November 2020, the postacute and long-term care sector accounted for over a quarter of deaths but only 2% of confirmed cases (p1739).",
+              "In one pre-pandemic study, social isolation, loneliness and living alone corresponded to an average 29%, 26% and 32% increased likelihood of mortality in older adults, comparable to unhealthy diet, physical inactivity, alcohol misuse and smoking; loss of social interaction may particularly harm people with dementia (p1739)."
+            ]
+          }
+        ],
+        "note": "Respiratory support (among cases) and hospitalization (among all infected) are different denominators, so the two statements do not conflict.",
+        "source": "Hazzard 8e, Chapter 108, p1738–1739; Harrison 22e, p1540–1541",
+        "revisionGroup": "SARS-CoV-2 / COVID-19"
+      },
+      {
+        "title": "COVID-19: diagnosis, treatment, infection control and vaccines",
+        "mnemonic": "Nasopharyngeal RT-PCR = cornerstone; antigen tests under 1 hour, less sensitive; no serology for active infection; dexamethasone only with oxygen or ventilation; current practice: nirmatrelvir-ritonavir within 5 days (check interactions and kidney function), remdesivir 3 days within 7; vaccines aim at severe disease",
+        "page": "1739–1740",
+        "groups": [
+          {
+            "title": "Diagnosis (p1739)",
+            "items": [
+              "Reverse transcriptase polymerase chain reaction (RT-PCR) on a nasopharyngeal sample is the cornerstone for active infection, with the highest sensitivity early and high specificity; sample collection is vital, turnaround ranges from 15 minutes to several days, and the test is time- and labor-intensive, slower for nursing homes and rural hospitals that send samples away (p1739).",
+              "Point-of-care (POC) antigen tests on nasal specimens give results in under an hour with lower sensitivity than RT-PCR, especially early, and high specificity; they were then authorized for symptomatic people only, and serology has no role in diagnosing active infection (p1739).",
+              "Current practice: antigen tests, including at-home tests, are widely used but are less accurate than molecular tests, especially in exposed people without symptoms; testing is recommended with respiratory symptoms or from 5 days after an exposure, and several nucleic acid tests are authorized for home use (Harrison 22e, p1540, p1548)."
+            ]
+          },
+          {
+            "title": "Treatment (p1739)",
+            "items": [
+              "The book: dexamethasone reduces mortality in hospitalized patients needing oxygen or mechanical ventilation and gives no benefit without respiratory support; emergency-use antivirals, monoclonal antibodies and convalescent plasma had not been evaluated in phase 3 trials, and no drug had shown general prophylactic or therapeutic benefit (p1739).",
+              "Current practice: for symptomatic adults at increased risk, many experts including all adults 65 or older regardless of vaccination, nirmatrelvir-ritonavir 300 mg/100 mg twice daily for 5 days, started within 5 days of symptom onset; at eGFR 30 to below 60 mL/min 150 mg/100 mg twice daily, and below 30 (including hemodialysis) 300 mg/100 mg on day 1 then 150 mg/100 mg once daily; review every medication first, because ritonavir is a strong CYP3A inhibitor (Harrison 22e, p1489, p1542; Paxlovid label, 2026).",
+              "Current practice: remdesivir as three daily intravenous doses for outpatients, started within 7 days of symptom onset, with no renal dose adjustment (Veklury label, 2026; Harrison 22e, p1542); molnupiravir (emergency use) only when the others are unavailable or unsuitable, being less effective (Harrison 22e, p1488).",
+              "Current practice in hospital: patients on low-flow oxygen usually receive remdesivir with low-dose dexamethasone, adding baricitinib or tocilizumab if the oxygen need escalates with raised inflammatory markers (Harrison 22e, p1542)."
+            ]
+          },
+          {
+            "title": "Infection control and vaccines (p1739–1740)",
+            "items": [
+              "Hand hygiene and masks reduce transmission; rapid testing, contact tracing and case isolation controlled SARS-CoV, and detecting asymptomatic and incubating cases is critical (p1739).",
+              "Nursing-home best practice includes regular testing of staff and residents, with staff testing frequency set by community positivity, plus personal protective equipment (PPE) and hand hygiene; contact tracing (the book prints \"Contract tracing\", p1740), isolation of positive residents and staff cohorting are ideal but often unattainable for lack of staff and resources (p1740).",
+              "The book reports vaccine candidates more than 90% effective \"in preventing infection\" (p1740); the phase 3 mRNA trials measured symptomatic COVID-19 (95% efficacy), protection waned, and updated vaccines aim mainly to prevent severe disease (Harrison 22e, p1543)."
+            ]
+          }
+        ],
+        "note": "Treatment content is current practice; the book was written before effective antivirals were approved.",
+        "source": "Hazzard 8e, Chapter 108, p1739–1740; Harrison 22e, p1488–1489, 1540, 1542–1543, 1548; Paxlovid and Veklury US labels 2026",
+        "revisionGroup": "SARS-CoV-2 / COVID-19"
       }
     ]
   }

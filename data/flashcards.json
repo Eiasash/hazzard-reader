@@ -6795,7 +6795,7 @@
     "id": "ch26-certificate",
     "chapter": "26",
     "front": "הפנימית מבקשת תעודה למינוי אפוטרופוס לפני הכנסת צנתר. האם להמתין לגריאטר?",
-    "back": "מומחה ברפואה פנימית הוא אחד מחמשת המומחים המנויים בחוזר 10/2006, שחל על הליך לא דחוף באשפוז ממושך. דחיפות הדיאליזה קובעת אם נדרש מסלול אחר. בדקו את היכולת להבין את הצנתר והדיאליזה, תקנו גורמים הפיכים ותעדו את הממצאים. חוזר מינהל רפואה 10/2006, סעיף 9.3.1, עמ׳ 4.\nיש לבדוק אם יש ייפוי כוח מתאים ואם ניתן להשיג את מטרת ההחלטה בדרך מגבילה פחות. בטיפול דחוף ניתן לבדוק את מסלול מקבל ההחלטות הזמני לפי §14א–14ב. מינוי אפוטרופוס בידי בית המשפט מוגבל לעניינים ולזמן הנחוצים לפי §33א.",
+    "back": "מומחה ברפואה פנימית הוא אחד מחמשת המומחים המנויים בחוזר 10/2006, שחל על הליך לא דחוף באשפוז ממושך. דחיפות הדיאליזה קובעת אם נדרש מסלול אחר. בדקו את היכולת להבין את הצנתר והדיאליזה, תקנו גורמים הפיכים ותעדו את הממצאים. חוזר מינהל רפואה 10/2006, סעיף 9.3.1, עמ׳ 4.\nיש לבדוק אם יש ייפוי כוח מתאים ואם ניתן להשיג את מטרת ההחלטה בדרך מגבילה פחות. בטיפול דחוף ניתן לבדוק את מסלול מקבל ההחלטות הזמני לפי §14א–14ב. מינוי אפוטרופוס בידי בית המשפט מוגבל לעניינים ולזמן הנחוצים לפי §33א. הסכמה בעל פה של קרוב אינה מספיקה: קרבה לבדה אינה מסמיכה, ודיאליזה מנויה בתוספת הראשונה, ולכן ההסכמה לה ניתנת בכתב (חוק זכויות החולה, סעיף 14(ב)).",
     "page": 4,
     "anchor": "ch26-certificate",
     "questionIds": [
@@ -6843,7 +6843,7 @@
     "id": "ch26-oxygen-driving",
     "chapter": "26",
     "front": "איזה פרט בחולה עם פיברוזיס ריאתי הוא עילה לדיווח למרב״ד?",
-    "back": "אי־ספיקה נשימתית המחייבת חמצן בזמן נהיגה. השתמשו בטופס המעודכן. ישנוניות זמנית מתרופה מחייבת אזהרה והערכה עד להתייצבות. חוזר 6/2023, סעיפים 7–11, עמ׳ 3–4, וטופס הדיווח המעודכן, ״נשימה״.",
+    "back": "אי־ספיקה נשימתית המחייבת חמצן בזמן נהיגה. השתמשו בטופס המעודכן. ישנוניות זמנית מתרופה מחייבת אזהרה והערכה עד להתייצבות. חוזר 6/2023, סעיפים 7–11, עמ׳ 3–4, וטופס הדיווח המעודכן, ״נשימה״. צניחת כף רגל קבועה אינה עילה לדיווח בשל קביעותה בלבד: הטופס מונה צניחת כף רגל ימין, וצניחה משמאל מדווחת רק כשהיא פוגעת משמעותית בהפעלת הרכב.",
     "page": 3,
     "anchor": "ch26-oxygen-driving",
     "questionIds": [
@@ -11389,7 +11389,7 @@
     "id": "ch108-study-recall-7",
     "chapter": "108",
     "front": "How does the high-dose influenza vaccine (HD-IIV4) differ from standard-dose quadrivalent inactivated vaccine (SD-IIV4), and what were the results of the nursing-home prophylaxis trial comparing zanamivir with rimantadine?",
-    "back": "HD-IIV4 contains four times the antigen dose per component and generates higher antibody levels and greater clinical effectiveness in older adults. In the nursing-home randomized trial, influenza risk was 3% with zanamivir chemoprophylaxis compared with 8% with rimantadine (p = 0.038) (p1735).",
+    "back": "HD-IIV4 contains four times the antigen dose per component and generates higher antibody levels and greater clinical effectiveness in older adults (current US high-dose vaccine is trivalent, HD-IIV3; CDC, 2026–27). In the nursing-home randomized trial, influenza risk was 3% with zanamivir chemoprophylaxis compared with 8% with rimantadine (p = 0.038) (p1735).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-7"
@@ -11481,7 +11481,7 @@
     "id": "ch108-study-recall-15",
     "chapter": "108",
     "front": "What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?",
-    "back": "The Clinical Frailty Scale was a better predictor of 7-day mortality in hospitalized SARS-CoV-2 patients than age or comorbidity alone. As of November 2020, the postacute and long-term care sector accounted for more than 25% of deaths despite only about 2% of total confirmed cases (p1739).",
+    "back": "Frailty on the Clinical Frailty Scale was associated with 7-day mortality in adults hospitalized with SARS-CoV-2 and was a better predictor of disease outcome than age or comorbidity alone (in one study). As of November 2020, the postacute and long-term care sector accounted for more than 25% of deaths despite only about 2% of total confirmed cases (p1739).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-15"
