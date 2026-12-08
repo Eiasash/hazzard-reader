@@ -367,7 +367,7 @@
       "kind": "study",
       "description": "Decide whether the episode was loss of consciousness, vertigo or imbalance. Posture, meals, associated symptoms and recovery narrow the cause.",
       "markUnits": "data/mark-units/45s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/45s.json"
     },
     {
@@ -454,7 +454,7 @@
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/102s.json",
       "textLayout": "data/chapter-layout/102s.json",
-      "drillCount": 8
+      "drillCount": 15
     },
     {
       "number": "104s",
@@ -481,7 +481,7 @@
       "file": "hazzard8e_ch108_study.md",
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
-      "drillCount": 14,
+      "drillCount": 15,
       "markUnits": "data/mark-units/108s.json",
       "textLayout": "data/chapter-layout/108s.json"
     },
@@ -590,7 +590,7 @@
       "kind": "study",
       "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
       "markUnits": "data/mark-units/88s.json",
-      "drillCount": 10,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/88s.json"
     },
     {
@@ -667,7 +667,7 @@
       "kind": "study",
       "description": "A reassuring serum creatinine can conceal low filtration in an older adult. Interpret it alongside muscle mass, reserve and the response to potassium loads.",
       "markUnits": "data/mark-units/82s.json",
-      "drillCount": 3
+      "drillCount": 15
     },
     {
       "number": "53s",

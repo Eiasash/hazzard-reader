@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v539",
+      "date": "2026-12-08",
+      "changes": [
+        "Study flow rewrite, 15 recall checks, and updated Cram panels for Syncope and Dizziness, Back Pain and Spinal Stenosis, Influenza, COVID-19, and Other Respiratory Viruses, Cancer and Aging: General Principles, and Aging of the Kidney"
+      ]
+    },
+    {
       "version": "v538",
       "date": "2026-12-08",
       "changes": [
