@@ -217,11 +217,11 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
 #panel [data-pane=notebook] #savedPlace {margin-block-end:0}
 #panel .nb-current-place button {width:auto;min-width:44px;min-inline-size:44px;min-height:44px;min-block-size:44px;margin:0;padding:2px 0;border:0;background:transparent;color:var(--accent);font:620 var(--type-label)/1.2 var(--ui)}
 
-#copy :is(.study-group,.study-test,.study-numbers)>summary {display:flex;align-items:center;gap:.45em;list-style:none;min-block-size:44px;margin:0;padding:5px 0;line-height:1.22}
-#copy :is(.study-group,.study-test,.study-numbers)>summary::-webkit-details-marker {display:none}
-#copy :is(.study-group,.study-test,.study-numbers)>summary::marker {content:''}
-#copy :is(.study-group,.study-test,.study-numbers)>summary::before {content:'▸';flex:none;width:.75em;color:var(--accent);font:650 var(--type-label)/1 var(--ui)}
-#copy :is(.study-group,.study-test,.study-numbers)[open]>summary::before {content:'▾'}
+#copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary {display:flex;align-items:center;gap:.45em;list-style:none;min-block-size:44px;margin:0;padding:5px 0;line-height:1.22}
+#copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary::-webkit-details-marker {display:none}
+#copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary::marker {content:''}
+#copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary::before {content:'▸';flex:none;width:.75em;color:var(--accent);font:650 var(--type-label)/1 var(--ui)}
+#copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)[open]>summary::before {content:'▾'}
 #copy :is(.study-group,.study-test,.study-numbers)>summary>:is(h2,h3,h4) {display:inline;min-width:0;margin:0;padding:0;border:0;font:670 var(--type-subhead)/1.24 var(--ui)}
 #copy [data-study-continuation]>summary {display:none}
 /* Where a note or search result lands: a light tint and an underline for a moment; the text keeps its own colour. */
@@ -288,8 +288,11 @@ body:has(#mcqViewport[data-timed-exam]:not([hidden])) #appTabs {display:none}
 #settingsOfflineStatus {margin-block-start:auto;padding-block:8px;border-top:1px solid var(--rule)}
 .stats-secondary {margin-block:8px;font-size:var(--type-small)}
 .stats-secondary>summary{cursor:pointer;min-height:44px;align-content:center}
-#copy.study-page>details.study-group:has(+h2),#copy.study-page>details.study-group:has(+h3){border-block-end:0;margin-block-end:0}
-#copy details.study-group+h2,#copy details.study-group+h3{margin-block-start:.6em}
+#copy.study-page>details.chapter-exam-membership{margin-block:0;border:0;border-block-end:1px solid var(--rule);border-radius:0;padding-block:.2em}
+#copy .chapter-exam-membership>summary{cursor:pointer;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui)}
+#copy .chapter-exam-membership>ul{margin:2px 0 8px;padding-inline-start:1.25em}
+#copy.study-page>details.study-group:has(+h2),#copy.study-page>details.study-group:has(+h3),#copy.study-page>details.chapter-exam-membership:has(+h2),#copy.study-page>details.chapter-exam-membership:has(+h3){border-block-end:0;margin-block-end:0}
+#copy details.study-group+h2,#copy details.study-group+h3,#copy details.chapter-exam-membership+h2,#copy details.chapter-exam-membership+h3{margin-block-start:.6em}
 #chapterRows .chapter-actions .reading-toggle {
   margin-inline-start:auto;min-width:44px;min-height:44px;padding:4px 10px;
   border:1px solid var(--control);border-radius:999px;background:var(--surface);

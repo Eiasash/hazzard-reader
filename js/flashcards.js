@@ -117,7 +117,7 @@ window.HazzardFlashcards = (() => {
       .then(async response => {
         if (!response.ok) throw Error('Manifest unavailable');
         const data = await response.json();
-        return Array.isArray(data.examYieldOrder) ? data.examYieldOrder.map(String) : [];
+        return Array.isArray(data.examShareOrder) && data.examShareOrder.length ? data.examShareOrder.map(String) : Array.isArray(data.examYieldOrder) ? data.examYieldOrder.map(String) : [];
       })
       .catch(() => { manifestPromise = null; return []; });
   }
@@ -350,9 +350,9 @@ window.HazzardFlashcards = (() => {
       lookup = new Map(cards.map(card => [card.id, card]));
       const yieldMap = new Map(yieldOrder.map((ch, i) => [String(ch), i]));
       const yieldRank = chapter => {
-        const key = String(chapter || '');
+        const key = String(chapter || '') === 'laws' ? 'law' : String(chapter || '');
         if (yieldMap.has(key)) return yieldMap.get(key);
-        if (key === 'law' || key === 'laws') return yieldMap.size;
+        if (key === 'law') return yieldMap.size;
         if (key === 'articles') return yieldMap.size + 1;
         return yieldMap.size + 2;
       };
