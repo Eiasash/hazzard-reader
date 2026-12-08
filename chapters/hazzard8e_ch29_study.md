@@ -1,188 +1,261 @@
-Study summary of Chapter 29; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
 
-# Chapter 29 Study: Surgical Quality and Outcomes
+# Surgical Quality and Outcomes
 
-## Summary
+Surgical care in older adults requires looking beyond short-term operative survival to how well a patient recovers function, cognition, and daily life over the following year. This chapter contrasts traditional perioperative metrics with patient-centered outcomes—showing how preoperative frailty assessment, geriatric co-management, delirium prevention, and shared decision-making align surgery with each patient's priorities.
 
-**Define success with the patient**
-- Many older adults value independence and quality of life as much as, or more than, survival (p399).
-- Recovery includes physical, cognitive, psychological, emotional, social and economic function, sometimes over a year or longer (p399).
-- Ask what matters most: cancer control, continued independence or symptom relief may lead to different decisions, including foregoing surgery (p404).
-- Short stays, complication rates and readmissions remain useful, but do not fully describe a successful outcome (p399).
+## Redefining surgical success in older adults
 
-**Estimate and reduce risk**
-- Frailty predicts perioperative morbidity and mortality better than chronological age alone; it need not correlate with anesthetic physical-status scores (p399-400).
-- In one study of **180** patients having gastric cancer surgery, postoperative mortality was **23%** in the frail versus **5%** in the fit (p400).
-- Appropriately selected older adults can benefit even from high-risk procedures; age alone should not decide access (p400).
-- Anticipate delirium, dehydration, falls and fractures, failure to thrive, and pressure injury as geriatric surgical complications (p400).
-- In one large study of elective operations, the most common geriatric event was **dehydration** (1.1%) at 65 or older and **delirium** (1.7%) at 75 or older (p400).
-- Geriatric-focused care and co-management are associated with shorter stays and fewer complications and deaths (p399-401).
-- After elective cancer surgery at age 75 or older, 90-day mortality was **4.3%** with geriatric co-management versus **8.9%** under the surgical service alone, in a retrospective study (p401).
-- Include living situation, falls, mobility aids, cognition, surrogate consent and palliative needs in risk discussions (p403).
+As populations age and surgical techniques advance, operating on patients in their 80s, 90s, and beyond has become routine across procedures of widely varying intensity—from planned ambulatory interventions to emergency major abdominal surgery. Because surgical risk varies markedly across clinical settings, clinicians must always specify the operative setting and cohort before applying study risk estimates to an individual patient.
 
-**Follow recovery beyond discharge**
-- Loss of independence includes declining activities of daily living (ADLs) or mobility and increased home support or institutional care (p401–402).
-- In one surgical cohort, **60%** had some loss of independence at discharge; this was not a universal prognosis (p402).
-- In the same surgical cohort, loss of independence at discharge rose with age: **50%** at 65–74 years, **67%** at 75–84 and **84%** at 85 or older (p402).
-- In the Precipitating Events Project, of 266 major surgeries followed by worse disability, **65.4%** had regained presurgical function by **6 months**, 28.6% were alive but below baseline and 6% had died (p401).
-- Readmissions and intercurrent illness can delay functional recovery; reassess function after these events (p401).
-- Delirium is the most common surgical complication in older adults, affecting up to **half** of patients postoperatively (p402).
-- Delirium is associated with major complications, institutional discharge and mortality; the chapter reports prevention in up to **40%** with perioperative care adjustments (p402).
-- Postoperative delirium carries a **two- to fivefold** higher risk of major postoperative complications and a **threefold** higher risk of institutional placement at discharge (p402).
-- Delirium and postoperative cognitive dysfunction share risks, but their relationship over time remains uncertain (p402).
-- In one study, delirium raised the risk of postoperative cognitive dysfunction at **1 month**, with no association at 2 and 6 months after major noncardiac surgery (p402).
-- In one study (PICNIC) of adults 65 or older having oncologic surgery, risk factors for cognitive decline at 3 months were age over **75**, a lower preoperative Mini-Mental State Examination (MMSE) score and major surgery (anesthesia lasting more than **210 minutes**) (p402).
-- Quality of life may exceed baseline even after complications or functional decline; discuss expected trajectories and time at home (p402-403).
-- In one study of colorectal or gastric cancer surgery at 75 or older, **24%** had a decline in daily activities at 1 month, and **3%** were still below their prior level at 6 months (p402).
-- Use an individualized plan spanning preoperative optimization, the operation and longitudinal recovery (p403).
+Operations in older adults carry substantial risks of prolonged hospitalization, surgical complications, and functional decline. Unlike many younger patients, **many older surgical patients value maintaining functional independence and quality of life (QOL) as much as, or even more than, quantity of life, and base surgical decisions on these values**. Traditional measures of surgical quality—a short hospital stay, few postoperative complications, and avoidance of 30-day readmission—remain clinically important, yet they cannot by themselves define success. A surgeon may define a good outcome as complete tumor resection and survival to discharge, whereas the patient may define success as returning home, climbing stairs, and living without daily personal assistance. **Functional recovery is now perhaps the most important measure of surgical success in older patients, globally encompassing physical, cognitive, psychological, emotional, social, and economic recovery over a year or more.**
 
-### Interpreting the surgical outcomes literature
+<a href="?chapter=29#p399">p399</a>
 
-- In a U.S. outcomes comparison, adults over 75 more often needed a prolonged stay. After major gastrointestinal surgery, approximately **60%** of that group were still hospitalized after **7 days**. This figure measures length of stay, a different outcome from loss of independence at discharge (p400).
-- An analysis of more than **14,000** operations linked increasing frailty to major morbidity, readmission, death and facility discharge after inpatient operations. Among outpatients the signal was unplanned admission. The same frailty history therefore informs different conversations depending on the planned setting (p400).
-- In the SAGES (Successful Aging after Elective Surgery) cohort of **566** adults aged 70 or older having scheduled major noncardiac surgery, **45%** had a readmission during **18 months**. Readmissions unrelated to the original admission also delayed recovery. Assess the cumulative interruption to function, even when the operation itself went well (p401).
-- Ask how much time a patient hopes to spend at home after cancer surgery. Time spent in a hospital or institution may matter more to someone prioritizing home life than an estimate of years alive; baseline frailty and the intensity of the procedure were among the factors associated with less time at home (p403).
+## Traditional surgical outcomes
 
-### Decide which outcome would make an operation worthwhile
+### Age, morbidity, mortality, and length of stay
 
-A surgeon and a patient can agree that an operation is technically feasible but mean different things by success. The surgeon may mean removal of the tumor with survival to discharge. The patient may mean being able to return to a familiar apartment, climb the stairs and remain there without daily personal care. Both are legitimate outcomes, but only one is captured by operative mortality. Ask the patient to name the ability or activity worth preserving and the burdens they would accept to achieve it. That answer changes which risks the preoperative discussion needs to quantify (p399, p403–404).
+Older surgical patients generally present with more comorbidities, less physiologic reserve, and often a less robust social support network to withstand the physical insult of surgery and the nutritional, psychological, and emotional stress of recovery (p399). In studies using the American College of Surgeons National Surgical Quality Improvement Program (ACS NSQIP) database across academic and community hospitals, older patients as a group had **1.2 to 2 times higher morbidity** and **2.9 to 6.7 times higher 30-day mortality** than younger patients (pp399–400). Patients older than **75 years** were also much more likely to experience prolonged hospitalization: **approximately 60%** remained hospitalized **longer than 7 days** after a major gastrointestinal tract operation (p400).
 
-The chapter places this question in a broad US context: older adults account for **more than 40% of inpatient operations** and **33% of outpatient operations** in the estimates cited. These proportions describe the burden of surgical care, not a probability that any particular older person will need surgery. Outcomes matter across procedures of very different intensity, from a planned outpatient intervention to emergency major abdominal surgery. Always specify the setting and population before transferring a risk estimate to the person in front of you (p399–400).
+While infectious or cardiopulmonary complications and extended stays carry genuine clinical harm, these early metrics stop well short of long-term recovery. A brief hospitalization can still end in facility placement or heavy family caregiving, and prolonged hospitalization after major gastrointestinal surgery measures length of stay rather than subsequent loss of independence; always compare like procedures, settings, and starting populations when interpreting surgical risk data (p400).
 
-Useful questions before consent include what the patient can currently do without help, who depends on them, who would help them during recovery and how they would view a prolonged need for assistance. Someone who already receives help with bathing may still value independent transfers very highly. Someone caring for a spouse may consider even a temporary period away from home a major burden. An assessment that records only whether the person lives alone cannot capture these distinctions. In the chapter's model, baseline function, support, preferences and objective risk are complementary inputs to the decision (p399, p403–404).
+### Frailty as a surgical risk predictor
 
-### Traditional risk estimates: use the right comparison
+Chronological age alone is insufficient to predict surgical risk or decide whether to offer an operation: **if selected appropriately, older patients undergoing even very high-risk procedures can achieve good outcomes and benefit from surgery** (pp399–400). **Frailty—physiological decline and increased vulnerability to stressors—is a stronger predictor of perioperative morbidity and mortality than chronological age alone**, and preoperative frailty assessment should be comprehensive, efficient, and standardized (pp399–400). Importantly, **frailty does not correlate with chronological age and may not correlate with the American Society of Anesthesiologists (ASA) physical status classification score**, meaning a reassuring anesthetic classification does not establish physiologic resilience (p400).
 
-Traditional outcomes include perioperative mortality, complications, length of stay, readmission and discharge destination. They remain useful because an infectious complication or prolonged admission has real clinical consequences. Their limitation is that they often stop early in a much longer trajectory. A patient can leave hospital promptly to a facility where they spend months, or have no readmission while family members take on substantial unpaid care. A short stay cannot be interpreted as recovery without knowing where the patient went, what help they needed and whether they returned to their previous function (p399–402).
+Across multiple surgical cohorts, regardless of which frailty instrument is used, frail patients experience higher in-hospital, 30-day, 90-day, and 1-year mortality, more postoperative complications, longer hospital stays, and higher rates of institutionalization at discharge than nonfrail older surgical patients (p400):
 
-Compare like operations and distinguish the starting populations. In the chapter's major gastrointestinal surgery example, a large proportion of patients older than **75 years** remained hospitalized after **7 days**. A prolonged stay in this setting may reflect complications, reduced reserve or difficulty arranging an appropriate destination. It is not the same outcome as subsequent dependence. Likewise, an outpatient operation followed by an unplanned admission is a failure of the expected outpatient course even though the patient may have a relatively short total stay. The clinical meaning depends on what course was anticipated (p400).
+- **Gastric cancer surgery (2014 study, 180 patients):** postoperative mortality was **23%** among frail patients versus **5%** among fit patients—illustrating a strong risk gradient within that cohort rather than a fixed threshold to withhold surgery (p400).
+- **Systematic review across surgical specialties (2016 review, 23 studies, mean age 75 to 87 years, oncologic and nononcologic operations, 21 frailty instruments):** compared with nonfrail patients, frail patients had higher mortality at **30 days** (odds ratio [OR] **1.4–8.33**), **1 year** (OR **1.1–4.97**), **2 years** (OR **4.01**), and **5 years** (OR **3.6**). Consistency in risk direction does not make different frailty tools or effect sizes interchangeable; check what a tool measures and which cohort it evaluated (p400).
+- **Inpatient and outpatient surgical cohort (over 14,000 operations):** increasing frailty correlated with higher **major morbidity, readmission, mortality, and facility discharge** for **inpatient** operations and with increased **unplanned admission** for **outpatient** procedures. Frailty therefore shapes different preoperative conversations depending on the planned setting—failure of same-day discharge in ambulatory surgery versus institutional care or death after inpatient surgery (p400).
 
-Frailty measures reduced reserve across multiple systems. An anesthetic physical-status classification captures a different aspect of risk. Two people of the same age undergoing the same operation can therefore have markedly different prospects for regaining function. In one **180-patient** gastric cancer surgical study, postoperative mortality was **23% in frail patients** and **5% in fit patients**. This is evidence of a risk gradient in that cohort. It neither assigns every frail patient a one-in-four probability of death nor establishes a level of frailty at which surgery must be refused (p400).
+### Perioperative geriatric events and high-risk hospital volume
 
-Frailty instruments differ. A systematic review described in the chapter used **21 instruments across 23 studies** and found an association with adverse outcomes across different operations and follow-up periods. Consistency in the direction of risk does not make the instruments or the reported effect sizes interchangeable. Check what the instrument measured, whether it was applied before surgery, which outcome was studied and whether the patient resembles that cohort. In an outpatient discussion, the relevant consequence may be failure of same-day discharge; after inpatient surgery, new institutional care or mortality may be among the more pressing concerns (p400).
+Beyond postsurgical complications, hospitalized older adults face five **geriatric events** that worsen outcomes: **delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers** (pressure injuries) (pp399–400). Rates of perioperative geriatric events rise with advancing age and vary sharply by surgical intensity—being lowest in lower-intensity elective procedures and markedly higher in major cardiovascular or complex operations—with **dehydration** and **delirium** emerging as leading events in older and oldest-old surgical admissions. Because administrative discharge coding undercaptures bedside syndromes, do not equate coded hospital rates with prospective bedside delirium screening cohorts (p400).
 
-Geriatric complications also need explicit ascertainment. An event such as dehydration, delirium, failure to thrive, a pressure injury or a fall may disrupt recovery even when the operation itself is judged successful. In the analysis of surgical admissions discussed on p400, **2.4%** had a recorded geriatric event, varying from **1.0%** for radical prostatectomy to **10.3%** for aortic valve replacement. The proportions refer to the conditions captured in those data; actively screening a different group for delirium may give a very different result. Do not compare these numbers as if both studies used the same assessment (p400, p402).
+In **high-risk geriatric surgery**—defined as operations carrying **greater than 1% inpatient mortality** in patients aged 65 or older—a study of **over 500,000 geriatric patients** found an overall inpatient mortality of **4.6%**, a median postoperative length of stay of **5.4 days**, and a nursing-facility discharge rate of **28.8%** (p400). Outcomes were influenced by both hospital volume of high-risk geriatric operations and the **proportion** of high-risk operations performed on geriatric patients: a **higher geriatric proportion** was associated with **decreased mortality and shorter length of stay**, suggesting that centers with greater geriatric surgical experience are better equipped to meet older adults' perioperative needs (p400).
 
-### What co-management changes before and after surgery
+### Geriatric-focused care systems, co-management, and tailored recovery pathways
 
-In the age-friendly framework, **what matters**, medication, mentation and mobility provide different questions for the team. What matters identifies the goal. Medication review may reveal treatments that increase postoperative confusion or impede mobilization. Mentation includes baseline cognition and the risk of an acute change. Mobility affects both immediate safety and the ability to return home. Multicomplexity runs across all four. The framework becomes clinically useful when a concern identified before surgery triggers a specific perioperative action and a plan for later follow-up (p400–401, p403).
+Older surgical patients achieve better outcomes within geriatric-focused health systems (p400). Two major system-level models organize this care:
 
-Hip-fracture co-management illustrates three different service structures. On an orthopedic ward a geriatrician may routinely consult, while the orthopedic service retains primary responsibility. On a geriatric ward the surgeon may consult on a patient under geriatric care. In an integrated shared-care model the surgeon and geriatrician share responsibility. These are arrangements for delivering care, not three different operations. When reading a comparison, ask how early input began, who implemented recommendations and which outcome improved. The chapter notes that benefits reported across studies were not identical (p400–401).
+- **Age-Friendly Health System (begun in 2017):** encompasses several hundred hospitals, practices, and postacute long-term care communities delivering evidence-based care built on the **geriatric 4Ms—What Matters Most, Medication, Mentation, and Mobility**—with **Multicomplexity** treated as implicit in older populations rather than a separate M (p400; Harrison 22e, pp3876–3878, and <a href="?chapter=29#book-figure-29-1">Figure 29-1</a> on p403 present all 5Ms explicitly). Before surgery, What Matters clarifies the patient's goal, medication review flags drugs that worsen confusion or impede mobilization, mentation documents cognitive baseline and delirium risk, and mobility guides safety and discharge planning.
+- **American College of Surgeons (ACS) Geriatric Surgery Verification Program:** establishes **32 surgical standards** overlapping with the Age-Friendly framework across preoperative, postoperative, and transitions-of-care phases, alongside recommendations on facilities, equipment, data surveillance, and community outreach (p400).
 
-An elective cancer surgery study adds another distinction. Among patients aged **75 or older**, estimated **90-day mortality was 4.3% with geriatric co-management and 8.9% with surgical-service care alone**. Recorded adverse surgical events did not differ significantly. The co-managed group received more rehabilitation, swallowing and nutrition services. Those findings are compatible with a benefit that operates through how patients are supported after surgery, but an observational comparison cannot establish which individual service caused the survival difference (p401).
+**Geriatric co-management is associated with shorter length of stay and lower rates of complications and mortality in older surgical patients** (pp399–401). The most established example is the **orthogeriatric care model** for older adults with **hip fractures**, organized into three service structures (pp400–401):
 
-Enhanced recovery after surgery pathways span preparation, the procedure itself and the postoperative period. A procedure-specific pathway can reduce complications and length of stay while still requiring adaptation to a person with impaired cognition, frailty or an unusual home situation. A patient who cannot remember instructions without cueing needs a different plan for mobilization and medications than someone who can follow a written schedule independently. The goal of geriatric input is to make the pathway usable for this patient, not simply to add more consultations (p401, p403).
+1. **Routine Geriatric Consultation:** routine geriatrician consultation for older patients admitted to an orthopedic ward—the **most common** orthogeriatric model (p401).
+2. **Geriatric Ward:** primary management on a geriatric ward with the orthopedic surgeon acting as consultant (p401).
+3. **Shared Care:** an integrated model in which the orthopedic surgeon and geriatrician share primary responsibility (p401).
 
-### Function as a trajectory, not a discharge checkbox
+Most studies of orthogeriatric collaboration show improved outcomes over standard care, though which specific outcomes improve varies across studies (p401). Benefits extend to oncology surgery as well: in a retrospective study of **over 1800 patients** aged **75 years or older** undergoing elective cancer-related surgery, adverse surgical events did not differ significantly between groups, yet the **probability of death within 90 days was 4.3% with geriatric co-management versus 8.9% under surgical-service care alone** (p401). Co-managed patients received more inpatient **physical therapy, occupational therapy, speech and swallow rehabilitation, and nutrition services**, suggesting multidisciplinary geriatric care helped patients survive postoperative insults, though observational data cannot isolate which single service caused the survival difference (p401).
 
-Measure a baseline that will still have meaning at follow-up. The Precipitating Events Project followed community-dwelling older people initially independent in bathing, dressing, walking and transfers. It also assessed more complex tasks, including shopping, preparing meals, taking medicines and handling finances. These domains can recover at different speeds. Someone who can walk a short distance in a supervised ward may still be unable to travel to a shop, carry groceries or manage an unfamiliar medication schedule after returning home (p401).
+Most hospitals also use procedure-specific **enhanced recovery after surgery (ERAS)** pathways spanning preoperative, intraoperative, and postoperative care to reduce complications and length of stay, yet standard pathways apply identical protocols to young and old, fit and frail patients alike (p401). Current innovation tailors ERAS pathways for older adults—commonly embedding **automated consults** to physical therapy and nutrition based on screening criteria and adapting mobilization and medication instructions for patients with frailty, cognitive impairment, or limited home support (p401).
 
-In that project, among **266 major surgical episodes** followed by an initial increase in disability, **65.4%** had recovered to their presurgical functional level by **6 months**, **28.6%** remained alive below baseline, and **6%** had died. The denominator is the group with initially worse function after surgery. It excludes operations followed by no initial increase in disability, and repeated operations could occur in the same participant. If asked about likelihood of recovery, name both the starting condition and the time point instead of treating these results as the prognosis of every older surgical patient (p401).
+<a href="?chapter=29#p399">p399–401</a>
 
-Elective surgery and absence of frailty were associated with a greater likelihood of recovery. Intervening illnesses and injuries were also strongly associated with functional decline. An older patient can improve during the first weeks, experience an unrelated admission and lose much of the gain. Asking only how the incision healed misses the pathway to disability. During follow-up, ask about emergency visits, periods of restricted activity and new assistance as well as complications the surgeon would normally record (p401).
+## Patient-centered surgical outcomes
 
-In SAGES the impact of readmission extended beyond admissions specifically caused by surgery. Hospitalization brings immobility, interrupted sleep, nutritional problems and psychological stress. Repeated exposure can accumulate over time. A patient who misses rehabilitation because of an intercurrent illness may return to the same joint or abdominal examination but with a different ability to manage at home. Reassess functional recovery after each interruption and update the forecast rather than assuming the original discharge plan is still achievable (p401).
+### Functional recovery and the impact of readmissions
 
-Loss of independence is a composite of several changes. In the geriatric surgery pilot cohort, **26%** had a decline in functional status, **30%** had declining mobility, **27.8%** needed additional home support and **18.2%** were discharged somewhere other than home. These categories overlap. A single patient who needs a walker and new assistance can meet more than one criterion. The reported **60%** with some loss of independence should not be obtained by adding the individual percentages, or described as the percentage permanently entering a nursing facility (p402).
+In a seminal **2002 study** of treatment preferences among seriously ill older adults, **patients were more willing to undergo a treatment whose possible outcome was death than one whose possible outcome was severe cognitive or functional impairment** (p401). Older surgical candidates want to know their expected cognitive and functional recovery and likelihood of remaining independent before consenting—outcomes requiring longitudinal follow-up for **up to a year or longer**. Across most prospective cohorts, a majority experience an initial postoperative decline and then recover close to presurgery function over **6 months to 1 year** (p401).
 
-This outcome varied with age within that study: **50% at ages 65–74**, **67% at 75–84** and **84% at 85 or older** experienced some loss of independence at discharge. The age gradient is relevant for planning, but the individual conversation still requires baseline frailty, operation type and social resources. A resident already receiving substantial support might value preservation of a single remaining independent transfer, while someone living alone needs to know whether a temporary helper could make home discharge possible. The same composite event may carry quite different consequences for them (p402–403).
+The **Precipitating Events Project (PEP)** followed **754 community-dwelling adults aged 70 years or older** who were initially nondisabled in four basic **activities of daily living (ADLs)**—bathing, dressing, walking, and transferring (p401). Monthly interviews evaluated four essential ADLs, five **instrumental activities of daily living (IADLs)** (shopping, housework, meal preparation, taking medications, and managing finances), three mobility tasks (walking **400 m** [¼ mile], climbing a flight of **7 stairs**, and lifting or carrying **4.5 kg** [10 lb]), and past-month driving, complemented by comprehensive assessments every **18 months**. Because basic and complex tasks recover at different speeds, walking briefly on a hospital ward does not guarantee independent shopping or medication management at home (p401).
 
-### Delirium, complications and postoperative cognition
+From **350 admissions** for major surgery in the Precipitating Events Project, **69 admissions** had no change or improved disability at first follow-up (p401). The remaining **216 participants undergoing 266 major surgeries** experienced initial increased postoperative disability; by **6 months**, **174 (65.4%)** had recovered to presurgery function, **76 (28.6%)** were alive below baseline, and **16 (6%)** had died. Always cite this 65.4% figure with its exact starting denominator (major surgeries with initial postoperative worsening) and 6-month timeframe. Two factors significantly increased the likelihood of functional recovery: having an **elective operation** (hazard ratio [HR] **1.72**) and **being nonfrail** (HR **1.60**) (p401).
 
-Identify the preoperative cognitive baseline and discuss it with someone who knows the patient. New fluctuating inattention after surgery calls for assessment for delirium rather than a conclusion that a long-term dementia has suddenly declared itself. The chapter emphasizes that perioperative care changes can prevent up to **40%** of delirium in some settings. This is a prevention estimate, not a forecast that forty percent of all surgical patients become delirious. A study measuring cumulative delirium incidence answers a different question (p402).
+Recovery remains vulnerable well after surgical healing. In the same cohort, **intervening illnesses and injuries** causing hospitalization, **emergency department (ED)** visits, or restricted activity were common during the year after major surgery and were **more closely associated with functional decline than traditional baseline risk factors** such as chronic conditions, obesity, depressive symptoms, or hearing impairment; ultimately, **a quarter (25%)** did not regain premorbid function in the year after surgery, and the vast majority experienced at least one episode of functional decline (p401).
 
-In a large cohort of patients aged 70 or older undergoing major orthopedic, vascular, or abdominal surgery, **24%** developed delirium and **8.3%** a major postoperative complication. Delirium was associated with longer stay, institutional discharge or readmission, and the combination of delirium with a major complication identified a particularly vulnerable group. Neither outcome is simply a synonym for the other. A patient with an uncomplicated operation can still have clinically consequential delirium, while someone with a surgical complication may remain cognitively clear. Check for both, and tell the next team if delirium affected the interpretation of current function (p402).
+Hospital readmissions compound this risk. In the **Successful Aging after Elective Surgery (SAGES)** prospective cohort of **566 adults aged 70 or older** undergoing major scheduled noncardiac surgery, **readmissions—whether related to the index surgery or unrelated—delayed functional recovery** (p401). Over **18 months**, **45%** of participants (printed in the book as 253; the SAGES paper reports 255, matching the 143 with one readmission and 112 with two or more, up to a maximum of **12**) had **503 readmissions**, including **203 (36%)** with **345 readmissions unrelated** to the index hospitalization. Functional impairment worsened progressively with each additional readmission, potentially through repeated exposure to **delirium, immobilization, sleep deprivation, malnutrition, and psychological stress**. Follow-up visits must therefore screen for intercurrent illnesses, ED visits, and new assistance needs and update the recovery plan after any interruption (p401).
 
-Longer-term postoperative cognitive change requires a baseline, an interval and a definition of decline. A test in the immediate postoperative period can be affected by delirium or transient illness. Later testing can identify persistence or improvement but must be interpreted in the context of the underlying disease, preexisting impairment and intercurrent events. The studies reviewed do not establish that an early episode of delirium and all later cognitive decline represent one continuous process in every patient. Families often want a binary forecast; explain which change has been observed and which part of the trajectory is still uncertain (p402).
+### Loss of independence at discharge
 
-### Quality of life and time at home
+**Loss of independence (LOI)** measures functional decline or increased care needs after surgery (pp401–402). In hospitals participating in the **ACS NSQIP Geriatric Surgery Pilot Project**, LOI at discharge was defined by any of three overlapping changes (p402):
 
-Quality of life is the patient's judgment across several domains. It can deteriorate immediately after surgery as pain, fatigue and dependence increase, then recover even if a measurable limitation remains. The individual may value relief of cancer symptoms or anxiety sufficiently to describe overall quality of life as better than before. Conversely, an operation with excellent technical results may leave a person dissatisfied if the expected functional gain never occurs. Measure what the person reported before the operation and use the same domains when reviewing recovery (p402–403).
+- **Decline in ADLs:** **26%** of patients.
+- **Decline in mobility requiring a new mobility aid:** **30%** of patients.
+- **Increase in care needs:** **46%** overall—comprising **27.8%** needing new supportive services at home and **18.2%** discharged to a nonhome destination.
 
-A pancreatic resection comparison found physical, functional and overall quality-of-life scores fell initially in both laparoscopic and open groups and returned to baseline by **6 months**. Severe complications produced larger declines regardless of operative approach. The study does not show that a smaller incision guarantees a better long-term patient-reported outcome. The choice of approach should be discussed in relation to the likelihood of a safe operation, the early burden of recovery and the outcomes most meaningful to the patient (p403).
+Overall, **60%** of patients experienced at least some degree of LOI at discharge, rising steeply with age: **50%** at ages **65 to 74**, **67%** at ages **75 to 84**, and **84%** at ages **85 years and older** (p402). Because one patient can meet multiple criteria simultaneously (such as needing both a walker and home support), the **60%** composite rate cannot be obtained by summing the component percentages and does **not** equate to permanent nursing-home placement. How severely the same discharge change affects a patient depends on baseline function, who relies on them, and what temporary caregiving help is available (p402).
 
-Time at home combines survival with where that time is spent. In the cancer-surgery comparison, the likelihood of time at home differed by procedure; breast and gastrointestinal surgery lay at different ends of the distribution. Among survivors, institutional time could increase later as well as immediately after surgery. Factors associated with less time at home included frailty, socioeconomic circumstances, rural residence and the intensity and site of surgery. An apparent difference between procedures may partly reflect these differences in the populations undergoing them (p403).
+### Postoperative delirium and cognitive decline
 
-A colorectal and gastric surgery cohort illustrates why the timing of the interview changes what the patient reports. Adults aged **75 or older** were assessed before surgery and again at one, three and six months. At **1 month**, **24%** had a decline in activities of daily living; at **6 months**, **3%** were still below their prior ADL level. Group quality-of-life scores initially fell and then recovered to at least the preoperative level. This gives a different picture from a study that stops follow-up at discharge. It also leaves a subgroup with persistent loss for whom the group average offers little reassurance (p402).
+**Delirium is the most common surgical complication in older adults, affecting up to half of patients postoperatively**, yet it remains substantially underrecognized and undertreated (p402). Postoperative delirium is associated with a **two- to fivefold increased risk of major postoperative complications**, a **threefold increased risk of institutional placement at discharge**, longer hospital stays, and higher readmission and mortality (p402).
 
-The cognitive follow-up study asked another question. It compared preoperative memory, executive function and processing speed with performance **3 months** after oncologic surgery. Of **219 patients**, **12%** showed decline by the study definition. A new need for physical help is therefore neither necessary nor sufficient to identify cognitive decline. When a family reports that recovery is incomplete, ask which mental or physical task has changed, whether it was assessed before surgery and when the change first became apparent (p402).
+Because **delirium is preventable in up to 40% of patients** with relatively simple perioperative care adjustments (a prevention fraction distinct from delirium incidence), prevention and structured detection deserve the same focus as traditional surgical complications (p402). Always confirm preoperative cognitive baseline with an informant so that new fluctuating inattention after surgery is recognized as delirium rather than misattributed to sudden dementia. In current practice (American Psychiatric Association [APA] delirium guideline, 2025), clinicians are **recommended** to perform regular structured validated assessments and determine baseline neurocognitive status (1C) and to deliver multicomponent nonpharmacological prevention bundles such as the Hospital Elder Life Program (HELP) (1B; meta-analysis relative risk [RR] 0.74, 95% confidence interval [CI] 0.61–0.89); the guideline **recommends against** antipsychotics to prevent delirium or hasten its resolution (1C) and **against** benzodiazepines unless specifically indicated (1C), **suggests against** melatonin or ramelteon for prevention or treatment (2C), and **suggests** dexmedetomidine over other sedating agents to prevent delirium in patients undergoing major surgery or receiving mechanical ventilation in an intensive care unit (ICU) (2B).
 
-### Put the risk estimate into a plan
+Postoperative delirium affects outcomes as severely as a major surgical complication. In a large cohort of patients aged **70 years or older** undergoing major orthopedic, vascular, or abdominal surgery, **8.3%** developed a major postoperative complication (such as unstable arrhythmia, respiratory failure, or stroke) and **24%** developed delirium (p402):
 
-The ACS NSQIP (American College of Surgeons National Surgical Quality Improvement Program) calculator described in the chapter estimated **12 outcomes at 30 days** from **21 preoperative predictors**. The geriatric pilot added six predictors: living situation, falls, mobility aid, cognitive impairment, surrogate-signed consent and palliative care on admission. Four additional outcomes were pressure injury, delirium, new mobility-aid use and functional decline. The added predictors are neither complications nor automatic reasons to avoid operating. They help estimate consequences that a patient contemplating a difficult recovery may value more than a generic morbidity percentage (p403).
+- **Major complication without delirium:** prolonged length of stay (RR **2.8**, 95% CI **1.9–4.0**).
+- **Delirium without a major complication:** prolonged length of stay (RR **1.9**, 95% CI **1.4–2.7**), increased institutional discharge (RR **1.5**, 95% CI **1.3–1.7**), and increased 30-day readmission (RR **2.3**, 95% CI **1.4–3.7**).
+- **Both major complication and delirium:** highest adverse burden, with a mean length of stay of **13 days** (standard deviation [SD] **11**), institutional discharge (RR **1.8**, 95% CI **1.4–2.5**), and 30-day readmission (RR **3.0**, 95% CI **1.3–6.8**).
 
-Figure 29-1 includes risk calculation in the initial assessment alongside frailty, caregivers, quality of life and the patient’s goals, informing the personalized plan. Consider a person who values returning home above all but already needs a mobility aid and has been falling. Before surgery, involve the caregiver, identify what help could realistically be provided, and ask which decline would make the procedure unacceptable. During and after the operation, address medication, cognition and mobility and coordinate geriatric care where available. After discharge, follow whether independence returned and whether new illnesses interrupted it. A risk discussion is incomplete if it identifies the possibility of disability but never establishes how the team will recognize and respond to it (p403–404).
+Because delirium can occur after an uncomplicated operation and a surgical complication can occur in a cognitively clear patient, screen for both independently and communicate delirium status at discharge and care transitions (p402).
 
-Finally, compare the expected course *with and without* surgery in terms the patient uses. For one person surgery may offer the best chance to relieve symptoms and preserve independence. Another may decline the prospect of prolonged rehabilitation despite a technically operable cancer. The chapter explicitly allows for both choices. A decision to forgo surgery is coherent when its expected burdens conflict with the person's priorities, just as advanced age alone does not disqualify a fit older patient who accepts the risks. Success is judged against the goals agreed before treatment (p399–400, p404).
+Postoperative delirium and **postoperative cognitive dysfunction (POCD)** share risk factors and may co-occur, though their longitudinal link remains uncertain: after major noncardiac surgery, delirium increased POCD risk at **1 month**, with **no association at 2 and 6 months** (p402). Current nomenclature ([Evered et al., *Br J Anaesth* 2018](https://pubmed.ncbi.nlm.nih.gov/30336844/)) replaces the legacy research term POCD with the overarching clinical term **perioperative neurocognitive disorders**, aligned with the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5): preexisting **neurocognitive disorder**, acute **postoperative delirium**, **delayed neurocognitive recovery** (cognitive decline diagnosed up to **30 days** after surgery), and **postoperative neurocognitive disorder** (diagnosed up to **12 months** after surgery).
 
-## Exam traps
+In the prospective observational **Postoperative Cognitive Dysfunction in Elderly Cancer patients (PICNIC)** study, **219 patients aged 65 years or older** undergoing oncologic surgery were tested in **memory, executive function, and information processing speed** about **2 weeks before surgery** and **3 months postoperatively** (p402). At 3 months, **26 (12%)** experienced cognitive decline whereas **117 (53%)** showed **improved** cognitive scores, and **10%** were diagnosed and treated for postoperative delirium. **Risk factors for cognitive decline at 3 months were advanced age (>75 years), lower preoperative Mini-Mental State Examination (MMSE) score, and major surgery (anesthesia lasting >210 minutes)**: decline occurred in **18%** of patients aged over 75 years or undergoing major surgery, rising to **37%** when a lower preoperative MMSE score was also present. Because physical and cognitive recovery can diverge, ask families reporting incomplete recovery exactly which physical or mental task changed, whether it was present preoperatively, and when it began (p402).
 
-- Frailty and the anesthetic physical-status classification measure different aspects of risk; a reassuring score does not establish resilience (p400).
-- Discharge alive and a short initial stay can coexist with a new need for mobility assistance or personal care (p399–402).
-- Distinguish the proportion with postoperative delirium from the proportion of delirium episodes potentially preventable (p402).
+### Quality of life, time at home, and surgical approach
 
-## Recall drill
+Although QOL is intertwined with functional and cognitive recovery, **postoperative QOL can equal or exceed baseline even in patients who experience transient functional decline or a complication** (p402). In patients aged **75 years or older** undergoing colorectal or gastric cancer surgery, **24%** had ADL decline at **1 month**, but most recovered so that only **3%** remained below baseline ADLs at **6 months**, while QOL dropped initially and recovered to baseline or better by **3 to 6 months** (p402). Similarly, in patients aged **70 years or older** undergoing elective colon or rectal cancer resection evaluated with the **European Organisation for Research and Treatment of Cancer Quality of Life Questionnaire Core 30 (EORTC-QLQ-C30)**, emotional function and QOL improved at **3 months** in **both frail and nonfrail patients** and remained above baseline at long-term follow-up (**median 22 months**) despite declining from the postoperative peak (p402).
 
-**1. What should be established before telling an older patient that an operation is likely to be a success?**
+**Time spent at home** integrates survival with living outside hospitals and institutions (pp402–403). In a study of **over 80,000 older adults** undergoing oncologic surgery, patients spent **more than 98%** of their time at home over **5 years**, with **breast surgery** yielding the highest likelihood of time at home and **gastrointestinal surgery** the lowest (pp402–403). Institutionalized time rose in later years: most survivors experienced **14 or fewer institution days per year** during years **1 to 4**, whereas in **year 5**, **50%** of surviving patients were likely to experience **more than 14 institution days per year** (p403). Factors associated with **less time at home** included **advancing age, preoperative frailty, lower socioeconomic standing, rural residency, high-intensity procedures, and gastrointestinal, gynecologic, or oropharyngeal cancers** (p403).
 
-<details><summary>Answer</summary>Ask which outcomes the patient values, including survival, symptom relief, independent living and quality of life (p399, p404).</details>
+Minimally invasive surgery does not automatically guarantee superior long-term QOL in older adults. In a comparison of **laparoscopic versus open pancreatic resection**, physical, functional, and QOL scores declined initially in **both** groups and returned to baseline by **6 months** (p403). **Patients who suffered a severe complication experienced greater QOL declines than those without a complication regardless of surgical approach, demonstrating that a safe operation is the best approach to optimize QOL** (p403).
 
-**2. Which traditional surgical outcomes can miss a patient's main concern?**
+### Geriatric-enhanced risk prediction and personalized surgical care
 
-<details><summary>Answer</summary>Length of stay, complications and readmission can miss a lasting decline in independence (p399).</details>
+Guiding older adults through surgical decisions requires predicting geriatric outcomes alongside traditional morbidity and mortality (p403). The standard **ACS NSQIP Surgical Risk Calculator** estimates **12 30-day outcomes** from **21 preoperative predictors** (p403; also noted alongside cardiac indices in Harrison 22e, p3905). Using data from **21 ACS NSQIP Geriatric Surgery Pilot Project hospitals**, **six geriatric predictors** were added—**living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent, and palliative care on admission**—to predict **four postoperative geriatric outcomes**: **pressure ulcer, delirium, new mobility aid use, and functional decline** (p403). These six variables are neither complications nor automatic contraindications to surgery; they quantify consequences that directly determine whether an operation fits the patient's priorities (p403).
 
-**3. A patient has an acceptable anesthetic score. Which issue still deserves explicit assessment?**
+<a href="?chapter=29#book-figure-29-1">Figure 29-1</a> places risk calculation within a longitudinal **personalized surgical care model** spanning the full surgical episode (p403):
 
-<details><summary>Answer</summary>Frailty, which may not correlate with the anesthetic classification and is associated with postoperative morbidity and mortality (p400).</details>
+1. **Patient complexity profile:** recognizes eight interacting vulnerabilities—polypharmacy, multimorbidity, cognitive disorder, frailty, impaired functional independence, anxiety or depression, visual or hearing impairment, and social isolation.
+2. **Initial evaluation (framed by the 5Ms—Matters most, Mobility, Medication, Multicomplexity, and Mind):** evaluates frailty, geriatric-enhanced risk calculation, caregivers, QOL, and the patient's goals and values.
+3. **Personalized plan:** coordinates interdisciplinary consults and preoperative optimization before **anesthesia and surgery**.
+4. **Postoperative continuity:** delivers **inpatient and outpatient geriatric co-management** followed by **longitudinal care targeting functional recovery**.
 
-**4. How should age affect consideration of a high-risk operation?**
+Identifying disability risk is useful only when it triggers concrete preparation: involving caregivers early, confirming realistic home support, optimizing medications, cognition, and mobility, and tracking whether independence returns after discharge (p403).
 
-<details><summary>Answer</summary>Discuss physiologic reserve and goals. Appropriately selected older patients can benefit even from high-risk procedures (p400).</details>
+### Aligning surgery with what matters most
 
-**5. Which geriatric events should a surgical team anticipate?**
+Older adults grow increasingly diverse in health status and personal priorities with age, making the definition of surgical quality unique to each patient (p404). **Perhaps the most important preoperative question is: "What matters most to you?"** For one patient, the priority is tumor resection regardless of risk; for another, preserving independent living as long as possible; and for a third, focusing on symptom relief and palliative care without surgery (p404). Comparing expected trajectories **with and without surgery** in the patient's own functional terms puts patients on the path toward their goals—even when declining an operation is the most coherent choice (p404).
 
-<details><summary>Answer</summary>Delirium, dehydration, falls or fractures, failure to thrive and pressure injury (p400).</details>
+<a href="?chapter=29#p401">p401–404</a>
 
-**6. Which outcomes have been associated with geriatric co-management?**
+## Key numbers
 
-<details><summary>Answer</summary>Shorter admissions and fewer complications and deaths with geriatric co-management in the chapter’s general discussion (p399–401).</details>
+**Traditional outcomes and frailty**
 
-**7. What does loss of independence at discharge include?**
+- ACS NSQIP older vs younger patients: **1.2–2×** higher morbidity; **2.9–6.7×** higher 30-day mortality; **~60%** of patients **>75 years** remain hospitalized **>7 days** after major gastrointestinal surgery (p400).
+- Gastric cancer surgery (2014 study, **180** patients): postoperative mortality **23%** in frail vs **5%** in fit patients (p400).
+- Frailty systematic review (**23** studies, mean age **75–87**, **21** instruments): frail vs nonfrail mortality OR **1.4–8.33** at 30 days, **1.1–4.97** at 1 year, **4.01** at 2 years, and **3.6** at 5 years (p400).
+- Large frailty cohort (**>14,000** operations): increasing frailty predicted inpatient major morbidity, readmission, mortality, and facility discharge, and outpatient unplanned admission (p400).
 
-<details><summary>Answer</summary>Less ability to manage everyday activities or mobility, an increased need for help at home, or discharge to an institution (p401–402).</details>
+**Geriatric events, high-risk surgery, and co-management**
 
-**8. What proportion had loss of independence in the surgical cohort?**
+- Five perioperative geriatric events: **delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers** (pp399–400).
+- High-risk geriatric surgery (**>1%** inpatient mortality in ≥65 years; **>500,000** patients): overall inpatient mortality **4.6%**, median postoperative length of stay **5.4 days**, nursing-facility discharge **28.8%** (p400).
+- Age-Friendly Health System: begun in **2017**, built on the **4Ms** (p400); ACS Geriatric Surgery Verification Program: **32** surgical standards (p400); **3** orthogeriatric hip-fracture co-management models (pp400–401).
+- Elective cancer surgery co-management (**>1800** patients ≥75 years): 90-day mortality probability **4.3%** with geriatric co-management vs **8.9%** with surgical service alone (p401).
 
-<details><summary>Answer</summary><strong>60%</strong> overall at discharge (rising from 50% at ages 65–74 to 84% at 85 and older); the estimate belongs to that cohort and time point (p402).</details>
+**Functional recovery, readmissions, and loss of independence**
 
-**9. How did readmission for another illness affect recovery in SAGES?**
+- Precipitating Events Project (**754** adults ≥70 years; **350** major surgery admissions; **216** participants / **266** surgeries with initial worsened disability): at **6 months**, **65.4%** (174) recovered, **28.6%** (76) alive below baseline, **6%** (16) died; recovery predictors **elective surgery (HR 1.72)** and **nonfrail (HR 1.60)**; **25%** unrecovered at **1 year** (p401).
+- SAGES (**566** adults ≥70 years, **18 months**): **45%** had **503** readmissions (maximum **12**; **143** had 1, **112** had ≥2; printed as 253, source paper 255); **36%** (203) had **345** readmissions unrelated to index surgery (p401).
+- LOI at discharge (ACS NSQIP Geriatric Surgery Pilot Project): **60%** overall—**26%** ADL decline, **30%** mobility decline requiring new aid, **46%** increased care needs (**27.8%** new home support, **18.2%** nonhome discharge); by age: **50%** (65–74), **67%** (75–84), **84%** (≥85 years) (p402).
 
-<details><summary>Answer</summary>It was associated with delayed functional recovery, as was readmission related to surgery (p401).</details>
+**Delirium, cognitive decline, QOL, and geriatric risk calculator**
 
-**10. What outcome did frailty predict among patients scheduled for outpatient surgery?**
+- Postoperative delirium: affects up to **50%**; **2–5×** risk of major complications; **3×** risk of institutional discharge; preventable in up to **40%** (p402).
+- Major surgery cohort ≥70 years (**8.3%** major complication, **24%** delirium): delirium alone → length of stay **RR 1.9**, institutional discharge **RR 1.5**, 30-day readmission **RR 2.3**; complication + delirium → mean length of stay **13 days (SD 11)**, institutional discharge **RR 1.8**, 30-day readmission **RR 3.0** (p402).
+- PICNIC study (**219** cancer surgery patients ≥65 years, tested at ~2 weeks preoperatively and **3 months**): **12%** (26) cognitive decline, **53%** (117) improved, **10%** delirium; decline **18%** with age **>75** or anesthesia **>210 minutes**, **37%** if lower preoperative MMSE also present (p402).
+- Colorectal/gastric cancer surgery ≥75 years: ADL decline **24%** at **1 month**, **3%** at **6 months**; QOL equal or better than baseline by **3–6 months** (p402). Colon/rectal cancer ≥70 years: EORTC-QLQ-C30 improved at **3 months** and remained above baseline at **median 22 months** (p402).
+- Time at home after oncologic surgery (**>80,000** adults): **>98%** time at home over **5 years**; most survivors had **≤14 institution days/year** in years **1–4**, vs **50%** with **>14 days/year** in year **5** (p403).
+- ACS NSQIP Surgical Risk Calculator: **21** standard predictors → **12** 30-day outcomes; geriatric pilot (**21** hospitals) added **6** geriatric predictors → **4** geriatric outcomes (p403).
 
-<details><summary>Answer</summary>Unplanned admission in the large cohort (p400).</details>
+## Israeli context
 
-**11. Which postoperative cognitive complication has a potentially preventable component?**
+<div lang="he" dir="rtl">
+<p><strong>הנחיות קליניות ישראליות להערכה והכנה של המטופל המבוגר לקראת ניתוח (דצמבר 2024).</strong> המכון לאיכות ברפואה של ההסתדרות הרפואית בישראל (הר״י) פרסם בדצמבר 2024 קווים מנחים משותפים בשם החברה הישראלית לכירורגיה גריאטרית, איגוד הכירורגים בישראל, האיגוד הישראלי לרפואה גריאטרית ואיגוד הרופאים המרדימים בישראל (בהשתתפות אגף הגריאטריה במשרד הבריאות) להערכה והכנה של מבוגרים לקראת ניתוח אלקטיבי.</p>
+<p><strong>אוכלוסיית היעד לאיתור סיכון והפניה להערכה גריאטרית טרום-ניתוחית.</strong> ההנחיה מגדירה מטופלים בסיכון בגיל <strong>75 ומעלה</strong> עם אחד או יותר מהמצבים הבאים: ירידה קוגניטיבית קודמת או דמנציה (כולל מבחן סקר כגון Mini-Cog), ירידה תפקודית משמעותית או ירידה משמעותית בניידות, בעיות תזונתיות (ירידה משמעותית במשקל, קושי בבליעה או אספירציות), ריבוי מחלות רקע משמעותיות, ריבוי תרופות, מועמדות לניתוח נרחב (major surgery), או לפי שיקול דעת הרופא המפנה. לאיתור שבריריות ממליצה ההנחיה להיעזר בכלים כגון FRAIL Scale, Clinical Frailty Scale (CFS), G8, fTRST, Pictorial Fit-Frail Scale, Frailty Index או Frailty Phenotype.</p>
+<p><strong>רכיבי ההערכה, חישוב הסיכון וההכנה הרב-צוותית.</strong> ההערכה הגריאטרית הטרום-ניתוחית כוללת סקירת תחלואה, ריבוי תרופות ותרופות ברות-סיכון (בעיקר מעלות סיכון לדליריום), הערכה קוגניטיבית וסיכון לדליריום, איתור חרדה ודיכאון, תפקוד וניידות, תזונה (כולל עירוב מוקדם של דיאטנית ובחינת השהיית ניתוח לטיוב תזונתי בניתוחי ושט, קיבה, לבלב וראש-צוואר), תמיכה סוציאלית (עירוב מוקדם של עו״ס למיצוי זכויות וחוק סיעוד ותכנון שיקום או שיקום בית), ודיון מתועד על מה חשוב למטופל (what matters most), כולל הפניה לשקילת <strong>ייפוי כוח מתמשך</strong> ו<strong>הנחיות מקדימות</strong>. בסיום ההערכה מומלץ דיון רב-צוותי (כירורגיה, גריאטריה, הרדמה ואונקולוגיה), ובנספח ב׳ ממליצה ההנחיה להיעזר ב-<strong>ACS NSQIP Surgical Risk Calculator</strong> וב-<strong>ePrognosis</strong>.</p>
+<p><strong>זכאות בסל הבריאות.</strong> לפי משרד הבריאות (דצמבר 2023), ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית רב-מקצועית כלולים בסל הבריאות ונמצאים באחריות קופות החולים בהפניית רופא המשפחה.</p>
+</div>
 
-<details><summary>Answer</summary>Delirium. Perioperative care adjustments may prevent up to <strong>40%</strong> of cases (p402).</details>
+## Test yourself
 
-**12. How certain is the link between delirium and subsequent postoperative cognitive dysfunction?**
+No past-exam questions are currently linked to this chapter.
 
-<details><summary>Answer</summary>They share risk factors, but their longitudinal relationship remains uncertain (p402).</details>
+<details class="study-self-check" data-check-key="29s:1"><summary>What should be established before telling an older patient that an operation is likely to be a success?</summary>
 
-**13. Can a person report improved quality of life despite a complication?**
+Ask <strong>what matters most</strong> to the patient—whether survival and tumor control, living independently for as long as possible, preserving specific abilities and quality of life, or prioritizing symptom relief and palliative care, including the option to forgo surgery (p399, p404).
 
-<details><summary>Answer</summary>Yes. Some studies describe quality of life above baseline despite complications or functional decline (p402).</details>
+</details>
 
-**14. What can time at home add to a survival estimate?**
+<details class="study-self-check" data-check-key="29s:2"><summary>Which traditional surgical outcomes can miss an older patient's main concern?</summary>
 
-<details><summary>Answer</summary>It reflects the portion of follow-up the person can actually spend outside hospitals and institutions (p403).</details>
+Short hospital length of stay, few postoperative complications, and avoidance of 30-day readmission can all miss lasting functional decline, loss of independence, and reduced quality of life over the year or more after surgery (p399).
 
-**15. What information beyond medical diagnoses belongs in preoperative planning?**
+</details>
 
-<details><summary>Answer</summary>Baseline function, cognition, mobility and falls, living arrangements, available caregivers, who can give consent and the patient's goals (p403–404).</details>
+<details class="study-self-check" data-check-key="29s:3"><summary>An older surgical candidate has an acceptable anesthetic physical-status score. Which domain still requires explicit preoperative assessment?</summary>
 
-## Past exam questions
+<strong>Frailty</strong> (physiological decline and increased vulnerability to stressors). Frailty does not correlate with chronological age and may not correlate with the American Society of Anesthesiologists (ASA) physical status classification score, yet it is a stronger predictor of perioperative morbidity, mortality, prolonged stay, and institutionalization than age alone (pp399–400).
 
-No past exam questions are mapped to this chapter in the 2020–2026 reference list.
+</details>
+
+<details class="study-self-check" data-check-key="29s:4"><summary>How should advanced chronological age influence consideration of a high-risk operation?</summary>
+
+Chronological age alone is insufficient to predict risk or deny surgery. Evaluate physiologic reserve (frailty) and the patient's goals: appropriately selected older patients undergoing even very high-risk procedures can have good outcomes and benefit from surgery (pp399–400).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:5"><summary>Which five perioperative geriatric events should a surgical team anticipate in hospitalized older adults?</summary>
+
+<strong>Delirium, dehydration, falls or fractures, failure to thrive, and pressure ulcers</strong> (pressure injuries). Their frequency rises with advancing age and surgical intensity, and administrative coding undercaptures bedside delirium compared with prospective screening (pp399–400).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:6"><summary>Which outcomes have been associated with geriatric co-management in surgical patients?</summary>
+
+Shorter length of stay and lower rates of complications and mortality in the chapter's general synthesis (pp399–401). In a retrospective study of over 1800 patients aged 75 or older undergoing elective cancer surgery, 90-day mortality was <strong>4.3%</strong> with geriatric co-management versus <strong>8.9%</strong> with surgical-service care alone despite no significant difference in recorded adverse surgical events (p401).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:7"><summary>What changes define loss of independence (LOI) at hospital discharge?</summary>
+
+Any of three overlapping changes: a decline in <strong>activities of daily living (ADLs)</strong> (26%), a decline in <strong>mobility</strong> requiring a new mobility aid (30%), or an <strong>increase in care needs</strong> (46%: 27.8% needing new supportive services at home and 18.2% discharged to a nonhome destination) (pp401–402).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:8"><summary>What proportion of older surgical patients experienced loss of independence at discharge in the geriatric surgery pilot cohort, and how did it vary with age?</summary>
+
+<strong>60%</strong> overall at discharge (categories overlap, so this is not the sum of components and not permanent nursing-home placement). It rose significantly with age: <strong>50%</strong> at ages 65–74, <strong>67%</strong> at ages 75–84, and <strong>84%</strong> at 85 years and older (p402).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:9"><summary>How did hospital readmissions unrelated to the index operation affect functional recovery in the SAGES study?</summary>
+
+Readmissions—<strong>whether related to the index surgery or unrelated</strong>—were associated with progressive delays in functional recovery over 18 months (36% of participants had 345 unrelated readmissions), likely via repeated delirium, immobilization, sleep deprivation, malnutrition, and psychological stress (p401).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:10"><summary>In the large inpatient and outpatient frailty cohort, what adverse outcome did increasing frailty predict after outpatient surgery?</summary>
+
+<strong>Unplanned hospital admission</strong> (whereas in inpatient procedures, increasing frailty correlated with major morbidity, readmission, mortality, and facility discharge) (p400).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:11"><summary>Which common postoperative cognitive complication is substantially preventable with perioperative care adjustments, and by how much?</summary>
+
+<strong>Postoperative delirium</strong>, the most common surgical complication in older adults (affecting up to 50%), is preventable in <strong>up to 40%</strong> of patients through relatively simple perioperative care adjustments; do not confuse this prevention proportion with delirium incidence (p402).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:12"><summary>What is the relationship between postoperative delirium and longer-term postoperative cognitive dysfunction (POCD)?</summary>
+
+They share risk factors and may co-occur, but their longitudinal relationship remains unclear: in one study after major noncardiac surgery, delirium increased POCD risk at <strong>1 month</strong>, with <strong>no association at 2 and 6 months</strong> (p402). Current nomenclature (Evered et al., 2018) groups these under perioperative neurocognitive disorders (delayed neurocognitive recovery up to 30 days; postoperative neurocognitive disorder up to 12 months).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:13"><summary>Can an older adult report improved quality of life after surgery even after functional decline or a complication?</summary>
+
+<strong>Yes.</strong> Studies show postoperative quality of life can equal or exceed the preoperative level even after transient functional decline or complications—for example, in colorectal or gastric cancer surgery at age 75 or older, quality of life recovered to baseline or better by 3 to 6 months even though 24% had ADL decline at 1 month (p402).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:14"><summary>What patient-centered information does time at home add to a survival estimate after cancer surgery?</summary>
+
+It shows how much of survival is actually spent outside hospitals and institutions: in over 80,000 older cancer-surgery patients, adults spent <strong>more than 98%</strong> of their time at home over 5 years (highest after breast surgery, lowest after gastrointestinal surgery), though by year 5 half of survivors experienced more than 14 institution days per year (pp402–403).
+
+</details>
+
+<details class="study-self-check" data-check-key="29s:15"><summary>Which six geriatric risk factors were added to the ACS NSQIP Surgical Risk Calculator, and which four geriatric outcomes do they predict?</summary>
+
+Six added predictors from 21 pilot hospitals: <strong>living situation, fall history, mobility aid use, cognitive impairment, surrogate-signed consent, and palliative care on admission</strong>. Four predicted postoperative geriatric outcomes: <strong>pressure ulcer, delirium, new mobility aid use, and functional decline</strong> (p403).
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

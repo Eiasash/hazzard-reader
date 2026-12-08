@@ -91631,7 +91631,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Treatment burden is the negative effect of managing health-related treatments and tasks on quality of life, and it increases nonadherence and caregiver strain. **Eliciting the patient's health priorities and health trajectory with the patient and caregiver, then aligning medications, visits, and self-management tasks across all clinicians, allows harmful, burdensome, or misaligned care to be stopped.**\n\n**A. Arrange home nursing assistance to maintain the current medication and monitoring schedule.** Supporting delivery of an overloaded regimen does not reassess whether each medication, visit, or glucose check still aligns with the patient's priorities and expected trajectory.\n**B. Ask each specialist separately to streamline therapy for their own target organ condition.** Separate disease-focused reviews perpetuate fragmented single-disease care and conflicting recommendations; decisions should be aligned across all clinicians around the patient's overarching priorities.\n**C. Elicit the patient's health priorities with his wife to align and simplify the care plan.** Involving the patient and family caregiver to identify what matters most, weighing health trajectory and time to benefit, and sharing the agreed plan across clinicians lets the team stop burdensome or goal-discordant tasks.\n**D. Provide pill-box organization training to reduce daily errors with the current regimen.** Better organization may aid administration but leaves unnecessary complexity and low-value or burdensome treatments in place.\n\nReference · Hazzard 8e, pp. 612–613, Approach to the Patient with Multiple Chronic Conditions.",
+    "explanation": "Treatment burden—the negative effect of managing health-related treatments and tasks on quality of life—affects approximately 40% of older adults, who alongside their caregivers spend an average of 2 hours per day on health tasks and 2 hours per visit, driving nonadherence, caregiver strain, and fragmented care. **In an older adult with multiple chronic conditions and high treatment burden, the essential first step is to elicit the patient's health priorities together with the involved caregiver, weigh health trajectory and time to benefit, and align all clinicians to stop harmful, burdensome, or misaligned care.**\n\nFour hospitalizations in one year alongside heart failure, type 2 diabetes, chronic kidney disease, and mild dementia signal a declining health trajectory in which long-lag preventive tasks and intensive targets may no longer match realistic goals. The wife's exhaustion from managing 12 medications, multiple specialist visits, and daily glucose checks directly flags severe treatment burden and caregiver strain—triggers to partner with the caregiver, re-examine the entire care plan rather than individual organ systems, and simplify medications, visits, and self-management tasks around what matters most.\n\n**A. Arrange home nursing to maintain the current schedule.** Adding nursing support preserves an unexamined, overloaded regimen without reassessing whether each medication, specialist visit, or daily glucose check still aligns with the patient's priorities and expected trajectory; practical support is useful only after the plan itself is simplified and goal-concordant.\n**B. Ask each specialist separately to streamline organ-specific care.** Separate disease-focused reviews perpetuate single-disease fragmentation, conflicting recommendations, and unnecessary testing across multiple specialists, whereas care should be coordinated across all clinicians around shared patient priorities.\n**C. Elicit health priorities with his wife to align and simplify care.** Partnering with the patient and his wife to identify what matters most, assess his health trajectory and time to benefit, and share the resulting priorities across clinicians allows the team to stop burdensome or misaligned medications, visits, and monitoring tasks.\n**D. Provide pill-box organization training for the current regimen.** Organizing administration may reduce dosing errors for a settled, manageable regimen, but it leaves unnecessary polypharmacy, competing appointments, and caregiver burnout untouched.\n\nTrap: Choosing practical adherence aids such as home nursing or a pill box fixes delivery mechanics while locking in low-value, burdensome treatments that should first be questioned and simplified.\n\nReference · Hazzard 8e, pp. 612–613.",
     "ref": "Hazzard Ch 41 — MANAGING THE CARE OF PATIENTS WITH MULTIPLE CHRONIC CONDITIONS",
     "images": [],
     "topic": 2,
@@ -91652,34 +91652,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange home nursing assistance to maintain the current medication and monitoring schedule.** Supporting delivery of an overloaded regimen does not reassess whether each medication, visit, or glucose check still aligns with the patient's priorities and expected trajectory."
+          "body": ". Arrange home nursing to maintain the current schedule.** Adding nursing support preserves an unexamined, overloaded regimen without reassessing whether each medication, specialist visit, or daily glucose check still aligns with the patient's priorities and expected trajectory; practical support is useful only after the plan itself is simplified and goal-concordant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ask each specialist separately to streamline therapy for their own target organ condition.** Separate disease-focused reviews perpetuate fragmented single-disease care and conflicting recommendations; decisions should be aligned across all clinicians around the patient's overarching priorities."
+          "body": ". Ask each specialist separately to streamline organ-specific care.** Separate disease-focused reviews perpetuate single-disease fragmentation, conflicting recommendations, and unnecessary testing across multiple specialists, whereas care should be coordinated across all clinicians around shared patient priorities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Elicit the patient's health priorities with his wife to align and simplify the care plan.** Involving the patient and family caregiver to identify what matters most, weighing health trajectory and time to benefit, and sharing the agreed plan across clinicians lets the team stop burdensome or goal-discordant tasks."
+          "body": ". Elicit health priorities with his wife to align and simplify care.** Partnering with the patient and his wife to identify what matters most, assess his health trajectory and time to benefit, and share the resulting priorities across clinicians allows the team to stop burdensome or misaligned medications, visits, and monitoring tasks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Provide pill-box organization training to reduce daily errors with the current regimen.** Better organization may aid administration but leaves unnecessary complexity and low-value or burdensome treatments in place."
+          "body": ". Provide pill-box organization training for the current regimen.** Organizing administration may reduce dosing errors for a settled, manageable regimen, but it leaves unnecessary polypharmacy, competing appointments, and caregiver burnout untouched."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Treatment burden is the negative effect of managing health-related treatments and tasks on quality of life, and it increases nonadherence and caregiver strain. **Eliciting the patient's health priorities and health trajectory with the patient and caregiver, then aligning medications, visits, and self-management tasks across all clinicians, allows harmful, burdensome, or misaligned care to be stopped.**\n"
+        "text": "Treatment burden—the negative effect of managing health-related treatments and tasks on quality of life—affects approximately 40% of older adults, who alongside their caregivers spend an average of 2 hours per day on health tasks and 2 hours per visit, driving nonadherence, caregiver strain, and fragmented care. **In an older adult with multiple chronic conditions and high treatment burden, the essential first step is to elicit the patient's health priorities together with the involved caregiver, weigh health trajectory and time to benefit, and align all clinicians to stop harmful, burdensome, or misaligned care.**\n\nFour hospitalizations in one year alongside heart failure, type 2 diabetes, chronic kidney disease, and mild dementia signal a declining health trajectory in which long-lag preventive tasks and intensive targets may no longer match realistic goals. The wife's exhaustion from managing 12 medications, multiple specialist visits, and daily glucose checks directly flags severe treatment burden and caregiver strain—triggers to partner with the caregiver, re-examine the entire care plan rather than individual organ systems, and simplify medications, visits, and self-management tasks around what matters most.\n"
       },
       {
         "options": [
@@ -91702,7 +91702,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 612–613, Approach to the Patient with Multiple Chronic Conditions."
+        "text": "\nTrap: Choosing practical adherence aids such as home nursing or a pill box fixes delivery mechanics while locking in low-value, burdensome treatments that should first be questioned and simplified.\n\nReference · Hazzard 8e, pp. 612–613."
       }
     ],
     "content_changed": true
@@ -94381,7 +94381,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Frailty reflects physiological decline and increased vulnerability to stressors, and **it is a stronger predictor of perioperative morbidity and mortality than chronological age alone**, helping clinicians have meaningful preoperative discussions about surgical risks and expected outcomes.\n\n**A. It closely mirrors the ASA physical status score, providing largely redundant preoperative risk information.** Frailty does not correlate with chronological age and may not correlate with the American Society of Anesthesiologists physical status classification score, so it contributes distinct risk information.\n**B. It improves prediction of perioperative morbidity and mortality compared with chronological age alone.** Across multiple surgical studies, frail patients experience higher in-hospital, 30-day, 90-day, and 1-year mortality as well as more postoperative complications, longer stays, and greater need for institutionalization at discharge than nonfrail older patients.\n**C. It applies to major inpatient operations, whereas outpatient procedures show no link to unplanned admission.** In a large study of over 14,000 inpatient and outpatient operations, increasing frailty correlated with major morbidity, readmission, mortality, and facility discharge for inpatient procedures as well as increased unplanned admission for outpatient procedures.\n**D. It yields consistent mortality prediction when assessed by one specific score rather than varied instruments.** Regardless of how frailty is measured—including across 21 different instruments in a 2016 systematic review of 23 surgical studies—frailty consistently predicts increased postoperative mortality and adverse outcomes.\n\nReference · Hazzard 8e, pp. 399–400, Introduction; Traditional Surgical Outcomes.",
+    "explanation": "Frailty reflects physiological decline and increased vulnerability to stressors, and it does not correlate with chronological age and may not correlate with the American Society of Anesthesiologists (ASA) physical status classification score. Across surgical cohorts—including a 180-patient gastric cancer study (23% postoperative mortality in frail patients vs 5% in fit patients) and a systematic review of 23 studies using 21 different frailty instruments (30-day mortality odds ratio 1.4–8.33; 1-year odds ratio 1.1–4.97; 2-year odds ratio 4.01; 5-year odds ratio 3.6)—**preoperative frailty is a stronger predictor of perioperative morbidity and mortality than chronological age alone**, alongside longer hospital stays and greater institutionalization at discharge.\n\nWeight loss and weakness in an older adult with chronic obstructive pulmonary disease signal reduced physiologic reserve and possible frailty beyond comorbidity count or age. Formal preoperative frailty assessment quantifies that vulnerability across both inpatient and ambulatory surgical settings so clinicians and families can weigh realistic complication, institutionalization, and recovery risks.\n\n**A. Redundant with ASA physical status score.** Frailty may not correlate with the ASA physical status classification score, so a reassuring anesthetic classification does not establish physiologic resilience and frailty adds independent preoperative risk information.\n**B. Better morbidity and mortality prediction than age alone.** Regardless of which frailty instrument is used, frail surgical patients consistently experience higher in-hospital, 30-day, 90-day, and 1-year mortality as well as more postoperative complications, longer stays, and higher rates of discharge to a facility than nonfrail older adults.\n**C. Limited to inpatient surgery with no outpatient signal.** In a cohort of more than 14,000 inpatient and outpatient operations, increasing frailty predicted major morbidity, readmission, mortality, and facility discharge after inpatient surgery and also predicted unplanned admission after outpatient procedures.\n**D. Requires one specific frailty score for consistent prediction.** Although instruments differ in structure and effect-size magnitude, frailty consistently predicts higher postoperative mortality across varied tools—including 21 distinct instruments in a 23-study systematic review.\n\nTrap: clinicians often assume that a comorbidity-based anesthetic grade such as the ASA physical status score already captures surgical vulnerability, or that frailty matters only for major inpatient operations; frailty captures distinct physiologic reserve and predicts unplanned admission even after outpatient surgery.\n\nReference · Hazzard 8e, pp. 399–400.",
     "ref": "Hazzard Ch 29 — SURGICAL QUALITY AND OUTCOMES",
     "images": [],
     "topic": 38,
@@ -94402,34 +94402,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It closely mirrors the ASA physical status score, providing largely redundant preoperative risk information.** Frailty does not correlate with chronological age and may not correlate with the American Society of Anesthesiologists physical status classification score, so it contributes distinct risk information."
+          "body": ". Redundant with ASA physical status score.** Frailty may not correlate with the ASA physical status classification score, so a reassuring anesthetic classification does not establish physiologic resilience and frailty adds independent preoperative risk information."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It improves prediction of perioperative morbidity and mortality compared with chronological age alone.** Across multiple surgical studies, frail patients experience higher in-hospital, 30-day, 90-day, and 1-year mortality as well as more postoperative complications, longer stays, and greater need for institutionalization at discharge than nonfrail older patients."
+          "body": ". Better morbidity and mortality prediction than age alone.** Regardless of which frailty instrument is used, frail surgical patients consistently experience higher in-hospital, 30-day, 90-day, and 1-year mortality as well as more postoperative complications, longer stays, and higher rates of discharge to a facility than nonfrail older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It applies to major inpatient operations, whereas outpatient procedures show no link to unplanned admission.** In a large study of over 14,000 inpatient and outpatient operations, increasing frailty correlated with major morbidity, readmission, mortality, and facility discharge for inpatient procedures as well as increased unplanned admission for outpatient procedures."
+          "body": ". Limited to inpatient surgery with no outpatient signal.** In a cohort of more than 14,000 inpatient and outpatient operations, increasing frailty predicted major morbidity, readmission, mortality, and facility discharge after inpatient surgery and also predicted unplanned admission after outpatient procedures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It yields consistent mortality prediction when assessed by one specific score rather than varied instruments.** Regardless of how frailty is measured—including across 21 different instruments in a 2016 systematic review of 23 surgical studies—frailty consistently predicts increased postoperative mortality and adverse outcomes."
+          "body": ". Requires one specific frailty score for consistent prediction.** Although instruments differ in structure and effect-size magnitude, frailty consistently predicts higher postoperative mortality across varied tools—including 21 distinct instruments in a 23-study systematic review."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Frailty reflects physiological decline and increased vulnerability to stressors, and **it is a stronger predictor of perioperative morbidity and mortality than chronological age alone**, helping clinicians have meaningful preoperative discussions about surgical risks and expected outcomes.\n"
+        "text": "Frailty reflects physiological decline and increased vulnerability to stressors, and it does not correlate with chronological age and may not correlate with the American Society of Anesthesiologists (ASA) physical status classification score. Across surgical cohorts—including a 180-patient gastric cancer study (23% postoperative mortality in frail patients vs 5% in fit patients) and a systematic review of 23 studies using 21 different frailty instruments (30-day mortality odds ratio 1.4–8.33; 1-year odds ratio 1.1–4.97; 2-year odds ratio 4.01; 5-year odds ratio 3.6)—**preoperative frailty is a stronger predictor of perioperative morbidity and mortality than chronological age alone**, alongside longer hospital stays and greater institutionalization at discharge.\n\nWeight loss and weakness in an older adult with chronic obstructive pulmonary disease signal reduced physiologic reserve and possible frailty beyond comorbidity count or age. Formal preoperative frailty assessment quantifies that vulnerability across both inpatient and ambulatory surgical settings so clinicians and families can weigh realistic complication, institutionalization, and recovery risks.\n"
       },
       {
         "options": [
@@ -94452,7 +94452,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 399–400, Introduction; Traditional Surgical Outcomes."
+        "text": "\nTrap: clinicians often assume that a comorbidity-based anesthetic grade such as the ASA physical status score already captures surgical vulnerability, or that frailty matters only for major inpatient operations; frailty captures distinct physiologic reserve and predicts unplanned admission even after outpatient surgery.\n\nReference · Hazzard 8e, pp. 399–400."
       }
     ],
     "content_changed": true
@@ -139654,7 +139654,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Nearly half of older adults prescribed an opioid have leftover medication (49%), and 86% of those with extra pills keep them in case pain returns, while only 37% report discussing what to do with leftover pills. **Clinicians who prescribe and dispense opioids should provide safe storage and disposal recommendations and help patients identify specifically where and how they will dispose of extra medication** in language patients understand.\n\n**A. Keep the leftover tablets securely stored at home in case the same pain returns.** Keeping extra opioids in case pain recurs is the common patient practice (86% of those with leftovers) that counseling should replace with safe disposal once treatment is no longer needed.\n**B. Help the patient identify specifically where and how to dispose of the leftover tablets.** Hazzard specifically recommends that prescribers and dispensers discuss safe use and disposal in clear language and help patients identify where and how to dispose of extra medication.\n**C. Advise finishing the remaining tablets on a reduced schedule to prevent pain recurrence.** Hazzard emphasizes minimizing opioid exposure by taking less pain medication and switching to non-opioid options as soon as possible, not consuming unneeded tablets.\n**D. Focus follow-up counseling on verifying the dosing schedule and monitoring common side effects.** Although 90% of older adults discussed dosing frequency and 60% discussed side effects, Hazzard highlights that providers must also address underdiscussed topics such as safe storage and disposal of leftover pills (discussed with only 37%).\n\nReference · Hazzard 8e, p. 289, Opioids.",
+    "explanation": "Unused opioid tablets commonly remain at home after acute pain resolves, and patients frequently keep them in case pain returns because disposal is discussed far less consistently than dosing frequency. **When prescribing or dispensing opioids, clinicians should discuss safe use, storage, and disposal in language patients understand and actively help patients identify specifically where and how they will dispose of extra medication.**\n\nHere, the acute pain episode has resolved and leftover tablets remain in the home, creating an ongoing risk of unsupervised reuse, accidental exposure, or diversion. Counseling therefore must move past dosing schedules to a concrete, patient-specific disposal plan.\n\n**A. Keep leftover tablets at home.** Retaining unused opioids for a future pain episode is the unsafe default practice that disposal counseling is meant to prevent once treatment is no longer needed.\n**B. Identify where and how to dispose of leftovers.** Providing plain-language safe storage and disposal instructions and helping the patient plan a specific location and method for discarding unused pills directly closes the disposal gap.\n**C. Finish remaining tablets on a reduced schedule.** Continuing an opioid after pain has resolved adds avoidable adverse-effect, overdose, and dependence risks; effective pain care minimizes opioid exposure and transitions promptly to nonopioid or nonmedication strategies.\n**D. Focus only on dosing schedule and side effects.** While dosing intervals and side effects are routinely addressed, effective opioid counseling must also cover tapering, addiction risk, overdose risk, and concrete disposal of leftover tablets.\n\nTrap: Confusing secure storage during active therapy with keeping unused opioids indefinitely after pain resolves—and assuming routine dosing-and-side-effect counseling covers disposal.\n\nReference · Hazzard 8e, pp. 289–290.",
     "ref": "Hazzard Ch 21 — THE PATIENT PERSPECTIVE",
     "images": [],
     "topic": 14,
@@ -139675,34 +139675,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep the leftover tablets securely stored at home in case the same pain returns.** Keeping extra opioids in case pain recurs is the common patient practice (86% of those with leftovers) that counseling should replace with safe disposal once treatment is no longer needed."
+          "body": ". Keep leftover tablets at home.** Retaining unused opioids for a future pain episode is the unsafe default practice that disposal counseling is meant to prevent once treatment is no longer needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Help the patient identify specifically where and how to dispose of the leftover tablets.** Hazzard specifically recommends that prescribers and dispensers discuss safe use and disposal in clear language and help patients identify where and how to dispose of extra medication."
+          "body": ". Identify where and how to dispose of leftovers.** Providing plain-language safe storage and disposal instructions and helping the patient plan a specific location and method for discarding unused pills directly closes the disposal gap."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Advise finishing the remaining tablets on a reduced schedule to prevent pain recurrence.** Hazzard emphasizes minimizing opioid exposure by taking less pain medication and switching to non-opioid options as soon as possible, not consuming unneeded tablets."
+          "body": ". Finish remaining tablets on a reduced schedule.** Continuing an opioid after pain has resolved adds avoidable adverse-effect, overdose, and dependence risks; effective pain care minimizes opioid exposure and transitions promptly to nonopioid or nonmedication strategies."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Focus follow-up counseling on verifying the dosing schedule and monitoring common side effects.** Although 90% of older adults discussed dosing frequency and 60% discussed side effects, Hazzard highlights that providers must also address underdiscussed topics such as safe storage and disposal of leftover pills (discussed with only 37%)."
+          "body": ". Focus only on dosing schedule and side effects.** While dosing intervals and side effects are routinely addressed, effective opioid counseling must also cover tapering, addiction risk, overdose risk, and concrete disposal of leftover tablets."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Nearly half of older adults prescribed an opioid have leftover medication (49%), and 86% of those with extra pills keep them in case pain returns, while only 37% report discussing what to do with leftover pills. **Clinicians who prescribe and dispense opioids should provide safe storage and disposal recommendations and help patients identify specifically where and how they will dispose of extra medication** in language patients understand.\n"
+        "text": "Unused opioid tablets commonly remain at home after acute pain resolves, and patients frequently keep them in case pain returns because disposal is discussed far less consistently than dosing frequency. **When prescribing or dispensing opioids, clinicians should discuss safe use, storage, and disposal in language patients understand and actively help patients identify specifically where and how they will dispose of extra medication.**\n\nHere, the acute pain episode has resolved and leftover tablets remain in the home, creating an ongoing risk of unsupervised reuse, accidental exposure, or diversion. Counseling therefore must move past dosing schedules to a concrete, patient-specific disposal plan.\n"
       },
       {
         "options": [
@@ -139725,7 +139725,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 289, Opioids."
+        "text": "\nTrap: Confusing secure storage during active therapy with keeping unused opioids indefinitely after pain resolves—and assuming routine dosing-and-side-effect counseling covers disposal.\n\nReference · Hazzard 8e, pp. 289–290."
       }
     ],
     "content_changed": true

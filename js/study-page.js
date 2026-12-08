@@ -324,13 +324,11 @@ window.HazzardStudyPage = (() => {
   // before. A block is '#<heading id>', 'b:<bold label line>', or 'END' (the trailing metadata, or the end).
   const TOPIC_MOVES={
     "18s":[["#past-exam-questions","END","#recall-drill"]],
-    "29s":[["#past-exam-questions","END","#recall-drill"]],
     "30s":[["#refeeding-after-prolonged-poor-intake","#weight-loss-bmi-and-serum-proteins","#summary"],["#obesity-muscle-and-function","#choosing-and-monitoring-nutritional-support","#weight-loss-bmi-and-serum-proteins"]],
     "34s":[["b:Prevention, drugs & exam traps","#past-exam-questions","#reading-an-audiogram-alongside-the-history"],["#prevention-and-emerging-treatments","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#hearing-aids-and-referral-for-an-implant"],["#inner-ear-brain-and-cognition","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#recognizing-speech-in-noise"]],
     "37s":[["#sexuality-aging-and-the-care-setting","#recall-drill","#new-erectile-dysfunction-and-cardiovascular-risk"]],
     "38s":[["#before-prostate-surgery-in-a-man-with-neurologic-disease","#summary","#watchful-waiting-and-indications-for-referral"]],
     "39s":[["b:Drugs & exam traps","#reading-physiological-reserve-as-a-response-to-a-challenge","#which-compensatory-response-is-lost"]],
-    "41s":[["#medication-review-as-a-series-of-decisions","#goal-setting-when-different-answers-are-reasonable","#assessing-external-evidence-for-one-patient"]],
     "50s":[["#mobility-assessment-in-older-adults-james-et-al-nejm-2021-not-from-hazzard","#working-backward-from-an-abnormal-task","#what-the-footprints-and-joint-movements-reveal"]],
     "66s":[["#persistent-worry-in-a-resident-with-mild-dementia","#sorting-new-psychosis-by-its-time-course","#sorting-the-sleep-complaint-before-prescribing"],["#sorting-new-psychosis-by-its-time-course","#who-appears-in-the-epidemiologic-figures","#psychotic-syndromes-and-diagnostic-error"]],
     "74s":[["#from-silent-plaque-to-acute-coronary-syndrome","#revascularization-frailty-and-recovery","#stable-chest-pressure-and-the-choice-of-test"]],
