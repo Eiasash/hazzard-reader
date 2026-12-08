@@ -220,9 +220,9 @@
       "title": "Other Neurodegenerative Disorders — Study",
       "file": "hazzard8e_ch63_study.md",
       "kind": "study",
-      "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
+      "description": "Separate Lewy body dementia, multiple system atrophy, frontotemporal dementia, tauopathies, ataxia, seizures, and traumatic brain injury by clinical hallmarks and course.",
       "markUnits": "data/mark-units/63s.json",
-      "drillCount": 3
+      "drillCount": 15
     },
     {
       "number": "87s",
@@ -394,8 +394,9 @@
       "title": "Cognitive Changes in Aging — Study",
       "file": "hazzard8e_ch57_study.md",
       "kind": "study",
-      "description": "Summary + Recall. Multiple-choice drill questions are in Practice.",
-      "markUnits": "data/mark-units/57s.json"
+      "description": "Distinguish normal cognitive aging from mild cognitive impairment and the major dementias by domain pattern, progression, biomarkers, and reversible mimics.",
+      "markUnits": "data/mark-units/57s.json",
+      "drillCount": 15
     },
     {
       "number": "68s",
@@ -603,7 +604,7 @@
       "title": "Israel Law & Brookdale — Study",
       "file": "israel_law_study.md",
       "kind": "study",
-      "description": "Summary + 18-question Hebrew drill, Israel law and Brookdale data",
+      "description": "Israeli geriatric law, Ministry of Health procedures, National Insurance long-term care benefits, and Brookdale Statistical Abstract data.",
       "drillCount": 18,
       "markUnits": "data/mark-units/laws.json",
       "textLayout": "data/chapter-layout/laws.json"
@@ -641,9 +642,9 @@
       "title": "Muscle Aging and Sarcopenia — Study",
       "file": "hazzard8e_ch49_study.md",
       "kind": "study",
-      "description": "Study summary with Recall items; converted questions are in Practice.",
+      "description": "Screen with SARC-F, confirm low grip strength and muscle mass, grade severity by gait and performance, and prioritize progressive resistance training with adequate protein.",
       "markUnits": "data/mark-units/49s.json",
-      "drillCount": 12,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/49s.json"
     },
     {
