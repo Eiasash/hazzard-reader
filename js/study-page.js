@@ -338,7 +338,6 @@ window.HazzardStudyPage = (() => {
     "55s":[["#rehabilitation-after-fracture-or-surgery","#cardiac-vascular-and-stroke-rehabilitation","#key-numbers"]],
     "66s":[["#persistent-worry-in-a-resident-with-mild-dementia","#sorting-new-psychosis-by-its-time-course","#sorting-the-sleep-complaint-before-prescribing"],["#sorting-new-psychosis-by-its-time-course","#who-appears-in-the-epidemiologic-figures","#psychotic-syndromes-and-diagnostic-error"]],
     "74s":[["#from-silent-plaque-to-acute-coronary-syndrome","#revascularization-frailty-and-recovery","#stable-chest-pressure-and-the-choice-of-test"]],
-    "76s":[["#transthyretin-cardiac-amyloidosis","#device-therapy","#prognosis-amp-end-of-life"]],
     "78s":[["#bilateral-gaiter-pigmentation-and-venous-duplex","#lipid-lowering-in-later-life","#summary"],["#lipid-lowering-in-later-life","#abdominal-aortic-aneurysm","#carotid-stenosis-after-a-tia-or-an-incidental-bruit"]],
     "79s":[["#choosing-initial-treatment-at-135-85-or-165-90","#when-a-high-diastolic-pressure-changes-the-workup","#choosing-a-drug-when-another-condition-matters"],["#measurement-physiology-and-follow-up","#summary","#when-a-high-diastolic-pressure-changes-the-workup"]],
     "80s":[["#elastin-airway-clearance-and-immune-defense","#recognizing-and-treating-idiopathic-pulmonary-fibrosis","#airflow-trapped-air-and-gas-transfer"]],
