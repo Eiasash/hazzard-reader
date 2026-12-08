@@ -277,19 +277,19 @@ Duration of the football career, years since retirement and age at death correla
 
 <details class="study-self-check" data-check-key="64s:17"><summary>What do the 2021 traumatic encephalopathy syndrome (TES) criteria require, and what do they not establish?</summary>
 
-Substantial exposure to repetitive head impacts, core features of cognitive impairment and/or neurobehavioral dysregulation, a progressive course, and features not fully explained by another disorder; a single moderate–severe TBI does not count as exposure. They are research criteria, not a diagnosis of CTE (Katz et al., Neurology 2021; Harrison 22e, p3577).
+Substantial exposure to repetitive head impacts, core features of cognitive impairment and/or neurobehavioral dysregulation, a progressive course, and features not fully explained by another disorder; a single moderate–severe TBI does not count as exposure. They are research criteria, not a diagnosis of CTE (compare Hazzard CTE clinical diagnosis, <a href="?chapter=64#p1000">p1000</a>; Katz et al., Neurology 2021; Harrison 22e, p3577).
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:18"><summary>An 82-year-old on apixaban hits her head without loss of consciousness and has no other CT indication. What does current practice advise, and how is apixaban reversed if she bleeds?</summary>
 
-Consider a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it (NICE NG232, 2023). For a factor Xa inhibitor, four-factor prothrombin complex concentrate (25–50 units/kg) restores hemostasis (Harrison 22e, p954); andexanet alfa's US sales ended on 22.12.2025 (FDA, 2025).
+Consider a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it (NICE NG232, 2023). For a factor Xa inhibitor, four-factor prothrombin complex concentrate (25–50 units/kg) restores hemostasis (Harrison 22e, p954); andexanet alfa's US sales ended on 22.12.2025 (FDA, 2025; acute head-injury note beside Hazzard <a href="?chapter=64#p997">p997</a>).
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:19"><summary>Is dexamethasone used for chronic subdural hematoma?</summary>
 
-No. In the Dex-CSDH trial, dexamethasone gave fewer favorable outcomes at 6 months than placebo (83.9% vs 90.3%) and more adverse events, despite fewer repeat operations (Dex-CSDH, N Engl J Med 2020).
+No. In the Dex-CSDH trial, dexamethasone gave fewer favorable outcomes at 6 months than placebo (83.9% vs 90.3%) and more adverse events, despite fewer repeat operations (Dex-CSDH, N Engl J Med 2020; acute head-injury note beside Hazzard <a href="?chapter=64#p997">p997</a>).
 
 </details>
 
