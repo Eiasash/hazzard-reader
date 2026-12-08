@@ -386,8 +386,6 @@ window.HazzardMCQ = (() => {
     'mcq-6aec9f00166e07cc8581a9b1',
     'mcq-0f26d680a9e547202e974f06',
     'mcq-cffe10956485d34b0b9134a4',
-    'mcq-2af37f8ea0870e86fe1d9bb2',
-    'mcq-d1cec195d03328bf15f54677',
   ]);
   const excluded=id=>P005_IDS.has(currentId(id));
   // Retired IDs also stay out of due and hidden-setting counts.
@@ -2579,7 +2577,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(['flags','questions','saved','practice-saved','missed','reshuffle','next','prev','next-unanswered','notes'].includes(action)||button.dataset.savedTopic!==undefined){pinnedQuestionId=null;flushErrorRule();hiddenTarget=null;clearFlagToast();}
       if(!button.hasAttribute('data-revision')&&button.dataset.option===undefined&&button.dataset.cross===undefined&&button.dataset.image===undefined&&!['undo','unsure','save'].includes(action))lastAnswer=null;
       if(action==='missed-filters'){bankFiltersOpen=!bankFiltersOpen;render();host.querySelector('[data-mcq="missed-filters"]')?.focus({preventScroll:true});return;}
-      if(action==='clear-filters'){pinnedQuestionId=null;flushErrorRule();filter='all';topic='all';year=[];level=[];quick='all';quickIds=null;missedOnly=false;missedIds=null;savedOnly=false;sessionTopics=null;skipAnswered=false;position=0;rebuildAnswered();const url=new URL(location.href);url.hash='';for(const k of ['source','focus','quick','saved','q'])url.searchParams.delete(k);history.replaceState(history.state,'',url);render();saveView();host.scrollTop=0;return;}
+      if(action==='clear-filters'){pinnedQuestionId=null;flushErrorRule();filter='all';topic='all';year=[];level=[];quick='all';quickIds=null;missedOnly=false;missedIds=null;savedOnly=false;sessionTopics=null;skipAnswered=false;position=0;params.delete('statsFilter');rebuildAnswered();const url=new URL(location.href);url.hash='';for(const k of ['source','focus','quick','saved','q','statsFilter'])url.searchParams.delete(k);history.replaceState(history.state,'',url);render();saveView();host.scrollTop=0;return;}
       if(action==='notes'){controller.notes();return;}if(action==='retry-body'){render();return;}
       if(action==='retry-finish'){finishTimed();return;}if(action==='load'){load();return;}if(action==='save'){save();render();return;}
       if(['flags','questions','saved'].includes(action)){flagsView=action==='flags';savedView=action==='saved';missedOnly=false;if(action==='questions'){savedOnly=false;rebuildAnswered();}const url=new URL(location.href);url.hash=savedView?'saved':flagsView?'flags':'';url.searchParams.delete('q');url.searchParams.delete('saved');history.replaceState(history.state,'',url);render();host.scrollTop=0;return;}
