@@ -62,11 +62,15 @@ Professional observation measures reflect the opinion of an experienced assessor
 
 *Table 50-2, printed p. 743.*
 
+> *[sic — Table 50-2 notes: (1) The table omits a "Professional Observation Measures" subheading and places the long-term care survey, Barthel mobility items, FIM, and MDS under "Performance-Based Measures," although the text on pp. 742 and 745 distinguishes professional observation from performance-based testing. (2) FIM scoring is misprinted as "0 (unable to perform) to 7"; standard FIM scores 18 items from 1 (total assistance, <25% effort) to 7 (complete independence) for a total of 18–126, with 0 reserved as an administrative code when an activity did not occur (CMS IRF-PAI Training Manual, p. III-9). (3) MDS scoring is printed as "0 to 6"; modern CMS MDS 3.0 Section GG scores 1 (dependent) to 6 (independent), with separate codes when an activity is not attempted.]*
+
 <a id="p744"></a>**[p. 744]**
 
 ![Table 50-2 continued](hazzard8e_ch50_table-50-2-continued_p744.webp)
 
 *Table 50-2 continued, printed p. 744.*
+
+> Current practice (not the book): For fall-risk stratification, the World Falls Guidelines (2022) recommend usual gait speed `<0.8 m/s` (Grade 1A), with Timed Up and Go (TUG) `>15 s` as an alternative (Grade 1B; mixed predictive accuracy in high-functioning community older adults — Schoene et al., *J Am Geriatr Soc* 2013); CDC STEADI (2017) uses `TUG ≥12 s` to flag fall risk. For severe sarcopenia, EWGSOP2 (2019) defines low physical performance as gait speed `≤0.8 m/s`, SPPB `≤8`, TUG `≥20 s`, or 400-m walk non-completion / `≥6 min`.
 
 <a id="p745"></a>**[p. 745]**
 
@@ -90,6 +94,10 @@ Basic mobility problems include tasks such as getting around inside the house an
 
 *Table 50-3, printed p. 745.*
 
+> *[sic — Table 50-3 describes the Modified Gait Efficacy Scale (mGES) as a "seven-item scale"; Newell, VanSwearingen, Hile, & Brach (Phys Ther 2012;92:318–328) validated the mGES as a 10-item scale rated 1–10 (total 10–100).]*
+
+> Current practice (not the book): The World Falls Guidelines (2022) recommend assessing concern about falling with the 16-item Falls Efficacy Scale–International (FES-I; each item scored 1 [not at all concerned] to 4 [very concerned], total 16–64: 16–19 low, 20–27 moderate, 28–64 high concern) or the 7-item Short FES-I (total 7–28: 14–28 high concern).
+
 <a id="p746"></a>**[p. 746]**
 
 65 years, approximately 80% are dependent in getting in and out of a chair or bed and getting around inside.
@@ -100,13 +108,13 @@ Higher-level mobility problems, defined as difficulty walking a quarter mile (40
 
 ### Risk of Adverse Consequences Associated with Mobility Status
 
-Mobility problems have serious consequences. Mobility status predicts mortality. Older people with difficulty walking 2 km or climbing one flight of stairs are twice as likely to die during the next 8 years compared to those with no difficulty. Mortality risk is even higher among those who have mobility difficulty and are also physically inactive. Poor mobility performance, even in the absence of self-reported mobility limitations, is an independent predictor of death. Among persons who report no mobility problems, gait speed less than 1.0 m/s is associated with an increased risk of death. Older persons who have a 0.1 m/s decline in gait speed over 1 year have a double risk of dying during the subsequent 5 years, whereas older persons who have a 0.1 m/s improvement in gait speed over 1 year have a 40% decreased risk of dying in the following 8 years. Improving mobility through exercise is associated with reduced risk of future falls. In a pooled analysis of over 30,000 community-dwelling older adults, each 0.1 m/s faster gait speed was associated with a 13% reduction in risk of mortality.
+Mobility problems have serious consequences. Mobility status predicts mortality. Older people with difficulty walking 2 km or climbing one flight of stairs are twice as likely to die during the next 8 years compared to those with no difficulty. Mortality risk is even higher among those who have mobility difficulty and are also physically inactive. Poor mobility performance, even in the absence of self-reported mobility limitations, is an independent predictor of death. Among persons who report no mobility problems, gait speed less than 1.0 m/s is associated with an increased risk of death. Older persons who have a 0.1 m/s decline in gait speed over 1 year have a double risk of dying during the subsequent 5 years, whereas older persons who have a 0.1 m/s improvement in gait speed over 1 year have a 40% decreased risk of dying in the following 8 years. Improving mobility through exercise is associated with reduced risk of future falls. In a pooled analysis of over 30,000 community-dwelling older adults, each 0.1 m/s faster gait speed was associated with a 13% reduction in risk of mortality. *[sic — in the primary pooled analysis of 34,485 community-dwelling older adults (Studenski et al., JAMA 2011;305:50–58; also cited in James et al., NEJM 2021), each 0.1 m/s faster gait speed was associated with a 12% reduction in mortality risk (pooled HR 0.88, 95% CI 0.87–0.90); observational data do not establish causality.]*
 
 Poor mobility performance is an independent predictor of future self-care difficulty and mobility disability. Among community-dwelling persons older than 70 years without disability, baseline physical performance score was a powerful predictor of incident disability in both activities of daily living and in higher-level mobility disability. Mobility self-report and performance have been shown to predict disability in older populations from numerous countries and cultures, including Mexican American, British, Italian, French, Dutch, Spanish, Scandinavian, Australian, Japanese, and Chinese.
 
 Poor mobility performance is also an independent predictor of hospitalization and nursing home placement. In a population-based study of nondisabled older adults, poor baseline physical performance score was associated with a twofold increased risk of hospitalization and more days in the hospital over the following 4 years, independent of baseline health status. The risk was mostly associated with hospitalization for dementia, pressure ulcer, hip fractures, other fracture, pneumonia, and dehydration.
 
-Mobility may be part of an underlying constellation of core factors that link multiple outcomes associated with aging. Poor mobility, as measured by timed chair stands, is one of four factors proposed to be common risk factors for geriatric syndromes (the others are incontinence, falls, and functional decline). Conversely, good mobility, along with good cognition and nutritional status, is an independent predictor of recovery of functional independence after a period of disability. Abnormalities of gait and slow gait speed have been found to precede the onset of cognitive decline and dementia, especially vascular dementia. Among older adults, simultaneous abnormalities of mobility, cognition, and mood are more common than would be expected by chance, perhaps implying potential common underlying causes.
+Mobility may be part of an underlying constellation of core factors that link multiple outcomes associated with aging. Poor mobility, as measured by timed chair stands, is one of four factors proposed to be common risk factors for geriatric syndromes (the others are incontinence, falls, and functional decline). *[sic — Inouye, Studenski, Tinetti, & Kuchel (J Am Geriatr Soc 2007;55:780–791) identified four shared risk factors—older age, baseline cognitive impairment, baseline functional impairment, and impaired mobility—across five geriatric syndromes: pressure ulcers, incontinence, falls, functional decline, and delirium.]* Conversely, good mobility, along with good cognition and nutritional status, is an independent predictor of recovery of functional independence after a period of disability. Abnormalities of gait and slow gait speed have been found to precede the onset of cognitive decline and dementia, especially vascular dementia. Among older adults, simultaneous abnormalities of mobility, cognition, and mood are more common than would be expected by chance, perhaps implying potential common underlying causes.
 
 Severe mobility disability, sometimes called immobility, has widespread and devastating consequences. It accelerates impairments in multiple organ systems, including bone, muscle, heart, circulation, lung, skin, blood, bowel, kidney, nutrition, and metabolism. Loss of organ system function can be rapid and severe; muscle strength can decline by 1% to 5% per day of enforced bed rest. Skin breakdown and pressure ulcers start to occur after only hours of persistent and unrelieved pressure. Major consequences of clinical significance include decreased plasma volume, orthostatic hypotension, accelerated loss of bone density, muscle weakness, decreased pulmonary ventilation, and constipation leading to fecal impaction. When even temporary bed rest is combined with the increased vulnerability of aging and acute illness, there is a marked increased risk of death, disability, and institutionalization.
 
@@ -136,6 +144,8 @@ A biomechanical perspective can be applied broadly to mobility and balance, base
 
 *Figure 50-2, printed p. 748.*
 
+> *[sic — The lower caption in Figure 50-2 reads "Step length = 1 step length between right and left steps (light-colored footprint)"; as explained in the prose on p. 750, the light-colored footprint inserted between steps represents 1 foot length (an imaginary shoe between consecutive steps, giving a total heel-to-heel step length of roughly 2 foot lengths).]*
+
 for identifying causes of, and solutions to, mobility problems. Specific abnormalities can be addressed by targeting rehabilitative programs or the type of assistive devices. Limitations to the biomechanical framework include lack of consideration of how various physiologic or external factors impact mobility problems.
 
 ![Figure 50-3](hazzard8e_ch50_figure-50-3_p748.webp)
@@ -164,7 +174,7 @@ Environmental demands can exacerbate mobility limitations or reinforce positive 
 
 environment reduces access, for example, an ambulatory older adult who struggles with stairs cannot enter a restaurant which lacks a ramp. Alternatively, inappropriate simplification of environments reinforces maladaptive behaviors with negative health consequences, for example, use of a power lift chair by an individual with intact lower extremity strength reduces use of leg muscles, potentially initiating muscle mass loss and resulting in difficulty standing from chairs without assistance. Social support follows a similar pattern. Too little social support increases mobility disability, whereas inappropriately high support diminishes opportunities to reduce development of mobility limitations.
 
-Advantages of the biopsychosocial model include a holistic view of all influencing factors related to mobility disability. Disadvantages are the complexity in identifying, evaluating, and intervening on disposing factors.
+Advantages of the biopsychosocial model include a holistic view of all influencing factors related to mobility disability. Disadvantages are the complexity in identifying, evaluating, and intervening on disposing *[sic — predisposing]* factors.
 
 ### Gait Speed as an Integrator of Multiple Approaches
 
@@ -236,6 +246,8 @@ In recent years, mobile health technologies, such as wearable devices and smartp
 
 *Table 50-8, printed p. 754.*
 
+> *[sic — Table 50-8 notes: (1) "Eppley maneuver" is misspelled for the Epley maneuver, and classic benign paroxysmal positional vertigo (BPPV) episodes typically last seconds (<1 minute) rather than 1–2 minutes (Harrison 22e, p. 162). (2) "CNS disorders diseases" contains a duplicated word. (3) Table 50-8 lists "Trial of anti-Parkinson medications" under Central/Brain Postural reflexes, which conflicts with p. 755 prose stating that while slowed gait in Parkinson disease responds to medication, the balance disorder does not and requires coordinated rehabilitation to prevent fall injuries.]*
+
 <a id="p755"></a>**[p. 755]**
 
 ![Table 50-9](hazzard8e_ch50_table-50-9_p755.webp)
@@ -247,6 +259,8 @@ In recent years, mobile health technologies, such as wearable devices and smartp
 ### Intervening Directly on Mobility
 
 Interventions directed at functional limitations are often rehabilitative in nature and involve exercise, adaptive equipment, and environmental modifications. Mobility limitations can be addressed through mobility task practice and exercise to improve specific impairments in strength, balance, endurance, and/or flexibility. Deconditioning is almost always present as a direct consequence of reduced mobility and inactivity, and deconditioning has been found to be treatable in many older adults who are sick or frail. General conditioning programs of exercise are frequently indicated. Task-specific exercises and assistive and orthotic devices can improve stability and reduce weight-bearing pain. The evidence for the effectiveness of rehabilitation and exercise interventions is growing and has been examined in older adults with varying levels of mobility limitations. In general, increasing the amount of time spent walking, even at moderate pace and in the absence of direct cardiovascular beneficial effects, can improve mobility and reduce disability. Recent studies suggest that a focus on neural control of walking through the development of progressively more complex motor skills may be especially effective in improving walking speed and the energy efficiency of walking. Chapter 55 on rehabilitation and Chapter 54 on exercise present these interventions in more detail.
+
+> Current practice (not the book): In the LIFE randomized clinical trial (*n* = 1,635 sedentary older adults aged 70–89; Pahor et al., *JAMA* 2014), structured moderate-intensity physical activity reduced incident major mobility disability over 2.6 years (30.1% vs 35.5%; HR 0.82, 95% CI 0.69–0.98) and persistent mobility disability (14.7% vs 19.8%; HR 0.72, 95% CI 0.57–0.91). NICE NG249 (2025) recommends tailored falls-prevention exercise programs and considering home hazard assessment for older adults who have fallen and have gait or balance impairment.
 
 ### Treating Impairments
 

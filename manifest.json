@@ -720,7 +720,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/50s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/50s.json"
     },
     {
       "number": "8s",
@@ -738,7 +739,7 @@
       "kind": "study",
       "description": "Localize the abnormal finding before assigning a diagnosis. History, language, cranial nerves and motor testing provide different clues.",
       "markUnits": "data/mark-units/9s.json",
-      "drillCount": 2
+      "drillCount": 9
     },
     {
       "number": "96s",
@@ -786,7 +787,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/89s.json",
-      "textLayout": "data/chapter-layout/89s.json"
+      "textLayout": "data/chapter-layout/89s.json",
+      "drillCount": 15
     },
     {
       "number": "22s",
@@ -831,7 +833,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions + exam-cited book images",
       "markUnits": "data/mark-units/107s.json",
-      "drillCount": 15
+      "drillCount": 20,
+      "textLayout": "data/chapter-layout/107s.json"
     },
     {
       "number": "49",
@@ -1112,7 +1115,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/90s.json",
-      "drillCount": 15
+      "drillCount": 19,
+      "textLayout": "data/chapter-layout/90s.json"
     },
     {
       "number": "11",
@@ -1378,7 +1382,8 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/91s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/91s.json"
     },
     {
       "number": "66",
@@ -1567,7 +1572,8 @@
       "file": "hazzard8e_ch33_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/33s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/33s.json"
     },
     {
       "number": "35",
