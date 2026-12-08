@@ -15499,7 +15499,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Basic activities of daily living (BADLs) cover personal self-care, whereas instrumental activities of daily living (IADLs) reflect the ability to maintain an independent household. **Shopping for groceries and doing housework are instrumental activities of daily living.**\n\n**A. Feeding and toileting.** Both are basic personal self-care tasks classified as BADLs.\n**B. Shopping and housework.** Both are listed as IADLs required to maintain an independent household, alongside transportation, telephone use, meal preparation, home repair, laundry, taking medications, and handling finances.\n**C. Bathing and grooming.** Both are personal self-care activities classified as BADLs.\n**D. Dressing and transferring.** Both are basic mobility and self-care tasks classified as BADLs.\n\nReference · Hazzard 8e, p. 123, Assessment of Function.",
+    "explanation": "Function is assessed at three levels. Basic activities of daily living (BADLs) are self-care tasks: bathing, dressing, toileting, continence, grooming, feeding and transferring. **Instrumental activities of daily living (IADLs) are the tasks of keeping an independent household: shopping for groceries, driving or using public transportation, using the telephone, meal preparation, housework, home repair, laundry, taking medications and handling finances.** Advanced activities of daily living are societal, family, recreational and occupational roles.\n\nHe still cares for himself but now needs help to run his household, a loss at the instrumental level; of the pairs offered, only shopping and housework are both household tasks.\n\n**A. Feeding and toileting.** Both are personal self-care tasks, BADLs; a pair like this would describe dependence at the basic level, which he has not lost.\n**B. Shopping and housework.** Both are IADLs, tasks needed to maintain an independent household, the level at which he now needs help.\n**C. Bathing and grooming.** Both are personal self-care tasks, BADLs; they would fit a question about basic self-care rather than household management.\n**D. Dressing and transferring.** Dressing is self-care and transferring (bed to chair) is basic mobility, both BADLs; neither is a household task.\n\nReference · Hazzard 8e, p. 123. Harrison 22e, p. 3879, Table 489-3.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -15520,34 +15520,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Feeding and toileting.** Both are basic personal self-care tasks classified as BADLs."
+          "body": ". Feeding and toileting.** Both are personal self-care tasks, BADLs; a pair like this would describe dependence at the basic level, which he has not lost."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Shopping and housework.** Both are listed as IADLs required to maintain an independent household, alongside transportation, telephone use, meal preparation, home repair, laundry, taking medications, and handling finances."
+          "body": ". Shopping and housework.** Both are IADLs, tasks needed to maintain an independent household, the level at which he now needs help."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bathing and grooming.** Both are personal self-care activities classified as BADLs."
+          "body": ". Bathing and grooming.** Both are personal self-care tasks, BADLs; they would fit a question about basic self-care rather than household management."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dressing and transferring.** Both are basic mobility and self-care tasks classified as BADLs."
+          "body": ". Dressing and transferring.** Dressing is self-care and transferring (bed to chair) is basic mobility, both BADLs; neither is a household task."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Basic activities of daily living (BADLs) cover personal self-care, whereas instrumental activities of daily living (IADLs) reflect the ability to maintain an independent household. **Shopping for groceries and doing housework are instrumental activities of daily living.**\n"
+        "text": "Function is assessed at three levels. Basic activities of daily living (BADLs) are self-care tasks: bathing, dressing, toileting, continence, grooming, feeding and transferring. **Instrumental activities of daily living (IADLs) are the tasks of keeping an independent household: shopping for groceries, driving or using public transportation, using the telephone, meal preparation, housework, home repair, laundry, taking medications and handling finances.** Advanced activities of daily living are societal, family, recreational and occupational roles.\n\nHe still cares for himself but now needs help to run his household, a loss at the instrumental level; of the pairs offered, only shopping and housework are both household tasks.\n"
       },
       {
         "options": [
@@ -15570,7 +15570,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 123, Assessment of Function."
+        "text": "\nReference · Hazzard 8e, p. 123. Harrison 22e, p. 3879, Table 489-3."
       }
     ],
     "content_changed": true
@@ -16614,7 +16614,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Major depression and other affective disorders are common in older persons and are likely underdiagnosed because of underreported symptoms, atypical presentations or coexisting cognitive impairment. Changes in functional status should prompt further diagnostic evaluation and intervention.\n\n**Depression is a treatable disorder associated with increased disability, so finding it gives the team a specific problem to treat and to monitor.**\n\n**A. Compensatory assistance.** Help with daily tasks may be needed, but the finding points to a treatable disorder, not only to disability that must be compensated for.\n**B. Treatable affective disorder.** The full Patient Health Questionnaire-9 (PHQ-9) measures depression severity and can be used to monitor symptoms.\n**C. Preserved function.** The patient's function has declined; identifying a contributor does not mean function is preserved.\n**D. Established dementia.** Depression does not establish dementia; cognitive impairment may coexist with depression and make it harder to recognize.\n\nReference · Hazzard 8e, p. 123.",
+    "explanation": "Major depression and other affective disorders are common in older people and likely underdiagnosed, because symptoms are underreported, presentations are atypical, or cognitive impairment or Parkinson disease coexists. **Depression is a treatable disorder associated with increased disability, health care use, morbidity and mortality and lower quality of life, so finding it as a contributor to decline gives the team something to treat and to monitor.** Screening starts with the Patient Health Questionnaire-2 (PHQ-2: depressed mood and anhedonia over the past 2 weeks); a positive answer leads to the PHQ-9, which also measures severity over time.\n\nThe assessment has linked a 77-year-old's functional decline to depression. The finding is useful because the disorder is treatable and its response can be followed, while a change in function always prompts evaluation and intervention.\n\n**A. Compensatory assistance.** Help with daily tasks may be needed meanwhile, but compensation alone fits disability without a treatable cause; here a treatable cause has been found.\n**B. Treatable affective disorder.** Depression is a treatable disorder associated with greater disability, so it becomes a target for treatment, with symptoms monitored by the PHQ-9 alongside his function.\n**C. Preserved function.** The stem describes functional decline; identifying a contributor does not mean function is preserved. Preserved function would be the reading if directly observed performance were normal despite the reported difficulty.\n**D. Established dementia.** A depression finding is not evidence of dementia; cognitive impairment may coexist with depression and hide it. Dementia would be the explanation only after an in-depth evaluation of memory, language, visuospatial and executive function shows it.\n\nReference · Hazzard 8e, pp. 121–123.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -16635,34 +16635,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Compensatory assistance.** Help with daily tasks may be needed, but the finding points to a treatable disorder, not only to disability that must be compensated for."
+          "body": ". Compensatory assistance.** Help with daily tasks may be needed meanwhile, but compensation alone fits disability without a treatable cause; here a treatable cause has been found."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treatable affective disorder.** The full Patient Health Questionnaire-9 (PHQ-9) measures depression severity and can be used to monitor symptoms."
+          "body": ". Treatable affective disorder.** Depression is a treatable disorder associated with greater disability, so it becomes a target for treatment, with symptoms monitored by the PHQ-9 alongside his function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Preserved function.** The patient's function has declined; identifying a contributor does not mean function is preserved."
+          "body": ". Preserved function.** The stem describes functional decline; identifying a contributor does not mean function is preserved. Preserved function would be the reading if directly observed performance were normal despite the reported difficulty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Established dementia.** Depression does not establish dementia; cognitive impairment may coexist with depression and make it harder to recognize."
+          "body": ". Established dementia.** A depression finding is not evidence of dementia; cognitive impairment may coexist with depression and hide it. Dementia would be the explanation only after an in-depth evaluation of memory, language, visuospatial and executive function shows it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Major depression and other affective disorders are common in older persons and are likely underdiagnosed because of underreported symptoms, atypical presentations or coexisting cognitive impairment. Changes in functional status should prompt further diagnostic evaluation and intervention.\n\n**Depression is a treatable disorder associated with increased disability, so finding it gives the team a specific problem to treat and to monitor.**\n"
+        "text": "Major depression and other affective disorders are common in older people and likely underdiagnosed, because symptoms are underreported, presentations are atypical, or cognitive impairment or Parkinson disease coexists. **Depression is a treatable disorder associated with increased disability, health care use, morbidity and mortality and lower quality of life, so finding it as a contributor to decline gives the team something to treat and to monitor.** Screening starts with the Patient Health Questionnaire-2 (PHQ-2: depressed mood and anhedonia over the past 2 weeks); a positive answer leads to the PHQ-9, which also measures severity over time.\n\nThe assessment has linked a 77-year-old's functional decline to depression. The finding is useful because the disorder is treatable and its response can be followed, while a change in function always prompts evaluation and intervention.\n"
       },
       {
         "options": [
@@ -16685,7 +16685,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 123."
+        "text": "\nReference · Hazzard 8e, pp. 121–123."
       }
     ]
   },
@@ -16982,7 +16982,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Activity-related leakage suggests stress incontinence, whereas urgency before leakage suggests urge incontinence. **The Three Incontinence Questions (3IQ) instrument was developed specifically to distinguish stress from urge incontinence in women in primary care.**\n\n**A. Two-question incontinence screen.** Asking about any leakage in the past year and whether it occurred on at least six separate days screens for the presence of incontinence rather than distinguishing stress from urge subtypes.\n**B. Three Incontinence Questions.** The 3IQ asks about any leakage over the past 3 months, the circumstances of leakage, and which circumstance occurs most often to classify stress, urge, mixed, or other incontinence.\n**C. Postvoid residual measurement.** Measuring residual urine assesses incomplete bladder emptying rather than classifying stress versus urge symptom patterns in primary care.\n**D. Multichannel urodynamic testing.** Instrumented urodynamic study evaluates bladder filling and emptying physiology rather than serving as a brief primary-care classification tool.\n\nReference · Hazzard 8e, p. 120, Urinary Incontinence and Table 8-2.",
+    "explanation": "Leakage with physical activity (coughing, sneezing, lifting, exercise) suggests stress incontinence; leakage with an urge to void that cannot be held long enough to reach the toilet suggests urge incontinence. **The Three Incontinence Questions (3IQ) were developed to distinguish stress from urge incontinence in women in primary care.** The interviewer asks whether urine leaked in the last 3 months (no ends the questionnaire), in which circumstances (all that apply) and which circumstance is most frequent; that answer classifies stress-only or stress-predominant, urge-only or urge-predominant, other, or mixed incontinence. In its validation its accuracy was acceptable: for stress incontinence sensitivity 86% and specificity 60%, for urge incontinence 75% and 77%.\n\nShe leaks with running and coughing and denies urgency, and the question asks for the brief primary-care tool built to classify the type: the 3IQ, whose answers here point to stress incontinence.\n\n**A. Two-question incontinence screen.** “In the last year, have you ever lost your urine and gotten wet?” and “on at least six separate days?” detect incontinence (yes to both was clinician-confirmed in 79% of women and 76% of men in a research setting) but do not type it; this fits when the question is whether incontinence is present.\n**B. Three Incontinence Questions.** Three interviewer-administered questions classify the type from the most frequent circumstance of leakage, quickly and without equipment.\n**C. Postvoid residual measurement.** It measures incomplete bladder emptying and is used in patients at risk for retention; it does not classify stress versus urge symptoms.\n**D. Multichannel urodynamic testing.** Complex urodynamic studies of bladder filling and emptying are reserved for selected patients, not used as a brief primary-care classification tool.\n\nReference · Hazzard 8e, p. 120, Table 8-2; p. 705, Table 47-6. Brown JS, et al. Ann Intern Med 2006;144:715–723.\n\nKey note: p. 120 calls the 3IQ an instrument “with high sensitivity and specificity”; its validation study reported acceptable accuracy (stress: sensitivity 86%, specificity 60%; urge: 75% and 77%).",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 11,
@@ -17003,34 +17003,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Two-question incontinence screen.** Asking about any leakage in the past year and whether it occurred on at least six separate days screens for the presence of incontinence rather than distinguishing stress from urge subtypes."
+          "body": ". Two-question incontinence screen.** “In the last year, have you ever lost your urine and gotten wet?” and “on at least six separate days?” detect incontinence (yes to both was clinician-confirmed in 79% of women and 76% of men in a research setting) but do not type it; this fits when the question is whether incontinence is present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Three Incontinence Questions.** The 3IQ asks about any leakage over the past 3 months, the circumstances of leakage, and which circumstance occurs most often to classify stress, urge, mixed, or other incontinence."
+          "body": ". Three Incontinence Questions.** Three interviewer-administered questions classify the type from the most frequent circumstance of leakage, quickly and without equipment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Postvoid residual measurement.** Measuring residual urine assesses incomplete bladder emptying rather than classifying stress versus urge symptom patterns in primary care."
+          "body": ". Postvoid residual measurement.** It measures incomplete bladder emptying and is used in patients at risk for retention; it does not classify stress versus urge symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Multichannel urodynamic testing.** Instrumented urodynamic study evaluates bladder filling and emptying physiology rather than serving as a brief primary-care classification tool."
+          "body": ". Multichannel urodynamic testing.** Complex urodynamic studies of bladder filling and emptying are reserved for selected patients, not used as a brief primary-care classification tool."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Activity-related leakage suggests stress incontinence, whereas urgency before leakage suggests urge incontinence. **The Three Incontinence Questions (3IQ) instrument was developed specifically to distinguish stress from urge incontinence in women in primary care.**\n"
+        "text": "Leakage with physical activity (coughing, sneezing, lifting, exercise) suggests stress incontinence; leakage with an urge to void that cannot be held long enough to reach the toilet suggests urge incontinence. **The Three Incontinence Questions (3IQ) were developed to distinguish stress from urge incontinence in women in primary care.** The interviewer asks whether urine leaked in the last 3 months (no ends the questionnaire), in which circumstances (all that apply) and which circumstance is most frequent; that answer classifies stress-only or stress-predominant, urge-only or urge-predominant, other, or mixed incontinence. In its validation its accuracy was acceptable: for stress incontinence sensitivity 86% and specificity 60%, for urge incontinence 75% and 77%.\n\nShe leaks with running and coughing and denies urgency, and the question asks for the brief primary-care tool built to classify the type: the 3IQ, whose answers here point to stress incontinence.\n"
       },
       {
         "options": [
@@ -17053,7 +17053,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 120, Urinary Incontinence and Table 8-2."
+        "text": "\nReference · Hazzard 8e, p. 120, Table 8-2; p. 705, Table 47-6. Brown JS, et al. Ann Intern Med 2006;144:715–723.\n\nKey note: p. 120 calls the 3IQ an instrument “with high sensitivity and specificity”; its validation study reported acceptable accuracy (stress: sensitivity 86%, specificity 60%; urge: 75% and 77%)."
       }
     ],
     "content_changed": true
@@ -20298,7 +20298,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Cognitive screens range from the Mini-Cog, which takes 5 minutes or less, to longer screens such as the Montreal Cognitive Assessment (MoCA), which takes 10 to 15 minutes; none of them is diagnostic for dementia.\n\n**An abnormal screening result increases the likelihood of dementia and should lead to more in-depth evaluation of memory, language, visual–spatial and executive function.**\n\n**A. Decreases the likelihood.** This reverses the direction; it is normal results that greatly reduce the probability of dementia.\n**B. Establishes the diagnosis.** Screening tests are not diagnostic for dementia.\n**C. Increases the likelihood.** An abnormal result raises the probability of dementia and calls for fuller cognitive evaluation.\n**D. Excludes dementia.** Not even a normal result excludes dementia, and an abnormal result points the other way.\n\nReference · Hazzard 8e, pp. 121–122.",
+    "explanation": "Brief cognitive screens range from 5 minutes or less (the Mini-Cog, which combines three-item recall and clock drawing; the Memory Impairment Screen; the General Practitioner Assessment of Cognition) to longer tests (Mini-Mental State Examination, 7–10 minutes; Montreal Cognitive Assessment, 10–15 minutes; Rowland Universal Dementia Assessment Scale, 10 minutes). **Screens shift probability without diagnosing: a normal result vastly reduces the likelihood of dementia without excluding it, and an abnormal result increases it.** An abnormal screen leads to an in-depth evaluation of memory, language, visual–spatial and executive function.\n\nThe stem asks how to read an abnormal result obtained while a memory complaint is evaluated: it raises the probability of dementia and calls for fuller assessment, but it is not the diagnosis.\n\n**A. Decreases the likelihood.** This reverses the direction; it is a normal result that lowers the probability of dementia.\n**B. Establishes the diagnosis.** Screening tests are not diagnostic for dementia; the in-depth evaluation of memory, language, visuospatial and executive function that follows an abnormal screen is the step that can support a diagnosis.\n**C. Increases the likelihood.** An abnormal result raises the probability of dementia and calls for the fuller cognitive evaluation.\n**D. Excludes dementia.** Not even a normal result excludes dementia, and an abnormal result points the other way; excluding the diagnosis is never the role of a screen.\n\nReference · Hazzard 8e, pp. 121–122, Table 8-4.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 6,
@@ -20319,34 +20319,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Decreases the likelihood.** This reverses the direction; it is normal results that greatly reduce the probability of dementia."
+          "body": ". Decreases the likelihood.** This reverses the direction; it is a normal result that lowers the probability of dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Establishes the diagnosis.** Screening tests are not diagnostic for dementia."
+          "body": ". Establishes the diagnosis.** Screening tests are not diagnostic for dementia; the in-depth evaluation of memory, language, visuospatial and executive function that follows an abnormal screen is the step that can support a diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increases the likelihood.** An abnormal result raises the probability of dementia and calls for fuller cognitive evaluation."
+          "body": ". Increases the likelihood.** An abnormal result raises the probability of dementia and calls for the fuller cognitive evaluation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Excludes dementia.** Not even a normal result excludes dementia, and an abnormal result points the other way."
+          "body": ". Excludes dementia.** Not even a normal result excludes dementia, and an abnormal result points the other way; excluding the diagnosis is never the role of a screen."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Cognitive screens range from the Mini-Cog, which takes 5 minutes or less, to longer screens such as the Montreal Cognitive Assessment (MoCA), which takes 10 to 15 minutes; none of them is diagnostic for dementia.\n\n**An abnormal screening result increases the likelihood of dementia and should lead to more in-depth evaluation of memory, language, visual–spatial and executive function.**\n"
+        "text": "Brief cognitive screens range from 5 minutes or less (the Mini-Cog, which combines three-item recall and clock drawing; the Memory Impairment Screen; the General Practitioner Assessment of Cognition) to longer tests (Mini-Mental State Examination, 7–10 minutes; Montreal Cognitive Assessment, 10–15 minutes; Rowland Universal Dementia Assessment Scale, 10 minutes). **Screens shift probability without diagnosing: a normal result vastly reduces the likelihood of dementia without excluding it, and an abnormal result increases it.** An abnormal screen leads to an in-depth evaluation of memory, language, visual–spatial and executive function.\n\nThe stem asks how to read an abnormal result obtained while a memory complaint is evaluated: it raises the probability of dementia and calls for fuller assessment, but it is not the diagnosis.\n"
       },
       {
         "options": [
@@ -20369,7 +20369,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 121–122."
+        "text": "\nReference · Hazzard 8e, pp. 121–122, Table 8-4."
       }
     ]
   },
@@ -25880,7 +25880,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Geriatric assessment goes beyond the traditional disease-oriented medical evaluation. It adds assessment of cognitive, affective, social, economic, environmental, spiritual, functional and frailty status.\n\n**His difficulty managing medications and low mood call for review of function, cognition, emotional status and social support, the domains that distinguish geriatric assessment.**\n\n**A. Cardiometabolic review.** These results belong to the disease-oriented medical evaluation and do not assess his function, mood or support.\n**B. Function, cognition, emotional status and social support.** Taking medications is an instrumental activity of daily living, and when dependency is found the clinician should ask who provides help.\n**C. Vital signs.** Pulse, weight, oxygen saturation and temperature do not assess his function, mood or social support.\n**D. Laboratory review.** Blood tests do not replace assessment of function, cognition, mood and social support.\n\nReference · Hazzard 8e, pp. 117, 123–124.",
+    "explanation": "**Geriatric assessment extends the disease-oriented medical evaluation to cognitive, affective, social, economic, environmental, spiritual, functional and frailty status, with patient preferences for advance care planning.** Functional status sits at the centre, both as a dimension to evaluate and as an outcome to improve; instruments guide the evaluation but do not replace clinical judgment. When dependency is found, ask who helps with each task and whether the help is paid or voluntary.\n\nDifficulty managing medications is a problem at the instrumental level of daily living, low mood is an affective clue, and a son in another city raises the question of who will help: function, cognition, emotional status and social support are the domains these clues point to.\n\n**A. Review of blood pressure, glucose, lipids and kidney function.** These belong to the disease-oriented medical evaluation; they would fit a chronic-disease review, not the problems he presents with.\n**B. Review of function, cognition, emotional status and social support.** These are the core geriatric domains that his medication difficulty, mood and distant family call for.\n**C. Review of pulse, weight, oxygen saturation and temperature.** Vital signs are part of the standard examination, and weight matters for nutrition screening, but none of them assesses his function, mood or support.\n**D. Review of blood count, electrolytes, liver and thyroid function.** Laboratory tests may help when a medical cause is suspected for low mood or decline, but they do not replace assessment of function, cognition, mood and support.\n\nReference · Hazzard 8e, pp. 117–118, Figure 8-1; pp. 123–124.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -25901,34 +25901,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cardiometabolic review.** These results belong to the disease-oriented medical evaluation and do not assess his function, mood or support."
+          "body": ". Review of blood pressure, glucose, lipids and kidney function.** These belong to the disease-oriented medical evaluation; they would fit a chronic-disease review, not the problems he presents with."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Function, cognition, emotional status and social support.** Taking medications is an instrumental activity of daily living, and when dependency is found the clinician should ask who provides help."
+          "body": ". Review of function, cognition, emotional status and social support.** These are the core geriatric domains that his medication difficulty, mood and distant family call for."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Vital signs.** Pulse, weight, oxygen saturation and temperature do not assess his function, mood or social support."
+          "body": ". Review of pulse, weight, oxygen saturation and temperature.** Vital signs are part of the standard examination, and weight matters for nutrition screening, but none of them assesses his function, mood or support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Laboratory review.** Blood tests do not replace assessment of function, cognition, mood and social support."
+          "body": ". Review of blood count, electrolytes, liver and thyroid function.** Laboratory tests may help when a medical cause is suspected for low mood or decline, but they do not replace assessment of function, cognition, mood and support."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Geriatric assessment goes beyond the traditional disease-oriented medical evaluation. It adds assessment of cognitive, affective, social, economic, environmental, spiritual, functional and frailty status.\n\n**His difficulty managing medications and low mood call for review of function, cognition, emotional status and social support, the domains that distinguish geriatric assessment.**\n"
+        "text": "**Geriatric assessment extends the disease-oriented medical evaluation to cognitive, affective, social, economic, environmental, spiritual, functional and frailty status, with patient preferences for advance care planning.** Functional status sits at the centre, both as a dimension to evaluate and as an outcome to improve; instruments guide the evaluation but do not replace clinical judgment. When dependency is found, ask who helps with each task and whether the help is paid or voluntary.\n\nDifficulty managing medications is a problem at the instrumental level of daily living, low mood is an affective clue, and a son in another city raises the question of who will help: function, cognition, emotional status and social support are the domains these clues point to.\n"
       },
       {
         "options": [
@@ -25951,7 +25951,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 117, 123–124."
+        "text": "\nReference · Hazzard 8e, pp. 117–118, Figure 8-1; pp. 123–124."
       }
     ]
   },
@@ -49100,7 +49100,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Functional decline and emerging frailty markers such as exhaustion, weakness, and slow gait indicate heightened vulnerability rather than benign aging. **Changes in functional status warrant evaluation for frailty alongside preventive interventions aimed at maintaining muscle mass and strength and nutrition, such as a Mediterranean diet.**\n\n**A. Reassure as expected aging.** New walking difficulty and reduced activity are functional changes that should prompt diagnostic evaluation and intervention rather than reassurance alone.\n**B. Organ-specific testing and annual monitoring.** Searching for reversible medical illness is important, but delaying functional assessment and preventive strength or dietary interventions misses an opportunity to decrease frailty.\n**C. Assess frailty and intervene.** Evaluating functional status, addressing reversible contributors, and initiating muscle-strengthening and dietary measures directly reflect Hazzard's recommendations for frailty.\n**D. Begin antidepressant therapy.** Social withdrawal may stem from mobility limitation; mood should be screened and evaluated alongside function rather than presuming major depression.\n\nReference · Hazzard 8e, pp. 123 and 125, Assessment of Function, Frailty, and Table 8-5.",
+    "explanation": "Frailty is a clinical syndrome in which dysregulation of several physiologic systems crosses a threshold into heightened vulnerability to falls, fractures, hospitalization, surgical complications, disability and death; the physical frailty phenotype counts shrinking, weakness, exhaustion, slowness and low activity (3 or more of 5 = frail, 1–2 = prefrail). **Changes in function should prompt evaluation and intervention, and frailty prevention rests on maintaining muscle mass and strength and on diet, such as a Mediterranean diet.** When frailty is identified, advance care planning is reviewed as well.\n\nLess energy, slow gait, mild weakness and social withdrawal because walking has become hard are new functional changes and frailty markers in a man whose vascular risk is controlled and whose tests are normal; they call for a functional and frailty assessment and for strength and dietary measures now.\n\n**A. Reassure as expected aging.** New slowness and lower energy should not be dismissed as normal aging; a functional change should prompt evaluation and intervention. Reassurance fits stable function with no new limitation.\n**B. Organ-specific testing and annual monitoring.** A medical cause should be sought, but tests are already normal, and waiting a year for gait speed to worsen loses the chance to intervene; serial gait speed fits monitoring once an intervention is under way.\n**C. Assess frailty and intervene.** It names the frailty evaluation and the two preventive measures the evidence supports, strength-building and diet.\n**D. Begin antidepressant therapy.** His withdrawal follows a mobility limitation; mood should be screened (Patient Health Questionnaire-2, then its 9-item version if positive) rather than major depression assumed, and drug treatment fits a confirmed depressive disorder.\n\nReference · Hazzard 8e, pp. 123, 125, Table 8-5.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 3,
@@ -49121,34 +49121,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reassure as expected aging.** New walking difficulty and reduced activity are functional changes that should prompt diagnostic evaluation and intervention rather than reassurance alone."
+          "body": ". Reassure as expected aging.** New slowness and lower energy should not be dismissed as normal aging; a functional change should prompt evaluation and intervention. Reassurance fits stable function with no new limitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Organ-specific testing and annual monitoring.** Searching for reversible medical illness is important, but delaying functional assessment and preventive strength or dietary interventions misses an opportunity to decrease frailty."
+          "body": ". Organ-specific testing and annual monitoring.** A medical cause should be sought, but tests are already normal, and waiting a year for gait speed to worsen loses the chance to intervene; serial gait speed fits monitoring once an intervention is under way."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess frailty and intervene.** Evaluating functional status, addressing reversible contributors, and initiating muscle-strengthening and dietary measures directly reflect Hazzard's recommendations for frailty."
+          "body": ". Assess frailty and intervene.** It names the frailty evaluation and the two preventive measures the evidence supports, strength-building and diet."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Begin antidepressant therapy.** Social withdrawal may stem from mobility limitation; mood should be screened and evaluated alongside function rather than presuming major depression."
+          "body": ". Begin antidepressant therapy.** His withdrawal follows a mobility limitation; mood should be screened (Patient Health Questionnaire-2, then its 9-item version if positive) rather than major depression assumed, and drug treatment fits a confirmed depressive disorder."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Functional decline and emerging frailty markers such as exhaustion, weakness, and slow gait indicate heightened vulnerability rather than benign aging. **Changes in functional status warrant evaluation for frailty alongside preventive interventions aimed at maintaining muscle mass and strength and nutrition, such as a Mediterranean diet.**\n"
+        "text": "Frailty is a clinical syndrome in which dysregulation of several physiologic systems crosses a threshold into heightened vulnerability to falls, fractures, hospitalization, surgical complications, disability and death; the physical frailty phenotype counts shrinking, weakness, exhaustion, slowness and low activity (3 or more of 5 = frail, 1–2 = prefrail). **Changes in function should prompt evaluation and intervention, and frailty prevention rests on maintaining muscle mass and strength and on diet, such as a Mediterranean diet.** When frailty is identified, advance care planning is reviewed as well.\n\nLess energy, slow gait, mild weakness and social withdrawal because walking has become hard are new functional changes and frailty markers in a man whose vascular risk is controlled and whose tests are normal; they call for a functional and frailty assessment and for strength and dietary measures now.\n"
       },
       {
         "options": [
@@ -49171,7 +49171,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 123 and 125, Assessment of Function, Frailty, and Table 8-5."
+        "text": "\nReference · Hazzard 8e, pp. 123, 125, Table 8-5."
       }
     ],
     "content_changed": true
@@ -65897,7 +65897,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "When comprehensive geriatric assessment generates many recommendations, attempting to address all of them simultaneously can overwhelm the patient and care system. **Recommendations should be prioritized to focus on the major actions most likely to produce desired outcomes, while accounting for urgency.**\n\n**A. Speed of diagnostic workup.** How rapidly a test can be completed does not reflect clinical urgency or likelihood of achieving patient-centered outcomes.\n**B. Likelihood of desired outcomes.** Hazzard specifically recommends prioritizing major recommendations most likely to produce desired outcomes and determining their urgency.\n**C. Sequence of identification.** The order in which disciplines uncover issues during assessment does not determine their clinical impact.\n**D. Lead physician's specialty.** Interdisciplinary CGA integrates priorities across medical, functional, psychological, and socioenvironmental domains rather than deferring non-specialty needs.\n\nReference · Hazzard 8e, p. 130, Development of the Treatment Plan.",
+    "explanation": "In comprehensive geriatric assessment (CGA) the team develops the treatment plan with the patient and family after the team discussion. **When CGA generates many recommendations, prioritize the major ones, those most likely to produce the desired outcomes, and decide how urgent each one is.** Some must be acted on immediately, such as stopping a drug that may be causing delirium, others are better delayed until the patient is more stable, and each gets a person responsible for starting and completing it and a plan for monitoring.\n\nTwelve problems after a fall cannot all be addressed at once; the stem asks how to choose, and the rule is the expected benefit for the patient's outcomes, adjusted for urgency.\n\n**A. Speed of diagnostic workup.** How quickly a test can be completed says nothing about its benefit or urgency, so it is not a criterion for ranking recommendations.\n**B. Likelihood of desired outcomes.** The major recommendations most likely to achieve the desired outcomes come first, with urgency deciding timing.\n**C. Sequence of identification.** The order in which disciplines report problems in the team conference reflects the meeting, not the impact of each problem.\n**D. Lead physician's specialty.** CGA is interdisciplinary (core physician, nurse and social worker with an extended team); priorities follow the patient's outcomes across all domains, not one specialty.\n\nReference · Hazzard 8e, pp. 129–130.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -65918,34 +65918,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Speed of diagnostic workup.** How rapidly a test can be completed does not reflect clinical urgency or likelihood of achieving patient-centered outcomes."
+          "body": ". Speed of diagnostic workup.** How quickly a test can be completed says nothing about its benefit or urgency, so it is not a criterion for ranking recommendations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Likelihood of desired outcomes.** Hazzard specifically recommends prioritizing major recommendations most likely to produce desired outcomes and determining their urgency."
+          "body": ". Likelihood of desired outcomes.** The major recommendations most likely to achieve the desired outcomes come first, with urgency deciding timing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sequence of identification.** The order in which disciplines uncover issues during assessment does not determine their clinical impact."
+          "body": ". Sequence of identification.** The order in which disciplines report problems in the team conference reflects the meeting, not the impact of each problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lead physician's specialty.** Interdisciplinary CGA integrates priorities across medical, functional, psychological, and socioenvironmental domains rather than deferring non-specialty needs."
+          "body": ". Lead physician's specialty.** CGA is interdisciplinary (core physician, nurse and social worker with an extended team); priorities follow the patient's outcomes across all domains, not one specialty."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "When comprehensive geriatric assessment generates many recommendations, attempting to address all of them simultaneously can overwhelm the patient and care system. **Recommendations should be prioritized to focus on the major actions most likely to produce desired outcomes, while accounting for urgency.**\n"
+        "text": "In comprehensive geriatric assessment (CGA) the team develops the treatment plan with the patient and family after the team discussion. **When CGA generates many recommendations, prioritize the major ones, those most likely to produce the desired outcomes, and decide how urgent each one is.** Some must be acted on immediately, such as stopping a drug that may be causing delirium, others are better delayed until the patient is more stable, and each gets a person responsible for starting and completing it and a plan for monitoring.\n\nTwelve problems after a fall cannot all be addressed at once; the stem asks how to choose, and the rule is the expected benefit for the patient's outcomes, adjusted for urgency.\n"
       },
       {
         "options": [
@@ -65968,7 +65968,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 130, Development of the Treatment Plan."
+        "text": "\nReference · Hazzard 8e, pp. 129–130."
       }
     ],
     "content_changed": true
@@ -65989,7 +65989,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Monitoring tests whether a plan was implemented and whether the patient is reaching the agreed goals. **If progress falls short, reassess with the patient, revise the plan and follow the response.**\n\n**A. Close the episode once the recommendations have been delivered** — Delivering advice does not show that it was carried out or that the patient is reaching the agreed goals.\n**B. Continue the current plan unchanged and extend follow-up** — When progress is not proceeding as expected, the team may need to reevaluate the patient and revise the plan.\n**C. Review outcomes with the patient and revise the plan** — Check implementation, barriers, clinical changes and whether the patient's priorities have changed.\n**D. Add specialist referrals without revisiting the agreed goals** — More referrals do not address why the current plan is failing or whether the patient's goals have changed.\n\nReference · Hazzard 8e, p. 130, Monitoring and Revising the Treatment Plan.",
+    "explanation": "The care process of comprehensive geriatric assessment (CGA) has six elements: data gathering, team discussion, development of the treatment plan, implementation, monitoring and revision. **Monitoring checks that recommendations were carried out and follows progress toward the agreed goals; if progress falls short, the team reevaluates the patient, resumes the discussion and revises the plan.** The patient is engaged again, because readiness to change or goals may have changed, and every change is monitored in turn.\n\nThe plan has been implemented and followed, and progress toward the goals is inadequate: that is the trigger for revision with the patient.\n\n**A. Close the episode once the recommendations have been delivered.** Delivering advice does not show that it was carried out or that it worked; ending follow-up fits goals that have been met.\n**B. Continue the current plan unchanged and extend follow-up.** Longer follow-up without change ignores the signal that monitoring exists to detect; it fits a plan that is on track.\n**C. Review outcomes with the patient and revise the plan.** Check what was implemented and what got in the way, ask whether her priorities have changed, revise the plan and keep monitoring.\n**D. Add specialist referrals without revisiting the agreed goals.** More referrals do not explain why the plan is failing; a referral can be part of a revised plan once the team has reevaluated the patient and the goals.\n\nReference · Hazzard 8e, pp. 129–130, Monitoring and Revising the Treatment Plan.",
     "ref": "Hazzard 8e (marked) · p.130",
     "images": [],
     "topic": 2,
@@ -66011,34 +66011,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Close the episode once the recommendations have been delivered** — Delivering advice does not show that it was carried out or that the patient is reaching the agreed goals."
+          "body": ". Close the episode once the recommendations have been delivered.** Delivering advice does not show that it was carried out or that it worked; ending follow-up fits goals that have been met."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue the current plan unchanged and extend follow-up** — When progress is not proceeding as expected, the team may need to reevaluate the patient and revise the plan."
+          "body": ". Continue the current plan unchanged and extend follow-up.** Longer follow-up without change ignores the signal that monitoring exists to detect; it fits a plan that is on track."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Review outcomes with the patient and revise the plan** — Check implementation, barriers, clinical changes and whether the patient's priorities have changed."
+          "body": ". Review outcomes with the patient and revise the plan.** Check what was implemented and what got in the way, ask whether her priorities have changed, revise the plan and keep monitoring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add specialist referrals without revisiting the agreed goals** — More referrals do not address why the current plan is failing or whether the patient's goals have changed."
+          "body": ". Add specialist referrals without revisiting the agreed goals.** More referrals do not explain why the plan is failing; a referral can be part of a revised plan once the team has reevaluated the patient and the goals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Monitoring tests whether a plan was implemented and whether the patient is reaching the agreed goals. **If progress falls short, reassess with the patient, revise the plan and follow the response.**\n"
+        "text": "The care process of comprehensive geriatric assessment (CGA) has six elements: data gathering, team discussion, development of the treatment plan, implementation, monitoring and revision. **Monitoring checks that recommendations were carried out and follows progress toward the agreed goals; if progress falls short, the team reevaluates the patient, resumes the discussion and revises the plan.** The patient is engaged again, because readiness to change or goals may have changed, and every change is monitored in turn.\n\nThe plan has been implemented and followed, and progress toward the goals is inadequate: that is the trigger for revision with the patient.\n"
       },
       {
         "options": [
@@ -66061,7 +66061,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 130, Monitoring and Revising the Treatment Plan."
+        "text": "\nReference · Hazzard 8e, pp. 129–130, Monitoring and Revising the Treatment Plan."
       }
     ],
     "content_changed": true
@@ -66082,7 +66082,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "After comprehensive geriatric assessment (CGA), the team must decide how urgent each recommendation is.\n\n**Stopping a medication that may be causing delirium can give short-term benefit and should be done immediately, while other recommendations may be better implemented once she is more stable.**\n\n**A. Therapy and diet first.** This delays the recommendation that needs immediate action.\n**B. Stop the medication promptly.** This matches the book's own example of an urgent recommendation.\n**C. Continue it and add a sedative.** Adding a drug to treat the effects of another risks a prescribing cascade; each new symptom should prompt a trial of stopping the suspected agent.\n**D. Defer everything.** A shared follow-up delays the urgent step.\n\nReference · Hazzard 8e, pp. 121, 130.",
+    "explanation": "After comprehensive geriatric assessment (CGA) the team ranks its recommendations by expected benefit and by urgency. **Some recommendations need immediate action for short-term benefit, such as stopping a medication that may be causing delirium, while others are better implemented once the patient is more stable.** A drug suspected of causing a new symptom is stopped on trial rather than countered with another drug, which would start a prescribing cascade.\n\nShe has delirium possibly caused by a medication, plus needs that can wait (physical therapy for falls, dietary advice for diabetes): stop the suspected drug now and add the other measures once she is stable.\n\n**A. Therapy and diet first.** This delays the one recommendation that needs immediate action; physical therapy and dietary advice fit after she has stabilized.\n**B. Stop the medication promptly.** Removing the likely cause of delirium gives short-term benefit, and the other measures follow once she is more stable.\n**C. Continue it and add a sedative.** Treating one drug's adverse effect with another drug is a prescribing cascade; each new symptom should prompt a medication review and a trial of stopping the suspected agent.\n**D. Defer everything.** A shared later appointment delays the urgent step; deferral fits only the recommendations that can safely wait.\n\nReference · Hazzard 8e, pp. 121, 130.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -66103,34 +66103,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Therapy and diet first.** This delays the recommendation that needs immediate action."
+          "body": ". Therapy and diet first.** This delays the one recommendation that needs immediate action; physical therapy and dietary advice fit after she has stabilized."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop the medication promptly.** This matches the book's own example of an urgent recommendation."
+          "body": ". Stop the medication promptly.** Removing the likely cause of delirium gives short-term benefit, and the other measures follow once she is more stable."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue it and add a sedative.** Adding a drug to treat the effects of another risks a prescribing cascade; each new symptom should prompt a trial of stopping the suspected agent."
+          "body": ". Continue it and add a sedative.** Treating one drug's adverse effect with another drug is a prescribing cascade; each new symptom should prompt a medication review and a trial of stopping the suspected agent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer everything.** A shared follow-up delays the urgent step."
+          "body": ". Defer everything.** A shared later appointment delays the urgent step; deferral fits only the recommendations that can safely wait."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "After comprehensive geriatric assessment (CGA), the team must decide how urgent each recommendation is.\n\n**Stopping a medication that may be causing delirium can give short-term benefit and should be done immediately, while other recommendations may be better implemented once she is more stable.**\n"
+        "text": "After comprehensive geriatric assessment (CGA) the team ranks its recommendations by expected benefit and by urgency. **Some recommendations need immediate action for short-term benefit, such as stopping a medication that may be causing delirium, while others are better implemented once the patient is more stable.** A drug suspected of causing a new symptom is stopped on trial rather than countered with another drug, which would start a prescribing cascade.\n\nShe has delirium possibly caused by a medication, plus needs that can wait (physical therapy for falls, dietary advice for diabetes): stop the suspected drug now and add the other measures once she is stable.\n"
       },
       {
         "options": [
@@ -66173,7 +66173,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "In comanagement models a geriatrician and a surgeon share responsibility and decision making.\n\n**In a meta-analysis of eight randomized trials, geriatric comanagement after hip fracture reduced discharges to a higher level of care than the prehospitalization living situation.**\n\n**A. More discharges to a higher level of care.** This reverses the finding.\n**B. Fewer discharges to a higher level of care.** This is the reported benefit, compared with the patient's living situation before hospitalization.\n**C. Significant increase in mortality.** No increase was reported; the trend was toward lower inpatient mortality.\n**D. Significant reduction in mortality.** Inpatient mortality showed only a nonsignificant trend toward reduction.\n\nReference · Hazzard 8e, p. 130.",
+    "explanation": "In comanagement a geriatrician and a surgeon share responsibility and decision making, bringing comprehensive geriatric assessment to the surgical ward. **In a meta-analysis of eight randomized trials of geriatric comanagement after hip fracture, fewer patients were discharged to a higher level of care than before the fracture, while lower mortality was only a nonsignificant trend.** In that review the risk ratio was 0.71 for discharge to a higher level of care and 0.85 for mortality (95% confidence interval 0.68–1.05); a separate meta-analysis of 12 studies found shorter stays and fewer complications, on low-quality evidence.\n\nThe family asks what the eight-trial evidence showed: the significant gain was in where patients went after discharge, not in survival.\n\n**A. More discharges to a higher level of care.** This reverses the finding; comanagement reduced discharges to a higher level of care.\n**B. Fewer discharges to a higher level of care.** This is the significant benefit, measured against the patient's living situation before the fracture.\n**C. Significant increase in mortality.** No increase in mortality was found in the eight trials; the direction of the effect was toward lower mortality.\n**D. Significant reduction in mortality.** Mortality fell only as a nonsignificant trend, its confidence interval crossing 1; this would be right only if the reduction had reached significance.\n\nReference · Hazzard 8e, pp. 130, 796. Eamer G, et al. Cochrane Database Syst Rev 2018;1:CD012485.",
     "ref": "Hazzard 8e (marked) · pp. 130, 796",
     "images": [],
     "topic": 2,
@@ -66196,34 +66196,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More discharges to a higher level of care.** This reverses the finding."
+          "body": ". More discharges to a higher level of care.** This reverses the finding; comanagement reduced discharges to a higher level of care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fewer discharges to a higher level of care.** This is the reported benefit, compared with the patient's living situation before hospitalization."
+          "body": ". Fewer discharges to a higher level of care.** This is the significant benefit, measured against the patient's living situation before the fracture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Significant increase in mortality.** No increase was reported; the trend was toward lower inpatient mortality."
+          "body": ". Significant increase in mortality.** No increase in mortality was found in the eight trials; the direction of the effect was toward lower mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Significant reduction in mortality.** Inpatient mortality showed only a nonsignificant trend toward reduction."
+          "body": ". Significant reduction in mortality.** Mortality fell only as a nonsignificant trend, its confidence interval crossing 1; this would be right only if the reduction had reached significance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In comanagement models a geriatrician and a surgeon share responsibility and decision making.\n\n**In a meta-analysis of eight randomized trials, geriatric comanagement after hip fracture reduced discharges to a higher level of care than the prehospitalization living situation.**\n"
+        "text": "In comanagement a geriatrician and a surgeon share responsibility and decision making, bringing comprehensive geriatric assessment to the surgical ward. **In a meta-analysis of eight randomized trials of geriatric comanagement after hip fracture, fewer patients were discharged to a higher level of care than before the fracture, while lower mortality was only a nonsignificant trend.** In that review the risk ratio was 0.71 for discharge to a higher level of care and 0.85 for mortality (95% confidence interval 0.68–1.05); a separate meta-analysis of 12 studies found shorter stays and fewer complications, on low-quality evidence.\n\nThe family asks what the eight-trial evidence showed: the significant gain was in where patients went after discharge, not in survival.\n"
       },
       {
         "options": [
@@ -66246,7 +66246,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 130."
+        "text": "\nReference · Hazzard 8e, pp. 130, 796. Eamer G, et al. Cochrane Database Syst Rev 2018;1:CD012485."
       }
     ]
   },
@@ -66266,7 +66266,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Revising the treatment plan is the last element of comprehensive geriatric assessment (CGA), after monitoring.\n\n**When progress is below expectations, the team may need to reevaluate the patient, resume the team discussion and revise the recommendations.**\n\n**A. Extend observation unchanged.** Monitoring exists to detect slow progress so that the plan can be changed.\n**B. Return to the primary physician.** Return to primary care is part of some models, but not the step when goals are not being met.\n**C. Reassess and revise.** Engage her again, because her readiness to change or her goals may have changed; any change needs further monitoring.\n**D. More of the same.** Repeating the same interventions more often does not revise the plan.\n\nReference · Hazzard 8e, p. 130.",
+    "explanation": "Revising the treatment plan is the last of the six elements of comprehensive geriatric assessment (CGA) and follows monitoring. **If progress is below expectations, the team may need to reevaluate the patient, resume the team discussion and revise the recommendations and implementation plans.** Engaging the patient again matters because readiness to change or goals may have changed, and any change needs further monitoring.\n\nSix weeks of monitoring show progress below expectations, and her daughter reports reduced motivation, a sign that readiness or goals may have shifted: the team reassesses and revises the plan with her.\n\n**A. Extend observation unchanged.** Monitoring has already shown slow progress; more observation without change fits a plan that is on track.\n**B. Return to the primary physician.** Some models hand the patient back to primary care after a period of CGA follow-up, but that fits goals reached or a stable plan, not a plan that is failing.\n**C. Reassess with the team and revise.** Reevaluate her, discuss again as a team, explore her motivation and goals, change the plan and keep monitoring.\n**D. More of the same.** Delivering the same interventions more often does not address why progress lags, such as low motivation; intensity can be changed after the reevaluation shows it is the problem.\n\nReference · Hazzard 8e, p. 130.",
     "ref": "Hazzard 8e (marked) · p. 130, Revising the treatment plan",
     "images": [],
     "topic": 2,
@@ -66289,34 +66289,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Extend observation unchanged.** Monitoring exists to detect slow progress so that the plan can be changed."
+          "body": ". Extend observation unchanged.** Monitoring has already shown slow progress; more observation without change fits a plan that is on track."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Return to the primary physician.** Return to primary care is part of some models, but not the step when goals are not being met."
+          "body": ". Return to the primary physician.** Some models hand the patient back to primary care after a period of CGA follow-up, but that fits goals reached or a stable plan, not a plan that is failing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reassess and revise.** Engage her again, because her readiness to change or her goals may have changed; any change needs further monitoring."
+          "body": ". Reassess with the team and revise.** Reevaluate her, discuss again as a team, explore her motivation and goals, change the plan and keep monitoring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". More of the same.** Repeating the same interventions more often does not revise the plan."
+          "body": ". More of the same.** Delivering the same interventions more often does not address why progress lags, such as low motivation; intensity can be changed after the reevaluation shows it is the problem."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Revising the treatment plan is the last element of comprehensive geriatric assessment (CGA), after monitoring.\n\n**When progress is below expectations, the team may need to reevaluate the patient, resume the team discussion and revise the recommendations.**\n"
+        "text": "Revising the treatment plan is the last of the six elements of comprehensive geriatric assessment (CGA) and follows monitoring. **If progress is below expectations, the team may need to reevaluate the patient, resume the team discussion and revise the recommendations and implementation plans.** Engaging the patient again matters because readiness to change or goals may have changed, and any change needs further monitoring.\n\nSix weeks of monitoring show progress below expectations, and her daughter reports reduced motivation, a sign that readiness or goals may have shifted: the team reassesses and revises the plan with her.\n"
       },
       {
         "options": [
@@ -66359,7 +66359,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Studies of comprehensive geriatric assessment (CGA) after hospital discharge have found inconsistent benefits.\n\n**In one randomized posthospitalization trial, patients who received CGA were less likely to be readmitted to the hospital than those receiving usual care.**\n\n**A. Functional decline.** There was no difference at 24 weeks.\n**B. Acute-care visits.** Post-discharge acute care visits did not differ.\n**C. Hospital readmission.** This was the outcome that improved.\n**D. Depression.** There was no difference at 24 weeks.\n\nReference · Hazzard 8e, p. 130.",
+    "explanation": "Comprehensive geriatric assessment (CGA) after hospital discharge has given inconsistent results. **In one randomized post-hospitalization trial, CGA reduced readmissions but did not reduce functional decline, post-discharge acute-care visits or depression at 24 weeks.** A systematic review found CGA components in care-transition interventions that reduced rehospitalizations and emergency visits, and CGA for patients sent home from the emergency department reduced emergency visits and hospital admissions.\n\nThe stem asks which outcome improved in that single trial: readmissions improved, while the other three outcomes did not differ from usual care.\n\n**A. Less functional decline at 24 weeks.** Functional decline did not differ in that trial; reduced functional decline is the finding of preventive in-home assessment programs that include a clinical examination.\n**B. Fewer acute-care visits.** Post-discharge acute-care visits did not differ in that trial; fewer emergency visits were seen with CGA for patients discharged home from the emergency department.\n**C. Fewer hospital readmissions.** Patients assigned to CGA were less likely to be readmitted, the one outcome that improved in the trial.\n**D. Less depression at 24 weeks.** Depression did not differ at 24 weeks between CGA and usual care in that trial.\n\nReference · Hazzard 8e, pp. 130–131.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -66380,34 +66380,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Functional decline.** There was no difference at 24 weeks."
+          "body": ". Less functional decline at 24 weeks.** Functional decline did not differ in that trial; reduced functional decline is the finding of preventive in-home assessment programs that include a clinical examination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acute-care visits.** Post-discharge acute care visits did not differ."
+          "body": ". Fewer acute-care visits.** Post-discharge acute-care visits did not differ in that trial; fewer emergency visits were seen with CGA for patients discharged home from the emergency department."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hospital readmission.** This was the outcome that improved."
+          "body": ". Fewer hospital readmissions.** Patients assigned to CGA were less likely to be readmitted, the one outcome that improved in the trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Depression.** There was no difference at 24 weeks."
+          "body": ". Less depression at 24 weeks.** Depression did not differ at 24 weeks between CGA and usual care in that trial."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Studies of comprehensive geriatric assessment (CGA) after hospital discharge have found inconsistent benefits.\n\n**In one randomized posthospitalization trial, patients who received CGA were less likely to be readmitted to the hospital than those receiving usual care.**\n"
+        "text": "Comprehensive geriatric assessment (CGA) after hospital discharge has given inconsistent results. **In one randomized post-hospitalization trial, CGA reduced readmissions but did not reduce functional decline, post-discharge acute-care visits or depression at 24 weeks.** A systematic review found CGA components in care-transition interventions that reduced rehospitalizations and emergency visits, and CGA for patients sent home from the emergency department reduced emergency visits and hospital admissions.\n\nThe stem asks which outcome improved in that single trial: readmissions improved, while the other three outcomes did not differ from usual care.\n"
       },
       {
         "options": [
@@ -66430,7 +66430,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 130."
+        "text": "\nReference · Hazzard 8e, pp. 130–131."
       }
     ]
   },
@@ -66541,7 +66541,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Whenever possible, the patient and appropriate family members should be included in developing the treatment plan, so that care plans are created with patients as active partners.\n\n**Motivational interviewing is used to ask patients to identify their priorities and willingness to make changes.**\n\n**A. Secure agreement with team goals.** Using it to win agreement with goals already chosen does not make her an active partner.\n**B. Identify her priorities and willingness to change.** This is how the book describes motivational interviewing in the treatment plan.\n**C. Disease-based goals first.** In people with multimorbidity, goals are overarching and span multiple diseases, so a disease list does not set them.\n**D. Son's preferences decide.** Family members should be included, but the patient's own priorities shape the plan.\n\nReference · Hazzard 8e, pp. 127, 130.",
+    "explanation": "In developing the plan of comprehensive geriatric assessment, the patient and appropriate family members are included whenever possible. **Motivational interviewing asks patients to identify their priorities and their willingness to make changes, so that care plans are built with them as active partners.** In frail or multimorbid people, goals are overarching, span several diseases and are often nonmedical, such as time with family.\n\nShe has dementia and her son is her principal caregiver, but she is still asked, as far as she can say, what matters to her and what she is ready to change, with her son included in the discussion.\n\n**A. Secure agreement with team goals.** Using the technique to win agreement with goals already chosen reverses its purpose and leaves her a passive recipient rather than a partner.\n**B. Identify her priorities and willingness to change.** This is the patient-centered use of motivational interviewing, and her priorities then shape the plan.\n**C. Disease-based goals first.** A diagnosis list misses the overarching, often nonmedical goals of multimorbidity; disease targets belong inside a plan shaped by her priorities.\n**D. Son's preferences decide.** Family should be included, but her priorities shape the plan and success is goal attainment, not adherence; a health care proxy would speak for her only if she could not decide for herself.\n\nReference · Hazzard 8e, pp. 126–127, 130.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -66562,34 +66562,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Secure agreement with team goals.** Using it to win agreement with goals already chosen does not make her an active partner."
+          "body": ". Secure agreement with team goals.** Using the technique to win agreement with goals already chosen reverses its purpose and leaves her a passive recipient rather than a partner."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Identify her priorities and willingness to change.** This is how the book describes motivational interviewing in the treatment plan."
+          "body": ". Identify her priorities and willingness to change.** This is the patient-centered use of motivational interviewing, and her priorities then shape the plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Disease-based goals first.** In people with multimorbidity, goals are overarching and span multiple diseases, so a disease list does not set them."
+          "body": ". Disease-based goals first.** A diagnosis list misses the overarching, often nonmedical goals of multimorbidity; disease targets belong inside a plan shaped by her priorities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Son's preferences decide.** Family members should be included, but the patient's own priorities shape the plan."
+          "body": ". Son's preferences decide.** Family should be included, but her priorities shape the plan and success is goal attainment, not adherence; a health care proxy would speak for her only if she could not decide for herself."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Whenever possible, the patient and appropriate family members should be included in developing the treatment plan, so that care plans are created with patients as active partners.\n\n**Motivational interviewing is used to ask patients to identify their priorities and willingness to make changes.**\n"
+        "text": "In developing the plan of comprehensive geriatric assessment, the patient and appropriate family members are included whenever possible. **Motivational interviewing asks patients to identify their priorities and their willingness to make changes, so that care plans are built with them as active partners.** In frail or multimorbid people, goals are overarching, span several diseases and are often nonmedical, such as time with family.\n\nShe has dementia and her son is her principal caregiver, but she is still asked, as far as she can say, what matters to her and what she is ready to change, with her son included in the discussion.\n"
       },
       {
         "options": [
@@ -66612,7 +66612,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 127, 130."
+        "text": "\nReference · Hazzard 8e, pp. 126–127, 130."
       }
     ]
   },
@@ -66632,7 +66632,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Comprehensive geriatric assessment (CGA) has six elements: data gathering, team discussion, development, implementation, monitoring and revision of the treatment plan. The team discussion begins with short discipline-specific presentations followed by interactive discussion.\n\n**In the team discussion, the team identifies problems that need action and might be responsive to treatment.**\n\n**A. Assign responsibility.** Deciding who will initiate and complete each recommendation belongs to developing the treatment plan.\n**B. Identify actionable problems.** This is the task of the team discussion.\n**C. Review progress.** Following progress belongs to monitoring.\n**D. Revise recommendations.** Revision follows monitoring when progress is below expectations.\n\nReference · Hazzard 8e, pp. 129–130.",
+    "explanation": "The care process of comprehensive geriatric assessment (CGA) has six elements: data gathering, discussion among the team, development of a treatment plan, implementation, monitoring and revision. **In the team discussion, short discipline-specific presentations are followed by interactive discussion, and the team identifies problems that need action and might respond to treatment.** Assigning who carries out each recommendation belongs to plan development; following progress and changing the plan belong to monitoring and revision.\n\nPhysicians, nurses, pharmacists, social workers and therapists presenting their findings is the team conference, and its task is to decide which problems are actionable.\n\n**A. Assign responsibility.** Deciding who will start and complete each recommendation belongs to developing the treatment plan, the step after the discussion.\n**B. Identify actionable problems.** The team discussion ends by naming the problems that need action and might respond to treatment.\n**C. Review progress.** Deciding whether progress needs another team review belongs to monitoring, after the plan has been implemented.\n**D. Revise recommendations.** Changing recommendations when progress falls below expectations is the revision step that follows monitoring.\n\nReference · Hazzard 8e, pp. 129–130.",
     "ref": "Hazzard 8e (marked) · pp. 129–130, Discussion among team",
     "images": [],
     "topic": 2,
@@ -66655,34 +66655,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assign responsibility.** Deciding who will initiate and complete each recommendation belongs to developing the treatment plan."
+          "body": ". Assign responsibility.** Deciding who will start and complete each recommendation belongs to developing the treatment plan, the step after the discussion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Identify actionable problems.** This is the task of the team discussion."
+          "body": ". Identify actionable problems.** The team discussion ends by naming the problems that need action and might respond to treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Review progress.** Following progress belongs to monitoring."
+          "body": ". Review progress.** Deciding whether progress needs another team review belongs to monitoring, after the plan has been implemented."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Revise recommendations.** Revision follows monitoring when progress is below expectations."
+          "body": ". Revise recommendations.** Changing recommendations when progress falls below expectations is the revision step that follows monitoring."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Comprehensive geriatric assessment (CGA) has six elements: data gathering, team discussion, development, implementation, monitoring and revision of the treatment plan. The team discussion begins with short discipline-specific presentations followed by interactive discussion.\n\n**In the team discussion, the team identifies problems that need action and might be responsive to treatment.**\n"
+        "text": "The care process of comprehensive geriatric assessment (CGA) has six elements: data gathering, discussion among the team, development of a treatment plan, implementation, monitoring and revision. **In the team discussion, short discipline-specific presentations are followed by interactive discussion, and the team identifies problems that need action and might respond to treatment.** Assigning who carries out each recommendation belongs to plan development; following progress and changing the plan belong to monitoring and revision.\n\nPhysicians, nurses, pharmacists, social workers and therapists presenting their findings is the team conference, and its task is to decide which problems are actionable.\n"
       },
       {
         "options": [
@@ -66725,7 +66725,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Monitoring verifies whether CGA recommendations were carried out and whether the patient is progressing toward the agreed goals. **Ongoing transfer difficulty is a signal to check which changes took place and revise the plan or goals based on the patient's progress.**\n\n**A. Repeat baseline assessment.** Re-recording every baseline domain does not determine whether recommended interventions occurred or why transfers remain impaired.\n**B. Document clinician receipt.** Confirming that a referring physician received the recommendations does not verify adherence or clinical response.\n**C. Check changes and revise goals.** Monitoring ensures recommendations are implemented, follows progress toward established goals, and prompts reevaluation and plan revision when progress lags expectations.\n**D. Obtain final diagnosis first.** Waiting for a single definitive diagnosis delays checking implementation barriers and adjusting functional goals with the patient and family.\n\nReference · Hazzard 8e, p. 130, Monitoring and Revising the Treatment Plan.",
+    "explanation": "**Monitoring, by the comprehensive geriatric assessment team or the primary care physician, ensures that recommendations are implemented and follows progress toward the agreed goals; when progress lags, the team reevaluates and revises the plan or goals.** How often and how long patients are monitored sets its resource cost, and some teams take over primary care for several months.\n\nShe still has trouble transferring from bed after medication changes, physiotherapy and home modifications were recommended: monitoring asks which of these actually happened and how she is progressing, and that drives the revision.\n\n**A. Repeat baseline assessment.** Re-recording every domain documents her status but does not check whether the recommendations were carried out or why transfers remain hard.\n**B. Document clinician receipt.** Sending recommendations to the referring clinician is one way to implement them (advice by note); it does not show they were carried out or worked.\n**C. Check changes and revise goals.** Monitoring verifies implementation and progress, and slow progress leads to reevaluation and revision of the plan or goals with the patient.\n**D. Obtain final diagnosis first.** Waiting for a single diagnosis delays action; the plan targets problems that need action and might respond to treatment, whether or not one diagnosis explains them.\n\nReference · Hazzard 8e, p. 130.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -66746,34 +66746,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat baseline assessment.** Re-recording every baseline domain does not determine whether recommended interventions occurred or why transfers remain impaired."
+          "body": ". Repeat baseline assessment.** Re-recording every domain documents her status but does not check whether the recommendations were carried out or why transfers remain hard."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Document clinician receipt.** Confirming that a referring physician received the recommendations does not verify adherence or clinical response."
+          "body": ". Document clinician receipt.** Sending recommendations to the referring clinician is one way to implement them (advice by note); it does not show they were carried out or worked."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Check changes and revise goals.** Monitoring ensures recommendations are implemented, follows progress toward established goals, and prompts reevaluation and plan revision when progress lags expectations."
+          "body": ". Check changes and revise goals.** Monitoring verifies implementation and progress, and slow progress leads to reevaluation and revision of the plan or goals with the patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obtain final diagnosis first.** Waiting for a single definitive diagnosis delays checking implementation barriers and adjusting functional goals with the patient and family."
+          "body": ". Obtain final diagnosis first.** Waiting for a single diagnosis delays action; the plan targets problems that need action and might respond to treatment, whether or not one diagnosis explains them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Monitoring verifies whether CGA recommendations were carried out and whether the patient is progressing toward the agreed goals. **Ongoing transfer difficulty is a signal to check which changes took place and revise the plan or goals based on the patient's progress.**\n"
+        "text": "**Monitoring, by the comprehensive geriatric assessment team or the primary care physician, ensures that recommendations are implemented and follows progress toward the agreed goals; when progress lags, the team reevaluates and revises the plan or goals.** How often and how long patients are monitored sets its resource cost, and some teams take over primary care for several months.\n\nShe still has trouble transferring from bed after medication changes, physiotherapy and home modifications were recommended: monitoring asks which of these actually happened and how she is progressing, and that drives the revision.\n"
       },
       {
         "options": [
@@ -66796,7 +66796,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 130, Monitoring and Revising the Treatment Plan."
+        "text": "\nReference · Hazzard 8e, p. 130."
       }
     ]
   },
@@ -72517,7 +72517,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Basic activities of daily living (BADLs) are fundamental personal self-care tasks, whereas instrumental activities of daily living (IADLs) maintain an independent household. **Assistance with bathing in the bathtub represents a basic activity of daily living.**\n\n**A. Shopping for groceries.** Obtaining groceries is an instrumental activity required for independent household living.\n**B. Bathing in the bathtub.** Bathing is one of the seven personal self-care BADLs (alongside dressing, toileting, continence, grooming, feeding, and transferring).\n**C. Taking her medications.** Managing and taking prescribed medications is classified as an IADL.\n**D. Handling her finances.** Paying bills and managing money are classified as IADLs.\n\nReference · Hazzard 8e, p. 123, Assessment of Function.",
+    "explanation": "Basic activities of daily living (BADLs) are personal self-care: bathing, dressing, toileting, continence, grooming, feeding and transferring. Instrumental activities of daily living (IADLs) maintain an independent household: shopping, transportation, telephone, meal preparation, housework, home repair, laundry, taking medications and handling finances. **Bathing is a BADL; shopping, taking medications and handling finances are IADLs.** Help with bathing is also where the Clinical Frailty Scale moves from mild frailty (level 5, help with higher-order IADLs) to moderate frailty (level 6).\n\nOf the four tasks her daughter now helps with, only bathing is personal self-care.\n\n**A. Shopping for groceries.** Shopping is an IADL needed for independent household living; it would fit a question about household tasks.\n**B. Bathing in the bathtub.** Bathing is one of the seven BADLs, so her need for help with it is a basic-level dependence.\n**C. Taking her medications.** Managing and taking medications is an IADL, a household-management task rather than personal self-care.\n**D. Handling her finances.** Paying bills and managing money are IADLs; needing help with finances marks mild frailty (level 5), before help with bathing.\n\nReference · Hazzard 8e, pp. 123–124, Figure 8-2. Harrison 22e, p. 3879, Table 489-3.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -72538,34 +72538,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Shopping for groceries.** Obtaining groceries is an instrumental activity required for independent household living."
+          "body": ". Shopping for groceries.** Shopping is an IADL needed for independent household living; it would fit a question about household tasks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bathing in the bathtub.** Bathing is one of the seven personal self-care BADLs (alongside dressing, toileting, continence, grooming, feeding, and transferring)."
+          "body": ". Bathing in the bathtub.** Bathing is one of the seven BADLs, so her need for help with it is a basic-level dependence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Taking her medications.** Managing and taking prescribed medications is classified as an IADL."
+          "body": ". Taking her medications.** Managing and taking medications is an IADL, a household-management task rather than personal self-care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Handling her finances.** Paying bills and managing money are classified as IADLs."
+          "body": ". Handling her finances.** Paying bills and managing money are IADLs; needing help with finances marks mild frailty (level 5), before help with bathing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Basic activities of daily living (BADLs) are fundamental personal self-care tasks, whereas instrumental activities of daily living (IADLs) maintain an independent household. **Assistance with bathing in the bathtub represents a basic activity of daily living.**\n"
+        "text": "Basic activities of daily living (BADLs) are personal self-care: bathing, dressing, toileting, continence, grooming, feeding and transferring. Instrumental activities of daily living (IADLs) maintain an independent household: shopping, transportation, telephone, meal preparation, housework, home repair, laundry, taking medications and handling finances. **Bathing is a BADL; shopping, taking medications and handling finances are IADLs.** Help with bathing is also where the Clinical Frailty Scale moves from mild frailty (level 5, help with higher-order IADLs) to moderate frailty (level 6).\n\nOf the four tasks her daughter now helps with, only bathing is personal self-care.\n"
       },
       {
         "options": [
@@ -72588,7 +72588,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 123, Assessment of Function."
+        "text": "\nReference · Hazzard 8e, pp. 123–124, Figure 8-2. Harrison 22e, p. 3879, Table 489-3."
       }
     ],
     "content_changed": true
@@ -73891,7 +73891,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Cognitive impairment and renal impairment increase vulnerability to adverse drug events, and treating a drug side effect with another medication creates a prescribing cascade. **Each new symptom should prompt a medication review and a trial discontinuation of the suspected agent—here, recently added oxybutynin.**\n\n**A. Trial discontinuation of oxybutynin.** Confusion began shortly after starting oxybutynin; withdrawing the suspected drug and reassessing cognition follows Hazzard's approach to avoiding prescribing cascades.\n**B. Add an antipsychotic medication.** Initiating new pharmacotherapy to treat a suspected medication side effect creates a prescribing cascade and adds further adverse-event risk.\n**C. Increase donepezil dose.** Escalating dementia therapy to counter an anticholinergic side effect also creates a prescribing cascade rather than removing the offending agent.\n**D. Continue regimen and repeat urinalysis.** Leaving a likely offending drug in place delays addressing a reversible cause of acute cognitive worsening.\n\nReference · Hazzard 8e, p. 121, Polypharmacy.",
+    "explanation": "Cognitive impairment, frailty and renal impairment raise the risk of adverse drug events, and a prescribing cascade starts when another drug is given to treat a side effect of a prescription. **Each new symptom should prompt a medication review and a trial of stopping the suspected drug.** Anticholinergic drugs are to be avoided in dementia or cognitive impairment because of their central nervous system effects, and among bladder antimuscarinics oxybutynin has the best evidence for adverse cognitive effects.\n\nEvening confusion began within weeks of starting oxybutynin in a man with Alzheimer disease and reduced kidney function, with an unchanged examination and a negative urinalysis: stop the oxybutynin and reassess his cognition.\n\n**A. Trial discontinuation of oxybutynin.** The newest drug is a strongly anticholinergic agent started just before the confusion; stopping it and reassessing tests the cause directly.\n**B. Add an antipsychotic medication.** Treating a drug side effect with another drug is a prescribing cascade, and antipsychotics are themselves among the drugs to avoid in dementia because of adverse central nervous system effects.\n**C. Increase donepezil dose.** Raising the cholinesterase inhibitor to counter an anticholinergic effect is another cascade and leaves the cause in place.\n**D. Continue regimen and repeat urinalysis.** The urinalysis is already negative; continuing a likely offending drug delays removal of a reversible cause of worsening confusion.\n\nReference · Hazzard 8e, p. 121. AGS Beers Criteria, 2023, Tables 3 and 7.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 8,
@@ -73912,34 +73912,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Trial discontinuation of oxybutynin.** Confusion began shortly after starting oxybutynin; withdrawing the suspected drug and reassessing cognition follows Hazzard's approach to avoiding prescribing cascades."
+          "body": ". Trial discontinuation of oxybutynin.** The newest drug is a strongly anticholinergic agent started just before the confusion; stopping it and reassessing tests the cause directly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add an antipsychotic medication.** Initiating new pharmacotherapy to treat a suspected medication side effect creates a prescribing cascade and adds further adverse-event risk."
+          "body": ". Add an antipsychotic medication.** Treating a drug side effect with another drug is a prescribing cascade, and antipsychotics are themselves among the drugs to avoid in dementia because of adverse central nervous system effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increase donepezil dose.** Escalating dementia therapy to counter an anticholinergic side effect also creates a prescribing cascade rather than removing the offending agent."
+          "body": ". Increase donepezil dose.** Raising the cholinesterase inhibitor to counter an anticholinergic effect is another cascade and leaves the cause in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue regimen and repeat urinalysis.** Leaving a likely offending drug in place delays addressing a reversible cause of acute cognitive worsening."
+          "body": ". Continue regimen and repeat urinalysis.** The urinalysis is already negative; continuing a likely offending drug delays removal of a reversible cause of worsening confusion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Cognitive impairment and renal impairment increase vulnerability to adverse drug events, and treating a drug side effect with another medication creates a prescribing cascade. **Each new symptom should prompt a medication review and a trial discontinuation of the suspected agent—here, recently added oxybutynin.**\n"
+        "text": "Cognitive impairment, frailty and renal impairment raise the risk of adverse drug events, and a prescribing cascade starts when another drug is given to treat a side effect of a prescription. **Each new symptom should prompt a medication review and a trial of stopping the suspected drug.** Anticholinergic drugs are to be avoided in dementia or cognitive impairment because of their central nervous system effects, and among bladder antimuscarinics oxybutynin has the best evidence for adverse cognitive effects.\n\nEvening confusion began within weeks of starting oxybutynin in a man with Alzheimer disease and reduced kidney function, with an unchanged examination and a negative urinalysis: stop the oxybutynin and reassess his cognition.\n"
       },
       {
         "options": [
@@ -73962,7 +73962,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 121, Polypharmacy."
+        "text": "\nReference · Hazzard 8e, p. 121. AGS Beers Criteria, 2023, Tables 3 and 7."
       }
     ],
     "content_changed": true
@@ -90528,7 +90528,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Complex multimorbidity with falls and emerging household dependence cannot be addressed by a single organ-specific review. **Interdisciplinary comprehensive geriatric assessment systematically evaluates physical health, functional status, psychological health, and socioenvironmental factors together.**\n\n**A. Glucose log and diabetes review.** Adjusting glycemic therapy addresses only one chronic disease and leaves falls, meal preparation, and social support unexamined.\n**B. Office spirometry and inhaler review.** Optimizing COPD management does not evaluate cognitive, functional, or home-support contributors to his decline.\n**C. Interdisciplinary comprehensive geriatric assessment.** CGA uses a health care team to evaluate all four dimensions—physical, functional, psychological, and socioenvironmental—and coordinate a care plan.\n**D. Glomerular filtration and renal dosing.** Renal dose adjustments help prevent toxicity but do not address meal preparation, recurrent falls, or adherence barriers.\n\nReference · Hazzard 8e, pp. 128–129, Comprehensive Geriatric Assessment.",
+    "explanation": "**Comprehensive geriatric assessment is a systematic evaluation of frail older persons by an interdisciplinary team across four dimensions: physical health, functional status, psychological health (cognitive and affective) and socioenvironmental factors.** Its core team is a physician, a nurse and a social worker, with therapists, pharmacists, nutritionists and others as needed, and it is aimed at patients who are neither too sick nor too well to benefit.\n\nRecurrent falls, trouble preparing meals and missed medications on top of severe chronic obstructive pulmonary disease (COPD), diabetes and chronic kidney disease cross every dimension of the assessment; no single-organ review covers them.\n\n**A. Glucose log review and adjustment of diabetes medications.** Adjusting glycemic therapy addresses one disease and leaves falls, meals and support unexamined; it fits as one item within the team's plan.\n**B. Office spirometry testing and review of inhaler technique.** Inhaler technique matters in COPD and may be part of his missed medications, but a lung review does not assess falls, meal preparation or support.\n**C. Interdisciplinary comprehensive geriatric assessment.** A team evaluates his physical, functional, psychological and socioenvironmental problems together and coordinates one plan.\n**D. Glomerular filtration review and renal medication dosing.** Renal dosing prevents toxicity and belongs in the medication review, but it does not address falls, meal preparation or adherence barriers.\n\nReference · Hazzard 8e, pp. 128–129.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -90549,34 +90549,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Glucose log and diabetes review.** Adjusting glycemic therapy addresses only one chronic disease and leaves falls, meal preparation, and social support unexamined."
+          "body": ". Glucose log review and adjustment of diabetes medications.** Adjusting glycemic therapy addresses one disease and leaves falls, meals and support unexamined; it fits as one item within the team's plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Office spirometry and inhaler review.** Optimizing COPD management does not evaluate cognitive, functional, or home-support contributors to his decline."
+          "body": ". Office spirometry testing and review of inhaler technique.** Inhaler technique matters in COPD and may be part of his missed medications, but a lung review does not assess falls, meal preparation or support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Interdisciplinary comprehensive geriatric assessment.** CGA uses a health care team to evaluate all four dimensions—physical, functional, psychological, and socioenvironmental—and coordinate a care plan."
+          "body": ". Interdisciplinary comprehensive geriatric assessment.** A team evaluates his physical, functional, psychological and socioenvironmental problems together and coordinates one plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glomerular filtration and renal dosing.** Renal dose adjustments help prevent toxicity but do not address meal preparation, recurrent falls, or adherence barriers."
+          "body": ". Glomerular filtration review and renal medication dosing.** Renal dosing prevents toxicity and belongs in the medication review, but it does not address falls, meal preparation or adherence barriers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Complex multimorbidity with falls and emerging household dependence cannot be addressed by a single organ-specific review. **Interdisciplinary comprehensive geriatric assessment systematically evaluates physical health, functional status, psychological health, and socioenvironmental factors together.**\n"
+        "text": "**Comprehensive geriatric assessment is a systematic evaluation of frail older persons by an interdisciplinary team across four dimensions: physical health, functional status, psychological health (cognitive and affective) and socioenvironmental factors.** Its core team is a physician, a nurse and a social worker, with therapists, pharmacists, nutritionists and others as needed, and it is aimed at patients who are neither too sick nor too well to benefit.\n\nRecurrent falls, trouble preparing meals and missed medications on top of severe chronic obstructive pulmonary disease (COPD), diabetes and chronic kidney disease cross every dimension of the assessment; no single-organ review covers them.\n"
       },
       {
         "options": [
@@ -90599,7 +90599,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 128–129, Comprehensive Geriatric Assessment."
+        "text": "\nReference · Hazzard 8e, pp. 128–129."
       }
     ],
     "content_changed": true
@@ -99528,7 +99528,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Unintentional weight loss in an older adult living alone may reflect impaired household function rather than metabolic disease alone. **Evaluating instrumental activities of daily living (IADLs) directly assesses the ability to shop for groceries and prepare meals independently.**\n\n**A. Basic self-care activities of daily living.** BADLs assess personal self-care tasks such as feeding, bathing, dressing, and toileting rather than grocery shopping or meal preparation.\n**B. Instrumental activities of daily living.** IADLs specifically cover household independence tasks including shopping for groceries and meal preparation.\n**C. Serum albumin and prealbumin levels.** Biochemical markers reflect baseline protein status or response to nutritional therapy and are influenced by acute illness, not household function.\n**D. Daily calorie count.** Measuring food consumed quantifies intake but does not identify whether executive dysfunction prevents shopping and cooking safely at home.\n\nReference · Hazzard 8e, pp. 120 and 123, Malnutrition and Assessment of Function.",
+    "explanation": "Weight loss of more than 4% in a year should trigger evaluation, and in an older person who lives alone its cause may be functional rather than metabolic. **Shopping for groceries and preparing meals are instrumental activities of daily living (IADLs), so an IADL evaluation is the one that examines them directly.** In hospital, serum albumin (half-life about 18 days) has been read as baseline status and prealbumin (about 2 days) as a guide to response, but both fall with inflammation and are poor markers of malnutrition.\n\nHe has lost 8 kg in four months, lives alone with mild cognitive impairment and executive dysfunction, and his son finds spoiled food and pizza boxes; the question asks which evaluation looks at his ability to shop and cook.\n\n**A. Evaluation of basic self-care activities of daily living.** Basic activities (feeding, bathing, dressing, toileting) are personal self-care; feeding is one, but buying and cooking food are not, so this fits the question of whether he can eat by himself.\n**B. Evaluation of instrumental activities of daily living.** Shopping for groceries and meal preparation are listed IADLs, the household tasks his home suggests he can no longer manage.\n**C. Measurement of serum albumin and prealbumin levels.** These fall with inflammation, trauma or surgery and are poor indicators of malnutrition; they do not measure household function.\n**D. Daily calorie count of his observed dietary intake.** Calorie counts, or nurses' reports of the share of each meal eaten, measure intake in hospital; they do not show whether he can shop and cook at home.\n\nReference · Hazzard 8e, pp. 120, 123. Harrison 22e, pp. 2617–2618, Table 345-2.\n\nKey note: p. 120 says albumin's long half-life (about 18 days) “may provide an idea of the patient's baseline nutritional status” and prealbumin (about 2 days) “may be a better means of monitoring response to nutritional treatment”; Harrison 22e (pp. 2617–2618) does not recommend either as a malnutrition indicator.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 9,
@@ -99549,34 +99549,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Basic self-care activities of daily living.** BADLs assess personal self-care tasks such as feeding, bathing, dressing, and toileting rather than grocery shopping or meal preparation."
+          "body": ". Evaluation of basic self-care activities of daily living.** Basic activities (feeding, bathing, dressing, toileting) are personal self-care; feeding is one, but buying and cooking food are not, so this fits the question of whether he can eat by himself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Instrumental activities of daily living.** IADLs specifically cover household independence tasks including shopping for groceries and meal preparation."
+          "body": ". Evaluation of instrumental activities of daily living.** Shopping for groceries and meal preparation are listed IADLs, the household tasks his home suggests he can no longer manage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serum albumin and prealbumin levels.** Biochemical markers reflect baseline protein status or response to nutritional therapy and are influenced by acute illness, not household function."
+          "body": ". Measurement of serum albumin and prealbumin levels.** These fall with inflammation, trauma or surgery and are poor indicators of malnutrition; they do not measure household function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Daily calorie count.** Measuring food consumed quantifies intake but does not identify whether executive dysfunction prevents shopping and cooking safely at home."
+          "body": ". Daily calorie count of his observed dietary intake.** Calorie counts, or nurses' reports of the share of each meal eaten, measure intake in hospital; they do not show whether he can shop and cook at home."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Unintentional weight loss in an older adult living alone may reflect impaired household function rather than metabolic disease alone. **Evaluating instrumental activities of daily living (IADLs) directly assesses the ability to shop for groceries and prepare meals independently.**\n"
+        "text": "Weight loss of more than 4% in a year should trigger evaluation, and in an older person who lives alone its cause may be functional rather than metabolic. **Shopping for groceries and preparing meals are instrumental activities of daily living (IADLs), so an IADL evaluation is the one that examines them directly.** In hospital, serum albumin (half-life about 18 days) has been read as baseline status and prealbumin (about 2 days) as a guide to response, but both fall with inflammation and are poor markers of malnutrition.\n\nHe has lost 8 kg in four months, lives alone with mild cognitive impairment and executive dysfunction, and his son finds spoiled food and pizza boxes; the question asks which evaluation looks at his ability to shop and cook.\n"
       },
       {
         "options": [
@@ -99599,7 +99599,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 120 and 123, Malnutrition and Assessment of Function."
+        "text": "\nReference · Hazzard 8e, pp. 120, 123. Harrison 22e, pp. 2617–2618, Table 345-2.\n\nKey note: p. 120 says albumin's long half-life (about 18 days) “may provide an idea of the patient's baseline nutritional status” and prealbumin (about 2 days) “may be a better means of monitoring response to nutritional treatment”; Harrison 22e (pp. 2617–2618) does not recommend either as a malnutrition indicator."
       }
     ],
     "content_changed": true
@@ -108998,7 +108998,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "The Clinical Frailty Scale (CFS) is a rapid way to assess frailty, with nine levels from very fit to terminally ill.\n\n**The CFS uses activity levels, dependence in activities of daily living (ADL) and instrumental activities of daily living (IADL), and life expectancy.**\n\n**A. Lung function and smoking.** These describe chronic obstructive pulmonary disease (COPD), not CFS criteria.\n**B. Activity, dependence and life expectancy.** These are the CFS criteria; the terminally ill category (level 9) applies to people with a life expectancy under 6 months who are not otherwise living with severe frailty.\n**C. Cardiac measurements.** Ejection fraction, congestion and diuretic dose are not CFS criteria.\n**D. Vascular risk factors.** Blood pressure, lipids and glycemic control are not CFS criteria.\n\nReference · Hazzard 8e, pp. 123–124, Figure 8-2.",
+    "explanation": "The Clinical Frailty Scale (CFS) is a rapid clinical judgment of frailty on nine levels, from very fit (1) to terminally ill (9). **It rests on activity level, dependence in basic and instrumental activities of daily living (ADL/IADL) and life expectancy.** It scores the usual state, about two weeks before any acute illness, so the history of daily function matters more than test results; level 9 is reserved for people with a life expectancy under 6 months who are not otherwise living with severe frailty.\n\nChronic obstructive pulmonary disease (COPD) and heart failure tempt an organ-based answer, but the CFS uses no organ measurements: it asks how active she is, what help she needs and how long she is likely to live.\n\n**A. Lung function and smoking.** Airflow obstruction and smoking history grade COPD; they would answer a question about COPD severity, not about the CFS.\n**B. Activity, dependence and life expectancy.** These are the scale's own criteria, from very fit through living with severe frailty to terminally ill.\n**C. Cardiac measurements.** Ejection fraction, congestion and the diuretic dose describe heart failure and its treatment; they would grade heart failure, not frailty.\n**D. Vascular risk factors.** Blood pressure, lipids and glycemic control are disease-management targets; a well-controlled condition places someone at level 3 only through its effect on activity, not through its numbers.\n\nReference · Hazzard 8e, pp. 123–124, Figure 8-2. Rockwood K, Theou O. Can Geriatr J 2020;23:210–215.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 3,
@@ -109022,34 +109022,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lung function and smoking.** These describe chronic obstructive pulmonary disease (COPD), not CFS criteria."
+          "body": ". Lung function and smoking.** Airflow obstruction and smoking history grade COPD; they would answer a question about COPD severity, not about the CFS."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Activity, dependence and life expectancy.** These are the CFS criteria; the terminally ill category (level 9) applies to people with a life expectancy under 6 months who are not otherwise living with severe frailty."
+          "body": ". Activity, dependence and life expectancy.** These are the scale's own criteria, from very fit through living with severe frailty to terminally ill."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Cardiac measurements.** Ejection fraction, congestion and diuretic dose are not CFS criteria."
+          "body": ". Cardiac measurements.** Ejection fraction, congestion and the diuretic dose describe heart failure and its treatment; they would grade heart failure, not frailty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Vascular risk factors.** Blood pressure, lipids and glycemic control are not CFS criteria."
+          "body": ". Vascular risk factors.** Blood pressure, lipids and glycemic control are disease-management targets; a well-controlled condition places someone at level 3 only through its effect on activity, not through its numbers."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The Clinical Frailty Scale (CFS) is a rapid way to assess frailty, with nine levels from very fit to terminally ill.\n\n**The CFS uses activity levels, dependence in activities of daily living (ADL) and instrumental activities of daily living (IADL), and life expectancy.**\n"
+        "text": "The Clinical Frailty Scale (CFS) is a rapid clinical judgment of frailty on nine levels, from very fit (1) to terminally ill (9). **It rests on activity level, dependence in basic and instrumental activities of daily living (ADL/IADL) and life expectancy.** It scores the usual state, about two weeks before any acute illness, so the history of daily function matters more than test results; level 9 is reserved for people with a life expectancy under 6 months who are not otherwise living with severe frailty.\n\nChronic obstructive pulmonary disease (COPD) and heart failure tempt an organ-based answer, but the CFS uses no organ measurements: it asks how active she is, what help she needs and how long she is likely to live.\n"
       },
       {
         "options": [
@@ -109072,7 +109072,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 123–124, Figure 8-2."
+        "text": "\nReference · Hazzard 8e, pp. 123–124, Figure 8-2. Rockwood K, Theou O. Can Geriatr J 2020;23:210–215."
       }
     ]
   },
@@ -121640,7 +121640,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Basic activities of daily living (BADLs) are self-care tasks. Instrumental activities of daily living (IADLs) are those needed to maintain an independent household.\n\n**Managing medications, paying bills and preparing meals are IADLs.**\n\n**A. Medications, bills and meals.** Taking medications, handling finances and meal preparation are all listed as IADLs.\n**B. Bathing, dressing and feeding.** These are BADLs.\n**C. Transferring, toileting and grooming.** These are BADLs.\n**D. Continence, bathing and transferring.** These are BADLs.\n\nReference · Hazzard 8e, p. 123.",
+    "explanation": "Basic activities of daily living (BADLs) are personal self-care: bathing, dressing, toileting, continence, grooming, feeding and transferring. **Managing medications, handling finances and preparing meals are instrumental activities of daily living (IADLs), the tasks of keeping an independent household.** The other IADLs are shopping for groceries, driving or using public transportation, using the telephone, housework, home repair and laundry.\n\nAfter hip-fracture rehabilitation she is independent in feeding and dressing, which are basic self-care; the team now wants to know whether she can run a household, which is the instrumental level.\n\n**A. Managing medications, paying bills and preparing meals.** All three are IADLs: taking medications, handling finances and meal preparation are household-management tasks.\n**B. Bathing, putting on clothes and feeding herself.** All three are BADLs, personal self-care; this set would fit a question about basic self-care, where she is already independent in two.\n**C. Transferring from bed, using the toilet and grooming.** Transferring, toileting and grooming are basic self-care and mobility tasks, BADLs, not household tasks.\n**D. Maintaining continence, bathing and transferring to a chair.** Continence, bathing and transferring are also BADLs; continence is a body function of self-care, not a household task.\n\nReference · Hazzard 8e, p. 123. Harrison 22e, p. 3879, Table 489-3.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -121661,34 +121661,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Medications, bills and meals.** Taking medications, handling finances and meal preparation are all listed as IADLs."
+          "body": ". Managing medications, paying bills and preparing meals.** All three are IADLs: taking medications, handling finances and meal preparation are household-management tasks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bathing, dressing and feeding.** These are BADLs."
+          "body": ". Bathing, putting on clothes and feeding herself.** All three are BADLs, personal self-care; this set would fit a question about basic self-care, where she is already independent in two."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transferring, toileting and grooming.** These are BADLs."
+          "body": ". Transferring from bed, using the toilet and grooming.** Transferring, toileting and grooming are basic self-care and mobility tasks, BADLs, not household tasks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continence, bathing and transferring.** These are BADLs."
+          "body": ". Maintaining continence, bathing and transferring to a chair.** Continence, bathing and transferring are also BADLs; continence is a body function of self-care, not a household task."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Basic activities of daily living (BADLs) are self-care tasks. Instrumental activities of daily living (IADLs) are those needed to maintain an independent household.\n\n**Managing medications, paying bills and preparing meals are IADLs.**\n"
+        "text": "Basic activities of daily living (BADLs) are personal self-care: bathing, dressing, toileting, continence, grooming, feeding and transferring. **Managing medications, handling finances and preparing meals are instrumental activities of daily living (IADLs), the tasks of keeping an independent household.** The other IADLs are shopping for groceries, driving or using public transportation, using the telephone, housework, home repair and laundry.\n\nAfter hip-fracture rehabilitation she is independent in feeding and dressing, which are basic self-care; the team now wants to know whether she can run a household, which is the instrumental level.\n"
       },
       {
         "options": [
@@ -121711,7 +121711,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 123."
+        "text": "\nReference · Hazzard 8e, p. 123. Harrison 22e, p. 3879, Table 489-3."
       }
     ]
   },
@@ -123478,7 +123478,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "The Clinical Frailty Scale (CFS) is an effective and rapid way to assess frailty in older adults.\n\n**The CFS describes nine levels of functionality, from very fit (level 1) to terminally ill (level 9), using activity levels, dependence in daily activities and life expectancy.**\n\n**A. Nine-level functional scale.** This matches the book's description.\n**B. Five-level laboratory scale.** The CFS does not use laboratory or inflammatory measurements.\n**C. Thirty-point cognitive scale.** The CFS is a frailty scale, not a cognitive screen.\n**D. Three-level nutritional scale.** The CFS is not a nutritional scale and has nine levels.\n\nReference · Hazzard 8e, pp. 123–124, Figure 8-2.",
+    "explanation": "The Clinical Frailty Scale (CFS) is an effective and rapid way to assess frailty in older adults. **It describes nine levels of functionality, from very fit (level 1) to terminally ill (level 9), using activity level, ADL/IADL dependence and life expectancy.** In the current version (2.0, 2020), levels 4 to 8 are named living with very mild, mild, moderate, severe and very severe frailty; the original 2005 scale had seven categories.\n\nA preoperative team choosing the CFS needs a quick global frailty grade; the description that fits is a nine-level functional scale built on activity and dependence.\n\n**A. Nine-level functional scale.** Nine levels from very fit to terminally ill, graded by activity, dependence and life expectancy, describe the CFS.\n**B. Five-level laboratory scale.** The CFS uses no laboratory or inflammatory measurements; it is a clinical judgment drawn from history and observation.\n**C. Thirty-point cognitive scale.** This describes a cognitive screen such as the Mini-Mental State Examination or the Montreal Cognitive Assessment; the CFS grades frailty, although in dementia its level generally follows dementia severity.\n**D. Three-level nutritional scale.** The CFS is not a nutritional tool and has nine levels; weight loss is a criterion of the physical frailty phenotype, not of the CFS.\n\nReference · Hazzard 8e, pp. 123–125, Figure 8-2, Table 8-5; pp. 621, 623, Table 42-3.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 3,
@@ -123499,34 +123499,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nine-level functional scale.** This matches the book's description."
+          "body": ". Nine-level functional scale.** Nine levels from very fit to terminally ill, graded by activity, dependence and life expectancy, describe the CFS."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Five-level laboratory scale.** The CFS does not use laboratory or inflammatory measurements."
+          "body": ". Five-level laboratory scale.** The CFS uses no laboratory or inflammatory measurements; it is a clinical judgment drawn from history and observation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Thirty-point cognitive scale.** The CFS is a frailty scale, not a cognitive screen."
+          "body": ". Thirty-point cognitive scale.** This describes a cognitive screen such as the Mini-Mental State Examination or the Montreal Cognitive Assessment; the CFS grades frailty, although in dementia its level generally follows dementia severity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Three-level nutritional scale.** The CFS is not a nutritional scale and has nine levels."
+          "body": ". Three-level nutritional scale.** The CFS is not a nutritional tool and has nine levels; weight loss is a criterion of the physical frailty phenotype, not of the CFS."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The Clinical Frailty Scale (CFS) is an effective and rapid way to assess frailty in older adults.\n\n**The CFS describes nine levels of functionality, from very fit (level 1) to terminally ill (level 9), using activity levels, dependence in daily activities and life expectancy.**\n"
+        "text": "The Clinical Frailty Scale (CFS) is an effective and rapid way to assess frailty in older adults. **It describes nine levels of functionality, from very fit (level 1) to terminally ill (level 9), using activity level, ADL/IADL dependence and life expectancy.** In the current version (2.0, 2020), levels 4 to 8 are named living with very mild, mild, moderate, severe and very severe frailty; the original 2005 scale had seven categories.\n\nA preoperative team choosing the CFS needs a quick global frailty grade; the description that fits is a nine-level functional scale built on activity and dependence.\n"
       },
       {
         "options": [
@@ -123549,7 +123549,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 123–124, Figure 8-2."
+        "text": "\nReference · Hazzard 8e, pp. 123–125, Figure 8-2, Table 8-5; pp. 621, 623, Table 42-3."
       }
     ]
   },
@@ -134333,7 +134333,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Function is assessed at three levels: basic activities of daily living (BADLs), instrumental activities of daily living (IADLs) and advanced activities of daily living (AADLs).\n\n**Bathing and dressing are BADLs, and a change in functional status should prompt further diagnostic evaluation and intervention.**\n\n**A. IADL decline.** Shopping and household management are IADLs; bathing and dressing are not.\n**B. BADL decline needing evaluation.** This names the level correctly and the response the book recommends.\n**C. AADL decline.** AADLs are societal, community and family roles and recreational or occupational tasks.\n**D. Wait for a diagnosis.** The functional change itself should prompt the diagnostic evaluation.\n\nReference · Hazzard 8e, p. 123.",
+    "explanation": "Function is assessed at three levels: basic activities of daily living (BADLs: bathing, dressing, toileting, continence, grooming, feeding, transferring), instrumental activities (IADLs: shopping, transportation, telephone, meals, housework, home repair, laundry, medications, finances) and advanced activities (AADLs: societal, family, recreational and occupational roles). **A change in functional status should itself prompt diagnostic evaluation and intervention.** Self-perceived difficulty with a task is an early sign of impending disability.\n\nNew need for help with bathing and dressing is a decline at the basic level, and it calls for evaluation now rather than after a diagnosis appears.\n\n**A. IADL decline.** Shopping and household management are IADLs; bathing and dressing are not. This would fit a person who still cares for herself but can no longer run the household.\n**B. BADL decline needing evaluation.** Bathing and dressing are BADLs, and the change itself prompts diagnostic evaluation and intervention.\n**C. AADL decline.** Advanced activities are community, family, recreational and occupational roles; losing them can precede disability in healthier people, but bathing and dressing are basic self-care.\n**D. Wait for a diagnosis.** This reverses the sequence: the functional change prompts the diagnostic evaluation rather than following it.\n\nReference · Hazzard 8e, p. 123.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -134354,34 +134354,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". IADL decline.** Shopping and household management are IADLs; bathing and dressing are not."
+          "body": ". IADL decline.** Shopping and household management are IADLs; bathing and dressing are not. This would fit a person who still cares for herself but can no longer run the household."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". BADL decline needing evaluation.** This names the level correctly and the response the book recommends."
+          "body": ". BADL decline needing evaluation.** Bathing and dressing are BADLs, and the change itself prompts diagnostic evaluation and intervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". AADL decline.** AADLs are societal, community and family roles and recreational or occupational tasks."
+          "body": ". AADL decline.** Advanced activities are community, family, recreational and occupational roles; losing them can precede disability in healthier people, but bathing and dressing are basic self-care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Wait for a diagnosis.** The functional change itself should prompt the diagnostic evaluation."
+          "body": ". Wait for a diagnosis.** This reverses the sequence: the functional change prompts the diagnostic evaluation rather than following it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Function is assessed at three levels: basic activities of daily living (BADLs), instrumental activities of daily living (IADLs) and advanced activities of daily living (AADLs).\n\n**Bathing and dressing are BADLs, and a change in functional status should prompt further diagnostic evaluation and intervention.**\n"
+        "text": "Function is assessed at three levels: basic activities of daily living (BADLs: bathing, dressing, toileting, continence, grooming, feeding, transferring), instrumental activities (IADLs: shopping, transportation, telephone, meals, housework, home repair, laundry, medications, finances) and advanced activities (AADLs: societal, family, recreational and occupational roles). **A change in functional status should itself prompt diagnostic evaluation and intervention.** Self-perceived difficulty with a task is an early sign of impending disability.\n\nNew need for help with bathing and dressing is a decline at the basic level, and it calls for evaluation now rather than after a diagnosis appears.\n"
       },
       {
         "options": [
@@ -141124,7 +141124,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Weight loss, falls, and new need for medication supervision reflect interacting medical, cognitive, functional, and social factors. **Comprehensive geriatric assessment examines physical health, functional status, psychological health, and socioenvironmental support together.**\n\n**A. Heart failure severity and diuretics.** Addressing cardiac volume status alone overlooks her cognitive, nutritional, and home-support needs.\n**B. Caloric intake and oral supplements.** Weight loss exceeding 4% warrants evaluation, but nutrition supplementation alone leaves medical, cognitive, and functional causes unaddressed.\n**C. Medical illness, function, cognition, and support.** Integrating physical health, daily function, cognition, and caregiver/home environment matches the four core dimensions of CGA.\n**D. Dementia stage and cognitive drugs.** Focusing solely on dementia staging misses interacting heart failure, medication, nutritional, and safety issues.\n\nReference · Hazzard 8e, pp. 117–118, 120, and 128.",
+    "explanation": "**Comprehensive geriatric assessment covers four dimensions together: physical health, functional status, psychological health (cognitive and affective) and socioenvironmental factors.** An interdisciplinary team (core physician, nurse and social worker) assesses frail older people who can benefit and turns the findings into a prioritized plan that is implemented and monitored. Weight loss of more than 4% in a year is itself a trigger for evaluation.\n\nShe has heart failure, mild dementia and osteoarthritis, has lost about 10% of her weight in six months, fell, moved to her daughter's home and now needs medication reminders: medical, cognitive, functional and social problems interact, and only a strategy that examines all of them reflects the scope of the assessment.\n\n**A. Heart failure severity and diuretics.** Volume status is one medical item and may add to her fatigue, but cognition, nutrition, falls and home support are left out; it fits within the medical dimension of the plan.\n**B. Caloric intake and oral supplements.** Weight loss of this size (58 to 52 kg) needs evaluation, but supplements alone skip its medical, cognitive, functional and social causes; a nutrition plan is one part of the whole.\n**C. Medical illness, function, cognition and home support.** These are the four dimensions examined together, which is the scope of the assessment.\n**D. Dementia stage and cognitive drugs.** Cognition is one dimension; staging dementia alone misses heart failure, weight loss, falls and home support.\n\nReference · Hazzard 8e, pp. 117–118, 120, 128–129.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 2,
@@ -141145,34 +141145,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Heart failure severity and diuretics.** Addressing cardiac volume status alone overlooks her cognitive, nutritional, and home-support needs."
+          "body": ". Heart failure severity and diuretics.** Volume status is one medical item and may add to her fatigue, but cognition, nutrition, falls and home support are left out; it fits within the medical dimension of the plan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Caloric intake and oral supplements.** Weight loss exceeding 4% warrants evaluation, but nutrition supplementation alone leaves medical, cognitive, and functional causes unaddressed."
+          "body": ". Caloric intake and oral supplements.** Weight loss of this size (58 to 52 kg) needs evaluation, but supplements alone skip its medical, cognitive, functional and social causes; a nutrition plan is one part of the whole."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Medical illness, function, cognition, and support.** Integrating physical health, daily function, cognition, and caregiver/home environment matches the four core dimensions of CGA."
+          "body": ". Medical illness, function, cognition and home support.** These are the four dimensions examined together, which is the scope of the assessment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dementia stage and cognitive drugs.** Focusing solely on dementia staging misses interacting heart failure, medication, nutritional, and safety issues."
+          "body": ". Dementia stage and cognitive drugs.** Cognition is one dimension; staging dementia alone misses heart failure, weight loss, falls and home support."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Weight loss, falls, and new need for medication supervision reflect interacting medical, cognitive, functional, and social factors. **Comprehensive geriatric assessment examines physical health, functional status, psychological health, and socioenvironmental support together.**\n"
+        "text": "**Comprehensive geriatric assessment covers four dimensions together: physical health, functional status, psychological health (cognitive and affective) and socioenvironmental factors.** An interdisciplinary team (core physician, nurse and social worker) assesses frail older people who can benefit and turns the findings into a prioritized plan that is implemented and monitored. Weight loss of more than 4% in a year is itself a trigger for evaluation.\n\nShe has heart failure, mild dementia and osteoarthritis, has lost about 10% of her weight in six months, fell, moved to her daughter's home and now needs medication reminders: medical, cognitive, functional and social problems interact, and only a strategy that examines all of them reflects the scope of the assessment.\n"
       },
       {
         "options": [
@@ -141195,7 +141195,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 117–118, 120, and 128."
+        "text": "\nReference · Hazzard 8e, pp. 117–118, 120, 128–129."
       }
     ],
     "content_changed": true
@@ -149392,7 +149392,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "CGA targeting identifies frail older adults with physical illness, functional disability, geriatric syndromes, and psychosocial needs who are neither too healthy nor too severely impaired to benefit. **Interdisciplinary comprehensive geriatric assessment addresses this man's combined medical, functional, cognitive, affective, and socioenvironmental needs.**\n\n**A. Routine primary care visit.** Preventive screening can uncover individual issues, but it does not provide an interdisciplinary team assessment and coordinated treatment plan for multidomain decline.\n**B. Interdisciplinary comprehensive geriatric assessment.** His combination of heart failure, mild dementia, falls, weight loss, low mood, and emerging IADL difficulty fits RCT-supported CGA targeting criteria.\n**C. Specialized cardiology clinic review.** Checking CRT-D function addresses cardiac device management without evaluating falls, depression, sarcopenia, or household support.\n**D. Previsit self-administered questionnaire.** Previsit forms streamline history gathering and case-finding in an office practice, but they do not screen cognition (Table 8-7) or substitute for an interdisciplinary assessment and care plan.\n\nReference · Hazzard 8e, pp. 127–129, Table 8-7 and Comprehensive Geriatric Assessment.",
+    "explanation": "Comprehensive geriatric assessment (CGA) works when it is targeted. Programs select older people with physical illness, functional disability, geriatric conditions, psychosocial problems or high predicted health care use, criteria with randomized-trial support, and exclude those too sick to benefit (terminal illness, severe dementia, complete functional dependence, inevitable nursing-home placement) or too healthy. **Interdisciplinary CGA fits an older person whose medical, functional, cognitive, affective and social problems are worsening together.**\n\nHeart failure with a device, mild Alzheimer disease, recurrent falls, weight loss, sad mood, muscle wasting, slow gait and new trouble with household tasks describe a frail man with several domains declining, neither too well nor too sick to benefit.\n\n**A. Routine primary care visit for preventive screening.** Screening detects single problems, but he already has multidomain decline that needs a team assessment and one coordinated plan; routine preventive care fits a well older adult.\n**B. Interdisciplinary comprehensive geriatric assessment.** His combination of illness, disability, geriatric conditions and psychosocial needs matches the targeting criteria, and a team can address them together.\n**C. Specialized cardiology clinic review of CRT-D function.** A device and heart-failure review does not assess falls, mood, weight loss, cognition or home support; it is one referral the CGA plan may include.\n**D. Previsit self-administered questionnaire case-finding.** Previsit forms gather history, medications, prevention and function and can case-find geriatric syndromes, but they streamline an office visit rather than replace a team assessment, and they leave the cognitive screen to office staff.\n\nReference · Hazzard 8e, pp. 127–129, Table 8-7.",
     "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
     "images": [],
     "topic": 18,
@@ -149413,34 +149413,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Routine primary care visit.** Preventive screening can uncover individual issues, but it does not provide an interdisciplinary team assessment and coordinated treatment plan for multidomain decline."
+          "body": ". Routine primary care visit for preventive screening.** Screening detects single problems, but he already has multidomain decline that needs a team assessment and one coordinated plan; routine preventive care fits a well older adult."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Interdisciplinary comprehensive geriatric assessment.** His combination of heart failure, mild dementia, falls, weight loss, low mood, and emerging IADL difficulty fits RCT-supported CGA targeting criteria."
+          "body": ". Interdisciplinary comprehensive geriatric assessment.** His combination of illness, disability, geriatric conditions and psychosocial needs matches the targeting criteria, and a team can address them together."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Specialized cardiology clinic review.** Checking CRT-D function addresses cardiac device management without evaluating falls, depression, sarcopenia, or household support."
+          "body": ". Specialized cardiology clinic review of CRT-D function.** A device and heart-failure review does not assess falls, mood, weight loss, cognition or home support; it is one referral the CGA plan may include."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Previsit self-administered questionnaire.** Previsit forms streamline history gathering and case-finding in an office practice, but they do not screen cognition (Table 8-7) or substitute for an interdisciplinary assessment and care plan."
+          "body": ". Previsit self-administered questionnaire case-finding.** Previsit forms gather history, medications, prevention and function and can case-find geriatric syndromes, but they streamline an office visit rather than replace a team assessment, and they leave the cognitive screen to office staff."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "CGA targeting identifies frail older adults with physical illness, functional disability, geriatric syndromes, and psychosocial needs who are neither too healthy nor too severely impaired to benefit. **Interdisciplinary comprehensive geriatric assessment addresses this man's combined medical, functional, cognitive, affective, and socioenvironmental needs.**\n"
+        "text": "Comprehensive geriatric assessment (CGA) works when it is targeted. Programs select older people with physical illness, functional disability, geriatric conditions, psychosocial problems or high predicted health care use, criteria with randomized-trial support, and exclude those too sick to benefit (terminal illness, severe dementia, complete functional dependence, inevitable nursing-home placement) or too healthy. **Interdisciplinary CGA fits an older person whose medical, functional, cognitive, affective and social problems are worsening together.**\n\nHeart failure with a device, mild Alzheimer disease, recurrent falls, weight loss, sad mood, muscle wasting, slow gait and new trouble with household tasks describe a frail man with several domains declining, neither too well nor too sick to benefit.\n"
       },
       {
         "options": [
@@ -149463,7 +149463,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 127–129, Table 8-7 and Comprehensive Geriatric Assessment."
+        "text": "\nReference · Hazzard 8e, pp. 127–129, Table 8-7."
       }
     ],
     "content_changed": true
@@ -186604,7 +186604,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Staging defines the extent of the tumor; it does not tell how well an older person will tolerate treatment, and chronological age or oncology performance status estimate that poorly. **A comprehensive geriatric assessment is recommended for every older patient with cancer who is being considered for systemic therapy.** It covers function, comorbidity, nutrition, medications, cognition and mood, social support and geriatric syndromes; it identifies patients aged 65 or older at increased risk of chemotherapy toxicity and shapes the treatment choice. In a randomized trial of older adults with advanced cancer, giving oncologists a geriatric assessment summary with management advice lowered grade 3 to 5 toxicity without shortening survival.\n\nThe stem gives the clues: an 82-year-old with a recent fall, a hospitalization and loss of independent living, now staged with lung cancer in the mediastinal nodes. Each is a vulnerability that staging does not measure; the assessment decides whether and how intensively he can be treated and what support he needs.\n\n**A. Inpatient geriatric rehabilitation first.** Rehabilitation may become part of the plan if the assessment finds a remediable functional loss, but admitting him before that puts the intervention before the evaluation. Geriatric-assessment-guided care acts on the deficits it finds.\n**B. Palliative referral for symptoms.** Palliative care is given alongside disease-directed treatment, and early palliative care improved quality of life in advanced lung cancer, so it complements the assessment. It does not answer whether he can tolerate cancer treatment, which is still undecided.\n**C. Comprehensive geriatric assessment.** Right: it measures his function, cognition, nutrition, medications, mood and support, predicts toxicity and guides the choice and intensity of therapy and the help he will need.\n**D. Standard chemotherapy now.** Choosing a protocol by tumor stage alone ignores the vulnerabilities that predict toxicity in older adults; acting on assessment findings reduced serious toxicity and falls.\n\nTrap: 'after staging' tempts the next oncologic step; in an older patient the next step is to assess the patient as well as the tumor.\n\nReference · Hazzard 8e, pp. 131, 1047, 1387–1388, 1393. Mohile et al., Lancet 2021 (GAP70+). ASCO geriatric oncology guideline, 2023.",
+    "explanation": "Staging defines the extent of the tumor; it does not tell how well an older person will tolerate treatment, and chronological age or oncology performance status estimate that poorly. **A geriatric assessment is recommended for every patient older than 65 with cancer, and its findings should guide management when systemic therapy is planned.** It covers function, comorbidity, nutrition, medications, cognition and mood, social support and geriatric syndromes; it identifies patients aged 65 or older at increased risk of chemotherapy toxicity and shapes the treatment choice. In a randomized trial of older adults with advanced cancer, giving oncologists a geriatric assessment summary with management advice lowered grade 3 to 5 toxicity without shortening survival.\n\nThe stem gives the clues: an 82-year-old with a recent fall, a hospitalization and loss of independent living, now staged with lung cancer in the mediastinal nodes. Each is a vulnerability that staging does not measure; the assessment decides whether and how intensively he can be treated and what support he needs.\n\n**A. Inpatient geriatric rehabilitation first.** Rehabilitation may become part of the plan if the assessment finds a remediable functional loss, but admitting him before that puts the intervention before the evaluation. Geriatric-assessment-guided care acts on the deficits it finds.\n**B. Palliative referral for symptoms.** Palliative care is given alongside disease-directed treatment, and early palliative care improved quality of life in advanced lung cancer, so it complements the assessment. It does not answer whether he can tolerate cancer treatment, which is still undecided.\n**C. Comprehensive geriatric assessment.** Right: it measures his function, cognition, nutrition, medications, mood and support, predicts toxicity and guides the choice and intensity of therapy and the help he will need.\n**D. Standard chemotherapy now.** Choosing a protocol by tumor stage alone ignores the vulnerabilities that predict toxicity in older adults; acting on assessment findings reduced serious toxicity and falls. Standard treatment becomes the right next step once the assessment shows he can tolerate it and it fits his goals.\n\nTrap: 'after staging' tempts the next oncologic step; in an older patient the next step is to assess the patient as well as the tumor.\n\nReference · Hazzard 8e, pp. 131, 1047, 1387–1388, 1393. Mohile et al., Lancet 2021 (GAP70+). ASCO geriatric oncology guideline, 2023.",
     "ref": "GRS — Oncology",
     "images": [],
     "topic": 2,
@@ -186642,13 +186642,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Standard chemotherapy now.** Choosing a protocol by tumor stage alone ignores the vulnerabilities that predict toxicity in older adults; acting on assessment findings reduced serious toxicity and falls."
+          "body": ". Standard chemotherapy now.** Choosing a protocol by tumor stage alone ignores the vulnerabilities that predict toxicity in older adults; acting on assessment findings reduced serious toxicity and falls. Standard treatment becomes the right next step once the assessment shows he can tolerate it and it fits his goals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Staging defines the extent of the tumor; it does not tell how well an older person will tolerate treatment, and chronological age or oncology performance status estimate that poorly. **A comprehensive geriatric assessment is recommended for every older patient with cancer who is being considered for systemic therapy.** It covers function, comorbidity, nutrition, medications, cognition and mood, social support and geriatric syndromes; it identifies patients aged 65 or older at increased risk of chemotherapy toxicity and shapes the treatment choice. In a randomized trial of older adults with advanced cancer, giving oncologists a geriatric assessment summary with management advice lowered grade 3 to 5 toxicity without shortening survival.\n\nThe stem gives the clues: an 82-year-old with a recent fall, a hospitalization and loss of independent living, now staged with lung cancer in the mediastinal nodes. Each is a vulnerability that staging does not measure; the assessment decides whether and how intensively he can be treated and what support he needs.\n"
+        "text": "Staging defines the extent of the tumor; it does not tell how well an older person will tolerate treatment, and chronological age or oncology performance status estimate that poorly. **A geriatric assessment is recommended for every patient older than 65 with cancer, and its findings should guide management when systemic therapy is planned.** It covers function, comorbidity, nutrition, medications, cognition and mood, social support and geriatric syndromes; it identifies patients aged 65 or older at increased risk of chemotherapy toxicity and shapes the treatment choice. In a randomized trial of older adults with advanced cancer, giving oncologists a geriatric assessment summary with management advice lowered grade 3 to 5 toxicity without shortening survival.\n\nThe stem gives the clues: an 82-year-old with a recent fall, a hospitalization and loss of independent living, now staged with lung cancer in the mediastinal nodes. Each is a vulnerability that staging does not measure; the assessment decides whether and how intensively he can be treated and what support he needs.\n"
       },
       {
         "options": [
@@ -197622,7 +197622,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "A focused mobility assessment of an older adult uses three validated tests, each taking less than 2 minutes: the chair stand test, the four-stage balance test and gait-speed measurement. In the chair stand (sit-to-stand) test the patient sits in a chair without wheels with the arms crossed over the chest, feet flat and back straight, rises to full standing without using the armrests, sits again with the arms still crossed, and repeats as many times as possible in 30 seconds. **Arms crossed over the chest in front of a chair, with a stopwatch counting full stands over 30 seconds, is the chair stand test.** A count below the age- and sex-specific cutoff (fewer than 10 stands for men and fewer than 9 for women aged 80–84) indicates an increased risk of falls.\n\nThe picture shows an older man standing in front of an armchair with his arms crossed over his chest and his cane set aside, while the clinician holds a stopwatch. Crossed arms take the hands and the armrests out of the rise, which is the defining rule of this test.\n\n**A. Chair stand test.** Repeated rising without the hands loads the legs, so the count reflects lower-limb strength; watching an older person rise from a hard armless chair without the hands is the quick office check of quadriceps strength.\n**B. Four-stage balance test.** The patient stands with the feet together and the arms at the sides, then in semitandem, tandem and one-leg stance, 10 seconds each; failing any position is a positive test for fall risk. It needs no equipment, and the arms hang at the sides.\n**C. Gait-speed measurement.** The patient walks at the usual pace, with any prescribed aid, through a 2-meter acceleration zone, a timed 4-meter zone and a 2-meter deceleration zone; less than 0.8 meters per second is slow. The picture shows no walking course.\n**D. Timed Up and Go.** The patient rises from an armchair, walks 3 meters, turns, walks back and sits, and the whole sequence is timed; longer than 12 seconds calls for further evaluation. Rising is only its first step, not a stand repeated and counted for 30 seconds.\n\nTrap: his feet are together, like the first position of the balance test, but in that test the arms stay at the sides; the crossed arms and the chair behind him identify the chair stand.\n\nReference · Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, pp. e22(1)–e22(3), Figures 1–3, Table 2. Hazzard 8e, p. 121, Table 8-3.",
+    "explanation": "A focused mobility assessment of an older adult uses three validated tests, each taking less than 2 minutes: the chair stand test, the four-stage balance test and gait-speed measurement. In the chair stand (sit-to-stand) test the patient sits in a chair without wheels with the arms crossed over the chest, feet flat and back straight, rises to full standing without using the armrests, sits again with the arms still crossed, and repeats as many times as possible in 30 seconds. **Arms crossed over the chest in front of a chair, with a stopwatch counting full stands over 30 seconds, is the chair stand test.** A count below the age- and sex-specific cutoff (fewer than 10 stands for men and fewer than 9 for women aged 80–84) indicates an increased risk of falls.\n\nThe picture shows an older man standing in front of an armchair with his arms crossed over his chest and his cane set aside, while the clinician holds a stopwatch. Crossed arms take the hands and the armrests out of the rise, which is the defining rule of this test.\n\n**A. Chair stand test.** Repeated rising without the hands loads the legs, so the count reflects lower-limb strength; watching an older person rise from a hard armless chair without the hands is the quick office check of quadriceps strength.\n**B. Four-stage balance test.** The patient stands with the feet together and the arms at the sides, then in semitandem, tandem and one-leg stance, 10 seconds each; failing any position is a positive test for fall risk. It needs no equipment and the arms hang at the sides, so it would fit a picture of those foot positions without a chair.\n**C. Gait-speed measurement.** The patient walks at the usual pace, with any prescribed aid, through a 2-meter acceleration zone, a timed 4-meter zone and a 2-meter deceleration zone; less than 0.8 meters per second is slow. It would fit a picture of a marked walking course, which this one does not show.\n**D. Timed Up and Go.** The patient rises from an armchair, walks 3 meters, turns, walks back and sits, and the whole sequence is timed; taking 12 seconds or more flags fall risk and calls for further evaluation. Rising is only its first step, not a stand repeated and counted for 30 seconds; it would fit a picture of a timed walk to a line and back.\n\nTrap: his feet are together, like the first position of the balance test, but in that test the arms stay at the sides; the crossed arms and the chair behind him identify the chair stand.\n\nReference · Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, pp. e22(1)–e22(3), Figures 1–3, Table 2. Hazzard 8e, pp. 121, 331, Table 8-3. CDC STEADI, Timed Up & Go, 2017.\n\nKey note: Hazzard p. 121 text says those who take “longer than 12 seconds” should be evaluated further and Table 8-3 reports accuracy at a cutpoint of “> 15 s”; p. 331 and CDC STEADI use 12 seconds or more.",
     "ref": "Mobility Assessment in Older Adults",
     "images": [
       "data/mcq/images/dcd1d092b954e003e36a.png"
@@ -197648,21 +197648,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Four-stage balance test.** The patient stands with the feet together and the arms at the sides, then in semitandem, tandem and one-leg stance, 10 seconds each; failing any position is a positive test for fall risk. It needs no equipment, and the arms hang at the sides."
+          "body": ". Four-stage balance test.** The patient stands with the feet together and the arms at the sides, then in semitandem, tandem and one-leg stance, 10 seconds each; failing any position is a positive test for fall risk. It needs no equipment and the arms hang at the sides, so it would fit a picture of those foot positions without a chair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gait-speed measurement.** The patient walks at the usual pace, with any prescribed aid, through a 2-meter acceleration zone, a timed 4-meter zone and a 2-meter deceleration zone; less than 0.8 meters per second is slow. The picture shows no walking course."
+          "body": ". Gait-speed measurement.** The patient walks at the usual pace, with any prescribed aid, through a 2-meter acceleration zone, a timed 4-meter zone and a 2-meter deceleration zone; less than 0.8 meters per second is slow. It would fit a picture of a marked walking course, which this one does not show."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Timed Up and Go.** The patient rises from an armchair, walks 3 meters, turns, walks back and sits, and the whole sequence is timed; longer than 12 seconds calls for further evaluation. Rising is only its first step, not a stand repeated and counted for 30 seconds."
+          "body": ". Timed Up and Go.** The patient rises from an armchair, walks 3 meters, turns, walks back and sits, and the whole sequence is timed; taking 12 seconds or more flags fall risk and calls for further evaluation. Rising is only its first step, not a stand repeated and counted for 30 seconds; it would fit a picture of a timed walk to a line and back."
         }
       ]
     ],
@@ -197691,7 +197691,7 @@
         ]
       },
       {
-        "text": "\nTrap: his feet are together, like the first position of the balance test, but in that test the arms stay at the sides; the crossed arms and the chair behind him identify the chair stand.\n\nReference · Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, pp. e22(1)–e22(3), Figures 1–3, Table 2. Hazzard 8e, p. 121, Table 8-3."
+        "text": "\nTrap: his feet are together, like the first position of the balance test, but in that test the arms stay at the sides; the crossed arms and the chair behind him identify the chair stand.\n\nReference · Mobility Assessment in Older Adults, N Engl J Med 2021;385:e22, pp. e22(1)–e22(3), Figures 1–3, Table 2. Hazzard 8e, pp. 121, 331, Table 8-3. CDC STEADI, Timed Up & Go, 2017.\n\nKey note: Hazzard p. 121 text says those who take “longer than 12 seconds” should be evaluated further and Table 8-3 reports accuracy at a cutpoint of “> 15 s”; p. 331 and CDC STEADI use 12 seconds or more."
       }
     ]
   },
@@ -219257,7 +219257,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "Screening an older adult sets life expectancy against the time a test needs before it helps. Breast and colorectal cancer screening is not recommended when estimated life expectancy is less than 10 years, is a close call around 10 years, and is reasonable regardless of age when it is greater than 10 years. **Modeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least 9.5 years; colonoscopy every 10 years is one of the recommended colorectal strategies for average risk, beside annual fecal occult blood or fecal immunochemical testing and flexible sigmoidoscopy every 5 years.**\n\nTwo statements match: the 9.5-year figure for mammography and colonoscopy as a colorectal screening test. The other two invert the rules for diabetes and for hearing.\n\n**A. No diabetes screening after age 65.** Reversed: everyone aged 65 and older is screened with fasting plasma glucose and/or HbA1c, repeated every 2 to 3 years, or yearly at high risk. Undetected diabetes is common, and early intervention delays progression from prediabetes, including after 60.\n**B. Hearing screening by a communication clinician.** The communication clinician (in Israel, the professional who performs audiometry at a hearing institute) does formal audiometry, the diagnostic test after a positive screen, not the screen itself. The office screens are a single question (“Do you have difficulty hearing?”), the whispered-voice test, questionnaires and the AudioScope, a handheld audiometer set at 40 dB and the most accurate of them; audiometry is right for a patient who fails one of them or reports difficulty hearing.\n**C. Breast screening for women with a life expectancy above 9.5 years.** This is the modeling result; around a life expectancy of 10 years the decision is a close call in which patient preference plays a major role.\n**D. Colonoscopy as the colorectal screening test.** Colonoscopy every 10 years is one of the recommended strategies for average risk, and polypectomy can prevent colorectal cancer as well as detect it early. Screening is recommended from 45 to 75, individualized from 76 to 85 and not recommended after 85.\n\nTrap: formal audiometry is where a positive office screen leads, not the screen itself; and the life-expectancy limit applies to cancer screening, not to diabetes or hearing.\n\nReference · Hazzard 8e, pp. 119, 160–163, 1561, Tables 8-1 and 11-1. Harrison 22e, p. 39, Table 6-4; p. 3879. LeRoith D, et al. Treatment of diabetes in older adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2019;104:1520–1574. Mandelblatt JS, et al. J Gen Intern Med 2005;20:487–496. Israel Ministry of Health, periodic checkups in older age, 2026.\n\nKey note: p. 1561 screens “all individuals older than age 65” (the Endocrine Society: “aged 65 years and older”); p. 163 lists colonoscopy as one of several recommended strategies and says no evidence determines which method is preferable.",
+    "explanation": "Screening an older adult sets life expectancy against the time a test needs before it helps. Breast and colorectal cancer screening is not recommended when estimated life expectancy is less than 10 years, is a close call around 10 years, and is reasonable regardless of age when it is greater than 10 years. **Modeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least 9.5 years; colonoscopy every 10 years is one of the recommended colorectal strategies for average risk, beside annual fecal occult blood or fecal immunochemical testing and flexible sigmoidoscopy every 5 years.** For hearing, office screens come first and audiometry follows a positive one, and the evidence is insufficient to formally recommend screening asymptomatic older adults.\n\nTwo statements match: the 9.5-year figure for mammography and colonoscopy as a colorectal screening test. The other two misstate the rules: diabetes screening continues after 65, and audiometry is where a failed office screen leads, not the screen itself.\n\n**A. No diabetes screening after age 65.** Reversed: everyone aged 65 and older is screened with fasting plasma glucose and/or HbA1c every 2 to 3 years, with yearly testing considered at high risk, because undetected diabetes is common and early intervention delays progression from prediabetes, including after 60. A life-expectancy cut-off belongs to cancer screening, not to diabetes.\n**B. Hearing screening by a communication clinician.** The communication clinician performs formal audiometry (in Israel at a hearing institute, after a first check by the family doctor), the diagnostic test for a patient who fails an office screen or reports difficulty hearing. The office screens are a single question (“Do you have difficulty hearing?”), the whispered voice test, questionnaires and the AudioScope, a handheld audiometer set at 40 dB and the most accurate of them; none is formally recommended. The statement would fit the next step after a positive screen.\n**C. Breast screening for women with a life expectancy above 9.5 years.** This is the modeling result, worded as a life expectancy of at least 9.5 years; screening is reasonable above 10 years, and around 10 years it is a close call in which the woman's preferences play a major role.\n**D. Colonoscopy as the colorectal screening test.** Colonoscopy every 10 years is one of the recommended strategies for average risk, and polypectomy can prevent colorectal cancer as well as detect it early. Screening is recommended from 45 to 75, offered selectively from 76 to 85 and not recommended after 85.\n\nTrap: formal audiometry is where a positive office screen leads, not the screen itself; and the life-expectancy limit applies to cancer screening, not to diabetes or hearing.\n\nReference · Hazzard 8e, pp. 119, 160–163, 1561, Tables 8-1, 11-1 and 99-3. Harrison 22e, p. 39, Table 6-4; p. 3879, Table 489-3. LeRoith D, et al. Treatment of diabetes in older adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2019;104:1520–1574. Mandelblatt JS, et al. J Gen Intern Med 2005;20:487–496. US Preventive Services Task Force. Screening for hearing loss in older adults. JAMA 2021;325:1196–1201. Israel Ministry of Health, periodic checkups in older age, 2026.\n\nKey note: p. 1561 screens “all individuals older than age 65” (the Endocrine Society: “aged 65 years and older”); p. 163 lists colonoscopy as one of several recommended strategies and says no evidence determines which method is preferable.",
     "ref": "Hazzard 8e · p. 119,161,1561",
     "images": [],
     "topic": 44,
@@ -219286,34 +219286,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". No diabetes screening after age 65.** Reversed: everyone aged 65 and older is screened with fasting plasma glucose and/or HbA1c, repeated every 2 to 3 years, or yearly at high risk. Undetected diabetes is common, and early intervention delays progression from prediabetes, including after 60."
+          "body": ". No diabetes screening after age 65.** Reversed: everyone aged 65 and older is screened with fasting plasma glucose and/or HbA1c every 2 to 3 years, with yearly testing considered at high risk, because undetected diabetes is common and early intervention delays progression from prediabetes, including after 60. A life-expectancy cut-off belongs to cancer screening, not to diabetes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hearing screening by a communication clinician.** The communication clinician (in Israel, the professional who performs audiometry at a hearing institute) does formal audiometry, the diagnostic test after a positive screen, not the screen itself. The office screens are a single question (“Do you have difficulty hearing?”), the whispered-voice test, questionnaires and the AudioScope, a handheld audiometer set at 40 dB and the most accurate of them; audiometry is right for a patient who fails one of them or reports difficulty hearing."
+          "body": ". Hearing screening by a communication clinician.** The communication clinician performs formal audiometry (in Israel at a hearing institute, after a first check by the family doctor), the diagnostic test for a patient who fails an office screen or reports difficulty hearing. The office screens are a single question (“Do you have difficulty hearing?”), the whispered voice test, questionnaires and the AudioScope, a handheld audiometer set at 40 dB and the most accurate of them; none is formally recommended. The statement would fit the next step after a positive screen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Breast screening for women with a life expectancy above 9.5 years.** This is the modeling result; around a life expectancy of 10 years the decision is a close call in which patient preference plays a major role."
+          "body": ". Breast screening for women with a life expectancy above 9.5 years.** This is the modeling result, worded as a life expectancy of at least 9.5 years; screening is reasonable above 10 years, and around 10 years it is a close call in which the woman's preferences play a major role."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Colonoscopy as the colorectal screening test.** Colonoscopy every 10 years is one of the recommended strategies for average risk, and polypectomy can prevent colorectal cancer as well as detect it early. Screening is recommended from 45 to 75, individualized from 76 to 85 and not recommended after 85."
+          "body": ". Colonoscopy as the colorectal screening test.** Colonoscopy every 10 years is one of the recommended strategies for average risk, and polypectomy can prevent colorectal cancer as well as detect it early. Screening is recommended from 45 to 75, offered selectively from 76 to 85 and not recommended after 85."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Screening an older adult sets life expectancy against the time a test needs before it helps. Breast and colorectal cancer screening is not recommended when estimated life expectancy is less than 10 years, is a close call around 10 years, and is reasonable regardless of age when it is greater than 10 years. **Modeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least 9.5 years; colonoscopy every 10 years is one of the recommended colorectal strategies for average risk, beside annual fecal occult blood or fecal immunochemical testing and flexible sigmoidoscopy every 5 years.**\n\nTwo statements match: the 9.5-year figure for mammography and colonoscopy as a colorectal screening test. The other two invert the rules for diabetes and for hearing.\n"
+        "text": "Screening an older adult sets life expectancy against the time a test needs before it helps. Breast and colorectal cancer screening is not recommended when estimated life expectancy is less than 10 years, is a close call around 10 years, and is reasonable regardless of age when it is greater than 10 years. **Modeling studies suggest biennial screening mammography is cost-effective as long as an older woman has a life expectancy of at least 9.5 years; colonoscopy every 10 years is one of the recommended colorectal strategies for average risk, beside annual fecal occult blood or fecal immunochemical testing and flexible sigmoidoscopy every 5 years.** For hearing, office screens come first and audiometry follows a positive one, and the evidence is insufficient to formally recommend screening asymptomatic older adults.\n\nTwo statements match: the 9.5-year figure for mammography and colonoscopy as a colorectal screening test. The other two misstate the rules: diabetes screening continues after 65, and audiometry is where a failed office screen leads, not the screen itself.\n"
       },
       {
         "options": [
@@ -219336,7 +219336,7 @@
         ]
       },
       {
-        "text": "\nTrap: formal audiometry is where a positive office screen leads, not the screen itself; and the life-expectancy limit applies to cancer screening, not to diabetes or hearing.\n\nReference · Hazzard 8e, pp. 119, 160–163, 1561, Tables 8-1 and 11-1. Harrison 22e, p. 39, Table 6-4; p. 3879. LeRoith D, et al. Treatment of diabetes in older adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2019;104:1520–1574. Mandelblatt JS, et al. J Gen Intern Med 2005;20:487–496. Israel Ministry of Health, periodic checkups in older age, 2026.\n\nKey note: p. 1561 screens “all individuals older than age 65” (the Endocrine Society: “aged 65 years and older”); p. 163 lists colonoscopy as one of several recommended strategies and says no evidence determines which method is preferable."
+        "text": "\nTrap: formal audiometry is where a positive office screen leads, not the screen itself; and the life-expectancy limit applies to cancer screening, not to diabetes or hearing.\n\nReference · Hazzard 8e, pp. 119, 160–163, 1561, Tables 8-1, 11-1 and 99-3. Harrison 22e, p. 39, Table 6-4; p. 3879, Table 489-3. LeRoith D, et al. Treatment of diabetes in older adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2019;104:1520–1574. Mandelblatt JS, et al. J Gen Intern Med 2005;20:487–496. US Preventive Services Task Force. Screening for hearing loss in older adults. JAMA 2021;325:1196–1201. Israel Ministry of Health, periodic checkups in older age, 2026.\n\nKey note: p. 1561 screens “all individuals older than age 65” (the Endocrine Society: “aged 65 years and older”); p. 163 lists colonoscopy as one of several recommended strategies and says no evidence determines which method is preferable."
       }
     ]
   },
@@ -225161,7 +225161,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Population screening of asymptomatic older adults differs from evaluating suspected cognitive change. **In 2020 the USPSTF concluded there is insufficient evidence on the balance of benefits and harms of universal cognitive screening, yet Hazzard advises assessing cognition whenever impairment is suspected by the patient, family, or clinician.**\n\n**A. Endorsed universal screening; assess when suspected.** Assessing suspected impairment is right, but the USPSTF did not endorse universal asymptomatic screening.\n**B. Insufficient screening evidence; assess when suspected.** Both parts match Hazzard: USPSTF found insufficient evidence for routine asymptomatic screening, while suspected cognitive impairment warrants prompt clinical assessment.\n**C. Insufficient screening evidence; defer testing.** The USPSTF conclusion is right, but a six-month family report of memory decline warrants cognitive assessment now rather than waiting for advanced deficits.\n**D. Endorsed universal screening; defer testing.** This reverses both points: USPSTF found insufficient evidence for universal screening, and suspected impairment should be evaluated promptly.\n\nReference · Hazzard 8e, pp. 117–118 and 121, Cognitive Assessment.",
+    "explanation": "Screening people without symptoms and evaluating a suspected problem are different questions. **In 2020 the US Preventive Services Task Force (USPSTF) found insufficient evidence on the balance of benefits and harms of screening for cognitive impairment, yet clinicians should assess cognition whenever impairment is suspected.** A brief screen (Mini-Cog, Memory Impairment Screen, General Practitioner Assessment of Cognition; longer: Mini-Mental State Examination, Montreal Cognitive Assessment, Rowland Universal Dementia Assessment Scale) changes the likelihood of dementia but does not diagnose it.\n\nSix months of memory decline reported by the family is suspicion of impairment, so his cognition is assessed now; the USPSTF conclusion concerns screening older adults without symptoms.\n\n**A. Endorsed universal screening; assess when suspected.** The second half is right, but the USPSTF did not endorse universal screening; it found the evidence insufficient (an I statement).\n**B. Insufficient screening evidence; assess when suspected.** Both halves are right: no recommendation for screening people without symptoms, and prompt assessment when impairment is suspected.\n**C. Insufficient screening evidence; defer testing.** The first half is right, but suspected impairment is assessed when it is suspected, not after deficits become advanced.\n**D. Endorsed universal screening; defer testing.** Both halves are wrong: the evidence for universal screening was insufficient, and suspected impairment is evaluated promptly.\n\nReference · Hazzard 8e, pp. 117–118, 121, Table 8-4. US Preventive Services Task Force, screening for cognitive impairment in older adults, 2020.",
     "ref": "Hazzard 8e (marked) · p. 121, Cognitive assessment",
     "images": [],
     "topic": 44,
@@ -225184,34 +225184,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Endorsed universal screening; assess when suspected.** Assessing suspected impairment is right, but the USPSTF did not endorse universal asymptomatic screening."
+          "body": ". Endorsed universal screening; assess when suspected.** The second half is right, but the USPSTF did not endorse universal screening; it found the evidence insufficient (an I statement)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Insufficient screening evidence; assess when suspected.** Both parts match Hazzard: USPSTF found insufficient evidence for routine asymptomatic screening, while suspected cognitive impairment warrants prompt clinical assessment."
+          "body": ". Insufficient screening evidence; assess when suspected.** Both halves are right: no recommendation for screening people without symptoms, and prompt assessment when impairment is suspected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Insufficient screening evidence; defer testing.** The USPSTF conclusion is right, but a six-month family report of memory decline warrants cognitive assessment now rather than waiting for advanced deficits."
+          "body": ". Insufficient screening evidence; defer testing.** The first half is right, but suspected impairment is assessed when it is suspected, not after deficits become advanced."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Endorsed universal screening; defer testing.** This reverses both points: USPSTF found insufficient evidence for universal screening, and suspected impairment should be evaluated promptly."
+          "body": ". Endorsed universal screening; defer testing.** Both halves are wrong: the evidence for universal screening was insufficient, and suspected impairment is evaluated promptly."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Population screening of asymptomatic older adults differs from evaluating suspected cognitive change. **In 2020 the USPSTF concluded there is insufficient evidence on the balance of benefits and harms of universal cognitive screening, yet Hazzard advises assessing cognition whenever impairment is suspected by the patient, family, or clinician.**\n"
+        "text": "Screening people without symptoms and evaluating a suspected problem are different questions. **In 2020 the US Preventive Services Task Force (USPSTF) found insufficient evidence on the balance of benefits and harms of screening for cognitive impairment, yet clinicians should assess cognition whenever impairment is suspected.** A brief screen (Mini-Cog, Memory Impairment Screen, General Practitioner Assessment of Cognition; longer: Mini-Mental State Examination, Montreal Cognitive Assessment, Rowland Universal Dementia Assessment Scale) changes the likelihood of dementia but does not diagnose it.\n\nSix months of memory decline reported by the family is suspicion of impairment, so his cognition is assessed now; the USPSTF conclusion concerns screening older adults without symptoms.\n"
       },
       {
         "options": [
@@ -225234,7 +225234,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 117–118 and 121, Cognitive Assessment."
+        "text": "\nReference · Hazzard 8e, pp. 117–118, 121, Table 8-4. US Preventive Services Task Force, screening for cognitive impairment in older adults, 2020."
       }
     ],
     "content_changed": true
