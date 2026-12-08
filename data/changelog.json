@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v556",
+      "date": "2026-12-09",
+      "changes": [
+        "Daily review shows the same remaining count throughout, with clearer links and readable buttons in both themes."
+      ]
+    },
+    {
       "version": "v555",
       "date": "2026-12-08",
       "changes": [

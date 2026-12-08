@@ -24,7 +24,7 @@ details.mcq-error-log[open]>summary::before{content:'▾'}
 .mcq-error-tags{display:flex;flex-wrap:wrap;gap:6px}
 details.mcq-error-log[open] .mcq-error-tags{margin-top:8px}
 .mcq-error-tags button{min-height:44px;min-block-size:44px;min-width:44px;padding:0 12px;border-radius:999px;border:1px solid var(--control);background:var(--page);color:var(--ink);font:500 var(--type-label,.9rem)/1.2 var(--ui)}
-.mcq-error-tags button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--page)}
+.mcq-error-tags button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .mcq-error-rule-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;margin-top:8px}
 .mcq-error-rule-row .mcq-error-saved{margin-inline-start:0;white-space:nowrap}
 .mcq-error-log :is(input,textarea){display:block;box-sizing:border-box;inline-size:100%;min-height:44px;min-block-size:44px;height:44px;padding:10px;resize:none;overflow:hidden;white-space:nowrap;font:inherit;line-height:1.35;color:var(--ink);background:var(--page);border:1px solid var(--control);border-radius:var(--radius,8px)}
@@ -33,7 +33,7 @@ details.mcq-error-log[open] .mcq-error-tags{margin-top:8px}
 .paper-progress .mock-clock.is-low{color:#b3261e}
 :root[data-theme="dark"] .paper-progress .mock-clock.is-low{color:#ff8a80}
 
-.nb-drill a.primary,.stats-drill a.primary,.cram-section a.primary{background:var(--accent);color:var(--page);border:1px solid var(--accent);font-family:var(--ui);font-weight:600}
+.nb-drill a.primary,.stats-drill a.primary,.cram-section a.primary{background:var(--accent);color:var(--on-accent);border:1px solid var(--accent);font-family:var(--ui);font-weight:600}
 .nb-drill{margin:0 0 var(--s2,8px)}
 .nb-drill a.primary{display:flex;align-items:center;justify-content:center;min-height:44px;min-block-size:44px;box-sizing:border-box;text-align:center;padding:10px 12px;border-radius:var(--radius,8px);text-decoration:none}
 .nb-error-note{display:block;color:var(--muted);font-size:.8em}
