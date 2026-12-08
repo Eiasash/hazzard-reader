@@ -60,7 +60,7 @@ exam_shares, exam_share_order, exam_yield_order = compute_exam_shares(manifest, 
 manifest['examShares'] = exam_shares
 manifest['examShareOrder'] = exam_share_order
 manifest['examYieldOrder'] = exam_yield_order
-paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/mcq.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/index.json', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
+paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/mcq.js', 'js/mistake-cards.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/index.json', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
 from generate_law_layout import generate as generate_law_layout
 paths.add(generate_law_layout())
 paths.add('css/reader-accessibility.css')
@@ -101,6 +101,8 @@ paths.add('js/study-home.js')
 paths.add('js/answer-passage-aliases.js')
 paths.add('data/search-index.json')
 paths.add('data/redo-history.json')
+if (ROOT / 'data/mistake-cards.json').exists():
+    paths.add('data/mistake-cards.json')
 paths.update({'js/reading-companion.js', 'css/reading-companion.css'})
 paths.update({'js/reader-sections.js', 'css/reader-sections.css'})
 for chapter in [*mcq_index, 'all']:
