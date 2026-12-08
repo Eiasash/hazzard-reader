@@ -9661,7 +9661,7 @@
     "id": "ch42-study-recall-4",
     "chapter": "42",
     "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
-    "back": "Slowness is tested by timing a 15-ft (4.6-m) walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
+    "back": "Slowness is tested by timing a 4.6-m (15-ft) walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-4"
@@ -10454,15 +10454,15 @@
     "id": "ch81-study-recall-5",
     "chapter": "81",
     "front": "What eosinophil threshold favors adding inhaled corticosteroid (ICS) to bronchodilator therapy, and what eosinophil level increases ICS-associated pneumonia risk?",
-    "back": "Hazzard reports benefit from ICS plus LABA when blood eosinophils are at least 300 cells/mL alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are below 100 cells/mL or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are below 300 cells/mL, particularly below 100 cells/mL (pp1253–1254). [sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.] Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. GOLD Figure 3.10.",
+    "back": "Hazzard reports benefit from ICS plus LABA when blood eosinophils are at least 300 cells/mL alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are below 100 cells/mL or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are below 300 cells/mL, particularly below 100 cells/mL (pp1253–1254). [sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.] Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. GOLD 2027 report, Figure 3.10.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-5"
     ],
     "fromRecall": true,
     "answerSource": {
-      "label": "GOLD Figure 3.10",
-      "href": "https://goldcopd.org/wp-content/uploads/2025/11/GOLD-Pocket-Guide-2026-v1.1-20Nov2025_WMV.pdf#page=32"
+      "label": "GOLD 2027 report, Figure 3.10",
+      "href": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=82"
     },
     "anchor": "p1253",
     "page": 1253
@@ -10523,7 +10523,7 @@
     "id": "ch81-study-recall-11",
     "chapter": "81",
     "front": "What PaO2/SpO2 thresholds indicate daily long-term oxygen therapy (LTOT), and how many hours per day are needed for a survival benefit?",
-    "back": "Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day improves survival (p1256). Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. REDOX randomized trial, 2024.",
+    "back": "Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day (at least 16 hours a day in Table 81-11) improves survival (p1256). Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. REDOX randomized trial, 2024.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-11"
@@ -12357,8 +12357,8 @@
   {
     "id": "ch0-study-10",
     "chapter": "law",
-    "front": "מיופה כוח מתמשך רוצה לתת תרומה של 150,000 ש\"ח בשם הממנה. מותר?",
-    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש\"ח (סעיף 32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (סעיף 32ו(ד)(6), סעיף 74א). לפי סעיף 74א הבקשה מוגשת לאפוטרופוס הכללי, הרשאי לאשרה; במקרים שהסעיף קובע היא מועברת להכרעת בית המשפט.",
+    "front": "מיופה כוח מתמשך רוצה לתת תרומה של 150,000 ש״ח בשם הממנה. מותר?",
+    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש״ח (סעיף 32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (סעיף 32ו(ד)(6), סעיף 74א). לפי סעיף 74א הבקשה מוגשת לאפוטרופוס הכללי, הרשאי לאשרה; במקרים שהסעיף קובע היא מועברת להכרעת בית המשפט.",
     "questionIds": [],
     "recallKeys": [
       "laws:10"
@@ -12400,7 +12400,7 @@
     "id": "ch0-study-13",
     "chapter": "law",
     "front": "מהי תוחלת החיים בלידה בישראל (2022) לנשים ולגברים?",
-    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ' 131).",
+    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ׳ 131). בשנתון 2025 (נתוני 2023): נשים 85.7, גברים 81.7 (עמ׳ 129).",
     "questionIds": [],
     "recallKeys": [
       "laws:13"
@@ -12414,7 +12414,7 @@
     "id": "ch0-study-14",
     "chapter": "law",
     "front": "מה דירוג ישראל עולמית בתוחלת חיים (2023), ואילו שתי מדינות מדגימות באיור דירוג גבוה יותר?",
-    "back": "מקום 29 מתוך 236 ברשימה, כ-82 שנים — בין המדינות שדורגו מעליה, לדוגמה, מונקו (מקום 1, 86) ויפן (מקום 4, 85) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ' 35).",
+    "back": "מקום 29 מתוך 236 ברשימה, כ-82 שנים — בין המדינות שדורגו מעליה, לדוגמה, מונקו (מקום 1, 86) ויפן (מקום 4, 85) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35).",
     "questionIds": [],
     "recallKeys": [
       "laws:14"
@@ -12428,7 +12428,7 @@
     "id": "ch0-study-15",
     "chapter": "law",
     "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024)?",
-    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ' 134).",
+    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132).",
     "questionIds": [],
     "recallKeys": [
       "laws:15"
@@ -12456,7 +12456,7 @@
     "id": "ch0-study-17",
     "chapter": "law",
     "front": "מטופל סיעודי המאושפז ב\"קוד\" משרד הבריאות בבית חולים גריאטרי זקוק כעת למעבר למחלקה סיעודית-מורכבת בשל צורך בהמודיאליזה סדירה. מי מחליט על שינוי הסטטוס?",
-    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלבנטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, סעיף 3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, סעיף 3.3).",
+    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלוונטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, סעיף 3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, סעיף 3.3).",
     "questionIds": [],
     "recallKeys": [
       "laws:17"
@@ -13284,8 +13284,8 @@
       "106s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1709",
-    "page": 1709
+    "anchor": "p1711",
+    "page": 1711
   },
   {
     "id": "ch106-study-recall-12",
@@ -17538,6 +17538,163 @@
     "fromRecall": true,
     "anchor": "p545",
     "page": 545
+  },
+  {
+    "id": "ch26-study-recall-1",
+    "chapter": "26",
+    "front": "Which four elements must a plaintiff prove in a professional negligence (malpractice) claim, and to what standard of proof?",
+    "back": "Duty, breach of that duty, damage or injury, and a causal link between the breach and the injury, each proved by a preponderance of the evidence (more likely than not) (p362).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p362",
+    "page": 362
+  },
+  {
+    "id": "ch26-study-recall-2",
+    "chapter": "26",
+    "front": "To what degree of certainty must causation be shown in a malpractice claim, and what can break the chain of causation?",
+    "back": "The plaintiff must persuade the jury to a reasonable (not absolute) degree of medical certainty. Besides showing \"but for\" causation, there must be no intervening, superseding (not reasonably foreseeable) force, such as the patient's own suicide in the chapter's example (p363).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p363",
+    "page": 363
+  },
+  {
+    "id": "ch26-study-recall-3",
+    "chapter": "26",
+    "front": "May a clinician deviate from a relevant clinical practice guideline (CPG) for a particular patient?",
+    "back": "Deviations from relevant CPGs may be permissible for particular patients, but the clinician should document the justification for the deviation; courts increasingly admit validated guidelines as evidence for either side (p364).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p364",
+    "page": 364
+  },
+  {
+    "id": "ch26-study-recall-4",
+    "chapter": "26",
+    "front": "Which three elements must be present for a patient's medical decision to be legally valid?",
+    "back": "The decision must be voluntary, informed, and made by a competent, capable decision maker (p364).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p364",
+    "page": 364
+  },
+  {
+    "id": "ch26-study-recall-5",
+    "chapter": "26",
+    "front": "What are the two competing standards for how much information must be disclosed for informed consent?",
+    "back": "The reasonable professional (medical custom) standard requires what a reasonable, prudent professional would disclose; the materiality (patient orientation) standard requires information that might make a difference to the decision of a reasonable patient; in the US the states are approximately evenly split (p364–365).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p364",
+    "page": 364
+  },
+  {
+    "id": "ch26-study-recall-6",
+    "chapter": "26",
+    "front": "Is spoken express consent legally adequate, and when should a separate signed form be considered?",
+    "back": "In the US, with a small number of statutory exceptions, spoken express consent is legally adequate if given voluntarily, competently and with sufficient information. For particularly intrusive or risky interventions, consider a separate signed form in addition to a progress note (p365). Israeli law requires written consent for the treatments listed in the First Schedule of the Patient's Rights Law (see the Israeli consent section).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p365",
+    "page": 365
+  },
+  {
+    "id": "ch26-study-recall-7",
+    "chapter": "26",
+    "front": "What five questions make up the functional assessment of decisional capacity?",
+    "back": "Can the person communicate a decision; give reasons for it; are the reasons logical and factually accurate; do they appreciate that the risks and benefits apply to them; and do they comprehend the practical implications. Capacity is judged on a decision-specific basis and may fluctuate (p365).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p365",
+    "page": 365
+  },
+  {
+    "id": "ch26-study-recall-8",
+    "chapter": "26",
+    "front": "What is the modern standard for surrogate decision-making, and what did it replace?",
+    "back": "The modern approach is substituted judgment whenever realistically feasible: the surrogate makes the decision the patient would make from the patient's own preferences and values, replacing the older best interests standard (p366).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p366",
+    "page": 366
+  },
+  {
+    "id": "ch26-study-recall-9",
+    "chapter": "26",
+    "front": "When family members irreconcilably disagree about an incapacitated patient's care, what should be tried before starting court guardianship?",
+    "back": "Guardianship should not be started unless and until less formal approaches, such as mediation or consultation with an institutional ethics committee or ethics consultation service, have been exhausted (p366).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p366",
+    "page": 366
+  },
+  {
+    "id": "ch26-study-recall-10",
+    "chapter": "26",
+    "front": "In which driving or firearm situation may the duty of confidentiality be outweighed by danger to others?",
+    "back": "Confidentiality may be outweighed when a patient with serious sensory or cognitive impairments insists on continuing to drive, or keeps loaded firearms at home (p367).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p367",
+    "page": 367
+  },
+  {
+    "id": "ch26-study-recall-11",
+    "chapter": "26",
+    "front": "In the US, how does an immediate durable power of attorney for health care differ from a springing one?",
+    "back": "An immediate power takes effect as soon as the agent is named; in a springing power, authority transfers to the agent only on a specified future event, such as a declaration of incapacity by a designated number of examining physicians, and the patient should be told so he can protest (p366).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p366",
+    "page": 366
+  },
+  {
+    "id": "ch26-study-recall-12",
+    "chapter": "26",
+    "front": "Is capacity the same as competence, and does a low cognitive screening score settle capacity?",
+    "back": "No. Capacity is a clinical, decision-specific judgment; competence is a legal finding made by a court (p152). Standard cognitive tests correlate poorly with the capacity to consent to a specific intervention (Harrison 22e, p3877).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p152",
+    "page": 152,
+    "readChapter": "10"
   },
   {
     "id": "ch28-study-1",
