@@ -16276,7 +16276,7 @@
     "id": "ch70-study-1",
     "chapter": "70",
     "front": "When in a serious illness can palliative care begin?",
-    "back": "At diagnosis or when frailty and cumulative chronic illness create needs. It can accompany disease-directed treatment (p1079, p1086).",
+    "back": "Palliative care can begin at diagnosis of serious or advanced illness or when advancing frailty and cumulative multimorbidity create escalating needs, alongside disease-directed and rehabilitative treatment (p1079, p1086).",
     "questionIds": [],
     "recallKeys": [
       "70s:1"
@@ -16289,7 +16289,7 @@
     "id": "ch70-study-2",
     "chapter": "70",
     "front": "What domains belong in the initial assessment beyond bodily symptoms?",
-    "back": "Psychological and spiritual distress, function, cognition, family or caregiver needs and the patient's priorities (p1077–1079).",
+    "back": "Assess psychological and spiritual distress, functional and cognitive status, caregiver strain and support needs, home environment, and the patient's goals, values, and priorities (p1077–p1079).",
     "questionIds": [],
     "recallKeys": [
       "70s:2"
@@ -16302,7 +16302,7 @@
     "id": "ch70-study-3",
     "chapter": "70",
     "front": "Which admission-history finding is a day-one consultation trigger?",
-    "back": "More than one admission for the same reason in the last several months in a patient with life-threatening or life-limiting illness (p1082).",
+    "back": "In a patient with a life-threatening or life-limiting condition, more than one admission for the same reason in the last several months is an unconditional admission day-1 consultation trigger (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:3"
@@ -16315,7 +16315,7 @@
     "id": "ch70-study-4",
     "chapter": "70",
     "front": "When do physical or psychological symptoms (such as pain or delirium) trigger inpatient palliative care consultation?",
-    "back": "When physical or psychological symptoms are difficult to control; a diagnosis or opioid prescription alone does not establish uncontrolled distress, so assess symptom severity and response to treatment (p1082).",
+    "back": "They trigger consultation when physical or psychological symptoms are difficult to control; an opioid prescription or delirium diagnosis alone does not prove uncontrolled distress, so assess symptom severity and response to primary management (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:4"
@@ -16327,8 +16327,8 @@
   {
     "id": "ch70-study-5",
     "chapter": "70",
-    "front": "Which changes illustrate failure to thrive in the admission figure?",
-    "back": "Functional decline, anorexia and weight loss (p1082).",
+    "front": "Which changes illustrate failure to thrive on admission screening?",
+    "back": "Functional decline, anorexia, and weight loss define the failure-to-thrive admission day-1 consultation trigger (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:5"
@@ -16341,7 +16341,7 @@
     "id": "ch70-study-6",
     "chapter": "70",
     "front": "What social circumstances can justify consultation at admission?",
-    "back": "A complex home environment or a difficult transition across settings can compromise the care plan (p1082).",
+    "back": "A complex home environment or a difficult transition across care settings that threatens safety or continuity of the care plan (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:6"
@@ -16354,7 +16354,7 @@
     "id": "ch70-study-7",
     "chapter": "70",
     "front": "What time horizon does the surprise question use?",
-    "back": "The clinician considers whether death within 12 months would be surprising. It prompts assessment on admission and later (p1082).",
+    "back": "The clinician asks whether death within 12 months would be surprising (\"No\" prompts palliative assessment); it applies on both admission day 1 and subsequent hospital days (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:7"
@@ -16367,7 +16367,7 @@
     "id": "ch70-study-8",
     "chapter": "70",
     "front": "Which ICU duration appears in the later-days pathway?",
-    "back": "A stay longer than 7 days (p1082).",
+    "back": "An intensive care unit length of stay of ≥7 days per the Center to Advance Palliative Care consensus criteria (Weissman & Meier 2011; Hazzard prints >7 days) (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:8"
@@ -16380,7 +16380,7 @@
     "id": "ch70-study-9",
     "chapter": "70",
     "front": "Which communication needs prompt later inpatient consultation?",
-    "back": "Clarifying treatment goals or resuscitation preferences and helping the team and family interpret prognosis (p1082).",
+    "back": "Clarification of goals of care or resuscitation preferences and assistance with prognostication on subsequent hospital days (p1082).",
     "questionIds": [],
     "recallKeys": [
       "70s:9"
@@ -16393,7 +16393,7 @@
     "id": "ch70-study-10",
     "chapter": "70",
     "front": "What advantage does an outpatient clinic offer after discharge?",
-    "back": "Continuity for symptom management, advance planning and caregiver support while disease-directed treatment can continue (p1083).",
+    "back": "Outpatient palliative clinics preserve longitudinal continuity for symptom relief, advance care planning, performance-status maintenance, and caregiver support while disease-directed therapy continues, reducing hospital and post-acute facility days (p1083).",
     "questionIds": [],
     "recallKeys": [
       "70s:10"
@@ -16406,7 +16406,7 @@
     "id": "ch70-study-11",
     "chapter": "70",
     "front": "What happens when mobility worsens after a clinic referral?",
-    "back": "The patient may lose access despite increasing needs. A bridge to home or facility-based services can preserve continuity (p1083).",
+    "back": "Functionally declining patients often lose access to clinic visits despite rising needs; linking clinics to hospital or hospice bridge programs that extend care into homes and facilities prevents a continuity gap (p1083).",
     "questionIds": [],
     "recallKeys": [
       "70s:11"
@@ -16419,7 +16419,7 @@
     "id": "ch70-study-12",
     "chapter": "70",
     "front": "Why might someone who is homebound need specialist support before hospice?",
-    "back": "Symptoms, medication decisions, caregiver strain and advance planning may be substantial despite uncertain eligibility for hospice (p1084).",
+    "back": "Completely homebound older adults have an approximately 40% 2-year mortality and carry high symptom, medication-management, caregiver-strain, and advance care planning burdens even when their prognosis is uncertain or they do not qualify for hospice (p1084).",
     "questionIds": [],
     "recallKeys": [
       "70s:12"
@@ -16432,7 +16432,7 @@
     "id": "ch70-study-13",
     "chapter": "70",
     "front": "What should the ideal home model offer during crises?",
-    "back": "Coordination with primary care, round-the-clock clinician access, symptom management and caregiver guidance and respite (p1084).",
+    "back": "Integration with home-based primary/geriatric care, a six-discipline interdisciplinary team, 24/7 clinician access for acute crises, timely medication access, symptom control, caregiver coaching, and respite care (p1084).",
     "questionIds": [],
     "recallKeys": [
       "70s:13"
@@ -16445,7 +16445,7 @@
     "id": "ch70-study-14",
     "chapter": "70",
     "front": "Which barriers complicate palliative care in long-term care facilities?",
-    "back": "Unpredictable trajectories, transitions, staffing constraints and payment arrangements can limit consistent access (p1085).",
+    "back": "Unpredictable noncancer trajectories delaying hospice referral, frequent acute-care transfers with unclarified goals, high staff turnover undermining education, and institutional incentives favoring restorative interventions (intravenous hydration, feeding tubes) over comfort care (p1085).",
     "questionIds": [],
     "recallKeys": [
       "70s:14"
@@ -16458,7 +16458,7 @@
     "id": "ch70-study-15",
     "chapter": "70",
     "front": "What should be handed over when the place of care changes?",
-    "back": "The patient's preferences and goals, symptom issues, available caregiver and community support, and a plan for ongoing reassessment (p1078–1079, p1082–1084).",
+    "back": "Documented goals, values, and resuscitation preferences, the active symptom-control and deprescribing plan, available caregiver and community supports, who will respond to deterioration, and a plan for ongoing reassessment (p1078–p1079, p1082–p1084).",
     "questionIds": [],
     "recallKeys": [
       "70s:15"
