@@ -7220,8 +7220,8 @@
   {
     "id": "ch15-quiet-delirium",
     "chapter": "15",
-    "front": "A quiet ED patient abruptly loses track of questions. Which delirium subtype is easiest to miss, and what may follow hospitalization?",
-    "back": "Hypoactive delirium is more common and less often recognized than the agitated form. Delirium is associated with cognitive and functional decline and later depression. Investigate the trigger. Hazzard 8e, p. 209.",
+    "front": "A quiet, drowsy older ED patient abruptly loses track of questions. Which delirium subtype is more common yet easier to miss, what is the ED prevalence range, and what outcomes follow?",
+    "back": "Hypoactive delirium outnumbers hyperactive delirium in older ED adults yet is missed far more often (ED delirium affects 6%–38% of adults >65; male sex is a risk factor). It is associated with longer hospital stay, cognitive and functional decline, and post-hospital depression; screen with 4AT, bCAM, or RASS and hunt for the acute precipitant. Hazzard 8e, pp. 209–210, Table 15-3.",
     "page": 209,
     "anchor": "exam-p209-mcq-c040b7a76725684cad927088",
     "questionIds": [
@@ -7233,7 +7233,7 @@
     "id": "ch15-amt4-items",
     "chapter": "15",
     "front": "Which four questions are scored in the 4AT’s AMT4, and where does asking the patient’s name fit?",
-    "back": "Age, birth date, current place and current year. Asking for name and address may help assess alertness in another 4AT component. Figure 15-2 begins on p. 210 and shows these items on p. 211.",
+    "back": "Age, date of birth, place (name of hospital or building), and current year (0 mistakes = 0, 1 = 1, ≥2 or untestable = 2). Asking name and address assists [1] Alertness rating (normal or mild sleepiness <10 s after waking = 0; clearly abnormal = 4) and is NOT an AMT4 item. Hazzard 8e, Figure 15-2, p. 211; 4AT v1.2.",
     "page": 211,
     "anchor": "exam-p211-mcq-b345342fb42d42167d25ca2b",
     "questionIds": [
@@ -7244,8 +7244,8 @@
   {
     "id": "ch15-cam-baseline",
     "chapter": "15",
-    "front": "After a hip fracture a resident is disoriented and cannot say the months backward. What information is essential before calling the CAM positive?",
-    "back": "Establish an acute change or fluctuating course. CAM also requires inattention plus disorganized thinking or altered consciousness. A failed UB-2 leads to a second-stage assessment. Hazzard 8e, pp. 211, 884.",
+    "front": "After a hip fracture a nursing-home resident is drowsy, disoriented, and fails months backward. Why can neither CAM nor UB-2 alone diagnose delirium yet?",
+    "back": "CAM requires Feature 1 (acute onset and fluctuating course from collateral baseline history) plus inattention and either disorganized thinking or altered consciousness; it is not a point score. A failed UB-2 only triggers the 3D-CAM interview, and on 4AT a subtotal of 3 (AMT4 + attention) is possible cognitive impairment (1–3) until alertness (<10 s cutoff) and acute-change history are known; manage prudently as delirium while obtaining collateral history. Hazzard 8e, pp. 211, 880, 884, Table 58-3.",
     "page": 211,
     "anchor": "exam-p211-mcq-8c8695c6e0e9292f086c2501",
     "questionIds": [
@@ -7255,8 +7255,8 @@
   {
     "id": "ch15-amt4-contexts",
     "chapter": "15",
-    "front": "In which three ED assessments does the AMT4 appear, and how does the meaning of an error change?",
-    "back": "It contributes to the 4AT delirium score, flags dementia risk in a stand-alone screen and helps judge an abuse history in Senior Aid. It does not assess depression or suicide risk. Hazzard 8e, pp. 211–214.",
+    "front": "In which three ED screens does the AMT4 appear, how does scoring differ, and where does it NOT belong?",
+    "back": "It appears in (1) 4AT delirium screening (graded 0/1/2), (2) stand-alone ED dementia screening (any error <4/4 = high risk), and (3) Senior Aid elder-abuse screening (initial check of self-report reliability). It tests orientation/cognition, NOT mood, so it does NOT belong in inpatient depression or suicide screening. Hazzard 8e, pp. 211–214, Figures 15-2 to 15-4.",
     "page": 212,
     "anchor": "exam-p212-mcq-be0342d1614ce894a9a67d87",
     "questionIds": [
@@ -7266,8 +7266,8 @@
   {
     "id": "ch15-yearbook",
     "chapter": "15",
-    "front": "מהו היחס בין שיעורי הביקורים במיון של בני 85 ומעלה ובני 65–74, ומהו המכנה?",
-    "back": "בשנת 2022 נרשמו 1,046.8 לעומת 419.0 ביקורים לכל אלף בני קבוצת הגיל, כלומר פי 2.5 בקירוב. אדם יכול לבקר יותר מפעם אחת. שנתון ברוקדייל 2024, עמ׳ 135, לוח 2.21 בעמ׳ 164.",
+    "front": "מהו היחס בין שיעורי הביקורים במיון של בני 85 ומעלה ובני 65–74 בישראל, מהו המכנה, ומה לגבי שיעורי האשפוז הכללי?",
+    "back": "בנתוני 2022 (זהים בשנתונים 2024 ו־2025) נרשמו 1,046.8 לעומת 419.0 ביקורים לכל 1,000 נפש (פי 2.5 בקירוב; אדם שביקר חוזר נספר בכל ביקור, 22.2% ביקורים חוזרים בתוך חודש). גם שיעור האשפוז הכללי עולה עם הגיל (282←660 ל־1,000 ב־2022; 283←588 ב־2023), המחלקה השכיחה היא פנימית (41.2% ב־2022; 44.0% ב־2023) ולא גריאטריה. שנתון ברוקדייל 2024, עמ׳ 135–136; שנתון 2025, עמ׳ 133–134.",
     "page": 135,
     "anchor": "ch15-il-yearbook",
     "questionIds": [
@@ -7278,8 +7278,8 @@
   {
     "id": "ch15-safeguarding",
     "chapter": "15",
-    "front": "מטופל חסר ישע זקוק לאשפוז ויש חשד שהמטפל הזניח אותו. מה קובע נוהל משרד הבריאות לגבי הגנה ודיווח?",
-    "back": "יש לדווח בהקדם לעובד סוציאלי שמונה לפי חוק או למשטרה. כשנדרש אשפוז עקב הפגיעה, מאשפזים ל־24 שעות לפחות או נוקטים אמצעים מיידיים אחרים להגנה. מתאמים שחרור עם פקיד הסעד והצוות. חוזר 22/03, עמ׳ 6.",
+    "front": "זקן חסר ישע זקוק לאשפוז עקב חשד להזנחה מצד בנו האפוטרופוס, והבן מבקש לשחררו. מה קובע חוזר מנכ״ל 22/03?",
+    "back": "חתימת האפוטרופוס אינה גוברת כשחשד ההזנחה מופנה כלפיו, והיעדר חבלות אינו שולל הזנחה. בודקים ביחידות, מערבים עובד סוציאלי, מדווחים בהקדם לעו״ס לפי חוק (פקיד סעד) או למשטרה, ומאשפזים ל־24 שעות לפחות (או נוקטים אמצעי הגנה מיידיים אחרים); שחרור מתואם עם פקיד הסעד והצוות. חוזר מנכ״ל 22/03, עמ׳ 2 ו־6, סעיפים 1.2, 8–10.",
     "page": 6,
     "anchor": "ch15-il-protection",
     "questionIds": [
@@ -7290,8 +7290,8 @@
   {
     "id": "ch15-function",
     "chapter": "15",
-    "front": "What distinction matters more than the identity of a paid caregiver when assessing function after an ED visit?",
-    "back": "Compare prior ADLs and mobility with what the patient can do now. Ask what assistance exists in practice. Available ED vulnerability instruments have limited accuracy for subsequent loss of function. Hazzard 8e, pp. 214, 217.",
+    "front": "When assessing post-ED functional-decline risk, what domains matter beyond a paid caregiver's origin, and how accurate are ED vulnerability tools?",
+    "back": "Compare premorbid ADLs/mobility with current function alongside cognition, comorbidities, polypharmacy (>3 drugs in ISAR; ≥5 in TRST), mood, and social isolation (Figure 15-1B); needing a live-in caregiver signals baseline dependence. Generic ED vulnerability tools (ISAR, TRST, VIP) lack accuracy to separate high- or low-risk subsets (LR+ ~0.98–1.40). Hazzard 8e, pp. 209, 214, 217, Table 15-4.",
     "page": 214,
     "anchor": "ch15-vulnerability",
     "questionIds": [
@@ -7301,8 +7301,8 @@
   {
     "id": "ch15-senior-aid",
     "chapter": "15",
-    "front": "A patient cannot give a reliable account of possible mistreatment. What follows the Senior Aid interview?",
-    "back": "Perform the physical assessment, looking for patterned injuries and possible neglect. Integrate the findings with the account, presenting complaint and observations before deciding whether to suspect abuse. Hazzard 8e, p. 214.",
+    "front": "During Senior Aid screening, the clinician completes AMT4 and six 6-month abuse questions but is NOT confident in the patient's self-report. What is the next step?",
+    "back": "Proceed directly to the structured physical assessment for highly suggestive signs (unusual/multiple/large bruises, intentional burns, patterned injuries, intentional abrasions/lacerations, neglect), suggestive signs (dehydration, poorly controlled illness, malnutrition, tenderness/swelling), and specific circumstances (genital trauma, concerning fractures, unusual delay in care) before deciding suspicion. Hazzard 8e, p. 214, Figure 15-4; Platts-Mills 2020 (sens 94.1%, spec 84.3%).",
     "page": 214,
     "anchor": "exam-p214-mcq-be0342d1614ce894a9a67d87",
     "questionIds": [
@@ -7312,8 +7312,8 @@
   {
     "id": "ch15-informant",
     "chapter": "15",
-    "front": "Which cognitive screen adds information when a highly educated patient still passes a bedside performance test?",
-    "back": "Caregiver AD8 asks a knowledgeable informant about change in everyday cognition. Two affirmative responses suggest increased risk, prompting evaluation and discharge support. Hazzard 8e, pp. 212–213.",
+    "front": "A highly educated ED patient passes AMT4 and Ottawa 3DY after a minor fall, but the spouse reports 2 years of worsening bill-paying and story repetition. What is the next step—and should you admit?",
+    "back": "Administer the informant Caregiver AD8 (8 baseline-change items; ≥2 = high dementia risk), which avoids the education-related false negatives of AMT4/O3DY. Do NOT admit reflexively for a dementia workup in a medically stable patient: ED dementia screens are non-diagnostic (most LR+ 1–4) and do not guide admission—adapt discharge instructions, medicines, and outpatient follow-up instead. Hazzard 8e, pp. 212–213, Figure 15-3.",
     "page": 213,
     "anchor": "ch15-ad8",
     "questionIds": [
@@ -7323,8 +7323,8 @@
   {
     "id": "ch15-equipped",
     "chapter": "15",
-    "front": "What are the three components of EQUiPPED, and which outcome did the VA hospitals measure?",
-    "back": "Clinician education, individual prescribing feedback and electronic decision support. Four VA hospitals reported a sustained reduction in potentially inappropriate prescribing at one year. Hazzard 8e, p. 218. Communicate emergency-department deprescribing changes to the patient's usual clinicians.",
+    "front": "What are the three components of EQUiPPED, and what outcome did it achieve?",
+    "back": "Clinician education, individual provider prescribing feedback, and electronic clinical decision support (guided by Beers Criteria, updated 2023). Across four Veterans Affairs hospitals, EQUiPPED produced a sustained 1-year reduction in potentially inappropriate medication prescribing; communicate ED deprescribing recommendations to the patient's usual clinician. Hazzard 8e, pp. 217–218; Stevens 2017.",
     "page": 218,
     "anchor": "ch15-equipped",
     "questionIds": [
@@ -7337,8 +7337,8 @@
   {
     "id": "ch15-staffing",
     "chapter": "15",
-    "front": "How can a department make a geriatric care protocol actionable without a dedicated older-adult unit?",
-    "back": "Train the team, identify syndrome-specific goals and match staffing to the intervention. For medication safety, include a pharmacist with geriatric prescribing expertise. Hazzard 8e, p. 208.",
+    "front": "Under ACEP Geriatric ED Accreditation (GEDA), what matters more than physical remodeling—and what two initiatives explicitly do NOT qualify on their own?",
+    "back": "Syndrome-focused continuing education (delirium, dementia, falls, frailty, elder abuse, polypharmacy), matched interdisciplinary staffing (e.g., 24/7 ED pharmacist for polypharmacy QI), and locally adapted protocols matter more than physical space. Using an octogenarian MI/stroke case to review a new drug/device is NOT geriatric CME, and a generic hospital-wide urinary catheter policy is NOT a geriatric protocol unless adapted to Table 15-2 outcomes. Hazzard 8e, pp. 207–209, Tables 15-1 & 15-2.",
     "page": 208,
     "anchor": "ch15-staffing",
     "questionIds": [
@@ -7348,8 +7348,8 @@
   {
     "id": "ch15-repeat-falls",
     "chapter": "15",
-    "front": "After treating an injury from recurrent falls, what domains should the team reassess?",
-    "back": "Look at balance and gait, medicines, standing blood pressure, vision, footwear and home hazards. ED trials show different results for medication reduction alone and coordinated PT/pharmacy interventions. Hazzard 8e, pp. 120–121, 213–215.",
+    "front": "After treating an injury from recurrent ED falls, why is an abnormal cognitive screen NOT the 'primary explanation', and how do ED fall-prevention trials compare?",
+    "back": "ED cognitive screens never diagnose dementia, and falls are multifactorial (balance/gait, orthostasis, vision, sedating drugs, home hazards; 36%–50% have recurrent fall, ED revisit, or death within 1 year). Stand-alone ED deprescribing (IMPROveFALL, 35% withdrawal failure) did NOT cut 12-month falls and primary-care STRIDE did NOT cut serious fall injuries, whereas brief individualized ED PT + pharmacy (GAPcare) cut all-cause (IRR 0.47) and fall-related (IRR 0.34) 6-month ED revisits. Hazzard 8e, pp. 213–216, Figure 15-5.",
     "page": 213,
     "anchor": "ch15-falls",
     "questionIds": [
@@ -7359,8 +7359,8 @@
   {
     "id": "ch15-night-toileting",
     "chapter": "15",
-    "front": "Which environmental changes address both the distance and the visibility hazards of repeated nighttime toileting?",
-    "back": "Provide a bedside commode and adequate light for the transfer. A loose mat introduces a trip hazard. Hazzard 8e, Table 15-1, p. 209, and Table 47-3, p. 702.",
+    "front": "Which Table 15-1 ED infrastructure bundle specifically reduces fall risk—and how does lighting differ from the delirium bundle?",
+    "back": "Non-skid floors, hallway handrails, aisle lighting, and a bedside commode target fall risk (avoid loose mats, Table 47-3). By contrast, skylights/diurnal lighting, soundproof curtains, clocks/signage, and padded stretchers target delirium, orientation, sleep, and pressure ulcers. Hazzard 8e, p. 209, Table 15-1; p. 702, Table 47-3.",
     "page": 209,
     "anchor": "ch15-toileting",
     "questionIds": [
@@ -7370,8 +7370,8 @@
   {
     "id": "ch15-observation",
     "chapter": "15",
-    "front": "When can an ED observation unit help with disposition?",
-    "back": "When treatment response, selected tests or consultations, or transition support can clarify whether a medically stable patient may leave safely. Hazzard 8e, p. 218.",
+    "front": "What role and timing distinguish an ED observation unit from post-acute rehabilitation for an older adult?",
+    "back": "An ED observation unit operates BEFORE (and as an alternative to) inpatient admission as a short-stay unit (>30% of admissions are adults ≥65) giving time to assess treatment response, complete targeted tests or brief consultations, and arrange safe discharge or admission. Prolonged rehabilitation occurs AFTER an inpatient hospital stay in a rehabilitation ward, not in ED observation. Hazzard 8e, p. 218; Southerland 2019.",
     "page": 218,
     "anchor": "ch15-observation",
     "questionIds": [
@@ -8824,7 +8824,7 @@
     "page": 1676,
     "anchor": "ch104-vaccine-history",
     "front": "An 85-year-old entering long-term care cannot document a pneumococcal vaccine. What determines the next step?",
-    "back": "Check records, then vaccinate according to the schedule for unknown status. Age and chronic heart or lung disease increase the risk of invasive illness. Prior pneumonia does not identify the vaccine needed. Israel introduced PCV20 in place of PCV13 in February 2025. Hazzard 8e, p. 1676, and Israel Ministry of Health.",
+    "back": "Check records, then vaccinate according to the unknown-status schedule—prior pneumonia neither documents immunization nor replaces vaccination. Age and chronic heart or lung disease raise invasive disease risk. Current schedules use PCV20 or PCV21 (ACIP lowered routine PCV to ≥50 years in Oct 2024/Jan 2025; Israel MoH replaced PCV13 with PCV20 on Feb 1, 2025). Hazzard 8e, p. 1676; ACIP MMWR Jan 2025; Israel MoH.",
     "questionIds": [
       "mcq-4022e7f03af5b3eaeb7ba769"
     ]
@@ -8834,8 +8834,8 @@
     "chapter": "104",
     "page": 1668,
     "anchor": "ch104-nutrition",
-    "front": "Does a serum albumin of 3.2 g/dL rule out impaired vaccine response? How does low B12 fit?",
-    "back": "No. Hazzard describes weaker responses in outpatients with albumin 3.0–3.5 g/dL. Low B12 also correlated with weaker pneumococcal polysaccharide antibody responses in a small study. Neither finding predicts an individual vaccine failure. Hazzard 8e, p. 1668, and PMID 8554224.",
+    "front": "Does a serum albumin of 3.2 g/dL rule out impaired vaccine response? How does low vitamin B12 fit?",
+    "back": "No. Hazzard describes weaker vaccine responses in outpatients even with mild protein–energy malnutrition (albumin 3.0–3.5 g/dL), though albumin also falls with inflammation and cannot alone diagnose malnutrition. A small prospective study also linked low vitamin B12 to weaker pneumococcal polysaccharide antibody responses. Replete documented deficiencies rather than giving indiscriminate supplements. Hazzard 8e, p. 1668; Fata et al., Ann Intern Med 1996 (PMID 8554224).",
     "questionIds": [
       "mcq-80b1b47e42e14b119b805b9f"
     ]
@@ -8845,8 +8845,8 @@
     "chapter": "104",
     "page": 1673,
     "anchor": "ch104-shock-cdi",
-    "front": "Toxin-positive diarrhea, creatinine 2 mg/dL and blood pressure 82/45 mmHg. Which finding changes the route of CDI therapy?",
-    "back": "Hypotension indicates fulminant CDI. Give enteral vancomycin with IV metronidazole and resuscitate. If ileus interferes with delivery, consider rectal vancomycin. Assess early for surgical complications. Hazzard 8e, p. 1673, Table 104-1, and SHEA (Society for Healthcare Epidemiology of America)/IDSA (Infectious Diseases Society of America) Table 1.",
+    "front": "Toxin-positive diarrhea, WBC 18,700/µL, creatinine 2 mg/dL, and BP 82/45 mmHg. Which finding changes the route of CDI therapy?",
+    "back": "Hypotension alone defines fulminant CDI (alongside shock, ileus, or toxic megacolon). Give high-dose enteral vancomycin (500 mg PO or NG every 6 hours) plus IV metronidazole (500 mg every 8 hours), resuscitate, add rectal vancomycin (500 mg every 6 hours) if ileus is present, avoid antiperistaltics, and obtain early surgical consultation. Hazzard 8e, p. 1673, Table 104-1; Harrison 22e, Table 139-2; AGA 2026, Advice 3 & 10.",
     "questionIds": [
       "mcq-2f8468da786ef8f8b77c15fe"
     ]
@@ -8857,7 +8857,7 @@
     "page": 1672,
     "anchor": "ch104-stable-cdi",
     "front": "A stable 87-year-old develops diarrhea and a positive stool toxin on cefuroxime. Is stopping cefuroxime sufficient?",
-    "back": "Stop unnecessary cefuroxime and treat the active CDI. Oral vancomycin is suitable among the offered drugs. Fidaxomicin is preferred when feasible for initial nonfulminant CDI. Hazzard 8e, p. 1672, Table 104-1, and SHEA (Society for Healthcare Epidemiology of America)/IDSA (Infectious Diseases Society of America) 2021.",
+    "back": "No—stop unnecessary cefuroxime AND start oral CDI therapy. In current practice (IDSA/SHEA 2021, AGA 2026, Harrison 22e), fidaxomicin 200 mg PO BID × 10 d is preferred first-line for initial nonfulminant CDI because relapse is lower, and oral vancomycin 125 mg PO QID × 10 d is an acceptable alternative (Hazzard's first-line choice). Do not use metronidazole outside fulminant disease. Hazzard 8e, p. 1672, Table 104-1; IDSA/SHEA 2021; AGA 2026, Advice 4.",
     "questionIds": [
       "mcq-a7798f290b31f35764fbf6d8"
     ]
@@ -8868,7 +8868,7 @@
     "page": 1675,
     "anchor": "exam-p1675-mcq-9314de1137fde9d2d0386670",
     "front": "Which is the main age-specific difference in CDI: treatment protocol, carriage progressing to symptoms, or recurrence?",
-    "back": "Recurrence is more frequent in older adults. Severity and prior episodes guide treatment. The chapter estimates about 15% of asymptomatic carriers became symptomatic following antibiotics. Hazzard 8e, p. 1675.",
+    "back": "Recurrence risk after treatment is much greater in adults >65 years than in younger adults (15%–30% overall). Treatment regimens follow severity and episode number, not age. Hazzard estimates ~15% of asymptomatic carriers develop symptomatic CDI after antibiotics (prospective studies in Harrison 22e show asymptomatic colonization without prior CDI actually lowers CDI risk). Note: bezlotoxumab was given during active CDI treatment—not before later antibiotics—and is now discontinued. Hazzard 8e, p. 1675; Harrison 22e, pp. 1083–1085.",
     "questionIds": [
       "mcq-9314de1137fde9d2d0386670"
     ]
@@ -8878,8 +8878,8 @@
     "chapter": "104",
     "page": 1675,
     "anchor": "exam-p1675-mcq-1eb064d03b4a7940c7ca9ab5",
-    "front": "A 78-year-old with one resolved CDI episode needs antibiotics for pneumonia. What changed in prevention guidance after June 2026?",
-    "back": "AGA advises against routine vancomycin during other antibiotics for CDI prevention. Hazzard describes a benefit, and 2021 ACG guidance allowed consideration in selected high-risk patients. Treat new compatible diarrhea if it develops. Hazzard 8e, p. 1675, and AGA 2026, advice 12.",
+    "front": "A 78-year-old with one resolved CDI episode needs systemic antibiotics for pneumonia (no diarrhea). How do Hazzard 8e and AGA 2026 differ on oral vancomycin prophylaxis?",
+    "back": "Hazzard 8e supports oral vancomycin prophylaxis in high-risk older adults needing another antibiotic course (citing recurrence reduced from 26% to 4%). Current practice (AGA 2026, Advice 12) advises AGAINST using oral vancomycin (or probiotics) during systemic antibiotics solely to prevent CDI—narrow exceptions include IBD with prior CDI or low-dose suppressive vancomycin (125 mg daily) after multiple recurrences when microbiota therapy is unsuitable. Hazzard 8e, pp. 1672, 1675; AGA 2026, Advice 9 & 12.",
     "questionIds": [
       "mcq-1eb064d03b4a7940c7ca9ab5"
     ]
@@ -8889,8 +8889,8 @@
     "chapter": "104",
     "page": 1673,
     "anchor": "exam-p1673-mcq-f487d5826d3f57bd7350d653",
-    "front": "After recent admission for CDI, a patient with pneumonia is confused and hypotensive. What do IV and oral vancomycin each contribute?",
-    "back": "IV vancomycin covers MRSA when risk warrants it. Piperacillin–tazobactam covers susceptible gram-negative pathogens. Oral vancomycin adds no lung activity. Evaluate severe community-onset pneumonia, including atypical coverage and specific resistance risks, separately from CDI prevention. Hazzard 8e, pp. 1673, 1675.",
+    "front": "Two weeks after a month-long stay for CDI, an 84-year-old has severe pneumonia with hypotension (no diarrhea). What do IV and oral vancomycin each contribute?",
+    "back": "IV vancomycin achieves systemic/lung levels to cover MRSA alongside IV piperacillin–tazobactam (or cefepime/meropenem), but does not reach the colonic lumen. Oral vancomycin is poorly absorbed, provides ZERO lung coverage, and acts solely in the bowel lumen (used as secondary CDI prophylaxis under Hazzard 8e, though advised against by AGA 2026). Current CAP guidelines also evaluate post-discharge pneumonia as community-onset with atypical coverage and culture-guided de-escalation. Hazzard 8e, pp. 1673, 1675, 1681; AGA 2026.",
     "questionIds": [
       "mcq-f487d5826d3f57bd7350d653"
     ]
@@ -8900,8 +8900,8 @@
     "chapter": "104",
     "page": 1675,
     "anchor": "exam-p1675-mcq-c8b02247f79a908e51cd5f6b",
-    "front": "In an older patient with prolonged unexplained fever, which inflammatory diseases replace lupus in the differential?",
-    "back": "Giant cell arteritis with polymyalgia rheumatica and polyarteritis nodosa. In the pooled series temporal arteritis/PMR was the largest individual grouping at 19% of all cases, although infection was the largest overall category. Hazzard 8e, pp. 1675–1676, Table 104-2.",
+    "front": "In older-adult FUO, which autoimmune diseases replace SLE, and how do infections, inflammatory diseases, and malignancy rank in Table 104-2?",
+    "back": "Giant cell arteritis (GCA; nearly 1 in 6 FUOs at ≥60 years, up to 17%, absent <50 years) and polyarteritis nodosa (PAN, 6%) replace SLE (essentially absent in older FUO cohorts). Memorize Table 104-2's 35 / 28 / 19 split: Infections lead overall (35%), Inflammatory disorders are second (28%, with Temporal arteritis/PMR 19% the largest single named diagnosis), and Malignancy is third (19%, ~1 in 5—NOT >50%). Hazzard 8e, pp. 1668, 1675–1676, Table 104-2; Harrison 22e, pp. 149–153.",
     "questionIds": [
       "mcq-863336ec5faa197f470aa3e6",
       "mcq-c8b02247f79a908e51cd5f6b"
@@ -8912,8 +8912,8 @@
     "chapter": "104",
     "page": 1676,
     "anchor": "exam-p1676-mcq-69627e46d0dee853a8d53e0e",
-    "front": "Can thrombosis cause fever of unknown origin without recurrent pulmonary embolism?",
-    "back": "Yes. Deep venous thrombosis can occasionally cause persistent fever with or without recurrent pulmonary emboli. Hematologic cancer, occult infection, vasculitis and drug fever remain important competing explanations. Hazzard 8e, pp. 1675–1676.",
+    "front": "Can deep venous thrombosis cause fever of unknown origin without recurrent pulmonary embolism?",
+    "back": "Yes. Deep venous thrombosis (DVT) occasionally causes FUO with or without recurrent pulmonary emboli (pulmonary emboli and drug fever together account for ~5% in Table 104-2, and thrombosis/PE appear under miscellaneous FUO causes in Harrison 22e Table 22-2). Infections (35%), inflammatory disorders (28%), and malignancy (19%) remain the top three categories. Hazzard 8e, pp. 1675–1676; Harrison 22e, p. 151.",
     "questionIds": [
       "mcq-69627e46d0dee853a8d53e0e"
     ]
@@ -8923,8 +8923,8 @@
     "chapter": "104",
     "page": 1675,
     "anchor": "exam-p1675-mcq-cb2418301a941a2746f83dca",
-    "front": "A BCG-vaccinated older adult has a positive skin test. What can a subsequent IGRA clarify?",
-    "back": "BCG can produce a false-positive skin test. IGRA is more specific following BCG and needs one blood draw. A positive result still requires assessment for active TB before classifying infection as latent. Hazzard 8e, pp. 1675, 1693–1694.",
+    "front": "A BCG-vaccinated older adult has a positive tuberculin skin test (TST). What can a subsequent IGRA clarify, and what can it NOT answer?",
+    "back": "BCG (and nontuberculous mycobacteria) can cause a false-positive TST. IGRA is unaffected by prior BCG, has higher specificity (~75% vs ~70% sensitivity in Hazzard), and requires only one blood draw (no two-step boosting needed). However, neither IGRA nor TST distinguishes latent TB infection from active TB disease—always exclude active TB clinically and radiographically first. Hazzard 8e, pp. 1675, 1693–1694; Harrison 22e, pp. 1393–1394.",
     "questionIds": [
       "mcq-cb2418301a941a2746f83dca"
     ],
@@ -8938,7 +8938,7 @@
     "page": 1669,
     "anchor": "ch104-afebrile",
     "front": "An older adult has new confusion and poor intake without a high temperature. What prevents both missed infection and overtreatment?",
-    "back": "Recognize that baseline temperature and febrile response may both be lower. Examine for a focus and consider alternative causes. A positive urine culture can reflect asymptomatic bacteriuria. Hazzard 8e, p. 1669.",
+    "back": "Recognize that lower basal body temperature (<37 °C) and a blunted febrile response leave up to one-third of seriously infected seniors below 38 °C. Examine for a focus and evaluate noninfectious causes (dehydration, drugs). Avoid reflexive urine cultures: in older adults with bacteriuria and isolated delirium without local GU or systemic signs, IDSA 2019 recommends evaluating other causes and observing rather than treating ASB. Hazzard 8e, p. 1669; IDSA 2019 ASB Guideline, Rec V.",
     "questionIds": [
       "mcq-e3bc0e4c400793e7d44ff0c7",
       "mcq-9e7eddcbdf67f83af6ca4bec",
@@ -8950,8 +8950,8 @@
     "chapter": "104",
     "page": 1670,
     "anchor": "ch104-dosing",
-    "front": "How can a patient need a full first antibiotic dose and a smaller maintenance dose?",
-    "back": "Rapid therapeutic exposure matters in serious infection. Later drug accumulation depends on clearance, so review renal and hepatic function, interacting drugs and toxicity. Hazzard 8e, pp. 1667, 1670.",
+    "front": "How can an older patient with renal impairment need a full first antibiotic dose and a smaller maintenance dose, and what factors lower blood levels?",
+    "back": "'Start low, go slow' does NOT apply to dose one: rapid therapeutic exposure drives survival in serious infection (especially for concentration-dependent drugs like fluoroquinolones), whereas later maintenance doses are adjusted for renal/hepatic clearance and drug interactions. Four factors can lower systemic blood levels: slowed gastric motility, decreased absorption, increased adipose tissue, and coadministered drugs; separately, poor vascular perfusion blocks local tissue delivery. Hazzard 8e, pp. 1667, 1670; SSC 2026.",
     "questionIds": [
       "mcq-96b896624f8bd5d0a8b42a01",
       "mcq-eb4b7f5bcdaa52d76cfc4c36",
@@ -8963,8 +8963,8 @@
     "chapter": "104",
     "page": 1671,
     "anchor": "ch104-sepsis",
-    "front": "Which likely source changes empirical coverage in an older adult with sepsis and a chronic urinary catheter?",
-    "back": "Urinary or gastrointestinal infection makes gram-negative bacilli especially important. Catheter-associated urinary sepsis can also involve enterococci. Select adequate empirical coverage, obtain informative cultures and narrow as results arrive. Hazzard 8e, pp. 1671–1673, Table 104-1.",
+    "front": "Which pathogens increase with age in sepsis, how does a chronic urinary catheter shape empiric therapy, and what does SSC 2026 recommend for adults ≥65?",
+    "back": "Enteric gram-negative bacilli (GI/GU sources; urinary tract = 1/2–2/3 of E. coli bacteremia) become more common with age, requiring broad initial coverage; catheter-associated urosepsis also requires enterococcal coverage plus early catheter exchange. SSC 2026 recommends antimicrobials within 1 hour for septic shock or probable/definite sepsis (≤3 hours possible sepsis), blood cultures before antibiotics without delay, de-escalation with cultures, and newly suggests initial MAP 60–65 mmHg for septic shock in adults ≥65 years. Hazzard 8e, pp. 1671–1673, Table 104-1; SSC 2026, Recs 7, 14, 16–18.",
     "questionIds": [
       "mcq-31ecf9b8f51a46f23c556d36",
       "mcq-ad6d93ff97243c6f35df10b3"
@@ -8975,8 +8975,8 @@
     "chapter": "104",
     "page": 1674,
     "anchor": "ch104-device",
-    "front": "Why obtain cultures before starting antibiotics in stable suspected prosthetic infection?",
-    "back": "The organism and susceptibility help select therapy and determine whether implant retention is feasible. Distinguish stable patients from those needing immediate sepsis treatment. Consider function, implant stability and surgical risk. Hazzard 8e, pp. 1673–1674.",
+    "front": "Why obtain cultures before starting antibiotics in clinically stable suspected prosthetic joint infection?",
+    "back": "Because biofilm organisms require susceptibility-matched, biofilm-active therapy (e.g., rifampin combinations for staphylococci; fluoroquinolones for gram-negative rods) and pathogen identity guides whether implant retention vs one- or two-step exchange is feasible. Hold empiric antibiotics in stable nonseptic patients to obtain synovial and 3–6 deep surgical tissue cultures; treat empirically only in rare septic presentations. Base strategy on baseline and anticipated function, not age alone. Hazzard 8e, pp. 1673–1674; Harrison 22e, pp. 1066–1067.",
     "questionIds": [
       "mcq-05cff8fb74ea0d99a8f60776"
     ]
@@ -8986,8 +8986,8 @@
     "chapter": "104",
     "page": 1670,
     "anchor": "ch104-adherence",
-    "front": "When does antibiotic dosing frequency become a particular adherence concern?",
-    "back": "Hazzard associates more than two doses per day with poorer adherence. Ask about swallowing, sensory impairment, caregivers and existing medicines before choosing an equally effective simpler schedule. Hazzard 8e, p. 1670.",
+    "front": "At what dosing frequency threshold do studies suggest reduced antibiotic adherence in older adults?",
+    "back": "Greater than twice-daily dosing (three or more doses per day) is associated with reduced adherence in studies cited by Hazzard. Review cognition, swallowing, vision/hearing, caregivers, and polypharmacy, and select an equally effective once- or twice-daily schedule when feasible. Hazzard 8e, p. 1670.",
     "questionIds": [
       "mcq-bf7cb43b526ce8038c0f0cb9"
     ]
@@ -9298,7 +9298,7 @@
     "id": "ch101-anti-ccp",
     "chapter": "101",
     "front": "How do anti-CCP antibodies compare with IgM rheumatoid factor?",
-    "back": "As sensitive (70%–78%) and more specific (88%–96%); unlike RF, they do not appear to increase with normal aging, which makes them useful in older patients. Hazzard 8e, p. 1608.",
+    "back": "As sensitive (70%–78%) and more specific (88%–96%, approaching 95%); unlike RF (which rises after age 60 to 30% by age 90), anti-CCP does not appear to increase with normal aging, making it especially useful in older adults. Hazzard 8e, pp. 1608, 1610; Harrison 22e, p. 2847.",
     "page": 1608,
     "anchor": "p1608",
     "questionIds": [
@@ -9311,8 +9311,8 @@
   {
     "id": "ch101-acr-eular",
     "chapter": "101",
-    "front": "What do the 2010 ACR (American College of Rheumatology)/EULAR (European League Against Rheumatism) RA (rheumatoid arthritis) criteria combine?",
-    "back": "Joint involvement, serology, acute-phase reactants and symptom duration (Table 101-1); the cohorts had mean ages of 46–58, so their use in late-onset RA is not validated. Hazzard 8e, pp. 1607–1608.",
+    "front": "What do the 2010 ACR/EULAR rheumatoid arthritis criteria require, and what are the Table 101-1 misprints?",
+    "back": "Entry requires ≥1 joint with definite clinical synovitis not better explained by another disease; four domains (joints, serology, CRP/ESR, duration ≥6 wk) total ≥6/10 for definite RA (2–10 large joints = 1 pt; low-pos ≤3× ULN = 2, high-pos >3× ULN = 3). Development cohorts averaged 46–58 y (unvalidated in LORA). Book Table 101-1 misprints '>6' and '1–3 large joints'. Hazzard 8e, pp. 1607–1608; Harrison 22e, p. 2847.",
     "page": 1608,
     "anchor": "p1608",
     "questionIds": [
@@ -9322,8 +9322,8 @@
   {
     "id": "ch101-lora-pattern",
     "chapter": "101",
-    "front": "What clinical pattern does Table 101-2 give for late-onset RA (rheumatoid arthritis)?",
-    "back": "More equal sex ratio, acute onset, oligoarticular large proximal joints, systemic features, absent nodules, high ESR and often negative RF (rheumatoid factor). Hazzard 8e, p. 1610.",
+    "front": "What clinical pattern does Table 101-2 give for late-onset rheumatoid arthritis (LORA), and how does the text qualify RF?",
+    "back": "Onset >60 y, roughly 1:1 M:F ratio, acute presentation, oligoarticular (2–6) large/proximal joints (especially shoulders), systemic complaints (weight loss), absent rheumatoid nodules, common sicca, and high ESR. Table 101-2 lists 'often negative RF', whereas the text on p. 1610 notes earlier reports of lower RF in LORA were not confirmed in more recent studies. Hazzard 8e, p. 1610.",
     "page": 1610,
     "anchor": "p1610",
     "questionIds": [
@@ -9333,8 +9333,8 @@
   {
     "id": "ch101-lora-seropositive",
     "chapter": "101",
-    "front": "What does RF (rheumatoid factor) seropositivity mean in late-onset RA (rheumatoid arthritis)?",
-    "back": "As in younger patients, more severe disease, more erosions, worse function and increased mortality. Hazzard 8e, p. 1610.",
+    "front": "What does rheumatoid factor (RF) seropositivity mean in late-onset RA compared with younger-onset RA?",
+    "back": "Shared prognostic rule across both LORA and YORA: RF-seropositive patients have more severe clinical disease, more radiographic bony erosions, worse functional outcome, and increased mortality. Hazzard 8e, p. 1610; Harrison 22e, pp. 2847, 2945.",
     "page": 1610,
     "anchor": "p1610",
     "questionIds": [
@@ -9344,8 +9344,8 @@
   {
     "id": "ch101-tb-before-anti-tnf",
     "chapter": "101",
-    "front": "What testing precedes anticytokine therapy in RA (rheumatoid arthritis)?",
-    "back": "Tuberculosis skin testing or an interferon-γ release assay and a chest x-ray, because tuberculosis usually reflects reactivation of latent infection. Hazzard 8e, p. 1617.\nCurrent practice (not the book): Check hepatitis B status before a biologic DMARD, including anti-TNF (tumor necrosis factor) therapy. HBsAg, anti-HBc and anti-HBs guide prophylaxis or monitoring with the appropriate specialist. Assess latent tuberculosis separately. EULAR (European League Against Rheumatism), 2022 (published 2023).",
+    "front": "What infection screening precedes anticytokine (anti-TNF) therapy in rheumatoid arthritis?",
+    "back": "Screen all patients for latent tuberculosis with a Mantoux tuberculin skin test or interferon-gamma release assay (IGRA) plus a chest radiograph (treat LTBI ≥1 month before starting anti-TNF if positive), and screen for viral hepatitis (especially hepatitis B: HBsAg, anti-HBc, anti-HBs) to guide prophylaxis or monitoring. Hazzard 8e, p. 1617; Harrison 22e, pp. 2850–2851; EULAR 2022.",
     "page": 1617,
     "anchor": "p1617",
     "questionIds": [
@@ -9355,8 +9355,8 @@
   {
     "id": "ch101-methotrexate-flu-vaccine",
     "chapter": "101",
-    "front": "How does the chapter handle methotrexate around influenza vaccination?",
-    "back": "Influenza and pneumococcal vaccines are given as for the general population. Stopping methotrexate for 2 weeks after influenza vaccination may improve the response without a significant increase in disease activity. Hazzard 8e, p. 1619.",
+    "front": "How should methotrexate be managed around seasonal influenza vaccination?",
+    "back": "Give influenza vaccine without delay (high-dose or adjuvanted conditionally preferred at age ≥65 y). Holding methotrexate for 2 weeks after influenza vaccination may improve antibody response without significantly increasing RA activity if disease is stable; if active, vaccinate and continue methotrexate. Hazzard 8e, p. 1619; ACR 2022 Vaccination Guideline.",
     "page": 1619,
     "anchor": "p1619",
     "questionIds": [
@@ -9366,8 +9366,8 @@
   {
     "id": "ch101-late-onset-lupus",
     "chapter": "101",
-    "front": "How does late-onset lupus differ from younger-onset lupus?",
-    "back": "Female to male ratio about 4:1 rather than 9:1, and more cytopenias, serositis and interstitial pneumonitis (Table 101-8). Hazzard 8e, p. 1621.",
+    "front": "How does late-onset lupus (LOL) differ from younger-onset systemic lupus erythematosus?",
+    "back": "F:M narrows to ~4:1 (vs. 9:1 younger—still female-predominant), average diagnostic delay 2–3 years, tends to be milder (less malar rash, photosensitivity, ulcers, glomerulonephritis), and may be more prone to cytopenias (45%), interstitial pneumonitis (41%), and serositis (32%). Low-titer ANA occurs in up to 1/3 of older adults, lowering ANA specificity. Hazzard 8e, pp. 1620–1621, Table 101-8.",
     "page": 1621,
     "anchor": "p1621",
     "questionIds": [
@@ -9380,8 +9380,8 @@
   {
     "id": "ch101-sjogren-dry-eye",
     "chapter": "101",
-    "front": "How is dry eye treated in Sjögren syndrome, and which drug is not recommended for sicca?",
-    "back": "Preservative-free artificial tears, topical low-dose cyclosporine and punctal occlusion. Anti-TNFs are not recommended for sicca symptoms in primary Sjögren syndrome. Hazzard 8e, p. 1623.",
+    "front": "How is dry eye treated in Sjögren syndrome, which biologic is not recommended for sicca, and what drying drugs must be stopped?",
+    "back": "Preservative-free artificial tears (mainstay), topical low-dose cyclosporine, and punctal silicone implants. Anti-TNFs are NOT recommended for sicca in primary Sjögren. Stop anticholinergic drying drugs (book p. 1623 misprints 'cholinergic'). Pilocarpine is given orally for sicca (pilocarpine eye drops are a glaucoma miotic). Hazzard 8e, p. 1623; SSF 2016; Harrison 22e, pp. 221, 225, 2878.",
     "page": 1623,
     "anchor": "p1623",
     "questionIds": [
@@ -10822,7 +10822,7 @@
     "id": "ch101-study-recall-3",
     "chapter": "101",
     "front": "How does the male:female ratio of RA differ between typical (younger-onset) RA and LORA?",
-    "back": "Typical RA affects women 2 to 3 times more often than men, whereas female predominance narrows in late-onset disease (p1608), where LORA occurs with roughly equal frequency in men and women (p1610).",
+    "back": "Typical RA affects women 2 to 3 times more often than men, whereas female predominance narrows in late-onset disease (p1608), where LORA occurs with a roughly 1:1 male-to-female ratio (p1610).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-3"
@@ -10835,7 +10835,7 @@
     "id": "ch101-study-recall-4",
     "chapter": "101",
     "front": "What joint pattern and demographic features characterize LORA (Table 101-2)?",
-    "back": "LORA is characterized by acute-onset oligoarticular disease (2 to 6 joints), involvement of large and proximal joints, systemic symptoms such as weight loss, absence of rheumatoid nodules, common sicca symptoms, and a roughly 1:1 male-to-female ratio (p1610).",
+    "back": "LORA is characterized by onset after age 60, roughly 1:1 male-to-female ratio, acute-onset oligoarticular disease (2 to 6 joints) involving large and proximal joints (such as shoulders), systemic complaints such as weight loss, absence of rheumatoid nodules, common sicca symptoms, and elevated ESR (p1610). Note: Table 101-2 also lists \"often negative RF\", whereas the text on p1610 notes that lower RF frequency in LORA has not been confirmed in more recent studies.",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-4"
@@ -10848,7 +10848,7 @@
     "id": "ch101-study-recall-5",
     "chapter": "101",
     "front": "What is RS3PE syndrome and how does it typically respond to treatment?",
-    "back": "RS3PE stands for remitting seronegative symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is generally RF- and ANA-negative, often with a high ESR, and responds to low-dose prednisone (pp1610–1611).",
+    "back": "RS3PE stands for remitting, seronegative, symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is generally RF- and ANA-negative with high ESR, and responds promptly to low-dose prednisone (pp1610–1611).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-5"
@@ -10861,7 +10861,7 @@
     "id": "ch101-study-recall-8",
     "chapter": "101",
     "front": "At what glucocorticoid doses, and with what reported infection risks, did older adults (>75 years) with RA show increased serious-infection rates?",
-    "back": "For adults with RA older than 75 years, p1618 reports 20%, 32%, and 47% increased risk of serious infection at 5 mg/day or less, above 5 to 10 mg/day, and above 10 mg/day, respectively, compared with a 13% risk without glucocorticoids (printed wording). Current practice (not the book): in the source cohort (adults ≥75 years with RA on stable DMARDs) 12.8/20.0/32.0/46.8 are crude hospitalized-infection rates per 100 person-years, not % increased risk; adjusted hazard ratios vs no glucocorticoid 1.31, 1.74, 2.23 — George et al., Ann Intern Med 2020, Table 3.",
+    "back": "For adults with RA older than 75 years, p1618 prints 20%, 32%, and 47% increased risk of serious infection at ≤5 mg/day, >5 to 10 mg/day, and >10 mg/day, respectively, compared with 13% without glucocorticoids. Current practice (not the book): in the source cohort (George et al., Ann Intern Med 2020, Table 3, adults ≥75 years on stable DMARDs), 12.8, 20.0, 32.0, and 46.8 are crude hospitalized-infection rates per 100 person-years (not % increased risk), with adjusted hazard ratios of 1.31, 1.74, and 2.23 versus no glucocorticoid.",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-8"
@@ -10874,7 +10874,7 @@
     "id": "ch101-study-recall-9",
     "chapter": "101",
     "front": "How is late-onset lupus (LOL) defined, and what fraction of all SLE cases does it represent?",
-    "back": "Onset of symptoms after age 55; it represents approximately 10% of all lupus cases (p1619).",
+    "back": "Symptom onset after age 55; it represents approximately 10% of all SLE cases (p1619).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-9"
@@ -10887,7 +10887,7 @@
     "id": "ch101-study-recall-11",
     "chapter": "101",
     "front": "When was belimumab first approved, and when was its indication expanded to lupus nephritis?",
-    "back": "Hazzard dates initial FDA approval to 2011 and the expanded active lupus nephritis indication to 2021 (pp1621–1622). Current practice (not the book): the US supplemental approval was issued in December 2020. FDA approval letter, 2020.",
+    "back": "Hazzard dates initial FDA approval to 2011 and the expanded active lupus nephritis indication to 2021 (pp1621–1622). Current practice (not the book): US supplemental FDA approval for active lupus nephritis was issued in December 2020 (FDA 2020; Harrison 22e, p. 2835).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-11"
@@ -10900,7 +10900,7 @@
     "id": "ch101-study-recall-12",
     "chapter": "101",
     "front": "What are the diagnostic thresholds for a positive Schirmer test and a positive minor salivary gland biopsy in Sjögren syndrome?",
-    "back": "A positive Schirmer test shows less than 5 mm of filter paper wet after 5 minutes, and a positive minor salivary gland biopsy shows more than one focus (an aggregate of at least 50 lymphocytes) per 4 mm² of tissue (p1622). Current practice (not the book): 2016 ACR/EULAR primary Sjögren criteria use Schirmer ≤5 mm/5 min and focus score ≥1 focus/4 mm² — Shiboski et al., Arthritis Rheumatol 2017.",
+    "back": "Hazzard lists a positive Schirmer test as less than 5 mm wet after 5 minutes and a positive minor salivary gland biopsy as more than 1 focus (≥50 lymphocytes) per 4 mm² (p1622). Current practice (not the book): the 2016 ACR/EULAR primary Sjögren criteria use inclusive cut-offs of Schirmer ≤5 mm/5 min and focus score ≥1 focus/4 mm² (Shiboski et al., Arthritis Rheumatol 2017; Harrison 22e, p. 2879).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-12"
@@ -10926,7 +10926,7 @@
     "id": "ch101-study-recall-15",
     "chapter": "101",
     "front": "What is the most common rheumatic syndrome associated with malignancy, and which cancer most often causes it?",
-    "back": "Hypertrophic osteoarthropathy — almost always caused by metastatic lung cancer in the Western world (p1625).",
+    "back": "Hypertrophic osteoarthropathy—almost always caused by metastatic lung cancer in Western populations (p1625).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-15"
@@ -11017,7 +11017,7 @@
     "id": "ch104-study-recall-2",
     "chapter": "104",
     "front": "In what fraction of older adults with serious infection is fever absent, and when can lower temperatures indicate fever in a nursing-home resident?",
-    "back": "Up to one-third may have a serious infection without reaching the conventional 38°C threshold (p1669). Current practice (not the book): For nursing-home residents, a single oral temperature above 37.8°C, repeated oral temperatures above 37.2°C, or a rise above usual temperature of more than 1.1°C can identify fever earlier. IDSA long-term-care fever guideline.",
+    "back": "Up to one-third may have a serious infection without reaching the conventional 38 °C threshold (p1669). Current practice (not the book): For nursing-home residents, a single oral temperature above 37.8 °C, repeated oral temperatures above 37.2 °C (or rectal above 37.5 °C), or a rise above usual baseline of more than 1.1 °C identifies fever earlier. IDSA long-term-care fever guideline.",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-2"
@@ -11030,7 +11030,7 @@
     "id": "ch104-study-recall-3",
     "chapter": "104",
     "front": "What two culture practices should almost always be avoided in older adults, and why?",
-    "back": "Hazzard says that, almost universally, skin surface swabs and urine cultures in patients with a long-term indwelling catheter should be avoided. Colonization makes these results misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671). Current practice (not the book): For suspected symptomatic CAUTI, IDSA advises culture before antibiotics when feasible. If the catheter is replaced, culture urine from the freshly placed catheter. IDSA, recommendations 45–46.",
+    "back": "Hazzard says that, almost universally, skin surface swabs and urine cultures in patients with a long-term indwelling catheter should be avoided. Colonization makes these results misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671). Current practice (not the book): For suspected symptomatic CAUTI, IDSA advises culture before antibiotics when feasible (from the freshly placed catheter if replaced). In older adults with bacteriuria and isolated delirium or falls without local urinary or systemic signs, IDSA 2019 advises evaluating other causes rather than giving antibiotics. IDSA, recommendations 45–46.",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-3"
@@ -11068,8 +11068,8 @@
   {
     "id": "ch104-study-recall-8",
     "chapter": "104",
-    "front": "What defines a \"high risk\" prosthetic joint for the historical discussion of dental prophylaxis, and how does current US guidance differ?",
-    "back": "Prosthetic joint (PJ) placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: in general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection. Decisions on timing of dental care and rare prophylaxis in immunocompromised patients (prescribed by the orthopedic surgeon) should use shared decision-making with the patient and orthopedic team; the American Dental Association (ADA) does not endorse a blanket 3-month delay for nonurgent invasive dental procedures. ADA guideline, 2015 · ADA Council on Scientific Affairs position statement, April 2026.",
+    "front": "What defines a \"high risk\" prosthetic joint for the historical discussion of dental prophylaxis, and how does current guidance differ?",
+    "back": "Prosthetic joint (PJ) placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: In general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection (or for vascular grafts). Decisions on timing of dental care and rare prophylaxis in immunocompromised patients (prescribed by the orthopedic surgeon) should use shared decision-making with the patient and orthopedic team; the American Dental Association (ADA) does not endorse a blanket 3-month delay for nonurgent invasive dental procedures. For IE dental prophylaxis, AHA 2026 reserves antibiotics for highest-risk cardiac conditions only, no longer recommends clindamycin, and advises against routine GI/GU prophylaxis. ADA guideline, 2015 · ADA Council on Scientific Affairs position statement, April 2026.",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-8"
@@ -11089,7 +11089,7 @@
   {
     "id": "ch104-study-recall-9",
     "chapter": "104",
-    "front": "What are the asymptomatic C difficile carriage rates in the community, outpatient-exposed community, and hospital/long-term care settings?",
+    "front": "What are the asymptomatic C. difficile carriage rates in the community, outpatient-exposed community, and hospital/long-term care settings?",
     "back": "Asymptomatic carriage rates are about 2% in community residents, 10% in community dwellers with outpatient health care exposure, and 20% to 50% in hospital or long-term care settings (p1675).",
     "questionIds": [],
     "recallKeys": [
@@ -11102,7 +11102,7 @@
   {
     "id": "ch104-study-recall-10",
     "chapter": "104",
-    "front": "What proportion of asymptomatic C difficile carriers develop symptomatic CDI after receiving antibiotics, and what is the success rate of FMT (fecal microbiota transplantation) for refractory relapse?",
+    "front": "What proportion of asymptomatic C. difficile carriers develop symptomatic CDI after receiving antibiotics, and what is the success rate of FMT (fecal microbiota transplantation) for refractory relapse?",
     "back": "About 15% of asymptomatic carriers develop symptomatic C. difficile infection after antibiotics, and fecal microbiota transplantation achieves an 80% to 90% success rate for refractory relapse (p1675).",
     "questionIds": [],
     "recallKeys": [
@@ -11115,8 +11115,8 @@
   {
     "id": "ch104-study-recall-12",
     "chapter": "104",
-    "front": "What is the classic definition of fever of unknown origin (FUO)?",
-    "back": "Classic fever of unknown origin is a temperature above 38.3 °C lasting at least 3 weeks that remains undiagnosed after 1 week of medical evaluation (p1675).",
+    "front": "What is the classic definition of fever of unknown origin (FUO), and how does Harrison 22e refine the temperature threshold?",
+    "back": "Hazzard gives the classic definition as temperature above 38.3 °C lasting at least 3 weeks and undiagnosed after 1 week of medical evaluation (p1675). Harrison 22e defines FUO as temperature 38.3 °C or higher on at least two occasions over at least 3 weeks in an immunocompetent patient, undiagnosed after thorough history, examination, and obligatory baseline tests (p149).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-12"
@@ -11142,7 +11142,7 @@
     "id": "ch104-study-recall-14",
     "chapter": "104",
     "front": "What percentage of FUO cases in older patients falls into each of the five major categories in Table 104-2?",
-    "back": "Infections 35%, inflammatory disorders 28%, malignancy 19%, other causes (pulmonary emboli or drug fever) 5%, and no diagnosis 13% (Table 104-2, p1675).",
+    "back": "Infections 35%, inflammatory disorders 28% (temporal arteritis/polymyalgia rheumatica 19%, polyarteritis nodosa 6%), malignancy 19% (hematologic 10%, solid 9%), other causes (pulmonary emboli or drug fever) 5%, and no diagnosis 13% (Table 104-2, p1675).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-14"
@@ -11154,8 +11154,8 @@
   {
     "id": "ch104-study-recall-15",
     "chapter": "104",
-    "front": "Which three vaccine examples illustrate protective immune responses in older adults in this chapter?",
-    "back": "High-dose influenza vaccine, adjuvanted recombinant zoster vaccine, and mRNA-based SARS-CoV-2 vaccines (p1668, p1676).",
+    "front": "Which three vaccine examples illustrate protective immune responses in older adults in this chapter, and which newer adult vaccines have been added to current schedules?",
+    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (p1668, p1676). Current adult schedules additionally include PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024/2025; PCV20 in Israel from February 2025) and a single-dose RSV vaccine for all adults ≥75 years and those aged 60–74 years at increased risk (ACIP 2024).",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-15"
@@ -12484,7 +12484,7 @@
     "id": "ch15-study-recall-14",
     "chapter": "15",
     "front": "Can generic post-ED vulnerability scores reliably separate all high- and low-risk patients?",
-    "back": "Not in the evidence reviewed here (p214). The Clinical Frailty Scale is promising for 30-day mortality, but benefit for identifying and altering return-visit or functional-decline risk remains uncertain (p217).",
+    "back": "No: generic ED vulnerability instruments (ISAR, TRST, VIP, and others in Table 15-4) lack accuracy to separate high- or low-risk subsets (LR+ ~0.98–1.40) (p214). The Clinical Frailty Scale (derived 2005; ED-validated 2020) predicts 30-day mortality accurately (AUC 0.81), though benefit for stratifying or altering return-visit or functional-decline risk remains undetermined (p217).",
     "questionIds": [],
     "recallKeys": [
       "15s:recall-14"
