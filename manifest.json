@@ -867,7 +867,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Age-friendly emergency care, screening for delirium, dementia, abuse, falls and vulnerability, medication safety and care models",
       "markUnits": "data/mark-units/15.json",
-      "textLayout": "data/chapter-layout/15.json"
+      "textLayout": "data/chapter-layout/15.json",
+      "hamsNotes": true
     },
     {
       "number": "73",
@@ -1005,7 +1006,8 @@
       "file": "hazzard8e_ch74_coronary_heart_disease_and_dyslipidemia.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. CHD epidemiology and presentation, MI definitions, stress-test selection, antiplatelet and lipid therapy, revascularization and special considerations in older adults",
-      "markUnits": "data/mark-units/74.json"
+      "markUnits": "data/mark-units/74.json",
+      "hamsNotes": true
     },
     {
       "number": "89",
@@ -1301,7 +1303,8 @@
       "file": "hazzard8e_ch94_aging_of_the_hematopoietic_system_and_anemia.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Hematopoietic stem cell aging, clonal hematopoiesis, marrow niches, inflammaging, and anemia causes, work-up, iron and transfusion",
-      "markUnits": "data/mark-units/94.json"
+      "markUnits": "data/mark-units/94.json",
+      "hamsNotes": true
     },
     {
       "number": "94s",
@@ -1390,7 +1393,8 @@
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Definitions, prevalence, risk factors, theories, injury patterns and EASI screening, safety planning, capacity and institutional mistreatment",
       "markUnits": "data/mark-units/48.json",
-      "textLayout": "data/chapter-layout/48.json"
+      "textLayout": "data/chapter-layout/48.json",
+      "hamsNotes": true
     },
     {
       "number": "48s",
@@ -1443,7 +1447,8 @@
       "file": "hazzard8e_ch23_substance_use_and_disorders.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/23.json"
+      "markUnits": "data/mark-units/23.json",
+      "hamsNotes": true
     },
     {
       "number": "23s",
