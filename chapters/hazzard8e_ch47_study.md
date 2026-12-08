@@ -329,7 +329,7 @@ Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-w
 <h3 id="hams-ch20">Ham's chapter 20: Constipation and Fecal Incontinence</h3>
 <p><strong>Definition, prevalence and types</strong></p>
 <ul>
-<li>International Continence Society definition: the "involuntary loss of liquid or solid stool that is a social or hygienic problem". FI affects up to <strong>15%</strong> of older women and men; ask about it as "accidental bowel leakage". <span class="hams-cite">(Ham's p. 200–202)</span></li>
+<li>Fecal incontinence (International Continence Society): stool, liquid or solid, passed without control and causing a social or hygiene burden. It affects up to <strong>15%</strong> of older women and men; ask about it as "accidental bowel leakage". <span class="hams-cite">(Ham's p. 200–202)</span></li>
 <li>Three FI types: <strong>urgency FI</strong> (strong urge, often liquid stool), <strong>passive FI</strong> (leakage without the urge, cannot tell gas from stool, seepage after defecation) and <strong>overflow FI</strong> (around an impaction, with constipation; treat the constipation). <span class="hams-cite">(Ham's p. 201)</span></li>
 <li>Drugs causing loose stool: time-limited diarrhea with metformin, high-dose PPIs, acetylcholinesterase inhibitors, SSRIs, colchicine and chemotherapy; antibiotics alter flora; toxic digoxin levels; tube feeds. <span class="hams-cite">(Ham's p. 202)</span></li>
 <li>Endoanal ultrasound (two- or three-dimensional) evaluates structural defects of the internal and external anal sphincters in FI. <span class="hams-cite">(Ham's p. 203)</span></li>
