@@ -83,7 +83,7 @@ Residents of nursing homes and other long-term care (LTC) facilities are at high
 
 **Season, incubation and shedding.** Like influenza, RSV circulates in winter in temperate climates, from about **October to early spring**, and cases often precede influenza epidemics. The incubation period is **3 to 5 days** and most infected people have respiratory symptoms. Infants shed higher titers (**10⁵ to 10⁶** plaque-forming units per mL) for longer (**10 to 14 days**) than adults (**10² to 10³** plaque-forming units per mL for **3 to 6 days**); spread is mainly by large droplets and fomites (p1736–1737).
 
-**Community cohort.** In Rochester, New York (1999–2003), RSV occurred in **8%** (**46 of 608**) of healthy adults aged **65 or older** and in **10%** (**56 participants**) of a separate high-risk group with congestive heart failure or chronic pulmonary disease; **16%** of the high-risk group with RSV were hospitalized. Office visits were made by **17%** (healthy) and **23%** (high-risk) of those with RSV, against **42%** and **60%** of those with influenza, statistically significantly more for influenza. Later studies show RSV causes **similar if not higher** hospitalization rates than influenza in older adults (p1737). *Asked May 2024.*
+**Community cohort.** Over four consecutive winters in Rochester, New York (1999–2003), prospective surveillance enrolled **608** healthy elderly patients aged **65 or older** and a separate cohort of 540 high-risk adults with chronic heart or lung disease (not restricted to age 65 or older; the book calls them "high-risk older participants" *[sic — [Falsey et al., N Engl J Med 2005](https://pubmed.ncbi.nlm.nih.gov/15858184/)]*), alongside 1,388 patients hospitalized with acute cardiopulmonary conditions. RSV occurred in **8%** (**46 of 608**; 3% to 7% annually) of the healthy elderly cohort and in **10%** (**56** of 540; 4% to 10% annually) of the high-risk adults cohort (congestive heart failure or chronic pulmonary disease); **16%** of high-risk adults with RSV were hospitalized. Office visits were made by **17%** (healthy) and **23%** (high-risk) of those with RSV, against **42%** and **60%** of those with influenza (the book notes these office-visit rates were statistically significantly higher for influenza; the abstract notes fewer office visits with RSV among healthy elderly patients and similar overall health care service use among high-risk adults). Later studies show RSV causes **similar if not higher** hospitalization rates than influenza in older adults (p1737). *Asked May 2024.*
 
 **Long-term care.** Reported nursing-home outbreak attack rates range from **2% to 90%**, mostly in small studies with assays of varying sensitivity; one prospective Rochester study with a sensitive enzyme immunoassay found a **7%** overall attack rate, with RSV causing **27%** of illness (p1737). A retrospective Tennessee cohort with **81,885** person-years of follow-up (the book prints 88,581 *[sic — Ellis et al. reported 81,885]*) estimated that, among the **63%** of residents with comorbid conditions, RSV accounted each year for **15** hospitalizations and **17** deaths per 1,000 persons; the book gives the rates "per 1000 residents" (p1737; [Ellis et al., JAGS, 2003](https://pubmed.ncbi.nlm.nih.gov/12757561/)). These historical cohort rates are not an individual risk forecast.
 
@@ -200,7 +200,7 @@ Residents of nursing homes and other long-term care (LTC) facilities are at high
 
 - **3 to 5 days** — RSV incubation; infants shed **10⁵ to 10⁶** plaque-forming units/mL for **10 to 14 days**, adults **10² to 10³** for **3 to 6 days** (p1737).
 
-- **8% (46 of 608) and 10% (56)** — RSV in healthy adults 65 or older and in a separate high-risk group (congestive heart failure or chronic pulmonary disease) in the Rochester cohort; **16%** of high-risk patients hospitalized (p1737).
+- **8% (46 of 608) and 10% (56)** — RSV over four winters in the Rochester prospective cohorts (Falsey 2005): healthy elderly patients aged 65 or older (3% to 7% annually) and a separate cohort of 540 high-risk adults with chronic heart or lung disease, not limited to age 65 or older (4% to 10% annually; the book calls them "high-risk older participants"); **16%** of high-risk adults with RSV were hospitalized (p1737).
 
 - **17% and 23%** (RSV) against **42% and 60%** (influenza) — office visits among healthy and high-risk participants with each infection; later studies show similar if not higher RSV hospitalization (p1737). *Asked May 2024.*
 
@@ -300,9 +300,9 @@ Infants shed higher titers (10⁵⁻⁶ pfu/mL) for longer (10–14 days); adult
 
 </details>
 
-<details class="study-self-check" data-check-key="108s:recall-11"><summary>In the Rochester community cohort, what proportion of high-risk older adults (congestive heart failure [CHF] or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?</summary>
+<details class="study-self-check" data-check-key="108s:recall-11"><summary>In the Rochester prospective cohorts (Falsey 2005), what proportion of high-risk adults (chronic heart or lung disease) developed RSV, and what fraction were hospitalized?</summary>
 
-10% (56 high-risk participants, a group separate from the 608 healthy participants, of whom 46 [8%] developed RSV); 16% of high-risk participants with RSV required hospitalization (p1737).
+10% (56 of 540 high-risk adults with chronic heart or lung disease, not restricted to age 65 or older, 4% to 10% annually — a cohort separate from the 608 healthy elderly patients aged 65 or older, of whom 46 [8%; 3% to 7% annually] developed RSV; the book calls them "high-risk older participants" [sic]); 16% of high-risk adults with RSV required hospitalization (p1737).
 
 </details>
 

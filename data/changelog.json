@@ -2,10 +2,31 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v534",
+      "version": "v537",
       "date": "2026-12-08",
       "changes": [
         "Explanations rewritten to teach: Anesthesia, Oral Health, General Topics in Geriatric Psychiatry, and Assessment of Decisional Capacity and Competencies"
+      ]
+    },
+    {
+      "version": "v536",
+      "date": "2026-12-08",
+      "changes": [
+        "Study v2 layout, Key numbers, and full Cram panels for Palliative Care, Rheumatoid Arthritis & Autoimmune Diseases, Infection & Antimicrobials, and Pneumonia & Tuberculosis"
+      ]
+    },
+    {
+      "version": "v535",
+      "date": "2026-12-08",
+      "changes": [
+        "Past-exam lists shown on all Study pages (matching Read per sitting), unified past-exam share ranking for untried chapters, larger inline table/figure links, official chapter/reference moves, STOPP v3 key note on May 2024 Q38, and Ch. 106/108 trial and cohort corrections"
+      ]
+    },
+    {
+      "version": "v534",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Sexuality, Sexual Function, and the Aging Man; Applied Clinical Geroscience; Therapeutic Exercise; Models of Hospital and Outpatient Care"
       ]
     },
     {
