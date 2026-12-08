@@ -9583,82 +9583,166 @@
     ],
     "38s": [
       {
-        "title": "BPH, BPE, BOO & LUTS: Definitions, Natural History & Pathophysiology",
-        "mnemonic": "BPH = histology (~universal 9th decade), in ~50% leads to BPE, in a subset to BOO; LUTS overlap weakly; AUR 13.7/1000 py (34.7 if ≥70 y or anticholinergics)",
-        "page": "555–558",
+        "title": "BPH, BPE, BOO and LUTS: definitions, epidemiology and natural history",
+        "mnemonic": "BPH = histology (near universal by the 9th decade) → BPE in about half → BOO in a subset; LUTS correlate weakly; AUR 13.7 per 1000 patient-years (34.7 if 70+ or anticholinergic)",
+        "page": "555–557",
         "groups": [
           {
-            "title": "Definitions & partial overlap (p555–556)",
+            "title": "Definitions and partial overlap (p555–556)",
             "items": [
-              "Benign prostate hyperplasia (BPH) is a histologic proliferation of stromal and/or epithelial tissue, nearly universal by the ninth decade",
-              "Benign prostate enlargement (BPE) occurs in about half of men with BPH (quantified in mL, e.g., by ultrasound); bladder outlet obstruction (BOO) occurs in only a subset of men with BPE",
-              "Lower urinary tract symptoms (LUTS: urgency, frequency, nocturia, slow stream, hesitancy, incomplete emptying, postvoiding dribbling, incontinence) are nonspecific, occur in women as well as men, and correlate only weakly with BPE and BOO",
-              "Stromal proliferation predominates in 50% of benign prostate hyperplasia, while glandular proliferation predominates in 25% and mixed proliferation in 25%. Stromal glands tend to be smaller, more symptomatic, and have worse symptomatic outcomes after prostatectomy (Table 38-1, p558)",
-              "Detrusor overactivity (DO) is present in about two-thirds of men with bladder outlet obstruction and resolves in up to two-thirds after transurethral resection of the prostate (TURP), yet tends to persist in older adults (Table 38-1, p558)"
+              "Benign prostate hyperplasia (BPH) is a histologic condition — benign proliferation of stromal and/or epithelial prostate tissue — whose prevalence rises with age until it is nearly universal by the ninth decade (p555).",
+              "Benign prostate enlargement (BPE) occurs in about half of men with BPH and is measured in milliliters of prostate tissue (eg, by ultrasound); bladder outlet obstruction (BOO) occurs in only a subset of men with BPE. The three overlap only partly (Figure 38-1: eg, obstruction alone from urethral stricture, enlargement alone from infarction or cancer) (p555–556).",
+              "Lower urinary tract symptoms (LUTS: urgency, frequency, nocturia, slow stream, hesitancy, incomplete emptying, postvoiding dribbling, incontinence) are nonspecific, occur in women too, and correlate only weakly with BPE and BOO; multimorbidity, medications and functional or cognitive impairment may be the predominant cause even when prostate disease is present (p555)."
             ]
           },
           {
-            "title": "Epidemiology, natural history & AUR predictors (p555–557)",
+            "title": "Epidemiology (p555–557)",
             "items": [
-              "In a diverse US population, overall prevalence of lower urinary tract symptoms was 19%, rising from 11% at ages 30 to 39 to 26% at ages 70 to 79, without difference by sex or race or ethnicity. Other studies report that 28% to 35% of older men without prior prostate surgery have moderate-to-severe lower urinary tract symptoms",
-              "Some data suggest African-American men have higher risk of benign prostate disease, retention, and BPE/BOO surgery (possibly higher 5α-reductase levels and larger transition-zone volume); Hispanic men appear similar to non-Hispanic White men; Asian men generally have lower rates",
-              "Lower urinary tract symptoms can regress as well as progress. In a prospective cohort of men with moderate symptoms, by 1 year 16% had improved and only 24% had worsened; at 4 years, symptoms were mild in 13%, unchanged in 46%, and worse in 41%",
-              "In a meta-analysis of 6100 moderately symptomatic men, the incidence of acute urinary retention was 13.7 per 1000 patient-years overall, rising to 34.7 per 1000 patient-years in men aged 70 years or older or taking anticholinergic agents",
-              "Baseline prostate-specific antigen (PSA) predicts acute urinary retention or surgery by 4 years: 7.8% for PSA up to 1.3 ng/mL, 13% for PSA 1.4 to 3.2 ng/mL, and 20% for PSA 3.3 to 12 ng/mL. PSA velocity is not associated with acute urinary retention or surgery",
-              "Other risk factors for acute urinary retention include prostate volume greater than 30 to 40 mL on ultrasound, prior urinary retention episodes, baseline postvoiding residual volume greater than 100 mL, worsening lower urinary tract symptoms, and failure to respond to α-blocker therapy"
+              "In a diverse US population, the overall prevalence of LUTS was 19%, rising from 11% at age 30–39 to 26% at age 70–79, with no difference by sex or race or ethnicity; other studies suggest that 28% to 35% of older men without previous prostate surgery have moderate to severe LUTS (p555). Autopsy prevalence of hyperplasia rises to about 88% at age 81–90 (Figure 38-2), and BPH incidence in primary care peaks near 38 per 1000 man-years at age 75–79 (Figure 38-3) (p556–557).",
+              "Some data suggest African-American men have a higher risk of benign prostate disease, retention and surgery for BPE or BOO (possibly higher 5α-reductase levels and a larger transition zone); Hispanic men appear similar to non-Hispanic White men; Asian men generally have lower rates (p555).",
+              "LUTS are strongly related to poorer health and quality of life; over half of men with severe LUTS say they would feel unsatisfied, unhappy or terrible if they had to live with their urinary condition for the rest of their life (p556–557)."
             ]
           },
           {
-            "title": "Pathophysiology & risk factors (p557–558)",
+            "title": "Natural history and predictors of retention (p555–557)",
             "items": [
-              "Hyperplasia occurs when proliferation exceeds apoptosis; BPH arises predominantly in the periurethral transitional zone, whereas prostate cancer tends to arise peripherally; BPH and prostate cancer are genetically distinct and one is not a risk factor for the other",
-              "Dihydrotestosterone (DHT), formed from testosterone within the prostate by 5α-reductase, is the trophic androgen; without 5α-reductase, even high serum testosterone will not cause BPH",
-              "Associated risk factors: age, physical inactivity, high meat and fat intake (especially polyunsaturated fats), diabetes, high insulin, obesity, low high-density lipoprotein (HDL), and arteriovascular disease; potentially modifiable factors include obesity, high meat and fat diet, antidepressants, and physical inactivity",
-              "Vasectomy is NOT a risk factor for BPH/LUTS, and data on smoking are inconclusive"
+              "Progression means worsening LUTS, acute urinary retention (AUR) and/or need for surgery, but LUTS can abate as well as progress: in a cohort with moderate LUTS, by 1 year 16% had improved and only 24% had worsened; at 4 years symptoms were mild in 13%, unchanged in 46% and worse in 41% (p555–556).",
+              "In a meta-analysis of 6100 moderately symptomatic men, AUR occurred at 13.7 per 1000 patient-years overall and 34.7 per 1000 patient-years in men aged 70 or older or taking anticholinergic drugs (p556).",
+              "Higher baseline prostate-specific antigen (PSA) predicts AUR and/or surgery by year 4: 7.8% with PSA up to 1.3 ng/mL (µg/L), 13% with 1.4 to 3.2 ng/mL and 20% with 3.3 to 12 ng/mL; PSA velocity is not associated (p556).",
+              "Other AUR risk factors: prostate volume above 30–40 mL on ultrasound, previous retention, baseline postvoiding residual volume (PVR) above 100 mL, worsening LUTS and failure to respond to an α-blocker. Not all men with BPE have LUTS (p556).",
+              "In the Physicians' Health Study (Figure 38-4), the incidence of moderate-or-worse LUTS, severe LUTS, medication use and surgery all rose with age; the figure uses its own study definitions (moderate or worse = International Prostate Symptom Score 15 or more, surgery or medication; severe = 20 or more), not the severity bands of the symptom index (p557)."
             ]
           }
         ],
-        "note": "Not all men with BPE have LUTS, and multimorbidity, medications, and functional or cognitive impairment may be the predominant cause of LUTS even when benign prostate disease is present (p555–556, 558).",
-        "source": "Hazzard 8e, Figures 38-1 to 38-4, Table 38-1, p555–558",
+        "note": "Not all men with BPE have LUTS, and multimorbidity, medications, and functional or cognitive impairment may be the predominant cause of LUTS even when benign prostate disease is present (p555–556).",
+        "source": "Hazzard 8e, Figures 38-1 to 38-4, p555–557",
+        "tested": [],
         "revisionGroup": "Definitions"
       },
       {
-        "title": "LUTS Evaluation: History, Indices, Exam, Labs, PVR, Cystoscopy & Urodynamics",
-        "mnemonic": "AUASI 0–7 / 8–19 / 20–35 (change ±5 = 80% true); UA routine only; Qmax >12 mL/s (void ≥150) excludes BOO; Pressure-flow = BOO standard",
-        "page": "558–563",
+        "title": "Pathophysiology and risk factors",
+        "mnemonic": "Transition zone, not periphery; DHT via 5α-reductase (finasteride type II, dutasteride I + II); vasectomy is not a risk factor",
+        "page": "557–558",
         "groups": [
           {
-            "title": "History, medications & symptom indices (p558–561)",
+            "title": "Hyperplasia and androgens (p557–558)",
             "items": [
-              "Distinguishing irritative from obstructive LUTS is not useful because the terms are poorly specific and do not correlate with bother, severity, or physiologic measures",
-              "Ask about red flags (hematuria, dysuria, pelvic pain — rare in benign disease, suggesting infection, stone, or cancer), retention episodes, congestive heart failure (CHF) symptoms, bowel and sexual function, fluid intake, sleep disturbance, and all medications (anticholinergics, opioids, calcium channel blockers, diuretics, pedal-edema drugs, α-adrenergic agents)",
-              "The International Prostate Symptom Score (IPSS) and American Urological Association Symptom Index (AUASI) are identical 0 to 35 scales: scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe, plus a separate quality-of-life question not tallied in the total score. A change of 5 points in either direction has an 80% probability of representing a true clinical change, and the minimal perceptible difference is 2 points when the baseline AUASI is less than 20 and 6 points when it is 20 or higher",
-              "The Benign Prostatic Hyperplasia (BPH) Impact Index scores symptom impact from 0 to 13, with a minimal clinically perceptible decrease of 0.5 to 1.7 points. It correlates well with the American Urological Association Symptom Index (AUASI), but not with urine flow rate or prostate size; quality-of-life impact is the primary determinant of treatment"
+              "Hyperplasia occurs when prostate cell proliferation exceeds apoptosis. Benign prostate hyperplasia (BPH) arises mainly in the periurethral transition zone, whereas prostate cancer tends to arise peripherally; BPH and prostate cancer are genetically distinct, and neither is a risk factor for the other (p557).",
+              "Dihydrotestosterone (DHT), formed from testosterone within the prostate by 5α-reductase, is the trophic androgen for prostate growth; without 5α-reductase, even high serum testosterone does not cause BPH. Finasteride inhibits type II 5α-reductase and dutasteride types I and II (Proscar label; European Association of Urology [EAU] 2026) (p557–558).",
+              "Lower urinary tract factors explain why BPH, benign prostate enlargement (BPE), bladder outlet obstruction (BOO) and lower urinary tract symptoms (LUTS) diverge (Table 38-1): stromal proliferation predominates in 50% of BPH, glandular in 25% and mixed in 25% (stromal glands are smaller, more symptomatic, with worse results after prostatectomy); median-lobe adenomas may compress the bladder base without causing BOO; detrusor overactivity (DO) is found in about two-thirds of men with BOO and resolves in up to two-thirds after transurethral resection of the prostate (TURP), yet tends to persist in older adults (p558).",
+              "Atherosclerosis may cause detrusor ischemia (impaired contractility) and acute BOO from prostate infarction; neurologic disease may cause DO, impaired contractility and/or sphincter dysfunction (Table 38-1, p558)."
             ]
           },
           {
-            "title": "Physical exam, routine labs & PVR / uroflow (p561–563)",
+            "title": "Risk factors (p558)",
             "items": [
-              "Complete physical exam includes cognition, function, and mobility; in unexplained impaired emptying, test bulbocavernosus reflex, anal wink, and perineal sensation for sacral nerve integrity",
-              "DRE (Digital rectal examination) checks nodularity, rectal tone, masses, and stool impaction, but is NOT accurate for prostate volume (anterior and median lobes are inaccessible); prostate volume is not associated with BOO and is important only for surgical approach",
-              "Routine lab test: urinalysis ONLY (primarily to check for microscopic hematuria); PSA follows cancer-screening guidelines; routine serum creatinine is NOT required (extremely low prevalence of renal insufficiency); consider vitamin B12 in high PVR or retention",
-              "Postvoiding residual volume (PVR) is not required initially in uncomplicated mild-to-moderate lower urinary tract symptoms: the 75th percentile in randomly selected community men is 35 mL, and the baseline mean in a large moderate-symptom trial was 110 mL plus or minus 74 mL (volumes tend to be larger in the morning). Consider measuring PVR in complex neurologic disease such as Parkinson disease or spinal cord injury, unexplained new renal impairment, use of drugs that reduce detrusor contractility (anticholinergics, opiates, or calcium channel blockers), or failed empiric therapy",
-              "Inability to pass a urethral catheter for PVR is more likely sphincter spasm than BOO (manage with intraurethral lidocaine jelly and relaxation)",
-              "For urine peak flow rate (Qmax), a low flow is nonspecific because it can also reflect impaired detrusor contractility or low voided volume, whereas a normal peak flow greater than 12 mL/s with a voided volume of at least 150 mL is very sensitive and excludes bladder outlet obstruction"
-            ]
-          },
-          {
-            "title": "Specialized testing: urodynamics, cystoscopy & renal ultrasound (p562–563)",
-            "items": [
-              "Urodynamics (cystometry + pressure-flow study) are NOT required initially; AUA (American Urological Association) recommends urodynamics (with PVR and frequency-volume chart) after inadequate response to medical therapy, and it may be considered in frail older men (especially Parkinson disease or spinal cord injury) desiring surgery to exclude detrusor hyperactivity with impaired contractility (DHIC)",
-              "Filling cystometry measures detrusor stability (vs overactivity), contractility, and compliance; voiding pressure-flow study is the standard for diagnosing BOO (high bladder pressure + low flow rate = BOO)",
-              "Cystoscopy is recommended for inadequate response to medical therapy, hematuria (especially with bladder cancer risk factors such as smoking), positive cytology, or pelvic pain; cystoscopy should NOT be used to diagnose BOO",
-              "Renal ultrasound may be considered for new renal impairment, but hydronephrosis is usually found only when postvoiding residual volume is also greater than 150 mL"
+              "Associated factors: age, physical inactivity, high meat and fat intake (especially polyunsaturated fats), diabetes, high insulin levels, obesity, low high-density lipoprotein (HDL) and arteriovascular disease. Vasectomy is not a risk factor, and the data on smoking are inconclusive (p558).",
+              "Potentially modifiable risk factors for BPH and/or LUTS: obesity, a diet high in meat and fat, medications (antidepressants) and physical inactivity (p558)."
             ]
           }
         ],
-        "note": "Persistent wetness with hesitancy, weak intermittent stream, and postvoid dribbling in a man with BPH can be overflow incontinence from chronic retention; check urinalysis, review offending drugs (opioids, antihistamines/anticholinergics, calcium channel blockers [CCBs]), and consider measuring PVR.",
-        "source": "Hazzard 8e, Tables 38-2 and 38-3, p558–563",
+        "note": "BPH is not a precursor of prostate cancer: the two are genetically distinct and arise in different zones (p557).",
+        "source": "Hazzard 8e, Table 38-1, p557–558; Proscar label, 2026; EAU male LUTS guideline, 2026",
+        "tested": [],
+        "revisionGroup": "Definitions"
+      },
+      {
+        "title": "History and symptom indices",
+        "mnemonic": "IPSS = AUASI: 7 items × 0–5 = 0–35; 0–7 mild, 8–19 moderate, 20–35 severe; ±5 points = 80% true change; BPH Impact Index 0–13",
+        "page": "558–561",
+        "groups": [
+          {
+            "title": "History (p558–559)",
+            "items": [
+              "Benign prostate disease is often asymptomatic, usually presents with lower urinary tract symptoms (LUTS), and may present with urinary retention, recurrent urinary tract infections (UTIs) or hematuria (from prostatic varices) (p558).",
+              "Distinguishing 'irritative' from 'obstructive' LUTS is not useful: the terms are poorly specific and do not correlate with bother, severity or physiologic measures (p558–559).",
+              "Ask about hematuria, dysuria and pelvic pain (rare in benign disease; suggest infection, bladder stone or prostate or bladder cancer), retention episodes, heart-failure symptoms with nocturia, bowel and sexual function, fluid intake and sleep; review all drugs including nonprescription ones, focusing on those that decrease detrusor contractility (anticholinergics, calcium channel blockers), diuretics, drugs causing pedal edema and α-adrenergic agents (p559)."
+            ]
+          },
+          {
+            "title": "Symptom index and impact (p559–561)",
+            "items": [
+              "The International Prostate Symptom Score (IPSS) and American Urological Association Symptom Index (AUASI) are identical: 7 questions (incomplete emptying, frequency, intermittency, urgency, weak stream, straining, nocturia), each scored 0–5, total 0–35; 0–7 is mild, 8–19 moderate and 20–35 severe. A separate quality-of-life question (Delighted to Terrible) is not added to the total (p559–560, Table 38-2).",
+              "A change of ±5 points has an 80% probability of being a true clinical change; the minimum perceptible difference is 2 points when the AUASI is below 20 and 6 points when it is 20 or more; interval changes in comorbidity or medications can cause any change (p559).",
+              "The benign prostate hyperplasia (BPH) Impact Index scores impact from 0 to 13 (three items 0–3, one item 0–4; Table 38-3); the minimal clinically perceptible decrease is 0.5 to 1.7 points; it correlates with the AUASI but not with flow rate or prostate size (p559, 561).",
+              "Quality-of-life impact is the primary determinant of treatment; bother may be independent of severity, so identify the most bothersome symptom — nocturia is often extremely bothersome, yet many prostate-specific treatments are not very effective for it (p560–561)."
+            ]
+          }
+        ],
+        "note": "Severity bands meet without a gap: 0–7 mild, 8–19 moderate, 20–35 severe — so a score of 8 is already moderate (p559).",
+        "source": "Hazzard 8e, Tables 38-2 and 38-3, p558–561",
+        "tested": [],
+        "revisionGroup": "Assessment and management points"
+      },
+      {
+        "title": "Nocturia and frequency–volume charts",
+        "mnemonic": "3 causes: nocturnal polyuria (more than 1/3 [33%] of 24-h urine at night, over 65), sleep disorder, lower urinary tract dysfunction; 3-day diary, night includes the first morning void",
+        "page": "561–563",
+        "groups": [
+          {
+            "title": "Definitions and causes (p561–563)",
+            "items": [
+              "Nocturia is voiding at least once during the normal hours of sleep; almost 80% of older men have it and it is the most bothersome lower urinary tract symptoms (LUTS) of benign prostate disease. Nocturia 2 or more times a night is associated with hypertension, cardiovascular disease and higher mortality; one episode a night is considered normal in older persons (p561).",
+              "Three main causes (Table 38-4): nocturnal polyuria; sleep disturbance; and lower urinary tract dysfunction — decreased functional bladder capacity from detrusor overactivity or from an increased PVR (impaired contractility or outlet obstruction). Polyuria and sleep disturbance matter especially in older men (p561–562).",
+              "Nocturnal polyuria is more than one-third (33%) of the 24-hour urine output produced during the main sleep period in people over 65 (more than 20% in young people) (European Association of Urology [EAU] 2026; the book prints 'one-third or greater', p561). Some older persons excrete 50% or more at night, possibly from higher nocturnal atrial natriuretic peptide and/or altered vasopressin secretion (p561).",
+              "Offer prostate-specific medical or invasive therapy for nocturia only after treating contributing polyuria and/or sleep disturbance (p563).",
+              "Current practice (not the book): low-dose desmopressin can reduce nocturia from nocturnal polyuria, but hyponatremia is its main risk, especially over 65; EAU 2026 offers it only to men under 65 (weak recommendation), with serum sodium checked at baseline, day 3, day 7, 1 month and periodically; the US low-dose product carries a boxed warning for hyponatremia."
+            ]
+          },
+          {
+            "title": "Polyuria, edema, sleep apnea and sleep disturbance (p561–562)",
+            "items": [
+              "Nocturnal polyuria causes (Table 38-4): age-related delay in urine excretion; late-afternoon or evening fluids, caffeine, alcohol; peripheral edema, which mobilizes when the patient reclines (venous insufficiency, congestive heart failure, and edema-causing drugs: gabapentin, pregabalin, thiazolidinediones, nonsteroidal anti-inflammatory drugs [NSAIDs] and dihydropyridine calcium channel blockers such as nifedipine — the table prints 'Pyridine calcium blockers'); obstructive sleep apnea; uncontrolled diabetes mellitus (p561–562).",
+              "Suspect obstructive sleep apnea with loud snoring, apneic periods, excessive daytime sleepiness, morning headaches, obesity and/or hypertension (Epworth Sleepiness Scale, STOP-BANG); continuous positive airway pressure (CPAP) reduces nocturia (p561).",
+              "Sleep disturbance: a patient woken by a sleep disorder senses his bladder and voids, and reports 'nocturia'. Causes include insomnia, depression, heart failure, sleep apnea, pain (eg, arthritis), restless legs, gastric reflux, lung and heart disease, dementia, Parkinson disease, and drugs (stimulants, β-blockers, steroids, thyroxine, selective serotonin reuptake inhibitors [SSRIs], withdrawal from alcohol, narcotics or benzodiazepines) (p561–562)."
+            ]
+          },
+          {
+            "title": "Frequency–volume chart (bladder diary) (p562–563)",
+            "items": [
+              "The patient records the time and volume of every void, continent and incontinent, day and night; diaries are reliable and valid, especially when kept for 3 days. Night output runs from going to sleep up to and including the first morning void; the chart shows whether polyuria drives frequency and/or nocturia (p562–563).",
+              "Worked example (Table 38-5): a 75-year-old man passes 690 mL and 1020 mL at night on two nights; on the second, the night share is about 51% (1020 of 1985 mL; the caption prints the fraction as 965/[1020 + 965], which is the daytime share). His largest void is 400 mL, so even at that capacity 1020 mL needs about 2.6 voids — look first for causes of nocturnal polyuria outside the lower urinary tract (p563)."
+            ]
+          }
+        ],
+        "note": "Prostate drugs (including α-blockers) do little for nocturia; treat nocturnal polyuria and sleep disturbance first (p561, 563, 566).",
+        "source": "Hazzard 8e, Tables 38-4 and 38-5, p561–563; EAU male LUTS guideline, 2026",
+        "tested": [],
+        "revisionGroup": "Assessment and management points"
+      },
+      {
+        "title": "Examination, laboratory tests, PVR, flow rate, urodynamics and cystoscopy",
+        "mnemonic": "Urinalysis is the only routine test; PVR not routine initially; Qmax >12 mL/s (void ≥150 mL) excludes BOO; pressure-flow = standard for BOO; cystoscopy for hematuria, not for BOO",
+        "page": "561–563",
+        "groups": [
+          {
+            "title": "Examination and laboratory tests (p561–562)",
+            "items": [
+              "Complete examination including cognition, function and mobility; with unexplained impaired emptying, test the bulbocavernosus reflex, anal wink and perineal sensation (sacral nerve integrity) (p561).",
+              "Digital rectal examination (DRE) checks nodularity, rectal tone, masses and stool impaction but is not accurate for prostate volume, even in specialists' hands (anterior and median-lobe adenomas are out of reach); prostate volume is not associated with bladder outlet obstruction (BOO), matters chiefly for the surgical approach, and needs ultrasound to measure (p561).",
+              "Only urinalysis is needed in routine assessment, mainly for microscopic hematuria; prostate-specific antigen (PSA) testing follows prostate-cancer screening guidance; serum creatinine is not required (renal insufficiency is extremely rare in men with lower urinary tract symptoms [LUTS]); consider vitamin B12 with a high postvoiding residual volume (PVR) or retention (p561–562). Harrison 22e lists a wider panel (urinalysis, fasting glucose, electrolytes, creatinine, PSA)."
+            ]
+          },
+          {
+            "title": "Postvoiding residual and flow rate (p562)",
+            "items": [
+              "Postvoiding residual volume (PVR) is not required initially, especially in mild–moderate LUTS managed by watchful waiting or drugs (75th percentile in community men 35 mL; mean 110 ± 74 mL in a moderate-LUTS trial; larger in the morning). Consider it with complex neurologic disease (Parkinson disease, spinal cord injury), new unexplained renal impairment, drugs that decrease detrusor contractility (anticholinergics, opiates, calcium channel blockers) or failed empiric therapy (p562). European Association of Urology (EAU) 2026 recommends PVR in the assessment of every man with LUTS.",
+              "A high PVR shows incomplete emptying but not its cause (obstruction or poor contraction). Inability to pass a catheter for PVR is more often sphincter spasm than BOO (intraurethral lidocaine jelly and relaxation) (p562).",
+              "Peak urine flow (Qmax) can be considered initially and is recommended after inadequate response to drugs. A low flow is not specific for BOO (a weak detrusor, drugs or a low voided volume also lower it); a normal peak flow above 12 mL/s with a voided volume of 150 mL or more excludes BOO (the page calls this 'very sensitive') (p562)."
+            ]
+          },
+          {
+            "title": "Urodynamics, cystoscopy and renal ultrasound (p562–563)",
+            "items": [
+              "Urodynamics are not required initially; the chapter (citing the American Urological Association [AUA]) recommends them, with PVR and frequency–volume charts, after inadequate response to medical therapy, and they may be considered in frail older men — especially with Parkinson disease or spinal cord injury — who want surgery, to exclude detrusor hyperactivity with impaired contractility (DHIC) (p562).",
+              "Filling cystometry measures bladder pressure during filling (detrusor stability versus overactivity, contractility, compliance). The pressure-flow study, recording flow against bladder pressure during voiding, is the standard for diagnosing BOO: high pressure with low flow means obstruction; low pressure with low flow means an underactive detrusor (p562; EAU 2026).",
+              "Cystoscopy is recommended after inadequate response to medical therapy and for hematuria (especially with bladder-cancer risk factors such as smoking), positive cytology or pelvic pain; it should not be used to diagnose BOO (p562).",
+              "Renal ultrasound may be considered with new renal impairment, but hydronephrosis is usually found only when the PVR is also above 150 mL (p563)."
+            ]
+          }
+        ],
+        "note": "Persistent wetness with hesitancy, a weak intermittent stream and postvoid dribbling in a man with BPH can be overflow incontinence from chronic retention: check urinalysis, review offending drugs (opioids, antihistamines and other anticholinergics, calcium channel blockers) and measure the PVR.",
+        "source": "Hazzard 8e, p561–563; Harrison 22e, p3174; EAU male LUTS guideline, 2026",
         "tested": [
           {
             "sitting": "2024-May",
@@ -9669,6 +9753,49 @@
             "sitting": "2023-Jun",
             "number": 36,
             "questionId": "mcq-7b5f1873a64c120ce3892039"
+          }
+        ],
+        "revisionGroup": "Assessment and management points"
+      },
+      {
+        "title": "Management overview, geriatric principles, urology referral and watchful waiting",
+        "mnemonic": "Absolute referral: retention (>250–300 mL), recurrent UTI, stones, hematuria; under 10% need upfront surgery; watchful waiting vs TURP 38% vs 66% symptom fall at 3 years",
+        "page": "559, 563–566",
+        "groups": [
+          {
+            "title": "Shared decisions and geriatric principles (p563–565)",
+            "items": [
+              "Generally fewer than 10% of men need upfront surgery (severe obstruction, retention, gross hematuria). No treatment prolongs life or guarantees a durable cure, and watchful waiting and lifestyle change give relief with little risk for many men; discuss severity and bother, progression risk, immediate versus delayed relief, outcomes, adverse effects, costs and ability to keep up monitoring (p563).",
+              "Frailty, multimorbidity and short life expectancy need not preclude treatment; vulnerable men may need skilled nursing care after surgery (postvoiding residual volume [PVR] monitoring, physical therapy), and surgery may be undesirable when in-hospital functional and cognitive decline is likely. Goals of care: which symptom bothers most, how urgent relief is, acceptance of surgery, and fit with remaining life expectancy (p565).",
+              "Avoiding harm: the chapter lists antimuscarinics and α-blockers as Beers Criteria drugs 'in patients with falls and previous fractures' (p565) and Table 38-6 says doxazosin and terazosin are 'to avoid in older persons', 'especially … with orthostatic hypertension' [sic — hypotension]. Current practice (not the book): AGS (American Geriatrics Society) Beers 2023 advises avoiding doxazosin, prazosin and terazosin as antihypertensives and in syncope, and lists bladder antimuscarinics among strongly anticholinergic drugs to avoid in dementia, delirium and a history of falls or fractures.",
+              "Appropriate prescribing: start at the lowest dose and avoid drug–drug and drug–disease interactions — all α-blockers can cause significant hypotension (especially with hypertension), several interact through cytochrome P450, and doxazosin can worsen congestive heart failure (CHF); the half-lives of silodosin (34 hours) and tamsulosin (15 hours) may allow off-label, less-than-daily dosing (p565)."
+            ]
+          },
+          {
+            "title": "Urology referral (p559, 563, 565)",
+            "items": [
+              "Absolute indications for prompt urologic referral and intervention (p565): urinary retention above 250–300 mL (acute or chronic), recurrent urinary tract infections (UTIs), bladder stones, and hematuria (gross and microscopic).",
+              "The chapter gives three residual figures, each in its own context: a large PVR 'eg, over 200 mL' with hematuria, significant renal impairment, hydronephrosis, recurrent UTIs and retention for immediate referral (p563); retention above 250–300 mL as an absolute indication (p565); and PVR above 300 mL marking complicated lower urinary tract symptoms (LUTS) in the algorithm (Figure 38-5, p559).",
+              "Consider referral also for prior bladder or prostate cancer, urethral stricture, complicated neurologic disease (Parkinson disease, spinal cord injury) or failure of noninvasive treatment (p565)."
+            ]
+          },
+          {
+            "title": "Watchful waiting and self-management (p565–566)",
+            "items": [
+              "Watchful waiting suits men with mild to moderate LUTS who are comfortable with it and can attend follow-up; be 'watchful' (monitor men on anticholinergics, opioids or calcium channel blockers closely), counsel voiding hygiene and behavioral measures, avoidance of drugs that can cause retention (over-the-counter cold tablets with α-agonists and antihistamines), and the signs of retention (p566).",
+              "A self-management program (education, reassurance, lifestyle change, fluid adjustment) cut the need for medication or surgery by 30% to 50% compared with standard care (p566).",
+              "In the largest randomized trial of watchful waiting versus TURP (556 men, moderate LUTS), the mean symptom-score fall at 3 years was 66% with TURP and 38% with watchful waiting; one-third crossed over to TURP, but absolute watchful-waiting failures were low (retention 2.9%, PVR above 350 mL 5.8%, worsening LUTS 4.3%), with no difference in sexual function or well-being (p566).",
+              "In the Medical Therapy of Prostatic Symptoms (MTOPS) trial, only 17% of the placebo (watchful waiting) group progressed by 4 years, and 80% of that progression was a rise in American Urological Association Symptom Index (AUASI) of 4 points or more alone (p566)."
+            ]
+          }
+        ],
+        "note": "Three residual figures, three contexts: over 200 mL (p563, immediate referral list), over 250–300 mL retention (p565, absolute indication), over 300 mL (Figure 38-5, complicated LUTS); no single figure replaces the others.",
+        "source": "Hazzard 8e, Figure 38-5, Table 38-6, p559, 563–566; AGS Beers Criteria, 2023",
+        "tested": [
+          {
+            "sitting": "2020",
+            "number": 93,
+            "questionId": "mcq-7c2dad0adf8d1917ff506524"
           },
           {
             "sitting": "2021-Dec",
@@ -9676,138 +9803,79 @@
             "questionId": "mcq-77e6ef73149271bca24a7601"
           },
           {
-            "sitting": "2020",
-            "number": 93,
-            "questionId": "mcq-7c2dad0adf8d1917ff506524"
-          }
-        ],
-        "revisionGroup": "Assessment and management points"
-      },
-      {
-        "title": "Nocturia & Frequency-Volume Charts (Bladder Diaries)",
-        "mnemonic": "3 causes: Polyuria (≥1/3 of 24-h urine at night), Sleep disorder, LUT dysfunction; 3-day diary includes first morning void",
-        "page": "561–563",
-        "groups": [
-          {
-            "title": "Epidemiology & definition of nocturia and nocturnal polyuria (p561)",
-            "items": [
-              "Nocturia, defined as voiding at least 1 time during normal hours of sleep, affects almost 80% of older men and is the most bothersome lower urinary tract symptom. Nocturia occurring 2 or more times a night is associated with hypertension, cardiovascular disease, and increased mortality",
-              "Three main causes (Table 38-4): nocturnal polyuria, sleep disturbance, and lower urinary tract dysfunction (decreased functional bladder capacity from detrusor overactivity (DO) or high postvoiding residual volume (PVR) due to impaired contractility or bladder outlet obstruction (BOO))",
-              "Nocturnal polyuria is excretion of at least one-third (1/3) of 24-hour urine output during normal sleeping hours, and some older adults may excrete 50% or more overnight, possibly due to higher nocturnal atrial natriuretic peptide levels and/or altered vasopressin secretion. One episode per night is considered normal in older adults",
-              "Offer prostate-specific medical or invasive therapy for nocturia ONLY after treating contributing polyuria and/or sleep disturbance (p563)"
-            ]
-          },
-          {
-            "title": "Nocturnal polyuria causes, obstructive sleep apnea & sleep disturbances (p561–562)",
-            "items": [
-              "Nocturnal polyuria causes: age-related delay in excretion; late afternoon or evening fluids, caffeine, alcohol; peripheral edema mobilizing on reclining (venous insufficiency, congestive heart failure (CHF), and edema-causing drugs: gabapentin, pregabalin, thiazolidinediones, nonsteroidal anti-inflammatory drugs (NSAIDs), and dihydropyridine/pyridine calcium channel blockers such as nifedipine); medical conditions (obstructive sleep apnea, uncontrolled diabetes mellitus)",
-              "Suspect obstructive sleep apnea (OSA) with loud snoring, apneic episodes, daytime sleepiness, morning headaches, obesity, or hypertension (screen with Epworth Sleepiness Scale or STOP-BANG); CPAP (continuous positive airway pressure) reduces nocturia",
-              "Sleep disturbance causes (patient wakes for another reason, then senses bladder and voids): insomnia, depression, CHF, OSA, pain (e.g., arthritis), restless leg syndrome, gastroesophageal reflux disease (GERD), pulmonary and cardiac disease, dementia, Parkinson disease, and medications (stimulants, β-blockers, steroids, thyroxine, selective serotonin reuptake inhibitors [SSRIs], withdrawal from alcohol, narcotics or benzodiazepines)"
-            ]
-          },
-          {
-            "title": "Frequency-volume chart (bladder diary) interpretation (p562–563)",
-            "items": [
-              "Patient records time and volume of every continent and incontinent void across 24 hours; reliable and valid especially when completed for 3 days",
-              "Nighttime output runs from time of sleep up to and INCLUDING the first morning void",
-              "In a worked example (Table 38-5), a 75-year-old man had nocturnal urine output of 690 to 1020 mL (about 50% of his 24-hour output) and a maximum voided volume of 400 mL. Even at his peak nocturnal bladder capacity, dividing 1020 mL by 400 mL shows he must wake about 2.6 times, pointing first to non-lower urinary tract causes of nocturnal polyuria"
-            ]
-          }
-        ],
-        "note": "Prostate-specific drugs (including α-blockers) are generally not very effective for nocturia; offer them only after contributing nocturnal polyuria and/or sleep disturbance have been treated (p561, 563, 566).",
-        "source": "Hazzard 8e, Tables 38-4 and 38-5, p561–563",
-        "revisionGroup": "Assessment and management points"
-      },
-      {
-        "title": "Stepped Management, Geriatric Principles, Watchful Waiting & Urology Referral",
-        "mnemonic": "Absolute referral = Retention (>250–300 mL), Recurrent UTI, Stones, Hematuria; <10% need upfront surgery; WW vs TURP 38% vs 66% at 3 y",
-        "page": "559, 563–566",
-        "groups": [
-          {
-            "title": "Shared decision making & geriatric prescribing principles (p563–565)",
-            "items": [
-              "Generally fewer than 10% of men need upfront surgery. No treatment for benign prostate hyperplasia prolongs life or guarantees a durable cure, so align therapy with the most bothersome symptom, desired speed of relief, surgical acceptance, and life expectancy",
-              "Beers Criteria potentially inappropriate lower urinary tract symptoms (LUTS) drugs: antimuscarinics (immediate and long-term cognitive impairment) and nonselective α-blockers doxazosin and terazosin (especially with falls, fractures, orthostatic hypotension, or diastolic dysfunction; doxazosin can exacerbate congestive heart failure (CHF))",
-              "Appropriate prescribing: start at lowest dose, avoid cytochrome P450 (CYP450) drug-drug and drug-disease interactions; long half-lives of silodosin (34 h) and tamsulosin (15 h) may allow off-label less-than-daily dosing",
-              "Frailty and multimorbidity do not preclude treatment, but vulnerable/assisted-living patients may need skilled nursing rehab after surgery, and surgery may be undesirable in those at high risk of in-hospital functional or cognitive decline"
-            ]
-          },
-          {
-            "title": "Urology referral thresholds & indications (p559, 563, 565)",
-            "items": [
-              "Absolute indications for prompt urologic referral and intervention (p565) are acute or chronic urinary retention greater than 250 to 300 mL, recurrent urinary tract infections, bladder stones, and gross or microscopic hematuria",
-              "Postvoiding residual volume (PVR) referral thresholds vary slightly across the chapter: p563 cites a large PVR (for example, over 200 mL) alongside hematuria, significant renal impairment, hydronephrosis, recurrent urinary tract infections, and retention for immediate referral; Figure 38-5 (p559) flags a PVR greater than 300 mL as complicated lower urinary tract symptoms; and p565 specifies greater than 250 to 300 mL",
-              "Consider urology referral for prior bladder or prostate cancer, urethral stricture history, complicated neurologic disease (Parkinson disease, spinal cord injury), or failure of noninvasive therapy"
-            ]
-          },
-          {
-            "title": "Watchful waiting & self-management (p565–566)",
-            "items": [
-              "Appropriate for men with mild-to-moderate LUTS who are comfortable with active monitoring and regular follow-up; counsel on voiding hygiene, fluid adjustment, avoiding retention-precipitating over-the-counter (OTC) cold tablets (α-agonists, antihistamines), and recognizing signs of retention",
-              "One self-management program combining education, reassurance, lifestyle modifications, and behavioral fluid adjustments reduced the need for medication or surgery by 30% to 50% compared with standard care",
-              "In the largest randomized controlled trial comparing watchful waiting with transurethral resection of the prostate (TURP) in 556 men with moderate lower urinary tract symptoms, the mean symptom-score decrease at 3 years was 66% with TURP compared with 38% with watchful waiting. Although one-third of men on watchful waiting crossed over to TURP, absolute watchful waiting failure rates were low—2.9% for urinary retention, 5.8% for postvoiding residual volume greater than 350 mL, and 4.3% for worsening lower urinary tract symptoms—with no differences in sexual function or general well-being",
-              "In the Medical Therapy of Prostatic Symptoms (MTOPS) trial placebo (watchful waiting) arm, only 17% of men had clinical progression at 4 years, and 80% of that progression was solely an American Urological Association Symptom Index increase of 4 points or more"
-            ]
-          }
-        ],
-        "note": "Always review and minimize contributing comorbidities, functional barriers, and medications (anticholinergics, opioids, calcium channel blockers [CCBs]) before escalating BPH-specific pharmacotherapy or surgery.",
-        "source": "Hazzard 8e, Figure 38-5, Table 38-6, p559, 563–566",
-        "tested": [
-          {
             "sitting": "2024-Sep",
             "number": 12,
             "questionId": "mcq-f29bfd95e2f83369c82a4b34"
           }
         ],
-        "revisionGroup": "Assessment and management points",
-        "revisionRepeats": [
-          "2.1"
-        ]
+        "revisionGroup": "Assessment and management points"
       },
       {
-        "title": "Medical Therapy: Alpha-Blockers, 5-ARIs, PDE-5Is, Combination & Phytotherapy",
-        "mnemonic": "Alpha-blockers: 2–4 wk (no AUR prevention); 5-ARIs: 6–10 mo, up to -30% vol, -40–60% PSA, prevents AUR and surgery; Tadalafil 5 mg daily; CombAT 4.2% vs 5.2% vs 12%",
-        "page": "564–568",
+        "title": "α-Blockers",
+        "mnemonic": "Onset 2–4 weeks; no AUR prevention, little help for nocturia; tamsulosin and silodosin α1A-selective, alfuzosin uroselective; floppy iris with all, most with tamsulosin",
+        "page": "564–566",
         "groups": [
           {
-            "title": "Alpha-adrenergic blockers (p564–566)",
+            "title": "Agents and doses (p566)",
             "items": [
-              "Mainstay of medical therapy (most effective single class in network meta-analysis); onset 2–4 weeks; randomized controlled trials (RCTs) show no significant difference in lower urinary tract symptoms (LUTS) reduction across agents; do NOT prevent urinary retention and are not very effective for nocturia",
-              "Nonselective (α1B/α1D): doxazosin 4–8 mg daily, terazosin 2–10 mg daily (more hypotension and dizziness, Beers Criteria to avoid; doxazosin can worsen congestive heart failure (CHF); scant data on prazosin)",
-              "Selective prostate α1A (preferred in older men): tamsulosin 0.4–0.8 mg daily, alfuzosin 10 mg daily (take within 1 h of meal for bioavailability), silodosin 8 mg daily (4 mg in renal impairment)",
-              "Adverse effects (trial withdrawal 10%–15%): asthenia, headache, dizziness, hypotension (less with selective agents; mitigate with low starting dose, slow titration, nighttime dosing; avoid as first-line hypertension therapy); retrograde ejaculation (tamsulosin, silodosin); intraoperative floppy iris syndrome (alert ophthalmologist before cataract surgery; stopping preop has unclear impact as cases occurred months after discontinuation)",
-              "Combining any α-blocker with PDE-5 (phosphodiesterase type 5) inhibitors can cause potentially dangerous hypotension (possibly less likely with tamsulosin)"
+              "α-Blockers are the mainstay of drug treatment for lower urinary tract symptoms (LUTS) from benign prostate hyperplasia (BPH) (most effective class in a network meta-analysis); they relax prostatic, capsular and urethral smooth muscle (p566).",
+              "Nonselective agents: terazosin 2–10 mg daily and doxazosin 4–8 mg daily block α1 receptors outside the lower urinary tract too, with more hypotension and dizziness; scant data on prazosin (p566).",
+              "Selective agents (preferred in older men): tamsulosin 0.4–0.8 mg daily and silodosin 8 mg daily (4 mg with renal impairment) are α1A-selective; alfuzosin 10 mg daily (within 1 hour of a meal) is uroselective without α1A-subtype selectivity. About 70% of prostatic α1 receptors are α1A (Flomax and Uroxatral labels). The page calls the nonselective agents α1B/α1D blockers and groups alfuzosin with the α1A agents 'specific to the prostate' (p566)."
             ]
           },
           {
-            "title": "5-Alpha-reductase inhibitors: finasteride & dutasteride (p564, 566–567)",
+            "title": "Efficacy and limits (p566)",
             "items": [
-              "Finasteride 5 mg daily and dutasteride 0.5 mg daily block the conversion of testosterone to dihydrotestosterone, shrinking prostate volume by up to 30% over 6 months. Symptom onset is slow, and improvement in LUTS may take 6 to 10 months (listed as up to 6 months in Table 38-6), making these drugs unsuitable when rapid relief is needed or life expectancy is short; lifetime use is required",
-              "These drugs are disease-modifying because they reduce symptom progression, acute urinary retention, and surgery. The American Urological Association recommends them for men with an enlarged prostate, defined as prostate volume greater than 30 mL on imaging, prostate-specific antigen greater than 1.5 ng/mL (printed as ng/dL in Table 38-6), or palpable enlargement on digital rectal examination",
-              "In the Proscar Long-term Efficacy and Safety Study (PLESS) of finasteride in men with moderate-to-severe lower urinary tract symptoms and benign prostate enlargement, finasteride reduced acute urinary retention (absolute risk reduction 5%, number needed to treat 26 to 49) and prostatectomy (absolute risk reduction 4%, number needed to treat 18 to 31); benefit was apparent by 1 year and greatest when prostate volume was greater than 58 mL or prostate-specific antigen was 1.4 ng/mL or higher. In the REDUCE trial of dutasteride in men with prostate volume greater than 40 mL and an American Urological Association Symptom Index score less than 8, 4-year clinical progression occurred in 21% on dutasteride compared with 36% on placebo (number needed to treat 7)",
-              "Adverse effects include decreased libido in 6%, impotence in 8% (finasteride caused an 8% absolute excess of sexual dysfunction compared with placebo), and gynecomastia (a classic board association). Cohort data on depression are conflicting, with a possible association in the Prostate Cancer Prevention Trial, and there is no association with osteoporosis or hip fracture",
-              "Prostate-specific antigen (PSA) levels fall by 40% to 60% in the first year of treatment. Both the Prostate Cancer Prevention Trial (18% with finasteride compared with 24% with placebo) and the REDUCE trial (23% relative reduction, 5% absolute reduction with dutasteride) lowered overall prostate cancer rates but initially showed more high-grade cancer (6.4% compared with 5.1% in the Prostate Cancer Prevention Trial). In the 2013 update, the higher rate of high-grade tumors was no longer statistically significant, and 10-year analyses showed no difference in overall or prostate cancer–specific mortality, although a regulatory warning for high-grade tumors is retained"
+              "All α-blockers start to work in 2 to 4 weeks; trials show no significant difference in LUTS reduction between agents; efficacy is greater with more severe LUTS and appears durable (p566).",
+              "α-Blockers do not prevent urinary retention (or shrink the prostate) and are not very effective for nocturia (p566).",
+              "Current practice (not the book): an α1-blocker given during acute urinary retention improves the chance of a successful trial without a catheter (European Association of Urology [EAU] 2026)."
             ]
           },
           {
-            "title": "PDE-5 inhibitors & combination therapy (p564–565, 567–568)",
+            "title": "Adverse effects (p564–566)",
             "items": [
-              "Daily tadalafil 5 mg is the only phosphodiesterase type 5 inhibitor specifically approved for male lower urinary tract symptoms regardless of erectile dysfunction, producing a modest reduction in the American Urological Association Symptom Index. Vardenafil 10 mg daily (studied only in men younger than 65 years) and sildenafil 25 mg daily lack this indication",
-              "Combining an α-blocker with a phosphodiesterase type 5 inhibitor offers no clinically meaningful added benefit: a meta-analysis of 11 randomized controlled trials totaling 855 patients found a pooled International Prostate Symptom Score difference of −1.66 points (95% confidence interval −3.03 to −0.29), which falls short of the 3-point or greater minimum clinically significant difference. Table 38-6 (2021 American Urological Association guideline) advises against combining low-dose daily 5 mg tadalafil with α-blockers",
-              "Bladder relaxants—antimuscarinics (darifenacin, fesoterodine, solifenacin, or tolterodine extended-release) or β3-agonists (mirabegron 25 to 50 mg or vibegron 75 mg)—have been studied mostly in combination with α-blockers in men with postvoiding residual volume less than 200 mL over 12 to 16 weeks. The additive benefit is modest and mainly reduces urinary frequency rather than urgency, nocturia, or urinary incontinence, so weigh anticholinergic cognitive and retention risks and the hypertension risk of mirabegron. Table 38-6 notes that β3-agonist monotherapy is not effective for benign prostate hyperplasia–related male lower urinary tract symptoms, whereas mirabegron is used for storage urgency and overactive bladder in general",
-              "Combining an α-blocker with a 5α-reductase inhibitor was tested in three key trials. In the Medical Therapy of Prostatic Symptoms (MTOPS) trial of nearly 3000 men followed for a mean of 4.5 years, doxazosin alone or in combination was superior to placebo at 1 year, whereas at 5 years finasteride outperformed doxazosin and combination therapy outperformed either drug alone (with the greatest benefit when baseline prostate volume was greater than 40 mL or prostate-specific antigen was greater than 4 ng/mL). In the SMART trial, stopping tamsulosin after 24 weeks worsened symptoms only in men with severe baseline lower urinary tract symptoms. In the 4-year CombAT trial, acute urinary retention or surgery occurred in 4.2% of men on combination therapy compared with 5.2% on dutasteride and 12% on tamsulosin, and symptom progression occurred in 13% on combination therapy compared with 18% on dutasteride and 22% on tamsulosin"
-            ]
-          },
-          {
-            "title": "Phytotherapy & emerging therapies (p568)",
-            "items": [
-              "Phytotherapy (saw palmetto, β-sitosterols, cernilton): trials are short (4–24 weeks) with nonstandardized products; despite an earlier Cochrane review favoring saw palmetto, a subsequent RCT in moderate-to-severe LUTS showed NO difference from placebo; few short-term side effects but rigorous long-term efficacy and safety data are lacking",
-              "Investigational agents: α1D antagonists, vitamin D3/calcitriol analogs, endogenous peptide modulators, intraprostatic botulinum toxin, intraprostatic fexapotide triflutate, and gonadotropin-releasing hormone (GnRH) antagonist cetrorelix"
+              "Trial withdrawal is 10% to 15% (higher in practice). All cause asthenia, headache, dizziness and hypotension, less marked with the selective agents; slow titration from minimal doses and nighttime dosing reduce first-dose hypotension; do not use α-blockers as first-line antihypertensives in men with LUTS and hypertension (p564, 566).",
+              "Ejaculatory dysfunction is most common with tamsulosin and silodosin. Intraoperative floppy iris syndrome (IFIS) during cataract surgery is a high risk with tamsulosin; men should tell the ophthalmologist about current or past use, and stopping beforehand has an unclear effect because cases occurred months after discontinuation (p564, 566). Current practice (not the book): IFIS risk is raised with all α1-blockers, most with tamsulosin; do not start an α1-blocker shortly before scheduled cataract surgery (EAU 2026).",
+              "A phosphodiesterase type 5 (PDE5) inhibitor taken with any α-blocker can cause potentially dangerous hypotension, possibly less with tamsulosin (p566)."
             ]
           }
         ],
-        "note": "In Hazzard's table, β3-agonist monotherapy is noted as ineffective for BPH-related male LUTS (used with α-blockers for predominant storage LUTS, Table 38-6 p565), while mirabegron treats storage urgency/overactive bladder (OAB) without anticholinergic burden (Ch. 47).",
-        "source": "Hazzard 8e, Tables 38-6 and 38-7, p564–568",
+        "note": "Feeling better on an α-blocker does not mean the retention risk has fallen; 5α-reductase inhibitors, not α-blockers, lower the risk of retention and surgery (p566–567).",
+        "source": "Hazzard 8e, Tables 38-6 and 38-7, p564–566; Flomax and Uroxatral labels, 2024; EAU male LUTS guideline, 2026",
+        "tested": [],
+        "revisionGroup": "Assessment and management points"
+      },
+      {
+        "title": "5α-Reductase inhibitors",
+        "mnemonic": "Finasteride 5 mg, dutasteride 0.5 mg; volume down up to 30% over 6 months; relief after at least 6 months (often 6–10); PSA down 40–60% (about half); disease modifying",
+        "page": "564, 566–567",
+        "groups": [
+          {
+            "title": "Action and time course (p564, 566–567)",
+            "items": [
+              "Finasteride 5 mg daily and dutasteride 0.5 mg daily block the conversion of testosterone to dihydrotestosterone and shrink the prostate by up to 30% over 6 months. Onset is slow: benefit over placebo appears only after at least 6 months and symptom improvement may take 6 to 10 months (Table 38-6 prints 'up to 6 mo'), so they do not suit men who want rapid relief or have a short life expectancy; lifetime use is needed to prevent recurrent benign prostate enlargement (BPE) and LUTS (p566–567; European Association of Urology [EAU] 2026).",
+              "They are disease modifying: they lower the risk of symptom progression, acute urinary retention (AUR) and benign prostate hyperplasia (BPH) surgery, which α-blockers do not. The 2021 American Urological Association (AUA) statement in Table 38-6 recommends them for enlargement judged by volume above 30 mL on imaging, prostate-specific antigen (PSA) above 1.5 ng/mL (the table prints ng/dL) or palpable enlargement; EAU 2026 uses prostate volume above 40 mL. In older men PSA may be inappropriate and digital rectal examination (DRE) is inaccurate for size (p564, 567)."
+            ]
+          },
+          {
+            "title": "Trials (p567)",
+            "items": [
+              "PLESS (Proscar Long-term Efficacy and Safety Study; finasteride, moderate–severe LUTS with BPE): over 4 years, AUR requiring catheterization fell from 6.6% to 2.8% and BPH surgery from 10.1% to 4.6% (finasteride label; the chapter prints absolute risk reductions of 5% for AUR and 4% for prostatectomy, with numbers needed to treat 26–49 and 18–31); risk reduction was apparent by 1 year and greatest with large glands (volume above 58 mL and/or PSA 1.4 ng/mL or more) (p567).",
+              "REDUCE (Reduction by Dutasteride of Prostate Cancer Events; men with volume above 40 mL, American Urological Association Symptom Index [AUASI] below 8): 4-year clinical progression 21% versus 36% with placebo (number needed to treat 7) (p567)."
+            ]
+          },
+          {
+            "title": "Adverse effects, PSA and cancer (p567)",
+            "items": [
+              "Sexual effects: decreased libido (about 6%) and impotence (about 8%) on finasteride (label year-1 placebo rates about 3% and 4%), decreased ejaculate volume and breast enlargement or tenderness (gynecomastia); the chapter puts sexual dysfunction 8% above placebo (absolute difference). Serum testosterone is maintained or rises. Cohort data on depression conflict (possible association in the Prostate Cancer Prevention Trial); no association with osteoporosis or hip fracture (p567).",
+              "5α-reductase inhibitors (5-ARIs) lower PSA by 40% to 60% in the first year (label: about 50% within 6 months; set a new PSA baseline after at least 6 months and evaluate any confirmed rise from the nadir) (p567).",
+              "Prostate Cancer Prevention Trial (PCPT): prostate cancer 18% versus 24% with placebo but high-grade cancer 6.4% versus 5.1%; REDUCE: 23% relative reduction with more high-grade tumors; in the 2013 PCPT update the high-grade excess was no longer significant, and 10-year analyses showed no difference in overall or prostate-cancer mortality. The US label carries the high-grade risk as a warning and precaution (the book says 'black box'); finasteride is not approved for prostate-cancer prevention (p567).",
+              "Current practice (not the book): the European Medicines Agency (2025) confirmed suicidal ideation as a side effect of finasteride (frequency unknown)."
+            ]
+          }
+        ],
+        "note": "5-ARIs are slow (relief after at least 6 months) but disease modifying; α-blockers are fast but do not prevent retention (p566–567).",
+        "source": "Hazzard 8e, Table 38-6, p564, 566–567; Proscar label, 2026; EAU male LUTS guideline, 2026; EMA finasteride review, 2025",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -9818,7 +9886,41 @@
             "sitting": "2024-Sep",
             "number": 22,
             "questionId": "mcq-01cdc59c55369cf2a42ea5c5"
+          }
+        ],
+        "revisionGroup": "Assessment and management points"
+      },
+      {
+        "title": "PDE5 inhibitors, combination therapy, bladder relaxants and phytotherapy",
+        "mnemonic": "Tadalafil 5 mg daily (only one approved); + α-blocker: −1.66 IPSS (below 3); CombAT AUR or surgery 4.2% vs 5.2% vs 12%; β3-agonist alone now recommended for storage LUTS",
+        "page": "564–568",
+        "groups": [
+          {
+            "title": "PDE5 inhibitors (p564, 567)",
+            "items": [
+              "Daily phosphodiesterase type 5 (PDE5) inhibitors give statistically significant but modest American Urological Association Symptom Index (AUASI) falls; trials used tadalafil 5 mg, vardenafil 10 mg (only in men under 65) and sildenafil 25 mg daily, but only daily tadalafil 5 mg is approved (US Food and Drug Administration) for male lower urinary tract symptoms (LUTS), with or without erectile dysfunction (ED). Possible mechanism: smooth-muscle tone and tissue oxygenation; whether benefit comes from unblinding through ED improvement is debated. PDE5 inhibitors improve the International Prostate Symptom Score (IPSS) but not peak flow (European Association of Urology [EAU] 2026); nitrates are contraindicated (p567; Cialis label)."
+            ]
           },
+          {
+            "title": "Combinations (p564–565, 567–568)",
+            "items": [
+              "α-Blocker plus PDE5 inhibitor: a meta-analysis of 11 randomized trials (855 men) found a pooled IPSS difference of −1.66 (95% confidence interval −3.03 to −0.29), statistically but not clinically significant (minimum clinically significant difference 3 or more), with additive hypotension risk; Table 38-6 (2021 American Urological Association [AUA]) says not to combine daily tadalafil 5 mg with α-blockers, and the tadalafil label calls the combination not recommended for benign prostate hyperplasia (BPH). Current practice (not the book): EAU 2026 allows the combination (weak recommendation) for bothersome LUTS, especially when better erectile function is wanted, with a modest gain (p564, 568).",
+              "α-Blocker plus bladder relaxant: urgency, frequency and nocturia are the most bothersome and least drug-responsive LUTS. Most trials of antimuscarinics (darifenacin 7.5–15 mg, fesoterodine 4–8 mg, solifenacin 5–10 mg, tolterodine extended-release [ER] 4 mg) or β3-agonists (mirabegron 25–50 mg — the table prints 'Merabegron' — vibegron 75 mg) gave them with an α-blocker, in men with postvoiding residual volume (PVR) below 200 mL, for 12 weeks (4 months at most); the added benefit is modest, mostly on frequency, weighed against anticholinergic risks (cognition, retention) and mirabegron's blood-pressure effect (p566–567).",
+              "Table 38-6 (2021 AUA) offers antimuscarinics alone or with an α-blocker, and β3-agonists only with an α-blocker, for predominant storage LUTS, calling β3 monotherapy 'not effective' (p565). Current practice (not the book): EAU 2026 recommends a β3-agonist for men with moderate-to-severe storage LUTS (strong), avoids antimuscarinics with a PVR above 150 mL, and adds a β3-agonist when storage symptoms persist on an α1-blocker; vibegron is approved by the US Food and Drug Administration (FDA) for overactive bladder in men taking BPH drugs (Gemtesa label, 2025).",
+              "α-Blocker plus 5α-reductase inhibitor (5-ARI): in the Medical Therapy of Prostatic Symptoms trial (MTOPS; nearly 3000 men, moderate LUTS, mean 4.5 years; primary outcome clinical progression), only doxazosin (alone or combined) beat placebo at 1 year, but by 5 years finasteride beat doxazosin and the combination beat either alone (high withdrawal and adverse effects); men with volume above 40 mL and/or prostate-specific antigen (PSA) above 4 ng/mL benefited most. Symptom Management After Reducing Therapy (SMART): after 24 weeks of dutasteride ± tamsulosin, stopping tamsulosin worsened symptoms only in severe baseline LUTS. CombAT (Combination of Avodart and Tamsulosin, 4 years): acute urinary retention (AUR) or surgery 4.2% combination, 5.2% dutasteride, 12% tamsulosin; symptom progression 13%, 18%, 22% (p567–568)."
+            ]
+          },
+          {
+            "title": "Phytotherapy and emerging drugs (p568)",
+            "items": [
+              "Saw palmetto, β-sitosterols and cernilton are used mostly outside the US; trials are short (typically 4–24 weeks) with nonstandardized preparations. An early Cochrane review favoured saw palmetto, but a later randomized trial in moderate to severe LUTS found no difference from placebo; β-sitosterol and cernilton analyses were small and heterogeneous; few side effects are reported, but rigorous long-term data are lacking (p568). Current practice (not the book): EAU 2026 gives a weak recommendation for hexane-extracted Serenoa repens in men who want to avoid sexual side effects, with modest efficacy.",
+              "Investigational agents: α1D antagonists, vitamin D3 and calcitriol analogs, endogenous-peptide agonists and antagonists, intraprostatic botulinum toxin, intraprostatic fexapotide triflutate and the gonadotropin-releasing hormone antagonist cetrorelix (p568). Current practice (not the book): EAU 2026 advises against intraprostatic injection treatment."
+            ]
+          }
+        ],
+        "note": "Table 38-6 reflects the 2021 AUA statements; where EAU 2026 or the drug labels differ (PDE5 + α-blocker, β3-agonist monotherapy, antimuscarinics with a residual above 150 mL), the current-practice lines give today's position.",
+        "source": "Hazzard 8e, Tables 38-6 and 38-7, p564–568; Cialis label, 2026; Gemtesa label, 2025; EAU male LUTS guideline, 2026",
+        "tested": [
           {
             "sitting": "2021-Dec",
             "number": 45,
@@ -9828,42 +9930,30 @@
         "revisionGroup": "Assessment and management points"
       },
       {
-        "title": "Surgical & Minimally Invasive BPH Procedures & Prevention",
-        "mnemonic": "B-TURP = saline (no TURP syndrome), 74% retrograde ejaculation, 1–2%/y reop; PVP = 532 nm, anticoagulated, no pathology; HoLEP >80 mL; PUL preserves ejaculation; TUIP <30 mL",
-        "page": "568–570",
+        "title": "Surgery: indications and TURP",
+        "mnemonic": "Surgery for AUASI 8 or more after failed drugs (book prints >8); bipolar TURP = saline, no TUR syndrome; retrograde ejaculation 74%; reoperation 1–2% a year (4% over 80)",
+        "page": "568–569",
         "groups": [
           {
-            "title": "Surgical indications & TURP (monopolar vs. bipolar) (p568–569)",
+            "title": "Indications (p568)",
             "items": [
-              "Surgical indications include moderate-to-severe lower urinary tract symptoms (American Urological Association Symptom Index greater than 8) in men who fail medical therapy or wish to avoid daily drugs. More stringent indications are renal insufficiency due to bladder outlet obstruction, bladder stones, gross hematuria related to benign prostate hyperplasia, recurrent urinary retention, or urinary tract infection",
-              "TURP and simple prostatectomy remove transition-zone adenoma while leaving prostatic capsule intact (unlike radical prostatectomy for cancer, which requires bladder-neck–urethra anastomosis)",
-              "Transurethral resection of the prostate (TURP) remains the surgical gold standard, producing up to a 90% decrease in lower urinary tract symptoms and a 10-point drop in the American Urological Association Symptom Index, though symptom reduction may be less than 80% in older men. Over 5 years, TURP beats watchful waiting in preventing symptom progression, elevated postvoiding residual volume, and acute urinary retention (10% compared with 21%, number needed to treat 9). Outcomes are best when urodynamics confirm bladder outlet obstruction without detrusor overactivity or underactivity; efficacy declines from an 87% symptom decrease at 3 months to 75% at 7 years, with reoperation rates of 1% to 2% per year",
-              "Monopolar transurethral resection of the prostate (TURP) requires nonconductive hypotonic irrigant such as glycine or water, creating a risk of TURP syndrome (dilutional hyponatremia and hypervolemia). Bipolar TURP, now the standard modality, uses isotonic saline and eliminates TURP syndrome; a 2019 Cochrane review of more than 50 randomized controlled trials showed similar 1-year symptom outcomes with less need for blood transfusion and fewer overall adverse events",
-              "Adverse effects of transurethral resection of the prostate (TURP) include retrograde ejaculation in 74%, immediate surgical complications in 12%, postoperative urinary retention in 7%, urinary tract infection in 6%, bleeding requiring transfusion in 3%, and urinary incontinence in 1%, with conflicting erectile dysfunction data (rates up to 14%). Men older than 80 years have higher rates of early complications (30% to 40%), late complications (13% to 22%), reoperation (4% per year), and perioperative mortality (2% to 3% compared with 0.4%), without reduced long-term survival"
+              "Surgery (Level 1 evidence of robust, durable symptom improvement) should be considered for moderate to severe symptoms — AUASI (American Urological Association Symptom Index) 8 or more, the book's own moderate band of 8 to 19 (p559; p568 prints 'AUASI > 8') — after failed appropriate medical management or when the man wishes to avoid daily medication (p568).",
+              "Stronger indications, where drugs are often inappropriate: renal insufficiency due to bladder outlet obstruction (BOO), bladder stones, gross hematuria related to benign prostate hyperplasia (BPH), recurrent urinary retention, or recurrent urinary tract infection (p568)."
             ]
           },
           {
-            "title": "Laser prostatectomy & simple prostatectomy (p569)",
+            "title": "Transurethral resection of the prostate (TURP) (p568–569)",
             "items": [
-              "Laser procedures provide better coagulation and are generally preferable when anticoagulation cannot be stopped",
-              "Laser enucleation of the prostate using holmium (HoLEP) or thulium (ThuLEP) lasers performs transurethral en-bloc transition-zone excision with bladder morcellation. It has a steep learning curve, gives similar International Prostate Symptom Score and quality-of-life outcomes to transurethral resection of the prostate with lower transfusion risk and likely greater durability, handles any gland size, and serves as an endoscopic option for large prostates greater than 80 mL with outcomes similar to open prostatectomy for men with acute urinary retention and significant benign prostate enlargement",
-              "GreenLight photovaporization of the prostate (PVP) uses a 532-nm hemoglobin-absorbed laser that vaporizes all tissue so no specimen remains for pathology. In a multicenter randomized controlled trial of 269 patients followed for 24 months, PVP was noninferior to transurethral resection of the prostate with similar urinary incontinence and reoperation rates and shorter catheterization and hospital stays; the American Urological Association recommends considering PVP in patients at high bleeding risk (such as those on heparin, warfarin, clopidogrel, or direct oral anticoagulants) because of lower transfusion rates",
-              "Simple prostatectomy (open, laparoscopic, or robot-assisted) remains a reasonable option for very large prostate glands (large glands greater than 60 mL traditionally required open prostatectomy), and open procedures now account for less than 5% of benign prostatectomies. A randomized controlled trial comparing laparoscopic simple prostatectomy with bipolar transurethral resection of the prostate showed similar rates of blood transfusion, reoperation, urinary incontinence, and International Prostate Symptom Score change at 36 months"
-            ]
-          },
-          {
-            "title": "Minimally invasive procedures & prevention (p569–570)",
-            "items": [
-              "Prostatic urethral lift (PUL) uses transprostatic suture implants to widen the urethra in an office setting without general anesthesia or tissue removal. Compared with transurethral resection of the prostate (TURP), TURP gave greater symptom relief (91% compared with 73% achieving a 30% or greater International Prostate Symptom Score reduction at 1 year, and a 6-point greater score drop with better peak urine flow rate at 2 years), whereas PUL preserved ejaculation and erectile function (ejaculatory bother improved by 40% at 1 year), with similar 2-year harms and reoperation rates; long-term data are limited",
-              "Transurethral incision of the prostate (TUIP) is used for small glands less than 30 mL under local anesthesia, with shorter operative time and less bleeding than transurethral resection of the prostate (TURP). It provides similar 1-year symptom efficacy, and only 8% of patients needed a subsequent TURP by 2 years in a select series",
-              "Transurethral needle ablation (TUNA): lower and less durable efficacy than TURP; transurethral microwave thermotherapy (TUMT): modest improvement inferior to TURP, sham, and terazosin",
-              "Urethral stents: permanent absorbable stents (20%–30% failure; encrustation, pain, infection) and nonabsorbable temporary stents (migration, urinary tract infection (UTI), stricture, encrustation); reserve only for high-risk recurrent acute urinary retention (AUR) unfit for surgery or unsuitable for indwelling catheter; thermotherapy and urethral stents are NO LONGER recommended for benign prostatic hyperplasia (BPH)-related lower urinary tract symptoms (LUTS) due to lack of efficacy",
-              "Prevention: observational data suggest physical activity, diet low in meat and fat and high in vegetables and micronutrients, moderate alcohol, weight loss, glycemic control, and lipid control may help, but NO intervention trials support them"
+              "Transurethral resection of the prostate (TURP) and simple prostatectomy remove transition-zone adenoma and leave the capsule in place (unlike radical prostatectomy for cancer, which needs a bladder-neck–urethra anastomosis) (p568).",
+              "Monopolar TURP needs a nonconductive irrigant (glycine or water); long operations raise the risk of transurethral resection (TUR) syndrome — dilutional hyponatremia and hypervolemia. Bipolar TURP uses isotonic saline, eliminating classic TUR syndrome; a 2019 Cochrane review (more than 50 randomized trials) found similar 1-year outcomes with less TUR syndrome, fewer transfusions and fewer adverse events, and bipolar TURP is now the standard modality (p568).",
+              "TURP remains the gold standard: up to a 90% fall in lower urinary tract symptoms (LUTS) and a 10-point fall in AUASI (less, under 80%, in older men); over 5 years it beats watchful waiting in preventing worsening LUTS, raised postvoiding residual volume (PVR) and acute urinary retention (AUR; 10% vs 21%, number needed to treat 9); outcomes are best when urodynamics show BOO without detrusor overactivity or underactivity. Efficacy falls from an 87% decrease at 3 months to 75% at 7 years, and reoperation averages 1% to 2% a year (p568).",
+              "Adverse effects: retrograde ejaculation 74%, immediate surgical complications 12%, postoperative retention 7%, urinary tract infection (UTI) 6%, transfusion 3%, incontinence 1%; erectile data conflict (erectile dysfunction up to 14% in some studies; one study found no difference from watchful waiting) (p568–569).",
+              "Men older than 80: early complications 30%–40%, late 13%–22%, reoperation 4% a year and perioperative mortality 2%–3% versus 0.4%, with no change in long-term survival (many studies did not adjust for comorbidity). TURP in anticoagulated men raises hemorrhage, clot and thromboembolic risk; laser procedures are generally preferable when anticoagulation cannot be stopped (p569)."
             ]
           }
         ],
-        "note": "In a man with persistent overflow retention despite α-blocker therapy, assess residual urine and refer for procedural relief of confirmed prostatic obstruction rather than adding bladder relaxants or behavioral therapy alone.",
-        "source": "Hazzard 8e, p568–570",
+        "note": "The surgery threshold is AUASI 8 or more: a score of 8 is already 'moderate' on the book's own scale, although p568 prints '> 8'.",
+        "source": "Hazzard 8e, p559, 568–569; EAU male LUTS guideline, 2026",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -9872,255 +9962,541 @@
           }
         ],
         "revisionGroup": "Assessment and management points"
+      },
+      {
+        "title": "Laser procedures and simple prostatectomy",
+        "mnemonic": "HoLEP/ThuLEP any size (often >80 mL), tissue kept; GreenLight 532 nm, no specimen, for bleeding risk; open prostatectomy >60 mL historically (EAU: >80 mL without enucleation)",
+        "page": "569",
+        "groups": [
+          {
+            "title": "Laser enucleation and vaporization (p569)",
+            "items": [
+              "Lasers give rapid vaporization and coagulation with minimal tissue penetration and better coagulation than monopolar or bipolar TURP (p569).",
+              "Laser enucleation (holmium, HoLEP, or thulium, ThuLEP): transurethral en-bloc enucleation of the transition zone, morcellated in the bladder (tissue is kept for pathology); steep learning curve; International Prostate Symptom Score (IPSS) and quality-of-life outcomes similar to TURP with fewer transfusions and likely more durable; any gland size, often used above 80 mL, with outcomes similar to open prostatectomy (including men with acute urinary retention [AUR] and significant benign prostate enlargement [BPE]). Side effects include impotence, retrograde ejaculation, urgency and frequency, incontinence and bladder-neck stricture (p569).",
+              "GreenLight photovaporization of the prostate (PVP): a 532-nm laser absorbed by hemoglobin vaporizes and coagulates; all tissue is vaporized, so no specimen remains for pathology. In an industry-sponsored multicenter trial (269 men, 24 months), PVP was noninferior to TURP with similar incontinence and reoperation and shorter catheterization and hospital stay; consider it for men at higher bleeding risk (heparin, warfarin, clopidogrel, direct oral anticoagulants) because transfusion rates are lower (p569). European Association of Urology (EAU) 2026 offers PVP to men on antiplatelet or anticoagulant therapy with prostates below 80 mL."
+            ]
+          },
+          {
+            "title": "Simple prostatectomy (p569)",
+            "items": [
+              "Glands above 60 mL traditionally needed open prostatectomy; open surgery is now under 5% of benign prostatectomies, and for very large glands simple prostatectomy (open, laparoscopic or robot-assisted) remains reasonable. Laparoscopic simple prostatectomy versus bipolar TURP: similar transfusion, reoperation, incontinence and IPSS change at 36 months (p569). Current practice (not the book): EAU 2026 offers open prostatectomy for glands above 80 mL when endoscopic enucleation is not available."
+            ]
+          }
+        ],
+        "note": "GreenLight vaporization leaves no tissue for pathology; enucleation and TURP do (p569).",
+        "source": "Hazzard 8e, p569; EAU male LUTS guideline, 2026",
+        "tested": [],
+        "revisionGroup": "Assessment and management points"
+      },
+      {
+        "title": "Minimally invasive procedures, newer options and prevention",
+        "mnemonic": "Urethral lift: keeps ejaculation, less relief than TURP, more retreatment; TUIP for glands <30 mL; TUNA and TUMT dropped; stents only for unfit men with recurrent retention",
+        "page": "569–570",
+        "groups": [
+          {
+            "title": "Prostatic urethral lift and incision (p569–570)",
+            "items": [
+              "Prostatic urethral lift (PUL): transprostatic suture implants (T-shaped bars) widen the prostatic urethra without removing tissue, in an office without general anesthesia. In the single trial against transurethral resection of the prostate (TURP), 73% versus 91% had a 30% or greater International Prostate Symptom Score (IPSS) fall at 1 year, and at 2 years TURP gave about 6 more IPSS points and a better peak flow; PUL better preserved sexual function (no ejaculatory or erectile dysfunction; ejaculatory bother improved by 40% at 1 year). Against sham: IPSS −5.2, still improved at 5 years. The chapter reports similar 2-year harms and reoperation (p569–570).",
+              "Current practice (not the book): retreatment after PUL is higher than after TURP (real-world reintervention 16.1% vs 7.5% at 4 years); European Association of Urology (EAU) 2026 offers it to men who want to preserve ejaculation, with prostates below 70 mL and no middle lobe.",
+              "Transurethral incision of the prostate (TUIP) suits small glands (below 30 mL): local anesthesia, shorter operation, less bleeding than TURP and similar 1-year efficacy; in one series only 8% needed TURP by 2 years — an option for obstructed older men with small prostates, high operative risk and failed noninvasive treatment (p570)."
+            ]
+          },
+          {
+            "title": "Other procedures (p570)",
+            "items": [
+              "Transurethral needle ablation (TUNA): lower and less durable efficacy than TURP. Transurethral microwave thermotherapy (TUMT): repeated outpatient treatments, modest benefit, inferior to TURP, sham and terazosin in short trials (p570).",
+              "Urethral stents only for high-risk men with recurrent acute urinary retention (AUR) who are unfit for surgery or for whom a long-term catheter is undesirable (absorbable: 20%–30% failure, encrustation, pain, infection; temporary: migration, urinary tract infection [UTI], stricture, encrustation); thermotherapy and stents are no longer recommended for lower urinary tract symptoms (LUTS) from benign prostate hyperplasia (BPH) (p570).",
+              "Current practice (not the book): newer options include water vapor thermal therapy, Aquablation (EAU: alternative to TURP for 30–80 mL glands, particularly to preserve ejaculation), prostatic artery embolization (EAU weak recommendation, for men accepting less benefit than TURP) and temporary implanted prostatic devices; the American Urological Association (AUA) 2023 amendment removed TUNA and TUMT as legacy technologies (AUA 2023 amendment; EAU 2026)."
+            ]
+          },
+          {
+            "title": "Prevention (p570)",
+            "items": [
+              "Observational data suggest that physical activity, a diet low in meat and fat and high in vegetables and micronutrients, moderate alcohol, weight loss in obesity, glycemic control and cholesterol treatment may prevent or slow benign prostate disease, but no intervention trials support these suggestions (p570)."
+            ]
+          }
+        ],
+        "note": "Choosing between TURP and a urethral lift is a trade-off: more symptom and flow relief with TURP, ejaculation preserved with the lift, at the cost of more retreatment (p569–570; EAU 2026).",
+        "source": "Hazzard 8e, p569–570; EAU male LUTS guideline, 2026",
+        "tested": [],
+        "revisionGroup": "Assessment and management points"
       }
     ],
     "39s": [
       {
-        "title": "Cross-cutting physiology of aging, homeostenosis",
-        "mnemonic": "8 motifs: Complexity ↓, Heterogeneity ↑, Resilience ↓, Homeostenosis, Reserve ↓, End-organ ↓, Negative feedback ↓, Allostatic load ↑",
-        "page": "575–580",
+        "title": "Cross-cutting physiology of aging: eight shared features",
+        "mnemonic": "8 features: complexity ↓, heterogeneity ↑, resilience ↓, homeostenosis, reserve ↓, end-organ response ↓, negative feedback ↓, allostatic load ↑",
+        "page": "575–578",
         "groups": [
           {
-            "title": "Eight shared physiological motifs of aging (p575–578)",
+            "title": "Homeostasis, homeostenosis, resilience and reserve (p575–577)",
             "items": [
-              "Homeostenosis: narrowing of the capacity to maintain normal homeostasis, so the aged system is overwhelmed by stressors (#2 and #3 in Figure 39-1E) that would normally pose no difficulty (#1); normal function at rest can conceal low physiological reserve (p575–577, 580)",
-              "Decreased resilience: resilience is the ability to maintain normal function (black line, Figure 39-1D) or rapidly and completely regain it (blue line) after a stressor; when overcome, delayed recovery (red), partial recovery with new disability (purple), or death (stippled red) may result (p576–577)",
-              "Diminished physiological reserve: declining reserves (blue available to red lost in Figure 39-1F) are unavailable when initial resilience is overwhelmed, causing lost function or decompensation; examples include declining dopamine synthesis and release in motor and behavioral circuits and lower circulating testosterone in men and 17β-estradiol in women (p576–577)",
-              "Diminished end-organ responsiveness (Figure 39-1G): fewer end-organ receptors (eg, postsynaptic β-adrenergic receptors) or reduced receptor-level responsiveness (eg, functional uncoupling of the platelet α2-adrenergic receptor–adenylate cyclase complex) cause delayed onset and diminished magnitude of end-organ responses (p576–577)",
-              "Loss of negative feedback (Figure 39-1H) & allostatic load (Figure 39-1I): impaired downregulation in SNS (sympathetic nervous system), HPA (hypothalamic-pituitary-adrenal) axis, and immune and inflammatory loops yields higher, prolonged poststimulation mediator increases (norepinephrine [NE], cortisol, interleukin-6 [IL-6]); repeated chronic stressors accumulate allostatic load ('wear and tear') that resets the homeostatic set point upward, increasing decompensation risk on subsequent stressors (p576–578, 580)"
+              "Beyond tissue- and organ-specific changes, physiological aging shares eight features across organ systems: loss of complexity, increased heterogeneity, loss of resilience, homeostenosis, diminished physiological reserves, diminished end-organ responsiveness, loss of negative feedback, and allostatic load (p575).",
+              "Homeostasis is the aggregate effect of varied mechanisms that keep physiology constant in the face of different outside challenges. Homeostenosis is a narrowing of the capacity to maintain normal homeostasis — a diminished capacity to respond to varied challenges — so the aged system is overwhelmed by stressors (#2 and #3 in Figure 39-1E) that would normally pose no difficulty (#1); normal function at rest can therefore conceal low physiological reserve (p575–577).",
+              "Resilience is the ability of a physiological system or person to maintain normal function (black line, Figure 39-1D) or to regain it rapidly and completely (blue line) when exposed to a stressor. When stressors overcome resilience, the result may be delayed recovery (red line), partial recovery with new disability (purple line), or death (stippled red line) (p576–577).",
+              "Diminished physiological reserve: reserves (blue in Figure 39-1F) decline with aging and may no longer be available (red) when the first resilience mechanisms are overwhelmed, resulting in lost function and even system decompensation. Examples: declining dopamine release in brain circuits for motor and behavioral control, and lower circulating testosterone in men and 17β-estradiol in women (p576–577)."
             ]
           },
           {
-            "title": "Complexity vs. variability, homeodynamics & unifying cortisol loops (p576–580)",
+            "title": "Complexity, heterogeneity, end-organ response, negative feedback and allostatic load (p576–578)",
             "items": [
-              "Loss of complexity vs. increased heterogeneity: complexity and variability are distinct concepts on which aging often has distinct and at times directly opposite effects — aging INCREASES interindividual (Figure 39-1B) and intraindividual (Figure 39-1C) variability (eg, blood pressure [BP] readings, gait speed, systolic blood pressure [SBP]), whereas physiological complexity DECREASES (loss of dendritic arborizations in Figure 39-1A, neuronal circuits, trabecular bone architecture, narrower auditory frequency responsiveness, loss of recognizable BP patterns over time, and increased randomness/stochastic activity of cardiac intervals) (p576–577, 580)",
-              "Historical concepts: Hazzard attributes the term homeostasis to Claude Bernard in the mid-nineteenth century [sic — Bernard described milieu interieur; Cannon coined homeostasis], cites Walter Cannon's 1932 quote on aging limiting homeostatic devices, and notes Yates's term homeodynamics emphasizing dynamic interplay of regulatory mechanisms rather than static constancy (p575, 579–580)",
-              "Population biomarkers of allostatic load include blood pressure, waist-hip ratio, cholesterol, glycosylated hemoglobin, cortisol, catecholamines, and dehydroepiandrosterone sulfate (DHEA-S) (p580)",
-              "Unifying dysregulation mechanism: declining negative feedback loops may underlie loss of complexity and stability; peripheral cortisol (an allostatic load marker) predicts future cognitive and functional impairment, contributes to hippocampal neuronal cell death, and reduces cortisol's own ability to downregulate its synthesis and release (p580)"
-            ]
-          },
-          {
-            "title": "Aging vs. disease, research recruitment, geriatric syndromes & multimorbidity (p578–579)",
-            "items": [
-              "A 2017 National Institutes of Health (NIH) policy mandates including older adults in NIH-conducted or NIH-supported human research unless scientific or ethical reasons exclude them; still, studies often exclude multimorbid real-world elders or recruit disease-free elders representing 'exceptional' aging rather than usual/typical healthy aging (independent older adults with well-controlled hypertension [HTN], hyperlipidemia, osteoarthritis) (p578)",
-              "Two foundational principles of aging physiology: (1) organ and tissue changes in chronic diseases and geriatric syndromes generally represent quantitative amplification of aging changes rather than qualitatively different processes; (2) disparate chronic diseases and geriatric syndromes share biological aging as an overarching risk factor and common motifs, creating opportunities for geroscience-guided interventions (Chapter 40) (p578)",
-              "Geriatric syndromes (Chapters 42–48) are multifactorial conditions crossing traditional organ boundaries with an apparent 'disconnect' between the site of insult and presenting complaint (eg, urinary tract infection [UTI] precipitating delirium — cognitive and behavioral symptoms may mask the underlying UTI unless actively sought) (p578–579)",
-              "Multiple morbidity can create competing or opposing care priorities on a shared physiological measure: eg, coexisting congestive heart failure (CHF; diuresis and fluid restriction to reduce blood volume) vs. chronic kidney disease (CKD; maintaining renal perfusion via volume/salt and water loading); similarly, sarcopenia interfaces with deconditioning, sepsis, CHF, cirrhosis, and cancer through unclearly distinguished mechanisms (p579)"
+              "Loss of complexity: aging reduces the complexity of key structures, for example dendritic arborization (Figure 39-1A), neuronal circuits and bone architecture. Increased heterogeneity: most, but not all, physiological measures vary more among older people (Figure 39-1B) and within one older person over time (Figure 39-1C), both for measures that fall with age (eg, gait speed) and for those that rise (eg, systolic blood pressure) (p576–577).",
+              "Diminished end-organ responsiveness (Figure 39-1G): fewer end-organ receptors (eg, postsynaptic β-adrenergic receptors) or weaker responses of individual receptors (eg, functional uncoupling of the platelet α2-adrenergic receptor–adenylate cyclase complex) give a delayed onset and a smaller end-organ response (p576–577).",
+              "Loss of negative feedback (Figure 39-1H): neural, endocrine and immune loops dampen themselves less well, so the sympathetic nervous system (SNS), the hypothalamic-pituitary-adrenal (HPA) axis and inflammatory mediators stay activated. Poststimulation rises in norepinephrine, cortisol and interleukin-6 (IL-6) are higher and last longer in older adults. The book adds that basal levels of these mediators are elevated with healthy aging and more so with frailty, multiple morbidity and disability; for basal cortisol its own pages disagree (see note) (p576–578).",
+              "Allostatic load (Figure 39-1I) is 'the wear and tear on the body' that accumulates with repeated or chronic stress: repeated chronic stressors can reset the homeostatic set point, so a later stressor produces higher levels of stress mediators and a greater likelihood of system decompensation (p578)."
             ]
           }
         ],
-        "note": "Internal book conflict on basal cortisol: p578 states that basal levels of norepinephrine, cortisol, and IL-6 are elevated with healthy aging, whereas Table 39-1 (p581) lists basal cortisol as ± Cortisol levels and p582 explicitly states that basal cortisol levels do not appear to be altered with aging.",
-        "source": "Hazzard 8e, Chapter 39, Figure 39-1, p575–580",
-        "tested": {
-          "sitting": "2026-Jun",
-          "number": 57,
-          "questionId": "mcq-4c7f1796411e5742b15b4aea"
-        },
+        "note": "Basal cortisol with aging is uncertain: p578 says it is elevated with healthy aging, whereas p582 says basal cortisol levels 'do not appear to be altered' and Table 39-1 (p581) prints '± Cortisol levels'; a 2019 review reports that mean cortisol concentrations rise with age, with a flattened circadian profile (Yiallouris, Front Endocrinol 2019). The firm fact on every page is the enhanced and prolonged cortisol and norepinephrine response to a challenge.",
+        "source": "Hazzard 8e, Figure 39-1, p575–578; Yiallouris et al., Front Endocrinol, 2019",
+        "tested": [
+          {
+            "sitting": "2026-Jun",
+            "number": 57,
+            "questionId": "mcq-4c7f1796411e5742b15b4aea"
+          }
+        ],
         "revisionGroup": "Core concepts"
       },
       {
-        "title": "Homeostatic challenges across systems: stress, glucose, orthostasis, bladder, bed rest & drugs",
-        "mnemonic": "Stress = prolonged ↑ NE/SNS/cortisol; Bladder = ↓ filling sense & ↓ detrusor pressure; Bed rest = up to 5%/wk mass, ~40% strength by 6 wk",
-        "page": "581–582, 585–586, 589–590",
+        "title": "Aging versus disease, geriatric syndromes and multiple morbidity",
+        "mnemonic": "Disease = amplified aging; shared driver = biological aging; disease-free volunteers = 'exceptional' aging; UTI → delirium",
+        "page": "578–579",
         "groups": [
           {
-            "title": "Fight-or-flight stress response & glucose homeostasis (p581–582, 586)",
+            "title": "Separating aging from disease (p578)",
             "items": [
-              "All summary findings in Table 39-1 are based on human research and most reflect normal or 'usual' aging (common illnesses often amplify vulnerability; whether successfully aging individuals share all changes is often unknown) (p581)",
-              "Fight-or-flight and mental stress (such as caregiving for an ill spouse or bereavement): under basal conditions, sympathetic nervous system (SNS) activity increases (higher microneural SNS recordings, higher plasma norepinephrine [NE], variable epinephrine, and unchanged cortisol on Table 39-1 and p582 [sic — p578 says basal cortisol is elevated]). Post-challenge NE, SNS activity, and cortisol elevations are ENHANCED and PROLONGED: upright posture, oral glucose, insulin infusion, isometric exercise, and mental stress cause greater NE increases, and surgical stress causes greater cortisol increases (p581–582)",
-              "Stress negative-feedback & receptor deficits: impaired SNS downregulation by clonidine (central nervous system [CNS] α2-receptors) or elevated blood pressure (BP; baroreceptors); impaired hypothalamic-pituitary-adrenal (HPA) axis downregulation by corticosteroids via hypothalamic and hippocampal receptors; reduced peripheral catecholamine β-adrenergic heart rate (HR) elevation and α-adrenergic arterial vasoconstriction (p582)",
-              "Hyperglycemia and hypoglycemia: Table 39-1 lists higher basal fasting glucose and reduced glucose-insulin dynamics; even healthy elders without diabetes mellitus (DM) or impaired glucose tolerance (IGT) show a dramatic slowing in glucose return to normal after ingestion. The response to hypoglycemia is unaffected or shows only a small decrease in healthy older adults, though diabetes, malnutrition, medications, and comorbidities can substantially attenuate recovery (p581, 586)"
+              "Physiological declines with geriatric syndromes and chronic diseases of aging often represent quantitatively augmented versions of the changes of typical healthy aging; recognizing these shared motifs, and their transition from 'normative' to pathological aging, is a core geriatric skill used in diagnostic and treatment decisions (p578).",
+              "Two foundational principles: (1) the changes in an organ or tissue attributable to aging usually do not differ in kind from those of chronic diseases or geriatric syndromes, which generally reflect a quantitative amplification of aging changes; (2) disparate chronic diseases and geriatric syndromes share biological aging as a common risk factor and share physiological motifs, which opens the way to geroscience-guided interventions (Chapter 40) (p578).",
+              "Research recruitment: in the US, a 2017 National Institutes of Health (NIH) policy requires people of all ages, older adults included, to be included in all NIH-conducted or NIH-supported human research unless scientific or ethical reasons exclude them. Still, most studies fail to recruit multimorbid real-world patients, and studies limited to older adults with no chronic disease reflect 'exceptional' aging rather than usual healthy aging (independent older adults with common, well-controlled conditions such as hypertension, hyperlipidemia and osteoarthritis) (p578)."
             ]
           },
           {
-            "title": "Orthostasis, postprandial hypotension & major burns or trauma (p581, 585, 589)",
+            "title": "Geriatric syndromes and multiple morbidity (p578–579)",
             "items": [
-              "Orthostasis and meals: basal blood pressure (BP) is unchanged in Table 39-1, and significant or symptomatic orthostatic hypotension is RARE in healthy older adults under normal conditions; aging blunts defense against major hemodynamic challenges via decreased baroreceptor sensitivity and decreased ventricular compliance (p581, 585)",
-              "Table 39-6 risk factors for orthostatic hypotension: age-related diseases/conditions include frailty, hypertension, diabetes mellitus, aortic stenosis, Parkinson disease, and autonomic neuropathy; concurrent challenges include meal ingestion and drugs/polypharmacy (diuretic-induced sodium depletion, other antihypertensives, antidepressants, antipsychotics) (p585)",
-              "Postprandial hypotension: meal ingestion causes negligible asymptomatic BP change in most healthy older adults, but frail older adults may develop symptomatic postprandial hypotension contributing to altered mental status and syncope (p585)",
-              "Major burns and trauma: for any given total percentage of body surface burned, advanced age measurably decreases survival (Table 39-1 notes reduced favorable outcomes with comorbidity); outcomes are significantly worse than in younger adults after burns, road traffic injuries, and head trauma despite perioperative care advances (p581, 589)"
-            ]
-          },
-          {
-            "title": "Bladder filling, outlet obstruction & bed rest or immobilization (p581, 589–590)",
-            "items": [
-              "Bladder filling and outlet obstruction: older adults have diminished ability to sense and respond appropriately to bladder filling; Table 39-1 lists mildly decreased basal detrusor contractility, decreased ability to raise detrusor pressure, and increased likelihood of detrusor decompensation with muscle degeneration and fibrosis (p581, 589)",
-              "Benign prostatic hyperplasia (BPH) outlet obstruction progression: during the compensatory phase, emptying is maintained via increased bladder muscle mass (mostly hypertrophy of individual muscle cells); during decompensation, the bladder undergoes muscle loss, collagen infiltration, and axonal degeneration — older men are much more likely to progress to urinary retention and detrusor decompensation (p589)",
-              "Immobilization and bed rest: Table 39-1 notes greater extent and speed of deconditioning with decreased physical activity; muscle mass can be lost at up to 5% per week, which together with subcellular muscle disruption can cause strength losses approaching 40% by 6 weeks (unloaded aged muscle cells more readily atrophy or degenerate via apoptosis) (p581, 589–590)",
-              "Bed-rest countermeasures: minimally invasive surgery when possible, rapid mobilization after surgery or injury, exercise, nutritional supplementation, reducing offending medications, and treating comorbidity — even frail institutionalized older adults gain significant improvements in muscle mass, performance, and homeostatic mechanisms from exercise (p590)"
-            ]
-          },
-          {
-            "title": "Anticholinergic & antidopaminergic medication vulnerability (p581, 590)",
-            "items": [
-              "Anticholinergics (Table 39-1 lists increased xerostomia, cognitive problems, constipation, and urinary retention): vulnerability reflects BOTH underlying or preclinical disease (Alzheimer disease [AD] patients develop learning deficits at lower scopolamine doses than age-adjusted controls, and detrusor underactivity predisposes to urinary retention) AND aging alone (augmented, prolonged inhibition of stimulated parotid flow in healthy older adults after intravenous [IV] glycopyrrolate) (p581, 590)",
-              "Proposed anticholinergic mechanisms in aging: increased blood-brain barrier permeability in old age and disease, reduced numbers and complexity of cellular elements, and aging-associated loss of ability to upregulate muscarinic receptors upon anticholinergic exposure (p590)",
-              "Antidopaminergics (neuroleptics): acute dystonia is relatively RARE in old age, whereas rigidity, poverty of movement (Table 39-1), and tardive dyskinesia appear MORE common in old age (p581, 590)",
-              "Dopaminergic vulnerability mechanisms: early/preclinical Parkinson disease plus aging-associated declines in CNS dopaminergic neuron number and function and reduced compensatory capacity via dopaminergic receptor upregulation or plasticity of surviving fibers (p590)"
+              "Geriatric syndromes (Chapters 42–48) are multifactorial conditions that cross organ boundaries; the chief complaint may point away from the underlying condition, with a 'disconnect' between the site of the insult and the presenting symptoms. Example: a urinary tract infection (UTI) can precipitate delirium, and the UTI may be missed unless carefully searched for (p578–579).",
+              "Homeostatic framing of frailty: a frail older adult may keep usual function under basal conditions yet decompensate with common, even minor, everyday challenges; function reflects a balance between underlying physiology and health, the nature, number and intensity of the challenges, and the effectiveness of homeostatic mechanisms (p579).",
+              "Multiple morbidity can set opposing priorities on one physiological measure: with coexisting congestive heart failure (CHF) and chronic kidney disease (CKD), heart-focused care emphasizes diuresis to reduce blood volume, while kidney-focused care emphasizes renal perfusion through salt and water loading, so patients may receive conflicting advice on diuretics and fluids. Similarly, aging, deconditioning, sepsis, CHF, cirrhosis and cancer all reduce muscle mass and function, but how far their mechanisms overlap with those of sarcopenia is unclear (p579)."
             ]
           }
         ],
-        "note": "Text on p580 bottom right misprints 'Figure 39-1' when introducing the table of biomarkers and responses to specific homeostatic challenges — that overview is Table 39-1 on p581. In Table 39-1, basal markers are often unchanged (±) while stressed responses fail.",
-        "source": "Hazzard 8e, Chapter 39, Tables 39-1 and 39-6, p580–582, 585–586, 589–590",
-        "tested": {
-          "sitting": "2025-Jun",
-          "number": 19,
-          "questionId": "mcq-e3d703443b76b9de6cb9b9b3"
-        },
-        "revisionGroup": "Reading age-related physiological changes by stimulus, baseline and response"
+        "note": "Evidence from disease-free volunteers describes 'exceptional' aging; to plan care for a multimorbid patient, look for evidence from people with a comparable disease burden and function (p578).",
+        "source": "Hazzard 8e, p578–579",
+        "tested": [],
+        "revisionGroup": "Core concepts"
       },
       {
-        "title": "Thermoregulation disorders: hypothermia and heatstroke",
-        "mnemonic": "Hypothermia <35°C (32–35 passive / <32 core 40°C PD; <30 no insulin; J wave; mandatory TSH); Heatstroke >40°C + hot dry skin + CNS",
-        "page": "582–585",
+        "title": "Homeostasis: history, systemic patterns and specific mechanisms",
+        "mnemonic": "Bernard = milieu intérieur; Cannon = the word 'homeostasis'; Yates = homeodynamics; complexity ↓ but variability ↑",
+        "page": "575, 579–580",
         "groups": [
           {
-            "title": "Hypothermia epidemiology, pathophysiology & reversible factors (p581–583)",
+            "title": "Historical concepts (p575, 579–580)",
             "items": [
-              "Definition and basal temperature: clinical hypothermia is a core temperature below 35°C measured by a tympanic, rectal, or esophageal low-reading probe (significant clinical consequences may occur slightly higher); BASAL body temperature is UNALTERED with aging even though basal metabolic rate decreases (p581–582)",
-              "Impaired cold defenses (afferent and efferent): decreased cold sensation (may fail to seek shelter or clothing), decreased shivering intensity and shivering thermogenesis (may be particularly catastrophic in older adults), decreased peripheral vasoconstriction (more common in those with orthostatic hypotension), decreased β-adrenergic thermogenesis, lower lean body mass and metabolic rate, and relatively low fat insulation in frail elders (p581–582)",
-              "Epidemiology and settings: a United Kingdom report found hypothermia in 3.6% of hospital admissions among adults aged 65 years and older and borderline hypothermia in nearly 10% of community-dwelling older adults; hypothermia also occurs in North American sunbelt states (risk factors: advanced age, chronic medical conditions, substance abuse, homelessness) and in frail, immobile residents of air-conditioned long-term care facilities—extreme outdoor cold is NOT required (p582–583)",
-              "Table 39-2 potentially reversible factors (assess medical, cognitive, social, and economic contributors): malnutrition, hypothyroidism, hypoglycemia, immobility or low ambient temp (poor winter heating or excessive long-term care (LTC) air conditioning), severe sepsis, medications (alcohol, phenothiazines, barbiturates, benzodiazepines, opioids, general anesthetics, antidepressants, neuroleptics), hypothalamic injury (anoxia, vascular event, trauma, malignancy), and socioeconomic factors (self-neglect, poor judgment, lack of funds for heating) (p582–583)"
+              "The chapter attributes the term homeostasis to Claude Bernard in the mid-nineteenth century [sic — Bernard described the constancy of the internal environment (milieu intérieur); Walter Cannon coined the word homeostasis (Billman, Front Physiol 2020)]. Cannon's 1932 quote heading the chapter notes that aging limits the effectiveness of homeostatic devices (p575, 579).",
+              "Effective homeostasis is not 'stasis': all compensatory mechanisms must stay vibrant, responsive and well calibrated. Yates introduced the term homeodynamics to stress that resiliency requires a dynamic interplay of multiple regulatory mechanisms rather than constancy of the internal environment; research has since moved from purely reductionist studies toward systems biology (p579–580)."
             ]
           },
           {
-            "title": "Hypothermia staging, ECG changes & mandatory diagnostics (p583–584)",
+            "title": "Systemic patterns of change (p580)",
             "items": [
-              "Presentation trap: manifestations are subtle and nonspecific, and hypothermic older adults may NOT complain of feeling cold and may NOT shiver — use a low-reading thermometer (p582–583)",
-              "Table 39-3 clinical stages (p583): Early hypothermia (32°C to 35°C) causes fatigue, lethargy, apathy, slow gait, slurred speech, confusion, and cool skin. Advanced hypothermia (28°C to 32°C) causes cold cyanotic skin, hypopnea, altered consciousness progressing to coma, slow reflexes, sluggish pupils, bradycardia, atrial and ventricular arrhythmias, hypovolemia from cold-induced water and solute diuresis, and hypotension or cardiovascular collapse. Near death (below 28°C) causes unresponsiveness, apnea, very cold skin, ventricular fibrillation, absent reflexes, and fixed dilated pupils",
-              "Table 39-4 electrocardiogram (ECG) changes: SPECIFIC = abnormal J (Osborne) waves following each QRS (relatively specific; disappear as temperature normalizes); NONSPECIFIC = bradycardia, prolonged PR, prolonged QRS, prolonged QT, atrial fibrillation, premature ventricular contractions (PVCs), ventricular fibrillation (VF), and similarity to acute myocardial ischemia or infarction (p583)",
-              "Mandatory thyroid-stimulating hormone (TSH) & late complications: TSH measurement is MANDATORY to exclude myxedema coma (Chapter 98; prior thyroid history or neck scar may be the only clues); survivors of early cardiovascular complications remain at risk for pneumonia, aspiration, pulmonary edema, pancreatitis, gastrointestinal (GI) hemorrhage, acute renal failure, and intravascular thrombosis (p583)"
+              "Even healthy older adults may show homeostenosis when exposed to a cold or hot environment, on rapidly assuming upright posture, and with an acute fluid challenge or hypovolemia. These deficits were traditionally attributed to an ill-defined loss of physiological reserve, with static explanations (eg, fewer neurons, lower renal function) rather than dynamic ones (p580).",
+              "Complexity and variability are different concepts, and aging often moves them in opposite directions: variability of blood pressure readings between people and within one person increases, while complexity declines — trabecular and neuronal architecture, auditory frequency range, recognizable blood pressure patterns over time, and more random (stochastic) cardiac intervals; such altered dynamics may contribute to functional decline and frailty (p580).",
+              "Population markers used to estimate allostatic load (the cumulative physiological burden of adapting to life's demands): blood pressure, waist-hip ratio, cholesterol, glycosylated hemoglobin, cortisol, catecholamines and dehydroepiandrosterone sulfate (DHEA-S) (p580)."
             ]
           },
           {
-            "title": "Hypothermia emergency stabilization, drug pitfalls & rewarming (p583–584)",
+            "title": "Specific mechanisms and a unifying view (p580)",
             "items": [
-              "Emergency handling & cardiac caution: move from cold, remove wet clothing, apply warmed blankets, start early ECG monitoring (minor stimuli can trigger dysrhythmias); avoid chest compressions or pacemaker placement while a heartbeat is detectable and breathing is spontaneous; avoid central lines because of cardiac irritability; if cardiopulmonary resuscitation (CPR) is required, pursue aggressively with warmed intravenous (IV) fluids (eg, 5% dextrose normal saline without potassium) since a cold heart responds poorly to drugs or shocks (p583–584)",
-              "Intensive care unit (ICU) general support (severe hypothermia carries a mortality exceeding 50%, worse with age and comorbidity): treat infection (empiric broad-spectrum antibiotics without waiting for confirmatory cultures), hypoglycemia, and hypothyroidism (corticosteroids may also be required with thyroid hormone to avoid precipitating adrenal insufficiency); correct volume depletion and hypoxemia (intubation and blood gas monitoring as needed) (p584)",
-              "Altered pharmacology during hypothermia: delayed drug metabolism and escalating doses given for poor cold-state response cause drug accumulation and toxicity upon rewarming; insulin is INEFFECTIVE below 30°C and should NOT be given until some rewarming occurs (p584)",
-              "Rewarming by severity (p584): for mild hypothermia (32°C to 35°C), passive rewarming (insulation and a warm environment) generally suffices, whereas active external rewarming (electric blankets, warm mattresses, hot water bottles, warm baths) is generally unnecessary and risks warmth-induced peripheral vasodilation precipitating hypovolemic shock. For severe hypothermia (below 32°C), active core rewarming is required: warm (40°C) potassium-free peritoneal dialysate is most practical (6 to 8 exchanges); alternatives are mediastinal lavage (major surgery), extracorporeal circulation (special equipment; hypotension and heparin-induced hemorrhage), or warm gastric balloon lavage (slow; pharyngeal irritation may induce arrhythmias)"
-            ]
-          },
-          {
-            "title": "Hyperthermia & heatstroke: physiology & emergency cooling (p584–585)",
-            "items": [
-              "Epidemiology and risk factors: extreme heat causes over 600 deaths per year in the United States, with nearly 40% in adults older than 65 years. Nursing home cases have declined with vigilance, leaving frail, disabled community elders living alone at great risk; comorbidities (congestive heart failure [CHF], diabetes mellitus [DM], chronic obstructive pulmonary disease [COPD], alcoholism, dementia or immobility, lack of air conditioning) and drugs—anticholinergics (inhibit sweating), diuretics (hypovolemia), and neuroleptics (neuroleptic malignant syndrome)—raise risk (p584–585)",
-              "Pathophysiology: impaired sweating (reduced response to thermal, pharmacologic, and chemical stimuli and higher core temperature threshold before sweating starts), decreased cardiac output and decreased peripheral vasodilation limiting core-to-skin shunting, plus excessive systemic inflammatory response driving multiorgan dysfunction; maximal oxygen uptake (VO2max) predicts sweat rate and forearm flow during exercise better than chronological age, and increased physical activity improves heat responses (p584)",
-              "Table 39-5 clinical features (p585): the defining triad of frank heatstroke is a core temperature above 40°C, hot dry skin, and major central nervous system (CNS) dysfunction (delirium, convulsions, coma). Nonspecific warnings include warmth, lethargy or confusion, weakness, dizziness, anorexia, nausea and vomiting, headache, and dyspnea; multiorgan dysfunction includes congestive heart failure, arrhythmias, hypovolemic shock, hepatic necrosis, respiratory alkalosis, metabolic acidosis, and hypokalemia (rhabdomyolysis, disseminated intravascular coagulation [DIC], and acute renal failure occur but are more common in younger exertional heatstroke)",
-              "Emergency management: rapid cooling is essential (thermoregulatory failure, not a reset thermostat) — remove clothing, cool skin with cold water/ice packs, move to cooler setting, consider cool IV fluids (oral hydration risks aspiration); other methods include ice-water baths, cold GI lavage, or cool water plus warm air evaporation; monitor temperature continuously to prevent hypothermic overshoot alongside fluid balance and cardiovascular (CV) monitoring (p585)"
+              "Specific impaired mechanisms: peripheral norepinephrine (a marker of sympathetic activity) is elevated under basal conditions, and its rise after a variety of stimuli is both enhanced and prolonged; many, but not all, receptors respond less to their neurotransmitter or hormone; and lower tissue responsiveness weakens negative feedback for several hormones, including corticosteroids (p580).",
+              "Unifying view: negative feedback loops give complexity, stability and precise, rapid responses, so declining negative feedback may underlie other features of dysregulation in old age and frailty. Peripheral cortisol, a marker of allostatic load, predicts future cognitive and functional impairment, can contribute to death of hippocampal neurons involved in cognition, and contributes to a decline in cortisol's ability to downregulate its own synthesis and release (p580)."
             ]
           }
         ],
-        "note": "In hypothermia, remember the three critical temperature thresholds in Hazzard 8e: below 35°C defines hypothermia (32°C to 35°C passive rewarming), below 32°C requires active core rewarming, and below 30°C renders insulin ineffective (p582–584).",
-        "source": "Hazzard 8e, Chapter 39, Tables 39-1 to 39-5, p581–585",
-        "tested": {
-          "sitting": "2025-Jun",
-          "number": 46,
-          "questionId": "mcq-28f16301f638acf0121222dd"
-        },
+        "note": "Homeostenosis is part of healthy aging, not only of disease: the same older adult may be normal at rest and decompensate under heat, cold, standing or a fluid challenge (p580).",
+        "source": "Hazzard 8e, p575, 579–580; Billman, Front Physiol, 2020",
+        "tested": [],
+        "revisionGroup": "Core concepts"
+      },
+      {
+        "title": "Specific homeostatic challenges and the fight-or-flight response",
+        "mnemonic": "Basal: NE ↑, cortisol uncertain; challenge: NE and cortisol rise more and last longer; feedback ↓",
+        "page": "580–582",
+        "groups": [
+          {
+            "title": "How to read the challenge table (p580–581)",
+            "items": [
+              "Under basal conditions many older adults keep their usual function despite many health problems, yet once exposed to additional challenges they may decline rapidly, at times catastrophically (p580).",
+              "The overview of biomarkers and responses to specific homeostatic challenges is Table 39-1 (p581); the text on p580 misprints it as 'Figure 39-1'. In the table, basal markers are often unchanged (± temperature, blood pressure, serum sodium, osmolarity) while the responses to the challenge decline (p580–581).",
+              "All summary findings in Table 39-1 come from human research; most reflect normal ('usual') aging, with common geriatric illnesses often enhancing the vulnerability, and it is often unknown whether people who age particularly well share the changes (p581)."
+            ]
+          },
+          {
+            "title": "Fight or flight and mental stress (p581–582)",
+            "items": [
+              "In patients the fight-or-flight response is more often set off by mental stress, caring for an ill or disabled spouse, or bereavement: hypothalamic and brainstem neurons activate sympathetic nervous system (SNS) preganglionic neurons (cardiac and adrenal medullary function) and the hypothalamic-pituitary-adrenal (HPA) axis, releasing catecholamines and corticosteroids that affect cardiac performance, energy metabolism and immune and inflammatory responses (p582).",
+              "Basal state: overall SNS activity appears increased with aging — more SNS nerve activity on microneural recordings, higher basal plasma norepinephrine (NE), and, less consistently, higher epinephrine. Basal cortisol is uncertain: p582 says it does not appear to be altered and Table 39-1 prints '± Cortisol levels', whereas p578 says it is elevated with healthy aging; a 2019 review reports that mean cortisol rises with age (p578, 581–582).",
+              "Challenge: NE and cortisol responses are enhanced and prolonged (Table 39-1: prolonged rise in NE, sympathetic neural activity and cortisol). Upright posture, an oral glucose meal, insulin infusion, isometric exercise and mental stress all raise NE more in older subjects, and cortisol responses to surgical stress are increased (p581–582).",
+              "Weaker negative feedback and end-organ response: clonidine (via central nervous system [CNS] α2-receptors) and raised blood pressure (via baroreceptors) downregulate SNS activity less well; circulating corticosteroids downregulate the HPA axis less via hypothalamic and hippocampal receptors; and catecholamines raise heart rate (β-adrenergic receptors) and constrict arteries (α-adrenergic receptors) less (p582)."
+            ]
+          }
+        ],
+        "note": "The firm age change in the stress response is the response to the challenge (enhanced, prolonged NE and cortisol), not the resting cortisol level, which the book's pages report inconsistently (p578, 581–582).",
+        "source": "Hazzard 8e, Table 39-1, p580–582; Yiallouris et al., Front Endocrinol, 2019",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 19,
+            "questionId": "mcq-e3d703443b76b9de6cb9b9b3"
+          }
+        ],
+        "revisionGroup": "Core concepts"
+      },
+      {
+        "title": "Hypothermia: risk, aging physiology and recognition",
+        "mnemonic": "Below 35°C; basal temperature unchanged but cold sense, shivering, thermogenesis, vasoconstriction ↓; low-reading thermometer; TSH mandatory; J (Osborn) wave",
+        "page": "581–583",
+        "groups": [
+          {
+            "title": "Epidemiology and definition (p582)",
+            "items": [
+              "Older adults adjust less well to low temperature. One report from the United Kingdom found hypothermia in 3.6% of people aged 65 and older admitted to hospital, and nearly 10% of community-dwelling older adults had borderline hypothermia. Hypothermia deaths also occur in North American sunbelt states (advanced age, chronic medical conditions, substance abuse, homelessness), case series describe it in frail, immobile residents of air-conditioned long-term care facilities, and medications may add risk (p582).",
+              "For clinical purposes hypothermia is a core body temperature below 35°C (95°F), measured with tympanic, rectal or esophageal probes; significant clinical consequences may occur at slightly higher temperatures. Whether frank hypothermia develops depends on the severity and length of the cold exposure balanced against the person's ability to sense it and mount a response (p582)."
+            ]
+          },
+          {
+            "title": "Why older adults cool (p581–583)",
+            "items": [
+              "Basal body temperature is unaltered with aging (basal metabolic rate is lower, Table 39-1), but older adults are less able to sense and respond to cold: decreased sensation of cold, and declines in shivering intensity, thermogenesis and vasoconstriction. Deficits are both afferent and efferent; a diminished sense of cold may keep a person from seeking shelter or clothing (p581–582).",
+              "Declines in shivering thermogenesis may be particularly catastrophic in older adults. Other contributors: a decreased vasoconstrictor response (more common with orthostatic hypotension), less β-adrenergic thermogenesis, lower lean body mass with a lower metabolic rate, and relatively low fat mass giving frail older adults less insulation (p582).",
+              "Potentially reversible factors (Table 39-2): malnutrition; hypothyroidism; hypoglycemia; immobility or low physical activity with low ambient temperature (no heating in winter, excessive air conditioning in long-term care facilities); severe sepsis; medications (alcohol, phenothiazines, barbiturates, benzodiazepines, opioids, general anesthetics, antidepressants, neuroleptics); hypothalamic neural injury (anoxia, vascular event, trauma, malignancy); and socioeconomic factors (self-neglect, poor judgment, lack of money for adequate heating). The approach requires a comprehensive assessment of medical, cognitive, social and economic factors (p582–583)."
+            ]
+          },
+          {
+            "title": "Presentation, stages and tests (p582–583)",
+            "items": [
+              "Early manifestations are subtle and nonspecific, older adults may become hypothermic without exposure to extremely cold temperatures, and some do not complain of feeling cold and do not shiver: keep a high index of suspicion and use a thermometer that records very low temperatures (p582–583).",
+              "Clinical stages (Table 39-3): early hypothermia, 32–35°C — fatigue, lethargy, apathy, slow gait, slurred speech, confusion, cool skin. Advanced hypothermia, 28 to below 32°C (the table prints 28°C–32°C) — cold cyanotic skin, hypopnea, altered consciousness progressing to coma, slowed reflexes, sluggish pupils, bradycardia, atrial and ventricular arrhythmias, hypovolemia from cold-induced water and solute diuresis, and risk of hypotension and cardiovascular collapse. Near death, below 28°C — unresponsive, apneic, very cold skin, ventricular fibrillation, absent reflexes, fixed dilated pupils (p583).",
+              "Electrocardiogram (ECG) changes (Table 39-4): the J (Osborn) wave after each QRS complex is relatively specific and disappears as temperature normalizes (the book spells it 'Osborne'). Nonspecific: bradycardia, prolonged PR interval, QRS complex and QT, atrial fibrillation, premature ventricular contractions, ventricular fibrillation, and a pattern resembling acute myocardial ischemia or infarction (p583).",
+              "Severe hypothyroidism (myxedema coma, Chapter 98) can cause the hypothermia, so thyroid-stimulating hormone (TSH) measurement is mandatory; a history of thyroid disease or a thyroid surgical scar may be the only clue. Survivors of early cardiovascular complications remain at risk for pneumonia, aspiration, pulmonary edema, pancreatitis, gastrointestinal hemorrhage, acute renal failure and intravascular thrombosis (p583)."
+            ]
+          }
+        ],
+        "note": "Table 39-3 puts 32°C in both the early and the advanced band; learn early 32–35°C and advanced 28 to below 32°C (Harrison 22e draws the mild–moderate border at 32.2°C, 90°F).",
+        "source": "Hazzard 8e, Tables 39-1 to 39-4, p581–583; Harrison 22e, p3768–3770",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 46,
+            "questionId": "mcq-28f16301f638acf0121222dd"
+          }
+        ],
         "revisionGroup": "Temperature disorders"
       },
       {
-        "title": "Water homeostasis in aging & hyponatremia workup and management",
-        "mnemonic": "AVP ↑ to hyperosmolality / ↓ to hypovolemia; Corrected Na +1.5 per 100 glucose >100; Dilute urine ≠ SIADH; Rise ≤8 mEq/L in 24 h",
-        "page": "586–587",
+        "title": "Hypothermia management: emergency care, general support and rewarming",
+        "mnemonic": "Monitor and handle gently; ICU (mortality >50%); no insulin below 30°C; below 32°C active core rewarming",
+        "page": "583–584",
         "groups": [
           {
-            "title": "Age-related water, renal & AVP regulation (p581, 586)",
+            "title": "Emergency care (p583–584)",
             "items": [
-              "Body-composition shift: increased body fat with reduced total body water, blood volume, and plasma volume means any given acute loss or gain of water produces larger swings in serum osmolality in older vs. younger adults (p581, 586)",
-              "Renal & thirst declines: Glomerular filtration rate (GFR) declines in most (not all) older adults, accompanied by impaired free-water excretion (predisposing to hyponatremia), impaired urine concentration and delayed renal sodium conservation during salt restriction (predisposing to dehydration), impaired excretion of a sodium load (dependent edema, nocturia, hypertension [HTN], congestive heart failure [CHF]), and diminished thirst sensation even with significant dehydration (p581, 586)",
-              "Divergent arginine vasopressin (AVP; antidiuretic hormone [ADH]) response by stimulus: secretion of AVP increases with aging both under basal conditions and in response to HYPEROSMOTIC stimuli, whereas the ability of HYPOVOLEMIC stimuli to induce AVP secretion is IMPAIRED in many older adults; renal responsiveness to AVP may also decline (p581, 586)"
+              "Severe hypothermia is a medical emergency: move the person away from the cold, remove wet clothing and apply warmed blankets. Early cardiac monitoring is essential because even minor stimuli can trigger significant dysrhythmias (p583).",
+              "Avoid chest compression or pacemaker placement as long as a heartbeat is detectable and breathing is spontaneous. If cardiopulmonary resuscitation (CPR) is needed, pursue it aggressively with warmed intravenous (IV) fluids (eg, 5% dextrose in normal saline without potassium), because a cold heart responds poorly to drugs and electrical stimulation (p583–584)."
             ]
           },
           {
-            "title": "Hyponatremia epidemiology, clinical presentation & non-hypotonic causes (p586)",
+            "title": "General (intensive care) support (p584)",
             "items": [
-              "Epidemiology and prognosis (p586): hyponatremia is the most common electrolyte abnormality (approximately 10% of ambulatory older adults and 25% to 50% of hospitalized or institutionalized elders); it results primarily from inability to excrete a water load due to excess antidiuretic hormone (ADH) or lack of sufficient solute excretion. Syndrome of inappropriate ADH secretion (SIADH) is the most common cause in older adults, and hyponatremia independently predicts mortality, falls, osteoporosis, fractures, hospital readmissions, and long-term care placement",
-              "Clinical presentation depends on severity and speed of onset (p586): serum sodium above 130 mEq/L is often asymptomatic; mild symptoms include fatigue, inanition, weakness, and nausea, while worsening hyponatremia causes clouded sensorium, inability to concentrate, falls, seizures, and coma. Chronic gradual onset may yield few overt symptoms even at 120 to 125 mEq/L, whereas serum sodium below 115 mEq/L is virtually always symptomatic even if chronic—always ascertain baseline mental function",
-              "Hyperglycemia & pseudohyponatremia: osmotic water shift from hyperglycemia lowers measured Na while raising serum osmolality — corrected Na = measured Na + ([(measured glucose − 100) / 100] × 1.5) (book places this under 'Pseudohyponatremia' [sic — hypertonic/translocational hyponatremia]); severe hyperlipidemia (especially hypertriglyceridemia) or hyperproteinemia (multiple myeloma/paraproteinemias) lower measured Na with NORMAL measured serum osmolality — treat the underlying disorder (p586)"
+              "Severe hypothermia carries a mortality exceeding 50%, worse with advanced age and comorbidity, so care is in an intensive care unit (ICU). Treat contributing conditions: infection (broad-spectrum antibiotics without waiting for confirmatory cultures), hypoglycemia and hypothyroidism (corticosteroids may also be needed with thyroid hormone to avoid inducing adrenal insufficiency). Correct volume depletion and hypoxemia; intubate if needed and follow blood gases (p584).",
+              "Electrocardiogram monitoring is necessary, but central lines are avoided because of cardiac irritability. Drugs accumulate as metabolism slows and doses are escalated for lack of response, then act as the body warms; insulin is ineffective below 30°C (86°F) and is not given until some rewarming has occurred (p584)."
             ]
           },
           {
-            "title": "Renal diluting capacity & volume-status differential (p587)",
+            "title": "Rewarming (p584)",
             "items": [
-              "Urine osmolality / specific gravity is the best test of renal diluting capacity: the vast majority of hyponatremia cases show inappropriately high urine osmolality (inability to excrete a free-water load, suggesting excess ADH); conversely, with very dilute urine consider excess water intake relative to excretory/solute capacity before labeling SIADH (Summary), and patients already excreting dilute urine may self-correct without specific intervention (p586–587)",
-              "Hypovolemic hyponatremia (suggested by low blood pressure, orthostatic hypotension, weight loss, and low urine sodium below 20 to 40 mEq/L): Table 39-7 lists gastrointestinal (GI) losses (nausea, vomiting, diarrhea), sweating, diuretics (especially thiazides), cerebral salt wasting, and salt-losing nephropathy (p587)",
-              "Euvolemic hyponatremia: Table 39-7 lists age-related excess release/lack of suppression of ADH (idiopathic), SIADH (pulmonary diseases, malignancies such as small cell lung cancer, lymphomas, strokes, head trauma, subdural hematoma, medications, human immunodeficiency virus [HIV]), hypothyroidism, primary adrenal insufficiency, drugs (nonsteroidal anti-inflammatory drugs [NSAIDs], haloperidol, selective serotonin reuptake inhibitors [SSRIs], antidepressants), and postoperative hyponatremia (hypotonic infusions, anesthesia) (p587)",
-              "Hypervolemic hyponatremia (suggested by hypertension and/or peripheral or pulmonary edema): Table 39-7 lists liver cirrhosis, congestive heart failure, and nephrotic syndrome (p587)"
-            ]
-          },
-          {
-            "title": "Hyponatremia management & 24-hour correction limit (p587)",
-            "items": [
-              "Mild asymptomatic hyponatremia (130–135 mEq/L): most cases fall here, and benefits of correcting it by stopping offending medications or mild fluid restriction remain unclear (p587)",
-              "Severe symptomatic hyponatremia is a medical emergency regardless of underlying cause: raise serum sodium until life-threatening symptoms abate, generally aiming for an increase of NO MORE THAN 8 mEq/L in the first 24 hours (whether to raise rapidly then stabilize versus steadily over 24 hours remains studied); frequent serum sodium monitoring is critical to ensure adequate yet not excessive correction (p587)",
-              "Cause-directed regimens (p587): for syndrome of inappropriate antidiuretic hormone secretion (SIADH) with high urine osmolality, use hypertonic saline with or without a loop diuretic (to enhance free-water excretion); for hypovolemic hyponatremia, use 0.9% saline; for hypervolemic hyponatremia (such as congestive heart failure), use a high-dose loop diuretic plus water restriction; and patients already excreting dilute urine may self-correct without specific intervention"
+              "Rewarm immediately after stabilization, because arrhythmias, acidosis and fluid and electrolyte disorders may resist treatment until the core temperature rises. Book: in mild hypothermia (32–35°C), passive rewarming (insulation and a warm environment) generally suffices; active external rewarming (electric blankets, warm mattresses, hot water bottles, warm baths) is generally unnecessary and warmth-induced peripheral vasodilatation may precipitate hypovolemic shock (p584).",
+              "Below 32°C (90°F) active core rewarming is necessary. The book's methods: peritoneal dialysis with rapid instillation and removal of warm (40°C) potassium-free dialysate, the most practical in most institutions (six to eight exchanges); mediastinal lavage (major surgery); extracorporeal circulation (special equipment; hypotension and heparin-induced hemorrhage); and warm gastric balloon lavage (slow; pharyngeal irritation may induce arrhythmias) (p584).",
+              "Current practice (not the book): active rewarming is indicated below 32°C and also for cardiovascular instability, age extremes, central nervous system dysfunction, hormone insufficiency or suspected secondary hypothermia, so older age itself warrants active rewarming even when hypothermia is mild; active external rewarming uses forced-air blankets on the trunk (heat to the limbs is avoided because of afterdrop), and extracorporeal life support is considered in severe hypothermia, especially with circulatory instability or arrest (Harrison 22e, p3770)."
             ]
           }
         ],
-        "note": "Exam trap (2021-Dec Q87): an older adult on an SSRI (eg, escitalopram) with hyponatremia and a very low urine osmolality (eg, 95 mOsm/kg) does NOT fit SIADH — dilute urine proves vasopressin is suppressed and points to excessive water intake (especially with low solute excretion) rather than SIADH (p586–587).",
-        "source": "Hazzard 8e, Chapter 39, Tables 39-1 and 39-7, p581, 586–587",
-        "tested": {
-          "sitting": "2021-Dec",
-          "number": 87,
-          "questionId": "mcq-a607490c61c3576b8a25b473"
-        },
+        "note": "Three book thresholds: below 35°C defines hypothermia, below 32°C requires active core rewarming, and below 30°C insulin is ineffective (p582–584).",
+        "source": "Hazzard 8e, p583–584; Harrison 22e, p3769–3771",
+        "tested": [],
+        "revisionGroup": "Temperature disorders"
+      },
+      {
+        "title": "Heat: aging physiology, heatstroke recognition and cooling",
+        "mnemonic": "Sweat later and less, less skin flow, less cardiac output; heatstroke = core >40°C + CNS dysfunction (± hot dry skin); cool fast, avoid overshoot",
+        "page": "581, 584–585",
+        "groups": [
+          {
+            "title": "Epidemiology and risk (p584–585)",
+            "items": [
+              "In the US, over 600 deaths a year are attributed to extreme heat, nearly 40% in people older than 65 years; heat waves (eg, Chicago, France) have shown older adults' vulnerability. Nursing-home cases have become rarer, but frail, disabled older adults living alone in the community are at great risk, and hyperthermia also adds cardiac mortality and morbidity (p584).",
+              "Risk factors: decreased mobility or impaired judgment from dementia or psychiatric illness (not seeking help, not removing heavy clothing, not drinking more), no air conditioning on a fixed income, congestive heart failure, diabetes mellitus, chronic obstructive pulmonary disease (COPD) and alcoholism. Drugs: anticholinergics (used for urge incontinence, depression or behavior) inhibit sweating, diuretics cause hypovolemia, and neuroleptics are associated with the rare but highly dangerous neuroleptic malignant syndrome (p584–585)."
+            ]
+          },
+          {
+            "title": "Pathophysiology (p581, 584)",
+            "items": [
+              "Heatstroke is a form of hyperthermia with an excessive systemic inflammatory response contributing to multiorgan dysfunction; excess deaths in heat waves come from heat-provoked cardiac events or primary thermoregulatory failure. Sweating responses to thermal, pharmacologic and chemical stimuli are reduced, and sweating starts at a higher core temperature; shunting of blood to the skin is slower and smaller because of lower cardiac output and less peripheral vasodilatation (Table 39-1: reduced sweating, vasodilatation and ability to raise cardiac output) (p581, 584).",
+              "Part of this reflects occult heart disease or deconditioning: maximal oxygen uptake predicts sweat rate and forearm blood flow during exercise much better than chronological age, and with more physical activity older adults can move their heat responses toward those of younger people (p584)."
+            ]
+          },
+          {
+            "title": "Recognition (p585)",
+            "items": [
+              "Earliest warnings of thermoregulatory failure or heat exhaustion are subtle and nonspecific (Table 39-5): feeling of warmth, lethargy or confusion, weakness, dizziness, anorexia, nausea or vomiting, headache, dyspnea (p585).",
+              "Frank heatstroke is defined in the book as a core temperature above 40°C (104°F; the book prints 105°F) with hot, dry skin and major central nervous system (CNS) dysfunction — delirium, convulsions, coma. Harrison 22e uses a core temperature above 40.5°C with heat exposure and CNS dysfunction, and lists dry skin (anhidrosis) as possible: common in classic heatstroke but not required (p585; Harrison 22e, p3774–3775).",
+              "Multiorgan dysfunction (Table 39-5): heart (congestive heart failure, arrhythmias, hypovolemic shock), hepatic necrosis, and pulmonary or renal changes (respiratory alkalosis, metabolic acidosis, hypokalemia). Rhabdomyolysis, disseminated intravascular coagulation (DIC) and acute renal failure may occur in older adults but are more common in exertional heatstroke of younger athletes (p585)."
+            ]
+          },
+          {
+            "title": "Management (p585)",
+            "items": [
+              "Heatstroke is a medical emergency; rapid cooling is essential because the problem is thermoregulatory failure, not a reset thermostat. Book: remove clothing, cool the skin with cold water or ice packs, move to a cooler setting, and consider cool intravenous fluids (oral fluids risk aspiration); other methods are ice-water baths, cold-water gastrointestinal lavage, or cool water followed by warm air for evaporation. Monitor temperature continuously to prevent hypothermic overshoot, with careful fluid balance and cardiovascular monitoring; prevention means educating vulnerable older adults, their families and neighbors (p585).",
+              "Current practice (not the book): for classic heatstroke, spray cool water on the exposed skin while fans blow air over it, and add ice packs to the neck, axillae and groin; ice-water immersion is best established for young exertional heatstroke, cold intravenous fluids and lavage are less effective and rarely indicated, and active cooling stops at about 38–39°C (Harrison 22e, p3775)."
+            ]
+          }
+        ],
+        "note": "Heatstroke threshold: the book uses above 40°C (it prints 105°F; 40°C is 104°F), Harrison 22e above 40.5°C; hot, dry skin is typical of classic heatstroke but not required.",
+        "source": "Hazzard 8e, Tables 39-1 and 39-5, p581, 584–585; Harrison 22e, p3773–3775",
+        "tested": [],
+        "revisionGroup": "Temperature disorders"
+      },
+      {
+        "title": "Orthostasis, meals and glucose homeostasis",
+        "mnemonic": "Healthy older adults: orthostatic hypotension rare; frail: postprandial hypotension; glucose returns slowly after a load, hypoglycemia response kept",
+        "page": "581, 585–586",
+        "groups": [
+          {
+            "title": "Orthostasis and meals (p581, 585)",
+            "items": [
+              "Responding to upright posture is critical to independence. Under normal conditions significant or symptomatic orthostatic hypotension is rare in healthy older adults (basal blood pressure unchanged, Table 39-1), but aging blunts defense against more major hemodynamic challenges — through decreased baroreceptor sensitivity and ventricular compliance — especially with frailty, significant comorbidity and multiple provocative factors (p581, 585).",
+              "Risk factors (Table 39-6): age-related diseases and conditions — frailty, hypertension, diabetes mellitus, aortic stenosis, Parkinson disease, autonomic neuropathy; concurrent challenges — meal ingestion and drugs or polypharmacy (diuretic-induced sodium depletion, other antihypertensives, antidepressants, antipsychotics). Table 39-1: hypotension risk rises with frailty, polypharmacy, cardiovascular disease and autonomic failure (p581, 585).",
+              "Meals cause only negligible, asymptomatic blood pressure changes in most healthy older adults, but frail older people may develop symptomatic postprandial hypotension, which may contribute to altered mental status and syncope (p585).",
+              "Definition (not in the chapter, which gives no number): classical orthostatic hypotension is a sustained fall in systolic blood pressure of 20 mm Hg or more or in diastolic blood pressure of 10 mm Hg or more within 3 minutes of active standing or head-up tilt; with supine hypertension a fall of 30/15 mm Hg or more is used (Harrison 22e, p3546)."
+            ]
+          },
+          {
+            "title": "Glucose (p581, 586)",
+            "items": [
+              "Aging is associated with glucose intolerance (Chapter 99): Table 39-1 lists higher fasting glucose and reduced glucose–insulin dynamics, and even in people without diabetes mellitus or impaired glucose tolerance, glucose returns to normal much more slowly after glucose ingestion (p581, 586).",
+              "Most healthy older adults respond adequately to hypoglycemia (response unaffected or slightly reduced, Table 39-1), but diabetes, malnutrition, medications and comorbidities may significantly attenuate recovery from a hypoglycemic episode (p581, 586)."
+            ]
+          }
+        ],
+        "note": "A postural drop in an older adult is not 'just age': significant orthostatic hypotension is rare in healthy older adults, so look for volume depletion, drugs or disease (p585).",
+        "source": "Hazzard 8e, Tables 39-1 and 39-6, p581, 585–586; Harrison 22e, p3546",
+        "tested": [],
+        "revisionGroup": "Temperature disorders"
+      },
+      {
+        "title": "Water regulation with aging and hyponatremia: frequency and presentation",
+        "mnemonic": "Less body water, less thirst, less dilution and concentration; AVP ↑ to hyperosmolality, ↓ to hypovolemia; hyponatremia below 135 mmol/L; 10% ambulatory, 25–50% hospital or institution",
+        "page": "581, 586–587",
+        "groups": [
+          {
+            "title": "Fluid challenge and dehydration (p581, 586)",
+            "items": [
+              "Body composition: body fat rises while total body water, blood volume and plasma volume fall, so the same acute gain or loss of water produces a larger swing in osmolality in older than in younger adults (Table 39-1: lower plasma volume; greater effect of a given fluid loss on osmolality) (p581, 586).",
+              "Kidney and thirst: glomerular filtration rate (GFR) declines in most but not all older adults; the capacity to excrete free water, to concentrate urine and to retain sodium under osmotic and volume stress falls; thirst is sensed less even with significant dehydration; and the kidney takes longer to concentrate urine when sodium is restricted (p581, 586).",
+              "Divergent arginine vasopressin (AVP, the antidiuretic hormone [ADH]) responses: AVP secretion increases with aging under basal conditions and in response to hyperosmotic stimuli, whereas the ability of hypovolemic stimuli to raise AVP is impaired in many older adults; renal responsiveness to AVP may also be impaired (p581, 586).",
+              "Consequences: difficulty diluting urine under a water load predisposes to hyponatremia, and reduced ability to handle a salt load contributes to dependent edema, nocturia, hypertension and congestive heart failure; many medications and comorbidity amplify these changes (p586)."
+            ]
+          },
+          {
+            "title": "Hyponatremia: frequency and presentation (p586–587)",
+            "items": [
+              "Hyponatremia is a serum sodium below 135 mmol/L (mEq/L, the same number). Biochemical bands (European guideline 2014): mild 130–135 mmol/L, moderate 125–129 mmol/L, profound below 125 mmol/L; most cases in older adults are mild (130–135 mmol/L) and asymptomatic (p587; Harrison 22e, p347).",
+              "Hyponatremia is the most common electrolyte abnormality, resulting primarily from an inability to excrete a water load because of excess ADH or insufficient solute excretion. It affects about 10% of ambulatory older people, with estimates of 25% to 50% in hospitalized or institutionalized patients; it accompanies heart failure, cirrhosis, many cancers, chronic kidney disease, and chronic central nervous system and lung disease, and drugs such as thiazides, chemotherapy, pain medications and antipsychotics. The syndrome of inappropriate ADH secretion (SIADH) is the most common cause in older individuals, and hyponatremia independently predicts mortality, falls, osteoporosis, fractures, hospital readmission and long-term placement (p586).",
+              "Symptoms depend on severity, speed and underlying conditions: many are asymptomatic, especially above 130 mmol/L; mild symptoms are fatigue, inanition, weakness and nausea; worsening hyponatremia brings a clouded sensorium, inability to concentrate, falls, seizures and coma — always ascertain baseline mental function. Chronic, gradual hyponatremia may cause few symptoms even at 120–125 mmol/L, whereas a sodium below 115 mmol/L is virtually always symptomatic, even if chronic (p586)."
+            ]
+          }
+        ],
+        "note": "Symptoms track speed as well as depth: chronic hyponatremia (present for 48 hours or more, Harrison 22e) may be nearly silent at 120–125 mmol/L, but below 115 mmol/L it is virtually always symptomatic (p586).",
+        "source": "Hazzard 8e, Table 39-1, p581, 586–587; Harrison 22e, p347–349; European hyponatraemia guideline, 2014",
+        "tested": [],
         "revisionGroup": "Sodium & volume assessment"
       },
       {
-        "title": "Hypernatremia & total-body sodium disorders (volume depletion vs. sodium excess)",
-        "mnemonic": "Shock + high Na → 0.9% NaCl FIRST, then hypotonic; Deficit = [(Na−140)/140] × 0.45 × kg; Fall ≤8–10/24 h; BUN/Cr >20 ≠ always dry",
-        "page": "587–589",
+        "title": "Hyponatremia work-up: tonicity, urine osmolality and volume status",
+        "mnemonic": "Glucose: corrected Na +1.5 (book; 1.6–2.4 Harrison) per 100 mg/dL above 100; urine osm ≤100 = ADH off; low urine Na = hypovolemia; primary adrenal insufficiency = hypovolemic",
+        "page": "586–587, 589",
         "groups": [
           {
-            "title": "Hypernatremia epidemiology, causes & renal concentrating split (p587–588)",
+            "title": "Is the serum hypotonic? (p586)",
             "items": [
-              "Epidemiology & symptoms: far less frequent than hyponatremia but common in heat waves and frail older adults — 0.3%–8.9% prevalence in nursing homes, and up to 30% of nursing home residents develop hypernatremia during hospital admission; is associated with increased morbidity and mortality; acute features range from none to lethargy, weakness, irritability, seizures, and coma (book prints 'comma' [sic]), while chronic gradual onset produces milder symptoms (p587)",
-              "Pathophysiology & common clinical scenarios: caused by renal or extrarenal water loss and/or reduced thirst or inability to obtain water (stroke or severe immobility, severe diarrhea, advanced chronic kidney disease (CKD), uncontrolled diabetes mellitus (DM) with severe polyuria, and rarely partial or complete central diabetes insipidus after head trauma from a fall or surgery); impaired maximal urinary concentration in aging obligates further water loss (p587–588)",
-              "Renal concentrating capacity distinguishes extrarenal from renal water loss (p588): an intact renal response produces low-volume, highly concentrated urine (generally urine output below 20 mL/hour and urine osmolality above 600 mOsm/kg), pointing to extrarenal water loss (such as diarrhea) or inability to access water. Polyuria above 50 to 100 mL/hour and/or urine osmolality of 300 mOsm/kg or less points to likely renal water loss from osmotic diuresis (uncontrolled diabetes mellitus) or diabetes insipidus (book prints 'or insipidus' [sic])"
+              "Hyperglycemia draws water out of cells and dilutes sodium: serum osmolality is high while sodium is low (hypertonic, translocational hyponatremia — a true fall that resolves when glucose is corrected). The book files this under 'pseudohyponatremia' [sic] and estimates corrected sodium = measured sodium + ([measured glucose − 100] / 100) × 1.5, glucose in mg/dL (100 mg/dL = 5.6 mmol/L); Harrison 22e gives a fall of about 1.6–2.4 mmol/L per 100 mg/dL rise in glucose (p586).",
+              "True pseudohyponatremia is a measurement artifact with severe hyperlipidemia (especially hypertriglyceridemia) or hyperproteinemia (multiple myeloma, other paraproteinemias): measured serum osmolality is normal, and testing and treatment are directed at the underlying disorder (p586)."
             ]
           },
           {
-            "title": "Hypernatremia fluid sequence, water deficit formula & correction limits (p588)",
+            "title": "The kidney's response (p586–587)",
             "items": [
-              "Water deficit equation: Water deficit (L) = [(Measured Na mEq/L − 140 mEq/L) / 140 mEq/L] × (0.45 × body weight [kg]) (book prints denominator '140 mEq' [sic]); monitor serum Na closely during therapy because body-water fraction, volume of distribution, and ongoing salt and water losses vary individually (p588)",
-              "Rate of correction: judiciously LIMIT the decrease in serum sodium to approximately 8 to 10 mEq/L per 24 hours (although some have suggested 50% of the water deficit can be safely corrected in the first 24 hours) (p588)",
-              "Priority in hypotension / circulatory compromise: if cardiovascular status is in jeopardy (frank hypotension or shock), the INITIAL fluid of choice is 0.9% saline to restore adequate intravascular volume FIRST; once volume status is established, switch to a more hypotonic fluid (p588)",
-              "Other fluid choices by volume status and deficit (p588): for moderate volume depletion, give 5% dextrose in 0.45% saline (requires TWICE as many liters as 5% dextrose in water [D5W] to deliver equivalent free water); in a stable patient able to drink safely with a water deficit below 3 L, oral water repletion is reasonable; otherwise give intravenous (IV) D5W"
+              "Renal diluting capacity is best assessed by urine osmolality or specific gravity. The vast majority of hyponatremia cases have an inappropriately high urine osmolality — an inability to excrete a free-water load, which may suggest excess antidiuretic hormone (ADH). A urine osmolality of 100 mOsm/kg or less means vasopressin is suppressed and points to relative excess water intake (primary polydipsia, low solute intake); above about 400 mOsm/kg, vasopressin excess is dominant (Harrison 22e; European guideline 2014) (p587).",
+              "Low solute intake: roughly 50–100 mmol of solute is needed to excrete each liter of urine, so with very low solute intake (tea-and-toast diet, beer potomania) modest water intake cannot be excreted and dilutional hyponatremia follows without excess ADH; urine osmolality is very low (under 100–200 mOsm/kg) and urine sodium low (Harrison 22e; the book names only 'lack of sufficient solute excretion', p586)."
             ]
           },
           {
-            "title": "Sodium balance paradox & volume depletion diagnostic traps (p588–589)",
+            "title": "Volume status and causes (p587)",
             "items": [
-              "Sodium regulation equals extracellular fluid (ECF) volume regulation; hormonal paradox of aging (p588): older adults have HIGHER basal atrial natriuretic peptide (ANP), a more pronounced ANP surge to a salt load and renal natriuretic response to ANP, dampened upright renin, and LOWER aldosterone—changes that would predict salt wasting, yet older adults still have difficulty excreting a salt load (decreased glomerular filtration rate [GFR], congestive heart failure [CHF]) and more salt-sensitive hypertension (explanation not fully established)",
-              "Susceptibility to volume depletion (total-body Na depletion): common cause of hospitalization; aging slows renal Na reabsorption during depletion, and aged animals ingest less sodium during salt-losing states (eg, food deprivation), indicating both renal and sensing defects (p588)",
-              "Physical exam pitfalls: muscle loss and fat gain reduce total body water; orthostatic hypotension may reflect peripheral neuropathy, medications, or deconditioning rather than volume depletion; older women mount a smaller heart-rate increase to volume depletion than younger women (p588–589)",
-              "Laboratory pitfalls (p589): a blood urea nitrogen (BUN)-to-creatinine ratio above 20:1 may reflect low muscle mass rather than volume depletion, while poor protein intake can lower the BUN-to-creatinine ratio and mask depletion. A low urine sodium of 20 mEq/L or less or fractional excretion of sodium (FENa) below 1% may be lost in older adults due to impaired renal sodium reabsorption; atrial natriuretic peptide (ANP), brain natriuretic peptide (BNP), cortisol, and aldosterone have limited diagnostic value due to aging effects and turnaround time"
-            ]
-          },
-          {
-            "title": "Volume depletion treatment, mineralocorticoid deficiency & sodium excess (p589)",
-            "items": [
-              "Volume depletion causes & treatment: common causes are gastrointestinal (GI) losses, bleeding, anorexia (infection or chronic disease), diuretics, and adrenal insufficiency; replace sodium orally, parenterally, or both, and discontinue diuretics (reevaluate ongoing need once sodium deficit is replenished) (p589)",
-              "Adrenal / mineralocorticoid deficiency clue: primary adrenal insufficiency or isolated aldosterone deficiency can present with repeated episodes of fatigue and hypotension responding to parenteral saline; frank hyperkalemia is OFTEN ABSENT, and urine Na is relatively high; check fasting morning cortisol, renin, and aldosterone if suspected — primary adrenal insufficiency requires glucocorticoid + mineralocorticoid replacement, whereas isolated mineralocorticoid deficiency is treated with fludrocortisone 0.1 mg daily (p589)",
-              "Sodium excess (volume overload, p589): hallmarks are peripheral and pulmonary edema; distinguish systemic causes (congestive heart failure [CHF] Ch. 76, chronic kidney disease [CKD] Ch. 83, liver failure Ch. 86—treat the underlying disorder) from local lower-extremity edema (such as venous insufficiency, treated with compression stockings)",
-              "Medications causing sodium retention and edema even without heart failure: nonsteroidal anti-inflammatory drugs (NSAIDs), thiazolidinediones, direct vasodilators, calcineurin inhibitors, and steroid hormones with mineralocorticoid effects (eg, prednisone) (p589)"
+              "Hypovolemia is suggested by low blood pressure, orthostatic hypotension, weight loss and a low urine sodium (book: below 20–40 mmol/L; Harrison 22e: below 20–30 mmol/L; European guideline: 30 mmol/L or less); hypervolemic hyponatremia by hypertension and/or peripheral or pulmonary edema. All three categories are common in older adults; diuretics make the urine sodium unreliable (p587).",
+              "Hypovolemic causes (Table 39-7): gastrointestinal losses (nausea, vomiting, diarrhea), sweating, diuretics (especially thiazides, which can mimic the syndrome of inappropriate ADH secretion [SIADH]), cerebral salt wasting and salt-losing nephropathy — and primary adrenal insufficiency (aldosterone deficiency), which Table 39-7 prints in the euvolemic column [sic — it causes hypovolemic hyponatremia, as the book's own p589 describes (volume depletion with hypotension that responds to saline) and Harrison 22e, pp. 348, 350, states] (p587, 589).",
+              "Euvolemic causes (Table 39-7): age-related excess release or nonsuppression of ADH (idiopathic); SIADH from pulmonary disease, malignancy (small-cell lung cancer, lymphomas), stroke, head trauma, subdural hematoma, medications or human immunodeficiency virus (HIV) infection; hypothyroidism; secondary (pituitary) adrenal insufficiency (Harrison 22e); drugs — nonsteroidal anti-inflammatory drugs (NSAIDs), haloperidol, selective serotonin reuptake inhibitors (SSRIs, the commonest drug cause of SIADH) and other antidepressants; and postoperative hyponatremia from hypotonic infusions and anesthesia (p587).",
+              "Hypervolemic causes (Table 39-7): liver cirrhosis, congestive heart failure and nephrotic syndrome (p587).",
+              "SIADH diagnostic criteria (European guideline 2014; not in the chapter): effective serum osmolality below 275 mOsm/kg; urine osmolality above 100 mOsm/kg at some level of decreased effective osmolality; clinical euvolemia; urine sodium above 30 mmol/L on a normal salt and water intake; no adrenal, thyroid, pituitary or renal insufficiency; and no recent diuretic use. With a thiazide on board, SIADH is diagnosed only 1–2 weeks after stopping it (Harrison 22e, p350)."
             ]
           }
         ],
-        "note": "Note the urine sodium cutoff nuance across the chapter: p587 lists below 20 to 40 mEq/L for hypovolemic hyponatremia, whereas p589 lists 20 mEq/L or less (or fractional excretion of sodium [FENa] below 1%) for volume depletion—and emphasizes that impaired aged renal sodium reabsorption can obscure this clue.",
-        "source": "Hazzard 8e, Chapter 39, p587–589",
-        "tested": {
-          "sitting": "2025-Jun-Basic",
-          "number": 143,
-          "questionId": "mcq-8d25a66a3df7ec66e248a685"
-        },
-        "revisionGroup": "Sodium & volume assessment",
-        "revisionRepeats": [
-          "2.2",
-          "2.3"
-        ]
+        "note": "Exam trap (2021-Dec Q87): an older adult on an SSRI (eg, escitalopram) with hyponatremia and a very low urine osmolality (eg, 95 mOsm/kg) does not fit SIADH — the dilute urine shows vasopressin is suppressed and points to excess water relative to solute intake (p586–587).",
+        "source": "Hazzard 8e, Table 39-7, p586–587, 589; Harrison 22e, p347–350; European hyponatraemia guideline, 2014",
+        "tested": [
+          {
+            "sitting": "2021-Dec",
+            "number": 87,
+            "questionId": "mcq-a607490c61c3576b8a25b473"
+          }
+        ],
+        "revisionGroup": "Sodium & volume assessment"
+      },
+      {
+        "title": "Hyponatremia management and the correction limit",
+        "mnemonic": "Severe symptoms → 3% saline bolus, aim 4–6 mmol/L; rise ≤8 mmol/L in 24 h (book); hypovolemic → 0.9% saline; hypervolemic → loop diuretic + water restriction; chronic SIADH → fluid restriction first",
+        "page": "587",
+        "groups": [
+          {
+            "title": "The book's approach (p587)",
+            "items": [
+              "Management covers the accompanying fluid-volume change and the diseases and geriatric syndromes behind the hyponatremia, not only the sodium value. Most cases are mild (130–135 mmol/L) and asymptomatic, and the benefits of correcting them by stopping offending medications or mild fluid restriction remain unclear (p587); Harrison 22e notes that chronic 'asymptomatic' hyponatremia still raises falls and fractures, so safe correction is reasonable.",
+              "Severe symptomatic hyponatremia (seizures, coma, obtundation) is a medical emergency needing immediate treatment whatever the cause: raise the sodium until life-threatening symptoms abate, generally by no more than 8 mmol/L (mEq/L) in the first 24 hours; whether to raise it quickly and then stabilize, or steadily over 24 hours, is still studied. Frequent serum sodium monitoring ensures adequate but not excessive correction in the first 24 hours (p587).",
+              "Cause-directed treatment (book): the syndrome of inappropriate antidiuretic hormone secretion (SIADH) with a high urine osmolality responds most effectively to hypertonic saline with or without a loop diuretic; hypovolemic hyponatremia responds to 0.9% saline; hypervolemic hyponatremia (eg, heart failure) responds to a high-dose loop diuretic plus water restriction; and patients already excreting dilute urine may correct without specific intervention (p587).",
+              "After saline in hypovolemia, restored volume switches off the volume drive to antidiuretic hormone, a water diuresis begins and the sodium can rise faster than the saline alone predicts — hence the frequent checks; an overcorrection can be lowered again with desmopressin or free water (p587; Harrison 22e, p351)."
+            ]
+          },
+          {
+            "title": "Current practice (p587; Harrison 22e, p350–351)",
+            "items": [
+              "Current practice (not the book): severe symptoms are treated with a bolus of 3% saline (100 mL, Harrison 22e; 150 mL over 20 minutes, repeated up to twice, European guideline 2014) whatever the volume status, aiming at a first rise of about 4–6 mmol/L (5 mmol/L, European). Osmotic demyelination risk rises when chronic hyponatremia is corrected by more than 8–10 mmol/L in 24 hours or 18 mmol/L in 48 hours (Harrison 22e); the European ceiling is 10 mmol/L in the first 24 hours and 8 mmol/L in each 24 hours thereafter.",
+              "Current practice (not the book): hypertonic saline is reserved for severe or moderately severe symptoms; chronic SIADH without such symptoms is treated first with fluid restriction, then urea or a low-dose loop diuretic with oral salt; tolvaptan is an option in SIADH or hypervolemic hyponatremia, started in hospital, not used in hypovolemic or acute hyponatremia, and limited to under 1–2 months because of liver toxicity. Hypovolemic hyponatremia: 0.9% saline or a balanced crystalloid at 0.5–1.0 mL/kg per hour (European guideline 2014); hypervolemic: treat the heart failure and restrict fluid (Harrison 22e, p351)."
+            ]
+          }
+        ],
+        "note": "The book's 8 mmol/L in 24 hours is a ceiling, not a target: once dangerous symptoms abate, further correction is slowed (p587).",
+        "source": "Hazzard 8e, p587; Harrison 22e, p349–351; European hyponatraemia guideline, 2014",
+        "tested": [],
+        "revisionGroup": "Sodium & volume assessment"
+      },
+      {
+        "title": "Hypernatremia: causes, renal response and water replacement",
+        "mnemonic": "Shock + high Na → 0.9% saline first, then hypotonic; deficit = [(Na − 140)/140] × 0.45 × kg; fall ≤8–10 mmol/L per 24 h; urine <20 mL/h and >600 mOsm/kg = extrarenal loss",
+        "page": "587–588",
+        "groups": [
+          {
+            "title": "Epidemiology, presentation and causes (p587–588)",
+            "items": [
+              "Hypernatremia is far less frequent than hyponatremia but common in heat waves and in frail older adults: a prevalence of 0.3% to 8.9% in nursing home patients, and up to 30% of nursing home residents develop it during a hospital admission; it is associated with higher morbidity and mortality. Acute hypernatremia ranges from no symptoms to lethargy, weakness, irritability, seizures and coma (the book prints 'comma' [sic]); chronic, gradual hypernatremia gives milder symptoms (p587).",
+              "Causes: water loss through renal or extrarenal routes and/or inability to sense thirst or obtain water — immobility after stroke, severe diarrhea, advanced chronic kidney disease, uncontrolled diabetes mellitus with severe polyuria, and rarely partial or complete central diabetes insipidus after head trauma or surgery. Reduced thirst and impaired maximal urine concentration add to the risk. Current naming (not the book): central diabetes insipidus is now called arginine vasopressin deficiency (AVP-D), and nephrogenic diabetes insipidus AVP resistance (Harrison 22e, p3016) (p587–588).",
+              "Renal concentrating capacity separates the causes (p588): an intact response gives a low volume of highly concentrated urine (output below 20 mL/hour and osmolality above 600 mOsm/kg), pointing to extrarenal water loss (eg, diarrhea) or inability to obtain water. Polyuria above 50 to 100 mL/hour and/or urine osmolality of 300 mOsm/kg or less points to renal water loss: osmotic diuresis (uncontrolled diabetes mellitus) or diabetes insipidus, which is a water diuresis (the book prints 'osmotic diuresis … or insipidus' [sic])."
+            ]
+          },
+          {
+            "title": "Water replacement (p588)",
+            "items": [
+              "Treat the cause of water loss or deprivation; water replacement is the cornerstone. Limit the fall in serum sodium to approximately 8 to 10 mmol/L (mEq/L) per 24 hours, although some suggest that 50% of the water deficit can be safely corrected in the first 24 hours (p588); Harrison 22e advises no more than 10 mmol/L per day, replacing the deficit over 48–72 hours.",
+              "Water deficit (L) = [(measured sodium − 140) / 140] × (0.45 × body weight in kg) (the book prints the denominator as '140 mEq' [sic]); 0.45 is the book's assumed body-water fraction, whereas Harrison 22e uses 50% of body weight in women and 60% in men. It is an estimate — body-water fraction, volume of distribution and ongoing salt and water losses vary — so serum sodium is monitored carefully throughout (p588).",
+              "Fluid choice: if the cardiovascular status is in jeopardy (frank hypotension or shock), the initial fluid is 0.9% saline to restore intravascular volume; once volume status is established, switch to a more hypotonic fluid. With a deficit under 3 L in a patient who can drink safely, oral water is reasonable; otherwise give intravenous (IV) 5% dextrose in water (D5W). For moderate volume depletion, 5% dextrose in 0.45% saline is reasonable but needs twice as many liters as D5W to deliver the same free water (p588)."
+            ]
+          }
+        ],
+        "note": "Outside frank hypotension or very severe hypernatremia, normal saline is usually inappropriate in hypernatremia (Harrison 22e, p353); in shock it comes first, then a hypotonic fluid (p588).",
+        "source": "Hazzard 8e, p587–588; Harrison 22e, p351–353, 3016",
+        "tested": [
+          {
+            "sitting": "2025-Jun-Basic",
+            "number": 143,
+            "questionId": "mcq-8d25a66a3df7ec66e248a685"
+          }
+        ],
+        "revisionGroup": "Sodium & volume assessment"
+      },
+      {
+        "title": "Sodium balance: volume depletion and sodium excess",
+        "mnemonic": "ANP ↑, renin and aldosterone ↓, yet salt-sensitive hypertension; BUN/creatinine >20 may be low muscle; urine Na ≤20 clue may be lost; saline-responsive hypotension → check mineralocorticoid",
+        "page": "588–589",
+        "groups": [
+          {
+            "title": "Sodium balance and susceptibility to depletion (p588)",
+            "items": [
+              "Clinically, sodium balance is the regulation of extracellular fluid (ECF) volume. Older adults excrete a sodium load less well (lower glomerular filtration rate [GFR], heart failure), predisposing to volume overload and worse hypertension, and adjust poorly to an abrupt fall in sodium intake or to frank sodium loss, predisposing to volume depletion (p588).",
+              "Hormonal paradox: despite the tendency to retain sodium, atrial natriuretic peptide (ANP) levels are higher in older adults, with larger ANP and renal natriuretic responses to a sodium load, while the renin response to upright posture is dampened and aldosterone levels tend to be lower — changes that predict renal salt wasting, yet salt-sensitive hypertension is more common; the explanation has not been fully established (p588).",
+              "Older adults are more prone to ECF volume (total-body sodium) depletion, a common reason for hospital admission: the kidney raises sodium reabsorption more slowly when volume falls, and aged animals ingest less sodium during salt loss (eg, food deprivation), suggesting a sensing defect as well (p588)."
+            ]
+          },
+          {
+            "title": "Recognizing volume depletion (p588–589)",
+            "items": [
+              "Examination: signs resemble those in younger patients but are less obvious; loss of muscle and gain of fat lower total body water; orthostatic hypotension may come from peripheral neuropathy, medications or deconditioning without volume depletion; and older women show a smaller heart-rate rise with volume depletion than younger women (p588–589).",
+              "Laboratory: a blood urea nitrogen (BUN)-to-creatinine ratio above 20:1 fits volume depletion but in older adults may reflect low muscle mass, while poor protein intake lowers the ratio and can mask depletion. A urine sodium of 20 mmol/L (mEq/L) or less or a fractional excretion of sodium (FENa) below 1% is the usual clue but may be lost because renal sodium reabsorption is impaired; A- or B-type natriuretic peptide, cortisol and aldosterone have limited value (aging effects, turnaround time) (p589)."
+            ]
+          },
+          {
+            "title": "Treatment, mineralocorticoid deficiency and sodium excess (p589)",
+            "items": [
+              "Common causes of volume depletion are gastrointestinal losses, bleeding, anorexia with infection or chronic disease, diuretics and adrenal insufficiency. Treat by giving sodium orally, parenterally or both; discontinue diuretics and reevaluate their ongoing use once the sodium deficit is replenished (p589).",
+              "Primary adrenal insufficiency or isolated aldosterone deficiency can present with repeated episodes of fatigue and hypotension that respond to parenteral saline; frank hyperkalemia is often absent and the urine sodium is relatively high, so the diagnosis may not be suspected. If suspected, measure fasting morning cortisol, renin and aldosterone. Frank adrenal insufficiency needs glucocorticoid plus mineralocorticoid replacement; isolated mineralocorticoid deficiency is treated with fludrocortisone 0.1 mg daily (p589).",
+              "Sodium excess: peripheral and pulmonary edema are the hallmarks. Separate local causes (eg, venous insufficiency, treated with compression stockings) from systemic ones (congestive heart failure, Chapter 76; chronic kidney disease, Chapter 83; liver failure, Chapter 86 — treat the underlying disorder) (p589).",
+              "Drugs that cause sodium retention and edema even without heart failure: nonsteroidal anti-inflammatory drugs (NSAIDs), thiazolidinediones, direct vasodilators, calcineurin inhibitors, and steroid hormones with mineralocorticoid effect (eg, prednisone) (p589)."
+            ]
+          }
+        ],
+        "note": "Two urine sodium cut-offs in the chapter: below 20–40 mmol/L for hypovolemic hyponatremia (p587) and 20 mmol/L or less (or FENa below 1%) for volume depletion (p589) — and in older adults impaired sodium reabsorption can hide this clue.",
+        "source": "Hazzard 8e, p588–589",
+        "tested": [],
+        "revisionGroup": "Drugs & exam traps"
+      },
+      {
+        "title": "Bladder, burns, bed rest and anticholinergic or antidopaminergic drugs",
+        "mnemonic": "Bladder: less filling sense, less detrusor pressure, decompensation; bed rest: up to 5% mass a week, strength loss may approach 40% by 6 weeks; anticholinergic → retention, confusion",
+        "page": "581, 589–590",
+        "groups": [
+          {
+            "title": "Bladder filling and outlet obstruction (p581, 589)",
+            "items": [
+              "Older adults' ability to sense and respond appropriately to bladder filling appears diminished. Table 39-1 lists mildly reduced basal detrusor contractility, less ability to raise detrusor pressure, and a greater likelihood of detrusor decompensation with muscle degeneration and fibrosis (p581, 589).",
+              "Bladder outlet obstruction is a common complication of benign prostatic hyperplasia (BPH), and older men with it are much more likely than younger men to develop urinary retention with detrusor decompensation: in the compensatory phase emptying is maintained by more bladder muscle (mostly hypertrophy of individual muscle cells); in the decompensation phase the bladder undergoes muscle loss, collagen infiltration and axonal degeneration (p589)."
+            ]
+          },
+          {
+            "title": "Major burns and trauma; bed rest (p581, 589–590)",
+            "items": [
+              "For any given total percentage of body surface burned, advanced age measurably lowers survival; despite better perioperative care, older adults fare significantly worse than younger ones after burns, road traffic injuries and head trauma (Table 39-1: favorable outcome reduced with comorbidity) (p581, 589).",
+              "Immobilization: muscle mass can be lost at up to 5% a week, which with disruption of subcellular muscle structure can produce losses in strength that may approach 40% by 6 weeks; unloaded aged muscle cells more readily atrophy or die by apoptosis (Table 39-1: greater extent and speed of deconditioning) (p581, 589–590).",
+              "Countermeasures: minimally invasive surgery when possible, rapid mobilization after surgery or injury, exercise, nutritional supplementation, fewer offending medications and treatment of comorbidity; even frail institutionalized older adults gain muscle mass, performance and homeostatic function from exercise (p590)."
+            ]
+          },
+          {
+            "title": "Anticholinergic and antidopaminergic drugs (p581, 590)",
+            "items": [
+              "Older adults appear highly sensitive to anticholinergic effects (Table 39-1: more dry mouth, cognitive problems, constipation and urinary retention). Part is underlying or preclinical disease — people with Alzheimer disease develop new learning deficits at lower scopolamine doses than age-matched controls, and detrusor underactivity predisposes to retention — and part is aging itself: healthy older adults show augmented, prolonged inhibition of stimulated parotid flow after intravenous glycopyrrolate (p581, 590).",
+              "Proposed anticholinergic mechanisms: a more permeable blood–brain barrier in old age and disease, fewer and less complex cellular elements, and an aging-related loss of the ability to upregulate muscarinic receptors on anticholinergic exposure (p590).",
+              "Antidopaminergic drugs (neuroleptics): older adults often develop extrapyramidal effects; acute dystonia is relatively rare in old age, whereas rigidity, poverty of movement (Table 39-1) and tardive dyskinesia appear more common (p581, 590).",
+              "Why: early or preclinical Parkinson disease, plus aging-related loss of central dopaminergic neurons and a reduced capacity to compensate by upregulating dopaminergic receptors or through plasticity of surviving fibers (p590)."
+            ]
+          }
+        ],
+        "note": "An anticholinergic given for urgency can precipitate retention in an older man whose detrusor is already underactive or decompensating behind an obstruction (p589–590).",
+        "source": "Hazzard 8e, Table 39-1, p581, 589–590",
+        "tested": [
+          {
+            "sitting": "2025-Jun",
+            "number": 19,
+            "questionId": "mcq-e3d703443b76b9de6cb9b9b3"
+          }
+        ],
+        "revisionGroup": "Drugs & exam traps"
       }
     ],
     "40s": [
