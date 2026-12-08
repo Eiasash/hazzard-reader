@@ -143,7 +143,7 @@
       "kind": "study",
       "description": "Identify whether the main complaint is breathing, an urge to move, dream enactment or insomnia before selecting treatment.",
       "markUnits": "data/mark-units/44s.json",
-      "drillCount": 3,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/44s.json"
     },
     {
@@ -377,7 +377,7 @@
       "kind": "study",
       "description": "A low-trauma fracture can change treatment even when bone density alone does not. Assess fracture risk, secondary causes and the consequences of interrupting therapy.",
       "markUnits": "data/mark-units/51s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/51s.json"
     },
     {
@@ -580,7 +580,7 @@
       "kind": "study",
       "description": "Distinguish a new kidney injury from chronic loss of filtration. Urgency depends on the complication, while mechanism and goals guide longer-term treatment.",
       "markUnits": "data/mark-units/83s.json",
-      "drillCount": 3,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/83s.json"
     },
     {
@@ -637,7 +637,7 @@
       "kind": "study",
       "description": "Clarify the operation, baseline reserve and goals before ordering tests. Use the expected perioperative risk to plan medication interruption and recovery.",
       "markUnits": "data/mark-units/27s.json",
-      "drillCount": 3,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/27s.json"
     },
     {
@@ -676,7 +676,7 @@
       "kind": "study",
       "description": "Read the fracture pattern before choosing repair. Timing, medical stability and early mobility then shape recovery and discharge.",
       "markUnits": "data/mark-units/53s.json",
-      "drillCount": 2,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/53s.json"
     },
     {
@@ -1691,7 +1691,7 @@
       "kind": "study",
       "markUnits": "data/mark-units/1s.json",
       "description": "Longevity studies ask whether an intervention changes the rate of aging, prevents one disease or simply selects a healthier population.",
-      "drillCount": 3,
+      "drillCount": 15,
       "textLayout": "data/chapter-layout/1s.json"
     },
     {
