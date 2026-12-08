@@ -4121,7 +4121,7 @@
     "id": "ch74-pci-drugs",
     "chapter": "74",
     "front": "For an 85-year-old undergoing percutaneous coronary intervention (PCI) during acute MI, what roles must the antithrombotic regimen cover?",
-    "back": "Aspirin plus a P2Y12 inhibitor (ticagrelor or clopidogrel) inhibit platelet aggregation, and ONE parenteral anticoagulant (unfractionated heparin, renally dosed enoxaparin [1 mg/kg SC once daily if CrCl <30 mL/min], or bivalirudin) limits fibrin clot propagation. Never pair two anticoagulants without a P2Y12 inhibitor or use fondaparinux alone at PCI. Hazzard 8e, pp. 1140, 1147; Harrison 22e, p. 2110.\nCurrent practice (not the book): 2025 ACC/AHA ACS assigns Class 1 to transradial access, complete revascularization in multivessel ACS, and intracoronary imaging (IVUS/OCT) in left main or complex PCI.",
+    "back": "Aspirin plus a P2Y12 inhibitor (ticagrelor or clopidogrel) inhibit platelet aggregation, and ONE parenteral anticoagulant (unfractionated heparin, enoxaparin [0.5 mg/kg IV at PCI; NSTE-ACS 1 mg/kg SC q12h; STEMI ≥75 y 0.75 mg/kg SC q12h without IV bolus, max 75 mg first 2 doses; 1 mg/kg SC once daily if CrCl <30 mL/min], or bivalirudin) limits fibrin clot propagation. Never pair two anticoagulants without a P2Y12 inhibitor or use fondaparinux alone at PCI. Hazzard 8e, pp. 1140, 1147; Harrison 22e, p. 2110.\nCurrent practice (not the book): 2025 ACC/AHA ACS assigns Class 1 to transradial access, complete revascularization in multivessel ACS, and intracoronary imaging (IVUS/OCT) in left main or complex PCI.",
     "page": 1140,
     "anchor": "exam-p1140-mcq-92fb4b43790e0815a2591e91",
     "questionIds": [
@@ -14202,7 +14202,7 @@
     "id": "ch74-study-recall-6",
     "chapter": "74",
     "front": "Why must creatinine clearance be calculated in every ACS patient aged ≥75 years, and what did GRACE show about renal decline?",
-    "back": "Low lean muscle mass makes serum creatinine misleading; calculating CrCl guides renally cleared drugs such as enoxaparin (reduce to 1 mg/kg SC once daily if CrCl <30 mL/min). In GRACE, every 10 mL/min drop in CrCl had the same in-hospital mortality impact as a 10-year increase in age (p1140, p1147).",
+    "back": "Low lean muscle mass makes serum creatinine misleading; calculating CrCl guides renally cleared drugs such as enoxaparin (0.5 mg/kg IV at PCI; 1 mg/kg SC q12h in NSTE-ACS; 0.75 mg/kg SC q12h without an IV bolus, max 75 mg for first 2 doses, in STEMI ≥75 y; 1 mg/kg SC once daily if CrCl <30 mL/min). In GRACE, every 10 mL/min drop in CrCl had the same in-hospital mortality impact as a 10-year increase in age (p1140, p1147).",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-6"
