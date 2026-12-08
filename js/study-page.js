@@ -157,8 +157,8 @@ window.HazzardStudyPage = (() => {
       }
       question.open=true;
     }
-    if (!el?.closest?.('.study-page')) return target;
-    for (let node = el; node && !node.matches('.study-page'); node = node.parentElement) {
+    if (!el) return target;
+    for (let node = el; node; node = node.parentElement) {
       const repeat = repeats.get(node);
       if (repeat && repeat.shown !== node) {
         for (const twin of repeat.items) {
@@ -487,6 +487,14 @@ window.HazzardStudyPage = (() => {
           hideAbbrTip();
           const defEl = document.getElementById(href.slice(1));
           if (defEl) {
+            if (window.HazzardRevisionFocus?.on?.() && (window.HazzardRevisionFocus.hides?.(defEl) || defEl.offsetParent === null)) {
+              window.HazzardRevisionFocus.sync(false);
+              const u = new URL(location.href);
+              if (u.searchParams.get('focus') === 'revision') {
+                u.searchParams.delete('focus');
+                history.replaceState(history.state, '', u);
+              }
+            }
             reveal(defEl);
             defEl.scrollIntoView({block: 'center', behavior: 'smooth'});
           }

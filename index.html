@@ -8202,6 +8202,7 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
   }
   return {on,hides,sync};
 })();
+window.HazzardRevisionFocus=HazzardRevisionFocus;
 async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
   loadingRoute=true;scrollIntentUntil=0;clearTimeout(placeTimer);
   try{
