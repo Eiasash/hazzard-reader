@@ -6,7 +6,7 @@ Older adults are living longer with multiple chronic conditions, so most people 
 
 ## Rationale, communication gaps, and provider barriers
 
-Approximately **80%** of older adults live with at least one chronic medical condition and **77%** live with at least two; noncancer illnesses—including congestive heart failure (CHF), COPD *(printed as "chronic obstructive pulmonary failure" [sic])*, and dementia—now account for most hospice diagnoses. Advance care planning (ACP) is best understood as an ongoing process of clarifying and sharing personal values, life goals, and care preferences across stages of health rather than a one-time legal form (Sudore et al., 2017 Delphi; Bernacki & Block, *JAMA Intern Med* 2014).
+Older adults are living longer with multiple chronic medical conditions, and noncancer illnesses—including congestive heart failure (CHF), COPD *(printed as "chronic obstructive pulmonary failure" [sic])*, and dementia—now account for most hospice diagnoses. Advance care planning (ACP) is best understood as an ongoing process of clarifying and sharing personal values, life goals, and care preferences across stages of health rather than a one-time legal form (Sudore et al., 2017 Delphi; Bernacki & Block, *JAMA Intern Med* 2014).
 
 **The desire-versus-delivery gap.** In a systematic review, **61%–91%** of older adults wanted early, honest end-of-life (EOL) discussions initiated by their physicians—to ensure wishes are honored before cognitive or physical decline and to ease decisional burden on loved ones—yet across separate cohorts only an estimated **2%–29%** of frail older adults had discussed EOL plans with a clinician. Even when advance directive (AD) talks occur, clinicians dominate them: in a cited study of **60** recorded patient–internist discussions, physicians spoke **70%** of the time and explored patient values and goals in detail **`<33%`** of the time (the landmark primary study by Tulsky et al., *Ann Intern Med* 1998, recorded 56 visits averaging 5.6 minutes with physicians speaking two-thirds of the time).
 
@@ -88,7 +88,6 @@ Near the end of life, confirm and document preferences for **CPR and ICU care**,
 ## Key numbers
 
 **Chronic illness burden & communication gaps**
-- Older adults with chronic illness: **~80%** have ≥1 condition; **77%** have ≥2 (<a href="?chapter=71#p1089">p1089</a>).
 - End-of-life (EOL) discussion gap: **61%–91%** of older adults want EOL talks vs **2%–29%** of frail older adults who have had one (unpaired cohorts) (<a href="?chapter=71#p1089">p1089</a>).
 - Clinician talk dominance: **70%** physician talk time and **`<33%`** detailed values exploration in **60** recorded advance directive (AD) visits (Tulsky et al., 1998: 56 visits, 5.6 min, two-thirds physician talk) (<a href="?chapter=71#p1089">p1089</a>).
 
@@ -105,7 +104,7 @@ Near the end of life, confirm and document preferences for **CPR and ICU care**,
 
 ## Israeli context
 
-**תמותה, תלות ורשתות תמיכה בזקנה בישראל (למ"ס, 2025 — נתוני 2024).** בשנת 2024 אירעו **42,986** פטירות בקרב בני 65 ומעלה, המהוות **83.5%** מכלל הפטירות בישראל (למ"ס, הודעה 320/2025). בנוסף, **37.4%** מבני 65 ומעלה מדווחים על מגבלה תפקודית חמורה (סקר חברתי 2024, למ"ס 304/2025), כ-**24%** חיים בגפם (כ-**32%** מהנשים לעומת כ-**13%** מהגברים), ומקרב 197,200 בני 65 ומעלה הרשומים ברווחה עם צורך מוגדר בשנת 2024, **15.7%** סבלו מבדידות או היעדר תמיכה (למ"ס 320/2025) — מה שמחייב בירור יזום ומוקדם של מיופה כוח, רשת תמיכה ותכנון טיפול מקדים.
+**תמותה, תלות ורשתות תמיכה בזקנה בישראל (למ"ס 344/2026 — נתוני 2025).** בשנת 2025 אירעו **42,790** פטירות בקרב בני 65 ומעלה, המהוות **83.3%** מכלל הפטירות בישראל (למ"ס, הודעה 344/2026). כ-**292,000** בני 65 ומעלה (**כ-24%**) חיים בגפם (כ-**32%** מהנשים לעומת כ-**14%** מהגברים; למ"ס 344/2026), וכ-**201,200** בני 65 ומעלה היו רשומים בשירותי הרווחה בשנת 2025—מקרב בעלי צורך מוגדר, **34.9%** נזקקו לסיוע בטיפול אישי ובתפקוד יומיומי ו-**14.9%** סבלו מבדידות או היעדר תמיכה (למ"ס 344/2026) — מה שמחייב בירור יזום ומוקדם של מיופה כוח, רשת תמיכה ותכנון טיפול מקדים.
 
 **הסכמה מדעת, מסירת מידע ומקבל החלטות זמני (חוק זכויות החולה, תשנ"ו-1996).** לפי סעיף 13(א)–(ג) לחוק, מתן טיפול רפואי מותנה ב**הסכמה מדעת** לאחר מסירת המידע הרפואי הדרוש באורח סביר — לרבות האבחנה, הפרוגנוזה, מהות הטיפול, תועלתו, סיכוניו, והסיכויים והסיכונים של חלופות או של היעדר טיפול — בשלב מוקדם ככל האפשר ובאופן המאפשר הבנה מרבית. הימנעות ממסירת מידע רפואי מסוים למטופל מותרת לפי סעיף 13(ד) **אך ורק באישור ועדת אתיקה** כי המסירה עלולה לגרום נזק חמור לבריאותו הגופנית או הנפשית (בקשת בני משפחה להסתיר אבחנה אינה פוטרת את הרופא מחובה זו). במטופל בגיר הזקוק לטיפול רפואי דחוף ואינו מסוגל להבין בענייניו הרפואיים, ואין לו מיופה כוח או אפוטרופוס, מאפשרים סעיפים 14א–14ב לאשר בכתב **מקבל החלטות זמני** לתקופה של **6 חודשים** (באמצעות עובד סוציאלי במוסד הרפואי באישור מנהל המוסד או רופא מחוזי, על בסיס חוות דעת רופא מומחה).
 
