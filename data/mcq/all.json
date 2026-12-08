@@ -6768,7 +6768,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "Aldosterone makes the kidney retain sodium; antidiuretic hormone (ADH, arginine vasopressin) lets the collecting duct concentrate urine and retain free water. With aging, plasma renin and aldosterone fall, so the kidney wastes salt. ADH secretion itself increases, at baseline and in response to rising osmolality, but renal responsiveness to ADH may be impaired, and the ability to concentrate urine and retain sodium declines. **Older adults dehydrate easily because low renin and aldosterone and a blunted renal response to ADH limit salt and water conservation, while thirst is reduced.**\n\nThe stem asks for the hormonal pattern that raises the risk of dehydration. Both halves need to point toward loss: low aldosterone means less sodium retention, and a reduced renal response to ADH means less free-water retention.\n\n**A. High aldosterone, enhanced ADH response.** Both changes would conserve salt and water and protect against dehydration. Aging does the opposite: renin and aldosterone fall and the kidney concentrates urine less well.\n**B. High aldosterone, reduced ADH response.** The renal half is right, but aldosterone falls with age along with basal and stimulated renin. A high aldosterone in an older adult points to primary aldosteronism, suspected with resistant hypertension or spontaneous hypokalemia, not to aging.\n**C. Low aldosterone, enhanced ADH response.** The aldosterone half is right, but the kidney's response to ADH may be impaired, not enhanced. What rises with age is ADH secretion, not the kidney's response to it.\n**D. Low aldosterone, reduced ADH response.** Correct: falling renin and aldosterone cause renal salt wasting and the concentrating defect limits free-water retention; with reduced thirst and intake they raise the risk of dehydration and hypernatremia.\n\nTrap: ADH levels rise with age, which tempts 'enhanced ADH response'; the hormone rises, but the kidney responds to it less.\n\nReference · Hazzard 8e, pp. 581, 586, Table 39-1; p. 666; pp. 1269–1270; pp. 1526, 1530, 1533.",
+    "explanation": "Aldosterone makes the kidney retain sodium; antidiuretic hormone (ADH, arginine vasopressin) lets the collecting duct concentrate urine and retain free water. With aging, plasma renin and aldosterone fall, so the kidney wastes salt. ADH secretion itself increases, at baseline and in response to rising osmolality, but renal responsiveness to ADH may be impaired, and the ability to concentrate urine and retain sodium declines. **Older adults dehydrate easily because low renin and aldosterone and a renal response to ADH that may be blunted limit salt and water conservation, while thirst is reduced.**\n\nThe stem asks for the hormonal pattern that raises the risk of dehydration. Both halves need to point toward loss: low aldosterone means less sodium retention, and a reduced renal response to ADH means less free-water retention.\n\n**A. High aldosterone, enhanced ADH response.** Both changes would conserve salt and water and protect against dehydration. Aging does the opposite: renin and aldosterone fall and the kidney concentrates urine less well.\n**B. High aldosterone, reduced ADH response.** The renal half is right, but aldosterone falls with age along with basal and stimulated renin. A high aldosterone in an older adult points to primary aldosteronism, suspected with resistant hypertension or spontaneous hypokalemia, not to aging.\n**C. Low aldosterone, enhanced ADH response.** The aldosterone half is right, but the kidney's response to ADH may be impaired, not enhanced. What rises with age is ADH secretion, not the kidney's response to it.\n**D. Low aldosterone, reduced ADH response.** Correct: falling renin and aldosterone cause renal salt wasting and the concentrating defect limits free-water retention; with reduced thirst and intake they raise the risk of dehydration and hypernatremia.\n\nTrap: ADH levels rise with age, which tempts 'enhanced ADH response'; the hormone rises, but the kidney responds to it less.\n\nReference · Hazzard 8e, pp. 581, 586, Table 39-1; p. 666; pp. 1269–1270; pp. 1526, 1530, 1533. Harrison 22e, p. 352.",
     "ref": "Hazzard 7e · p. 1087",
     "images": [],
     "topic": 0,
@@ -6818,7 +6818,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Aldosterone makes the kidney retain sodium; antidiuretic hormone (ADH, arginine vasopressin) lets the collecting duct concentrate urine and retain free water. With aging, plasma renin and aldosterone fall, so the kidney wastes salt. ADH secretion itself increases, at baseline and in response to rising osmolality, but renal responsiveness to ADH may be impaired, and the ability to concentrate urine and retain sodium declines. **Older adults dehydrate easily because low renin and aldosterone and a blunted renal response to ADH limit salt and water conservation, while thirst is reduced.**\n\nThe stem asks for the hormonal pattern that raises the risk of dehydration. Both halves need to point toward loss: low aldosterone means less sodium retention, and a reduced renal response to ADH means less free-water retention.\n"
+        "text": "Aldosterone makes the kidney retain sodium; antidiuretic hormone (ADH, arginine vasopressin) lets the collecting duct concentrate urine and retain free water. With aging, plasma renin and aldosterone fall, so the kidney wastes salt. ADH secretion itself increases, at baseline and in response to rising osmolality, but renal responsiveness to ADH may be impaired, and the ability to concentrate urine and retain sodium declines. **Older adults dehydrate easily because low renin and aldosterone and a renal response to ADH that may be blunted limit salt and water conservation, while thirst is reduced.**\n\nThe stem asks for the hormonal pattern that raises the risk of dehydration. Both halves need to point toward loss: low aldosterone means less sodium retention, and a reduced renal response to ADH means less free-water retention.\n"
       },
       {
         "options": [
@@ -6841,7 +6841,7 @@
         ]
       },
       {
-        "text": "\nTrap: ADH levels rise with age, which tempts 'enhanced ADH response'; the hormone rises, but the kidney responds to it less.\n\nReference · Hazzard 8e, pp. 581, 586, Table 39-1; p. 666; pp. 1269–1270; pp. 1526, 1530, 1533."
+        "text": "\nTrap: ADH levels rise with age, which tempts 'enhanced ADH response'; the hormone rises, but the kidney responds to it less.\n\nReference · Hazzard 8e, pp. 581, 586, Table 39-1; p. 666; pp. 1269–1270; pp. 1526, 1530, 1533. Harrison 22e, p. 352."
       }
     ]
   },
@@ -34796,7 +34796,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "The nutrient-sensitive target of rapamycin (TOR) pathway regulates cell growth, protein synthesis, and cellular housekeeping across diverse species. **Downregulating TOR signaling—including pharmacologic inhibition with rapamycin—extends lifespan in studied rodents and invertebrates** while shifting cells away from translation toward autophagic maintenance.\n\n**A. Inhibition of TOR signaling with rapamycin in rodents and invertebrates.** Downregulation of TOR signaling extends lifespan in flies, worms, and yeast, and inhibition of TOR by rapamycin extends longevity in rodents (up to 26% in mice) and invertebrates.\n**B. Acceleration of mTORC1-driven protein translation in laboratory rodents.** mTORC1 promotes protein translation through 4EBP1 and S6K1, an effect associated with reduced lifespan; rapamycin instead decreases translation of many cellular proteins.\n**C. Suppression of lysosomal autophagy downstream of TORC1 in invertebrates.** mTORC1 normally inhibits autophagy, whereas intact autophagy is required for virtually all longevity-extending interventions in invertebrates and is promoted by rapamycin.\n**D. Activation of TOR signaling in response to caloric restriction in flies.** Dietary and caloric restriction overlap mechanistically with reduced, not activated, TOR signaling in invertebrates.\n\nReference · Hazzard 8e, pp. 8–9, 11, 17, Target of Rapamycin (TOR)/Proteostasis.",
+    "explanation": "The target of rapamycin (TOR) pathway senses amino acids, interacts with insulin/IGF (insulin-like growth factor) signaling, and sets the balance between growth and cellular maintenance. Mammalian TOR (mTOR) works in two complexes; mTORC1 promotes protein translation through 4EBP1 and S6K1 and inhibits autophagy, the lysosomal recycling of damaged proteins and organelles. **Lowering TOR signaling extends lifespan: downregulation does so in flies, worms and yeast, and the TOR inhibitor rapamycin extends longevity in rodents and invertebrates.** Inhibition of mTORC1 is the part most closely linked to longevity; rapamycin reduces translation of many proteins and promotes autophagy, and in mice it lengthened life in both sexes, by as much as 26% at the highest dose tested.\n\nThe stem asks which change in TOR signaling lengthens life in animals. Every longevity result runs in one direction, less TOR activity, and rapamycin is the drug that produces it.\n\n**A. Rapamycin inhibition in rodents and invertebrates.** Right: rapamycin inhibits TOR and extends longevity in rodents and invertebrates; in genetically heterogeneous mice it worked in both sexes and seems as effective when started after half the median lifespan.\n**B. Faster mTORC1-driven translation in rodents.** This is what active mTORC1 does, the state that longevity interventions reverse: higher TORC1 activity means more translation, less autophagy and a shorter lifespan. It would fit a question about the effect that rapamycin blocks.\n**C. Suppressed autophagy downstream of TORC1 in invertebrates.** Reversed: TORC1 inhibits autophagy, and in invertebrates intact autophagy is required for essentially all interventions that extend lifespan; raising the autophagy protein ATG5 even extends mouse lifespan.\n**D. TOR activation with caloric restriction in flies.** Reversed: dietary interventions that extend lifespan probably recruit TOR-related mechanisms by lowering TOR activity, and in invertebrates reduced mTOR signaling overlaps mechanistically with the response to dietary restriction.\n\nTrap: \"activation\" and \"acceleration\" sound like strengthening a protective pathway; for TOR, longevity follows inhibition.\n\nReference · Hazzard 8e, pp. 8–9, 11, Figure 1-5; pp. 15, 17. Harrison 22e, pp. 3871, 3875.",
     "ref": "Hazzard 8e, pp. 8–9, 11, 17.",
     "images": [],
     "topic": 0,
@@ -34817,34 +34817,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inhibition of TOR signaling with rapamycin in rodents and invertebrates.** Downregulation of TOR signaling extends lifespan in flies, worms, and yeast, and inhibition of TOR by rapamycin extends longevity in rodents (up to 26% in mice) and invertebrates."
+          "body": ". Rapamycin inhibition in rodents and invertebrates.** Right: rapamycin inhibits TOR and extends longevity in rodents and invertebrates; in genetically heterogeneous mice it worked in both sexes and seems as effective when started after half the median lifespan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acceleration of mTORC1-driven protein translation in laboratory rodents.** mTORC1 promotes protein translation through 4EBP1 and S6K1, an effect associated with reduced lifespan; rapamycin instead decreases translation of many cellular proteins."
+          "body": ". Faster mTORC1-driven translation in rodents.** This is what active mTORC1 does, the state that longevity interventions reverse: higher TORC1 activity means more translation, less autophagy and a shorter lifespan. It would fit a question about the effect that rapamycin blocks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Suppression of lysosomal autophagy downstream of TORC1 in invertebrates.** mTORC1 normally inhibits autophagy, whereas intact autophagy is required for virtually all longevity-extending interventions in invertebrates and is promoted by rapamycin."
+          "body": ". Suppressed autophagy downstream of TORC1 in invertebrates.** Reversed: TORC1 inhibits autophagy, and in invertebrates intact autophagy is required for essentially all interventions that extend lifespan; raising the autophagy protein ATG5 even extends mouse lifespan."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Activation of TOR signaling in response to caloric restriction in flies.** Dietary and caloric restriction overlap mechanistically with reduced, not activated, TOR signaling in invertebrates."
+          "body": ". TOR activation with caloric restriction in flies.** Reversed: dietary interventions that extend lifespan probably recruit TOR-related mechanisms by lowering TOR activity, and in invertebrates reduced mTOR signaling overlaps mechanistically with the response to dietary restriction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The nutrient-sensitive target of rapamycin (TOR) pathway regulates cell growth, protein synthesis, and cellular housekeeping across diverse species. **Downregulating TOR signaling—including pharmacologic inhibition with rapamycin—extends lifespan in studied rodents and invertebrates** while shifting cells away from translation toward autophagic maintenance.\n"
+        "text": "The target of rapamycin (TOR) pathway senses amino acids, interacts with insulin/IGF (insulin-like growth factor) signaling, and sets the balance between growth and cellular maintenance. Mammalian TOR (mTOR) works in two complexes; mTORC1 promotes protein translation through 4EBP1 and S6K1 and inhibits autophagy, the lysosomal recycling of damaged proteins and organelles. **Lowering TOR signaling extends lifespan: downregulation does so in flies, worms and yeast, and the TOR inhibitor rapamycin extends longevity in rodents and invertebrates.** Inhibition of mTORC1 is the part most closely linked to longevity; rapamycin reduces translation of many proteins and promotes autophagy, and in mice it lengthened life in both sexes, by as much as 26% at the highest dose tested.\n\nThe stem asks which change in TOR signaling lengthens life in animals. Every longevity result runs in one direction, less TOR activity, and rapamycin is the drug that produces it.\n"
       },
       {
         "options": [
@@ -34867,7 +34867,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 8–9, 11, 17, Target of Rapamycin (TOR)/Proteostasis."
+        "text": "\nTrap: \"activation\" and \"acceleration\" sound like strengthening a protective pathway; for TOR, longevity follows inhibition.\n\nReference · Hazzard 8e, pp. 8–9, 11, Figure 1-5; pp. 15, 17. Harrison 22e, pp. 3871, 3875."
       }
     ],
     "content_changed": true
@@ -34888,7 +34888,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Sirtuins are a family of enzymes that use the metabolic cofactor nicotinamide adenine dinucleotide (NAD+) during catalysis. Because cellular NAD+ rises with fasting or dietary restriction, sirtuins have been proposed as energy sensors.\n\n**Sirtuins are protein deacylases that consume NAD+ to remove acetyl and other modifications from their protein targets.** In mammals these targets include proteins involved in gene expression, DNA repair and metabolism.\n\n**A. NAD+-dependent deacylases.** This matches the book's description of the sirtuin family.\n**B. Adenosine triphosphate (ATP)-dependent kinases.** Sirtuins use NAD+ to remove modifications from proteins, not ATP to add phosphate groups.\n**C. NAD+-dependent proteases.** Sirtuins remove modifications from their targets rather than degrade them.\n**D. Telomere-extending polymerases.** Telomeres are maintained by a separate enzyme complex, telomerase.\n\nReference · Hazzard 8e, pp. 9–10, 13.",
+    "explanation": "Sirtuins are a family of protein deacylases that consume the metabolic cofactor NAD+ (nicotinamide adenine dinucleotide) during catalysis: they remove acetyl groups and other posttranslational modifications from proteins that control gene expression, DNA repair and metabolism. **Sirtuins are NAD+-dependent protein deacylases, and because cellular NAD+ rises with fasting or dietary restriction they are thought to act as energy sensors.** Mammals have seven sirtuins, three of them in the mitochondrial matrix. Overexpression extends lifespan in yeast, worms and flies; in mice, brain-specific SIRT1 and whole-body SIRT6 overexpression (in males) extend lifespan, whereas whole-body SIRT1 overexpression does not.\n\nThe stem asks for the enzymatic description. Two features define the family: the cofactor, which is NAD+ rather than ATP, and the reaction, which removes an acyl group rather than adding phosphate, cutting the protein or synthesizing DNA.\n\n**A. NAD+-dependent removal of acyl groups.** Right: deacylation with NAD+ consumed in each reaction is the defining chemistry of the family, deacetylation of histone and nonhistone proteins being the best-known example.\n**B. ATP-dependent phosphorylating enzymes.** This describes protein kinases such as AKT, which phosphorylates FoxO (forkhead box O) transcription factors in the insulin/IGF pathway. Sirtuins neither use ATP nor add phosphate; they remove modifications.\n**C. NAD+-dependent proteases.** Right cofactor, wrong reaction: sirtuins modify their targets and leave them intact. Damaged proteins are degraded in lysosomes through autophagy and by the ubiquitin–proteasome system.\n**D. Telomere-extending polymerases.** This is telomerase, the enzyme complex that adds TTAGGG repeats back to chromosome ends in stem cells and in about 90% of human malignant tumors; it is unrelated to sirtuins.\n\nReference · Hazzard 8e, pp. 9–11, Figure 1-5; pp. 13–14, Figure 1-7. Harrison 22e, pp. 3870–3871.",
     "ref": "Hazzard Ch 1 — BIOLOGY OF AGING AND LONGEVITY",
     "images": [],
     "topic": 0,
@@ -34909,34 +34909,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". NAD+-dependent deacylases.** This matches the book's description of the sirtuin family."
+          "body": ". NAD+-dependent removal of acyl groups.** Right: deacylation with NAD+ consumed in each reaction is the defining chemistry of the family, deacetylation of histone and nonhistone proteins being the best-known example."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Adenosine triphosphate (ATP)-dependent kinases.** Sirtuins use NAD+ to remove modifications from proteins, not ATP to add phosphate groups."
+          "body": ". ATP-dependent phosphorylating enzymes.** This describes protein kinases such as AKT, which phosphorylates FoxO (forkhead box O) transcription factors in the insulin/IGF pathway. Sirtuins neither use ATP nor add phosphate; they remove modifications."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". NAD+-dependent proteases.** Sirtuins remove modifications from their targets rather than degrade them."
+          "body": ". NAD+-dependent proteases.** Right cofactor, wrong reaction: sirtuins modify their targets and leave them intact. Damaged proteins are degraded in lysosomes through autophagy and by the ubiquitin–proteasome system."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Telomere-extending polymerases.** Telomeres are maintained by a separate enzyme complex, telomerase."
+          "body": ". Telomere-extending polymerases.** This is telomerase, the enzyme complex that adds TTAGGG repeats back to chromosome ends in stem cells and in about 90% of human malignant tumors; it is unrelated to sirtuins."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Sirtuins are a family of enzymes that use the metabolic cofactor nicotinamide adenine dinucleotide (NAD+) during catalysis. Because cellular NAD+ rises with fasting or dietary restriction, sirtuins have been proposed as energy sensors.\n\n**Sirtuins are protein deacylases that consume NAD+ to remove acetyl and other modifications from their protein targets.** In mammals these targets include proteins involved in gene expression, DNA repair and metabolism.\n"
+        "text": "Sirtuins are a family of protein deacylases that consume the metabolic cofactor NAD+ (nicotinamide adenine dinucleotide) during catalysis: they remove acetyl groups and other posttranslational modifications from proteins that control gene expression, DNA repair and metabolism. **Sirtuins are NAD+-dependent protein deacylases, and because cellular NAD+ rises with fasting or dietary restriction they are thought to act as energy sensors.** Mammals have seven sirtuins, three of them in the mitochondrial matrix. Overexpression extends lifespan in yeast, worms and flies; in mice, brain-specific SIRT1 and whole-body SIRT6 overexpression (in males) extend lifespan, whereas whole-body SIRT1 overexpression does not.\n\nThe stem asks for the enzymatic description. Two features define the family: the cofactor, which is NAD+ rather than ATP, and the reaction, which removes an acyl group rather than adding phosphate, cutting the protein or synthesizing DNA.\n"
       },
       {
         "options": [
@@ -34959,7 +34959,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 9–10, 13."
+        "text": "\nReference · Hazzard 8e, pp. 9–11, Figure 1-5; pp. 13–14, Figure 1-7. Harrison 22e, pp. 3870–3871."
       }
     ]
   },
@@ -34979,7 +34979,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Dietary restriction (DR) extends rodent lifespan, and several metabolic changes accompany it. How DR promotes longevity mechanistically remains uncertain.\n\n**DR increases the efficiency of the mitochondrial electron transport chain in rodents, but no proposed mechanism of its effect on lifespan has been proven.**\n\n**A. More efficient electron transport.** This is a described effect of DR in rodents.\n**B. Uniformly slower respiration.** In some tissues, mitochondrial respiration actually increases with DR.\n**C. More oxidative damage in the liver.** DR reduces damage attributable to reactive oxygen species in tissues such as the liver.\n**D. Less fat through a lower global metabolic rate.** DR rodents have far lower adiposity, but this is not due simply to a global reduction in metabolic rate.\n\nReference · Hazzard 8e, p. 6.",
+    "explanation": "How dietary restriction (DR) lengthens rodent life is still uncertain. DR rodents are far leaner than controls, but not simply because their overall metabolic rate falls: mitochondrial respiration actually increases in some tissues. **DR increases the efficiency of the mitochondrial electron transport chain and lowers damage from reactive oxygen species (ROS) in tissues such as the liver, yet no mechanism of its lifespan effect has been proven.** Candidate mechanisms, including nutrient-responsive signaling, stress resistance, less inflammation, stem-cell self-renewal, the ratio of visceral to subcutaneous fat and protein metabolism, are each plausible and none proven, and the benefit of severe DR does not depend solely on avoiding obesity.\n\nThe stem asks for an effect of DR that has been observed in rodents but not shown to cause the longer life. More efficient electron transport is such an observed effect; the other options reverse an observed change or tie leanness to a mechanism that has been ruled out.\n\n**A. More efficient electron transport.** Right: DR increases the efficiency of the electron transport chain in rodents, but this, like every candidate mechanism, has not been shown to explain the lifespan gain.\n**B. Uniformly slower respiration.** Reversed in part: in some tissues mitochondrial respiration increases with DR, so slower respiration throughout the body is not what DR does. It would fit a simple slower-metabolism model, which these data contradict.\n**C. More ROS damage in the liver.** Reversed: DR reduces damage attributable to ROS in tissues such as the liver; more oxidative damage would be expected with aging, not with restriction.\n**D. Leanness from a lower global metabolic rate.** The leanness is real, but it is not due simply to a global fall in metabolic rate, and the lifespan benefit does not depend solely on avoiding obesity.\n\nReference · Hazzard 8e, p. 6. Harrison 22e, p. 3873.",
     "ref": "Hazzard Ch 1 — BIOLOGY OF AGING AND LONGEVITY",
     "images": [],
     "topic": 0,
@@ -35000,34 +35000,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More efficient electron transport.** This is a described effect of DR in rodents."
+          "body": ". More efficient electron transport.** Right: DR increases the efficiency of the electron transport chain in rodents, but this, like every candidate mechanism, has not been shown to explain the lifespan gain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Uniformly slower respiration.** In some tissues, mitochondrial respiration actually increases with DR."
+          "body": ". Uniformly slower respiration.** Reversed in part: in some tissues mitochondrial respiration increases with DR, so slower respiration throughout the body is not what DR does. It would fit a simple slower-metabolism model, which these data contradict."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". More oxidative damage in the liver.** DR reduces damage attributable to reactive oxygen species in tissues such as the liver."
+          "body": ". More ROS damage in the liver.** Reversed: DR reduces damage attributable to ROS in tissues such as the liver; more oxidative damage would be expected with aging, not with restriction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less fat through a lower global metabolic rate.** DR rodents have far lower adiposity, but this is not due simply to a global reduction in metabolic rate."
+          "body": ". Leanness from a lower global metabolic rate.** The leanness is real, but it is not due simply to a global fall in metabolic rate, and the lifespan benefit does not depend solely on avoiding obesity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Dietary restriction (DR) extends rodent lifespan, and several metabolic changes accompany it. How DR promotes longevity mechanistically remains uncertain.\n\n**DR increases the efficiency of the mitochondrial electron transport chain in rodents, but no proposed mechanism of its effect on lifespan has been proven.**\n"
+        "text": "How dietary restriction (DR) lengthens rodent life is still uncertain. DR rodents are far leaner than controls, but not simply because their overall metabolic rate falls: mitochondrial respiration actually increases in some tissues. **DR increases the efficiency of the mitochondrial electron transport chain and lowers damage from reactive oxygen species (ROS) in tissues such as the liver, yet no mechanism of its lifespan effect has been proven.** Candidate mechanisms, including nutrient-responsive signaling, stress resistance, less inflammation, stem-cell self-renewal, the ratio of visceral to subcutaneous fat and protein metabolism, are each plausible and none proven, and the benefit of severe DR does not depend solely on avoiding obesity.\n\nThe stem asks for an effect of DR that has been observed in rodents but not shown to cause the longer life. More efficient electron transport is such an observed effect; the other options reverse an observed change or tie leanness to a mechanism that has been ruled out.\n"
       },
       {
         "options": [
@@ -35050,7 +35050,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 6."
+        "text": "\nReference · Hazzard 8e, p. 6. Harrison 22e, p. 3873."
       }
     ]
   },
@@ -35070,7 +35070,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Human fibroblasts in culture stop dividing after about 50 doublings and then survive indefinitely in a healthy but nondividing state. This growth arrest is cellular senescence.\n\n**Senescent cells persist without dividing and, in vitro, secrete enzymes and inflammatory cytokines that dividing fibroblasts do not produce.** These secretions may help cancer cells grow and could in principle contribute to aging of tissues and organs.\n\n**A. Persistent nondividing, cytokine-secreting cells.** This matches the senescent phenotype.\n**B. Faster division with fewer cytokines.** Senescence halts cell proliferation, and senescent cells secrete inflammatory cytokines.\n**C. Death after telomere shortening.** Critically short telomeres lead to senescence or to cell death, which are different outcomes.\n**D. Renewed division after telomerase activation.** Senescent cells remain nondividing; telomerase is turned on in about 90% of human malignant tumors.\n\nReference · Hazzard 8e, p. 13.",
+    "explanation": "Human fibroblasts in culture divide about 50 times and then stop, surviving indefinitely in a healthy but nondividing state; this growth arrest is cellular senescence, caused mainly by progressive loss of telomeric DNA in cells that lack telomerase. Critically short telomeres trigger a DNA damage response that leads either to senescence or to cell death. **Senescent cells stop dividing but persist, and in culture they secrete enzymes and inflammatory cytokines that dividing fibroblasts do not produce.** This secretory phenotype, which includes interleukin 6 and tumor necrosis factor α, may help cancer cells grow and feeds systemic inflammation; the senescence brake, p16/INK4a, protects against cancer at the cost of stem-cell renewal.\n\nThe stem asks which description fits senescence. Two features define it: the cell stays alive without dividing, and it secretes inflammatory factors.\n\n**A. Persistent nondividing cytokine-secreting cells.** Right: permanent growth arrest with survival, plus a secretory phenotype of enzymes and inflammatory cytokines.\n**B. Faster division with fewer cytokines.** Both halves are reversed: senescence halts proliferation, and senescent cells add inflammatory cytokines. Unchecked division is the course of cells that escape the senescence checkpoints, as in neoplasia.\n**C. Death and removal after telomere shortening.** Cell death is the other possible outcome of critically short telomeres, not senescence; a senescent cell persists, which is why such cells can accumulate with age and why drugs that eliminate them (senolytics) are being tested.\n**D. Renewed division after telomerase activation.** Senescent cells do not resume dividing. Telomerase that keeps telomeres long belongs to stem cells and to about 90% of human malignant tumors, which escape the replicative limit.\n\nReference · Hazzard 8e, pp. 13–14, Figure 1-7. Harrison 22e, pp. 529, 3870–3871.",
     "ref": "Hazzard Ch 1 — BIOLOGY OF AGING AND LONGEVITY",
     "images": [],
     "topic": 0,
@@ -35091,34 +35091,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Persistent nondividing, cytokine-secreting cells.** This matches the senescent phenotype."
+          "body": ". Persistent nondividing cytokine-secreting cells.** Right: permanent growth arrest with survival, plus a secretory phenotype of enzymes and inflammatory cytokines."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Faster division with fewer cytokines.** Senescence halts cell proliferation, and senescent cells secrete inflammatory cytokines."
+          "body": ". Faster division with fewer cytokines.** Both halves are reversed: senescence halts proliferation, and senescent cells add inflammatory cytokines. Unchecked division is the course of cells that escape the senescence checkpoints, as in neoplasia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Death after telomere shortening.** Critically short telomeres lead to senescence or to cell death, which are different outcomes."
+          "body": ". Death and removal after telomere shortening.** Cell death is the other possible outcome of critically short telomeres, not senescence; a senescent cell persists, which is why such cells can accumulate with age and why drugs that eliminate them (senolytics) are being tested."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Renewed division after telomerase activation.** Senescent cells remain nondividing; telomerase is turned on in about 90% of human malignant tumors."
+          "body": ". Renewed division after telomerase activation.** Senescent cells do not resume dividing. Telomerase that keeps telomeres long belongs to stem cells and to about 90% of human malignant tumors, which escape the replicative limit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Human fibroblasts in culture stop dividing after about 50 doublings and then survive indefinitely in a healthy but nondividing state. This growth arrest is cellular senescence.\n\n**Senescent cells persist without dividing and, in vitro, secrete enzymes and inflammatory cytokines that dividing fibroblasts do not produce.** These secretions may help cancer cells grow and could in principle contribute to aging of tissues and organs.\n"
+        "text": "Human fibroblasts in culture divide about 50 times and then stop, surviving indefinitely in a healthy but nondividing state; this growth arrest is cellular senescence, caused mainly by progressive loss of telomeric DNA in cells that lack telomerase. Critically short telomeres trigger a DNA damage response that leads either to senescence or to cell death. **Senescent cells stop dividing but persist, and in culture they secrete enzymes and inflammatory cytokines that dividing fibroblasts do not produce.** This secretory phenotype, which includes interleukin 6 and tumor necrosis factor α, may help cancer cells grow and feeds systemic inflammation; the senescence brake, p16/INK4a, protects against cancer at the cost of stem-cell renewal.\n\nThe stem asks which description fits senescence. Two features define it: the cell stays alive without dividing, and it secretes inflammatory factors.\n"
       },
       {
         "options": [
@@ -35141,7 +35141,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 13."
+        "text": "\nReference · Hazzard 8e, pp. 13–14, Figure 1-7. Harrison 22e, pp. 529, 3870–3871."
       }
     ]
   },
@@ -62762,7 +62762,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Dietary restriction (DR), reduced intake without malnutrition, extends lifespan in rodents (mice or rats fed 30% or 40% less food typically live up to 40% longer), and the effect is conserved across species; in rhesus monkeys it delays many indices of aging, but lifespan results have been inconsistent. **In humans, DR produces dramatic improvements in lipid profile, blood pressure and other cardiovascular parameters, but whether DR without malnutrition extends human longevity is unknown, though population studies hint that it may.** The first randomized trial in people of average weight, CALERIE, prescribed 25% restriction for 2 years in adults aged 21 to 50; participants achieved an 11.9% reduction, and cardiometabolic risk factors such as LDL cholesterol and blood pressure fell. Its outcomes were risk factors and biomarkers, not survival.\n\nThe patient asks whether DR has been shown to prolong human life. The human evidence has two parts: cardiovascular risk measures improve, while longer life remains unproven. The option that keeps both parts matches.\n\n**A. Longer life without lipid or blood pressure gains.** Both halves are reversed: better lipids and blood pressure are the documented human effect, while longer life is the part still unknown.\n**B. Better cardiovascular measures, longevity unproven.** This keeps both halves of the human evidence: dramatic improvements in lipids, blood pressure and other cardiovascular parameters, with the effect on human longevity still unknown.\n**C. Shorter life despite better lipids and blood pressure.** No human data show a shorter life, and population studies hint at the opposite. Prolonged restriction may impair wound healing and the ability to fight infection and lead to amenorrhea and osteoporosis, which makes this tempting, but harms are not a measured shortening of life.\n**D. Longer life by a known human mechanism.** Neither part holds: longer human life is unproven, and how DR promotes longevity remains uncertain even in animals and is still under active investigation.\n\nTrap: 'unknown' means neither longer nor shorter; the human data are risk-factor data, and the lifespan question is still open.\n\nReference · Hazzard 8e, pp. 5–6. Harrison 22e, pp. 3873–3874. CALERIE (Lancet Diabetes Endocrinol 2019;7:673–683).",
+    "explanation": "Dietary restriction (DR), eating less without malnutrition, extends lifespan in many species: mice or rats fed about 30% or 40% less food than they would ordinarily eat typically live up to 40% longer, while in rhesus monkeys DR delays many indices of aging but lifespan results have been inconsistent. **In humans, DR produces dramatic improvements in lipid profile, blood pressure and other cardiovascular measures, but whether DR without malnutrition extends human longevity is unknown.** Population studies hint that it may, but an association is not proof. The first randomized trial in non-obese adults, CALERIE (ages 21 to 50, 25% restriction prescribed for 2 years, about 11.9% achieved), lowered cardiometabolic risk factors such as LDL cholesterol and blood pressure; it measured risk factors and biomarkers, not survival.\n\nThe patient asks what has been shown in people. Two separate findings answer her: cardiovascular risk measures improve, which has been shown, and longer life, which has not been demonstrated either way. Only the option that keeps both halves, in that direction, fits.\n\n**A. Longer life without lipid or blood pressure gains.** Both halves are reversed: better lipids and blood pressure are the documented human effect, and longer life is the part not yet shown. This pattern would fit only if a survival study had shown benefit with no change in risk factors, and none has.\n**B. Better cardiovascular measures, longevity not demonstrated.** This is the human evidence: dramatic improvements in lipids, blood pressure and other cardiovascular parameters, while any effect on lifespan remains unknown because no trial has followed survival.\n**C. Shorter life despite better lipids and blood pressure.** \"Unknown\" does not mean \"shorter\": no effect on human lifespan has been measured either way, and population studies point, if anything, toward longer life. Prolonged restriction may impair wound healing, weaken resistance to infection and cause amenorrhea and osteoporosis, but these are harms, not a demonstrated shortening of life; this option would be right only if a study had shown excess deaths with restriction.\n**D. Longer life by an established human mechanism.** Neither half holds: longer human life is unproven, and even in rodents the mechanism is uncertain, with candidates such as nutrient-responsive signaling, stress resistance, less inflammation and altered fat distribution each plausible but none proven.\n\nTrap: \"unknown\" is a statement about missing survival data, not a hint of harm; the human trials measured risk factors, and survival has never been tested.\n\nReference · Hazzard 8e, pp. 5–6. Harrison 22e, pp. 3873–3874. CALERIE (Lancet Diabetes Endocrinol 2019;7:673–683).",
     "ref": "Hazzard Ch 1 — BIOLOGY OF AGING AND LONGEVITY",
     "images": [],
     "topic": 0,
@@ -62783,34 +62783,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Longer life without lipid or blood pressure gains.** Both halves are reversed: better lipids and blood pressure are the documented human effect, while longer life is the part still unknown."
+          "body": ". Longer life without lipid or blood pressure gains.** Both halves are reversed: better lipids and blood pressure are the documented human effect, and longer life is the part not yet shown. This pattern would fit only if a survival study had shown benefit with no change in risk factors, and none has."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Better cardiovascular measures, longevity unproven.** This keeps both halves of the human evidence: dramatic improvements in lipids, blood pressure and other cardiovascular parameters, with the effect on human longevity still unknown."
+          "body": ". Better cardiovascular measures, longevity not demonstrated.** This is the human evidence: dramatic improvements in lipids, blood pressure and other cardiovascular parameters, while any effect on lifespan remains unknown because no trial has followed survival."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Shorter life despite better lipids and blood pressure.** No human data show a shorter life, and population studies hint at the opposite. Prolonged restriction may impair wound healing and the ability to fight infection and lead to amenorrhea and osteoporosis, which makes this tempting, but harms are not a measured shortening of life."
+          "body": ". Shorter life despite better lipids and blood pressure.** \"Unknown\" does not mean \"shorter\": no effect on human lifespan has been measured either way, and population studies point, if anything, toward longer life. Prolonged restriction may impair wound healing, weaken resistance to infection and cause amenorrhea and osteoporosis, but these are harms, not a demonstrated shortening of life; this option would be right only if a study had shown excess deaths with restriction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Longer life by a known human mechanism.** Neither part holds: longer human life is unproven, and how DR promotes longevity remains uncertain even in animals and is still under active investigation."
+          "body": ". Longer life by an established human mechanism.** Neither half holds: longer human life is unproven, and even in rodents the mechanism is uncertain, with candidates such as nutrient-responsive signaling, stress resistance, less inflammation and altered fat distribution each plausible but none proven."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Dietary restriction (DR), reduced intake without malnutrition, extends lifespan in rodents (mice or rats fed 30% or 40% less food typically live up to 40% longer), and the effect is conserved across species; in rhesus monkeys it delays many indices of aging, but lifespan results have been inconsistent. **In humans, DR produces dramatic improvements in lipid profile, blood pressure and other cardiovascular parameters, but whether DR without malnutrition extends human longevity is unknown, though population studies hint that it may.** The first randomized trial in people of average weight, CALERIE, prescribed 25% restriction for 2 years in adults aged 21 to 50; participants achieved an 11.9% reduction, and cardiometabolic risk factors such as LDL cholesterol and blood pressure fell. Its outcomes were risk factors and biomarkers, not survival.\n\nThe patient asks whether DR has been shown to prolong human life. The human evidence has two parts: cardiovascular risk measures improve, while longer life remains unproven. The option that keeps both parts matches.\n"
+        "text": "Dietary restriction (DR), eating less without malnutrition, extends lifespan in many species: mice or rats fed about 30% or 40% less food than they would ordinarily eat typically live up to 40% longer, while in rhesus monkeys DR delays many indices of aging but lifespan results have been inconsistent. **In humans, DR produces dramatic improvements in lipid profile, blood pressure and other cardiovascular measures, but whether DR without malnutrition extends human longevity is unknown.** Population studies hint that it may, but an association is not proof. The first randomized trial in non-obese adults, CALERIE (ages 21 to 50, 25% restriction prescribed for 2 years, about 11.9% achieved), lowered cardiometabolic risk factors such as LDL cholesterol and blood pressure; it measured risk factors and biomarkers, not survival.\n\nThe patient asks what has been shown in people. Two separate findings answer her: cardiovascular risk measures improve, which has been shown, and longer life, which has not been demonstrated either way. Only the option that keeps both halves, in that direction, fits.\n"
       },
       {
         "options": [
@@ -62833,7 +62833,7 @@
         ]
       },
       {
-        "text": "\nTrap: 'unknown' means neither longer nor shorter; the human data are risk-factor data, and the lifespan question is still open.\n\nReference · Hazzard 8e, pp. 5–6. Harrison 22e, pp. 3873–3874. CALERIE (Lancet Diabetes Endocrinol 2019;7:673–683)."
+        "text": "\nTrap: \"unknown\" is a statement about missing survival data, not a hint of harm; the human trials measured risk factors, and survival has never been tested.\n\nReference · Hazzard 8e, pp. 5–6. Harrison 22e, pp. 3873–3874. CALERIE (Lancet Diabetes Endocrinol 2019;7:673–683)."
       }
     ]
   },
@@ -62853,7 +62853,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Age-associated impairments typically appear together across diverse tissues rather than as isolated, unrelated events. **Aging is viewed as a unitary, coordinated process across multiple organ systems**, supported by animal studies in which caloric restriction or single-gene endocrine mutations delay diverse pathologies in parallel.\n\n**A. Aging is understood as a disease that affects several organ systems.** Aging is not a disease; it produces many physiologic changes outside disease categories (such as declining aerobic capacity), and many diseases also affect young people.\n**B. Aging is understood as development directly shaped by natural selection.** Development is molded directly by Darwinian natural selection, whereas aging reflects the declining force of selection at ages rarely reached in a species' natural environment.\n**C. Aging is understood as coordinated change across multiple organ systems.** Synchronized decline in the lens, inner ear, joints, heart, and brain points to shared underlying mechanisms that pace age-associated changes across tissues.\n**D. Aging is understood as increased lifespan following a beneficial intervention.** Altered life expectancy from a diet, gene, or medical intervention does not by itself demonstrate an effect on the underlying rate of aging.\n\nReference · Hazzard 8e, pp. 3–5, What Is Aging? and Aging as a Coordinated, Malleable Process.",
+    "explanation": "Aging is the process that turns mostly healthy young adults into older adults with progressively increasing risks of illness and death. Its deficits come together: arthritis, hearing loss, incipient cataract, loss of muscle and aerobic capacity, trouble learning and remembering, and vulnerability to infection are common in old people, horses, dogs and mice and rare in young adults. **Aging behaves as a unitary, coordinated process that synchronizes age changes across many organ systems.** Two lines of evidence support this: caloric restriction, and single-gene endocrine mutations such as those of Ames and Snell dwarf mice, delay kidney disease, arthritis, cancer, cataracts, immune senescence and cognitive decline in parallel.\n\nThe family asks why several unrelated-looking problems arrived together. The framework that explains parallel deficits in lens, inner ear, heart and joints is a shared aging process that sets the pace for all of them.\n\n**A. A disease of several organ systems.** Aging is not a disease: it produces many changes that are not classified as diseases, such as declining aerobic capacity, and many diseases also affect young people. It raises the risk of the conditions listed rather than being one of them.\n**B. Development shaped by natural selection.** This describes development, which natural selection molds directly; aging reflects the failure of selection to preserve function at ages seldom reached, so it is not a selected program.\n**C. Coordinated change across organ systems.** Right: synchronized decline across tissues points to shared mechanisms that set the pace of damage in parallel, which is why single interventions in animals postpone many age-related diseases together.\n**D. Longer life after a beneficial intervention.** A change in life expectancy, up or down, from a diet, gene or medical measure does not by itself show an effect on aging, and it does not explain why the deficits appear together.\n\nReference · Hazzard 8e, pp. 3–5. Harrison 22e, p. 3869.",
     "ref": "Hazzard 8e, pp. 3–5.",
     "images": [],
     "topic": 0,
@@ -62876,34 +62876,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aging is understood as a disease that affects several organ systems.** Aging is not a disease; it produces many physiologic changes outside disease categories (such as declining aerobic capacity), and many diseases also affect young people."
+          "body": ". A disease of several organ systems.** Aging is not a disease: it produces many changes that are not classified as diseases, such as declining aerobic capacity, and many diseases also affect young people. It raises the risk of the conditions listed rather than being one of them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Aging is understood as development directly shaped by natural selection.** Development is molded directly by Darwinian natural selection, whereas aging reflects the declining force of selection at ages rarely reached in a species' natural environment."
+          "body": ". Development shaped by natural selection.** This describes development, which natural selection molds directly; aging reflects the failure of selection to preserve function at ages seldom reached, so it is not a selected program."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aging is understood as coordinated change across multiple organ systems.** Synchronized decline in the lens, inner ear, joints, heart, and brain points to shared underlying mechanisms that pace age-associated changes across tissues."
+          "body": ". Coordinated change across organ systems.** Right: synchronized decline across tissues points to shared mechanisms that set the pace of damage in parallel, which is why single interventions in animals postpone many age-related diseases together."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Aging is understood as increased lifespan following a beneficial intervention.** Altered life expectancy from a diet, gene, or medical intervention does not by itself demonstrate an effect on the underlying rate of aging."
+          "body": ". Longer life after a beneficial intervention.** A change in life expectancy, up or down, from a diet, gene or medical measure does not by itself show an effect on aging, and it does not explain why the deficits appear together."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Age-associated impairments typically appear together across diverse tissues rather than as isolated, unrelated events. **Aging is viewed as a unitary, coordinated process across multiple organ systems**, supported by animal studies in which caloric restriction or single-gene endocrine mutations delay diverse pathologies in parallel.\n"
+        "text": "Aging is the process that turns mostly healthy young adults into older adults with progressively increasing risks of illness and death. Its deficits come together: arthritis, hearing loss, incipient cataract, loss of muscle and aerobic capacity, trouble learning and remembering, and vulnerability to infection are common in old people, horses, dogs and mice and rare in young adults. **Aging behaves as a unitary, coordinated process that synchronizes age changes across many organ systems.** Two lines of evidence support this: caloric restriction, and single-gene endocrine mutations such as those of Ames and Snell dwarf mice, delay kidney disease, arthritis, cancer, cataracts, immune senescence and cognitive decline in parallel.\n\nThe family asks why several unrelated-looking problems arrived together. The framework that explains parallel deficits in lens, inner ear, heart and joints is a shared aging process that sets the pace for all of them.\n"
       },
       {
         "options": [
@@ -62926,7 +62926,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 3–5, What Is Aging? and Aging as a Coordinated, Malleable Process."
+        "text": "\nReference · Hazzard 8e, pp. 3–5. Harrison 22e, p. 3869."
       }
     ],
     "content_changed": true
@@ -62947,7 +62947,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Hazzard defines aging as the process that turns healthy young adults into older adults with rising risks of illness and death. In this view, aging is not a disease.\n\n**Aging is distinct from disease but increases susceptibility to diseases such as Alzheimer disease.** Aging also produces many changes not classified as diseases, and many diseases also affect young people.\n\n**A. A neurologic disease with Alzheimer stages.** Aging is not a disease, and it affects many organs, such as the lens, joints and muscles.\n**B. Early Alzheimer disease.** Aging is not a disease, so it is not an early form of Alzheimer disease; Alzheimer disease is one of the maladies whose onset our genes postpone for about 50 to 60 years.\n**C. Distinct but raises susceptibility.** Biological aging predisposes older individuals to disease.\n**D. Protection against disease.** Aging increases, rather than reduces, the risk of illness.\n\nReference · Hazzard 8e, pp. 3–4.",
+    "explanation": "Aging is the process that converts young adults, most of them healthy, into older adults whose declining physiologic fitness brings progressively increasing risks of illness and death. In this view aging is not a disease: diseases are among its most salient consequences, but aging also produces changes not classified as diseases, such as loss of muscle mass and strength and declining aerobic capacity, and many diseases also affect young people. **Biological aging is distinct from disease but predisposes older people to disease and to increased mortality, Alzheimer disease among them.** Natural selection has filled our genome with alleles that postpone Alzheimer disease, cancer, coronary disease and cataracts for about 50 to 60 years, which is why these conditions gather late in life.\n\nThe wife asks whether aging and Alzheimer disease are the same process. Aging is the shared background that raises everyone's risk; Alzheimer disease is a specific disease that develops on that background in her husband and not, so far, in her.\n\n**A. A neurologic disease with Alzheimer stages.** Aging is not a disease and is not confined to the brain; it changes lens, joints, muscle and immune function. Alzheimer disease is a separate disease whose risk rises with age.\n**B. An early form of Alzheimer disease.** Aging is not a disease, so it is not an early stage of one; Alzheimer disease is one of the specific maladies whose onset our genes postpone for about 50 to 60 years, and aging also produces many changes that are not disease.\n**C. Distinct from disease but raises susceptibility.** Right: aging predisposes older individuals to disease and to increased mortality risk without itself being a disease.\n**D. Protection against degenerative disease.** Reversed: aging increases the risk of illness and death. What protects for a time are alleles that postpone such diseases, and their effect fades at ages our ancestors seldom reached.\n\nReference · Hazzard 8e, pp. 3–4. Harrison 22e, p. 3869.",
     "ref": "Hazzard Ch 1 — BIOLOGY OF AGING AND LONGEVITY",
     "images": [],
     "topic": 0,
@@ -62968,34 +62968,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A neurologic disease with Alzheimer stages.** Aging is not a disease, and it affects many organs, such as the lens, joints and muscles."
+          "body": ". A neurologic disease with Alzheimer stages.** Aging is not a disease and is not confined to the brain; it changes lens, joints, muscle and immune function. Alzheimer disease is a separate disease whose risk rises with age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Early Alzheimer disease.** Aging is not a disease, so it is not an early form of Alzheimer disease; Alzheimer disease is one of the maladies whose onset our genes postpone for about 50 to 60 years."
+          "body": ". An early form of Alzheimer disease.** Aging is not a disease, so it is not an early stage of one; Alzheimer disease is one of the specific maladies whose onset our genes postpone for about 50 to 60 years, and aging also produces many changes that are not disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Distinct but raises susceptibility.** Biological aging predisposes older individuals to disease."
+          "body": ". Distinct from disease but raises susceptibility.** Right: aging predisposes older individuals to disease and to increased mortality risk without itself being a disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Protection against disease.** Aging increases, rather than reduces, the risk of illness."
+          "body": ". Protection against degenerative disease.** Reversed: aging increases the risk of illness and death. What protects for a time are alleles that postpone such diseases, and their effect fades at ages our ancestors seldom reached."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Hazzard defines aging as the process that turns healthy young adults into older adults with rising risks of illness and death. In this view, aging is not a disease.\n\n**Aging is distinct from disease but increases susceptibility to diseases such as Alzheimer disease.** Aging also produces many changes not classified as diseases, and many diseases also affect young people.\n"
+        "text": "Aging is the process that converts young adults, most of them healthy, into older adults whose declining physiologic fitness brings progressively increasing risks of illness and death. In this view aging is not a disease: diseases are among its most salient consequences, but aging also produces changes not classified as diseases, such as loss of muscle mass and strength and declining aerobic capacity, and many diseases also affect young people. **Biological aging is distinct from disease but predisposes older people to disease and to increased mortality, Alzheimer disease among them.** Natural selection has filled our genome with alleles that postpone Alzheimer disease, cancer, coronary disease and cataracts for about 50 to 60 years, which is why these conditions gather late in life.\n\nThe wife asks whether aging and Alzheimer disease are the same process. Aging is the shared background that raises everyone's risk; Alzheimer disease is a specific disease that develops on that background in her husband and not, so far, in her.\n"
       },
       {
         "options": [
@@ -63018,7 +63018,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 3–4."
+        "text": "\nReference · Hazzard 8e, pp. 3–4. Harrison 22e, p. 3869."
       }
     ]
   },
@@ -63038,7 +63038,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Natural selection acts on traits that affect survival and reproduction at the ages animals actually reach. Its force diminishes dramatically at ages beyond those typically reached by members of a species.\n\n**Aging persists because selection weakens at rarely reached ages and so fails to preserve function there.** Wild mice typically live only about 6 months, so there is little pressure against genotypes that cause cataracts at 2 years.\n\n**A. Weaker selection at rarely reached ages.** In our ancestors survival to 55 was uncommon, so our genes postpone many late-life maladies for only about 50 to 60 years.\n**B. Selection favors deterioration.** The changes of aging reflect a failure of selection to preserve function, not a benefit of deterioration.\n**C. Selection strengthens with age.** The force of selection diminishes at ages seldom reached.\n**D. A program like development.** Development is molded directly by selection, whereas the synchrony of aging does not reflect programmed changes of the sort common in development.\n\nReference · Hazzard 8e, pp. 4–5.",
+    "explanation": "Natural selection acts on traits at the ages animals actually reach, and its force diminishes dramatically beyond the ages typical for a species. Wild mice usually live about 6 months before predation, cold, starvation or other hazards kill them, so there is strong pressure against mutations that cause cataracts in the first months of life and little or none against genotypes that cause cataracts at 2 years; wolves, which live longer, keep clear lenses for a decade or more. **Aging persists because selection weakens at ages seldom reached and so fails to preserve function there.** In our ancestors survival to 15 was common and to 55 uncommon, so our genes postpone cancer, osteoarthritis, coronary disease, Alzheimer disease and cataracts for about 50 to 60 years.\n\nThe professor asks why selection has not removed aging. Late-life decline lies largely outside the reach of selection; selection does not favor it.\n\n**A. Weaker selection at rarely reached ages.** Right: little selective pressure acts at ages few individuals reach in the wild, so the maintenance of function is not preserved there.\n**B. Selection favoring late-life decline.** Aging is the failure of selection to preserve function, not a benefit that selection promotes; there is minimal selection pressure to maintain health beyond the early reproductive years.\n**C. Selection strengthening with age.** Reversed: the force of natural selection diminishes with age, which is why late-acting harmful genotypes are not weeded out.\n**D. A developmental program for late life.** Development is molded directly by selection, and harmful developmental mutations are rapidly removed; the synchrony of aging does not come from a clock producing programmed changes of the kind seen in development.\n\nReference · Hazzard 8e, pp. 4–5. Harrison 22e, p. 3869.",
     "ref": "Hazzard Ch 1 — BIOLOGY OF AGING AND LONGEVITY",
     "images": [],
     "topic": 0,
@@ -63059,34 +63059,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Weaker selection at rarely reached ages.** In our ancestors survival to 55 was uncommon, so our genes postpone many late-life maladies for only about 50 to 60 years."
+          "body": ". Weaker selection at rarely reached ages.** Right: little selective pressure acts at ages few individuals reach in the wild, so the maintenance of function is not preserved there."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Selection favors deterioration.** The changes of aging reflect a failure of selection to preserve function, not a benefit of deterioration."
+          "body": ". Selection favoring late-life decline.** Aging is the failure of selection to preserve function, not a benefit that selection promotes; there is minimal selection pressure to maintain health beyond the early reproductive years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Selection strengthens with age.** The force of selection diminishes at ages seldom reached."
+          "body": ". Selection strengthening with age.** Reversed: the force of natural selection diminishes with age, which is why late-acting harmful genotypes are not weeded out."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A program like development.** Development is molded directly by selection, whereas the synchrony of aging does not reflect programmed changes of the sort common in development."
+          "body": ". A developmental program for late life.** Development is molded directly by selection, and harmful developmental mutations are rapidly removed; the synchrony of aging does not come from a clock producing programmed changes of the kind seen in development."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Natural selection acts on traits that affect survival and reproduction at the ages animals actually reach. Its force diminishes dramatically at ages beyond those typically reached by members of a species.\n\n**Aging persists because selection weakens at rarely reached ages and so fails to preserve function there.** Wild mice typically live only about 6 months, so there is little pressure against genotypes that cause cataracts at 2 years.\n"
+        "text": "Natural selection acts on traits at the ages animals actually reach, and its force diminishes dramatically beyond the ages typical for a species. Wild mice usually live about 6 months before predation, cold, starvation or other hazards kill them, so there is strong pressure against mutations that cause cataracts in the first months of life and little or none against genotypes that cause cataracts at 2 years; wolves, which live longer, keep clear lenses for a decade or more. **Aging persists because selection weakens at ages seldom reached and so fails to preserve function there.** In our ancestors survival to 15 was common and to 55 uncommon, so our genes postpone cancer, osteoarthritis, coronary disease, Alzheimer disease and cataracts for about 50 to 60 years.\n\nThe professor asks why selection has not removed aging. Late-life decline lies largely outside the reach of selection; selection does not favor it.\n"
       },
       {
         "options": [
@@ -63109,7 +63109,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 4–5."
+        "text": "\nReference · Hazzard 8e, pp. 4–5. Harrison 22e, p. 3869."
       }
     ]
   },
@@ -63129,7 +63129,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Preclinical longevity findings and plausible biochemical pathways motivate translational research but do not establish clinical benefit in people. **Substantiating an antiaging claim requires human clinical studies demonstrating both efficacy against aging-related outcomes and safety**, and no currently marketed nutritional supplement has met this standard.\n\n**A. An animal study showing lifespan extension with the substance.** Lifespan extension in mice is proof of principle in an animal model and cannot establish efficacy or safety for reversing human aging.\n**B. Classification as a supplement exempt from drug regulatory requirements.** Labeling compounds as nutritional supplements exempts them from prescription and nonprescription drug regulations without providing clinical evidence of benefit or safety.\n**C. A human clinical study demonstrating efficacy against aging and safety.** Evaluating whether an agent safely retards or reverses human aging requires controlled human clinical trials measuring relevant aging endpoints and harms.\n**D. A human clinical study showing an improved response to vaccination.** Improved influenza vaccination response (as seen with an mTOR inhibitor in older adults) tests one immune endpoint rather than proving broad reversal of aging.\n\nReference · Hazzard 8e, p. 21, Aging Research and Preventive Medicine.",
+    "explanation": "Drugs and diets that extend mouse lifespan, such as rapamycin, acarbose, 17-α-estradiol and methionine restriction, prove in principle that mammalian aging can be slowed; they do not show that a product slows human aging. Compounds sold as \"nutritional supplements\" escape the laws that govern prescription and nonprescription drugs, and so far there is no evidence that any of them, including melatonin, dehydroepiandrosterone (DHEA) and resveratrol, can retard, delay or reverse aging in humans. **An antiaging claim for people needs human clinical evidence that the product slows aging and is safe; animal data and a plausible pathway only justify testing.** Because a lifespan trial begun in middle age would take decades, the realistic route is a 5- to 10-year trial in older people against discrete age-related diseases or markers of the rate of aging, as in the planned trial of metformin against several age-related diseases.\n\nThe man brings a mouse lifespan study and a pathway. Both are preclinical; what is missing is a human study showing that the product slows aging and does not harm.\n\n**A. A mouse lifespan study.** Proof of principle in an animal model, not evidence for people: mouse results often differ by sex and strain, and many come from a single laboratory and strain without replication.\n**B. Supplement status exempt from drug rules.** Labelling a product a nutritional supplement exempts it from drug regulation; it supplies no evidence of benefit or safety, and no marketed supplement has shown an effect on human aging.\n**C. A human trial of efficacy against aging and safety.** Right: only human clinical data showing that the product delays aging-related outcomes, with acceptable harms, could substantiate a claim to reverse human aging.\n**D. A human trial of vaccine response.** A single immune endpoint: an mTOR inhibitor improved the influenza vaccine response of older adults by about 20%, a significant step, but one marker in one trial establishes neither reversal of aging nor long-term safety. It would answer a claim about immune response alone.\n\nTrap: a human study sounds sufficient; what matters is whether it measured aging-related outcomes and safety, not one biomarker.\n\nReference · Hazzard 8e, pp. 14, 17, 21. Mannick et al., Sci Transl Med 2014;6:268ra179.",
     "ref": "Hazzard 8e, p. 21.",
     "images": [],
     "topic": 0,
@@ -63151,34 +63151,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An animal study showing lifespan extension with the substance.** Lifespan extension in mice is proof of principle in an animal model and cannot establish efficacy or safety for reversing human aging."
+          "body": ". A mouse lifespan study.** Proof of principle in an animal model, not evidence for people: mouse results often differ by sex and strain, and many come from a single laboratory and strain without replication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Classification as a supplement exempt from drug regulatory requirements.** Labeling compounds as nutritional supplements exempts them from prescription and nonprescription drug regulations without providing clinical evidence of benefit or safety."
+          "body": ". Supplement status exempt from drug rules.** Labelling a product a nutritional supplement exempts it from drug regulation; it supplies no evidence of benefit or safety, and no marketed supplement has shown an effect on human aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A human clinical study demonstrating efficacy against aging and safety.** Evaluating whether an agent safely retards or reverses human aging requires controlled human clinical trials measuring relevant aging endpoints and harms."
+          "body": ". A human trial of efficacy against aging and safety.** Right: only human clinical data showing that the product delays aging-related outcomes, with acceptable harms, could substantiate a claim to reverse human aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A human clinical study showing an improved response to vaccination.** Improved influenza vaccination response (as seen with an mTOR inhibitor in older adults) tests one immune endpoint rather than proving broad reversal of aging."
+          "body": ". A human trial of vaccine response.** A single immune endpoint: an mTOR inhibitor improved the influenza vaccine response of older adults by about 20%, a significant step, but one marker in one trial establishes neither reversal of aging nor long-term safety. It would answer a claim about immune response alone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Preclinical longevity findings and plausible biochemical pathways motivate translational research but do not establish clinical benefit in people. **Substantiating an antiaging claim requires human clinical studies demonstrating both efficacy against aging-related outcomes and safety**, and no currently marketed nutritional supplement has met this standard.\n"
+        "text": "Drugs and diets that extend mouse lifespan, such as rapamycin, acarbose, 17-α-estradiol and methionine restriction, prove in principle that mammalian aging can be slowed; they do not show that a product slows human aging. Compounds sold as \"nutritional supplements\" escape the laws that govern prescription and nonprescription drugs, and so far there is no evidence that any of them, including melatonin, dehydroepiandrosterone (DHEA) and resveratrol, can retard, delay or reverse aging in humans. **An antiaging claim for people needs human clinical evidence that the product slows aging and is safe; animal data and a plausible pathway only justify testing.** Because a lifespan trial begun in middle age would take decades, the realistic route is a 5- to 10-year trial in older people against discrete age-related diseases or markers of the rate of aging, as in the planned trial of metformin against several age-related diseases.\n\nThe man brings a mouse lifespan study and a pathway. Both are preclinical; what is missing is a human study showing that the product slows aging and does not harm.\n"
       },
       {
         "options": [
@@ -63201,7 +63201,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 21, Aging Research and Preventive Medicine."
+        "text": "\nTrap: a human study sounds sufficient; what matters is whether it measured aging-related outcomes and safety, not one biomarker.\n\nReference · Hazzard 8e, pp. 14, 17, 21. Mannick et al., Sci Transl Med 2014;6:268ra179."
       }
     ],
     "content_changed": true
@@ -63222,7 +63222,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Hazzard defines aging as the process that turns healthy young adults into less healthy older adults with rising risks of illness and death. Aging is not itself a disease.\n\n**Aging promotes disease and also produces many changes that are not classified as diseases.**\n\n**A. Promotes disease and other changes.** Examples of age changes include loss of muscle mass and strength and a decline in capacity for aerobic exercise.\n**B. A disease defined by diagnoses.** Aging is not a disease, and many diseases also affect young people.\n**C. Longer life means slower aging.** Lifespan is influenced by many factors besides aging, so a change in life expectancy does not imply an effect on aging.\n**D. Independent of diet and genes.** Aging can be delayed in mammals by manipulating nutritional signals and genetic circuits.\n\nReference · Hazzard 8e, pp. 3–4.",
+    "explanation": "Aging converts mostly healthy young adults into older adults with progressively increasing risks of illness and death, and it is not itself a disease. **Aging promotes disease and also produces many changes that are not classified as diseases, such as loss of muscle mass and strength and a declining capacity for aerobic exercise.** Many diseases also strike the young, and lifespan depends on many factors besides aging. The rate of aging is malleable: in mammals it can be slowed by simple manipulations of nutritional signals and genetic circuits.\n\nTwo sisters of similar age carry different burdens of disease because aging raises the risk of disease without dictating which diseases appear. The relationship the stem asks about is predisposition plus non-disease change.\n\n**A. Promotes disease and causes non-disease change.** Right: aging raises susceptibility to many diseases and also causes changes, such as loss of muscle strength and aerobic capacity, that are not diseases.\n**B. A disease defined by diagnoses.** Aging is not a disease and is not measured by a count of diagnoses; many diseases affect young people, and many age changes are not diseases.\n**C. Longer life proves slower aging.** A change in life expectancy, up or down, from a gene, diet or public-health measure does not show that aging itself changed; preventing one fatal disease lengthens life without slowing aging.\n**D. Aging rate independent of diet and genes.** Reversed: the major discovery of biogerontology is that aging can be delayed in mammals by manipulating nutritional signals and genetic circuits, as with dietary restriction or dwarf mutations in mice.\n\nReference · Hazzard 8e, pp. 3–5. Harrison 22e, p. 3869.",
     "ref": "Hazzard Ch 1 — BIOLOGY OF AGING AND LONGEVITY",
     "images": [],
     "topic": 0,
@@ -63243,34 +63243,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Promotes disease and other changes.** Examples of age changes include loss of muscle mass and strength and a decline in capacity for aerobic exercise."
+          "body": ". Promotes disease and causes non-disease change.** Right: aging raises susceptibility to many diseases and also causes changes, such as loss of muscle strength and aerobic capacity, that are not diseases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A disease defined by diagnoses.** Aging is not a disease, and many diseases also affect young people."
+          "body": ". A disease defined by diagnoses.** Aging is not a disease and is not measured by a count of diagnoses; many diseases affect young people, and many age changes are not diseases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Longer life means slower aging.** Lifespan is influenced by many factors besides aging, so a change in life expectancy does not imply an effect on aging."
+          "body": ". Longer life proves slower aging.** A change in life expectancy, up or down, from a gene, diet or public-health measure does not show that aging itself changed; preventing one fatal disease lengthens life without slowing aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Independent of diet and genes.** Aging can be delayed in mammals by manipulating nutritional signals and genetic circuits."
+          "body": ". Aging rate independent of diet and genes.** Reversed: the major discovery of biogerontology is that aging can be delayed in mammals by manipulating nutritional signals and genetic circuits, as with dietary restriction or dwarf mutations in mice."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Hazzard defines aging as the process that turns healthy young adults into less healthy older adults with rising risks of illness and death. Aging is not itself a disease.\n\n**Aging promotes disease and also produces many changes that are not classified as diseases.**\n"
+        "text": "Aging converts mostly healthy young adults into older adults with progressively increasing risks of illness and death, and it is not itself a disease. **Aging promotes disease and also produces many changes that are not classified as diseases, such as loss of muscle mass and strength and a declining capacity for aerobic exercise.** Many diseases also strike the young, and lifespan depends on many factors besides aging. The rate of aging is malleable: in mammals it can be slowed by simple manipulations of nutritional signals and genetic circuits.\n\nTwo sisters of similar age carry different burdens of disease because aging raises the risk of disease without dictating which diseases appear. The relationship the stem asks about is predisposition plus non-disease change.\n"
       },
       {
         "options": [
@@ -63293,7 +63293,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 3–4."
+        "text": "\nReference · Hazzard 8e, pp. 3–5. Harrison 22e, p. 3869."
       }
     ]
   },
@@ -63313,7 +63313,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Caloric restriction (CR) lets rodents live about 40% longer, and it delays nearly all consequences of aging. These include changes in continuously dividing gut epithelial cells and in most neurons, which never divide.\n\n**Because CR delays so many different age-related changes in parallel, these changes appear coordinately timed by a shared mechanism.** This supports viewing aging as a unitary process.\n\n**A. Centered on cell division.** CR also delays aging in nondividing cells and in acellular tissues such as lens and collagen.\n**B. Aging as a multisystem disease.** Aging is not a disease; it produces many changes not classified as diseases.\n**C. Shared coordinating process.** This is the inference drawn from CR experiments.\n**D. Continuation of development.** The synchrony does not reflect a clock producing programmed changes of the sort common in development.\n\nReference · Hazzard 8e, pp. 4–5.",
+    "explanation": "Rodents allowed to eat only 60% of the food they would choose live about 40% longer, a finding repeated in more than a dozen species. What matters is not the longer life alone but that nearly all consequences of aging are coordinately delayed: changes in cells that divide continuously (gut epithelium), cells that divide on demand (lymphocytes), cells that never divide (most neurons) and extracellular or acellular tissue (lens, collagen fibrils), as well as cancer, immune senescence, cartilage degradation and the decline of cognitive and endocrine control. **Because caloric restriction delays so many distinct age changes in parallel, they must be coordinately timed by a shared mechanism, which supports aging as a unitary process.** This synchrony is not a developmental clock that switches damage on at a set time.\n\nThe experiment found delays in dividing and nondividing tissues alike. A mechanism tied to one tissue type cannot explain that breadth; a shared process altered by caloric intake can.\n\n**A. An effect centred on cell division.** Caloric restriction also delays aging in cells that never divide and in acellular tissue such as lens and collagen, so a mechanism limited to dividing cells does not fit; replication-limit models such as telomere shortening likewise cannot explain neurons or collagen.\n**B. Aging as a multi-organ disease.** Aging is not a disease; it causes many changes not classified as diseases, and the experiment speaks to the timing of aging, not to a diagnosis.\n**C. A shared process coordinating changes.** Right: parallel delay across unrelated tissues is the basis for viewing aging as a unitary, malleable process.\n**D. Continuation of development.** The synchrony does not reflect a clock producing programmed changes as in development; development is molded directly by selection, whereas aging lies beyond its reach.\n\nReference · Hazzard 8e, pp. 4–5, 13.",
     "ref": "Hazzard 8e, pp. 4–5.",
     "images": [],
     "topic": 0,
@@ -63336,34 +63336,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Centered on cell division.** CR also delays aging in nondividing cells and in acellular tissues such as lens and collagen."
+          "body": ". An effect centred on cell division.** Caloric restriction also delays aging in cells that never divide and in acellular tissue such as lens and collagen, so a mechanism limited to dividing cells does not fit; replication-limit models such as telomere shortening likewise cannot explain neurons or collagen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Aging as a multisystem disease.** Aging is not a disease; it produces many changes not classified as diseases."
+          "body": ". Aging as a multi-organ disease.** Aging is not a disease; it causes many changes not classified as diseases, and the experiment speaks to the timing of aging, not to a diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Shared coordinating process.** This is the inference drawn from CR experiments."
+          "body": ". A shared process coordinating changes.** Right: parallel delay across unrelated tissues is the basis for viewing aging as a unitary, malleable process."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continuation of development.** The synchrony does not reflect a clock producing programmed changes of the sort common in development."
+          "body": ". Continuation of development.** The synchrony does not reflect a clock producing programmed changes as in development; development is molded directly by selection, whereas aging lies beyond its reach."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Caloric restriction (CR) lets rodents live about 40% longer, and it delays nearly all consequences of aging. These include changes in continuously dividing gut epithelial cells and in most neurons, which never divide.\n\n**Because CR delays so many different age-related changes in parallel, these changes appear coordinately timed by a shared mechanism.** This supports viewing aging as a unitary process.\n"
+        "text": "Rodents allowed to eat only 60% of the food they would choose live about 40% longer, a finding repeated in more than a dozen species. What matters is not the longer life alone but that nearly all consequences of aging are coordinately delayed: changes in cells that divide continuously (gut epithelium), cells that divide on demand (lymphocytes), cells that never divide (most neurons) and extracellular or acellular tissue (lens, collagen fibrils), as well as cancer, immune senescence, cartilage degradation and the decline of cognitive and endocrine control. **Because caloric restriction delays so many distinct age changes in parallel, they must be coordinately timed by a shared mechanism, which supports aging as a unitary process.** This synchrony is not a developmental clock that switches damage on at a set time.\n\nThe experiment found delays in dividing and nondividing tissues alike. A mechanism tied to one tissue type cannot explain that breadth; a shared process altered by caloric intake can.\n"
       },
       {
         "options": [
@@ -63386,7 +63386,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 4–5."
+        "text": "\nReference · Hazzard 8e, pp. 4–5, 13."
       }
     ],
     "content_changed": true
@@ -63499,7 +63499,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Development creates a healthy young adult from a fertilized egg, and mutations that impair it are rapidly removed from the gene pool. The force of natural selection diminishes dramatically at ages that members of a species seldom reach.\n\n**Development is molded directly by natural selection, whereas aging reflects the failure of selection to preserve function at ages seldom reached.**\n\n**A. Equal selection, same program.** Selection is much weaker at late ages, and aging is not programmed like development.\n**B. Strong selection in development, weak in aging.** This is the fundamental distinction between the two processes.\n**C. Selection rises after reproduction.** The force of selection falls, not rises, at older ages.\n**D. Unselected development, programmed aging.** Development is strongly molded by selection, and aging is not a program that improves survival.\n\nReference · Hazzard 8e, pp. 4–5.",
+    "explanation": "Development creates a healthy young adult from a fertilized egg and is strongly molded by natural selection: mutations that produce a clumsy falcon, a near-sighted chipmunk or a chimpanzee uninterested in social cues are rapidly weeded out of the gene pool. The force of selection diminishes dramatically at ages beyond those a species usually reaches, so late-acting defects escape it. **Development is molded directly by natural selection, whereas aging reflects the failure of selection to preserve function at ages seldom reached.** That is why development follows a precise course while the deficits of aging shift from person to person and from species to species and do not form a programmed sequence.\n\nThe biologist asks for the fundamental distinction. Both processes change form and function, but only development is directly shaped by selection; aging happens where selection has lost its grip.\n\n**A. Equal selection and the same program.** Selection is far weaker at late ages, and aging is not a program; the two processes look alike only superficially and differ in exactly this way.\n**B. Strong selection in development, weak in aging.** Right: this is the critical difference, and it explains the precision of development and the variability of aging.\n**C. Selection rising after reproduction.** Reversed: selective pressure falls, not rises, at ages beyond reproduction and typical survival, so development is the more strongly selected of the two.\n**D. Unselected development, programmed aging.** Both halves are reversed: development is directly molded by selection, and aging is not a program that improves survival; its synchrony does not come from a developmental-type clock.\n\nReference · Hazzard 8e, pp. 3–5. Harrison 22e, p. 3869.",
     "ref": "Hazzard 8e (marked) · p.4",
     "images": [],
     "topic": 0,
@@ -63522,34 +63522,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Equal selection, same program.** Selection is much weaker at late ages, and aging is not programmed like development."
+          "body": ". Equal selection and the same program.** Selection is far weaker at late ages, and aging is not a program; the two processes look alike only superficially and differ in exactly this way."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Strong selection in development, weak in aging.** This is the fundamental distinction between the two processes."
+          "body": ". Strong selection in development, weak in aging.** Right: this is the critical difference, and it explains the precision of development and the variability of aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Selection rises after reproduction.** The force of selection falls, not rises, at older ages."
+          "body": ". Selection rising after reproduction.** Reversed: selective pressure falls, not rises, at ages beyond reproduction and typical survival, so development is the more strongly selected of the two."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unselected development, programmed aging.** Development is strongly molded by selection, and aging is not a program that improves survival."
+          "body": ". Unselected development, programmed aging.** Both halves are reversed: development is directly molded by selection, and aging is not a program that improves survival; its synchrony does not come from a developmental-type clock."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Development creates a healthy young adult from a fertilized egg, and mutations that impair it are rapidly removed from the gene pool. The force of natural selection diminishes dramatically at ages that members of a species seldom reach.\n\n**Development is molded directly by natural selection, whereas aging reflects the failure of selection to preserve function at ages seldom reached.**\n"
+        "text": "Development creates a healthy young adult from a fertilized egg and is strongly molded by natural selection: mutations that produce a clumsy falcon, a near-sighted chipmunk or a chimpanzee uninterested in social cues are rapidly weeded out of the gene pool. The force of selection diminishes dramatically at ages beyond those a species usually reaches, so late-acting defects escape it. **Development is molded directly by natural selection, whereas aging reflects the failure of selection to preserve function at ages seldom reached.** That is why development follows a precise course while the deficits of aging shift from person to person and from species to species and do not form a programmed sequence.\n\nThe biologist asks for the fundamental distinction. Both processes change form and function, but only development is directly shaped by selection; aging happens where selection has lost its grip.\n"
       },
       {
         "options": [
@@ -63572,7 +63572,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 4–5."
+        "text": "\nReference · Hazzard 8e, pp. 3–5. Harrison 22e, p. 3869."
       }
     ]
   },
@@ -63592,7 +63592,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Although late-life diseases each have specific risk factors, they cluster across the same decades and respond together to antiaging interventions in experimental mammals. **Aging acts as an underlying process that coordinates changes across multiple organ systems**, as shown by parallel delays in kidney disease, cataracts, arthritis, and cognitive decline in calorically restricted and long-lived dwarf mice.\n\n**A. Aging consists of separate disease processes without a common underlying process.** Delaying diverse neoplastic and nonneoplastic conditions simultaneously through caloric restriction or single-gene mutations argues against purely independent disease processes.\n**B. A change in life expectancy demonstrates a change in the aging process.** Life expectancy can be shifted up or down by public-health measures or disease-specific treatments without altering the underlying pace of aging.\n**C. Aging is an underlying process that coordinates changes across multiple systems.** Shared modulation of dividing, nondividing, and extracellular tissues supports a unitary process that synchronizes age-associated changes across organ systems.\n**D. Aging is equivalent to a particular clinically identifiable disease.** Aging is distinct from any specific disease, as it causes non-disease functional declines and predisposes to many different disorders.\n\nReference · Hazzard 8e, pp. 4–5, Aging as a Coordinated, Malleable Process.",
+    "explanation": "Late-life illnesses each have their own risk factors, including genes, diet, accidents, viruses, toxins and environment, so aging was long seen as a collection of separate processes. Two lines of evidence show it is more than that. Caloric restriction delays nearly all consequences of aging in parallel, and single-gene endocrine mutations in Ames and Snell dwarf mice delay kidney pathology, arthritis, cancer, immune senescence, collagen cross-linking, cataracts and cognitive decline together. **Aging is an underlying, unitary process that coordinates the pace of change across many organ systems, and the onset of many age-associated diseases is closely linked to its rate.**\n\nCataracts, kidney disease and osteoarthritis in one woman are linked by the shared process that raises the risk of each; the biogerontologic view is aging as that coordinating process.\n\n**A. Separate processes with no common link.** This older view was overturned when single interventions, caloric restriction or a single gene, postponed many unrelated diseases at once in mammals.\n**B. A life-expectancy change proves an aging change.** Life expectancy can move up or down through public-health measures or disease-specific treatment without any change in the underlying rate of aging.\n**C. An underlying coordinating process.** Right: a unitary aging process, still incompletely defined, underlies and synchronizes the multiple changes seen in older individuals.\n**D. Aging equated with one disease.** Aging is not a disease; it predisposes to many different disorders and also causes changes that are not diseases.\n\nReference · Hazzard 8e, pp. 3–5.",
     "ref": "Hazzard 8e, pp. 4–5.",
     "images": [],
     "topic": 0,
@@ -63613,34 +63613,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aging consists of separate disease processes without a common underlying process.** Delaying diverse neoplastic and nonneoplastic conditions simultaneously through caloric restriction or single-gene mutations argues against purely independent disease processes."
+          "body": ". Separate processes with no common link.** This older view was overturned when single interventions, caloric restriction or a single gene, postponed many unrelated diseases at once in mammals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A change in life expectancy demonstrates a change in the aging process.** Life expectancy can be shifted up or down by public-health measures or disease-specific treatments without altering the underlying pace of aging."
+          "body": ". A life-expectancy change proves an aging change.** Life expectancy can move up or down through public-health measures or disease-specific treatment without any change in the underlying rate of aging."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aging is an underlying process that coordinates changes across multiple systems.** Shared modulation of dividing, nondividing, and extracellular tissues supports a unitary process that synchronizes age-associated changes across organ systems."
+          "body": ". An underlying coordinating process.** Right: a unitary aging process, still incompletely defined, underlies and synchronizes the multiple changes seen in older individuals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Aging is equivalent to a particular clinically identifiable disease.** Aging is distinct from any specific disease, as it causes non-disease functional declines and predisposes to many different disorders."
+          "body": ". Aging equated with one disease.** Aging is not a disease; it predisposes to many different disorders and also causes changes that are not diseases."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Although late-life diseases each have specific risk factors, they cluster across the same decades and respond together to antiaging interventions in experimental mammals. **Aging acts as an underlying process that coordinates changes across multiple organ systems**, as shown by parallel delays in kidney disease, cataracts, arthritis, and cognitive decline in calorically restricted and long-lived dwarf mice.\n"
+        "text": "Late-life illnesses each have their own risk factors, including genes, diet, accidents, viruses, toxins and environment, so aging was long seen as a collection of separate processes. Two lines of evidence show it is more than that. Caloric restriction delays nearly all consequences of aging in parallel, and single-gene endocrine mutations in Ames and Snell dwarf mice delay kidney pathology, arthritis, cancer, immune senescence, collagen cross-linking, cataracts and cognitive decline together. **Aging is an underlying, unitary process that coordinates the pace of change across many organ systems, and the onset of many age-associated diseases is closely linked to its rate.**\n\nCataracts, kidney disease and osteoarthritis in one woman are linked by the shared process that raises the risk of each; the biogerontologic view is aging as that coordinating process.\n"
       },
       {
         "options": [
@@ -63663,7 +63663,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 4–5, Aging as a Coordinated, Malleable Process."
+        "text": "\nReference · Hazzard 8e, pp. 3–5."
       }
     ],
     "content_changed": true
