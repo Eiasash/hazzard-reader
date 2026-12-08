@@ -4979,7 +4979,7 @@
     "id": "ch87-neostigmine",
     "chapter": "87",
     "front": "Which drug can decompress the persistently dilated colon after conservative measures fail, and what does Mestinon contain?",
-    "back": "Monitored neostigmine can restore propulsion after mechanical obstruction has been excluded. Mestinon tablets contain pyridostigmine, despite the name pairing in the June 2025 option. Hazzard 8e, p1362 and Israeli Mestinon leaflet, section 1.",
+    "back": "Monitored neostigmine can restore propulsion after mechanical obstruction has been excluded. Mestinon tablets contain pyridostigmine, despite the name pairing in the June 2025 option. Hazzard 8e, p1362 and Mestinon US prescribing information.",
     "page": 1362,
     "anchor": "exam-p1362-mcq-811bbe2e4f19b983c1f44c2d",
     "questionIds": [
@@ -9008,7 +9008,7 @@
     "id": "ch57-normal-aging-preserved",
     "chapter": "57",
     "front": "In normal aging, which cognitive functions does Table 57-1 list as preserved?",
-    "back": "Crystallized verbal intelligence, sustained attention and primary attention span, real-world executive functions, remote, procedural and semantic memory, comprehension, vocabulary and syntactic abilities, construction and simple copy. Learning new information, divided attention, word finding and processing speed decline. Hazzard 8e, p. 854.",
+    "back": "Crystallized verbal intelligence, sustained attention and primary attention span, real-world executive functions, remote, procedural and semantic memory, comprehension, vocabulary and syntactic abilities, construction and simple copy. Fluid intelligence and processing speed, learning of new information, novel executive tasks, spontaneous word finding and verbal (semantic) fluency, mental rotation and complex copy, and reaction time decline; divided attention possibly declines. Hazzard 8e, p. 854.",
     "page": 854,
     "anchor": "p854",
     "questionIds": [
@@ -9020,7 +9020,7 @@
     "id": "ch57-bvftd-early",
     "chapter": "57",
     "front": "What dominates the early picture of behavioral variant FTLD (frontotemporal lobar dementia)?",
-    "back": "A prominent decline in social cognition and behavior and/or executive dysfunction, with at least three of disinhibition, apathy, lost empathy, compulsive behavior and hyperorality. Formal testing and the MMSE may be normal early. Hazzard 8e, p. 873.",
+    "back": "A prominent decline in social cognition and behavior and/or executive dysfunction, with at least three of six features: disinhibition, apathy, lost empathy, compulsive behavior, hyperorality, and an executive-predominant neuropsychological profile with relative sparing of memory and visuospatial function (the chapter, p873, lists the first five; Rascovsky 2011 and Chapter 63, p982, give six). Formal testing and the MMSE may be normal early. Hazzard 8e, pp. 873, 982.",
     "page": 873,
     "anchor": "p873",
     "questionIds": [
@@ -9946,8 +9946,8 @@
   {
     "id": "ch87-study-recall-1",
     "chapter": "87",
-    "front": "What Rome V threshold and time frame define chronic constipation?",
-    "back": "Table 87-1 prints at least two features on more than 25% of occasions for at least 12 weeks in the last 12 months, including 2 or fewer bowel movements per week, straining, hard stool, incomplete evacuation, blockage, or manual maneuvers (p1354). Current practice (not the book): Rome V (May 2026) renames category C2 to chronic constipation and uses fewer than three spontaneous bowel movements weekly with the last-three-month/onset-six-month window. Rome Foundation, Rome V C2 · Gastroenterology, May 2026.",
+    "front": "What does Table 87-1 print for functional constipation, and what do Rome IV and Rome V require?",
+    "back": "Table 87-1 prints at least two features on more than 25% of occasions for at least 12 weeks in the last 12 months, including 2 or fewer bowel movements per week, straining, hard stool, incomplete evacuation, blockage, or manual maneuvers (p1354). Current practice (not the book): Rome IV and Rome V require fewer than three spontaneous bowel movements a week (or two of the other features in more than 25% of defecations), met for the last 3 months with onset at least 6 months earlier; Rome V (May 2026) renames category C2 chronic constipation. Rome Foundation, Rome V C2 · Gastroenterology, May 2026.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-1"
@@ -10336,8 +10336,8 @@
   {
     "id": "ch57-study-recall-15",
     "chapter": "57",
-    "front": "What proportion of people living with diagnosed HIV in the US were aged 50 or older in CDC's 2021 data, and how does the chapter distinguish dementia from milder cognitive deficits?",
-    "back": "More than half were aged 50 or older at the end of 2021 in CDC surveillance (current data, not the book, which cites an older 10% figure). In the chapter's treated cohorts, an estimated 2% to 3% progressed to HIV-associated dementia, whereas milder cognitive deficits were more frequent at 50% to 60% (p876).",
+    "front": "What share of US HIV cases does the chapter place at age 50 or older, and how does it distinguish dementia from milder cognitive deficits?",
+    "back": "The chapter cites an older Centers for Disease Control and Prevention report that 10% of US HIV cases are in people aged 50 or older, a share expected to grow. In the chapter's treated cohorts, an estimated 2% to 3% progressed to HIV-associated dementia, whereas milder cognitive deficits were more frequent at 50% to 60% (p876).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-15"
