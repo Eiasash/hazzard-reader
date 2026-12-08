@@ -321,11 +321,11 @@ The new paradigm of precision medicine provides an almost ideal entry for the fr
 
 - Ferrucci L, Fabbri E. Inflammageing: chronic inflammation in ageing, cardiovascular disease, and frailty. _Nat Rev Cardiol._ 2018;15(9):505–522.
 
-- Ferrucci L, Studenski S. Clinical problems of aging. In: Longo DL, Fauci AS, Kasper DL, et al., eds. _Harrison’s Principles of Internal Medicine_ . 18th ed. New York, NY: McGraw Hill; 2012.
+- Ferrucci L, Studenski S. Clinical problems of aging. In: Longo DL, Fauci AS, Kasper DL, et al., eds. _Harrison’s Principles of Internal Medicine_. 18th ed. New York, NY: McGraw Hill; 2012.
 
-- Kennedy BK, Berger SL, Brunet A, et al. Geroscience: linking aging to chronic disease. _Cell_ . 2014;159(4): 709–713.
+- Kennedy BK, Berger SL, Brunet A, et al. Geroscience: linking aging to chronic disease. _Cell_. 2014;159(4): 709–713.
 
-- Morley JE, Vellas B, van Kan GA, et al. Frailty consensus: a call to action. _J Am Med Dir Assoc_ . 2013;14(6):392–397.
+- Morley JE, Vellas B, van Kan GA, et al. Frailty consensus: a call to action. _J Am Med Dir Assoc_. 2013;14(6):392–397.
 
 - Usher T, Buta B, Thorpe RJ, et al. Dissecting the racial/ethnic disparity in frailty in a nationally representative cohort study with respect to health, income, and measurement. _J Gerontol A Biol Sci Med Sci._ 2021;76(1):69–76.
 

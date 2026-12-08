@@ -10,7 +10,7 @@ Study summary of Chapter 32; the book and the full chapter are the reference.
 - Report infection or abscess promptly, and document loose, fractured, decayed, or missing teeth and abnormal tissue in dental referrals (p465).
 - Fluoride, effective brushing and interdental cleaning help prevent caries; adapt brush handles or use electric brushes when disability limits care (p456-457, p466).
 - Periodontitis involves inflammation, infection and loss of the tooth’s attachment apparatus. Destruction may cause bone loss, tooth mobility, pain with eating and tooth loss (p456).
-- Gum-disease care centres on mechanical cleaning: brush for **2 minutes twice daily** and clean between the teeth (p457).
+- Gum-disease care centers on mechanical cleaning: brush for **2 minutes twice daily** and clean between the teeth (p457).
 
 **Dry mouth, senses and mucosa**
 - Salivary hypofunction is not an inevitable consequence of healthy aging. Review medicines, systemic disease, and head and neck treatment (p457–458).

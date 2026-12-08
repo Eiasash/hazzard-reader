@@ -349,29 +349,29 @@ Leo Cooney, Jr., MD, authored this chapter in the sixth edition, and some materi
 
 ## Further Reading
 
-- Abdulla A, Adams N, Bone M, et al. Guidance on the management of pain in older people. _Age Ageing_ . 2013;42(suppl 1):i1–i57.
+- Abdulla A, Adams N, Bone M, et al. Guidance on the management of pain in older people. _Age Ageing_. 2013;42(suppl 1):i1–i57.
 
 - Adogwa O, Carr RK, Kudyba K, et al. Revision lumbar surgery in elderly patients with symptomatic pseudarthrosis, adjacent-segment disease, or same-level recurrent stenosis. Part 1. Two-year outcomes and clinical efficacy: clinical article. _J Neurosurg Spine._ 2013;18(2):139–146.
 
 - Adogwa O, Rubio DR, Buchowski JM, D’Souza A, Shlykov MA, Jennings JW. Spine-specific skeletal related events and mortality in non-small cell lung cancer patients: a single-institution analysis. _J Neurosurg Spine._ 2020:1–8.
 
-- AGS Panel on Persistent Pain in Older Persons. Pharmacological management of persistent pain in older persons. _J Am Geriatr Soc_ . 2009;57(8):1331–1346.
+- AGS Panel on Persistent Pain in Older Persons. Pharmacological management of persistent pain in older persons. _J Am Geriatr Soc_. 2009;57(8):1331–1346.
 
 - Anderson DB, Luca K, Jensen RK, et al. A critical appraisal of clinical practice guidelines for the treatment of lumbar spinal stenosis. _Spine J._ 2021;21(3):455–464.
 
-- Brown CJ, Flood KL. Mobility limitation in the older patient: a clinical review. _JAMA_ . 2013;310(11):1168–1177.
+- Brown CJ, Flood KL. Mobility limitation in the older patient: a clinical review. _JAMA_. 2013;310(11):1168–1177.
 
-- Carley JA, Karp JF, Gentili A, et al. Deconstructing chronic low back pain in the older adult: step by step evidence and expert-based recommendations for evaluation and treatment: part IV: depression. _Pain Med_ . 2015;16(11):2098–2108.
+- Carley JA, Karp JF, Gentili A, et al. Deconstructing chronic low back pain in the older adult: step by step evidence and expert-based recommendations for evaluation and treatment: part IV: depression. _Pain Med_. 2015;16(11):2098–2108.
 
-- Chou R, Deyo R, Friedly J, et al. Nonpharmacologic therapies for low back pain: a systematic review for an American College of Physicians Clinical Practice Guideline. _Ann Intern Med_ . 2017;166(7):493–505.
+- Chou R, Deyo R, Friedly J, et al. Nonpharmacologic therapies for low back pain: a systematic review for an American College of Physicians Clinical Practice Guideline. _Ann Intern Med_. 2017;166(7):493–505.
 
-- Deyo RA, Dworkin SF, Amtmann D, et al. Report of the NIH task force on research standards for chronic low back pain. _Spine J_ . 2014;14:1375–1391.
+- Deyo RA, Dworkin SF, Amtmann D, et al. Report of the NIH task force on research standards for chronic low back pain. _Spine J_. 2014;14:1375–1391.
 
 - Ebeling PR, Akesson K, Bauer DC, et al. The efficacy and safety of vertebral augmentation: a second ASBMR Task Force Report. _J Bone Miner Res._ 2019;34(1):3–21.
 
-- Ferreira PH, Ferreira ML, Maher CG, Refshauge KM, Latimer J, Adams RD. The therapeutic alliance between clinicians and patients predicts outcome in chronic low back pain. _Phys Ther_ . 2013;93(4):470–478.
+- Ferreira PH, Ferreira ML, Maher CG, Refshauge KM, Latimer J, Adams RD. The therapeutic alliance between clinicians and patients predicts outcome in chronic low back pain. _Phys Ther_. 2013;93(4):470–478.
 
-- Freburger JK, Holmes GM, Agans RP, et al. The rising prevalence of chronic low back pain. _Arch Intern Med_ . 2009;169:251–258.
+- Freburger JK, Holmes GM, Agans RP, et al. The rising prevalence of chronic low back pain. _Arch Intern Med_. 2009;169:251–258.
 
 - Fridley J, Gokaslan ZL. The evolution of surgical management for vertebral column tumors. _J Neurosurg Spine._ 2019;30(4):417–423.
 
@@ -379,46 +379,46 @@ Leo Cooney, Jr., MD, authored this chapter in the sixth edition, and some materi
 
 - Hartvigsen J, Hancock MJ, Kongsted A, et al. What low back pain is and why we need to pay attention. _Lancet._ 2018;391(10137):2356–2367.
 
-- Institute of Medicine. _Relieving Pain in America: A Blueprint for Transforming Prevention, Care, Education, and Research_ . Institute of Medicine (US) Committee on Advancing Pain Research, Care, and Education. Washington, DC: National Academies Press; 2011.
+- Institute of Medicine. _Relieving Pain in America: A Blueprint for Transforming Prevention, Care, Education, and Research_. Institute of Medicine (US) Committee on Advancing Pain Research, Care, and Education. Washington, DC: National Academies Press; 2011.
 
 - Kanda Y, Kakutani K, Sakai Y, et al. Prospective cohort study of surgical outcome for spinal metastases in patients aged 70 years or older. _Bone Joint J._ 2020;102-B(12):1709–1716.
 
 - Lai MKL, Cheung PWH, Cheung JPY. A systematic review of developmental lumbar spinal stenosis. _Eur Spine J._ 2020;29(9):2173–2187.
 
-- Leveille SG, Jones RN, Kiely DK, et al. Chronic musculoskeletal pain and the occurrence of falls in an older population. _JAMA_ . 2009;302(20):2214–2221.
+- Leveille SG, Jones RN, Kiely DK, et al. Chronic musculoskeletal pain and the occurrence of falls in an older population. _JAMA_. 2009;302(20):2214–2221.
 
-- Lisi AJ, Breuer P, Gallagher RM, et al. Deconstructing chronic low back pain in the older adult—step by step evidence and expert-based recommendations for evaluation and treatment: part II: myofascial pain. _Pain Med_ . 2015;16:1282–1289.
+- Lisi AJ, Breuer P, Gallagher RM, et al. Deconstructing chronic low back pain in the older adult—step by step evidence and expert-based recommendations for evaluation and treatment: part II: myofascial pain. _Pain Med_. 2015;16:1282–1289.
 
 - Lo J, Chan L, Flynn S. A systematic review of the incidence, prevalence, costs, and activity and work limitations of amputation, osteoarthritis, rheumatoid arthritis, back pain, multiple sclerosis, spinal cord injury, stroke, and traumatic brain injury in the United States: a 2019 update. _Arch Phys Med Rehabil._ 2021;102(1):115–131.
 
-- Makris UE, Abrams RC, Gurland B, Reid M. Management of persistent pain in the older patient: a clinical review. _JAMA_ . 2014;312(8):825–837.
+- Makris UE, Abrams RC, Gurland B, Reid M. Management of persistent pain in the older patient: a clinical review. _JAMA_. 2014;312(8):825–837.
 
-- Makris UE, Fraenkel L, Han L, Leo-Summers L, Gill TM. Restricting back pain and subsequent mobility disability in community-living older persons. _J Am Geriatr Soc_ . 2014:62:2142–2147.
+- Makris UE, Fraenkel L, Han L, Leo-Summers L, Gill TM. Restricting back pain and subsequent mobility disability in community-living older persons. _J Am Geriatr Soc_. 2014:62:2142–2147.
 
 <a id="p1642"></a>**[p. 1642]**
 
-- Makris UE, Fraenkel L, Han L, Leo-Summers L, Gill TM. Risk factors for restricting back pain in older persons. _J Am Med Dir_ . 2014;15:62–67.
+- Makris UE, Fraenkel L, Han L, Leo-Summers L, Gill TM. Risk factors for restricting back pain in older persons. _J Am Med Dir_. 2014;15:62–67.
 
-- Makris UE, Higashi RT, Marks EG, et al. Physical, emotional, and social impacts of restricting back pain in older adults: a qualitative study. _Pain Med_ . 2017;18:1225–1235.
+- Makris UE, Higashi RT, Marks EG, et al. Physical, emotional, and social impacts of restricting back pain in older adults: a qualitative study. _Pain Med_. 2017;18:1225–1235.
 
-- Martin BI, Deyo RA, Mirza SK, et al. Expenditures and health status among adults with back and neck problems. _JAMA_ . 2008;299:656–664.
+- Martin BI, Deyo RA, Mirza SK, et al. Expenditures and health status among adults with back and neck problems. _JAMA_. 2008;299:656–664.
 
-- Morone NE, Lynch CS, Greco CM, Tindle HA, Weiner DK. “I felt like a new person.” The effects of mindfulness meditation on older adults with chronic pain: qualitative narrative analysis of diary entries. _J Pain_ . 2008;9(9):841–848.
+- Morone NE, Lynch CS, Greco CM, Tindle HA, Weiner DK. “I felt like a new person.” The effects of mindfulness meditation on older adults with chronic pain: qualitative narrative analysis of diary entries. _J Pain_. 2008;9(9):841–848.
 
-- Nordin C, Gard G, Fjellman-Wiklund A. Being in an exchange process: experiences of patient participation in multimodal pain rehabilitation. _J Rehabil Med_ . 2013;45(6):580–586.
+- Nordin C, Gard G, Fjellman-Wiklund A. Being in an exchange process: experiences of patient participation in multimodal pain rehabilitation. _J Rehabil Med_. 2013;45(6):580–586.
 
-- Park J, Hughes AK. Nonpharmacological approaches to the management of chronic pain in community-dwelling older adults: a review of empirical evidence. _J Am Geriatr Soc_ . 2012;60(3):555–568.
+- Park J, Hughes AK. Nonpharmacological approaches to the management of chronic pain in community-dwelling older adults: a review of empirical evidence. _J Am Geriatr Soc_. 2012;60(3):555–568.
 
-- Qaseem A, Wilt TJ, McLean RM, Forciea MA; Clinical Guidelines Committee of the American College of Physicians. Noninvasive treatments for acute, subacute, and chronic low back pain: a clinical practice guideline from the American College of Physicians. _Ann Intern Med_ . 2017;166(7):514–530.
+- Qaseem A, Wilt TJ, McLean RM, Forciea MA; Clinical Guidelines Committee of the American College of Physicians. Noninvasive treatments for acute, subacute, and chronic low back pain: a clinical practice guideline from the American College of Physicians. _Ann Intern Med_. 2017;166(7):514–530.
 
-- Reid MC, Bennett DA, Chen WG, et al. Improving the pharmacologic management of pain in older adults: identifying the research gaps and methods to address them. _Pain Med_ . 2011;12(9):1336–1357.
+- Reid MC, Bennett DA, Chen WG, et al. Improving the pharmacologic management of pain in older adults: identifying the research gaps and methods to address them. _Pain Med_. 2011;12(9):1336–1357.
 
-- Spitz A, Moore AA, Papaleontiou M, Granieri E, Turner BJ, Reid MC. Primary care providers’ perspective on prescribing opioids to older adults with chronic non-cancer pain: a qualitative study. _BMC Geriatr_ . 2011;11:35.
+- Spitz A, Moore AA, Papaleontiou M, Granieri E, Turner BJ, Reid MC. Primary care providers’ perspective on prescribing opioids to older adults with chronic non-cancer pain: a qualitative study. _BMC Geriatr_. 2011;11:35.
 
-- Thielke S, Sale J, Reid MC. Aging: are these 4 pain myths complicating care? _J Fam Pract_ . 2012;61(11):666–670.
+- Thielke S, Sale J, Reid MC. Aging: are these 4 pain myths complicating care? _J Fam Pract_. 2012;61(11):666–670.
 
-- Weiner DK. Introduction to special series: deconstructing chronic low back pain in the older adult: shifting the paradigm from the spine to the person. _Pain Med_ . 2015;16:881–885.
+- Weiner DK. Introduction to special series: deconstructing chronic low back pain in the older adult: shifting the paradigm from the spine to the person. _Pain Med_. 2015;16:881–885.
 
-- Weiner DK, Fang M, Gentili A, et al. Deconstructing chronic low back pain in the older adult—step by step evidence and expert-based recommendations for evaluation and treatment: part I: hip osteoarthritis. _Pain Med_ . 2015;16:886–897.
+- Weiner DK, Fang M, Gentili A, et al. Deconstructing chronic low back pain in the older adult—step by step evidence and expert-based recommendations for evaluation and treatment: part I: hip osteoarthritis. _Pain Med_. 2015;16:886–897.
 
-- Whitney SL, Marchetti GF, Ellis JL, Otis L. Improvements in balance in older adults engaged in a specialized home care falls prevention program. _J Geriatr Phys Ther_ . 2013;36(1):3–12.
+- Whitney SL, Marchetti GF, Ellis JL, Otis L. Improvements in balance in older adults engaged in a specialized home care falls prevention program. _J Geriatr Phys Ther_. 2013;36(1):3–12.

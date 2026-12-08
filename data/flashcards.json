@@ -1704,7 +1704,7 @@
     "id": "ch99-healthy-ada2020",
     "chapter": "99",
     "front": "In ADA (American Diabetes Association) 2020, what fasting glucose, A1C and blood-pressure targets fit an independent older adult with intact cognition and few chronic conditions?",
-    "back": "Fasting 90–130 mg/dL, A1C below 7.5% and BP below 140/90 mmHg. A fasting ceiling of 150 is the healthy group's bedtime ceiling. ADA 2020 Table 12.1 supplies the BP value and Hazzard Table 99-6 supplies the parallel fasting and A1C targets. Hazzard 8e, p. 1571.",
+    "back": "Fasting 90–130 mg/dL, A1C below 7.5% and BP below 140/90 mm Hg. A fasting ceiling of 150 is the healthy group's bedtime ceiling. ADA 2020 Table 12.1 supplies the BP value and Hazzard Table 99-6 supplies the parallel fasting and A1C targets. Hazzard 8e, p. 1571.",
     "page": 1571,
     "anchor": "diabetes-targets",
     "questionIds": [
@@ -2379,7 +2379,7 @@
     "id": "ch46-daily-nutritional-target",
     "chapter": "46",
     "front": "A 60-kg nursing-home resident losing weight has a stage 3 wound. What daily energy and protein intake do the healing targets imply?",
-    "back": "At 30–35 kcal/kg and 1.3–1.5 g protein/kg, about 1,800–2,100 kcal and 78–90 g protein/day. The WHS protein range starts at 1.25 g/kg. Individualize targets and check what the patient actually consumes. (p. 692)",
+    "back": "At 30–35 kcal/kg and 1.3–1.5 g protein/kg, about 1,800–2,100 kcal and 78–90 g protein/day. The WHS protein range starts at 1.25 g/kg. Individualize targets and check what the patient actually consumes. (p. 692) Current practice (not the book): the International Pressure Injury Guideline (4th edition, 2026) uses general dietary protein targets of 1.2–1.5 g/kg/day for older adults and, when energy needs cannot be measured, about 25–30 kcal/kg/day.",
     "page": 692,
     "anchor": "exam-mcq-06bc1c4a093014e7bcb4f943",
     "questionIds": [
@@ -8877,7 +8877,7 @@
     "chapter": "104",
     "page": 1673,
     "anchor": "ch104-shock-cdi",
-    "front": "Toxin-positive diarrhea, WBC 18,700/µL, creatinine 2 mg/dL, and BP 82/45 mmHg. Which finding changes the route of CDI therapy?",
+    "front": "Toxin-positive diarrhea, WBC 18,700/µL, creatinine 2 mg/dL, and BP 82/45 mm Hg. Which finding changes the route of CDI therapy?",
     "back": "Hypotension alone defines fulminant CDI (alongside shock, ileus, or toxic megacolon). Give high-dose enteral vancomycin (500 mg PO or NG every 6 hours) plus IV metronidazole (500 mg every 8 hours), resuscitate, add rectal vancomycin (500 mg every 6 hours) if ileus is present, avoid antiperistaltics, and obtain early surgical consultation. Hazzard 8e, p. 1673, Table 104-1; Harrison 22e, Table 139-2; AGA 2026, Advice 3 & 10.",
     "questionIds": [
       "mcq-2f8468da786ef8f8b77c15fe"
@@ -8996,7 +8996,7 @@
     "page": 1671,
     "anchor": "ch104-sepsis",
     "front": "Which pathogens increase with age in sepsis, how does a chronic urinary catheter shape empiric therapy, and what does SSC 2026 recommend for adults ≥65?",
-    "back": "Enteric gram-negative bacilli (GI/GU sources; urinary tract = 1/2–2/3 of E. coli bacteremia) become more common with age, requiring broad initial coverage; catheter-associated urosepsis also requires enterococcal coverage plus early catheter exchange. SSC 2026 recommends antimicrobials within 1 hour for septic shock or probable/definite sepsis (≤3 hours possible sepsis), blood cultures before antibiotics without delay, de-escalation with cultures, and newly suggests initial MAP 60–65 mmHg for septic shock in adults ≥65 years. Hazzard 8e, pp. 1671–1673, Table 104-1; SSC 2026, Recs 7, 14, 16–18.",
+    "back": "Enteric gram-negative bacilli (GI/GU sources; urinary tract = 1/2–2/3 of E. coli bacteremia) become more common with age, requiring broad initial coverage; catheter-associated urosepsis also requires enterococcal coverage plus early catheter exchange. SSC 2026 recommends antimicrobials within 1 hour for septic shock or probable/definite sepsis (≤3 hours possible sepsis), blood cultures before antibiotics without delay, de-escalation with cultures, and newly suggests initial MAP 60–65 mm Hg for septic shock in adults ≥65 years. Hazzard 8e, pp. 1671–1673, Table 104-1; SSC 2026, Recs 7, 14, 16–18.",
     "questionIds": [
       "mcq-31ecf9b8f51a46f23c556d36",
       "mcq-ad6d93ff97243c6f35df10b3"
@@ -9377,7 +9377,7 @@
     "id": "ch101-tb-before-anti-tnf",
     "chapter": "101",
     "front": "What infection screening precedes anticytokine (anti-TNF) therapy in rheumatoid arthritis?",
-    "back": "Screen all patients for latent tuberculosis with a Mantoux tuberculin skin test or interferon-gamma release assay (IGRA) plus a chest radiograph (treat LTBI ≥1 month before starting anti-TNF if positive), and screen for viral hepatitis (especially hepatitis B: HBsAg, anti-HBc, anti-HBs) to guide prophylaxis or monitoring. Hazzard 8e, p. 1617; Harrison 22e, pp. 2850–2851; EULAR 2022.",
+    "back": "Screen all patients for latent tuberculosis with a Mantoux tuberculin skin test or interferon-gamma release assay (IGRA) plus a chest radiograph (treat LTBI ≥1 month before starting anti-TNF if positive), and screen for viral hepatitis (especially hepatitis B: HBsAg, anti-HBc, anti-HBs) to guide prophylaxis or monitoring. Hazzard 8e, p. 1617; Harrison 22e, pp. 2850–2851; EULAR 2025.",
     "page": 1617,
     "anchor": "p1617",
     "questionIds": [
@@ -9506,7 +9506,7 @@
     "id": "ch105-pseudomonas-risk",
     "chapter": "105",
     "front": "When should Pseudomonas be suspected in an older adult with pneumonia?",
-    "back": "Severe COPD (FEV1 below 35%), multiple prior antibiotic courses, ICU admission and/or bronchiectasis, or prior colonization; overall it causes only 1% to 2%. Hazzard 8e, p. 1683.",
+    "back": "Severe COPD (FEV1 below 35% in Table 105-2 and the text; Figure 105-1 prints below 30%), multiple prior antibiotic courses, ICU admission and/or bronchiectasis, or prior colonization; overall it causes only 1% to 2%. Hazzard 8e, p. 1683.",
     "page": 1683,
     "anchor": "p1683",
     "questionIds": [
@@ -9544,7 +9544,7 @@
     "id": "ch105-antipseudomonal",
     "chapter": "105",
     "front": "Which agents in Tables 105-9 and 105-10 cover Pseudomonas?",
-    "back": "Piperacillin/tazobactam, imipenem, meropenem, cefepime or ceftazidime, combined with ciprofloxacin, levofloxacin, amikacin or tobramycin. Hazzard 8e, p. 1688.\nCurrent practice (not the book): For community-acquired pneumonia, add antipseudomonal coverage according to severity and locally validated risks, especially prior respiratory isolation. Obtain cultures and narrow treatment when appropriate. Antipseudomonal activity in the table does not itself justify empirical combination therapy. ATS/IDSA, 2019, question 11.\nCurrent practice (not the book): For P. aeruginosa that tests susceptible, IDSA favours a non-carbapenem β-lactam (aztreonam, cefepime, ceftazidime or piperacillin-tazobactam) or a fluoroquinolone over a carbapenem; in bacteremia most recent observational studies find one active β-lactam as efficacious as a combination (Harrison 22e, p. 1309). IDSA guidance on antimicrobial-resistant gram-negative infections, 2026.",
+    "back": "Piperacillin/tazobactam, imipenem, meropenem, cefepime or ceftazidime, combined with ciprofloxacin, levofloxacin, amikacin or tobramycin. Hazzard 8e, p. 1688.\nCurrent practice (not the book): For community-acquired pneumonia, add antipseudomonal coverage according to severity and locally validated risks, especially prior respiratory isolation. Obtain cultures and narrow treatment when appropriate. Antipseudomonal activity in the table does not itself justify empirical combination therapy. ATS/IDSA, 2019, question 11.\nCurrent practice (not the book): For P. aeruginosa that tests susceptible, IDSA favors a non-carbapenem β-lactam (aztreonam, cefepime, ceftazidime or piperacillin-tazobactam) or a fluoroquinolone over a carbapenem; in bacteremia most recent observational studies find one active β-lactam as efficacious as a combination (Harrison 22e, p. 1309). IDSA guidance on antimicrobial-resistant gram-negative infections, 2026.",
     "page": 1688,
     "anchor": "p1688",
     "questionIds": [
@@ -10396,7 +10396,7 @@
     "id": "ch42-study-recall-4",
     "chapter": "42",
     "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
-    "back": "Slowness is tested by timing a 15-ft (4.6-m) walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
+    "back": "Slowness is tested by timing a 4.6-m (15-ft) walk, and an abnormal result is in the slowest 20%, stratified by sex and height (p620).",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-4"
@@ -11189,15 +11189,15 @@
     "id": "ch81-study-recall-5",
     "chapter": "81",
     "front": "What eosinophil threshold favors adding inhaled corticosteroid (ICS) to bronchodilator therapy, and what eosinophil level increases ICS-associated pneumonia risk?",
-    "back": "Hazzard reports benefit from ICS plus LABA when blood eosinophils are at least 300 cells/mL alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are below 100 cells/mL or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are below 300 cells/mL, particularly below 100 cells/mL (pp1253–1254). [sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.] Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. GOLD Figure 3.10.",
+    "back": "Hazzard reports benefit from ICS plus LABA when blood eosinophils are at least 300 cells/mL alongside high symptom burden and frequent exacerbations (Group D). ICS-associated pneumonia risk rises when blood eosinophils are below 100 cells/mL or with older age, frailty, low body mass index, or high dose. The chapter discusses ICS withdrawal when counts are below 300 cells/mL, particularly below 100 cells/mL (pp1253–1254). [sic — all three units are printed per mL in the prose; Table 81-7 on p1246 uses cells/µL.] Current practice (not the book): GOLD expresses these eosinophil counts in cells/µL. GOLD 2027 report, Figure 3.10.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-5"
     ],
     "fromRecall": true,
     "answerSource": {
-      "label": "GOLD Figure 3.10",
-      "href": "https://goldcopd.org/wp-content/uploads/2025/11/GOLD-Pocket-Guide-2026-v1.1-20Nov2025_WMV.pdf#page=32"
+      "label": "GOLD 2027 report, Figure 3.10",
+      "href": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=82"
     },
     "anchor": "p1253",
     "page": 1253
@@ -11258,7 +11258,7 @@
     "id": "ch81-study-recall-11",
     "chapter": "81",
     "front": "What PaO2/SpO2 thresholds indicate daily long-term oxygen therapy (LTOT), and how many hours per day are needed for a survival benefit?",
-    "back": "Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day improves survival (p1256). Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. REDOX randomized trial, 2024.",
+    "back": "Daily long-term oxygen therapy is indicated for a resting PaO2 of 55 mm Hg or lower or SpO2 of 88% or lower, or a PaO2 of 59 mm Hg or lower or SpO2 of 89% or lower with cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit above 55%). Wearing oxygen for more than 16 hours per day (at least 16 hours a day in Table 81-11) improves survival (p1256). Current practice (not the book): For severe chronic resting hypoxemia, ATS recommends oxygen for at least 15 hours/day. In REDOX, prescribing 24 rather than 15 hours/day did not reduce the risk of hospitalization or death at one year. The trial does not establish benefit for moderate desaturation. REDOX randomized trial, 2024.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-11"
@@ -13135,7 +13135,7 @@
     "id": "ch0-study-13",
     "chapter": "law",
     "front": "מהי תוחלת החיים בלידה בישראל (2022) לנשים ולגברים?",
-    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ׳ 131).",
+    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ׳ 131). בשנתון 2025 (נתוני 2023): נשים 85.7, גברים 81.7 (עמ׳ 129).",
     "questionIds": [],
     "recallKeys": [
       "laws:13"
@@ -13163,7 +13163,7 @@
     "id": "ch0-study-15",
     "chapter": "law",
     "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024)?",
-    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ׳ 134).",
+    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132).",
     "questionIds": [],
     "recallKeys": [
       "laws:15"
@@ -13191,7 +13191,7 @@
     "id": "ch0-study-17",
     "chapter": "law",
     "front": "מטופל סיעודי המאושפז ב\"קוד\" משרד הבריאות בבית חולים גריאטרי זקוק כעת למעבר למחלקה סיעודית-מורכבת בשל צורך בהמודיאליזה סדירה. מי מחליט על שינוי הסטטוס?",
-    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלבנטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, סעיף 3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, סעיף 3.3).",
+    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלוונטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, סעיף 3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, סעיף 3.3).",
     "questionIds": [],
     "recallKeys": [
       "laws:17"
@@ -14013,7 +14013,7 @@
     "id": "ch50-study-3",
     "chapter": "50",
     "front": "How do you interpret an SPPB score below 10, and what change is meaningful?",
-    "back": "A score <10 identifies risk of disability (and ≤8 defines low physical performance / severe sarcopenia under EWGSOP2). A 0.5-point change is small meaningful and 1.0 point is substantial meaningful (p743).",
+    "back": "A score <10 identifies risk of disability (and under EWGSOP2, ≤8 defines low physical performance, grading sarcopenia as severe when low muscle strength and low muscle quantity/quality are also present). A 0.5-point change is small meaningful and 1.0 point is substantial meaningful (p743).",
     "questionIds": [],
     "recallKeys": [
       "50s:3"
@@ -14203,6 +14203,97 @@
     "fromRecall": true,
     "anchor": "p146",
     "page": 146
+  },
+  {
+    "id": "ch9-study-16",
+    "chapter": "9",
+    "front": "Which reflex change is normal with aging, and which reflex finding never is?",
+    "back": "A depressed or absent ankle (Achilles) reflex is the commonest normal age change, while knee reflexes persist. An extensor plantar response (Babinski sign) is never normal aging and indicates upper motor neuron pathology. (p134, p147)",
+    "questionIds": [],
+    "recallKeys": [
+      "9s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p134",
+    "page": 134
+  },
+  {
+    "id": "ch9-study-17",
+    "chapter": "9",
+    "front": "What separates transcortical motor aphasia from Broca aphasia?",
+    "back": "Both are nonfluent with good comprehension, but repetition is normal in transcortical motor aphasia and impaired in Broca aphasia. The transcortical motor lesion lies in the supplementary motor area or the anterior watershed zone. (p138; Harrison 22e, p202)",
+    "questionIds": [],
+    "recallKeys": [
+      "9s:17"
+    ],
+    "fromRecall": true,
+    "anchor": "p138",
+    "page": 138
+  },
+  {
+    "id": "ch9-study-18",
+    "chapter": "9",
+    "front": "Which findings point to Charles Bonnet syndrome rather than dementia with Lewy bodies?",
+    "back": "Visual loss, insight that the images are unreal, a clear sensorium, and no progressive dementia, fluctuations, parkinsonism or REM sleep behavior disorder. (p141, p942)",
+    "questionIds": [],
+    "recallKeys": [
+      "9s:18"
+    ],
+    "fromRecall": true,
+    "anchor": "p141",
+    "page": 141
+  },
+  {
+    "id": "ch9-study-19",
+    "chapter": "9",
+    "front": "Where does the Weber test lateralize in conductive and in sensorineural hearing loss?",
+    "back": "To the abnormal ear in conductive loss and to the normal ear in sensorineural loss; in the Rinne test bone conduction beats air conduction only in conductive loss. (p144)",
+    "questionIds": [],
+    "recallKeys": [
+      "9s:19"
+    ],
+    "fromRecall": true,
+    "anchor": "p144",
+    "page": 144
+  },
+  {
+    "id": "ch9-study-20",
+    "chapter": "9",
+    "front": "Which facial findings place a facial palsy in the nerve rather than the brain?",
+    "back": "Inability to close the eye and to wrinkle the forehead on the affected side. A central lesion spares the forehead and largely spares eye closure, because the upper face receives fibres from both hemispheres. (p143; Harrison 22e, p3555)",
+    "questionIds": [],
+    "recallKeys": [
+      "9s:20"
+    ],
+    "fromRecall": true,
+    "anchor": "p143",
+    "page": 143
+  },
+  {
+    "id": "ch9-study-21",
+    "chapter": "9",
+    "front": "What are the usual frequencies of rest, essential and cerebellar intention tremor?",
+    "back": "Rest tremor of Parkinson disease about 4–7 Hz, essential tremor 6–10 Hz, and cerebellar intention tremor below 5 Hz; the chapter's movement table prints 3–5 Hz for rest tremor and 10–15 Hz for the other two. (p137; Harrison 22e, p3509)",
+    "questionIds": [],
+    "recallKeys": [
+      "9s:21"
+    ],
+    "fromRecall": true,
+    "anchor": "p137",
+    "page": 137
+  },
+  {
+    "id": "ch9-study-22",
+    "chapter": "9",
+    "front": "How common is delirium in hospitalized older patients?",
+    "back": "The chapter says up to 20% of hospitalized patients, but Hazzard's delirium chapter gives 7% to 80% prevalence and 8% to 82% incidence by setting, and Harrison 22e up to 40% of hospitalized older patients. (p148, p880)",
+    "questionIds": [],
+    "recallKeys": [
+      "9s:22"
+    ],
+    "fromRecall": true,
+    "anchor": "p148",
+    "page": 148
   },
   {
     "id": "ch16-study-1",
@@ -14661,6 +14752,201 @@
     "page": 1140
   },
   {
+    "id": "ch89-study-recall-1",
+    "chapter": "89",
+    "front": "When should screening mammography be considered in women aged 75 and older?",
+    "back": "Consider annual or biennial screening when estimated life expectancy is more than 10 years; with a life expectancy of 5 to 10 years, screening is not likely to improve breast cancer mortality, and the decision is individualized through shared decision-making (p1397). The chapter words the threshold \"at least 10 years\"; its Chapter 11 (p161) and Walter and Schonberg (JAMA 2014) say more than 10 years.",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1397",
+    "page": 1397
+  },
+  {
+    "id": "ch89-study-recall-2",
+    "chapter": "89",
+    "front": "Which reproductive and lifestyle factors increase the risk of breast cancer?",
+    "back": "Among others, early menarche, first birth after age 30, late menopause, dense breast tissue, postmenopausal obesity, prolonged combined hormone replacement therapy (not estrogen alone; the chapter lists \"postmenopausal estrogen replacement therapy\", and Harrison 22e, p633, corrects it), moderate-to-excessive alcohol use and possibly smoking; most carry relative risks of about 1.1 to more than 4 (p1396).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1396",
+    "page": 1396
+  },
+  {
+    "id": "ch89-study-recall-3",
+    "chapter": "89",
+    "front": "Which features may preclude breast-conserving surgery?",
+    "back": "Two or more gross tumors in separate quadrants, a large tumor-to-breast ratio (mass more than 5 cm), diffuse suspicious microcalcifications, prior therapeutic irradiation to the chest, and persistently positive margins despite re-excision (p1400).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1400",
+    "page": 1400
+  },
+  {
+    "id": "ch89-study-recall-4",
+    "chapter": "89",
+    "front": "In which older women is it generally acceptable to omit axillary assessment?",
+    "back": "In the chapter, women aged 70 or older with a small (2 cm or less), clinically node-negative, estrogen receptor (ER)-positive cancer who will take adjuvant endocrine therapy for at least 5 years (p1400). Current practice (ASCO 2025): no routine sentinel node biopsy in selected postmenopausal patients aged 50 or older with a negative axillary ultrasound and a grade 1–2, 2 cm or smaller, hormone receptor-positive, HER2-negative cancer treated with breast conservation.",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1400",
+    "page": 1400
+  },
+  {
+    "id": "ch89-study-recall-5",
+    "chapter": "89",
+    "front": "Which older women may be spared radiotherapy after breast-conserving surgery, and what is the cost in recurrence?",
+    "back": "Women with hormone receptor-positive, node-negative cancers of 3 cm or less who are willing to take adjuvant endocrine therapy; overall survival is similar (no significant difference in the trials; the chapter says \"identical\"), but 10-year in-breast recurrence is about 10% without radiation versus 2% to 3% with it (p1400).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1400",
+    "page": 1400
+  },
+  {
+    "id": "ch89-study-recall-6",
+    "chapter": "89",
+    "front": "What is the first treatment for hormone receptor-positive metastatic breast cancer?",
+    "back": "Unless metastases are rapidly progressive or life-threatening, all such women should have an initial trial of endocrine therapy, usually an aromatase inhibitor plus a CDK4/6 inhibitor, with monitoring for myelosuppression or diarrhea (p1403; Harrison 22e, p640).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1403",
+    "page": 1403
+  },
+  {
+    "id": "ch89-study-recall-7",
+    "chapter": "89",
+    "front": "Apart from myelosuppression and nausea, which toxicity does cyclophosphamide cause?",
+    "back": "Cystitis, from its metabolite acrolein, sometimes hemorrhagic, so hydration is maintained (cyclophosphamide causes myelosuppression, nausea and vomiting, and cystitis) (p1404; Harrison 22e, p563).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1404",
+    "page": 1404
+  },
+  {
+    "id": "ch89-study-recall-8",
+    "chapter": "89",
+    "front": "What are the listed toxicities of trastuzumab, and how is the heart monitored?",
+    "back": "Cardiomyopathy and infusion reactions (p1404). Assess the left ventricular ejection fraction before starting and at regular intervals during treatment (every 3 months in the label), most carefully after anthracyclines (Herceptin label, 2026; Harrison 22e, p638).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1404",
+    "page": 1404
+  },
+  {
+    "id": "ch89-study-recall-9",
+    "chapter": "89",
+    "front": "How do the side effects of aromatase inhibitors and tamoxifen differ?",
+    "back": "Aromatase inhibitors (anastrozole, letrozole, exemestane) cause hot flashes, arthralgias and bone mineral density loss, so fracture risk is assessed at the start; tamoxifen causes hot flashes and vaginal effects, with rare thrombosis and endometrial hyperplasia or carcinoma (p1404).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1404",
+    "page": 1404
+  },
+  {
+    "id": "ch89-study-recall-10",
+    "chapter": "89",
+    "front": "What do the breast cancer prevention trials of estrogen-lowering drugs show, and which older women should be considered for preventive therapy?",
+    "back": "Selective estrogen receptor modulators and aromatase inhibitors lower incidence by about half, but no survival advantage has been shown; the authors consider only a few high-risk older women with an estimated life expectancy of at least 10 years (their own threshold, separate from the screening rule) (p1405).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1405",
+    "page": 1405
+  },
+  {
+    "id": "ch89-study-recall-11",
+    "chapter": "89",
+    "front": "Which two CARG-BC predictors carry the most points, and what totals define low, intermediate and high risk?",
+    "back": "Planned treatment longer than 3 months and one or more falls in the past 6 months, 4 points each; a planned anthracycline adds only 1. Low 0 to 5, intermediate 6 to 11, high 12 or more, in patients aged 65 and older (p1402–p1403).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1402",
+    "page": 1402
+  },
+  {
+    "id": "ch89-study-recall-12",
+    "chapter": "89",
+    "front": "Why is axillary staging generally not done for ductal carcinoma in situ, and when may excision alone suffice?",
+    "back": "Axillary dissection or sentinel node biopsy finds metastases in less than 1%. Excision alone, without radiation, may suit lesions smaller than 2.5 cm with margins of more than 1 cm (p1399).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1399",
+    "page": 1399
+  },
+  {
+    "id": "ch89-study-recall-13",
+    "chapter": "89",
+    "front": "When is radiation recommended after mastectomy, and what does it achieve?",
+    "back": "For a primary tumor larger than 5 cm or four or more positive nodes, and reasonably for any node-positive cancer; it lowers local recurrence by 70% and improves breast cancer–specific survival (p1400).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1400",
+    "page": 1400
+  },
+  {
+    "id": "ch89-study-recall-14",
+    "chapter": "89",
+    "front": "A man with ER-positive breast cancer cannot take tamoxifen because of a previous pulmonary embolism. What adjuvant endocrine therapy fits?",
+    "back": "An aromatase inhibitor together with gonadal suppression by a GnRH agonist or antagonist; an aromatase inhibitor alone is not the alternative. Tamoxifen remains the preferred agent when it can be given (p1406; Harrison 22e, p639; ASCO male breast cancer guideline, 2020).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1406",
+    "page": 1406
+  },
+  {
+    "id": "ch89-study-recall-15",
+    "chapter": "89",
+    "front": "What is the follow-up schedule after early breast cancer, and which routine tests are not done?",
+    "back": "History and examination every 3 to 6 months in years 1 to 3, every 6 to 12 months in years 3 to 5, then yearly; yearly mammography; a yearly gynecologic examination for women on tamoxifen with an intact uterus. No routine blood tests, tumor markers or imaging in asymptomatic survivors (p1405).",
+    "questionIds": [],
+    "recallKeys": [
+      "89s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1405",
+    "page": 1405
+  },
+  {
     "id": "ch85-study-1",
     "chapter": "85",
     "front": "Which antihypertensive drug class in Table 85-2 promotes GERD by reducing LES pressure?",
@@ -15054,7 +15340,7 @@
     "id": "ch107-study-1",
     "chapter": "107",
     "front": "Why might HIV diagnosis be delayed in an older person?",
-    "back": "Symptoms such as fatigue, weight loss or anemia can be attributed to other illnesses, and clinicians or patients may underestimate exposure risk. (p1719–1720)",
+    "back": "The presentation is often subtle or nonspecific (anemia, fatigue, weight loss, pneumonia), and doctors and patients both underestimate the risk in older adults; some patients assume routine blood tests include HIV. (p1719–1720)",
     "questionIds": [],
     "recallKeys": [
       "107s:1"
@@ -15067,7 +15353,7 @@
     "id": "ch107-study-2",
     "chapter": "107",
     "front": "What findings can prompt diagnostic HIV testing independent of routine screening age?",
-    "back": "Examples include unexplained cytopenias, oral candidiasis, neuropathy, recurrent pneumonia or another HIV-associated illness. (p1720)",
+    "back": "Unexplained anemia, leukopenia, pancytopenia, transaminitis or hyperproteinemia; new peripheral neuropathy, oral candidiasis, herpes zoster, recurrent bacterial pneumonia or anal cancer; any AIDS-associated condition; debilitating fatigue, weight loss or cognitive change. (p1720)",
     "questionIds": [],
     "recallKeys": [
       "107s:2"
@@ -15080,7 +15366,7 @@
     "id": "ch107-study-3",
     "chapter": "107",
     "front": "Should treatment wait for CD4 decline in newly diagnosed HIV?",
-    "back": "ART is recommended regardless of CD4+ count, started as soon as possible, with the best long-term prognosis if the count stays above 500 cells/µL. Older adults suppress the virus well but recover CD4+ cells more slowly. (p1720–1721)",
+    "back": "No. ART is recommended regardless of CD4+ count, as soon as possible, with the best long-term prognosis if the count stays above 500 cells/µL. Older adults suppress the virus well but may recover CD4 cells more slowly. (p1720–1721)",
     "questionIds": [],
     "recallKeys": [
       "107s:3"
@@ -15093,7 +15379,7 @@
     "id": "ch107-study-4",
     "chapter": "107",
     "front": "What factors influence ART selection in an older adult?",
-    "back": "Consider comorbidities, existing organ injury, concomitant medications, likely resistance, patient preference and cost. (p1721)",
+    "back": "Likely resistance (genotype if available), cost, patient preference, comorbidities, existing organ injury and expected toxicity, and concomitant medicines, chosen with an experienced HIV clinician. (p1721)",
     "questionIds": [],
     "recallKeys": [
       "107s:4"
@@ -15106,7 +15392,7 @@
     "id": "ch107-study-5",
     "chapter": "107",
     "front": "How do accelerated and accentuated comorbidity differ?",
-    "back": "Accelerated describes earlier onset. Accentuated describes higher prevalence compared with peers. Both influence screening and follow-up. (p1721)",
+    "back": "Accelerated means onset many years earlier than in uninfected peers (may change screening: bone density, falls, frailty, some cancers). Accentuated means much higher prevalence (calls for vigilant monitoring: cardiovascular disease, certain cancers). (p1721)",
     "questionIds": [],
     "recallKeys": [
       "107s:5"
@@ -15119,20 +15405,20 @@
     "id": "ch107-study-6",
     "chapter": "107",
     "front": "What causes shingles decades after chickenpox?",
-    "back": "Reactivation of a person's latent varicella-zoster virus. Aging and impaired cellular immunity increase risk. (p1725)",
+    "back": "Reactivation of the person's own latent varicella-zoster virus from a dorsal sensory or cranial nerve ganglion. Increasing age and impaired cellular immunity are the strongest risk factors. (p1724–1725)",
     "questionIds": [],
     "recallKeys": [
       "107s:6"
     ],
     "fromRecall": true,
-    "anchor": "p1725",
-    "page": 1725
+    "anchor": "p1724",
+    "page": 1724
   },
   {
     "id": "ch107-study-7",
     "chapter": "107",
     "front": "Which autoimmune disease is explicitly listed among zoster risk conditions?",
-    "back": "Systemic lupus erythematosus. Transplant, hematologic malignancy, HIV and immunosuppressive medicines are additional settings. (p1725)",
+    "back": "Systemic lupus erythematosus. HIV, Hodgkin and non-Hodgkin lymphoma, leukemia, stem cell or solid organ transplant and immunosuppressive medicines are the other listed settings. (p1725)",
     "questionIds": [],
     "recallKeys": [
       "107s:7"
@@ -15145,7 +15431,7 @@
     "id": "ch107-study-8",
     "chapter": "107",
     "front": "How can zoster mimic a noncutaneous disease?",
-    "back": "Dermatomal pain or hypersensitivity can precede visible lesions and mimic visceral, cardiac or neurologic pain. Zoster sine herpete can occur without rash. (p1726)",
+    "back": "Dermatomal pain, burning or hyperesthesia can precede the rash by several days and mimic pleurisy, myocardial infarction, cholecystitis, appendicitis, renal colic, disk disease, glaucoma or trigeminal neuralgia. Zoster sine herpete never develops a rash. (p1726)",
     "questionIds": [],
     "recallKeys": [
       "107s:8"
@@ -15158,7 +15444,7 @@
     "id": "ch107-study-9",
     "chapter": "107",
     "front": "When might the clinical appearance alone be insufficient?",
-    "back": "To distinguish zoster from herpes simplex virus (HSV), when organ involvement is suspected, and for atypical presentations, particularly in immunocompromised hosts; PCR of vesicle fluid is the preferred test. (p1727)",
+    "back": "To distinguish zoster from herpes simplex virus (HSV), when organ involvement is suspected, and for atypical presentations, particularly in immunocompromised hosts. PCR of vesicle fluid is the preferred test. (p1727)",
     "questionIds": [],
     "recallKeys": [
       "107s:9"
@@ -15171,7 +15457,7 @@
     "id": "ch107-study-10",
     "chapter": "107",
     "front": "What defines postherpetic neuralgia in this chapter?",
-    "back": "Pain persisting at least 90 days after onset of the rash. (p1725)",
+    "back": "Pain 90 or more days after rash onset. (p1725)",
     "questionIds": [],
     "recallKeys": [
       "107s:10"
@@ -15184,7 +15470,7 @@
     "id": "ch107-study-11",
     "chapter": "107",
     "front": "What should prompt ophthalmology involvement?",
-    "back": "Ophthalmic zoster with ocular symptoms or findings, including painful visual change, because corneal and intraocular inflammation can threaten sight. (p1726–1728)",
+    "back": "Ophthalmic zoster with ocular involvement, such as eye pain or blurred vision with a forehead or facial rash: corneal and intraocular inflammation can threaten sight, and blindness occurs in patients who did not receive antivirals. (p1726–1728)",
     "questionIds": [],
     "recallKeys": [
       "107s:11"
@@ -15197,7 +15483,7 @@
     "id": "ch107-study-12",
     "chapter": "107",
     "front": "Can ocular involvement still warrant antiviral treatment after three days?",
-    "back": "Yes. Ophthalmic zoster and continuing new vesicles are exceptions to the trial-based 72-hour window. (p1727)",
+    "back": "Yes. Ophthalmic zoster and continuing new vesicle formation are exceptions to the 72-hour threshold drawn from the trials. (p1727)",
     "questionIds": [],
     "recallKeys": [
       "107s:12"
@@ -15210,7 +15496,7 @@
     "id": "ch107-study-13",
     "chapter": "107",
     "front": "What acyclovir regimen is listed for immunocompetent adults with cranial nerve involvement?",
-    "back": "Oral acyclovir 800 mg five times a day for seven days, with renal adjustment. Oral valacyclovir or famciclovir are less frequent alternatives. (p1727)",
+    "back": "Oral acyclovir 800 mg five times a day for 7 days, adjusted for renal function. Valacyclovir 1 g or famciclovir 500 mg every 8 hours for 7 days are less frequent alternatives. (p1727)",
     "questionIds": [],
     "recallKeys": [
       "107s:13"
@@ -15236,7 +15522,7 @@
     "id": "ch107-study-15",
     "chapter": "107",
     "front": "What should patients expect after recombinant vaccination?",
-    "back": "Injection-site pain and systemic symptoms (myalgia, fatigue, headache, shivering, fever) are common; about one in six have a reaction that prevents normal activity, usually for 1 to 3 days. Serious adverse events were similar with vaccine and placebo. (p1728–1730)",
+    "back": "Injection-site pain, redness and swelling, and systemic symptoms such as myalgia, fatigue, headache, shivering or fever; about one in six have a reaction that prevents normal activity, usually for 1 to 3 days. Serious adverse events were similar with vaccine and placebo. (p1728–1730)",
     "questionIds": [],
     "recallKeys": [
       "107s:15"
@@ -15244,6 +15530,71 @@
     "fromRecall": true,
     "anchor": "p1728",
     "page": 1728
+  },
+  {
+    "id": "ch107-study-16",
+    "chapter": "107",
+    "front": "Which patients with zoster need intravenous acyclovir, and at what dose?",
+    "back": "Severely immunocompromised hosts (transplant recipients; cancer, particularly lymphoproliferative malignancy such as CLL, even untreated) and anyone with disseminated zoster: 10 mg/kg every 8 hours (700 mg at 70 kg), infused over 1 hour with hydration, the interval lengthened when creatinine clearance is 50 mL/min/1.73 m² or less. (p1727; Harrison 22e, pp852, 1486, 1507)",
+    "questionIds": [],
+    "recallKeys": [
+      "107s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p1727",
+    "page": 1727
+  },
+  {
+    "id": "ch107-study-17",
+    "chapter": "107",
+    "front": "Why is oral valacyclovir wrong for disseminated zoster in an immunocompromised host?",
+    "back": "It is labeled for zoster in immunocompetent adults; its efficacy and safety in disseminated zoster and in immunocompromised patients are not established. Oral therapy is for mild disease with transient immune suppression, or to finish a course after response to IV acyclovir. (Table 107-1, p1727; IDSA 2014; valacyclovir label)",
+    "questionIds": [],
+    "recallKeys": [
+      "107s:17"
+    ],
+    "fromRecall": true,
+    "anchor": "p1727",
+    "page": 1727
+  },
+  {
+    "id": "ch107-study-18",
+    "chapter": "107",
+    "front": "What is the recombinant zoster vaccine recommendation for immunocompromised adults today?",
+    "back": "Two doses for adults aged 19 or older who are or will be immunodeficient or immunosuppressed; the second dose can be given 1 to 2 months after the first when a shorter schedule helps (ACIP, 2022). The book's position, no ACIP recommendation, was the practice of its time. (p1730)",
+    "questionIds": [],
+    "recallKeys": [
+      "107s:18"
+    ],
+    "fromRecall": true,
+    "anchor": "p1730",
+    "page": 1730
+  },
+  {
+    "id": "ch107-study-19",
+    "chapter": "107",
+    "front": "What efficacy did RZV show by age, and what does the book's efficacy chart misprint?",
+    "back": "96.6% at 50 to 59, 97.4% at 60 to 69, 91.3% at 70 to 79 and 91.4% at 80 or older. The figure prints 97.2% (the overall ZOE-50 value) over 50 to 59 and 96.6% over 60 to 69. (p1728–1729; Shingrix label, 2026)",
+    "questionIds": [],
+    "recallKeys": [
+      "107s:19"
+    ],
+    "fromRecall": true,
+    "anchor": "p1728",
+    "page": 1728
+  },
+  {
+    "id": "ch107-study-20",
+    "chapter": "107",
+    "front": "In Israel, from what age is Shingrix in the health basket?",
+    "back": "From 65, and from 18 for immunocompromised people at risk, with a co-payment; it is recommended above 50 and needs a prescription and referral (Health Ministry; compare the book's US recommendation from age 50, p1729).",
+    "questionIds": [],
+    "recallKeys": [
+      "107s:20"
+    ],
+    "fromRecall": true,
+    "anchor": "p1729",
+    "page": 1729
   },
   {
     "id": "ch78-study-recall-1",
@@ -15509,7 +15860,7 @@
     "id": "ch90-study-1",
     "chapter": "90",
     "front": "Why can an elevated PSA be difficult to interpret?",
-    "back": "Benign enlargement, inflammation and infection can raise it. Conversely, a value below 4 ng/mL cannot exclude cancer. (p1412)",
+    "back": "Benign enlargement, inflammation and infection can raise it, because PSA is prostate-specific rather than cancer-specific. Conversely, a value below 4 ng/mL cannot exclude cancer: 15% of men with a normal PSA have prostate cancer and 2% have high-grade cancer (p1412).",
     "questionIds": [],
     "recallKeys": [
       "90s:1"
@@ -15522,7 +15873,7 @@
     "id": "ch90-study-2",
     "chapter": "90",
     "front": "What information should influence the decision to investigate a possible localized tumor?",
-    "back": "Life expectancy, comorbidity, tumor risk, patient preferences and the effect of diagnosis and treatment on baseline quality of life. (p1409–1412)",
+    "back": "Life expectancy, comorbidity, tumor risk, patient preferences and the effect of diagnosis and treatment on baseline quality of life (p1409–1412).",
     "questionIds": [],
     "recallKeys": [
       "90s:2"
@@ -15535,7 +15886,7 @@
     "id": "ch90-study-3",
     "chapter": "90",
     "front": "How do active surveillance and watchful waiting differ?",
-    "back": "Surveillance monitors for progression while preserving an option for curative treatment. Watchful waiting anticipates palliation if symptoms develop. (p1414)",
+    "back": "Active surveillance monitors for progression with scheduled PSA, examination, MRI and biopsy, while preserving an option for curative treatment. Watchful waiting has no surveillance testing and anticipates palliation if symptoms develop (p1414).",
     "questionIds": [],
     "recallKeys": [
       "90s:3"
@@ -15548,7 +15899,7 @@
     "id": "ch90-study-4",
     "chapter": "90",
     "front": "What surveillance schedule is described in the book?",
-    "back": "PSA every three months, DRE every six months and further biopsy as warranted by findings (p1414). Current AUA/ASTRO 2022: PSA no more often than every six months, DRE every one to two years, MRI with periodic biopsy.",
+    "back": "PSA every three months, DRE every six months and further biopsy as warranted by the findings, as often as once a year (p1414). Current practice (AUA/ASTRO 2022): PSA no more often than every six months, DRE every one to two years, and MRI with periodic biopsy.",
     "questionIds": [],
     "recallKeys": [
       "90s:4"
@@ -15561,7 +15912,7 @@
     "id": "ch90-study-5",
     "chapter": "90",
     "front": "Which patient features support considering radical prostatectomy?",
-    "back": "Organ-confined disease, life expectancy exceeding ten years and absence of surgical contraindications, considered with treatment preferences. (p1414)",
+    "back": "Organ-confined disease, a life expectancy of more than ten years and no surgical contraindication, considered with the man's treatment preferences (p1414).",
     "questionIds": [],
     "recallKeys": [
       "90s:5"
@@ -15574,7 +15925,7 @@
     "id": "ch90-study-6",
     "chapter": "90",
     "front": "What can a new severe backache signal in prostate cancer?",
-    "back": "Spinal cord compression. Pain often precedes neurologic deficits, so a normal examination does not settle the question. (p1416)",
+    "back": "Spinal cord compression. Pain often precedes neurologic deficits, so a normal examination does not settle the question: obtain MRI (or CT myelography) without delay and start corticosteroids until compression is excluded (p1416).",
     "questionIds": [],
     "recallKeys": [
       "90s:6"
@@ -15587,7 +15938,7 @@
     "id": "ch90-study-7",
     "chapter": "90",
     "front": "What needs evaluation when a weight-bearing bone metastasis becomes painful?",
-    "back": "Risk of impending fracture. Arrange immediate surgical and radiation consultation alongside pain management. (p1416)",
+    "back": "Risk of impending fracture: an x-ray, non-weight-bearing status, and immediate surgical and radiation oncology consultation alongside pain management (p1416).",
     "questionIds": [],
     "recallKeys": [
       "90s:7"
@@ -15600,7 +15951,7 @@
     "id": "ch90-study-8",
     "chapter": "90",
     "front": "What is the therapeutic aim of ADT in advanced hormone-sensitive disease?",
-    "back": "Reduce testosterone stimulation of cancer growth. Medical or surgical castration can achieve this and help palliate symptomatic disease. (p1416)",
+    "back": "To reduce testosterone stimulation of cancer growth. Medical or surgical castration can achieve this and help palliate symptomatic disease (p1416). Current practice: in a fit man presenting with metastatic disease, ADT is combined with an androgen-receptor pathway inhibitor (EAU 2026).",
     "questionIds": [],
     "recallKeys": [
       "90s:8"
@@ -15613,7 +15964,7 @@
     "id": "ch90-study-9",
     "chapter": "90",
     "front": "Why cover an LHRH agonist with an antiandrogen in metastatic disease?",
-    "back": "An initial testosterone surge can worsen symptoms. The book starts coverage seven to ten days beforehand and continues it for at least thirty days in total (p1416). An LHRH antagonist (degarelix, relugolix) or orchiectomy causes no flare and is preferred when cord compression or bladder outlet obstruction is impending (EAU 2026).",
+    "back": "An initial testosterone surge can worsen symptoms. The book starts cover seven to ten days beforehand and continues it for at least thirty days in total (p1416). An LHRH antagonist (degarelix, relugolix) or orchiectomy causes no flare and is preferred when cord compression or bladder outlet obstruction is impending (EAU 2026).",
     "questionIds": [],
     "recallKeys": [
       "90s:9"
@@ -15626,7 +15977,7 @@
     "id": "ch90-study-10",
     "chapter": "90",
     "front": "Which skeletal consequence of ADT is distinct from metastasis?",
-    "back": "Reduced bone mineral density with an increased fracture risk. Consider bone-density testing and measures to protect bone health. (p1417)",
+    "back": "Reduced bone mineral density (a 2% to 3% fall a year early in treatment) with an increased fracture risk. Consider bone-density testing and measures to protect bone health (p1417).",
     "questionIds": [],
     "recallKeys": [
       "90s:10"
@@ -15639,7 +15990,7 @@
     "id": "ch90-study-11",
     "chapter": "90",
     "front": "Which bisphosphonate has demonstrated benefit for bone metastases in the chapter's comparison?",
-    "back": "Zoledronic acid. The comparison is among bisphosphonates tested in advanced prostate cancer. (p1418)",
+    "back": "Zoledronic acid. The comparison is among bisphosphonates tested in advanced prostate cancer, and the benefit is fewer skeletal-related events in castration-resistant disease, not a direct effect on the cancer (p1418; Harrison 22e, p703).",
     "questionIds": [],
     "recallKeys": [
       "90s:11"
@@ -15652,7 +16003,7 @@
     "id": "ch90-study-12",
     "chapter": "90",
     "front": "What should be assessed before zoledronic acid?",
-    "back": "Renal function (creatinine clearance sets the dose, creatinine before each dose; not recommended in severe renal impairment) and dental health, because renal toxicity and osteonecrosis of the jaw are concerns. (p1418; zoledronic acid label, 2026)",
+    "back": "Renal function and dental health, because renal toxicity and osteonecrosis of the jaw are concerns (p1418). The dose is set by creatinine clearance, creatinine is checked before each dose, and the drug is not recommended in severe renal impairment (zoledronic acid label, 2026).",
     "questionIds": [],
     "recallKeys": [
       "90s:12"
@@ -15665,7 +16016,7 @@
     "id": "ch90-study-13",
     "chapter": "90",
     "front": "What does denosumab target, and what outcome did the comparison assess?",
-    "back": "It targets RANK ligand. The comparison with zoledronic acid assessed prevention of skeletal-related events in men with metastatic castration-resistant disease (p1418); denosumab was noninferior and delayed the first event longer, with similar survival.",
+    "back": "It targets RANK ligand. The comparison with zoledronic acid assessed prevention of skeletal-related events in men with metastatic castration-resistant disease (p1418); denosumab was noninferior and delayed the first event longer, with similar survival (Fizazi 2011).",
     "questionIds": [],
     "recallKeys": [
       "90s:13"
@@ -15678,7 +16029,7 @@
     "id": "ch90-study-14",
     "chapter": "90",
     "front": "How do the book's descriptions of docetaxel and mitoxantrone differ?",
-    "back": "Docetaxel demonstrated survival benefit in castration-resistant disease. Mitoxantrone with prednisone can palliate symptoms without a demonstrated survival advantage. (p1418)",
+    "back": "Docetaxel demonstrated survival benefit in castration-resistant disease. Mitoxantrone with prednisone can palliate symptoms without a demonstrated survival advantage, and cabazitaxel has replaced it as second-line chemotherapy (p1418).",
     "questionIds": [],
     "recallKeys": [
       "90s:14"
@@ -15691,7 +16042,7 @@
     "id": "ch90-study-15",
     "chapter": "90",
     "front": "How can local radiotherapy help a patient on systemic treatment?",
-    "back": "It can relieve focal bone pain and may help prevent an impending pathologic fracture. Local and systemic treatment serve different purposes. (p1419)",
+    "back": "It can relieve focal bone pain and may help prevent an impending pathologic fracture. Local and systemic treatment serve different purposes (p1419).",
     "questionIds": [],
     "recallKeys": [
       "90s:15"
@@ -15699,6 +16050,58 @@
     "fromRecall": true,
     "anchor": "p1419",
     "page": 1419
+  },
+  {
+    "id": "ch90-study-16",
+    "chapter": "90",
+    "front": "Can denosumab be given safely to a man with bone metastases and a creatinine clearance below 30 mL/min?",
+    "back": "No: below 30 mL/min or on dialysis denosumab can cause severe, sometimes fatal hypocalcemia (boxed warning for Prolia). If it is used, correct hypocalcemia first, give calcium and vitamin D, and monitor calcium closely, especially in the first weeks; the book's statement that it can be used safely in renal insufficiency (p1418) is contradicted by both US labels (Xgeva and Prolia labels, 2026).",
+    "questionIds": [],
+    "recallKeys": [
+      "90s:16"
+    ],
+    "fromRecall": true,
+    "anchor": "p1418",
+    "page": 1418
+  },
+  {
+    "id": "ch90-study-17",
+    "chapter": "90",
+    "front": "How is biochemical recurrence defined after radical prostatectomy and after external beam radiation?",
+    "back": "After prostatectomy: a PSA of 0.2 ng/mL or more and rising on two or more measurements. After EBRT: a rise of 2 ng/mL or more above the nadir (nadir plus 2) (p1415).",
+    "questionIds": [],
+    "recallKeys": [
+      "90s:17"
+    ],
+    "fromRecall": true,
+    "anchor": "p1415",
+    "page": 1415
+  },
+  {
+    "id": "ch90-study-18",
+    "chapter": "90",
+    "front": "Which men need a PSA whatever the screening age limits?",
+    "back": "Men with symptoms that may come from prostate cancer, such as bone pain, hypercalcemia or symptomatic pelvic lymphadenopathy, because hormonal therapy can bring significant improvement (p1412).",
+    "questionIds": [],
+    "recallKeys": [
+      "90s:18"
+    ],
+    "fromRecall": true,
+    "anchor": "p1412",
+    "page": 1412
+  },
+  {
+    "id": "ch90-study-19",
+    "chapter": "90",
+    "front": "Gleason 3 + 4 and Gleason 4 + 3 both total 7: which grade groups are they?",
+    "back": "Gleason 3 + 4 is grade group 2 and 4 + 3 is grade group 3; the primary pattern carries the prognosis, and grade group 3 makes intermediate-risk disease unfavorable (p1412–1413).",
+    "questionIds": [],
+    "recallKeys": [
+      "90s:19"
+    ],
+    "fromRecall": true,
+    "anchor": "p1412",
+    "page": 1412
   },
   {
     "id": "ch69-study-1",

@@ -189,7 +189,7 @@ The neuropathologic hallmarks of AD include amyloid plaques, neurofibrillary tan
 
 ![Figure 59-1](hazzard8e_ch59_figure59-1.webp)
 
-> *FIGURE 59-1. Small section of the neocortex from a patient with Alzheimer disease showing two classical neuropathologic lesions of the disease. **A.** The modified silver staining shows one dense senile (amyloid) plaque indicated by three arrowheads. The plaque consists of aggregated extracellular deposits of amyloid β-peptide (Aβ) fragments surrounded by silver-positive dystrophic neurites. The arrow indicates a neuron containing neurofibrillary tangles, which appear as dark masses of abnormal filaments occupying most of the cytoplasm. **B.** The image shows higher magnification of two neurons containing neurofibrillary tangles ( _indicated by arrows_ ). (Reproduced with permission from Shahriar Salamat, MD, PhD, University of Wisconsin School of Medicine and Public Health, Department of Pathology and Laboratory Medicine.)*
+> *FIGURE 59-1. Small section of the neocortex from a patient with Alzheimer disease showing two classical neuropathologic lesions of the disease. **A.** The modified silver staining shows one dense senile (amyloid) plaque indicated by three arrowheads. The plaque consists of aggregated extracellular deposits of amyloid β-peptide (Aβ) fragments surrounded by silver-positive dystrophic neurites. The arrow indicates a neuron containing neurofibrillary tangles, which appear as dark masses of abnormal filaments occupying most of the cytoplasm. **B.** The image shows higher magnification of two neurons containing neurofibrillary tangles (_indicated by arrows_). (Reproduced with permission from Shahriar Salamat, MD, PhD, University of Wisconsin School of Medicine and Public Health, Department of Pathology and Laboratory Medicine.)*
 
 synapses in the neocortex, hippocampus, and other subcortical regions of the brain. The predominance of amyloid plaques versus neurofibrillary tangles or amyloid angiopathy can differ from one patient to another. However, neuronal/synaptic loss is a constant feature and eventually the direct cause of dementia. The distribution of the disease pathology seems to follow a region-specific pattern with amyloid plaques being more prevalent in the neocortex and neuronal/synaptic loss being more prevalent in the hippocampus, posterior cingulate, and corpus callosum—areas of the brain closely involved with memory formation and higher cortical activities. Finally, brains of persons with AD are also characterized by a diffuse and widespread invasion of reactive astrocytes, mostly concentrated in the hippocampus and around areas of neuronal loss. These astrocytic changes are not specific to AD and can be observed in other neurodegenerative disorders associated with inflammation and neurotoxic insults.
 
@@ -209,7 +209,7 @@ Aβ is a 39 to 43 amino acid hydrophobic peptide proteolytically released from a
 
 ![Figure 59-2](hazzard8e_ch59_figure59-2.webp)
 
-> *FIGURE 59-2. Generation of amyloid β-peptide (Aβ) from amyloid precursor protein (APP). APP is a type 1 membrane protein with a large extracellular domain, a single membrane-spanning domain, and a short cytoplasmic tail. The Aβ region of APP ( _in yellow_ ) includes the first 12 to 14 amino acids of the membrane domain. **(A)** Shows a schematic image of APP on the cell surface of a neuron, whereas **(B)** provides a closer view of APP processing. The initial enzymatic step for the generation of Aβ requires proteolysis of APP at β-site (amino acid 1 of the Aβ region). This event liberates a large N-terminal fragment (sβAPP) that is rapidly secreted into the extracellular milieu and a small C-terminal fragment (β-APP-CTF) of 99 amino acids (also called C99). The removal of sβAPP most likely induces a conformational change that allows subsequent cleavage by γ-secretase. Once generated, the Aβ peptides aggregate in the brain in the form of plaques. Further cleavage of β-APP-CTF at the site *[sic — ε-site, shown in Figure 59-2B]* liberates the signaling active APP intracellular domain (AICD). In addition to the above β/γ pathway, APP can also be cleaved at the α-site (between amino acids 16 and 17 of the Aβ region) precluding the generation of Aβ.*
+> *FIGURE 59-2. Generation of amyloid β-peptide (Aβ) from amyloid precursor protein (APP). APP is a type 1 membrane protein with a large extracellular domain, a single membrane-spanning domain, and a short cytoplasmic tail. The Aβ region of APP (_in yellow_) includes the first 12 to 14 amino acids of the membrane domain. **(A)** Shows a schematic image of APP on the cell surface of a neuron, whereas **(B)** provides a closer view of APP processing. The initial enzymatic step for the generation of Aβ requires proteolysis of APP at β-site (amino acid 1 of the Aβ region). This event liberates a large N-terminal fragment (sβAPP) that is rapidly secreted into the extracellular milieu and a small C-terminal fragment (β-APP-CTF) of 99 amino acids (also called C99). The removal of sβAPP most likely induces a conformational change that allows subsequent cleavage by γ-secretase. Once generated, the Aβ peptides aggregate in the brain in the form of plaques. Further cleavage of β-APP-CTF at the site *[sic — ε-site, shown in Figure 59-2B]* liberates the signaling active APP intracellular domain (AICD). In addition to the above β/γ pathway, APP can also be cleaved at the α-site (between amino acids 16 and 17 of the Aβ region) precluding the generation of Aβ.*
 
 complex containing presenilin, nicastrin, Aph-1, Pen-2, and CD147. The β-cleavage is the rate-limiting step and occurs before the γ-cleavage. It liberates a large N-terminal fragment of the protein (sβAPP) that is released in the extracellular milieu and a small (~12 kDa) membrane-anchored fragment called β-APP-CTF (or C99). The release of the large N-terminal domain allows subsequent γ-cleavage, and liberation of Aβ and the signaling of active intracellular domain (AICD) of APP (see **Figure 59-2** ). Generation of Aβ40 and Aβ42 results from γ-cleavage of Aβ at positions 40 and 42, respectively. The release of Aβ in the extracellular milieu is followed by oligomerization and aggregation in the form of fibrils and amyloid plaques. Additionally, small Aβ aggregates are also found in the soma of the neurons suggesting that the Aβ fragments can escape secretion and aggregate in the intracellular environment. The molecular
 
@@ -562,27 +562,27 @@ AD is the leading cause of dementia with 44 million individuals currently affect
 
 ## Further Reading
 
-- Albert MS, DeKosky ST, Dickson D, et al. The diagnosis of mild cognitive impairment due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_ . 2011;7(3):270–279.
+- Albert MS, DeKosky ST, Dickson D, et al. The diagnosis of mild cognitive impairment due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_. 2011;7(3):270–279.
 
-- Callahan CM, Boustani MA, Unverzagt FW, et al. Effectiveness of collaborative care for older adults with Alzheimer disease in primary care: a randomized controlled trial. _JAMA_ . 2006;295(18):2148–2157.
+- Callahan CM, Boustani MA, Unverzagt FW, et al. Effectiveness of collaborative care for older adults with Alzheimer disease in primary care: a randomized controlled trial. _JAMA_. 2006;295(18):2148–2157.
 
-- Cordell CB, Borson S, Boustani M, et al; Medicare Detection of Cognitive Impairment Workgroup. Alzheimer’s Association recommendations for operationalizing the detection of cognitive impairment during the Medicare Annual Wellness Visit in a primary care setting. _Alzheimers Dement_ . 2013;9(2):141–150.
+- Cordell CB, Borson S, Boustani M, et al; Medicare Detection of Cognitive Impairment Workgroup. Alzheimer’s Association recommendations for operationalizing the detection of cognitive impairment during the Medicare Annual Wellness Visit in a primary care setting. _Alzheimers Dement_. 2013;9(2):141–150.
 
-- Hyman BT, Phelps CH, Beach TG, et al. National Institute on Aging-Alzheimer’s Association guidelines for the neuropathologic assessment of Alzheimer’s disease. _Alzheimers Dement_ . 2012;8(1):1–13.
+- Hyman BT, Phelps CH, Beach TG, et al. National Institute on Aging-Alzheimer’s Association guidelines for the neuropathologic assessment of Alzheimer’s disease. _Alzheimers Dement_. 2012;8(1):1–13.
 
 - Jack CR Jr, Bennett DA, Blennow K, et al. NIA-AA Research Framework: Toward a biological definition of Alzheimer’s disease. _Alzheimers Dement._ 2018; 14(4):535–562.
 
-- Kales HC, Gitlin LN, Lyketsos CG; Detroit Expert Panel on Assessment and Management of Neuropsychiatric Symptoms of Dementia. Management of neuropsychiatric symptoms of dementia in clinical settings: recommendations from a multidisciplinary expert panel. _J Am Geriatr Soc_ . 2014;62(4):762–769.
+- Kales HC, Gitlin LN, Lyketsos CG; Detroit Expert Panel on Assessment and Management of Neuropsychiatric Symptoms of Dementia. Management of neuropsychiatric symptoms of dementia in clinical settings: recommendations from a multidisciplinary expert panel. _J Am Geriatr Soc_. 2014;62(4):762–769.
 
 - Livingston G, Huntley J, Sommerlad A, et al. Dementia prevention, intervention, and care: 2020 report of the Lancet Commission. _The Lancet._ 2020;396:413–446.
 
-- McKhann GM, Knopman DS, Chertkow H, et al. The diagnosis of dementia due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_ . 2011;7(3):263–269.
+- McKhann GM, Knopman DS, Chertkow H, et al. The diagnosis of dementia due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_. 2011;7(3):263–269.
 
-- Norton S, Matthews FE, Barnes DE, Yaffe K, Brayne C. Potential for primary prevention of Alzheimer’s disease: an analysis of population-based data. _Lancet Neurol_ . 2014;13(8):788–794.
+- Norton S, Matthews FE, Barnes DE, Yaffe K, Brayne C. Potential for primary prevention of Alzheimer’s disease: an analysis of population-based data. _Lancet Neurol_. 2014;13(8):788–794.
 
-- Sachdev PS, Blacker D, Blazer DG, et al. Classifying neurocognitive disorders: the DSM-5 approach. _Nat Rev Neurol_ . 2014;10(11):634–642.
+- Sachdev PS, Blacker D, Blazer DG, et al. Classifying neurocognitive disorders: the DSM-5 approach. _Nat Rev Neurol_. 2014;10(11):634–642.
 
-- Sperling RA, Aisen PS, Beckett LA, et al. Toward defining the preclinical stages of Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_ . 2011;7(3):280–292.
+- Sperling RA, Aisen PS, Beckett LA, et al. Toward defining the preclinical stages of Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_. 2011;7(3):280–292.
 
 <a id="p918"></a>**[p. 918]**
 
@@ -590,4 +590,4 @@ AD is the leading cause of dementia with 44 million individuals currently affect
 
 - US Food and Drug Administration Postmarket Drug Safety Information for Patients and Providers: Aducanumab (marketed as Aduhelm) Information. [https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/aducanumab-marketed-aduhelm-information](<https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761178s011lbl.pdf>)
 
-- Zetterberg H, Bendlin BB. Biomarkers for Alzheimer’s disease—preparing for a new era of disease-modifying therapies. _Molecular Psychiatry_ . 2021;26:296–308.
+- Zetterberg H, Bendlin BB. Biomarkers for Alzheimer’s disease—preparing for a new era of disease-modifying therapies. _Molecular Psychiatry_. 2021;26:296–308.

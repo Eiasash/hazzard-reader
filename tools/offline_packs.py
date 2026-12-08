@@ -104,6 +104,10 @@ def remove_replaced(root, previous_packs, packs):
         name = old['url']
         if name not in current and re.fullmatch(r'\./offline-packs/[\w-]+\.[0-9a-f]{64}\.bin', name):
             (directory / Path(name).name).unlink(missing_ok=True)
+    # A merge can bring in another branch's packs that were never in the previous list: drop every generated name not in this one.
+    for stale in directory.glob('*.bin'):
+        if './offline-packs/' + stale.name not in current and re.fullmatch(r'[\w-]+\.[0-9a-f]{64}\.bin', stale.name):
+            stale.unlink()
 
 
 def verify_pack_entries(pack, wire, entries):

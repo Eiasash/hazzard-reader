@@ -368,44 +368,44 @@ Because disability is common among older persons, rehabilitation is an important
 
 ## Further Reading
 
-- Anderson L, Sharp GA, Norton RJ, et al. Home-based versus centre-based cardiac rehabilitation. _Cochrane Database Syst Rev_ . 2017;6(6):CD007130.
+- Anderson L, Sharp GA, Norton RJ, et al. Home-based versus centre-based cardiac rehabilitation. _Cochrane Database Syst Rev_. 2017;6(6):CD007130.
 
-- Bourbeau J, Gagnon S, Ross B. Pulmonary rehabilitation. _Clin Chest Med_ . 2020;41:513–528.
+- Bourbeau J, Gagnon S, Ross B. Pulmonary rehabilitation. _Clin Chest Med_. 2020;41:513–528.
 
 - Gerhard-Herman MD, Gornik HL, Barrett C, et al. 2016 AHA/ACC guideline on the management of patients with lower extremity peripheral artery disease: a report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. _Circulation_ 2017;135(12):e686–e725.
 
-- Jette AM. Toward a common language for function, disability, and health. _Phys Ther_ . 2006;86(5):726–734.
+- Jette AM. Toward a common language for function, disability, and health. _Phys Ther_. 2006;86(5):726–734.
 
-- Kumar KR, Pina IL. Cardiac rehabilitation in older adults: new options. _Clin Cardiol_ . 2020;43:163–170.
+- Kumar KR, Pina IL. Cardiac rehabilitation in older adults: new options. _Clin Cardiol_. 2020;43:163–170.
 
-- Lee DJ, Costello MC. The effect of cognitive impairment on prosthesis use in older adults who underwent amputation due to vascular-related etiology: a systematic review of the literature. _Prosthet Orthot Int_ . 2018;42(2): 144–152.
+- Lee DJ, Costello MC. The effect of cognitive impairment on prosthesis use in older adults who underwent amputation due to vascular-related etiology: a systematic review of the literature. _Prosthet Orthot Int_. 2018;42(2): 144–152.
 
-- Lee KJ, Um SH, Kim YH. Postoperative rehabilitation after hip fracture: a literature review. _Hip Pelvis_ . 2020; 32(3):125–131.
+- Lee KJ, Um SH, Kim YH. Postoperative rehabilitation after hip fracture: a literature review. _Hip Pelvis_. 2020; 32(3):125–131.
 
-- Lindsay LR, Thompson DA, O’Dell MW. Updated approach to stroke rehabilitation. _Med Clin N Am_ . 2020; 104:199–211.
+- Lindsay LR, Thompson DA, O’Dell MW. Updated approach to stroke rehabilitation. _Med Clin N Am_. 2020; 104:199–211.
 
-- Marzetti E, Calvani R, Tosato M, et al. Physical activity and exercise as countermeasures to physical frailty and sarcopenia. _Aging Clin Exp Res_ . 2017;29(1):35–42.
+- Marzetti E, Calvani R, Tosato M, et al. Physical activity and exercise as countermeasures to physical frailty and sarcopenia. _Aging Clin Exp Res_. 2017;29(1):35–42.
 
-- McDonnell MN, Rischbieth B, Schammer TT, Seaforth C, Shaw AJ, Phillips AC. Lee Silverman Voice Treatment (LSVT)-BIG to improve motor function in people with Parkinson’s disease: a systematic review and meta-analysis. _Clin Rehab_ . 2018;32(5):607–618.
+- McDonnell MN, Rischbieth B, Schammer TT, Seaforth C, Shaw AJ, Phillips AC. Lee Silverman Voice Treatment (LSVT)-BIG to improve motor function in people with Parkinson’s disease: a systematic review and meta-analysis. _Clin Rehab_. 2018;32(5):607–618.
 
-- Mehrholz J, Thomas S, Elsner B. Treadmill training and body weight support for walking after stroke (Review). _Cochrane Database Syst Rev_ . 2017;8(8):CD002840.
+- Mehrholz J, Thomas S, Elsner B. Treadmill training and body weight support for walking after stroke (Review). _Cochrane Database Syst Rev_. 2017;8(8):CD002840.
 
-- Mora JC, Valencia WM. Exercise and older adults. _Clin Geriatr Med_ . 2018;34(1):145–162.
+- Mora JC, Valencia WM. Exercise and older adults. _Clin Geriatr Med_. 2018;34(1):145–162.
 
-- Peel C, Sawyer-Baker P, Roth DL, et al. Assessing mobility in older adults: the UAB Study of Aging Life-Space Assessment. _Phys Ther_ . 2005;85:1008–1019.
+- Peel C, Sawyer-Baker P, Roth DL, et al. Assessing mobility in older adults: the UAB Study of Aging Life-Space Assessment. _Phys Ther_. 2005;85:1008–1019.
 
-- Pereira AP, Marinho V, Gupta D, Magalhaes F, Ayres C, Teixeira S. Music therapy and dance as gait rehabilitation in patients with Parkinson disease: a review of evidence. _J Geriatr Psychiatry Neurol_ . 2019;32(1):49–56.
+- Pereira AP, Marinho V, Gupta D, Magalhaes F, Ayres C, Teixeira S. Music therapy and dance as gait rehabilitation in patients with Parkinson disease: a review of evidence. _J Geriatr Psychiatry Neurol_. 2019;32(1):49–56.
 
-- Rutherford RW, Jennings JM, Dennis DA. Enhancing recovery after total knee arthroplasty. _Orthop Clin N Am_ . 2017;48:391–400.
+- Rutherford RW, Jennings JM, Dennis DA. Enhancing recovery after total knee arthroplasty. _Orthop Clin N Am_. 2017;48:391–400.
 
-- Smith TO, Jepson P, Beswick A, et al. Assistive devices, hip precautions, environmental modifications and training to prevent dislocation and improve function after hip arthroplasty. _Cochrane Database Syst Rev_ . 2016;7(7):CD010815.
+- Smith TO, Jepson P, Beswick A, et al. Assistive devices, hip precautions, environmental modifications and training to prevent dislocation and improve function after hip arthroplasty. _Cochrane Database Syst Rev_. 2016;7(7):CD010815.
 
-- Stinear CM, Lang CE, Zeiler S, Byblow WD. Advances and challenges in stroke rehabilitation. _Lancet Neurol_ . 2020;19:348–360.
+- Stinear CM, Lang CE, Zeiler S, Byblow WD. Advances and challenges in stroke rehabilitation. _Lancet Neurol_. 2020;19:348–360.
 
-- Studenski SA, Perera S, Wallace D, et al. Physical performance measures in the clinical setting. _J Am Geriatr Soc_ . 2003;51(3):314.
+- Studenski SA, Perera S, Wallace D, et al. Physical performance measures in the clinical setting. _J Am Geriatr Soc_. 2003;51(3):314.
 
-- Treat-Jacobson D, McDermott MM, Bronas UG, et al. Optimal exercise programs for patients with peripheral artery disease. A scientific statement from the American Heart Association. _Circulation_ . 2019;139:e10–e33.
+- Treat-Jacobson D, McDermott MM, Bronas UG, et al. Optimal exercise programs for patients with peripheral artery disease. A scientific statement from the American Heart Association. _Circulation_. 2019;139:e10–e33.
 
-- Urits I, Seifert D, Seats A, et al. Treatment strategies and effective management of phantom limb-associated pain. _Curr Pain Headache Rep_ . 2019;23:64.
+- Urits I, Seifert D, Seats A, et al. Treatment strategies and effective management of phantom limb-associated pain. _Curr Pain Headache Rep_. 2019;23:64.
 
-- Winstein CJ, Stein J, Arena R, et al. Guidelines for adult stroke rehabilitation and recovery. _Stroke_ . 2016;47:e98–e169.
+- Winstein CJ, Stein J, Arena R, et al. Guidelines for adult stroke rehabilitation and recovery. _Stroke_. 2016;47:e98–e169.

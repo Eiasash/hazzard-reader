@@ -67,7 +67,7 @@ The cells involved in bone turnover are osteoclasts, osteoblasts, and osteocytes
 
 ![Figure 51-2](hazzard8e_ch51_figure51-2.webp)
 
-> *FIGURE 51-2. The cellular components of bone turnover. After the expression of specific transcription factors, mesenchymal precursors differentiate into osteoblasts. In contrast, osteoclasts differentiate from mononuclear precursors and act as bone-resorbing cells in the bone multicellular unit. After the completion of bone resorption, osteoclasts undergo apoptosis and are replaced by active osteoblasts responsible for forming new bone. Osteoblasts finally end as lining cells, as osteocytes embedded into the osteoid, or undergo apoptosis. Osteocytes are neuron-like cells representing end-stage osteoblast that have become embedded in the bone matrix (osteoid). (Reproduced with permission from Al Saedi A, Stupka N, Duque G. Pathogenesis of Osteoporosis. _Handb Exp Pharmacol_ . 2020;262:353–367.)*
+> *FIGURE 51-2. The cellular components of bone turnover. After the expression of specific transcription factors, mesenchymal precursors differentiate into osteoblasts. In contrast, osteoclasts differentiate from mononuclear precursors and act as bone-resorbing cells in the bone multicellular unit. After the completion of bone resorption, osteoclasts undergo apoptosis and are replaced by active osteoblasts responsible for forming new bone. Osteoblasts finally end as lining cells, as osteocytes embedded into the osteoid, or undergo apoptosis. Osteocytes are neuron-like cells representing end-stage osteoblast that have become embedded in the bone matrix (osteoid). (Reproduced with permission from Al Saedi A, Stupka N, Duque G. Pathogenesis of Osteoporosis. _Handb Exp Pharmacol_. 2020;262:353–367.)*
 
 <a id="p762"></a>**[p. 762]**
 
@@ -79,7 +79,7 @@ In contrast, osteoclasts belong to the macrophage lineage and express multiple v
 
 ![Figure 51-3](hazzard8e_ch51_figure51-3.webp)
 
-> *FIGURE 51-3. Factors that regulate bone cell differentiation and bone turnover. The Wnt signaling pathway is the most critical stimulator of osteoblastogenesis. Wnts activate β catenin, which translocates to the nucleus and stimulates the expression of osteogenic transcription factors such as RUNX2. Intermittent exposure to parathyroid hormone also has an osteogenic effect. Osteocytes regulate osteoblastogenesis via two major inhibitory factors, sclerostin and DKK1. Osteoclastogenesis is stimulated by the receptor activator of nuclear factor kappa-B ligand (RANKL), which is secreted by stromal cells and mature osteoblasts. Inflammatory factors such as TNFα and interleukins induce RANKL expression. In addition, adipocytes secrete adipokines and fatty acids that cause osteoblast and osteocyte apoptosis and induce osteoclast differentiation and activity. (Reproduced with permission from Feehan J, Al Saedi A, Duque G. Targeting fundamental aging mechanisms to treat osteoporosis. _Expert Opin Ther Targets_ . 2019;23[12]:1031–1039.)*
+> *FIGURE 51-3. Factors that regulate bone cell differentiation and bone turnover. The Wnt signaling pathway is the most critical stimulator of osteoblastogenesis. Wnts activate β catenin, which translocates to the nucleus and stimulates the expression of osteogenic transcription factors such as RUNX2. Intermittent exposure to parathyroid hormone also has an osteogenic effect. Osteocytes regulate osteoblastogenesis via two major inhibitory factors, sclerostin and DKK1. Osteoclastogenesis is stimulated by the receptor activator of nuclear factor kappa-B ligand (RANKL), which is secreted by stromal cells and mature osteoblasts. Inflammatory factors such as TNFα and interleukins induce RANKL expression. In addition, adipocytes secrete adipokines and fatty acids that cause osteoblast and osteocyte apoptosis and induce osteoclast differentiation and activity. (Reproduced with permission from Feehan J, Al Saedi A, Duque G. Targeting fundamental aging mechanisms to treat osteoporosis. _Expert Opin Ther Targets_. 2019;23[12]:1031–1039.)*
 
 <a id="p763"></a>**[p. 763]**
 
@@ -159,7 +159,7 @@ that a complex bone/muscle cross-talk system exerted via osteokines and adipokin
 
 ![Figure 51-6](hazzard8e_ch51_figure51-6.webp)
 
-> *FIGURE 51-6. Muscle-bone cross-talk (myokines, osteokines, adipokines) and the pathophysiology of osteosarcopenia. (Reproduced with permission from Kirk B, Zanker J, Duque G. Osteosarcopenia: epidemiology, diagnosis, and treatment-facts and numbers. _J Cachexia Sarcopenia Muscle_ . 2020;11[3]:609–618.)*
+> *FIGURE 51-6. Muscle-bone cross-talk (myokines, osteokines, adipokines) and the pathophysiology of osteosarcopenia. (Reproduced with permission from Kirk B, Zanker J, Duque G. Osteosarcopenia: epidemiology, diagnosis, and treatment-facts and numbers. _J Cachexia Sarcopenia Muscle_. 2020;11[3]:609–618.)*
 
 In addition to cellular changes, there are two major changes in calciotropic hormones that impact aging bone. Vitamin D levels decrease with age and reduce calcium absorption. Changes in the aging skin lessen the amount of 7-dehydrocholesterol, the precursor of cholecalciferol (vitamin D<sub>3</sub>), and its conversion rate. Furthermore, declining renal function leads to a reduction in the production and activity of 1-α-hydroxylase, the enzyme responsible for the activation of vitamin D<sub>3</sub>. Consequently, a negative calcium balance ensues, which activates the calcium sensor receptor in parathyroid glands. PTH is secreted as a physiologic response, stimulating osteoclast activity, maintaining normal serum calcium levels at the expense of bone mineralization. This theory of secondary hyperparathyroidism was once the definitive explanation for age-related bone loss. However, not all individuals with hypovitaminosis D exhibit secondary hyperparathyroidism. Therefore, it is just one of the elements of a syndrome that results in osteoporosis in older adults. However, this mechanism has been recently associated with additional important risk factors for fractures: sarcopenia and falls. Vitamin D and PTH appear to modulate neuromuscular function, particularly in frail older adults. Serum levels of 25(OH)-vitamin D lower than 35 nmol/L increase the risk of falls by 30%, which highly predisposes to fractures. Patients with serum levels between 35 and 80 nmol/L, which were considered normal in the past, are still at risk of falls, suggesting that the therapeutic goal should be to obtain serum levels greater than 80 nmol/L.
 
@@ -382,40 +382,40 @@ There is increasing concern about the underdiagnosis and undertreatment of patie
 
 ## Further Reading
 
-- Cauley JA, Giangregorio L. Physical activity and skeletal health in adults. _Lancet Diabetes Endocrinol_ . 2020;8(2):150–162.
+- Cauley JA, Giangregorio L. Physical activity and skeletal health in adults. _Lancet Diabetes Endocrinol_. 2020;8(2):150–162.
 
-- Chiodini I, Merlotti D, Falchetti A, Gennari L. Treatment options for glucocorticoid-induced osteoporosis. _Expert Opin Pharmacother_ . 2020;21(6):721–732.
+- Chiodini I, Merlotti D, Falchetti A, Gennari L. Treatment options for glucocorticoid-induced osteoporosis. _Expert Opin Pharmacother_. 2020;21(6):721–732.
 
-- Coll PP, Phu S, Hajjar SH, Kirk B, Duque G, Taxel P. The prevention of osteoporosis and sarcopenia in older adults. _J Am Geriatr Soc_ . 2021;69(5):1388–1398.
+- Coll PP, Phu S, Hajjar SH, Kirk B, Duque G, Taxel P. The prevention of osteoporosis and sarcopenia in older adults. _J Am Geriatr Soc_. 2021;69(5):1388–1398.
 
-- Colón-Emeric C, Whitson HE, Berry SD, et al. AGS and NIA Bench-to Bedside Conference summary: osteoporosis and soft tissue (muscle and fat) disorders. _J Am Geriatr Soc_ . 2020;68(1):31–38.
+- Colón-Emeric C, Whitson HE, Berry SD, et al. AGS and NIA Bench-to Bedside Conference summary: osteoporosis and soft tissue (muscle and fat) disorders. _J Am Geriatr Soc_. 2020;68(1):31–38.
 
-- Cosman F, Dempster DW. Anabolic agents for postmenopausal osteoporosis: how do you choose? _Curr Osteoporos Rep_ . 2021;19(2):189–205.
+- Cosman F, Dempster DW. Anabolic agents for postmenopausal osteoporosis: how do you choose? _Curr Osteoporos Rep_. 2021;19(2):189–205.
 
-- Devlin MJ, Rosen CJ. The bone-fat interface: basic and clinical implications of marrow adiposity. _Lancet Diabetes Endocrinol_ . 2015;3(2):141–147.
+- Devlin MJ, Rosen CJ. The bone-fat interface: basic and clinical implications of marrow adiposity. _Lancet Diabetes Endocrinol_. 2015;3(2):141–147.
 
-- Diab DL, Watts NB. Updates on osteoporosis in men. _Endocrinol Metab Clin North Am_ . 2021;50(2):239–249.
+- Diab DL, Watts NB. Updates on osteoporosis in men. _Endocrinol Metab Clin North Am_. 2021;50(2):239–249.
 
-- Dominguez LJ, Farruggia M, Veronese N, Barbagallo M. Vitamin D sources, metabolism, and deficiency: available compounds and guidelines for its treatment. _Metabolites_ . 2021;11(4):255.
+- Dominguez LJ, Farruggia M, Veronese N, Barbagallo M. Vitamin D sources, metabolism, and deficiency: available compounds and guidelines for its treatment. _Metabolites_. 2021;11(4):255.
 
-- Farr JN, Khosla S. Cellular senescence in bone. _Bone_ . 2019;121:121–133.
+- Farr JN, Khosla S. Cellular senescence in bone. _Bone_. 2019;121:121–133.
 
-- Feehan J, Al Saedi A, Duque G. Targeting fundamental aging mechanisms to treat osteoporosis. _Expert Opin Ther Targets_ . 2019;23(12):1031–1039.
+- Feehan J, Al Saedi A, Duque G. Targeting fundamental aging mechanisms to treat osteoporosis. _Expert Opin Ther Targets_. 2019;23(12):1031–1039.
 
-- Fink HA, MacDonald R, Forte ML, et al. Long-term drug therapy and drug discontinuations and holidays for osteoporosis fracture prevention: a systematic review. _Ann Intern Med_ . 2019;171(1):37–50.
+- Fink HA, MacDonald R, Forte ML, et al. Long-term drug therapy and drug discontinuations and holidays for osteoporosis fracture prevention: a systematic review. _Ann Intern Med_. 2019;171(1):37–50.
 
-- Jain S. Role of bone turnover markers in osteoporosis therapy. _Endocrinol Metab Clin North Am_ . 2021;50(2): 223–237.
+- Jain S. Role of bone turnover markers in osteoporosis therapy. _Endocrinol Metab Clin North Am_. 2021;50(2): 223–237.
 
-- Kanis JA, Harvey NC, Johansson H, Odén A, McCloskey EV, Leslie WD. Overview of fracture prediction tools. _J Clin Densitom_ . 2017;20(3):444–450.
+- Kanis JA, Harvey NC, Johansson H, Odén A, McCloskey EV, Leslie WD. Overview of fracture prediction tools. _J Clin Densitom_. 2017;20(3):444–450.
 
-- Kennedy CC, Ioannidis G, Thabane L, et al. Successful knowledge translation intervention in long-term care: final results from the vitamin D and osteoporosis study (ViDOS) pilot cluster randomized controlled trial. _Trials_ . 2015;16:214.
+- Kennedy CC, Ioannidis G, Thabane L, et al. Successful knowledge translation intervention in long-term care: final results from the vitamin D and osteoporosis study (ViDOS) pilot cluster randomized controlled trial. _Trials_. 2015;16:214.
 
-- Khosla S, Hofbauer LC. Osteoporosis treatment: recent developments and ongoing challenges. _Lancet Diabetes Endocrinol_ . 2017;5(11):898–907.
+- Khosla S, Hofbauer LC. Osteoporosis treatment: recent developments and ongoing challenges. _Lancet Diabetes Endocrinol_. 2017;5(11):898–907.
 
-- Kirk B, Feehan J, Lombardi G, Duque G. Muscle, bone, and fat crosstalk: the biological role of myokines, osteokines, and adipokines. _Curr Osteoporos Rep_ . 2020;18(4):388–400.
+- Kirk B, Feehan J, Lombardi G, Duque G. Muscle, bone, and fat crosstalk: the biological role of myokines, osteokines, and adipokines. _Curr Osteoporos Rep_. 2020;18(4):388–400.
 
-- Liu J, Curtis EM, Cooper C, Harvey NC. State of the art in osteoporosis risk assessment and treatment. _J Endocrinol Invest_ . 2019;42(10):1149–1164.
+- Liu J, Curtis EM, Cooper C, Harvey NC. State of the art in osteoporosis risk assessment and treatment. _J Endocrinol Invest_. 2019;42(10):1149–1164.
 
-- Troen BR. Falls: to D or not to D-that is not the (only) question! _Ann Intern Med_ . 2021;174(2):261–262.
+- Troen BR. Falls: to D or not to D-that is not the (only) question! _Ann Intern Med_. 2021;174(2):261–262.
 
-- Zanker J, Duque G. Osteoporosis in older persons: old and new players. _J Am Geriatr Soc_ . 2019;67(4): 831–840.
+- Zanker J, Duque G. Osteoporosis in older persons: old and new players. _J Am Geriatr Soc_. 2019;67(4): 831–840.

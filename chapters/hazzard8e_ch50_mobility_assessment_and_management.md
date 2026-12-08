@@ -70,7 +70,7 @@ Professional observation measures reflect the opinion of an experienced assessor
 
 *Table 50-2 continued, printed p. 744.*
 
-> Current practice (not the book): For fall-risk stratification, the World Falls Guidelines (2022) recommend usual gait speed `<0.8 m/s` (Grade 1A), with Timed Up and Go (TUG) `>15 s` as an alternative (Grade 1B; mixed predictive accuracy in high-functioning community older adults — Schoene et al., *J Am Geriatr Soc* 2013); CDC STEADI (2017) uses `TUG ≥12 s` to flag fall risk. For severe sarcopenia, EWGSOP2 (2019) defines low physical performance as gait speed `≤0.8 m/s`, SPPB `≤8`, TUG `≥20 s`, or 400-m walk non-completion / `≥6 min`.
+> Current practice (not the book): For fall-risk stratification, the World Falls Guidelines (2022) recommend usual gait speed `<0.8 m/s` (Grade 1A), with Timed Up and Go (TUG) `>15 s` as an alternative (Grade 1B; mixed predictive accuracy in high-functioning community older adults — Schoene et al., *J Am Geriatr Soc* 2013); CDC STEADI (2017) uses `TUG ≥12 s` to flag fall risk. Under EWGSOP2 (2019), gait speed `≤0.8 m/s`, SPPB `≤8`, TUG `≥20 s`, or 400-m walk non-completion / `≥6 min` defines low physical performance, which classifies sarcopenia as severe only when low muscle strength and low muscle quantity/quality are also present.
 
 <a id="p745"></a>**[p. 745]**
 

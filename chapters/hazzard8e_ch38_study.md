@@ -171,7 +171,7 @@ TURP removes obstructing adenoma through the urethra and leaves the prostate cap
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>OAB drugs in men</strong></p>
 <ul>
-<li>Antimuscarinics can be combined safely with alpha-blockers: retention risk was about <strong>3%</strong> in men with a postvoid residual <strong>&lt; 250 mL</strong>. Antimuscarinic <em>monotherapy</em> for BPH-related LUTS has shown no clinical benefit. <span class="hams-cite">(Ham's p. 282)</span></li>
+<li>Differs from Hazzard p. 567: Ham's says antimuscarinics can be combined safely with alpha-blockers, with a retention risk of about <strong>3%</strong> in men with a postvoid residual <strong>&lt; 250 mL</strong>; Hazzard notes that most of these trials enrolled only men with a PVR below <strong>200 mL</strong>, with short follow-up. Antimuscarinic <em>monotherapy</em> for BPH-related LUTS has shown no clinical benefit. <span class="hams-cite">(Ham's p. 282)</span></li>
 <li>Mirabegron monotherapy has efficacy similar to antimuscarinics with less dry mouth, constipation and retention; after inadequate monotherapy, <strong>solifenacin 5 mg</strong> plus <strong>mirabegron 25 or 50 mg</strong> gives added efficacy. Refractory OAB: refer for intradetrusor onabotulinumtoxin A. <span class="hams-cite">(Ham's p. 282)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>BPH drugs</strong></p>
@@ -185,7 +185,7 @@ TURP removes obstructing adenoma through the urethra and leaves the prostate cap
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>BPH surgery</strong></p>
 <ul>
-<li>Open (simple) prostatectomy is reserved for large (<strong>&gt; 80–150 g</strong>) to very large (<strong>&gt; 150 g</strong>) glands; robot-assisted simple prostatectomy reduces its morbidity. <span class="hams-cite">(Ham's p. 284)</span></li>
+<li>Differs from Hazzard p. 569: Ham's reserves open (simple) prostatectomy for large (<strong>&gt; 80–150 g</strong>) to very large (<strong>&gt; 150 g</strong>) glands; Hazzard says men with prostates over <strong>60 mL</strong> have traditionally needed open prostatectomy. Robot-assisted simple prostatectomy reduces its morbidity. <span class="hams-cite">(Ham's p. 284)</span></li>
 <li>Prostatic urethral lift: a protruding <strong>median lobe</strong> is a contraindication; it spares erectile and ejaculatory function and does not limit later TURP. The 2021 AUA guideline restricts prostatic artery embolization to clinical trials. <span class="hams-cite">(Ham's p. 284)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prostatitis: classification and diagnosis</strong></p>

@@ -620,11 +620,11 @@ The authors would like to formally acknowledge the important contributions of au
 
 - Agusti A, Hogg JC. Update on the pathogenesis of chronic obstructive pulmonary disease. _N Engl J Med._ 2019;381(13):1248–1256.
 
-- Balte PP, Chaves PHM, Couper DJ, et al. Association of nonobstructive chronic bronchitis with respiratory health outcomes in adults. _JAMA Intern Med_ . 2020;180(5):676–686.
+- Balte PP, Chaves PHM, Couper DJ, et al. Association of nonobstructive chronic bronchitis with respiratory health outcomes in adults. _JAMA Intern Med_. 2020;180(5):676–686.
 
-- Barnes PJ. Pulmonary diseases and ageing. In: Harris JR, Korolchuk VI, eds. _Biochemistry and Cell Biology of Ageing: Part II, Clinical Science, Subcellular Biochemistry 91_ . Singapore: Springer Nature Singapore Pte Ltd; 2019:45–74.
+- Barnes PJ. Pulmonary diseases and ageing. In: Harris JR, Korolchuk VI, eds. _Biochemistry and Cell Biology of Ageing: Part II, Clinical Science, Subcellular Biochemistry 91_. Singapore: Springer Nature Singapore Pte Ltd; 2019:45–74.
 
-- Barrons R, Pegram A, Borries A. Inhaler device selection: special considerations in elderly patients with chronic obstructive pulmonary disease. _Am J Health-Syst Pharm_ . 2011;68:1221–1232.
+- Barrons R, Pegram A, Borries A. Inhaler device selection: special considerations in elderly patients with chronic obstructive pulmonary disease. _Am J Health-Syst Pharm_. 2011;68:1221–1232.
 
 - Celli BR, Wedzicha JA. Update on clinical aspects of chronic obstructive pulmonary disease. _N Engl J Med._ 2019;381(13):1257–1266.
 
@@ -632,7 +632,7 @@ The authors would like to formally acknowledge the important contributions of au
 
 - Halpin DMG, Criner GJ, Papi A, et al. Global Initiative for the Diagnosis, Management and Prevention of Chronic Obstructive Lung Disease: The 2020 GOLD Science Committee report on COVID-19 and chronic obstructive pulmonary disease. _Am J Respir Crit Care Med._ 2021;203(1):24–36.
 
-- Leuppi JD, Schuetz P, Bingisser R, et al. Short term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease. _JAMA_ . 2013;309:2223–2231.
+- Leuppi JD, Schuetz P, Bingisser R, et al. Short term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease. _JAMA_. 2013;309:2223–2231.
 
 - Lindenauer PK, Stefan MS, Pekow PS, et al. Association between initiation of pulmonary rehabilitation after hospitalization for COPD and 1-year survival among Medicare beneficiaries. _JAMA._ 2020;323(18):1–11.
 
@@ -642,20 +642,20 @@ The authors would like to formally acknowledge the important contributions of au
 
 - Maddocks M, Lovell N, Booth S, et al. Palliative care and management of troublesome symptoms for people with chronic obstructive pulmonary disease. _Lancet._ 2017;390:988–1002.
 
-- Murphy PB, Rehal S, Arbane G, et al. Effect of home noninvasive ventilation with oxygen therapy vs oxygen therapy alone on hospital readmission or death after an acute COPD exacerbation: a randomized clinical trial. _JAMA_ . 2017;317(21):2177–2186.
+- Murphy PB, Rehal S, Arbane G, et al. Effect of home noninvasive ventilation with oxygen therapy vs oxygen therapy alone on hospital readmission or death after an acute COPD exacerbation: a randomized clinical trial. _JAMA_. 2017;317(21):2177–2186.
 
-- Quanjer PH, Stanojevic S, Cole TJ, et al. Multi-ethnic reference values for spirometry for the 3–95 year age range: the global lung function 2012 equations. _Eur Respir J_ . 2012;40(6):1324–1343.
+- Quanjer PH, Stanojevic S, Cole TJ, et al. Multi-ethnic reference values for spirometry for the 3–95 year age range: the global lung function 2012 equations. _Eur Respir J_. 2012;40(6):1324–1343.
 
 - Ritchie AI, Wdezicha JA. Definition, causes, pathogenesis, and consequences of chronic obstructive pulmonary disease exacerbations. _Clin Chest Med._ 2020; 41(3):421–438.
 
-- Schneider JL, Rowe JH, Garcia-de-Alba C, et al. The aging lung: physiology, disease and immunity. _Cell_ . 2021;184:1990–2019.
+- Schneider JL, Rowe JH, Garcia-de-Alba C, et al. The aging lung: physiology, disease and immunity. _Cell_. 2021;184:1990–2019.
 
 - Silverman EK. Genetics of COPD. _Annu Rev Physiol._ 2020;82:413–431.
 
-- Spruit MA, Singh SJ, Garvey C, et al. An official American Thoracic Society/European Respiratory Society statement: key concepts and advances in pulmonary rehabilitation. _Am J Respir Crit Care Med_ . 2013;188: e13–e64.
+- Spruit MA, Singh SJ, Garvey C, et al. An official American Thoracic Society/European Respiratory Society statement: key concepts and advances in pulmonary rehabilitation. _Am J Respir Crit Care Med_. 2013;188: e13–e64.
 
-- Strnad P, McElvaney NG, Lomas DA. Alpha-1-antitrypsin deficiency. _N Engl J Med_ . 2020;382(15):1443–1455.
+- Strnad P, McElvaney NG, Lomas DA. Alpha-1-antitrypsin deficiency. _N Engl J Med_. 2020;382(15):1443–1455.
 
-- Vaz Fragoso CA, Gill T. Respiratory impairment and the aging lung: a novel paradigm for assessing pulmonary function. _J Gerontol Med Sci_ . 2012;67:264–275.
+- Vaz Fragoso CA, Gill T. Respiratory impairment and the aging lung: a novel paradigm for assessing pulmonary function. _J Gerontol Med Sci_. 2012;67:264–275.
 
 <a id="p1266"></a>**[p. 1266]**
