@@ -2344,204 +2344,35 @@ function unitParts(id){
   const r=rangeMarks.get(id);if(!r)return [];
   return r.spans?.length?r.spans:(r.fallbackNodes||[]);
 }
-function stripSicText(s){return String(s||'').replace(/\s*\[sic\b[^\]]*\]/gi,'').replace(/\s+/g,' ').trim();}
-function editDistance(a,b,maxDist){
-  const m=a.length,n=b.length;
-  if(Math.abs(m-n)>maxDist)return maxDist+1;
-  if(!m)return n;if(!n)return m;
-  let prev=new Int32Array(n+1),cur=new Int32Array(n+1);
-  for(let j=0;j<=n;j++)prev[j]=j;
-  for(let i=1;i<=m;i++){
-    const lo=Math.max(1,i-maxDist),hi=Math.min(n,i+maxDist);
-    cur[0]=i;let rowMin=i;
-    if(lo>1)cur[lo-1]=maxDist+1;
-    for(let j=lo;j<=hi;j++){
-      const cost=a.charCodeAt(i-1)===b.charCodeAt(j-1)?0:1;
-      let v=prev[j-1]+cost;
-      const del=prev[j]+1,ins=cur[j-1]+1;
-      if(del<v)v=del;if(ins<v)v=ins;
-      cur[j]=v;if(v<rowMin)rowMin=v;
-    }
-    if(hi<n)cur[hi+1]=maxDist+1;
-    if(rowMin>maxDist)return maxDist+1;
-    const tmp=prev;prev=cur;cur=tmp;
-  }
-  return prev[n];
-}
-function nearTextSimilarity(a,b,minSim=0.9){
-  const maxLen=Math.max(a.length,b.length);
-  if(!maxLen)return 1;
-  const maxDist=Math.floor(maxLen*(1-minSim)+1e-9);
-  const d=editDistance(a,b,maxDist);
-  return d<=maxDist?1-d/maxLen:0;
-}
-function unitOrderNum(id){const n=parseInt(String(id||'').slice(1),10);return Number.isFinite(n)?n:0;}
-function assignDuplicateUnits(entries,candidates){
-  const k=entries.length,m=candidates.length;
-  const result=new Map();
-  if(!k||!m)return result;
-  const sortedE=[...entries].sort((a,b)=>unitOrderNum(a.id)-unitOrderNum(b.id));
-  const sortedC=[...candidates].sort((a,b)=>unitOrderNum(a.id)-unitOrderNum(b.id));
-  const solve=(rows,cols)=>{
-    const R=rows.length,C=cols.length,INF=1e15;
-    const dp1=Array.from({length:R+1},()=>new Float64Array(C+1).fill(INF));
-    const dp2=Array.from({length:R+1},()=>new Float64Array(C+1).fill(INF));
-    const take=Array.from({length:R+1},()=>new Uint8Array(C+1));
-    for(let j=0;j<=C;j++){dp1[0][j]=0;dp2[0][j]=0;}
-    for(let i=1;i<=R;i++){
-      const rNum=unitOrderNum(rows[i-1].id);
-      for(let j=i;j<=C;j++){
-        let b1=dp1[i][j-1],b2=dp2[i][j-1],tk=0;
-        const d=Math.abs(unitOrderNum(cols[j-1].id)-rNum);
-        const c1=dp1[i-1][j-1]+d,c2=dp2[i-1][j-1]+d*d;
-        if(c1<b1||(c1===b1&&c2<b2)){b1=c1;b2=c2;tk=1;}
-        dp1[i][j]=b1;dp2[i][j]=b2;take[i][j]=tk;
-      }
-    }
-    const pairs=[];let i=R,j=C;
-    while(i>0&&j>0){
-      if(take[i][j]){pairs.push([rows[i-1],cols[j-1]]);i--;j--;}
-      else j--;
-    }
-    return pairs;
-  };
-  if(k<=m){
-    for(const [e,u] of solve(sortedE,sortedC))result.set(e,u);
-  }else{
-    for(const [u,e] of solve(sortedC,sortedE))result.set(e,u);
-  }
-  return result;
-}
-function matchUnitEntries(entries,unitsMap,index,retained,aliases,chapterId){
-  const byText=new Map();
-  for(const unit of unitsMap.values()){
-    const value=highlightText(unit),matches=byText.get(value);
-    if(matches)matches.push(unit);else byText.set(value,[unit]);
-  }
-  const matched=new Map(),occupied=new Set(),remaining=[];
-  const claim=(entry,unit)=>{if(!unit||occupied.has(unit))return false;matched.set(entry,unit);occupied.add(unit);return true;};
-  const byMarkText=new Map();
+function matchUnitEntries(entries,unitsMap,index){
+  const matched=new Map(),occupied=new Set(),unmatched=[];
   for(const entry of entries){
-    const list=byMarkText.get(entry.mark.text);
-    if(list)list.push(entry);else byMarkText.set(entry.mark.text,[entry]);
+    const range=index&&resolveRangeInIndex(entry.mark,index,index.root.dataset.chapterId);
+    const node=range&&index.nodes[range.start];
+    const unit=node&&unitsMap.get(node.parentElement.closest('[data-unit]')?.dataset.unit);
+    const endNode=range&&index.nodes[range.end-1];
+    if(unit&&!occupied.has(unit)&&unit.parts.some(p=>p.contains(endNode))
+        &&annotationText(highlightText(unit)).text===annotationText(entry.mark.text).text){
+      matched.set(entry,unit);occupied.add(unit);
+    }else unmatched.push(entry);
   }
-  // Pass 1: unique exact text, unshifted duplicate groups, explicit context / retained aliases.
-  const dupGroups=[];
-  for(const [text,group] of byMarkText){
-    const candidates=byText.get(text)||[];
-    if(candidates.length===1){
-      const primary=group.find(e=>unitsMap.get(e.id)===candidates[0])||group[0];
-      claim(primary,candidates[0]);
-      for(const e of group)if(!matched.has(e))remaining.push(e);
-      continue;
-    }
-    if(candidates.length>1){
-      const allDirect=group.every(e=>{const reg=unitsMap.get(e.id);return reg&&candidates.includes(reg);})
-        && new Set(group.map(e=>e.id)).size===group.length;
-      if(allDirect){
-        for(const e of group)claim(e,unitsMap.get(e.id));
-        continue;
-      }
-      const left=[];
-      for(const e of group){
-        let hit=null;
-        if((e.mark.prefix||e.mark.suffix)&&index){
-          const m=exactBookQuote(index.s,e.mark);
-          if(m.at>=0&&!m.ambiguous){
-            const containing=index.nodes[m.at]?.parentElement?.closest?.('[data-unit]');
-            hit=candidates.find(item=>item.id===containing?.dataset.unit&&!occupied.has(item));
-          }
-        }
-        if(!hit){
-          const alias=retained?.aliases?.[e.id],aliasUnit=unitsMap.get(alias?.id);
-          if(alias?.text===text&&candidates.includes(aliasUnit)&&!occupied.has(aliasUnit))hit=aliasUnit;
-        }
-        if(!hit||!claim(e,hit))left.push(e);
-      }
-      if(left.length)dupGroups.push([text,left,candidates]);
-      continue;
-    }
-    for(const e of group)remaining.push(e);
-  }
-  // Pass 2: duplicate exact text — order-preserving nearest match by unit order.
-  for(const [,left,candidates] of dupGroups){
-    const free=candidates.filter(u=>!occupied.has(u));
-    const assigned=assignDuplicateUnits(left,free);
-    for(const e of left){
-      const u=assigned.get(e);
-      if(!u||!claim(e,u))remaining.push(e);
-    }
-  }
-  // Pass 3: published highlightAliases exact match.
-  const stillLeft=[];
-  for(const e of remaining){
-    let hit=null;
-    if(aliases?.length){
-      const hits=aliases.filter(a=>a.chapter===chapterId&&a.old===e.mark.text&&highlightText(unitsMap.get(a.id)||{text:''})===a.new&&!occupied.has(unitsMap.get(a.id)));
-      const found=hits.find(a=>a.id===e.id)||(hits.length===1?hits[0]:null);
-      if(found)hit=unitsMap.get(found.id);
-    }
-    if(!hit||!claim(e,hit))stillLeft.push(e);
-  }
-  // Pass 4: longer text near-match (>= 24 chars, [sic] stripped, >= 90% and unique in chapter).
-  const finalUnmatched=[];
-  const longLeft=stillLeft.filter(e=>e.mark.text.length>=24);
-  const shortLeft=stillLeft.filter(e=>e.mark.text.length<24);
-  for(const e of shortLeft)finalUnmatched.push(e);
-  if(longLeft.length){
-    const pool=[];
-    for(const u of unitsMap.values()){
-      if(occupied.has(u))continue;
-      const clean=stripSicText(highlightText(u));
-      if(clean.length>=20)pool.push({unit:u,clean});
-    }
-    for(const e of longLeft){
-      const cleanM=stripSicText(e.mark.text);
-      const exactHits=pool.filter(p=>!occupied.has(p.unit)&&p.clean===cleanM);
-      if(exactHits.length===1&&claim(e,exactHits[0].unit))continue;
-      const nearHits=[];
-      for(const p of pool){
-        if(occupied.has(p.unit))continue;
-        if(nearTextSimilarity(cleanM,p.clean,0.9)>=0.9)nearHits.push(p.unit);
-        if(nearHits.length>1)break;
-      }
-      if(nearHits.length===1&&claim(e,nearHits[0]))continue;
-      finalUnmatched.push(e);
-    }
-  }
-  return {matched,unmatched:finalUnmatched};
+  return {matched,unmatched};
 }
 function resolveUnitQuotes(saved,index,pieces){
   placedUnits=new Map();
-  const entries=[];
-  for(const [id,mark] of Object.entries(saved.marks))entries.push({id,mark,fromHistory:false,inherited:inheritedLawIds.has('marks:'+id)});
-  for(const item of (saved.history||[])){
-    const {id,...mark}=item;
-    entries.push({id,mark,fromHistory:true,historyItem:item,inherited:false});
-  }
-  const {matched,unmatched}=matchUnitEntries(entries,unitMap,index,retainedMarkIds,highlightAliases,cid);
-  const unitMoves=[];
-  highlightHistory=[];
-  for(const entry of entries){
-    const unit=matched.get(entry);
-    if(unit){
-      // The saved quote is never rewritten: a near-match or alias re-attach is display only.
-      const moved=!entry.inherited&&(unit.id!==entry.id||entry.fromHistory);
-      const activeId=moved?unit.id:entry.id;
-      const activeMark=entry.mark;
-      if(moved)unitMoves.push({oldId:entry.id,newId:unit.id,mark:activeMark,fromHistory:entry.fromHistory,historyItem:entry.historyItem||null});
-      placedUnits.set(activeId,unit);unit.marked=true;unit.record=activeMark;unit.colour=activeMark.colour;paintUnit(unit);
-      for(const part of unit.parts)part.dataset.savedUnit=activeId;
-    }
+  const entries=Object.entries(saved.marks).map(([id,mark])=>({id,mark}));
+  const {matched,unmatched}=matchUnitEntries(entries,unitMap,index);
+  highlightHistory=[...(saved.history||[])];
+  for(const [entry,unit] of matched){
+    // DOM position may move. Keep the saved identity, note, quote and timestamp intact.
+    placedUnits.set(entry.id,unit);unit.marked=true;unit.record=entry.mark;unit.colour=entry.mark.colour;paintUnit(unit);
+    for(const part of unit.parts)part.dataset.savedUnit=entry.id;
   }
   for(const entry of unmatched){
-    if(!entry.fromHistory&&entry.mark.text.length>=12&&placeRange(entry.id,entry.mark,index,pieces).placed){
+    if(index&&placeRange(entry.id,entry.mark,index,pieces).placed){
       for(const span of rangeMarks.get(entry.id).spans)span.dataset.recordKind='marks';
-      continue;
-    }
-    highlightHistory.push({id:entry.id,...entry.mark});
+    }else highlightHistory.push({id:entry.id,...entry.mark});
   }
-  return unitMoves;
 }
 const UNPLACED_SEEN_KEY='hazzard-unplaced-seen-v1';
 let activeUnplacedNotice=null;
@@ -2677,102 +2508,15 @@ function restoreHighlights(persistOrder=true){
   try{
     let saved=readHighlights();
     inheritedLawIds.clear();
-    if(cid==='articles'){
-      const fromLaws=legacyArticleSavedMarks();
-      if(fromLaws){
-        for(const [id,m] of Object.entries(fromLaws.marks||{}))if(!Object.hasOwn(saved.marks,id)){saved.marks[id]=m;inheritedLawIds.add('marks:'+id);}
-        for(const [id,m] of Object.entries(fromLaws.ranges||{})){
-          const sig=HazzardStorage.removals.rangeSignature(m);
-          if(!Object.values(saved.ranges||{}).some(x=>HazzardStorage.removals.rangeSignature(x)===sig)){(saved.ranges||={})[id]=m;inheritedLawIds.add('ranges:'+id);}
-        }
-      }
-    }
     unplacedRanges=[];
     clearPointBadges(copy);
     const ranges=Object.entries(saved.ranges||{}),pieces=new Map();
     const bookIndex=ranges.some(([,m])=>m.bookText)||Object.keys(saved.marks).length?bookTextIndex():null;
     const legacyIndex=ranges.some(([,m])=>!m.bookText)?textIndex():null;
-    const unitMoves=resolveUnitQuotes(saved,bookIndex,pieces);
-    if(cid==='articles'&&inheritedLawIds.size){
-      highlightHistory=highlightHistory.filter(m=>!inheritedLawIds.has('marks:'+m.id));
-    }else if(cid==='laws'&&highlightHistory.length&&window.HazzardLawCards?.matchesClinicalText){
-      const pending=[...highlightHistory];
-      Promise.all(pending.map(m=>HazzardLawCards.matchesClinicalText(m.text))).then(flags=>{
-        if(cid!=='laws')return;
-        const moved=new Set(pending.filter((_,i)=>flags[i]).map(m=>m.id+'|'+m.text));
-        if(moved.size){highlightHistory=highlightHistory.filter(m=>!moved.has(m.id+'|'+m.text));syncUnplacedNoticeState();updateStorageNotice();}
-      }).catch(()=>{});
-    }
-    // A range re-attached by a tolerant match is shown where it lands; its saved quote stays as it was.
+    resolveUnitQuotes(saved,bookIndex,pieces);
     for(const [id,m] of ranges){
-      const ix=m.bookText?bookIndex:legacyIndex;
-      const res=placeRange(id,m,ix,pieces);
-      if(!res.placed&&!inheritedLawIds.has('ranges:'+id))unplacedRanges.push({id,...m});
-    }
-    if(unitMoves.length&&!highlightLoadFailed&&!HazzardStorage.blockedKeys().includes(highlightStorageKey)){
-      let maxExistingAt=0;
-      for(const m of Object.values(saved.marks||{}))maxExistingAt=Math.max(maxExistingAt,HazzardStorage.removals.addTime(m));
-      for(const m of (saved.history||[]))maxExistingAt=Math.max(maxExistingAt,HazzardStorage.removals.addTime(m));
-      for(const m of Object.values(saved.ranges||{}))maxExistingAt=Math.max(maxExistingAt,HazzardStorage.removals.addTime(m));
-      const tombstoneAt=Math.max(Date.now(),maxExistingAt+1),relocatedAt=tombstoneAt+1;
-      const movedFromMarks=new Map(),recoveredHistory=new Set(),tombstonedMarkIds=new Set(),tombstoneKeys=[];
-      for(const mv of unitMoves){
-        if(mv.oldId!==mv.newId)tombstonedMarkIds.add(mv.oldId);
-        const stamped={...mv.mark,at:relocatedAt};
-        mv.mark=stamped;
-        const placedUnit=placedUnits.get(mv.newId);
-        if(placedUnit)placedUnit.record=stamped;
-        if(mv.fromHistory)recoveredHistory.add(mv.historyItem);
-        else movedFromMarks.set(mv.oldId,mv);
-      }
-      const nextMarks={},stillUnplaced=[];
-      for(const [id,mark] of Object.entries(saved.marks)){
-        if(inheritedLawIds.has('marks:'+id))continue;
-        const mv=movedFromMarks.get(id);
-        if(mv)nextMarks[mv.newId]=mv.mark;
-        else if(placedUnits.has(id)||rangeMarks.has(id))nextMarks[id]=mark;
-        else stillUnplaced.push({id,mark});
-      }
-      for(const mv of unitMoves){
-        if(mv.fromHistory&&!Object.hasOwn(nextMarks,mv.newId))nextMarks[mv.newId]=mv.mark;
-      }
-      const nextHistory=[];
-      for(const item of (saved.history||[])){
-        if(!recoveredHistory.has(item))nextHistory.push(item);
-      }
-      for(const {id,mark} of stillUnplaced){
-        if(!Object.hasOwn(nextMarks,id))nextMarks[id]=mark;
-        else nextHistory.push({id,...mark});
-      }
-      const unplacedIds=new Set([...stillUnplaced.map(x=>x.id),...nextHistory.map(x=>x.id)]);
-      for(const oldId of tombstonedMarkIds){
-        if(unplacedIds.has(oldId))continue;
-        tombstoneKeys.push('m:'+oldId);
-        if(Object.hasOwn(nextMarks,oldId)&&HazzardStorage.removals.addTime(nextMarks[oldId])<=tombstoneAt){
-          nextMarks[oldId]={...nextMarks[oldId],at:relocatedAt};
-          const liveUnit=placedUnits.get(oldId);
-          if(liveUnit)liveUnit.record=nextMarks[oldId];
-        }
-      }
-      const nextRanges={};
-      for(const [id,m] of ranges){
-        if(inheritedLawIds.has('ranges:'+id))continue;
-        nextRanges[id]=m;
-      }
-      const nextSaved={version:1,chapterId:cid,marks:nextMarks,...(nextHistory.length?{history:nextHistory}:{}),...(Object.keys(nextRanges).length?{ranges:nextRanges}:{})};
-      const writeOpts=tombstoneKeys.length?{relocationRemovals:{chapterId:cid,keys:tombstoneKeys,at:tombstoneAt}}:{skipRemovals:true};
-      try{
-        writeHighlights(nextSaved,highlightStorageKey,saved._baseRaw,writeOpts);
-        saved=nextSaved;
-        if(cid==='articles'&&inheritedLawIds.size){
-          const fromLaws=legacyArticleSavedMarks();
-          if(fromLaws){
-            for(const [id,m] of Object.entries(fromLaws.marks||{}))if(inheritedLawIds.has('marks:'+id)&&!Object.hasOwn(saved.marks,id))saved.marks[id]=m;
-            for(const [id,m] of Object.entries(fromLaws.ranges||{}))if(inheritedLawIds.has('ranges:'+id)&&!Object.hasOwn(saved.ranges||{},id))(saved.ranges||={})[id]=m;
-          }
-        }
-        notebookCache=null;
-      }catch{}
+      const res=placeRange(id,m,m.bookText?bookIndex:legacyIndex,pieces);
+      if(!res.placed)unplacedRanges.push({id,...m});
     }
     for(const node of copy.querySelectorAll('[data-mark-key]')){
       node.removeAttribute('data-mark-key');node.removeAttribute('data-point');node.removeAttribute('data-point-ink');node.removeAttribute('tabindex');node.removeAttribute('role');
@@ -2871,7 +2615,7 @@ function notebookPlacements(root,units,items,aliases=[]){
     groups.get(pos.group).push({...pos.mark,number:pos.mark.number||null});
   }
   const sections=[...groups].map(([h,marks])=>({heading:h?HazzardChapterContent.headingLabel(h.textContent.trim().replace(/\s+/g,' '),root.dataset.chapterId):'Chapter opening',marks}));
-  if(unplaced.length)sections.push({heading:'Saved text · passage could not be located',marks:unplaced.map(item=>({...item,number:null})),unplaced:true});
+  if(unplaced.length)sections.push({heading:'Text was updated',marks:unplaced.map(item=>({...item,unplaced:true})),unplaced:true});
   return sections;
 }
 async function notebookSections(ch,items){
@@ -2965,7 +2709,10 @@ function notebookHighlightRow(ch,item,index,onCountChange=()=>{}){
   const ctx=shortContextText(item,shown);
   if(ctx){const small=document.createElement('small');small.className='nb-short-context';small.dir='auto';small.textContent=ctx;go.append(small);}
   if(item.note){const note=document.createElement('small');note.textContent=item.note;go.append(note);}go.dir='auto';go.className='nb-quote';
-  go.onclick=()=>{rememberNotebookRow(li,ch,item.id);openChapter(ch,{hash:'hl-'+item.id});};
+  if(item.unplaced){
+    go.setAttribute('aria-disabled','true');
+    go.title='Text was updated';
+  }else go.onclick=()=>{rememberNotebookRow(li,ch,item.id);openChapter(ch,{hash:'hl-'+item.id});};
   const snippet=String(shown||'').replace(/\s+/g,' ').trim().slice(0,40);
   const labelDetail=snippet+(ctx&&snippet.length<6?' ('+ctx.slice(0,32)+')':'');
   const refresh=()=>{const removed=notebookRemovedHighlights.has(key);go.disabled=removed;action.textContent=removed?'Undo':'\u00d7';action.setAttribute('aria-label',(removed?'Undo remove highlight':'Remove highlight')+(labelDetail?': '+labelDetail:''));li.classList.toggle('nb-removed',removed);};
@@ -3309,16 +3056,7 @@ async function readNotebookHighlights(view,problems){
       const signature=m=>JSON.stringify([m.id,m.text,m.prefix,m.suffix,m.note]);
       const placed=new Set(marks.map(signature));
       for(const record of raw?.history||[]){const key=signature(record);if(!placed.has(key)){history.push(record);placed.add(key);}}
-      if(ch==='laws'&&(marks.length||history.length)){
-        await HazzardLoadScript('js/law-cards.js');
-      }
-      if(ch==='laws'&&window.HazzardLawCards?.matchesClinicalText&&(marks.length||history.length)){
-        const lawMarks=[],artMarks=[],lawHist=[],artHist=[];
-        for(const m of marks)(await HazzardLawCards.matchesClinicalText(m.text)?artMarks:lawMarks).push(m);
-        for(const m of history)(await HazzardLawCards.matchesClinicalText(m.text)?artHist:lawHist).push(m);
-        if(lawMarks.length||lawHist.length){const v=view('laws');v.marks.push(...lawMarks);v.history.push(...lawHist);}
-        if(artMarks.length||artHist.length){const v=view('articles');v.marks.push(...artMarks.map(m=>({...m,originChapter:'laws'})));v.history.push(...artHist);}
-      }else if(marks.length||history.length){const v=view(ch);v.marks.push(...marks);v.history.push(...history);}
+      if(marks.length||history.length){const v=view(ch);v.marks.push(...marks);v.history.push(...history);}
     }catch{problems.push('Highlights in '+notebookTitle(notebookBaseChapter(ch))+' could not be read.');}
   }
 }
@@ -4024,404 +3762,49 @@ function exactBookQuote(text,m){
   }
   return {at,score,ambiguous};
 }
-function compactBookIndex(ix){
-  if(ix._compact)return ix._compact;
-  const s=ix.s,chars=[],map=[];
-  for(let i=0;i<s.length;i++){
-    if(/\s/.test(s[i]))continue;
-    chars.push(s[i]);map.push(i);
+// Ignore presentation punctuation, but preserve clinical quantities, signs, percentages and ratios.
+function annotationText(value,withMap=false){
+  let text='';const map=withMap?[]:null;
+  for(let i=0;i<value.length;i++){
+    let c=value[i];
+    const numeric=/\d/.test(value[i-1]||'')&&/\d/.test(value[i+1]||'');
+    if(/\s|\p{P}|\p{Cf}/u.test(c)&&!(/[%/]/.test(c)||numeric&&/[.,:–−-]/.test(c)||/[−-]/.test(c)&&/\d/.test(value[i+1]||'')))continue;
+    if(/[–−]/.test(c)&&/\d/.test(value[i+1]||''))c='-';
+    text+=c;if(map)map.push(i);
   }
-  return ix._compact={s:chars.join(''),map:new Int32Array(map)};
+  return {text,map};
 }
-function findAllOffsets(haystack,needle,limit=8){
-  const out=[];if(!needle)return out;
-  for(let pos=haystack.indexOf(needle);pos!==-1;pos=haystack.indexOf(needle,pos+1)){
-    out.push(pos);if(out.length>=limit)break;
+function uniqueAnnotationOffset(text,mark,valid){
+  let best=-1,score=-1,tied=false,hits=0;
+  if(!mark.text)return -1;
+  for(let p=text.indexOf(mark.text);p>=0;p=text.indexOf(mark.text,p+1)){
+    if(valid&&!valid(p))continue;
+    hits++;
+    const n=bookContextScore(text,p,mark);
+    if(n>score){best=p;score=n;tied=false;}else if(n===score)tied=true;
   }
-  return out;
+  // A unit number or nearest position is never evidence for choosing between repeated words.
+  return !tied&&(hits===1||score>=8)?best:-1;
 }
-function resolveRangeFallback(m,ix){
-  const text=m.text||'',prefix=m.prefix||'',suffix=m.suffix||'';
-  if(text.length<8)return null;
-  // Fallback 1: whitespace-boundary tolerant exact match (handles missing/added inter-block spaces).
-  const comp=compactBookIndex(ix);
-  const cNeedle=text.replace(/\s+/g,'');
-  if(cNeedle.length>=8){
-    const cPre=prefix.replace(/\s+/g,''),cSuf=suffix.replace(/\s+/g,'');
-    let bestPos=-1,bestScore=-1,amb=false;
-    for(let pos=comp.s.indexOf(cNeedle);pos!==-1;pos=comp.s.indexOf(cNeedle,pos+1)){
-      let sc=0;
-      for(let i=1;i<=cPre.length&&i<=pos&&comp.s[pos-i]===cPre[cPre.length-i];i++)sc++;
-      const end=pos+cNeedle.length;
-      for(let i=0;i<cSuf.length&&comp.s[end+i]===cSuf[i];i++)sc++;
-      if(sc>bestScore){bestPos=pos;bestScore=sc;amb=false;}
-      else if(sc===bestScore)amb=true;
-    }
-    if(bestPos>=0&&!amb){
-      const start=comp.map[bestPos],end=comp.map[bestPos+cNeedle.length-1]+1;
-      if(end>start)return {start,end,relocated:true};
-    }
-  }
-  // Fallback 2: prefix + suffix anchored match tolerating small edits inside the quoted span.
-  const findAnchor=(str,fromEnd,src,minLen)=>{
-    const clean=str.trim();if(clean.length<minLen)return null;
-    for(let len=Math.min(clean.length,36);len>=minLen;len-=4){
-      const sub=fromEnd?clean.slice(-len):clean.slice(0,len);
-      const hits=findAllOffsets(src,sub,6);
-      if(hits.length>=1&&hits.length<=5)return {len,sub,hits};
-    }
-    if(clean.length>=minLen){
-      const sub=fromEnd?clean.slice(-minLen):clean.slice(0,minLen);
-      const hits=findAllOffsets(src,sub,6);
-      if(hits.length>=1&&hits.length<=5)return {len:minLen,sub,hits};
-    }
-    return null;
+function resolveRangeInIndex(mark,index,chapterId){
+  if(!index||!mark?.text||index.root.dataset.chapterId!==chapterId)return null;
+  const boundary=(start,end)=>{
+    const word=c=>c&&/[\p{L}\p{N}]/u.test(c);
+    if(mark.prefix&&word(mark.text[0])&&!word(mark.prefix.at(-1))&&word(index.s[start-1]))return false;
+    if(mark.suffix&&word(mark.text.at(-1))&&!word(mark.suffix[0])&&word(index.s[end]))return false;
+    return true;
   };
-  const tryAnchored=(src,mapPos)=>{
-    const minPre=Math.min(16,Math.max(10,prefix.trim().length));
-    const minSuf=Math.min(16,Math.max(10,suffix.trim().length));
-    const preHit=prefix.trim().length>=10?findAnchor(prefix,true,src,minPre):null;
-    const sufHit=suffix.trim().length>=10?findAnchor(suffix,false,src,minSuf):null;
-    if(!preHit||!sufHit)return null;
-    const cleanOrig=stripSicText(text);
-    const strongAnchors=preHit.len>=20&&sufHit.len>=20&&preHit.hits.length===1&&sufHit.hits.length===1;
-    const minSim=strongAnchors?0.72:0.88;
-    const minSpan=Math.max(8,Math.floor(text.length*0.5)),maxSpan=Math.ceil(text.length*1.65);
-    let best=null,bestSim=-1,amb=false;
-    for(const p of preHit.hits){
-      const rawStart=mapPos(p+preHit.len,false);
-      for(const q of sufHit.hits){
-        const rawEnd=mapPos(q,true);
-        if(rawEnd<=rawStart)continue;
-        let s=rawStart,e=rawEnd;
-        while(s<e&&ix.s[s]===' ')s++;
-        while(e>s&&ix.s[e-1]===' ')e--;
-        const len=e-s;
-        if(len<minSpan||len>maxSpan)continue;
-        const sim=nearTextSimilarity(cleanOrig,stripSicText(ix.s.slice(s,e)),minSim);
-        if(sim>=minSim){
-          if(sim>bestSim){best={start:s,end:e,relocated:true};bestSim=sim;amb=false;}
-          else if(sim===bestSim&&(best.start!==s||best.end!==e))amb=true;
-        }
-      }
-    }
-    return best&&!amb?best:null;
-  };
-  const exactAnchor=tryAnchored(ix.s,(pos)=>pos);
-  if(exactAnchor)return exactAnchor;
-  const compAnchor=tryAnchored(comp.s,(pos,isEnd)=>isEnd?(pos>0?comp.map[pos-1]+1:0):(pos<comp.map.length?comp.map[pos]:ix.s.length));
-  if(compAnchor)return compAnchor;
-  // Fallback 3: long-quote unique >= 90% fuzzy match (when prefix/suffix also shifted).
-  if(text.length>=24){
-    const cleanOrig=stripSicText(text);
-    const seedLen=Math.min(18,Math.max(8,Math.floor(text.length/3)));
-    const seedOffsets=[0,Math.floor((text.length-seedLen)/2),text.length-seedLen];
-    const windows=[];
-    for(const off of seedOffsets){
-      const seed=text.slice(off,off+seedLen);
-      for(const pos of findAllOffsets(ix.s,seed,6)){
-        let s=Math.max(0,pos-off),e=Math.min(ix.s.length,s+text.length);
-        // Refine edges by matching exact start/end tokens or snapping to word boundaries.
-        const headTok=text.slice(0,Math.min(10,text.length));
-        const tailTok=text.slice(-Math.min(10,text.length));
-        const hIdx=ix.s.indexOf(headTok,Math.max(0,s-20));
-        if(hIdx!==-1&&hIdx<=s+20)s=hIdx;
-        else while(s>0&&!/\s/.test(ix.s[s-1])&&s>pos-off-12)s--;
-        const tIdx=ix.s.indexOf(tailTok,Math.max(s+8,e-20));
-        if(tIdx!==-1&&tIdx<=e+20)e=tIdx+tailTok.length;
-        else while(e<ix.s.length&&!/\s/.test(ix.s[e])&&e<pos-off+text.length+12)e++;
-        while(s<e&&ix.s[s]===' ')s++;
-        while(e>s&&ix.s[e-1]===' ')e--;
-        if(e<=s)continue;
-        const sim=nearTextSimilarity(cleanOrig,stripSicText(ix.s.slice(s,e)),0.9);
-        if(sim>=0.9){
-          const dup=windows.find(w=>Math.abs(w.start-s)<16&&Math.abs(w.end-e)<16);
-          if(!dup)windows.push({start:s,end:e,sim});
-          else if(sim>dup.sim){dup.start=s;dup.end=e;dup.sim=sim;}
-        }
-      }
-    }
-    if(windows.length===1)return {start:windows[0].start,end:windows[0].end,relocated:true};
-  }
-  return null;
-}
-function resolveRangeInIndex(m,ix,chapterId,units,aliases){
-  const prefix=m.prefix||'',suffix=m.suffix||'';
-  const exact=exactBookQuote(ix.s,m);
-  let best=exact.at,length=m.text.length,bestScore=exact.score,ambiguous=exact.ambiguous;
-  function consider(text,at,target,lengthAfter){
-    const score=bookContextScore(text,at,m);
-    if(lengthAfter<=0)return;
-    if(score>bestScore){best=target;length=lengthAfter;bestScore=score;ambiguous=false;}
-    else if(score===bestScore&&(best!==target||length!==lengthAfter))ambiguous=true;
-  }
-  if(!m.text.length)return null;
-  // Only exact, published wording aliases for the current numbered sentence may
-  // relocate an old selection. Keep the original quote and context in storage.
-  if(bestScore<prefix.length+suffix.length || best<0){
-    for(const alias of aliases||[]){
-      if(alias.chapter!==chapterId)continue;
-      const unit=units.get(alias.id);
-      if(!unit||highlightText(unit)!==alias.new)continue;
-      let start=-1;
-      for(const part of unit.parts||[]){
-        if(!ix.root.contains(part))continue;
-        const w=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);let n;
-        while(n=w.nextNode()){const off=ix.first.get(n);if(off!==undefined){start=off;break;}}
-        if(start>=0)break;
-      }
-      if(start<0)start=ix.nodes.findIndex(n=>n.parentElement.closest('[data-unit]')?.dataset.unit===alias.id);
-      if(start<0)continue;
-      if(ix.s[start]===' ')start++;
-      if(!ix.s.startsWith(alias.new,start))continue;
-      const previous=ix.s.slice(0,start)+alias.old+ix.s.slice(start+alias.new.length);
-      if(m.text===alias.old){
-        if((prefix.length||suffix.length)&&alias.old.length<24&&bookContextScore(previous,start,m)<Math.min(6,prefix.length+suffix.length))continue;
-        consider(previous,start,start,alias.new.length);continue;
-      }
-      if(alias.old.length!==alias.new.length&&!alias.edits)continue;
-      function mapOffset(offset,end){
-        if(offset<0)return start+offset;
-        if(offset>alias.old.length)return start+alias.new.length+offset-alias.old.length;
-        let delta=0;
-        for(const [oldStart,oldEnd,newStart,newEnd] of alias.edits||[]){
-          if(offset<oldStart)break;
-          if(oldStart===oldEnd&&offset===oldStart)return start+(end?newStart:newEnd);
-          if(offset===oldStart)return start+newStart;
-          if(offset<oldEnd)return start+(end?newEnd:newStart);
-          delta=newEnd-oldEnd;
-        }
-        return start+offset+delta;
-      }
-      const low=Math.max(0,start-m.text.length+1),high=start+alias.old.length;
-      for(let at=previous.indexOf(m.text,low);at!==-1&&at<high;at=previous.indexOf(m.text,at+1)){
-        const left=at-start,right=left+m.text.length;
-        const preNeed=Math.min(prefix.length,Math.max(0,left));
-        const sufNeed=Math.min(suffix.length,Math.max(0,alias.old.length-right));
-        if(preNeed>0&&previous.slice(at-preNeed,at)!==prefix.slice(prefix.length-preNeed))continue;
-        if(sufNeed>0&&previous.slice(at+m.text.length,at+m.text.length+sufNeed)!==suffix.slice(0,sufNeed))continue;
-        if(!preNeed&&!sufNeed&&(prefix.length||suffix.length)&&alias.old.length<24&&bookContextScore(previous,at,m)<Math.min(6,prefix.length+suffix.length))continue;
-        const moved=alias.movedPhrases?.find(([from,to])=>left>=from&&right<=to);
-        const begin=moved?start+moved[2]:mapOffset(left,false);
-        const end=moved?start+moved[3]:mapOffset(right,true);
-        consider(previous,at,begin,end-begin);
-      }
-    }
-  }
-  if(best>=0&&!ambiguous)return {start:best,end:best+length,relocated:false};
-  return resolveRangeFallback(m,ix)||resolveRangeBySentence(m,ix,units);
-}
-// Last resort when a rewrite removed the exact quote: the sentence (or two adjacent
-// sentences) with the best word overlap that holds every quantity of the quote with a
-// compatible unit (61% is not 61 mg) and has corroborating words; otherwise the highlight
-// stays unplaced (still listed in Notebook). Display only: the saved quote and context stay
-// as they are in storage. One token list, with offsets into the original text, serves both
-// the scoring and the narrowing, so a matched "two-thirds" (2/3) is kept in the painted range.
-const FUZZY_STOP=new Set('the of and a an in to for with on at by or is are be as from that this it its was were has have had than into vs versus'.split(' '));
-const FUZZY_NUMWORDS={one:'1',two:'2',three:'3',four:'4',five:'5',six:'6',seven:'7',eight:'8',nine:'9',ten:'10',eleven:'11',twelve:'12',half:'1/2',third:'1/3',quarter:'1/4',twofold:'2',threefold:'3',fourfold:'4'};
-// A compound unit (ng/mL, mmol/L, mL/min/1.73 m²) is one unit with its full span, so a narrowed
-// highlight keeps "0.9 ng/mL" whole; mm Hg likewise.
-const FUZZY_UNITS=[[/^\s?(?:%|percent\b)/i,'%'],[/^\s?mm\s?hg\b/i,'mmhg'],[/^\s?(?:[nmpµμ]?g|mcg|k?g|[mnpµμ]?mol|m?eq|m?i?u|units?|[mdµμ]?l|cells|mosm|kcal|m?m|cm)\/(?:[mdµμ]?l|k?g|min|h|hr|d|day|wk|mo|y|m[²2]|mm[²³]?|mol|hpf|s)(?:\/(?:\d+(?:\.\d+)?\s?m[²2]|min|d|day|h|kg))?(?![a-z])/i,null],[/^\s?(?:mcg|µg|μg)\b/i,'mcg'],[/^\s?mg\b/i,'mg'],[/^\s?kg\b/i,'kg'],[/^\s?g\b/i,'g'],
-  [/^\s?(?:ml|mL)\b/,'ml'],[/^\s?dl\b/i,'dl'],[/^\s?mmol\b/i,'mmol'],[/^\s?meq\b/i,'meq'],[/^\s?kcal\b/i,'kcal'],[/^\s?ms\b/i,'ms'],[/^\s?cm\b/i,'cm'],[/^\s?mm\b/i,'mm'],[/^\s?(?:iu|units?)\b/i,'iu'],
-  [/^\s?(?:years?|yrs?|y)\b/i,'y'],[/^\s?(?:months?|mo)\b/i,'mo'],[/^\s?(?:weeks?|wk)\b/i,'wk'],[/^\s?(?:days?|d)\b/i,'d'],[/^\s?(?:hours?|hrs?|h)\b/i,'h'],[/^\s?(?:minutes?|min)\b/i,'min'],
-  [/^\s?-?fold\b/i,'fold'],[/^\s?(?:times|x)\b/i,'fold']];
-const FUZZY_UNITWORDS=new Set('mmhg mm hg mg kg ml dl mcg kcal mmol meq ms cm iu percent'.split(' '));
-function fuzzyTokens(raw,candidate){
-  // Offsets index the original string; [sic …] notes are blanked out, not removed.
-  const s=String(raw||'').replace(/\[sic\b[^\]]*\]/gi,m=>' '.repeat(m.length));
-  const re=/\b(one|two|three)[-\s‐-―−]+(thirds?|quarters?)\b|(?<![A-Za-z\u0370-\u03ff])\d+(?:,\d{3})*(?:\.\d+)?(?:\/\d+)?|[a-z֐-׿]+/gi;
-  const list=[],words=new Set(),nums=new Set(),qty=[];let x;
-  while(x=re.exec(s)){
-    const at=x.index,end=at+x[0].length;let w=x[0].toLowerCase();
-    if(x[1]){const v=({one:'1',two:'2',three:'3'})[x[1].toLowerCase()]+'/'+(/^t/i.test(x[2])?'3':'4');list.push({w:v,n:true,at,end});nums.add(v);qty.push({v,unit:''});continue;}
-    if(/^\d/.test(w)){
-      w=w.replace(/,/g,'');
-      const after=s.slice(end,end+20);let unit='',uend=end;
-      for(const [r,u] of FUZZY_UNITS){const hit=r.exec(after);if(hit){unit=u||hit[0].replace(/\s/g,'').toLowerCase().replace(/^μ|^µ/,'mc');uend=end+hit[0].length;break;}}
-      list.push({w,n:true,unit,at,end,uend});nums.add(w);qty.push({v:w,unit});
-      if(candidate&&w.includes('.')&&!w.includes('/')){const v=w.split('.')[0];nums.add(v);qty.push({v,unit});}
-      continue;
-    }
-    if(FUZZY_NUMWORDS[w]&&candidate){const v=FUZZY_NUMWORDS[w];nums.add(v);qty.push({v,unit:/fold$/.test(w)?'fold':''});list.push({w:v,n:true,word:w,at,end});}
-    // Unit abbreviations travel with their numbers (above), not as words.
-    if(w.length<2||FUZZY_STOP.has(w)||FUZZY_UNITWORDS.has(w))continue;
-    if(w.length>3&&/[^s]s$/.test(w))w=w.slice(0,-1);
-    words.add(w);list.push({w,n:false,at,end});
-  }
-  return {words,nums,qty,list,raw:String(raw||'')};
-}
-function sentenceUnitsIn(ix,units){
-  if(ix._sentences&&ix._sentenceUnits===units)return ix._sentences;
-  const out=[];
-  for(const unit of units.values()){
-    // One candidate per contiguous run of the unit's text (a unit can repeat elsewhere).
-    const runs=[];
-    for(const part of unit.parts||[]){
-      if(!ix.root.contains(part))continue;
-      const w=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);let n;
-      while(n=w.nextNode()){
-        const f=ix.first.get(n);if(f===undefined)continue;
-        let k=f;while(k<ix.nodes.length&&ix.nodes[k]===n)k++;
-        runs.push([f,k]);
-      }
-    }
-    runs.sort((a,b)=>a[0]-b[0]);
-    const merged=[];
-    for(const r of runs){const last=merged.at(-1);if(last&&r[0]-last[1]<=2)last[1]=Math.max(last[1],r[1]);else merged.push([...r]);}
-    for(let [start,end] of merged){
-      while(start<end&&ix.s[start]===' ')start++;
-      while(end>start&&ix.s[end-1]===' ')end--;
-      if(end>start&&end-start<=900){const raw=ix.s.slice(start,end);out.push({start,end,raw,tok:fuzzyTokens(raw,true)});}
-    }
-  }
-  out.sort((a,b)=>a.start-b.start);
-  ix._sentenceUnits=units;
-  return ix._sentences=out;
-}
-// A quote quantity is matched by the same number with the same unit, or where either side has no unit.
-const FUZZY_LOCAL=0.25;
-// A compound unit also matches its bare first part (5 mg/kg and 5 mg; 0.9 ng/mL and 0.9 ng),
-// never another compound (5 mg/dL is not 5 mg/kg).
-const fuzzyQtyMatch=(q,c)=>q.v===c.v&&(q.unit===c.unit||!q.unit||!c.unit||((!q.unit.includes('/')||!c.unit.includes('/'))&&q.unit.split('/')[0]===c.unit.split('/')[0]));
-function resolveRangeBySentence(m,ix,units){
-  const q=fuzzyTokens(m.text||'',false);
-  const qTerms=[...q.words,...q.nums];
-  if(!qTerms.length||!units?.size)return null;
-  const sents=sentenceUnitsIn(ix,units);if(!sents.length)return null;
-  const pre=fuzzyTokens(String(m.prefix||'').slice(-60),false),suf=fuzzyTokens(String(m.suffix||'').slice(0,60),false);
-  const preTerms=[...pre.words,...pre.nums],sufTerms=[...suf.words,...suf.nums],ctxCount=preTerms.length+sufTerms.length;
-  const pool=list=>{const t={words:new Set(),nums:new Set(),qty:[],raw:''};for(const p of list)if(p){for(const w of p.tok.words)t.words.add(w);for(const n of p.tok.nums)t.nums.add(n);t.qty.push(...p.tok.qty);t.raw+=' '+p.raw;}return t;};
-  // An abbreviation of 3-5 capitals in the quote also matches its spelled-out words (MCI = mild cognitive impairment).
-  const acr=new Map();
-  for(const a of stripSicText(m.text).match(/\b[A-Z]{3,5}\b/g)||[])acr.set(a.toLowerCase(),new RegExp('\\b'+[...a.toLowerCase()].map(c=>c+'[a-z]*').join('[\\s-]+')+'\\b','gi'));
-  const short=qTerms.length<3;
-  const has=(tok,t)=>tok.words.has(t)||tok.nums.has(t)||(acr.has(t)&&(acr.get(t).lastIndex=0,acr.get(t).test(tok.raw)));
-  // Local evidence. The saved surroundings inside the quote's own sentence (cut at the sentence ends
-  // in the saved prefix and suffix) name the trial, drug or outcome and usually survive a rewrite of
-  // the quote. The sentence a placement paints must hold at least FUZZY_LOCAL of them, each word
-  // weighted 1/(number of sentences on the page holding it), so SENIORS or eplerenone count far more
-  // than "reduced" or "death". A generic quote ("all-cause death or", "HFrEF with an") is therefore
-  // not moved into another passage; a quote saved as a whole sentence has no such surroundings.
-  if(ix._dfFor!==sents){const df=new Map();for(const st of sents)for(const w of new Set([...st.tok.words,...st.tok.nums]))df.set(w,(df.get(w)||0)+1);ix._df=df;ix._dfFor=sents;}
-  const preRaw=String(m.prefix||'').slice(-60),sufRaw=String(m.suffix||'').slice(0,60);
-  // A sentence end; joined units carry no space ("respite.Behavioral").
-  // "p. 1709" / "pp. 1709" is a page cite, not a sentence end.
-  const stop=/(?<!\bpp?)[.!?]["'”’)\]]*(?:\s+(?=["“(]?[A-Z0-9])|(?=[A-Z])|\s*$)/g;
-  let cut=0;for(const x of preRaw.matchAll(stop))cut=x.index+x[0].length;
-  stop.lastIndex=0;const next=stop.exec(sufRaw),split=next?next.index+next[0].length:sufRaw.length;
-  // Page cites are not evidence ("p896" is not 96), nor are words the saved 48 characters cut through.
-  const cites=/\bpp?\.?\s?\d+(?:\s?[–-]\s?p?\d+)?/gi;
-  let preText=preRaw.slice(cut),sufText=sufRaw.slice(0,split);
-  if(!cut&&preRaw.length>=48)preText=preText.replace(/^\S*/,'');
-  if(/\w$/.test(preText))preText=preText.replace(/\S*$/,'');
-  if(/^[\w.,]/.test(sufText))sufText=sufText.replace(/^\S*/,'');
-  if(split===sufRaw.length)sufText=sufText.replace(/\S*$/,'');
-  const preSame=fuzzyTokens(preText.replace(cites,' '),false),sufSame=fuzzyTokens(sufText.replace(cites,' '),false);
-  const same=[...new Set([...preSame.words,...preSame.nums,...sufSame.words,...sufSame.nums])].filter(t=>ix._df.get(t));
-  const sameWeight=same.reduce((sum,t)=>sum+1/ix._df.get(t),0);
-  // A quote locates itself when two of its own words occur in this one sentence only, or when at
-  // least four of its words match with a rarity weight of 1 or more (vasospasm, develops, days 4-14).
-  // A short fragment ("all-cause death or") always needs its saved surroundings.
-  const selfLocated=tok=>{
-    const hit=qTerms.filter(t=>ix._df.get(t)&&has(tok,t));
-    return hit.filter(t=>ix._df.get(t)===1).length>=2||(hit.length>=4&&hit.reduce((sum,t)=>sum+1/ix._df.get(t),0)>=1);
-  };
-  const cands=[];
-  const consider=(i,j)=>{
-    const tok=pool(sents.slice(i,j+1));
-    // Every quantity of the quote, with a compatible unit.
-    for(const qq of q.qty)if(!tok.qty.some(c=>fuzzyQtyMatch(qq,c)))return;
-    const shared=qTerms.filter(t=>has(tok,t)).length,sharedWords=[...q.words].filter(t=>has(tok,t)).length;
-    if(short?shared<qTerms.length:(shared<2||shared/qTerms.length<0.5))return;
-    // Numbers alone never place a highlight: at least one of the quote's own words must be there.
-    if(q.words.size&&!sharedWords)return;
-    // Saved prefix is read against this sentence and the one before it, the suffix against this one and the next.
-    const before=pool([sents[i-1],sents[i]]),after=pool([sents[j],sents[j+1]]);
-    const ctxHits=preTerms.filter(t=>has(before,t)).length+sufTerms.filter(t=>has(after,t)).length;
-    const ctxScore=ctxCount?ctxHits/ctxCount:0;
-    // Corroboration: at least 40% of the saved surroundings' words around the candidate (measured on
-    // rewritten Study pages: right placements score 0.25-1, unrelated passages mostly under 0.4);
-    // a highlight saved without surroundings needs a strong word match instead.
-    const strong=q.words.size?sharedWords>=2&&sharedWords/q.words.size>=0.5:shared===qTerms.length;
-    if(ctxCount?ctxScore<0.4:!strong)return;
-    const score=(short?ctxScore:shared/qTerms.length+0.5*ctxScore)-(j>i?0.12:0);
-    cands.push({i,j,score,ctx:ctxScore});
-  };
-  for(let i=0;i<sents.length;i++){consider(i,i);if(i+1<sents.length)consider(i,i+1);}
-  if(!cands.length)return null;
-  cands.sort((a,b)=>b.score-a.score);
-  // The stretch of a candidate that carries the quote's terms, from the same tokens (with their
-  // offsets) that were scored: the shortest window holding every distinct quote term found there.
-  const qPlain=stripSicText(m.text),qLen=qPlain.length;
-  const windowOf=c=>{
-    const start=sents[c.i].start,end=sents[c.j].end,toks=[];
-    for(let k=c.i;k<=c.j;k++)for(const t of sents[k].tok.list)toks.push({...t,at:t.at+sents[k].start,end:(t.uend||t.end)+sents[k].start});
-    const want=new Set(qTerms),hits=[];
-    toks.forEach((t,k)=>{
-      // A matched quantity spans its unit (0.9 ng/mL, 58 mm Hg), so narrowing cannot cut the unit off.
-      if(t.n){const qq=q.qty.find(x=>fuzzyQtyMatch(x,{v:t.w,unit:t.unit}));if(qq)hits.push({w:t.w,n:true,k,at:t.at,end:t.end});else if(t.word&&want.has(t.word))hits.push({w:t.word,k,at:t.at,end:t.end});}
-      else if(want.has(t.w))hits.push({w:t.w,k,at:t.at,end:t.end});
-    });
-    for(const [a,re] of acr)if(!hits.some(h=>h.w===a)){
-      re.lastIndex=0;const raw=ix.s.slice(start,end);
-      for(const x of raw.matchAll(re))hits.push({w:a,at:start+x.index,end:start+x.index+x[0].length});
-    }
-    hits.sort((a,b)=>a.at-b.at);
-    if(!hits.length)return null;
-    const need=new Set(hits.map(h=>h.w)),count=new Map();let lo=0,have=0,bestLo=0,bestHi=hits.length-1;
-    for(let hi=0;hi<hits.length;hi++){
-      const w=hits[hi].w;count.set(w,(count.get(w)||0)+1);if(count.get(w)===1)have++;
-      while(have===need.size){
-        if(hits[hi].end-hits[lo].at<hits[bestHi].end-hits[bestLo].at){bestLo=lo;bestHi=hi;}
-        const v=hits[lo].w;count.set(v,count.get(v)-1);if(!count.get(v))have--;lo++;
-      }
-    }
-    // A quantity's unit can reach past a later word hit (0.9 ng/mL holds "ng").
-    return {start,end,toks,hits,s:hits[bestLo].at,e:Math.max(...hits.slice(bestLo,bestHi+1).map(h=>h.end))};
-  };
-  // A placement must keep the quote's terms reasonably close together: generic words scattered
-  // over a long sentence are not the quote (an abbreviated note may expand several-fold).
-  const passes=c=>{
-    if(c.win===undefined)c.win=windowOf(c);
-    const w=c.win;if(!w)return false;
-    return w.e-w.s<=Math.max(5*qLen,qLen+100);
-  };
-  const localEvidence=c=>{
-    if(!same.length)return true;
-    // Read in the sentence(s) the painted stretch lies in, not a second sentence the candidate merely spans.
-    let a=c.i,z=c.j;
-    while(a<z&&sents[a].end<=c.win.s)a++;
-    while(z>a&&sents[z].start>=c.win.e)z--;
-    const local=pool(sents.slice(a,z+1));
-    if(selfLocated(local))return true;
-    return same.reduce((sum,t)=>has(local,t)?sum+1/ix._df.get(t):sum,0)>=FUZZY_LOCAL*sameWeight;
-  };
-  const best=cands.find(passes);
-  if(!best)return null;
-  const rival=cands.find(c=>c!==best&&(c.j<best.i||c.i>best.j)&&best.score-c.score<0.08&&passes(c));
-  if(rival)return null;
-  // Without local evidence the highlight stays unplaced (listed in Notebook); it never moves to a weaker candidate.
-  if(!localEvidence(best))return null;
-  let {start,end,hits,s,e}=best.win;
-  while(e<end&&/[%\w]/.test(ix.s[e]))e++;
-  // Narrow only when the painted stretch still holds every matched quantity of the quote.
-  const keepsQty=q.qty.every(qq=>!hits.some(h=>h.n&&h.w===qq.v)||hits.some(h=>h.n&&h.w===qq.v&&h.at>=s&&h.end<=e));
-  if(keepsQty&&e-s<0.75*(end-start)){start=s;end=e;}
-  return end>start?{start,end,relocated:false,fuzzy:true}:null;
+  const literal=uniqueAnnotationOffset(index.s,mark,p=>boundary(p,p+mark.text.length));
+  if(literal>=0)return {start:literal,end:literal+mark.text.length,relocated:false};
+  const haystack=index.annotationIndex||=(annotationText(index.s,true));
+  const normalized={text:annotationText(mark.text).text,prefix:annotationText(mark.prefix||'').text,suffix:annotationText(mark.suffix||'').text};
+  const p=uniqueAnnotationOffset(haystack.text,normalized,at=>boundary(haystack.map[at],haystack.map[at+normalized.text.length-1]+1));
+  return p<0?null:{start:haystack.map[p],end:haystack.map[p+normalized.text.length-1]+1,relocated:true};
 }
 function placeRange(id,m,ix,pieces){
   let resolved=resolveRangeInIndex(m,ix,cid,unitMap,highlightAliases);
   if(!resolved)return {placed:false,relocated:false};
   let spans=wrapIndexRange(ix,resolved.start,resolved.end,id,m.colour,pieces);
-  if(!spans.length&&!resolved.fuzzy){
-    // The matched words already sit inside another saved highlight (a rewrite can leave the
-    // same words in a recap line): use the sentence match instead when it paints elsewhere.
-    const alt=resolveRangeBySentence(m,ix,unitMap);
-    if(alt&&(alt.end<=resolved.start||alt.start>=resolved.end)){
-      const altSpans=wrapIndexRange(ix,alt.start,alt.end,id,m.colour,pieces);
-      if(altSpans.length){spans=altSpans;resolved=alt;}
-    }
-  }
   let fallbackNodes=null;
   if(!spans.length){
     const seen=new Set();
@@ -7053,7 +6436,7 @@ async function landAtRoute(url,state,back,snap=null){
   if(done&&cid!=='drugs'){scrollReadingTo(0);landedScrollTop=0;}
   if(h.startsWith('search-')){done=revealSearch(h.slice(7))}
   else if(h.startsWith('hl-')){
-    const id=h.slice(3),savedParts=unitParts(id),rawParts=savedParts.length?savedParts:(unitMap.get(id)?.parts||[]),cardId=url.searchParams.get('cardSource');
+    const id=h.slice(3),savedParts=unitParts(id),rawParts=savedParts,cardId=url.searchParams.get('cardSource');
     if(savedParts.length||(!cardId&&rawParts.length)){setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);done=true;}
     else if(cardId){
       done=true;
