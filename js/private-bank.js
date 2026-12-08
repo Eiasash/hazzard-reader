@@ -166,24 +166,44 @@ window.HazzardPrivateBank = (() => {
       const h = document.createElement('h3'); h.textContent = note.title; box.append(h);
       for (const section of note.sections) {
         if (section.heading) { const p = document.createElement('p'), b = document.createElement('strong'); b.textContent = section.heading; p.append(b); box.append(p); }
-        const list = document.createElement('ul');
+        let list = null;
         for (const point of section.points) {
-          const li = document.createElement('li'), body = rebuild(point.html, note.pack);
-          li.append(...body.childNodes);
-          if (point.page) { const cite = document.createElement('span'); cite.className = 'hams-cite'; cite.textContent = ' (Ham’s p. ' + point.page + ')'; li.append(cite); }
-          list.append(li);
+          const body = rebuild(point.html, note.pack);
+          const cite = point.page ? Object.assign(document.createElement('span'), {className: 'hams-cite', textContent: ' (Ham’s p. ' + point.page + ')'}) : null;
+          const figure = body.childNodes.length === 1 && body.firstChild.nodeName === 'FIGURE' ? body.firstChild : null;
+          if (figure) {   // a table or figure stands on its own, its page cite in the caption
+            if (cite) (figure.querySelector('figcaption') || figure.appendChild(document.createElement('figcaption'))).append(cite);
+            box.append(figure); list = null; continue;
+          }
+          if (!list) { list = document.createElement('ul'); box.append(list); }
+          const li = document.createElement('li'); li.append(...body.childNodes); if (cite) li.append(cite); list.append(li);
         }
-        box.append(list);
       }
     }
-    const section = copy.querySelector('#hams-8e');
+    // The Summary renders in steps (sections, then their regrouping and order): place the notes once it has settled.
+    await settled(copy);
+    if (!copy.isConnected || copy.querySelector('[data-reader-metadata="private-notes"]')) return;
+    const section = copy.querySelector(':scope > #hams-8e');
     const after = section?.nextElementSibling?.matches('.hams-notes') ? section.nextElementSibling : null;
     if (after) after.after(box);
     else {
       const h2 = document.createElement('h2'); h2.textContent = 'From Ham’s Primary Care Geriatrics 8e'; h2.dataset.readerMetadata = 'private-notes-heading';
-      copy.append(h2, box);
+      const tail = [...copy.children].find(el => el.matches(TRAILING));
+      if (tail) tail.before(h2, box); else copy.append(h2, box);
     }
     watchImages();
+  }
+  const TRAILING = '.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap';
+  // Resolves when the element's children have not changed for 400 ms (at most 15 s).
+  function settled(el) {
+    return new Promise(resolve => {
+      let timer = 0;
+      const done = () => { observer.disconnect(); clearTimeout(cap); resolve(); };
+      const observer = new MutationObserver(() => { clearTimeout(timer); timer = setTimeout(done, 400); });
+      observer.observe(el, {childList: true});
+      const cap = setTimeout(done, 15000);
+      timer = setTimeout(done, 400);
+    });
   }
   async function summary() {
     const data = await load();
