@@ -17706,7 +17706,7 @@
     "id": "ch10-study-1",
     "chapter": "10",
     "front": "Which four abilities are required to make a capable decision?",
-    "back": "Understanding, appreciation, reasoning and expressing a choice (p151–152).",
+    "back": "Understanding, appreciation, reasoning, and expressing a choice (p151–152, Table 10-1).",
     "questionIds": [],
     "recallKeys": [
       "10s:1"
@@ -17719,7 +17719,7 @@
     "id": "ch10-study-2",
     "chapter": "10",
     "front": "Which question tests understanding?",
-    "back": "Ask the patient to explain the condition, available options and likely consequences in their own words (p152).",
+    "back": "Ask the patient to explain the condition, available options, and likely consequences in their own words (p152).",
     "questionIds": [],
     "recallKeys": [
       "10s:2"
@@ -17732,7 +17732,7 @@
     "id": "ch10-study-3",
     "chapter": "10",
     "front": "How do you move from understanding to appreciation?",
-    "back": "Ask how the described risks, benefits and outcomes would affect this individual personally (p152).",
+    "back": "Ask how the described risks, benefits, and outcomes would affect this individual personally (p152).",
     "questionIds": [],
     "recallKeys": [
       "10s:3"
@@ -17758,7 +17758,7 @@
     "id": "ch10-study-5",
     "chapter": "10",
     "front": "What must the assessment establish about the patient's choice?",
-    "back": "That the patient can communicate a decision. A person with capacity may also choose to delegate decision making (p152).",
+    "back": "That the patient can communicate a decision (the lowest bar). A person with capacity may also voluntarily choose to delegate decision making (p152).",
     "questionIds": [],
     "recallKeys": [
       "10s:5"
@@ -17771,7 +17771,7 @@
     "id": "ch10-study-6",
     "chapter": "10",
     "front": "Why clarify hearing and language before reaching a conclusion?",
-    "back": "A failure of communication can look like poor understanding. Present the information so the patient can access it and then reassess (p152).",
+    "back": "A communication barrier can look like poor understanding. Present the information in an accessible form and then reassess (p152).",
     "questionIds": [],
     "recallKeys": [
       "10s:6"
@@ -17783,8 +17783,8 @@
   {
     "id": "ch10-study-7",
     "chapter": "10",
-    "front": "Where do memory, language and frontal executive functions fit?",
-    "back": "They enable comprehension, retention, comparison and communication. They are underlying abilities rather than substitutes for the four criteria (p151–153).",
+    "front": "Where do memory, language, and frontal executive functions fit?",
+    "back": "They enable comprehension, retention, comparison, and communication. They are underlying cortical abilities rather than substitutes for the four required criteria (p151–153).",
     "questionIds": [],
     "recallKeys": [
       "10s:7"
@@ -17797,7 +17797,7 @@
     "id": "ch10-study-8",
     "chapter": "10",
     "front": "Can a screening score establish capacity for a particular decision?",
-    "back": "No cutoff settles the question. Evaluate the abilities needed for the actual decision under consideration (p153–154).",
+    "back": "No single cutoff settles the question. Evaluate the four abilities needed for the actual decision under consideration (p153–154).",
     "questionIds": [],
     "recallKeys": [
       "10s:8"
@@ -17810,7 +17810,7 @@
     "id": "ch10-study-9",
     "chapter": "10",
     "front": "Why ask a patient why they are making a choice in private when appropriate?",
-    "back": "The answer may clarify their values or reveal coercion or undue influence. Interpretation depends on the circumstances (p153–154).",
+    "back": "The answer may clarify their values or reveal coercion or undue influence. Interpretation depends on the clinical circumstances (p153–154).",
     "questionIds": [],
     "recallKeys": [
       "10s:9"
@@ -17823,7 +17823,7 @@
     "id": "ch10-study-10",
     "chapter": "10",
     "front": "Does inability to manage bills establish incapacity to consent to medical treatment?",
-    "back": "No. These require different abilities. Look for observed financial errors and examine capacity for the treatment separately (p154).",
+    "back": "No. Capacity is task-specific and these tasks require different abilities. Look for observed financial errors and examine treatment capacity separately (p154).",
     "questionIds": [],
     "recallKeys": [
       "10s:10"
@@ -17836,7 +17836,7 @@
     "id": "ch10-study-11",
     "chapter": "10",
     "front": "What belongs in documentation of a treatment decision?",
-    "back": "The options including no treatment, the patient's account of potential outcomes, how they apply personally, the reasons and the expressed choice (p154).",
+    "back": "The options including no treatment, the patient's account of potential outcomes, how they apply personally, the reasons and values behind the choice, and the expressed choice (p154).",
     "questionIds": [],
     "recallKeys": [
       "10s:11"
@@ -17849,7 +17849,7 @@
     "id": "ch10-study-12",
     "chapter": "10",
     "front": "What arrangement can suffice when financial capacity is impaired?",
-    "back": "A previously authorized power of attorney or appropriate assistance may make formal guardianship unnecessary, depending on circumstances (p153–154).",
+    "back": "A previously authorized power of attorney (POA) or appropriate assistance may make formal guardianship unnecessary, depending on insight and circumstances (p153–154).",
     "questionIds": [],
     "recallKeys": [
       "10s:12"
@@ -17862,7 +17862,7 @@
     "id": "ch10-study-13",
     "chapter": "10",
     "front": "How should an uncertain period of incapacity be approached?",
-    "back": "Use interim decision support and an appropriate surrogate—following known prior wishes, or protecting life and continued function if wishes are unknown—while treating reversible problems and reassessing potential recovery (p155).",
+    "back": "Postpone non-urgent choices if feasible, or use an interim surrogate—following known prior wishes, or erring toward aggressive protection of life or continued function if wishes are unknown—while treating reversible causes and reassessing recovery (p155).",
     "questionIds": [],
     "recallKeys": [
       "10s:13"
@@ -17875,7 +17875,7 @@
     "id": "ch10-study-14",
     "chapter": "10",
     "front": "How do substituted judgment and best interests differ?",
-    "back": "Substituted judgment follows what the person would have chosen. Best interests guides decisions when those preferences cannot be established (p153, p155; Chapter 72, pp1102–1103).",
+    "back": "Substituted judgment follows what the person would have chosen based on prior wishes and beliefs. Best interests guides decisions when those preferences cannot be established (p153, p155; Ch 72 pp1102–1103).",
     "questionIds": [],
     "recallKeys": [
       "10s:14"
@@ -17888,7 +17888,7 @@
     "id": "ch10-study-15",
     "chapter": "10",
     "front": "How can an individual participate even if unable to give full consent?",
-    "back": "Seek assent and attend to preferences or distress, alongside the surrogate's informed decision; cooperation may be essential to the intervention (p155).",
+    "back": "Seek assent and attend to present preferences or distress alongside the surrogate's informed consent; cooperation may be essential to carry out the intervention (p155).",
     "questionIds": [],
     "recallKeys": [
       "10s:15"

@@ -22479,7 +22479,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Decision-making capacity is assessed for a particular choice. The four elements of a capable decision are understanding, appreciation, reasoning and expressing a choice. **Family agreement is not one of these abilities.**\n\n**A. Understanding information.** The patient must comprehend the information well enough to understand the relevant facts.\n**B. Appreciating consequences.** He must appreciate the consequences of the decision he is making.\n**C. Obtaining family agreement.** This is not one of the four elements; capacity rests on the patient's own abilities.\n**D. Expressing a choice.** The patient must be able to make a choice and communicate it, the lowest bar for decision-making capacity.\n\nReference · Hazzard 8e, p. 152.",
+    "explanation": "Clinical decision-making capacity is evaluated for a specific choice at a specific time and rests on four patient abilities: understanding relevant medical information, appreciating its personal consequences, reasoning through alternatives within one's own values, and expressing a choice. **Family agreement is not one of the four required abilities, because decisional capacity belongs solely to the patient and is judged on the patient's own cognitive and communicative process.** A diagnosis such as mild dementia does not by itself remove capacity, and a capable patient may choose a course that relatives or clinicians disagree with.\n\nThis stem asks which element is not required when assessing a man with mild dementia for surgical consent. Understanding the disclosed facts, appreciating personal consequences, and expressing a choice are three of the four core abilities (alongside reasoning), leaving family agreement as the extraneous requirement.\n\n**A. Understanding medical information.** Comprehending appropriately presented facts about the condition, proposed surgery, alternatives, and outcomes—and retaining them long enough to discuss them—is the first required element of capacity. This would be excluded only if asking for a non-capacity factor rather than one of the four core abilities.\n**B. Appreciating personal consequences.** Recognizing how the condition and surgical risks, benefits, and outcomes apply to one's own life is the second required element of capacity. Failing this element—such as denying that a confirmed illness applies personally—indicates impaired capacity.\n**C. Obtaining family agreement.** Consensus from relatives is never a prerequisite for a capable patient's consent or refusal. Family members enter decision making as surrogates only when the patient lacks capacity for the decision or voluntarily waives informed consent to delegate the choice.\n**D. Expressing a choice.** Articulating a clear decision about the proposed surgery is the fourth required element and represents the lowest bar for capacity, though language lesions, frontal lobe damage, or severe global impairment can still disrupt it. It is required alongside understanding, appreciation, and reasoning.\n\nTrap: clinicians often involve relatives in surgical discussions for older adults with mild dementia, making family agreement look mandatory even though capacity rests strictly on the patient's own four abilities.\n\nReference · Hazzard 8e, pp. 151–152, Table 10-1. Harrison 22e, p. 71.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -22500,34 +22500,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Understanding information.** The patient must comprehend the information well enough to understand the relevant facts."
+          "body": ". Understanding medical information.** Comprehending appropriately presented facts about the condition, proposed surgery, alternatives, and outcomes—and retaining them long enough to discuss them—is the first required element of capacity. This would be excluded only if asking for a non-capacity factor rather than one of the four core abilities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Appreciating consequences.** He must appreciate the consequences of the decision he is making."
+          "body": ". Appreciating personal consequences.** Recognizing how the condition and surgical risks, benefits, and outcomes apply to one's own life is the second required element of capacity. Failing this element—such as denying that a confirmed illness applies personally—indicates impaired capacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Obtaining family agreement.** This is not one of the four elements; capacity rests on the patient's own abilities."
+          "body": ". Obtaining family agreement.** Consensus from relatives is never a prerequisite for a capable patient's consent or refusal. Family members enter decision making as surrogates only when the patient lacks capacity for the decision or voluntarily waives informed consent to delegate the choice."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Expressing a choice.** The patient must be able to make a choice and communicate it, the lowest bar for decision-making capacity."
+          "body": ". Expressing a choice.** Articulating a clear decision about the proposed surgery is the fourth required element and represents the lowest bar for capacity, though language lesions, frontal lobe damage, or severe global impairment can still disrupt it. It is required alongside understanding, appreciation, and reasoning."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Decision-making capacity is assessed for a particular choice. The four elements of a capable decision are understanding, appreciation, reasoning and expressing a choice. **Family agreement is not one of these abilities.**\n"
+        "text": "Clinical decision-making capacity is evaluated for a specific choice at a specific time and rests on four patient abilities: understanding relevant medical information, appreciating its personal consequences, reasoning through alternatives within one's own values, and expressing a choice. **Family agreement is not one of the four required abilities, because decisional capacity belongs solely to the patient and is judged on the patient's own cognitive and communicative process.** A diagnosis such as mild dementia does not by itself remove capacity, and a capable patient may choose a course that relatives or clinicians disagree with.\n\nThis stem asks which element is not required when assessing a man with mild dementia for surgical consent. Understanding the disclosed facts, appreciating personal consequences, and expressing a choice are three of the four core abilities (alongside reasoning), leaving family agreement as the extraneous requirement.\n"
       },
       {
         "options": [
@@ -22550,7 +22550,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 152."
+        "text": "\nTrap: clinicians often involve relatives in surgical discussions for older adults with mild dementia, making family agreement look mandatory even though capacity rests strictly on the patient's own four abilities.\n\nReference · Hazzard 8e, pp. 151–152, Table 10-1. Harrison 22e, p. 71."
       }
     ]
   },
@@ -22848,7 +22848,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Decisional capacity for a specific medical intervention is a clinical determination rather than a judicial ruling. **All clinicians should be able to evaluate capacity for common medical decisions through a thoughtful interview**, without requiring court action or routine specialist consultation.\n\n**A. A probate judge, because medical capacity is always a formal legal ruling.** Legal competence is a judge's ruling (such as for guardianship), whereas bedside medical capacity is a clinical assessment performed by clinicians.\n**B. The treating clinician, by interviewing the patient about the proposed surgery.** The clinician explains the condition, options, and outcomes and evaluates understanding, appreciation, reasoning, and expression of a choice.\n**C. A psychiatrist, because any cognitive impairment mandates specialist evaluation.** Mild dementia alone does not establish incapacity or mandate psychiatric evaluation; routine medical capacity assessment is part of general clinical practice.\n**D. A hospital ethics committee, because capacity determinations require panel review.** Ethics committees are not required to conduct routine capacity determinations for surgical consent.\n\nReference · Hazzard 8e, pp. 151–154, Introduction, Elements of Decisional Capacity, and Medical Decisions.",
+    "explanation": "Medical decision-making capacity is a task-specific clinical determination made for a particular intervention at a specific time, distinct from legal competence, which is a formal judicial ruling. **All clinicians should be able to evaluate decision-making capacity for routine medical interventions through a focused bedside interview without requiring court involvement or mandatory specialist referral.** During that interview, the clinician discloses the condition, proposed procedure, alternatives (including no treatment), and expected outcomes, then assesses understanding, appreciation, reasoning, and expression of a choice.\n\nHere, a hospitalized older woman with mild dementia faces a routine surgical decision (cholecystectomy). Mild dementia alone never proves incapacity or mandates a psychiatrist, judge, or ethics committee; her treating clinician holds primary responsibility for interviewing her about this surgery and documenting her functional abilities.\n\n**A. A probate judge.** Courts rule on legal competence and appoint guardians or conservators when formal legal authority is needed, not for routine bedside surgical consent. Judicial involvement would be appropriate only when seeking formal guardianship or resolving an intractable legal dispute over surrogate authority.\n**B. The treating clinician.** The clinician caring for the patient knows the surgical risks, benefits, and alternatives best and can directly evaluate her understanding, appreciation, reasoning, and expressed choice in a thoughtful interview. Documenting these specific abilities is usually sufficient without formal cognitive scoring.\n**C. A psychiatrist.** Psychiatric or geriatric consultation can be helpful in complex, uncertain, or contested capacity cases—especially when severe psychiatric illness or nuanced cognitive deficits cloud the evaluation. However, mild dementia by itself does not mandate specialist referral for a straightforward surgical consent.\n**D. A hospital ethics committee.** Ethics consultation services help mediate value conflicts, moral distress, or intractable disagreements between families and care teams. They do not serve as the routine assessor of a patient's bedside capacity for surgical consent.\n\nTrap: conflating bedside clinical capacity with judicial competence—or assuming any dementia diagnosis requires a psychiatrist—needlessly delays care and abdicates a core clinical responsibility.\n\nReference · Hazzard 8e, pp. 151–152, 154. Harrison 22e, pp. 71, 3877.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -22869,34 +22869,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A probate judge, because medical capacity is always a formal legal ruling.** Legal competence is a judge's ruling (such as for guardianship), whereas bedside medical capacity is a clinical assessment performed by clinicians."
+          "body": ". A probate judge.** Courts rule on legal competence and appoint guardians or conservators when formal legal authority is needed, not for routine bedside surgical consent. Judicial involvement would be appropriate only when seeking formal guardianship or resolving an intractable legal dispute over surrogate authority."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The treating clinician, by interviewing the patient about the proposed surgery.** The clinician explains the condition, options, and outcomes and evaluates understanding, appreciation, reasoning, and expression of a choice."
+          "body": ". The treating clinician.** The clinician caring for the patient knows the surgical risks, benefits, and alternatives best and can directly evaluate her understanding, appreciation, reasoning, and expressed choice in a thoughtful interview. Documenting these specific abilities is usually sufficient without formal cognitive scoring."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A psychiatrist, because any cognitive impairment mandates specialist evaluation.** Mild dementia alone does not establish incapacity or mandate psychiatric evaluation; routine medical capacity assessment is part of general clinical practice."
+          "body": ". A psychiatrist.** Psychiatric or geriatric consultation can be helpful in complex, uncertain, or contested capacity cases—especially when severe psychiatric illness or nuanced cognitive deficits cloud the evaluation. However, mild dementia by itself does not mandate specialist referral for a straightforward surgical consent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A hospital ethics committee, because capacity determinations require panel review.** Ethics committees are not required to conduct routine capacity determinations for surgical consent."
+          "body": ". A hospital ethics committee.** Ethics consultation services help mediate value conflicts, moral distress, or intractable disagreements between families and care teams. They do not serve as the routine assessor of a patient's bedside capacity for surgical consent."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Decisional capacity for a specific medical intervention is a clinical determination rather than a judicial ruling. **All clinicians should be able to evaluate capacity for common medical decisions through a thoughtful interview**, without requiring court action or routine specialist consultation.\n"
+        "text": "Medical decision-making capacity is a task-specific clinical determination made for a particular intervention at a specific time, distinct from legal competence, which is a formal judicial ruling. **All clinicians should be able to evaluate decision-making capacity for routine medical interventions through a focused bedside interview without requiring court involvement or mandatory specialist referral.** During that interview, the clinician discloses the condition, proposed procedure, alternatives (including no treatment), and expected outcomes, then assesses understanding, appreciation, reasoning, and expression of a choice.\n\nHere, a hospitalized older woman with mild dementia faces a routine surgical decision (cholecystectomy). Mild dementia alone never proves incapacity or mandates a psychiatrist, judge, or ethics committee; her treating clinician holds primary responsibility for interviewing her about this surgery and documenting her functional abilities.\n"
       },
       {
         "options": [
@@ -22919,7 +22919,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 151–154, Introduction, Elements of Decisional Capacity, and Medical Decisions."
+        "text": "\nTrap: conflating bedside clinical capacity with judicial competence—or assuming any dementia diagnosis requires a psychiatrist—needlessly delays care and abdicates a core clinical responsibility.\n\nReference · Hazzard 8e, pp. 151–152, 154. Harrison 22e, pp. 71, 3877."
       }
     ],
     "content_changed": true
@@ -32128,7 +32128,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Capacity assesses how a patient reaches and communicates a decision, including whether she can compare consequences. **She need not make the choice her physician considers rational or preferable.**\n\n**A. Understanding information.** She should be able to describe the proposed operation and alternatives.\n**B. Appreciating personal consequences.** She should recognize how the risks and benefits apply to her own hip and circumstances.\n**C. Choosing what the physician regards as rational.** A capable patient can weigh pain, independence and surgical risk differently from the clinician.\n**D. Communicating a choice.** She must be able to indicate her decision. This does not require agreeing to surgery.\n\nReference · Hazzard 8e, p. 152.",
+    "explanation": "Clinical decision-making capacity requires four functional abilities: understanding relevant medical information, appreciating how it applies personally, reasoning about alternatives within one's own frame of reference, and expressing a choice. **Reasoning evaluates how the patient processes options in light of personal values and beliefs, not whether the resulting choice seems rational or preferable to the physician or society.** Even a decision that clinicians consider unwise does not negate self-determination, although a plausible rationale helps confirm that reasoning is not driven by delusions or incoherence.\n\nThis stem asks which item is excluded from the four elements of clinical capacity during consent for joint replacement. Understanding the treatment facts, appreciating personal consequences, and communicating a clear choice are three of the four core elements (with reasoning as the fourth), whereas matching the physician's view of rationality is not required.\n\n**A. Understanding treatment information.** Comprehending clearly communicated facts about the joint replacement, alternatives, and potential outcomes—and retaining them during discussion—is the first required element of capacity. It would be missing only if a patient could not grasp what the operation entails.\n**B. Appreciating personal application.** Recognizing how surgical risks, recovery burdens, and expected benefits affect her own joint, mobility, and daily life constitutes appreciation, the second required element. It is distinct from abstractly repeating general statistics without applying them to oneself.\n**C. Making a physician-approved rational choice.** Capacity judges the integrity of the decision-making process, not agreement with clinical advice; a capable patient may weigh pain, surgical risk, and independence differently from her physician. Requiring an outcome others judge rational confuses clinical disagreement with incapacity.\n**D. Communicating a clear choice.** Expressing a decision is the fourth element and the lowest bar for capacity, applying equally whether the patient consents to or declines surgery. Impairment in this element occurs when language lesions, frontal dysfunction, or severe global cognitive loss prevent conveying a consistent choice.\n\nTrap: equating the third element (reasoning) with making a \"reasonable\" or \"rational\" choice turns capacity assessment into an obedience test for agreeing with the physician.\n\nReference · Hazzard 8e, pp. 151–152, Table 10-1. Harrison 22e, p. 71.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -32149,34 +32149,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Understanding information.** She should be able to describe the proposed operation and alternatives."
+          "body": ". Understanding treatment information.** Comprehending clearly communicated facts about the joint replacement, alternatives, and potential outcomes—and retaining them during discussion—is the first required element of capacity. It would be missing only if a patient could not grasp what the operation entails."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Appreciating personal consequences.** She should recognize how the risks and benefits apply to her own hip and circumstances."
+          "body": ". Appreciating personal application.** Recognizing how surgical risks, recovery burdens, and expected benefits affect her own joint, mobility, and daily life constitutes appreciation, the second required element. It is distinct from abstractly repeating general statistics without applying them to oneself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Choosing what the physician regards as rational.** A capable patient can weigh pain, independence and surgical risk differently from the clinician."
+          "body": ". Making a physician-approved rational choice.** Capacity judges the integrity of the decision-making process, not agreement with clinical advice; a capable patient may weigh pain, surgical risk, and independence differently from her physician. Requiring an outcome others judge rational confuses clinical disagreement with incapacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Communicating a choice.** She must be able to indicate her decision. This does not require agreeing to surgery."
+          "body": ". Communicating a clear choice.** Expressing a decision is the fourth element and the lowest bar for capacity, applying equally whether the patient consents to or declines surgery. Impairment in this element occurs when language lesions, frontal dysfunction, or severe global cognitive loss prevent conveying a consistent choice."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Capacity assesses how a patient reaches and communicates a decision, including whether she can compare consequences. **She need not make the choice her physician considers rational or preferable.**\n"
+        "text": "Clinical decision-making capacity requires four functional abilities: understanding relevant medical information, appreciating how it applies personally, reasoning about alternatives within one's own frame of reference, and expressing a choice. **Reasoning evaluates how the patient processes options in light of personal values and beliefs, not whether the resulting choice seems rational or preferable to the physician or society.** Even a decision that clinicians consider unwise does not negate self-determination, although a plausible rationale helps confirm that reasoning is not driven by delusions or incoherence.\n\nThis stem asks which item is excluded from the four elements of clinical capacity during consent for joint replacement. Understanding the treatment facts, appreciating personal consequences, and communicating a clear choice are three of the four core elements (with reasoning as the fourth), whereas matching the physician's view of rationality is not required.\n"
       },
       {
         "options": [
@@ -32199,7 +32199,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 152."
+        "text": "\nTrap: equating the third element (reasoning) with making a \"reasonable\" or \"rational\" choice turns capacity assessment into an obedience test for agreeing with the physician.\n\nReference · Hazzard 8e, pp. 151–152, Table 10-1. Harrison 22e, p. 71."
       }
     ]
   },
@@ -70041,7 +70041,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Decisional capacity is task-specific and cannot be determined by a screening score, a diagnosis, or emotional distress alone. **Assess his capacity for the specific treatment decisions being discussed** while addressing his bereavement and clarifying what he means by machines.\n\n**A. Adopt his daughter’s full-treatment plan because he is acutely bereaved.** Emotional distress may influence a decision and should be explored, but it does not transfer decision-making authority to a relative while the patient's capacity is unassessed.\n**B. Assess his capacity for the specific medical decisions being discussed.** Evaluate his understanding, appreciation, reasoning, and expressed choice for concrete treatment options, and revisit the conversation if acute distress is distorting his perspective.\n**C. Transfer decision-making authority to his daughter based on the MMSE score.** Cognitive screening tests trigger further assessment, but no single cutoff score establishes incapacity.\n**D. Write a do-not-resuscitate order based on his statement about machines.** A broad remark about avoiding machines does not constitute informed refusal of a specific intervention such as resuscitation.\n\nReference · Hazzard 8e, pp. 152–154, Traditional Mental Status Tools, Voluntarism, and Medical Decisions.",
+    "explanation": "Decision-making capacity is task-specific and cannot be determined by a screening score, mild cognitive impairment, or emotional distress alone. **Before transferring authority to a surrogate or entering treatment-limitation orders, the clinician must directly assess the patient's understanding, appreciation, reasoning, and expressed choice for the specific decisions at hand.** Mini-Mental State Examination (MMSE) scores of 20 to 24 do not meaningfully alter the likelihood of incapacity (likelihood ratio 0.87), and psychological distress such as acute grief should be addressed directly because it may influence choices in the moment.\n\nThis patient has mild cognitive impairment, an intermediate MMSE of 23, acute bereavement after his wife's stroke, and a vague remark about avoiding \"machines,\" while his daughter demands full treatment. Neither his MMSE score nor his grief strips him of authority, and his broad comment is not an informed refusal of a specific intervention; assessing task-specific capacity while exploring his grief and clarifying his meaning is required first.\n\n**A. Adopt the daughter's full-treatment plan.** Acute bereavement warrants empathic exploration and delaying non-urgent choices if feasible, but emotional distress alone does not transfer authority to a relative. His daughter's plan would apply only if he lacked capacity for an urgent decision and she were his authorized surrogate.\n**B. Assess task-specific medical capacity.** A structured interview clarifies what he means by \"machines,\" evaluates understanding, appreciation, reasoning, and voluntarism for concrete treatments, and distinguishes acute grief from incapacity. Revisiting the discussion later if grief clouds his view protects autonomy.\n**C. Transfer authority based on the MMSE score.** No single screening cutoff determines capacity, and an MMSE of 23 sits in the inconclusive 20 to 24 band (likelihood ratio 0.87). Even scores below 20 only raise suspicion and still require direct decision-specific evaluation.\n**D. Write a do-not-resuscitate order now.** A do-not-resuscitate (DNR) order requires informed refusal of resuscitation after clear disclosure and confirmed capacity. A broad remark during acute grief does not suffice; a DNR order would be appropriate only after specific discussion and confirmed refusal.\n\nTrap: an abnormal MMSE plus acute grief tempts handing control to an assertive relative, while a remark about \"machines\" tempts writing a premature code-status order without assessing informed consent.\n\nReference · Hazzard 8e, pp. 152–154. Harrison 22e, pp. 71, 3877. Sessums et al., JAMA 2011.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -70062,34 +70062,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Adopt his daughter’s full-treatment plan because he is acutely bereaved.** Emotional distress may influence a decision and should be explored, but it does not transfer decision-making authority to a relative while the patient's capacity is unassessed."
+          "body": ". Adopt the daughter's full-treatment plan.** Acute bereavement warrants empathic exploration and delaying non-urgent choices if feasible, but emotional distress alone does not transfer authority to a relative. His daughter's plan would apply only if he lacked capacity for an urgent decision and she were his authorized surrogate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assess his capacity for the specific medical decisions being discussed.** Evaluate his understanding, appreciation, reasoning, and expressed choice for concrete treatment options, and revisit the conversation if acute distress is distorting his perspective."
+          "body": ". Assess task-specific medical capacity.** A structured interview clarifies what he means by \"machines,\" evaluates understanding, appreciation, reasoning, and voluntarism for concrete treatments, and distinguishes acute grief from incapacity. Revisiting the discussion later if grief clouds his view protects autonomy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transfer decision-making authority to his daughter based on the MMSE score.** Cognitive screening tests trigger further assessment, but no single cutoff score establishes incapacity."
+          "body": ". Transfer authority based on the MMSE score.** No single screening cutoff determines capacity, and an MMSE of 23 sits in the inconclusive 20 to 24 band (likelihood ratio 0.87). Even scores below 20 only raise suspicion and still require direct decision-specific evaluation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Write a do-not-resuscitate order based on his statement about machines.** A broad remark about avoiding machines does not constitute informed refusal of a specific intervention such as resuscitation."
+          "body": ". Write a do-not-resuscitate order now.** A do-not-resuscitate (DNR) order requires informed refusal of resuscitation after clear disclosure and confirmed capacity. A broad remark during acute grief does not suffice; a DNR order would be appropriate only after specific discussion and confirmed refusal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Decisional capacity is task-specific and cannot be determined by a screening score, a diagnosis, or emotional distress alone. **Assess his capacity for the specific treatment decisions being discussed** while addressing his bereavement and clarifying what he means by machines.\n"
+        "text": "Decision-making capacity is task-specific and cannot be determined by a screening score, mild cognitive impairment, or emotional distress alone. **Before transferring authority to a surrogate or entering treatment-limitation orders, the clinician must directly assess the patient's understanding, appreciation, reasoning, and expressed choice for the specific decisions at hand.** Mini-Mental State Examination (MMSE) scores of 20 to 24 do not meaningfully alter the likelihood of incapacity (likelihood ratio 0.87), and psychological distress such as acute grief should be addressed directly because it may influence choices in the moment.\n\nThis patient has mild cognitive impairment, an intermediate MMSE of 23, acute bereavement after his wife's stroke, and a vague remark about avoiding \"machines,\" while his daughter demands full treatment. Neither his MMSE score nor his grief strips him of authority, and his broad comment is not an informed refusal of a specific intervention; assessing task-specific capacity while exploring his grief and clarifying his meaning is required first.\n"
       },
       {
         "options": [
@@ -70112,7 +70112,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 152–154, Traditional Mental Status Tools, Voluntarism, and Medical Decisions."
+        "text": "\nTrap: an abnormal MMSE plus acute grief tempts handing control to an assertive relative, while a remark about \"machines\" tempts writing a premature code-status order without assessing informed consent.\n\nReference · Hazzard 8e, pp. 152–154. Harrison 22e, pp. 71, 3877. Sessums et al., JAMA 2011."
       }
     ],
     "content_changed": true
@@ -74256,7 +74256,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "The capacity to execute a last will and testament may be retained even after the ability to manage ongoing finances has been lost, and centers on recalling the extent of one's estate and articulating a rationale for distribution. **The clinician should assess her understanding, reasoning, and voluntarism in a private interview to evaluate for coercion or undue influence.**\n\n**A. Rely on a brief memory screening score alone to decide capacity.** Cognitive screening tools help flag the need for deeper evaluation, but no single test score establishes or rules out decision-specific capacity.\n**B. Assess her understanding, reasoning, and voluntarism in a private interview.** Directly evaluating her grasp of her assets and distribution rationale without an interested relative present permits assessment of both task-specific capacity and freedom from undue influence.\n**C. Require family consensus as a prerequisite for a valid revision.** Family approval is neither required for a capable testator's will nor a substitute for individual capacity assessment.\n**D. Determine that she lacks capacity based on the dementia diagnosis.** Decisional capacity is task-specific and cannot be negated solely by a diagnosis of mild dementia.\n\nReference · Hazzard 8e, pp. 152–155, Elements of Decisional Capacity, Voluntarism, and Legal Documents.",
+    "explanation": "Testamentary capacity—the ability to execute or revise a last will and testament—is task-specific and is generally felt to be retained even after the ability to manage ongoing finances has been lost. **Assessing testamentary capacity requires directly evaluating whether the person recalls what they are doing with their estate, articulates a rationale for distribution, and is acting voluntarily without coercion or undue influence in a private interview.** Asking *why* the person is making the change without an interested relative present helps identify inducements or pressure, because caregivers or relatives may have financial secondary gain.\n\nIn this stem, an 84-year-old woman with mild dementia describes her assets and explains why she wants to revise her will, while a family member asks to stay in the room. Her dementia diagnosis does not automatically disqualify her, and the relative's request to remain present directly triggers the need for a private interview assessing understanding, reasoning, and voluntarism.\n\n**A. Rely on a memory screen alone.** Brief cognitive screens such as the Mini-Mental State Examination (MMSE) or Montreal Cognitive Assessment (MoCA) can trigger deeper evaluation, but no single screening score proves or rules out testamentary capacity. A cognitive screen would serve only as an adjunct to identify specific deficits that might affect recalling assets or weighing choices.\n**B. Assess understanding, reasoning, and voluntarism privately.** Interviewing her alone lets the clinician verify that she recalls the nature of her estate, gives a coherent rationale for revising distribution, and is free from coercion or undue influence. Privacy prevents subtle intimidation or prompting by a potentially interested family member.\n**C. Require family consensus for revision.** A capable testator does not need relatives' agreement to change a will, and family consensus can neither substitute for capacity nor validate an involuntary revision. Family agreement becomes relevant only in informal care arrangements or statutory surrogate decisions when a patient lacks capacity.\n**D. Determine incapacity from dementia alone.** Neither legal incompetence nor task-specific incapacity can be declared solely on the basis of a medical diagnosis such as mild dementia. Incapacity for revising a will would apply only if she could not recall her estate, give a coherent rationale, or act freely without undue influence.\n\nTrap: allowing an interested family member to remain in the room—or disqualifying a patient automatically because of mild dementia—obscures the two essentials of testamentary assessment: task-specific reasoning and freedom from undue influence.\n\nReference · Hazzard 8e, pp. 152–155. Harrison 22e, p. 3877.",
     "ref": "Hazzard 8e, Ch 10, pp. 154–155",
     "images": [],
     "topic": 32,
@@ -74278,34 +74278,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rely on a brief memory screening score alone to decide capacity.** Cognitive screening tools help flag the need for deeper evaluation, but no single test score establishes or rules out decision-specific capacity."
+          "body": ". Rely on a memory screen alone.** Brief cognitive screens such as the Mini-Mental State Examination (MMSE) or Montreal Cognitive Assessment (MoCA) can trigger deeper evaluation, but no single screening score proves or rules out testamentary capacity. A cognitive screen would serve only as an adjunct to identify specific deficits that might affect recalling assets or weighing choices."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assess her understanding, reasoning, and voluntarism in a private interview.** Directly evaluating her grasp of her assets and distribution rationale without an interested relative present permits assessment of both task-specific capacity and freedom from undue influence."
+          "body": ". Assess understanding, reasoning, and voluntarism privately.** Interviewing her alone lets the clinician verify that she recalls the nature of her estate, gives a coherent rationale for revising distribution, and is free from coercion or undue influence. Privacy prevents subtle intimidation or prompting by a potentially interested family member."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Require family consensus as a prerequisite for a valid revision.** Family approval is neither required for a capable testator's will nor a substitute for individual capacity assessment."
+          "body": ". Require family consensus for revision.** A capable testator does not need relatives' agreement to change a will, and family consensus can neither substitute for capacity nor validate an involuntary revision. Family agreement becomes relevant only in informal care arrangements or statutory surrogate decisions when a patient lacks capacity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Determine that she lacks capacity based on the dementia diagnosis.** Decisional capacity is task-specific and cannot be negated solely by a diagnosis of mild dementia."
+          "body": ". Determine incapacity from dementia alone.** Neither legal incompetence nor task-specific incapacity can be declared solely on the basis of a medical diagnosis such as mild dementia. Incapacity for revising a will would apply only if she could not recall her estate, give a coherent rationale, or act freely without undue influence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The capacity to execute a last will and testament may be retained even after the ability to manage ongoing finances has been lost, and centers on recalling the extent of one's estate and articulating a rationale for distribution. **The clinician should assess her understanding, reasoning, and voluntarism in a private interview to evaluate for coercion or undue influence.**\n"
+        "text": "Testamentary capacity—the ability to execute or revise a last will and testament—is task-specific and is generally felt to be retained even after the ability to manage ongoing finances has been lost. **Assessing testamentary capacity requires directly evaluating whether the person recalls what they are doing with their estate, articulates a rationale for distribution, and is acting voluntarily without coercion or undue influence in a private interview.** Asking *why* the person is making the change without an interested relative present helps identify inducements or pressure, because caregivers or relatives may have financial secondary gain.\n\nIn this stem, an 84-year-old woman with mild dementia describes her assets and explains why she wants to revise her will, while a family member asks to stay in the room. Her dementia diagnosis does not automatically disqualify her, and the relative's request to remain present directly triggers the need for a private interview assessing understanding, reasoning, and voluntarism.\n"
       },
       {
         "options": [
@@ -74328,7 +74328,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 152–155, Elements of Decisional Capacity, Voluntarism, and Legal Documents."
+        "text": "\nTrap: allowing an interested family member to remain in the room—or disqualifying a patient automatically because of mild dementia—obscures the two essentials of testamentary assessment: task-specific reasoning and freedom from undue influence.\n\nReference · Hazzard 8e, pp. 152–155. Harrison 22e, p. 3877."
       }
     ],
     "content_changed": true
@@ -138275,7 +138275,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Decision-making capacity rests on four abilities: understanding the relevant information, appreciating how it applies to one's own situation, reasoning about the options within one's own frame of reference, and expressing a choice. **A patient with capacity may refuse a recommended intervention; even a decision that the clinician, or most of society, would call irrational gives no grounds to override it, because paternalism is justified only when the person lacks capacity for that decision.** A plausible rationale grounded in personal values is secondary evidence that the choice rests on intact reasoning rather than delusional or incoherent beliefs.\n\nShe states a clear choice, gives a reason rooted in her own values (she would rather die whole than live in pieces), and a psychiatric assessment has confirmed capacity for this specific decision. The refusal therefore stands. The clinical task becomes relief of symptoms, pain and distress, which palliative care offers at any stage of serious illness.\n\n**A. Operate for the survival benefit.** Limiting autonomy to prevent harm or to avoid missing a substantial benefit is paternalism, and the wish to protect a person from harm does not justify it. Overriding her refusal for a survival benefit could be considered only if she lacked capacity for this decision.\n**B. Honor the refusal; offer comfort care.** She understands, appreciates and reasons within her own values and has expressed a clear choice; respecting it and offering palliative care for her symptoms is the appropriate response.\n**C. Operate on the son's consent.** A relative becomes the decision-maker only when the patient lacks decision-making capacity; a surrogate is sought for such patients. A capable patient may make decisions her medical team and family do not agree with.\n**D. Declare incapacity because she refused.** Patients who disagree with recommendations or refuse treatment should not be assumed to lack capacity. Such a refusal should be probed for misunderstanding, and here the formal assessment has already confirmed capacity.\n\nTrap: a dramatic refusal with a grave outcome tempts a capacity challenge or a family override; capacity concerns the reasoning process for this decision, not whether others agree with the choice.\n\nReference · Hazzard 8e, pp. 151–152, 154, 1045, 1097. Harrison 22e, pp. 70–71, 76.",
+    "explanation": "Decision-making capacity rests on four clinical abilities: understanding relevant medical information, appreciating how it applies personally, reasoning about alternatives within one's own values, and expressing a choice. **A patient with confirmed capacity has the right to refuse even life-saving treatment, and family or surrogate authority activates only when the patient lacks capacity for that specific decision.** Limiting autonomy to prevent harm or secure a survival benefit is paternalism, which is justified only when incapacity is present.\n\nHere, the patient clearly refuses below-knee amputation, gives a coherent value-based rationale (preferring to die whole rather than live in pieces), and has confirmed capacity on formal psychiatric assessment. Her refusal therefore stands over both surgical benefit and her son's demand, and care pivots to symptom-focused palliative comfort care—appropriate at any stage of serious illness, including end-stage renal disease (ESRD) with gangrene.\n\n**A. Operate for survival benefit.** Overriding a capable refusal for survival benefit is unjustified paternalism. Operating against her wishes would be appropriate only if she lacked capacity and prior wishes or best interests favored amputation.\n**B. Honor refusal; discuss comfort care.** With understanding, appreciation, value-consistent reasoning, and choice confirmed, honoring her refusal is required. Symptom-focused palliative care relieves pain and distress at any stage of serious illness.\n**C. Operate on her son's consent.** A relative has no authority to consent or override a capable patient. Her son's consent would apply only if she lacked capacity for surgery and he were her authorized surrogate using substituted judgment or best interests.\n**D. Declare incapacity for refusing.** Declining life-saving treatment never proves incapacity by itself. Refusal prompts probing for misunderstanding—already excluded here—and incapacity applies only when one or more of the four decision-making abilities are absent.\n\nTrap: a grave diagnosis paired with an insistent relative tempts a surrogate override; family consent activates only after incapacity is demonstrated, never to overturn a capable refusal.\n\nReference · Hazzard 8e, pp. 151–152, 154, 1045, 1097. Harrison 22e, pp. 70–71, 76.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -138296,34 +138296,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Operate for the survival benefit.** Limiting autonomy to prevent harm or to avoid missing a substantial benefit is paternalism, and the wish to protect a person from harm does not justify it. Overriding her refusal for a survival benefit could be considered only if she lacked capacity for this decision."
+          "body": ". Operate for survival benefit.** Overriding a capable refusal for survival benefit is unjustified paternalism. Operating against her wishes would be appropriate only if she lacked capacity and prior wishes or best interests favored amputation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Honor the refusal; offer comfort care.** She understands, appreciates and reasons within her own values and has expressed a clear choice; respecting it and offering palliative care for her symptoms is the appropriate response."
+          "body": ". Honor refusal; discuss comfort care.** With understanding, appreciation, value-consistent reasoning, and choice confirmed, honoring her refusal is required. Symptom-focused palliative care relieves pain and distress at any stage of serious illness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Operate on the son's consent.** A relative becomes the decision-maker only when the patient lacks decision-making capacity; a surrogate is sought for such patients. A capable patient may make decisions her medical team and family do not agree with."
+          "body": ". Operate on her son's consent.** A relative has no authority to consent or override a capable patient. Her son's consent would apply only if she lacked capacity for surgery and he were her authorized surrogate using substituted judgment or best interests."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Declare incapacity because she refused.** Patients who disagree with recommendations or refuse treatment should not be assumed to lack capacity. Such a refusal should be probed for misunderstanding, and here the formal assessment has already confirmed capacity."
+          "body": ". Declare incapacity for refusing.** Declining life-saving treatment never proves incapacity by itself. Refusal prompts probing for misunderstanding—already excluded here—and incapacity applies only when one or more of the four decision-making abilities are absent."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Decision-making capacity rests on four abilities: understanding the relevant information, appreciating how it applies to one's own situation, reasoning about the options within one's own frame of reference, and expressing a choice. **A patient with capacity may refuse a recommended intervention; even a decision that the clinician, or most of society, would call irrational gives no grounds to override it, because paternalism is justified only when the person lacks capacity for that decision.** A plausible rationale grounded in personal values is secondary evidence that the choice rests on intact reasoning rather than delusional or incoherent beliefs.\n\nShe states a clear choice, gives a reason rooted in her own values (she would rather die whole than live in pieces), and a psychiatric assessment has confirmed capacity for this specific decision. The refusal therefore stands. The clinical task becomes relief of symptoms, pain and distress, which palliative care offers at any stage of serious illness.\n"
+        "text": "Decision-making capacity rests on four clinical abilities: understanding relevant medical information, appreciating how it applies personally, reasoning about alternatives within one's own values, and expressing a choice. **A patient with confirmed capacity has the right to refuse even life-saving treatment, and family or surrogate authority activates only when the patient lacks capacity for that specific decision.** Limiting autonomy to prevent harm or secure a survival benefit is paternalism, which is justified only when incapacity is present.\n\nHere, the patient clearly refuses below-knee amputation, gives a coherent value-based rationale (preferring to die whole rather than live in pieces), and has confirmed capacity on formal psychiatric assessment. Her refusal therefore stands over both surgical benefit and her son's demand, and care pivots to symptom-focused palliative comfort care—appropriate at any stage of serious illness, including end-stage renal disease (ESRD) with gangrene.\n"
       },
       {
         "options": [
@@ -138346,7 +138346,7 @@
         ]
       },
       {
-        "text": "\nTrap: a dramatic refusal with a grave outcome tempts a capacity challenge or a family override; capacity concerns the reasoning process for this decision, not whether others agree with the choice.\n\nReference · Hazzard 8e, pp. 151–152, 154, 1045, 1097. Harrison 22e, pp. 70–71, 76."
+        "text": "\nTrap: a grave diagnosis paired with an insistent relative tempts a surrogate override; family consent activates only after incapacity is demonstrated, never to overturn a capable refusal.\n\nReference · Hazzard 8e, pp. 151–152, 154, 1045, 1097. Harrison 22e, pp. 70–71, 76."
       }
     ],
     "content_changed": true
@@ -138367,7 +138367,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Self-care and discharge-destination capacity requires a structured assessment of how the patient understands, appreciates, and reasons about real functional risks and feasible supports. **Evaluate her understanding, appreciation, and reasoning regarding home safety**, ensuring information is delivered in a format accessible for her visual impairment.\n\n**A. Treat the MMSE score of 27/30 as sufficient proof of capacity.** No single cognitive cutoff score determines capacity; frontal executive deficits impairing safe self-care can coexist with a high MMSE score.\n**B. Accept a firm preference for home as proof of intact capacity.** Expressing a choice is only the lowest bar of capacity and does not establish appreciation of fall risks or reasoning about safe support options.\n**C. Evaluate her understanding and reasoning about home safety risks.** A structured interview assesses whether she grasps her mobility limitation, weighs practical supports against nursing-home care, and explains why her choice is preferable.\n**D. Adopt her daughter’s safety judgment as the capacity determination.** Family observations provide valuable collateral data, but a relative's preferred living arrangement does not establish or negate the patient's capacity.\n\nReference · Hazzard 8e, pp. 152–154, Traditional Mental Status Tools and Problems of Self-Care.",
+    "explanation": "Self-care and discharge-destination capacity requires a structured, task-specific evaluation rather than a cognitive screening score, an isolated preference, or a relative's opinion. **To assess safe return home, deliver information accessibly and evaluate whether the patient understands and appreciates the functional problem, weighs risks, benefits, and practicality of options, chooses an option, and explains why it is preferable.** Subtle frontal lobe deficits—impairing planning, initiation, self-monitoring, and error correction—can severely compromise safe self-care despite a near-normal Mini-Mental State Examination (MMSE) score.\n\nHere, a legally blind woman with mild cognitive impairment and two rehabilitation falls wants to return home alone despite needing walking supervision, with an MMSE of 27/30 (orientation and memory errors) while her daughter wants nursing-home placement. An MMSE above 24 lowers the likelihood of incapacity (likelihood ratio 0.14) but never excludes frontal executive deficits, so a structured interview adapted for her blindness is required.\n\n**A. Treat MMSE 27/30 as sufficient proof.** No screening cutoff guarantees decision-specific capacity, and frontal executive impairment can coexist with a high MMSE. Scores above 24 reduce incapacity probability but never replace directly assessing home-safety reasoning.\n**B. Accept her firm preference for home.** Expressing a choice is only the lowest bar of capacity and does not prove appreciation of fall risks or reasoning about safe supports. Honoring her preference applies only after intact understanding, appreciation, and reasoning are confirmed.\n**C. Evaluate understanding and reasoning about home safety.** A structured interview—adapted for her visual impairment—tests whether she grasps her supervision need, compares practical home supports with nursing-home care, and justifies her choice. Accepting workable support can preserve self-care capacity even when independent task performance is impaired.\n**D. Adopt her daughter's safety judgment.** Collateral observations document real risks, but a relative's preference cannot replace the patient's capacity assessment. Her daughter's judgment would guide placement only if the patient were shown to lack capacity for discharge decisions.\n\nTrap: a high MMSE of 27/30 gives false reassurance by missing frontal executive deficits, while a firm preference for home tests only the lowest bar (expressing a choice).\n\nReference · Hazzard 8e, pp. 152–154. Harrison 22e, pp. 71, 3877. Sessums et al., JAMA 2011.",
     "ref": "Hazzard Ch 10 — ASSESSMENT OF DECISIONAL CAPACITY AND COMPETENCIES",
     "images": [],
     "topic": 29,
@@ -138388,34 +138388,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Treat the MMSE score of 27/30 as sufficient proof of capacity.** No single cognitive cutoff score determines capacity; frontal executive deficits impairing safe self-care can coexist with a high MMSE score."
+          "body": ". Treat MMSE 27/30 as sufficient proof.** No screening cutoff guarantees decision-specific capacity, and frontal executive impairment can coexist with a high MMSE. Scores above 24 reduce incapacity probability but never replace directly assessing home-safety reasoning."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Accept a firm preference for home as proof of intact capacity.** Expressing a choice is only the lowest bar of capacity and does not establish appreciation of fall risks or reasoning about safe support options."
+          "body": ". Accept her firm preference for home.** Expressing a choice is only the lowest bar of capacity and does not prove appreciation of fall risks or reasoning about safe supports. Honoring her preference applies only after intact understanding, appreciation, and reasoning are confirmed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Evaluate her understanding and reasoning about home safety risks.** A structured interview assesses whether she grasps her mobility limitation, weighs practical supports against nursing-home care, and explains why her choice is preferable."
+          "body": ". Evaluate understanding and reasoning about home safety.** A structured interview—adapted for her visual impairment—tests whether she grasps her supervision need, compares practical home supports with nursing-home care, and justifies her choice. Accepting workable support can preserve self-care capacity even when independent task performance is impaired."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Adopt her daughter’s safety judgment as the capacity determination.** Family observations provide valuable collateral data, but a relative's preferred living arrangement does not establish or negate the patient's capacity."
+          "body": ". Adopt her daughter's safety judgment.** Collateral observations document real risks, but a relative's preference cannot replace the patient's capacity assessment. Her daughter's judgment would guide placement only if the patient were shown to lack capacity for discharge decisions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Self-care and discharge-destination capacity requires a structured assessment of how the patient understands, appreciates, and reasons about real functional risks and feasible supports. **Evaluate her understanding, appreciation, and reasoning regarding home safety**, ensuring information is delivered in a format accessible for her visual impairment.\n"
+        "text": "Self-care and discharge-destination capacity requires a structured, task-specific evaluation rather than a cognitive screening score, an isolated preference, or a relative's opinion. **To assess safe return home, deliver information accessibly and evaluate whether the patient understands and appreciates the functional problem, weighs risks, benefits, and practicality of options, chooses an option, and explains why it is preferable.** Subtle frontal lobe deficits—impairing planning, initiation, self-monitoring, and error correction—can severely compromise safe self-care despite a near-normal Mini-Mental State Examination (MMSE) score.\n\nHere, a legally blind woman with mild cognitive impairment and two rehabilitation falls wants to return home alone despite needing walking supervision, with an MMSE of 27/30 (orientation and memory errors) while her daughter wants nursing-home placement. An MMSE above 24 lowers the likelihood of incapacity (likelihood ratio 0.14) but never excludes frontal executive deficits, so a structured interview adapted for her blindness is required.\n"
       },
       {
         "options": [
@@ -138438,7 +138438,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 152–154, Traditional Mental Status Tools and Problems of Self-Care."
+        "text": "\nTrap: a high MMSE of 27/30 gives false reassurance by missing frontal executive deficits, while a firm preference for home tests only the lowest bar (expressing a choice).\n\nReference · Hazzard 8e, pp. 152–154. Harrison 22e, pp. 71, 3877. Sessums et al., JAMA 2011."
       }
     ],
     "content_changed": true
