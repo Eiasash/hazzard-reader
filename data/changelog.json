@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v528",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Coagulation Disorders, The Aging Cardiovascular System, Skin Cancer, and Aging of the Hematopoietic System and Anemia"
+      ]
+    },
+    {
       "version": "v527",
       "date": "2026-12-08",
       "changes": [
