@@ -1250,7 +1250,7 @@
       "kind": "study",
       "description": "Concept summary + linked exam questions",
       "markUnits": "data/mark-units/64s.json",
-      "drillCount": 15
+      "drillCount": 19
     },
     {
       "number": "70",
