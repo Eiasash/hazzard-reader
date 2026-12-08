@@ -10447,8 +10447,8 @@
   {
     "id": "ch63-study-recall-1",
     "chapter": "63",
-    "front": "What is the \"1-year rule\" used to separate DLB (dementia with Lewy bodies) from PDD (Parkinson disease dementia)?",
-    "back": "Ch 63, p984, prints “predate parkinsonism by 12 months” as the research criterion. This conflicts with the timing described in Ch 57, p870. There, DLB includes dementia preceding or occurring within one year of parkinsonism, and PDD describes dementia after a year of established motor PD. Current practice (not the book): DLB is diagnosed when dementia occurs before or concurrently with parkinsonism; the 1-year rule between onset of dementia and parkinsonism is kept for research DLB-vs-PDD distinction — DLB Consortium (McKeith et al.), 2017.",
+    "front": "What is the \"1-year rule\" used to separate DLB from PDD, and how does Chapter 63's wording differ from Chapter 57 and current criteria?",
+    "back": "Chapter 63 prints that DLB research criteria require cognitive symptoms that predate parkinsonism by 12 months (calling the cutoff arbitrary) (pp984–985), whereas Ch 57 (p870) and Harrison 22e (p. 3506) define DLB as dementia preceding or beginning within 1 year of motor onset and PDD as dementia after >1 year of established PD. Current practice (McKeith 2017): DLB is diagnosed clinically when dementia occurs before or concurrently with parkinsonism, retaining the 1-year rule for research.",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-1"
@@ -10460,8 +10460,8 @@
   {
     "id": "ch63-study-recall-2",
     "chapter": "63",
-    "front": "How does the typical MMSE decline rate in DLB compare to AD (Alzheimer disease)?",
-    "back": "DLB often declines faster than Alzheimer disease: an MMSE drop of 4 to 5 points per year is common in DLB, compared with 3 points per year typical for Alzheimer disease (p984).",
+    "front": "How does the typical annual MMSE decline rate in DLB compare with Alzheimer disease?",
+    "back": "DLB often progresses faster than AD: an MMSE drop of 4 to 5 points per year is common in DLB, compared with 3 points per year typical for AD (p984).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-2"
@@ -10473,8 +10473,8 @@
   {
     "id": "ch63-study-recall-9",
     "chapter": "63",
-    "front": "What proportion of nfvPPA (nonfluent variant primary progressive aphasia) cases show TDP-43 (TAR DNA binding protein 43) pathology versus tau pathology at autopsy?",
-    "back": "About 20% show TDP-43 (usually type A); the majority show tau pathology (CBD most common, then PSP, then Pick) (p988).",
+    "front": "What proportion of nfvPPA cases show TDP-43 pathology versus tau pathology at autopsy?",
+    "back": "Approximately 20% show TDP-43 pathology (usually type A), while most show tau pathology (CBD most common, followed by PSP and Pick disease) (p988).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-9"
@@ -10486,8 +10486,8 @@
   {
     "id": "ch63-study-recall-11",
     "chapter": "63",
-    "front": "What is the approximate 3-year survival in ALS (amyotrophic lateral sclerosis), and what is the most common cause of death?",
-    "back": "About 50% survival at 3 years; aspiration or respiratory failure is the most common cause of death (p991).",
+    "front": "What is the approximate 3-year survival in ALS, and what is the most common cause of death?",
+    "back": "Only 50% survival at 3 years, with aspiration or respiratory failure as the most common cause of death (p991).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-11"
@@ -10499,8 +10499,8 @@
   {
     "id": "ch63-study-recall-13",
     "chapter": "63",
-    "front": "In PSP (progressive supranuclear palsy), is downward or upward vertical gaze palsy more diagnostically specific, and why?",
-    "back": "Downward gaze palsy is more specific, because mild vertical gaze limitation is normal with aging (p992).",
+    "front": "In PSP, is downward or upward vertical gaze palsy more diagnostically specific, and why?",
+    "back": "Downward vertical gaze palsy is more specific for PSP because mild vertical gaze limitation is normal with aging; the vertical oculocephalic reflex is preserved early, confirming supranuclear localization (p992).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-13"
@@ -10747,7 +10747,7 @@
     "id": "ch57-study-recall-1",
     "chapter": "57",
     "front": "In normal aging, which type of intelligence is relatively preserved and which declines?",
-    "back": "Crystallized (verbal) intelligence is relatively preserved, whereas fluid intelligence (flexible reasoning and problem-solving) declines (p853–p854).",
+    "back": "Crystallized (verbal) intelligence—acquired knowledge and skills from experience—stays relatively intact, whereas fluid (nonverbal) intelligence (flexible reasoning and problem-solving) declines, largely theorized to reflect slower information processing (p853–p854).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-1"
@@ -10760,7 +10760,7 @@
     "id": "ch57-study-recall-2",
     "chapter": "57",
     "front": "Which aspect of attention holds up well with normal aging, and which may decline?",
-    "back": "Sustained attention (vigilance) is preserved, whereas divided attention (attending to more than one thing at once) may decline, though results are mixed (p854).",
+    "back": "Sustained attention (vigilance) and primary attention span stay preserved once reaction time and sensory changes are controlled for, whereas divided attention may decline (research results are mixed); pronounced attentional impairment is not normal aging (p854).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-2"
@@ -10773,7 +10773,7 @@
     "id": "ch57-study-recall-4",
     "chapter": "57",
     "front": "In normal aging, which verbal fluency type declines (semantic or phonemic), and which stays stable?",
-    "back": "Semantic fluency (\"name all the animals you can\") declines, whereas phonemic fluency (\"words starting with F\") generally remains stable (p856).",
+    "back": "Semantic (category) fluency (\"name all the animals you can\") declines alongside spontaneous word finding (which improves with cues), whereas phonemic fluency (\"words starting with F\") generally stays stable (p856).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-4"
@@ -10786,7 +10786,7 @@
     "id": "ch57-study-recall-6",
     "chapter": "57",
     "front": "What proportion of patients show postoperative cognitive decline (POCD) after cardiac surgery at hospital discharge, and at 12 months?",
-    "back": "Postoperative cognitive decline is reported in 30% to 70% of patients at hospital discharge and remains present in 15% to 25% at 12-month follow-up (p859).",
+    "back": "Postoperative cognitive decline is reported in 30% to 70% of patients at hospital discharge and persists in 15% to 25% at 12-month follow-up, with higher long-term risk of Alzheimer disease, vascular dementia, and mixed dementia (p859).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-6"
@@ -10798,8 +10798,8 @@
   {
     "id": "ch57-study-recall-8",
     "chapter": "57",
-    "front": "What fraction of patients diagnosed with MCI (mild cognitive impairment) progress to AD (Alzheimer disease), and over what time frame?",
-    "back": "Longitudinal research cited in the book suggests 80% will develop Alzheimer disease within 5 to 8 years, converting at roughly 10% to 15% per year compared with 1% to 2% per year in the general population, while as many as 15% to 40% may revert to normal on later testing (p869).",
+    "front": "What fraction of patients diagnosed with MCI progress to Alzheimer disease, over what time frame, and what fraction may revert to normal?",
+    "back": "Longitudinal research cited in the book suggests 80% develop Alzheimer disease within 5 to 8 years, converting at roughly 10% to 15% per year versus 1% to 2% per year in the general population (Harrison 22e, p. 3475: ~50% over 4 years, ~12%/year), whereas as many as 15% to 40% later revert to normal on testing (p869).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-8"
@@ -10811,8 +10811,8 @@
   {
     "id": "ch57-study-recall-14",
     "chapter": "57",
-    "front": "What percentage of dementia cases does normal pressure hydrocephalus (NPH) make up, and what are its shunt-surgery gait and memory outcomes at 6 months versus 5 years?",
-    "back": "Normal pressure hydrocephalus makes up about 6% of dementia cases. In one five-year observational study, at 6 months after shunting 83% improved in gait and 46% improved in memory; of surviving shunt cases at 5 years, only 39% remained gait-improved and fewer than 10% still showed cognitive improvement (p876).",
+    "front": "What percentage of dementia cases does normal pressure hydrocephalus make up, and what are its shunt outcomes at 6 months versus 5 years?",
+    "back": "NPH accounts for about 6% of dementia cases (gait/balance, urinary incontinence, and often later executive deficits). In one 5-year observational study, at 6 months after shunting 83% improved in gait and 46% improved in memory; among surviving shunted patients at 5 years, only 39% remained improved in gait and fewer than 10% still showed cognitive improvement (p876).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-14"
@@ -10824,21 +10824,21 @@
   {
     "id": "ch57-study-recall-15",
     "chapter": "57",
-    "front": "What share of US HIV cases does the chapter place at age 50 or older, and how does it distinguish dementia from milder cognitive deficits?",
-    "back": "The chapter cites an older Centers for Disease Control and Prevention report that 10% of US HIV cases are in people aged 50 or older, a share expected to grow. In the chapter's treated cohorts, an estimated 2% to 3% progressed to HIV-associated dementia, whereas milder cognitive deficits were more frequent at 50% to 60% (p876).",
+    "front": "In patients with HIV receiving combination antiretroviral therapy, how common is HIV-associated dementia versus milder cognitive deficits, and which domains are most affected?",
+    "back": "With combination antiretroviral therapy, progression to HIV-associated dementia is rare at 2% to 3%, whereas milder cognitive deficits remain frequent at 50% to 60%; commonly affected domains are information processing speed, attention, motor speed, executive function, learning, and prospective memory, while language and visuospatial function stay generally intact early (p866, p876).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-15"
     ],
     "fromRecall": true,
-    "anchor": "p876",
-    "page": 876
+    "anchor": "p866",
+    "page": 866
   },
   {
     "id": "ch57-study-recall-16",
     "chapter": "57",
     "front": "Which features separate corticobasal syndrome from Alzheimer disease early on?",
-    "back": "Progressive, asymmetric motor signs (tremor, loss of coordination, rigidity, myoclonus), alien limb, and unilateral, most commonly ideomotor, apraxia; memory is typically well preserved early per text (p874), in contrast to Alzheimer disease (though Table 57-3, p865, lists early recent memory in CBS as variable and potentially severe).",
+    "back": "Progressive asymmetric motor signs (tremor, incoordination, rigidity, myoclonus), alien limb syndrome, and unilateral—most commonly ideomotor—apraxia; memory is typically well preserved early per chapter prose (p874), unlike Alzheimer disease (though Table 57-3 on p865 lists early recent memory in CBS as variable and potentially severe).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-16"
@@ -10850,8 +10850,8 @@
   {
     "id": "ch57-study-recall-17",
     "chapter": "57",
-    "front": "Which PPA (primary progressive aphasia) variant preserves single-word repetition while sentence repetition fails, and why?",
-    "back": "Logopenic aphasia. The hypothesized mechanism is a short-term working memory deficit; single-word repetition requires minimal working memory (p874).",
+    "front": "Which primary progressive aphasia variant preserves single-word repetition while sentence repetition fails, and why?",
+    "back": "Logopenic aphasia (LPA). The hypothesized mechanism is a short-term working memory deficit, whereas single-word repetition requires minimal working memory (p874).",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-17"
@@ -12119,7 +12119,7 @@
     "id": "ch0-study-1",
     "chapter": "law",
     "front": "חולה כשיר, נוטה למות, מסרב לאכול ולשתות. מה על הצוות לעשות ראשית?",
-    "back": "לכבד את רצונו ולהימנע מטיפול רפואי בו (סעיף 15(א)); בנפרד, לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (אף באמצעים מלאכותיים), טיפולים שגרתיים למחלות בו-זמניות/רקע וטיפול מקל (סעיף 15(ב)).",
+    "back": "לכבד את רצונו ולהימנע מטיפול רפואי בו (סעיף 15(א)); בנפרד, לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (אף באמצעים מלאכותיים), טיפולים שגרתיים למחלות בו־זמניות או מחלות רקע וטיפול מקל (סעיף 15(ב)) (חוק החולה הנוטה למות, סעיף 15).",
     "questionIds": [],
     "recallKeys": [
       "laws:1"
@@ -12132,8 +12132,8 @@
   {
     "id": "ch0-study-2",
     "chapter": "law",
-    "front": "חולה נוטה למות, לא-כשיר, לא בשלב סופי, \"נקבע\" שאינו רוצה שחייו יוארכו. מותר להימנע ממתן מזון ונוזלים?",
-    "back": "לא על סמך הרצון שנקבע. סעיף 16(ב)(2) מחייב לתת טיפול נלווה, לרבות מזון ונוזלים. לפי מותב הוועדה הארצית (2016), דרך המתן נקבעת רפואית, תוך התחשבות בתועלת, בסבל ובנזק. אין חובה אוטומטית להחדיר צינור. סעיף 17 קובע דין נפרד לחולה חסר כשרות בשלב הסופי.",
+    "front": "חולה נוטה למות, לא־כשיר, לא בשלב סופי, ״נקבע״ שאינו רוצה שחייו יוארכו. מותר להימנע ממתן מזון ונוזלים?",
+    "back": "לא על סמך הרצון שנקבע. סעיף 16(ב)(2) מחייב לתת טיפול נלווה, לרבות מזון ונוזלים. לפי מותב הוועדה הארצית (2016), דרך המתן נקבעת רפואית תוך התחשבות בתועלת, בסבל ובנזק, ואין חובה אוטומטית להחדיר צינור הזנה. סעיף 17 קובע דין נפרד לחולה חסר כשרות בשלב הסופי (חוק החולה הנוטה למות, סעיף 16).",
     "questionIds": [],
     "recallKeys": [
       "laws:2"
@@ -12146,8 +12146,8 @@
   {
     "id": "ch0-study-3",
     "chapter": "law",
-    "front": "חולה בשלב סופי, לא-כשיר, \"נקבע\" שאינו רוצה שחייו יוארכו. מתי מותר להימנע ממתן נוזלים?",
-    "back": "רק אם הרופא האחראי קבע שמתן הנוזלים עצמו גורם סבל או נזק לחולה (סעיף 17) — לא סתם על סמך \"רצונו\".",
+    "front": "חולה בשלב סופי, לא־כשיר, ״נקבע״ שאינו רוצה שחייו יוארכו. מתי מותר להימנע ממתן נוזלים?",
+    "back": "רק אם הרופא האחראי קבע שמתן הנוזלים עצמו גורם סבל או נזק לחולה (סעיף 17) — ולא על סמך רצונו שנקבע בלבד (חוק החולה הנוטה למות, סעיף 17).",
     "questionIds": [],
     "recallKeys": [
       "laws:3"
@@ -12160,8 +12160,8 @@
   {
     "id": "ch0-study-4",
     "chapter": "law",
-    "front": "מהו ההבדל המשפטי בין סעיף 16 לסעיף 17?",
-    "back": "סעיף 16 חל על חולה נוטה למות שאינו בשלב סופי — אין להימנע מטיפול נלווה בשל רצונו שנקבע; כשיש התוויית נגד רפואית להזנה יש לפעול בהתאם לשיקול הרפואי הפרטני. סעיף 17 הוא חריג לסעיף 16(ב) עבור חולה בשלב סופי (בשניהם: חולה לא-כשיר, הסובל סבל משמעותי, שנקבע לגביו שאינו רוצה שחייו יוארכו) — יש להימנע (בהתאם לרצונו שנקבע) גם מטיפול נלווה, כולל מזון, אך נוזלים עדיין מוגנים — אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק.",
+    "front": "מהו ההבדל המשפטי בין סעיף 16 לסעיף 17 בחוק החולה הנוטה למות?",
+    "back": "סעיף 16 חל על חולה נוטה למות שאינו בשלב סופי — אין להימנע מטיפול נלווה בשל רצונו שנקבע (וכשיש התוויית נגד רפואית להזנה פועלים לפי שיקול רפואי פרטני). סעיף 17 הוא חריג לסעיף 16(ב) עבור חולה בשלב סופי (בשניהם: חולה לא־כשיר, הסובל סבל משמעותי, שנקבע לגביו שאינו רוצה שחייו יוארכו) — יש להימנע בהתאם לרצונו גם מטיפול נלווה כולל מזון, אך נוזלים עדיין מוגנים אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק (סעיף 16 · סעיף 17).",
     "questionIds": [],
     "recallKeys": [
       "laws:4"
@@ -12175,7 +12175,7 @@
     "id": "ch0-study-5",
     "chapter": "law",
     "front": "מטופל בגיר אינו כשיר להבין בענייניו הרפואיים, זקוק לטיפול דחוף, ואין לו מיופה כוח או אפוטרופוס לענייניו הרפואיים. מי רשאי להסכים לטיפול הדחוף?",
-    "back": "מקבל החלטות זמני — אדם בגיר שמאושר בכתב על ידי עובד סוציאלי במוסד הרפואי (באישור מנהל המוסד או מי שהסמיך, ובקופת חולים באישור הרופא המחוזי או מי שהסמיך), כאשר מומחה במוסד המטפל קבע שיש דחיפות ושהמטופל אינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות; הסדר זה אינו חל על אשפוז פסיכיאטרי או על החלטות לפי חוק החולה הנוטה למות, לפי סדר הקדימויות בסעיף 14ב ובכפוף לחריג בסעיף 14ב(ה) למי ששמו נקוב בייפוי כוח שטרם נכנס לתוקף או בהנחיות מקדימות למינוי אפוטרופוס לפי סעיף 35א לחוק הכשרות המשפטית, בתנאי שיפעל לטובת המטופל, נתן הסכמה והצהרה בכתב והמטופל לא הביע התנגדות לאישורו (סעיף 14א(ב)(4)–(6)).",
+    "back": "מקבל החלטות זמני — אדם בגיר שמאושר בכתב על ידי עובד סוציאלי במוסד הרפואי (באישור מנהל המוסד או מי שהסמיך, ובקופת חולים באישור הרופא המחוזי או מי שהסמיך), לאחר שרופא מומחה במוסד קבע שיש דחיפות ושהמטופל אינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות. ההסדר אינו חל על אשפוז פסיכיאטרי או על חוק החולה הנוטה למות; האישור ניתן לפי סדר הקדימויות בסעיף 14ב ובכפוף לחריג בסעיף 14ב(ה) למי ששמו נקוב בייפוי כוח מופקד שטרם הופעל או בהנחיות מקדימות לפי סעיף 35א, בתנאי שיפעל לטובת המטופל, נתן הסכמה והצהרה בכתב והמטופל לא הביע התנגדות (סעיף 14א(ב)(4)–(6)) (חוק זכויות החולה, סעיף 14א).",
     "questionIds": [],
     "recallKeys": [
       "laws:5"
@@ -12189,7 +12189,7 @@
     "id": "ch0-study-6",
     "chapter": "law",
     "front": "מהו סדר הקדימויות למקבל החלטות זמני?",
-    "back": "כשאין מסמך קודם חל סדר הקדימויות: בני משפחה בגירים לפי הסדר: בן זוג, ילד, הורה, אח (סעיף 14ב). בהסכמת בני המשפחה הקודמים בסדר הקדימויות ובני אותו מדרג, אפשר לבחור אחד או יותר מבני המשפחה המנויים בסעיף ולסכם אם יחליטו יחד או לחוד (סעיף 14ב(ד)). ייפוי כוח מתמשך שהופקד וטרם נכנס לתוקף, או מועמד בהנחיות מקדימות למינוי אפוטרופוס, מקנה קדימות לאדם ששמו נקבע, בכפוף לתנאי סעיף 14א.",
+    "back": "כשאין מסמך קודם חל סדר הקדימויות של בני משפחה בגירים: בן זוג ← ילד ← הורה ← אח (סעיף 14ב(א)). בהסכמת בני המשפחה הקודמים בסדר ובני אותו מדרג אפשר לבחור אחד או יותר מהמנויים בסעיף ולסכם אם יחליטו יחד או לחוד (סעיף 14ב(ד)). ייפוי כוח מתמשך שהופקד וטרם נכנס לתוקף, או מועמד בהנחיות מקדימות למינוי אפוטרופוס, מקנה קדימות לאדם ששמו נקבע בכפוף לתנאי סעיף 14א (סעיף 14ב(ה)) (חוק זכויות החולה, סעיף 14ב).",
     "questionIds": [],
     "recallKeys": [
       "laws:6"
@@ -12203,7 +12203,7 @@
     "id": "ch0-study-7",
     "chapter": "law",
     "front": "כמה זמן בתוקף אישור מקבל החלטות זמני?",
-    "back": "שישה חודשים מיום שניתן (סעיף 14א(ג)).",
+    "back": "שישה חודשים מיום שניתן (סעיף 14א(ג)), גם לפעולות בקהילה, ופוקע מוקדם יותר עם כניסת ייפוי כוח מתמשך לתוקף, מינוי אפוטרופוס רפואי או הגשת בקשה לערכאה לפי סעיף 14ב(ו) (חוק זכויות החולה, סעיף 14א).",
     "questionIds": [],
     "recallKeys": [
       "laws:7"
@@ -12217,7 +12217,7 @@
     "id": "ch0-study-8",
     "chapter": "law",
     "front": "מטופל מינה מיופה כוח מתמשך הכולל ענייניו האישיים. יש למטופל גם בן זוג. מי מקבל החלטות רפואיות אם המטופל אינו כשיר?",
-    "back": "אם ייפוי הכוח כולל סמכות רפואית ונכנס לתוקף, מיופה הכוח מחליט בגדר הסמכות שניתנה לו. אם ייפוי הכוח רק הופקד וטרם נכנס לתוקף, אישור מקבל החלטות זמני לטיפול דחוף יינתן לאדם ששמו פורט בייפוי הכוח, על אף סדר הקדימויות, ולא לבן הזוג (סעיף 14ב(ה)), בכפוף לתנאי סעיף 14א, ולפעול במקביל להפעלת ייפוי הכוח.",
+    "back": "אם ייפוי הכוח כולל סמכות רפואית ונכנס לתוקף, מיופה הכוח מחליט בגדר הסמכות שניתנה לו. אם ייפוי הכוח הופקד וטרם נכנס לתוקף, אישור מקבל החלטות זמני לטיפול דחוף יינתן לאדם ששמו פורט בייפוי הכוח על אף סדר הקדימויות ולא לבן הזוג (סעיף 14ב(ה)), בכפוף לתנאי סעיף 14א, תוך פעולה במקביל להפעלת ייפוי הכוח (חוק זכויות החולה, סעיף 14ב).",
     "questionIds": [],
     "recallKeys": [
       "laws:8"
@@ -12230,8 +12230,8 @@
   {
     "id": "ch0-study-9",
     "chapter": "law",
-    "front": "מיופה כוח מתמשך מוסמך להחליט על אימוץ ילד של הממנה?",
-    "back": "לא. מתן הסכמה למסירת ילד לאימוץ אסור באופן מוחלט על מיופה כוח, ללא יוצא מן הכלל (סעיף 32ו(ב)(3)).",
+    "front": "האם מיופה כוח מתמשך מוסמך להחליט על אימוץ ילד של הממנה?",
+    "back": "לא. מתן הסכמה למסירת ילד לאימוץ אסור באופן מוחלט על מיופה כוח מתמשך, ללא יוצא מן הכלל (סעיף 32ו(ב)(3) לחוק הכשרות המשפטית והאפוטרופסות) (סעיף 32ו).",
     "questionIds": [],
     "recallKeys": [
       "laws:9"
@@ -12245,7 +12245,7 @@
     "id": "ch0-study-10",
     "chapter": "law",
     "front": "מיופה כוח מתמשך רוצה לתת תרומה של 150,000 ש״ח בשם הממנה. מותר?",
-    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש״ח (סעיף 32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (סעיף 32ו(ד)(6), סעיף 74א). לפי סעיף 74א הבקשה מוגשת לאפוטרופוס הכללי, הרשאי לאשרה; במקרים שהסעיף קובע היא מועברת להכרעת בית המשפט.",
+    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש״ח (סעיף 32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (סעיף 32ו(ד)(6) וסעיף 74א). לפי סעיף 74א (מ־08.08.2025) הבקשה מוגשת תחילה לאפוטרופוס הכללי (מענה תוך 60 ימים), ובמקרים הקבועים בסעיף עוברת לבית המשפט (תיקון 21, סעיף 74א).",
     "questionIds": [],
     "recallKeys": [
       "laws:10"
@@ -12258,8 +12258,8 @@
   {
     "id": "ch0-study-11",
     "chapter": "law",
-    "front": "הממנה נתן ייפוי כוח מתמשך הכולל הסמכה להסכים לאשפוז פסיכיאטרי. במועד הבקשה בפועל, הממנה (שאינו כשיר להביע רצון מפורט) מפגין סימני התנגדות ברורים. תקפה ההסכמה?",
-    "back": "לא, ככלל — הסכמת מיופה כוח לפי סעיף זה אינה תקפה אם הממנה מתנגד בעת שהתבקשה ההסכמה, אלא אם ייפוי הכוח לעניין זה נחתם גם בפני פסיכיאטר והממנה הסמיך במפורש את מיופה הכוח לתת הסכמה למרות התנגדותו; וגם אז — לא לאשפוז העולה על 48 שעות, ולא אם הממנה מסוגל באותה עת לתת הסכמה מדעת (סעיף 32ו(ג)(2)(ב)-(ד)).",
+    "front": "הממנה נתן ייפוי כוח מתמשך הכולל הסמכה לאשפוז פסיכיאטרי. במועד הבקשה בפועל, הממנה (שאינו כשיר להביע רצון מפורט) מפגין סימני התנגדות ברורים. האם ההסכמה תקפה?",
+    "back": "לא, ככלל — הסכמת מיופה כוח לפי סעיף זה אינה תקפה אם הממנה מתנגד בעת שהתבקשה ההסכמה, אלא אם ייפוי הכוח לעניין זה נחתם גם בפני פסיכיאטר והממנה הסמיך במפורש את מיופה הכוח להסכים למרות התנגדותו; וגם אז — לא לאשפוז העולה על 48 שעות, ולא אם הממנה מסוגל באותה עת לתת הסכמה מדעת (סעיף 32ו(ג)(2)(ב)–(ד)) (סעיף 32ו).",
     "questionIds": [],
     "recallKeys": [
       "laws:11"
@@ -12272,8 +12272,8 @@
   {
     "id": "ch0-study-12",
     "chapter": "law",
-    "front": "מהו ההבדל בין \"הסכמה מדעת\" רגילה (סעיף 13-14) לבין הסכמה של מקבל החלטות זמני?",
-    "back": "הסכמה מדעת רגילה ניתנת ישירות על ידי מטופל כשיר, לאחר מסירת המידע הרפואי הדרוש לו באורח סביר לקבלת החלטה, בכפוף לחריג של ועדת האתיקה לפי סעיף 13(ד). מקבל החלטות זמני נותן הסכמה בשם מטופל שאינו מסוגל להבין בענייניו הרפואיים, ורק לאחר שווידאו זאת (סעיף 14א(ו)).",
+    "front": "מהו ההבדל בין ״הסכמה מדעת״ רגילה (סעיפים 13–14) לבין הסכמה של מקבל החלטות זמני?",
+    "back": "הסכמה מדעת רגילה ניתנת ישירות על ידי מטופל כשיר לאחר מסירת המידע הרפואי הדרוש באורח סביר (בכפוף לחריג ועדת האתיקה בסעיף 13(ד)). מקבל החלטות זמני נותן הסכמה בשם מטופל שאינו מסוגל להבין בענייניו הרפואיים, ורק לאחר שווידאו זאת מחדש לפני כל טיפול (סעיף 14א(ו)) (סעיפים 13–14 · סעיף 14א).",
     "questionIds": [],
     "recallKeys": [
       "laws:12"
@@ -12286,8 +12286,8 @@
   {
     "id": "ch0-study-13",
     "chapter": "law",
-    "front": "מהי תוחלת החיים בלידה בישראל (2022) לנשים ולגברים?",
-    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ׳ 131). בשנתון 2025 (נתוני 2023): נשים 85.7, גברים 81.7 (עמ׳ 129).",
+    "front": "מהי תוחלת החיים בלידה בישראל לנשים ולגברים (למ״ס 2025 לצד ברוקדייל 2024)?",
+    "back": "בנתון העדכני (למ״ס 344/2026, נתוני 2025, כולל חללי מלחמה מאז 7.10.2023): נשים 85.9, גברים 81.4; בגיל 65: נשים 23.0, גברים 20.2 (שנות חיים בריאות בגיל 65: גברים 11.7, נשים 11.0). בנתוני 2022 (ברוקדייל, שנתון 2024 לבחינה, עמ׳ 131): נשים 84.8, גברים 80.7; בשנתון 2025 (2023): נשים 85.7, גברים 81.7 (עמ׳ 129) (נתוני ברוקדייל).",
     "questionIds": [],
     "recallKeys": [
       "laws:13"
@@ -12301,7 +12301,7 @@
     "id": "ch0-study-14",
     "chapter": "law",
     "front": "מה דירוג ישראל עולמית בתוחלת חיים (2023), ואילו שתי מדינות מדגימות באיור דירוג גבוה יותר?",
-    "back": "מקום 29 מתוך 236 ברשימה, כ-82 שנים — בין המדינות שדורגו מעליה, לדוגמה, מונקו (מקום 1, 86) ויפן (מקום 4, 85) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35).",
+    "back": "מקום 29 מתוך 236 ברשימה העולמית, כ־82 שנים — בין המדינות שדורגו מעליה באיור: מונקו (מקום 1, 86 שנים) ויפן (מקום 4, 85 שנים) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35). בנתוני למ״ס 344/2026 ל־2025 (כולל חללי מלחמה): תוחלת החיים בלידה נשים 85.9, גברים 81.4, לאחר ירידה קלה ב־2024 ועלייה מחודשת ב־2025 (נתוני ברוקדייל).",
     "questionIds": [],
     "recallKeys": [
       "laws:14"
@@ -12314,8 +12314,8 @@
   {
     "id": "ch0-study-15",
     "chapter": "law",
-    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024)?",
-    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132).",
+    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024), ומה נתוני מרשם המוגבלויות והרווחה העדכניים (2025)?",
+    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022; שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132). בנתוני למ״ס 344/2026 ל־2025: במרשם המוגבלויות רשומים כ־583,700 בני 65+ (42.2% מכלל הרשומים; ל־1,000 בני 80+: 654 יהודים ואחרים, 853 ערבים), ומקרב הרשומים ברווחה עם צורך מוגדר 34.9% זקוקים לעזרה בטיפול אישי וביומיום (נתוני ברוקדייל).",
     "questionIds": [],
     "recallKeys": [
       "laws:15"
@@ -12328,8 +12328,8 @@
   {
     "id": "ch0-study-16",
     "chapter": "law",
-    "front": "מטופל בבית חולים גריאטרי מוגדר \"סיעודי\". מתפתח אצלו פצע לחץ דרגה 3. משנה את הסיווג?",
-    "back": "פצע לחץ בדרגה 3–4 הוא אחד המצבים הרפואיים בהגדרת סיעודי מורכב אצל מטופל שכבר הוגדר סיעודי וזקוק לטיפול מקצועי נוסף (חוזר מינהל רפואה 4/2010, סעיפים 4.1 ו־4.3.2). במאושפז בקוד משרד הבריאות ההחלטה על שינוי סיווג מתקבלת במסלול הוועדה והגריאטר המחוזי לפי נוהל 3.4.2, סעיף 3.5; בהשמה במימון הקופה הגריאטר המחוזי מכריע במקרה של מחלוקת לפי חוזר 4/2010, סעיף 6.",
+    "front": "מטופל בבית חולים גריאטרי מוגדר ״סיעודי״ ומתפתח אצלו פצע לחץ דרגה 3. האם הדבר משנה את הסיווג?",
+    "back": "פצע לחץ בדרגה 3–4 הוא אחד משבעת המצבים הרפואיים בהגדרת סיעודי מורכב אצל מטופל שכבר הוגדר סיעודי באופן קבוע ונזקק לצוות מיומן נוסף (חוזר מינהל רפואה 4/2010, סעיפים 4.1 ו־4.3.2). במאושפז ב״קוד״ משרד הבריאות ההחלטה על שינוי סיווג מתקבלת במסלול ועדת הסיווג והגריאטר המחוזי (נוהל 3.4.2, סעיף 3.5); בהשמה במימון קופ״ח הגריאטר המחוזי מכריע במחלוקת (חוזר 4/2010, סעיף 6) (שינוי סטטוס בקוד).",
     "questionIds": [],
     "recallKeys": [
       "laws:16"
@@ -12342,8 +12342,8 @@
   {
     "id": "ch0-study-17",
     "chapter": "law",
-    "front": "מטופל סיעודי המאושפז ב\"קוד\" משרד הבריאות בבית חולים גריאטרי זקוק כעת למעבר למחלקה סיעודית-מורכבת בשל צורך בהמודיאליזה סדירה. מי מחליט על שינוי הסטטוס?",
-    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלוונטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, סעיף 3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, סעיף 3.3).",
+    "front": "מטופל סיעודי המאושפז ב״קוד״ משרד הבריאות בבית חולים גריאטרי זקוק כעת למעבר למחלקה סיעודית־מורכבת בשל המודיאליזה סדירה. מי מחליט על שינוי הסטטוס?",
+    "back": "גריאטר המחוז לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלוונטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, סעיף 3.5 — ״שינוי סטטוס״ כולל מעבר לסיעוד־מורכב במאושפזי ״קוד״; לקבלה חדשה הסיווג כסיעודי/תשוש־נפש נעשה בידי הגריאטר המחוזי באמצעות ועדה לפי נוהל 01-09 בחוזר 20/2009, סעיף 3.3) (שינוי סטטוס בקוד).",
     "questionIds": [],
     "recallKeys": [
       "laws:17"
@@ -12356,8 +12356,8 @@
   {
     "id": "ch0-study-18",
     "chapter": "law",
-    "front": "מהו ההבדל בין \"מטופל סיעודי\" ל\"מטופל סיעודי-מורכב\" מבחינת ההגדרה הפורמלית?",
-    "back": "לפי נוהל 0.2.1, סעיף 5, במטופל סיעודי מצבו הבריאותי ותפקודו ירודים בשל מחלה כרונית או ליקוי קבוע, ונדרשים מעקב רפואי מיומן במסגרת בעלת אופי רפואי לתקופה ממושכת וגם אחד מתנאי התפקוד שבנוהל: ריתוק למיטה או לעגלה, אי־שליטה בסוגרים או קושי בהליכה עקב פתולוגיה או סיבוכי מחלות. חוזר מינהל רפואה 4/2010 (סעיפים 4.1–4.3; וכך גם סעיף 7 בנוהל) מגדיר סיעודי מורכב כמטופל סיעודי או תשוש נפש באופן קבוע, הזקוק בנוסף לטיפול ולהשגחה של צוות בעל מיומנויות מקצועיות גבוהות בגלל עומס טיפולי סיעודי ומצב רפואי מאחד משבעת המצבים שבסעיף 4.3.",
+    "front": "מהו ההבדל בין ״מטופל סיעודי״ ל״מטופל סיעודי־מורכב״ מבחינת ההגדרה הפורמלית?",
+    "back": "לפי נוהל 0.2.1 סעיף 5, במטופל סיעודי מצב בריאותו ותפקודו ירודים ממחלה כרונית או ליקוי קבוע ונדרש מעקב רפואי מיומן ממושך וגם אחד מתנאי התפקוד: ריתוק למיטה או לכיסא גלגלים, אי־שליטה בסוגרים או התהלכות בקושי עקב פתולוגיה/סיבוכי מחלות. לפי חוזר 4/2010 סעיפים 4.1–4.3 (ונוהל 0.2.1 סעיף 7), מטופל סיעודי־מורכב הוא מי שכבר מוגדר סיעודי או תשוש־נפש באופן קבוע, ונזקק בנוסף לצוות בעל מיומנויות גבוהות בגלל עומס טיפולי סיעודי ואחד משבעת המצבים הרפואיים שבסעיף 4.3 (סיעודי מורכב).",
     "questionIds": [],
     "recallKeys": [
       "laws:18"
@@ -12384,7 +12384,7 @@
     "id": "ch49-study-recall-2",
     "chapter": "49",
     "front": "Under the chapter's EWGSOP2 approach, what comes first, what confirms muscle involvement, and what indicates severity?",
-    "back": "In EWGSOP2, low strength indicates probable sarcopenia. Low muscle quantity or quality confirms it, and low physical performance indicates severity. Hazzard calls the probable stage “suspected” (p732; EWGSOP2 consensus).",
+    "back": "In EWGSOP2, low muscle strength comes first and indicates probable sarcopenia (Hazzard prints \"suspected\"). Low muscle quantity or quality confirms sarcopenia, and low physical performance indicates severe disease (p732).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-2"
@@ -12397,7 +12397,7 @@
     "id": "ch49-study-recall-3",
     "chapter": "49",
     "front": "Which domain is assessed by BIA and DXA, handgrip, and SPPB?",
-    "back": "BIA and DXA estimate muscle mass, handgrip measures muscle strength, and SPPB assesses composite physical performance (pp734–736).",
+    "back": "BIA (bioelectrical impedance analysis) and DXA estimate muscle mass, handgrip dynamometry measures muscle strength, and the SPPB assesses composite physical performance (p734, p735, p736).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-3"
@@ -12410,21 +12410,20 @@
     "id": "ch49-study-recall-5",
     "chapter": "49",
     "front": "What cutoff tradeoff does the book describe for SARC-F, and has screening proved cost-effective?",
-    "back": "The chapter reports high sensitivity above 1 point and good specificity above 4 when comparing thresholds (p734). The usual positive SARC-F screen is 4 or more out of 10 (Ch 51, p771). Screening cost-effectiveness has not been established.",
+    "back": "Hazzard reports high sensitivity at low cutoffs (printed as >1 point) and good specificity at high cutoffs (printed as >4), while the standard validated positive screen is 4 or more out of 10 (specificity ~95%). Screening has not been proved cost-effective universally or in selected settings (p734; Ch 51, p771).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p771",
-    "page": 771,
-    "readChapter": "51"
+    "anchor": "p734",
+    "page": 734
   },
   {
     "id": "ch49-study-recall-6",
     "chapter": "49",
     "front": "Give the EWGSOP2 grip and gait thresholds, and explain the SDOC gait footnote.",
-    "back": "EWGSOP2 defines low grip strength as less than 27 kg in men and less than 16 kg in women, and reduced gait speed as 0.8 m/s or slower. Table 49-4 also displays 0.8 m/s or slower for SDOC, but explicitly notes that SDOC does not propose a precise cutoff and that this value is based on the 2014 FNIH consensus (Table 49-4, p735).",
+    "back": "EWGSOP2 defines low grip strength as <27 kg in men and <16 kg in women, and reduced gait speed as ≤0.8 m/s. Table 49-4 also lists ≤0.8 m/s for SDOC, but its footnote specifies that SDOC does not propose a precise cutoff and that this value is based on the 2014 FNIH consensus (p735).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-6"
@@ -12437,7 +12436,7 @@
     "id": "ch49-study-recall-7",
     "chapter": "49",
     "front": "What may cause low grip strength other than sarcopenia, and why still act on the finding?",
-    "back": "Hand osteoarthritis, low motivation, and neurologic disorders are examples. Low grip predicts adverse outcomes regardless of cause, so intervention is justified even if additional tests are unavailable (p735).",
+    "back": "Hand osteoarthritis, low motivation, and neurologic disorders (EWGSOP2 adds depression, stroke, balance disorders, and peripheral vascular disease). Because low grip predicts adverse outcomes regardless of cause, starting therapeutic intervention is justified even if further tests are unavailable (p735).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-7"
@@ -12450,7 +12449,7 @@
     "id": "ch49-study-recall-9",
     "chapter": "49",
     "front": "What does SPPB add to gait speed, and what can replace a dynamometer when needed?",
-    "back": "SPPB adds balance and sit-to-stand performance reflecting strength, power, and endurance. Sit-to-stand can also serve as a strength proxy without a dynamometer, and Timed Up and Go (TUG) is a physical-performance test (p735–736).",
+    "back": "SPPB adds standing balance (three stances) and five chair rises (strength, power, and endurance) to a timed 4-m walk. The sit-to-stand (chair-stand) test can serve as a strength proxy without a dynamometer (EWGSOP2 >15 s for five rises), and Timed Up and Go (TUG) measures physical performance (p735, p736).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-9"
@@ -12463,7 +12462,7 @@
     "id": "ch49-study-recall-11",
     "chapter": "49",
     "front": "How do cachexia and physical frailty overlap with, but differ from, sarcopenia?",
-    "back": "Cachexia is severe weight loss and wasting in disease with excess catabolism and inflammation and may coexist with sarcopenia. Frailty overlaps through weight loss, weakness, and slowness, but can arise from nonmuscular disease; mild sarcopenia need not cause frailty (p736).",
+    "back": "Cachexia causes severe weight loss and wasting in cancer, HIV, or end-stage organ failure via excess catabolism and inflammation and would not respond to sarcopenia treatment. Physical frailty (Fried phenotype) shares weight loss, low grip, and slow walk, but can stem from nonmuscular disease and mild sarcopenia need not cause frailty (p736; Ch 42, p621).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-11"
@@ -12476,7 +12475,7 @@
     "id": "ch49-study-recall-13",
     "chapter": "49",
     "front": "What protein targets does the chapter give for healthy older adults and those with disease?",
-    "back": "1–1.2 g/kg/day in healthy older adults; up to 1.5 g/kg/day with disease, compared with the former 0.8 g/kg/day recommendation. Consider high-protein oral supplements when usual food cannot meet the target (p737).",
+    "back": "1.0–1.2 g/kg/day in healthy older adults (e.g., 70–84 g/day for 70 kg) and up to 1.5 g/kg/day in disease—raised from the former 0.8 g/kg/day. Use complete high-protein oral nutritional supplements if usual meals fall short (p737).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-13"
@@ -12489,7 +12488,7 @@
     "id": "ch49-study-recall-14",
     "chapter": "49",
     "front": "What limits the conclusions about HMB, leucine, and vitamin D?",
-    "back": "HMB and leucine usually appeared within complete supplements, so their isolated effects and optimal candidates remain uncertain. Vitamin D has not been shown to improve muscle function in sarcopenic patients, though severe deficiency may be a responsive setting (p737).",
+    "back": "HMB and leucine were generally given within complete oral supplements, so their isolated effects and ideal candidates remain unknown. Vitamin D has not been shown to improve muscle function in sarcopenic patients, though supplementation may help in severe deficiency (p737).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-14"
@@ -12502,7 +12501,7 @@
     "id": "ch49-study-recall-15",
     "chapter": "49",
     "front": "Which functional changes are clinically relevant when assessing treatment?",
-    "back": "A gait-speed improvement of 0.1 m/s or more or an SPPB improvement of 1 point or more (substantial change; p738, Table 50-2). Mass gain alone is insufficient; mobility, daily activities, falls, fatigue, and quality of life matter to patients (p738).",
+    "back": "A gait-speed improvement of 0.1 m/s or more (0.05 m/s small change) or an SPPB improvement of 1 point or more represents substantial clinical benefit. Mass gain alone is insufficient; patients prioritize mobility, domestic activities, lower fall risk, less fatigue, and quality of life (p738; Ch 50, p743, p744).",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-15"
@@ -25980,5 +25979,226 @@
     "fromRecall": true,
     "anchor": "p237",
     "page": 237
+  },
+  {
+    "id": "ch63-study-recall-4",
+    "chapter": "63",
+    "front": "What are the orthostatic blood pressure thresholds and the prognostic significance of nocturnal stridor in MSA?",
+    "back": "Book criteria require a 30 mm Hg systolic drop (in practice 20 mm Hg systolic or 10 mm Hg diastolic without appropriate HR rise; 2022 MDS criteria: ≥20 mm Hg SBP usually with ≥10 mm Hg DBP and ΔHR/ΔSBP <0.5 bpm/mm Hg within 3 min established or 10 min probable). Nocturnal stridor is associated with decreased survival and risk of sudden death (p986).",
+    "questionIds": [],
+    "recallKeys": [
+      "63s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p986",
+    "page": 986
+  },
+  {
+    "id": "ch63-study-recall-5",
+    "chapter": "63",
+    "front": "Which 3-of-6 early symptoms define possible bvFTD, and how does symptomatic drug therapy differ from AD/DLB?",
+    "back": "Possible bvFTD requires 3 of 6: early disinhibition, apathy, loss of sympathy/empathy, repetitive motor behaviors, hyperorality, and frontal executive deficits with relative visuospatial sparing (p982). SSRIs may help behavior, carbohydrate craving, and compulsions, whereas cholinesterase inhibitors have no theoretical basis and can aggravate agitation (p991).",
+    "questionIds": [],
+    "recallKeys": [
+      "63s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p982",
+    "page": 982
+  },
+  {
+    "id": "ch63-study-recall-6",
+    "chapter": "63",
+    "front": "How do svPPA and lvPPA differ in speech profile, anatomy, pathology, and cholinesterase-inhibitor eligibility?",
+    "back": "svPPA presents with fluent grammatical speech, loss of semantic knowledge, multimodal agnosia, surface dyslexia, prominent behavioral symptoms, anterior temporal/amygdala atrophy, and TDP-43 type C pathology (pp988–989). lvPPA presents with slow speech, impaired word retrieval/repetition (echoic memory deficits), left posterior temporal/inferior parietal atrophy, and usually AD (amyloid-β + tau) pathology—making biomarker-confirmed lvPPA potentially amenable to cholinesterase inhibitors (pp987–988, p993).",
+    "questionIds": [],
+    "recallKeys": [
+      "63s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p988",
+    "page": 988
+  },
+  {
+    "id": "ch63-study-recall-7",
+    "chapter": "63",
+    "front": "What distinguishes the three major autosomal-dominant FTD genes (MAPT, GRN, and C9orf72)?",
+    "back": "MAPT causes FTDP-17 with mean onset 52 years; GRN accounts for up to 11% of sporadic and 25% of familial FTD (10% asymptomatic >70 years, >10% autoimmunity, TDP-A); and C9orf72 intronic hexanucleotide repeat expansion is the major cause of familial FTD, ALS, and FTD-ALS (6th decade, TDP-B, can start as a psychiatric illness) (p990).",
+    "questionIds": [],
+    "recallKeys": [
+      "63s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p990",
+    "page": 990
+  },
+  {
+    "id": "ch63-study-recall-8",
+    "chapter": "63",
+    "front": "What are the clinical hallmarks, neuropathology (versus Pick disease), and key drug cautions in CBD?",
+    "back": "CBD (4R-tau, mid-60s) causes asymmetric parkinsonism with rigid akinetic arm, dystonia/contracture, alien limb, focal reflex myoclonus, cortical sensory loss, bilateral limb apraxia, and horizontal saccadic latency; unlike Pick disease, ballooned neurons extensively involve primary sensory/motor cortex with astrocytic tau plaques and absent Pick bodies. Treatment is symptomatic (botulinum toxin for dystonia, clonazepam for myoclonus) with no theoretical basis for cholinesterase inhibitors (pp991–992).",
+    "questionIds": [],
+    "recallKeys": [
+      "63s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p991",
+    "page": 991
+  },
+  {
+    "id": "ch63-study-recall-10",
+    "chapter": "63",
+    "front": "What MRI sign, 5-year dysphagia rate, and fall/rigidity profile characterize PSP?",
+    "back": "MRI shows dorsal midbrain atrophy with a dilated third ventricle (\"hummingbird sign\") (p993). Initial descriptions reported 60% presenting with early (typically backward) falls, axial > appendicular rigidity, dysphagia in 46% within the first 5 years, and bradykinesia in only ~25% (p992).",
+    "questionIds": [],
+    "recallKeys": [
+      "63s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p993",
+    "page": 993
+  },
+  {
+    "id": "ch63-study-recall-12",
+    "chapter": "63",
+    "front": "How frequently do ALS and FTLD overlap clinically, and what disease-directed drugs are used in ALS?",
+    "back": "Shared TDP-43 pathology links both: 15% of FTLD patients develop ALS, and in the book 50% of ALS patients develop FTLD cognitive/behavioral symptoms (Harrison 22e p. 3523: ~15% subtle cognitive impairment in pure ALS). Book drug: riluzole (p991). Current practice: edaravone (IV/oral) and tofersen (SOD1-ALS); Relyvrio is discontinued.",
+    "questionIds": [],
+    "recallKeys": [
+      "63s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p991",
+    "page": 991
+  },
+  {
+    "id": "ch63-study-recall-14",
+    "chapter": "63",
+    "front": "How do acute versus chronic post-stroke seizures differ, what is epilepsy prevalence in AD, and which AEDs does the chapter favor (with what current caution)?",
+    "back": "Acute post-stroke seizures are generally hemorrhagic (cortical/lobar bleeds point to CAA vs deep bleeds in hypertension), whereas both hemorrhagic and ischemic strokes cause chronic seizures (pp993–994). Epilepsy affects 10% to 22% of AD patients (typically complex partial/medial temporal); suitable older-adult AEDs include lamotrigine, levetiracetam, lacosamide, and oxcarbazepine (p994)—current practice (AGS Beers 2023): monitor serum sodium on oxcarbazepine for SIADH/hyponatremia.",
+    "questionIds": [],
+    "recallKeys": [
+      "63s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p993",
+    "page": 993
+  },
+  {
+    "id": "ch63-study-recall-15",
+    "chapter": "63",
+    "front": "How is mild TBI (concussion) defined, and what are the prevalence and injury-severity relationship of postconcussive syndrome?",
+    "back": "Mild TBI (concussion) is defined by LOC <30 minutes, PTA <24 hours, and initial GCS 13 to 15 (pp994–995). Postconcussive syndrome affects 30% to 80% of brain-injured patients (headache, vertigo, sleep disturbance, irritability/anxiety/depression/personality change, cognitive fatigue), and injury severity does NOT directly correlate with developing PCS; treatment is supportive (p995).",
+    "questionIds": [],
+    "recallKeys": [
+      "63s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p994",
+    "page": 994
+  },
+  {
+    "id": "ch57-study-recall-3",
+    "chapter": "57",
+    "front": "Which memory systems remain preserved in normal aging, and how does new learning change?",
+    "back": "Remote memory, sensory memory, procedural memory, and semantic memory (vocabulary and general world knowledge) remain largely intact, whereas learning and recall of new declarative information decline with a slower learning curve and lower total learned—though the proportion retained across a 15- to 30-minute delay generally stays stable (p854–p855).",
+    "questionIds": [],
+    "recallKeys": [
+      "57s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p854",
+    "page": 854
+  },
+  {
+    "id": "ch57-study-recall-5",
+    "chapter": "57",
+    "front": "Across the dementias compared in Chapter 57, which two consistently impair recognition memory, and which one also impairs remote memory?",
+    "back": "Alzheimer disease and Wernicke–Korsakoff syndrome are the only two disorders consistently marked as having impaired recognition on memory testing, and Wernicke–Korsakoff syndrome is the only disorder also consistently marked as having impaired remote memory (p863–p866).",
+    "questionIds": [],
+    "recallKeys": [
+      "57s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p863",
+    "page": 863
+  },
+  {
+    "id": "ch57-study-recall-7",
+    "chapter": "57",
+    "front": "How does the 1-year rule separate Parkinson disease dementia from dementia with Lewy bodies, and what defines probable DLB?",
+    "back": "Under the 1-year rule, dementia starting more than 1 year after well-established Parkinson motor symptoms is PDD, whereas dementia preceding or beginning within 1 year of motor onset is DLB (p870). Probable DLB requires dementia plus 2 or more core clinical features (fluctuating cognition, recurrent well-formed visual hallucinations, REM sleep behavior disorder, cardinal parkinsonism), or 1 core feature plus at least 1 indicative biomarker (SPECT/PET dopamine transporter, MIBG scintigraphy, or REM sleep without atonia on polysomnography)—never biomarkers alone (p871).",
+    "questionIds": [],
+    "recallKeys": [
+      "57s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p870",
+    "page": 870
+  },
+  {
+    "id": "ch57-study-recall-9",
+    "chapter": "57",
+    "front": "How do behavioral variant FTD and the three primary progressive aphasia variants differ in early clinical profile and typical underlying pathology?",
+    "back": "Behavioral variant FTD (50%–60% of FTLD; tau or TDP-43) causes early behavioral/social decline and executive dysfunction with relatively spared memory and often normal early MMSE (p873). In PPA, PNFA (often tau) brings labored agrammatic speech, apraxia of speech, and impaired complex-sentence comprehension with intact simple comprehension; semantic dementia (often TDP-43) loses word/object meaning with intact early speech fluency and repetition; and logopenic aphasia (often Alzheimer pathology) impairs word retrieval and sentence repetition while sparing single-word repetition and grammar (p873–p874).",
+    "questionIds": [],
+    "recallKeys": [
+      "57s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p873",
+    "page": 873
+  },
+  {
+    "id": "ch57-study-recall-10",
+    "chapter": "57",
+    "front": "What distinguishes mixed vascular/Alzheimer dementia, LATE, and syphilitic dementia in prevalence, presentation, and treatment response?",
+    "back": "Co-occurring Alzheimer and vascular pathology appears in 20% to 40% of dementia cases; few comparative studies exist, and it has been suggested that mixed dementia cognitively resembles vascular dementia most closely (p872). LATE (TDP-43) appears in 5% to 50% of autopsy samples aged 80+ (consensus >20%–50%) and mimics amnestic Alzheimer disease (p875). Syphilitic dementia emerges generally 5 to 25 years after infection with hallucinations, delusions, mood/personality change, strokes, ataxia, or global decline, and has only limited evidence of cognitive improvement after IV penicillin (p876–p877).",
+    "questionIds": [],
+    "recallKeys": [
+      "57s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p872",
+    "page": 872
+  },
+  {
+    "id": "ch49-study-recall-1",
+    "chapter": "49",
+    "front": "How rapidly do muscle mass, muscle strength, and motor units decline with aging?",
+    "back": "Muscle mass declines about 8% per decade after age 40 (mean 24% lost by age 70, rate almost doubling after 70), whereas strength falls faster at 3%–4% per year after age 50. By age 70, motor units are about 40% fewer than at age 25, and continued loss can leave nonagenarians retaining only about one-third (p729, p730).",
+    "questionIds": [],
+    "recallKeys": [
+      "49s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p729",
+    "page": 729
+  },
+  {
+    "id": "ch49-study-recall-8",
+    "chapter": "49",
+    "front": "How do you interpret low muscle mass when grip strength and gait speed are normal and food intake is poor?",
+    "back": "Malnutrition is probably the main diagnosis: under GLIM, reduced muscle mass supplies a phenotypic criterion and reduced intake supplies an etiologic criterion, whereas preserved strength and gait argue against sarcopenia. If both mass and function are low in a malnourished patient, malnutrition has usually caused secondary sarcopenia (p736).",
+    "questionIds": [],
+    "recallKeys": [
+      "49s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p736",
+    "page": 736
+  },
+  {
+    "id": "ch49-study-recall-10",
+    "chapter": "49",
+    "front": "What is the status of pharmacotherapy for sarcopenia, and what do TRAVERSE and the February 2025 FDA labeling change add for testosterone?",
+    "back": "No drug is approved for sarcopenia; hormone trials (estrogen–progesterone, DHEA, GH, GHRH, testosterone–GH, IGF-1), pioglitazone, and ACE inhibitors were negative, and Hazzard notes testosterone increases mass at <200–300 ng/dL (~6.9–10.4 nmol/L) without clear functional benefit. In TRAVERSE (2023), testosterone was noninferior to placebo for MACE (with more atrial fibrillation, acute kidney injury, and pulmonary embolism), and in February 2025 the FDA removed the cardiovascular boxed warning class-wide while retaining age-related hypogonadism Limitation of Use and requiring blood-pressure increase warnings (p737, p738).",
+    "questionIds": [],
+    "recallKeys": [
+      "49s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p737",
+    "page": 737
   }
 ]
