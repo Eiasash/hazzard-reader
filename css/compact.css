@@ -74,7 +74,7 @@ button.tip:active{background:var(--tint)}
 #mcqViewport details.mcq-error-log[open]{padding-block-end:6px}
 #mcqViewport details.mcq-error-log[open] .mcq-error-tags{margin-block-start:0;gap:2px 4px}
 #mcqViewport .mcq-error-tags button{min-block-size:var(--tap-min)!important;min-height:0;min-inline-size:0!important;padding:0 9px;border:0;border-radius:6px;background:var(--tint);color:var(--accent);font:500 var(--chrome)/1.2 var(--ui)}
-#mcqViewport .mcq-error-tags button[aria-pressed="true"]{background:var(--accent);color:var(--page)}
+#mcqViewport .mcq-error-tags button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
 #mcqViewport .mcq-error-rule-row{margin-block-start:4px}
 #mcqViewport .mcq-error-log :is(input,textarea){min-block-size:var(--tap-min)!important;min-height:0;block-size:var(--tap-min);padding:5px 8px;border-color:var(--rule);border-radius:6px;font:400 var(--chrome-strong)/1.5 var(--ui)}
 /* Question actions sit directly above the main navigation. */
@@ -153,7 +153,7 @@ body:has(#mcqViewport:not([hidden]) .mcq-question[data-bank-id]) #chapterHeader 
 #desk .home-daily :is(a,button){box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:10px;inline-size:100%;min-block-size:var(--tap-min)!important;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);border-radius:0;background:transparent;color:var(--ink);text-align:start;text-decoration:none;font:500 var(--chrome-strong)/1.3 var(--ui)}
 #desk .home-daily :is(a,button):last-child{border-block-end:0}
 #desk .home-daily :is(a,button)>span:last-child{flex:0 0 auto;max-inline-size:60%;color:var(--accent);font-weight:600;text-align:end}
-#desk .home-daily a.home-start-today{min-block-size:38px!important;margin:6px 0 4px;padding:6px 12px;border:1px solid var(--accent);border-radius:8px;background:var(--accent);color:var(--page);font:600 var(--chrome-strong)/1.25 var(--ui)}
+#desk .home-daily a.home-start-today{min-block-size:38px!important;margin:6px 0 4px;padding:6px 12px;border:1px solid var(--accent);border-radius:8px;background:var(--accent);color:var(--on-accent);font:600 var(--chrome-strong)/1.25 var(--ui)}
 #desk .home-daily a.home-start-today>.ic,#desk .home-daily a.home-start-today>span:last-child{color:inherit}
 #desk .home-daily a.home-start-today:active{opacity:.9}
 /* Shortcuts: one row of plain links. */
@@ -321,7 +321,7 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 #panel[open][data-primary="true"] .settings-controls{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 10px;margin:0}
 #panel :is(#sizeChoices,#themeChoices){display:inline-flex!important;gap:2px;padding:2px;border-radius:8px;background:var(--soft)}
 #panel :is(#sizeChoices,#themeChoices) button{display:inline-flex;align-items:center;justify-content:center;flex:none!important;inline-size:44px;min-inline-size:44px!important;block-size:var(--tap-min)!important;min-block-size:var(--tap-min)!important;padding:0;border:0;border-radius:6px;background:transparent;color:var(--muted);font:600 14px/1 var(--ui)}
-#panel :is(#sizeChoices,#themeChoices) button[aria-pressed="true"]{background:var(--accent);color:var(--surface);box-shadow:none}
+#panel :is(#sizeChoices,#themeChoices) button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);box-shadow:none}
 #panel #sizeChoices [data-size="small"]{font-size:11px}
 #panel #sizeChoices [data-size="large"]{font-size:18px}
 #panel[open][data-primary="true"] [data-pane="tools"] .settings-appearance{gap:4px;padding:8px 12px}
@@ -398,7 +398,7 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 /* ---------- Weak concepts, Mistake cards & Start today ---------- */
 #mcqViewport .mcq-mistake-link{margin:6px 0 0;padding:0}
 #mcqViewport .mcq-mistake-link a{display:inline-flex!important;align-items:center;min-block-size:var(--tap-min)!important;min-inline-size:0!important;padding:0;border:0;background:none;color:var(--muted);font:500 var(--chrome)/1.3 var(--ui);text-decoration:none}
-#mcqViewport .mcq-mistake-link a:hover,#mcqViewport .mcq-mistake-link a:focus-visible{color:var(--accent);text-decoration:underline}
+#mcqViewport .mcq-mistake-link a:hover,#mcqViewport .mcq-mistake-link a:focus-visible{color:var(--accent)}
 #mcqViewport .weak-concepts-page{display:grid;gap:8px;min-inline-size:0}
 #mcqViewport .weak-chapter-group{border-block-end:1px solid var(--rule);padding-block-end:4px}
 #mcqViewport .weak-chapter-group:last-child{border-block-end:0}
@@ -439,21 +439,6 @@ html body #copy#copy .revision-switch>[aria-current],html body.revision-focus #c
 :root[data-theme=dark] :is(.meta,.eyebrow,.book-caption,.sim-meta,.mcq-source-row,.mcq-letter,figcaption) {
   font-weight:500;
 }
-:root[data-theme=dark] a[href]:not(.primary,[aria-current=page]):not(:has(img)) {
-  text-decoration-line:underline!important;
-  text-underline-offset:.15em;
-}
-:root[data-theme=dark] :is(#reader,#panel,#desk,#library,#statsViewport,#chapterCompanion)
-  a[href]:not(.primary,[aria-current=page],[aria-pressed=true],.hl-pin,.bm-pin):not(:has(img)) {
-  color:var(--accent);
-}
-:root[data-theme=dark] #mcqViewport :is(.mcq-ref-bar,.mcq-citations,.mcq-mistake-link,.mistake-foot) a[href],
-:root[data-theme=dark] .review-intervals>summary {
-  color:var(--accent);
-  text-decoration:underline;
-  text-underline-offset:.15em;
-}
-
 :root[data-theme=dark] :is(#copy,#cramBody,#revisionCards,#mcqViewport) :is(
   .study-source-cite,.inline-cite-group,.cite-line,.hams-cite,.study-locator,.study-tested-line,
   .memory-aid-source,.chapter-byline,.source-line,.law-source-questions-line,.drug-row-caption,
