@@ -267,7 +267,7 @@ In summary, kidney disease and failure are predominantly diseases of older peopl
 
 - To preserve residual function the book targets a systolic blood pressure **below 120 mm Hg**, with an ACE inhibitor or ARB in the regimen, particularly with albuminuria; these drugs do not replace blood-pressure control (<a href="?chapter=82#p1275">p1275</a>). Current practice (not the book): KDIGO 2024 suggests below 120 when tolerated, with standardized office measurement, and less intensive lowering in frailty, falls risk, very limited life expectancy or symptomatic postural hypotension.
 
-- The book reports SGLT2-inhibitor benefit in diabetic kidney disease already treated with an ACE inhibitor (<a href="?chapter=82#p1275">p1275</a>). Current practice (not the book): KDIGO 2024 recommends an SGLT2 inhibitor for CKD with type 2 diabetes and an eGFR of **20 or more**, or with an ACR of **200 mg/g or more**, or with heart failure, and continues it below 20 once started.
+- The book reports SGLT2-inhibitor benefit in diabetic kidney disease already treated with an ACE inhibitor (<a href="?chapter=82#p1275">p1275</a>). Current practice (not the book): KDIGO 2024 recommends an SGLT2 inhibitor for CKD with type 2 diabetes and an eGFR of **20 or more**, and for CKD with an eGFR of **20 or more** together with an ACR of **200 mg/g or more** or heart failure; once started, it continues below 20.
 
 - In US transplant data, living kidney donors older than **55** rose from about **13%** (2008) to **22%** (2020); people older than **65** made up **18%** (2009) and then **24%** (2019) of the transplant waitlist (<a href="?chapter=82#p1275">p1275</a>).
 
