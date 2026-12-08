@@ -14949,8 +14949,8 @@
   {
     "id": "ch85-study-1",
     "chapter": "85",
-    "front": "Which antihypertensive drug class in Table 85-2 promotes GERD by reducing LES pressure?",
-    "back": "Calcium-channel blockers (e.g., amlodipine). A PPI suppresses acid production but does not restore sphincter tone (p1316).",
+    "front": "Which antihypertensive drug class promotes GERD by reducing LES pressure?",
+    "back": "Calcium channel blockers (for example amlodipine), listed with the drugs that reduce LES pressure in Table 85-2. A PPI suppresses acid production but does not restore sphincter tone (p1316).",
     "questionIds": [],
     "recallKeys": [
       "85s:1"
@@ -14962,8 +14962,8 @@
   {
     "id": "ch85-study-2",
     "chapter": "85",
-    "front": "Where do aspirin, NSAIDs, and corticosteroids appear in Table 85-2?",
-    "back": "In the direct esophageal mucosal-injury column (alongside potassium salts, ferrous sulfate, and alendronate), rather than the reduced-LES-pressure column (p1316).",
+    "front": "Where do aspirin, NSAIDs and corticosteroids appear among the drugs that worsen GERD?",
+    "back": "In the direct esophageal mucosal-injury column of Table 85-2, with potassium salts, ferrous sulfate and alendronate, not in the reduced-LES-pressure column (p1316).",
     "questionIds": [],
     "recallKeys": [
       "85s:2"
@@ -15015,7 +15015,7 @@
     "id": "ch85-study-6",
     "chapter": "85",
     "front": "When does a barium examination add information?",
-    "back": "When a ring, structural narrowing, impaired motility or a swallowing disorder is suspected. Videofluoroscopy can characterize swallowing (p1317).",
+    "back": "To show a hiatus hernia, motility abnormality, peptic stricture, rings or webs; in every older patient with dysphagia, together with endoscopy. Combined with videofluoroscopic swallowing studies it identifies Zenker diverticulum and cricopharyngeal dysfunction (p1317).",
     "questionIds": [],
     "recallKeys": [
       "85s:6"
@@ -16575,7 +16575,7 @@
     "id": "ch64-study-8",
     "chapter": "64",
     "front": "Must amyloid plaques be present for CTE?",
-    "back": "No. They may appear with aging or coexisting pathology, and early CTE can lack them (p1004).",
+    "back": "No. Amyloid is not a feature of early CTE, which shows p-tau without any amyloid-beta pathology; diffuse amyloid plaques commonly develop with aging and may occur alongside the tau pathology (p1004).",
     "questionIds": [],
     "recallKeys": [
       "64s:8"
@@ -16640,7 +16640,7 @@
     "id": "ch64-study-13",
     "chapter": "64",
     "front": "Can cognitive or behavioral symptoms diagnose CTE in a living former athlete?",
-    "back": "No definitive clinical, imaging or laboratory test is presented. The chapter requires postmortem neuropathological assessment (p997, p1005).",
+    "back": "No. Currently no neuroimaging, laboratory or cognitive test can definitively diagnose CTE during life; diagnosis requires postmortem neuropathological examination (p997, p1000, p1005).",
     "questionIds": [],
     "recallKeys": [
       "64s:13"
@@ -18187,7 +18187,7 @@
     "id": "ch36-study-8",
     "chapter": "36",
     "front": "What determines whether cervical screening can stop?",
-    "back": "Prior adequate negative screening and individual risk history, including previous abnormalities; chronological age alone is insufficient (p536–537).",
+    "back": "All three criteria: age older than 65 (or 25 years after a hysterectomy for CIN 2 or worse), low risk (no CIN 2 or 3 in 25 years, no HIV or other immunosuppression, no previous cervical, vaginal or vulvar cancer, no in utero DES exposure), and adequate negative screening (3 negative cytologies or 2 negative cotests in 10 years, the last within 5). Age alone is never enough (p537).",
     "questionIds": [],
     "recallKeys": [
       "36s:8"
@@ -18200,7 +18200,7 @@
     "id": "ch36-study-9",
     "chapter": "36",
     "front": "Why is an endometrial thickness result insufficient in recurrent bleeding?",
-    "back": "A low thickness reduces risk but does not exclude important disease when symptoms persist or return. Obtain tissue assessment (p539).",
+    "back": "A low thickness reduces risk but does not exclude important disease when symptoms persist or return. Obtain tissue assessment (p539). Current practice (ACOG, 2026): ultrasound plus endometrial sampling initially for most women; ultrasound alone only for a single episode with a fully seen lining of 4 mm or less, no strong risk factors and prompt access to reassessment.",
     "questionIds": [],
     "recallKeys": [
       "36s:9"
@@ -18239,7 +18239,7 @@
     "id": "ch36-study-12",
     "chapter": "36",
     "front": "What distinction does the book make about systemic hormone use after 65?",
-    "back": "It describes a new start as contraindicated and discusses individualized continuation of therapy begun earlier. Hazzard p540. Current practice (NAMS, 2022): Starting after age 60 or more than 10 years after menopause has a less favorable benefit–risk balance. Selected informed patients may still choose a later start; continuing after 65 calls for periodic reassessment.",
+    "back": "It describes a new start as contraindicated and discusses individualized continuation of therapy begun earlier. Hazzard p540. Current practice (NAMS, 2022): Starting after age 60 or more than 10 years after menopause has a less favorable benefit–risk balance. Selected informed patients may still choose a later start; continuing after 65 calls for periodic reassessment. In November 2025 the FDA began removing the class boxed warnings on cardiovascular disease, breast cancer and probable dementia from menopausal hormone therapy labeling; the endometrial-cancer warning stays for systemic estrogen alone.",
     "questionIds": [],
     "recallKeys": [
       "36s:12"
@@ -18252,7 +18252,7 @@
     "id": "ch36-study-13",
     "chapter": "36",
     "front": "When may prolapse be observed?",
-    "back": "When symptoms are minimal and complications such as ulceration or urinary obstruction are absent, in accordance with the patient's goals (p544).",
+    "back": "When none of the referral conditions is present (nonhealing ulceration, bleeding, an elevated postvoid residual causing recurrent urinary tract infections, hydronephrosis) and the woman is not particularly bothered; reassurance and observation are then appropriate (p544).",
     "questionIds": [],
     "recallKeys": [
       "36s:13"
