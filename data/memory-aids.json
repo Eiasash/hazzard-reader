@@ -5648,7 +5648,7 @@
       },
       {
         "title": "Measurement burden, risk adjustment, coding, and equity",
-        "mnemonic": "Harmonize metrics + avoid harmful tight targets; risk adjustment prevents cherry-picking (HCC weights rise with complications), but watch missing frailty, social risk, and upcoding",
+        "mnemonic": "Harmonize metrics + avoid harmful tight targets; risk adjustment counters cherry-picking by weighting documented complexity, but watch missing frailty, social risk, and upcoding",
         "page": "269, 274–275",
         "groups": [
           {
@@ -5660,17 +5660,17 @@
             ]
           },
           {
-            "title": "Risk adjustment, Hierarchical Condition Categories, and equity pitfalls (p269, p274–275)",
+            "title": "Risk adjustment, coding specificity, and equity pitfalls (p269, p274–275)",
             "items": [
               "Risk adjustment statistically accounts for enrollees' underlying health status and expected spending when setting benchmarks—solving a different problem from quality thresholds by countering the incentive to 'cherry-pick' healthier patients and avoid complex ones (p265, p274–275).",
-              "Hierarchical Condition Categories (HCC) weight documented chronic conditions (higher weights yield higher benchmarks/payments): diabetes rises from 0.12 without complication to 0.37 with acute or chronic complications; vascular disease rises from 0.30 to 0.41 with complications and 1.0 with extremity atherosclerosis plus ulceration or gangrene; other examples include aspiration/specified bacterial pneumonias (0.67), dialysis (0.48), congestive heart failure or morbid obesity (0.37), chronic obstructive pulmonary disease (0.35), cardiorespiratory failure/shock or severe mood/paranoid disorders (0.33), chronic kidney disease stage 4 or 5 (0.22), and pneumococcal pneumonia/empyema/abscess (0.2) (p275).",
+              "Risk-adjustment algorithms typically weight age, sex, and documented chronic conditions and complications so greater clinical complexity raises expected-spending benchmarks, making accurate clinical documentation consequential (p274–275).",
               "Real-world risk adjustment is imperfect: diagnostic codes fail to capture frailty, functional impairment, and postdischarge access barriers, leaving providers caring for complex populations disproportionately penalized (p269, p275).",
               "Growing evidence supports incorporating social risk factors (such as socioeconomic status) alongside age, sex, and chronic conditions—without adjusting away remediable disparities—while guarding against upcoding (administratively making patients appear sicker to boost payments or quality scores) (p275)."
             ]
           }
         ],
-        "note": "HCC weights are statistical benchmark adjustment factors—not probabilities of hospital admission or direct financial payments to individual patients (p275).",
-        "source": "Hazzard 8e, p269, p274–275 (common HCC adjustment weights table, p275); Harrison 22e, p45",
+        "note": "Risk-adjustment scores set statistical spending and quality benchmarks for populations rather than predicting individual admission probability or paying patients directly (p274–275).",
+        "source": "Hazzard 8e, p269, p274–275; Harrison 22e, p45",
         "revisionGroup": "Challenges and risk adjustment"
       }
     ],
@@ -6771,7 +6771,7 @@
       },
       {
         "title": "Vitamin D and magnesium in older adults",
-        "mnemonic": "Vitamin D cuts fractures in institutionalized older adults (empiric daily lower-dose for age 75+); serum magnesium misses intracellular and bone stores, best evidence is migraine prevention",
+        "mnemonic": "Vitamin D cuts fractures in institutionalized older adults (Endocrine Society 2024 conditionally suggests empiric daily lower-dose for age 75+); serum magnesium misses intracellular and bone stores, best evidence is migraine prevention",
         "page": "332",
         "groups": [
           {
@@ -6796,7 +6796,7 @@
       },
       {
         "title": "Fish oil (omega-3 fatty acids) and coenzyme Q10",
-        "mnemonic": "OMEMI and VITAL null on primary endpoints (watch atrial fibrillation at 4 g/day); CoQ10 helps statin muscle symptoms (100–600 mg/day) and Q-SYMBIO HFrEF (100 mg three times daily)",
+        "mnemonic": "OMEMI and VITAL null on primary endpoints (watch atrial fibrillation at 4 g/day); CoQ10 may ease statin muscle symptoms (100–600 mg/day, mixed trials) and cut MACE as adjunct in Q-SYMBIO moderate-to-severe HFrEF RCT (100 mg three times daily)",
         "page": "332, 334",
         "groups": [
           {
@@ -6849,7 +6849,7 @@
       },
       {
         "title": "Osteoarthritis and mood: glucosamine, chondroitin, and SAM-e",
-        "mnemonic": "Book: chondroitin 800 mg hand osteoarthritis only (ACR 2026 strongly against all sites); SAM-e 200–1,600 mg empty stomach, screen for bipolar mania",
+        "mnemonic": "Book (2019 ACR conditional exception): chondroitin 800 mg/day hand osteoarthritis only (ACR 2026 strongly against all sites); SAM-e 200–1,600 mg empty stomach (potential adjunct, screen for bipolar mania)",
         "page": "335–336",
         "groups": [
           {
@@ -6873,7 +6873,7 @@
       },
       {
         "title": "Sleep, menopause, and urinary symptoms: melatonin, valerian, black cohosh, and saw palmetto",
-        "mnemonic": "Melatonin 0.3–2 mg immediate-release 1 hour pre-bed (CBT-I first-line); Valerian needs weeks + liver caution; Black cohosh Remifemin ≤ 6 months + estrogen caution; Saw palmetto 160 mg twice daily for 8 weeks (no PSA effect)",
+        "mnemonic": "Melatonin 0.3–2 mg immediate-release 1 hour pre-bed (CBT-I first-line); Valerian needs weeks + liver caution; Black cohosh Remifemin ≤ 6 months + estrogen caution; Saw palmetto formulation-dependent (null in Cochrane; usual 160 mg twice daily × 8 weeks, no PSA effect)",
         "page": "336–337",
         "groups": [
           {
@@ -29240,7 +29240,7 @@
       },
       {
         "title": "Hepatobiliary cancers: hepatocellular carcinoma, cholangiocarcinoma and gallbladder cancer",
-        "mnemonic": "HCC = semiannual ultrasound + AFP (age alone does not preclude therapy); CCA = hypocellular in desmoid scar; Gallbladder cancer = 75% >65 yr, 80% gallstones, 42% local vs 0.7% distant 5y survival, prophylactic cholecystectomy for porcelain GB, polyp >=1 cm, or anomalous junction",
+        "mnemonic": "HCC = semiannual ultrasound + AFP in cirrhosis/high-risk HBV (age alone does not preclude therapy); CCA = hypocellular in desmoid scar; Gallbladder cancer = 75% >65 yr, 80% gallstones, 42% local vs 0.7% distant 5y survival, prophylactic cholecystectomy controversial (may be considered for porcelain GB, polyp >=1 cm, or anomalous junction)",
         "page": "1344",
         "groups": [
           {
