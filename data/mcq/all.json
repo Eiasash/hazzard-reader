@@ -222113,7 +222113,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Fracture risk comes from clinical factors as well as density. Age is the most critical contributor, a much more significant factor than BMD. A prior recent fracture is a robust predictor of the next: the added risk is similar in men and women, equals the first-fracture risk of a woman 10 years older, and half of those who refracture within 10 years do so within 2 years. Risk factors divide into potentially modifiable (current smoking, low body weight, recurrent falls, alcohol, inactivity) and nonmodifiable (personal or family fracture history, advanced age, female sex, dementia). FRAX turns these into a 10-year absolute risk but leaves out falls. **A prior fragility fracture predicts another fracture to a similar degree in men and in women.**\n\nA 76-year-old man with a wrist fragility fracture now carries the refracture risk a woman would; his smoking and his falls add to it, smoking being modifiable and falls lying outside standard FRAX.\n\n**A. BMD stronger than age.** Reversed: age is a much more significant factor than BMD, and at the same T-score the 10-year fracture probability at 80 is more than twice that at 50. Density matters, but it is not the leading determinant.\n**B. Prior fracture predicts similarly in men and women.** A prior recent fracture is a robust predictor of future fracture with a similar increase in risk in both sexes, so his wrist fracture makes him a treatment candidate just as it would a woman of his age.\n**C. Falls captured by FRAX.** Standard FRAX does not include falls, its major limitation, so it can underestimate risk in frequent fallers; the Garvan tool counts previous falls and gives 5- and 10-year risk, and the next FRAX version (FRAXplus) is expected to correct this.\n**D. Smoking as nonmodifiable.** Current cigarette smoking is a potentially modifiable risk factor, and stopping is part of his treatment; nonmodifiable factors include personal and family fracture history, advanced age, female sex and dementia.\n\nReference · Hazzard 8e, pp. 769–771, Table 51-4. Harrison 22e, pp. 3292, 3297.",
+    "explanation": "Fracture risk comes from clinical factors as well as density. Age is the most critical contributor, a much more significant factor than BMD. A prior recent fracture is a robust predictor of the next: the added risk is similar in men and women, equals the first-fracture risk of a woman 10 years older, and half of those who refracture within 10 years do so within 2 years. Risk factors divide into potentially modifiable (current smoking, low body weight, recurrent falls, alcohol, inactivity) and nonmodifiable (personal or family fracture history, advanced age, female sex, dementia). FRAX turns these into a 10-year absolute risk but leaves out falls. **A prior fragility fracture predicts another fracture to a similar degree in men and in women.**\n\nA 76-year-old man with a wrist fragility fracture now carries the refracture risk a woman would; his smoking and his falls add to it, smoking being modifiable and falls lying outside standard FRAX.\n\n**A. BMD stronger than age.** Reversed: age is a much more significant factor than BMD, and at the same T-score the 10-year fracture probability at 80 is more than twice that at 50. Density matters, but it is not the leading determinant.\n**B. Prior fracture predicts similarly in men and women.** A prior recent fracture is a robust predictor of future fracture with a similar increase in risk in both sexes, so his wrist fracture makes him a treatment candidate just as it would a woman of his age.\n**C. Falls captured by FRAX.** Standard FRAX does not include falls, its major limitation, so it can underestimate risk in frequent fallers; the Garvan tool counts previous falls and gives 5- and 10-year risk, and the optional FRAXplus add-on, now available as a beta version, can adjust a FRAX probability for the number of falls in the previous year.\n**D. Smoking as nonmodifiable.** Current cigarette smoking is a potentially modifiable risk factor, and stopping is part of his treatment; nonmodifiable factors include personal and family fracture history, advanced age, female sex and dementia.\n\nReference · Hazzard 8e, pp. 769–771, Table 51-4. Harrison 22e, pp. 3292, 3297. FRAXplus website, 2026.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -222148,7 +222148,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Falls captured by FRAX.** Standard FRAX does not include falls, its major limitation, so it can underestimate risk in frequent fallers; the Garvan tool counts previous falls and gives 5- and 10-year risk, and the next FRAX version (FRAXplus) is expected to correct this."
+          "body": ". Falls captured by FRAX.** Standard FRAX does not include falls, its major limitation, so it can underestimate risk in frequent fallers; the Garvan tool counts previous falls and gives 5- and 10-year risk, and the optional FRAXplus add-on, now available as a beta version, can adjust a FRAX probability for the number of falls in the previous year."
         }
       ],
       [
@@ -222184,7 +222184,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 769–771, Table 51-4. Harrison 22e, pp. 3292, 3297."
+        "text": "\nReference · Hazzard 8e, pp. 769–771, Table 51-4. Harrison 22e, pp. 3292, 3297. FRAXplus website, 2026."
       }
     ],
     "content_changed": true
@@ -222757,7 +222757,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Clinical risk factors carry different weights, so online calculators turn them into a number. FRAX estimates the absolute risk of a fracture over the next 10 years from age, sex, height, weight, fracture history, parental hip fracture, glucocorticoid use, rheumatoid arthritis, smoking, alcohol and other factors, with or without femoral-neck BMD; in the US, treatment is considered cost-effective at a 10-year major osteoporotic fracture risk of 20% or more or a hip fracture risk of 3% or more. Its major limitation is that falls are not included, so it can underestimate risk in frequent fallers; the Garvan tool counts previous falls and gives risk at 5 and 10 years. **FRAX estimates an individual’s 10-year absolute fracture risk; it does not include falls.**\n\nThe stem asks what FRAX is for in an older adult: it is a probability calculator for fracture over 10 years, not a fall predictor and not a measurement.\n\n**A. Recent fall count as an input.** Falls are not part of standard FRAX, its major limitation in frail older adults; the Garvan tool is the one that counts previous falls, and the next FRAX version (FRAXplus) is expected to correct this.\n**B. Ten-year absolute fracture risk.** FRAX draws on large cohorts worldwide to give the probability of a hip or major osteoporotic fracture in the next 10 years, which is then set against treatment thresholds.\n**C. Expected number of falls.** FRAX gives a probability of fracture, not of falling; fall risk is judged from the history and office tests such as gait speed below 0.8 m/s or failing to complete the Timed Up and Go in 14 seconds.\n**D. Measure bone mineral density.** DXA measures BMD and reports the T-score; FRAX can take femoral-neck BMD as one input but measures nothing itself.\n\nReference · Hazzard 8e, pp. 769–771. Harrison 22e, pp. 3291, 3297.",
+    "explanation": "Clinical risk factors carry different weights, so online calculators turn them into a number. FRAX estimates the absolute risk of a fracture over the next 10 years from age, sex, height, weight, fracture history, parental hip fracture, glucocorticoid use, rheumatoid arthritis, smoking, alcohol and other factors, with or without femoral-neck BMD; in the US, treatment is considered cost-effective at a 10-year major osteoporotic fracture risk of 20% or more or a hip fracture risk of 3% or more. Its major limitation is that falls are not included, so it can underestimate risk in frequent fallers; the Garvan tool counts previous falls and gives risk at 5 and 10 years. **FRAX estimates an individual’s 10-year absolute fracture risk; it does not include falls.**\n\nThe stem asks what FRAX is for in an older adult: it is a probability calculator for fracture over 10 years, not a fall predictor and not a measurement.\n\n**A. Recent fall count as an input.** Falls are not part of standard FRAX, its major limitation in frail older adults; the Garvan tool is the one that counts previous falls, and the optional FRAXplus add-on, now available as a beta version, can adjust a FRAX probability for the number of falls in the previous year.\n**B. Ten-year absolute fracture risk.** FRAX draws on large cohorts worldwide to give the probability of a hip or major osteoporotic fracture in the next 10 years, which is then set against treatment thresholds.\n**C. Expected number of falls.** FRAX gives a probability of fracture, not of falling; fall risk is judged from the history and office tests such as gait speed below 0.8 m/s or failing to complete the Timed Up and Go in 14 seconds.\n**D. Measure bone mineral density.** DXA measures BMD and reports the T-score; FRAX can take femoral-neck BMD as one input but measures nothing itself.\n\nReference · Hazzard 8e, pp. 769–771. Harrison 22e, pp. 3291, 3297. FRAXplus website, 2026.",
     "ref": "Hazzard Ch 51 — OSTEOPOROSIS",
     "images": [],
     "topic": 15,
@@ -222778,7 +222778,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Recent fall count as an input.** Falls are not part of standard FRAX, its major limitation in frail older adults; the Garvan tool is the one that counts previous falls, and the next FRAX version (FRAXplus) is expected to correct this."
+          "body": ". Recent fall count as an input.** Falls are not part of standard FRAX, its major limitation in frail older adults; the Garvan tool is the one that counts previous falls, and the optional FRAXplus add-on, now available as a beta version, can adjust a FRAX probability for the number of falls in the previous year."
         }
       ],
       [
@@ -222828,7 +222828,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 769–771. Harrison 22e, pp. 3291, 3297."
+        "text": "\nReference · Hazzard 8e, pp. 769–771. Harrison 22e, pp. 3291, 3297. FRAXplus website, 2026."
       }
     ]
   },
@@ -251371,7 +251371,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Restless legs syndrome (RLS, Willis-Ekbom disease) is an urge to move the legs, usually with uncomfortable sensations, classically a creepy-crawly feeling in the lower calf; the arms can be involved. There is no objective test: the diagnosis is clinical. **The defining features besides the urge are that symptoms improve with movement, worsen with rest or relaxation, and occur later in the day.** By definition the symptoms occur while awake; nighttime onset and relief with movement help separate RLS from peripheral neuropathy.\n\nThe stem gives the urge and asks which pattern completes the picture: relief by movement, worsening at rest, and evening timing.\n\n**A. Better with movement, worse at rest, later in the day.** Right: all three defining features together with the urge, which makes the clinical diagnosis without any test.\n**B. Worse with movement, better at rest, later in the day.** The timing is right, but the response to activity is reversed: RLS symptoms are relieved by movement and worsen at rest.\n**C. Better with movement, worse at rest, early-day predominance.** The activity response is right, but RLS is worse in the evening and at night; symptoms spreading earlier into the day on a dopaminergic drug is augmentation.\n**D. Worse with movement, better at rest, early-day predominance.** Both features are reversed, so nothing of the RLS pattern remains apart from the urge itself.\n\nTrap: symptoms appearing earlier in the day are not part of RLS itself; on dopamine drugs they signal augmentation.\n\nReference · Hazzard 8e, pp. 651–652. Harrison 22e, p. 217.",
+    "explanation": "Restless legs syndrome (RLS, Willis-Ekbom disease) is an urge to move the legs, usually with uncomfortable sensations, classically a creepy-crawly feeling in the lower calf; the arms can be involved. There is no objective test: the diagnosis is clinical. **The defining features besides the urge are that symptoms improve with movement, worsen with rest or relaxation, and occur later in the day.** By definition the symptoms occur while awake; nighttime onset and relief with movement help separate RLS from peripheral neuropathy.\n\nThe stem gives the urge and asks which pattern completes the picture: relief by movement, worsening at rest, and evening timing.\n\n**A. Better with movement, worse at rest, later in the day.** Right: all three defining features together with the urge, which makes the clinical diagnosis without any test.\n**B. Worse with movement, better at rest, later in the day.** The timing is right, but the response to activity is reversed: RLS symptoms are relieved by movement and worsen at rest.\n**C. Better with movement, worse at rest, early-day predominance.** The activity response is right, but the diagnostic clue is worsening in the evening or at night; severe RLS can extend into daytime, and augmentation on a dopaminergic drug is judged against the patient's pretreatment pattern (onset earlier in the day than before treatment).\n**D. Worse with movement, better at rest, early-day predominance.** Both features are reversed, so nothing of the RLS pattern remains apart from the urge itself.\n\nTrap: evening or night predominance is the clue, but daytime symptoms do not exclude RLS, since severe RLS can be near around the clock; on a dopamine drug, onset earlier than the pretreatment pattern suggests augmentation.\n\nReference · Hazzard 8e, pp. 651–652. Harrison 22e, p. 217. AASM RLS and PLMD treatment guideline (J Clin Sleep Med 2025;21:137–152).",
     "ref": "Hazzard 8e Ch 44 · p651",
     "images": [],
     "topic": 13,
@@ -251408,7 +251408,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Better with movement, worse at rest, early-day predominance.** The activity response is right, but RLS is worse in the evening and at night; symptoms spreading earlier into the day on a dopaminergic drug is augmentation."
+          "body": ". Better with movement, worse at rest, early-day predominance.** The activity response is right, but the diagnostic clue is worsening in the evening or at night; severe RLS can extend into daytime, and augmentation on a dopaminergic drug is judged against the patient's pretreatment pattern (onset earlier in the day than before treatment)."
         }
       ],
       [
@@ -251444,7 +251444,7 @@
         ]
       },
       {
-        "text": "\nTrap: symptoms appearing earlier in the day are not part of RLS itself; on dopamine drugs they signal augmentation.\n\nReference · Hazzard 8e, pp. 651–652. Harrison 22e, p. 217."
+        "text": "\nTrap: evening or night predominance is the clue, but daytime symptoms do not exclude RLS, since severe RLS can be near around the clock; on a dopamine drug, onset earlier than the pretreatment pattern suggests augmentation.\n\nReference · Hazzard 8e, pp. 651–652. Harrison 22e, p. 217. AASM RLS and PLMD treatment guideline (J Clin Sleep Med 2025;21:137–152)."
       }
     ]
   },
