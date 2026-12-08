@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v521",
+      "version": "v522",
       "date": "2026-12-08",
       "changes": [
         "Explanations rewritten to teach: Kidney Diseases; Chronic Obstructive Pulmonary Disease; Hip Fractures; Aging of the Endocrine System and Non-Thyroid Endocrine Disorders"
+      ]
+    },
+    {
+      "version": "v521",
+      "date": "2026-12-08",
+      "changes": [
+        "Ham's Primary Care Geriatrics 8e notes added at the end of the Study page in 65 chapters, with a link from the head of Book text; a private pack imported on this phone now joins the question bank (Harrison review questions) and the Study pages (Ham's tables and figures)"
       ]
     },
     {

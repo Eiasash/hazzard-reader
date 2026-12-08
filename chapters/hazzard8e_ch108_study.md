@@ -188,3 +188,15 @@ Forty percent presented atypically with falls, generalized weakness, and deliriu
 The Clinical Frailty Scale was a better predictor of 7-day mortality in hospitalized SARS-CoV-2 patients than age or comorbidity alone. As of November 2020, the postacute and long-term care sector accounted for more than 25% of deaths despite only about 2% of total confirmed cases (p1739).
 
 </details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>COVID-19 and RSV</strong></p>
+<ul>
+<li>Differs from Hazzard p. 1737: Ham's describes three RSV vaccines approved as a single dose for everyone aged <strong>75</strong> or more and for those aged <strong>60–74</strong> with risk factors for severe RSV, nursing-home residents included; Hazzard states there are no licensed RSV vaccines. <span class="hams-cite">(Ham's p. 546)</span></li>
+<li>COVID-19 in older adults: two rapid antigen or molecular tests <strong>48 hours</strong> apart confirm most symptomatic infections. Nirmatrelvir/ritonavir prevents hospitalisation and death (molnupiravir may only shorten recovery); both must start within <strong>5 days</strong>, and ritonavir interactions are the main barrier. Remdesivir over <strong>3 days</strong>, within <strong>7 days</strong> of diagnosis, may suit nursing homes. Once COVID-19 is confirmed, stop empiric antibacterials. <span class="hams-cite">(Ham's p. 545)</span></li>
+<li>For moderate to severe immunocompromise, consider pre-exposure prophylaxis with a monoclonal antibody (pemivibart) as a single IV dose every <strong>3 months</strong>. <span class="hams-cite">(Ham's p. 545)</span></li>
+</ul>
+</div>

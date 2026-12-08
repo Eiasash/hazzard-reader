@@ -395,3 +395,31 @@ No. The chapter reports that off-pump bypass seems to have lower short-term cogn
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk tools</strong></p>
+<ul>
+<li>The ACS <strong>NSQIP surgical risk calculator</strong> also gives event rates for geriatric outcomes: <strong>postoperative delirium, functional decline and new mobility aids</strong>, besides sepsis, nursing-facility discharge, renal failure and length of stay. <span class="hams-cite">(Ham's p. 71)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cardiac evaluation and drugs</strong></p>
+<ul>
+<li>After coronary stenting: DAPT for at least <strong>4–6 weeks</strong>; continue aspirin and restart clopidogrel, prasugrel or ticagrelor as soon as possible after surgery. Delay noncardiac surgery <strong>12 months</strong> after a drug-eluting stent for ACS (consider after <strong>6 months</strong> for chronic coronary disease or if delay is riskier), <strong>14 days</strong> after balloon angioplasty and <strong>30 days</strong> after a bare-metal stent. <span class="hams-cite">(Ham's p. 72)</span></li>
+<li>Aspirin: strongly consider continuing for secondary prevention (especially after PCI); more likely held for <strong>spinal or ophthalmologic surgery</strong>; do not start aspirin preoperatively unless ischemic risk outweighs bleeding risk. <span class="hams-cite">(Ham's p. 72–73)</span></li>
+<li>Low-risk ambulatory surgery needs no further cardiac evaluation. For intermediate/high-risk surgery estimate MACE with <strong>RCRI</strong>, NSQIP or the <strong>MICA</strong> calculator; <strong>≥1 RCRI point</strong> may warrant further cardiac assessment. Inability to reach <strong>4 METs</strong> (e.g., by the <strong>Duke Activity Status Index</strong>) marks poor functional status and higher perioperative cardiac risk. <span class="hams-cite">(Ham's p. 73–74)</span></li>
+<li><strong>Do not start prophylactic beta-blockers</strong> (more stroke and death); continue them if already taken. Starting one may be reasonable with <strong>RCRI ≥3</strong> or intermediate/high ischemic risk, only if begun <strong>well in advance</strong>. <strong>Statins</strong>: continue, and starting one perioperatively is reasonable in eligible patients, especially for high-risk procedures. <span class="hams-cite">(Ham's p. 74)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pulmonary complications</strong></p>
+<ul>
+<li>Postoperative pulmonary complications are as frequent as cardiac ones, with higher mortality over age <strong>70</strong>; age <strong>&gt;80</strong> carries <strong>five times</strong> the odds. Preoperative oximetry <strong>&lt;95%</strong> doubles and <strong>&lt;90%</strong> raises the risk <strong>tenfold</strong>. Regional anesthesia is preferred when possible; spirometry is recommended before lung resection. <span class="hams-cite">(Ham's p. 74)</span></li>
+<li>Pulmonary risk factors listed: age <strong>&gt;60</strong>, chronic lung disease, smoking, heart failure, poor functional status, <strong>ASA class two or higher</strong>, perioperative delirium, surgery <strong>longer than 3 hours</strong>, abdominal/thoracic/neuro/head-neck/vascular or emergency surgery, general anesthesia, <strong>albumin &lt;3.5 g/dL</strong>. <span class="hams-cite">(Ham's p. 74)</span></li>
+<li>Prevention: incentive spirometry and deep breathing, early mobilization, head-of-bed elevation, oral hygiene, avoiding hypervolemia, fewer opioids; before cardiac or abdominal surgery in COPD or asthma, <strong>aerobic exercise and inspiratory muscle training</strong> reduce pulmonary complications and length of stay. <span class="hams-cite">(Ham's p. 75)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Postoperative anemia</strong></p>
+<ul>
+<li>The <strong>FOCUS</strong> trial found no difference between liberal and restrictive transfusion thresholds in mortality, function, cardiac or infectious events, VTE, stroke or heart failure. <span class="hams-cite">(Ham's p. 75)</span></li>
+<li>Differs from Hazzard p. 380: Ham's (AABB 2023) transfuses at Hb <strong>&lt;7 g/dL</strong>, <strong>&lt;7.5 g/dL</strong> for cardiac surgery and <strong>&lt;8 g/dL</strong> for orthopedic surgery or preexisting cardiovascular disease; Hazzard reserves transfusion for symptoms and possibly Hb <strong>below 7 g/dL</strong>. <span class="hams-cite">(Ham's p. 75)</span></li>
+</ul>
+</div>

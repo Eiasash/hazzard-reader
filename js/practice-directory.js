@@ -2,7 +2,7 @@
 window.HazzardPracticeDirectory = (() => {
   const PAGE = 16;
   const kinds = [['past','Official'],['practice','Practice'],['all','All']];
-  const clean = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
+  const clean = value => String((window.HazzardPrivateBank ? HazzardPrivateBank.plain(value) : value) || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   const heading = (q) => q.kind === 'past' ? HazzardMCQ.sourceLabel(q) : q.sourceChecked ? 'Book-verified practice' : 'Practice';
   let optionsRequest,optionText,prepSerial=0;
@@ -30,7 +30,7 @@ window.HazzardPracticeDirectory = (() => {
     let sliceStart=performance.now();
     for(const q of rows){
       if(!prepared.has(q.id)){
-        const text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
+        const text=HazzardSearchTerms.prepare([q.q,...(q.privatePack?q.o||[]:(optionText?.[q.id]||[])),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
         prepared.set(q.id,text);
       }
       if(performance.now()-sliceStart>=8){
@@ -48,7 +48,7 @@ window.HazzardPracticeDirectory = (() => {
     for(const q of pool){
       let text=prepared.get(q.id);
       if(!text){
-        text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
+        text=HazzardSearchTerms.prepare([q.q,...(q.privatePack?q.o||[]:(optionText?.[q.id]||[])),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
         prepared.set(q.id,text);
       }
       const rank=query.rank(text);if(Number.isFinite(rank))ranked.push({q,rank});

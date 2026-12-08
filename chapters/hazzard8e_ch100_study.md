@@ -151,3 +151,15 @@ Past-exam questions linked to this chapter (8):
 <details class="study-self-check"><summary>In giant cell arteritis, which patients should start tocilizumab early?</summary>Patients with new-onset disease at <strong>increased risk of glucocorticoid-related adverse effects, relapse or prolonged therapy</strong>, and patients who <strong>relapse</strong> (<a href="?chapter=100#p1605">p1605</a>).</details>
 
 <details class="study-self-check"><summary>Which supportive measures does the chapter recommend for patients starting glucocorticoids for giant cell arteritis?</summary><strong>Bone-protective therapy</strong> for all, <strong>Pneumocystis jirovecii prophylaxis</strong> considered at a daily prednisone dose of <strong>20 mg or higher</strong>, <strong>low-dose aspirin</strong> (reduces cranial ischemic events) and a <strong>yearly chest radiograph</strong> because aortic aneurysm is more frequent (<a href="?chapter=100#p1606">p1606</a>).</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Polymyalgia rheumatica and giant-cell arteritis</strong></p>
+<ul>
+<li>Imaging in PMR: bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis on ultrasound or MRI are the most characteristic findings. In GCA, ultrasound of the temporal and axillary arteries and large-vessel imaging increasingly replace temporal artery biopsy. <span class="hams-cite">(Ham's p. 423)</span></li>
+<li>PMR: prednisone <strong>15–20 mg</strong> daily; relapse is likelier in women, with ESR above <strong>40 mm/h</strong>, or with peripheral arthritis. The taper takes <strong>12–18 months</strong>: a first reduction within <strong>4–8 weeks</strong>, then <strong>1 mg</strong> a month. Sarilumab (IL-6 blocker) is approved for refractory PMR. <span class="hams-cite">(Ham's p. 427)</span></li>
+<li>GCA: prednisone <strong>1 mg/kg</strong> for <strong>4–8 weeks</strong>, IV glucocorticoid first if there is transient or permanent visual loss, diplopia, TIA or stroke; treatment usually lasts <strong>1–3 years</strong>. Consider <em>Pneumocystis</em> as well as osteoporosis prophylaxis; with tocilizumab the right duration is unknown given the long-term aortic aneurysm risk. <span class="hams-cite">(Ham's p. 427)</span></li>
+</ul>
+</div>

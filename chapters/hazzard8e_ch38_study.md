@@ -137,3 +137,46 @@ Past-exam questions linked to this chapter (1):
 <details class="study-self-check"><summary>How much more sexual dysfunction occurred with finasteride than placebo, and how do 5-alpha-reductase inhibitors affect prostate-specific antigen (PSA)?</summary>Sexual dysfunction with finasteride was <strong>8% greater than placebo</strong> (absolute difference); 5-alpha-reductase inhibitors can cause decreased libido and impotence. They <strong>decrease PSA by 40% to 60%</strong> in the first year (<a href="?chapter=38#p567">p567</a>).</details>
 
 <details class="study-self-check"><summary>When should surgery be considered for benign prostatic hyperplasia?</summary>For <strong>moderate to severe symptoms (American Urological Association Symptom Index more than 8)</strong> when appropriate medical management has failed or the patient <strong>wishes to avoid daily medications</strong>; transurethral resection of the prostate (TURP) remains the gold standard (<a href="?chapter=38#p568">p568</a>).</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch28">Ham's chapter 28: Genitourinary Disorders in Older Men and Sexual Health in Older Adults</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>LUTS epidemiology</strong></p>
+<ul>
+<li>LUTS affect up to <strong>62.5%</strong> of men over 40 and <strong>80.7%</strong> of men <strong>60</strong> and older; storage symptoms (<strong>51.3%</strong>) are reported more than voiding (<strong>25.7%</strong>) or postvoiding (<strong>16.9%</strong>) symptoms. <span class="hams-cite">(Ham's p. 279)</span></li>
+<li>Community-dwelling older men with LUTS have more phenotypic frailty, mobility and ADL limitation, life-space restriction, falls with or without fracture, and death; the direction of the association is unclear. <span class="hams-cite">(Ham's p. 279)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>OAB drugs in men</strong></p>
+<ul>
+<li>Antimuscarinics can be combined safely with alpha-blockers: retention risk was about <strong>3%</strong> in men with a postvoid residual <strong>&lt; 250 mL</strong>. Antimuscarinic <em>monotherapy</em> for BPH-related LUTS has shown no clinical benefit. <span class="hams-cite">(Ham's p. 282)</span></li>
+<li>Mirabegron monotherapy has efficacy similar to antimuscarinics with less dry mouth, constipation and retention; after inadequate monotherapy, <strong>solifenacin 5 mg</strong> plus <strong>mirabegron 25 or 50 mg</strong> gives added efficacy. Refractory OAB: refer for intradetrusor onabotulinumtoxin A. <span class="hams-cite">(Ham's p. 282)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>BPH drugs</strong></p>
+<ul>
+<li>Men planning cataract surgery should <strong>delay starting an alpha-blocker until after surgery</strong>; IFIS (worst with tamsulosin) can occur <strong>more than 1 year</strong> after tamsulosin is stopped. <span class="hams-cite">(Ham's p. 282)</span></li>
+<li>The five alpha-1 blockers (terazosin, doxazosin, tamsulosin, alfuzosin, silodosin) are equally effective and all once daily; <strong>alfuzosin</strong> is less likely to cause ejaculatory dysfunction. <span class="hams-cite">(Ham's p. 282)</span></li>
+<li>5-alpha-reductase inhibitors work best in larger prostates (text <strong>&gt; 30 g</strong>; table <strong>&gt; 40 g</strong>). Finasteride suppresses prostatic VEGF and can reduce or stop recurrent BPH-related hematuria; preoperative use to cut surgical bleeding is unproven. <span class="hams-cite">(Ham's p. 282–283)</span></li>
+<li>5-ARIs lower PSA by about <strong>50%</strong>; men under prostate cancer surveillance need a <strong>new baseline PSA after 6 months</strong>. Pregnant women must not handle the tablets (risk to a male fetus). <span class="hams-cite">(Ham's p. 282)</span></li>
+<li>Daily tadalafil improves IPSS and erectile function but not peak urinary flow; added to an alpha-blocker it raises peak flow beyond the alpha-blocker alone. <span class="hams-cite">(Ham's p. 284)</span></li>
+<li>A <strong>2024 Cochrane review</strong> (<strong>27</strong> RCTs, <strong>4656</strong> men) found <em>Serenoa repens</em> (saw palmetto) monotherapy does not improve urinary symptoms or maximum flow versus placebo; Ham's grades it X (evidence of ineffectiveness or harm). <span class="hams-cite">(Ham's p. 283–284)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>BPH surgery</strong></p>
+<ul>
+<li>Open (simple) prostatectomy is reserved for large (<strong>&gt; 80–150 g</strong>) to very large (<strong>&gt; 150 g</strong>) glands; robot-assisted simple prostatectomy reduces its morbidity. <span class="hams-cite">(Ham's p. 284)</span></li>
+<li>Prostatic urethral lift: a protruding <strong>median lobe</strong> is a contraindication; it spares erectile and ejaculatory function and does not limit later TURP. The 2021 AUA guideline restricts prostatic artery embolization to clinical trials. <span class="hams-cite">(Ham's p. 284)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prostatitis: classification and diagnosis</strong></p>
+<ul>
+<li>Lifetime prostatitis approaches <strong>25%</strong> in men over <strong>65</strong>. NIH categories: <strong>I</strong> acute bacterial, <strong>II</strong> chronic bacterial, <strong>III</strong> CP/CPPS (inflammatory or noninflammatory), <strong>IV</strong> asymptomatic inflammatory (needs no treatment). <span class="hams-cite">(Ham's p. 278–285)</span></li>
+<li>Bacterial prostatitis (chronic = at least <strong>3 months</strong>) is only about <strong>10%</strong> of prostatitis; about <strong>90%</strong> of symptomatic patients have CP/CPPS. Acute prostatitis lacks the flank pain, nausea and vomiting of pyelonephritis. <span class="hams-cite">(Ham's p. 285)</span></li>
+<li>Chronic bacterial prostatitis: recurrent UTIs with the <strong>same organism</strong> (usually E. coli, another gram-negative or enterococcus); it is the most frequent cause of recurrent UTI in men. Cultures between episodes help locate the prostatic nidus. <span class="hams-cite">(Ham's p. 285–286)</span></li>
+<li>The <strong>two-glass</strong> pre- and post-prostatic-massage urine test is as accurate as the four-glass test. In acute bacterial prostatitis, prostatic massage is <strong>contraindicated</strong> (bacteremia and sepsis risk). <span class="hams-cite">(Ham's p. 285–286)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prostatitis: treatment</strong></p>
+<ul>
+<li>Acute bacterial prostatitis: if serious, high-dose parenteral broad-spectrum penicillin, third-generation cephalosporin or fluoroquinolone (± aminoglycoside); oral fluoroquinolone or TMP-SMX; cover multidrug-resistant organisms after a urologic procedure; treat <strong>2–4 weeks</strong>. <span class="hams-cite">(Ham's p. 286)</span></li>
+<li>Chronic bacterial prostatitis: <strong>2 weeks</strong> of oral fluoroquinolone or TMP-SMX, continued only if pretreatment cultures are positive and/or there is benefit, for a total of <strong>4–6 weeks</strong>. <span class="hams-cite">(Ham's p. 286)</span></li>
+<li>CP/CPPS: quantify with the <strong>NIH-CPSI</strong>; classify with <strong>UPOINT</strong> (urinary, psychosocial, organ-specific, infection, neurologic/systemic, tenderness) to choose multimodal therapy: analgesics, anti-inflammatories, antibiotics, alpha-blockers, physiotherapy, acupuncture, CBT, extracorporeal shockwave therapy. <span class="hams-cite">(Ham's p. 286)</span></li>
+</ul>
+</div>
