@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v541",
+      "version": "v542",
       "date": "2026-12-08",
       "changes": [
         "Study pages (v2 format), Key numbers, and Cram panels: Thyroid Diseases, Valvular Heart Disease, Constipation, Cardiac Arrhythmias, and Osteoarthritis"
+      ]
+    },
+    {
+      "version": "v541",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Substance Use and Disorders, Transitions of Care, Effective Communication Strategies For Patients with Serious Illness, and Sexuality, Sexual Function, and the Aging Woman"
       ]
     },
     {
