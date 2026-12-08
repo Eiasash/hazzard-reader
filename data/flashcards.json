@@ -5001,7 +5001,7 @@
     "id": "ch88-depression-poor-intake",
     "chapter": "88",
     "front": "An older patient receiving treatment for advanced lung cancer has poor appetite and confirmed depression. Which antidepressant addresses both concerns?",
-    "back": "Mirtazapine may improve mood and appetite and can also help sleep. Look for other treatable impediments to eating, such as pain, nausea and constipation. Hazzard 8e, p. 1392.",
+    "back": "Mirtazapine may improve mood and appetite and can also help sleep. Look for other treatable impediments to eating, such as pain, nausea and constipation. Hazzard 8e, p. 1392. For cancer anorexia without depression, mirtazapine was ineffective in a randomized trial (Harrison 22e, p. 509).",
     "page": 1392,
     "anchor": "exam-p1392-mcq-1d48795cfd7c82a0d2603459",
     "questionIds": [
@@ -5023,7 +5023,7 @@
     "id": "ch88-depression-with-cardiac-disease",
     "chapter": "88",
     "front": "A patient with cancer, ischemic heart disease, prostatic enlargement and glaucoma has depression. Appetite and sleep are preserved. Which drug class is first-line?",
-    "back": "An SSRI such as sertraline. A tricyclic adds anticholinergic and cardiac effects, important in this clinical profile. Hazzard 8e, p. 1392.",
+    "back": "An SSRI such as sertraline. A tricyclic adds anticholinergic and cardiac effects, important in this clinical profile. Hazzard 8e, p. 1392. Avoid paroxetine among SSRIs because it is strongly anticholinergic (p. 930; 2023 AGS Beers Criteria).",
     "page": 1392,
     "anchor": "exam-p1392-mcq-3f018bbcbb31f1f29b15dfb4",
     "questionIds": [
@@ -5303,7 +5303,7 @@
     "id": "ch72-dialysis-close-person",
     "chapter": "72",
     "front": "האם די בבקשת הבת כדי להימנע מדיאליזה באביה שאינו יכול להחליט?",
-    "back": "יש לקבוע שהחולה עומד בתנאי החוק. בהעדר הנחיות תקפות, החלטת מיופה כוח או ועדה לפי §5(ב), הרופא האחראי קובע את רצונו על פי הצהרה מפורשת של אדם קרוב המכיר אותו היטב. בהעדר הצהרה כזו נשקלת עמדת אפוטרופוס שהוא אדם קרוב, אם מונה (§5(ג)). עצם בקשתה של הבת אינה מספיקה. חוק החולה הנוטה למות, §§3, 5, 8, 9, 16.",
+    "back": "יש לקבוע שהחולה עומד בתנאי החוק. בהעדר הנחיות תקפות, החלטת מיופה כוח או ועדה לפי סעיף 5(ב), הרופא האחראי קובע את רצונו על פי הצהרה מפורשת של אדם קרוב המכיר אותו היטב. בהעדר הצהרה כזו נשקלת עמדת אפוטרופוס שהוא אדם קרוב, אם מונה (סעיף 5(ג)). עצם בקשתה של הבת אינה מספיקה. חוק החולה הנוטה למות, סעיפים 3, 5, 8, 9, 16.",
     "page": 60,
     "anchor": "ch72-il-close-person",
     "questionIds": [
@@ -5352,7 +5352,7 @@
   {
     "id": "ch72-defibrillation-pacing",
     "chapter": "72",
-    "front": "איזו פעולה ב־ICD ניתן לנטרל בסוף החיים בלי להפסיק קיצוב בסיסי?",
+    "front": "איזו פעולה בדפיברילטור מושתל (ICD) ניתן לנטרל בסוף החיים בלי להפסיק קיצוב בסיסי?",
     "back": "אפשר לנטרל שוקים עתידיים לפי רצון החולה ותנאי החוק. הקיצוב יכול להימשך. כך ניתן למנוע שוקים כואבים בלי להפסיק קיצוב רציף במטופל התלוי בו. הר״י, כיבוי דפיברילטור מושתל, עמ׳ 3–4.",
     "page": 3,
     "anchor": "ch72-il-icd",
@@ -5420,7 +5420,7 @@
     "id": "ch72-palliative-sedation",
     "chapter": "72",
     "front": "What makes sedation for refractory suffering proportionate?",
-    "back": "The goal is relief. After interdisciplinary assessment, reduce consciousness only as much and for as long as needed, checking whether distress has improved. Hazzard 8e, pp. 1105–1106.",
+    "back": "The goal is symptom relief, not hastening death. After interdisciplinary assessment, reduce consciousness proportionally with titrated sedatives (such as midazolam in 2024 EAPC guidance) only as deeply and as long as needed, reassessing distress. Hazzard 8e, pp. 1105–1106.",
     "page": 1105,
     "anchor": "ch72-sedation",
     "questionIds": [
@@ -5535,7 +5535,7 @@
     "page": 1505,
     "anchor": "ch95-bone-protection",
     "front": "Which intravenous bisphosphonate can prevent additional skeletal events after a myeloma-related vertebral fracture?",
-    "back": "Pamidronate inhibits bone resorption even when calcium is normal. Assess renal function. Denosumab is also an oncology option at the appropriate regimen. Hazzard 8e, p. 1505.",
+    "back": "Pamidronate inhibits bone resorption even when calcium is normal. Assess renal function. Denosumab (oncology regimen 120 mg SC every 4 weeks, not the osteoporosis dose) is an alternative when renal impairment contraindicates bisphosphonates. Hazzard 8e, p. 1505.",
     "questionIds": [
       "mcq-7f65ec8a88d55d3dce770791"
     ],
@@ -12102,7 +12102,7 @@
     "id": "ch88-study-recall-1",
     "chapter": "88",
     "front": "What two summary statistics from the National Cancer Institute establish cancer as a disease of aging?",
-    "back": "Over 60% of newly diagnosed malignant tumors and 70% of all cancer deaths occur in persons 65 years or older (p1381).",
+    "back": "More than 60% of newly diagnosed malignant tumors and 70% of all cancer deaths in the United States occur in people aged 65 years or older (p1381).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-1"
@@ -12114,8 +12114,8 @@
   {
     "id": "ch88-study-recall-2",
     "chapter": "88",
-    "front": "How can loss of telomere function promote malignancy, and when has telomere shortening been measured?",
-    "back": "Loss of chromosome-end protection can promote genomic instability. The chapter describes functional decline from age 30 at about 1% per year (p1383). Leukocyte measurements show that shortening is already present in early childhood and proceeds at an age-dependent rate (not from this chapter).",
+    "front": "How can loss of telomere function promote malignancy, and when does telomere shortening actually begin?",
+    "back": "Loss of chromosome-end protection promotes genomic instability and oncogenic or tumor-suppressor mutations. The chapter describes functional decline from age 30 at about 1% per year (p1383), whereas Harrison 22e (p. 531) and leukocyte studies (Frenck et al., 1998) show shortening begins from birth, with rapid loss in early childhood (>1 kb/year) and an age-dependent rate thereafter.",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-2"
@@ -12127,8 +12127,8 @@
   {
     "id": "ch88-study-recall-4",
     "chapter": "88",
-    "front": "In the New Mexico study of 800 patients over 65, what fraction were asymptomatic at cancer detection, and what fraction delayed seeking care at least 1 year?",
-    "back": "Only 29% were asymptomatic at detection; 7.4% delayed seeking care for at least 1 year (p1385).",
+    "front": "In the New Mexico study of 800 patients over 65, what fraction were asymptomatic at detection and what fraction delayed care for at least 1 year?",
+    "back": "Only 29% were asymptomatic at detection (48% presented within 2 months), while 19% delayed at least 12 weeks and 7.4% delayed at least 1 year (p1385).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-4"
@@ -12140,8 +12140,8 @@
   {
     "id": "ch88-study-recall-5",
     "chapter": "88",
-    "front": "Does malignant melanoma present at a more or less advanced stage in older patients, and how does this compare with lung cancer?",
-    "back": "Melanoma presents with more advanced-stage, deeper-penetrating local disease in older patients; lung cancer shows the opposite pattern, with older patients more often presenting with localized disease (p1385).",
+    "front": "How does stage at presentation in older adults differ between malignant melanoma and lung cancer?",
+    "back": "Malignant melanoma consistently presents with more advanced, deeper-penetrating local disease in older adults, whereas lung cancer shows the opposite pattern, presenting more often as localized disease (p1385).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-5"
@@ -12153,8 +12153,8 @@
   {
     "id": "ch88-study-recall-6",
     "chapter": "88",
-    "front": "Why does breast cancer tend to behave more indolently in older women biologically, and does this translate into better overall survival?",
-    "back": "Older women have a higher frequency of ER-positive tumors and longer tumor doubling times (both favorable prognostic features), but overall cancer-related survival is still lower in older women (p1385).",
+    "front": "Why does breast cancer appear biologically more indolent in older women, and does this translate into better survival?",
+    "back": "Older women have a higher frequency of estrogen receptor-positive tumors and longer tumor doubling times, but overall cancer-related survival is still lower in older women (p1385).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-6"
@@ -12166,8 +12166,8 @@
   {
     "id": "ch88-study-recall-8",
     "chapter": "88",
-    "front": "On the CARG chemotherapy-toxicity risk model, what toxicity rates correspond to the low, intermediate, and high risk-point tiers?",
-    "back": "Low risk (0–5 points): 30% toxicity. Intermediate (6–9 points): 52%. High (10–19 points): 83% (p1388).",
+    "front": "On the CARG chemotherapy-toxicity model, what grade 3 to 5 toxicity rates correspond to the low, intermediate, and high risk-point tiers?",
+    "back": "Low risk (0–5 points): 30%. Intermediate (6–9 points): 52%. High (10–19 points): 83% (p1388).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-8"
@@ -12180,7 +12180,7 @@
     "id": "ch88-study-recall-9",
     "chapter": "88",
     "front": "On the CRASH score, what hematologic and nonhematologic toxicity rates were seen in high-risk versus low-risk patients?",
-    "back": "High-risk: 100% hematologic, 93% nonhematologic toxicity. Low-risk: 7% hematologic, 33% nonhematologic toxicity (p1388).",
+    "back": "High-risk: 100% hematologic and 93% nonhematologic toxicity. Low-risk: 7% hematologic and 33% nonhematologic toxicity (p1388).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-9"
@@ -12192,8 +12192,8 @@
   {
     "id": "ch88-study-recall-12",
     "chapter": "88",
-    "front": "What T-score thresholds trigger bone-directed therapy in an older patient on aromatase-inhibitor therapy?",
-    "back": "T-score less than −2.0 SD alone, OR less than −1.5 SD with one additional risk factor, OR two or more risk factors (without bone mineral density) (p1390).",
+    "front": "What thresholds trigger bone-directed therapy in an older woman taking an aromatase inhibitor?",
+    "back": "A T-score less than −2.0 SD alone, or less than −1.5 SD with one additional risk factor, or two or more risk factors without bone mineral density testing (p1390; confirmed by Hadji et al., 2017).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-12"
@@ -12205,8 +12205,8 @@
   {
     "id": "ch88-study-recall-14",
     "chapter": "88",
-    "front": "What proportion of allogeneic HSCT recipients develop delirium, and how does historical age eligibility for allogeneic versus autologous SCT differ?",
-    "back": "Up to 50% develop delirium. Allogeneic SCT was historically limited to patients under age 50, while autologous SCT has been performed in fit patients over age 70 (p1391).",
+    "front": "What proportion of allogeneic HSCT recipients develop delirium, and how did historical age limits differ for allogeneic versus autologous transplantation?",
+    "back": "Up to 50% develop delirium. Allogeneic transplantation was historically limited to patients younger than 50 years, whereas autologous transplantation has been performed in fit patients older than 70 years (p1391).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-14"
@@ -12218,8 +12218,8 @@
   {
     "id": "ch88-study-recall-15",
     "chapter": "88",
-    "front": "By 2040, what proportion of US cancer survivors are projected to be 65 or older, and 75 or older?",
-    "back": "73% are projected to be 65 or older, and almost 50% are projected to be 75 or older, out of a projected 26 million total survivors (p1393).",
+    "front": "By 2040, how many US cancer survivors are projected, and what fractions will be aged 65+ and 75+?",
+    "back": "26 million US cancer survivors are projected by 2040, with 73% aged 65 or older and almost 50% aged 75 or older (p1393).",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-15"
@@ -12232,7 +12232,7 @@
     "id": "ch0-study-1",
     "chapter": "law",
     "front": "חולה כשיר, נוטה למות, מסרב לאכול ולשתות. מה על הצוות לעשות ראשית?",
-    "back": "לכבד את רצונו ולהימנע מטיפול רפואי בו (§15(א)); בנפרד, לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (אף באמצעים מלאכותיים), טיפולים שגרתיים למחלות בו-זמניות/רקע וטיפול מקל (§15(ב)).",
+    "back": "לכבד את רצונו ולהימנע מטיפול רפואי בו (סעיף 15(א)); בנפרד, לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (אף באמצעים מלאכותיים), טיפולים שגרתיים למחלות בו-זמניות/רקע וטיפול מקל (סעיף 15(ב)).",
     "questionIds": [],
     "recallKeys": [
       "laws:1"
@@ -12260,7 +12260,7 @@
     "id": "ch0-study-3",
     "chapter": "law",
     "front": "חולה בשלב סופי, לא-כשיר, \"נקבע\" שאינו רוצה שחייו יוארכו. מתי מותר להימנע ממתן נוזלים?",
-    "back": "רק אם הרופא האחראי קבע שמתן הנוזלים עצמו גורם סבל או נזק לחולה (§17) — לא סתם על סמך \"רצונו\".",
+    "back": "רק אם הרופא האחראי קבע שמתן הנוזלים עצמו גורם סבל או נזק לחולה (סעיף 17) — לא סתם על סמך \"רצונו\".",
     "questionIds": [],
     "recallKeys": [
       "laws:3"
@@ -12273,8 +12273,8 @@
   {
     "id": "ch0-study-4",
     "chapter": "law",
-    "front": "מהו ההבדל המשפטי בין §16 ל-§17?",
-    "back": "§16 חל על חולה נוטה למות שאינו בשלב סופי — אין להימנע מטיפול נלווה בשל רצונו שנקבע; כשיש התוויית נגד רפואית להזנה יש לפעול בהתאם לשיקול הרפואי הפרטני. §17 הוא חריג ל-§16(ב) עבור חולה בשלב סופי (בשניהם: חולה לא-כשיר, הסובל סבל משמעותי, שנקבע לגביו שאינו רוצה שחייו יוארכו) — יש להימנע (בהתאם לרצונו שנקבע) גם מטיפול נלווה, כולל מזון, אך נוזלים עדיין מוגנים — אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק.",
+    "front": "מהו ההבדל המשפטי בין סעיף 16 לסעיף 17?",
+    "back": "סעיף 16 חל על חולה נוטה למות שאינו בשלב סופי — אין להימנע מטיפול נלווה בשל רצונו שנקבע; כשיש התוויית נגד רפואית להזנה יש לפעול בהתאם לשיקול הרפואי הפרטני. סעיף 17 הוא חריג לסעיף 16(ב) עבור חולה בשלב סופי (בשניהם: חולה לא-כשיר, הסובל סבל משמעותי, שנקבע לגביו שאינו רוצה שחייו יוארכו) — יש להימנע (בהתאם לרצונו שנקבע) גם מטיפול נלווה, כולל מזון, אך נוזלים עדיין מוגנים — אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק.",
     "questionIds": [],
     "recallKeys": [
       "laws:4"
@@ -12288,7 +12288,7 @@
     "id": "ch0-study-5",
     "chapter": "law",
     "front": "מטופל בגיר אינו כשיר להבין בענייניו הרפואיים, זקוק לטיפול דחוף, ואין לו מיופה כוח או אפוטרופוס לענייניו הרפואיים. מי רשאי להסכים לטיפול הדחוף?",
-    "back": "מקבל החלטות זמני — אדם בגיר שמאושר בכתב על ידי עובד סוציאלי במוסד הרפואי (באישור מנהל המוסד או מי שהסמיך, ובקופת חולים באישור הרופא המחוזי או מי שהסמיך), כאשר מומחה במוסד המטפל קבע שיש דחיפות ושהמטופל אינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות; הסדר זה אינו חל על אשפוז פסיכיאטרי או על החלטות לפי חוק החולה הנוטה למות, לפי סדר הקדימויות בסעיף 14ב ובכפוף לחריג בסעיף 14ב(ה) למי ששמו נקוב בייפוי כוח שטרם נכנס לתוקף או בהנחיות מקדימות למינוי אפוטרופוס לפי §35א לחוק הכשרות המשפטית, בתנאי שיפעל לטובת המטופל, נתן הסכמה והצהרה בכתב והמטופל לא הביע התנגדות לאישורו (§14א(ב)(4)–(6)).",
+    "back": "מקבל החלטות זמני — אדם בגיר שמאושר בכתב על ידי עובד סוציאלי במוסד הרפואי (באישור מנהל המוסד או מי שהסמיך, ובקופת חולים באישור הרופא המחוזי או מי שהסמיך), כאשר מומחה במוסד המטפל קבע שיש דחיפות ושהמטופל אינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות; הסדר זה אינו חל על אשפוז פסיכיאטרי או על החלטות לפי חוק החולה הנוטה למות, לפי סדר הקדימויות בסעיף 14ב ובכפוף לחריג בסעיף 14ב(ה) למי ששמו נקוב בייפוי כוח שטרם נכנס לתוקף או בהנחיות מקדימות למינוי אפוטרופוס לפי סעיף 35א לחוק הכשרות המשפטית, בתנאי שיפעל לטובת המטופל, נתן הסכמה והצהרה בכתב והמטופל לא הביע התנגדות לאישורו (סעיף 14א(ב)(4)–(6)).",
     "questionIds": [],
     "recallKeys": [
       "laws:5"
@@ -12302,7 +12302,7 @@
     "id": "ch0-study-6",
     "chapter": "law",
     "front": "מהו סדר הקדימויות למקבל החלטות זמני?",
-    "back": "כשאין מסמך קודם חל סדר הקדימויות: בני משפחה בגירים לפי הסדר: בן זוג, ילד, הורה, אח (§14ב). בהסכמת בני המשפחה הקודמים בסדר הקדימויות ובני אותו מדרג, אפשר לבחור אחד או יותר מבני המשפחה המנויים בסעיף ולסכם אם יחליטו יחד או לחוד (§14ב(ד)). ייפוי כוח מתמשך שהופקד וטרם נכנס לתוקף, או מועמד בהנחיות מקדימות למינוי אפוטרופוס, מקנה קדימות לאדם ששמו נקבע, בכפוף לתנאי §14א.",
+    "back": "כשאין מסמך קודם חל סדר הקדימויות: בני משפחה בגירים לפי הסדר: בן זוג, ילד, הורה, אח (סעיף 14ב). בהסכמת בני המשפחה הקודמים בסדר הקדימויות ובני אותו מדרג, אפשר לבחור אחד או יותר מבני המשפחה המנויים בסעיף ולסכם אם יחליטו יחד או לחוד (סעיף 14ב(ד)). ייפוי כוח מתמשך שהופקד וטרם נכנס לתוקף, או מועמד בהנחיות מקדימות למינוי אפוטרופוס, מקנה קדימות לאדם ששמו נקבע, בכפוף לתנאי סעיף 14א.",
     "questionIds": [],
     "recallKeys": [
       "laws:6"
@@ -12316,7 +12316,7 @@
     "id": "ch0-study-7",
     "chapter": "law",
     "front": "כמה זמן בתוקף אישור מקבל החלטות זמני?",
-    "back": "שישה חודשים מיום שניתן (§14א(ג)).",
+    "back": "שישה חודשים מיום שניתן (סעיף 14א(ג)).",
     "questionIds": [],
     "recallKeys": [
       "laws:7"
@@ -12330,7 +12330,7 @@
     "id": "ch0-study-8",
     "chapter": "law",
     "front": "מטופל מינה מיופה כוח מתמשך הכולל ענייניו האישיים. יש למטופל גם בן זוג. מי מקבל החלטות רפואיות אם המטופל אינו כשיר?",
-    "back": "אם ייפוי הכוח כולל סמכות רפואית ונכנס לתוקף, מיופה הכוח מחליט בגדר הסמכות שניתנה לו. אם ייפוי הכוח רק הופקד וטרם נכנס לתוקף, אישור מקבל החלטות זמני לטיפול דחוף יינתן לאדם ששמו פורט בייפוי הכוח, על אף סדר הקדימויות, ולא לבן הזוג (§14ב(ה)), בכפוף לתנאי §14א, ולפעול במקביל להפעלת ייפוי הכוח.",
+    "back": "אם ייפוי הכוח כולל סמכות רפואית ונכנס לתוקף, מיופה הכוח מחליט בגדר הסמכות שניתנה לו. אם ייפוי הכוח רק הופקד וטרם נכנס לתוקף, אישור מקבל החלטות זמני לטיפול דחוף יינתן לאדם ששמו פורט בייפוי הכוח, על אף סדר הקדימויות, ולא לבן הזוג (סעיף 14ב(ה)), בכפוף לתנאי סעיף 14א, ולפעול במקביל להפעלת ייפוי הכוח.",
     "questionIds": [],
     "recallKeys": [
       "laws:8"
@@ -12344,7 +12344,7 @@
     "id": "ch0-study-9",
     "chapter": "law",
     "front": "מיופה כוח מתמשך מוסמך להחליט על אימוץ ילד של הממנה?",
-    "back": "לא. מתן הסכמה למסירת ילד לאימוץ אסור באופן מוחלט על מיופה כוח, ללא יוצא מן הכלל (§32ו(ב)(3)).",
+    "back": "לא. מתן הסכמה למסירת ילד לאימוץ אסור באופן מוחלט על מיופה כוח, ללא יוצא מן הכלל (סעיף 32ו(ב)(3)).",
     "questionIds": [],
     "recallKeys": [
       "laws:9"
@@ -12358,7 +12358,7 @@
     "id": "ch0-study-10",
     "chapter": "law",
     "front": "מיופה כוח מתמשך רוצה לתת תרומה של 150,000 ש\"ח בשם הממנה. מותר?",
-    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש\"ח (§32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (§32ו(ד)(6), §74א). לפי §74א הבקשה מוגשת לאפוטרופוס הכללי, הרשאי לאשרה; במקרים שהסעיף קובע היא מועברת להכרעת בית המשפט.",
+    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש\"ח (סעיף 32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (סעיף 32ו(ד)(6), סעיף 74א). לפי סעיף 74א הבקשה מוגשת לאפוטרופוס הכללי, הרשאי לאשרה; במקרים שהסעיף קובע היא מועברת להכרעת בית המשפט.",
     "questionIds": [],
     "recallKeys": [
       "laws:10"
@@ -12372,7 +12372,7 @@
     "id": "ch0-study-11",
     "chapter": "law",
     "front": "הממנה נתן ייפוי כוח מתמשך הכולל הסמכה להסכים לאשפוז פסיכיאטרי. במועד הבקשה בפועל, הממנה (שאינו כשיר להביע רצון מפורט) מפגין סימני התנגדות ברורים. תקפה ההסכמה?",
-    "back": "לא, ככלל — הסכמת מיופה כוח לפי סעיף זה אינה תקפה אם הממנה מתנגד בעת שהתבקשה ההסכמה, אלא אם ייפוי הכוח לעניין זה נחתם גם בפני פסיכיאטר והממנה הסמיך במפורש את מיופה הכוח לתת הסכמה למרות התנגדותו; וגם אז — לא לאשפוז העולה על 48 שעות, ולא אם הממנה מסוגל באותה עת לתת הסכמה מדעת (§32ו(ג)(2)(ב)-(ד)).",
+    "back": "לא, ככלל — הסכמת מיופה כוח לפי סעיף זה אינה תקפה אם הממנה מתנגד בעת שהתבקשה ההסכמה, אלא אם ייפוי הכוח לעניין זה נחתם גם בפני פסיכיאטר והממנה הסמיך במפורש את מיופה הכוח לתת הסכמה למרות התנגדותו; וגם אז — לא לאשפוז העולה על 48 שעות, ולא אם הממנה מסוגל באותה עת לתת הסכמה מדעת (סעיף 32ו(ג)(2)(ב)-(ד)).",
     "questionIds": [],
     "recallKeys": [
       "laws:11"
@@ -12385,8 +12385,8 @@
   {
     "id": "ch0-study-12",
     "chapter": "law",
-    "front": "מהו ההבדל בין \"הסכמה מדעת\" רגילה (§13-14) לבין הסכמה של מקבל החלטות זמני?",
-    "back": "הסכמה מדעת רגילה ניתנת ישירות על ידי מטופל כשיר, לאחר מסירת המידע הרפואי הדרוש לו באורח סביר לקבלת החלטה, בכפוף לחריג של ועדת האתיקה לפי סעיף 13(ד). מקבל החלטות זמני נותן הסכמה בשם מטופל שאינו מסוגל להבין בענייניו הרפואיים, ורק לאחר שווידאו זאת (§14א(ו)).",
+    "front": "מהו ההבדל בין \"הסכמה מדעת\" רגילה (סעיף 13-14) לבין הסכמה של מקבל החלטות זמני?",
+    "back": "הסכמה מדעת רגילה ניתנת ישירות על ידי מטופל כשיר, לאחר מסירת המידע הרפואי הדרוש לו באורח סביר לקבלת החלטה, בכפוף לחריג של ועדת האתיקה לפי סעיף 13(ד). מקבל החלטות זמני נותן הסכמה בשם מטופל שאינו מסוגל להבין בענייניו הרפואיים, ורק לאחר שווידאו זאת (סעיף 14א(ו)).",
     "questionIds": [],
     "recallKeys": [
       "laws:12"
@@ -12456,7 +12456,7 @@
     "id": "ch0-study-17",
     "chapter": "law",
     "front": "מטופל סיעודי המאושפז ב\"קוד\" משרד הבריאות בבית חולים גריאטרי זקוק כעת למעבר למחלקה סיעודית-מורכבת בשל צורך בהמודיאליזה סדירה. מי מחליט על שינוי הסטטוס?",
-    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלבנטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, §3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, §3.3).",
+    "back": "גריאטר המחוז, לאחר החלטת ועדת הסיווג בלשכת הבריאות המחוזית הרלבנטית — לא הצוות המטפל בבית החולים לבדו (נוהל 3.4.2, סעיף 3.5 — \"שינוי סטטוס\" כולל מעבר לסיעוד-מורכב; הנוהל חל על מאושפזים ב\"קוד\". וכן, לקבלה חדשה, \"סיווג\" כסיעודי/תשוש נפש על ידי הגריאטר המחוזי באמצעות ועדה — נוהל 01-09 בחוזר מינהל רפואה 20/2009, סעיף 3.3).",
     "questionIds": [],
     "recallKeys": [
       "laws:17"
@@ -13108,8 +13108,8 @@
   {
     "id": "ch95-study-recall-3",
     "chapter": "95",
-    "front": "Which patients with MDS are more likely to benefit from erythropoietin?",
-    "back": "Those with lower-risk scores, serum erythropoietin below 500 mU/mL, low transfusion requirements, and a shorter interval from diagnosis to treatment. (p1485)",
+    "front": "Which patients with MDS (myelodysplastic syndromes) are more likely to benefit from erythropoietin?",
+    "back": "Those with lower-risk IPSS-R scores, serum erythropoietin below 500 mU/mL, a low transfusion requirement, and a shorter interval from diagnosis to treatment (p1485).",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-3"
@@ -13122,7 +13122,7 @@
     "id": "ch95-study-recall-5",
     "chapter": "95",
     "front": "What is the lenalidomide-responsive cytogenetic MDS subset, and what cautions matter?",
-    "back": "Transfusion-dependent disease with deletion of the long arm of chromosome 5 as the sole abnormality; watch myelosuppression and adjust dosing for renal impairment. (p1486)",
+    "back": "Transfusion-dependent lower-risk MDS with isolated deletion of the long arm of chromosome 5 (5q– syndrome); monitor closely for myelosuppression and adjust dosing even for mild renal impairment (p1486).",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-5"
@@ -13134,8 +13134,8 @@
   {
     "id": "ch95-study-recall-7",
     "chapter": "95",
-    "front": "What is critical for successful oral TKI (tyrosine kinase inhibitor) treatment of CML?",
-    "back": "Daily adherence and careful response monitoring; polymerase chain reaction (PCR) provides sensitive molecular monitoring, and comorbid cardiac and thrombotic risks inform drug selection. (p1490)",
+    "front": "What is critical for successful oral TKI (tyrosine kinase inhibitor) treatment of CML (chronic myelogenous leukemia)?",
+    "back": "Daily adherence, careful molecular monitoring by PCR (polymerase chain reaction), and selecting the first-line agent based on concurrent cardiac, QT-prolongation, pulmonary, and thrombotic comorbidities (p1490).",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-7"
@@ -13147,8 +13147,8 @@
   {
     "id": "ch95-study-recall-10",
     "chapter": "95",
-    "front": "What BTK-inhibitor risks matter in an anticoagulated patient with CLL?",
-    "back": "Increased bleeding risk, plus cardiovascular toxicities such as atrial fibrillation, heart failure and hypertension. (p1491)",
+    "front": "What BTK (Bruton tyrosine kinase)-inhibitor risks matter in an anticoagulated or antiplatelet-treated patient with CLL?",
+    "back": "Increased bleeding risk (even with normal platelet counts, rising with concurrent antiplatelets or anticoagulants) plus cardiovascular toxicities including atrial fibrillation, heart failure, and hypertension (p1491, p1497).",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-10"
@@ -13160,8 +13160,8 @@
   {
     "id": "ch95-study-recall-11",
     "chapter": "95",
-    "front": "How should new anemia in CLL be evaluated for hemolysis?",
-    "back": "Reticulocyte count and direct Coombs testing help distinguish hemolysis from decreased marrow production. (p1492)",
+    "front": "How should new anemia in CLL (chronic lymphocytic leukemia) be evaluated for hemolysis?",
+    "back": "Obtain a reticulocyte count and direct Coombs (direct antiglobulin) testing (IgG and C3) to distinguish autoimmune hemolysis from decreased bone marrow production (p1492).",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-11"
@@ -13173,8 +13173,8 @@
   {
     "id": "ch95-study-recall-15",
     "chapter": "95",
-    "front": "How do renal dosing requirements differ for lenalidomide and bortezomib?",
-    "back": "Lenalidomide requires dose adjustment for renal insufficiency; bortezomib does not. (p1505)",
+    "front": "How do renal dosing requirements differ for lenalidomide and bortezomib in multiple myeloma?",
+    "back": "Lenalidomide is renally excreted and requires dose adjustment for renal insufficiency, whereas bortezomib does not require renal dose adjustment (p1505).",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-15"
@@ -16069,6 +16069,110 @@
     "fromRecall": true,
     "anchor": "p1078",
     "page": 1078
+  },
+  {
+    "id": "ch72-study-recall-1",
+    "chapter": "72",
+    "front": "What are the five steps of the CASES approach to an ethical dilemma, and what does the first step establish?",
+    "back": "Clarify, Assemble the relevant information, Synthesize, Explain the synthesis, Support the consultation process; the first step clarifies whether the dilemma is really about ethics (a conflict in values between stakeholders) or something else, such as a legal issue (pp1098–1099).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1098",
+    "page": 1098
+  },
+  {
+    "id": "ch72-study-recall-2",
+    "chapter": "72",
+    "front": "In the systematic review cited by the chapter, what proportion of cognitively intact and cognitively impaired people wanted to be told if they had dementia, and did disclosure increase depression or anxiety?",
+    "back": "91% of cognitively intact and 85% of cognitively impaired people wanted to know; a second study found no increase in depression or anxiety after learning of a dementia diagnosis (p1101).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1101",
+    "page": 1101
+  },
+  {
+    "id": "ch72-study-recall-3",
+    "chapter": "72",
+    "front": "What are the six steps of SPIKES for breaking bad news?",
+    "back": "Setting (private, quiet room, seating, minimal distractions), Perception (ask what they understand, correct misperceptions), Invitation (ask how much and what information they want), Knowledge (warning statement, plain language, pause), Emotions (acknowledge and validate empathetically), and Strategy and Summary (summarize, answer questions, agree on next steps) (p1102).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1102",
+    "page": 1102
+  },
+  {
+    "id": "ch72-study-recall-4",
+    "chapter": "72",
+    "front": "How do substituted judgment and best interest differ, and which takes precedence?",
+    "back": "In substituted judgment the surrogate relays the patient's known wishes (\"standing in her shoes\"); in best interest, used when wishes for the scenario are unknown, the surrogate objectively weighs risks, benefits, and burdens; when evidence of wishes exists, substituted judgment takes precedence (pp1102–1103).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1102",
+    "page": 1102
+  },
+  {
+    "id": "ch72-study-recall-5",
+    "chapter": "72",
+    "front": "How do United States clinical ethics and Israeli law compare withholding and withdrawing life-prolonging treatment?",
+    "back": "In United States clinical ethics, withholding and withdrawing are ethically equivalent (though withdrawing may be psychologically harder) (p1103). In Israel, Dying Patient Law section 21 prohibits stopping continuous life-sustaining treatment when stopping could cause death, while permitting withholding initiation and not renewing cyclic treatment (such as dialysis or future ICD shocks).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1103",
+    "page": 1103
+  },
+  {
+    "id": "ch72-study-recall-6",
+    "chapter": "72",
+    "front": "What is moral distress, and what does the crescendo of moral residue lead to?",
+    "back": "Moral distress occurs when someone or something prevents clinicians from doing what they believe is right, forcing action contrary to core values; with repeated episodes moral residue rises to a higher baseline, and this crescendo can lead to burnout and to clinicians leaving their positions or professions (p1100).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1100",
+    "page": 1100
+  },
+  {
+    "id": "ch72-study-recall-7",
+    "chapter": "72",
+    "front": "Under what four 2014 AAHPM conditions should palliative sedation be used, and on what three axes does it differ from euthanasia?",
+    "back": "(1) After careful interdisciplinary evaluation and treatment; (2) when non-sedating palliative treatments have failed or are very likely to fail; (3) where it is not expected to shorten time to death; and (4) only for the actual or expected duration of symptoms (p1105). It differs from euthanasia in intention, monitoring, and methods (p1106).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1105",
+    "page": 1105
+  },
+  {
+    "id": "ch72-study-recall-8",
+    "chapter": "72",
+    "front": "Who should make scarce-resource allocation decisions, and which ethical principle gains greater weight under scarcity?",
+    "back": "An interdisciplinary triage committee removed from front-line clinical care, with decisions subject to retrospective review; under scarcity justice outweighs autonomy, although unpressured advance care planning still respects autonomy (pp1109–1110).",
+    "questionIds": [],
+    "recallKeys": [
+      "72s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1109",
+    "page": 1109
   },
   {
     "id": "ch86-study-1",

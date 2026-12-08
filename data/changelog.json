@@ -2,17 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v518",
+      "version": "v519",
       "date": "2026-12-08",
       "changes": [
         "Ham's Primary Care Geriatrics 8e notes added at the end of the Study page in 60 chapters, with a link from the head of Book text; a private pack imported on this phone now joins the question bank (Harrison review questions) and the Study pages (Ham's tables and figures)"
       ]
     },
     {
-      "version": "v517",
+      "version": "v518",
       "date": "2026-12-08",
       "changes": [
-        "Explanations rewritten to teach: Biology of Aging and Longevity; Cardiac Arrhythmias; Perioperative Care: Evaluation and Management; Osteoarthritis"
+        "Explanations rewritten to teach: Israeli law, Hematologic Malignancies, Cancer and Aging, and Ethical Issues"
       ]
     },
     {
