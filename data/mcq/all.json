@@ -29460,7 +29460,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Hallucinations are nondelusional when the patient recognizes the sensory experience as unreal. **Formed visual hallucinations in a visually impaired patient with preserved insight, clear sensorium, and no cognitive decline or parkinsonism fit Charles Bonnet syndrome.**\n\n**A. Acute delirium.** Delirium causes an altered sensorium and level of consciousness, whereas this patient is alert.\n**B. Charles Bonnet syndrome.** Nondelusional visual hallucinations with preserved insight occur in ocular disorders and Charles Bonnet syndrome.\n**C. Psychotic disorder.** Hallucinations and delusions occur together in psychosis; here the patient recognizes the figures as unreal.\n**D. Dementia with Lewy bodies.** Although dementia with Lewy bodies causes recurrent well-formed visual hallucinations, it presents with cognitive impairment or fluctuations and extrapyramidal signs, which are absent here.\n\nReference · Hazzard 8e, pp. 141, 148.",
+    "explanation": "Hallucinations are perceptions without stimulation of the relevant sense organ; they are nondelusional when the patient recognizes the experience as unreal, and they occur with ocular and structural brain disorders, Charles Bonnet syndrome, epilepsy, narcolepsy and migraine. Charles Bonnet syndrome is complex, purely visual hallucinations in a person with partial or complete loss of vision, not explained by a mental or behavioural disorder, with awareness that the images are unreal; low vision, bilateral visual loss and older age are risk factors, and a 2025 meta-analysis found it in 10.2% of ophthalmic patients. **Vivid formed images that an alert, visually impaired person knows are unreal point to Charles Bonnet syndrome.**\n\nThree clues settle it: marked visual impairment, preserved insight (she knows the figures are not real) and a clear sensorium with no cognitive decline or extrapyramidal signs. Insight makes the hallucinations nondelusional, the visual loss explains them, and the normal cognition and motor examination remove the main alternative. Delirium, medication effects and neurodegenerative or focal causes are still considered before reassurance, and care is explanation, treatment of reversible visual loss and low-vision rehabilitation.\n\n**A. Acute delirium.** Delirium alters the sensorium and level of consciousness, with disturbed attention, an acute fluctuating course and often a disrupted sleep-wake cycle and frank psychosis; she is alert, with no cognitive change. It would be right if the figures came with new drowsiness or inattention in an acutely ill patient.\n**B. Charles Bonnet syndrome.** Complex visual hallucinations with preserved insight in a person with visual loss, without delirium, dementia or a psychiatric disorder: the defining pattern. Many patients fear dementia or madness, so a clear explanation of the cause is part of the treatment.\n**C. Psychotic disorder.** In psychosis hallucinations come together with delusions and insight is lacking; her hallucinations are nondelusional, purely visual and explained by her eyes. It would be right if she believed the figures were real and held other fixed false beliefs.\n**D. Dementia with Lewy bodies.** Recurrent well-formed visual hallucinations are an early sign of dementia with Lewy bodies, but probable disease needs a progressive dementia plus at least two core features: parkinsonism, cognitive fluctuations, rapid eye movement (REM) sleep behavior disorder and recurrent visual hallucinations. It would be right if the images came with cognitive decline, fluctuations or parkinsonism, all absent here.\n\nTrap: formed images of people or animals suggest Lewy body disease, but insight, eye disease and a normal cognitive and motor examination point to Charles Bonnet syndrome.\n\nReference · Hazzard 8e, pp. 141, 148, 879, 942. Harrison 22e, p. 3491. Dinarvand D et al., Charles Bonnet syndrome: epidemiology, clinical recognition, and management of an overlooked condition, Diseases 2026. Christoph SEG et al., The prevalence of Charles-Bonnet syndrome in ophthalmic patients: a systematic review and meta-analysis, Brain Res Bull 2025.",
     "ref": "Hazzard 8e, Ch 9 pp141–142; Ch 33, Low Vision",
     "images": [],
     "topic": 37,
@@ -29482,34 +29482,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Acute delirium.** Delirium causes an altered sensorium and level of consciousness, whereas this patient is alert."
+          "body": ". Acute delirium.** Delirium alters the sensorium and level of consciousness, with disturbed attention, an acute fluctuating course and often a disrupted sleep-wake cycle and frank psychosis; she is alert, with no cognitive change. It would be right if the figures came with new drowsiness or inattention in an acutely ill patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Charles Bonnet syndrome.** Nondelusional visual hallucinations with preserved insight occur in ocular disorders and Charles Bonnet syndrome."
+          "body": ". Charles Bonnet syndrome.** Complex visual hallucinations with preserved insight in a person with visual loss, without delirium, dementia or a psychiatric disorder: the defining pattern. Many patients fear dementia or madness, so a clear explanation of the cause is part of the treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Psychotic disorder.** Hallucinations and delusions occur together in psychosis; here the patient recognizes the figures as unreal."
+          "body": ". Psychotic disorder.** In psychosis hallucinations come together with delusions and insight is lacking; her hallucinations are nondelusional, purely visual and explained by her eyes. It would be right if she believed the figures were real and held other fixed false beliefs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dementia with Lewy bodies.** Although dementia with Lewy bodies causes recurrent well-formed visual hallucinations, it presents with cognitive impairment or fluctuations and extrapyramidal signs, which are absent here."
+          "body": ". Dementia with Lewy bodies.** Recurrent well-formed visual hallucinations are an early sign of dementia with Lewy bodies, but probable disease needs a progressive dementia plus at least two core features: parkinsonism, cognitive fluctuations, rapid eye movement (REM) sleep behavior disorder and recurrent visual hallucinations. It would be right if the images came with cognitive decline, fluctuations or parkinsonism, all absent here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Hallucinations are nondelusional when the patient recognizes the sensory experience as unreal. **Formed visual hallucinations in a visually impaired patient with preserved insight, clear sensorium, and no cognitive decline or parkinsonism fit Charles Bonnet syndrome.**\n"
+        "text": "Hallucinations are perceptions without stimulation of the relevant sense organ; they are nondelusional when the patient recognizes the experience as unreal, and they occur with ocular and structural brain disorders, Charles Bonnet syndrome, epilepsy, narcolepsy and migraine. Charles Bonnet syndrome is complex, purely visual hallucinations in a person with partial or complete loss of vision, not explained by a mental or behavioural disorder, with awareness that the images are unreal; low vision, bilateral visual loss and older age are risk factors, and a 2025 meta-analysis found it in 10.2% of ophthalmic patients. **Vivid formed images that an alert, visually impaired person knows are unreal point to Charles Bonnet syndrome.**\n\nThree clues settle it: marked visual impairment, preserved insight (she knows the figures are not real) and a clear sensorium with no cognitive decline or extrapyramidal signs. Insight makes the hallucinations nondelusional, the visual loss explains them, and the normal cognition and motor examination remove the main alternative. Delirium, medication effects and neurodegenerative or focal causes are still considered before reassurance, and care is explanation, treatment of reversible visual loss and low-vision rehabilitation.\n"
       },
       {
         "options": [
@@ -29532,7 +29532,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 141, 148."
+        "text": "\nTrap: formed images of people or animals suggest Lewy body disease, but insight, eye disease and a normal cognitive and motor examination point to Charles Bonnet syndrome.\n\nReference · Hazzard 8e, pp. 141, 148, 879, 942. Harrison 22e, p. 3491. Dinarvand D et al., Charles Bonnet syndrome: epidemiology, clinical recognition, and management of an overlooked condition, Diseases 2026. Christoph SEG et al., The prevalence of Charles-Bonnet syndrome in ophthalmic patients: a systematic review and meta-analysis, Brain Res Bull 2025."
       }
     ]
   },
@@ -238304,7 +238304,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "Hallucinations are perceptions without stimulation of the sense organ concerned; they are nondelusional when the patient recognizes the experience as unreal. They occur with ocular and structural brain disorders, in Charles Bonnet syndrome, epilepsy, narcolepsy and migraine. Charles Bonnet syndrome is complex, purely visual hallucinations in a person with partial or complete loss of vision, not explained by a mental or behavioral disorder, with awareness that the images are unreal; low vision, bilateral loss and advanced age are risk factors, and a meta-analysis found it in 10.2% of ophthalmic patients. **Formed visual hallucinations that the patient knows are unreal, in someone with eye disease, point to Charles Bonnet syndrome rather than psychosis or dementia.**\n\nAt 91, with macular degeneration and cataract, he sees people and animals at home and knows they are not real: insight, eye disease and purely visual phenomena make the diagnosis. His examination and vital signs are normal and nothing suggests disturbed attention. Delirium, neurodegenerative disease, medication effects and focal neurological causes should still be considered before he is reassured; care then rests on asking directly, a clear explanation, treating reversible visual impairment and rehabilitation.\n\n**A. Charles Bonnet syndrome.** Complex visual hallucinations with preserved insight in a man with retinal disease and cataract: the defining pattern. His fear of dementia is common, and a clear explanation of the cause is part of the treatment.\n**B. Lewy body disease.** Well-formed visual hallucinations (children, furry animals) are a prominent early sign of dementia with Lewy bodies, but probable disease needs a progressive dementia plus at least two core features: parkinsonism, cognitive fluctuations, REM sleep behavior disorder, recurrent visual hallucinations. He has hallucinations alone, without parkinsonism, fluctuations or dream enactment.\n**C. Delirium.** Delirium is a disturbance of attention and awareness with acute onset and a fluctuating course, an additional cognitive deficit and an underlying medical cause. He is alert, with normal vital signs and stable laboratory results, and describes his experiences coherently and with insight.\n**D. Schizophrenia.** In psychosis hallucinations come together with delusions; his are nondelusional and purely visual, with eye disease to explain them, and nothing else in the history suggests a psychotic disorder.\n\nTrap: visual hallucinations and a cube copied poorly suggest Lewy body disease, whose cognitive profile includes impaired drawing; but there the hallucinations come with a progressive dementia and other core features, and here insight and eye disease explain them.\n\nReference · Hazzard 8e, pp. 141, 879, 942. Harrison 22e, p. 196. Dinarvand D et al., Charles Bonnet syndrome: epidemiology, clinical recognition, and management of an overlooked condition, Diseases 2026. Christoph SEG et al., The prevalence of Charles-Bonnet syndrome in ophthalmic patients: a systematic review and meta-analysis, Brain Res Bull 2025.",
+    "explanation": "Hallucinations are perceptions without stimulation of the sense organ concerned; they are nondelusional when the patient recognizes the experience as unreal. They occur with ocular and structural brain disorders, in Charles Bonnet syndrome, epilepsy, narcolepsy and migraine. Charles Bonnet syndrome is complex, purely visual hallucinations in a person with partial or complete loss of vision, not explained by a mental or behavioral disorder, with awareness that the images are unreal; low vision, bilateral loss and advanced age are risk factors, and a meta-analysis found it in 10.2% of ophthalmic patients. **Formed visual hallucinations that the patient knows are unreal, in someone with eye disease, point to Charles Bonnet syndrome rather than psychosis or dementia.**\n\nAt 91, with macular degeneration and cataract, he sees people and animals at home and knows they are not real: insight, eye disease and purely visual phenomena make the diagnosis. His examination and vital signs are normal and nothing suggests disturbed attention. His Montreal Cognitive Assessment (MoCA) score of 26/30 is in the normal range (26 or more), so it does not by itself suggest dementia. Delirium, neurodegenerative disease, medication effects and focal neurological causes should still be considered before he is reassured; care then rests on asking directly, a clear explanation, treating reversible visual impairment and rehabilitation.\n\n**A. Charles Bonnet syndrome.** Complex visual hallucinations with preserved insight in a man with retinal disease and cataract: the defining pattern. His fear of dementia is common, and a clear explanation of the cause is part of the treatment.\n**B. Lewy body disease.** Well-formed visual hallucinations (children, furry animals) are a prominent early sign of dementia with Lewy bodies, but probable disease needs a progressive dementia plus at least two core features: parkinsonism, cognitive fluctuations, REM sleep behavior disorder, recurrent visual hallucinations. He has hallucinations alone, without parkinsonism, fluctuations or dream enactment.\n**C. Delirium.** Delirium is a disturbance of attention and awareness with acute onset and a fluctuating course, an additional cognitive deficit and an underlying medical cause. He is alert, with normal vital signs and stable laboratory results, and describes his experiences coherently and with insight.\n**D. Schizophrenia.** In psychosis hallucinations come together with delusions; his are nondelusional and purely visual, with eye disease to explain them, and nothing else in the history suggests a psychotic disorder.\n\nTrap: visual hallucinations and a cube copied poorly suggest Lewy body disease, whose cognitive profile includes impaired drawing; but there the hallucinations come with a progressive dementia and other core features, and here insight and eye disease explain them.\n\nReference · Hazzard 8e, pp. 122, 141, 879, 942, Table 8-4. Harrison 22e, p. 196. Dinarvand D et al., Charles Bonnet syndrome: epidemiology, clinical recognition, and management of an overlooked condition, Diseases 2026. Christoph SEG et al., The prevalence of Charles-Bonnet syndrome in ophthalmic patients: a systematic review and meta-analysis, Brain Res Bull 2025. Nasreddine ZS et al., The Montreal Cognitive Assessment, MoCA: a brief screening tool for mild cognitive impairment, J Am Geriatr Soc 2005.",
     "ref": "Hazzard 8e · p. 141",
     "images": [],
     "topic": 37,
@@ -238349,7 +238349,7 @@
     ],
     "explanationParts": [
       {
-        "text": "Hallucinations are perceptions without stimulation of the sense organ concerned; they are nondelusional when the patient recognizes the experience as unreal. They occur with ocular and structural brain disorders, in Charles Bonnet syndrome, epilepsy, narcolepsy and migraine. Charles Bonnet syndrome is complex, purely visual hallucinations in a person with partial or complete loss of vision, not explained by a mental or behavioral disorder, with awareness that the images are unreal; low vision, bilateral loss and advanced age are risk factors, and a meta-analysis found it in 10.2% of ophthalmic patients. **Formed visual hallucinations that the patient knows are unreal, in someone with eye disease, point to Charles Bonnet syndrome rather than psychosis or dementia.**\n\nAt 91, with macular degeneration and cataract, he sees people and animals at home and knows they are not real: insight, eye disease and purely visual phenomena make the diagnosis. His examination and vital signs are normal and nothing suggests disturbed attention. Delirium, neurodegenerative disease, medication effects and focal neurological causes should still be considered before he is reassured; care then rests on asking directly, a clear explanation, treating reversible visual impairment and rehabilitation.\n"
+        "text": "Hallucinations are perceptions without stimulation of the sense organ concerned; they are nondelusional when the patient recognizes the experience as unreal. They occur with ocular and structural brain disorders, in Charles Bonnet syndrome, epilepsy, narcolepsy and migraine. Charles Bonnet syndrome is complex, purely visual hallucinations in a person with partial or complete loss of vision, not explained by a mental or behavioral disorder, with awareness that the images are unreal; low vision, bilateral loss and advanced age are risk factors, and a meta-analysis found it in 10.2% of ophthalmic patients. **Formed visual hallucinations that the patient knows are unreal, in someone with eye disease, point to Charles Bonnet syndrome rather than psychosis or dementia.**\n\nAt 91, with macular degeneration and cataract, he sees people and animals at home and knows they are not real: insight, eye disease and purely visual phenomena make the diagnosis. His examination and vital signs are normal and nothing suggests disturbed attention. His Montreal Cognitive Assessment (MoCA) score of 26/30 is in the normal range (26 or more), so it does not by itself suggest dementia. Delirium, neurodegenerative disease, medication effects and focal neurological causes should still be considered before he is reassured; care then rests on asking directly, a clear explanation, treating reversible visual impairment and rehabilitation.\n"
       },
       {
         "options": [
@@ -238372,7 +238372,7 @@
         ]
       },
       {
-        "text": "\nTrap: visual hallucinations and a cube copied poorly suggest Lewy body disease, whose cognitive profile includes impaired drawing; but there the hallucinations come with a progressive dementia and other core features, and here insight and eye disease explain them.\n\nReference · Hazzard 8e, pp. 141, 879, 942. Harrison 22e, p. 196. Dinarvand D et al., Charles Bonnet syndrome: epidemiology, clinical recognition, and management of an overlooked condition, Diseases 2026. Christoph SEG et al., The prevalence of Charles-Bonnet syndrome in ophthalmic patients: a systematic review and meta-analysis, Brain Res Bull 2025."
+        "text": "\nTrap: visual hallucinations and a cube copied poorly suggest Lewy body disease, whose cognitive profile includes impaired drawing; but there the hallucinations come with a progressive dementia and other core features, and here insight and eye disease explain them.\n\nReference · Hazzard 8e, pp. 122, 141, 879, 942, Table 8-4. Harrison 22e, p. 196. Dinarvand D et al., Charles Bonnet syndrome: epidemiology, clinical recognition, and management of an overlooked condition, Diseases 2026. Christoph SEG et al., The prevalence of Charles-Bonnet syndrome in ophthalmic patients: a systematic review and meta-analysis, Brain Res Bull 2025. Nasreddine ZS et al., The Montreal Cognitive Assessment, MoCA: a brief screening tool for mild cognitive impairment, J Am Geriatr Soc 2005."
       }
     ]
   },
@@ -295707,7 +295707,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Table 9-4 sorts aphasias by fluency, repetition and comprehension. Preserved repetition marks the transcortical aphasias; **fluent speech with normal repetition and abnormal comprehension is transcortical sensory aphasia**, localized to the inferior parietal region.\n\n**A. Transcortical sensory aphasia.** Fluent, normal repetition and abnormal comprehension, as described.\n**B. Wernicke aphasia.** Fluent with abnormal comprehension, but repetition is impaired.\n**C. Conduction aphasia.** Fluent, but repetition is impaired and comprehension is variable.\n**D. Transcortical mixed aphasia.** Repetition is normal and comprehension abnormal, but speech is nonfluent.\n\nReference · Hazzard 8e, p. 138.",
+    "explanation": "Bedside language testing covers spontaneous speech (fluent or nonfluent), comprehension, repetition, naming, reading and writing. Repetition sorts the aphasias: it is impaired in Broca, Wernicke, conduction and global aphasia and generally preserved in the transcortical aphasias, as well as in pure anomia and thalamic aphasia. Within the transcortical group, fluency and comprehension decide: the motor form is nonfluent with good comprehension, the sensory form fluent with abnormal comprehension, and the mixed form nonfluent with abnormal comprehension. **Fluent speech with normal repetition but abnormal spoken comprehension is transcortical sensory aphasia.** Its lesion is inferior parietal, often in the posterior watershed zone; speech is circumlocutory and tangential, and neglect and sensory loss may accompany it.\n\nThe stem gives three findings: fluent speech, normal repetition and abnormal spoken comprehension. Normal repetition removes Wernicke and conduction aphasia, fluency removes the mixed transcortical form, and abnormal comprehension removes transcortical motor aphasia. What remains resembles Wernicke aphasia with repetition spared, because the lesion disconnects an intact perisylvian language core from the surrounding temporoparietal association areas.\n\n**A. Transcortical sensory aphasia.** Fluent speech, normal repetition and abnormal spoken comprehension: every finding in the stem. The patient may repeat a sentence that is not understood, so correct repetition does not prove comprehension.\n**B. Wernicke aphasia.** Fluent with abnormal comprehension, as here, but repetition is impaired too (superior temporal lesion, Wernicke area). It would be right if the patient also failed to repeat sentences.\n**C. Conduction aphasia.** Fluent with phonemic paraphasias, but repetition is severely impaired while comprehension is variable to preserved (arcuate fasciculus). It would be right if repetition failed and comprehension held.\n**D. Transcortical mixed aphasia.** Repetition is normal, sometimes the only preserved language function, and comprehension is abnormal, but speech is nonfluent, effortful and slow (watershed areas). It would be right if the patient also spoke haltingly.\n\nTrap: preserved repetition with poor comprehension fits both the sensory and the mixed transcortical forms; fluency separates them.\n\nReference · Hazzard 8e, pp. 138–140, Table 9-4. Harrison 22e, pp. 201–202, Table 32-1.",
     "ref": "Hazzard 8e (marked) · p. 138",
     "images": [],
     "topic": 2,
@@ -295729,34 +295729,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Transcortical sensory aphasia.** Fluent, normal repetition and abnormal comprehension, as described."
+          "body": ". Transcortical sensory aphasia.** Fluent speech, normal repetition and abnormal spoken comprehension: every finding in the stem. The patient may repeat a sentence that is not understood, so correct repetition does not prove comprehension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Wernicke aphasia.** Fluent with abnormal comprehension, but repetition is impaired."
+          "body": ". Wernicke aphasia.** Fluent with abnormal comprehension, as here, but repetition is impaired too (superior temporal lesion, Wernicke area). It would be right if the patient also failed to repeat sentences."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Conduction aphasia.** Fluent, but repetition is impaired and comprehension is variable."
+          "body": ". Conduction aphasia.** Fluent with phonemic paraphasias, but repetition is severely impaired while comprehension is variable to preserved (arcuate fasciculus). It would be right if repetition failed and comprehension held."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Transcortical mixed aphasia.** Repetition is normal and comprehension abnormal, but speech is nonfluent."
+          "body": ". Transcortical mixed aphasia.** Repetition is normal, sometimes the only preserved language function, and comprehension is abnormal, but speech is nonfluent, effortful and slow (watershed areas). It would be right if the patient also spoke haltingly."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Table 9-4 sorts aphasias by fluency, repetition and comprehension. Preserved repetition marks the transcortical aphasias; **fluent speech with normal repetition and abnormal comprehension is transcortical sensory aphasia**, localized to the inferior parietal region.\n"
+        "text": "Bedside language testing covers spontaneous speech (fluent or nonfluent), comprehension, repetition, naming, reading and writing. Repetition sorts the aphasias: it is impaired in Broca, Wernicke, conduction and global aphasia and generally preserved in the transcortical aphasias, as well as in pure anomia and thalamic aphasia. Within the transcortical group, fluency and comprehension decide: the motor form is nonfluent with good comprehension, the sensory form fluent with abnormal comprehension, and the mixed form nonfluent with abnormal comprehension. **Fluent speech with normal repetition but abnormal spoken comprehension is transcortical sensory aphasia.** Its lesion is inferior parietal, often in the posterior watershed zone; speech is circumlocutory and tangential, and neglect and sensory loss may accompany it.\n\nThe stem gives three findings: fluent speech, normal repetition and abnormal spoken comprehension. Normal repetition removes Wernicke and conduction aphasia, fluency removes the mixed transcortical form, and abnormal comprehension removes transcortical motor aphasia. What remains resembles Wernicke aphasia with repetition spared, because the lesion disconnects an intact perisylvian language core from the surrounding temporoparietal association areas.\n"
       },
       {
         "options": [
@@ -295779,7 +295779,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 138."
+        "text": "\nTrap: preserved repetition with poor comprehension fits both the sensory and the mixed transcortical forms; fluency separates them.\n\nReference · Hazzard 8e, pp. 138–140, Table 9-4. Harrison 22e, pp. 201–202, Table 32-1."
       }
     ]
   },
@@ -295799,7 +295799,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "The palmomental reflex is ipsilateral contraction of the mentalis muscle when the thenar eminence is stroked. **It can be seen in normal older individuals and is regarded as pathologic when it is unilateral or does not fatigue with repeated palmar stimulation.**\n\n**A. When it appears bilaterally in any older adult.** Bilateral presence alone can be seen in normal-aged individuals.\n**B. When it is unilateral or does not fatigue.** Unilateral appearance or failure to fatigue on repeated palmar stimulation defines a pathologic response.\n**C. When tapping between the eyes elicits it.** Tapping between the eyes elicits the glabellar reflex (Myerson sign), not the palmomental reflex.\n**D. When ankle reflexes are absent alongside it.** Ankle reflexes may be absent in normal aging and do not make a palmomental reflex pathologic.\n\nReference · Hazzard 8e, p. 147.",
+    "explanation": "Primitive (frontal release) reflexes are reflexes of infancy that can reappear with frontal lobe disease, mainly with large structural lesions or metabolic encephalopathy. The grasp reflex occurs with advanced brain disease and with lesions restricted to the medial frontal lobes, and the sucking reflex with frontal lobe and diffuse brain dysfunction. The palmomental reflex, contraction of the ipsilateral mentalis (chin) muscle when the thenar eminence of the hand is stroked, differs: it can be seen in normal older people. **The palmomental reflex may be regarded as pathologic when it is unilateral or when it does not fatigue with repeated palmar stimulation.**\n\nThe question asks what turns a common finding into a sign. Presence alone does not, because normal older people can show the reflex; asymmetry (one side only) or persistence on repeated stroking does. A pathologic palmomental reflex is then read with the rest of the examination, such as other frontal release signs, tone and cognition.\n\n**A. Bilateral in any older adult.** A palmomental reflex on both sides that fatigues can be a normal finding in older people, so its presence, even bilaterally, is not called pathologic. It would be the pathologic pattern only if it failed to fatigue with repeated stimulation.\n**B. Unilateral or nonfatiguing.** Asymmetry, or failure to fatigue with repeated palmar stimulation, are the two features that allow the reflex to be regarded as pathologic.\n**C. Elicited by tapping between the eyes.** Tapping the glabella tests the glabellar reflex (Myerson sign): normal people stop blinking after a few taps, while patients with Parkinson disease and other basal ganglia disorders keep blinking. It is a different reflex, not a criterion for the palmomental reflex.\n**D. With absent ankle reflexes.** Depressed or absent ankle reflexes are the commonest reflex change of normal aging, while knee reflexes persist; they say nothing about the palmomental reflex. An absent ankle reflex matters when it comes with other signs of neuropathy or root disease.\n\nTrap: primitive reflexes sound abnormal by definition, but a symmetric palmomental reflex that fatigues can be normal in an older person.\n\nReference · Hazzard 8e, pp. 134, 147. Harrison 22e, pp. 208, 3381.",
     "ref": "Hazzard 8e (marked) · p. 147",
     "images": [],
     "topic": 2,
@@ -295821,34 +295821,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". When it appears bilaterally in any older adult.** Bilateral presence alone can be seen in normal-aged individuals."
+          "body": ". Bilateral in any older adult.** A palmomental reflex on both sides that fatigues can be a normal finding in older people, so its presence, even bilaterally, is not called pathologic. It would be the pathologic pattern only if it failed to fatigue with repeated stimulation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". When it is unilateral or does not fatigue.** Unilateral appearance or failure to fatigue on repeated palmar stimulation defines a pathologic response."
+          "body": ". Unilateral or nonfatiguing.** Asymmetry, or failure to fatigue with repeated palmar stimulation, are the two features that allow the reflex to be regarded as pathologic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". When tapping between the eyes elicits it.** Tapping between the eyes elicits the glabellar reflex (Myerson sign), not the palmomental reflex."
+          "body": ". Elicited by tapping between the eyes.** Tapping the glabella tests the glabellar reflex (Myerson sign): normal people stop blinking after a few taps, while patients with Parkinson disease and other basal ganglia disorders keep blinking. It is a different reflex, not a criterion for the palmomental reflex."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". When ankle reflexes are absent alongside it.** Ankle reflexes may be absent in normal aging and do not make a palmomental reflex pathologic."
+          "body": ". With absent ankle reflexes.** Depressed or absent ankle reflexes are the commonest reflex change of normal aging, while knee reflexes persist; they say nothing about the palmomental reflex. An absent ankle reflex matters when it comes with other signs of neuropathy or root disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The palmomental reflex is ipsilateral contraction of the mentalis muscle when the thenar eminence is stroked. **It can be seen in normal older individuals and is regarded as pathologic when it is unilateral or does not fatigue with repeated palmar stimulation.**\n"
+        "text": "Primitive (frontal release) reflexes are reflexes of infancy that can reappear with frontal lobe disease, mainly with large structural lesions or metabolic encephalopathy. The grasp reflex occurs with advanced brain disease and with lesions restricted to the medial frontal lobes, and the sucking reflex with frontal lobe and diffuse brain dysfunction. The palmomental reflex, contraction of the ipsilateral mentalis (chin) muscle when the thenar eminence of the hand is stroked, differs: it can be seen in normal older people. **The palmomental reflex may be regarded as pathologic when it is unilateral or when it does not fatigue with repeated palmar stimulation.**\n\nThe question asks what turns a common finding into a sign. Presence alone does not, because normal older people can show the reflex; asymmetry (one side only) or persistence on repeated stroking does. A pathologic palmomental reflex is then read with the rest of the examination, such as other frontal release signs, tone and cognition.\n"
       },
       {
         "options": [
@@ -295871,7 +295871,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 147."
+        "text": "\nTrap: primitive reflexes sound abnormal by definition, but a symmetric palmomental reflex that fatigues can be normal in an older person.\n\nReference · Hazzard 8e, pp. 134, 147. Harrison 22e, pp. 208, 3381."
       }
     ]
   },
@@ -295891,7 +295891,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "The facial nerve is tested by wrinkling the forehead, closing the eyes and smiling. With a central lesion the eyelid is usually not severely affected and the upper forehead is spared; **in a peripheral lesion such as Bell palsy the patient cannot close the eye or wrinkle the forehead.**\n\n**A. Flattening of the nasolabial fold.** Unilateral weakness of either kind may flatten the fold.\n**B. Drooling when weakness is marked.** Drooling reflects severe weakness, not the site of the lesion.\n**C. Inability to wrinkle the forehead.** Forehead involvement marks a peripheral lesion.\n**D. Weakness limited to the lower face.** Lower-face weakness with a spared forehead fits a central lesion.\n\nReference · Hazzard 8e, p. 143.",
+    "explanation": "The facial nerve moves the muscles of facial expression and is tested by wrinkling the forehead, closing the eyes and smiling. The upper face receives corticobulbar fibres from both hemispheres and the lower face only from the opposite one, so a central (supranuclear) lesion such as a stroke weakens the lower face, leaves eyelid closure largely intact and spares the upper forehead; arm and leg weakness or aphasia often accompany it. A lesion of the nerve itself, such as Bell palsy, weakens the whole side of the face. **In a peripheral facial palsy the patient cannot close the eye or wrinkle the forehead on the affected side.**\n\nThe question asks for a finding that separates the two sites. Weakness of either kind flattens the nasolabial fold and, when marked, causes drooling, so those signs show weakness without localizing it; forehead involvement does localize, because a central lesion spares the upper forehead.\n\n**A. Flattened nasolabial fold.** Unilateral facial weakness of either kind may flatten the nasolabial fold, so the sign confirms weakness without telling a central from a peripheral lesion.\n**B. Drooling when weakness is marked.** Drooling reflects how severe the weakness is, not where the lesion lies; a very weak face of either type may drool.\n**C. Unable to wrinkle the forehead.** Forehead weakness marks a lesion of the facial nerve or its nucleus, since a central lesion leaves the bilaterally innervated upper forehead working; inability to close the eye goes with it.\n**D. Weakness limited to the lower face.** Lower-face weakness with a spared forehead is the central pattern, as after a hemispheric stroke. It would be right if the question asked for the sign of a central lesion.\n\nTrap: a drooping mouth is the most visible sign, but it occurs with both lesions; the forehead and eye closure decide the site.\n\nReference · Hazzard 8e, p. 143. Harrison 22e, pp. 3380, 3554–3555.",
     "ref": "Hazzard 8e (marked) · p. 143",
     "images": [],
     "topic": 2,
@@ -295913,34 +295913,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Flattening of the nasolabial fold.** Unilateral weakness of either kind may flatten the fold."
+          "body": ". Flattened nasolabial fold.** Unilateral facial weakness of either kind may flatten the nasolabial fold, so the sign confirms weakness without telling a central from a peripheral lesion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Drooling when weakness is marked.** Drooling reflects severe weakness, not the site of the lesion."
+          "body": ". Drooling when weakness is marked.** Drooling reflects how severe the weakness is, not where the lesion lies; a very weak face of either type may drool."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inability to wrinkle the forehead.** Forehead involvement marks a peripheral lesion."
+          "body": ". Unable to wrinkle the forehead.** Forehead weakness marks a lesion of the facial nerve or its nucleus, since a central lesion leaves the bilaterally innervated upper forehead working; inability to close the eye goes with it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weakness limited to the lower face.** Lower-face weakness with a spared forehead fits a central lesion."
+          "body": ". Weakness limited to the lower face.** Lower-face weakness with a spared forehead is the central pattern, as after a hemispheric stroke. It would be right if the question asked for the sign of a central lesion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The facial nerve is tested by wrinkling the forehead, closing the eyes and smiling. With a central lesion the eyelid is usually not severely affected and the upper forehead is spared; **in a peripheral lesion such as Bell palsy the patient cannot close the eye or wrinkle the forehead.**\n"
+        "text": "The facial nerve moves the muscles of facial expression and is tested by wrinkling the forehead, closing the eyes and smiling. The upper face receives corticobulbar fibres from both hemispheres and the lower face only from the opposite one, so a central (supranuclear) lesion such as a stroke weakens the lower face, leaves eyelid closure largely intact and spares the upper forehead; arm and leg weakness or aphasia often accompany it. A lesion of the nerve itself, such as Bell palsy, weakens the whole side of the face. **In a peripheral facial palsy the patient cannot close the eye or wrinkle the forehead on the affected side.**\n\nThe question asks for a finding that separates the two sites. Weakness of either kind flattens the nasolabial fold and, when marked, causes drooling, so those signs show weakness without localizing it; forehead involvement does localize, because a central lesion spares the upper forehead.\n"
       },
       {
         "options": [
@@ -295963,7 +295963,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 143."
+        "text": "\nTrap: a drooping mouth is the most visible sign, but it occurs with both lesions; the forehead and eye closure decide the site.\n\nReference · Hazzard 8e, p. 143. Harrison 22e, pp. 3380, 3554–3555."
       }
     ]
   },
@@ -295983,7 +295983,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "The Hoover test compares voluntary hip extension with the involuntary extension that occurs when the opposite hip flexes against resistance. **A discrepancy—weak voluntary extension with normal involuntary extension—is the most useful sign pointing to functional weakness.**\n\n**A. An L5 radiculopathy.** A nerve root lesion weakens the muscle during both voluntary and involuntary maneuvers.\n**B. Functional weakness.** Weak voluntary hip extension paired with normal involuntary extension is a positive Hoover sign of functional weakness.\n**C. A proximal myopathy.** Primary muscle disease weakens both voluntary and involuntary hip extension.\n**D. A pyramidal tract lesion.** Upper motor neuron weakness does not normalize during involuntary hip extension.\n\nReference · Hazzard 8e, p. 146.",
+    "explanation": "Weakness caused by a lesion of the brain, spinal cord, root, nerve or muscle is present whether a movement is voluntary or automatic, whereas functional weakness varies with attention. The Hoover test uses an automatic movement: when a person lying supine flexes one hip against resistance, the opposite hip extends involuntarily and presses the heel down. **Weak voluntary hip extension with normal involuntary hip extension when the opposite hip flexes against resistance points to functional weakness.** It is described as the most useful bedside sign of functional weakness; a discordant response may suggest a functional neurologic disorder or malingering.\n\nHere voluntary extension is weak, yet the same muscles work normally when they are engaged automatically: the discrepancy the test is designed to show. Weakness from a root, muscle or corticospinal lesion would persist in both conditions.\n\n**A. An L5 radiculopathy.** A root lesion weakens its muscles in voluntary and involuntary movements alike, usually with radicular pain, sensory loss and reflex change in its distribution, so involuntary extension would also be weak. It would be right if the weakness, pain and sensory loss followed the root consistently.\n**B. Functional weakness.** Weak voluntary extension with normal involuntary extension is a positive Hoover sign: the muscles and their pathways work, so the weakness is functional.\n**C. A proximal myopathy.** Muscle disease weakens proximal muscles such as the hip extensors in every kind of contraction, so involuntary extension would be weak too. It would be right if the weakness were bilateral, proximal and the same whatever the test.\n**D. A pyramidal tract lesion.** Upper motor neuron weakness comes with spasticity, hyperreflexia and a Babinski sign and does not disappear during an automatic movement. It would be right if those signs accompanied consistent weakness.\n\nTrap: weakness on command looks organic; the test is whether the same muscle works when the patient is not trying to move it.\n\nReference · Hazzard 8e, p. 146. Harrison 22e, pp. 121, 168, Tables 18-2, 26-1.",
     "ref": "Hazzard 8e (marked) · p. 146",
     "images": [],
     "topic": 2,
@@ -296005,34 +296005,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An L5 radiculopathy.** A nerve root lesion weakens the muscle during both voluntary and involuntary maneuvers."
+          "body": ". An L5 radiculopathy.** A root lesion weakens its muscles in voluntary and involuntary movements alike, usually with radicular pain, sensory loss and reflex change in its distribution, so involuntary extension would also be weak. It would be right if the weakness, pain and sensory loss followed the root consistently."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Functional weakness.** Weak voluntary hip extension paired with normal involuntary extension is a positive Hoover sign of functional weakness."
+          "body": ". Functional weakness.** Weak voluntary extension with normal involuntary extension is a positive Hoover sign: the muscles and their pathways work, so the weakness is functional."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A proximal myopathy.** Primary muscle disease weakens both voluntary and involuntary hip extension."
+          "body": ". A proximal myopathy.** Muscle disease weakens proximal muscles such as the hip extensors in every kind of contraction, so involuntary extension would be weak too. It would be right if the weakness were bilateral, proximal and the same whatever the test."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A pyramidal tract lesion.** Upper motor neuron weakness does not normalize during involuntary hip extension."
+          "body": ". A pyramidal tract lesion.** Upper motor neuron weakness comes with spasticity, hyperreflexia and a Babinski sign and does not disappear during an automatic movement. It would be right if those signs accompanied consistent weakness."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "The Hoover test compares voluntary hip extension with the involuntary extension that occurs when the opposite hip flexes against resistance. **A discrepancy—weak voluntary extension with normal involuntary extension—is the most useful sign pointing to functional weakness.**\n"
+        "text": "Weakness caused by a lesion of the brain, spinal cord, root, nerve or muscle is present whether a movement is voluntary or automatic, whereas functional weakness varies with attention. The Hoover test uses an automatic movement: when a person lying supine flexes one hip against resistance, the opposite hip extends involuntarily and presses the heel down. **Weak voluntary hip extension with normal involuntary hip extension when the opposite hip flexes against resistance points to functional weakness.** It is described as the most useful bedside sign of functional weakness; a discordant response may suggest a functional neurologic disorder or malingering.\n\nHere voluntary extension is weak, yet the same muscles work normally when they are engaged automatically: the discrepancy the test is designed to show. Weakness from a root, muscle or corticospinal lesion would persist in both conditions.\n"
       },
       {
         "options": [
@@ -296055,7 +296055,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 146."
+        "text": "\nTrap: weakness on command looks organic; the test is whether the same muscle works when the patient is not trying to move it.\n\nReference · Hazzard 8e, p. 146. Harrison 22e, pp. 121, 168, Tables 18-2, 26-1."
       }
     ]
   },
@@ -296075,7 +296075,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Digit span tests attention, and backward digit span also assesses mental control, complex attention, and executive function. A normal forward span is seven digits with fewer than five abnormal, while a normal backward span is five digits with fewer than three abnormal; **a forward span of four digits falls below the forward cutoff.**\n\n**A. A forward span of six digits.** Six is not fewer than five, so it does not cross the abnormal forward cutoff.\n**B. A backward span of four digits.** Four is not fewer than three, so it is above the abnormal backward cutoff.\n**C. A forward span of four digits.** Fewer than five digits forward is abnormal.\n**D. A backward span of three digits.** Three is not fewer than three, so it does not cross the abnormal backward cutoff.\n\nReference · Hazzard 8e, pp. 139, 141.",
+    "explanation": "Digit span tests attention. In the forward span (digits given at one per second) a normal span is seven digits, and fewer than five, that is four or fewer, is abnormal. The backward span also tests mental control, complex attention and executive function: a normal span is five digits, and fewer than three, that is two or fewer, is abnormal. Many delirious patients manage three or fewer digits forward. **A forward span of four digits is abnormal, because fewer than five digits forward is the abnormal range.**\n\nEach option is checked against the limit for its own direction: forward spans against fewer than five, backward spans against fewer than three. Only the forward span of four crosses its limit; a span between the abnormal cut-off and the normal value (five or six forward, three or four backward) is below normal but not abnormal by these limits. Hearing loss and language barriers are excluded before a short span is called inattention.\n\n**A. A forward span of six digits.** Six digits forward is below the normal seven but not fewer than five, so it does not reach the abnormal range.\n**B. A backward span of four digits.** Four digits backward is just below the normal five but well above the abnormal range of fewer than three.\n**C. A forward span of four digits.** Four digits forward is fewer than five, the abnormal forward range; it points to an attention deficit once hearing and language problems are excluded.\n**D. A backward span of three digits.** Three digits backward is not fewer than three, so it lies at the edge of, but outside, the abnormal backward range. It would be abnormal at two digits backward.\n\nTrap: three is the backward cut-off number, but the abnormal range is fewer than three; the forward span of four is the one that crosses its limit.\n\nReference · Hazzard 8e, pp. 139, 141, 885. Harrison 22e, pp. 183, 208.",
     "ref": "Hazzard 8e (marked) · pp. 139, 141",
     "images": [],
     "topic": 2,
@@ -296097,34 +296097,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A forward span of six digits.** Six is not fewer than five, so it does not cross the abnormal forward cutoff."
+          "body": ". A forward span of six digits.** Six digits forward is below the normal seven but not fewer than five, so it does not reach the abnormal range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A backward span of four digits.** Four is not fewer than three, so it is above the abnormal backward cutoff."
+          "body": ". A backward span of four digits.** Four digits backward is just below the normal five but well above the abnormal range of fewer than three."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A forward span of four digits.** Fewer than five digits forward is abnormal."
+          "body": ". A forward span of four digits.** Four digits forward is fewer than five, the abnormal forward range; it points to an attention deficit once hearing and language problems are excluded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A backward span of three digits.** Three is not fewer than three, so it does not cross the abnormal backward cutoff."
+          "body": ". A backward span of three digits.** Three digits backward is not fewer than three, so it lies at the edge of, but outside, the abnormal backward range. It would be abnormal at two digits backward."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Digit span tests attention, and backward digit span also assesses mental control, complex attention, and executive function. A normal forward span is seven digits with fewer than five abnormal, while a normal backward span is five digits with fewer than three abnormal; **a forward span of four digits falls below the forward cutoff.**\n"
+        "text": "Digit span tests attention. In the forward span (digits given at one per second) a normal span is seven digits, and fewer than five, that is four or fewer, is abnormal. The backward span also tests mental control, complex attention and executive function: a normal span is five digits, and fewer than three, that is two or fewer, is abnormal. Many delirious patients manage three or fewer digits forward. **A forward span of four digits is abnormal, because fewer than five digits forward is the abnormal range.**\n\nEach option is checked against the limit for its own direction: forward spans against fewer than five, backward spans against fewer than three. Only the forward span of four crosses its limit; a span between the abnormal cut-off and the normal value (five or six forward, three or four backward) is below normal but not abnormal by these limits. Hearing loss and language barriers are excluded before a short span is called inattention.\n"
       },
       {
         "options": [
@@ -296147,7 +296147,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 139, 141."
+        "text": "\nTrap: three is the backward cut-off number, but the abnormal range is fewer than three; the forward span of four is the one that crosses its limit.\n\nReference · Hazzard 8e, pp. 139, 141, 885. Harrison 22e, pp. 183, 208."
       }
     ]
   },
@@ -296167,7 +296167,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Visual hallucinations vary in form and timing across neurologic disorders. **Well-formed visual hallucinations, such as children or furry animals, are a prominent early sign of dementia with Lewy bodies.**\n\n**A. Mild Alzheimer disease.** Less well-formed visual hallucinations occur later, in the moderate to severe stages of Alzheimer disease.\n**B. Dementia with Lewy bodies.** Recurrent, well-formed visual hallucinations (such as children or furry animals) are a characteristic early feature.\n**C. Medial temporal lobe tumor.** Medial temporal lobe tumors and seizure disorders are characteristically associated with gustatory or olfactory hallucinations.\n**D. Frontotemporal dementia.** Frontotemporal dementia presents predominantly with early behavioral and personality changes rather than early well-formed visual hallucinations.\n\nReference · Hazzard 8e, pp. 141, 148.",
+    "explanation": "Hallucinations differ in modality, form and timing across brain diseases. Well-formed visual hallucinations (children, furry animals) are a prominent early sign of dementia with Lewy bodies (DLB), which also brings fluctuating cognition and parkinsonism; probable DLB needs a progressive dementia plus at least two of four core features: parkinsonism, cognitive fluctuations, rapid eye movement (REM) sleep behavior disorder and recurrent visual hallucinations. In Alzheimer disease, less well-formed visual hallucinations appear later, at the moderate to severe stage. Gustatory and olfactory hallucinations point to seizures, bipolar disorder, schizophrenia or medial temporal tumours. **Well-formed visual hallucinations early in a cognitive illness suggest dementia with Lewy bodies.**\n\nTwo clues decide it: the hallucinations are well formed and visual (children, furry animals), and they come early in the illness. That form and timing fit DLB; in Alzheimer disease visual hallucinations come late and are less well formed.\n\n**A. Mild Alzheimer disease.** Visual hallucinations in Alzheimer disease are less well formed and appear in the moderate to severe stages; the early picture is memory loss with limited insight. It would be right for vague visual misperceptions late in the course.\n**B. Dementia with Lewy bodies.** Recurrent, well-formed and detailed visual hallucinations are a core feature and often an early one, frequently with fluctuating cognition and parkinsonism.\n**C. Medial temporal lobe tumor.** Medial temporal tumours and seizure disorders are characteristically associated with gustatory or olfactory hallucinations, not formed visual scenes. It would be right if the patient described episodes of strange tastes or smells.\n**D. Frontotemporal dementia.** Frontotemporal dementia begins with behaviour and personality change (social inappropriateness, disinhibition, apathy, perseveration, dietary change) or language and executive deficits, with posterior functions preserved; early well-formed visual hallucinations are not among its features. It would be right if the stem described early disinhibition or apathy.\n\nTrap: visual hallucinations also occur in Alzheimer disease; their form and timing, well formed and early, point to Lewy bodies.\n\nReference · Hazzard 8e, pp. 141, 148, 942. Harrison 22e, p. 3491.",
     "ref": "Hazzard 8e (marked) · p. 141",
     "images": [],
     "topic": 2,
@@ -296189,34 +296189,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mild Alzheimer disease.** Less well-formed visual hallucinations occur later, in the moderate to severe stages of Alzheimer disease."
+          "body": ". Mild Alzheimer disease.** Visual hallucinations in Alzheimer disease are less well formed and appear in the moderate to severe stages; the early picture is memory loss with limited insight. It would be right for vague visual misperceptions late in the course."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dementia with Lewy bodies.** Recurrent, well-formed visual hallucinations (such as children or furry animals) are a characteristic early feature."
+          "body": ". Dementia with Lewy bodies.** Recurrent, well-formed and detailed visual hallucinations are a core feature and often an early one, frequently with fluctuating cognition and parkinsonism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Medial temporal lobe tumor.** Medial temporal lobe tumors and seizure disorders are characteristically associated with gustatory or olfactory hallucinations."
+          "body": ". Medial temporal lobe tumor.** Medial temporal tumours and seizure disorders are characteristically associated with gustatory or olfactory hallucinations, not formed visual scenes. It would be right if the patient described episodes of strange tastes or smells."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Frontotemporal dementia.** Frontotemporal dementia presents predominantly with early behavioral and personality changes rather than early well-formed visual hallucinations."
+          "body": ". Frontotemporal dementia.** Frontotemporal dementia begins with behaviour and personality change (social inappropriateness, disinhibition, apathy, perseveration, dietary change) or language and executive deficits, with posterior functions preserved; early well-formed visual hallucinations are not among its features. It would be right if the stem described early disinhibition or apathy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Visual hallucinations vary in form and timing across neurologic disorders. **Well-formed visual hallucinations, such as children or furry animals, are a prominent early sign of dementia with Lewy bodies.**\n"
+        "text": "Hallucinations differ in modality, form and timing across brain diseases. Well-formed visual hallucinations (children, furry animals) are a prominent early sign of dementia with Lewy bodies (DLB), which also brings fluctuating cognition and parkinsonism; probable DLB needs a progressive dementia plus at least two of four core features: parkinsonism, cognitive fluctuations, rapid eye movement (REM) sleep behavior disorder and recurrent visual hallucinations. In Alzheimer disease, less well-formed visual hallucinations appear later, at the moderate to severe stage. Gustatory and olfactory hallucinations point to seizures, bipolar disorder, schizophrenia or medial temporal tumours. **Well-formed visual hallucinations early in a cognitive illness suggest dementia with Lewy bodies.**\n\nTwo clues decide it: the hallucinations are well formed and visual (children, furry animals), and they come early in the illness. That form and timing fit DLB; in Alzheimer disease visual hallucinations come late and are less well formed.\n"
       },
       {
         "options": [
@@ -296239,7 +296239,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 141, 148."
+        "text": "\nTrap: visual hallucinations also occur in Alzheimer disease; their form and timing, well formed and early, point to Lewy bodies.\n\nReference · Hazzard 8e, pp. 141, 148, 942. Harrison 22e, p. 3491."
       }
     ],
     "content_changed": true
