@@ -91,7 +91,7 @@ Study summary of Chapter 105; the book and the full chapter are the reference.
 - Avoid all medications that could potentiate aspiration, such as sedatives, and especially antipsychotics (p1691).
 - Proton pump inhibitors (achlorhydria and stomach bacteria) are debated but should be clearly justified if given (p1691).
 - In seniors at risk for pneumonia, angiotensin-converting enzyme inhibitors used for hypertension or heart failure may reduce risk through the stimulated cough reflex (p1691).
-- For all adults aged **65 and older**, PCV13 (pneumococcal conjugate vaccine) should be given first, with PPSV (pneumococcal polysaccharide vaccine) given at least **8 weeks** later, per ACIP (Advisory Committee for Immunization Practices) (p1690).
+- For all adults aged **65 and older**, PCV13 (pneumococcal conjugate vaccine) should be given first, with PPSV (pneumococcal polysaccharide vaccine) given at least **8 weeks** later, per ACIP (Advisory Committee on Immunization Practices) (p1690). Chapter 11 prints **6 to 12 months** (p165), the 2014 ACIP interval, in which 8 weeks was the minimum (ACIP, MMWR 2014).
   > Current practice (not the book): prior vaccination determines the schedule: PCV15, PCV20 or PCV21 for adults ≥50 who never received a PCV or whose history is unknown; after PCV15 give PPSV23 if not previously administered, one year later (8 weeks for certain conditions); no PPSV23 after PCV20/PCV21 — CDC, 2026.
 
 ## Tuberculosis — Epidemiology & Pathophysiology
@@ -295,7 +295,7 @@ Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or i
 
 **Vaccination**
 
-- Book schedule for all adults aged **65 and older**: **PCV13 first, then PPSV at least 8 weeks later**, per ACIP (<a href="?chapter=105#p1690">p1690</a>).
+- Book schedule for all adults aged **65 and older**: **PCV13 first, then PPSV at least 8 weeks later**, per ACIP (<a href="?chapter=105#p1690">p1690</a>); Chapter 11 prints **6 to 12 months** (<a href="?chapter=11#p165">p165</a>), the 2014 ACIP interval, in which 8 weeks was the minimum.
 
 - Current practice (not the book): prior vaccination determines the schedule: PCV15, PCV20 or PCV21 for adults ≥50 never given a PCV or with unknown history; after PCV15 give PPSV23, if not previously given, one year later (8 weeks for certain conditions); no PPSV23 after PCV20/PCV21 (CDC, 2026).
 

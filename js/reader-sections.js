@@ -512,7 +512,7 @@ window.HazzardSections = (() => {
 
   let loadCounts=()=>{};
   let release=()=>{};
-  function mount({copy, scroll, landOnHeading, title}) {
+  function mount({copy, scroll, landOnHeading, title, questions}) {
     installSheetGestures();
     release();release=()=>{};targets=new Map();loadCounts=()=>{};refreshHeading=()=>{};
     document.body.classList.remove('with-section-outline');
@@ -713,7 +713,7 @@ window.HazzardSections = (() => {
       if (rv) rv.before(outline); else document.querySelector('main').prepend(outline);
       const desktop = matchMedia('(min-width: 1200px)');
       function layout() {
-        const visible = desktop.matches && !reader.hidden && !scroll.inert;
+        const visible = desktop.matches && !reader.hidden && !scroll.inert && !questions?.();
         outline.hidden = !visible;
         const srcBtn = document.getElementById('chapterInfoButton');
         outlineInfo.hidden = !srcBtn || srcBtn.hidden;
