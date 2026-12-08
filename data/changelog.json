@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v522",
+      "version": "v523",
       "date": "2026-12-08",
       "changes": [
         "Explanations rewritten to teach: Coronary Heart Disease and Dyslipidemia, Back Pain and Spinal Stenosis, Peripheral Vascular Disease, and Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis"
+      ]
+    },
+    {
+      "version": "v522",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Respiratory System and Selected Pulmonary Disorders; Hypertension; Prevention and Screening; Disorders of Swallowing"
       ]
     },
     {
