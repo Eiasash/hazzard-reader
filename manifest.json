@@ -736,7 +736,7 @@
       "kind": "study",
       "description": "Localize the abnormal finding before assigning a diagnosis. History, language, cranial nerves and motor testing provide different clues.",
       "markUnits": "data/mark-units/9s.json",
-      "drillCount": 2
+      "drillCount": 9
     },
     {
       "number": "96s",
