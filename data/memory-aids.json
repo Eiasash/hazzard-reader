@@ -20358,21 +20358,21 @@
       },
       {
         "title": "Head injury in an older adult: imaging, anticoagulation, subdural hematoma and seizures — not from Hazzard",
-        "mnemonic": "65, 8 hours, PCC: LOC or amnesia at 65 or over means a CT head within 8 hours; on an anticoagulant consider CT within 8 hours; reverse dabigatran with idarucizumab and factor Xa inhibitors with four-factor PCC now that andexanet's US sales have ended",
+        "mnemonic": "65, 8 hours, PCC: LOC or amnesia at 65 or over means a CT head within 8 hours (within 1 hour if presenting later); on an anticoagulant consider CT within 8 hours (within 1 hour if presenting later); reverse dabigatran with idarucizumab and factor Xa inhibitors with four-factor PCC now that andexanet's US sales have ended",
         "groups": [
           {
             "title": "Grading and imaging after head injury",
             "items": [
               "The Glasgow Coma Scale scores eye opening (1–4), verbal response (1–5) and best motor response (1–6); mild TBI is GCS 13–15, moderate 9–12 and severe 3–8, and since the 2014 revision a patient is best described by the three components (for example E3V4M6) rather than the total (Harrison 22e, p3571).",
               "Current practice: NICE (2023) advises a CT head scan within 1 hour in adults with a GCS of 12 or less on initial assessment, a GCS below 15 two hours after injury, a suspected open, depressed or basal skull fracture, a post-traumatic seizure, a focal neurological deficit or more than 1 episode of vomiting — NICE NG232, 2023.",
-              "Current practice: after any loss of consciousness or amnesia, NICE advises a CT head scan within 8 hours if the person is aged 65 or over, has a current bleeding or clotting disorder, a dangerous mechanism (including a fall from more than 1 m or 5 stairs) or more than 30 minutes' retrograde amnesia — NICE NG232, 2023; Harrison gives older age above 65 years among the indicators that justify CT (Harrison 22e, p3574).",
+              "Current practice: after any loss of consciousness or amnesia, NICE advises a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it, if the person is aged 65 or over, has a current bleeding or clotting disorder, a dangerous mechanism (including a fall from more than 1 m or 5 stairs) or more than 30 minutes' retrograde amnesia — NICE NG232, 2023; Harrison gives older age above 65 years among the indicators that justify CT (Harrison 22e, p3574).",
               "After a minor head injury with full alertness, observation for several hours and then home with a family member and written instructions to return if symptoms worsen is reasonable; persistent severe headache or repeated vomiting calls for CT and longer observation (Harrison 22e, p3574)."
             ]
           },
           {
             "title": "Anticoagulants and their reversal",
             "items": [
-              "Current practice: for a head injury in a person taking an anticoagulant (warfarin or another vitamin K antagonist, a direct oral anticoagulant, heparin or low-molecular-weight heparin) or an antiplatelet drug other than aspirin alone, with no other indication for CT, NICE advises considering a CT head scan within 8 hours of the injury — NICE NG232, 2023.",
+              "Current practice: for a head injury in a person taking an anticoagulant (warfarin or another vitamin K antagonist, a direct oral anticoagulant, heparin or low-molecular-weight heparin) or an antiplatelet drug other than aspirin alone, with no other indication for CT, NICE advises considering a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it — NICE NG232, 2023.",
               "Acute subdural hemorrhage can follow minor or even no direct cranial trauma, especially in older people and those taking anticoagulants (Harrison 22e, p3572).",
               "Dabigatran is reversed with idarucizumab, given intravenously as a 5-g bolus (Harrison 22e, p953); for rivaroxaban or apixaban, four-factor prothrombin complex concentrate (25–50 units/kg) is effective at restoring hemostasis (Harrison 22e, p954).",
               "Current practice: AstraZeneca ended US commercial sales of andexanet alfa (Andexxa) on 22.12.2025 after the FDA judged its risks, including thrombosis in 14.6% versus 6.9% with usual care at day 30 in the ANNEXA-I trial, to outweigh its benefits; four-factor prothrombin complex concentrate is used instead — FDA safety communication, 2025."

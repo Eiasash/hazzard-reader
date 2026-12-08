@@ -48,13 +48,13 @@ The chapter covers the late consequences of TBI, not its acute care. These are t
 
 The GCS scores eye opening (1–4), verbal response (1–5) and best motor response (1–6), for a total of 3 to 15; since its 2014 revision an individual patient is best described by the three components (for example E3V4M6) rather than by the total (Harrison 22e, p3571). After a minor head injury with full alertness, several hours of observation and then home with a family member and written instructions to return if symptoms worsen is reasonable; persistent severe headache or repeated vomiting calls for CT and a longer period of observation (Harrison 22e, p3574).
 
-> Current practice (not the book): For adults, NICE advises a CT head scan within 1 hour for a GCS of 12 or less on initial assessment, a GCS below 15 at 2 hours after the injury, a suspected open, depressed or basal skull fracture, a post-traumatic seizure, a focal neurological deficit, or more than 1 episode of vomiting. After any loss of consciousness or amnesia, it advises a CT head scan within 8 hours if the person is aged 65 or over, has a current bleeding or clotting disorder, had a dangerous mechanism (including a fall from more than 1 m or 5 stairs) or has more than 30 minutes' retrograde amnesia — NICE NG232 Head injury, 2023. Harrison gives older age above 65 years among the indicators that justify CT (Harrison 22e, p3574).
+> Current practice (not the book): For adults, NICE advises a CT head scan within 1 hour for a GCS of 12 or less on initial assessment, a GCS below 15 at 2 hours after the injury, a suspected open, depressed or basal skull fracture, a post-traumatic seizure, a focal neurological deficit, or more than 1 episode of vomiting. After any loss of consciousness or amnesia, it advises a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it, if the person is aged 65 or over, has a current bleeding or clotting disorder, had a dangerous mechanism (including a fall from more than 1 m or 5 stairs) or has more than 30 minutes' retrograde amnesia — NICE NG232 Head injury, 2023. Harrison gives older age above 65 years among the indicators that justify CT (Harrison 22e, p3574).
 
 ### Anticoagulants and their reversal
 
 Acute subdural hemorrhage can follow minor trauma, or even acceleration without a direct blow, especially in older people and those taking anticoagulants (Harrison 22e, p3572). Dabigatran is reversed with idarucizumab, given intravenously as a 5-g bolus (Harrison 22e, p953); for the factor Xa inhibitors rivaroxaban and apixaban, four-factor prothrombin complex concentrate (25–50 units/kg) is effective at restoring hemostasis (Harrison 22e, p954).
 
-> Current practice (not the book): For a head injury in a person taking an anticoagulant (vitamin K antagonist, direct oral anticoagulant, heparin or low-molecular-weight heparin) or an antiplatelet drug other than aspirin alone, with no other indication for CT, consider a CT head scan within 8 hours of the injury — NICE NG232 Head injury, 2023.
+> Current practice (not the book): For a head injury in a person taking an anticoagulant (vitamin K antagonist, direct oral anticoagulant, heparin or low-molecular-weight heparin) or an antiplatelet drug other than aspirin alone, with no other indication for CT, consider a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it — NICE NG232 Head injury, 2023.
 
 > Current practice (not the book): AstraZeneca ended US commercial sales of andexanet alfa (Andexxa) on 22.12.2025 after the FDA judged that its risks, including thrombosis in 14.6% versus 6.9% with usual care at day 30 in the ANNEXA-I trial, outweigh its benefits; four-factor prothrombin complex concentrate is used to reverse factor Xa inhibitors instead — FDA safety communication, 2025.
 
@@ -153,8 +153,8 @@ Neuroinflammation, p-tau staining density and white-matter rarefaction increase 
 
 **Head injury in older adults (current practice, not the book)**
 
-- CT head within **1 hour** for GCS **12 or less** on arrival, GCS **below 15** at **2 hours**, skull-fracture signs, seizure, focal deficit or **more than 1** episode of vomiting; after loss of consciousness or amnesia, CT within **8 hours** at age **65 or over** (NICE NG232, 2023).
-- On an anticoagulant or a non-aspirin antiplatelet drug: consider CT head within **8 hours** of the injury (NICE NG232, 2023).
+- CT head within **1 hour** for GCS **12 or less** on arrival, GCS **below 15** at **2 hours**, skull-fracture signs, seizure, focal deficit or **more than 1** episode of vomiting; after loss of consciousness or amnesia, CT within **8 hours** at age **65 or over**, or within **1 hour** for someone presenting more than 8 hours after the injury (NICE NG232, 2023).
+- On an anticoagulant or a non-aspirin antiplatelet drug: consider CT head within **8 hours** of the injury, or within **1 hour** for someone presenting more than 8 hours after it (NICE NG232, 2023).
 - Idarucizumab **5 g** IV reverses dabigatran; four-factor prothrombin complex concentrate **25–50 units/kg** for factor Xa inhibitors (Harrison 22e, pp953–954); andexanet alfa US sales ended **22.12.2025** (FDA, 2025).
 - Chronic subdural hematoma turns isodense on CT **2–6 weeks** after the bleed (Harrison 22e, p3573); dexamethasone: favorable outcome **83.9% vs 90.3%** with placebo (Dex-CSDH, 2020).
 - Post-traumatic seizure disorder in about **17%** after contusion, subdural hematoma or prolonged loss of consciousness, **2% or less** after mild injury; prophylaxis for **7 days** after severe injury (Harrison 22e, pp3574, 3576).
@@ -283,7 +283,7 @@ Substantial exposure to repetitive head impacts, core features of cognitive impa
 
 <details class="study-self-check" data-check-key="64s:18"><summary>An 82-year-old on apixaban hits her head without loss of consciousness and has no other CT indication. What does current practice advise, and how is apixaban reversed if she bleeds?</summary>
 
-Consider a CT head scan within 8 hours of the injury (NICE NG232, 2023). For a factor Xa inhibitor, four-factor prothrombin complex concentrate (25–50 units/kg) restores hemostasis (Harrison 22e, p954); andexanet alfa's US sales ended on 22.12.2025 (FDA, 2025).
+Consider a CT head scan within 8 hours of the injury, or within 1 hour if the person presents more than 8 hours after it (NICE NG232, 2023). For a factor Xa inhibitor, four-factor prothrombin complex concentrate (25–50 units/kg) restores hemostasis (Harrison 22e, p954); andexanet alfa's US sales ended on 22.12.2025 (FDA, 2025).
 
 </details>
 
