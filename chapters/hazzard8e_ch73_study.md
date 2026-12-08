@@ -179,11 +179,11 @@ No. Expected delayed relaxation should be interpreted against age norms, whereas
 </details>
 
 ### Age-associated cardiovascular changes — existing book image
-[Table 73-1, p1116](#p1116)
+[Table 73-1, p1116](?chapter=73#book-table-73-1)
 
 [June 2023 Q1](?chapter=bank&q=mcq-d852902c476364b525be2fb0) · [May 2024 Q41](?chapter=bank&q=mcq-16df878cdfb1631a3395a00d)
 
 ### Cardiovascular hemodynamic response to exercise — existing book image
-[Table 73-2, p1121](#p1121)
+[Table 73-2, p1121](?chapter=73#book-table-73-2)
 
 [June 2025 Q2](?chapter=bank&q=mcq-f6a934085589d01c76d9730c)

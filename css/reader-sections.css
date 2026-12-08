@@ -158,6 +158,7 @@
   color: var(--note-edge, var(--accent));
   font: 600 var(--type-label)/1.35 var(--ui);
 }
+:root[data-theme=light] #copy .front-practice-note > summary { color: var(--focus); }
 #copy .front-practice-note > .note {
   margin-block: 4px 6px;
 }

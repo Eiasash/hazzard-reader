@@ -2,6 +2,8 @@
 
 # Cerebrovascular Disease
 
+> Excluded from the IMA (Israeli Medical Association) required reading list (P005-2026); past examinations still include cerebrovascular questions and cite this chapter.
+
 Start with the distribution and timing of the deficit. Localize the lesion, distinguish ischemia from hemorrhage, and use the mechanism to select treatment.
 
 ## Ischemic stroke and transient ischemic attack
@@ -278,8 +280,6 @@ Tested: [June 2026 Q56](?chapter=bank&q=mcq-5df16a1d0d61c7ad67f08df6) · [June 2
 **שיקום לאחר האשפוז.** פגיעה נוירולוגית שמגבילה תפקוד, כגון חולשת יד, עשויה להצדיק שיקום באשפוז. כשהתסמינים קלים אפשר לעיתים להשתקם בבית. טיפול של קלינאי תקשורת לאחר שבץ כלול בסל הבריאות. במגבלה תפקודית משמעותית צוות המרפאה יכול להפנות לריפוי בעיסוק, לפיזיותרפיה ולשירותים נוספים לפי הצורך. [משרד הבריאות, ״שבץ מוחי״, 09.10.2024, ״טיפול בשבץ מוחי איסכמי״ ו״זכויות סוציאליות לאחר שבץ מוחי״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/stroke/).
 
 ## Test yourself
-
-The 2026 required reading list excludes this chapter. Past examinations still cover stroke.
 
 <details class="study-self-check" data-check-key="62s:clinical-dwi"><summary>Symptoms resolved and the early CT is normal. Which imaging finding still establishes infarction?</summary>
 

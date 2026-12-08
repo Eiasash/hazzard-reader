@@ -252,7 +252,6 @@ body #copy .tested-repeat {display:none}
   font-size:0.65em;line-height:1.4;
   display:flex;align-items:center;min-height:44px;min-width:44px;width:fit-content;margin:0;
 }
-#mcqViewport .mcq-cross {inline-size:auto;min-inline-size:52px;min-block-size:44px;padding:0 6px;font:550 calc(13px * var(--fs,1))/1.15 var(--ui);white-space:nowrap}
 #changedQuestions .changed-questions li a {display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #flashcardReveal {min-height:44px;min-width:44px;text-align:start}
 @media(pointer:coarse) and (max-height:460px){

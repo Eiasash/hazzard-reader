@@ -112,7 +112,7 @@ function formatHebrewReferences(block){
   // Isolate section-symbol citations (§15(א), §§45-47, 51(א)(4)) and dotted dates/domains in RTL text.
   const sub=String.raw`\((?:\d+|[א-ת]{1,3})\)`;
   const sec=String.raw`\d+[א-ת]{0,3}(?:`+sub+String.raw`)*`;
-  const secPattern=new RegExp(String.raw`\u00a7{1,2}[ \t]*`+sec+String.raw`(?:[ \t]*[,/–—-][ \t]*(?:`+sec+String.raw`|`+sub+String.raw`))*|\b\d{1,2}\.\d{1,2}\.\d{2,4}\b|\b[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)+\b`,'gu');
+  const secPattern=new RegExp(String.raw`\u00a7{1,2}[ \t]*`+sec+String.raw`(?:[ \t]*[,/–—-][ \t]*(?:`+sec+String.raw`|`+sub+String.raw`))*|\b\d{1,2}\.\d{1,2}\.\d{2,4}\b|\b(?<!\d,)[a-zA-Z0-9-]+(?:,\d{3})*(?:\.[a-zA-Z0-9-]+)+\b`,'gu');
   const tw=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),secNodes=[];
   while(tw.nextNode()){
     const n=tw.currentNode;

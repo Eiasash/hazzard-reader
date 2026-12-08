@@ -357,13 +357,15 @@ window.HazzardFlashcards = (() => {
         return yieldMap.size + 2;
       };
       const cardOrder = new Map(cards.map((card, i) => [card.id, i]));
+      // Chapters off the 2026 syllabus come last, as in Weakest chapters.
+      const elective = chapter => Number(!!window.HazzardElectiveChapters?.has(String(chapter || '')));
       const grades=gradesFor(cards),today=HazzardReview.day();
       const deck=cards.filter(card=>(next.scope==='all'||card.chapter===next.scope)&&(next.order!=='due'||(grades[card.id]&&dueDay(grades[card.id])<=today)||next.ids?.includes(card.id)));
       const inDeck = new Set(deck.map(card => card.id));
       const ranks = questions ? missedRanks(deck, questions) : new Map();
       const gradeRank = id => grades[id]?.grade === 'again' ? 0 : grades[id]?.grade === 'know' ? 2 : 1;
       const ids = next.ids ? next.ids.filter(id => inDeck.has(id)) : deck
-        .sort((a, b) => (ranks.get(a.id) || 0) - (ranks.get(b.id) || 0) || gradeRank(a.id) - gradeRank(b.id) || yieldRank(a.chapter) - yieldRank(b.chapter) || (cardOrder.get(a.id) ?? 0) - (cardOrder.get(b.id) ?? 0)).map(card => card.id);
+        .sort((a, b) => elective(a.chapter) - elective(b.chapter) || (ranks.get(a.id) || 0) - (ranks.get(b.id) || 0) || gradeRank(a.id) - gradeRank(b.id) || yieldRank(a.chapter) - yieldRank(b.chapter) || (cardOrder.get(a.id) ?? 0) - (cardOrder.get(b.id) ?? 0)).map(card => card.id);
       let position = Math.min(next.position || 0, ids.length);
       if (next.cardId && ids[position] !== next.cardId) {
         const found = ids.indexOf(next.cardId);
