@@ -12,7 +12,7 @@ window.HazzardFlashcards = (() => {
       const p=item.passage;
       return ['new','again','know'].includes(item.grade)&&isObject(p)&&
         ['front','back','chapter','readChapter','sourceLabel','anchor'].every(k=>typeof p[k]==='string')&&
-        (!p.questionId||/^mcq-[a-f0-9]{24}$/.test(p.questionId));
+        (!p.questionId||/^(?:mcq-[a-f0-9]{24}|hrq-\d{1,12})$/.test(p.questionId));
     }
     return /^ch\d+-[a-z0-9-]+$/.test(id)&&['know','again'].includes(item.grade);
   }
