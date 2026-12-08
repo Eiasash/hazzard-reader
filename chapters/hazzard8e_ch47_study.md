@@ -355,7 +355,7 @@ Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-w
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Types and contributors</strong></p>
 <ul>
-<li>Overflow incontinence: leakage with <strong>&gt; 300 mL</strong> left in the bladder after voiding; retention is <em>chronic</em> when &gt; 300 mL is found twice or more over <strong>6 months</strong>. Leakage is worse standing and minimal lying down. <span class="hams-cite">(Ham's p. 392)</span></li>
+<li>Overflow incontinence: leakage with <strong>&gt; 300 mL</strong> left in the bladder after voiding; retention is <em>chronic</em> when &gt; 300 mL is found twice or more over <strong>6 months</strong>. Leakage is worse standing and minimal lying down. (Ham's cut-off; Hazzard's lower one is in the PVR Differs line under Evaluation, below.) <span class="hams-cite">(Ham's p. 392)</span></li>
 <li>Ham's treats "functional incontinence" as an outdated category; current guidelines regard functional impairment as a contributor to the other types. <span class="hams-cite">(Ham's p. 392)</span></li>
 <li>Further contributors: <strong>vitamin B-12 deficiency</strong> (impaired sensation, detrusor underactivity), sleep apnea (nocturia), COPD/asthma cough (SUI), and <strong>SGLT2 inhibitors</strong> (diuresis, polyuria). Daytime compression stockings reduce nocturia from venous insufficiency. <span class="hams-cite">(Ham's p. 392–393)</span></li>
 </ul>
@@ -363,7 +363,7 @@ Most studies suggest a 60%–70% reduction in selected older adults; a 2- to 4-w
 <ul>
 <li>Red flags for prompt urology referral: sudden onset or sudden worsening of UI, hematuria, or pain. <span class="hams-cite">(Ham's p. 393)</span></li>
 <li><strong>ICIQ-UI Short Form</strong>: score = sum of items 3 (frequency, 0–5), 4 (amount, 0–6) and 5 (interference, 0–10). The UDI-6 is the other validated questionnaire. <span class="hams-cite">(Ham's p. 393–394)</span></li>
-<li>Measure PVR (ultrasound preferred) within <strong>10–15 minutes</strong> of voiding and confirm a high value with a second PVR. Upper-tract imaging is not recommended for lower urinary tract symptoms alone. <span class="hams-cite">(Ham's p. 395)</span></li>
+<li>Differs from Hazzard p. 707: Ham's measures PVR (ultrasound preferred) within <strong>10–15 minutes</strong> of voiding and confirms a high value with a second PVR; Hazzard measures it within a few minutes of a void. Upper-tract imaging is not recommended for lower urinary tract symptoms alone. <span class="hams-cite">(Ham's p. 395)</span></li>
 <li>Differs from Hazzard p. 707: Ham's says that, without consensus, a PVR <strong>greater than 300 mL</strong> is often used as elevated; Hazzard calls a PVR <strong>greater than 200 mL</strong> abnormal (100–200 mL interpreted with symptoms). <span class="hams-cite">(Ham's p. 395)</span></li>
 <li>Urodynamics are not for initial evaluation; their results do not correlate consistently with the success of SUI surgery. <span class="hams-cite">(Ham's p. 395)</span></li>
 </ul>

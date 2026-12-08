@@ -234,7 +234,7 @@ Book images cited by past exams. Tap an image to zoom.
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Heparins and HIT options</strong></p>
 <ul>
 <li>LMWH has a lower incidence of heparin-induced thrombocytopenia than UFH, but is not suitable in significant kidney disease because it is renally cleared. <span class="hams-cite">(Ham's p. 184)</span></li>
-<li>In suspected or proven HIT: <strong>fondaparinux</strong> (high anti-Xa specificity) is effective, and the IIa inhibitors (dabigatran, hirudin, bivalirudin, argatroban) are all approved. Hirudin commonly induces antibodies with anaphylaxis risk on re-exposure; <strong>argatroban is safe in severe renal impairment</strong>. <span class="hams-cite">(Ham's p. 184)</span></li>
+<li>In suspected or proven HIT, Ham's calls <strong>fondaparinux</strong> (high anti-Xa specificity) effective and lists the IIa inhibitors (dabigatran, hirudin, bivalirudin, argatroban) as approved; in the US labels argatroban is indicated for thrombosis in HIT, whereas dabigatran and fondaparinux carry no HIT indication (off-label there). Hirudin commonly induces antibodies with anaphylaxis risk on re-exposure; <strong>argatroban is safe in severe renal impairment</strong>. <span class="hams-cite">(Ham's p. 184)</span></li>
 <li>Bleeding on a factor Xa inhibitor without andexanet alfa available: give PCC or recombinant factor VIIa. <span class="hams-cite">(Ham's p. 184)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE epidemiology and diagnosis</strong></p>
@@ -242,13 +242,13 @@ Book images cited by past exams. Tap an image to zoom.
 <li>Differs from Hazzard p. 1515: Ham's gives VTE incidence as <strong>1–2 per 1000</strong> people in the general population; Hazzard gives an annual incidence of about <strong>2 to 3 in 1000</strong>. <span class="hams-cite">(Ham's p. 184)</span></li>
 <li>The Wells scores for DVT and PE were validated best in younger people without comorbidity or past VTE; interpret them with caution in older adults. <span class="hams-cite">(Ham's p. 185)</span></li>
 <li>A positive venous Doppler confirms DVT, but a negative one does not exclude DVT or PE; ultrasound sensitivity falls in asymptomatic patients and in calf DVT. <strong>Contrast venography</strong> is the definitive test to rule out DVT. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>Indeterminate V/Q scans are common in older adults, so CT angiography is recommended when noninvasive imaging is negative but suspicion is high; older adults have a low rate of contrast-induced nephropathy, and CTA's risks are lower than missing PE or anticoagulating empirically. <span class="hams-cite">(Ham's p. 185)</span></li>
+<li>Differs from Hazzard p. 1519: Ham's recommends CT angiography when noninvasive imaging is negative but suspicion is high, because indeterminate V/Q scans are common in older adults, contrast nephropathy is uncommon in them and CTA's risks are lower than missing PE or anticoagulating empirically; Hazzard keeps V/Q scanning for older patients with renal insufficiency or contrast allergy. <span class="hams-cite">(Ham's p. 185)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>VTE treatment</strong></p>
 <ul>
 <li><strong>Isolated distal DVT</strong> with mild symptoms and no risk factors for extension: repeat imaging over <strong>2 weeks</strong> rather than anticoagulating. <span class="hams-cite">(Ham's p. 185)</span></li>
 <li>For proximal DVT or PE, DOACs (apixaban, dabigatran, edoxaban, rivaroxaban) are recommended over vitamin K antagonists; UFH and VKAs are not first-line because of their high bleeding risk. <span class="hams-cite">(Ham's p. 185)</span></li>
-<li>After the <strong>3-month</strong> course, consider extended-phase therapy not only for unprovoked VTE but also for VTE provoked by a <em>persistent</em> risk factor. <span class="hams-cite">(Ham's p. 185)</span></li>
+<li>Differs from Hazzard p. 1521: after the <strong>3-month</strong> course Ham's considers extended-phase therapy not only for unprovoked VTE but also for VTE provoked by a <em>persistent</em> risk factor; Hazzard reserves extended therapy (beyond <strong>3 months</strong>) for unprovoked VTE. <span class="hams-cite">(Ham's p. 185)</span></li>
 <li>If an older adult with VTE cannot take anticoagulants because of bleeding risk, an <strong>IVC filter</strong> is an option to lower the risk of PE. <span class="hams-cite">(Ham's p. 185)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Perioperative anticoagulation</strong></p>
@@ -256,6 +256,6 @@ Book images cited by past exams. Tap an image to zoom.
 <li>Most procedures can be done on low-dose aspirin; the exceptions are central nervous system and spinal procedures. <span class="hams-cite">(Ham's p. 187)</span></li>
 <li>Continue anticoagulation for low-risk procedures: colonoscopy, pacemaker implantation, dental extraction, cataract surgery, joint aspiration, dermatologic procedure, venography, AV node ablation, coronary angiogram. <span class="hams-cite">(Ham's p. 186)</span></li>
 <li>When interruption is needed: rivaroxaban, apixaban or edoxaban stop <strong>1 day</strong> before (low bleeding risk) or <strong>2 days</strong> (high). Dabigatran by CrCl: low risk, <strong>≥ 50</strong> mL/min 1 day and <strong>&lt; 50</strong> 2 days; high risk, ≥ 50 2 days and &lt; 50 <strong>4 days</strong>. Stop warfarin <strong>5 days</strong> before. <span class="hams-cite">(Ham's p. 186)</span></li>
-<li>Bridge only when needed (high stroke risk, recent DVT, high-risk mechanical valve): therapeutic LMWH <strong>1 mg/kg twice daily</strong> starting <strong>3 days</strong> before surgery, last dose <strong>24 h</strong> before, resumed <strong>49–72 h</strong> after (as printed); resume warfarin postoperatively, considering a bolus dose. <span class="hams-cite">(Ham's p. 186)</span></li>
+<li>Bridge only when needed (high stroke risk, recent DVT, high-risk mechanical valve): therapeutic LMWH <strong>1 mg/kg twice daily</strong> starting <strong>3 days</strong> before surgery, last dose <strong>24 h</strong> before, resumed <strong>49–72 h</strong> after (as printed); resume warfarin postoperatively. Ham's figure adds that a bolus dose may be considered, but the US warfarin label advises against routine loading doses (more bleeding, no faster protection against clotting). <span class="hams-cite">(Ham's p. 186)</span></li>
 </ul>
 </div>
