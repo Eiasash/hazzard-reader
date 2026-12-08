@@ -236,9 +236,8 @@ Median survival for anaplastic thyroid carcinoma is about 5 months. Radioactive 
 </details>
 
 ## Drugs and factors altering levothyroxine absorption and metabolism
-<a id="p1553"></a>
 
-Table 98-7, p1553 · [Read source](?chapter=98#p1553)
+<a href="?chapter=98#p1553">p1553</a>
 
 > - *Decreased levothyroxine absorption*
 >   - Increased GI tract binding of levothyroxine: iron (as supplements and in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine
