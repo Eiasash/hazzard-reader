@@ -8663,8 +8663,8 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "exam-p1480-mcq-5967f5970f29d909cde6fe19",
-    "front": "A patient with pneumonia has hemoglobin of 8.3 g/dL, high ferritin, low transferrin and creatinine of 1.9 mg/dL. What must you establish before prescribing an ESA (Erythropoiesis-stimulating agents)?",
-    "back": "Confirm persistent CKD-related anemia and address reversible causes, including inflammation. The exam favors renal anemia with an ESA. A single creatinine cannot establish chronicity. Hazzard 8e, p. 1480, and KDIGO 2026, Figure 5.",
+    "front": "A 92-year-old woman with native aortic stenosis and pneumonia has Hb 8.3 g/dL, normal LDH (275 U/L), ferritin 648 ng/mL, low transferrin, and creatinine 1.9 mg/dL. Why is renal anemia favored over valve hemolysis, and what must be verified before starting an erythropoiesis-stimulating agent (ESA)?",
+    "back": "Creatinine 1.9 mg/dL at age 92 means eGFR <30 mL/min/1.73 m² (renal erythropoietin deficiency), while native aortic stenosis (no prosthetic valve) and normal LDH argue against mechanical hemolysis; ferritin 648 ng/mL reflects inflammation, not iron deficiency. Before starting an ESA in practice, confirm chronic CKD and resolve the acute pneumonia first (KDIGO 2026 Practice Point 3.1.2). Hazzard 8e, p. 1480.",
     "questionIds": [
       "mcq-5967f5970f29d909cde6fe19"
     ]
@@ -8674,14 +8674,14 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-workup",
-    "front": "An independent patient with stable CKD has hemoglobin of 11.1 g/dL and no anemia symptoms. Start an ESA (Erythropoiesis-stimulating agents)?",
-    "back": "Monitor the trend and finish assessing correctable causes. An ESA is usually unnecessary at this hemoglobin in stable nondialysis CKD. GRS, Nephrology, Chronic Kidney Disease. Related Hazzard 8e evaluation, p. 1480.",
+    "front": "An independent 82-year-old man with stable nondialysis CKD has Hb 11.1 g/dL, ferritin 354 ng/mL, low transferrin, normal B12/folate, and no anemia symptoms. Should you start an ESA or IV iron?",
+    "back": "Neither—monitor Hb and kidney function. Hb 11.1 g/dL is above the KDIGO 2026 nondialysis CKD ESA initiation window (8.5–10.0 g/dL; target ceiling <11.5 g/dL to avoid stroke/MACE), and ferritin 354 ng/mL exceeds the iron threshold (<100 ng/mL with TSAT <40%, or 100 to <300 ng/mL with TSAT <25%). Hazzard 8e, p. 1480; KDIGO 2026 Recs 2.3, 3.2.2, 3.3.1.",
     "questionIds": [
       "mcq-b64b2a93425c5569d9a155e6"
     ],
     "studyReference": {
       "anchor": "ch94s-stable-renal",
-      "label": "June 2022 renal case and KDIGO Figure 5"
+      "label": "June 2022 renal case and KDIGO 2026 thresholds"
     },
     "sourceLabel": "Related Hazzard evaluation · p. 1480"
   },
@@ -8690,8 +8690,8 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-causes",
-    "front": "During sepsis, serum iron and transferrin fall while ferritin and CRP rise. What is happening to iron?",
-    "back": "Inflammation raises hepcidin, restricting iron release from stores and availability to the marrow. Treat the infection and reassess. The 2020 exam cites Harrison, pp. 629–630. The corresponding 21e comparison is Table 97-6, p. 753.",
+    "front": "During MRSA sepsis (CRP 158 mg/L), serum iron and transferrin fall while ferritin rises above normal. What mechanism causes this, and what is the primary treatment?",
+    "back": "IL-6 increases hepcidin, trapping iron in macrophages (functional iron restriction), while TNF-α and IFN-γ blunt erythropoietin and marrow response. Treat the underlying infection and wounds rather than giving IV iron (avoid IV iron in active infection). Hazzard 8e, p. 1480; Harrison 22e, pp. 767–769, Table 102-3 and Figure 102-3.",
     "questionIds": [
       "mcq-e8b485ecde3675dc9786a734"
     ],
@@ -8706,8 +8706,8 @@
     "chapter": "94",
     "page": 1474,
     "anchor": "ch94-stress",
-    "front": "Hemoglobin is 8.5 g/dL with normal cell size and iron indices just after hip fracture fixation. Which cause best fits the timing?",
-    "back": "Perioperative blood loss, with a possible dilutional contribution. Follow serial hemoglobin and assess continued loss if it falls further. GRS, Hematology. Hazzard 8e, p. 1474, explains reduced marrow reserve after bleeding.",
+    "front": "Immediately after hip fracture fixation, a previously healthy 75-year-old man has Hb 8.5 g/dL, MCV 88 fL, and normal ferritin, iron, B12, folate, WBC, and platelets. What is the likeliest cause?",
+    "back": "Acute postoperative blood loss with hemodilution (mean Hb drop 2.8 g/dL and 93.0% anemic at nadir in Halm et al., 2004), compounded by blunted older-adult marrow reserve under stress. Monitor serial counts and evaluate for ongoing bleeding if Hb continues to fall. Hazzard 8e, p. 1474; Harrison 22e, p. 807.",
     "questionIds": [
       "mcq-e3641c7ad953ca3a3d403746"
     ],
@@ -8722,8 +8722,8 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-iron",
-    "front": "Why leave a day between oral iron doses in a stable older adult with iron-deficiency anemia?",
-    "back": "A dose raises hepcidin for up to 24 hours. The next day, less intestinal iron reaches the blood. Alternate-day dosing avoids that interval and oral therapy is usually sufficient. Hazzard 8e, p. 1480.",
+    "front": "Why is every-other-day oral iron generally preferred over daily dosing in iron-deficiency anemia?",
+    "back": "Oral iron raises circulating hepcidin for up to 24 hours, reducing intestinal iron absorption on the following day. Alternate-day dosing improves fractional absorption and reduces gastrointestinal side effects (Stoffel et al., 2017, 2023). Hazzard 8e, p. 1480.",
     "questionIds": [
       "mcq-d989e8f41faf9358b2743e5f",
       "mcq-491e8548e27bbf805f604686",
@@ -8737,8 +8737,8 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-intravenous",
-    "front": "When should oral iron be replaced by an infusion?",
-    "back": "Consider intravenous iron when an adequate oral course fails to improve the anemia or adverse effects prevent treatment. Check why the response is poor, including ongoing loss. Hazzard 8e, p. 1480.",
+    "front": "When should oral iron be replaced by intravenous iron, which formulations does Hazzard list, and what cautions apply?",
+    "back": "Switch to IV iron (iron sucrose, ferric gluconate, or ferric carboxymaltose) when oral iron fails to ameliorate anemia or is not tolerated. Also evaluate for ongoing blood loss or malabsorption, avoid IV iron during active infection, and watch for hypophosphatemia with repeated ferric carboxymaltose. Hazzard 8e, p. 1480; Harrison 22e, p. 767.",
     "questionIds": [
       "mcq-a792bb8ad54498d29487046c",
       "mcq-2a937050d9430d7a30da21d6",
@@ -8751,8 +8751,8 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-workup",
-    "front": "Which tests distinguish common causes of anemia before you ascribe it to aging or CKD?",
-    "back": "Start with CBC and differential, reticulocytes, iron indices and ferritin, B12, red-cell folate, creatinine, thyroid and liver function. Select further studies from the findings. Marrow biopsy is warranted when marrow malignancy is suspected. Hazzard 8e, p. 1480.",
+    "front": "What belongs in the Tier 1 vs Tier 2 anemia work-up in older adults, and when is bone marrow biopsy mandatory?",
+    "back": "Tier 1: CBC with differential, reticulocytes, ferritin, iron studies, creatinine, vitamin B12, red blood cell folate, thyroid and liver function tests. Tier 2 (if initial tests are nonrevealing): EPO, copper, zinc, CRP, LDH, haptoglobin, serum protein electrophoresis. Bone marrow aspiration and biopsy are mandatory when hematologic malignancy (MDS or leukemia) is suspected. Hazzard 8e, p. 1480.",
     "questionIds": [
       "mcq-4caa65474b9733a526dfd9b6",
       "mcq-f0e487f2b65842ecf04ed41d",
@@ -8765,8 +8765,8 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-unexplained",
-    "front": "After a negative anemia work-up, how can erythropoietin help explain some cases despite preserved filtration?",
-    "back": "Some patients produce too little erythropoietin for the degree of anemia despite preserved renal excretory function. Unexplained anemia is a diagnosis of exclusion. Clonal mutations account for only a minority. Hazzard 8e, p. 1480.",
+    "front": "How is unexplained anemia of the elderly (UAE) defined, how common is it, and what mechanism explains many cases?",
+    "back": "UAE (34%–44% of older-adult anemia) is a diagnosis of exclusion after ruling out iron/vitamin deficiency, inflammation, CKD, and hematologic malignancy. Extensive evaluation finds insufficient erythropoietin production without CKD in a significant portion; clonal hematopoiesis does NOT account for most UAE. Hazzard 8e, p. 1480.",
     "questionIds": [
       "mcq-e8482e204c5ed512bec605e9",
       "mcq-38a795de141595e2fc888769",
@@ -8778,8 +8778,8 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-transfusion",
-    "front": "A patient with chronic anemia now has chest pain and dyspnea on minimal exertion at 7.6 g/dL. What changes?",
-    "back": "New end-organ ischemia supports prompt transfusion and clinical reassessment. Hazzard gives 8 g/dL in this situation and 7 g/dL as its general threshold. Neither is a universal treatment target. Hazzard 8e, p. 1480.",
+    "front": "A patient with chronic MDS anemia develops new chest pain and dyspnea at Hb 7.6 g/dL. How do Hazzard and AABB 2023/2025 guide transfusion?",
+    "back": "New ischemic symptoms below 8 g/dL prompt immediate transfusion plus urgent evaluation for acute coronary syndrome (Hazzard: 7 g/dL general, 8 g/dL end-organ ischemia). AABB 2023 uses <7 g/dL general, <7.5 g/dL cardiac surgery, <8 g/dL orthopedic/preexisting CVD; AABB 2025 conditionally favors <10 g/dL in acute MI (low certainty). Hazzard 8e, p. 1480.",
     "questionIds": [
       "mcq-4bc455efd05c6f1c86df64a8"
     ]
@@ -8789,8 +8789,8 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-chronic-transfusion",
-    "front": "Why might increasing a chronic hemolysis transfusion target from 6 to 7 g/dL make treatment worse?",
-    "back": "In the chapter’s example the patient functions well at a stable 6 g/dL. Maintaining 7 g/dL increases transfusions without improving quality of life. New symptoms or a falling level would prompt reassessment. Hazzard 8e, p. 1480.",
+    "front": "Why does raising a chronic hemolytic anemia target from a stable asymptomatic baseline of 6 g/dL to 7 g/dL fail to help?",
+    "back": "Aiming for 7 g/dL in an asymptomatic patient adapted to 6 g/dL only increases transfusion frequency and treatment burden without improving quality of life; individualize thresholds by comorbidities, baseline, and symptoms. Hazzard 8e, p. 1480.",
     "questionIds": [
       "mcq-71fc7746ea319783cc9fe74d",
       "mcq-401b01ce02c31c9f05cba4ae"
@@ -8801,8 +8801,8 @@
     "chapter": "94",
     "page": 1480,
     "anchor": "ch94-quality",
-    "front": "A frail patient struggles to attend weekly injection visits. Which outcome should shape anemia treatment?",
-    "back": "Weigh symptom relief and daily function against adverse effects and the practical burden of treatment. Achieving a normal hemoglobin concentration alone does not justify repeated visits or transfusions. Hazzard 8e, p. 1480.",
+    "front": "A frail 85-year-old struggles to attend weekly clinic injections for chronic anemia. What overarching principle guides treatment?",
+    "back": "Anemia therapy should be age-adjusted, weighing potential side effects, practical visit burden, and quality-of-life benefit rather than chasing a fixed normal hemoglobin concentration. Hazzard 8e, p. 1480.",
     "questionIds": [
       "mcq-4e6ac123c2f829c3e574dbd1"
     ]
@@ -8812,11 +8812,43 @@
     "chapter": "94",
     "page": 1479,
     "anchor": "ch94-inflammaging",
-    "front": "How can an older patient have impaired adaptive immunity and persistent inflammatory signaling at the same time?",
-    "back": "Inflammaging is systemic, chronic, low-grade inflammation. Senescent T cells proliferate poorly yet may activate inflammatory pathways. In the marrow, IL-1 (interleukin-1) favors myeloid differentiation and IL-6 promotes platelet production. Hazzard 8e, p. 1479.",
+    "front": "What is inflammaging, and how do senescent T cells and marrow cytokines contribute to hematopoietic aging?",
+    "back": "Inflammaging is systemic, chronic, low-grade persistent inflammation driven by noxious stimuli and chronic infections (CMV, EBV, HCV, HIV). Senescent CD4+/CD8+ T cells (short telomeres, CD27−/CD28−, CD8+/CD28−/CD45RA+ TEMRA) activate p38 MAPK and NF-κB; IL-1 drives myeloid skewing, IL-6 promotes thrombopoiesis, and constitutive NF-κB drives HSC hyperproliferation. Hazzard 8e, p. 1479.",
     "questionIds": [
       "mcq-cbfe7f3cff9bc361d44a5610"
     ]
+  },
+  {
+    "id": "ch94-three-hallmarks-hsc",
+    "chapter": "94",
+    "page": 1473,
+    "front": "What are the three hallmarks of hematopoietic aging, how many self-renewal divisions can HSCs undergo, and how common is baseline lymphopenia?",
+    "back": "(1) HSC functional decline (only 4 lifetime self-renewal divisions before dormancy; 5th loses regenerative capacity → defective stress hematopoiesis); (2) increased clonal hematopoiesis (10-fold myeloid malignancy RR); (3) myeloid skewing with impaired lymphopoiesis (compromised innate and adaptive immunity; baseline lymphopenia in ~25% of older adults, an independent mortality risk factor). Hazzard 8e, pp. 1473–1476.",
+    "questionIds": []
+  },
+  {
+    "id": "ch94-chip-vs-ccus",
+    "chapter": "94",
+    "page": 1475,
+    "front": "What are the top three CHIP genes, CHIP's prevalence in the 70s and 90s, and the WHO 2022 distinction between CHIP and CCUS?",
+    "back": "Top genes: DNMT3A, TET2, and ASXL1 (epigenetic chromatin regulators). Prevalence reaches 15% in the 70s and 20% in the 90s, though most CHIP never progresses to MDS/AML. WHO 2022 defines CHIP as myeloid driver mutation at VAF ≥2% (≥4% X-linked in males) without cytopenia, and CCUS as the same with persistent unexplained cytopenia not meeting MDS criteria. Hazzard 8e, pp. 1475–1476; WHO 2022.",
+    "questionIds": []
+  },
+  {
+    "id": "ch94-niche-aging-shift",
+    "chapter": "94",
+    "page": 1478,
+    "front": "How do HSC niche location, mesenchymal stromal cells (MSCs), and Wnt signaling shift with aging?",
+    "back": "Aged HSCs migrate away from the bone surface from the quiescent periendosteal arteriolar niche (lymphopoiesis) into the sympathetically innervated sinusoidal niche (myelopoiesis); aging MSCs shift from osteoblasts to adipocytes (more marrow fat); and intrinsic signaling shifts from canonical Wnt to noncanonical Wnt5a–Cdc42 (loss of cell polarity, reversible experimentally by CASIN). Hazzard 8e, pp. 1477–1480.",
+    "questionIds": []
+  },
+  {
+    "id": "ch94-who-anemia-normal-aging",
+    "chapter": "94",
+    "page": 1479,
+    "front": "What are the WHO anemia cutoffs (retained in 2024), what is the community prevalence at ≥65 and ≥85, and does normal aging lower mean hemoglobin?",
+    "back": "WHO cutoffs: <13 g/dL (<130 g/L) in men and <12 g/dL (<120 g/L) in nonpregnant women. Prevalence exceeds 10% at ≥65 years and 20% at ≥85 years. Normal aging does NOT lower baseline Hb: after excluding iron deficiency, high creatinine, and high ESR/CRP (NHANES-III and Scripps-Kaiser), mean Hb stays unchanged across age groups regardless of sex or race. Hazzard 8e, p. 1479; WHO 2024.",
+    "questionIds": []
   },
   {
     "id": "ch104-vaccination-record",
@@ -9656,6 +9688,709 @@
     "recallKeys": [
       "42s:5"
     ]
+  },
+  {
+    "id": "ch73-study-recall-2",
+    "chapter": "73",
+    "front": "Which cardiac node suffers the largest age-related pacemaker-cell loss, and why must the quoted percentage be qualified?",
+    "back": "The sinoatrial (SA) node, with most lost volume replaced by fat. Hazzard 8e gives 75% loss in the anatomy summary (p. 1116) versus 90% by age 70 in the narrative text (p. 1117). Atrioventricular (AV) nodal losses are much more modest (predominantly fibrosis)—never transfer SA-node figures to the AV node.",
+    "questionIds": [
+      "mcq-9cd512aa5d4da9861ca5104a",
+      "mcq-5eb797ed9d3cec22b634c30d"
+    ],
+    "recallKeys": [
+      "73s:recall-2"
+    ],
+    "anchor": "p1116",
+    "page": 1116
+  },
+  {
+    "id": "ch73-study-recall-3",
+    "chapter": "73",
+    "front": "What happens to sarcoplasmic reticulum (SR) calcium storage, reuptake, and leak in the aging heart?",
+    "back": "SR calcium accumulation, retention, and effective reuptake decline (reuptake falls nearly 50% in old rodents; SERCA content declines in old humans) while spontaneous SR calcium leak ('sparks') increases, slowing active relaxation and shrinking calcium stores for the next beat. Hazzard 8e, p. 1117.",
+    "questionIds": [
+      "mcq-9cd512aa5d4da9861ca5104a"
+    ],
+    "recallKeys": [
+      "73s:recall-3"
+    ],
+    "anchor": "p1117",
+    "page": 1117
+  },
+  {
+    "id": "ch73-study-recall-4",
+    "chapter": "73",
+    "front": "How does age-associated myocardial fibrosis differ from a post-infarction scar?",
+    "back": "Increased interstitial collagen produces a diffuse delicate fibrosis pattern rather than focal post-MI scar patches. Collagen content roughly doubles with thicker cross-linked fibers (ischemia and hypertension accelerate it but are not required; human MRI ECV data are mixed). Hazzard 8e, p. 1117.",
+    "questionIds": [
+      "mcq-9cd512aa5d4da9861ca5104a",
+      "mcq-d852902c476364b525be2fb0"
+    ],
+    "recallKeys": [
+      "73s:recall-4"
+    ],
+    "anchor": "p1117",
+    "page": 1117
+  },
+  {
+    "id": "ch73-study-recall-5",
+    "chapter": "73",
+    "front": "Does prevalent cardiac amyloid deposition after age 90 mean amyloid cardiomyopathy is benign normal aging?",
+    "back": "No. Although found in >90% of hearts >90 years (uncommon <60 years), heavy deposition causes progressive heart failure (systemic senile amyloidosis) and Hazzard classifies senile amyloid as likely a disease process rather than aging (pp. 1117, 1131).\nCurrent practice (not the book): Now termed ATTRwt-CM, diagnosed noninvasively via 99mTc-PYP/DPD/HMDP SPECT after excluding AL amyloidosis, and treated with tafamidis, acoramidis, or vutrisiran.",
+    "questionIds": [
+      "mcq-d852902c476364b525be2fb0"
+    ],
+    "recallKeys": [
+      "73s:recall-5"
+    ],
+    "anchor": "p1117",
+    "page": 1117
+  },
+  {
+    "id": "ch73-study-recall-6",
+    "chapter": "73",
+    "front": "What is the modern synthesis for indexed left ventricular (LV) mass and left atrial (LA) size in healthy aging?",
+    "back": "Indexed LV mass shows no significant change to a slight reduction after accounting for body size, whereas LA size increases with age (frank LA enlargement before age 70 suggests disease; after 70 aging alone can contribute). LA dilation reflects chronic elevated filling pressure but cannot by itself distinguish its cause. Hazzard 8e, pp. 1116, 1118.",
+    "questionIds": [
+      "mcq-16df878cdfb1631a3395a00d",
+      "mcq-5eb797ed9d3cec22b634c30d"
+    ],
+    "recallKeys": [
+      "73s:recall-6"
+    ],
+    "anchor": "p1118",
+    "page": 1118
+  },
+  {
+    "id": "ch73-study-recall-11",
+    "chapter": "73",
+    "front": "What distinguishes coronary atherosclerosis from Mönckeberg medial calcification in cardiac aging?",
+    "back": "Coronary atherosclerosis (atheroma) is a definable disease process, whereas Mönckeberg medial calcification (arteriosclerosis) probably reflects age-related degeneration alongside coronary dilation and tortuosity. The senile calcification triad (aortic cusps, mitral annulus, coronaries) reduces coronary calcium-score specificity after age 75. Hazzard 8e, p. 1120.",
+    "questionIds": [
+      "mcq-5eb797ed9d3cec22b634c30d"
+    ],
+    "recallKeys": [
+      "73s:recall-11"
+    ],
+    "anchor": "p1120",
+    "page": 1120
+  },
+  {
+    "id": "ch73-study-recall-12",
+    "chapter": "73",
+    "front": "State the directions of change in PR/QRS/QT intervals, QRS axis, LV stiffness/relaxation, and aortic impedance with normal aging.",
+    "back": "PR, QRS, and QT intervals prolong with left axis deviation; LV stiffness increases while diastolic relaxation decreases; and arteries stiffen so aortic impedance increases (raising afterload and widening pulse pressure). Hazzard 8e, p. 1121.",
+    "questionIds": [
+      "mcq-f6a934085589d01c76d9730c",
+      "mcq-658204486ccbe771d799fa34",
+      "mcq-f121837cfb50e262575eef98"
+    ],
+    "recallKeys": [
+      "73s:recall-12"
+    ],
+    "anchor": "p1121",
+    "page": 1121
+  },
+  {
+    "id": "ch73-study-recall-13",
+    "chapter": "73",
+    "front": "How do resting heart rate, intrinsic heart rate, and maximum exercise heart rate change with healthy aging?",
+    "back": "Resting heart rate is unchanged; intrinsic heart rate (propranolol + atropine) declines 5–6 beats/min per decade (leaving resting HR near intrinsic HR at age 80 with blunted atropine response); and maximum exercise HR predictably declines as 208 − (0.7 × age) despite higher norepinephrine and vigorous training. Hazzard 8e, pp. 1121–1122.",
+    "questionIds": [],
+    "recallKeys": [
+      "73s:recall-13"
+    ],
+    "anchor": "p1121",
+    "page": 1121
+  },
+  {
+    "id": "ch73-study-recall-14",
+    "chapter": "73",
+    "front": "Can a restrictive/pseudonormal filling pattern or a regional wall-motion abnormality be dismissed as normal aging?",
+    "back": "No. Delayed relaxation (and an S4 >75 y) is expected for age—and mitral annular tissue Doppler e' is relatively load-independent (correcting Hazzard p. 1123 misprint)—whereas pseudonormal or restrictive filling indicates disease/HF, and regional wall-motion abnormalities (0.4% F / 0.5% M in CHS) are always abnormal. Hazzard 8e, pp. 1123–1124, 1127.",
+    "questionIds": [],
+    "recallKeys": [
+      "73s:recall-14"
+    ],
+    "anchor": "p1123",
+    "page": 1123
+  },
+  {
+    "id": "ch73-myocyte-hypertrophy",
+    "chapter": "73",
+    "front": "As total cardiomyocyte count declines by up to 50% with aging, what happens to the surviving myocytes?",
+    "back": "Surviving cardiomyocytes enlarge (compensatory hypertrophy to higher afterload) and become much more heterogeneous in size, and the largest cells are the most vulnerable to stress. Annual human renewal slows from 1% (age 25) to 0.45% (age 75), so loss outpaces stem-cell replacement. Hazzard 8e, p. 1116.",
+    "questionIds": [
+      "mcq-0c53b0f7cf2a143c6536201f"
+    ],
+    "anchor": "p1116",
+    "page": 1116
+  },
+  {
+    "id": "ch73-sigmoid-septum-hcm",
+    "chapter": "73",
+    "front": "Why does a sigmoid (senile) septum complicate echocardiography in older adults?",
+    "back": "Mild disproportionate thickening of the basal ventricular septum mimics asymmetric septal hypertrophy of hypertrophic cardiomyopathy (HCM: septum ≥15 mm in men, ≥13 mm in women; Harrison 22e, p. 2002) and may reflect chronic hypertension rather than pure biological aging. Hazzard 8e, p. 1119.",
+    "questionIds": [
+      "mcq-80af17de0530297934e55de3"
+    ],
+    "anchor": "p1119",
+    "page": 1119
+  },
+  {
+    "id": "ch73-valves-sclerosis-regurg-septum",
+    "chapter": "73",
+    "front": "What separates normal aging from disease in valvular regurgitation, aortic sclerosis, and the atrial septum?",
+    "back": "Normal aging causes trivial or mild central regurgitation with age-normal leaflets (90% multivalvular by age 80, aortic earliest) and a thickened, stiff, less mobile atrial septum. Aortic sclerosis (26% in CHS, jet velocity <2.5 m/s) carries 1.5-fold CV mortality; calcific AS is unaffected by statins; gross MAC (40% women >90 y, 4:1 F:M) is likely disease; and a thin hypermobile atrial septum warrants color Doppler + agitated saline for aneurysm, PFO, or ASD. Hazzard 8e, pp. 1119–1120.",
+    "questionIds": [
+      "mcq-e5cc2cb095584f3c6b127a3d",
+      "mcq-383b8e2c7d2822050725e688",
+      "mcq-80ebf76499cac92efe4e4ffc",
+      "mcq-658204486ccbe771d799fa34",
+      "mcq-f121837cfb50e262575eef98"
+    ],
+    "anchor": "p1120",
+    "page": 1120
+  },
+  {
+    "id": "ch73-pwv-reflected-waves",
+    "chapter": "73",
+    "front": "How does doubling of aortic pulse-wave velocity (age 20 to 80) alter reflected pressure waves and blood pressure?",
+    "back": "Reflected pressure waves return earlier—before aortic valve closure (in systole) instead of during diastole—raising LV afterload, LVH, diastolic dysfunction, systolic BP, and pulse pressure while reducing diastolic BP and coronary perfusion. Augmentation index (ΔP/PP) quadruples; Framingham SBP rises 5 mm Hg/decade to age 60 then 10 mm Hg/decade in men (earlier shift in women). Aerobic training lowers stiffness and raises VO₂max ≥15%, whereas alagebrium failed in BENEFICIAL (2011). Hazzard 8e, pp. 1129–1131.",
+    "questionIds": [
+      "mcq-9a219f5ebe95797d50aa6763"
+    ],
+    "anchor": "p1130",
+    "page": 1130
+  },
+  {
+    "id": "ch96-study-1",
+    "chapter": "96",
+    "front": "Which laboratory pattern suggests an intrinsic-pathway defect, and what two coagulation-panel errors appear in Chapter 96?",
+    "back": "A prolonged aPTT with normal PT (consider subcutaneous heparin prophylaxis [#1 hospital cause], factor VIII/IX/XI/XII deficiency, VWD, lupus anticoagulant, or acquired factor VIII inhibitor). Book errors [sic]: PT detects factors VII, X, V, II, and fibrinogen (not factor IX, which is intrinsic/aPTT), and unfractionated heparin prolongs the aPTT (or both at very high levels), not isolated PT. Hazzard 8e, pp. 1512–1513; Harrison 22e, pp. 474–475.",
+    "questionIds": [
+      "mcq-b80e76fc9d76538fb9789ac7"
+    ],
+    "recallKeys": [
+      "96s:1",
+      "96s:recall-1"
+    ],
+    "anchor": "p1512",
+    "page": 1512
+  },
+  {
+    "id": "ch96-study-2",
+    "chapter": "96",
+    "front": "Which inherited factor deficiency causes an isolated prolonged aPTT with a variable bleeding history that often surfaces only after surgery?",
+    "back": "Factor XI deficiency (hemophilia C). Unlike hemophilia A and B (childhood soft-tissue and joint bleeding), factor XI deficiency bleeds variably, often only after surgical or dental challenges, and has high prevalence in Ashkenazi and Iraqi Jewish populations (~6% heterozygotes). Hazzard 8e, pp. 1512–1513; Harrison 22e, p. 932.",
+    "questionIds": [
+      "mcq-b80e76fc9d76538fb9789ac7"
+    ],
+    "recallKeys": [
+      "96s:2"
+    ],
+    "anchor": "p1512",
+    "page": 1512
+  },
+  {
+    "id": "ch96-study-3",
+    "chapter": "96",
+    "front": "What coagulation test abnormality commonly arises in hospitalized older adults with poor dietary intake?",
+    "back": "Dietary vitamin K deficiency causes an isolated prolonged PT with a normal aPTT (early deficiency depletes short-half-life factor VII first; severe/late deficiency can prolong both PT and aPTT). Hazzard 8e, pp. 1512–1513; Harrison 22e, p. 935.",
+    "questionIds": [
+      "mcq-b80e76fc9d76538fb9789ac7"
+    ],
+    "recallKeys": [
+      "96s:3"
+    ],
+    "anchor": "p1512",
+    "page": 1512
+  },
+  {
+    "id": "ch96-study-4",
+    "chapter": "96",
+    "front": "Why does a lupus anticoagulant confound interpretation of an isolated prolonged aPTT?",
+    "back": "It is the most common acquired inhibitor and prolongs the phospholipid-dependent aPTT in vitro (failing to correct on mixing), yet clinically it is associated with arterial and venous thrombosis rather than bleeding. Hazzard 8e, pp. 1512–1513, 1516; Harrison 22e, p. 475.",
+    "questionIds": [
+      "mcq-b80e76fc9d76538fb9789ac7",
+      "mcq-08ad58cb588514eb5cb52bcb"
+    ],
+    "recallKeys": [
+      "96s:4"
+    ],
+    "anchor": "p1512",
+    "page": 1512
+  },
+  {
+    "id": "ch96-study-5",
+    "chapter": "96",
+    "front": "What clinical presentation in an older adult warrants urgent evaluation for acquired hemophilia A (factor VIII inhibitor)?",
+    "back": "Acute spontaneous subcutaneous, GI, or muscle bleeding without trauma or prior bleeding history, paired with an isolated prolonged aPTT (median age 64–78; up to 50% idiopathic; hemarthrosis rare; mortality >20% if delayed). Mixing studies fail to correct after 37 °C incubation; treat with bypassing agents + immunosuppression. Hazzard 8e, p. 1512; Harrison 22e, p. 936.",
+    "questionIds": [],
+    "recallKeys": [
+      "96s:5"
+    ],
+    "anchor": "p1512",
+    "page": 1512
+  },
+  {
+    "id": "ch96-study-6",
+    "chapter": "96",
+    "front": "How does time of onset separate mechanisms of drug-induced thrombocytopenia, and why is day-5 TMP–SMX thrombocytopenia NOT myelosuppression?",
+    "back": "<24 hours = preexisting allo/autoantibodies (e.g., GP IIb/IIIa inhibitors); 3–10 days = immune-mediated anamnestic recall response (e.g., TMP–SMX upon prior, often unrecorded sensitization); >2 weeks = nonimmune myelosuppression or primary alloimmunization (median ~21 d). Because normal platelets live 7–10 days (book prints 'half-life 8–10 days' [sic]), pure marrow suppression cannot plunge isolated platelets severely by day 5. Hazzard 8e, pp. 1513–1514; Harrison 22e, pp. 921–923.",
+    "questionIds": [
+      "mcq-3906ed2ba944bc31f884ba0c"
+    ],
+    "recallKeys": [
+      "96s:6",
+      "96s:recall-2"
+    ],
+    "anchor": "p1514",
+    "page": 1514
+  },
+  {
+    "id": "ch96-study-7",
+    "chapter": "96",
+    "front": "Which clinical complication supports heparin-induced thrombocytopenia (HIT) when platelets drop on heparin, and how is it confirmed and managed?",
+    "back": "New arterial or venous thrombosis (venous > arterial), typically 5–14 days after starting heparin (<5 d if exposed within ~3 mo). Evaluate with the 4Ts score + PF4 immunoassay + serotonin release assay (most specific); stop ALL heparins (including LMWH), start a non-heparin anticoagulant (e.g., argatroban in severe CKD), avoid platelet transfusions, and hold warfarin until platelets recover. Hazzard 8e, pp. 1514–1515; Harrison 22e, pp. 923, 948.",
+    "questionIds": [
+      "mcq-367e30a2ed9b80657da3ed48"
+    ],
+    "recallKeys": [
+      "96s:7",
+      "96s:recall-3"
+    ],
+    "anchor": "p1514",
+    "page": 1514
+  },
+  {
+    "id": "ch96-study-8",
+    "chapter": "96",
+    "front": "When are first-line corticosteroids indicated in newly diagnosed primary ITP, and what initial regimens are used?",
+    "back": "For newly diagnosed (<3 months) primary ITP (isolated platelets <100 × 10⁹/L) with platelets <30 × 10⁹/L who are asymptomatic or have minor mucocutaneous bleeding: prednisone 0.5–2.0 mg/kg/day or dexamethasone 40 mg/day for 4 days. Monitor closely for hypertension, hyperglycemia, insomnia, depression, gastritis, myopathy, and osteoporosis; check HIV/HCV serologies, and reserve bone marrow biopsy for other unexplained cytopenias. Hazzard 8e, p. 1514.",
+    "questionIds": [],
+    "recallKeys": [
+      "96s:8"
+    ],
+    "anchor": "p1514",
+    "page": 1514
+  },
+  {
+    "id": "ch96-study-9",
+    "chapter": "96",
+    "front": "What do recurrent cryptogenic ischemic strokes paired with persistent unexplained thrombocytopenia (~100 × 10⁹/L) suggest, and how should it be confirmed and treated?",
+    "back": "Antiphospholipid syndrome (APS). Thrombocytopenia occurs in ~30% of APS patients (20–130 × 10⁹/L earns 2 clinical points in the 2023 ACR/EULAR criteria). Confirm persistent lupus anticoagulant, IgG/IgM anticardiolipin, or IgG/IgM anti-β2GPI on repeat testing ≥12 weeks apart. Current practice (not the book): treat thrombotic APS with warfarin (VKA) rather than DOACs, which raise arterial thrombosis risk (TRAPS; EULAR 2019). Hazzard 8e, pp. 1513, 1516; Harrison 22e, pp. 2838–2839.",
+    "questionIds": [
+      "mcq-08ad58cb588514eb5cb52bcb"
+    ],
+    "recallKeys": [
+      "96s:9"
+    ],
+    "anchor": "p1516",
+    "page": 1516
+  },
+  {
+    "id": "ch96-study-10",
+    "chapter": "96",
+    "front": "What is the most common risk factor for a first VTE in older adults, and how do SSRIs differ from VTE risk factors?",
+    "back": "Recent hospitalization is the most common risk factor in a first VTE (other major acquired triggers: surgery/orthopedics, malignancy [4–7×, up to 20% of VTEs], nephrotic syndrome, APS, HIT, HRT [~3×], MPNs [JAK2 V617F → arterial, venous & splanchnic veins + hyperviscosity]). SSRIs (like escitalopram) impair platelet activation/aggregation (a bleeding risk), NOT a VTE risk factor. Hazzard 8e, pp. 1515–1516.",
+    "questionIds": [
+      "mcq-7990457bdd5558b7430bddd2",
+      "mcq-531c47b20663cad65778d880",
+      "mcq-c2f23765cb1304aaa9ce338c",
+      "mcq-22add5c67f16d2a1ee22a932"
+    ],
+    "recallKeys": [
+      "96s:10"
+    ],
+    "anchor": "p1515",
+    "page": 1515
+  },
+  {
+    "id": "ch96-study-11",
+    "chapter": "96",
+    "front": "Why does D-dimer have low specificity in older adults, and how must a positive D-dimer be handled when clinical PE probability is low?",
+    "back": "Aging, inflammation, infection, malignancy, and recent surgery all elevate D-dimer without acute VTE, so a positive D-dimer never confirms VTE. When PE probability is low (Wells ≤4) but D-dimer is positive, proceed to definitive imaging—CTPA when renal function and contrast tolerance permit. Hazzard 8e, pp. 1517, 1519.",
+    "questionIds": [
+      "mcq-3a5fe1d3bc9cdf3e492d1d3b"
+    ],
+    "recallKeys": [
+      "96s:11",
+      "96s:recall-4"
+    ],
+    "anchor": "p1517",
+    "page": 1517
+  },
+  {
+    "id": "ch96-study-12",
+    "chapter": "96",
+    "front": "What is the age-adjusted D-dimer threshold for older outpatients, and what did ADJUST-DVT (2026) add?",
+    "back": "For outpatients aged ≥50 years using an assay with a conventional 500 µg/L cutoff: age (in years) × 10 µg/L (= ng/mL), combined with non-high pretest probability. Current practice (not the book): ADJUST-DVT (JAMA 2026; n = 3,205) prospectively validated this same cutoff for suspected DVT with 0% 3-month VTE failures and tripled negative D-dimers at age ≥75 (8.7% → 26.1%). Hazzard 8e, pp. 1517, 1519.",
+    "questionIds": [
+      "mcq-3a5fe1d3bc9cdf3e492d1d3b"
+    ],
+    "recallKeys": [
+      "96s:12"
+    ],
+    "anchor": "p1519",
+    "page": 1519
+  },
+  {
+    "id": "ch96-study-13",
+    "chapter": "96",
+    "front": "When is V/Q lung scanning useful for suspected PE, and how are its probability results interpreted?",
+    "back": "Use V/Q scanning when CTPA is contraindicated by severe renal insufficiency or contrast allergy (best paired with a normal chest radiograph and pretest probability): high clinical + high-probability V/Q = 96% PE; low + low = 4% PE; a normal perfusion scan essentially excludes PE (nondiagnostic scans are common in older adults). Hazzard 8e, p. 1519.",
+    "questionIds": [
+      "mcq-3a5fe1d3bc9cdf3e492d1d3b"
+    ],
+    "recallKeys": [
+      "96s:13"
+    ],
+    "anchor": "p1519",
+    "page": 1519
+  },
+  {
+    "id": "ch96-study-14",
+    "chapter": "96",
+    "front": "What parenteral overlap is required when starting warfarin for acute VTE, and why should routine warfarin loading/bolus doses be avoided?",
+    "back": "Overlap parenteral UFH or LMWH for at least 5 days AND until the INR is >2.0 for ≥24 hours (target INR 2.0–3.0). Current practice (not the book): FDA warfarin labeling (2026) and CHEST 2022 advise AGAINST routine warfarin loading or bolus doses—they raise hemorrhagic and other complications (and transiently deplete protein C) without faster clot protection; initiate at lower doses in older adults and resume at the usual maintenance dose postoperatively. Hazzard 8e, p. 1520.",
+    "questionIds": [
+      "mcq-df8cad7b04fb2c606cfc60df",
+      "mcq-96abb64790d26ee96534dede"
+    ],
+    "recallKeys": [
+      "96s:14",
+      "96s:recall-5"
+    ],
+    "anchor": "p1520",
+    "page": 1520
+  },
+  {
+    "id": "ch96-study-15",
+    "chapter": "96",
+    "front": "How should HAS-BLED be used in older adults prescribed anticoagulants, and what modifiable bleeding risks should be addressed?",
+    "back": "Use HAS-BLED to target modifiable bleeding risks—NOT to withhold needed anticoagulation: stop unindicated antiplatelet agents, replace NSAIDs (acetaminophen or selective COX-2 inhibitor), control blood pressure (SBP ≤160 mm Hg), evaluate falls, consider PPI/H2RA for prior GI bleeding, and refer to a thrombosis clinic or switch to a DOAC for labile INR (TTR <60%). Note [sic]: HAS-BLED major bleed hemoglobin drop is >2 g/dL (book footnote prints >2 g/L). Hazzard 8e, pp. 1521–1522.",
+    "questionIds": [
+      "mcq-7919554f728bb3d43c7118a9"
+    ],
+    "recallKeys": [
+      "96s:15"
+    ],
+    "anchor": "p1521",
+    "page": 1521
+  },
+  {
+    "id": "ch96-andexxa-withdrawal",
+    "chapter": "96",
+    "front": "How is life-threatening bleeding reversed for warfarin, dabigatran, heparin, and factor Xa inhibitors (rivaroxaban/apixaban) after December 2025?",
+    "back": "Heparin (and partially LMWH) → protamine; warfarin → 4F-PCC for immediate reversal + IV vitamin K (5–10 mg) for sustained effect; dabigatran → idarucizumab. For rivaroxaban/apixaban: Hazzard p. 1522 describes andexanet alfa (factor Xa decoy protein), but following excess thrombosis (14.6% vs 6.9%) and 30-day fatal thrombosis (2.5% vs 0.9%) in ANNEXA-I, AstraZeneca ended U.S. commercial sales of Andexxa on December 22, 2025—use 4F-PCC clinically. Hazzard 8e, p. 1522; FDA Safety Communication, Dec 22, 2025.",
+    "questionIds": [
+      "mcq-96abb64790d26ee96534dede",
+      "mcq-4be5e3d7aa22af8252cd7e38"
+    ],
+    "recallKeys": [
+      "96s:recall-6"
+    ],
+    "anchor": "p1522",
+    "page": 1522
+  },
+  {
+    "id": "ch96-doac-vte-dosing",
+    "chapter": "96",
+    "front": "Compare acute VTE DOAC dosing, parenteral lead-in requirements, and key renal/weight adjustments (plus when IV UFH is still preferred).",
+    "back": "No lead-in: apixaban 10 mg BID × 7 d → 5 mg BID (extended 2.5 mg BID; no FDA VTE renal adjustment); rivaroxaban 15 mg BID × 21 d → 20 mg daily with food (extended 10 mg daily; book avoids CrCl <30; FDA ≥15, watch <30). 5–10 d parenteral lead-in: dabigatran 150 mg BID (strictly CrCl >30); edoxaban 60 mg daily (30 mg if CrCl 15–50, weight ≤60 kg, or potent P-gp inhibitor; avoid <15). Prefer IV UFH (80 U/kg → 18 U/kg/h, q6h aPTT/anti-Xa) in severe CKD (<30) needing rapid reversibility. Hazzard 8e, p. 1520; FDA Labels 2025–2026.",
+    "questionIds": [
+      "mcq-df8cad7b04fb2c606cfc60df",
+      "mcq-6eae0b94430e060f01c44971"
+    ],
+    "anchor": "p1520",
+    "page": 1520
+  },
+  {
+    "id": "ch96-wells-cutoffs",
+    "chapter": "96",
+    "front": "What exact cutoff equalities separate two-level Wells DVT and Wells PE scores, and what is the common exam trap in Wells PE?",
+    "back": "Wells DVT: <2 unlikely, ≥2 likely (exact 2 = likely). Wells PE: ≤4 unlikely, >4 likely (exact 4 = unlikely; DVT signs 3, PE leading dx 3, HR >100 1.5, surgery/immobility prev 4 wk 1.5, prior DVT/PE 1.5, hemoptysis 1, active cancer 1). Exam trap: oxygen saturation is NOT in the Wells PE score. Hazzard 8e, pp. 1517, 1519.",
+    "questionIds": [
+      "mcq-d45a5cf2195ae867feb692a3"
+    ],
+    "anchor": "p1519",
+    "page": 1519
+  },
+  {
+    "id": "ch96-padua-prophylaxis",
+    "chapter": "96",
+    "front": "What Padua Prediction Score marks high VTE risk in hospitalized medical patients, and when is mechanical prophylaxis used alone?",
+    "back": "Padua ≥4 points marks high VTE risk (32-fold higher VTE incidence; 3 pts: active cancer, prior VTE, immobility ≥3 d, thrombophilia; 2 pts: surgery/trauma ≤1 mo; 1 pt: age ≥70, HF/resp failure, acute MI/stroke, acute infection/rheum, BMI ≥30 kg/m² [book prints >30], hormones). When bleeding risk precludes drugs (active PUD, platelets <50 × 10⁹/L, age >85, or postoperative hemorrhage risk), use intermittent pneumatic compression or graduated stockings alone. Hazzard 8e, p. 1522; Barbar et al., 2010.",
+    "questionIds": [
+      "mcq-15cb6cf6f024d61f71bb1c94",
+      "mcq-e3e50422b2b80726d2954e05"
+    ],
+    "recallKeys": [
+      "96s:recall-7"
+    ],
+    "anchor": "p1522",
+    "page": 1522
+  },
+  {
+    "id": "ch96-thrombolysis-duration",
+    "chapter": "96",
+    "front": "When is systemic thrombolysis warranted in acute PE, why is it limited at age >75, and how long is VTE anticoagulated?",
+    "back": "Systemic thrombolysis is reserved for acute PE with hemodynamic compromise (SBP <90 mm Hg or drop ≥40 mm Hg). Age >75 is a relative contraindication (PEITHO showed excess major bleeding and hemorrhagic stroke without mortality benefit in submassive PE; ATTRACT showed no overall PTS reduction and more bleeding with DVT CDT). Duration: 3 months for transient provoked VTE (surgery/trauma); consider extended therapy (>3 months, reassessed annually) for unprovoked VTE (~20% recurrence at 2 y, 30% at 8 y) or persistent risk factors. Hazzard 8e, pp. 1520–1521.",
+    "questionIds": [],
+    "anchor": "p1520",
+    "page": 1520
+  },
+  {
+    "id": "ch93-study-1",
+    "chapter": "93",
+    "front": "When does a presumed actinic keratosis require biopsy?",
+    "back": "When it is thick, indurated, hypertrophic, remains suspicious, or fails appropriate treatment, to exclude underlying invasive squamous cell carcinoma or superficial basal cell carcinoma. Hazzard 8e, p. 1457.",
+    "questionIds": [],
+    "recallKeys": [
+      "93s:1",
+      "93s:recall-1"
+    ],
+    "anchor": "p1457",
+    "page": 1457
+  },
+  {
+    "id": "ch93-study-2",
+    "chapter": "93",
+    "front": "What is the classic clinical appearance and preferred site of nodular basal cell carcinoma?",
+    "back": "A translucent, waxy, flesh-colored or pink pearly papule or nodule with surface arborizing telangiectatic vessels and a rolled border (which may ulcerate centrally), typically on the head and neck. Hazzard 8e, p. 1457.",
+    "questionIds": [
+      "mcq-03212a29c6c5136df49162da"
+    ],
+    "recallKeys": [
+      "93s:2",
+      "93s:recall-2"
+    ],
+    "anchor": "p1457",
+    "page": 1457
+  },
+  {
+    "id": "ch93-study-3",
+    "chapter": "93",
+    "front": "Why must a persistent eczema-like plaque that fails standard therapy be biopsied?",
+    "back": "Superficial basal cell carcinoma (the second most common BCC subtype, favoring the trunk) presents as a flat, pink, scaly plaque that closely mimics eczema or psoriasis and can spread subclinically if repeatedly treated as an inflammatory rash. Hazzard 8e, pp. 1457–1458.",
+    "questionIds": [
+      "mcq-03212a29c6c5136df49162da"
+    ],
+    "recallKeys": [
+      "93s:3"
+    ],
+    "anchor": "p1458",
+    "page": 1458
+  },
+  {
+    "id": "ch93-study-4",
+    "chapter": "93",
+    "front": "What is the single greatest risk factor for cutaneous squamous cell carcinoma, and how does cSCC typically present?",
+    "back": "Immunosuppression (65–250× higher incidence in solid-organ transplant recipients). Typically 0.5–1.5 cm firm, sometimes tender, hyperkeratotic pink-to-red papules, nodules, or plaques that may bleed or ulcerate (80% on head/neck; inspect non-sun-exposed sites and chronic scars/ulcers in darker skin). Hazzard 8e, p. 1459.",
+    "questionIds": [],
+    "recallKeys": [
+      "93s:4"
+    ],
+    "anchor": "p1459",
+    "page": 1459
+  },
+  {
+    "id": "ch93-study-5",
+    "chapter": "93",
+    "front": "Why is excision recommended for a rapidly growing crateriform keratoacanthoma even though some lesions involute?",
+    "back": "Keratoacanthomas grow over 4–6 weeks into a flesh-colored nodule with a central keratin crater; their clinical course is unpredictable, they closely resemble invasive cSCC, and metastatic progression has been documented. Hazzard 8e, pp. 1459–1460; Harrison 22e, pp. 606–607.",
+    "questionIds": [
+      "mcq-a6cb5dc8a8c23ae90075b9fe"
+    ],
+    "recallKeys": [
+      "93s:5"
+    ],
+    "anchor": "p1459",
+    "page": 1459
+  },
+  {
+    "id": "ch93-study-6",
+    "chapter": "93",
+    "front": "What high-risk locations and size thresholds place BCC or SCC into the high-risk category favoring Mohs micrographic surgery?",
+    "back": "High-risk sites: facial mask areas (eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear), genitalia, hands, and feet. High-risk sizes: >5 mm (high-risk sites), >9 mm (cheeks/forehead/scalp/neck), >19 mm (trunk/extremities excluding pretibial/hands/feet/ankles); plus recurrence, ill-defined borders, perineural/vascular invasion, immunosuppression, prior radiation/scar/chronic wound, aggressive BCC histology, or SCC depth ≥2 mm/poor differentiation. Hazzard 8e, pp. 1460, 1462.",
+    "questionIds": [
+      "mcq-18c32735090147ca21409515",
+      "mcq-03212a29c6c5136df49162da"
+    ],
+    "recallKeys": [
+      "93s:6"
+    ],
+    "anchor": "p1460",
+    "page": 1460
+  },
+  {
+    "id": "ch93-study-7",
+    "chapter": "93",
+    "front": "How do FDA-approved indications differ between vismodegib, sonidegib, and cemiplimab for advanced keratinocyte carcinomas?",
+    "back": "Vismodegib (Erivedge) is FDA-approved for BOTH metastatic BCC and locally advanced BCC unsuitable for surgery and radiation. Sonidegib (Odomzo) is FDA-approved ONLY for locally advanced BCC (not metastatic BCC, despite Hazzard p. 1462 grouping both). Cemiplimab (anti-PD-1) is first-line systemic therapy for advanced cSCC (47% ORR), FDA-approved as adjuvant therapy in high-risk resected cSCC after surgery+RT (C-POST, HR 0.32), and approved for advanced BCC after or unsuitable for Hh inhibitors. Hazzard 8e, p. 1462; Harrison 22e, p. 608; FDA labels 2024–2026.",
+    "questionIds": [
+      "mcq-18c32735090147ca21409515"
+    ],
+    "recallKeys": [
+      "93s:7",
+      "93s:recall-3"
+    ],
+    "anchor": "p1462",
+    "page": 1462
+  },
+  {
+    "id": "ch93-study-8",
+    "chapter": "93",
+    "front": "What toxicities, lab monitoring, and drug interactions distinguish vismodegib and sonidegib in older adults?",
+    "back": "Class toxicities: muscle spasms, alopecia, weight loss, fatigue, dysgeusia, GI upset (higher serious/grade 3–4 AEs at ≥65 in BOLT). Sonidegib requires baseline and periodic creatine kinase (CK; book misprints 'creatinine kinase') and creatinine monitoring, and avoid moderate/strong CYP3A inhibitors or inducers. With vismodegib, macrolide transporter inhibitors raise exposure and gastric pH-altering drugs (PPIs, H2 blockers, antacids) may lower bioavailability. Hazzard 8e, p. 1463; FDA labels 2024.",
+    "questionIds": [
+      "mcq-18c32735090147ca21409515"
+    ],
+    "recallKeys": [
+      "93s:8"
+    ],
+    "anchor": "p1463",
+    "page": 1463
+  },
+  {
+    "id": "ch93-study-9",
+    "chapter": "93",
+    "front": "How do mechanisms and FDA 5% dosing schedules compare for topical 5-fluorouracil and imiquimod?",
+    "back": "5-FU (inhibits thymidylate synthetase; more effective than imiquimod for AKs): FDA 5% cream/solution is applied BID for 2–4 wk (AKs) and BID for 3–6 wk (up to 10–12 wk) for low-risk superficial BCC (Hazzard p. 1461 states QD up to 4 wk, which applies to 0.5%/4% strengths). Imiquimod 5% (TLR-7 agonist): 2×/wk for 16 wk (face/scalp AKs) and 5×/wk for 6 wk (biopsy-confirmed low-risk sBCC ≤2 cm). Hazzard 8e, p. 1461; FDA labels 2025.",
+    "questionIds": [],
+    "recallKeys": [
+      "93s:9"
+    ],
+    "anchor": "p1461",
+    "page": 1461
+  },
+  {
+    "id": "ch93-study-10",
+    "chapter": "93",
+    "front": "What are the ABCDE melanoma warning signs, and why is uniform dark color or sharp border NOT a warning sign?",
+    "back": "Asymmetry (halves not mirror images), Border irregularity (ragged/notched/fuzzy), Color variegation (non-homogeneous shades), Diameter >6 mm / Difference ('ugly duckling' differing from neighbor nevi) / Dark, and Evolution (change). Benign nevi typically have uniform pigment and sharp borders; melanoma is flagged by nonuniformity and change. Hazzard 8e, p. 1464; Harrison 22e, p. 600.",
+    "questionIds": [
+      "mcq-02207f011b9ce911fa8d7efa"
+    ],
+    "recallKeys": [
+      "93s:10"
+    ],
+    "anchor": "p1464",
+    "page": 1464
+  },
+  {
+    "id": "ch93-study-11",
+    "chapter": "93",
+    "front": "Can a pigmented lesion ≤6 mm in diameter be an invasive melanoma?",
+    "back": "Yes. Diameter >6 mm alone is insensitive, and invasive superficial spreading melanomas occur at diameters ≤6 mm (Hazzard p. 1465's statement that invasion is not seen until 2.5 cm is a [sic] error). Maintain a low biopsy threshold for any evolving, dark, or 'ugly duckling' lesion, and note 3%–4% of melanomas are amelanotic. Hazzard 8e, pp. 1464–1465.",
+    "questionIds": [
+      "mcq-02207f011b9ce911fa8d7efa"
+    ],
+    "recallKeys": [
+      "93s:11"
+    ],
+    "anchor": "p1464",
+    "page": 1464
+  },
+  {
+    "id": "ch93-study-12",
+    "chapter": "93",
+    "front": "What is the proper initial biopsy technique for suspected melanoma, and why is a superficial shave biopsy avoided?",
+    "back": "Perform a full-thickness excisional biopsy with narrow 2-mm margins parallel to lymphatic drainage (or complete deep saucerization) for permanent-section staging. Never perform a superficial shave biopsy because transecting the base destroys accurate Breslow thickness measurement; large lesions allow deep full-thickness incisional biopsy without increasing metastasis. Hazzard 8e, p. 1467; Harrison 22e, pp. 600–601.",
+    "questionIds": [
+      "mcq-a8020e4012972e4e629e59f5",
+      "mcq-e055ab0b39fb1a52a832304e"
+    ],
+    "recallKeys": [
+      "93s:12",
+      "93s:recall-4"
+    ],
+    "anchor": "p1467",
+    "page": 1467
+  },
+  {
+    "id": "ch93-study-13",
+    "chapter": "93",
+    "front": "Under AJCC 8th edition and MSLT-II, when is melanoma SLNB discussed/recommended, and what replaces routine CLND after a positive SLNB?",
+    "back": "AJCC 8th ed: T1a <0.8 mm non-ulcerated; T1b 0.8–1.0 mm (any ulceration) or <0.8 mm ulcerated (mitotic rate removed from T1b). Discuss SLNB for pT1b and recommend for >1.0 mm (ideally concurrent with wide excision). Because MSLT-II showed no 3-y melanoma-specific survival gain from immediate CLND (86% vs 86%) and nearly 4× lymphedema (24.1% vs 6.3%), nodal ultrasound surveillance (q4–6 mo) plus adjuvant systemic therapy replaces routine CLND. Hazzard 8e, p. 1468; Harrison 22e, p. 603.",
+    "questionIds": [],
+    "recallKeys": [
+      "93s:13",
+      "93s:recall-5"
+    ],
+    "anchor": "p1468",
+    "page": 1468
+  },
+  {
+    "id": "ch93-study-14",
+    "chapter": "93",
+    "front": "How do metastatic behavior and recurrence timing differ between cutaneous SCC and BCC?",
+    "back": "cSCC metastasizes primarily to regional lymph nodes (85%–90% of metastatic cases; 10-y survival <20% nodal, <10% distant) and recurs mostly within the first 2 years. BCC rarely metastasizes (0.0028%–0.55%) but causes major local tissue destruction and tends to recur late (56% ≥5 years post-treatment); 30%–50% of KC patients develop a new primary within 5 years. Hazzard 8e, pp. 1458, 1460, 1463.",
+    "questionIds": [
+      "mcq-976dd68f5854cf77d6214516"
+    ],
+    "recallKeys": [
+      "93s:14"
+    ],
+    "anchor": "p1458",
+    "page": 1458
+  },
+  {
+    "id": "ch93-study-15",
+    "chapter": "93",
+    "front": "When is active surveillance appropriate for BCC, and when is palliative surgery justified near the end of life?",
+    "back": "Active surveillance (periodic monitoring for growth and new symptoms) can be discussed for asymptomatic low-risk BCC in a low-risk area without additional risk factors in patients with limited life expectancy. Near the end of life, active nonintervention suits asymptomatic low-risk lesions, whereas palliative surgery remains valuable for painful, bleeding, or malodorous lesions impairing quality of life. Hazzard 8e, pp. 1463, 1471.",
+    "questionIds": [
+      "mcq-e286fc4113925af373df4712",
+      "mcq-c726a11761cf151c7d6514dd",
+      "mcq-5f6e9931b003fdb524b16043"
+    ],
+    "recallKeys": [
+      "93s:15",
+      "93s:recall-7"
+    ],
+    "anchor": "p1471",
+    "page": 1471
+  },
+  {
+    "id": "ch93-study-16",
+    "chapter": "93",
+    "front": "What drug interaction and older-adult toxicities require monitoring on dabrafenib plus trametinib for BRAF V600-mutant melanoma?",
+    "back": "Dabrafenib decreases warfarin systemic exposure—monitor INR frequently during initiation and discontinuation. Adding trametinib preserves efficacy in older adults (and sharply reduces secondary cuSCC/KA compared with BRAF monotherapy) but increases peripheral edema (26% vs 12%) and anorexia (21% vs 9%). Hazzard 8e, pp. 1468–1469; Harrison 22e, p. 605.",
+    "questionIds": [],
+    "recallKeys": [
+      "93s:recall-6"
+    ],
+    "anchor": "p1468",
+    "page": 1468
+  },
+  {
+    "id": "ch93-study-17",
+    "chapter": "93",
+    "front": "What key clinical, staging, and systemic treatment facts define Merkel cell carcinoma in older adults?",
+    "back": "Neuroendocrine tumor of epidermal Merkel cells (81.7% >70 y; UV, chronic immunosuppression, MCPyV in 8/10); painless red-purple head/neck nodule growing over ~3 months (AEIOU). AJCC 8th ed Stage I = ≤2 cm (book prints '<2 cm'); ≥15%–20% occult nodal risk even in small primaries (SLNB standard); 5-y OS 51% local vs 14% distant. First-line metastatic therapy is PD-1/PD-L1 immunotherapy (avelumab, pembrolizumab, retifanlimab), not chemotherapy. Hazzard 8e, pp. 1469–1470; Harrison 22e, pp. 606–609.",
+    "questionIds": [
+      "mcq-7c9da3c934376afa5e54f0b3",
+      "mcq-d947452d184273702d9073a0",
+      "mcq-240525f04ec8fe2e72e6f4ae"
+    ],
+    "anchor": "p1469",
+    "page": 1469
+  },
+  {
+    "id": "ch93-study-18",
+    "chapter": "93",
+    "front": "How do Mohs surgery safety, pain, and morbidity behave in adults aged ≥80 years?",
+    "back": "Postsurgical complication rates are identical at age ≥80 and <80 (7% in both groups), and mean postoperative pain is actually higher in adults <66. Extensive flap or graft reconstruction—not the serial excisions—drives morbidity, and functional/cognitive limitations (tolerance of awake stages and wound care) guide suitability. Hazzard 8e, p. 1462.",
+    "questionIds": [
+      "mcq-9362dd733db7c14016870170",
+      "mcq-9a894db750dccd7f16351d08",
+      "mcq-0c439d579cf3c7509a125eb2"
+    ],
+    "anchor": "p1462",
+    "page": 1462
   },
   {
     "id": "ch42-study-recall-4",
@@ -12357,8 +13092,8 @@
   {
     "id": "ch0-study-10",
     "chapter": "law",
-    "front": "מיופה כוח מתמשך רוצה לתת תרומה של 150,000 ש\"ח בשם הממנה. מותר?",
-    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש\"ח (סעיף 32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (סעיף 32ו(ד)(6), סעיף 74א). לפי סעיף 74א הבקשה מוגשת לאפוטרופוס הכללי, הרשאי לאשרה; במקרים שהסעיף קובע היא מועברת להכרעת בית המשפט.",
+    "front": "מיופה כוח מתמשך רוצה לתת תרומה של 150,000 ש״ח בשם הממנה. מותר?",
+    "back": "לא מכוח ייפוי הכוח לבדו. תרומה מותרת רק לנמען ובסכום שצוינו במפורש, ובלבד שהסכום לא יעלה במצטבר על 100,000 ש״ח (סעיף 32ו(ג)(1)(א)); לתרומה העולה על הסכום שנקבע בייפוי הכוח או על 100,000 ש״ח במצטבר, לפי הנמוך, נדרשים הן הסמכה מפורשת והן אישור מראש (סעיף 32ו(ד)(6), סעיף 74א). לפי סעיף 74א הבקשה מוגשת לאפוטרופוס הכללי, הרשאי לאשרה; במקרים שהסעיף קובע היא מועברת להכרעת בית המשפט.",
     "questionIds": [],
     "recallKeys": [
       "laws:10"
@@ -12400,7 +13135,7 @@
     "id": "ch0-study-13",
     "chapter": "law",
     "front": "מהי תוחלת החיים בלידה בישראל (2022) לנשים ולגברים?",
-    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ' 131).",
+    "back": "נשים 84.8, גברים 80.7 שנים (ברוקדייל, שנתון 2024, עמ׳ 131).",
     "questionIds": [],
     "recallKeys": [
       "laws:13"
@@ -12414,7 +13149,7 @@
     "id": "ch0-study-14",
     "chapter": "law",
     "front": "מה דירוג ישראל עולמית בתוחלת חיים (2023), ואילו שתי מדינות מדגימות באיור דירוג גבוה יותר?",
-    "back": "מקום 29 מתוך 236 ברשימה, כ-82 שנים — בין המדינות שדורגו מעליה, לדוגמה, מונקו (מקום 1, 86) ויפן (מקום 4, 85) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ' 35).",
+    "back": "מקום 29 מתוך 236 ברשימה, כ-82 שנים — בין המדינות שדורגו מעליה, לדוגמה, מונקו (מקום 1, 86) ויפן (מקום 4, 85) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35).",
     "questionIds": [],
     "recallKeys": [
       "laws:14"
@@ -12428,7 +13163,7 @@
     "id": "ch0-study-15",
     "chapter": "law",
     "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024)?",
-    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ' 134).",
+    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022) (ברוקדייל, שנתון 2024, עמ׳ 134).",
     "questionIds": [],
     "recallKeys": [
       "laws:15"
@@ -12664,121 +13399,30 @@
     "page": 738
   },
   {
-    "id": "ch73-study-recall-2",
+    "id": "ch73-study-recall-1",
     "chapter": "73",
-    "front": "Which node has the greatest pacemaker-cell loss, and why must its quoted percentage be qualified?",
-    "back": "The SA node. Table 73-1 gives 75% loss (p1116), whereas the narrative gives 90% by age 70 (p1117). AV nodal losses are more modest; the figures should not be transferred to the AV node.",
+    "front": "Which cardiac node suffers the largest age-related pacemaker-cell loss, and why must the quoted percentage be qualified?",
+    "back": "The sinoatrial (SA) node (replaced largely by fat): the anatomy summary gives 75% loss (p1116), whereas the narrative gives 90% by age 70 (p1117). Atrioventricular (AV) nodal cell losses are far more modest (predominantly fibrosis)—never transfer the SA-node figures to the AV node.",
     "questionIds": [],
     "recallKeys": [
-      "73s:recall-2"
+      "73s:recall-1"
     ],
     "fromRecall": true,
     "anchor": "p1116",
     "page": 1116
   },
   {
-    "id": "ch73-study-recall-3",
+    "id": "ch73-study-recall-7",
     "chapter": "73",
-    "front": "What happens to SR calcium storage and release between beats?",
-    "back": "Accumulation, retention, and effective reuptake decrease; spontaneous leak increases, leaving less calcium available for the next contraction and slowing relaxation. The almost 50% reduction in reuptake is from old rat and mouse hearts, and reduced SERCA content is also described in humans. (p1117)",
+    "front": "How does increased pulse-wave velocity alter reflected pressure waves, blood pressure slopes, and exercise modifiability?",
+    "back": "PWV doubles and augmentation index quadruples from age 20 to 80, causing reflected waves to return before aortic valve closure (in systole)—raising LV afterload, systolic BP, and pulse pressure while lowering diastolic coronary perfusion (p1130–1131). Framingham SBP rises 5 mm Hg/decade until age 60 then 10 mm Hg/decade in men (earlier shift in women) (p1131). Aerobic training raises VO₂max by ≥15% (mainly improved leg arterial flow) and lowers arterial stiffness, whereas classic antihypertensives showed no direct PWV effect and alagebrium failed in the BENEFICIAL trial (p1129, p1131).",
     "questionIds": [],
     "recallKeys": [
-      "73s:recall-3"
+      "73s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p1117",
-    "page": 1117
-  },
-  {
-    "id": "ch73-study-recall-4",
-    "chapter": "73",
-    "front": "How does age-associated fibrosis differ from an infarct scar?",
-    "back": "Increased interstitial collagen creates a diffuse delicate pattern rather than focal post-infarction scar patches. Ischemia and hypertension can accelerate it but are not required; human imaging studies of healthy aging are not uniform. (p1117)",
-    "questionIds": [],
-    "recallKeys": [
-      "73s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1117",
-    "page": 1117
-  },
-  {
-    "id": "ch73-study-recall-5",
-    "chapter": "73",
-    "front": "Does common amyloid deposition in very old hearts rule out clinically significant amyloid cardiomyopathy?",
-    "back": "No. Deposition may increase diastolic stiffness, and in some patients the burden causes progressive heart failure. Systemic senile amyloidosis is much less common than atrium-restricted deposition. (p1117)",
-    "questionIds": [],
-    "recallKeys": [
-      "73s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1117",
-    "page": 1117
-  },
-  {
-    "id": "ch73-study-recall-6",
-    "chapter": "73",
-    "front": "What is the chapter's synthesis of indexed LV mass and LA size with healthy aging?",
-    "back": "LV mass usually shows no change to a slight reduction after body-size adjustment, while LA size commonly increases. LA size alone does not identify the cause of chronically raised filling pressure. (p1118)",
-    "questionIds": [],
-    "recallKeys": [
-      "73s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1118",
-    "page": 1118
-  },
-  {
-    "id": "ch73-study-recall-11",
-    "chapter": "73",
-    "front": "What distinguishes coronary atherosclerosis from Mönckeberg medial calcification in this chapter?",
-    "back": "Atherosclerosis is disease; medial calcification is described as probably age-related degeneration. Aging also brings coronary dilation and tortuosity. (p1120)",
-    "questionIds": [],
-    "recallKeys": [
-      "73s:recall-11"
-    ],
-    "fromRecall": true,
-    "anchor": "p1120",
-    "page": 1120
-  },
-  {
-    "id": "ch73-study-recall-12",
-    "chapter": "73",
-    "front": "State the directions of change in PR, QRS, and QT intervals, LV relaxation, and aortic impedance.",
-    "back": "The PR, QRS, and QT intervals lengthen, LV stiffness increases while relaxation decreases, and aortic impedance increases as arteries stiffen. (Table 73-2, p1121)",
-    "questionIds": [],
-    "recallKeys": [
-      "73s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1121",
-    "page": 1121
-  },
-  {
-    "id": "ch73-study-recall-13",
-    "chapter": "73",
-    "front": "How do resting and maximum exercise heart rate differ with healthy aging?",
-    "back": "Resting rate is generally unchanged, while maximum exercise rate declines. The book's prediction for healthy adults is 208 − (0.7 × age). (p1121)",
-    "questionIds": [],
-    "recallKeys": [
-      "73s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1121",
-    "page": 1121
-  },
-  {
-    "id": "ch73-study-recall-14",
-    "chapter": "73",
-    "front": "Can a restrictive filling pattern or new regional wall-motion abnormality be dismissed as normal aging?",
-    "back": "No. Expected delayed relaxation should be interpreted against age norms, whereas restrictive or pseudonormal filling suggests disease (p1123). Regional wall-motion abnormalities remain abnormal (p1124, p1127).",
-    "questionIds": [],
-    "recallKeys": [
-      "73s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1123",
-    "page": 1123
+    "anchor": "p1130",
+    "page": 1130
   },
   {
     "id": "ch82-study-recall-5",
@@ -13284,8 +13928,8 @@
       "106s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1709",
-    "page": 1709
+    "anchor": "p1711",
+    "page": 1711
   },
   {
     "id": "ch106-study-recall-12",
@@ -13559,201 +14203,6 @@
     "fromRecall": true,
     "anchor": "p146",
     "page": 146
-  },
-  {
-    "id": "ch96-study-1",
-    "chapter": "96",
-    "front": "Which laboratory pattern suggests an intrinsic-pathway problem?",
-    "back": "A prolonged aPTT with normal PT. Consider heparin exposure, factor deficiency or a circulating inhibitor, then use the bleeding history to narrow the possibilities. (p1512–1513)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:1"
-    ],
-    "fromRecall": true,
-    "anchor": "p1512",
-    "page": 1512
-  },
-  {
-    "id": "ch96-study-2",
-    "chapter": "96",
-    "front": "Which factor deficiency has a variable bleeding history that often follows surgical procedures?",
-    "back": "Factor XI deficiency (hemophilia C) causes an isolated prolonged aPTT and a variable bleeding history, often following surgical procedures. (p1512–1513)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1512",
-    "page": 1512
-  },
-  {
-    "id": "ch96-study-3",
-    "chapter": "96",
-    "front": "What coagulation test abnormality can arise in hospitalized older adults with inadequate dietary intake?",
-    "back": "Dietary vitamin K deficiency can cause an isolated prolonged PT with a normal aPTT. (p1512–1513)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1512",
-    "page": 1512
-  },
-  {
-    "id": "ch96-study-4",
-    "chapter": "96",
-    "front": "Why can a lupus anticoagulant confound the interpretation of a prolonged aPTT?",
-    "back": "It prolongs a laboratory clotting time while clinically being associated with thrombosis. (p1512–1513)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1512",
-    "page": 1512
-  },
-  {
-    "id": "ch96-study-5",
-    "chapter": "96",
-    "front": "What warrants evaluating for acquired factor VIII inhibition?",
-    "back": "New spontaneous skin, muscle or GI bleeding in an older adult without a prior bleeding history, particularly with a prolonged aPTT. (p1512)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1512",
-    "page": 1512
-  },
-  {
-    "id": "ch96-study-6",
-    "chapter": "96",
-    "front": "How does drug-induced thrombocytopenia within hours differ from a fall several days later?",
-    "back": "Preexisting antibodies can produce a fall within 24 hours. An anamnestic immune response typically occurs at 3–10 days in Figure 96-3. (p1514)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1514",
-    "page": 1514
-  },
-  {
-    "id": "ch96-study-7",
-    "chapter": "96",
-    "front": "Which complication should be sought when platelets fall during heparin therapy?",
-    "back": "Arterial or venous thrombosis. Use the clinical 4T score and appropriate laboratory testing to assess HIT. (p1514–1515)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1514",
-    "page": 1514
-  },
-  {
-    "id": "ch96-study-8",
-    "chapter": "96",
-    "front": "When does the book discuss initial corticosteroids for primary ITP?",
-    "back": "For newly diagnosed primary ITP, platelets below 30 × 10⁹/L and no or minor mucocutaneous bleeding. Monitor glucose, blood pressure and other steroid toxicity. (p1514)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1514",
-    "page": 1514
-  },
-  {
-    "id": "ch96-study-9",
-    "chapter": "96",
-    "front": "What do recurrent strokes with thrombocytopenia suggest?",
-    "back": "Consider antiphospholipid syndrome. An initial positive antibody test should be repeated at least 12 weeks later to establish persistence. (p1513, p1516)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1513",
-    "page": 1513
-  },
-  {
-    "id": "ch96-study-10",
-    "chapter": "96",
-    "front": "Which conditions in a thrombosis history imply an acquired hypercoagulable state?",
-    "back": "Examples include malignancy, nephrotic syndrome, antiphospholipid syndrome, HIT and myeloproliferative neoplasms. (p1515–1516)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1515",
-    "page": 1515
-  },
-  {
-    "id": "ch96-study-11",
-    "chapter": "96",
-    "front": "How can age complicate D-dimer interpretation?",
-    "back": "Aging, acute inflammation, surgery and malignancy can elevate D-dimer without an acute VTE, reducing specificity. (p1517)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p1517",
-    "page": 1517
-  },
-  {
-    "id": "ch96-study-12",
-    "chapter": "96",
-    "front": "What age-adjusted D-dimer threshold does the book describe for suspected PE?",
-    "back": "Age in years × 10 µg/L in outpatients aged 50 or over when the assay uses a conventional cutoff of 500 µg/L, interpreted with clinical probability. (p1519)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1519",
-    "page": 1519
-  },
-  {
-    "id": "ch96-study-13",
-    "chapter": "96",
-    "front": "When might V/Q scanning help evaluate suspected PE?",
-    "back": "When contrast allergy or severe renal insufficiency makes CTPA unsuitable. A normal chest radiograph makes the scan easier to interpret. (p1519)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1519",
-    "page": 1519
-  },
-  {
-    "id": "ch96-study-14",
-    "chapter": "96",
-    "front": "What overlap is required when warfarin starts for acute VTE?",
-    "back": "Continue parenteral anticoagulation for at least 5 days and until the INR has been above 2.0 for at least 24 hours. (p1520)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1520",
-    "page": 1520
-  },
-  {
-    "id": "ch96-study-15",
-    "chapter": "96",
-    "front": "What medication changes may reduce bleeding during anticoagulation?",
-    "back": "Review the need for antiplatelet therapy and NSAIDs. Remove unnecessary antiplatelet treatment and consider an alternative analgesic where appropriate. (p1522)",
-    "questionIds": [],
-    "recallKeys": [
-      "96s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1522",
-    "page": 1522
   },
   {
     "id": "ch16-study-1",
@@ -14797,201 +15246,6 @@
     "page": 1728
   },
   {
-    "id": "ch93-study-1",
-    "chapter": "93",
-    "front": "When does a presumed actinic keratosis require biopsy?",
-    "back": "When it is thick or indurated, remains suspicious or fails appropriate treatment. The concern is underlying keratinocyte carcinoma. (p1457)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:1"
-    ],
-    "fromRecall": true,
-    "anchor": "p1457",
-    "page": 1457
-  },
-  {
-    "id": "ch93-study-2",
-    "chapter": "93",
-    "front": "What is the usual clinical appearance of nodular BCC?",
-    "back": "A shiny or pearly papule or nodule, often with branching surface vessels and a rolled border. (p1457)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1457",
-    "page": 1457
-  },
-  {
-    "id": "ch93-study-3",
-    "chapter": "93",
-    "front": "Why reassess a persistent eczema-like plaque?",
-    "back": "Superficial BCC can resemble an inflammatory rash and may be overlooked if treatment is repeatedly continued without reassessment. (p1458)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1458",
-    "page": 1458
-  },
-  {
-    "id": "ch93-study-4",
-    "chapter": "93",
-    "front": "Which appearance should raise concern for cutaneous SCC?",
-    "back": "A firm hyperkeratotic pink or red papule, nodule or plaque, sometimes tender, bleeding or ulcerated. (p1459)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1459",
-    "page": 1459
-  },
-  {
-    "id": "ch93-study-5",
-    "chapter": "93",
-    "front": "Why might a crateriform lesion that grows over weeks be excised?",
-    "back": "Keratoacanthomas may regress, but their behavior is difficult to predict and they resemble other SCCs. (p1459)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1459",
-    "page": 1459
-  },
-  {
-    "id": "ch93-study-6",
-    "chapter": "93",
-    "front": "What makes an eyelid BCC or a recurrent BCC clinically important?",
-    "back": "Both are higher-risk features for subclinical extension or recurrence and affect selection of a margin-controlled treatment. (p1460–1462)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1460",
-    "page": 1460
-  },
-  {
-    "id": "ch93-study-7",
-    "chapter": "93",
-    "front": "When is systemic vismodegib relevant?",
-    "back": "For metastatic BCC or locally advanced inoperable BCC in patients who are not candidates for radiation therapy. Site and recurrence prompt careful assessment of operability and radiation suitability. (p1462)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1462",
-    "page": 1462
-  },
-  {
-    "id": "ch93-study-8",
-    "chapter": "93",
-    "front": "What toxicities can limit hedgehog inhibitors?",
-    "back": "Muscle spasms, dysgeusia and weight loss are important examples. Monitor functional and nutritional consequences. (p1463)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1463",
-    "page": 1463
-  },
-  {
-    "id": "ch93-study-9",
-    "chapter": "93",
-    "front": "What do the topical fluorouracil and imiquimod regimens on p1461 treat?",
-    "back": "They describe actinic keratosis. Selected biopsy-confirmed low-risk superficial BCC can also be treated topically, with dosing per the FDA labels. (p1461)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1461",
-    "page": 1461
-  },
-  {
-    "id": "ch93-study-10",
-    "chapter": "93",
-    "front": "What does melanoma asymmetry mean at the bedside?",
-    "back": "The two halves are not mirror images. Examine border irregularity, variation in color and change over time as well. (p1464)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1464",
-    "page": 1464
-  },
-  {
-    "id": "ch93-study-11",
-    "chapter": "93",
-    "front": "Can a small changing pigmented lesion be melanoma?",
-    "back": "Yes. Diameter alone is insensitive. Evolution, darkness and difference from the patient's other nevi may identify a concerning lesion. (p1464)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:11"
-    ],
-    "fromRecall": true,
-    "anchor": "p1464",
-    "page": 1464
-  },
-  {
-    "id": "ch93-study-12",
-    "chapter": "93",
-    "front": "Why avoid a superficial sampling shave in suspected melanoma?",
-    "back": "It may transect the lesion and prevent accurate determination of Breslow depth. The book describes complete full-thickness excision or deep saucerization. (p1467)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1467",
-    "page": 1467
-  },
-  {
-    "id": "ch93-study-13",
-    "chapter": "93",
-    "front": "Why coordinate sentinel-node biopsy with definitive excision when indicated?",
-    "back": "Node assessment provides staging information and is ideally planned with definitive surgery to preserve mapping of the primary lesion's drainage. (p1467–1468)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1467",
-    "page": 1467
-  },
-  {
-    "id": "ch93-study-14",
-    "chapter": "93",
-    "front": "What distinguishes invasive SCC from BCC in metastatic behavior?",
-    "back": "Regional nodal metastasis is more common with SCC. BCC can still cause major local damage despite rarely metastasizing. (p1458, p1460–1462)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1458",
-    "page": 1458
-  },
-  {
-    "id": "ch93-study-15",
-    "chapter": "93",
-    "front": "When might palliative surgery be worthwhile near the end of life?",
-    "back": "When a painful, bleeding or malodorous lesion substantially affects comfort, even if observation would be appropriate for asymptomatic low-risk disease. (p1471)",
-    "questionIds": [],
-    "recallKeys": [
-      "93s:15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1471",
-    "page": 1471
-  },
-  {
     "id": "ch78-study-recall-1",
     "chapter": "78",
     "front": "How does neurogenic claudication from spinal stenosis differ from vascular claudication?",
@@ -15294,7 +15548,7 @@
     "id": "ch90-study-4",
     "chapter": "90",
     "front": "What surveillance schedule is described in the book?",
-    "back": "PSA every three months, DRE every six months and further biopsy as warranted by findings. (p1414)",
+    "back": "PSA every three months, DRE every six months and further biopsy as warranted by findings (p1414). Current AUA/ASTRO 2022: PSA no more often than every six months, DRE every one to two years, MRI with periodic biopsy.",
     "questionIds": [],
     "recallKeys": [
       "90s:4"
@@ -15359,7 +15613,7 @@
     "id": "ch90-study-9",
     "chapter": "90",
     "front": "Why cover an LHRH agonist with an antiandrogen in metastatic disease?",
-    "back": "An initial testosterone surge can worsen symptoms. The book starts coverage seven to ten days beforehand and continues it for at least thirty days in total. (p1416)",
+    "back": "An initial testosterone surge can worsen symptoms. The book starts coverage seven to ten days beforehand and continues it for at least thirty days in total (p1416). An LHRH antagonist (degarelix, relugolix) or orchiectomy causes no flare and is preferred when cord compression or bladder outlet obstruction is impending (EAU 2026).",
     "questionIds": [],
     "recallKeys": [
       "90s:9"
@@ -15398,7 +15652,7 @@
     "id": "ch90-study-12",
     "chapter": "90",
     "front": "What should be assessed before zoledronic acid?",
-    "back": "Renal function and dental health, because renal toxicity and osteonecrosis of the jaw are concerns. (p1418)",
+    "back": "Renal function (creatinine clearance sets the dose, creatinine before each dose; not recommended in severe renal impairment) and dental health, because renal toxicity and osteonecrosis of the jaw are concerns. (p1418; zoledronic acid label, 2026)",
     "questionIds": [],
     "recallKeys": [
       "90s:12"
@@ -15411,7 +15665,7 @@
     "id": "ch90-study-13",
     "chapter": "90",
     "front": "What does denosumab target, and what outcome did the comparison assess?",
-    "back": "It targets RANK ligand. The comparison with zoledronic acid assessed prevention of skeletal-related events in men with metastatic castration-resistant disease. (p1418)",
+    "back": "It targets RANK ligand. The comparison with zoledronic acid assessed prevention of skeletal-related events in men with metastatic castration-resistant disease (p1418); denosumab was noninferior and delayed the first event longer, with similar survival.",
     "questionIds": [],
     "recallKeys": [
       "90s:13"
@@ -16316,6 +16570,97 @@
     "fromRecall": true,
     "anchor": "p1109",
     "page": 1109
+  },
+  {
+    "id": "ch94-study-recall-1",
+    "chapter": "94",
+    "front": "What are the three hallmarks of the aged hematopoietic system and their respective clinical manifestations?",
+    "back": "(1) HSC functional decline (4 lifetime divisions before dormancy) causing defective stress-induced hematopoiesis; (2) increased clonal hematopoiesis (CHIP) causing a 10-fold higher risk of myeloid malignancies; and (3) myeloid skewing with impaired lymphopoiesis causing compromised innate and adaptive immunity (including baseline lymphopenia in ~25% of older adults, an independent mortality risk factor) (p1473–1476).",
+    "questionIds": [],
+    "recallKeys": [
+      "94s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1473",
+    "page": 1473
+  },
+  {
+    "id": "ch94-study-recall-2",
+    "chapter": "94",
+    "front": "How do CHIP and CCUS differ under WHO 2022 criteria, and what are CHIP's age prevalence and top driver genes?",
+    "back": "CHIP is a somatic myeloid driver mutation at VAF ≥2% (≥4% for X-linked genes in males) without unexplained cytopenia or myeloid neoplasm; CCUS is the same clonal mutation with persistent unexplained cytopenia not meeting MDS criteria. CHIP reaches 15% in the 70s and 20% in the 90s, most commonly mutating DNMT3A, TET2, and ASXL1, yet the majority does not progress to MDS or AML (p1475–1476).",
+    "questionIds": [],
+    "recallKeys": [
+      "94s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1475",
+    "page": 1475
+  },
+  {
+    "id": "ch94-study-recall-3",
+    "chapter": "94",
+    "front": "Which intrinsic and bone marrow niche shifts drive HSC aging and myeloid skewing?",
+    "back": "Intrinsically: C-to-T (CpG→TpG) transitions from 5mC deamination, local hypo-/hypermethylation, SUV39H1 loss (lower H3K9me3), mtDNA mutations and ROS, and noncanonical Wnt5a–Cdc42 activation (loss of polarity; reversed experimentally by CASIN) plus AF1q/SPEC1 signaling. Extrinsically: HSC migration from the quiescent periendosteal arteriolar niche (lymphopoiesis) to the sympathetic sinusoidal niche (myelopoiesis), aging MSCs shifting from osteoblasts to adipocytes (marrow fat), elevated β-adrenergic signaling, and inflammaging (IL-1 myeloid skewing, IL-6 thrombopoiesis, constitutive NF-κB, senescent CD8+/CD28−/CD45RA+ T cells) (p1476–1480).",
+    "questionIds": [],
+    "recallKeys": [
+      "94s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1476",
+    "page": 1476
+  },
+  {
+    "id": "ch94-study-recall-4",
+    "chapter": "94",
+    "front": "Does normal aging lower hemoglobin, and how is unexplained anemia of the elderly (UAE) defined?",
+    "back": "No: after excluding iron deficiency, elevated creatinine, and elevated ESR or CRP (NHANES-III and Scripps-Kaiser), mean hemoglobin remains unchanged across age groups regardless of sex or race; WHO thresholds remain <13 g/dL in men and <12 g/dL in nonpregnant women. UAE (34%–44%) is strictly a diagnosis of exclusion after ruling out iron/vitamin deficiency, inflammation, CKD, and hematologic malignancy; many cases involve insufficient EPO without CKD, whereas clonal hematopoiesis does not explain most UAE (p1479–1480).",
+    "questionIds": [],
+    "recallKeys": [
+      "94s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1479",
+    "page": 1479
+  },
+  {
+    "id": "ch94-study-recall-5",
+    "chapter": "94",
+    "front": "Which tests belong in Tier 1 versus Tier 2 of the anemia evaluation, and when is bone marrow biopsy mandatory?",
+    "back": "Tier 1 (initial): CBC with differential, reticulocyte count, ferritin, iron studies, creatinine, vitamin B12, red blood cell folate, thyroid function, and liver function tests. Tier 2 (if initial work-up is nonrevealing): EPO level, copper, zinc, CRP, LDH, haptoglobin, and serum protein electrophoresis. Bone marrow aspiration and biopsy are mandatory whenever a hematologic malignancy (such as MDS or leukemia) is suspected (p1480).",
+    "questionIds": [],
+    "recallKeys": [
+      "94s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1480",
+    "page": 1480
+  },
+  {
+    "id": "ch94-study-recall-6",
+    "chapter": "94",
+    "front": "Why is alternate-day oral iron preferred, when is IV iron chosen, and what are the KDIGO 2026 CKD ESA thresholds?",
+    "back": "Oral iron raises hepcidin for up to 24 hours, reducing next-day intestinal absorption, so every-other-day dosing is preferred; switch to IV iron (iron sucrose, ferric gluconate, ferric carboxymaltose) for oral failure or intolerance, avoiding IV iron during active infection. In nondialysis CKD (KDIGO 2026), correct iron deficiency (start iron if ferritin <100 ng/mL + TSAT <40%, or 100 to <300 ng/mL + TSAT <25%) and reversible causes first; initiate an ESA at an individualized hemoglobin (most adults 8.5–10.0 g/dL) and target strictly <11.5 g/dL (p1480).",
+    "questionIds": [],
+    "recallKeys": [
+      "94s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1480",
+    "page": 1480
+  },
+  {
+    "id": "ch94-study-recall-7",
+    "chapter": "94",
+    "front": "How do Hazzard's transfusion thresholds compare with AABB 2023/2025 guidelines and adapted chronic hemolysis?",
+    "back": "Hazzard cites 7 g/dL generally and 8 g/dL with symptoms of end-organ ischemia, individualized by comorbidity and baseline—do not raise a stable, asymptomatic chronic hemolytic baseline (e.g., 6 to 7 g/dL) at the cost of more transfusions without quality-of-life gain. AABB 2023 recommends <7 g/dL for stable hospitalized adults (and hematologic/oncologic patients), <7.5 g/dL in cardiac surgery, and <8 g/dL in orthopedic surgery or preexisting CVD; AABB 2025 conditionally favors <10 g/dL in hospitalized acute myocardial infarction (low certainty) (p1480).",
+    "questionIds": [],
+    "recallKeys": [
+      "94s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1480",
+    "page": 1480
   },
   {
     "id": "ch100-study-recall-1",
@@ -17538,6 +17883,163 @@
     "fromRecall": true,
     "anchor": "p545",
     "page": 545
+  },
+  {
+    "id": "ch26-study-recall-1",
+    "chapter": "26",
+    "front": "Which four elements must a plaintiff prove in a professional negligence (malpractice) claim, and to what standard of proof?",
+    "back": "Duty, breach of that duty, damage or injury, and a causal link between the breach and the injury, each proved by a preponderance of the evidence (more likely than not) (p362).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p362",
+    "page": 362
+  },
+  {
+    "id": "ch26-study-recall-2",
+    "chapter": "26",
+    "front": "To what degree of certainty must causation be shown in a malpractice claim, and what can break the chain of causation?",
+    "back": "The plaintiff must persuade the jury to a reasonable (not absolute) degree of medical certainty. Besides showing \"but for\" causation, there must be no intervening, superseding (not reasonably foreseeable) force, such as the patient's own suicide in the chapter's example (p363).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p363",
+    "page": 363
+  },
+  {
+    "id": "ch26-study-recall-3",
+    "chapter": "26",
+    "front": "May a clinician deviate from a relevant clinical practice guideline (CPG) for a particular patient?",
+    "back": "Deviations from relevant CPGs may be permissible for particular patients, but the clinician should document the justification for the deviation; courts increasingly admit validated guidelines as evidence for either side (p364).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p364",
+    "page": 364
+  },
+  {
+    "id": "ch26-study-recall-4",
+    "chapter": "26",
+    "front": "Which three elements must be present for a patient's medical decision to be legally valid?",
+    "back": "The decision must be voluntary, informed, and made by a competent, capable decision maker (p364).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p364",
+    "page": 364
+  },
+  {
+    "id": "ch26-study-recall-5",
+    "chapter": "26",
+    "front": "What are the two competing standards for how much information must be disclosed for informed consent?",
+    "back": "The reasonable professional (medical custom) standard requires what a reasonable, prudent professional would disclose; the materiality (patient orientation) standard requires information that might make a difference to the decision of a reasonable patient; in the US the states are approximately evenly split (p364–365).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p364",
+    "page": 364
+  },
+  {
+    "id": "ch26-study-recall-6",
+    "chapter": "26",
+    "front": "Is spoken express consent legally adequate, and when should a separate signed form be considered?",
+    "back": "In the US, with a small number of statutory exceptions, spoken express consent is legally adequate if given voluntarily, competently and with sufficient information. For particularly intrusive or risky interventions, consider a separate signed form in addition to a progress note (p365). Israeli law requires written consent for the treatments listed in the First Schedule of the Patient's Rights Law (see the Israeli consent section).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p365",
+    "page": 365
+  },
+  {
+    "id": "ch26-study-recall-7",
+    "chapter": "26",
+    "front": "What five questions make up the functional assessment of decisional capacity?",
+    "back": "Can the person communicate a decision; give reasons for it; are the reasons logical and factually accurate; do they appreciate that the risks and benefits apply to them; and do they comprehend the practical implications. Capacity is judged on a decision-specific basis and may fluctuate (p365).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p365",
+    "page": 365
+  },
+  {
+    "id": "ch26-study-recall-8",
+    "chapter": "26",
+    "front": "What is the modern standard for surrogate decision-making, and what did it replace?",
+    "back": "The modern approach is substituted judgment whenever realistically feasible: the surrogate makes the decision the patient would make from the patient's own preferences and values, replacing the older best interests standard (p366).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p366",
+    "page": 366
+  },
+  {
+    "id": "ch26-study-recall-9",
+    "chapter": "26",
+    "front": "When family members irreconcilably disagree about an incapacitated patient's care, what should be tried before starting court guardianship?",
+    "back": "Guardianship should not be started unless and until less formal approaches, such as mediation or consultation with an institutional ethics committee or ethics consultation service, have been exhausted (p366).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p366",
+    "page": 366
+  },
+  {
+    "id": "ch26-study-recall-10",
+    "chapter": "26",
+    "front": "In which driving or firearm situation may the duty of confidentiality be outweighed by danger to others?",
+    "back": "Confidentiality may be outweighed when a patient with serious sensory or cognitive impairments insists on continuing to drive, or keeps loaded firearms at home (p367).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p367",
+    "page": 367
+  },
+  {
+    "id": "ch26-study-recall-11",
+    "chapter": "26",
+    "front": "In the US, how does an immediate durable power of attorney for health care differ from a springing one?",
+    "back": "An immediate power takes effect as soon as the agent is named; in a springing power, authority transfers to the agent only on a specified future event, such as a declaration of incapacity by a designated number of examining physicians, and the patient should be told so he can protest (p366).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p366",
+    "page": 366
+  },
+  {
+    "id": "ch26-study-recall-12",
+    "chapter": "26",
+    "front": "Is capacity the same as competence, and does a low cognitive screening score settle capacity?",
+    "back": "No. Capacity is a clinical, decision-specific judgment; competence is a legal finding made by a court (p152). Standard cognitive tests correlate poorly with the capacity to consent to a specific intervention (Harrison 22e, p3877).",
+    "questionIds": [],
+    "recallKeys": [
+      "26s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p152",
+    "page": 152,
+    "readChapter": "10"
   },
   {
     "id": "ch28-study-1",
