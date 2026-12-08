@@ -11554,123 +11554,6 @@
     "page": 1556
   },
   {
-    "id": "ch101-study-recall-3",
-    "chapter": "101",
-    "front": "How does the male:female ratio of RA differ between typical (younger-onset) RA and LORA?",
-    "back": "Typical RA affects women 2 to 3 times more often than men, whereas female predominance narrows in late-onset disease (p1608), where LORA occurs with a roughly 1:1 male-to-female ratio (p1610).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1608",
-    "page": 1608
-  },
-  {
-    "id": "ch101-study-recall-4",
-    "chapter": "101",
-    "front": "What joint pattern and demographic features characterize LORA (Table 101-2)?",
-    "back": "LORA is characterized by onset after age 60, roughly 1:1 male-to-female ratio, acute-onset oligoarticular disease (2 to 6 joints) involving large and proximal joints (such as shoulders), systemic complaints such as weight loss, absence of rheumatoid nodules, common sicca symptoms, and elevated ESR (p1610). Note: Table 101-2 also lists \"often negative RF\", whereas the text on p1610 notes that lower RF frequency in LORA has not been confirmed in more recent studies.",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1610",
-    "page": 1610
-  },
-  {
-    "id": "ch101-study-recall-5",
-    "chapter": "101",
-    "front": "What is RS3PE syndrome and how does it typically respond to treatment?",
-    "back": "RS3PE stands for remitting, seronegative, symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is generally RF- and ANA-negative with high ESR, and responds promptly to low-dose prednisone (pp1610–1611).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1610",
-    "page": 1610
-  },
-  {
-    "id": "ch101-study-recall-8",
-    "chapter": "101",
-    "front": "At what glucocorticoid doses, and with what reported infection risks, did older adults (>75 years) with RA show increased serious-infection rates?",
-    "back": "For adults with RA older than 75 years, p1618 prints 20%, 32%, and 47% increased risk of serious infection at ≤5 mg/day, >5 to 10 mg/day, and >10 mg/day, respectively, compared with 13% without glucocorticoids. Current practice (not the book): in the source cohort (George et al., Ann Intern Med 2020, Table 3, adults ≥75 years on stable DMARDs), 12.8, 20.0, 32.0, and 46.8 are crude hospitalized-infection rates per 100 person-years (not % increased risk), with adjusted hazard ratios of 1.31, 1.74, and 2.23 versus no glucocorticoid.",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1618",
-    "page": 1618
-  },
-  {
-    "id": "ch101-study-recall-9",
-    "chapter": "101",
-    "front": "How is late-onset lupus (LOL) defined, and what fraction of all SLE cases does it represent?",
-    "back": "Symptom onset after age 55; it represents approximately 10% of all SLE cases (p1619).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1619",
-    "page": 1619
-  },
-  {
-    "id": "ch101-study-recall-11",
-    "chapter": "101",
-    "front": "When was belimumab first approved, and when was its indication expanded to lupus nephritis?",
-    "back": "Hazzard dates initial FDA approval to 2011 and the expanded active lupus nephritis indication to 2021 (pp1621–1622). Current practice (not the book): US supplemental FDA approval for active lupus nephritis was issued in December 2020 (FDA 2020; Harrison 22e, p. 2835).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-11"
-    ],
-    "fromRecall": true,
-    "anchor": "p1621",
-    "page": 1621
-  },
-  {
-    "id": "ch101-study-recall-12",
-    "chapter": "101",
-    "front": "What are the diagnostic thresholds for a positive Schirmer test and a positive minor salivary gland biopsy in Sjögren syndrome?",
-    "back": "Hazzard lists a positive Schirmer test as less than 5 mm wet after 5 minutes and a positive minor salivary gland biopsy as more than 1 focus (≥50 lymphocytes) per 4 mm² (p1622). Current practice (not the book): the 2016 ACR/EULAR primary Sjögren criteria use inclusive cut-offs of Schirmer ≤5 mm/5 min and focus score ≥1 focus/4 mm² (Shiboski et al., Arthritis Rheumatol 2017; Harrison 22e, p. 2879).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1622",
-    "page": 1622
-  },
-  {
-    "id": "ch101-study-recall-14",
-    "chapter": "101",
-    "front": "What dose thresholds define higher risk for hydralazine-induced lupus (HIL)?",
-    "back": "Risk is dose-dependent and highest in patients taking more than 200 mg/day or with a cumulative dose over 100 g (p1625).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1625",
-    "page": 1625
-  },
-  {
-    "id": "ch101-study-recall-15",
-    "chapter": "101",
-    "front": "What is the most common rheumatic syndrome associated with malignancy, and which cancer most often causes it?",
-    "back": "Hypertrophic osteoarthropathy—almost always caused by metastatic lung cancer in Western populations (p1625).",
-    "questionIds": [],
-    "recallKeys": [
-      "101s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1625",
-    "page": 1625
-  },
-  {
     "id": "ch102-study-recall-3",
     "chapter": "102",
     "front": "What historical clue helps differentiate an osteoporotic sacral insufficiency fracture, and how often is there a preceding fall?",
@@ -11747,300 +11630,6 @@
     "fromRecall": true,
     "anchor": "p1639",
     "page": 1639
-  },
-  {
-    "id": "ch104-study-recall-2",
-    "chapter": "104",
-    "front": "In what fraction of older adults with serious infection is fever absent, and when can lower temperatures indicate fever in a nursing-home resident?",
-    "back": "Up to one-third may have a serious infection without reaching the conventional 38 °C threshold (p1669). Current practice (not the book): For nursing-home residents, a single oral temperature above 37.8 °C, repeated oral temperatures above 37.2 °C (or rectal above 37.5 °C), or a rise above usual baseline of more than 1.1 °C identifies fever earlier. IDSA long-term-care fever guideline.",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1669",
-    "page": 1669
-  },
-  {
-    "id": "ch104-study-recall-3",
-    "chapter": "104",
-    "front": "What two culture practices should almost always be avoided in older adults, and why?",
-    "back": "Hazzard says that, almost universally, skin surface swabs and urine cultures in patients with a long-term indwelling catheter should be avoided. Colonization makes these results misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671). Current practice (not the book): For suspected symptomatic CAUTI, IDSA advises culture before antibiotics when feasible (from the freshly placed catheter if replaced). In older adults with bacteriuria and isolated delirium or falls without local urinary or systemic signs, IDSA 2019 advises evaluating other causes rather than giving antibiotics. IDSA, recommendations 45–46.",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1668",
-    "page": 1668
-  },
-  {
-    "id": "ch104-study-recall-6",
-    "chapter": "104",
-    "front": "Compare fever and leukocytosis rates in infective endocarditis for older compared with younger adults, and state how much TEE improves diagnostic yield over TTE in seniors.",
-    "back": "In adults aged 65 years or older, infective endocarditis causes fever in 55% and leukocytosis in 25%, compared with 80% and 60% in younger adults. Transesophageal echocardiography (TEE) improves diagnostic yield by 45% over transthoracic echocardiography (TTE) in older adults (p1671).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1671",
-    "page": 1671
-  },
-  {
-    "id": "ch104-study-recall-7",
-    "chapter": "104",
-    "front": "What organisms predominate in early (<60 day) vs late (>60 day) prosthetic device infections?",
-    "back": "Early infections (fewer than 60 days after implantation) are caused mainly by skin flora (coagulase-negative staphylococci, Staphylococcus aureus, and diphtheroids). Late infections (more than 60 days) more often follow asymptomatic bacteremia seeding the implant from a wider array of organisms, including gastrointestinal and genitourinary sources, although staphylococci still predominate (p1671, p1674).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1671",
-    "page": 1671
-  },
-  {
-    "id": "ch104-study-recall-8",
-    "chapter": "104",
-    "front": "What defines a \"high risk\" prosthetic joint for the historical discussion of dental prophylaxis, and how does current guidance differ?",
-    "back": "Prosthetic joint (PJ) placed within 2 years, immunosuppressed patients (diabetes, rheumatoid arthritis, malnourishment), or a history of prior joint infection (p1674–1675). Current practice: In general, prophylactic antibiotics are not recommended before dental procedures to prevent prosthetic joint infection (or for vascular grafts). Decisions on timing of dental care and rare prophylaxis in immunocompromised patients (prescribed by the orthopedic surgeon) should use shared decision-making with the patient and orthopedic team; the American Dental Association (ADA) does not endorse a blanket 3-month delay for nonurgent invasive dental procedures. For IE dental prophylaxis, AHA 2026 reserves antibiotics for highest-risk cardiac conditions only, no longer recommends clindamycin, and advises against routine GI/GU prophylaxis. ADA guideline, 2015 · ADA Council on Scientific Affairs position statement, April 2026.",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-8"
-    ],
-    "fromRecall": true,
-    "answerSource": {
-      "label": "ADA guideline, 2015",
-      "href": "https://pubmed.ncbi.nlm.nih.gov/25569493/"
-    },
-    "studyReference": {
-      "anchor": "current-practice-1",
-      "label": "Current practice note"
-    },
-    "anchor": "p1674",
-    "page": 1674
-  },
-  {
-    "id": "ch104-study-recall-9",
-    "chapter": "104",
-    "front": "What are the asymptomatic C. difficile carriage rates in the community, outpatient-exposed community, and hospital/long-term care settings?",
-    "back": "Asymptomatic carriage rates are about 2% in community residents, 10% in community dwellers with outpatient health care exposure, and 20% to 50% in hospital or long-term care settings (p1675).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-10",
-    "chapter": "104",
-    "front": "What proportion of asymptomatic C. difficile carriers develop symptomatic CDI after receiving antibiotics, and what is the success rate of FMT (fecal microbiota transplantation) for refractory relapse?",
-    "back": "About 15% of asymptomatic carriers develop symptomatic C. difficile infection after antibiotics, and fecal microbiota transplantation achieves an 80% to 90% success rate for refractory relapse (p1675).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-12",
-    "chapter": "104",
-    "front": "What is the classic definition of fever of unknown origin (FUO), and how does Harrison 22e refine the temperature threshold?",
-    "back": "Hazzard gives the classic definition as temperature above 38.3 °C lasting at least 3 weeks and undiagnosed after 1 week of medical evaluation (p1675). Harrison 22e defines FUO as temperature 38.3 °C or higher on at least two occasions over at least 3 weeks in an immunocompetent patient, undiagnosed after thorough history, examination, and obligatory baseline tests (Harrison 22e, p. 149).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-13",
-    "chapter": "104",
-    "front": "In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace systemic lupus erythematosus (SLE) as the leading autoimmune causes?",
-    "back": "Nearly one in four; giant cell arteritis (GCA) and polyarteritis nodosa (PAN) replace SLE, which is essentially absent as a cause of FUO in older cohorts (p1675).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-14",
-    "chapter": "104",
-    "front": "What percentage of FUO cases in older patients falls into each of the five major categories in Table 104-2?",
-    "back": "Infections 35%, inflammatory disorders 28% (temporal arteritis/polymyalgia rheumatica 19%, polyarteritis nodosa 6%), malignancy 19% (hematologic 10%, solid 9%), other causes (pulmonary emboli or drug fever) 5%, and no diagnosis 13% (Table 104-2, p1675).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1675",
-    "page": 1675
-  },
-  {
-    "id": "ch104-study-recall-15",
-    "chapter": "104",
-    "front": "Which three vaccine examples illustrate protective immune responses in older adults in this chapter, and which newer adult vaccines have been added to current schedules?",
-    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (p1668, p1676). Current adult schedules additionally include PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024/2025; PCV20 in Israel from February 2025) and a single-dose RSV vaccine for all adults ≥75 years and those aged 50–74 years at increased risk (CDC 2025–2026).",
-    "questionIds": [],
-    "recallKeys": [
-      "104s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1668",
-    "page": 1668
-  },
-  {
-    "id": "ch105-study-recall-2",
-    "chapter": "105",
-    "front": "What four items make up the Shorr MDRO risk score, and what does a score of zero mean?",
-    "back": "The four items are recent hospitalization (4 points), admission from long-term care (3 points), hemodialysis (2 points), and critical illness (1 point); a score of 0 carries an 84% negative predictive value for multidrug-resistant organisms (p1682).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1682",
-    "page": 1682
-  },
-  {
-    "id": "ch105-study-recall-3",
-    "chapter": "105",
-    "front": "What rates of ESBL-producing Klebsiella were found among pneumonia isolates in the United States versus Europe?",
-    "back": "In the cited surveillance study, 20% of isolated Klebsiella spp. in the United States and 35% in Europe were ESBL-producing (p1683).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1683",
-    "page": 1683
-  },
-  {
-    "id": "ch105-study-recall-4",
-    "chapter": "105",
-    "front": "In what fraction of cases can the initial chest x-ray be falsely negative, and what should be done if suspicion for pneumonia remains?",
-    "back": "Up to 30% (more often with dehydration or neutropenia); repeat the film at 24-48 hours (p1684).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1684",
-    "page": 1684
-  },
-  {
-    "id": "ch105-study-recall-6",
-    "chapter": "105",
-    "front": "What are the sensitivity and specificity of the pneumococcal urinary antigen test, and what limits its use in relapse or treatment-response assessment?",
-    "back": "Sensitivity is above 60% and specificity is above 90%, and it remains positive until 3 months after resolution of pneumonia (p1685).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1685",
-    "page": 1685
-  },
-  {
-    "id": "ch105-study-recall-8",
-    "chapter": "105",
-    "front": "What vital-sign criteria define readiness for hospital discharge, and by what day do most patients stabilize?",
-    "back": "Discharge criteria are heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2 °C, systolic blood pressure above 90 mm Hg, SpO2 above 90%, good awareness, and oral tolerance; most patients stabilize by hospital day 3 to 4 (up to 7 days if frail) (p1687).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1687",
-    "page": 1687
-  },
-  {
-    "id": "ch105-study-recall-9",
-    "chapter": "105",
-    "front": "How is antibiotic treatment failure defined, and what mortality risk does it carry?",
-    "back": "Treatment failure is defined as no clinical stability by 3 to 4 days, or clinical deterioration, respiratory failure, or septic shock in the first 72 hours, and carries a fivefold increase in mortality. However, in older patients with severe pneumonia or serious comorbidity such as severe COPD or untreated heart failure, stability may take longer without implying therapeutic failure (p1690).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-9"
-    ],
-    "fromRecall": true,
-    "anchor": "p1690",
-    "page": 1690
-  },
-  {
-    "id": "ch105-study-recall-10",
-    "chapter": "105",
-    "front": "What duration of antibiotic therapy is sufficient for most older adults with pneumonia, and when should it be extended?",
-    "back": "5-7 days; extend for infection by Legionella, resistant gram-negative bacilli, or MRSA, or for persistent fever beyond 72 hours, persistence of more than one criterion of clinical instability, inadequate initial coverage, or complications (p1690).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1690",
-    "page": 1690
-  },
-  {
-    "id": "ch105-study-recall-12",
-    "chapter": "105",
-    "front": "Roughly what fraction of the world's population is estimated to be infected with M tuberculosis, and what is the bimodal age pattern of TB incidence?",
-    "back": "About 25% of the world's population (more than 1.7 billion people) is infected; incidence peaks at ages 15 to 35 years and again after age 65 years (p1691).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p1691",
-    "page": 1691
-  },
-  {
-    "id": "ch105-study-recall-13",
-    "chapter": "105",
-    "front": "What is the two-step tuberculin test protocol in older adults, and why is it used?",
-    "back": "Because older adults have increased cutaneous anergy, if the first tuberculin skin test is negative (induration less than 10 mm), a second test is performed at 2 weeks; a positive result requires induration of 10 mm or more with an increase of 6 mm or more over the first test (p1693).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-13"
-    ],
-    "fromRecall": true,
-    "anchor": "p1693",
-    "page": 1693
-  },
-  {
-    "id": "ch105-study-recall-14",
-    "chapter": "105",
-    "front": "What isoniazid hepatotoxicity rate is seen in patients over 65, compared with those under 65?",
-    "back": "Isoniazid hepatotoxicity occurs in up to 4% to 5% of patients older than 65 years, compared with less than 1% of patients younger than 65 years (p1694).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-14"
-    ],
-    "fromRecall": true,
-    "anchor": "p1694",
-    "page": 1694
-  },
-  {
-    "id": "ch105-study-recall-15",
-    "chapter": "105",
-    "front": "At what bilirubin or transaminase thresholds should hepatotoxic TB drugs be stopped?",
-    "back": "Stop hepatotoxic tuberculosis drugs if bilirubin reaches 3 mg/dL or higher, or if transaminases exceed 5 times the upper limit of normal (or 3 times the upper limit of normal with hepatitis symptoms) (p1696).",
-    "questionIds": [],
-    "recallKeys": [
-      "105s:recall-15"
-    ],
-    "fromRecall": true,
-    "anchor": "p1696",
-    "page": 1696
   },
   {
     "id": "ch108-study-recall-1",
@@ -13134,8 +12723,8 @@
   {
     "id": "ch0-study-13",
     "chapter": "law",
-    "front": "מהי תוחלת החיים בלידה בישראל לנשים ולגברים (למ״ס 2024 לצד ברוקדייל 2024)?",
-    "back": "בנתון העדכני (למ״ס 304/2025, נתוני 2024): נשים 85.5, גברים 81.4 (81.1 כולל חללי המלחמה); בגיל 65: נשים 22.7, גברים 20.1 (שנות חיים בריאות: 11.3 ו־11.4). בנתוני 2022 (ברוקדייל, שנתון 2024 לבחינה, עמ׳ 131): נשים 84.8, גברים 80.7; בשנתון 2025 (2023): נשים 85.7, גברים 81.7 (עמ׳ 129) (נתוני ברוקדייל).",
+    "front": "מהי תוחלת החיים בלידה בישראל לנשים ולגברים (למ״ס 2025 לצד ברוקדייל 2024)?",
+    "back": "בנתון העדכני (למ״ס 344/2026, נתוני 2025, כולל חללי מלחמה מאז 7.10.2023): נשים 85.9, גברים 81.4; בגיל 65: נשים 23.0, גברים 20.2 (שנות חיים בריאות בגיל 65: גברים 11.7, נשים 11.0). בנתוני 2022 (ברוקדייל, שנתון 2024 לבחינה, עמ׳ 131): נשים 84.8, גברים 80.7; בשנתון 2025 (2023): נשים 85.7, גברים 81.7 (עמ׳ 129) (נתוני ברוקדייל).",
     "questionIds": [],
     "recallKeys": [
       "laws:13"
@@ -13149,7 +12738,7 @@
     "id": "ch0-study-14",
     "chapter": "law",
     "front": "מה דירוג ישראל עולמית בתוחלת חיים (2023), ואילו שתי מדינות מדגימות באיור דירוג גבוה יותר?",
-    "back": "מקום 29 מתוך 236 ברשימה העולמית, כ־82 שנים — בין המדינות שדורגו מעליה באיור: מונקו (מקום 1, 86 שנים) ויפן (מקום 4, 85 שנים) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35). ב־OECD הגיעה ישראל ב־2023 לשיא של 83.8 (מקום 4 ב־OECD), ובנתוני למ״ס 304/2025 ל־2024: נשים 85.5, גברים 81.4 (נתוני ברוקדייל).",
+    "back": "מקום 29 מתוך 236 ברשימה העולמית, כ־82 שנים — בין המדינות שדורגו מעליה באיור: מונקו (מקום 1, 86 שנים) ויפן (מקום 4, 85 שנים) (ברוקדייל, שנתון 2024, אינפוגרפיקה עמ׳ 35). בנתוני למ״ס 344/2026 ל־2025 (כולל חללי מלחמה): תוחלת החיים בלידה נשים 85.9, גברים 81.4, לאחר ירידה קלה ב־2024 ועלייה מחודשת ב־2025 (נתוני ברוקדייל).",
     "questionIds": [],
     "recallKeys": [
       "laws:14"
@@ -13162,8 +12751,8 @@
   {
     "id": "ch0-study-15",
     "chapter": "law",
-    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024), ומה שיעור המגבלה התפקודית החמורה ב־2024?",
-    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022; שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132). בסקר החברתי 2024 (למ״ס 304/2025): 37.4% מבני 65+ מדווחים על מגבלה תפקודית חמורה (נתוני ברוקדייל).",
+    "front": "מהו הפער בשיעור המוגבלות בפעולות משק בית בין בני 65–74 לבני 75+ בקהילה (2020–2022, שנתון 2024), ומה נתוני מרשם המוגבלויות והרווחה העדכניים (2025)?",
+    "back": "14.6% בגילי 65–74 לעומת 36.3% בבני 75+; בסך הכול 22.6% מבני 65+ (ממוצע 2020–2022; שנתון 2024, עמ׳ 134). בשנתון 2025 (ממוצע 2022–2024): 17.7% לעומת 36.7%, בסך הכול 25.5% (עמ׳ 132). בנתוני למ״ס 344/2026 ל־2025: במרשם המוגבלויות רשומים כ־583,700 בני 65+ (42.2% מכלל הרשומים; ל־1,000 בני 80+: 654 יהודים ואחרים, 853 ערבים), ומקרב הרשומים ברווחה עם צורך מוגדר 34.9% זקוקים לעזרה בטיפול אישי וביומיום (נתוני ברוקדייל).",
     "questionIds": [],
     "recallKeys": [
       "laws:15"
@@ -13487,71 +13076,6 @@
     "fromRecall": true,
     "anchor": "p798",
     "page": 798
-  },
-  {
-    "id": "ch67-study-recall-2",
-    "chapter": "67",
-    "front": "What distinguishes primary from specialist palliative care?",
-    "back": "All clinicians can provide core symptom management, coordination, goals discussions and caregiver support; specialists contribute an interprofessional team with palliative expertise. (p1045)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-2"
-    ],
-    "fromRecall": true,
-    "anchor": "p1045",
-    "page": 1045
-  },
-  {
-    "id": "ch67-study-recall-5",
-    "chapter": "67",
-    "front": "What did the noncancer palliative-care meta-analysis associate with palliative care?",
-    "back": "Less emergency department use, hospitalization and symptom burden; dementia trials had been least promising. (p1047)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-5"
-    ],
-    "fromRecall": true,
-    "anchor": "p1047",
-    "page": 1047
-  },
-  {
-    "id": "ch67-study-recall-6",
-    "chapter": "67",
-    "front": "What should precede medication for dementia-related behavioral symptoms?",
-    "back": "Identify the behavior and severity, identify and remove physiologic and environmental triggers when possible, and attempt nonpharmacologic interventions. (p1047)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1047",
-    "page": 1047
-  },
-  {
-    "id": "ch67-study-recall-7",
-    "chapter": "67",
-    "front": "What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?",
-    "back": "An empiric stepwise protocol; most patients received acetaminophen at the first step. Opioids may be tried for nonresponders, and PAINAD (Pain Assessment in Advanced Dementia) may help assessment. (p1048)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1048",
-    "page": 1048
-  },
-  {
-    "id": "ch67-study-recall-11",
-    "chapter": "67",
-    "front": "What domains structure care for multimorbidity?",
-    "back": "Patient preferences, interpretation of evidence, prognosis, clinical feasibility, and optimization of therapies and care plans. (p1049)",
-    "questionIds": [],
-    "recallKeys": [
-      "67s:recall-11"
-    ],
-    "fromRecall": true,
-    "anchor": "p1049",
-    "page": 1049
   },
   {
     "id": "ch92-study-recall-1",
@@ -22979,6 +22503,708 @@
     "fromRecall": true,
     "anchor": "p102",
     "page": 102
+  },
+  {
+    "id": "ch101-study-recall-1",
+    "chapter": "101",
+    "front": "What are the mandatory entry prerequisites and score threshold for the 2010 ACR/EULAR rheumatoid arthritis classification criteria?",
+    "back": "Before scoring, the patient must have (1) at least 1 joint with definite clinical synovitis and (2) synovitis not better explained by another disease (p1607–1608). Hazzard's table prints a score of >6 (and \"1–3 large joints\" = 1 point); the original 2010 ACR/EULAR criteria classify definite RA at ≥6 out of 10 and score 2 to 10 large joints as 1 point (Harrison 22e, p. 2847).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1607",
+    "page": 1607
+  },
+  {
+    "id": "ch101-study-recall-3",
+    "chapter": "101",
+    "front": "How does the male-to-female ratio of RA differ between typical (younger-onset) RA and LORA?",
+    "back": "Typical RA affects women 2 to 3 times more often than men, whereas female predominance narrows in late-onset disease (p1608), where LORA occurs with a roughly 1:1 male-to-female ratio (p1610).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1608",
+    "page": 1608
+  },
+  {
+    "id": "ch101-study-recall-4",
+    "chapter": "101",
+    "front": "What joint pattern and demographic features characterize late-onset rheumatoid arthritis (LORA)?",
+    "back": "LORA is characterized by onset after age 60, roughly 1:1 male-to-female ratio, acute-onset oligoarticular disease (2 to 6 joints) involving large and proximal joints (such as shoulders), systemic complaints such as weight loss, absence of rheumatoid nodules, common sicca symptoms, and elevated ESR (p1610). Note: the summary table also lists \"often negative RF,\" whereas the accompanying text on p1610 states that earlier reports of lower RF frequency in LORA have not been confirmed in more recent studies.",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1610",
+    "page": 1610
+  },
+  {
+    "id": "ch101-study-recall-5",
+    "chapter": "101",
+    "front": "What is RS3PE syndrome and how does it typically respond to treatment?",
+    "back": "RS3PE stands for remitting, seronegative, and symmetric synovitis with pitting edema. It predominantly affects older men (2–3:1), is generally RF- and ANA-negative with high ESR, and responds promptly to low-dose prednisone (p1610–1611).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1610",
+    "page": 1610
+  },
+  {
+    "id": "ch101-study-recall-6",
+    "chapter": "101",
+    "front": "Which airway safety evaluation is critical before endotracheal intubation in a patient with long-standing RA?",
+    "back": "Older patients with RA lasting more than 10 years are at particular risk of cervical spine disease and atlantoaxial (C1–C2) instability; evaluate the cervical spine before intubation because neck overextension can compress the brainstem or spinal cord (p1612).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1612",
+    "page": 1612
+  },
+  {
+    "id": "ch101-study-recall-7",
+    "chapter": "101",
+    "front": "Which mandatory infection screens must precede anticytokine (anti-TNF) and rituximab therapy in RA?",
+    "back": "Screen all patients for latent tuberculosis with a tuberculin skin test (Mantoux) or interferon-gamma release assay (IGRA) plus a chest radiograph before starting anticytokine therapy (treat latent TB for at least 1 month before starting anti-TNF; Harrison 22e, p. 2851), and screen for viral hepatitis (especially hepatitis B) before starting anti-TNF therapy or rituximab (p1614, p1617).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1614",
+    "page": 1614
+  },
+  {
+    "id": "ch101-study-recall-8",
+    "chapter": "101",
+    "front": "At what glucocorticoid doses, and with what reported infection risks, did older adults (>75 years) with RA show increased serious-infection rates?",
+    "back": "For adults older than 75 years with RA on stable DMARDs, p1618 prints 20%, 32%, and 47% increased risk of serious infection at ≤5 mg/day, >5 to 10 mg/day, and >10 mg/day, respectively, compared with 13% without glucocorticoids. Current practice (not the book): in the source cohort (George et al., Ann Intern Med 2020, Table 3, adults ≥75 years with RA on stable DMARDs), 12.8, 20.0, 32.0, and 46.8 are crude hospitalized-infection rates per 100 person-years (not percentage increased risk), with adjusted hazard ratios of 1.31, 1.74, and 2.23 versus no glucocorticoid.",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1618",
+    "page": 1618
+  },
+  {
+    "id": "ch101-study-recall-9",
+    "chapter": "101",
+    "front": "How is late-onset lupus (LOL) defined, and what fraction of all SLE cases does it represent?",
+    "back": "Symptom onset after age 55; it represents approximately 10% of all SLE cases (p1619).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1619",
+    "page": 1619
+  },
+  {
+    "id": "ch101-study-recall-11",
+    "chapter": "101",
+    "front": "When was belimumab first approved, and when was its indication expanded to lupus nephritis?",
+    "back": "Hazzard dates initial approval to 2011 and the expanded active lupus nephritis indication to 2021 (p1621–1622). Current practice (not the book): supplemental approval for active lupus nephritis was issued in December 2020 (Harrison 22e, p. 2835).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1621",
+    "page": 1621
+  },
+  {
+    "id": "ch101-study-recall-12",
+    "chapter": "101",
+    "front": "What are the diagnostic thresholds for a positive Schirmer test and a positive minor salivary gland biopsy in Sjögren syndrome?",
+    "back": "Hazzard lists a positive Schirmer test as less than 5 mm wet after 5 minutes and a positive minor salivary gland biopsy as more than 1 focus (≥50 lymphocytes) per 4 mm² (p1622). Current practice (not the book): the 2016 ACR/EULAR primary Sjögren criteria use inclusive cut-offs of Schirmer ≤5 mm/5 min and focus score ≥1 focus/4 mm² (Shiboski et al., Arthritis Rheumatol 2017; Harrison 22e, p. 2879).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1622",
+    "page": 1622
+  },
+  {
+    "id": "ch101-study-recall-13",
+    "chapter": "101",
+    "front": "Which biologic class is NOT recommended for sicca symptoms in primary Sjögren syndrome, and what are the mainstays of dry-eye care?",
+    "back": "Anti-TNF agents are NOT recommended to treat sicca symptoms in primary Sjögren syndrome (etanercept and infliximab trials were negative). Dry-eye mainstays are preservative-free artificial tears, topical low-dose cyclosporine, and punctal occlusion (silicone implants or cautery); stop drying anticholinergic drugs (not \"cholinergic,\" as misprinted) and use oral pilocarpine or cevimeline for dry mouth (p1623).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1623",
+    "page": 1623
+  },
+  {
+    "id": "ch101-study-recall-14",
+    "chapter": "101",
+    "front": "What dose thresholds define higher risk for hydralazine-induced lupus (HIL)?",
+    "back": "Risk is dose-dependent and highest in patients taking more than 200 mg/day or with a cumulative dose over 100 g (p1625).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1625",
+    "page": 1625
+  },
+  {
+    "id": "ch101-study-recall-15",
+    "chapter": "101",
+    "front": "What is the most common rheumatic syndrome associated with malignancy, and which cancer most often causes it?",
+    "back": "Hypertrophic osteoarthropathy—almost always caused by metastatic lung cancer in Western populations (p1625).",
+    "questionIds": [],
+    "recallKeys": [
+      "101s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1625",
+    "page": 1625
+  },
+  {
+    "id": "ch104-study-recall-1",
+    "chapter": "104",
+    "front": "What is the single most important risk factor for infection with age, when do vaccine responses and vaccine-preventable DALYs change, and what albumin level marks reduced outpatient vaccine response in Hazzard?",
+    "back": "Comorbid disease accumulation is the single most important risk factor (p1667). Adaptive immune senescence depletes naïve T cells as memory T cells accumulate, narrowing antigen diversity. Reduced vaccine responses begin as early as the third or fourth decade, while DALYs lost to vaccine-preventable illness inflect sharply at about age 70. Protein–energy malnutrition affects 30% to 60% of hospitalized adults older than 65 years, and Hazzard reports reduced outpatient vaccine responses even with mild malnutrition at a serum albumin of 3.0 to 3.5 g/dL (inflammation independently lowers albumin; p1668).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1667",
+    "page": 1667
+  },
+  {
+    "id": "ch104-study-recall-2",
+    "chapter": "104",
+    "front": "In what fraction of older adults with serious infection is fever absent, and when can lower temperatures indicate fever in a nursing-home resident?",
+    "back": "Fever (≥38 °C) is absent in up to one-third of older adults with serious infection because of lower baseline temperature (<37 °C) and a blunted pyrogenic response (p1669). Current practice (IDSA long-term-care guideline): a single oral temperature above 37.8 °C, repeated oral temperatures above 37.2 °C (or rectal above 37.5 °C), or a rise greater than 1.1 °C over usual baseline identifies fever earlier.",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1669",
+    "page": 1669
+  },
+  {
+    "id": "ch104-study-recall-3",
+    "chapter": "104",
+    "front": "What two culture practices should almost always be avoided in older adults, and why?",
+    "back": "Hazzard advises avoiding skin surface swabs (e.g., pressure ulcers) and routine urine cultures in patients with a long-term indwelling catheter almost universally because colonization makes these cultures invariably positive and misleading for antibiotic selection (Key Clinical Point 3, p1668; p1671). Current practice: when symptomatic catheter-associated UTI is clinically suspected, obtain a urine culture before antibiotics when feasible (from the freshly placed catheter if replaced); for bacteriuria with isolated delirium or falls without local urinary or systemic signs, IDSA 2019 recommends evaluating other causes and observing rather than prescribing antibiotics.",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1668",
+    "page": 1668
+  },
+  {
+    "id": "ch104-study-recall-4",
+    "chapter": "104",
+    "front": "Why does \"start low, go slow\" NOT apply to initial antibiotics in serious infection, what dosing frequency cuts adherence, and how does facility-level antibiotic use affect untreated LTC residents?",
+    "back": "Time to therapeutic blood levels is a major outcome determinant in serious infection (especially for concentration-dependent drugs such as fluoroquinolones), so give full initial (including loading) doses promptly and adjust subsequent maintenance doses for renal or hepatic function and drug interactions (Key Clinical Point 2, p1667; p1670). Studies suggest any regimen requiring more than twice-daily dosing reduces adherence, and residing in a high-antibiotic-use LTC facility raises a resident's 2-year risk of antibiotic-related adverse events (CDI, diarrhea, MDRO infection) even if that resident never received antibiotics (p1670).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1667",
+    "page": 1667
+  },
+  {
+    "id": "ch104-study-recall-6",
+    "chapter": "104",
+    "front": "Compare fever and leukocytosis rates in infective endocarditis for older versus younger adults, and state how much TEE improves diagnostic yield over TTE in older adults.",
+    "back": "In adults aged 65 years or older, infective endocarditis causes fever in 55% and leukocytosis in 25%, compared with 80% and 60% in younger adults. Transesophageal echocardiography (TEE) improves diagnostic yield by 45% over transthoracic echocardiography (TTE) in older adults (p1671).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1671",
+    "page": 1671
+  },
+  {
+    "id": "ch104-study-recall-7",
+    "chapter": "104",
+    "front": "What organisms predominate in early (<60 day) versus late (>60 day) prosthetic device infections?",
+    "back": "Early infections (fewer than 60 days after implantation) are caused mainly by skin flora (coagulase-negative staphylococci, Staphylococcus aureus, and diphtheroids). Late infections (more than 60 days) more often follow asymptomatic bacteremia seeding the implant from a wider array of organisms, including gastrointestinal and genitourinary sources, although staphylococci still predominate (p1671, p1674).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1671",
+    "page": 1671
+  },
+  {
+    "id": "ch104-study-recall-8",
+    "chapter": "104",
+    "front": "What defines a \"high risk\" prosthetic joint in Hazzard's historical discussion of dental prophylaxis, and how does current guidance differ?",
+    "back": "Hazzard describes a prosthetic joint placed within 2 years, immunosuppressed patients (diabetes mellitus, rheumatoid arthritis, or malnourishment), or a history of prior joint infection (pp1674–1675). Current practice (ADA 2015 and April 2026) advises against routine dental antibiotic prophylaxis for prosthetic joints or vascular grafts.",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1674",
+    "page": 1674
+  },
+  {
+    "id": "ch104-study-recall-5",
+    "chapter": "104",
+    "front": "What is the empiric regimen for acute bacterial meningitis in older adults, how do IV and oral vancomycin differ in severe post-hospitalization pneumonia, and what principle drives prosthetic joint infection management?",
+    "back": "Acute bacterial meningitis: ampicillin plus ceftriaxone plus vancomycin (with dexamethasone given with or before antibiotics; severe penicillin allergy: vancomycin plus aztreonam plus TMP-SMX; p1672). In severe HAP, IV vancomycin (paired with cefepime, piperacillin-tazobactam, or meropenem) provides systemic and pulmonary MRSA coverage without entering the colonic lumen, whereas oral vancomycin stays in the colonic lumen for C. difficile with zero lung activity (p1673, p1675). In stable prosthetic joint infection, withhold empiric antibiotics to obtain cultures first, and let baseline and anticipated function—never chronological age alone—drive the choice between curative surgery and long-term suppression (Key Clinical Point 4, p1668; p1674).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1672",
+    "page": 1672
+  },
+  {
+    "id": "ch104-study-recall-9",
+    "chapter": "104",
+    "front": "What are the asymptomatic C. difficile carriage rates in the community, outpatient-exposed community, and hospital or long-term care settings?",
+    "back": "Asymptomatic carriage rates are about 2% in community residents, 10% in community dwellers with outpatient health care exposure, and 20% to 50% in hospital or long-term care settings (p1675).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1675",
+    "page": 1675
+  },
+  {
+    "id": "ch104-study-recall-10",
+    "chapter": "104",
+    "front": "What proportion of asymptomatic C. difficile carriers develop symptomatic CDI after antibiotics, and what is the success rate of fecal microbiota transplantation for refractory relapse?",
+    "back": "About 15% of asymptomatic carriers develop symptomatic C. difficile infection after antibiotics, and fecal microbiota transplantation achieves an 80% to 90% success rate for refractory relapse (p1675).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1675",
+    "page": 1675
+  },
+  {
+    "id": "ch104-study-recall-12",
+    "chapter": "104",
+    "front": "What is the classic definition of fever of unknown origin (FUO), and how does Harrison 22e refine the temperature threshold?",
+    "back": "Hazzard gives the classic definition as temperature above 38.3 °C lasting at least 3 weeks and undiagnosed after 1 week of medical evaluation (p1675). Harrison 22e (p. 149) defines FUO as temperature 38.3 °C or higher on at least two occasions over at least 3 weeks in an immunocompetent patient, undiagnosed after thorough history, examination, and obligatory baseline tests.",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1675",
+    "page": 1675
+  },
+  {
+    "id": "ch104-study-recall-13",
+    "chapter": "104",
+    "front": "In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace systemic lupus erythematosus (SLE) as the leading autoimmune causes?",
+    "back": "Nearly one in four cases in adults older than 60 years; giant cell arteritis (GCA) (nearly one in six at ≥60 years, absent in series under age 50) and polyarteritis nodosa (PAN) replace SLE, which is essentially absent in published older FUO cohorts (Key Clinical Point 5, p1668; p1675).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1668",
+    "page": 1668
+  },
+  {
+    "id": "ch104-study-recall-14",
+    "chapter": "104",
+    "front": "What percentage of FUO cases in older patients falls into each of the five major etiologic categories in pooled older-adult data?",
+    "back": "Infections 35% (intraabdominal abscess 12%, infective endocarditis 10%, TB 6%, other 7%), inflammatory disorders 28% (temporal arteritis/polymyalgia rheumatica 19%, polyarteritis nodosa 6%, other 3%), malignancy 19% (hematologic 10%, solid 9%), other causes (pulmonary emboli or drug fever) 5%, and no diagnosis 13% (p1675).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1675",
+    "page": 1675
+  },
+  {
+    "id": "ch104-study-recall-15",
+    "chapter": "104",
+    "front": "Which three vaccine examples illustrate protective immune responses in older adults in this chapter, and which newer adult vaccines have been added to current schedules?",
+    "back": "Hazzard highlights high-dose influenza, adjuvanted recombinant zoster, and mRNA SARS-CoV-2 vaccines (Key Clinical Point 6, p1668; p1676). Current adult schedules add PCV20 or PCV21 (routine at age ≥50 years under ACIP 2024–2025; Israel Ministry of Health PCV20 from February 2025 for age ≥65 years) and a single-dose RSV vaccine for all adults ≥75 years and those aged 50 to 74 years at increased risk (CDC 2025–2026).",
+    "questionIds": [],
+    "recallKeys": [
+      "104s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1668",
+    "page": 1668
+  },
+  {
+    "id": "ch105-study-recall-1",
+    "chapter": "105",
+    "front": "Which host and medication factors increase microaspiration risk in older adults, and which drug class is protective?",
+    "back": "In a systematic review cited by Hazzard, microaspiration risk factors are male sex, dementia, chronic obstructive pulmonary disease (COPD), and medications including antipsychotics and proton pump inhibitors (PPIs); angiotensin-converting enzyme (ACE) inhibitor use was protective (likely by stimulating the cough reflex). Broader host risk factors also include indwelling devices, comorbidities, tobacco, malnutrition, splenectomy, swallowing disorders, sedatives, disability, and baseline functional status (p1680).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1680",
+    "page": 1680
+  },
+  {
+    "id": "ch105-study-recall-2",
+    "chapter": "105",
+    "front": "What four items make up the Shorr multidrug-resistant organism (MDRO) risk score, and what does a score of zero mean?",
+    "back": "The four items are recent hospitalization (4 points), admission from long-term care (3 points), hemodialysis (2 points), and critical illness (1 point); in emergency department pneumonia patients, a total score of 0 carries an 84% negative predictive value for multidrug-resistant organisms (p1682).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1682",
+    "page": 1682
+  },
+  {
+    "id": "ch105-study-recall-3",
+    "chapter": "105",
+    "front": "What rates of extended-spectrum β-lactamase (ESBL)–producing Klebsiella were found among pneumonia isolates in the United States versus Europe?",
+    "back": "In the cited surveillance study of patients hospitalized with pneumonia, 20% of isolated Klebsiella species in the United States and 35% in Europe were ESBL-producing (p1683).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1683",
+    "page": 1683
+  },
+  {
+    "id": "ch105-study-recall-5",
+    "chapter": "105",
+    "front": "When should Pseudomonas aeruginosa be suspected in an older adult with pneumonia, and what COPD airflow threshold does Hazzard print?",
+    "back": "Pseudomonas aeruginosa causes only 1% to 2% of pneumonia in older adults overall, but should be suspected with severe COPD (forced expiratory volume in 1 second [FEV₁] below 35% predicted in Table 105-2 on p1682 and the p1683 text, whereas Figure 105-1 on p1684 and Table 104-1 print below 30%), more than 4 antibiotic courses in the past year (4 or more in Figure 105-1 and Chapter 81, p1260), bronchiectasis with prior colonization, nasogastric enteral feeding, intensive care unit admission, or prior colonization (pp1682–1684).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1682",
+    "page": 1682
+  },
+  {
+    "id": "ch105-study-recall-4",
+    "chapter": "105",
+    "front": "In what fraction of cases can the initial chest radiograph be falsely negative, and what should be done if suspicion for pneumonia remains?",
+    "back": "Radiologic signs may not be obvious in up to 30% of cases (more frequently with dehydration or neutropenia); repeat the chest radiograph after 24 to 48 hours if clinical suspicion persists (p1684).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1684",
+    "page": 1684
+  },
+  {
+    "id": "ch105-study-recall-6",
+    "chapter": "105",
+    "front": "What are the sensitivity and specificity of the pneumococcal urinary antigen test, and what limits its use in relapse or treatment-response assessment?",
+    "back": "Estimated sensitivity is above 60% and specificity is above 90% in adult patients (unaffected by prior antibiotics or vaccination), but the test remains positive until 3 months after resolution of pneumonia, limiting its utility for recurrences or treatment-response monitoring (p1685).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1685",
+    "page": 1685
+  },
+  {
+    "id": "ch105-study-recall-8",
+    "chapter": "105",
+    "front": "What vital-sign and clinical criteria define readiness for hospital discharge, and by what day do most patients stabilize?",
+    "back": "Discharge readiness requires heart rate below 100 beats/min, respiratory rate below 24 breaths/min, axillary temperature below 37.2 °C, systolic blood pressure above 90 mm Hg, oxygen saturation above 90%, baseline awareness, and oral intake tolerance; most hospitalized pneumonia patients stabilize by hospital day 3 to 4 (up to 7 days in frail older adults) (p1687).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1687",
+    "page": 1687
+  },
+  {
+    "id": "ch105-study-recall-9",
+    "chapter": "105",
+    "front": "How is antibiotic treatment failure defined, and what mortality risk does it carry?",
+    "back": "Treatment failure is defined as no clinical stability after 3 to 4 days of antibiotics, or clinical deterioration, respiratory failure, or septic shock within the first 72 hours, and carries a fivefold increase in mortality. However, in older patients with severe pneumonia or serious comorbidity (such as severe COPD or untreated heart failure), stability may take longer without implying therapeutic failure (p1690).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1690",
+    "page": 1690
+  },
+  {
+    "id": "ch105-study-recall-10",
+    "chapter": "105",
+    "front": "What duration of antibiotic therapy is sufficient for most older adults with pneumonia, and when should it be extended?",
+    "back": "Meta-analyses suggest 5 to 7 days is sufficient even in older adults; extend therapy for Legionella, resistant gram-negative bacilli, or MRSA, or for fever lasting beyond 72 hours, persistence of more than 1 instability criterion, inadequate initial coverage, or complications (p1690) (current practice, ATS 2025 for immunocompetent adults once stable: fewer than 5 days [minimum 3 days] conditionally suggested for outpatients and nonsevere inpatients; 5 or more days strongly recommended for severe CAP).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1690",
+    "page": 1690
+  },
+  {
+    "id": "ch105-study-recall-11",
+    "chapter": "105",
+    "front": "What pneumococcal vaccine sequence does Hazzard give for adults aged 65 and older, what oral/medication measures reduce aspiration risk, and why are fluoroquinolones avoided if tuberculosis is suspected?",
+    "back": "Hazzard cites giving PCV13 first, then PPSV23 at least 8 weeks later for all adults aged 65 and older (p1690), whereas Chapter 11 prints 6 to 12 months (p165) (current practice: Israel MoH Guide 330 [May 2025] gives a single PCV20 dose to all adults ≥65 years, at least 1 year after prior PCV13 or PPV23; CDC 2026 gives PCV15, PCV20, or PCV21 to PCV-naive adults ≥50 years, with PPSV23 1 year after PCV15 only). For aspiration prevention, daily oral care (brushing/sponging mucosa, chlorhexidine for gingivitis, denture soaking) may reduce pneumonia (though not proven in nursing-home RCTs), avoid sedatives and especially antipsychotics, justify PPIs, and consider ACE inhibitors for hypertension or heart failure (pp1690–1691). Avoid fluoroquinolones when pulmonary tuberculosis is suspected because their tuberculostatic activity can delay TB diagnosis (p1689).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1690",
+    "page": 1690
+  },
+  {
+    "id": "ch105-study-recall-12",
+    "chapter": "105",
+    "front": "Roughly what fraction of the world's population is estimated to be infected with Mycobacterium tuberculosis, and what is the bimodal age pattern of tuberculosis incidence?",
+    "back": "About 25% of the world's population (more than 1.7 billion people) is estimated to be infected; incidence shows two peaks, at ages 15 to 35 years and again after age 65 years (p1691).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1691",
+    "page": 1691
+  },
+  {
+    "id": "ch105-study-recall-13",
+    "chapter": "105",
+    "front": "What is the two-step tuberculin skin test (TST) protocol in older adults, and why is it used?",
+    "back": "Because older adults have increased cutaneous anergy, if the initial TST is negative (induration less than 10 mm), perform a second test at 2 weeks; a positive result requires induration of 10 mm or more with an increase of 6 mm or more over the first test (p1693).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1693",
+    "page": 1693
+  },
+  {
+    "id": "ch105-study-recall-14",
+    "chapter": "105",
+    "front": "What isoniazid hepatotoxicity rate is seen in patients older than 65 years compared with those younger than 65 years?",
+    "back": "Isoniazid causes hepatotoxicity in up to 4% to 5% of patients older than 65 years, compared with less than 1% of patients younger than 65 years (p1694).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1694",
+    "page": 1694
+  },
+  {
+    "id": "ch105-study-recall-15",
+    "chapter": "105",
+    "front": "At what serum bilirubin or transaminase thresholds should hepatotoxic tuberculosis drugs be stopped?",
+    "back": "Discontinue all hepatotoxic tuberculosis drugs if serum bilirubin reaches 3 mg/dL or higher, or if serum transaminases exceed 5 times the upper limit of normal (or 3 times the upper limit of normal with hepatitis symptoms) (p1696; Harrison 22e, p1397: at least fivefold, or at least threefold with symptoms).",
+    "questionIds": [],
+    "recallKeys": [
+      "105s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1696",
+    "page": 1696
+  },
+  {
+    "id": "ch67-study-recall-1",
+    "chapter": "67",
+    "front": "What four goals are commonly balanced in geriatric palliative care, and can palliative care be provided alongside curative treatment?",
+    "back": "Geriatric palliative care balances life prolongation, functional status preservation and restoration, risk and harm mitigation, and symptom relief. Yes — palliative care is appropriate for any diagnosis and any stage of serious illness and can be provided together with curative treatment (p1045).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1045",
+    "page": 1045
+  },
+  {
+    "id": "ch67-study-recall-2",
+    "chapter": "67",
+    "front": "What distinguishes primary from specialist palliative care?",
+    "back": "All clinicians can provide primary palliative care (core symptom management, coordination of care, goals-of-care and advance care planning discussions, caregiver support, and referral when needed); specialty palliative care adds an interprofessional team (physicians, nurses, social workers, chaplains, and others) with palliative medicine expertise working alongside the patient's other clinicians (p1045).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1045",
+    "page": 1045
+  },
+  {
+    "id": "ch67-study-recall-3",
+    "chapter": "67",
+    "front": "What outcomes were associated with early concurrent palliative care in metastatic non-small-cell lung cancer (Temel trial), and what did ENABLE III find for 1-year survival?",
+    "back": "In the Temel randomized trial of ambulatory patients with newly diagnosed metastatic non-small-cell lung cancer, early concurrent palliative care was associated with higher quality of life, less depression (16% vs 38%), and longer median survival of 11.6 versus 8.9 months (Hazzard prints rounded 12 months). In ENABLE III across multiple advanced cancer types, starting concurrent palliative care at diagnosis rather than delaying by 3 months improved 1-year survival from 48% to 63% (p1047).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1047",
+    "page": 1047
+  },
+  {
+    "id": "ch67-study-recall-4",
+    "chapter": "67",
+    "front": "After what enrollment duration do the highest-quality hospice outcomes tend to occur, and what two benefits are reported in nursing-home residents with dementia?",
+    "back": "The highest-quality hospice outcomes tend to occur with enrollment longer than 30 days, and a major benefit is letting patients die in their own place of residence when wished. Nursing-home residents with dementia and cancer who received hospice in the last 30 days were less likely to die in a hospital, and hospice enrollment increases the likelihood that a patient with dementia who has pain receives an opioid (p1047).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1047",
+    "page": 1047
+  },
+  {
+    "id": "ch67-study-recall-5",
+    "chapter": "67",
+    "front": "What did the noncancer palliative-care meta-analysis associate with palliative care?",
+    "back": "Across 28 trials of adults with chronic noncancer illness (13,664 patients, mean age 74; heart failure, multimorbidity, dementia, and COPD), palliative care was associated with less emergency department use, less hospitalization, and lower symptom burden; trials to date had been least promising in dementia (p1047).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1047",
+    "page": 1047
+  },
+  {
+    "id": "ch67-study-recall-6",
+    "chapter": "67",
+    "front": "What should precede medication for dementia-related behavioral symptoms?",
+    "back": "Follow four steps before drugs: (1) identify the specific problem behavior and its severity, (2) identify potential triggers, (3) remove underlying physiologic and environmental triggers whenever possible, and (4) attempt nonpharmacologic interventions. Targeted pharmacotherapy is a final resort when safety is at risk, and the American Geriatrics Society recommends against antipsychotics as first-line treatment (pp1047–1048).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1047",
+    "page": 1047
+  },
+  {
+    "id": "ch67-study-recall-7",
+    "chapter": "67",
+    "front": "What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?",
+    "back": "An empiric stepwise pain protocol in nursing-home residents with moderate-to-severe dementia and behavioral disturbances decreased behavioral symptoms (reducing agitation by 17% in Husebo, 2011); most patients were treated at step 1 with acetaminophen, opioids may be tried for nonresponders, and the Pain Assessment in Advanced Dementia (PAINAD) scale may help assess pain (p1048).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1048",
+    "page": 1048
+  },
+  {
+    "id": "ch67-study-recall-8",
+    "chapter": "67",
+    "front": "What five behaviors does PAINAD score, and how do percutaneous feeding tubes affect outcomes in advanced dementia (plus how does Israeli law compare)?",
+    "back": "PAINAD (0–10) scores breathing, negative vocalization, facial expression, body language, and consolability. In advanced dementia, guidelines favor oral assisted feeding because feeding tubes have not improved survival, quality of life, aspiration prevention, nutritional markers, or pressure-ulcer healing, and are associated with new pressure ulcers and restraints (p1048). Under Israeli law (Dying Patient Act §§16(b), 17 and the 2016 National Committee), adapted oral feeding is preferred first, nutrition and fluids remain mandatory for statutory dying patients unless medically contraindicated (fluids only in the final stage unless causing suffering or harm), and PEG must never be inserted during an acute illness or in the statutory final stage.",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1048",
+    "page": 1048
+  },
+  {
+    "id": "ch67-study-recall-10",
+    "chapter": "67",
+    "front": "How are the three stages of frailty distinguished and managed?",
+    "back": "Latent/pre-frail (1–2 criteria, not apparent without stressors): most responsive to prevention (resistance + aerobic/balance exercise, nutrition/vitamin D, treat depression, reduce polypharmacy). Early/frail (3 criteria: weakness, slowed walking, low activity): most responsive to intervention (resistance exercise, Tai chi/stretching/aerobic, nutritional supplementation—effective only with resistance exercise—and preoperative prehabilitation). End-stage/severe frailty (4–5 criteria with low cholesterol and albumin): irreversible pre-death phase in severely frail older adults with high 6- to 12-month mortality → consider palliative approaches (optimize goal-directed abilities, home modification, caregiver support) (p1049).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1049",
+    "page": 1049
+  },
+  {
+    "id": "ch67-study-recall-11",
+    "chapter": "67",
+    "front": "What domains structure care for multimorbidity?",
+    "back": "The American Geriatrics Society stepwise approach uses five domains: (1) patient preferences, (2) interpreting the evidence (recognizing limits in older adults), (3) prognosis framing management decisions, (4) treatment complexity and clinical feasibility, and (5) optimizing therapies and care plans (p1045, p1049).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1045",
+    "page": 1045
+  },
+  {
+    "id": "ch67-study-recall-12",
+    "chapter": "67",
+    "front": "What drives disparities in palliative care, and why should trained medical interpreters be used?",
+    "back": "Patients' attitudes and preferences are not the major source of disparities; clinical-encounter factors (bias/prejudice, stereotypes, uncertainty about preferences) and health-system factors (cultural and linguistic barriers, fragmentation, misaligned incentives) drive unequal care. Using family members as interpreters risks withheld information or incomplete translation, so a trained medical interpreter (bedside or telephone) is recommended (p1050).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1050",
+    "page": 1050
+  },
+  {
+    "id": "ch67-study-recall-13",
+    "chapter": "67",
+    "front": "By how much do clinicians tend to overestimate survival, and how does time to benefit guide preventive care?",
+    "back": "Clinicians tend to overestimate patient survival by a factor of 3 to 5 (prognostic indices such as ePrognosis.org may improve accuracy; p1051). Interventions whose time horizon to benefit takes years (such as cancer screening or tight glycemic control) expose frail older adults with shorter life expectancy to immediate harms without the possibility of benefit (p1050).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1051",
+    "page": 1051
+  },
+  {
+    "id": "ch67-study-recall-15",
+    "chapter": "67",
+    "front": "What are the reported in-hospital CPR outcomes in adults older than 65 years, and what do ICARE and FICA stand for?",
+    "back": "Among adults older than 65 years undergoing in-hospital cardiopulmonary resuscitation, 17% survive to hospital discharge and 7% are discharged home (worse with metastatic cancer, sepsis, or multiple organ failure). ICARE structures code-status discussions (Introduction, Care goals, Alignment, Recommendation, Exploration), and FICA screens spiritual history (Faith, Importance, Community, Address in care) (p1053).",
+    "questionIds": [],
+    "recallKeys": [
+      "67s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1053",
+    "page": 1053
   },
   {
     "id": "ch63-study-recall-4",
