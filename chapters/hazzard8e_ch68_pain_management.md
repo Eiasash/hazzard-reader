@@ -76,7 +76,7 @@ Chronic pain requires a multidimensional approach to treatment that incorporates
 
 ![Figure 68-1](hazzard8e_ch68_figure68-1.webp)
 
-> *FIGURE 68-1. Biopsychosocial model of pain for older adults. (Reproduced with permission from Miaskowski C, Blyth F, Nicosia F, et al. A biopsychosocial model of chronic pain for older adults. _Pain Med_ . 2020;21[9]:1793–1805.)*
+> *FIGURE 68-1. Biopsychosocial model of pain for older adults. (Reproduced with permission from Miaskowski C, Blyth F, Nicosia F, et al. A biopsychosocial model of chronic pain for older adults. _Pain Med_. 2020;21[9]:1793–1805.)*
 
 <a id="p1058"></a>**[p. 1058]**
 
@@ -222,7 +222,7 @@ incorrect dosing or precipitate falls. Thus, dosing should always be initiated a
 
 Clonazepam is a benzodiazepine that may be indicated for chronic neuropathic pain conditions, such as tinnitus or burning mouth syndrome, as well as movement disorders. However, benzodiazepines must be prescribed with caution in older adults because of the potential risk for sedation, confusion, and falls. For similar reasons, benzodiazepines and opioid medications should not be taken concomitantly. In addition, due to the risk for abuse and addiction, benzodiazepines such as clonazepam are included along with opioids in state-wide prescription drug monitoring programs and measured as lorazepam milligram equivalents (LMEs). Older adults taking daily benzodiazepines for more than 30 days may develop physiologic dependence and should be gradually tapered to avoid risk of withdrawal symptoms.
 
-While sodium channel blockers like carbamazepine and oxcarbazepine represent highly efficacious frontline treatments for neuropathic pain such as trigeminal neuralgia, these medications require caution and close monitoring when prescribing. Due to the side effects of sedation, clinicians should consider advising the patient to have a family member or caregiver monitor the patient when first initiating carbamazepine or oxcarbazepine. Due to these drugs’ effect on sodium levels and on the bone marrow, regular monitoring of sodium levels along with serum drug levels, a complete blood count with differential, and liver and renal function tests are recommended when initiating either of these medications. In addition, patients with either a HLA-B<sup>*</sup>1502 and HLA-A<sup>*</sup>3101 allele (most common in South Asian ancestry) are at risk for severe skin reactions, such as Stevens–Johnson syndrome, and thus, genotype screening may be indicated. Carbamazepine is also a potent cytochrome P 450 inducer that can interfere with the metabolism of other drugs, particularly those with narrow therapeutic indices like warfarin or lithium.
+While sodium channel blockers like carbamazepine and oxcarbazepine represent highly efficacious frontline treatments for neuropathic pain such as trigeminal neuralgia, these medications require caution and close monitoring when prescribing. Due to the side effects of sedation, clinicians should consider advising the patient to have a family member or caregiver monitor the patient when first initiating carbamazepine or oxcarbazepine. Due to these drugs’ effect on sodium levels and on the bone marrow, regular monitoring of sodium levels along with serum drug levels, a complete blood count with differential, and liver and renal function tests are recommended when initiating either of these medications. In addition, patients with either a HLA-B<sup>\*</sup>1502 and HLA-A<sup>\*</sup>3101 allele (most common in South Asian ancestry) are at risk for severe skin reactions, such as Stevens–Johnson syndrome, and thus, genotype screening may be indicated. Carbamazepine is also a potent cytochrome P 450 inducer that can interfere with the metabolism of other drugs, particularly those with narrow therapeutic indices like warfarin or lithium.
 
 > *[sic — Lithium is cleared by the kidney. Carbamazepine and lithium can cause additive neurotoxicity; CYP induction does not increase lithium metabolism. HLA-B&#42;15:02 and HLA-A&#42;31:01 are distinct risk alleles with different ancestry distributions.]* [Lithium US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01c4facd-ed79-4078-ba33-2044de372d0f).
 
@@ -286,36 +286,36 @@ There are various complementary and alternative therapies that can potentially r
 
 ## Further Reading
 
-- Booker SQ, Herr KA. Assessment and measurement of pain in adults in later life. _Clin Geriatr Med_ . 2016; 32(4):677–692.
+- Booker SQ, Herr KA. Assessment and measurement of pain in adults in later life. _Clin Geriatr Med_. 2016; 32(4):677–692.
 
-- Brooks AK, Udoji MA. Interventional techniques for management of pain in older adults. _Clin Geriatr Med_ . 2016;32(4):773–785.
+- Brooks AK, Udoji MA. Interventional techniques for management of pain in older adults. _Clin Geriatr Med_. 2016;32(4):773–785.
 
-- By the 2019 American Geriatrics Society Beers Criteria<sup>®</sup> Update Expert Panel. American Geriatrics Society 2019 Updated AGS Beers Criteria<sup>®</sup> for potentially inappropriate medication use in older adults. _J Am Geriatr Soc_ . 2019;67(4):674–694.
+- By the 2019 American Geriatrics Society Beers Criteria<sup>®</sup> Update Expert Panel. American Geriatrics Society 2019 Updated AGS Beers Criteria<sup>®</sup> for potentially inappropriate medication use in older adults. _J Am Geriatr Soc_. 2019;67(4):674–694.
 
-- Centers for Disease Control and Prevention. (2016, January 1). Increases in drug and opioid overdose deaths— United States, 2000–2014. _Morbidity and Mortality Weekly Report_ . [https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6450a3.htm?s_cid=mm6450a3_w](<https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6450a3.htm>). Accessed May 29, 2021.
+- Centers for Disease Control and Prevention. (2016, January 1). Increases in drug and opioid overdose deaths— United States, 2000–2014. _Morbidity and Mortality Weekly Report_. [https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6450a3.htm?s_cid=mm6450a3_w](<https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6450a3.htm>). Accessed May 29, 2021.
 
-- Chau DL, Walker V, Pai L, Cho LM. Opiates and elderly: use and side effects. _Clin Interv Aging_ . 2008;3(2):273–278.
+- Chau DL, Walker V, Pai L, Cho LM. Opiates and elderly: use and side effects. _Clin Interv Aging_. 2008;3(2):273–278.
 
-- Chiu IM, von Hehn CA, Woolf CJ. Neurogenic inflammation and the peripheral nervous system in host defense and immunopathology. _Nat Neurosci_ . 2012;15(8):1063–1067.
+- Chiu IM, von Hehn CA, Woolf CJ. Neurogenic inflammation and the peripheral nervous system in host defense and immunopathology. _Nat Neurosci_. 2012;15(8):1063–1067.
 
 - Dahlhamer J, Lucas J, Zelaya, C, et al. Prevalence of Chronic Pain and High-Impact Chronic Pain Among Adults — United States, 2016. _MMWR Morb Mortal Wkly Rep_ 2018;67:1001–1006.
 
-- Department of Health and Human Services. (2016). Opioids in Medicare Part D: Concerns about extreme use and questionable prescribing. _Office of the Inspector General_ . [https://oig.hhs.gov/oei/reports/oei-02-17-00250.asp](<https://oig.hhs.gov/reports/all/2017/opioids-in-medicare-part-d-concerns-about-extreme-use-and-questionable-prescribing/>). Accessed May 29, 2021.
+- Department of Health and Human Services. (2016). Opioids in Medicare Part D: Concerns about extreme use and questionable prescribing. _Office of the Inspector General_. [https://oig.hhs.gov/oei/reports/oei-02-17-00250.asp](<https://oig.hhs.gov/reports/all/2017/opioids-in-medicare-part-d-concerns-about-extreme-use-and-questionable-prescribing/>). Accessed May 29, 2021.
 
-- Dowell D, Haegerich TM, Chou R. CDC guideline for prescribing opioids for chronic pain—United States, 2016. _MMWR Recomm Rep_ . 2016;65(No. RR-1):1–49.
+- Dowell D, Haegerich TM, Chou R. CDC guideline for prescribing opioids for chronic pain—United States, 2016. _MMWR Recomm Rep_. 2016;65(No. RR-1):1–49.
 
-- Lautenbacher S, Peters JH, Heesen M, Scheel J, Kunz M. Age changes in pain perception: a systematic-review and meta-analysis of age effects on pain and tolerance thresholds. _Neurosci Biobehav Rev_ . 2017;75: 104–113.
+- Lautenbacher S, Peters JH, Heesen M, Scheel J, Kunz M. Age changes in pain perception: a systematic-review and meta-analysis of age effects on pain and tolerance thresholds. _Neurosci Biobehav Rev_. 2017;75: 104–113.
 
-- Lee M, Silverman SM, Hansen H, Patel VB, Manchikanti L. A comprehensive review of opioid-induced hyperalgesia. _Pain Physician_ . 2011;14(2):145–161.
+- Lee M, Silverman SM, Hansen H, Patel VB, Manchikanti L. A comprehensive review of opioid-induced hyperalgesia. _Pain Physician_. 2011;14(2):145–161.
 
-- Mitra S, Carlyle D, Kodumudi G, Kodumudi V, Vadivelu N. New advances in acute postoperative pain management. _Curr Pain Headache Rep_ . 2018;22(5):35.
+- Mitra S, Carlyle D, Kodumudi G, Kodumudi V, Vadivelu N. New advances in acute postoperative pain management. _Curr Pain Headache Rep_. 2018;22(5):35.
 
-- Pergolizzi J, Böger RH, Budd K, et al. Opioids and the management of chronic severe pain in the elderly: consensus statement of an International Expert Panel with focus on the six clinically most often used World Health Organization Step III opioids (buprenorphine, fentanyl, hydromorphone, methadone, morphine, oxycodone). _Pain Pract_ . 2008;8(4):287–313.
+- Pergolizzi J, Böger RH, Budd K, et al. Opioids and the management of chronic severe pain in the elderly: consensus statement of an International Expert Panel with focus on the six clinically most often used World Health Organization Step III opioids (buprenorphine, fentanyl, hydromorphone, methadone, morphine, oxycodone). _Pain Pract_. 2008;8(4):287–313.
 
 <a id="p1069"></a>**[p. 1069]**
 
-- Treede RD, Rief W, Barke A, et al. Chronic pain as a symptom or a disease: the IASP Classification of Chronic Pain for the International Classification of Diseases (ICD-11). _Pain_ . 2019;160(1):19–27.
+- Treede RD, Rief W, Barke A, et al. Chronic pain as a symptom or a disease: the IASP Classification of Chronic Pain for the International Classification of Diseases (ICD-11). _Pain_. 2019;160(1):19–27.
 
-- Williams ACC, Fisher E, Hearn L, Eccleston C. Psychological therapies for the management of chronic pain (excluding headache) in adults. _Cochrane Database Syst Rev_ . 2020;8(8):CD007407.
+- Williams ACC, Fisher E, Hearn L, Eccleston C. Psychological therapies for the management of chronic pain (excluding headache) in adults. _Cochrane Database Syst Rev_. 2020;8(8):CD007407.
 
 <a id="p1070"></a>**[p. 1070]**

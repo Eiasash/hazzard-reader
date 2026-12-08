@@ -114,7 +114,7 @@ In the following section, cognitive symptoms associated with common diseases aff
 
 ![Figure 57-1](hazzard8e_ch57_figure57-1.webp)
 
-> *FIGURE 57-1. Prevalence of common medical conditions associated with cognitive impairment among US adults aged 65 and older. Data for most diseases obtained from cdc.gov. (Data from Diab N, Daya NR, Juraschek SP, et al. Prevalence and risk factors of thyroid dysfunction in older adults in the community. _Sci Rep_ . 2019;9[1]:13156.)*
+> *FIGURE 57-1. Prevalence of common medical conditions associated with cognitive impairment among US adults aged 65 and older. Data for most diseases obtained from cdc.gov. (Data from Diab N, Daya NR, Juraschek SP, et al. Prevalence and risk factors of thyroid dysfunction in older adults in the community. _Sci Rep_. 2019;9[1]:13156.)*
 
 > Figure values (for text search/screen readers): Hypertension 70%, chronic kidney disease 38%, diabetes 27%, thyroid disease 25%, coronary artery disease 17%, sleep apnea 14%, depression 10-15%, COPD 10%.
 
@@ -320,7 +320,7 @@ Most patients with PD exhibit at least some decline in attention, working memory
 
 ![Figure 57-3](hazzard8e_ch57_figure57-3.webp)
 
-> *FIGURE 57-3. Change in cognitive diagnostic status over time in a multi-site Parkinson disease (PD) cohort. The number inside each node represents the number of people with the corresponding cognitive status indicated by its color. The nodes with dashed lines represent people with only data from the first visit. The links represent the group participants who continued to the next visit. PDD, PD with dementia; PD-MCI, PD with mild cognitive impairment; PD-NCI, PD with no cognitive impairment. (Reproduced with permission from Phongpreecha T, Cholerton B, Mata IF, et al. Multivariate prediction of dementia in Parkinson’s disease. _NPJ Parkinsons Dis_ . 2020;6:20.)*
+> *FIGURE 57-3. Change in cognitive diagnostic status over time in a multi-site Parkinson disease (PD) cohort. The number inside each node represents the number of people with the corresponding cognitive status indicated by its color. The nodes with dashed lines represent people with only data from the first visit. The links represent the group participants who continued to the next visit. PDD, PD with dementia; PD-MCI, PD with mild cognitive impairment; PD-NCI, PD with no cognitive impairment. (Reproduced with permission from Phongpreecha T, Cholerton B, Mata IF, et al. Multivariate prediction of dementia in Parkinson’s disease. _NPJ Parkinsons Dis_. 2020;6:20.)*
 
 such as AD, this characterization has been criticized more recently and may serve simply as a gross depiction of the cognitive profile. Indeed, recent research suggests that while initial mild cognitive deficits in PD likely result from depleted dopamine in the midbrain and resulting defects in the frontostriatal loop, cortical pathology is required for progression to dementia.
 
@@ -436,13 +436,13 @@ We have greatly furthered our understanding that age-related medical conditions 
 
 ## Further Reading
 
-- Albert MS, DeKosky ST, Dickson D, et al. The diagnosis of mild cognitive impairment due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_ . 2011;7(3):270–279.
+- Albert MS, DeKosky ST, Dickson D, et al. The diagnosis of mild cognitive impairment due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_. 2011;7(3):270–279.
 
-- Bennett S, Thomas AJ. Depression and dementia: cause, consequence or coincidence? _Maturitas_ . 2014;79(2):184–189.
+- Bennett S, Thomas AJ. Depression and dementia: cause, consequence or coincidence? _Maturitas_. 2014;79(2):184–189.
 
 - Berger I, Wu S, Masson P, et al. Cognition in chronic kidney disease: a systematic review and meta-analysis. _BMC Med._ 2016;14(1):206.
 
-- Biessels GJ, Despa F. Cognitive decline and dementia in diabetes mellitus: mechanisms and clinical implications. _Nat Rev Endocrinol_ . 2018;14(10):591–604.
+- Biessels GJ, Despa F. Cognitive decline and dementia in diabetes mellitus: mechanisms and clinical implications. _Nat Rev Endocrinol_. 2018;14(10):591–604.
 
 - Burkauskas J, Lang P, Bunevičius A, et al. Cognitive function in patients with coronary artery disease: a literature review. _J Int Med Res._ 2018;46(10):4019–4031.
 
@@ -456,17 +456,17 @@ We have greatly furthered our understanding that age-related medical conditions 
 
 - Iwasaki Y. Creutzfeldt-Jakob disease. _Neuropathology._ 2017;37(2):174–188.
 
-- Krause D, Roupas P. Effect of vitamin intake on cognitive decline in older adults: evaluation of the evidence. _J Nutr Health Aging_ . 2015;19(7):745–753.
+- Krause D, Roupas P. Effect of vitamin intake on cognitive decline in older adults: evaluation of the evidence. _J Nutr Health Aging_. 2015;19(7):745–753.
 
-- Laursen P. The impact of aging on cognitive function: an 11-year follow-up study of four age cohorts. _Acta Neurol Scand Suppl_ . 1997;172:7–86.
+- Laursen P. The impact of aging on cognitive function: an 11-year follow-up study of four age cohorts. _Acta Neurol Scand Suppl_. 1997;172:7–86.
 
-- Litvan I, Goldman JG, Tröster AI, et al. Diagnostic criteria for mild cognitive impairment in Parkinson’s disease: Movement Disorder Society Task Force guidelines. _Mov Disord_ . 2012;27(3):349–356.
+- Litvan I, Goldman JG, Tröster AI, et al. Diagnostic criteria for mild cognitive impairment in Parkinson’s disease: Movement Disorder Society Task Force guidelines. _Mov Disord_. 2012;27(3):349–356.
 
 - Loggia G, Attoh-Mensah E, Pothier K, et al. Psychotropic polypharmacy in adults 55 years or older: a risk for impaired global cognition, executive function, and mobility. _Front Pharmacol._ 2020;10:1659.
 
-- McKeith IG, Boeve BF, Dickson DW. Diagnosis and management of dementia with Lewy bodies: fourth consensus report of the DLB consortium. _Neurology_ . 2017;89(1):88–100.
+- McKeith IG, Boeve BF, Dickson DW. Diagnosis and management of dementia with Lewy bodies: fourth consensus report of the DLB consortium. _Neurology_. 2017;89(1):88–100.
 
-- McKhann GM, Knopman DS, Chertkow H, et al. The diagnosis of dementia due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_ . 2011;7(3):263–269.
+- McKhann GM, Knopman DS, Chertkow H, et al. The diagnosis of dementia due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease. _Alzheimers Dement_. 2011;7(3):263–269.
 
 <a id="p878"></a>**[p. 878]**
 
@@ -474,7 +474,7 @@ We have greatly furthered our understanding that age-related medical conditions 
 
 - Oliveira LM, Nitrini R, Román GC. Normal-pressure hydrocephalus: a critical review. _Dement Neuropsychol._ 2019:13(2):133–143.
 
-- Skrobot OA, Black SE, Chen C, et al. Progress toward standardized diagnosis of vascular cognitive impairment: Guidelines from the Vascular Impairment of Cognition Classification Consensus Study. _Alzheimers Dement_ . 2018;14(3):280–292.
+- Skrobot OA, Black SE, Chen C, et al. Progress toward standardized diagnosis of vascular cognitive impairment: Guidelines from the Vascular Impairment of Cognition Classification Consensus Study. _Alzheimers Dement_. 2018;14(3):280–292.
 
 - Smail RC, Brew BJ. HIV-associated neurocognitive disorder. _Handb Clin Neurol._ 2018;152:75–97.
 

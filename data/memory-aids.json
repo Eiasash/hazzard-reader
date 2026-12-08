@@ -2972,7 +2972,7 @@
           {
             "title": "Hearing (chapter 8, p119)",
             "items": [
-              "Office screens for hearing loss: a single question ('Do you have difficulty hearing?'), where a yes is a positive test and the patient should be referred to an audiologist; the whispered voice test (three to six random words whispered at a set distance of 6, 8, 12 or 24 inches [15, 20, 30 or 61 cm] from the ear, failed if the patient cannot repeat half of them); questionnaires such as the Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S), less accurate than audiometry for mild loss; and the handheld audioscope set at 40 dB, the most accurate of these screens (p119; Harrison 22e, p3879).",
+              "Office screens for hearing loss: a single question ('Do you have difficulty hearing?'), where a yes is a positive test and the patient should be referred to an audiologist; the whispered voice test (three to six random words whispered at a set distance of 15, 20, 30 or 61 cm [6, 8, 12 or 24 inches] from the ear, failed if the patient cannot repeat half of them); questionnaires such as the Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S), less accurate than audiometry for mild loss; and the handheld audioscope set at 40 dB, the most accurate of these screens (p119; Harrison 22e, p3879).",
               "A positive office screen or reported difficulty leads to formal audiometry by an audiologist; audiometry is the diagnostic step, not the screen. The USPSTF found insufficient evidence to recommend routine hearing screening of older adults (p119)."
             ]
           },
@@ -4262,7 +4262,7 @@
       },
       {
         "title": "Post-Acute Care, Hospital Transfers, and INTERACT Care Paths",
-        "mnemonic": "ABOUT 1 IN 5 READMITTED IN 30 DAYS — INTERACT LRI Red Flags: T >100.5 °F (about 38.1 °C), HR > 100/< 50, RR > 28/< 10, SBP < 90/> 200, SpO2 < 90%, Glu < 70/> 300, unable to eat or drink",
+        "mnemonic": "ABOUT 1 IN 5 READMITTED IN 30 DAYS — INTERACT LRI Red Flags: T above about 38.1 °C (100.5 °F), HR > 100/< 50, RR > 28/< 10, SBP < 90/> 200, SpO2 < 90%, Glu < 70/> 300, unable to eat or drink",
         "page": "230, 232–233",
         "groups": [
           {
@@ -4283,7 +4283,7 @@
             "title": "INTERACT Lower Respiratory Infection Care Path (p233)",
             "items": [
               "Triggers: new or worsened cough, increased sputum production, new or worsening dyspnea, pleuritic chest pain with inspiration or coughing, or new lung exam findings (rales or wheezes). When triggered, take full vital signs: temperature, blood pressure (BP), pulse (and apical heart rate if pulse is irregular), respirations, oxygen saturation (SpO2), and finger-stick glucose in diabetics.",
-              "Immediate notification criteria for the physician, nurse practitioner (NP), or physician assistant (PA) — Vital Sign Criteria (any one met): temperature above 100.5 °F, apical heart rate above 100 or below 50, respiratory rate above 28/min or below 10/min, systolic blood pressure (BP) below 90 or above 200, oxygen saturation (SpO2) below 90%, finger-stick glucose below 70 or above 300, or resident unable to eat or drink. Immediate Symptom and Sign Criteria: cough evaluation, abnormal lung sounds, edema, or change in mental status.",
+              "Immediate notification criteria for the physician, nurse practitioner (NP), or physician assistant (PA) — Vital Sign Criteria (any one met): temperature above about 38.1 °C (100.5 °F), apical heart rate above 100 or below 50, respiratory rate above 28/min or below 10/min, systolic blood pressure (BP) below 90 or above 200, oxygen saturation (SpO2) below 90%, finger-stick glucose below 70 or above 300, or resident unable to eat or drink. Immediate Symptom and Sign Criteria: cough evaluation, abnormal lung sounds, edema, or change in mental status.",
               "If diagnostic tests are ordered (portable chest radiograph, complete blood count (CBC), or basic metabolic panel (BMP)): notify the physician, nurse practitioner (NP), or physician assistant (PA) for critical CBC or BMP values, white blood cell count (WBC) above 14,000 or neutrophils above 90%, or infiltrate or pneumonia on chest radiograph.",
               "Facility management plan: monitor vital signs every 4 to 8 hours; give oral, intravenous, or subcutaneous fluids if needed for hydration; provide oxygen supplementation and nebulizers or cough suppressants as indicated; consider antibiotics (check allergies); update advance care plan and directives if appropriate; and escalate if vital-sign criteria are met or the resident worsens."
             ]
@@ -5659,7 +5659,7 @@
             ]
           },
           {
-            "title": "Systolic blood pressure <140 mmHg caution groups (p307)",
+            "title": "Systolic blood pressure <140 mm Hg caution groups (p307)",
             "items": [
               "Age older than 80 years",
               "Moderate to severe frailty",
@@ -7914,7 +7914,7 @@
         "page": "446",
         "groups": [
           {
-            "title": "Table 31-5 mechanisms (p446)",
+            "title": "The four mechanisms (p446)",
             "items": [
               "Xerostomia or reduced salivary flow (more than 2000 drugs can cause it): anticholinergic agents, namely tricyclic antidepressants, antipsychotics, antihistamines, antispasmodics, antiparkinsonian drugs and antiemetics; antihypertensives (diuretics, calcium channel blockers) reduce salivary flow by other, non-anticholinergic mechanisms (p446, Table 31-5; Harrison 22e, p266).",
               "Reduced esophageal and/or laryngeal peristalsis: antihypertensives (dihydropyridine calcium channel blockers) and antianginal drugs (nitrates) (p446, Table 31-5).",
@@ -10503,7 +10503,7 @@
     "42s": [
       {
         "title": "Frailty concept, consensus definition & Fried Physical Frailty Phenotype",
-        "mnemonic": "Screen ≥70; Fried any ≥3/5 = frail (>10 lb [~4.5 kg]/yr, grip lowest 20%, 15-ft [4.6-m] walk slowest 20%, <383 M / <270 F kcal/wk)",
+        "mnemonic": "Screen ≥70; Fried any ≥3/5 = frail (>~4.5 kg [10 lb]/yr, grip lowest 20%, 4.6-m [15-ft] walk slowest 20%, <383 M / <270 F kcal/wk)",
         "page": "615–621",
         "groups": [
           {
@@ -10520,7 +10520,7 @@
             "items": [
               "Five Cardiovascular Health Study (CHS) criteria (validated in the Women’s Health and Aging Study): (1) unintentional weight loss or sarcopenia (more than about 4.5 kg [10 lb] lost unintentionally in the prior year); (2) weakness (handgrip strength in the lowest 20%, stratified by gender and body mass index [BMI]); (3) exhaustion or poor endurance (self-report); (4) slowness (4.6-m [15-ft] walking time in the slowest 20%, stratified by gender and height); and (5) low activity (lowest 20% in kcal per week: less than 383 kcal per week in males, and less than 270 kcal per week in females)",
               "Scoring: 3 or more of the 5 criteria indicate frailty, and 0 indicates robust or nonfrail (there is no “very frail” Fried category). Any 3 criteria establish frailty—unintentional weight loss is NOT mandatory (for example, slowness, weak grip, low activity, and exhaustion with stable weight still equal frail), and a chronic disease count is NOT required (both primary aging-related frailty and secondary chronic-disease-associated frailty may occur)",
-              "Bedside measurement rules: the original CHS phenotype requires direct physical tests (measured handgrip strength and timed 4.6-m [15-ft] walk) plus history of unintentional weight change, exhaustion, and habitual activity (e.g., sitting on the couch most of the day suggests low activity); confirm weight loss was unintentional and exceeded 10 lb (about 4.5 kg) in the prior year",
+              "Bedside measurement rules: the original CHS phenotype requires direct physical tests (measured handgrip strength and timed 4.6-m [15-ft] walk) plus history of unintentional weight change, exhaustion, and habitual activity (e.g., sitting on the couch most of the day suggests low activity); confirm weight loss was unintentional and exceeded about 4.5 kg (10 lb) in the prior year",
               "NOT Fried criteria: advanced age alone (even older than 90 years), body mass index (BMI) alone (used only to stratify grip cutoffs), recurrent falls, fear of falling, unsteady gait, cognitive test scores (Mini-Mental State Examination [MMSE] or Montreal Cognitive Assessment [MoCA]), depressed mood, prior hospitalizations, ejection fraction, or instrumental activities of daily living (IADL) or housework difficulty without formal Cardiovascular Health Study (CHS) measures"
             ]
           },
@@ -10550,10 +10550,10 @@
           {
             "title": "Five Fried Physical Frailty Phenotype criteria (p619–620)",
             "items": [
-              "Unintentional weight loss: more than 10 lb (about 4.5 kg) lost unintentionally in the prior year",
+              "Unintentional weight loss: more than about 4.5 kg (10 lb) lost unintentionally in the prior year",
               "Weakness: measured handgrip strength in the lowest 20%, stratified by sex and body mass index (BMI)",
               "Exhaustion: self-reported exhaustion or poor endurance",
-              "Slowness: timed 15-ft (4.6-m) walk in the slowest 20%, stratified by sex and height",
+              "Slowness: timed 4.6-m (15-ft) walk in the slowest 20%, stratified by sex and height",
               "Low activity: weekly energy expenditure in the lowest 20% (below 383 kcal/week in men, below 270 kcal/week in women)"
             ]
           }
@@ -13174,7 +13174,7 @@
             "items": [
               "Normal gait has two main phases, stance and swing, broken into four events. At heel strike (double support), the ankle is neutral at 90 degrees with dorsiflexors active, the knee is extended, and the hip is flexed approximately 30 degrees. During stance (single support), the hip abductors keep the pelvis neutral and the quadriceps eccentrically control the knee. At toe off (double support), the ankle plantar flexes for push-off and the hip progresses from hyperextension to flexion. During swing (single support on the opposite limb), the ankle dorsiflexes and the knee flexes for foot clearance (p747, Figure 50-1).",
               "Normal gait initiates at the ankle (push-off from forefoot), not the hip (p747).",
-              "Step length is the forward distance between two consecutive opposite-side footprints, approximately 0.5 m, or roughly 2 shoe-lengths with 1 imaginary shoe between steps. Stride length is the distance between consecutive footprints of the same foot, which is twice the step length if symmetric. Step width is the lateral distance between the innermost borders of two consecutive footprints, approximately 1 foot width (p747–748, 750, Figure 50-2).",
+              "Step length is the forward distance between two consecutive opposite-side footprints, approximately 0.5 m, or roughly 2 shoe-lengths with 1 imaginary shoe between steps. Stride length is the distance between consecutive footprints of the same foot, which is twice the step length if symmetric. Step width is the lateral distance between the innermost borders of two consecutive footprints, approximately 30 cm (1 foot) width (p747–748, 750, Figure 50-2).",
               "Normal cadence is slightly more than 2 steps per second, or more than 120 steps per minute (p750).",
               "Irregular gait is either regularly irregular (asymmetric limp: right step consistently shorter than left) or irregularly irregular (variable gait / gait variability: inconsistent step lengths), which predicts falls and mobility disability (p747–748, Figure 50-3)."
             ]
@@ -13193,7 +13193,7 @@
             "items": [
               "Normal usual walking speed in older adults should be at least 1.0 m/s. For a fixed distance, the time in seconds should be less than the distance in meters, such as less than 4 seconds for a 4-m walk. For a fixed time, the distance in meters should exceed the time in seconds, such as more than 360 m in a 6-minute (360-second) walk (p750).",
               "Table 50-4 translates walking speed to 6-minute walk distance, metabolic equivalents (METs), and expected function: 0.67 m/s (240 m in 6 minutes) requires less than 2 METs and corresponds to self-care; 0.89 m/s (320 m in 6 minutes) requires 2.5 METs and corresponds to household activities; 1.0 m/s (360 m in 6 minutes) requires 2.7 METs; 1.1 m/s (400 m in 6 minutes) requires 3.0 METs and corresponds to carrying groceries and light yard work; and 1.3 m/s (480 m in 6 minutes) requires 3.5 METs and corresponds to climbing several flights of stairs (p750).",
-              "Table 50-5 classifies mobility into seven levels based on energy expenditure in metabolic equivalents (METs): Level 1 is greater than 4 METs, able to sustain vigorous activity such as running or tennis for at least 30 minutes; Level 2 is 3.5 to 4 METs, able to sustain usual-pace activity such as walking 1 or more miles for at least 60 minutes; Level 3 is 2.5 to 3.5 METs, able to perform usual-pace activity such as walking 1/2 mile for at least 15 minutes; Level 4 is 2.0 to 2.5 METs, able to walk 1 block and may use a cane; Level 5 is less than 2 METs, may have difficulty walking 1 block but able to walk across a room and may use a cane or walker; Level 6 is 1.5 METs, requiring a wheelchair indoors while transferring independently; and Level 7 is 1 MET, requiring assistance with bed or chair transfers (p750)."
+              "Table 50-5 classifies mobility into seven levels based on energy expenditure in metabolic equivalents (METs): Level 1 is greater than 4 METs, able to sustain vigorous activity such as running or tennis for at least 30 minutes; Level 2 is 3.5 to 4 METs, able to sustain usual-pace activity such as walking 1 or more miles for at least 60 minutes; Level 3 is 2.5 to 3.5 METs, able to perform usual-pace activity such as walking about 0.8 km (1/2 mile) for at least 15 minutes; Level 4 is 2.0 to 2.5 METs, able to walk 1 block and may use a cane; Level 5 is less than 2 METs, may have difficulty walking 1 block but able to walk across a room and may use a cane or walker; Level 6 is 1.5 METs, requiring a wheelchair indoors while transferring independently; and Level 7 is 1 MET, requiring assistance with bed or chair transfers (p750)."
             ]
           }
         ],
@@ -13411,7 +13411,7 @@
             "items": [
               "Osteoclasts are macrophage-lineage multinucleated cells that resorb bone in a sealed resorption lacuna by acid demineralization and the protease cathepsin K; resorption lasts about 30 days in cortical bone and about 43 days in trabecular bone, and an osteoclast lives about 2 weeks before apoptosis (pp760, 762).",
               "Osteoblasts derive from mesenchymal stromal cells (bone morphogenetic proteins 2, 4 and 7 and the transcription factor Runx2 drive their differentiation), make type I collagen and osteoid and express alkaline phosphatase, a marker of their activity; afterwards they become osteocytes or lining cells or die by apoptosis (p762).",
-              "Osteocytes, the most abundant bone cells, are osteoblasts entombed in the matrix that sense mechanical load and secrete sclerostin and Dickkopf-1 (DKK1), inhibitors of Wnt signalling and osteoblast formation; mechanical loading such as exercise suppresses both, and osteocytes have a half-life of about 25 years (p763; Harrison 22e p3294). The book calls sclerostin and DKK1 'connexins'; connexins are gap-junction proteins (Harrison 22e p1911)."
+              "Osteocytes, the most abundant bone cells, are osteoblasts entombed in the matrix that sense mechanical load and secrete sclerostin and Dickkopf-1 (DKK1), inhibitors of Wnt signaling and osteoblast formation; mechanical loading such as exercise suppresses both, and osteocytes have a half-life of about 25 years (p763; Harrison 22e p3294). The book calls sclerostin and DKK1 'connexins'; connexins are gap-junction proteins (Harrison 22e p1911)."
             ]
           },
           {
@@ -19089,7 +19089,7 @@
               "Electroconvulsive therapy (ECT) is at least as effective as medication (Harrison 22e p3667; Hazzard: \"by far the most effective treatment for depression\"), with response rates over 80% and remission rates over 60% in most studies. No trial has ever found medications more effective than ECT, and older patients seem even more responsive than younger adults (p1014)",
               "Electroconvulsive therapy (ECT) indications and course: consider early for severe or psychotic depression or limited medication response; in its current form it is safe with few side effects, although short-term memory problems are very common during a course. Hazzard gives an average initial course of 3 to 6 treatments per week for 2 to 4 weeks, and short-term memory loss almost always resolves within a few weeks. Benefits tend to decay over time even with medications, so maintenance ECT is sometimes required (p1014)",
               "Real-world care gap and collaborative care: among older adults in primary care, about 5% have clinically significant depression, about half of those are recognized and diagnosed, and about 1 in 5 of those diagnosed receives guideline-concordant care (about 10% receive 'adequate' care overall). Collaborative care—coordinating the patient, a designated care manager, a primary care provider (PCP), a consulting psychiatrist, and a tracking system—is the most effective structured model, yet in real-world practice less than 50% of patients had a response (a 50% or greater symptom reduction) at 6 months and less than 1/3 remitted (two-thirds remained effectively depressed). Clinic response rates ranged from less than 10% to over 80% (p1012, 1014)",
-              "Psychotherapy and exercise: in the largest geriatric depression trial to date, 51% of participants preferred counseling or psychotherapy compared with 38% who preferred antidepressants. Structured short-term therapies in research studies—such as cognitive behavioral therapy (CBT), interpersonal therapy, and group or reminiscence therapy—last roughly 3 months at most; reconsider the modality if no improvement occurs after about 1 to 2 months. Exercise does not appear to serve as a treatment for depression, but people who exercise more often have lower rates of onset or recurrence (p1014) Current practice (not the book): NICE NG222 (2022) lists group exercise, a physical activity programme designed for people with depression (usually more than one session a week for 10 weeks, with moderate-intensity aerobic exercise), among the treatments that can be used first-line for less severe and for more severe depression."
+              "Psychotherapy and exercise: in the largest geriatric depression trial to date, 51% of participants preferred counseling or psychotherapy compared with 38% who preferred antidepressants. Structured short-term therapies in research studies—such as cognitive behavioral therapy (CBT), interpersonal therapy, and group or reminiscence therapy—last roughly 3 months at most; reconsider the modality if no improvement occurs after about 1 to 2 months. Exercise does not appear to serve as a treatment for depression, but people who exercise more often have lower rates of onset or recurrence (p1014) Current practice (not the book): NICE NG222 (2022) lists group exercise, a physical activity program designed for people with depression (usually more than one session a week for 10 weeks, with moderate-intensity aerobic exercise), among the treatments that can be used first-line for less severe and for more severe depression."
             ]
           },
           {
@@ -22055,7 +22055,7 @@
             "items": [
               "In older patients, neither pharmacologic rate control nor rhythm control has been proven superior in several studies including AFFIRM (Atrial Fibrillation Follow-up Investigation of Rhythm Management); rate control appears safer with the same efficacy, especially with few or no symptoms. Antiarrhythmic drugs (AADs) cause more adverse events in older patients (variable pharmacokinetics, interactions, renal or hepatic impairment); in the AFFIRM subgroup older than 70 years, AAD therapy was associated with higher all-cause mortality (p1201).",
               "Rate control is generally preferred in older patients with mild or no symptoms; rhythm control is preferred when AF causes symptoms (p1201).",
-              "Current practice (not the book): early rhythm control (within 1 year of diagnosis) reduced cardiovascular events compared with usual rate control in a randomized trial (EAST-AFNET 4), and rhythm control is favoured more in younger than in sedentary or elderly patients — Harrison 22e, p. 1951; ACC/AHA/ACCP/HRS AF guideline, 2023."
+              "Current practice (not the book): early rhythm control (within 1 year of diagnosis) reduced cardiovascular events compared with usual rate control in a randomized trial (EAST-AFNET 4), and rhythm control is favored more in younger than in sedentary or elderly patients — Harrison 22e, p. 1951; ACC/AHA/ACCP/HRS AF guideline, 2023."
             ]
           },
           {
@@ -24686,7 +24686,7 @@
         "revisionGroup": "CKD: definition and progression"
       },
       {
-        "title": "Acute kidney injury: definition, epidemiology & causes (Table 83-1)",
+        "title": "Acute kidney injury: definition, epidemiology & causes",
         "mnemonic": "KDIGO: creatinine +0.3 mg/dL in 48 h or ×1.5 in 7 days or urine <0.5 mL/kg/h × 6 h; oliguria <400 mL/day, anuria <100; liver disease = prerenal, hepatorenal = intrinsic",
         "page": "1280–1283",
         "groups": [
@@ -24745,7 +24745,7 @@
             "title": "Drugs and nephrotoxins (p1282)",
             "items": [
               "Drugs commonly associated with acute kidney injury (AKI) are nonsteroidal anti-inflammatory drugs (NSAIDs), diuretics, angiotensin-converting enzyme inhibitors (ACEIs), angiotensin receptor blockers (ARBs) and antibiotics; NSAID use doubles AKI risk in adults older than 65; older adults are at particular risk from hypovolemia, sepsis and drug toxicity (p1282).",
-              "Sodium-glucose cotransporter-2 (SGLT2) inhibitors cause natriuresis and can deplete volume (labelled warning), yet they do not appear to increase the risk of AKI despite lowering intraglomerular pressure and may protect against it (Harrison 22e, p2373).",
+              "Sodium-glucose cotransporter-2 (SGLT2) inhibitors cause natriuresis and can deplete volume (labeled warning), yet they do not appear to increase the risk of AKI despite lowering intraglomerular pressure and may protect against it (Harrison 22e, p2373).",
               "Acute tubular necrosis (ATN) follows nephrotoxins taken up by tubular cells (intravenous contrast, chemotherapy, antibiotics) or pigment (free hemoglobin, myoglobin after trauma or hemolysis); tumor lysis syndrome (lymphomas, leukemias) brings hyperkalemia, hyperphosphatemia and hyperuricemia (p1282)."
             ]
           },
@@ -26585,7 +26585,7 @@
         "revisionGroup": "Drugs"
       },
       {
-        "title": "Stepwise regimens: Table 87-11, treatment guidance, the Figure 87-6 algorithm and key clinical points",
+        "title": "Stepwise regimens: treatment guidance, the algorithm and key clinical points",
         "mnemonic": "Ambulant: psyllium → add senna 1–3 at bedtime → add sorbitol or lactulose 15 mL; high-risk: senna 2–3 plus sorbitol or lactulose 30 mL → PEG half to two sachets; impaction: retention enemas if obstructed → tap-water enemas plus PEG 0.5–2 L → high-risk maintenance; outlet delay: disimpact → glycerin suppositories at least weekly → bisacodyl",
         "page": "1353, 1372, 1378–1380",
         "groups": [
@@ -27003,7 +27003,7 @@
               "Older women with early-stage breast cancer die mostly of non-breast cancer causes: in Figure 89-4 (Surveillance, Epidemiology, and End Results [SEER], White women aged 70 years and older, about 28-year follow-up), non-breast cancer deaths accounted for about 95% for in situ disease, about 86% in local disease, and about 65% in regional disease, compared with about 72% breast cancer deaths in metastatic disease. In Figure 89-5 (aged 67 years and older, 10-year overall survival), ductal carcinoma in situ (DCIS, about 67%) and Stage 1 (about 60%) exceed controls (about 49%), whereas Stage 2 (about 41%), Stage 3 (about 18%), and Stage 4 (about 4%; about 10% at 5 years) fall sharply — individualize by prognostic tumor-related markers (biology and extent of disease), global health status, and preference, NOT chronological age (p1401)",
               "Decision tools: Oncotype Dx estimates chemotherapy benefit in HR-positive tumors; PREDICT estimates overall survival gain; ePrognosis estimates noncancer life expectancy (validated in early-stage breast cancer); Table 89-2 also lists ASCO, SIOG, POGOe, CARG, Lineberger, and Moffitt CRASH toxicity calculator (p1401–1402)",
               "Screen patients older than 70 years or with multiple comorbidities using VES-13 or G8, then perform a cancer-specific comprehensive geriatric assessment (GA) covering 7 domains: functional status, comorbid medical conditions, cognition, psychological state, social support, nutritional status, and medication review — GA uncovers deficits missed by routine history and physical examination, predicts reduced life expectancy, hospitalization, and functional decline, and GA-driven interventions can reduce chemotherapy toxicity and improve quality of life (p1401–1402)",
-              "The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score (aged 65 years and older with early-stage breast cancer receiving neoadjuvant or adjuvant chemotherapy; predicts grade 3 to 5 toxicity; outperforms general cancer models and physician 'eyeball test') sums 8 predictors: planned duration more than 3 months (12 weeks) = 4, 1 or more falls in last 6 months = 4, stage II or III = 3, hemoglobin 12 g/dL or less in females or 13 g/dL or less in males = 3, abnormal liver function tests = 3, health somewhat or very limiting walking more than 1 mile = 3, crisis advice available none, little, or some of the time = 3, and planned anthracycline = 1; total score classifies low (0 to 5), intermediate (6 to 11), or high (12 or more) risk (p1402–1403, Table 89-3)"
+              "The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score (aged 65 years and older with early-stage breast cancer receiving neoadjuvant or adjuvant chemotherapy; predicts grade 3 to 5 toxicity; outperforms general cancer models and physician 'eyeball test') sums 8 predictors: planned duration more than 3 months (12 weeks) = 4, 1 or more falls in last 6 months = 4, stage II or III = 3, hemoglobin 12 g/dL or less in females or 13 g/dL or less in males = 3, abnormal liver function tests = 3, health somewhat or very limiting walking more than about 1.6 km (1 mile) = 3, crisis advice available none, little, or some of the time = 3, and planned anthracycline = 1; total score classifies low (0 to 5), intermediate (6 to 11), or high (12 or more) risk (p1402–1403, Table 89-3)"
             ]
           },
           {
@@ -29145,7 +29145,7 @@
             "title": "Replacement and sick days (p1531–1532, Table 97-3)",
             "items": [
               "Oral hydrocortisone one to three times daily is generally the optimal replacement: 15–20 mg a day, as 20 mg once daily or 15 mg on rising and 5 mg at lunchtime; avoid late-afternoon or evening doses (insomnia), and higher doses cause Cushing syndrome adverse effects (p1531, Table 97-3).",
-              "Wear an alert bracelet (\"Adrenal insufficiency. Give hydrocortisone 100 mg IM\"). Sick days: with a fever of 101.5 °F (38.6 °C) or higher, triple the usual daily dose (about 60 mg hydrocortisone) for 3 days; take 100 mg hydrocortisone intramuscularly (IM) if oral therapy cannot be taken; seek medical evaluation if not significantly better after 3 days; stress doses for illness needing intensive care or for major surgery (p1532). Current practice (not the book): the Endocrine Society (2016) doubles the dose above 38 °C and triples it above 39 °C until recovery, usually 2 to 3 days.",
+              "Wear an alert bracelet (\"Adrenal insufficiency. Give hydrocortisone 100 mg IM\"). Sick days: with a fever of 38.6 °C (101.5 °F) or higher, triple the usual daily dose (about 60 mg hydrocortisone) for 3 days; take 100 mg hydrocortisone intramuscularly (IM) if oral therapy cannot be taken; seek medical evaluation if not significantly better after 3 days; stress doses for illness needing intensive care or for major surgery (p1532). Current practice (not the book): the Endocrine Society (2016) doubles the dose above 38 °C and triples it above 39 °C until recovery, usually 2 to 3 days.",
               "Fludrocortisone, in the book, is given in primary adrenal insufficiency if hyperkalemia or hypotension persists despite adequate glucocorticoid; secondary hypoadrenalism needs no mineralocorticoid (p1532). Current practice (not the book): every patient with primary adrenal insufficiency and confirmed aldosterone deficiency receives fludrocortisone, starting 50–100 µg daily (Endocrine Society 2016, recommendation 3.7; Harrison 22e: 100–150 µg)."
             ]
           },
@@ -29276,7 +29276,7 @@
             "items": [
               "Review symptoms at 3 to 12 months and then yearly; stop if there is no improvement by 6 months despite adherence and normal levels. Hematocrit at baseline, 3 to 6 months and yearly; above 54% during treatment, reduce or stop until it normalizes and look for hypoxia (obstructive sleep apnea, chronic lung disease) (p1535–1536).",
               "PSA and DRE monitoring is not recommended in treated men aged 70 or older or with life expectancy below 10 years; below 70 it is a shared decision. Stop and refer to urology for a confirmed PSA above 4.0 ng/mL, a rise above 1.4 ng/mL within 12 months, a nodule or induration on DRE, or severe lower urinary tract symptoms (p1536).",
-              "Ovarian failure is universal; bone density falls rapidly in the first 3 to 5 years after menopause, then more slowly; ask women 65 or older about low-trauma fracture, family history and height loss of 4 inches (10 cm) or more (p1536)."
+              "Ovarian failure is universal; bone density falls rapidly in the first 3 to 5 years after menopause, then more slowly; ask women 65 or older about low-trauma fracture, family history and height loss of 10 cm (4 inches) or more (p1536)."
             ]
           }
         ],
@@ -31114,7 +31114,7 @@
           {
             "title": "Bacteremia, sepsis & infective endocarditis (p1671, 1673)",
             "items": [
-              "Early sepsis mortality (within 30 days) is 50% higher in adults older than 65 years than in younger adults due to poor physiologic reserve and multimorbidity. Enteric gram-negative bacilli (usually GI or GU sources; urinary tract = 1/2–2/3 of Escherichia coli bacteremia) are more common, emphasizing broad initial coverage—especially with MDRO risks (indwelling devices in LTC, known colonization)—followed by culture-guided de-escalation (p1671). Current practice (Surviving Sepsis Campaign [SSC] 2026): immediate antimicrobials within 1 hour for septic shock or probable/definite sepsis (within 3 hours for possible sepsis without shock), blood cultures before antimicrobials without delay, and a new conditional suggestion for initial mean arterial pressure (MAP) 60–65 mmHg in adults aged ≥65 years with septic shock",
+              "Early sepsis mortality (within 30 days) is 50% higher in adults older than 65 years than in younger adults due to poor physiologic reserve and multimorbidity. Enteric gram-negative bacilli (usually GI or GU sources; urinary tract = 1/2–2/3 of Escherichia coli bacteremia) are more common, emphasizing broad initial coverage—especially with MDRO risks (indwelling devices in LTC, known colonization)—followed by culture-guided de-escalation (p1671). Current practice (Surviving Sepsis Campaign [SSC] 2026): immediate antimicrobials within 1 hour for septic shock or probable/definite sepsis (within 3 hours for possible sepsis without shock), blood cultures before antimicrobials without delay, and a new conditional suggestion for initial mean arterial pressure (MAP) 60–65 mm Hg in adults aged ≥65 years with septic shock",
               "In one study of older sepsis survivors, moderate-to-severe cognitive impairment rose from 6% before hospitalization to nearly 17% afterward, with decline in activities of daily living (ADLs) and instrumental ADLs (IADLs), and ~40% of survivors >65 years required LTC admission vs only 15% of survivors <65 years (p1671)",
               "Infective endocarditis (IE) presents subtly in adults ≥65 years: fever in 55% and leukocytosis in 25% (vs 80% and 60% in younger adults). Transthoracic echocardiography (TTE) sensitivity is lowered by calcified valves, turbulent flow, and prosthetic shadows; transesophageal echocardiography (TEE) improves diagnostic yield by 45% over TTE (p1671)",
               "IE microbiology & empiric therapy: streptococci and staphylococci predominate in native-valve IE across ages, but enterococci and gram-negative rods rise with age. Table 104-1 lists vancomycin + ceftriaxone for native-valve IE (severe penicillin allergy: substitute gentamicin for ceftriaxone, or daptomycin alone) and vancomycin + gentamicin ± rifampin for prosthetic-valve IE or cardiac device infection (delay rifampin until pathogen is identified and bacteremia clears; ¹⁸F-FDG-PET/CT helps confirm prosthetic valve involvement when blood cultures are positive and TTE/TEE nondiagnostic; Harrison 22e adds cefepime for empirical early PVE ≤1 year). IE prophylaxis does not differ by age; AHA 2026 reserves dental IE prophylaxis for highest-risk cardiac conditions only, no longer recommends clindamycin, and advises against routine GI/GU prophylaxis (p1671, 1673)"
@@ -31371,7 +31371,7 @@
             ]
           }
         ],
-        "note": "Current practice (not the book): one pneumococcal conjugate vaccine for every adult aged 50 or older who has not had one — PCV20 or PCV21 alone, or PCV15 followed by PPSV23 at least 1 year later (8 weeks may be considered with immunocompromise, a cochlear implant or a CSF leak); ACIP, October 2024 (MMWR 2025;74(1)). Every empirically treated hospital-acquired pneumonia is covered for P. aeruginosa and other gram-negative bacilli (IDSA/ATS HAP/VAP guideline, 2016). For ESBL-producing Enterobacterales outside the urinary tract a carbapenem is preferred (meropenem or imipenem rather than ertapenem in critical illness or hypoalbuminemia) and piperacillin-tazobactam or cefepime is not suggested; for susceptible P. aeruginosa a non-carbapenem β-lactam or a fluoroquinolone is favoured over a carbapenem (IDSA guidance on antimicrobial-resistant gram-negative infections, 2026).",
+        "note": "Current practice (not the book): one pneumococcal conjugate vaccine for every adult aged 50 or older who has not had one — PCV20 or PCV21 alone, or PCV15 followed by PPSV23 at least 1 year later (8 weeks may be considered with immunocompromise, a cochlear implant or a CSF leak); ACIP, October 2024 (MMWR 2025;74(1)). Every empirically treated hospital-acquired pneumonia is covered for P. aeruginosa and other gram-negative bacilli (IDSA/ATS HAP/VAP guideline, 2016). For ESBL-producing Enterobacterales outside the urinary tract a carbapenem is preferred (meropenem or imipenem rather than ertapenem in critical illness or hypoalbuminemia) and piperacillin-tazobactam or cefepime is not suggested; for susceptible P. aeruginosa a non-carbapenem β-lactam or a fluoroquinolone is favored over a carbapenem (IDSA guidance on antimicrobial-resistant gram-negative infections, 2026).",
         "source": "Hazzard 8e, Tables 105-8 to 105-11, p1687–1691",
         "tested": {
           "sitting": "2026-Jun-Basic",

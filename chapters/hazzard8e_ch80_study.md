@@ -65,7 +65,7 @@ Spirometry cannot measure the air that never leaves the lungs. Gas dilution or b
 
 - Diffusing capacity declines with capillary loss and ventilation–perfusion mismatch (p1231).
 
-DLCO (diffusing capacity of the lung for carbon monoxide) estimates gas transfer using a small inhaled concentration of carbon monoxide and its uptake into blood. Loss of pulmonary capillary surface reduces uptake. Reduced elasticity lets gravity stretch the apices, so more air goes to the top of the lung while blood flow is greatest at the bases, and this ventilation–perfusion mismatch further impairs gas exchange (p1231). A healthy older person may have a lower expected DLCO than a young adult. The arterial oxygen tension (PaO2) averages 89 mm Hg (11.9 kPa) at 65 or older against 100 mm Hg (13.3 kPa) at 18–24 years, with a normal arterial carbon dioxide tension (PaCO2) (Table 81-1, p1238). A low TLC with a low DLCO and progressive exertional symptoms suggests parenchymal disease (p1231).
+DLCO (diffusing capacity of the lung for carbon monoxide) estimates gas transfer using a small inhaled concentration of carbon monoxide and its uptake into blood. Loss of pulmonary capillary surface reduces uptake. Reduced elasticity lets gravity stretch the apices, so more air goes to the top of the lung while blood flow is greatest at the bases, and this ventilation–perfusion mismatch further impairs gas exchange (p1231). A healthy older person may have a lower expected DLCO than a young adult. The arterial oxygen tension (PaO2) averages 89 mm Hg (11.9 kPa) at 65 or older against 100 mm Hg (13.3 kPa) at 18–24 years, with a normal arterial carbon dioxide tension (PaCO2) (Table 81-1, <a href="?chapter=81#p1238">p1238</a>). A low TLC with a low DLCO and progressive exertional symptoms suggests parenchymal disease (p1231).
 
 ## Recognizing and treating idiopathic pulmonary fibrosis
 
@@ -128,13 +128,13 @@ Tobacco and air pollution trigger inflammation, damage lung tissue directly and 
 - As the lungs age, **cilia move less**, so mucus is cleared less well (p1230). *Asked June 2026.*
 - Over time the pool of **naïve T cells** declines while memory T cells accumulate from previous antigen exposure, leaving less capability to respond to new antigens (p1230). *Asked June 2026.*
 - With aging **FEV1** declines; FVC is also reduced, but less, so the **FEV1/FVC ratio** drops (p1231). *Asked May 2024, June 2023.*
-- Lost lung recoil closes small airways earlier and traps gas: **residual volume (RV) rises**, leaving less air for the vital capacity maneuver (p1231; Table 81-1, p1238). *Asked September 2024, June 2023.*
+- Lost lung recoil closes small airways earlier and traps gas: **residual volume (RV) rises**, leaving less air for the vital capacity maneuver (p1231; Table 81-1, <a href="?chapter=81#p1238">p1238</a>). *Asked September 2024, June 2023.*
 - **TLC stays relatively constant** with aging: reduced inward lung recoil tends to raise it, while a smaller chest wall that is harder to expand lowers it (p1231). Chapter 81 lists decreased TLC (p1237). *Asked May 2024.*
 - **DLCO declines** with aging, the cumulative result of capillary destruction and a ventilation–perfusion mismatch (p1231). *Asked June 2026, September 2024, May 2024, June 2023.*
 - Keep **IPF** in the differential for any older patient with progressive exertional dyspnea, typically gradual and insidious; cough and fine crackles at both lung bases can accompany it (p1231). *Asked December 2021.*
 - On computed tomography, IPF classically shows a **usual interstitial pneumonia pattern**: reticular changes, **honeycombing** and traction bronchiectasis (Figure 80-2) (<a href="?chapter=80#p1231">p1231</a>). *Asked September 2024 Basic.*
 - For IPF, **nintedanib** and pirfenidone slow the progression of restriction; they do not reverse scarring that is already there (p1231). *Asked June 2026 Basic, June 2025 Basic, May 2024 Basic, December 2021.*
-- **Chronic steroids** and other immunosuppressants are not the centre of IPF treatment: the disease is primarily fibrotic, so antifibrotics are (p1231). *Asked June 2026 Basic, December 2021.*
+- **Chronic steroids** and other immunosuppressants are not the center of IPF treatment: the disease is primarily fibrotic, so antifibrotics are (p1231). *Asked June 2026 Basic, December 2021.*
 - Antifibrotics carry significant gastrointestinal side effects, including **nausea and diarrhea**; stopping them because of intolerance is not uncommon (p1231). *Asked June 2025 Basic.*
 
 ## Exam questions
