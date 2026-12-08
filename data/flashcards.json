@@ -10393,6 +10393,45 @@
     "page": 1462
   },
   {
+    "id": "ch42-study-recall-1",
+    "chapter": "42",
+    "front": "How did the December 2012 international consensus define frailty, what boundaries did it set, and at what age did it support screening?",
+    "back": "Frailty is a medical syndrome with multiple causes and contributors characterized by diminished strength, endurance, and reduced physiologic function that increases vulnerability to dependency and/or death. Its definition should not overlap with disability, cannot be exhaustively defined by sarcopenia or multimorbidity alone, and supported screening for all adults aged 70 years and older (p617).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p617",
+    "page": 617
+  },
+  {
+    "id": "ch42-study-recall-2",
+    "chapter": "42",
+    "front": "What are the five criteria of the Fried Physical Frailty Phenotype, and how many define frailty versus prefrailty?",
+    "back": "The five criteria are unintentional weight loss, weakness, exhaustion, slowness, and low physical activity (p619). Meeting 3 or more defines frailty and 0 defines robust; Table 42-3 scores 1 or 2 as intermediate/prefrail (p621), whereas the narrative on p619 calls 2 prefrail and 1 a risk factor.",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p619",
+    "page": 619
+  },
+  {
+    "id": "ch42-study-recall-3",
+    "chapter": "42",
+    "front": "What thresholds define the Fried unintentional weight-loss and weakness criteria?",
+    "back": "Unintentional weight loss is more than 4.5 kg (10 lb) lost unintentionally in the prior year, and weakness is measured handgrip strength in the lowest 20%, stratified by sex and body mass index (p620).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p620",
+    "page": 620
+  },
+  {
     "id": "ch42-study-recall-4",
     "chapter": "42",
     "front": "What distance is walked to test the \"slowness\" criterion, and what defines an abnormal result?",
@@ -10406,6 +10445,123 @@
     "page": 620
   },
   {
+    "id": "ch42-study-recall-5",
+    "chapter": "42",
+    "front": "What weekly energy-expenditure cutoffs define the Fried low-activity criterion in men and women?",
+    "back": "Low physical activity is weekly energy expenditure in the lowest 20%, defined as below 383 kcal/week in men and below 270 kcal/week in women (p620).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p620",
+    "page": 620
+  },
+  {
+    "id": "ch42-study-recall-6",
+    "chapter": "42",
+    "front": "What three drawbacks of the Fried physical phenotype does Hazzard highlight?",
+    "back": "It omits a specific cognitive dimension despite the high disability risk of dual mobility-cognition decline, its weight-loss criterion can miss sarcopenic obesity, and several thresholds come from Cardiovascular Health Study cohort distributions that may not represent all clinical populations (p620).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p620",
+    "page": 620
+  },
+  {
+    "id": "ch42-study-recall-7",
+    "chapter": "42",
+    "front": "How is Rockwood's Frailty Index calculated, how many deficits did the original index use, and what is its universal upper limit?",
+    "back": "The Frailty Index is the unweighted ratio of deficits present divided by total deficits considered, originally built from 70 measurements (p620, p623). It rises nonlinearly with age, is higher in women, and approaches a universal submaximal ceiling near 0.7 (p623).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p620",
+    "page": 620
+  },
+  {
+    "id": "ch42-study-recall-8",
+    "chapter": "42",
+    "front": "On the original seven-category Clinical Frailty Scale, how do grades 4, 5, 6, and 7 differ?",
+    "back": "Grade 4 is apparently vulnerable (not frankly dependent, often \"slowed up\"), grade 5 is mildly frail (limited dependence for IADLs), grade 6 is moderately frail (help needed with both IADLs and basic ADLs), and grade 7 is severely frail (completely dependent for basic ADLs, or terminally ill) (p621).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p621",
+    "page": 621
+  },
+  {
+    "id": "ch42-study-recall-9",
+    "chapter": "42",
+    "front": "What are the frailty cutoffs and structures of the Edmonton Frail Scale, FRAIL Scale, and VES-13?",
+    "back": "The Edmonton Frail Scale covers 9 CGA-aligned domains scored 0 to 17 (p621, p623); the FRAIL Scale scores 5 self-report items (fatigue, resistance, ambulation, more than 5 illnesses, more than 5% weight loss) with 3 or higher indicating frailty (p622); and the VES-13 scores 0 to 10 with 3 or higher indicating frailty (p622).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p621",
+    "page": 621
+  },
+  {
+    "id": "ch42-study-recall-10",
+    "chapter": "42",
+    "front": "What share of daily energy expenditure is resting metabolic rate (RMR), and how does RMR change as frailty develops?",
+    "back": "RMR accounts for 60% to 70% of total daily energy expenditure. It may initially rise above expected values during energetically costly homeostatic compensation (predicting mortality and multimorbidity), then falls as frailty develops when energy production becomes limiting (p626).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p626",
+    "page": 626
+  },
+  {
+    "id": "ch42-study-recall-11",
+    "chapter": "42",
+    "front": "What hormonal pattern defines multiple hormonal dysregulation in aging and frailty?",
+    "back": "Simultaneous mild declines in multiple anabolic hormones (DHEAS, testosterone, estrogens, growth hormone/IGF-1, and vitamin D) alongside relative preservation of catabolic hormones (thyroid hormones and cortisol); an isolated single hormonal alteration is unusual and suggests a specific impending disease (p625).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p625",
+    "page": 625
+  },
+  {
+    "id": "ch42-study-recall-12",
+    "chapter": "42",
+    "front": "What is the community prevalence of frailty by age, and how often do older adults change Fried frailty states over 4.5 years?",
+    "back": "Average community prevalence at age 65 and older is 11% (range 4.0%–59%), rising to 16% at ages 80 to 84 and 26% at age 85 or older. Nearly 60% of adults older than 70 change frailty states at least once over 4.5 years, with progression more common than improvement and reversal from frail to nonfrail very unlikely (p626).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p626",
+    "page": 626
+  },
+  {
+    "id": "ch42-study-recall-13",
+    "chapter": "42",
+    "front": "What three operational criteria define cognitive frailty, and how does frailty modify dementia risk?",
+    "back": "Cognitive frailty requires (1) physical frailty, (2) mild cognitive impairment (Clinical Dementia Rating 0.5), and (3) exclusion of Alzheimer disease and other dementias. Frailty also acts as an effect modifier: for a comparable neuroimaging burden of brain pathology, dementia risk is substantially higher in frail than nonfrail older adults (p627).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p627",
+    "page": 627
+  },
+  {
     "id": "ch42-study-recall-14",
     "chapter": "42",
     "front": "What CD4+ T-cell count thresholds are linked to HIV-related frailty risk?",
@@ -10417,6 +10573,214 @@
     "fromRecall": true,
     "anchor": "p628",
     "page": 628
+  },
+  {
+    "id": "ch42-study-recall-15",
+    "chapter": "42",
+    "front": "How does frailty affect postoperative risk and the timing and outcomes of dialysis initiation?",
+    "back": "Before surgery, frailty predicts postoperative pneumonia, delirium, urinary tract infection, prolonged hospital stay, nursing home discharge, and higher mortality (p627). In chronic kidney disease, frail patients start dialysis earlier on average (at a higher eGFR) with no proven survival or functional benefit, and frailty predicts higher hospitalization and death among incident dialysis patients (p628).",
+    "questionIds": [],
+    "recallKeys": [
+      "42s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p627",
+    "page": 627
+  },
+  {
+    "id": "ch43-study-recall-1",
+    "chapter": "43",
+    "front": "How does the sex distribution of falls differ between the community and hospitals or institutions, and why do community-dwelling older women fall and fracture more often?",
+    "back": "In community-dwelling older adults, falls are associated with female gender (moderate evidence), attributed to more women living alone, being underweight, taking more psychotropic medications, and having lower muscle strength, with higher osteoporosis prevalence driving more fall-related fractures. In hospitals and institutions, fall incidence is similar between sexes or even higher in men (p633–634).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p633",
+    "page": 633
+  },
+  {
+    "id": "ch43-study-recall-2",
+    "chapter": "43",
+    "front": "How strongly are orthostatic hypotension and vestibular disorders graded as community fall risk factors compared with dementia, stroke, and advanced age?",
+    "back": "In prospective community cohort studies, dementia, stroke, and advanced age carry strong evidence (three stars), whereas orthostatic hypotension and vestibular disorders carry only weak evidence (one star). Both remain clinically important in specific populations (such as orthostatic hypotension in Parkinson disease) and in an individual patient who falls on standing (p634–635).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p634",
+    "page": 634
+  },
+  {
+    "id": "ch43-study-recall-3",
+    "chapter": "43",
+    "front": "How strongly does the chapter grade alcohol consumption and nonsteroidal anti-inflammatory drugs (NSAIDs) as fall risk factors, and what alcohol-related fall harms still matter clinically?",
+    "back": "Both alcohol consumption and NSAIDs carry a dash (little or no evidence) as fall risk factors (along with external hazards). For alcohol, cohort studies may reflect underreporting and selection bias; long-term heavy intake still causes osteoporosis, cerebellar atrophy, and peripheral neuropathy, and emergency department fall data show traumatic brain injuries are twice as prevalent when pre-fall alcohol use is indicated (p634–636).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p634",
+    "page": 634
+  },
+  {
+    "id": "ch43-study-recall-4",
+    "chapter": "43",
+    "front": "Which medication patterns carry strong evidence for falls, and how does antihypertensive timing affect fall risk?",
+    "back": "Psychoactive medications (benzodiazepines, antidepressants, and antipsychotics — two- to threefold higher fall risk and twofold higher hip-fracture risk) and use of four or more medications carry strong evidence (three stars). Antihypertensive findings conflict across classes and angiotensin-system blockers may even be protective, yet fall risk rises significantly within the 24 hours after starting an antihypertensive or changing its dose (p634–636).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p634",
+    "page": 634
+  },
+  {
+    "id": "ch43-study-recall-5",
+    "chapter": "43",
+    "front": "Why is a carotid bruit not a strong-evidence fall risk factor, and which carotid-sinus condition benefits from cardiac pacing?",
+    "back": "A carotid bruit reflects arterial stenosis rather than a graded Table 43-1 risk factor. By contrast, cardioinhibitory carotid sinus hypersensitivity (an abnormal hemodynamic response to carotid sinus massage causing unexplained dizziness or syncope) is a reflex disorder in which pacemaker implantation reduced drop attacks, syncope, and fall frequency across three studies (p635, p641).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p635",
+    "page": 635
+  },
+  {
+    "id": "ch43-study-recall-6",
+    "chapter": "43",
+    "front": "Which visual impairment carries the strongest evidence for falls, and how does severe peripheral sensory loss present during walking?",
+    "back": "Reduced visual contrast sensitivity carries strong evidence (three stars) — stronger than visual acuity or visual field loss (two stars each) — and impairs judgment of low-contrast obstacles such as shallow steps. Reduced peripheral sensation (three stars; e.g., diabetic neuropathy or vitamin B12 deficiency) produces a wide-based gait in which the patient watches the feet to compensate for lost position sense and loses balance when looking away (p635–636).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p635",
+    "page": 635
+  },
+  {
+    "id": "ch43-study-recall-7",
+    "chapter": "43",
+    "front": "Which spatiotemporal gait changes predict falls, and which lower-limb muscle groups matter most in the community versus residential aged care?",
+    "back": "Fall-predictive gait changes are slower walking speed, shorter step length, increased step-time variability, wider step width, and a greater proportion of time spent in double support (plus impaired obstacle adaptation and trunk/head acceleration control). Community studies highlight knee-extension weakness, whereas residential aged care studies identify both knee-extension and ankle-dorsiflexor weakness (p636).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p636",
+    "page": 636
+  },
+  {
+    "id": "ch43-study-recall-8",
+    "chapter": "43",
+    "front": "How do cognition, dual-tasking, and fear of falling contribute to fall risk?",
+    "back": "Walking requires greater cognitive resources in older age: many residential care residents who cannot answer a simple question while walking face higher fall risk, fallers perform poorly on executive function and attention tests, and functional near-infrared spectroscopy shows increased prefrontal reliance with neural inefficiency. Fear of falling and depression restrict daily activities and promote maladaptive postural stiffening under threat (p636).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p636",
+    "page": 636
+  },
+  {
+    "id": "ch43-study-recall-9",
+    "chapter": "43",
+    "front": "What share of injurious falls involves extrinsic environmental factors, where do falls occur away from home, and how dangerous are stairs?",
+    "back": "Extrinsic factors are estimated to be involved in 35% to 45% of falls that cause injuries, and roughly one-quarter to one-half of falls occur away from home (where stairs, slipping or tripping, and unanticipated temporary hazards play a larger role). A fall on stairs is associated with a twofold increase in injury risk (p636–637).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p636",
+    "page": 636
+  },
+  {
+    "id": "ch43-study-recall-10",
+    "chapter": "43",
+    "front": "How is the Timed Up and Go (TUG) test performed, and what did the 25-study systematic review conclude about its predictive value in community-dwelling older adults?",
+    "back": "The patient rises from a chair, walks 3 m at normal pace with their usual assistive device, turns, returns, and sits down, with both time and gait/transfer quality recorded. Across 25 studies, the TUG had limited predictive value for falls in community-dwelling older adults and no cut-point for impaired performance could be recommended (p637).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p637",
+    "page": 637
+  },
+  {
+    "id": "ch43-study-recall-11",
+    "chapter": "43",
+    "front": "What are the protocols and impairment thresholds for the Alternate Step Test, Sit to Stand Test, and Short Physical Performance Battery?",
+    "back": "The Alternate Step Test times eight alternating foot placements onto an 18-cm step (10 seconds or more impaired; the chapter assessment table prints more than 10 seconds). The Sit to Stand Test times five chair rises as fast as possible (12 seconds or more impaired; Table 43-2 prints more than 12 seconds). The Short Physical Performance Battery grades standing balance, chair rises, and gait from 0 to 4 each for a maximum total of 12 (p637).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p637",
+    "page": 637
+  },
+  {
+    "id": "ch43-study-recall-12",
+    "chapter": "43",
+    "front": "Who receives automatic inpatient fall assessment under UK NICE criteria, and what six items make up the CaHFRiS Fall Screen in residential aged care?",
+    "back": "UK NICE assumes fall risk and recommends automatic multifactorial assessment and intervention for all inpatients aged 65 years and older and those aged 50 to 64 with an underlying risk condition such as recent stroke. In care homes, CaHFRiS uses six items — MMSE below 17, impulsivity, reduced standing balance, walking-frame reliance, a prior-year fall, and antidepressant or hypnotic/anxiolytic use — with 6-month fall probability rising from zero (0 items) to 100% (six or more items) (p637).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p637",
+    "page": 637
+  },
+  {
+    "id": "ch43-study-recall-13",
+    "chapter": "43",
+    "front": "How much does community exercise reduce falls, what program features maximize benefit, and in which populations did exercise alone fail or cause harm?",
+    "back": "Across 64 RCTs, well-designed community exercise reduced falls by 23% — with larger effects from a high balance challenge and three or more hours per week of prescribed exercise — and rapid-stepping training cut falls by 52% (seven RCTs). Exercise alone works in Parkinson disease and cognitive impairment, but did not reduce falls in long-term stroke survivors or recently discharged older adults, where one home program increased falls by 43% (p638–639).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p638",
+    "page": 638
+  },
+  {
+    "id": "ch43-study-recall-14",
+    "chapter": "43",
+    "front": "Which visual interventions prevent falls, and which spectacle changes failed or increased falls?",
+    "back": "Expedited first-eye cataract surgery cut falls by 34% (second-eye 32%, not statistically significant; cohort benefit required cautious postoperative operated-eye lens updates less than ±0.75 diopter), single-lens distance glasses plus counseling cut all falls by 40% in regular multifocal wearers active outdoors, and targeted home safety modification cut falls by 41% in severe uncorrectable visual impairment. General spectacle-update trials showed no benefit or an approximate 50% increase in falls (p639–640).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p639",
+    "page": 639
+  },
+  {
+    "id": "ch43-study-recall-15",
+    "chapter": "43",
+    "front": "Compare the fall-prevention evidence for drug withdrawal alone, vitamin D by setting, occupational therapy home safety, podiatry, cognitive-behavioral therapy, and multifactorial delivery.",
+    "back": "Drug withdrawal alone did not significantly cut falls in a five-trial review (rate ratio 0.98), underscoring preventing initial psychotropic uptake. Vitamin D does not prevent falls in community-dwelling older adults (even if deficient) but may help RACF residents with low levels. OT home safety cuts falls by 21% overall (39% high-risk), multifaceted podiatry by 23% (27% in multifactorial programs), CBT alone has not prevented falls, and multifactorial community programs cut falls by 23% (43 trials) — working better when delivered directly rather than via routine primary-care referral (p639–641).",
+    "questionIds": [],
+    "recallKeys": [
+      "43s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p639",
+    "page": 639
   },
   {
     "id": "ch44-study-recall-1",
@@ -10510,6 +10874,32 @@
     "page": 826
   },
   {
+    "id": "ch58-study-recall-1",
+    "chapter": "58",
+    "front": "What are the characteristic EEG finding and neurotransmitter changes in delirium?",
+    "back": "EEG characteristically shows global functional derangement with generalized slowing of the cortical background (alpha) activity (p880). Neurotransmitter changes involve elevated brain dopaminergic function, reduced cholinergic function, or a relative imbalance between the two, while serotonin levels may be either increased or decreased (p881).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p880",
+    "page": 880
+  },
+  {
+    "id": "ch58-study-recall-2",
+    "chapter": "58",
+    "front": "What mortality multipliers are associated with delirium in the ICU and emergency department, and what fraction of cases do clinicians miss?",
+    "back": "ICU delirium carries a fourfold increased risk of in-hospital mortality and a sixfold increased risk at 6 months; emergency department delirium carries a sevenfold increased risk at 6 months. Clinicians fail to detect up to 70% to 85% of affected patients across settings (p880).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p880",
+    "page": 880
+  },
+  {
     "id": "ch58-study-recall-3",
     "chapter": "58",
     "front": "What are the CAM (Confusion Assessment Method)'s sensitivity and specificity?",
@@ -10521,6 +10911,136 @@
     "fromRecall": true,
     "anchor": "p880",
     "page": 880
+  },
+  {
+    "id": "ch58-study-recall-4",
+    "chapter": "58",
+    "front": "What are the five validated in-hospital precipitating factors for delirium, and what risk does each confer?",
+    "back": "Physical restraints, malnutrition, more than 3 medications added during the previous day (over 70% psychoactive), an indwelling bladder catheter, and any iatrogenic event—each independently confers a two- to fourfold increased risk with cumulative effects (p882).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p882",
+    "page": 882
+  },
+  {
+    "id": "ch58-study-recall-5",
+    "chapter": "58",
+    "front": "In what share of delirium cases do medications contribute, and what are the risk multipliers by drug class?",
+    "back": "Medications contribute in 30% or more of cases. Risk multipliers from prior studies: any psychoactive drug fourfold, 2 or more psychoactive drugs fivefold, sedative-hypnotics 3- to 12-fold, narcotics threefold, and anticholinergics 5- to 12-fold (p882).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p882",
+    "page": 882
+  },
+  {
+    "id": "ch58-study-recall-6",
+    "chapter": "58",
+    "front": "Which medication classes appear on the 2019 AGS Beers delirium list in Hazzard, and how did the 2023 Beers update modify opioids?",
+    "back": "Hazzard lists anticholinergics, antipsychotics, benzodiazepines, corticosteroids, H2-receptor antagonists (cimetidine, famotidine, nizatidine, ranitidine), meperidine, nonbenzodiazepine hypnotics (zolpidem, eszopiclone, zaleplon), and tricyclic antidepressants (p883). AGS Beers 2023 expands meperidine to opioids generally (while advising balanced multimodal pain management) and removes ranitidine.",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p883",
+    "page": 883
+  },
+  {
+    "id": "ch58-study-recall-7",
+    "chapter": "58",
+    "front": "How strongly does dementia predispose to delirium, and what are the 6-month resolution and 1-year cognitive outcomes after delirium?",
+    "back": "Dementia carries a two- to fivefold increased risk of delirium and is present in about two-thirds of cases (p881, p883). After delirium, symptoms generally persist for a month or more, as few as 20% attain complete resolution at 6 months, and cognitive function remains affected for up to 1 year with increased risk of incident dementia (p884).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p881",
+    "page": 881
+  },
+  {
+    "id": "ch58-study-recall-8",
+    "chapter": "58",
+    "front": "Which motor subtype of delirium is most common in older adults and carries the poorer prognosis?",
+    "back": "The hypoactive form (lethargy and reduced psychomotor functioning) is more common in older adults, is often misattributed to low mood or fatigue, and carries an overall poorer prognosis (p883).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p883",
+    "page": 883
+  },
+  {
+    "id": "ch58-study-recall-9",
+    "chapter": "58",
+    "front": "What are the two questions of the UB-2 screen, and what score on the 4AT suggests possible delirium?",
+    "back": "The UB-2 asks (1) the day of the week and (2) the months of the year backward starting with December (1 or both wrong is positive and triggers the 3D-CAM). The 4AT ranges from 0 to 12, with a score of 4 or higher suggesting possible delirium (p884).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p884",
+    "page": 884
+  },
+  {
+    "id": "ch58-study-recall-10",
+    "chapter": "58",
+    "front": "What digit-span results indicate inattention, and when are lumbar puncture, brain imaging, and EEG indicated in delirium?",
+    "back": "Inattention on digit span is inability to repeat 5 digits forward or 3 digits backward. LP, CT/MRI, and EEG are indicated in fewer than 5% to 10% of cases: LP for febrile delirium with suspected meningitis or encephalitis; CT/MRI for new focal neurologic signs, head trauma, or no other identifiable cause; and EEG (17% false-negative, 22% false-positive) mainly for subclinical seizures or nonorganic psychiatric differentiation (p885).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p885",
+    "page": 885
+  },
+  {
+    "id": "ch58-study-recall-11",
+    "chapter": "58",
+    "front": "Which clinical feature best separates delirium from acute psychosis, and how do hallucinations differ between them?",
+    "back": "Level of consciousness cleanly separates them—altered (lethargic to hyperalert) in delirium versus normal in acute psychosis (whereas attention overlaps as impaired vs. variable). Hallucinations are usually visual in delirium (perceptual disturbances occur in about 15%) and usually auditory and more complex in acute psychosis (p886).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p886",
+    "page": 886
+  },
+  {
+    "id": "ch58-study-recall-12",
+    "chapter": "58",
+    "front": "What are the three components of Hazzard's nonpharmacologic sleep protocol, and how much did it reduce hospital sleeping-medication use?",
+    "back": "(1) A glass of warm milk or herbal tea, (2) relaxation music or tapes, and (3) a back massage; it reduced sleeping-medication use from 54% to 31% in a hospital environment (p889).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p889",
+    "page": 889
+  },
+  {
+    "id": "ch58-study-recall-13",
+    "chapter": "58",
+    "front": "What are Hazzard's haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?",
+    "back": "Start haloperidol at 0.25 mg PO/IM/IV every 30 minutes after rechecking vitals, titrating to an awake, manageable clinical endpoint (most antipsychotic-naïve older adults should require no more than 2.5 mg total load, not an absolute ceiling), followed by one-half the load divided over 24 hours and tapered over 48 hours (IV only in monitored settings). Atypical 24-hour ceilings: quetiapine 12.5 mg start / 25 mg max; olanzapine 2.5 mg start / 10 mg max; risperidone 0.25–0.5 mg start / 1.5 mg max (p889).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p889",
+    "page": 889
   },
   {
     "id": "ch58-study-recall-14",
@@ -10536,6 +11056,45 @@
     "page": 890
   },
   {
+    "id": "ch58-study-recall-15",
+    "chapter": "58",
+    "front": "When are benzodiazepines the treatment of choice in delirium, and what dose of lorazepam does Hazzard recommend for severe agitated delirium at the end of life?",
+    "back": "Benzodiazepines remain treatment of choice for delirium from seizures or alcohol- or medication-related withdrawal (p889). At the end of life (where delirium affects more than 80% / up to 83%), Hazzard recommends short-acting, easily titrated sedation as additional therapy for severe agitated delirium, naming lorazepam 0.5 to 1.0 mg PO, IV, or SQ (p890).",
+    "questionIds": [],
+    "recallKeys": [
+      "58s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p889",
+    "page": 889
+  },
+  {
+    "id": "ch59-study-recall-1",
+    "chapter": "59",
+    "front": "What global dementia prevalence, late-onset Alzheimer disease share, and median survival does Hazzard report?",
+    "back": "Hazzard cites standardized global dementia prevalence of 5% to 9% in adults older than 60, with more than 44 million people affected worldwide (projected to reach 115 million by 2050, doubling every 20 years); late-onset (sporadic) Alzheimer disease (onset after age 65) accounts for more than 95% of cases, and median survival from diagnosis is 7 to 10 years (pp893–894, p897, p901).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p893",
+    "page": 893
+  },
+  {
+    "id": "ch59-study-recall-2",
+    "chapter": "59",
+    "front": "Which three genes cause autosomal dominant familial Alzheimer disease, on which chromosomes do they lie, and what share of cases does each explain?",
+    "back": "Mutations in PSEN1 (chromosome 14, about 200 mutations) account for 78% of familial Alzheimer disease mutations, APP (chromosome 21, near the Down syndrome region; about 33 mutations) accounts for about 18% of younger-onset autosomal dominant cases, and PSEN2 (chromosome 1, about 22 mutations) accounts for about 4%; together, more than 250 mutations explain about 40% of familial cases and 0.5% of all Alzheimer disease (p897, p898, p900).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p897",
+    "page": 897
+  },
+  {
     "id": "ch59-study-recall-3",
     "chapter": "59",
     "front": "In the Framingham study, what percentage of APOE (apolipoprotein E) ε4 homozygotes developed AD (Alzheimer disease), versus heterozygotes and noncarriers?",
@@ -10547,6 +11106,97 @@
     "fromRecall": true,
     "anchor": "p895",
     "page": 895
+  },
+  {
+    "id": "ch59-study-recall-4",
+    "chapter": "59",
+    "front": "How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk in Hazzard, and when is genetic testing recommended?",
+    "back": "In Hazzard's estimates, at least one APOE ε4 allele (chromosome 19) raises Alzheimer disease risk about fourfold and two copies about 12-fold, whereas ε2 is protective (p895, p898). Routine clinical APOE ε4 testing is not recommended (outside risk counseling before anti-amyloid antibody therapy), and PSEN1, PSEN2, or APP testing is reserved for specialists evaluating suspected familial disease (p906).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p895",
+    "page": 895
+  },
+  {
+    "id": "ch59-study-recall-5",
+    "chapter": "59",
+    "front": "What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?",
+    "back": "Hazzard reports relative risks of 1.60 for midlife obesity and 1.82 for physical inactivity, a twofold risk after moderate traumatic brain injury and fourfold risk after severe traumatic brain injury with loss of consciousness (in longitudinal studies of World War II veterans), a pooled odds ratio of 1.65 for late-life depression (with more than 30% of Alzheimer disease patients developing depression), and a pooled relative risk of 1.80 for low education (p896, p897).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p896",
+    "page": 896
+  },
+  {
+    "id": "ch59-study-recall-6",
+    "chapter": "59",
+    "front": "What are the three components of the 2012 NIA-AA neuropathologic ABC score, and how often does sporadic cerebral amyloid angiopathy co-occur with Alzheimer disease?",
+    "back": "The 2012 National Institute on Aging–Alzheimer's Association ABC score combines Amyloid plaque score (Thal), Braak neurofibrillary tangle stage, and CERAD neuritic plaque score to grade autopsy change as none, low, intermediate, or high (p899). Sporadic cerebral amyloid angiopathy co-occurs in 80% to 90% of Alzheimer disease patients and is reported separately from the ABC score (p898, p899).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p899",
+    "page": 899
+  },
+  {
+    "id": "ch59-study-recall-7",
+    "chapter": "59",
+    "front": "What distinguishes subjective cognitive decline, mild cognitive impairment, and all-cause dementia in the NIA-AA clinical criteria?",
+    "back": "In subjective cognitive decline, the person reports persistent decline while standardized cognitive tests remain normal and daily function stays intact (p907). In mild cognitive impairment, there is cognitive concern and objective impairment in 1 or more domains, but independence in daily function is preserved (p896). In all-cause dementia, decline affects at least 2 of 5 domains, interferes with work or usual daily activities, and is not explained by delirium or a major psychiatric disorder (p895).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p907",
+    "page": 907
+  },
+  {
+    "id": "ch59-study-recall-8",
+    "chapter": "59",
+    "front": "How common is mild cognitive impairment in older adults, what is its annual progression rate to dementia, and how does subtype affect trajectory?",
+    "back": "Mild cognitive impairment occurs in up to 15% to 20% of older adults and progresses to Alzheimer disease or another dementia at approximately 12% to 15% per year; amnestic mild cognitive impairment is more likely to progress to Alzheimer disease, whereas nonamnestic mild cognitive impairment may be more likely to progress to frontotemporal dementia, dementia with Lewy bodies, or vascular dementia (p907).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p907",
+    "page": 907
+  },
+  {
+    "id": "ch59-study-recall-9",
+    "chapter": "59",
+    "front": "Which clinical features distinguish frontotemporal dementia and dementia with Lewy bodies from Alzheimer disease?",
+    "back": "Frontotemporal dementia presents insidiously with early behavioral disinhibition, apathy, loss of empathy, perseveration, and hyperorality (frontal predominance) or early prominent language deficits (temporal predominance), chiefly impairing executive tasks while relatively sparing memory and visuospatial skills; dementia with Lewy bodies features fluctuating cognition, attention, and alertness, prominent visuospatial and executive deficits, recurrent well-formed visual hallucinations, parkinsonism, falls and syncope, rapid eye movement (REM) sleep behavior disorder, and neuroleptic sensitivity (p908).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p908",
+    "page": 908
+  },
+  {
+    "id": "ch59-study-recall-10",
+    "chapter": "59",
+    "front": "Which routine laboratory tests and brain imaging does Hazzard recommend for a patient with documented cognitive impairment?",
+    "back": "Hazzard recommends vitamin B12, folate, thyroid-stimulating hormone (TSH), 25-hydroxyvitamin D, complete blood count, electrolytes/basic metabolic profile, and liver enzymes—adding HIV and syphilis testing for atypical features or risk factors and thiamine in assumed heavy alcohol use—along with a brain CT or MRI (p903, p906).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p903",
+    "page": 903
   },
   {
     "id": "ch59-study-recall-11",
@@ -10562,6 +11212,97 @@
     "page": 911
   },
   {
+    "id": "ch59-study-recall-12",
+    "chapter": "59",
+    "front": "What response should families expect from cholinesterase inhibitors, how can gastrointestinal effects be eased, and which adverse effects trigger deprescribing?",
+    "back": "Although 18% to 48% of patients may improve cognitively, most plateau or decline more slowly, so families should expect delayed symptom progression rather than marked improvement (cholinesterase inhibitors are not shown to delay progression from mild cognitive impairment). Taking them with food can ease nausea, anorexia, and diarrhea, whereas bradycardia, atrioventricular nodal block, syncope, and unintentional weight loss are potentially serious triggers to deprescribe (p911).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p911",
+    "page": 911
+  },
+  {
+    "id": "ch59-study-recall-13",
+    "chapter": "59",
+    "front": "What are the renal dosing limits for galantamine and memantine, and how is oral rivastigmine converted to the transdermal patch?",
+    "back": "For galantamine, cap the dose at 16 mg daily in moderate renal or hepatic impairment (creatinine clearance 9 to 59 mL/min) and avoid if creatinine clearance is below 9 mL/min (p912). For memantine in severe renal impairment (creatinine clearance 5 to 29 mL/min), target 5 mg twice daily (or extended-release 14 mg once daily) (p913, p914). When switching oral rivastigmine to the patch the next day, patients taking less than 6 mg daily switch to the 4.6 mg per 24 hours patch, and those taking 6 to 12 mg daily switch to the 9.5 mg per 24 hours patch (p913).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p912",
+    "page": 912
+  },
+  {
+    "id": "ch59-study-recall-14",
+    "chapter": "59",
+    "front": "For which stage of Alzheimer disease is memantine approved, what does Hazzard say about combining it with a cholinesterase inhibitor, and when may it be used first-line?",
+    "back": "Memantine (an uncompetitive N-methyl-D-aspartate [NMDA] receptor antagonist) is approved for moderate-to-severe Alzheimer disease; Hazzard notes that combining it with a cholinesterase inhibitor in moderate-to-severe disease has not been shown superior to either agent alone for cognition, function, or behavior, and allows memantine first-line when cholinesterase inhibitors are not tolerated because of gastrointestinal effects or bradycardia (p911).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p911",
+    "page": 911
+  },
+  {
+    "id": "ch59-study-recall-15",
+    "chapter": "59",
+    "front": "What did SPRINT-MIND show for intensive blood pressure control, and what are Hazzard's triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?",
+    "back": "In SPRINT-MIND, a systolic goal below 120 mm Hg versus below 140 mm Hg reduced incident mild cognitive impairment by 19% (p915). Recommend 24-hour supervision once a patient cannot identify what to do in an emergency, consider discontinuing cholinesterase inhibitors and/or memantine when the patient can no longer engage meaningfully in social interactions or participate in self-care, and avoid feeding tubes in advanced Alzheimer disease because they do not prolong survival, improve comfort, or reduce pressure sores, infection, or aspiration (p916).",
+    "questionIds": [],
+    "recallKeys": [
+      "59s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p915",
+    "page": 915
+  },
+  {
+    "id": "ch60-study-recall-1",
+    "chapter": "60",
+    "front": "How common are neuropsychiatric symptoms (NPS) in dementia, which three are most common, and what defines mild behavioral impairment (MBI)?",
+    "back": "NPS occur in up to 98% of dementia patients over the course of illness, with depression, apathy, and anxiety most common. MBI is late-life onset of NPS of any severity lasting more than 6 months in a person without dementia and not attributable to another concurrent psychiatric disorder (p919).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p919",
+    "page": 919
+  },
+  {
+    "id": "ch60-study-recall-2",
+    "chapter": "60",
+    "front": "Which brief informant tool quantifies NPS in clinic, how many domains does it cover, and what key history element separates dementia behaviors from delirium?",
+    "back": "The Neuropsychiatric Inventory-Questionnaire (NPI-Q) is a brief self-administered informant screen covering 12 NPS domains plus informant distress (p922). Time course from a reliable informant separates the syndromes: years of gradual decline fit dementia, whereas an acute onset over hours to days with a fluctuating course warrants ruling out delirium first (p922–p923).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p922",
+    "page": 922
+  },
+  {
+    "id": "ch60-study-recall-3",
+    "chapter": "60",
+    "front": "Which non-obvious medications appear on Hazzard's anticholinergic and delirium-risk list, and which Parkinson drugs worsen psychosis?",
+    "back": "Alongside classic anticholinergics, the delirium-risk list includes digoxin, furosemide, metoclopramide, ranitidine, dipyridamole, and theophylline (p922). In Parkinson disease, anticholinergics, amantadine, dopaminergic agents, and COMT inhibitors can exacerbate visual hallucinations and delusions (p922, p924).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p922",
+    "page": 922
+  },
+  {
     "id": "ch60-study-recall-4",
     "chapter": "60",
     "front": "How common are psychotic symptoms in AD (Alzheimer disease) versus in dementia with Lewy bodies or Parkinson disease dementia?",
@@ -10573,6 +11314,136 @@
     "fromRecall": true,
     "anchor": "p923",
     "page": 923
+  },
+  {
+    "id": "ch60-study-recall-5",
+    "chapter": "60",
+    "front": "How does depression often present atypically in dementia, and what hallucination feature best distinguishes dementia with Lewy bodies (DLB) from Alzheimer disease?",
+    "back": "Depression affects up to 50% of dementia patients and is more likely to present with agitation, irritability, and anxiety than in cognitively intact older adults (p923). Well-formed visual hallucinations (people, animals, or objects) are more common in DLB than AD and may be the most clinically useful feature distinguishing the two; try a cholinesterase inhibitor first and avoid dopamine-blocking antipsychotics (p923–p924, p928).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p923",
+    "page": 923
+  },
+  {
+    "id": "ch60-study-recall-6",
+    "chapter": "60",
+    "front": "What does DICE stand for, and what belongs in the Investigate step?",
+    "back": "DICE stands for Describe, Investigate, Create, and Evaluate. In Investigate, the clinician examines the patient and looks for modifiable causes — delirium, pain, undiagnosed medical conditions (such as dehydration, infection, and constipation), medication side effects, psychiatric comorbidity, poor sleep hygiene, sensory impairment, fear/boredom, environmental factors, and unmet needs (p924).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p924",
+    "page": 924
+  },
+  {
+    "id": "ch60-study-recall-7",
+    "chapter": "60",
+    "front": "What were the unmet-need rates in MIND at Home, and what caregiver strategies help with delusions/hallucinations and task overwhelm?",
+    "back": "In MIND at Home, 99% of community-dwelling dementia patients and 97% of caregivers had unmet needs (p924). For delusions or hallucinations, go along with the patient's point of view rather than arguing and ignore non-distressing symptoms; for task overwhelm, offer no more than two choices at a time and one- or two-step verbal commands (p926).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p924",
+    "page": 924
+  },
+  {
+    "id": "ch60-study-recall-8",
+    "chapter": "60",
+    "front": "What are the three exceptions allowing psychotropic medication before exhausting nonpharmacologic strategies?",
+    "back": "The three exceptions are: (1) clear-cut major depression; (2) psychosis causing harm or with significant potential of harm to self or others; and (3) aggression causing harm or risk of harm to self or others (p925).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p925",
+    "page": 925
+  },
+  {
+    "id": "ch60-study-recall-9",
+    "chapter": "60",
+    "front": "What are the APA antipsychotic trial duration, tapering, follow-up, and long-acting injectable rules cited in Hazzard?",
+    "back": "If there is no clinically significant response after a 4-week trial at an adequate dose, taper and withdraw the antipsychotic; reassess symptoms at least monthly during tapering and for at least 4 months after stopping, and avoid long-acting injectables unless treating a co-occurring chronic psychotic disorder (p927–p928).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p927",
+    "page": 927
+  },
+  {
+    "id": "ch60-study-recall-10",
+    "chapter": "60",
+    "front": "How does antipsychotic mortality behave over time and dose, and what did CATIE-AD show at 36 weeks?",
+    "back": "The black-box mortality warning covers both typical and atypical antipsychotics; mortality risk is highest soon after initiation, appears dose-dependent, and is higher with haloperidol than atypicals in retrospective cohorts (p927). In CATIE-AD, 36 weeks of atypical antipsychotic therapy produced no functional gain while worsening cognition at a magnitude equal to 1 year of deterioration on placebo (p928).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p927",
+    "page": 927
+  },
+  {
+    "id": "ch60-study-recall-11",
+    "chapter": "60",
+    "front": "What are the recommended daily dementia NPS doses and hallmark harms of risperidone, olanzapine, quetiapine, haloperidol, and clozapine?",
+    "back": "Risperidone 0.25–1 mg (dose-dependent EPS, cerebrovascular risk); olanzapine 2.5–10 mg (high weight gain/hyperglycemia/diabetes, anticholinergic at higher doses); quetiapine 12.5–150 mg (sedation, orthostasis, less likely to worsen parkinsonism); haloperidol 0.5–5 mg (high EPS, lowers seizure threshold, not first-line nonemergent); clozapine 6.25–75 mg (low EPS, agranulocytosis requiring weekly blood draws for the first 6 months) (p928).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p928",
+    "page": 928
+  },
+  {
+    "id": "ch60-study-recall-12",
+    "chapter": "60",
+    "front": "Why is citalopram capped at 20 mg/day above age 60, and why should paroxetine be avoided in older adults?",
+    "back": "Citalopram (start 5–10 mg, max 20 mg/day above age 60) causes dose-dependent QTc prolongation at doses above 20 mg (p929). Paroxetine has strong anticholinergic effects that increase delirium and urinary retention risk, plus a short half-life causing withdrawal symptoms (p929–p930).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p929",
+    "page": 929
+  },
+  {
+    "id": "ch60-study-recall-13",
+    "chapter": "60",
+    "front": "Which antidepressants list hyponatremia/SIADH in Hazzard, and what are the therapeutic serum windows of nortriptyline and desipramine?",
+    "back": "Hazzard lists hyponatremia/SIADH for every SSRI and SNRI (and neither mirtazapine nor bupropion, though current Beers Criteria include mirtazapine and TCAs while excluding bupropion) (p929). Therapeutic serum windows are 50–150 ng/mL for nortriptyline and 150–300 ng/mL for desipramine (p929).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p929",
+    "page": 929
+  },
+  {
+    "id": "ch60-study-recall-14",
+    "chapter": "60",
+    "front": "What is the evidence for valproate, carbamazepine, cholinesterase inhibitors/memantine, and stimulants in dementia NPS?",
+    "back": "Valproate is ineffective for dementia agitation and poorly tolerated; carbamazepine helped in one small antipsychotic-resistant RCT (n = 51) but is a potent hepatic enzyme inducer with marrow-toxicity risk (p930). Cholinesterase inhibitors and memantine modestly reduce NPS emergence (combination superior to monotherapy) and suit chronic but not acute severe NPS; for AD apathy, methylphenidate helped in 6- and 12-week RCTs whereas modafinil did not (p931).",
+    "questionIds": [],
+    "recallKeys": [
+      "60s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p930",
+    "page": 930
   },
   {
     "id": "ch60-study-recall-15",
@@ -10588,10 +11459,101 @@
     "page": 931
   },
   {
+    "id": "ch61-study-recall-1",
+    "chapter": "61",
+    "front": "What are the six independent motor features of parkinsonism, and which one is central?",
+    "back": "Parkinsonism is a variable combination of six motor features: bradykinesia (appendicular or axial), rest tremor, rigidity, loss of postural reflexes, flexed posture, and freezing of gait. Bradykinesia is the most central element and reflects loss of dopaminergic neurons in the substantia nigra pars compacta (p935).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p935",
+    "page": 935
+  },
+  {
+    "id": "ch61-study-recall-2",
+    "chapter": "61",
+    "front": "How common is Parkinson disease after age 60, what is its sex ratio, and what proportion is sporadic?",
+    "back": "Incidence rises from 4.5 to 19 per 100,000 person-years overall to 27.2 to 107.2 per 100,000 person-years after age 60, with prevalence rising from 100 to 200 per 100,000 overall to more than 1 in 100 (an estimated 1% to 2%) after age 60 (pp935–936). Parkinson disease is about 1.5 times as common in men as in women (p936), and more than 90% of cases are sporadic (p937).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p935",
+    "page": 935
+  },
+  {
+    "id": "ch61-study-recall-3",
+    "chapter": "61",
+    "front": "How does nigrostriatal terminal loss in Parkinson disease differ from normal aging, and what do Braak stages 1–2, 3, and 5–6 represent?",
+    "back": "Normal aging loses an estimated 0.5% to 1% of nigrostriatal nerve terminals per year after the third decade in a mild, diffuse pattern, whereas Parkinson disease preferentially targets the posterior and dorsal putamen, with more than 60% to 80% of posterior-putaminal terminals lost by motor onset (p938). In the six-stage Braak model, stages 1–2 involve the medulla and olfactory tubercle (premotor olfactory, sleep, and autonomic symptoms), stage 3 involves the substantia nigra (onset of motor features; Braak 2004 places nigral changes in stages 3–4), and stages 5–6 involve the cortex (cognitive impairment and dementia) (p939).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p938",
+    "page": 938
+  },
+  {
+    "id": "ch61-study-recall-4",
+    "chapter": "61",
+    "front": "What are the three most helpful clinical clues to an alternative cause of parkinsonism, and which motor features respond best versus poorly to levodopa?",
+    "back": "The three most helpful clues pointing away from idiopathic Parkinson disease are symmetric onset, lack of a substantial response to adequate levodopa, and absence of rest tremor (less specific) (p939). Bradykinesia (especially fine distal dexterity) and limb rigidity respond best to levodopa, rest tremor responds variably, and axial features such as hypophonia, dysphagia, and postural instability are often medication-refractory because of nondopaminergic injury (p939).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p939",
+    "page": 939
+  },
+  {
+    "id": "ch61-study-recall-5",
+    "chapter": "61",
+    "front": "What are the four supportive criteria in the 2015 Movement Disorders Society (MDS) criteria, and how do the UK Brain Bank and Gelb criteria differ on postural instability?",
+    "back": "Across all three criteria sets, bradykinesia is required and alternative causes should be excluded. The 2015 MDS criteria for clinically established Parkinson disease require no exclusion criterion, bradykinesia, and at least two of four supportive criteria: a levodopa treatment response, levodopa-induced dyskinesia, rest tremor, and olfactory loss or cardiac sympathetic denervation (p940). The UK Brain Bank criteria include postural instability as an inclusion criterion, whereas the Gelb criteria deemphasize postural instability and emphasize asymmetric motor onset (pp939–940).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p940",
+    "page": 940
+  },
+  {
+    "id": "ch61-study-recall-6",
+    "chapter": "61",
+    "front": "What can dopamine transporter single-photon emission computed tomography (DaT SPECT) distinguish, and what can it not distinguish?",
+    "back": "DaT SPECT (I-123 ioflupane) confirms nigrostriatal dopaminergic terminal loss and is approved to distinguish essential tremor (where uptake is normal) from Parkinson disease in patients with atypical tremor; it can also help separate Parkinson disease from drug-induced parkinsonism (pp940–941). It cannot differentiate Parkinson disease from other neurodegenerative parkinsonisms such as progressive supranuclear palsy, multiple system atrophy, or dementia with Lewy bodies, because all of them reduce striatal uptake (pp940–941).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p940",
+    "page": 940
+  },
+  {
+    "id": "ch61-study-recall-7",
+    "chapter": "61",
+    "front": "What signature clinical and magnetic resonance imaging (MRI) features distinguish progressive supranuclear palsy (PSP), multiple system atrophy (MSA), and corticobasal syndrome (CBS)?",
+    "back": "PSP (tauopathy) presents with early falls in the first year, supranuclear downgaze palsy and slowed vertical saccades, symmetric axial/neck rigidity, frontal cognitive deficits, and the sagittal MRI hummingbird sign (p941, p943). MSA (glial alpha-synuclein inclusions; mean ~5 years to severe disability) causes severe early autonomic failure (orthostatic hypotension, bladder/erectile dysfunction), cerebellar ataxia (MSA-C), life-threatening nocturnal laryngeal stridor, typically spared cognition, and the axial brainstem MRI hot cross bun sign (pp941–943). CBS (tauopathy; an exception to asymmetry favoring PD) shows asymmetric rigidity or dystonia, limb myoclonus, alien-limb phenomenon, apraxia, cortical sensory loss, and focal parietofrontal atrophy on MRI (p941, p943).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p941",
+    "page": 941
+  },
+  {
     "id": "ch61-study-recall-8",
     "chapter": "61",
-    "front": "What is the \"1-year rule\" used to distinguish PDD (Parkinson disease dementia) from DLB (dementia with Lewy bodies)?",
-    "back": "In PDD, established motor parkinsonism begins more than one year before dementia. Dementia before, together with, or within one year after parkinsonism fits the DLB timing convention (p939, DLB Consortium 2017).",
+    "front": "What is the \"1-year rule\" used to distinguish Parkinson disease dementia (PDD) from dementia with Lewy bodies (DLB), and what defines probable DLB?",
+    "back": "In PDD, established motor parkinsonism begins more than 1 year before dementia, whereas dementia preceding, accompanying, or beginning within 1 year of motor onset fits DLB (p939; DLB Consortium 2017). Under the 2017 criteria, probable DLB requires progressive dementia plus at least two of four core features—parkinsonism, cognitive fluctuations, rapid eye movement (REM) sleep behavior disorder, or recurrent visual hallucinations—or one core feature plus an indicative biomarker (abnormal DaT SPECT, polysomnography-confirmed REM sleep behavior disorder, or cardiac sympathetic denervation on myocardial scintigraphy); neuroleptic sensitivity is supportive, not required (pp941–942).",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-8"
@@ -10601,10 +11563,36 @@
     "page": 939
   },
   {
+    "id": "ch61-study-recall-9",
+    "chapter": "61",
+    "front": "Why does Hazzard favor levodopa over dopamine agonists after age 70, and which adverse effects are more common with dopamine agonists?",
+    "back": "Levodopa is the most powerful oral antiparkinsonian drug and is safer than dopamine agonists in patients older than 70 years, because dopamine agonists more frequently cause hallucinations, confusion, and psychosis in older adults (pp943–944). Although agonists cause fewer dyskinesias and less wearing-off than levodopa, they are more likely to cause sudden sleep attacks (including while driving), daytime somnolence, ankle edema, and partly dose-dependent impulse control disorders (compulsive gambling, shopping, binge eating, and hypersexuality) that typically require lowering or stopping the agonist (p944, p946).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p943",
+    "page": 943
+  },
+  {
+    "id": "ch61-study-recall-10",
+    "chapter": "61",
+    "front": "How is levodopa wearing-off defined and treated, and how does management differ for peak-dose versus diphasic dyskinesia?",
+    "back": "Wearing-off is defined as an adequate levodopa dose that does not last at least 6 hours (p944); management includes shortening the dosing interval (often simplest), adding a catechol-O-methyltransferase (COMT) inhibitor (entacapone 200 mg with each levodopa dose or once-daily opicapone), adding a monoamine oxidase type B (MAO-B) inhibitor, dopamine agonist, or once-daily istradefylline, or using continuous duodenal levodopa infusion when six or more doses per day fail from poor gastric emptying (pp944–945). Peak-dose dyskinesia is managed by reducing each individual levodopa dose (often more frequently) or adding amantadine (p946), whereas diphasic dyskinesias occur at the start and end of a dose and predominantly affect the legs with mixed chorea and dystonia (p946).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p944",
+    "page": 944
+  },
+  {
     "id": "ch61-study-recall-11",
     "chapter": "61",
-    "front": "Which ergot dopamine agonists carry a fibrosis risk, and which one has been withdrawn from the US market?",
-    "back": "Pergolide, bromocriptine, and cabergoline carry a risk of cardiac valvulopathy and retroperitoneal, pleuropulmonary, or pericardial fibrosis, and pergolide has been withdrawn from the US market (p944).",
+    "front": "Which ergot dopamine agonists carry a fibrosis risk, and which one was withdrawn for valvular fibrosis?",
+    "back": "Pergolide, bromocriptine, and cabergoline carry a risk of cardiac valvulopathy and retroperitoneal, pleuropulmonary, or pericardial fibrosis and are not recommended; pergolide was withdrawn from the market for valvular fibrosis (p944).",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-11"
@@ -10612,6 +11600,58 @@
     "fromRecall": true,
     "anchor": "p944",
     "page": 944
+  },
+  {
+    "id": "ch61-study-recall-12",
+    "chapter": "61",
+    "front": "Why should antimuscarinics be avoided after age 70, and what is the geriatric safety caveat for antidyskinetic amantadine?",
+    "back": "Antimuscarinics (trihexyphenidyl and benztropine) have limited tremor efficacy, frequently cause cognitive impairment and hallucinations in older adults, and are linked to a higher risk of freezing of gait, so they should be avoided after age 70 (pp946–947). Hazzard lists immediate-release amantadine at 100 mg twice daily for anti-Parkinson effect and 100 to 200 mg twice daily (300 to 400 mg/day) for peak-dose dyskinesia, while noting confusion, hallucinations, livedo reticularis, and ankle edema are poorly tolerated in older adults (p944, p946); because amantadine is renally cleared, current prescribing information requires dose reduction in renal impairment and at age 65 or older.",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p946",
+    "page": 946
+  },
+  {
+    "id": "ch61-study-recall-13",
+    "chapter": "61",
+    "front": "What is the stepwise management of Parkinson disease psychosis, including the safe drug-withdrawal rule and antipsychotic selection?",
+    "back": "First consider reducing the total dopaminergic dose as tolerated and review all medicines that worsen encephalopathy (benzodiazepines, anticholinergics, opioids) (p946). If severe psychosis or acute delirium requires temporary withdrawal of antiparkinsonian drugs, taper stepwise over a 3-day period because abrupt levodopa withdrawal risks a neuroleptic-malignant-like syndrome (p946). Avoid typical and other atypical neuroleptics; start bedtime quetiapine (25 mg) or pimavanserin, and consider clozapine if they fail or hallucinations are frightening (1% to 2% agranulocytosis risk; Hazzard specifies weekly blood counts and stopping for leukopenia) (pp946–947).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p946",
+    "page": 946
+  },
+  {
+    "id": "ch61-study-recall-14",
+    "chapter": "61",
+    "front": "How are rapid eye movement (REM) sleep behavior disorder and depression managed differently in Parkinson disease?",
+    "back": "REM sleep behavior disorder stems from loss of normal REM skeletal-muscle paralysis and is managed by withdrawing precipitating antidepressants, securing bedroom safety, and giving bedtime clonazepam (0.5 to 2 mg) as the mainstay (with caution for cognition, falls, rebound anxiety, and dependence) or melatonin (less effective, may be tried first or combined); dopaminergic drugs probably have little or no effect (p947). Depression often precedes motor onset, can be a behavioral “off” symptom, and does not improve with lowering dopaminergic therapy; treat directly with SSRIs, SNRIs, bupropion, tricyclics (nortriptyline preferred over amitriptyline), low-dose mirtazapine, electroconvulsive therapy, or cognitive behavioral therapy (p945, p947).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p947",
+    "page": 947
+  },
+  {
+    "id": "ch61-study-recall-15",
+    "chapter": "61",
+    "front": "Who is a good versus poor candidate for deep brain stimulation (DBS), and how does focused ultrasound compare?",
+    "back": "DBS of the subthalamic nucleus or globus pallidus internus (FDA-approved 2002) is indicated for disabling motor fluctuations or dyskinesias or medication-refractory tremor (the exception to the rule that levodopa-unresponsive symptoms—such as postural instability and axial deficits—do not improve) (p949). Poor candidates include patients with significant speech, gait, or cognitive deficits, depression with suicidal ideation (which can worsen after surgery, including suicide risk), or atypical parkinsonisms (p949). Focused ultrasound avoids future pulse-generator replacements and programming but produces a permanent, nonprogrammable lesion (p949).",
+    "questionIds": [],
+    "recallKeys": [
+      "61s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p949",
+    "page": 949
   },
   {
     "id": "ch63-study-recall-1",
