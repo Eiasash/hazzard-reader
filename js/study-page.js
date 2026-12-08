@@ -338,7 +338,6 @@ window.HazzardStudyPage = (() => {
     "66s":[["#persistent-worry-in-a-resident-with-mild-dementia","#sorting-new-psychosis-by-its-time-course","#sorting-the-sleep-complaint-before-prescribing"],["#sorting-new-psychosis-by-its-time-course","#who-appears-in-the-epidemiologic-figures","#psychotic-syndromes-and-diagnostic-error"]],
     "74s":[["#from-silent-plaque-to-acute-coronary-syndrome","#revascularization-frailty-and-recovery","#stable-chest-pressure-and-the-choice-of-test"]],
     "75s":[["#other-valve-decisions","#summary","#anticoagulation-and-endocarditis-prophylaxis"]],
-    "76s":[["#transthyretin-cardiac-amyloidosis","#device-therapy","#prognosis-amp-end-of-life"]],
     "78s":[["#bilateral-gaiter-pigmentation-and-venous-duplex","#lipid-lowering-in-later-life","#summary"],["#lipid-lowering-in-later-life","#abdominal-aortic-aneurysm","#carotid-stenosis-after-a-tia-or-an-incidental-bruit"]],
     "85s":[["#ulcer-treatment-and-bleeding-decisions","#when-reflux-is-severe-but-heartburn-is-modest","#h-pylori-establish-active-infection-and-document-clearance"],["#reflux-despite-acid-suppression","#when-reflux-is-severe-but-heartburn-is-modest","#what-each-investigation-contributes"]],
     "86s":[["#pancreatic-reserve-and-acute-pain","#interpreting-liver-tests-and-pharmacology-in-an-older-patient","#from-loss-of-pancreatic-reserve-to-clinically-important-disease"],["#a-painful-gallbladder-in-a-frail-patient","#interpreting-liver-tests-and-pharmacology-in-an-older-patient","#stones-duct-imaging-and-source-control"]],
