@@ -11247,7 +11247,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Palliative care for end-stage heart failure with cardiorenal syndrome, once dialysis is declined, aims at comfort: treat what distresses the patient and drop what merely produces numbers. Constipation is reported in up to 70% to 100% of patients receiving palliative care; it follows predictably from opioids given for pain or breathlessness, from inactivity and from poor intake, and left untreated it causes pain, vomiting and delirium. **Ask about bowel function regularly and start a laxative preemptively whenever an opioid or another constipating drug is used.**\n\nAn 87-year-old with anasarca and cardiorenal syndrome on comfort care is immobile, eats little and is likely to receive opioids for breathlessness or pain, the setting in which constipation is common and easily missed. Daily questioning about stools is cheap, relieves suffering and changes management.\n\n**A. Intravenous furosemide is not palliative.** Diuresis with furosemide is indicated for pulmonary edema from heart failure and is part of relieving breathlessness; a diuretic given for comfort is palliative treatment whatever the route.\n**B. Daily questioning about constipation.** Right: establish usual bowel habits and ask about changes such as reduced frequency or bloating; whenever opioids are started, laxatives are started with them.\n**C. Morphine as the analgesic of choice.** Morphine's active metabolites are cleared by the kidney: morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, myoclonus), and morphine-6-glucuronide elimination is impaired in renal failure. With cardiorenal syndrome it is a poor first choice.\n**D. Daily renal function and electrolytes.** When little time is left, every test is weighed by whether its result would change care. She declined dialysis, so daily creatinine and potassium would add needle sticks without altering a comfort plan.\n\nTrap: palliative does not mean stopping every active treatment; intravenous diuretics are comfort treatment here, while daily blood tests are not.\n\nReference · Hazzard 8e, pp. 386, 1074–1075. Harrison 22e, pp. 82–83.",
+    "explanation": "Palliative care for end-stage heart failure with cardiorenal syndrome, once dialysis is declined, aims at comfort: treat what distresses the patient and drop what merely produces numbers. Constipation is reported in up to 70% to 100% of patients receiving palliative care; it follows predictably from opioids given for pain or breathlessness, from inactivity and from poor intake, and left untreated it causes pain, vomiting and delirium. **Ask about bowel function regularly and start a laxative preemptively whenever an opioid or another constipating drug is used.**\n\nAn 87-year-old with anasarca and cardiorenal syndrome on comfort care is immobile, eats little and is likely to receive opioids for breathlessness or pain, the setting in which constipation is common and easily missed. Daily questioning about stools is cheap, relieves suffering and changes management.\n\n**A. Intravenous furosemide is not palliative.** Diuresis with furosemide is indicated for pulmonary edema from heart failure and is cause-directed relief of breathlessness; a diuretic given for comfort is palliative treatment whatever the route. Palliative care drops treatments whose burden outweighs the relief they bring, not treatments that relieve.\n**B. Daily questioning about constipation.** Right: establish usual bowel habits and ask about changes such as reduced frequency or bloating; whenever opioids are started, laxatives are started with them.\n**C. Morphine as the analgesic of choice.** Morphine's active metabolites are cleared by the kidney: morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, myoclonus), and morphine-6-glucuronide elimination is impaired in renal failure. Morphine is a standard strong opioid when kidney function is adequate; with cardiorenal syndrome it is a poor first choice, and switching to a structurally different opioid clears the excitatory signs.\n**D. Daily renal function and electrolytes.** When little time is left, every test is weighed by whether its result would change care. She declined dialysis, so daily creatinine and potassium would add needle sticks without altering a comfort plan; daily monitoring belongs to a plan that would act on the results, such as dialysis or active correction.\n\nTrap: palliative does not mean stopping every active treatment; intravenous diuretics are comfort treatment here, while daily blood tests are not.\n\nReference · Hazzard 8e, pp. 386, 1074–1075, Table 28-1. Harrison 22e, pp. 82–83. FDA label (MS Contin), 2026. Smith MT, Clin Exp Pharmacol Physiol 2000;27:524–528.",
     "ref": "Hazzard 7e · p. 864-865",
     "images": [],
     "topic": 28,
@@ -11270,7 +11270,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intravenous furosemide is not palliative.** Diuresis with furosemide is indicated for pulmonary edema from heart failure and is part of relieving breathlessness; a diuretic given for comfort is palliative treatment whatever the route."
+          "body": ". Intravenous furosemide is not palliative.** Diuresis with furosemide is indicated for pulmonary edema from heart failure and is cause-directed relief of breathlessness; a diuretic given for comfort is palliative treatment whatever the route. Palliative care drops treatments whose burden outweighs the relief they bring, not treatments that relieve."
         }
       ],
       [
@@ -11284,14 +11284,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Morphine as the analgesic of choice.** Morphine's active metabolites are cleared by the kidney: morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, myoclonus), and morphine-6-glucuronide elimination is impaired in renal failure. With cardiorenal syndrome it is a poor first choice."
+          "body": ". Morphine as the analgesic of choice.** Morphine's active metabolites are cleared by the kidney: morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, myoclonus), and morphine-6-glucuronide elimination is impaired in renal failure. Morphine is a standard strong opioid when kidney function is adequate; with cardiorenal syndrome it is a poor first choice, and switching to a structurally different opioid clears the excitatory signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Daily renal function and electrolytes.** When little time is left, every test is weighed by whether its result would change care. She declined dialysis, so daily creatinine and potassium would add needle sticks without altering a comfort plan."
+          "body": ". Daily renal function and electrolytes.** When little time is left, every test is weighed by whether its result would change care. She declined dialysis, so daily creatinine and potassium would add needle sticks without altering a comfort plan; daily monitoring belongs to a plan that would act on the results, such as dialysis or active correction."
         }
       ]
     ],
@@ -11320,7 +11320,7 @@
         ]
       },
       {
-        "text": "\nTrap: palliative does not mean stopping every active treatment; intravenous diuretics are comfort treatment here, while daily blood tests are not.\n\nReference · Hazzard 8e, pp. 386, 1074–1075. Harrison 22e, pp. 82–83."
+        "text": "\nTrap: palliative does not mean stopping every active treatment; intravenous diuretics are comfort treatment here, while daily blood tests are not.\n\nReference · Hazzard 8e, pp. 386, 1074–1075, Table 28-1. Harrison 22e, pp. 82–83. FDA label (MS Contin), 2026. Smith MT, Clin Exp Pharmacol Physiol 2000;27:524–528."
       }
     ]
   },
@@ -11340,7 +11340,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "Breathlessness near the end of life is a subjective symptom: it is measured by the patient's report, and oxygen saturation correlates poorly with it and rarely guides treatment. Management treats a reversible cause when the burden is acceptable, uses nonpharmacologic measures (a fan, breathing techniques, positioning, relaxation, anxiety management) alongside drugs from the start, and adds opioids for refractory dyspnea. Oxygen helps hypoxic patients; without hypoxemia, air through a nasal cannula relieved breathlessness as much as oxygen. **In advanced cancer, noninvasive ventilation reduced dyspnea and the morphine needed more than oxygen alone, though more patients stopped it because of mask intolerance and anxiety.**\n\nThis man has metastatic non-small cell lung cancer on a background of COPD and is breathless at a saturation of 92%. The question asks for a palliative principle, and the only statement that matches the evidence is that noninvasive ventilation can relieve the symptom; each of the others turns a reasonable practice into a rigid rule.\n\n**A. Oxygen only below 90%.** Saturation is rarely helpful in guiding end-of-life dyspnea treatment, which targets the sensation: in nonhypoxic patients air through a nasal cannula relieved breathlessness as much as oxygen, so a brief trial in the individual patient decides, and in hypoxic cancer patients oxygen helped more. A saturation threshold belongs to long-term oxygen for survival in stable COPD, where the indication is resting saturation 88% or less (89% or less with pulmonary hypertension, right heart failure or erythrocytosis), not 90%; it does not make oxygen the only measure for breathlessness.\n**B. Oxycodone as the drug of choice.** Opioids may help refractory dyspnea, but trial results are inconsistent and many studies used morphine; no single opioid is the drug of choice. A weak opioid can be started in a patient not yet on opioids, and morphine or another strong opioid used in one already taking them.\n**C. Relaxation only after drugs fail.** Nonpharmacologic measures, including relaxation and mindfulness, breathing techniques, a fan and anxiety management, have few side effects and are first-line alongside drugs, not a fallback; the anxiety that dyspnea provokes worsens the dyspnea in a vicious cycle.\n**D. Noninvasive ventilation.** In a multisite trial of 200 patients with advanced cancer (mean age 71), noninvasive ventilation reduced dyspnea faster and lowered morphine needs compared with oxygen. Its burden is the mask: more patients stopped it, mainly for mask intolerance and anxiety, so it is offered as a trial matched to the patient's goals.\n\nTrap: a reassuring saturation does not settle palliative oxygen or ventilation; the patient's breathlessness and goals do.\n\nReference · Hazzard 8e, pp. 1073–1075. Harrison 22e, pp. 83, 2256. Nava et al., Lancet Oncol 2013;14:219–227. Abernethy et al., Lancet 2010;376:784–793.",
+    "explanation": "Breathlessness near the end of life is subjective: the patient's report measures it, and oxygen saturation correlates poorly with it and rarely guides treatment. Management treats a reversible cause when the burden is acceptable, uses nonpharmacologic measures (a fan, breathing techniques, positioning, relaxation, anxiety management) alongside drugs from the start, and adds opioids for refractory dyspnea. Oxygen helps hypoxic patients; without hypoxemia, air through a nasal cannula relieved breathlessness as much as oxygen. **In advanced cancer, noninvasive ventilation may improve breathlessness: in a 200-patient trial it reduced dyspnea and the morphine needed more than oxygen alone, though more patients stopped it because of mask intolerance and anxiety.**\n\nThis man has metastatic non-small cell lung cancer with COPD and is breathless at a saturation of 92%. Only the noninvasive-ventilation statement matches the evidence; the others turn a reasonable practice into a rigid rule through 'only' or 'of choice'.\n\n**A. Oxygen only below 90%.** Tempting, because a saturation threshold does govern oxygen for hypoxemia: in cancer care oxygen should be available at a room-air saturation of 90% or less (not 'below 90%'), and long-term oxygen in stable COPD is given at a resting saturation of 88% or less (89% or less with pulmonary hypertension, right heart failure or erythrocytosis). Palliation targets the sensation instead: at 92% oxygen is not expected to beat air, yet in COPD it may still help without hypoxemia, so a brief trial judged by the patient's relief replaces a fixed cut-off, and hypoxic cancer patients did gain more from oxygen. The rule fits correcting hypoxemia, not palliating breathlessness.\n**B. Oxycodone as the drug of choice.** Opioids may help refractory dyspnea, but results are inconsistent and no opioid, morphine or oxycodone, has been shown to work better than another. Oxycodone is a reasonable strong opioid, not the drug of choice: a weak opioid can start in an opioid-naive patient, and morphine or another strong opioid is used in one already taking opioids, titrated to the reported breathlessness.\n**C. Relaxation only after drugs fail.** Reversed: relaxation and mindfulness, breathing techniques, a fan and anxiety management have few side effects and are first-line alongside drugs, and the anxiety that dyspnea provokes worsens it in a vicious cycle. What is added when first-line measures fail is an opioid.\n**D. Noninvasive ventilation.** In 200 patients with solid tumours, acute respiratory failure and a life expectancy under 6 months (mean age 71), it reduced dyspnea faster than oxygen, most in hypercapnic patients, and lowered morphine needs. Its burden is the mask: 11% stopped it, mainly for mask intolerance and anxiety, so it is a time-limited trial matched to the patient's goals, as palliative teams also use it in end-stage COPD.\n\nTrap: a reassuring saturation does not settle palliative oxygen or ventilation; the patient's breathlessness and goals do.\n\nReference · Hazzard 8e, pp. 1073–1075, 1262, 1264. Harrison 22e, pp. 83, 271, 510, 2256. Nava et al., Lancet Oncol 2013;14:219–227. Abernethy et al., Lancet 2010;376:784–793. GOLD 2027 Report, p. 92.",
     "ref": "Hazzard 7e · p. 865-866",
     "images": [],
     "topic": 28,
@@ -11364,34 +11364,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oxygen only below 90%.** Saturation is rarely helpful in guiding end-of-life dyspnea treatment, which targets the sensation: in nonhypoxic patients air through a nasal cannula relieved breathlessness as much as oxygen, so a brief trial in the individual patient decides, and in hypoxic cancer patients oxygen helped more. A saturation threshold belongs to long-term oxygen for survival in stable COPD, where the indication is resting saturation 88% or less (89% or less with pulmonary hypertension, right heart failure or erythrocytosis), not 90%; it does not make oxygen the only measure for breathlessness."
+          "body": ". Oxygen only below 90%.** Tempting, because a saturation threshold does govern oxygen for hypoxemia: in cancer care oxygen should be available at a room-air saturation of 90% or less (not 'below 90%'), and long-term oxygen in stable COPD is given at a resting saturation of 88% or less (89% or less with pulmonary hypertension, right heart failure or erythrocytosis). Palliation targets the sensation instead: at 92% oxygen is not expected to beat air, yet in COPD it may still help without hypoxemia, so a brief trial judged by the patient's relief replaces a fixed cut-off, and hypoxic cancer patients did gain more from oxygen. The rule fits correcting hypoxemia, not palliating breathlessness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Oxycodone as the drug of choice.** Opioids may help refractory dyspnea, but trial results are inconsistent and many studies used morphine; no single opioid is the drug of choice. A weak opioid can be started in a patient not yet on opioids, and morphine or another strong opioid used in one already taking them."
+          "body": ". Oxycodone as the drug of choice.** Opioids may help refractory dyspnea, but results are inconsistent and no opioid, morphine or oxycodone, has been shown to work better than another. Oxycodone is a reasonable strong opioid, not the drug of choice: a weak opioid can start in an opioid-naive patient, and morphine or another strong opioid is used in one already taking opioids, titrated to the reported breathlessness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Relaxation only after drugs fail.** Nonpharmacologic measures, including relaxation and mindfulness, breathing techniques, a fan and anxiety management, have few side effects and are first-line alongside drugs, not a fallback; the anxiety that dyspnea provokes worsens the dyspnea in a vicious cycle."
+          "body": ". Relaxation only after drugs fail.** Reversed: relaxation and mindfulness, breathing techniques, a fan and anxiety management have few side effects and are first-line alongside drugs, and the anxiety that dyspnea provokes worsens it in a vicious cycle. What is added when first-line measures fail is an opioid."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Noninvasive ventilation.** In a multisite trial of 200 patients with advanced cancer (mean age 71), noninvasive ventilation reduced dyspnea faster and lowered morphine needs compared with oxygen. Its burden is the mask: more patients stopped it, mainly for mask intolerance and anxiety, so it is offered as a trial matched to the patient's goals."
+          "body": ". Noninvasive ventilation.** In 200 patients with solid tumours, acute respiratory failure and a life expectancy under 6 months (mean age 71), it reduced dyspnea faster than oxygen, most in hypercapnic patients, and lowered morphine needs. Its burden is the mask: 11% stopped it, mainly for mask intolerance and anxiety, so it is a time-limited trial matched to the patient's goals, as palliative teams also use it in end-stage COPD."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Breathlessness near the end of life is a subjective symptom: it is measured by the patient's report, and oxygen saturation correlates poorly with it and rarely guides treatment. Management treats a reversible cause when the burden is acceptable, uses nonpharmacologic measures (a fan, breathing techniques, positioning, relaxation, anxiety management) alongside drugs from the start, and adds opioids for refractory dyspnea. Oxygen helps hypoxic patients; without hypoxemia, air through a nasal cannula relieved breathlessness as much as oxygen. **In advanced cancer, noninvasive ventilation reduced dyspnea and the morphine needed more than oxygen alone, though more patients stopped it because of mask intolerance and anxiety.**\n\nThis man has metastatic non-small cell lung cancer on a background of COPD and is breathless at a saturation of 92%. The question asks for a palliative principle, and the only statement that matches the evidence is that noninvasive ventilation can relieve the symptom; each of the others turns a reasonable practice into a rigid rule.\n"
+        "text": "Breathlessness near the end of life is subjective: the patient's report measures it, and oxygen saturation correlates poorly with it and rarely guides treatment. Management treats a reversible cause when the burden is acceptable, uses nonpharmacologic measures (a fan, breathing techniques, positioning, relaxation, anxiety management) alongside drugs from the start, and adds opioids for refractory dyspnea. Oxygen helps hypoxic patients; without hypoxemia, air through a nasal cannula relieved breathlessness as much as oxygen. **In advanced cancer, noninvasive ventilation may improve breathlessness: in a 200-patient trial it reduced dyspnea and the morphine needed more than oxygen alone, though more patients stopped it because of mask intolerance and anxiety.**\n\nThis man has metastatic non-small cell lung cancer with COPD and is breathless at a saturation of 92%. Only the noninvasive-ventilation statement matches the evidence; the others turn a reasonable practice into a rigid rule through 'only' or 'of choice'.\n"
       },
       {
         "options": [
@@ -11414,7 +11414,7 @@
         ]
       },
       {
-        "text": "\nTrap: a reassuring saturation does not settle palliative oxygen or ventilation; the patient's breathlessness and goals do.\n\nReference · Hazzard 8e, pp. 1073–1075. Harrison 22e, pp. 83, 2256. Nava et al., Lancet Oncol 2013;14:219–227. Abernethy et al., Lancet 2010;376:784–793."
+        "text": "\nTrap: a reassuring saturation does not settle palliative oxygen or ventilation; the patient's breathlessness and goals do.\n\nReference · Hazzard 8e, pp. 1073–1075, 1262, 1264. Harrison 22e, pp. 83, 271, 510, 2256. Nava et al., Lancet Oncol 2013;14:219–227. Abernethy et al., Lancet 2010;376:784–793. GOLD 2027 Report, p. 92."
       }
     ]
   },
@@ -24783,7 +24783,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Breathlessness can persist despite treatment of its cause and normal oxygenation. **Offer a fan, breathing techniques and other low-burden first-line measures** to help this woman remain alert.\n\n**A. Nasal oxygen superior.** Nasal oxygen and nasal air gave similar relief in nonhypoxemic patients.\n**B. Fan and breathing techniques.** These may reduce perceived breathlessness with little medication burden.\n**C. Morphine improves cognition.** It can relieve refractory dyspnea but may worsen alertness.\n**D. NIV is easier to tolerate.** A tight mask can provoke anxiety or discomfort.\n\nReference · Hazzard 8e, p. 1074.",
+    "explanation": "Breathlessness that persists after its reversible causes are treated is managed with measures layered by their burden. Nonpharmacologic approaches have few side effects, unlike morphine, and avoid polypharmacy; they include a fan, breathing techniques (pursed-lip breathing, prolonged exhalation, posture modification), mindfulness and relaxation, anxiety management and energy conservation. **For breathlessness without hypoxia, a fan and breathing techniques are first-line measures used alongside drugs, and nasal oxygen gives no more relief than nasal air.**\n\nThree clues point the same way: she is not hypoxic (against oxygen), she wants to stay alert (against sedating drugs) and her reversible causes are already treated (the remaining task is symptom relief at the lowest burden).\n\n**A. Oxygen better than air without hypoxia.** Reversed: in a study of nasal-cannula air versus nasal-cannula oxygen (median age 65), dyspnea relief did not differ when patients were not hypoxic, and a double-blind trial of 239 patients with life-limiting illness found the same. Oxygen gives more relief when the patient is hypoxic, as in two studies of hypoxic cancer patients.\n**B. Fans and breathing techniques first-line.** Right: a fan, pursed-lip breathing, prolonged exhalation, posture change, relaxation and energy conservation reduce the sensation of breathlessness with few side effects and no added drugs, and they start alongside any drug treatment rather than after it fails.\n**C. Morphine improves cognition.** Reversed: opioids may relieve refractory dyspnea, but in older adults they are associated with decreased mental functioning, which some patients will not accept despite better breathing. An opioid trial fits a patient whose refractory breathlessness matters more to her than a possible loss of alertness.\n**D. NIV better tolerated than oxygen.** Reversed: in a 200-patient trial in advanced cancer (mean age 71), noninvasive ventilation (NIV) relieved dyspnea and lowered morphine needs more than oxygen, but more patients stopped it, mainly because of mask intolerance and anxiety. NIV fits a time-limited trial in a patient who can cooperate with the mask and accepts its burden.\n\nTrap: 'not hypoxic' is the clue against oxygen and 'wants to remain alert' the clue against morphine; the low-burden measures fit both.\n\nReference · Hazzard 8e, p. 1074. Abernethy AP et al., Lancet 2010;376:784–793. Nava S et al., Lancet Oncol 2013;14:219–227.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 28,
@@ -24804,34 +24804,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nasal oxygen superior.** Nasal oxygen and nasal air gave similar relief in nonhypoxemic patients."
+          "body": ". Oxygen better than air without hypoxia.** Reversed: in a study of nasal-cannula air versus nasal-cannula oxygen (median age 65), dyspnea relief did not differ when patients were not hypoxic, and a double-blind trial of 239 patients with life-limiting illness found the same. Oxygen gives more relief when the patient is hypoxic, as in two studies of hypoxic cancer patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fan and breathing techniques.** These may reduce perceived breathlessness with little medication burden."
+          "body": ". Fans and breathing techniques first-line.** Right: a fan, pursed-lip breathing, prolonged exhalation, posture change, relaxation and energy conservation reduce the sensation of breathlessness with few side effects and no added drugs, and they start alongside any drug treatment rather than after it fails."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Morphine improves cognition.** It can relieve refractory dyspnea but may worsen alertness."
+          "body": ". Morphine improves cognition.** Reversed: opioids may relieve refractory dyspnea, but in older adults they are associated with decreased mental functioning, which some patients will not accept despite better breathing. An opioid trial fits a patient whose refractory breathlessness matters more to her than a possible loss of alertness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". NIV is easier to tolerate.** A tight mask can provoke anxiety or discomfort."
+          "body": ". NIV better tolerated than oxygen.** Reversed: in a 200-patient trial in advanced cancer (mean age 71), noninvasive ventilation (NIV) relieved dyspnea and lowered morphine needs more than oxygen, but more patients stopped it, mainly because of mask intolerance and anxiety. NIV fits a time-limited trial in a patient who can cooperate with the mask and accepts its burden."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Breathlessness can persist despite treatment of its cause and normal oxygenation. **Offer a fan, breathing techniques and other low-burden first-line measures** to help this woman remain alert.\n"
+        "text": "Breathlessness that persists after its reversible causes are treated is managed with measures layered by their burden. Nonpharmacologic approaches have few side effects, unlike morphine, and avoid polypharmacy; they include a fan, breathing techniques (pursed-lip breathing, prolonged exhalation, posture modification), mindfulness and relaxation, anxiety management and energy conservation. **For breathlessness without hypoxia, a fan and breathing techniques are first-line measures used alongside drugs, and nasal oxygen gives no more relief than nasal air.**\n\nThree clues point the same way: she is not hypoxic (against oxygen), she wants to stay alert (against sedating drugs) and her reversible causes are already treated (the remaining task is symptom relief at the lowest burden).\n"
       },
       {
         "options": [
@@ -24854,7 +24854,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1074."
+        "text": "\nTrap: 'not hypoxic' is the clue against oxygen and 'wants to remain alert' the clue against morphine; the low-burden measures fit both.\n\nReference · Hazzard 8e, p. 1074. Abernethy AP et al., Lancet 2010;376:784–793. Nava S et al., Lancet Oncol 2013;14:219–227."
       }
     ]
   },
@@ -38849,7 +38849,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Nonpharmacologic strategies for dyspnea carry minimal side effects and avoid polypharmacy. **Introduce them alongside appropriate pharmacologic approaches as first-line therapy** while reversible causes are addressed.\n\n**A. Include measures from the outset.** A fan, breathing techniques, posture modification, relaxation, and energy conservation belong in first-line care alongside drug treatment.\n**B. Defer until pharmacologic options are exhausted.** Waiting delays safe, low-burden measures recommended as first-line therapy.\n**C. Replace assessment and treatment of the cause.** Treatment should first and foremost target the underlying cause of dyspnea whenever known.\n**D. Prefer oxygen without hypoxia.** In nonhypoxic patients, nasal cannula oxygen gave no more dyspnea relief than nasal cannula air, whereas oxygen benefit is clearer when hypoxia is present.\n\nReference · Hazzard 8e, p. 1074.",
+    "explanation": "Dyspnea in advanced illness is treated on two tracks at once: drug treatment is directed first and foremost at the underlying cause when it is known (a β-agonist for COPD, a diuretic for heart failure), and nonpharmacologic measures run alongside it. **Nonpharmacologic measures have few side effects and avoid polypharmacy, so they are first-line therapy alongside pharmacologic treatment, not a fallback.** They include a fan, breathing techniques (pursed-lip breathing, prolonged exhalation, posture modification), mindfulness and relaxation, guided imagery and distraction, anxiety management and energy conservation.\n\nThe stem asks when nonpharmacologic measures enter the plan: from the outset, together with appropriate drug treatment of the cause and, later, of any refractory symptom.\n\n**A. From the outset alongside drugs.** Right: low-burden measures start at once, while the cause is treated and before any opioid is needed, because they add relief without adding drug side effects or another prescription.\n**B. Defer until drugs are exhausted.** Reversed sequence: waiting withholds safe first-line measures. Escalation runs the other way: when breathlessness persists at rest or on minimal exertion despite optimal treatment of the cause, an opioid may be considered for refractory dyspnea.\n**C. Instead of treating the cause.** Drug treatment for dyspnea is first and foremost directed at the underlying cause when known; nonpharmacologic measures add to it. Relying on symptom measures alone fits when no treatable cause is found, or when treating the cause would burden the patient more than the dyspnea itself.\n**D. Oxygen preferred without hypoxia.** Reversed: in nonhypoxic patients nasal-cannula oxygen gave no more dyspnea relief than nasal-cannula air. Oxygen is preferred when the patient is hypoxic: long-term oxygen improves quality of life and survival in hypoxemic COPD, and hypoxic cancer patients gained more from oxygen.\n\nReference · Hazzard 8e, p. 1074. Harrison 22e, p. 83. Abernethy AP et al., Lancet 2010;376:784–793.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 28,
@@ -38870,34 +38870,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Include measures from the outset.** A fan, breathing techniques, posture modification, relaxation, and energy conservation belong in first-line care alongside drug treatment."
+          "body": ". From the outset alongside drugs.** Right: low-burden measures start at once, while the cause is treated and before any opioid is needed, because they add relief without adding drug side effects or another prescription."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer until pharmacologic options are exhausted.** Waiting delays safe, low-burden measures recommended as first-line therapy."
+          "body": ". Defer until drugs are exhausted.** Reversed sequence: waiting withholds safe first-line measures. Escalation runs the other way: when breathlessness persists at rest or on minimal exertion despite optimal treatment of the cause, an opioid may be considered for refractory dyspnea."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replace assessment and treatment of the cause.** Treatment should first and foremost target the underlying cause of dyspnea whenever known."
+          "body": ". Instead of treating the cause.** Drug treatment for dyspnea is first and foremost directed at the underlying cause when known; nonpharmacologic measures add to it. Relying on symptom measures alone fits when no treatable cause is found, or when treating the cause would burden the patient more than the dyspnea itself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prefer oxygen without hypoxia.** In nonhypoxic patients, nasal cannula oxygen gave no more dyspnea relief than nasal cannula air, whereas oxygen benefit is clearer when hypoxia is present."
+          "body": ". Oxygen preferred without hypoxia.** Reversed: in nonhypoxic patients nasal-cannula oxygen gave no more dyspnea relief than nasal-cannula air. Oxygen is preferred when the patient is hypoxic: long-term oxygen improves quality of life and survival in hypoxemic COPD, and hypoxic cancer patients gained more from oxygen."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Nonpharmacologic strategies for dyspnea carry minimal side effects and avoid polypharmacy. **Introduce them alongside appropriate pharmacologic approaches as first-line therapy** while reversible causes are addressed.\n"
+        "text": "Dyspnea in advanced illness is treated on two tracks at once: drug treatment is directed first and foremost at the underlying cause when it is known (a β-agonist for COPD, a diuretic for heart failure), and nonpharmacologic measures run alongside it. **Nonpharmacologic measures have few side effects and avoid polypharmacy, so they are first-line therapy alongside pharmacologic treatment, not a fallback.** They include a fan, breathing techniques (pursed-lip breathing, prolonged exhalation, posture modification), mindfulness and relaxation, guided imagery and distraction, anxiety management and energy conservation.\n\nThe stem asks when nonpharmacologic measures enter the plan: from the outset, together with appropriate drug treatment of the cause and, later, of any refractory symptom.\n"
       },
       {
         "options": [
@@ -38920,7 +38920,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1074."
+        "text": "\nReference · Hazzard 8e, p. 1074. Harrison 22e, p. 83. Abernethy AP et al., Lancet 2010;376:784–793."
       }
     ]
   },
@@ -84214,7 +84214,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Morphine produces active metabolites that require renal elimination. **Morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity**, manifesting as myoclonus, hyperalgesia, or allodynia.\n\n**A. Central anticholinergic toxicity.** Anticholinergic burden is a concern with certain antidepressants, whereas morphine neurotoxicity in renal impairment is driven by metabolite accumulation.\n**B. Morphine-3-glucuronide accumulation.** Renal insufficiency impairs clearance of this active metabolite, producing neurotoxic signs including myoclonus and heightened pain sensitivity.\n**C. Acute hypercapnic encephalopathy.** Respiratory depression and carbon dioxide retention do not explain the hyperalgesia and myoclonus linked to morphine-3-glucuronide buildup.\n**D. Rapid receptor desensitization.** Tolerance reduces analgesic response over time rather than producing acute myoclonus and neurotoxicity in renal impairment.\n\nReference · Hazzard 8e, p. 1074.",
+    "explanation": "Morphine is glucuronidated to active metabolites, morphine-3-glucuronide and morphine-6-glucuronide, which leave the body mainly through the kidneys, so both accumulate in renal failure. **Morphine-3-glucuronide builds up in renal insufficiency, common in older adults, and causes neurotoxicity: hyperalgesia, allodynia and myoclonus.** The metabolite has no analgesic effect, so raising the morphine dose worsens the excitatory signs rather than the pain, while switching to a structurally different opioid lets them clear over hours to days.\n\nRenal impairment, a patient taking morphine, myoclonus and heightened pain sensitivity: together they form the pattern of metabolite neurotoxicity.\n\n**A. Anticholinergic toxicity.** Morphine is a full mu-opioid agonist, not a muscarinic blocker, so anticholinergic toxicity does not explain this picture. Anticholinergic burden is the concern with antidepressants that have strong anticholinergic effects, such as amitriptyline, which are avoided in older adults.\n**B. Morphine-3-glucuronide accumulation.** Right: reduced renal clearance lets this metabolite accumulate, and it produces the neuro-excitatory signs in the stem; the response is to reduce or change the opioid, not to escalate it.\n**C. Hypercapnic encephalopathy.** Respiratory depression is an opioid risk worth watching, especially when a benzodiazepine is added, but it brings drowsiness and slowed breathing, not heightened pain sensitivity with myoclonus. It would be the concern in a somnolent patient with a falling respiratory rate.\n**D. Rapid receptor tolerance.** Tolerance lessens the response to the same dose over time; it does not cause myoclonus or allodynia. It would explain a gradual loss of analgesia at an unchanged dose without new neurological signs.\n\nReference · Hazzard 8e, pp. 386, 1073–1074, Table 28-1. FDA label (MS Contin), 2026. Smith MT, Clin Exp Pharmacol Physiol 2000;27:524–528. AGS Beers Criteria, 2023.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 28,
@@ -84235,34 +84235,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Central anticholinergic toxicity.** Anticholinergic burden is a concern with certain antidepressants, whereas morphine neurotoxicity in renal impairment is driven by metabolite accumulation."
+          "body": ". Anticholinergic toxicity.** Morphine is a full mu-opioid agonist, not a muscarinic blocker, so anticholinergic toxicity does not explain this picture. Anticholinergic burden is the concern with antidepressants that have strong anticholinergic effects, such as amitriptyline, which are avoided in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Morphine-3-glucuronide accumulation.** Renal insufficiency impairs clearance of this active metabolite, producing neurotoxic signs including myoclonus and heightened pain sensitivity."
+          "body": ". Morphine-3-glucuronide accumulation.** Right: reduced renal clearance lets this metabolite accumulate, and it produces the neuro-excitatory signs in the stem; the response is to reduce or change the opioid, not to escalate it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Acute hypercapnic encephalopathy.** Respiratory depression and carbon dioxide retention do not explain the hyperalgesia and myoclonus linked to morphine-3-glucuronide buildup."
+          "body": ". Hypercapnic encephalopathy.** Respiratory depression is an opioid risk worth watching, especially when a benzodiazepine is added, but it brings drowsiness and slowed breathing, not heightened pain sensitivity with myoclonus. It would be the concern in a somnolent patient with a falling respiratory rate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rapid receptor desensitization.** Tolerance reduces analgesic response over time rather than producing acute myoclonus and neurotoxicity in renal impairment."
+          "body": ". Rapid receptor tolerance.** Tolerance lessens the response to the same dose over time; it does not cause myoclonus or allodynia. It would explain a gradual loss of analgesia at an unchanged dose without new neurological signs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Morphine produces active metabolites that require renal elimination. **Morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity**, manifesting as myoclonus, hyperalgesia, or allodynia.\n"
+        "text": "Morphine is glucuronidated to active metabolites, morphine-3-glucuronide and morphine-6-glucuronide, which leave the body mainly through the kidneys, so both accumulate in renal failure. **Morphine-3-glucuronide builds up in renal insufficiency, common in older adults, and causes neurotoxicity: hyperalgesia, allodynia and myoclonus.** The metabolite has no analgesic effect, so raising the morphine dose worsens the excitatory signs rather than the pain, while switching to a structurally different opioid lets them clear over hours to days.\n\nRenal impairment, a patient taking morphine, myoclonus and heightened pain sensitivity: together they form the pattern of metabolite neurotoxicity.\n"
       },
       {
         "options": [
@@ -84285,7 +84285,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1074."
+        "text": "\nReference · Hazzard 8e, pp. 386, 1073–1074, Table 28-1. FDA label (MS Contin), 2026. Smith MT, Clin Exp Pharmacol Physiol 2000;27:524–528. AGS Beers Criteria, 2023."
       }
     ],
     "content_changed": true
@@ -108439,7 +108439,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "When an opioid is considered for refractory dyspnea in chronic kidney disease, renal clearance of active metabolites is critical. **Morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity**, including hyperalgesia, allodynia, and myoclonus.\n\n**A. Blocks beta-adrenergic receptors.** Morphine does not antagonize beta-agonists used for COPD.\n**B. Morphine-3-glucuronide neurotoxicity.** Impaired renal clearance leads to accumulation of this active metabolite, causing neurotoxic symptoms in older adults.\n**C. Causes tubular necrosis.** The renal safety issue with morphine is accumulation of renally cleared active metabolites rather than direct nephrotoxicity.\n**D. Induces tachycardia and hypertension.** Elevated blood pressure and tachycardia are cardiovascular adverse effects associated with psychostimulants such as methylphenidate, not morphine.\n\nReference · Hazzard 8e, pp. 1073–1074.",
+    "explanation": "When an opioid is considered for refractory dyspnea, renal function shapes the choice of drug: many dyspnea trials used morphine, whose active metabolites morphine-3-glucuronide and morphine-6-glucuronide are cleared by the kidneys and accumulate in renal failure. **Morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity: hyperalgesia, allodynia and myoclonus.** Opioid evidence in refractory dyspnea is itself inconsistent, and in older adults opioids are associated with decreased mental functioning, so the expected relief has to justify these risks.\n\nChronic kidney disease is the stem's safety clue; COPD treated optimally yet still producing refractory breathlessness is the reason an opioid is being considered.\n\n**A. Blocks beta-adrenergic receptors.** Morphine is a mu-opioid agonist and does not block beta-receptors or blunt the β-agonists used for COPD, which continue as treatment of the cause. Loss of bronchodilator response would be the concern with a beta-blocking drug, not an opioid.\n**B. Morphine-3-glucuronide neurotoxicity.** Right: impaired renal clearance lets this metabolite accumulate, producing hyperalgesia, allodynia and myoclonus, so morphine in chronic kidney disease needs caution and close watching for these signs.\n**C. Tubular necrosis.** Morphine is not a recognized nephrotoxin; the renal problem runs the other way, with reduced clearance letting its renally excreted metabolites build up. Kidney injury from the drug itself is the concern with NSAIDs, which also worsen heart failure and hypertension.\n**D. Tachycardia and hypertension.** Raised blood pressure and tachycardia made several patients stop methylphenidate in a fatigue trial; this is a psychostimulant pattern, and psychostimulants are not used in older adults with known cardiovascular disease or arrhythmias. Opioids do not produce it.\n\nReference · Hazzard 8e, pp. 386, 1073–1074, Table 28-1. Harrison 22e, p. 80. FDA label (MS Contin), 2026. Smith MT, Clin Exp Pharmacol Physiol 2000;27:524–528.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 28,
@@ -108460,34 +108460,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Blocks beta-adrenergic receptors.** Morphine does not antagonize beta-agonists used for COPD."
+          "body": ". Blocks beta-adrenergic receptors.** Morphine is a mu-opioid agonist and does not block beta-receptors or blunt the β-agonists used for COPD, which continue as treatment of the cause. Loss of bronchodilator response would be the concern with a beta-blocking drug, not an opioid."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Morphine-3-glucuronide neurotoxicity.** Impaired renal clearance leads to accumulation of this active metabolite, causing neurotoxic symptoms in older adults."
+          "body": ". Morphine-3-glucuronide neurotoxicity.** Right: impaired renal clearance lets this metabolite accumulate, producing hyperalgesia, allodynia and myoclonus, so morphine in chronic kidney disease needs caution and close watching for these signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Causes tubular necrosis.** The renal safety issue with morphine is accumulation of renally cleared active metabolites rather than direct nephrotoxicity."
+          "body": ". Tubular necrosis.** Morphine is not a recognized nephrotoxin; the renal problem runs the other way, with reduced clearance letting its renally excreted metabolites build up. Kidney injury from the drug itself is the concern with NSAIDs, which also worsen heart failure and hypertension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Induces tachycardia and hypertension.** Elevated blood pressure and tachycardia are cardiovascular adverse effects associated with psychostimulants such as methylphenidate, not morphine."
+          "body": ". Tachycardia and hypertension.** Raised blood pressure and tachycardia made several patients stop methylphenidate in a fatigue trial; this is a psychostimulant pattern, and psychostimulants are not used in older adults with known cardiovascular disease or arrhythmias. Opioids do not produce it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "When an opioid is considered for refractory dyspnea in chronic kidney disease, renal clearance of active metabolites is critical. **Morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity**, including hyperalgesia, allodynia, and myoclonus.\n"
+        "text": "When an opioid is considered for refractory dyspnea, renal function shapes the choice of drug: many dyspnea trials used morphine, whose active metabolites morphine-3-glucuronide and morphine-6-glucuronide are cleared by the kidneys and accumulate in renal failure. **Morphine-3-glucuronide builds up in renal insufficiency and causes neurotoxicity: hyperalgesia, allodynia and myoclonus.** Opioid evidence in refractory dyspnea is itself inconsistent, and in older adults opioids are associated with decreased mental functioning, so the expected relief has to justify these risks.\n\nChronic kidney disease is the stem's safety clue; COPD treated optimally yet still producing refractory breathlessness is the reason an opioid is being considered.\n"
       },
       {
         "options": [
@@ -108510,7 +108510,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1073–1074."
+        "text": "\nReference · Hazzard 8e, pp. 386, 1073–1074, Table 28-1. Harrison 22e, p. 80. FDA label (MS Contin), 2026. Smith MT, Clin Exp Pharmacol Physiol 2000;27:524–528."
       }
     ],
     "content_changed": true
@@ -122928,7 +122928,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "Breathing techniques can reduce the sensation of breathlessness and are part of the nonpharmacologic management of dyspnea.\n\n**Pursed-lip breathing with prolonged exhalation is among the breathing techniques described for reducing the sensation of dyspnea.**\n\n**A. Brief exhalation through pursed lips.** The technique described uses prolonged, not brief, exhalation.\n**B. Slow exhalation through pursed lips.** Pursed-lip breathing and prolonged exhalation are both listed as techniques that reduce the sensation of dyspnea.\n**C. Short open-mouth breaths.** This is not among the techniques described (pursed-lip breathing, prolonged exhalation and posture modification).\n**D. Faster breathing during exertion.** Increasing breathing frequency is not one of the techniques described.\n\nReference · Hazzard 8e, p. 1074.",
+    "explanation": "Breathing techniques are part of the first-line, nonpharmacologic management of dyspnea, used alongside drugs. **Pursed-lip breathing with a prolonged, slow exhalation, together with posture modification, reduces the sensation of breathlessness.** In COPD, slow exhalation through pursed lips limits dynamic hyperinflation, and it is the first step for acute worsening before a rescue inhaler; pulmonary rehabilitation trains it together with pacing and energy conservation.\n\nAn older woman with COPD who becomes breathless during rehabilitation is in the setting where the technique is taught: the lips are pursed and the breath out is made long and slow.\n\n**A. Exhale briefly through pursed lips.** The lips are right but the timing is wrong: a brief breath out loses the prolonged exhalation that the technique relies on. It becomes the correct technique only when the exhalation is made slow and long.\n**B. Exhale slowly through pursed lips.** Right: pursed-lip breathing and prolonged exhalation are both named techniques that reduce the sensation of dyspnea, and slow exhalation through pursed lips is what patients use before reaching for a rescue inhaler.\n**C. Short breaths through an open mouth.** This drops both features of the technique, the pursed lips and the long exhalation. The named breathing techniques are pursed-lip breathing, prolonged exhalation and posture modification; during activity, pacing and energy conservation are added.\n**D. Faster breathing during exertion.** A faster rate shortens each exhalation, the opposite of the technique, and an increased respiratory rate or disordered breathing pattern can heighten the sense of dyspnea. Pacing the activity and conserving energy, not speeding the breathing, are the strategies for exertion.\n\nReference · Hazzard 8e, pp. 1074, 1248, 1258, 1262. Harrison 22e, p. 268.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 36,
@@ -122949,34 +122949,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Brief exhalation through pursed lips.** The technique described uses prolonged, not brief, exhalation."
+          "body": ". Exhale briefly through pursed lips.** The lips are right but the timing is wrong: a brief breath out loses the prolonged exhalation that the technique relies on. It becomes the correct technique only when the exhalation is made slow and long."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Slow exhalation through pursed lips.** Pursed-lip breathing and prolonged exhalation are both listed as techniques that reduce the sensation of dyspnea."
+          "body": ". Exhale slowly through pursed lips.** Right: pursed-lip breathing and prolonged exhalation are both named techniques that reduce the sensation of dyspnea, and slow exhalation through pursed lips is what patients use before reaching for a rescue inhaler."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Short open-mouth breaths.** This is not among the techniques described (pursed-lip breathing, prolonged exhalation and posture modification)."
+          "body": ". Short breaths through an open mouth.** This drops both features of the technique, the pursed lips and the long exhalation. The named breathing techniques are pursed-lip breathing, prolonged exhalation and posture modification; during activity, pacing and energy conservation are added."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Faster breathing during exertion.** Increasing breathing frequency is not one of the techniques described."
+          "body": ". Faster breathing during exertion.** A faster rate shortens each exhalation, the opposite of the technique, and an increased respiratory rate or disordered breathing pattern can heighten the sense of dyspnea. Pacing the activity and conserving energy, not speeding the breathing, are the strategies for exertion."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Breathing techniques can reduce the sensation of breathlessness and are part of the nonpharmacologic management of dyspnea.\n\n**Pursed-lip breathing with prolonged exhalation is among the breathing techniques described for reducing the sensation of dyspnea.**\n"
+        "text": "Breathing techniques are part of the first-line, nonpharmacologic management of dyspnea, used alongside drugs. **Pursed-lip breathing with a prolonged, slow exhalation, together with posture modification, reduces the sensation of breathlessness.** In COPD, slow exhalation through pursed lips limits dynamic hyperinflation, and it is the first step for acute worsening before a rescue inhaler; pulmonary rehabilitation trains it together with pacing and energy conservation.\n\nAn older woman with COPD who becomes breathless during rehabilitation is in the setting where the technique is taught: the lips are pursed and the breath out is made long and slow.\n"
       },
       {
         "options": [
@@ -122999,7 +122999,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1074."
+        "text": "\nReference · Hazzard 8e, pp. 1074, 1248, 1258, 1262. Harrison 22e, p. 268."
       }
     ]
   },
@@ -140207,7 +140207,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "Nonpharmacologic strategies for dyspnea have few side effects and avoid polypharmacy. **Introduce a fan and breathing techniques as first-line therapy alongside appropriate pharmacologic management**.\n\n**A. Added as second-line therapy.** These low-burden measures should not be delayed until drugs fail.\n**B. Used as a substitute for pharmacologic therapy.** Nonpharmacologic approaches complement rather than replace appropriate pharmacologic treatment of dyspnea and its underlying cause.\n**C. Applied only with documented hypoxia.** Airflow and breathing techniques reduce the sensation of breathlessness even without hypoxemia.\n**D. First-line alongside pharmacologic management.** Starting these measures early supports symptom relief while limiting medication burden.\n\nReference · Hazzard 8e, p. 1074.",
+    "explanation": "Nonpharmacologic approaches to breathlessness, a fan, breathing techniques (pursed-lip breathing, prolonged exhalation, posture modification), mindfulness and relaxation, anxiety management and energy conservation, have few side effects, unlike morphine, and avoid polypharmacy, a major concern in older adults. **They are considered alongside pharmacologic approaches as first-line therapy.** Drug treatment still targets the underlying cause first, and opioids are kept for dyspnea that stays refractory despite optimal treatment of that cause.\n\nHe wants relief with a limited medication burden: measures that add relief without adding drugs belong at the start of the plan, beside appropriate drug treatment rather than in place of it.\n\n**A. Second-line after drugs fail.** Reversed order: these measures are first-line. What is added when breathlessness persists at rest or on minimal exertion despite optimal treatment of the cause is an opioid trial for refractory dyspnea.\n**B. Substitute for drugs.** They complement drug treatment; a β-agonist for COPD or a diuretic for heart failure still comes first when the cause is known. Relying on them alone is a preference-sensitive choice for a patient who declines further drugs after discussion, not the general rule.\n**C. Only with documented hypoxia.** These measures act on the sensation of breathlessness, which does not track oxygen saturation, and nothing restricts them to hypoxic patients. Hypoxia is what changes the oxygen question: hypoxic patients gain more from oxygen than from air.\n**D. First-line alongside drugs.** Right: started at once with appropriate drug treatment, they relieve breathlessness at little cost in side effects or pills, which matches his wish to limit medication burden.\n\nReference · Hazzard 8e, pp. 1073–1075.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 28,
@@ -140228,34 +140228,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Added as second-line therapy.** These low-burden measures should not be delayed until drugs fail."
+          "body": ". Second-line after drugs fail.** Reversed order: these measures are first-line. What is added when breathlessness persists at rest or on minimal exertion despite optimal treatment of the cause is an opioid trial for refractory dyspnea."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Used as a substitute for pharmacologic therapy.** Nonpharmacologic approaches complement rather than replace appropriate pharmacologic treatment of dyspnea and its underlying cause."
+          "body": ". Substitute for drugs.** They complement drug treatment; a β-agonist for COPD or a diuretic for heart failure still comes first when the cause is known. Relying on them alone is a preference-sensitive choice for a patient who declines further drugs after discussion, not the general rule."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Applied only with documented hypoxia.** Airflow and breathing techniques reduce the sensation of breathlessness even without hypoxemia."
+          "body": ". Only with documented hypoxia.** These measures act on the sensation of breathlessness, which does not track oxygen saturation, and nothing restricts them to hypoxic patients. Hypoxia is what changes the oxygen question: hypoxic patients gain more from oxygen than from air."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". First-line alongside pharmacologic management.** Starting these measures early supports symptom relief while limiting medication burden."
+          "body": ". First-line alongside drugs.** Right: started at once with appropriate drug treatment, they relieve breathlessness at little cost in side effects or pills, which matches his wish to limit medication burden."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Nonpharmacologic strategies for dyspnea have few side effects and avoid polypharmacy. **Introduce a fan and breathing techniques as first-line therapy alongside appropriate pharmacologic management**.\n"
+        "text": "Nonpharmacologic approaches to breathlessness, a fan, breathing techniques (pursed-lip breathing, prolonged exhalation, posture modification), mindfulness and relaxation, anxiety management and energy conservation, have few side effects, unlike morphine, and avoid polypharmacy, a major concern in older adults. **They are considered alongside pharmacologic approaches as first-line therapy.** Drug treatment still targets the underlying cause first, and opioids are kept for dyspnea that stays refractory despite optimal treatment of that cause.\n\nHe wants relief with a limited medication burden: measures that add relief without adding drugs belong at the start of the plan, beside appropriate drug treatment rather than in place of it.\n"
       },
       {
         "options": [
@@ -140278,7 +140278,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1074."
+        "text": "\nReference · Hazzard 8e, pp. 1073–1075."
       }
     ],
     "content_changed": true
@@ -141952,7 +141952,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "In renal insufficiency, morphine's active metabolite morphine-3-glucuronide accumulates. **Hyperalgesia, allodynia, and myoclonus are the classic neurotoxic findings** described when this metabolite builds up.\n\n**A. Hypertension, tachycardia, and tremor.** Increased blood pressure and tachycardia are cardiovascular adverse effects linked to psychostimulants such as methylphenidate, not morphine-3-glucuronide.\n**B. Fluid retention, edema, and weight gain.** Volume overload reflects heart failure exacerbation (which NSAIDs can worsen) rather than opioid metabolite neurotoxicity.\n**C. Hyperalgesia, allodynia, and myoclonus.** Accumulation of morphine-3-glucuronide in renal insufficiency produces these characteristic symptoms of neurotoxicity.\n**D. Bronchospasm, wheezing, and tachypnea.** These reflect obstructive airway disease rather than morphine metabolite neurotoxicity.\n\nReference · Hazzard 8e, pp. 1073–1074.",
+    "explanation": "Morphine's active metabolites, morphine-3-glucuronide and morphine-6-glucuronide, are eliminated by the kidneys and accumulate when renal function worsens. **Morphine-3-glucuronide accumulation causes neurotoxicity: hyperalgesia (more pain from a painful stimulus), allodynia (pain from a normally painless touch) and myoclonus.** The metabolite has no analgesic action, so more morphine worsens these signs, while reducing or switching the opioid lets them resolve.\n\nWorsening renal function in a man taking morphine for refractory dyspnea, and a question asking for the neurotoxic pattern: what is asked for is the set of three neuro-excitatory signs.\n\n**A. Hypertension, tachycardia and tremor.** Raised blood pressure and tachycardia made patients stop methylphenidate in a fatigue trial; this is a stimulant pattern, not opioid metabolite toxicity, and it would fit a patient started on a psychostimulant.\n**B. Fluid retention, edema and weight gain.** Volume overload fits heart failure, which NSAIDs often exacerbate, or the worsening renal function itself; it is not a neurotoxic effect of a morphine metabolite.\n**C. Hyperalgesia, allodynia and myoclonus.** Right: these are the signs of morphine-3-glucuronide neurotoxicity when the metabolite accumulates in renal insufficiency.\n**D. Bronchospasm, wheezing and tachypnea.** These describe airway obstruction such as COPD or asthma. Morphine can occasionally precipitate histamine release and bronchospasm, but that is an acute drug reaction, not the renal-metabolite pattern asked about.\n\nReference · Hazzard 8e, pp. 386, 1073–1074, Table 28-1. Harrison 22e, p. 93. FDA label (MS Contin), 2026. Smith MT, Clin Exp Pharmacol Physiol 2000;27:524–528.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 28,
@@ -141973,34 +141973,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypertension, tachycardia, and tremor.** Increased blood pressure and tachycardia are cardiovascular adverse effects linked to psychostimulants such as methylphenidate, not morphine-3-glucuronide."
+          "body": ". Hypertension, tachycardia and tremor.** Raised blood pressure and tachycardia made patients stop methylphenidate in a fatigue trial; this is a stimulant pattern, not opioid metabolite toxicity, and it would fit a patient started on a psychostimulant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fluid retention, edema, and weight gain.** Volume overload reflects heart failure exacerbation (which NSAIDs can worsen) rather than opioid metabolite neurotoxicity."
+          "body": ". Fluid retention, edema and weight gain.** Volume overload fits heart failure, which NSAIDs often exacerbate, or the worsening renal function itself; it is not a neurotoxic effect of a morphine metabolite."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hyperalgesia, allodynia, and myoclonus.** Accumulation of morphine-3-glucuronide in renal insufficiency produces these characteristic symptoms of neurotoxicity."
+          "body": ". Hyperalgesia, allodynia and myoclonus.** Right: these are the signs of morphine-3-glucuronide neurotoxicity when the metabolite accumulates in renal insufficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Bronchospasm, wheezing, and tachypnea.** These reflect obstructive airway disease rather than morphine metabolite neurotoxicity."
+          "body": ". Bronchospasm, wheezing and tachypnea.** These describe airway obstruction such as COPD or asthma. Morphine can occasionally precipitate histamine release and bronchospasm, but that is an acute drug reaction, not the renal-metabolite pattern asked about."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "In renal insufficiency, morphine's active metabolite morphine-3-glucuronide accumulates. **Hyperalgesia, allodynia, and myoclonus are the classic neurotoxic findings** described when this metabolite builds up.\n"
+        "text": "Morphine's active metabolites, morphine-3-glucuronide and morphine-6-glucuronide, are eliminated by the kidneys and accumulate when renal function worsens. **Morphine-3-glucuronide accumulation causes neurotoxicity: hyperalgesia (more pain from a painful stimulus), allodynia (pain from a normally painless touch) and myoclonus.** The metabolite has no analgesic action, so more morphine worsens these signs, while reducing or switching the opioid lets them resolve.\n\nWorsening renal function in a man taking morphine for refractory dyspnea, and a question asking for the neurotoxic pattern: what is asked for is the set of three neuro-excitatory signs.\n"
       },
       {
         "options": [
@@ -142023,7 +142023,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1073–1074."
+        "text": "\nReference · Hazzard 8e, pp. 386, 1073–1074, Table 28-1. Harrison 22e, p. 93. FDA label (MS Contin), 2026. Smith MT, Clin Exp Pharmacol Physiol 2000;27:524–528."
       }
     ],
     "content_changed": true
@@ -143604,7 +143604,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Opioids may be considered when dyspnea persists at rest or with minimal exertion despite optimal disease treatment. **Evidence of benefit is inconsistent and often underpowered, and decreased mental functioning may outweigh breathing relief** for some older adults.\n\n**A. Stop disease-directed bronchodilators.** Treatment should first and foremost target the underlying cause (such as a beta-agonist for COPD); opioids supplement rather than replace optimal disease-directed care.\n**B. Defer routine bowel stimulants.** Patients initiated on opioids must routinely be started on bowel stimulants or other laxatives to prevent expected constipation.\n**C. Inconsistent evidence and cognitive trade-off.** Trial findings for reduced dyspnea are not consistent, and decreased mental functioning in older adults can be unacceptable despite improved breathing.\n**D. Hepatic clearance of morphine metabolites.** Morphine-3-glucuronide accumulates in renal insufficiency and causes neurotoxicity.\n\nReference · Hazzard 8e, pp. 1074–1075.",
+    "explanation": "Refractory dyspnea is breathlessness at rest or on minimal exertion that persists despite optimal treatment of the underlying chronic condition; in this setting opioids may be beneficial. **Trials of opioids for refractory dyspnea show some benefit but inconsistent results, many underpowered, and in older adults opioids are associated with decreased mental functioning, which some patients will not accept.** A 2022 trial of regular low-dose extended-release morphine in COPD with severe chronic breathlessness found no reduction in worst breathlessness at one week, so each opioid trial is judged in the individual patient.\n\nBreathlessness at rest despite optimal COPD treatment defines refractory dyspnea; the statement that matches the evidence keeps both its uncertainty and its cognitive cost.\n\n**A. Stop bronchodilators once opioids start.** Treatment of the cause, such as a β-agonist for COPD, continues; inhaled bronchodilators are kept during palliative treatment of advanced COPD and the opioid is added for the symptom that remains. Deprescribing COPD drugs is considered once care shifts to comfort measures only.\n**B. Defer bowel stimulants until constipation.** Reversed: constipation is an expected opioid effect, so bowel stimulants or other laxatives are started routinely with the opioid. Treating constipation once it appears is the approach when no constipating drug is involved.\n**C. Inconsistent evidence, cognitive trade-off.** Right: findings of reduced dyspnea versus control are not consistent, and decreased mental functioning can outweigh better breathing for some older adults.\n**D. Hepatic clearance keeps morphine safe.** Reversed: morphine is glucuronidated in the liver, but its metabolites are excreted by the kidneys, and morphine-3-glucuronide accumulates in renal insufficiency, causing hyperalgesia, allodynia and myoclonus. Morphine is a reasonable choice only when renal function is adequate.\n\nReference · Hazzard 8e, pp. 1074–1075, 1262–1263. Harrison 22e, p. 271. FDA label (MS Contin), 2026. Ekström M et al., JAMA 2022;328:2022–2032.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 28,
@@ -143625,34 +143625,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop disease-directed bronchodilators.** Treatment should first and foremost target the underlying cause (such as a beta-agonist for COPD); opioids supplement rather than replace optimal disease-directed care."
+          "body": ". Stop bronchodilators once opioids start.** Treatment of the cause, such as a β-agonist for COPD, continues; inhaled bronchodilators are kept during palliative treatment of advanced COPD and the opioid is added for the symptom that remains. Deprescribing COPD drugs is considered once care shifts to comfort measures only."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Defer routine bowel stimulants.** Patients initiated on opioids must routinely be started on bowel stimulants or other laxatives to prevent expected constipation."
+          "body": ". Defer bowel stimulants until constipation.** Reversed: constipation is an expected opioid effect, so bowel stimulants or other laxatives are started routinely with the opioid. Treating constipation once it appears is the approach when no constipating drug is involved."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Inconsistent evidence and cognitive trade-off.** Trial findings for reduced dyspnea are not consistent, and decreased mental functioning in older adults can be unacceptable despite improved breathing."
+          "body": ". Inconsistent evidence, cognitive trade-off.** Right: findings of reduced dyspnea versus control are not consistent, and decreased mental functioning can outweigh better breathing for some older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hepatic clearance of morphine metabolites.** Morphine-3-glucuronide accumulates in renal insufficiency and causes neurotoxicity."
+          "body": ". Hepatic clearance keeps morphine safe.** Reversed: morphine is glucuronidated in the liver, but its metabolites are excreted by the kidneys, and morphine-3-glucuronide accumulates in renal insufficiency, causing hyperalgesia, allodynia and myoclonus. Morphine is a reasonable choice only when renal function is adequate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Opioids may be considered when dyspnea persists at rest or with minimal exertion despite optimal disease treatment. **Evidence of benefit is inconsistent and often underpowered, and decreased mental functioning may outweigh breathing relief** for some older adults.\n"
+        "text": "Refractory dyspnea is breathlessness at rest or on minimal exertion that persists despite optimal treatment of the underlying chronic condition; in this setting opioids may be beneficial. **Trials of opioids for refractory dyspnea show some benefit but inconsistent results, many underpowered, and in older adults opioids are associated with decreased mental functioning, which some patients will not accept.** A 2022 trial of regular low-dose extended-release morphine in COPD with severe chronic breathlessness found no reduction in worst breathlessness at one week, so each opioid trial is judged in the individual patient.\n\nBreathlessness at rest despite optimal COPD treatment defines refractory dyspnea; the statement that matches the evidence keeps both its uncertainty and its cognitive cost.\n"
       },
       {
         "options": [
@@ -143675,7 +143675,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1074–1075."
+        "text": "\nReference · Hazzard 8e, pp. 1074–1075, 1262–1263. Harrison 22e, p. 271. FDA label (MS Contin), 2026. Ekström M et al., JAMA 2022;328:2022–2032."
       }
     ],
     "content_changed": true
@@ -156374,7 +156374,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "Opioids used for refractory dyspnea act on the symptom experience rather than reversing pulmonary mechanics. **They may reduce perceived breathlessness, but in older adults they are associated with decreased mental functioning**, which may not be acceptable to every patient.\n\n**A. Reduced breathlessness with decreased mental functioning.** Opioids can have a positive impact on refractory dyspnea while impairing mental functioning in older adults.\n**B. Improved alveolar oxygen diffusion.** Opioids do not relieve dyspnea by improving alveolar gas diffusion.\n**C. Increased respiratory muscle strength.** Opioids do not strengthen respiratory muscles or rely on elevating blood pressure.\n**D. Reduced pulmonary vascular pressure.** Relief of refractory dyspnea does not depend on lowering pulmonary vascular pressure.\n\nReference · Hazzard 8e, p. 1074.",
+    "explanation": "Opioids for refractory dyspnea act on the perception of breathlessness: low-dose opioids reduce the sensitivity of the central respiratory center and relieve the sensation of dyspnea, largely by reducing air hunger, without reversing lung mechanics or gas exchange. **In older adults opioids are associated with decreased mental functioning, which for some patients is not acceptable despite better breathing.** Trial results for reduced dyspnea are inconsistent, so the trade-off is discussed with the patient before and during the trial.\n\nRefractory dyspnea in advanced COPD after optimal treatment, and an opioid under consideration for an 81-year-old: the paired effect asked for is relief of the sensation at a cost to mental function.\n\n**A. Less breathlessness, decreased mental functioning.** Right: opioids can reduce perceived breathlessness in refractory dyspnea, and in older adults they are associated with decreased mental functioning.\n**B. Better alveolar diffusion, more airway resistance.** Opioids do not improve gas transfer; they relieve the sensation by damping respiratory drive and air hunger. Better oxygen delivery is what supplemental oxygen gives a hypoxemic patient.\n**C. Stronger respiratory muscles, higher blood pressure.** Opioids do not strengthen respiratory muscles, and raised blood pressure with tachycardia belongs to psychostimulants such as methylphenidate. Better exercise capacity and less dyspnea in COPD come from pulmonary rehabilitation.\n**D. Lower pulmonary vascular pressure, bronchodilator tolerance.** Opioids neither lower pulmonary artery pressure nor make bronchodilators lose their effect; the inhaled bronchodilator stays as treatment of the cause while the opioid targets the residual sensation.\n\nReference · Hazzard 8e, pp. 1073–1074. Harrison 22e, pp. 83, 271.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 28,
@@ -156395,34 +156395,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduced breathlessness with decreased mental functioning.** Opioids can have a positive impact on refractory dyspnea while impairing mental functioning in older adults."
+          "body": ". Less breathlessness, decreased mental functioning.** Right: opioids can reduce perceived breathlessness in refractory dyspnea, and in older adults they are associated with decreased mental functioning."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Improved alveolar oxygen diffusion.** Opioids do not relieve dyspnea by improving alveolar gas diffusion."
+          "body": ". Better alveolar diffusion, more airway resistance.** Opioids do not improve gas transfer; they relieve the sensation by damping respiratory drive and air hunger. Better oxygen delivery is what supplemental oxygen gives a hypoxemic patient."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increased respiratory muscle strength.** Opioids do not strengthen respiratory muscles or rely on elevating blood pressure."
+          "body": ". Stronger respiratory muscles, higher blood pressure.** Opioids do not strengthen respiratory muscles, and raised blood pressure with tachycardia belongs to psychostimulants such as methylphenidate. Better exercise capacity and less dyspnea in COPD come from pulmonary rehabilitation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced pulmonary vascular pressure.** Relief of refractory dyspnea does not depend on lowering pulmonary vascular pressure."
+          "body": ". Lower pulmonary vascular pressure, bronchodilator tolerance.** Opioids neither lower pulmonary artery pressure nor make bronchodilators lose their effect; the inhaled bronchodilator stays as treatment of the cause while the opioid targets the residual sensation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Opioids used for refractory dyspnea act on the symptom experience rather than reversing pulmonary mechanics. **They may reduce perceived breathlessness, but in older adults they are associated with decreased mental functioning**, which may not be acceptable to every patient.\n"
+        "text": "Opioids for refractory dyspnea act on the perception of breathlessness: low-dose opioids reduce the sensitivity of the central respiratory center and relieve the sensation of dyspnea, largely by reducing air hunger, without reversing lung mechanics or gas exchange. **In older adults opioids are associated with decreased mental functioning, which for some patients is not acceptable despite better breathing.** Trial results for reduced dyspnea are inconsistent, so the trade-off is discussed with the patient before and during the trial.\n\nRefractory dyspnea in advanced COPD after optimal treatment, and an opioid under consideration for an 81-year-old: the paired effect asked for is relief of the sensation at a cost to mental function.\n"
       },
       {
         "options": [
@@ -156445,7 +156445,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, p. 1074."
+        "text": "\nReference · Hazzard 8e, pp. 1073–1074. Harrison 22e, pp. 83, 271."
       }
     ],
     "content_changed": true
@@ -176514,7 +176514,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "Symptom management in older adults with advanced illness is preference sensitive because evidence is limited and adverse effects are common. **Weigh breathlessness relief against decreased mental functioning in light of the patient's priorities**, and monitor both benefits and harms.\n\n**A. Defer bowel stimulants.** Patients started on opioids must routinely receive bowel stimulants or other laxatives to prevent expected constipation.\n**B. Choose morphine in renal insufficiency.** Morphine-3-glucuronide accumulates in renal impairment and causes neurotoxicity such as hyperalgesia, allodynia, and myoclonus.\n**C. Weigh relief against mental functioning.** Decreased mental functioning from opioids may be unacceptable to some older adults despite improved breathing, so patient values guide the trial.\n**D. Standard first-line therapy with consistent evidence.** Nonpharmacologic measures and cause-directed treatment are first-line, and opioid trials for refractory dyspnea show inconsistent, often underpowered results.\n\nReference · Hazzard 8e, pp. 1074–1075.",
+    "explanation": "Symptom treatment in older adults with advanced illness rests on sparse evidence, so it is preference sensitive: more than one reasonable option exists, or the benefit is uncertain. **When an opioid is tried for refractory breathlessness, relief is weighed against decreased mental functioning in light of what the patient values most, such as staying cognitively intact, maintaining function, living longer or relieving symptoms.** The trial starts cautiously, with a laxative from the first dose, and its benefits and harms are reassessed at regular intervals.\n\nRefractory breathlessness despite optimal treatment of the cause makes an opioid trial reasonable; the approach asked for sets an uncertain benefit against a known cognitive cost using the patient's own priorities.\n\n**A. Defer bowel stimulants.** Reversed: patients started on opioids must routinely start bowel stimulants or other laxatives, because constipation is an expected effect; withholding them trades one tablet for a predictable complication.\n**B. Morphine preferred in renal insufficiency.** Reversed: morphine's metabolites are excreted by the kidneys, and morphine-3-glucuronide accumulates in renal insufficiency, causing hyperalgesia, allodynia and myoclonus. Morphine fits a patient with adequate renal function; with renal impairment it calls for caution and watching for these signs.\n**C. Weigh relief against mental functioning.** Right: some older adults will not accept decreased mental functioning even for better breathing, so the patient's priorities decide whether the trial starts and whether it continues.\n**D. Standard first-line with consistent evidence.** Both halves are wrong: nonpharmacologic measures with treatment of the cause are first-line, and opioid trials show inconsistent, often underpowered results; a 2022 trial of low-dose extended-release morphine in COPD showed no reduction in worst breathlessness at one week. Opioids fit refractory dyspnea, chosen patient by patient.\n\nReference · Hazzard 8e, pp. 1074–1075. Harrison 22e, p. 271. FDA label (MS Contin), 2026. Ekström M et al., JAMA 2022;328:2022–2032.",
     "ref": "Hazzard Ch 69 — MANAGEMENT OF COMMON NONPAIN SYMPTOMS",
     "images": [],
     "topic": 28,
@@ -176535,34 +176535,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Defer bowel stimulants.** Patients started on opioids must routinely receive bowel stimulants or other laxatives to prevent expected constipation."
+          "body": ". Defer bowel stimulants.** Reversed: patients started on opioids must routinely start bowel stimulants or other laxatives, because constipation is an expected effect; withholding them trades one tablet for a predictable complication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Choose morphine in renal insufficiency.** Morphine-3-glucuronide accumulates in renal impairment and causes neurotoxicity such as hyperalgesia, allodynia, and myoclonus."
+          "body": ". Morphine preferred in renal insufficiency.** Reversed: morphine's metabolites are excreted by the kidneys, and morphine-3-glucuronide accumulates in renal insufficiency, causing hyperalgesia, allodynia and myoclonus. Morphine fits a patient with adequate renal function; with renal impairment it calls for caution and watching for these signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weigh relief against mental functioning.** Decreased mental functioning from opioids may be unacceptable to some older adults despite improved breathing, so patient values guide the trial."
+          "body": ". Weigh relief against mental functioning.** Right: some older adults will not accept decreased mental functioning even for better breathing, so the patient's priorities decide whether the trial starts and whether it continues."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Standard first-line therapy with consistent evidence.** Nonpharmacologic measures and cause-directed treatment are first-line, and opioid trials for refractory dyspnea show inconsistent, often underpowered results."
+          "body": ". Standard first-line with consistent evidence.** Both halves are wrong: nonpharmacologic measures with treatment of the cause are first-line, and opioid trials show inconsistent, often underpowered results; a 2022 trial of low-dose extended-release morphine in COPD showed no reduction in worst breathlessness at one week. Opioids fit refractory dyspnea, chosen patient by patient."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Symptom management in older adults with advanced illness is preference sensitive because evidence is limited and adverse effects are common. **Weigh breathlessness relief against decreased mental functioning in light of the patient's priorities**, and monitor both benefits and harms.\n"
+        "text": "Symptom treatment in older adults with advanced illness rests on sparse evidence, so it is preference sensitive: more than one reasonable option exists, or the benefit is uncertain. **When an opioid is tried for refractory breathlessness, relief is weighed against decreased mental functioning in light of what the patient values most, such as staying cognitively intact, maintaining function, living longer or relieving symptoms.** The trial starts cautiously, with a laxative from the first dose, and its benefits and harms are reassessed at regular intervals.\n\nRefractory breathlessness despite optimal treatment of the cause makes an opioid trial reasonable; the approach asked for sets an uncertain benefit against a known cognitive cost using the patient's own priorities.\n"
       },
       {
         "options": [
@@ -176585,7 +176585,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1074–1075."
+        "text": "\nReference · Hazzard 8e, pp. 1074–1075. Harrison 22e, p. 271. FDA label (MS Contin), 2026. Ekström M et al., JAMA 2022;328:2022–2032."
       }
     ],
     "content_changed": true
@@ -190779,7 +190779,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "Breathlessness and low oxygen are different targets. In COPD with chronic resting hypoxemia, long-term oxygen increases quality of life and prolongs survival, and in a subset of patients with COPD, noninvasive ventilation with bilevel positive airway pressure (BiPAP) can improve quality of life and survival. Without hypoxemia, oxygen through a nasal cannula relieved breathlessness no better than air, and long-term oxygen for moderate resting or exercise desaturation did not lengthen life. In advanced cancer, noninvasive ventilation relieved dyspnea and lowered morphine needs more than oxygen. **Long-term oxygen improves survival in COPD with chronic resting hypoxemia; for breathlessness without hypoxemia, oxygen is no better than air.**\n\nThe question asks about nonpharmacologic treatment of breathlessness near the end of life. The correct statement is the benefit demonstrated in trials, oxygen for hypoxemic COPD. The other three reverse study results: air matched oxygen in nonhypoxemic patients, BiPAP helps a subset with advanced COPD, and noninvasive ventilation helped patients with advanced cancer.\n\n**A. Oxygen beats air at normal saturation.** Reversed: in patients who were not hypoxemic, oxygen and air through a nasal cannula gave similar relief of breathlessness, so a brief individual trial of oxygen is reasonable and less burdensome measures, such as a fan or breathing techniques, come forward.\n**B. BiPAP not recommended in advanced COPD.** In a subset of patients with COPD, BiPAP can improve quality of life and prolong survival, although the survival evidence, in severe hypercapnia, is less strong than for long-term oxygen. Near the end of life it is a trial the patient can stop, as when the mask itself becomes the burden.\n**C. Oxygen improves quality of life and survival in hypoxemic COPD.** Right: oxygen in chronically hypoxemic COPD is one of three interventions shown to improve survival; the indication is resting hypoxemia (saturation 88% or less), and the mortality benefit grows with the hours of use per day. Moderate resting or exercise desaturation does not carry the same benefit.\n**D. Noninvasive ventilation gives no benefit in cancer.** Reversed: in 200 patients with advanced cancer, noninvasive ventilation reduced dyspnea and morphine needs more than oxygen, although more patients stopped it because of mask intolerance and anxiety.\n\nTrap: 'oxygen relieves breathlessness' holds for the hypoxemic patient; at a normal saturation, air does as well.\n\nReference · Hazzard 8e, pp. 1074–1075. Harrison 22e, pp. 2255–2256. Abernethy et al., Lancet 2010;376:784–793. Nava et al., Lancet Oncol 2013;14:219–227. Long-Term Oxygen Treatment Trial Research Group, N Engl J Med 2016;375:1617–1627.",
+    "explanation": "Breathlessness and low oxygen are different targets. In COPD with chronic resting hypoxemia, long-term oxygen increases quality of life and prolongs survival, and in a subset of patients with COPD, noninvasive ventilation with bilevel positive airway pressure (BiPAP) can improve quality of life and survival. Without hypoxemia, oxygen through a nasal cannula relieved breathlessness no better than air, and long-term oxygen for moderate resting or exercise desaturation did not lengthen life. In advanced cancer, noninvasive ventilation relieved dyspnea and lowered morphine needs more than oxygen. **Long-term oxygen improves survival in COPD with chronic resting hypoxemia; for breathlessness without hypoxemia, oxygen is no better than air.**\n\nThe question asks about nonpharmacologic treatment of breathlessness near the end of life. The correct statement is the benefit demonstrated in trials, oxygen for hypoxemic COPD. The other three reverse study results: air matched oxygen in nonhypoxemic patients, BiPAP helps a subset with advanced COPD, and noninvasive ventilation helped patients with advanced cancer.\n\n**A. Oxygen beats air at normal saturation.** Reversed: in patients who were not hypoxemic, oxygen and air through a nasal cannula gave similar relief of breathlessness, so a brief individual trial of oxygen is reasonable and less burdensome measures, such as a fan or breathing techniques, come forward. Oxygen does outperform air when the patient is hypoxic, as in two studies of hypoxic cancer patients.\n**B. BiPAP not recommended in advanced COPD.** In a subset of patients with COPD, mainly stable disease with chronic hypercapnia, BiPAP can improve quality of life and prolong survival, though that survival evidence is less strong than for long-term oxygen. It is unsuitable only where it cannot serve comfort: a patient unable to protect the airway, or one for whom the mask itself has become the burden.\n**C. Oxygen improves quality of life and survival in hypoxemic COPD.** Right: oxygen in chronically hypoxemic COPD is one of three interventions shown to improve survival; the indication is resting hypoxemia (saturation 88% or less, or 89% or less with pulmonary hypertension, right heart failure or erythrocytosis), and the mortality benefit grows with the hours of use per day. Moderate resting or exercise desaturation does not carry the same benefit.\n**D. Noninvasive ventilation gives no benefit in cancer.** Reversed: in 200 patients with advanced cancer and acute respiratory failure, noninvasive ventilation reduced dyspnea faster and lowered morphine needs more than oxygen. The statement fits only the patient who cannot tolerate the mask: more patients stopped it, mainly because of mask intolerance and anxiety.\n\nTrap: 'oxygen relieves breathlessness' holds for the hypoxemic patient; at a normal saturation, air does as well.\n\nReference · Hazzard 8e, pp. 1074–1075. Harrison 22e, pp. 2255–2256, 2306, Table 313-2. Abernethy et al., Lancet 2010;376:784–793. Nava et al., Lancet Oncol 2013;14:219–227. Long-Term Oxygen Treatment Trial Research Group, N Engl J Med 2016;375:1617–1627.",
     "ref": "Hazzard 7e · p. 865-866",
     "images": [],
     "topic": 28,
@@ -190801,28 +190801,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oxygen beats air at normal saturation.** Reversed: in patients who were not hypoxemic, oxygen and air through a nasal cannula gave similar relief of breathlessness, so a brief individual trial of oxygen is reasonable and less burdensome measures, such as a fan or breathing techniques, come forward."
+          "body": ". Oxygen beats air at normal saturation.** Reversed: in patients who were not hypoxemic, oxygen and air through a nasal cannula gave similar relief of breathlessness, so a brief individual trial of oxygen is reasonable and less burdensome measures, such as a fan or breathing techniques, come forward. Oxygen does outperform air when the patient is hypoxic, as in two studies of hypoxic cancer patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". BiPAP not recommended in advanced COPD.** In a subset of patients with COPD, BiPAP can improve quality of life and prolong survival, although the survival evidence, in severe hypercapnia, is less strong than for long-term oxygen. Near the end of life it is a trial the patient can stop, as when the mask itself becomes the burden."
+          "body": ". BiPAP not recommended in advanced COPD.** In a subset of patients with COPD, mainly stable disease with chronic hypercapnia, BiPAP can improve quality of life and prolong survival, though that survival evidence is less strong than for long-term oxygen. It is unsuitable only where it cannot serve comfort: a patient unable to protect the airway, or one for whom the mask itself has become the burden."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Oxygen improves quality of life and survival in hypoxemic COPD.** Right: oxygen in chronically hypoxemic COPD is one of three interventions shown to improve survival; the indication is resting hypoxemia (saturation 88% or less), and the mortality benefit grows with the hours of use per day. Moderate resting or exercise desaturation does not carry the same benefit."
+          "body": ". Oxygen improves quality of life and survival in hypoxemic COPD.** Right: oxygen in chronically hypoxemic COPD is one of three interventions shown to improve survival; the indication is resting hypoxemia (saturation 88% or less, or 89% or less with pulmonary hypertension, right heart failure or erythrocytosis), and the mortality benefit grows with the hours of use per day. Moderate resting or exercise desaturation does not carry the same benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Noninvasive ventilation gives no benefit in cancer.** Reversed: in 200 patients with advanced cancer, noninvasive ventilation reduced dyspnea and morphine needs more than oxygen, although more patients stopped it because of mask intolerance and anxiety."
+          "body": ". Noninvasive ventilation gives no benefit in cancer.** Reversed: in 200 patients with advanced cancer and acute respiratory failure, noninvasive ventilation reduced dyspnea faster and lowered morphine needs more than oxygen. The statement fits only the patient who cannot tolerate the mask: more patients stopped it, mainly because of mask intolerance and anxiety."
         }
       ]
     ],
@@ -190851,7 +190851,7 @@
         ]
       },
       {
-        "text": "\nTrap: 'oxygen relieves breathlessness' holds for the hypoxemic patient; at a normal saturation, air does as well.\n\nReference · Hazzard 8e, pp. 1074–1075. Harrison 22e, pp. 2255–2256. Abernethy et al., Lancet 2010;376:784–793. Nava et al., Lancet Oncol 2013;14:219–227. Long-Term Oxygen Treatment Trial Research Group, N Engl J Med 2016;375:1617–1627."
+        "text": "\nTrap: 'oxygen relieves breathlessness' holds for the hypoxemic patient; at a normal saturation, air does as well.\n\nReference · Hazzard 8e, pp. 1074–1075. Harrison 22e, pp. 2255–2256, 2306, Table 313-2. Abernethy et al., Lancet 2010;376:784–793. Nava et al., Lancet Oncol 2013;14:219–227. Long-Term Oxygen Treatment Trial Research Group, N Engl J Med 2016;375:1617–1627."
       }
     ]
   },
@@ -208932,7 +208932,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "Dyspnea is a subjective symptom best measured by the patient's own report; it does not always correlate with hypoxia, hypercarbia or tachypnea. Its mechanisms fall into three groups: increased respiratory effort from obstruction (COPD, asthma, masses) or restriction (obesity, pleural effusion); weakness (multiple sclerosis, amyotrophic lateral sclerosis); and ventilation/perfusion mismatch (pulmonary embolism, heart failure). **In a trial of nasal-cannula air versus nasal-cannula oxygen, no difference in dyspnea relief was found when patients were not hypoxic; in two studies of hypoxic cancer patients, oxygen gave more benefit.**\n\nThe stem asks what is true of dyspnea at the end of life. The air-versus-oxygen statement is the evidence-based one: without hypoxia, air moving through the cannula relieved breathlessness as much as oxygen, so less burdensome measures such as a fan come first, while in hypoxic COPD long-term oxygen improves quality of life and survival.\n\n**A. Severity tracks desaturation directly.** Reversed: dyspnea does not always correlate with hypoxia, hypercarbia or tachypnea, so oximetry and blood gases rarely guide its palliation; the patient's self-report is the measure.\n**B. Air relieves like oxygen without hypoxia.** In non-hypoxic patients with life-limiting illness and refractory dyspnea, nasal air relieved breathlessness as much as nasal oxygen (median age 65), with no difference in side effects. In COPD without qualifying hypoxemia, oxygen may still offer some benefit, so a brief individual trial is reasonable.\n**C. Neurologic disease causes ventilation/perfusion mismatch.** Neurologic diseases such as multiple sclerosis and amyotrophic lateral sclerosis cause dyspnea through neuromuscular weakness; ventilation/perfusion mismatch is the mechanism of pulmonary embolism and heart failure, and anemia acts by reducing oxygen-carrying capacity.\n**D. Common in heart failure and COPD but rare in dementia.** Dyspnea is not limited to heart and lung disease: 24% of hospice patients without known cardiopulmonary disease had it, and older adults with dementia living at home are more likely to have bothersome dyspnea than those in nursing or residential facilities.\n\nReference · Hazzard 8e, pp. 1073–1074, 1082. Harrison 22e, p. 83; p. 269, Table 39-2. Abernethy AP et al., Lancet 2010;376:784–793. GOLD 2027 Report, p. 92.\n\nKey note: Hazzard 8e (p. 1073) lists anemia with pulmonary embolism and heart failure as examples of ventilation/perfusion mismatch; Harrison 22e (p. 269, Table 39-2) places anemia outside the pulmonary and cardiovascular causes, acting through oxygen-carrying capacity and metaboreceptors.",
+    "explanation": "Dyspnea is a subjective symptom best measured by the patient's own report; it does not always correlate with hypoxia, hypercarbia or tachypnea. Its physiologic mechanisms often fall into three groups: increased respiratory effort from obstruction (COPD, asthma, masses) or restriction (obesity, pleural effusion); weakness (multiple sclerosis, amyotrophic lateral sclerosis); and ventilation/perfusion mismatch (pulmonary embolism, heart failure). **In a study of nasal-cannula air versus nasal-cannula oxygen, no difference in dyspnea relief was found when patients were not hypoxic; in two studies of hypoxic cancer patients, oxygen gave more benefit.**\n\nThe stem asks what is true of dyspnea at the end of life. The air-versus-oxygen statement is the evidence-based one: without hypoxia, cannula air relieved breathlessness as much as oxygen, so less burdensome measures such as a fan come first, while in hypoxic COPD long-term oxygen improves quality of life and survival.\n\n**A. Severity tracks desaturation directly.** Reversed: dyspnea does not always correlate with hypoxia, hypercarbia or tachypnea, so oximetry and blood gases rarely guide its palliation; the patient's self-report is the measure. Saturation does decide a different question, long-term oxygen in COPD, which is given for a resting saturation of 88% or less.\n**B. Air relieves like oxygen without hypoxia.** In that study (median age 65) relief did not differ in patients who were not hypoxic. A separate double-blind trial of 239 outpatients with life-limiting illness and refractory dyspnea (mean age 73) also found oxygen no better than room air, with no difference in side effects, and advised less burdensome measures after a brief individual trial of oxygen; in COPD without qualifying hypoxemia, oxygen may still offer some benefit.\n**C. Neurologic disease causes ventilation/perfusion mismatch.** Neurologic diseases such as multiple sclerosis and amyotrophic lateral sclerosis cause dyspnea through neuromuscular weakness; ventilation/perfusion mismatch is the mechanism of pulmonary embolism and heart failure, and anemia acts by reducing oxygen-carrying capacity.\n**D. Common in heart failure and COPD but rare in dementia.** Half right: breathlessness heads the list in heart failure (88%) and COPD (97%), but it is also the most common symptom listed in dementia (46%), ahead of constipation and pain. Older adults with dementia living at home are more likely to have bothersome dyspnea than those in nursing or residential facilities, and 24% of hospice patients without known cardiopulmonary disease had dyspnea.\n\nReference · Hazzard 8e, pp. 1072–1074, 1082, Figure 69-1. Harrison 22e, p. 83; p. 269, Table 39-2; p. 2256. Abernethy AP et al., Lancet 2010;376:784–793. GOLD 2027 Report, p. 92.\n\nKey note: Hazzard 8e (p. 1073) lists anemia with pulmonary embolism and heart failure as examples of ventilation/perfusion mismatch; Harrison 22e (p. 269, Table 39-2) places anemia outside the pulmonary and cardiovascular causes, acting through oxygen-carrying capacity and metaboreceptors.",
     "ref": "Hazzard 8e · p. 1073-1074",
     "images": [],
     "topic": 28,
@@ -208958,14 +208958,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Severity tracks desaturation directly.** Reversed: dyspnea does not always correlate with hypoxia, hypercarbia or tachypnea, so oximetry and blood gases rarely guide its palliation; the patient's self-report is the measure."
+          "body": ". Severity tracks desaturation directly.** Reversed: dyspnea does not always correlate with hypoxia, hypercarbia or tachypnea, so oximetry and blood gases rarely guide its palliation; the patient's self-report is the measure. Saturation does decide a different question, long-term oxygen in COPD, which is given for a resting saturation of 88% or less."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Air relieves like oxygen without hypoxia.** In non-hypoxic patients with life-limiting illness and refractory dyspnea, nasal air relieved breathlessness as much as nasal oxygen (median age 65), with no difference in side effects. In COPD without qualifying hypoxemia, oxygen may still offer some benefit, so a brief individual trial is reasonable."
+          "body": ". Air relieves like oxygen without hypoxia.** In that study (median age 65) relief did not differ in patients who were not hypoxic. A separate double-blind trial of 239 outpatients with life-limiting illness and refractory dyspnea (mean age 73) also found oxygen no better than room air, with no difference in side effects, and advised less burdensome measures after a brief individual trial of oxygen; in COPD without qualifying hypoxemia, oxygen may still offer some benefit."
         }
       ],
       [
@@ -208979,13 +208979,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Common in heart failure and COPD but rare in dementia.** Dyspnea is not limited to heart and lung disease: 24% of hospice patients without known cardiopulmonary disease had it, and older adults with dementia living at home are more likely to have bothersome dyspnea than those in nursing or residential facilities."
+          "body": ". Common in heart failure and COPD but rare in dementia.** Half right: breathlessness heads the list in heart failure (88%) and COPD (97%), but it is also the most common symptom listed in dementia (46%), ahead of constipation and pain. Older adults with dementia living at home are more likely to have bothersome dyspnea than those in nursing or residential facilities, and 24% of hospice patients without known cardiopulmonary disease had dyspnea."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "Dyspnea is a subjective symptom best measured by the patient's own report; it does not always correlate with hypoxia, hypercarbia or tachypnea. Its mechanisms fall into three groups: increased respiratory effort from obstruction (COPD, asthma, masses) or restriction (obesity, pleural effusion); weakness (multiple sclerosis, amyotrophic lateral sclerosis); and ventilation/perfusion mismatch (pulmonary embolism, heart failure). **In a trial of nasal-cannula air versus nasal-cannula oxygen, no difference in dyspnea relief was found when patients were not hypoxic; in two studies of hypoxic cancer patients, oxygen gave more benefit.**\n\nThe stem asks what is true of dyspnea at the end of life. The air-versus-oxygen statement is the evidence-based one: without hypoxia, air moving through the cannula relieved breathlessness as much as oxygen, so less burdensome measures such as a fan come first, while in hypoxic COPD long-term oxygen improves quality of life and survival.\n"
+        "text": "Dyspnea is a subjective symptom best measured by the patient's own report; it does not always correlate with hypoxia, hypercarbia or tachypnea. Its physiologic mechanisms often fall into three groups: increased respiratory effort from obstruction (COPD, asthma, masses) or restriction (obesity, pleural effusion); weakness (multiple sclerosis, amyotrophic lateral sclerosis); and ventilation/perfusion mismatch (pulmonary embolism, heart failure). **In a study of nasal-cannula air versus nasal-cannula oxygen, no difference in dyspnea relief was found when patients were not hypoxic; in two studies of hypoxic cancer patients, oxygen gave more benefit.**\n\nThe stem asks what is true of dyspnea at the end of life. The air-versus-oxygen statement is the evidence-based one: without hypoxia, cannula air relieved breathlessness as much as oxygen, so less burdensome measures such as a fan come first, while in hypoxic COPD long-term oxygen improves quality of life and survival.\n"
       },
       {
         "options": [
@@ -209008,7 +209008,7 @@
         ]
       },
       {
-        "text": "\nReference · Hazzard 8e, pp. 1073–1074, 1082. Harrison 22e, p. 83; p. 269, Table 39-2. Abernethy AP et al., Lancet 2010;376:784–793. GOLD 2027 Report, p. 92.\n\nKey note: Hazzard 8e (p. 1073) lists anemia with pulmonary embolism and heart failure as examples of ventilation/perfusion mismatch; Harrison 22e (p. 269, Table 39-2) places anemia outside the pulmonary and cardiovascular causes, acting through oxygen-carrying capacity and metaboreceptors."
+        "text": "\nReference · Hazzard 8e, pp. 1072–1074, 1082, Figure 69-1. Harrison 22e, p. 83; p. 269, Table 39-2; p. 2256. Abernethy AP et al., Lancet 2010;376:784–793. GOLD 2027 Report, p. 92.\n\nKey note: Hazzard 8e (p. 1073) lists anemia with pulmonary embolism and heart failure as examples of ventilation/perfusion mismatch; Harrison 22e (p. 269, Table 39-2) places anemia outside the pulmonary and cardiovascular causes, acting through oxygen-carrying capacity and metaboreceptors."
       }
     ]
   },
