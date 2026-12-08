@@ -22961,16 +22961,16 @@
       },
       {
         "title": "Long-term oxygen & noninvasive ventilation",
-        "mnemonic": "Daily O2: PaO2 ≤55 mm Hg (7.3 kPa) / SpO2 ≤88%, or ≤59 (7.9 kPa) / ≤89% + cor pulmonale, PH or Hct >55%; ≥16 h (book) / >15 h (GOLD); acute NIV: PaCO2 >45 + pH ≤7.35",
+        "mnemonic": "Daily O2: PaO2 ≤55 mm Hg (7.3 kPa) / SpO2 ≤88%, or ≤59 (7.9 kPa) / ≤89% + cor pulmonale, PH or Hct >55%; ≥16 h (book) / ≥15 h (current); acute NIV: PaCO2 >45 + pH ≤7.35",
         "page": "1256–1257",
         "groups": [
           {
             "title": "Daily long-term oxygen therapy (LTOT) (Table 81-11, p1256)",
             "items": [
-              "Daily long-term oxygen therapy (LTOT; at least 16 hours per day in Table 81-11, more than 15 hours per day in GOLD 2027) is indicated for a resting arterial oxygen tension (PaO2) of 55 mm Hg (7.3 kPa) or less or pulse oxygen saturation (SpO2) of 88% or less; or a PaO2 of 59 mm Hg (7.9 kPa) or less or SpO2 of 89% or less with congestive heart failure or cor pulmonale, pulmonary hypertension or erythrocytosis (hematocrit above 55%), at rest, on exertion and/or during sleep (Table 81-11, p1256).",
+              "Daily long-term oxygen therapy (LTOT; at least 16 hours per day in Table 81-11, at least 15 hours per day in current practice, 24 hours being no better than 15) is indicated for a resting arterial oxygen tension (PaO2) of 55 mm Hg (7.3 kPa) or less or pulse oxygen saturation (SpO2) of 88% or less; or a PaO2 of 59 mm Hg (7.9 kPa) or less or SpO2 of 89% or less with congestive heart failure or cor pulmonale, pulmonary hypertension or erythrocytosis (hematocrit above 55%), at rest, on exertion and/or during sleep (Table 81-11, p1256).",
               "Needing LTOT is a poor prognostic sign; a formal prescription states indications, conditions of use (rest, exercise, sleep) and system; LTOT worn more than 16 hours a day improves survival in severe resting hypoxemia, and can improve exercise capacity, dyspnea, sleep, cognition, depression and quality of life and reduce hospitalization (p1256–1257).",
               "The text on p1256 gives the survival threshold as PaO2 ≤60 mm Hg; the survival trials enrolled patients with PaO2 55 mm Hg (7.3 kPa) or less, or below 60 mm Hg (8.0 kPa) with cor pulmonale or polycythemia (GOLD 2027 report).",
-              "Current practice (not the book): GOLD 2027 prescribes LTOT for more than 15 hours a day for PaO2 55 mm Hg (7.3 kPa) or less or arterial oxygen saturation (SaO2) 88% or less confirmed twice over 3 weeks, or PaO2 55–60 mm Hg (7.3–8.0 kPa) or SaO2 88% with pulmonary hypertension, edema suggesting heart failure or polycythemia (hematocrit above 55%); 24 hours a day was not better than 15 hours a day for hospitalization or death at 1 year — GOLD 2027 report."
+              "Current practice (not the book): GOLD 2027 prescribes LTOT for at least 15 hours a day (its text writes more than 15) for PaO2 55 mm Hg (7.3 kPa) or less or arterial oxygen saturation (SaO2) 88% or less confirmed twice over 3 weeks, or PaO2 55–60 mm Hg (7.3–8.0 kPa) or SaO2 88% with pulmonary hypertension, edema suggesting heart failure or polycythemia (hematocrit above 55%); 24 hours a day was not better than 15 hours a day for hospitalization or death at 1 year — GOLD 2027 report."
             ]
           },
           {
@@ -23112,7 +23112,7 @@
             "title": "Antibiotics (Table 81-13, p1236, 1260–1261)",
             "items": [
               "Antibiotics are considered when sputum purulence and/or volume increase: mild, none; moderate (at least two of more dyspnea, more sputum volume, more purulence, without respiratory failure): oral macrolide, doxycycline, cephalosporin, amoxicillin-clavulanate, trimethoprim-sulfamethoxazole or fluoroquinolone (ciprofloxacin and a sputum culture if Pseudomonas risk); severe (the same symptoms with respiratory failure): fluoroquinolone, antipseudomonal penicillin, third-generation cephalosporin, vancomycin if MRSA (methicillin-resistant Staphylococcus aureus) is a concern (piperacillin-tazobactam or ceftazidime and a culture if Pseudomonas risk; nasal MRSA swab and culture if MRSA risk) (Table 81-13, p1260; the printed footnote letters are misassigned).",
-              "Choice depends on history, tolerance, severity, comorbidities, interactions, prior failure and local resistance; resistant organisms are more likely in nursing-facility residents, after time in acute or subacute care within 90 days, and with severe obstruction (forced expiratory volume in 1 second [FEV1] below 30% predicted or FEV1 Z-score below −2.55) (p1236, 1261).",
+              "Choice depends on history, tolerance, severity, comorbidities, interactions, prior failure and local resistance; resistant organisms are more likely in nursing-facility residents, after time in acute or subacute care within 90 days, and with severe obstruction (forced expiratory volume in 1 second [FEV1] below 30% predicted or FEV1 Z-score below −2.55) (p1236, 1261); for Pseudomonas in pneumonia, chapter 105 uses FEV1 below 35% predicted (Table 105-2, p1682).",
               "Duration in the book is typically 3 to 7 days without complicating factors such as pneumonia; bronchiectasis may need 10 to 14 days (p1236, 1261).",
               "Current practice (not the book): 5 to 7 days of antibiotics, 5 days or less for outpatients — GOLD 2027 report; Harrison 22e, p2259."
             ]
@@ -28037,7 +28037,7 @@
           {
             "title": "Patients on chronic corticosteroids (p1526, 1532)",
             "items": [
-              "Patients on chronic corticosteroids likely have iatrogenic secondary hypoadrenalism and follow the same principles (alert bracelet, sick days); in the book, those on more than 10 mg prednisone daily (or more than 1 mg dexamethasone) need not increase the dose for sick days (p1532). Current practice (not the book): in minor illness, prednisone below 10 mg is raised to 10 mg daily for 2–5 days until well; at 10 mg or more no increase is needed unless hemodynamically unstable (European Society of Endocrinology [ESE]/Endocrine Society 2024, Table 8).",
+              "Patients on chronic corticosteroids likely have iatrogenic secondary hypoadrenalism and follow the same principles (alert bracelet, sick days); in the book, those on more than 10 mg prednisone daily (or more than 1 mg dexamethasone) need not increase the dose for sick days (p1532). Current practice (not the book): in minor illness, prednisone below 10 mg is raised to 10 mg daily for 2–5 days until well; at 10 mg or more no increase is needed unless hemodynamically unstable. For moderate or major stress (hospital admission, surgery) or when tablets cannot be taken or kept down, intravenous or intramuscular stress-dose hydrocortisone is given unless the daily dose is already prednisone 50 mg or more (or dexamethasone 6–8 mg or more) (European Society of Endocrinology [ESE]/Endocrine Society 2024, Table 8).",
               "Stopping chronic corticosteroid therapy needs a taper over days to months so the HPA axis recovers and adrenal crisis is avoided, its length depending on dose and duration; the book's thresholds differ (more than 1 month on p1532, 3 months or more in Key Clinical Point 6, p1526), and the 2024 ESE/Endocrine Society guideline counts supraphysiologic doses for more than 3–4 weeks as long-term therapy."
             ]
           }
