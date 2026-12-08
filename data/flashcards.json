@@ -10601,32 +10601,6 @@
     "page": 1370
   },
   {
-    "id": "ch45-study-recall-7",
-    "chapter": "45",
-    "front": "How long should carotid sinus massage be performed, and when does the maximal heart-rate fall occur?",
-    "back": "5 to 10 seconds (massage is done sequentially on each side under continuous heart-rate and blood-pressure monitoring); the maximal fall in heart rate usually occurs within 5 seconds of the onset of massage (p669).",
-    "questionIds": [],
-    "recallKeys": [
-      "45s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p669",
-    "page": 669
-  },
-  {
-    "id": "ch45-study-recall-12",
-    "chapter": "45",
-    "front": "What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?",
-    "back": "Only 1% to 2% diagnostic yield in unselected populations; a 24-hour Holter is useful when symptoms occur daily or almost daily. An implantable loop recorder is recommended early to capture infrequent recurrent unexplained syncope when arrhythmia remains a concern (p671–672).",
-    "questionIds": [],
-    "recallKeys": [
-      "45s:recall-12"
-    ],
-    "fromRecall": true,
-    "anchor": "p671",
-    "page": 671
-  },
-  {
     "id": "ch52-study-recall-1",
     "chapter": "52",
     "front": "How many people in the US have symptomatic OA, and what is its rank among causes of disability?",
@@ -25550,5 +25524,956 @@
     "fromRecall": true,
     "anchor": "p237",
     "page": 237
+  },
+  {
+    "id": "ch45-study-recall-1",
+    "chapter": "45",
+    "front": "What share of syncope in older adults is cardiac, what proportion remains unexplained, and what are the 1-year outcomes after an ED syncope visit?",
+    "back": "Cardiac causes account for about one-third of syncope cases in older patients (carrying higher morbidity and mortality irrespective of age; Key Clinical Point 3 overstates them as \"most prevalent\"; p665, p667), while up to 40% of cases remain unexplained despite extensive inpatient evaluation (p666). In a 1-year meta-analysis of ED syncope visits, mortality was 7%, recurrence requiring hospitalization was 16%, and cardiac device insertion occurred in 6.0% (p665).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p665",
+    "page": 665
+  },
+  {
+    "id": "ch45-study-recall-2",
+    "chapter": "45",
+    "front": "How does normal aging alter the baroreflex and sympathetic response to standing, and why is postural heart rate unreliable for detecting hypovolemia?",
+    "back": "Standing pools 500 to 1,000 mL of blood in the legs and splanchnic bed. Normal aging lowers baroreflex sensitivity and causes a defect in beta-adrenergic receptor signal transduction: although resting (basal) sympathetic outflow rises with age, the functional cardioacceleratory and vasoconstrictor response to posture change is diminished, not exaggerated (p666). Because of this baroreflex blunting, a postural heart-rate rise is not a reliable indicator of hypovolemia in older adults (p668).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p666",
+    "page": 666
+  },
+  {
+    "id": "ch45-study-recall-3",
+    "chapter": "45",
+    "front": "What blood pressure criteria define classical orthostatic hypotension, how should it be measured, and what threshold applies in supine hypertension?",
+    "back": "Classical orthostatic hypotension is a decline of 20 mm Hg or more in systolic BP and/or 10 mm Hg or more in diastolic BP on moving from supine or sitting to standing—either component alone satisfies the definition—ideally averaging 2 supine readings over 5 minutes and rechecking immediately and at 1 and 3 minutes of standing (p667, p672). Current practice (Harrison 22e p. 3546): use a ≥30/≥15 mm Hg threshold in patients with baseline supine hypertension, and classify drops after 3 minutes as delayed OH.",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p667",
+    "page": 667
+  },
+  {
+    "id": "ch45-study-recall-4",
+    "chapter": "45",
+    "front": "Why are alpha-1 blockers particularly hazardous in older adults, and how does chronic hypertension affect cerebral autoregulation?",
+    "back": "Because age-related baroreflex impairment leaves older adults effectively partially beta-blocked, adding an alpha-1 blocker (such as terazosin, doxazosin, or tamsulosin) can precipitate OH and syncope, and combined alpha- and beta-blockade is especially dangerous (AGS Beers 2023 strongly recommends avoiding non-selective alpha-1 blockers for hypertension or syncope) (p668). Chronic hypertension shifts the lower threshold of cerebral autoregulation upward to higher pressures, risking cerebral ischemia during abrupt BP falls even within \"normal\" ranges—yet chronic hypertension control may paradoxically improve BP regulation and reduce OH risk (p668).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p668",
+    "page": 668
+  },
+  {
+    "id": "ch45-study-recall-5",
+    "chapter": "45",
+    "front": "What defines postprandial hypotension, what is its primary physiologic mechanism, and how common is it in nursing homes and unexplained syncope?",
+    "back": "Postprandial hypotension is a systolic BP fall of 20 mm Hg or more within 2 hours of starting a meal (p668). Its primary mechanism is splanchnic blood pooling lowering venous return combined with failure to adequately increase sympathetic activity, heart rate, and peripheral vascular resistance, potentially worsened by vasodilatory insulin and gut peptides (neurotensin, VIP). It affects 24% to 36% of nursing home residents, 23% of older adults admitted to a geriatric hospital for syncope or falls, and 50% of older adults with unexplained syncope (p668).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p668",
+    "page": 668
+  },
+  {
+    "id": "ch45-study-recall-6",
+    "chapter": "45",
+    "front": "How is multiple system atrophy (MSA) distinguished clinically and biochemically from Parkinson disease and Lewy body dementia?",
+    "back": "In MSA, resting plasma norepinephrine is usually normal but fails to rise on standing or tilting, and patients can develop life-threatening laryngeal stridor and respiratory insufficiency alongside dysautonomia and motor signs (p668). Unlike Parkinson disease and Lewy body dementia, MSA lacks hallucinations and early cognitive defects and shows a poor or absent response (or at most transient per Harrison 22e p. 3548) to an adequate trial of levodopa (p668).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p668",
+    "page": 668
+  },
+  {
+    "id": "ch45-study-recall-7",
+    "chapter": "45",
+    "front": "How long should carotid sinus massage be performed, and when does the maximal heart-rate fall occur?",
+    "back": "5 to 10 seconds (massage is done sequentially on each side under continuous heart-rate and blood-pressure monitoring); the maximal fall in heart rate usually occurs within 5 seconds of the onset of massage (p669).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p669",
+    "page": 669
+  },
+  {
+    "id": "ch45-study-recall-8",
+    "chapter": "45",
+    "front": "What objective cutoffs define carotid sinus hypersensitivity (CSH) versus carotid sinus syndrome (CSS), and when is carotid sinus massage contraindicated?",
+    "back": "CSH is defined as asystole of 3 seconds or longer (cardioinhibitory), a systolic BP fall exceeding 50 mm Hg (vasodepressor; standardized as ≥50 mm Hg in Ch. 77 p1195 and the 2024/2026 European consortium), or both (mixed); reproduction of spontaneous syncope defines CSS (p669). Avoid carotid sinus massage in patients with carotid occlusion, carotid bruits, heart block, or a recent cerebrovascular event (TIA/stroke) or MI (within the prior 3 months per ESC 2018) (p669).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1195",
+    "page": 1195,
+    "readChapter": "77"
+  },
+  {
+    "id": "ch45-study-recall-9",
+    "chapter": "45",
+    "front": "Which clinical features distinguish a generalized tonic-clonic seizure from convulsive syncope?",
+    "back": "Brief myoclonic or occasionally tonic-clonic movements occur during syncope and mimic seizures (p669). Per Harrison 22e (Table 436-7, pp. 3418–3419), generalized seizures have motor activity lasting 30 to 60 seconds (vs ≤15 seconds, typically 1–10 s, in syncope), postictal confusion/sleepiness for many minutes to hours (vs <5 minutes in syncope), often postevent muscle soreness (vs sometimes in syncope), and sometimes tongue biting (vs rarely in syncope); urinary incontinence occurs sometimes in both.",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p669",
+    "page": 669
+  },
+  {
+    "id": "ch45-study-recall-10",
+    "chapter": "45",
+    "front": "Which diagnostic test had the highest yield in hospitalized older adults with syncope, and what cardiac biomarker thresholds predict MACE after an ED syncope visit?",
+    "back": "In a review of 2,106 hospitalized adults aged ≥65 years with syncope, postural blood pressure measurement was performed in only 38% of episodes yet had the highest yield of any test (diagnosis 18%–26%, management 25%–30%, etiology 15%–21%) (p672). Independently predictive MACE biomarkers after an ED syncope evaluation are an abnormal troponin, BNP ≥300 pg/mL, and NT-proBNP >156 pg/mL (p671).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p672",
+    "page": 672
+  },
+  {
+    "id": "ch45-study-recall-11",
+    "chapter": "45",
+    "front": "What proportion of ED syncope patients suffer a serious outcome within 7 to 30 days, and what key ECG and clinical findings mandate hospital admission?",
+    "back": "Approximately 10% suffer a serious outcome within 7 to 30 days (p673). High-risk admission criteria include persistently abnormal vital signs, volume depletion, GI bleed or acute hematocrit <30%, ACS, device dysfunction, valvular disease/new murmur, family history of sudden death, new dyspnea/CHF, exertional/supine/sitting syncope, immediate palpitations, and ECG findings of prolonged QT, fascicular block, repetitive SA block/sinus pauses, slow AF or persistent bradycardia <40 beats/min, ventricular arrhythmias, or Brugada pattern; also admit ≥24 hours if recurrent, alone, or unable to seek help (p673).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p673",
+    "page": 673
+  },
+  {
+    "id": "ch45-study-recall-12",
+    "chapter": "45",
+    "front": "What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?",
+    "back": "Only 1% to 2% diagnostic yield in unselected populations; a 24-hour Holter is useful when symptoms occur daily or almost daily. An implantable loop recorder is recommended early to capture infrequent recurrent unexplained syncope when arrhythmia remains a concern (p671–672).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p671",
+    "page": 671
+  },
+  {
+    "id": "ch45-study-recall-13",
+    "chapter": "45",
+    "front": "How do episode duration and audiometry separate BPPV, Ménière disease, recurrent vestibulopathy, and acoustic neuroma?",
+    "back": "BPPV causes abrupt head-movement-triggered vertigo lasting <1 minute without hearing loss (p670). Ménière disease causes discrete attacks (Hazzard: >120 minutes to 2 days; Bárány 2015: 20 min–12 h definite, up to 24 h probable) with fluctuating low-frequency SNHL, tinnitus, and ear fullness (p670, p674). Recurrent vestibulopathy has Ménière-like attack duration with no hearing loss or neurologic signs (p670). Acoustic neuroma causes gradual unilateral high-frequency SNHL, imbalance (rarely true vertigo), and an absent corneal reflex (p673–674).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p670",
+    "page": 670
+  },
+  {
+    "id": "ch45-study-recall-14",
+    "chapter": "45",
+    "front": "What head-turn angle and four criteria establish posterior-canal BPPV on the Dix-Hallpike maneuver, and when should HINTS be used instead?",
+    "back": "Turn the seated patient's head 45 degrees to one side and lower to supine with the head hanging below the table edge (~20° neck extension per AAO-HNSF 2017): posterior-canal BPPV produces (1) vertigo with torsional-upbeating (rotatory) nystagmus, (2) latency of 1 to 5 seconds, (3) paroxysmal duration of 10 to 20 seconds (<1 min in guidelines), and (4) fatigability (p673–674). Reserve HINTS (only by a trained clinician, per SAEM GRACE-3 2023) strictly for acute continuous vertigo with spontaneous nystagmus (AVS), never for episodic positional vertigo.",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p673",
+    "page": 673
+  },
+  {
+    "id": "ch45-study-recall-15",
+    "chapter": "45",
+    "front": "What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what changes does current guidance make to BPPV management?",
+    "back": "First-line for OH is withdrawing, substituting, or reducing culprit medications alongside nonpharmacologic measures (for severe neurogenic OH, current practice favors midodrine or droxidopa, fludrocortisone 0.05–0.2 mg/day [book 0.1–0.5 mg; avoid in heart failure], or pyridostigmine; note Hazzard misprints octreotide as 50 mg instead of 50 mcg) (p675). For symptomatic cardioinhibitory CSS, dual-chamber pacing abolishes syncope in 85% to 90%; for ICD after prior MI with unexplained syncope, ESC 2018 requires inducible sustained monomorphic VT on EPS (p675). For posterior-canal BPPV, perform the Epley maneuver—AAO-HNSF 2017 strongly recommends against postprocedural postural restrictions (no upright sleeping or collar) and against routine vestibular suppressants, while supervised vestibular rehabilitation improves chronic dizziness in 6 to 8 weeks (p676).",
+    "questionIds": [],
+    "recallKeys": [
+      "45s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p675",
+    "page": 675
+  },
+  {
+    "id": "ch102-study-recall-1",
+    "chapter": "102",
+    "front": "What is the prevalence range of low back pain in older adults (including the Israeli cohort), and how is duration classified?",
+    "back": "Older-adult prevalence ranges from 27% to 86% (Israeli study: 44% of 70-year-olds and 58% of 77-year-olds; Framingham ages 68–100: 22% on most days) (p1629). Duration is classified as acute (< 4 weeks), subacute (4 to 12 weeks), and chronic (> 3 months; some use > 6 months), though symptoms are usually recurrent or episodic rather than constant (p1630).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1629",
+    "page": 1629
+  },
+  {
+    "id": "ch102-study-recall-2",
+    "chapter": "102",
+    "front": "How do spinal tumors and vertebral osteomyelitis/discitis typically present, and what imaging is mandatory once spinal infection is found?",
+    "back": "Spinal tumors usually cause gradual, progressive, nonpositional pain worse at night lasting > 4 weeks with constitutional symptoms (or acute pain from a pathological fracture) (pp1630–1631). Vertebral osteomyelitis/discitis causes unremitting pain not relieved by rest (most common musculoskeletal complaint in infective endocarditis), can mimic mechanical disc disease, and fever can be absent in older adults; once discovered, obtain contrast MRI of the entire neural axis (cervical, thoracic, and lumbar) to exclude tandem noncontiguous infection (p1631).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1630",
+    "page": 1630
+  },
+  {
+    "id": "ch102-study-recall-3",
+    "chapter": "102",
+    "front": "What historical clue helps differentiate an osteoporotic sacral insufficiency fracture, and how often is there a preceding fall?",
+    "back": "Persistent low back, groin, or buttock pain with marked tenderness on direct sacral pressure suggests an osteoporotic sacral insufficiency fracture; approximately 50% of patients had a preceding fall, and pain usually resolves spontaneously in 4 to 6 weeks (p1631).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1631",
+    "page": 1631
+  },
+  {
+    "id": "ch102-study-recall-4",
+    "chapter": "102",
+    "front": "What proportion of vertebral compression fractures are symptomatic, what is the 5-year repeat fracture risk, and what finding triggers urgent MRI/CT and surgical consultation?",
+    "back": "Only approximately 30% to 40% of vertebral compression fractures are clinically symptomatic, pain typically resolves in 4 to 6 weeks, and studies suggest over 20% of patients sustain another fracture within 5 years (p1631). New neurologic abnormalities (dermatomal sensory deficits, focal weakness, or clonus) with abrupt back pain suggest retropulsed bone fragments and require urgent MRI or CT plus urgent spine-surgeon consultation (p1635).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1631",
+    "page": 1631
+  },
+  {
+    "id": "ch102-study-recall-5",
+    "chapter": "102",
+    "front": "What is the most common spinal level for lumbar spinal stenosis, and which nerve root is most often affected?",
+    "back": "L4–L5 is the most common level (followed by L3–L4 and L5–S1), and lateral recess stenosis at L4–L5 most often compresses the L5 nerve root, producing an L5 radiculopathy (p1632).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1632",
+    "page": 1632
+  },
+  {
+    "id": "ch102-study-recall-7",
+    "chapter": "102",
+    "front": "How do treadmill and stationary bicycle tests—and bedside standing-still relief—separate neurogenic from vascular claudication?",
+    "back": "Neurogenic claudication worsens on the treadmill and is relieved on the stationary bicycle (lumbar flexion widens the canal), worsens on standing, and improves leaning forward on a walker (p1632, p1636); vascular claudication causes persistent difficulty on both tests, occurs after a fixed walking distance, and eases promptly on standing still (Ch. 78 p1210).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1632",
+    "page": 1632
+  },
+  {
+    "id": "ch102-study-recall-8",
+    "chapter": "102",
+    "front": "After what age does lumbar disc herniation become less common, and why?",
+    "back": "Beyond age 55, because the nucleus pulposus loses water content with aging (p1633).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1633",
+    "page": 1633
+  },
+  {
+    "id": "ch102-study-recall-9",
+    "chapter": "102",
+    "front": "What defines diffuse idiopathic skeletal hyperostosis (DISH) radiographically?",
+    "back": "Flowing calcification and ossification along the anterolateral aspect of at least 4 contiguous vertebral bodies, relative preservation of intervertebral disc height, and absence of apophyseal joint bony ankylosis or other ankylosing spondylitis features (p1633).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1633",
+    "page": 1633
+  },
+  {
+    "id": "ch102-study-recall-10",
+    "chapter": "102",
+    "front": "List the passive hip range-of-motion benchmarks used to help distinguish hip from back pathology.",
+    "back": "Normal supine passive hip range of motion is 40° abduction (before the pelvis tilts), more than 100° flexion, 50° to 60° external rotation (heel toward midline; a later paragraph states 60°), and 20° internal rotation (heel away from midline) (p1634).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1634",
+    "page": 1634
+  },
+  {
+    "id": "ch102-study-recall-12",
+    "chapter": "102",
+    "front": "How frequent are lumbar MRI abnormalities in pain-free older adults, and when is CT myelography indicated?",
+    "back": "Only 36% of pain-free adults had normal lumbar MRIs; among asymptomatic adults > 60 years, 36% had herniated nucleus pulposus, 21% spinal stenosis, and 93% degenerative disc disease; over age 65, 100% had disc degeneration/desiccation and 83% a disc bulge (p1636). CT myelography is reserved for lumbar deformity (scoliosis) or MRI-intolerant patients (showing an hourglass constriction; drawbacks: invasiveness and radiation) (p1636).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1636",
+    "page": 1636
+  },
+  {
+    "id": "ch102-study-recall-13",
+    "chapter": "102",
+    "front": "Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does ASBMR 2019 view vertebral augmentation?",
+    "back": "Complete bed rest is not recommended (resume activity with gait/core PT and aquatic therapy), long-term bracing causes spinal immobility, paraspinal/core weakness, and disuse osteoporosis, and acute calcitonin is given for 2 to 4 weeks (p1638). Whereas Hazzard reserves augmentation for refractory severe pain, current practice (ASBMR 2019) finds no clinically significant benefit of vertebroplasty over placebo regardless of pain duration, insufficient evidence for kyphoplasty, and does not support routine vertebral augmentation (p1638).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1638",
+    "page": 1638
+  },
+  {
+    "id": "ch102-study-recall-14",
+    "chapter": "102",
+    "front": "What did the 400-patient epidural steroid trial and SPORT show in lumbar spinal stenosis, and what best predicts favorable surgical outcomes?",
+    "back": "In the 400-patient double-blind trial, epidural glucocorticoid plus lidocaine showed minimal or no short-term benefit over lidocaine alone at 6 weeks (no placebo arm) (p1639). In SPORT, surgical decompression outperformed nonoperative care from 3 months through 2 years, with 52% nonoperative crossover by 8 years (note erratum: SPORT stenosis baseline age was 65.5/63.9 years, not \"40s\", and RCT as-treated benefits converged in years 6–8). The strongest predictors of favorable surgical outcomes are good or excellent preoperative self-reported health and low cardiovascular comorbidity (p1639).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1639",
+    "page": 1639
+  },
+  {
+    "id": "ch102-study-recall-15",
+    "chapter": "102",
+    "front": "What is the reported complication rate range for lumbar decompressive surgery, and name 3 complication types?",
+    "back": "Reported complication rates range from 1.8% to 18% and include wound infection, durotomy, nerve root injury, vascular complications, epidural hematoma, implant failure, adjacent-segment degeneration, and nonunion (p1639).",
+    "questionIds": [],
+    "recallKeys": [
+      "102s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1639",
+    "page": 1639
+  },
+  {
+    "id": "ch108-study-recall-1",
+    "chapter": "108",
+    "front": "Which influenza types are clinically relevant, how many RNA segments does the virus carry, and what are the roles of hemagglutinin and neuraminidase?",
+    "back": "Only types A and B are clinically relevant (type C is not). Influenza is an enveloped virus with eight single-stranded RNA segments. Hemagglutinin binds respiratory epithelial cells to mediate viral entry through an endosome, while neuraminidase cleaves terminal sialic acid residues so new virions are released—serving as the target of neuraminidase inhibitors (p1733).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1733",
+    "page": 1733
+  },
+  {
+    "id": "ch108-study-recall-2",
+    "chapter": "108",
+    "front": "What is the biological difference between antigenic \"drift\" and antigenic \"shift,\" and which one carries pandemic risk?",
+    "back": "Antigenic drift consists of annual mutations causing small changes in hemagglutinin (Key Clinical Point 1 also names neuraminidase), which requires yearly vaccine reformulation and administration. Antigenic shift is recombination of whole RNA segments (of the 8 segments) with an animal-origin strain, creating a novel genotype and hemagglutinin with little or no preexisting human immunity and carrying pandemic risk (pp1733–1734).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1733",
+    "page": 1733
+  },
+  {
+    "id": "ch108-study-recall-3",
+    "chapter": "108",
+    "front": "Which hemagglutinin and neuraminidase subtypes currently have stable human lineages, and which pandemic years resulted from antigenic shift?",
+    "back": "Only H1, H2, H3 and N1, N2 have established stable human lineages. Antigenic shift caused the pandemics of 1957–1958, 1968–1969, and 2009 (p1734).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1734",
+    "page": 1734
+  },
+  {
+    "id": "ch108-study-recall-4",
+    "chapter": "108",
+    "front": "Compare influenza hospitalization rates in older adults with those in people aged 5 to 49 years.",
+    "back": "Influenza hospitalization rates are 136 to 508 per 100,000 in older adults compared with 10 to 25 per 100,000 in people aged 5 to 49 years (p1734).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1734",
+    "page": 1734
+  },
+  {
+    "id": "ch108-study-recall-5",
+    "chapter": "108",
+    "front": "Why is a negative rapid antigen test insufficient to rule out influenza in an older adult, and what test should be used instead?",
+    "back": "Rapid antigen and ELISA tests are very insensitive in older adults (sensitivity as low as 20%, pp1734–1735), so a negative result does not exclude infection. RT-PCR is more than 90% sensitive (Key Clinical Point 3, p1733) and over 95% sensitive and specific (p1735), making it the preferred test.",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1734",
+    "page": 1734
+  },
+  {
+    "id": "ch108-study-recall-6",
+    "chapter": "108",
+    "front": "What vaccine-effectiveness range was found for strain-match seasons compared with mismatch seasons in the 2014 systematic review?",
+    "back": "In the 2014 systematic review of 35 studies across 15 countries, vaccine effectiveness against medically attended acute respiratory illness was 38% to 70% during strain-match seasons and 15% to 59% during mismatch seasons, described as an important but modest role (p1735).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1735",
+    "page": 1735
+  },
+  {
+    "id": "ch108-study-recall-7",
+    "chapter": "108",
+    "front": "How does high-dose influenza vaccine differ from standard-dose inactivated vaccine, and what were the results of the nursing-home prophylaxis trial comparing zanamivir with rimantadine?",
+    "back": "High-dose vaccine (HD-IIV4 in Hazzard; current trivalent formulation HD-IIV3 per WHO 2023 and CDC 2026–27) contains four times the antigen dose per component (60 µg vs 15 µg hemagglutinin per strain, Harrison 22e) and generates higher antibody levels and greater clinical effectiveness against illness and hospitalization in older adults. In the nursing-home randomized trial, influenza risk was 3% with zanamivir chemoprophylaxis compared with 8% with rimantadine (p = 0.038) (p1735).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1735",
+    "page": 1735
+  },
+  {
+    "id": "ch108-study-recall-8",
+    "chapter": "108",
+    "front": "Within what time window do neuraminidase inhibitors (zanamivir and oseltamivir) reduce clinical severity when used as treatment, and what is their approximate prophylactic effectiveness?",
+    "back": "Treatment reduces clinical severity when started within 48 hours of symptom onset (Hazzard's stated window; hospitalized and severely ill patients are treated regardless of illness duration under IDSA 2019, and Ch. 105 p1689 adds oseltamivir in severe CAP even after 48 hours). Prophylactic effectiveness is approximately 70% to 90% (p1736).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1689",
+    "page": 1689,
+    "readChapter": "105"
+  },
+  {
+    "id": "ch108-study-recall-9",
+    "chapter": "108",
+    "front": "Which clinical features help distinguish RSV from influenza in older adults, and how do current adult RSV vaccine recommendations differ from Hazzard?",
+    "back": "Although RSV and influenza overlap clinically, fever is typically less pronounced and wheezing is more pronounced with RSV than with influenza (wheezing on examination 82% vs 68% in hospitalized older and high-risk adults, Walsh 2007; p1737). Hazzard states there are no licensed RSV vaccines (p1737), whereas current practice (CDC, February 2026) recommends a single dose (not annual) of Arexvy, Abrysvo, or mResvia for all adults aged 75 years or older and adults aged 50 to 74 years at increased risk of severe RSV disease.",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1737",
+    "page": 1737
+  },
+  {
+    "id": "ch108-study-recall-10",
+    "chapter": "108",
+    "front": "How do RSV viral shedding titers and duration differ between infants and adults?",
+    "back": "Infants shed higher titers (10⁵ to 10⁶ pfu/mL) for longer (10 to 14 days), whereas adults shed lower titers (10² to 10³ pfu/mL) for a shorter period (3 to 6 days) (p1737).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1737",
+    "page": 1737
+  },
+  {
+    "id": "ch108-study-recall-11",
+    "chapter": "108",
+    "front": "In the Rochester prospective cohorts (Falsey 2005), what proportion of high-risk adults (chronic heart or lung disease) developed RSV, and what fraction were hospitalized?",
+    "back": "10% (56 of 540 high-risk adults with CHF or chronic pulmonary disease, not restricted to age ≥65, 4% to 10% annually—separate from the 608 healthy elderly aged ≥65, of whom 46 [8%] developed RSV; Hazzard calls them \"high-risk older participants\" [sic]); 16% of high-risk adults with RSV required hospitalization (p1737).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1737",
+    "page": 1737
+  },
+  {
+    "id": "ch108-study-recall-12",
+    "chapter": "108",
+    "front": "What is the only licensed antiviral for RSV, and what limits its practical use in older adults?",
+    "back": "Ribavirin is the only licensed RSV antiviral, but adult efficacy data are sparse, aerosol delivery via face mask is difficult in older adults, and it is teratogenic (a hazard to healthcare workers and visiting family). Care is otherwise supportive only (p1737).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1737",
+    "page": 1737
+  },
+  {
+    "id": "ch108-study-recall-13",
+    "chapter": "108",
+    "front": "Which receptor does SARS-CoV-2 use to enter cells, and why does its upper-respiratory-tract tropism matter for transmission?",
+    "back": "SARS-CoV-2 enters respiratory epithelial cells via the ACE2 receptor. Unlike SARS-CoV and MERS-CoV (which replicate mainly in the lower respiratory tract), SARS-CoV-2 reaches high viral loads in the upper respiratory tract, and pharyngeal shedding peaks at the very beginning of infection, enabling presymptomatic spread. Hazzard attributes up to 79% of documented cases to asymptomatic or presymptomatic spread [sic: Li et al., Science 2020, modeled undocumented infections, which also include mild symptomatic cases] (p1738).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1738",
+    "page": 1738
+  },
+  {
+    "id": "ch108-study-recall-14",
+    "chapter": "108",
+    "front": "What proportion of COVID-19 patients in one study (mean age 81) presented with atypical symptoms, and what did those look like?",
+    "back": "40% presented atypically with falls, generalized weakness, and delirium rather than the classic picture of fever, cough, fatigue, and dyspnea (p1738).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1738",
+    "page": 1738
+  },
+  {
+    "id": "ch108-study-recall-15",
+    "chapter": "108",
+    "front": "What did the Clinical Frailty Scale predict better than age or comorbidity alone, and what fraction of COVID-19 deaths occurred in the postacute and long-term care sector despite its small share of cases?",
+    "back": "In one observational cohort of hospitalized adults, frailty on the Clinical Frailty Scale was associated with 7-day mortality and predicted disease outcome better than age or comorbidity alone. As of November 2020, the postacute and long-term care sector accounted for more than a quarter (>25%) of deaths despite representing only 2% of total confirmed cases (p1739).",
+    "questionIds": [],
+    "recallKeys": [
+      "108s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1739",
+    "page": 1739
+  },
+  {
+    "id": "ch88-study-recall-1",
+    "chapter": "88",
+    "front": "What two summary statistics in Chapter 88 establish cancer as predominantly a disease of older adults?",
+    "back": "More than 60% of newly diagnosed malignant tumors and 70% of all cancer deaths occur in people aged 65 years or older, and cancer is the leading cause of death in men and women aged 60 to 79 years (p1381, p1393).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1381",
+    "page": 1381
+  },
+  {
+    "id": "ch88-study-recall-2",
+    "chapter": "88",
+    "front": "How can loss of telomere function promote malignancy, and when does telomere shortening actually begin?",
+    "back": "Loss of chromosome-end protection promotes genomic instability and oncogenic or tumor-suppressor mutations. The chapter describes functional decline from age 30 at about 1% per year (p1383), whereas Harrison 22e (p. 531) and leukocyte studies (Frenck et al., 1998) show shortening begins from birth (15–20 kb at birth), with rapid loss in early childhood (>1 kb/year) and an age-dependent rate thereafter.",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1383",
+    "page": 1383
+  },
+  {
+    "id": "ch88-study-recall-3",
+    "chapter": "88",
+    "front": "Why is cellular senescence called \"antagonistically pleiotropic,\" and what life-expectancy and time-to-benefit thresholds guide cancer screening?",
+    "back": "Cellular senescence suppresses cancer early in life through the reproductive years by arresting damaged cells, yet accumulated senescent fibroblasts acquire a senescence-associated secretory phenotype (SASP) (secreting IL-1, IL-6, heregulin, and MMP-3) that promotes tumor progression in later life (p1383–1384). For screening, overscreening commonly persists despite less than 5-year life expectancy (p1384); offer screening only when life expectancy exceeds the test's time to benefit—about 10 years for mammography and colorectal screening and more than 10 years for PSA (Ch. 11, pp158–164).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1383",
+    "page": 1383
+  },
+  {
+    "id": "ch88-study-recall-4",
+    "chapter": "88",
+    "front": "In the New Mexico study of 800 patients over 65, what fraction were asymptomatic at detection and what fraction delayed care for at least 1 year?",
+    "back": "Only 29% were asymptomatic at detection (48% presented within 2 months), while 19% delayed at least 12 weeks and 7.4% delayed at least 1 year (p1385).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1385",
+    "page": 1385
+  },
+  {
+    "id": "ch88-study-recall-5",
+    "chapter": "88",
+    "front": "How does stage at presentation in older adults differ between malignant melanoma and lung cancer?",
+    "back": "Malignant melanoma consistently presents with more advanced, deeper-penetrating local disease in older adults (with worse survival even when localized), whereas lung cancer shows the opposite pattern, presenting more often as localized disease (p1385).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1385",
+    "page": 1385
+  },
+  {
+    "id": "ch88-study-recall-6",
+    "chapter": "88",
+    "front": "Why does breast cancer appear biologically more indolent in older women, and does this translate into better survival?",
+    "back": "Older women have a higher frequency of estrogen receptor-positive tumors and longer tumor doubling times, but overall cancer-related survival is still lower in older women (p1385).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1385",
+    "page": 1385
+  },
+  {
+    "id": "ch88-study-recall-7",
+    "chapter": "88",
+    "front": "Which biological features drive the poorer prognosis of acute myelogenous leukemia (AML) in older adults?",
+    "back": "Older-adult AML combines reduced tolerance of induction therapy with intrinsically chemoresistant biology: high incidence of poor-prognosis karyotypes (5q−, 7q−), high frequency of antecedent myelodysplastic syndrome (MDS), increased chemoresistance protein expression (e.g., MDR1), lower blast propensity to apoptosis after cytarabine and daunorubicin induction, and increased marrow expression of ras, src, and TNF pathways (p1385–1386).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1385",
+    "page": 1385
+  },
+  {
+    "id": "ch88-study-recall-8",
+    "chapter": "88",
+    "front": "On the CARG chemotherapy-toxicity model, what grade 3 to 5 toxicity rates correspond to the low, intermediate, and high risk-point tiers?",
+    "back": "Low risk (0–5 points): 30%. Intermediate (6–9 points): 52%. High (10–19 points): 83% (p1388).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1388",
+    "page": 1388
+  },
+  {
+    "id": "ch88-study-recall-9",
+    "chapter": "88",
+    "front": "On the CRASH score, what hematologic and nonhematologic toxicity rates were seen in high-risk versus low-risk patients?",
+    "back": "High-risk: 100% hematologic and 93% nonhematologic toxicity. Low-risk: 7% hematologic and 33% nonhematologic toxicity (p1388).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1388",
+    "page": 1388
+  },
+  {
+    "id": "ch88-study-recall-10",
+    "chapter": "88",
+    "front": "What cut-offs define a positive brief CGA screen on G8, GFI, and VES-13, and what did GAP70+ and GAIN prove about acting on CGA results?",
+    "back": "Risk cut-offs: G8 ≤14/17 (2–3 min), GFI ≥4/15, and VES-13 ≥3/10 (<5 min) (p1389). Acting on deficits—not merely reporting scores—reduces toxicity: GAP70+ (718 patients ≥70, 40 published clusters [41 printed]) cut grade 3–5 toxicity by 20 percentage points (51% vs 71%), and GAIN (613 randomized / 605 analysed [620 printed], ≥65) cut grade ≥3 toxicity by 10.1 percentage points (50.5% vs 60.6%) (p1388); the 2023 ASCO update recommends GA plus GA-guided management (GAM) for all adults ≥65 receiving systemic therapy and introduces the Practical Geriatric Assessment (PGA).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1389",
+    "page": 1389
+  },
+  {
+    "id": "ch88-study-recall-11",
+    "chapter": "88",
+    "front": "How should renally cleared cytotoxics be dosed in older adults, how much may radiation affect normal tissue, and what cognitive counseling is required before prostate ADT?",
+    "back": "Because lean body mass declines with age, dose renally cleared cytotoxics (methotrexate, bleomycin, cisplatin, ifosfamide) by creatinine clearance rather than serum creatinine alone (p1390). Normal-tissue radiation effects may be enhanced by 10% to 15% (p1389). Prostate androgen-deprivation therapy (ADT) is not curative (typical first-line response 18–24 months) and causes osteoporosis and memory decline (associated with higher Alzheimer disease and dementia diagnoses in observational cohorts), so record baseline cognition and monitor for decline (p1390).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1390",
+    "page": 1390
+  },
+  {
+    "id": "ch88-study-recall-12",
+    "chapter": "88",
+    "front": "What thresholds trigger bone-directed therapy in an older woman taking an aromatase inhibitor?",
+    "back": "A T-score less than −2.0 SD alone, or less than −1.5 SD with one additional risk factor, or two or more risk factors without bone mineral density testing (p1390; confirmed by Hadji et al., 2017).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1390",
+    "page": 1390
+  },
+  {
+    "id": "ch88-study-recall-13",
+    "chapter": "88",
+    "front": "Which drugs are preferred for refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, and depressed versus non-depressed cancer anorexia?",
+    "back": "For refractory advanced-cancer nausea after ondansetron and metoclopramide, haloperidol (a butyrophenone D₂ antagonist) is a standard antiemetic and MASCC 2021 first-line choice alongside metoclopramide (p1391). For cancer depression (after checking TSH, B₁₂, calcium, and LFTs) with ischemic heart disease, BPH, or glaucoma, SSRIs (sertraline, citalopram—avoid paroxetine per Ch. 60 p930 and Beers Criteria) are first-line (p1392). Mirtazapine is useful in depressed cancer patients for mood, appetite, and sleep (p1392), whereas in non-depressed cancer anorexia it failed vs placebo (Hunter 2021) and low-dose olanzapine (2.5 mg nightly) is first-line (Harrison 22e, p. 509).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1391",
+    "page": 1391
+  },
+  {
+    "id": "ch88-study-recall-14",
+    "chapter": "88",
+    "front": "What proportion of allogeneic HSCT recipients develop delirium, and how did historical age limits differ for allogeneic versus autologous transplantation?",
+    "back": "Up to 50% develop delirium. Allogeneic transplantation was historically limited to patients younger than 50 years, whereas autologous transplantation has been performed in fit patients older than 70 years; reduced-intensity conditioning (RIC) lowers transplant-related mortality and removes traditional age barriers (p1391).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1391",
+    "page": 1391
+  },
+  {
+    "id": "ch88-study-recall-15",
+    "chapter": "88",
+    "front": "How is the age distribution of cancer patients and survivors projected to shift by 2030 and 2040, and what accelerated-aging outcomes affect older survivors?",
+    "back": "By 2030, 70% of cancer patients are projected to be aged 65 or older (with incidence rising nearly 70% from 2010 to 2030), and by 2040, 73% of cancer survivors are projected to be aged 65 or older and almost 50% aged 75 or older (p1392–1393). Cancer and its treatments can produce an accelerated or accentuated aging phenotype with frailty, myocardial infarction, congestive heart failure, ADL and mobility limits, comorbidities, second malignancies, late organ effects, and poorer physical and mental quality of life (p1393).",
+    "questionIds": [],
+    "recallKeys": [
+      "88s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1392",
+    "page": 1392
+  },
+  {
+    "id": "ch82-study-recall-1",
+    "chapter": "82",
+    "front": "How do human kidneys differ from rat kidneys in mass changes with age, and which anatomic region loses the most volume?",
+    "back": "In humans, kidney mass and size decline after the fourth decade (peaking in the third to fourth decade), whereas rat kidney weight increases throughout life (p1267, p1271). Most of the loss in human weight and volume occurs in the cortex, with relative sparing of the medulla (p1271).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-1"
+    ],
+    "fromRecall": true,
+    "anchor": "p1267",
+    "page": 1267
+  },
+  {
+    "id": "ch82-study-recall-2",
+    "chapter": "82",
+    "front": "How do renal blood flow, arteriolar resistance, and GFR change across the older population with normal aging?",
+    "back": "Average renal blood flow falls about 10% per decade, from 600 to 300 mL/min/1.73 m² by the ninth decade, with rising resistance in both afferent and efferent arterioles independent of cardiac output or renal mass (p1268). About 30% of people show no measurable GFR decline, the bulk lose about 10% of GFR and 10% of renal plasma flow per decade after the fourth decade, and 5% to 10% have accelerated loss without identifiable comorbidity (p1268, p1273).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1268",
+    "page": 1268
+  },
+  {
+    "id": "ch82-study-recall-3",
+    "chapter": "82",
+    "front": "Why should serum creatinine remain constant with normal aging, and what does the shape of the creatinine–clearance curve imply clinically?",
+    "back": "Because muscle mass and creatinine production fall steadily alongside GFR, serum creatinine should stay relatively constant; any rise signals a true fall in filtration beyond normal aging, and even an upper-normal value warrants renal drug dosing (p1268). Creatinine and clearance follow a hyperbolic curve that is steepest at low creatinine values, so a small early rise (such as 0.8 to 1.5 mg/dL) marks a far larger loss of clearance than a larger jump at high creatinine values (p1268).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-3"
+    ],
+    "fromRecall": true,
+    "anchor": "p1268",
+    "page": 1268
+  },
+  {
+    "id": "ch82-study-recall-4",
+    "chapter": "82",
+    "front": "What is the main geriatric limitation of the original MDRD formula, and how does current guidance estimate GFR in frail or sarcopenic older adults?",
+    "back": "The original 1999 MDRD formula was derived from community-dwelling volunteers aged 18 to 70 and was never validated in very old or frail populations, showing significant discrepancies at advanced age and weight extremes (pp1268–1269). Current practice (KDIGO 2024): laboratories use race-free equations (2021 CKD-EPI), and when creatinine-based eGFR is less accurate (as in frailty or sarcopenia) and affects a decision like drug dosing, use combined creatinine–cystatin C eGFR (eGFRcr-cys)—or measured GFR when greater accuracy will change treatment.",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1268",
+    "page": 1268
+  },
+  {
+    "id": "ch82-study-recall-5",
+    "chapter": "82",
+    "front": "What are the book's CKD duration requirement and stage subdivisions for moderately reduced GFR?",
+    "back": "Kidney damage or reduced function for at least 3 months. Stage 3 spans 30–59 mL/min/1.73 m²: 3A is 45–59 and 3B is 30–44 (p1269).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-5"
+    ],
+    "fromRecall": true,
+    "anchor": "p1269",
+    "page": 1269
+  },
+  {
+    "id": "ch82-study-recall-6",
+    "chapter": "82",
+    "front": "Why does measured creatinine clearance overestimate GFR, and what marker avoids reduced creatinine production?",
+    "back": "Some urinary creatinine is actively secreted by proximal tubules rather than filtered. Cystatin C avoids the age-related decline in creatinine production (p1269).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-6"
+    ],
+    "fromRecall": true,
+    "anchor": "p1269",
+    "page": 1269
+  },
+  {
+    "id": "ch82-study-recall-7",
+    "chapter": "82",
+    "front": "Is proteinuria a normal feature of human kidney aging, when should a patient be referred to nephrology, and what benign exceptions exist?",
+    "back": "No—despite falling GFR, sustained proteinuria is not normal human aging (unlike in aging rats) and requires a full work-up (p1269); Harrison 22e (p. 2414) notes that nonsustained functional/transient proteinuria (<1 g/24 h with fever, exercise, obesity, sleep apnea, stress, or heart failure) and orthostatic proteinuria are benign. Hazzard cites NKF guidelines recommending nephrology referral at stage 4 CKD (GFR 15–29 mL/min/1.73 m²) to manage acidosis, phosphorus retention, and anemia and begin kidney replacement discussions (p1269).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1269",
+    "page": 1269
+  },
+  {
+    "id": "ch82-study-recall-8",
+    "chapter": "82",
+    "front": "What tubular changes predispose older adults to acute kidney injury and electrolyte challenges, and how does fractional potassium excretion change as GFR falls?",
+    "back": "Functional MRI shows reduced ability to modulate renal medullary oxygenation, increasing sensitivity to acute ischemic renal failure; urine-concentrating and urine-acidifying capacities are impaired, nephrotoxin sensitivity rises, and glucose/amino acid transport declines in parallel with GFR from nephron loss (pp1269–1270). As GFR falls, fractional potassium excretion still rises, but less than in young adults (a blunted compensatory rise from lower aldosterone or aldosterone resistance, not a fall) (p1270).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1269",
+    "page": 1269
+  },
+  {
+    "id": "ch82-study-recall-9",
+    "chapter": "82",
+    "front": "What defines hypokalemia, what clinical and ECG findings does it produce, and what spot urine potassium suggests renal wasting?",
+    "back": "Hypokalemia is serum potassium less than 3.5 mEq/L (3.5 mmol/L) (up to 5% of older adults on contributing drugs/diet; 21% of inpatients). It causes proximal muscle weakness, intestinal ileus, cardiac arrhythmias, polyuria, and fatigue, often with hypomagnesemia (which must be repleted for potassium to correct), and an isolated urine potassium greater than 40 mEq/L (40 mmol/L) suggests renal wasting (p1270). Harrison 22e (pp. 356, 1874–1875) adds ECG findings: broad flat T waves, ST depression, prominent U waves, and QT/QU prolongation (most marked below 2.7 mmol/L).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1270",
+    "page": 1270
+  },
+  {
+    "id": "ch82-study-recall-10",
+    "chapter": "82",
+    "front": "Which therapies can abruptly drop potassium in severely malnourished patients, why avoid dextrose IV fluids in severe hypokalemia, and what is the safest replacement approach?",
+    "back": "Refeeding, aggressive insulin therapy, and aggressive bicarbonate replacement can precipitate catastrophic falls in serum potassium when malnutrition hides a large deficit; initiate replacement immediately when anticipated and avoid dextrose-containing IV fluids in severe hypokalemia (dextrose stimulates insulin release and worsens hypokalemia) (p1270; Harrison 22e, p. 357). Oral replacement is safest; when IV potassium is required for severe hypokalemia or arrhythmias, give small doses of 10 or 20 mEq (10 or 20 mmol) at a time with frequent rechecks (p1270).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1270",
+    "page": 1270
+  },
+  {
+    "id": "ch82-study-recall-11",
+    "chapter": "82",
+    "front": "What causes spurious hyperkalemia, why is a normal ECG unreliable in hyperkalemia, and which drug combinations and endocrine disorder deserve special attention?",
+    "back": "Spurious hyperkalemia results from hemolysis, severe thrombocytosis, severe leukocytosis, or red-cell disorders; confirm with a plasma potassium (p1271). A normal ECG never proves hyperkalemia is spurious or benign because the classic ECG sequence is seldom seen (p1271). High-risk settings include trimethoprim–sulfamethoxazole plus spironolactone, dual RAAS blockade, NSAIDs, type 2 diabetes, and type IV RTA; in unexpected episodic hyperkalemia with volume depletion and fatigue, consider adrenal insufficiency (pp1270–1271).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-11"
+    ],
+    "fromRecall": true,
+    "anchor": "p1271",
+    "page": 1271
+  },
+  {
+    "id": "ch82-study-recall-12",
+    "chapter": "82",
+    "front": "What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?",
+    "back": "IV calcium gluconate stabilizes the myocardial membrane immediately and transiently without lowering potassium. Insulin (fastest, within 15 minutes), inhaled β-agonists, and (in Hazzard, with metabolic acidosis) bicarbonate shift potassium into cells; loop-diuretic forced diuresis, exchange resins, and dialysis remove it (p1271). Current practice (Harrison 22e, p. 361; UKKA July 2026): IV bicarbonate has no role in acute treatment, and patiromer or sodium zirconium cyclosilicate (SZC) is preferred over sodium polystyrene sulfonate (which risks intestinal necrosis).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-12"
+    ],
+    "fromRecall": true,
+    "anchor": "p1271",
+    "page": 1271
+  },
+  {
+    "id": "ch82-study-recall-13",
+    "chapter": "82",
+    "front": "What drives age-related glomerulosclerosis microscopically, how do tubules and arterioles adapt, and why are older kidneys prone to emboli?",
+    "back": "As the glomerular tuft enlarges, postmitotic podocytes cannot multiply, detach, and expose bare basement membrane that triggers focal segmental then global glomerulosclerosis (by age 50, all examined autopsy subjects without known kidney disease had some evidence of sclerosis; accompanied by GBM thickening, while mesangial expansion is benign) (p1272). Remaining nephrons show proximal convoluted tubule hypertrophy/hyperplasia, cortical thinning creates distal convoluted tubule diverticula, and sclerosed glomeruli form afferent–efferent arteriovenous shunts that preserve medullary blood flow (p1272). Because one-fifth of cardiac output passes through the kidneys each minute, embolic disease is likely when systemic embolization or widespread vascular disease accompanies rapid renal decline (p1273).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-13"
+    ],
+    "fromRecall": true,
+    "anchor": "p1272",
+    "page": 1272
+  },
+  {
+    "id": "ch82-study-recall-14",
+    "chapter": "82",
+    "front": "What genetic and dietary findings distinguish disease progression from normal renal aging, and what do long-term kidney-donor data show about hyperfiltration?",
+    "back": "APOL1 variants (recent African ancestry) markedly raise nondiabetic ESKD, FSGS, and HIV-associated nephropathy risk, and in Hazzard's cohort data an African-American patient with hypertension, diabetes, or lupus who has a first-degree relative on kidney replacement therapy carries a ninefold higher risk of kidney disease compared with another African-American patient with the same disease burden and no family history (p1273). In rodents, caloric restriction (two-thirds calories) abolishes kidney aging far more effectively than protein restriction; in humans up to age 80, vegetarians (30 g/day protein) and nonvegetarians (100 g/day) had identical kidney function, so protein restriction is for uremic symptoms, not aging prevention (KDIGO 2024: 0.8 g/kg/day in CKD G3–G5, higher in frailty/sarcopenia) (pp1273–1274). Living kidney donors followed more than 20 years show no accelerated renal decline despite compensatory hypertrophy, challenging hyperfiltration as normal aging (p1274).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-14"
+    ],
+    "fromRecall": true,
+    "anchor": "p1273",
+    "page": 1273
+  },
+  {
+    "id": "ch82-study-recall-15",
+    "chapter": "82",
+    "front": "What mortality and cardiovascular risks accompany dialysis, what are the key pillars of kidney protection, and how do older-donor kidneys compare with staying on dialysis?",
+    "back": "Dialysis carries four to five times age-matched mortality and 10 times cardiovascular event risk (p1275). Preserve residual function via systolic blood pressure <120 mm Hg (KDIGO 2024: when tolerated; less intensive in frailty, fall risk, or postural hypotension) with an ACE inhibitor or ARB for albuminuria, SGLT2 inhibitors (KDIGO 2024: eGFR ≥20 in type 2 diabetes with CKD, ACR ≥200 mg/g, or heart failure; finerenone in type 2 diabetes with eGFR >25 and ACR >30 mg/g), lipid/glucose/weight control, avoiding nephrotoxins, and renal drug dosing (pp1275–1276). Older-donor kidneys have shorter graft longevity than younger-donor organs, yet recipients still do better on average than patients remaining on dialysis, and healthy older adults in their late sixties and early seventies are routinely offered transplantation (pp1275–1276).",
+    "questionIds": [],
+    "recallKeys": [
+      "82s:recall-15"
+    ],
+    "fromRecall": true,
+    "anchor": "p1275",
+    "page": 1275
   }
 ]
