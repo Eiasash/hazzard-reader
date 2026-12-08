@@ -293,7 +293,7 @@ The patient <strong>rises from a chair, walks 3 m at normal pace with their usua
 
 <details class="study-self-check" data-check-key="43s:recall-11"><summary>What are the protocols and impairment thresholds for the Alternate Step Test, Sit to Stand Test, and Short Physical Performance Battery?</summary>
 
-The <strong>Alternate Step Test</strong> times eight alternating foot placements onto an 18-cm step (<strong>10 seconds or more</strong> impaired; Table 43-2 prints more than 10 seconds). The <strong>Sit to Stand Test</strong> times five chair rises as fast as possible (<strong>12 seconds or more</strong> impaired; Table 43-2 prints more than 12 seconds). The <strong>Short Physical Performance Battery</strong> grades standing balance, chair rises, and gait from 0 to 4 each for a maximum total of <strong>12</strong> (<a href="?chapter=43#p637">p637</a>).
+The <strong>Alternate Step Test</strong> times eight alternating foot placements onto an 18-cm step (<strong>10 seconds or more</strong> impaired; the chapter assessment table prints more than 10 seconds). The <strong>Sit to Stand Test</strong> times five chair rises as fast as possible (<strong>12 seconds or more</strong> impaired; Table 43-2 prints more than 12 seconds). The <strong>Short Physical Performance Battery</strong> grades standing balance, chair rises, and gait from 0 to 4 each for a maximum total of <strong>12</strong> (<a href="?chapter=43#p637">p637</a>).
 
 </details>
 
