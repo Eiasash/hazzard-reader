@@ -228,7 +228,7 @@ Because the adverse effects of overt hyperthyroidism and hypothyroidism are reve
 
 ![Figure 98-4](hazzard8e_ch98_figure98-4.webp)
 
-> *FIGURE 98-4. General therapeutic approach to the management of subclinical hypothyroidism in nonpregnant adults. <sup>a</sup>Recommendation is based on an association of subclinical hypothyroidism with increased rates of the outcomes listed and is not based on clinical trial evidence that treatment can reduce these outcomes. (Reproduced with permission from Biondi B, Cappola AR, Cooper DS. Subclinical hypothyroidism: a review. _JAMA_ . 2019;322[2]:153–160.)*
+> *FIGURE 98-4. General therapeutic approach to the management of subclinical hypothyroidism in nonpregnant adults. <sup>a</sup>Recommendation is based on an association of subclinical hypothyroidism with increased rates of the outcomes listed and is not based on clinical trial evidence that treatment can reduce these outcomes. (Reproduced with permission from Biondi B, Cappola AR, Cooper DS. Subclinical hypothyroidism: a review. _JAMA_. 2019;322[2]:153–160.)*
 
 and TSH is a readily available test, screening older people for thyroid dysfunction has been proposed. However, the management of subclinical thyroid dysfunction, which is more common than overt disease, is not sufficiently supported by clinical trial data. Furthermore, the definition of the reference range may differ between older and younger people. If the 95% confidence interval is applied to a population free of thyroid disease, the upper limit of the reference range is 3.6 mIU/L for 20 to 29 year olds, but 7.5 mIU/L for those aged 80 and older. The US Preventive Services Task Force has concluded that there is insufficient evidence to recommend routine screening for thyroid dysfunction. This recommendation is unlikely to change until there is clear evidence to support management of any TSH concentration found on screening.
 
@@ -293,30 +293,30 @@ Drs. Jerome Hershman, Sima Hassani, and Mary Samuels wrote this chapter in the 6
 <a id="p1557"></a>**[p. 1557]**
 ## Further Reading
 
-- Bible KC, Kebebew E, Brierley J, et al. 2021 American Thyroid Association guidelines for management of patients with anaplastic thyroid cancer. _Thyroid_ . 2021; 31(3):337–386.
+- Bible KC, Kebebew E, Brierley J, et al. 2021 American Thyroid Association guidelines for management of patients with anaplastic thyroid cancer. _Thyroid_. 2021; 31(3):337–386.
 
-- Biondi B, Cappola AR, Cooper DS. Subclinical hypothyroidism: a review. _JAMA_ . 2019;322(2):153–160.
+- Biondi B, Cappola AR, Cooper DS. Subclinical hypothyroidism: a review. _JAMA_. 2019;322(2):153–160.
 
-- Burch HB. Drug effects on the thyroid. _N Engl J Med_ . 2019; 381(8):749–761.
+- Burch HB. Drug effects on the thyroid. _N Engl J Med_. 2019; 381(8):749–761.
 
-- Chaker L, Cappola AR, Mooijaart SP, Peeters RP. Clinical aspects of thyroid function during ageing. _Lancet Diabetes Endocrinol_ . 2018;6(9):733–742.
+- Chaker L, Cappola AR, Mooijaart SP, Peeters RP. Clinical aspects of thyroid function during ageing. _Lancet Diabetes Endocrinol_. 2018;6(9):733–742.
 
-- Doucet J, Trivalle C, Chassagne P, et al. Does age play a role in clinical presentation of hypothyroidism? _J Am Geriatr Soc_ . 1994;42(9):984–986.
+- Doucet J, Trivalle C, Chassagne P, et al. Does age play a role in clinical presentation of hypothyroidism? _J Am Geriatr Soc_. 1994;42(9):984–986.
 
-- Garber JR, Cobin RH, Gharib H, et al. Clinical practice guidelines for hypothyroidism in adults: cosponsored by the American Association of Clinical Endocrinologists and the American Thyroid Association. _Thyroid_ . 2012;22(12):1200–1235.
+- Garber JR, Cobin RH, Gharib H, et al. Clinical practice guidelines for hypothyroidism in adults: cosponsored by the American Association of Clinical Endocrinologists and the American Thyroid Association. _Thyroid_. 2012;22(12):1200–1235.
 
-- Haugen BR, Alexander EK, Bible KC, et al. 2015 American Thyroid Association management guidelines for adult patients with thyroid nodules and differentiated thyroid cancer: the American Thyroid Association guidelines task force on thyroid nodules and differentiated thyroid cancer. _Thyroid_ . 2016;26(1):1–133.
+- Haugen BR, Alexander EK, Bible KC, et al. 2015 American Thyroid Association management guidelines for adult patients with thyroid nodules and differentiated thyroid cancer: the American Thyroid Association guidelines task force on thyroid nodules and differentiated thyroid cancer. _Thyroid_. 2016;26(1):1–133.
 
-- Jonklaas J, Bianco AC, Bauer AJ, et al. Guidelines for the treatment of hypothyroidism: prepared by the American Thyroid Association task force on thyroid hormone replacement. _Thyroid_ . 2014;24(12):1670–1751.
+- Jonklaas J, Bianco AC, Bauer AJ, et al. Guidelines for the treatment of hypothyroidism: prepared by the American Thyroid Association task force on thyroid hormone replacement. _Thyroid_. 2014;24(12):1670–1751.
 
-- LeFevre ML, US Preventive Services Task Force. Screening for thyroid dysfunction: U.S. Preventive Services Task Force recommendation statement. _Ann Intern Med_ . 2015;162(9):641–650.
+- LeFevre ML, US Preventive Services Task Force. Screening for thyroid dysfunction: U.S. Preventive Services Task Force recommendation statement. _Ann Intern Med_. 2015;162(9):641–650.
 
-- Ross DS, Burch HB, Cooper DS, et al. 2016 American Thyroid Association guidelines for diagnosis and management of hyperthyroidism and other causes of thyrotoxicosis. _Thyroid_ . 2016;26(10):1343–1421.
+- Ross DS, Burch HB, Cooper DS, et al. 2016 American Thyroid Association guidelines for diagnosis and management of hyperthyroidism and other causes of thyrotoxicosis. _Thyroid_. 2016;26(10):1343–1421.
 
 - SEER*Explorer: An interactive website for SEER cancer statistics [Internet]. Surveillance Research Program, National Cancer Institute. [Cited 2021 April 15]. Available from https://seer.cancer.gov/explorer/.
 
-- Stott DJ, Rodondi N, Kearney PM, et al. Thyroid hormone therapy for older adults with subclinical hypothyroidism. _N Engl J Med_ . 2017;376(26):2534–2544.
+- Stott DJ, Rodondi N, Kearney PM, et al. Thyroid hormone therapy for older adults with subclinical hypothyroidism. _N Engl J Med_. 2017;376(26):2534–2544.
 
-- Trivalle C, Doucet J, Chassagne P, et al. Differences in the signs and symptoms of hyperthyroidism in older and younger patients. _J Am Geriatr Soc_ . 1996;44(1):50–53.
+- Trivalle C, Doucet J, Chassagne P, et al. Differences in the signs and symptoms of hyperthyroidism in older and younger patients. _J Am Geriatr Soc_. 1996;44(1):50–53.
 
-- Wells SA, Asa SL, Dralle H, et al. Revised American Thyroid Association guidelines for the management of medullary thyroid carcinoma. _Thyroid_ . 2015;25(6):567–610.
+- Wells SA, Asa SL, Dralle H, et al. Revised American Thyroid Association guidelines for the management of medullary thyroid carcinoma. _Thyroid_. 2015;25(6):567–610.

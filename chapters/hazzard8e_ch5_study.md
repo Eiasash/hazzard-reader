@@ -74,7 +74,7 @@ The standards used to age-adjust the **1960** and **2017** US rates differ. The 
 
 Death certificates add another limitation. A clinician choosing one underlying cause may attribute death differently when several chronic diseases and an acute complication coexist. Autopsy is uncommon, and trends can reflect changing diagnostic or reporting practices. Diabetes may contribute substantially to vascular disease without appearing as the recorded cause of death. Recognition of dementia and certification practices have also changed over the decades. A large change in a cause-of-death category may therefore reflect altered labeling alongside real changes in incidence or survival. Interpret historical counts together with data on disease onset and clinical outcomes when available (p89–90).
 
-### Does the Alzheimer's disease pattern represent an exception?
+### Does the Alzheimer disease pattern represent an exception?
 
 Women represent a larger share of people with Alzheimer disease, and the chapter treats dementia as an important exception to their advantage for many fatal diseases. Begin by accounting for longer survival into ages where dementia is common. Then ask whether women and men of the same age have the same probability of disease, whether the length of time lived with the disease differs, and whether dementia is recorded as a cause of death. These questions correspond to incidence, prevalence, disease duration and mortality respectively. Figure 5-5 addresses age and prevalence; it is not a randomized test of a cause (p88, p90).
 

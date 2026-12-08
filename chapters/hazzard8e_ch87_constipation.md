@@ -57,7 +57,7 @@ Definitions of constipation in older people in medical and nursing literature ha
 
 ![Figure 87-1](hazzard8e_ch87_figure87-1.webp)
 
-> *FIGURE 87-1. Bristol Stool Scale chart. (Reproduced with permission from Lewis SJ, Heaton KW. Stool form scale as a useful guide to intestinal transit time. _Scand J Gastroenterol_ . 1997;32[9]:920–924.)*
+> *FIGURE 87-1. Bristol Stool Scale chart. (Reproduced with permission from Lewis SJ, Heaton KW. Stool form scale as a useful guide to intestinal transit time. _Scand J Gastroenterol_. 1997;32[9]:920–924.)*
 
 **Table 87-1 — Definitions of constipation**
 
@@ -446,7 +446,7 @@ taking a history. Some health care providers share the generally held belief tha
 
 ![Figure 87-3](hazzard8e_ch87_figure87-3.webp)
 
-> *FIGURE 87-3. A practical approach to assessment of constipation in older people.<sup>*</sup> Because anorectal manometry and rectal balloon expulsion test may not be available in all practice settings, it is acceptable in such circumstances to proceed to assessing colonic transit with the understanding that delayed colonic transit does not exclude a defecatory disorder. (Reproduced with permission from American Gastroenterological Association, Bharucha AE, Dorn SD, et al. American Gastroenterological Association medical position statement on constipation. _Gastroenterology_ . 2013;144[1]:211–217.)*
+> *FIGURE 87-3. A practical approach to assessment of constipation in older people.<sup>\*</sup> Because anorectal manometry and rectal balloon expulsion test may not be available in all practice settings, it is acceptable in such circumstances to proceed to assessing colonic transit with the understanding that delayed colonic transit does not exclude a defecatory disorder. (Reproduced with permission from American Gastroenterological Association, Bharucha AE, Dorn SD, et al. American Gastroenterological Association medical position statement on constipation. _Gastroenterology_. 2013;144[1]:211–217.)*
 
 ### Digital Rectal Examination
 
@@ -599,7 +599,7 @@ There are several modalities to assess the defecatory movements and anatomy. Tra
 
 ![Figure 87-5](hazzard8e_ch87_figure87-5.webp)
 
-> *FIGURE 87-5. Examples of scintiscans at 6, 24, and 48 hours in patients with evacuation disorder and slow-transit constipation (STC); note the delayed transit is also demonstrated at 48 hours in the patients with STC and the retention of isotope in the left colon in patients with evacuation disorder. (Reproduced with permission from Nullens S, Nelsen T, Camilleri M, et al. Regional colon transit in patients with dys-synergic defaecation or slow transit in patients with constipation. _Gut_ . 2012;61[8]:1132–1139.)*
+> *FIGURE 87-5. Examples of scintiscans at 6, 24, and 48 hours in patients with evacuation disorder and slow-transit constipation (STC); note the delayed transit is also demonstrated at 48 hours in the patients with STC and the retention of isotope in the left colon in patients with evacuation disorder. (Reproduced with permission from Nullens S, Nelsen T, Camilleri M, et al. Regional colon transit in patients with dys-synergic defaecation or slow transit in patients with constipation. _Gut_. 2012;61[8]:1132–1139.)*
 
 ### Colonic Transit
 
@@ -952,7 +952,7 @@ must be able to drink adequate amounts of fluid to avoid further constipation an
 
 ![Figure 87-6](hazzard8e_ch87_figure87-6.webp)
 
-> *FIGURE 87-6. Treatment algorithm for the management of chronic constipation in the older adults. (Reproduced with permission from Rao SS, Go JT. Update on the management of constipation in the elderly: new treatment options. _Clin Interv Aging_ . 2010;5:163–171.)*
+> *FIGURE 87-6. Treatment algorithm for the management of chronic constipation in the older adults. (Reproduced with permission from Rao SS, Go JT. Update on the management of constipation in the elderly: new treatment options. _Clin Interv Aging_. 2010;5:163–171.)*
 
 *[sic — the figure lists milk of magnesia among the laxatives and 20–30 g/d of fiber; the book's own text gives 20–35 g/d (p1370) and "no clear role for using magnesium salts" in older people (p1376)]*
 
@@ -972,18 +972,18 @@ A practical algorithmic approach to assessment and treatment of constipation in 
 
 - Brenner DM, Fogel R, Dorn SD, et al. Efficacy, safety, and tolerability of plecanatide in patients with irritable bowel syndrome with constipation: results of two phase 3 randomized clinical trials. _Am J Gastroenterol._ 2018;113:735–745.
 
-- DeMicco M, Barrow L, Hickey B, et al. Randomized clinical trial: efficacy and safety of plecanatide in the treatment of chronic idiopathic constipation. _Therap Adv Gastroenterol_ . 2017;10:837–851.
+- DeMicco M, Barrow L, Hickey B, et al. Randomized clinical trial: efficacy and safety of plecanatide in the treatment of chronic idiopathic constipation. _Therap Adv Gastroenterol_. 2017;10:837–851.
 
-- Emmett CD, Close HJ, Yiannakou Y, et al. Trans-anal irrigation therapy to treat adult chronic functional constipation: systematic review and meta-analysis. _BMC Gastroenterol_ . 2015;15:139.
+- Emmett CD, Close HJ, Yiannakou Y, et al. Trans-anal irrigation therapy to treat adult chronic functional constipation: systematic review and meta-analysis. _BMC Gastroenterol_. 2015;15:139.
 
-- Erdogan A, Rao SS, Thiruvaiyaru D, et al. Randomised clinical trial: mixed soluble/insoluble fibre vs. psyllium for chronic constipation. _Aliment Pharmacol Ther_ . 2016;44:35–44.
+- Erdogan A, Rao SS, Thiruvaiyaru D, et al. Randomised clinical trial: mixed soluble/insoluble fibre vs. psyllium for chronic constipation. _Aliment Pharmacol Ther_. 2016;44:35–44.
 
-- Menees SB, Franklin H, Chey WD. Evaluation of plecanatide for the treatment of chronic idiopathic constipation and irritable bowel syndrome with constipation in patients 65 years or older. _Clin Ther_ . 2020;42:1406–1414 e4.
+- Menees SB, Franklin H, Chey WD. Evaluation of plecanatide for the treatment of chronic idiopathic constipation and irritable bowel syndrome with constipation in patients 65 years or older. _Clin Ther_. 2020;42:1406–1414 e4.
 
-- Miner PB Jr, Koltun WD, Wiener GJ, et al. A randomized phase III clinical trial of plecanatide, a uroguanylin analog, in patients with chronic idiopathic constipation. _Am J Gastroenterol_ . 2017;112:613–621.
+- Miner PB Jr, Koltun WD, Wiener GJ, et al. A randomized phase III clinical trial of plecanatide, a uroguanylin analog, in patients with chronic idiopathic constipation. _Am J Gastroenterol_. 2017;112:613–621.
 
-- Nullens S, Nelsen T, Camilleri M, et al. Regional colon transit in patients with dys-synergic defaecation or slow transit in patients with constipation. _Gut_ . 2012;61:1132–1139.
+- Nullens S, Nelsen T, Camilleri M, et al. Regional colon transit in patients with dys-synergic defaecation or slow transit in patients with constipation. _Gut_. 2012;61:1132–1139.
 
-- Vijayvargiya P, Camilleri M. Use of prucalopride in adults with chronic idiopathic constipation. _Expert Rev Clin Pharmacol_ . 2019;12:579–589.
+- Vijayvargiya P, Camilleri M. Use of prucalopride in adults with chronic idiopathic constipation. _Expert Rev Clin Pharmacol_. 2019;12:579–589.
 
-- Wanden-Berghe C, Patino-Alonso MC, Galindo-Villardon P, et al. Complications associated with enteral nutrition: CAFANE Study. _Nutrients_ . 2019;11.
+- Wanden-Berghe C, Patino-Alonso MC, Galindo-Villardon P, et al. Complications associated with enteral nutrition: CAFANE Study. _Nutrients_. 2019;11.
