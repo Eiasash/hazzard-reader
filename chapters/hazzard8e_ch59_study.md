@@ -580,4 +580,10 @@ Hazzard reports ARIA in <strong>34% to 36%</strong> of high-dose participants; o
 <ul>
 <li>A <strong>2019</strong> systematic review found palliative care trended toward benefit in goals-of-care and end-of-life discussions, symptom control (especially pain and agitation), <strong>fewer emergency visits</strong> and deprescribing; earlier referral likely helps more. <span class="hams-cite">(Ham's p. 180)</span></li>
 </ul>
+<h3 id="hams-ch24">Ham's chapter 24: Driving</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Driving with cognitive impairment</strong></p>
+<ul>
+<li>Memory loss predicts driving less than expected (procedural memory survives longer than event memory in Alzheimer disease); visuospatial skill, attention and executive function matter more. The MMSE does not predict crashes. Clock drawing and Trails B identify <strong>92%</strong> of those who fail an on-road test but with only <strong>50%</strong> specificity; each <strong>1-point</strong> fall in the MoCA raises the odds of failing <strong>1.36</strong>-fold, and <strong>18</strong> or below may mean unsafe driving. <span class="hams-cite">(Ham's p. 247)</span></li>
+<li>Pooled data: a formal road test was still passed by <strong>88%</strong> at CDR <strong>0.5</strong> (very mild dementia) and <strong>69%</strong> at CDR <strong>1.0</strong> (mild); median time to stopping was <strong>2 years</strong> and <strong>1 year</strong> respectively. Moderately severe dementia rules out driving; with mild dementia, reassess at least every <strong>6 months</strong>. <span class="hams-cite">(Ham's p. 248)</span></li>
+</ul>
 </div>
