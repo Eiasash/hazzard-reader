@@ -14416,7 +14416,7 @@
     "id": "ch77-study-recall-7",
     "chapter": "77",
     "front": "How do Mobitz type I, Mobitz type II, high-grade, and third-degree AV block differ on ECG, and which acquired blocks warrant permanent pacing?",
-    "back": "Mobitz type I shows progressive PR prolongation before a dropped beat; Mobitz type II has a constant PR before and after a dropped beat; high-grade AV block drops 2 or more consecutive P waves at a physiologic rate; and third-degree block shows regular P waves and regular QRS complexes with no AV conduction. Hazzard Table 77-4 lists permanent pacing for symptomatic acquired Mobitz II, high-grade, or third-degree AV block (the 2018 ACC/AHA/HRS guideline paces these acquired nonreversible blocks regardless of symptoms) (p1198–1199).",
+    "back": "Mobitz type I shows progressive PR prolongation before a single nonconducted P wave (absent QRS); Mobitz type II keeps a constant PR before and after a single nonconducted P wave; high-grade AV block has 2 or more consecutive nonconducted P waves at a physiologic rate; and third-degree block shows regular P waves and regular QRS complexes with no AV conduction. Hazzard Table 77-4 lists permanent pacing for symptomatic acquired Mobitz II, high-grade, or third-degree AV block (the 2018 ACC/AHA/HRS guideline paces these acquired nonreversible blocks regardless of symptoms) (p1198–1199).",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-7"
