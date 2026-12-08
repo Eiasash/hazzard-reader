@@ -12163,8 +12163,8 @@
   {
     "id": "ch108-study-recall-11",
     "chapter": "108",
-    "front": "In the Rochester community cohort, what proportion of high-risk older adults (congestive heart failure [CHF] or chronic pulmonary disease) developed RSV, and what fraction were hospitalized?",
-    "back": "10% (56 high-risk participants, a group separate from the 608 healthy participants, of whom 46 [8%] developed RSV); 16% of high-risk participants with RSV required hospitalization (p1737).",
+    "front": "In the Rochester prospective cohorts (Falsey 2005), what proportion of high-risk adults (chronic heart or lung disease) developed RSV, and what fraction were hospitalized?",
+    "back": "10% (56 of 540 high-risk adults with chronic heart or lung disease, not restricted to age 65 or older, 4% to 10% annually — a cohort separate from the 608 healthy elderly patients aged 65 or older, of whom 46 [8%; 3% to 7% annually] developed RSV; the book calls them \"high-risk older participants\" [sic]); 16% of high-risk adults with RSV required hospitalization (p1737).",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-11"
@@ -21774,8 +21774,8 @@
   {
     "id": "ch16-study-9",
     "chapter": "16",
-    "front": "What proportion of residents admitted from hospital are readmitted within a month in the chapter's figures?",
-    "back": "About one in five (20%) nursing home residents admitted from an acute care hospital are readmitted within 30 days (p230).",
+    "front": "What clinical factors determine whether an acute change in a nursing home resident can be managed on site rather than transferring to a hospital?",
+    "back": "Management decisions balance clinical severity, facility and staff capabilities (such as trained staff or an outside agency for intravenous therapy plus nurse practitioner or physician assistant follow-up), resident and family preferences and advance directives (including palliative or comfort-focused care), and logistic arrangements (p230, p232).",
     "questionIds": [],
     "recallKeys": [
       "16s:9"
@@ -21828,7 +21828,7 @@
     "id": "ch16-study-13",
     "chapter": "16",
     "front": "Should chronic catheter use itself trigger continuous antibiotic prophylaxis?",
-    "back": "No. The preventive practices table explicitly advises that chronically catheterized residents should not be treated with continuous antimicrobial prophylaxis; routine monthly surveillance cultures and arbitrary monthly catheter changes are also not recommended (p232; Chapter 47, p715–716; SHEA/IDSA/APIC, 2022).",
+    "back": "No. The preventive practices table explicitly advises that chronically catheterized residents should not be treated with continuous antimicrobial prophylaxis; routine monthly surveillance cultures and arbitrary monthly catheter changes are also not recommended (p232; Chapter 47, p715–716; Patel et al., 2022).",
     "questionIds": [],
     "recallKeys": [
       "16s:13"
@@ -21894,7 +21894,7 @@
     "id": "ch86-study-3",
     "chapter": "86",
     "front": "Which antibody supports primary biliary cholangitis in cholestatic liver disease, and what are the treatment priorities?",
-    "back": "Antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific, making biopsy rarely needed. Treat pruritus, correct fat-soluble vitamin malabsorption (preventing osteoporosis), and give ursodeoxycholic acid (UDCA) to slow progression (p1342). Current practice: US approval of obeticholic acid was withdrawn in November 2025; elafibranor and seladelpar are approved second-line options outside decompensated cirrhosis (FDA, 2025–2026).",
+    "back": "Antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific, making biopsy rarely needed. Treat pruritus, correct fat-soluble vitamin malabsorption (preventing osteoporosis), and give ursodeoxycholic acid (UDCA) to slow progression (p1342). In current practice, obeticholic acid's PBC indication was withdrawn in November 2025; elafibranor and seladelpar are approved second-line options outside decompensated cirrhosis (2025–2026 prescribing guidance; Harrison 22e, p2711).",
     "questionIds": [],
     "recallKeys": [
       "86s:3"
@@ -22245,7 +22245,7 @@
     "id": "ch56-study-15",
     "chapter": "56",
     "front": "How do CSF Aβ42, the Aβ42/Aβ40 ratio, total tau, and phospho-tau differ in Alzheimer disease evaluation?",
-    "back": "Decreased CSF Aβ42 correlates with plaque load but also occurs in frontotemporal and Lewy body dementia; the CSF Aβ42/Aβ40 ratio resolves this nonspecificity with 85% to 90% sensitivity and specificity and higher amyloid PET concordance. CSF total tau reflects general neurodegeneration severity across diseases, whereas CSF phospho-tau is quite specific for Alzheimer disease. Interpret all biomarkers alongside clinical cognition and daily function (p849–850). Current practice: ultrasensitive plasma p-Tau217 and Aβ42/Aβ40 assays (including FDA-cleared Lumipulse plasma pTau217/Aβ1-42 ratio) now aid amyloid assessment in symptomatic older adults in specialized care settings (Harrison 22e, p3477; FDA K242706, 2025).",
+    "back": "Decreased CSF Aβ42 correlates with plaque load but also occurs in frontotemporal and Lewy body dementia; the CSF Aβ42/Aβ40 ratio resolves this nonspecificity with 85% to 90% sensitivity and specificity and higher amyloid PET concordance. CSF total tau reflects general neurodegeneration severity across diseases, whereas CSF phospho-tau is quite specific for Alzheimer disease. Interpret all biomarkers alongside clinical cognition and daily function (p849–850). Current practice: ultrasensitive plasma p-Tau217/181/231 and Aβ42/Aβ40 assays now approach CSF accuracy and aid amyloid assessment in symptomatic older adults evaluated in specialized care settings—not asymptomatic screening or stand-alone diagnosis (Harrison 22e, p3477).",
     "questionIds": [],
     "recallKeys": [
       "56s:15"
@@ -22387,8 +22387,8 @@
   {
     "id": "ch25-study-11",
     "chapter": "25",
-    "front": "How much time can chronic disease care consume in multimorbidity?",
-    "back": "Patients with multiple chronic conditions and their family caregivers spend an estimated 2 hours per day on self-care plus an additional 2 hours per health care facility visit (including travel, waiting, and care), alongside visiting five or more specialists annually in US data (p355).",
+    "front": "What are the four domains of everyday treatment burden in multimorbidity, and why is burden itself a clinical harm?",
+    "back": "Self-management tasks (diet, exercise, monitoring blood pressure, hemoglobin A1c, weight, and edema), medication management (supply, dosing complexity, adverse effects, perceived effectiveness), health care appointments (clinician, emergency, and hospital visits; laboratory and imaging tests), and procedures (time, discomfort, anxiety, complications, recovery). High burden is linked to poor medication adherence and morbidity; when complexity exceeds cognitive or functional capacity, it drives stress, fatigue, inability to complete care tasks, and worse health outcomes (p355).",
     "questionIds": [],
     "recallKeys": [
       "25s:11"
@@ -22453,7 +22453,7 @@
     "id": "ch24-study-1",
     "chapter": "24",
     "front": "What belongs in an integrative health and supplement history in addition to prescription drug names?",
-    "back": "Ask specifically about herbal medicines and dietary supplements alongside prescription drugs to weigh anticipated benefit against polypharmacy and drug–supplement interactions (since about half of patients do not disclose use). Broaden the history with illness representation, sources of stress and support, the full team of conventional and complementary providers, health behaviors (nutrition, physical activity, sleep, substance avoidance), motivational stage, spiritual or cultural beliefs, and current or past complementary therapies (p331–332).",
+    "back": "Ask explicitly about herbal medicines and dietary supplements alongside prescription drugs—because patients frequently do not disclose use unless asked—and weigh anticipated benefit against polypharmacy and drug–supplement interactions. Broaden the history with illness representation, sources of stress and support, the full team of conventional and complementary providers, health behaviors (nutrition, physical activity, sleep, substance avoidance), motivational stage, spiritual or cultural beliefs, and current or past complementary therapies (p331–332).",
     "questionIds": [],
     "recallKeys": [
       "24s:1"
@@ -22479,7 +22479,7 @@
     "id": "ch24-study-3",
     "chapter": "24",
     "front": "What did the VITAL trial find for major cardiovascular events and cancer?",
-    "back": "Older participants receiving 840 mg/day of omega-3 fatty acids did not have a lower incidence of major cardiovascular events or cancer than placebo recipients over 5 years (p334). Current practice: high-dose omega-3-acid ethyl esters (greatest risk at 4 g/day) carry an increased risk of atrial fibrillation in patients with cardiovascular disease or risk factors (EMA PRAC, 2023; Harrison 22e, p3926).",
+    "back": "Older participants receiving 840 mg/day of omega-3 fatty acids did not have a lower incidence of major cardiovascular events or cancer than placebo recipients over 5 years (p334). In current practice, high-dose omega-3-acid ethyl esters (greatest risk at 4 g/day) carry an increased risk of atrial fibrillation in patients with cardiovascular disease or risk factors (EMA PRAC, 2023; Harrison 22e, p3926).",
     "questionIds": [],
     "recallKeys": [
       "24s:3"
@@ -22531,7 +22531,7 @@
     "id": "ch24-study-7",
     "chapter": "24",
     "front": "Where does the book describe an exception to generally negative advice on glucosamine or chondroitin?",
-    "back": "In the book's cited 2019 ACR/Arthritis Foundation guideline, chondroitin sulfate was conditionally supported for hand osteoarthritis based on a single trial using 800 mg/day (p335). Current practice: the September 2026 ACR osteoarthritis guideline reversed that exception and now strongly recommends against glucosamine, chondroitin, and their combination for knee, hip, and hand osteoarthritis (ACR, 2026).",
+    "back": "In the book's cited 2019 ACR/Arthritis Foundation guideline, chondroitin sulfate was conditionally supported for hand osteoarthritis based on a single trial using 800 mg/day (p335). In current practice, the September 2026 ACR osteoarthritis guideline reversed that exception and now strongly recommends against glucosamine, chondroitin, and their combination for knee, hip, and hand osteoarthritis (ACR, 2026).",
     "questionIds": [],
     "recallKeys": [
       "24s:7"
@@ -22557,7 +22557,7 @@
     "id": "ch24-study-9",
     "chapter": "24",
     "front": "Which melatonin formulation and timing does the book describe for older adults?",
-    "back": "An initial starting dose of 0.3 to 2 mg of immediate-release melatonin taken 1 hour before bedtime (maximum 9 to 10 mg), noting limited evidence on long-term adverse effects (p336). Current practice: guidelines for chronic insomnia disorder favor CBT-I first-line and suggest against melatonin (AASM, 2017; AASM, 2026); avoid combining melatonin with fluvoxamine (CYP1A2 inhibition) or using it in hepatic impairment (EMA product information).",
+    "back": "An initial starting dose of 0.3 to 2 mg of immediate-release melatonin taken 1 hour before bedtime (maximum 9 to 10 mg), noting limited evidence on long-term adverse effects (p336). In current practice, chronic insomnia guidelines favor CBT-I first-line and suggest against melatonin (AASM, 2017; AASM, 2026); avoid combining melatonin with fluvoxamine (CYP1A2 inhibition) or using it in hepatic impairment (EMA product information).",
     "questionIds": [],
     "recallKeys": [
       "24s:9"
@@ -22570,7 +22570,7 @@
     "id": "ch24-study-10",
     "chapter": "24",
     "front": "What cautions accompany valerian in the chapter?",
-    "back": "Clinical trials disagree on efficacy (extract quality varies), any benefit requires several weeks of use, and severe liver disease warrants caution (p336–337). Current practice: chronic insomnia guidelines suggest against valerian (AASM, 2017).",
+    "back": "Clinical trials disagree on efficacy (extract quality varies), any benefit requires several weeks of use, and severe liver disease warrants caution (p336–337). In current practice, chronic insomnia guidelines suggest against valerian (AASM, 2017).",
     "questionIds": [],
     "recallKeys": [
       "24s:10"
@@ -22726,7 +22726,7 @@
     "id": "ch19-study-7",
     "chapter": "19",
     "front": "Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?",
-    "back": "Avoiding percutaneous feeding tubes in advanced dementia (offer oral assisted feeding); avoiding drugs other than metformin to push HbA1c below 7.5% in most older adults; avoiding benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium; not treating asymptomatic bacteriuria; periodically reassessing cholinesterase inhibitors for cognitive benefit and gastrointestinal effects; weighing life expectancy, overdiagnosis, and overtreatment before cancer screening; avoiding prescription appetite stimulants or high-calorie supplements in anorexia or cachexia (instead optimizing social support, stopping interfering drugs, providing appealing food/assistance, and clarifying goals); reviewing the drug regimen before prescribing; and avoiding physical restraints for delirium (p264). Current practice (Harrison 22e, p3878): the genuine second AGS item—omitted by a printing duplication in the book—advises against antipsychotics as first choice for behavioral and psychological symptoms of dementia.",
+    "back": "Avoiding percutaneous feeding tubes in advanced dementia (offer oral assisted feeding); avoiding drugs other than metformin to push HbA1c below 7.5% (58 mmol/mol) in most older adults; avoiding benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium; not treating asymptomatic bacteriuria; periodically reassessing cholinesterase inhibitors for cognitive benefit and gastrointestinal effects; weighing life expectancy, overdiagnosis, and overtreatment before cancer screening; avoiding prescription appetite stimulants or high-calorie supplements in anorexia or cachexia (instead optimizing social support, stopping interfering drugs, providing appealing food/assistance, and clarifying goals); reviewing the drug regimen before prescribing; and avoiding physical restraints for delirium (p264). In current practice (Harrison 22e, p3878), the genuine second AGS item—omitted by a printing duplication in the book—advises against antipsychotics as first choice for behavioral and psychological symptoms of dementia.",
     "questionIds": [],
     "recallKeys": [
       "19s:7"

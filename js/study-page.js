@@ -258,7 +258,7 @@ window.HazzardStudyPage = (() => {
     if(test){
       const details=document.createElement('details'),summary=document.createElement('summary');
       details.className='study-test';test.before(details);summary.append(test);details.append(summary);
-      while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"]'))details.append(details.nextSibling);
+      while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.chapter-exam-membership[data-exam-list-standalone]'))details.append(details.nextSibling);
     }
   }
 
@@ -280,7 +280,7 @@ window.HazzardStudyPage = (() => {
   // any self-test sections. Moved at display time, after highlight units were registered
   // in source order, so saved marks keep their ids and the chapter files keep their sentences.
   const TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
-  const SECTION_END='h2,details.study-group,details.study-test,details.study-numbers,'+TRAILING;
+  const SECTION_END='h2,details.study-group,details.study-test,details.study-numbers,details.chapter-exam-membership,'+TRAILING;
   const SELF_TEST_TITLES=new Set(['test yourself','past exam questions','recall drill','recall','exam questions','past-paper questions on this chapter']);
   function israelHeading(el){
     if(el.matches('details.study-group[data-study-group="israel"]'))return true;
@@ -289,7 +289,7 @@ window.HazzardStudyPage = (() => {
     return family(text)==='israel'||/^israel/i.test(text)||he>en;
   }
   function selfTestHeading(el){
-    if(el.matches('details.study-test'))return true;
+    if(el.matches('details.study-test,details.chapter-exam-membership'))return true;
     const h=el.matches('h2')?el:el.matches('details.study-group')?el.querySelector(':scope > summary > h2'):null;
     return !!h&&SELF_TEST_TITLES.has(sourceText(h).toLowerCase());
   }
@@ -449,7 +449,7 @@ window.HazzardStudyPage = (() => {
         const details=document.createElement('details'),summary=document.createElement('summary');
         details.className='study-group';details.dataset.studyGroup=group;
         details.open=group==='summary';heading.before(details);summary.append(heading);details.append(summary);
-        while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"]'))details.append(details.nextSibling);
+        while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.chapter-exam-membership[data-exam-list-standalone]'))details.append(details.nextSibling);
       }
       mountNumbers(copy);
       mergeRepeats(copy);

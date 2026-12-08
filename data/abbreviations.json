@@ -353,7 +353,6 @@
       "PA": "physician assistant",
       "PT": "physical therapy",
       "OT": "occupational therapy",
-      "AMDA": "American Medical Directors Association",
       "EHR": "electronic health record",
       "SOAP": "subjective, objective, assessment, plan",
       "IOP": "intraocular pressure",
@@ -365,7 +364,7 @@
       "BUN": "blood urea nitrogen",
       "HbA1c": "glycosylated hemoglobin",
       "RZV": "recombinant zoster vaccine",
-      "PCV": "pneumococcal conjugate vaccine",
+      "PCV20": "20-valent pneumococcal conjugate vaccine",
       "CAUTI": "catheter-associated urinary tract infection",
       "UTI": "urinary tract infection",
       "INTERACT": "Interventions to Reduce Acute Care Transfers",
@@ -386,7 +385,9 @@
       "NG": "nasogastric",
       "FIM": "Functional Independence Measure",
       "HMO": "health maintenance organization",
-      "MoH": "Ministry of Health"
+      "MoH": "Ministry of Health",
+      "CBS": "Central Bureau of Statistics",
+      "OECD": "Organisation for Economic Co-operation and Development"
     },
     "17": {
       "LTC": "long-term care",
@@ -423,11 +424,9 @@
       "MATCH": "Medications at Transitions and Clinical Handoffs"
     },
     "19": {
-      "ABIM": "American Board of Internal Medicine",
       "ACO": "accountable care organization",
       "ADA": "American Diabetes Association",
       "AGS": "American Geriatrics Society",
-      "AHRQ": "Agency for Healthcare Research and Quality",
       "AMI": "acute myocardial infarction",
       "CFIR": "Consolidated Framework for Implementation Research",
       "CPOE": "computerized provider order entry",
@@ -464,13 +463,10 @@
       "ADL": "activities of daily living",
       "AIDS": "acquired immunodeficiency syndrome",
       "CBT": "cognitive-behavioral therapy",
-      "CDC": "Centers for Disease Control and Prevention",
       "HIV": "human immunodeficiency virus",
       "IADL": "instrumental activities of daily living",
       "LGBT": "lesbian, gay, bisexual, and transgender",
       "NSAID": "nonsteroidal anti-inflammatory drug",
-      "NSDUH": "National Survey on Drug Use and Health",
-      "SAMHSA": "Substance Abuse and Mental Health Services Administration",
       "USPSTF": "US Preventive Services Task Force"
     },
     "21": {
@@ -503,16 +499,12 @@
       "MOUD": "medications for opioid use disorder"
     },
     "24": {
-      "NCCIH": "National Center for Complementary and Integrative Health",
-      "NCCAM": "National Center for Complementary and Alternative Medicine",
       "TCM": "Traditional Chinese Medicine",
-      "NHIS": "National Health Interview Surveys",
       "CGA": "comprehensive geriatric assessment",
       "TUG": "Timed Up and Go",
       "MoCA": "Montreal Cognitive Assessment",
       "PHQ-9": "Patient Health Questionnaire-9",
       "HDS": "herbal and dietary supplements",
-      "DSHEA": "Dietary Supplement and Health Education Act",
       "SAM-e": "S-Adenosylmethionine",
       "MBSR": "mindfulness-based stress reduction",
       "MBCT": "mindfulness-based cognitive therapy",
@@ -521,7 +513,6 @@
       "SRE": "supervised rehabilitative exercise",
       "CAM": "complementary and alternative medicine",
       "I-CAM-Q": "International Questionnaire to Measure Use of Complementary and Alternative Medicine",
-      "IAYT": "International Association of Yoga Therapists",
       "IM": "integrative medicine",
       "EPA": "eicosapentaenoic acid",
       "DHA": "docosahexaenoic acid",
@@ -545,7 +536,6 @@
       "AF": "atrial fibrillation",
       "HFrEF": "heart failure with reduced ejection fraction",
       "MIND": "Mediterranean-DASH Intervention for Neurodegenerative Delay",
-      "NIH": "National Institutes of Health",
       "EMA": "European Medicines Agency",
       "PRAC": "Pharmacovigilance Risk Assessment Committee",
       "AASM": "American Academy of Sleep Medicine",
@@ -556,8 +546,7 @@
       "CYP1A2": "cytochrome P450 1A2",
       "CBD": "cannabidiol",
       "PCI": "percutaneous coronary intervention",
-      "HR": "hazard ratio",
-      "AYUSH": "Ayurveda, Yoga and Naturopathy, Unani, Siddha, and Homeopathy"
+      "HR": "hazard ratio"
     },
     "25": {
       "MCC": "multiple chronic conditions",
@@ -579,7 +568,6 @@
       "HIE": "health information exchange",
       "DASH": "Dietary Approaches to Stop Hypertension",
       "RCT": "randomized controlled trial",
-      "CDC": "Centers for Disease Control and Prevention",
       "HIV": "human immunodeficiency virus",
       "ADL": "activities of daily living",
       "IADL": "instrumental activities of daily living",
@@ -591,8 +579,7 @@
       "DM": "diabetes mellitus",
       "PT": "physical therapy",
       "RN": "registered nurse",
-      "IT": "information technology",
-      "EU": "European Union"
+      "IT": "information technology"
     },
     "26": {
       "NPDB": "National Practitioner Data Bank",

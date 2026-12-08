@@ -1,7 +1,7 @@
 /* The outline follows the rendered edition, including the Study disclosures. */
 window.HazzardSections = (() => {
   const headings = 'h1,h2,h3,h4,h5,h6';
-  const cardTitles = '.law-cards > summary,.law-card > summary,#memory-aids > summary,#chapter-cram > summary';
+  const cardTitles = '.law-cards > summary,.law-card > summary,#memory-aids > summary,#chapter-cram > summary,.chapter-exam-membership[data-exam-list-standalone] > summary';
   let targets, land, refreshHeading = () => {}, gesturesInstalled = false, dragState = null;
 
   function setSheetExpanded(panel, expanded) {
@@ -151,7 +151,7 @@ window.HazzardSections = (() => {
     return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
       if (node.closest('.sr-only,[hidden]')) return false;
       if (node.matches('#chapter-cram > summary') && node.parentElement?.querySelector('#memory-aids')) return false;
-      return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#memory-aids,#chapter-cram');
+      return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#memory-aids,#chapter-cram,.chapter-exam-membership[data-exam-list-standalone]');
     });
   }
 
