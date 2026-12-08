@@ -30,7 +30,7 @@ window.HazzardPracticeDirectory = (() => {
     let sliceStart=performance.now();
     for(const q of rows){
       if(!prepared.has(q.id)){
-        const text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
+        const text=HazzardSearchTerms.prepare([q.q,...(q.privatePack?q.o||[]:(optionText?.[q.id]||[])),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
         prepared.set(q.id,text);
       }
       if(performance.now()-sliceStart>=8){
@@ -48,7 +48,7 @@ window.HazzardPracticeDirectory = (() => {
     for(const q of pool){
       let text=prepared.get(q.id);
       if(!text){
-        text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
+        text=HazzardSearchTerms.prepare([q.q,...(q.privatePack?q.o||[]:(optionText?.[q.id]||[])),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
         prepared.set(q.id,text);
       }
       const rank=query.rank(text);if(Number.isFinite(rank))ranked.push({q,rank});
