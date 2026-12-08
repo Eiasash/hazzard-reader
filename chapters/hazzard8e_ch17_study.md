@@ -195,3 +195,33 @@ Sixteen past-exam questions are linked by topic to the Israeli services discusse
 <details class="study-self-check"><summary>What is the woodwork (moral hazard) effect in long-term services and supports (LTSS)?</summary>In theory, if LTSS are made widely available, functionally impaired patients, most of whom would <strong>never enter an institution</strong> anyway, come out of the woodwork to use them, so <strong>paid care substitutes for informal care</strong> and costs may overwhelm savings; <strong>targeting</strong> patients at high risk for LTC placement is generally accepted as an important way to optimize cost-effectiveness, although no practical, precise and accurate targeting tool has been developed (<a href="?chapter=17#p245">p245</a>).</details>
 
 <details class="study-self-check"><summary>Which activities of daily living (ADLs) are called late-loss ADLs?</summary>The late-loss ADLs are <strong>bed mobility, toileting, transferring and eating</strong> (<a href="?chapter=17#p245">p245</a>).</details>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<h3 id="hams-ch08">Ham's chapter 8: Care at Home</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skilled home health: who qualifies</strong></p>
+<ul>
+<li><strong>Homebound</strong> (for skilled home health) = leaving home requires <strong>considerable and taxing effort</strong>, and absences are infrequent or brief. A service is not "skilled" if the patient or a nonmedical person could do it safely without nurse or therapist supervision. <span class="hams-cite">(Ham's p. 63)</span></li>
+<li>Typical skilled-need candidates have conditions likely to improve over a <strong>short period (1–2 months)</strong>: wound nursing, PT/OT after hip fracture, speech therapy after stroke, BP and renal monitoring during medication adjustment. A nursing visit <strong>solely to draw blood</strong> is not a skilled need. <span class="hams-cite">(Ham's p. 63)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Informal caregiving</strong></p>
+<ul>
+<li>Differs from Hazzard p. 238: Ham's (2023 AARP estimate) puts informal caregiving for older adults at <strong>$600 billion</strong> a year from <strong>38 million</strong> caregivers giving <strong>36 billion hours</strong>; Hazzard gives <strong>48 million</strong> informal caregivers at an economic value of <strong>$470 billion</strong>. <span class="hams-cite">(Ham's p. 64)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>House calls and home-based primary care</strong></p>
+<ul>
+<li>Comparing office evaluations with in-home assessment, a <strong>substantial minority</strong> of patients had important problems found <strong>only on the home visit</strong>, and almost all had problems at home that raised the risk of morbidity or functional decline. <span class="hams-cite">(Ham's p. 65)</span></li>
+<li><strong>Independence at Home</strong> demonstration (HBPC, 2012–2023): by year six <strong>no significant reduction in total Medicare expenditures</strong>, but lower costs in the <strong>last 3 months of life</strong>; patients with the most frequent primary care visits had the lowest spending in the last 3 and 6 months of life, through fewer ED visits and admissions. <span class="hams-cite">(Ham's p. 65)</span></li>
+<li>A systematic review of HBPC (2010–2020) found fewer hospital admissions, ED visits, shorter hospital stays and fewer long-term care admissions, plus <strong>decreased caregiver burden</strong> and better quality of life. <span class="hams-cite">(Ham's p. 65)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dementia care at home: GUIDE</strong></p>
+<ul>
+<li><strong>GUIDE</strong> (Guiding an Improved Dementia Experience), launched by CMS in <strong>July 2024</strong>: comprehensive, coordinated dementia care at home including <strong>caregiver education, support and respite</strong>; an <strong>8-year</strong> model. <span class="hams-cite">(Ham's p. 65–66)</span></li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hospital at Home</strong></p>
+<ul>
+<li>Conditions shown suitable for Hospital at Home in early programs: <strong>community-acquired pneumonia</strong>, exacerbations of <strong>COPD or heart failure</strong>, <strong>cellulitis</strong>, <strong>DVT and PE</strong>, volume depletion/dehydration, <strong>UTI and urosepsis</strong>. <span class="hams-cite">(Ham's p. 66)</span></li>
+<li>A <strong>2009</strong> meta-analysis: Hospital at Home patients were more satisfied, care was less expensive, and the risk of death at <strong>6 months</strong> was reduced by <strong>38%</strong> compared with controls. <span class="hams-cite">(Ham's p. 66)</span></li>
+</ul>
+</div>
