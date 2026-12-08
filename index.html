@@ -3524,7 +3524,8 @@ function bankSearchIndex(){
     const rows=[];let slice=performance.now();
     for(const item of catalog){
       if(item.retired)continue;
-      const choices=options[item.id];
+      // An imported (private pack) question has no row in search-options.json: its own options, decoded, stand in.
+      const choices=item.privatePack&&window.HazzardPrivateBank?item.o.map(HazzardPrivateBank.plain):options[item.id];
       if(!Array.isArray(choices)||choices.length!==item.o.length)throw Error('Question search options unavailable');
       rows.push({item,text:HazzardQuestionSearch.normalize([item.id,window.HazzardPrivateBank?HazzardPrivateBank.plain(item.q):item.q,...choices].join(' '))});
       if(performance.now()-slice>12){await yieldToReader();slice=performance.now();}
