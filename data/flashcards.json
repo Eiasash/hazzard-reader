@@ -15080,7 +15080,7 @@
     "id": "ch107-study-3",
     "chapter": "107",
     "front": "Should treatment wait for CD4 decline in newly diagnosed HIV?",
-    "back": "The book recommends ART regardless of count and prompt linkage to care. Older adults may have slower CD4 recovery despite virologic suppression. (p1720–1721)",
+    "back": "ART is recommended regardless of CD4+ count, started as soon as possible, with the best long-term prognosis if the count stays above 500 cells/µL. Older adults suppress the virus well but recover CD4+ cells more slowly. (p1720–1721)",
     "questionIds": [],
     "recallKeys": [
       "107s:3"
@@ -15158,7 +15158,7 @@
     "id": "ch107-study-9",
     "chapter": "107",
     "front": "When might the clinical appearance alone be insufficient?",
-    "back": "An atypical eruption, suspected organ involvement or a need to distinguish recurrent HSV (herpes simplex virus) from zoster can justify confirmatory testing. (p1727)",
+    "back": "To distinguish zoster from herpes simplex virus (HSV), when organ involvement is suspected, and for atypical presentations, particularly in immunocompromised hosts; PCR of vesicle fluid is the preferred test. (p1727)",
     "questionIds": [],
     "recallKeys": [
       "107s:9"
@@ -15223,7 +15223,7 @@
     "id": "ch107-study-14",
     "chapter": "107",
     "front": "Why avoid routine corticosteroids for zoster?",
-    "back": "They have not prevented postherpetic neuralgia in trials and may cause harm. If used for selected acute indications, they accompany antiviral therapy. (p1728)",
+    "back": "Trials showed they do not prevent postherpetic neuralgia, and the risk of VZV dissemination and their adverse effects in older adults argue against routine use. If used for unrelieved acute pain or VZV facial paralysis, they always accompany an antiviral. (p1728)",
     "questionIds": [],
     "recallKeys": [
       "107s:14"
@@ -15236,7 +15236,7 @@
     "id": "ch107-study-15",
     "chapter": "107",
     "front": "What should patients expect after recombinant vaccination?",
-    "back": "Local pain and systemic symptoms may occur. Serious adverse events were similar between vaccine and placebo groups in clinical trials. (p1728–1729)",
+    "back": "Injection-site pain and systemic symptoms (myalgia, fatigue, headache, shivering, fever) are common; about one in six have a reaction that prevents normal activity, usually for 1 to 3 days. Serious adverse events were similar with vaccine and placebo. (p1728–1730)",
     "questionIds": [],
     "recallKeys": [
       "107s:15"
@@ -15548,7 +15548,7 @@
     "id": "ch90-study-4",
     "chapter": "90",
     "front": "What surveillance schedule is described in the book?",
-    "back": "PSA every three months, DRE every six months and further biopsy as warranted by findings. (p1414)",
+    "back": "PSA every three months, DRE every six months and further biopsy as warranted by findings (p1414). Current AUA/ASTRO 2022: PSA no more often than every six months, DRE every one to two years, MRI with periodic biopsy.",
     "questionIds": [],
     "recallKeys": [
       "90s:4"
@@ -15613,7 +15613,7 @@
     "id": "ch90-study-9",
     "chapter": "90",
     "front": "Why cover an LHRH agonist with an antiandrogen in metastatic disease?",
-    "back": "An initial testosterone surge can worsen symptoms. The book starts coverage seven to ten days beforehand and continues it for at least thirty days in total. (p1416)",
+    "back": "An initial testosterone surge can worsen symptoms. The book starts coverage seven to ten days beforehand and continues it for at least thirty days in total (p1416). An LHRH antagonist (degarelix, relugolix) or orchiectomy causes no flare and is preferred when cord compression or bladder outlet obstruction is impending (EAU 2026).",
     "questionIds": [],
     "recallKeys": [
       "90s:9"
@@ -15652,7 +15652,7 @@
     "id": "ch90-study-12",
     "chapter": "90",
     "front": "What should be assessed before zoledronic acid?",
-    "back": "Renal function and dental health, because renal toxicity and osteonecrosis of the jaw are concerns. (p1418)",
+    "back": "Renal function (creatinine clearance sets the dose, creatinine before each dose; not recommended in severe renal impairment) and dental health, because renal toxicity and osteonecrosis of the jaw are concerns. (p1418; zoledronic acid label, 2026)",
     "questionIds": [],
     "recallKeys": [
       "90s:12"
@@ -15665,7 +15665,7 @@
     "id": "ch90-study-13",
     "chapter": "90",
     "front": "What does denosumab target, and what outcome did the comparison assess?",
-    "back": "It targets RANK ligand. The comparison with zoledronic acid assessed prevention of skeletal-related events in men with metastatic castration-resistant disease. (p1418)",
+    "back": "It targets RANK ligand. The comparison with zoledronic acid assessed prevention of skeletal-related events in men with metastatic castration-resistant disease (p1418); denosumab was noninferior and delayed the first event longer, with similar survival.",
     "questionIds": [],
     "recallKeys": [
       "90s:13"
