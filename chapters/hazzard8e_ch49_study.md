@@ -154,7 +154,7 @@ Source: <a href="?chapter=49#p736">p736</a>–<a href="?chapter=49#p738">p738</a
 **Muscle aging and motor units**
 - Skeletal muscle: **>600** muscles, **~40%** of total body mass; **~80%** protein excluding water (**~50%** of total body protein) (<a href="?chapter=49#p729">p729</a>).
 - Mass loss: **~8%/decade after age 40** (mean **24%** lost by age 70 vs age 30; rate almost doubles **>70**); strength loss: **~3%–4%/year after age 50** (<a href="?chapter=49#p729">p729</a>).
-- Motor units: **>1/3** of motor neurons lost; **~40%** fewer motor units at age 70 vs 25; nonagenarians retain **1/3** (<a href="?chapter=49#p730">p730</a>).
+- Motor units: **>1/3** of motor neurons lost; **~40%** fewer motor units at age 70 vs 25; nonagenarians may retain only **1/3** (<a href="?chapter=49#p730">p730</a>).
 
 **Epidemiology and consequences**
 - Community prevalence: up to **40%** (mass-only) vs **~10%–15%** with function (**~10%** Key Clinical Points); incidence **may exceed 3%/year**; no clear sex difference (<a href="?chapter=49#p729">p729</a>, <a href="?chapter=49#p732">p732</a>–<a href="?chapter=49#p733">p733</a>).
@@ -199,7 +199,7 @@ Source: <a href="?chapter=49#p736">p736</a>–<a href="?chapter=49#p738">p738</a
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-26395cd7bc1ac5981b1b7da5"><span>June 2026 Q53</span> Low muscle mass with normal grip and gait plus poor intake favors malnutrition over sarcopenia</a> <a class="study-source-link" href="?chapter=49#p736" aria-label="exam reference, p736">p736</a></p>
 
-<details class="study-self-check" data-check-key="49s:recall-1"><summary>How rapidly do muscle mass, muscle strength, and motor units decline with aging?</summary>Muscle mass declines about <strong>8% per decade after age 40</strong> (mean <strong>24%</strong> lost by age 70, rate almost doubling after 70), whereas strength falls faster at <strong>3%–4% per year after age 50</strong>. By age 70, motor units are about <strong>40% fewer</strong> than at age 25, and nonagenarians retain only about <strong>one-third</strong> (<a href="?chapter=49#p729">p729</a>, <a href="?chapter=49#p730">p730</a>).</details>
+<details class="study-self-check" data-check-key="49s:recall-1"><summary>How rapidly do muscle mass, muscle strength, and motor units decline with aging?</summary>Muscle mass declines about <strong>8% per decade after age 40</strong> (mean <strong>24%</strong> lost by age 70, rate almost doubling after 70), whereas strength falls faster at <strong>3%–4% per year after age 50</strong>. By age 70, motor units are about <strong>40% fewer</strong> than at age 25, and continued loss can leave nonagenarians retaining only about <strong>one-third</strong> (<a href="?chapter=49#p729">p729</a>, <a href="?chapter=49#p730">p730</a>).</details>
 
 <details class="study-self-check" data-check-key="49s:recall-2"><summary>Under the chapter's EWGSOP2 approach, what comes first, what confirms muscle involvement, and what indicates severity?</summary>In EWGSOP2, low <strong>muscle strength</strong> comes first and indicates <strong>probable sarcopenia</strong> (Hazzard prints "suspected"). Low <strong>muscle quantity or quality</strong> confirms sarcopenia, and low <strong>physical performance</strong> indicates <strong>severe</strong> disease (<a href="?chapter=49#p732">p732</a>).</details>
 
