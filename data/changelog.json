@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v532",
+      "date": "2026-12-08",
+      "changes": [
+        "Explanations rewritten to teach: Mobility Assessment and Management, Low Vision: Assessment and Rehabilitation, Lung Cancer, and Palliative Care Across Care Settings"
+      ]
+    },
+    {
       "version": "v531",
       "date": "2026-12-08",
       "changes": [
