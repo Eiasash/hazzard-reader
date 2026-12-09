@@ -132,8 +132,6 @@ body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
 body #panel [data-pane=whatsNew][hidden] {display:none}
 #whatsNewList {width:100%}
 #library #chapterRows [data-weak] .library-status::before {content:none}
-#library #chapterResults.search-preview>li:nth-child(n+4) {display:none}
-#library .more-passage-results {background:none;border:0;color:var(--accent);font:inherit}
  #tableViewer .table-scroll {touch-action:pan-x pan-y;min-block-size:0;padding:8px}
  #tableViewer header {flex:none}
  #tableViewer thead {position:sticky;inset-block-start:0;z-index:2;background:var(--surface)}
@@ -190,9 +188,10 @@ body #tableViewer table.phone-records tr>:is(td,th) {
 body #tableViewer table.phone-records [data-field]::before {display:block;content:attr(data-field) ":";color:var(--muted);font:600 max(13px,var(--type-small))/1.35 var(--ui)}
 :is(#copy,#tableViewer) .key-number-cards .numbers-original-years {display:none!important}
 #tableViewer .reading-row-year {display:block;margin-block:3px;color:var(--muted)}
-#tableViewer table.phone-records.numbers-one-value tr>[data-field]::before {content:none}
+#tableViewer table.phone-records tr>:first-child:not([data-field]) {font-weight:650;margin-block-end:3px}
+#tableViewer table.phone-records.card-single-field tr>[data-field]::before {content:none}
 @media(width < 700px){
-  #copy table.phone-records.numbers-one-value tr>[data-field]::before {content:none}
+  #copy table.phone-records.card-single-field tr>[data-field]::before {content:none}
 }
 body #mcqViewport .mcq-page .mcq-option-row {
   display:grid;grid-template-columns:minmax(0,1fr) 38px;gap:0;align-items:stretch;

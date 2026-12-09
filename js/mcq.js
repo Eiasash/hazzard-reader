@@ -1417,6 +1417,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       }
     }
      const handledArrival=new Set();
+     let notePlace;
      function toggle(button,open){
       const box=host.querySelector('#'+CSS.escape(button.getAttribute('aria-controls')));if(!box)return;
       const input=box.querySelector('[data-error-rule]');
@@ -1424,14 +1425,22 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
          box.classList.add('note-save-failed');
          return false;
        }
-       if(!open)handledArrival.add(box.dataset.errorLog);
+        if(open)notePlace=window.HazzardViewerPlace?.capture();
+        else{
+          handledArrival.add(box.dataset.errorLog);
+          notePlace ||= window.HazzardViewerPlace?.capture();
+        }
        editing=open?box.dataset.errorLog:null;button.setAttribute('aria-expanded',String(open));
        box.classList.remove('note-save-failed');
       box.hidden=!open&&!input.value.trim();
       box.querySelector('[data-note-preview]').hidden=open||!input.value.trim();
       box.querySelector('[data-note-editor]').hidden=!open;
        box.classList.toggle('note-sheet-open',open);
-        if(open)input.focus({preventScroll:true});
+         if(open)input.focus({preventScroll:true});
+         else{
+           const place=notePlace;notePlace=null;input.blur();
+           window.HazzardViewerPlace?.restore(place);
+         }
         return true;
      }
      listen(host,'pointerdown',event=>{if(event.target.closest('[data-note-done]'))event.preventDefault();});
@@ -1516,7 +1525,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     }
      let bankFiltersOpen=params.has('openFilters'),arrivalShown=false,sourceFocusRestored=false;
      listen(host,'click',event=>{
-       const link=event.target.closest('.answer-sources a[href]');
+        const link=event.target.closest('.answer-sources a[href],.mcq-explanation a[href]');
        if(!link||link.origin!==location.origin||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
        const question=link.closest('[data-bank-id]');
        if(question)history.replaceState({...history.state,answerSource:{id:question.dataset.bankId,href:link.href}},'');
@@ -2725,9 +2734,9 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
        window.HazzardTables?.question(content,q);
        const source=history.state?.answerSource;
        if(source?.id===q.id){
-         const link=[...content.querySelectorAll('.answer-sources a[href]')].find(a=>a.href===source.href);
-         if(link){
-           link.closest('.answer-sources').open=true;
+          const link=[...content.querySelectorAll('.answer-sources a[href],.mcq-explanation a[href]')].find(a=>a.href===source.href);
+          if(link){
+            for(let fold=link.closest('details');fold;fold=fold.parentElement?.closest('details'))fold.open=true;
            if(!sourceFocusRestored){sourceFocusRestored=true;requestAnimationFrame(()=>link.isConnected&&link.focus({preventScroll:true}));}
          }
        }
