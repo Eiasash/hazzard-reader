@@ -275,11 +275,8 @@ function placeOpeningPage(copy,chapter){
   // The printed-page ID and existing quote offsets stay at the beginning of the page.
   // Only the visible marker follows the book's opening prose.
   line.classList.add('read-opening-page-source');
-  if(!evidence?.dataset.caseLabel){
-    const label=document.createElement('span');label.className='read-opening-page-label';label.dataset.readerMetadata='page';
-    if(evidence)label.classList.add('has-exam-control');
-    label.textContent='p'+marker.dataset.page;paragraph.append(label);
-  }
+  const label=document.createElement('span');label.className='read-opening-page-label';label.dataset.readerMetadata='page';
+  label.textContent='p'+marker.dataset.page;paragraph.append(label);
   if(evidence){paragraph.append(evidence);if(missed)evidence.after(missed);}
   if(cases.length)(paragraph.closest('ul,ol')||paragraph).after(...cases);
 }
@@ -504,16 +501,32 @@ function glueCiteTokens(group){
   }
 }
 const editionSource=String.raw`(?:Harrison(?:['’]s)?|Hazzard(?:['’]s)?|Ham['’]s)\s+\d{1,2}(?:e\b|(?:st|nd|rd|th)\s+ed(?:ition)?\.?)`;
-const printedLocator=String.raw`(?:pp?\.?\s*\d+|pages?\s+\d+|(?:Table|Fig(?:ure)?\.?|Chapter|Ch\.|section|§)\s+[\de]+)(?:\s*[-–,]\s*[\de]+[a-z]?)*`;
+const printedPage=String.raw`(?:pp?\.?\s*\d+|pages?\s+\d+|עמ[׳']?\s*\d+)(?:\s*[–—−-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—−-]\s*\d+)?)*`;
+const printedLocator=String.raw`(?:${printedPage}|(?:Tables?|Fig(?:ure)?s?\.?|Box|Chapter|Ch\.|section|§)\s+\d+(?:[-–.]\d+)*[a-z]?)`;
 const surname=String.raw`[A-ZÀ-Ž][\p{L}'’.-]+`;
 const journalWords=String.raw`(?:[A-Z][\w.-]*|of|and|the)`;
 const etAlSource=String.raw`${surname}\s+et al\.?(?:,\s*(?:${journalWords}\s+){0,6}${journalWords})?(?:,?\s+(?:19|20)\d{2})?`;
 const authorSource=String.raw`(?:${etAlSource}|(?:${surname}\s+(?:and|&)\s+)?${surname},?\s+(?:19|20)\d{2})`;
 // A full bracket may include a journal, society, or guideline followed by its publication year.
 const namedSource=String.raw`(?:[A-Z][A-Za-zÀ-ž'’/&.-]*|[A-Z]{2,}\d*)(?:[ ,/-]+(?:[A-Z][A-Za-zÀ-ž'’/&.-]*|and|et|al\.?|of|for|the|guideline[s]?|consensus|update|report|criteria|label|guidance|&)){0,12}[ ,]+(?:19|20)\d{2}`;
+const journalLocator=String.raw`[A-Z][\w .&-]{1,45}\s+(?:19|20)\d{2}\s*;\s*\d+(?:\([^)]+\))?\s*:\s*[A-Za-z]?\d+(?:[–—-][A-Za-z]?\d+)?`;
+const namedLocator=String.raw`(?:From\s+)?(?:(?:${editionSource}|Harrison(?:['’]s)?|Hazzard(?:['’]s)?|Ham['’]s)(?:\s*[,.:]\s*|\s+))?${printedLocator}`;
 const sourcePart=String.raw`(?:${editionSource}|${authorSource}|${namedSource})(?:(?:,\s*|\s+)${printedLocator})*`;
-const wholeCitation=new RegExp(String.raw`^[([]\s*(?:${sourcePart}|${printedLocator})(?:\s*;\s*(?:${sourcePart}|${printedLocator}))*\s*[)\]]$`,'u');
-const sourceInText=new RegExp(String.raw`\b(?:${editionSource}(?:(?:,\s*|\s+)${printedLocator})*|${etAlSource})`,'gu');
+const referencePart=String.raw`(?:${journalLocator}|${sourcePart}|${namedLocator})(?:\s*[,;·]\s*(?:${printedLocator}|${sourcePart}))*`;
+const wholeCitation=new RegExp(String.raw`^[([]\s*(?:(?:[Ss]ee(?: also)?|cf\.)\s+)?${referencePart}\.?\s*[)\]]$`,'u');
+const citationAsides=/\((?:[^()\n]|\([^()\n]*\))+\)|\[[^[\]\n]+\]/gu;
+function isCitationAside(text){
+  // A year or a clinical measurement by itself is never a source locator.
+  return wholeCitation.test(text)&&!/\u0000/.test(text);
+}
+function withoutCitationAsides(text,add){
+  return text.replace(citationAsides,(match,index)=>{
+    if(!isCitationAside(match))return match;
+    add?.(match.slice(1,-1));
+    return /[ \t]/.test(text[index-1]||'')&&/[\p{L}\p{N}]/u.test(text[index+match.length]||'')?' ':'';
+  }).split('\n').map(line=>line.trimEnd()).join('\n');
+}
+const sourceInText=new RegExp(String.raw`\b(?:${editionSource}(?:(?:,\s*|\s+)${printedLocator})*|Ham['’]s\s+${printedPage}|${etAlSource})`,'gu');
 function sizeStudyCitations(block,inNested,skip){
   const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),segments=[];
   let full='';
@@ -525,8 +538,8 @@ function sizeStudyCitations(block,inNested,skip){
     segments.push({node,offset:full.length});full+=node.data;
   }
   const ranges=[];
-  for(const m of full.matchAll(/\([^()\u0000]+\)|\[[^[\]\u0000]+\]/gu)){
-    if(/\b(?:19|20)\d{2}\b|\d(?:e\b|th\s+ed)|\bet al\b/.test(m[0])&&wholeCitation.test(m[0]))ranges.push([m.index,m.index+m[0].length]);
+  for(const m of full.matchAll(citationAsides)){
+    if(isCitationAside(m[0]))ranges.push([m.index,m.index+m[0].length]);
   }
   for(const m of full.matchAll(sourceInText)){
     if(!ranges.some(([a,b])=>a<=m.index&&m.index<b))ranges.push([m.index,m.index+m[0].length]);
@@ -561,10 +574,12 @@ function wrapInlineCitations(root,opts={}){
   }
   for(const block of blocks){
     const inNested=node=>{const anc=node.parentElement?.closest(nestedBlockSel);return !!(anc&&anc!==block&&block.contains(anc));};
-    if(opts.studySources)sizeStudyCitations(block,inNested,skipBlock);
     const plain=!!opts.plain&&block.matches(opts.plain);
     const links=[...block.querySelectorAll('a[href]')].filter(a=>isInlineLink(a)&&!inNested(a));
-    if(!links.length&&!plain)continue;
+    if(!links.length&&!plain){
+      if(opts.studySources)sizeStudyCitations(block,inNested,skipBlock);
+      continue;
+    }
     const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
     const segs=[];let full='';
     while(walker.nextNode()){
@@ -573,7 +588,6 @@ function wrapInlineCitations(root,opts={}){
       segs.push({node:n,start:full.length,end:full.length+n.data.length});
       full+=n.data;
     }
-    if(!(full.includes('(')&&full.includes(')'))&&!(full.includes('[')&&full.includes(']')))continue;
     const locate=pos=>{
       for(const s of segs){if(pos>=s.start&&pos<s.end)return [s.node,pos-s.start];}
       return null;
@@ -616,7 +630,8 @@ function wrapInlineCitations(root,opts={}){
         glueCiteTokens(span);
       }catch{}
     }
+    if(opts.studySources)sizeStudyCitations(block,inNested,skipBlock);
   }
 }
-return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations};
+ return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,renderMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,isCitationAside,withoutCitationAsides};
 })();

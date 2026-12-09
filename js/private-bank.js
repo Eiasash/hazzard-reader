@@ -198,11 +198,17 @@ window.HazzardPrivateBank = (() => {
     for (const note of notes) {
       const h = document.createElement('h3'); h.textContent = note.title; box.append(h);
       for (const section of note.sections) {
-        if (section.heading) { const p = document.createElement('p'), b = document.createElement('strong'); b.textContent = section.heading; p.append(b); box.append(p); }
+        const pages=[...new Set(section.points.map(point=>String(point.page||'').trim()).filter(Boolean))];
+        const sharedPage=pages.length===1&&section.points.every(point=>String(point.page||'').trim()===pages[0]);
+        if (section.heading) {
+          const heading=document.createElement('h4');heading.textContent=section.heading;
+          if(sharedPage)heading.append(' · p. '+pages[0]);
+          box.append(heading);
+        }
+        const group=document.createElement('div');box.append(group);
         let list = null;
         for (const point of section.points) {
           const body = rebuild(point.html, note.pack);
-          const cite = point.page ? Object.assign(document.createElement('span'), {className: 'hams-cite', textContent: ' (Ham’s p. ' + point.page + ')'}) : null;
           const content=[...body.childNodes].filter(node=>node.nodeType!==Node.TEXT_NODE||node.textContent.trim());
           const media=content.length===1&&content[0].nodeType===Node.ELEMENT_NODE?content[0]:null;
           let figure=media?.matches('figure')?media:null;
@@ -214,13 +220,18 @@ window.HazzardPrivateBank = (() => {
             button.type='button';button.className='open-table';button.textContent='Open table';
             button.setAttribute('aria-label','Open private study table in full screen');table.before(button);
           }
-          if (figure) {   // a table or figure stands on its own, its page cite in the caption
-            if (cite) (figure.querySelector('figcaption') || figure.appendChild(document.createElement('figcaption'))).append(cite);
-            box.append(figure); list = null; continue;
+          if (figure) {
+            group.append(figure); list = null; continue;
           }
-          if (!list) { list = document.createElement('ul'); box.append(list); }
-          const li = document.createElement('li'); li.append(...body.childNodes); if (cite) li.append(cite); list.append(li);
+          if (!list) { list = document.createElement('ul'); group.append(list); }
+          const li = document.createElement('li'); li.append(...body.childNodes);list.append(li);
         }
+        if(!(sharedPage&&section.heading)&&pages.length){
+          const source=document.createElement('p');source.className='section-sources';
+          source.textContent='Ham’s '+(pages.length>1?'pp. ':'p. ')+pages.join(', ');group.append(source);
+        }
+        HazzardChapterContent.wrapInlineCitations(group,{studySources:true});
+        HazzardReading.sourceSections(group);
       }
     }
     // The Summary renders in steps (sections, then their regrouping and order): place the notes once it has settled.

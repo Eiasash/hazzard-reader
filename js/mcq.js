@@ -174,7 +174,10 @@ window.HazzardMCQ = (() => {
     for(const option of page.querySelectorAll('.mcq-option:is(.correct,.wrong)')){
       const feedback=document.createElement('small');feedback.className='option-feedback';feedback.lang='en';feedback.dir='ltr';
       feedback.textContent=option.classList.contains('correct')?(option.classList.contains('selected')?'Your answer · Correct':'Correct answer'):'Your answer';
-      option.querySelector('.mcq-mixed')?.after(feedback);
+       const text=option.querySelector(':scope > .mcq-mixed');
+       if(!text)continue;
+       const body=document.createElement('span');body.className='mcq-option-body';
+       text.replaceWith(body);body.append(text,feedback);
     }
     mountQuestionTools(page);
     const flags=page.querySelector('[data-sim="flag"]');
@@ -483,7 +486,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(/^(?:Reference|Sources?|אסמכתא|מקורות?)\s*[:·]/iu.test(raw.trim())){p.classList.add('answer-original-reference');continue;}
       if(/^(?:Key note|הערת מפתח|הערה למפתח)\s*[:·]/iu.test(raw.trim())){p.classList.add('answer-key-note');}
       // Match a parenthesis across emphasis, bidirectional spans and links without changing its text offsets.
-      const spans=[...raw.matchAll(/\(([^()\n]{1,180})\)/gu)].filter(m=>sequence.test(m[1].trim()));
+      const spans=[...raw.matchAll(/[([]((?:[^()[\]\n]|\([^()\n]*\)){1,180})[)\]]/gu)]
+        .filter(m=>sequence.test(m[1].trim())||HazzardChapterContent.isCitationAside(m[0]));
       for(const m of spans.reverse()){
         const end=m.index+m[0].length,following=raw[end]||'';
         const start=m.index-(m.index>0&&/\s/.test(raw[m.index-1])&&(!following||/[\s.,;:!?)]/.test(following))?1:0);
@@ -502,7 +506,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
         const anchor=hidden.querySelector('a[href]');add(m[1],anchor?.getAttribute('href'));
       }
       // Also remove a page number from a clinical aside without dropping its diagnosis, threshold or qualifier.
-      const plainPage=/(?<![\p{L}\d])(?:pp?\.|pages?\s+)\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?(?:\s*,\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?)*/giu;
+      const plainPage=/(?<![\p{L}\d])(?:pp?\.|p(?=\d)|pages?\s+)\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?(?:\s*,\s*\d{1,4}(?:[–−—-]\s*\d{1,4})?)*/giu;
       const walk=proseWalker(p),texts=[];
       while(walk.nextNode())if(!walk.currentNode.parentElement.closest('a,.answer-source-original,.study-abbr,[data-reader-metadata]'))texts.push(walk.currentNode);
       for(const node of texts)for(const hit of [...node.data.matchAll(plainPage)].reverse()){
@@ -2307,7 +2311,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       if(drill){
         const topicsLine=params.get('weakTopics');
         const toggleBtn=savedOnly&&list.length?' <button type="button" class="quiet" data-mcq="toggle-saved-answers" aria-pressed="'+maskSavedAnswers+'">'+(maskSavedAnswers?'Show my answers':'Hide my answers')+'</button>':'';
-        html+='<p class="meta mcq-drill-progress"><span>Question '+Math.min(position+1,list.length)+' of '+list.length+(topicsLine?' · '+escape(topicsLine):'')+'</span>'+toggleBtn+'</p>';
+         if(name!=='Today\u2019s mistakes'||!list.length)
+           html+='<p class="meta mcq-drill-progress"><span>Question '+Math.min(position+1,list.length)+' of '+list.length+(topicsLine?' · '+escape(topicsLine):'')+'</span>'+toggleBtn+'</p>';
       }
       if(bankMode&&!collection&&!drill)html+='<div class="mcq-view-links"><a href="?chapter=bank#missed">My lists</a></div>';
       if(bankMode&&!flagsView&&!savedView){

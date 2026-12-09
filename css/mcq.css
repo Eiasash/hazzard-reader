@@ -150,7 +150,7 @@ body #readerViewport>.exam-return{margin-block-end:var(--tabs-height,52px)}
 
 /* Inline Latin phrases share one bidi context across bold/italic text. */
 .mcq-mixed bdi.mcq-latin-run{display:inline;overflow-wrap:normal;word-break:normal}
-.mcq-option .mcq-mixed bdi.mcq-latin-run{overflow-wrap:anywhere}
+.mcq-option :is(.mcq-mixed,bdi.mcq-latin-run){overflow-wrap:normal;word-break:normal;hyphens:none}
 .mcq-source-locator{white-space:nowrap;unicode-bidi:isolate}
 .mcq-mixed :is(ul,ol){padding-left:0;padding-right:0;padding-inline-start:1.5em;margin-inline:0}
 
@@ -158,6 +158,7 @@ body #readerViewport>.exam-return{margin-block-end:var(--tabs-height,52px)}
 
 .mcq-short-bracket,.mcq-bracket-edge{white-space:nowrap}
 :is(.mcq-stem,.mcq-option) .mcq-short-bracket{display:inline-block;inline-size:max-content;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;vertical-align:baseline}
+.mcq-option .mcq-short-bracket{overflow-wrap:normal}
 
 /* Explanation tables must fit the answer column, independently of Read tables. */
 .mcq-explanation table{max-inline-size:100%;overflow-wrap:anywhere}
@@ -434,11 +435,10 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 }
 #mcqViewport .mcq-explanation .mcq-option-reason>p{margin:0;line-height:1.5}
 #mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias){
-  display:flex;align-items:baseline;gap:.25em;unicode-bidi:isolate;
+  display:block;unicode-bidi:isolate;
   padding:0;margin:0;line-height:inherit;font-size:inherit;font-weight:500
 }
-#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias)>bdi:first-of-type{flex:none;white-space:nowrap}
-#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias)>bdi:last-of-type{min-inline-size:0;text-align:start}
+#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias)>bdi:first-of-type{white-space:nowrap;margin-inline:.2em}
 #mcqViewport .mcq-explanation .mcq-option-explanation .mcq-explanation-icon{
   position:static;flex:none;width:auto;padding:0;margin:0;border:0;background:none;line-height:inherit;font-size:inherit
 }
