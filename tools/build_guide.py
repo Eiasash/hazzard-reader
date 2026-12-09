@@ -135,10 +135,14 @@ def steps(page, url):
     page.locator('.mcq-options [data-option="0"]').click()
     page.locator('.mcq-explanation').wait_for()
     settle(page, 300)
-    page.locator('.answer-brief').scroll_into_view_if_needed()
+    result = page.locator('.mcq-result').first
+    result.evaluate("element => element.scrollIntoView({block: 'center'})")
+    result_box = box(page, '.mcq-result')
+    top = max(0, int(result_box[1]) - 64)
+    bottom = min(HEIGHT, int(result_box[1] + result_box[3]) + 180)
     yield ('Check an answer',
-           'Choose an answer in Questions. Read the key point, then the explanation for each option.',
-           HEIGHT, [box(page, '.answer-brief')], [])
+           'Choose an answer in Questions. The result identifies the correct choice. Scroll down for the key point and the option explanations.',
+           (top, bottom - top), [result_box], [])
 
     go('?chapter=bank&concepts=1', 1500)
     page.locator('#mcqViewport').wait_for()
