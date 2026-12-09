@@ -2,6 +2,11 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v591",
+      "date": "2026-12-09",
+      "changes": ["Search prioritizes whole words, and Back returns you to the same spot."]
+    },
+    {
       "version": "v590",
       "date": "2026-12-09",
       "changes": [
