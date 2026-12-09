@@ -302,6 +302,21 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1261">Hazzard pp. 1261–1264</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 5x · 2024, 2022, 2021</a></p>
 
+## Israeli context
+
+**שירותים פליאטיביים והוספיס בית בסל הבריאות (חוזר מנכ״ל משרד הבריאות 30/2009).** השירות הפליאטיבי מעוגן ב**תוספת השנייה לחוק ביטוח בריאות ממלכתי** באחריות ארבע קופות החולים, ומיועד לא רק לאיזון כאב אלא גם להקלת **תסמינים מטרידים אחרים** (פיזיים, נפשיים ורוחניים) בחולים עם מחלה חשוכת מרפא מתקדמת (סעיפים 1, 4–5):
+- **בקהילה (סעיף 5):** כל קופת חולים מחויבת להפעיל **מערך פליאטיבי ייעודי לבית המטופל הזמין 24 שעות ביממה** (הוספיס בית) ושירותי ייעוץ פליאטיבי בכל מחוז.
+- **בבתי חולים ובמוסדות סיעודיים (סעיפים 4, 7–8):** בבתי חולים כלליים וגריאטריים נדרשים שירות אשפוזי, אמבולטורי וייעוץ על ידי **צוות ייעודי רב־מקצועי** (רופא, אחות, פסיכולוג ועובדת סוציאלית); מוסדות סיעודיים ושיקומיים מחויבים להערכת תסמינים וכאב, לאספקת אופיואידים ולשימוש בייעוץ פליאטיבי, ובמחלקות לסיעוד מורכב נדרשת הכשרה ייעודית לצוות.
+- **אוכלוסיית יעד שאינה מוגבלת לאונקולוגיה (סעיף 6):** לצד סרטן עם מצוקה גופנית/נפשית ניכרת בכל שלב, הזכאות כוללת במפורש **אי־ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת (לרבות דמנציה) וחולים מחוסרי הכרה**.
+- **חובת הקלת סבל (חוק החולה הנוטה למות, תשס״ו–2005, סעיף 23):** מחייבת הקלה מרבית על כאב וסבל גם כאשר הטיפול כרוך בסיכון סביר לחיי המטופל.
+
+**Israeli home-hospice utilization and nonpain symptom care (peer-reviewed cohorts).**
+- **10-year shift toward dementia and non-cancer home hospice (2014–2023):** Across **25,673** patients enrolled in Israel's largest home-hospice provider (Sabar Health), the proportion with cancer dropped from **88.6%** (2014) to **57.8%** (2023), while **dementia** admissions rose from **0%** to **19.6%**. Overall median length of stay increased from **20 to 35 days** (longest in dementia and neurodegenerative disease), and live discharge in dementia rose from **12.2% to 20%** ([J Palliat Med, 2026](https://pubmed.ncbi.nlm.nih.gov/42136049/)).
+- **Underuse of morphine for end-of-life dyspnea in the ED:** In a Jerusalem tertiary-center cohort of **250** adults (mean age **83.2 ± 11.5 years**) admitted via the ED with end-of-life dyspnea who died during the same admission (2023–2024), only **15.2%** received morphine in the ED (mean wait **5.8 hours**) versus **68%** during subsequent inpatient care. Lung cancer (`OR 3.41`) and DNR status (`OR 3.17`) predicted ED use, and ED morphine did **not** shorten survival (`p = 0.165`) ([J Pain Symptom Manage, 2026/2027](https://pubmed.ncbi.nlm.nih.gov/42785577/)).
+- **Gap in non-cancer palliative coding:** In a Clalit cohort of **2,261** deceased adults aged ≥55 with advanced COPD (`FEV1 < 50%`) receiving ≥2 opioid prescriptions in their last year of life, formally coded palliative-care encounters remained uncommon ([Int J Chron Obstruct Pulmon Dis, 2026](https://pubmed.ncbi.nlm.nih.gov/42699708/)).
+
+<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mk30-2009/he/files_circulars_mk_mk30_2009.pdf">חוזר מנכ״ל משרד הבריאות 30/2009 (12.07.2009), סעיפים 1, 4–8</a> · <a href="?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04">חוק החולה הנוטה למות, תשס״ו–2005, סעיף 23</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42136049/">J Palliat Med 2026 (PMID:42136049)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42785577/">J Pain Symptom Manage 2026 (PMID:42785577)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42699708/">Int J Chron Obstruct Pulmon Dis 2026 (PMID:42699708)</a></p>
+
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-436c68e83cfd3b4ab7732abc"><span>December 2021 Q46</span> Palliative care in end-stage heart failure: constipation</a> <a class="study-source-link" href="?chapter=69#p1075" aria-label="8e teaching passage, p1075">p1075</a></p>
