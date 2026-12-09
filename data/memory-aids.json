@@ -17696,7 +17696,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp1235–1237; GOLD 2027 report, PDF p20; Harrison 22e, p2249",
+        "source": "Hazzard 8e, pp1235–1237; GOLD report 2023 onward, PDF p20; Harrison 22e, p2249",
         "tested": [],
         "revisionGroup": "Epidemiology & definitions"
       },
@@ -17800,11 +17800,11 @@
             "items": [
               "After post-bronchodilator FEV₁/FVC <0.70, GOLD grades airflow severity by percent predicted FEV₁ at 80, 50, and 30: Grade 1 ≥80%, Grade 2 50%–79%, Grade 3 30%–49%, and Grade 4 <30%.",
               "Geriatric pitfall: fixed <0.70 labels 37.7% of older adults obstructed; age-adjusted GLI Z-score flags obstruction below −1.64 and severe obstruction below −2.55.",
-              "GOLD 2027 replaces ABCD with ABE: ≥1 moderate or severe exacerbation last year assigns Group E (LABA+LAMA; consider triple if eosinophils ≥300/µL); otherwise assign A (LAMA) or B (LABA+LAMA)."
+              "GOLD (since the 2023 report) uses groups A, B, E instead of ABCD: ≥1 moderate or severe exacerbation last year assigns Group E (LABA+LAMA; consider triple if eosinophils ≥300/µL); otherwise assign A (LAMA) or B (LABA+LAMA)."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-5, pp. 1242–1244; GOLD 2027 report",
+        "source": "Hazzard 8e, Table 81-5, pp. 1242–1244; GOLD report 2023 onward",
         "revisionGroup": "Diagnosis & spirometry"
       },
       {
@@ -17821,7 +17821,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 81-4, 81-6, and 81-7, pp1243–1247; GOLD 2027 report, PDF pp25, 56–57, 79; Harrison 22e, p2257",
+        "source": "Hazzard 8e, Tables 81-4, 81-6, and 81-7, pp1243–1247; GOLD report 2023 onward, PDF pp25, 56–57, 79; Harrison 22e, p2257",
         "tested": [],
         "revisionGroup": "Diagnosis & spirometry"
       },
@@ -17868,7 +17868,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-10, p1247–1250, 1253–1254; GOLD 2027 report, PDF pp57, 79",
+        "source": "Hazzard 8e, Table 81-10, p1247–1250, 1253–1254; GOLD report 2023 onward, PDF pp57, 79",
         "tested": [],
         "revisionGroup": "Pharmacologic management (stable COPD)"
       },
@@ -17886,7 +17886,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 81-7 and 81-10, p1246, 1251, 1253–1254; Harrison 22e, p2256; GOLD 2027 report, PDF p79",
+        "source": "Hazzard 8e, Tables 81-7 and 81-10, p1246, 1251, 1253–1254; Harrison 22e, p2256; GOLD report 2023 onward, PDF p79",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17915,7 +17915,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-10, p1252, 1254–1255; GOLD 2027 report, PDF pp81, 182; Harrison 22e, pp2257–2258",
+        "source": "Hazzard 8e, Table 81-10, p1252, 1254–1255; GOLD report 2023 onward, PDF pp81, 182; Harrison 22e, pp2257–2258",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -17939,7 +17939,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p165, pp1255–1256, p1690; GOLD 2027 report, PDF pp73–75; Israeli Ministry of Health pneumococcal guide, May 2025",
+        "source": "Hazzard 8e, p165, pp1255–1256, p1690; GOLD report 2023 onward, PDF pp73–75; Israeli Ministry of Health pneumococcal guide, May 2025",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17963,7 +17963,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-11, p1256–1257; Harrison 22e, p2259; GOLD 2027 report, PDF pp98, 101",
+        "source": "Hazzard 8e, Table 81-11, p1256–1257; Harrison 22e, p2259; GOLD report 2023 onward, PDF pp98, 101",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -18016,7 +18016,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-12, pp1259–1261; GOLD 2027 report, PDF pp114–116; IDSA seasonal influenza guideline, 2019",
+        "source": "Hazzard 8e, Table 81-12, pp1259–1261; GOLD report 2023 onward, PDF pp114–116; IDSA seasonal influenza guideline, 2019",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -18040,7 +18040,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-13, p1236, pp1260–1261; Harrison 22e, p2259; GOLD 2027 report, PDF pp125–129",
+        "source": "Hazzard 8e, Table 81-13, p1236, pp1260–1261; Harrison 22e, p2259; GOLD report 2023 onward, PDF pp125–129",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -18064,7 +18064,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-14, pp1261–1264, chapter 88 p1391; Ekström et al. (BEAMS), JAMA 2022; GOLD 2027 report, PDF p103; Beers Criteria, 2023",
+        "source": "Hazzard 8e, Table 81-14, pp1261–1264, chapter 88 p1391; Ekström et al. (BEAMS), JAMA 2022; GOLD report 2023 onward, PDF p103; Beers Criteria, 2023",
         "tested": [
           {
             "sitting": "2024-Sep",
