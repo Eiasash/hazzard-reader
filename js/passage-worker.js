@@ -1,5 +1,5 @@
-// Each occurrence encodes the passage and word position. Phrase matching
-// intersects adjacent positions, including the intervening punctuation.
+// Multi-word queries intersect passage IDs; punctuation searches can also
+// match the positions of the punctuation and word.
 const cache = new Map();
 const shardRoot = '../search/' + new URL(self.location.href).searchParams.get('corpus') + '/';
 async function shard(name) {
@@ -55,6 +55,12 @@ self.onmessage = async ({data}) => {
       let ids;
       if(!words.length) ids=[...(await leadingMatches||[])].map(n=>Math.floor(n/65536));
       else if (words.length === 1 && !lead) ids = await candidates(words[0], true, false);
+      else if(!lead&&/\s/u.test(query)){
+        const lists=await Promise.all(words.map(word=>candidates(word.trim(),true,false)));
+        lists.sort((a,b)=>a.length-b.length);
+        const rest=lists.slice(1).map(list=>new Set(list));
+        ids=lists[0].filter(id=>rest.every(list=>list.has(id)));
+      }
       else {
         // One posting for a common connector and its successor replaces two large lists.
         const probes = [];

@@ -120,7 +120,6 @@ window.HazzardMistakeCards = (() => {
     const card = data.byId.get(cardId);
     if (!card) {
       host.innerHTML = '<div class="weak-concepts-page">' +
-        '<nav class="mistake-card-nav" dir="ltr"><a href="?stats=1">← Progress</a></nav>' +
         '<p class="meta">This weak-concept card could not be found.</p>' +
       '</div>';
       return;
@@ -163,7 +162,6 @@ window.HazzardMistakeCards = (() => {
       : '';
 
     host.innerHTML = '<div class="weak-concepts-page">' +
-      '<nav class="mistake-card-nav" dir="ltr"><a href="?stats=1">← Progress</a></nav>' +
       '<article class="mistake-card" dir="' + dir + '" lang="' + lang + '">' +
         '<h1 class="mistake-title">' + escape(card.title) + '</h1>' +
         '<p class="mistake-concept">' + escape(card.concept) + '</p>' +
@@ -180,6 +178,8 @@ window.HazzardMistakeCards = (() => {
           : '') +
       '</article>' +
     '</div>';
+    const rule = host.querySelector('.mistake-rule');
+    window.HazzardTables?.mount(rule, card.chapter, {chapter:'bank', concept:card.id}, card.title + ' · ' + ruleLabel);
   }
 
   function renderCard(host, cardId) {

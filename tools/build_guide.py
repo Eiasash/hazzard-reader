@@ -179,7 +179,7 @@ def steps(page, url):
     page.locator('#drugSearch').fill('Donepezil'); page.wait_for_timeout(1300)
     page.locator('summary', has_text='Donepezil').first.click(); page.wait_for_timeout(1000)
     yield ('Look up a medicine',
-           'In Chapters, open Search options, then Browse all drugs. Search by medicine name. Expand a medicine to find book pages, questions and Israeli brand names where available.',
+           'In Practice, open Medicines index. Search by medicine name or tap a letter. Expand a medicine to find book pages, questions and Israeli brand names where available.',
            500, [box(page, '#drugSearch')], [])
 
     go('?tab=settings', 1200)

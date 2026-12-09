@@ -415,16 +415,16 @@ async function renderQuestion() {
     el('span', {text: (session.index + 1) + ' / ' + number(session.order.length)}),
     el('span', {text: session.right + ' right · ' + session.wrong + ' wrong'}));
   const stem = richBlock('pp-stem', q.stem);
-  const list = el('ol', {class: 'pp-options'});
+  const list = el('ol', {class: 'pp-options', dir: stem.matches(':dir(rtl)') ? 'rtl' : 'ltr'});
   const after = el('div', {class: 'pp-after'});
-  const next = el('button', {type: 'button', class: 'pp-primary', hidden: picked == null, onclick: async () => {
+  const next = el('button', {type: 'button', class: 'pp-primary', disabled: picked == null, onclick: async () => {
     if (next.disabled) return;
     next.disabled = true; end.disabled = true; // a second tap must not skip a question
     session.index++; await saveSession(session);
     history.replaceState({pp: 'quiz', pack: session.pack}, '');
     await renderQuestion();
   }}, session.index + 1 >= session.order.length ? 'Finish' : 'Next');
-  const prev=el('button',{type:'button',class:'pp-quiet',disabled:session.index===0,onclick:async()=>{
+  const prev=el('button',{type:'button',disabled:session.index===0,onclick:async()=>{
     prev.disabled=true;next.disabled=true;session.index--;await saveSession(session);await renderQuestion();
   }},'Prev');
   const end = el('button', {type: 'button', class: 'pp-quiet', onclick: () => { end.disabled = true; next.disabled = true; finish(); }}, 'End session');
@@ -439,7 +439,7 @@ async function renderQuestion() {
     data.answers.set(q.id, answer);
     reveal(index);
     progress.lastChild.textContent = session.right + ' right · ' + session.wrong + ' wrong';
-    next.hidden = false; next.focus({preventScroll: true});
+    next.disabled = false; next.focus({preventScroll: true});
     await tx(['sessions', 'answers'], 'readwrite', t => { t.objectStore('sessions').put(session); t.objectStore('answers').put(answer); });
   };
   // The button's visible answer text is its accessible name; the letter and, after answering, the result
@@ -449,7 +449,8 @@ async function renderQuestion() {
     const id = 'pp-option-note-' + (++optionNotes);
     const button = el('button', {type: 'button', class: 'pp-option', 'aria-describedby': id, onclick: event => { if (!event.target.closest('img')) choose(index); }},
       el('span', {class: 'pp-letter', 'aria-hidden': 'true', text: LETTERS[index]}),
-      richBlock('pp-option-text', html), el('span', {class: 'pp-mark', 'aria-hidden': 'true'}),
+      el('div', {class: 'pp-option-body'}, richBlock('pp-option-text', html),
+        el('small', {class: 'pp-mark', dir: 'ltr', 'aria-hidden': 'true', hidden: true})),
       el('span', {id, class: 'pp-option-note', hidden: true, text: describe(index)}));
     const cross=el('button',{type:'button',class:'pp-cross','aria-label':'Cross out option '+LETTERS[index],'aria-pressed':'false',text:'⊘'});
     cross.onclick=()=>{const on=button.classList.toggle('pp-crossed');cross.setAttribute('aria-pressed',String(on));};
@@ -460,7 +461,9 @@ async function renderQuestion() {
       button.disabled = true;button.nextElementSibling.hidden=true;
       const right = i === q.answer, chosen = i === index;
       button.classList.toggle('correct', right); button.classList.toggle('wrong', chosen && !right); button.classList.toggle('chosen', chosen);
-      button.querySelector('.pp-mark').textContent = right ? (chosen?'Your answer · Correct':'Correct answer') : chosen ? 'Your answer' : '';
+      const mark = button.querySelector('.pp-mark');
+      mark.textContent = right ? (chosen?'Your answer · Correct':'Correct answer') : chosen ? 'Your answer' : '';
+      mark.hidden = !mark.textContent;
       button.querySelector('.pp-option-note').textContent = describe(i, right ? (chosen ? 'your choice, the answer' : 'the answer') : chosen ? 'your choice, wrong' : '');
     });
     const ok = index === q.answer;
@@ -471,7 +474,7 @@ async function renderQuestion() {
   }
   show([
     el('article', {class: 'pp-question'}, el('p', {class: 'pp-tag', text: tag}), progress, stem, list, after),
-    el('div', {class: 'pp-dock'}, prev, end, next),
+    el('div', {class: 'pp-dock'}, end, prev, next),
   ], packTitle);
   if (picked != null) reveal(picked);
   addImages(main, session.pack);
