@@ -162,6 +162,12 @@ body #panel[open] [data-pane=practice] a.practice-due {
   min-height:clamp(48px,8dvh,76px)!important;min-block-size:clamp(48px,8dvh,76px)!important;
   margin-block:0 clamp(7px,1.7dvh,18px)
 }
+@media(max-width:899px) {
+  body #panel[open][data-primary=true][data-current-pane=practice]>[data-pane=practice]:not([hidden]) {
+    display:grid!important;align-content:space-evenly;grid-template-columns:minmax(0,1fr);
+  }
+  body #panel[open][data-current-pane=practice] [data-pane=practice] a.practice-due {margin:0}
+}
 #mcqViewport .mock-builder button:not(.primary),#mcqViewport .sim-duration summary {border:0;box-shadow:none}
 #mcqViewport .test-pool-row {border-radius:0;min-height:clamp(48px,7.2dvh,72px)}
 body #reader #copy .reading-digest-heading:has(+ul:empty){display:none}
