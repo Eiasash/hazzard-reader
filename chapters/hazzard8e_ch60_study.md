@@ -226,9 +226,10 @@ Used in <strong>8.5%–20% of AD patients</strong>; prefer short-acting agents (
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
+
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch17">Ham's chapter 17: Alzheimer's Disease and Other Dementias</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -241,4 +242,23 @@ Used in <strong>8.5%–20% of AD patients</strong>; prefer short-acting agents (
 Moderate-to-severe distressing depression (Ham's 8e, p. 178)?
 yes: Start SSRI, avoiding paroxetine (Ham's 8e, p. 178)
 no: Try CBT, talk therapy, or activity in mild dementia (Ham's 8e, p. 178)</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch17_table-17-7_f73db2ff.webp" alt="Table 17.7"><figcaption>Table 17.7 (Ham's p. 179)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression in dementia · p. 178</strong></p>
+<ul>
+<li>Prevalence studies estimate that &gt;10% of patients with AD and as many as half of patients with vascular dementia meet criteria for major depression.</li>
+<li>In mild dementia, providers can continue to use validated tools for screening for depression in older adults, such as the Personal Health Questionnaire (PHQ- 9), Geriatric Depression Scale, or the Koenig Depression Scale.</li>
+<li>The Cornell Scale for Depression in Dementia incorporates information provided by the patient and the caregiver and has been validated for use in older adults with or without cognitive impairment, though it performs better in older adults with dementia.</li>
+<li>Cognitive behavioral therapy and counseling may be effective for patients with mild dementia who can still meaningfully participate.</li>
+<li>Exercise is effective for treating depressive symptoms.</li>
+<li>Pharmacologic treatment should be pursued in patients with moderate-to-severe symptoms that are causing distress; selective serotonin reuptake inhibitors are considered first-line therapy, excluding paroxetine due to its anticholinergic properties.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessing agitation · p. 178</strong></p>
+<ul>
+<li>One study of nursing home residents with moderate to severe dementia demonstrated improvement in agitation with systematic treatment of pain, suggesting that pain management may have an important role in the management of agitation in dementia.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Antipsychotic dosing · p. 178</strong></p>
+<ul>
+<li>If an antipsychotic medication is started for this purpose, atypical antipsychotics are preferred over typical; medications should be started at low doses, titrated slowly, and regularly monitored for side effects as well as whether symptom control or benefit has been achieved.</li>
+</ul>
 </div>

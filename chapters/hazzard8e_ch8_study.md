@@ -519,7 +519,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch07">Ham's chapter 7: Geriatric Assessment</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -527,4 +527,65 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 <tr><td>Nutritional assessment trigger</td><td><strong>&gt;4%</strong> loss in <strong>1 year</strong></td><td>Unintended weight loss <strong>more than 5% in 6 months</strong> (or low body mass index) (Ham's p. 58)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch07_table-7-1_5cd6009c.webp" alt="Table 7.1"><figcaption>Table 7.1 (Ham's p. 54)</figcaption></figure>
+<figure><img src="hams8e_ch07_box-7-1_f06e61b5.webp" alt="Box 7.1"><figcaption>Box 7.1 (Ham's p. 55)</figcaption></figure>
+<figure><img src="hams8e_ch07_box-7-2_6a861f60.webp" alt="Box 7.2"><figcaption>Box 7.2 (Ham's p. 60)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>When and how to assess · p. 54</strong></p>
+<ul>
+<li>In general, geriatric assessments should be completed on stable patients, which allows for a more accurate evaluation of one’s baseline. Patients who are acutely ill or hospitalized may be delirious or temporarily unable to perform their activities of daily living (ADLs) or instrumental activities of daily living (IADLs).</li>
+<li>A complete geriatric assessment will require planning and organization across a series of visits.</li>
+<li>If the patient is cognitively impaired, it is critical for the assessment to be done with a care partner to provide collateral history. If this cannot be done, the provider could consider options such as scheduling a close follow-up visit when the care partner can be present, calling the care partner to join the visit on speakerphone, or contacting the care partner separately after the visit.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Function, nutrition and frailty tools · p. 54</strong></p>
+<ul>
+<li>Bathing is the ADL with the highest prevalence of disability and the reason for bath aides through home healthcare.</li>
+<li>Difficulty in IADLs may precede a decline in cognitive screening tests in adults with developing cognitive dysfunction. Such a decline should prompt more thorough cognitive testing.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>The 5Ms framework · p. 55</strong></p>
+<ul>
+<li>Mind encompasses reviewing memory and mood, both of which can significantly affect functional status.</li>
+<li>Finally, the last M, ‘What Matters Most,’ identifies what patients value and how to structure care around the patient’s priorities.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Mind and mobility · pp. 55–56</strong></p>
+<ul>
+<li>You may also ask if the patient has ever experienced delirium during any previous illnesses or hospitalizations.</li>
+<li>There are several ways to evaluate fall risk, including the Timed Up and Go (TUG) test and the 30-second chair stand test. Low performance on the TUG may be associated with falls risk, long-term care use, and even mortality.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Medications · p. 56</strong></p>
+<ul>
+<li>In performing a medication review, you will learn if the patient is experiencing polypharmacy, or regular use of five or more medications. Polypharmacy is associated with physical impairment, cognitive impairment, falls, and hospitalization, among other adverse events. During a review, you can also identify if the patient has experienced a prescribing cascade, whereby an adverse drug reaction from one medication has led to the prescription of a separate medication to treat that adverse reaction.</li>
+<li>If the provider normalizes that many people forget or skip their medications a few times a week, then asks the patient how often they skip their medications, they might be able to uncover issues related to financial barriers or self-management.</li>
+<li>There is not a widely accepted method of performing this screening; based on their pilot project, Fiscella et al. recommend using one question, ‘Is the cost of any of your medications a burden for you?’</li>
+<li>You ask AG about any other vitamins, supplements, or over-the-counter medications that are not on the list, and she notes occasionally taking acetaminophen, vitamin D, and vitamin C. When you ask specifically about any products that contain ‘PM’ in their name, she reports she does occasionally take an acetaminophen product with ‘PM’ in the name.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Multicomplexity: caregiver, social, alcohol · p. 57</strong></p>
+<ul>
+<li>While being a care partner may be rewarding and positive, it has also been shown to have a high prevalence of mental health disorders, such as depression and anxiety. Increasing signs of burnout, which can be evaluated formally by assessments such as the Zarit Burden Interview,may indicate the need for stepping up care, whether it’s through additional care partners (family members, friends, etc.), paid in-home aides, or a care facility.</li>
+<li>The volume of distribution for alcohol declines with age, and the regular consumption of alcohol should be modified accordingly. The typical amount of substances used regularly should be quantified, particularly as patients may be at risk of withdrawal and associated delirium.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Geriatric review of systems · p. 58</strong></p>
+<ul>
+<li>Hearing impairment most often occurs when people are over the age of 75 years. Hearing loss is most common in the high-frequency range and is usually bilateral.</li>
+<li>Hearing loss can lead to isolation, depression, and miscommunication, and is a risk factor for dementia. Having a pocket talker or auditory amplifier available for patient use may improve communication during visits (see Chapter 30).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>What matters most · p. 58</strong></p>
+<ul>
+<li>The Institute for Healthcare Improvement (IHI) also has a toolkitthat can be used by health systems to implement ‘What Matters’ into patient care.</li>
+<li>In the absence of full implementation of a structured approach, simply asking questions such as ‘What matters to you?’ or ‘What brings you joy?’ is an initial start.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Physical examination · p. 59</strong></p>
+<ul>
+<li>Blood pressure should be obtained in the sitting or supine position, then at 1 and 3 minutes after standing. The prevalence of orthostatic hypotension (a drop in systolic blood pressure &gt;20 mmHg, or a drop in diastolic blood pressure &gt;10 mmHg with standing) significantly increases with age. This reflects altered baroreceptor sensitivity and could inform why a patient may feel unsteady or dizzy.</li>
+<li>Using a Snellen chart or Rosenbaum card, and scoring worse than 20/40 is the cutoff for visual impairment. There are several methods by which to quickly screen for hearing deficits.</li>
+<li>Ensure cerumen is not occluding the ear canal. The whisper test is an accurate screen for hearing loss, as it detects the inability to hear speech.</li>
+<li>A rectal exam is helpful if there is concern for bowel incontinence (assessment of sphincter tone, for stool impaction, and perirectal hygiene).</li>
+<li>Abdominal palpation may detect fullness in the colon as a sign of impaction that points to the etiology of fecal soiling.</li>
+<li>With the patient in a standing position, and with the arms fully extended, the top of the cane or walker should be at the bend of the wrist.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tests · p. 59</strong></p>
+<ul>
+<li>There are no standard lab tests or imaging studies that must be ordered during the geriatric assessment.</li>
+<li>Given the possible risks associated with testing, including false-positive studies, incidental findings, and financial burden, it is important to weigh the risks and benefits of testing and to consider how the results of testing would change the care plan.</li>
+</ul>
 </div>

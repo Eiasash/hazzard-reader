@@ -552,7 +552,7 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch46">Ham's chapter 46: Geriatric Dermatology</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -561,4 +561,47 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 <tr><td>Ophthalmic zoster antiviral route</td><td>Oral antivirals for uncomplicated ophthalmic zoster (pp. 1727–1728)</td><td>Consider <strong>intravenous antivirals</strong> whenever the eye is involved, plus immunosuppression, meningitis, or sepsis (Ham's p. 504)</td></tr>
 </tbody>
 </table>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch46_table-46-12_001ec327.webp" alt="Table 46.12"><figcaption>Table 46.12 (Ham's p. 503)</figcaption></figure>
+<figure><img src="hams8e_ch46_figure-46-22_6c7abbbe.webp" alt="Figure 46.22"><figcaption>Figure 46.22 (Ham's p. 503)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-13_e6c9a499.webp" alt="Table 46.13"><figcaption>Table 46.13 (Ham's p. 504)</figcaption></figure>
+<figure><img src="hams8e_ch46_table-46-14_5ce6ec6e.webp" alt="Table 46.14"><figcaption>Table 46.14 (Ham's p. 505)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Definitions and infection control · pp. 503–504</strong></p>
+<ul>
+<li>PHN is a dreaded, debilitating chronic neuropathic pain condition that persists for at least 3 months after zoster rash resolution.</li>
+<li>Disseminated herpes zoster is defined by the presence of more than 20 zoster skin lesions extending beyond the initially affected area and its adjacent dermatomes. The ‘adjacent dermatomes’ include both upper and lower dermatomes on the same side, as well as the corresponding dermatome level on the opposite side.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Acute treatment and complications · p. 504</strong></p>
+<ul>
+<li>Treatment with IV anti-virals should be considered for all patients with ocular involvement, immunosuppression, suspected meningitis, or sepsis (LOE = D).</li>
+<li>Hutchinson sign, or zoster rash affecting the nasal tip or sidewall, and eye redness are highly suggestive of ophthalmic involvement, i.e., herpes zoster ophthalmicus (LOE = C).</li>
+<li>Therefore, patients with herpes zoster affecting the ophthalmic division of the fifth cranial nerve (CN V1) should be referred to an ophthalmologist as soon as possible for evaluation and management.</li>
+<li>Shingrix is also recommended for HIV-positive patients as they face an elevated risk of developing herpes zoster—three times higher than the general population.</li>
+<li>For postexposure prophylaxis in certain high-risk patients (e. g., immunosuppressed and not vaccinated), passive immunization with FDA-approved varicella immunoglobulin (VARI- ZIG) can be considered ideally within 96 hours (possibly up to 10 days) after exposure to either varicella or shingles to provide passive immunity to prevent primary infection of varicella (note that it is not indicated for preventing reactivation disease, i.e., shingles) (LOE = D).</li>
+<li>Due to the high cost of VARIZIG, it is recommended to assess VZV serology before administering VARIZIG to individuals who lack a documented history of chickenpox or shingles, as well as those without records of varicella vaccination.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Vaccination · p. 503</strong></p>
+<ul>
+<li>Shingrix (recombinant, 2-doses) is the FDA-approved vaccine for patients over 50 years old as well as for individuals aged 18 and older who are at increased risk of herpes zoster due to immunodeficiency or immunosuppression caused by illness or treatment.</li>
+<li>It is recommended to wait at least 8 weeks after administering Zostavax before giving Shingrix.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Postherpetic neuralgia · p. 504</strong></p>
+<ul>
+<li>PHN risk factors include the initial severity of the zoster acute pain and rash, chronic conditions, or immunosuppressed states, such as diabetes or pulmonary disease, and advanced age.</li>
+<li>Zoster vaccination is considered the first-line prevention of PHN.</li>
+<li>A Cochrane review did not support the following practices in preventing PHN after zoster rash resolution: antivirals, systemic steroids, and vaccination.</li>
+<li>Current data do not support the use of gabapentinoids (e.g., gabapentin and pregabalin) for preventing PHN (off-label use).</li>
+<li>In severe, refractory cases, consider referral to a pain or neurosurgery clinic to discuss sympathetic block, spinal cord stimulators, or other procedures (LOE = C).</li>
+</ul>
+<h3 id="hams-ch49">Ham's chapter 49: Infectious Diseases</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>HIV in older adults · pp. 552–553</strong></p>
+<ul>
+<li>Rates of HIV infection continue to rise most rapidly in older adults; 50% of persons living with HIV are age ≥50 years.</li>
+<li>Therefore, more older adults progress to acquired immunodeficiency or death (53%) compared with younger patients (39%).</li>
+<li>HIV must be excluded in older adults with wasting syndrome or encephalopathy rather than assuming these are complications of aging.</li>
+<li>HIV should be considered in older adults who have dementia or wasting syndrome.</li>
+<li>Older adults at high risk of HIV exposure should be offered PrEP either as a tenofovir-based regimen taken daily (Truvada or Descovy) or every-other month injectable medication such as cabotegravir.</li>
+<li>Patients taking PrEP must be screened for HIV and other sexually transmitted diseases and renal function every 3 months.</li>
+<li>ART has been associated with aseptic necrosis of the hip; routine screening for osteopenia is recommended.</li>
+</ul>
 </div>

@@ -223,9 +223,10 @@ Three complementary models explain frailty: **deficit accumulation**, the **Frie
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
 
+
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
 <h3 id="hams-ch26">Ham's chapter 26: Frailty</h3>
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
@@ -239,4 +240,74 @@ title: Cognitive frailty outcome risks (fold) (From Ham's 8e, p. 263)
 Disability risk (13x) | 13 | Ham's 8e, p. 263
 Poor quality of life (27x) | 27 | Ham's 8e, p. 263
 Mortality risk (5x) | 5 | Ham's 8e, p. 263</code></pre>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch26_figure-26-1_b71ee071.webp" alt="Figure 26.1"><figcaption>Figure 26.1 (Ham's p. 261)</figcaption></figure>
+<figure><img src="hams8e_ch26_figure-26-2_890eea8a.webp" alt="Figure 26.2"><figcaption>Figure 26.2 (Ham's p. 262)</figcaption></figure>
+<figure><img src="hams8e_ch26_table-26-1_3aebe167.webp" alt="Table 26.1"><figcaption>Table 26.1 (Ham's p. 264)</figcaption></figure>
+<figure><img src="hams8e_ch26_table-26-1_d5e4d290.webp" alt="Table 26.1"><figcaption>Table 26.1 (Ham's p. 265)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Prevalence and definition · pp. 260–261</strong></p>
+<ul>
+<li>Approximately 10% of adults over 65 and between 25%–50% over the age of 85 are considered frail, making this a widely prevalent geriatric syndrome.</li>
+<li>Aging is the natural progressive loss of physiological integrity, which leads to impaired function and increased vulnerability, while frailty can be defined as homeostasis or a decreased capacity to maintain homeostasis in times of acute stress.</li>
+<li>A good literary comparison can be found with the idiom ‘the straw that broke the camel’s back.’</li>
+<li>Frailty is felt to be somewhat reversible and responsive to interventions to alter its trajectory or possibly slow down its progression (Fig. 26.1). • Fig.26.1Thefamousproverb‘thestrawthatbrokethecamel’sback’ servesasagoodparalleltofrailtyinitsimageryofdiminishedphysiologic reserve,weakenedintrinsiccapacityforhandlingacute,seeminglyinnocentstressors.(PhilDavies(graphicartist),2019.)</li>
+<li>It has been demonstrated that those with lower education and lower income, as well as those with poorer health, have a higher risk of developing frailty status.</li>
+<li>Here, they showed that the more disadvantaged in childhood, the higher the odds of prefrail and frail state. However, this was mitigated if the adult conditions (education, occupation, and low income) were improved.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Measuring frailty · pp. 261–262</strong></p>
+<ul>
+<li>While there are over 70 current frailty scales available, there are currently two dominant paradigms to conceptualize frailty: a phenotype model (physical Frailty) and a deficit accumulation model (Frailty Index).</li>
+<li>A comparison study of 730 older adults showed the phenotype model identified 7% of individuals as frail, while the frailty index defined 8.3%.</li>
+<li>However, there was only 12% agreement in who was deemed frail, showing that while both are clinically valid, they are not to be considered interchangeable.</li>
+<li>Of all components of this phenotype, gait speed has been the most prominent element associated with disability and survival.</li>
+<li>The cumulative deficit model defines frailty by 70 items that evaluate six core domains: activities of daily living, physical performance or sarcopenia, cognitive function, neurological signs, cardiopulmonary function, and severity of present comorbidities.</li>
+<li>Rockwood developed the Frailty Index (total number of positive criteria expressed as a ratio of total deficits over the 70 denominator) and the Clinical Frailty Scale (the abridged 7-point assessment tool) to conceptualize frailty as more of a multidimensional assessment of overall fitness.</li>
+<li>Grip strength has been thought of as a quick single assessment tool for physical frailty; studies thus far have found it to be unpredictable of mortality at 2 years and showed a suspected correlation with frailty in females alone.</li>
+<li>TSFI was found to be an independent predictor of mortality, complications, readmission, and falls among geriatric trauma patients in a multi-trauma center study.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Outcomes of frailty and prefrailty · pp. 262–263</strong></p>
+<ul>
+<li>Frail patients tend to be older, female, with more comorbidities, and they tend to have more disability a month after hospitalization at rates seven times their robust counterparts.</li>
+<li>Numerous studies have shown that frailty has an association with inpatient hospital mortality in addition to twice the risk of overall mortality, loss of activities of daily living, increasing physical limitation, as well as falls and fractures.</li>
+<li>The same re-view showed frailty had an eightfold increased risk of hospitalization.</li>
+<li>A systematic review and meta-analysis demonstrated that frailty and prefrailty are both associated with increased rates of nursing home placement.</li>
+<li>Prefrailty is associated with a higher likelihood of reversibility than frailty, which argues for earlier recognition of this inter-mediate stage.</li>
+<li>Prefrailty in those with coexisting cognitive impairment has been associated with twice the prevalence of functional disability, reduced quality of life, and increased mortality.</li>
+<li>Prefrailty also appears to be an independent predictor of cardiovascular disease, cardiovascular-related mortality, as well as overall mortality.</li>
+<li>A study looking at the transition along the frailty spectrum showed that participants who entered the study prefrail had a 78.4% chance of remaining prefrail or transitioning to robust over 36 months.</li>
+<li>Those starting prefrail had higher rates of transitioning back to robust in the first 36 months, and mortality was greater for those remaining prefrail over these 54 months.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cognition and mental health · p. 263</strong></p>
+<ul>
+<li>We now know that those with frailty have nearly a 3-times greater risk of delirium in the inpatient setting, demonstrating the need to be considered and evaluated early from a mental health perspective.</li>
+<li>Frailty is also associated with a formal dementia diagnosis, as it is a significant predictor of Alzheimer disease, vascular dementia, and all dementias among community-dwelling older people.</li>
+<li>Frailty and cognitive function show many similar diagnostic overlaps and trajectories, as one study demonstrated that slow gait speed or a low hand grip strength could be pre-dictive of 10-year cognitive decline, suggesting these as potentially useful isolated metrics for both frailty and cognitive decline.</li>
+<li>A systematic review and meta-analysis looking at the relationship between physical frailty and cognitive impairment showed a linear relationship of declining MMSE scores with frailty progression.</li>
+<li>Frail older adults have increased odds of depression, while those with depression also have increased odds of being frail, suggesting a potential bidirectional relationship.</li>
+<li>The same relationship can be seen with anxiety, with increasing levels of anxiety as one progresses along the frailty spectrum.</li>
+<li>Having depression or anxiety coexisting with frailty leads to more accelerated cognitive impairment, especially in speech and executive function.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Surgery and screening · p. 263</strong></p>
+<ul>
+<li>However, this score does not reflect the vulnerability and trajectory seen with frail older adults. The Surgical Stress Score identifies frail and severely frail individuals are at a higher mortality risk even for procedures generally considered low- or moderate-stress procedures.</li>
+<li>In a systematic review, frailty assessment was able to identify those at the highest risk for poor outcomes from this procedure above standard assessment tools.</li>
+<li>While we are seeing benefit in the surgical realm, we do not have current research to suggest routine screening in primary care is advantageous to the older population.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Resilience and transitions · p. 265</strong></p>
+<ul>
+<li>Intrinsic capacity is the all-encompassing physical and mental capacities an individual has and serves as an indicator of healthy aging.</li>
+<li>Resilience is the ability to resist functional decline and recover following an acute stressor (surgery, illness, or disease).</li>
+<li>Proposed tools for this evaluation would be pre- and posttest assessment (i.e., looking at ADL or depression scores before and after elective surgery), or a stimulus response (i.e., evaluating heart rate around exercise testing), or the concept of microrecoveries (i.e., self-report of daily overall health, suspecting that those with less variance would have more resiliency).</li>
+<li>Higher rates of progression to frailty were seen if participants were older, female, obese, or had cardiovascular disease, osteoarthritis, a history of smoking, vision impairment, activities of daily living dependence, reduced physical performance, polypharmacy, or hyperuricemia.</li>
+<li>Interestingly, in this study, moderate alcohol intake, living alone, higher education, and being overweight had decreased frailty progression rates.</li>
+<li>Another study looking at transition rates found that 57.6% of participants had at least one transition along the frailty spectrum in the 54-month follow-up.</li>
+<li>Also, the transition to greater frailty was 43.3%, versus 23% to less frailty. Rates of transition from frail to robust were negligible, and the longer participants were classified as frail, the greater their chance of remaining frail and the higher their mortality.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Interventions · p. 266</strong></p>
+<ul>
+<li>A large study, the Lifestyle Interventions and Independence for Elders Pilot Study, completed over 12 months, examined older adults at risk for disability and demonstrated that 150 min/wk of activity plus balance training led to faster walking speed, but studies showing maintenance of these benefits over time are lacking.</li>
+<li>A review of current literature demonstrated that the most successful interventions included physical activity plus or minus nutrition and memory training and prehabilitation (which this study defined as physical therapy plus exercise plus home modifications).</li>
+<li>While reduction in frailty may have been significant, several studies did not show improvement in activities of daily living or reduced fall rates.</li>
+<li>Performing a Comprehensive Geriatric Assessment as part of an intervention tool may reduce hospitalization in those with frailty.</li>
+</ul>
 </div>

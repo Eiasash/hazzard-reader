@@ -7,7 +7,7 @@ if __package__:
 else:
     from build_exam_references import build as build_exam_references
 ROOT = Path(__file__).resolve().parents[1]
-FIELDS = set('id sourceIndex kind q c accepted t topic topics law chapter source examNumber retired mockEligible content_changed suppliedArticle'.split())
+FIELDS = set('id sourceIndex kind q c accepted t topic topics law chapter source sourceLine examNumber retired mockEligible content_changed suppliedArticle'.split())
 SOURCE_CHECKED_KEYS = ('release', 'route', 'source', 'locator', 'outcome', 'changedAt')
 HAZZARD_TITLE = "Hazzard's Geriatric Medicine and Gerontology, 8th ed."
 BEERS_TITLE = 'American Geriatrics Society 2023 Updated AGS Beers Criteria'
@@ -135,7 +135,7 @@ def generate(root=ROOT):
     retired_section = re.search(r'const RETIRED_IDS=(.*?)(?=const STANDOUT_IDS=)', source, flags=re.S)
     if not retired_section:
         raise ValueError('Missing RETIRED_IDS declaration in js/mcq.js')
-    retired_ui = set(re.findall(r'"(mcq-[a-f0-9]{24})"', retired_section.group(1)))
+    retired_ui = set(re.findall(r'"((?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16}))"', retired_section.group(1)))
     expected_retired = {q['id'] for q in all_questions if q.get('retired')}
     if retired_ui != expected_retired:
         raise ValueError(

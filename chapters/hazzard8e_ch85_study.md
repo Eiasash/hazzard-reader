@@ -732,3 +732,31 @@ It may <strong>reduce the need for endoscopic hemostasis</strong>, although it d
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch45">Ham's chapter 45: Geriatric Gastroenterology: A Case-Based Approach</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Gastroparesis · p. 474</strong></p>
+<ul>
+<li>Gastroparesis most often presents with nausea, vomiting, and abdominal pain, often postprandial. Gastroparesis in older adults can also commonly present with early satiety and bloating.</li>
+<li>A thorough review of medications with a focus on identifying those that can delay gastric emptying is critical: calcium channel blockers, anticholinergics, or opioids, to name leading offenders. Gastroparesis may be associated with Parkinson’s disease, diabetes, hypothyroidism, or connective tissue diseases.</li>
+<li>Small, frequent meals with a low-fat low-fiber diet are the first-line recommendation.</li>
+<li>A liquid diet should be considered a last-resort nutritional intervention for those with refractory symptoms.</li>
+<li>Prucalopride, a third generation 5-HT4 agonist, has been shown in prospective studies to improve symptoms and quality of life in patients with gastroparesis as well as enhance gastric emptying. Erythromycin can be considered in short courses.</li>
+<li>Metoclopramide can be prescribed to be used between meals, but the risk of tardive dyskinesia is higher in older adults, and this should not be considered a first-line treatment option, especially in older adults. It is important to remember that a percutaneous gastrostomy tube will not bypass the stomach and, therefore, if direct enteral nutrition is required for severe gastroparesis, feeding through a jejunostomy will be required.</li>
+<li>In some centers, a gastric peroral endoscopic myotomy (G- POEM) of the pyloric sphincter may be offered for patients with severe refractory gastroparesis.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Celiac disease · pp. 475–476</strong></p>
+<ul>
+<li>A. Ulcerative colitis B. Microscopic colitis C. Celiac disease D. Ischemic colitis Celiac disease is an autoimmune reaction triggered by gluten exposure. The global prevalence of celiac disease is estimated to be 1.4%.</li>
+<li>People with other autoimmune disorders (e.g., thyroiditis or type 1 diabetes) are at increased risk for developing celiac disease.</li>
+<li>Rarely, people with celiac disease can experience a predominance of constipation. Celiac disease should also be considered in the differential diagnosis in patients with iron deficiency anemia.</li>
+<li>Testing for antitissue transglutaminase (tTG) IgA antibodies is the first-line screening tool for celiac disease.</li>
+<li>In order to ensure that testing is accurate, a serum IgA level should be checked as well. If IgA deficiency is present, IgG-based tests (such as deamidated gliadin peptide [DGP] IgG) should be used for diagnosis.</li>
+<li>The gold standard for confirming the diagnosis is small intestine biopsy via upper endoscopy. It reveals villous atrophy, crypt hyperplasia, and increased intraepithelial lymphocytes, typical of celiac disease.</li>
+<li>Genetic testing for HLA-DQ2 and HLA-DQ8 can help exclude celiac disease if negative, as these alleles are necessary for the disease to occur, though their presence alone does not confirm the disease.</li>
+<li>The mainstay of treatment for celiac disease is a gluten-free diet.</li>
+<li>Beyond treating the disease itself, older adults with celiac disease should be monitored closely for osteopenia and osteoporosis.</li>
+</ul>
+</div>

@@ -608,3 +608,44 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch09">Ham's chapter 9: Hospital Care</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch09_figure-9-1_102dab26.webp" alt="Figure 9.1"><figcaption>Figure 9.1 (Ham's p. 72)</figcaption></figure>
+<figure><img src="hams8e_ch09_figure-9-2_3d150fbf.webp" alt="Figure 9.2"><figcaption>Figure 9.2 (Ham's p. 73)</figcaption></figure>
+<figure><img src="hams8e_ch09_box-9-1_92d6cc74.webp" alt="Box 9.1"><figcaption>Box 9.1 (Ham's p. 74)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Risk tools · p. 71</strong></p>
+<ul>
+<li>The American College of Surgeons National Surgical Quality Improvement Program (NSQIP) offers a surgical risk calculator that utilizes patient and procedure information to estimate a multitude of risks and complications, including sepsis, discharge to a nursing facility, renal failure, and hospital length of stay.</li>
+<li>This calculator also incorporates event rates for geriatric-specific outcomes like post-operative delirium, functional decline, and use of new mobility aids.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Cardiac evaluation and drugs · pp. 72–74</strong></p>
+<ul>
+<li>Dul antiplatelet therapy (DAPT) should be continued at a minimum of 4–6 weeks after stent implantation when stent thrombosis is highest, unless the risk of bleeding outweighs the benefit of preventing stent thrombosis.</li>
+<li>Elective noncardiac surgery should be delayed 14 days after balloon angioplasty and 30 days after bare metal stent implantation. 35a35b Primary care doctors must weigh the risks of bleeding against the risks of coronary artery disease, with strong consideration to continue aspirin for secondary prevention in the perioperative period.</li>
+<li>The decision to continue aspirin also depends on surgery type (e.g. more likely to hold in spinal or ophthalmologic surgery) and surgeon preference. Starting aspirin preoperatively is not recommended unless ischemic event risks outweigh bleeding risks.</li>
+<li>Patients undergoing low-risk ambulatory surgical procedures do not have a higher risk of cardiac events.</li>
+<li>For intermediate- or high-risk surgery, an evaluation for the risk of Major Adverse Cardiac Events (MACE) should be performed using a validated tool like the Revised Cardiac Risk Index (RCRI), American College of Surgeons NSQIP Surgical Risk Calculator, and American College of Surgeons NSQIP Myocardial Infarction and Cardiac Arrest (MICA) calculator. In patients with ≥1 point on the RCRI calculator, further cardiac assessment may be warranted.</li>
+<li>Patients who are unable to achieve 4 METs are considered to have poor functional status and are at higher risk for perioperative cardiac events and warrant additional testing and cardiologist consultation.</li>
+<li>Patients already on statins should continue therapy perioperatively. For those who are not already on statin therapy who meet criteria for initiation based on clinical risk factors, it is reasonable to start a statin in the perioperative period, especially for high-risk procedures.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Pulmonary complications · pp. 74–75</strong></p>
+<ul>
+<li>PPCs occur at similar rates to cardiac complications around surgery, with higher mortality in those &gt;70 years old.</li>
+<li>Patients &gt;50 years old have an increased risk of surgery, while those &gt;80 have five times greater odds of a PPC.</li>
+<li>Regional anesthesia is preferred when possible.</li>
+<li>Spirometry is recommended before lung resection, and it can be helpful to evaluate underlying lung disease.</li>
+<li>Pulse oximetry shows oxygen levels &lt;95% double PPC risk, and &lt;90% increases PPC risk tenfold.</li>
+<li>Age &gt;60 years old Chronic Lung Disease COPD Restrictive Lung Disease Pulmonary Arterial Hypertension Smoking Congestive Heart Failure Poor Functional Status ASA Classification of Two or Greater Perioperative Delirium Surgery Longer than 3 Hours Abdominal Surgery, Thoracic Surgery, Neurosurgery, Head and Neck Surgery, Vascular Surgery, Aortic Aneurysm Repair, Emergency Surgery General Anesthesia Albumin &lt;3.5 g/dL ASAAmericanSocietyofAnesthesiologists;COPDchronicobstructivepulmonarydisease.</li>
+<li>Aerobic exercise and inspiratory muscle training are recommended to reduce PPCs and length of stay.</li>
+<li>Early mobilization, head-of-bed elevation, incentive spirometry, oral hygiene, avoidance and treatment of hypervolemia, reduce the risk of postoperative pneumonia and respiratory failure.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Postoperative anemia · p. 75</strong></p>
+<ul>
+<li>The FOCUS trial found no difference in mortality, functional status, cardiac events, infectious events, VTE, stroke, or congestive heart failure between liberal and restrictive transfusion thresholds.</li>
+<li>Postoperative Anemia The Association for the Advancement of Blood and Biotherapies (AABB) 2023 guidelines recommend transfusion when hemoglobin is &lt;7 g/dL, &lt;7.5 g/dL for cardiac surgery, and &lt;8 g/dL for orthopedic surgery or preexisting cardiovascular disease.</li>
+</ul>
+</div>

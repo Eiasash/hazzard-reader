@@ -648,3 +648,76 @@ Past-exam questions linked to this chapter (1): [June 2025 Q87](?chapter=bank&q=
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch13">Ham's chapter 13: Long-Term Care</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch13_table-13-1_98331849.webp" alt="Table 13.1"><figcaption>Table 13.1 (Ham's p. 110)</figcaption></figure>
+<figure><img src="hams8e_ch13_table-13-2_388bb506.webp" alt="Table 13.2"><figcaption>Table 13.2 (Ham's p. 113)</figcaption></figure>
+<figure><img src="hams8e_ch13_table-13-3_357fa0ac.webp" alt="Table 13.3"><figcaption>Table 13.3 (Ham's p. 120)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Who needs long-term care · pp. 109–111</strong></p>
+<ul>
+<li>In fact, by age 80, 75% of people with AD will be living in a nursing home (NH) compared with only 4% for the general population. Furthermore, two-thirds of older adults dying of dementia do so in an NH, a much higher figure than for other chronic diseases.</li>
+<li>The percent of older adults living in NHs increases with age—1% for persons age 65 to 74 years, to 3% for persons age 75 to 84 years, and 8% for persons age 85 years and over.</li>
+<li>NH residents often have multiple chronic illnesses, including high rates of hypertension (74%), depression (50%), dementia (46%), heart disease (46%), and diabetes (35%).</li>
+<li>For example, in 2020, 88% to 97% needed assistance with bathing, dressing, walking, toileting, or transferring in and out of bed.</li>
+<li>A major driver of this is serious mental illness.</li>
+<li>The majority of RC/AL residents need assistance with three or more activities of daily living (ADLs, 62%).</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>PACE and nursing-home clinicians · p. 114</strong></p>
+<ul>
+<li>The problems most frequently reported by phone include falls, pain, agitation, abnormal blood glucose, and fever, with calls typically prompting a clinical action, such as ordering a medication or treatment, clinical observation by the nursing staff, or diagnostic studies.</li>
+<li>A consistent communication framework, like situation, background, assessment, recommendation (SBAR), can ensure effective and efficient communication.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Delirium, depression and cognition · p. 115</strong></p>
+<ul>
+<li>Delirium often goes unrecognized—one study of long-stay LTC residents found that 21.3% developed delirium over 6 months, but nursing staff identified only half of the cases.</li>
+<li>Delirium that began during a hospitalization can persist for weeks or months and predispose to geriatric syndromes such as dehydration, pressure injury, urinary retention, malnutrition, aspiration, and falls.</li>
+<li>Antipsychotics are commonly pre-scribed for delirium; however, a systematic review of hospitalized patients found that there was no difference in length of stay, delirium duration, or mortality between patients treated with a placebo and those given antipsychotics, including haloperidol or second-generation antipsychotics.</li>
+<li>Antipsychotics should be reserved for the treatment of severe agitation that poses a safety risk.</li>
+<li>Instead, nonpharmacologic programs consisting of orientation activities, hydration and snacks, and evening relaxation strategies (including hand or foot massage, quiet music, and a warm drink to aid in sleep) are feasible in the NH and are effective at reducing rates of delirium and related complications, including falls and costs of care.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Behavioral symptoms and pain · pp. 116–117</strong></p>
+<ul>
+<li>Since its inception, the prevalence of antipsychotic use has decreased from 23.9% in 2012 to 14.5% in 2022, a 39.1% decrease.</li>
+<li>A systematic review of interventions for aggressive and agitated behaviors found that nonpharmacologic interventions are more efficacious than pharmacologic interventions.</li>
+<li>Clinically effective treatments include multidisciplinary assessments and care addressing unmet needs, massage and touch therapy, and music combined with massage and touch therapy.</li>
+<li>Individualized music through headphones allows a heterogeneous group of residents to listen to music that connects to their long-term memories and resonates with positive emotions without adding to background noise that may agitate others.</li>
+<li>There is no evidence that persons with dementia have less pain, although they are less likely to report it.</li>
+<li>Empirically treating pain in residents with moderate to severe dementia has been shown to reduce neuropsychiatric symptoms.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Infections · pp. 116–117</strong></p>
+<ul>
+<li>For example, fever as typically defined is absent in more than half of LTC residents with a serious infection, prompting the Infectious Diseases Society of America to define fever in LTC as a single oral temperature &gt;100 ◦F (37.8 ◦C); or repeated oral temperatures &gt;99 ◦F (37.2 ◦C) or rectal temperatures &gt;99.5 ◦F (&gt;37.5 ◦C); or an increase in temperature of &gt;2 ◦F (&gt;1.1 ◦C) over the resident’s baseline temperature.</li>
+<li>Infection should be suspected in residents with a decline in functional status, new or increasing confusion, new incontinence, falling or deteriorating mobility, reduced food intake, or failure to cooperate with staff.</li>
+<li>Hypodermoclysis is the infusion of fluid into the subcutaneous tissue of the leg, abdomen, or chest. It should be considered as an alternative to intravenous (IV) hydration for treating mild to moderate dehydration because it causes no more complications than IV fluid administration, is cheaper, more comfortable, can be easily done in people with poor veins, and requires less nursing time.</li>
+<li>Pyuria, likewise, is not a helpful diagnostic finding as it is present in 90% of cases of asymptomatic bacteriuria and 34% of persons without bacteriuria.</li>
+<li>Treating asymptomatic bacteriuria results in antibiotic resistance, drug side effects, increased cost, and no improvement in morbidity or mortality.</li>
+<li>Norovirus Noroviruses are the most common cause of outbreaks of acute gastroenteritis in LTC.</li>
+<li>Norovirus occurs year-round, but most outbreaks occur between December and February.</li>
+<li>The incubation period is 24 to 48 hours, and symptoms often last for 24 to 72 hours, but in frail older adults, symptoms can be prolonged, often leading to dehydration.</li>
+<li>Prevention measures are critical and include isolation of infected people; using gowns, masks, gloves, and hand hygiene with soap and water when caring for affected people; minimizing staff working at multiple facilities; requiring affected staff to stay out of work for at least 48 hours after symptoms resolve; and disinfection and sterilization of fomites.</li>
+<li>A high prevalence of LTC residents has asymptomatic colonization with C. difficile (up to 51%), and the incidence of C. difficile infection unrelated to recent hospitalization is as high as 50%.</li>
+<li>To prevent and control C. difficile, the CDC recommends that clinicians prescribe antibiotics judiciously, test for C. difficile when LTC residents have diarrhea (defined as three or more unformed stools in &lt;24 hours) without an obvious alternative explanation (laxative use or a norovirus outbreak), isolate residents with C. difficile immediately, wear gloves and gowns when caring for residents with C. difficile, and clean room surfaces with bleach or another Environmental Protection Agency-approved, spore-killing disinfectant after a resident with C. difficile has been treated.</li>
+<li>Residents who do not meet the criteria for diarrhea should not be tested, as this can lead to false-positive diagnoses in the setting of high prevalence of asymptomatic carriage.</li>
+<li>Recurrence of C. difficile infection after treatment is at least 25%.</li>
+<li>Pneumonia Pneumonia is the most common infection leading to hospitalization and death among LTC residents.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Falls · pp. 117–118</strong></p>
+<ul>
+<li>Conditions contributing to increased risk include impairment of gait, balance, or vision; medications such as benzodiazepines, selective serotonin reuptake inhibitors, and antipsychotics; orthostatic hypotension; arthritis; Parkinson disease; and cognitive impairment.</li>
+<li>Most studies are of low quality; therefore, it is unclear if fall-prevention interventions are effective. For residents with low vitamin D, the prescription of vitamin D can reduce the rate of falls.</li>
+<li>After a resident has fallen, the resident should be evaluated with vital signs (including orthostatic blood pressure) and examined for possible musculoskeletal or neurologic injury, and the resident’s medical provider should be notified. The resident should be observed for at least 72 hours for delayed signs or symptoms of injury and for complications such as a subdural hematoma.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Abuse and care models · pp. 118–121</strong></p>
+<ul>
+<li>There are six types of elder abuse in long-term care in descending order of prevalence: psychological, resident-to-resident, physical, financial, neglect, and sexual abuse.</li>
+<li>Core elements include private rooms for 10 to 12 residents (called elders) with private full baths, a personal (locked) medicine cabinet, a communal hearth area (with open living room, dining room, and kitchen), a dining table that seats all elders and caregivers, fenced outdoor space, and lots of windows.</li>
+<li>There is 24-hour access to food.</li>
+<li>The care is provided by self-managed universal workers called Shahbazim, who are consistently assigned rather than by CNAs and LPNs.</li>
+<li>A nurse is available 24 hours a day. There is relatively little research on the outcomes of the Green House model, but existing evidence has shown positive results related to privacy, dignity, autonomy, food enjoyment, and improved resident and family satisfaction.</li>
+<li>This program is known for bringing plants and animals into the NH environment, along with an appreciation for a homelike community that considers both residents and caregivers.</li>
+</ul>
+</div>

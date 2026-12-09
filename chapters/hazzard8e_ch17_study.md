@@ -438,3 +438,38 @@ Tested: [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?
 Past-exam questions linked to this chapter (16): [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?chapter=bank&q=mcq-64017e896e68192670a11fe2) · [2020 Q85](?chapter=bank&q=mcq-9af80dd50d3021366172470f) · [2020 Q89](?chapter=bank&q=mcq-265a3f4cda33cedc748cb1e7) · [December 2021 Q42](?chapter=bank&q=mcq-914ae4da60a23fa3609f9656) · [June 2022 Q8](?chapter=bank&q=mcq-e67fa2aa6374604736fbf3dd) · [June 2022 Q58](?chapter=bank&q=mcq-f5025ceee46f239e675bf3b4) · [June 2022 Q96](?chapter=bank&q=mcq-ddef9cf1f78256b78075c984) · [June 2023 Q14](?chapter=bank&q=mcq-693f1143542d4d4e9cf87a06) · [June 2023 Q86](?chapter=bank&q=mcq-971cda5e21170c33b0d0b53a) · [June 2023 Q90](?chapter=bank&q=mcq-4b44b39c5b0c8af6453401f9) · [May 2024 Q76](?chapter=bank&q=mcq-ab246d8a80dcfd2a5a047994) · [September 2024 Q47](?chapter=bank&q=mcq-3743629a1b555477421d2cd9) · [September 2024 Q58](?chapter=bank&q=mcq-a02930b506592f438ff8cb02) · [June 2025 Q13](?chapter=bank&q=mcq-ff5dff1131122d86e4378271) · [June 2026 Q96](?chapter=bank&q=mcq-f236daa600ddb2c31e2d699f)
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
+
+<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
+<div class="hams-notes" data-non-hazzard="1">
+<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes, tables and figures from Ham's Primary Care Geriatrics, 8th edition (2027): what it adds to this chapter (newer guidance, doses, tools, cut-offs and visual references). Where the two books disagree, the exam follows Hazzard.</p>
+<h3 id="hams-ch08">Ham's chapter 8: Care at Home</h3>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Tables and figures</strong></p>
+<figure><img src="hams8e_ch08_figure-8-1_9356839e.webp" alt="Figure 8.1"><figcaption>Figure 8.1 (Ham's p. 63)</figcaption></figure>
+<figure><img src="hams8e_ch08_table-8-1_ca70093b.webp" alt="Table 8.1"><figcaption>Table 8.1 (Ham's p. 63)</figcaption></figure>
+<figure><img src="hams8e_ch08_table-8-2_d2d4280d.webp" alt="Table 8.2"><figcaption>Table 8.2 (Ham's p. 64)</figcaption></figure>
+<figure><img src="hams8e_ch08_table-8-3_c4a95155.webp" alt="Table 8.3"><figcaption>Table 8.3 (Ham's p. 66)</figcaption></figure>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Skilled home health: who qualifies · p. 63</strong></p>
+<ul>
+<li>These patients generally have medical or functional conditions that are likely to improve with treatment over a short period (1–2 months), and have difficulty leaving their homes to access office-based treatment for these conditions.</li>
+<li>Examples of such skilled needs include nursing care of wounds (surgical, venous stasis, or pressure), physical and occupational therapy after hip fracture, speech therapy after a stroke, or monitoring of blood pressure and renal function during adjustment of medications for uncontrolled medical conditions (diabetes, hypertension, and heart failure).</li>
+<li>Nursing visits solely for the purpose of drawing blood are not considered a skilled need; blood draws must be obtained during a visit requiring another skill.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>House calls and home-based primary care · p. 65</strong></p>
+<ul>
+<li>In fact, one study comparing office-based medical and psychiatric evaluations with in-home assessments showed that a substantial minority of patients had important problems that were discovered only on the home visit, and almost all patients had problems identified at home that increased the risk of morbidity or significant functional decline.</li>
+<li>The project ran from 2012 to 2023, including 3 years of the COVID-19 pandemic.</li>
+<li>However, IAH practices made several organizational changes to care delivery that resulted in lower costs in the last 3 months of life, and patients with the highest frequency of primary care visits had the lowest expenditures for both the last 3 and 6 months of life, through reduced emergency department visits and avoiding hospital admissions.</li>
+<li>A systematic review of the HBPC literature (2010–2020) revealed findings consistent with the IAH demonstration, as well as additional considerations for future HBPC models and research.</li>
+<li>Over this decade, studies have shown that HBPC can reduce hospital admissions, ED visits, hospital length of stay, and admissions to long-term care, with these outcomes reducing the overall cost of care for these populations of patients.</li>
+<li>Additionally, studies showed a decrease in caregiver burden and improved quality of life and satisfaction with care.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dementia care at home: GUIDE · p. 65</strong></p>
+<ul>
+<li>The model focuses on comprehensive, coordinated dementia care that includes caregiver education, support, and respite services. This is the beginning of an 8-year study of interventions to improve the quality of life for both patients and their caregivers.</li>
+</ul>
+<p data-grouped-units="" data-reader-metadata="hams-label"><strong>Hospital at Home · p. 66</strong></p>
+<ul>
+<li>In the early programs, conditions that were demonstrated to be appropriate for Hospital at Home treatment include communityacquired pneumonia, exacerbations of chronic obstructive pulmonary disease or congestive heart failure, cellulitis, deep venous thrombosis, pulmonary embolism, volume depletion, dehydration, urinary tract infection, and urosepsis.</li>
+<li>Home Visit, Established Patient Domiciliary Care, Established Patient Typical Time for Code (min) expensive than usual acute inpatient care. In addition, there was a remarkable 38% reduction in the risk of death at 6 months for Hospital at Home patients compared with controls at 6 months.</li>
+</ul>
+</div>
