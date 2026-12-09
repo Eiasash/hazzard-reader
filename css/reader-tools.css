@@ -58,7 +58,7 @@ body:has(#readerUpdateButton:not([hidden])) #readerViewport{inset-block-end:calc
 .table-wrap > .table-actions { position:sticky; inset-inline-start:0; }
 .table-content-scroll { max-inline-size:100%; overflow:auto; }
 body :is(.table-actions,#tableViewer header) :is(.open-table,.table-bookmark) {
-  display:inline-flex; align-items:center; justify-content:center; flex:none; min-inline-size:44px; min-block-size:44px!important;
+  display:inline-flex; align-items:center; justify-content:center; flex:none; min-inline-size:44px!important; min-block-size:44px!important;
   margin:0; padding:4px 6px; border:0; border-radius:6px; background:transparent; color:var(--accent);
   font:600 var(--type-label)/1.3 var(--ui);
 }
@@ -503,7 +503,7 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 
 
 #copy cite.study-locator {display:block;color:var(--muted);font:400 var(--type-small)/1.45 var(--ui);margin-block:.25em}
-#copy cite.study-locator a[href] {font-size:calc(var(--type-body) * .65)}
+#copy cite.study-locator a[href] {font-size:inherit}
 /* Ham's Primary Care Geriatrics 8e notes: end of a Study page, and the link to them at the head of Book text */
 #copy .hams-notes-intro {color:var(--muted);font:400 var(--chrome)/1.45 var(--ui)}
 #copy .hams-cite {color:var(--muted);font-size:var(--citation-size,.65em);white-space:nowrap}

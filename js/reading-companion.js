@@ -236,10 +236,28 @@ window.HazzardRouter=(()=>{
          link.hasAttribute('download')||link.target&&link.target!=='_self')return;
       const url=new URL(link.href);
       if(!owns(url)||!url.search&&!url.hash)return;
-      event.preventDefault();go(url);
+      const startsAttempt=url.searchParams.has('startPractice')||url.searchParams.get('retry')==='1'||url.searchParams.has('redo')&&url.searchParams.get('run')==='1';
+      event.preventDefault();go(url,{state:startsAttempt?{hazzardFreshAttempt:true}:{}});
     });
     const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
     return render(new URL(location.href),history.state,false,false,initialSnap);
   }
   return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
+})();
+// Device-local reading UI; kept out of notebook exports and snapshots.
+window.HazzardScreenResume = (() => {
+  const key='hazzard-screen-resume-v1';
+  function read(){try{return JSON.parse(localStorage.getItem(key))||{};}catch{return {};}}
+  return {
+    get(name){return read()[name];},
+    set(name,value){
+      try{
+        const state=read(), before=JSON.stringify(state[name]);
+        if(before===JSON.stringify(value))return;
+        delete state[name];
+        if(value!==null)state[name]=value;
+        localStorage.setItem(key,JSON.stringify(Object.fromEntries(Object.entries(state).slice(-80))));
+      }catch{}
+    }
+  };
 })();
