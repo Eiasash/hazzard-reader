@@ -3828,7 +3828,9 @@ async function searchChapters(groups){
         if(best?.hit.exact)break;
       }
       if(!best)continue;
-      const [chapter,label]=notebookQuestionGroup(item,new Set(),new Map());
+      const [chapter,groupLabel]=notebookQuestionGroup(item,new Set(),new Map());
+      const harrison=/^ima-harrison-(\d+e)-ch(\d+)$/i.exec(chapter);
+      const label=harrison&&!item.chapterTitle?'Harrison '+harrison[1]+' · Ch. '+harrison[2]:groupLabel;
       const exam=item.kind==='past';
       add({...best,chapter,label,source:'Question',exam,title:exam?HazzardMCQ.sourceLabel(item):'',
         href:HazzardEvidence.questionURL(item.id)+'&findText='+encodeURIComponent(best.hit.term)});
