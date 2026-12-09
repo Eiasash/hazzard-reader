@@ -250,10 +250,11 @@ window.HazzardLawCards = (() => {
           note.dir=primaryDir(loc);
           cardText(note,loc,layout);isolateLocators(note);li.append(note);
         }else{
-          const cleaned=formatBulletPart(part,isClinical);
-          cardText(li,cleaned,layout);isolateLocators(li);
+        const cleaned=formatBulletPart(part,isClinical);
+        cardText(li,cleaned,layout);isolateLocators(li);
         }
       }
+      HazzardChapterContent.isolateMixedText(li);
       const nextPlain=[...li.childNodes].filter(n=>!(n.nodeType===1&&n.matches('cite.study-locator,[data-reader-metadata]'))).map(n=>n.textContent).join('').replace(/\s+/g,' ').trim();
       if(isClinical&&priorPlain&&nextPlain&&priorPlain!==nextPlain)li.dataset.priorBullet=priorPlain;
       list.append(li);

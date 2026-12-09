@@ -133,9 +133,16 @@ def steps(page, url):
 
     go('?tab=notebook', 1200)
     page.locator('#notebookSearch').wait_for(state='visible')
+    passage = page.locator('#notebookChapterList .nb-chapter-summary').first
+    saved_open = page.locator('#notebookChapterList .nb-open:visible').first
+    if not saved_open.is_visible():
+        passage.click()
+    saved_open.wait_for()
+    rect = saved_open.bounding_box()
+    mark = [rect[k] for k in ('x', 'y', 'width', 'height')]
     yield ('Find a saved passage',
-           'Open Notebook from the header. Search for a word or tap a saved passage to return to the chapter.',
-           450, [box(page, '#notebookSearch')], [])
+           'Open Notebook from the header. Tap a saved excerpt to read it in place, or choose Open to return to the chapter.',
+           min(HEIGHT, round(mark[1] + mark[3] + 16)), [box(page, '#notebookSearch'), mark], [])
 
     go('?chapter=bank&q=mcq-834756aabc08598d8f45a7f5', 1500)
     page.locator('.mcq-options [data-option="0"]').click()
@@ -183,11 +190,11 @@ def steps(page, url):
            500, [box(page, '#drugSearch')], [])
 
     go('?tab=settings', 1200)
-    page_marks = box(page, '.printed-mark-setting')
+    theme = box(page, '#themeChoices')
     yield ('Adjust the display',
-           'In Settings, choose your text size, font, colour theme and whether Book shows printed page numbers. Tap Update when a new version is ready.',
-           round(page_marks[1] + page_marks[3] + 12),
-           [box(page, '#sizeChoices'), box(page, '#fontChoices'), box(page, '#themeChoices'), page_marks], [])
+           'In Settings, choose your text size, font and colour theme. Tap Update when a new version is ready.',
+           round(theme[1] + theme[3] + 12),
+           [box(page, '#sizeChoices'), box(page, '#fontChoices'), theme], [])
 
     go('?tab=settings&panel=backup', 1200)
     with page.expect_download():
@@ -244,9 +251,6 @@ PAGE = '''<!doctype html>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:400 var(--type-body)/1.55 var(--ui)}
-header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:10px;min-height:54px;padding:3px max(8px,calc((100vw - 680px)/2));background:var(--surface);border-bottom:1px solid var(--rule)}
-header a{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;background:var(--surface);border:1px solid var(--accent);border-radius:50%;color:var(--ink);font:600 var(--type-heading)/1 var(--ui);text-decoration:none}
-header h1{margin:0;font:600 var(--type-heading)/1.2 var(--ui)}
 main{max-width:500px;margin:0 auto;padding:18px 16px calc(3.75rem + env(safe-area-inset-bottom))}
 main>p{margin:0 0 18px;color:var(--muted);font-size:var(--type-control)}
 section{margin:0 0 28px}
@@ -257,24 +261,22 @@ img{display:block;width:100%;height:auto}
 figure svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:%(mark)s;stroke-width:3px;stroke-linecap:round}
 figure svg *{vector-effect:non-scaling-stroke}
 section p{margin:0}
-.reader-links{position:fixed;inset-inline:0;bottom:0;z-index:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0 max(0px,calc((100vw - 680px)/2)) env(safe-area-inset-bottom);background:var(--surface);border-top:1px solid var(--rule)}
-.reader-links a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:0;height:2.75rem;color:var(--muted);font:600 var(--type-small)/1.1 var(--ui);text-decoration:none}
-.reader-links svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <link rel="stylesheet" href="css/reader-theme.css">
+<link rel="stylesheet" href="css/reader-chrome.css">
 <script src="js/standalone-display.js"></script>
-</head><body>
+</head><body class="reader-standalone">
 <svg width="0" height="0" style="position:absolute"><defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="%(mark)s" stroke="none"/></marker></defs></svg>
-<header><a href="./?home=1" aria-label="Back to Home">\u2039</a><h1>Reader guide</h1></header>
+<header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div></header>
 <main>
 <p>The orange outlines show where to tap.</p>
 %(steps)s</main>
-<nav class="reader-links" aria-label="Main navigation">
-<a href="./?home=1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
+<div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
+<a href="./?home=1" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
 <a href="./?tab=chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
 <a href="./?practice=1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 2 2 5-5M8 16h8"/></svg><span>Practice</span></a>
 <a href="./?tab=settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m9 3 1-2h4l1 2 2 1 2-.3 2 3-1.1 1.8.1 2.2 1.5 1.6-1 3.5-2.2.5-1.6 1.6-.5 2.1-3.5 1-1.7-1.4-2.2-.1L6.9 21l-3-2 .3-2-1.1-2L1 14v-4l2-1 1-2-.3-2 3-2L9 4z"/></svg><span>Settings</span></a>
-</nav>
+</nav></div>
 </body></html>
 '''
 

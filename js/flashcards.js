@@ -323,6 +323,7 @@ window.HazzardFlashcards = (() => {
     article.hidden = !card;
     completion.hidden = !!card;
     for(const button of element('flashcardOrder').children)button.setAttribute('aria-pressed',String(button.dataset.order===session.order));
+    pane.querySelector('.flash-mode>summary').textContent='Mode · '+({all:'Browse',due:'Due cards',missed:'Missed first',new:'Learning new'}[session.order]);
     element('flashcardError').hidden = true;
     const modeLabel = session.order === 'new' ? 'Learning new · ' : '';
     if (card) {
@@ -333,8 +334,8 @@ window.HazzardFlashcards = (() => {
       const rawKnowDue=HazzardReview.plus(todayStr,HazzardReview.STEPS[knownStep]);
       const cappedKnowDue=window.HazzardPlan?HazzardPlan.capDue(rawKnowDue,todayStr):rawKnowDue;
       const knowDays=window.HazzardPlan?Math.max(0,HazzardPlan.daysBetween(todayStr,cappedKnowDue)):HazzardReview.STEPS[knownStep];
-      pane.querySelector('[data-flash-grade="know"]').textContent='Remembered · '+(knowDays===0?'done for today':knowDays===1?'tomorrow':knowDays+' days');
-      pane.querySelector('[data-flash-grade="again"]').textContent=knowDays===0?'Study again · done for today':'Study again · tomorrow';
+      pane.querySelector('[data-flash-grade="know"]').textContent='Got it · '+(knowDays===0?'done today':knowDays===1?'tomorrow':knowDays+' days');
+      pane.querySelector('[data-flash-grade="again"]').textContent='Again · '+(knowDays===0?'done today':'tomorrow');
       const rank = session.missed?.[card.id];
       const priority = session.order === 'missed' && rank != null ? [' · Missed question', ' · Missed topic', ' · Missed chapter'][rank] || '' : '';
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
@@ -352,9 +353,19 @@ window.HazzardFlashcards = (() => {
         appendAnswerText(note, text, card.answerSource);
         back.append(note);
       }
-      for(const face of [question,back])if(/[א-ת]/.test(face.textContent))HazzardChapterContent.formatHebrewReferences(face);
-      window.HazzardChapterContent?.wrapInlineCitations?.(back);
+      for(const face of [question,back]){
+        const {dir,lang}=HazzardMCQ.questionScript({q:face.textContent});
+        face.dir=dir;face.lang=lang;
+        if(dir==='rtl'){HazzardChapterContent.formatHebrewReferences(face);HazzardChapterContent.isolateMixedText(face);}
+      }
+      HazzardChapterContent.wrapInlineCitations(back,{studySources:true});
       const source = element('flashcardSource'), sourceChapter = card.readChapter || card.chapter;
+      const sourceFold=source.closest('details'),inline=sourceFold.querySelector('.flashcard-inline-sources');
+      sourceFold.open=false;inline.replaceChildren();
+      for(const cite of back.querySelectorAll('.inline-cite-group,.study-source-cite')){
+        if(cite.parentElement.closest('.inline-cite-group,.study-source-cite'))continue;
+        inline.append(cite.cloneNode(true));cite.classList.add('reading-source-former');
+      }
       const sourceURL = new URL(location.href);
       sourceURL.search = new URLSearchParams({chapter: sourceChapter, cardSource: card.id});sourceURL.hash='';
       if(card.questionId)sourceURL.search = new URLSearchParams({chapter:'bank',q:card.questionId,answerHighlight:card.anchor});
@@ -654,7 +665,7 @@ window.HazzardFlashcards = (() => {
       '<p id="flashcardCount" class="meta" role="status"></p>' +
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
-      '<div id="flashcardBack" dir="auto"></div><div class="flashcard-sources"><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a></div></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
+       '<div id="flashcardBack" dir="auto"></div><details class="flashcard-sources"><summary>Sources</summary><div><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a><span class="flashcard-inline-sources"></span></div></details></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
       '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div></article>' +
       '<div id="flashcardCompletion" hidden><h2 id="flashcardDone" tabindex="-1">Deck complete</h2><p id="flashcardTotals"></p>' +
       '<div class="flashcard-actions"><button type="button" class="primary" id="flashcardLearnNew" hidden></button><button type="button" id="flashcardBrowseAll" hidden>Browse all</button><button type="button" id="flashcardReviewAgain">Repeat cards marked Again</button><button type="button" id="flashcardRestart">Repeat this deck</button></div></div>' +

@@ -16,7 +16,9 @@ window.HazzardDrugs = (() => {
   function detailCounts(entry){
     const books=entry.passages.filter(p=>p.kind==='chapter').length,study=entry.passages.filter(p=>p.kind==='study').length;
     const questions=entry.questions.length;
-    return books+' book passages · '+study+' summary passages · '+questions+(questions===1?' question':' questions');
+    return [[books,'book passage'],[study,'summary passage'],[questions,'question']]
+      .filter(([count])=>count>0)
+      .map(([count,label])=>count.toLocaleString('en-GB')+' '+label+(count===1?'':'s')).join(' · ');
   }
   function load() {
     if(pending)return pending;
@@ -158,7 +160,7 @@ window.HazzardDrugs = (() => {
         row.append(link);
         if(p.sourceLocator){
           if(p.excerpt)row.append(el('p',p.excerpt,'drug-excerpt'));
-          else row.append(el('small',p.pageArt?.length?'Printed page with tables or figures':'Mention on the printed page'));
+          else if(!p.pageArt?.length)row.append(el('small','Mention on the printed page'));
           const seenArt=new Map();
           for(const asset of p.pageArt||[]){
             const info=artInfo(asset),prev=seenArt.get(info.key);
