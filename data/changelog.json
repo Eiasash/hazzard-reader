@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v572",
+      "date": "2026-12-09",
+      "changes": [
+        "Settings opens its main page, and Back and Forward restore the page shown in the address bar."
+      ]
+    },
+    {
       "version": "v571",
       "date": "2026-12-09",
       "changes": [
