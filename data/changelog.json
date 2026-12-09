@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v580",
+      "date": "2026-12-09",
+      "changes": [
+        "Required articles now read as plain teaching, and Delirium shows Table 58-4 once."
+      ]
+    },
+    {
       "version": "v579",
       "date": "2026-12-09",
       "changes": [
