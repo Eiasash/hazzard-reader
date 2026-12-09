@@ -56,6 +56,15 @@ Choosing Wisely unites **over 90** medical societies to identify low-value pract
 
 For healthy older adults, 2026 American Diabetes Association (ADA) standards recommend **HbA1c below 7.0% to 7.5%** (<53–58 mmol/mol). For complex or intermediate health, the ADA target is HbA1c below 8.0% (<64 mmol/mol). In very complex or poor health, avoid HbA1c targets and prevent hypoglycemia and symptomatic hyperglycemia. Across all recommendations, avoiding low-value care requires active reassessment to address distress, weight loss, or poor sleep.
 
+**Algorithm — avoiding low-value care in multimorbid older adults (p. 264)**
+
+```flow
+Clarify patient health outcomes that matter and review the current drug regimen before prescribing (p. 263)
+Does the proposed test or drug provide clear net patient benefit over harm (p. 264)?
+yes: Deliver evidence-based care while monitoring perceived benefits and adverse effects (p. 264)
+no: Avoid low-value practices (dementia feeding tubes, first-line benzodiazepines, antibiotics for asymptomatic bacteriuria, physical restraints) and use targeted alternatives (p. 264)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274); Harrison 22e, p. 3878; AGS 2014 position statement; ADA Standards of Care 2026.</p>
 
 ## Core elements of value-based care models
@@ -119,6 +128,16 @@ On the outcome side, regular medication reconciliation counters inappropriate pr
 | Chronic disease monitoring | Tools such as remote glucose monitors. |
 
 A small fraction of older adults accounts for most health care spending. Programs therefore use **risk stratification** to predict hospitalizations, readmissions, and injurious falls. Predictive scores direct tailored outreach to high-risk patients before crises occur. Even with scores, clinicians must identify modifiable drivers like medication harm, missing home support, or transport barriers.
+
+**Workflow — moving across the financial risk-sharing spectrum with quality safeguards (p. 265)**
+
+```flow
+Fee-for-service (no provider financial risk) -> Upside one-sided risk (bonuses or shared savings) (p. 265)
+Downside and two-sided risk (bonuses plus penalties) -> Episode-based bundled payment (up to 90 days postdischarge) -> Full risk-adjusted capitation (p. 265)
+Are baseline quality thresholds paired with financial risk sharing (p. 265)?
+yes: Combine care coordination, medication reconciliation, and population risk stratification to avert hospitalizations (p. 266)
+no: Financial incentive to stint on beneficial care and withhold needed services (p. 265)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=19#p264">Hazzard pp. 264–266</a>; Harrison 22e, pp. 44, 3916.</p>
 
@@ -255,6 +274,17 @@ Quality improvement has no universal cookbook because interventions are context-
 | Process | Planning, engaging, executing, and reflecting and evaluating. |
 
 For example, a pharmacist medication-review program fails if inner-setting staffing remains unfunded, even with smooth electronic referrals. Quality improvement theory favors raising aggregate system performance over punishing outliers. Teams apply rapid-cycle **Plan-Do-Check-Act (PDCA)** testing and multidisciplinary Chronic Care Model workflows. In outpatient diabetes care, team changes and case managers produced the strongest glycemic gains.
+
+**Workflow — Donabedian quality measurement and CFIR implementation in older adults (p. 272)**
+
+```flow
+Structure (accreditation, EHR, CPOE; periodic review) -> Process (post-AMI beta-blockers, vaccines, screening; real-time review) (p. 272)
+Outcome evaluation: pair patient-centered outcomes (events, PROs) with validated indirect proxies (BP, HbA1c, 30-day readmissions) (p. 273)
+Does the older adult have multimorbidity or limited life expectancy (p. 273)?
+yes: Weigh 5-10 year delayed benefit against immediate hypoglycemia, drug interactions, and impractical regimens (p. 273)
+no: Apply standard evidence-based targets while risk-adjusting outcome benchmarks (p. 273)
+Implement locally across five CFIR domains: intervention, outer setting, inner setting, individuals, and process (p. 274)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=19#p272">Hazzard pp. 272–274</a>; Harrison 22e, pp. 43–44, 3876, 3882.</p>
 

@@ -34,6 +34,18 @@ Not every older brain with neuropathology fails clinically. At autopsy, cognitiv
 - Lewy bodies and vascular lesions
 - Cortical atrophy and hippocampal sclerosis
 
+**Algorithm — separating normal cognitive aging, MCI, and dementia (p. 836)**
+
+```flow
+Evaluate cognitive decline (typically working, short-term, or delayed recall after age 60) with clinical assessment rather than MRI atrophy alone (p. 836)
+Do measurable cognitive deficits exceed normal age expectations (p. 836)?
+yes: Assess everyday functional independence and monitor longitudinally (p. 836)
+no: Reassure as normal cognitive aging and reinforce exercise, cognitive stimulation, diet, and vascular risk control (p. 836)
+Does cognitive impairment disrupt daily independence and social functioning (p. 836)?
+yes: Dementia (impairs daily function and increases mortality, evaluate etiology and support) (p. 836)
+no: Mild cognitive impairment (10%-15% annual conversion to dementia, modify risk factors and follow closely) (p. 836)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard p. 835–837</a></p>
 
 ## Structural changes in the aging brain
@@ -266,6 +278,17 @@ Progeroid syndromes are classified as unimodal (single organ) or segmental (mult
 | Down syndrome | Trisomy 21 | ~60 years; extra `APP` dose causes AD pathology after age 40 |
 | Ataxia-telangiectasia | Autosomal recessive | ~45 to 50 years printed (see note below) |
 
+```chart
+type: bar
+title: Mean lifespan in segmental progeroid syndromes (Hazzard Table 56-3, years)
+Down syndrome (trisomy 21, approximately) | 60 | p. 846
+Werner syndrome (WRN, approximately 45-50, up to) | 50 | p. 846
+Berardinelli-Seip syndrome (approximately) | 40 | p. 846
+Cockayne syndrome (ERCC8 or ERCC6, approximately) | 20 | p. 846
+Hutchinson-Gilford progeria (LMNA, approximately 10-15, up to) | 15 | p. 846
+Trichothiodystrophy (approximately) | 10 | p. 846
+```
+
 > Current practice (not the book): Ataxia-telangiectasia cohorts show median survival of 19 to 25 years with wide classic-versus-variant variation. Do not use the textbook table figure for individual prognosis.
 
 In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. These mutations account for 1% to 2% of all AD cases. Predisposition polymorphisms modify sporadic late-onset AD risk.
@@ -377,6 +400,17 @@ Each CSF analyte answers a distinct question, and no mechanism explains why CSF 
 > Current practice (not the book): Plasma p-Tau217, p-Tau181, p-Tau231, and Aβ42/Aβ40 approach CSF accuracy. Low creatinine clearance or high BMI shifts levels. Plasma p-Tau217 aids symptomatic assessment, not screening; tau PET tracks Braak tangles.
 
 Always interpret biomarkers alongside cognitive performance, everyday independence, and the clinical picture. No biomarker replaces comprehensive clinical evaluation.
+
+**Algorithm — interpreting Alzheimer disease biomarkers alongside clinical evaluation (p. 850)**
+
+```flow
+Prioritize longitudinal trajectories of CSF biomarkers, MRI, and cognitive scores over single static snapshots (p. 849)
+Prefer CSF biomarkers and amyloid PET over peripheral blood markers for higher predictive power (p. 849)
+Is CSF Aβ42 reduced alone without an Aβ42/Aβ40 ratio (p. 850)?
+yes: Interpret cautiously because low CSF Aβ42 also occurs in frontotemporal and Lewy body dementias (p. 850)
+no: Combine CSF Aβ42/Aβ40 ratio (85%-90% sensitivity and specificity) with phospho-tau for AD specificity even in prodromal stages (p. 850)
+Pair CSF Aβ and tau with amyloid PET to track progression while remembering total tau reflects overall neurodegeneration severity (p. 850)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849–850</a> (also p. 835–837); Harrison 22e p. 3477</p>
 

@@ -122,6 +122,16 @@ Provide clear anticipatory guidance on pain and anesthesia. Pair this guidance w
 | Cognition | Mini-Cog dementia-level impairment | Delirium, longer stay, mortality up to 4.5 years |
 | Mood and PTSD | Depression, anxiety, PTSD screens | Delirium, longer stay, emergence agitation |
 
+**Algorithm — preoperative geriatric vulnerability screening (pp. 372–377)**
+
+```flow
+Assess baseline frailty and gait speed rather than excluding surgery by chronologic age alone (p. 372) -> Screen nutrition (weight loss > 10% in 6 mo or > 5% in 1 mo) and fall history in prior 6 months (p. 373)
+Complete 4-question Short Simple Screening Test, Mini-Cog, and mood or substance screening (p. 374)
+Are any frailty, nutritional, functional, fall, cognitive, or mood vulnerabilities detected (p. 374)?
+yes: Perform full ADL/IADL, MNA, cognitive, and fall-risk workup, align goals with surrogates, and plan prehabilitation and recovery support (p. 374)
+no: Proceed to organ-specific cardiac and pulmonary risk stratification and interdisciplinary care coordination (p. 377)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=27#p373">Hazzard pp. 373–374</a></p>
 
 ## Cardiac physiology, risk stratification, and organ-system aging
@@ -342,6 +352,16 @@ Contemporary taxonomy groups delirium, 30-day delayed recovery, and 12-month dec
 | Red-cell transfusion threshold | <7 g/dL (7.5 cardiac; 8 orthopedic or CVD) | Reserve for symptoms; consider preoperative IV iron |
 | Cognitive decline (>60 yr at 1 wk) | 26% | Favor early extubation and opioid-sparing pathways |
 
+```chart
+type: bar
+title: Common postoperative complication rates in older adults (%)
+Major pulmonary complications (estimated) | 14% | p. 375
+Postoperative atrial fibrillation (approximately) | 25% | p. 380
+Cognitive decline at 1 week (age > 60) | 26% | p. 380
+Postoperative delirium after cardiac surgery | 30% | p. 379
+Postoperative delirium after hip fracture (up to, one study) | 50% | p. 379
+```
+
 <p class="section-sources">Sources: <a href="?chapter=27#p378">Hazzard pp. 378–380</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-harrison-shoulder">Shoulder teaching</a> · Harrison 22e, pp. 2974–2975 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5901697/">AGS Delirium Guideline, 2015</a> · <a href="https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481618">Kapur et al. 2000</a> · American Psychiatric Association (APA) Delirium Guideline, 2nd ed. 2025 · <a href="https://pubmed.ncbi.nlm.nih.gov/22926992/">Hanson et al. 2013</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13411747/">2024 AHA/ACC (Mangano et al. 2026)</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7069032/">Evered et al. 2018</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37824153/">Association for the Advancement of Blood and Biotherapies (AABB), 2023</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-10f0de0773043fed8129feaf">Asked 1x · 2026</a></p>
 
@@ -358,6 +378,16 @@ Delay elective surgery at least **3 months** after deep vein thrombosis or pulmo
 Direct oral anticoagulants (DOACs), including dabigatran, rivaroxaban, and apixaban, do **not require heparin bridging** due to short half-lives. Hazzard stops them 1 to 4 days preoperatively based on bleeding risk, thrombosis risk, and kidney function. Confirm secure surgical hemostasis before restarting therapy.
 
 > Current practice (not the book): Pause DOACs 1 day before low-bleeding-risk procedures. Pause 2 days before high-bleeding-risk procedures, or longer in kidney impairment. Resume after 1–3 days without bridging or coagulation testing.
+
+**Algorithm — perioperative warfarin and DOAC interruption (p. 380)**
+
+```flow
+Assess surgical bleeding risk, thrombotic risk, renal function, and delay elective surgery at least 3 months after DVT or PE (p. 380)
+Is the patient taking chronic warfarin rather than a DOAC (p. 380)?
+yes: Hold 4 doses for INR goal 2.0-3.0 to reach INR under 1.5, check day-of-surgery INR, and bridge urgent VTE cases with LMWH stopped 24 hours preoperatively (p. 380)
+no: Hold DOAC 1 to 4 days preoperatively based on bleeding risk, thrombotic risk, and renal function without heparin bridging (p. 380)
+Confirm postoperative hemostasis before resuming anticoagulation (p. 380)
+```
 
 ### Antiplatelets and coronary stents
 

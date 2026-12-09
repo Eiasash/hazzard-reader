@@ -26,6 +26,15 @@ One-year post-MI mortality rises in parallel with in-hospital mortality. Subclin
 - Carotid wall thickening.
 - Abnormal ankle-brachial index (ABI).
 
+```chart
+type: line
+title: In-hospital mortality following acute myocardial infarction by age (%)
+Age under 50 years (less than) | 1% | p. 1133
+Age 60 to 69 years (approximately) | 2.5% | p. 1133
+Age 70 to 79 years (approximately) | 4% | p. 1133
+Age 80 years or older (approximately) | 8% | p. 1133
+```
+
 ### Risk factors and lipid changes
 
 Both traditional and nontraditional risk factors drive CHD. Clinicians assess both groups in older adults:
@@ -117,6 +126,15 @@ First exclude unstable angina before stress testing. Test choice depends on exer
 | Abnormal ECG (can exercise, no prior revascularization) | Exercise stress imaging | Baseline ST depression, left bundle branch block (LBBB), LVH with strain, or paced rhythm |
 | Normal ECG, can exercise, no prior revascularization | Standard exercise ECG first | Stress imaging or pharmacologic cardiac magnetic resonance (CMR) if higher likelihood |
 
+**Algorithm — functional stress testing in stable coronary heart disease (pp. 1137–1138)**
+
+```flow
+Confirm stable symptoms and intermediate pretest CAD probability (20% to 70%) with resting ECG (p. 1137)
+Able to exercise with a normal interpretable baseline ECG (p. 1138)?
+yes: Standard exercise ECG first, using modified slower protocols if deconditioned (p. 1138)
+no: Stress imaging (nuclear perfusion or stress echo) for abnormal ECG, or pharmacologic stress if unable to exercise (p. 1138)
+```
+
 The Prospective Multicenter Imaging Study for Evaluation of Chest Pain (PROMISE) showed functional testing stratified events at ≥65. Coronary CT angiography (CCTA) did not stratify events in that group. Still, CCTA (≥70% stenosis or ≥50% left main) helps exclude surgical CAD when ejection fraction (EF) is low.
 
 Avoid routine repeat stress testing without symptom change within **2 years of PCI or 5 years of CABG**. Diagnostic catheterization at age ≥75 carries <0.2% mortality and <0.5% serious adverse events.
@@ -207,6 +225,15 @@ Older CHD patients carry higher baseline risk. Therefore, absolute prevention be
 Every MI patient needs assessment of both LV function and CAD severity. In NSTEMI, **TACTICS-TIMI 18** showed early invasive care (<48 hours) reduced 30-day death or MI. Events fell by 44% at age ≥65 and by 56% above age 75. Severe CKD (estimated glomerular filtration rate [eGFR] <30 mL/min/1.73 m²) increases procedural bleeding.
 
 The After Eighty trial (≥80 years) favored invasive care. Italian Elderly ACS (≥75 years) helped only troponin-positive patients (HR 0.43).
+
+```chart
+type: bar
+title: TACTICS-TIMI 18 30-day death or nonfatal MI in NSTEMI (%)
+Age 65 years or older, early invasive | 5.7% | p. 1144
+Age 65 years or older, conservative | 9.8% | p. 1144
+Age over 75 years, early invasive | 10.8% | p. 1144
+Age over 75 years, conservative | 21.6% | p. 1144
+```
 
 > Current practice (not the book): SENIOR-RITA (NSTEMI ≥75, 32% frail) showed similar 4.1-year cardiovascular death or nonfatal MI (25.6% vs 26.3%). Nonfatal MI and repeat revascularization fell.
 

@@ -68,6 +68,8 @@ An important goal of evaluation is to identify the cause of the disability for w
 
 During the initial evaluation, the history and physical examination can help characterize the disabling conditions and lead the clinician toward the most effective types of treatment. Determining if the functional decline occurred suddenly or has taken a more slowly progressive course may be very helpful in determining the cause of the disability. Symptoms associated with a given activity may also help narrow the cause to a specific organ system. For example, while the impairment may be difficulty in walking, the limitation could be caused by shortness of breath or pain with weight bearing. Differentiating the causal pathway, in this case cardiopulmonary versus musculoskeletal, helps to refine the work-up required and assists the provider in targeting the appropriate therapy. Functional status and residence prior to the illness or injury may also help guide expectations of rehabilitation.
 
+![Table 55-1: Physical performance tests used to assess function (p. 820)](hazzard8e_ch55_table55-1_p820.webp)
+
 **Table 55-1** lists several brief screening maneuvers, which can be done in the physician’s office when evaluating a patient for disability. These assessment tools can be used to quickly assess baseline functional status as well as monitor progress during rehabilitation. If these screening tests are positive, additional testing should be performed, as the screening tests are often not as accurate as more detailed maneuvers. A variety of standardized measures are available to further test function during basic and instrumental activities of daily living (IADLs).
 
 For example, lifting a heavy book overhead tests shoulder range of motion and strength. If a person is unable to achieve this task, additional range of motion and muscle testing should be done to isolate the cause of the difficulty.
@@ -103,6 +105,8 @@ Many factors influence the choice of who would benefit from rehabilitation and t
 
 Other determinants of rehabilitation benefit include motivation, cognition, and prior functional status. Comorbid illness may have a significant effect on rehabilitation efforts and may even cause a change in rehabilitation approaches. For example, a patient with chronic obstructive pulmonary disease (COPD) on home oxygen who falls and fractures a hip may not be able to tolerate more than 5 minutes of therapy at one time. The rehabilitation approach might be changed to include frequent walks of short duration by therapy and nursing, as opposed to an hour-long therapy session twice a day. **Table 55-3** lists a variety of factors that might influence either the use of rehabilitation or the goals of the rehabilitation. In some cases, like terminal illness with a short life expectancy, the goals of care may need to be addressed with the patient and family, and palliative care may be a more appropriate option. For other factors, like lack of motivation, well-defined patient-centered goals that are easily measured may help overcome this potential obstacle.
 
+![Table 55-2: Factors for which rehabilitation may need to be delayed until resolved (p. 821)](hazzard8e_ch55_table55-2_p821.webp)
+
 **Table 55-2 — Factors for which rehabilitation may need to be delayed until resolved**
 
 | FACTOR OF INTEREST | REASON FOR POSSIBLE DELAY IN REHABILITATION |
@@ -114,6 +118,8 @@ Other determinants of rehabilitation benefit include motivation, cognition, and 
 | Acute skin or joint infection | May cause fatigue, pain, and/or muscle splinting |
 | Acute inflammatory disease (eg, certain rheumatologic and neuromuscular conditions) | Resistive exercises may impair recovery |
 | Acute orthopedic conditions | Joint instability may preclude use of certain exercises, and functional goals may be limited |
+
+![Table 55-3: Factors that may influence the success of rehabilitation interventions (p. 821)](hazzard8e_ch55_table55-3_p821.webp)
 
 **Table 55-3 — Factors that may influence the success of rehabilitation interventions**
 

@@ -45,6 +45,14 @@ In a housecalls program, **43% of 318** adults reported severe burden from at le
 
 **Symptom restriction accelerates in the final months of life.** In 754 older adults' last year, about 20% had a monthly restricting symptom in the first six months. During the final five months, prevalence rose from 27% to 57% in the last month. Reassess symptoms as function drops, though trajectories cannot date an individual's death.
 
+```chart
+type: line
+title: Older adults with monthly restricting symptoms in the last year of life (%)
+First 6 months of final year (approximately) | 20% | p. 1071
+Approximately 5 months before death | 27% | p. 1071
+Final month before death | 57% | p. 1071
+```
+
 ### Top symptoms by condition
 
 **Each chronic illness carries a distinct symptom profile.** <a href="?chapter=69#book-figure-69-1">Figure 69-1</a> ranks the three most frequent symptoms across six chronic conditions. In chronic obstructive pulmonary disease (COPD), dry mouth (85%) ranks third behind breathlessness and fatigue. Clinicians easily overlook it.
@@ -128,6 +136,14 @@ Several supplements and hormones have failed to relieve fatigue. Protein supplem
 **Psychostimulants are restricted in cardiovascular disease or arrhythmias.** In palliative care, methylphenidate or modafinil may be considered, though no geriatric starting dose is given. Methylphenidate reduced fatigue in older men with prostate cancer aged 52 to 94. However, hypertension and tachycardia caused withdrawals.
 
 Trial results for stimulants and cholinesterase inhibitors remain mixed. In a 9-day crossover trial of 43 advanced cancer patients, methylphenidate did not beat placebo. Donepezil also failed in opioid-induced fatigue.
+
+**Algorithm — evaluating and managing fatigue in older adults (p. 1073)**
+
+```flow
+Focused history (onset, pattern, triggers, function, sleep, drugs) and depression/biopsychosocial screen (p. 1073) -> Targeted workup for MI, HF, anemia, infection, electrolytes, occult malignancy, or PMR (p. 1073) -> Start nonpharmacologic care (counseling, functional training, sleep hygiene, vitamin D3 if deficient) (p. 1073) -> Severe fatigue in advanced illness without CVD or arrhythmias (p. 1073)?
+yes: Consider palliative methylphenidate or modafinil cautiously, monitor BP and heart rate, avoid strongly anticholinergic antidepressants (p. 1073)
+no: Avoid psychostimulants, protein supplements, testosterone, and thyroid hormone in subclinical hypothyroidism, prioritize patient goals (p. 1073)
+```
 
 > Current practice (not the book): For cancer-related fatigue, guidelines advise against L-carnitine, antidepressants, modafinil, or routine psychostimulants. Offer exercise or cognitive behavioral therapy, and consider corticosteroids near end of life.
 
@@ -213,6 +229,14 @@ Low-dose opioids blunt respiratory center sensitivity, though trial results rema
 **Monitor for neurotoxicity, sedation, and constipation.** Morphine forms active morphine-6-glucuronide and morphine-3-glucuronide metabolites, both impaired in renal failure (<a href="?chapter=28#book-table-28-1">Table 28-1</a>). Morphine-3-glucuronide accumulation causes hyperalgesia, allodynia, and myoclonus. Check for these toxicity signs before escalating the dose.
 
 Opioids impair alertness and frequently cause constipation, somnolence, and delirium in COPD. Always prescribe preventive laxatives alongside opioid therapy. Avoid combining opioids with benzodiazepines because of respiratory failure risk.
+
+**Algorithm — stepped management of breathlessness in older adults (p. 1074)**
+
+```flow
+Measure dyspnea by self-report and MRC scale, start first-line nonpharmacologic care (fan, pursed-lip breathing, pacing, relaxation) (p. 1074) -> Treat underlying cause (bronchodilator for COPD, diuretic for HF) and give oxygen if hypoxic (room air equals O2 if nonhypoxic) (p. 1074) -> Refractory dyspnea at rest or minimal exertion despite optimal disease therapy (p. 1074)?
+yes: Consider cautious low-dose opioid with preventive laxatives (p. 1075), watch renal morphine neurotoxicity and sedation, or time-limited NIV trial if tolerated (p. 1074)
+no: Continue disease-directed and nonpharmacologic care and regularly reassess concordance with patient goals (p. 1075)
+```
 
 > Current practice (not the book): Avoid benzodiazepines as first-line dyspnea therapy or without anxiety. The AGS Beers Criteria advise avoiding benzodiazepines in older adults and never combining them with opioids.
 

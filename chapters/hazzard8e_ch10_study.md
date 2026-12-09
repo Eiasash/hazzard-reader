@@ -37,6 +37,15 @@ A narrow scope guides care without implying a broader loss of rights. Give patie
 | Reasoning | Comparing options and consequences within personal values and explaining a rationale | Accept coherent value-based logic; opposite choices (comfort at home vs intensive care) can both reflect intact reasoning |
 | Expressing a choice | Communicating a clear decision (lowest bar for capacity) | Vulnerable to aphasia, frontal damage, or severe impairment; verify halting speech rather than letting relatives answer |
 
+**Algorithm — bedside assessment of decisional capacity (p. 151–155)**
+
+```flow
+Remove hearing, vision, literacy, and language barriers, and disclose the specific options and outcomes plainly (p. 152, 154) -> Test understanding, appreciation, reasoning, and expressing a choice for this task (p. 151–152)
+All four elements intact and choice free of undue influence (p. 152–154)?
+yes: Respect patient autonomy, including informed refusal or voluntary waiver of consent (p. 151–152)
+no: Address reversible causes such as delirium, pain, or distress, and engage a surrogate if incapacity persists (p. 152, 154–155)
+```
+
 ### Reasoning, refusal, and waiver of consent
 
 Reasoning does not require a choice that clinicians or society view as rational. Refusing treatment does not negate self-determination, even when consequences are grave. Still, refusal warrants probing for misunderstanding or reversible barriers. A plausible rationale grounded in personal or religious values offers secondary evidence against delusions.
@@ -210,6 +219,16 @@ Incapacity may be transient or uncertain, as in delirium or after a recent strok
 Surrogates apply **substituted judgment** first, deciding as the patient would from prior wishes and long-held beliefs. When prior preferences cannot be established, surrogates use objective best interests. Because impairment lies on a continuum, patients unable to give full consent should still express assent. Assent reflects present willingness to cooperate, pleasure, or pain.
 
 Combining surrogate informed consent with patient assent defines the assent-consent model of shared decision making. This model is central when patient cooperation is needed. In clinical research, risks and benefits are more abstract than in established care. Research capacity must be **even greater** than for standard care, and checking *why* participants volunteer is vital.
+
+**Workflow — surrogate decision-making and assent-consent pathway (p. 153–155)**
+
+```flow
+Identify task-specific incapacity and clarify whether impairment is transient such as delirium or recent stroke (p. 154–155) -> Postpone non-urgent decisions when safe, or engage a durable POA, informal surrogate, or temporary guardian for urgent care (p. 153, 155)
+Are the patient's prior wishes and long-held beliefs known (p. 153, 155)?
+yes: Apply substituted judgment to decide as the patient would have decided (p. 153, 155)
+no: Protect life or continued function during acute uncertainty, or apply objective best interests (p. 153, 155)
+Combine surrogate informed consent with patient assent to honor present comfort and cooperation (p. 155)
+```
 
 ### Treatment without consent and the Dying Patient Act
 

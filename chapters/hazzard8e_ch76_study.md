@@ -136,6 +136,8 @@ Roughly **30% to 50%** of older patients with HF take a drug that worsens cardia
 
 ## Clinical features and diagnostic evaluation
 
+![Table 76-5: Atypical manifestations of heart failure in older persons (p. 1173)](hazzard8e_ch76_table76-5_p1173.webp)
+
 ### Symptoms and physical signs
 
 Exertional dyspnea, orthopnea, edema, bloating, and fatigue are classic HF symptoms. However, **atypical presentations** dominate after age 80. Older adults frequently present with these clues:

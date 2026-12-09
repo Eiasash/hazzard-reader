@@ -52,6 +52,14 @@ A digital hearing aid delivers frequency-specific amplification to surviving sen
 
 Hazzard cites cochlear implant benefit when sentence recognition falls **below 60%** in the poorer ear in quiet or noise. That percent-correct score differs from pure-tone decibel thresholds. Post-implant understanding requires practice and depends on neural function and cognition, not chronological age alone.
 
+**Algorithm — presbycusis evaluation and auditory rehabilitation (p. 493)**
+
+```flow
+Speech-in-noise difficulty and HHIE-S screen (p. 493) -> Pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex, and word recognition (p. 493) -> Fit tailored digital hearing aid (improves acuity up to ~3000 Hz) (p. 499) -> Poorer-ear sentence recognition <60% in quiet or noise despite aids (p. 499)?
+yes: Refer for cochlear implant evaluation to stimulate the auditory nerve electrically (p. 499)
+no: Optimize aid fit and compliance, use QuickSIN, slow speech, and reduce background noise (p. 497)
+```
+
 > Current practice (not the book): Over-the-counter (OTC) hearing aids suit adults with mild-to-moderate loss (PTA4 ≤60 dB) without clinician fitting; severe, sudden, unilateral, or red-flag loss still requires clinical evaluation and prescription devices.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p499">Hazzard pp. 499–500, Fig. 34-6</a>; <a href="https://doi.org/10.1056/NEJMcp2306778">Lin, NEJM 2024, pp. 1509–1511</a></p>
@@ -156,6 +164,14 @@ Results differed in a prespecified analysis of higher-risk participants. In that
 - Significant loss affects about **44%** in their sixties, 66% at ages 70–79, and 90% after age 80. Onset begins in the late 30s to early 40s in men.
 - Heritability is about 55%, interacting with noise, ototoxic drugs, smoking, diabetes, and vascular disease. Mixed pathology accounts for roughly 25% of cases.
 
+```chart
+type: line
+title: Prevalence of significant age-related hearing loss by age (%)
+Ages 60 to 69 (approximately) | 44% | p. 490
+Ages 70 to 79 | 66% | p. 490
+After age 80 | 90% | p. 490
+```
+
 ### Assessment
 
 - Ask about speech understanding in noise rather than audibility alone. Use a hearing-handicap questionnaire to gauge everyday impact.
@@ -196,6 +212,17 @@ Decibels measure sound intensity, whereas hertz measure vibration frequency and 
 | Occupational workday limit | **85 dB** | Maximum for 8-hour workday |
 | Brief loud machinery | 100 dB / 105–110 dB | Safe ≤15 min (100 dB); mower/chainsaw 105–110 dB (~1 min 29 s at 110 dB) |
 | Peak recreational / impulse noise | 115–140 dB | Maximum portable player 115 dB; concert 120 dB; tinnitus risk 127 dB; jet 120–130 dB; rifle 130–140 dB (**<1 s deficit at 140 dB**) |
+
+```chart
+type: bar
+title: Sound intensity benchmarks and hearing safety thresholds (dB)
+Whisper | 35 | p. 494
+Safety limit for an 8-h workday | 85 | p. 494
+Safe for 15 min or less | 100 | p. 494
+Safe for 1 min 29 s | 110 | p. 494
+High risk of tinnitus | 127 | p. 494
+Hearing deficit at exposures <1 s | 140 | p. 494
+```
 
 **Speech frequency bands and clinical effects when lost**
 

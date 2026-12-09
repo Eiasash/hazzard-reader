@@ -85,6 +85,15 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 - Orthostatic blood pressure, vision, and medications
 - Footwear, home safety, and fracture risk using the World Health Organization (WHO) Fracture Risk Assessment Tool (FRAX)
 
+**Algorithm — annual fall screening and multifactorial evaluation (p. 120)**
+
+```flow
+Ask three fall-screening questions annually: injurious fall, >=2 falls in past year, or fear of falling (p. 120)
+Any screening question positive (p. 120)?
+yes: Perform multifactorial evaluation (gait, balance, chair stand, TUG, vision, orthostatic BP, medications, footwear, home safety, FRAX) (p. 121)
+no: Continue routine care and repeat fall screening annually (p. 120)
+```
+
 **Observe gait and balance maneuvers directly.** Watch the patient walk into the room, resist a nudge, and make a 360-degree turn. Test three 10-second stances: side-by-side, semitandem, and full-tandem.
 
 **Test quadriceps strength with an armless chair.** Watch the patient rise from a hard armless chair without using hands. Keep arms crossed across the chest with the chair directly behind to prevent pushing off. Slowness flags a limiting step that requires diagnostic evaluation.
@@ -97,6 +106,14 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 | Gait speed | Time a 10-meter walk | > 13 seconds (< 0.8 meters/second) doubles recurrent fall odds (LR 2.0, 95% confidence interval [CI] 1.5–2.7) |
 | Short Physical Performance Battery (SPPB; 5–7 min) | Combines chair stands, standing balance, and gait speed | Scored 0 (worst) to 12 (best) |
 | Functional reach (2 min) | Measure forward reach distance | Adjusted odds of > 2 falls in 6 months: 8.1 if unable, 4.0 if <= 15 cm, 2.0 if 15 to < 25 cm |
+
+```chart
+type: bar
+title: Functional reach adjusted odds ratio for >2 falls in 6 months
+Reach 15 to <25 cm | 2.0 | p. 121
+Reach <=15 cm | 4.0 | p. 121
+Unable to reach | 8.1 | p. 121
+```
 
 > Current practice (not the book): The World Falls Guidelines recommend gait speed below 0.8 meters/second to stratify fall risk; Timed Up and Go above 15 seconds is an alternative, with mixed evidence.
 
@@ -277,6 +294,15 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 **Apply CGA in six structured steps.** First gather data, discuss team priorities, and build a plan with the patient and family. Use motivational interviewing to gauge readiness. Then implement recommendations, monitor progress, and revise the plan whenever progress stalls.
 
 **Prioritize urgent interventions and assign clear ownership.** Address emergencies first, such as stopping a delirium-inducing drug immediately. Assign responsibility for starting and tracking each action. Teams may implement changes directly, advise primary clinicians, or coach patients to advocate for recommendations.
+
+**Workflow — targeting and six-step comprehensive geriatric assessment (p. 129)**
+
+```flow
+Target patients likely to benefit, excluding those too healthy or too sick (terminal illness, severe dementia, total dependence) (p. 129)
+Core team (physician, nurse, social worker) and extended specialists gather standardized data (p. 129) -> Hold team conference to identify treatable problems (p. 129)
+Develop prioritized plan with patient and family, assign urgency and ownership (p. 130) -> Implement directly, via clinician advice, or by coaching patients (p. 130)
+Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise treatment plan if progress stalls or goals change (p. 130)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=8#p128">Hazzard p. 128–130</a>; <a href="?chapter=8#book-table-8-8">Table 8-8</a>.</p>
 

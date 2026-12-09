@@ -14,6 +14,16 @@ Palliative care improves **quality of life (QOL)** in serious illness by relievi
 
 Across older populations, **80%** have at least one chronic condition, and 50% have at least two. Among community-dwelling older adults, roughly 15% are frail and 45% are prefrail. Frailty prevalence rises steeply with age. Both geriatrics and palliative care target the sickest 5% at highest risk.
 
+```chart
+type: bar
+title: Older-adult morbidity and frailty prevalence (%)
+At least one chronic condition | 80% | p. 1078
+At least two chronic conditions | 50% | p. 1078
+Community-dwelling prefrail | 45% | p. 1078
+Community-dwelling frail (approximately) | 15% | p. 1078
+Highest-risk sickest target group | 5% | p. 1079
+```
+
 Unlike younger patients with one sudden illness, frail older adults face prolonged, fluctuating functional and cognitive decline. Acute exacerbations punctuate this course and drive nonlinear transitions across home, hospital, rehabilitation, and nursing facilities. Five longitudinal pillars support these trajectories:
 
 - Early **advance care planning (ACP)** to align care with patient values.
@@ -91,6 +101,15 @@ For inpatients with **life-threatening or life-limiting illness**, teams apply a
 
 **Chronological age alone is never a consultation trigger.** A trigger does not imply imminent death or require stopping disease-directed therapy. It flags unmet palliative needs while the team treats reversible illness and prepares clear outpatient handovers.
 
+**Algorithm — inpatient palliative care consultation screening (p. 1082)**
+
+```flow
+Hospitalized adult with life-threatening or life-limiting illness (p. 1082) -> Screen on day 1: 12-month surprise question, difficult-to-control symptoms, >1 recent same-reason admission, complex home or transition, or failure to thrive (p. 1082)
+Any day-1 consultation trigger present (p. 1082)?
+yes: Request inpatient palliative care consultation on day 1 alongside active medical treatment (p. 1082)
+no: Deliver primary palliative care and rescreen on subsequent days for surprise question, refractory symptoms, ICU stay >7 days, or goals and prognosis needs (p. 1082)
+```
+
 <p class="section-sources">Sources: <a href="?chapter=70#p1080">Hazzard p. 1080–1082</a>, Figure 70-3; Harrison 22e p. 88; Weissman &amp; Meier, <em>J Palliat Med</em> 2011;14:17–23.</p>
 
 ## Community and outpatient palliative care
@@ -148,6 +167,18 @@ The ideal model mirrors hospice using a **six-discipline interdisciplinary team 
 - Symptom control and medication simplification
 - Goals-of-care support and hospice transition
 - Caregiver respite, spiritual care, and 24/7 crisis access
+
+**Algorithm — matching community palliative care to mobility and trajectory (p. 1083–1085)**
+
+```flow
+Community-dwelling older adult with serious illness, multimorbidity, or advancing frailty (p. 1079)
+Able to attend ambulatory clinic with preserved function or adequate assistance (p. 1083)?
+yes: Enroll in outpatient palliative care clinic alongside primary and specialty care (p. 1083)
+no: Link via bridge program to home-based interdisciplinary palliative care with 24/7 crisis access, or facility palliative consult in LTC (p. 1083, p. 1084, p. 1085)
+Life expectancy ≤6 months with goals aligned with hospice care (p. 1085)?
+yes: Refer early to hospice to avoid late enrollment and short stays (p. 1085)
+no: Continue concurrent geriatric and palliative care with reassessment across transitions (p. 1080, p. 1084)
+```
 
 ### Outcomes and systemic barriers
 

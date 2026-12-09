@@ -37,6 +37,16 @@ A designated caregiver may also face chronic illness. Imperfect home care may be
 - Physical abuse: 0.2%–2.1%
 - Sexual abuse: 0.3%–0.6%
 
+```chart
+type: bar
+title: Annual community elder mistreatment subtype prevalence, upper estimates (%)
+Psychological or emotional abuse (range 4.6-13%) | 13% | p. 720
+Financial mistreatment (range 3.5-6.6%) | 6.6% | p. 720
+Neglect (range 5.1-5.4%) | 5.4% | p. 720
+Physical mistreatment (range 0.2-2.1%) | 2.1% | p. 720
+Sexual abuse (range 0.3-0.6%) | 0.6% | p. 720
+```
+
 > **Current data: worldwide prevalence.** A 2017 meta-analysis of 52 community studies in 28 countries found 15.7% past-year prevalence. The 95% confidence interval was 12.8% to 19.3%. Subtypes were psychological 11.6%, financial 6.8%, neglect 4.2%, physical 2.6%, and sexual 0.9%.
 
 As few as 1 in 24 cases reaches authorities. One study found 76 self-reported versus 3.24 documented cases per 1,000 residents yearly. Many victims endure abuse for years, and physicians file few reports. Victims often stay silent because of:
@@ -142,6 +152,15 @@ A structured assessment covers history, behavior, physical findings, and labs (<
 | Genitourinary and neurologic | Rectal or vaginal bleeding, infestations, focal neurologic deficits, depression, anxiety |
 | Cognition and labs | Formal cognitive testing (such as MMSE) for delirium, dementia, and capacity; drug levels, toxicology, albumin, blood urea nitrogen, creatinine; social and financial review |
 
+**Algorithm — clinical evaluation of suspected elder mistreatment (p. 722–725)**
+
+```flow
+Maintain high suspicion for unexplained trauma, recurrent chronic-disease decompensation, or caregiver interference (p. 719, p. 722) -> Interview patient and alleged perpetrator separately and alone with calm, trauma-informed questions (p. 722, p. 723, p. 725) -> Perform system-by-system exam, cognitive testing, targeted labs, and check for >5 cm bruises or cheek, neck, and ear injuries (p. 722, p. 724)
+Cognitively intact primary-care patient eligible for EASI screening (p. 722)?
+yes: Administer 6-item EASI (yes on Q2-6 raises concern, sensitivity 0.47, specificity 0.75) alongside clinical judgment (p. 722, p. 723)
+no: Rely on private history, collateral observations, multidisciplinary assessment, and physical and cognitive exam rather than EASI (p. 722, p. 724)
+```
+
 ### In the emergency department
 
 **Preventing mistreatment in the ED requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Always photograph suspicious injuries carefully.
@@ -178,6 +197,18 @@ Mistreatment increases ED visits, hospitalizations, dementia, depression, and nu
 **Decision-making capacity determines the legal and clinical path.** When frailty or cognitive impairment prevents self-protection, social services typically seek guardianship (<a href="?chapter=48#ch48-capacity">capacity guidance</a>). The clinician provides objective documentation of incapacity and helps ensure the alleged abuser is not appointed guardian.
 
 A victim with capacity who stays home should hear that family violence escalates. Review the safety plan and emphasize that you remain available even if services are refused. Assess financial capacity separately from living preferences, and verify ongoing safety before accepting shared living.
+
+**Algorithm — safety-first and capacity-guided management of elder mistreatment (p. 723–725)**
+
+```flow
+Assess immediate physical danger and make victim safety the first priority (p. 723)
+Acute threat of violence or immediate danger present (p. 723, p. 724)?
+yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care, and file mandatory report (p. 724)
+no: Create safety plan, file required protective report, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725)
+Does the victim retain decision-making capacity (p. 724, p. 725)?
+yes: Educate that family violence escalates, review three-phase safety plan, and remain an available resource even if services are refused (p. 725)
+no: Document objective incapacity for guardianship with protective services and help prevent appointing the alleged abuser as guardian (p. 724, p. 725)
+```
 
 ### Community services and trauma-informed care
 

@@ -76,6 +76,15 @@ Figure 2-3 separates age, period, and birth-cohort effects. An age effect reflec
 
 Comparing 40-year-olds and 80-year-olds at one point in time cannot isolate biological aging. They belong to different birth cohorts. Repeated observations across ages, calendar dates, and cohorts are needed for valid interpretation.
 
+**Workflow — separating age, period, and birth-cohort effects in epidemiology (p. 26–27)**
+
+```flow
+Observe higher disease rates in older adults at a single calendar time (p. 26–27) -> Collect repeated observations across ages, calendar dates, and birth years rather than a single cross-section (p. 26–27)
+Does the event rate spike simultaneously across all birth cohorts in one calendar year (p. 26)?
+yes: Identify a period effect driven by a calendar-time event such as a pandemic (p. 26)
+no: Distinguish an age effect (rising with growing older in every cohort) from a birth-cohort effect (differing by birth year and shared early-life exposures) (p. 26–27)
+```
+
 Figures 2-4 and 2-5 show shifting sex and marital patterns in older populations. Older men are far more likely to be married. Older women are more likely to be widowed and living alone, with narrower sex ratios among the oldest-old. Remember that a group's population share never measures individual disease risk.
 
 The **dependency ratio** counts people aged 0 to 14 plus 65+ per 100 adults aged 15 to 64. It rose from 49 in 2010 to 54 in 2019, yet ignores older workers and wealth. In Organization for Economic Cooperation and Development (OECD) countries, male working life also shifted. Men averaged 46 working and 1 retired year in 1960, versus 36 and 14 in 2005.
@@ -139,6 +148,15 @@ Disability is dynamic rather than one-way. Death is a competing outcome rather t
 
 The **Verbrugge and Jette disablement process model** traces how pathology progresses through impairment and functional limitation to disability. Personal and environmental modifiers shape every step. Pooled surveys from 2000 to 2008 showed stable disability at ages 65 to 84. Disability rose at 55 to 64 and fell at 85+, reflecting improved oldest-old care alongside obesity and inactivity.
 
+**Algorithm — disablement process and dynamic disability transitions (p. 33–34, 36–40)**
+
+```flow
+Pathology or chronic disease (p. 36) -> Body-system impairment (p. 36) -> Functional limitation such as gait speed below 0.6 m/s (p. 33–34, 36)
+Modified by personal and environmental factors, does ADL or IADL disability develop (p. 36–37)?
+yes: Reassess longitudinally across dynamic transitions of recovery, persistent impairment, further decline, or death (p. 36–37)
+no: Sustain independence with physical activity, risk-factor control, and supportive environments (p. 36, 38–40)
+```
+
 **Functional decline trajectories in the last year of life**
 
 | Last-Year-of-Life Trajectory (Fig. 2-14) | Onset and Course | Planning Implication |
@@ -158,6 +176,17 @@ Figures 2-15 and 2-16 link chronic disease burden and dementia to service demand
 Brief cognitive screening tools sample selected domains. Scores depend on education, language, sensory status, and ceiling effects. Clinical dementia requires more than a low screen score. Claims data reflect coding and recognition alongside disease, so direct exams give different prevalence.
 
 Figure 2-17 pools European dementia prevalence by age and sex. Older sample age structures raise overall prevalence even when age-specific rates match. Cross-sectional sex differences also reflect survival after diagnosis. Population prevalence therefore never replaces direct clinical assessment of an individual patient.
+
+```chart
+type: line
+title: Pooled European dementia incidence by age (per 1,000 person-years)
+Ages 65–69 years | 2.4 | p. 40
+Ages 70–74 years | 5.5 | p. 40
+Ages 75–79 years | 16 | p. 40
+Ages 80–84 years | 31 | p. 40
+Ages 85–89 years | 49 | p. 40
+Ages 90+ years | 70 | p. 40
+```
 
 Biomarkers indicate exposure, biological response, disease, or prognosis without proving causation. Epigenetic clocks trained to predict chronological age do not prove that altering the clock extends healthy life. Validated biomarkers require longitudinal prediction of clinical outcomes across independent cohorts.
 

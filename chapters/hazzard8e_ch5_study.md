@@ -49,6 +49,14 @@ Today, 5% or fewer deaths in most industrialized countries occur before age 50. 
 
 Cumulative survival steadily widens the female majority in very old age. In Sweden, surviving women outnumber men by 150 per 100 at age 80 and 200 per 100 at age 90. By age 100, the ratio reaches nearly 350 women per 100 men. According to the Gerontology Research Group, about 95% of validated supercentenarians aged 110 or older are women.
 
+```chart
+type: line
+title: Surviving women per 100 men with advancing age in Sweden (ratio)
+Age 80 (roughly) | 150 | p. 84
+Age 90 | 200 | p. 84
+Age 100 (nearly) | 350 | p. 84
+```
+
 National gaps narrow when the disadvantaged group improves faster, the advantaged group stalls, or both shifts occur together. Reducing early deaths adds many potential years. Once early mortality is low, late-life improvements drive longevity gains. Inspect both sex trajectories separately before concluding that one group's health is declining.
 
 ### Reading level, ratio and slope on age-specific mortality curves
@@ -112,6 +120,15 @@ Men died at higher age-adjusted rates for **8 of the top 10** causes in 1960 and
 
 Death certificates often misattribute chronic causes because complete autopsies are now rare. Diabetes deaths shifted from 25% female-biased in 1960 (ratio 0.8) to 57% male-biased in 2017 (ratio **1.6**). Similar male diabetes bias now appears in the European Union and Japan. Changing diagnostic criteria, reporting habits, and vascular disease overlap likely explain this shift.
 
+**Algorithm — interpreting sex differences in mortality metrics (p. 83–89)**
+
+```flow
+Specify population, calendar period, and starting age -> use conditional survival at age 50 rather than birth to exclude infant mortality or combat (p. 83–84)
+Evaluating logarithmic age-specific mortality curves (p. 84–85, 87)?
+yes: Separate vertical height (mortality risk level) from slope (demographic aging rate; doubles about every 8 years from age 50 in both sexes) (p. 84–85, 87)
+no: Separate proportionate mortality (% of deaths) from age-adjusted death rates, and use within-year male-to-female ratios when standard populations differ (p. 88–89)
+```
+
 ### Does the Alzheimer disease pattern represent an exception?
 
 Dementia is a prominent exception to the broad female survival advantage. From 1960 to 2017, deaths reported as Alzheimer disease rose over **250-fold in men** and over 150-fold in women. In 1960, clinicians often underdiagnosed it as "senile psychosis." In the United Kingdom, Alzheimer disease and other dementias rank first among women, surpassing heart disease, and fifth among men.
@@ -147,6 +164,15 @@ Figure 5-6 compares walking, bending, and stair-climbing limitations across high
 Two leading hypotheses for this paradox have mixed empirical support. One proposes greater symptom awareness and care-seeking among women. Selective survival proposes that early death removes frail men and leaves a healthier male cohort. However, selective survival predicts widening health divergence with age, which several cross-national studies failed to find.
 
 Tradeoffs between immune defense and chronic inflammation offer another plausible clue. Stronger immune responses protect against fatal infection yet drive autoimmune, bone, joint, and chronic pain conditions. Asking whether one sex **ages more slowly** therefore has no single answer. The answer depends on whether you measure mortality slope, disease onset, disability years, or physical performance.
+
+**Framework — applying the health-survival paradox clinically (p. 89–90, 92–93)**
+
+```flow
+Assess survival, disease onset, and daily function separately rather than assuming individual health from sex alone (p. 89, 92)
+Evaluating excess female late-life morbidity and functional limitation (p. 92–93)?
+yes: Look beyond reporting style or selective male survival; assess osteoarthritis, chronic pain, autoimmune conditions, and specific mobility tasks directly (p. 92–93)
+no: Account for earlier fatal disease onset in men (first myocardial infarction about 8 years earlier) alongside higher late-life dementia burden in women (p. 89–90)
+```
 
 <p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard p. 83–93</a></p>
 

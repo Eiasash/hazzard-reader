@@ -37,6 +37,8 @@ There are numerous causes of parkinsonism, almost all of which becoming increasi
 
 <a id="p936"></a>**[p. 936]**
 
+![Table 61-1: Classification of the parkinsonian states (p. 936)](hazzard8e_ch61_table61-1_p936.webp)
+
 **Table 61-1 — Classification of the parkinsonian states**  *(printed 936)*
 
 - Primary parkinsonism (Parkinson disease)
@@ -159,6 +161,8 @@ While it may be difficult to distinguish between PD and Parkinson-plus syndromes
 
 PD begins insidiously and gradually progresses. Three of the most helpful clues that one is likely dealing with an alternative cause of parkinsonism other than idiopathic PD are (1) a symmetrical onset of symptoms (PD often begins asymmetrically on one side of the body), (2) a lack of a substantial clinical response to adequate levodopa therapy, and (3) the absence of rest tremor—though this latter feature is less specific and is present to variable degrees in PD. There are three commonly cited clinical criteria for diagnosing PD: the UK Brain Bank Clinical Diagnostic criteria, the Gelb criteria, and the 2015 Movement Disorders Society (MDS) Criteria. Each criterion emphasizes that bradykinesia, the most prevalent motor feature of PD, must be present and that other causes of parkinsonism should preferably be excluded. The UK Brain Bank criteria use the presence of postural instability as an <a id="p940"></a>**[p. 940]** ⟨2026: Q31 (939-940, Table 61-3)⟩ inclusion criterion for PD, whereas the Gelb criteria deemphasize this feature—given that it can also be seen in atypical parkinsonian conditions—and suggest that asymmetry of motor presentation should be the key inclusion criteria for PD. <span id="exam-mcq-a107f1d68006598cfe6fe356" data-reader-metadata="exam"></span><span id="exam-mcq-639704ca0a2e07b231f57fca" data-exam-ids="mcq-a107f1d68006598cfe6fe356 mcq-639704ca0a2e07b231f57fca" data-exam-read-page="940" data-reader-metadata="exam"></span>The MDS criteria for “clinically established” PD require, the absence of exclusionary criteria, the presence of bradykinesia, and at least 2 of 4 supportive criteria: (1) a levodopa treatment response, (2) levodopa-induced dyskinesias, (3) rest tremor, and (4) either olfactory loss and/or cardiac sympathetic denervation. Clinical features suggesting an alternative parkinsonian diagnosis, so-called “red flags,” are listed in Table 61-3 and a comparison of diagnostic features for PD and atypical parkinsonian conditions is presented in Table 61-4. One common misdiagnosis is tremor due to essential tremor, which can even be unilateral, although it more commonly is bilateral. Helpful in the diagnosis is that the tremor caused by PD is a predominant rest tremor, whereas essential tremor is not typically present at rest, but appears with holding the arms in front of the body (postural tremor) and increases in amplitude with activity of the arm (kinetic or action tremor), such as with handwriting or performing the finger-to-nose maneuver. The presence of mixed and asymmetric tremor syndromes can be particularly challenging as sometimes PD and essential tremor may coexist in the same patients.
 
+![Table 61-3: Criteria to exclude the diagnosis of parkinson disease in favor of another cause of parkinsonism (p. 940)](hazzard8e_ch61_table61-3_p940.webp)
+
 **Table 61-3 — Criteria to exclude the diagnosis of Parkinson disease in favor of another cause of parkinsonism**  *(printed 940)*
 
 | &nbsp; | Likely diagnosis |
@@ -198,6 +202,8 @@ Although the diagnosis of PD rests largely on the clinical history and examinati
 
 <span id="exam-mcq-5aff8ef3237b31ebc14818a4" data-exam-ids="mcq-5aff8ef3237b31ebc14818a4" data-exam-read-page="941" data-reader-metadata="exam"></span>
 
+![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
+
 **Table 61-4 — Comparison of diagnostic features for PD and other atypical parkinsonian conditions**  *(printed 941)*
 
 | Disease | Relative inclusion criteria | Criteria supportive of the diagnosis | Relative exclusion criteria |
@@ -229,6 +235,8 @@ Although there are many motor features seen in early PD, the scope of nonmotor f
 Early cognitive changes seen in PD include difficulty with memory, attention, and executive dysfunction, the latter of which refers to planning, multitasking, and decision-making capacity. In some patients, these cognitive features may be stable for many years, whereas in others they may progress to dementia. It is estimated that about 50% of individuals with PD will develop dementia (PDD) within 10 years of their initial diagnosis.
 
 MSA is a parkinsonian disorder characterized by aggressive α-synuclein–related cellular loss in the brain stem, cerebellum, and basal ganglia. The median age of onset is in the sixth decade of life with a mean time to severe disability of approximately 5 years from the time of diagnosis. Progressive cell death occurs not only in dopaminergic cells but in many different neuronal systems including the basal ganglia, substantia nigra, locus coeruleus, pontine nuclei, cerebellar Purkinje cells, and the intermediolateral cell column of the spinal cord. MSA is typically grouped into two clinical categories: MSA-P, where parkinsonism is seen, and MSA-C, where cerebellar features including ataxic gait, <a id="p943"></a>**[p. 943]** dystaxic limb movements, and ataxic speech predominate. Other characteristic features of both MSA-P and MSA-C that differ from PD include severe autonomic symptoms including orthostatic light-headedness, blood pressure fluctuations, and urinary dysfunction. Patients with MSA can also experience nocturnal stridor characterized by laryngeal obstruction secondary to vocal fold hypokinesia, which manifests with a high-pitched inspiratory noise. Unlike obstructive sleep apnea, nocturnal stridor can be acutely life threatening. While emergency tracheostomies have been performed in MSA for life-threatening stridor, this may be inconsistent with overall goals of care for such patients. Following with an otolaryngologist on an annual basis can be an effective method for monitoring this symptom overtime and some patients may benefit from nasal continuous positive airway pressure (CPAP). Unlike other atypical parkinsonian conditions, cognitive impairment is not a typical feature of MSA but may be present in a small subset.
+
+![Table 61-5: Dopaminergic agents (p. 943)](hazzard8e_ch61_table61-5_p943.webp)
 
 **Table 61-5 — Dopaminergic agents**  *(printed 943)*
 
@@ -272,6 +280,8 @@ Domperidone is a peripherally active dopamine receptor blocker and is useful in 
 ### Motor Complications of Dopaminergic Therapies
 
 Many patients on levodopa therapy develop motor complications (Table 61-6). These motor complications, also referred to as “motor fluctuations,” usually begin as mild wearing-off, which can be defined as when an adequate dose of levodopa does not last at least 6 hours and motor symptoms of bradykinesia, rigidity, or tremor emerge or worsen. Typically, in the first couple of years of treatment, there is a long-duration response so that the timing of doses of levodopa is not important. Over time, the long-duration response becomes lost, and only a short-duration response occurs; patients then develop the wearing-off phenomenon. <a id="p945"></a>**[p. 945]** ⟨2026: Q83⟩ The “off” episodes tend to be mild at first, but over time become more frequent or severe with more severe parkinsonism. Simultaneously, the duration of the “on” response becomes shorter. Eventually, some patients develop random, sudden “offs” in which the deep state of parkinsonism develops over minutes rather than tens of minutes, and they are less predictable in terms of synchrony with the dosing of levodopa. Many patients who develop response fluctuations also develop abnormal involuntary movements, that is, dyskinesias.
+
+![Table 61-6: Pattern of development of response fluctuations, dyskinesias, and other complications (p. 945)](hazzard8e_ch61_table61-6_p945.webp)
 
 **Table 61-6 — Pattern of development of response fluctuations, dyskinesias, and other complications**  *(printed 945)*
 
@@ -349,6 +359,8 @@ Dopamine agonist medications are associated with sleep attacks and impulse contr
 ### Nondopaminergic Therapies
 
 Nondopaminergic agents (Table 61-7) are useful to treat both motor and nonmotor symptoms of PD. Antimuscarinic drugs have been used since the 1950s to treat parkinsonian tremor but have limited efficacy and <a id="p947"></a>**[p. 947]** frequently lead to cognitive impairment and hallucinations in the elderly population. For this reason, antimuscarinics should be avoided in patients older than 70 years. Furthermore, exposure to antimuscarinic drugs has been linked to a higher risk of developing freezing of gait in PD.
+
+![Table 61-7: Nondopaminergic agents (p. 947)](hazzard8e_ch61_table61-7_p947.webp)
 
 **Table 61-7 — Nondopaminergic agents**  *(printed 947)*
 

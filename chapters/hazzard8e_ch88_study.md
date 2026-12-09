@@ -164,6 +164,14 @@ CGA screens identify vulnerability, while separate **toxicity calculators** esti
 | **CARG–Breast Cancer (CARG-BC)** | Age ≥65 years; stage I–III breast chemotherapy | Low (0–5); intermediate (6–11); high (≥12) |
 | **Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH)** | Age ≥70 years; separate grade 4 hematologic vs grade 3–4 nonhematologic | Low: **7%** hematologic / **33%** nonhematologic; high: **100%** / **93%** |
 
+```chart
+type: line
+title: Severe chemotherapy toxicity risk by CARG score stratum (%, age >= 65)
+Low risk (0-5 points) | 30% | p. 1388
+Intermediate risk (6-9 points) | 52% | p. 1388
+High risk (10-19 points) | 83% | p. 1388
+```
+
 The **CARG-BC** score sums 8 weighted predictors for severe toxicity. Each predictor adds points as follows:
 
 - Stage II/III disease (3 points) and anthracycline use (1 point).
@@ -175,6 +183,16 @@ Delivering raw CGA results without acting on deficits does not reduce toxicity. 
 
 - **GAP70+:** Community oncologists received CGA findings and tailored plans for adults aged ≥70 with advanced cancer and ≥1 impairment. Over 3 months, grade 3–5 toxicity fell from **71% to 51%**, with fewer falls.
 - **GAIN:** Adults aged ≥65 starting solid-tumor chemotherapy received multidisciplinary CGA-driven interventions versus raw CGA alone. Grade ≥3 toxicity fell by **10.1 percentage points** (50.5% vs 60.6%), and advance directive completion rose (28.4% vs 13.3%).
+
+**Workflow — geriatric oncology screening and CGA-guided management (pp. 1387–1391)**
+
+```flow
+Do not rely on ECOG score alone (p. 1387) -> Apply a brief screen (G8 <= 14, GFI >= 4, VES-13 >= 3, SAOP2, or aCGA) before cancer therapy (p. 1389)
+Is the geriatric screen positive or is systemic cancer therapy planned (p. 1387)?
+yes: Perform full multidomain CGA, estimate chemotherapy risk with CARG or CRASH, and implement tailored multidisciplinary interventions (cut toxicity 10% to 20% in RCTs) (p. 1388)
+no: Proceed with standard oncologic management while monitoring for emerging functional decline or geriatric syndromes (p. 1388)
+Integrate early palliative symptom monitoring and revisit patient and caregiver goals throughout treatment (p. 1391)
+```
 
 Despite proven benefit, CGA uptake faces practical obstacles. Key implementation barriers include:
 
@@ -314,6 +332,15 @@ Increasing **physical activity and exercise** is among the most effective treatm
 | Third-line | Nortriptyline, desipramine; monoamine oxidase inhibitors (MAOIs) | Tricyclics reserved for severe melancholic depression (poorly tolerated); MAOIs limited by dietary and drug restrictions |
 
 > Current practice (not the book): Avoid paroxetine in older adults, even though Hazzard lists it. It causes strong anticholinergic effects, sedation, and orthostatic hypotension.
+
+**Algorithm — evaluating and treating depression in older adults with cancer (p. 1392)**
+
+```flow
+Screen older cancer patients (17% to 25% prevalence, closely linked to pain) and exclude medical mimics with TSH, vitamin B12, calcium, and liver function tests (p. 1392)
+Are prominent poor appetite and insomnia present alongside depression in a patient with cancer (p. 1392)?
+yes: Consider mirtazapine (second-line), which addresses mood, appetite, and sleep with minimal side effects (p. 1392)
+no: Start a first-line SSRI (such as sertraline or citalopram), preferred over tricyclics in ischemic heart disease, conduction defects, BPH, or uncontrolled glaucoma (p. 1392)
+```
 
 **Cancer cachexia** causes protein–calorie malnutrition, weight loss, and muscle wasting. It occurs most often in lung, pancreatic, and upper gastrointestinal tumors. It is less common in breast or lower gastrointestinal cancers. Hazzard lists oral corticosteroids, megestrol acetate, dronabinol, mirtazapine, olanzapine, and omega-3 fatty acids as studied appetite stimulants.
 
