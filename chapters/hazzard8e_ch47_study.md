@@ -114,14 +114,10 @@ Review every medication list carefully in patients with new or worsening inconti
 **Acute reversible UI and drug triage flow**
 
 ```flow
-Sudden-onset UI -> assess reversible causes, urinalysis; glucose, calcium, culture if indicated (p. 705)
-Fecal impaction -> disimpact and treat constipation to relieve obstruction (p. 701)
-Sudden high PVR -> check retaining drugs and acute CNS lesion (p. 702)
-Symptomatic UTI (frequency, urgency, or dysuria) present? (p. 702)
-yes: Give antimicrobials; topical estrogen may help atrophic vaginitis (p. 702)
-no: Avoid antibiotics for asymptomatic bacteriuria in chronic nursing-home UI (p. 702)
-Drug trigger (diuretic, ACE inhibitor, cholinesterase inhibitor) -> review and adjust (p. 703)
-If hospital-acquired UI persists several weeks -> evaluate further (p. 701)
+Sudden-onset UI: screen reversible causes with urinalysis, PVR when retention is suspected, fecal impaction check, medication review, and glucose/calcium or culture if indicated (pp. 701–705)
+Acute urinary retention (elevated PVR) or fecal impaction present (pp. 701–702)?
+yes: Relieve outflow obstruction first: disimpact stool and treat constipation, stop urinary-retaining drugs, and evaluate sudden high PVR for acute spinal or CNS lesion (pp. 701–702)
+no: Treat symptomatic UTI (frequency, urgency, dysuria) with antimicrobials — never asymptomatic bacteriuria in chronic nursing-home UI — consider topical estrogen for atrophic vaginitis, adjust culprit drugs (diuretic, ACE inhibitor, cholinesterase inhibitor), and evaluate further if hospital-acquired UI persists several weeks (pp. 701–703)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard p. 701–703</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p714">p. 714</a> · <a href="?chapter=47#p716">p. 716–717</a> · <a href="?chapter=36#p527">Ch. 36 p. 527</a> · <a href="?chapter=58#p879">Ch. 58 p. 879</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a> · Harrison 22e p. 1092 · American Urological Association (AUA) / Society of Genitourinary Reconstructive Surgeons (GURS) / Society of Urodynamics, Female Pelvic Medicine and Urogenital Reconstruction (SUFU) postprostatectomy guideline (2024) · <a href="https://doi.org/10.1111/jgs.18372">American Geriatrics Society (AGS) Beers Criteria (2023)</a></p>

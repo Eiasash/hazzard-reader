@@ -101,12 +101,10 @@ Deferring elective referral leaves 41% of symptomatic severe AS patients >70 yea
 **Aortic stenosis evaluation and management flow**
 
 ```flow
-Grade >=3 mid-systolic or other suspicious murmur -> transthoracic echocardiography (p. 1151)
-Severe AS with angina, syncope, or heart failure? (p. 1150)
-yes: Life expectancy >=1 year -> SAVR or TAVR; BAV only if bridge or palliation (p. 1152)
-no: Confirm asymptomatic via supervised exercise test (contraindicated if symptomatic) (p. 1151)
-Truly asymptomatic echo interval -> severe: annual/biannual; moderate: 1–2 yr; mild: 3–5 yr (p. 1151)
-Pre-replacement workup -> cardiac catheterization for CAD; CT angiography for TAVR (p. 1151)
+Grade >=3 mid-systolic or other suspicious murmur -> obtain transthoracic echocardiography (p. 1151)
+Severe AS with angina, syncope, or heart failure (p. 1150)?
+yes: Complete pre-replacement workup (cardiac catheterization for CAD; CT angiography for TAVR) -> if life expectancy >=1 yr, perform SAVR or TAVR (reserve BAV for bridge or palliation) (pp. 1151–1152)
+no: Confirm truly asymptomatic status via supervised exercise test (contraindicated if symptomatic) -> follow serial TTE (severe: every 6–12 mo; moderate: every 1–2 yr; mild: every 3–5 yr) (p. 1151)
 ```
 
 **Aortic stenosis progression and prognosis timeline**

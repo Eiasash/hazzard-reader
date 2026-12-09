@@ -87,11 +87,10 @@ Each method for calculating estimated glomerular filtration rate (eGFR) or measu
 **Assessing serum creatinine and estimating GFR flow**
 
 ```flow
-Muscle mass falls alongside GFR -> baseline serum creatinine stays relatively constant (p. 1268)
-Rising or upper-normal creatinine -> treat as real filtration loss and adjust renal drug doses (p. 1268)
-Hyperbolic creatinine–clearance curve -> small early rises reflect the steepest filtration drop (p. 1268)
-Estimating equations in frail elders -> Cockcroft–Gault probably overestimates GFR and MDRD lacks validation past age 70 (p. 1268)
-Muscle-independent or direct check -> cystatin C avoids reduced creatinine production, while 24-hour clearance overestimates via tubular secretion (p. 1269)
+Interpret serum creatinine alongside age-related sarcopenia: falling muscle mass masks falling GFR so baseline creatinine stays steady, while along the hyperbolic curve small early creatinine rises reflect steep GFR loss (p. 1268)
+Is serum creatinine rising/upper-normal, or is precise GFR needed for renal drug dosing in a frail elder (pp. 1268–1269)?
+yes: Treat as real filtration loss and adjust renal drug doses; when low muscle mass distorts formulas (Cockcroft–Gault tends to overestimate GFR and MDRD lacks validation past age 70), prefer muscle-independent cystatin C over 24-h creatinine clearance (which overestimates via tubular secretion) (pp. 1268–1269)
+no: Continue routine renal monitoring and nephrotoxin avoidance, remembering normal serum creatinine does not exclude age-related GFR decline (p. 1268)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1269</a>, <a href="?chapter=82#p1273">p. 1273</a>; <a href="?chapter=82#book-figure-82-1">Figure 82-1</a>; Kidney Disease: Improving Global Outcomes (KDIGO) 2024 guideline; Harrison 22e, pp. 337, 2387.</p>
@@ -258,12 +257,10 @@ Outpatient mild hyperkalemia responds to stopping culprit drugs, hydrating, and 
 **Hyperkalemia evaluation and urgent management flow**
 
 ```flow
-Serum K >5.3 mEq/L in well patient -> check plasma K to exclude spurious elevation from hemolysis, thrombocytosis, or leukocytosis (p. 1271)
-Confirmed hyperkalemia -> obtain ECG and exam, noting a normal ECG never excludes danger (p. 1271)
-Asymptomatic non-severe cases -> stop culprit drugs (RAAS blockers, NSAIDs, TMP-SMX + spironolactone), hydrate, and consider adrenal insufficiency (p. 1271)
-Conduction delay or bradycardia -> give IV calcium gluconate first for immediate transient membrane stabilization without lowering K (p. 1271)
-Shift K into cells -> give IV insulin (fastest, within 15 min) or inhaled beta-agonists (p. 1271)
-Remove excess body K -> use loop-diuretic diuresis (if kidney function allows), exchange resins, or dialysis (p. 1271)
+Serum K >5.3 mEq/L: check plasma K in a well patient to exclude pseudohyperkalemia (hemolysis, thrombocytosis, leukocytosis) -> obtain urgent ECG and exam (a normal ECG never excludes danger) (p. 1271)
+ECG conduction delay, bradycardia, or severe hyperkalemia present (p. 1271)?
+yes: Give IV calcium gluconate first (immediate transient membrane stabilization without lowering K) -> shift K into cells with IV insulin (fastest, within 15 min) or inhaled beta-agonist -> remove excess body K via loop diuretic (if kidney function allows), exchange resins, or dialysis (p. 1271)
+no: Asymptomatic non-severe hyperkalemia: stop culprit drugs (RAAS blockers, NSAIDs, TMP-SMX + spironolactone), hydrate, and consider adrenal insufficiency (p. 1271)
 ```
 
 ```chart

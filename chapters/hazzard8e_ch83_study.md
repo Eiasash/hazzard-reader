@@ -452,14 +452,10 @@ Conduct advance care planning in **CKD stages 4 to 5**, reviewing options, progn
 **Dialysis initiation, trial, and withdrawal flow**
 
 ```flow
-eGFR below 20 mL/min/1.73 m² -> begin shared dialysis vs conservative care talks (p. 1280)
-Asymptomatic at GFR 10 to 15 -> no benefit over starting at GFR 7 (p. 1291)
-Uremic delirium vs progressive dementia uncertain?
-yes: consider time-limited dialysis trial; uremia takes 3 to 4 weeks to clear (p. 1291)
-no: consider conservative care; nutritional therapy may add 6 to 12 dialysis-free months (p. 1294)
-Patient requests stopping dialysis?
-yes: exclude depression and remediable burdens before honoring refusal (p. 1296)
-no: document advance directives, resuscitation wishes, and surrogate in stages 4 to 5 (p. 1297)
+eGFR below 20 mL/min/1.73 m²: begin shared dialysis vs conservative care talks, document advance directives and surrogate in stages 4–5, and defer early dialysis if asymptomatic at GFR 10–15 (no benefit over starting at GFR 7) (pp. 1280, 1291, 1297)
+Symptomatic uremia develops: does the patient choose dialysis (or a time-limited trial when uremic delirium vs progressive dementia is uncertain) rather than conservative care (pp. 1291, 1294, 1296)?
+yes: Start dialysis (uremia takes 3–4 weeks to clear in a time-limited trial) -> if the patient later requests stopping dialysis, exclude depression and remediable burdens before honoring refusal (pp. 1291, 1296)
+no: Deliver comprehensive conservative kidney care with symptom relief and palliative support; nutritional therapy may add 6 to 12 dialysis-free months (p. 1294)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1289">p. 1289–1297</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; <a href="?chapter=99#p1577">Ch. 99 p. 1576–1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>; <a href="?chapter=83#ch83-harrison-burr">Harrison burr-cell note (22e pp. 440, 445–446)</a>; <a href="?chapter=83#ch83-harrison-oxalate">Harrison oxalate note (22e p. 2962)</a>; Harrison 22e pp. 2391, 2393–2394, 3304; <a href="https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf">KDIGO Anemia in CKD Guideline (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/33283264/">Cochrane Uremic Pruritus Review (2020)</a>.</p>

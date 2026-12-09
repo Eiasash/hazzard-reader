@@ -173,13 +173,10 @@ Inspect painful regions for erythema or edema, and palpate tender trigger points
 **Pain assessment and scale selection flow**
 
 ```flow
-Start with self-report of past-week pain range -> screen trauma and sleep (p. 1058)
-Intact cognition for numeric rating? (p. 1059)
-yes: Use vertical Numeric Rating Scale or FPS-R; avoid VAS (p. 1059)
-no: Try simple direct questions and ask caregivers (p. 1058)
-Adequate vision for color or thermometer scales? (p. 1059)
-yes: Use Iowa Pain Thermometer or Colored Analog Scale (p. 1059)
-no: Use a nonverbal observational pain scale and focused exam (p. 1058)
+Start with self-report of past-week pain range (even in mild-to-moderate cognitive impairment) and screen trauma, mood, and sleep (p. 1058)
+Can the patient reliably self-report pain using verbal, numeric, or visual scales (pp. 1058–1059)?
+yes: Use a validated older-adult self-report scale (avoid horizontal VAS): vertical Numeric Rating Scale, Faces Pain Scale–Revised, or — when vision is adequate — Iowa Pain Thermometer or Colored Analog Scale (p. 1059)
+no: Ask simple direct pain questions during movement, gather caregiver input, and use a nonverbal observational pain scale plus a focused physical exam (pp. 1058–1059)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1059</a> · <a href="?chapter=68#book-table-68-3">Table 68-3</a> · <a href="?chapter=68#book-table-68-4">Table 68-4</a> · <a href="?chapter=67#p1048">Ch. 67 p. 1048</a> · Harrison 22e ch. 382, p. 2938</p>
@@ -438,13 +435,10 @@ Psychological therapies reduce distress and disability in chronic pain. Support 
 **Spine and fracture intervention decision flow**
 
 ```flow
-Conservative care fails -> review imaging and localize spine pain (p. 1065)
-Radicular pain or stenosis without infection or coagulopathy? (p. 1065)
-yes: Consider lumbar ESI for weeks to months of relief (p. 1065)
-no: Do facet MB or SIJ block -> denervate if 80% relief (p. 1066)
-Acute painful osteoporotic VCF without coagulopathy, burst, or >66% height loss? (p. 1066)
-yes: Vertebroplasty or kyphoplasty may be considered (p. 1066)
-no: Avoid vertebral augmentation and continue conservative rehab (p. 1066)
+Conservative spine care fails -> correlate clinical localization with spine imaging and exclude active infection or coagulopathy (pp. 1065–1066)
+Is refractory pain due to an acute osteoporotic vertebral compression fracture (without burst fracture or >66% height loss) rather than degenerative radicular or axial spine pain (pp. 1065–1066)?
+yes: Vertebroplasty or kyphoplasty may be considered for refractory acute VCF pain (avoid augmentation if burst fracture, >66% height loss, or coagulopathy) (p. 1066)
+no: Match procedure to degenerative pain generator: consider lumbar ESI for radicular pain or spinal stenosis (weeks to months of relief); for axial facet or sacroiliac pain, perform diagnostic medial-branch or SIJ block -> radiofrequency denervation if >=80% relief (pp. 1065–1066)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1065">Hazzard pp. 1065–1068</a> · ASBMR Task Force 2019 · ACR 2026 · WHO 2023</p>

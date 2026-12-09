@@ -237,14 +237,10 @@ Ankle-foot orthoses (AFOs) prevent foot drop from dorsiflexor weakness. Plastic 
 **Mobility aid selection and cane use flow**
 
 ```flow
-Prescribe aid formally -> train patient and caregiver to prevent falls (p. 827)
-Unilateral support needed -> fit cane at wrist opposite weak leg (p. 827)
-Advance cane with weak leg -> stairs: uninvolved up, weak + cane down (p. 827)
-Non-weight-bearing -> pick-up walker; Parkinson -> 2-wheeled walker (p. 828)
-Cardiopulmonary disease needing seat -> rollator if brakes mastered (p. 828)
-Walking no longer safe or endurance too low? (p. 827)
-yes: Fit wheelchair with removable footrests -> avoid fixed footrests (p. 827)
-no: Reassess gait aid fit -> consider OT or PT home safety visit (p. 827)
+Prescribe assistive device formally, train patient and caregiver, and consider OT or PT home safety visit to prevent falls (pp. 827–828)
+Is ambulation still safe with adequate endurance for a gait aid (rather than requiring a wheelchair) (p. 827)?
+yes: Match gait aid to deficit: unilateral support uses a cane fitted at wrist opposite weak leg (advance with weak leg; stairs: uninvolved up, weak + cane down); non-weight-bearing needs a pick-up walker; Parkinson disease favors a 2-wheeled walker; cardiopulmonary disease needing a seat uses a 4-wheeled rollator if brakes are mastered (pp. 827–828)
+no: Fit wheelchair with removable swing-away footrests (avoid fixed footrests that cause transfer falls) (p. 827)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=55#p822">Hazzard p. 822–829</a>, <a href="?chapter=55#book-table-55-4">Table 55-4</a>, <a href="?chapter=55#book-table-55-5">Table 55-5</a>, <a href="https://www.gov.il/BlobFolder/policy/mr04-2009/he/files_circulars_mr_mr04_2009.pdf#page=6">MoH Circular 4/2009 §§7–10</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/42657476/">Richards et al. (Stroke 2026)</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/15794706/">Gregory &amp; Bickel (Phys Ther 2005)</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/21870119/">Bickel et al. (Eur J Appl Physiol 2011)</a>, Bradley &amp; Hernandez (<em>Am Fam Physician</em> 2011;84:405), Van Hook et al. (<em>Am Fam Physician</em> 2003;67:1717)</p>
@@ -611,7 +607,7 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ef77c3f440fa29a46ca59282"><span>2020 Q50</span> Painful hemiplegic shoulder</a> <a class="study-source-link" href="?chapter=55#p831" aria-label="8e teaching passage, p831">p831</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-de35ec8f8613614fad033467"><span>September 2024 Q36</span> Recognizing apraxia</a> <a class="study-source-link" href="?chapter=62#ch62-praxis" aria-label="Stroke Rehabilitation Clinician Handbook, p15">Handbook p15</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-de35ec8f8613614fad033467"><span>September 2024 Q36</span> Recognizing apraxia</a> <a class="study-source-link" href="?chapter=62#ch62-praxis" aria-label="Stroke Rehabilitation Clinician Handbook, Handbook p15">Handbook p15</a></p>
 
 <details class="study-self-check" data-check-key="55s:recall-1"><summary>How does the WHO ICF (2001) model differ from Nagi's 1960s disablement model?</summary>
 
@@ -721,8 +717,8 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Hip-fracture dislocation precautions by repair (From Ham's 8e, p. 140–141)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Femoral neck (usually arthroplasty) -&gt; precautions (Ham's 8e, p. 140–141)
-Intertrochanteric nail-screw -&gt; capsule spared, skip precautions (Ham's 8e, p. 140–141)
-Hold ~4–6 wk: abduction cushion, raised seat, dressing aids (Ham's 8e, p. 141)
-Analgesia ~30 min pre-therapy -&gt; prevent delirium (Ham's 8e, p. 141)</code></pre>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Give analgesia ~30 min pre-therapy to prevent delirium (Ham's 8e, p. 141)
+Femoral-neck arthroplasty (rather than capsule-sparing intertrochanteric nail-screw) (Ham's 8e, p. 140–141)?
+yes: Hold hip precautions ~4–6 wk: abduction cushion, raised seat, dressing aids (Ham's 8e, p. 140–141)
+no: Joint capsule spared; skip hip dislocation precautions (Ham's 8e, p. 140–141)</code></pre>
 </div>

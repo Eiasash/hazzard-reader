@@ -60,13 +60,10 @@ Age 65 does **not** end diabetes screening. The American Diabetes Association (A
 **Screening and discordant-test confirmation flow**
 
 ```flow
-Screen adults >65 with FPG or A1C every 2–3 years; yearly if high risk (p. 1561)
-Conditions shortening RBC survival -> A1C falsely low; test glucose directly (p. 1561)
-Prediabetes found -> consider 2-h OGTT for isolated postchallenge hyperglycemia (p. 1561)
-Asymptomatic abnormal test -> verify with two diagnostic tests (p. 1561)
-Two diagnostic tests concordant above cutoff? (p. 1561)
-yes: Confirm diabetes diagnosis (p. 1561)
-no: Repeat whichever test exceeded the diagnostic threshold (p. 1561)
+Screen adults >65 yr with FPG or A1C every 2–3 yr (yearly if high risk); test plasma glucose directly if conditions shorten RBC survival (falsely low A1C), and consider 2-h OGTT in prediabetes for isolated postchallenge hyperglycemia (p. 1561)
+In an asymptomatic patient with an abnormal initial test, verify with two diagnostic tests -> are both diagnostic tests concordant above the diabetes cutoff (p. 1561)?
+yes: Confirm diabetes diagnosis and individualize glycemic target by health tier (p. 1561)
+no: Discordant results: repeat whichever test exceeded the diagnostic threshold (p. 1561)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>, <a href="?chapter=99#book-table-99-2">Table 99-2</a>, <a href="?chapter=99#book-table-99-3">Table 99-3</a>) · Harrison 22e · ADA Standards of Care 2026 (§2) · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">Israeli Ministry of Health, Type 2 Diabetes (09.10.2024)</a></p>
@@ -744,7 +741,8 @@ Past-exam questions linked to this chapter (31): [June 2026 Q6](?chapter=bank&q=
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Metformin pause around contrast imaging (From Ham's 8e, p. 455)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Contrast imaging planned -&gt; assess baseline eGFR (Ham's 8e, p. 455)
-eGFR &lt;45 or intra-arterial -&gt; pause metformin beforehand (Ham's 8e, p. 455)
-Label cutoffs span 30 to &gt;45 -&gt; recheck eGFR (Ham's 8e, p. 455)</code></pre>
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Iodinated contrast imaging planned: assess baseline eGFR (Ham's 8e, p. 455)
+Is eGFR &lt;45 mL/min/1.73 m² or intra-arterial contrast planned (Ham's 8e, p. 455)?
+yes: Pause metformin beforehand (label cutoffs span 30 to &gt;45) -&gt; recheck eGFR before restarting (Ham's 8e, p. 455)
+no: Proceed with contrast and follow label renal monitoring guidance (Ham's 8e, p. 455)</code></pre>
 </div>

@@ -344,13 +344,10 @@ no: נמנעים מטיפול במחלה; חובה לתת מזון, נוזלים
 **סיווג תפקודי ובחירת מסגרת המשך גריאטרית**
 
 ```flow
-אשפוז בבית חולים כללי -> אין לסווג כסיעודי או כתשוש־נפש בירידה זמנית (חוזר מינהל רפואה 26/2010)
-בדיקת פוטנציאל שיקום -> כשיש פוטנציאל ושיתוף פעולה מפנים לשיקום, לא לסיעוד מורכב (חוזרי מינהל רפואה 4/2009 ו־4/2010)
-ללא פוטנציאל שיקום: טרכאוסטומיה בהנשמה ממושכת חודש לפחות ו־3 כישלונות גמילה -> מונשם ממושך (נוהל 0.2.1)
-עזרה חלקית בלבד ביומיום -> תשוש למשרד הרווחה, גם בדיאליזה או פצע דרגה 2 (נוהל 0.2.1)
-מטופל סיעודי או תשוש־נפש קבוע: האם מתקיים אחד משבעת מצבי סיעוד מורכב (נוהל 0.2.1 וחוזר מינהל רפואה 4/2010)?
-yes: סיעודי־מורכב במימון קופת חולים והשתתפות עצמית, כגון פצע דרגה 3 או 4 או דיאליזה (חוזר מינהל רפואה 4/2010)
-no: סיעודי או תשוש־נפש רגיל; למימון קוד נדרש אישור הגריאטר המחוזי (חוזר מינהל רפואה 20/2009)
+אשפוז בבית חולים כללי: אין לקבוע סיווג קבוע בירידה זמנית (חוזר מינהל רפואה 26/2010) -> כשיש פוטנציאל שיקום ושיתוף פעולה מפנים לשיקום גריאטרי (חוזרים 4/2009 ו־4/2010), ובעזרה חלקית בלבד ביומיום מסווגים כתשוש למשרד הרווחה גם בדיאליזה או פצע דרגה 2 (נוהל 0.2.1)
+ללא פוטנציאל שיקום במטופל סיעודי או תשוש־נפש קבוע: האם מתקיים מצב סיעוד מורכב או הנשמה ממושכת (נוהל 0.2.1 וחוזר מינהל רפואה 4/2010)?
+yes: אשפוז במימון קופת חולים: סיעודי־מורכב באחד משבעת המצבים עם השתתפות עצמית (כגון פצע לחץ דרגה 3–4 או דיאליזה, חוזר 4/2010), או מונשם ממושך (טרכאוסטומיה חודש לפחות ו־3 כישלונות גמילה, נוהל 0.2.1)
+no: סיעודי או תשוש־נפש רגיל; לסיוע במימון משרד הבריאות (קוד) נדרש אישור ועדת סיווג והגריאטר המחוזי (חוזר מינהל רפואה 20/2009)
 ```
 
 <p class="section-sources" dir="rtl" lang="he">מקורות: <a href="?chapter=law#law-complex-nursing">נוהל 0.2.1 מהדורה 5 (01.11.2019) וחוזר מינהל רפואה 4/2010 (סעיפים 4–8)</a> · <a href="?chapter=law#law-care-classification">שינוי סטטוס בקוד — נוהל 3.4.2 (סעיפים 3.5, 6.6)</a> · חוזר מינהל רפואה 26/2010 (סעיפים 5.1–5.4) · חוזר 4/2009 (סעיפים 7, 10.4, 12.1) · חוזר 20/2009 ונוהל 01-09 (סעיפים 3.5, 11.3, 14.2.2, 16.1 ונספח ד׳) · חוזר המנהל הכללי 8/2018 (בתוקף מ־08.04.2018; מחליף את 24/2005) · נוהל 0.4.4 מהדורה 3 (01.08.2019, סעיף 6) · <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">דוח מבקר המדינה (יוני 2026)</a> · המלצות ועדת דורון (מאי 2025)</p>
@@ -535,31 +532,31 @@ title: קושי תפקודי ומגורים במוסד לפי גיל (%)
 
 ## Test yourself
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-25977eff884454c1df2ec0a8"><span>2020 Q61</span> אפשרויות חתימה על ייפוי כוח רפואי, מתמשך וחוק החולה הנוטה למות</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="סעיף 32ו">סעיף 32טו</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-25977eff884454c1df2ec0a8"><span>2020 Q61</span> אפשרויות חתימה על ייפוי כוח רפואי, מתמשך וחוק החולה הנוטה למות</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="סעיף 32טו">סעיף 32טו</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-46770db589a259ce0b35d4b0"><span>2020 Q66</span> מתי מופעל מיופה כוח מתמשך רפואי</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח מתמשך">סעיף 32יט</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-46770db589a259ce0b35d4b0"><span>2020 Q66</span> מתי מופעל מיופה כוח מתמשך רפואי</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח מתמשך, סעיף 32יט">סעיף 32יט</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-30ca809d5327e7a3f40fa96f"><span>דצמבר 2021 Q22</span> הפעלת מיופה כוח מתמשך רפואי בדליריום לעומת ליקוי שמיעה</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח מתמשך">סעיף 32יט</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-30ca809d5327e7a3f40fa96f"><span>דצמבר 2021 Q22</span> הפעלת מיופה כוח מתמשך רפואי בדליריום לעומת ליקוי שמיעה</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח מתמשך, סעיף 32יט">סעיף 32יט</a></p>
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-2a733ae05cc2358d92d04f65"><span>דצמבר 2021 Q3</span> מי מוסמך לערוך תעודת רופא למינוי אפוטרופוס</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-34851c7f12c60ea021445215"><span>יוני 2022 Q5</span> בחירת המסמך המשפטי להפעלה לטרכאוסטומיה בטיפול נמרץ</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח מתמשך">סעיף 32ב</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-34851c7f12c60ea021445215"><span>יוני 2022 Q5</span> בחירת המסמך המשפטי להפעלה לטרכאוסטומיה בטיפול נמרץ</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח מתמשך, סעיף 32ב">סעיף 32ב</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-2420c29631c2ef60e0dcfac5"><span>מאי 2024 Q15</span> הפעלה דחופה של ייפוי כוח מתמשך לניקוז דימום סובדורלי</a> <a class="study-source-link" href="?chapter=law#law-patient-14b" aria-label="הפעלה דחופה">הנחיית 2023</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-2420c29631c2ef60e0dcfac5"><span>מאי 2024 Q15</span> הפעלה דחופה של ייפוי כוח מתמשך לניקוז דימום סובדורלי</a> <a class="study-source-link" href="?chapter=law#law-patient-14b" aria-label="הפעלה דחופה, הנחיית 2023">הנחיית 2023</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-e72e8a76b8db84bd613defc5"><span>ספטמבר 2024 Q38</span> ייפוי כוח מתמשך שטרם הופעל מול הנחיות מקדימות לכריתת גפה</a> <a class="study-source-link" href="?chapter=law#law-patient-14b" aria-label="סעיף 14ב">סעיף 14ב(ה)</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-e72e8a76b8db84bd613defc5"><span>ספטמבר 2024 Q38</span> ייפוי כוח מתמשך שטרם הופעל מול הנחיות מקדימות לכריתת גפה</a> <a class="study-source-link" href="?chapter=law#law-patient-14b" aria-label="סעיף 14ב(ה)">סעיף 14ב(ה)</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-7425037b62dd263eb00a7790"><span>יוני 2025 Q91</span> אפשרויות עריכת ייפוי כוח רפואי לבגיר כשיר</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח רפואי">סעיף 32טו</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-7425037b62dd263eb00a7790"><span>יוני 2025 Q91</span> אפשרויות עריכת ייפוי כוח רפואי לבגיר כשיר</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח רפואי, סעיף 32טו">סעיף 32טו</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-ecd64ab60c729ac9474151bc"><span>יוני 2026 Q46</span> הפעלת ייפוי כוח מתמשך בניתוח דחוף לדימום סובדורלי</a> <a class="study-source-link" href="?chapter=law#law-patient-14b" aria-label="הפעלה דחופה">הנחיית 2023</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-ecd64ab60c729ac9474151bc"><span>יוני 2026 Q46</span> הפעלת ייפוי כוח מתמשך בניתוח דחוף לדימום סובדורלי</a> <a class="study-source-link" href="?chapter=law#law-patient-14b" aria-label="הפעלה דחופה, הנחיית 2023">הנחיית 2023</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-9356163afe4cd0cf36ad01a6"><span>2020 Q21</span> חולה נוטה למות עם ייפוי כוח וסינקופה עקב חסם הולכתי</a> <a class="study-source-link" href="?chapter=law#law-dying-15" aria-label="חוק החולה הנוטה למות">חוק הנוטה למות</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-9356163afe4cd0cf36ad01a6"><span>2020 Q21</span> חולה נוטה למות עם ייפוי כוח וסינקופה עקב חסם הולכתי</a> <a class="study-source-link" href="?chapter=law#law-dying-15" aria-label="חוק הנוטה למות">חוק הנוטה למות</a></p>
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-5ad0bdc999886ea23dd577f8"><span>2020 Q64</span> חולה נוטה למות כשיר בדיאליזה המבקש שלא להאריך חיים</a> <a class="study-source-link" href="?chapter=law#law-dying-15" aria-label="סעיף 15">סעיף 15</a></p>
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-1491a19270cfe5e385a4c663"><span>דצמבר 2021 Q8</span> מסירת מידע רפואי ועדים בייפוי כוח לפי חוק החולה הנוטה למות</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-4f69e7c2f0d4c3517a8f1e6b"><span>דצמבר 2021 Q33</span> חולה נוטה למות באי־ספיקת לב סופנית עם ייפוי כוח וסינקופה</a> <a class="study-source-link" href="?chapter=law#law-dying-15" aria-label="חוק החולה הנוטה למות">חוק הנוטה למות</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-4f69e7c2f0d4c3517a8f1e6b"><span>דצמבר 2021 Q33</span> חולה נוטה למות באי־ספיקת לב סופנית עם ייפוי כוח וסינקופה</a> <a class="study-source-link" href="?chapter=law#law-dying-15" aria-label="חוק הנוטה למות">חוק הנוטה למות</a></p>
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-09467962fb342d44fd6b55fc"><span>דצמבר 2021 Q95</span> ייפוי כוח שפג תוקפו ואפוטרופוס מדינה בחולה נוטה למות לא כשירה</a></p>
 

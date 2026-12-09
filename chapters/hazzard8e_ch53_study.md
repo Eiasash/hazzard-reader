@@ -108,13 +108,12 @@ Hemiarthroplasty replaces only the femoral head, whereas **total hip arthroplast
 **Occult fracture evaluation and surgical repair flow**
 
 ```flow
-Fall onto hip -> check pain, shortening, external rotation, weight bearing (p. 794)
-Nondisplaced fracture may allow walking -> test pain on gentle leg rolling (p. 794)
-Negative plain radiographs with pain -> obtain MRI (more sensitive than CT) (p. 794)
-Nondisplaced fracture -> treat with non-weight bearing or in situ fixation (p. 794)
-Displaced femoral neck -> usually arthroplasty due to medial circumflex risk (p. 794)
-Intertrochanteric fracture -> internal fixation via redundant blood supply (p. 794)
-After surgical repair -> allow weight bearing as tolerated (p. 794)
+Fall onto hip: assess pain, shortened externally rotated leg, inability to bear weight, or pain on gentle leg rolling (nondisplaced fractures may still walk) (p. 794)
+Obtain plain hip radiographs; if negative despite clinical suspicion and pain, perform MRI (more sensitive than CT) to detect occult fracture (p. 794)
+Confirmed fracture is intracapsular femoral neck (rather than extracapsular intertrochanteric or subtrochanteric) (p. 794)?
+yes: Femoral-neck fracture: if nondisplaced, treat with in situ fixation (or non-weight bearing) to prevent displacement; if displaced, medial circumflex vascular risk favors arthroplasty (hemiarthroplasty or total hip replacement in active patients) (p. 794)
+no: Intertrochanteric (plentiful redundant blood supply) or subtrochanteric (within 5 cm below lesser trochanter): perform internal fixation with hip plate and screw or intramedullary hip screw (p. 794)
+After surgical repair (arthroplasty or internal fixation), allow immediate weight bearing as tolerated (p. 794)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794–795</a> · <a href="?chapter=53#book-figure-53-2">Figure 53-2</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> · <a href="https://doi.org/10.1056/NEJMoa1906190">HEALTH Investigators, <em>N Engl J Med</em> 2019</a> · <a href="https://www.aaos.org/globalassets/quality-and-practice-resources/hip-fractures-in-the-elderly/hipfxcpg.pdf">American Academy of Orthopaedic Surgeons (AAOS) 2021</a></p>
@@ -309,11 +308,10 @@ During coronavirus disease 2019 (COVID-19), patients with active respiratory sym
 **Multidisciplinary discharge and care-transition flow**
 
 ```flow
-Before discharge -> assess mobility, nursing needs, home layout, and support (p. 798)
-Multistory home -> ensure stairs, ground-floor setup, caregiver, or one-floor stay (p. 798)
-Obtain OT or PT home evaluation -> align home setup and caregiver readiness (p. 798)
-Discharge home if functional with strong support -> else acute or subacute rehab (p. 798)
-Before transfer -> send detailed consult note to prevent transition errors (p. 798)
+Before discharge: perform multidisciplinary assessment of mobility, medical/nursing needs, home layout (stairs, ground-floor setup, caregiver, or single-floor stay), and OT/PT home evaluation (p. 798)
+High post-surgery function with capable family and strong home support for safe discharge home (p. 798)?
+yes: Discharge directly home with caregiver preparation and coordinated outpatient follow-up (p. 798)
+no: Transfer to acute inpatient rehabilitation or subacute skilled nursing facility -> send detailed geriatric handoff note immediately before transfer to prevent transition errors (p. 798)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=53#p798">Hazzard p. 798–799</a>, <a href="?chapter=53#p801">801–802</a></p>

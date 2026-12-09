@@ -40,12 +40,11 @@ Systemic inflammatory causes include ankylosing spondylitis, psoriatic arthritis
 **Back pain duration and recovery timeline**
 
 ```flow
-Acute back pain (< 4 weeks) -> subacute (4 to 12 weeks) -> chronic (> 3 months; some define > 6 months) (p. 1630)
-Older-adult low back pain is typically recurrent or episodic rather than constant (p. 1630)
-Vertebral and sacral compression fracture pain typically resolves in 4 to 6 weeks (p. 1631)
-50% of younger-adult sciatica resolves within 6 weeks; abrupt older-adult sciatica behaves similarly (p. 1632)
-Symptom duration > 6 weeks is an ACR red flag for systemic disease (p. 1636)
-After a vertebral fracture, over 20% of patients sustain another fracture within 5 years (p. 1631)
+Weeks 0–4 (acute low back pain; typically recurrent or episodic in older adults): start conservative care unless immediate red flags appear (p. 1630)
+Weeks 4–6 expected recovery milestone: osteoporotic vertebral or sacral compression fracture pain typically resolves in 4–6 wk (>20% sustain another fracture within 5 yr), and ~50% of abrupt sciatica resolves within 6 wk (pp. 1631–1632)
+Pain persisting beyond 6 weeks (entering 4–12 wk subacute phase, >3 mo chronic) (pp. 1630, 1636)?
+yes: Treat duration >6 weeks as an ACR red flag for possible systemic disease and re-evaluate for tumor, infection, or fracture (p. 1636)
+no: Recovery on expected benign timeline; focus on episodic recurrence and secondary osteoporotic fracture prevention (pp. 1630–1631)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1630</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO Chronic Primary LBP Guideline, 2023</a>.</p>
@@ -225,13 +224,10 @@ Never diagnose back pain from imaging alone because degenerative findings are ub
 **Back pain diagnostic and red-flag flow**
 
 ```flow
-Rely on history, observation, and spine-hip exam -> avoid routine imaging due to false positives (p. 1633)
+Rely on history, observation, and spine-hip exam; avoid routine imaging due to false positives (p. 1633)
 Any ACR red flag (age > 70, cancer, fever, steroid use, progressive deficit, or duration > 6 weeks) (p. 1636)?
-yes: Screen with CBC and ESR/CRP if tumor or infection suspected, plus targeted x-ray or urgent MRI/CT (p. 1635)
-no: Assess postural triggers and lower-limb L4-S1 motor and hip exam (p. 1634)
-Leg pain provoked by standing or walking and eased by sitting or flexion (p. 1632)?
-yes: Lumbar spinal stenosis -> separate from vascular claudication (bicycle vs treadmill) and confirm with MRI (p. 1636)
-no: Lying-to-sitting pain suggests mechanical pain; groin pain, limp, or limited internal rotation favors hip disease (p. 1634)
+yes: Screen with CBC and ESR/CRP if tumor or infection suspected, plus targeted radiograph or urgent MRI/CT (p. 1635)
+no: Perform postural, L4–S1 motor, and hip exam: standing/walking leg pain eased by sitting or flexion suggests lumbar spinal stenosis (separate from vascular claudication via bicycle vs treadmill; confirm with MRI); lying-to-sitting pain favors mechanical pain; groin pain, limp, or limited internal rotation favors hip disease (pp. 1632, 1634, 1636)
 ```
 
 ```chart
@@ -327,14 +323,10 @@ Screen for coexisting knee, hip, hand, spine, or neuropathic pain. Treat depress
 **Back pain and stenosis management flow**
 
 ```flow
-Begin multimodal nonpharmacologic care and PT/OT (strengthening, balance, mobility aids) (p. 1637)
-Avoid complete bed rest and long-term bracing to prevent muscle weakness and disuse osteoporosis (p. 1638)
+Begin multimodal nonpharmacologic care and PT/OT (strengthening, balance, mobility aids), avoiding complete bed rest and long-term bracing to prevent muscle weakness and disuse osteoporosis (pp. 1637–1638)
 Acute osteoporotic vertebral compression fracture (p. 1638)?
-yes: Use cautious analgesics, optional 2- to 4-week calcitonin, and antiresorptive therapy; reserve augmentation for refractory pain (p. 1638)
-no: For lumbar spinal stenosis, continue PT and cautious analgesics; epidural steroid trials show inconsistent results (p. 1639)
-Moderate-to-severe neurogenic claudication failing maximal conservative care (p. 1639)?
-yes: Consider surgical decompression (best outcomes with good baseline health and low cardiovascular comorbidity) (p. 1639)
-no: Modify movement triggers, treat mood comorbidity, and maintain a 5-element therapeutic alliance (p. 1640)
+yes: Use cautious analgesics, optional 2- to 4-week calcitonin, and secondary antiresorptive therapy; reserve vertebral augmentation for refractory pain (p. 1638)
+no: For lumbar spinal stenosis or mechanical back pain, continue PT, cautious analgesics, trigger modification, mood care, and a 5-element therapeutic alliance (epidural steroid trials show inconsistent results) -> if moderate-to-severe neurogenic claudication fails maximal conservative care, consider surgical decompression (best outcomes with good baseline health and low cardiovascular comorbidity) (pp. 1639–1640)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1637">Hazzard pp. 1637–1641</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/30677181/">American Society for Bone and Mineral Research (ASBMR) Task Force, 2019</a>; <a href="https://www.who.int/publications/i/item/9789240081789">WHO Chronic Primary LBP Guideline, 2023</a>; American Geriatrics Society (AGS) Beers Criteria 2023; Harrison 22e pp. 126, 128, 3310; Friedly et al. N Engl J Med 2014; Weinstein et al. 2006/2008; Lurie et al. 2015.</p>
