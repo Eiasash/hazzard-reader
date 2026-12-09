@@ -829,7 +829,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v571</small>
+  <small id="settingsVersion">Version v572</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -1588,7 +1588,10 @@ function hidePanel(){
   $('#readerDebug').open=false;panel.removeAttribute('aria-modal');setUnderlyingInert(false,false);
   document.body.classList.remove('nav-page-open');const cards=$('#flashcardView');if(cards)cards.hidden=true;document.body.classList.remove('flashcards-open');
   if(notebookRemovedHighlights.size||notebookRemovedAnswerHighlights.size||notebookRemovedErrorNotes.size)notebookCache=null;
-  notebookRemovedHighlights.clear();if(panel.open)panel.close();anchor?.setAttribute('aria-expanded','false');syncTabs();
+  notebookRemovedHighlights.clear();if(panel.open)panel.close();
+  for(const pane of panel.querySelectorAll(':scope > [data-pane]:not([hidden])'))pane.hidden=true;
+  delete panel.dataset.currentPane;
+  anchor?.setAttribute('aria-expanded','false');syncTabs();
   if(focusAfterPanelClose){
     const target=focusAfterPanelClose;focusAfterPanelClose=null;
     requestAnimationFrame(()=>{if(target?.isConnected&&!target.closest('[hidden],[inert]'))target.focus({preventScroll:true});});
@@ -2371,6 +2374,11 @@ function handleTab(button){
       window.scrollTo(0,0);$('#chapterSearch').focus({preventScroll:true});return;
     }
     router.go(tabRoots.chapters);return;
+  }
+  if(tab==='tools'){
+    // A saved Settings visit can name a subsection, including What's new in older releases.
+    const rootOpen=panel.open&&panel.dataset.currentPane==='tools'&&!settingsPage.hidden&&!settingsPage.classList.contains('settings-subpage');
+    router.go(tabRoots.tools,{force:!rootOpen});return;
   }
   if(tab==='practice'||tab==='home'){router.go(tabRoots[tab]);return;}
   const visit=currentTab!==tab?tabVisits[tab]:null;
@@ -7659,24 +7667,27 @@ function leaveRoute(){
   history.replaceState({...history.state,hazzardSurfaceY:tabSurface()?.scrollTop||0,hazzardReaderY:readerScroll.scrollTop,hazzardWindowY:scrollY,hazzardReadingAnchor:readingReturnAnchor()},'');
   clearBookHint?.();
 }
-async function loadArticle(id,force=false,isCurrent=null){
+async function loadArticle(id,force,isCurrent,superseded){
   const nextKey='stage-a-highlights-v1:'+id,raw=localStorage.getItem(nextKey);
   if(force)evictCachedArticle(id);
   const cached=force?null:articleCache.get(id);
   const reusable=cached&&cached.saved===raw;
   if(cached&&!reusable)evictCachedArticle(id);
   const readingRoute=/^(?:\d+s?|laws?|articles)$/.test(id)&&(!manifestLoaded||manifestChapters.some(c=>String(c.number)===id||String(c.number)===id.replace(/s$/,'')));
-  const [next,metadata]=await Promise.all([
+  const loading=Promise.all([
     reusable?cached.copy:chapterArticle(id,true),
     !reusable&&readingRoute?Promise.all([
       chapterMarkUnits(id),emptyProvenance,
       (/^\d+s?$/.test(id) ? HazzardEvidence.forChapter(id).then(ref=>ref.highlightAliases??readingJSON('data/highlight-aliases.json')) : readingJSON('data/highlight-aliases.json')).catch(()=>null)
     ]).catch(()=>null):null
   ]);
-  if(isCurrent&&!isCurrent())return;
+  // Abandon the wait, not the shared fetch, when Back or another tab wins before mounting.
+  const prepared=await Promise.race([loading,superseded]);
+  if(!isCurrent())return;
+  const [next,metadata]=prepared;
   let reading=readingRoute&&!next.dataset.notLoaded;
   if(reading&&metadata&&next.querySelector('[data-claim]')){
-    metadata[1]=await readingJSON('data/verification-registry.json').catch(()=>emptyProvenance);
+    metadata[1]=await Promise.race([readingJSON('data/verification-registry.json').catch(()=>emptyProvenance),superseded]);
     if(isCurrent&&!isCurrent())return;
   }
   if(reading&&!reusable&&!metadata){
@@ -7834,7 +7845,7 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
   },true);
   return {on,hides,sync,requested};
 })();
-async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
+async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   loadingRoute=true;scrollIntentUntil=0;clearTimeout(placeTimer);
   try{
   const priorURL=activeURL;
@@ -7867,7 +7878,7 @@ async function renderRoute(url,state,back,isCurrent,force=false,snap=null){
   if(!opensOnHome&&!stats){
     const sourceChanged=(routeChapter==='laws'||routeChapter==='articles')&&(url.searchParams.get('lawCard')||'')!==(copy.dataset.lawSource||'');
     const drugChanged=routeChapter==='drugs'&&mountedId==='drugs'&&copy.dataset.drugRoute!==HazzardDrugs.routeKey(url.searchParams);
-    if(mountedId!==routeChapter||force||sourceChanged||drugChanged)await loadArticle(routeChapter,force||sourceChanged||drugChanged,isCurrent);
+    if(mountedId!==routeChapter||force||sourceChanged||drugChanged)await loadArticle(routeChapter,force||sourceChanged||drugChanged,isCurrent,superseded);
   }
   if(!isCurrent())return;
   const panelName=launchParams.get('panel')||(stats?null:screen[1]);

@@ -1,17 +1,21 @@
 /* One URL describes the visible surface. Unified session trail powers Back, Forward and browser history. */
 window.HazzardRouter=(()=>{
   let activate,leave,capture,tail=Promise.resolve(),generation=0,traversing=false,failedURL='';
+  let rendering=false,supersedeLoad;
   const TRAIL_KEY='hazzard-nav-trail:'+location.pathname;
   const MAX_ENTRIES=100;
   function makeId(){return 't'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
   let trail={sessionId:makeId(),cursor:0,entries:[]};
-  try{
-    const saved=JSON.parse(sessionStorage.getItem(TRAIL_KEY)||'null');
-    if(saved&&typeof saved.sessionId==='string'&&Array.isArray(saved.entries)&&saved.entries.length&&Number.isInteger(saved.cursor)){
-      trail=saved;
-      trail.cursor=Math.max(0,Math.min(trail.entries.length-1,trail.cursor));
-    }
-  }catch{}
+  function readTrail(){
+    try{
+      const saved=JSON.parse(sessionStorage.getItem(TRAIL_KEY)||'null');
+      if(saved&&typeof saved.sessionId==='string'&&Array.isArray(saved.entries)&&saved.entries.length&&Number.isInteger(saved.cursor)){
+        trail=saved;
+        trail.cursor=Math.max(0,Math.min(trail.entries.length-1,trail.cursor));
+      }
+    }catch{}
+  }
+  readTrail();
   function persistTrail(){
     try{sessionStorage.setItem(TRAIL_KEY,JSON.stringify(trail));}catch{}
     dispatchEvent(new CustomEvent('hazzard-trail-change',{detail:{canBack:canBack(),canForward:canForward(),cursor:trail.cursor,length:trail.entries.length}}));
@@ -112,14 +116,24 @@ window.HazzardRouter=(()=>{
   }
   function render(url,state,back=false,force=false,snapshot=null){
     const request=++generation;
+    supersedeLoad?.();
+    const superseded=new Promise(resolve=>{supersedeLoad=resolve;});
+    const run=async()=>{
+      if(request===generation)await activate(url,state,back,()=>request===generation,force,snapshot,superseded);
+    };
     failedURL='';signalBusy(true);
-    tail=tail.catch(()=>{}).then(()=>{
-      if(request===generation)return activate(url,state,back,()=>request===generation,force,snapshot);
-    }).catch(error=>{
+    // Paint an idle history traversal in this turn. Shared chapter mounts still run in order.
+    const previous=rendering?tail:null;
+    rendering=true;
+    const work=previous?previous.then(run):run();
+    const finished=work.catch(error=>{
       if(request!==generation)return;
       failedURL=url.href;
       document.dispatchEvent(new CustomEvent('reader-route-error',{detail:error}));
-    }).finally(()=>{if(request===generation)signalBusy(false);});
+    }).finally(()=>{
+      if(request===generation){rendering=false;supersedeLoad=null;signalBusy(false);}
+    });
+    if(request===generation)tail=finished;
     return tail;
   }
   function askToLeaveExam(url,back=false){
@@ -181,21 +195,21 @@ window.HazzardRouter=(()=>{
   function start(onRoute,onLeave,onCapture){
     activate=onRoute;leave=onLeave;capture=onCapture;
     ensureInitialEntry();
-    addEventListener('popstate',()=>{
+    function restoreEntry(fromCache){
       const url=new URL(location.href);
-      if(askToLeaveExam(url,true)){traversing=false;return;}
-      if(!traversing&&trail.entries[trail.cursor]){
-        saveCurrentSnapshot(trail.entries[trail.cursor].url);
-      }
-      traversing=false;
+      if(!fromCache&&askToLeaveExam(url,true)){traversing=false;return;}
+      if(fromCache)readTrail();
       const ref=history.state?.hazzardTrail;
+      const outgoing=trail.entries[trail.cursor];
+      if(!fromCache&&!traversing&&outgoing&&outgoing.id!==ref?.id)saveCurrentSnapshot(outgoing.url);
+      traversing=false;
       let snap=history.state?.hazzardSnapshot||null;
       if(ref&&ref.sessionId===trail.sessionId){
         const idx=trail.entries.findIndex(e=>e.id===ref.id);
         if(idx>=0){
           trail.cursor=idx;
           snap=trail.entries[idx].snapshot||snap;
-        }else if(Number.isInteger(ref.index)&&ref.index>=0&&ref.index<trail.entries.length){
+        }else if(trail.entries[ref.index]?.url===url.href){
           trail.cursor=ref.index;
           snap=trail.entries[ref.index].snapshot||snap;
         }
@@ -208,7 +222,13 @@ window.HazzardRouter=(()=>{
       }
       persistTrail();
       render(url,history.state,true,false,snap);
+    }
+    addEventListener('pagehide',event=>{
+      // BFCache freezes this DOM; keep its current reading position and open groups for restoration.
+      if(event.persisted&&!rendering)saveCurrentSnapshot(location.href);
     });
+    addEventListener('popstate',()=>restoreEntry(false));
+    addEventListener('pageshow',event=>{if(event.persisted)restoreEntry(true);});
     document.addEventListener('click',event=>{
       const link=event.target.closest?.('a[href]');
       if(!link||link.classList.contains('study-abbr')||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||
