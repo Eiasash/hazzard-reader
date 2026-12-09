@@ -782,13 +782,15 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
     </section>
 
   </div>
+  <section id="homeStartChapters" hidden aria-labelledby="homeStartHeading"><h2 id="homeStartHeading">Start with a high-yield chapter</h2><ol></ol></section>
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
   <nav class="home-shortcuts" aria-label="Find study material"><a id="homeChapters" href="?tab=chapters" aria-label="Browse chapters"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg><span>Chapters</span></a><a id="homeWeakest" href="?stats=1#stats-weak" data-home-experienced hidden aria-label="Weakest topics"><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 16v-5M12 16V8M17 16v-2"/></svg><span>Weakest</span></a><a href="?chapter=bank" data-home-experienced hidden><svg class="home-shortcut-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><span>Questions</span></a></nav>
   <div class="home-progress-card"><a class="home-coverage" id="homeCoverage" hidden href="?stats=1"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span class="home-bars-title">Exam progress</span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5c2.5-1 5.5-1 8 .5v13c-2.5-1.5-5.5-1.5-8-.5zM20 5.5c-2.5-1-5.5-1-8 .5v13c2.5-1.5 5.5-1.5 8-.5z"/></svg><span>Book chapters</span><span id="homeReadCount">…</span><span class="home-meter" id="homeRead" role="progressbar" aria-label="Book chapters read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Summaries</span><span id="homeStudiedCount">…</span><span class="home-meter" id="homeStudied" role="progressbar" aria-label="Summaries read" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></a><span id="homeStatusLink" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span id="homeStatus" role="status"></span></span></div>
   <p class="meta" id="homeExamPace" hidden></p>
+  <a id="homeSetExamDate" href="?tab=settings&amp;panel=exam-date" hidden>Set an exam date for your countdown <span aria-hidden="true">›</span></a>
   <button type="button" id="homeRetry" hidden>Retry study progress</button>
   <p class="home-foot"><a id="homeBackup" hidden href="?tab=settings&amp;panel=backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="homeBackupLabel">Backup</span></a></p>
-  <div class="home-help"><a id="homeGuide" href="guide.html">How to use this site</a><a id="whatsNewButton" href="?home=1&amp;panel=whatsNew">What’s new</a></div>
+  <div class="home-help"><span class="home-guide-line"><span id="homeGuideIntro" hidden>Read, practise, then review.</span> <a id="homeGuide" href="guide.html">How to use this site</a></span><a id="whatsNewButton" href="?home=1&amp;panel=whatsNew">What’s new</a></div>
 </div>
 <div id="library" class="page" hidden="">
 
@@ -827,7 +829,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <button class="quiet panel-back" data-panel="tools" id="panelBack" hidden aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Back to settings</button>
 <p id="highlightStorageStatus" class="meta" role="status" hidden></p>
 <section data-pane="tools" data-title="Settings">
-  <small id="settingsVersion">Version v563</small>
+  <small id="settingsVersion">Version v564</small>
   <div class="settings-controls">
     <span class="settings-label">Text size</span><div id="sizeChoices" role="group" aria-label="Text size"><button data-size="small" aria-label="Small" title="Small" aria-pressed="true">A</button><button data-size="medium" aria-label="Medium" title="Medium" aria-pressed="false">A</button><button data-size="large" aria-label="Large" title="Large" aria-pressed="false">A</button></div>
     <span class="settings-label" id="fontLabel">Font</span><div id="fontChoices" role="group" aria-labelledby="fontLabel"><button type="button" data-font="noto" aria-pressed="true">Noto Sans</button><button type="button" data-font="inter" aria-pressed="false">Inter</button></div>
@@ -1205,7 +1207,8 @@ chapterHeader.innerHTML='<div class="chapter-heading" role="heading" aria-level=
 const skipLink=document.createElement('a');skipLink.id='skipToContent';skipLink.className='skip-link';skipLink.href='#copy';skipLink.textContent='Skip to reading text';
 skipLink.onclick=e=>{e.preventDefault();const target=currentPrimaryScroller()||copy;if(target){if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}};
 chapterHeader.prepend(skipLink,navBack,libraryHeader,flashHeader);
-chapterHeader.append(fab,navForward);document.body.prepend(chapterHeader);
+const readerConnection=document.createElement('div');readerConnection.id='readerConnection';readerConnection.hidden=true;readerConnection.setAttribute('role','status');
+chapterHeader.append(fab,navForward,readerConnection);document.body.prepend(chapterHeader);
 const infoButton=document.createElement('button');infoButton.id='chapterInfoButton';infoButton.type='button';infoButton.textContent='Printed table notes';infoButton.hidden=true;$('[data-pane="contents"]').append(infoButton);
 function syncLibraryHeader(){
   const page=currentView==='desk'?'home':currentView==='library'?'chapters':currentView==='reader'&&copy.dataset.chapterId==='drugs'&&!statisticsTitle?'drugs':'';
@@ -1590,7 +1593,7 @@ function closePanel(){
   else{hidePanel();syncTabs();syncMarkingUI();updateStorageNotice()}
 }
 const settingsPage=$('[data-pane="tools"]');
-const settingsParts=new Map();
+const settingsParts=new Map([['exam-date',$('.settings-exam-date')]]);
 const backupPart=$('[data-pane="backup"]'),settingsBackup=document.createElement('details'),backupSummary=document.createElement('summary');
 settingsBackup.className='settings-group';settingsBackup.id='settingsBackup';backupSummary.textContent='Backup';
 settingsBackup.append(backupSummary,backupPart);settingsPage.append(settingsBackup);
@@ -1715,8 +1718,8 @@ function displayPane(name,snap=null){
     if(debug){settingsMore.open=true;advanced.open=true;}
     $('#readerDebug').open=debug||section===$('#readerDebug');
     const backupGroup=settingsParts.get('backup');if(backupGroup){backupGroup.open=section===backupGroup;backupGroup.querySelector('[data-pane]').hidden=!backupGroup.open;}
-    if(section||debug)sectionTitle.textContent=debug?'Diagnostics':section.querySelector(':scope>summary')?.textContent||'Settings';
-    if(section){section.open=true;const child=section.querySelector('[data-pane]');if(child)child.hidden=false;requestAnimationFrame(()=>{
+    if(section||debug)sectionTitle.textContent=debug?'Diagnostics':section.querySelector(':scope>summary,:scope>label')?.textContent||'Settings';
+    if(section){if(section.tagName==='DETAILS')section.open=true;const child=section.querySelector('[data-pane]');if(child)child.hidden=false;requestAnimationFrame(()=>{
       section.scrollIntoView({block:'start'});
       for(let host=section.parentElement;host;host=host.parentElement)scrollPositions.set(host,{y:host.scrollTop,from:host.scrollTop});
       scrollPositions.set(document.scrollingElement,{y:scrollY,from:scrollY});setHeaderHidden(false);
@@ -5200,7 +5203,7 @@ function syncHeaderHeight(entries){
   if(!routeHeaderReady)return;
   const entryH=Array.isArray(entries)&&entries[0]?.borderBoxSize?.[0]?.blockSize;
   const h=Math.round(Number.isFinite(entryH)?entryH:chapterHeader.offsetHeight);
-  if(h>0&&h!==lastHeaderHeight){lastHeaderHeight=h;document.documentElement.style.setProperty('--active-header-height',h+'px');}
+  if(h>0&&h!==lastHeaderHeight){lastHeaderHeight=h;document.documentElement.style.setProperty('--active-header-height','calc('+h+'px + var(--reader-offline-band,0px))');}
 }
 new ResizeObserver(entries=>syncHeaderHeight(entries)).observe(chapterHeader);
 new ResizeObserver(entries=>{const entryH=entries[0]?.borderBoxSize?.[0]?.blockSize;const h=Math.round(Number.isFinite(entryH)?entryH:findBar.offsetHeight);if(h>0&&h!==lastFindBarHeight){lastFindBarHeight=h;document.documentElement.style.setProperty('--find-bar-height',h+'px');}}).observe(findBar);
@@ -5642,13 +5645,15 @@ addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.
 
 function refreshResume(){
   if($('#desk').hidden)return;
-  const last=readJSON(PLACE_KEY,{}).last;
+  const readingPlace=readJSON(PLACE_KEY,{}),last=readingPlace.last;
   const chapterExists=id=>/^(?:\d+s?|laws?|articles)$/.test(id)&&(!manifestLoaded||manifestChapters.some(c=>String(c.number)===id));
-  const saved=last&&chapterExists(last.chapter)?last:null;
+  const places=Object.values(readingPlace.chapters||{}).filter(p=>p?.chapter&&chapterExists(String(p.chapter))).sort((a,b)=>(b.at||0)-(a.at||0));
+  const progress=Object.entries(readJSON(READING_KEY,{}).chapters||{}).find(([id,p])=>chapterExists(id)&&(p?.read||p?.ratio>0));
+  const saved=last&&chapterExists(last.chapter)?last:places[0]||(progress?{chapter:progress[0]}:null);
   const base=saved?baseChapterId(saved.chapter):chapterExists(lastChapterContext)?baseChapterId(lastChapterContext):null;
   const study=base==='articles'?'articles':base==='law'?'laws':base?base+'s':null;
   const book=manifestChapters.find(c=>String(c.number)===base);
-  const resume=$('#resume'),card=$('.dashboard-resume');card.hidden=false;
+  const resume=$('#resume'),card=$('.dashboard-resume');card.hidden=!saved;
   if(saved){
     const title=book?.title||chapterLabel(base),mode=String(saved.chapter)===base?'Book':'Summary';
     const label=card.querySelector('.eyebrow');label.hidden=false;
@@ -5658,13 +5663,24 @@ function refreshResume(){
     resume.setAttribute('aria-label','Continue '+title+' ('+mode+')');
     resume.href='?chapter='+encodeURIComponent(saved.chapter)+'&resume=1';
   }
-  if(!saved){
-    card.querySelector('.eyebrow').hidden=false;card.querySelector('.eyebrow').textContent='Start here';
-    $('#resumeTitle').hidden=false;$('#resumeTitle').textContent='Delirium';resume.textContent='Read summary';resume.href='?chapter=58s';resume.setAttribute('aria-label','Start here: Delirium');
+  const starter=$('#homeStartChapters');
+  if(!saved&&!starter.querySelector('li')){
+    const links=[];
+    for(const id of manifestData.order){
+      const book=manifestChapters.find(c=>c.kind==='chapter'&&String(c.number)===String(id));
+      if(!book||!chapterExists(id+'s'))continue;
+      const li=document.createElement('li'),a=document.createElement('a');
+      a.href='?chapter='+encodeURIComponent(id+'s');a.textContent=book.title;li.append(a);links.push(li);
+      if(links.length===3)break;
+    }
+    starter.querySelector('ol').replaceChildren(...links);
   }
-  const list=$('#homeRecent ul'),places=readJSON(PLACE_KEY,{}).chapters||{},seen=new Set(),recent=[];
-  for(const place of Object.values(places).sort((a,b)=>(b?.at||0)-(a?.at||0))){
-    if(!place?.chapter||!chapterExists(String(place.chapter)))continue;
+  starter.hidden=!!saved||!starter.querySelector('li');
+  $('#homeSetExamDate').hidden=!!saved||!!HazzardPlan.examDate();
+  $('#homeGuideIntro').hidden=!!saved;
+  $('#homeGuide').textContent=saved?'How to use this site':'How this site works';
+  const list=$('#homeRecent ul'),seen=new Set(),recent=[];
+  for(const place of places){
     const key=baseChapterId(String(place.chapter));if(seen.has(key))continue;seen.add(key);
     const li=document.createElement('li'),a=document.createElement('a');a.href='?chapter='+encodeURIComponent(place.chapter)+'&resume=1';
     a.textContent=manifestChapters.find(c=>String(c.number)===key)?.title||place.title||chapterLabel(key);li.append(a);recent.push(li);if(recent.length===3)break;

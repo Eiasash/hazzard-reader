@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v563', RELEASED = '09.12.2026';
+  const VERSION = 'v564', RELEASED = '09.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -88,14 +88,22 @@
     addEventListener('storage',event=>{if(event.key==='hazzard-place-v1')rememberPriorities();});
     addEventListener('hazzard-notebook-restored',rememberPriorities);
     window.HazzardOfflineProgress=()=>({version:progressVersion,percent:progress,state:detail.dataset.status,...metrics});
-    const waiting = () => registration?.waiting || newerController;
+    const versions=new WeakMap();
+    const waiting = () => registration?.waiting || (newerController && sw?.controller);
     function render() {
       const slowNet = isSlowNet();
+      const offline=document.getElementById('readerConnection');
+      if(offline){
+        offline.hidden=navigator.onLine;
+        const message=complete||newerController?'Offline · everything saved on this phone':'Offline';
+        if(!offline.hidden&&offline.textContent!==message)offline.textContent=message;
+      }
+      const incoming=versions.get(waiting());
       const progressText=metrics?.readyToRead && progress!==null?'Ready to read · offline copy '+progress+'%':
         progress?'Downloading for offline use · '+progress+'%':'Preparing offline copy';
       let state, text;
       if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
-      else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? (navigator.onLine ? 'Update downloading - tap again in a moment' : 'Update incomplete - reconnect to update') : 'Update ready - tap to reload'; }
+      else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? (navigator.onLine ? 'Update downloading - tap again in a moment' : 'Update incomplete - reconnect to update') : 'New version'+(incoming?' '+incoming:'')+' ready · tap to update'; }
       else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
       else if (prepareError) { state=complete?'ready':'incomplete';text=complete?'Available offline · re-download interrupted':offlineUnsupported?'Offline copy unavailable in this browser':'Offline download interrupted'; }
       else if (preparing || registration?.installing) { state = 'downloading'; text = progressText; }
@@ -144,7 +152,13 @@
       if (legacy.textContent !== text) legacy.textContent = text;
       legacy.hidden = false;
     }
-    function requestStatus() { sw?.controller?.postMessage({ type: 'HAZZARD_OFFLINE_STATUS' }); render(); }
+    function requestStatus() {
+      const message={type:'HAZZARD_OFFLINE_STATUS'};
+      sw?.controller?.postMessage(message);
+      const next=registration?.waiting;
+      if(next&&!versions.has(next))next.postMessage(message);
+      render();
+    }
     function confirmedOffline(worker) {
       if (!worker) return Promise.resolve(false);
       return new Promise(resolve => {
@@ -339,6 +353,7 @@
         if (data?.type !== 'HAZZARD_OFFLINE_STATUS') return;
         const source=event.source;
         if(!source?.scriptURL||new URL(source.scriptURL).origin!==location.origin||new URL(source.scriptURL).pathname!==new URL('sw.js',location.href).pathname)return;
+        if(/^v\d+$/.test(data.version))versions.set(source,data.version);
         if(Number.isFinite(data.progress)){
           const reg=registration||await sw.getRegistration();
           const current=data.version===VERSION;
@@ -354,7 +369,7 @@
         }
         render();
       });
-      sw.addEventListener('controllerchange', () => { complete = false; requestStatus(); });
+      sw.addEventListener('controllerchange', () => { complete = false; newerController=false; requestStatus(); });
       document.getElementById('redownloadOffline')?.addEventListener('click',downloadAgain);
       document.getElementById('downloadOffline')?.addEventListener('click',()=>retryRebuild?downloadAgain():registerReader(true));
       navigator.connection?.addEventListener('change', () => { render(); if (!complete && !preparing && !starting && !isSlowNet()) registerReader(); });

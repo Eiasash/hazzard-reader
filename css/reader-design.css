@@ -394,3 +394,6 @@ body #mcqViewport .mcq-explanation .mcq-option-rationale{margin-inline-start:.25
 #panel #notebookChapterList .nb-chapter-open:not([hidden]){display:inline-flex;align-items:center;min-height:40px;color:var(--accent);font:600 var(--type-small)/1.4 var(--ui)}
 #panel #notebookChapterList .nb-chapter-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 #panel #notebookChapterList .nb-chapter[open]>summary .nb-chapter-preview,#panel #notebookChapterList .nb-chapter-preview:empty{display:none}
+
+:root:has(#readerConnection:not([hidden])) {--reader-offline-band:22px}
+body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:flex!important;align-items:center;justify-content:center;inset-inline:0;top:100%;height:var(--reader-offline-band);box-sizing:border-box;border-bottom:1px solid var(--rule);background:var(--surface);color:var(--muted);font:500 var(--type-small)/1.25 var(--ui);white-space:nowrap}
