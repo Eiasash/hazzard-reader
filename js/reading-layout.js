@@ -142,6 +142,8 @@ window.HazzardReading = (() => {
           if(tail&&/[\p{L}]{3,}/u.test(tail)&&!/^(?:and|or|see)$/i.test(tail))put(tail,null);
         }
       }else put(sourceLabel(cite),null);
+      // The printed page travels with the figure into its full-screen caption.
+      if(cite.matches('a.pg-cite')&&cite.closest('figcaption'))continue;
       if(cite.matches('.study-source-cite')&&!/^\s*[([]/.test(cite.textContent)){
         const following=cite.nextSibling?.textContent||'';
         if(/^\s*(?:recommend|describ|report|lists?\b|state|suggest|found|advise)/i.test(following))
