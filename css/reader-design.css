@@ -430,10 +430,11 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
 }
 #copy.drug-index details.drug-entry>summary {padding-inline-start:1.35em;padding-inline-end:0}
 #statsViewport .stats-category>summary {grid-template-columns:minmax(0,1fr) auto auto}
+#mcqViewport .sim-duration>summary,#whatsNewList details>summary {align-content:center;cursor:pointer}
 body #reader #copy details.memory-hook>summary {display:block;padding-inline:8px;list-style:none}
 body #reader #copy .memory-hook .memory-aid-label:not([hidden]) {display:inline}
 body #reader #copy .memory-hook .memory-aid-label:not([hidden])+strong {display:block}
-body #reader #copy details.memory-hook>summary::before {
+body #reader #copy details:is(.memory-hook,.reading-sources)>summary::before {
   display:inline-block;position:static;margin-inline-end:.5em;vertical-align:.18em;
   transform:rotate(var(--fold-angle,-45deg));
 }
