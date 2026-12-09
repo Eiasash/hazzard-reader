@@ -375,3 +375,9 @@ body #reader #copy .study-current-practice:not([open]) {margin-block:.3em}
 body #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
   white-space:normal;line-height:1.2;overflow-wrap:anywhere;
 }
+body:has(#mcqViewport.is-directory:not([hidden])) #chapterHeader.study-header .chapter-heading {
+  inset-inline:52px;
+}
+body:has(#mcqViewport.is-directory:not([hidden])) #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
+  font-size:min(15px,var(--type-control));
+}
