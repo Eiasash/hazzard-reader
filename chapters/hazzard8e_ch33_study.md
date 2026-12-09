@@ -482,12 +482,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Presbyopia onset</td><td>Onset around age <strong>45</strong></td><td>Onset in the <strong>fourth decade</strong> (Ham's p. 402)</td></tr>
-<tr><td>Red-eye red flags</td><td>Not specified</td><td>Same-day ophthalmology for persistent acuity drop, pain, photophobia, colored halos, ciliary flush, corneal opacity, fluorescein uptake, fixed pupil, intraocular pressure &gt;40 mm Hg, or proptosis (Ham's p. 406)</td></tr>
-<tr><td>Immediate-referral eye emergencies</td><td>Not specified</td><td>Retinal detachment, acute angle closure, ischemic optic neuropathy, retinal artery or vein occlusion (artery occlusion needs <strong>stroke work-up</strong>), scleritis, uveitis, corneal ulcer, herpes zoster ophthalmicus (Ham's p. 407)</td></tr>
-<tr><td>Sudden painless vision loss</td><td>Not specified</td><td>Immediate stroke neuroimaging within thrombolysis window plus urgent ophthalmology (Ham's p. 405–406)</td></tr>
-<tr><td>Age-related macular degeneration</td><td>Not specified</td><td>Dry AMD is 80% of cases; wet AMD causes ~90% of severe loss; <strong>drusen</strong> pathognomonic; <strong>Amsler grid</strong> self-monitoring detects rapid worsening (Ham's p. 406)</td></tr>
 <tr><td>Glaucoma definition</td><td>Defined by raised pressure</td><td><strong>Optic neuropathy</strong>: damage can occur &lt;21 mm Hg; pressure &gt;21 mm Hg may spare nerve (Ham's p. 409)</td></tr>
-<tr><td>Glaucoma topical therapy</td><td>Not specified</td><td>Latanoprost first line; topical <strong>timolol</strong> can cause bradycardia, heart block, bronchospasm, masked hypoglycemia; dorzolamide risks acidosis in renal failure (Ham's p. 410–411)</td></tr>
 </tbody>
 </table>
 </div>

@@ -486,9 +486,6 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 <tbody>
 <tr><td>Alcohol consumption limits</td><td>Excessive if over <strong>7</strong> drinks weekly or binge drinking (p. 168)</td><td>General limit up to <strong>2</strong> drinks daily (men) and <strong>1</strong> (women); binge: <strong>4</strong> or more (women) or <strong>5</strong> or more (men) within <strong>2 hours</strong> (Ham's p. 153)</td></tr>
 <tr><td>CAGE cutoff and cannabis</td><td>CAGE cutoff <strong>1</strong> for older adults and women (p. 323); cannabis specifics not stated</td><td>CAGE <strong>2</strong> or more positive answers; fat-soluble cannabis causes dizziness, sleepiness, and falls (use rose to <strong>7%</strong> after age 65; only <strong>40%</strong> disclose) (Ham's p. 153)</td></tr>
-<tr><td>Aspirin primary and secondary prevention</td><td>Not specified</td><td>After ASCEND, ARRIVE, and ASPREE, avoid starting for primary prevention at age <strong>60</strong> or older and consider stopping from <strong>75</strong>; add proton pump inhibitor in secondary prevention if another bleeding risk factor (steroids, dyspepsia, reflux) is present (Ham's p. 155)</td></tr>
-<tr><td>Bone density screening</td><td>Not specified</td><td>Screen women from <strong>65</strong> and men from <strong>70</strong> (earlier with risk factors), repeating every <strong>2–3 years</strong> on same machine; fragility fracture diagnoses osteoporosis without a scan (Ham's p. 157)</td></tr>
-<tr><td>Calcium and vitamin D</td><td>Not specified</td><td>Target <strong>1200–1500 mg</strong> daily total calcium (calcium citrate absorbs without food and suits proton pump inhibitor users) and <strong>800–1000 IU</strong> vitamin D (Ham's p. 157)</td></tr>
 </tbody>
 </table>
 </div>

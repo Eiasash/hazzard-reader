@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v577",
+      "version": "v578",
       "date": "2026-12-09",
       "changes": [
         "Choose Revision, Summary, Book or Questions in one tap, and find saved passages by chapter."
+      ]
+    },
+    {
+      "version": "v577",
+      "date": "2026-12-09",
+      "changes": [
+        "Trimmed Quick revision for the top 10 exam-yield chapters (58, 59, 47, 46, 61, 63, 99, 60, 65, 42) to about 1,000 words (~6 phone screens) while keeping Full summary intact, and pruned 'Not specified' rows from Ham's comparison tables across all chapters."
       ]
     },
     {

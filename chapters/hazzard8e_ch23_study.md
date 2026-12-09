@@ -400,11 +400,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Alcohol screen and weekly limits</td><td>Not specified</td><td>Single-question screen positive if any past-year day has <strong>4</strong> or more drinks (women) or <strong>5</strong> or more (men); heavy weekly drinking is <strong>8</strong> or more (women) or <strong>15</strong> or more (men) (Ham's p. 372).</td></tr>
 <tr><td>AUDIT-C positive cutoff</td><td>Single cutoff of <strong>3</strong> or more (p. 322).</td><td>Positive at <strong>4</strong> or more in men and <strong>3</strong> or more in women on a <strong>0–12</strong> scale (Ham's p. 374).</td></tr>
-<tr><td>Nicotine patch and quit plan</td><td>Not specified</td><td>If smoking over <strong>10</strong> cigarettes/day, start a <strong>21 mg/day</strong> nicotine patch, rising to <strong>35</strong> or <strong>42 mg/day</strong> if smoking continues; flexible quit plan halves smoking by week <strong>4</strong>, halves again by week <strong>8</strong>, and stops by week <strong>12</strong> (Ham's p. 374).</td></tr>
-<tr><td>Cannabis interactions and use</td><td>Not specified</td><td>Tetrahydrocannabinol and cannabidiol alter cytochrome P450 metabolism, interacting with warfarin; in one survey, <strong>15%</strong> of older adults used cannabis over <strong>3</strong> years, mostly medically and often starting after age <strong>60</strong> (Ham's p. 375).</td></tr>
-<tr><td>Benzodiazepine taper and cocaine</td><td>Not specified</td><td>About <strong>9%</strong> of adults aged <strong>65–80</strong> use benzodiazepines, raising hip fracture risk by at least <strong>50%</strong>; cut supratherapeutic doses by <strong>25%–30%</strong> initially, then taper in <strong>5%–10%</strong> steps. Cocaine use disorder responds to contingency management (no approved drug) (Ham's p. 377).</td></tr>
 </tbody>
 </table>
 </div>

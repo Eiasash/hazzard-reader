@@ -464,20 +464,3 @@ In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>e
 </details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
-<div class="hams-notes" data-non-hazzard="1">
-<p class="hams-notes-intro" data-grouped-units="" data-reader-metadata="hams-label">Notes from Ham's Primary Care Geriatrics, 8th edition (2027), written in our own words: what it adds to this chapter (newer guidance, doses, tools and cut-offs). A line that starts "Differs from Hazzard" marks a point where the two books disagree; the exam follows Hazzard. Each point gives its page in Ham's.</p>
-<h3 id="hams-ch05">Ham's chapter 5: Ethics</h3>
-<table class="hams-compare-table">
-<thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
-<tbody>
-<tr><td>Supplemental ethical frameworks</td><td>Not specified</td><td>Beyond the four core principles, highlights narrative ethics, virtue ethics (for moral distress), care ethics, casuistry, and communal values of community and authenticity (Ham's p. 33).</td></tr>
-<tr><td>Informed consent and privacy</td><td>Not specified</td><td>Compares what a reasonable clinician would say with what a reasonable patient needs; routinely see older patients alone so family exclusion feels normal, and reassure they will not be abandoned if declining advice (Ham's p. 35).</td></tr>
-<tr><td>Risk-based decisional capacity</td><td>Not specified</td><td>Follows a risk-based sliding scale: a patient unable to consent to vascular surgery may still appoint a healthcare agent; declining to choose is not incapacity (Ham's p. 36).</td></tr>
-<tr><td>Medical futility categories</td><td>Not specified</td><td>Distinguishes physiological (cannot work; do not offer), quantitative (defined without consensus as failure in the last <strong>100</strong> cases), and qualitative futility (disagreement over worth) (Ham's p. 38).</td></tr>
-<tr><td>DNAR and intubation orders</td><td>Not specified</td><td>Resuscitation proceeds by default without a do-not-attempt-resuscitation (DNAR) order; DNAR changes no other treatment, and do-not-intubate is a separate order (Ham's p. 39).</td></tr>
-<tr><td>Medical error disclosure</td><td>Not specified</td><td>Disclose and explain compassionately, outline prevention steps, and ensure care continuity (even transfer if trust is lost); open disclosure may reduce liability payments (Ham's p. 40).</td></tr>
-</tbody>
-</table>
-</div>

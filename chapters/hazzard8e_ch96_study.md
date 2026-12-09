@@ -497,14 +497,10 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Warfarin maintenance dose</td><td>Not specified</td><td>Older adults usually need lower doses, typically <strong>2 to 5 mg</strong> daily (Ham's p. 186)</td></tr>
 <tr><td>Warfarin target INR</td><td>Target INR <strong>2.0–3.0</strong></td><td>Target INR <strong>2.0 to 2.5</strong> for patients over <strong>65</strong> (atrial fibrillation context) (Ham's p. 186)</td></tr>
 <tr><td>General VTE incidence</td><td><strong>2–3 per 1,000</strong></td><td><strong>1–2 per 1,000</strong> (Ham's p. 184)</td></tr>
 <tr><td>Diagnostic imaging for VTE</td><td>Reserves V/Q scan for renal failure or contrast allergy</td><td>Favors computed tomographic angiography when noninvasive testing is negative with high suspicion; cites frequent indeterminate V/Q scans in older adults (Ham's p. 185)</td></tr>
-<tr><td>Isolated distal DVT</td><td>Not specified</td><td>For mild <strong>isolated distal DVT</strong> without extension risk factors, repeat imaging over <strong>2 weeks</strong> rather than anticoagulating (Ham's p. 185)</td></tr>
 <tr><td>Extended VTE anticoagulation</td><td>Limits extended therapy to unprovoked VTE</td><td>Beyond <strong>3 months</strong>, considers extended anticoagulation for VTE provoked by a <em>persistent</em> risk factor (Ham's p. 185)</td></tr>
-<tr><td>IVC filter in VTE</td><td>Not specified</td><td>When bleeding risk precludes anticoagulation, an <strong>inferior vena cava filter</strong> can lower pulmonary embolism risk (Ham's p. 185)</td></tr>
-<tr><td>Periprocedural low-dose aspirin</td><td>Not specified</td><td>Most procedures can proceed on low-dose aspirin except <strong>central nervous system and spinal</strong> procedures (Ham's p. 187)</td></tr>
 </tbody>
 </table>
 </div>

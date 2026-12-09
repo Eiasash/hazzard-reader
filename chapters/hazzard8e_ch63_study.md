@@ -2,7 +2,7 @@
 
 # Other Neurodegenerative Disorders
 
-Non-Alzheimer dementias cause substantial late-life disability, and mixed brain pathology grows more common with age. Frontotemporal lobar degeneration involves tau, TAR DNA-binding protein 43 (TDP-43), or fused in sarcoma (FUS) protein. Other late-life syndromes include α-synucleinopathies, motor neuron disease, ataxia, seizures, and head trauma. Separating all these disorders hinges on the **earliest presenting symptom**.
+Non-Alzheimer dementias (α-synucleinopathies, tau/TDP-43/FUS frontotemporal syndromes), ALS, ataxia, seizures, and head trauma cause major late-life disability. Because late stages merge and mixed pathology is common, separation hinges on the **earliest presenting symptom**.
 
 ## Approach to evaluating cognitive and behavioral disorders
 
@@ -477,67 +477,33 @@ Exam trap: Hazzard explicitly states that developing PCS **does NOT directly cor
 
 ## Book quirks
 
-- Prose criteria for probable dementia with Lewy bodies misprint "1 supportive feature" instead of "1 suggestive feature" as shown in Table 63-3 (p. 984).
-- Text states that dementia with Lewy bodies research criteria require cognitive symptoms to "predate parkinsonism by 12 months," reversing the standard 1-year rule for separating it from Parkinson disease dementia (pp. 984–985).
-- Multiple system atrophy epidemiology prints a prevalence figure of 1.86 to 4.9 per 100,000 population under incidence (p. 985).
-- Brain MRI description of the multiple system atrophy "hot cross bun" sign misprints "middle cerebral peduncles" in one sentence before naming middle cerebellar peduncles in the next, and Table 63-5 prints "pontomedullary" instead of pontine (pp. 986, 993).
-- Table 63-5 omits FUS (fused in sarcoma) pathology from the behavioral variant frontotemporal dementia row despite listing FUS in the text (p. 993).
-- Genetics text for MAPT (microtubule-associated protein tau) misprints "third of fourth" decade instead of third or fourth decade (p. 990).
-- Table 63-3 lists REM sleep behavior disorder as a suggestive feature, while the chapter text counts it among the core features.
+- Prose misprints probable DLB as "1 supportive feature" instead of "1 suggestive feature" (Table 63-3, p. 984), and Table 63-3 lists RBD as suggestive while text counts it among core features.
+- Text states DLB research criteria require cognitive symptoms to "predate parkinsonism by 12 months," reversing the standard 1-year rule vs PDD (pp. 984–985).
 
 ## Key numbers
 
-### What the exam asked
+### Exam essentials
 
-- **2026, 2025:** Vertical supranuclear gaze palsy, abnormal saccades, early falls, and axial rigidity indicate **progressive supranuclear palsy (PSP)** and localize to **dorsal midbrain** atrophy ("hummingbird sign").
-- **2025, 2024, 2023, 2022, 2020:** **Dementia with Lewy bodies (DLB)** core features are fluctuating cognition, visual hallucinations, rapid eye movement (REM) sleep behavior disorder (RBD), and spontaneous parkinsonism; **cholinesterase inhibitors** (donepezil) are first-line and reduce hallucinations, whereas systematized delusions and **orthostatic hypotension** are supportive.
-- **2024, 2023, 2020:** **Multiple system atrophy (MSA)** pairs early severe autonomic failure (orthostasis, urinary incontinence, constipation) and RBD with parkinsonism or ataxia (**MSA-C**: ataxia, dysarthria, dysphagia), brisk reflexes, nocturnal stridor, and preserved early cognition.
-- **2024, 2023, 2022, 2021, 2020:** **Behavioral variant frontotemporal dementia (bvFTD)** pairs high Mini-Mental State Examination (MMSE) scores with impaired **abstract reasoning** (Montreal Cognitive Assessment, MoCA), **bilateral frontal hypometabolism** on FDG-PET, and **tau** or TDP-43 frontotemporal lobar degeneration (FTLD); **SSRIs** treat disinhibition, sweet cravings, and compulsions (avoid cholinesterase inhibitors).
-- **2024, 2022:** **Bradykinesia**, older onset, nontremor/bilateral signs, and declining levodopa response predict **Parkinson disease dementia (PDD)**.
-- **2024:** **Postconcussive syndrome (PCS)** causes headache, vertigo, insomnia, depression, anxiety, and subtle personality or cognitive decline.
+- **α-Synucleinopathies & PSP (2026–2020):** **PSP** = vertical supranuclear gaze palsy, abnormal saccades, early backward falls, axial rigidity, dorsal midbrain "hummingbird sign." **DLB** core = fluctuating cognition, visual hallucinations, RBD, spontaneous parkinsonism (start **donepezil** first; orthostasis/delusions supportive). **MSA** = early severe autonomic failure + RBD + parkinsonism or ataxia (**MSA-C**: ataxia, dysarthria, dysphagia), brisk reflexes, nocturnal stridor, spared early cognition.
+- **FTD, PDD & TBI (2024–2020):** **bvFTD** keeps high MMSE despite impaired abstraction (MoCA), bilateral frontal FDG-PET hypometabolism, and tau/TDP-43 pathology (**SSRIs** help; avoid AChEIs). **Bradykinesia**, older/bilateral/nontremor onset, and waning levodopa response predict **PDD**. **PCS** = headache, vertigo, insomnia, mood/cognitive decline.
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Probable DLB criteria | Dementia + ≥2 core features, or 1 core + ≥1 suggestive (Table 63-3); text includes RBD as core | [p. 984](?chapter=63#p984) · 2025, 2022 |
-| DLB vs PDD 1-year rule | PDD arises years–decades after Parkinson disease (PD); DLB precedes or coincides (arbitrary 1-y research rule) | [p. 984](?chapter=63#p984) · 2025 |
-| RBD prevalence | 85% in DLB; up to 60% in MSA; 15% in PD | [p. 983](?chapter=63#p983) · 2025 |
-| DLB vs Alzheimer disease (AD) MMSE drop | DLB: 4–5 points/y common (vs AD: 3 points/y typical) | [p. 984](?chapter=63#p984) · 2025 |
-| MSA orthostatic hypotension | Criteria: 30 mm Hg systolic BP (SBP) drop; practice: 20 mm Hg SBP or 10 mm Hg diastolic BP (DBP) drop without appropriate heart rate rise | [p. 986](?chapter=63#p986) · 2024, 2023, 2020 |
-| MSA subtype split | Parkinsonian (MSA-P): 80%; cerebellar (MSA-C): ~20% | [p. 985](?chapter=63#p985) · 2024, 2023 |
-| FTLD pathology & bvFTD share | bvFTD >50% of frontotemporal dementia (FTD); nearly half tau, similar share TDP-43, <10% FUS | [p. 987](?chapter=63#p987) · 2024 |
-| PCS rate & severity rule | Affects 30%–80%; injury severity does not directly correlate per Hazzard (2024 exam key also accepted correlation) | [p. 995](?chapter=63#p995) · 2024 |
-| DLB MMSE fluctuation | Day-to-day MMSE scores vary up to 50% | [p. 983](?chapter=63#p983) · 2023 |
-| MSA levodopa response | About one-third respond early | [p. 986](?chapter=63#p986) · 2020 |
-| DLB onset & co-pathology | Reported mean 75 y (50–80 y); slight male predominance; >50% of *APOE* ε4 AD brains have Lewy bodies | [p. 983](?chapter=63#p983) |
-| DLB symptom rates & survival | Hallucinations ~2/3; depression up to 40%; parkinsonism up to 70%; mean survival 10 y (rapid 1–2 y), disability ~10%/y | [p. 983](?chapter=63#p983) |
-| PDD prevalence | About 30% of PD patients develop dementia (about one-third of older PD) | [p. 981](?chapter=63#p981), [p. 985](?chapter=63#p985) |
-| MSA epidemiology & survival | Mean 54 y (~3:1 M:F); estimated 0.6/100,000 person-y (6/100,000 >50 y); survival 6–10 y (estimated 40% at 10 y) | [p. 985](?chapter=63#p985) |
-| MSA course, sleep, & caveats | Evolves beyond PD mimic within 5 y; sleep fragmentation 53%, early waking 33%, insomnia 20%; rethink if <30 y or familial | [p. 986](?chapter=63#p986) |
-| bvFTD <60 y & criteria | Most common dementia <60 y; possible bvFTD requires 3 of 6 early features | [p. 982](?chapter=63#p982) |
-| FTLD autopsy brain weight | As little as 750 g at autopsy | [p. 986](?chapter=63#p986) |
-| bvFTD onset, PET, & Pick | Mean onset mid-50s; amyloid PET useful <70 y; Pick disease ~20% of clinical bvFTD | [p. 989](?chapter=63#p989) |
-| Primary progressive aphasia (PPA) duration | At least 2 y of isolated language symptoms initially | [p. 987](?chapter=63#p987) |
-| Nonfluent PPA (nfvPPA) pathology | Most tau (corticobasal degeneration, CBD; PSP; Pick); ~20% TDP-43 (usually type A) | [p. 988](?chapter=63#p988) |
-| FTLD tau isoforms | Pick disease usually 3Rtau; PSP and CBD 4Rtau | [p. 990](?chapter=63#p990) |
-
+| Probable DLB & 1-yr rule | Dementia + ≥2 core (or 1 core + ≥1 suggestive; text includes RBD as core); PDD >1 yr after PD (~30% of PD), DLB precedes/coincides | [p. 981](?chapter=63#p981), [p. 984](?chapter=63#p984) · 2025, 2022 |
+| RBD & DLB MMSE swings | RBD: 85% DLB, up to 60% MSA, 15% PD; DLB MMSE swings up to 50% day-to-day, drops 4–5 pts/y (AD ~3/y) | [p. 983](?chapter=63#p983), [p. 984](?chapter=63#p984) · 2025, 2023 |
+| MSA orthostasis & split | Criteria: 30 mm Hg SBP drop (practice: 20 SBP / 10 DBP, blunted HR); 80% MSA-P, ~20% MSA-C; ~1/3 early levodopa response | [p. 985](?chapter=63#p985), [p. 986](?chapter=63#p986) · 2024, 2023, 2020 |
+| FTLD & tau isoforms | bvFTD >50% of FTD (most common <60 y; possible 3/6); ~half tau (Pick 3Rtau; PSP/CBD 4Rtau), ~half TDP-43, <10% FUS | [p. 982](?chapter=63#p982), [p. 987](?chapter=63#p987), [p. 990](?chapter=63#p990) · 2024 |
+| PCS, TBI & ALS | PCS 30%–80% (severity does not directly correlate per Hazzard; 2024 key also accepted correlation); concussion GCS 13–15, LOC <30 min, PTA <24 h; ALS 50% 3-yr survival | [p. 991](?chapter=63#p991), [p. 995](?chapter=63#p995) · 2024 |
 
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard pp. 981–995</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-547eebb19117759411a47609,mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-b6e0367710cf1836980a73db,mcq-67b7012b2c6b8397c06e1497,mcq-127a926990dd25ce35544cb7,mcq-300e85c3df241e45f364fa87,mcq-14a74b272deb47e84ad4ed44,mcq-bdc90ebe3c1c31ceaf06284d,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-4de2f99d12c0f96618a8056a,mcq-09dd973c12abe37ee635c2e7,mcq-9643bbe4c185d5b5e3955d8b,mcq-98b49863a810b2eb913c19a8,mcq-39daaaaa01ff78a8a4d73bcf,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-7892555b8057c689d6d7f8d4,mcq-4856c7ff9699788b6989204c,mcq-1c14df9a7f211b844a328592,mcq-11cd4c7df5f06368806ea398">Asked 22x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
-**Israeli population-based epidemiology of ALS and PSP.** Two retrospective cohort studies from Maccabi Healthcare Services (Israel's second-largest health fund) provide real-world national benchmarks:
-- **Amyotrophic lateral sclerosis (ALS):** Across 1997–2013 (375 incident cases), average annual incidence was **1.8 per 100,000** and 2013 point prevalence was **8.1 per 100,000** (higher than global pooled prevalence estimates). Median survival from diagnosis to death was **3.5 years** (~**28%** surviving ≥10 years), and median tracheostomy-free survival was **2.5 years** ([Neuroepidemiology, 2016](https://pubmed.ncbi.nlm.nih.gov/27617889/)).
-- **Progressive supranuclear palsy (PSP):** Among members aged >40 years (2000–2018; 88 validated cases), 2018 prevalence was **5.3 per 100,000** and incidence **1.0 per 100,000**, with mean age at diagnosis **72 ± 8 years**. Median diagnostic delay from initial symptom was **4.2 years** (most commonly misdiagnosed as Parkinson disease, cognitive disorder, or depression), and median survival from diagnosis was **4.9 years** ([Brain Sci, 2022](https://pubmed.ncbi.nlm.nih.gov/36138862/)).
+- **אפידמיולוגיה במכבי:** **ALS** (1997–2013): היארעות **1.8/100,000**, שכיחות **8.1/100,000**, חציון הישרדות **3.5 שנים** (ללא טרכאוסטומיה **2.5 שנים**). **PSP** מעל גיל 40 (2000–2018): שכיחות **5.3/100,000**, היארעות **1.0/100,000**, עיכוב אבחנתי חציוני **4.2 שנים**, הישרדות **4.9 שנים**.
+- **חובת דיווח למרב״ד (סעיף 12ב; חוזר 6/2023):** חלה מגיל **16+** באפילפסיה/פרכוס, אובדן הכרה, פרקינסון קשה/קוגניטיבי או דמנציה המסכנת נהיגה — גוברת על סודיות. מזהירים, ממליצים להפסיק לנהוג ומתעדים; הדיווח אינו פוסל רישיון מיד. ראו [דיווח על כשירות לנהיגה](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
 
-| Condition (Maccabi cohort) | Prevalence & annual incidence | Median survival from diagnosis |
-|---|---|---|
-| ALS (1997–2013, PMID:27617889) | **8.1** / 100,000; incidence **1.8** / 100,000 | **3.5 yr** (tracheostomy-free **2.5 yr**) |
-| PSP, age >40 (2000–2018, PMID:36138862) | **5.3** / 100,000; incidence **1.0** / 100,000 | **4.9 yr** (diagnostic delay **4.2 yr**) |
-
-**חובת דיווח למרב״ד באפילפסיה ובמחלות נוירודגנרטיביות (פקודת התעבורה, סעיף 12ב; חוזר 6/2023).** רופא המאבחן אצל אדם מגיל **16 ומעלה** מחלה כרונית או קבועה העלולה לסכן נהיגה (כולל **אפילפסיה או פרכוס** עם ציון תאריך פרכוס אחרון ומצב טיפולי, **חוסר שיווי משקל או אובדן הכרה**, **פרקינסון קשה או עם ירידה קוגניטיבית**, או **דמנציה וליקוי שיפוט**) חייב בדיווח למכון הרפואי לבטיחות בדרכים (מרב״ד) — חובה הגוברת על סודיות רפואית. יש להזהיר את המטופל, להמליץ על הימנעות מנהיגה עד לבדיקה ולתעד ברשומה; עצם הדיווח אינו פוסל את הרישיון מיד אלא מוביל להערכת המרב״ד. אבחנה התחלתית ללא פגיעה תפקודית/קוגניטיבית או מצב חד זמני אינם מחייבים דיווח כשלעצמם. ראו [דיווח על כשירות לנהיגה](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
-
-<p class="section-sources">מקורות: <a href="https://pubmed.ncbi.nlm.nih.gov/27617889/">Neuroepidemiology 2016 (PMID:27617889)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/36138862/">Brain Sciences 2022 (PMID:36138862)</a> · <a href="?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13">פקודת התעבורה סעיף 12ב וחוזר משרד הבריאות 6/2023 (עדכון 24.08.2023)</a></p>
+<p class="section-sources">מקורות: <a href="https://pubmed.ncbi.nlm.nih.gov/27617889/">Neuroepidemiology 2016 (PMID:27617889)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/36138862/">Brain Sciences 2022 (PMID:36138862)</a> · <a href="?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13">פקודת התעבורה סעיף 12ב וחוזר 6/2023</a></p>
 
 ## Test yourself
 

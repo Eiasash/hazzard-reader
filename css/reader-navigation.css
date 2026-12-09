@@ -170,7 +170,7 @@ body #panel[open] [data-pane=practice] a.practice-due {
     display:grid!important;align-content:space-evenly;grid-template-columns:minmax(0,1fr);
   }
   body #panel[open][data-primary=true][data-current-pane=practice]>[data-pane=practice]:has(.practice-history-card:not([hidden])) {
-    align-content:space-between;gap:8px;padding-block:12px;
+    align-content:space-between;gap:8px;
   }
   body #panel[open][data-current-pane=practice] [data-pane=practice] a.practice-due {margin:0}
 }
@@ -182,7 +182,7 @@ body #panel[open] [data-pane=practice] a.practice-due {
 #panel .practice-history-card .ic{color:var(--accent)}
 #panel .practice-history-card ul{list-style:none;margin:5px 0 0;padding:0}
 #panel .practice-history-card li+li{border-top:1px solid var(--rule)}
-#panel .practice-history-card li a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;color:var(--ink);text-decoration:none}
+#panel #practiceWeakSpots li a{display:flex!important;align-items:center;justify-content:space-between;gap:8px;min-height:44px;color:var(--ink);text-decoration:none}
 #panel .practice-history-card li bdi{overflow-wrap:anywhere}
 #panel .practice-history-card small{flex:none;color:var(--muted)}
 #panel #practiceLastExam:not([hidden]){background:var(--accent-soft)}

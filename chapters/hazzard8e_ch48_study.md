@@ -432,11 +432,6 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Community mistreatment prevalence</td><td>Up to <strong>10%</strong> yearly in community-dwelling older adults (p. 720)</td><td><strong>5%–15%</strong> yearly in community (higher in facilities) (Ham's p. 253)</td></tr>
-<tr><td>Prescription & care red flags</td><td>Not specified</td><td>Unfilled prescriptions (financial exploitation), early opioid or benzodiazepine refill requests (diversion), doctor shopping, delayed care (Ham's p. 254)</td></tr>
-<tr><td>Screening, privacy & exam</td><td>Not specified</td><td>On video visits, verify off-camera privacy; universal education (<em>Aging with Respect</em> card) outperforms screening; quickly inspect back, buttocks, feet, mouth (Ham's p. 255)</td></tr>
-<tr><td>Sexual abuse & fracture clues</td><td>Not specified</td><td>New genitourinary symptoms in dementia or facilities suggest sexual abuse; send trauma or bleeding for forensic examination; call radiologist for upper rib, skull, or sternal fractures (Ham's p. 256)</td></tr>
-<tr><td>Laboratory & toxicology clues</td><td>Not specified</td><td>Sodium above <strong>165</strong> strongly suggests neglect (exclude diabetes insipidus); low albumin, anemia, raised urea-to-creatinine ratio support it; new sexually transmitted infection warrants concern; toxicology detects unprescribed sedatives or missing opioids (Ham's p. 257)</td></tr>
-<tr><td>Safety planning & admission</td><td>Not specified</td><td>Agree on dated safety goals (new proxy, bedroom lock, follow-up within <strong>3 months</strong> with a trusted relative); admit via emergency department for safety even without acute illness (Ham's p. 257)</td></tr>
 </tbody>
 </table>
 </div>

@@ -742,8 +742,6 @@ Simple cystitis is <strong>confined to the bladder</strong>, whereas complicated
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
 <tr><td>Pyuria cutoff and predictive value</td><td>Measures white cells per high-power field (p. 1700)</td><td>Sets pyuria at <strong>≥10</strong> white cells per low-power field; <strong>30%</strong> of asymptomatic older adults have persistent pyuria; absent pyuria is <strong>99%</strong> predictive of no UTI (Ham's p. 539)</td></tr>
-<tr><td>Nursing-home fever urinary source</td><td>Not specified</td><td>Only <strong>10%</strong> of nursing-home fevers have a urinary source; with a urinary catheter, half of febrile patients have bacteremia with the urine organism (Ham's p. 540)</td></tr>
-<tr><td>Bacteriuria and altered mental status</td><td>Not specified</td><td>In almost <strong>12,000</strong> bacteriuric inpatients, altered mental status without infection signs had <strong>0.7%</strong> bacteremia (≤<strong>2%</strong> even with leukocytosis or hemodynamic instability) (Ham's p. 540)</td></tr>
 <tr><td>Nitrofurantoin renal clearance cutoff</td><td>Good option at creatinine clearance ≥<strong>30 mL/min</strong> (p. 1709)</td><td>Avoids nitrofurantoin below creatinine clearance <strong>40 mL/min</strong>; doses UTI table for ≥<strong>40 mL/min</strong> (Ham's p. 540)</td></tr>
 </tbody>
 </table>

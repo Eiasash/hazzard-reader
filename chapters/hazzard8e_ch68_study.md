@@ -643,13 +643,8 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Nociplastic pain</td><td>Not specified</td><td>Altered nociception without tissue or nerve lesion (<strong>fibromyalgia</strong>, complex regional pain syndrome) (Ham's p. 319)</td></tr>
 <tr><td>Ibuprofen and naproxen dosing</td><td>Lower ibuprofen maximum (p. 1063)</td><td>Ibuprofen <strong>400–800 mg</strong> every 6–8 hours up to <strong>3200 mg/day</strong>; naproxen <strong>220–500 mg</strong> twice daily (Ham's p. 322)</td></tr>
-<tr><td>Corticosteroids for pain</td><td>Not specified</td><td><strong>Dexamethasone</strong> preferred; never combine corticosteroids with NSAIDs (Ham's p. 321–323)</td></tr>
 <tr><td>Acetaminophen daily maximum</td><td>Allows <strong>4000 mg/day</strong>; <strong>2000 to 3000 mg</strong> in liver or alcohol risk (p. 1062)</td><td>Caps at <strong>3000 mg/day</strong> in older adults (Ham's p. 323)</td></tr>
-<tr><td>Morphine and hydromorphone</td><td>Not specified</td><td>Avoid <strong>morphine</strong> in renal failure (caution at <strong>GFR &lt;50</strong>); <strong>hydromorphone</strong> (<strong>4×</strong> morphine potency) preferred (Ham's p. 323–324)</td></tr>
-<tr><td>Meperidine and codeine</td><td>Not specified</td><td>Avoid <strong>meperidine</strong> (delirium, seizures); up to <strong>10%</strong> cannot convert <strong>codeine</strong> to morphine (Ham's p. 323–325)</td></tr>
-<tr><td>Buprenorphine switching</td><td>Not specified</td><td>Has a <strong>ceiling on respiratory depression</strong> with no age adjustment; taper full agonists before switching (Ham's p. 325)</td></tr>
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Opioid safety and switching rules (From Ham's 8e, p. 323–325)</strong></p>

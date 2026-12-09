@@ -581,10 +581,6 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 <table class="hams-compare-table">
 <thead data-grouped-units="" data-reader-metadata="hams-label"><tr><th>Topic</th><th>Hazzard</th><th>Ham's</th></tr></thead>
 <tbody>
-<tr><td>Vertebral fracture bedside clues</td><td>Not specified</td><td>Height loss <strong>&gt;3 cm</strong> or rib–pelvis gap <strong>&lt;2 finger-breadths</strong> (positive likelihood ratio <strong>3.2</strong>), or occiput-to-wall gap (<strong>4.6</strong>) (Ham's p. 572)</td></tr>
-<tr><td>Additional bone-loss drugs</td><td>Not specified</td><td>Adds <strong>selective serotonin reuptake inhibitors</strong>, <strong>thiazolidinediones</strong>, aromatase inhibitors, <strong>depot medroxyprogesterone</strong>, and <strong>lithium</strong> (Ham's p. 573)</td></tr>
-<tr><td>Trabecular Bone Score</td><td>Not specified</td><td><strong>Trabecular Bone Score</strong> measures lumbar bone texture from DXA independently of density and enters FRAX (Ham's p. 574)</td></tr>
-<tr><td>Silent vertebral fracture detection</td><td>Not specified</td><td>Up to <strong>two-thirds</strong> are silent; spine X-rays or DXA <strong>vertebral fracture assessment</strong> detect them (Ham's pp. 574–575)</td></tr>
 <tr><td>Calcium daily intake targets</td><td>Elemental calcium <strong>1200–1500 mg/day</strong> for postmenopausal women and men over <strong>65</strong> (p. 772)</td><td>Institute of Medicine: <strong>1200 mg/day</strong> for women <strong>51</strong> or older and men over <strong>70</strong> (<strong>1000 mg/day</strong> up to 70) (Ham's p. 575)</td></tr>
 </tbody>
 </table>
