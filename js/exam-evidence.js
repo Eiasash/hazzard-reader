@@ -931,5 +931,5 @@ window.HazzardEvidence = (() => {
     const refLinkHref=hasNonHazzardRefLine?'':readHref;
     return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks};
   }
-  return {askedBadge,askedLabel,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
+  return {askedBadge,askedLabel,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
 })();

@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v584', RELEASED = '09.12.2026';
+  const VERSION = 'v585', RELEASED = '09.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -122,28 +122,28 @@
       const at = window.HazzardStorage?.status.snapshotAt;
       const time = at ? new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Jerusalem', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(at) : 'none yet';
       detail.textContent = 'Version ' + VERSION + ' (released ' + RELEASED + ') - ' + (navigator.onLine ? 'Online' : 'Offline') + ' - Offline copy: ' + (downloading ? progressText : complete ? 'complete' : 'incomplete') + ' - Last snapshot: ' + time + ((saveError || updateError) ? ' - ' + (saveError || updateError) : '');
-      const download=document.getElementById('downloadOffline');
-      if(download){
-        const why=complete?'The offline copy is already saved.':(!sw||offlineUnsupported)?'This browser does not support offline storage.':
-          !navigator.onLine?'Reconnect to download the offline copy.':waiting()?'Use the update control to activate the saved copy.':
-          (preparing||starting||registration?.installing)?'The live reader downloads its offline copy automatically.':'';
-        const retry = !!prepareError && navigator.onLine && !starting;
-        const label = retry ? 'Retry' : 'Download';
-        if (download.dataset.label !== label) {
-          download.dataset.label = label;
-          download.innerHTML = HazzardIcon(retry ? 'redo' : 'download') + '<span>' + label + '</span>';
-          download.setAttribute('aria-label', retry ? 'Retry offline download' : 'Download for offline');
-        }
-        setButtonUnavailable(download,retry ? '' : why);
-        download.hidden=download.disabled;
-        const status=document.getElementById('settingsOfflineStatus');
-        if(status){status.hidden=!download.disabled&&!prepareError&&!fallbackNotice;status.textContent=prepareError?(complete?'Existing copy available offline. ':'')+prepareError:(!rebuilding&&complete?'Works offline':!sw?'Offline storage unavailable':!navigator.onLine?'Offline copy incomplete':fallbackNotice?FALLBACK_NOTICE+(downloading?' ('+progress+'%)':''):downloading?progressText:slowNet&&!starting?'Paused on slow/data-saver connection':'Preparing offline copy');}
-      }
+      const download=document.getElementById('downloadOffline'),status=document.getElementById('settingsOfflineStatus');
       const again=document.getElementById('redownloadOffline');
-      if(again){
-        const reason=!sw?.controller?'The reader is still starting.':!navigator.onLine?'Reconnect to download the offline copy.':
-          waiting()||registration?.installing?'Finish the reader update first.':starting||preparing?'The offline download is in progress.':'';
-        setButtonUnavailable(again,reason);
+      if(download&&again&&status){
+        let message=text,action='';
+        if(!sw||offlineUnsupported)message='This browser cannot keep an offline copy.';
+        else if(waiting()||applying||!navigator.onLine){/* Use the current reader status. */}
+        else if(preparing||registration?.installing)message=progressText;
+        else if(starting)message='Checking the offline copy…';
+        else if(prepareError){message=(complete?'Existing copy available offline. ':'')+prepareError;action='Retry';}
+        else if(complete){message='Works offline';if(sw.controller)action='Download again';}
+        else{
+          message=fallbackNotice?FALLBACK_NOTICE:slowNet?'Offline download paused':'Offline copy incomplete';
+          action='Download';
+        }
+        if(status.textContent!==message)status.textContent=message;
+        again.hidden=action!=='Download again';
+        download.hidden=action!=='Download'&&action!=='Retry';
+        if(!download.hidden&&download.dataset.label!==action){
+          download.dataset.label=action;
+          download.innerHTML=HazzardIcon(action==='Retry'?'redo':'download')+'<span>'+action+'</span>';
+          download.setAttribute('aria-label',action==='Retry'?'Retry offline download':'Download for offline');
+        }
       }
       const summary = document.getElementById('appearanceSummary');
       summary.textContent='Storage details';
@@ -257,6 +257,7 @@
         // An intact earlier copy stays complete; the worker's own status reply decides.
         offlineUnsupported=!!error?.offlineUnsupported;prepareError=friendlyOffline(error);progress=null;
       }).finally(()=>{preparing=false;starting=null;requestStatus();});
+      render();
       return starting;
     }
     function watch(worker) {

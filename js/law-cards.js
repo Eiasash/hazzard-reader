@@ -134,7 +134,14 @@ window.HazzardLawCards = (() => {
   function teaches(card){
     return !card.companionOf&&card.id!=='ima-harrison-22e'&&!/^not read/i.test(card.coverage||'')&&card.bullets?.some(t=>t.trim());
   }
-  function sourceURL(id,harrison=false,examBack=false){const eb=examBack?'&examBack=1':'';return harrison?'?chapter=articles&lawCard='+encodeURIComponent(id)+eb+'#law-card-'+encodeURIComponent(id):'?chapter=articles'+eb+'#law-card-'+encodeURIComponent(id);}
+  function articleIndexURL(){
+    const params=new URLSearchParams(location.search);
+    return '?chapter=articles'+(params.get('chapter')==='articles'&&params.get('via')==='practice'?'&via=practice':'');
+  }
+  function sourceURL(id,harrison=false,examBack=false){
+    const card=encodeURIComponent(id);
+    return articleIndexURL()+(harrison?'&lawCard='+card:'')+(examBack?'&examBack=1':'')+'#law-card-'+card;
+  }
   function shortLocator(raw,isClinical=false){
     if(!isClinical)return null;
     let s=String(raw||'').trim();
@@ -364,7 +371,7 @@ window.HazzardLawCards = (() => {
         wrap.append(section);
       }
       if(focus){
-        const back=document.createElement('a');back.href='?chapter=articles';back.textContent='Required articles';back.dataset.readerMetadata='source';wrap.prepend(back);
+        const back=document.createElement('a');back.href=articleIndexURL();back.textContent='Required articles';back.dataset.readerMetadata='source';wrap.prepend(back);
       }else if(harrison.length)wrap.append(sourceIndex(harrison));
     }
     const nav=copy.querySelector('.chapter-nav');if(nav)nav.before(wrap);else copy.append(wrap);

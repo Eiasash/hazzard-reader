@@ -68,8 +68,8 @@ window.HazzardDrugs = (() => {
     const titleHeading = copy.querySelector(':scope > h1');
     if (titleHeading) titleHeading.hidden = true;
     const panel = el('section', '', 'drug-directory-layout'); panel.dataset.readerMetadata = 'drugs';
-    panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search drugs and classes" autocomplete="off" placeholder="Search medicines or classes">' +
-      '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="all">All</button><button type="button" data-kind="drug">Drugs</button><button type="button" data-kind="class">Classes</button></div>' +
+    panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search medicines and classes" autocomplete="off" placeholder="Search medicines or classes">' +
+      '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="all">All</button><button type="button" data-kind="drug">Medicines</button><button type="button" data-kind="class">Classes</button></div>' +
       '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>' +
       '<nav id="drugLetters" aria-label="Jump to a letter" hidden></nav>';
     copy.prepend(panel);

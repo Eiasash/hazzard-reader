@@ -92,12 +92,11 @@ def steps(page, url):
     go('?chapter=bank&q=mcq-3bde7ff46a9992e97fc59c24')
     page.locator('.mcq-options [data-option="0"]').click()
     page.locator('.mcq-result').wait_for()
-    go('?home=1')
-    page.locator('#desk[data-answered]:not([data-answered="0"])').wait_for()
-    page.locator('#homeStartToday').scroll_into_view_if_needed()
-    today = box(page, '#homeStartToday')
+    go('?practice=1')
+    page.locator('[data-review-link]').scroll_into_view_if_needed()
+    today = box(page, '[data-review-link]')
     yield ('Today',
-           'Tap Today on Home to see your daily review and new questions, then continue with the flashcards and memory hook for the day.',
+           'Tap Today in Practice to see your daily review and new questions, then continue with the flashcards and memory hook for the day.',
            min(HEIGHT, max(360, int(today[1] + today[3] + 24))), [today], [])
 
     go('?chapter=50s', 1500)
@@ -182,11 +181,11 @@ def steps(page, url):
            'In Practice, choose Create a test to select topics, length and mode. Choose Past exams for a complete official paper.',
            (top, bottom - top), [create_test, past_exam], [])
 
-    go('?chapter=drugs', 1500)
+    go('?chapter=drugs&via=practice', 1500)
     page.locator('#drugSearch').fill('Donepezil'); page.wait_for_timeout(1300)
     page.locator('summary', has_text='Donepezil').first.click(); page.wait_for_timeout(1000)
     yield ('Look up a medicine',
-           'In Practice, open Medicines index. Search by medicine name or tap a letter. Expand a medicine to find book pages, questions and Israeli brand names where available.',
+           'In Practice, open Medicines. Search by medicine name or tap a letter. Expand a medicine to find book pages, questions and Israeli brand names where available.',
            500, [box(page, '#drugSearch')], [])
 
     go('?tab=settings', 1200)
