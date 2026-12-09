@@ -272,6 +272,12 @@ First-line nonfulminant therapy drops metronidazole and favors oral vancomycin. 
 | Fulminant CDI | Hypotension, shock, ileus, or toxic megacolon | Enteral vancomycin 500 mg every 6 hours + IV metronidazole 500 mg every 8 hours |
 | Recurrent CDI | Relapse after initial therapy (15%–30% overall) | Oral vancomycin taper; fecal microbiota transplantation (FMT) cures 80%–90% |
 
+**How to read Clostridioides difficile (CDI) severity stages (Table 104-1)**
+
+- **Nonsevere vs Severe:** **Severe CDI** is flagged by **WBC ≥15,000/µL** or **creatinine ≥1.5 mg/dL**; both initial nonsevere and severe disease use **oral vancomycin 125 mg QID × 10 d** or **fidaxomicin** (200 mg BID × 10 d, preferred in current guidelines; metronidazole dropped).
+- **Fulminant CDI (escalation trigger):** **hypotension, shock, ileus, or toxic megacolon** → escalate immediately to **enteral vancomycin 500 mg q6h + IV metronidazole 500 mg q8h** (add rectal vancomycin for ileus) and call surgery early.
+- **Recurrent & safety trap:** treat relapse with vancomycin taper or FMT (80%–90% cure); **avoid antiperistaltics** (loperamide/opiates) and never rely on stopping the inciting antibiotic alone.
+
 > Current practice (not the book): Fidaxomicin 200 mg twice daily (10 days) is preferred over oral vancomycin. Fulminant disease adds rectal vancomycin for ileus. Israeli practice starts severe CDI therapy before stool results.
 
 <span data-exam-ids="mcq-1eb064d03b4a7940c7ca9ab5" data-exam-read-page="1675" data-reader-metadata="exam"></span><a id="cdi-recurrence-prevention"></a>

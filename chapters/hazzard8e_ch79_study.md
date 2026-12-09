@@ -43,6 +43,11 @@ The 2017 American College of Cardiology (ACC) and American Heart Association (AH
 | Stage 1 hypertension | 130–139 | Or 80–89 |
 | **Stage 2 hypertension** | 140 or more | Or 90 or more |
 
+**How to read ACC/AHA blood pressure categories (Table 79-1)**
+
+- **AND vs OR rule:** **Normal (<120 AND <80)** and **Elevated (120–129 AND <80)** require both numbers; **Stage 1 (130–139 OR 80–89)** and **Stage 2 (≥140 OR ≥90)** assign whichever category is higher.
+- **Geriatric & guideline notes:** no age adjustment is used, SBP classifies nearly all older adults (isolated diastolic HTN is rare), and ESC 2024 instead defines hypertension starting at **140/90 mm Hg**.
+
 > Current practice (not the book): The 2025 AHA/ACC guideline keeps the 2017 categories, whereas the 2024 European Society of Cardiology (ESC) guideline defines hypertension at 140/90 mm Hg and calls 120–139/70–89 mm Hg "elevated blood pressure."
 
 Systolic pressure predicts cardiovascular risk more strongly than diastolic blood pressure (DBP), especially after age 50. Isolated diastolic hypertension is rare in older adults, so geriatric hypertension is almost always classified by SBP alone. **Pulse pressure** (SBP minus DBP) and SBP reflect arterial stiffness and carry the greatest cardiovascular and cognitive risk.
@@ -209,6 +214,12 @@ The Israeli Society of Hypertension and Israeli Geriatrics Society avoids target
 | Ages 65–79, or ≥80 independent (ADL >5/6, no dementia) | Clinic ≥140/90; home/daytime ≥135/85 | Below 130/80 if tolerated; avoid <120/60 |
 | Age ≥80 without CKD, heart disease, or stroke | SBP ≥160 (140–160 by frailty); partial dependence >160 | Initial **140–150**, then 130–139 if tolerated; caution if DBP <60; start monotherapy |
 | Marked dependence and cognitive decline | Individualized | Base on symptoms, comorbidity, and polypharmacy; guide by standing BP if orthostatic |
+
+**How to read frailty-stratified hypertension targets (Israel 2026)**
+
+- **Fit ages 65–79 or independent ≥80 (ADL >5/6, no dementia):** start at clinic **≥140/90** (home ≥135/85) and target **<130/80** if tolerated — **avoid <120/60**.
+- **Age ≥80 without CKD/CVD or partially dependent:** start at **SBP ≥160** (140–160 by frailty; >160 if partial dependence) with monotherapy, targeting **140–150** first then 130–139 if tolerated (caution if **DBP <60**).
+- **Marked dependence/dementia & orthostasis rule:** individualize goals; check supine and standing BP every visit and guide by **standing BP** if seated SBP <130 causes orthostasis.
 
 **Postural hypotension** is the most common class-wide adverse effect. It often presents atypically as generalized weakness or fatigue rather than dizziness. Check supine and standing BP at every visit. If seated SBP below 130 mm Hg triggers orthostasis, base the target on standing BP instead.
 

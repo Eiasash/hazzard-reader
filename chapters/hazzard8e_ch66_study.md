@@ -26,6 +26,11 @@ In normal grief, self-worth stays intact and thoughts of death usually center on
 | Complicated (complex) grief | Persistent disabling grief | Up to **7%** of all older adults; **9%–25%** of bereaved older adults |
 | Prolonged grief disorder (PGD) | Intense grief distinct from yet often comorbid with major depressive disorder (MDD) | Persists **≥12 months** in adults (6 months in children and adolescents) |
 
+**How to read grief syndrome diagnostic boundaries**
+
+- **Normal grief vs MDE:** normal bereavement preserves self-worth and focuses on longing to reunite; pervasive worthlessness, hopelessness, anhedonia, or active suicidal ideation point to **major depression**.
+- **Prolonged grief disorder (PGD) threshold:** intense, disabling grief persisting **≥12 months** in adults (6 months in children/adolescents), distinct from yet often comorbid with MDD.
+
 ### Caregiving, loneliness, and pandemic resilience
 
 Family caregivers, commonly spouses or adult children, experience substantial physical and mental morbidity and mortality. They require routine screening for stressors and support. Subjective **loneliness** reflects an imbalance between desired and perceived social relationships rather than living alone.
@@ -57,6 +62,11 @@ Select cognitive tests by clinical setting and purpose. A specialist **neuropsyc
 | Quick selective screens | Clock Drawing Test, General Practitioner Assessment of Cognition (GPCOG), Mini-Cog, Memory Impairment Screen (MIS) | Higher selectivity for neurodegenerative disease |
 | Multi-domain tools | Mini-Mental State Examination (MMSE), Montreal Cognitive Assessment (MoCA), St. Louis University Mental Status Examination (SLUMS), Addenbrooke's Cognitive Examination (ACE), Test Your Memory (TYM) | Mild deficits and known memory complaints (longer, except self-administered TYM) |
 | Psychiatric symptom screens | Geriatric Depression Scale (GDS), Geriatric Anxiety Inventory (GAI), Patient Health Questionnaire-9 (PHQ-9), Young Mania Rating Scale (YMRS), Generalized Anxiety Disorder-7 (GAD-7), Primary Care Posttraumatic Stress Disorder Screen (PC-PTSD), Yale-Brown Obsessive Compulsive Scale (Y-BOCS) | Targeted mood, anxiety, trauma, and obsessive-compulsive screening |
+
+**How to read cognitive and psychiatric screening tiers**
+
+- **Brief to multidomain ladder:** start with very brief (**MTS, 6-CIT**) or quick selective screens (**Clock, GPCOG, Mini-Cog, MIS**); escalate to multidomain tools (**MMSE, MoCA, SLUMS, ACE, TYM**) for mild deficits or known complaints.
+- **Targeted psychiatric screens:** pair cognitive testing with **GDS / PHQ-9** (mood) or **GAI / GAD-7** (anxiety), and always rule out **delirium** first before diagnosing dementia or primary psychiatric illness.
 
 Structural brain **computed tomography (CT)** or magnetic resonance imaging (MRI) helps exclude neurologic or medical mimics. These scans also assess gray matter volume, cortical thickness, and vascular disease. When diagnosis remains uncertain, fluorodeoxyglucose positron emission tomography (FDG-PET) helps distinguish Alzheimer disease from frontotemporal dementia. Additional tools include cerebrospinal fluid (CSF) amyloid and tau, volumetric MRI, and single-photon emission computed tomography (SPECT).
 
@@ -332,6 +342,11 @@ At least one personality disorder affects **11% to 15%** of older adults, compar
 | Cluster A | Odd / eccentric | Paranoid, schizoid, schizotypal |
 | Cluster B | Impulsive / unstable | Antisocial, borderline, histrionic, narcissistic |
 | Cluster C | Anxious / fearful | Avoidant, dependent, obsessive-compulsive |
+
+**How to read DSM-5 personality disorder clusters (A–C)**
+
+- **Three clusters:** **A** = odd/eccentric (paranoid, schizoid, schizotypal); **B** = impulsive/unstable (antisocial, borderline, histrionic, narcissistic); **C** = anxious/fearful (avoidant, dependent, obsessive-compulsive).
+- **Geriatric pattern & diagnostic rule:** **Clusters A and C** predominate in older adults (Cluster C leads in late-life depression); always confirm an enduring pattern since adolescence/early adulthood and treat comorbid medical/psychiatric illness first.
 
 ### Assessment and management
 

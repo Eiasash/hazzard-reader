@@ -406,6 +406,12 @@ FIM outperforms the Barthel and Katz indices in responsiveness and shows high in
 | **2** | 25%–49% | Maximal assistance (walking <46 m or <12 stairs caps score at 2) |
 | **1** | <25% | Total assistance (one nighttime spill drops bladder score to 1) |
 
+**How to read FIM item scores (1–7)**
+
+- **No helper (6–7):** **7** = complete timely independence; **6** = modified independence (assistive device, extra time, or safety concern).
+- **Helper needed (1–5):** **5** = supervision/setup only (or independent household walk 15 m / 4–8 stairs); **4** = ≥75% effort (minimal contact); **3** = 50%–74% (moderate); **2** = 25%–49% (maximal); **1** = <25% (total).
+- **Exam traps:** FIM records the **lowest performance across shifts** — mandatory night fall supervision caps an independent walker at **5**, walking **<46 m or <12 stairs** caps locomotion at **2**, and one nighttime spill drops bladder to **1**.
+
 FIM records the lowest performance across shifts, creating important scoring traps. Mandatory nighttime supervision under fall-reduction policies artificially caps independent walkers at level 5.
 
 Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 5 locomotion means full-distance supervision or independent household mobility. Household mobility covers 15 m or 4 to 8 stairs. Always record concrete functional distances alongside FIM totals when comparing facilities.

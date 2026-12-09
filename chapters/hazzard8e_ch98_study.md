@@ -247,6 +247,12 @@ Atypia of undetermined significance (AUS) warrants repeat FNA or messenger RNA (
 | AUS or FLUS | Indeterminate cytology | Repeat FNA or molecular testing |
 | FN or suspicious for FN | Indeterminate follicular pattern | Radionuclide scan if low/borderline TSH, else surgery |
 
+**How to read thyroid nodule FNA size cutoffs and cytology (Table 98-8)**
+
+- **Ultrasound size cutoffs for FNA:** **≥1 cm** if high suspicion (solid hypoechoic, abnormal nodes); **≥1.5 cm** if moderate suspicion (isoechoic/hyperechoic solid); **≥2 cm** if low suspicion (mixed cystic-solid/spongiform); **no FNA** if purely cystic or <1 cm.
+- **Cytology pathways:** nondiagnostic → repeat US-FNA; AUS/FLUS → repeat FNA or molecular testing; FN → scan if low/borderline TSH, else surgery; malignant/suspicious → surgery.
+- **First-step trap:** always check **TSH first** — if TSH is low, do a radionuclide scan because hot nodules rarely harbor cancer and skip FNA; stop cancer surveillance after **two benign aspirates**.
+
 ![Figure 98-5: Management algorithm for nodular thyroid disease based on FNA results (p. 1555)](hazzard8e_ch98_figure98-5.webp)
 
 ### Benign nodular disease and compressive goiter

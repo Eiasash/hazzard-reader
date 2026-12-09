@@ -49,6 +49,12 @@ Slow **gait speed** alone predicts in-hospital death, major complications, and f
 | Risk Analysis Index | 14 items (age, sex, cancer, comorbidities, residence, function) | Outcomes up to 1 year |
 | Frailty Index | At least 30 health variables | Mortality, sensitive to change |
 
+**How to read preoperative frailty tools (Table 27-2)**
+
+- **Rapid clinic/bedside tools:** **CFS** (9-point judgment) predicts mortality and nonhome discharge; **FRAIL** (5 self-report items) predicts delirium and emergency-surgery risk.
+- **Multidomain & deficit tools:** **Edmonton Frail Scale** (0–17) predicts postoperative complications; **Risk Analysis Index** (14 items) predicts 1-year outcomes; **Frailty Index** (≥30 variables) tracks mortality and change.
+- **Decision rule:** adding frailty sharpens standard surgical scores (ASA, Lee, STS, EuroSCORE II), and slow gait speed alone should trigger full preoperative geriatric evaluation.
+
 ![Table 27-2: Selected frailty scales used in surgical risk estimation (p. 373)](hazzard8e_ch27_table-27-2_p373.webp)
 
 Match the frailty instrument to the clinical workflow and outcome of interest. The **FRAIL Scale** screens five self-reported domains and predicts emergency-surgery risk. Any licensed health professional can validly score the Clinical Frailty Scale:
@@ -424,6 +430,11 @@ In medical inpatients, a **Padua Prediction Score** of 4 or more marks high veno
 | 2 | Trauma or surgery within 1 month |
 | 1 | Age ≥70, heart or respiratory failure, acute MI, ischemic stroke |
 | 1 | Acute infection or rheumatologic disorder, body mass index (BMI) ≥30, hormonal therapy |
+
+**How to read the Padua VTE score**
+
+- **Decision threshold:** a total score of **≥4** defines high VTE risk in hospitalized medical patients and indicates pharmacologic prophylaxis (compulsory scoring in Israel since 2014).
+- **Fast mental tally:** any **3-point** factor (active cancer, prior VTE, ≥3-day immobility, thrombophilia) plus just **one 1-point** factor (such as age ≥70) immediately reaches **4**.
 
 Chronologic age never defines operative risk alone. Disease burden, baseline function, cognition, and patient goals guide every surgical and recovery decision. Minimally invasive techniques may lessen pain and speed recovery, though operative risk effects require further study.
 

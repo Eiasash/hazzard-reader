@@ -198,6 +198,11 @@ HFrEF is generally defined as an EF below 40% to 50%. The textbook uses a workin
 | **HFpEF** (preserved EF) | Working cutoff ≥45% | LVEF ≥50% | LVEF ≥50% |
 | **HFimpEF** (improved EF) | Not separately classified | Prior LVEF ≤40%, now >40% | — |
 
+**How to read HFrEF, HFmrEF, and HFpEF cutoffs**
+
+- **The LVEF boundaries:** **Hazzard** splits at **<45% vs ≥45%**; **AHA/ACC 2022** uses **≤40%** (HFrEF), **41%–49%** (HFmrEF), and **≥50%** (HFpEF); **ESC 2026** merges HFmrEF into HFrEF (**<50%** vs **≥50%**).
+- **HFimpEF & exam rule:** prior LVEF ≤40% that rises to >40% stays **HFimpEF** (continue HFrEF therapy), and bedside signs alone cannot separate HFrEF from HFpEF — always obtain imaging.
+
 **Clinical features distinguishing HFrEF from HFpEF**
 
 | Clinical feature | Favors HFrEF | Favors HFpEF |

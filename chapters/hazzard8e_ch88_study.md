@@ -152,6 +152,12 @@ A complete evaluation spans eight core CGA domains. These cover:
 | **Senior Adult Oncology Program 2 (SAOP2)** | 1 positive item triggers specialist consult; multiple trigger multidisciplinary team (MDT) | Self-report plus staff-administered final page |
 | **Abbreviated CGA (aCGA)** | Geriatric Depression Scale (GDS) ≥2, any activities of daily living (ADL)/instrumental ADL (IADL) deficit, or cognitive ≤6 triggers full scales | 15-item interview (3 ADL, 4 IADL, 4 Mini-Mental State Examination [MMSE], 4 GDS) |
 
+**How to read geriatric oncology CGA screens**
+
+- **Score-direction alert:** on **G8 (0–17)**, **lower is worse** (**≤14** = risk profile; >14 = no risk), whereas on **GFI (0–15)** and **VES-13 (0–10)**, **higher is worse** (**GFI ≥4**; **VES-13 ≥3** = vulnerable).
+- **Domain-trigger tools:** **SAOP2** triggers specialist/MDT referral from ≥1 positive item; **aCGA** triggers full scales for GDS ≥2, any ADL/IADL deficit, or MMSE subset ≤6.
+- **Decision rule:** these brief screens flag vulnerability for full CGA, whereas separate toxicity calculators (CARG/CRASH) estimate chemotherapy toxicity.
+
 ### Toxicity calculators and intervention trials
 
 CGA screens identify vulnerability, while separate **toxicity calculators** estimate severe chemotherapy risk. Three validated models apply to older adults:
@@ -163,6 +169,12 @@ CGA screens identify vulnerability, while separate **toxicity calculators** esti
 | **Cancer and Aging Research Group (CARG)** | Age ≥65 years; composite grade 3–5 toxicity | Low (0–5): **30%**; intermediate (6–9): **52%**; high (10–19): **83%** |
 | **CARG–Breast Cancer (CARG-BC)** | Age ≥65 years; stage I–III breast chemotherapy | Low (0–5); intermediate (6–11); high (≥12) |
 | **Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH)** | Age ≥70 years; separate grade 4 hematologic vs grade 3–4 nonhematologic | Low: **7%** hematologic / **33%** nonhematologic; high: **100%** / **93%** |
+
+**How to read chemotherapy toxicity models (CARG, CARG-BC, CRASH)**
+
+- **CARG (age ≥65, grade 3–5 toxicity):** **0–5** low (**30%**), **6–9** intermediate (**52%**), **10–19** high (**83%**).
+- **CARG-BC (age ≥65, stage I–III breast):** **0–5** low, **6–11** intermediate, **≥12** high.
+- **CRASH (age ≥70):** splits grade 4 **hematologic** (7% low → 100% high) from grade 3–4 **nonhematologic** toxicity (33% low → 93% high).
 
 ```chart
 type: bar

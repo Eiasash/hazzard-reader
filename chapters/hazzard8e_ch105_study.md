@@ -199,6 +199,12 @@ CURB-65 scores confusion, urea, respiratory rate, blood pressure, and age 65 or 
 | SMART-COP (SBP, multilobar, albumin, respiratory rate, tachycardia, confusion, oxygenation, pH) | SBP <90 (2), PaO₂ <60 or oxygen saturation (SpO₂) ≤90% or PaO₂/FiO₂ <250 at age ≥50 (2), arterial pH <7.35 (2), multilobar, albumin <3.5 g/dL, respiratory rate ≥30 at ≥50 y, heart rate ≥125, confusion (1 each) | Low 0–2, moderate 3–4, high 5–6, very high ≥7 for vasopressors or respiratory support |
 | ATS/IDSA ICU criteria | Major: mechanical ventilation or septic shock. Minor: SBP <90 needing fluids, ≥2 lobes, respiratory rate ≥30, confusion, urea ≥45 (BUN ≥20), PaO₂/FiO₂ ≤250, WBC <4,000, platelets <100,000, temp <36 °C | Intensive care admission for 1 major or 3 minor criteria |
 
+**How to read pneumonia severity scores (PSI, CURB-65, SCAP, SMART-COP, ATS/IDSA)**
+
+- **Admission decision line:** **PSI Class I–II** (≤70 pts) or **CURB-65 0–1** → outpatient; **PSI Class III** (71–90) or **CURB-65 2** → admit or short-stay unit (SSU); **PSI IV–V** (91–130 / >130) or **CURB-65 3–5** → hospital ward/ICU.
+- **ICU escalation tools:** **ATS/IDSA** triggers ICU for **1 major** (ventilation or septic shock) or **≥3 minor** criteria; **SCAP (>20 pts)** and **SMART-COP (≥5–7)** specifically predict need for vasopressors or ventilatory support.
+- **Geriatric caveat:** PSI heavily weights age and comorbidities (potentially over-admitting stable elders), so pair severity scores with frailty/CGA and goals of care.
+
 ### Site-of-care decisions and scoring traps
 
 Admit patients with **CURB-65 score 2 or higher** or PSI class III or higher. Combine scores with comprehensive geriatric assessment or frailty screening tools. A short-stay unit (SSU) is safe for CURB-65 of 2 or PSI class III.

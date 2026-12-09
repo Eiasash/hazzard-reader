@@ -47,6 +47,12 @@ Aging, chronic disease, and drugs disrupt sensorimotor and balance pathways keep
 | Home hazards, poor footwear, inappropriate spectacles | ★ Weak |
 | Alcohol consumption, nonsteroidal anti-inflammatory drugs (NSAIDs), external hazards | — Little or none |
 
+**How to read fall risk factor evidence grades (Table 43-1)**
+
+- **★★★ Strong:** prior falls, age, ADL limits, stroke/Parkinson/dementia, depression/fear of falling, psychoactive drugs or ≥4 meds, impaired gait/stepping/strength/reaction time, and poor visual contrast or peripheral sensation.
+- **★★ Moderate vs ★ Weak:** moderate factors include female sex, living alone, incontinence, arthritis, dizziness, acute antihypertensive changes, and acuity loss; weak factors include orthostatic hypotension, home hazards, and poor footwear.
+- **Exam trap (— Little or none):** alcohol and NSAIDs show little direct prospective cohort evidence for falls (due to underreporting/bias), though heavy alcohol still doubles post-fall TBI risk.
+
 ### Demographics, lifestyle, and medical conditions
 
 In community cohorts, **advanced age** and female sex predict falls. In hospitals and care homes, fall rates are equal or higher in men. Older women fall more in the community because they often live alone and weigh less. They also use more psychotropic drugs, have lower muscle strength, and face higher fracture risk from osteoporosis.
@@ -132,6 +138,12 @@ Simple tests measure stepping, chair rises, gait, and standing balance. The tabl
 | Sit to Stand Test | 5 chair rises as fast as possible | >12 s in book (≥12 s in source study) |
 | Short Physical Performance Battery (SPPB) | Standing balance, chair rise ability, and gait | 0–4 per test, total score 12 |
 | Romberg test (bedside balance screen) | Stand with feet together, eyes open then closed | Sway or balance loss eyes closed signals proprioceptive or vestibular loss |
+
+**How to read mobility and fall-risk screening tests (Table 43-2)**
+
+- **Timed balance/strength cutoffs:** **Alternate Step >10 s** (17 s clearly flags impairment), **Sit to Stand >12 s**, and **SPPB** scores 0–4 per task (total 0–12).
+- **TUG & World Falls rule:** Hazzard sets **no single book TUG cut-point** (record time and gait quality); World Falls Guidelines (2022) stratify fall risk using **gait speed <0.8 m/s** (preferred) or **TUG >15 s**.
+- **Exam trap:** mobility screens are distinct from disability scales (Barthel, FIM), frailty scores (Fried), and osteoporosis T-scores (fracture fragility, not fall risk).
 
 An Alternate Step Test of **17 seconds** signals balance impairment and future fall risk. By contrast, a low bone-density T-score (−2.7) reflects fracture fragility rather than fall risk. Moreover, the validation study behind these cutoffs showed only poor-to-fair accuracy and omitted the SPPB.
 
