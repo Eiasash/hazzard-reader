@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v600",
+      "date": "2026-12-10",
+      "changes": [
+        "Ham's tables and figures now load"
+      ]
+    },
+    {
       "version": "v599",
       "date": "2026-12-10",
       "changes": [
