@@ -341,7 +341,7 @@ In nursing homes, fortified favorites, snacks, and assisted meals help stabilize
 
 **Item 8: Avoid appetite stimulants or high-calorie supplements for anorexia or cachexia.** Instead optimize social supports, provide feeding assistance, and clarify goals of care. High-calorie supplements add weight without proven gains in quality of life, mood, function, or survival.
 
-The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to avoid. Megestrol adds minimal weight (1 in 12 patients) while risking thrombosis, fluid retention, and death (1 in 23 dies). Agents lacking adequate evidence include:
+The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to avoid. In the Cochrane meta-analysis versus placebo cited by AGS Choosing Wisely (mainly cancer/AIDS trials), megestrol produced one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23), while risking thrombosis and fluid retention. Agents lacking adequate evidence include:
 
 - Cannabinoids, docosahexaenoic acid (DHA), and eicosapentaenoic acid (EPA)
 - Thalidomide, anabolic steroids, and mirtazapine without depression

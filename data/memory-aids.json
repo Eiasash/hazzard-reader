@@ -2968,7 +2968,7 @@
             "items": [
               "Daily ethical dilemmas affect capable residents too across five domains: autonomy, decision-making capacity, surrogate decision making, quality of life, and treatment intensity.",
               "No standard capacity tool exists for this population; facilities should maintain or join an ethics committee to guide policy and difficult cases.",
-              "After COVID-19 quarantines of at least 14 days, eight priorities include an infection preventionist, telemedicine, deprescribing, Do Not Hospitalize orders, and smaller homelike units."
+              "Following early COVID-19 pandemic staffing shortages (when positive viral tests or close exposure required ≥14-day staff work quarantines), eight preparedness priorities include an infection preventionist, telemedicine, deprescribing, Do Not Hospitalize orders, and smaller homelike units."
             ]
           }
         ],
@@ -4284,14 +4284,14 @@
       },
       {
         "title": "Opioid use disorder (MOUD), naloxone, and tobacco",
-        "mnemonic": "Buprenorphine's Ceiling beats full agonist; Naloxone rescues ≥50 MME; Varenicline + NRT leads tobacco.",
+        "mnemonic": "Buprenorphine's Ceiling beats full agonist; Naloxone reverses any overdose — prescribe take-home kit at ≥50 MME/day; Varenicline + NRT leads tobacco.",
         "page": "324–326",
         "groups": [
           {
             "title": "",
             "items": [
               "Medications for opioid use disorder (MOUD) cut opioid use and mortality first-line: buprenorphine–naloxone (4:1 sublingual in objective withdrawal, 4/1–8/2 mg day 1, maintenance 16–24 mg/day; opioid use disorder [opioid use disorder (OUD)] only, avoid severe liver disease) is safer initially via partial-agonist respiratory ceiling (risk persists with sedatives), lower corrected QT interval (QTc) risk, and no renal adjustment, versus methadone (full agonist via licensed opioid treatment programs [OTPs], slight retention edge, higher overdose/QTc/cytochrome P450 [CYP450]/bone-loss risk) and monthly 380 mg intramuscular naltrexone (≥7–10 opioid-free days, 14 from long-acting; suits alcohol use disorder [alcohol use disorder (AUD)] + OUD; overdose risk if stopped).",
-              "Prescribe intranasal naloxone with caregiver training (watch renarcotization; nalmefene lasts longer; Israeli Nyxoid never replaces emergency services) at ≥50 morphine milligram equivalents (MME)/day, concurrent benzodiazepines, chronic obstructive pulmonary disease (COPD), obstructive sleep apnea (OSA), other substance disorders, or mental illness.",
+              "Low-dose naloxone reverses any acute opioid overdose regardless of daily dose (watch renarcotization; nalmefene lasts longer; Israeli Nyxoid never replaces emergency services). Prescribe take-home intranasal naloxone kits with overdose education for elevated risk: ≥50 morphine milligram equivalents (MME)/day, concurrent benzodiazepines, chronic obstructive pulmonary disease (COPD), obstructive sleep apnea (OSA), other substance disorders, or mental illness.",
               "Offer smokers counseling plus 1 of 7 approved drugs—five nicotine replacement therapies (NRTs: patch, gum, lozenge, spray, inhaler), sustained-release (SR) bupropion, or varenicline (0.5 mg daily days 1–3, twice daily days 4–7, 1 mg twice daily × 12 weeks; start 1–2 weeks pre-quit)—varenicline leads single agents, varenicline + NRT is strongest, dual NRT beats single, and e-cigarettes lack evidence."
             ]
           }
@@ -5895,7 +5895,7 @@
             "title": "",
             "items": [
               "In advanced dementia, avoid percutaneous tubes and offer careful hand-feeding, which matches survival and aspiration outcomes without raising agitation, restraints, or pressure ulcers.",
-              "Avoid appetite stimulants and high-calorie shakes: megestrol helps one in 12 gain weight while one in 23 dies; optimize mealtime support and appealing food.",
+              "Avoid appetite stimulants and high-calorie shakes: versus placebo in the Choosing Wisely Cochrane review (mainly cancer/AIDS trials), megestrol yields one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23); optimize mealtime support and appealing food.",
               "Do not prescribe medications without a drug-regimen review to remove unnecessary or appetite-suppressing drugs."
             ]
           }
@@ -8461,7 +8461,7 @@
       },
       {
         "title": "Energetics, neurology, and epidemiology",
-        "mnemonic": "Metabolic Rate Rises to Cope then Drops to Fail — Exhaustion arrives First, Slow Gait disables.",
+        "mnemonic": "Metabolic Rate Rises to Cope then Drops to Fail — Exhaustion is Often Earliest, Slow Gait disables.",
         "page": "618–619, 625–627, 629–630",
         "groups": [
           {
@@ -8469,7 +8469,7 @@
             "items": [
               "Resting metabolic rate (RMR; 60%–70% of daily energy use by indirect calorimetry) may initially rise above expected levels to fund repair (predicting mortality and multimorbidity) before falling in established frailty as resilience collapses.",
               "Nervous-system aging adds white-matter leukoaraiosis, slower reaction/dual-tasking, and post-60 preferential fast-fiber denervation with slow-fiber sprouting, alongside autonomic dysfunction, accelerated renal loss, anemia, malnutrition, and bone fragility.",
-              "Community frailty averages 11% at age ≥65 (range 4.0%–59%; 14% broad vs 10% Fried), reaching 16% at 80–84 and 26% at ≥85 (higher in women; U-shaped body mass index curve; 27%–80% hospitalized, 30%–70% institutionalized). Exhaustion usually appears first, slow gait and low activity best predict activities of daily living disability, nearly 60% >70 transition over 4.5 years (frail-to-nonfrail reversal very unlikely), and geroscience views multimorbidity and frailty as parallel accelerated aging."
+              "Community frailty averages 11% at age ≥65 (range 4.0%–59%; 14% broad vs 10% Fried), reaching 16% at 80–84 and 26% at ≥85 (higher in women; U-shaped body mass index curve; 27%–80% hospitalized, 30%–70% institutionalized). Exhaustion is most likely to appear first (not a scoring-order requirement), slow gait and low activity best predict activities of daily living disability, nearly 60% >70 transition over 4.5 years (frail-to-nonfrail reversal very unlikely), and geroscience views multimorbidity and frailty as parallel accelerated aging."
             ]
           }
         ],
@@ -8678,7 +8678,7 @@
             "items": [
               "Across 64 randomized controlled trials (RCTs), community exercise cut falls 23% (more with high balance challenge and 3 or more hours weekly), and rapid-stepping training cut falls 52% across seven trials.",
               "Exercise alone helps in Parkinson disease and cognitive impairment but not in long-term stroke. One post-discharge home trial raised falls 43%, and care-facility single-exercise evidence is mixed (one 25-week resistance-balance trial cut falls 55%).",
-              "First-eye cataract surgery cut falls 34% (second-eye 32%, nonsignificant, keeping operated-eye lens change under ±0.75 diopter). Outdoor single-lens distance glasses cut falls 40% in active multifocal wearers and low-vision home safety 41%, whereas general vision treatment failed or raised falls about 50%."
+              "First-eye cataract surgery cut falls 34% (second-eye 32%, nonsignificant, keeping operated-eye lens power change under 0.75 diopter in either direction). Outdoor single-lens distance glasses cut falls 40% in active multifocal wearers and low-vision home safety 41%, whereas general vision treatment failed or raised falls about 50%."
             ]
           }
         ],
@@ -11544,8 +11544,8 @@
             "title": "",
             "items": [
               "The health fund covers rehabilitation; cooperative cognitive decline, non-blocking pressure ulcers or feeding tubes, and temporary non-weight-bearing never bar referral, whereas acute infection, delirium, or deep vein thrombosis (DVT) defers it.",
-              "Notify the health fund at least 2 working days before discharge (reply within 2 working days), mandating inpatient care for no caregiver, non-weight-bearing, or neurological injury with Functional Independence Measure (FIM) under 75 or Barthel under 16 (of 20).",
-              "Minimum inpatient stays are at least 14 days orthopedic and 25 days neurological, with community assessment within 2 working days, program match within 5 working days, and family-physician reassessment at 6 months."
+              "Hospital notifies the health fund at least 2 working days before discharge (health-fund specialist replies within 2 working days from notice), mandating inpatient care for no caregiver, non-weight-bearing, or neurological injury with Functional Independence Measure (FIM) under 75 or Barthel under 16 (of 20).",
+              "Minimum inpatient stays are at least 14 days orthopedic and 25 days neurological; for community rehab, assessment occurs within 2 working days after discharge, program and plan match within 5 working days from referral, and family-physician reassessment at 6 months post-rehab."
             ]
           }
         ],
@@ -12410,7 +12410,7 @@
           {
             "title": "",
             "items": [
-              "Use antipsychotics only as a last resort when severe agitation threatens essential medical therapy or safety, starting haloperidol at 0.25 milligrams (mg) orally, intramuscularly, or intravenously (monitored settings only due to torsades de pointes and sudden death) every 30 minutes after rechecking vital signs toward an awake, manageable endpoint—most antipsychotic-naive older adults should require no more than 2.5 mg total load, followed by one-half of the load divided over 24 hours and tapered over 48 hours.",
+              "Use antipsychotics only as a last resort when severe agitation threatens essential medical therapy or safety, starting haloperidol at 0.25 milligrams (mg) orally, intramuscularly, or intravenously (monitored settings only due to torsades de pointes and sudden death); the dose may be repeated every 30 minutes after rechecking vital signs until the patient is awake and manageable—most antipsychotic-naive older adults should require no more than 2.5 mg total load, followed by one-half of the load divided over 24 hours and tapered over 48 hours as agitation resolves.",
               "Atypical alternatives and 24-hour maximums are quetiapine 12.5 mg (maximum 25 mg), olanzapine 2.5 mg (maximum 10 mg), and risperidone 0.25 to 0.5 mg (maximum 1.5 mg); all carry an official mortality warning in dementia and should be avoided in Parkinson disease and Lewy body dementia, while in ventilated intensive care unit (ICU) trials dexmedetomidine shortened delirium duration and ICU stay.",
               "Benzodiazepines are not first-line except for delirium from seizures or alcohol- or medication-withdrawal syndromes; return during a lucid interval for decision-making capacity and informed consent, and at the end of life (affecting more than 80% of patients; haloperidol is named first-line by Hazzard despite a negative randomized trial) add lorazepam starting at 0.5 to 1.0 mg orally, intravenously, or subcutaneously only for severe refractory agitated delirium per goals of care."
             ]
@@ -12720,7 +12720,7 @@
             "title": "",
             "items": [
               "Acetylcholinesterase inhibitors start at dementia (not mild cognitive impairment) to delay decline (18% to 48% may improve). Food eases gut upset, whereas bradycardia, atrioventricular nodal block, syncope, or unintentional weight loss trigger stopping.",
-              "With creatinine clearance in mL/min, cap galantamine at 16 mg daily for 9 to 59 (avoid below 9). For moderate-to-severe disease, halve memantine to 5 mg twice daily (or 14 mg extended-release) for 5 to 29.",
+              "Cap galantamine at 16 mg daily for CrCl 9–59 mL/min (avoid <9 mL/min). For moderate-to-severe disease with CrCl 5–29 mL/min, halve memantine to immediate-release 5 mg twice daily or extended-release 14 mg once daily.",
               "Lecanemab slows early Alzheimer decline 27% yet causes brain-edema imaging abnormalities in 12.6% (32.6% in apolipoprotein E epsilon-4 homozygotes). Manage agitation nonpharmacologically first unless unsafe, and begin 24-hour supervision when emergency judgment fails."
             ]
           }
@@ -13165,7 +13165,7 @@
             "items": [
               "Parkinsonism combines six motor features led by central bradykinesia: tremor at rest, rigidity, akinesia or bradykinesia, and postural reflex loss (TRAP), plus flexed posture and freezing of gait.",
               "Parkinson disease affects approximately 1% to 2% of people older than 60, is about 1.5 times more common in men, stays over 90% sporadic, and carries 10% to 20% misdiagnosis at autopsy.",
-              "Motor onset follows over 60% to 80% posterior putamen terminal loss (normal aging loses 0.5% to 1% yearly after the third decade), matching Braak stage 3 after premotor stages 1 to 2 and before dementia stages 5 to 6."
+              "Motor onset follows loss of over 60% to 80% of dopaminergic terminals in the posterior putamen (normal aging loses 0.5% to 1% yearly after the third decade), matching Braak stage 3 after premotor stages 1 to 2 and before dementia stages 5 to 6."
             ]
           }
         ],
@@ -13198,7 +13198,7 @@
             "title": "",
             "items": [
               "Stages 1–2 (premotor): Lewy pathology begins in the olfactory bulb and medulla (dorsal motor nucleus of vagus), causing anosmia, constipation, and REM sleep behavior disorder years before motor onset.",
-              "Stages 3–4 (motor): ascending spread reaches the substantia nigra (stage 3) and locus coeruleus, producing classic motor parkinsonism after >60%–80% posterior-dorsal putamen terminal loss.",
+              "Stages 3–4 (motor): ascending spread reaches the substantia nigra (stage 3) and locus coeruleus, producing classic motor parkinsonism after >60%–80% loss of posterior-dorsal putamen dopaminergic terminals.",
               "Stages 5–6 (cortical): neocortical Lewy body spread drives Parkinson disease dementia and psychosis."
             ]
           }
@@ -14168,13 +14168,13 @@
       },
       {
         "title": "Antidepressant prescribing principles",
-        "mnemonic": "Major not minor, skip in dementia; start low, go slow, watch falls and sodium.",
+        "mnemonic": "Major not minor; avoid routinely in uncomplicated dementia (reassess if comorbid major depression); start low, go slow, watch falls and sodium.",
         "page": "1008, 1012, 1014–1016",
         "groups": [
           {
             "title": "",
             "items": [
-              "Antidepressants show no clear superiority across agents and no evidence of benefit in minor depression or generally in dementia, most take 6 to 8 weeks for a measurable effect (with large placebo responses), and all carry key geriatric risks of falls, syndrome of inappropriate secretion of antidiuretic hormone (SIADH), and mortality.",
+              "Antidepressants show no clear superiority across agents, no evidence of benefit in minor depression, and questionable efficacy generally in uncomplicated dementia (favor nonpharmacologic and caregiver care; if tried for comorbid major depression, continue only with measurable benefit); most take 6 to 8 weeks for a measurable effect (with large placebo responses), and all carry key geriatric risks of falls, syndrome of inappropriate secretion of antidiuretic hormone (SIADH), and mortality.",
               "Start at a low dose and titrate slowly over multiple visits to improve adherence, let safety, side effects, and drug interactions set the maximum dose rather than chasing a fixed minimum effective dose, and ask routinely about hidden side effects such as sexual dysfunction.",
               "Avoid routine indefinite prescribing—almost half of residents in some nursing homes receive an antidepressant despite surprisingly low relapse risk after stopping—and continue indefinitely without reexamination only after multiple prior depressive episodes or true depressive relapse upon stopping."
             ]
@@ -14514,7 +14514,7 @@
             "items": [
               "Metastatic non-small-cell lung cancer: early care associated with higher quality of life, less depression, and longer survival (11.6 vs 8.9 months; book: 12).",
               "Many outcomes needed four months; immediate vs 3-month delay raised 1-year survival (63% vs 48%); noncancer trials cut hospitalizations and symptoms, least in dementia.",
-              "Hospice over 30 days tends to optimize quality and home death when wished; last-month nursing-home hospice cuts hospital deaths and raises pain opioids."
+              "Highest-quality hospice outcomes tend to occur with enrollment longer than 30 days (helping patients die in their own residence when wished); last-month nursing-home hospice is associated with fewer hospital deaths and higher likelihood of opioid pain treatment in dementia."
             ]
           }
         ],
@@ -16340,9 +16340,9 @@
           {
             "title": "",
             "items": [
-              "Mechanical valves require lifelong warfarin (never direct oral anticoagulants) at international normalized ratio (INR) 2 to 3 aortic (2.5 to 3.5 with risk factors) or 2.5 to 3.5 mitral (current guidelines drop routine aspirin); bioprostheses suit over age 65 aortic and 70 mitral (65 for both in current guidelines).",
+              "Mechanical valves require lifelong warfarin (never direct oral anticoagulants) at international normalized ratio (INR) 2 to 3 aortic (2.5 to 3.5 with risk factors) or 2.5 to 3.5 mitral — book adds aspirin 75 to 325 mg daily, whereas current guidelines target INR 2.5 aortic or 3.0 mitral without routine aspirin (add aspirin only for a separate indication); bioprostheses suit over age 65 aortic and 70 mitral (65 for both in current guidelines).",
               "For surgery, Hazzard holds warfarin 48 to 72 hours unbridged for low-risk mechanical aortic valves (bridging mitral or high-risk valves below INR 2) and treats nonbleeding INR 5 to 10 with 1 to 2.5 mg oral vitamin K (current practice holds warfarin alone unless over 10 or bleeding).",
-              "Pair surgical risk scores with frailty and a heart valve team; require preoperative dental clearance and skip nondental prophylaxis without infection, giving 2 grams oral amoxicillin 1 hour (30 to 60 minutes) before dental work (cephalexin 2 grams if allergic; 2026 American Heart Association guidance drops clindamycin)."
+              "Pair surgical risk scores with frailty and a heart valve team; require preoperative dental clearance and skip nondental prophylaxis without infection: book gives 2 grams oral amoxicillin 1 hour prior (penicillin allergy: clindamycin 600 mg or cephalexin 2 grams), whereas 2026 American Heart Association guidance drops clindamycin and uses cephalexin 2 grams (unless anaphylaxis, angioedema, or urticaria), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg 30 to 60 minutes prior."
             ]
           }
         ],
@@ -19791,13 +19791,13 @@
       },
       {
         "title": "Supportive and palliative oncology",
-        "mnemonic": "Early care adds five months; exercise beats fatigue, swabs beat drips at the end.",
+        "mnemonic": "Routine symptom checks can add ~5 months in cancer care; exercise eases fatigue, swabs beat drips near death.",
         "page": "1391–1393",
         "groups": [
           {
             "title": "",
             "items": [
-              "Early symptom care can add 5+ months survival; pain affects 50% to 90% (advanced), exercise eases fatigue, and haloperidol treats refractory nausea.",
+              "In cited cancer-care studies, routine early symptom assessment and intervention can improve overall survival by around 5 months (book: 'upwards of 5 months') without changing cancer treatment; pain affects 50% to 90% (advanced), exercise eases fatigue, and haloperidol treats refractory nausea.",
               "Exclude thyroid, vitamin B12, calcium, or liver mimics of depression; use selective serotonin reuptake inhibitors avoiding paroxetine, and mirtazapine when depression joins anorexia.",
               "Near death, artificial fluids or feeds never prolong life and may cause congestion; swabs ease dry mouth; nearly 40% of caregivers have comorbidities."
             ]
@@ -22358,7 +22358,7 @@
             "title": "",
             "items": [
               "Hazzard sets hemoglobin A1C (A1C) ceilings under 7.5% (Good), 8.0% (Intermediate), and 8.5% (Poor: any one of nursing home, end-stage illness, moderate-severe dementia, or 2+ basic daily activity impairments).",
-              "When taking insulin, a sulfonylurea, or a glinide, add a 0.5% floor (7.0% to under 7.5%, 7.5% to under 8.0%, 8.0% to under 8.5%). An A1C of 8.5% averages about 200 mg/dL.",
+              "When taking insulin, a sulfonylurea, or a glinide, target paired ranges: 7.0% to under 7.5% (Good), 7.5% to under 8.0% (Intermediate), and 8.0% to under 8.5% (Poor). An A1C of 8.5% averages about 200 mg/dL.",
               "Updated 2026 targets set A1C under 7.0% to 7.5% (Healthy, 70%+ time in range, blood pressure under 130/80 mm Hg) and under 8.0% (Complex, 50%+ in range, under 130/80), while Poor health skips A1C reliance (under 140/90)."
             ]
           }
@@ -22406,9 +22406,9 @@
           {
             "title": "",
             "items": [
-              "Good health (0–2 non-diabetes illnesses, 0 ADL and ≤1 IADL impairments): Hazzard A1C <7.5% (floor ≥7.0% on insulin/sulfonylurea/glinide; fasting 90–130 or 90–150 mg/dL).",
-              "Intermediate health (≥3 chronic illnesses, MCI/early dementia, or ≥2 IADL impairments): A1C <8.0% (floor ≥7.5% on hypoglycemia-risk drugs; fasting 90–150 mg/dL).",
-              "Poor health (end-stage illness, moderate–severe dementia, ≥2 ADL impairments, or long-term nursing facility): Hazzard A1C <8.5% (floor ≥8.0% on hypoglycemia-risk drugs; ADA 2026 avoids A1C reliance, fasting 100–180 mg/dL)."
+              "Good health (0–2 non-diabetes illnesses, 0 ADL and ≤1 IADL impairments): Hazzard A1C <7.5% (7.0%–<7.5% on insulin/sulfonylurea/glinide; fasting 90–130 or 90–150 mg/dL).",
+              "Intermediate health (≥3 chronic illnesses, MCI/early dementia, or ≥2 IADL impairments): A1C <8.0% (7.5%–<8.0% on hypoglycemia-risk drugs; fasting 90–150 mg/dL).",
+              "Poor health (end-stage illness, moderate–severe dementia, ≥2 ADL impairments, or long-term nursing facility): Hazzard A1C <8.5% (8.0%–<8.5% on hypoglycemia-risk drugs; ADA 2026 avoids A1C reliance, fasting 100–180 mg/dL)."
             ]
           }
         ],
@@ -23830,13 +23830,13 @@
       },
       {
         "title": "Pneumonia severity and admission",
-        "mnemonic": "Class three or score two admits you; arterial pH below 7.30 weighs 13 points.",
+        "mnemonic": "PSI class III or CURB-65 score 2 → admit (or short-stay unit); for ICU risk, SCAP scores arterial pH <7.30 highest (13 points).",
         "page": "1685–1687",
         "groups": [
           {
             "title": "",
             "items": [
-              "Admit for Pneumonia Severity Index (PSI) class III or higher (30-day mortality 0.1% in class I to 29.2% in class V) or confusion, urea, respiratory rate, blood pressure, age 65 or older (CURB-65) score 2 or higher.",
+              "Admit for Pneumonia Severity Index (PSI) class III or higher (30-day mortality 0.1% in class I to 29.2% in class V) or confusion, urea, respiratory rate, blood pressure, age 65 or older (CURB-65) score 2 or higher (a short-stay unit is a safe alternative for PSI class III or CURB-65 score 2).",
               "CURB-65 counts diastolic blood pressure 60 millimeters of mercury (mm Hg) or lower (30-day mortality: 0–1 is 0.7%–2.1%, 2 is 9.2%, 3 is 15%, 4–5 is over 40%). For intensive care, Severity of Community-Acquired Pneumonia (SCAP) gives 13 points for arterial pH below 7.30 and scores age 80 or older.",
               "Discharge requires heart rate below 100 per minute, respiratory rate below 24 per minute, axillary temperature below 37.2 degrees Celsius, systolic blood pressure above 90 mm Hg, oxygen saturation above 90%, good awareness, and oral tolerance. Stabilization takes 3 to 4 hospital days, or up to 7 days if frail."
             ]

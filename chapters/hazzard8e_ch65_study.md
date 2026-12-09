@@ -30,7 +30,7 @@ Only **~10%** receive adequate depression treatment in routine primary care; **c
 
 **ECT** is the **safest, fastest, most effective** therapy for severe, psychotic, catatonic, suicidal, or medication-refractory late-life depression (**>80% response, >60% remission**; typically 2–3×/wk for 6–12 sessions); **transient short-term memory loss almost always resolves within weeks**.
 
-**Six antidepressant prescribing principles:** (1) expect **6–8 weeks** for full response; (2) placebo effects are large (drug advantage rises with severity and may vanish in mild depression); (3) **do not prescribe for minor depression or uncomplicated dementia**; (4) start low, titrate to therapeutic dose; (5) **verify adherence before switching**; (6) proactively ask about sexual and adverse effects. For treatment-resistant late-life depression, **OPTIMUM** showed **aripiprazole augmentation** outperformed switching to bupropion.
+**Six antidepressant prescribing principles:** (1) expect **6–8 weeks** for full response; (2) placebo effects are large (drug advantage rises with severity and may vanish in mild depression); (3) **do not prescribe for minor depression or routinely in uncomplicated dementia** (questionable efficacy in dementia generally; if tried for comorbid major depression, continue only with measurable benefit); (4) start low, titrate to therapeutic dose; (5) **verify adherence before switching**; (6) proactively ask about sexual and adverse effects. For treatment-resistant late-life depression, **OPTIMUM** showed **aripiprazole augmentation** outperformed switching to bupropion.
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; American Psychiatric Association (APA), 2026; Royal College of Psychiatrists (RCPsych), 2026; <a href="https://www.nice.org.uk/guidance/ng222/chapter/Recommendations">NICE NG222, Tables 1 and 2, 2022</a>; Lenze et al. N Engl J Med 2023 (OPTIMUM trial)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-80f153dd89506d38a83cdd6b,mcq-e7a9b86ecadd6d67e6f524b1,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-efa1a6064be7ba2a539f8ad4,mcq-a699e7fd3c5f532783da5870">Asked 7x · 2026, 2025, 2024, 2022, 2020</a></p>
@@ -180,7 +180,7 @@ In long-term care, prioritize daylight, purposeful activity, noise reduction, an
 
 <details class="study-self-check" data-check-key="65s:recall-10"><summary>Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?</summary>
 
-<strong>Evidence shows no benefit in minor depression or dementia</strong>; favor nonpharmacologic care, watchful waiting, and caregiver support, discontinuing antidepressants in dementia lacking measurable benefit. (<a href="?chapter=65#p1012">p. 1012</a>)
+<strong>Evidence shows no benefit in minor depression and questionable efficacy generally in dementia</strong>; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. (<a href="?chapter=65#p1012">p. 1012</a>)
 
 </details>
 

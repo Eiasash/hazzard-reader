@@ -452,7 +452,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 | 1-yr mobility & plateau | Up to 50% (previously independent) need cane/walker; 10× nursing-facility risk; plateau 6 mo in most | [p. 801](?chapter=53#p801) |
 | Comorbidities & age >85 yr | >75% have ≥4 chronic illnesses; >85 yr: longer stay, worse lower-limb recovery, more pain/long-term care | [p. 801](?chapter=53#p801) |
 | Stage II+ pressure ulcers | ~5% within 21 d | [p. 801](?chapter=53#p801) |
-| FIM locomotion cutoffs | >2 needs ≈ 46 m (calculated) or 12–14 stairs; level 5 household ≥15 m (≈ 15 m, calculated) or 6–8 steps | [p. 800](?chapter=53#p800) (Cournan) |
+| FIM locomotion cutoffs | >2 needs ≈46 m (150 ft) or 12–14 stairs; level 5 household ≥15 m (50 ft) or 6–8 steps | [p. 800](?chapter=53#p800) (Cournan) |
 | Inpatient orthopedic rehab | ≥14 d minimum (shortening needs functional rationale; non–weight bearing qualifies) | MoH 4/2009 |
 
 <p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793</a> · <a href="?chapter=53#p794">p. 794</a> · <a href="?chapter=53#p795">p. 795</a> · <a href="?chapter=53#p796">p. 796</a> · <a href="?chapter=53#p797">p. 797</a> · <a href="?chapter=53#p798">p. 798</a> · <a href="?chapter=53#p799">p. 799</a> · <a href="?chapter=53#p800">p. 800</a> · <a href="?chapter=53#p801">p. 801</a> · Bhandari 2017 · American Society of Regional Anesthesia and Pain Medicine (ASRA) 2018/2026 · Cournan 2011 · Israeli Ministry of Health (MoH) 4/2009</p>

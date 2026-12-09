@@ -552,7 +552,7 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 | ≤1 mm | Physiologic pupil size difference (normal anisocoria limit) | — |
 | 60–80 mg/day × 5 d | Prednisone for idiopathic Bell palsy, then 5-day taper | — |
 | 512 Hz / 128 Hz | Tuning forks for hearing (512 Hz) and vibration (128 Hz) | — |
-| ≈ 36 cm (calculated) / ≥9 m | Near vision card distance (≈ 36 cm, calculated); minimum gait observation (≥9 m) | — |
+| ≈36 cm / ≥9 m | Near vision card distance (14 in in book); minimum gait observation | — |
 | 1–2 steps | Normal retropulsion recovery steps on pull test | — |
 | Up to 60% | Older adults with ≥1 neurologic sign (examine every older patient) | — |
 | Up to 20% | Hospitalized patients who develop delirium | — |
