@@ -11,7 +11,15 @@ window.HazzardDiagrams=(()=>{
   function lines(text,limit){
     const out=[];let row='';
     // Keep a printed page number with its prefix and a chart value with its separator.
-    const words=text.trim().replace(/(\bpp?\.|עמ[׳'])\s+(?=\d)/giu,'$1\u00a0').split(/[ \t\r\n]+/);
+    const normalized=text.trim().replace(/(\bpp?\.|עמ[׳'])\s+(?=\d)/giu,'$1\u00a0');
+    // Keep short parenthesised legal references together. For a longer cited title,
+    // keep its final word with the circular number and closing punctuation.
+    const words=/\p{Script=Hebrew}/u.test(normalized)
+      ? normalized.replace(/\([^()\n]+\)[?,.;:]?/gu,reference=>
+          measure.measureText(reference).width<=limit?reference.replaceAll(' ','\u00a0'):
+          reference.replace(/(\S+) (\d+(?:[./]\d+)+\)[?,.;:]?)$/u,'$1\u00a0$2')
+        ).split(/[ \t\r\n]+/)
+      : normalized.split(/[ \t\r\n]+/);
     for(const word of words){
       const proposal=row?row+' '+word:word;
       if(row&&measure.measureText(proposal).width>limit){out.push(row);row=word;}else row=proposal;
@@ -22,9 +30,12 @@ window.HazzardDiagrams=(()=>{
     if(row)out.push(row);return out;
   }
   function label(svg,rows,x,y,anchor='middle'){
-    const t=node('text',{x,y,'text-anchor':anchor});
-    rows.forEach((row,i)=>t.append(node('tspan',{x,dy:i?21:0},row)));
-    svg.append(t);
+    // A wrapped SVG text chunk starts its own bidi paragraph. Give punctuation and
+    // citations the direction of the entire label, including lines that start with a number.
+    const direction=svg.getAttribute('direction');
+    rows.forEach((row,i)=>svg.append(node('text',{
+      x,y:y+i*21,'text-anchor':anchor,direction,'unicode-bidi':'isolate'
+    },row)));
   }
   function connector(svg,x,y,toX,toY){
     const mid=(y+toY)/2;
@@ -135,16 +146,17 @@ window.HazzardDiagrams=(()=>{
         svg.append(node('rect',{x:Math.min(x(0),x(d.n)),y:height,width:Math.abs(x(d.n)-x(0)),height:9,rx:4,class:'diagram-bar'}));height+=27;
       }
     }else{
-      const x=i=>24+i*(width-48)/(data.length-1),y=n=>21+105*(max-n)/span;
-      svg.append(node('path',{d:'M24 '+y(0)+' H'+(width-24),class:'diagram-axis'}));
+      const column=(width-16)/data.length;
+      const names=data.map(d=>lines(d.label,column-8));
+      const x=i=>8+(i+.5)*column,y=n=>36+100*(max-n)/span;
+      svg.append(node('path',{d:'M'+x(0)+' '+y(0)+' H'+x(data.length-1),class:'diagram-axis'}));
       svg.append(node('polyline',{points:data.map((d,i)=>x(i)+','+y(d.n)).join(' '),class:'diagram-series'}));
-      data.forEach((d,i)=>svg.append(node('circle',{cx:x(i),cy:y(d.n),r:4,class:'diagram-bar'})));
-      // Match each plotted point to the numbered label below it.
-      const tickStep=Math.ceil(data.length/Math.max(1,Math.floor((width-48)/26)));
-      for(let i=0;i<data.length;i+=tickStep)svg.append(node('text',{x:x(i),y:147,'text-anchor':'middle',class:'diagram-index'},String(i+1)));
-      height=174;for(const [i,d] of data.entries()){
-        const name=lines((i+1)+'. '+d.label+' ·\u00a0'+d.value,width-24);label(svg,name,labelX,height,'start');height+=name.length*21+3;
+      for(const [i,d] of data.entries()){
+        svg.append(node('circle',{cx:x(i),cy:y(d.n),r:4,class:'diagram-bar'}));
+        svg.append(node('text',{x:x(i),y:y(d.n)-10,'text-anchor':'middle',class:'diagram-index'},d.value));
+        label(svg,names[i],x(i),161);
       }
+      height=165+21*(Math.max(...names.map(rows=>rows.length))-1);
     }
     const description=data.map(d=>d.label+' · '+d.value+(d.page?' · '+d.page:'')).join('\n');
     return {height:height+4,title,description,pages:[...new Set(data.map(d=>d.page).filter(Boolean))]};

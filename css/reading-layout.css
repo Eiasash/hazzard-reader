@@ -123,6 +123,7 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 /* Shared reading tables and book crops, including study summaries and feedback. */
 :is(.reading-copy,.mcq-explanation,#tableViewer) table {border-collapse:separate;border-spacing:0}
 :is(.reading-copy,.mcq-explanation,#tableViewer) :is(td,th) {border-block-end:1px solid var(--rule);vertical-align:top;text-align:start}
+:is(#copy[data-summary-mode],#tableViewer) tbody tr>:first-child {font-weight:600}
 :is(.reading-copy,.mcq-explanation,#tableViewer) tbody tr:nth-child(even)>* {background-color:var(--soft)}
 :is(.table-wide,#tableViewer .table-scroll) tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
 .reading-copy figure {margin-inline:0}
