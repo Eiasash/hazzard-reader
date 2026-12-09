@@ -1,10 +1,10 @@
 /* v487 (Eias, 07.12): everything around the reading text is scaled to the reading text.
    The reading text itself (#copy paragraphs, lists and tables in Book text, Summary, Quick revision and the law block)
-   is not touched here. Chrome never goes under 12 px and tap targets stay at least 32 px tall. */
+   is not touched here. Chrome never goes under 12 px and tap targets stay at least 44 px tall. */
 :root{
   --chrome:max(12px,calc(var(--type-body) * .8));          /* labels, chips, tabs, meta lines */
   --chrome-strong:max(13px,calc(var(--type-body) * .8667)); /* row titles, links that carry a row */
-  --tap-min:32px;
+  --tap-min:44px;
   --tint:color-mix(in srgb,var(--accent) 9%,transparent);
 }
 

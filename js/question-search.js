@@ -79,12 +79,16 @@ window.HazzardQuestionSearch = (() => {
         if(el.closest('[hidden],.answer-source-original,.answer-option-original,.reading-source-former')||!el.textContent.toLowerCase().includes(term))continue;
         const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
         const nodes=[];let text='',node;
-        while(node=walker.nextNode()){nodes.push([text.length,node]);text+=node.data;}
+        while(node=walker.nextNode()){
+          if(!HazzardChapterContent.isProseNode(node)){text+='\u0000';continue;}
+          nodes.push([text.length,node]);text+=node.data;
+        }
         const at=text.toLowerCase().indexOf(term),last=at+term.length-1;
         if(at<0)continue;
         const left=nodes.findLast(([offset])=>offset<=at),right=nodes.findLast(([offset])=>offset<=last);
         for(let fold=el.closest('details');fold;fold=fold.parentElement.closest('details'))fold.open=true;
         const range=document.createRange();range.setStart(left[1],at-left[0]);range.setEnd(right[1],last-right[0]+1);
+        if(!HazzardChapterContent.isProseRange(range))continue;
         requestAnimationFrame(()=>{
           if(!el.isConnected)return;
           el.scrollIntoView({block:'center'});

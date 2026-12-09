@@ -208,7 +208,7 @@ body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])
 }
 :root[data-theme=dark] body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])){
   --page:#121212;--surface:#1d1d1d;--soft:#292929;--rule:#78848d;
-  --action-fill:#5594d7;--on-accent:#0b121a;--ink:#fafafa;--muted:var(--ink);--accent:#5594d7;
+  --action-fill:#83b6ec;--on-accent:#0b121a;--ink:#fafafa;--muted:#d8dee4;--accent:#83b6ec;
 }
 body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
   box-sizing:border-box;width:100%!important;max-width:760px!important;padding:calc(var(--active-header-height,48px) + 4px) 16px calc(var(--tabs-height) + 14px);
@@ -334,9 +334,7 @@ body #reader .reading-finished .reading-end-actions {display:flex;gap:12px;justi
 body #reader .reading-finished [data-read-toggle] {justify-self:start;color:var(--muted);min-height:36px}
 body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test){padding:0;margin:0;border:0;border-top:1px solid var(--rule);border-radius:0}
 body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)>summary {display:flex;align-items:center;gap:8px;min-height:52px;padding:6px 0;list-style:none}
-body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)>summary::before {content:'▸';display:inline;color:var(--accent);font-size:.85em}
 body #copy details[dir=rtl]:not([open])>summary::before{content:'◂'}
-body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)[open]>summary::before {content:'▾'}
 body #copy details:is(.reading-extra,.study-cram,.study-numbers,.study-test)>summary::after {content:none}
 body :is(#copy,#cramBody,#revisionCards) .memory-hook>summary {display:grid!important;gap:2px;list-style:none}
 .memory-hook>summary::after {content:'Show details';color:var(--accent);font:500 var(--type-small)/1.4 var(--ui)}
@@ -388,7 +386,7 @@ body #reader .reading-copy .reading-finished [aria-pressed=true],body #reader .r
 @media(min-width:900px){body #mcqViewport .sim-actions.mcq-docked-actions .mcq-key-hints{display:none}}
 
 body #reader .reading-finished button[data-read-toggle] {display:inline-flex!important;flex-direction:row;align-items:center;gap:4px}
-body #panel :is(#flashcardLearnNew,#flashcardReveal).primary,body #flashcardView #flashcardLearnNew{background:var(--primary-blue)!important;color:white!important;border-color:var(--primary-blue)}
+body #flashcardView :is(#flashcardLearnNew,#flashcardReveal[aria-expanded=false],[data-flash-grade=know]:enabled){background:var(--primary-blue)!important;color:var(--primary-text)!important;border-color:var(--primary-blue)}
 body #mcqViewport .mcq-explanation .mcq-option-rationale{margin-inline-start:.25em}
 
 #panel #notebookChapterList .nb-chapter-open:not([hidden]){display:inline-flex;align-items:center;min-height:40px;color:var(--accent);font:600 var(--type-small)/1.4 var(--ui)}
@@ -397,3 +395,48 @@ body #mcqViewport .mcq-explanation .mcq-option-rationale{margin-inline-start:.25
 
 :root:has(#readerConnection:not([hidden])) {--reader-offline-band:22px}
 body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:flex!important;align-items:center;justify-content:center;inset-inline:0;top:100%;height:var(--reader-offline-band);box-sizing:border-box;border-bottom:1px solid var(--rule);background:var(--surface);color:var(--muted);font:500 var(--type-small)/1.25 var(--ui);white-space:nowrap}
+
+
+/* A single disclosure marker for content and settings. The reserved leading space
+   keeps it out of the score, count and title columns, including in RTL. */
+:is(#reader #copy,#panel #notebookChapterList,#panel,#library,#mcqViewport,#statsViewport)
+  details:where(.reading-extra,.study-numbers,.study-cram,.study-test,.study-current-practice,.memory-hook,
+    .book-section-notes,.read-references,.read-editorial-notes,.library-options,.practice-group,.settings-group,
+    .nb-chapter,.nb-group,.cram-card,.stats-more,.stats-disclosure,.answer-full,.answer-sources,.mock-extra,
+    .sim-result-chapter,.mcq-error-rule-row)>summary {
+  position:relative;list-style:none;padding-inline-start:1.35em;
+  &::-webkit-details-marker {display:none}
+  &::marker {content:""}
+  &::before {
+    content:"";display:block;position:absolute;inset-inline-start:.32em;top:50%;box-sizing:border-box;
+    width:.45em;height:.45em;margin:0;border:solid var(--accent);border-width:0 2px 2px 0;
+    transform:translateY(-50%) rotate(var(--fold-angle,-45deg));pointer-events:none
+  }
+}
+details:dir(rtl)>summary {--fold-angle:135deg}
+details[open]>summary {--fold-angle:45deg}
+#panel #notebookChapterList .nb-chapter-summary::after {content:none}
+
+body :is(#mcqViewport,#reader,#library,#flashcardView,#panel)
+  :is(.choice-chips,.test-chips,.directory-types,.mcq-filters,.mcq-source-choices,.sim-nav-filters,.mcq-quick-filters,
+      .collection-head nav,#sizeChoices,#fontChoices,#themeChoices)
+  :is(button,a):is([aria-pressed=true],[aria-current=page]) {
+  background:var(--accent-soft)!important;color:var(--ink)!important;border-radius:6px;
+  box-shadow:inset 0 -3px var(--accent)!important
+}
+#mcqViewport :is(a.mcq-list-practice,.practice-empty .practice-result-actions>a:only-child) {
+  display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;
+  margin-block:.45em;padding:.45em .9em;border-radius:8px;
+  background:var(--primary-blue);color:var(--primary-text);font-weight:600;text-align:center;text-decoration:none
+}
+#mcqViewport .practice-result-actions>button:not(.primary):enabled {
+  border:1px solid var(--rule);border-radius:8px;padding:.4em .8em;color:var(--accent);background:var(--surface)
+}
+
+body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date.settings-active-section {
+  display:flex;flex-direction:column;align-items:stretch;gap:8px;
+}
+#panel .settings-exam-date.settings-active-section>#examDatePurpose {display:block;color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
+body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examDateInput {width:100%;max-width:100%;min-height:44px}
+#panel .settings-exam-date.settings-active-section>#examDateNote:empty {display:none}
+#panel #examDateSave:not([hidden]) {min-height:44px;background:var(--primary-blue);color:var(--primary-text);border-color:var(--primary-blue);font-weight:600}
