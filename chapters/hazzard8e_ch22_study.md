@@ -95,6 +95,12 @@ Created in 1991, the Beers Criteria were updated in 2019 by 13 American Geriatri
 | **Antipsychotics** | Avoid except for approved uses: schizophrenia, **bipolar disorder**, Parkinson disease psychosis, adjunctive major depression, or short-term antiemetics (dementia-independent mortality risk added 2023) | For behavioral and psychological symptoms of dementia (BPSD) or delirium, use only if nonpharmacologic care (e.g. AGS CoCare: Hospital Elder Life Program [HELP]) fails and substantial harm threatens; in dementia with Lewy bodies (DLB) and Parkinson disease, avoid metoclopramide, prochlorperazine, promethazine, and all antipsychotics except **clozapine, pimavanserin, and quetiapine** |
 | **Gastrointestinal & pain** | Avoid scheduled **proton pump inhibitors (PPIs) >8 weeks** without high-risk/maintenance indication; avoid metoclopramide (>12 weeks except gastroparesis), chronic oral non-cyclooxygenase-2 (COX-2)-selective nonsteroidal anti-inflammatory drugs (NSAIDs) (or short-term with steroids/anticoagulants/antiplatelets), indomethacin, ketorolac, meperidine, and oral mineral oil | PPI exceptions: chronic NSAIDs/corticosteroids, erosive esophagitis, Barrett esophagus, hypersecretion, failed taper or histamine-2 receptor antagonist (H2RA); use PPI or misoprostol gastroprotection if NSAIDs unavoidable; lifestyle measures, alginate (2-hour drug separation), and nighttime H2RAs for gastroesophageal reflux disease (GERD) |
 
+**How to read AGS Beers high-risk drug classes**
+
+- **2023 major shifts:** avoid starting **warfarin** and avoid long-term **rivaroxaban** (prefer apixaban; continue stable warfarin if TTR >70%); avoid **all sulfonylureas** and **primary-prevention aspirin**; avoid scheduled **PPIs >8 weeks** without a maintenance indication.
+- **CNS & antipsychotic rule:** avoid benzodiazepines, Z-drugs, 1st-gen antihistamines, paroxetine, doxepin >6 mg/d, and SMRs; in Parkinson disease/DLB, only **clozapine, pimavanserin, and quetiapine** are acceptable antipsychotics.
+- **Cardiovascular caps:** avoid digoxin first-line or **>0.125 mg/day**, clonidine, peripheral alpha-1 blockers for HTN, and immediate-release nifedipine.
+
 **Clozapine** carries agranulocytosis risk and requires weekly blood draws for the first 6 months. Olanzapine and quetiapine become anticholinergic at higher doses. Typical antipsychotics, such as haloperidol, carry high extrapyramidal symptom (EPS) risk. Additional clozapine harms include:
 
 - Neutropenia and sialorrhea
@@ -127,6 +133,12 @@ Continue long-term PPI therapy when a definitive high-risk indication exists. Ke
 | **Use with caution** | Mirtazapine, SSRIs, SNRIs, TCAs, carbamazepine, oxcarbazepine, antipsychotics, diuretics, tramadol; trimethoprim-sulfamethoxazole (TMP-SMX) + renin-angiotensin system (RAS) blocker | Monitor sodium for syndrome of inappropriate antidiuretic hormone secretion (SIADH); watch hyperkalemia in reduced creatinine clearance (CrCl) |
 | **Drug–drug interactions** | **≥3 CNS-active drugs** (including SMRs and gabapentinoids); opioids + benzodiazepines or gabapentinoids; ≥2 anticholinergics; ≥2 RAS inhibitors (or + potassium-sparing diuretic) in chronic kidney disease (CKD) stage ≥3a; lithium + angiotensin-converting enzyme (ACE) inhibitors/angiotensin receptor blockers (ARBs)/angiotensin receptor–neprilysin inhibitors (ARNIs)/loop diuretics; phenytoin + TMP-SMX; theophylline + cimetidine/ciprofloxacin; warfarin + amiodarone/ciprofloxacin/macrolides (not azithromycin)/TMP-SMX/SSRIs | Avoid combinations or monitor INR closely when warfarin interaction is unavoidable |
 | **Renal limits (CrCl / eGFR)** | Levetiracetam (≤80 mL/min); **baclofen** (eGFR <60); gabapentin/pregabalin (<60); dofetilide (20–59 reduce, <20 avoid); H2RAs (<50); rivaroxaban/edoxaban (15–50 reduce, <15 avoid; edoxaban >95 avoid); **<30 mL/min** avoid nitrofurantoin (any CrCl for suppression), dabigatran, fondaparinux, amiloride, spironolactone, triamterene, duloxetine, **all NSAIDs**, probenecid, extended-release tramadol (reduce ciprofloxacin, enoxaparin, immediate-release tramadol, colchicine); TMP-SMX (15–29 reduce, <15 avoid) | **Apixaban** CrCl <25 mL/min restriction removed in 2023; withdrawn drugs (chlorpropamide, methyldopa, reserpine, ranitidine, rosiglitazone) remain PIMs |
+
+**How to read Beers condition, interaction, and renal rules**
+
+- **Drug–disease rules:** avoid NSAIDs/pioglitazone/dronedarone in symptomatic HF; avoid **all opioids**, steroids, H2RAs, anticholinergics, and benzos in delirium; avoid CNS-active drugs after falls/fractures.
+- **High-risk combinations:** avoid **≥3 CNS-active drugs**, opioids + benzos/gabapentinoids, ≥2 anticholinergics, and ≥2 RAS inhibitors (or + K-sparing diuretic) in CKD ≥3a.
+- **Renal thresholds & 2023 trap:** avoid **baclofen** at eGFR <60, and avoid nitrofurantoin, dabigatran, NSAIDs, and ER tramadol at CrCl **<30 mL/min**; **apixaban** CrCl <25 restriction was **removed** in 2023.
 
 ### STOPP/START and anticholinergic burden
 
@@ -355,6 +367,12 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 | **Healthy older adults** | **7%–7.5%** | **<7.0%–7.5%** (<53–58 mmol/mol) |
 | **Moderate comorbidity / complex health** (life expectancy <10 years, multiple chronic illnesses, ≥2 ADL impairments, or mild-to-moderate cognitive impairment) | **7.5%–8%** | **<8.0%** (<64 mmol/mol) |
 | **Multiple comorbidities / very complex or LTC** | **8%–9%** | Avoid HbA1c reliance; prevent hypoglycemia and symptomatic hyperglycemia |
+
+**How to read glycemic targets by health tier**
+
+- **Healthy tier:** target HbA1c **7%–7.5%** (ADA <7.0%–7.5%); avoid pushing below 7.5% with hypoglycemic drugs in most older adults.
+- **Complex / moderate comorbidity tier:** relax to **7.5%–8%** (ADA <8.0%) when life expectancy is <10 years, ≥2 ADL limits, or mild-to-moderate cognitive impairment exist.
+- **Very complex / LTC tier:** AGS allows **8%–9%**, and 2026 ADA drops reliance on HbA1c altogether to prioritize avoiding hypoglycemia and symptomatic hyperglycemia.
 
 **AGS Choosing Wisely** advises avoiding first-line antipsychotics, megestrol, and benzodiazepines, which can more than double crashes, falls, and hip fractures. Alongside glycemic de-intensification, it sets six further restraint benchmarks:
 

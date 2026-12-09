@@ -50,6 +50,12 @@ Matching medical acuity, rehabilitation potential, nursing needs, and overnight 
 | Assisted living / sheltered residential care | Group living staffed mainly by resident assistants; minimal licensed nursing; no on-site physician | ~28 months |
 | Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU) with 24/7 on-call clinician; no continuous home custodial care | Expected survival ≤6 months; ~72 days |
 
+**How to read the post-acute and LTC acuity continuum**
+
+- **High-acuity post-acute (top 3 rows):** complex-care hospital (~27 d, daily physician), intensive inpatient rehab (~12 d, ≥3 h/day therapy 5 d/wk), and post-acute nursing ward (~14–25 d, 24-h nursing with limited therapy).
+- **Chronic & community settings (middle 3 rows):** nursing homes provide 24-h RN/CNA care; home health gives intermittent visits (≤1/day, no 24-h custodial care); assisted living has minimal licensed nursing and no on-site physician.
+- **Hospice & placement rule:** hospice targets ≤6-month prognosis without continuous home custodial care; mismatching acuity in either direction raises rehospitalization.
+
 Facility names and funding rules vary widely across countries. Before discharge, verify actual staffing, pharmacy access, equipment, and overnight caregiving.
 
 <p class="section-sources">Sources: <a href="?chapter=18#p251">Hazzard p. 251–252</a>.</p>

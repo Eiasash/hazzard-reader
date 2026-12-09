@@ -146,6 +146,12 @@ Cognitive morbidity is the most common postoperative complication in older adult
 | Delayed neurocognitive recovery | New cognitive decline ≤30 days after surgery without acute delirium (aligns with mild or major neurocognitive disorder) |
 | Postoperative neurocognitive disorder | Decline persisting or newly diagnosed >30 days and ≤12 months postoperatively (interchangeable with postoperative cognitive dysfunction, or POCD) |
 
+**How to read perioperative neurocognitive disorder (PND) timing**
+
+- **Baseline:** preexisting neurocognitive disorder (MCI or dementia) is present before surgery.
+- **≤1 week (or until discharge):** **postoperative delirium (POD)** — acute fluctuating inattention/awareness (distinct from brief emergence delirium).
+- **≤30 days vs >30 days to ≤12 months:** new non-delirium cognitive decline within 30 days is **delayed neurocognitive recovery**; decline persisting or newly diagnosed from **>30 days to 12 months** is **postoperative neurocognitive disorder** (formerly POCD).
+
 ### Delirium incidence, risk factors, and screening
 
 Noncardiac POD spans 5%–52% across older studies. A 2020 meta-analysis reported pooled POD of **17%** in noncardiac GA (35 studies; n = 17,241). Cardiac surgery POD was 15% across 19 studies (n = 15,090; 95% confidence interval 13%–18%). POD worsens multiple postoperative outcomes:

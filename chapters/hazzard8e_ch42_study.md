@@ -15,6 +15,8 @@ Frailty is a **multisystem loss of physiologic reserve and stress resilience** t
 
 The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail** (there is **no "very frail"** tier), **1–2 = prefrail**, **0 = robust**. **Weight loss is NOT mandatory** if 3 other criteria are met; **exhaustion typically appears earliest**.
 
+**Fried physical frailty phenotype criteria (Table 42-2)**
+
 | Criterion | Fried threshold |
 |---|---|
 | Unintentional weight loss | **>4.5 kg (>10 lb)** or ≥5% in prior year |
@@ -22,6 +24,12 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 | Low physical activity | **<383 kcal/wk (men)** or **<270 kcal/wk (women)** |
 | Slowness | Timed **4.6-m (15-ft) walk** in slowest 20% (sex/height) |
 | Weakness | **Handgrip dynamometry** in lowest 20% (sex/BMI) |
+
+**How to read the Fried physical frailty phenotype (0–5)**
+
+- **Score bands:** **0** = robust, **1–2** = prefrail, and **≥3** = frail (there is **no "very frail"** Fried tier).
+- **Clinical order:** **exhaustion** usually appears earliest; **weight loss is not mandatory** if 3 other criteria are met.
+- **Exam trap:** age, BMI alone, falls, walker use, dementia/MMSE/MoCA, depression, and ADL/IADL disability score **0 Fried points** — Fried misses cognition and sarcopenic obesity.
 
 **High-yield exam trap — NOT Fried criteria:** age, BMI alone, falls, fear of falling, cane/walker use, unsteady gait, dementia/MMSE/MoCA, depression, ejection fraction, hospitalizations, and IADL/ADL disability do **not** score Fried points. Key limitations: misses **cognition**, requires in-person dynamometry/walk testing, and can miss **sarcopenic obesity**.
 
@@ -36,6 +44,8 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 
 **Clinical Frailty Scale (CFS):** clinician judgment of **baseline dependence 2 weeks prior** (not age, living alone, or rollator use). Tiers: **1–3** fit/managing well; **4** vulnerable; **5** mildly frail (**IADL** help); **6** moderately frail (**outside, housework, bathing, minimal dressing — IADL + ADL**); **7** severely frail (complete personal-care dependence, stable); v2.0 adds **8** very severely frail and **9** terminally ill (<6 mo).
 
+**Frailty scales and screening instruments (Table 42-3)**
+
 | Instrument | Format & cutoff | Best clinical match (e.g., pre-TAVI) |
 |---|---|---|
 | **Frailty Index (FI)** | ≥30–40 items; ratio 0–1 (ceiling ~0.7) | Chart / comprehensive geriatric assessment (CGA) |
@@ -44,6 +54,12 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 | **Edmonton (EFS)** | 9 domains, **0–17** (includes clock draw & TUG) | Multidomain bedside assessment |
 | **VES-13** | **≥3/10** (age, self-rated health, function) | Self-report oncology/community vulnerability |
 | **Gill / Brief Frailty** | Gill: **3-m walk >10 s** or chair stand; Brief: **0–3** (cognitive, ADL, mobility) | Fast gait/chair or clinic screen |
+
+**How to read frailty scales and screening instruments**
+
+- **Continuous ratio vs bedside judgment:** **Frailty Index (FI)** divides ≥30–40 deficits by total considered (empirical ceiling **~0.7**); **CFS (1–9)** judges baseline dependence **2 weeks prior** (1–3 fit, 4 vulnerable, 5 IADLs, 6 IADL + bathing/dressing, 7 total care stable, 8 end-of-life, 9 terminal <6 mo).
+- **No-equipment self-report screens:** **FRAIL ≥3/5** works by interview/phone; **VES-13 ≥3/10** screens community/oncology vulnerability.
+- **Performance & multidomain clinic screens:** **Edmonton (0–17)** includes clock draw and TUG; **Gill** flags 3-m walk >10 s or chair stand.
 
 <p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620–623</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>; <a href="?chapter=8#p124">Ch. 8 p. 124</a>, <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7458601/">Rockwood and Theou (2020)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4084863/">Morley et al. (2013)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4515112/">Morley et al. (2012)</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-427dd5d1617e80e5e1500067,mcq-2f9b0a4a271f750ea9bfb769">Asked 3x · 2026, 2025, 2024</a></p>

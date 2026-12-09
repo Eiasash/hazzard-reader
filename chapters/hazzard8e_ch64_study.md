@@ -184,6 +184,11 @@ Preliminary criteria came from **68** men with CTE aged 17 to 98 years (mean 59.
 | Stage III | Severe | Confluent sulcal patches, superficial NFTs, substantial medial temporal spread (CA4, CA2, CA1, entorhinal/perirhinal cortex, amygdala), substantia nigra, thalamus, hypothalamus (<a href="?chapter=64#book-figure-64-4">Figure 64-4</a>) |
 | Stage IV | Severe | Dense cortex, medial temporal, diencephalon (mammillary bodies), brainstem, cerebellar dentate, basis pontis, and spinal cord lesions; neuronal/myelin loss, gliosis, widespread TDP-43; calcarine cortex usually spared (<a href="?chapter=64#book-figure-64-5">Figure 64-5</a>) |
 
+**How to read McKee CTE pathological stages (I–IV; Table 64-1)**
+
+- **Mild / Low CTE (Stages I–II):** Stage I has 1–2 focal perivascular sulcal epicenters; Stage II has ≥3 multiregional lesions with adjacent sulcal/gyral spread, **sparing the medial temporal lobe** (<5 of 10 consensus features).
+- **Severe / High CTE (Stages III–IV):** **medial temporal involvement** (hippocampus/amygdala/entorhinal) marks **Stage III**, and dense widespread cortex/brainstem/spinal cord p-tau + TDP-43 (sparing calcarine cortex) defines **Stage IV** (≥5 of 10 features).
+
 Both epicenter number and anatomical spread advance across stages. Medial temporal involvement marks the transition to stage III. When whole-hemisphere slides are unavailable, consensus criteria grade CTE on restricted tissue blocks.
 
 Restricted grading defines **low CTE** as fewer than 5 of 10 features (stages I–II). High CTE requires 5 or more of those 10 features (stages III–IV). The 10 consensus features evaluate NFTs across these regions:
@@ -233,6 +238,11 @@ After minor head injury with full alertness, observe the patient for several hou
 | --- | --- |
 | Within 1 hour | GCS ≤ 12 on arrival, GCS < 15 at 2 hours, suspected open/depressed/basal skull fracture, post-traumatic seizure, focal neurological deficit, or > 1 vomiting episode |
 | Within 8 hours (or 1 hour if presenting > 8 hours late) | Any LOC or amnesia plus age ≥ 65 years, bleeding/clotting disorder, dangerous mechanism (e.g. fall > 1 m or 5 stairs), or > 30 minutes retrograde amnesia |
+
+**How to read NICE head CT timing criteria (NG232)**
+
+- **Scan within 1 hour:** GCS ≤12 on arrival, GCS <15 at 2 hours, suspected skull fracture, seizure, focal deficit, or >1 vomiting episode.
+- **Scan within 8 hours (or 1 hour if delayed >8 h):** any loss of consciousness or amnesia plus **age ≥65**, coagulopathy, dangerous mechanism (fall >1 m or 5 stairs), or >30 min retrograde amnesia — and consider CT within 8 hours for **any** injured patient on anticoagulants or non-aspirin antiplatelets even without other signs.
 
 ### Anticoagulants and their reversal
 

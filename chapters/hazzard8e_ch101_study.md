@@ -41,6 +41,12 @@ The 2010 American College of Rheumatology/European League Against Rheumatism (AC
 | Acute phase | Abnormal C-reactive protein (CRP) or erythrocyte sedimentation rate (ESR) | 1 |
 | Duration | Symptoms ≥6 weeks | 1 |
 
+**How to read 2010 ACR/EULAR rheumatoid arthritis scoring (0–10)**
+
+- **Mandatory entry gate & cutoff:** requires **≥1 joint with definite clinical synovitis** not better explained by another disease (pain or positive serology without swelling **never** qualifies); a total of **≥6/10** classifies definite RA.
+- **Point drivers:** small joints weigh much heavier than large joints (>10 joints with ≥1 small = **5 pts**), and high-positive RF or ACPA (>3× ULN = **3 pts**) plus abnormal CRP/ESR (1 pt) and duration ≥6 weeks (1 pt) quickly cross 6.
+- **Geriatric caveat:** validation cohorts averaged age 46–58; **anti-CCP** stays stable with normal aging (unlike RF) and reaches 88%–96% specificity.
+
 A total score of **6 or more out of 10** classifies definite RA. Validation cohorts averaged 46 to 58 years of age. Utility in community adults older than 60 years therefore remains uncertain. Coexisting osteoarthritis, soft-tissue rheumatism, or cardiopulmonary disability also complicates functional remission assessment.
 
 Weighted equally with rheumatoid factor (RF), **anti-cyclic citrullinated peptide (anti-CCP)** antibodies target citrullinated synovial proteins. Anti-CCP matches immunoglobulin M (IgM) RF in sensitivity at 70% to 78%, while specificity reaches 88% to 96%. Unlike RF, anti-CCP stays stable with normal aging. It also marks erosive disease and may precede clinical onset by years.
@@ -308,6 +314,11 @@ Objective diagnosis combines sicca testing with autoimmunity. Serology character
 | Unstimulated whole saliva | Normal ≥1.5 mL/15 min | ≤0.1 mL/min or ≤1.5 mL/15 min (1 pt) |
 | Anti-Sjögren syndrome-related antigen A (anti-SSA/Ro) | Positive in ~70% | Positive (3 pts) |
 | Ocular staining | 1% Rose Bengal staining | Ocular staining score ≥5 (1 pt) |
+
+**How to read 2016 ACR/EULAR Sjögren syndrome scoring**
+
+- **Classification threshold:** **≥4 points** across the 5 objective items classifies Sjögren syndrome.
+- **3-point anchors vs 1-point sicca tests:** **anti-SSA/Ro positivity (3 pts)** and **minor salivary gland biopsy focus score ≥1/4 mm² (3 pts)** carry the main weight — either anchor plus just **one** 1-point test (Schirmer ≤5 mm/5 min, unstimulated saliva ≤0.1 mL/min, or ocular staining ≥5) reaches **4 points**.
 
 > Current practice (not the book): The 2016 classification criteria use inclusive cutoffs. They cover Schirmer ≤5 mm/5 min, focus score ≥1/4 mm², unstimulated saliva ≤0.1 mL/min, and total score ≥4.
 

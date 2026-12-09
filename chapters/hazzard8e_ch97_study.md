@@ -54,6 +54,11 @@ In postmenopausal women, hyperprolactinemia causes no known direct harm. Hypogon
 | Modest | 50 to 250 | Likely prolactinoma or mixed causes, refer to endocrinology |
 | Severe | Above 250 | Virtually all large prolactinomas, refer for sellar imaging |
 
+**How to read serum prolactin elevation tiers**
+
+- **Mild (20–50 ng/mL):** repeat after 15 min seated rest and check TSH and culprit drugs; older adults rarely need prolactin-lowering therapy or drug cessation.
+- **Modest (50–250) vs Severe (>250 ng/mL):** 50–250 suggests prolactinoma or mixed causes (refer to endocrinology); **>250** is virtually always a large prolactinoma requiring sellar imaging.
+
 Older adults with mild elevation rarely benefit from prolactin-lowering therapy and need not stop culprit drugs. Refer men with mild elevation and hypogonadotropic hypogonadism to evaluate other causes.
 
 For hypogonadal older men, **testosterone replacement** is likely better tolerated than dopamine agonists like cabergoline. It is also more uniformly effective. Dopamine agonists shrink large prolactinomas compressing the optic tract, while other masses require cause-specific therapy.
@@ -341,11 +346,18 @@ Watch the inpatient exam trap in hypercalcemia with renal failure. When PTH is s
 
 ### Parathyroidectomy indications and nonsurgical care
 
+**Primary hyperparathyroidism parathyroidectomy criteria**
+
 | Domain | Hazzard surgical threshold | Clinical and current note |
 |---|---|---|
 | Calcium or symptoms | >1 mg/dL above upper limit, symptoms, or preference | Discuss surgical risks and benefits |
 | Skeletal | DXA T-score < −2.5 or vertebral fracture | Osteopenia (−2.1) alone does not qualify |
 | Renal | Creatinine clearance <60 mL/min, urine calcium >400 mg/24 h, or stones | Current cutoff >300 mg men or >250 mg women |
+
+**How to read primary hyperparathyroidism surgical criteria (Table 97-10)**
+
+- **Any one domain triggers surgery:** serum calcium **>1 mg/dL above ULN** (or symptoms), **DXA T-score ≤−2.5** (Hazzard <−2.5) or vertebral fracture, or renal criteria (**CrCl <60 mL/min**, stones, or 24-h urine calcium **>400 mg** in Hazzard / **>300 mg men or >250 mg women** in 2022 workshop; also age <50).
+- **Exam trap:** **osteopenia alone (e.g., T-score −2.1)** without vertebral fracture does **not** meet skeletal surgical criteria; suppressed PTH with hypercalcemia points to malignancy (e.g., myeloma), not hyperparathyroidism.
 
 > Current practice (not the book): Current surgical thresholds are 24-hour urine calcium >300 mg/day in men or >250 mg/day in women. They also set bone T-score ≤ −2.5 and add age under 50 years.
 
@@ -395,11 +407,18 @@ When levels sit below 20 ng/mL with osteoporosis or falls, order a targeted work
 
 ### Replacement and safety limits
 
+**Vitamin D deficiency stages and replacement thresholds**
+
 | Clinical status | 25-hydroxyvitamin D | Hazzard treatment regimen |
 |---|---|---|
 | Mild-to-moderate deficiency | 15 to 20 ng/mL | Vitamin D2 or D3 800 to 1,000 IU daily |
 | Severe deficiency | Below 15 ng/mL (or <20 with high risk) | D3 2,000 IU/day (6–12 mo), or D2 50,000 IU/wk (8–12 wk) then 800–1,000 IU/day |
 | Toxicity threshold | Early >90 ng/mL, severe >150 ng/mL | Safe upper limit 4,000 IU daily, hypercalciuria first |
+
+**How to read 25-hydroxyvitamin D thresholds (Table 97-11)**
+
+- **Deficiency bands:** **15–20 ng/mL** (mild-to-moderate) → 800–1,000 IU/day; **<15 ng/mL** (or <20 with high risk, severe) → D3 2,000 IU/day or D2 50,000 IU/wk × 8–12 wk then 800–1,000 IU/day (pair with 1,000–1,200 mg/day total calcium).
+- **Toxicity cutoffs & trap:** safe upper limit is **4,000 IU/day**; early toxicity starts **>90 ng/mL** and severe **>150 ng/mL**, with **hypercalciuria** appearing *before* hypercalcemia.
 
 Pair vitamin D with total calcium intake of 1,000 to 1,200 mg daily (about 250 mg per dairy serving). Malabsorption requires higher vitamin D doses, while CKD stage 5 may require calcitriol under specialist care. Prolonged vitamin D3 up to 4,000 international units (IU) daily is safe. **Hypercalciuria** is the earliest sign of overtreatment before hypercalcemia develops.
 

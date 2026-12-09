@@ -37,6 +37,12 @@ A narrow scope guides care without implying a broader loss of rights. Give patie
 | Reasoning | Comparing options and consequences within personal values and explaining a rationale | Accept coherent value-based logic; opposite choices (comfort at home vs intensive care) can both reflect intact reasoning |
 | Expressing a choice | Communicating a clear decision (lowest bar for capacity) | Vulnerable to aphasia, frontal damage, or severe impairment; verify halting speech rather than letting relatives answer |
 
+**How to read the four elements of decisional capacity**
+
+- **Decision rule:** a capable choice requires **all four elements** (understanding, appreciation, reasoning, and expressing a choice) for that specific decision at that time.
+- **Lowest bar vs core insight:** expressing a choice is the lowest threshold; appreciation tests whether the patient applies the facts to *themselves*, and reasoning checks coherent value-based logic (not agreement with the doctor).
+- **Exam trap:** remove hearing, vision, literacy, and language barriers first, and never equate a diagnosis, age, or treatment refusal with incapacity.
+
 **Algorithm — bedside assessment of decisional capacity (p. 151–155)**
 
 ```flow
@@ -125,6 +131,12 @@ Brief cognitive screens trigger deeper evaluation, and item-level deficits help 
 | Capacity to Consent to Treatment Instrument (CCTI) | Validated in mild-to-moderate Alzheimer disease | Structured vignette-based assessment of treatment consent |
 | Drane's three-level sliding scale | Adjusts strictness to risk-benefit ratio | Higher-risk decisions demand a progressively stricter capacity threshold |
 
+**How to read capacity assessment tools**
+
+- **MMSE cutoffs:** informative only at extremes (<20 LR 6.3 for incapacity; >24 LR 0.14); **20–24 (LR 0.87)** is indeterminate and **>24 never excludes frontal executive incapacity**.
+- **Structured bedside tools:** ACE (LR+ 8.5, LR− 0.21) is the best-supported brief tool; MacCAT-T and CCTI are thorough but longer for acutely ill older adults.
+- **Sliding-scale rule:** apply Drane's three-level scale — higher-risk choices require a stricter capacity threshold, and no single cognitive score determines capacity.
+
 > Current practice (not the book): Standard cognitive screens correlate poorly with consent capacity; use structured capacity tools (ACE, MacCAT-T, or CCTI) applied along Drane's three-level risk-adjusted sliding scale.
 
 ### Voluntarism and the interaction context
@@ -188,6 +200,12 @@ Clinicians can evaluate problem-solving systematically at the bedside. A **struc
 | 3 | Choose a workable option |
 | 4 | Explain why that choice is preferable to alternatives |
 
+**How to read the four-step self-care capacity sequence**
+
+- **Steps 1–2 (problem & options):** test whether the patient appreciates the concrete functional risk and the practical risks/benefits of available supports.
+- **Steps 3–4 (choice & rationale):** confirm the patient can select a workable plan and explain why it fits better than alternatives.
+- **Exam trap:** a patient who cannot perform IADLs independently may still retain self-care capacity if they recognize the risk and accept workable help.
+
 ### Financial capacity
 
 **Finances** represent a distinct domain that can fail while medical and self-care capacities remain intact. Unpaid bills or gross errors in handling money warrant supervision. An occupational therapist or neuropsychologist can assist in uncertain cases.
@@ -211,6 +229,12 @@ For a will, recalling what one is doing with the estate and expressing some dist
 | Instructional advance directives | Higher threshold | Requires conceptualizing abstract future scenarios, challenging even for intact adults |
 | Clinical research | Highest threshold | Requires greater capacity than standard care plus dual assent-consent and private voluntarism check |
 | Dying Patient Act vs acute care | Terminal ≤6 months only | Acute non-terminal ICU or surgical incapacity uses enduring/medical POA, not Dying Patient Act |
+
+**How to read legal-document capacity thresholds**
+
+- **Lower thresholds:** making a will (testamentary capacity) and appointing a health-care proxy require less capacity than daily financial management or abstract future planning.
+- **Higher thresholds:** instructional advance directives demand abstract future reasoning, and clinical research carries the **highest** capacity threshold (plus private voluntarism check and assent).
+- **Israeli legal trap:** the Dying Patient Act applies only to terminal illness (≤6 months), whereas acute non-terminal ICU/surgical incapacity uses enduring/medical POA — and a medical-only POA is invalid under the Dying Patient Act.
 
 ### Transient incapacity, surrogates, and research consent
 
