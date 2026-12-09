@@ -186,9 +186,8 @@ body:not(.mark-bar-open) #readerViewport #mcqViewport:has(.mcq-docked-actions) {
 #mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden]))>.mcq-option::before {border:0;background:none}
 #mcqViewport .mcq-option-row>.mcq-cross:not([hidden]) {display:grid;place-items:center;flex:0 0 auto;min-width:52px;width:auto;margin:0;border-inline-start:1px solid var(--rule);border-radius:0}
 #mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden])):has(>.mcq-option.selected:not(.correct):not(.wrong)) {border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--accent-soft)}
-#mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden]))>.mcq-option.selected:not(.correct):not(.wrong) .mcq-letter {background:var(--action-fill,var(--accent));border-color:var(--accent);color:var(--on-accent);font-weight:600}
+#mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden]))>.mcq-option.selected:not(.correct):not(.wrong) .mcq-letter {background:var(--primary-blue);border-color:var(--primary-blue);color:white;font-weight:600}
 #mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden])):has(>.mcq-option.selected:not(.correct):not(.wrong)) {border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--accent-soft)}
-#mcqViewport .mcq-option-row:has(.mcq-cross:not([hidden]))>.mcq-option.selected:not(.correct):not(.wrong) .mcq-letter {background:var(--action-fill,var(--accent));border-color:var(--accent);color:var(--on-accent);font-weight:600}
 
 #mcqViewport .mcq-choice-id {display:inline-flex;align-items:center;gap:3px;flex:0 0 36px}
 #mcqViewport .mcq-choice-id .mcq-answer-mark {position:static;padding:0;background:transparent;font-size:var(--type-small);line-height:1}

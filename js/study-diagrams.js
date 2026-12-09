@@ -105,9 +105,22 @@ window.HazzardDiagrams=(()=>{
     }
     return {height:height+4,title,pages:[...new Set(data.map(d=>d.page).filter(Boolean))]};
   }
+  const pendingFolds=new WeakSet();
   function mount(root){
     for(const code of root.querySelectorAll('pre>code.language-flow,pre>code.language-chart')){
       const pre=code.parentNode;if(pre.closest('.study-diagram'))continue;
+      const fold=pre.closest('details:not([open])');
+      if(fold){
+        if(!pendingFolds.has(fold)){
+          pendingFolds.add(fold);
+          const reveal=()=>{
+            if(!fold.open)return;
+            fold.removeEventListener('toggle',reveal);pendingFolds.delete(fold);mount(fold);
+          };
+          fold.addEventListener('toggle',reveal);
+        }
+        continue;
+      }
       const svg=node('svg',{role:'button',tabindex:0,'aria-haspopup':'dialog'}),raw=code.textContent;
       const result=code.classList.contains('language-flow')?flow(svg,raw):chart(svg,raw);
       if(!result){pre.classList.add('diagram-fallback');continue;}

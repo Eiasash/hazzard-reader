@@ -97,7 +97,13 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .directory-more{margin:2px 0;border:0;background:transparent;color:var(--accent)}
 #mcqViewport .directory-count{margin:0 0 2px;font:400 var(--chrome)/1.4 var(--ui)}
 /* A row: the stem at the reading text's size and weight, the sitting and chapter in small grey. */
-#mcqViewport .directory-question{gap:1px;min-block-size:0!important;padding:7px 16px 7px 0}
+#mcqViewport .directory-list .directory-question[href]{display:grid;box-sizing:border-box;width:100%;direction:ltr;grid-template-columns:minmax(0,1fr) 1em;gap:1px 8px;align-content:center;min-block-size:44px;padding:7px 0}
+#mcqViewport .directory-question::after{position:static;transform:none;grid-column:2;grid-row:1 / span 2;align-self:center;justify-self:end}
+.directory-question>.directory-stem,.directory-question>.directory-meta{grid-column:1;min-width:0}
+.directory-meta{display:flex;align-items:center}
+.directory-source{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#statsViewport,#mcqViewport.is-directory{scrollbar-width:none}
+#statsViewport::-webkit-scrollbar,#mcqViewport.is-directory::-webkit-scrollbar{display:none}
 #mcqViewport .directory-stem{-webkit-line-clamp:2;font:400 var(--type-body)/1.5 var(--reading)}
 #mcqViewport .directory-meta{font:400 var(--chrome)/1.4 var(--ui)}
 
