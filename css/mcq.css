@@ -149,12 +149,14 @@ body #readerViewport>.exam-return{margin-block-end:var(--tabs-height,52px)}
 
 /* Inline Latin phrases share one bidi context across bold/italic text. */
 .mcq-mixed bdi.mcq-latin-run{display:inline;overflow-wrap:normal;word-break:normal}
+.mcq-option .mcq-mixed bdi.mcq-latin-run{overflow-wrap:anywhere}
 .mcq-source-locator{white-space:nowrap;unicode-bidi:isolate}
 .mcq-mixed :is(ul,ol){padding-left:0;padding-right:0;padding-inline-start:1.5em;margin-inline:0}
 
 #statsViewport :is(h1,h2,h3){font-family:var(--ui)}
 
 .mcq-short-bracket,.mcq-bracket-edge{white-space:nowrap}
+.mcq-stem .mcq-short-bracket{display:inline-block;inline-size:max-content;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;vertical-align:baseline}
 .mcq-option .mcq-short-bracket{white-space:normal;overflow-wrap:anywhere}
 
 /* Explanation tables must fit the answer column, independently of Read tables. */

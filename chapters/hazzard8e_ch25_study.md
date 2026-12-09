@@ -123,10 +123,7 @@ Single-disease guidelines favor clinician-oriented process measures, such as lip
 Assess multimorbidity, functional status, treatment burden, and prognosis (p. 349)
 Is the patient in the last 1 to 2 years of life with serious advanced illness (p. 350)?
 yes: Prioritize short-term quality of life, urgent symptom control, advance care planning, and palliative care (p. 350)
-no: Evaluate whether single-disease trial evidence applies without major trade-offs (p. 349)
-Does the patient have multimorbidity, functional impairment, or high treatment burden (p. 350)?
-yes: Shift to goal-directed Patient Priorities Care to weigh trade-offs and focus on outcomes that matter most (p. 350)
-no: Apply single-disease clinical practice guidelines and structured self-management support (p. 349)
+no: If multimorbidity, functional impairment, or high treatment burden is present, shift to goal-directed Patient Priorities Care to weigh trade-offs (p. 350); otherwise apply single-disease clinical practice guidelines with structured self-management support (p. 349)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a>; Harrison 22e, p29, p3876</p>

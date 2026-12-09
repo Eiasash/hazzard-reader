@@ -55,7 +55,7 @@ Hazzard cites cochlear implant benefit when sentence recognition falls **below 6
 **Algorithm — presbycusis evaluation and auditory rehabilitation (p. 493)**
 
 ```flow
-Speech-in-noise difficulty and HHIE-S screen (p. 493) -> Pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex, and word recognition (p. 493) -> Fit tailored digital hearing aid (improves acuity up to ~3000 Hz) (p. 499) -> Poorer-ear sentence recognition <60% in quiet or noise despite aids (p. 499)?
+Speech-in-noise difficulty and HHIE-S screen (p. 493) -> Perform otoscopy (clear cerumen impaction) plus pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex, and word recognition, excluding asymmetric retrocochlear loss (p. 493) -> Fit tailored digital hearing aid (improves acuity up to ~3000 Hz) (p. 499) -> Poorer-ear sentence recognition <60% in quiet or noise despite aids (p. 499)?
 yes: Refer for cochlear implant evaluation to stimulate the auditory nerve electrically (p. 499)
 no: Optimize aid fit and compliance, use QuickSIN, slow speech, and reduce background noise (p. 497)
 ```

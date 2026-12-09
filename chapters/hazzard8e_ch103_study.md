@@ -279,7 +279,7 @@ Each decision point requires **at least 30% less pain and significantly improved
 ```flow
 Confirm fibromyalgia clinically, treat or refer sleep and mood disorders, stop fatigue-inducing drugs, and provide tailored education (p. 1647, p. 1652)
 Cardiac risk or cardiac symptoms present before aerobic exercise (p. 1652)?
-yes: Perform cardiac stress testing and treat coronary disease before exercise initiation (p. 1652)
+yes: Perform cardiac stress testing, treat coronary disease, and then initiate cleared individualized aerobic exercise (p. 1652)
 no: Start individualized aerobic exercise via physical therapy (20 min, 2-3 times/wk), with optional tai chi, yoga, or acupuncture (p. 1649, p. 1652, p. 1654)
 At least 30% pain reduction and significantly improved function on FIQ (p. 1652, p. 1654)?
 yes: Maintain ongoing exercise and consider gradual drug tapering if improvement is sustained (p. 1652)

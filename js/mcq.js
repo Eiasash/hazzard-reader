@@ -1101,10 +1101,15 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           if(clause){const number=/^\d+(?:[.,\u2013-]\u2060?\d+)*/u.exec(matchText)[0].length,bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';if(/[\u05d0-\u05ea]/.test(text[start-1]||''))bdi.classList.add('mcq-gap-before');output.append(slice(end,start));bdi.append(slice(start,start+number));output.append(bdi);end=start+number;}
           start+=clause;matchText=matchText.slice(clause);}
         output.append(slice(end,start));
+        // A terminal English parenthetical and its sentence punctuation read together in Hebrew.
+        const following=start+matchText.length;
+        if(/\([^()]*[A-Za-z][^()]*\)$/.test(matchText)){
+          matchText+=text.slice(following).match(/^[ \t]*[?!.:;,…]+(?=\s*$)/u)?.[0]||'';
+        }
         for(const [from,to,isRun] of numberListParts(matchText)||[[0,matchText.length,true]]){
           const runStart=start+from,runEnd=start+to;
           if(!isRun){output.append(slice(runStart,runEnd));continue;}
-          const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';bdi.append(slice(runStart,runEnd));
+          const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';bdi.append(slice(runStart,runEnd));bdi.normalize();
           if(/[\u05d0-\u05ea]/.test(text[runStart-1]||''))bdi.classList.add('mcq-gap-before');
           if(/[\u05d0-\u05ea]/.test(text[runEnd]||''))bdi.classList.add('mcq-gap-after');
           // Join internal hyphens without absorbing RTL trailing clause punctuation.
@@ -1112,7 +1117,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
           for(const node of nodes)node.data=node.data.replace(/[←→]/g,'→').replace(/([\p{Script=Latin}0-9])-(?=[\p{Script=Latin}0-9])/gu,'$1\u2060-\u2060');
           output.append(bdi);
         }
-        end=m.index+m[0].length;
+        end=start+matchText.length;
       }
       output.append(slice(end,text.length));block.replaceChildren(output);
     }
@@ -1121,13 +1126,13 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     while(bracketWalker.nextNode())bracketNodes.push(bracketWalker.currentNode);
     for(const node of bracketNodes){
       const fragment=document.createDocumentFragment();let end=0;
-      for(const m of node.data.matchAll(/\([ \t]*['"„“”‘’]?[\p{Script=Latin}\p{Script=Greek}µ0-9][^()\nא-ת]*\)/gu)){
-        const inner=m[0].slice(1,-1).replace(/\u2060/g,'');
+      for(const m of node.data.matchAll(/(\([ \t]*['"„“”‘’]?[\p{Script=Latin}\p{Script=Greek}µ0-9][^()\nא-ת]*\))([ \t]*[?!.:;,…]+(?=\s*$))?/gu)){
+        const inner=m[1].slice(1,-1).replace(/\u2060/g,'');
         const short=inner.length<=30&&inner.trim().split(/\s+/u).length<=4;
         fragment.append(document.createTextNode(node.data.slice(end,m.index)));
         if(short){const span=document.createElement('span');span.className='mcq-short-bracket';span.textContent=m[0];fragment.append(span);}
         else {
-          const first=m[0].match(/^\([ \t]*\S+/u)[0],last=m[0].match(/\S+[ \t]*\)$/u)[0];
+          const first=m[0].match(/^\([ \t]*\S+/u)[0],last=m[1].match(/\S+[ \t]*\)$/u)[0]+(m[2]||'');
           const edge=text=>{const span=document.createElement('span');span.className='mcq-bracket-edge';span.textContent=text;return span;};
           if(first.length+last.length>=m[0].length)fragment.append(document.createTextNode(m[0]));
           else fragment.append(edge(first),document.createTextNode(m[0].slice(first.length,m[0].length-last.length)),edge(last));

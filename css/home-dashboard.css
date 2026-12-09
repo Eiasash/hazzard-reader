@@ -112,3 +112,14 @@ body #desk .home-progress-card #homeCoverage {border:0;background:transparent}
 #bottomSlot #appTabs>a{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;color:var(--muted);text-decoration:none;font:400 var(--type-small)/1.1 var(--ui)}
 #readerTools{visibility:hidden}
 #desk .home-plan-title:has(#homeStartTodayCount:empty)>span[aria-hidden]{display:none}
+
+#desk #homeStartChapters {border:1px solid var(--rule);border-radius:10px;background:var(--surface);padding:10px 14px 2px}
+#desk #homeStartChapters h2 {margin:0 0 3px;font:600 var(--type-control)/1.4 var(--ui)}
+#desk #homeStartChapters ol {margin:0;padding:0;list-style:none}
+#desk #homeStartChapters li+li {border-top:1px solid var(--rule)}
+#desk #homeStartChapters a,#desk #homeSetExamDate {display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;color:var(--accent);font:500 var(--type-control)/1.4 var(--ui);text-decoration:none}
+#desk #homeStartChapters a::after {content:'›'}
+#desk #homeSetExamDate {padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+#desk #homeSetExamDate[hidden],#desk .dashboard-resume[hidden],#desk #homeStartChapters[hidden] {display:none}
+#desk .home-help:has(#homeGuideIntro:not([hidden])) {flex-wrap:wrap;column-gap:10px}
+#desk .home-guide-line {font:400 var(--type-small)/1.4 var(--ui);color:var(--muted)}

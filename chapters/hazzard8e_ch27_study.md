@@ -128,7 +128,7 @@ Provide clear anticipatory guidance on pain and anesthesia. Pair this guidance w
 Assess baseline frailty and gait speed rather than excluding surgery by chronologic age alone (p. 372) -> Screen nutrition (weight loss > 10% in 6 mo or > 5% in 1 mo) and fall history in prior 6 months (p. 373)
 Complete 4-question Short Simple Screening Test, Mini-Cog, and mood or substance screening (p. 374)
 Are any frailty, nutritional, functional, fall, cognitive, or mood vulnerabilities detected (p. 374)?
-yes: Perform full ADL/IADL, MNA, cognitive, and fall-risk workup, align goals with surrogates, and plan prehabilitation and recovery support (p. 374)
+yes: Perform full ADL/IADL, MNA, cognitive, and fall-risk workup, align goals with surrogates, plan prehabilitation and recovery support, and complete organ-specific cardiac and pulmonary risk stratification (pp. 374, 377)
 no: Proceed to organ-specific cardiac and pulmonary risk stratification and interdisciplinary care coordination (p. 377)
 ```
 

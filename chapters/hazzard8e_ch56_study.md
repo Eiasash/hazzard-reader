@@ -37,13 +37,10 @@ Not every older brain with neuropathology fails clinically. At autopsy, cognitiv
 **Algorithm — separating normal cognitive aging, MCI, and dementia (p. 836)**
 
 ```flow
-Evaluate cognitive decline (typically working, short-term, or delayed recall after age 60) with clinical assessment rather than MRI atrophy alone (p. 836)
-Do measurable cognitive deficits exceed normal age expectations (p. 836)?
-yes: Assess everyday functional independence and monitor longitudinally (p. 836)
-no: Reassure as normal cognitive aging and reinforce exercise, cognitive stimulation, diet, and vascular risk control (p. 836)
-Does cognitive impairment disrupt daily independence and social functioning (p. 836)?
-yes: Dementia (impairs daily function and increases mortality, evaluate etiology and support) (p. 836)
-no: Mild cognitive impairment (10%-15% annual conversion to dementia, modify risk factors and follow closely) (p. 836)
+Evaluate cognitive decline after age 60 (typically working, short-term, or delayed memory recall, sometimes processing speed or spatial memory) clinically alongside neuroimaging context (p. 836)
+Do cognitive deficits and structural brain changes exceed normal age-associated expectations (p. 836)?
+yes: Objective cognitive disorder: if daily independence and social function remain intact, diagnose mild cognitive impairment (10%–15% annual conversion to dementia; modify risk factors and follow closely); if daily function is impaired, diagnose dementia (increases mortality; evaluate etiology and support) (p. 836)
+no: Normal cognitive aging (terminal outcome): reassure and mitigate age-associated decline with physical exercise, cognitive stimulation, diet, and treatment of vascular and metabolic comorbidities (p. 836)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard p. 835–837</a></p>

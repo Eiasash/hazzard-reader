@@ -39,12 +39,9 @@ Living environment priorities shift across these trajectories. Short-stay recove
 
 ```flow
 Clarify resident trajectory and goals of care with resident or surrogate on admission (p. 222, 224)
-Short-stay post-acute rehabilitation or medical recovery expected (p. 222)?
+Short-stay post-acute rehabilitation or medical recovery toward discharge home expected (p. 222)?
 yes: Prioritize active treatment and rehabilitation toward discharge home, deferring routine long-stay annual screening (p. 222, 228)
-no: Assess whether resident is terminally ill or a long-stay resident with chronic physical or cognitive impairment (p. 222)
-Life-limiting illness where time to benefit exceeds life expectancy (p. 222, 228)?
-yes: Maximize flexible homelike comfort and palliative or hospice care, avoiding inappropriate screening (p. 222, 228)
-no: Deliver active primary care in a homelike setting with individualized preventive screening (p. 222, 228)
+no: Long-stay care: if life-limiting illness (time to benefit exceeds life expectancy), focus on flexible homelike comfort and palliative or hospice care without routine screening; otherwise deliver active homelike primary care with individualized preventive screening (p. 222, 228)
 ```
 
 ### Israeli long-term care scale and functional classification

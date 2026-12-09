@@ -87,11 +87,10 @@ Follow patients closely during the first months for safety, tolerability, and vi
 **Algorithm — HIV testing, immediate ART initiation, and longitudinal monitoring (p. 1720–1721)**
 
 ```flow
-Screen adults and test unexplained cytopenias, zoster, neuropathy, weight loss, or cognitive change using fourth-generation HIV-1/2 antibody plus p24 antigen immunoassay (p. 1720)
-Recent exposure or acute viral syndrome suspected (p. 1720)?
-yes: Add HIV-1 RNA PCR because p24 antigen turns positive approximately 5 to 7 days after viral load becomes detectable (p. 1720)
-no: Confirm positive immunoassay with HIV-1/2 differentiation assay and link to HIV care immediately (p. 1720)
-Once HIV is confirmed -> start ART regardless of CD4+ count (typically INSTI plus 1 or 2 NRTIs) with an HIV specialist -> after 6 to 12 months with suppressed HIV-1 RNA and CD4+ >350 to 500 cells/µL, monitor viral load every 6 months and CD4+ annually or less (p. 1720–1721)
+Screen adults and test unexplained cytopenias, zoster, neuropathy, weight loss, or cognitive change with fourth-generation HIV-1/2 antibody plus p24 antigen immunoassay (add HIV-1 RNA PCR if acute exposure within 5–7 days before p24 turns positive) (p. 1720)
+HIV infection confirmed on HIV-1/2 differentiation assay or HIV-1 RNA PCR (p. 1720)?
+yes: Link immediately to an HIV specialist and start ART regardless of CD4+ count (typically INSTI plus 1 or 2 NRTIs); once suppressed for 6–12 months with CD4+ >350–500 cells/µL, monitor viral load every 6 months and CD4+ annually or less (pp. 1720–1721)
+no: HIV excluded; address underlying cause of presenting signs and repeat testing if ongoing exposure risk exists (p. 1720)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1720">Hazzard p. 1720–1721</a>; Harrison 22e, pp. 1616, 1621</p>

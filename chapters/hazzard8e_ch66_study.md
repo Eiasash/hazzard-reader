@@ -105,9 +105,8 @@ Attempt periodic incremental dose reductions or discontinuation. Off-label mood 
 ```flow
 Obtain patient and informant history plus medical, neurologic, lab, medication, and substance workup to exclude delirium (p. 1026–1027) -> Trial nonpharmacological behavioral strategies first-line for dementia psychosis or agitation (p. 1027, 1029)
 Severe refractory symptoms or imminent harm to self or others despite nonpharmacological care (p. 1027–1028)?
-yes: Document informed or proxy consent, start at 25%–50% of younger-adult dose, titrate slowly, use extreme caution in Lewy body disease, and monitor with PAS or CMAI (p. 1028)
+yes: Document informed or proxy consent, start at 25%–50% of younger-adult dose, titrate slowly, use extreme caution in Lewy body disease, monitor with PAS or CMAI for extrapyramidal, fall, and metabolic effects, and attempt periodic incremental dose reduction (p. 1028)
 no: Continue structured psychosocial and behavioral care while avoiding off-label antipsychotics and sedative-hypnotics (p. 1027–1029)
-Monitor closely for extrapyramidal symptoms, falls, and metabolic effects, and attempt periodic incremental dose reduction (p. 1028)
 ```
 
 ### Psychosocial interventions
