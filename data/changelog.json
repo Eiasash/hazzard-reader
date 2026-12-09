@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v560",
+      "date": "2026-12-09",
+      "changes": [
+        "Open chapters and search passages in one tap, keep Today separate from other practice, and review past-exam results by chapter."
+      ]
+    },
+    {
       "version": "v559",
       "date": "2026-12-09",
       "changes": [
-        "Open a chapter or search passage in one tap, follow your daily questions in Today, and review past-exam results by chapter."
+        "Clarified SLCO1B1 statin-myopathy odds ratios (Ch 100) and methionine-restriction and CKD protein-monitoring flashcards (Ch 1, Ch 83)."
       ]
     },
     {
