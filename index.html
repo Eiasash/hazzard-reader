@@ -840,7 +840,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
       <button type="button" data-theme-choice="system" aria-label="Same as phone" title="Same as phone" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><span>Phone</span></button>
     </div>
   </div>
-  <div class="settings-exam-date"><label for="examDateInput">Exam date</label><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><small id="examDatePurpose" class="exam-date-purpose">Sets the daily study pace until your exam.</small></div>
+  <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily pace and Home countdown.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
 <details id="readerDebug" class="settings-group"><summary id="readerDiagnostics">Diagnostics</summary></details>
@@ -1731,6 +1731,8 @@ function displayPane(name,snap=null){
         if(parent.tagName==='DETAILS')parent.open=true;
       }
     }
+    $('#examDateSave').hidden=section!==settingsParts.get('exam-date');
+    HazzardPlan.syncSettings(true);
     if(debug){settingsMore.open=true;advanced.open=true;}
     $('#readerDebug').open=debug||section===$('#readerDebug');
     const backupGroup=settingsParts.get('backup');if(backupGroup){backupGroup.open=section===backupGroup;backupGroup.querySelector('[data-pane]').hidden=!backupGroup.open;}
@@ -6768,7 +6770,7 @@ companionReopen.onclick=toggleCompanionCollapsed;
 const wideReader=matchMedia('(min-width:1200px)'),companionDocs=new Map(),companionPrepared=new Map();
 let companionGeneration=0,companionRaf=0,companionPending=false;
 const COMPANION_CACHE_LIMIT=12;
-const COMPANION_STRIP_SEL='svg,math,pre,code,[data-reader-metadata]:not(.study-memory),.read-opening-page-label,a.pg,button,summary,script,style,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.memory-aid-source';
+const COMPANION_STRIP_SEL=HazzardChapterContent.nonProseSelector+', [data-reader-metadata]:not(.study-memory),.read-opening-page-label,a.pg,button,summary,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.memory-aid-source';
 const STUDY_ITEM_SKIP_SEL='.chapter-nav,.section-practice,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.memory-aid-source,.printed-mark-legend,.read-highlight-tip,[data-study-flashcards],[data-reader-metadata]:not([data-reader-metadata="cram-panel"]):not(.study-memory)';
 const STUDY_DOC_EXCLUDED_SEL='.study-current-practice,.note,.reader-guidance,.study-test,.study-numbers,[data-study-group="exams"],[data-study-group="israel"],[data-study-group="recall"],details[data-recall-key],details.study-self-check,[data-reader-metadata],.chapter-nav';
 const STUDY_DOC_EXCLUDED_H2_RE=/^(?:israeli?\s+context|in\s+israel|test\s+yourself|key\s+numbers|recall|\u05ea\u05e8\u05d2\u05d5\u05dc|\u05e1\u05d9\u05db\u05d5\u05dd)\b/i;
@@ -6917,7 +6919,7 @@ function isRealReadProse(el,txt){
 }
 function cleanPreSmoothText(el){
   const clone=el.cloneNode(true);
-  for(const n of clone.querySelectorAll('svg,math,pre,code,a[id^="p"],[data-reader-metadata],button,summary,script,style'))n.remove();
+  for(const n of clone.querySelectorAll(HazzardChapterContent.nonProseSelector+',a[id^="p"],[data-reader-metadata],button,summary'))n.remove();
   return clone.textContent.replace(/\[p\.\s*\d+\]\s*/g,'').replace(/\s+/g,' ').trim();
 }
 function prepareReadCompanionDoc(target,html){
@@ -6973,7 +6975,7 @@ function prepareReadCompanionDoc(target,html){
     if(node.closest(READ_DOC_EXCLUDED_SEL)||node.querySelector('p,li'))continue;
     if(firstPg&&!node.contains(firstPg)&&(node.compareDocumentPosition(firstPg)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
     const clone=node.cloneNode(true);
-    for(const junk of clone.querySelectorAll('svg,math,pre,code,[data-reader-metadata]:not(a.pg),.read-opening-page-label,button,summary,script,style,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources'))junk.remove();
+    for(const junk of clone.querySelectorAll(HazzardChapterContent.nonProseSelector+',[data-reader-metadata]:not(a.pg),.read-opening-page-label,button,summary,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources'))junk.remove();
     for(const pg of clone.querySelectorAll('a.pg[data-page]'))pg.replaceWith(document.createTextNode('\u0000PG:'+pg.dataset.page+'\u0000'));
     let raw=clone.textContent.replace(/\s+/g,' ').trim();
     raw=raw.replace(/^(?:Table|Figure|Fig\.|Box)\s+\d+[-–.]\d+[a-z]?(?:,\s*printed\s+pp?\.\s*\d+(?:\s*[–-]\s*\d+)?)\.\s+/i,'').trim();
