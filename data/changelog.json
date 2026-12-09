@@ -2,6 +2,11 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v587",
+      "date": "2026-12-09",
+      "changes": ["Revision opens with Key numbers and Memory hooks ready to read."]
+    },
+    {
       "version": "v586",
       "date": "2026-12-09",
       "changes": ["Revision focuses on extras, tables read as cards on phones, and Weak spots groups misses by topic."]
