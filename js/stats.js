@@ -123,8 +123,8 @@ window.HazzardStats=(()=>{
     return officialCoverage(m).current.filter(q=>m.answered(q)&&!m.clean(q)).map(q=>q.id);
   }
   function groupFigures(host){
-    const walker=document.createTreeWalker(host,NodeFilter.SHOW_TEXT),nodes=[];
-    for(let node;node=walker.nextNode();)if(/\d+\s*\/\s*\d+/.test(node.data)&&!node.parentElement.closest('svg,.stats-figure'))nodes.push(node);
+    const walker=HazzardChapterContent.proseWalker(host),nodes=[];
+    for(let node;node=walker.nextNode();)if(/\d+\s*\/\s*\d+/.test(node.data)&&!node.parentElement.closest('.stats-figure'))nodes.push(node);
     for(const node of nodes){
       const parts=node.data.split(/(\d+\s*\/\s*\d+)/g),fragment=document.createDocumentFragment();
       for(const [i,part] of parts.entries()){

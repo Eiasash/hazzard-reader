@@ -2,10 +2,10 @@ function browserSelectsReaderText(){return document.documentElement.classList.co
 /* Finger strokes use Android's touch stream. A swipe before the hold belongs
    to the browser. Once the hold wins, preview and save share the same Range. */
 function isReaderControl(target){
-  return !!target?.closest?.('input,textarea,select,option,button,a[href]:not(.study-abbr),label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key]),[role="link"],dialog,[role="dialog"],#panel');
+  return !HazzardChapterContent.isProseNode(target)||!!target?.closest?.('input,textarea,select,option,button,a[href]:not(.study-abbr),label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),[role="link"],dialog,[role="dialog"],#panel');
 }
 function isStandaloneControl(target){
-  return !!target?.closest?.('input,textarea,select,option,button,a.pg,a[data-standalone-link],label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key]),dialog,[role="dialog"],#panel');
+  return !HazzardChapterContent.isProseNode(target)||!!target?.closest?.('input,textarea,select,option,button,a.pg,a[data-standalone-link],label,summary,[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),dialog,[role="dialog"],#panel');
 }
 function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close}) {
   const holdDelay=450;
@@ -410,7 +410,7 @@ function syncPointBadges(root){
   const seen=new Set(),wanted=new Set();
   for(const marker of root.querySelectorAll('[data-mark-key][data-point]')){
     const id=marker.dataset.markKey,number=marker.dataset.point;
-    if(!id||!number||seen.has(id))continue;
+    if(!id||!number||seen.has(id)||!HazzardChapterContent.isProseNode(marker)||marker.matches('img'))continue;
     seen.add(id);wanted.add(marker);
     const ink=marker.dataset.pointInk||marker.dataset.marked||'yellow';
     let badge=marker.querySelector(':scope > .point-badge[data-reader-metadata="point-label"]');
@@ -453,10 +453,10 @@ function installSavedHighlightPaint(main){
     for(const root of main.querySelectorAll('#copy,.mcq-explanation')){
       const marks=new Map();
       for(const part of root.querySelectorAll(marker)){
-        if(part.matches('img,svg')||part.closest('[data-reader-metadata]'))continue;
+        if(!HazzardChapterContent.isProseNode(part)||part.matches('img')||part.closest('[data-reader-metadata]'))continue;
         const id=part.dataset.answerHighlight||part.dataset.range||part.dataset.unit;
         if(!id||!byColour.has(part.dataset.marked))continue;
-        const text=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);
+        const text=HazzardChapterContent.proseWalker(part);
         let first=null,last=null,node;
         while(node=text.nextNode()){
           if(!node.length||node.parentElement.closest('[data-reader-metadata]'))continue;
@@ -469,7 +469,7 @@ function installSavedHighlightPaint(main){
       }
       for(const {first,last,colour} of marks.values()){
         const range=document.createRange();range.setStart(first,0);range.setEnd(last,last.length);
-        byColour.get(colour).push(range);
+        if(HazzardChapterContent.isProseRange(range))byColour.get(colour).push(range);
       }
     }
     for(const [colour,ranges] of byColour){
