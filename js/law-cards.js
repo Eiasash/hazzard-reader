@@ -18,6 +18,12 @@ window.HazzardLawCards = (() => {
     bdi.append(text.slice(at));
   }
   function isolateLocators(root,pattern=locators){
+    for(const run of root.querySelectorAll('[data-bidi-edge="both"]')){
+      const value=run.textContent.trim();
+      if(/^[([]?§{1,2}\s*\d/.test(value)){
+        run.classList.add('legal-citation');run.dir='ltr';
+      }
+    }
     const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[],subNodes=[];
     while(walker.nextNode()){
       const n=walker.currentNode,p=n.parentElement;

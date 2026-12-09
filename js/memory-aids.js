@@ -40,6 +40,21 @@ window.HazzardMemoryAids = (() => {
     }
     if (last < str.length) parent.append(str.slice(last));
   }
+  function appendPages(node,chapter,value){
+    const str=String(value),explicit=/\bCh(?:apter)?\.?\s+(\d+)\s+pp?\.?\s*(\d+(?:\s*[–—-]\s*\d+)?)/gi;
+    if(!/^\d|^Ch(?:apter)?\.?\s+\d/i.test(str)){node.append(str);return;}
+    function link(label,ch,page){
+      const a=document.createElement('a');a.className='pg-cite cram-cite';a.textContent=label;
+      a.href='?chapter='+ch+'#p'+page;node.append(a);
+    }
+    const first=/^\d+(?:\s*[–—-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–—-]\s*\d+)?)*/.exec(str);
+    let pos=0;
+    if(first){link('p'+first[0],chapter.replace(/s$/,''),parseInt(first[0],10));pos=first[0].length;}
+    for(const m of str.matchAll(explicit)){
+      node.append(str.slice(pos,m.index));link(m[0],m[1],parseInt(m[2],10));pos=m.index+m[0].length;
+    }
+    node.append(str.slice(pos));
+  }
   const HE_NUM_RE = /(?<![A-Za-z\u05d0-\u05ea\d])[+−]?\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?(?:[ \t]*[–—−-][ \t]*\d+(?:,\d{3})*(?:[./]\d+(?:,\d{3})*)*[%‰]?)*\+?/gu;
   function formatHebrewAidNode(el) {
     const text = el.textContent || '';
@@ -142,21 +157,10 @@ window.HazzardMemoryAids = (() => {
         if (list.childElementCount > 0 && rtlItems === list.childElementCount) list.dir = 'rtl';
         section.append(list);
       }
-      const pageMatch = aid.page ? String(aid.page).match(/\d+/) : null;
-      if (pageMatch) {
-        section.dataset.studyPages = String(aid.page);
-        const citation = document.createElement('p'); citation.className = 'memory-aid-source';
-        const page = document.createElement('a');
-        page.className = 'pg-cite cram-cite';
-        page.href = '?chapter=' + chapter.replace(/s$/, '') + '#p' + pageMatch[0];
-        page.setAttribute('aria-label', 'Hazzard 8e printed p' + aid.page);
-        // A long page list ("p1278, 1289–1294, 1296–1297") may wrap only between its parts.
-        ('p' + aid.page).split(/(?<=,) /).forEach((part, i) => {
-          if (i) page.append(' ');
-          const token = document.createElement('span'); token.className = 'cite-token'; token.textContent = part; page.append(token);
-        });
-        citation.append(page);
-        section.append(citation);
+      if (aid.page) {
+        section.dataset.studyPages=String(aid.page);
+        const citation=document.createElement('p');citation.className='memory-aid-source';
+        appendPages(citation,chapter,aid.page);section.append(citation);
       } else if (aid.source) {
         section.dataset.nonHazzard = '1';
         const citation = document.createElement('p'); citation.className = 'memory-aid-source';
@@ -216,11 +220,8 @@ window.HazzardMemoryAids = (() => {
         const cue=document.createElement('strong');cue.textContent=aid.mnemonic;
         const label=aid.title.replace(/\s*\(Table [^)]+\)/i,'');
         line.append(label+' · ',cue);
-        const pages=aid.page?String(aid.page).match(/\d+/g)||[]:[];
-        if(pages.length){
-          line.append(' (');
-          pages.forEach((page,i)=>{if(i)line.append('–');const link=document.createElement('a');link.className='pg-cite cram-cite';link.href='?chapter='+chapter.slice(0,-1)+'#p'+page;link.textContent=(i?'':'p')+page;line.append(link);});
-          line.append(')');
+        if(aid.page){
+          line.append(' (');appendPages(line,chapter,aid.page);line.append(')');
         }else if(aid.source){
           line.append(' ('+aid.source+')');
         }
