@@ -6,161 +6,267 @@ Older adults with several chronic conditions carry a burden of symptoms that no 
 
 ## Symptom burden in older adults
 
-**Symptoms accumulate with multimorbidity and are easily missed.** Co-occurring chronic conditions (multimorbidity) produce an array of symptoms from the conditions and/or their treatments; their burden may not be predictable from any one diagnosed disorder, and they worsen function and quality of life (QoL). Many older adults carry a higher symptom burden with multiple conditions, so screening for common symptoms should be a routine component of CGA; because the evidence for symptom management in older adults is sparse, a thoughtful approach informed by patient preferences is needed to optimize benefit and minimize adverse effects (<a href="?chapter=69#p1071">p1071</a>). Anorexia (ch. 30), sleep disorders (ch. 44), dizziness (ch. 45), pain (ch. 68), depressed mood and anxiety (chs. 65–66) and constipation (ch. 87) have their own chapters; this one covers overall symptom assessment, fatigue, breathlessness and multimorbidity (<a href="?chapter=69#p1071">p1071</a>).
+**Symptoms accumulate with multimorbidity and are easily missed.** Co-occurring chronic diseases and treatments reduce function and quality of life (QoL). Make symptom screening routine during comprehensive geriatric assessment (CGA). Because geriatric evidence is sparse, align care with patient preferences to maximize benefit and limit harm.
 
-A patient with heart failure, chronic kidney disease and arthritis reports having stopped going to lunch with friends. "Is the heart failure worse?" is only one of the questions this raises. Find out whether the obstacle is breathlessness on the way, exhaustion after an outing, difficulty sleeping, loss of appetite, pain when getting into the car or the effort of arranging help; several can occur together. The symptom that disrupts the patient's life may attract little attention in any one disease clinic. CGA gives the team a place to ask about these symptoms routinely and to agree on which one to address first (<a href="?chapter=69#p1071">p1071–1072</a>).
+This chapter covers overall symptom assessment, fatigue, and breathlessness. Dedicated chapters address other major symptoms:
 
-**Three ways to count burden.** In a nationally representative study of older adults that assessed pain, fatigue, breathing difficulty, sleeping difficulty, depressed mood and anxiety, **28%** had **three or more** symptoms, and reduced physical function and falls were more common with higher symptom burden. A population sample using a 10-item tool found a mean of **3.7 symptoms**, with one-third reporting five or more; the most common nonpain symptoms were fatigue (48%), weakness (39%), constipation (36%), anxiety (36%), anhedonia or depression (37%), shortness of breath (35%) and poor appetite (17%). In a housecalls program, **43% of 318** adults reported severe burden from at least one symptom, with depression, pain, loss of appetite and shortness of breath rated most severe. The first two estimates count symptoms; the third asks about severity in a selected care setting. A patient reporting one very distressing symptom may need more immediate attention than someone reporting several mild ones, so ask about intensity, interference and the patient's priorities as well as the count (<a href="?chapter=69#p1071">p1071</a>).
+- Anorexia (ch. 30) and constipation (ch. 87)
+- Sleep disorders (ch. 44) and dizziness (ch. 45)
+- Depression and anxiety (chs. 65–66) and pain (ch. 68)
 
-**Timing matters, particularly in advanced illness.** In a study of **754** older adults in their last year of life, about **20%** had at least one restricting symptom in a given month during the first half of that year; from about five months before death the proportion rose rapidly from **27%** to **57%** in the final month. These are observations in a population already known to be in its last year of life. They support revisiting symptom questions as function changes; they cannot date the end of life for a patient who newly reports fatigue or dyspnea (<a href="?chapter=69#p1071">p1071</a>).
+Consider a patient with heart failure, chronic kidney disease (CKD), and arthritis who stops social lunches. Asking if heart failure worsened is only one starting point. Routine CGA uncovers overlapping symptoms and sets treatment priorities. Specific barriers often include:
+
+- Breathlessness or exhaustion
+- Poor sleep or anorexia
+- Car-transfer pain or logistical effort
+
+### Measuring symptom burden and trajectory
+
+**Symptom prevalence and severity both guide care.** In a national survey, 28% of older adults had three or more symptoms. That burden was linked to falls and functional decline. A 10-item survey found a mean of 3.7 symptoms, with one-third reporting five or more.
+
+| Nonpain symptom | Prevalence |
+| --- | --- |
+| Fatigue | 48% |
+| Weakness | 39% |
+| Depression | 37% |
+| Constipation | 36% |
+| Anxiety | 36% |
+| Dyspnea | 35% |
+| Poor appetite | 17% |
+
+In a housecalls program, **43% of 318** adults reported severe burden from at least one symptom. Ask about intensity, daily interference, and top priorities rather than counting symptoms alone. Patients rated these symptoms as most severe:
+
+- Depression
+- Pain
+- Loss of appetite
+- Dyspnea
+
+**Symptom restriction accelerates in the final months of life.** In 754 older adults' last year, about 20% had a monthly restricting symptom in the first six months. During the final five months, prevalence rose from 27% to 57% in the last month. Reassess symptoms as function drops, though trajectories cannot date an individual's death.
 
 ### Top symptoms by condition
 
-**Each chronic condition has its own leading symptoms, and breathlessness tops the dementia column.** <a href="?chapter=69#book-figure-69-1">Figure 69-1</a> lists the three most frequent symptoms, in rank order, in six illnesses. In cancer, pain leads at **84%**, followed by fatigue (**69%**) and anorexia (**66%**). In congestive heart failure (CHF), breathlessness and fatigue are both **88%**, followed by pain (**75%**). Chronic obstructive pulmonary disease (COPD) shares breathlessness (**97%**) and fatigue (**88%**) with heart failure, but dry mouth (**85%**) is third, a symptom easy to overlook in a visit devoted to spirometry or inhalers (<a href="?chapter=69#p1072">p1072</a>).
+**Each chronic illness carries a distinct symptom profile.** <a href="?chapter=69#book-figure-69-1">Figure 69-1</a> ranks the three most frequent symptoms across six chronic conditions. In chronic obstructive pulmonary disease (COPD), dry mouth (85%) ranks third behind breathlessness and fatigue. Clinicians easily overlook it.
 
-The other columns challenge common assumptions. In chronic kidney disease (CKD), fatigue (**88%**), sleep disturbance (**82%**) and anorexia (**55%**) lead. With dementia, breathlessness (**46%**) comes first, ahead of constipation (**40%**) and pain (**39%**). In acquired immunodeficiency syndrome (AIDS), fatigue (**73%**), pain (**69%**) and dry mouth (**54%**) appear together (<a href="?chapter=69#p1072">p1072</a>). The figure suggests questions worth asking, not a score that assigns a symptom to one diagnosis. The dementia column is a reason to ask about breathlessness or its functional consequences even when a person has difficulty giving a spontaneous account; older adults with dementia living at home are more likely to have bothersome pain, dyspnea and mood symptoms than those in facilities (<a href="?chapter=70#p1082">p1082</a>).
+| Condition | Top three symptoms (prevalence) |
+| --- | --- |
+| Cancer | Pain (84%), fatigue (69%), anorexia (66%) |
+| Congestive heart failure (CHF) | Breathlessness (88%), fatigue (88%), pain (75%) |
+| COPD | Breathlessness (97%), fatigue (88%), dry mouth (85%) |
+| CKD | Fatigue (88%), sleep disturbance (82%), anorexia (55%) |
+| Dementia | Breathlessness (46%), constipation (40%), pain (39%) |
+| Acquired immunodeficiency syndrome (AIDS) | Fatigue (73%), pain (69%), dry mouth (54%) |
+
+Breathlessness leads the dementia column, ahead of constipation and pain. Ask specifically about dyspnea and functional limits, because cognitive impairment restricts spontaneous reporting. Home-dwelling adults with dementia report more pain, dyspnea, and mood distress than care-facility residents.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071–1072</a>; <a href="?chapter=70#p1082">Hazzard p. 1082</a>.</p>
 
 ## Assessing symptoms
 
-**Few symptom tools were built for older adults with several conditions.** CGA historically did not include pain or nonpain symptoms; more recent versions assess them systematically. Many symptom measures were developed for cancer and evaluate only short time intervals; others focus on one disease and miss symptoms from other (nonindex) conditions; with few exceptions, nondisease-specific inventories for older adults with multiple conditions are not available (<a href="?chapter=69#p1072">p1072</a>).
+**Few symptom tools were built for older adults with multimorbidity.** Older versions of CGA omitted pain and nonpain symptoms, though newer versions screen systematically. Many inventories were designed for cancer over short recall windows or focus on one index disease. Nondisease-specific tools validated for multimorbid older adults remain uncommon.
 
-Match the form to the clinical decision. A brief inventory can uncover neglected symptoms at the first assessment; a longer multidimensional instrument can distinguish severity from distress when treatment depends on that distinction. The 10-item **Brief Symptom Inventory** was developed from **1000** community-dwelling older adults; its items are shortness of breath, feeling tired or fatigued, problems with balance or dizziness, weakness, daily pain, stiffness, constipation, poor appetite, anxiety and anhedonia, and it shows discriminant and convergent validity. A Danish tool captured **36** symptoms in a representative sample of 100,000 people aged 20 and older: the mean was **5.4** symptoms, and each additional comorbid condition added one new symptom (<a href="?chapter=69#p1072">p1072</a>).
+Match the instrument to the clinical task. A brief inventory uncovers neglected symptoms at intake, while a longer multidimensional tool separates severity from distress. Ask which recall window the patient used, and keep the tool, window, and activity context consistent on follow-up.
 
-The **Memorial Symptom Assessment Scale (MSAS)** measures the occurrence, severity and distress of **32 symptoms**; its length can be a practical barrier in the clinic. The **Edmonton Symptom Assessment Scale** rates **9** common symptoms on a **0 to 10** numerical rating scale. Both were borrowed from oncology and have been used in geriatric and palliative care patients without cancer. Ask what period the person considered in answering: a brief window can describe a difficult day accurately and still miss how a symptom fluctuates over weeks. When repeating an assessment, keep the measure, time window and activity context the same so that a change in score has an interpretable meaning (<a href="?chapter=69#p1072">p1072</a>).
+| Instrument | Scope | Key details |
+| --- | --- | --- |
+| Brief Symptom Inventory | 10 symptoms | Validated in 1000 community older adults; covers dyspnea, fatigue, dizziness, weakness, pain, stiffness, constipation, poor appetite, anxiety, and anhedonia |
+| Danish population tool | 36 symptoms | Mean 5.4 symptoms in 100,000 adults aged ≥20; each added comorbidity added 1 symptom |
+| Memorial Symptom Assessment Scale (MSAS) | 32 symptoms | Measures occurrence, severity, and distress; length limits clinic use |
+| Edmonton Symptom Assessment Scale | 9 symptoms | Uses a 0 to 10 rating scale; borrowed from oncology for geriatric and palliative care |
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1072">Hazzard p. 1072</a>.</p>
 
 ## Evaluating fatigue
 
-**Fatigue is common and predicts decline and death.** The prevalence of generalized fatigue in older adults ranges from **5% to almost 70%**, depending on the measure, the population, the time of day it is assessed and the cut point; whatever the tool, fatigue is associated with decreased function and increased mortality. In **492** older primary care patients, the single question "Do you feel tired most of the time?" identified a **one-and-a-half to almost twofold** higher risk of death over **10 years**; it does not diagnose the cause. The nine-item **Brief Fatigue Inventory** asks about the severity of fatigue and its impact on daily functioning in the past **24 hours**; it has good psychometric properties but has been used mainly in cancer (<a href="?chapter=69#p1072">p1072</a>).
+**Fatigue is common and predicts functional decline and death.** Prevalence spans 5% to nearly 70%, varying with the measure and cutoff across populations and times of day. In 492 older primary care patients, "Do you feel tired most of the time?" flagged risk. A yes answer predicted a 1.5- to nearly 2-fold higher 10-year mortality risk.
 
-**Fatigue is the symptom; fatigability ties it to a defined task.** Ask for a description of tiredness in the patient's own terms. Does it begin on waking or after effort? Does rest restore energy? What takes longer, what has been abandoned, and how does one poor night affect the next day? A person who has stopped climbing stairs might report less fatigue simply because the task that provoked it is no longer done. Fatigability measures how fatigued a person feels in relation to a defined activity, for example after a **5-minute** treadmill test; it standardizes measurement but is harder to integrate into routine practice and may be impractical with severe disability (<a href="?chapter=69#p1072">p1072–1073</a>). Combining self-reported fatigue with a standardized task prevents self-pacing (Eldadah, PM R, 2010). This is not the neuromuscular "fatigability" of myasthenia gravis, a measurable decline of muscle force.
+**Fatigue is a symptom, whereas fatigability links tiredness to a defined task.** Fatigability measures tiredness after a standardized 5-minute treadmill task, unlike objective muscle-force loss in myasthenia gravis. For symptom tracking, the nine-item Brief Fatigue Inventory scores severity and interference over 24 hours, mainly in cancer.
 
-**Take a structured history before testing.** Establish (1) when the fatigue began and whether onset was sudden or gradual, (2) its pattern over the day, (3) what makes it worse or better and (4) its impact on daily function and relationships. Review sleep and medications, and because psychological factors often accompany fatigue, screen systematically for depression (<a href="?chapter=69#p1073">p1073</a>).
+### Taking a focused history and targeting causes
 
-**Look for biological, psychological, social and spiritual contributors.** The biopsychosocial model, commonly used for pain, holds that psychological, social, spiritual and physical factors shape symptoms; <a href="?chapter=69#book-figure-69-2">Figure 69-2</a> shows psychological (emotions, beliefs, stress), social (culture, relationships, finances, environment) and biological (physiological, pathological, medications, genetics) domains. Obesity, depression, social isolation, loneliness and spiritual distress may influence fatigue. A new medicine and a recent infection may matter even when the patient also describes grief and isolation (<a href="?chapter=69#p1073">p1073</a>).
+**Take a structured history before ordering tests.** A patient who stops climbing stairs may underreport fatigue simply by self-pacing. Screen systematically for depression, review all medications, and ask whether rest restores energy. Clarify these core history features:
 
-**Consider physical causes, including acute ones.** Electrolyte disturbances, occult malignancy, polymyalgia rheumatica, occult hepatitis and human immunodeficiency virus (HIV) infection are characterized by fatigue; fatigue may be a silent harbinger of anemia or infection; hypogonadism is a less common cause. Because atypical presentations are common in older adults, new-onset fatigue may indicate a recent **myocardial infarction (MI) or heart failure**. Findings from the history and examination should dictate further testing; an extensive routine panel is not the starting point (<a href="?chapter=69#p1073">p1073</a>).
+- Onset (sudden or gradual) and duration
+- Daily timing and triggers
+- Abandoned activities and functional impact
+- Sleep habits
+
+**Assess biological, psychological, social, and spiritual contributors.** <a href="?chapter=69#book-figure-69-2">Figure 69-2</a> maps the domains shaping symptom experience. Even when grief or isolation is present, a new drug or infection can still drive fatigue. Screen for these additional contributors:
+
+- Obesity
+- Depression
+- Social isolation and loneliness
+- Spiritual distress
+
+**Targeted history and examination should guide testing, not broad panels.** New fatigue in older adults can atypically signal a recent myocardial infarction (MI) or heart failure. Less commonly, hypogonadism contributes. Evaluate for these physical and acute causes:
+
+- Anemia or electrolyte abnormalities
+- Infection, occult hepatitis, or human immunodeficiency virus (HIV)
+- Occult malignancy or polymyalgia rheumatica
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1072">Hazzard p. 1072–1073</a>; Eldadah, PM R, 2010.</p>
 
 ## Managing fatigue
 
-**Few fatigue treatments have been tested in older adults.** Most trials concern chronic fatigue syndrome in younger adults. Protein supplementation, thyroid supplementation in subclinical hypothyroidism and testosterone in men have not shown promise. Counseling, vitamin D3 (in people with vitamin D deficiency) and functional training have shown some promise; this does not establish a role for indiscriminate vitamin D supplementation. Better sleep hygiene, through nonpharmacologic and pharmacologic strategies, may reduce fatigue (<a href="?chapter=69#p1073">p1073</a>). The chapter's Key Clinical Point is that multicomponent interventions relying on **nonpharmacologic** treatments are most effective for fatigue and breathlessness (<a href="?chapter=69#p1071">p1071</a>).
+**Multicomponent nonpharmacologic strategies work best for fatigue.** Few fatigue treatments have been tested in older adults. Most evidence comes from chronic fatigue syndrome trials in younger populations. Promising options include:
 
-**Antidepressants may help, but avoid strongly anticholinergic ones.** If depression contributes, consider the adverse-effect profile: antidepressants with strong anticholinergic effects should be avoided (<a href="?chapter=69#p1073">p1073</a>), as the American Geriatrics Society (AGS) Beers Criteria also advise (amitriptyline, nortriptyline, paroxetine). A treatment that reduces fatigue but worsens confusion or walking may fail the patient's broader goal.
+- Counseling and functional training
+- Better sleep hygiene
+- Vitamin D3 in deficient patients
 
-**Psychostimulants may be considered in palliative care, but should not be used with known cardiovascular disease or arrhythmias.** In palliative care of older adults with advanced or life-limiting illness, psychostimulants such as **methylphenidate or modafinil** may be considered. In predominantly older men with prostate cancer (ages 52–94), methylphenidate reduced fatigue severity compared with control, but a number of patients stopped it because of increased blood pressure and tachycardia. In a within-person crossover trial in advanced cancer, **43 participants** alternated methylphenidate and placebo three times over **9 days** without better fatigue on methylphenidate days. In older adults with known cardiovascular disease or arrhythmias, psychostimulants should not be used. The chapter gives no general geriatric starting dose. A clinical trial of donepezil did not confirm earlier anecdotal benefit for opioid-induced fatigue in cancer (<a href="?chapter=69#p1073">p1073</a>).
+Several supplements and hormones have failed to relieve fatigue. Protein supplementation has not helped. Neither thyroid hormone in subclinical hypothyroidism nor testosterone has shown benefit.
 
-> Current practice (not the book): For cancer-related fatigue, the ASCO (American Society of Clinical Oncology)–SIO (Society for Integrative Oncology) guideline recommends exercise, cognitive behavioral therapy (CBT) and mindfulness-based programs during and after treatment; patients at the end of life may be offered CBT and corticosteroids; clinicians should not recommend L-carnitine, antidepressants or wakefulness agents (such as modafinil) for fatigue, nor routinely recommend psychostimulants. Randomized trials also suggest glucocorticoids can increase energy and mood near the end of life (Harrison 22e, p. 84). [ASCO–SIO fatigue guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC12082589/).
+### Pharmacologic options and precautions
+
+**Avoid strongly anticholinergic antidepressants.** When depression contributes to fatigue, choose agents carefully for adverse-effect risk. The American Geriatrics Society (AGS) Beers Criteria warn against amitriptyline, nortriptyline, and paroxetine. Lifting energy at the cost of confusion or falls defeats the patient's goal.
+
+**Psychostimulants are restricted in cardiovascular disease or arrhythmias.** In palliative care, methylphenidate or modafinil may be considered, though no geriatric starting dose is given. Methylphenidate reduced fatigue in older men with prostate cancer aged 52 to 94. However, hypertension and tachycardia caused withdrawals.
+
+Trial results for stimulants and cholinesterase inhibitors remain mixed. In a 9-day crossover trial of 43 advanced cancer patients, methylphenidate did not beat placebo. Donepezil also failed in opioid-induced fatigue.
+
+> Current practice (not the book): For cancer-related fatigue, guidelines advise against L-carnitine, antidepressants, modafinil, or routine psychostimulants. Offer exercise or cognitive behavioral therapy, and consider corticosteroids near end of life.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071</a>, <a href="?chapter=69#p1073">1073</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12082589/">ASCO–SIO fatigue guideline, 2024</a>; Harrison 22e, p. 84; AGS Beers Criteria, 2023.</p>
 
 ## Evaluating breathlessness
 
-**Breathlessness is common, distressing and multifactorial.** Because COPD and heart failure are common in older adults, shortness of breath (dyspnea) is very common: in an Australian primary care practice, over half of those presenting with it were older than 65, and community prevalence ranges from **17% to 62%** depending on the population and the cut point. It is likely at some point in cancer, heart failure and advanced lung disease and at the end of life. Anxiety, disappointment, financial stressors and questions about meaning often contribute, and dyspnea in turn distresses patients and caregivers and is associated with decreased QoL, decreased function and more health care use (<a href="?chapter=69#p1073">p1073</a>). These findings support asking directly, even outside COPD and heart failure.
+**Community dyspnea affects 17% to 62% of older adults.** Prevalence is high because COPD and heart failure are common. In an Australian primary care cohort, over half of dyspneic patients were older than 65.
 
-**Work through three physiologic mechanisms.** Mechanisms often fall under three categories: **increased respiratory effort** from obstruction (COPD, asthma, masses) or restriction (obesity, pleural effusion); **weakness** (multiple sclerosis, amyotrophic lateral sclerosis); and **ventilation/perfusion mismatch** (pulmonary embolism, heart failure; the book also lists anemia here *[sic — anemia acts through reduced oxygen-carrying capacity and metaboreceptor stimulation (Harrison 22e, p. 269, Table 39-2)]*) (<a href="?chapter=69#p1073">p1073</a>). Neurologic disease therefore causes breathlessness through weakness, the distractor in May 2024 Q77. More subtle systemic changes contribute too, especially at the end of life: in the National Hospice Survey, **24%** of patients with no known cardiopulmonary disease had dyspnea (<a href="?chapter=69#p1073">p1073</a>). A patient with COPD can also have anemia, congestion, an effusion or anxiety; a diagnosis on the problem list should not stop the question of what has changed since the person last managed the same walk. Ask about anxiety and social or existential distress alongside the physical assessment.
+Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-life care. Anxiety, financial stress, and existential concerns heighten breathlessness. Together, they worsen QoL, daily function, and health care utilization.
 
-**The patient's self-report is the measure.** The older adult's self-report is the most appropriate measure of shortness of breath; dyspnea does not always correlate with hypoxia, hypercarbia or tachypnea (<a href="?chapter=69#p1073">p1073</a>), so pulse oximetry and blood gases are rarely helpful in guiding its palliation (Harrison 22e, p. 83), and in COPD measured saturation often does not match perceived breathlessness (<a href="?chapter=81#p1262">p1262</a>). Oxygen saturation answers a physiologic question; it cannot quantify how breathless a person feels.
+**Work through three physiologic mechanisms.** Dyspnea stems from increased respiratory effort, neuromuscular weakness, or ventilation/perfusion mismatch. Neurologic disorders cause breathlessness through respiratory muscle weakness. In the National Hospice Survey, 24% of patients had dyspnea despite no known cardiopulmonary disease.
+
+| Physiologic mechanism | Clinical examples |
+| --- | --- |
+| Increased respiratory effort | Obstruction (COPD, asthma, masses) or restriction (obesity, pleural effusion) |
+| Weakness | Multiple sclerosis, amyotrophic lateral sclerosis |
+| Ventilation/perfusion mismatch | Pulmonary embolism, heart failure |
+
+**The patient's self-report is the measure.** Dyspnea correlates poorly with hypoxia, hypercarbia, or tachypnea. Oxygen saturation in COPD often mismatches perceived breathlessness, so oximetry and blood gases rarely guide palliation. Ask about anxiety and social distress alongside physical findings like anemia, effusion, or congestion.
 
 ### Grading breathlessness by activity
 
-**The Medical Research Council scale ties breathlessness to daily activity.** Most self-report dyspnea tools come from the obstructive lung disease literature. The Medical Research Council (MRC) breathlessness scale, first published in the 1950s, describes in five statements a range of disability caused by breathlessness and correlates well with other dyspnea scales and with walking speed (<a href="?chapter=69#p1074">p1074</a>). In <a href="?chapter=69#book-table-69-1">Table 69-1</a>, at **grade 1** breathlessness occurs only on strenuous exercise; at **grade 2**, when hurrying on level ground or walking up a slight hill. **Grade 3** includes walking slower than most people on level ground, stopping after **1.6 km** (a mile) or so, or stopping after 15 minutes walking at one's own pace. At **grade 4**, the person stops after about **91 m** (100 yd) or a few minutes on level ground. At **grade 5**, the person is too breathless to leave the house or breathless when undressing (<a href="?chapter=69#p1074">p1074</a>). Ask what activity provokes breathlessness and what the patient now avoids before assigning a grade: a sedentary patient who reports few episodes may be avoiding exertion.
+**The Medical Research Council (MRC) scale ties breathlessness to daily activity.** Published in the 1950s, this five-grade scale correlates with other dyspnea scales and walking speed (<a href="?chapter=69#book-table-69-1">Table 69-1</a>). Ask which tasks the patient avoids before grading, because sedentary patients limit exertion.
 
-> Current practice (not the book): COPD guidelines grade breathlessness with the modified MRC (mMRC) scale, numbered 0 to 4: each mMRC grade is the MRC grade above minus one (mMRC 3: stops after about 100 m or a few minutes on level ground; mMRC 4: too breathless to leave the house or breathless when dressing); GOLD (Global Initiative for Chronic Obstructive Lung Disease) treats mMRC 2 or more (or a COPD Assessment Test score of 10 or more) as the more-symptomatic group. — Harrison 22e, p. 268, Table 39-1 and p. 2256, Figure 303-5, 2025.
+| MRC grade | Activity provoking breathlessness |
+| --- | --- |
+| Grade 1 | Strenuous exercise only |
+| Grade 2 | Hurrying on level ground or walking up a slight hill |
+| Grade 3 | Walking slower than peers, or stopping after 1.6 km or 15 minutes |
+| Grade 4 | Stopping after about 91 m (100 yd) or a few minutes on level ground |
+| Grade 5 | Too breathless to leave the house or breathless when undressing |
+
+> Current practice (not the book): Global Initiative for Chronic Obstructive Lung Disease (GOLD) uses the modified Medical Research Council (mMRC) scale. It runs 0 to 4 (MRC minus 1); mMRC 2 or higher marks higher burden.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1074</a>; <a href="?chapter=81#p1262">Hazzard p. 1262</a>; Harrison 22e, p. 83, p. 268 (Table 39-1), p. 2256 (Figure 303-5).</p>
 
 ## Managing breathlessness
 
 ### Nonpharmacologic measures
 
-**Nonpharmacologic measures are first-line, alongside drugs.** They have few side effects, unlike morphine for example, and avoid polypharmacy, so they should be considered alongside pharmacologic approaches as **first-line therapy** — not deferred until a drug has failed, and not a substitute for treating the cause. Helpful measures are a fan, breathing techniques, mindfulness and relaxation, anxiety management and energy conservation. Breathing techniques that reduce the sensation of dyspnea are pursed-lip breathing, prolonged exhalation and posture modification; besides mindfulness and relaxation, guided imagery and distraction (music, TV, reading by self or caregiver) were shown to reduce the sensation of breathlessness (<a href="?chapter=69#p1074">p1074</a>). In COPD, pursed-lips breathing minimizes dynamic hyperinflation (<a href="?chapter=81#p1262">p1262</a>), but GOLD finds not enough data to recommend music, relaxation, counseling and support (GOLD 2027 Report, p. 93).
+**Nonpharmacologic measures are first-line therapy alongside drugs.** Start them immediately to avoid polypharmacy and drug toxicity, rather than waiting for drugs to fail. In COPD, pursed-lip breathing reduces dynamic hyperinflation, though GOLD finds insufficient evidence for music or relaxation alone. Effective measures include:
 
-A fan blowing air across the face, or opening windows and doors to move air, can relieve breathlessness without needing the patient's cooperation (<a href="?chapter=69#p1074">p1074</a>; <a href="?chapter=81#p1264">p1264</a>; Harrison 22e, p. 510). Try it and watch the response; for a person who values talking through a family meal, the practical question is whether pacing and positioning make the meal possible. None of these measures requires concluding that the breathlessness is primarily psychological (<a href="?chapter=69#p1074">p1074</a>).
+- Pursed-lip breathing and prolonged exhalation
+- Posture modification and pacing
+- Mindfulness, relaxation, guided imagery, and distraction
 
-### Oxygen and noninvasive ventilation
+A fan blowing air across the face, or an open window, relieves breathlessness without patient cooperation. Using these measures does not imply that breathlessness is purely psychological. Judge success by functional goals, such as talking comfortably during a family meal.
 
-**Oxygen helps the hypoxic patient; without hypoxia, air does as well.** In COPD with hypoxia, long-term oxygen therapy increases QoL and prolongs survival (<a href="?chapter=69#p1074">p1074</a>). It is indicated for a resting saturation of **88% or less** (89% or less with pulmonary hypertension, right heart failure or erythrocytosis), used continuously because the mortality benefit is proportional to hours of use per day; moderate resting or exercise-only desaturation showed no mortality or symptom benefit (Harrison 22e, p. 2256). In advanced cancer and other nonpulmonary dyspnea the value of oxygen is less clear, partly because **less than half** of advanced cancer patients with dyspnea are hypoxic. In a study of nasal-cannula air versus nasal-cannula oxygen (median age 65), dyspnea relief did not differ when patients were not hypoxic; in two studies of hypoxic cancer patients, oxygen gave more benefit (<a href="?chapter=69#p1074">p1074</a>).
+### Oxygen therapy
 
-A separate double-blind trial of 239 outpatients with life-limiting illness, refractory dyspnea and an arterial oxygen tension (PaO2) above 7.3 kPa (55 mm Hg) (mean age 73) found oxygen at 2 L/min no better than room air over 7 days, with similar side effects, and advised less burdensome strategies after a brief individual assessment of oxygen's effect (Abernethy et al., Lancet, 2010). The air-versus-oxygen finding concerns symptom relief in nonhypoxic patients; it cannot be used to deny long-term oxygen in hypoxemic COPD, and the survival benefit in hypoxemic COPD cannot show an extra effect of oxygen over moving air in every patient with advanced cancer. A saturation threshold governs oxygen for hypoxemia (in cancer care, oxygen should be available at a room-air saturation of 90% or less, Harrison 22e, p. 510), not the relief of breathlessness; in COPD, oxygen may offer some benefit even without hypoxemia (saturation above 92%) (GOLD 2027 Report, p. 92), so a brief trial judged by the patient's relief is reasonable (<a href="?chapter=69#p1073">p1073–1074</a>).
+**Oxygen helps hypoxic patients; without hypoxia, moving air works as well.** Long-term continuous oxygen improves QoL and survival in COPD with resting saturation ≤88%. That threshold is ≤89% with pulmonary hypertension, right heart failure, or erythrocytosis. Moderate resting or exercise-only desaturation shows no mortality or symptom benefit.
 
-**Noninvasive ventilation can help selected patients, as a time-limited trial.** In a subset of patients with COPD, noninvasive ventilation (NIV) such as bilevel positive airway pressure (BiPAP) can improve QoL and prolong survival (<a href="?chapter=69#p1074">p1074</a>) — chiefly stable COPD with chronic hypercapnia, with survival evidence less strong than for oxygen (Harrison 22e, pp. 2255–2256). Recent studies suggest NIV may improve symptoms in advanced cancer: in a multisite study of **200** predominantly older adults with advanced cancer (mean age **71**), NIV reduced dyspnea and the morphine needed more than oxygen alone, but more NIV patients stopped treatment, mainly because of mask intolerance and anxiety (<a href="?chapter=69#p1074">p1074</a>). That trial enrolled patients with solid tumors, acute respiratory failure and a life expectancy under 6 months; 11% stopped NIV versus none on oxygen, and the benefit was mostly in hypercapnic patients (Nava et al., Lancet Oncol, 2013). A mask can reduce measured dyspnea in a trial and still be unacceptable to the individual patient: its value depends on the goals, the ability to use the interface and repeated assessment of its burden (<a href="?chapter=69#p1074">p1074–1075</a>).
+Less than half of dyspneic patients with advanced cancer are hypoxic. Hypoxic cancer patients gain more relief from oxygen than room air. Without hypoxia, nasal room air and nasal oxygen relieve dyspnea equally. Supply oxygen in cancer at saturation ≤90%, and judge nonhypoxic COPD trials by symptom relief.
 
-**A mask is not a comfort measure for an obtunded patient.** For a deeply obtunded patient with advanced COPD at the end of life, continuous positive airway pressure (CPAP) does not serve comfort: in advanced COPD it is listed for sleep disturbance (COPD–obstructive sleep apnea overlap), not for dyspnea (<a href="?chapter=81#book-table-81-14">Table 81-14</a>, <a href="?chapter=81#p1263">p1263</a>); inability to protect the airway, as in severe encephalopathy, is a common contraindication to NIV (Harrison 22e, p. 2306, Table 313-2); and the cancer trial's result cannot be transferred to someone unable to cooperate or to say that the interface is intolerable. Comfort comes from a fan, opioids (intravenous or subcutaneous once swallowing is impaired) and treatment of the cause (<a href="?chapter=69#p1074">p1074</a>, <a href="?chapter=81#p1264">p1264</a>): bronchodilators and inhaled corticosteroids are listed for dyspnea in advanced COPD (<a href="?chapter=81#p1263">p1263</a>), and systemic corticosteroids improve symptoms in a moderate to severe exacerbation (<a href="?chapter=81#p1261">p1261</a>). Distinguish a time-limited trial in a willing person from continuing a burdensome mask.
+One trial confirmed that nonhypoxic patients gain no extra relief from oxygen. It enrolled 239 patients with arterial oxygen tension (PaO2) above 7.3 kPa (55 mm Hg). Giving oxygen at 2 L/min for 7 days matched room air.
+
+### Noninvasive ventilation
+
+**Noninvasive ventilation (NIV) requires a time-limited trial in selected patients.** Bilevel positive airway pressure (BiPAP) improves QoL and survival in stable hypercapnic COPD. In 200 older adults with advanced solid tumors (mean age 71), NIV outperformed oxygen. It reduced dyspnea and morphine requirements, chiefly in hypercapnic patients.
+
+Ongoing benefit must outweigh mask distress during any NIV trial. In the tumor trial, 11% stopped NIV for mask intolerance and anxiety versus none on oxygen. In advanced COPD, continuous positive airway pressure (CPAP) treats obstructive sleep apnea overlap, not dyspnea (<a href="?chapter=81#book-table-81-14">Table 81-14</a>).
+
+**A mask is not a comfort measure for an obtunded patient.** Inability to protect the airway, such as severe encephalopathy, contraindicates NIV. Comfort care instead relies on these targeted options:
+
+- A bedside fan for facial airflow
+- Parenteral opioids once swallowing fails
+- Bronchodilators and inhaled corticosteroids
+- Systemic corticosteroids during exacerbations
 
 ### Drugs: the cause first, then opioids
 
-**Treat the cause first; opioids are for refractory dyspnea.** Drug treatment for dyspnea is first and foremost directed at the underlying cause when known, such as a β-agonist for COPD or a diuretic for heart failure. **Refractory dyspnea** is breathlessness that persists at rest or on minimal exertion despite optimal treatment of the underlying chronic condition. In refractory dyspnea opioids may be beneficial: several studies in advanced illness show some benefit, but findings of reduced dyspnea versus control are not consistent and many studies are underpowered (<a href="?chapter=69#p1074">p1074</a>). Low-dose opioids reduce the sensitivity of the respiratory center and relieve the sensation of dyspnea (Harrison 22e, p. 83). Many studies used morphine (<a href="?chapter=69#p1074">p1074</a>), but none has shown one opioid (such as morphine) more effective than another (such as oxycodone); titrate carefully to the patient's reported dyspnea (<a href="?chapter=81#p1264">p1264</a>). A weak opioid can be started in an opioid-naive patient, and morphine or another strong opioid used in one already taking opioids (Harrison 22e, p. 83). Document the activity or sensation the patient wants improved and reassess it during treatment.
+**Treat the underlying cause first; reserve opioids for refractory dyspnea.** Use targeted therapy such as a β-agonist for COPD or a diuretic for heart failure. Refractory dyspnea persists at rest or minimal exertion despite optimal disease therapy.
 
-> Current practice (not the book): In BEAMS, regular low-dose extended-release morphine (8 or 16 mg/day) did not reduce worst breathlessness more than placebo after 1 week in adults with COPD and severe chronic breathlessness (mMRC grade 3–4); opioids are considered for each patient individually (Harrison 22e, p. 271). [BEAMS randomized trial, 2022](https://pubmed.ncbi.nlm.nih.gov/36413230/).
+Low-dose opioids blunt respiratory center sensitivity, though trial results remain mixed. No single opioid, such as morphine versus oxycodone, is proven superior. Start a weak opioid if opioid-naive, or titrate a strong opioid cautiously.
 
-**Watch for neurotoxicity, sedation and constipation.** Morphine has active metabolites, **morphine-6-glucuronide** and **morphine-3-glucuronide**. Morphine-3-glucuronide builds up in renal insufficiency, common in older adults, and causes neurotoxicity: hyperalgesia, allodynia and myoclonus (<a href="?chapter=69#p1074">p1074</a>); morphine-6-glucuronide elimination is also impaired in renal failure (<a href="?chapter=28#book-table-28-1">Table 28-1</a>, <a href="?chapter=28#p386">p386</a>). In renal impairment, new myoclonus, pain from normally nonpainful touch (allodynia) or increased sensitivity to pain (hyperalgesia) during morphine treatment may signal morphine-3-glucuronide neurotoxicity; consider metabolite toxicity before increasing the dose (<a href="?chapter=69#p1074">p1074</a>). In older adults, opioids are associated with decreased mental functioning, which some patients will not accept despite better breathing; ask whether relief is worth any change in alertness, and choose treatment around the patient's priorities for function, cognition, comfort and survival (<a href="?chapter=69#p1074">p1074–1075</a>). Constipation, cognitive impairment, somnolence and delirium are the most frequent adverse drug events of opioids for dyspnea in COPD (<a href="?chapter=81#p1264">p1264</a>); prevent the expected constipation whenever an opioid is started (<a href="?chapter=69#p1075">p1075</a>). This chapter does not discuss benzodiazepines; in COPD they may relieve anxiety but pose a risk of dependency, do not consistently relieve dyspnea, and with opioids raise the risk of respiratory failure (<a href="?chapter=81#p1264">p1264</a>).
+> Current practice (not the book): In the BEAMS trial, extended-release morphine (8 or 16 mg/day) matched placebo for severe COPD breathlessness at 1 week. Consider opioids individually.
 
-> Current practice (not the book): Benzodiazepines should not be used as first-line therapy for dyspnea or if there is no anxiety (Harrison 22e, p. 83); the AGS Beers Criteria advise avoiding benzodiazepines in older adults and avoiding their combination with opioids. — AGS Beers Criteria, 2023.
+**Monitor for neurotoxicity, sedation, and constipation.** Morphine forms active morphine-6-glucuronide and morphine-3-glucuronide metabolites, both impaired in renal failure (<a href="?chapter=28#book-table-28-1">Table 28-1</a>). Morphine-3-glucuronide accumulation causes hyperalgesia, allodynia, and myoclonus. Check for these toxicity signs before escalating the dose.
+
+Opioids impair alertness and frequently cause constipation, somnolence, and delirium in COPD. Always prescribe preventive laxatives alongside opioid therapy. Avoid combining opioids with benzodiazepines because of respiratory failure risk.
+
+> Current practice (not the book): Avoid benzodiazepines as first-line dyspnea therapy or without anxiety. The AGS Beers Criteria advise avoiding benzodiazepines in older adults and never combining them with opioids.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1075</a>; <a href="?chapter=81#p1261">Hazzard p. 1261–1264</a>; <a href="?chapter=28#p386">Hazzard p. 386</a>; Harrison 22e, pp. 83, 271, 510, 2255–2256, 2306; GOLD 2027 Report, pp. 92–93; Abernethy et al., Lancet, 2010; Nava et al., Lancet Oncol, 2013; <a href="https://pubmed.ncbi.nlm.nih.gov/36413230/">BEAMS randomized trial, 2022</a>; AGS Beers Criteria, 2023.</p>
 
 ## Multimorbidity and the prescribing cascade
 
-**Multimorbidity magnifies the harms of symptom drugs.** Multimorbidity is the norm: most older adults have **two or more** chronic conditions, and symptom burden rises with the number of co-occurring conditions and is associated with doubled mortality and reduced QoL (<a href="?chapter=69#p1074">p1074</a>). Many symptom drugs have adverse effects magnified in multimorbidity: **nonsteroidal anti-inflammatory drugs (NSAIDs)** often exacerbate heart failure or hypertension, and opioids may make confusion more marked in cognitive impairment (<a href="?chapter=69#p1074">p1074</a>). Review the entire regimen when a new symptom appears.
+**Multimorbidity magnifies the adverse effects of symptom drugs.** Most older adults live with two or more chronic conditions, and high symptom burden doubles mortality and lowers QoL. Nonsteroidal anti-inflammatory drugs (NSAIDs) often worsen heart failure or hypertension. Opioids deepen confusion in cognitive impairment, so review all medications whenever a new symptom develops.
 
-**Expect the prescribing cascade.** Starting one medication for a condition or symptom often causes side effects that require a second medication. The book's NSAID example adds a proton pump inhibitor against gastrointestinal bleeding, or aspirin against myocardial infarction or stroke; with opioids, patients must routinely be started on bowel stimulants or other laxatives to prevent the expected constipation (<a href="?chapter=69#p1074">p1074–1075</a>). The aspirin example is the practice of its time: nonselective NSAIDs such as ibuprofen may make low-dose aspirin less effective for cardioprotection and stroke prevention (<a href="?chapter=52#p788">p788</a>).
+**Anticipate the prescribing cascade.** One drug's side effect frequently triggers a second prescription. Hazzard illustrates this with adding a proton pump inhibitor or aspirin to an NSAID. However, nonselective NSAIDs like ibuprofen can blunt low-dose aspirin's cardioprotection.
 
-> Current practice (not the book): Do not add aspirin to offset NSAID cardiovascular risk; the AGS Beers Criteria advise against starting aspirin for primary prevention of cardiovascular disease in older adults. — AGS Beers Criteria, 2023.
+> Current practice (not the book): Never add aspirin to offset NSAID cardiovascular risk. Combining them raises bleeding, some NSAIDs blunt antiplatelet effects, and Beers Criteria oppose primary-prevention aspirin.
 
-**Constipation is the predictable cost of palliative opioids.** Constipation is reported in up to 70% to 100% of patients receiving palliative care; whenever opioids or other constipating drugs are used, treat constipation preemptively, and establish the patient's previous bowel habits and any changes such as bloating or decreased frequency (Harrison 22e, p. 82). With little time left, weigh each diagnostic step by whether its result would change care, while a diuretic for pulmonary edema from heart failure remains symptom treatment (Harrison 22e, p. 83; <a href="?chapter=69#p1074">p1074</a>).
+**Constipation affects up to 70% to 100% of palliative care patients.** Review baseline bowel habits and ask about bloating or reduced stool frequency. With opioids, routinely start bowel stimulants or other laxatives from day one to prevent predictable constipation.
+
+Near the end of life, order diagnostics only if results will change care. Continue effective symptom relief throughout care. For example, keep giving diuretics to treat pulmonary edema.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074–1075</a>; <a href="?chapter=52#p788">Hazzard p. 788</a>; Harrison 22e, pp. 82–83; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12478568/">AGS Beers Criteria, 2023</a>.</p>
 
 ## Preference-sensitive decisions
 
-**Sparse evidence makes symptom treatment preference sensitive.** Many symptom drugs have not been evaluated in older adults or in multimorbidity; most evidence is for pain and, to a much lesser degree, dyspnea in cancer, with a dearth of evidence for noncancer illness and several diseases together. True benefits and risks are largely unknown, so drug treatment of symptoms needs discussion with the patient and/or family caregivers, cautious initiation and careful monitoring of positive and negative effects (<a href="?chapter=69#p1075">p1075</a>).
+**Sparse geriatric evidence makes symptom treatment preference sensitive.** Most symptom drug trials cover cancer pain or dyspnea, leaving noncancer multimorbidity largely unstudied. Because true risks and benefits are uncertain, discuss options with patients and caregivers. Start cautiously and monitor both symptom relief and harm.
 
-Treatment decisions are preference sensitive: there is often more than one reasonable option, or an option of uncertain benefit. Before asking about a particular device or medicine, ask the patient to prioritize universal health outcomes: living as long as possible, maintaining function, staying cognitively intact, and alleviating pain and other symptoms; others include staying out of the hospital or dying at home. Some people want to choose the treatment; others want the clinician to recommend it after hearing their priorities; in either case most want their opinion to guide the decision. Describe the expected benefit, its uncertainty and the burdens that matter to this person, and reevaluate the plan at regular intervals, because older adults with multimorbidity shift between disruption from a condition and adapting to it (<a href="?chapter=69#p1075">p1075</a>).
+Before proposing a drug or device, ask patients to rank survival, function, cognition, and comfort. Some patients prioritize avoiding hospitalization or dying at home. Whether patients choose directly or prefer a clinician recommendation, clarify uncertainty and burdens. Revisit goals whenever health shifts.
 
-**A preference-sensitive decision can change overnight.** An 86-year-old man with advanced COPD, acutely dyspneic in the emergency department, wanted a few more days to say goodbye to family and friends, even in hospital, and did not want intubation or the intensive care unit (ICU). He accepted BiPAP while diuresis was started, and the mask brought immediate, profound relief. The next morning, having talked to his family, he found it suffocating and asked for it to be removed. His consent and his later refusal served the same goal; clear priorities guide both starting and stopping a burdensome treatment (<a href="?chapter=69#p1075">p1075</a>). At follow-up, ask whether the person can now finish dressing, speak for as long as they wish, or sleep without waking breathless, and ask separately about drowsiness, fear and the caregiver's workload; improvement in one outcome can coexist with deterioration in another (<a href="?chapter=69#p1074">p1074–1075</a>).
+**Priorities can shift overnight.** An 86-year-old man with advanced COPD wanted days with family without intubation or intensive care unit (ICU) care. He accepted BiPAP during diuresis and felt immediate relief. After seeing his family, he found the mask suffocating the next morning and asked to stop it.
+
+Clear goals guide both starting and stopping burdensome care. At follow-up, ask how symptoms affect daily life and comfort:
+
+- Dressing and speaking
+- Sleep and daytime drowsiness
+- Fear and caregiver strain
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074–1075</a>.</p>
+
+## Book quirks
+
+- Hazzard p. 1073 lists anemia under ventilation/perfusion mismatch as a mechanism of dyspnea, whereas anemia causes dyspnea through reduced oxygen-carrying capacity and metaboreceptor stimulation (Harrison 22e, p. 269, Table 39-2).
 
 ## Key numbers
 
-**Symptom burden**
+### What the exam asked
 
-- **28%** of older adults in a national study had **3 or more** symptoms; falls and reduced physical function were more common with higher burden (<a href="?chapter=69#p1071">p1071</a>).
-- 10-item tool: mean **3.7** symptoms, **one-third** had 5 or more; fatigue **48%** was the most common nonpain symptom (<a href="?chapter=69#p1071">p1071</a>).
-- Housecalls program: **43% of 318** adults had severe burden from at least one symptom (<a href="?chapter=69#p1071">p1071</a>).
-- Last year of life (754 older adults): restricting symptoms about **20%** a month in the first half of the year, rising from **27%** at about 5 months before death to **57%** in the final month (<a href="?chapter=69#p1071">p1071</a>).
-- Dementia: breathlessness **46%** is the most common listed symptom, ahead of constipation 40% and pain 39% (<a href="?chapter=69#p1072">p1072</a>). *Asked May 2024.*
-- Leading symptoms elsewhere: cancer pain **84%**; heart failure breathlessness and fatigue **88%**; COPD breathlessness **97%**; chronic kidney disease fatigue **88%**; AIDS fatigue **73%** (<a href="?chapter=69#p1072">p1072</a>).
-- Brief Symptom Inventory **10** symptoms (built on 1000 older adults); Danish tool **36** symptoms, mean **5.4**; MSAS **32** symptoms; Edmonton scale **9** symptoms on **0 to 10** (<a href="?chapter=69#p1072">p1072</a>).
+- **2024:** Avoid CPAP in obtunded COPD comfort care; use fan, treat causes, give opioids.
+- **2024:** Measure dyspnea by self-report; without hypoxia, moving air relieves breathlessness like nasal oxygen.
+- **2022:** Long-term oxygen improves survival and quality of life in chronic hypoxemic COPD.
+- **2021:** Noninvasive ventilation relieves dyspnea despite preserved saturation; combine nonpharmacologic measures, reversible care, opioids.
+- **2021:** Assess bowel habits proactively in palliative care; start preventive laxatives with every opioid.
 
-**Fatigue**
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| Up to 70%–100% | Constipation prevalence in palliative care | 2021 |
+| Daily | Constipation inquiry frequency in palliative care | 2021 |
+| **≤88%** (≤89% cor pulmonale) | Resting SpO2 cutoff for long-term O2 in COPD | — |
+| ≥2 | Chronic conditions defining multimorbidity | — |
+| Grades 1–5 (mMRC 0–4) | Medical Research Council dyspnea scale range | — |
+| 1.6 km / 91 m | MRC grade 3 / grade 4 stopping distance | — |
+| 0–10 (9 symptoms) | Edmonton Symptom Assessment Scale (ESAS) | — |
+| 9 items (past 24 h) | Brief Fatigue Inventory severity and interference | — |
+| 10 symptoms | Brief Symptom Inventory scope | — |
+| 32 symptoms | Memorial Symptom Assessment Scale (MSAS) scope | — |
 
-- Prevalence of generalized fatigue: **5% to almost 70%**, depending on measure, population, time of day and cut point (<a href="?chapter=69#p1072">p1072</a>).
-- "Do you feel tired most of the time?" in **492** primary care patients: **1.5 to almost 2 times** the risk of death over **10 years** (<a href="?chapter=69#p1072">p1072</a>).
-- Brief Fatigue Inventory: **9** items, severity and impact over the past **24 hours** (<a href="?chapter=69#p1072">p1072</a>).
-- Fatigability example: fatigue after a **5-minute** treadmill test (<a href="?chapter=69#p1072">p1072</a>).
-- Methylphenidate: prostate cancer study, ages **52–94**, some stopped for raised blood pressure and tachycardia; crossover trial of **43** participants over **9 days**, no benefit (<a href="?chapter=69#p1073">p1073</a>).
-
-**Breathlessness assessment**
-
-- Community prevalence of dyspnea **17% to 62%**; over half of those presenting with it in an Australian primary care practice were older than **65** (<a href="?chapter=69#p1073">p1073</a>).
-- **24%** of hospice patients with no known cardiopulmonary disease had dyspnea (<a href="?chapter=69#p1073">p1073</a>).
-- The patient's self-report is the measure; dyspnea does not always correlate with hypoxia, hypercarbia or tachypnea (<a href="?chapter=69#p1073">p1073</a>). *Asked May 2024, December 2021.*
-- MRC scale, **5** grades: grade 3 stops after **1.6 km** (a mile) or so or after **15 minutes**; grade 4 stops after about **91 m** (100 yd) or a few minutes; grade 5 housebound or breathless undressing (<a href="?chapter=69#p1074">p1074</a>). The mMRC numbers the same grades **0 to 4** (Harrison 22e, p. 268).
-
-**Breathlessness treatment**
-
-- Long-term oxygen in COPD: resting saturation **88% or less** (**89% or less** with pulmonary hypertension, right heart failure or erythrocytosis) (Harrison 22e, p. 2256); improves QoL and survival (<a href="?chapter=69#p1074">p1074</a>). *Asked June 2022.*
-- **Less than half** of advanced cancer patients with dyspnea are hypoxic (<a href="?chapter=69#p1074">p1074</a>).
-- Nasal air versus nasal oxygen (median age 65): no difference in relief without hypoxia (<a href="?chapter=69#p1074">p1074</a>). *Asked May 2024, June 2022.*
-- Separate trial: **239** patients, PaO2 above **7.3 kPa** (55 mm Hg), oxygen **2 L/min** for **7 days**, no better than room air (Abernethy et al., Lancet, 2010).
-- NIV in advanced cancer: **200** patients, mean age **71**; less dyspnea and morphine than oxygen, more stopped (mask intolerance, anxiety) (<a href="?chapter=69#p1074">p1074</a>). *Asked December 2021, June 2022.*
-- CPAP is not a comfort measure for an obtunded patient with advanced COPD (<a href="?chapter=81#p1263">p1263</a>; Harrison 22e, p. 2306). *Asked September 2024.*
-- BEAMS: extended-release morphine **8 or 16 mg/day** no better than placebo for worst breathlessness after **1 week** in COPD (Harrison 22e, p. 271).
-
-**Multimorbidity and decisions**
-
-- Most older adults live with multimorbidity (**≥2** chronic conditions); higher symptom burden is associated with **doubled** mortality (<a href="?chapter=69#p1074">p1074</a>).
-- Constipation in up to **70% to 100%** of palliative care patients; start a laxative with every opioid (Harrison 22e, p. 82; <a href="?chapter=69#p1075">p1075</a>). *Asked December 2021.*
-- Universal outcomes: survival, function, cognition, comfort (<a href="?chapter=69#p1075">p1075</a>).
-
-**Exam traps**
-
-- Distinguish the number of symptoms reported from the severity and functional impact of the symptom the patient most wants treated (<a href="?chapter=69#p1071">p1071–1072</a>).
-- Tiredness after a defined task and general fatigue can move in different directions if the patient has cut back activity (<a href="?chapter=69#p1072">p1072–1073</a>).
-- Muscle weakness is one mechanism of neurologic breathlessness; a ventilation/perfusion abnormality is a different mechanism (<a href="?chapter=69#p1073">p1073</a>).
-- A mask can reduce measured dyspnea or morphine needs in a trial while being unacceptable to the individual patient (<a href="?chapter=69#p1074">p1074–1075</a>).
-- When myoclonus or worsening pain appears during morphine treatment in renal impairment, consider metabolite toxicity before increasing analgesia (<a href="?chapter=69#p1074">p1074</a>).
-- The comparison of nasal oxygen with nasal air in nonhypoxic patients cannot answer the survival question in hypoxemic COPD (<a href="?chapter=69#p1074">p1074</a>).
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071–1075</a>; <a href="?chapter=81#p1261">Hazzard p. 1261–1264</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 5x · 2024, 2022, 2021</a></p>
 
 ## Test yourself
 
@@ -174,35 +280,95 @@ Treatment decisions are preference sensitive: there is often more than one reaso
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e5cd34f012ab932c14a4736"><span>September 2024 Q100</span> CPAP in an obtunded patient with advanced COPD</a> <a class="study-source-link" href="?chapter=69#p1074" aria-label="8e teaching passage, p1074">p1074</a></p>
 
-<details class="study-self-check" data-check-key="69s:1"><summary>What is the difference between fatigue and fatigability?</summary>Fatigue is the patient's symptom. Fatigability relates that symptom to a defined activity, such as how fatigued a person feels after a <strong>5-minute treadmill test</strong>. (<a href="?chapter=69#p1072">p1072–1073</a>)</details>
+<details class="study-self-check" data-check-key="69s:1"><summary>What is the difference between fatigue and fatigability?</summary>
 
-<details class="study-self-check" data-check-key="69s:2"><summary>What should a fatigue history establish before testing?</summary>Onset, pattern, activities that worsen or relieve symptoms, effect on life and relationships, sleep, mood and medication exposure. (<a href="?chapter=69#p1073">p1073</a>)</details>
+<strong>Fatigue is the symptom; fatigability relates it to defined activity</strong>, such as a 5-minute treadmill test, quantifying exertional intolerance. (<a href="?chapter=69#p1072">p1072–1073</a>)
 
-<details class="study-self-check" data-check-key="69s:3"><summary>What important acute causes can present as new fatigue?</summary>Myocardial infarction or heart failure can present this way. The rest of the history and examination guide testing for anemia, infection and other systemic causes. (<a href="?chapter=69#p1073">p1073</a>)</details>
+</details>
 
-<details class="study-self-check" data-check-key="69s:4"><summary>What limits enthusiasm for psychostimulants in fatigue?</summary>Trial results are inconsistent, and some patients stop methylphenidate because of raised blood pressure and tachycardia; psychostimulants <strong>should not be used in older adults with known cardiovascular disease or arrhythmias</strong>. (Current practice: ASCO–SIO 2024 advises against routine psychostimulants for cancer-related fatigue.) (<a href="?chapter=69#p1073">p1073</a>)</details>
+<details class="study-self-check" data-check-key="69s:2"><summary>What should a fatigue history establish before testing?</summary>
 
-<details class="study-self-check" data-check-key="69s:5"><summary>Whose report best measures breathlessness when it is available?</summary>The patient's. Oxygen saturation, carbon dioxide and respiratory rate may not track how breathless the person feels. (<a href="?chapter=69#p1073">p1073</a>)</details>
+<strong>Onset, pattern, triggers, relievers, life impact, sleep, mood, and medications</strong>, because clinical context narrows reversible causes before testing. (<a href="?chapter=69#p1073">p1073</a>)
 
-<details class="study-self-check" data-check-key="69s:6"><summary>How can an activity-based breathlessness scale improve assessment?</summary>It connects the symptom to a concrete task, such as walking up a slight hill or undressing, and helps show the effect on function. (<a href="?chapter=69#p1074">p1074</a>)</details>
+</details>
 
-<details class="study-self-check" data-check-key="69s:7"><summary>What three broad mechanisms can cause breathlessness?</summary>Increased breathing effort from obstruction or restriction, weakness of respiratory muscles and impaired ventilation–perfusion matching. (<a href="?chapter=69#p1073">p1073</a>)</details>
+<details class="study-self-check" data-check-key="69s:3"><summary>What important acute causes can present as new fatigue?</summary>
 
-<details class="study-self-check" data-check-key="69s:8"><summary>What can relieve dyspnea without adding a medication?</summary>Directed airflow, breathing techniques such as pursed-lip breathing, posture changes, relaxation and energy conservation. (<a href="?chapter=69#p1074">p1074</a>)</details>
+<strong>Myocardial infarction or heart failure</strong> can present this way, so evaluate promptly before history guides anemia and infection testing. (<a href="?chapter=69#p1073">p1073</a>)
 
-<details class="study-self-check" data-check-key="69s:9"><summary>In which group did nasal oxygen give no more symptom relief than nasal air?</summary>In the comparison of patients without hypoxia. This differs from evidence for long-term oxygen in hypoxic COPD. (<a href="?chapter=69#p1074">p1074</a>)</details>
+</details>
 
-<details class="study-self-check" data-check-key="69s:10"><summary>What limits noninvasive ventilation as a comfort treatment?</summary>The mask can cause anxiety or intolerance. Reassess relief, burden, ability to cooperate and the patient's goals rather than selecting it solely for the diagnosis. (<a href="?chapter=69#p1074">p1074–1075</a>)</details>
+<details class="study-self-check" data-check-key="69s:4"><summary>What limits enthusiasm for psychostimulants in fatigue?</summary>
 
-<details class="study-self-check" data-check-key="69s:11"><summary>What does refractory dyspnea mean in this discussion?</summary>Breathlessness that persists <strong>at rest or on minimal exertion</strong> despite optimal treatment of the underlying chronic condition. (<a href="?chapter=69#p1074">p1074</a>)</details>
+<strong>Inconsistent trial results and methylphenidate side effects</strong> limit use, as raised blood pressure and tachycardia endanger older adults with cardiovascular disease or arrhythmias. (<a href="?chapter=69#p1073">p1073</a>)
 
-<details class="study-self-check" data-check-key="69s:12"><summary>How strong is the evidence for opioids in refractory dyspnea?</summary>Some studies show improvement, but results are inconsistent and many studies are underpowered. Assess individual benefit and adverse effects. (<a href="?chapter=69#p1074">p1074</a>)</details>
+</details>
 
-<details class="study-self-check" data-check-key="69s:13"><summary>Which findings suggest morphine metabolite accumulation in renal impairment?</summary>Myoclonus, hyperalgesia or allodynia may indicate neurotoxicity from <strong>morphine-3-glucuronide</strong>, which builds up in renal insufficiency. (<a href="?chapter=69#p1074">p1074</a>)</details>
+<details class="study-self-check" data-check-key="69s:5"><summary>Whose report best measures breathlessness when it is available?</summary>
 
-<details class="study-self-check" data-check-key="69s:14"><summary>Why revisit an opioid trial that has reduced breathlessness?</summary>Confusion or reduced alertness may outweigh relief for a patient who values conversation and interaction. Constipation also needs prevention. (<a href="?chapter=69#p1074">p1074–1075</a>)</details>
+<strong>The patient's self-report</strong> is best, because oxygen saturation, carbon dioxide, and respiratory rate often correlate poorly with perceived breathlessness. (<a href="?chapter=69#p1073">p1073</a>)
 
-<details class="study-self-check" data-check-key="69s:15"><summary>What can change an end-of-life decision after treatment begins?</summary>A patient may revise priorities once the benefits or burdens are experienced. Revisit the plan and ask which outcomes matter now. (<a href="?chapter=69#p1075">p1075</a>)</details>
+</details>
+
+<details class="study-self-check" data-check-key="69s:6"><summary>How can an activity-based breathlessness scale improve assessment?</summary>
+
+<strong>It ties breathlessness to concrete tasks</strong>, like walking up a slight hill or undressing, which shows its functional impact. (<a href="?chapter=69#p1074">p1074</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="69s:7"><summary>What three broad mechanisms can cause breathlessness?</summary>
+
+<strong>Increased effort from obstruction/restriction, respiratory muscle weakness, and V/Q mismatch</strong> cause dyspnea by overloading mechanics or impairing gas exchange. (<a href="?chapter=69#p1073">p1073</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="69s:8"><summary>What can relieve dyspnea without adding a medication?</summary>
+
+<strong>Directed airflow, pursed-lip breathing, positioning, relaxation, and energy conservation</strong> reduce breathlessness perception and ventilatory demand without drug side effects. (<a href="?chapter=69#p1074">p1074</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="69s:9"><summary>In which group did nasal oxygen give no more symptom relief than nasal air?</summary>
+
+<strong>Patients without hypoxia</strong> derived no greater dyspnea relief from nasal oxygen than air, contrasting with proven long-term oxygen benefit in hypoxic COPD. (<a href="?chapter=69#p1074">p1074</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="69s:10"><summary>What limits noninvasive ventilation as a comfort treatment?</summary>
+
+<strong>Mask-induced anxiety and intolerance</strong> often limit comfort use, so reassess symptom relief, burden, cooperation, and patient goals rather than diagnosis alone. (<a href="?chapter=69#p1074">p1074–1075</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="69s:11"><summary>What does refractory dyspnea mean in this discussion?</summary>
+
+<strong>Breathlessness persisting at rest or minimal exertion</strong> despite optimal treatment of the underlying chronic disease, requiring targeted symptom-directed therapy. (<a href="?chapter=69#p1074">p1074</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="69s:12"><summary>How strong is the evidence for opioids in refractory dyspnea?</summary>
+
+<strong>Evidence is inconsistent across underpowered studies</strong>, though some show benefit, making individual monitoring for relief and adverse effects essential. (<a href="?chapter=69#p1074">p1074</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="69s:13"><summary>Which findings suggest morphine metabolite accumulation in renal impairment?</summary>
+
+<strong>Myoclonus, hyperalgesia, or allodynia</strong> signal neurotoxicity because morphine-3-glucuronide accumulates when renal clearance is impaired. (<a href="?chapter=69#p1074">p1074</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="69s:14"><summary>Why revisit an opioid trial that has reduced breathlessness?</summary>
+
+<strong>Confusion or reduced alertness may outweigh relief</strong> for patients valuing conversation, and opioid use also requires constipation prophylaxis. (<a href="?chapter=69#p1074">p1074–1075</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="69s:15"><summary>What can change an end-of-life decision after treatment begins?</summary>
+
+<strong>Patients often revise priorities after experiencing benefits or burdens</strong>, requiring ongoing reassessment to align care with what matters most now. (<a href="?chapter=69#p1075">p1075</a>)
+
+</details>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -210,21 +376,19 @@ Treatment decisions are preference sensitive: there is often more than one reaso
 <h3 id="hams-ch14">Ham's chapter 14: Palliative Care</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>First- and second-line drugs by symptom</strong></p>
 <ul>
-<li>First-line → second-line agents in serious illness: <strong>Nausea/vomiting</strong>: promethazine, prochlorperazine, ondansetron → benzodiazepines, typical antipsychotics; <strong>Dyspnea</strong> and <strong>cough</strong>: moderate-potency opioids → high-potency opioids; <strong>Delirium</strong>: trazodone → typical and atypical antipsychotics; <strong>Fear/anxiety</strong>: lorazepam, SSRIs → atypical antipsychotics. <span class="hams-cite">(Ham's p. 129)</span></li>
-<li>Continued: <strong>Itching</strong>: antihistamines → steroids; <strong>Anorexia</strong>: mirtazapine → steroids; <strong>Fatigue</strong>: methylphenidate → steroids; <strong>Hiccups</strong>: chlorpromazine, metoclopramide → typical antipsychotics. Always add nonpharmacologic measures and treat the underlying cause. <span class="hams-cite">(Ham's p. 129)</span></li>
+<li>First- to second-line palliative drugs: <strong>nausea</strong>, promethazine, prochlorperazine, or ondansetron then benzodiazepines or typical antipsychotics; <strong>dyspnea/cough</strong>, moderate then high-potency opioids; <strong>delirium</strong>, trazodone then antipsychotics; <strong>anxiety</strong>, lorazepam or selective serotonin reuptake inhibitors then atypical antipsychotics. <span class="hams-cite">(Ham's p. 129)</span></li>
+<li>Also first- to second-line: <strong>itching</strong>, antihistamines then steroids; <strong>anorexia</strong>, mirtazapine then steroids; <strong>fatigue</strong>, methylphenidate then steroids; <strong>hiccups</strong>, chlorpromazine or metoclopramide then typical antipsychotics. Always treat the cause and add nonpharmacologic care. <span class="hams-cite">(Ham's p. 129)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Nausea</strong></p>
 <ul>
-<li>Target the mechanism: the three areas are the <strong>chemoreceptor trigger zone</strong>, the <strong>vomiting center</strong> and the <strong>GI tract</strong>. Anticholinergics such as <strong>scopolamine</strong> act on the vestibular system and vomiting center but need caution in older adults; serotonin antagonists (ondansetron, granisetron) suit chemotherapy-induced nausea and are <strong>not typically sedating</strong>. <span class="hams-cite">(Ham's p. 130)</span></li>
-<li>Other antiemetic mechanisms: <strong>steroids</strong> reduce edema in the bowel wall and brain; <strong>octreotide</strong> reduces GI secretions; benzodiazepines and antipsychotics reduce stimulation of the vomiting center. <span class="hams-cite">(Ham's p. 130)</span></li>
+<li>Target nausea by pathway: <strong>chemoreceptor trigger zone</strong>, <strong>vomiting center</strong>, and <strong>gastrointestinal tract</strong>. Use <strong>scopolamine</strong> cautiously in older adults; serotonin antagonists (ondansetron, granisetron) suit chemotherapy nausea and are <strong>not typically sedating</strong>. <span class="hams-cite">(Ham's p. 130)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Depression in serious illness</strong></p>
 <ul>
-<li>In serious illness, insomnia, weight loss, anorexia and fatigue do not reliably indicate depression; simply asking about the patient's mood or spirits is often the best screen. SSRIs need <strong>4 to 6 weeks</strong>; when life expectancy is short, <strong>methylphenidate</strong> can help <strong>within days</strong>, with more adverse effects. <span class="hams-cite">(Ham's p. 130)</span></li>
+<li>Somatic symptoms (insomnia, anorexia, fatigue, weight loss) poorly indicate depression in serious illness; ask directly about mood. Selective serotonin reuptake inhibitors need <strong>4 to 6 weeks</strong>, while <strong>methylphenidate</strong> can act <strong>within days</strong>. <span class="hams-cite">(Ham's p. 130)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Dyspnea</strong></p>
 <ul>
-<li>For dyspnea in an opioid-naive patient, low-dose oral <strong>morphine 2–4 mg</strong> often works well; benzodiazepines ease the anxiety that comes with breathlessness. Watch both for oversedation and apnea. Simple measures: cooler room, repositioning, humidified air, a bedside fan. <span class="hams-cite">(Ham's p. 131)</span></li>
-<li>Differs from Hazzard p. 1074: Ham's lists <strong>supplemental oxygen</strong> among low-risk, often helpful measures for dyspnea regardless of cause; Hazzard reports <strong>no difference</strong> in dyspnea relief between nasal oxygen and nasal air when patients were <strong>not hypoxic</strong>. <span class="hams-cite">(Ham's p. 131)</span></li>
+<li>In opioid-naive dyspnea, low-dose oral <strong>morphine 2–4 mg</strong> often helps; benzodiazepines ease anxiety, though both risk oversedation and apnea. Cooler rooms, repositioning, humidified air, and a bedside fan also help. <span class="hams-cite">(Ham's p. 131)</span></li>
 </ul>
 </div>

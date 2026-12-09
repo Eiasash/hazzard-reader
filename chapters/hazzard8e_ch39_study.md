@@ -6,149 +6,275 @@ Aging changes how far a body system can be pushed more than its resting values: 
 
 ## Reading physiological reserve as a response to a challenge
 
-The chapter names eight features of physiological aging shared across tissues: loss of complexity, increased heterogeneity, loss of resilience, homeostenosis, diminished physiological reserves, diminished end-organ responsiveness, loss of negative feedback, and allostatic load (p575). Homeostasis is the aggregate effect of the mechanisms that keep physiology constant in the face of outside challenges. Resilience is the ability to maintain normal function, or to regain it rapidly and completely, when exposed to a stressor; when stressors overcome it, the result may be delayed recovery, partial recovery with new disability, or death (Figure 39-1D). Physiological reserves decline with aging and may no longer be available once the first resilience mechanisms are overwhelmed; examples are declining dopamine release in motor and behavioral circuits and lower circulating testosterone in men and 17β-estradiol in women. End-organ responsiveness falls through fewer receptors (eg, postsynaptic β-adrenergic receptors) or weaker responses of individual receptors, so end-organ responses start later and are smaller (p576–577).
+Homeostasis keeps internal physiology constant despite external challenges. Resting laboratory values reflect only the final regulated output. They reveal little about physiological effort or remaining reserve. Hazzard identifies eight shared features of physiological aging across tissues:
 
-A stable laboratory value is the end result of regulation. It tells little about how much effort was required to maintain it, how quickly a deviation would be detected or how much capacity remains to respond to a second disturbance. For June 2026 Q57, homeostenosis means a narrowing in the range of challenges a person can tolerate while maintaining or recovering internal balance. Resting values can look ordinary. A fever, cold room, interruption to water access or new medication can unmask the reduced reserve. The exam distinction is between the level observed before the disturbance and the ability of the system to adjust afterward (p575–576, p580).
+- Loss of complexity
+- Increased heterogeneity
+- Loss of resilience
+- **Homeostenosis**
+- Diminished physiological reserves
+- Diminished end-organ responsiveness
+- Loss of negative feedback
+- Allostatic load
 
-Figure 39-1 emphasizes several different trajectories. The average of a measurement may shift with age while the spread among individuals also increases. An individual patient's response cannot be inferred from that average. A physiological signal can retain an apparently normal mean yet show increased intraindividual variability while losing physiological complexity (recognizable patterns over time, with increased randomness in signals such as cardiac intervals). A change in the number and coordination of regulatory elements can reduce flexibility before a conventional resting test becomes abnormal. Physiological complexity refers to coordinated variation across multiple time scales; more erratic behavior is not automatically a sign of a healthier, more complex system (p576–578, p580).
+| Concept | Definition and aging pattern |
+|---|---|
+| Homeostenosis | Narrowing of the tolerance range for challenges while maintaining or restoring internal balance. |
+| Resilience | Ability to preserve or rapidly regain normal function after a stressor; failure brings delayed recovery, disability, or death. |
+| Physiological reserve | Backup capacity engaged once initial defenses fail, such as declining motor dopamine, male testosterone, and female 17β-estradiol. |
+| End-organ responsiveness | Fewer receptors (such as postsynaptic β-adrenergic receptors) or weaker signaling cause smaller, delayed target-tissue responses. |
+| Allostatic load | Cumulative physiological wear from repeated stressors, which can reset set points and worsen decompensation later. |
 
-Consider three components of a feedback loop separately. A sensor may detect less of a change, the regulatory center may generate a weaker or more prolonged signal, and the target tissue may respond less to the same circulating mediator. The measured concentration of a hormone or neurotransmitter therefore need not mirror the capacity of the end organ. Weaker negative feedback in the sympathetic nervous system (SNS), the hypothalamic-pituitary-adrenal (HPA) axis and inflammatory loops means that the rise in norepinephrine, cortisol and interleukin-6 (IL-6) after a stimulus is higher and lasts longer in older adults (p576–578). Increased sympathetic activity and norepinephrine may coexist with inadequate reserve in response to standing or heat. The shape of the recovery curve also matters. A response that takes longer to subside may add to the effect of a later stressor even if the peak appears appropriate (p576–578, p581).
+### Complexity and heterogeneity
 
-Allostasis describes adjustment to changing demands, whereas allostatic load describes the accumulated cost of repeated or persistent challenges ("the wear and tear on the body"). A person who encounters another disturbance before recovering may respond from a new starting point: repeated chronic stressors can reset the homeostatic set point, so a later stressor produces higher stress mediators and more decompensation (Figure 39-1I). The chapter uses changes in stress mediators to illustrate how repeated exposures may leave the person more vulnerable to decompensation. Resilience concerns recovery after a disturbance; frailty reflects increased susceptibility to adverse outcomes. These concepts overlap, but an abnormal measurement in one system does not establish global frailty or predict which function will fail first (p575–580).
+Resting measurements often look ordinary until a stressor exposes reduced reserve. Common triggers include fever, a cold room, missed fluids, or a new drug. Aging shifts population averages while widening the spread between individuals. A single patient's response therefore cannot be predicted from group means.
+
+Within an individual, signals can show greater variability yet lose **physiological complexity**. Coordinated multi-scale regulation gives way to erratic patterns such as random cardiac intervals.
+
+### Feedback failure and frailty
+
+Feedback loops maintain stability across three sequential steps. Aging can disrupt regulation at any of these points:
+
+- Sensing a deviation
+- Generating a central signal
+- Mounting a target-organ response
+
+Weakened negative feedback affects the sympathetic nervous system (SNS), hypothalamic-pituitary-adrenal (HPA) axis, and inflammatory pathways. Post-stress rises in **norepinephrine**, cortisol, and interleukin-6 (IL-6) become larger and more prolonged. High circulating mediators can coexist with inadequate reserve during standing or cold exposure. Slow recovery lets consecutive stressors compound one another.
+
+Repeated chronic challenges can shift the homeostatic baseline. A later disturbance then triggers higher stress mediators and greater decompensation. While resilience tracks recovery after stress, **frailty** reflects heightened vulnerability to adverse outcomes. An abnormal result in one organ neither proves global frailty nor predicts which system fails first.
+
+<p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard p. 575–581</a> (Figure 39-1).</p>
 
 ## Which comparison is appropriate for an older patient?
 
-Two principles organize the chapter. First, the changes in an organ that are attributable to aging usually do not differ in kind from those of chronic diseases and geriatric syndromes; the diseases generally reflect a quantitative amplification of aging changes. Second, very different chronic diseases and geriatric syndromes share biological aging as a common risk factor, which gives an opening for geroscience-guided interventions (p578).
+Two organizing principles guide the study of aging physiology. First, age-related organ changes resemble chronic diseases qualitatively, while disease amplifies them quantitatively. Second, diverse chronic conditions and **geriatric syndromes** share biological aging as a common driver. This shared biology creates targets for geroscience-guided care.
 
-Studies that recruit only older people without detectable chronic disease may describe exceptional aging. Studies that group all older people together may instead attribute the effects of illness, medication or inactivity to chronology. The appropriate comparison depends on the question. To understand how aging affects a healthy feedback loop, select subjects with attention to the diseases that alter that loop. To plan care for a patient with several chronic illnesses, seek evidence that includes people with comparable burden and functional status. The chapter cautions against treating findings in unusually healthy volunteers as the expected response of every patient of the same age (p578–579).
+Selecting the right reference group depends on the clinical question. Studies of disease-free volunteers describe exceptional aging rather than typical patients. Pooling all older adults risks attributing illness, inactivity, or drug effects to age alone. Planning care for multimorbidity requires evidence from peers with comparable disease burden and function.
 
-Geriatric syndromes are multifactorial and cross organ boundaries, so the chief complaint may point away from the underlying condition: a urinary tract infection can precipitate delirium, and the infection may be missed unless it is searched for. A frail older adult may keep usual function under basal conditions yet decompensate with common, even minor, everyday challenges (p578–579).
+Geriatric syndromes are multifactorial and cross organ boundaries. The site of insult often differs from the presenting complaint. For example, a **urinary tract infection** can precipitate delirium and go unrecognized unless sought. A frail older adult may function normally at rest yet decompensate during minor stressors.
 
-An organ-specific recommendation may oppose what another system needs. For example, in a patient with both congestive heart failure (CHF) and chronic kidney disease (CKD), diuresis to relieve congestive symptoms can jeopardize renal perfusion in a person with limited volume reserve. Liberal fluid intake to improve renal perfusion can worsen congestion. Neither plan is adequate without identifying the clinical objective, the competing vulnerability and the response to the intervention. A fall in blood pressure, deterioration in renal measures or worsening breathlessness can be reason to reassess the balance. Integrated assessment asks what each system can still compensate for and which observed change is likely to alter the patient's function (p579).
+Organ-focused treatments frequently conflict when multiple systems lack reserve. In congestive heart failure (CHF) with chronic kidney disease (CKD), diuresis can impair renal perfusion. Conversely, liberal fluids can worsen pulmonary edema. Define the immediate priority, check which system can compensate, and track blood pressure, renal function, and dyspnea.
+
+<p class="section-sources">Sources: <a href="?chapter=39#p578">Hazzard p. 578–579</a>.</p>
 
 ## Homeostasis: history and systemic patterns of change
 
-The chapter credits Claude Bernard with coining "homeostasis" in the mid-nineteenth century; Bernard described the constancy of the internal environment (milieu intérieur), and Walter Cannon, whose 1932 quote opens the chapter, coined the word homeostasis. Yates introduced "homeodynamics" to stress that resiliency needs a dynamic interplay of regulatory mechanisms rather than a static constancy (p575, p579). [Billman, Front Physiol, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7076167/).
+Claude Bernard described a constant internal environment (*milieu intérieur*) in the mid-nineteenth century. Walter Cannon later coined the term homeostasis. Yates subsequently proposed **homeodynamics** to describe dynamic interplay among regulators rather than static constancy.
 
-Even healthy older adults may show homeostenosis in a cold or hot environment, on rapidly assuming upright posture, and with an acute fluid challenge or hypovolemia. Complexity and variability are different concepts that aging often moves in opposite directions: variability of blood pressure readings between and within people increases, while complexity declines (trabecular and neuronal architecture, auditory frequency range, recognizable blood pressure patterns, more random cardiac intervals). Population markers of allostatic load include blood pressure, waist-hip ratio, cholesterol, glycosylated hemoglobin, cortisol, catecholamines and dehydroepiandrosterone sulfate (DHEA-S). Peripheral cortisol, one such marker, predicts future cognitive and functional impairment and may contribute to death of hippocampal neurons (p580).
+Even healthy older adults show homeostenosis during cold or heat, standing, fluid loads, or hypovolemia. Aging moves variability and complexity in opposite directions. Blood pressure variability rises, whereas structural and cardiac-interval complexity declines. Higher peripheral cortisol predicts cognitive and functional decline and may promote hippocampal neuron death.
+
+Repeated stress increases **allostatic load** across metabolic, cardiovascular, and endocrine systems. Population studies track seven cumulative physiological markers:
+
+- Blood pressure
+- Waist-hip ratio
+- Cholesterol
+- Glycosylated hemoglobin
+- Cortisol
+- Catecholamines
+- Dehydroepiandrosterone sulfate (DHEA-S)
+
+<p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard p. 575, 579–580</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7076167/">Billman, Front Physiol, 2020</a>.</p>
 
 ## Reading age-related physiological changes by stimulus, baseline and response
 
-June 2025 Q19 asks about the direction of selected physiological changes. First identify the stimulus. A hyperosmotic signal may evoke more arginine vasopressin, whereas hypovolemia may evoke less. A fall in effective circulating volume and a rise in serum osmolality are not interchangeable stimuli even when they occur together. Thirst perception declines, as do renal concentrating capacity, free-water excretion and the ability to retain sodium promptly during depletion. Plasma volume is smaller, so a given external fluid loss can create a greater osmotic disturbance. Serum sodium measured in an unstressed person may remain within its usual range (p581, p586).
+Interpreting age-related changes requires separating the specific **stimulus**, resting baseline, and dynamic response. A hyperosmotic stimulus can trigger greater arginine vasopressin (AVP) release, whereas hypovolemia triggers less. Baseline serum sodium often remains normal despite smaller plasma volume and blunted thirst. Slower renal concentration and sodium retention still cause larger osmotic swings after fluid loss.
 
-Table 39-1 (p581) summarizes these challenges; the text on p580 calls it "Figure 39-1" by mistake. All of its findings come from human research, and most reflect usual aging, with common illnesses often amplifying the vulnerability (p580–581).
+Table 39-1 summarizes human findings from usual aging, where disease amplifies vulnerability. Basal sympathetic nervous system (SNS) activity and plasma norepinephrine are elevated at rest. Standing, glucose loads, exercise, or mental stress provoke larger, prolonged norepinephrine and surgical cortisol surges.
 
-Next distinguish production of a mediator from the compensatory action. With mental stress the rise or persistence of sympathetic neural activity, norepinephrine and cortisol can be greater. Under basal conditions SNS activity appears increased (more nerve activity on microneural recordings, higher plasma norepinephrine, epinephrine less consistently); after upright posture, an oral glucose load, insulin infusion, isometric exercise or mental stress the norepinephrine rise is enhanced and prolonged, and cortisol responses to surgical stress are increased. Negative feedback is weaker: clonidine (through central α2-receptors) and raised blood pressure (through baroreceptors) damp SNS activity less, circulating corticosteroids damp the HPA axis less, and catecholamines raise heart rate (β-receptors) and constrict arteries (α-receptors) less (p582). During cold exposure, however, the integrated response includes less cold sensation, shivering, thermogenesis and peripheral vasoconstriction. During heat exposure, sweating, vasodilatation and the ability to raise cardiac output can be impaired. For orthostasis, the basal blood pressure may be similar while frailty, medications, cardiovascular disease and autonomic failure make a challenge less tolerable. The table does not claim that every older adult is hypotensive, unable to sweat, or hypothermic at rest (p581–582).
+Negative feedback and target sensitivity also weaken across systems. Baroreceptors and clonidine damp SNS tone less effectively with age. Corticosteroids suppress the hypothalamic-pituitary-adrenal (HPA) axis less, and adrenergic receptor responses decline.
 
-With glucose challenge, the table reports higher fasting glucose and reduced glucose–insulin dynamics. The counter-response to hypoglycemia may be little changed or modestly decreased; glucose responses do not all shift in one direction. Diabetes, malnutrition, medications and comorbidity may markedly slow recovery from a hypoglycemic episode (p586). With bladder outlet obstruction, resting detrusor contractility can be only mildly reduced yet the bladder is less able to increase pressure against resistance. With inactivity, older muscle deconditions more rapidly. The common feature is loss of reserve under stress. A normal starting value, a smaller response and a more prolonged recovery are separable observations, and different organs in the same person can show different patterns (p581, p586, p589–590).
+| System or challenge | Resting state | Response to stress |
+|---|---|---|
+| Cold exposure | Normal basal temperature | Reduced cold perception, shivering intensity, thermogenesis, and peripheral vasoconstriction |
+| Heat exposure | Normal resting status | Delayed sweating, blunted cutaneous vasodilation, and limited cardiac output rise |
+| Upright posture | Similar basal blood pressure | Less tolerable when combined with frailty, drugs, cardiovascular disease, or autonomic failure |
+| Glucose load | Higher fasting glucose | Reduced glucose–insulin dynamics and slower return to baseline even without diabetes |
+| Hypoglycemia | Normal baseline glucose | Counter-regulation is preserved or slightly reduced, but illness, drugs, or malnutrition delay recovery |
+| Bladder and muscle | Mildly reduced resting detrusor tone | Reduced response to bladder fullness and weaker detrusor contraction; rapid muscle deconditioning with inactivity |
+
+The shared pattern across organs is loss of reserve under demand rather than resting failure. Normal baselines, smaller peak responses, and prolonged recovery act as independent features. These features vary from organ to organ within the same individual.
 
 <a id="p581"></a>
 
 ![Table 39-1, p581](hazzard8e_ch39_table39-1_p581.webp)
 
-[June 2025 Q19](?chapter=bank&q=mcq-e3d703443b76b9de6cb9b9b3)
+<p class="section-sources">Sources: <a href="?chapter=39#p580">Hazzard p. 580–582, 586, 589–590</a> (Table 39-1).</p>
 
 ## Cold exposure after a fall
 
-For clinical purposes hypothermia is a core temperature **below 35°C**, measured with a low-reading tympanic, rectal or esophageal probe; significant consequences may occur at slightly higher temperatures (p582). One report from the United Kingdom found hypothermia in **3.6%** of people aged 65 and older admitted to hospital, and nearly **10%** of community-dwelling older adults had borderline hypothermia. Hypothermia also occurs in North American sunbelt states and in frail, immobile residents of air-conditioned long-term care facilities, and medications may add risk (p582).
+Hypothermia is a core temperature **below 35°C** on a low-reading tympanic, rectal, or esophageal thermometer. A United Kingdom report found hypothermia in 3.6% of hospitalized adults aged 65 and older. Borderline hypothermia appeared in nearly 10% of community-dwelling older adults. It also occurs in warm climates and air-conditioned care facilities when sedation and immobility coexist.
 
-The older person who has lain immobile on the floor may not complain about the temperature. Impaired perception delays behavioral responses such as seeking shelter or adding clothing. Reduced shivering intensity limits muscle heat generation; a diminished vasoconstrictor response permits greater heat loss from the periphery. Reduced metabolic heat production and limited muscle reserves can add to the exposure. For June 2025 Q46, loss of shivering intensity is the relevant distinction from resting temperature. The vignette does not require an arctic environment or an illness that has permanently reset basal temperature (p581–583).
+An older person lying immobile after a fall may not complain of feeling cold. Diminished cold perception delays seeking warmth. **Impaired shivering intensity** and blunted peripheral vasoconstriction limit heat generation and conservation. Basal temperature stays unchanged with aging, so lost shivering thermogenesis drives post-fall hypothermia even indoors.
 
-Table 39-2 on p583 groups potentially reversible contributors, including sedating drugs, impaired judgment, restricted resources for heating, neurologic injury and systemic illness. A person can cool because illness has impaired activity and intake, or because exposure occurred after a fall that itself had a medical cause. Ask about access to heat, ability to summon help, time on the floor, and medication or alcohol exposure. Investigate infection, hypoglycemia, and hypothyroidism—thyroid-stimulating hormone (TSH) measurement is mandatory to exclude myxedema coma, and severe hypothermia carries mortality exceeding **50%** (avoid chest compressions or pacemaker placement while a heartbeat and spontaneous breathing are present, and avoid central lines because of cardiac irritability). Use a thermometer capable of detecting a low core value. A routine device that stops at a convenient reporting limit can miss the severity of the problem (p582–584).
+Always assess access to heat, time on the floor, alcohol or drug exposure, infection, and hypoglycemia. Key reversible contributors include:
 
-Table 39-3 describes early hypothermia at **32–35°C** with fatigue, slowed gait, slurred speech, confusion and cool skin. At **28 to below 32°C** (the table prints 28°C–32°C), mental status and reflexes deteriorate, breathing slows, and atrial or ventricular arrhythmias can develop. Cold diuresis can leave the patient intravascularly depleted. Below **28°C**, absent reflexes, fixed pupils or apnea can resemble death. Table 39-4 calls attention to a J (Osborn) wave following the QRS complex (the book spells it "Osborne"); bradycardia, prolongation of conduction intervals and atrial or ventricular arrhythmias can also occur. These changes can resemble myocardial ischemia, so interpret the electrocardiogram (ECG) in the context of the measured core temperature (p583).
+- Sedating medications
+- Impaired judgment
+- Inadequate home heating
+- Neurologic injury
+- Systemic illness
 
-Rewarming changes both vascular tone and drug handling. A cold, vasoconstricted patient may be volume depleted even when this is not obvious initially. The circulation can deteriorate as the periphery warms, and a drug given repeatedly during impaired clearance can have a delayed effect as temperature rises. The book emphasizes support of oxygenation and volume, rhythm surveillance and correction of underlying disease. In severe hypothermia (below **32°C**), the chapter describes intensive care support—empiric broad-spectrum antibiotics, hydrocortisone plus thyroxine if hypothyroidism is possible, and active core rewarming via **warm (40°C) potassium-free peritoneal dialysis** (6 to 8 exchanges), while noting caveats for mediastinal, extracorporeal, and gastric-balloon rewarming—which should be read beside the current-practice notes below (<a href="?chapter=39#p584">p584</a>). A temperature category alone does not describe whether the patient has a stable circulation, which is crucial to the choice of modern rewarming support (p583–584).
+Mandatory **thyroid-stimulating hormone (TSH)** testing excludes myxedema coma. A history of thyroid disease or a thyroid surgical scar may be the only clue.
 
-> Current practice (not the book): older age is itself an indication for active rewarming; active external rewarming uses forced-air blankets on the trunk, not heat to the limbs (afterdrop). [Harrison 22e, p. 3770, 2025].
+| Core temperature | Key clinical and ECG findings | Management notes |
+|---|---|---|
+| 32–35°C (early) | Fatigue, slowed gait, slurred speech, confusion, cool skin | Insulation and warm environment; active external heat risks vasodilation and shock |
+| 28 to <32°C (advanced) | Falling mental status and reflexes, bradypnea, cold diuresis, J (Osborn) waves, prolonged intervals, atrial or ventricular arrhythmias | Intensive support and active core rewarming; interpret electrocardiogram (ECG) with core temperature in mind |
+| <28°C (severe) | Absent reflexes, fixed pupils, apnea mimicking death; mortality exceeds 50% | Avoid chest compressions or pacing if pulse and breathing persist; avoid central lines due to cardiac irritability |
 
-> Current practice (not the book): For moderate or severe hypothermia with vital signs, use active external and minimally invasive rewarming as appropriate. Hemodynamic instability or risk of arrest warrants transport to a center capable of extracorporeal life support. [European Resuscitation Council, 2025, Figure 5](https://www.erc.edu/media/wwufbysp/gl2025-06-spec-circ-e.pdf).
+### Rewarming and post-rewarming complications
+
+Cold vasoconstriction masks volume depletion, and slow clearance lets drugs accumulate until rewarming. Support oxygenation, intravascular volume, and cardiac rhythm throughout stabilization. Monitor survivors closely for major post-rewarming complications:
+
+- Pneumonia
+- Aspiration
+- Pulmonary edema
+- Pancreatitis
+- Gastrointestinal bleeding
+- Renal failure
+- Thrombosis
+
+Below **32°C**, Hazzard describes empiric antibiotics and hydrocortisone plus thyroxine for possible hypothyroidism. Active core rewarming uses 40°C potassium-free peritoneal dialysis for 6 to 8 exchanges. Mediastinal, extracorporeal, and gastric-balloon routes carry surgical, bleeding, or arrhythmia risks.
+
+> Current practice (not the book): Use active rewarming below 32°C and for older age or instability. Apply trunk forced-air blankets, avoid limb heat, and transfer unstable patients for extracorporeal life support.
+
+<p class="section-sources">Sources: <a href="?chapter=39#p581">Hazzard p. 581–584</a> (Tables 39-2, 39-3, 39-4); Harrison 22e, p. 3770, 2025; <a href="https://www.erc.edu/media/wwufbysp/gl2025-06-spec-circ-e.pdf">European Resuscitation Council, 2025, Figure 5</a>.</p>
 
 ## Heat stress and a drop in pressure after standing or eating
 
-Heat dissipation requires sweat production, flow to skin and enough cardiac output to support that redistribution. Aging can delay sweating until core temperature is higher and limit the magnitude of the response. Cardiac disease, low fitness, limited mobility, impaired judgment and inadequate access to a cooler environment can compound the problem. Physiological conditioning influences responses: the chapter describes better exercise-related sweating and skin flow in fitter individuals. A cool indoor environment matters most if the person can get there or someone can assist. During a heat wave, ask who actually checks on a person living alone (p581, p584–585). Older adults account for a disproportionate share of deaths during extreme heat waves (p584). Anticholinergic drugs inhibit sweating, diuretics cause hypovolemia, and neuroleptics are associated with the rare but highly dangerous neuroleptic malignant syndrome; congestive heart failure, diabetes mellitus, chronic obstructive pulmonary disease (COPD) and alcoholism add risk (p585).
+Heat dissipation requires sweating, skin blood flow, and higher cardiac output, which decline with age. During heat waves, mortality rises when poor fitness, immobility, or absent cooling compounds cardiac disease. Anticholinergics block sweating, diuretics deplete volume, and neuroleptics risk **neuroleptic malignant syndrome**. Heart failure, diabetes, chronic obstructive pulmonary disease (COPD), and alcoholism add further risk.
 
-Heat exhaustion presents first with subtle, nonspecific warnings—fatigue, weakness, nausea, headache, dizziness, or mild confusion without severe CNS collapse (Table 39-5, <a href="?chapter=39#p585">p585</a>). In Table 39-5, the book's classic heatstroke presentation includes a core temperature **above 40°C** with central nervous system (CNS) dysfunction and hot, dry skin (the book prints 40°C as 105°F; 40°C is 104°F). Harrison 22e uses a core temperature above 40.5°C with CNS dysfunction and notes that dry skin is common in classic heatstroke but not required (Harrison 22e, pp. 3774–3775). Delirium, convulsions, or coma distinguish a dangerous systemic illness from a complaint of feeling warm. Heart failure, arrhythmias, shock, hepatic injury and metabolic disturbance can accompany central dysfunction. Cooling is urgent because heat production or retention exceeds heat loss. Remove excess clothing, move the patient to a cooler setting, cool the skin and support circulation. Monitor core temperature to avoid overshoot and consider aspiration risk when selecting a hydration route in someone whose alertness is impaired (p585).
+Heat exhaustion causes fatigue, weakness, nausea, headache, dizziness, or mild confusion without severe CNS collapse. Classic **heatstroke** combines core temperature above 40°C (40.5°C in Harrison 22e) with central nervous system (CNS) dysfunction. Patients show delirium, seizures, or coma alongside typically hot, dry skin.
 
-Standing reduces venous return. A compensatory increase in heart rate, vascular tone and effective cardiac performance ordinarily protects pressure and cerebral perfusion. An older patient with impaired baroreceptor sensitivity or reduced ventricular compliance has less room for a further challenge such as a meal, volume loss or a vasodilating drug. Frailty, aortic stenosis, diabetes, Parkinson disease and autonomic neuropathy appear in Table 39-6. Significant symptomatic orthostatic hypotension is uncommon in healthy older adults under ordinary conditions. A postural drop should therefore prompt a search for volume depletion, drug effects or disease rather than an attribution to age alone (p581, p585). Meals cause only negligible blood pressure changes in most healthy older adults, but frail older people may develop symptomatic postprandial hypotension, with altered mental status or syncope (p585). The chapter gives no numeric definition; classical orthostatic hypotension is a sustained fall in systolic blood pressure of **20 mm Hg or more** or diastolic of **10 mm Hg or more** within **3 minutes** of standing or head-up tilt (Harrison 22e, p. 3546).
+Immediate care removes excess clothing, cools the skin, and supports circulation. Monitor core temperature closely to prevent cooling overshoot. Assess aspiration risk before offering oral hydration to confused patients.
 
-> Current practice (not the book): for classic heatstroke, spray cool water on the skin with fans and add ice packs; ice-water immersion is best established for young exertional heatstroke; stop active cooling at about 38–39°C. [Harrison 22e, p. 3775, 2025].
+### Orthostatic and postprandial hypotension
+
+Standing reduces venous return, normally offset by higher heart rate and vascular tone. Stiff ventricles or blunted baroreceptors reduce tolerance for meals, fluid loss, or vasodilators. Postprandial hypotension is also negligible in healthy aging yet can trigger syncope in frail patients.
+
+Significant **orthostatic hypotension** is uncommon in healthy aging and warrants searching for drugs, depletion, or disease. Define it as a sustained ≥20 mm Hg systolic or ≥10 mm Hg diastolic drop within 3 minutes. In patients with supine hypertension, the diagnostic threshold is ≥30/15 mm Hg.
+
+> Current practice (not the book): Cool classic heatstroke with water spray, fans, and ice packs to neck, axillae, and groin. Stop at 38–39°C; ice-water immersion suits young exertional heatstroke.
+
+<p class="section-sources">Sources: <a href="?chapter=39#p581">Hazzard p. 581, 584–585</a> (Tables 39-5, 39-6); Harrison 22e, pp. 3546, 3774–3775, 2025.</p>
 
 ## Low sodium: measure tonicity, then assess the kidney's response
 
-Aging impairs nearly every part of water and salt regulation. Body fat rises while total body water, blood volume and plasma volume fall, so the same gain or loss of water swings osmolality more. Glomerular filtration rate (GFR) declines in most but not all older adults, the kidney excretes free water, concentrates urine and retains sodium less well, and thirst is blunted even with significant dehydration. arginine vasopressin (AVP) secretion increases under basal conditions and in response to hyperosmolality, but the AVP response to hypovolemia is impaired in many older adults (p586).
+Aging impairs nearly every step of water balance. Body fat rises while total body water and plasma volume fall, magnifying osmolality swings. Glomerular filtration rate (GFR), free-water excretion, urine concentration, sodium retention, and thirst all decline. Baseline and hyperosmotic arginine vasopressin (AVP) secretion rise, whereas hypovolemic release and renal responsiveness weaken.
 
-Hyponatremia is a serum sodium **below 135 mmol/L** (mEq/L, the same number); the European guideline bands are mild **130–135**, moderate **125–129** and profound **below 125 mmol/L**, and most cases in older adults are mild and asymptomatic (p587; Harrison 22e, p. 347; European hyponatraemia guideline, 2014). It is the most common electrolyte abnormality: about **10%** of ambulatory older people, with estimates of **25% to 50%** in hospitalized or institutionalized patients. syndrome of inappropriate ADH secretion (SIADH) is the most common cause in older individuals, and hyponatremia independently predicts mortality, falls, osteoporosis, fractures, readmission and long-term placement (p586). Chronic, gradual hyponatremia may cause few symptoms even at 120 to 125 mmol/L, but a sodium below **115 mmol/L** is virtually always symptomatic, even if chronic (p586).
+Hyponatremia is a serum sodium **below 135 mmol/L** (mild 130–135, moderate 125–129, profound <125 mmol/L). It affects 10% of ambulatory older adults and 25% to 50% of inpatients or residents. Syndrome of inappropriate antidiuretic hormone secretion (SIADH) is the leading cause, predicting mortality, falls, fractures, and readmission. Chronic hyponatremia (≥48 hours) may look quiet at 120–125 mmol/L, whereas <115 mmol/L is virtually always symptomatic.
 
-Start by establishing whether the serum is hypotonic. Hyperglycemia shifts water into extracellular fluid, lowering measured sodium while increasing measured osmolality. The chapter estimates corrected sodium by adding **1.5 mEq/L for every 100 mg/dL (5.6 mmol/L) of glucose above 100 mg/dL** to the measured sodium (Harrison 22e gives a fall of about 1.6–2.4 mmol/L per 100 mg/dL). The chapter files this under pseudohyponatremia; it is a true, translocational hyponatremia that resolves when the glucose is corrected. It also describes apparent hyponatremia with marked hyperlipidemia or a high protein concentration; measured osmolality can be normal in that setting. These mechanisms are different. The immediate treatment should address the actual disturbance rather than reflexively raising a laboratory sodium value (p586).
+### Tonicity and urine osmolality
 
-With hypotonic hyponatremia, ask whether the kidneys have appropriately produced dilute urine. Concentrated urine signals continuing antidiuretic activity, which can be appropriate during effective volume depletion or inappropriate in SIADH. Review intake, recent fluid administration, thiazides, symptoms of systemic illness and medications associated with SIADH. Look for orthostatic hypotension or weight loss as evidence of depletion; edema and pulmonary congestion point toward total-body volume excess. A low urine sodium can reflect renal conservation in volume depletion, while recent diuretic exposure or renal salt losses complicate interpretation. A normal creatinine alone cannot establish euvolemia (p586–587). The essential criteria for SIADH are an effective serum osmolality below 275 mOsm/kg, a urine osmolality above 100 mOsm/kg, clinical euvolemia, a urine sodium above 30 mmol/L on a normal salt and water intake, no adrenal, thyroid, pituitary or renal insufficiency, and no recent diuretic use; after a thiazide, SIADH is diagnosed only 1–2 weeks after stopping it (European hyponatraemia guideline, 2014; Harrison 22e, p. 350).
+First verify true hypotonicity, since hyperglycemia pulls water outward and lowers measured sodium despite high osmolality. Hazzard adds **1.5 mmol/L** sodium per 100 mg/dL (5.6 mmol/L) glucose above 100 mg/dL. Harrison 22e uses a correction factor of 1.6 to 2.4 mmol/L. Hyperlipidemia or hyperproteinemia causes apparent hyponatremia with normal osmolality, so treat the underlying cause directly.
 
-Table 39-7 sorts gastrointestinal losses, sweating, thiazides and salt-losing renal disorders under hypovolemia. The euvolemic differential includes inappropriate antidiuresis with lung disease, central nervous system (CNS) disorders, malignancy, drugs or postoperative hypotonic fluids, as well as endocrine causes. (Table 39-7 prints primary adrenal insufficiency in the euvolemic column; it causes hypovolemic hyponatremia — Harrison 22e, pp. 348, 350.) Heart failure, cirrhosis and nephrotic syndrome belong to the hypervolemic column. For the earlier exam vignette with a very dilute urine, consider excess water intake or **low solute intake** (insufficient daily solute excretion—roughly **50 to 100 mmol** of solute is needed per liter of maximally dilute urine) before labeling the presentation as selective serotonin reuptake inhibitor (SSRI)-induced SIADH on the strength of the drug list (<a href="?chapter=39#p586">p586</a>). The urine's response is part of the causal argument. Diuretic exposure, dietary intake and the clinical volume examination refine that interpretation (p586–587).
+Next assess renal diluting capacity using urine osmolality or specific gravity plus volume status. Most patients show inappropriately high urine osmolality (>100 mOsm/kg, or >400 mOsm/kg with ADH excess). By contrast, **urine osmolality ≤100 mOsm/kg** indicates suppressed antidiuretic hormone (ADH).
 
-Neurologic symptoms depend on how fast sodium changed as well as the absolute value. Chronic mild hyponatremia may initially look clinically quiet; severe symptomatic hyponatremia requires urgent treatment. The text's daily correction limit is a ceiling rather than a requirement to reach that increase in someone who has already improved. Hypovolemic patients may start to excrete dilute urine once circulation improves, so the measured sodium can rise faster than the administered saline alone would predict. Frequent measurement matters during treatment and while the underlying cause is resolving. Differentiate urgent relief of dangerous symptoms from the slower management of chronic SIADH or edematous states (p586–587).
+Suppressed ADH reflects water excess or low solute intake (<50–100 mmol/L), as in tea-and-toast diets or beer potomania. A patient on a selective serotonin reuptake inhibitor (SSRI) with very dilute urine has water excess, not SIADH.
 
-> Current practice (not the book): Seizures, coma or other severe neurologic symptoms from hyponatremia require urgent hypertonic saline regardless of volume status. The European emergency regimen starts with 150 mL of 3% saline over 20 minutes, with immediate reassessment and sodium measurement. Aim initially for a rise of about 5 mmol/L. Monitor closely and limit subsequent correction, particularly in patients at risk for osmotic demyelination. Chronic SIADH without severe symptoms is treated first with fluid restriction (European hyponatraemia guideline, 2014). [Society for Endocrinology, emergency guidance, 2022](https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf).
+| Volume status | Causes and diagnostic clues | Book management |
+|---|---|---|
+| Hypovolemic | Gastrointestinal losses, sweating, thiazides, salt-losing nephropathy; orthostasis, weight loss, urine sodium **<20–40 mmol/L** | **0.9% saline** (avoid over-rapid rise once dilute urine resumes) |
+| Euvolemic | SIADH (lung, CNS, malignancy, drugs, postoperative hypotonic fluids), endocrine deficits; serum osmolality <275 mOsm/kg, urine osmolality >100 mOsm/kg, urine sodium >30 mmol/L (off diuretics 1–2 weeks) | Hypertonic saline with or without a loop diuretic for concentrated urine; self-correction if already excreting dilute urine |
+| Hypervolemic | Heart failure, cirrhosis, nephrotic syndrome; hypertension, peripheral or pulmonary edema | High-dose loop diuretic plus water restriction |
+
+### Emergency correction limits
+
+Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause. Raise sodium until dangerous symptoms resolve, keeping the rise **≤8 mmol/L in the first 24 hours**. Treat this limit as a strict ceiling rather than a target. Check sodium frequently, especially once hypovolemic patients begin excreting dilute urine.
+
+> Current practice (not the book): Treat severe symptoms with a 3% saline bolus (100–150 mL) for a 4–6 mmol/L rise. Manage non-severe chronic SIADH with fluid restriction, then urea or loop diuretic plus salt.
+
+<p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard p. 586–587, 589</a> (Table 39-7); Harrison 22e, pp. 347–351, 2025; European hyponatraemia guideline, 2014; <a href="https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf">Society for Endocrinology, emergency guidance, 2022</a>.</p>
 
 ## Hypernatremia: separate restoration of circulation from replacement of water
 
-Identify how water was lost or why the person could not replace it. Reduced thirst, poor access to drinks, cognitive impairment and dependency may all impair intake. Fever, gastrointestinal losses or renal loss can increase requirements. Measure intake and urine output, assess blood pressure and perfusion, and examine the urine concentration in relation to the hyperosmolar serum. Urine concentrating capacity separates renal from extrarenal causes: an intact renal response produces low-volume, highly concentrated urine (generally urine output **below 20 mL/hour** and urine osmolality **above 600 mOsm/kg**), pointing to extrarenal water loss or inability to obtain water. By contrast, polyuria (**above 50 to 100 mL/hour**) or urine osmolality of **300 mOsm/kg or less** points to likely renal water loss from osmotic diuresis or diabetes insipidus (now called arginine vasopressin deficiency or resistance). Acute hypernatremia can cause marked neurologic symptoms; a slower rise may present more subtly (p587–588).
+Hypernatremia affects 0.3% to 8.9% of nursing home residents and up to 30% of hospitalized older adults. It is less common than hyponatremia but carries higher morbidity and mortality. Reduced thirst, cognitive impairment, dependency, fever, and gastrointestinal or renal losses drive water deficits. Acute rises cause lethargy, weakness, irritability, seizures, or coma, whereas chronic hypernatremia brings milder signs.
 
-The book estimates water deficit in liters as **0.45 × weight in kilograms × (measured sodium / 140 − 1)**. The estimate assumes a body-water fraction and does not include continued losses; Harrison 22e takes total body water as 50% of body weight in women and 60% in men (Harrison 22e, p. 351). The chapter allows oral replacement when the person can swallow safely and the estimated deficit is **under 3 L**. Otherwise intravenous (IV) water can be provided as dextrose in water. In circulatory compromise, however, restore intravascular volume with isotonic saline first. Reassess perfusion, then change to a more hypotonic solution according to the remaining deficit. Determine subsequent replacement from serial measurements, ongoing output and changes in clinical status (p588).
+Urine concentration separates extrarenal from renal water loss. Intact kidneys produce low-volume, concentrated urine (<20 mL/hour and >600 mOsm/kg), indicating extrarenal loss or poor access. Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg points to osmotic diuresis or diabetes insipidus. Diabetes insipidus is now termed arginine vasopressin deficiency or resistance.
 
-June 2025 basic-track Q143 combines pneumonia and reduced intake with hypotension, tachycardia, renal dysfunction and marked hypernatremia. The high sodium identifies a water deficit; the blood pressure identifies which deficit must be addressed first. Isotonic saline expands the extracellular compartment during shock. Giving only free water initially would not sustain the same intravascular expansion, while giving isotonic fluid indefinitely would fail to address the remaining water deficit. The exam asks for the initial intervention; the full plan changes after stabilization. Antimicrobial treatment of pneumonia also addresses the illness that impaired intake and increased losses (p588).
+Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**. Harrison 22e uses total body water fractions of 50% in women and 60% in men. Limit the sodium fall to 8 to 10 mmol/L per 24 hours over 48–72 hours. Adjust fluid rates using serial sodium checks and ongoing losses.
+
+| Clinical presentation | Initial fluid choice | Rationale |
+|---|---|---|
+| Hypotension or shock | **0.9% sodium chloride** | Restores intravascular volume first; switch to hypotonic fluid once perfused |
+| Moderate volume depletion | 5% dextrose in 0.45% saline | Delivers half the free water per liter compared with 5% dextrose in water (D5W) |
+| Stable circulation, deficit <3 L, safe swallow | Oral water | Safe, physiological replacement when airway protection is intact |
+| Stable circulation, deficit ≥3 L or unsafe swallow | Intravenous (IV) D5W | Replaces pure water deficit directly without sodium load |
+
+In pneumonia with poor oral intake, shock, and marked hypernatremia, treat the **circulatory threat first**. Give isotonic saline initially to restore blood pressure and tissue perfusion alongside infection antibiotics. Once hemodynamics stabilize, transition to hypotonic water replacement to correct hypernatremia safely.
+
+<p class="section-sources">Sources: <a href="?chapter=39#p587">Hazzard p. 587–588</a>; Harrison 22e, pp. 351, 3016, 2025.</p>
 
 ## Volume, mobility and medication stress outside the sodium number
 
-Serum sodium describes water balance relative to solute. Total-body sodium more closely reflects extracellular volume, so edema or depletion can occur at different serum sodium concentrations. Older adults excrete a sodium load less well and adapt poorly to abrupt sodium restriction or loss—sluggish renal sodium conservation and blunted salt-sensing predispose to extracellular-fluid volume depletion—while sodium-retaining drugs (nonsteroidal anti-inflammatory drugs [NSAIDs], thiazolidinediones, direct vasodilators, calcineurin inhibitors, and mineralocorticoid steroids) predispose to fluid overload; atrial natriuretic peptide (ANP) is higher, yet salt-sensitive hypertension is more common, and the explanation is not established (<a href="?chapter=39#p588">pp588–589</a>). In a patient losing volume repeatedly, review intake, gastrointestinal losses, bleeding and diuretics. Consider adrenal or mineralocorticoid deficiency if salt wasting and hypotension persist. The book describes **fludrocortisone 0.1 mg daily** for established isolated mineralocorticoid deficiency; primary adrenal insufficiency requires both glucocorticoid and mineralocorticoid replacement. For leg edema, distinguish venous insufficiency from systemic cardiac, renal or hepatic disease. Local compression and treatment of systemic fluid overload address different mechanisms (p588–589).
+Serum sodium reflects water balance relative to solute, whereas total-body sodium governs extracellular volume. Older adults excrete sodium loads slowly and conserve sodium poorly during restriction, predisposing to **volume depletion**. Paradoxically, atrial natriuretic peptide (ANP) levels are higher and salt-sensitive hypertension is more common. Conversely, several sodium-retaining drug classes promote fluid overload:
 
-Bladder outlet obstruction illustrates compensation that may later fail. Initially hypertrophy permits greater pressure to overcome resistance. With decompensation, muscle loss, fibrosis and axonal degeneration reduce the ability to empty the bladder. Similarly, when muscle is unloaded during bed rest, a seemingly small loss of reserve can have large functional effects. The chapter reports loss of muscle mass of **up to 5% per week** with immobilization (with apoptosis of unloaded aged muscle fibers) and loss of strength that may approach **40% by 6 weeks**, and notes higher mortality after severe burns and trauma as reserve declines (<a href="?chapter=39#p581">p581</a>, <a href="?chapter=39#p589">pp589–590</a>). Mobilization, nutrition, treatment of illness and attention to medications can limit the consequences. Severe burns and trauma likewise challenge several systems at once; the same injury burden can have different outcomes as reserve and comorbidity vary (p589–590).
+- Nonsteroidal anti-inflammatory drugs (NSAIDs)
+- Thiazolidinediones
+- Direct vasodilators
+- Calcineurin inhibitors
+- Mineralocorticoids
 
-An anticholinergic challenge can cause dry mouth, constipation, impaired cognition and retention in a person with limited cognitive or bladder reserve. In experimental observations, healthy older adults also showed a more sustained reduction in stimulated salivary flow after glycopyrrolate. Antidopaminergic drugs more often produce rigidity, reduced movement and tardive dyskinesia in older patients; acute dystonia is relatively uncommon. New motor slowing may reflect medication effects superimposed on reduced dopaminergic reserve or early Parkinson disease. Review exposure and its timing before concluding that new cognitive, urinary or motor symptoms represent an irreversible change (p590).
+A blood urea nitrogen (BUN)-to-creatinine ratio above 20:1 misleads in older adults. Low muscle mass raises it falsely, while poor protein intake masks depletion. A **urine sodium ≤20 mmol/L** or fractional excretion of sodium (FENa) below 1% supports volume depletion. Impaired renal sodium conservation can still mask low values, and natriuretic peptides, cortisol, and aldosterone add little.
+
+Persistent salt wasting with hypotension warrants adrenal evaluation. Isolated mineralocorticoid deficiency responds to fludrocortisone 0.1 mg daily. Primary adrenal insufficiency requires both glucocorticoid and mineralocorticoid replacement.
+
+### Edema, bladder, muscle, and medications
+
+For edema, distinguish local venous insufficiency (treated with compression stockings) from cardiac, renal, or hepatic disease. In bladder outlet obstruction, early detrusor hypertrophy progresses to muscle loss, fibrosis, and axonal degeneration. Diminished multi-organ reserve also raises mortality after severe burns or major trauma.
+
+During bed rest, muscle mass declines up to **5% per week** with fiber apoptosis. Muscle strength can fall nearly 40% by 6 weeks of immobility. Early mobilization and adequate nutrition help limit these rapid functional losses.
+
+Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anticholinergics trigger dry mouth, constipation, delirium, and urinary retention, with prolonged salivary suppression after glycopyrrolate. Antidopaminergic drugs cause **parkinsonian rigidity**, bradykinesia, and tardive dyskinesia more often than acute dystonia. Always review medication timing before diagnosing irreversible neurologic decline.
+
+<p class="section-sources">Sources: <a href="?chapter=39#p581">Hazzard p. 581, 588–590</a>.</p>
+
+## Book quirks
+
+- On page 580, Hazzard mistakenly refers to Table 39-1 as "Figure 39-1".
+- Table 39-3 (p. 583) prints 32°C in both the early (32–35°C) and advanced (28–32°C) hypothermia bands; interpret advanced hypothermia as 28 to below 32°C.
+- Table 39-4 (p. 583) misspells the J (Osborn) wave as "Osborne".
+- Table 39-5 (p. 585) converts >40°C heatstroke temperature as >105°F, whereas 40°C equals 104°F.
+- On page 586, Hazzard groups hyperglycemic hyponatremia under pseudohyponatremia, whereas it is true translocational hyponatremia with elevated effective osmolality.
+- Table 39-7 (p. 587) lists primary adrenal insufficiency under euvolemic hyponatremia, although it causes hypovolemic hyponatremia.
+- On page 587, Hazzard misprints "coma" as "comma" when describing acute hypernatremia symptoms.
 
 ## Key numbers
 
-**Core concepts**
-- Homeostenosis means diminished ability to maintain homeostasis under challenge; normal function at rest may conceal low physiological reserve (p575–576, p580). *Asked June 2026.*
-- Aging changes vary across people and organs: reduced complexity, resilience, end-organ responsiveness and negative feedback interact with accumulated allostatic load (p575–576, p578).
-- Whether basal cortisol changes with aging is uncertain: the book says basal cortisol does not appear to be altered (p582; Table 39-1 prints "± Cortisol levels", p581) but also that it is elevated with healthy aging (p578), and a 2019 review reports that mean cortisol concentrations rise with age, with a flattened daily profile. The firm fact is the **enhanced and prolonged** norepinephrine and cortisol response to a challenge (p578, p581–582). [Yiallouris et al., Front Endocrinol, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6374303/).
+### What the exam asked
 
-**Temperature disorders**
-- Hypothermia may occur without extreme cold, shivering or a complaint of feeling cold (p583). With aging, basal temperature is unchanged but shivering intensity declines (p582). Use a low-reading thermometer; investigate infection, hypoglycemia and hypothyroidism (p583–584).
-- Declines in shivering thermogenesis may be particularly catastrophic in older adults, given the importance of shivering in the normal response to cold. Decreased lean body mass with a lower metabolic rate also adds vulnerability, and relatively low fat mass may give frail older adults less insulation against heat loss (p582). *Asked June 2025.*
-- An older adult can maintain a normal resting measurement but tolerate a smaller disturbance. With cold exposure, perception of cold, shivering intensity, heat production and vasoconstriction can all diminish. After a fall with prolonged immobility, impaired shivering explains failure to generate heat even in the absence of extreme outdoor temperatures (p581–583).
-- Mild hypothermia at **32–35°C** generally responds to insulation and a warm environment; active external heating may cause vasodilation and hypovolemic shock (p584).
+- **2026:** Homeostenosis narrows physiological reserve with aging, increasing vulnerability to minor stressors.
+- **2025:** Hypovolemic hypernatremia with impaired thirst requires isotonic saline resuscitation before free water.
+- **2025:** Aging hypothermia stems mainly from impaired shivering thermogenesis, blunted cold sensing, and vasoconstriction.
+- **2025:** Aging blunts bladder fullness responses and detrusor contractility while prolonging stress hormone surges.
+- **2021:** Hyponatremia with suppressed urine osmolality signals excess water intake, not SIADH, even on SSRIs.
 
-- Below **32°C**, the book calls for **active core rewarming**. It describes rapid instillation and removal of **40°C potassium-free peritoneal dialysate** as a core rewarming method (p584).
+| Number | What it means | Asked? |
+|---|---|---|
+| 1 L 0.9% NaCl | Initial fluid for hypovolemic hypernatremia before water | 2025 |
+| 0.45 × kg × (Na/140 − 1) | Hypernatremia free water deficit in liters | 2025 |
+| <3 L | Max deficit for oral water (else IV 5% dextrose) | 2025 |
+| <35°C | Hypothermia core temperature diagnostic cutoff | 2025 |
+| ≤100 mOsm/kg | Suppressed ADH in hyponatremia (polydipsia or low solute) | 2021 |
+| <32°C | Advanced hypothermia; start active core rewarming | — |
+| <30°C | Insulin becomes ineffective below this temperature | — |
+| <28°C | Severe hypothermia; mortality exceeds 50% | — |
+| >40°C | Heatstroke core temperature with CNS dysfunction | — |
+| ≥20 / ≥10 mm Hg | Orthostatic systolic/diastolic drop within 3 min | — |
+| <135 mmol/L | Hyponatremia (<115 mmol/L usually symptomatic) | — |
+| +1.5 mmol/L | Add to sodium per 100 mg/dL glucose >100 mg/dL | — |
+| ≤8 mmol/L per 24 h | Maximum hyponatremia sodium correction rate | — |
+| <20–40 mmol/L | Hyponatremia urine sodium suggesting hypovolemia | — |
+| 8–10 mmol/L per 24 h | Maximum hypernatremia sodium fall rate | — |
+| <20 mL/h; >600 mOsm/kg | Hypernatremia urine profile in extrarenal water loss | — |
+| >50–100 mL/h; ≤300 mOsm/kg | Hypernatremia urine profile in renal water loss | — |
+| ≤20 mmol/L; FENa <1% | Volume depletion clues (blunted by aging kidneys) | — |
+| >20:1 | BUN:creatinine ratio in dehydration (misleads in sarcopenia) | — |
+| 0.1 mg daily | Fludrocortisone dose for isolated mineralocorticoid deficiency | — |
+| 5%/week; 40% at 6 weeks | Bed-rest muscle mass loss and strength decline | — |
 
-- Insulin is ineffective below **30°C**; drug metabolism and responsiveness change during hypothermia and rewarming, allowing accumulation and subsequent toxicity (p584).
-- Heatstroke needs rapid cooling and supportive care. Remove clothing, cool skin and monitor temperature, fluid balance and cardiovascular status to avoid hypothermic overshoot (p585).
-
-**Sodium & volume assessment**
-- The direction of the hormonal response depends on the stimulus. Hyperosmolality can evoke a greater vasopressin response, whereas the response to volume depletion can be impaired. A smaller plasma volume, reduced thirst and limited renal concentration make a given water loss more consequential. Reduced free-water excretion can also predispose to hyponatremia when intake is excessive (p581, p586).
-- Renal responsiveness to arginine vasopressin (AVP, the antidiuretic hormone) may be impaired with aging (p586).
-- Hyponatremia symptoms depend on severity and speed of onset; chronic cases can appear less symptomatic. Evaluate osmolality, baseline cognition and volume status (p586–587).
-- Renal diluting capacity is best assessed by urine osmolality or specific gravity; the vast majority of hyponatremia cases have an inappropriately high urine osmolality, that is, an inability to excrete a free water load (p587).
-- Hypovolemia is suggested by low blood pressure, orthostatic hypotension, weight loss, and a low urine sodium (**below 20 to 40 mmol/L**, same number in mEq/L). Hypervolemic hyponatremia is suggested by hypertension and/or peripheral or pulmonary edema (p587). *Asked June 2026 Basic.*
-- Individuals who are already excreting a dilute urine may be able to correct themselves without specific intervention (p587).
-- Severe symptomatic hyponatremia is an emergency: generally aim for no more than **8 mmol/L** (mEq/L) increase in the first **24 hours**, with frequent sodium checks (p587).
-- Treatment depends on the underlying physiology. Give hypertonic saline with or without a loop diuretic for syndrome of inappropriate antidiuretic hormone secretion (SIADH) with concentrated urine, **0.9% saline** for hypovolemic hyponatremia, and water restriction plus a high-dose loop diuretic for hypervolemic hyponatremia (p587).
-
-- Hypernatremia requires treating ongoing water loss or water deprivation while replacing the water deficit. In hypotension with compromised circulation, start **0.9% saline** first to restore intravascular volume, then switch to a more hypotonic fluid. The chapter advises **limiting** the serum sodium decrease to approximately **8 to 10 mmol/L per 24 hours** (though some suggest **50%** of the water deficit can be safely corrected in the first 24 hours) (p588). *Asked June 2025 Basic.*
-- In a hypotensive patient with infection, poor intake and marked hypernatremia, compromised circulation is the immediate threat. Restore perfusion with isotonic saline before replacing the residual free-water deficit with more hypotonic fluid. Reassess sodium during correction because the appropriate fluid changes as intravascular volume recovers (p588).
-- In hypernatremia an intact kidney makes a **low volume of highly concentrated urine** (output **below 20 mL/hour**, osmolality **above 600 mOsm/kg**), pointing to **extrarenal water loss or inability to obtain water**; polyuria above 50 to 100 mL/hour or osmolality of **300 mOsm/kg or less** points to renal water loss (<a href="?chapter=39#p588">p588</a>). *Asked June 2023 Basic.*
-
-**Drugs & exam traps**
-- With aging, the renin response to the upright position is dampened and aldosterone levels tend to be lower (p588).
-- Recurrent volume depletion can reflect mineralocorticoid deficiency even without frank hyperkalemia (p589).
-- A blood urea nitrogen (BUN)-to-creatinine ratio above **20:1** may reflect low muscle mass rather than volume depletion, whereas low protein intake can mask the expected rise (p589).
-- Bladder filling may produce less warning and the detrusor may generate lower pressure. Outlet obstruction increases the chance of decompensation. In this setting an anticholinergic may precipitate retention even when its intended effect was relief of urgency (p581, p589–590). *Asked June 2025.*
-- Older adults may have reduced sensation of bladder filling (p589). Anticholinergic drugs may provoke cognitive change, constipation, dry mouth and urinary retention; disease and aging-related susceptibility both contribute (p590).
-
-**Exam traps**
-
-- Hyperosmolality and volume depletion are different stimuli for vasopressin. The response may be increased to the former and impaired to the latter (p581, p586).
-- When severe hypernatremia is accompanied by hypotension and compromised circulation, restore perfusion before concentrating on the free-water deficit (p588).
+<p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard p. 575–590</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c7f1796411e5742b15b4aea,mcq-8d25a66a3df7ec66e248a685,mcq-28f16301f638acf0121222dd,mcq-e3d703443b76b9de6cb9b9b3,mcq-a607490c61c3576b8a25b473">Asked 5x · 2026, 2025, 2021</a></p>
 
 ## Test yourself
 
@@ -162,32 +288,92 @@ An anticholinergic challenge can cause dry mouth, constipation, impaired cogniti
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8d25a66a3df7ec66e248a685"><span>June 2025 Basic Q143</span> First fluid in hypernatremia with shock</a> <a class="study-source-link" href="?chapter=39#p588" aria-label="8e teaching passage, p588">p588</a></p>
 
-<details class="study-self-check" data-check-key="39s:1"><summary>How can an older patient appear normal at rest despite poor physiological reserve?</summary>Homeostenosis narrows the range within which a physiological system can compensate for stress. A disturbance may reveal a deficit hidden at baseline. (p575–576, p580)</details>
+<details class="study-self-check" data-check-key="39s:1"><summary>How can an older patient appear normal at rest despite poor physiological reserve?</summary>
 
-<details class="study-self-check" data-check-key="39s:2"><summary>Which responses to cold decline with aging?</summary>Cold perception, shivering intensity, thermogenesis and peripheral vasoconstriction can all decline with aging. (p581–582)</details>
+<strong>Homeostenosis</strong> preserves baseline function while narrowing reserve; acute stress then unmasks deficits hidden at rest. (p575–576, p580)
 
-<details class="study-self-check" data-check-key="39s:3"><summary>How does the book define hypothermia for clinical purposes?</summary>Core temperature below 35°C, measured with a suitable tympanic, rectal or esophageal probe. (p582)</details>
+</details>
 
-<details class="study-self-check" data-check-key="39s:4"><summary>Why can indoor settings still pose a hypothermia risk?</summary>An immobile or frail patient may not notice cold or generate enough heat, even in an air-conditioned facility. (p582–583)</details>
+<details class="study-self-check" data-check-key="39s:2"><summary>Which responses to cold decline with aging?</summary>
 
-<details class="study-self-check" data-check-key="39s:5"><summary>Which reversible causes should be considered in unexplained hypothermia?</summary>Assess for infection, hypoglycemia, hypothyroidism, malnutrition, sedating drugs and prolonged immobility. (p583)</details>
+<strong>Cold perception, shivering intensity, thermogenesis, and peripheral vasoconstriction</strong> can all decline, impairing cold detection and heat conservation. (p581–582)
 
-<details class="study-self-check" data-check-key="39s:6"><summary>Which electrocardiogram (ECG) feature can support hypothermia?</summary>J or Osborn waves after the QRS are relatively specific and can disappear as temperature returns toward normal. (p583)</details>
+</details>
 
-<details class="study-self-check" data-check-key="39s:7"><summary>What makes severe hypothermia a cardiac emergency?</summary>Bradycardia and ventricular dysrhythmias can occur, and even minor stimulation may precipitate arrhythmia. Cardiac monitoring is important. (p583)</details>
+<details class="study-self-check" data-check-key="39s:3"><summary>How does the book define hypothermia for clinical purposes?</summary>
 
-<details class="study-self-check" data-check-key="39s:8"><summary>Which responses to heat may be impaired?</summary>Sweating, cutaneous vasodilatation and the ability to raise cardiac output can diminish, limiting heat loss. (p581, p584–585)</details>
+<strong>Core temperature below 35°C</strong>, measured with a suitable tympanic, rectal, or esophageal probe for accurate low-range detection. (p582)
 
-<details class="study-self-check" data-check-key="39s:9"><summary>Why does an absence of thirst fail to exclude significant dehydration?</summary>Thirst perception diminishes with age, and the kidney may be less able to conserve water and sodium during depletion. (p581, p586)</details>
+</details>
 
-<details class="study-self-check" data-check-key="39s:10"><summary>How does vasopressin respond to osmotic versus volume stress?</summary>The response to hyperosmotic stimuli can increase, while the response to hypovolemia may be impaired. (p581, p586)</details>
+<details class="study-self-check" data-check-key="39s:4"><summary>Why can indoor settings still pose a hypothermia risk?</summary>
 
-<details class="study-self-check" data-check-key="39s:11"><summary>What determines how symptomatic hyponatremia appears?</summary>Both the magnitude and speed of the sodium fall matter. Interpret mental-status change against the patient's usual cognition. (p586)</details>
+<strong>Immobile or frail patients</strong> may fail to notice cold or generate enough heat, even inside air-conditioned facilities. (p582–583)
 
-<details class="study-self-check" data-check-key="39s:12"><summary>Which fluid does the book use first for hypernatremia with shock?</summary>Start 0.9% saline to restore effective circulation, then address the water deficit with more hypotonic fluid. (p588)</details>
+</details>
 
-<details class="study-self-check" data-check-key="39s:13"><summary>Why can a high BUN-to-creatinine ratio mislead?</summary>Low muscle mass can lower creatinine and raise the ratio. Low protein intake can also obscure the expected BUN rise. (p589)</details>
+<details class="study-self-check" data-check-key="39s:5"><summary>Which reversible causes should be considered in unexplained hypothermia?</summary>
 
-<details class="study-self-check" data-check-key="39s:14"><summary>What endocrine disorder can present as repeated saline-responsive hypotension?</summary>Consider adrenal or isolated mineralocorticoid deficiency. The absence of frank hyperkalemia does not exclude it. (p589)</details>
+<strong>Infection, hypoglycemia, hypothyroidism, malnutrition, sedating drugs, and prolonged immobility</strong>; each impairs heat generation or thermoregulation and needs prompt treatment. (p583)
 
-<details class="study-self-check" data-check-key="39s:15"><summary>Why can medication for urgency precipitate urinary retention?</summary>Aging or obstruction may reduce detrusor contractile reserve. An anticholinergic can push an underactive bladder into retention. (p589–590)</details>
+</details>
+
+<details class="study-self-check" data-check-key="39s:6"><summary>Which electrocardiogram (ECG) feature can support hypothermia?</summary>
+
+<strong>J or Osborn waves</strong> after the QRS are relatively specific and can resolve as core temperature normalizes. (p583)
+
+</details>
+
+<details class="study-self-check" data-check-key="39s:7"><summary>What makes severe hypothermia a cardiac emergency?</summary>
+
+<strong>Bradycardia and ventricular dysrhythmias</strong> can occur, and even minor stimulation may precipitate arrhythmia, making cardiac monitoring essential. (p583)
+
+</details>
+
+<details class="study-self-check" data-check-key="39s:8"><summary>Which responses to heat may be impaired?</summary>
+
+<strong>Sweating, cutaneous vasodilatation, and raising cardiac output</strong> can diminish, limiting the body's ability to dissipate heat. (p581, p584–585)
+
+</details>
+
+<details class="study-self-check" data-check-key="39s:9"><summary>Why does an absence of thirst fail to exclude significant dehydration?</summary>
+
+<strong>Thirst perception diminishes with age</strong>, and the kidney may conserve water and sodium less effectively during depletion. (p581, p586)
+
+</details>
+
+<details class="study-self-check" data-check-key="39s:10"><summary>How does vasopressin respond to osmotic versus volume stress?</summary>
+
+<strong>Hyperosmotic response can increase, whereas hypovolemic response may be impaired</strong>, weakening volume-loss compensation. (p581, p586)
+
+</details>
+
+<details class="study-self-check" data-check-key="39s:11"><summary>What determines how symptomatic hyponatremia appears?</summary>
+
+<strong>Both the magnitude and speed of sodium fall</strong> determine symptoms; always interpret mental-status changes against usual cognition. (p586)
+
+</details>
+
+<details class="study-self-check" data-check-key="39s:12"><summary>Which fluid does the book use first for hypernatremia with shock?</summary>
+
+<strong>Start 0.9% saline</strong> to restore effective circulation first, then address the water deficit with more hypotonic fluid. (p588)
+
+</details>
+
+<details class="study-self-check" data-check-key="39s:13"><summary>Why can a high BUN-to-creatinine ratio mislead?</summary>
+
+<strong>Low muscle mass can lower creatinine</strong>, raising the ratio; conversely, low protein intake can obscure the expected BUN rise. (p589)
+
+</details>
+
+<details class="study-self-check" data-check-key="39s:14"><summary>What endocrine disorder can present as repeated saline-responsive hypotension?</summary>
+
+<strong>Adrenal or isolated mineralocorticoid deficiency</strong> impairs volume conservation, and absence of frank hyperkalemia does not exclude it. (p589)
+
+</details>
+
+<details class="study-self-check" data-check-key="39s:15"><summary>Why can medication for urgency precipitate urinary retention?</summary>
+
+<strong>Aging or obstruction may reduce detrusor contractile reserve</strong>, allowing an anticholinergic to push an underactive bladder into retention. (p589–590)
+
+</details>

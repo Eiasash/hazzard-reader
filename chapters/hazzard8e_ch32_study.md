@@ -6,134 +6,323 @@ The oral cavity coordinates eating, speech, sensation, host defense, and social 
 
 ## Essential functions of the oral cavity and local infections
 
-**What the oral apparatus does.** Six specialized tissue groups act together to process food, support speech and social interaction, and defend against pathogens and trauma: the teeth (mastication, bone regeneration), periodontium (mastication, bone regeneration, host defense), salivary glands (lubrication, acid buffering, antimicrobial activity, mechanical cleansing, taste mediation, tooth remineralization, oral mucosal repair), taste buds (taste, host defense), oral mucosa (host defense, mastication, swallowing, speech), and muscles of mastication and facial expression (mastication, swallowing, speech, posture). Beyond mechanical lubrication, saliva contains antiviral, antibacterial, and antifungal proteins, systemic and oral inflammatory biomarkers such as C-reactive protein (CRP) and interleukin (IL)-6, and proteins that keep saliva supersaturated with calcium and phosphate salts to repair early dental caries via remineralization.
+**Six specialized tissue groups** coordinate eating, speech, social interaction, and host defense. Teeth and the periodontium handle chewing and bone regeneration. Taste buds mediate taste and defense, while oral mucosa supports swallowing and speech. Facial and masticatory muscles control jaw posture and chewing.
 
-**Healthy aging versus medical complexity.** Healthy older adults retain intact salivary output and food enjoyment, show only slight declines in chewing efficiency and swallowing, and experience diminished smell; while the overview table lists taste as unaffected in healthy older adults, objective testing clarifies that taste changes in healthy community-dwelling elders are modest and quality-specific. By contrast, medically complex older adults show declines across all six oral-pharyngeal processes. When an older adult reports eating problems, connect the symptom to the failed task—holding food in the mouth, pain on biting, dry mucosa, slipping dentures, or pharyngeal transfer—by asking which foods are avoided, how long meals take, whether liquid sips are needed, and whether dentures stay comfortable.
+Salivary glands support six vital oral functions. They protect teeth and soft tissues through continuous secretion:
+- Lubricating and cleansing tissues
+- Buffering acid and remineralizing early caries
+- Mediating taste and repairing mucosa
+
+Saliva supplies antiviral, antibacterial, and antifungal proteins alongside **C-reactive protein** and interleukin-6. Supersaturated calcium and phosphate salts in saliva remineralize early dental caries. Healthy older adults retain intact salivary output and food enjoyment. They experience only slight chewing and swallowing slowing, reduced smell, and modest, quality-specific taste changes.
+
+By contrast, medically complex older adults decline across all six oral-pharyngeal processes. When an older adult reports eating problems, link the symptom to the specific failed task. Ask about these specific issues:
+- Holding food in the mouth or pain on biting
+- Dry mucosa, slipping dentures, or pharyngeal transfer
+- Avoided foods, prolonged meals, frequent liquid sips, or denture discomfort
 
 ### Local oral infections
 
-**How local infections present and how oral candidiasis is treated.** Morphologic pattern, plaque removability, and anatomic distribution separate the major local oral infections:
-- **Dental and periodontal infections:** Dental caries appear as soft-to-hard discolored defects on tooth surfaces; gingivitis and periodontitis cause erythematous, edematous, hemorrhagic gingiva, which may be accompanied by gingival recession and tooth mobility.
-- **Viral infections:** Primary herpes simplex virus (HSV) produces clear-to-yellow vesicles rupturing into shallow painful ulcers on all mucosal surfaces with inflamed, edematous, painful gingiva. Recurrent HSV begins with a burning or tingling prodrome on the lip, hard palate, or attached gingiva, followed by whitish-gray vesicles that ulcerate and crust. Herpes zoster causes unilateral vesicular eruptions along the ophthalmic (V1), maxillary (V2), or mandibular (V3) trigeminal sensory divisions. Cytomegalovirus (CMV) presents with mononucleosis-like symptoms, petechial hemorrhages, enlarged salivary glands, and pharyngotonsillitis.
-- **Fungal infections (*Candida*):** **Pseudomembranous candidiasis** (thrush) forms soft white or yellow plaques that wipe off to expose underlying erythematous mucosa; **hyperplastic candidiasis** produces leukoplakic or keratotic plaques that cannot be scraped off; **erythemic (atrophic) candidiasis** causes painful red mucosal lesions, a smooth "bald" tongue, and diffuse inflammation beneath denture-bearing areas; and **angular cheilitis** causes erythematous cracked or fissured lip commissures. For **mild** oropharyngeal candidiasis *(current practice, Infectious Diseases Society of America [IDSA] 2016)*, treat for **7 to 14 days** with clotrimazole troches **10 mg** five times daily or miconazole mucoadhesive buccal **50-mg** tablet once daily (alternatives: nystatin suspension 100,000 units/mL, **4 to 6 mL** four times daily, or 1 to 2 pastilles of 200,000 units four times daily); for **moderate-to-severe** disease, prescribe oral fluconazole **100 to 200 mg** daily for **7 to 14 days**; and for **denture-related candidiasis**, always disinfect the denture alongside antifungal therapy.
-- **Salivary gland infections:** Acute sialoadenitis presents with tender gland swelling and purulent discharge on duct palpation; chronic sialoadenitis causes recurrent tender swellings progressing to a firm, atrophic gland.
+| Infection type | Classic presentation | Management notes |
+| :--- | :--- | :--- |
+| Dental caries | Soft-to-hard discolored tooth surface defects | Preventive fluoride and dental restoration |
+| Gingivitis and periodontitis | Red, swollen, bleeding gums; recession or loose teeth | Mechanical plaque control and scaling |
+| Primary herpes simplex virus | Clear-to-yellow vesicles forming shallow painful ulcers; swollen gums | Supportive care and antiviral therapy if severe |
+| Recurrent herpes simplex virus | Lip, hard palate, or attached gingiva burning prodrome, then crusting ulcers | Topical or systemic antiviral therapy |
+| Herpes zoster | Unilateral vesicles along ophthalmic, maxillary, or mandibular trigeminal branches | Early systemic antiviral therapy |
+| Cytomegalovirus | Mononucleosis-like illness, petechial hemorrhages, enlarged salivary glands, pharyngotonsillitis | Evaluate immune status |
+| Pseudomembranous candidiasis | Soft white or yellow plaques that wipe off, leaving red mucosa | Topical or systemic antifungals |
+| Hyperplastic candidiasis | Firm white keratotic plaques that cannot be scraped off | Antifungal therapy and biopsy if persistent |
+| Erythematous candidiasis | Painful red mucosa, smooth bald tongue, inflammation under dentures | Antifungals plus mandatory denture disinfection |
+| Angular cheilitis | Red, cracked, or fissured lip corners | Topical antifungal therapy |
+| Acute sialoadenitis | Tender gland swelling with pus expressed from duct | Hydration, warm compresses, antibiotics |
+| Chronic sialoadenitis | Recurrent tender swellings progressing to a firm, atrophic gland | Evaluate for obstruction or autoimmune disease |
 
-Source: Hazzard 8e, <a href="?chapter=32#p453">pp453–454</a>, <a href="?chapter=32#p458">p458</a>; Harrison 22e, pp. 260, 262–267; [IDSA Candidiasis Guideline, 2016](https://www.idsociety.org/practice-guideline/candidiasis/).
+Treat **mild oropharyngeal candidiasis** for 7 to 14 days with topical agents. Use clotrimazole troches 10 mg five times daily or a miconazole 50-mg mucoadhesive buccal tablet once daily. Alternatives include nystatin suspension (100,000 units/mL, 4 to 6 mL four times daily). You may also use 1 to 2 nystatin pastilles (200,000 units) four times daily.
+
+Moderate-to-severe disease requires oral fluconazole 100 to 200 mg daily for 7 to 14 days. Always disinfect dentures alongside antifungal therapy for denture-related candidiasis.
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a>; Harrison 22e, pp. 260, 262–267; <a href="https://www.idsociety.org/practice-guideline/candidiasis/">Infectious Diseases Society of America (IDSA) Candidiasis Guideline, 2016</a>.</p>
 
 ## Tooth loss and dental caries
 
-**Why teeth are lost and how tooth structure shapes caries risk.** Older adults lose teeth because of dental diseases—dental caries and periodontal diseases—not aging per se. Because successive aging cohorts retain more natural teeth into late life, a larger number of teeth remain exposed to recurrent coronal decay, root surface caries, and periodontal disease. A tooth is anchored by the periodontal ligament and alveolar bone around central nonmineralized dental pulp (vascular, lymphatic, neuronal, and stem-cell tissue) and has three mineralized layers of declining hardness: **enamel** (approximately **95%** hydroxyapatite, covering the crown), **dentin** (approximately **72%** mineralized, forming the main body), and **cementum** (approximately **50%** mineralized, covering the root—least mineralized and most susceptible to caries).
+Older adults lose teeth from dental caries and periodontal disease, **not aging itself**. Recent cohorts keep more natural teeth into late life. Consequently, more teeth stay at risk for recurrent coronal decay, root surface caries, and periodontitis.
 
-**Causes, clinical appearance, and complications.** **Coronal caries** involve crown enamel and dentin (including recurrent decay around existing fillings), whereas **root surface caries** develop when gingival recession or periodontal disease exposes root cementum. The primary cariogenic organism is *Streptococcus mutans* (alongside oral streptococci, *Actinomyces*, and lactobacilli) living in adherent dental plaque; bacterial acid demineralizes hard tissue and hydrolytic enzymes degrade exposed proteins. Risk indicators for root caries include advancing age, low fluoride exposure, coronal caries, periodontal attachment loss, diminished oral-motor hygiene skills, and medical, behavioral, and social factors. Lesions appear as orange-to-dark-brown plaque-associated defects and, if untreated, cause pain, chewing or swallowing difficulty, compromised diet or malnutrition, local or disseminated maxillofacial and head-and-neck space infections, and septicemia.
+The periodontal ligament and alveolar bone anchor each tooth around central nonmineralized dental pulp. This pulp contains vessels, nerves, lymphatics, and stem cells. Three mineralized layers surround the pulp and decline in hardness from the crown inward.
 
-**Prevention and restoration.** Repeated fluoride exposure (fluoridated water, toothpaste, rinses, high-strength prescription gels, and varnishes), effective daily plaque removal, and regular dental visits increase resistance to demineralization—though even fluoride-resistant surfaces decay when hygiene fails, saliva is low, or fermentable carbohydrates (including sweetened lozenges or liquid medicines) are consumed repeatedly. Early lesions are debrided and restored with amalgam, composite resin, or fluoride-releasing glass ionomers; lost teeth are replaced with complete or partial dentures, crowns, bridges, or implants matched to what the patient can comfortably wear and reliably clean.
+| Tooth layer | Mineralization and vulnerability |
+| :--- | :--- |
+| Enamel | About 95% hydroxyapatite; hardest outer crown layer |
+| Dentin | Roughly 72% mineralized; lies beneath enamel |
+| Root cementum | Only about 50% mineralized; most vulnerable to decay |
 
-Source: Hazzard 8e, <a href="?chapter=32#p454">pp454–456</a>; Harrison 22e, pp. 260–261, 267.
+### Caries types, risk factors, and prevention
+
+**Coronal caries** affect crown enamel and dentin, including recurrent decay around existing fillings. Root caries develop when gum recession exposes vulnerable cementum. *Streptococcus mutans*, other oral streptococci, *Actinomyces*, and lactobacilli form plaque acid that demineralizes hard tissue. Hydrolytic enzymes then degrade the exposed root proteins.
+
+Untreated lesions appear orange to dark brown. They cause pain, chewing difficulty, poor nutrition, head-and-neck space infections, and septicemia. Root caries risk rises with these factors:
+- Advancing age and low fluoride exposure
+- Coronal decay and periodontal attachment loss
+- Impaired hygiene skills and medical or social vulnerability
+
+**Repeated fluoride exposure** helps teeth resist acid demineralization. Sources include fluoridated water, toothpaste, rinses, prescription gels, and professional varnishes. Pair fluoride with daily plaque removal and regular dental visits. Even treated teeth decay when hygiene fails, saliva drops, or sugary lozenges and liquid medicines are used repeatedly.
+
+Clinicians debride and restore early lesions using amalgam, composite resin, or fluoride-releasing glass ionomers. Missing teeth are replaced with dentures, crowns, bridges, or implants. Match every prosthesis to what the patient can reliably wear and clean.
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p454">pp. 454–456</a>; Harrison 22e, pp. 260–261, 267.</p>
 
 ## Periodontium and periodontal diseases
 
-**What it is, how it progresses, and how it is classified.** The periodontium comprises the gingival unit (gums) and attachment apparatus (cementum, periodontal ligament, and alveolar bone). **Gingivitis** inflames the gingival unit alone, whereas **periodontitis** adds infection and appreciable loss of the attachment apparatus, producing alveolar bone loss, tooth mobility, pain on eating, and tooth loss. Periodontal diseases are more prevalent in older than younger adults; pathogens include *Porphyromonas gingivalis*, *Bacteroides*, *Fusobacterium*, *Prevotella*, *Actinobacillus*, *Actinomyces*, and *Capnocytophaga*. Destruction proceeds in episodic attacks driven by an overly aggressive local host immune and cytokine response rather than uniform continuous loss; healthy older adults do not lose more attachment than younger healthy cohorts, whereas medically compromised adults and smokers are especially susceptible. Under the 2017 American Academy of Periodontology/European Federation of Periodontology (AAP/EFP) classification *(current practice, Tonetti et al. 2018)*, periodontitis is categorized by **Stage I–IV** (severity of attachment/bone loss and tooth loss plus management complexity such as pocket depth, furcation involvement, hypermobility, and masticatory dysfunction; extent localized or generalized) and **Grade A–C** (slow, moderate, or rapid progression, modified by risk factors such as smoking and diabetes).
+The periodontium includes the gingival unit (gums) and the attachment apparatus. This apparatus comprises cementum, the periodontal ligament, and alveolar bone. **Gingivitis** inflames only the gums. Periodontitis destroys the attachment apparatus, causing bone loss, loose teeth, chewing pain, and tooth loss.
 
-**Drug-induced gingival hyperplasia and systemic links.** Calcium channel blockers (for example, **nifedipine**), **phenytoin**, and **cyclosporine** can produce gingival enlargement and hyperplasia that traps plaque, predisposes to caries and destructive periodontitis, and may require periodontal surgery. Systemically, untreated periodontitis is reported to interfere with glycemic control in diabetes and is associated with cardiovascular disease after controlling for body mass index (BMI), sex, tobacco use, age, and blood lipids *(though a causal role in atherogenesis remains unproven — Harrison 22e)*. Oropharyngeal colonization with gram-negative bacilli and gingival sulcus bacteria from periodontitis is linked to **aspiration pneumonia**, with risk factors including older age, immunocompromise, mechanical ventilation, feeding problems or feeding tubes, deteriorating health status, **wearing dentures during sleep**, and inadequate oral hygiene in debilitated older adults. In nursing-home trials *(current practice, Cochrane 2022, 6 randomized trials, 6,244 residents, high risk of bias)*, professional oral care versus usual oral care showed insufficient/low-certainty evidence of a difference in pneumonia incidence (5 studies, 5,018 participants) or all-cause mortality, and low-certainty evidence that it may reduce pneumonia-associated mortality at **24 months** (risk ratio **0.43**, 95% confidence interval **0.25–0.76**; 2 studies, 454 participants)—supporting daily oral hygiene alongside swallowing and airway-protection care even while optimal protocols remain uncertain.
+Periodontal disease is more common in older adults and destroys tissue in episodic bursts. An overly aggressive host immune response drives this tissue loss. Healthy elders lose no more attachment than healthy younger adults, unlike smokers and medically compromised patients. Key periodontal pathogens include:
+- *Porphyromonas gingivalis*, *Bacteroides*, and *Fusobacterium*
+- *Prevotella*, *Actinobacillus*, *Actinomyces*, and *Capnocytophaga*
 
-**Treatment and outcomes.** Mechanical plaque control is the cornerstone: brush for **2 minutes twice daily** and floss daily (electric toothbrushes assist patients with arthritis, motor, or cognitive impairment), followed by professional scaling, root planing, local debridement, selected pharmacologic adjuncts, or surgery based on disease extent. Although Hazzard groups five antimicrobial/anticollagenase drugs together as approved periodontal treatments—chlorhexidine 0.12% rinse, subgingival minocycline 1-mg microspheres, short-term clindamycin 300 mg four times daily or metronidazole 400 mg three times daily for 7 to 10 days, and doxycycline 20 mg—prescribing labels *(current practice, Food and Drug Administration [FDA] labels 2024–2026)* approve **minocycline hydrochloride 1-mg microspheres** (Arestin) and **subantimicrobial doxycycline hyclate 20 mg twice daily** (up to 9 months) as scaling-and-root-planing adjuncts for adult periodontitis, whereas **chlorhexidine gluconate 0.12% oral rinse** (Peridex, 15 mL twice daily for 30 seconds, expectorated) is approved for **gingivitis only** (its effect on periodontitis has not been determined, and it commonly causes tooth staining, increased supragingival calculus, and taste alteration); systemic clindamycin and metronidazole are not routine approved periodontal drugs, and systemic clindamycin carries substantial *Clostridioides difficile* infection risk. Postsurgical periodontal healing tends to be slower even in healthy older adults, yet **long-term outcomes are indistinguishable from those in younger adults**; overall health, functional status, and all oral and systemic factors—**never chronological age per se**—should guide treatment extent and whether to save or extract affected teeth.
+The 2017 periodontal classification categorizes periodontitis by **Stage I–IV** and Grade A–C. Stage reflects attachment loss, tooth loss, and management complexity. Grade captures progression rate as modified by smoking and diabetes.
 
-Source: Hazzard 8e, <a href="?chapter=32#p456">pp456–457</a>; Harrison 22e, pp. 260–261, 267, 1082, 1086; [Tonetti et al., 2018](https://pubmed.ncbi.nlm.nih.gov/29926952/); [Cao et al., Cochrane 2022](https://pubmed.ncbi.nlm.nih.gov/36383760/); FDA labels (Peridex 2024, Arestin 2024, doxycycline 20 mg 2026).
+### Systemic links and aspiration risk
+
+Nifedipine, other calcium channel blockers, phenytoin, and cyclosporine can cause gingival hyperplasia. Overgrown gums trap plaque and may require surgical removal.
+
+Untreated periodontitis impairs diabetic glycemic control. It also associates with cardiovascular disease, though causality remains unproven. This link persists after adjusting for body mass index, sex, tobacco, age, and lipids.
+
+Oropharyngeal colonization from periodontitis raises **aspiration pneumonia** risk. Risk rises sharply in vulnerable patients with these factors:
+- Older age, immunocompromise, or deteriorating health
+- Mechanical ventilation or feeding tubes
+- Poor oral hygiene or wearing dentures during sleep
+
+In nursing-home trials, professional oral care reduced 24-month pneumonia mortality compared with usual care. The risk ratio was 0.43 (95% confidence interval 0.25–0.76), with low-certainty evidence. Trials showed no clear difference in pneumonia incidence or all-cause mortality. Daily oral hygiene therefore remains essential alongside swallowing and airway-protection care.
+
+### Plaque control and periodontal medications
+
+**Mechanical plaque control** is foundational for periodontal care. Brush for 2 minutes twice daily and floss daily. Offer electric toothbrushes to patients with arthritis or cognitive impairment. Follow daily hygiene with professional scaling, root planing, local debridement, pharmacologic adjuncts, or surgery.
+
+Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatments. Chlorhexidine rinse commonly stains teeth, increases calculus, and alters taste. Subantimicrobial doxycycline can be given for up to 9 months.
+
+| Periodontal drug (Hazzard) | Regimen and key note |
+| :--- | :--- |
+| Chlorhexidine 0.12% rinse | 15 mL twice daily for 30 seconds, expectorated |
+| Minocycline microspheres | 1-mg subgingival placement |
+| Clindamycin (short-term) | 300 mg four times daily for 7–10 days |
+| Metronidazole (short-term) | 400 mg three times daily for 7–10 days |
+| Subantimicrobial doxycycline | 20 mg (given up to 9 months) |
+
+Postsurgical healing is slower in older adults, but long-term outcomes match younger adults. Overall health, never chronological age, guides whether to save or extract teeth.
+
+> Current practice (not the book): Subgingival minocycline microspheres and subantimicrobial doxycycline (20 mg twice daily) are periodontitis adjuncts. Chlorhexidine 0.12% rinse treats gingivitis only. Systemic clindamycin and metronidazole are not routine; clindamycin carries substantial *Clostridioides difficile* risk.
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a>; Harrison 22e, pp. 260–261, 267, 1082, 1086; <a href="https://pubmed.ncbi.nlm.nih.gov/29926952/">Tonetti et al., 2018</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36383760/">Cao et al., Cochrane 2022</a>; Peridex, Arestin, and doxycycline prescribing information.</p>
 
 ## Salivary glands, hypofunction, and xerostomia
 
-**Physiology versus aging myth.** Whole saliva is secreted by three major gland pairs (parotid, submandibular, sublingual) and numerous minor glands (labial, palatal, buccal). Although major glands lose approximately **30%** of their parenchymal (acinar) tissue across adult life—replaced proportionally by ductal, fat, vascular, and connective tissue—baseline salivary output and composition do not appreciably diminish in healthy older adults owing to functional reserve capacity. Thus, **salivary hypofunction** (objective flow loss) and **xerostomia** (subjective dry mouth, perceived when salivary flow drops by roughly **50%** — Harrison 22e) are **not** normal consequences of aging; rather, lowered reserve makes older glands vulnerable to medications and disease.
+Whole saliva comes from three major gland pairs: parotid, submandibular, and sublingual. Numerous minor labial, palatal, and buccal glands also contribute. Major glands lose roughly 30% of acinar tissue across adulthood. Still, baseline salivary output stays stable in healthy older adults because of functional reserve.
 
-**Causes and diagnosis.** Major etiologies fall into four groups: **medications** (anticholinergics, antidepressants, antihistamines, antihypertensives, anti-Parkinson drugs, anxiolytics, diuretics), **oncologic therapy** (head and neck radiotherapy, cytotoxic chemotherapy), **local oral conditions** (bacterial/viral infections, sialoliths/obstructions, trauma, neoplasms), and **systemic diseases**—most commonly **Sjögren syndrome** (an autoimmune exocrinopathy predominantly affecting postmenopausal women), alongside Alzheimer disease, cerebrovascular accident (CVA), dehydration, diabetes mellitus, late-stage liver disease, systemic lupus erythematosus (SLE), thyroid disorders (hyper- and hypothyroidism), and rheumatoid arthritis. At the bedside, palpate all major glands, milk duct orifices to confirm patency, and apply mild citric acid or lemon juice to the tongue to test gustatory responsiveness. When dry eyes or dry mouth persist **more than 3 months** or systemic features appear *(current practice, 2016 American College of Rheumatology/European League Against Rheumatism [ACR/EULAR] criteria, Harrison 22e)*, evaluate for **Sjögren disease** by pairing objective dryness (**unstimulated whole salivary flow ≤0.1 mL/min**, Schirmer test **≤5 mm/5 min**, or ocular staining score **≥5** / van Bijsterveld **≥4**) with **anti-Ro/SSA antibodies** or **labial minor salivary gland biopsy** (focus score **≥1 focus per 4 mm²**), after excluding prior head-and-neck radiation, active hepatitis C, AIDS, sarcoidosis, amyloidosis, graft-versus-host disease, and IgG4-related disease. Unmanaged hypofunction leads to accelerated caries, tooth loss, desiccated cracked mucosa, oral candidiasis, dysphagia, difficulty speaking at length, dental or mucosal pain, impaired denture retention, altered taste, and reduced food enjoyment.
+**Salivary hypofunction** is objective flow loss, while xerostomia is subjective dry mouth. Patients typically perceive dry mouth near a 50% flow drop. Neither condition is a normal consequence of aging. Reduced functional reserve instead makes older glands vulnerable to medications and systemic disease.
 
-**Stepwise management.** Treatment begins with identifying the cause and eliminating reversible medication burdens—stopping unnecessary xerogenic drugs, lowering the dose, switching to less anticholinergic alternatives, or splitting a daily dose into smaller, more frequent administrations when dose reduction is not feasible. Symptomatic therapy then depends on residual secretory capacity:
-- **Residual salivary tissue present:** Use gustatory stimulants (sugar-free mints or candies), masticatory stimulants (sugar-free chewing gum), or pharmacologic cholinergic secretagogues. Hazzard lists **pilocarpine 5 mg three times daily and at bedtime** or **cevimeline 30 mg three times daily**. Per prescribing labels *(current practice, Salagen 2024 & Evoxac 2026)*, **pilocarpine** starts at **5 mg three times daily** (titrated to 15–30 mg/day, maximum 10 mg per dose; allow up to 12 weeks) for head-and-neck radiotherapy xerostomia and is **5 mg four times daily** (efficacy by 6 weeks) for Sjögren disease (start **5 mg twice daily** in moderate hepatic impairment; avoid in severe hepatic impairment), whereas **cevimeline** (**30 mg three times daily**) is approved **only for dry mouth in Sjögren disease** (off-label for radiation xerostomia). Both agents are **contraindicated** in **uncontrolled asthma, narrow-angle (angle-closure) glaucoma, and acute iritis**, and require caution in significant cardiovascular disease, chronic obstructive pulmonary disease (COPD)/controlled asthma, cholelithiasis, and nephrolithiasis; sweating is common *(British Society for Rheumatology [BSR] 2025 supports a pilocarpine trial for sicca with residual function, recommends against anti-tumor necrosis factor [TNF] biologics for sicca, and notes one comparative study with less severe sweating on cevimeline 11% vs pilocarpine 25%)*.
-- **Little or no residual salivary function:** Prescribe **saliva substitutes, oral rinses, and moisturizing gels** directly to lubricate the mucosa (stimulants and secretagogues cannot act without responsive acinar tissue).
-- **Universal preventive care:** Sip noncarbonated, caffeine- and sugar-free beverages frequently, apply topical fluoride, perform oral hygiene **no less than twice daily**, keep complete and partial dentures clean and **out of the mouth during sleep**, and lubricate the lips frequently.
+Major causes fall into four categories: medications, head-and-neck oncology therapy, local gland disorders, and systemic illnesses. At the bedside, palpate all major glands and milk duct orifices for patency. Apply mild citric acid or lemon juice to test gustatory output.
 
-Source: Hazzard 8e, <a href="?chapter=32#p457">pp457–458</a>; Harrison 22e, pp. 266–267, 2876–2879; FDA labels (Salagen 2024, Evoxac 2026); [BSR Sjögren Guideline, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12013823/).
+Evaluate for Sjögren disease when dry eyes or mouth persist **longer than 3 months**. Pair objective dryness tests with anti-Ro/SSA antibodies or labial minor gland biopsy. Unmanaged salivary hypofunction causes severe oral complications:
+- Accelerated caries, tooth loss, and candidiasis
+- Mucosal cracking, dysphagia, and speaking fatigue
+- Altered taste and denture instability
+
+| Category | Key examples or diagnostic thresholds |
+| :--- | :--- |
+| Xerogenic medications | Anticholinergics, antidepressants, antihistamines, antihypertensives, anti-Parkinson agents, anxiolytics, diuretics |
+| Oncology and local causes | Head-and-neck radiation, chemotherapy, sialoliths, infections, trauma, neoplasms |
+| Systemic diseases | Sjögren disease, Alzheimer disease, stroke, dehydration, diabetes, end-stage liver disease, lupus, thyroid disease, rheumatoid arthritis |
+| Sjögren objective dryness | Unstimulated saliva <= 0.1 mL/min, Schirmer test <= 5 mm/5 min, or ocular staining score >= 5 (van Bijsterveld >= 4) |
+| Sjögren confirmatory test | Anti-Ro/SSA antibodies or labial salivary biopsy focus score >= 1 per 4 mm² (after excluding radiation, hepatitis C, acquired immunodeficiency syndrome, sarcoidosis, amyloidosis, graft-versus-host disease, and immunoglobulin G4 disease) |
+
+### Management of salivary hypofunction
+
+First **eliminate reversible medication burdens** whenever possible. Stop unnecessary xerogenic drugs, lower doses, switch to less anticholinergic agents, or split daily doses. When residual gland tissue remains, suggest sugar-free gum or mints. You may also prescribe cholinergic secretagogues.
+
+Hazzard lists pilocarpine 5 mg three times daily and at bedtime, or cevimeline 30 mg three times daily. Titrate pilocarpine to 15–30 mg/day, with a 10-mg maximum per dose. Start at 5 mg twice daily in moderate hepatic impairment, and avoid severe impairment.
+
+Use both secretagogues cautiously in cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and nephrolithiasis. Anti-tumor necrosis factor biologics are not recommended for sicca. When little or no gland function remains, support comfort and protect teeth:
+- Use saliva substitutes, rinses, and moisturizing gels
+- Take frequent water sips and apply lip lubrication
+- Use topical fluoride, clean teeth at least twice daily, and remove dentures during sleep
+
+> Current practice (not the book): Pilocarpine treats radiation (5 mg three times daily) and Sjögren xerostomia (four times daily). Cevimeline treats Sjögren dry mouth only. Both are contraindicated in uncontrolled asthma, narrow-angle glaucoma, and acute iritis.
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–458</a>; Harrison 22e, pp. 266–267, 2876–2879; Salagen and Evoxac prescribing information; American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) 2016; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12013823/">British Society for Rheumatology Sjögren Guideline, 2025</a>.</p>
 
 ## Taste and smell
 
-**Mechanisms and aging changes.** Oropharyngeal taste receptors are innervated by cranial nerves VII, IX, and X, and lingual taste bud numbers do not diminish with age. Because saliva dissolves food molecules and carries tastants to taste buds, salivary hypofunction directly impairs taste even when mucosa looks normal. In healthy community-dwelling older adults, objective taste shifts are modest and quality-specific: salt detection declines slightly with age, whereas sucrose (sweet) detection threshold is unchanged. By contrast, prescription medications are associated with a **threefold** increase in subjective taste complaints, and institutionalized older adults or those taking more prescriptions exhibit elevated taste thresholds. Most age-related loss of flavor perception, food recognition, and food preference reflects **declining olfaction**—higher odor detection thresholds, blunted suprathreshold intensity, impaired odor recognition, and reduced pleasantness that worsen longitudinally.
+Cranial nerves VII, IX, and X innervate oropharyngeal taste receptors. Lingual taste bud counts do not fall with age. Saliva dissolves food molecules so they reach taste buds. Therefore, salivary hypofunction directly blunts taste even when mucosa looks normal.
 
-**Clinical evaluation and red flags.** Separate acute neurologic or infectious red flags from gradual oral or sensory causes: **sudden loss of smell or taste** may signal a **brain tumor or coronavirus disease 2019 (COVID-19)**, whereas gradual loss of food enjoyment may reflect ill-fitting removable dentures, oral candidiasis, salivary hypofunction, periodontal putrefaction or dentoalveolar fistulas leaking purulent material, a new medication, or declining smell identification (assessable with the University of Pennsylvania Smell Identification Test [UPSIT]). Management requires multidisciplinary evaluation of oral pathology, drugs, olfaction, and nutrition.
+In healthy community-dwelling elders, salt detection declines slightly while sweet detection stays unchanged. Institutionalized elders show elevated taste thresholds. **Prescription medications** triple subjective taste complaints. However, most age-related flavor loss reflects declining olfaction.
 
-Source: Hazzard 8e, <a href="?chapter=32#p457">pp457–459</a>; Harrison 22e, pp. 266, 315.
+Clinicians must distinguish acute neurologic or infectious red flags from gradual sensory loss. **Sudden loss of smell or taste** may signal a brain tumor or coronavirus disease 2019 (COVID-19). Gradual loss of food enjoyment more commonly reflects these factors:
+- Ill-fitting dentures, oral candidiasis, or dry mouth
+- Draining dental fistulas, new medications, or declining olfaction
+
+Olfaction can be measured with the University of Pennsylvania Smell Identification Test. Management coordinates dental, medication, olfactory, and nutritional evaluation.
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–459</a>; Harrison 22e, pp. 266, 315.</p>
 
 ## Oral mucosa, vesiculobullous diseases, and oral cancer
 
-**Mucosal structure, denture injury, and drug-induced lesions (including MRONJ).** Three soft-tissue types line the mouth: well-keratinized attached mucosa (marginal gingiva, palate), slightly keratinized freely movable mucosa (labial/buccal mucosa, floor of mouth), and specialized mucosa (tongue dorsum). Aging epithelium becomes thinner, less hydrated, and slower to renew, with possible oral arteriosclerosis and sublingual/ventral tongue varicosities, yet normal clinical appearance does not change with age. **Always remove all removable dentures before inspecting the mouth:** ill-fitting dentures cause mechanical trauma (pressure ulcers, palatal scars) and mucosal hyperplasia, and denture-bearing mucosa frequently develops candidiasis often coexisting with angular cheilitis. When denture trauma is suspected, **discontinue or relieve the offending denture** so injured tissue can heal and arrange a fit assessment. Among medication effects, long-term antibiotics promote candidiasis, xerogenic drugs heighten mucosal injury, and drugs for arthritis, hypertension, cardiac arrhythmias, seizures, and dementia can trigger lichenoid-like reactions that usually resolve within **2 to 3 weeks** of drug withdrawal (biopsy if unimproved). Bisphosphonates (especially intravenous agents for cancer metastasis or osteoporosis) carry a rare risk of jaw osteonecrosis that must be weighed against preventing common osteoporotic fractures; in current terminology *(current practice, Multinational Association of Supportive Care in Cancer/International Society of Oral Oncology/American Society of Clinical Oncology [MASCC/ISOO/ASCO] 2019 & American Association of Oral and Maxillofacial Surgeons [AAOMS] 2022)*, **medication-related osteonecrosis of the jaw (MRONJ; formerly BRONJ)** also occurs with **denosumab** and certain antiangiogenic inhibitors and is defined by (1) current or previous bone-modifying agent or angiogenic inhibitor exposure, (2) exposed bone or bone probeable through an intraoral or extraoral fistula persisting **longer than 8 weeks**, and (3) no jaw radiotherapy or jaw metastasis. Risk is very low with oral osteoporosis bisphosphonates and highest with high-dose oncology regimens plus tooth extraction or dentoalveolar surgery; perform a comprehensive dental exam and preventive treatment before initiating therapy, avoid elective dentoalveolar surgery during oncology therapy, and start MRONJ care conservatively with multidisciplinary coordination.
+Three distinct soft-tissue types line the oral cavity. Clinicians should recognize each normal mucosal region:
+- Keratinized attached mucosa on the gingiva and palate
+- Freely movable mucosa on the cheeks, lips, and floor of mouth
+- Specialized mucosa covering the tongue dorsum
+
+Aging epithelium thins and renews more slowly, sometimes forming lingual varicosities, yet normal clinical appearance stays unchanged. **Always remove all removable dentures** before examining the mouth. Hidden beneath them are pressure ulcers, hyperplasia, or denture-related candidiasis with angular cheilitis. Relieve or discontinue offending dentures so irritated tissue can heal.
+
+### Lichenoid reactions and jaw osteonecrosis
+
+Stop culprit medications causing oral lichenoid reactions, which typically resolve within 2 to 3 weeks. Common triggers include arthritis, antihypertensive, antiarrhythmic, antiseizure, and dementia agents.
+
+Systemic bone-modifying therapy carries a rare risk of jaw osteonecrosis. Weigh this risk against preventing osteoporotic fractures. Risk is very low with oral osteoporosis bisphosphonates. Risk peaks with high-dose oncology regimens combined with tooth extraction or dentoalveolar surgery.
+
+Perform a comprehensive dental exam before starting bone-modifying therapy. Treat all focal dental infections beforehand. Avoid elective dentoalveolar surgery during high-dose oncology regimens.
+
+> Current practice (not the book): Now termed medication-related osteonecrosis of the jaw (MRONJ), this condition occurs with bisphosphonates, denosumab, and antiangiogenics, defined by exposed or probeable jawbone persisting >8 weeks without jaw radiation or metastasis.
 
 ### Vesiculobullous and erosive oral disorders
 
-**Classification, biopsy rule, and blistering syndromes.** Organize vesiculobullous and erosive mucosal disorders into three clinical patterns: (1) **acute multiple lesions** (erythema multiforme, HSV, herpes zoster, allergic reaction), (2) **recurring oral ulcers** (recurrent aphthous stomatitis, traumatic ulcer), and (3) **chronic multiple lesions** (pemphigus vulgaris, mucous membrane pemphigoid, lupus erythematosus, lichen planus, dysplasia, squamous cell carcinoma). **Biopsy any oral lesion that does not heal completely within 2 to 3 weeks** after removing suspected causes *(Harrison 22e: >2 weeks)*, and include a perilesional specimen for **direct immunofluorescence (DIF)** whenever an autoimmune connective tissue or blistering disease (pemphigus, pemphigoid, lichen planus) is suspected. When evaluating older adults with tense skin blisters or chronic oral erosions *(not from Hazzard, Harrison 22e / Israeli cohort Kridin & Bergman 2019)*, distinguish **bullous pemphigoid**—absent-to-severe pruritus and tense blisters on normal or erythematous/urticarial skin from a subepidermal split with linear IgG and/or C3 at the basement membrane that heals without scarring (may be triggered by furosemide, dipeptidyl peptidase-4 [DPP-4] inhibitors, or immune checkpoint inhibitors; in **328** patients from northern Israel, **17.1%** had mucosal lesions: **13.7%** oral, **4.9%** laryngeal, **3.0%** genital)—from **mucous membrane pemphigoid**, where chronic scarring erosions predominantly involve the oral mucosa (especially gingiva) or conjunctiva and can cause conjunctival scarring and blindness or laryngeal/esophageal strictures.
+Erosive oral disorders fall into three clinical patterns. Distinguish them by onset, recurrence, and persistence:
+- Acute multiple lesions: erythema multiforme, herpes simplex, zoster, or allergic reactions
+- Recurring ulcers: aphthous or traumatic lesions
+- Chronic multiple lesions: pemphigus vulgaris, mucous membrane pemphigoid, lupus, lichen planus, dysplasia, or carcinoma
 
-**Specialist immunomodulating treatment.** Reserve immunomodulating regimens for diagnosed immunologic disease—never empirically for an unexplained solitary ulcer or ongoing denture friction—and monitor for secondary oral candidiasis requiring concomitant antifungal therapy:
-- **Topical corticosteroid gels** applied three times daily and at bedtime: fluocinonide **0.05%**, triamcinolone acetonide **0.1%** in gel base, or clobetasol propionate **0.05%** (use a custom tray for extensive gingival involvement; may mix 1:1 with orabase).
-- **Oral rinses:** dexamethasone elixir **0.5 mg/5 mL** or diphenhydramine elixir **12.5 mg/5 mL**, rinse and spit **10 mL** four times daily for **5 minutes** (may mix 1:1 with sucralfate, Kaopectate, or Maalox).
-- **Systemic therapy:** prednisone **5-mg** tablets and steroid-sparing azathioprine **50 mg** twice daily, individualized to severity and comorbidities *(book printing ambiguity: p. 461 prints prednisone as "12 tabs QOD × 2 d, decreasing by 2 tabs every other day"; "× 2 d" is ambiguous with alternate-day dosing—do not infer consecutive-day dosing)*.
+**Biopsy any oral lesion not fully healed within 2 to 3 weeks** after removing suspected causes. Include a perilesional specimen for direct immunofluorescence whenever an autoimmune blistering or connective tissue disease is suspected.
+
+### Bullous and mucous membrane pemphigoid
+
+**Bullous pemphigoid** causes absent-to-severe pruritus and tense blisters over normal or urticarial skin. A subepidermal split shows linear immunoglobulin G and complement C3 at the basement membrane. Blisters typically heal without scarring. Common drug triggers include furosemide, dipeptidyl peptidase-4 inhibitors, and immune checkpoint inhibitors.
+
+In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions. Sites were 13.7% oral, 4.9% laryngeal, and 3.0% genital. By contrast, mucous membrane pemphigoid causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures.
+
+Reserve immunomodulators for confirmed immunologic disease rather than unexplained solitary ulcers or denture trauma. Always monitor treated patients for secondary oral candidiasis.
+
+| Formulation | Agents and dosing | Administration notes |
+| :--- | :--- | :--- |
+| Topical corticosteroid gels | Fluocinonide 0.05%, triamcinolone acetonide 0.1%, or clobetasol propionate 0.05% | Apply 3 times daily and at bedtime; custom tray for gingiva; can mix 1:1 with orabase |
+| Oral rinses | Dexamethasone elixir 0.5 mg/5 mL or diphenhydramine elixir 12.5 mg/5 mL | Rinse and spit 10 mL 4 times daily for 5 minutes; can mix 1:1 with sucralfate, Kaopectate, or Maalox |
+| Systemic therapy | Prednisone 5-mg tablets and azathioprine 50 mg twice daily | Individualize taper and steroid-sparing dose to severity and comorbidities |
 
 ### Oral and pharyngeal cancer
 
-**Risk factors, early detection, and pre-treatment dental clearance.** Oral squamous cell carcinoma is the oral mucosal disease with the greatest potential morbidity and mortality, and survival falls sharply once disease spreads from localized sites to regional lymph nodes or distant metastases. The greatest risk factors are advancing age, tobacco, heavy alcohol use, and human papillomavirus (HPV), with men developing oral cancer more than twice as often as women. Early lesions are frequently painless and hidden at concealed high-risk sites (**floor of mouth, soft palate, retromolar pad, ventral and lateral tongue**), making the 2- to 3-week nonhealing biopsy rule essential. **Before** definitive cancer surgery, radiotherapy, or chemotherapy, arrange a comprehensive oral examination and treat focal sources of infection (caries, periodontal disease, dentoalveolar infections, soft- and hard-tissue lesions), and counsel the patient on surgery-related sensory, esthetic, and functional deficits, radiotherapy-induced mucositis, salivary hypofunction, and osteoradionecrosis, and chemotherapy-induced mucositis and immunosuppression.
+Oral squamous cell carcinoma carries the highest morbidity and mortality among mucosal diseases. Survival falls sharply once nodal or distant spread occurs. Major risk factors include advancing age, tobacco, heavy alcohol use, and human papillomavirus. Incidence is more than twice as high in men.
 
-Source: Hazzard 8e, <a href="?chapter=32#p459">pp459–461</a>; Harrison 22e, pp. 261, 263, 266–267, 410–413; [MASCC/ISOO/ASCO, 2019](https://pubmed.ncbi.nlm.nih.gov/31329513/); [AAOMS, 2022](https://pubmed.ncbi.nlm.nih.gov/35300956/); [Kridin & Bergman, 2019](https://doi.org/10.1001/jamadermatol.2018.5049). Tested (bullous/mucous membrane pemphigoid): [June 2022 Q100](?chapter=bank&q=mcq-b53c26359f2994f24955cccd) · [September 2024 Q69](?chapter=bank&q=mcq-2035d983cbbeddc401646b0e).
+**Early tumors are often painless**, underscoring the 2- to 3-week biopsy rule. Tumors frequently hide in the floor of mouth, soft palate, retromolar pad, and ventral or lateral tongue. Before cancer surgery, radiation, or chemotherapy, clear all focal dental infections. Counsel patients about mucositis, salivary hypofunction, immunosuppression, and osteoradionecrosis.
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p459">pp. 459–461</a>; Harrison 22e, pp. 261, 263, 266–267, 410–413; <a href="https://pubmed.ncbi.nlm.nih.gov/31329513/">Multinational Association of Supportive Care in Cancer/International Society of Oral Oncology/American Society of Clinical Oncology (MASCC/ISOO/ASCO), 2019</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35300956/">American Association of Oral and Maxillofacial Surgeons (AAOMS), 2022</a>; <a href="https://doi.org/10.1001/jamadermatol.2018.5049">Kridin & Bergman, 2019</a>.</p>
 
 ## Oral motor function and temporomandibular disorders
 
-**Mastication, swallowing, speech, and lip posture.** Animal studies indicate that age-related oral motor changes likely involve neuromuscular transmission and impulse propagation rather than muscle composition or contractility. **Dentition status (number of teeth), not age**, drives mastication: healthy older adults with intact teeth chew slightly more slowly, whereas clinically meaningful loss of chewing efficiency occurs chiefly with edentulism, missing teeth, caries, periodontitis, and removable dentures. Healthy aging causes only minor swallowing alterations without clinically significant dysfunction; dysphagia and aspiration arise from severe salivary hypofunction, neuropathies (reported oral swallow times **4- to 6-fold longer** than healthy controls), CVA, dementia, motor neuron disease, and Parkinson disease. Speech is not perceptibly compromised by healthy aging, and although tongue strength declines with age, tongue endurance remains similar to younger adults. Loss of hard-tissue support and reduced circumoral muscle tone cause lower-face and lip drooping, incompetent lip seal, food spills, and **drooling**, which is frequently misinterpreted as excess salivation. Phenothiazine therapy can induce oral tardive dyskinesia.
+Animal studies suggest age-related oral motor shifts involve neuromuscular transmission rather than muscle contractility. **Dentition status, not chronological age**, drives chewing efficiency. Older adults with intact natural teeth chew only slightly slower. By contrast, edentulism, missing teeth, and removable dentures reduce chewing performance.
 
-**Temporomandibular disorders (TMD).** Although radiographic and postmortem temporomandibular joint (TMJ) degeneration increases with age, TMJ functional impairment is **not** normal aging; jaw and/or facial pain occurs in **3% to 6%** of adults aged **65 years and older**. Separate articular pathology (trauma, ankylosis, dislocation, arthritis) from nonarticular mimics (trigeminal neuralgia, headache, migraine, otitis, dentoalveolar pain or infection, masticatory myalgia), recognizing exacerbators such as jaw clenching, tooth grinding, poor head and neck posture, stress, and depression. **Limited jaw opening (less than 40 mm between the maxillary and mandibular central incisor edges)** plus pain on mastication or jaw movement suggests TMD. Treat stepwise, starting with conservative reversible measures (anti-inflammatories, analgesics, muscle relaxants, physical therapy, oral bite splints) and reserving TMJ surgery for unresolved painful conditions.
+Healthy aging preserves speech and tongue endurance despite slight declines in tongue strength. Lost hard-tissue support and weak lip tone cause drooling often mistaken for excess saliva. Phenothiazines can also induce oral tardive dyskinesia. Severe dysphagia and aspiration reflect underlying disease rather than normal aging:
+- Salivary hypofunction or neuropathies (oral swallow times 4- to 6-fold longer than controls)
+- Stroke, dementia, motor neuron disease, or Parkinson disease
 
-Source: Hazzard 8e, <a href="?chapter=32#p461">pp461–462</a>; Harrison 22e, pp. 265, 267.
+### Temporomandibular disorders
+
+Radiographic joint degeneration increases with age, yet **temporomandibular joint dysfunction is not normal aging**. Jaw or facial pain affects 3% to 6% of adults aged 65 years and older. Limited jaw opening under 40 mm between central incisor edges with painful movement suggests temporomandibular disorders.
+
+Evaluate painful jaw movement systematically before starting treatment. Distinguish true articular disease (trauma, ankylosis, dislocation, or arthritis) from common mimics and triggers:
+- Mimics: trigeminal neuralgia, migraine, otitis, dental infection, and masticatory myalgia
+- Triggers: clenching, grinding, poor posture, stress, and depression
+
+Start with reversible conservative measures. Options include analgesics, anti-inflammatories, muscle relaxants, physical therapy, and oral bite splints. Reserve surgery only for refractory painful joints.
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p461">pp. 461–462</a>; Harrison 22e, pp. 265, 267.</p>
 
 ## Oral health, quality of life, and disparities
 
-**Functional dentition and quality of life.** **Twenty teeth** represent the minimum threshold for a functional dentition. Poor general health and poor oral health reinforce each other: older adults in poor general health experience higher rates of tooth loss, oral pain, embarrassment, and food avoidance due to problems with their teeth, dentures, or mouth. Chronic conditions associated with higher odds of reporting oral pain include arthritis, COPD, cardiovascular disease, diabetes, and low or no vision.
+**Twenty teeth** represent the minimum threshold for a functional dentition. Poor general health and poor oral health reinforce each other. Together they drive tooth loss, oral pain, embarrassment, and food avoidance. Oral pain occurs more often with arthritis, chronic obstructive pulmonary disease, cardiovascular disease, diabetes, and low or no vision.
 
-**Access barriers and vulnerable groups.** The four primary barriers to professional oral care are finances, perceived need, physical access, and clinician inability to address geriatric complexity. Low-income, homebound, cognitively impaired, and institutionalized older adults carry a disproportionately high burden of untreated caries and tooth loss. Proactively identify financial entitlements, transport, caregiver assistance, or mobile dental options before functional decline advances.
+Four main barriers block professional dental care: finances, perceived need, physical access, and clinician discomfort with geriatric complexity. **Low-income, homebound, cognitively impaired, and institutionalized elders** carry a disproportionately heavy burden of untreated caries and tooth loss. Connect patients early with financial entitlements, transport, caregiver help, and mobile dental care.
 
-Source: Hazzard 8e, <a href="?chapter=32#p453">p453</a>, <a href="?chapter=32#p462">pp462–464</a>; Harrison 22e, pp. 261, 267.
+Under Israel's National Health Insurance Law, residents aged **72 years and older** receive broad dental coverage through health maintenance organizations. Benefits include preventive, restorative, and prosthetic care, plus dental preparation before oncology or oncologic antiresorptive therapy.
+
+| Coverage tier | Included services and limits |
+| :--- | :--- |
+| No copayment (age 72+) | Annual periodic exam with counseling and treatment plan; pair of bitewing radiographs; scaling once every 6 months; first 4 denture adjustment visits |
+| Reduced copayment (age 72+) | Emergency care; panoramic or status radiographs (every 2 years); root planing (up to 4 quadrants every 2 years); annual fluoride; restorations, extractions, and root canals |
+| Prosthetics and mobile care (age 72+) | Immediate dentures; complete dentures every 7 years per jaw (up to 9 adjustments, up to 4 mandibular support implants); partial dentures every 4 years per jaw (up to 3 abutment crowns); mobile clinics for centers with 150 or more older adults |
+| Oncology dental preparation | Covered pre-treatment dental clearance before oncology therapy and oncologic antiresorptive therapy |
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">p. 453</a>, <a href="?chapter=32#p462">pp. 462–464</a>; Harrison 22e, pp. 261, 267; Israeli National Health Insurance Law (1994), Second Addendum (age 72+ and oncology dental basket).</p>
 
 ## Nondental oral screening, referral, and dental premedication
 
-**Brief screening, systematic examination, and referral.** Include an intraoral screen in the initial geriatric history and physical, paired with two simple screening questions: **"Do you have any pain or discomfort in your mouth?"** and **"Do you have any trouble biting or chewing your food?"** A positive response to either predicts treatment need and should trigger dental referral. After removing all dentures, examine systematically with a strong light source, a dental mirror or tongue blade, and fingers with dry gauze (physically retracting the tongue is mandatory to visualize the floor of the mouth). Inspect at minimum: **hard palate, soft palate, uvula, tongue, cheeks, lips, floor of mouth, gingiva/gums, and teeth**. Referrals should document any mobile, decayed, missing, or fractured teeth and any structure with abnormal looseness, size, color, or texture; report any sign of abscess or infection **immediately**, and record any physician-initiated antibiotic to prevent duplication. Coordinate antianxiety premedication when psychiatric, social, or medical conditions interfere with safe dental care.
+Include an intraoral screen and **two screening questions** in every initial geriatric assessment. Ask: "Do you have any pain or discomfort in your mouth?" Also ask: "Do you have any trouble biting or chewing your food?" Either positive answer predicts treatment need and warrants dental referral.
 
-**Antibiotic prophylaxis and antithrombotic management before dental procedures.** Although Hazzard notes that antibiotic premedication is often considered for endocarditis risk, autoimmune disease, chemotherapy, joint replacement, or heart murmurs, current guidelines substantially narrow prophylaxis and favor keeping antithrombotics active during routine dental care:
-- **Infective endocarditis** *(current practice, American Heart Association [AHA] 2021/2026)*: Prophylaxis is reasonable **only** for **highest-risk cardiac conditions**—(1) prosthetic cardiac valves (including transcatheter prostheses and homografts), (2) prosthetic material used for valve repair (annuloplasty rings, chords, patches, clips), (3) previous infective endocarditis, (4) unrepaired cyanotic congenital heart disease (CHD) or repaired CHD with residual shunts or regurgitation at or adjacent to a prosthetic patch or device, or (5) cardiac transplant with valve regurgitation due to a structurally abnormal valve—undergoing dental procedures that manipulate gingival tissue, manipulate the periapical region of teeth, or perforate oral mucosa. It is **not** recommended for routine heart murmurs or non-invasive dental care (routine anesthetic injections through noninfected tissue, radiographs, placement/adjustment of removable prosthodontic or orthodontic appliances). Give a single adult dose **30 to 60 minutes prior**: **amoxicillin 2 g** orally (unable to take oral: ampicillin **2 g** or cefazolin/ceftriaxone **1 g** intramuscularly [IM] or intravenously [IV]); penicillin-allergic oral: **cephalexin 2 g** (avoid cephalosporins if history of anaphylaxis, angioedema, or urticaria), **azithromycin or clarithromycin 500 mg**, or **doxycycline 100 mg**. **Clindamycin is no longer recommended** due to *Clostridioides difficile* infection and adverse reactions.
-- **Prosthetic joints** *(current practice, American Dental Association [ADA] 2015 / Harrison 22e)*: In general, prophylactic antibiotics are **not recommended** prior to dental procedures to prevent prosthetic joint infection.
-- **Antithrombotic therapy** *(current practice, Harrison 22e)*: Therapeutic **warfarin**, low-dose **aspirin (81 to 325 mg)**, and **direct oral anticoagulants** (for simple 1- to 3-tooth extractions, periodontal surgery, abscess drainage, or implant placement) generally do **not** require interruption, because subtherapeutic anticoagulation carries serious embolic and mortality risk.
+Remove all dentures before examining the mouth. Use a strong light, mirror or tongue blade, and dry gauze to retract the tongue. Visualize the floor of the mouth and inspect at minimum these structures:
+- Hard and soft palates, uvula, and tongue
+- Cheeks, lips, floor of mouth, gingiva, and teeth
 
-Source: Hazzard 8e, <a href="?chapter=32#p463">pp463–465</a>; Harrison 22e, p. 266; [AHA Scientific Statement, 2021](https://pubmed.ncbi.nlm.nih.gov/33853363/) & AHA Wallet Card, 2026; [ADA Prosthetic Joints Guideline, 2015](https://pubmed.ncbi.nlm.nih.gov/25569493/).
+Document any mobile, decayed, missing, or fractured teeth. Record any structure showing abnormal looseness, size, color, or texture. Report signs of abscess or infection **immediately**. Document any physician-started antibiotic to prevent duplication, and coordinate antianxiety premedication when needed.
+
+Do not routinely interrupt therapeutic warfarin, low-dose aspirin (81 to 325 mg), or direct oral anticoagulants for minor dental procedures. Stopping anticoagulation creates high embolic risk. Continuation is generally safe for simple 1- to 3-tooth extractions, periodontal surgery, abscess drainage, and dental implants.
+
+### Antibiotic prophylaxis before dental procedures
+
+Hazzard notes that antibiotic premedication is often considered for endocarditis risk, autoimmune disease, chemotherapy, joint replacements, or heart murmurs. However, current guidelines substantially restrict routine antibiotic prophylaxis.
+
+> Current practice (not the book): Endocarditis prophylaxis applies only to highest-risk cardiac conditions undergoing gingival, periapical, or mucosal perforation procedures, not routine murmurs. Use amoxicillin 2 g and never clindamycin. Routine prophylaxis is not recommended for prosthetic joints.
+
+| Prophylaxis element | Specific criteria or regimen |
+| :--- | :--- |
+| Highest-risk cardiac conditions | Prosthetic valves (including transcatheter or homografts); prosthetic valve repair material; prior infective endocarditis; unrepaired cyanotic congenital heart disease or repaired defects with residual shunts/regurgitation; cardiac transplant with valvulopathy |
+| Procedures not needing prophylaxis | Routine anesthetic injections through noninfected tissue, dental radiographs, placement or adjustment of removable appliances |
+| Standard adult oral regimen (30–60 min prior) | Amoxicillin 2 g orally |
+| Unable to take oral (30–60 min prior) | Ampicillin 2 g, or cefazolin/ceftriaxone 1 g intramuscularly or intravenously |
+| Penicillin-allergic oral (30–60 min prior) | Cephalexin 2 g (avoid if anaphylaxis, angioedema, or urticaria), azithromycin or clarithromycin 500 mg, or doxycycline 100 mg (never clindamycin) |
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p463">pp. 463–465</a>; Harrison 22e, p. 266; <a href="https://pubmed.ncbi.nlm.nih.gov/33853363/">American Heart Association (AHA) Scientific Statement, 2021</a> & AHA Wallet Card, 2026; <a href="https://pubmed.ncbi.nlm.nih.gov/25569493/">American Dental Association (ADA) Prosthetic Joints Guideline, 2015</a>.</p>
 
 ## Oral health in long-term care
 
-**Care goals across frailty and end of life.** Because many frail older adults already need dental treatment upon nursing-home entry, community-based prevention before institutionalization is essential. Near the end of life, dental care goals may shift from aggressive restoration toward **comfort, safety, dignity, and preservation of function**, without abandoning inspection for painful fractured teeth, hazardous loose appliances, or treatable infection. The top 10 long-term care oral health outcomes from a Delphi consensus prioritize freedom from oral pain, preventing aspiration of teeth/crowns/dentures/dental material, emergency dental availability, preventing mouth infections, daily mouth care, preventing discomfort from loose teeth or sore gums, thorough daily brushing, staff hygiene capability, preventing eating problems, and early recognition.
+Many frail older adults already need dental care upon nursing-home entry. Community prevention before institutionalization is therefore essential. Near the end of life, dental goals shift toward **comfort, safety, dignity, and preserved function**. Clinicians still treat painful fractured teeth, hazardous loose appliances, and active infection.
 
-**Assisted daily hygiene, adaptive handles, and follow-up.** Ideal oral hygiene occurs on waking, after each meal, and at bedtime; when assistance is available, perform oral hygiene as often as possible and **no less than twice daily** *(note: the Delphi outcomes table lists thorough brushing once a day, whereas chapter text specifies twice daily / no less than twice daily)*. For arthritis or poor grip, enlarge toothbrush handles by wrapping a sponge with medical tape, sliding the handle through two slits in a tennis or racquet ball, securing it in a bicycle handle, or using an **electric toothbrush** with a larger handle. Schedule routine dental follow-up **quarterly to semiannually** (or **annually** for edentulous patients — confirmed Harrison 22e). Physicians should communicate major health changes to the dental team, and long-term care facilities require staff, patient, family, and administrative support—at minimum providing dedicated space, time, and staff in-service training.
+A Delphi consensus defines the top oral-health priorities in long-term care. Staff and clinicians should focus on these core goals:
+- Freedom from oral pain, preventing mouth infections, and emergency dental access
+- Preventing aspiration of teeth or appliances and preventing eating problems
+- Daily mouth care, thorough daily brushing, staff capability, and early recognition
 
-Source: Hazzard 8e, <a href="?chapter=32#p465">pp465–466</a>; Harrison 22e, pp. 261, 267.
+Ideal oral hygiene occurs on waking, after meals, and at bedtime. When assistance is available, perform mouth care **at least twice daily**. For arthritis or weak grip, offer an electric toothbrush. You can also enlarge handles with taped sponge, a slit tennis or racquet ball, or a bicycle grip.
+
+Schedule routine dental follow-up every 3 to 6 months, or annually for edentulous patients. Physicians should alert dental teams whenever major health changes occur. Facilities must provide dedicated space, time, and staff in-service training.
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p465">pp. 465–466</a>; Harrison 22e, pp. 261, 267.</p>
+
+## Book quirks
+
+- Table vs. text discrepancy (Hazzard pp. 453–454): the overview table lists taste as unaffected in healthy older adults, whereas the chapter text clarifies that objective testing shows modest, quality-specific taste declines.
+- Printing ambiguity (Hazzard p. 461): prednisone for vesiculobullous oral lesions is printed as "12 tabs QOD (every other day) × 2 d, decreasing by 2 tabs every other day," where "× 2 d" conflicts with alternate-day dosing.
+- Table vs. text discrepancy (Hazzard pp. 465–466): the Delphi long-term care outcomes table lists thorough brushing once daily, whereas the chapter text specifies at least twice daily.
 
 ## Key numbers
 
-**Tooth structure, functional threshold, and hygiene**
-- Tooth mineralization: enamel **~95%** hydroxyapatite, dentin **~72%**, cementum **~50%** (<a href="?chapter=32#p455">p455</a>).
-- Minimum functional dentition: **20 teeth** (<a href="?chapter=32#p462">p462</a>).
-- Daily hygiene & follow-up: brush **2 minutes twice daily** and floss daily (<a href="?chapter=32#p457">p457</a>); assisted long-term care hygiene **no less than twice daily** (<a href="?chapter=32#p466">p466</a>); dental visits **quarterly to semiannual** (**annual** if edentulous) (<a href="?chapter=32#p466">p466</a>).
-- Nursing-home oral care (Cochrane 2022, 6 randomized trials): low-certainty reduction in 24-month pneumonia mortality (**RR 0.43**, 95% CI **0.25–0.76**); unclear effect on pneumonia incidence.
+### What the exam asked
+- **2024:** Bullous pemphigoid causes tense subepidermal blisters on urticarial plaques; mucosa may be spared.
+- **2022:** Bullous pemphigoid can also involve the oral and ocular mucosa.
 
-**Saliva, senses, motor function, and TMD**
-- Salivary aging & Sjögren cutoffs: **~30%** parenchymal loss across adult life with preserved healthy output (<a href="?chapter=32#p457">p457</a>); xerostomia perceived at **~50%** flow drop (Harrison 22e, p. 266); ACR/EULAR unstimulated whole saliva **≤0.1 mL/min** (Harrison 22e, p. 2879).
-- Secretagogues (with residual tissue): **pilocarpine** **5 mg 3×/day** starting dose for head-and-neck radiotherapy (max 10 mg/dose; moderate hepatic impairment **5 mg 2×/day**) or **5 mg 4×/day** for Sjögren disease (Hazzard: 5 mg 3×/day and at bedtime); **cevimeline** **30 mg 3×/day** (approved only for Sjögren) (<a href="?chapter=32#p458">p458</a>; FDA labels 2024/2026).
-- Taste complaints with prescriptions: **threefold** increase (<a href="?chapter=32#p458">p458</a>).
-- Neuropathy oral swallow time: **4- to 6-fold longer** than healthy controls (<a href="?chapter=32#p461">p461</a>).
-- TMD: jaw opening **`<40 mm`** between central incisor edges; jaw/face pain in **3%–6%** of adults aged ≥65 (<a href="?chapter=32#p462">p462</a>).
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| 20 teeth | Minimum threshold for a functional dentition | — |
+| 2–3 weeks | Biopsy any unhealed oral mucosal lesion | — |
+| > 8 weeks | Exposed jawbone duration defining medication-related osteonecrosis | — |
+| < 40 mm | Painful incisor opening suggesting temporomandibular disorder | — |
+| <= 0.1 mL/min | Unstimulated saliva cutoff for Sjögren syndrome (symptoms > 3 months) | — |
+| 2 min, 2×/day | Recommended toothbrushing duration and frequency (plus daily flossing) | — |
+| >= 2×/day | Assisted long-term care mouth hygiene; remove dentures overnight | — |
+| 3–6 months | Routine dental visit interval (yearly if edentulous) | — |
+| 10 mg, 5×/day | Clotrimazole for mild oral candidiasis, 7–14 days (or miconazole 50 mg/day) | — |
+| 100–200 mg/day | Fluconazole for severe oral candidiasis (7–14 days) | — |
+| 5 mg, 3–4×/day | Pilocarpine for xerostomia with residual glands (or cevimeline 30 mg 3×/day) | — |
+| 2 g, 30–60 min prior | Amoxicillin endocarditis prophylaxis for highest-risk lesions (never clindamycin) | — |
+| 500 mg / 100 mg / 2 g | Penicillin-allergic prophylaxis: azithromycin/clarithromycin, doxycycline, or cephalexin (no anaphylaxis) | — |
 
-**Mucosal lesions, MRONJ, and prophylaxis**
-- Biopsy threshold for nonhealing oral lesions: **2 to 3 weeks** after removing suspected causes (Harrison 22e: **>2 weeks**) (<a href="?chapter=32#p460">p460</a>–<a href="?chapter=32#p461">461</a>); MRONJ exposed/probeable jawbone **>8 weeks** (MASCC/ISOO/ASCO 2019).
-- Bullous pemphigoid mucosal involvement (Israeli cohort, *n* = 328, Kridin & Bergman 2019): **17.1%** overall (**13.7%** oral, **4.9%** laryngeal, **3.0%** genital).
-- AHA endocarditis dental prophylaxis (highest-risk cardiac conditions ONLY, **30–60 min** prior): **amoxicillin 2 g** PO (penicillin-allergic: cephalexin **2 g**, azithromycin/clarithromycin **500 mg**, or doxycycline **100 mg**; **NO clindamycin**) (AHA 2021/2026).
+<p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard p. 453–466</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2035d983cbbeddc401646b0e,mcq-b53c26359f2994f24955cccd">Asked 2x · 2024, 2022</a></p>
 
 ## Israeli context
 
@@ -150,32 +339,92 @@ Source: Hazzard 8e, <a href="?chapter=32#p465">pp465–466</a>; Harrison 22e, pp
 
 No past exam questions are mapped to Chapter 32 in the 2020–2026 official reference list.
 
-<details class="study-self-check" data-check-key="32s:1"><summary>Which oral functions can influence health beyond the appearance of the teeth?</summary>Chewing and swallowing, speech, sensation, host defense, and the ability to eat and interact socially (<a href="?chapter=32#p453">p453</a>–<a href="?chapter=32#p454">454</a>).</details>
+<details class="study-self-check" data-check-key="32s:1"><summary>Which oral functions can influence health beyond the appearance of the teeth?</summary>
 
-<details class="study-self-check" data-check-key="32s:2"><summary>Which structures should be inspected when screening a patient who wears dentures?</summary><strong>Remove all dentures first</strong>, then inspect the gums, hard and soft palate, uvula, tongue, cheeks, floor of mouth (retracting the tongue), and lips as well as any remaining teeth (<a href="?chapter=32#p459">p459</a>, <a href="?chapter=32#p465">p465</a>).</details>
+<strong>Chewing, swallowing, speech, sensation, and host defense</strong>; they enable comfortable eating and social interaction. (<a href="?chapter=32#p453">p453</a>)
 
-<details class="study-self-check" data-check-key="32s:3"><summary>How do gingivitis and periodontitis differ on examination?</summary><strong>Gingivitis</strong> inflames the gingival unit (gums) alone. In <strong>periodontitis</strong>, inflammation and infection are accompanied by appreciable loss of the supporting attachment apparatus (cementum, periodontal ligament, and alveolar bone), causing bone loss and tooth mobility (<a href="?chapter=32#p456">p456</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="32s:4"><summary>Which medicines can produce gingival enlargement?</summary>Examples include calcium channel blockers such as <strong>nifedipine</strong>, <strong>phenytoin</strong>, and <strong>cyclosporine</strong> (<a href="?chapter=32#p456">p456</a>).</details>
+<details class="study-self-check" data-check-key="32s:2"><summary>Which structures should be inspected when screening a patient who wears dentures?</summary>
 
-<details class="study-self-check" data-check-key="32s:5"><summary>Which findings belong in a dental referral?</summary>Describe abnormal tissue (size, color, texture, looseness) and the location of painful, mobile, fractured, decayed, or missing teeth. Report any suspected <strong>abscess or infection immediately</strong>, and note any physician-started antibiotic to avoid duplication (<a href="?chapter=32#p465">p465</a>).</details>
+<strong>Remove dentures first; inspect gums, palate, uvula, tongue, mouth floor, cheeks, lips, and teeth</strong> to detect hidden mucosal lesions. (<a href="?chapter=32#p459">p459</a>)
 
-<details class="study-self-check" data-check-key="32s:6"><summary>What should a new complaint of dry mouth prompt you to review?</summary><strong>Medications</strong> (especially anticholinergics), <strong>systemic disease</strong> (such as Sjögren disease, diabetes, dehydration), local gland obstruction, and previous <strong>head and neck radiotherapy or chemotherapy</strong>. Healthy aging alone does not appreciably diminish salivary output (<a href="?chapter=32#p457">p457</a>–<a href="?chapter=32#p458">458</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="32s:7"><summary>When might sugar-free gum or a salivary stimulant help?</summary>Only when <strong>residual functional salivary gland tissue</strong> remains to respond. Sugar-free chewing or gustatory stimulation supplements medication review (<a href="?chapter=32#p458">p458</a>).</details>
+<details class="study-self-check" data-check-key="32s:3"><summary>How do gingivitis and periodontitis differ on examination?</summary>
 
-<details class="study-self-check" data-check-key="32s:8"><summary>What drug doses does the chapter describe for salivary stimulation?</summary>Hazzard lists <strong>pilocarpine 5 mg three times daily and at bedtime</strong> or <strong>cevimeline 30 mg three times daily</strong> when residual secretory capacity remains (<a href="?chapter=32#p458">p458</a>). Per prescribing labels, pilocarpine starts at <strong>5 mg three times daily</strong> for head-and-neck radiotherapy xerostomia (<strong>5 mg four times daily</strong> for Sjögren disease), cevimeline is approved only for Sjögren disease, and both are contraindicated in uncontrolled asthma, narrow-angle glaucoma, and acute iritis.</details>
+<strong>Gingivitis inflames gums alone; periodontitis destroys tooth-supporting attachment</strong> (cementum, periodontal ligament, alveolar bone), producing bone loss and tooth mobility. (<a href="?chapter=32#p456">p456</a>)
 
-<details class="study-self-check" data-check-key="32s:9"><summary>What can help when little or no salivary function remains?</summary><strong>Saliva substitutes, oral rinses, and moisturizing gels</strong>, alongside frequent noncarbonated sugar- and caffeine-free fluids, topical fluoride, twice-daily oral hygiene, overnight denture removal, and lip lubrication (<a href="?chapter=32#p458">p458</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="32s:10"><summary>Why examine beneath a poorly fitting denture?</summary>Mechanical trauma can cause pressure ulcers and <strong>mucosal hyperplasia</strong>, and <strong>oral candidiasis</strong> (often with angular cheilitis) frequently involves the denture-bearing mucosa (<a href="?chapter=32#p459">p459</a>).</details>
+<details class="study-self-check" data-check-key="32s:4"><summary>Which medicines can produce gingival enlargement?</summary>
 
-<details class="study-self-check" data-check-key="32s:11"><summary>When should a persistent oral lesion be biopsied?</summary>When it has not healed completely within <strong>2 to 3 weeks</strong> after suspected causes (such as an ill-fitting denture or offending drug) have been removed (Harrison 22e: <strong>&gt;2 weeks</strong>); include <strong>direct immunofluorescence</strong> if autoimmune blistering disease is suspected (<a href="?chapter=32#p460">p460</a>–<a href="?chapter=32#p461">461</a>).</details>
+<strong>Calcium channel blockers (nifedipine), phenytoin, and cyclosporine</strong>; reviewing these drugs identifies medication-induced gingival overgrowth. (<a href="?chapter=32#p456">p456</a>)
 
-<details class="study-self-check" data-check-key="32s:12"><summary>Which assessment should precede cancer therapy?</summary>A <strong>comprehensive oral and dental assessment</strong> with treatment of focal sources of infection (caries, periodontal or dentoalveolar infection) and counseling on surgery, radiotherapy (mucositis, salivary hypofunction, osteoradionecrosis), and chemotherapy oral complications (<a href="?chapter=32#p461">p461</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="32s:13"><summary>What can make food seem tasteless despite modest age-related taste changes?</summary><strong>Impaired olfaction</strong> (the main driver of age-related flavor loss), <strong>prescription medications</strong> (associated with a threefold rise in taste complaints), salivary hypofunction, oral candidiasis, and poorly fitting dentures (<a href="?chapter=32#p458">p458</a>–<a href="?chapter=32#p459">459</a>).</details>
+<details class="study-self-check" data-check-key="32s:5"><summary>Which findings belong in a dental referral?</summary>
 
-<details class="study-self-check" data-check-key="32s:14"><summary>What adaptations can preserve oral hygiene when grip is poor?</summary>Enlarge the toothbrush handle (sponge with medical tape, tennis or racquet ball with two slits, bicycle handle) or use an <strong>electric toothbrush</strong>, paired with reliable caregiver assistance at least twice daily when needed (<a href="?chapter=32#p466">p466</a>).</details>
+<strong>Abnormal tissue, painful, mobile, decayed, fractured, or missing teeth</strong>; also report suspected abscesses immediately and note started antibiotics to avoid duplication. (<a href="?chapter=32#p465">p465</a>)
 
-<details class="study-self-check" data-check-key="32s:15"><summary>How might the aims of dental care change near the end of life?</summary>Shift from aggressive restoration toward <strong>freedom from pain, comfort, safety, dignity, and preservation of remaining oral function</strong>—while still inspecting for painful teeth, hazardous loose appliances, or treatable infection (<a href="?chapter=32#p465">p465</a>).</details>
+</details>
+
+<details class="study-self-check" data-check-key="32s:6"><summary>What should a new complaint of dry mouth prompt you to review?</summary>
+
+<strong>Medications (especially anticholinergics), systemic disease, gland obstruction, and head-and-neck radiotherapy or chemotherapy</strong>; healthy aging alone does not appreciably diminish salivary output. (<a href="?chapter=32#p457">p457</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="32s:7"><summary>When might sugar-free gum or a salivary stimulant help?</summary>
+
+<strong>Only when residual functional salivary gland tissue remains</strong> to respond; sugar-free chewing or gustatory stimulation supplements medication review. (<a href="?chapter=32#p458">p458</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="32s:8"><summary>What drug doses does the chapter describe for salivary stimulation?</summary>
+
+<strong>Pilocarpine 5 mg TID–QID or cevimeline 30 mg TID</strong> (Sjögren only) if residual function remains; contraindicated in uncontrolled asthma, narrow-angle glaucoma, acute iritis. (<a href="?chapter=32#p458">p458</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="32s:9"><summary>What can help when little or no salivary function remains?</summary>
+
+<strong>Saliva substitutes, rinses, and gels</strong> lubricate dry mucosa alongside noncarbonated sugar/caffeine-free fluids, topical fluoride, twice-daily hygiene, overnight denture removal, and lip lubrication. (<a href="?chapter=32#p458">p458</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="32s:10"><summary>Why examine beneath a poorly fitting denture?</summary>
+
+<strong>To detect pressure ulcers, mucosal hyperplasia, and oral candidiasis</strong> (often with angular cheilitis), since ill-fitting dentures cause chronic trauma and fungal overgrowth. (<a href="?chapter=32#p459">p459</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="32s:11"><summary>When should a persistent oral lesion be biopsied?</summary>
+
+<strong>If not completely healed within 2–3 weeks</strong> after removing suspected triggers (denture, drug); add direct immunofluorescence when autoimmune blistering disease is suspected. (<a href="?chapter=32#p460">p460</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="32s:12"><summary>Which assessment should precede cancer therapy?</summary>
+
+<strong>Comprehensive oral/dental exam, treating focal infections (caries, periodontal), and counseling</strong> on surgery, chemotherapy, and radiotherapy complications (mucositis, salivary hypofunction, osteoradionecrosis). (<a href="?chapter=32#p461">p461</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="32s:13"><summary>What can make food seem tasteless despite modest age-related taste changes?</summary>
+
+<strong>Impaired olfaction (main flavor-loss driver), medications (threefold complaint rise), salivary hypofunction, oral candidiasis, and poorly fitting dentures</strong> reduce perceived taste. (<a href="?chapter=32#p458">p458</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="32s:14"><summary>What adaptations can preserve oral hygiene when grip is poor?</summary>
+
+<strong>Enlarge handles or use electric toothbrushes</strong> (sponge/tape, slit ball, bicycle grip) to ease grasp; add caregiver help at least twice daily. (<a href="?chapter=32#p466">p466</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="32s:15"><summary>How might the aims of dental care change near the end of life?</summary>
+
+<strong>Shift from restoration to comfort, pain relief, dignity, and function</strong>; still inspect for painful teeth, hazardous loose appliances, or treatable infection. (<a href="?chapter=32#p465">p465</a>)
+
+</details>

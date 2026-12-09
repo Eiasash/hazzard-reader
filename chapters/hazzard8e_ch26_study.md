@@ -6,70 +6,141 @@ A patient with decision-making capacity decides on their own care; when capacity
 
 ## Regulation and malpractice
 
-**The law applies to older patients in full.** Rules developed for the care of younger adults apply with full force to older persons, whose rights do not diminish because of chronological age (<a href="?chapter=26#p361">p361</a>). Health professionals are regulated through licensure (initial and continuing standards required to practise), conditions attached to public payment, civil liability for malpractice and, for egregious intentional misconduct such as patient abuse or billing fraud, criminal law (<a href="?chapter=26#p361">p361–362</a>).
+**The law applies to older patients in full.** Rules developed for younger adults govern older persons with equal force, and chronological age never diminishes legal rights. Health professionals are regulated through licensure standards, public-payment conditions, and civil malpractice liability. Criminal law applies to egregious intentional misconduct such as patient abuse or billing fraud.
 
-**A fall with injury does not by itself prove malpractice.** A civil claimant must prove four elements by a **preponderance of the evidence** ("more likely than not"): a professional duty, a breach of the applicable standard of care, compensable damage or injury, and a causal link, both general and proximate, between the breach and the injury (<a href="?chapter=26#p362">p362</a>, Table 26-1). The professional does not guarantee particular results, but "doing their best" is not enough if care falls below the applicable standard, even when the error was unintentional (<a href="?chapter=26#p362">p362</a>). An unexpected outcome may occur despite reasonable care. Conversely, failing to meet the standard does not prove that the particular loss was caused by that failure.
+**A fall with injury does not prove malpractice.** Professionals do not guarantee outcomes, yet "doing one's best" does not excuse unintentional care below the legal standard. Conversely, an unexpected injury may occur despite reasonable care, and substandard care alone does not prove causation. A civil claimant must prove four elements by a preponderance of the evidence, meaning more likely than not:
 
-**Damages and causation.** Compensatory damages address economic loss (lost income, past and future health care costs) and noneconomic loss (pain and suffering, mental anguish, grief); some juries have become more willing to award substantial noneconomic damages to older patients who lost the ability to walk, drive or toilet independently (<a href="?chapter=26#p362">p362–363</a>). Punitive damages are awarded only in very rare circumstances, for reckless or malicious rather than merely negligent conduct (for example, serious pressure ulcers caused by a facility's demonstrated ongoing pattern of neglect), and are ordinarily not covered by liability insurance (<a href="?chapter=26#p363">p363</a>). Causation must be shown to a **reasonable (not absolute) degree of medical certainty**: the negligence was a "substantial factor", or "but for" it the injury would not have happened, and no intervening, superseding (not reasonably foreseeable) force broke the chain, such as a patient's suicide after a negligently delayed cancer diagnosis (<a href="?chapter=26#p363">p363</a>).
+| Element or damage type | Legal requirement or scope |
+| --- | --- |
+| 1. Duty | Professional owed a duty of care to the patient |
+| 2. Breach | Care fell below the applicable standard of care |
+| 3. Damage | Compensable economic (income, medical costs) or noneconomic loss (pain, lost independence in walking, driving, or toileting) |
+| 4. Causation | General and proximate link proved to a reasonable (not absolute) degree of medical certainty |
+
+Causation requires showing the negligence was a "substantial factor" or "but for" cause. No unforeseeable superseding event, such as suicide after a delayed cancer diagnosis, may break that chain. Juries increasingly award substantial noneconomic damages when older patients lose independence.
+
+**Punitive damages** are rare and punish reckless or ongoing neglect, such as severe pressure ulcers. Standard liability insurance policies ordinarily exclude punitive awards.
+
+<p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard p. 361–363</a> (Table 26-1)</p>
 
 ## The standard of care and clinical practice guidelines
 
-**What would reasonable care have required?** Traditionally a professional is held to the knowledge and skill ordinarily possessed by competent peers in similar circumstances, judged against a national rather than merely local peer standard, with a trend toward an objective "reasonableness" standard that may exceed customary practice, so common practice can fall below the legal standard (<a href="?chapter=26#p363">p363</a>). Expert testimony, professional codes of ethics, journal literature, textbooks, the Physician's Desk Reference (PDR) and package inserts, statutes or regulations, voluntary accreditation standards and clinical practice guidelines may all inform the court (<a href="?chapter=26#p363">p363</a>, Table 26-2).
+**Reasonable care may exceed common practice.** Clinicians are traditionally judged against the knowledge and skill of competent peers nationally rather than only locally. Courts increasingly apply an objective "reasonableness" standard, meaning customary practice can still fall below the legal standard.
 
-**Guidelines cut both ways.** The Institute of Medicine defines clinical practice guidelines (CPGs) as "systematically developed statements to assist practitioner and patient decisions about appropriate health care for specific clinical circumstances" (<a href="?chapter=26#p364">p364</a>). Courts increasingly admit properly validated guidelines as evidence for either side, and attorneys weigh guideline compliance or deviation when deciding whether to bring suit or settle (<a href="?chapter=26#p364">p364</a>). Departing from a relevant guideline **may be permissible** for a particular patient, but the clinician should **document the justification** (<a href="?chapter=26#p364">p364</a>).
+| Proof of the standard of care (8 sources) | Examples |
+| --- | --- |
+| Clinical expertise and ethics | Expert witness testimony, professional codes of ethics |
+| Medical literature and drug references | Peer-reviewed journals, textbooks, Physician's Desk Reference (PDR), package inserts |
+| Rules and formal standards | Statutes or regulations, voluntary accreditation standards, clinical practice guidelines (CPGs) |
+
+**Guidelines cut both ways.** The Institute of Medicine defines clinical practice guidelines (CPGs) as systematic statements guiding decisions in specific clinical settings. Courts admit validated guidelines as evidence for either side. Attorneys also weigh guideline adherence when deciding whether to sue or settle.
+
+Departing from a guideline may be permissible for an individual patient if you document the clinical justification. Similarly, the Choosing Wisely initiative promotes shared decisions about evidence-based, non-duplicative, necessary care.
+
+<p class="section-sources">Sources: <a href="?chapter=26#p363">Hazzard p. 363–364</a> (Table 26-2)</p>
 
 ## Informed consent
 
-**Valid consent is a conversation.** Informed consent is the legal component of shared decision-making and rests on the principle of autonomy; acting without effective consent creates civil liability, usually in negligence and in rare cases in battery (<a href="?chapter=26#p364">p364</a>). A decision is legally valid only if it is **voluntary**, **informed** and made by a **competent, capable decision maker** (<a href="?chapter=26#p364">p364</a>, Table 26-3). Explain the diagnosis or nature of the problem, the expected benefits, the reasonably foreseeable risks (how likely and how severe), reasonable alternatives with their risks and benefits, and the risks and benefits of refusing; the professional should also seriously consider disclosing complementary alternatives, cost implications, his own track record or financial incentives, and the level of medical uncertainty (<a href="?chapter=26#p365">p365</a>; Table 26-3, <a href="?chapter=26#p364">p364</a>). Elicit questions, check that the person understands, and document voluntary agreement or refusal; consent is a process, not merely a signed form.
+**Valid consent is a conversation.** Informed consent puts patient autonomy into shared decision-making. Treating without effective consent creates civil liability, usually in negligence and rarely in battery.
 
-**How much to disclose.** Two disclosure standards compete across legal systems: what a reasonable, prudent professional would disclose (medical custom) versus what would be material to a reasonable patient's decision (<a href="?chapter=26#p364">p364–365</a>).
+A valid decision requires three elements: it must be voluntary, informed, and made by a capable decision maker. Elicit questions, verify understanding, and document the discussion because consent is a process rather than a signature.
 
-**Implied and express consent.** Implied consent comes from a patient's behavior: the patient voluntarily submits to a routine, noninvasive, non-risky intervention such as a blood pressure measurement, in a way the professional can reasonably rely on. It is a different form of consent, not an exception to informed consent (<a href="?chapter=26#p365">p365</a>). Express consent (spoken or written) is more appropriate for intrusive or significantly risky interventions. Generally, **spoken express consent** is valid for routine care if voluntary, competent, and informed, while a separate signed form is used for intrusive or high-risk interventions (<a href="?chapter=26#p365">p365</a>). Israeli law sets its own forms of consent and a written-consent rule for listed treatments; see the Israeli consent section below. Emergency treatment when the patient cannot consent and no surrogate is available is not covered in this chapter.
+| Consent disclosure or standard | Details |
+| --- | --- |
+| Required disclosures | Diagnosis or problem, expected benefits, foreseeable risks (likelihood and severity), reasonable alternatives, and risks of refusal |
+| Consider also disclosing | Complementary alternatives, cost implications, clinician track record or financial incentives, and medical uncertainty |
+| Disclosure standards | Professional custom (reasonable practitioner) versus patient materiality (what a reasonable patient finds relevant) |
+
+**Implied and express consent.** Implied consent arises from behavior, such as extending an arm for blood pressure measurement. It is a valid form of consent rather than an exception. Express consent may be spoken for routine care or signed for intrusive or high-risk interventions.
+
+**Israeli written and non-consent rules.** Under Patient's Rights Law §§13–16, First Schedule treatments require written consent, and §16(a) allows appointing a proxy. Under §15(1), non-First-Schedule care may proceed without consent when the patient cannot consent. This exception applies only when no objection is known and surrogate consent is unobtainable.
+
+**Emergencies and refusal in Israel.** In a medical emergency under §15(3), First-Schedule care without consent requires three physicians unless urgency prevents that. When a refusing patient faces severe danger, an Ethics Committee may authorize care under §15(2). This requires expecting substantial clinical improvement and probable retroactive consent.
+
+<p class="section-sources">Sources: <a href="?chapter=26#p364">Hazzard p. 364–365</a> (Table 26-3); Israeli Patient's Rights Law (1996), §§13–16 & First Schedule</p>
 
 ## Decisional capacity
 
-**A choice others dislike can still be valid.** When the patient lacks adequate decisional capacity, the professional is not relieved of the duty to obtain informed consent but must work with a surrogate (<a href="?chapter=26#p365">p365</a>). Capacity assessment is a functional inquiry (Table 26-4): can the patient **communicate a choice**, give reasons for it, reason logically from factually accurate premises, appreciate that the risks and benefits apply personally, and grasp the practical implications of the choices (<a href="?chapter=26#p365">p365</a>)? Hazzard's chapter 10 groups the same abilities as four elements: understanding, appreciation, reasoning and expressing a choice (<a href="?chapter=10#p152">p152</a>).
+**A choice others dislike can still be valid.** When a patient lacks capacity, obtain informed consent from an authorized surrogate while keeping the patient involved. Capacity is a clinical judgment, whereas competence is a legal finding made by a court. Standard cognitive screening tests correlate poorly with decision-specific capacity.
 
-**Capacity belongs to one decision, at one time.** Judge capacity for the decision at hand, not globally or all-or-nothing; partial capacity with adequate support from family or friends is possible (<a href="?chapter=26#p365">p365</a>). Capacity may fluctuate with the time of day, day of the week, place, acute and transient illness, the people present and medication reactions; adjust what can be adjusted, such as the timing of drugs, and hold the discussion at the most lucid time (<a href="?chapter=26#p365">p365–366</a>). When impairment is fluctuating or reversible, decisions should be postponed if possible and revisited (Harrison 22e, p71). Capacity is a clinical judgment; competence is a legal finding made by a court (<a href="?chapter=10#p152">p152</a>; Harrison 22e, p3877). Standard tests of cognitive function correlate poorly with the capacity to consent to a specific intervention (Harrison 22e, p3877). If the patient cannot decide, identify an authorized surrogate and keep the patient involved as far as possible. For the Israeli rules, see [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker — §§14א–14ב](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07), [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10), and [guardianship in long-term hospitalization — Ministry of Health (MoH) circular 10/2006](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06).
+| Functional capacity assessment (5 questions) | What to evaluate |
+| --- | --- |
+| 1. Expressing a choice | Can the patient communicate a clear preference? |
+| 2. Explaining reasons | Can the patient state reasons for that choice? |
+| 3. Logical reasoning | Does the patient reason logically from factually accurate premises? |
+| 4. Personal appreciation | Does the patient appreciate that risks and benefits apply personally? |
+| 5. Practical grasp | Does the patient understand the practical implications of each option? |
+
+**Capacity belongs to one decision, at one time.** Judge capacity specifically rather than globally, recognizing that partial capacity with support is possible. Capacity fluctuates with time of day, acute illness, surroundings, people present, and medications. Hold discussions at the most lucid time, and defer non-urgent choices during reversible impairment like uremic confusion.
+
+**Israeli support and guardianship rules.** A court-appointed [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10) assistant helps an adult who can decide with support obtain and understand information. The assistant does not decide for an incapacitated person.
+
+An expert medical certificate follows [guardianship in long-term hospitalization (MoH circular 10/2006)](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06). Ministry of Health (MoH) rules allow specialists in geriatrics, psychiatry, neurology, family medicine, or internal medicine. See also [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
+
+<p class="section-sources">Sources: <a href="?chapter=26#p365">Hazzard p. 365–366</a> (Table 26-4), <a href="?chapter=10#p152">p. 152</a>; Harrison 22e, p. 71, 3877; MoH Circular 10/2006</p>
 
 ## Advance planning, surrogates and guardianship
 
-**Plan before incapacity.** While still capable, a person may execute instruments that delegate or direct future medical decisions; oral advance directives are theoretically legally valid, but written versions should be encouraged so that family and professionals respect them (<a href="?chapter=26#p366">p366</a>). A proxy directive names an agent; an instruction directive records treatment wishes. The two are not mutually exclusive and work best together, because the instruction directive helps the agent apply the patient's substituted judgment (<a href="?chapter=26#p366">p366</a>). Discuss goals in advance, document them and revisit them as illness changes.
+**Plan before incapacity.** Capable patients can combine a proxy directive (naming an agent) with an instruction directive (recording treatment wishes). Oral directives are theoretically valid, but written documents ensure families and clinicians honor them. Proxy instruments start immediately or at incapacity, and the patient must be notified to allow objection if capable.
 
-**Timing of proxy authority.** Health-care proxy instruments may be designed to take effect immediately or only upon documented incapacity, and the patient should be informed when proxy authority is activated so they can object if capable (<a href="?chapter=26#p366">p366</a>). For Israel's enduring power of attorney (*ייפוי כוח מתמשך*) and activation rules, see the Israeli context section below.
+**Substituted judgment guides surrogates.** Surrogates should apply substituted judgment rather than a generic best-interests standard. They must choose as the patient would based on the patient's known values. Still, even close relatives often fail to predict a patient's wishes accurately.
 
-**Who decides when there is no directive.** When no advance directive exists, statutory default surrogate rules govern who may consent (in Israel, the temporary medical decision maker; see the Israeli context section below). The modern standard for any surrogate is **substituted judgment** whenever realistically feasible: the choice the patient would make from his own known preferences and values, in place of the older best-interests view (<a href="?chapter=26#p366">p366</a>). Many proxies, even close relatives, cannot accurately predict what the patient would have wanted (Harrison 22e, p88).
+Court guardianship is a last resort when no lawful surrogate exists or families irreconcilably disagree. Pursue guardianship only after exhausting mediation or institutional ethics consultation.
 
-**Guardianship is the last resort.** Court **guardianship** (conservatorship) gives decision-making power to a single surrogate and may be advisable when no lawful surrogate route exists or the family strongly and irreconcilably disagrees, but it should not be started unless and until less formal approaches, such as **mediation** or an **institutional ethics committee** or ethics consultation service, have been exhausted (<a href="?chapter=26#p366">p366</a>).
+| Israeli instrument | Scope and signing | Activation and limits |
+| --- | --- | --- |
+| Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activated via Administrator General (~3 business days; urgent hospital exception); agent not paid caregiver (unless relative) |
+| Medical power of attorney (*ייפוי כוח רפואי*) | Health matters only; signed before one physician, social worker, nurse, psychologist, or lawyer | Valid for medical decisions when patient loses capacity |
+| Temporary decision-maker (*מקבל החלטות זמני*) | Urgent non-psychiatric medical care (§§14א–14ג, 2024) | Suspended 24 hours by intent to seek guardianship; excluded from Dying Patient Act (§57) |
+| Court guardianship (§§33–35א) | Appointed only when no enduring power of attorney or less restrictive option suffices | Advance directives (§35א) signed before a lawyer; excluded from Dying Patient Act (§57) |
 
-**Actionable end-of-life orders.** Converting a seriously ill patient's wishes into clear, actionable medical orders makes them substantially more likely to be honored than informal wishes alone (<a href="?chapter=26#p366">p366–367</a>). In Israel, these are governed by the advance medical directives and power of attorney of the Dying Patient Law (Hebrew section below; [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
+**Actionable end-of-life orders.** Clear medical orders make honoring a seriously ill patient's wishes far more likely than informal statements. In Israel, end-of-life directives and proxies are governed separately by the [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).
+
+<p class="section-sources">Sources: <a href="?chapter=26#p366">Hazzard p. 366–367</a>; Harrison 22e, p. 88; Israeli Legal Capacity and Guardianship Law §§32ב–35א; Patient's Rights Law §§14א–14ג; Dying Patient Act §57</p>
 
 ## Confidentiality and its exceptions
 
-**Privacy and safety can create competing duties.** Professionals owe patients a fiduciary duty to keep in confidence the sensitive information entrusted to them (<a href="?chapter=26#p367">p367</a>). The exceptions are patient permission (waiver), danger to others, mandatory or permissive reporting statutes and legal process (a court order), alongside routine sharing within the care team for treatment and operations (<a href="?chapter=26#p367">p367–368</a>, Table 26-5). Sharing relevant information within the care team is implicitly permitted and supports continuity—and **failures of communication among treating providers can themselves ground negligence claims**—while patient waivers also release information to payers, quality auditors and health care surrogates authorized to make decisions (<a href="?chapter=26#p367">p367</a>). Identify the recipient, purpose and legal basis before sharing.
+**Privacy and safety can create competing duties.** Clinicians owe a fiduciary duty of confidentiality, so verify the recipient, purpose, and legal basis first. Sharing relevant details within the care team is implicitly permitted to maintain continuity. In fact, communication failures among treating providers can themselves ground negligence claims.
 
-- Confidentiality may be outweighed to protect at-risk third parties, as when a patient with serious sensory or cognitive impairment insists on **continuing to drive** or keeps loaded firearms at home (<a href="?chapter=26#p367">p367</a>).
-- Statutes may mandate reporting reasonable suspicion of **elder mistreatment or neglect**, domestic violence, infectious diseases, and births and deaths (<a href="?chapter=26#p367">p367</a>); see Israel's mandatory duty to report harm to a helpless person in the Israeli context section below.
-- A judge's **court order** can compel release of confidential patient information; a subpoena, by contrast, is issued by the court clerk as an administrative, nondiscretionary matter (<a href="?chapter=26#p368">p368</a>).
+| Confidentiality exception (5 categories) | Clinical and legal application |
+| --- | --- |
+| 1. Care-team operations | Routine sharing among treating clinicians, payers, and quality auditors |
+| 2. Patient permission (waiver) | Release to authorized health-care surrogates or other named recipients |
+| 3. Danger to third parties | Severe sensory or cognitive impairment in an active driver; loaded firearms at home |
+| 4. Reporting statutes | Suspected elder mistreatment, domestic violence, infectious diseases, births, and deaths |
+| 5. Legal process | A judge's court order compels disclosure, unlike an administrative clerk subpoena |
 
-For the Israeli rules, see [elder-mistreatment procedure — MoH circular 22/2003](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12) and [driver health-reporting obligation — MoH circular 6/2023](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
+**Israeli statutory reporting duties.** Patient's Rights Law §20 defines the confidentiality exceptions. Penal Law §368D mandates reporting suspected harm to a helpless person. Follow the [elder-mistreatment procedure (MoH circular 22/2003)](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
+
+Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medical Institute for Road Safety (*מרב״ד*). Report whenever a condition impairs driving or risks sudden loss of control. See the [driver health-reporting obligation (MoH circular 6/2023)](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
+
+<p class="section-sources">Sources: <a href="?chapter=26#p367">Hazzard p. 367–368</a> (Table 26-5); Israeli Patient's Rights Law §20; Penal Law §368D; Traffic Ordinance §12B</p>
 
 ## Key numbers
 
-**Malpractice and the standard of care**
+### What the exam asked
 
-- **4** elements of a professional negligence claim (duty, breach, damage, causal link), each proved by a **preponderance of the evidence**, that is, more likely than not (<a href="?chapter=26#p362">p362</a>, Table 26-1).
-- Causation is proved to a **reasonable, not absolute,** degree of medical certainty (<a href="?chapter=26#p363">p363</a>).
-- **8** kinds of proof of reasonable care, from expert testimony to clinical practice guidelines (<a href="?chapter=26#p363">p363</a>, Table 26-2).
+- **2026:** Supported decision-maker receives medical info and aids capable adults, not incapacitated ones.
+- **2026:** Report chronic driving-impairing conditions (e.g., continuous oxygen) or sudden-incapacitation risks to *מרב״ד*.
+- **2026:** Enduring power of attorney requires filing an activation request and the attorney's signature.
+- **2025:** Medical power of attorney signs before clinician/social worker; enduring POA requires trained lawyer.
+- **2023:** Dementia with impaired judgment refusing driving cessation mandates *מרב״ד* reporting over confidentiality.
+- **2021:** Internal medicine specialists may complete guardianship medical certificates without geriatric consultation.
 
-**Consent and capacity**
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| ~3 business days | Typical Administrator General confirmation time to activate enduring POA | 2026 |
+| MMSE 21/30 | Dementia driver score with impaired judgment requiring *מרב״ד* report | 2023 |
+| >= 16 years | Minimum age for mandatory *מרב״ד* driving-safety reporting (Traffic §12B) | 2023 |
+| 5 specialties | Guardianship certificate: geriatrics, psychiatry, neurology, family, internal medicine | 2021 |
+| 4 elements | Malpractice proof (preponderance): duty, breach, damage, causation | — |
+| 5 questions | Functional capacity assessment domains (decision- and time-specific) | — |
+| 3 physicians | Signatures allowing emergency treatment without patient or surrogate consent | — |
+| 5 exceptions | Confidentiality exceptions (third-party danger, mandatory reporting, court order) | — |
+| 8 proof sources | Sources establishing standard of care in malpractice claims | — |
 
-- **3** elements of a legally valid medical decision: voluntary, informed, competent and capable decision maker (<a href="?chapter=26#p364">p364</a>, Table 26-3).
-- **5** questions of the functional assessment of capacity (<a href="?chapter=26#p365">p365</a>, Table 26-4); chapter 10 groups them as **4** elements (<a href="?chapter=10#p152">p152</a>).
-
-**Planning and confidentiality**
-
-- **5** exceptions to the duty of confidentiality (<a href="?chapter=26#p367">p367</a>, Table 26-5).
+<p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard p. 361–368</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-b057a2ce63d661c48b469edf,mcq-ecd64ab60c729ac9474151bc,mcq-7425037b62dd263eb00a7790,mcq-892e75ca458f60b67b249129,mcq-2a733ae05cc2358d92d04f65">Asked 6x · 2026, 2025, 2023, 2021</a></p>
 
 ## Israeli context
 
@@ -224,37 +295,99 @@ For the Israeli rules, see [elder-mistreatment procedure — MoH circular 22/200
 
 All six past questions test Israeli statutes and Ministry of Health instructions. The Israeli law is taught in the Israeli context section above: [December 2021 Q3](?chapter=bank&q=mcq-2a733ae05cc2358d92d04f65) · [June 2023 Q91](?chapter=bank&q=mcq-892e75ca458f60b67b249129) · [June 2025 Q91](?chapter=bank&q=mcq-7425037b62dd263eb00a7790) · [June 2026 Q46](?chapter=bank&q=mcq-ecd64ab60c729ac9474151bc) · [June 2026 Q85](?chapter=bank&q=mcq-b057a2ce63d661c48b469edf) · [June 2026 Q89](?chapter=bank&q=mcq-9976242ecf825d241593f4bd)
 
-<details class="study-self-check" data-check-key="26s:recall-1"><summary>Which four elements must a plaintiff prove in a professional negligence (malpractice) claim, and to what standard of proof?</summary><strong>Duty</strong>, <strong>breach</strong> of that duty, <strong>damage or injury</strong>, and a <strong>causal link</strong> between the breach and the injury, each proved by a <strong>preponderance of the evidence</strong> (more likely than not) (<a href="?chapter=26#p362">p362</a>).</details>
+<details class="study-self-check" data-check-key="26s:recall-1"><summary>Which four elements must a plaintiff prove in a professional negligence (malpractice) claim, and to what standard of proof?</summary>
 
-<details class="study-self-check" data-check-key="26s:recall-2"><summary>To what degree of certainty must causation be shown in a malpractice claim, and what can break the chain of causation?</summary>The plaintiff must persuade the jury to a <strong>reasonable (not absolute) degree of medical certainty</strong>. Besides showing "but for" causation, there must be <strong>no intervening, superseding (not reasonably foreseeable) force</strong>, such as the patient's own suicide in the chapter's example (<a href="?chapter=26#p363">p363</a>).</details>
+<strong>Duty, breach, injury, and causation—proved by preponderance of evidence</strong> (more likely than not)—demonstrate substandard care directly caused patient harm. (<a href="?chapter=26#p362">p362</a>)
 
-<details class="study-self-check" data-check-key="26s:recall-3"><summary>May a clinician deviate from a relevant clinical practice guideline (CPG) for a particular patient?</summary>Deviations from relevant CPGs <strong>may be permissible</strong> for particular patients, but the clinician should <strong>document the justification</strong> for the deviation; courts increasingly admit validated guidelines as evidence for either side (<a href="?chapter=26#p364">p364</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="26s:recall-4"><summary>Which three elements must be present for a patient's medical decision to be legally valid?</summary>The decision must be <strong>voluntary</strong>, <strong>informed</strong>, and made by a <strong>competent, capable decision maker</strong> (<a href="?chapter=26#p364">p364</a>).</details>
+<details class="study-self-check" data-check-key="26s:recall-2"><summary>To what degree of certainty must causation be shown in a malpractice claim, and what can break the chain of causation?</summary>
 
-<details class="study-self-check" data-check-key="26s:recall-5"><summary>What are the two competing standards for how much information must be disclosed for informed consent?</summary>The <strong>reasonable professional</strong> (medical custom) standard requires what a reasonable, prudent professional would disclose; the <strong>materiality</strong> (patient orientation) standard requires information that might make a difference to the decision of a <strong>reasonable patient</strong> (<a href="?chapter=26#p364">p364–365</a>).</details>
+<strong>Reasonable (not absolute) medical certainty</strong>; an unforeseeable, superseding force (e.g., suicide) breaks "but for" causation because it independently causes the injury. (<a href="?chapter=26#p363">p363</a>)
 
-<details class="study-self-check" data-check-key="26s:recall-6"><summary>Is spoken express consent legally adequate, and when should a separate signed form be considered?</summary>Under general consent principles, <strong>spoken express consent is legally adequate</strong>—except where statutes or accreditation rules require writing—if given voluntarily, competently, and with sufficient information; for <strong>particularly intrusive or risky interventions</strong>, consider a separate signed form in addition to a progress note (<a href="?chapter=26#p365">p365</a>). Israeli law requires written consent for First Schedule treatments under the Patient's Rights Law (see the Israeli consent section).</details>
+</details>
 
-<details class="study-self-check" data-check-key="26s:recall-7"><summary>What five questions make up the functional assessment of decisional capacity?</summary>Can the person <strong>communicate a decision</strong>; <strong>give reasons</strong> for it; are the reasons <strong>logical and factually accurate</strong>; do they <strong>appreciate</strong> that the risks and benefits apply to them; and do they <strong>comprehend the practical implications</strong>. Capacity is judged on a <strong>decision-specific</strong> basis and may fluctuate (<a href="?chapter=26#p365">p365</a>).</details>
+<details class="study-self-check" data-check-key="26s:recall-3"><summary>May a clinician deviate from a relevant clinical practice guideline (CPG) for a particular patient?</summary>
 
-<details class="study-self-check" data-check-key="26s:recall-8"><summary>What is the modern standard for surrogate decision-making, and what did it replace?</summary>The modern approach is <strong>substituted judgment</strong> whenever realistically feasible: the surrogate makes the decision <strong>the patient would make</strong> from the patient's own preferences and values, replacing the older <strong>best interests</strong> standard (<a href="?chapter=26#p366">p366</a>).</details>
+<strong>Yes, with documented clinical justification</strong>; individualized care may warrant departing from guidelines, though validated CPGs are increasingly admitted as evidence for either side. (<a href="?chapter=26#p364">p364</a>)
 
-<details class="study-self-check" data-check-key="26s:recall-9"><summary>When family members irreconcilably disagree about an incapacitated patient's care, what should be tried before starting court guardianship?</summary>Guardianship should not be started unless and until <strong>less formal approaches</strong>, such as <strong>mediation</strong> or <strong>consultation with an institutional ethics committee</strong> or ethics consultation service, have been exhausted (<a href="?chapter=26#p366">p366</a>).</details>
+</details>
 
-<details class="study-self-check" data-check-key="26s:recall-10"><summary>In which driving or firearm situation may the duty of confidentiality be outweighed by danger to others?</summary>Confidentiality may be outweighed when a patient with <strong>serious sensory or cognitive impairments insists on continuing to drive</strong>, or keeps <strong>loaded firearms</strong> at home (<a href="?chapter=26#p367">p367</a>).</details>
+<details class="study-self-check" data-check-key="26s:recall-4"><summary>Which three elements must be present for a patient's medical decision to be legally valid?</summary>
 
-<details class="study-self-check" data-check-key="26s:recall-11"><summary>What is the modern ethical and legal standard a health-care surrogate should apply when making decisions for an incapacitated patient?</summary><strong>Substituted judgment</strong> whenever realistically feasible—making the choice the patient would make based on their known preferences and values—in place of the older best-interests standard (<a href="?chapter=26#p366">p366</a>).</details>
+<strong>Voluntary, informed, and made by a competent, capable patient</strong>; lacking any of these three elements renders medical consent or refusal legally invalid. (<a href="?chapter=26#p364">p364</a>)
 
-<details class="study-self-check" data-check-key="26s:recall-12"><summary>Is capacity the same as competence, and does a low cognitive screening score settle capacity?</summary>No. <strong>Capacity</strong> is a clinical, decision-specific judgment; <strong>competence</strong> is a legal finding made by a court (<a href="?chapter=10#p152">p152</a>). Standard cognitive tests <strong>correlate poorly</strong> with the capacity to consent to a specific intervention (Harrison 22e, p3877).</details>
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-5"><summary>What are the two competing standards for how much information must be disclosed for informed consent?</summary>
+
+<strong>Reasonable professional (medical custom) and materiality (patient orientation) standards</strong>: what a prudent professional discloses versus what influences a reasonable patient's decision. (<a href="?chapter=26#p364">p364–365</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-6"><summary>Is spoken express consent legally adequate, and when should a separate signed form be considered?</summary>
+
+<strong>Yes, if voluntary, competent, and informed</strong>, unless law or accreditation requires writing (e.g., First Schedule); use signed forms for intrusive, risky interventions. (<a href="?chapter=26#p365">p365</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-7"><summary>What five questions make up the functional assessment of decisional capacity?</summary>
+
+<strong>Communicate a decision, give reasons, show logical/factual accuracy, appreciate personal risks/benefits, and comprehend practical implications</strong>; capacity is decision-specific and fluctuates. (<a href="?chapter=26#p365">p365</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-8"><summary>What is the modern standard for surrogate decision-making, and what did it replace?</summary>
+
+<strong>Substituted judgment, replacing the best interests standard</strong>; when feasible, surrogates choose as the patient would based on the patient's own values and preferences. (<a href="?chapter=26#p366">p366</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-9"><summary>When family members irreconcilably disagree about an incapacitated patient's care, what should be tried before starting court guardianship?</summary>
+
+<strong>Exhaust less formal approaches—mediation or ethics committee consultation</strong>—before starting guardianship, reserving court intervention only when institutional conflict resolution fails. (<a href="?chapter=26#p366">p366</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-10"><summary>In which driving or firearm situation may the duty of confidentiality be outweighed by danger to others?</summary>
+
+<strong>Insisting on driving with serious sensory/cognitive impairment, or keeping loaded firearms at home</strong>; preventing foreseeable danger to others may outweigh confidentiality. (<a href="?chapter=26#p367">p367</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-11"><summary>What is the modern ethical and legal standard a health-care surrogate should apply when making decisions for an incapacitated patient?</summary>
+
+<strong>Substituted judgment whenever realistically feasible</strong>, replacing the best-interests standard by choosing what the patient would decide from known preferences and values. (<a href="?chapter=26#p366">p366</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-12"><summary>Is capacity the same as competence, and does a low cognitive screening score settle capacity?</summary>
+
+<strong>No to both</strong>: capacity is clinical and decision-specific (competence is judicial), and cognitive screening tests correlate poorly with consent capacity. (<a href="?chapter=10#p152">p152</a>)
+
+</details>
+
+
+
+<details class="study-self-check" data-check-key="26s:recall-13"><summary>What distinguishes implied consent from express consent, and is implied consent an exception to informed consent?</summary>
+
+<strong>Implied consent is valid consent, not an exception</strong>, reflecting voluntary submission to routine, noninvasive care; express (spoken/written) consent covers intrusive, significantly risky care. (<a href="?chapter=26#p365">p365</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-14"><summary>What is the legal difference between a court order and a subpoena for releasing confidential medical records?</summary>
+
+<strong>A court order is judge-issued and compels release</strong>, whereas a subpoena is issued administratively by a court clerk without judicial discretion. (<a href="?chapter=26#p368">p368</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="26s:recall-15"><summary>Why is inter-provider communication within the care team legally critical even alongside confidentiality duties?</summary>
+
+<strong>Team sharing is implicitly permitted, and communication failures risk negligence liability</strong>; sharing relevant data ensures care coordination and continuity while preventing patient harm. (<a href="?chapter=26#p367">p367</a>)
+
+</details>
 
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<details class="study-self-check" data-check-key="26s:recall-13"><summary>What distinguishes implied consent from express consent, and is implied consent an exception to informed consent?</summary><strong>Implied consent</strong> arises from voluntary submission to a routine, noninvasive, non-risky act (such as a blood pressure check) and is a <strong>form of consent—not an exception</strong>; express (spoken or written) consent applies to intrusive or significantly risky care (<a href="?chapter=26#p365">p365</a>).</details>
-
-<details class="study-self-check" data-check-key="26s:recall-14"><summary>What is the legal difference between a court order and a subpoena for releasing confidential medical records?</summary>A <strong>court order</strong> is issued by a judge and compels release, whereas a <strong>subpoena</strong> is issued administratively by a court clerk without judicial discretion (<a href="?chapter=26#p368">p368</a>).</details>
-
-<details class="study-self-check" data-check-key="26s:recall-15"><summary>Why is inter-provider communication within the care team legally critical even alongside confidentiality duties?</summary>Sharing relevant patient data within the care team is implicitly permitted for coordination and continuity, and <strong>failures of communication among treating providers may ground negligence liability claims when harm results</strong> (<a href="?chapter=26#p367">p367</a>).</details>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -262,15 +395,13 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 <h3 id="hams-ch24">Ham's chapter 24: Driving</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Assessing the older driver</strong></p>
 <ul>
-<li>Older drivers' crashes come more from slowed processing, inattention or medical events (hypoglycemia, seizure, syncope) than from speed or alcohol. <span class="hams-cite">(Ham's p. 244)</span></li>
-<li>Ask about driving at every visit (the conversation itself is linked to fewer crashes); age alone is not a red flag. Visual field loss (in <strong>18%–30%</strong> over <strong>70</strong>) and reduced contrast sensitivity matter more than acuity, and cataract removal lowers crashes. Limited neck movement and taking <strong>9 seconds</strong> or more to walk <strong>3 m (10 ft)</strong> and back predict poor driving, whereas muscle strength does not. <span class="hams-cite">(Ham's p. 245)</span></li>
-<li>Crash risk by condition: odds ratio <strong>1.2–2.0</strong> (slight to moderate) with cardiovascular or cerebrovascular disease, brain injury, depression, diabetes, musculoskeletal and visual disorders; moderately high (<strong>2–5</strong> or more) with alcohol misuse, dementia, epilepsy, schizophrenia and obstructive sleep apnoea. Driving should be paused after seizures or severe hypoglycemia needing outside help until medical clearance per local licensing rules. <span class="hams-cite">(Ham's p. 246)</span></li>
-<li>Several medicines or unsafe substances raised crash risk <strong>1.43</strong>-fold and three or more driving-impairing drugs <strong>1.87</strong>-fold; two or more CNS-active drugs were linked to <strong>7.99</strong> times the risk in a trauma cohort. Advise about driving before every hospital or emergency discharge, especially after infarction, stroke, brain injury, syncope, hypoglycemia, delirium or a new sedative or opioid. <span class="hams-cite">(Ham's p. 246)</span></li>
+<li>Older drivers' crashes stem mainly from slowed processing, inattention, or medical events (hypoglycemia, seizure, syncope) rather than speed or alcohol. <span class="hams-cite">(Ham's p. 244)</span></li>
+<li>Ask about driving at every visit; age alone is not a red flag. Visual field loss (<strong>18%–30%</strong> over age <strong>70</strong>) and reduced contrast sensitivity predict crashes better than acuity, and cataract removal reduces risk. Limited neck rotation and taking <strong>9 seconds</strong> or more to walk <strong>3 m (10 ft)</strong> and back predict poor driving. <span class="hams-cite">(Ham's p. 245)</span></li>
+<li>Crash odds ratios reach <strong>2–5</strong> or higher with dementia, epilepsy, alcohol misuse, schizophrenia, and obstructive sleep apnea (<strong>1.2–2.0</strong> with cardiovascular or cerebrovascular disease, diabetes, depression, visual, or musculoskeletal disorders). Pause driving after seizures or severe hypoglycemia needing outside help until medical clearance. <span class="hams-cite">(Ham's p. 246)</span></li>
+<li>Taking three or more driving-impairing drugs raises crash risk <strong>1.87</strong>-fold (<strong>7.99</strong>-fold for two or more central nervous system-active drugs). Counsel about driving before discharge after infarction, stroke, brain injury, syncope, hypoglycemia, delirium, or a new sedative or opioid. <span class="hams-cite">(Ham's p. 246)</span></li>
 </ul>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Stopping driving and reporting</strong></p>
 <ul>
-<li>Stopping driving is linked to cognitive decline, depressive symptoms and earlier entry to long-term care, so plan transport early. <span class="hams-cite">(Ham's p. 248)</span></li>
-<li>With a reluctant driver, learn the reasons first (a caregiver who drives a spouse needs other transport arranged), then follow the local reporting rules. For a patient without capacity, involve caregivers and remove keys or car; seek guardianship only as a last resort. <span class="hams-cite">(Ham's p. 250)</span></li>
-<li>In a Canadian survey about <strong>75%</strong> of physicians felt reporting an unsafe driver was a conflict of interest that hurt the relationship, yet <strong>72.4%</strong> agreed that the legal duty to report should rest with physicians. <span class="hams-cite">(Ham's p. 248)</span></li>
+<li>With reluctant drivers, explore barriers first (such as a caregiver driving a spouse) and follow reporting rules. If capacity is lacking, involve caregivers to remove keys or the car; use guardianship only as a last resort. <span class="hams-cite">(Ham's p. 250)</span></li>
 </ul>
 </div>

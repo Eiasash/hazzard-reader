@@ -874,8 +874,7 @@
       "file": "hazzard8e_ch27_perioperative_care_evaluation_and_management.md",
       "kind": "chapter",
       "description": "Lane-reviewed 29 Nov. Preoperative risk assessment, organ-system vulnerabilities, interdisciplinary planning and postoperative management",
-      "markUnits": "data/mark-units/27.json",
-      "hamsNotes": true
+      "markUnits": "data/mark-units/27.json"
     },
     {
       "number": "53",
@@ -1771,8 +1770,7 @@
       "file": "hazzard8e_ch17_community_based_long_term_services_and_support_and_home_based_medical_care.md",
       "kind": "chapter",
       "markUnits": "data/mark-units/17.json",
-      "textLayout": "data/chapter-layout/17.json",
-      "hamsNotes": true
+      "textLayout": "data/chapter-layout/17.json"
     },
     {
       "number": "17s",
@@ -1797,7 +1795,8 @@
       "file": "hazzard8e_ch14_study.md",
       "kind": "study",
       "markUnits": "data/mark-units/14s.json",
-      "drillCount": 15
+      "drillCount": 15,
+      "textLayout": "data/chapter-layout/14s.json"
     },
     {
       "number": "12",

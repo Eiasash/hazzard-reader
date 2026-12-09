@@ -6,151 +6,345 @@ Separate true muscle weakness from pain-limited stiffness, localize proximal ver
 
 ## Evaluating muscle weakness in older adults
 
-Most primary myopathies in older people present with **symmetric proximal** (shoulder and hip girdle) weakness that impairs activities of daily living (ADLs), instrumental activities of daily living (IADLs), balance, and gait (<a href="?chapter=100#p1589">p1589</a>). Acquired causes include autoimmune, endocrine/metabolic, drug- or toxin-induced, amyloid, infectious, and cancer-related myopathies; inherited causes include late-onset muscular dystrophies, metabolic myopathies, and channelopathies (<a href="?chapter=100#p1589">p1589</a>, <a href="?chapter=100#p1591">p1591</a>).
+### Clinical presentation
 
-**History and physical examination.** Grade individual muscle strength on the Medical Research Council (MRC) scale of **0 to 5**; a healthy older adult should sustain contraction against full resistance for **2 to 4 seconds** (<a href="?chapter=100#p1589">p1589</a>–<a href="?chapter=100#p1590">1590</a>). Functional tests such as rising from a chair without arms (**5 to 10** repetitions) or squatting may be difficult even in healthy older adults (<a href="?chapter=100#p1590">p1590</a>). Distribution narrows the cause: symmetric proximal weakness with a normal neurologic examination points to myopathy, whereas **distal**, **distal plus proximal**, or **asymmetric** weakness suggests a neuropathic disorder (motor neuron disease, polyneuropathy, myasthenia gravis) or **inclusion body myositis (IBM)** (<a href="?chapter=100#p1590">p1590</a>). Muscle pain and tenderness are uncommon in primary myopathies and instead point to polymyalgia rheumatica (PMR), fibromyalgia, or regional musculoskeletal disorders (such as rotator cuff tendinopathy or bursitis) (<a href="?chapter=100#p1589">p1589</a>–<a href="?chapter=100#p1590">1590</a>).
+Most primary myopathies in older adults cause **symmetric proximal** shoulder and hip girdle weakness. This weakness impairs activities of daily living (ADLs), instrumental activities of daily living (IADLs), balance, and gait.
 
-**Laboratory markers.** Exclude electrolyte disturbances (sodium, potassium, calcium, magnesium, phosphorus), organ failure, and rhabdomyolysis, and measure muscle enzymes—primarily **creatine kinase (CK)** and **aldolase**, and secondarily aspartate aminotransferase (AST), alanine aminotransferase (ALT), and lactate dehydrogenase (LDH) (<a href="?chapter=100#p1590">p1590</a>–<a href="?chapter=100#p1591">1591</a>). Although muscle CK and aldolase activity per unit DNA declines with age, an elevated CK in adults **older than 65 years** with histologically proven myopathy retained the same diagnostic accuracy as in younger adults in two retrospective studies (<a href="?chapter=100#p1590">p1590</a>).
+Myopathy causes fall into two broad groups:
+- **Acquired:** autoimmune, endocrine, metabolic, drug- or toxin-induced, amyloid, infectious, and cancer-related myopathies.
+- **Inherited:** late-onset muscular dystrophies, metabolic myopathies, and channelopathies.
 
-**Electromyography (EMG) and aging pitfalls.** **Motor unit action potential (MUAP) duration** best separates myopathy (**decreases**) from neuropathy (**increases**); myopathic MUAPs are **short-duration, small-amplitude, and polyphasic** (<a href="?chapter=100#p1590">p1590</a>). Active inflammatory myopathy adds increased needle insertional activity and spontaneous activity (**fibrillation potentials** and **positive sharp waves**) (<a href="?chapter=100#p1590">p1590</a>–<a href="?chapter=100#p1591">1591</a>). Normal aging and **cool limbs** (common from circulatory insufficiency and reduced subcutaneous fat) slightly prolong MUAP duration and increase polyphasic potentials (and cool limbs reduce spontaneous activity), **but active-degeneration potentials (fibrillations and positive sharp waves) are not seen with aging alone** (<a href="?chapter=100#p1591">p1591</a>). EMG helps select a biopsy target, **but never biopsy a muscle that recently underwent EMG** (<a href="?chapter=100#p1591">p1591</a>).
+### Examination and laboratory markers
 
-**Skeletal muscle imaging and muscle biopsy.** Magnetic resonance imaging (MRI) visualizes large muscle areas for edema, inflammation, fibrosis, and calcification, reducing biopsy sampling error, although MRI cannot reliably distinguish myositis from rhabdomyolysis, muscular dystrophy, or metabolic myopathy; skeletal muscle ultrasound is less costly and faster but operator-dependent (<a href="?chapter=100#p1591">p1591</a>). Muscle biopsy is often required to establish a specific diagnosis (selecting a mildly to moderately weak muscle—for example, MRC grade 4/5—to avoid end-stage sampling) (<a href="?chapter=100#p1591">p1591</a>, <a href="?chapter=100#p1594">p1594</a>). Normal aging biopsy findings include **type II fiber atrophy**, type II satellite cell loss, neurogenic changes (fiber type grouping, angular atrophic and targetoid fibers), and mitochondrial changes (ragged red fibers and cytochrome c oxidase [COX]-negative fibers with increased succinate dehydrogenase [SDH] activity); specimens from adults **older than 70 years** may also show necrosis, cytoplasmic bodies, ring-fibers, and increased central nuclei (<a href="?chapter=100#p1591">p1591</a>). Even so, biopsy diagnostic accuracy for inflammatory myopathy in patients **aged 65 years and older** approximates that in younger adults (<a href="?chapter=100#p1591">p1591</a>).
+**History and physical examination** start with grading muscle strength on the Medical Research Council (MRC) scale from 0 to 5. Healthy older adults sustain contraction against full resistance for 2 to 4 seconds. Rising from a chair without arms for 5 to 10 repetitions, or squatting, may be difficult. Symmetric proximal weakness with a normal neurologic examination points to myopathy.
+
+Weakness that is distal, distal plus proximal, or asymmetric suggests a neuropathic disorder or inclusion body myositis (IBM). Neuropathic mimics include motor neuron disease, polyneuropathy, and myasthenia gravis. Muscle pain and tenderness are uncommon in primary myopathies. Instead, pain suggests polymyalgia rheumatica (PMR), fibromyalgia, rotator cuff tendinopathy, or bursitis.
+
+**Laboratory testing** first excludes organ failure, rhabdomyolysis, and electrolyte disturbances. Check sodium, potassium, calcium, magnesium, and phosphorus. Primary muscle enzymes are creatine kinase (CK) and aldolase. Secondary markers include aspartate aminotransferase (AST), alanine aminotransferase (ALT), and lactate dehydrogenase (LDH).
+
+Muscle CK and aldolase activity per unit deoxyribonucleic acid (DNA) declines with age. Still, in two retrospective studies, an elevated CK kept equal diagnostic accuracy in adults older than 65 years.
+
+### Electromyography, imaging, and biopsy
+
+**Motor unit action potential (MUAP) duration** best separates myopathy (decreased) from neuropathy (increased). Myopathic MUAPs are short-duration, small-amplitude, and polyphasic. Active myositis adds increased insertional activity, fibrillations, and positive sharp waves.
+
+Normal aging and cool limbs slightly prolong MUAP duration and increase polyphasia. Cool limbs also reduce spontaneous activity. Aging alone never causes fibrillations or positive sharp waves. Electromyography (EMG) guides biopsy site selection, yet never biopsy a muscle recently tested by EMG.
+
+**Muscle magnetic resonance imaging (MRI)** maps large regions for edema, inflammation, fibrosis, and calcification to reduce sampling error. However, MRI cannot separate myositis from rhabdomyolysis or dystrophy. Skeletal muscle ultrasound is faster and less costly, though it is operator-dependent.
+
+Biopsy should target a mildly to moderately weak muscle, such as MRC grade 4 of 5. This avoids end-stage tissue. Biopsy diagnostic accuracy for inflammatory myopathy at age 65 years and older approximates that in younger adults.
+
+| Modality | Myopathic or inflammatory finding | Normal aging pitfall |
+| :--- | :--- | :--- |
+| Serum enzymes | Elevated CK and aldolase (AST, ALT, LDH secondary) | Enzyme per unit DNA falls, yet elevated CK retains accuracy >65 years |
+| EMG | Short, small, polyphasic MUAPs; fibrillations and positive sharp waves | Slightly prolonged MUAPs and polyphasia; never causes active denervation potentials |
+| Muscle biopsy | Inflammation, fiber necrosis, or disease-specific inclusions | >70 years: type II fiber atrophy, type II satellite-cell loss, neurogenic grouping, ragged red or cytochrome c oxidase (COX)-negative fibers with high succinate dehydrogenase (SDH) activity, necrosis, cytoplasmic bodies, ring-fibers, central nuclei |
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589–1591</a>, <a href="?chapter=100#p1594">p. 1594</a></p>
 
 ## Idiopathic inflammatory myopathies
 
-Idiopathic inflammatory myopathies (IIMs) are the most common cause of primary myopathy in older people (<a href="?chapter=100#p1592">p1592</a>). The **2017 European League Against Rheumatism (EULAR)/American College of Rheumatology (ACR)** criteria combine up to **16** clinical, serologic, and biopsy variables to classify adult IIM as definite (≥90% probability), probable (≥55% probability; recommended classification cutoff), or possible (≥50% to <55%) (<a href="?chapter=100#p1592">p1592</a>).
+Idiopathic inflammatory myopathies (IIMs) are the most common cause of primary myopathy in older adults. The **2017 European League Against Rheumatism (EULAR)/American College of Rheumatology (ACR) criteria** combine up to 16 clinical, serologic, and biopsy variables. Definite adult IIM requires 90% or greater probability, and probable IIM requires 55% or greater. The recommended classification cutoff is 55% or greater, while possible IIM spans 50% to under 55%.
 
 ### Dermatomyositis and myositis-specific autoantibodies
 
-Classic **dermatomyositis (DM)** presents with subacute **symmetric proximal weakness**, elevated muscle enzymes, and characteristic cutaneous signs: **Gottron papules** (erythematous-to-violaceous papules symmetrically over the dorsal aspects of metacarpophalangeal [MCP] and interphalangeal [IP] joints; printed as `[orsal]` *[sic — dorsal]*), **heliotrope eruption** (periorbital erythema with or without eyelid edema), facial erythema, **shawl, holster, and V-signs** (poikiloderma), and **nail-fold abnormalities** (cuticular hypertrophy, periungual erythema, dilated or dropped-out capillary loops) (<a href="?chapter=100#p1592">p1592</a>–<a href="?chapter=100#p1593">1593</a>). Skin or lung disease may precede weakness (<a href="?chapter=100#p1593">p1593</a>). **Interstitial lung disease (ILD)** occurs in **20% to 80%** of DM patients; evaluate cardiopulmonary symptoms with pulmonary function tests (including maximal inspiratory and expiratory pressures), high-resolution chest computed tomography (CT), and cardiac MRI when early myocardial involvement (arrhythmia, heart failure, myocarditis, pericarditis, fibrosis) is suspected despite a normal echocardiogram (<a href="?chapter=100#p1593">p1593</a>).
+Classic **dermatomyositis (DM)** causes subacute symmetric proximal weakness, elevated muscle enzymes, and characteristic skin findings. Pathognomonic cutaneous lesions are Gottron papules and a heliotrope eruption. Skin or lung disease may precede muscle weakness.
 
-**Key autoantibody phenotypes** (<a href="?chapter=100#p1592">p1592</a>–<a href="?chapter=100#p1593">1593</a>):
-- **Anti-Mi-2** (**5%–30%** of IIMs): classical DM, often sudden onset, milder muscle disease, generally without ILD or malignancy, good treatment response.
-- **Anti-p155/140 (transcriptional intermediary factor 1-gamma [TIF1-γ])** (**15%–25%** adult DM; **40%–75%** of cancer-associated DM): **cancer-associated myositis (CAM)** and severe cutaneous disease.
-- **Anti-MDA5 (anti-CADM-140)** (**50%** of clinically amyopathic DM [CADM] in Hazzard; up to 65% in Harrison 22e): **CADM** (estimated pre-2017 incidence **0.2 per 100,000** persons/year, higher in women; note Table 100-2's footnote on p. 1592 misprints CADM as "cancer-associated dermatomyositis" *[sic — clinically amyopathic dermatomyositis]*), **rapidly progressive interstitial pneumonia**, diffuse hair loss, panniculitis, oral ulcers, and digital pulp or periungual ulcers.
-- **Anti-NXP-2 (anti-MJ)** (<5% adult; 25% juvenile DM): calcinosis (and distal weakness, dysphagia, and cancer in Harrison 22e).
-- **Anti-SAE** (5%): adult DM, may present with CADM first.
+- **Gottron papules:** erythematous-to-violaceous papules over dorsal metacarpophalangeal (MCP) and interphalangeal (IP) joints.
+- **Heliotrope eruption:** periorbital erythema with or without eyelid edema.
+- **Other skin and nail signs:** facial erythema, poikiloderma (shawl, holster, and V-signs), cuticular hypertrophy, periungual erythema, and dilated or dropped-out capillaries.
 
-**Biopsy and malignancy in DM.** Muscle biopsy shows capillary injury with **membrane attack complex (MAC)** deposition around small vessels (earliest finding in Hazzard), **perifascicular atrophy**, and perimysial/perivascular mononuclear inflammation (<a href="?chapter=100#p1593">p1593</a>). While Hazzard p. 1593 lists CD4+ T cells and calls increased major histocompatibility complex (MHC) class I expression "pathognomonic" for PM/DM, Harrison 22e (pp. 2910–2912) clarifies that the DM infiltrate consists primarily of **macrophages, B cells, and CD4+ plasmacytoid dendritic cells** driven by **type I interferon (IFN-β)** signaling, that **myxovirus resistance protein A (MxA)** staining is more sensitive and highly specific for DM, and that MHC class I upregulation is **not strictly pathognomonic** because it also occurs in antisynthetase syndrome, necrotizing myopathy, and inclusion body myositis. Approximately **15%** (up to 15%) of adult DM patients—especially those **older than 40 years**—have or will develop an internal malignancy (**ovarian, lung, pancreatic, stomach, and colorectal cancer**); Hazzard recommends completing age- and sex-appropriate health-maintenance screening plus targeted evaluation of abnormal symptoms or examination findings (<a href="?chapter=100#p1593">p1593</a>).
+**Interstitial lung disease (ILD)** occurs in 20% to 80% of patients with DM. Evaluate cardiopulmonary symptoms with pulmonary function tests (including maximal inspiratory and expiratory pressures) and high-resolution chest computed tomography (CT). Order cardiac MRI when early myocardial involvement is suspected despite a normal echocardiogram. Myocardial disease includes arrhythmia, heart failure, myocarditis, pericarditis, or fibrosis.
+
+| Autoantibody | Frequency | Key clinical phenotype |
+| :--- | :--- | :--- |
+| Anti-Mi-2 | 5%–30% of IIMs | Classical DM, sudden onset, milder muscle disease, rare ILD or cancer, good treatment response |
+| Anti-p155/140 (transcriptional intermediary factor 1-gamma [TIF1-γ]) | 15%–25% of adult DM; 40%–75% of cancer-associated DM | Cancer-associated myositis (CAM) and severe cutaneous disease |
+| Anti-melanoma differentiation-associated protein 5 (anti-MDA5 / anti-CADM-140) | 50% of clinically amyopathic DM (CADM) | CADM (incidence 0.2 per 100,000/year, higher in women), rapidly progressive interstitial pneumonia, alopecia, panniculitis, oral and digital ulcers |
+| Anti-nuclear matrix protein 2 (anti-NXP-2 / anti-MJ) | <5% of adult DM; 25% of juvenile DM | Calcinosis |
+| Anti-small ubiquitin-like modifier activating enzyme (anti-SAE) | 5% | Adult DM; may present with CADM first |
+
+**Biopsy and malignancy in DM.** Capillary injury with membrane attack complex (MAC) deposition around small vessels is the earliest biopsy finding. Biopsy also shows perifascicular atrophy and perimysial or perivascular CD4+ T-cell inflammation. Hazzard calls increased major histocompatibility complex (MHC) class I expression pathognomonic for polymyositis (PM) and DM. About 15% of adult DM patients, especially past age 40, develop ovarian, lung, pancreatic, stomach, or colorectal cancer; perform age-appropriate screening and targeted evaluation.
+
+> Current practice (not the book): DM infiltrates hold mainly macrophages, B cells, and interferon beta (IFN-β)-driven CD4+ plasmacytoid dendritic cells. Myxovirus resistance protein A (MxA) staining is more specific than MHC class I, which rises in other myopathies.
 
 ### Polymyositis, immune-mediated necrotizing myopathy, and antisynthetase syndrome
 
-- **Polymyositis (PM)** was historically used for all IIMs without DM rash or sporadic IBM, but lacks a unique clinical phenotype and is frequently misdiagnosed (actual IBM, immune-mediated necrotizing myopathy [IMNM], antisynthetase syndrome, overlap myositis, muscular dystrophy, or toxic/endocrine myopathy); isolated PM is rare and may become obsolete (<a href="?chapter=100#p1593">p1593</a>).
-- **Immune-mediated necrotizing myopathy (IMNM)** (distinguished from PM in 2004) shows **necrotic and regenerating myofibers with minimal inflammatory infiltrate** (CD8+ T cells and macrophages when present), multifocal sarcolemmal MHC class I, and **consistently absent MHC class II** (<a href="?chapter=100#p1593">p1593</a>–<a href="?chapter=100#p1594">1594</a>). About **20%** are seronegative. **Anti-signal recognition particle (anti-SRP)** IMNM (**5%–10%** of IIMs) causes rapidly progressive severe proximal weakness with high CK, dysphagia, ILD, and **myocarditis** (screen all anti-SRP patients for myocarditis) and is often refractory (<a href="?chapter=100#p1592">p1592</a>, <a href="?chapter=100#p1594">p1594</a>). **Anti-3-hydroxy-3-methylglutaryl-coenzyme A reductase (anti-HMGCR; anti-200/100)** IMNM (**6%–10%** of IIMs; **40%** of IMNM) affects lower before upper proximal extremities with few extramuscular features, is strongly linked to **HLA-DRB1*11:01**, and follows statin exposure in **15%–65%** overall and **90%** of patients **older than 50 years**; **screen both seronegative and anti-HMGCR IMNM for cancer** (<a href="?chapter=100#p1592">p1592</a>, <a href="?chapter=100#p1594">p1594</a>).
-- **Antisynthetase syndrome (ASyS)** features anti-aminoacyl-tRNA synthetase antibodies—most commonly **anti-Jo-1** (**15%–20%** of IIMs; more intense myositis; frequently paired with **anti-Ro-52**, which increases arthritis, mechanic's hands, and DM skin findings), while **anti-PL-7** (**5%–10%**) and **anti-PL-12** (**<5%**) carry more prevalent and severe **ILD** (<a href="?chapter=100#p1592">p1592</a>, <a href="?chapter=100#p1594">p1594</a>). Clinical features combine myositis, ILD, nonerosive polyarthritis, **mechanic's hands**, Raynaud phenomenon, and fever (<a href="?chapter=100#p1594">p1594</a>). Note a major book misprint on p. 1594: the text prints `"5-year mortality rate ... 88% to 97%"` *[sic — 5-year **survival**; in Aggarwal et al. (2014), 5-year cumulative survival was 90% in anti-Jo-1 and 75% in non-Jo-1 ASyS, worsened by ILD]* (<a href="?chapter=100#p1594">p1594</a>).
+**Polymyositis (PM)** historically encompassed all IIMs lacking DM rash or sporadic inclusion body myositis (s-IBM). Because it lacks a unique phenotype, isolated PM is rare and often misdiagnosed. Actual diagnoses are usually s-IBM, immune-mediated necrotizing myopathy (IMNM), antisynthetase syndrome (ASyS), or overlap myositis. Muscular dystrophy and toxic or endocrine myopathies also mimic PM.
 
-**Treatment and older-adult prognosis of IIM.** Multidisciplinary care with **supervised physical therapy/rehabilitation** is safe and recommended across all IIMs (<a href="?chapter=100#p1594">p1594</a>). First-line **systemic glucocorticoids** (oral or intravenous by acuity/organ involvement) are started at high dose and tapered slowly, typically paired early with **steroid-sparing therapy**: methotrexate (not preferred in ILD, where Harrison 22e p. 2916 favors mycophenolate mofetil), azathioprine (verify normal thiopurine methyltransferase [TPMT] activity), mycophenolate mofetil, calcineurin inhibitors (cyclosporine, tacrolimus), or **intravenous immunoglobulin (IVIG)** (effective in DM and IMNM, and often effective as monotherapy in anti-HMGCR IMNM per Harrison 22e) (<a href="?chapter=100#p1594">p1594</a>). For refractory IIM, **rituximab** (anti-CD20) is preferred over cyclophosphamide due to lower toxicity (<a href="?chapter=100#p1594">p1594</a>). In an older cohort of **79** PM-DM patients (**29%** aged ≥65 years), older adults had more esophageal dysfunction (**35% vs 16%**) and bacterial pneumonia (**21% vs 5%**), lower complete remission (**13.6% vs 41%**), and higher mortality (**48% vs 7%**, driven by malignancy in **54%** and bacterial pneumonia in **36%**) (<a href="?chapter=100#p1595">p1595</a>).
+**Immune-mediated necrotizing myopathy (IMNM)** shows necrotic and regenerating myofibers with minimal inflammation. Biopsy also shows multifocal sarcolemmal MHC class I and consistently absent MHC class II. About 20% of patients are seronegative. Anti-signal recognition particle (anti-SRP) IMNM (5% to 10% of IIMs) causes severe, refractory weakness with high CK, dysphagia, ILD, and myocarditis; screen all anti-SRP patients for myocarditis.
 
-> **Current practice (not the book).** In adults with active dermatomyositis, intravenous immunoglobulin improved disease activity by at least the prespecified minimum in **79%** versus **44%** with placebo at 16 weeks. Thromboembolism was a serious treatment-related harm. [ProDERM, 2022](https://pubmed.ncbi.nlm.nih.gov/36198179/)
+**Anti-3-hydroxy-3-methylglutaryl-coenzyme A reductase (anti-HMGCR / anti-200/100)** IMNM accounts for 6% to 10% of IIMs and 40% of IMNM. It affects lower before upper proximal limbs with few extramuscular signs. It links strongly to human leukocyte antigen (HLA)-DRB1*11:01, with statin exposure in 15% to 65% overall. Statin use precedes 90% of cases past age 50; screen anti-HMGCR and seronegative IMNM for cancer.
+
+**Antisynthetase syndrome (ASyS)** combines myositis, ILD, nonerosive polyarthritis, mechanic's hands, Raynaud phenomenon, and fever. ILD worsens survival across ASyS.
+
+- **Anti-Jo-1 (15%–20% of IIMs):** causes more intense myositis and often pairs with anti-Ro-52, increasing arthritis, mechanic's hands, and DM skin findings. Five-year survival is 90%.
+- **Anti-PL-7 (5%–10%) and anti-PL-12 (under 5%):** carry more frequent, severe ILD, with 75% 5-year survival in non-Jo-1 ASyS.
+
+### Treatment and older-adult prognosis
+
+Supervised physical therapy and rehabilitation are safe and recommended across all IIMs. Start **high-dose systemic glucocorticoids** (oral or intravenous based on acuity and organ involvement) with a slow taper. Pair steroids early with steroid-sparing agents, preferring rituximab (anti-CD20) over cyclophosphamide in refractory IIM for lower toxicity.
+
+- **Methotrexate** or **azathioprine**, after confirming normal thiopurine methyltransferase (TPMT) activity.
+- **Mycophenolate mofetil** or calcineurin inhibitors (cyclosporine or tacrolimus).
+- **Intravenous immunoglobulin (IVIG)** for DM and IMNM.
+
+Older adults with PM or DM have worse outcomes. In a 79-patient cohort (29% aged 65 years or older), malignancy (54%) and bacterial pneumonia (36%) drove deaths.
+
+| Outcome in 79-patient PM/DM cohort | Age >=65 years (29%) | Age <65 years |
+| :--- | :--- | :--- |
+| Esophageal dysfunction | 35% | 16% |
+| Bacterial pneumonia | 21% | 5% |
+| Complete remission | 13.6% | 41% |
+| Mortality | 48% | 7% |
+
+> Current practice (not the book): In active adult dermatomyositis, intravenous immunoglobulin improved disease activity in 79% versus 44% on placebo at 16 weeks. Thromboembolism is an important treatment-related risk.
 
 ### Sporadic inclusion body myositis
 
-**Sporadic inclusion body myositis (s-IBM)** is the **most common inflammatory myopathy in patients older than 50 years** (median age at diagnosis **65 years**; **men affected 2 to 3 times** more often than women; prevalence **5–7 per million**, up to **70 per million** in Scandinavia) (<a href="?chapter=100#p1589">p1589</a>, <a href="?chapter=100#p1595">p1595</a>). Unlike hereditary inclusion body myopathies (h-IBM), s-IBM exhibits **endomysial inflammation** on biopsy (<a href="?chapter=100#p1595">p1595</a>).
+**Sporadic inclusion body myositis (s-IBM)** is the most common inflammatory myopathy in patients older than 50 years. Median diagnosis age is 65 years, and s-IBM is 2 to 3 times more common in men. Prevalence is 5 to 7 per million overall, reaching 70 per million in Scandinavia. Unlike hereditary inclusion body myopathy (h-IBM), s-IBM shows endomysial inflammation on biopsy.
 
-Weakness develops insidiously over years in a characteristic, often **asymmetric** pattern: **finger and wrist flexors** (flexor digitorum profundus and flexor pollicis longus, impairing thumb-index pinch while sparing hand interossei), **quadriceps** (difficulty going down or up stairs, rising from chairs, knee giving way, falls, diminished patellar reflexes), and **tibialis anterior** (subtle foot drop, detected by heel walk or hopping on one leg) (<a href="?chapter=100#p1595">p1595</a>). Distal involvement occurs in **50%** and predominates in up to **one-third**; rarely, cricopharyngeal **dysphagia** precedes limb weakness by years with high aspiration risk (<a href="?chapter=100#p1595">p1595</a>).
+Weakness progresses insidiously over years in a characteristic, often asymmetric distribution. Distal involvement occurs in 50% and predominates in up to one-third.
 
-Serum CK is **normal in ~20%** and **`≤12×` upper limit of normal** in most (Harrison: usually `<10×`); **anti-cytosolic 5′-nucleotidase 1A (anti-cN1A)** antibodies showed **72%** sensitivity and **92%** specificity in early studies; EMG is atypical or neuropathic in **30%** (<a href="?chapter=100#p1595">p1595</a>–<a href="?chapter=100#p1596">1596</a>). Combining (1) finger flexion or quadriceps weakness, (2) endomysial inflammation on biopsy, and (3) invasion of nonnecrotic muscle fibers or rimmed vacuoles achieves **90%** sensitivity and **96%** specificity (Harrison 22e adds p62 inclusions, TDP-43 nuclear extrusion, and COX-negative fibers when rimmed vacuoles are absent) (<a href="?chapter=100#p1596">p1596</a>). Standard immunosuppression **does not halt progression**, accelerates type II fiber atrophy, and may worsen walking decline; immunosuppression helps only narrow subgroups (rapid progression with **CK >15× upper limit of normal** or autoimmune overlap) (<a href="?chapter=100#p1596">p1596</a>). **Rehabilitation is the mainstay**: prescribed **strength training** (does not raise CK), bracing/splinting for foot drop or knee instability, and dysphagia care (IVIG, esophageal dilation, botulinum toxin, or cricopharyngeal myotomy) (<a href="?chapter=100#p1596">p1596</a>).
+- **Finger and wrist flexors:** flexor digitorum profundus and flexor pollicis longus are weak, sparing hand interossei.
+- **Lower limbs:** quadriceps weakness causes falls, knee buckling, and reduced patellar reflexes; tibialis anterior causes subtle foot drop.
+- **Cricopharyngeal dysphagia:** rarely precedes limb weakness by years and carries high aspiration risk.
+
+Serum CK is normal in about 20% and at or below 12 times the upper limit of normal in most. Anti-cytosolic 5′-nucleotidase 1A (anti-cN1A) antibodies showed 72% sensitivity and 92% specificity; EMG is atypical or neuropathic in 30%. Diagnostic sensitivity reaches 90% (specificity 96%) when combining finger flexion or quadriceps weakness with endomysial inflammation. Biopsy must also show invasion of nonnecrotic fibers or rimmed vacuoles.
+
+Standard immunosuppression does not halt progression, accelerates type II fiber atrophy, and may worsen walking decline. Consider immunosuppression only in narrow subgroups with rapid progression and CK above 15 times upper normal or autoimmune overlap. **Rehabilitation is the mainstay**, using prescribed strength training (which does not raise CK) and knee or foot-drop bracing. Dysphagia therapy includes IVIG, esophageal dilation, botulinum toxin, or cricopharyngeal myotomy.
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589</a>, <a href="?chapter=100#p1592">p. 1592–1596</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36198179/">ProDERM Trial, NEJM 2022</a>; Harrison's Principles of Internal Medicine, 22nd ed., pp. 2910–2916</p>
 
 ## Endocrine, metabolic, and infiltrative myopathies
 
-- **Hypothyroidism** (~**7%** prevalence in older adults; women > men) presents with fewer classic signs, yet neuromuscular symptoms occur in up to **80%** (weakness in **53%** of patients >70 years in one study) (<a href="?chapter=100#p1596">p1596</a>). Findings span myalgias with normal CK, hypertrophy/stiffness/cramps, PM-like myopathy with elevated CK, rare rhabdomyolysis, and **pseudomyotonia** (delayed relaxation after grip or percussion). Thyroid replacement yields rapid improvement (most recovered by **6 months**, up to **10%** still weak at **1 year**) (<a href="?chapter=100#p1596">p1596</a>).
-- **Hyperthyroidism** (up to **4%** prevalence; >60 years accounts for 10%–17% of hyperthyroid patients and 35% of thyrotoxicosis) causes insidious proximal weakness often **disproportionately severe relative to muscle atrophy**, with **paradoxically normal or minimally elevated CK**; treat underlying thyroid excess (<a href="?chapter=100#p1596">p1596</a>–<a href="?chapter=100#p1597">1597</a>).
-- **Osteomalacia** (most commonly from vitamin D deficiency) causes bone pain/tenderness with or without fractures, proximal weakness with a **waddling gait**, **typically normal CK**, and myopathic EMG; responds to vitamin D (with calcium/phosphate as indicated) (<a href="?chapter=100#p1597">p1597</a>).
-- **Amyloid myopathy** classically produces **pseudohypertrophy**, palpable muscle nodules, and **"wooden consistency"** firmness, or may present without pseudohypertrophy as progressive proximal weakness, dysphagia, elevated CK, and inflammatory EMG; biopsy shows extracellular amyloid around myofibers and small vessels (<a href="?chapter=100#p1597">p1597</a>).
+Endocrine, metabolic, and infiltrative disorders are reversible or systemic mimics of primary inflammatory myopathy in older adults. Muscle enzyme profiles, biopsy findings, and treatment response separate these four entities.
+
+| Condition | Clinical and laboratory profile | Course and treatment |
+| :--- | :--- | :--- |
+| **Hypothyroidism** | ~7% prevalence in older adults (women > men); neuromuscular symptoms in up to 80% (weakness in 53% >70 years); myalgias with normal CK, stiffness or cramps, elevated-CK myopathy, rare rhabdomyolysis, pseudomyotonia | Rapid improvement with thyroid replacement; most recover by 6 months, up to 10% remain weak at 1 year |
+| **Hyperthyroidism** | Up to 4% prevalence (10%–17% of hyperthyroid patients >60 years; 35% of thyrotoxicosis); insidious proximal weakness disproportionate to atrophy; paradoxically normal or minimally elevated CK | Improves with control of underlying thyroid hormone excess |
+| **Osteomalacia** | Usually vitamin D deficiency; bone pain or tenderness with or without fractures, proximal weakness, waddling gait, typically normal CK, myopathic EMG | Responds to vitamin D replacement with calcium and phosphate as indicated |
+| **Amyloid myopathy** | Classic pseudohypertrophy, palpable nodules, and "wooden consistency" firmness; or progressive proximal weakness, dysphagia, elevated CK, inflammatory EMG | Biopsy shows extracellular amyloid around myofibers and small vessels |
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1596">Hazzard p. 1596–1597</a></p>
 
 ## Drug-induced myopathies
 
-Older adults face elevated toxic myopathy risk due to polypharmacy and age-related renal or hepatic insufficiency (<a href="?chapter=100#p1597">p1597</a>).
+### Corticosteroids, alcohol, and colchicine
 
-- **Corticosteroids.** Risk rises with larger doses (Harrison 22e: typically prednisone ≥30 mg/day), longer duration, more frequent dosing, and **fluorinated steroids** (dexamethasone, triamcinolone, betamethasone) (<a href="?chapter=100#p1597">p1597</a>). Primarily weakens proximal **hip-girdle** muscles (and occasionally shoulder girdle or **respiratory muscles even when limbs are strong**). Features **normal serum CK**, noninflammatory myopathic (or normal) EMG, **type II (IIb) fiber atrophy** on biopsy, and **24-hour urine creatinuria >6%** (normal `<6%`, distinguishing steroid myopathy from myalgia without myopathy when CK is normal) (<a href="?chapter=100#p1597">p1597</a>). Treat with **steroid taper and reconditioning exercises** (which also reduce muscle glucocorticoid receptors) (<a href="?chapter=100#p1597">p1597</a>).
-- **Alcohol.** Three forms: (1) subclinical enzyme rise normalizing with abstinence; (2) **acute alcoholic myopathy** during intoxication with profound weakness, rhabdomyolysis, marked CK elevation, and myoglobinuria that mimics severe PM—**CK drops rapidly over days to 1 week with conservative care, so avoid inappropriate early corticosteroids**; and (3) **chronic proximal myopathy** (most common), with leg > arm atrophy, **normal CK**, noninflammatory EMG, and type II fiber atrophy (<a href="?chapter=100#p1597">p1597</a>–<a href="?chapter=100#p1598">1598</a>).
-- **Colchicine.** Uncommon antimicrotubular myopathy: binds tubulin dimers and impairs **microtubule** assembly (printed as `"myotubules"` *[sic — microtubules]* on p. 1598), causing proximal weakness, **elevated CK**, and nonspecific **vacuolar (autophagic) myopathy** (<a href="?chapter=100#p1597">p1597</a>–<a href="?chapter=100#p1598">1598</a>). **Renal insufficiency is a major risk factor**, even at low daily prophylactic gout doses—**always adjust colchicine dose for renal function** (<a href="?chapter=100#p1598">p1598</a>).
-- **Lipid-lowering agents and statins.** All lipid-lowering drugs except **bile acid sequestrants (resins)** and **plant sterols** can cause myalgia or myopathy; fibrates carry elevated myopathy risk especially in renal impairment or combined with statins (<a href="?chapter=100#p1598">p1598</a>). Hazzard reports statin-associated **myalgia (normal CK) in 5%–10%**, **myositis (elevated CK) in ~1%**, **rhabdomyolysis in ~0.1%** of treated patients, and exercise-induced muscle pain/cramping/fatigue in up to **25%** (<a href="?chapter=100#p1598">p1598</a>). Median onset is **6 months** (up to **4 years**); self-limited myopathy resolves a median of **2 to 3 months** after stopping (<a href="?chapter=100#p1598">p1598</a>). **Discontinue the statin if CK exceeds 10 times the upper limit of normal** (Harrison 22e p. 3648 also advises stopping for severe myalgia, weakness, CK >3–5× baseline, or myoglobinuria) (<a href="?chapter=100#p1598">p1598</a>). Risk factors include older age, female sex, renal/hepatic disease, hypothyroidism, biliary obstruction, underlying muscle disease, grapefruit juice, higher dose, lipophilicity, **cytochrome P450 3A4 (CYP3A4) inhibitors** (amiodarone, cyclosporine, human immunodeficiency virus [HIV] protease inhibitors, erythromycin, clarithromycin—note p. 1598 erroneously includes **rifampin**, which is a potent CYP3A4 *inducer* that lowers statin concentrations with chronic coadministration; Harrison 22e p. 489) and fibrates, and the ***SLCO1B1* c.521T>C (`rs4149056`)** variant (**odds ratio 4.4–4.5** heterozygous, **16.9–17.4** homozygous), which causes **decreased** hepatic statin uptake and **increased** systemic exposure (p. 1598 misprints `"increased hepatic uptake"` *[sic — decreased hepatic uptake]*; Clinical Pharmacogenetics Implementation Consortium [CPIC] 2022, Harrison 22e pp. 491, 2642) (<a href="?chapter=100#p1598">p1598</a>). Persistent weakness or hyperCKemia after stopping signals another myopathy or **anti-HMGCR IMNM** (linked to **HLA-DRB1*11:01**; Hazzard notes 31 months to 7 years of prior exposure; requires prolonged immunosuppression) (<a href="?chapter=100#p1598">p1598</a>).
+Older adults face heightened toxic myopathy risk from polypharmacy and age-related renal or hepatic impairment. Recognizing each agent's enzyme profile and clinical course prevents misdiagnosis as inflammatory myositis.
 
-> **Current practice: Statin rhabdomyolysis rate and coenzyme Q10.** The European Atherosclerosis Society (EAS) consensus estimates statin myopathy with marked CK elevation at **1 per 1,000 to 1 per 10,000** patients on standard doses and rhabdomyolysis at about **1 per 100,000 patient-years** (contrasted with Hazzard's ~0.1% cumulative proportion). Although Hazzard p. 1598 lists supplemental **coenzyme Q10** among options for milder statin intolerance, major cholesterol guidelines classify routine coenzyme Q10 as **no benefit** for statin-associated muscle symptoms; focus instead on dose reduction, nondaily dosing, switching to a non-CYP3A4 statin, or nonstatin therapy. [EAS Consensus Statement, 2015](https://pubmed.ncbi.nlm.nih.gov/25694464/) · [CPIC SLCO1B1 Guideline, 2022](https://pubmed.ncbi.nlm.nih.gov/35152405/).
+**Corticosteroid myopathy** risk rises with higher doses, longer duration, frequent dosing, and fluorinated agents like dexamethasone, triamcinolone, or betamethasone. Weakness affects the hip girdle and occasionally shoulder or respiratory muscles even when limbs remain strong. Serum CK is normal, EMG shows no inflammation, biopsy shows type IIb atrophy, and 24-hour urine creatinuria exceeds 6%. Normal creatinuria is below 6%; treat with steroid tapering and reconditioning exercises, which downregulate muscle glucocorticoid receptors.
 
-- **Immune checkpoint inhibitors (ICIs)** (anti–programmed cell death receptor 1 [PD-1]: nivolumab, pembrolizumab, cemiplimab, dostarlimab; anti–programmed cell death ligand 1 [PD-L1]: atezolizumab, avelumab, durvalumab; anti–cytotoxic T-lymphocyte-associated protein 4 [CTLA-4]: ipilimumab). Myositis was the most frequent neuromuscular immune-related adverse event in a multicenter cancer registry and was **complicated by concomitant myocarditis in 32% of cases** (also check for overlapping myasthenia gravis, PMR, and neuroradiculopathy; discontinue the ICI and treat with glucocorticoids or IVIG per Harrison 22e p. 2917) (<a href="?chapter=100#p1598">p1598</a>–<a href="?chapter=100#p1599">1599</a>).
-- **Hydroxychloroquine (HCQ).** Long-term use (**6 months to 21 years**; median presentation age **66 years** in a single-center study) causes lysosomal proximal/axial myopathy with dysphagia, **heart failure, QT prolongation**, and rarely respiratory failure; biopsy shows **rimmed vacuoles**, marked acid phosphatase reactivity, and **curvilinear bodies** on electron microscopy; mainstay treatment is stopping HCQ (<a href="?chapter=100#p1599">p1599</a>).
+**Chronic alcoholic myopathy** is most common, causing leg-predominant atrophy, normal CK, noninflammatory EMG, and type II fiber atrophy. Subclinical enzyme elevation also occurs and normalizes with abstinence. Acute alcoholic myopathy during intoxication causes profound weakness, rhabdomyolysis, marked CK elevation, and myoglobinuria mimicking severe PM. CK falls rapidly over days to 1 week with conservative care, so avoid inappropriate early corticosteroids.
+
+**Colchicine** binds tubulin dimers and impairs microtubule assembly, causing proximal weakness, elevated CK, and nonspecific vacuolar (autophagic) myopathy. Renal insufficiency is a major risk factor even at low daily prophylactic gout doses. Always adjust the colchicine dose for renal function.
+
+### Lipid-lowering agents and statins
+
+All lipid-lowering agents except bile acid sequestrants (resins) and plant sterols can cause myalgia or myopathy. Fibrates carry higher risk in renal impairment or with statins. Median onset is 6 months (up to 4 years), and self-limited myopathy resolves 2 to 3 months after stopping. **Discontinue the statin** if CK exceeds 10 times the upper limit of normal.
+
+| Statin muscle syndrome (Hazzard) | CK finding | Reported frequency |
+| :--- | :--- | :--- |
+| Statin myalgia | Normal CK | 5% to 10% |
+| Statin myositis | Elevated CK | About 1% |
+| Rhabdomyolysis | Markedly elevated CK | About 0.1% |
+| Exercise-induced muscle symptoms | Variable | Up to 25% |
+
+Multiple host, drug, and genetic factors raise statin myopathy risk:
+- **Host and metabolic risks:** older age, female sex, renal or hepatic disease, hypothyroidism, biliary obstruction, and underlying muscle disease.
+- **Drug and dietary risks:** higher dose, lipophilicity, grapefruit juice, fibrates, and cytochrome P450 3A4 (CYP3A4) inhibitors. Key CYP3A4 inhibitors include amiodarone, cyclosporine, human immunodeficiency virus (HIV) protease inhibitors, erythromycin, and clarithromycin.
+- **Genetic risk:** *SLCO1B1* c.521T>C (`rs4149056`) reduces hepatic statin uptake. Systemic exposure rises (odds ratio 4.4 to 4.5 heterozygous, 16.9 to 17.4 homozygous).
+
+Persistent weakness or hyperCKemia after stopping statins can occur even after 31 months to 7 years of prior exposure. This presentation signals another myopathy or HLA-DRB1*11:01-linked anti-HMGCR IMNM requiring prolonged immunosuppression.
+
+> Current practice (not the book): The European Atherosclerosis Society estimates severe statin myopathy at 1 per 1,000–10,000 patients and rhabdomyolysis at ~1 per 100,000 patient-years. Major cholesterol guidelines classify routine coenzyme Q10 supplementation as no benefit for statin-associated muscle symptoms.
+
+### Immune checkpoint inhibitors and hydroxychloroquine
+
+**Immune checkpoint inhibitors (ICIs)** include three antibody classes. Myositis was the most common neuromuscular immune-related adverse event in a cancer registry, with concomitant myocarditis in 32%. Always screen for overlapping myocarditis, myasthenia gravis, PMR, and neuroradiculopathy, and stop the ICI.
+
+- **Anti-programmed cell death receptor 1 (PD-1):** nivolumab, pembrolizumab, cemiplimab, dostarlimab.
+- **Anti-programmed cell death ligand 1 (PD-L1):** atezolizumab, avelumab, durvalumab.
+- **Anti-cytotoxic T-lymphocyte-associated protein 4 (CTLA-4):** ipilimumab.
+
+Long-term **hydroxychloroquine (HCQ)** use (6 months to 21 years; median age 66 years in one study) causes myopathy. This lysosomal disorder produces proximal and axial weakness with dysphagia. Cardiac toxicity includes heart failure and QT interval prolongation, and respiratory failure occurs rarely. Biopsy shows rimmed vacuoles, marked acid phosphatase reactivity, and curvilinear bodies on electron microscopy; stopping HCQ is mainstay treatment.
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1597">Hazzard p. 1597–1599</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25694464/">EAS Consensus Statement, Eur Heart J 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35152405/">CPIC SLCO1B1 Guideline, 2022</a></p>
 
 ## Late-onset muscular dystrophies, mitochondrial, and paraspinal myopathies
 
-Three late-onset proximal muscular dystrophies present with normal or mildly elevated CK, nonspecific myopathic EMG, and nondiagnostic muscle biopsy (<a href="?chapter=100#p1599">p1599</a>):
-- **Facioscapulohumeral dystrophy (FSHD):** autosomal dominant; starts with facial weakness (sparing extraocular and pharyngeal muscles), descends to **scapular winging** and pelvic girdle, with characteristic early **tibialis anterior** weakness, **sensorineural hearing loss**, and **retinal vasculopathy**; blood genetic testing confirms diagnosis (<a href="?chapter=100#p1599">p1599</a>).
-- **Oculopharyngeal muscular dystrophy (OPMD):** autosomal dominant (Hazzard notes complete penetrance; high prevalence in French-Canadians, Spanish ancestry, and **Ashkenazi Jews** per Harrison 22e p. 3643), **polyalanine mutation in poly(A)-binding protein nuclear 1 (*PABPN1*)**, and the **only** proximal muscular dystrophy in Hazzard's trio that presents more commonly in older adults (**5th–6th decade**; Harrison notes late-onset distal myopathies can also present >40 years) (<a href="?chapter=100#p1599">p1599</a>). **Bilateral (possibly asymmetric) ptosis and dysphagia** precede late proximal limb weakness; filamentous intranuclear inclusions are the pathologic hallmark; supportive surgery includes ptosis repair and **cricopharyngeal myotomy** (<a href="?chapter=100#p1599">p1599</a>).
-- **Limb-girdle dystrophy (LGMD):** autosomal dominant (incomplete penetrance) or recessive across **≥19 genes** (calpain 3, caveolin, dysferlin, lamin, sarcoglycans, telethonin); scapular and pelvic girdle weakness (legs earlier and worse than arms); **dysrhythmia or contractures suggest laminopathy** (<a href="?chapter=100#p1599">p1599</a>).
+Three late-onset proximal dystrophies show normal or mild CK elevation, nonspecific myopathic EMG, and nondiagnostic biopsy. Of this trio, only **oculopharyngeal muscular dystrophy (OPMD)** typically presents in older adults, usually in the fifth to sixth decade.
 
-**Late-onset mitochondrial myopathy** presents with insidious proximal lower-limb weakness and fatigability, mildly elevated CK, myopathic EMG, and excessive **ragged red fibers** reflecting exaggerated age-related accumulation of mitochondrial DNA (mtDNA) mutations (<a href="?chapter=100#p1599">p1599</a>–<a href="?chapter=100#p1600">1600</a>).
+| Dystrophy | Inheritance and genetics | Key clinical features |
+| :--- | :--- | :--- |
+| **Facioscapulohumeral dystrophy (FSHD)** | Autosomal dominant; confirmed by blood genetic testing | Facial weakness (sparing extraocular and pharyngeal muscles) descending to scapular winging and pelvic girdle; early tibialis anterior weakness, sensorineural hearing loss, retinal vasculopathy |
+| **Oculopharyngeal muscular dystrophy (OPMD)** | Autosomal dominant (complete penetrance); polyalanine mutation in poly(A)-binding protein nuclear 1 (*PABPN1*) | Bilateral (possibly asymmetric) ptosis and dysphagia preceding late proximal limb weakness; filamentous intranuclear inclusions; treated with ptosis repair and cricopharyngeal myotomy |
+| **Limb-girdle muscular dystrophy (LGMD)** | Autosomal dominant (incomplete penetrance) or recessive across >=19 genes (calpain 3, caveolin, dysferlin, lamin, sarcoglycans, telethonin) | Scapular and pelvic girdle weakness (legs earlier and worse than arms); dysrhythmia or contractures suggest laminopathy |
 
-**Paraspinal (axial) myopathies** manifest upright and **resolve when supine or with passive extension** (<a href="?chapter=100#p1600">p1600</a>). **Bent spine syndrome (camptocormia)** involves thoracolumbar weakness without explanatory bony kyphosis (predominantly older women, positive family history in up to **three-quarters**, normal/mild CK, fatty paravertebral atrophy on imaging); **dropped head syndrome** involves cervical neck extensors (<a href="?chapter=100#p1600">p1600</a>). Exclude secondary neurologic, myasthenic, or myopathic causes; primary axial myopathy is managed supportively (physiotherapy, orthoses, walking aids), with corticosteroids reserved for biopsy-proven myositis or secondary inflammatory disease (<a href="?chapter=100#p1600">p1600</a>).
+**Late-onset mitochondrial myopathy** causes insidious proximal lower-limb weakness and fatigability with mildly elevated CK and a myopathic EMG. Muscle biopsy demonstrates excessive ragged red fibers from exaggerated age-related accumulation of mitochondrial deoxyribonucleic acid (mtDNA) mutations.
+
+**Paraspinal (axial) myopathies** manifest when upright and resolve when supine or with passive extension. Bent spine syndrome (camptocormia) causes thoracolumbar weakness without explanatory bony kyphosis, predominantly affecting older women. Up to three-quarters have a positive family history, with normal or mild CK and fatty paravertebral atrophy on imaging. Dropped head syndrome involves cervical neck extensors.
+
+Exclude secondary neurologic, myasthenic, or myopathic disorders first. Manage primary axial myopathy with physiotherapy, orthoses, and walking aids, reserving corticosteroids for biopsy-proven myositis.
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1599">Hazzard p. 1599–1600</a></p>
 
 ## Polymyalgia rheumatica
 
-Polymyalgia rheumatica (PMR) and giant cell arteritis (GCA) share immunogenetics (**HLA-DRB1*0401 / *0404**) and form a clinical spectrum: **GCA occurs in 15% to 20% of PMR patients** (Harrison: 10%–20%), whereas **PMR occurs in 40% to 60% of GCA patients** (Harrison: 40%–50%) and is the **presenting symptom in 25%** (<a href="?chapter=100#p1600">p1600</a>–<a href="?chapter=100#p1601">1601</a>).
+**Polymyalgia rheumatica (PMR)** and giant cell arteritis (GCA) form a clinical spectrum. They share human leukocyte antigen (HLA)-DRB1*0401 and HLA-DRB1*0404 susceptibility. GCA develops in 15% to 20% of patients with PMR. Conversely, PMR occurs in 40% to 60% of patients with GCA and is the presenting symptom in 25%.
 
-**Epidemiology and clinical features.** PMR affects adults **aged 50 years and older** (**90% older than 60**; **2:1 female-to-male** ratio; highest in northern European ancestry), with incidence **50 per 100,000/year** (>50 years; 2–3× GCA), prevalence **600 per 100,000**, and lifetime risk **2.4% in women and 1.7% in men** (<a href="?chapter=100#p1600">p1600</a>). Patients develop abrupt or subacute **symmetric pain and stiffness** (≥1 month) of the neck and proximal limb girdles, prolonged morning stiffness, and daytime gelling: **shoulder pain (75%–90%) is more common than hip pain (50%–70%)** (<a href="?chapter=100#p1601">p1601</a>). Constitutional symptoms (low-grade fever, malaise, night sweats, weight loss) occur in **one-third** (high fever is uncommon). Motion is pain-limited, yet **true muscle strength is usually preserved** (<a href="?chapter=100#p1601">p1601</a>). About **one-third** have mild symmetric nonerosive polyarthritis (hands, wrists, knees), and up to **8%** have steroid-responsive dorsal hand pitting edema resembling remitting seronegative symmetric synovitis with pitting edema (RS3PE) syndrome; musculoskeletal ultrasound shows **subdeltoid bursitis, biceps tenosynovitis, and glenohumeral/hip synovitis** (<a href="?chapter=100#p1601">p1601</a>). Unlike certain IIMs, PMR is not associated with malignancy, though mimics (malignancy, late-onset rheumatoid arthritis, infection, myopathy) must be excluded (<a href="?chapter=100#p1601">p1601</a>).
+### Epidemiology and clinical features
 
-**Laboratory profile and classification criteria.** Elevated acute-phase reactants—Westergren erythrocyte sedimentation rate (ESR) **>40 mm/h** (often up to 100 mm/h) and/or elevated C-reactive protein (CRP)—occur in **at least 80% to 90%** of presentations; normochromic normocytic anemia occurs in **two-thirds**, and abnormal liver tests in up to **one-third** (<a href="?chapter=100#p1601">p1601</a>). **Rheumatoid factor (RF), anticyclic citrullinated peptide (anti-CCP), and antinuclear antibody (ANA) are negative**, and **CK is normal** (EMG only rarely shows inflammatory myopathy) (<a href="?chapter=100#p1601">p1601</a>). In the **2012 EULAR/ACR provisional PMR criteria**, required findings are **age ≥50 years**, **bilateral shoulder aching**, and **abnormal CRP and/or ESR**; classification requires **`≥4` of 6 points** without ultrasound (**68%** sensitivity, **78%** specificity) or **`≥5` of 8 points** with ultrasound (**66%** sensitivity, **81%** specificity), scoring **+2** for morning stiffness **>45 minutes**, **+2** for absence of RF or anti-CCP, **+1** for hip pain or limited range of motion, **+1** for absence of other joint involvement, and **+1 each** for ultrasound abnormalities in ≥1 shoulder plus ≥1 hip or in both shoulders (<a href="?chapter=100#p1602">p1602</a>).
+PMR affects adults aged 50 years and older, with 90% older than 60 and a 2:1 female-to-male ratio. Incidence is highest in northern European ancestry at 50 per 100,000 per year (two to three times GCA). Prevalence is 600 per 100,000, with a lifetime risk of 2.4% in women and 1.7% in men.
 
-**Treatment and tapering.** Hazzard (citing 2015 EULAR/ACR) recommends the minimum effective dose within **12.5 to 25 mg/day** prednisone-equivalent, expecting clinical improvement by **2 weeks** and near-complete response by **4 weeks** (poor response demands reconsidering the diagnosis) (<a href="?chapter=100#p1601">p1601</a>–<a href="?chapter=100#p1602">1602</a>). Taper to **10 mg/day within 4 to 8 weeks** (e.g., by 2.5 mg every 2–4 weeks), then by **1 mg every 4 weeks** during maintained remission for a minimum course of **12 to 18 months**; **75%** are off steroids by **2 years**, relapses occur in **~25%**, and **10% to 30%** require longer courses or chronic low doses (≤5 mg/day) (<a href="?chapter=100#p1601">p1601</a>–<a href="?chapter=100#p1602">1602</a>). Follow **clinical symptoms** rather than ESR alone; daily dosing outperforms alternate-day dosing; initiate **osteoporosis prevention** in all patients; and screen for GCA symptoms at every visit (<a href="?chapter=100#p1602">p1602</a>).
+Patients develop abrupt or subacute symmetric neck and proximal limb girdle pain and stiffness lasting at least 1 month. Prolonged morning stiffness and daytime gelling are typical. Shoulder pain (75%–90%) is more common than hip pain (50%–70%). True muscle strength remains preserved despite pain-limited motion.
 
-> **Current practice: 2025 EULAR recommendations for polymyalgia rheumatica and large-vessel vasculitis (LVV) and IL-6 receptor inhibitors in PMR.** Updating the 2015 PMR guidelines (4 overarching principles, 12 recommendations, 2 quality indicators), the **2025 EULAR PMR/LVV Recommendations** advise **specialist referral for all suspected PMR**; unlike GCA, in **most patients with suspected PMR, glucocorticoids (GCs) can be delayed until the diagnosis is confirmed**; induction dose is **15 to 25 mg/day** prednisone-equivalent; and **adjunctive interleukin-6 (IL-6) receptor inhibitors** (**sarilumab** 200 mg subcutaneously every 2 weeks—approved after **SAPHYR** [*NEJM* 2023], sustained remission 28% vs 10% at week 52, P = 0.02; or **tocilizumab**—**SEMAPHORE** [*JAMA* 2022], 67.3% vs 31.4% primary endpoint, P < 0.001) are recommended for selected patients (relapsing, glucocorticoid-dependent, or high toxicity risk), with **methotrexate** as an alternative—superseding Hazzard p. 1602's statement that methotrexate is the only RCT-proven agent. Furthermore, whereas Hazzard p. 1602 mentions initial nonsteroidal anti-inflammatory drugs (NSAIDs) or cyclooxygenase-2 (COX-2) inhibitors for very mild PMR, EULAR/ACR guidelines **strongly recommend against NSAIDs** as primary PMR therapy due to gastrointestinal, renal, and cardiovascular harm. [2025 EULAR PMR/LVV Recommendations](https://pubmed.ncbi.nlm.nih.gov/42481270/) · [SAPHYR Trial, 2023](https://pubmed.ncbi.nlm.nih.gov/37792612/) · [SEMAPHORE Trial, 2022](https://pubmed.ncbi.nlm.nih.gov/36125471/).
+Constitutional symptoms occur in one-third of patients, including low-grade fever, malaise, night sweats, and weight loss. High fever is uncommon. Mild symmetric nonerosive polyarthritis of the hands, wrists, and knees affects about one-third. Up to 8% have steroid-responsive dorsal hand pitting edema resembling remitting seronegative symmetric synovitis with pitting edema (RS3PE) syndrome.
+
+Musculoskeletal ultrasound shows subdeltoid bursitis, biceps tenosynovitis, and glenohumeral or hip synovitis. Unlike certain IIMs, PMR is not associated with malignancy. Still, mimics such as malignancy, late-onset rheumatoid arthritis, infection, and myopathy must be excluded.
+
+### Laboratory profile and classification
+
+Elevated **erythrocyte sedimentation rate (ESR)** or C-reactive protein (CRP) occurs in at least 80% to 90% of patients. ESR exceeds 40 mm/h and often reaches 100 mm/h. Normochromic normocytic anemia appears in two-thirds, and abnormal liver tests appear in up to one-third. Rheumatoid factor (RF), anticyclic citrullinated peptide (anti-CCP), and antinuclear antibody (ANA) are negative, with normal serum CK.
+
+The **2012 EULAR/ACR provisional criteria** require age 50 years or older, bilateral shoulder aching, and abnormal CRP or ESR. Without ultrasound, classification requires at least 4 of 6 points (68% sensitivity, 78% specificity). With ultrasound, classification requires at least 5 of 8 points (66% sensitivity, 81% specificity).
+
+| 2012 EULAR/ACR additional criterion | Points |
+| :--- | :--- |
+| Morning stiffness >45 minutes | +2 |
+| Absence of RF or anti-CCP | +2 |
+| Hip pain or limited range of motion | +1 |
+| Absence of other joint involvement | +1 |
+| Ultrasound abnormalities in >=1 shoulder plus >=1 hip, or both shoulders | +1 each (max +2) |
+
+### Treatment and tapering
+
+Hazzard recommends the lowest effective prednisone-equivalent dose between **12.5 and 25 mg/day**. Expect improvement by 2 weeks and near-complete response by 4 weeks; poor response requires reconsidering the diagnosis. Taper to 10 mg/day within 4 to 8 weeks, such as 2.5 mg every 2 to 4 weeks. Then taper by 1 mg every 4 weeks during remission for at least 12 to 18 months.
+
+About 75% stop glucocorticoids by 2 years, while 25% relapse and 10% to 30% require prolonged therapy. Some patients need chronic low doses up to 5 mg/day. Follow clinical symptoms rather than ESR alone, and prescribe daily rather than alternate-day dosing. Initiate osteoporosis prevention in all patients, and screen for GCA symptoms at every visit.
+
+> Current practice (not the book): The 2025 EULAR guidelines advise specialist referral, delaying glucocorticoids until confirmation, and 15–25 mg/day induction. Add interleukin-6 (IL-6) inhibitors (sarilumab or tocilizumab) or methotrexate in selected patients; avoid nonsteroidal anti-inflammatory drugs.
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1600">Hazzard p. 1600–1602</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42481270/">2025 EULAR PMR/LVV Recommendations</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37792612/">SAPHYR Trial, NEJM 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36125471/">SEMAPHORE Trial, JAMA 2022</a></p>
 
 ## Giant cell arteritis
 
-Giant cell arteritis (GCA) is a systemic, segmental, focal granulomatous panarteritis of medium- and large-sized extracranial arteries centered on the internal elastic lamina (<a href="?chapter=100#p1603">p1603</a>).
+**Giant cell arteritis (GCA)** is a systemic, segmental, focal granulomatous panarteritis of medium and large extracranial arteries. Inflammation centers on the internal elastic lamina and links to HLA-DRB1*01 and HLA-DRB1*04. It affects adults aged 50 years and older, mainly women and people of northern Scandinavian ancestry. Incidence is 17 to 27 per 100,000 per year, with prevalence around 200 per 100,000.
 
-**Epidemiology and pathogenesis.** GCA occurs in adults **aged ≥50 years** (p. 1603 prose prints "older than 50," whereas Table 100-5 and the 2022 criteria specify `≥50`), most commonly in women and people of northern Scandinavian ancestry, with incidence **17 to 27 per 100,000/year** (>50 years) and prevalence **~200 per 100,000** (<a href="?chapter=100#p1603">p1603</a>, <a href="?chapter=100#p1605">p1605</a>). Susceptibility links to **HLA-DRB1*01** and **HLA-DRB1*04** (<a href="?chapter=100#p1603">p1603</a>). Two independent cytokine axes drive disease: the **IL-17/Th17** pathway (induced by IL-1β, IL-6, IL-23; linked to systemic symptoms; **steroid-sensitive**) and the **IFN-γ/Th1** pathway (induced by IL-12, IL-18; linked to vascular occlusion/ischemia; **steroid-resistant**, sustaining chronic disease) (<a href="?chapter=100#p1603">p1603</a>).
+Two independent pathways drive GCA inflammation. The **interleukin-17 (IL-17)/T helper 17 (Th17)** axis is steroid-sensitive and drives systemic symptoms. The interferon gamma (IFN-γ)/T helper 1 (Th1) axis is steroid-resistant and drives vascular occlusion and chronic disease.
 
-**Clinical features and likelihood ratios.** Most prevalent symptoms are **headache (65%)**, **jaw claudication (45%)**, **visual disturbance (30%)**, and **permanent visual loss (15%; 10%–15% on p. 1604)**; less common are swallowing claudication (8%), tongue claudication (6%), limb/arm claudication (4%), and cough/sore throat (4%) (<a href="?chapter=100#p1603">p1603</a>–<a href="?chapter=100#p1604">1604</a>). Constitutional symptoms include weight loss/anorexia (**50%**), fever/fever of unknown origin (**45%**), and fatigue (**40%**); nonerosive arthritis occurs in ~25% and large-vessel vasculitis in **25%** (up to one-third in Harrison 22e, carrying an **18-fold** increased risk of thoracic aortic aneurysm) (<a href="?chapter=100#p1603">p1603</a>). On exam (abnormal in up to two-thirds), decreased temporal pulse (**46%**) exceeded scalp artery tenderness (**27%**) in one study; swollen/nodular artery (**20%**) equaled large-artery bruit (**20%**) (<a href="?chapter=100#p1603">p1603</a>). Highest positive likelihood ratios (LR+): single symptoms—**jaw claudication (6.9)**, **diplopia (3.7)**, **scalp tenderness (3.1)**; combinations—**jaw claudication + decreased vision (44)**, **jaw claudication + diplopia (30)**, **new headache + jaw claudication + scalp tenderness (19)** (<a href="?chapter=100#p1604">p1604</a>). **Anterior ischemic optic neuropathy (AION)** is the commonest ocular lesion (chalky white edematous optic disc acutely; optic disc cupping late); warning signs are amaurosis fugax, postural visual change, and diplopia, and vision lost for **more than a few hours** very rarely returns (<a href="?chapter=100#p1603">p1603</a>–<a href="?chapter=100#p1604">1604</a>).
+### Clinical features
 
-**Laboratory findings, imaging, and temporal artery biopsy.** ESR is markedly elevated (often 80–100+ mm/h), accompanied by normo- to hypochromic anemia, reactive thrombocytosis, elevated CRP/haptoglobin/alpha-2 globulin, and mild transaminitis or elevated alkaline phosphatase (<a href="?chapter=100#p1604">p1604</a>). Hazzard names **temporal artery biopsy (TAB)** the diagnostic gold standard: obtain a specimen **`≥1 cm`** (preferably **`>2 cm`**), sectioned at **3 to 5 mm** intervals; **never delay corticosteroids for biopsy**, obtaining it ideally within **1 week** (within **2 weeks** per ACR/Vasculitis Foundation [VF] 2021 and Harrison 22e) (<a href="?chapter=100#p1604">p1604</a>–<a href="?chapter=100#p1605">1605</a>). Positive pathology shows panarteritis at the intima-media junction with predominantly **mononuclear** infiltrates or granulomatous inflammation; **multinucleated giant cells appear in only 50%** of specimens (<a href="?chapter=100#p1605">p1605</a>). Because of skip lesions, an initial biopsy is **negative in up to one-third** (especially with predominant subclavian disease): first reevaluate the specimen carefully; contralateral biopsy infrequently confirms but may be pursued when suspicion stays very high (<a href="?chapter=100#p1605">p1605</a>).
+GCA causes ischemic, constitutional, and large-vessel symptoms. Large-vessel vasculitis occurs in 25% and carries an 18-fold increased risk of thoracic aortic aneurysm.
 
-> **Current practice: First-line vascular imaging vs biopsy in GCA.** While Hazzard p. 1604 states Doppler ultrasound cannot routinely replace biopsy, the **2023 EULAR Imaging in Large Vessel Vasculitis Update** recommends **temporal and axillary artery ultrasound** ("halo sign") as the **first-line imaging test** in all patients with suspected GCA where trained expertise is promptly available (with 18F-fluorodeoxyglucose positron emission tomography [FDG-PET] or MRI as alternatives). By contrast, the **2021 ACR/VF guideline** conditionally favors initial unilateral TAB (`>1 cm`, within **2 weeks** of starting oral glucocorticoids) over ultrasound in US settings, followed by noninvasive large-vessel vascular imaging (CT/MR angiography, ultrasound, or FDG-PET) after a negative biopsy and at baseline for newly diagnosed GCA—superseding Hazzard p. 1606's routine yearly plain chest radiograph. Never delay glucocorticoids for imaging or biopsy. [2023 EULAR Imaging Update](https://pubmed.ncbi.nlm.nih.gov/37550004/) · [ACR/VF 2021 GCA Guideline](https://doi.org/10.1002/art.41774).
+- **Cranial and ischemic:** headache (65%), jaw claudication (45%), visual disturbance (30%), and permanent visual loss (10%–15%).
+- **Other claudication and respiratory:** swallowing (8%), tongue (6%), or limb claudication (4%), plus cough or sore throat (4%).
+- **Constitutional and musculoskeletal:** weight loss or anorexia (50%), fever (45%), fatigue (40%), and nonerosive arthritis (25%).
 
-**Classification criteria.** Under the **1990 ACR criteria** (94% sensitivity, 91% specificity), **`≥3 of 5`** classify GCA: (1) age at onset **`≥50 years`**, (2) new localized headache, (3) temporal artery tenderness or decreased pulsation unrelated to cervical arteriosclerosis, (4) Westergren ESR **`≥50 mm/h`**, and (5) abnormal artery biopsy (predominantly mononuclear infiltrate or granulomatous inflammation, usually with multinucleated giant cells). CRP, leukopenia, and polymorphonuclear infiltrates are **not** 1990 criteria (<a href="?chapter=100#p1605">p1605</a>).
+**Anterior ischemic optic neuropathy (AION)** is the commonest ocular lesion. It produces a chalky white edematous optic disc acutely and disc cupping later. Warning signs are amaurosis fugax, postural visual changes, and diplopia; vision lost beyond a few hours rarely recovers.
 
-> **Current practice: 2022 ACR/EULAR GCA classification criteria.** Validated for research classification after diagnosing vasculitis and excluding mimics (87.0% sensitivity, 94.8% specificity), the **2022 ACR/EULAR criteria** require **age ≥50 years at diagnosis** and classify GCA at **`≥6` points**: positive biopsy or temporal artery ultrasound halo (**+5**); ESR **`≥50 mm/h`** or CRP **`≥10 mg/L`** (**+3**); sudden visual loss (**+3**); morning stiffness in shoulders/neck, jaw or tongue claudication, new temporal headache, scalp tenderness, temporal artery exam abnormality, bilateral axillary imaging involvement, and aortic FDG-PET activity (**+2 each**). [2022 ACR/EULAR GCA Criteria](https://pubmed.ncbi.nlm.nih.gov/36351706/).
+Physical examination is abnormal in up to two-thirds of patients. Decreased temporal pulse (46%) exceeded scalp tenderness (27%), while swollen or nodular arteries (20%) equaled large-artery bruits (20%).
 
-**Treatment, steroid-sparing therapy, and supportive care.** Start glucocorticoids **immediately** upon suspicion—even before biopsy (<a href="?chapter=100#p1605">p1605</a>). Standard initial dosing is oral prednisone **1 mg/kg (40–60 mg/day)** as a single morning dose for **4 to 8 weeks**, or IV pulse methylprednisolone **15 mg/kg (e.g., 1,000 mg/day)** for **active visual symptoms** (<a href="?chapter=100#p1605">p1605</a>). Taper slowly over months (e.g., by 10 mg q2–4 wk to 40 mg, 5 mg q2–4 wk to 20 mg, 2.5 mg q2–4 wk to 10 mg, then 1 mg q2–4 wk); therapy averages **2 years**, relapses occur in up to **two-thirds** (usually as PMR rather than ischemia), and corticosteroid toxicity occurs in **20% to 50%** (35%–65% in Harrison) (<a href="?chapter=100#p1605">p1605</a>–<a href="?chapter=100#p1606">1606</a>). ESR is an imperfect activity marker and must be combined with clinical symptoms (persistent asymptomatic ESR rise may reflect silent aortitis or occult infection) (<a href="?chapter=100#p1605">p1605</a>). **Tocilizumab** (anti-IL-6 receptor α; GiACTA trial, n = 251, 162 mg subcutaneously weekly or every other week + 26-week prednisone taper) should be started **early** in new-onset GCA at high risk of glucocorticoid adverse effects, relapse, or prolonged therapy, and in relapsing disease (<a href="?chapter=100#p1605">p1605</a>). Note (Harrison 22e p. 2902): **IL-6 receptor blockade prevents hepatic CRP and ESR production**, eliminating their reliability for monitoring flares or infection. Methotrexate offers modest steroid-sparing benefit; infliximab was ineffective (<a href="?chapter=100#p1606">p1606</a>). Start **bone-protective therapy** in all patients, consider ***Pneumocystis jirovecii* prophylaxis** at prednisone **`≥20 mg/day`**, and monitor for aortic aneurysms (life expectancy otherwise matches age-matched peers unless severe aortitis develops) (<a href="?chapter=100#p1606">p1606</a>).
+| Clinical finding or combination | Positive likelihood ratio (LR+) |
+| :--- | :--- |
+| Jaw claudication + decreased vision | 44 |
+| Jaw claudication + diplopia | 30 |
+| New headache + jaw claudication + scalp tenderness | 19 |
+| Jaw claudication alone | 6.9 |
+| Diplopia alone | 3.7 |
+| Scalp tenderness alone | 3.1 |
 
-> **Current practice: 2025 EULAR PMR/LVV Recommendations, upadacitinib, and aspirin in GCA.** The **2025 EULAR PMR/LVV Recommendations** mandate **specialist assessment within 24 hours** for suspected GCA, **immediate glucocorticoids** (induction **40–60 mg/day** prednisone-equivalent; IV pulse for threatened vision) without waiting for confirmation, and adjunctive steroid-sparing therapy in selected GCA using either **IL-6 receptor inhibitors** (tocilizumab; ACR/VF 2021 Rec 12 conditionally favors GCs + tocilizumab for newly diagnosed GCA in general) or **upadacitinib 15 mg/day** (selective Janus kinase [JAK] inhibitor; **SELECT-GCA**, *NEJM* 2025: 46.4% vs 29.0% sustained remission at week 52, P = 0.002; **2-year extension**, 2026: continuing upadacitinib 15 mg vs placebo reduced flares 7.4% vs 59.5% and maintained GC-free remission 71.7% vs 31.4%; weigh JAK-inhibitor infection, thrombosis, malignancy, and cardiovascular risks), with **methotrexate** as an alternative. Whereas Hazzard p. 1606 recommends **low-dose aspirin** to reduce cranial ischemic events (AION), **ACR/VF 2021 Rec 15** conditionally recommends aspirin **only for GCA with critical or flow-limiting vertebral or carotid involvement** (efficacy without narrowing remains unclear). [2025 EULAR PMR/LVV Recommendations](https://pubmed.ncbi.nlm.nih.gov/42481270/) · [SELECT-GCA Trial, 2025](https://pubmed.ncbi.nlm.nih.gov/40174237/) · [SELECT-GCA 2-Year Extension, 2026](https://pubmed.ncbi.nlm.nih.gov/42521523/) · [ACR/VF 2021 GCA Guideline](https://doi.org/10.1002/art.41774).
+### Diagnosis, biopsy, and classification criteria
+
+ESR is markedly elevated (often 80 to 100 mm/h or higher), alongside normo- to hypochromic anemia and reactive thrombocytosis. CRP, haptoglobin, and alpha-2 globulin rise, with mild transaminitis or elevated alkaline phosphatase. Hazzard designates **temporal artery biopsy (TAB)** as the gold standard, ideally within 1 week of starting glucocorticoids. Obtain at least a 1 cm specimen (preferably >2 cm), sectioned at 3 to 5 mm intervals.
+
+Pathology shows intima-media panarteritis with predominantly mononuclear infiltrates or granulomatous inflammation. Multinucleated giant cells appear in only 50% of positive specimens. Skip lesions cause an initial negative biopsy in up to one-third of cases, especially with subclavian disease. Reevaluate the specimen first, and consider contralateral biopsy if suspicion stays high.
+
+> Current practice (not the book): The 2023 EULAR guidelines recommend temporal and axillary artery ultrasound ("halo sign") first-line where expertise exists. Baseline noninvasive large-vessel angiography, MRI, or positron emission tomography (PET) replaces annual chest radiographs.
+
+The **1990 ACR criteria** (94% sensitivity, 91% specificity) classify GCA when at least 3 of 5 features are present. CRP, leukopenia, and polymorphonuclear infiltrates are not 1990 criteria.
+
+- Age 50 years or older at onset
+- New localized headache
+- Temporal artery tenderness or decreased pulsation unrelated to cervical arteriosclerosis
+- Westergren ESR 50 mm/h or higher
+- Abnormal artery biopsy
+
+> Current practice (not the book): 2022 ACR/EULAR criteria require age >=50 and >=6 points. Biopsy or ultrasound halo scores +5; ESR >=50 mm/h, CRP >=10 mg/L, or sudden vision loss scores +3. Clinical or imaging items add +2.
+
+### Treatment and steroid-sparing therapy
+
+**Start glucocorticoids immediately** upon suspicion without waiting for biopsy. Give oral prednisone 1 mg/kg (40 to 60 mg/day) as a single morning dose for 4 to 8 weeks. For active visual symptoms, give intravenous pulse methylprednisolone 15 mg/kg, such as 1,000 mg/day.
+
+Taper prednisone gradually over months; therapy averages 2 years. Relapses occur in up to two-thirds, usually as PMR rather than ischemia. Glucocorticoid toxicity affects 20% to 50% of patients.
+
+- **Above 40 mg/day:** reduce by 10 mg every 2 to 4 weeks to 40 mg.
+- **40 to 20 mg/day:** reduce by 5 mg every 2 to 4 weeks to 20 mg.
+- **20 to 10 mg/day:** reduce by 2.5 mg every 2 to 4 weeks to 10 mg. Below 10 mg, reduce by 1 mg every 2 to 4 weeks.
+
+Combine ESR with symptoms when monitoring, as a persistent asymptomatic ESR rise can reflect silent aortitis or occult infection. Start **subcutaneous tocilizumab** (162 mg weekly or every other week) early for relapse, prolonged therapy, or high toxicity risk. Methotrexate offers modest steroid-sparing benefit, whereas infliximab is ineffective.
+
+Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis jirovecii* prophylaxis at prednisone 20 mg/day or higher. Monitor for aortic aneurysms, as life expectancy otherwise matches peers without severe aortitis.
+
+> Current practice (not the book): The 2025 EULAR guidelines advise referral within 24 hours and immediate glucocorticoids. Selected GCA receives tocilizumab or upadacitinib 15 mg/day; interleukin-6 blockade normalizes CRP and ESR, masking flares.
+
+> Current practice (not the book): Hazzard recommends routine low-dose aspirin. However, the 2021 ACR/Vasculitis Foundation guideline conditionally recommends aspirin only for critical or flow-limiting vertebral or carotid stenosis.
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard p. 1603–1606</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/37550004/">2023 EULAR Imaging Update</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36351706/">2022 ACR/EULAR GCA Criteria</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42481270/">2025 EULAR PMR/LVV Recommendations</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40174237/">SELECT-GCA Trial, NEJM 2025</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/42521523/">SELECT-GCA 2-Year Extension, 2026</a>; <a href="https://doi.org/10.1002/art.41774">ACR/Vasculitis Foundation 2021 GCA Guideline</a></p>
+
+## Book quirks
+
+- On p. 1592, Gottron papules are printed as occurring over the "[orsal]" (dorsal) aspects of metacarpophalangeal and interphalangeal joints.
+- On p. 1592, the Table 100-2 footnote misprints CADM as "cancer-associated dermatomyositis" instead of clinically amyopathic dermatomyositis.
+- On p. 1594, antisynthetase syndrome prognosis is misprinted as a "5-year mortality rate ... 88% to 97%" instead of 5-year survival.
+- On p. 1598, colchicine toxicity is misprinted as impairing "myotubules" instead of microtubules.
+- On p. 1598, rifampin is erroneously listed among CYP3A4 inhibitors that raise statin levels, whereas rifampin is a CYP3A4 inducer that lowers statin concentrations.
+- On p. 1598, the SLCO1B1 c.521T>C variant is misprinted as causing "increased hepatic uptake" of statins instead of decreased hepatic uptake.
+- On p. 1603, the prose prints giant cell arteritis age of onset as "older than 50," whereas Table 100-5 (p. 1605) and classification criteria specify 50 years or older.
 
 ## Key numbers
 
-**Myopathy assessment and aging pitfalls**
-- MRC strength scale **0–5**; healthy older adult holds full resistance **2–4 seconds**; symmetric proximal weakness = myopathy; distal or asymmetric = neuropathy or **s-IBM** (<a href="?chapter=100#p1589">p1589</a>–<a href="?chapter=100#p1590">1590</a>).
-- Primary muscle enzymes: **CK** and **aldolase** (secondary: AST, ALT, LDH); elevated CK retains equal diagnostic accuracy in adults **>65 years** (<a href="?chapter=100#p1590">p1590</a>).
-- EMG: **MUAP duration decreases in myopathy** and increases in neuropathy (short, small, polyphasic MUAPs + fibrillations/positive sharp waves in myositis); aging and cool limbs slightly prolong MUAP duration, **never causing fibrillations/positive sharp waves**; **never biopsy a muscle recently tested by EMG** (<a href="?chapter=100#p1590">p1590</a>–<a href="?chapter=100#p1591">1591</a>). *Asked June 2023.*
-- Aging biopsy (**>70 years**): type II fiber atrophy, type II satellite-cell loss, neurogenic grouping, ragged red / COX-negative fibers, necrosis, ring-fibers, central nuclei; biopsy accuracy for myositis **≥65 years** approximates younger adults (<a href="?chapter=100#p1591">p1591</a>).
+### What the exam asked
+- **2026:** Negative temporal artery biopsy never excludes GCA; start steroids first, repeat biopsy or image.
+- **2025:** Add early tocilizumab to glucocorticoids in new-onset GCA at high risk of steroid toxicity.
+- **2023:** PMR causes symmetric shoulder-over-hip aching with preserved true muscle strength and normal CK.
+- **2023:** Classic dermatomyositis shows proximal myopathic EMG (short, small, polyphasic MUAPs) and mononuclear perivascular infiltrate.
+- **2022:** Temporal artery tenderness or weak pulse meets 1990 ACR criteria; CRP and neutrophils do not.
+- **2021:** PMR shows negative ANA/RF, normal CK, and normocytic anemia; microcytic anemia suggests another cause.
+- **2020:** Amiodarone inhibits CYP3A4, raising statin myopathy risk; PMR arthritis is mild, symmetric, and nonerosive.
 
-**Idiopathic inflammatory myopathies**
-- **Dermatomyositis**: ILD in **20%–80%**; internal malignancy in **~15%** of adults (**>40 years**: ovarian, lung, pancreatic, stomach, colorectal); **anti-TIF1-γ (p155/140)** in **40%–75%** of cancer-associated DM; **anti-MDA5** in **50%** of **CADM** (Table 100-2 footnote misprints CADM as cancer-associated *[sic]*); DM infiltrate = macrophages, B cells, **CD4+ plasmacytoid dendritic cells** (Harrison 22e) and **MxA** is more specific than MHC-I; **IVIG** approved for DM (**ProDERM** 2022, 79% vs 44%) (<a href="?chapter=100#p1592">p1592</a>–<a href="?chapter=100#p1594">1594</a>). *Asked June 2023.*
-- **IMNM**: **~20%** seronegative; **anti-HMGCR** = **6%–10%** of IIMs (**90%** statin-exposed if **>50 years**, **HLA-DRB1*11:01**) -> **screen anti-HMGCR and seronegative IMNM for cancer**; **anti-SRP** = **5%–10%** of IIMs -> **screen for myocarditis** (<a href="?chapter=100#p1594">p1594</a>).
-- **ASyS**: **anti-Jo-1** (**15%–20%**) = more myositis; **anti-PL-7 / PL-12** = severe ILD; **5-year survival** ~75%–90% (p. 1594 misprints "5-year mortality 88%–97%" *[sic]*) (<a href="?chapter=100#p1594">p1594</a>).
-- Older PM-DM (Marie cohort, **≥65 years**): esophageal dysfunction **35% vs 16%**, bacterial pneumonia **21% vs 5%**, complete remission **13.6% vs 41%**, mortality **48% vs 7%** (**54%** malignancy, **36%** pneumonia) (<a href="?chapter=100#p1595">p1595</a>).
-- **s-IBM**: most common IIM **>50 years** (median age **65**, men **2–3×** women); asymmetric **finger/wrist flexors, quadriceps, tibialis anterior** (distal in **50%**, predominates in up to **1/3**); CK normal in **~20%** and **`≤12×` upper limit of normal** in most; **anti-cN1A** 72% sens / 92% spec (early studies); EMG atypical in **30%**; criteria (finger/quad weakness + endomysial inflammation + invasion or rimmed vacuoles) **90%** sens / **96%** spec; refractory to steroids (only consider immunosuppression if rapid progression + **CK >15× upper limit of normal** or overlap); **prescribe strength training** (<a href="?chapter=100#p1595">p1595</a>–<a href="?chapter=100#p1596">1596</a>).
+| Number | What it means | Asked? |
+| :--- | :--- | :--- |
+| 10%–15% | Permanent GCA vision loss (AION; rarely recovers >few hours) | 2026, 2025 |
+| 1 mg/kg (40–60 mg/day) | Immediate oral prednisone for GCA without visual loss | 2026, 2025 |
+| ≥1 cm (>2 cm ideal) | Temporal artery biopsy length within 1 wk; up to 1/3 negative | 2026, 2025 |
+| 15 mg/kg (1,000 mg/day) | Immediate IV methylprednisolone for active GCA visual symptoms | 2026 |
+| LR+ 6.9 / 44 | GCA likelihood ratio: jaw claudication alone / with vision loss | 2026 |
+| 162 mg SC q1–2 wk | Early tocilizumab in GCA; steroid taper averages ~2 years | 2025 |
+| 20%–50% / up to 2/3 | GCA glucocorticoid toxicity rate / relapse rate during taper | 2025 |
+| ≥50 yr (90% >60 yr) | PMR and GCA onset age threshold | 2023, 2022, 2021, 2020 |
+| ≥4/6 (≥5/8 with US) | 2012 EULAR/ACR PMR score: stiffness >45 min (+2), RF− (+2) | 2023, 2021 |
+| 75%–90% vs 50%–70% | PMR shoulder-girdle pain vs hip-girdle pain (1/3 nonerosive arthritis) | 2023, 2020 |
+| ~15% (>40 yr) | Adult dermatomyositis malignancy risk; anti-TIF1-γ in 40%–75% of cancer-DM | 2023 |
+| ≥3 of 5 | 1990 ACR GCA criteria: age ≥50, ESR ≥50 mm/h (50% giant cells) | 2022 |
+| 80%–90% | PMR with ESR >40 mm/h or raised CRP; 2/3 normocytic anemia | 2021 |
+| 2:1 | PMR female-to-male ratio | 2020 |
+| 5%–10% / ~1% / ~0.1% | Statin myalgia (normal CK) / myositis (high CK) / rhabdomyolysis | 2020 |
+| 6 mo (up to 4 yr) | Median statin myopathy onset; resolves 2–3 mo after stopping | 2020 |
+| >10× ULN | Creatine kinase cutoff to discontinue statin immediately | — |
+| >6% (<6% normal) | 24-hour urine creatinuria confirming corticosteroid myopathy (normal CK) | — |
+| ≤12× ULN (~20% normal) | CK in sporadic IBM (most common IIM >50 yr; men 2–3×) | — |
+| 32% | Immune checkpoint inhibitor myositis with concomitant myocarditis | — |
+| 6%–10% (90% statin >50 yr) | Anti-HMGCR IMNM; screen anti-HMGCR and seronegative IMNM for cancer | — |
+| 5%–10% | Anti-SRP IMNM (high CK, dysphagia); screen all for myocarditis | — |
+| 12.5–25 mg/day | Initial PMR prednisone; response 2–4 wk, taper 12–18 mo | — |
+| 15%–20% / 40%–60% | GCA occurs in PMR / PMR occurs in GCA (presenting 25%) | — |
+| ≥20 mg/day | Prednisone threshold for *Pneumocystis jirovecii* prophylaxis in GCA | — |
 
-**Drug, endocrine, dystrophic, and axial myopathies**
-- **Statins**: myalgia (normal CK) **5%–10%**, myositis **~1%**, rhabdomyolysis **~0.1%** (EAS 2015: ~1 per 100,000 patient-years), exercise symptoms up to **25%**; median onset **6 months** (up to **4 years**); **stop if CK >10× upper limit of normal**; resolves median **2–3 months** (persistent -> anti-HMGCR IMNM); ***SLCO1B1* C-allele** OR **4.4–4.5** hetero / **16.9–17.4** homo via **decreased** hepatic uptake (p. 1598 misprints "increased" *[sic]*); **CYP3A4 inhibitors** (amiodarone, cyclosporine, HIV protease inhibitors, erythromycin, clarithromycin—not rifampin *[sic]*); routine **coenzyme Q10** = no benefit (<a href="?chapter=100#p1598">p1598</a>). *Asked 2020.*
-- **Corticosteroid myopathy**: hip-girdle ± respiratory weakness, **normal CK**, noninflammatory EMG, **type II (IIb) atrophy**, 24-hour urine creatinuria **`>6%`** (normal `<6%`); treat with **steroid taper + reconditioning exercise** (<a href="?chapter=100#p1597">p1597</a>).
-- **Colchicine**: binds tubulin -> **microtubule** disruption (p. 1598 misprints "myotubules" *[sic]*), elevated CK, vacuolar myopathy; **renal insufficiency** risks toxicity even at low prophylactic gout doses -> **always adjust dose for renal function** (<a href="?chapter=100#p1598">p1598</a>).
-- **Alcohol**: acute mimics PM (CK drops over days–1 week with conservative care—**avoid early steroids**); chronic = normal CK, type II atrophy (<a href="?chapter=100#p1597">p1597</a>–<a href="?chapter=100#p1598">1598</a>).
-- **Immune checkpoint inhibitors**: **32%** of ICI myositis complicated by **myocarditis**; **HCQ**: onset **6 months–21 years** (median age 66), rimmed vacuoles, curvilinear bodies, heart failure, QT prolongation (<a href="?chapter=100#p1599">p1599</a>).
-- **Thyroid & osteomalacia**: hypothyroidism ~**7%** (neuromuscular symptoms up to **80%**, pseudomyotonia, elevated CK; recovery by **6 months**, up to **10%** weak at 1 yr); hyperthyroidism up to **4%** (weakness > atrophy, **paradoxically normal CK**); osteomalacia (vitamin D deficiency -> waddling gait, normal CK) (<a href="?chapter=100#p1596">p1596</a>–<a href="?chapter=100#p1597">1597</a>).
-- **OPMD** (AD, *PABPN1*, 5th–6th decade, Ashkenazi Jewish / French-Canadian / Spanish prevalence): ptosis + dysphagia before limb weakness; **camptocormia / dropped head**: resolves supine (<a href="?chapter=100#p1599">p1599</a>–<a href="?chapter=100#p1600">1600</a>).
-
-**Polymyalgia rheumatica (PMR)**
-- Age **`≥50`** (**90% >60**), **2:1** female:male; incidence **50/100,000/yr**, prevalence **600/100,000**; **GCA in 15%–20%** of PMR; **PMR in 40%–60%** of GCA (presenting in **25%**) (<a href="?chapter=100#p1600">p1600</a>). *Asked 2020.*
-- **Shoulder pain (75%–90%) > hip pain (50%–70%)**; constitutional symptoms **1/3**; mild nonerosive polyarthritis **1/3**; RS3PE-like hand pitting edema up to **8%**; ESR (>40) or CRP elevated in **≥80%–90%**; normocytic anemia **2/3**; abnormal liver function tests up to **1/3**; **RF, anti-CCP, ANA negative; CK normal** (<a href="?chapter=100#p1601">p1601</a>). *Asked December 2021, June 2023 Basic.*
-- **2012 EULAR/ACR criteria**: required **age ≥50 + bilateral shoulder aching + abnormal ESR/CRP**; score **`≥4`/6** without ultrasound (68% sens / 78% spec) or **`≥5`/8** with ultrasound (66% sens / 81% spec): morning stiffness **>45 min (+2)**, absent RF/anti-CCP **(+2)**, hip pain/limited range of motion **(+1)**, absent other joint involvement **(+1)**, ultrasound items **(+1 each)** (<a href="?chapter=100#p1602">p1602</a>).
-- **Therapy**: book prednisone **12.5–25 mg/day** (**2025 EULAR**: **15–25 mg/day**, specialist referral, delay GCs until confirmed in most PMR); response at **2 weeks**, near-complete at **4 weeks**; taper to **10 mg/day in 4–8 weeks**, then **1 mg every 4 weeks** (min **12–18 months**; **75%** off by **2 years**; **25%** relapse; **10%–30%** chronic ≤5 mg/day); **2025 EULAR** recommends adjunctive **IL-6R inhibitors** (**sarilumab** approved / **tocilizumab**) for selected PMR (methotrexate alternative); **avoid NSAIDs** as primary PMR therapy (<a href="?chapter=100#p1601">p1601</a>–<a href="?chapter=100#p1602">1602</a>).
-
-**Giant cell arteritis (GCA)**
-- Age **`≥50`**; incidence **17–27/100,000/yr**, prevalence **~200/100,000**; headache **65%**, jaw claudication **45%**, visual disturbance **30%**, **permanent visual loss 10%–15%** (AION; vision lost >few hours rarely returns); large-vessel disease **25%** (**18×** thoracic aortic aneurysm risk, Harrison) (<a href="?chapter=100#p1603">p1603</a>–<a href="?chapter=100#p1604">1604</a>).
-- **Highest LR+**: jaw claudication **6.9**, diplopia **3.7**, scalp tenderness **3.1**; jaw claudication + decreased vision **44**, jaw claudication + diplopia **30**, headache + jaw claudication + scalp tenderness **19** (<a href="?chapter=100#p1604">p1604</a>).
-- **1990 ACR criteria (`≥3 of 5`)**: age **`≥50`**, new headache, temporal artery tenderness/diminished pulse, Westergren ESR **`≥50 mm/h`**, abnormal biopsy (mononuclear/granulomatous; giant cells in **50%**); **NOT CRP, leukopenia, or neutrophils** (<a href="?chapter=100#p1605">p1605</a>). **2022 ACR/EULAR**: age **`≥50`** required + **`≥6`** points (biopsy/US halo **+5**; ESR ≥50 or CRP **≥10 mg/L +3**; sudden visual loss **+3**; 7 items **+2** each). *Asked June 2022.*
-- **Biopsy & imaging**: TAB **`≥1 cm`** (preferably **`>2 cm`**), sectioned **3–5 mm**, ideally within **1 week** (**2 weeks**, ACR/VF 2021); initial TAB negative in up to **1/3** -> review specimen, consider contralateral TAB or vascular imaging (**2023 EULAR**: temporal + axillary **US first-line**; **ACR/VF 2021**: baseline CT/MR angiography) (<a href="?chapter=100#p1604">p1604</a>–<a href="?chapter=100#p1605">1605</a>). *Asked June 2026 Basic.*
-- **Emergency therapy & steroid-sparing**: **2025 EULAR** specialist referral **within 24 hours** + **immediate GCs** (standard initial oral prednisone **1 mg/kg [40–60 mg/day]**; **15 mg/kg [1,000 mg/day] IV** pulse for active visual symptoms); average **2 years** (relapse up to **2/3**, steroid toxicity **20%–50%**); early **tocilizumab** (162 mg SC q1–2 wk) or **upadacitinib 15 mg/day** (**2025 EULAR**; methotrexate alternative; **IL-6R blockade suppresses CRP/ESR**); bone protection for all, ***P. jirovecii* prophylaxis** considered at **`≥20 mg/day`**; **aspirin** restricted to critical carotid/vertebral stenosis per ACR/VF 2021 Rec 15 (<a href="?chapter=100#p1605">p1605</a>–<a href="?chapter=100#p1606">1606</a>). *Asked June 2025 Basic, June 2026 Basic.*
+<p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589–1606</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a914458cacf7c8f2fe7390b,mcq-0aa5f686e3b59340f14db1f7,mcq-1fcd40e8291a57c865060963,mcq-b278a02fd7eb7f2e75f74912,mcq-186034b9ada01a15d0310a5d,mcq-d9237aba5608ead24fbab02e,mcq-775eea0fe2be25460871ab1d,mcq-12c69c59f425d3c5e2eb601a">Asked 8x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
 
@@ -160,13 +354,25 @@ Giant cell arteritis (GCA) is a systemic, segmental, focal granulomatous panarte
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b278a02fd7eb7f2e75f74912"><span>June 2023 Q29</span> Dermatomyositis rash, proximal myopathic EMG, and biopsy infiltrate</a> <a class="study-source-link" href="?chapter=100#p1592" aria-label="exam reference, p1592">p1592</a></p>
 
-<details class="study-self-check" data-check-key="100s:recall-1"><summary>What is the most common inflammatory myopathy after age 50, what weakness pattern characterizes it, and what is its mainstay treatment?</summary><strong>Sporadic inclusion body myositis (s-IBM)</strong> (median diagnosis age 65, men <strong>2–3×</strong> women): insidious, often <strong>asymmetric finger/wrist flexor, quadriceps, and tibialis anterior</strong> weakness with normal-to-mildly elevated CK (≤12× normal); refractory to standard immunosuppression—treat with <strong>prescribed strength training</strong>, bracing/splinting, and dysphagia care (<a href="?chapter=100#p1595">p1595</a>–<a href="?chapter=100#p1596">1596</a>).</details>
+<details class="study-self-check" data-check-key="100s:recall-1"><summary>What is the most common inflammatory myopathy after age 50, what weakness pattern characterizes it, and what is its mainstay treatment?</summary>
+
+<strong>Sporadic inclusion body myositis</strong> causes asymmetric finger/wrist flexor, quadriceps, tibialis anterior weakness; use strength training, bracing, dysphagia care because immunosuppression fails (CK ≤12×). (<a href="?chapter=100#p1595">p1595</a>)
+
+</details>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-775eea0fe2be25460871ab1d"><span>2020 Q36</span> Statin myopathy risk and CYP3A4 interaction with amiodarone</a> <a class="study-source-link" href="?chapter=100#p1598" aria-label="related reading, p1598">p1598</a></p>
 
-<details class="study-self-check" data-check-key="100s:recall-2"><summary>At what CK threshold must a statin be discontinued, how does the SLCO1B1 C-allele increase myopathy risk, and what if CK stays elevated after stopping?</summary>Stop the statin when CK exceeds <strong>10 times the upper limit of normal</strong>; the <strong>SLCO1B1 c.521T&gt;C</strong> variant causes <strong>decreased hepatic statin uptake</strong> (p. 1598 misprints "increased"), raising systemic exposure; persistent weakness or hyperCKemia after stopping warrants evaluation for another myopathy or <strong>anti-HMGCR immune-mediated necrotizing myopathy</strong> (<a href="?chapter=100#p1598">p1598</a>).</details>
+<details class="study-self-check" data-check-key="100s:recall-2"><summary>At what CK threshold must a statin be discontinued, how does the SLCO1B1 C-allele increase myopathy risk, and what if CK stays elevated after stopping?</summary>
 
-<details class="study-self-check" data-check-key="100s:recall-3"><summary>How do you distinguish corticosteroid myopathy from active inflammatory myositis relapse, and how is colchicine myopathy prevented?</summary>Steroid myopathy shows <strong>normal CK</strong>, <strong>noninflammatory EMG</strong>, type II (IIb) fiber atrophy, and 24-hour urine creatinuria <strong>&gt;6%</strong>—treat with a <strong>steroid taper and reconditioning exercise</strong> (<a href="?chapter=100#p1597">p1597</a>). Colchicine disrupts <strong>microtubules</strong> (p. 1598 misprints "myotubules") and causes vacuolar myopathy in <strong>renal insufficiency</strong> even at low prophylactic gout doses—<strong>always adjust dose for renal function</strong> (<a href="?chapter=100#p1598">p1598</a>).</details>
+<strong>Stop statins when CK &gt;10× ULN</strong>; SLCO1B1 c.521T&gt;C reduces hepatic uptake, raising systemic exposure; persistent hyperCKemia/weakness requires ruling out anti-HMGCR necrotizing or other myopathy. (<a href="?chapter=100#p1598">p1598</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-3"><summary>How do you distinguish corticosteroid myopathy from active inflammatory myositis relapse, and how is colchicine myopathy prevented?</summary>
+
+<strong>Steroid myopathy has normal CK, noninflammatory EMG, type II/IIb atrophy, 24-h creatinuria &gt;6%</strong>; prevent colchicine vacuolar myopathy (microtubule disruption) via renal dose adjustment. (<a href="?chapter=100#p1597">p1597</a>)
+
+</details>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-12c69c59f425d3c5e2eb601a"><span>2020 Q9</span> Polymyalgia rheumatica epidemiology and nonerosive peripheral synovitis</a> <a class="study-source-link" href="?chapter=100#p1600" aria-label="related reading, p1600">p1600</a></p>
 
@@ -174,7 +380,11 @@ Giant cell arteritis (GCA) is a systemic, segmental, focal granulomatous panarte
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d9237aba5608ead24fbab02e"><span>December 2021 Q35</span> Polymyalgia rheumatica laboratory profile and negative ANA/RF</a> <a class="study-source-link" href="?chapter=100#p1601" aria-label="related reading, p1601">p1601</a></p>
 
-<details class="study-self-check" data-check-key="100s:recall-4"><summary>How do the 2025 EULAR recommendations differentiate starting glucocorticoids and adjunctive therapy in suspected PMR versus GCA?</summary>Refer all suspected PMR/GCA to a specialist—and suspected GCA <strong>within 24 hours</strong>. Start glucocorticoids <strong>immediately</strong> for strong suspicion of GCA (<strong>40–60 mg/day</strong>; IV pulse for threatened vision) without waiting for confirmation, whereas in most suspected PMR glucocorticoids can be <strong>delayed until confirmed</strong> (induction <strong>15–25 mg/day</strong>). Add <strong>IL-6 receptor inhibitors</strong> (tocilizumab/sarilumab) for selected PMR or GCA, or <strong>upadacitinib</strong> for GCA (methotrexate alternative) (<a href="?chapter=100#p1601">p1601</a>–<a href="?chapter=100#p1605">1605</a>).</details>
+<details class="study-self-check" data-check-key="100s:recall-4"><summary>How do the 2025 EULAR recommendations differentiate starting glucocorticoids and adjunctive therapy in suspected PMR versus GCA?</summary>
+
+<strong>Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed (15–25 mg/day)</strong>; add tocilizumab/sarilumab or upadacitinib (GCA). (<a href="?chapter=100#p1601">p1601</a>)
+
+</details>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-186034b9ada01a15d0310a5d"><span>June 2022 Q72</span> 1990 ACR vs 2022 ACR/EULAR classification criteria for giant cell arteritis</a> <a class="study-source-link" href="?chapter=100#p1605" aria-label="related reading, p1605">p1605</a></p>
 
@@ -182,29 +392,75 @@ Giant cell arteritis (GCA) is a systemic, segmental, focal granulomatous panarte
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6a914458cacf7c8f2fe7390b"><span>June 2026 Basic Q116</span> Giant cell arteritis with acute vision loss and a negative biopsy</a> <a class="study-source-link" href="?chapter=100#p1605" aria-label="exam reference, p1605">p1605</a></p>
 
+
+
+<details class="study-self-check" data-check-key="100s:recall-5"><summary>How do EMG motor unit action potentials (MUAPs) differ between myopathy and neuropathy, and do normal aging or cool limbs cause fibrillations?</summary>
+
+<strong>Myopathy gives short, small, polyphasic MUAPs, whereas neuropathy prolongs MUAP duration</strong>; aging never causes fibrillations/positive sharp waves, and cooling reduces spontaneous activity. (<a href="?chapter=100#p1590">pp1590–1591</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-6"><summary>Which muscle biopsy changes occur with normal aging (&gt;70 years), and does aging ruin biopsy accuracy for myositis?</summary>
+
+<strong>Aging shows type II atrophy, neurogenic grouping, ragged red/COX-negative fibers, and central nuclei</strong>; no, myositis biopsy accuracy at ≥65 approximates younger adults. (<a href="?chapter=100#p1591">p1591</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-7"><summary>Which autoantibodies in dermatomyositis and IMNM signal malignancy screening versus myocarditis screening?</summary>
+
+<strong>Screen for malignancy with anti-TIF1-γ (40%–75% of cancer-associated DM) and anti-HMGCR or seronegative IMNM</strong>; screen anti-SRP IMNM for myocarditis. (<a href="?chapter=100#p1592">pp1592–1594</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-8"><summary>How do anti-Jo-1 versus anti-PL-7/PL-12 differ in antisynthetase syndrome (ASyS)?</summary>
+
+<strong>Anti-Jo-1 (15%–20% of IIMs) causes more prominent myositis, whereas anti-PL-7/PL-12 cause more prevalent, severe ILD</strong>, lowering 5-year survival (~90% vs 75% non-Jo-1). (<a href="?chapter=100#p1592">p1592</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-9"><summary>How do acute and chronic alcoholic myopathy differ on CK and early management?</summary>
+
+<strong>Acute alcoholic myopathy shows high CK (avoid early steroids) versus normal CK in chronic (type II atrophy)</strong>; acute CK drops within days–1 week conservatively. (<a href="?chapter=100#p1597">pp1597–1598</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-10"><summary>What cardiac complications occur with immune checkpoint inhibitor (ICI) myositis and hydroxychloroquine (HCQ) myopathy?</summary>
+
+<strong>ICI myositis carries concomitant myocarditis (32% of cases), while HCQ myopathy causes heart failure and QT prolongation</strong> (with rimmed vacuoles/curvilinear bodies on biopsy). (<a href="?chapter=100#p1599">p1599</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-11"><summary>How do hypothyroid and hyperthyroid myopathy differ on serum CK, and what distinguishes oculopharyngeal muscular dystrophy (OPMD)?</summary>
+
+<strong>Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal</strong>; AD OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. (<a href="?chapter=100#p1596">pp1596–1597</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-12"><summary>How strongly do polymyalgia rheumatica (PMR) and giant cell arteritis (GCA) overlap?</summary>
+
+<strong>GCA occurs in 15%–20% of PMR patients, whereas PMR occurs in 40%–60% of GCA patients</strong> (and is the presenting feature in 25%). (<a href="?chapter=100#p1600">p1600</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-13"><summary>What are the mandatory entry criteria and score thresholds of the 2012 EULAR/ACR PMR classification criteria?</summary>
+
+<strong>Mandatory: age ≥50, bilateral shoulder aching, abnormal ESR/CRP; ≥4/6 (no US) or ≥5/8 (US)</strong> (stiffness &gt;45min +2, hip +1, RF/CCP− +2, other-joints− +1). (<a href="?chapter=100#p1601">pp1601–1602</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-14"><summary>Which clinical features carry the highest positive likelihood ratios for giant cell arteritis (GCA)?</summary>
+
+<strong>Jaw claudication (LR+ 6.9), diplopia (3.7), and scalp tenderness (3.1)</strong>; combining jaw claudication with decreased vision markedly raises diagnostic likelihood to LR+ 44. (<a href="?chapter=100#p1604">p1604</a>)
+
+</details>
+
+<details class="study-self-check" data-check-key="100s:recall-15"><summary>What are the 1990 ACR GCA criteria, what temporal artery biopsy length is needed, and how do standard initial steroids differ from dosing for active visual symptoms?</summary>
+
+<strong>≥3/5: age ≥50, new headache, TA tenderness/low pulse, ESR ≥50, abnormal biopsy</strong> (≥1cm/&gt;2cm ideal); prednisone 1mg/kg (40–60mg/d) vs IV methylprednisolone 15mg/kg (1,000mg/d) for visual symptoms. (<a href="?chapter=100#p1604">pp1604–1605</a>)
+
+</details>
+
 <div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>
-
-<details class="study-self-check" data-check-key="100s:recall-5"><summary>How do EMG motor unit action potentials (MUAPs) differ between myopathy and neuropathy, and do normal aging or cool limbs cause fibrillations?</summary><strong>Myopathy</strong> produces <strong>short, small, polyphasic MUAPs</strong> (plus fibrillations/positive sharp waves in inflammatory myopathy), whereas neuropathy increases MUAP duration; fibrillations and positive sharp waves are <strong>not seen with aging alone</strong>, and cool limbs <strong>reduce</strong> spontaneous activity (<a href="?chapter=100#p1590">pp1590–1591</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-6"><summary>Which muscle biopsy changes occur with normal aging (&gt;70 years), and does aging ruin biopsy accuracy for myositis?</summary>Normal aging shows <strong>type II fiber atrophy</strong>, neurogenic grouping, ragged red/COX-negative fibers, and central nuclei, yet biopsy diagnostic accuracy for myositis at age ≥65 <strong>approximates younger adults</strong> (<a href="?chapter=100#p1591">p1591</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-7"><summary>Which autoantibodies in dermatomyositis and IMNM signal malignancy screening versus myocarditis screening?</summary><strong>Anti-TIF1-γ</strong> (in 40%–75% of cancer-associated DM) and <strong>anti-HMGCR / seronegative IMNM</strong> prompt malignancy screening; <strong>anti-SRP</strong> IMNM warrants <strong>myocarditis</strong> screening (<a href="?chapter=100#p1592">pp1592–1594</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-8"><summary>How do anti-Jo-1 versus anti-PL-7/PL-12 differ in antisynthetase syndrome (ASyS)?</summary><strong>Anti-Jo-1</strong> (15%–20% of IIMs) causes more prominent myositis, whereas <strong>anti-PL-7 and anti-PL-12</strong> are linked to more prevalent, <strong>severe interstitial lung disease</strong> (in one cohort [Aggarwal 2014], 5-year survival was ~<strong>90%</strong> with anti-Jo-1 vs <strong>75%</strong> in non-Jo-1 ASyS) (<a href="?chapter=100#p1592">p1592</a>, <a href="?chapter=100#p1594">p1594</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-9"><summary>How do acute and chronic alcoholic myopathy differ on CK and early management?</summary><strong>Acute alcoholic myopathy</strong> may mimic polymyositis with high CK that <strong>may</strong> drop rapidly over days–1 week with conservative care (<strong>avoid inappropriate early steroids</strong>); <strong>chronic</strong> alcoholic myopathy has <strong>normal CK</strong> and type II fiber atrophy (<a href="?chapter=100#p1597">pp1597–1598</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-10"><summary>What cardiac complications occur with immune checkpoint inhibitor (ICI) myositis and hydroxychloroquine (HCQ) myopathy?</summary>In a multicenter cancer registry, <strong>32%</strong> of ICI myositis cases had concomitant <strong>myocarditis</strong>; <strong>HCQ myopathy</strong> (rimmed vacuoles/curvilinear bodies) can cause <strong>heart failure and QT prolongation</strong> (<a href="?chapter=100#p1599">p1599</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-11"><summary>How do hypothyroid and hyperthyroid myopathy differ on serum CK, and what distinguishes oculopharyngeal muscular dystrophy (OPMD)?</summary>Hypothyroid myopathy <strong>usually raises CK</strong> (normal to markedly elevated; pseudomyotonia may occur), whereas hyperthyroid myopathy has a <strong>paradoxically normal or minimally elevated CK</strong> (<a href="?chapter=100#p1596">pp1596–1597</a>); <strong>OPMD</strong> (AD, <em>PABPN1</em>) presents in the 5th–6th decade with <strong>ptosis and dysphagia</strong> before limb weakness (<a href="?chapter=100#p1599">p1599</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-12"><summary>How strongly do polymyalgia rheumatica (PMR) and giant cell arteritis (GCA) overlap?</summary><strong>GCA occurs in 15%–20%</strong> of PMR patients, while <strong>PMR occurs in 40%–60%</strong> of GCA patients (and is the presenting feature in 25%) (<a href="?chapter=100#p1600">p1600</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-13"><summary>What are the mandatory entry criteria and score thresholds of the 2012 EULAR/ACR PMR classification criteria?</summary>Mandatory: <strong>age ≥50 + bilateral shoulder aching + abnormal ESR/CRP</strong>; score <strong>≥4/6</strong> without ultrasound (morning stiffness &gt;45 min +2, hip pain/limited ROM +1, absent RF/anti-CCP +2, absent other joint involvement +1) or <strong>≥5/8</strong> with ultrasound (<a href="?chapter=100#p1601">pp1601–1602</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-14"><summary>Which clinical features carry the highest positive likelihood ratios for giant cell arteritis (GCA)?</summary><strong>Jaw claudication (LR+ 6.9)</strong>, <strong>diplopia (3.7)</strong>, and <strong>scalp tenderness (3.1)</strong>; combining jaw claudication + decreased vision yields LR+ <strong>44</strong> (<a href="?chapter=100#p1604">p1604</a>).</details>
-
-<details class="study-self-check" data-check-key="100s:recall-15"><summary>What are the 1990 ACR GCA criteria, what temporal artery biopsy length is needed, and how do standard initial steroids differ from dosing for active visual symptoms?</summary>≥3 of 5: <strong>age ≥50, new headache, temporal artery tenderness/reduced pulse, ESR ≥50 mm/h, abnormal biopsy</strong> (biopsy length <strong>≥1 cm, ideally &gt;2 cm</strong>, ideally within 1 wk without delaying steroids); standard initial dosing is oral prednisone <strong>1 mg/kg (40–60 mg/day)</strong>, whereas <strong>active visual symptoms</strong> prompt substantially higher <strong>IV methylprednisolone 15 mg/kg (e.g., 1,000 mg/day)</strong> (<a href="?chapter=100#p1604">pp1604–1605</a>).</details>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -212,8 +468,8 @@ Giant cell arteritis (GCA) is a systemic, segmental, focal granulomatous panarte
 <h3 id="hams-ch40">Ham's chapter 40: Arthritis and Related Disorders</h3>
 <p data-grouped-units="" data-reader-metadata="hams-label"><strong>Polymyalgia rheumatica and giant-cell arteritis</strong></p>
 <ul>
-<li>Imaging in PMR: bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis on ultrasound or MRI are the most characteristic findings. In GCA, ultrasound of the temporal and axillary arteries and large-vessel imaging increasingly replace temporal artery biopsy. <span class="hams-cite">(Ham's p. 423)</span></li>
-<li>PMR: prednisone <strong>15–20 mg</strong> daily; relapse is likelier in women, with ESR above <strong>40 mm/h</strong>, or with peripheral arthritis. The taper takes <strong>12–18 months</strong>: a first reduction within <strong>4–8 weeks</strong>, then <strong>1 mg</strong> a month. Sarilumab (IL-6 blocker) is approved for refractory PMR. <span class="hams-cite">(Ham's p. 427)</span></li>
-<li>GCA: prednisone <strong>1 mg/kg</strong> for <strong>4–8 weeks</strong>, IV glucocorticoid first if there is transient or permanent visual loss, diplopia, TIA or stroke; treatment usually lasts <strong>1–3 years</strong>. Consider <em>Pneumocystis</em> as well as osteoporosis prophylaxis; with tocilizumab the right duration is unknown given the long-term aortic aneurysm risk. <span class="hams-cite">(Ham's p. 427)</span></li>
+<li>In polymyalgia rheumatica, bilateral subacromial-subdeltoid bursitis and bilateral biceps tenosynovitis on ultrasound or magnetic resonance imaging are the most characteristic findings. In giant cell arteritis, temporal and axillary artery ultrasound and large-vessel imaging increasingly replace temporal artery biopsy. <span class="hams-cite">(Ham's p. 423)</span></li>
+<li>In polymyalgia rheumatica, Ham's uses prednisone <strong>15–20 mg</strong> daily and notes relapse is likelier in women, with erythrocyte sedimentation rate above <strong>40 mm/h</strong>, or with peripheral arthritis; sarilumab is approved for refractory disease. <span class="hams-cite">(Ham's p. 427)</span></li>
+<li>In giant cell arteritis, give intravenous glucocorticoids first for transient or permanent visual loss, diplopia, transient ischemic attack, or stroke. Consider <em>Pneumocystis</em> and osteoporosis prophylaxis; optimal tocilizumab duration remains unknown given long-term aortic aneurysm risk. <span class="hams-cite">(Ham's p. 427)</span></li>
 </ul>
 </div>

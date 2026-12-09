@@ -6,99 +6,237 @@ Older adults retain the physiologic capacity to improve aerobic fitness, skeleta
 
 ## Aging, Mortality Benefits, and Sedentary Behavior
 
-Much of the physical decline and loss of physiologic reserve attributed to aging reflects disuse, lifestyle, environmental factors, disease, and genetics rather than aging alone (<a href="?chapter=54#p805">p805</a>). Higher physical activity and cardiorespiratory fitness inversely predict all-cause mortality: among adults older than **60 years**, engaging in at least **150 minutes per week** of moderate-to-vigorous physical activity (MVPA) is associated with a **28%** reduction in all-cause mortality, and even modest doses lower mortality compared with inactivity (<a href="?chapter=54#p805">p805</a>). Elite cardiorespiratory fitness (>2 standard deviations above the age- and sex-matched mean) is associated with an **80%** lower mortality risk than the lowest performers (<a href="?chapter=54#p805">p805</a>).
+Much of the decline attributed to aging reflects disuse, lifestyle, disease, and genetics rather than aging alone. In adults >60 years, at least **150 minutes/week** of moderate-to-vigorous physical activity (MVPA) lowers all-cause mortality by 28%. Even modest activity lowers mortality compared with inactivity. Elite fitness (>2 standard deviations above average) lowers mortality risk by 80%.
 
-Resistance training adds independent survival benefit: older adults performing guideline-concordant strength training had **46%** lower odds of all-cause mortality, and a meta-analysis of >1400 studies found a **21%** mortality reduction with any resistance training alone versus **40%** when resistance and aerobic exercise were combined (**46%** lower risk in older women performing both strength training and ≥150 minutes per week of aerobic activity) (<a href="?chapter=54#p805">p805</a>). Despite these benefits, only **35%** of adults older than **60 years** meet activity recommendations, with participation dropping further at older ages (<a href="?chapter=54#p805">p805</a>).
+Resistance training adds independent survival benefit, cutting all-cause mortality odds by 46% in guideline-concordant older adults. Across >1,400 studies, resistance training alone lowered mortality by 21%, versus **40%** when combined with aerobic exercise. Older women doing both lowered all-cause mortality by 46%. Only 35% of adults over 60 meet exercise recommendations, and participation drops further with age.
 
-**Sedentary behavior.** Sedentary behavior is waking activity in a sitting, reclining, or lying posture at an energy expenditure of **≤1.5 metabolic equivalents (METs)** (note: Hazzard p. 805 misprints this inequality in reverse as ≥1.5 times resting energy expenditure) (<a href="?chapter=54#p805">p805</a>). Older adults spend more waking time sedentary than any other age group (<a href="?chapter=54#p805">p805</a>–<a href="?chapter=54#p806">p806</a>). Prolonged sitting increases sarcopenia, metabolic risk, and functional limitations; conversely, more frequent **breaks in sedentary time** correlate with higher physical function independent of MVPA, and reducing sedentary time over 2 years lowered all-cause mortality (<a href="?chapter=54#p806">p806</a>).
+**Sedentary behavior** is waking sitting, reclining, or lying at ≤1.5 metabolic equivalents (METs). Older adults are the most sedentary age group, promoting sarcopenia, metabolic risk, and functional decline. Frequent breaks in sitting improve physical function independent of MVPA. Reducing sedentary time over 2 years also lowered all-cause mortality.
+
+<p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–806</a>.</p>
 
 ## Aging Physiology: Aerobic Reserve, Muscle Power, and the Functional Threshold
 
-**Aerobic exercise capacity.** Maximal or peak oxygen consumption (VO₂max or VO₂peak) declines longitudinally at an accelerating rate with each decade of life, exceeding **20% per decade** from the seventies (age 70 and older) onward (note: p. 806 misprints "1970s" for the age decade shown in Figure 54-1) (<a href="?chapter=54#p806">p806</a>). Both central reductions (lower maximal heart rate) and peripheral reductions (impaired skeletal-muscle oxygen extraction driven largely by muscle mass loss) contribute (<a href="?chapter=54#p806">p806</a>). Crucially, previously sedentary healthy older adults retain a training response comparable to younger adults, improving VO₂max by **6%–30%**, with measurable gains in as little as **3 weeks** through central and peripheral adaptations (<a href="?chapter=54#p806">p806</a>).
+Maximal or peak oxygen consumption (VO₂max or VO₂peak) declines faster with age (Figure 54-1). This drop exceeds **20% per decade** from age 70 onward. Lower maximal heart rate and impaired skeletal-muscle oxygen extraction from muscle loss drive this decline. Even sedentary healthy older adults can raise VO₂max by 6%–30% within 3 weeks via central and peripheral adaptations.
 
-**Skeletal muscle strength versus power.** Muscle **strength** (maximum force exerted) falls with age to roughly **30%–40% of peak by age 80** (<a href="?chapter=54#p806">p806</a>). Muscle **power** (rate of force development—force × velocity) declines even faster than strength and is a **stronger determinant of physical function** in older age (such as rising from a chair or catching balance) (<a href="?chapter=54#p806">p806</a>). Age-related strength declines substantially faster than muscle mass alone, underscoring neuromuscular mechanisms (<a href="?chapter=54#p806">p806</a>). Resistance training yields comparable muscle fiber hypertrophy and cross-sectional area increases in older and younger adults, augmented by motor-skill learning and neural adaptations (motor-unit recruitment, firing, synchronization, and agonist/antagonist coordination) (<a href="?chapter=54#p806">p806</a>).
+Muscle strength (maximum force) drops to roughly 30%–40% of peak by age 80. Strength falls faster than muscle mass because of neuromuscular decline. Muscle **power** (force × velocity) drops even faster and predicts chair-rise function better than strength. Resistance training induces similar fiber hypertrophy across ages, aided by neural motor-unit and coordination adaptations.
 
-**Nonlinear fitness–function threshold.** Everyday tasks require a minimum physiologic threshold (for example, level walking at **5 km/h** requires **3.2 METs**, where 1 MET = **3.5 mL O₂/kg/min**) (<a href="?chapter=54#p807">p807</a>). Above threshold, function is normal; below threshold, function is impaired (Figure 54-2; note the legend misprints "Study 1: Healthy adults" where the caption correctly labels healthy adults as Study 3) (<a href="?chapter=54#p807">p807</a>). Consequently, equal absolute fitness gains produce **large functional improvements in frail adults** (Study 1), intermediate gains in near-frail adults (Study 2), and no basic activities of daily living (ADL) change in healthy adults already above threshold (Study 3) (<a href="?chapter=54#p807">p807</a>). In the Lifestyle Interventions and Independence for Elders (LIFE) trial of vulnerable adults aged **70–89 years**, structured moderate-intensity physical activity reduced major mobility disability versus health education (overall hazard ratio [HR] **0.82**, 95% CI 0.69–0.98, *P* = 0.03; subgroup HR **0.75** for baseline Short Physical Performance Battery [SPPB] <8 vs **0.95** for SPPB 8–9, interaction *P* = 0.19) (<a href="?chapter=54#p807">p807</a>).
+### Functional threshold and the LIFE trial
+
+Daily tasks require a physiologic threshold (Figure 54-2). Walking 5 km/h takes 3.2 METs, where 1 MET equals 3.5 mL oxygen/kg/min. Function fails only below threshold, so equal fitness gains yield **large functional gains** only in frail groups:
+
+- Study 1 (frail adults): large functional gains.
+- Study 2 (near-frail adults): modest functional gains.
+- Study 3 (healthy adults): no change in activities of daily living (ADL).
+
+The Lifestyle Interventions and Independence for Elders (LIFE) trial studied adults aged 70–89. Moderate activity reduced major mobility disability compared with health education.
+
+The overall hazard ratio (HR) was **0.82** (95% confidence interval [CI] 0.69–0.98, *P* = 0.03). Benefit trended stronger for baseline Short Physical Performance Battery (SPPB) <8 (HR 0.75) than SPPB 8–9. The interaction *P* value was 0.19.
+
+<p class="section-sources">Sources: <a href="?chapter=54#p806">Hazzard pp. 806–807</a>.</p>
 
 ## Cardiovascular Disease and Hypertension
 
-**Coronary heart disease, heart failure, and peripheral arterial disease.** Aerobic fitness and physical activity independently and inversely predict cardiovascular disease (CVD) mortality—matching blood pressure, obesity, smoking, or diabetes as predictors of death (<a href="?chapter=54#p807">p807</a>–<a href="?chapter=54#p808">p808</a>). For reducing coronary heart disease (CHD) risk, **short bouts and longer continuous sessions are equally effective** when total energy expended is similar, and even low-to-moderate activity lowers CVD mortality with no additional mortality protection from more vigorous activity (<a href="?chapter=54#p807">p807</a>). Strength training also lowers CVD mortality, potentially in a **J-shaped** pattern with lowest risk at **1–50 minutes per week** (<a href="?chapter=54#p808">p808</a>). In stable coronary artery disease (CAD), aerobic and strength training improve aerobic capacity similarly and work best combined; in one randomized comparison, exercise training improved aerobic capacity and event-free survival compared with percutaneous coronary intervention (PCI) (<a href="?chapter=54#p808">p808</a>).
+Aerobic fitness and activity inversely predict cardiovascular disease (CVD) death. Their predictive strength matches blood pressure (BP), obesity, smoking, or diabetes. For coronary heart disease (CHD), short bouts equal longer sessions when total energy matches.
 
-In chronic **heart failure (HF)**, supervised aerobic exercise training is associated with **35%** lower mortality and **28%** fewer hospital readmissions in Hazzard (<a href="?chapter=54#p808">p808</a>); the HF-ACTION trial confirmed safety, better well-being, and sustained 12-month peak oxygen consumption gains, supporting Class 1 recommendation for exercise training in stable HF (AHA/ACC/HFSA 2022; Harrison 22e, p. 1997). In **peripheral arterial disease (PAD)**, any activity above light intensity lowers mortality, and first-line noninvasive therapy is a **supervised walking program** (typically 3 times/week for ≥12 weeks) gradually increasing speed and distance using claudication pain—onset, mild-to-moderate, or maximal tolerable—to set intensity and extend absolute claudication distance (ACD); data for resistance training in PAD remain insufficient for standalone recommendations (<a href="?chapter=54#p808">p808</a>; <a href="?chapter=54#book-table-54-1">Table 54-1</a>).
+Even low-to-moderate activity lowers CVD death without extra benefit from vigorous exertion. Strength training shows a **J-shaped** mortality curve with a nadir at 1–50 minutes/week.
 
-**Cardiovascular adaptations and contraindications.** Exercise in CVD improves VO₂max by **15%–25%** via central adaptations (myocardial oxygenation, left ventricular [LV] function) and/or peripheral adaptations—in CAD and HF with depressed LV function, gains derive chiefly from higher maximal arteriovenous oxygen difference via skeletal-muscle mitochondrial oxidative enzymes (<a href="?chapter=54#p808">p808</a>–<a href="?chapter=54#p809">p809</a>). Exercise also lowers arterial stiffness, improves endothelial function (nearly restoring youthful levels in healthy older men, but attenuated in postmenopausal women not taking estrogen therapy), increases circulating endothelial progenitor cells (EPCs), and improves lipid profiles (higher high-density lipoprotein cholesterol [HDL-C and HDL2-C], lower triglycerides and very-low-density lipoprotein [VLDL]; note <a href="?chapter=54#book-table-54-2">Table 54-2</a> misprints "Reduced apolipoprotein A-I"—apoA-I increases while apoB decreases) (<a href="?chapter=54#p808">p808</a>–<a href="?chapter=54#p809">p809</a>). Resistance training shows no consistent lipoprotein effect (<a href="?chapter=54#p809">p809</a>). Hazzard lists **seven cardiac contraindications** to exercise training: **unstable angina**, **uncontrolled hypertension**, **uncontrolled cardiac arrhythmias**, **recent myocardial infarction (MI)**, **severe aortic stenosis (AS) and other valvular diseases**, **acute pericarditis**, and **decompensated heart failure** (<a href="?chapter=54#p809">p809</a>).
+| Condition | Recommended approach | Key clinical outcomes |
+| --- | --- | --- |
+| Stable coronary artery disease (CAD) | Combined aerobic and strength training | Improves aerobic capacity; outperformed percutaneous coronary intervention (PCI) in one trial for fitness and event-free survival |
+| Chronic heart failure (HF) | Supervised aerobic exercise (Class 1 recommendation) | **35%** lower mortality, 28% fewer readmissions; HF-ACTION confirmed safety and 12-month VO₂peak gains |
+| Peripheral arterial disease (PAD) | Supervised walking 3 times/week for ≥12 weeks (<a href="?chapter=54#book-table-54-1">Table 54-1</a>) | Guided by claudication pain to extend absolute claudication distance (ACD); resistance data remain insufficient |
 
-> Current practice (not the book): Distinguish unstable ischemia from structured secondary prevention—refer eligible patients to outpatient cardiac rehabilitation before hospital discharge after acute coronary syndrome (ACC/AHA ACS Guideline, 2025). In valvular disease, exercise testing is contraindicated (Class 3: Harm) in symptomatic severe high-gradient aortic stenosis (Stage D1: aortic velocity ≥4.0 m/s or mean gradient ≥40 mm Hg) because of severe hemodynamic compromise risk, whereas supervised testing can be reasonable in asymptomatic Stage C1 severe AS (ACC/AHA Valvular Heart Disease Guideline, 2020). Note also that Table 54-1 misprints Osteoporosis as Chapter 52 (actually Chapter 51) and omits Chapter 101 (Rheumatoid Arthritis) under Arthritis, while modern evidence establishes multicomponent balance + functional + strength exercise for falls (World Falls Guidelines, 2022) and resistance training for both osteoarthritis and hypertension.
+### Cardiac and lipid adaptations
 
-**Hypertension.** Over **80%** of hypertensive adults aged ≥60 take antihypertensives, and >**30%** of those aged ≥80 take ≥3 drug classes (<a href="?chapter=54#p809">p809</a>). In stage 1 hypertension (older JNC 7/8 staging), moderate-intensity aerobic training lowers systolic blood pressure (SBP) by **4–10 mm Hg** and diastolic blood pressure (DBP) by **3–8 mm Hg** regardless of age or sex; effects in stage 2 or resistant hypertension are less clear (though moderate training reduced 24-hour ambulatory BP in resistant hypertension) (<a href="?chapter=54#p809">p809</a>). Low-to-moderate intensity activity (even Tai chi or brisk daily walking) may lower BP as well as or better than vigorous exertion, and weight loss plus exercise lowers BP more than exercise alone (<a href="?chapter=54#p809">p809</a>). Progressive resistance training lowered SBP and DBP by ~**3 mm Hg** overall in Hazzard (smaller/nonsignificant in adults >50 or hypertensives in older data); avoid excessive BP spikes during heavy lifting by using low-to-moderate loads and **avoiding the Valsalva maneuver** (<a href="?chapter=54#p809">p809</a>).
+Exercise in CVD raises VO₂max by 15%–25% through central cardiac or peripheral muscle adaptations. In CAD and HF with depressed left ventricular (LV) function, peripheral muscle adaptations dominate. Wider arteriovenous oxygen extraction via mitochondrial enzymes drives most of these gains.
 
-> Current practice (not the book): The 2025 AHA/ACC High Blood Pressure Guideline defines stage 1 hypertension as 130–139 / 80–89 mm Hg and stage 2 as ≥140 / ≥90 mm Hg; both Harrison 22e (pp. 2137, 2142) and AHA/ACC 2025 endorse aerobic (~5 mm Hg SBP reduction), dynamic resistance (combined aerobic + dynamic resistance ~6.5–7 mm Hg SBP reduction), and isometric resistance exercises alongside pharmacotherapy.
+Aerobic training lowers arterial stiffness and increases circulating endothelial progenitor cells (EPCs). However, endothelial gains are blunted in postmenopausal women not taking estrogen.
+
+Aerobic training raises high-density lipoprotein cholesterol (HDL-C, HDL2-C) and apolipoprotein A-I (apoA-I). It also lowers triglycerides, very-low-density lipoprotein (VLDL), and apolipoprotein B (<a href="?chapter=54#book-table-54-2">Table 54-2</a>). By contrast, resistance training shows **no consistent lipoprotein effect**.
+
+### Cardiac contraindications
+
+Hazzard lists **seven cardiac contraindications** to exercise training. Screen every older patient for these conditions before prescribing exercise:
+
+- Unstable angina
+- Uncontrolled hypertension
+- Uncontrolled cardiac arrhythmias
+- Recent myocardial infarction (MI)
+- Severe aortic stenosis (AS) and other valvular diseases
+- Acute pericarditis
+- Decompensated HF
+
+> Current practice (not the book): Refer eligible acute coronary syndrome patients to cardiac rehabilitation before discharge. Exercise testing is contraindicated in symptomatic severe aortic stenosis (gradient ≥40 mm Hg, velocity ≥4.0 m/s). It is reasonable if asymptomatic.
+
+### Hypertension and blood pressure response
+
+Over 80% of hypertensive adults ≥60 take antihypertensives, and >30% aged ≥80 take ≥3 drug classes. Under older stage 1 definitions, moderate aerobic training lowers systolic BP (SBP) by **4–10 mm Hg**. It also lowers diastolic BP (DBP) by 3–8 mm Hg across ages and sexes. Moderate aerobic training lowers 24-hour ambulatory BP in resistant hypertension as well.
+
+Low-to-moderate activity (Tai chi, brisk walking) lowers BP as well as or better than vigorous exertion. Combining weight loss with exercise lowers BP even more than exercise alone.
+
+In Hazzard, progressive resistance training cut SBP and DBP by ~3 mm Hg overall. However, BP reductions were smaller in adults >50 years or with hypertension. Use low-to-moderate resistance loads and **avoid the Valsalva maneuver** to prevent excessive BP spikes.
+
+> Current practice (not the book): Stage 1 hypertension is 130–139/80–89 mm Hg (stage 2 ≥140/≥90 mm Hg). Aerobic (~5 mm Hg systolic drop), dynamic resistance (+1.5–2 mm Hg), and isometric resistance are endorsed with pharmacotherapy.
+
+<p class="section-sources">Sources: <a href="?chapter=54#p807">Hazzard pp. 807–808</a>, <a href="?chapter=54#p809">809</a>; American Heart Association / American College of Cardiology / Heart Failure Society of America (AHA/ACC/HFSA) Heart Failure Guideline, 2022; AHA/ACC Acute Coronary Syndrome Guideline, 2025; AHA/ACC High Blood Pressure Guideline, 2025; ACC/AHA Valvular Heart Disease Guideline, 2020; Harrison's Principles of Internal Medicine, 22nd ed., pp. 1997, 2137, 2142.</p>
 
 ## Obesity, Osteoporosis, and Cancer
 
-**Obesity and weight loss.** Intentional weight loss alone improves cardiometabolic risk factors and function in obese older adults, but also causes loss of **fat-free mass (FFM)** and **bone mineral density (BMD)** (<a href="?chapter=54#p810">p810</a>). Exercise should accompany any weight-loss intervention in older obese adults: in the Diabetes Prevention Program (DPP), moderate-intensity exercise (≥150 minutes per week) plus modest **7%** weight loss effectively prevented progression to diabetes in adults aged **60–85 years**, who achieved greater weight and waist reductions than younger participants (<a href="?chapter=54#p810">p810</a>). In the 52-week **Villareal randomized controlled trial** (>100 obese functionally impaired older adults), **diet plus combined aerobic and resistance exercise** yielded the greatest physical and metabolic improvement and **attenuated—but did not completely reverse—losses of FFM and BMD** (<a href="?chapter=54#p810">p810</a>).
+### Obesity and weight loss
 
-**Osteoporosis and fracture prevention.** Animal loading studies establish five osteogenic principles: bone responds best to (1) **relatively few repetitions of high-magnitude forces**, (2) **dynamic** rather than static loading, (3) **fast** rather than slow strain rates, (4) **local site-specific** loading of fracture-prone regions, and (5) **rest intervals** between loading cycles because bone cells desensitize rapidly (4 sets of 90 loads beat 1 set of 360; an 8-hour rest beat 0.5 hour; cycling one set across exercises before repeating sets 2 and 3 may be more osteogenic than consecutive sets) (<a href="?chapter=54#p810">p810</a>). Exercise in youth raises peak bone mass (~30% thicker dominant-arm humeral cortex in tennis players), whereas the primary goal in older age is **preserving bone mass**; postmenopausal BMD gains require vigorous weight-bearing or resistance loading and average **1%–3%** (up to **5%** vs controls; 3%–4% in Harrison 22e, p. 3301) (<a href="?chapter=54#p810">p810</a>). Prospective cohorts (Nurses' Health Study, Study of Osteoporotic Fractures) show ~**50%** lower hip fracture risk in the most active quintile with dose–response benefits for walking duration, speed, and even standing (<a href="?chapter=54#p810">p810</a>–<a href="?chapter=54#p811">p811</a>). A pooled analysis of 11 intervention studies reported ~50% lower overall and ~40% lower vertebral fractures, but with strong risk of **publication bias**; the 12-year Erlangen study (137 osteopenic postmenopausal women) showed fewer fractures without statistical significance (<a href="?chapter=54#p811">p811</a>).
+Weight loss alone improves cardiometabolic risk in obese older adults. However, it reduces **fat-free mass (FFM)** and bone mineral density (BMD). Exercise should therefore accompany every weight-loss plan.
 
-> Current practice (not the book): For osteoporosis and prior vertebral fracture, prescribe a supervised multicomponent program (progressive resistance, balance, back-extensor/core strengthening, and weight-bearing activity) using spine-sparing mechanics—avoiding high-impact jumping, slouching, and loaded forward spinal flexion or twisting (BHOF Clinician's Guide, 2022; ICFSR Global Consensus, 2025).
+In the Diabetes Prevention Program (DPP), ≥150 minutes/week of exercise plus 7% weight loss prevented diabetes (ages 60–85). In the 52-week Villareal trial, diet plus aerobic and resistance training gave the best physical gains. This combined regimen also blunted FFM and BMD losses.
 
-**Cancer.** Observational cohorts consistently link higher physical activity with lower cancer incidence and mortality: ~**30%** protective effect for overall cancer in men (~**20%** with regular vigorous activity), **colon cancer** relative risk **0.4–0.9** (prediagnosis activity: 25% lower colon-cancer and 26% lower all-cause mortality; postdiagnosis moderate-to-high activity: 24%–39% lower all-cause mortality), and **breast cancer** overall risk reduction of **15%–20%** (**20%–80%** in postmenopausal breast cancer) (<a href="?chapter=54#p811">p811</a>). After cancer diagnosis, exercise improves surgical outcomes, treatment side effects, physical function, and psychological health (with observational estimates of 50%–60% higher survivorship), though high-impact loading should be avoided in primary or metastatic bone involvement due to fracture risk (<a href="?chapter=54#p811">p811</a>; ICFSR 2025).
+### Osteoporosis and bone loading
+
+Bone cells desensitize quickly during repetitive loading. Bone adapts best to **five osteogenic principles**:
+
+- Few high-magnitude loads
+- Dynamic motion
+- Fast strain rates
+- Site-specific loading
+- Rest intervals between bouts
+
+Four sets of 90 loads outperform 360 continuous loads. Eight-hour rest intervals outperform 0.5-hour rests. Cycling single sets across exercises before repeating sets may further boost osteogenesis.
+
+Youth exercise raises peak bone mass, yielding ~30% thicker dominant-arm humeral cortex in tennis players. In older adults, the main goal is **preserving bone mass**. Postmenopausal BMD gains average 1%–3% (up to 5% versus controls) and require vigorous weight-bearing or resistance loading.
+
+### Fracture risk reduction
+
+Prospective cohorts show ~50% lower hip fracture risk in the top activity quintile. Walking and standing both show dose–response reductions in fracture risk. An 11-trial pooled analysis found ~50% fewer total and ~40% fewer vertebral fractures, despite strong publication bias. The 12-year Erlangen study of 137 osteopenic women found fewer fractures without statistical significance.
+
+> Current practice (not the book): For osteoporosis or prior vertebral fracture, prescribe supervised multicomponent training with spine-sparing mechanics. Include progressive resistance, balance, back-extensor, and weight-bearing work. Avoid high-impact jumping, slouching, and loaded spinal flexion or twisting.
+
+### Cancer risk and survivorship
+
+| Cancer outcome | Activity association | Survival and safety note |
+| --- | --- | --- |
+| Overall cancer (men) | ~30% lower risk (~20% with regular vigorous activity) | Observational cohorts consistently link activity to lower mortality |
+| Colon cancer | Relative risk 0.4–0.9 | Prediagnosis activity: −25% colon-cancer, −26% all-cause mortality; postdiagnosis: −24% to −39% all-cause mortality |
+| Breast cancer | **15%–20%** overall reduction (20%–80% postmenopausal) | Postdiagnosis exercise improves surgical, functional, and mood outcomes (50%–60% higher survivorship estimates) |
+
+After cancer diagnosis, exercise improves surgical outcomes, treatment side effects, function, and psychological health. However, **avoid high-impact loading** with primary or metastatic bone involvement due to fracture risk.
+
+<p class="section-sources">Sources: <a href="?chapter=54#p810">Hazzard pp. 810–811</a>; Bone Health and Osteoporosis Foundation (BHOF) Clinician's Guide, 2022; International Conference on Frailty and Sarcopenia Research (ICFSR) Global Consensus, 2025.</p>
 
 ## Mood, Cognition, Sleep, Parkinson Disease, and Stroke
 
-**Depressed mood.** Low physical activity independently predicts incident depressive symptoms (<a href="?chapter=54#p811">p811</a>). Structured mixed exercise programs modestly reduce clinical depression severity with effects **comparable to behavioral or pharmacologic therapy**, mediated by endorphins, monoamines, social engagement, self-efficacy, and self-esteem (<a href="?chapter=54#p811">p811</a>).
+### Depressed mood
 
-**Impaired cognition.** Longitudinal cohorts link higher activity to lower dementia risk (<a href="?chapter=54#p811">p811</a>–<a href="?chapter=54#p812">p812</a>). Intervention trials are mixed, but the balance supports **moderate positive effects** in both cognitively normal adults (8 of 11 aerobic trials positive, paralleling VO₂max gains) and dementia (meta-analysis of **16 trials** positive, though substantial heterogeneity warrants caution) (<a href="?chapter=54#p812">p812</a>). **Mixed training paradigms** produce the largest cognitive gains, strongest in **executive control functions**, potentially via neuroplasticity, brain-derived neurotrophic factor, and neurogenesis (<a href="?chapter=54#p812">p812</a>).
+Low physical activity independently predicts new depressive symptoms. Structured mixed exercise programs modestly reduce clinical depression severity, matching **behavioral or pharmacologic therapy**. Proposed mechanisms include endorphins, monoamines, social engagement, and self-efficacy.
 
-**Sleep disorders.** Higher fitness and regular exercise improve subjective and objective sleep quality (sleep onset latency, wake after sleep onset, sleep efficiency) and protect against insomnia; **10–16 weeks** of aerobic training improved Pittsburgh Sleep Quality Index (PSQI) scores in adults >40 years (<a href="?chapter=54#p812">p812</a>). **Slow wave sleep (SWS)** is particularly responsive—rising on **exercise days** but not sedentary days in older men, favoring activity on most days of the week—while lower-intensity mind-body or stretching/flexibility activities also improve subjective sleep quality (and at least one study supports progressive resistance training) (<a href="?chapter=54#p812">p812</a>). Sleep and activity form a **circular relationship**: better sleep efficiency predicts higher next-day activity (<a href="?chapter=54#p812">p812</a>).
+### Impaired cognition
 
-**Parkinson disease.** Controlled trials of aerobic (especially treadmill) and resistance exercise improve gait, mobility, ADLs, and quality of life (<a href="?chapter=54#p812">p812</a>–<a href="?chapter=54#p813">p813</a>). Patients with Parkinson disease can safely perform **high-intensity resistance training**: 12 weeks of high-force eccentric resistance training produced a **6%** increase in muscle hypertrophy, **24%** gain in torque, and **18%** improvement in 6-minute walk time versus standard exercise (<a href="?chapter=54#p812">p812</a>–<a href="?chapter=54#p813">p813</a>).
+Higher physical activity predicts lower dementia risk in longitudinal cohorts. Aerobic training shows moderate gains in cognitively normal adults (8 of 11 trials positive, tracking VO₂max gains). A 16-trial dementia meta-analysis was also positive, though heterogeneity was high. **Mixed training** yields the largest executive-control gains, likely via neuroplasticity, brain-derived neurotrophic factor, and neurogenesis.
 
-**Stroke.** Approximately **20%–25%** of stroke survivors require ADL assistance, driving sedentary deconditioning and recurrent vascular risk (<a href="?chapter=54#p813">p813</a>). Aerobic capacity and sensorimotor function **continue improving beyond the first few post-stroke months** with ongoing rehabilitation (<a href="?chapter=54#p813">p813</a>). American Heart Association (AHA) stroke exercise recommendations emphasize **three primary goals**: (1) prevent complications of prolonged inactivity, (2) reduce recurrent stroke and cardiovascular events, and (3) increase aerobic fitness—combining adapted aerobic and strength work with **stretching** (to prevent contractures) and **balance/coordination** exercises (<a href="?chapter=54#p813">p813</a>).
+### Sleep disorders
+
+Regular exercise improves sleep latency, wakefulness, and sleep efficiency. Ten to 16 weeks of aerobic training improved Pittsburgh Sleep Quality Index (PSQI) scores in adults >40. **Slow wave sleep (SWS)** rises on exercise days in older men, favoring near-daily activity. Mind-body, stretching, and resistance exercise also aid sleep, and better sleep predicts more next-day activity.
+
+### Parkinson disease
+
+Aerobic exercise (especially **treadmill training**) and resistance training improve gait, mobility, ADLs, and quality of life. High-intensity eccentric resistance training is safe in Parkinson disease. Twelve weeks raised muscle hypertrophy by 6%, torque by 24%, and 6-minute walk time by 18%.
+
+### Stroke
+
+Roughly 20%–25% of stroke survivors require ADL assistance, fueling deconditioning and vascular risk. Aerobic capacity and sensorimotor function keep improving past early post-stroke months with continued rehabilitation. Programs combine adapted aerobic and strength work with stretching for contractures plus balance training. American Heart Association (AHA) guidelines emphasize **three core goals**:
+
+- Preventing complications of inactivity
+- Reducing recurrent vascular events
+- Raising aerobic fitness
+
+<p class="section-sources">Sources: <a href="?chapter=54#p811">Hazzard pp. 811–813</a>.</p>
 
 ## Risks, Diabetes Precautions, and Pre-Exercise Screening
 
-**Musculoskeletal and cardiac risks.** **Soft-tissue overuse injuries** are by far the most common exercise injuries and increase with age; **eccentric exercise** (lowering a lifted weight) may predispose to excess muscle injury, while warm-up, cool-down, stretching, and slow progression reduce injury (<a href="?chapter=54#p813">p813</a>). Vigorous exertion transiently increases sudden cardiac death risk during the bout—especially in previously sedentary adults—yet lowers nonexercising risk far more, so **overall sudden-death risk in active men is only 30% that of sedentary men** (<a href="?chapter=54#p813">p813</a>).
+**Soft-tissue overuse injuries** are the most common exercise injuries and increase with age. Eccentric loading (lowering weights) raises muscle injury risk; warm-ups, cool-downs, stretching, and slow progression reduce it.
 
-**Diabetes mellitus precautions.** Monitor closely for **exercise-induced hypoglycemia** because improved insulin sensitivity persists for **24–48 hours** after vigorous exercise (in type 2 diabetes, hypoglycemia occurs mainly with insulin or insulin secretagogues; Harrison 22e, p. 3206) (<a href="?chapter=54#p813">p813</a>). Ensure meticulous foot care and supportive, well-fitted footwear (<a href="?chapter=54#p813">p813</a>). Patients with **proliferative retinopathy** should avoid anaerobic/isometric lifting (such as power lifting) because Valsalva maneuvers raise ocular and systemic pressures and risk vitreous hemorrhage or retinal detachment (<a href="?chapter=54#p813">p813</a>; Harrison 22e, p. 3206). For diabetes glucose thresholds, delay exercise if blood glucose is **>14 mmol/L (250 mg/dL)** with ketones, and ingest carbohydrate before exercise if **<5.0 mmol/L (90 mg/dL)** (Harrison 22e, p. 3206).
+Vigorous exertion transiently increases sudden cardiac death during exercise, especially in sedentary adults. Overall, however, active men have only 30% the sudden-death risk of sedentary men.
 
-**Pre-exercise screening and medication review.** Routine pre-exercise stress testing for all adults >60 is expensive, creates barriers, and lacks supporting data: **asymptomatic individuals planning moderate-intensity exercise do not require routine screening** (<a href="?chapter=54#p813">p813</a>–<a href="?chapter=54#p814">p814</a>). Follow **"start low and go slow,"** and advise patients to **notify their clinician before starting** because medication or dosage adjustments may be needed (for example, antihypertensives as BP falls, insulin/sulfonylureas as insulin sensitivity rises, diuretics/RAAS inhibitors affecting volume and orthostatic BP in chronic kidney disease [CKD], and **beta-blockers** blunting exercise heart rate so intensity must be guided by perceived exertion) (<a href="?chapter=54#p814">p814</a>; ICFSR 2025).
+### Diabetes precautions
 
-> Current practice (not the book): The 2015 ACSM Preparticipation Screening algorithm replaces cardiovascular risk-factor counting with three factors: (1) current regular activity, (2) signs/symptoms and/or known cardiovascular, metabolic, or renal disease, and (3) intended intensity. Inactive asymptomatic adults without known CV, metabolic, or renal disease may start light-to-moderate exercise without medical clearance; inactive adults with known CV, metabolic, or renal disease (such as CKD or diabetes) or anyone with suggestive symptoms should obtain medical clearance first (Riebe et al., ACSM 2015). For CKD, KDIGO 2024 (Rec 3.2.2.1) recommends accumulating ≥150 minutes/week of moderate-intensity activity or a level compatible with cardiovascular and physical tolerance while avoiding sedentary behavior.
+In diabetes, post-exercise insulin sensitivity lasts **24–48 hours**, causing delayed hypoglycemia risk (mainly with insulin or secretagogues). Delay exercise if blood glucose exceeds 14 mmol/L (250 mg/dL) with ketones. Take carbohydrate before exercising if glucose is below 5.0 mmol/L (90 mg/dL).
+
+Ensure meticulous foot care and supportive, well-fitted footwear. Patients with **proliferative retinopathy** must avoid heavy isometric or anaerobic lifting. Valsalva pressure spikes risk vitreous hemorrhage or retinal detachment.
+
+### Pre-exercise screening and medication review
+
+Routine pre-exercise stress testing for all adults >60 is costly and unsupported. Asymptomatic individuals starting moderate exercise do not require routine stress testing. Follow **"start low and go slow"** and review medications beforehand.
+
+Antihypertensives, insulin, sulfonylureas, and diuretics may require dose adjustment. Renin-angiotensin-aldosterone system (RAAS) inhibitors also need review in chronic kidney disease (CKD). Because beta-blockers blunt heart rate, perceived exertion must guide exercise intensity.
+
+> Current practice (not the book): Screening uses activity level, symptoms, and cardiovascular, metabolic, or renal disease, not risk-factor counts. Inactive patients with these conditions or symptoms need medical clearance first. CKD targets ≥150 minutes/week as tolerated.
+
+<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; American College of Sports Medicine (ACSM) Preparticipation Screening (Riebe et al., 2015); Kidney Disease: Improving Global Outcomes (KDIGO) CKD Guideline, 2024 (Rec 3.2.2.1); ICFSR Global Consensus, 2025; Harrison's Principles of Internal Medicine, 22nd ed., p. 3206.</p>
 
 ## Exercise Prescription, Progression, and Adherence
 
-**Core prescription targets (<a href="?chapter=54#book-table-54-3">Table 54-3</a>).**
-- **Endurance:** **150–300 minutes/week** of moderate-intensity activity (printed Table 54-3 specifies ≥30 minutes/day in bouts ≥10 minutes), **75–150 minutes/week** of vigorous-intensity activity (≥20–30 minutes/day), or an equivalent combination (<a href="?chapter=54#p813">p813</a>).
-- **Strength:** **8–10 exercises** targeting major muscle groups, **8–12 repetitions** at moderate-to-vigorous intensity, on **≥2 days/week** (<a href="?chapter=54#p813">p813</a>).
-- **Flexibility:** sustained static stretches of major muscle groups at moderate intensity on **≥2 days/week** (<a href="?chapter=54#p813">p813</a>).
-- **Balance (4 progressive methods for fallers or mobility limits):** (1) narrow base of support (two-legged → semitandem → tandem → one-legged stand), (2) dynamic center-of-gravity perturbations (tandem walk, circle turns), (3) stress postural muscles (heel stands, toe stands), and (4) reduce sensory input (eyes closed in a safe environment) (<a href="?chapter=54#p813">p813</a>).
+Core exercise prescriptions (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) span four complementary domains. For fallers or mobility-limited patients, balance training progresses stepwise. Patients advance from a narrowed base to dynamic turns, heel-toe stands, and eyes-closed practice.
 
-> Current practice (not the book): Both the 2018 US Physical Activity Guidelines (2nd ed.) and WHO 2020 Guidelines eliminated the 10-minute minimum bout requirement—moderate-to-vigorous bouts of any duration now count toward the weekly total. WHO 2020 also strongly recommends varied multicomponent functional balance and strength training on ≥3 days/week for all adults ≥65 years (World Falls Guidelines 2022: GRADE 1A balance/functional, GRADE 1B multicomponent/Tai chi). ICFSR 2025 emphasizes progressive power training and using the Borg Rating of Perceived Exertion (RPE) 6–20 scale (12–14 for continuous moderate aerobic, or 4–5 on the modified 0–10 RPE scale; 15–18 on the 6–20 scale for high-intensity progressive resistance) whenever beta-blockers, arrhythmias, or pacemakers make heart rate unreliable.
+| Domain | Hazzard target (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) | Practical details |
+| --- | --- | --- |
+| Endurance | 150–300 minutes/week moderate or 75–150 minutes/week vigorous | Printed table specifies ≥30 minutes/day (≥10-minute bouts) moderate or ≥20–30 minutes/day vigorous |
+| Strength | 8–10 exercises, 8–12 repetitions, ≥2 days/week | Target major muscle groups at moderate-to-vigorous intensity |
+| Flexibility | Sustained static stretches, ≥2 days/week | Cover major muscle groups at moderate intensity |
+| Balance | Progressive stance, gait, and sensory challenges | Narrow base → tandem walk/circle turns → heel/toe stands → eyes closed |
 
-**Four older-adult modifications and frail-patient sequencing.** When prescribing for older adults: (1) remain **as physically active as chronic conditions allow** if 150 minutes/week is unattainable; (2) add **balance exercises** if at fall risk; (3) judge **effort relative to personal fitness**; and (4) understand how **chronic conditions** affect safe activity (<a href="?chapter=54#p814">p814</a>). In very frail adults, **strength and/or balance training may need to precede aerobic training** (<a href="?chapter=54#p813">p813</a>). Sustained **low-intensity programs** still produce substantial cardiovascular and metabolic benefits and improve long-term adherence—particularly after stroke, in HF, or in chronic lung disease (<a href="?chapter=54#p814">p814</a>).
+> Current practice (not the book): Bouts of any duration now count. Adults ≥65 need multicomponent balance-strength training ≥3 days/week. Use Borg Rating of Perceived Exertion (6–20 scale: 12–14 aerobic, 15–18 resistance) when heart rate is blunted.
 
-**Written prescriptions and six recidivism-reducing strategies.** Specific instructions and **written exercise prescriptions** from clinicians increase physical activity among previously sedentary adults more effectively than generic advice to "increase physical activity," complemented by real-time activity trackers (<a href="?chapter=54#p814">p814</a>). Counter high exercise recidivism with **six strategies**: (1) **careful warm-ups and slow progression** to prevent early injury; (2) **enthusiastic leadership**; (3) **regular assessment with personalized feedback and praise**; (4) **spousal and family support**; (5) **participant-set flexible goals based on time rather than distance**; and (6) **distraction techniques such as music** (<a href="?chapter=54#p814">p814</a>).
+### Modifications for frailty and adherence
+
+Many older adults cannot reach 150 minutes/week of activity. When this target is unattainable, apply **four older-adult modifications**:
+
+- Stay as physically active as abilities and conditions allow.
+- Add balance training if at risk of falling.
+- Judge effort relative to personal fitness level.
+- Account for how chronic conditions alter safe physical activity.
+
+In very frail adults, strength or balance training may need to precede aerobic exercise. Sustained low-intensity programs still deliver major cardiovascular and metabolic benefits. They also improve adherence after stroke, in HF, or in chronic lung disease.
+
+Specific **written exercise prescriptions** boost activity in sedentary adults better than generic advice, especially with activity trackers. Six strategies help curb exercise recidivism:
+
+- Warm-ups with slow progression
+- Enthusiastic leadership
+- Regular feedback and praise
+- Spousal or family support
+- Participant-set flexible goals based on time rather than distance
+- Distractions such as music
+
+<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; World Health Organization (WHO) Physical Activity Guidelines, 2020; World Falls Guidelines, 2022; ICFSR Global Consensus, 2025.</p>
+
+## Book quirks
+
+- Hazzard p. 805 misprints the sedentary behavior energy threshold inequality in reverse as ≥1.5 times resting energy expenditure instead of ≤1.5 metabolic equivalents (METs).
+- Hazzard p. 806 misprints "1970s" for the age decade of the 70s shown in Figure 54-1.
+- Figure 54-2 (p. 807) misprints the legend as "Study 1: Healthy adults," whereas the caption correctly labels healthy adults as Study 3.
+- Table 54-1 (p. 808) misprints the cross-reference for Osteoporosis as Chapter 52 instead of Chapter 51 and omits Chapter 101 (Rheumatoid Arthritis) under Arthritis.
+- Table 54-2 (p. 809) misprints "Reduced apolipoprotein A-I"; apolipoprotein A-I increases with aerobic training while apolipoprotein B decreases.
 
 ## Key numbers
 
-**Mortality, sedentary time, and aging physiology**
-- **≥150 min/wk** MVPA in adults >60 years → **28%** lower all-cause mortality; combined resistance + aerobic → **40%–46%** lower mortality; elite fitness (>2 SD) → **80%** lower mortality; only **35%** of adults >60 meet targets (<a href="?chapter=54#p805">p805</a>).
-- Sedentary behavior: **≤1.5 METs** waking sitting/reclining/lying (book misprints ≥1.5); adults ≥60 spend **8–9 h/day** (**60%** of waking time) sedentary (<a href="?chapter=54#p805">p805</a>–<a href="?chapter=54#p806">p806</a>).
-- VO₂peak decline exceeds **20% per decade** from the seventies onward (misprinted "1970s"); aerobic training raises VO₂max **6%–30%** in healthy older adults in as little as **3 weeks** (<a href="?chapter=54#p806">p806</a>).
-- Strength by age 80 = **30%–40%** of peak; level walking at **5 km/h** = **3.2 METs** (**1 MET = 3.5 mL O₂/kg/min**) (<a href="?chapter=54#p806">p806</a>–<a href="?chapter=54#p807">p807</a>).
-- LIFE trial (ages **70–89**): overall major mobility disability HR **0.82** (*P* = 0.03); baseline SPPB <8 HR **0.75** vs SPPB 8–9 HR **0.95** (interaction *P* = 0.19) (<a href="?chapter=54#p807">p807</a>).
+| Number | What it means | Asked? |
+| --- | --- | --- |
+| 150–300 min/week | Moderate aerobic target (or 75–150 vigorous); cuts mortality 28% (>60 yr) | — |
+| 8–10 exercises, 8–12 reps, ≥2 d/wk | Resistance training target; add balance/strength ≥3 d/wk for age ≥65 | — |
+| ≥2 days/week | Sustained static stretching target; add balance training if mobility-limited | — |
+| RPE 12–14; 15–18 | Borg (6–20) aerobic / resistance targets when HR is blunted | — |
+| ≤1.5 METs | Sedentary behavior threshold (1 MET = 3.5 mL O₂/kg/min) | — |
+| >14 mmol/L (250 mg/dL) | Delay exercise in diabetes if hyperglycemia occurs with ketones | — |
+| <5.0 mmol/L (90 mg/dL) | Give pre-exercise carbohydrate in diabetes to prevent hypoglycemia | — |
+| 24–48 hours | Post-exercise heightened insulin sensitivity; monitor for delayed hypoglycemia | — |
+| SPPB <8 | Mobility-limited cutoff; structured exercise cuts major mobility disability (HR 0.82) | — |
+| >20% per decade | Decline in VO₂peak from age 70 onward | — |
+| 30%–40% of peak | Remaining muscle strength by age 80; power declines faster | — |
+| 6%–30% in 3 weeks | VO₂max gain possible in previously sedentary older adults | — |
+| 4–10 mm Hg | Systolic BP reduction from aerobic exercise (resistance adds 1.5–2 mm Hg) | — |
+| 15%–25%; −28% readmissions | Heart failure VO₂max gain and readmission drop (mortality −35%) | — |
+| 1–50 min/week | Resistance exercise dose achieving cardiovascular mortality nadir | — |
+| 7% weight loss | Obesity target; combine diet with exercise to spare lean/bone mass | — |
+| 1%–3% (up to 5%) | Bone mineral density gain from targeted exercise in osteoporosis | — |
+| 30% | Sudden cardiac death risk in active vs sedentary men | — |
 
-**Cardiovascular, metabolic, bone, and neurologic benchmarks**
-- Strength CVD mortality J-curve nadir: **1–50 min/wk**; chronic HF supervised aerobic training: **35%** lower mortality, **28%** fewer readmissions; CVD VO₂max gain: **15%–25%** (<a href="?chapter=54#p808">p808</a>).
-- Stage 1 hypertension aerobic BP drop: **4–10 mm Hg** SBP / **3–8 mm Hg** DBP (Harrison 22e: **~5 mm Hg** SBP aerobic, **~6.5–7 mm Hg** aerobic + dynamic resistance; 2025 AHA/ACC stage 1 = **130–139/80–89 mm Hg**) (<a href="?chapter=54#p809">p809</a>).
-- DPP modest weight loss target: **7%** + ≥150 min/wk; postmenopausal exercise BMD gain: **1%–3%** average (up to **5%**) (<a href="?chapter=54#p810">p810</a>–<a href="?chapter=54#p812">p812</a>).
-- Parkinson 12-week eccentric resistance trial: **+6%** hypertrophy, **+24%** torque, **+18%** 6-minute walk; **20%–25%** of stroke survivors need ADL assistance (<a href="?chapter=54#p812">p812</a>–<a href="?chapter=54#p813">p813</a>).
-
-**Risks and prescription targets**
-- Active men's overall sudden-death risk = **30%** of sedentary men; post-exercise insulin sensitivity lasts **24–48 hours**; diabetes glucose cut-offs (Harrison 22e): delay if **>14 mmol/L (250 mg/dL)** with ketones, carbohydrate if **<5.0 mmol/L (90 mg/dL)** (<a href="?chapter=54#p813">p813</a>).
-- Endurance: **150–300 min/wk** moderate or **75–150 min/wk** vigorous (WHO 2020 / 2018 PAG: bouts of **any** duration count, replacing Table 54-3's ≥10-min rule); Strength: **8–10 exercises**, **8–12 reps**, **≥2 d/wk**; Flexibility: **≥2 d/wk**; Multicomponent balance + strength (WHO 2020): **≥3 d/wk** (<a href="?chapter=54#p813">p813</a>–<a href="?chapter=54#p814">p814</a>).
-- Borg RPE (ICFSR 2025, essential with beta-blockers): **12–14** on the 6–20 scale (or **4–5** on the modified 0–10 scale) for continuous moderate aerobic exercise; **15–18** on the 6–20 scale for high-intensity progressive resistance.
+<p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard p. 805–814</a></p>
 
 ## Israeli context
 
@@ -107,32 +245,92 @@ In chronic **heart failure (HF)**, supervised aerobic exercise training is assoc
 
 ## Test yourself
 
-<details class="study-self-check" data-check-key="54s:1"><summary>Why may a small increase in strength noticeably change independence?</summary>Because the fitness–function relationship is nonlinear with a threshold effect: near the threshold required for a daily task (such as walking at 5 km/h = 3.2 METs), a modest fitness gain can convert an assisted task into an independent one (p807).</details>
+<details class="study-self-check" data-check-key="54s:1"><summary>Why may a small increase in strength noticeably change independence?</summary>
 
-<details class="study-self-check" data-check-key="54s:2"><summary>What forms of exercise address different limitations?</summary><strong>Aerobic exercise</strong> builds cardiorespiratory endurance, <strong>resistance and power training</strong> target muscle force and rapid force development, <strong>flexibility work</strong> preserves range of motion, and <strong>balance training</strong> addresses postural stability and fall risk (p805–p808, p813–p814).</details>
+<strong>The fitness–function curve is nonlinear with a threshold effect</strong>: near daily demands (5 km/h walking, 3.2 METs), small gains restore independence. (p807)
 
-<details class="study-self-check" data-check-key="54s:3"><summary>Which group in LIFE showed the larger reduction in mobility disability?</summary>The group with lower baseline physical function: reported hazard ratio was <strong>0.75</strong> for baseline SPPB &lt;8 compared with <strong>0.95</strong> for moderate impairment (SPPB 8–9) (p807). In the primary trial, the overall hazard ratio for major mobility disability was <strong>0.82</strong> (P = 0.03) and the subgroup interaction was not statistically significant (P = 0.19).</details>
+</details>
 
-<details class="study-self-check" data-check-key="54s:4"><summary>Which walking program does the chapter describe for peripheral arterial disease?</summary>A <strong>supervised walking program</strong> that gradually increases speed and distance as first-line noninvasive therapy to extend absolute claudication distance, using claudication pain (onset, mild-to-moderate, or maximal tolerable) to guide intensity (p808).</details>
+<details class="study-self-check" data-check-key="54s:2"><summary>What forms of exercise address different limitations?</summary>
 
-<details class="study-self-check" data-check-key="54s:5"><summary>What blood-pressure changes were described in stage 1 hypertension?</summary>Moderate-intensity aerobic training of adequate volume lowers blood pressure by <strong>4–10 mm Hg</strong> systolic and <strong>3–8 mm Hg</strong> diastolic in stage 1 hypertension regardless of age or sex (Harrison 22e: ~5 mm Hg systolic aerobic alone, ~6.5–7 mm Hg combined with dynamic resistance) (p809).</details>
+<strong>Aerobic, resistance, power, flexibility, and balance training</strong> target distinct deficits: endurance, muscle force/rapidity, range of motion, and stability/falls. (p805–p808, p813–p814)
 
-<details class="study-self-check" data-check-key="54s:6"><summary>Which cardiac conditions should prompt reassessment before prescribing exercise?</summary>Hazzard lists seven contraindications: <strong>unstable angina</strong>, <strong>uncontrolled hypertension</strong>, <strong>uncontrolled cardiac arrhythmias</strong>, <strong>recent myocardial infarction</strong>, <strong>severe aortic stenosis and other valvular diseases</strong>, <strong>acute pericarditis</strong>, and <strong>decompensated heart failure</strong> (p809). In current practice, refer eligible patients to supervised outpatient cardiac rehabilitation before discharge after stabilized ACS, and avoid exercise testing in symptomatic severe aortic stenosis (Stage D1).</details>
+</details>
 
-<details class="study-self-check" data-check-key="54s:7"><summary>Why include exercise during weight loss in older adults?</summary>Weight loss alone reduces both <strong>fat-free mass</strong> and <strong>bone mineral density</strong>; combining aerobic and resistance exercise with diet maximizes physical and metabolic gains and <strong>attenuates—though does not completely reverse—muscle and bone loss</strong> (p810).</details>
+<details class="study-self-check" data-check-key="54s:3"><summary>Which group in LIFE showed the larger reduction in mobility disability?</summary>
 
-<details class="study-self-check" data-check-key="54s:8"><summary>What characterizes loading that stimulates bone formation?</summary><strong>Dynamic</strong> (not static), <strong>local site-specific</strong> loading with relatively few repetitions of <strong>high-magnitude forces</strong>, <strong>fast strain rates</strong>, and <strong>rest intervals</strong> between loading cycles so bone cells recover sensitivity (p810).</details>
+<strong>Participants with lower baseline function (SPPB &lt;8)</strong> had HR 0.75 vs 0.95 (SPPB 8–9); overall HR 0.82 (P=0.03), interaction nonsignificant (P=0.19). (p807)
 
-<details class="study-self-check" data-check-key="54s:9"><summary>Why does a change in bone density leave uncertainty about fractures?</summary>Postmenopausal BMD gains with exercise are modest (average <strong>1%–3%</strong>, up to 5%), fracture trials are sparse and underpowered, and pooled intervention analyses carry strong risk of <strong>publication bias</strong>—while falls, balance, and alignment independently drive fracture risk (p810–p811).</details>
+</details>
 
-<details class="study-self-check" data-check-key="54s:10"><summary>What is known about cognition and exercise in dementia?</summary>A meta-analysis of <strong>16 trials</strong> in dementia showed a significant positive cognitive effect (with moderate positive effects overall across cognitive studies, strongest in executive control with mixed training), though substantial heterogeneity calls for caution and optimal duration and intensity remain uncertain (p812).</details>
+<details class="study-self-check" data-check-key="54s:4"><summary>Which walking program does the chapter describe for peripheral arterial disease?</summary>
 
-<details class="study-self-check" data-check-key="54s:11"><summary>What is the usual adult activity target cited here?</summary><strong>150–300 minutes per week</strong> of moderate-intensity endurance activity, <strong>75–150 minutes per week</strong> of vigorous-intensity activity, or an equivalent combination, plus muscle strengthening <strong>≥2 days/week</strong> (WHO 2020 removes the 10-minute minimum bout rule and adds multicomponent balance + strength training <strong>≥3 days/week</strong>); stay as active as chronic conditions allow when 150 min/wk is precluded (p805, p813–p814).</details>
+<strong>A supervised walking program</strong> advancing speed and distance is first-line therapy extending absolute claudication distance, guided by mild-to-maximal claudication pain. (p808)
 
-<details class="study-self-check" data-check-key="54s:12"><summary>How should exercise intensity be judged in an older adult with low reserve?</summary><strong>Relative to individual fitness, reserve, and symptoms</strong>—starting low and progressing gradually—using perceived exertion (e.g., Borg RPE 6–20 scale or talk test) whenever beta-blockers, arrhythmias, or pacemakers blunt heart rate (p814).</details>
+</details>
 
-<details class="study-self-check" data-check-key="54s:13"><summary>Which exercise injuries are most common?</summary><strong>Soft-tissue overuse injuries</strong> (increasing with age; eccentric exercise may predispose to excess muscle injury). Prevent them with careful warm-up and cool-down periods, stretching, and slow progression (p813–p814).</details>
+<details class="study-self-check" data-check-key="54s:5"><summary>What blood-pressure changes were described in stage 1 hypertension?</summary>
 
-<details class="study-self-check" data-check-key="54s:14"><summary>Why can low blood glucose occur well after vigorous activity?</summary>Sustained increases in <strong>insulin sensitivity persist for 24–48 hours</strong> after vigorous exercise (especially with insulin or secretagogues). Check glucose (delay if &gt;14 mmol/L [250 mg/dL] with ketones; take carbohydrate if &lt;5.0 mmol/L [90 mg/dL]), inspect feet/footwear, and avoid isometric/Valsalva lifting in proliferative retinopathy (p813).</details>
+<strong>BP falls 4–10 mm Hg systolic and 3–8 diastolic</strong> with moderate aerobic training regardless of age/sex (~5 alone; ~6.5–7 combined resistance). (p809)
 
-<details class="study-self-check" data-check-key="54s:15"><summary>Does an asymptomatic person planning moderate exercise require routine pre-exercise screening?</summary>No routine screening or stress test is required for asymptomatic adults planning moderate-intensity exercise without known cardiovascular, metabolic, or renal disease (p813–p814). Under ACSM 2015 screening, inactive adults with known CV, metabolic, or renal disease (e.g., CKD) or anyone with symptoms should obtain medical clearance, and all patients on medications should notify their clinician for dosage review.</details>
+</details>
+
+<details class="study-self-check" data-check-key="54s:6"><summary>Which cardiac conditions should prompt reassessment before prescribing exercise?</summary>
+
+<strong>Unstable angina, uncontrolled hypertension/arrhythmias, recent MI, severe AS/valvular disease, acute pericarditis, decompensated HF</strong>; refer stabilized ACS to rehab, avoid testing symptomatic Stage D1 AS. (p809)
+
+</details>
+
+<details class="study-self-check" data-check-key="54s:7"><summary>Why include exercise during weight loss in older adults?</summary>
+
+<strong>To attenuate fat-free mass and BMD loss</strong> caused by dieting alone; aerobic plus resistance training maximizes physical/metabolic gains without fully reversing loss. (p810)
+
+</details>
+
+<details class="study-self-check" data-check-key="54s:8"><summary>What characterizes loading that stimulates bone formation?</summary>
+
+<strong>Dynamic (not static), site-specific, high-magnitude, fast-strain loading</strong> with few repetitions and rest intervals so bone cells recover sensitivity. (p810)
+
+</details>
+
+<details class="study-self-check" data-check-key="54s:9"><summary>Why does a change in bone density leave uncertainty about fractures?</summary>
+
+<strong>Exercise BMD gains are modest (1%–3%, up to 5%)</strong>, fracture trials are underpowered with publication bias, and falls/balance/alignment independently drive fractures. (p810–p811)
+
+</details>
+
+<details class="study-self-check" data-check-key="54s:10"><summary>What is known about cognition and exercise in dementia?</summary>
+
+<strong>A 16-trial meta-analysis showed significant cognitive gains</strong> (greatest in executive control, mixed training), though heterogeneity warrants caution and optimal duration/intensity remain uncertain. (p812)
+
+</details>
+
+<details class="study-self-check" data-check-key="54s:11"><summary>What is the usual adult activity target cited here?</summary>
+
+<strong>150–300 min/wk moderate or 75–150 vigorous activity</strong>, plus ≥2 d/wk strength (≥3 d/wk balance/strength; no 10-min minimum), or as active as conditions allow. (p805, p813–p814)
+
+</details>
+
+<details class="study-self-check" data-check-key="54s:12"><summary>How should exercise intensity be judged in an older adult with low reserve?</summary>
+
+<strong>Relative to fitness, reserve, and symptoms</strong>, starting low; use Borg RPE 6–20 or talk test when beta-blockers, arrhythmias, or pacemakers blunt heart rate. (p814)
+
+</details>
+
+<details class="study-self-check" data-check-key="54s:13"><summary>Which exercise injuries are most common?</summary>
+
+<strong>Soft-tissue overuse injuries</strong> (rising with age and eccentric exercise); prevent them with careful warm-up, cool-down, stretching, and gradual progression. (p813–p814)
+
+</details>
+
+<details class="study-self-check" data-check-key="54s:14"><summary>Why can low blood glucose occur well after vigorous activity?</summary>
+
+<strong>Insulin sensitivity persists 24–48 h</strong> (risk: insulin/secretagogues); delay if &gt;14 mmol/L (250 mg/dL) plus ketones; carbs if &lt;5.0 (90); avoid Valsalva in proliferative retinopathy. (p813)
+
+</details>
+
+<details class="study-self-check" data-check-key="54s:15"><summary>Does an asymptomatic person planning moderate exercise require routine pre-exercise screening?</summary>
+
+<strong>No routine screening or stress test is needed</strong> without symptoms or CV/metabolic/renal disease; clear symptomatic or inactive affected patients and review medications. (p813–p814)
+
+</details>
