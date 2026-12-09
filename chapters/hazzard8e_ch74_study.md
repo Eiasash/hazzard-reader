@@ -27,12 +27,12 @@ One-year post-MI mortality rises in parallel with in-hospital mortality. Subclin
 - Abnormal ankle-brachial index (ABI).
 
 ```chart
-type: line
+type: bar
 title: In-hospital mortality following acute myocardial infarction by age (%)
-Age under 50 years (less than) | 1% | p. 1133
-Age 60 to 69 years (approximately) | 2.5% | p. 1133
-Age 70 to 79 years (approximately) | 4% | p. 1133
-Age 80 years or older (approximately) | 8% | p. 1133
+<50 (<) | 1% | p. 1133
+60–69 (~) | 2.5% | p. 1133
+70–79 (~) | 4% | p. 1133
+80+ (~) | 8% | p. 1133
 ```
 
 ### Risk factors and lipid changes

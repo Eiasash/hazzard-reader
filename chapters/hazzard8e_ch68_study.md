@@ -257,12 +257,12 @@ Supplemental oxygen can mask hypoventilation on pulse oximetry. Consider continu
 **Safe opioid initiation and hyperalgesia check**
 
 ```flow
-Nonopioids and nondrug care fail -> consider opioid trial (p. 1060)
+When nonopioids and nondrug care fail: consider an opioid trial (p. 1060)
 Start immediate-release opioid at 25% to 50% of younger dose (p. 1060)
-Add bowel regimen -> monitor falls, cognition, and MME/day (p. 1060)
+Add preventive bowel regimen and monitor falls, cognition, and MME/day (p. 1060)
 Reassess within 1 to 4 weeks, then at least every 3 months (p. 1060)
 Pain worsens with diffuse allodynia as opioid doses rise? (p. 1061)
-yes: Suspect opioid-induced hyperalgesia -> taper opioid, add nonopioids (p. 1061)
+yes: Suspect opioid-induced hyperalgesia: taper opioid and add nonopioids (p. 1061)
 no: Reevaluate benefits above 50 MME/day; avoid >90 MME/day (p. 1060)
 ```
 
@@ -435,10 +435,10 @@ Psychological therapies reduce distress and disability in chronic pain. Support 
 **Spine and fracture intervention decision flow**
 
 ```flow
-Conservative spine care fails -> correlate clinical localization with spine imaging and exclude active infection or coagulopathy (pp. 1065–1066)
+When conservative spine care fails: correlate clinical localization with spine imaging and exclude active infection or coagulopathy (pp. 1065–1066)
 Is refractory pain due to an acute osteoporotic vertebral compression fracture (without burst fracture or >66% height loss) rather than degenerative radicular or axial spine pain (pp. 1065–1066)?
 yes: Vertebroplasty or kyphoplasty may be considered for refractory acute VCF pain (avoid augmentation if burst fracture, >66% height loss, or coagulopathy) (p. 1066)
-no: Match procedure to degenerative pain generator: consider lumbar ESI for radicular pain or spinal stenosis (weeks to months of relief); for axial facet or sacroiliac pain, perform diagnostic medial-branch or SIJ block -> radiofrequency denervation if >=80% relief (pp. 1065–1066)
+no: Match procedure to degenerative pain generator: consider lumbar ESI for radicular pain or spinal stenosis (weeks to months of relief); for axial facet or sacroiliac pain, perform diagnostic medial-branch or SIJ block -> radiofrequency denervation if ≥80% relief (pp. 1065–1066)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1065">Hazzard pp. 1065–1068</a> · ASBMR Task Force 2019 · ACR 2026 · WHO 2023</p>
@@ -656,5 +656,5 @@ no: Match procedure to degenerative pain generator: consider lumbar ESI for radi
 <pre data-reader-metadata="hams-visual"><code class="language-flow">GFR &lt;50? (Ham's 8e, p. 323–324)
 yes: Avoid morphine; prefer hydromorphone (Ham's 8e, p. 323–324)
 no: Avoid meperidine; taper agonists before buprenorphine (Ham's 8e, p. 323–325)
-All opioids -&gt; stimulant or osmotic laxative, skip docusate (Ham's 8e, p. 325)</code></pre>
+With all opioids: prescribe a stimulant or osmotic laxative and skip docusate (Ham's 8e, p. 325)</code></pre>
 </div>

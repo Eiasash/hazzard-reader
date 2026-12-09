@@ -224,7 +224,7 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 | Low (<20 pg/mL [73 pmol/L]) | Estradiol 4-mcg insert or 10-mcg tablet/insert | Daily for 2 weeks, then twice weekly |
 | Low (<20 pg/mL [73 pmol/L]) | Estradiol 7.5-mcg/day ring | Replace every 90 days |
 | Moderate (>20 pg/mL intermittently) | Conjugated equine estrogen (CEE) cream 0.625 mg/g | 0.5–1 g (0.3–0.625 mg) 1–3 times weekly |
-| Higher (can reach premenopausal levels) | CEE cream >=1 g or estradiol cream 100 mcg/g at >=0.5 g | Estradiol cream daily 2 weeks, then twice weekly |
+| Higher (can reach premenopausal levels) | CEE cream ≥1 g or estradiol cream 100 mcg/g at ≥0.5 g | Estradiol cream daily 2 weeks, then twice weekly |
 | Non-estrogen local steroid | Vaginal dehydroepiandrosterone (DHEA, prasterone) 6.5 mg (0.5%) | 1 insert daily |
 
 > Current practice (not the book): The 2-mg estradiol ring releases about 7.5 micrograms daily for 90 days. That is a daily release rate, not a 90-day total dose.

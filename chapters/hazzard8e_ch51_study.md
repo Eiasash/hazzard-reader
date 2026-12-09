@@ -210,11 +210,11 @@ Serum markers vary less than urine markers. Recheck resorption markers from 6 we
 **Fragility fracture and secondary work-up flow**
 
 ```flow
-Assess clinical fracture history, fall risk, and glucocorticoid exposure (if prednisone >=7.5 mg/day for >3 months, start calcium, vitamin D, and preventive therapy, p. 769) (pp. 768–770)
+Assess clinical fracture history, fall risk, and glucocorticoid exposure (if prednisone ≥7.5 mg/day for >3 months, start calcium, vitamin D, and preventive therapy, p. 769) (pp. 768–770)
 Prior wrist, vertebral, or hip fragility fracture present (p. 768)?
 yes: Start pharmacologic osteoporosis therapy without waiting for DXA; obtain baseline DXA to guide monitoring (p. 768)
 no: Screen women >65 yr, at-risk postmenopausal women <65 yr, and at-risk men with DXA, and calculate 5- or 10-yr fracture risk (FRAX or Garvan with falls) (pp. 770–771)
-When osteoporosis, acute compression fracture, Z-score <= -2.0, or male osteoporosis is found, run targeted secondary-cause laboratory tests (p. 768)
+When osteoporosis, acute compression fracture, Z-score ≤ -2.0, or male osteoporosis is found, run targeted secondary-cause laboratory tests (p. 768)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; Harrison 22e pp. 3293–3298, 3310–3311; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">BHOF Clinician's Guide (2022)</a>; <a href="https://doi.org/10.1002/acr.25240">ACR GIOP Guideline (2022)</a>; <a href="https://doi.org/10.1210/clinem/dgae250">ESE/Endocrine Society (2024)</a>; <a href="https://www.fraxplus.org/frax-plus">FRAXplus (2026)</a>; <a href="https://call.gov.il/product-page/100353">Israeli MoH Health Basket</a>; Malmstrom, 2016.</p>
@@ -359,7 +359,7 @@ Extension trials after ≥6 years of bisphosphonates showed similar fracture rat
 type: bar
 title: Vertebral fracture risk reduction by agent (%)
 Risedronate (3 yr) | 41% | p. 775
-Alendronate (12 mo, age <=75 yr) | 51% | p. 775
+Alendronate (12 mo, age ≤75 yr) | 51% | p. 775
 Teriparatide (18 mo) | 65% | p. 776
 Denosumab (3 yr) | 68% | p. 776
 Zoledronic acid (3 yr) | 70% | p. 775
@@ -370,7 +370,7 @@ Romosozumab then denosumab (24 mo) | 75% | p. 777
 
 ```flow
 Very high fracture risk (T-score < -3.5, fracture with T-score < -2.5, or 2-yr bisphosphonate failure) (p. 776)?
-yes: Give teriparatide <=2 yr (or anabolic agent) -> follow immediately with antiresorptive therapy to preserve BMD gains (p. 776)
+yes: Give teriparatide ≤2 yr (or anabolic agent) -> follow immediately with antiresorptive therapy to preserve BMD gains (p. 776)
 no: Start antiresorptive therapy and follow agent-specific continuation rules: after 3–5 yr on oral/IV bisphosphonate, low/moderate-risk patients may take a drug holiday while high-risk patients continue; if on subcutaneous denosumab q6mo, never stop without follow-on antiresorptive therapy (12-mo rebound vertebral fracture risk) (pp. 776–777)
 On long-term bisphosphonate or denosumab: evaluate any thigh or groin pain with femur X-ray (then MRI or bone scan if negative) for atypical femoral fracture (p. 776)
 ```
@@ -591,5 +591,5 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Silent vertebral fracture bedside clues (From Ham's 8e, p. 572)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Check height loss &gt;3 cm or rib-pelvis gap &lt;2 fingers (+LR 3.2) (Ham's 8e, p. 572)
 Check occiput-to-wall gap for thoracic kyphosis (+LR 4.6) (Ham's 8e, p. 572)
-Positive clue -&gt; order spine X-ray or DXA vertebral fracture assessment (Ham's 8e, p. 574–575)</code></pre>
+If positive clue: order spine X-ray or DXA vertebral fracture assessment (Ham's 8e, p. 574–575)</code></pre>
 </div>

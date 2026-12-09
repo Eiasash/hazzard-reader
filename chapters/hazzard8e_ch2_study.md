@@ -178,14 +178,14 @@ Brief cognitive screening tools sample selected domains. Scores depend on educat
 Figure 2-17 pools European dementia prevalence by age and sex. Older sample age structures raise overall prevalence even when age-specific rates match. Cross-sectional sex differences also reflect survival after diagnosis. Population prevalence therefore never replaces direct clinical assessment of an individual patient.
 
 ```chart
-type: line
+type: bar
 title: Pooled European dementia incidence by age (per 1,000 person-years)
-Ages 65–69 years | 2.4 | p. 40
-Ages 70–74 years | 5.5 | p. 40
-Ages 75–79 years | 16 | p. 40
-Ages 80–84 years | 31 | p. 40
-Ages 85–89 years | 49 | p. 40
-Ages 90+ years | 70 | p. 40
+65–69 | 2.4 | p. 40
+70–74 | 5.5 | p. 40
+75–79 | 16 | p. 40
+80–84 | 31 | p. 40
+85–89 | 49 | p. 40
+90+ | 70 | p. 40
 ```
 
 Biomarkers indicate exposure, biological response, disease, or prognosis without proving causation. Epigenetic clocks trained to predict chronological age do not prove that altering the clock extends healthy life. Validated biomarkers require longitudinal prediction of clinical outcomes across independent cohorts.
@@ -301,7 +301,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | 26% → 34% (by 2035) | Share of 65+ cohort aged 80+ (internal aging) | 2020 |
 | 12% couple / 5% single | 65+ living with children (48.9% couple only, 23.1% alone) | 2020 |
 | <0.6 m/s (or <400 m walk) | Objective dismobility cutoff; SPPB uses 4 m walk | — |
-| >=3 (~67%) / >=5 (40%) | Polypharmacy medication burden at 65+; prompts deprescribing review | — |
+| ≥3 (~67%) / ≥5 (40%) | Polypharmacy medication burden at 65+; prompts deprescribing review | — |
 | 64% (65+) vs 33% (45–64) | Multimorbidity prevalence without assigning an index disease | — |
 | ~20% reduction (2.6 yr) | Major mobility disability cut by structured exercise (LIFE trial) | — |
 | >30% M / >25% W (80+) | CHD prevalence; sensory loss doubles after age 80 | — |

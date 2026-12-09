@@ -187,7 +187,7 @@ Sedation for isolated existential or spiritual distress remains controversial. I
 **Algorithm — evaluating proportional palliative sedation near the end of life (p. 1105)**
 
 ```flow
-Terminally ill patient with comfort goals and intolerable distress (p. 1105) -> Perform interdisciplinary evaluation and trial non-sedating palliative measures (p. 1105)
+Terminally ill patient with comfort goals and intolerable distress: perform interdisciplinary evaluation and trial non-sedating palliative measures (p. 1105)
 Refractory physical symptoms persist despite non-sedating therapy (p. 1105)?
 yes: Titrate sedatives to minimum depth for symptom duration (or respite trial) without intent to hasten death; respect clinician conscientious objection (p. 1105–1106)
 no: Continue non-sedating symptom relief; for isolated existential or spiritual distress, engage mental health and spiritual care specialists (p. 1105)
@@ -293,16 +293,16 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| <= 6 months | Dying Patient Act life-expectancy cutoff despite treatment | 2025, 2023, 2022 |
+| ≤ 6 months | Dying Patient Act life-expectancy cutoff despite treatment | 2025, 2023, 2022 |
 | 4 elements | Capacity criteria: understanding, appreciation, reasoning, expression | 2024 |
 | 6 steps | SPIKES protocol for breaking bad news | 2024 |
-| <= 2 weeks | Final-stage dying patient with multi-organ failure | 2023, 2022 |
+| ≤ 2 weeks | Final-stage dying patient with multi-organ failure | 2023, 2022 |
 | 3 criteria | COVID-19 triage: function, comorbidities, biological age | 2020 |
-| >= 17 years | Minimum competence age under Dying Patient Act | — |
+| ≥ 17 years | Minimum competence age under Dying Patient Act | — |
 | 5 years | Maximum validity of advance directives and medical proxy | — |
-| >= 16 years | Mandatory unsafe-driver reporting age in Israel | — |
+| ≥ 16 years | Mandatory unsafe-driver reporting age in Israel | — |
 | 5 Ls | Firearm safety: Loaded, Locked, Little children, Low, Learned | — |
-| 54% / 87% | 1-year dialysis: 54% survival (>=80y); 87% nursing-home death/decline | — |
+| 54% / 87% | 1-year dialysis: 54% survival (≥80y); 87% nursing-home death/decline | — |
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard pp. 1097–1110</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c96af8d727732c9078673e23,mcq-3cb7ddba4d5a84d56620fbae,mcq-48a5d49ae2033ae5ac32e7a1,mcq-b548e0a478043a7ca7d21e89,mcq-77439aa8a979ace4bbc4db8e,mcq-7bd5c333fb742a1192c41f33,mcq-da1e76694d63f5b833729f75,mcq-494727bd6d0b833fa37bea32">Asked 8x · 2025, 2024, 2023, 2022, 2020</a></p>

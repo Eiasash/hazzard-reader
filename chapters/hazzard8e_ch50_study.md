@@ -244,13 +244,13 @@ Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This
 | `1.3 m/s` | 480 m | `3.5 METs`: climbing several flights of stairs |
 
 ```chart
-type: line
+type: bar
 title: Usual gait speed across functional activity levels (m/s)
-Self-care (<2 METs, 240 m in 6 min) | 0.67 | p. 750
-Household activities (2.5 METs, 320 m in 6 min) | 0.89 | p. 750
-Usual normal threshold (2.7 METs, 360 m in 6 min) | 1.0 | p. 750
-Groceries and light yard work (3.0 METs, 400 m) | 1.1 | p. 750
-Climbing flights of stairs (3.5 METs, 480 m) | 1.3 | p. 750
+Self-care (<2 METs) | 0.67 | p. 750
+Household (2.5 METs) | 0.89 | p. 750
+Normal cutoff (2.7 METs) | 1.0 | p. 750
+Groceries/yard (3.0 METs) | 1.1 | p. 750
+Stairs (3.5 METs) | 1.3 | p. 750
 ```
 
 An energy-based seven-level scale spans from vigorous function to total transfer dependence. **Level 1** requires sustained vigorous activity for ≥30 min (`>4 METs`). Level 4 covers walking 1 block, often with a cane (`2.0–2.5 METs`). Level 6 is indoor wheelchair use with independent transfers (`1.5 METs`), while Level 7 needs transfer help (`1 MET`).

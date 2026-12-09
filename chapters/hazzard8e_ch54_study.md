@@ -233,7 +233,7 @@ Write a specific tailored prescription across endurance, strength, flexibility, 
 Able to reach 150 to 300 minutes/week of moderate aerobic activity (p. 813–814)?
 yes: Combine 150 to 300 min/wk moderate (or 75 to 150 min/wk vigorous) aerobic work with 8 to 10 strength exercises and static stretching at least 2 days/week, plus balance training if fall-prone (p. 813–814)
 no: Stay as active as chronic conditions allow, judge effort relative to personal fitness, and start with low-intensity, strength, or balance work in very frail adults (p. 813–814)
-Prevent injury and recidivism -> use warm-ups, slow progression, flexible time-based goals, family support, and regular praise (p. 813–814)
+Prevent injury and recidivism: use warm-ups, slow progression, flexible time-based goals, family support, and regular praise (pp. 813–814)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; World Health Organization (WHO) Physical Activity Guidelines, 2020; World Falls Guidelines, 2022; ICFSR Global Consensus, 2025.</p>

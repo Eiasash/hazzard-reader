@@ -104,7 +104,7 @@ For inpatients with **life-threatening or life-limiting illness**, teams apply a
 **Algorithm — inpatient palliative care consultation screening (p. 1082)**
 
 ```flow
-Hospitalized adult with life-threatening or life-limiting illness (p. 1082) -> Screen on day 1: 12-month surprise question, difficult-to-control symptoms, >1 recent same-reason admission, complex home or transition, or failure to thrive (p. 1082)
+Hospitalized adult with life-threatening or life-limiting illness: screen on day 1 for 12-month surprise question, difficult-to-control symptoms, >1 recent same-reason admission, complex home or transition, or failure to thrive (p. 1082)
 Any day-1 consultation trigger present (p. 1082)?
 yes: Request inpatient palliative care consultation on day 1 alongside active medical treatment (p. 1082)
 no: Deliver primary palliative care and rescreen on subsequent days for surprise question, refractory symptoms, ICU stay >7 days, or goals and prognosis needs (p. 1082)

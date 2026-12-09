@@ -170,7 +170,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 | --- | --- | --- |
 | ~3 business days | Typical Administrator General confirmation time to activate enduring POA | 2026 |
 | MMSE 21/30 | Dementia driver score with impaired judgment requiring *מרב״ד* report | 2023 |
-| >= 16 years | Minimum age for mandatory *מרב״ד* driving-safety reporting (Traffic §12B) | 2023 |
+| ≥ 16 years | Minimum age for mandatory *מרב״ד* driving-safety reporting (Traffic §12B) | 2023 |
 | 5 specialties | Guardianship certificate: geriatrics, psychiatry, neurology, family, internal medicine | 2021 |
 | 4 elements | Malpractice proof (preponderance): duty, breach, damage, causation | — |
 | 5 questions | Functional capacity assessment domains (decision- and time-specific) | — |

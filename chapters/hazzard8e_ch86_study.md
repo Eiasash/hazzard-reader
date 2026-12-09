@@ -294,7 +294,7 @@ Severe AP frequently requires intensive care unit (ICU) multiorgan support. **Pr
 **Algorithm — evaluating and managing acute pancreatitis in older adults (p. 1348)**
 
 ```flow
-Confirm clinical diagnosis with amylase or lipase >=3x ULN (lipase more sensitive and stays elevated longer) -> Measure admission triglycerides before fluids lower them (p. 1348)
+Confirm clinical diagnosis with amylase or lipase ≥3x ULN (lipase more sensitive and stays elevated longer) -> Measure admission triglycerides before fluids lower them (p. 1348)
 Start bowel rest, analgesia, and IV fluids within 72 hours; evaluate for pancreatic malignancy with cross-sectional imaging when gallstones and heavy alcohol use are absent, or provide AUD intervention if alcohol-related (pp. 1348–1349)
 Gallstone pancreatitis complicated by ascending cholangitis or persistent biliary obstruction (p. 1349)?
 yes: Perform urgent ERCP with biliary sphincterotomy and stone extraction (p. 1349)

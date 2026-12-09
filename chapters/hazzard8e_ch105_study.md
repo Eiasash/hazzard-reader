@@ -216,11 +216,11 @@ Exam traps cluster around CURB-65 and SCAP scoring. **Diastolic blood pressure 6
 **Pneumonia imaging and site-of-care flow**
 
 ```flow
-Suspect pneumonia (tachypnea or delirium, even afebrile) -> obtain chest radiograph (p. 1684)
+Suspected pneumonia (tachypnea or delirium, even afebrile): obtain chest radiograph (p. 1684)
 Initial radiograph negative (up to 30% if dehydrated/neutropenic) (p. 1684)?
 yes: Repeat chest radiograph in 24-48 hours; reserve CT if unclear (p. 1684)
 no: Score PSI or CURB-65 plus frailty (ISAR/TRST) and oxygenation (p. 1686)
-PSI class >= III or CURB-65 >= 2 (p. 1687)?
+PSI class ≥ III or CURB-65 ≥ 2 (p. 1687)?
 yes: Admit (short-stay unit safe if PSI III or CURB-65 2); check ICU scales (p. 1687)
 no: Outpatient care (or treat nursing-home resident on-site if stable) (p. 1687)
 ```
@@ -228,8 +228,8 @@ no: Outpatient care (or treat nursing-home resident on-site if stable) (p. 1687)
 ```chart
 type: bar
 title: Pneumonia Severity Index 30-day mortality (%)
-Class I (<=50 y, no risks) | 0.1% | p. 1686
-Class II (<=70 pts) | 0.6% | p. 1686
+Class I (≤50 y, no risks) | 0.1% | p. 1686
+Class II (≤70 pts) | 0.6% | p. 1686
 Class III (71-90 pts) | 2.8% | p. 1686
 Class IV (91-130 pts) | 8.2% | p. 1686
 Class V (>130 pts) | 29.2% | p. 1686
@@ -317,11 +317,11 @@ Two classic exam traps stand out here. Persistent fever and tachycardia at day 3
 
 ```flow
 Day 0: give first antibiotic dose promptly; avoid fluoroquinolones if TB suspected (p. 1689)
-Day 1 onward: supportive care + mobilize out of bed >=20 min/day if able (p. 1690)
+Day 1 onward: supportive care + mobilize out of bed ≥20 min/day if able (p. 1690)
 Days 3-4 (up to 7 if frail): check HR <100, RR <24, T <37.2 C, SBP >90, SpO2 >90% (p. 1687)
-Stable by days 3-4 without deterioration, respiratory failure, or shock <=72 h (p. 1690)?
+Stable by days 3-4 without deterioration, respiratory failure, or shock ≤72 h (p. 1690)?
 yes: Switch IV to oral and treat 5-7 days (extend if Legionella, MRSA, resistant GNB) (p. 1690)
-no: Treatment failure (5x mortality) -> broaden therapy, re-image, check comorbidities/PE/TB (p. 1690)
+no: Treatment failure (5× mortality): broaden therapy, re-image, and check comorbidities, PE, or TB (p. 1690)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40679934/">ATS 2025</a> · <a href="https://www.idsociety.org/practice-guideline/amr-guidance/">IDSA AMR 2026</a> · <a href="https://www.idsociety.org/practice-guideline/hap_vap/">IDSA/ATS HAP/VAP 2016</a></p>
@@ -475,7 +475,7 @@ The main exam trap in geriatric TB involves skin testing. Never rely on a negati
 ```flow
 Check baseline bilirubin, alkaline phosphatase, and transaminases before starting therapy (p. 1696)
 2 mo intensive: isoniazid + rifampin + pyrazinamide + ethambutol (+ pyridoxine if risk) (p. 1695)
-Bilirubin >=3 mg/dL, transaminases >5x ULN, or >3x ULN with symptoms (p. 1696)?
+Bilirubin ≥3 mg/dL, transaminases >5x ULN, or >3x ULN with symptoms (p. 1696)?
 yes: Stop all hepatotoxic drugs -> restart one by one when LFTs <2x normal (p. 1696)
 no: Drop ethambutol once susceptible -> start isoniazid + rifampin continuation (p. 1694)
 Cavitary disease + positive month-2 culture, or pyrazinamide omitted (p. 1694)?

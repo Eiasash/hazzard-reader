@@ -34,10 +34,10 @@ Somatic mutations accumulate in long-lived HSCs. Rare leukemia-driver mutations 
 CHIP prevalence rises sharply with age, reaching 15% in the 70s and 20% in the 90s. This parallels older median diagnosis ages for AML (65 years) and MDS (70 years). The top mutated genes are *DNMT3A*, *TET2*, and *ASXL1*. They regulate chromatin epigenetics, yet most CHIP never progresses to MDS or AML.
 
 ```chart
-type: line
+type: bar
 title: Clonal hematopoiesis (CHIP) prevalence across older decades (%)
-Adults in their 70s | 15% | p. 1475
-Adults in their 90s | 20% | p. 1475
+70s | 15% | p. 1475
+90s | 20% | p. 1475
 ```
 
 > **Current practice (not the book):** WHO 2022 defines CHIP by myeloid driver mutations without cytopenia. Variant allele fraction (VAF) must be ≥2%, or ≥4% for X-linked genes in males. Clonal cytopenia of undetermined significance (CCUS) applies when unexplained cytopenia coexists.

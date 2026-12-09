@@ -297,7 +297,7 @@ Avoid routine cervical spine radiographs because incidental spondylosis causes f
 ```flow
 Check dizziness timing, triggers, medications, postural BP, vision, hearing, and neck ROM; if presyncopal lightheadedness, evaluate for syncope and ambulatory arrhythmias (pp. 673–674)
 Vertigo present: are focal brainstem signs or vertical non-suppressible nystagmus present (pp. 673–674)?
-yes: Suspect central brainstem or cerebellar lesion -> order brain MRI or MRA (preferred over CT for brainstem lesions) (p. 674)
+yes: Suspect central brainstem or cerebellar lesion: order brain MRI or MRA (preferred over CT for brainstem lesions) (p. 674)
 no: Peripheral vertigo workup by trigger: for position-triggered vertigo, perform 45° Dix-Hallpike (1–5 s latency and 10–20 s fatigable rotatory nystagmus confirms BPPV); for fluctuating or gradual hearing loss, order audiometry for Ménière disease or acoustic neuroma (pp. 673–674)
 ```
 

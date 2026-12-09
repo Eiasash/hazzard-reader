@@ -137,11 +137,11 @@ Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions)
 One patient may meet multiple LOI criteria simultaneously. Composite LOI therefore cannot be summed from individual components and does not equal permanent nursing-home placement. The practical impact depends on baseline function, dependents relying on the patient, and temporary caregiver support.
 
 ```chart
-type: line
+type: bar
 title: Loss of independence at hospital discharge by age group (%)
-Ages 65 to 74 years | 50% | p. 402
-Ages 75 to 84 years | 67% | p. 402
-Age 85 years and older | 84% | p. 402
+65–74 | 50% | p. 402
+75–84 | 67% | p. 402
+85+ | 84% | p. 402
 ```
 
 ### Postoperative delirium
@@ -177,7 +177,7 @@ The Postoperative Cognitive Dysfunction in Elderly Cancer patients (PICNIC) stud
 ```chart
 type: bar
 title: 3-month postoperative cognitive decline in PICNIC cancer cohort (%)
-All older surgical patients (age >= 65 yr) | 12% | p. 402
+All older surgical patients (age ≥ 65 yr) | 12% | p. 402
 Age > 75 yr or anesthesia > 210 min | 18% | p. 402
 Plus lower preoperative MMSE score | 37% | p. 402
 ```

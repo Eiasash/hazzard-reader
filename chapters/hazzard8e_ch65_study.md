@@ -173,9 +173,9 @@ Several clinical and social factors increase the risk of prolonged grief disorde
 
 ```flow
 Score 2-week PHQ-9 items 1-9 and item 10 functional difficulty (p. 1010)
-PHQ-9 item 9 >= 1 -> trigger formal suicide/safety checklist (p. 1013)
-Complex risk (suicide, bipolar, poor response) -> refer or comanage (p. 1011)
-PHQ-9 total score >= 10 (p. 1012)?
+If PHQ-9 item 9 ≥ 1: trigger formal suicide and safety checklist (p. 1013)
+If complex risk (suicide, bipolar, poor response): refer or comanage (p. 1011)
+PHQ-9 total score ≥ 10 (p. 1012)?
 yes: Evaluate for major depression -> offer patient-preferred clinical intervention (p. 1012)
 no: Subsyndromal scores (5-9) merit watch-and-wait or counseling, not antidepressants (p. 1012)
 ```
@@ -263,12 +263,12 @@ ECT response, most studies (>80%) | 80% | p. 1014
 **Depression treatment and reassessment timeline**
 
 ```flow
-Elicit preferences -> weigh falls, SIADH, and mortality risks (p. 1012)
-Choose therapy, collaborative care, drug, or early ECT if severe or psychotic (p. 1014)
-If starting medication -> titrate slowly across visits; ask about sexual side effects (p. 1015)
-Psychotherapy check at 1-2 months -> structured courses last ~3 months max (p. 1014)
-Antidepressant trial -> allow 6-8 weeks for measurable drug effect (p. 1014)
-Collaborative care at 6 months -> monitor response and switch if full trial fails (p. 1012)
+Elicit preferences and weigh falls, SIADH, and mortality risks (p. 1012)
+Choose structured psychotherapy, antidepressant, or collaborative care first-line by patient preference; reserve early ECT for severe, psychotic, or life-threatening depression (p. 1014)
+If starting medication: titrate slowly across visits and ask about sexual side effects (p. 1015)
+Psychotherapy check at 1–2 months: structured courses last ~3 months max (p. 1014)
+Antidepressant trial: allow 6–8 weeks for measurable drug effect (p. 1014)
+Collaborative care at 6 months: monitor response and switch if a full trial fails (p. 1012)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; American Psychiatric Association (APA), 2026; Royal College of Psychiatrists (RCPsych), 2026; <a href="https://www.nice.org.uk/guidance/ng222/chapter/Recommendations">NICE NG222, Tables 1 and 2, 2022</a>; Lenze et al. N Engl J Med 2023 (OPTIMUM trial)</p>
@@ -338,7 +338,7 @@ Plan the stopping strategy at initiation and reassess benefit at every visit. Th
 **Antidepressant tapering and withdrawal flow**
 
 ```flow
-Plan stopping at initiation -> reassess antidepressant benefit at every visit (p. 1016)
+Plan stopping at initiation and reassess antidepressant benefit at every visit (p. 1016)
 Continue indefinitely only for multiple prior episodes or post-stop relapse (p. 1016)
 Otherwise taper SSRI, SNRI, mirtazapine 2-4 weeks; TCAs months; fluoxetine none (p. 1016)
 Monitor sweating, dizziness, flu-like symptoms, GI upset, insomnia, and vivid dreams (p. 1015)
@@ -394,7 +394,7 @@ Document suicide risk completely at every positive assessment. Alongside risk, r
 
 | Assessment domain | Key clinical items | Immediate action |
 | --- | --- | --- |
-| Screening triggers | PHQ-9 item 9 >= 1, MADRS item 10 >= 3, QIDS-SR item 12 >= 1 | Complete formal suicide safety checklist |
+| Screening triggers | PHQ-9 item 9 ≥ 1, MADRS item 10 ≥ 3, QIDS-SR item 12 ≥ 1 | Complete formal suicide safety checklist |
 | Pain and sleep risks | Uncontrolled pain (especially older men) and insomnia | Treat pain and sleep aggressively |
 | Stress and medical risks | Male sex, caregiving, grief, finances, acute illness, substance use | Address modifiable stressors and comorbidities |
 | Psychiatric red flags | Command hallucinations, hopelessness, agitation, prior attempts, recent discharge | Escalate vigilance and safety planning |
@@ -641,8 +641,8 @@ Promptly refer refractory or high-risk patients to specialty psychiatric care. R
 </tbody>
 </table>
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Pre-drug mania check (From Ham's 8e, p. 224)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">GDS-15 &gt;= 5 -&gt; check mood history (Ham's 8e, p. 224)
-Past mania &gt;= 7 days, 3+ features (Ham's 8e, p. 224)?
+<pre data-reader-metadata="hams-visual"><code class="language-flow">GDS-15 ≥ 5: check mood history for prior mania (Ham's 8e, p. 224)
+Past mania ≥ 7 days, 3+ features (Ham's 8e, p. 224)?
 yes: Lithium or lamotrigine; omit antidepressants (Ham's 8e, p. 224)
 no: Unipolar therapy allowed (Ham's 8e, p. 224)</code></pre>
 </div>

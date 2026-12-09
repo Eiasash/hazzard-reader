@@ -104,7 +104,7 @@ Reassess any negative or inconclusive biopsy that fails to explain a suspicious 
 **Algorithm — evaluating a postmenopausal breast mass (p. 1397–1399)**
 
 ```flow
-Postmenopausal breast mass or suspicious mammogram -> perform bilateral mammography and core needle biopsy (p. 1397–1398)
+Postmenopausal breast mass or suspicious mammogram: perform bilateral mammography and core needle biopsy (pp. 1397–1398)
 Core needle biopsy confirms carcinoma (p. 1398)?
 yes: Test ER, PR, and HER2 receptors, then complete H&P, CBC, chemistry profile, and chest x-ray (p. 1398–1399)
 no: Cyst resolving after aspiration needs no further biopsy; otherwise repeat biopsy, preferably excision, including for atypical ductal hyperplasia (p. 1397–1398)
@@ -186,13 +186,13 @@ In clinical trials, 10-year local control was 98% versus 90% in women aged 70 an
 | Stage IV | ~4% (~10% at 5 years) |
 
 ```chart
-type: line
+type: bar
 title: Ten-year overall survival by breast cancer stage at age 67 and older (%)
-DCIS (approximately) | 67% | p. 1401
-Stage I (approximately) | 60% | p. 1401
-Stage II (approximately) | 42% | p. 1401
-Stage III (approximately) | 18% | p. 1401
-Stage IV (approximately) | 4% | p. 1401
+DCIS (~) | 67% | p. 1401
+Stage I (~) | 60% | p. 1401
+Stage II (~) | 42% | p. 1401
+Stage III (~) | 18% | p. 1401
+Stage IV (~) | 4% | p. 1401
 ```
 
 **Estimate benefit and tolerance separately.** Base treatment on tumor biology, stage, overall health, and patient preference rather than chronological age. Adjuvant chemotherapy improves survival in fit older women. Trials show efficacy at ages 50–70 and good tolerance in healthy patients older than 70.

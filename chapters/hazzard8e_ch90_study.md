@@ -129,10 +129,10 @@ Risk stratification combines clinical T stage, grade group, PSA, and biopsy core
 
 | Risk group | Clinical and biopsy criteria | Hazzard staging imaging |
 | --- | --- | --- |
-| Very low | T1c, grade group 1, PSA < 10 ng/mL, < 3 positive cores (<= 50% each), PSA density < 0.15 ng/mL per cc | None |
+| Very low | T1c, grade group 1, PSA < 10 ng/mL, < 3 positive cores (≤ 50% each), PSA density < 0.15 ng/mL per cc | None |
 | Low | T1–T2a, grade group 1, PSA < 10 ng/mL | None |
 | Favorable intermediate | 1 factor (T2b–T2c, grade group 2, or PSA 10–20 ng/mL) and < 50% positive cores | Pelvic and abdominal imaging |
-| Unfavorable intermediate | 2–3 intermediate factors, grade group 3, or >= 50% positive cores | Pelvic/abdominal imaging; bone scan if T2 and PSA > 10 ng/mL |
+| Unfavorable intermediate | 2–3 intermediate factors, grade group 3, or ≥ 50% positive cores | Pelvic/abdominal imaging; bone scan if T2 and PSA > 10 ng/mL |
 | High | T3a, grade group 4–5, or PSA > 20 ng/mL | Bone scan and pelvic/abdominal imaging |
 | Very high | T3b–T4, primary Gleason pattern 5, or > 4 cores with grade group 4–5 | Bone scan and pelvic/abdominal imaging |
 
@@ -149,9 +149,9 @@ Biochemical recurrence after local therapy may be cured with salvage radiation, 
 **Algorithm — risk-stratified management of localized prostate cancer (p. 1413)**
 
 ```flow
-Biopsy confirms prostate cancer (p. 1412) -> Stratify risk by T stage, grade group, PSA, and positive cores; weigh life expectancy, comorbidities, and preferences (p. 1412)
+Biopsy-confirmed prostate cancer: stratify risk by T stage, grade group, PSA, and positive cores, and weigh life expectancy, comorbidities, and preferences (p. 1412)
 Very-low or low-risk localized disease (p. 1414)?
-yes: Active surveillance (scheduled PSA, DRE, and repeat biopsy for curative intent), watchful waiting, or local therapy (RP, EBRT, or brachytherapy if prostate <60 g) (p. 1414–1415)
+yes: Prefer active surveillance (scheduled PSA, DRE, and repeat biopsy for curative intent) or watchful waiting (limited life expectancy), or offer local therapy (RP, EBRT, or brachytherapy if prostate <60 g) by patient preference (pp. 1414–1415)
 no: Intermediate- to very-high-risk disease, stage appropriately and treat with RP (life expectancy >10 y) or EBRT plus ADT (4 to 6 mo intermediate, 2 to 3 y high risk); consider watchful waiting in asymptomatic high-risk men only if life expectancy ≤5 y (p. 1414)
 ```
 
@@ -250,8 +250,8 @@ Within 9 years | 96% | p. 1415
 | --- | --- | --- |
 | High-risk follow-up | PSA every 1–3 months; DRE at least yearly | For candidates eligible for salvage therapy |
 | Low-risk follow-up | Visit every 4–6 months for 5 years, then yearly | Also applies to poor salvage candidates |
-| Post-RP recurrence | PSA >= 0.2 ng/mL and rising on >= 2 tests | Never apply this cutoff after radiation |
-| Post-EBRT recurrence | PSA rise >= 2 ng/mL above nadir | Accounts for residual irradiated prostate tissue |
+| Post-RP recurrence | PSA ≥ 0.2 ng/mL and rising on ≥ 2 tests | Never apply this cutoff after radiation |
+| Post-EBRT recurrence | PSA rise ≥ 2 ng/mL above nadir | Accounts for residual irradiated prostate tissue |
 
 **Timing and PSA kinetics distinguish local relapse from occult metastases.** Local recurrence typically emerges 1 to 3 years after therapy with a slowly rising PSA or new DRE finding. Relapse within 6 months points to pre-existing metastatic disease unlikely to respond to local salvage.
 
@@ -375,7 +375,7 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 | Mechanism and dose | Intravenous bisphosphonate; 4 mg if creatinine clearance > 60 mL/min | Subcutaneous receptor activator of nuclear factor-kappa B (RANK) ligand antibody; 120 mg every 4 weeks |
 | Efficacy in mCRPC | Proven superior to other bisphosphonates; median 17.1 months to first SRE | Delayed first SRE longer (20.7 months); overall survival equal |
 | Renal rules | Reduce dose for clearance 30–60 mL/min (3.5, 3.3, 3.0 mg); avoid < 30 mL/min; check creatinine before each dose | Severe or fatal hypocalcemia if estimated glomerular filtration rate (eGFR) < 30 mL/min or on dialysis, especially with chronic kidney disease-mineral and bone disorder (CKD-MBD) |
-| Supportive measures | Hold for creatinine rise >= 0.5 mg/dL (44 µmol/L) or >= 1.0 mg/dL (88 µmol/L) if baseline abnormal; daily calcium 500 mg, vitamin D 400 IU | Correct hypocalcemia first; give calcium and vitamin D; monitor calcium closely in early weeks |
+| Supportive measures | Hold for creatinine rise ≥ 0.5 mg/dL (44 µmol/L) or ≥ 1.0 mg/dL (88 µmol/L) if baseline abnormal; daily calcium 500 mg, vitamin D 400 IU | Correct hypocalcemia first; give calcium and vitamin D; monitor calcium closely in early weeks |
 | Osteonecrosis of the jaw | ~1% in head-to-head trial; dental exam before starting | ~2% in head-to-head trial; avoid invasive dental procedures |
 
 > Current practice (not the book): Neither agent is safe without renal safeguards. Dose-adjust or avoid zoledronic acid below 60 or 30 mL/min. Avoid or closely supervise denosumab below 30 mL/min for fatal hypocalcemia, and reserve zoledronic acid for mCRPC.
@@ -416,12 +416,12 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 | > 10–15 years | Minimum life expectancy for shared PSA screening decision | — |
 | PSA 4 ng/mL | Classic screening cutoff; 15% below cutoff still harbor cancer | — |
 | Gleason < 6 | Scores below 6 are no longer assigned | — |
-| PSA < 10 ng/mL; < 3 cores | Very low risk (with T1c, grade group 1, <= 50%/core) | — |
+| PSA < 10 ng/mL; < 3 cores | Very low risk (with T1c, grade group 1, ≤ 50%/core) | — |
 | < 0.15 ng/mL/cc | PSA density cutoff for very-low-risk prostate cancer | — |
 | PSA > 20 ng/mL | High-risk cutoff (or T3a+, grade group 4–5) | — |
-| PSA <= q6 mo | Active surveillance PSA interval (DRE every 1–2 years) | — |
-| PSA >= 0.2 ng/mL | Biochemical recurrence threshold after prostatectomy (if rising) | — |
-| >= 2 ng/mL above nadir | Biochemical recurrence threshold after external beam radiotherapy | — |
+| PSA ≤ q6 mo | Active surveillance PSA interval (DRE every 1–2 years) | — |
+| PSA ≥ 0.2 ng/mL | Biochemical recurrence threshold after prostatectomy (if rising) | — |
+| ≥ 2 ng/mL above nadir | Biochemical recurrence threshold after external beam radiotherapy | — |
 | 4–6 mo / 18–36 mo | EBRT + ADT duration: unfavorable intermediate / high risk | — |
 | Testosterone < 50 ng/dL | Castrate level defining castration-resistant prostate cancer (CRPC) | — |
 | 1000–1200 mg / 800–1000 IU | Daily calcium and vitamin D during ADT | — |

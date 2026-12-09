@@ -253,13 +253,13 @@ Standard secondary prevention pairs calcium and vitamin D supplementation with d
 **Postoperative mobilization, surveillance, and prevention flow**
 
 ```flow
-Preoperative regional nerve block -> lowers pain and may avoid Foley catheter (p. 797)
-Mobilize on surgery day or by postoperative day 1 -> cut immobility risks (p. 797)
-If a urinary catheter was placed -> remove the morning after surgery (p. 797)
-Watch for subtle delirium -> may signal PE, UTI, or pneumonia (p. 797)
-Monitor atrial fibrillation and CHF -> CHF often worsens after discharge (p. 797)
-Check serum vitamin D in hospital -> replete before starting bisphosphonate (p. 798)
-Continue DVT prophylaxis -> 21 to 31 days after hip fracture surgery (p. 801)
+Preoperative regional nerve block: lowers pain, may avoid a Foley catheter (p. 797)
+Mobilize on surgery day or by postoperative day 1: reduces immobility risks (p. 797)
+If a urinary catheter was placed: remove the morning after surgery (p. 797)
+Watch for subtle delirium: may signal PE, UTI, or pneumonia (p. 797)
+Monitor atrial fibrillation and CHF: CHF often worsens after hospital discharge (p. 797)
+Check serum vitamin D in hospital: replete before starting a bisphosphonate (p. 798)
+Continue DVT prophylaxis for 21 to 31 days after hip fracture surgery (p. 801)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=53#p797">Hazzard p. 797–798</a>, <a href="?chapter=53#p802">802</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> · <a href="https://www.aaos.org/globalassets/quality-and-practice-resources/hip-fractures-in-the-elderly/hipfxcpg.pdf">AAOS 2021</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/37824153/">AABB 2023</a> · Harrison 22e pp. 906, 3304 · <a href="https://pubmed.ncbi.nlm.nih.gov/17878149/">HORIZON-RFT, <em>N Engl J Med</em> 2007</a></p>
@@ -311,7 +311,7 @@ During coronavirus disease 2019 (COVID-19), patients with active respiratory sym
 Before discharge: perform multidisciplinary assessment of mobility, medical/nursing needs, home layout (stairs, ground-floor setup, caregiver, or single-floor stay), and OT/PT home evaluation (p. 798)
 High post-surgery function with capable family and strong home support for safe discharge home (p. 798)?
 yes: Discharge directly home with caregiver preparation and coordinated outpatient follow-up (p. 798)
-no: Transfer to acute inpatient rehabilitation or subacute skilled nursing facility -> send detailed geriatric handoff note immediately before transfer to prevent transition errors (p. 798)
+no: Send a detailed geriatric handoff note immediately before transfer to prevent transition errors -> transfer to acute inpatient rehabilitation or subacute skilled nursing facility (p. 798)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=53#p798">Hazzard p. 798–799</a>, <a href="?chapter=53#p801">801–802</a></p>
