@@ -32,6 +32,13 @@ window.HazzardSimulation = (() => {
     return validResult(v.history[s.id])&&record(s.commit)&&HazzardMCQ.validStore({version:1,answers:s.commit.answers})&&Object.keys(s.commit.answers).length===size&&Object.keys(s.commit.answers).every(id=>s.ids.includes(id))&&HazzardReview.valid(s.commit.review);
   }
   function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error('Saved exam simulation is unreadable. Existing data has been kept.');return v;}
+  const orderedResults=history=>Object.entries(history).sort((a,b)=>b[1].at-a[1].at);
+  function latestResult(){
+    const entry=orderedResults(read().history)[0];
+    if(!entry)return null;
+    const [id,r]=entry;
+    return {id,label:label(r.sitting),correct:r.correct,total:r.total};
+  }
   function merge(a,b){
     if(!a)return b;if(!b)return a;
     const history={...b.history};for(const[id,r]of Object.entries(a.history||{}))if(!history[id]||r.at>=history[id].at)history[id]=r;
@@ -140,6 +147,7 @@ window.HazzardSimulation = (() => {
     const notes=HazzardMCQ.questionNotes(host,listen);
     let all=[],loaded=false,busy=false,error='',setup=!history.state?.hazzardSimulationSearch,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,gridFilter='all',confirmSubmit=false,exitAttempt=null,selectedSitting='',duration='240',custom='240',examRefs=null,loadingRefs=false,tocChapters=[];
     const place=HazzardMCQ.readPracticePlace();let restoringPlace=true;
+    let linkedResult=new URLSearchParams(location.search).get('result');
     let resultPlace=history.state?.hazzardExamResults||null;
     function enterReview(position){
       rememberResults();
@@ -167,7 +175,7 @@ window.HazzardSimulation = (() => {
       for(const group of host.querySelectorAll('.sim-result-chapter'))group.open=resultPlace.chapters.includes(group.dataset.chapter);
       host.scrollTop=resultPlace.scroll;
     }
-    function remember(){if(!loaded||!controller.active||viewport.hidden||restoringPlace)return;const session=read().session;HazzardMCQ.rememberPractice('simulation',{id:session?.ids[session.position]||null,scroll:host.scrollTop,sessionId:session?.id||null,setup,reviewing,gridOpen});}
+    function remember(){if(!loaded||!controller.active||viewport.hidden||restoringPlace)return;const session=read().session;if(linkedResult&&session?.id!==linkedResult)return;HazzardMCQ.rememberPractice('simulation',{id:session?.ids[session.position]||null,scroll:host.scrollTop,sessionId:session?.id||null,setup,reviewing,gridOpen});}
     listen(host,'scroll',remember,{passive:true});
     listen(host,'click',e=>{if(e.target.closest('a[href]'))remember();else if(!e.target.closest('[data-cross]'))queueMicrotask(remember);});
     listen(window,'pagehide',()=>{notes.flush();remember();});listen(document,'visibilitychange',()=>{if(document.hidden){notes.flush();remember();}});
@@ -239,7 +247,21 @@ window.HazzardSimulation = (() => {
         else window.HazzardLoadScript?.('js/law-cards.js').then(()=>{if(qEl.isConnected)window.HazzardLawCards?.questionLinks?.(qEl,q.id,q,false);}).catch(()=>{});
       }
     }
-    async function load(){host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">Loading exam simulation…</div>';try{await HazzardMCQ.loadAliases();all=await bank();loaded=true;await check();const resume=place?.screen==='simulation'&&place.sessionId===(read().session?.id||null);if(resume&&new URL(location.href).searchParams.has('practiceResume')){setup=!!place.setup;reviewing=!!place.reviewing;gridOpen=!!place.gridOpen;}if(resultPlace&&resultPlace.session===read().session?.id){reviewing=history.state?.hazzardExamReview===resultPlace.session;setup=false;}render();search.restore();await Promise.all([...host.querySelectorAll('img')].map(img=>img.decode().catch(()=>{})));requestAnimationFrame(()=>{if(resume)host.scrollTop=place.scroll;restoringPlace=false;remember();});}catch(e){error=HazzardHealth.plain(e,'The exam simulation could not be opened. Reload the reader and try again.');host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(error)+'</p><button data-sim="load">Try again</button></div>';}}
+    async function load(){
+      host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">Loading exam simulation…</div>';
+      try{
+        await HazzardMCQ.loadAliases();all=await bank();loaded=true;await check();
+        const v=read();
+        if(!linkedResult||!Object.hasOwn(v.history,linkedResult))linkedResult=null;
+        const resume=place?.screen==='simulation'&&place.sessionId===(v.session?.id||null);
+        if(linkedResult){setup=false;reviewing=false;}
+        else if(resume&&new URL(location.href).searchParams.has('practiceResume')){setup=!!place.setup;reviewing=!!place.reviewing;gridOpen=!!place.gridOpen;}
+        if(resultPlace&&resultPlace.session===v.session?.id){reviewing=history.state?.hazzardExamReview===resultPlace.session;setup=false;}
+        render();search.restore();
+        await Promise.all([...host.querySelectorAll('img')].map(img=>img.decode().catch(()=>{})));
+        requestAnimationFrame(()=>{if(resume&&!linkedResult)host.scrollTop=place.scroll;restoringPlace=false;remember();});
+      }catch(e){error=HazzardHealth.plain(e,'The exam simulation could not be opened. Reload the reader and try again.');host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(error)+'</p><button data-sim="load">Try again</button></div>';}
+    }
     const search=HazzardQuestionSearch.mount({host,allowAll:false,
       getItems:async(_all,chapterQuery)=>{const s=read().session;if(!loaded||!s)throw Error('Start or resume a simulation to search its paper.');const byId=new Map(all.map(q=>[q.id,q])),members=chapterQuery?await HazzardPracticeDirectory.chapterIds(chapterQuery):null;return s.ids.map(id=>byId.get(id)).filter(q=>q&&(!members||String(q.chapter)===chapterQuery||members.has(q.id))).map(q=>({id:q.id,label:label(s.sitting)+' · Q'+q.examNumber,stem:q.q,text:[label(s.sitting),'Q'+q.examNumber,s.sitting,q.q,...q.o].join(' ')}));},
       openQuestion:(id,leave)=>{const s=read().session,index=s?.ids.indexOf(id);if(index===undefined||index<0)return;edit(v=>{v.position=index;},true);setup=false;reviewing=s.status==='submitted';gridOpen=false;leave();history.replaceState({...history.state,hazzardSimulationSearch:s.status==='submitted'},'');render();host.scrollTop=0;}
@@ -252,10 +274,10 @@ window.HazzardSimulation = (() => {
       const log=HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog);
       for(const [id,events] of Object.entries(log.items))if(events.some(e=>e[4]==='answer'&&!e[5]))add(id);
       return [...new Set(all.filter(q=>q.kind==='past'&&sittingOK(q.t)).map(q=>q.t))].map(sitting=>{const ids=basicIds(sitting);return {sitting,count:all.filter(q=>(ids?ids.includes(q.id):q.t===sitting)&&answered.has(q.id)).length};}).sort((a,b)=>a.count-b.count||b.sitting.localeCompare(a.sitting));}
-    function historyHTML(v){const entries=Object.entries(v.history).sort((a,b)=>b[1].at-a[1].at);return entries.length?'<details class="sim-history"><summary>Result history ('+entries.length+')</summary><ul>'+entries.map(([,r])=>'<li><strong>'+esc(label(r.sitting))+'</strong><br>'+esc(date(r.at))+' · '+r.correct+'/'+r.total+' · '+elapsed(r.timeMs)+'</li>').join('')+'</ul></details>':'';}
+    function historyHTML(v){const entries=orderedResults(v.history);return entries.length?'<details class="sim-history"><summary>Result history ('+entries.length+')</summary><ul>'+entries.map(([,r])=>'<li><strong>'+esc(label(r.sitting))+'</strong><br>'+esc(date(r.at))+' · '+r.correct+'/'+r.total+' · '+elapsed(r.timeMs)+'</li>').join('')+'</ul></details>':'';}
     function setupHTML(v){
       const latest=new Map();
-      for(const record of Object.values(v.history).sort((a,b)=>b.at-a.at))if(!latest.has(record.sitting))latest.set(record.sitting,record);
+      for(const [,record] of orderedResults(v.history))if(!latest.has(record.sitting))latest.set(record.sitting,record);
       const rows=sittings().sort((a,b)=>b.sitting.localeCompare(a.sitting)).map(({sitting})=>{
         const active=v.session?.sitting===sitting,score=latest.get(sitting);
         const state=active&&v.session.status!=='submitted'?'In progress':score?'Done · '+score.correct+'/'+score.total:'Not started';
@@ -299,11 +321,14 @@ window.HazzardSimulation = (() => {
       return '<section class="sim-result-breakdown"><h2>Score by chapter</h2>'+first.map(render).join('')+
         (rest.length?'<details class="sim-all-chapters"><summary>Show all ('+rows.length+')</summary>'+rest.map(render).join('')+'</details>':'')+'</section>';
     }
+    function scoreHeading(r){
+      return '<h1 class="practice-sr-title">Past exam result</h1><h2>'+esc(label(r.sitting))+'</h2><p class="mcq-score-value">'+r.correct+' / '+r.total+'</p><p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>';
+    }
     function resultHTML(v){
       ensureRefs();
       const r=v.history[v.session.id],practice=practiceIds(v.session),unscored=v.session.ids.length-r.total;
       const allAccepted=unscored&&questions(v.session,all).filter(q=>!scored(q,r.sitting)).every(q=>q.o.every((_,i)=>scoreAccepted(q,r.sitting).includes(i)));
-      return '<section class="practice-result"><h1 class="practice-sr-title">Past exam result</h1><h2>'+esc(label(r.sitting))+'</h2><p class="mcq-score-value">'+r.correct+' / '+r.total+'</p><p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>'+(unscored?'<p>'+unscored+' '+(unscored===1?'question':'questions')+' not scored'+(allAccepted?' (all answers accepted after appeal)':'')+'.</p>':'')+'<p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
+      return '<section class="practice-result">'+scoreHeading(r)+(unscored?'<p>'+unscored+' '+(unscored===1?'question':'questions')+' not scored'+(allAccepted?' (all answers accepted after appeal)':'')+'.</p>':'')+'<p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
         (appealHTML(v.session)?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':'')+
         '<div class="practice-result-actions"><button class="primary" data-sim="review">Review answers ('+v.session.ids.length+')</button><button data-sim="practice-missed" '+(!practice.length?'disabled':'')+'>Practice missed, unanswered or flagged ('+practice.length+')</button><button data-sim="setup">Choose another exam</button></div></section>'+chapterResults(v.session)+appealHTML(v.session)+historyHTML(v);
     }
@@ -314,7 +339,8 @@ window.HazzardSimulation = (() => {
       if(!loaded)return;
       window.HazzardAnswerHighlights?.attach(null);
       try{
-        const v=read(),s=v.session;let html='';
+        const v=read(),archived=linkedResult&&linkedResult!==v.session?.id?v.history[linkedResult]:null;
+        const s=archived?null:v.session;let html='';
         const wasTimed=host.hasAttribute('data-timed-exam');
         if(s?.status==='running'&&s.pausedAt&&!setup){
           const elapsed=Math.max(0,Date.now()-s.pausedAt);
@@ -330,7 +356,8 @@ window.HazzardSimulation = (() => {
           loadSitting(s.sitting,all).then(render).catch(e=>{if(!lifetime.signal.aborted)host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'This sitting could not be opened. Reload the reader and try again.'))+'</p><button data-sim="load">Try again</button></div>';});
           return;
         }
-        if(!s||setup)html=setupHTML(v);
+        if(archived)html='<section class="practice-result">'+scoreHeading(archived)+'<p class="meta">'+esc(date(archived.at))+'</p></section>';
+        else if(!s||setup)html=setupHTML(v);
         else if(s.status==='submitting')html='<h1>Saving submission…</h1><p>Your submitted answers are locked. Retrying the answer and review saves.</p><button data-sim="retry">Retry save</button>';
         else if(s.status==='submitted'&&!reviewing)html=resultHTML(v);
         else{
@@ -401,7 +428,7 @@ window.HazzardSimulation = (() => {
         error='';if(['result','review','setup','resume'].includes(action))history.replaceState({...history.state,hazzardSimulationSearch:false},'');if(action==='load'){await load();return;}
         if(b.dataset.image!==undefined){openImage(b.querySelector('img'));return;}
         if(action==='confirm'||action==='retry'){busy=true;await submit();confirmSubmit=false;reviewing=gridOpen=false;gridFilter='all';}
-        else if(action==='setup'){setup=true;selectedSitting='';}
+        else if(action==='setup'){if(linkedResult){HazzardRouter.go('?chapter=mock&simulation=1');return;}setup=true;selectedSitting='';}
         else if(action==='resume'){setup=false;reviewing=false;await check();}
         else if(action==='practice-missed'){const ids=practiceIds(read().session);if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids)+'&retry=1&from=past-exam');return;}
         else if(action==='review'){enterReview(0);}
@@ -477,5 +504,5 @@ window.HazzardSimulation = (() => {
     listen(window,'storage',e=>{if(loaded&&(e.key===KEY||e.key===HazzardMCQ.KEY||e.key===null))render();});
     return controller;
   }
-  return {KEY,valid,read,merge,scored,submit,startClock,mount,basicSittings:()=>Object.keys(BASIC_SITTINGS),sittingIds:s=>basicIds(s)?.slice()||null};
+  return {KEY,valid,read,merge,latestResult,scored,submit,startClock,mount,basicSittings:()=>Object.keys(BASIC_SITTINGS),sittingIds:s=>basicIds(s)?.slice()||null};
 })();

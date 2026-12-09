@@ -18,10 +18,13 @@ body #chapterHeader #headerNotebook,body #chapterHeader #findToggle {
 }
 body #chapterHeader #navBack {left:2px}
 body #chapterHeader #navForward {right:2px}
-html body #chapterHeader #headerNotebook {right:44px;left:auto;position:absolute!important;display:inline-flex!important}
+html body #chapterHeader #headerNotebook {right:46px;left:auto;position:absolute!important;display:inline-flex!important}
 html body #chapterHeader #headerNotebook:has(+ #navForward[hidden]) {right:4px}
 html body #chapterHeader :is(#navBack,#navForward).nav-trail-btn:not([hidden]) {border:0!important;border-radius:0!important}
-body #chapterHeader #findToggle {left:42px}
+body #chapterHeader #findToggle {left:auto;right:90px}
+body #chapterHeader:has(#navForward[hidden]) #findToggle {right:48px}
+body #chapterHeader.study-header .chapter-heading {inset-inline:max(92px,var(--title-gutter))}
+body #chapterHeader:not([data-question-search=hidden]):has(#navForward:not([hidden])) .chapter-heading {inset-inline:136px}
 body #chapterHeader :is(#navBack,#navForward):disabled {opacity:.35}
 body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]):has(.chapter-switch:not([hidden])) {
   display:block!important; height:88px!important; padding:0!important;
@@ -166,8 +169,24 @@ body #panel[open] [data-pane=practice] a.practice-due {
   body #panel[open][data-primary=true][data-current-pane=practice]>[data-pane=practice]:not([hidden]) {
     display:grid!important;align-content:space-evenly;grid-template-columns:minmax(0,1fr);
   }
+  body #panel[open][data-primary=true][data-current-pane=practice]>[data-pane=practice]:has(.practice-history-card:not([hidden])) {
+    align-content:space-between;gap:8px;padding-block:12px;
+  }
   body #panel[open][data-current-pane=practice] [data-pane=practice] a.practice-due {margin:0}
 }
+#panel .practice-history-card:not([hidden]){
+  display:block;min-width:0;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;
+  background:var(--surface);color:var(--ink);text-decoration:none;
+}
+#panel .practice-history-card :is(h2,strong){display:flex;gap:7px;align-items:center;margin:0;font:600 var(--type-body)/1.4 var(--ui)}
+#panel .practice-history-card .ic{color:var(--accent)}
+#panel .practice-history-card ul{list-style:none;margin:5px 0 0;padding:0}
+#panel .practice-history-card li+li{border-top:1px solid var(--rule)}
+#panel .practice-history-card li a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;color:var(--ink);text-decoration:none}
+#panel .practice-history-card li bdi{overflow-wrap:anywhere}
+#panel .practice-history-card small{flex:none;color:var(--muted)}
+#panel #practiceLastExam:not([hidden]){background:var(--accent-soft)}
+#panel #practiceLastExam span{display:block;margin-top:4px;color:var(--accent)}
 #mcqViewport .mock-builder button:not(.primary),#mcqViewport .sim-duration summary {border:0;box-shadow:none}
 #mcqViewport .test-pool-row {border-radius:0;min-height:clamp(48px,7.2dvh,72px)}
 body #reader #copy .reading-digest-heading:has(+ul:empty){display:none}

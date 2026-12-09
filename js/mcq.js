@@ -663,45 +663,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       .replace(/^Book passage$/,'הקטע בספר');
   }
 
-  let answerContextSerial=0;
-  function foldAnswerContext(body,lead,he){
-    // Only an author's complete, individually emphasized sentence can serve as a short key point.
-    if(!lead||lead!==body.firstElementChild||lead.classList.contains('mcq-answer-declaration'))return;
-    const keys=lead.querySelectorAll('strong');
-    if(keys.length!==1||keys[0].parentElement!==lead||!/[.!?…][”"’')\]]*$/u.test(keys[0].textContent.trim()))return;
-    const key=keys[0],extra=[];
-    let next=lead.nextElementSibling;
-    while(next?.matches('p:not(.answer-original-reference,.mcq-ref-bar,.answer-key-note)')){
-      extra.push(next);next=next.nextElementSibling;
-    }
-    if(!next?.matches('.mcq-option-explanation'))return;
-    function wrap(nodes){
-      if(!nodes.length)return;
-      const visible=document.createElement('span');
-      for(const n of nodes)visible.append(n.cloneNode(true));
-      visible.querySelectorAll('.answer-source-original,.reading-source-former,[hidden]').forEach(n=>n.remove());
-      if(!/[\p{L}\p{N}]/u.test(visible.textContent))return;
-      const span=document.createElement('span');nodes[0].before(span);span.append(...nodes);extra.push(span);
-    }
-    const original=[...lead.childNodes],i=original.indexOf(key);
-    wrap(original.slice(0,i));wrap(original.slice(i+1));
-    if(extra.reduce((n,part)=>n+part.textContent.length,0)<520)return;
-    const toggle=document.createElement('button');
-    toggle.type='button';toggle.className='answer-detail-toggle';toggle.dataset.readerMetadata='answer-detail-toggle';
-    const id='answer-detail-'+(++answerContextSerial);
-    extra.forEach((part,i)=>{part.id||=id+'-'+i;part.classList.add('answer-extra');});
-    toggle.setAttribute('aria-controls',extra.map(part=>part.id).join(' '));
-    const setOpen=open=>{
-      for(const part of extra)part.hidden=!open;
-      toggle.setAttribute('aria-expanded',String(open));
-      toggle.textContent=open?'Less detail':'More detail';
-    };
-    toggle.onclick=()=>setOpen(toggle.getAttribute('aria-expanded')==='false');
-    setOpen(false);next.before(toggle);
-  }
   function revealAnswerMark(mark){
-    const hidden=mark.closest('.answer-extra[hidden]');
-    if(hidden)hidden.closest('.mcq-mixed')?.querySelector('.answer-detail-toggle[aria-expanded="false"]')?.click();
     mark.closest('.answer-source-original,.answer-option-original,.reading-source-former')?.classList.add('show-saved-reference','reading-revealed-target');
   }
   function answerOverview(section,q,order,accepted=q.accepted||[q.c]){
@@ -715,7 +677,6 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     section.dir=lang.dir;section.lang=lang.lang;body.dir=lang.dir;
     // Keep the original paragraphs in source order, including additional teaching, references and saved text positions.
     if(concept)concept.classList.add('answer-brief');
-    foldAnswerContext(body,concept,he);
     for(const option of body.querySelectorAll('.mcq-option-explanation')){
       const index=Number(option.dataset.optionIndex),right=accepted.includes(index);
       option.classList.toggle('correct',right);option.classList.toggle('wrong',!right);
