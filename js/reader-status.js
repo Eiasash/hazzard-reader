@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v585', RELEASED = '09.12.2026';
+  const VERSION = 'v586', RELEASED = '09.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -99,8 +99,8 @@
         if(!offline.hidden&&offline.textContent!==message)offline.textContent=message;
       }
       const incoming=versions.get(waiting());
-      const progressText=metrics?.readyToRead && progress!==null?'Ready to read · offline copy '+progress+'%':
-        progress?'Downloading for offline use · '+progress+'%':'Preparing offline copy';
+       const progressText=metrics?.readyToRead && progress!==null?'Reader opens offline · Downloading remaining content ('+progress+'%)':
+         progress?'Downloading content for offline use ('+progress+'%)':'Preparing offline copy';
       let state, text;
       if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
       else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? (navigator.onLine ? 'Update downloading - tap again in a moment' : 'Update incomplete - reconnect to update') : 'New version'+(incoming?' '+incoming:'')+' ready · tap to update'; }
@@ -131,7 +131,7 @@
         else if(preparing||registration?.installing)message=progressText;
         else if(starting)message='Checking the offline copy…';
         else if(prepareError){message=(complete?'Existing copy available offline. ':'')+prepareError;action='Retry';}
-        else if(complete){message='Works offline';if(sw.controller)action='Download again';}
+         else if(complete){message='Offline copy complete';if(sw.controller)action='Download again';}
         else{
           message=fallbackNotice?FALLBACK_NOTICE:slowNet?'Offline download paused':'Offline copy incomplete';
           action='Download';

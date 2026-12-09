@@ -99,7 +99,7 @@ function smoothPageMarkers(copy){
    }
    // Treat a parenthesized comparison as one unit with the English name in
    // front of it. The comparator itself still reads right to left.
-   const comparisons=/^(?:\s+)?\(\s*(?:[A-Za-z][A-Za-z\d -]*?)\s+(?:מעל|מתחת|עד)\s+\d+(?:[.,]\d+)?\s*\)/u;
+    const comparisons=/^[ \t]*\(\s*(?:(?:[A-Za-z][A-Za-z\d -]*?)\s+(?:\u05de\u05e2\u05dc|\u05de\u05ea\u05d7\u05ea|\u05e2\u05d3)\s+\d+(?:[.,]\d+)?|[A-Za-z][A-Za-z0-9 \t,./+'’-]*)\s*\)/u;
    for(const term of root.querySelectorAll('bdi[dir=ltr],[data-bidi-edge=both]')){
      if(!term.closest('[dir=rtl]'))continue;
      if(/^\d[\d.,/%‰+\s–—−-]*$/u.test(term.textContent)){

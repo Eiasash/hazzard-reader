@@ -11,12 +11,12 @@ window.HazzardDrugs = (() => {
   };
   const drugQuery = value => normalize(value.trim()) === 'aredia' ? 'pamidronate' : value;
   function counts(passages,questions){
-    return 'Found on '+passages+(passages===1?' book page':' book pages')+' · '+questions+(questions===1?' question':' questions');
+    return 'Found on '+passages+(passages===1?' book page':' book pages')+' · '+questions+(questions===1?' linked question':' linked questions');
   }
   function detailCounts(entry){
     const books=entry.passages.filter(p=>p.kind==='chapter').length,study=entry.passages.filter(p=>p.kind==='study').length;
     const questions=entry.questions.length;
-    return [[books,'book passage'],[study,'summary passage'],[questions,'question']]
+    return [[books,'book passage'],[study,'summary passage'],[questions,'linked question']]
       .filter(([count])=>count>0)
       .map(([count,label])=>count.toLocaleString('en-GB')+' '+label+(count===1?'':'s')).join(' · ');
   }
@@ -70,8 +70,8 @@ window.HazzardDrugs = (() => {
     const panel = el('section', '', 'drug-directory-layout'); panel.dataset.readerMetadata = 'drugs';
     panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search medicines and classes" autocomplete="off" placeholder="Search medicines or classes">' +
       '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="all">All</button><button type="button" data-kind="drug">Medicines</button><button type="button" data-kind="class">Classes</button></div>' +
-      '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>' +
-      '<nav id="drugLetters" aria-label="Jump to a letter" hidden></nav>';
+      '<details class="drug-letter-picker" hidden><summary>Jump to letter</summary><nav id="drugLetters" aria-label="Jump to a letter"></nav></details>' +
+      '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>';
     copy.prepend(panel);
     const input = panel.querySelector('#drugSearch'), kind = panel.querySelector('#drugKind');
     const status = panel.querySelector('#drugStatus'), results = panel.querySelector('#drugResults');
@@ -213,9 +213,9 @@ window.HazzardDrugs = (() => {
         }
         body.append(group);
       }
-      const questions = el('section', '', 'drug-links');
+      const questions = el('details', '', 'drug-links');
       questions.dataset.drugSection = 'questions';
-      questions.append(el('h3', 'Questions'));
+      questions.append(el('summary', 'Linked questions · '+entry.questions.length));
       if (!entry.questions.length) questions.append(el('p', 'No matching question in this bank.'));
       else {
         const list = el('ul');
@@ -283,7 +283,8 @@ window.HazzardDrugs = (() => {
       }
       if(entry.israeliBrands?.length){
         const panel=el('details','','drug-links drug-brands');
-        panel.append(el('summary','Israeli brands · '+entry.israeliBrands.length),brandRows(entry.israeliBrands));body.append(panel);
+        panel.append(el('summary','Israeli brands · '+entry.israeliBrands.length),brandRows(entry.israeliBrands));body.prepend(panel);
+        panel.open=entry.israeliBrands.length<=3;
       }
       if(entry.israeliCombinations?.length){
         const panel=el('details','','drug-links drug-brands');
@@ -316,12 +317,25 @@ window.HazzardDrugs = (() => {
       const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id; row.dataset.drugId = entry.id;
       const summary = el('summary'), name = el('strong', entry.name), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
       name.dir='auto';meta.dir='auto';summary.append(name,meta);
+      const query=HazzardSearchTerms.compile(drugQuery(input.value));
+      if(query.text&&entry.kind==='drug'&&!query.test(HazzardSearchTerms.prepare([entry.name,entry.class].join(' ')))){
+        loadEntry(entry).then(detail=>{
+          const names=(detail.israeliBrands||[]).flatMap(brand=>[brand.name,brand.hebrewName]).filter(Boolean);
+          const exact=entry.aliases.find(name=>normalize(name)===query.text);
+          const matched=exact&&names.some(name=>normalize(name).startsWith(normalize(exact)))?[exact]:
+            [...new Set(names.filter(name=>query.test(HazzardSearchTerms.prepare(name))))];
+          if(!matched.length||!summary.isConnected)return;
+          const brand=el('small','Matched brand: ','drug-brand-match'),label=el('bdi',matched.join(' · '));
+          brand.append(label);summary.append(brand);
+        }).catch(()=>{});
+      }
       const body = el('div', '', 'drug-body'); row.append(summary, body);
       if (entry.id === selected || (entry.previousId && entry.previousId === selected)) { row.open = true; populateRow(row); }
       return row;
     }
 
     const letters=panel.querySelector('#drugLetters');
+    const letterPicker=letters.closest('details');
     let data,searchIndex,renderTicket=0,pendingFlush=null,pumpTimer=0,searchTimer=0;
     const initial=name=>(normalize(name).replace(/^α/,'alpha').replace(/^β/,'beta').replace(/^μ/,'mu').match(/^[a-z]/)?.[0]||'#').toUpperCase();
     function flushSearch(){
@@ -330,6 +344,7 @@ window.HazzardDrugs = (() => {
     }
     letters.addEventListener('click',event=>{
       const button=event.target.closest('[data-letter]');if(!button)return;
+      letterPicker.open=false;
       flushSearch();
       pendingFlush?.();
       const heading=document.getElementById('drug-letter-'+button.dataset.letter);
@@ -368,7 +383,7 @@ window.HazzardDrugs = (() => {
       for(const letter of sortedLetters){
         const jump=el('button',letter);jump.type='button';jump.dataset.letter=letter;jump.setAttribute('aria-label','Jump to '+letter);jumps.append(jump);
       }
-      letters.replaceChildren(jumps);letters.hidden=groups.size<2;
+      letters.replaceChildren(jumps);letterPicker.hidden=groups.size<2;
       status.textContent=matches.length+(matches.length===1?' entry':' entries');
       if(!matches.length){results.replaceChildren(el('p','No matching drug or class.'));return;}
       const ops=[];

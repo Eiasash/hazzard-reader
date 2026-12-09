@@ -1042,5 +1042,5 @@ window.HazzardStudyPage = (() => {
       }
       return null;
     }
-    return {mount, applyTopicOrder, reveal, foldPractice, indexBookObjects, structured, hasNumbers, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
+    return {mount, applyTopicOrder, reveal, foldPractice, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, findStudyTarget};
   })();
