@@ -52,6 +52,8 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 :is(#copy,#cramBody,#revisionCards) .memory-aid>summary {display:list-item;cursor:pointer;padding:8px 12px;font:600 var(--type-body)/1.4 var(--ui);color:var(--ink)}
 .memory-aid-label {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 .memory-hook-body {padding:0 8px 8px}
+[data-summary-mode="quick"] .reading-duplicate-asked,
+[data-summary-mode="quick"] .reading-section-footer:has(> .reading-duplicate-asked):not(:has(> :not([hidden],.reading-duplicate-asked))) {display:none!important}
 #reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
 #reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
 .memory-hook-body ul {margin:.4em 0;padding-inline-start:1.4em}
